@@ -72,7 +72,7 @@ The gorge trail is the only road to Sunderwiind. It is a day's climb from the la
 
 ## See Also {#see-also}
 
-- [[scenario-hangingdead|The Hanging Dead of the Ironfells]]—a scenario set here
+- [[scenario-hangingdead|The Hanging Dead of the Ironfells]]{.show}—a scenario set here
 - [[place-ironfells|The Ironfells]] · [[place-caerwynd|Kaerwiind]] · [[place-sunderfells|the Sunderfells]]
 - [[lore-dreadspawncrtr|Dreadspawn]]—made things, of which the Hangman is one
 

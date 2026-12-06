@@ -4,7 +4,7 @@ name: {full: Zabegezu, khel: [zabe]}
 type: being
 subType: npc
 description: "The Halzi'a of Gar-Anlaghet, the wealthiest noble in the empire outside the royal house, who has kept the same household in service for over a decade and holds it to exacting standards."
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -55,3 +55,5 @@ Zabegezu is a 36-year-old man who stands 5'10" tall with a medium build. He has 
 Zabegezu is a lord of [[place-garanlaghet|Gar-Anlaghet]] who has kept the same household in service for over a decade. Stable, respectful service is the return he gets for exacting standards consistently applied. The household has learned exactly what those standards require, which is why it has lasted this long.
 
 He is the Halzi'a of [[affiliation-selatgrnlght|The Selat of Gar-Anlaghet]], the first of the delta and the richest province of the empire, and governs it from the port. His fortune is the largest of any noble outside the royal house, and the throne borrows silver from him at interest.
+
+He wants the Bethuan Trade-Houses to sell their surplus grain at a price that keeps Galezkara fed and his own lending to the throne secure.

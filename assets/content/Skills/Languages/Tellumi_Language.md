@@ -452,6 +452,21 @@ data:
       field: Derived words
       gloss: "green peak: the peak of the House of Ushtra-ber"
       built: [yermim, tenhur]
+    - form: tenhurmi
+      class: name
+      field: Derived words
+      gloss: "the peak people: the herders of the high valleys under the wind peak"
+      built: [tenhur, -mi]
+    - form: silumash
+      class: name
+      field: Derived words
+      gloss: "cold town: the larger Tenhurmi winter village"
+      built: [silum, -ash]
+    - form: temmavesh
+      class: name
+      field: Derived words
+      gloss: "high pasture: the eastern Tenhurmi winter village"
+      built: [te, mavesh]
     - form: vurinkarvem
       class: name
       field: Derived words
@@ -6685,6 +6700,26 @@ data:
     - {name: Birvatyashgem, tongue: tellumi, built: [birvat, yashgem], gloss: "the date garden"}
     - {name: Tehiresh, tongue: tellumi, built: [te, hiresh], gloss: "the high stream"}
     - {name: Deratyelun, tongue: tellumi, built: [derat, yelun], gloss: "the dry canal"}
+    - {name: Gilsumtenhur, tongue: tellumi, built: [gilsum, tenhur], gloss: "the snow peak"}
+    - {name: The Snow Peak, tongue: gloss, built: [gilsumtenhur]}
+    - {name: Viluntenhur, tongue: tellumi, built: [vilun, tenhur], gloss: "the white peak"}
+    - {name: The White Peak, tongue: gloss, built: [viluntenhur]}
+    - {name: Kulsamtenhur, tongue: tellumi, built: [kulsam, tenhur], gloss: "the black peak"}
+    - {name: The Black Peak, tongue: gloss, built: [kulsamtenhur]}
+    - {name: Talhishtenhur, tongue: tellumi, built: [talhish, tenhur], gloss: "the sun peak"}
+    - {name: The Sun Peak, tongue: gloss, built: [talhishtenhur]}
+    - {name: Darhertenhur, tongue: tellumi, built: [darher, tenhur], gloss: "the red peak"}
+    - {name: The Red Peak, tongue: gloss, built: [darhertenhur]}
+    - {name: Vursettenhur, tongue: tellumi, built: [vurse, tenhur], gloss: "the wind peak"}
+    - {name: The Wind Peak, tongue: gloss, built: [vursettenhur]}
+    - {name: Yermimtenhur, tongue: tellumi, built: [yermim, tenhur], gloss: "the green peak"}
+    - {name: The Green Peak, tongue: gloss, built: [yermimtenhur]}
+    - {name: The Tenhurmi, tongue: gloss, built: [tenhurmi]}
+    - {name: Tenhurmi, tongue: tellumi, built: [tenhur, -mi], gloss: "the peak people"}
+    - {name: The Peak People, tongue: gloss, built: [tenhurmi]}
+    - {name: Silumash, tongue: tellumi, built: [silum, -ash], gloss: "the cold town"}
+    - {name: Temmavesh, tongue: tellumi, built: [te, mavesh], gloss: "the high pasture"}
+    - {name: The History of the Khazrin, tongue: gloss, built: [Khazrin]}
   older:
     - {form: Ashkarad}
     - {form: Kaldar}

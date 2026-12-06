@@ -4,7 +4,7 @@ name: {full: Frithgár ira Vithrúnd wur Falkenstein}
 type: being
 subType: npc
 description: "A huscarl who fights with Falkenstein's war-band, trains its younger warriors and answers to the War Chief."
-tags: [draft, soldiery]
+tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null
@@ -395,11 +395,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Frithgár ira Vithrúnd wur Falkenstein is a 42-year-old man who stands 6'2" tall and is broad and solidly built. He has an angular face with high cheekbones, a smooth forehead, and a square jaw that leads to a firm chin. His hooded green eyes sit beneath furrowed brows, lending him a guarded gaze. A strong nose and narrow lips complete his features. He has fair skin with a ruddy complexion. His red hair is pulled back in a warrior's knot.
+Frithgár ira Vithrúnd wur Falkenstein is a 41-year-old man who stands 6'2" tall and is broad and solidly built. He has an angular face with high cheekbones, a smooth forehead, and a square jaw that leads to a firm chin. His hooded green eyes sit beneath furrowed brows, lending him a guarded gaze. A strong nose and narrow lips complete his features. He has fair skin with a ruddy complexion. His red hair is pulled back in a warrior's knot.
 
 # Dossier {#dossier}
 
-Born in the [[place-vrystwald|Vristwald]] region to a freeman family of [[lore-varokhiclt|Varokhi]] heritage, Frithgár came into the world of the huscarl through a combination of circumstance and aptitude.
+Frithgár is the sworn huscarl of [[place-falkensten|Falkenstein]]'s War Chief, a [[lore-varokhiclt|Varokh]] of a free household who swore before the war-band and has kept the oath through every season since.
 
 Frithgár has fought with [[place-falkensten|Falkenstein]]’s war-band for many years. He is respected for his tactical knowledge and for teaching younger warriors to hold the palisade when a raiding party is away. He aims to pass on what he knows so the next generation can defend the village.
 
@@ -407,15 +407,15 @@ Frithgár has fought with [[place-falkensten|Falkenstein]]’s war-band for many
 
 ### Personality
 
-Sometimes too rigid in his tactics, can be slow to adapt.
+He is steady and rigid, and he fights every fight the way the last one was won.
 
 ### Motivation
 
-Frithgár is driven by the desire to master his craft and secure a stable future. The uncertainties of life in huscarl work keep him vigilant and adaptable.
+Frithgár wants Falkenstein's palisade to hold after he is too old to stand on it, and he wants the young men he trains to be the reason.
 
 ### Strengths
 
-Experienced strategist, skilled in melee combat, good mentor.
+He is a skilled fighter at the palisade and a patient teacher of young warriors, and he knows the frontier's ground.
 
 ## Social
 
@@ -429,7 +429,7 @@ Falkenstein’s households and War Chief equip Frithgár for the fighting they a
 
 ### Enemies
 
-Few; respected in the community.
+He has no enemies inside the timber ring. The Nordmal raiders who test the palisade know his face.
 
 ## Plot Hooks
 

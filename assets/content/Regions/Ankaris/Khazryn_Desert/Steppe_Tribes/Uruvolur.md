@@ -26,30 +26,32 @@ data:
           Held in service or debt to a household, and answerable through its head rather than in their own name.
       - level: 2
         title: Kinsman
-        description: Of a household's blood, entitled to its protection, its feud and its share.
+        description: >-
+          Of a household's blood, entitled to its protection, its feud and its share.
       - level: 3
         title: Householder
         description: >-
           Head of a tent, holding its herds and its people and speaking for them at the moot.
       - level: 4
         title: Elder
-        description: Senior of a lineage, whose memory of custom and precedent settles what the young dispute.
-      - level: 5
-        title: Dovaq
         description: >-
-          Chief of the tribe, chosen by the elders from the strongest line and holding the office while the herds are fat and the wells held.
+          Senior of a lineage, seated at the moot, whose memory of custom and precedent settles what the young dispute.
     offices:
-      Dovaq: Chief of the tribe, speaking last at the moot and unable to raise a raid, move a camp or sell passage without its assent.
-      Elder: Senior of a lineage, seated at the moot, whose recollection of custom settles what the young dispute.
-      Shaman: Keeper of the storm rites, the weather-reading and the laying-out ground.
-      War Captain: Leader of the warband, held by whoever the riders will follow.
+      Dovaq: >-
+        Chief of the tribe, speaking last at the moot and unable to raise a raid, move a camp or sell passage without its assent. Held by a Householder or an Elder.
+      Shaman: >-
+        Keeper of the storm rites, the weather-reading and the laying-out ground. Held by a Kinsman or above.
+      War Captain: >-
+        Leader of the warband, held by whoever the riders will follow. Held by a Kinsman or above.
       Guide: >-
-        Holder of the tribe's routes and wells, sent with a caravan that has bought passage.
+        Holder of the tribe's routes and wells, sent with a caravan that has bought passage. Held by a Householder or an Elder.
       Keeper of the Feud: >-
-        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned.
-      Water-Warden: Keeper of the tribe's wells and owned oases, and of the order in which the herds are watered.
+        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by a Householder or an Elder.
+      Water-Warden: >-
+        Keeper of the tribe's wells and owned oases, and of the order in which the herds are watered. Held by a Householder or an Elder.
   seat: null
-  population: {actual: null}
+  range: [hskrrgn]
+  population: {actual: 900}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
@@ -62,7 +64,7 @@ The **Uruvolur**, "the water people," are no single tribe: the name covers every
 
 ## Where the Bands Are
 
-The bands live in the sand seas on both sides of [[lore-celestialroad|the Celestial Road]], from the edge of the [Long Dry]{.name data-type="place/feature"} east of [[place-yemokwell|Yemok]] to the last dunes before [[place-sowidwell|Sovid]], and in the empty ground round the dead cities. No band holds grass. Their waters lie in the dune hollows and under the black mesas, far from the road's named wells, and the nearest grass tribes on the rim of the sands know roughly how many bands live beyond them and nothing of where.
+The bands live in the sand seas on both sides of [[lore-celestialroad|the Celestial Road]], from the edge of the [[place-longdry|Long Dry]] east of [[place-yemokwell|Yemok]] to the last dunes before [[place-sowidwell|Sovid]], and in the empty ground round the dead cities. No band holds grass. Their waters lie in the dune hollows and under the black mesas, far from the road's named wells, and the nearest grass tribes on the rim of the sands know roughly how many bands live beyond them and nothing of where.
 
 A band names itself by its water and gives that name to no stranger, so a caravan master knows a band by its guide. The best known is the [[affiliation-rqdrtrb|Oroqidur]], the largest of them, who keep a hidden oasis and count themselves a tribe.
 
@@ -78,7 +80,7 @@ In the summer heat each band sits at its own water and nobody sees it. In spring
 
 Guiding is the Uruvolur's trade. A band sells its knowledge for horses, silver or a standing arrangement with a caravan house, and a guide who has lost a caravan to thirst loses his name among the bands. An Uruvolur guide keeps the whole bargain: the caravan arrives, or he stays with it until it cannot. They are the most trusted people on the road, and they charge more than anyone else for it, often a weight of silver a camel-load for the Long Dry alone.
 
-A guide sells more than the way. The bands are the first to know when the dunes open a street of [[place-wilud|Vulud]], and [Uruvolun]{.name data-type="being/npc"}, a guide who has sold such news before, is known at Qiiso for selling it twice. One road they never sell: a band guides across the empty ground south of [[place-jilaq|Jilaq]] and refuses the ground north of its wall at any price.
+A guide sells more than the way. The bands are the first to know when the dunes open a street of [[place-wilud|Vulud]], and [[being-uruvolun|Uruvolun]], a guide who has sold such news before, is known at Qiiso for selling it twice. One road they never sell: a band guides across the empty ground south of [[place-jilaq|Jilaq]] and refuses the ground north of its wall at any price.
 
 ## Current Situation {#present}
 
@@ -86,7 +88,7 @@ The bands sell guiding and news and stay out of the grass tribes' quarrels. This
 
 ## The Dovaq of the Long Dry
 
-Each band has its own dovaq, and no dovaq speaks for another band. The one a master is likeliest to meet is [Numaqtoliz]{.name data-type="being/npc"}, "night-spear", dovaq of the band whose guides work the Long Dry. His band has kept the five waterless days for longer than the road's oldest masters remember, and its guides wait at the trough at Yemok each season with their price already named. Numaqtoliz sends a guide with a string and never goes himself, and few masters have seen him at all.
+Each band has its own dovaq, and no dovaq speaks for another band. The one a master is likeliest to meet is [[being-numaqtolizrwls|Numaqtoliz]], "night-spear", dovaq of the band whose guides work the Long Dry. His band has kept the five waterless days for longer than the road's oldest masters remember, and its guides wait at the trough at Yemok each season with their price already named. Numaqtoliz sends a guide with a string and never goes himself, and few masters have seen him at all.
 
 ## History {#history}
 

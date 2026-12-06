@@ -11,6 +11,7 @@ data:
   parents: [qapteltzaklrgn]
   population: {actual: 900}
   type: village
+  fortification: fortress
   market: local
   government: qapteltzakl
   packFolder: qapteltzakul
@@ -20,6 +21,10 @@ data:
 ## Overview {#overview}
 
 The night before a party leaves, a death-walker sits with each of its members in a stone cell under the gate, and recites to the living what is recited to the dead: every chamber of [[place-chaltzumaq|Ch'al Ts'umaq]] in the order the soul will meet it, and every deception in the order it will be offered. Past the gate there is no road shrine and no priest to do it later. Shelem Ch'alish, the Holy Bird, is the last fortress-temple on the [[place-kiichchik|Kì'ìch'chik Continent]] and the gate through which every party bound for the wastes of [[place-xelemixbalrgn|Shelem Ish'bal Region]] goes out. About 900 people live in it, and in a good season as many again pass through, each of them waiting, paying and praying.
+
+## History {#history}
+
+The gate's k'otsel is the oldest record the fortress keeps. Every party that leaves has its knot, and every member who comes back through the south gate has a second knot beside it. In the southern cities a lord who bears a tq'anil stands ahead of others at every rite, and a returner is commonly raised to high office or kept at the edge of things, and seldom anywhere between. The Ninth Post stood on the shelf before the fortress.
 
 ## The Gate
 
@@ -47,6 +52,10 @@ The permanent people of the fortress are its priests, who serve Ts'uqil Ish'bal 
 
 Outside the north wall is a second, poorer camp. It belongs to the **Blood-Denied**, whom [[affiliation-shaqalob|the Severers]] have barred from offering blood, from the calendar and from the funerary rites. Nobody at the gate reads their rank, and nobody recites for them. They cannot wait for an opened day, because the calendar is closed to them, so they buy water and cloth at the storehouses and go out through the south gate on any morning they choose, with no priest at the gate to name the gods. Many of them hold that a death in the waste reaches the [Eternal Garden]{.name data-type="place/site"} of [[lore-piqalkulqatdty|P'iqal Kul'qat]] without any priest's help, and the priests of the gate say nothing either way.
 
+## Current Situation {#present}
+
+The gate is working. [[being-tsultelne|Ts'ultel Ne']] rules the court, and the Q'aptelmah sets the fee for every party that passes south. Parties wait in the cells for an opened day, which can be weeks off, and pay for every cell, jar and cloth meanwhile. The south gate opens for one party at a time, after each member's funeral is recited. Outside the north wall the Blood-Denied camp apart. They go out on any morning they choose, with no priest at the gate to name the gods.
+
 ## See Also {#see-also}
 
 [[affiliation-qapteltzakl|Q'aptel Tsa'kul]]
@@ -70,5 +79,5 @@ Outside the north wall is a second, poorer camp. It belongs to the **Blood-Denie
 [[affiliation-tzuqilixbal|Ts'uqil Ish'bal]]
 : the death-walkers who recite for the departing
 
-[[scenario-namesouthgate|A Name at the South Gate]]
+[[scenario-namesouthgate|A Name at the South Gate]]{.show}
 : a scenario set here

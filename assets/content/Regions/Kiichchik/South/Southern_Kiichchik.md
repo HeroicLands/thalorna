@@ -38,7 +38,7 @@ In [[affiliation-qapteltzakl|Q'aptel Tsa'kul]] there are only the fortress-templ
 
 The three realms share the shape of their rule. Every town is two halves, upper and lower, each with its own lord and its own kin groups; households are counted in twenties and in four hundreds; cord-keepers knot the count, and the storehouses above each town hold its stores. Ish'bal Tsa'ku and K'ushi Ish'bal are ruled by Sun Lords who are ordained priests, and in K'ushi Ish'bal the priesthood's word prevails over the Sun Lord's. Q'aptel Tsa'kul has no Sun Lord at all, and its high priest rules it.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 The south quarrels with the heartland over what it pays and what it is given back. Its steel, gold, cacao and feathers go north on the white roads, its warriors and priests go south into the waste, and the priesthood levies every cargo in between. In return it has the white roads, the rites and a Speaking Road that grows slower with every stage. Ish'bal Tsa'ku's cities rival the great ones of [[affiliation-ixilankul|Ish'ilankul]], and at every conclave its high priest goes north to press for a Q'emul Tq'an of [[affiliation-itsanihierarchy|The Itsani Hierarchy]] from the south, and at every conclave the heartland chooses one of its own. The heartland also sends the south what it does not want. Debtors, failed heirs, the kin of the executed and the Blood-Denied come up the road to the garrison towns and the gate, where nobody asks who they were, and the houses they left keep asking after them.
 
@@ -49,6 +49,9 @@ The south quarrels with the heartland over what it pays and what it is given bac
 - **A name set aside.** A lord-house of Ish'ilankul wants back a son who fled a debt and was last seen on the road south. It hires a party to bring him home, and the trail ends at the foot of the wall at Q'aptel'ul Ne'ok, where the Keeper of the Wall-Names of [[affiliation-wallsworn|The Wall-Sworn]] will say whether a man of that description took the wall and never which wall-name he took.
 
 ## See Also {#see-also}
+
+[[lore-hstrykiich|The History of Kì'ìch'chik]]
+: the continent's history, region by region, from the first sun of the Fifth Age to the winter of 720
 
 [[place-kiichchik|Kì'ìch'chik Continent]]
 : the continent

@@ -4,7 +4,7 @@ name: {full: Khelityu Menkathi}
 type: being
 subType: npc
 description: "Master of the Zeghet'Nelgu, whose pronouncements have grown difficult to parse"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: khelathiclt
   homes: [galezkara]
-  affiliations: {zeghetnelgu: {rank: 6, office: Steersman of the Sacred Waters}}
+  affiliations: {zeghetnelgu: {rank: 4, office: Steersman of the Sacred Waters}}
   gender: "male"
   species: humanflk
   born: "680.246"

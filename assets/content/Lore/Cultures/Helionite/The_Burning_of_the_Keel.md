@@ -4,7 +4,7 @@ name: {full: The Burning of the Keel, en: [The Fire on the Headland]}
 type: lore
 subType: literature
 description: "The song of the Song of the Ships that the rhapsodes of Thirenae sing at the Games when the cities tell their founding claims against one another: the seven ships coming down the coast, the storm night on the headland, the Veiled Dreamer's two roads, the first vote cast on the shore, the keel burned to keep the fire, and the city founded so that its first dead would have a city to receive him."
-tags: [draft, helionis]
+tags: [helionis]
 data:
   culture: helioniteclt
   packFolder: settinglore

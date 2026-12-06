@@ -28,26 +28,17 @@ data:
         title: Subject
         description: >-
           Entered in the registers of the province, whatever the caste.
-      - level: 3
-        title: Officer
-        description: >-
-          A Wohou who commands a pass garrison of the Prince's, or holds a district's revenue, courts and corvée.
-      - level: 4
-        title: Household
-        description: >-
-          A Zhazho of the Prince's own house.
-      - level: 5
-        title: Prince
-        description: >-
-          Holds the province and the end of the road for the Emperor, with its armies and its sorcerers.
     offices:
       Prince: >-
-        Of the Zhazho, holding the western basins and the passes toward the Khazrin for the Emperor, and answering to the Emperor alone.
+        Of the Zhazho, holding the western basins and the passes toward the Khazrin for the Emperor, and answering to the Emperor alone. Held by a Subject of the Zhazho caste.
       Warden of the Passes: >-
-        Wohou officer commanding the garrisons of the western passes and the customs-house at the head of the Celestial Road.
+        Wohou officer commanding the garrisons of the western passes and the customs-house at the head of the Celestial Road. Held by a Subject of the Wohou caste.
       Road Assessor: >-
-        Tanchei officer who documents, classifies and taxes the caravan goods unloaded at Doulwen.
-      Magistrate: Reads the Teng Lou in the Prince's courts, and settles a foreign traveler's classification when the road brings one in.
+        Tanchei officer who documents, classifies and taxes the caravan goods unloaded at Doulwen. Held by a Subject of the Tanchei caste.
+      Magistrate: >-
+        Reads the Teng Lou in the Prince's courts, and settles a foreign traveler's classification when the road brings one in. Held by a Subject.
+      "Officer": >-
+        A Wohou who commands a pass garrison of the Prince's, or holds a district's revenue, courts and corvée. Held by a Subject of the Wohou caste.
   seat: doulwen
   population: {actual: 22000000}
   territorial_population: {actual: 22000000}
@@ -118,7 +109,7 @@ The mountain villages above the passes and the soldier families of their garriso
 
 Its Prince, [[being-chengzhodlwn|Chengzho]], of the [[lore-zhazho|Zhazho]], is a younger Prince, rising fast. He stands for reform, and he has the ear of the young Emperor, [[being-tengrauemp|Tengrau]]. The other three Princes watch him in the [[lore-weizhairui|Wei Zhai Rwi]], since the court's favor shifts with every reading of the stars, and a Prince who rises quickly is the one they work hardest to bring down.
 
-He seeks foreign weight to add to his hold on the Emperor's ear, and he is the Prince who backs the request of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] for direct relations with the court at [[place-zhowen|Zhowen]] ([[scenario-embsydnvrtantsou|Embassy from Dunavarre to Tantsou]]).
+He seeks foreign weight to add to his hold on the Emperor's ear, and he is the Prince who backs the request of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] for direct relations with the court at [[place-zhowen|Zhowen]] ([[scenario-embsydnvrtantsou|Embassy from Dunavarre to Tantsou]]{.show}).
 
 ## History {#history}
 

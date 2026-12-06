@@ -6,7 +6,6 @@ subType: npc
 description: "Elder of the house of the lamp in the silence and Keeper of the Archive of Magar-thubád Hold, named for the keeper who wrote the account of the long tunnel, who reads the hold's records whole to the council."
 tags: []
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [scholar]

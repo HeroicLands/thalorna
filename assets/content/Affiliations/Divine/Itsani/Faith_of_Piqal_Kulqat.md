@@ -26,52 +26,40 @@ data:
         title: Water-Marked
         lore: childfaithrnk
         description: >-
-          Consecrated at birth with water on the lips and counted among the faithful, but not yet of an age to give blood or keep the fasts.
+          Consecrated at birth with water on the lips and counted among the faithful. From the age the calendar sets, pierces tongue or earlobe on the days it appoints and keeps its prohibitions without holding office in the temple, and may bind himself beyond what it requires—a captive dedicated in advance, a pilgrimage undertaken, a season of autosacrifice vowed.
       - level: 2
-        title: Blood-Giver
-        description: >-
-          The lay faithful, who pierce tongue or earlobe on the days the calendar appoints and keep its prohibitions without holding office in the temple.
-      - level: 3
-        title: Debt-Bearer
-        description: >-
-          Bound by a debt pledged beyond what the calendar requires—a captive dedicated in advance, a pilgrimage undertaken, a season of autosacrifice vowed.
-      - level: 4
         title: Tq'an'ik
         description: >-
           "Edge-Walker"—an initiate serving in the temples while learning the calendar, the sacred texts and the autosacrificial disciplines the priesthood demands of every member.
-      - level: 5
+      - level: 3
         title: Ch'alishbal
         description: >-
           "Sacred Servant"—an ordained priest, trained from childhood in mathematics, astronomy, writing and the reading of celestial signs, who keeps the daily rites and the codices.
-      - level: 6
-        title: Ch'alish
-        description: >-
-          "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor.
-      - level: 7
+      - level: 4
         title: Ch'alish Tq'an
         description: >-
           "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles and holds the calculations that predict when an age will end.
-      - level: 8
-        title: Presiding Ch'alish Tq'an
-        description: >-
-          The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession.
     offices:
       Ch'alish Pu'itz: >-
-        Master of Sacred Work—head of the branch, and almost always a master mason of long experience rather than a theologian.
+        Master of Sacred Work—head of the branch, and almost always a master mason of long experience rather than a theologian. Held by a Ch'alishbal.
       Master of the Foundation: >-
-        Conducts Kul'qat Tik'il, the foundation-laying, and rules whether ground is fit to carry what is proposed for it.
+        Conducts Kul'qat Tik'il, the foundation-laying, and rules whether ground is fit to carry what is proposed for it. Held by a Ch'alishbal.
       Master of the Dedication: >-
-        Conducts Kul'qat Ts'apel at a work's completion, and is the only priest empowered to declare a building finished.
+        Conducts Kul'qat Ts'apel at a work's completion, and is the only priest empowered to declare a building finished. Held by a Ch'alishbal.
       Master of the Cord: >-
-        Sets out the lines and levels, working from the astronomers' alignments, and answers for a structure that is out of true.
+        Sets out the lines and levels, working from the astronomers' alignments, and answers for a structure that is out of true. Held by a Ch'alishbal.
       Keeper of the Quarries: >-
-        Holds the stone, the obsidian and the lime, and allocates them among the city's competing works.
+        Holds the stone, the obsidian and the lime, and allocates them among the city's competing works. Held by a Ch'alishbal.
       Master of Mortar: >-
-        Oversees the mixing and the placing of jade into it, and trains the hands that do both.
+        Oversees the mixing and the placing of jade into it, and trains the hands that do both. Held by a Ch'alishbal.
       Warden of the Ruins: >-
-        Keeps the record of what has fallen and why, which the branch reads as the goddess's own working notes rather than as failure.
+        Keeps the record of what has fallen and why, which the branch reads as the goddess's own working notes rather than as failure. Held by a Ch'alishbal.
       Keeper of the Craft Rolls: >-
-        Holds the register of masons, plasterers, carvers and carpenters admitted to sacred work, and strikes from it.
+        Holds the register of masons, plasterers, carvers and carpenters admitted to sacred work, and strikes from it. Held by a Ch'alishbal.
+      Ch'alish: >-
+        "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
+      Presiding Ch'alish Tq'an: >-
+        The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
   seat: null
   population: {actual: null}
   economy: []

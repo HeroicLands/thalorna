@@ -4,7 +4,7 @@ name: {full: The Silent War in Bataren}
 type: scenario
 subType: adventure
 description: "In Bataren every beating and fire between the Élavendren and the Provénzians lands just as the last was smoothed over, because the crown's bailiff buys the holdings that fall to the crown whenever an Élavendren inheritance goes unregistered, and he drowned the notary who meant to register one."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [batarencity]

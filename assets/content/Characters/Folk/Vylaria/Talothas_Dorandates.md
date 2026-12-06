@@ -14,7 +14,7 @@ data:
   homes: [thaurzurgalis]
   affiliations:
     "vylarinmpr": {"rank": 5, "office": "Thaurusos"}
-    "sorvan": {"rank": 5, "office": "Thaurusos"}
+    "sorvan": {rank: 3, office: Thaurusos}
   gender: male
   species: humanflk
   born: "662.193"

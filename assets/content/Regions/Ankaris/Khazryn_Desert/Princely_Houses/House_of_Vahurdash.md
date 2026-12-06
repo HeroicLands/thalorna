@@ -40,7 +40,7 @@ data:
       Keeper of the Channel: >-
         Held by an Elder of the House. Counts the days the water runs, shares the flow between the stretches, and says which household clears which.
   seat: vahurdash
-  population: {actual: null}
+  population: {actual: 400}
   economy: []
   lore: [humanflk]
   parents: [khzrncnfdrtn]
@@ -55,7 +55,7 @@ sohl: {system: {commonSkills: [tellumilng]}}
 
 ## Overview {#overview}
 
-The **House of Vahurdash** is the house of the red peak, [Darhertenhur]{.name data-type="place/feature"}, the one the sun sets on, and of [[place-vahurdash|Vahurdash]], the fifth of the seven Tellumi cities, on the dry northern rim of [[place-swoasisbelt|Tellumel]] where the last of the belt's snowmelt streams fail. A drought in the deep past emptied the city and the house with it. Within the last generation Tellumi families from the free oases and the subject quarters came back to settle beside the stones of [[place-velkunar|Veshkun]], Old Vahurdash, and the house was revived with the settlement. The roll of the peaks says it plain: the house is seated again among its own stones, by acclamation, and drinks from two wells.
+The **House of Vahurdash** is the house of the red peak, [[place-darhertnhr|Darhertenhur]], the one the sun sets on, and of [[place-vahurdash|Vahurdash]], the fifth of the seven Tellumi cities, on the dry northern rim of [[place-swoasisbelt|Tellumel]] where the last of the belt's snowmelt streams fail. A drought in the deep past emptied the city and the house with it. Within the last generation Tellumi families from the free oases and the subject quarters came back to settle beside the stones of [[place-velkunar|Veshkun]], Old Vahurdash, and the house was revived with the settlement. The roll of the peaks says it plain: the house is seated again among its own stones, by acclamation, and drinks from two wells.
 
 ## The Head
 
@@ -87,3 +87,6 @@ The house also wants water. The town drinks from two old wells and irrigates fro
 
 [[affiliation-khzrncnfdrtn|Tellumi Confederation]]
 : the seven houses together
+
+[[place-darhertnhr|Darhertenhur]]
+: the red peak, the house's peak

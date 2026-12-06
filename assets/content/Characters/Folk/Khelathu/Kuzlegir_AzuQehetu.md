@@ -4,7 +4,7 @@ name: {full: Kuzlegir Azu'Qehetu}
 type: being
 subType: npc
 description: "The Halzi'a of the forward forts beyond the first cataract, the empire's hardest postings."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -52,3 +52,5 @@ Kuzlegir Azu'Qehetu is a 40-year-old man who stands 5'8" tall with a light build
 # Dossier {#dossier}
 
 Kuzlegir Azu'Qehetu is the Halzi'a of [[affiliation-seltqltlnlgr|The Selat of Qelt-Len-Legir]], whose forward forts beyond the first cataract are the empire's hardest postings. He rotates his officers every two years because the garrison cannot be asked for longer, and he eats at [[place-qeltlen|Qelt-Len]] what the garrison eats.
+
+He wants the garrisons beyond the first cataract fed, and the capital's clerks to read his short render as a request for convoys.

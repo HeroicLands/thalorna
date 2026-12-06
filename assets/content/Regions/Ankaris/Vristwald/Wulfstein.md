@@ -27,6 +27,8 @@ data:
 
 The Shaman holds the strongest of the village's three seats, but the other two elders retain their own authority. The Shaman keeps the [[lore-lynxttm|lynx]] as the village’s single totem. The neighboring villages are reached by narrow forest tracks, used by messengers and small parties; no village commands the next one along the path.
 
+The village's reciter, [[being-hrskldldskld|Harskald ira Eldskald wur Wulfstein]], has a sister's son among the missing hunters.
+
 ## The Present {#present}
 
 The Shaman keeps small warning fires on the high stones, and the War Chief orders them dark during Grukar incursions so the sentries can see movement below. A hunting party is missing, and both arguments press: the fires might guide survivors home, or guide pursuers after them.

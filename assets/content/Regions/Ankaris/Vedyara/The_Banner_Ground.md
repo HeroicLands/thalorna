@@ -65,13 +65,21 @@ On a rise in the southern part of the field stands a squat stone shrine with a d
 
 The drivers at Ashvapada say that a caravan of three wagons belonging to a cloth factor, [Pallivata]{.name data-type="being/npc"}, went onto the field last dry season and nobody came out of it, and that its guide came back alone.
 
+## Layers {#history}
+
+The ground was a wayside stretch of the old march before it was a field. A squat stone shrine stands on the rise in its southern part, older than the ruin. In the spring of 315 AF the march kingdom of Marupal took its whole host up the road to meet [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] on this fan of stony ground, the last open ground before the foothills, and the host was overrun and its last king killed with it ([[lore-marupalfl|the Fall of Marupal]]). Nobody was left to burn the dead, and the steppe's dead were not received by their own rites either, so the field is the third blood-field of Vedyara and the thinnest. The Bhumipal court that took the empty march ([[lore-bhmplraise|the Raising of Bhumipal]]) built every fort on the road after that spring and made the field's three rules the march's own: the road goes round, the road is barred at dusk, and the edge is marked.
+
+## What Is There Now {#present}
+
+The march companies of [[affiliation-bhumipal|Bhumipal]] say the name Lantustal in daylight and after dark call it nothing. The field is the thinnest _shorukshetra_ (blood-field) in [[place-vedyarargn|Vedyara]]: a dread comes on anyone who lingers, day or night, as one's own fear, and horses bolt from it. The march lives by three rules. The road goes round, at a cost of half a day. A company post at each end of the bend shuts a chain across the road at sunset, and a caravan that arrives late camps where it is. A line of whitewashed stones marks the edge, and a herder who sees a beast cross it lets the beast go. The saying on the march is _cross where the sun can see you, and do not answer anything that calls_. The [[affiliation-svapnasarisameja|Svapnasari]] dream-readers at Ashvapada log the dreams of everyone who slept within sight of the field. [[affiliation-dunhartrbs|Dunhari]] raiders are herded onto the field when the companies can manage it, a practice denied. Khazrin travelers leave offerings at the stones for their own dead, and nobody else who knows what the field is goes there.
+
 ## Hooks {#hooks}
 
 - **The caravan on the stones.** A company captain is accused at [[place-sandyapur|Sandyapur]] of driving a caravan onto the field at dusk so that the field would leave its goods for him to collect. The witnesses are dead, the drivers who lived are not sane, and the court needs someone to go and see what is lying past the stones.
 - **The orghunoq's dead.** A Khazrin noble house asks leave to bring its own rites to the field for the steppe dead. Settling half the field might quiet it or might wake it. The Bhumipal court must decide whether ending the curse is worth losing its most useful weapon against raiders, and the companies have made their view plain.
 - **The rider who came back.** A company rider missing past the stones for three nights walks into the post at dawn and will not say where he has been. The dream-readers at Ashvapada want him brought to them before he sleeps.
 
-[[scenario-lastwagonadv|The Last Wagon on the Banner Ground]] gives the first of these as a five-scene adventure.
+[[scenario-lastwagonadv|The Last Wagon on the Banner Ground]]{.show} gives the first of these as a five-scene adventure.
 
 ## See Also {#see-also}
 
@@ -79,8 +87,8 @@ The drivers at Ashvapada say that a caravan of three wagons belonging to a cloth
 - [[place-ludrapur|Ludrapur]]—the capital the host burned after it
 - [[lore-bloodfield|Blood-fields]]—what a _shorukshetra_ is, and why a thin one kills
 - [[place-marchroad|The march road]] · [[place-ashvapada|Ashvapada]] · [[affiliation-bhumipal|Bhumipal]]
-- [[scenario-lastwagonadv|The Last Wagon on the Banner Ground]]—a scenario set here
-- [[scenario-roadroundwall|The Road Round the Wall]]—a scenario set here
+- [[scenario-lastwagonadv|The Last Wagon on the Banner Ground]]{.show}—a scenario set here
+- [[scenario-roadroundwall|The Road Round the Wall]]{.show}—a scenario set here
 
 # The Truth of Lantustal {#truth .secret}
 

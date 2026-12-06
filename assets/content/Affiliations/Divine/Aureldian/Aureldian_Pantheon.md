@@ -35,6 +35,7 @@ data:
       Anda: >-
         The style used where a faith's apex is a woman who holds the office of an art—wisdom, life, death, flowers.
   seat: null
+  range: [aureldirgn]
   population: {actual: null}
   economy: []
   lore: []
@@ -46,7 +47,7 @@ sohl: {system: {commonSkills: []}}
 
 **Pronunciation:** _Aw-REL-dee-ahn_
 
-The Aureldian pantheon is the dominant pantheon in the western part of the [[place-ankrscntnnt|Ankaris Continent]], worshipped in various forms across the [[affiliation-vylarinmpr|Vilérian Empire]], the [[place-provenzrgn|Provénzia Region]], the [[place-tarvenirgn|Tarvénia Region]], [[place-helionis|Helionis]], [[affiliation-cnfdrtntrzlnstts|Taruzel]], [[place-elavendre|Élavendre]], [[place-eilwith|Eilwìth]], and the [[place-byzariargn|Bizaria Region]], with a secondary presence in the port cities of [[affiliation-kalihara|Kalihara]]. The pantheon comprises twelve deities, each held to govern a fundamental aspect of existence and honored through a distinct primary faith.
+The Aureldian pantheon is the dominant pantheon in the western part of the [[place-ankrscntnnt|Ankaris Continent]], worshipped in various forms across the [[affiliation-vylarinmpr|Vilérian Empire]], the [[place-provenzrgn|Provénzia Region]], the [[place-tarvenirgn|Tarvénia Region]], [[place-helionis|Helionis]], [[affiliation-cnfdrtntrzlnstts|Taruzel]], [[place-elavendre|Élavendre]], [[place-eilwith|Eilwìth]], and the [[place-byzariargn|Bizaria Region]], where the [[affiliation-eastrnrite|Eastern Rite]] keeps it, with a secondary presence in the port cities of [[affiliation-kalihara|Kalihara]]. The pantheon comprises twelve deities, each held to govern a fundamental aspect of existence and honored through a distinct primary faith.
 
 ## The Twelve
 
@@ -86,3 +87,7 @@ The resulting schism produced two bitterly opposed faiths, each considering the 
     : A mailed fist enclosed in black flames.
 
 The enmity between Sacred Forge and Black Flame runs deep. Each claims to represent Ústaron's true will, and their conflict has shaped the religious and political landscape of western Ankaris for centuries. See [[lore-ustaranschism|the Ústaran Schism]] for how the break came about and why it did not heal.
+
+## Politics {#present}
+
+The Twelve have no common hierarchy, and the pantheon acts in the world only through its separate faiths. [[affiliation-ardavon|The Faith of Árdavon]] and the Sacred Forge are the two most powerful priesthoods in the Aureldian lands, and they stand allied against the Black Flame, which is hunted across most of western Ankaris and is a power in Viléria, where the next accession is its question. On [[place-eilwith|Eilwìth]] the [[affiliation-justbladeordr|Order of the Just Blade]] of the Faith of Árdavon serves as the army of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]], and in the [[affiliation-repblcndrth|Republic of Ondareth]] the Black Flame carries great influence, because the magistracies that would suppress it are for sale. An accusation of Black Flame sympathies remains a potent political weapon in the Aureldian courts.

@@ -55,7 +55,6 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-thyrenae
       population: {actual: 950}
       market: local
       notes: "Sowing Plain. A grain village on the valley floor of Thirenae."
@@ -65,7 +64,6 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-thyrenae
       population: {actual: 880}
       market: local
       notes: "Vintage Place. A village of vineyards in the valleys of Thirenae, which sells its wine in the town's market."
@@ -75,7 +73,6 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: affiliation-thyrenae
       population: {actual: 610}
       market: local
       notes: "Spring Hill. A village of olive and grain terraces around a spring in the hills of Thirenae."
@@ -85,7 +82,6 @@ data:
       type: village
       fortification: palisade
       stronghold: null
-      holder: affiliation-thyrenae
       population: {actual: 540}
       market: local
       notes: "Stone Place. A palisaded village of barley terraces and goats beside Ghalirea, whose men work the copper galleries."
@@ -95,7 +91,6 @@ data:
       type: village
       fortification: palisade
       stronghold: null
-      holder: affiliation-thyrenae
       population: {actual: 430}
       market: local
       notes: "Fire Place. A palisaded village of charcoal-burners on the beech and oak slopes near Khasidon, whose charcoal feeds the iron furnaces."
@@ -105,7 +100,6 @@ data:
       type: hamlet
       fortification: minimal
       stronghold: null
-      holder: affiliation-thyrenae
       population: {actual: 40}
       market: subsistence
       notes: "Storm Hill. A hamlet of goatherds on the scree above the caravan road to Ussarea."
@@ -132,13 +126,16 @@ Patron deity
 Government
 : philosophical council of senior scholars and patrician families
 
+Arsir
+: [[being-kmthsagrnds|Kumethis Agóranides]]
+
 ## Who Decides
 
 Power in Thirenae follows a reputation for learning before it follows money. A philosophical council governs the city-state, drawn from the senior scholars of the great academies and from the heads of its oldest patrician families, who have endowed chairs of philosophy, funded libraries and patronized research for generations. The most influential citizens are the most respected thinkers, and they are not always the wealthiest.
 
 A steward who keeps the accounts of a Thirenean gymnasium, asked why his master pays for the benches and the lecturers' fees out of his own purse, answers: "Because a ghimarir who gives the town a good teacher is remembered at the council table, and one who gives it a banquet is remembered by the caterer." The office is an honor that costs the holder money, and in Thirenae the honor is worth it.
 
-The council works inside the constitutional forms all seven city-states keep: a sovereign assembly, a council chosen by lot, audited magistrates, an elected strátimor and an arsir who gives the year his name. [[affiliation-ctysttshlns|City-States of Helionis]] sets them out.
+The council works inside the constitutional forms all seven city-states keep: a sovereign assembly, a council chosen by lot, audited magistrates, an elected strátimor and an arsir who gives the year his name. [[affiliation-ctysttshlns|City-States of Helionis]] sets them out. This year's arsir is [[being-kmthsagrnds|Kumethis Agóranides]], a senior scholar of the council, who guards the line between arcane theory and practice.
 
 A student from abroad who stays on to study is a metic: taxed, liable to the levy, with no vote and no right to own land. A person can earn the most prestigious education in the west and never vote in the city-state that gave it.
 

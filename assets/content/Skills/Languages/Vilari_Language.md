@@ -9325,11 +9325,10 @@ data:
     - {name: Revothar Baremzator, tongue: vylari}
     - {name: The Order, tongue: translation}
     - {name: The Arcane Order, tongue: translation}
-    - {name: Kosthemoi, tongue: vylari}
-    - {name: Galethoi, tongue: vylari}
-    - {name: Thermoi, tongue: vylari}
-    - {name: Marendoi, tongue: vylari}
-    - {name: Holmarendoi, tongue: vylari}
+    - {name: Kosthemos, tongue: vylari}
+    - {name: Galethos, tongue: vylari}
+    - {name: Therman, tongue: vylari}
+    - {name: Holmarendos, tongue: vylari}
     - {name: Zetmarendos, tongue: vylari}
     - {name: Thiruthriman, tongue: vylari}
     - {name: Antelen, tongue: vylari}
@@ -9725,7 +9724,6 @@ data:
     - {name: Viléria Region, tongue: translation}
     - {name: Vilérian Empire, tongue: translation}
     - {name: Orzas, tongue: vylari}
-    - {name: Consort of the Orzas, tongue: translation}
     - {name: Tavos, tongue: vylari}
     - {name: Vornos, tongue: vylari}
     - {name: Lusos, tongue: vylari}
@@ -9852,7 +9850,6 @@ data:
     - {name: The Thizaron, tongue: vylari}
     - {name: The Six Ways, tongue: translation}
     - {name: The Vilérian Scribal Guild, tongue: translation}
-    - {name: Vessel, tongue: translation}
     - {name: Viléria Adventurer's Guide, tongue: translation}
     - {name: Vilérian Coinage, tongue: translation}
     - {name: Vilérian Currency, tongue: translation}
@@ -10076,6 +10073,7 @@ data:
     - {name: Sirethara, tongue: vylari, built: ["sireth-", "-ara"], gloss: river town}
     - {name: Kedrelara, tongue: vylari, built: ["kedrel-", "-ara"], gloss: wool town}
     - {name: Komrelenna, tongue: vylari, built: ["komrel-", "-enna"], gloss: villa estate}
+    - {name: Kalmethenna, tongue: vylari, built: ["kalmeth-", "-enna"], gloss: estate village}
     - {name: Nebralenna, tongue: vylari, built: ["nebral-", "-enna"], gloss: valley village}
     - {name: Gulmenna, tongue: vylari, built: ["gulm-", "-enna"], gloss: horse village}
     - {name: Thorgilenna, tongue: vylari, built: ["thorgil-", "-enna"], gloss: tower village}

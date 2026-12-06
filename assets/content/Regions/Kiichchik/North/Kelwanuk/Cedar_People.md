@@ -73,7 +73,7 @@ data:
   economy: []
   lore: [kelwanukclt]
   parents: []
-  relations: {redstncmpct: aligned}
+  relations: {redstncmpct: aligned, shuqash: rival, canoekin: rival}
   packFolder: kelwanuk
 sohl: {system: {commonSkills: [kelwanuklng]}}
 
@@ -147,6 +147,14 @@ The faith of the houses, the [[lore-nakpulalas|Meeting]], has its own page.
 ## Trade
 
 The coast trades with itself first: grease, dried salmon, cedar boxes, blankets and canoes move between the houses, and most of it changes hands at feasts. To the south the Cedar People trade along the coast with the [[affiliation-shuqash|Shell-Bead People]], whom they court for their shell money and raid for slaves, and neither side forgets either. In summer their traders cross the mountain passes to the [[affiliation-tenlaya|Grass People]] and the [[affiliation-teyumi|Turquoise People]], and through the Turquoise People a few southern goods reach the coast: a macaw feather on a dancer's mask is something a chief shows his guests. The passes close in winter. To the north, beyond the last villages, the [[affiliation-tikupilarit|Ice-Edge People]] trade ivory and the furs of animals unknown farther south for cedar boxes and grease.
+
+## Current Situation {#present}
+
+The first seat of the coast is contested. The [[affiliation-eaglehouse|Eagle House]] of [[place-tsilkasis|Tsilkasis]] holds it while its gifts are the greatest on the coast, and the [[affiliation-bearhouse|Bear House]] of [[place-lamekis|Bear Beach]] has given two feasts in four years that the Eagle House has not answered and gives a third this winter. If the Eagle House cannot answer, the next feast of the coast seats the Bear House first and the first seat, which calls the feast that decides war, goes with it. The northern houses hold that beads paid to keep raiders away are a price and not wealth, and the Bear House answers that every copper on the coast was paid for by someone. The Orca House frees slaves at its feasts and calls each one a gift, and guests who refuse the gift leave its giver unanswered. The Thunderbird House, which sat first before the Eagle House climbed past it, builds the war canoes and sells them to each rival in turn. At the compact the coast's seat can promise only what the first seat agreed before the delegate left, and the Turquoise People's delegates have put to it the question of what the Cedar People do if the [[affiliation-shuqash|Shell-Bead People]] smoke the compact's pipe, which no one on the coast has answered.
+
+## History {#history}
+
+The houses descend from the beings who came down to the empty beaches after the Great Water, and the Thunderbird House sat first on the coast for longer than anyone can count. The Eagle House climbed past it four generations of chiefs ago. In the rivalry between the first Lukwahakwa of the Eagle House and Kwemulkita of the Orca House, the Eagle House killed twelve slaves at a feast and the Orca House answered with twenty, until the first Kalunukwas, the Orca House's Keeper of the Count, refused to count the dead and ended the killing feasts. The coast has emptied two chiefs' floors in living memory. The Bear House of Bear Beach has given two feasts in four years that the Eagle House has not answered.
 
 ## See Also {#see-also}
 

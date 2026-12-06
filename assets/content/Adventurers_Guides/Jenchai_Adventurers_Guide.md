@@ -35,12 +35,16 @@ The [[affiliation-jenchaiempr|Jenchai Empire]] is a realm in which the title is 
 The eight domains are the great lords' own. Their castle towns and the capital are the only towns:
 
 ```sql
-WITH RECURSIVE jenchai(place) AS (
+WITH RECURSIVE edges(parent, place) AS (
+  SELECT unnest(n.data.parents), n.address.canonical
+  FROM notes n
+),
+jenchai(place) AS (
   SELECT 'thalorna-note-place-jenchairgn'
   UNION
-  SELECT n.address.canonical
-  FROM notes n, jenchai r
-  WHERE list_contains(n.data.parents, r.place)
+  SELECT e.place
+  FROM edges e
+  JOIN jenchai r ON e.parent = r.place
 )
 SELECT address.slug AS _ref,
        name.full AS "Town",
@@ -88,7 +92,7 @@ This is the year the Nine are waiting on one act, and you have arrived in the mi
 - **The loyalists** are Hojujai, held for a boy of fourteen by his mother [[being-reweihojujai|Hojujai Rewei]], and Muwojai. They want the office for the Hojujai heir when he comes of age, or for nobody.
 - **[The Independents]{.name data-type="affiliation"}** are Wojai, Zenjai, Wejai and Tsuijai. Each has its own price. If Zenjai or Wojai joins either bloc, the balance of the Nine ends, so both blocs are bidding for them now, and each bid names a price.
 
-If you carry a letter, a count of rice or an answer between these houses, you carry part of the realm. The campaign frame [[scenario-vcntbld|The Vacant Blade]] runs the whole of it.
+If you carry a letter, a count of rice or an answer between these houses, you carry part of the realm. The campaign frame [[scenario-vcntbld|The Vacant Blade]]{.show} runs the whole of it.
 
 :::secret {title="What the Sealed Letter asks"}
 The letter withholds the office and asks Henzo for more silver toward the court's budget, and it names no price at which the office would follow. It is Weileng's way of deferring: while the office stays unconferred, both blocs need him.
@@ -141,9 +145,9 @@ You arrive most naturally by sea, at one of the strait's two busy harbors or at 
 
 Three adventures begin in the contest and can be run alone or in any order:
 
-- [[scenario-ltrforhawu|A Letter for Hawu]]: a sealed letter from the throne must cross Muwojai's ferry and reach the lord who petitioned for the office, and two houses have asked for a hand in how it travels.
-- [[scenario-rcbfrsnw|Rice Before the Snow]]: the cold north will put its spears behind whichever bloc feeds it, and both blocs are bidding in rice they do not have.
-- [[scenario-prfctrdhll|The Prefect in the Red Hall]]: a Tantsou prefect is a guest of Rinjai's raiders, and the court, the Strait and the mainland each want him.
+- [[scenario-ltrforhawu|A Letter for Hawu]]{.show}: a sealed letter from the throne must cross Muwojai's ferry and reach the lord who petitioned for the office, and two houses have asked for a hand in how it travels.
+- [[scenario-rcbfrsnw|Rice Before the Snow]]{.show}: the cold north will put its spears behind whichever bloc feeds it, and both blocs are bidding in rice they do not have.
+- [[scenario-prfctrdhll|The Prefect in the Red Hall]]{.show}: a Tantsou prefect is a guest of Rinjai's raiders, and the court, the Strait and the mainland each want him.
 
 A campaign among all of it runs on The Vacant Blade, the winter from the first frost to the Dawn Rite on Zojai at the New Year. The sites the contest touches have their own hooks: The Zuju Ferry, [[place-tsaimustrng|The Court Strongroom at Tsaimu]], [[place-zijaiobsrvt|The Observatory of Zijai]], [[place-weworeefs|The Wewo Reefs]], [[place-tsaigenfrg|The Forge of Tsaigen]] and [[place-zojaishrn|The Summit Shrine of Zojai]], with [[miscgear-dwnrtbll|The Bell of the Dawn Rite]] pawned in Yuwu.
 

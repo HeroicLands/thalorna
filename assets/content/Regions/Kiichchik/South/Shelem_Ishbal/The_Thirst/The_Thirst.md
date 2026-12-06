@@ -51,7 +51,7 @@ Thirst kills most, and the rest is the desert's ordinary cruelty at a greater sc
 
 The death-walkers of the gate hold that the things walking on the plains are souls of the waste's dead, lost below and still trying to finish the crossing. The returners do not argue the point. They say only that the walkers do not come nearer if a party keeps walking, and come nearer if it stops.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 The Thirst quarrels over its springs. A party crosses it from spring to spring, the springs lie a week apart, and their places are kept in the returners' cords. The gate of [[place-xelemchalix|Shelem Ch'alish]] holds the accounts it knotted when each returner came back, and shares them only with the worthy and the desperate. The returners hold that what they found is theirs to sell, and sell their springs to parties in the gate's court for whatever a party will pay. Some springs run sweet, some poison and some are not where the last party found them, so every account sold is a quarrel waiting for the party that bought it to come back. The death-walkers of the gate quarrel with the returners as well: the death-walkers hold that the walkers on the plains are souls owed a recital, and the returners hold that a party owes them nothing but to keep moving.
 
@@ -89,5 +89,5 @@ The Thirst quarrels over its springs. A party crosses it from spring to spring, 
 [[place-longwinter|The Long Winter]]
 : the frozen south beyond it
 
-[[scenario-namesouthgate|A Name at the South Gate]]
+[[scenario-namesouthgate|A Name at the South Gate]]{.show}
 : a scenario set here

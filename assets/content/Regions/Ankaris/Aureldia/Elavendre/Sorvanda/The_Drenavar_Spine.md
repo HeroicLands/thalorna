@@ -112,11 +112,11 @@ The crown of Élavendre has recognized Áelendan sovereignty over the Drenavar S
 [[place-graznmntns|The Grazian Mountains]]
 : A separate, far-eastern range between Vedyara and Khazrin (no relation to the Drenavar despite occasional Tellumi folk-confusion)
 
-[[scenario-sngwrttnnwx|A Song Written in Wax]]
+[[scenario-sngwrttnnwx|A Song Written in Wax]]{.show}
 : a scenario set here
 
-[[scenario-rpctfrmblw|The Rope Cut from Below]]
+[[scenario-rpctfrmblw|The Rope Cut from Below]]{.show}
 : a scenario set here
 
-[[scenario-smmrpsttrln|The Summer Past the Tree Line]]
+[[scenario-smmrpsttrln|The Summer Past the Tree Line]]{.show}
 : a scenario set here

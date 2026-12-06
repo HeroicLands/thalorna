@@ -4,7 +4,7 @@ name: {full: The Tribute After the Drive}
 type: scenario
 subType: adventure
 description: "The Marches clans' tribute to Bethua is late, a Dorumbe clan says Bethuan riders have already seized its share, the frontier posts say no patrol crossed, and the elders' circle at Dorumbe Camp is close to calling the tribute paid."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [sehela, dorumbecamp, thumbelcamp, longwells, marchesroad, khuqetzalu]

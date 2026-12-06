@@ -42,7 +42,7 @@ Jalteza Malvotis is a 43-year-old woman who stands 5'7" tall and is of medium bu
 
 Jalteza Malvotis is the Admiral of the [[affiliation-kngdmprvnz|Kingdom of Provénzia]]. She commands [[affiliation-crownships|the crown's ships]] and the coasts they guard, and she keeps her flag at [[place-valarencity|Válaren City]], the great southern port that lives wholly on the sea. She came up through the ships of a Válaren merchant house, took a crown command in the years after the last blockade of the city, and was made Admiral by [[being-kralenldrvn|Kralen Lédravren]] in his first years. She holds a knight's fee for it.
 
-Válaren has never been taken by assault, and a blockade is the one thing it fears. The last one held the roads and the water for a quarter of a year, and the damage to the city's standing outlasted it by a generation ([[scenario-siegevalrn|The Siege of Válaren]]). Jalteza means it never to happen again, and the crown has fewer ships than she needs to keep that promise.
+Válaren has never been taken by assault, and a blockade is the one thing it fears. The last one held the roads and the water for a quarter of a year, and the damage to the city's standing outlasted it by a generation ([[scenario-siegevalrn|The Siege of Válaren]]{.show}). Jalteza means it never to happen again, and the crown has fewer ships than she needs to keep that promise.
 
 ## Psyche
 

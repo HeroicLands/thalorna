@@ -39,29 +39,23 @@ data:
         title: Ritrija
         description: >-
           Born to the priestly tarona, keeper of rite and learning, without whose sanction no act of the sabhra is complete.
-      - level: 6
-        title: Sabhasadaka
-        description: >-
-          A seated member of the sabhra, sent by a constituent village at its turn or by a shrena holding a reserved seat, and answerable to those who sent him.
-      - level: 7
-        title: Sabhapavi
-        description: >-
-          The convening priest, who puts the sabhra's questions and declares what it has agreed. He presides and does not rule, and only the ordained may hold the office.
     offices:
       Sabhapavi: >-
-        The senior priest of the central temple, who convenes the sabhra, puts its questions and declares what it has agreed.
+        The senior priest of the central temple, who convenes the sabhra, puts its questions and declares what it has agreed. Held by a Ritrija.
       Smiritibhara: >-
-        The Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents, and recites them when the sabhra asks.
+        The Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents, and recites them when the sabhra asks. Held by a Ritrija.
       Koshadyoksha: >-
-        Superintendent of the temple treasury, answerable for the granary reserve, the endowments and the tithe rolls.
+        Superintendent of the temple treasury, answerable for the granary reserve, the endowments and the tithe rolls. Held by a Danhija or a Ritrija.
       Ganoka: >-
-        The reckoner, who fixes the ritual calendar, keeps the survey of the fields and computes each village's share of the water.
+        The reckoner, who fixes the ritual calendar, keeps the survey of the fields and computes each village's share of the water. Held by a Ritrija.
       Dutsa: >-
-        The envoy who carries the sabhra's word to a neighboring janpoda, to a patron court and to the Melka.
+        The envoy who carries the sabhra's word to a neighboring janpoda, to a patron court and to the Melka. Held by a Ritrija or a Sentija.
       Senoni: >-
-        Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends.
+        Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends. Held by a Sentija.
       Danurachorya: >-
-        Master of one of the four archery academies, holding its reserved seat on the sabhra. The four are seated together and answer together on any question of war.
+        Master of one of the four archery academies, holding its reserved seat on the sabhra. The four are seated together and answer together on any question of war. Held by a Sentija.
+      Sabhasadaka: >-
+        A seated member of the sabhra, sent by a constituent village at its turn or by a shrena holding a reserved seat, and answerable to those who sent him. Held by a Karmija or above.
   seat: danurkot
   population: {actual: 30000}
   territorial_population: {actual: 30000}
@@ -127,6 +121,22 @@ The janpoda is moderately wealthy by janpoda standards and not rich by a city's.
 Danurkot is defended far better than a janpoda of its size usually is. The four academies keep their own training-corps, which field eight hundred elite archers between them on short notice, and the villages can muster another two thousand fighting men of the Sentija households. The bow-fort stands on megalithic foundations that no siege technique short of sustained heavy magic will breach, and in extremity it shelters the whole janpoda.
 
 Danurkot has not been seriously threatened in three centuries. Its reputation is its first defense, since no neighboring kingdom wants to learn what eight hundred elite archers cost on their own ground, and every Danurkot engagement in recent memory has been fought by academy graduates serving abroad in the wars of patron kingdoms. The last threat was [[lore-hghlndwar|the Highland War]], about 415, stopped at [[place-sharamukha|Sharamukha]].
+
+## Current Situation {#present}
+
+The academies' patrons are the janpoda's income and its problem. Two of the three patron kingdoms are arming against each other, and academy graduates serve in both hosts. The four **Danuracharyas** answer together on any question of war and have not agreed, so the sabhra's foreign policy waits on a joint word that has not been given. The Hidden String has refused a patron kingdom's contract as dishonorable, and its master is the only judge of that. That kingdom's retainer feeds a good part of the janpoda's Sentija households.
+
+Within the janpoda the quarrel is older. A graduate takes Sentija prerogatives whatever his birth, and orthodox opinion finds this scandalous; a Karmija graduate who has bought land across the border in a patron kingdom finds the court will not register it. The sabhra holds that the academies would not be what they are without the custom.
+
+Danurkot has not been seriously threatened for three centuries, and its reputation does the work of its eight hundred archers.
+
+## History {#history}
+
+The bow-fort is older than anything that holds it. Its megalithic foundations are unmortared blocks no living mason can explain, older than the janpoda and perhaps than the language. The four academies were founded inside it about fifteen centuries ago, the High Draw the oldest, whose own account places its foundation in the dim past ([[lore-hghlndfndn|the Highland Foundations]]). The bow came into the janpoda's name after the academies did.
+
+About 415 the mountain kingdom of Daunapur, one of the small kingdoms that stood patron to Danurkot, marched on Suvargeri with Danurkot graduates in its missile companies. The four masters did what no master had done before and recalled every graduate in Daunapur's service, ruling that a graduate's prerogatives do not stretch to shooting at a neighbor the janpoda has no quarrel with. Most came home and rode with Bharyastan's four hundred horse to the gorge-mouth of Sharamukha, where the host was stopped. The names of the graduates who stayed with Daunapur were struck from the rolls and stay struck, and the Festival of the Returning was first kept for those who answered the recall ([[lore-hghlndwar|the Highland War]]).
+
+About 525 small mountain kingdoms became patrons of Danurkot on the terms the age set, protection for retainers and not conquest ([[lore-agepatrons|the Age of Patrons]]).
 
 ## Relations
 

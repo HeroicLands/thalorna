@@ -26,53 +26,42 @@ data:
         title: Water-Marked
         lore: childfaithrnk
         description: >-
-          Consecrated at birth with water on the lips and counted among the faithful, but not yet of an age to give blood or keep the fasts.
+          Consecrated at birth with water on the lips and counted among the faithful. From the age the calendar sets, pierces tongue or earlobe on the days it appoints and keeps its prohibitions without holding office in the temple, and may bind himself beyond what it requires—a captive dedicated in advance, a pilgrimage undertaken, a season of autosacrifice vowed.
       - level: 2
-        title: Blood-Giver
-        description: >-
-          The lay faithful, who pierce tongue or earlobe on the days the calendar appoints and keep its prohibitions without holding office in the temple.
-      - level: 3
-        title: Debt-Bearer
-        description: >-
-          Bound by a debt pledged beyond what the calendar requires—a captive dedicated in advance, a pilgrimage undertaken, a season of autosacrifice vowed.
-      - level: 4
         title: Tq'an'ik
         description: >-
           "Edge-Walker"—an initiate serving in the temples while learning the calendar, the sacred texts and the autosacrificial disciplines the priesthood demands of every member.
-      - level: 5
+      - level: 3
         title: Ch'alishbal
         description: >-
           "Sacred Servant"—an ordained priest, trained from childhood in mathematics, astronomy, writing and the reading of celestial signs, who keeps the daily rites and the codices.
-      - level: 6
-        title: Ch'alish
-        description: >-
-          "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor.
-      - level: 7
+      - level: 4
         title: Ch'alish Tq'an
         description: >-
           "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles and holds the calculations that predict when an age will end.
-      - level: 8
-        title: Presiding Ch'alish Tq'an
-        description: >-
-          The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession.
     offices:
       Ch'alish Ish'lan: >-
-        Keeper of the paths—head of the branch in a city-state, and the priest who answers for a causeway that has been allowed to fail.
+        Keeper of the paths—head of the branch in a city-state, and the priest who answers for a causeway that has been allowed to fail. Held by a Ch'alishbal.
       Warden of the White Roads: >-
-        Holds a named stretch of causeway, its surface, its drainage and the shrines along it, and reports its condition each season.
+        Holds a named stretch of causeway, its surface, its drainage and the shrines along it, and reports its condition each season. Held by a Ch'alishbal.
       Road Shrine Keeper: >-
-        Resident priest of a single shrine: records travelers, gives refreshment, watches the road, and is a living node of the message network.
+        Resident priest of a single shrine: records travelers, gives refreshment, watches the road, and is a living node of the message network. Held by a Ch'alishbal.
       Master of the Blessing: >-
-        Performs the Ish'lan Tsoqol over assembling caravans, anointing travelers and issuing charms cut with the god's glyph.
+        Performs the Ish'lan Tsoqol over assembling caravans, anointing travelers and issuing charms cut with the god's glyph. Held by a Ch'alishbal.
       Master of Runners: >-
-        Trains and posts the relay runners, and holds the schedule by which a message crosses the continent.
-      Keeper of the Traveller Rolls: >-
-        Consolidates the shrine registers into the branch's record of who moved, when, and carrying what.
+        Trains and posts the relay runners, and holds the schedule by which a message crosses the continent. Held by a Ch'alishbal.
+      Keeper of the Traveler Rolls: >-
+        Consolidates the shrine registers into the branch's record of who moved, when, and carrying what. Held by a Ch'alishbal.
       Master of the Fair: >-
-        Convenes the trading festivals, fixes their peace, and adjudicates the disputes that arise under it.
+        Convenes the trading festivals, fixes their peace, and adjudicates the disputes that arise under it. Held by a Ch'alishbal.
       Reckoner of Distances: >-
-        Holds the measured lengths and stages between cities, worked with the astronomers, on which every itinerary and toll is based.
+        Holds the measured lengths and stages between cities, worked with the astronomers, on which every itinerary and toll is based. Held by a Ch'alishbal.
+      Ch'alish: >-
+        "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
+      Presiding Ch'alish Tq'an: >-
+        The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
   seat: null
+  range: [centralkiichchik, southkiichchik]
   population: {actual: null}
   economy: []
   lore: [xilanixlandty]
@@ -100,7 +89,7 @@ Blood is given lightly and often—a thumb at a shrine, a few drops at a crossro
 
 The priesthood is unique in being partially distributed and mobile. Road shrines dot the white roads, each maintaining a resident priest who records travelers, provides refreshment, monitors the road for damage, and is a living node in the information network. A **Road Shrine Keeper** may go a season without seeing another priest of his own branch, and the office is given to men of settled temperament; conversely, the runners and caravan chaplains are almost never in one place, and the branch's internal life is conducted largely by message.
 
-That message network is the branch's real asset. Reports move from shrine to shrine by relay and are consolidated by the **Keeper of the Traveller Rolls**, so that the priesthood in any large city knows, within days, which roads are cut, which cities are mustering and what is moving on the causeways. Kings pay for portions of this and never for all of it. The branch's standing rule is that the roads belong to the god and the information belongs to the roads, which is understood on all sides to mean it sells to everyone.
+That message network is the branch's real asset. Reports move from shrine to shrine by relay and are consolidated by the **Keeper of the Traveler Rolls**, so that the priesthood in any large city knows, within days, which roads are cut, which cities are mustering and what is moving on the causeways. Kings pay for portions of this and never for all of it. The branch's standing rule is that the roads belong to the god and the information belongs to the roads, which is understood on all sides to mean it sells to everyone.
 
 Because their priests cross borders continually, the road priests are the tradition's habitual mediators. A dispute between two city-states is commonly opened by a Ch'alish Ish'lan, since he can be received in both without either conceding precedence, and the branch has grown practiced at carrying terms it has no authority to set.
 
@@ -115,3 +104,7 @@ The branch is [[affiliation-kanixhakan|K'anish Ha'kan]]'s carrier: the cacao tra
 With [[affiliation-piqalkulqat|P'iqal Kul'qat]] the relationship is one of dependence and complaint. The builder-priests raise and repair the causeways; the road priests must live with what is built and are forever reporting drainage that does not drain. Allocation of masons between new work and road repair is a standing annual quarrel in every city-state.
 
 Toward [[affiliation-tzuqilixbal|Ts'uqil Ish'bal]] the branch has an unusual and somber duty: a traveler who dies on the road is the shrine keeper's charge, and the keeper must perform what he can of the recitation until the Ish'bal'ob can be fetched. The death-walkers have taught an abbreviated form to every road priest for exactly this, and the fact that they were willing to share it at all is the strongest evidence of how highly they rate the road.
+
+## The Present {#present}
+
+The road priests carry the slow post of [[affiliation-chumishlan|the Speaking Road]] from shrine to shrine for anyone who pays, and the sun's branch holds the fast net beside it. The two nets are one body with two masters, and the road priests guard their open post against every attempt to close it. Where a Ts'enmah of [[affiliation-neokbaate|Ne'ok Ba'ate]] tries to run messengers of his own, the road shrines are where the attempt is noticed first.

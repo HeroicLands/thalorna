@@ -3,6 +3,7 @@ shortcode: brldsldsnsblsng
 name: {full: Brildselda Sun-Blessed, given: Brildselda, en: [Sun-Blessed]}
 type: being
 subType: character
+description: "A priest of Frodvin born under a solar eclipse, who climbs Frodfjall to heal a land blighted by war."
 tags: [paragon, heroes-of-asguard, clergy]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, frodvin: {rank: 3}}
   gender: female
   species: humanflk
-  born: 686.256
+  born: unknown
   height: 5' 9"
   weight: 196 lbs
   frame: massive

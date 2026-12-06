@@ -26,9 +26,9 @@ Tasiran Zattuni is 58 years old, a weathered man with brown eyes, grizzled hair 
 
 # Dossier {#dossier}
 
-Tasiran is First of the [[affiliation-cnclhtsl|Council of Hitusel]], chosen four springs running by the boat- and pit-owning households of [[place-hitusel|Hitusel]]. His family owns six boats, more than any other household in the village. That gives him much to lose when the catch sells poorly and many relatives to offend when the council settles a quarrel over beach space.
+Tasiran is First of the [[affiliation-cnclhtsl|Council of Hitusel]], chosen four springs running by the boat- and pit-owning households of [[place-hitusel|Hitusel]]. His family owns six boats, more than any other household in the town. That gives him much to lose when the catch sells poorly and many relatives to offend when the council settles a quarrel over beach space.
 
-He keeps the council’s chest and speaks for the village to [[place-sazumun2|Sazumun]]’s buyers and tax collectors. The householders decide together; the Keeper of the Strand allots the beach and drying racks and maintains the reef marks. Tasiran cannot offer a stranger the channel as a private favor.
+He keeps the council’s chest and speaks for the town to [[place-sazumun2|Sazumun]]’s buyers and tax collectors. The householders decide together; the Keeper of the Strand allots the beach and drying racks and maintains the reef marks. Tasiran cannot offer a stranger the channel as a private favor.
 
 A Sazumun boat passes the reef at night without a Hitusel pilot and returns whole. He wants to find who showed it the channel before accusation divides the households whose taxes and trade he negotiates together.
 
@@ -36,7 +36,7 @@ A Sazumun boat passes the reef at night without a Hitusel pilot and returns whol
 
 **The boats.** His household’s boats make the council’s decisions part of his daily livelihood. A lost net, a damaged rack and a disputed share arrive at the same beach where his own crews unload.
 
-**The chest.** Four spring elections entrust him with the village’s common dealings. He keeps the collectors facing the council’s chest rather than bargaining with each household separately.
+**The chest.** Four spring elections entrust him with the town’s common dealings. He keeps the collectors facing the council’s chest rather than bargaining with each household separately.
 
 **The pits.** [[being-dpmnjkdn|Dapuman Jakuduni]] sits for the tanning pits but speaks seldom. His failing hands and back, with no son or apprentice to succeed him, threaten a trade the boats also need for their leather jerkins.
 
@@ -44,7 +44,7 @@ A Sazumun boat passes the reef at night without a Hitusel pilot and returns whol
 
 ### Personality
 
-He hears a complaint through before asking for the other account. His slowness is deliberate; a quick answer is difficult to take back in a village that meets on the same beach.
+He hears a complaint through before asking for the other account. His slowness is deliberate; a quick answer is difficult to take back in a town that meets on the same beach.
 
 ### Motivation
 

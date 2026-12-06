@@ -68,5 +68,5 @@ Bruthena is a royal town. The castle is the seat of the Warden of the Towers, th
 [[place-ronetho|Ornetho]]
 : the city at the head of the watchtower chain
 
-[[scenario-whlhrthbrns|While the Hearth Burns]]
+[[scenario-whlhrthbrns|While the Hearth Burns]]{.show}
 : the campaign frame: the season before the next High King is elected

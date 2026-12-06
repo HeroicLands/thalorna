@@ -70,6 +70,6 @@ She is a citizen of [[affiliation-calypsa|Kalipsa]] employed as the Order’s fa
 
 ## Plot Hooks
 
-1. Marvinda hires a party to take a copy at low water: [[scenario-oldmoleface|Before the Stone Is Covered]].
+1. Marvinda hires a party to take a copy at low water: [[scenario-oldmoleface|Before the Stone Is Covered]]{.show}.
 2. She needs a second drawing from a different angle to distinguish the carving from a crack.
 3. She pays for a copy carried dry and intact to a ship’s master, with its source and orientation recorded.

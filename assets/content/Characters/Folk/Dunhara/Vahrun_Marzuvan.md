@@ -94,7 +94,7 @@ The Council of Elders that denounced him.
 
 ## Plot Hooks
 
-1. **The fence's commission.** A fence in Qarvelakhend pays a party to bring the iron crown out of the tower. A rival thief went south first and did not come back ([[scenario-irncrwnstrm|What Walks Above the Pale Floor]]).
+1. **The fence's commission.** A fence in Qarvelakhend pays a party to bring the iron crown out of the tower. A rival thief went south first and did not come back ([[scenario-irncrwnstrm|What Walks Above the Pale Floor]]{.show}).
 2. **The pull of the storm.** Herders at the edge of the Floor tell of a voice in the storm, and of people who leave their camps at night and walk toward the tower. A sheikh wants a party to learn whose the voice is before more of his camp goes.
 3. **The Circle's question.** The Warrior's Circle asks a party to carry to the Stone of Ranaz whatever it learns on the Floor, because the Old Promise cannot be ruled on until someone knows what Vahrun has become.
 

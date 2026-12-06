@@ -4,7 +4,7 @@ name: {full: Ambarena Linakit, en: [Lady Ambarena Linakit]}
 type: being
 subType: npc
 description: An aging widow of minor noble standing who became enchanted with Fritia Manedes's playing.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Noblewoman
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [thalassos]
   affiliations: {}
   gender: female
   species: humanflk

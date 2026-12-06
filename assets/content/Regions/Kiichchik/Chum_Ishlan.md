@@ -28,31 +28,19 @@ data:
         title: Ch'umbal
         description: >-
           "Voice Bearer": a runner ordained into the service of Ts'en'ul Tq'an, who runs one stage of the fast net with a cord he cannot read and a spoken message he has learned by heart.
-      - level: 3
-        title: Keeper of the Way-Station
-        description: >-
-          Holds a way-station of the fast net, with at least two runners ready at every hour, and answers for every cord that enters and leaves it.
-      - level: 4
-        title: Reader of the Cords
-        description: >-
-          A priestly scribe of a dispatch hall, who unties the cords of the fast net, reads them, copies them and knots them again for the next stage.
-      - level: 5
-        title: Master of the Dispatch
-        description: >-
-          Holds the central dispatch at Kul'taq'an, decides which cords run first, and answers for the fast net to the Q'emul Tq'an.
     offices:
       Master of the Dispatch: >-
-        Holds the central dispatch at Kul'taq'an and the order of priority on every road, and presents to the Q'emul Tq'an what the cords carry.
+        Holds the central dispatch at Kul'taq'an and the order of priority on every road, and presents to the Q'emul Tq'an what the cords carry. Held by a Ch'umbal.
       Master of Runners: >-
-        A road priest of Shilan Ish'lan who chooses runners at the fairs, trains them and posts them to the way-stations, and holds the schedule by which a cord crosses the continent.
+        A road priest of Shilan Ish'lan who chooses runners at the fairs, trains them and posts them to the way-stations, and holds the schedule by which a cord crosses the continent. Held by a road priest of Shilan Ish'lan, not by a runner of any rung.
       Keeper of the Way-Station: >-
-        Holds one way-station of the fast net and its runners, and keeps the tally of cords in and out.
+        Holds one way-station of the fast net and its runners, and keeps the tally of cords in and out. Held by a Ch'umbal.
       Reader of the Cords: >-
-        Reads and recopies the fast net's cords in a dispatch hall, and is the only person on the Road who may untie one.
+        Reads and recopies the fast net's cords in a dispatch hall, and is the only person on the Road who may untie one. Held by a Ch'umbal who has learned to read the cords.
       Road Shrine Keeper: >-
-        The road priest of a single shrine, who takes the slow post from anyone who pays, knots or learns it, and hands it to the next traveler bound for the next shrine.
+        The road priest of a single shrine, who takes the slow post from anyone who pays, knots or learns it, and hands it to the next traveler bound for the next shrine. Held by a road priest of Shilan Ish'lan, not by a runner of any rung.
       Keeper of the Traveler Rolls: >-
-        Gathers the shrine registers and what the slow post carries into the road branch's rolls, and sells portions of them.
+        Gathers the shrine registers and what the slow post carries into the road branch's rolls, and sells portions of them. Held by a road priest of Shilan Ish'lan, not by a runner of any rung.
   seat: kultaqan
   population: {actual: null}
   economy: []
@@ -117,6 +105,10 @@ The Ts'enmah of [[affiliation-neokbaate|Ne'ok Ba'ate]] try from time to time to 
 - **Send by the fast net.** Only through a priest. A party in the service of a Presiding Ch'alish Tq'an or of a body of the hierarchy may have a cord run for it; a party without a patron cannot.
 - **Ask a station keeper the news.** A keeper knows which roads are cut and which runners came through in a hurry, and he is not forbidden to say so. What the cords said he does not know.
 - **Carry a cord beyond the end of the Road.** The dispatch pays travelers bound south of Q'aptel'ul Ne'ok to carry its cords to garrisons and expeditions where no runner goes, and a party that carries one comes back owed a favor by the priests of Kul'taq'an.
+
+## What It Wants Now {#present}
+
+The Road wants to keep its monopoly, and its neighbors try to break it. The Ts'enmah of [[affiliation-neokbaate|Ne'ok Ba'ate]] try from time to time to run messengers of their own, and the priesthood breaks each attempt. [[affiliation-riverhouses|The River Houses]] of Shelem keep canoe-men faster on the rivers than any runner and pay the Road's relay stations there, and the Road's law says no runner may be delayed while the landings say the Road is very far from Kul'taq'an. The sun's branch owns the runners once they are ordained, the road branch trains and posts them, and both remember it when they quarrel. Beyond [[place-qptlulneok|Q'aptel'ul Ne'ok]] the Road does not go, and south of it a message travels with whoever is brave enough to carry it, with no mandate and no law to protect him. The Road is thinnest at the edges of the realm: a message that reaches [[affiliation-kankul|K'ankul]] in two days takes five or six to the plateau's outpost towns. No Ts'enmah receives intelligence from the Road except through the priesthood's hands, so every rebellion and alliance in the continent is known to the Presiding Ch'alish Tq'an of Kul'taq'an before it is known to anyone it threatens.
 
 ## See Also {#see-also}
 

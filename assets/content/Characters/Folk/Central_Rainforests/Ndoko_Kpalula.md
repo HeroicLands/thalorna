@@ -4,7 +4,7 @@ name: {full: Ndoko Kpalula, en: [Red-Spear]}
 type: being
 subType: npc
 description: "The young war-leader of the Court, called Red-Spear for his painted spear, who says the Court should be led in the open."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

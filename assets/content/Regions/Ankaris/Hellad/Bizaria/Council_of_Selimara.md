@@ -4,7 +4,7 @@ name: {full: Council of Selímara}
 type: affiliation
 subType: polity
 description: "The governing council of the market town of Selímara on the inland roads of Bizaria."
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null
@@ -13,7 +13,7 @@ data:
   governance:
     model: council
     summary: >-
-      The governing council of the market town of Selímara.
+      The governing council of the market town of Selímara, which governs as a body.
     ranks:
       - level: 0
         title: Struck from the Roll
@@ -23,7 +23,8 @@ data:
         title: Resident
         description: >-
           Lives in Selímara under its council.
-    offices: {}
+    offices:
+      Councilor: "Member of the council, held by a Resident; the councilors govern the market town together, with no single head."
   seat: selimara
   population: {actual: null}
   territorial_population: {actual: 5000}
@@ -35,7 +36,7 @@ data:
 sohl: {system: {commonSkills: [byzarnlng]}}
 ---
 
-The **Council of Selímara** governs the market town of [[place-selimara|Selímara]] on the inland roads of [[place-byzariargn|Bizaria]].
+The **Council of Selímara** governs the market town of [[place-selimara|Selímara]] on the inland roads of [[place-byzariargn|Bizaria]]. Its councilors govern the town together, with no single head.
 
 ## History {#history}
 

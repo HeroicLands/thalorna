@@ -3,6 +3,7 @@ shortcode: devanurvasa
 name: {full: Devanur Vasavesha, en: [Maharava Devanur]}
 type: being
 subType: npc
+description: "Maharava of Bhumipal, who ruled from Sandyapur the crown of the single march road and was paid its escort money when it came in."
 tags: [administration]
 data:
   icon: icon-person
@@ -12,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [sandyapur]
-  affiliations: {bhumipal: {rank: 8}, vrnkpnthn: {rank: 1}}
+  affiliations: {bhumipal: {rank: 6}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "656.80"

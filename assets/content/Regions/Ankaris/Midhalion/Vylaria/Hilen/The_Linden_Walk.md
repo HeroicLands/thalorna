@@ -66,4 +66,4 @@ A green tunnel under braided linden limbs, the trunks on either side leaning in 
 **What the scholar wants.** Nothing in the walk is magic, and nothing in it answers the Arcane Order's question. A party that takes the scholar in brings him to trees, and the trees prove only that someone led them.
 
 > [!TIP]
-> The scholar is right and cannot prove it, and the forest court keeps the rope for deer and fines or flogs a trespasser. The bark-stripping, the retting hollow, the hollow tree as a store and the camp's leaving are this note's own account; a game master may change them.
+> The scholar is right and cannot prove it, and the forest court keeps the rope for deer and fines or flogs a trespasser. A game master may change the bark-stripping, the retting hollow, the hollow tree as a store and the camp's leaving.

@@ -4,7 +4,7 @@ name: {full: Kezvunena Nomismakit, en: [Advocate Kezvunena Nomismakit]}
 type: being
 subType: npc
 description: The most feared litigant in the Bizarian League's commercial courts, to whom Nomasáhr Paraklavos was apprenticed.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Advocate
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [kostaros]
   affiliations: {}
   gender: female
   species: humanflk

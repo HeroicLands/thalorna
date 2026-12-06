@@ -38,7 +38,7 @@ data:
             knowledge: named
           - place: place-southrnmrch
             how: >-
-              the southern caravan road becomes common territory under a lord the council commissions
+              the southern caravan road becomes common territory held by its village councils
             knowledge: named
           - place: place-northrnmrch
             how: >-
@@ -71,7 +71,7 @@ data:
         - whether the text read aloud at each session is the old copy, or a copy corrected since the council last read the original
 ---
 
-The chair of the [[affiliation-byzarianlg|League council]] opens each session by reading [[lore-heladcompact|the Compact]] aloud, and the clerks of the [Merchant Hall]{.name data-type="place/structure"} know the old text well enough to hear a clause go by that is not in it. The custom dates from the afternoon the Compact was sworn a second time.
+The chair of the [[affiliation-byzarianlg|League council]] opens each session by reading [[lore-heladcompact|the Compact]] aloud, and the clerks of the [[place-merchanthall|Merchant Hall of Krusteikhos]] know the old text well enough to hear a clause go by that is not in it. The custom dates from the afternoon the Compact was sworn a second time.
 
 ## The Garrisons
 
@@ -91,7 +91,7 @@ The chancery did not contest the oath. The Orzas's roll kept the province of Biz
 
 ## What the Oath Left
 
-- **The three marches**, the [[place-eastrnmrch|Eastern]], the [[place-southrnmrch|Southern]] and the [[place-northrnmrch|Northern]], each under a lord the council commissions and who answers to it for the paying and staffing of the garrison.
+- **The three marches**, the [[place-eastrnmrch|Eastern]], the [[place-southrnmrch|Southern]] and the [[place-northrnmrch|Northern]], the Eastern and Northern under lords the council commissions, who answer to it for the paying and staffing of the garrison, and the Southern held in common by its village councils.
 - **The League as it stands**, a confederation of five cities with a joint army and a common treasury.
 - **The custom** that the chair of the council reads the Compact aloud at each session's opening.
 - **The way-forts**, which the League pays and garrisons while imperial officers hold the passes in law.

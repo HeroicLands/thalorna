@@ -459,11 +459,11 @@ Kumetara stands 5'10" tall with a medium build. She has golden-toned skin, aubur
 
 # Dossier {#dossier}
 
-Kumetara was born into the [Pissakit family]{.name data-type="affiliation/lineage"} in the heavily forested regions of the [[affiliation-byzarianlg|Bizarian League]], in a village built literally within the forest itself. Her father, [Khodegahran Pissakit]{.name data-type="being/npc"}, was a respected woodcutter of modest renown, skilled but not ambitious. Her mother died when Kumetara was young, leaving her father to raise three children with only the forest for support. Where her brothers sought other livelihoods—one became a stonemason, the other a merchant—Kumetara showed early aptitude for woodcraft.
+Kumetara was born into the Pissakit family in the heavily forested regions of the [[affiliation-byzarianlg|Bizarian League]], in a village built literally within the forest itself. Her father, [Khodegahran Pissakit]{.name data-type="being/npc"}, was a respected woodcutter of modest renown, skilled but not ambitious. Her mother died when Kumetara was young, leaving her father to raise three children with only the forest for support. Where her brothers sought other livelihoods—one became a stonemason, the other a merchant—Kumetara showed early aptitude for woodcraft.
 
 Her father initially resisted teaching her, believing the work unsuitable for a woman. When she was fourteen, he fell from a tree and broke his leg. With no other option and no money for hired help, Kumetara took up his axe and worked the contracts herself. By the time her father healed, she had proven she could do the work as well as any man. Grudgingly, then with pride, her father became her mentor.
 
-Now thirty-four, Kumetara has established herself as a master of her craft. She specializes in the selective harvesting of timber—taking only mature trees and in patterns that sustain the forest rather than strip it. Her reputation for both skill and forestry wisdom has made her by builders, furniture makers, and increasingly by those concerned with preserving woodland resources. She maintains membership in [The Woodcutters' Guild of the Bizarian League]{.name data-type="affiliation/guild"} but often works independently on specialized contracts.
+Now thirty-four, Kumetara has established herself as a master of her craft. She specializes in the selective harvesting of timber—taking only mature trees and in patterns that sustain the forest rather than strip it. Her reputation for both skill and forestry wisdom has made her by builders, furniture makers, and increasingly by those concerned with preserving woodland resources. She maintains membership in the woodcutters' guild of the [[affiliation-byzarianlg|Bizarian League]] but often works independently on specialized contracts.
 
 ## Psyche
 
@@ -518,15 +518,15 @@ Risk of Burnout
 Master Carpenter [Eustrátiash Pimokhkar]{.name data-type="being/npc"}
 : A furniture maker who commissions Kumetara specifically for rare wood projects. He values her craftsmanship and has become a trusted colleague and occasional confidant.
 
-[The Architects' Collective of the Bizarian League]{.name data-type="affiliation"}
+Master builders
 : A group of builders committed to lasting construction. They seek Kumetara's timber for high-profile projects and trust her judgment on material selection.
 
-[The Monastery of Silent Waters]{.name data-type="affiliation"}
+A forest monastery of the [[affiliation-eastrnrite|Eastern Rite]]
 : A religious community in the forest that employs Kumetara to manage their woodlands sustainably while generating income. The head priest, **Father [[being-trokhazulpet|Trokhazul Petrikot]]**, shares her conservation philosophy.
 
 ### Enemies
 
-[The Logging Consortium of the Bizarian League]{.name data-type="affiliation/venture"}
+The logging merchants
 : A commercial enterprise that prioritizes profit over sustainability. Their operation manager, **Master Harvester [Zarránikos]{.name data-type="being/npc"}**, views Kumetara as an irritant and has attempted to undercut her contracts.
 
 Corrupt Guild Officials
@@ -540,7 +540,7 @@ Unscrupulous Competing Woodcutters
 The Woodcutters' Guild of the Bizarian League
 : Kumetara maintains membership and serves informally as an advocate for sustainable practices.
 
-[The Forest Stewards' Council]{.name data-type="affiliation"}
+Conservation-minded woodworkers
 : An informal association of woodworkers, builders, and conservationists dedicated to balancing timber harvesting with forest preservation.
 
 ## Plot Hooks

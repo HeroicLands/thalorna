@@ -35,5 +35,5 @@ Two kinds of raider want the fair's herds: Khazrin steppe bands from the north-e
 [[place-threeseas|The Three Seas]]
 : the far east of Amradad and its herding plain
 
-[[scenario-thrdpetition|The Third Petition]]
-: a scenario: a beaten clan asks the Warrior's Circle to hold Shadezan Kamruz to the Old Promise
+[[scenario-thrdpetition|The Third Petition]]{.show}
+: a scenario: a beaten clan asks the Warrior's Circle to hold [[being-shadznkmrz|Shadezan Kamruz]] to the Old Promise

@@ -19,6 +19,10 @@ Four days below [[place-ashstair|the Ash Stair]], past [[place-boilingground|the
 
 The gray is one body without a seam or a crack, swelling and hollowing in long, true, shallow runs, like a riverbed with the water gone from it. It is the only clean thing in the Ash Country. Ash will not lie on it. It falls on the Sill as it falls everywhere, and by the next breath of wind it has slid off the edges, so that the gray is bare when the drifts on either side are deeper than a man.
 
+## History {#history}
+
+Nobody names who laid the Sill. The returners' accounts tell every party to find it, and every party that can find it walks on it, because it is the only sure footing in the ash. The death-walkers of Ts'uqil Ish'bal add a warning about it to their recitation the night before a party leaves the gate.
+
 ## Walking It
 
 The returners' accounts tell every party to find the Sill, and every party that can find it walks on it. It is the only sure footing in the ash: no crust over a boiling pool, no sinkhole, no drift to bury a sleeper. It is faintly warm through a boot. A party that sheltered on it through an ash-storm came through unburied, standing in a mile-long trench of clean gray between two walls of drift.
@@ -30,6 +34,10 @@ Nothing marks it. Returners have swung axes at it, struck it with obsidian and s
 ## The Death-Walkers' Warning
 
 The death-walkers of [[affiliation-tzuqilixbal|Faith of Ts'uqil Ish'bal]], who recite the underworld to each party the night before it leaves the gate, add a warning about the Sill to their recitation. They hold that it is the roof of a road the dead walk below, and that its silence is the dead listening. They tell a party to say nothing on the Sill that it would not want carried down to [[place-chaltzumaq|Ch'al Ts'umaq]], and never to speak a companion's name there.
+
+## What Is There Now {#present}
+
+The returners' accounts tell every party to find the Sill, and every party that can find it walks on it, for ash will not lie on it and it is faintly warm through a boot. Footsteps make no sound on it, and its gray shows no scratch from axe, obsidian or fire. A factor of [[place-nepaxel|Ne' P'ashel]] holds a grant from the Q'aptelmah to whatever comes off it and pays by weight. The death-walkers of the gate warn each party to say nothing on the Sill that it would not want carried.
 
 ## Hooks {#hooks}
 

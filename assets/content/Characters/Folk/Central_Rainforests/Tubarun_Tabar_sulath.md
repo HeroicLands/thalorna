@@ -6,7 +6,6 @@ subType: npc
 description: "Elder of the house of the pouring of the deep water and Master of Works of Magar-thubád Hold, who keeps the water-line, the cistern and the channels of the gardens at the gate."
 tags: []
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [artisan, scholar]

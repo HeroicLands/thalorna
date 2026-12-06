@@ -13,7 +13,7 @@ data:
   lore: []
   culture: okharinclt
   homes: [khamundavlg]
-  affiliations: {khamundatrb: {rank: 5, office: Chieftain}, okharis: {rank: 3}}
+  affiliations: {khamundatrb: {rank: 4, office: Chieftain}, okharis: {rank: 3}}
   gender: female
   species: humanflk
   born: "676.30"

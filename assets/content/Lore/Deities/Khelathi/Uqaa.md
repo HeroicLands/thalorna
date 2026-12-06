@@ -3,7 +3,7 @@ shortcode: uqaadty
 name: {full: Uqa'a}
 type: lore
 subType: deity
-tags: [draft]
+tags: []
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---
 

@@ -73,7 +73,7 @@ The teamsters of [[place-chrysamar|Krisamar]] and the other eastern towns treat 
 
 The beginnings of the confederation are not recorded, and the teamsters who tell its tale begin with the refusal. [[being-orshkrnlkt|Órashkar Naulakit]], a teamster of Krisamar, was asked for tribute and refused, and the brigands have hunted his loads since. The feud has made the eastern routes steadily more dangerous for his shipments.
 
-In the same years a spirit began to hunt the wood. The [[being-shdwstlk|Shadowstalker]] of Ravenswood kills brigands: a sentry here and a straggler there, never two in a night, and never a caravan or a teamster. Bands that have lost men to it have left the wood for the hills. The teamsters say it is the spirit of a driver the brigands murdered on the road, hunting his murderers' band to the last man. The brigands say nothing about it at all.
+In the same years a spirit began to hunt the wood. The [[being-shdwstlk|Shadowstalker]] of Ravenswood kills brigands: a sentry here and a straggler there, never two in a night, and the teamsters who cross the wood say it has not touched them. Bands that have lost men to it have left the wood for the hills. The teamsters say it is the spirit of a driver the brigands murdered on the road, hunting his murderers' band to the last man. The brigands say nothing about it at all.
 
 ## Relations
 
@@ -109,7 +109,7 @@ The brigands did not take the House Valdris convoy, and they did not see where i
 ## Hooks {#hooks}
 
 - **The tribute.** A merchant hires a party to drive or guard a load through Ravenswood. The brigands will stop it at the wood's edge, and the sum is double if Órashkar's mark is on the wagons. The party can pay, go round by the hills, or fight a camp whose sentries are nervous and whose fire never goes out.
-- **Órashkar's road.** Órashkar Naulakit asks a party to ride the eastern road with him after the vanished convoy, and the brigands hear of it before the party reaches the wood ([[scenario-vldrscrvn|The Valdris Caravan]]).
+- **Órashkar's road.** Órashkar Naulakit asks a party to ride the eastern road with him after the vanished convoy, and the brigands hear of it before the party reaches the wood ([[scenario-vldrscrvn|The Valdris Caravan]]{.show}).
 - **The guards' contract.** The factor of House Valdris hires a party to ride with the armed men who go into the wood, or to hold them back. Armed men who ride into a wood to take goods back risk the house's charter, because a Bizarian charter does not survive private revenge, and an arbitrator judges how the ride was made and against whom.
 - **The thing in the wood.** The priests of the Aureldian faiths offer for a fee to try to settle what the spirit is. The brigands have not accepted.
 
@@ -124,7 +124,7 @@ The brigands did not take the House Valdris convoy, and they did not see where i
 [[being-shdwstlk|Shadowstalker]]
 : the spirit that hunts the wood's sentries
 
-[[scenario-vldrscrvn|The Valdris Caravan]]
+[[scenario-vldrscrvn|The Valdris Caravan]]{.show}
 : the adventure of the shipment that vanished in the wood
 
 [[place-byzariargn|Bizaria]]

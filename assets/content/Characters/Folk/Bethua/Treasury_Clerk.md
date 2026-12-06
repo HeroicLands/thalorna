@@ -423,4 +423,4 @@ The clerk answers to the Izet-Halzi.
 
 ## Plot Hooks
 
-1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]: the clerks answer precisely and resent being checked.
+1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]{.show}: the clerks answer precisely and resent being checked.

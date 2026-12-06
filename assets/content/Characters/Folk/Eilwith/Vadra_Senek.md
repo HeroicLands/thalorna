@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Vadra Senek is a 34-year-old woman of 5'8" and light build, with fair, weathered skin, black hair cropped short and grey eyes. The tip of her right ear is gone to frostbite. She wears a grey hooded coat and carries a horn, a short bow and a long knife.
+Vadra Senek is a 34-year-old woman of 5'8" and light build, with fair, weathered skin, black hair cropped short and gray eyes. The tip of her right ear is gone to frostbite. She wears a gray hooded coat and carries a horn, a short bow and a long knife.
 
 # Dossier {#dossier}
 

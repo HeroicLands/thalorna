@@ -47,5 +47,41 @@ On the coast the work goes on as it does every year. The fleets run the fjords, 
 [[place-domsey|Domsei]]
 : the ting island in Nordheim's waters
 
+[[place-dvalgheim|Dvalgheim]]
+: the sentry's halt on the inland road
+
+[[place-kraldstead|Kraldstead]]
+: the pack-pony yard for the coast road
+
+[[place-odholm|Odholm]]
+: the temple settlement of Odvar and its ravens
+
+[[place-raltholm|Raltholm]]
+: the holm of the hersvald's horn
+
+[[place-skraldborg|Skraldborg]]
+: the hill fort above the headland
+
+[[place-thraldfjord|Thraldfjord]]
+: the fishing village on the still, fast fjord
+
+[[place-hrindstead|Hrindstead]]
+: the settlement on the Nalthmark road beside the Varokhi oak grove
+
+[[place-vrithholm|Vrithholm]]
+: the islet trading post that buys timber
+
+[[place-skalfvatan|Skalfvatan]]
+: the frozen border lake and its blood-field
+
+[[place-unthmylsfell|Unthmilsfell]]
+: the fell of the Unsat Howe
+
+[[place-ashenwoodmnr|Ashenwood Manor]]
+: the lord's manor and its hunting grounds
+
+[[place-wildwoodmnr|Wildwood Manor]]
+: Lady Nulthira's manor above Thraldfjord
+
 [[place-nrdlndsrgn|Nordlands Region]]
 : the enclosing region

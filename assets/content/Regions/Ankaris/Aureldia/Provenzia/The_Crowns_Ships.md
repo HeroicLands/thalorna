@@ -68,9 +68,9 @@ The galleys keep two stations: the salt route along the southern coast from [[pl
 
 ## What It Lacks {#present}
 
-**Ships.** The Admiral wants ships, crews and the silver to keep them at sea in winter, and she wants the coasts of the south and the west both guarded, not only the rich one. The crown keeps no ships in [[place-batarengulf|the Gulf of Bataren]], and she has asked the Treasurer for a northern squadron for three years and been refused ([[scenario-ghstshpsglfbtrn|The Ghost Ships of the Gulf of Bataren]]).
+**Ships.** The Admiral wants ships, crews and the silver to keep them at sea in winter, and she wants the coasts of the south and the west both guarded, not only the rich one. The crown keeps no ships in [[place-batarengulf|the Gulf of Bataren]], and she has asked the Treasurer for a northern squadron for three years and been refused ([[scenario-ghstshpsglfbtrn|The Ghost Ships of the Gulf of Bataren]]{.show}).
 
-**Válaren's harbor mouth.** Three hulls without colors have been seen standing off Válaren, never together, and the merchant houses read them as the first move of a blockade. The Admiral would clear the harbor mouth in a day with two galleys, and every galley she has is on station elsewhere ([[scenario-siegevalrn|The Siege of Válaren]]).
+**Válaren's harbor mouth.** Three hulls without colors have been seen standing off Válaren, never together, and the merchant houses read them as the first move of a blockade. The Admiral would clear the harbor mouth in a day with two galleys, and every galley she has is on station elsewhere ([[scenario-siegevalrn|The Siege of Válaren]]{.show}).
 
 **The Treasurer.** Gredale Kalvezis answers every request for ships with a page of figures. He wants the books to balance and the king never to need the Council for money, and ships cost silver every month.
 

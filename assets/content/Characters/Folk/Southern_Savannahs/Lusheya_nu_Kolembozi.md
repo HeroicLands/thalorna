@@ -12,9 +12,9 @@ data:
   occupation: Spirit-Speaker
   lore: []
   culture: nyalubaclt
-  homes: [sthrnsvnhs]
+  homes: [nyangulovlg]
   affiliations:
-    kolembozi: {rank: 5, office: Senior Spirit-Speaker}
+    kolembozi: {rank: 4, office: Senior Spirit-Speaker}
     nyalbcroc: {rank: 3, office: Zherami Nyende}
   gender: female
   species: humanflk

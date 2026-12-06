@@ -13,7 +13,7 @@ data:
   lore: []
   culture: dunhariclt
   homes: [ghavulavad]
-  affiliations: {dunhartrbs: {rank: 8, office: Speaker of the Council}}
+  affiliations: {dunhartrbs: {rank: 5, office: Speaker of the Council}}
   socialTies: {being-shadznkmrz: acquaintance}
   gender: female
   species: humanflk
@@ -45,7 +45,7 @@ Sharanaz Khonash is a 60-year-old woman who stands 5'5" tall and is of light bui
 
 Sharanaz Khonash is the Speaker of the common council of [[affiliation-dunhartrbs|the Dunhara Tribes]] at [[place-ghavulavad|Ghavulavad]]. She keeps the peace of the meeting and the order of speaking and has no other power. The council takes its Speaker from the garden families who live at the well year round, whose households follow no tribe's circuit and have no herds to defend, and hers is one of them. The delegates who argue before her may speak and may not bind, and her office is to see that each is heard in turn.
 
-The council is sitting on the Kingdom of Amradad's offer of grain and iron for escort on the roads into the Kingdom. The northern tribes want the compact sworn. The tribes whose Keepers of the Feud carry a tally of Amradi blood will not sit at a fire with the envoys at all, and [[being-shadznkmrz|Shadezan Kamruz]] accepts it only if his riders hold the whole road. She has no power to end the argument, so each sitting takes it up again and binds nobody. Meanwhile the Lawkeeper hears more disputes than one man can, because no guide will take a poet to [[place-vzhmvd|Vazhmavad]], and the common council has not agreed whether the bench there sits by right.
+The council is sitting on the [[affiliation-kngdmmrdd|Kingdom of Amradad]]'s offer of grain and iron for escort on the roads into the Kingdom. The northern tribes want the compact sworn. The tribes whose Keepers of the Feud carry a tally of Amradi blood will not sit at a fire with the envoys at all, and [[being-shadznkmrz|Shadezan Kamruz]] accepts it only if his riders hold the whole road. She has no power to end the argument, so each sitting takes it up again and binds nobody. Meanwhile the Lawkeeper hears more disputes than one man can, because no guide will take a poet to [[place-vzhmvd|Vazhmavad]], and the common council has not agreed whether the bench there sits by right.
 
 ## Background
 

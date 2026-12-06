@@ -28,7 +28,6 @@ data:
     skin_color: null
     complexion: []
     extra_features: []
-  pack: gm-actors
   packFolder: ankaristantsou
 ---
 
@@ -72,7 +71,7 @@ Terkatti commands a Host, with the captains and the lesser undead beneath it. A 
 
 #### The Dreadlord
 
-Taking the fragment from a belt clasp ends his command. The white artifact nullifies the black on contact, which destroys the undead.
+Taking the shard from a belt clasp ends his command. The white artifact nullifies the black on contact, which destroys the undead.
 
 ## Social
 
@@ -94,4 +93,4 @@ Taking the fragment from a belt clasp ends his command. The white artifact nulli
 
 1. **A meeting in the spirit world.** A living Senalo who transitions into the Spirit World within two or three leagues of [[place-tantsouwall|the Palewall]] may meet Terkatti there. The echo of the Wall keeps the undead Senali local to it.
 2. **What a lost party knew.** A party that fails in the north feeds the Host, and everything its members knew passes up to the Sovereign and from the Sovereign to every undead, Terkatti among them. Any password, cipher or plan the party carried is compromised.
-3. **The fragment.** The fragment set in a belt clasp can be taken, and taking it ends Terkatti's command. A living person who keeps a fragment slowly dies in mind and body, and wakes as a sentient undead.
+3. **The shard.** The shard set in a belt clasp can be taken, and taking it ends Terkatti's command. A living person who keeps a shard slowly dies in mind and body, and wakes as a sentient undead.

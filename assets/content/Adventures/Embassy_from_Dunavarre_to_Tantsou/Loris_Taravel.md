@@ -7,7 +7,7 @@ description: "Diplomatic aide and translator of Dúnavarre’s embassy to Tantso
 tags: [embassy-to-tantsou]
 data:
   templatePriority: null
-  archetypes: [courtier, infiltrator]
+  archetypes: [courtier, scholar]
   occupation: Diplomatic Aide
   lore: []
   culture: aelwythanclt
@@ -399,10 +399,10 @@ A double agent for [[affiliation-vylarinmpr|Viléria]], paid in coin and promise
 ## Plot Hooks
 
 The fair copy
-: At [[place-zhowen|Zhowen]], the embassy’s papers go to the chancellery in the Tantsou fair copy that Loris made on the road. The ambassador, through Torad, wants someone besides the translator to read it before it is filed ([[scenario-flngnwrgn|A Filing in the New Reign]]).
+: At [[place-zhowen|Zhowen]], the embassy’s papers go to the chancellery in the Tantsou fair copy that Loris made on the road. The ambassador, through Torad, wants someone besides the translator to read it before it is filed ([[scenario-flngnwrgn|A Filing in the New Reign]]{.show}).
 
 The account
-: At [[place-kwisen|Kwisen]], Loris puts the embassy’s answers into Tantsou for the registrar’s daughter, and the page the halls read carries his wording. The ambassador asks the party to read a second copy of what he puts into Tantsou before it goes to her ([[scenario-pgrgstrhld|A Page the Register Can Hold]]).
+: At [[place-kwisen|Kwisen]], Loris puts the embassy’s answers into Tantsou for the registrar’s daughter, and the page the halls read carries his wording. The ambassador asks the party to read a second copy of what he puts into Tantsou before it goes to her ([[scenario-pgrgstrhld|A Page the Register Can Hold]]{.show}).
 
 The unverified report
-: At the margin of [[place-ukuaraelwen|Úkua-Araelwen]], Loris offers a report that court sponsorship settles the matter. It is unverified, and the Wardens’ own words show how far it can be trusted ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]).
+: At the margin of [[place-ukuaraelwen|Úkua-Araelwen]], Loris offers a report that court sponsorship settles the matter. It is unverified, and the Wardens’ own words show how far it can be trusted ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}).

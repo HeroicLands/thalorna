@@ -70,15 +70,19 @@ vines, which is the single most improbable fact about the island's agriculture.
 ## Polities
 
 ```sql
-WITH RECURSIVE lands(addr) AS (
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place'
+),
+lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
   WHERE r.type = 'place' AND r.shortcode = 'eilwith'
   UNION
-  SELECT c.address.canonical
-  FROM notes c
-  JOIN lands ON list_contains(c.data.parents, lands.addr)
-  WHERE c.type = 'place'
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
 )
 SELECT p.address.slug AS _ref,
        p.name.full    AS "Polity",
@@ -105,9 +109,9 @@ Between and beyond the four realms lie smaller polities of other kinds. The [[af
 
 ## Religion
 
-The twelve faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] are dominant in the southern and eastern kingdoms, with the [[affiliation-zunelas|Faith of Zunelas]], the [[affiliation-lusinia|Faith of Lusinia]], and the [[affiliation-karnavos|Faith of Karnavos]] being particularly prominent. The [[affiliation-ardavon|Faith of Árdavon]] holds special importance in Dúnavarre. The Nordmen of the Stormveld worship the [[affiliation-asguardian|Asguardian Pantheon]] gods. Local folk traditions—spirits of the lake, guardians of crossroads, ancestral ghosts—layer additional beliefs atop the formal pantheons.
+The twelve faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] are dominant in the southern and eastern kingdoms, with the [[affiliation-zunelas|Faith of Zunelas]], the [[affiliation-lusinia|Faith of Lusinia]], and the [[affiliation-karnavos|Faith of Karnavos]] being particularly prominent. The [[affiliation-ardavon|Faith of Árdavon]] holds special importance in Dúnavarre. The [[lore-nordheimnclt|Nordmen]] of Stormveld worship the gods of the [[affiliation-asguardian|Asguardian Pantheon]]. Local folk traditions—spirits of the lake, guardians of crossroads, ancestral ghosts—layer additional beliefs atop the formal pantheons.
 
-The [[affiliation-repblcndrth|Republic of Ondareth]] in the west is the exception on the island and something of an exception in the Aureldian world. [[affiliation-blackflame|The Black Flame]]—suppressed nearly everywhere else—carries enormous influence there, for the straightforward reason that suppression requires magistrates and Ondareth's magistracies are for sale. So does the [[affiliation-selmoros|Faith of Sélmoros]], whose god is known as the Silent Judge, for the opposite reason: in a republic whose courts work for whoever pays them, a god who cannot be bought is, to believers, the only judge most Ondarethan will ever meet on equal terms with their betters.
+The [[affiliation-repblcndrth|Republic of Ondareth]] in the west is the exception on the island and something of an exception in the Aureldian world. [[affiliation-blackflame|The Black Flame]]—suppressed nearly everywhere else—carries enormous influence there, for the straightforward reason that suppression requires magistrates and Ondareth's magistracies are for sale. So does the [[affiliation-selmoros|Faith of Sélmoros]], whose god is known as the Silent Judge, for the opposite reason: in a republic whose courts work for whoever pays them, a god who cannot be bought is, to believers, the only judge most Ondarethans will ever meet on equal terms with their betters.
 
 ## Magic
 
@@ -127,7 +131,7 @@ Before there were kingdoms on Eilwìth there was one, and both elder races held 
 
 After [[lore-khazarturn|Khazartúrn fell]] in 2427 BF the Senali and
 Khazari ceased dealing with one another everywhere in the world—except on this
-island, where instead they attempted to repair it. In time they united Eilwìth under a **single crown** held by a
+island, where instead they attempted to repair the breach. In time they united Eilwìth under a **single crown** held by a
 Senali king and governed it together for **six centuries**: the only reconciliation either race has ever
 tried. [[lore-jointcrown|The Joint Crown]] was founded about 1585 BF.
 
@@ -310,7 +314,7 @@ whole north until the Nordmen took it sixty years ago—a settled, literate, far
 kin make up the hundred and twenty thousand thralls of Stormveld. Nine
 thousand of them live in [[place-vardainvalleys|the Vardain Valleys]] (the high valleys) of the
 Ironfells under the protection of the Khazari, which is why they
-belong to no realm and why they are not barbarians in any sense whatever.
+belong to no Eilwìthan realm and why they are not barbarians in any sense whatever.
 
 The remaining **575,000** are divided between four settled realms, each holding a different part of the
 coast:
@@ -348,10 +352,10 @@ than a king of seventy-five thousand who has all of his. Every ruler on the isla
 
 ## Current Situation {#present}
 
-- **Aldorath.** [[being-aldrikdrthng|King Aldrik]] asks the council of barons to accept his son as king-to-be, the barons hold their levies back, and the Wiindmarch holds the Stormveld passes with fewer men each season.
+- **Aldorath.** King [[being-aldrikdrthng|Aldrik Drething]] asks the council of barons to accept his son as king-to-be, the barons hold their levies back, and [[place-wyndmarch|the Wiindmarch]] holds the Stormveld passes with fewer men each season.
 - **Dúnavarre.** The [[affiliation-justbladeordr|Order of the Just Blade]] cuts its road deeper into the Seilvri's last forest each summer, at the Synod's command.
-- **Ondareth.** The Senate's legion at [[place-kaermouth|Kaermouth]] prepares to carry its war with the [[affiliation-bradhar|Bradhar]] into the Highwood in the spring, and the First Senator wants a second term the Senate has never given.
-- **Stormveld.** The jarls' pacts have the Jarldom at war with the [[affiliation-kelgar|Kelgar]] and the [[affiliation-lonagar|Lonagar]], and the jarl of Drasknes means to put the High Jarl's seat to the coming Midsomar moot.
+- **Ondareth.** The Senate's legion at [[place-kaermouth|Kaermouth]] prepares to carry its war with the [[affiliation-bradhar|Bradhar]] into [[place-highwood|the Highwood]] in the spring, and the First Senator wants a second term the Senate has never given.
+- **Stormveld.** The jarls' pacts have the Jarldom at war with the [[affiliation-kelgar|Kelgar]] and the [[affiliation-lonagar|Lonagar]], and the jarl of [[place-drasknes|Drasknes]] means to put the High Jarl's seat to the coming [[lore-midsumar|Midsomar]] moot.
 - **The Thornwold.** The [[affiliation-durrask|Durrask]] raid Aldorath, Dúnavarre and Ondareth at once under a War-Leader sworn for his third year.
 - **Vorgald.** The [[affiliation-vrgldhld|hold]] asks the Vardain valleys how many more runaways from the plain their granaries will carry.
 - **The Grukar.** The [[lore-grukaraelwyth|Grukar]] nests of the Central Highlands, the Peshtar Wilderness, the Ironfells and the woods south of the lake are at war with every realm and tribe within reach.
@@ -383,7 +387,8 @@ than a king of seventy-five thousand who has all of his. Every ruler on the isla
 [[lore-flkkhazar|Khazari]]
 : Elder race, whose one hold on the island is Vorgald
 
-[[scenario-embsydnvrtantsou|Embassy from Dunavarre to Tantsou]]
+[[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}
 : a scenario set here
 
 [[place-nethermootholw|Nethermoot Hollow]]
+: the oak-ringed dell of the old moot of the nine fords

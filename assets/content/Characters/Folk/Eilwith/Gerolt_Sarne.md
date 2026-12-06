@@ -17,23 +17,24 @@ data:
   socialTies: {}
   gender: male
   species: humanflk
-  born: null
+  born: "620.200"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 6' 4"
+  weight: 240 lbs
+  frame: massive
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
+    eye_color: grey
+    hair_color: greying_black
+    skin_color: pale
+    complexion: [ashen]
+    hair_style: short
     extra_features: []
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Gerolt Sarne stands amid the largest kiln’s heat, a great figure in black mail. Pale bone shows between the plates; the outline wavers in the rising air. His voice has the rasp and thrust of bellows.
+Gerolt Sarne is a man of 6'4" and massive build, with ashen, pale skin, short black hair gone gray and gray eyes. The priory's accounts enter a Flame-Warden of about forty-five, and the figure at the kiln shows no age at all. He stands amid the largest kiln’s heat, a great figure in black mail. Pale bone shows between the plates; the outline wavers in the rising air. His voice has the rasp and thrust of bellows.
 
 # Dossier {#dossier}
 
@@ -74,7 +75,7 @@ Sarne meets intruders at the pit among the cell’s dead. He believes he conduct
 ## Attack Methods
 
 :::secret {title="The attacks"}
-Sarne meets intruders at the pit among the cell’s dead and fights as a priest conducting an offering, striking with the burning touch described below; use [[being-damut|Damut]] for his body and for the dead around him. He answers talk and challenge as readily as blows. The confrontation follows [[scenario-blackfireblkkln|Cinders in the Dead Pines]].
+Sarne meets intruders at the pit among the cell’s dead and fights as a priest conducting an offering, striking with the burning touch described below; use [[being-damut|Damut]] for his body and for the dead around him. He answers talk and challenge as readily as blows. The confrontation follows [[scenario-blackfireblkkln|Cinders in the Dead Pines]]{.show}.
 :::
 
 ## Special Abilities

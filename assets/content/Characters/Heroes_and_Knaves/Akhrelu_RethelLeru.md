@@ -3,7 +3,7 @@ shortcode: akhrelrthllr
 name: {full: Akhrelu Reth'el'Leru, given: Akhrelu, clan: Reth'el'Leru}
 type: being
 subType: character
-description: "A beast-trainer and Master Hunter of Gar-Anlaghet, pupil of the old trainer Latari, who keeps a training yard behind the port's quays, supplies the kennels of Lord Vaskan of the Bizarian Southern March, and is known for gentle methods and few words."
+description: "A beast-trainer and Master Hunter of Gar-Anlaghet, pupil of the old trainer Latari, who keeps a training yard behind the port's quays, supplies the kennels of Lord Vaskan, a landed lord of the Bizarian Southern March, and is known for gentle methods and few words."
 tags: [heroes-and-knaves, tradesfolk]
 data:
   banner: khelathubnr
@@ -468,7 +468,7 @@ Akhrelu is a big, heavy-shouldered man of thirty-seven, 6'1", with dark brown sk
 
 Akhrelu was born in the [[affiliation-empireakhlth|Empire of Au'Khelathu]] to a family of beast-handlers; his great-grandfather trained beasts for the temple processions. As a child he had an unusual ease with animals: horses calmed near him, and dogs lowered their hackles at his voice.
 
-At fifteen he was apprenticed to Master [[being-latari2|Latari]], the foremost beast-trainer of the delta, who taught him that animals answer to intention and respect rather than to dominance and cruelty. For twenty-two years Akhrelu worked beside Latari, training hounds, hawks, coursing cats and the beasts of noble hunts, and when Latari grew too old to work he took over the old man's clients and his yard. For much of those years his best animals went across the sea to the kennels and mews of Lord [[being-vaskan|Vaskan]], who holds the [[place-southrnmrch|Southern March]] of the [[affiliation-byzarianlg|Bizarian League]], and some seasons Akhrelu went with them to work the lord's upland estate.
+At fifteen he was apprenticed to Master [[being-latari2|Latari]], the foremost beast-trainer of the delta, who taught him that animals answer to intention and respect rather than to dominance and cruelty. For twenty-two years Akhrelu worked beside Latari, training hounds, hawks, coursing cats and the beasts of noble hunts, and when Latari grew too old to work he took over the old man's clients and his yard. For much of those years his best animals went across the sea to the kennels and mews of Lord [[being-vaskan|Vaskan]], who holds an upland estate in the [[place-southrnmrch|Southern March]] of the [[affiliation-byzarianlg|Bizarian League]], and some seasons Akhrelu went with them to work the lord's estate.
 
 He keeps his yard behind the quays of [[place-garanlaghet|Gar-Anlaghet]], where nobles, hunters and merchants bring him animals, the traders of the port hire him to judge the stock that comes up the quays, and the great temple of [[lore-thubaidty|Thuba'i]] sends for him when its festival beasts need handling. He is a Master Hunter of [[affiliation-garnul|Gar'Nul]], the chartered hunters' guild, which treats him with the respect and exasperation it keeps for talents it cannot replace. His work has cost him most of his company with people, partly by necessity and partly by choice.
 
@@ -508,7 +508,7 @@ Attachment
 
 ### Patrons
 
-- [[being-vaskan|Vaskan]]: lord of the Bizarian Southern March, whose kennels and mews Akhrelu has supplied for two decades, and one of the few men Akhrelu respects.
+- [[being-vaskan|Vaskan]]: a landed lord of the Bizarian Southern March, whose kennels and mews Akhrelu has supplied for two decades, and one of the few men Akhrelu respects.
 - [[being-latari2|Latari]]: his old master, long retired in Gar-Anlaghet.
 
 ### Enemies

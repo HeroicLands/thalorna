@@ -4,7 +4,7 @@ name: {full: Khelut-Thelqen}
 type: place
 subType: settlement
 description: "A hinterland village of the Capital Selat, rendering grain and beer to Galezkara and its temples"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

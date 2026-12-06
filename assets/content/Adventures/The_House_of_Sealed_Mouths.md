@@ -4,7 +4,7 @@ name: {full: The House of Sealed Mouths}
 type: scenario
 subType: adventure
 description: "A temple scribe sends the party up a failing canal to fetch a dwindled house's burial records, and the estate's servants meet the boat with their lips sewn shut."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [lutithnet]
@@ -299,6 +299,10 @@ The steward stands at the second table with a curved needle in his hand, finishi
 **Consequences.** Returning the accounts to Gezedafu earns a substantial salvage reward, which the heirs grant through the temple and the temple enters. A disowning made in the hall is entered at the temple like any other declaration when the party reports it, and Gezedafu enters it gladly, because the temple's name was on the releases with theirs. Leaving them means the heirs never prove the estate is theirs.
 
 **If bypassed.** A party that fled with Wenlegir and nothing else can come back by day, through the drains, with the steward in his niche. The vault does not move, and neither do the dead in the hall. If the steward lives, he has moved the true accounts into his niche, and they must be taken from under him.
+
+## If the Party Does Nothing {#if-the-party-does-nothing}
+
+No strangers come up the canal, and the seven releases on the shelf keep their witness lines empty. The head-gate stays sealed. On the closing day the steward has written into Wenlegir's entry, he finishes him on the second table, and the household waiting on the stair is eight. Gezedafu receives no tablets, and the heirs' suit stalls for want of the estate's own records, until the temple sends someone else up the dry channel under its seal.
 
 ## Aftermath {#aftermath}
 

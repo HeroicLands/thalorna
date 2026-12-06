@@ -4,7 +4,7 @@ name: {full: Rakhimea Khalithon}
 type: being
 subType: npc
 description: "A huscarl of Athenikos who serves Lady Lomaris, trained alongside her brothers and known for her combat and tactical skill."
-tags: [draft, soldiery]
+tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null

@@ -15,7 +15,7 @@ sohl: {system: {weightBase: 2, valueBase: 0, qualityBase: 0, durabilityBase: 20}
 
 ## Overview {#overview}
 
-The iron crown is the crown that [[being-vhrnmrzvn|Vahrun Marzuvan]] forged for himself, of iron. The iron torc of a vessel was never given to him, and he wore the crown in its place. Its home is the [[place-twrlghtnmrkd|Tower of the Lightning-Marked]] on the Pale Floor, where the lightning finds the spike above the gallery every night the sky offers weather.
+The iron crown is the crown that [[being-vhrnmrzvn|Vahrun Marzuvan]] forged for himself, of iron. The iron torc of a vessel was never given to him, and he wore the crown in its place. Its home is the [[place-twrlghtnmrkd|Tower of the Lightning-Marked]] on the [[place-palefloor|Pale Floor]], where the lightning finds the spike above the gallery every night the sky offers weather.
 
 ## Who Holds It {#who-holds-it}
 
@@ -35,14 +35,14 @@ The crown is said to be iron that lightning cannot melt. That is a rumor.
 
 ## Hooks {#hooks}
 
-- A thief hears that the crown went into the storm with Vahrun and sets out for the tower ([[scenario-irncrwnstrm|What Walks Above the Pale Floor]]).
+- A thief hears that the crown went into the storm with Vahrun and sets out for the tower ([[scenario-irncrwnstrm|What Walks Above the Pale Floor]]{.show}).
 
 :::secret {title="The crown on the brow"}
 The crown that the elders call lost is the true crown, a ring of dull black metal burned into Vahrun's brow. He has never taken it off. He did not go into the storm to escape death: he went up to hold shut a crack that his own working made, and [[lore-theshadow|the Shadow]] answers him through it. He is not dead, and cannot let go.
 
 A thin copy, iron with fused glass for gems, sits on a stool in the sealed room below the gallery. It is a lure wired to the iron of the stair: lifting it or moving the stool sends a bolt down every rung and marks the bearer to the storm.
 
-The lineage holds the iron to be tempered by the god's own fire, and in the right hands it steadies a storm-walker against any storm. When the storm ebbs Vahrun offers the true crown to a storm-walker, or to anyone the storm accepts, who is willing to stand in his place. The cost falls on the wearer, and Mehrava, the lineage's senior elder, says so plainly. A crown brought to the Stone sets the Council arguing for a season, and the Warrior's Circle is asked whether the Old Promise binds against a Dunhari who has become a door.
+The lineage holds the iron to be tempered by the god's own fire, and in the right hands it steadies a storm-walker against any storm. When the storm ebbs Vahrun offers the true crown to a storm-walker, or to anyone the storm accepts, who is willing to stand in his place. The cost falls on the wearer, and [[being-mhrv|Mehrava]], the lineage's senior elder, says so plainly. A crown brought to the Stone sets the Council arguing for a season, and the Warrior's Circle is asked whether the Old Promise binds against a Dunhari who has become a door.
 :::
 
 ## See Also {#see-also}
@@ -56,5 +56,5 @@ The lineage holds the iron to be tempered by the god's own fire, and in the righ
 [[affiliation-strmcltsbzhrms|Storm Cults of Bazhrámish]]
 : the lineages that keep the telling
 
-[[scenario-irncrwnstrm|What Walks Above the Pale Floor]]
+[[scenario-irncrwnstrm|What Walks Above the Pale Floor]]{.show}
 : the storm over the tower

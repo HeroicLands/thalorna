@@ -4,7 +4,7 @@ name: {full: Oak Place, shuq: [tulishwil]}
 type: place
 subType: settlement
 description: "Oak Place: the largest town of the Oak Valleys, where the coast comes over the pass for the Acorn Gathering and the Painted Cave lies in the canyon above."
-tags: [town, draft]
+tags: [town]
 data:
   culture: shuqashclt
   demonym: null
@@ -38,6 +38,10 @@ An hour's climb up the canyon, under an overhang of sandstone, is [Tishal Hapuq]
 
 On the ridge across the canyon stands the first watch fire that [Kowiqnaq]{.name data-type="being/npc"}, Acorn Seed, built after the [Pointing]{.name data-type="lore/history"}. A boy of the town keeps it ready from spring to autumn.
 
+## The Present {#present}
+
+Tulishwil keeps its wealth in granaries and its safety in a watch fire. A boy of the town keeps the fire on the ridge across the canyon ready from spring to autumn, because the war canoes that the Strand turns away from the coast towns go instead into the oak valleys, where nobody pays. [[being-ayullesh|Ayullesh]] holds his place as headman because his family owns the best groves and because he speaks for the valleys at the gathering, and his storehouse holds acorns, deer meat and baskets and few beads.
+
 ## See Also {#see-also}
 
 [[affiliation-shuqash|Shuqash]]
@@ -52,5 +56,5 @@ On the ridge across the canyon stands the first watch fire that [Kowiqnaq]{.name
 [[place-kulaywil|Kulaiwil]]
 : Canoe Place, over the pass on the coast
 
-[[scenario-cupbasketprice|A Cup for the Price of a Basket]]
+[[scenario-cupbasketprice|A Cup for the Price of a Basket]]{.show}
 : a scenario set here

@@ -21,32 +21,30 @@ data:
         description: >-
           A mage put out of the Order, stripped of instruction and rights and refused the arcane practice it holds in monopoly.
       - level: 1
-        title: Kosthemoi
+        title: Kosthemos
         description: >-
           The newly inducted, often children or adolescents identified as having arcane talent; no rights beyond instruction and no unsupervised practice.
       - level: 2
-        title: Galethoi
+        title: Galethos
         description: >-
           Assigned to a marendos as mentor for five to ten years, combining arcane theory, practical instruction and indoctrination; may practice only under direct supervision.
       - level: 3
-        title: Thermoi
+        title: Therman
         description: >-
           Qualified practitioners who have passed the Order's examinations and are licensed to practice independently; a voice in chapter meetings but no vote in governance.
       - level: 4
-        title: Marendoi
+        title: Marendos
         description: >-
           The governing rank, holding a vote in their chapter's council; every chapter is governed by its council of marendoi.
       - level: 5
-        title: Holmarendoi
-        description: >-
-          Senior masters elevated by appointment of the existing Verdan, each holding a seat on the Verdan Maldor and typically leading a chapter.
-      - level: 6
         title: Zetmarendos
         description: >-
           The single most powerful position in the arcane world, elected by the holmarendoi for life, presiding over the Verdan Maldor and speaking for the Order to foreign powers.
     offices:
       Zetmarendos: >-
-        Elected by the holmarendoi for life, presiding over the Verdan Maldor and speaking for the Order to foreign powers.
+        Elected by the holmarendoi for life, presiding over the Verdan Maldor and speaking for the Order to foreign powers. Held by a Zetmarendos.
+      Holmarendos: >-
+        A seat on the Verdan Maldor, by appointment of the existing Verdan, typically with the leadership of a chapter. Held by a Marendos.
   seat: orzara
   population: {actual: null}
   economy: []
@@ -129,7 +127,7 @@ The Order outlasted the Republic's change into the Empire and helped to bring it
 
 ### The Ranks
 
-The Order sorts its members into five ranks, and a sixth place, that of the _zetmarendos_, stands alone above them. Each rank has its own rights, duties and limits.
+The Order sorts its members into four ranks, and the _zetmarendos_, elected for life, stands alone above them. Each rank has its own rights, duties and limits. A seat on the Verdan Maldor is an office held by a _marendos_, who remains a _marendos_ when the seat passes to another.
 
 - **Kosthemoi** (sing. _Kosthemos_)—Acolytes. The newly inducted, often children or adolescents identified as having arcane talent. They are evaluated, given basic instruction and brought into the Order's culture. They have no rights within the Order beyond instruction, and they may not practice magic unsupervised. Many never advance; those without enough talent or temperament are redirected into administrative or support roles.
 
@@ -139,7 +137,7 @@ The Order sorts its members into five ranks, and a sixth place, that of the _zet
 
 - **Marendoi** (sing. _Marendos_)—Masters. The governing rank. A _marendos_ has shown mastery of a discipline and the political skill to survive the Order's internal politics. Every _marendos_ has a vote in the chapter's council, and every chapter is governed by its council of _marendoi_ (masters). Seniority counts for far more than the vote: a _marendos_ who has held the rank for decades, controls key resources and has trained a generation of _galethoi_ (students) carries much more weight than one newly raised. The informal gradations of influence among the _marendoi_ are as complex and unwritten as the politics of a royal court.
 
-- **Holmarendoi** (sing. _Holmarendos_)—Senior Masters. The highest rank below the _zetmarendos_ (archmaster), and the Order's cardinals. Each holds a seat on the [Verdan Maldor]{.name data-type="affiliation/governmental"}, the Order's supreme governing body. Smaller or less important chapters may have none, while the great chapters of [[affiliation-provinclys|Alessa]] and [[place-helionis|Helionis]] send several. The existing Verdan appoints each new _holmarendos_ (prelate), which makes elevation an intensely political process. A _holmarendos_ usually leads a chapter, though some prefer to wield influence from the Verdan without the burden of local administration, and some chapters are led by senior _marendoi_ who lack the connections or the ambition to claim a seat.
+- **Holmarendoi** (sing. _Holmarendos_)—Senior Masters. Not a rank but the office of a _marendos_ who sits on the Verdan, and the Order's cardinals. Each holds a seat on the [Verdan Maldor]{.name data-type="affiliation/governmental"}, the Order's supreme governing body. Smaller or less important chapters may have none, while the great chapters of [[affiliation-provinclys|Alessa]] and [[place-helionis|Helionis]] send several. The existing Verdan appoints each new _holmarendos_ (prelate), which makes elevation an intensely political process. A _holmarendos_ usually leads a chapter, though some prefer to wield influence from the Verdan without the burden of local administration, and some chapters are led by senior _marendoi_ who lack the connections or the ambition to claim a seat.
 
 ### The Verdan Maldor
 

@@ -38,9 +38,9 @@ _Old Tally comes in sweeping a ring with his besom, his tally-stick in his belt.
 
 ::: {lang=aelw font=serif}
 
-[(]{lang=zxx}Old Talli kometh in sweeping a ring with his besom, his talli stik in his belt.[)]{lang=zxx}
+[(]{lang=zxx}Old Tàli kòmeth ìn swiipìng ò rìng wìdh hìz biizòm, hìz tàli stìk ìn hìz belt.[)]{lang=zxx}
 
-Old Talli.
+Old Tàli.
 
 :::
 
@@ -62,18 +62,18 @@ And tell the yard what thou art, and hast been.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=tally-room}
-Room, room, good people, give us room to plei‼/
-We ben kome down out of the march tòdéi./
-We drove the beasts, we peid the bridge his toll,/
-And nau we plei, an ye will fill the bowl./
-This is the fair a man mei lawful strei/
-Far from his manor, and none seith him nei./
-So stand ye bak‼ And ye shall sii one bold/
-As ever drove a wether to the fold./
-I am Old Talli, that duu keep the skore,/
-A notch for everi beast, and one notch more./
-Step in, dhau Hildrik, let dhaisélf bii siin,/
-And tell the yard what dhau art, and hast biin‼
+Ruum, ruum, gùd piipòl, gìv òs ruum tuu plei‼/
+Wii ben kòm daun aut òv dhò march tòdéi./
+Wii drov dhò biists, wii peid dhò brìj hìz tol,/
+Ànd nau wii plei, àn yii wìl fìl dhò bol./
+Dhìs ìz dhò fer ò màn mei laafòl strei/
+Far fròm hìz mànòr, ànd nòn seith hìm nei./
+So stànd yii bàk‼ Ànd yii shàl sii wòn bold/
+Àz evòr drov ò wedhòr tuu dhò fold./
+Ai àm Old Tàli, dhàt duu kiip dhò skor,/
+Ò noch for évòri biist, ànd wòn noch mor./
+Step ìn, dhau Hildrik, let dhaisélf bii siin,/
+Ànd tel dhò yard hwòt dhau art, ànd hàst biin‼
 :::
 
 _Hildrik comes in with a wooden sword and a shield of hide._
@@ -82,7 +82,7 @@ _Hildrik comes in with a wooden sword and a shield of hide._
 
 ::: {lang=aelw font=serif}
 
-[(]{lang=zxx}Hildrik kometh in with a wooden sword and a shield of hide.[)]{lang=zxx}
+[(]{lang=zxx}Hildrik kòmeth ìn wìdh ò wùdòn sord ànd ò shiild òv haid.[)]{lang=zxx}
 
 Hildrik.
 
@@ -102,14 +102,14 @@ And I will hew him down with this right hand.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=hildrik-boast}
-Here kome I, Hildrik, of the Wiindmarch bred,/
-That stand betwikst the forest and your bread./
-Wherever forest meeteth with the field,/
-There have I stood, with this mi bill and shield./
-Wherever steadings burned, there have I stood,/
-And never yet went bakward from the wood./
-Show mii the beast that dareth bid mii stand,/
-And I will hew him down with this rait hand‼
+Hiir kòm Ai, Hildrik, òv dhò Wiindmarch bred,/
+Dhàt stànd bitwì́kst dhò foròst ànd yor bred./
+Hwerevòr foròst miiteth wìdh dhò fiild,/
+Dher hàv Ai stùd, wìdh dhìs mai bìl ànd shiild./
+Hwerevòr stedìngz bùrnd, dher hàv Ai stùd,/
+Ànd nevòr yet went bàkwòrd fròm dhò wùd./
+Sho mii dhò biist dhàt dereth bìd mii stànd,/
+Ànd Ai wìl hyuu hìm daun wìdh dhìs rait hànd‼
 :::
 
 **Old Tally.** Here's one out of the trees, then. Mind your purses.
@@ -120,13 +120,13 @@ _The Grukar comes in from the back of the yard, through the crowd, growling._
 
 ::: {lang=aelw font=serif}
 
-Old Talli.
+Old Tàli.
 
-Here is one out of the triiz, then. Mind your purses‼
+Hiir ìz wòn aut òv dhò triiz, dhen. Maind yor pùrsìz‼
 
-[(]{lang=zxx}The Grukar kometh in from the bak of the yard, thruu the krowd, growling.[)]{lang=zxx}
+[(]{lang=zxx}Dhò Grukar kòmeth ìn fròm dhò bàk òv dhò yard, thruu dhò kraud, graulìng.[)]{lang=zxx}
 
-The Grukar.
+Dhò Grukar.
 
 :::
 
@@ -142,12 +142,12 @@ And every one shall scratch upon thy door.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=grukar-boast}
-Here kome I, out of the forest dun,/
-An Ahk of the Grukar, and I fear none./
-Rats in dhai granari, so dòst dhau sei?/
-Whi, then I am the rat that kame to stei./
-Mi sons ben twenti, and mi daughters more,/
-And everi one shall skratch upon dhai door.
+Hiir kòm Ai, aut òv dhò foròst dòn,/
+Àn Ahk òv dhò Grukar, ànd Ai fiir nòn./
+Ràts ìn dhai gréinòri, so dòst dhau sei?/
+Hwai, dhen Ai àm dhò ràt dhàt keim tuu stei./
+Mai sònz ben twenti, ànd mai daatòrz mor,/
+Ànd évòri wòn shàl skràch òpón dhai dor.
 :::
 
 **Hildrik.**
@@ -165,14 +165,14 @@ I've slain of thine a hundred in a year.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=hildrik-slain}
-I have slein of dhain a hundred in a year.
+Ai hàv slein òv dhain ò hòndròd ìn ò yiir.
 :::
 
 **The Grukar.**
 
 ::: {lang=aelw font=serif}
 
-The Grukar.
+Dhò Grukar.
 
 :::
 
@@ -183,7 +183,7 @@ And I have bred two hundred, never fear.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=grukar-brood}
-And I have bred two hundred, never fear.
+Ànd Ai hàv bred tuu hòndròd, nevòr fiir.
 :::
 
 **Hildrik.**
@@ -201,14 +201,14 @@ I'll burn thy den, and drive thee to the fells.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=hildrik-threat}
-I will burn dhai den, and drive dhii to the fells.
+Ai wìl bùrn dhai den, ànd draiv dhii tuu dhò felz.
 :::
 
 **The Grukar.**
 
 ::: {lang=aelw font=serif}
 
-The Grukar.
+Dhò Grukar.
 
 :::
 
@@ -221,9 +221,9 @@ And every wood thy plough hath passed before.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=grukar-lands}
-The fells ben main, and all the moor that swells/
-Beyond them, and the bog that hath no floor,/
-And everi wood dhai plough hath passed before.
+Dhò felz ben main, ànd aal dhò mùr dhàt swelz/
+Bìónd dhem, ànd dhò bog dhàt hàth no flor,/
+Ànd évòri wùd dhai plau hàth pàst bìfór.
 :::
 
 **Hildrik.**
@@ -241,14 +241,14 @@ The king shall come against thee with his host.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=hildrik-king}
-The kìng shall kome against dhii with his host.
+Dhò kìng shàl kòm ògénst dhii wìdh hìz host.
 :::
 
 **The Grukar.**
 
 ::: {lang=aelw font=serif}
 
-The Grukar.
+Dhò Grukar.
 
 :::
 
@@ -263,11 +263,11 @@ And twelve times I was here the following day.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=twelve-campaigns}
-Dhai kìng hath kome, and meid a mighti boast,/
-And kome against mii twelve taimz, oer and oer,/
-With drum and banner, horse and foot and more./
-Twelve taimz hii won, so dòth his rekord sei,/
-And twelve taimz I was here the following dei.
+Dhai kìng hàth kòm, ànd meid ò maiti bost,/
+Ànd kòm ògénst mii twelv taimz, or ànd or,/
+Wìdh dròm ànd bànòr, hors ànd fùt ànd mor./
+Twelv taimz hii wòn, so dòth hìz rekòrd sei,/
+Ànd twelv taimz Ai wòz hiir dhò fóloìng dei.
 :::
 
 **Hildrik.**
@@ -285,14 +285,14 @@ Then I will do what twelve kings could not do.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=hildrik-challenge}
-Then I will duu what twelve kìngs kould not duu.
+Dhen Ai wìl duu hwòt twelv kìngz kùd not duu.
 :::
 
 **The Grukar.**
 
 ::: {lang=aelw font=serif}
 
-The Grukar.
+Dhò Grukar.
 
 :::
 
@@ -303,7 +303,7 @@ Come on, then, champion, and I'll run thee through.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=grukar-challenge}
-Kome on, then, champion, and I will run dhii thruu‼
+Kòm on, dhen, chà́mpiòn, ànd Ai wìl ròn dhii thruu‼
 :::
 
 _They fight, three passes up and down the ring, the yard shouting for Hildrik. On the third the Grukar strikes him down._
@@ -312,9 +312,9 @@ _They fight, three passes up and down the ring, the yard shouting for Hildrik. O
 
 ::: {lang=aelw font=serif}
 
-[(]{lang=zxx}Thei fighten, three passes up and down the ring, the yard shouting for Hildrik. On the third the Grukar striketh him down.[)]{lang=zxx}
+[(]{lang=zxx}Dhei faiten, thrii pàsòz òp ànd daun dhò rìng, dhò yard shautìng for Hildrik. On dhò thùrd dhò Grukar straiketh hìm daun.[)]{lang=zxx}
 
-Old Talli.
+Old Tàli.
 
 :::
 
@@ -328,10 +328,10 @@ This man of hurt, and make his footing sure.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=tally-doctor}
-Alak, alak, our champion is down!/
-Is there a doktor to bii had in town?/
-Ten Bits to eni doktor that kan kure/
-This man of hurt, and meik his footing sure.
+Òlàk, òlàk, aur chà́mpiòn ìz daun!/
+Ìz dher ò doktòr tuu bii hàd ìn taun?/
+Ten Bìts tuu eni doktòr dhàt kàn kyùr/
+Dhìs màn òv hùrt, ànd meik hìz fùtìng shùr.
 :::
 
 **The Doctor.** _Outside the ring._ Ten Bits? I come not out for ten Bits.
@@ -342,21 +342,21 @@ This man of hurt, and meik his footing sure.
 
 ::: {lang=aelw font=serif}
 
-The Doktor.
+Dhò Doktòr.
 
-[(]{lang=zxx}Outside the ring.[)]{lang=zxx}
+[(]{lang=zxx}Autsaid dhò rìng.[)]{lang=zxx}
 
-Seist dhau ten Bits? I kome not out for ten Bits.
+Seist dhau ten Bìts? Ai kòm not aut for ten Bìts.
 
-Old Talli.
+Old Tàli.
 
-Twenti, then.
+Twenti, dhen.
 
-The Doktor.
+Dhò Doktòr.
 
-For twenti Bits I will pùt mi hed in.
+For twenti Bìts Ai wìl pùt mai hed ìn.
 
-[(]{lang=zxx}Hii kometh in, in a long blak gown and a hàt, karrying a bottle.[)]{lang=zxx}
+[(]{lang=zxx}Hii kòmeth ìn, ìn ò long blàk gaun ànd ò hàt, kà́riìng ò botòl.[)]{lang=zxx}
 
 :::
 
@@ -374,14 +374,14 @@ A tooth as easy as a wisp of straw.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=doctor-learning}
-Here kome I, the Doktor, that was bred/
-At Ravenmoor, where all the books ben read./
-I have mi learning in a tongue so fain/
-Ye kould not kon a word of it, nor lain./
-I kure the gout, the ague and the stone,/
-The pip, the palsi, and the aching bone./
-I set a leg, I let a vein, I draw/
-A tooth as easi as a wisp of straw.
+Hiir kòm Ai, dhò Doktòr, dhàt wòz bred/
+Àt Ravenmoor, hwer aal dhò bùks ben red./
+Ai hàv mai lùrnìng ìn ò tòng so fain/
+Yii kùd not kon ò wùrd òv ìt, nor lain./
+Ai kyùr dhò gaut, dhò eigyu ànd dhò ston,/
+Dhò pìp, dhò paalzi, ànd dhò eikìng bon./
+Ai set ò leg, Ai let ò vein, Ai draa/
+Ò tuuth àz iizi àz ò wìsp òv straa.
 :::
 
 **Old Tally.** What is thy fee, Doctor?
@@ -410,59 +410,59 @@ _The ale-wife comes in, with a jug and a cup._
 
 ::: {lang=aelw font=serif}
 
-Old Talli.
+Old Tàli.
 
-What is dhai fee, Doktor?
+Hwòt ìz dhai fii, Doktòr?
 
-The Doktor.
+Dhò Doktòr.
 
-One Solden.
+Wòn Solden.
 
-Old Talli.
+Old Tàli.
 
-An Solden! There is not an Solden in this yard, nor in this town, saving the bridgees. Here ben twenti Bits and a turnip.
+Àn Solden! Dher ìz not àn Solden ìn dhìs yard, nor ìn dhìs taun, seivìng dhò brìjes. Hiir ben twenti Bìts ànd ò tùrnòp.
 
-The Doktor.
+Dhò Doktòr.
 
-I will take the turnip in part of peiment. Stand bak, nau‼ Here is phisik.
+Ai wìl teik dhò tùrnòp ìn part òv peimònt. Stànd bàk, nau‼ Hiir ìz fìzìk.
 
-[(]{lang=zxx}Hii kneeleth bi Hildrik and speaketh over him, veri grand.[)]{lang=zxx}
+[(]{lang=zxx}Hii kniileth bai Hildrik ànd spiiketh ovòr hìm, veri grànd.[)]{lang=zxx}
 
 [Shalor en kir a thel.]{lang="elav"}
 
-Old Talli.
+Old Tàli.
 
-What is that, Doktor?
+Hwòt ìz dhàt, Doktòr?
 
-The Doktor.
+Dhò Doktòr.
 
-That is the kourt tongue, and it is a charm against all hurts whatsoever, and it signifieth, in dhai plain speech. Pei the doktor.
+Dhàt ìz dhò kort tòng, ànd ìt ìz ò charm ògénst aal hùrts hwòtsoevòr, ànd ìt sì́gnòfaieth, ìn dhai plein spiich. Pei dhò doktòr.
 
-[(]{lang=zxx}Hii poureth from the bottle into Hildrikes mouth.[)]{lang=zxx}
+[(]{lang=zxx}Hii poreth fròm dhò botòl ìntu Hildrikes mauth.[)]{lang=zxx}
 
-Hildrik, arise‼
+Hildrik, òráiz‼
 
-[(]{lang=zxx}Hildrik moveth not.[)]{lang=zxx}
+[(]{lang=zxx}Hildrik muuveth not.[)]{lang=zxx}
 
-The Doktor.
+Dhò Doktòr.
 
-This is an obstinate disease. I will tri the stronger phisik. I have a drop here that will raise the dead—.
+Dhìs ìz àn óbstònòt dìzíiz. Ai wìl trai dhò strongòr fìzìk. Ai hàv ò drop hiir dhàt wìl reiz dhò ded—.
 
-Old Talli.
+Old Tàli.
 
-[(]{lang=zxx}Seizing his arm.[)]{lang=zxx}
+[(]{lang=zxx}Siizìng hìz arm.[)]{lang=zxx}
 
-Hold, hold‼ Seist dhau it will raise the dead? Wilt dhau have the Silent Jòj on the whole yard? There is no man here will stand beside dhii when the blak priests komen asking. Pùt it up‼ Doktor, pùt it up‼
+Hold, hold‼ Seist dhau ìt wìl reiz dhò ded? Wìlt dhau hàv dhò Sailònt Jòj on dhò hol yard? Dher ìz no màn hiir wìl stànd bìsáid dhii hwen dhò blàk priists kòmen àskìng. Pùt ìt òp‼ Doktòr, pùt ìt òp‼
 
-The Doktor.
+Dhò Doktòr.
 
-Then I kannot help him, for hii is dead, and mi fee is the same.
+Dhen Ai kànot help hìm, for hii ìz ded, ànd mai fii ìz dhò seim.
 
-[(]{lang=zxx}Hii goeth out with the turnip.[)]{lang=zxx}
+[(]{lang=zxx}Hii goeth aut wìdh dhò tùrnòp.[)]{lang=zxx}
 
-[(]{lang=zxx}The ale wife kometh in, with a jug and a kup.[)]{lang=zxx}
+[(]{lang=zxx}Dhò eil waif kòmeth ìn, wìdh ò jòg ànd ò kòp.[)]{lang=zxx}
 
-The Ale wife.
+Dhò Eil waif.
 
 :::
 
@@ -476,10 +476,10 @@ Get up, thou lubber, here's thy cup. Drink right.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=alewife-cure}
-Dead? Hii is not dead. I knuu him forti year./
-Hii dieth never. Onli hii laketh beer./
-The Jòj hath not him yet, nor shall tònáit./
-Up, dhau lubber‼ Here is dhai kup. Drink rait‼
+Ded? Hii ìz not ded. Ai knuu hìm forti yiir./
+Hii daieth nevòr. Onli hii làketh biir./
+Dhò Jòj hàth not hìm yet, nor shàl tònáit./
+Òp, dhau lòbòr‼ Hiir ìz dhai kòp. Drìngk rait‼
 :::
 
 _She gives him the cup. Hildrik sits up, drinks, and stands._
@@ -488,7 +488,7 @@ _She gives him the cup. Hildrik sits up, drinks, and stands._
 
 ::: {lang=aelw font=serif}
 
-[(]{lang=zxx}Shii giveth him the kup. Hildrik sìteth up, drinketh, and standeth.[)]{lang=zxx}
+[(]{lang=zxx}Shii gìveth hìm dhò kòp. Hildrik sìteth òp, drìngketh, ànd stàndeth.[)]{lang=zxx}
 
 Hildrik.
 
@@ -504,10 +504,10 @@ And looked on me, and turned away his cheek.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=hildrik-dream}
-Good morrow, gentles. Is the Grukar fled?/
-I dreamt I lei a long while with the dead,/
-And one stood at a gate, and would not speak,/
-And lùkt on mii, and turned awai his cheek.
+Gùd moro, jentòlz. Ìz dhò Grukar fled?/
+Ai dremt Ai lei ò long hwail wìdh dhò ded,/
+Ànd wòn stùd àt ò geit, ànd wùd not spiik,/
+Ànd lùkt on mii, ànd tùrnd òwéi hìz chiik.
 :::
 
 **The Ale-wife.** That's the Judge, and he'll not have thee till thy day. Up and at it.
@@ -516,9 +516,9 @@ And lùkt on mii, and turned awai his cheek.
 
 ::: {lang=aelw font=serif}
 
-The Ale wife.
+Dhò Eil waif.
 
-That is the Jòj, and hii will not have dhii till dhai dei. Up and at it‼
+Dhàt ìz dhò Jòj, ànd hii wìl not hàv dhii tìl dhai dei. Òp ànd àt ìt‼
 
 Hildrik.
 
@@ -531,14 +531,14 @@ Then come again, thou Ahk, and try thy luck.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=hildrik-bout}
-Then kome again, dhau Ahk, and tri dhai luk‼
+Dhen kòm ògén, dhau Ahk, ànd trai dhai lòk‼
 :::
 
 **The Grukar.**
 
 ::: {lang=aelw font=serif}
 
-The Grukar.
+Dhò Grukar.
 
 :::
 
@@ -549,7 +549,7 @@ I'll try it, and thou'lt lie where first thou struck.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=grukar-answer}
-I will, and dhau shalt lie where first dhau struk.
+Ai wìl, ànd dhau shàlt lai hwer fùrst dhau stròk.
 :::
 
 _They fight again. Hildrik strikes the Grukar down, and the yard cheers._
@@ -558,9 +558,9 @@ _They fight again. Hildrik strikes the Grukar down, and the yard cheers._
 
 ::: {lang=aelw font=serif}
 
-[(]{lang=zxx}Thei fighten again. Hildrik striketh the Grukar down, and the yard cheereth.[)]{lang=zxx}
+[(]{lang=zxx}Dhei faiten ògén. Hildrik straiketh dhò Grukar daun, ànd dhò yard chiireth.[)]{lang=zxx}
 
-Old Talli.
+Old Tàli.
 
 :::
 
@@ -572,8 +572,8 @@ Go home, ye drovers, all is well with ye.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=tally-victory}
-Huzza, the Grukar is dead! The march is free!/
-Go home, ye drovers. All is well with ye.
+Hòzá, dhò Grukar ìz ded! Dhò march ìz frii!/
+Go hom, yii drovòrz. Aal ìz wel wìdh yii.
 :::
 
 _The Grukar's fleece is pulled off him. Under it he wears a second fleece, also turned, and he gets up._
@@ -582,9 +582,9 @@ _The Grukar's fleece is pulled off him. Under it he wears a second fleece, also 
 
 ::: {lang=aelw font=serif}
 
-[(]{lang=zxx}The Grukares fleese is pulled off him. Under it hii weareth a sekond fleese, also turned, and hii getteth up.[)]{lang=zxx}
+[(]{lang=zxx}Dhò Grukares fliis ìz pùld of hìm. Òndòr ìt hii wereth ò sekònd fliis, aalso tùrnd, ànd hii geteth òp.[)]{lang=zxx}
 
-The Grukar.
+Dhò Grukar.
 
 :::
 
@@ -596,15 +596,15 @@ And there's a brother after me to come.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=grukar-son}
-Here kome I, that am the Grukares son,/
-And there is a brother after mii to kome.
+Hiir kòm Ai, dhàt àm dhò Grukares sòn,/
+Ànd dher ìz ò bròdhòr àftòr mii tuu kòm.
 :::
 
 **Old Tally.**
 
 ::: {lang=aelw font=serif}
 
-Old Talli.
+Old Tàli.
 
 :::
 
@@ -616,8 +616,8 @@ And as they have been, and they will be there.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=fight-goes-on}
-Whi, then, we leaven them fighting as thei were,/
-And as thei haven biin, and thei will bii there.
+Hwai, dhen, wii liiven dhem faitìng àz dhei wùr,/
+Ànd àz dhei hàven biin, ànd dhei wìl bii dher.
 :::
 
 **Hildrik.**
@@ -640,21 +640,21 @@ Fill up the bowl, ye gentles, an ye would.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=hildriks-day}
-I kno mi dei. One morning I shall go/
-Into the wood, and not kome out, I kno./
-The steward in his book shall rait a lain,/
-And give mi strip unto that son of main./
-But that is not nau, and this is not the wood./
-Fill up the bowl, ye gentles, an ye would‼
+Ai kno mai dei. Wòn mornìng Ai shàl go/
+Ìntu dhò wùd, ànd not kòm aut, Ai kno./
+Dhò stuuòrd ìn hìz bùk shàl rait ò lain,/
+Ànd gìv mai strìp òntu dhàt sòn òv main./
+Bòt dhàt ìz not nau, ànd dhìs ìz not dhò wùd./
+Fìl òp dhò bol, yii jentòlz, àn yii wùd‼
 :::
 
 **Old Tally.** _Going round the yard with the bowl._
 
 ::: {lang=aelw font=serif}
 
-Old Talli.
+Old Tàli.
 
-[(]{lang=zxx}Goìng round the yard with the bowl.[)]{lang=zxx}
+[(]{lang=zxx}Goìng raund dhò yard wìdh dhò bol.[)]{lang=zxx}
 
 :::
 
@@ -668,17 +668,17 @@ And [[affiliation-arldnpnthn|the Twelve]] keep you till we play once more.
 :::
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=tally-collection}
-Pùt in your Bits, and pùt your Argos in‼/
-And if ye haven Soldeni, that were no sin./
-A notch for everi koin, and one notch more,/
-And the Twelve keepen you till we plei onse more.
+Pùt ìn yor Bìts, ànd pùt yor Argos ìn‼/
+Ànd ìf yii hàven Soldeni, dhàt wùr no sìn./
+Ò noch for évòri koin, ànd wòn noch mor,/
+Ànd dhò Twelv kiipen yuu tìl wii plei wòns mor.
 :::
 
 _The players go out singing, the Grukar and the Grukar's son behind them, still fighting with Hildrik through the gate of the yard._
 
 ::: {lang=aelw font=serif}
 
-[(]{lang=zxx}The pleiers goen out sìngìng, the Grukar and the Grukares son behind them, still fighting with Hildrik thruu the gate of the yard.[)]{lang=zxx}
+[(]{lang=zxx}Dhò pleiòrz goen aut sìngìng, dhò Grukar ànd dhò Grukares sòn bìháind dhem, stìl faitìng wìdh Hildrik thruu dhò geit òv dhò yard.[)]{lang=zxx}
 
 :::
 

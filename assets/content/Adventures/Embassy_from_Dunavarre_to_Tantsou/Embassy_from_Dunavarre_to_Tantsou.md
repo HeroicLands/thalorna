@@ -3,7 +3,7 @@ shortcode: embsydnvrtantsou
 name: {full: Embassy from Dúnavarre to Tantsou}
 type: scenario
 subType: adventure
-tags: []
+tags: [gm]
 data:
   parents: []
   locations:

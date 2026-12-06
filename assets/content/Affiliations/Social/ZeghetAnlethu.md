@@ -4,7 +4,7 @@ name: {full: Zeghet'Anlethu, en: [The Relic Hunters]}
 type: affiliation
 subType: fellowship
 description: Those who go after what the old tombs hold, some for scholarship and some for sale, and who race one another to publish or to profit
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null
@@ -25,6 +25,7 @@ data:
         description: >-
           Goes into the necropoli after what they still hold, for scholarship or for sale.
     offices: {}
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []
@@ -47,6 +48,10 @@ The watch-priests who hold the ground above the old tombs are the people the hun
 ## Before You Open a Tomb
 
 What the necropoli still hold is either published for scholarship or sold, and the fellowship does not choose between the two. A hunter who means to publish should find the watch-priests before the tomb. A hunter who means to sell should expect the same watch-priests to find him.
+
+## The Fellowship Now {#present}
+
+The Relic Hunters go into the old tombs and necropoli of [[place-aukhelathrgq|Au'Khelathu]] after what they still hold, some for a publishable find and some for a sellable one. The fellowship does not choose between the two motives, and its scholars and dealers share a banner and nothing else. Members race one another to the same tombs, and a tomb one of them opens is picked clean fast. The watch-priests who hold the ground above the tombs are the people the hunters must pass.
 
 ## See Also {#see-also}
 

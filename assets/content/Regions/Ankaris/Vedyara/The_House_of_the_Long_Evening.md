@@ -32,6 +32,10 @@ What is overheard in the second court is written up in the fourth, the same nigh
 
 The Mistress of the Long Evening is dying, and the succession is being contested between three candidates who each hold a different part of what the House knows about the last king. The part that matters is not in the ledger-room. It has never been written down at all.
 
+## The Present {#present}
+
+The Mistress of the Long Evening is dying, and three candidates contest the succession, each holding a different part of what the House knows about the last king. The part that matters is not in the ledger-room and was never written down. The House sells discretion about what is said inside and none about who comes in by the street door, and uses the garden door for its handlers, for the few clients a Mistress decides are worth more unseen, and for anyone it is moving out of the city. What is overheard in the second court is written up in the fourth the same night, and a second copy of the ledger-room's contents is kept elsewhere in the city, which every Loom-Master assumes and none has located. The Council has never tested the grant that gave the House the building.
+
 ## See Also {#see-also}
 
 [[affiliation-twilighths|The Twilight House]]

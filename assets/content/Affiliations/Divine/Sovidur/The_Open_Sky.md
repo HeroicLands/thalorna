@@ -56,6 +56,7 @@ data:
   economy: []
   lore: []
   parents: []
+  range: [khzryndsrtrgn]
   relations: {ashanpnthn: aligned, strmcltsbzhrms: rival}
   packFolder: ashaian
 sohl: {system: {commonSkills: [bazhramis, korsadra]}}
@@ -130,6 +131,10 @@ A guest who has eaten a tribe's salt is protected to the edge of its country, an
 That difference is what crosses the border. A Dunhari herder who will never be admitted to a lineage can be marked by the sky on the steppe side, and the steppe shamans who preach in Dunhara find their listeners among exactly those herders. The cults have organized formal denunciations of such shamans. A denounced shaman answers to his dovaq first, and the denunciation reaches his tribe as a message it may choose to ignore.
 
 The [[affiliation-ataros|Faith of Ataros]], the fire-faith of the [[affiliation-tribestrzd|Tribes of Atarzád]], is a different kind of thing: one priesthood, fire-temples with roofs over their altars, and a ladder that answers to correct technique. The tribes trade with the fire-priests and let a caravan priest kindle his flame at their camps. Their shamans find the temples strange, and say that a god kept indoors cannot see what is sworn in front of him. In the south, where the oasis cities are close, some shamans also keep the [[affiliation-zurathra|Faith of Zúrathra]], and take the Mother of the Oasis for the earth-mother under a settled people's name.
+
+## The Sky and the Banner {#present}
+
+A dovaq of the northern steppe is gathering tribes by victory and by marriage, and each tribe that swears to him swears under open sky, as every oath on the steppe is sworn. The shamans are asked what the sky says of him, and they do not agree. The [[affiliation-khqdrtrb|Khaaqidur]] shaman has burned seed twice on the question and given two answers, and the Savaghur ask the eldest shaman of the Jobizur for a reading before they choose. A shaman's answer now moves riders, and the shamans know it.
 
 ## Plot Hooks
 

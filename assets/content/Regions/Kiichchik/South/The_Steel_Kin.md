@@ -92,6 +92,10 @@ The steel beyond the weight is the kin group's own. It goes down to [[place-nepa
 The smallest of the six kin groups is down to two old smiths, a brother and a sister, and neither has children. When they die, their part of the making dies with them unless they teach it, and the guild's rules let them teach it only to a husband or wife of their kin. The other five heads have each put forward a marriage. Toshel Ne'ok's candidate is her own grandson, and the other four have noticed.
 :::
 
+## The Present Quarrel {#present}
+
+The guild's quarrel is with the people who weigh and sell its steel. Every year the capital's inspectors weigh each kin group's steel against the cords, and a kin group whose weight falls short pays the difference before it sells anything. The inspectors are never satisfied, and the guild's speaker meets them at the edge of the town and walks them to each forge. The steel beyond the weight is marked with its kin group's mark and carried down to [[place-nepaxel|Ne' P'ashel]], and the merchants there want to buy at the forges instead of after the porters have carried the steel to the market. The kin groups refuse to sell at the forges. The workers in gold, silver and obsidian of the town's upper half hold that their temple work stands first at the fire of K'ayik Ch'alish, and the two halves quarrel over the order in which their Bearers of the Coal climb the stair. The largest kin group is led by [[being-toshelneok|Toshel Ne'ok]], who has no patience for visitors. Unmarked steel on sale anywhere in the south is a theft from the Sun Lord's weight, and the guild pays to learn who sold it.
+
 ## See Also {#see-also}
 
 [[place-nekiahkul|Ne' Ki'ahkul]]

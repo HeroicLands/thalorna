@@ -4,7 +4,7 @@ name: {full: Thaiya Lenuret}
 type: being
 subType: npc
 description: "A hunter of the Zeghet'Nelgu who enjoys the pageantry more than the danger"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

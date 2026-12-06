@@ -23,6 +23,10 @@ data:
 
 The way to plan a journey through this selat is by its wells. The quarries lie only a few days' ride behind the desert march of [[place-khuqetmiglet|Khuqet-Miglet]], and the quarry-roads and the well-lines run between them across sun-burned stone. Where a well or a canal reaches, there are villages, estates and temple lands, and the farmers there owe their share of the harvest and labor on the water-works like any in the empire; between them the country is stone and sky, and a garrison keeps the road.
 
+## Current Situation {#present}
+
+The wells do not fail with the flood. The grain does, and the quarry gangs are paid in it, so the Halzi'a has cut their hours to stretch his stores. The stone cut for the temples waits at the quarry heads, entered as awaiting transport. The roads to the valley are open, but the carts that would carry the stone are the ones the garrison needs for grain. The villages and temple estates on the ground the water reaches still owe their harvest, and the chief temple of Chelsur at the seat offers rites for a river that does not rise.
+
 ## Settlements {#settlements}
 
 [[place-iaqetleqa|Iaqet-Leqa]] (~4,600)

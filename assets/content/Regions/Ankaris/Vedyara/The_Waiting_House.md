@@ -37,6 +37,10 @@ The two Nine Houses that use the place would be surprised and offended to be tol
 The house's difficulty is not the court. It is the gap between the conch and the pyre. A [[affiliation-thresholdkeepers|Threshold-keeper]] with a warrant and one well-framed question reaches past everything the vow can do, and the warrants are licensed for inheritance and for murder and refused for trade. A merchant house of the city is presently trying to have them read the other way, in a matter that the men on the ground floor already know more about than the petitioner does.
 :::
 
+## The Present {#present}
+
+The house holds sealed parcels for a fee, by the day, for any house that asks. Parcels go in at the ground-floor counter under their owners' seals and are entered on the ledger as storage; the seals are honored and no consignment has been lost in four generations. The Kulena of the quarter holds the house's charter in his records, the crown's assay has no interest in a building that neither cuts nor sells, and two of the [Nine Houses]{.name data-type="affiliation"} use it regularly. Strangers arrive at all hours carrying small things they do not open.
+
 ## See Also {#see-also}
 
 [[place-chendrapur2|Chendrapur]]

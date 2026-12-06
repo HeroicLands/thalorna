@@ -4,7 +4,7 @@ name: {full: Mirthana Kervanion}
 type: being
 subType: npc
 description: "A sapper of Korinthea, trained in tunnel construction and demolition, who aspires to become a master sapper and design fortifications."
-tags: [draft, soldiery]
+tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null
@@ -421,7 +421,7 @@ Creative problem solver, skilled in demolition, agile.
 
 ## Social
 
-Mirthana is affiliated with the local [Engineers' Guild]{.name data-type="affiliation/guild"}.
+Mirthana is affiliated with the local engineers' guild.
 
 As a Helionite man-at-arms (sapper), Mirthana occupies a recognized social niche within Helionis society.
 

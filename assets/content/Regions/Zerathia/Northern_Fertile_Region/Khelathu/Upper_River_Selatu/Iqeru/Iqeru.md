@@ -12,6 +12,7 @@ data:
   parents: [iqeruselat]
   population: {actual: 6900}
   type: town
+  holder: affiliation-uqaa
   market: regional
   packFolder: regkhsett
   government: selatiqeru

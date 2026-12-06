@@ -26,30 +26,32 @@ data:
           Held in service or debt to a household, and answerable through its head rather than in their own name.
       - level: 2
         title: Kinsman
-        description: Of a household's blood, entitled to its protection, its feud and its share.
+        description: >-
+          Of a household's blood, entitled to its protection, its feud and its share.
       - level: 3
         title: Householder
         description: >-
           Head of a tent, holding its herds and its people and speaking for them at the moot.
       - level: 4
         title: Elder
-        description: Senior of a lineage, whose memory of custom and precedent settles what the young dispute.
-      - level: 5
-        title: Dovaq
         description: >-
-          Chief of the tribe, chosen by the elders from the strongest line and holding the office while the herds are fat and the wells held.
+          Senior of a lineage, seated at the moot, whose memory of custom and precedent settles what the young dispute.
     offices:
-      Dovaq: Chief of the tribe, speaking last at the moot and unable to raise a raid, move a camp or sell passage without its assent.
-      Elder: Senior of a lineage, seated at the moot, whose recollection of custom settles what the young dispute.
-      Shaman: Keeper of the storm rites, the weather-reading and the laying-out ground.
-      War Captain: Leader of the warband, held by whoever the riders will follow.
+      Dovaq: >-
+        Chief of the tribe, speaking last at the moot and unable to raise a raid, move a camp or sell passage without its assent. Held by a Householder or an Elder.
+      Shaman: >-
+        Keeper of the storm rites, the weather-reading and the laying-out ground. Held by a Kinsman or above.
+      War Captain: >-
+        Leader of the warband, held by whoever the riders will follow. Held by a Kinsman or above.
       Guide: >-
-        Holder of the tribe's routes and wells, sent with a caravan that has bought passage.
+        Holder of the tribe's routes and wells, sent with a caravan that has bought passage. Held by a Householder or an Elder.
       Keeper of the Feud: >-
-        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned.
-      Water-Warden: Keeper of the tribe's wells and owned oases, and of the order in which the herds are watered.
+        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by a Householder or an Elder.
+      Water-Warden: >-
+        Keeper of the tribe's wells and owned oases, and of the order in which the herds are watered. Held by a Householder or an Elder.
   seat: null
-  population: {actual: null}
+  range: [hskrrgn]
+  population: {actual: 1500}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
@@ -80,7 +82,7 @@ That arrangement is failing. A drought dried the seasonal water two years ago, t
 
 ## The Dovaq and the Warband {#present}
 
-The dovaq is [Ghotazkharu Koserur]{.name data-type="being/npc"}, an old man who has held the tribe together by patience and has little taste for a hard stroke. The warband, [[affiliation-tghsvrnksrr|the Tigh'Savaran]], is the other half of the tribe's strength, and its captain, [Orqazkenod Koserur]{.name data-type="being/npc"}, holds the dovaq's leave to act as he sees fit for one season. The tribe has two ways left to survive: to win the captives back by force, or to buy the Jobizur's protection with its independence. The dovaq is leaning toward the second and the warband toward the first.
+The dovaq is [[being-ghotazkharu|Ghotazkharu Koserur]], an old man who has held the tribe together by patience and has little taste for a hard stroke. The warband, [[affiliation-tghsvrnksrr|the Tigh'Savaran]], is the other half of the tribe's strength, and its captain, [[being-orqazkenodksrr|Orqazkenod Koserur]], holds the dovaq's leave to act as he sees fit for one season. The tribe has two ways left to survive: to win the captives back by force, or to buy the Jobizur's protection with its independence. The dovaq is leaning toward the second and the warband toward the first.
 
 ## Caravans
 

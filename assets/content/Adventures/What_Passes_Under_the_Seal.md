@@ -4,7 +4,7 @@ name: {full: What Passes Under the Seal}
 type: scenario
 subType: adventure
 description: "A whole caravan comes down the Khazrin road to Tahrodan under one fire-temple's seal, the governor wants it opened, the priests call that sacrilege, and a scribe of the High Shekhul is held in the toll-house, her tablet of weights locked in the clerk's box and not yet read."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [tahrodan, valmakhend, grtfiretmpl]

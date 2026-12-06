@@ -99,5 +99,5 @@ The Epistémion began as a federation of all inquiry in which a scholar of ethic
 [[being-cllgethlctrr|Lecturer of the College of Ethics]], [[being-cllgethstdnt|Student of the College of Ethics]]
 : the college's teachers and its students from abroad
 
-[[scenario-scndwtnsthrn|The Second Witness]]
+[[scenario-scndwtnsthrn|The Second Witness]]{.show}
 : the adventure of a student of the college whose find goes missing from the library before it can be witnessed

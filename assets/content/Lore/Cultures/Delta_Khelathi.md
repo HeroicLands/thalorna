@@ -4,7 +4,7 @@ name: {full: Delta Khelathi}
 type: lore
 subType: culture
 description: "The Khelathi of the delta provinces: port, marsh and garden people, half turned toward the sea and the foreign quarters."
-tags: [draft]
+tags: []
 data:
   parents: [khelathiclt]
   appearanceProfile:

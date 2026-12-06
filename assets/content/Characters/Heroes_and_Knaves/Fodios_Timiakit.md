@@ -542,7 +542,7 @@ Rival Perfumer [Fritash Fotokar]{.name data-type="being/npc"}
 : The only craftsman working at anywhere near Fodios' level, Fritash is driven by bitter envy and has begun spreading rumors that Fodios' fragrances contain narcotic additives and that he has achieved his reputation through illicit magic rather than legitimate skill. Fritash has also been systematically recruiting away Fodios' few apprentices.
 
 The abbot [Malthas]{.name data-type="being/npc"}
-: A zealous monk of the eastern rite who suspects Fodios's use of animal musks and certain exotic botanicals to constitute forbidden practices. He has begun a quiet inquiry into whether Fodios's work breaks religious law, putting him in danger even if the charge is unfounded.
+: A zealous monk of the [[affiliation-eastrnrite|Eastern Rite]] who suspects Fodios's use of animal musks and certain exotic botanicals to constitute forbidden practices. He has begun a quiet inquiry into whether Fodios's work breaks religious law, putting him in danger even if the charge is unfounded.
 
 ### Affiliations
 
@@ -561,7 +561,7 @@ The Poisoner's Commission
 : A client who will not give his name orders a fragrance that must carry certain notes while hiding a particular poison. The fee would fund years of research. Fodios sees at once what it is for. When he refuses, the client names himself as an official of the League and promises to ruin him.
 
 The Lost Expedition
-: A scholar tells Fodios that a botanical expedition to the fabled [Shimmer Gardens]{.name data-type="place"} in the far south has gone missing. The gardens are said to bear a flower that blooms once in a hundred years, with a nectar that might yield the perfect fragrance. A backer offers to finance a search party, but the road is long and very likely fatal.
+: A scholar tells Fodios that a botanical expedition to the fabled Shimmer Gardens in the far south has gone missing. The gardens are said to bear a flower that blooms once in a hundred years, with a nectar that might yield the perfect fragrance. A backer offers to finance a search party, but the road is long and very likely fatal.
 
 :::secret {title="What the Game Master knows"}
 The merchant house of Thorne ordered the attack at Fodios's wedding, and the official records list them as innocent. The rumors that Fodios adds narcotics or sorcery to his scents come from Fritash Fotokar, whom the house pays. His young apprentice, [Karvánikos Farmakakit]{.name data-type="being/npc"}, is Fritash's spy.

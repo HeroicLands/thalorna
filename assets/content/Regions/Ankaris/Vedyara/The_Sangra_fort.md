@@ -31,6 +31,10 @@ They have never raised another. They keep the fort instead, garrisoned, provisio
 
 Sixty men, a commander who serves three years, a shrine-ushtaka seconded from the [[place-pssshrines|Pass-Shrine]] above, and a supply line that runs on [[affiliation-hvarnguides|Hvarn]] pack-trains through country the janpodas have no authority in whatever. Everyone involved understands the arrangement; nobody involved has written it down. A commander, asked by a visiting janpoda priest what the fort is for, answers in four words: "To be here, standing."
 
+## The Present {#present}
+
+Sixty men hold the fort under a commander who serves three years, with a shrine-ushtaka seconded from the [[place-pssshrines|Pass-Shrine]] above. The janpodas of the [[place-bharavarivr|Bharava circuit]] garrison, provision and man it in rotation, and the supply line runs on [[affiliation-hvarnguides|Hvarn]] pack-trains through country the janpodas have no authority in. Nobody has written the arrangement down. [[affiliation-shikhalaya|Shikhalaya]] raises the fort at every gathering as an intrusion into a frontier it considers its own to watch, has never done more than raise it, and would be embarrassed if the janpodas offered to hand the place over. A commander asked by a visiting janpoda priest what the fort is for answers in four words: "To be here, standing."
+
 ## See Also {#see-also}
 
 - [[lore-conchdoor|The Conch-Door Incursion]]—the invasion the fort answers

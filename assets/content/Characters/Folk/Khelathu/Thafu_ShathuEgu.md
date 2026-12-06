@@ -4,7 +4,7 @@ name: {full: Thafu Shathu'Egu}
 type: being
 subType: npc
 description: "The Halzi'a of the sea-margin salt-pans, who sets his pan-gangs' work by the tide."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -53,3 +53,5 @@ Thafu Shathu'Egu is a 50-year-old man who stands 5'8" tall with a light build. H
 # Dossier {#dossier}
 
 Thafu Shathu'Egu is the Halzi'a of [[affiliation-selatchathu|The Selat of Chathu]], the sea-margin of salt-pans and natron flats. His revenue is salt and the curing of the lesser villages' catch, and he sets the pan-gangs' work by the tide and the weather. His house at [[place-chathu|Chathu]] smells of brine in every season.
+
+He wants to trade the pans' salt and natron upriver for grain, and to keep that grain in his own vaults.

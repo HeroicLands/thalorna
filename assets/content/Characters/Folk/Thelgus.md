@@ -4,7 +4,7 @@ name: {full: Thelgus}
 type: being
 subType: npc
 description: "A rival who spreads rumors that a performer's music is tainted and his scars a mark of a curse"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

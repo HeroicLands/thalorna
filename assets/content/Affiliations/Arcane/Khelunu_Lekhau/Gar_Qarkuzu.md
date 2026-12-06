@@ -3,6 +3,7 @@ shortcode: garqarquzu
 name: {full: Gar-Qar'kuzu, en: [House of the Balance, The House of Order]}
 type: affiliation
 subType: arcanetradition
+description: "The House of the Balance, the Khelathi arcane tradition of the binding oath, the standing ward and the seal that is not opened."
 tags: [gethunu-lekhau, arcane, khelathi]
 data:
   culture: khelathiclt

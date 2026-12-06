@@ -447,11 +447,11 @@ Lofáhr stands 6'4" tall with a heavy build. He has tanned weathered skin, black
 
 ### Blood and Training
 
-Born to a modest trading family in the [[affiliation-byzarianlg|Bizarian League]], Lofáhr showed early aptitude for violence—an unfortunate gift in a peaceful child. At fourteen, his parents, despairing of his tendency to solve every problem through physical domination, contracted him to the [Silver Vipers]{.name data-type="affiliation"} as an apprentice. The company refined his raw ferocity into disciplined lethality, and Lofáhr discovered that mercenary life suited his nature perfectly. No moral ambiguity here—kill those you're hired to kill, protect those you're paid to protect, and ask no unnecessary questions.
+Born to a modest trading family in the [[affiliation-byzarianlg|Bizarian League]], Lofáhr showed early aptitude for violence—an unfortunate gift in a peaceful child. At fourteen, his parents, despairing of his tendency to solve every problem through physical domination, contracted him to the Silver Vipers as an apprentice. The company refined his raw ferocity into disciplined lethality, and Lofáhr discovered that mercenary life suited his nature perfectly. No moral ambiguity here—kill those you're hired to kill, protect those you're paid to protect, and ask no unnecessary questions.
 
 ### The Rise of the Silver Vipers
 
-For fifteen years, Lofáhr rose through the Vipers' ranks, distinguishing himself through an almost supernatural combination of courage and strategic brilliance. He commanded the [Viper Guard]{.name data-type="affiliation"}, an elite unit of fifty warriors who never suffered a contracted defeat. Battles were won not through superior numbers but through Lofáhr's capacity to identify a foe's psychological weaknesses and exploit them ruthlessly. He became known as "the Serpent's Head"—the decisive instrument of the Vipers' will.
+For fifteen years, Lofáhr rose through the Vipers' ranks, distinguishing himself through an almost supernatural combination of courage and strategic brilliance. He commanded the Viper Guard, an elite unit of fifty warriors who never suffered a contracted defeat. Battles were won not through superior numbers but through Lofáhr's capacity to identify a foe's psychological weaknesses and exploit them ruthlessly. He became known as "the Serpent's Head"—the decisive instrument of the Vipers' will.
 
 ### The Dissolution and After
 
@@ -518,7 +518,7 @@ The Harbor Consortia of [[place-chrysamar|Krisamar]]
 
 ### Enemies
 
-[Nishánikos the Dirge]{.name data-type="being/npc"}, Captain of the [Crimson Wolves]{.name data-type="affiliation"}
+[Nishánikos the Dirge]{.name data-type="being/npc"}, Captain of the Crimson Wolves
 : A rival mercenary company leader whose contract was chosen over his own by a major client. Nishánikos harbors deep resentment and seeks opportunities to undermine Lofáhr's reputation.
 
 The Smugglers of the Coast

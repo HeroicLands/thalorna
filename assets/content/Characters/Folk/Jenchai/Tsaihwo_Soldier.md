@@ -420,6 +420,6 @@ Each soldier serves the house that raised him and the retainer who commands his 
 
 ## Plot Hooks
 
-1. [[scenario-ltrforhawu|A Letter for Hawu]]: the garrison men at the passes beyond [[place-zujufrry|The Zuju Ferry]] stand at the gate while their captain reads a pass.
-2. [[scenario-rcbfrsnw|Rice Before the Snow]]: a bloc sends its own men up the shoulder roads with a rival load of rice.
-3. [[scenario-prfctrdhll|The Prefect in the Red Hall]]: a Shuiwojai toll-boat stops a hull bound for [[place-rinwu|Rinwu]] and asks its errand.
+1. [[scenario-ltrforhawu|A Letter for Hawu]]{.show}: the garrison men at the passes beyond [[place-zujufrry|The Zuju Ferry]] stand at the gate while their captain reads a pass.
+2. [[scenario-rcbfrsnw|Rice Before the Snow]]{.show}: a bloc sends its own men up the shoulder roads with a rival load of rice.
+3. [[scenario-prfctrdhll|The Prefect in the Red Hall]]{.show}: a Shuiwojai toll-boat stops a hull bound for [[place-rinwu|Rinwu]] and asks its errand.

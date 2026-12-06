@@ -4,7 +4,7 @@ name: {full: The Forty Days}
 type: lore
 subType: literature
 description: "The chronicle entries for the dissolution of the Kingdom of Mahanodi, set beside the glosses of the Memory-Keeper's commentary—the dead king, the petition to the Vyalendra priest, the forty-day sabhra and its decree."
-tags: [draft]
+tags: []
 data:
   culture: vedyariclt
   form: chronicle
@@ -19,7 +19,7 @@ data:
   packFolder: vedyara
 ---
 
-**The Forty Days** is the dissolution of [[lore-mhndkngdm|the Kingdom of Mahanodi]] as [[place-rajavalilib|the Rajavali Library]] keeps it: the chronicle's entries, flat and dated by [[lore-mdstncnt|the Madustan count]], each followed by the gloss that the current Memory-Keeper of [[affiliation-rajeprjnpd|Rajepur Janpoda]], [Ramavahan Smiritibhara]{.name data-type="being/npc"}, gives it in his commentary on the dissolution. The year of the entries, the two hundred and fortieth of the count and the first of [[lore-agecopyists|the Age of Copyists]] (1 AC), is 241 BF. The originals lie in [[place-shitakoshta|Shitakoshta]], the library's oldest vault. The chronicle enters what was done; the commentary weighs it, and it keeps apart what the record states and what tradition adds.
+**The Forty Days** is the dissolution of [[lore-mhndkngdm|the Kingdom of Mahanodi]] as [[place-rajavalilib|the Rajavali Library]] keeps it: the chronicle's entries, flat and dated by [[lore-mdstncnt|the Madustan count]], each followed by the gloss that the current Memory-Keeper of [[affiliation-rajeprjnpd|Rajepur Janpoda]], [[being-ramavasmirit|Ramavahan Smiritibhara]], gives it in his commentary on the dissolution. The year of the entries, the two hundred and fortieth of the count and the first of [[lore-agecopyists|the Age of Copyists]] (1 AC), is 241 BF. The originals lie in [[place-shitakoshta|Shitakoshta]], the library's oldest vault. The chronicle enters what was done; the commentary weighs it, and it keeps apart what the record states and what tradition adds.
 
 : The Forty Days {#chronicle}
 

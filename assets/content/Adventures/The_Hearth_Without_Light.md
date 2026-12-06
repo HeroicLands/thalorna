@@ -4,7 +4,7 @@ name: {full: The Hearth Without Light}
 type: scenario
 subType: adventure
 description: "In a ruined temple estate the clans will not graze, a fire gives no light, and the cattle that stray near it come out as ash."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [shuremis]
@@ -35,6 +35,15 @@ Read [[place-shuremis|Shuremis]] first. The adventure assumes the creed of the [
 - **The soldier.** A character posted with the warriors of [[place-vuthraka|The Wild Flame]] to watch a clan's cattle-ground has seen lights in the pens and a herd that moves in step. The captain orders the watch kept and sends no more men.
 - **The leader.** [Ndumbo]{.name data-type="being/npc"}, a chieftain of a herding clan, has lost the best of his herd to the ground and fears what the moot will say of his clan's neglect. His herders, each an [[being-okharikhrdr|Okharik Herder]], carry his offer to strangers on the track: grazing and a seat at his fire for the matter closed.
 - **The wanderer.** A character who walks [[affiliation-yenorzhrng|the Spirit Path]], or who has slept beside a cairn of the grazing, has been told by a cairn to go to the ruin and told nothing else, and cannot say why.
+
+## The Opening {#opening}
+
+Read or paraphrase this as the party tops the rise at noon:
+
+> A wall of dry-laid stone runs across the rise. At its gate stands a cairn with its flame-mark chiseled out, and the stone where the mark was is black. Beyond the wall the ground is not grass but trodden ash, gray to the far side, where the pens stand in a ring before a granary. Cattle stand in the ash, dozens of them, the color of banked hearth-ash, and none of them grazes. None of them makes a sound. A young herder sits on the wall with his knees drawn up and watches them, and when he sees you he lifts a hand without taking his eyes off the herd.
+
+> [!TIP]
+> Noon is the herd's quietest hour, and Zhonko watches from the wall then. Let the players ask him why he watches before the ash-kine give them a reason to know.
 
 ## Scenes {#scenes}
 

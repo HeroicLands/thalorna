@@ -41,7 +41,8 @@ data:
       War Captain: Leader of the warband, held by whoever the riders follow.
       Escort: Rider sent with a caravan bound for the Tellumel or Amradad that has bought the tribe's escort.
   seat: null
-  population: {actual: null}
+  range: [dkrqrrgn]
+  population: {actual: 2000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
@@ -64,7 +65,7 @@ The rows are the tribe's account of its feuds, and the stone-setter can say, row
 
 ## How the Tribe Is Led
 
-The dovaq is [Atazyaqnar Diqrakur]{.name data-type="being/npc"}, "great dusk", a man in his late forties whose row runs twenty-two stones, eleven of them for Atarzád herdsmen of the [Burqalod]{.name data-type="affiliation/polity"}. The Diqrakur hire out as escorts to caravans bound for the [[place-swoasisbelt|Tellumel]] and [[affiliation-kngdmmrdd|Amradad]], because a tribe that guards a string does not raid it, and they raid the outer gardens of the Tellumel when they dare.
+The dovaq is [[being-atazyaqnardqrkr|Atazyaqnar Diqrakur]], "great dusk", a man in his late forties whose row runs twenty-two stones, eleven of them for Atarzád herdsmen of the [Burqalod]{.name data-type="affiliation/polity"}. The Diqrakur hire out as escorts to caravans bound for the [[place-swoasisbelt|Tellumel]] and [[affiliation-kngdmmrdd|Amradad]], because a tribe that guards a string does not raid it, and they raid the outer gardens of the Tellumel when they dare.
 
 ## Feuds
 

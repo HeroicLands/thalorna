@@ -45,6 +45,12 @@ data:
         Hears the disputes of boatmen and merchants by the shared customary law.
       Keeper of the Mint: >-
         Strikes the silver the river trade runs on and answers to the prince for its weight.
+      Clerk of the Mint: >-
+        Stamps the mint's receipts and keeps its seal-press under the Keeper of the Mint. Held by a Boatman or a Burgher.
+      Fur Grader: >-
+        Sets the port's grade on each bale of furs that comes ashore on the quays and signs the tally. Held by a Boatman or a Burgher.
+      Master Mill-Wright: >-
+        Heads the port's mill-wrights, who build the wheels and sluice gates of the prince's mills, and buys the oak for them in the prince's pay. Held by a Burgher.
   seat: brlvsh
   population: {actual: null}
   territorial_population: {actual: 550000}
@@ -89,6 +95,46 @@ data:
       population: {actual: 500}
       market: subsistence
       notes: "A hamlet-sized village of rope-makers and net-menders."
+    - settlement: Yarovesh
+      polity: affiliation-prncdmbrlvsh
+      location: place-velanthrgn
+      type: town
+      fortification: palisade
+      stronghold: null
+      holder: affiliation-prncdmbrlvsh
+      population: {actual: 3000}
+      market: local
+      notes: "A salt-works town downriver of the port."
+    - settlement: Charashov
+      polity: affiliation-prncdmbrlvsh
+      location: place-velanthrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-prncdmbrlvsh
+      population: {actual: 800}
+      market: local
+      notes: "A village of rope-walkers and sail-makers that supplies the port."
+    - settlement: Tvekashov
+      polity: affiliation-prncdmbrlvsh
+      location: place-velanthrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-prncdmbrlvsh
+      population: {actual: 700}
+      market: subsistence
+      notes: "A village of charcoal-burners and pitch-boilers in the pine woods."
+    - settlement: Vrelashov
+      polity: affiliation-prncdmbrlvsh
+      location: place-velanthrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-prncdmbrlvsh
+      population: {actual: 600}
+      market: subsistence
+      notes: "A village of reed-cutters and eel-fishers on the river flats."
   economy: []
   lore: [humanflk, tarvalturn]
   parents: []

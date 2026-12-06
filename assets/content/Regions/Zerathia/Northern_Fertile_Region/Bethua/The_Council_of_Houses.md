@@ -24,6 +24,15 @@ data:
         title: Dómissa
         description: >-
           House-Mother of a recognized clan, holding its seat in the Council.
+      - level: 2
+        title: Metrissa
+        description: >-
+          The sovereign, presiding over the Council as First of the Houses.
+    offices:
+      First of the Houses: >-
+        The Metrissa's place at the head of the Council. Held at the rank of Metrissa.
+      Speaker of the Council of Houses: >-
+        Presides in session and holds no vote beyond her own.
   seat: bethura
   population: {actual: null}
   economy: []

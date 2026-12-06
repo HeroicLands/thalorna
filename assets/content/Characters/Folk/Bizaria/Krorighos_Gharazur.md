@@ -4,7 +4,7 @@ name: {full: Krorighos Gharazur, en: [Lord Arsir Krorighos Gharazur]}
 type: being
 subType: npc
 description: A wealthy collector and patron of the arts who has commissioned several major pieces, named in Kalida Kourkásios.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Arsir
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [chrysamar]
   affiliations: {}
   gender: male
   species: humanflk

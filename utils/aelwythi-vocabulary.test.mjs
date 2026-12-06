@@ -3,6 +3,7 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import test from "node:test";
+import { isDeepStrictEqual } from "node:util";
 import YAML from "yaml";
 import { splitFrontmatter } from "@heroiclands/package-build/engine/diagnostics";
 import { WORD_CLASS_BASES, parseWordClass } from "@heroiclands/package-build/engine/word-classes";
@@ -70,12 +71,17 @@ test("Aelwythi records an expression for every concept in the current inventory"
         glossaryWords.length,
         "the published dictionary includes every glossary word",
     );
+    // Homophones share a spelling, so an entry is found by its spelling and its senses.
     for (const word of glossaryWords) {
-        const entry = projected.find(({ name }) => name === word.form);
-        assert(entry, `${word.form} must reach the dictionary`);
-        assert.deepEqual(
-            entry.senses.map(({ text }) => text),
-            [word.gloss].flat(),
+        const entries = projected.filter(({ name }) => name === word.form);
+        assert(entries.length, `${word.form} must reach the dictionary`);
+        assert(
+            entries.some((entry) =>
+                isDeepStrictEqual(
+                    entry.senses.map(({ text }) => text),
+                    [word.gloss].flat(),
+                ),
+            ),
             word.form,
         );
     }
@@ -125,7 +131,17 @@ test("the published word list appears after its reading guidance and before the 
     assert(sections?.length, "frontmatter must request a real published dictionary");
     const rendered = insertLexicalSections(body, sections).markdown;
     const entries = [...rendered.matchAll(/\.dictionary-entry\}/g)];
-    assert.equal(entries.length, glossaryWords.length, "every entry is published once");
+    const spellings = new Map();
+    for (const { form } of glossaryWords) {
+        const key = form.normalize("NFC");
+        spellings.set(key, (spellings.get(key) ?? 0) + 1);
+    }
+    const homographs = [...spellings.values()].filter((count) => count > 1).length;
+    assert.equal(
+        entries.length,
+        glossaryWords.length + homographs,
+        "every entry is published once, and a shared spelling heads its entries",
+    );
     assert(rendered.indexOf("Questions are given") < entries[0].index);
     assert(entries.at(-1).index < rendered.indexOf("## How to read the tables"));
     for (const word of glossaryWords)

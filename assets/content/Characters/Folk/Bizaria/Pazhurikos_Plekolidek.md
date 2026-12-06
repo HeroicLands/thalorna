@@ -4,7 +4,7 @@ name: {full: Pazhurikos Plekolidek, en: [Merchant-Lord Pazhurikos Plekolidek]}
 type: being
 subType: npc
 description: A wealthy trader whose hunting party was decimated by a great predator and who blames Mivios Zapemes for failing to eliminate the beast.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Merchant-Lord
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [karvashion2]
   affiliations: {}
   gender: male
   species: humanflk

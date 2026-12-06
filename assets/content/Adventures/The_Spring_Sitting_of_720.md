@@ -4,7 +4,7 @@ name: {full: The Spring Sitting of 720}
 type: scenario
 subType: campaign
 description: "A campaign frame for Kalipsa's election year, when the Harbormaster's single term ends at the spring sitting, the two parties of the Captains' Council count the same hulls, and each hires outsiders to find leverage, votes and tonnage."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [calypsaisle, calypsacity, sealawhall, kalipsarun]

@@ -4,7 +4,7 @@ name: {full: Balinta}
 type: being
 subType: npc
 description: "A wealthy advocate whose successes owe more to the arrangement of witnesses than to the law, and who is very hard to prove anything against"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

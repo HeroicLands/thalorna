@@ -4,7 +4,7 @@ name: {full: The Green Bough}
 type: scenario
 subType: adventure
 description: "At the thaw on the Western March a ransom-carrier who went down the war pass under the green bough has not come back, a baron means to cross before the custom allows by the shepherds' way over an Áelendan clan's ground, and the bough that every family on both sides relies on is on trial at Durvalis."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [westernmrch, kemthoza, mirgonlodge, grumagando, bldfldmalnebris, durvalis, talothe]

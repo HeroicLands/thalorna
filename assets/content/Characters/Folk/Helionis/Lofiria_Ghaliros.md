@@ -12,7 +12,7 @@ data:
   occupation: Arsir
   lore: []
   culture: helioniteclt
-  homes: []
+  homes: [velysara]
   affiliations: {}
   gender: female
   species: humanflk

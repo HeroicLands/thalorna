@@ -4,7 +4,7 @@ name: {full: Gar-Sa'Akutu, en: [The Sa'Akutu Family]}
 type: affiliation
 subType: lineage
 description: A military house of long standing, its men commanders and its women placed to advance the line's interests at court
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null
@@ -29,6 +29,7 @@ data:
         description: >-
           Holds the land and answers at law for the house, and sets the course of its placements.
     offices: {}
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []

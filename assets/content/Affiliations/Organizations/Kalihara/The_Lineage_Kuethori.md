@@ -51,7 +51,7 @@ sohl: {system: {commonSkills: [kalihrlng]}}
 
 ## Overview {#overview}
 
-The Kuethori (_kuethori_, swift current) holds [[place-klhrkthrgap|the Kuethori Gap]], the gorge by which the water of [[place-klhrlake|the Bowl Lake]] leaves the interior. The lineage holds it from the outlet to the foot of [[place-klhrring|the Ring]], with the ledge road along its wall, and it holds the work that lies across the riverbed at the head of the gap, [[place-stillwatersill|the Still-Water Sill]]. The village of [[place-kuethori|Kuethori]] on the southern lakeshore is its seat and carries its name. Below the gorge the river reaches the sea at a mouth with no port, and the lineage does not go down it.
+The Kuethori (_kuethori_, swift current) holds [[place-klhrkthrgap|the Kuethori Gap]], the gorge by which the water of [[place-klhrlake|the Bowl Lake]] leaves the interior. The lineage holds it from the outlet to the foot of [[place-klhrring|the Ring]], with the ledge road along its wall, and it holds the work that lies across the riverbed at the head of the gap, [[place-stillwatersill|the Still-Water Sill]]. The village of [[place-kuethori|Kuethori]] on the southern lakeshore is its seat and carries its name. At the foot of the gorge the river reaches the sea at [[place-vashuran|Vashurán]], the port at its mouth, and the ledge road ends on the slope above the town. The lineage's holding ends at the foot of the Ring: the harbor and the quay are the port's, kept by its Harbor-Warden, and a Kuethori walks the ledge beside every load of spice that goes down it and comes back up.
 
 ## Character
 
@@ -59,7 +59,7 @@ The lineage's business is the lake. The Kuethori hold that the sill keeps the la
 
 Of the great lineages of the island, the Kuethori stand to lose the most by the failing. The lake has risen three hands above the lineage's marks, and the lowest terraces of [[place-koathevoi|Koathevoi]] are under water. The sill is as gray, and gives as much under the hand, as in the oldest account anyone has of it, and the custodians do not hold the [Rite of Last Tending]{.name data-type="lore/custom"} for a work that is not dark. The village argues, openly and often, whether a live work can be given up, and whether the lineage should be the first to say that it has.
 
-The ledge road is the lineage's second charge. Nobody goes down the gorge without a Kuethori on the ledge, and in [Deepwater]{.name data-type="lore/calendar"} the lower ledge goes under and the gap is closed.
+The ledge road is the lineage's second charge. Nobody goes down the gorge without a Kuethori on the ledge, and in [[lore-walksreckon|Deepwater]] the lower ledge goes under and the gap is closed.
 
 ## Relations
 

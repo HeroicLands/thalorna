@@ -40,29 +40,25 @@ data:
         title: Ruzhogar
         description: >-
           Senior elder of a lineage, holding its apprentices and its practice, and sitting in the Council of Elders at the Stone of Ranaz at the season-turns.
-      - level: 5
-        title: Vessel
-        description: >-
-          One in whom Bazhrámish is held to speak directly—recognized only by the assembled senior elders, binding on all five lineages until withdrawn for cause. A vessel's authority crosses tribal lines, overrides a chieftain on religious matters, and can summon warriors to a cause the chieftains have not endorsed.
     offices:
       Vessel of Bazhrámish: >-
-        Recognized at the Stone of Ranaz by the assent of the gathered senior shamans, and the most politically consequential thing the cults do.
+        Recognized at the Stone of Ranaz by the assent of the gathered senior shamans, and the most politically consequential thing the cults do. Held by a Pevrogar or a Ruzhogar.
       Ruzhogar: >-
-        Senior elder of one lineage and a member of the Council of Elders, which deliberates on what affects all five.
+        Senior elder of one lineage and a member of the Council of Elders, which deliberates on what affects all five. Held by a Ruzhogar.
       Zevrogar: >-
-        Wind-Reader—divinatory specialist who reads the wind for omens and the subtler signs of the god's mood. The largest lineage.
+        Wind-Reader—divinatory specialist who reads the wind for omens and the subtler signs of the god's mood. The largest lineage. Held by a Pevrogar or a Ruzhogar.
       Belgogar: >-
-        Rain-Caller—conducts the great rain-rituals at the season-turns and the emergency rites in drought. The most ritually elaborate lineage.
+        Rain-Caller—conducts the great rain-rituals at the season-turns and the emergency rites in drought. The most ritually elaborate lineage. Held by a Pevrogar or a Ruzhogar.
       Qeshvi: >-
-        Lightning-Marked—touched directly by the god, usually by vision or prophetic seizure and rarely by literal lightning, in which case the survivor's standing is higher still. The smallest lineage and the most prestigious.
+        Lightning-Marked—touched directly by the god, usually by vision or prophetic seizure and rarely by literal lightning, in which case the survivor's standing is higher still. The smallest lineage and the most prestigious. Held by a Pevrogar or a Ruzhogar.
       Ghuzmogar: >-
-        Storm-Walker—walks into storms to read them from within, and reads the great seasonal weather-systems. Demanding and dangerous.
+        Storm-Walker—walks into storms to read them from within, and reads the great seasonal weather-systems. Demanding and dangerous. Held by a Pevrogar or a Ruzhogar.
       Sehvogar: >-
-        Voice-Bearer—orator and reciter, carrying the standing repertoire of myth, hymn and ritual formula, and training apprentices in it.
+        Voice-Bearer—orator and reciter, carrying the standing repertoire of myth, hymn and ritual formula, and training apprentices in it. Held by a Pevrogar or a Ruzhogar.
       Camp Practitioner: >-
-        The resident wind-reader or rain-caller seated in every Dunhari encampment of consequence, who conducts its births, deaths, marriages and war-rituals.
+        The resident wind-reader or rain-caller seated in every Dunhari encampment of consequence, who conducts its births, deaths, marriages and war-rituals. Held by a Pevrogar.
       Keeper of the Marked Stones: >-
-        Holds, between gatherings, the marked stones by which the Warrior's Circle chooses its Voice of the Quarter—a small function of real constitutional weight.
+        Holds, between gatherings, the marked stones by which the Warrior's Circle chooses its Voice of the Quarter—a small function of real constitutional weight. Held by a Ruzhogar.
   seat: null
   range: [dunhardsrtrgn]
   population: {actual: null}
@@ -113,7 +109,7 @@ Each lineage has its own internal hierarchy: apprentice (_hamelogar_), recognize
 [[being-shadznkmrz|Shadezan Kamruz]]
 : currently the most prominent recognized vessel; the Storm Cults regard him as a chosen vessel of Bazhrámish and his counsel carries weight beyond his standing in [[affiliation-wrrscrcldnhrtrbs|the Warrior's Circle]]. The cults defer to his interpretation of religious matters on which the Council of Elders has not specifically ruled.
 
-Ruzhogar [Razashar]{.name data-type="being/npc"} of the Wind-Readers
+Ruzhogar [Razashar Teshvaran]{.name data-type="being/npc"} of the Wind-Readers
 : current senior elder of the largest lineage; presides at most Council of Elders gatherings.
 
 Ruzhogar [[being-mhrv|Mehrava]] of the Lightning-Marked
@@ -163,7 +159,7 @@ Recognized vessels of Bazhrámish wear a heavy iron torc at the throat, given at
 
 ## The Floor and the Steppe {#present}
 
-Razashar of the Wind-Readers, who presides at most gatherings of the Council of Elders, comes to the next season-turn with a grievance against the Lightning-Marked. They keep the salt toll below the [[place-twrlghtnmrkd|Tower of the Lightning-Marked]] on the [[place-palefloor|Pale Floor]], and of [[being-vhrnmrzvn|Vahrun Marzuvan]], the storm-walker the Council denounced, they say only that he went into the storm. Mehrava gives the other lineages no more than that. Razashar holds that a lineage which keeps its readings from the Council has no business taking a toll in the god's name, and the Lightning-Marked answer that the Floor is theirs to read. Among the apprentices of every lineage, stories pass of a voice in the storm over the Floor.
+Razashar Teshvaran of the Wind-Readers, who presides at most gatherings of the Council of Elders, comes to the next season-turn with a grievance against the Lightning-Marked. They keep the salt toll below the [[place-twrlghtnmrkd|Tower of the Lightning-Marked]] on the [[place-palefloor|Pale Floor]], and of [[being-vhrnmrzvn|Vahrun Marzuvan]], the storm-walker the Council denounced, they say only that he went into the storm. Mehrava gives the other lineages no more than that. Razashar holds that a lineage which keeps its readings from the Council has no business taking a toll in the god's name, and the Lightning-Marked answer that the Floor is theirs to read. Among the apprentices of every lineage, stories pass of a voice in the storm over the Floor.
 
 The northern chieftains bring a second matter. A [[lore-sowidesclt|Sovidur]] storm-shaman preaches in their camps and has a following among the young trackers at [[place-kherzulakhem|Kherzulakhem]], and they want him summoned to the Stone of Ranaz. Neither matter can be settled while the Lightning-Marked and the Wind-Readers are at odds, because a ruling needs the assent of the gathered elders, and each of the two lineages withholds its assent from anything the other proposes.
 

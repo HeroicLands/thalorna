@@ -27,6 +27,14 @@ A typical one is a ring of dry-stone wall on a spur, with a gate-tower, a cister
 
 The forts are not _shorukshetras_ (blood-fields). Their kingdoms ended in successions, debts and lost wars fought elsewhere, and their dead were burned. The hill villages keep away from them at night all the same, because a fort with its gate walled up is a place someone wanted shut.
 
+## Layers {#history}
+
+Most of the forts are seats of the small kingdoms of [[lore-hundredcrwn|the Hundred Crowns]], and the rest belong to mountain dynasties whose names change as their dynasties rise and fall. Each was left when its kingdom stopped, by succession, debt or a war lost elsewhere, and the dead were burned. When a kingdom's last garrison left, the villages below went up and walled the gate so that nothing would lair in the fort, and the walling is the janpodas' work. The fort above the Rajepur Janpoda's fields is the one recorded breach: Rajepur and two neighbors cleared it of bandits eighty-three years ago, the last armed conflict on Rajapuri ground, and walled it up again afterward.
+
+## What Is There Now {#present}
+
+A typical fort is a ring of dry-stone wall on a spur with a gate-tower, a cistern cut in the rock and the footings of a hall, its roofs long gone. Nearly every gate is walled up with rough stone by the janpodas below so that nothing lairs inside, and the forts stand above the fields like shut boxes. Shepherds use the outer walls as folds in the summer pasture and do not go inside. Bandits break a gate open when they want a hold, and the janpoda below walls it up again. Heirs come with old genealogies and a clan name written in a dead kingdom's charter and stand outside the gate. The forts are not _shorukshetras_ (blood-fields), but the hill villages keep away from them at night, because a fort with its gate walled up is a place someone wanted shut. The janpodas have never counted them.
+
 ## Hooks {#hooks}
 
 - **The charter.** A family with its clan name in a dead kingdom's charter wants its fort, and has asked the janpoda below for leave to unwall the gate. The janpoda's sabhra is divided: an occupied fort above the fields is a kingdom waiting to happen.

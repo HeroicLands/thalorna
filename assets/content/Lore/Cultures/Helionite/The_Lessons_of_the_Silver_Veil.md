@@ -4,7 +4,7 @@ name: {full: The Lessons of the Silver Veil, en: [The Eight Years]}
 type: lore
 subType: literature
 description: "The sayings a girl of the Academy of the Silver Veil learns by heart, one year's lessons in each of her eight years from twelve to twenty, gathered under the name of the Academy's founder: memory, the lyre, the songs of every city, argument, the guest and the seat, the garden, the law and the room, with the eighth year's lessons left unwritten and the first rule standing where they should be."
-tags: [draft, helionis]
+tags: [helionis]
 data:
   culture: helioniteclt
   packFolder: settinglore

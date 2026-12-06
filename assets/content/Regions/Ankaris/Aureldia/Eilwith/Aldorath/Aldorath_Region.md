@@ -74,5 +74,5 @@ The kingdom is quarreling with itself. [[being-aldrikdrthng|King Aldrik]] wants 
 [[place-eilissa|Lake Eilìssa]]
 : the lake on its western side
 
-[[scenario-yearsinoaks|Ten Winters in the Bark]]
+[[scenario-yearsinoaks|Ten Winters in the Bark]]{.show}
 : a scenario: a witch whose cures are paid for in years, and the oaks around her hollow

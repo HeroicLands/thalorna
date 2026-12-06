@@ -4,7 +4,7 @@ name: {full: Iqenakht}
 type: being
 subType: npc
 description: "A senior priest at Khelunu and the high priest's enforcer—intelligent, ruthless, and heavily invested in keeping certain matters buried"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

@@ -74,7 +74,7 @@ The inns stand along the road inside the gate, one against the next, and every o
 [[place-vandstein|Vandstein]]
 : the highlands beyond the pass
 
-[[scenario-lttrnbdypnd|The Letter Nobody Opened]]
+[[scenario-lttrnbdypnd|The Letter Nobody Opened]]{.show}
 : a scenario set here
 
 # The Truth of Korras {#truth .secret}

@@ -48,6 +48,12 @@ From the summit the whole of [[place-klhrbowl|the Bowl]] lies below: the lake on
 
 The summit lies above Veshvaan, and Veshvaan is reached only by water, half a day in the Marivoel's boats, and only by the custodians' leave. The climb from the sanctuary to the summit is the silkan's, and no foreigner has seen the Warm.
 
+## The Present {#present}
+
+The Ring has trembled in each of the last two Tenth-Year Walks, and the custodians hold that the Warm keeps the Ring asleep, so the Warm is the work the island watches. It looks as it does in every account of it. The silkan tend it every morning by the procedure as it was handed down, and the Marivoel carry them across the lake and keep the landings below.
+
+The work answers whom it answers, and not by rank. A bondservant may be answered by the Warm while the Elder of a lineage is answered by nothing, and the island's order of standing gives that bondservant nothing for it. Whoever the Warm answers feels whether it is working, working badly, stopped or dead, near it or a long way from it.
+
 ## See Also {#see-also}
 
 [[place-klhrmassif|The Massif]]
@@ -67,3 +73,6 @@ The summit lies above Veshvaan, and Veshvaan is reached only by water, half a da
 
 [[affiliation-tharivaan|Thári-vaan]]
 : the custodians, their ranks and the Bearer of the Crisis
+
+[[scenario-walksend|The Walk's End]]{.show}
+: a scenario set here

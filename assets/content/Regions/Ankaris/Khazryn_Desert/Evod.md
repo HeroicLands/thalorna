@@ -61,5 +61,5 @@ The slab-cutters work the salt as they always have, and none of them works the m
 [[lore-waterunder|The Buried Water]]
 : the Oroqidur star-song of the lake that went down
 
-[[scenario-sltnthmth|Salt in the Mouth]]
+[[scenario-sltnthmth|Salt in the Mouth]]{.show}
 : a rider dead on the western rim, and the stair his horde found

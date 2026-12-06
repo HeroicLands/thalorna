@@ -430,4 +430,4 @@ The Tribute-Bearer answers to Headman [[being-mbareloddrmb|Mbarelo of the Dorumb
 
 ## Plot Hooks
 
-1. [[scenario-trbtftrdrv|The Tribute After the Drive]]: the Tribute-Bearer gathers the stock and drives it north when the circle decides.
+1. [[scenario-trbtftrdrv|The Tribute After the Drive]]{.show}: the Tribute-Bearer gathers the stock and drives it north when the circle decides.

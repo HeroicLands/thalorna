@@ -42,7 +42,7 @@ Beads come up from the south. Every spring the chiefs of the northern Shell-Bead
 
 Up the South River, the traders of the Outer Beaches go inland in summer to the falls, and come back with robes and dried roots.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 The Outer Beaches are where the slavery argument of the coast is loudest. The Orca House frees slaves at its feasts; the Bear House sells them at its beach. The two houses sit near each other in the order of seats, and the guests who eat at one in autumn eat at the other in winter. Neither chief speaks of the other's practice before guests.
 
@@ -63,5 +63,5 @@ The Outer Beaches are where the slavery argument of the coast is loudest. The Or
 [[place-yatsalargn|Outer Islands]]
 : the great islands across the strait
 
-[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]
+[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]{.show}
 : a scenario set here

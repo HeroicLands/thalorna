@@ -4,7 +4,7 @@ name: {full: Yevotash Nomismakit, en: [Lord Merchant Yevotash Nomismakit]}
 type: being
 subType: npc
 description: A major trader whose commercial interests Nomasáhr Paraklavos has protected through countless suits at law.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Merchant
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [kostaros]
   affiliations: {}
   gender: male
   species: humanflk

@@ -41,11 +41,11 @@ data:
 
 # Appearance {#appearance}
 
-Abarash Rusakuni is a 66-year-old man who stands 5'11" tall and is of light build. He has olive skin, white hair cropped short, and bright brown eyes in a lean, lined face. He wears silk, always, and the silk is always spattered with chalk and paint. His long, knob-knuckled hands have chalk ground into their creases. He is on his knees more often than not, on the loft floor among the draughtsmen, and he gets up quickly for a man his age and talks while he does it. He talks about hulls with more warmth than he talks about anything else alive.
+Abarash Rusakuni is a 66-year-old man who stands 5'11" tall and is of light build. He has olive skin, white hair cropped short, and bright brown eyes in a lean, lined face. He wears silk, always, and the silk is always spattered with chalk and paint. His long, knob-knuckled hands have chalk ground into their creases. He is on his knees more often than not, on the loft floor among the draftsmen, and he gets up quickly for a man his age and talks while he does it. He talks about hulls with more warmth than he talks about anything else alive.
 
 # Dossier {#dossier}
 
-Abarash Rusakuni is the master designer of the [[affiliation-rusakuni|Rusakuni]], the ship-design house of [[place-bazunel2|Bazunel]], whose loft above the [[place-designyards|Design Yards]] draws a large share of the hulls built in Taruzel. He has not drawn a line on paper in ten years. He draws full size, in chalk, on the loft floor, with cord and pegs, beside the young draughtsmen. Every new galley of the [[affiliation-corsairleg|Corsair League]] is built to his lines at the Naval Yards of [[place-yamuzel2|Yamuzel]], and the League pays the house a fee on each, when it pays.
+Abarash Rusakuni is the master designer of the [[affiliation-rusakuni|Rusakuni]], the ship-design house of [[place-bazunel2|Bazunel]], whose loft above the [[place-designyards|Design Yards]] draws a large share of the hulls built in Taruzel. He has not drawn a line on paper in ten years. He draws full size, in chalk, on the loft floor, with cord and pegs, beside the young draftsmen. Every new galley of the [[affiliation-corsairleg|Corsair League]] is built to his lines at the Naval Yards of [[place-yamuzel2|Yamuzel]], and the League pays the house a fee on each, when it pays.
 
 He sits for the shipwrights on the council of [[affiliation-bazunel|Bazunel]] and is the most generous patron of the theaters of the [[place-paintedharbor|Painted Harbor]]. The masters of the shipwrights' guild, most of them his kin, keep it closed to women by their votes, and he has never voted against them.
 
@@ -69,7 +69,7 @@ He wants his lines on every sea. A galley built to his drawing in a foreign yard
 
 ### Strengths
 
-Nobody alive draws a hull better. His loft trains the best draughtsmen in Taruzel, his vote carries in the shipwrights' guild and on the city's council, and the theaters and their people love him.
+Nobody alive draws a hull better. His loft trains the best draftsmen in Taruzel, his vote carries in the shipwrights' guild and on the city's council, and the theaters and their people love him.
 
 ### Weaknesses
 

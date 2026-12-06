@@ -20,7 +20,7 @@ Every caravan that enters the Long Dry settles its account at Yemok first, and t
 
 - **The held string.** At Yemok the riders of the sands hold a string until their share is raised, and its master needs it across the Long Dry before his water money runs out.
 - **The bells.** A caravan master who lost a man on his last crossing wants an escort who will ride at the tail of the string and keep every bell in hearing.
-- **Off the track.** A string blown off the road by a dust storm reaches an owned spring under twelve palms whose well is chained shut: [[scenario-weightwell|The Weight upon the Well]].
+- **Off the track.** A string blown off the road by a dust storm reaches an owned spring under twelve palms whose well is chained shut: [[scenario-weightwell|The Weight upon the Well]]{.show}.
 
 ## See Also {#see-also}
 

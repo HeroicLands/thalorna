@@ -63,7 +63,7 @@ The lineage's other charge is the [Blindfolded Walk]{.name data-type="lore/custo
 
 ## The Pass in the Failing {#present}
 
-The wind-stone of the pass stands on the crest above the village, and the Avoluthei walk it with the custodians out of [[place-mirthaan|Mirthaan]] who tend it. It is among the stones that give and are gray, and the Avoluthei say it is well. They say it often. Storms that once broke on the crest above the village now reach the inner face with less of their rain, and the eastern terraces beneath the pass have been dry in the [Wet-Turn]{.name data-type="lore/calendar"}. The lineage lays the blame on the ports below, whose foreign hulls, it holds, have drawn the failing in, and it keeps the gate shut a little longer each year.
+The wind-stone of the pass stands on the crest above the village, and the Avoluthei walk it with the custodians out of [[place-mirthaan|Mirthaan]] who tend it. It is among the stones that give and are gray, and the Avoluthei say it is well. They say it often. Storms that once broke on the crest above the village now reach the inner face with less of their rain, and the eastern terraces beneath the pass have been dry in the [[lore-walksreckon|Wet-Turn]]. The lineage lays the blame on the ports below, whose foreign hulls, it holds, have drawn the failing in, and it keeps the gate shut a little longer each year.
 
 ## Relations
 

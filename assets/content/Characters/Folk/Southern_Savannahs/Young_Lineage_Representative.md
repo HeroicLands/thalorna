@@ -422,4 +422,4 @@ He answers to the elders of his lineage and sits at the edge of the camp.
 
 ## Plot Hooks
 
-1. [[scenario-cnvnrspkslst|The Convener Speaks Last]]: the young of both warring clans come to watch the sitting, and a careless word at the camps' edge becomes an incident.
+1. [[scenario-cnvnrspkslst|The Convener Speaks Last]]{.show}: the young of both warring clans come to watch the sitting, and a careless word at the camps' edge becomes an incident.

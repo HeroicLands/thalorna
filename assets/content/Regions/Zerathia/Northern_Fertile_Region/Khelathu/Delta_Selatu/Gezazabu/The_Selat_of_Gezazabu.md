@@ -53,7 +53,7 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: "The chief temple of Thuba'i"
+      holder: affiliation-thubai
       population: {actual: 740}
       market: local
       notes: "Estate of Fish. A village beside the curing-houses, on land the chief temple of Thuba'i holds there, whose people split and salt the night's catch."

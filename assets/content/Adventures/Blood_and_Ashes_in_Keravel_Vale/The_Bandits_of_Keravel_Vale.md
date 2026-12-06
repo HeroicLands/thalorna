@@ -4,7 +4,7 @@ name: {full: The Bandits of Keravel Vale}
 type: scenario
 subType: adventure
 description: "The new lord of Belsaren hires the party to break the outlaws who strike his roads, in a village whose Tanevar majority feeds them and will not talk until the outlaws bring the fighting into its square."
-tags: [blood-and-ashes-in-ceravel-vale]
+tags: [blood-and-ashes-in-ceravel-vale, gm]
 data:
   parents: [bldshscrvlvl]
   locations: [belsaren]

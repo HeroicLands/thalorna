@@ -4,7 +4,7 @@ name: {full: Balola Tribe, en: [The Balola]}
 type: affiliation
 subType: polity
 description: "An edge-people tribe of the forest's southern margin, whose stretch of edge is the Sengala's door into the forest and whose iron comes up the trail from the savannah."
-tags: [tribe, pewaye, edge-people, draft]
+tags: [tribe, pewaye, edge-people]
 data:
   templatePriority: null
   culture: pewayeclt

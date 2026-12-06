@@ -4,7 +4,7 @@ name: {full: The Lost Relic of Ménavar Abbey}
 type: scenario
 subType: adventure
 description: "With the country around Yarvalen dying, four parties want the healing relic hidden in the ruins of Ménavar Abbey, and the collector who bids highest is paid by the Black Flame to see that nobody ever uses it."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [menavarabbey, batarencity]

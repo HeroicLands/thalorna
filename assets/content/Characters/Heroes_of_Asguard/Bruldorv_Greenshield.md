@@ -3,6 +3,7 @@ shortcode: brldrvgrnshld
 name: {full: Bruldorv Greenshield, given: Bruldorv, en: [Greenshield]}
 type: being
 subType: character
+description: "A farmer and protector of the fields who goes into the ancient forest to end a drought."
 tags: [paragon, heroes-of-asguard, soldiery]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, frodvin: {rank: 1}}
   gender: male
   species: humanflk
-  born: 677.68
+  born: unknown
   height: 6'
   weight: 192 lbs
   frame: heavy
@@ -394,7 +395,7 @@ Bruldorv's connection to the earth gives him an intuitive understanding of agric
 
 [The Grove-Keepers of Frodvin]{.name data-type="affiliation"}—A network of priests and druids who tend sacred groves throughout the northern lands. They recognize Bruldorv's special connection to Frodvin and provide him with knowledge, supplies, and ritual support.
 
-**Jarl [[being-hlaskynda|Hlaskinda]] of [[place-hvulgdal|Hvulgdal]]**—A wise ruler who values Bruldorv's counsel on agricultural matters and has given him authority over the management of her lands' harvests.
+**The jarl of [[place-hvulgdal|Hvulgdal]]**—In the songs, a wise ruler who values Bruldorv's counsel on agricultural matters and gives him authority over the management of the dale's harvests.
 
 ### Enemies
 

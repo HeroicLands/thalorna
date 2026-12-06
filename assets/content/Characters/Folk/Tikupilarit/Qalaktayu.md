@@ -4,7 +4,7 @@ name: {full: Qalaktayu}
 type: being
 subType: npc
 description: A woman of Weir Place who trades with the forest hunters across the channel each spring and wants to go up the river past the first spruce.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tikupilaritclt
   homes: [taqvamiq]
-  affiliations: {}
+  affiliations: {tikupilarit: {rank: 2}}
   gender: female
   species: humanflk
   born: "686.170"
@@ -50,8 +50,49 @@ A party coming down the river from the forest is met at the fire by her first. A
 
 What she wants is to go up the river past the first spruce and see where the forest hunters live.
 
+## Background
+
+She was born at Weir Place and grew up on its weirs, gutting fish before she could carry a rack. Her mother's kin took her to the trade fire at twenty-one to learn the signs, and she has sat there every spring since.
+
+## Psyche
+
+### Personality
+
+Quick, curious and ready to ask questions her husband would rather she did not.
+
+### Motivation
+
+She wants to go up the river past the first spruce and see where the forest hunters live.
+
+### Strengths
+
+She has sat at the spring fire for twelve years and learned the hunters' signs and words.
+
+### Weaknesses
+
+She keeps three names to herself, and the village thinks her curiosity risky.
+
+## Social
+
+### Companions
+
+The forest hunters who come down at spring, whom she meets at the fire.
+
+### Patrons
+
+No one; her husband and [[being-taluqivi|Taluqivi]], the oldest woman of the village, who taught her to cut a seal and sew a seam, are her critics.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Qalaktayu is a fisher and trader of Weir Place.
+
 ## Plot Hooks
 
 1. **Met at the fire.** A party coming down the river from the forest is met at the trading fire by Qalaktayu first.
 2. **The signs.** A party going up the river needs someone who can make the forest hunters' signs, and Qalaktayu has been waiting years for a reason to go.
 3. **Three names.** One of the forest hunters whose names Qalaktayu knows does not come down to the trade this spring. She asks the party to go upriver with her and learn why.
+4. **Before Taluqivi.** Qalaktayu asks the party to tell [[being-taluqivi|Taluqivi]] the three names before she does, to learn whether the old woman thinks giving them away is a betrayal.

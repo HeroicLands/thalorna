@@ -10,7 +10,7 @@ data:
   lore: [humanflk]
   parents: [qalirel]
   population: {actual: 400000}
-  type: city
+  type: metropolis
   market: international
   routes:
     - {to: pashinar, bearing: SE, mode: land, days: 5, terrain: [road, hills]}
@@ -88,13 +88,13 @@ Independence put new masters in the old buildings. The Auric Compact took the _t
 
 ## See Also {#see-also}
 
-[[scenario-mnthbfrrvw|The Month Before the Review]]
+[[scenario-mnthbfrrvw|The Month Before the Review]]{.show}
 : the campaign frame of the veterans and the summer session
 
-[[scenario-frmnspttn|The Freeman's Petition]]
+[[scenario-frmnspttn|The Freeman's Petition]]{.show}
 : the veterans’ petition before the Grand Council
 
-[[scenario-clsdroll|The Closed Roll]]
+[[scenario-clsdroll|The Closed Roll]]{.show}
 : the proposed hereditary council roll
 
 [[affiliation-besikar|Besikar]]

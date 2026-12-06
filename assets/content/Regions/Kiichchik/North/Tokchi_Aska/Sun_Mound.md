@@ -4,7 +4,7 @@ name: {full: Sun Mound, kiichek: [Ts'uma No'tun], tokc: [hayo pokta]}
 type: place
 subType: settlement
 description: "The Sun Mound, chief town of the One Fire and seat of the Great Sun, on the floodplain of the great river."
-tags: [city, draft]
+tags: [city]
 data:
   demonym: null
   lore: []
@@ -12,6 +12,7 @@ data:
   population: {actual: 15000}
   market: regional
   type: city
+  fortification: palisade
   government: tokchiaska
   packFolder: tokchiaska
   notes: "The Sun Mound, chief town of the One Fire and seat of the Great Sun, on the floodplain of the great river."
@@ -33,7 +34,7 @@ The rolling-stone yards run along the plaza's south side. In the Stone Season th
 
 The great mound is never finished. Every morning in the dry season the work crews of the town's clans go up its ramp with baskets of earth, singing, to raise the summit, mend the slopes the rain cut and build out the flanks where the town's dead are buried high. Each household owes its baskets, and the Keepers keep the count. A visitor who wants to understand the town is told to watch the crews: a full ramp means the Great Sun is strong.
 
-## The Seat
+## Politics {#present}
 
 The Great Sun governs from the great mound, and every Noble of the heartland comes to Hayo Pokta to bring tribute, watch the game and be seen. The Shell Chiefs of the coast come for the New Fire, stand beside a Keeper while he says the Shell Promise is kept, and leave as soon as they decently can.
 
@@ -44,6 +45,12 @@ The present Great Sun, [[being-opahiko|Opahiko]], is old, and the town knows it.
 Two Shell Chiefs have already sent canoes down the gulf coast, farther than any heartland captain knows, and one came back with a cast copper bell of southern make that did not come through the Turquoise People. If Opahiko's funeral breaks the Shell Promise, the coast intends to deal with the south on its own account. If it does not, the Shell Chiefs mean to sell the route to the Great Sun's heir for a lighter tribute.
 
 :::
+
+## History {#history}
+
+Hayo Pokta is young by the standards of its people. The Great Sun Tamoska the Gatherer founded it five Great Suns ago on a site no earlier Sun had used, and the great mound was raised in his lifetime by the towns that had just taken his coal. The mound of the Second Gathering, a day's paddle downriver, took four lifetimes to build and is now empty.
+
+The Great Sun Tamoska the Gatherer founded the town five Great Suns ago on a site no earlier Sun had used, and the great mound was raised in his lifetime by the towns that had just taken his coal. The mound is never finished: the work crews of the clans carry earth up its ramp every morning of the dry season to raise the summit.
 
 ## See Also {#see-also}
 
@@ -65,5 +72,5 @@ Two Shell Chiefs have already sent canoes down the gulf coast, farther than any 
 [[place-hanalxilanrgn|Ha'nal Shi'lan]]
 : the frontier the One Fire contests to the northeast
 
-[[scenario-goesupwithsun|Who Goes Up with the Sun]]
+[[scenario-goesupwithsun|Who Goes Up with the Sun]]{.show}
 : a scenario set here

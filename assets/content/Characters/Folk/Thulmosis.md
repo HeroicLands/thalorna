@@ -4,7 +4,7 @@ name: {full: Thulmosis}
 type: being
 subType: npc
 description: "The Halzi'a of a small devout selat of healing-shrines and herb-gardens, of a more traditional turn than his peers and untroubled by the comparison."
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -55,3 +55,5 @@ Thulmosis is a 39-year-old man who stands 5'7" tall with a light build. He has t
 Thulmosis holds Halzi'a rank in a neighboring selat, home in [[place-garlut|Gar-Lut]]. His turn is more traditional than his peers', and the comparison troubles him not at all. He governs by the older rules and expects to be judged by them.
 
 He holds [[affiliation-selatgarlut|The Selat of Gar-Lut]] from [[place-garlut|Gar-Lut]], a small, devout selat of healing-shrines and herb-gardens, and governs it by the old forms.
+
+He wants his small selat's tribute accepted on time and in good faith, and the healing-shrines kept supplied with water.

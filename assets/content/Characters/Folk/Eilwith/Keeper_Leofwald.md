@@ -17,23 +17,24 @@ data:
   socialTies: {}
   gender: male
   species: humanflk
-  born: null
+  born: "659.100"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 10"
+  weight: 150 lbs
+  frame: light
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
+    eye_color: grey
+    hair_color: grey
+    skin_color: pale
+    complexion: [wan]
+    hair_style: short
     extra_features: []
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Keeper Leofwald stands in the crypt water, a grave man in the black of a Threshold Keeper with one hand on a bell-rope. His voice is gentle and his manner patient.
+Keeper Leofwald is a man of about sixty, 5'10" and light build, with wan, pale skin, short gray hair and gray eyes. He stands in the crypt water, a grave man in the black of a Threshold Keeper with one hand on a bell-rope. His voice is gentle and his manner patient.
 
 # Dossier {#dossier}
 
@@ -78,7 +79,7 @@ Leofwald keeps the congregation and deep water between himself and a threat, giv
 ## Attack Methods
 
 :::secret {title="The attacks"}
-Leofwald lets the drowned congregation fight for him, with the water and the bell’s ring behind them, and keeps it between himself and a threat; use [[being-damut|Damut]] for the congregation. When it reaches him he fights as a [[being-tereb|Tereb]], gently and without haste. His use of the bell and the water follows [[scenario-bellsgreylvl|The Bells Beneath the Greilevels]].
+Leofwald lets the drowned congregation fight for him, with the water and the bell’s ring behind them, and keeps it between himself and a threat; use [[being-damut|Damut]] for the congregation. When it reaches him he fights as a [[being-tereb|Tereb]], gently and without haste. His use of the bell and the water follows [[scenario-bellsgreylvl|The Bells Beneath the Greilevels]]{.show}.
 :::
 
 ## Special Abilities

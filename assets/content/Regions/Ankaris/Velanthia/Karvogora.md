@@ -4,7 +4,7 @@ name: {full: Karvogora, en: [The Southern Range], helo: [Borethin Órasin]}
 type: place
 subType: feature
 description: "The mountain line that closes Velanthia's southern rim and divides it from Helionis and the Northern March: its several passes are crossed by grain wagons going south and by ore and marauders coming north."
-tags: [draft, mountain, border]
+tags: [mountain, border]
 data:
   culture: velanthclt
   demonym: null
@@ -58,5 +58,5 @@ Every party that uses the passes waits for the others to move first. The rain ca
 [[affiliation-hstsvrt|Sevret Host]]
 : the riders who patrol its Velanthian approaches
 
-[[scenario-lsttrnkrvgr|The Last Train over Karvogora]]
+[[scenario-lsttrnkrvgr|The Last Train over Karvogora]]{.show}
 : a scenario: the last wagon trains of a short harvest, over a pass where the Host's riders are owed their pay

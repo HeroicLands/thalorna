@@ -12,6 +12,7 @@ data:
   parents: [khelagaselat]
   population: {actual: 5200}
   type: town
+  holder: affiliation-uqaa
   market: regional
   packFolder: regkhsett
   culture: khelathiclt

@@ -143,15 +143,6 @@ data:
       population: {actual: 5}
       market: subsistence
       notes: "Nut wood. A clearing among hazels, whose nuts are its share at the autumn gathering."
-    - settlement: Brounri
-      polity: affiliation-saelvri
-      location: place-teilvari
-      type: homestead
-      fortification: none
-      stronghold: null
-      population: {actual: 0}
-      market: subsistence
-      notes: "Rain wood. A clearing beside the Order's road in the southernmost valley, burned when the road reached it and left empty."
     - settlement: Tolasri
       polity: affiliation-saelvri
       location: place-teilvari

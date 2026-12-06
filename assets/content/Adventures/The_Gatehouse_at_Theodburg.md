@@ -4,7 +4,7 @@ name: {full: The Gatehouse at Theodburg}
 type: scenario
 subType: adventure
 description: "The heir of Brevavesh wants the half-burned fort at Theodburg held again by his men and a forest war-band together, and he has begun asking which village would send one; at Thornhaven, the village he asks, no prince's agent has asked the Other Chief to witness a bargain in a century."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [brvvsh, thornwald, thornhaven]
@@ -19,9 +19,11 @@ data:
     - thrnlrkhld
     - frstwrbndrdr
     - thrnwldlndng
+    - grukaruk
+    - grkrhshk
   factions: [prncdmbrvvsh, vrystwldtrbs]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [courtier, warrior]}
   packFolder: adventures
 ---
 
@@ -71,7 +73,7 @@ The upper hall of the stone fort at Brevavesh, after the quarter's rolls. A youn
 
 **Situation.** The prince lives in the upper hall of the fort, not in a house of his own. The heir's bark strip lies on the table. The prince has seen it, said nothing, and gone to the bell hill.
 
-**NPCs and threats.** The heir, earnest and impatient, who believes the war-bands will come if the bargain is fair. Krodogor, blunt and tired, who says what the garrison is owed before he says anything else, and who tells the party the story of Theodburg as his house tells it. Ovrik, gruff and loyal, who offers the heir horses, a guide and his blessing, and asks for the bark strip.
+**NPCs and threats.** The [[being-hrfbrvvsh|Heir of Brevavesh]], earnest and impatient, who believes the war-bands will come if the bargain is fair. Krodogor, blunt and tired, who says what the garrison is owed before he says anything else, and who tells the party the story of Theodburg as his house tells it. Ovrik, gruff and loyal, who offers the heir horses, a guide and his blessing, and asks for the bark strip.
 
 **Player choices.** Take the heir's commission, take the captain's, ask the prince what he wants, or read the bark strip closely.
 
@@ -87,7 +89,7 @@ The upper hall of the stone fort at Brevavesh, after the quarter's rolls. A youn
 
 **Situation.** Thornwald is the forest's most permeable border: the families of its landings and the river-folk beyond have traded and married across the frontier for generations, and the road passes landings where a Velanthian is a neighbor and a Varokh is a cousin. A day out, the road passes in sight of the gatehouse at the crossing, standing gray above the half-burned timber of the fort.
 
-**NPCs and threats.** [[being-thrnwldlndng|Landing-folk]] who know the heir's house by its badge and ask whether the prince wants tribute again. Varokh scouts on the bank opposite the gatehouse, watching the party without hiding.
+**NPCs and threats.** [[being-thrnwldlndng|Landing-folk]] who know the heir's house by its badge and ask whether the prince wants tribute again. Varokh scouts, each run as a [[being-frstwrbndrdr|Forest War-Band Rider]], on the bank opposite the gatehouse, watching the party without hiding.
 
 **Player choices.** Stop at the landings and ask what the frontier remembers of the fort, cross to speak with the scouts, or go straight to Thornhaven.
 
@@ -103,11 +105,11 @@ The upper hall of the stone fort at Brevavesh, after the quarter's rolls. A youn
 
 **Situation.** Thornhaven sits on its lake where the forest thins toward the grain belt. Its War Chief treats with outsiders, and its Other Chief, whose seat speaks for the village to strangers everywhere else in the forest, has had less to say to the world than any Other Chief in Vristwald.
 
-**NPCs and threats.** The War Chief, who receives the heir at once and likes the crossing toll. [[being-wlfhrthdwld|Dorghár ira Theodwald wur Thornhaven]], his huscarl, who follows him for a muster and not for a lifetime, and who asks who commands the fort when the prince's men and the war-band disagree. [[being-wthrnthrnhvn|Withrún ira Othvith wur Thornhaven]], a warrior of the war-band who still seeks a witnessed settlement for a raid on her own household, and who will not hold a gate on a bargain no one witnessed. [[being-thrnlrkhld|Thornila ira Rikhild wur Thornhaven]], a priestess of the [[affiliation-ardavon|Faith of Árdavon]] with Velanthian kin, who wants the war-band to defend the clearings against the Grukar and argues for the fort louder than anyone asks her to. The Other Chief, an old woman who listens to all of it and says only that a bargain is spoken at the place it binds.
+**NPCs and threats.** The [[being-wrchfthrnhvn|War Chief of Thornhaven]], who receives the heir at once and likes the crossing toll. [[being-wlfhrthdwld|Dorghár ira Theodwald wur Thornhaven]], his huscarl, who follows him for a muster and not for a lifetime, and who asks who commands the fort when the prince's men and the war-band disagree. [[being-wthrnthrnhvn|Withrún ira Othvith wur Thornhaven]], a warrior of the war-band who still seeks a witnessed settlement for a raid on her own household, and who will not hold a gate on a bargain no one witnessed. [[being-thrnlrkhld|Thornila ira Rikhild wur Thornhaven]], a priestess of the [[affiliation-ardavon|Faith of Árdavon]] with Velanthian kin, who wants the war-band to defend the clearings against the Grukar and argues for the fort louder than anyone asks her to. The [[being-thrchfthrnhvn|Other Chief of Thornhaven]], an old woman who listens to all of it and says only that a bargain is spoken at the place it binds.
 
 **Player choices.** Bargain with the War Chief alone, ask the Other Chief what she needs, speak with Withrún, or answer Dorghár's question about command.
 
-**Clues and rewards.** The War Chief agrees readily, and the war-band follows him for the season. Withrún and half the band say they will hold the gate only on a witnessed bargain. The Other Chief names her condition: the bargain spoken at the gatehouse before both peoples, nothing in it tribute, and an answer to who feeds the garrison in a season without silver.
+**Clues and rewards.** The War Chief agrees readily, and the war-band follows him for the season. Withrún and half the band say they will hold the gate only on a witnessed bargain. The Other Chief names her condition: the bargain spoken at the gatehouse before both peoples, nothing in it tribute, and an answer to who feeds the garrison in a season without silver. Dorghár stands a watch at the fort if the answer to his question leaves each people under its own leaders with one shared watch; an answer that puts the war-band under the prince's officers sends him home, and a few of the younger fighters with him.
 
 **Consequences.** The party leaves for the gatehouse with the Other Chief or without her, and the war-band divided or whole.
 
@@ -119,7 +121,7 @@ The upper hall of the stone fort at Brevavesh, after the quarter's rolls. A youn
 
 **Situation.** The stone gatehouse still stands, roofed in turf where the upper floor burned, with the half-burned timber walls of the fort around it and the crossing below. The bargain is to be spoken at first light. The party and whoever came with it spend the night inside the gatehouse.
 
-**NPCs and threats.** A Grukar raiding party, a handful of warriors in a canoe and on the bank, coming down the river path in the dark toward the clearings. The raiders are not cast: they are [[being-grukaruk|Grukar-Uk]] led by a [[being-grkrhshk|Grukar-Hushk]], and their numbers are on those bestiary notes. They do not stop for the gatehouse, and they do not turn aside for anyone who leaves them alone. They are what Theodburg was built against.
+**NPCs and threats.** A Grukar raiding party, a handful of warriors in a canoe and on the bank, coming down the river path in the dark toward the clearings. The raiders are [[being-grukaruk|Grukar-Uk]] led by a [[being-grkrhshk|Grukar-Hushk]], and their numbers are on those bestiary notes. They do not stop for the gatehouse, and they do not turn aside for anyone who leaves them alone. They are what Theodburg was built against.
 
 **Player choices.** Hold the gatehouse and let the party pass, ring an alarm toward the clearings, follow the raiders, or meet them at the crossing.
 

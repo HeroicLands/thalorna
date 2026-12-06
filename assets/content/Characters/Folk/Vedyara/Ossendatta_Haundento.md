@@ -6,7 +6,6 @@ subType: npc
 description: "The Tilvainno of the Senali enclave on the ridge the upper Bharava calls the Standing Lights, who keeps the ridge's silence while an estate keeper licenses gatherers toward it."
 tags: [gm]
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [courtier, mage]

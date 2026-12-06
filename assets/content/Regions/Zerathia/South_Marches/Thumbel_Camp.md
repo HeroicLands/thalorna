@@ -4,7 +4,7 @@ name: {full: Thumbel Camp}
 type: place
 subType: settlement
 description: "A Dorumbe clan's tents around a rock-cistern in the western belt of the South Marches, where the clan's pens stand beside the water."
-tags: [camp, well, south-marches, draft]
+tags: [camp, well, south-marches]
 data:
   demonym: null
   lore: []
@@ -38,5 +38,5 @@ The clan set aside its share of the tribute in a pen beside the cistern, and the
 [[place-longwells|The Long Wells]]
 : the wells the western clans water at
 
-[[scenario-trbtftrdrv|The Tribute After the Drive]]
+[[scenario-trbtftrdrv|The Tribute After the Drive]]{.show}
 : a scenario: the clan's tribute share is gone from its pen, and the party reads the ground at the cistern

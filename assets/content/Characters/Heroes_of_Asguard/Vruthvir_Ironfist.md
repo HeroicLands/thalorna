@@ -3,6 +3,7 @@ shortcode: vrthvrirnfst
 name: {full: Vruthvir Ironfist, given: Vruthvir, en: [Ironfist]}
 type: being
 subType: character
+description: "A blacksmith and warrior who forges a fire-imbued warhammer against the stone giants."
 tags: [paragon, heroes-of-asguard, soldiery]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, svartbrandur: {rank: 1}}
   gender: male
   species: humanflk
-  born: 676.275
+  born: unknown
   height: 5' 10"
   weight: 132 lbs
   frame: light

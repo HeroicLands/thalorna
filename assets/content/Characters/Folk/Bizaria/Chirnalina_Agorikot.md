@@ -4,7 +4,7 @@ name: {full: Chirnalina Agorikot, en: [Hammer-Priest Chirnalina Agorikot]}
 type: being
 subType: npc
 description: Hammer-Priest who leads the temple of The Sacred Forge in Órashion, where Bazia Lokios serves.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

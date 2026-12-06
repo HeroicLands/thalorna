@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tarvenanclt
   homes: [torvaleth]
-  affiliations: {kingdmlnrk: {rank: 8, office: King}, kingdmtrvn: {rank: 5, office: Elector}}
+  affiliations: {kingdmlnrk: {rank: 8}, kingdmtrvn: {rank: 5, office: Elector}}
   socialTies: {being-alzemozold: rival, being-ularrekgarr: rival}
   gender: male
   species: humanflk

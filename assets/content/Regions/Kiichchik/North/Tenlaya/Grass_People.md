@@ -137,13 +137,17 @@ The delegates are chosen at the summer gatherings of the [[place-watotenlargn|Lo
 
 Raiding is how a young man of the plains makes a name, and a raiding party on foot may walk for a month. Parties cross the grass to take food, robes, captives and goods from the One Fire's western towns, the Maple People's western villages and other bands of their own people. A captive child is usually adopted. The other nations of the compact value the Grass People as scouts and fighters who move faster than any town can muster, and complain of them as neighbors. The towns they raid strike back at the river villages, which cannot move, and the villages' lodge owners say so at every autumn trading.
 
-## This Year
+## Current Situation {#present}
 
 Three troubles press on the Grass People at once. Last winter the One Fire burned a third of the lodges of the Forks and took thirty-one of its people, in answer to the Coyote band's raids, and the lodge owners of the Forks have said that they will not open their cache pits to the Coyote band at the autumn trading; the bundle keeper of Tanshe Yawa, who keeps the Corn Pipe, has not said whether the pipe allows it. The herds have been thin on the Cairn Plain for three summers, and its bands are hungry while the herds feed the raiders of the Long Grass. At Thunder Cliff, where half of last year's kill rotted below the drop, the bundle keeper of the Cairn band will not open the bundle for this autumn's drive until the bands give away what they wasted.
 
 ## Trade
 
 Meat, fat, robes and hides go from the bands to the villages and on to the other nations; corn, beans, squash, sunflower cakes and the tobacco the village old men grow for every pipe on the plains go back. The bands trade with the Turquoise People for cotton cloth, turquoise and pottery, and through them reach the occasional southern good, a macaw feather or a copper bell, which a war leader wears and then gives away. Over the western mountains the bands trade robes to the Cedar People's summer traders for shell and dried salmon. Southern steel almost never reaches the plains.
+
+## History {#history}
+
+The bands and the villages tell two beginnings, the herds coming up through the Breathing Hole and the seed corn carried up the rivers, and keep both. Generations ago, in the Winter of the Ditch, the societies of four hungry bands burned a village that had shut its cache pits against them, and the peace Loshitayu made afterward is the autumn trading under the Corn Pipe. Kanwesawi, a war leader of the bands, was killed on the ground of the Red Quarry by a noble of the One Fire. Three years ago the bands of the Cairn Plain smoked the Turquoise People's pipe and sent two hundred warriors south, who arrived after the southern war party had gone. Last autumn the Coyote band raided two of the One Fire's western towns, and in the deep snow a war party of the One Fire answered by burning a third of the lodges of the Forks ([[lore-forksburnng|The Burning of the Forks]]).
 
 ## See Also {#see-also}
 

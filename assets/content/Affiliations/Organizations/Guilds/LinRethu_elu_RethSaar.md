@@ -4,7 +4,7 @@ name: {full: Lin'Rethu elu Reth'Sa'ar, en: [Scholars' Collective of the Temple o
 type: affiliation
 subType: guild
 description: The scholars attached to the temple of Reth'Sa'ar, who hold the deeper texts and decide who may read them
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

@@ -39,30 +39,23 @@ data:
         title: Ritrija
         description: >-
           Born to the priestly tarona, keeper of rite and learning, without whose sanction no felling season opens and no boundary is moved.
-      - level: 6
-        title: Shetrapalda
-        description: >-
-          The ordained holder of one estate—its forest, its licenses, its season and its tribute to the temple that endowed it.
-      - level: 7
-        title: Devapavi
-        description: >-
-          Senior priest of a mother-temple, who confirms the keepers of the estates endowed to it and answers for what those estates yield.
     offices:
       Devapavi: >-
-        Senior priest of a mother-temple on the river, holding the endowment itself and confirming the keeper of every estate cut out of it.
+        Senior priest of a mother-temple on the river, holding the endowment itself and confirming the keeper of every estate cut out of it. Held by a Ritrija.
       Shetrapalda: >-
-        The keeper of one estate, who opens and closes its season, issues its gathering licenses and renders its tribute.
+        The keeper of one estate, who opens and closes its season, issues its gathering licenses and renders its tribute. Held by a Ritrija.
       Vanapalda: >-
-        The warden who walks an estate's bounds, marks the trees that may be felled and turns back anyone gathering without a license.
+        The warden who walks an estate's bounds, marks the trees that may be felled and turns back anyone gathering without a license. Held by a Karmija or above.
       Koshapala: >-
-        Keeper of an estate's stores and its takings, and the man a buyer deals with when the keeper is at the temple.
+        Keeper of an estate's stores and its takings, and the man a buyer deals with when the keeper is at the temple. Held by a Karmija or above.
       Smiritibhara: >-
-        The Memory-Keeper, who holds the bounds of the estates and the terms of each endowment and recites them when two keepers disagree, there being no sabhra to ask.
+        The Memory-Keeper, who holds the bounds of the estates and the terms of each endowment and recites them when two keepers disagree, there being no sabhra to ask. Held by a Ritrija.
       Ganoka: >-
-        The reckoner, who fixes the felling season, the tapping rounds and the day the rafts go down on the flood.
+        The reckoner, who fixes the felling season, the tapping rounds and the day the rafts go down on the flood. Held by a Ritrija.
       Dutsa: >-
-        The envoy the mother-temples send jointly to a patron court, to the Melka and to the coastal houses that buy the timber.
+        The envoy the mother-temples send jointly to a patron court, to the Melka and to the coastal houses that buy the timber. Held by a Ritrija or a Sentija.
   seat: null
+  range: [bharavaban]
   population: {actual: 2400000}
   territorial_population: {actual: 2400000}
   economy: [lore-vdyrnbnkng, affiliation-mrchntclctvvdyr]
@@ -114,9 +107,21 @@ The orthodox temples of the plains hold that a country without a sabhra is a cou
 
 The Devabhona's reply is that the forest was given to the gods before the [[affiliation-janpdsvdyr|Mahva-Sangra]] kept a roll at all, that an endowment cannot be revoked by a body the endowment predates, and that the plains are welcome to send a sabhra into the forest and see how far it gets. Nobody has sent one.
 
+## Current Situation {#present}
+
+Price is the one matter on which the mother-temples act together, and it is where pressure falls. A hostel doorkeeper near the quay at Bharavamukha has noticed pilgrims carrying word upriver for a buyer's coin, so the price of lac and resin may be reaching the keepers by a road the temples did not choose. The Merchant Collective still seeks a weighing-house on the lower river and is still refused by every mother-temple.
+
+A **Shetrapalda** of one estate refuses every license for an old stand of hardwood, against the wish of a man who marked a tree in it forty years ago. That estate's keeper also faces a chapter of the Agmi-pantra that means to cross his estates in the dry season, with leave or without it, to burn the City That Kept Its Dead, and the forest has no army to turn it back. A **Vanapalda** walks the bounds and asks to see the license; nobody in the estates has authority to do more than that.
+
 ## Commerce and Currency {#commerce}
 
 The Bharava-Devabhona uses [[lore-vdyrnbnkng|the Vedyaran banking system]], administered through the Merchant Collective, and uses it at arm's length. Its tribute is rendered in goods to a temple and not in coin to a treasury, and the coin enters only where the estates sell, at the coastal end of the river, where a Khelathi buyer's metal is assayed and discounted like anyone else's. See [[lore-vdyrnbnkng|Vedyaran Banking]] for the system and [[affiliation-mrchntclctvvdyr|the Merchant Collective of Vedyara]] for the institution.
+
+## History {#history}
+
+The forest was given to a temple in perpetuity as devabhona, the god's portion, about fifteen centuries ago, in the same age as the highland temples ([[lore-hghlndfndn|the Highland Foundations]]). The gift was made again and again across fifteen centuries, and what accumulated is a country with no assembly, no sabhra and no roll. The estates are older than the Mahva-Sangra's roll, and the Devabhona holds that an endowment cannot be revoked by a body it predates.
+
+The estates and the hostels they pay for date to the same foundation as the gold temples of Suvargeri. The Merchant Collective, which dates from the Third Compact of 320 ([[lore-thirdcmpct|the Third Compact]]), has been refused a weighing-house on the lower river by every mother-temple it has asked.
 
 ## Outside the Ladder
 

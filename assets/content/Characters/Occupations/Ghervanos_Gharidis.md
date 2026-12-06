@@ -4,7 +4,7 @@ name: {full: Ghérvanos Gharidís}
 type: being
 subType: npc
 description: "A hideworker of Pelagora who tans the tough hides of large animals into armor and heavy bags for local warriors and merchants."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null

@@ -37,10 +37,14 @@ Nobody holds the marsh, and everyone who borders it pays for that. The Varokh vi
 
 ## Hooks {#hooks}
 
+:::secret {title="Hooks"}
+
 - The Necrotic Mire has crossed the cause-walk that a fur hunter meant to use, and the walk stays closed to the nests for a season.
 - A river-trader asks at a landing where the Necrotic Mire was last seen, and the answer decides whether he goes in.
 - A nest nobody knew of has been raiding the margin, and finding it in the marsh is the first half of stamping it out.
 - A nest a hunter remembers has died, and what it left behind lies in the marsh for whoever reaches it first.
+
+:::
 
 ## See Also {#see-also}
 
@@ -71,5 +75,5 @@ Nobody holds the marsh, and everyone who borders it pays for that. The Varokh vi
 [[lore-grukarfolk|Grukar Folk]]
 : the people of the nests
 
-[[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]
+[[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]{.show}
 : a scenario: a step on the logs at Hildholt, and a fur hunter who needs carriers before the thaw

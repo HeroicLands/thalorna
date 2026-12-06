@@ -425,4 +425,4 @@ The factor answers to a temple's counting-house and trades with the Houses.
 
 ## Plot Hooks
 
-1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]: a Khelathi factor asks the party, pleasantly, who has hired them.
+1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]{.show}: a Khelathi factor asks the party, pleasantly, who has hired them.

@@ -3,6 +3,7 @@ shortcode: garrethzethu
 name: {full: Gar-Reth'zethu, en: [House of the Name, The House of Name]}
 type: affiliation
 subType: arcanetradition
+description: "The House of the Name, the Khelathi arcane tradition that finds, holds and guards true names, seated at Khelunu beside the archive."
 tags: [gethunu-lekhau, arcane, khelathi]
 data:
   culture: khelathiclt

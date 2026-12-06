@@ -4,7 +4,7 @@ name: {full: The Keeping of the Silk House, en: [The Lament of Ruzhveleze]}
 type: lore
 subType: literature
 description: "The lament a widow of Krusteikhos sang at her house's chamber in Nikhtion on the morning she renewed its keeping for the last time: the dead of the silk house read from the lintel, her husband's account, a daughter's and a drowned son's with no body in the niche, the house's name ending with her, and the apprentice she named before the keeper as heir to the keeping."
-tags: [draft, byzaria]
+tags: [byzaria]
 data:
   culture: byzarianclt
   packFolder: settinglore

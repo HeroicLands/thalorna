@@ -42,7 +42,8 @@ data:
       Steward of the Exile Court: >-
         Held by a Kinsman of the House. Runs the court's household, revenues and clients in Amradad.
   seat: null
-  population: {actual: null}
+  range: [oasishirvn]
+  population: {actual: 800}
   economy: []
   lore: [humanflk]
   parents: [khzrncnfdrtn]
@@ -58,11 +59,11 @@ sohl: {system: {commonSkills: [tellumilng]}}
 
 ## Overview {#overview}
 
-The **House of Shirvan** is the senior of the seven princely houses of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]], the house of the first city and of the snow peak, [Gilsumtenhur]{.name data-type="place/feature"}, the highest of the seven peaks the Tellumi root their houses in. It ruled the [[place-oasishirvn|Oasis of Shirvan]] until the last year of [The Breaking]{.name data-type="lore/history"}, and it has kept its court in exile in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] since. By custom so old nobody can date it, the prince of Shirvan speaks first at every session of the [[affiliation-cnclprinces|Council of the Princes]].
+The **House of Shirvan** is the senior of the seven princely houses of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]], the house of the first city and of the snow peak, [[place-gilsumtnhr|Gilsumtenhur]], the highest of the seven peaks the Tellumi root their houses in. It ruled the [[place-oasishirvn|Oasis of Shirvan]] until the last year of [[lore-turembrkng|The Breaking]], and it has kept its court in exile in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] since. By custom so old nobody can date it, the prince of Shirvan speaks first at every session of the [[affiliation-cnclprinces|Council of the Princes]].
 
 ## The Heir and the Case
 
-The heir-in-exile is [Muresha of Shirvan]{.name data-type="being/npc"}, a scholar and theologian of about forty, unmarried, who has spent her life building one argument: that Shirvan belongs to her house by right, and that the Atarzád have nothing to set against the right but a promise. The case fills a small library at the court, and it is never finished. Every tablet that surfaces when a channel is dug out under the lower basin of Shirvan, and that the Tellumi water-masters carry away before the overseers see it, is a tablet the house wants to read, and the treaties between the seven cities are the ones it wants most. Some exile factions see Muresha as the focus of a more active phase of the claim. She has not said whether she wants to be one.
+The heir-in-exile is [[being-mureshashirv|Muresha of Shirvan]], a scholar and theologian of about forty, unmarried, who has spent her life building one argument: that Shirvan belongs to her house by right, and that the Atarzád have nothing to set against the right but a promise. The case fills a small library at the court, and it is never finished. Every tablet that surfaces when a channel is dug out under the lower basin of Shirvan, and that the Tellumi water-masters carry away before the overseers see it, is a tablet the house wants to read, and the treaties between the seven cities are the ones it wants most. Some exile factions see Muresha as the focus of a more active phase of the claim. She has not said whether she wants to be one.
 
 The court keeps [[miscgear-shirvantab|the first tablet]]. The roll of the peaks says that the first lineage came down from the snow peak carrying a tablet of wet clay with nothing pressed on it, and pressed it at the spring with one word, _here_. The house shows it to nobody outside the house, and every Shirvan funeral answers the snow peak with the city's name.
 
@@ -76,6 +77,7 @@ The [Ozhmarod]{.name data-type="affiliation/polity"}, the Atarzád tribe that ho
 
 - **A tablet out of the basin.** A water-master of the Shirvan quarter has a tablet from the channel diggings and no safe way to send it. The court pays well for anyone who carries it to Amradad past the water-tax assessor at the basin gate, and pays more to learn who else was offered it.
 - **The climbers.** The house is hiring again for Vurdish. It wants the snow peak's sign found on a lintel and copied exactly, and a rival house pays the same climbers to come back with nothing.
+- **The herders' roll.** The court has heard that the [[affiliation-tenhurmi|Tenhurmi]], the herders above the Western Descent who summer under the snow peak, recite the founders' names the roll of the belt leaves on the tablets. It wants their recitation of the snow peak's line brought to Amradad, and it wants to know before the other houses do.
 
 ## See Also {#see-also}
 
@@ -90,3 +92,6 @@ The [Ozhmarod]{.name data-type="affiliation/polity"}, the Atarzád tribe that ho
 
 [[lore-comingdown|The Coming Down]]
 : the roll of the peaks and the first tablet
+
+[[place-gilsumtnhr|Gilsumtenhur]]
+: the snow peak, the house's peak

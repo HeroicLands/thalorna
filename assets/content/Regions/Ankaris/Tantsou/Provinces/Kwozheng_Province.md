@@ -28,26 +28,17 @@ data:
         title: Colonist
         description: >-
           A soldier-settler of a garrison colony, who holds his land for service on the march and answers its muster.
-      - level: 3
-        title: Officer
-        description: >-
-          A Wohou who commands a tower, a garrison colony or a field army of the Prince's, or holds a district's revenue, courts and corvée.
-      - level: 4
-        title: Household
-        description: >-
-          A Zhazho of the Prince's own house.
-      - level: 5
-        title: Prince
-        description: >-
-          Holds the province and its marches for the Emperor, with its armies and its sorcerers.
     offices:
       Prince: >-
-        Of the Zhazho, holding the north and its marches for the Emperor with their armies and sorcerers, and answering to the Emperor alone.
+        Of the Zhazho, holding the north and its marches for the Emperor with their armies and sorcerers, and answering to the Emperor alone. Held by a Subject of the Zhazho caste.
       Commandant of the Marches: >-
-        Wohou officer over the watchtowers, the signal fires and the garrison colonies of the northern frontier.
+        Wohou officer over the watchtowers, the signal fires and the garrison colonies of the northern frontier. Held by a Subject of the Wohou caste.
       Keeper of the Muster Rolls: >-
-        Tanchei officer who keeps the rolls of the garrison colonies, by which each colonist's land is held and each muster called.
-      Magistrate: Reads the Teng Lou in the Prince's courts and hears the cases of a district behind the marches.
+        Tanchei officer who keeps the rolls of the garrison colonies, by which each colonist's land is held and each muster called. Held by a Subject of the Tanchei caste.
+      Magistrate: >-
+        Reads the Teng Lou in the Prince's courts and hears the cases of a district behind the marches. Held by a Subject.
+      "Officer": >-
+        A Wohou who commands a tower, a garrison colony or a field army of the Prince's, or holds a district's revenue, courts and corvée. Held by a Subject of the Wohou caste.
   seat: kwozheng
   population: {actual: 20000000}
   territorial_population: {actual: 20000000}

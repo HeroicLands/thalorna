@@ -4,7 +4,7 @@ name: {full: Dunkelholt, en: [The Guesthouse in the Black Pines]}
 type: place
 subType: site
 description: "A stone shell of a Vilérian post among black pines on the Legions' Road in Vandstein, roofed again as a guesthouse a day short of anywhere else."
-tags: [draft, ruin, haunted, forest]
+tags: [ruin, haunted, forest]
 data:
   demonym: null
   lore: [varokhiclt]
@@ -16,6 +16,13 @@ data:
 ## Overview {#overview}
 
 North of the Vilérian passes [[lore-legionsroad|the Legions' Road]] drops off the [[place-vandstein|Vandstein]] highlands into a gorge, crosses its river on four stone piers the legions set, and climbs the far side into a stand of black pines. In the pines stands one of the forward posts the [[affiliation-vylarinmpr|Empire]] gave up: a square of mortared stone around a yard, a gatehouse, a granary on vaulted cellars, and a squat tower whose roof the Varokh burned. The ground is **Dunkelholt**, the dark copse, _dunkel-_ with the ground-closing _-holt_, and the name is older than anything that happens there now.
+
+## Layers {#history}
+
+- **The post.** The [[affiliation-vylarinmpr|Empire]] cut [[lore-legionsroad|the Legions' Road]] north out of [[place-moktur|Moktur]] from about 120 AF and raised forward posts along it. Dunkelholt was one: a walled yard, a gatehouse, barracks, a granary on vaulted cellars and a tower.
+- **The burning.** About 340 the Empire withdrew the posts one by one. The Varokh burned what would burn and left the stone, and Dunkelholt's tower stands roofless from that burning.
+- **The empty road.** For generations the shell stood empty on a road that only hunters, pass guides and [[affiliation-blckpnwlvs|the Blackpine Wolves]] used.
+- **The guesthouse.** For some winters the post has been roofed again and kept as a guesthouse.
 
 ## The Guesthouse
 
@@ -30,7 +37,9 @@ The bars and hasps keep guests in. The wind off the highland is real, and it is 
 A stream runs through the yard in a stone channel the legions cut, past the stable and under the woodshed, where an iron grate in the floor drains the yard and water runs loud beneath it. An icehouse is dug into the bank behind the stable. The woodshed holds firewood, and a stack of planks and coils of rope enough to lay the span again.
 
 :::secret {title="The woodshed grate"}
-The grate is the head of the legions' sally passage, the one way into the cellars that the stair does not guard. The planks and rope are kept because the span is cut behind parties the house expects; it is laid again once they are inside.
+The grate is the head of the legions' sally passage, the one way into the cellars that the stair does not guard.
+
+The planks and rope are kept because the keeper cuts the span behind every party his kin send him, as soon as it has crossed, and the span stays down until that party has gone down the cellar stair. Then he lays it again, alone and by daylight, working out from the inn bank over two days; the goods go south over it, and the next party comes north over it. Whoever holds the woodshed holds the crossing. A party with the planks and rope can lay the span itself in a long day of daylight work, and a fire in the woodshed leaves the house and everyone in it on the inn bank until new timber is cut and dressed.
 
 > [!TIP]
 > A party that lifts the grate finds a passage too low for anything large, with water running down it. Running water is what keeps the post's largest servant out of it.
@@ -46,7 +55,7 @@ The grate is the head of the legions' sally passage, the one way into the cellar
 
 ## Reaching It
 
-By the Legions' Road from the passes, two days north of the last farms of Vandgrund, down into the gorge and across the span on the four piers. The span is the only crossing within a day's walk in either direction. Below it the river runs fast and deep between rock walls.
+By the Legions' Road from the passes, two days north of the last farms of Vandgrund, down into the gorge and across the span on the four piers. The road comes down to the river on the pass bank, the south side, and climbs from the inn bank, the north side, into the pines and up to the post. The span is the only crossing within a day's walk in either direction. Below it the river runs fast and deep between rock walls.
 
 ## The Present {#present}
 
@@ -66,7 +75,7 @@ The guesthouse takes in every party that comes down off the passes in bad weathe
 [[affiliation-blckpnwlvs|Blackpine Wolves]]
 : the road bandits who turn back at the gorge
 
-[[scenario-guesthouseblkpn|The Guesthouse in the Black Pines]]
+[[scenario-guesthouseblkpn|The Guesthouse in the Black Pines]]{.show}
 : an adventure set here
 
 # The Truth of Dunkelholt {#truth .secret}
@@ -83,7 +92,7 @@ The guesthouse takes in every party that comes down off the passes in bad weathe
 
 **The keeper and his wife.** The keeper is [Othric ira Vandwald wur Vandgrund]{.name data-type="being/npc"}, of a Vandgrund kindred that has guided parties over the passes for generations. His wife **Athalwen** was mauled by a bear on the terrace above Erthhaven, and Siremos keeps her alive in the cellar, her own body from the waist up and the rest of her somebody else's, which she cannot yet make walk. That is Othric's bargain: he keeps the guesthouse, takes word from his kin at Vandgrund of every party they guide north, cuts the span behind each one, lays it again afterward, and sends his guests down the stair, and in return his wife lives. He knows what Sundrún is and is afraid of her. He will not stand with his back to her, he sends her to the kitchen when she lingers among the guests, and he carries the cellar key on his belt; the strongroom key is on hers. Athalwen knows too, and she wants to die.
 
-**The Choir.** The largest construct is the Choir, joined from several travelers, a head taller than a tall man, with mouths along its shoulders and throat, each saying again the last words it said when it was its own. It hunts the near bank of the river at night, keeps the house by day from the outer vault, and stops at running water: the yard stream, the runoff channel and the sally passage. It obeys the Master's voice, which is Sundrún's. When she walks out among the pines at night it stands still until she has passed, and when the old man orders it, it does not move. A construct does what it was last told for as long as its signs hold, so the Choir keeps the house on its last order after its maker is dead or gone. A ring of signs is cut around its middle; break the ring and every mouth closes at once, and it falls. Two smaller servants, joined from dogs and the parts of men, wait under the tables for her word.
+**The Choir.** The largest construct is the Choir, joined from several travelers, a head taller than a tall man, with mouths along its shoulders and throat, each saying again the last words it said when it was its own. It hunts the inn bank of the river at night, keeps the house by day from the outer vault, and stops at running water: the river, the yard stream, the runoff channel and the sally passage. It will not set foot on the span, because the river runs beneath it, so the pass bank is out of its reach. It obeys the Master's voice, which is Sundrún's. When she walks out among the pines at night it stands still until she has passed, and when the old man orders it, it does not move. A construct does what it was last told for as long as its signs hold, so the Choir keeps the house on its last order after its maker is dead or gone. A ring of signs is cut around its middle; break the ring and every mouth closes at once, and it falls. Two smaller servants, joined from dogs and the parts of men, wait under the tables for her word.
 
 **The tellings, weighed.**
 

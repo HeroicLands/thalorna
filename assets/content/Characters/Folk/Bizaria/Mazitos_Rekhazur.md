@@ -4,7 +4,7 @@ name: {full: Mazitos Rekhazur, en: [Lord Mazitos Rekhazur]}
 type: being
 subType: npc
 description: Lord Commander of the Bizarian League's Eastern March, named in Fibakon Siderakit.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

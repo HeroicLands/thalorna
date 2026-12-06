@@ -3,6 +3,7 @@ shortcode: hlskmylsvrtrnr
 name: {full: Hlusmil Svartrunar, given: Hlusmil, nord: [svartrunar]}
 type: being
 subType: character
+description: "A feared necromancer whose desecration of the Senali enclave of Haulonna is the most notorious of his sagas."
 tags: [demigod, heroes-of-asguard, unguilded, mages]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 0}}
   gender: male
   species: humanflk
-  born: 647.89
+  born: unknown
   height: 6'
   weight: 201 lbs
   frame: heavy

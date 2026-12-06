@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vylarianclt
   homes: [kptfr]
-  affiliations: {vylrnmltry: {rank: 13}}
+  affiliations: {vylrnmltry: {rank: 7}}
   socialTies: {being-thelvarnkpt: friend}
   gender: male
   species: humanflk
@@ -74,7 +74,7 @@ Anyone who comes to take the hall rather than relieve it.
 
 ## Plot Hooks
 
-1. **The relief.** A party that reaches the head of the hall is asked, courteously, whether it will take the door ([[scenario-drkptfr|The Roll Beneath the Hill]]).
+1. **The relief.** A party that reaches the head of the hall is asked, courteously, whether it will take the door ([[scenario-drkptfr|The Roll Beneath the Hill]]{.show}).
 
 :::secret {title="The oath"}
 Solkimos is 589 years old, and he has looked thirty-six since the winter he took the door. Harried toward the forest margin, starving and frostbitten, he led his cohort on a winter night into a fold of the hills and found a hall with a lit door. He did not ask. He demanded shelter in the Sovereign's name, and the one within, the Giver, gave exactly what was demanded: a hall, a fire and bread. He swore that his cohort would hold the place against all comers while the Sovereign's name stood, and the Giver took him at his word ([[place-kptfr|The Kept Fire]]).

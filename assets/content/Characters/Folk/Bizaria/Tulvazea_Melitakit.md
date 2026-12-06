@@ -4,7 +4,7 @@ name: {full: Tulvazea Melitakit, en: [Lady Tulvazea Melitakit, Lady Tulvazea]}
 type: being
 subType: npc
 description: A noblewoman of conscience who uses her influence to connect Fileze Stenikot with communities in need of protection.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Noblewoman
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [kostaros]
   affiliations: {}
   gender: female
   species: humanflk

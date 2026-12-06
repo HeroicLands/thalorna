@@ -41,7 +41,8 @@ data:
         The rider who goes each autumn to the frontier communities to take the year's silver, with enough riders behind him to make the asking plain.
       Bride-Speaker: The elder who makes the tribe's marriages into the headmen's houses across the frontier.
   seat: null
-  population: {actual: null}
+  range: [wlqtrrgn]
+  population: {actual: 1800}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
@@ -68,7 +69,7 @@ The bride-speaker makes the marriages. The dovaq's sons and daughters and the cl
 
 The silver goes to the dovaq, and the dovaq gives it out to the clan heads by her own hand, a share to each. A clan head's share is the dovaq's gift, and a clan head who crosses her finds it smaller. The moot is heard, and the dovaq decides.
 
-The dovaq is [Vuraqlun Vurakur]{.name data-type="being/npc"}, "silver", a woman of about fifty with four children married across the frontier, one into each of the four largest paying communities.
+The dovaq is [[being-vuraqlunvrkr|Vuraqlun Vurakur]], "silver", a woman of about fifty with four children married across the frontier, one into each of the four largest paying communities.
 
 ## Feuds
 

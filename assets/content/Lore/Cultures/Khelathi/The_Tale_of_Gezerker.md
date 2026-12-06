@@ -7,7 +7,7 @@ name:
 type: lore
 subType: literature
 description: "A Khelathi court tale of the scribe who read the Measure false for the struck house, lived forty years past the last canal, and came home to enter the true column and be asked at his own Reading."
-tags: [draft, khelathu]
+tags: [khelathu]
 data:
   packFolder: settinglore
   culture: khelathiclt

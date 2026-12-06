@@ -4,7 +4,7 @@ name: {full: The Night Before the Reading}
 type: scenario
 subType: adventure
 description: "On the eve of the crest the Gar-Au asks a party from outside the bureaus to stand at the Measure through the night, and before dawn the old Reader of the Measure is too sick to go down the stair."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [themeasure, qeltge, greattempluqaa, bridgecomingfrth, yathtelgu, galezkara]

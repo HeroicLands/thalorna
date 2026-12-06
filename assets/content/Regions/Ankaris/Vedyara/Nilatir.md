@@ -7,12 +7,13 @@ description: "Vyalendra's outport at the mouth of the Nilachari—a mile of bale
 tags: [town, port, coastal, market]
 data:
   demonym: null
-  lore: []
+  lore: [vedyariclt]
   parents: [vyalendraland]
   population: {actual: 12000}
   type: town
   market: international
   routes: [{to: tantsouregin, bearing: NE, mode: ship, days: 45, terrain: [open-sea]}]
+  culture: vedyariclt
   packFolder: vedyara
   government: vyalendra2
   notes: "Vyalendra's outport at the mouth of the Nilachari—a mile of bale-yards, a customs shed and a road to the city, where the cloth is sealed, counted and put aboard."
@@ -38,6 +39,10 @@ Most of the cloth goes west and south in [[affiliation-chendrapur|Chendrapur]]'s
 
 A ship's master does not ask to see a wrist. The crews are made up in the lodging houses at the landward end of the street, and a third of the men in them are **Outcastes**, placed outside the tarona, and some number nobody counts are bonded servants who came down the river without a token. The temples take the position that what happens on a deck is outside their province. The Loom-Council takes the position that the cloth has to move. A runaway who reaches the yards is not sent back, and a runaway who is taken on the road above the town is.
 
+## The Present {#present}
+
+Nothing is woven or grown here worth the naming: the town exists to put cloth on ships. Boats come down through the rains, the yards fill from the first heavy water to the last, and when the rain stops the sea opens, the yards empty, and for eleven weeks the street works at night as well as by day. Out of season a third of its people are away. A **Koshadyoksha** keeps a shed at the head of the street where every bale is opened, the lead seals are counted against the manifest, and the cloth-tax is taken in coin. A broken seal is held with the boat's master and both go back up the river to the Council. Most of the cloth goes west and south in [[affiliation-chendrapur|Chendrapur]]'s galleys, whose hire is argued between the two cities before every sailing season and never fixed for more than one year, and Tantsou [[doc-vesseljunks|junks]] take the finest goods direct on the eastern run. A third of the men in the crews' lodging houses are **Outcastes**, and the temples hold that a deck is outside their province. A runaway who reaches the yards is not sent back and one taken on the road above the town is.
+
 ## See Also {#see-also}
 
 [[affiliation-vyalendra2|Vyalendra]]
@@ -52,8 +57,8 @@ A ship's master does not ask to see a wrist. The crews are made up in the lodgin
 [[affiliation-chendrapur|Chendrapur]]
 : whose galleys carry the bales
 
-[[scenario-seasonbar|The Season Over the Bar]]
+[[scenario-seasonbar|The Season Over the Bar]]{.show}
 : a scenario set here
 
-[[scenario-wrappedwrist|The Wrapped Wrist]]
+[[scenario-wrappedwrist|The Wrapped Wrist]]{.show}
 : a scenario set here

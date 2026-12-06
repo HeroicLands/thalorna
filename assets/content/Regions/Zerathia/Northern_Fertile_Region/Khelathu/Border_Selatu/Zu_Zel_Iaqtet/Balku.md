@@ -24,6 +24,10 @@ data:
 
 "Look at the walls and you know what the city is for," a mine overseer tells a newcomer riding in behind a convoy. "They face outward at the desert and inward at the strongroom, and the second is the harder to get past." The great temple of [[lore-psaqarudty|Saq'aru]] the smith presides over a city of mine-captains, smelters, engineers and hard frontier labor.
 
+## History {#history}
+
+Balku is the capital of [[affiliation-selatzuzlqtt|the Selat of Zu-Zel-Iaqtet]], one of [[affiliation-borderselatu|the Border Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], and the seat of the Border Selatu.
+
 ## Current Situation {#present}
 
 Balku eats what the valley sends up the eastern road, and two low floods reach it as lighter carts and later ones. The granaries that feed the city and the camps behind it are drawn down, and the mine-captains have raised rations rather than lose their gangs, which shortens the stores further. The smelters are short of fuel and the quarry-roads are hard to hold, so the crown's share of the gold reaches the assay-house short and explained.
@@ -48,10 +52,6 @@ Balku is the head of a producer-selat. The gold of the hill-mines, the copper of
 - The garrison barracks and the convoy yards
 - The great temple of Saq'aru the smith
 - The smelter-works and the mine-captains' quarters
-
-## History {#history}
-
-Balku is the capital of [[affiliation-selatzuzlqtt|the Selat of Zu-Zel-Iaqtet]], one of [[affiliation-borderselatu|the Border Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], and the seat of the Border Selatu.
 
 ## See Also {#see-also}
 

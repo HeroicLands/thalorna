@@ -4,7 +4,7 @@ name: {full: Meqes XVI, en: [Gar-Au Meqes XVI, The Gar-Au]}
 type: being
 subType: npc
 description: "The reigning Gar-Au in her twelfth year, who keeps the fiction of her divinity while the river comes in low and her nephew stands near the succession."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,10 @@ data:
   lore: []
   culture: khelathiclt
   homes: [galezkara]
-  affiliations: {empireakhlth: {rank: 5, office: Gar-Au}, zumeku: {rank: 3}}
+  affiliations:
+    empireakhlth: {rank: 5, office: Gar-Au}
+    zumeku: {rank: 3}
+    genzetgarau: {rank: 3, office: Gar-Au}
   gender: female
   species: humanflk
   born: "673.350"

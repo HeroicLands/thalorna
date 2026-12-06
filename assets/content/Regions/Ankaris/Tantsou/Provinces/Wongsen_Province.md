@@ -32,28 +32,19 @@ data:
         title: Tributary Lord
         description: >-
           A ruler of one of the older kingdoms of the southern coast, who keeps his own shrines and festivals under the Empire's seal and sends tribute to the court.
-      - level: 4
-        title: Officer
-        description: >-
-          A Wohou who commands a garrison or a coastal squadron of the Prince's, or holds a district's revenue, courts and corvée.
-      - level: 5
-        title: Household
-        description: >-
-          A Zhazho of the Prince's own house.
-      - level: 6
-        title: Prince
-        description: >-
-          Holds the province for the Emperor with its armies, its sorcerers and its granaries.
     offices:
       Prince: >-
-        Of the Zhazho, holding the delta and the coasts for the Emperor with their armies and sorcerers, and answering to the Emperor alone.
+        Of the Zhazho, holding the delta and the coasts for the Emperor with their armies and sorcerers, and answering to the Emperor alone. Held by a Subject of the Zhazho caste.
       Keeper of the Granaries: >-
-        Wohou officer over the Prince's granaries in Wongsen and the delta, through whom the rice the other provinces buy is weighed and sold.
+        Wohou officer over the Prince's granaries in Wongsen and the delta, through whom the rice the other provinces buy is weighed and sold. Held by a Subject of the Wohou caste.
       Warden of the Foreign Quarter: >-
-        Wohou officer who keeps the walls and the gates of Wongsen's foreign quarter, and taxes and watches the merchants inside them.
-      Magistrate: Reads the Teng Lou in the Prince's courts and hears the cases of a district.
+        Wohou officer who keeps the walls and the gates of Wongsen's foreign quarter, and taxes and watches the merchants inside them. Held by a Subject of the Wohou caste.
+      Magistrate: >-
+        Reads the Teng Lou in the Prince's courts and hears the cases of a district. Held by a Subject.
       Commandant of the Coast: >-
-        Wohou officer commanding the garrisons and war junks that answer the raids from across the Eastern Strait.
+        Wohou officer commanding the garrisons and war junks that answer the raids from across the Eastern Strait. Held by a Subject of the Wohou caste.
+      "Officer": >-
+        A Wohou who commands a garrison or a coastal squadron of the Prince's, or holds a district's revenue, courts and corvée. Held by a Subject of the Wohou caste.
   seat: wongsen
   population: {actual: 34000000}
   territorial_population: {actual: 34000000}

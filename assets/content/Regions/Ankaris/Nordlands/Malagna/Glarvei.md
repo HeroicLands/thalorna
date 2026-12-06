@@ -4,12 +4,14 @@ name: {full: Glarvei}
 type: place
 subType: settlement
 description: "An island holding of Malagna, seat of the Hersvald of Glarvei, whose halls are thatched by a Hvalgvík thatcher."
-tags: [draft]
+tags: []
 data:
   demonym: null
   lore: []
   parents: [malagna]
-  population: {actual: null}
+  population: {actual: 300}
+  type: village
+  market: local
   government: kingdomlgn
   packFolder: malagna
   notes: "An island holding of Malagna, seat of the Hersvald of Glarvei, whose halls are thatched by a Hvalgvík thatcher."
@@ -28,6 +30,11 @@ The island's name describes the water around it on a still day: _glarv-_, light 
 ## The Present {#present}
 
 Glarvei is held by its hersvald for the king, and its men muster under him. [[being-hvilgthanngl|Hvilgthann Glarvidrok]] stewards what he can afford, and his pride is the roofs of his holdings. [[being-hrndrndrknt|Hrandrinna Drekanótt]] crosses from [[place-hvalgvik|Hvalgvík]] each season to thatch them, and he counts her among his most reliable people. Nothing on the island comes from the mainland quickly, so a roof that holds through a Malagna winter matters more here than ashore.
+
+## Hooks {#hooks}
+
+- **A seat in the thatcher's boat.** Hrandrinna Drekanótt crosses from Hvalgvík each season to thatch the roofs. A party that wants to reach the island passes with her, and the hersvald asks what it brings.
+- **The muster.** The hersvald leads the island's men to the muster. A party that arrives at the call finds the holdings short of hands and the roofs to keep.
 
 ## See Also {#see-also}
 

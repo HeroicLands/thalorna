@@ -4,7 +4,7 @@ name: {full: Deyena Shamayan, en: [Captain Deyena Shamayan, Captain Deyena]}
 type: being
 subType: npc
 description: "The commander of the mounted garrison of Tahrodan and of the Host's cavalry, styled Captain, who contracts with Rudavah Farrud for the mounts of her riders."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

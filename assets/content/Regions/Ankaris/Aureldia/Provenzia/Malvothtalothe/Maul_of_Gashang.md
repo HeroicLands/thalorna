@@ -99,15 +99,15 @@ The maul is a weapon, not a curse. Its whispers come from the dread of the field
 
 ## Hooks {#hooks}
 
-- **The race.** Kaldin's soldiers are on the road into the hills ahead of anyone else ([[scenario-firsbldhls|The Fires of the Blood Hills]]).
-- **The shrine.** The gate, the pits, the altar and the guardian stand between a seeker and the maul ([[scenario-maulgashng|Maul of Gashang]]).
+- **The race.** Kaldin's soldiers are on the road into the hills ahead of anyone else ([[scenario-firsbldhls|The Fires of the Blood Hills]]{.show}).
+- **The shrine.** The gate, the pits, the altar and the guardian stand between a seeker and the maul ([[scenario-maulgashng|Maul of Gashang]]{.show}).
 
 ## See Also {#see-also}
 
 [[place-bloodhills|The Blood Hills]]
 : the field and the shrine
 
-[[scenario-maulgashng|Maul of Gashang]]
+[[scenario-maulgashng|Maul of Gashang]]{.show}
 : the shrine and the choice of what to do with the maul
 
 [[lore-bloodhillsbtl|The Battle of the Blood Hills]]

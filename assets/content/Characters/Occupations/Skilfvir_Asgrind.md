@@ -4,7 +4,7 @@ name: {full: Skilfvir Asgrind}
 type: being
 subType: npc
 description: "The head huntsman of Lord Gnildurmil of Ashenwood Manor, who keeps the lord's grounds stocked and leads the hunting parties at his feasts."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null
@@ -397,7 +397,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Skilfvir Asgrind is a 30-year-old man who stands 6'1" tall and is of moderate build. He has an oval face with wide-set cheekbones, a narrow forehead, and a heavy jaw that leads to a strong chin. His deep-set blue eyes sit beneath thick brows and give him a watchful gaze. He has a strong nose and firm lips. He has pale skin with a rough complexion. His auburn hair is long and gathered with a leather thong. He has a web of fine scars on his knuckles.
+Skilfvir Asgrind is a 29-year-old man who stands 6'1" tall and is of moderate build. He has an oval face with wide-set cheekbones, a narrow forehead, and a heavy jaw that leads to a strong chin. His deep-set blue eyes sit beneath thick brows and give him a watchful gaze. He has a strong nose and firm lips. He has pale skin with a rough complexion. His auburn hair is long and gathered with a leather thong. He has a web of fine scars on his knuckles.
 
 # Dossier {#dossier}
 

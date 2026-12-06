@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tantsouclt
   homes: [zhowen]
-  affiliations: {yanchaizhao: {rank: 8, office: Head of the House}}
+  affiliations: {yanchaizhao: {rank: 4, office: Head of the House}}
   gender: male
   species: humanflk
   born: "685.163"

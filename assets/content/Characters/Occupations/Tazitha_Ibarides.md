@@ -4,7 +4,7 @@ name: {full: Tázitha Ibarides}
 type: being
 subType: npc
 description: "A charcoaler of Pelagora, one of few women in the trade, whose clean-burning charcoal supplies local forges and herbalists."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null

@@ -37,6 +37,10 @@ Rain decides everything. A good year fills the storerooms of the great houses, a
 
 The plains of the [[place-tenlayargn|Tenlaya Region]], the Grass People's country, lie east of the mesas, and the towns trade cotton cloth, pottery and turquoise to the bands for meat and hides. The mountain country to the north and west is thinly held hunting ground, and over it the Cedar People's traders come for turquoise. Beyond it to the west, past a trail of desert springs, lies the [[place-shuqhalaqrgn|Bead Coast]] of the Shell-Bead People, where the towns' traders go each summer for shell beads. Southward, the routes across the desert begin at Kwatuhosa, and the traders and pilgrims who survive the crossing arrive there first.
 
+## Current Situation {#present}
+
+The towns trade cotton cloth, pottery and turquoise to the Grass People's bands for meat and hides, and the Cedar People's traders come over the mountain country in the north and west for turquoise. The canal towns quarrel over water in dry years, the canyon feast hears the quarrels, and the cave towns of the mesas are short of corn after three short summers. The notes of the three countries carry each in full.
+
 ## See Also {#see-also}
 
 [[affiliation-teyumi|Teyumi]]

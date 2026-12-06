@@ -4,7 +4,7 @@ name: {full: Teyukwa}
 type: being
 subType: npc
 description: A woman of the year-round camp at Turquoise Hill, who keeps the pits braced, knows which are safe, and says the quiet pits on the eastern hill only sound strange.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -52,17 +52,60 @@ People are in them. A band of the Dry, expelled from their towns in the last two
 
 What she wants is the eastern pits left quiet, and no work party sent down them until the rains come back.
 
+[[being-waimahalu|Waimahalu]] names the work-party turns at Turquoise Hill and wants the dry hearts found. He does not know what the eastern pits hold, and she does.
+
 :::
 
 She is thirty-eight, strong-armed and calm. A party that wants turquoise can dig for it at the camp if it works, and a party that wants to go down the eastern pits is told, firmly, that they are not safe.
 
 What she wants is every work party up out of the pits with as many hands as it took down.
 
+## Background
+
+She grew up in a dry town of the canyons and learned corn and the loom there, not the pits. She came to Turquoise Hill with her husband and child, took up a maul the first season, and in the years since has learned the hills well enough that the work parties ask her which pits are safe.
+
+## Psyche
+
+### Personality
+
+Calm and strong-armed, direct with anyone who asks about the pits.
+
+### Motivation
+
+She wants every work party up out of the pits with as many hands as it took down.
+
+### Strengths
+
+She knows which pits are safe, and the camp's families listen to her.
+
+### Weaknesses
+
+She is blunt to the point of rudeness with any work party that argues about which pits are safe.
+
+## Social
+
+### Companions
+
+The camp's families and its work parties.
+
+### Patrons
+
+[[being-yalutseya|Yalutseya]], house head of the Grandmother House, which fills the camp's storerooms.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-teyumi|Turquoise People]]**: Teyukwa is a pit keeper of Turquoise Hill, one of the families who live there all year.
+
 ## Plot Hooks
 
 1. **Digging for turquoise.** A party that wants turquoise can dig for it at the camp if it works, and Teyukwa shows it which pits are safe.
 2. **The eastern pits.** A party that wants to go down the eastern pits is told, firmly, that they are not safe.
 3. **A work party.** A work party from the canyon goes down a pit Teyukwa has not braced, and she asks the party to help bring them up.
+4. **The eastern work party.** [[being-waimahalu|Waimahalu]] names a work party for the eastern hill at the feast, and Teyukwa asks the party to keep it out of the deep pits.
 
 :::secret {title="What is in the pits"}
 

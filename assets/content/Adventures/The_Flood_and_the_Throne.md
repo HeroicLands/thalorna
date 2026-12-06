@@ -4,7 +4,7 @@ name: {full: The Flood and the Throne}
 type: scenario
 subType: campaign
 description: "A campaign frame for the year the river comes low a third time, when the fiction of a divine Gar-Au strains, the selat governors hold back their render, the succession is asked aloud, and the grain of Bethua and the horsemen of Okharis are bought by whoever can reach them first."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations:

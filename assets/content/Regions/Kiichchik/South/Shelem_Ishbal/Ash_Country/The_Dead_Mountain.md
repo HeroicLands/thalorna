@@ -27,6 +27,10 @@ At the mouth of the cavern lie the tributes of a thousand years, in rows, and be
 
 Warriors come to the Dead Mountain to test themselves against the dragon, and almost none come back. A few priests of the [[affiliation-itzanpnthn|Itsani Pantheon]] hold that the dragon is a power of the waste to be approached with offerings, and they come with jade, copper and blood to lay at the cavern mouth. Some of them come back. A few of those carry a message from the dragon for someone, and will not repeat it to anyone else.
 
+## Converging Interests {#present}
+
+The mountain is cold and the ground around it is hot. The tributes lie in rows at the cavern mouth with the bones of those who brought them, and the [[being-oldfrdrg|Old Fire Dragon]] lives in the cavern. Warriors come to test themselves and almost none return. The few Itsani priests who bring jade, copper and blood to the cavern mouth sometimes come back, and some of them carry a message from the dragon for one person only.
+
 ## See Also {#see-also}
 
 [[being-oldfrdrg|Old Fire Dragon]]

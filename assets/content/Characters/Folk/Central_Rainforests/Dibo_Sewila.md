@@ -4,7 +4,7 @@ name: {full: Dibo Sewila}
 type: being
 subType: npc
 description: "Leader of the Sewila, a Kubindo woman the spirit of the serpent's pool answered at the night-sitting."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

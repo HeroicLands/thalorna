@@ -3,16 +3,21 @@ shortcode: ralthvik
 name: {full: Ralthvík}
 type: place
 subType: settlement
-description: "A Nordlands fishing village saved from sea raiders by Skalforv Thunderstrike, whose richest fisherwoman keeps him supplied with a ship and crew."
-tags: [draft]
+description: "A Nordlands fishing village that Skalforv Thunderstrike saved from sea raiders in the songs, and whose households keep the widow's keel fitted for a just quarrel against them."
+tags: []
 data:
   demonym: null
   lore: []
   parents: [nrdlndsrgn]
-  population: {actual: null}
+  population: {actual: 200}
+  type: village
+  market: local
+  government: hshldsfrlthv
   packFolder: nordlands
-  notes: "A Nordlands fishing village saved from sea raiders by Skalforv Thunderstrike, whose richest fisherwoman keeps him supplied with a ship and crew."
+  notes: "A Nordlands fishing village that Skalforv Thunderstrike saved from sea raiders in the songs, and whose households keep the widow's keel fitted for a just quarrel against them."
 ---
+
+## Overview {#overview}
 
 "You sail against raiders, you sail on the widow's keel," says a hand on one of the inlet's boats, shouldering a coil of line along the strand at Ralthvík. "Ask anyone here whose keel that was." The fishing village sits on an inlet of the [[place-nrdlndsrgn|Nordlands]] coast, and its boats go out in every season the sea allows. Its people live by what they bring back.
 
@@ -24,6 +29,11 @@ The village remembers, in the songs of the [[doc-heroessgrd|Heroes of Asguard]],
 
 The boats of Ralthvík go out in every season the sea allows, and the village lives by what they bring back. The widow's keel is kept fitted: a person who comes to the strand with a just quarrel against sea raiders is given a crew and gear for it.
 
+## Hooks {#hooks}
+
+- **The widow's keel.** A party with a just quarrel against sea raiders asks at the strand for the keel, and the village fits it out with a crew and gear.
+- **A quarrel to be heard.** The keel is fitted for a just quarrel. A party whose cause is murky has to make its case on the strand before the crew is given, and the village remembers how the song says the debt was paid.
+
 ## See Also {#see-also}
 
 [[being-sklfrvthndrstrk|Skalforv Thunderstrike]]
@@ -31,3 +41,6 @@ The boats of Ralthvík go out in every season the sea allows, and the village li
 
 [[place-nrdlndsrgn|Nordlands]]
 : the region along whose coast it lies
+
+[[being-hvrnmndklwrght|Hvarnmund Keelwright]]
+: keeper of the widow's keel

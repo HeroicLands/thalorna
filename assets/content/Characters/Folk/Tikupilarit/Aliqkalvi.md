@@ -4,7 +4,7 @@ name: {full: Aliqkalvi}
 type: being
 subType: npc
 description: The mask carver of Cliff Place, who carves the Asking's masks to the shaman Pinaqaklu's descriptions and watches each one left to the wind.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tikupilaritclt
   homes: [napamiq]
-  affiliations: {}
+  affiliations: {tikupilarit: {rank: 2, office: talquntiq}}
   gender: female
   species: humanflk
   born: "679.50"
@@ -50,8 +50,49 @@ She is forty, small, with ivory dust in the creases of her hands. Napamiq's carv
 
 What she wants is to carve one mask so true to what the shaman saw that the wind does not take it.
 
+## Background
+
+She was born at Cliff Place and learned carving from the island's old mask maker, first cutting needle cases and harpoon heads and then masks. She took the old carver's place when his hands failed, and carves to whatever the shaman Pinaqaklu describes.
+
+## Psyche
+
+### Personality
+
+Small, exact and quiet, with ivory dust in the creases of her hands.
+
+### Motivation
+
+She wants to carve one mask so true to what the shaman saw that the wind does not take it.
+
+### Strengths
+
+She carves to the shaman's description, and she makes the harpoon heads the whole coast prefers.
+
+### Weaknesses
+
+She knows every mask she carves is danced once and left to the wind, and she grieves each of them.
+
+## Social
+
+### Companions
+
+The carvers of Cliff Place, and the dancers who wear her masks.
+
+### Patrons
+
+[[being-pinaqaklu|Pinaqaklu]], whose descriptions she carves.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Aliqkalvi is the mask maker of Cliff Place.
+
 ## Plot Hooks
 
 1. **A harpoon head.** A party that wants a harpoon head, a needle case or a carved figure can trade with Aliqkalvi for it.
 2. **Other peoples' masks.** A party that has seen the masks of other peoples, and can describe them, is the only kind of visitor Aliqkalvi seeks out.
-3. **A mask the wind left.** After the Asking a mask left at the top of the island is still there in the spring. Aliqkalvi asks the party to climb up with her and see.
+3. **A mask the wind left.** After the Asking a mask left at the top of the island is still there in the spring. Aliqkalvi asks the party to climb up with her and see. The village holds that every mask goes to the wind, and some say this one must be thrown from the cliff; Aliqkalvi wants it left where it stands, and she has to decide in front of the party whether the one mask she hoped would last is worth the village's anger.
+4. **A mask the wind cannot take.** Aliqkalvi wants one mask so true that the wind does not take it, needs a fuller description than [[being-pinaqaklu|Pinaqaklu]] has given, and asks the party to be present when Pinaqaklu tells what the whales said.

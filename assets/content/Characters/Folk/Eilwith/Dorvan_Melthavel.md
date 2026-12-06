@@ -36,7 +36,7 @@ data:
 
 # Appearance {#appearance}
 
-Dorvan Melthavel is a 43-year-old man of 6'0" and heavy build, with tanned, ruddy skin, thick dark brown hair and brown eyes. He laughs easily and loudly, and he wears good boots under the Synod's grey.
+Dorvan Melthavel is a 43-year-old man of 6'0" and heavy build, with tanned, ruddy skin, thick dark brown hair and brown eyes. He laughs easily and loudly, and he wears good boots under the Synod's gray.
 
 # Dossier {#dossier}
 

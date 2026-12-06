@@ -42,7 +42,7 @@ data:
       Captain of the Household Guard: >-
         Held by a Kinsman of the House. Commands the fifty men of the guard.
   seat: ushtraber
-  population: {actual: null}
+  population: {actual: 700}
   economy: []
   lore: [humanflk]
   parents: [khzrncnfdrtn]
@@ -58,7 +58,7 @@ sohl: {system: {commonSkills: [tellumilng]}}
 
 ## Overview {#overview}
 
-The **House of Ushtra-ber** rules [[place-ushtraber|Ushtra-ber]], the last founded of the seven Tellumi cities, at the far eastern end of [[place-swoasisbelt|Tellumel]] where the belt narrows against the foot of [[place-estrnreach|the Eastern Reach]]. It is the house of the green peak, [Yermimtenhur]{.name data-type="place/feature"}, where a glacier lies in a green valley, and the roll of the peaks gives it the last word: it keeps the forms, it will not take up any court's manners but its own, and it holds its city. About twenty thousand people live in the city and perhaps seventy thousand more in the terraced villages of its valley, and the house governs them all.
+The **House of Ushtra-ber** rules [[place-ushtraber|Ushtra-ber]], the last founded of the seven Tellumi cities, at the far eastern end of [[place-swoasisbelt|Tellumel]] where the belt narrows against the foot of [[place-estrnreach|the Eastern Reach]]. It is the house of the green peak, [[place-yermimtnhr|Yermimtenhur]], where a glacier lies in a green valley, and the roll of the peaks gives it the last word: it keeps the forms, it will not take up any court's manners but its own, and it holds its city. About twenty thousand people live in the city and perhaps seventy thousand more in the terraced villages of its valley, and the house governs them all.
 
 ## The Prince and the Forms
 
@@ -86,3 +86,6 @@ Its quarrels at the [[affiliation-cnclprinces|Council of the Princes]] are about
 
 [[affiliation-khzrncnfdrtn|Tellumi Confederation]]
 : the seven houses together
+
+[[place-yermimtnhr|Yermimtenhur]]
+: the green peak, the house's peak

@@ -48,7 +48,7 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-Watch a clerk at a chapterhouse counter take in a traveler's note and you see the guild's whole trade. He has under a minute to decide to believe in a slip of sealed paper. Say he works at the chapter in [[place-orzara|Orzara City]], and he checks three things from habit: the wax (red for a retail note, blue for a traveler's note, gold for a master note), the serial against the chapter's register, and the moneylender's mark above the chapter's countersignature. "People think we lend money," he tells the apprentice at the next desk. "We don't, mostly. We tell strangers whom to trust. The lending is what we do in the afternoons."
+A clerk at a chapterhouse counter taking in a traveler's note shows the guild's whole trade. He has under a minute to decide to believe in a slip of sealed paper. Say he works at the chapter in [[place-orzara|Orzara City]], and he checks three things from habit: the wax (red for a retail note, blue for a traveler's note, gold for a master note), the serial against the chapter's register, and the moneylender's mark above the chapter's countersignature. "People think we lend money," he tells the apprentice at the next desk. "We don't, mostly. We tell strangers whom to trust. The lending is what we do in the afternoons."
 
 ## Overview {#overview}
 

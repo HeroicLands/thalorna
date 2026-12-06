@@ -4,7 +4,7 @@ name: {full: Ahrash Tamiran, en: [Merchant-Prince Ahrash]}
 type: being
 subType: npc
 description: "A spice trader and caravan-master of Velgavad, called the Merchant-Prince for the size of his trade, who buys the carving of Darzash Shavan before any other."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

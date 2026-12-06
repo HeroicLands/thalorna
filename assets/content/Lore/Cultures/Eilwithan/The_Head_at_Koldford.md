@@ -41,13 +41,13 @@ Some say she was a cunning-woman out of the forest edge, that had come down for 
 
 ::: {lang=aelw font=serif}
 
-Trim the kandles, and set the loaf bi him, and let him have it‼ Hii will not eat it, and no more shall we. Nau I will tell you of Harmund that kept Koldford, and of his hed, and whi the loaf goeth to the stone. Fill the kup and hand it round‼ It is a long telling and a kold one.
+Trìm dhò kàndòlz, ànd set dhò lof bai hìm, ànd let hìm hàv ìt‼ Hii wìl not iit ìt, ànd no mor shàl wii. Nau Ai wìl tel yuu òv Harmund dhàt kept Koldford, ànd òv hìz hed, ànd hwai dhò lof goeth tuu dhò ston. Fìl dhò kòp ànd hànd ìt raund‼ Ìt ìz ò long telìng ànd ò kold wòn.
 
-There was a ford in the march, as ye knoen, that was kalled Koldford, for the water kame down off the high wood so kold that it would stop a horsees heart. On the west bank there were siks steadings and a krossroads, where the road to the ford krossed the road along the river, and at the krossroads there was a stone, as there is at everi krossroads in this kountri that is worth the name. On the east bank there was the wood. There was alwais the wood. Ye haven siin it from your own doors, and I need not tell you what dwelleth in it.
+Dher wòz ò ford ìn dhò march, àz yii knoen, dhàt wòz kaald Koldford, for dhò waatòr keim daun of dhò hai wùd so kold dhàt ìt wùd stop ò horses hart. On dhò west bàngk dher wùr sìks stedìngz ànd ò krosrodz, hwer dhò rod tuu dhò ford krost dhò rod òlóng dhò rìvòr, ànd àt dhò krosrodz dher wòz ò ston, àz dher ìz àt évòri krosrodz ìn dhìs kòntri dhàt ìz wùrth dhò neim. On dhò iist bàngk dher wòz dhò wùd. Dher wòz aalweiz dhò wùd. Yii hàven siin ìt fròm yor on dorz, ànd Ai niid not tel yuu hwòt dweleth ìn ìt.
 
-In one of those siks steadings a boi was born, and hii was kalled Harmund, and when hii was a month old his mother karried him to the stone on the morning of his naming, as a mother dòth, with a loaf in her apron to lei on the stone for the luk of the child. And when shii kame to the stone, there was a woman sìtìng on it.
+Ìn wòn òv dhoz sìks stedìngz ò boi wòz born, ànd hii wòz kaald Harmund, ànd hwen hii wòz ò mònth old hìz mòdhòr kàrid hìm tuu dhò ston on dhò mornìng òv hìz neimìng, àz ò mòdhòr dòth, wìdh ò lof ìn hùr eipròn tuu lei on dhò ston for dhò lòk òv dhò chaild. Ànd hwen shii keim tuu dhò ston, dher wòz ò wùmòn sìtìng on ìt.
 
-Some seien shii was a kunning woman out of the forest edge, that had kome down for bread. Some seien shii was the woman of the krossroads herself, that dwelleth in the stone and is not siin. I sei naught, for I was not there. But the mother gave her the loaf, for shii would not set it on the stone with a woman sìtìng on it, and the woman took it and broke it and ate of it, and lùkt at the child a long while. And then shii leid the bans on him. Dhiiz ben the words.
+Sòm seien shii wòz ò kònìng wùmòn aut òv dhò foròst ej, dhàt hàd kòm daun for bred. Sòm seien shii wòz dhò wùmòn òv dhò krosrodz hòrsélf, dhàt dweleth ìn dhò ston ànd ìz not siin. Ai sei naat, for Ai wòz not dher. Bòt dhò mòdhòr geiv hùr dhò lof, for shii wùd not set ìt on dhò ston wìdh ò wùmòn sìtìng on ìt, ànd dhò wùmòn tùk ìt ànd brok ìt ànd eit òv ìt, ànd lùkt àt dhò chaild ò long hwail. Ànd dhen shii leid dhò bànz on hìm. Dhiiz ben dhò wùrdz.
 
 :::
 
@@ -69,18 +69,18 @@ And it shall hold thee, and no man of thine.
 :::
 
 ::: {.verse form=bans lang=aelw enc=aelwsemaronenc work=three-bans}
-Three things there ben dhau shalt not duu,/
-And while dhau dòst none, dhai deiz run truu./
-Pass not the stone where the roads duu meet/
-And leave no bread at the stonees feet‼/
-Whatever portion a lord shall lei/
-For dhii at his board, sei dhau not nei‼/
-Kross not the water to the rising sòn/
-When the kandles ben lit and the dei is dòn‼/
-Keep the three, and the ford is dhain,/
-And dhau shalt hold it, dhau and dhai lain./
-Break the three, and the ford is dhain,/
-And it shall hold dhii, and no man of dhain.
+Thrii thìngz dher ben dhau shàlt not duu,/
+Ànd hwail dhau dòst nòn, dhai deiz ròn truu./
+Pàs not dhò ston hwer dhò rodz duu miit/
+Ànd liiv no bred àt dhò stones fiit‼/
+Hwòtevòr porshòn ò lord shàl lei/
+For dhii àt hìz bord, sei dhau not nei‼/
+Kros not dhò waatòr tuu dhò raizìng sòn/
+Hwen dhò kàndòlz ben lìt ànd dhò dei ìz dòn‼/
+Kiip dhò thrii, ànd dhò ford ìz dhain,/
+Ànd dhau shàlt hold ìt, dhau ànd dhai lain./
+Breik dhò thrii, ànd dhò ford ìz dhain,/
+Ànd ìt shàl hold dhii, ànd no màn òv dhain.
 :::
 
 And she got down off the stone and went up the river road, and the mother did not see where she went, though the road was straight and there was no tree near it.
@@ -97,17 +97,17 @@ The knight made his boast, of his horse and his coat and the king's wars, and it
 
 ::: {lang=aelw font=serif}
 
-And shii got down off the stone and went up the river road, and the mother saw not where shii went, though the road was straight and there was no trii near it.
+Ànd shii got daun of dhò ston ànd went òp dhò rìvòr rod, ànd dhò mòdhòr saa not hwer shii went, dho dhò rod wòz streit ànd dher wòz no trii niir ìt.
 
-Nau mark ye the bans‼ Thei ben the whole of the tale. The first is easi, and everi child in the march keepeth it, ye haven kept it yourselves sinse ye kould walk, and I have siin you duu it. The sekond is a strange ban to lei on the son of a small steading, for when should such a one sìt at a lordes board? And the third was hard on a boi of Koldford, for the ford was his fatheres and his grandfatheres, and their beasts grazed both banks, and in winter the kandles ben lit earli. But the mother told the boi his bans as soon as hii kould understand them, and hii kept them.
+Nau mark yii dhò bànz‼ Dhei ben dhò hol òv dhò teil. Dhò fùrst ìz iizi, ànd évòri chaild ìn dhò march kiipeth ìt, yii hàven kept ìt yorsélvz sìns yii kùd waak, ànd Ai hàv siin yuu duu ìt. Dhò sekònd ìz ò streinj bàn tuu lei on dhò sòn òv ò smaal stedìng, for hwen shùd sòch ò wòn sìt àt ò lordes bord? Ànd dhò thùrd wòz hard on ò boi òv Koldford, for dhò ford wòz hìz fádhòres ànd hìz grà́ndfadhòres, ànd dher biists greizd both bàngks, ànd ìn wìntòr dhò kàndòlz ben lìt ùrli. Bòt dhò mòdhòr told dhò boi hìz bànz àz suun àz hii kùd òndòrstà́nd dhem, ànd hii kept dhem.
 
-Hii gruu to bii a big man and a quiet one. Hii kept bread in his koat alwais, and leid a piese on the stone each taim hii passed, which was everi dei, so that the bùrdz of Koldford were the fattest in the march. When his fatheres beasts were on the east bank at dusk hii sent his brothers for them, and thei laughed at him, and hii let them laugh. And when the Grukar kame out of the wood, which thei did everi year, as thei duuen, it was Harmund that stood in the ford and turned them, with a bill and a hide shield and his brothers at his bak. In his taim Koldford lost no steading. Everi other ford in the march lost one in two years or three, and the steward at Kaerwiind wrote them in his book. But hii wrote Koldford in it never onse, and the men of the march began to sei that the ford was Harmundes, and that hii held it.
+Hii gruu tuu bii ò bìg màn ànd ò kwaiòt wòn. Hii kept bred ìn hìz kot aalweiz, ànd leid ò piis on dhò ston iich taim hii pàst, hwìch wòz évòri dei, so dhàt dhò bùrdz òv Koldford wùr dhò fàtòst ìn dhò march. Hwen hìz fádhòres biists wùr on dhò iist bàngk àt dòsk hii sent hìz bròdhòrz for dhem, ànd dhei làft àt hìm, ànd hii let dhem làf. Ànd hwen dhò Grukar keim aut òv dhò wùd, hwìch dhei dìd évòri yiir, àz dhei duuen, ìt wòz Harmund dhàt stùd ìn dhò ford ànd tùrnd dhem, wìdh ò bìl ànd ò haid shiild ànd hìz bròdhòrz àt hìz bàk. Ìn hìz taim Koldford lost no stedìng. Évòri òdhòr ford ìn dhò march lost wòn ìn tuu yiirz or thrii, ànd dhò stuuòrd àt Kaerwiind rot dhem ìn hìz bùk. Bòt hii rot Koldford ìn ìt nevòr wòns, ànd dhò men òv dhò march bìgà́n tuu sei dhàt dhò ford wòz Harmundes, ànd dhàt hii held ìt.
 
-So it kame to the ears of the lord of Kaerwiind, and at midwinter the lord sent for him to the feast.
+So ìt keim tuu dhò iirz òv dhò lord òv Kaerwiind, ànd àt mì́dwìntòr dhò lord sent for hìm tuu dhò fiist.
 
-Ye knoen how it is at a lordes board at midwinter, or ye haven heard. The haal is full, and the fire is high, and the beasts ben roasted whole, and when the meat is karved the best piese is set bi, the chine of the oks, and it is the championes portion, and it goeth to the best man in the haal. And the best man in the haal is hii that kan sei so, and sei it best, so that no man riseth to gainsai him. That night there were three that rose for it. The first was a knight of the lordes own household, that had a horse and a mail koat and had biin at two of the kìnges waarz against the wood. The sekond was the lordes huntsman, that knuu everi deer path in the march and had slein a Grukar with his knife in the dark. And the third was Harmund, that had never sat in a haal before, and was ashamed, and rose bekause his neighbours pushed him up.
+Yii knoen hau ìt ìz àt ò lordes bord àt mì́dwìntòr, or yii hàven hùrd. Dhò haal ìz fùl, ànd dhò faiòr ìz hai, ànd dhò biists ben rostòd hol, ànd hwen dhò miit ìz karvd dhò best piis ìz set bai, dhò chain òv dhò oks, ànd ìt ìz dhò chà́mpiònes porshòn, ànd ìt goeth tuu dhò best màn ìn dhò haal. Ànd dhò best màn ìn dhò haal ìz hii dhàt kàn sei so, ànd sei ìt best, so dhàt no màn raizeth tuu geinsei hìm. Dhàt nait dher wùr thrii dhàt roz for ìt. Dhò fùrst wòz ò knait òv dhò lordes on hausold, dhàt hàd ò hors ànd ò meil kot ànd hàd biin àt tuu òv dhò kìnges worz ògénst dhò wùd. Dhò sekònd wòz dhò lordes hòntsmòn, dhàt knuu évòri diir pàth ìn dhò march ànd hàd slein ò Grukar wìdh hìz knaif ìn dhò dark. Ànd dhò thùrd wòz Harmund, dhàt hàd nevòr sàt ìn ò haal bìfór, ànd wòz òshéimd, ànd roz bìkáaz hìz neibòrz pùsht hìm òp.
 
-The knight meid his boast, of his horse and his koat and the kìnges waarz, and it was a good boast, and the haal beat on the boards for him. The huntsman meid his, of the deer paths and the knife in the dark, and it was a better, and the haal beat louder. And then Harmund stood with his hands at his sides, and sed this, and it is the onli boast hii ever meid.
+Dhò knait meid hìz bost, òv hìz hors ànd hìz kot ànd dhò kìnges worz, ànd ìt wòz ò gùd bost, ànd dhò haal biit on dhò bordz for hìm. Dhò hòntsmòn meid hìz, òv dhò diir pàdhz ànd dhò knaif ìn dhò dark, ànd ìt wòz ò betòr, ànd dhò haal biit laudòr. Ànd dhen Harmund stùd wìdh hìz hàndz àt hìz saidz, ànd sed dhìs, ànd ìt ìz dhò onli bost hii evòr meid.
 
 :::
 
@@ -129,18 +129,18 @@ The ford is held, whatever I have got.
 :::
 
 ::: {.verse form=boast lang=aelw enc=aelwsemaronenc work=harmunds-boast}
-No horse have I. I stand upon mi feet./
-No koat I have but wool against the sleet./
-To no kìnges waar I went. The waar kame here,/
-And stood in Koldford water year bi year,/
-And year bi year it went bak to the wood./
-Ask dhau dhai steward where mi steadings stood‼/
-His book hath all of them, and everi one/
-Still standeth, and hath a fire, and hath a son./
-In the dark, alone, no Grukar did I slei./
-Before mi own I slew them, in the dei./
-Mi lord, give mii the meat or give mii none‼/
-The ford is held, whatever I have won.
+No hors hàv Ai. Ai stànd òpón mai fiit./
+No kot Ai hàv bòt wùl ògénst dhò sliit./
+Tuu no kìnges wor Ai went. Dhò wor keim hiir,/
+Ànd stùd ìn Koldford waatòr yiir bai yiir,/
+Ànd yiir bai yiir ìt went bàk tuu dhò wùd./
+Àsk dhau dhai stuuòrd hwer mai stedìngz stùd‼/
+Hìz bùk hàth aal òv dhem, ànd évòri wòn/
+Stìl stàndeth, ànd hàth ò faiòr, ànd hàth ò sòn./
+Ìn dhò dark, òlón, no Grukar dìd Ai slei./
+Bìfór mai on Ai sluu dhem, ìn dhò dei./
+Mai lord, gìv mii dhò miit or gìv mii nòn‼/
+Dhò ford ìz held, hwòtevòr Ai hàv wòn.
 :::
 
 And there was no sound in the hall, and then the lord of Kaerwiind laughed and said, "Give him the chine," and they gave it him, and the knight and the huntsman were the first to beat on the boards for him, and that is to their credit, and I tell it so.
@@ -165,25 +165,25 @@ His sister's son came back into the water and drew him out, and the Grukar stood
 
 ::: {lang=aelw font=serif}
 
-And there was no sound in the haal, and then the lord of Kaerwiind laughed and sed. Give him the chine‼ And thei gave it him, and the knight and the huntsman were the first to beat on the boards for him, and that is to their kredit, and I tell it so.
+Ànd dher wòz no saund ìn dhò haal, ànd dhen dhò lord òv Kaerwiind làft ànd sed. Gìv hìm dhò chain‼ Ànd dhei geiv ìt hìm, ànd dhò knait ànd dhò hòntsmòn wùr dhò fùrst tuu biit on dhò bordz for hìm, ànd dhàt ìz tuu dher kredìt, ànd Ai tel ìt so.
 
-Nau hear what kame after‼ The bans were waiting. While Harmund sat with the chine before him, there kame a man into the haal all wet to the waist, and hii was from the steading on the east bank of the nekst ford down, and hii sed that the Grukar had kome out of the wood at dusk and burned his steading, and taken his two children, and gone bak into the wood with them, and that thei were not far in, for hii had heard the children krying.
+Nau hiir hwòt keim àftòr‼ Dhò bànz wùr weitìng. Hwail Harmund sàt wìdh dhò chain bìfór hìm, dher keim ò màn ìntu dhò haal aal wet tuu dhò weist, ànd hii wòz fròm dhò stedìng on dhò iist bàngk òv dhò nekst ford daun, ànd hii sed dhàt dhò Grukar hàd kòm aut òv dhò wùd àt dòsk ànd bùrnd hìz stedìng, ànd teikòn hìz tuu chìldròn, ànd gaan bàk ìntu dhò wùd wìdh dhem, ànd dhàt dhei wùr not far ìn, for hii hàd hùrd dhò chìldròn kraiìng.
 
-And the lord of Kaerwiind lùkt down the haal at the man that had the championes portion before him. And hii took up a sekond piese of the meat, the heart of the oks, that is the portion of him that goeth first into danger, and hii set it bi Harmundes hand, and sed. Champion of the march, here is dhai portion.
+Ànd dhò lord òv Kaerwiind lùkt daun dhò haal àt dhò màn dhàt hàd dhò chà́mpiònes porshòn bìfór hìm. Ànd hii tùk òp ò sekònd piis òv dhò miit, dhò hart òv dhò oks, dhàt ìz dhò porshòn òv hìm dhàt goeth fùrst ìntu deinjòr, ànd hii set ìt bai Harmundes hànd, ànd sed. Chà́mpiòn òv dhò march, hiir ìz dhai porshòn.
 
-Ye siin it nau. Hii kould not refuse it, for it was a portion set bi a lord at his board, and that was the sekond ban. And if hii took it, hii must go that night, for that is what the heart of the oks is for, and the ford was the nekst ford to Koldford, and the wood was on the east bank of it, and the kandles in the haal had biin lit dhiiz four hours.
+Yii siin ìt nau. Hii kùd not ròfyúuz ìt, for ìt wòz ò porshòn set bai ò lord àt hìz bord, ànd dhàt wòz dhò sekònd bàn. Ànd ìf hii tùk ìt, hii mòst go dhàt nait, for dhàt ìz hwòt dhò hart òv dhò oks ìz for, ànd dhò ford wòz dhò nekst ford tuu Koldford, ànd dhò wùd wòz on dhò iist bàngk òv ìt, ànd dhò kàndòlz ìn dhò haal hàd biin lìt dhiiz for aurz.
 
-Thei seien Harmund sat a while with his hand bi the heart and touched it not. Then hii sed to the lord. I will take it, mi lord, and I kno what I take. And hii ate of it, and rose, and went out into the dark with his sisteres son, that was a boi of fifteen and would not bii sent home, and four men of the steadings that would not either.
+Dhei seien Harmund sàt ò hwail wìdh hìz hànd bai dhò hart ànd tòcht ìt not. Dhen hii sed tuu dhò lord. Ai wìl teik ìt, mai lord, ànd Ai kno hwòt Ai teik. Ànd hii eit òv ìt, ànd roz, ànd went aut ìntu dhò dark wìdh hìz sì́stòres sòn, dhàt wòz ò boi òv fìftíin ànd wùd not bii sent hom, ànd for men òv dhò stedìngz dhàt wùd not iidhòr.
 
-Their road went bi the krossroads at Koldford, and at the stone there was a woman sìtìng with a child in her arms, and shii was one of them that had run from the burned steading, and shii had walked all night with naught in her and the child krying. And Harmund pùt his hand in his koat for the bread, and there was the one piese, as there alwais was. And hii stood a long while at the stone, thei seien, with the bread in his hand and the woman lùkìng at him. Then hii gave it to her, and shii gave it to the child, and hii went past the stone and left naught on it. That was the first ban broken.
+Dher rod went bai dhò krosrodz àt Koldford, ànd àt dhò ston dher wòz ò wùmòn sìtìng wìdh ò chaild ìn hùr armz, ànd shii wòz wòn òv dhem dhàt hàd ròn fròm dhò bùrnd stedìng, ànd shii hàd waakt aal nait wìdh naat ìn hùr ànd dhò chaild kraiìng. Ànd Harmund pùt hìz hànd ìn hìz kot for dhò bred, ànd dher wòz dhò wòn piis, àz dher aalweiz wòz. Ànd hii stùd ò long hwail àt dhò ston, dhei seien, wìdh dhò bred ìn hìz hànd ànd dhò wùmòn lùkìng àt hìm. Dhen hii geiv ìt tuu hùr, ànd shii geiv ìt tuu dhò chaild, ànd hii went pàst dhò ston ànd left naat on ìt. Dhàt wòz dhò fùrst bàn brokòn.
 
-Some seien the woman at the stone was the same woman that sat there at his naming. I sei naught. His sisteres son, that was there, sed ever after that shii was a woman of the burned steading, and hii knuu her, and her name was spoken at the [Silent Passage]{.name data-type="lore/gathering" lang=en} that year with the rest of that steading. But I have heard it told both weiz at the same wake, and ye mei tell it as ye liken.
+Sòm seien dhò wùmòn àt dhò ston wòz dhò seim wùmòn dhàt sàt dher àt hìz neimìng. Ai sei naat. Hìz sì́stòres sòn, dhàt wòz dher, sed evòr àftòr dhàt shii wòz ò wùmòn òv dhò bùrnd stedìng, ànd hii knuu hùr, ànd hùr neim wòz spokòn àt dhò [Silent Passage]{.name data-type="lore/gathering" lang=en} dhàt yiir wìdh dhò rest òv dhàt stedìng. Bòt Ai hàv hùrd ìt told both weiz àt dhò seim weik, ànd yii mei tel ìt àz yii laiken.
 
-Then thei went down to the water at the nekst ford, and the kandles had biin lit long sinse, and Harmund went into the water toward the sònes rising, though the sòn was not risen nor near it. And that was the third ban broken. Hii sed to his sisteres son, as thei went in. Nau I kno where it is I am goìng, and so dòst dhau. Keep klose‼ And thei went into the wood.
+Dhen dhei went daun tuu dhò waatòr àt dhò nekst ford, ànd dhò kàndòlz hàd biin lìt long sìns, ànd Harmund went ìntu dhò waatòr tòwórd dhò sònes raizìng, dho dhò sòn wòz not rìzòn nor niir ìt. Ànd dhàt wòz dhò thùrd bàn brokòn. Hii sed tuu hìz sì́stòres sòn, àz dhei went ìn. Nau Ai kno hwer ìt ìz Ai àm goìng, ànd so dòst dhau. Kiip klos‼ Ànd dhei went ìntu dhò wùd.
 
-I will not tell you what thei found in the wood, for ye haven all heard what is in it, and some of you haven siin. Thei found the children before dawn, and thei found the Grukar that had them, and there was fighting among the triiz, and two of the four men kame not out. But thei kame bak to the water at first lait with both the children living, and the Grukar kame after them thruu the triiz, more of them than eni man kounted, and Harmund stood in the ford, as hii alwais had, and the others went past him to the west bank with the children. And in the middle of the water a spear went into him under the shield, and hii went down on his kniiz in the ford, and the water went red to the west bank.
+Ai wìl not tel yuu hwòt dhei faund ìn dhò wùd, for yii hàven aal hùrd hwòt ìz ìn ìt, ànd sòm òv yuu hàven siin. Dhei faund dhò chìldròn bìfór daan, ànd dhei faund dhò Grukar dhàt hàd dhem, ànd dher wòz faitìng òmò́ng dhò triiz, ànd tuu òv dhò for men keim not aut. Bòt dhei keim bàk tuu dhò waatòr àt fùrst lait wìdh both dhò chìldròn lìvìng, ànd dhò Grukar keim àftòr dhem thruu dhò triiz, mor òv dhem dhàn eni màn kauntìd, ànd Harmund stùd ìn dhò ford, àz hii aalweiz hàd, ànd dhò òdhòrz went pàst hìm tuu dhò west bàngk wìdh dhò chìldròn. Ànd ìn dhò mìdòl òv dhò waatòr ò spiir went ìntu hìm òndòr dhò shiild, ànd hii went daun on hìz kniiz ìn dhò ford, ànd dhò waatòr went red tuu dhò west bàngk.
 
-His sisteres son kame bak into the water and drew him out, and the Grukar stood on the east bank and kame not on, for thei had siin what hii kould duu in a ford, and thei knuu not yet that hii was dòn. And Harmund lei on the bank with his hed in the boyes lap, and hii sed this, and the boi sed it after him to everi man in the march until hii died.
+Hìz sì́stòres sòn keim bàk ìntu dhò waatòr ànd druu hìm aut, ànd dhò Grukar stùd on dhò iist bàngk ànd keim not on, for dhei hàd siin hwòt hii kùd duu ìn ò ford, ànd dhei knuu not yet dhàt hii wòz dòn. Ànd Harmund lei on dhò bàngk wìdh hìz hed ìn dhò boiz làp, ànd hii sed dhìs, ànd dhò boi sed ìt àftòr hìm tuu évòri màn ìn dhò march òntì́l hii daid.
 
 :::
 
@@ -201,14 +201,14 @@ Do it, and weep not. Do it, and take my sword.
 :::
 
 ::: {.verse form=command lang=aelw enc=aelwsemaronenc work=last-command}
-Strike off mi hed, boi, nau, and strike it kliin‼/
-I kannot hold the ford. The Grukar haven siin/
-Mii fall. But if thei sii mii wàchìng still,/
-On yonder bank thei stand, and stand thei will./
-Set it upon a stake bi the wateres side,/
-Its fase to the wood, and let the wood abide‼/
-Feed mii with bread, and I will keep the ford./
-Duu it, and weep not. Duu it, and take mi sword‼
+Straik of mai hed, boi, nau, ànd straik ìt kliin‼/
+Ai kànot hold dhò ford. Dhò Grukar hàven siin/
+Mii faal. Bòt ìf dhei sii mii wàchìng stìl,/
+On yondòr bàngk dhei stànd, ànd stànd dhei wìl./
+Set ìt òpón ò steik bai dhò wáatòres said,/
+Ìts feis tuu dhò wùd, ànd let dhò wùd òbáid‼/
+Fiid mii wìdh bred, ànd Ai wìl kiip dhò ford./
+Duu ìt, ànd wiip not. Duu ìt, ànd teik mai sord‼
 :::
 
 And the boy did it, with his uncle's own knife, and he wept, whatever he was told. And he set the head on a stake on the west bank of Koldford, looking east into the wood, and that night the Grukar came down to the water, and the head opened its eyes and looked at them, and they went back into the wood. And they did not cross at Koldford again while the head was on the stake.
@@ -217,9 +217,9 @@ Seven winters it stood there. They brought it bread every day, as Harmund had br
 
 ::: {lang=aelw font=serif}
 
-And the boi did it, with his unklees own knife, and hii wept, whatever hii was told. And hii set the hed on a stake on the west bank of Koldford, lùkìng east into the wood, and that night the Grukar kame down to the water, and the hed opened its eyes and lùkt at them, and thei went bak into the wood. And thei krossed not at Koldford again while the hed was on the stake.
+Ànd dhò boi dìd ìt, wìdh hìz ò́ngkòles on knaif, ànd hii wept, hwòtevòr hii wòz told. Ànd hii set dhò hed on ò steik on dhò west bàngk òv Koldford, lùkìng iist ìntu dhò wùd, ànd dhàt nait dhò Grukar keim daun tuu dhò waatòr, ànd dhò hed opònd ìts aiz ànd lùkt àt dhem, ànd dhei went bàk ìntu dhò wùd. Ànd dhei krost not àt Koldford ògén hwail dhò hed wòz on dhò steik.
 
-Seven winters it stood there. Thei brought it bread everi dei, as Harmund had brought bread to the stone, and leid it at the foot of the stake, and it was gone in the morning, whether the bùrdz had it or the hed I kannot tell you. The children were karried to sii it, and it knuu everi one bi name. On the nights when the wood was bad, when the fires were siin among the triiz and the drums heard, the hed sang akross the water to the wood, and the Grukar heard it, and the people of the steadings heard it, and this is what it sang.
+Sevòn wìntòrz ìt stùd dher. Dhei braat ìt bred évòri dei, àz Harmund hàd braat bred tuu dhò ston, ànd leid ìt àt dhò fùt òv dhò steik, ànd ìt wòz gaan ìn dhò mornìng, hwedhòr dhò bùrdz hàd ìt or dhò hed Ai kànot tel yuu. Dhò chìldròn wùr kàrid tuu sii ìt, ànd ìt knuu évòri wòn bai neim. On dhò naits hwen dhò wùd wòz bàd, hwen dhò faiòrz wùr siin òmò́ng dhò triiz ànd dhò dròmz hùrd, dhò hed sàng òkrós dhò waatòr tuu dhò wùd, ànd dhò Grukar hùrd ìt, ànd dhò piipòl òv dhò stedìngz hùrd ìt, ànd dhìs ìz hwòt ìt sàng.
 
 :::
 
@@ -248,25 +248,25 @@ This water and these six thou hast not. See.
 :::
 
 ::: {.verse form=song-of-the-head lang=aelw enc=aelwsemaronenc work=head-guards-ford}
-I wàch dhii, wood. Dhau hast not got the ford./
-Dhai fires I sii, that burn among dhai triiz./
-Hands have I none to hold a shield or sword./
-Eyes have I yet. And I am none of dhiiz.
+Ai wàch dhii, wùd. Dhau hàst not got dhò ford./
+Dhai faiòrz Ai sii, dhàt bùrn òmò́ng dhai triiz./
+Hàndz hàv Ai nòn tuu hold ò shiild or sord./
+Aiz hàv Ai yet. Ànd Ai àm nòn òv dhiiz.
 
-Kome down‼ I name dhii to dhai veri fase./
-Kome to the water‼ I will kount dhii oer./
-A man I was, and I was of this plase./
-The plase I am nau, and I am naught more.
+Kòm daun‼ Ai neim dhii tuu dhai veri feis./
+Kòm tuu dhò waatòr‼ Ai wìl kaunt dhii or./
+Ò màn Ai wòz, ànd Ai wòz òv dhìs pleis./
+Dhò pleis Ai àm nau, ànd Ai àm naat mor.
 
-The steadings sleep behind mii in the dark./
-Siks fires thei have. I kount them everi night./
-In each I hear the dog awake and bark,/
-And sleep again, as well indeed hii might.
+Dhò stedìngz sliip bìháind mii ìn dhò dark./
+Sìks faiòrz dhei hàv. Ai kaunt dhem évòri nait./
+Ìn iich Ai hiir dhò dog òwéik ànd bark,/
+Ànd sliip ògén, àz wel ìndíid hii mait.
 
-Dhain is the deer, the bog, the hill, the fell./
-Dhain is the march as far as the kold sii./
-Dhain ben the farms the steward kannot tell./
-This water and dhiiz siks ben not dhain. Sii‼
+Dhain ìz dhò diir, dhò bog, dhò hìl, dhò fel./
+Dhain ìz dhò march àz far àz dhò kold sii./
+Dhain ben dhò farmz dhò stuuòrd kànot tel./
+Dhìs waatòr ànd dhiiz sìks ben not dhain. Sii‼
 :::
 
 And the people of Koldford were glad of it, and afraid of it, both together. For it is not a thing that is done, to keep a dead man from the gate. Ye know that as well as I. And there were some that said it was against the Judge, and that no good would come of it, and they took their bread to the stake all the same, for the ford was kept.
@@ -281,15 +281,15 @@ And the head looked past him at the people of the steadings, and at the six fire
 
 ::: {lang=aelw font=serif}
 
-And the people of Koldford were glad of it, and afraid of it, both together. For it is not a thing that is dòn, to keep a dead man from the gate. Ye knoen that as well as I. And there were some that sed it was against the Jòj, and that no good would kome of it, and thei took their bread to the stake all the same, for the ford was kept.
+Ànd dhò piipòl òv Koldford wùr glàd òv ìt, ànd òfréid òv ìt, both tògedhòr. For ìt ìz not ò thìng dhàt ìz dòn, tuu kiip ò ded màn fròm dhò geit. Yii knoen dhàt àz wel àz Ai. Ànd dher wùr sòm dhàt sed ìt wòz ògénst dhò Jòj, ànd dhàt no gùd wùd kòm òv ìt, ànd dhei tùk dher bred tuu dhò steik aal dhò seim, for dhò ford wòz kept.
 
-In the seventh autumn, at the Silent Passage, a priest of the Jòj kame up the river road from the lowlands, for there had biin deaths that year in the steadings above, as there ben everi year, and the families had asked for the rites. And hii kame to the krossroads at Koldford in the dusk, and lùkt down at the ford, and saw what stood on the west bank, and heard it. Thei seien hii stood a long while at the stone without a word. Then hii leid bread on the stone, for hii was a man of the march himself and knuu what was owed, and went down to the stake.
+Ìn dhò sevònth aatòm, àt dhò Sailònt Pàsòj, ò priist òv dhò Jòj keim òp dhò rìvòr rod fròm dhò lolàndz, for dher hàd biin deths dhàt yiir ìn dhò stedìngz òbò́v, àz dher ben évòri yiir, ànd dhò fà́mòliz hàd àskt for dhò raits. Ànd hii keim tuu dhò krosrodz àt Koldford ìn dhò dòsk, ànd lùkt daun àt dhò ford, ànd saa hwòt stùd on dhò west bàngk, ànd hùrd ìt. Dhei seien hii stùd ò long hwail àt dhò ston wìtháut ò wùrd. Dhen hii leid bred on dhò ston, for hii wòz ò màn òv dhò march hìmsélf ànd knuu hwòt wòz od, ànd went daun tuu dhò steik.
 
-The people of the steadings kame out of their doors and stood behind him, and thei had their bills and their forks in their hands, for thei thought hii would take the hed down and meik an end of it, as the priests of the Jòj ben bound to duu with a dead man that is kept. And there were some of them that would have let him, and some that would have killed him, and thei knuu not which thei were until thei should sii what hii did.
+Dhò piipòl òv dhò stedìngz keim aut òv dher dorz ànd stùd bìháind hìm, ànd dhei hàd dher bìlz ànd dher forks ìn dher hàndz, for dhei thaat hii wùd teik dhò hed daun ànd meik àn end òv ìt, àz dhò priists òv dhò Jòj ben baund tuu duu wìdh ò ded màn dhàt ìz kept. Ànd dher wùr sòm òv dhem dhàt wùd hàv let hìm, ànd sòm dhàt wùd hàv kìld hìm, ànd dhei knuu not hwìch dhei wùr òntì́l dhei shùd sii hwòt hii dìd.
 
-Hii touched it not. Hii stood before the stake with his bak to the wood and his fase to the hed, and hii asked it. Hii sed. Harmund of Koldford, dhau art dead dhiiz seven years, and dhau art kept from the gate, and dhai name hath not biin spoken. Wilt dhau go?
+Hii tòcht ìt not. Hii stùd bìfór dhò steik wìdh hìz bàk tuu dhò wùd ànd hìz feis tuu dhò hed, ànd hii àskt ìt. Hii sed. Harmund òv Koldford, dhau art ded dhiiz sevòn yiirz, ànd dhau art kept fròm dhò geit, ànd dhai neim hàth not biin spokòn. Wìlt dhau go?
 
-And the hed lùkt past him at the people of the steadings, and at the siks fires, and then at the wood. And it sed this, and it is the last thing it sed.
+Ànd dhò hed lùkt pàst hìm àt dhò piipòl òv dhò stedìngz, ànd àt dhò sìks faiòrz, ànd dhen àt dhò wùd. Ànd ìt sed dhìs, ànd ìt ìz dhò làst thìng ìt sed.
 
 :::
 
@@ -313,20 +313,20 @@ And turn my face to the west, to the sun's decline.
 :::
 
 ::: {.verse form=song-of-the-head lang=aelw enc=aelwsemaronenc work=head-hears-gate}
-I hear the gate. I heard it from the first,/
-Open behind mii, and it giveth no sound./
-It never kalleth. It hath no haste nor thirst./
-Seven years it waited, and it gave no ground.
+Ai hiir dhò geit. Ai hùrd ìt fròm dhò fùrst,/
+Opòn bìháind mii, ànd ìt gìveth no saund./
+Ìt nevòr kaaleth. Ìt hàth no heist nor thùrst./
+Sevòn yiirz ìt weitìd, ànd ìt geiv no graund.
 
-No man mei keep a ford for aye. Main is kept/
-Seven winters past the dei the gate was duu./
-Tell the siks fires I wàcht them while thei slept,/
-And tell the stone what bread I owe it tuu‼
+No màn mei kiip ò ford for ei. Mein ìz kept/
+Sevòn wìntòrz pàst dhò dei dhò geit wòz duu./
+Tel dhò sìks faiòrz Ai wàcht dhem hwail dhei slept,/
+Ànd tel dhò ston hwòt bred Ai o ìt tuu‼
 
-Speak mii mi name, priest‼ Speak it plain and slow,/
-And all the names of Koldford after main‼/
-Then lei mii with the steadingses dead below,/
-And turn mi fase west, where the sòn dòth dekláin‼
+Spiik mii mai neim, priist‼ Spiik ìt plein ànd slo,/
+Ànd aal dhò neimz òv Koldford àftòr main‼/
+Dhen lei mii wìdh dhò stedìngzes ded bìló,/
+Ànd tùrn mai feis west, hwer dhò sòn dòth dekláin‼
 :::
 
 So the priest spoke his name, plain and slow, and all the names of Koldford's dead after it, back as far as the oldest woman could remember. And when he was done the head shut his eyes, and it did not open them again. The priest took it down from the stake with his own hands, and they buried it in the steadings' ground with the face to the west, and the people of Koldford wept for him as if he had died that day, and so he had.
@@ -341,15 +341,15 @@ Trim the candles. Hand the cup round. It wanteth three hours yet of light.
 
 ::: {lang=aelw font=serif}
 
-So the priest spoke his name, plain and slow, and all the names of Koldfordes dead after it, bak as far as the oldest woman kould remember. And when hii was dòn the hed shut his eyes, and it opened them not again. The priest took it down from the stake with his own hands, and thei buried it in the steadingses ground with the fase to the west, and the people of Koldford wept for him as if hii had died that dei, and so hii had.
+So dhò priist spok hìz neim, plein ànd slo, ànd aal dhò neimz òv Koldfordes ded àftòr ìt, bàk àz far àz dhò oldòst wùmòn kùd rìmembòr. Ànd hwen hii wòz dòn dhò hed shòt hìz aiz, ànd ìt opònd dhem not ògén. Dhò priist tùk ìt daun fròm dhò steik wìdh hìz on hàndz, ànd dhei berid ìt ìn dhò stedìngzes graund wìdh dhò feis tuu dhò west, ànd dhò piipòl òv Koldford wept for hìm àz ìf hii hàd daid dhàt dei, ànd so hii hàd.
 
-That winter the Grukar krossed not. In the spring thei kame over the water bi night, as thei had at everi other ford in the march, and two steadings burned, and in the nekst year two more. And bi the fourth spring the people of Koldford had gone west, into the farms below Kaerwiind, and the steward at Kaerwiind wrote Koldford in his book, one lain, as hii raiteth everi ford in his taim. Ye mei go and sii it if ye kan read. The wood hath the ford nau, and the steadings, and the stake, and the stone, and the ground where the hed lieth.
+Dhàt wìntòr dhò Grukar krost not. Ìn dhò sprìng dhei keim ovòr dhò waatòr bai nait, àz dhei hàd àt évòri òdhòr ford ìn dhò march, ànd tuu stedìngz bùrnd, ànd ìn dhò nekst yiir tuu mor. Ànd bai dhò forth sprìng dhò piipòl òv Koldford hàd gaan west, ìntu dhò farmz bìló Kaerwiind, ànd dhò stuuòrd àt Kaerwiind rot Koldford ìn hìz bùk, wòn lain, àz hii raiteth évòri ford ìn hìz taim. Yii mei go ànd sii ìt ìf yii kàn riid. Dhò wùd hàth dhò ford nau, ànd dhò stedìngz, ànd dhò steik, ànd dhò ston, ànd dhò graund hwer dhò hed laieth.
 
-Nau some will tell you the priest did wrong. Thei seien that if hii had left the hed on the stake it would bii wàchìng the water yet, and Koldford would have siks fires, and the stewardes book would want a lain. And some will tell you the priest did rait, and that a man is owed the gate when his taim is kome, and that the hed asked him for it with its own mouth, as ye heard. I have heard both sed at the same wake, and bi the same man, at the beginning of the night and at the end of it. I sei naught. I was not there.
+Nau sòm wìl tel yuu dhò priist dìd rong. Dhei seien dhàt ìf hii hàd left dhò hed on dhò steik ìt wùd bii wàchìng dhò waatòr yet, ànd Koldford wùd hàv sìks faiòrz, ànd dhò stúuòrdes bùk wùd want ò lain. Ànd sòm wìl tel yuu dhò priist dìd rait, ànd dhàt ò màn ìz od dhò geit hwen hìz taim ìz kòm, ànd dhàt dhò hed àskt hìm for ìt wìdh ìts on mauth, àz yii hùrd. Ai hàv hùrd both sed àt dhò seim weik, ànd bai dhò seim màn, àt dhò bìgìnìng òv dhò nait ànd àt dhò end òv ìt. Ai sei naat. Ai wòz not dher.
 
-But this I will sei. The people of Koldford that went west set up a new stone at the new krossroads below Kaerwiind, and leid bread on it the first morning, and everi morning after. And when one of them died, thei set a loaf bi him thruu the night, for Harmundes sake, that gave his bread awai and kept the ford seven winters without eni, and at first lait thei karried it to the stone. And so duuen we in this march, and so shall ye with this loaf, and that is the end of the telling.
+Bòt dhìs Ai wìl sei. Dhò piipòl òv Koldford dhàt went west set òp ò nuu ston àt dhò nuu krosrodz bìló Kaerwiind, ànd leid bred on ìt dhò fùrst mornìng, ànd évòri mornìng àftòr. Ànd hwen wòn òv dhem daid, dhei set ò lof bai hìm thruu dhò nait, for Harmundes seik, dhàt geiv hìz bred òwéi ànd kept dhò ford sevòn wìntòrz wìtháut eni, ànd àt fùrst lait dhei kàrid ìt tuu dhò ston. Ànd so duuen wii ìn dhìs march, ànd so shàl yii wìdh dhìs lof, ànd dhàt ìz dhò end òv dhò telìng.
 
-Trim the kandles‼ Hand the kup round‼ It wanteth three hours yet of lait.
+Trìm dhò kàndòlz‼ Hànd dhò kòp raund‼ Ìt wanteth thrii aurz yet òv lait.
 
 :::
 

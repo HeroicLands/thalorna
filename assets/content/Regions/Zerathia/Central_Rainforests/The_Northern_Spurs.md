@@ -6,7 +6,6 @@ subType: feature
 description: "The highland spurs above the northern edge of the Central Rainforests, a limestone country of gorges and caves whose rivers run north to the Vilérian Sea."
 tags: [mountain]
 data:
-  pack: gm-journals
   demonym: null
   lore: []
   parents: [cntrlrnfrsts]

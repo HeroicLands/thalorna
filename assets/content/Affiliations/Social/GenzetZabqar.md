@@ -4,7 +4,7 @@ name: {full: Genzet'Zabqar, en: [The Circle of Patrons]}
 type: affiliation
 subType: fellowship
 description: An informal body of the wealthy who fund the arts and the crafts of the capital, and who expect to be consulted on what their money produces
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null
@@ -25,6 +25,7 @@ data:
         description: >-
           Pools wealth with the circle toward commissions larger than one patron would back.
     offices: {}
+  range: [galezkara]
   seat: null
   population: {actual: 0}
   economy: []

@@ -4,7 +4,7 @@ name: {full: Theodris ira Sundreth wur Grimholt}
 type: being
 subType: npc
 description: "An orphaned singer who lives on song, favors and small gifts at Grimholt's landing."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
@@ -394,11 +394,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Theodris ira Sundreth wur Grimholt is a 29-year-old woman who stands 5'3" tall and is slender. She has a square face with defined cheekbones, a lined forehead, and a heavy jaw that leads to a broad chin. Her round blue eyes sit beneath heavy brows, lending her a candid gaze. A strong nose and full lips complete her features. She has light skin with a ruddy complexion. Her dark blonde hair is plaited in a single thick braid.
+Theodris ira Sundreth wur Grimholt is a 28-year-old woman who stands 5'3" tall and is slender. She has a square face with defined cheekbones, a lined forehead, and a heavy jaw that leads to a broad chin. Her round blue eyes sit beneath heavy brows, lending her a candid gaze. A strong nose and full lips complete her features. She has light skin with a ruddy complexion. Her dark blonde hair is plaited in a single thick braid.
 
 # Dossier {#dossier}
 
-Born in the [[place-vrystwald|Vristwald]] region to a freeman family of [[lore-varokhiclt|Varokhi]] heritage, Theodris came into the world of the beggar through a combination of circumstance and aptitude.
+Theodris lives on song and small gifts at the landing of [[place-grimholt|Grimholt]], a [[lore-varokhiclt|Varokh]] of a free household that ended when her mother died.
 
 Theodris was left to fend for herself at a young age after her mother passed away. She learned to survive around [[place-grimholt|Grimholt]]'s landing, using her wits to find food and avoid trouble. Her singing voice has brought her occasional favor, though she still struggles to find a household willing to take her in.
 
@@ -406,15 +406,15 @@ Theodris was left to fend for herself at a young age after her mother passed awa
 
 ### Personality
 
-Easily taken advantage of due to her trusting nature.
+She is warm and trusting, and anyone with a kind word can take advantage of her.
 
 ### Motivation
 
-Theodris is driven by the desire to master her craft and secure a stable future. The uncertainties of life in beggar work keep her vigilant and adaptable.
+Theodris wants a household that will take her in for good, and she sings for every one that might.
 
 ### Strengths
 
-Charismatic and a talented singer.
+She is a fine singer, and people like her at once.
 
 ## Social
 
@@ -428,7 +428,7 @@ Boat crews and village households give her food or a coin for a song, a message 
 
 ### Enemies
 
-None, but has been targeted by pickpockets.
+She has none; the pickpockets at the wharves treat her as easy pickings.
 
 ## Plot Hooks
 

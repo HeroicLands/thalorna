@@ -4,7 +4,7 @@ name: {full: Zekenare Zekmeta, khel: [zeke]}
 type: being
 subType: npc
 description: "Father to a smith, of a house that has worked the forge for three generations and expects a fourth"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

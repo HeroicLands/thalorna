@@ -4,7 +4,7 @@ name: {full: Sorvadakhend}
 type: place
 subType: settlement
 description: "A farming town of about 2,500 in Amradad whose elders keep the astrologer Fakhrad Tamaran on retainer to time the sowing, the water and the stores."
-tags: [town, draft]
+tags: [town]
 data:
   demonym: null
   lore: []
@@ -12,6 +12,7 @@ data:
   population: {actual: 2500}
   market: local
   type: town
+  fortification: walled
   government: kngdmmrdd
   packFolder: amradad
   notes: "A farming town of about 2,500 in Amradad whose elders keep the astrologer Fakhrad Tamaran on retainer to time the sowing, the water and the stores."

@@ -9,7 +9,7 @@ data:
   demonym: null
   lore: []
   parents: [nrdlndsrgn]
-  population: {actual: null}
+  population: {actual: 0}
   packFolder: nordlands
 
 # terran_analog: "A compact alpine massif of the Norwegian or Swedish interior—the Sunnmøre Alps or the Kebnekaise group—a single shattered knot of peaks rather than a range."

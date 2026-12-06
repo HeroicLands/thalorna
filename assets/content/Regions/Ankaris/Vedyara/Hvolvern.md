@@ -38,7 +38,7 @@ A stranger who climbs the valley is met in the lower fields, fed, and walked bac
 
 ## The Present {#present}
 
-Last summer a silver prospector of the smithing clans of [[place-slvrgorges|the Silver Gorges]] crossed Jnanadvar behind a Hvarn party with two porters of his own, turned up the valley and was walked back down from the upper fields. He has spent the winter in the Gorges talking about a piece of silver ore he picked up on the valley track, dressed on three faces, and he is hiring porters and rope to try the cliff from the slopes above the terraces when the thaw opens the col. [Ourn]{.name data-type="being/npc"}, the eldest of the Lunvharn hearth-heads, has sent word over to Nurvharn asking that no Hvarn hearth sell him a rope or walk him a stage. The winter council has not answered him, and the prospector has already offered the fee of a whole season to any Roadwalker who will take him up.
+Last summer a silver prospector of the smithing clans of [[place-slvrgorges|the Silver Gorges]] crossed Jnanadvar behind a Hvarn party with two porters of his own, turned up the valley and was walked back down from the upper fields. He has spent the winter in the Gorges talking about a piece of silver ore he picked up on the valley track, dressed on three faces, and he is hiring porters and rope to try the cliff from the slopes above the terraces when the thaw opens the col. [[being-ourn|Ourn]], the eldest of the Lunvharn hearth-heads, has sent word over to Nurvharn asking that no Hvarn hearth sell him a rope or walk him a stage. The winter council has not answered him, and the prospector has already offered the fee of a whole season to any Roadwalker who will take him up.
 
 ## History {#history}
 

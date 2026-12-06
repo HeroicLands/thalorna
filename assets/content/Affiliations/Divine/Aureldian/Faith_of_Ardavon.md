@@ -27,34 +27,18 @@ data:
         description: >-
           The lay faithful, who keep the feasts and the observances of the god without holding office in the temple.
       - level: 2
-        title: Acolytes of the Threshold
+        title: Acolyte of the Threshold
         description: >-
           Initiates in training at a temple, learning the law before they may witness under it.
       - level: 3
         title: Volsar
         description: >-
           Ordained priests throughout the cities, who keep local temples, witness oaths and contracts, and perform the ceremonies of blessing and condemnation.
-      - level: 4
-        title: Sentan
-        description: >-
-          Temple Judges—fifteen or twenty seniors of the Sarnal who oversee the major temples and form the priesthood's administrative body.
-      - level: 5
-        title: Volsarnor
-        description: >-
-          High Judge and keeper of cosmic law; final arbiter of doctrine, whose counsel weighs on kings and city councils across western Ankaris.
     offices:
       Volsarnor: >-
-        High Judge and keeper of cosmic law; final arbiter of doctrine, whose counsel weighs on kings and city councils across western Ankaris.
+        High Judge and keeper of cosmic law; final arbiter of doctrine, whose counsel weighs on kings and city councils across western Ankaris. Held by a Volsar.
       Sentan: >-
-        Temple Judges—fifteen or twenty seniors of the Sarnal who oversee the major temples and form the priesthood's administrative body.
-      Volsar: >-
-        Ordained priests throughout the cities, who keep local temples, witness oaths and contracts, and perform the ceremonies of blessing and condemnation.
-      Acolytes of the Threshold: >-
-        Initiates in training at a temple, learning the law before they may witness under it.
-      Sarnal: >-
-        The administrative college of the Sentani, standing below the Volsarnor.
-      Volgel: >-
-        The faith's knightly order.
+        Temple Judges—fifteen or twenty seniors of the Sarnal who oversee the major temples and form the priesthood's administrative body. Held by a Volsar.
   seat: null
   range: [provenzrgn, eilwith]
   population: {actual: null}

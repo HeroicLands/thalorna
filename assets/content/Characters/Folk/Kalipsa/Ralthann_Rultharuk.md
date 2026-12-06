@@ -72,4 +72,4 @@ He works for [[affiliation-calypsa|Kalipsa]] and petitions [[being-hrundthrsk|Hr
 
 1. Ralthann needs workers to set a safe line below the shifted block.
 2. He asks a party to carry a measured account of the damage to the Harbormaster before the next tide.
-3. He can work beside a copying party if it agrees exactly when to clear the ledge: [[scenario-oldmoleface|Before the Stone Is Covered]].
+3. He can work beside a copying party if it agrees exactly when to clear the ledge: [[scenario-oldmoleface|Before the Stone Is Covered]]{.show}.

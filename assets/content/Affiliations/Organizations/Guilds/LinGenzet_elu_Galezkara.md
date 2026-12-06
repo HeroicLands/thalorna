@@ -4,7 +4,7 @@ name: {full: Lin'Genzet elu Galezkara, en: [The Litigants' Guild of Galezkara]}
 type: affiliation
 subType: guild
 description: The advocates of Galezkara, who argue before the courts and examine those who would join them
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

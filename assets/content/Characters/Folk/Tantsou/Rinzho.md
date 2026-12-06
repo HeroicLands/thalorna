@@ -13,7 +13,7 @@ data:
   lore: [zhazho]
   culture: tantsouclt
   homes: [wongsen]
-  affiliations: {wongsenprv: {rank: 6, office: Prince}, tantsouempr: {rank: 7}}
+  affiliations: {wongsenprv: {rank: 2, office: Prince}, tantsouempr: {rank: 7}}
   socialTies: {being-chengzhodlwn: rival}
   gender: male
   species: humanflk

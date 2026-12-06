@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [suvargeri]
-  affiliations: {suvrgrjnpd: {rank: 6}, vrnkpnthn: {rank: 1}}
+  affiliations: {suvrgrjnpd: {rank: 3, office: Sabhasadaka}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "687.34"

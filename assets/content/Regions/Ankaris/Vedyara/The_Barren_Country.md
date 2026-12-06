@@ -50,6 +50,10 @@ The reign that raised it standardized Classical [[skill-vedyarlng|Vedyari]] and 
 
 Janpodas sit where the tanks are largest, in the north and east where the soil deepens toward the Mahanodi's tributaries. They are few, they are small, and their sabhas meet in the dry season when the herds are furthest away.
 
+## Current Situation {#present}
+
+The plateau is a country of held water. Tanks and wells are cut and kept by named lineages that take from those who use them, a well is heritable, divisible and pledgeable and grazing is none of those, and the quarrels that reach a court are never about grass. The herds move three times a year on droveways whose width and watering rights are older than any charter, and a drove is a month of work. [[affiliation-gomarga|Gomarga]] holds the wells and the droveways and makes no claim on the ground between them, a distinction that costs the crown nothing and is defended because the lineages insist on it. A few small janpodas sit where the tanks are largest in the north and east, and their sabhras meet in the dry season when the herds are furthest away. The plateau sells bullocks, hides, horn, ghee, coarse wool and draft animals to the river kingdoms and buys grain, cloth and iron, and in a bad year it sells breeding stock. Its temples follow [[lore-mdstncnt|the Madustan count]] as the [[affiliation-triyangasampradeya|Triyanga-sampradeya]] sights it and hold the computed year an impertinence, more loudly than temples with more at stake, because the epoch is theirs. The lowlands' name for it, barren, is used by the people on the plateau, who do not accept the judgment in it.
+
 ## Settlements {#settlements}
 
 ```sql {allow-empty=true}

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: dunhariclt
   homes: [shebarakhend]
-  affiliations: {kngdmmrdd: {rank: 8, office: Shebarader}, ahurdaen: {rank: 1}}
+  affiliations: {kngdmmrdd: {rank: 5, office: Shebarader}, ahurdaen: {rank: 1}}
   gender: male
   species: humanflk
   born: "661.150"
@@ -97,4 +97,4 @@ The great houses that hold their standing by his word resent being outspent in t
 
 1. **The three privileges.** The Shebarader wants a party that is neither of the court nor of an exile house to learn what each house would pay for each privilege before he refuses them again.
 2. **The officer on two payrolls.** A vashkader of one of the great houses believes an officer of the Gholvabun's household takes Tellumi silver to move the exile princes up the order of the court. The Shebarader wants the officer and the purse found by people the Gholvabun's household does not know by sight.
-3. **The treaty in the post-bag.** A courier carrying his terms for a herd treaty to the tribes is overdue beyond Qarvelakhend. He wants the bag back before the sheikhs hear the terms from someone who has read them first.
+3. **The treaty in the post-bag.** A courier carrying his terms for a herd treaty to the tribes is overdue beyond [[place-qarvelakhend|Qarvelakhend]]. He wants the bag back before the sheikhs hear the terms from someone who has read them first.

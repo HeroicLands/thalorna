@@ -28,6 +28,10 @@ Behind the wall the village keeps itself, with its own headmen, its own little c
 
 The tombs they raise are meant never to be opened again, and the men of Zel-Qar know better than anyone where the dead and their treasures lie. That makes the village the most trusted and the most watched community in the selat, and it makes a bribed craftsman the tomb-robbers' surest master key.
 
+## The Present {#present}
+
+The tomb-workers draw their rations from the selat's granaries, and the Halzi'a keeps those rations coming first, because the tombs are the one work in the empire that cannot be left unfinished. The workers do not strike, and he is careful not to test it. The brotherhood of [[affiliation-linzemnlzlqr|Lin'Zemnu elu Zel-Qar]] keeps the mysteries of the crafts and the locations of what they build, and the village stays the most trusted and the most watched community in the selat.
+
 ## See Also {#see-also}
 
 [[affiliation-selatkhelzrt|The Selat of Khelzuret]]

@@ -33,7 +33,7 @@ data:
 
 # Appearance {#appearance}
 
-Leofwald Chilwell is a 53-year-old man of 5'8" and light build, with fair skin, thinning grey hair and grey eyes. He wears a scholar's plain gown with the Epistémion's seal at the collar and speaks softly, so that a room quiets to hear him.
+Leofwald Chilwell is a 53-year-old man of 5'8" and light build, with fair skin, thinning gray hair and gray eyes. He wears a scholar's plain gown with the Epistémion's seal at the collar and speaks softly, so that a room quiets to hear him.
 
 # Dossier {#dossier}
 

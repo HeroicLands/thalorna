@@ -121,6 +121,56 @@ data:
       population: {actual: 600}
       market: subsistence
       notes: "A flax-growing village that sells its harvest to the mill town."
+    - settlement: Orkavesh
+      polity: affiliation-prncdmzhtvsh
+      location: place-velanthrgn
+      type: town
+      fortification: palisade
+      stronghold: null
+      holder: affiliation-prncdmzhtvsh
+      population: {actual: 3000}
+      market: local
+      notes: "A monastery town on the grain road where the barns of the faith stand in a row."
+    - settlement: Tarovesh
+      polity: affiliation-prncdmzhtvsh
+      location: place-velanthrgn
+      type: town
+      fortification: none
+      stronghold: null
+      holder: affiliation-prncdmzhtvsh
+      population: {actual: 2500}
+      market: local
+      notes: "A ferry and mill town on the middle river."
+    - settlement: Vlidekov
+      polity: affiliation-prncdmzhtvsh
+      location: place-velanthrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-prncdmzhtvsh
+      population: {actual: 800}
+      market: subsistence
+      notes: "A village of rye farmers whose harvest goes to the monastic barns."
+    - settlement: Svelekov
+      polity: affiliation-prncdmzhtvsh
+      location: place-velanthrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-prncdmzhtvsh
+      population: {actual: 700}
+      market: subsistence
+      notes: "A village of beekeepers and millers on a tributary."
+    - settlement: Zhitashov
+      polity: affiliation-prncdmzhtvsh
+      location: place-velanthrgn
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-prncdmzhtvsh
+      population: {actual: 900}
+      market: local
+      notes: "A village of wheat farmers at the edge of the black earth."
   economy: []
   lore: [humanflk, thrdorqwnq, leanyear, tarvalturn]
   parents: []

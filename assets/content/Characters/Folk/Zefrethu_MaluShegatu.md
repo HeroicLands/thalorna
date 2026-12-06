@@ -4,7 +4,7 @@ name: {full: Zefrethu Malu'Shegatu}
 type: being
 subType: npc
 description: "Boatman of the Zeghet'Nelgu, whose family has served the company for four generations and who has never lost a boat to the currents"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

@@ -17,23 +17,24 @@ data:
   socialTies: {}
   gender: female
   species: humanflk
-  born: null
+  born: "700.230"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 3"
+  weight: 115 lbs
+  frame: light
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
+    eye_color: hazel
+    hair_color: dark_brown
+    skin_color: fair
+    complexion: [clear]
+    hair_style: pinned_up
     extra_features: []
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Mildith Barnli is a young novice in the faith’s black, speaking softly and keeping a small knife near her hand. She watches a doorway through a whole conversation and marks what she sees before offering an explanation.
+Mildith Barnli is a 19-year-old woman of 5'3" and light build, with clear, fair skin, dark brown hair pinned up and hazel eyes, a young novice in the faith’s black, speaking softly and keeping a small knife near her hand. She watches a doorway through a whole conversation and marks what she sees before offering an explanation.
 
 # Dossier {#dossier}
 
@@ -76,5 +77,5 @@ The Silent Watch is her order. She knows the teachings about keepers and the dea
 3. A family asks the novice to attend to a missing traveler’s possessions.
 
 :::secret {title="The adventure’s truth"}
-She has survived four days in Threnhallow’s bell-loft and draws up its ladder. Her tally distinguishes bell-rings from the drowned’s trips below, but she does not know that they work the gates. She knows the warning not to answer them and can speak the true rite. Do not let her explain the sluice before the party sees it. See [[scenario-bellsgreylvl|The Bells Beneath the Greilevels]].
+She has survived four days in Threnhallow’s bell-loft and draws up its ladder. Her tally distinguishes bell-rings from the drowned’s trips below, but she does not know that they work the gates. She knows the warning not to answer them and can speak the true rite. Do not let her explain the sluice before the party sees it. See [[scenario-bellsgreylvl|The Bells Beneath the Greilevels]]{.show}.
 :::

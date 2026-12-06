@@ -4,7 +4,7 @@ name: {full: Jadharos Basiron}
 type: being
 subType: npc
 description: "A common seaman of Mirtelos, reliable and well liked by his crewmates, who means to captain a ship of his own."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null

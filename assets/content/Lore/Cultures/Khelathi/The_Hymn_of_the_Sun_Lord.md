@@ -4,7 +4,7 @@ name: {full: The Hymn of the Sun-Lord, khel: [zamlet elu uqa'a]}
 type: lore
 subType: literature
 description: "The Khelathi dawn hymn of the Coming-Forth as it is cut on the wall of the tomb of Khelansi under the Zelnut: one day of the sun from the eastern road to the night road and back, with the god's rest kept at every naming and a scribe's graffito beneath it."
-tags: [draft, khelathu]
+tags: [khelathu]
 data:
   packFolder: settinglore
   culture: khelathiclt

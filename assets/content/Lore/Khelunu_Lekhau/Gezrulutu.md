@@ -4,7 +4,7 @@ name: {full: Gezru'lutu}
 type: lore
 subType: arcana
 description: "The red waste: fire, drought, storm, endurance, plague, and the wandering."
-tags: [generated, draft]
+tags: [generated]
 data: {packFolder: regkharc, culture: khelathiclt}
 ---
 

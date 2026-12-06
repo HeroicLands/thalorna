@@ -3,7 +3,7 @@ shortcode: talbemsirvel
 name: {full: Tashbemsirvesh, en: [The Empty Tower]}
 type: place
 subType: site
-description: "A Tower of Silence on a bench of black stone north of Ashkarad that no priest of Azravan will approach, where the vultures sit in rows and do not feed and the dead on the platform lie as they were laid ninety years ago."
+description: "A Tower of Silence on a bench of black stone north of Ashkarad that no priest of Azravan will approach, where the vultures sit in rows and do not feed and the dead on the platform lie as they were laid nearly a hundred years ago."
 tags: [haunted, tower]
 data:
   demonym: null
@@ -32,9 +32,9 @@ On some nights the platform is empty. Nobody has watched it become so. A shepher
 
 ## What the Tellumi Say
 
-- **The families.** Households of the Ashkarad craft quarter who gave their dead to the tower before [The Breaking]{.name data-type="lore/history"} do not go near it, and do not say why. Their quarter keeps lamps lit on the nights of the dark moon. A household that lost a child in the siege of the city pays a Delkoshekh each year to ask the tower after the child, and the answer is always silence.
+- **The families.** Households of the Ashkarad craft quarter who gave their dead to the tower before [[lore-turembrkng|The Breaking]] do not go near it, and do not say why. Their quarter keeps lamps lit on the nights of the dark moon. A household that lost a child in the siege of the city pays a Delkoshekh each year to ask the tower after the child, and the answer is always silence.
 - **The Delkoshekh of Azravan.** The priests who tend the tower's rites in the city say the Tower is shut, that its Expositor is lost and that the rite cannot be performed there. They do not say the Expositor is dead. They do not give his name.
-- The [Teghumod]{.name data-type="affiliation"}. The merchant tribe that holds the city sends its caravans by the Empty Tower's road in daylight and turns them back at nightfall. The tribe pays no tithe to the tower and takes no tithe from it.
+- **The Teghumod.** The merchant tribe that holds the city sends its caravans by the Empty Tower's road in daylight and turns them back at nightfall. The tribe pays no tithe to the tower and takes no tithe from it.
 - **The guides.** Guides on the road north say that anything dead near the tower will not be where it was left in the morning, and they bury their own dead a day away.
 
 ## The Tower
@@ -76,5 +76,5 @@ The tower is reached by a faint track from Ashkarad's north gate, a day's ride t
 [[lore-bloodfield|Blood-fields]]
 : the ground where the dead are left unreceived
 
-[[scenario-emptytowerdead|The Bearers of the Dark Moon]]
+[[scenario-emptytowerdead|The Bearers of the Dark Moon]]{.show}
 : a scenario set here

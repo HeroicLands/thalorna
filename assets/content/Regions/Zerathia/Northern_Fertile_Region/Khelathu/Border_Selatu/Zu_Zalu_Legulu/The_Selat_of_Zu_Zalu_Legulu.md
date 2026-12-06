@@ -154,6 +154,10 @@ Gold, ivory, danger and hard soldiers are abundant. Grain, safety and any certai
 
 Zu-Zalu-Legulu uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]], and the southern frontier is one of the places where struck gold and silver circulate most: garrison pay, caravan tolls and the southern gold trade all run on weighed metal, alongside a brisk barter in southern goods. The [[affiliation-garhalzi|Gar-Hálzi]] agents who follow the army and the trade-road weigh and discount foreign and tribal valuables. See [[lore-aukhlthcrncy|Au'Khelathu Currency]] for the full system.
 
+## History {#history}
+
+**The Selat of Zu-Zalu-Legulu** is one of [[affiliation-borderselatu|the Border Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. Its seat, [[place-balehen|Balehen]], records the same membership ([[place-balehen#history|Balehen's history]]). The Tha'Ulgau house of the border selatu is told in [[affiliation-selatzuqeztu#history|Zu-Qeztu's history]].
+
 ## See Also {#see-also}
 
 [[affiliation-borderselatu|The Border Selatu]]

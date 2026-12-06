@@ -28,6 +28,10 @@ Below the Gorges the ground falls into forest that no janpoda has ever sent an a
 
 [[affiliation-tantsouempr|Tantsou]] maintains a way-station, [[place-kwisen|Kwisen]], beyond the throat of Jnanadvar and takes an official, documented interest in who comes through it. The celestial administration's standard position is that geography west of the Reach becomes progressively less reliable, and its frontier officers have found this position compatible with keeping an accurate register of every Vedyari caravan for four hundred years.
 
+## Converging Interests {#present}
+
+Two crossings serve the Reach and both are Hvarn ground: [[place-jnanadvar|Jnanadvar]], which envoys and scholars use, and [[place-shankhadvr|Shankhadvar]], which almost nobody uses. The smithing clans of [[place-slvrgorges|the Silver Gorges]] hold their workings by prerogatives older than the charter of [[affiliation-shikhalaya|Shikhalaya]] that supposedly grants them. Below the Gorges the forest has never received an assembly from any janpoda, and rumors of [[lore-flksenali|Senali]] enclaves there and Khazari halls above the tree line are old, consistent and unconfirmed. [[affiliation-tantsouempr|Tantsou]] keeps the way-station [[place-kwisen|Kwisen]] beyond the throat of Jnanadvar and takes a documented interest in who comes through it; its frontier officers hold an accurate register of every Vedyari caravan.
+
 ## See Also {#see-also}
 
 - [[place-graznmntns|The Grazian Mountains]] · [[place-sthrnwall|the Southern Wall]] · [[place-wstrndscnt|the Western Descent]]

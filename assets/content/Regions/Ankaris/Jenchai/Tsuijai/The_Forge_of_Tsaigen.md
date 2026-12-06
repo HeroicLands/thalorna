@@ -58,5 +58,5 @@ Meanwhile the lords of the other houses send buyers, and Tsuijai, which is indep
 [[lore-tsaigenverse|A Verse of the Forge of Tsaigen]]
 : a counted verse of the forge-yard in the Month of Snow
 
-[[scenario-vcntbld|The Vacant Blade]]
+[[scenario-vcntbld|The Vacant Blade]]{.show}
 : a campaign frame: the contest for the vacant office of Teng Ja, from the first frost to the Dawn Rite

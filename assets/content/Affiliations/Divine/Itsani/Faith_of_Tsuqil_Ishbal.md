@@ -26,52 +26,40 @@ data:
         title: Water-Marked
         lore: childfaithrnk
         description: >-
-          Consecrated at birth with water on the lips and counted among the faithful, but not yet of an age to give blood or keep the fasts.
+          Consecrated at birth with water on the lips and counted among the faithful. From the age the calendar sets, pierces tongue or earlobe on the days it appoints and keeps its prohibitions without holding office in the temple, and may bind himself beyond what it requires—a captive dedicated in advance, a pilgrimage undertaken, a season of autosacrifice vowed.
       - level: 2
-        title: Blood-Giver
-        description: >-
-          The lay faithful, who pierce tongue or earlobe on the days the calendar appoints and keep its prohibitions without holding office in the temple.
-      - level: 3
-        title: Debt-Bearer
-        description: >-
-          Bound by a debt pledged beyond what the calendar requires—a captive dedicated in advance, a pilgrimage undertaken, a season of autosacrifice vowed.
-      - level: 4
         title: Tq'an'ik
         description: >-
           "Edge-Walker"—an initiate serving in the temples while learning the calendar, the sacred texts and the autosacrificial disciplines the priesthood demands of every member.
-      - level: 5
+      - level: 3
         title: Ch'alishbal
         description: >-
           "Sacred Servant"—an ordained priest, trained from childhood in mathematics, astronomy, writing and the reading of celestial signs, who keeps the daily rites and the codices.
-      - level: 6
-        title: Ch'alish
-        description: >-
-          "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor.
-      - level: 7
+      - level: 4
         title: Ch'alish Tq'an
         description: >-
           "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles and holds the calculations that predict when an age will end.
-      - level: 8
-        title: Presiding Ch'alish Tq'an
-        description: >-
-          The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession.
     offices:
       Ch'alish Ish'bal: >-
-        Keeper of the death-walkers—head of the funerary branch in a temple complex, and the priest who answers to the city when a burial goes wrong.
+        Keeper of the death-walkers—head of the funerary branch in a temple complex, and the priest who answers to the city when a burial goes wrong. Held by a Ch'alishbal.
       Keeper of the Codices: >-
-        Holds the funerary texts and tests every Ish'bal'ob on them by recitation, since a misspoken prayer can strand a soul.
+        Holds the funerary texts and tests every Ish'bal'ob on them by recitation, since a misspoken prayer can strand a soul. Held by a Ch'alishbal.
       Speaker of the Trials: >-
-        Recites the chambers and deceptions of Ch'al Ts'umaq over the newly dead, naming each in the order the soul will meet it.
+        Recites the chambers and deceptions of Ch'al Ts'umaq over the newly dead, naming each in the order the soul will meet it. Held by a Ch'alishbal.
       Master of the Descent: >-
-        Keeps the descending stair and the pool chamber beneath it, and rules who may go down and on which night.
+        Keeps the descending stair and the pool chamber beneath it, and rules who may go down and on which night. Held by a Ch'alishbal.
       Warden of the Threshold: >-
-        Watches for souls that have come back out—the office the priesthood created after Pik'ul Ts'umaq's fall, and the one it least likes to discuss.
+        Watches for souls that have come back out—the office the priesthood created after Pik'ul Ts'umaq's fall, and the one it least likes to discuss. Held by a Ch'alishbal.
       Ch'alish Pik'ob: >-
-        Keeper of the owls—head of the contemplative branch, who teaches the theology of dissolution and answers for its philosophers.
+        Keeper of the owls—head of the contemplative branch, who teaches the theology of dissolution and answers for its philosophers. Held by a Ch'alishbal.
       Keeper of the Sacred Groves: >-
-        Maintains the Shik'tel K'anal, where decay is permitted to proceed without interference, and records what the forest takes.
+        Maintains the Shik'tel K'anal, where decay is permitted to proceed without interference, and records what the forest takes. Held by a Ch'alishbal.
       Master of the Platforms: >-
-        Oversees sky burial where it is practiced: the exposure of bodies, the reading of the birds, and the gathering of the bared bone.
+        Oversees sky burial where it is practiced: the exposure of bodies, the reading of the birds, and the gathering of the bared bone. Held by a Ch'alishbal.
+      Ch'alish: >-
+        "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
+      Presiding Ch'alish Tq'an: >-
+        The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
   seat: null
   population: {actual: null}
   economy: []

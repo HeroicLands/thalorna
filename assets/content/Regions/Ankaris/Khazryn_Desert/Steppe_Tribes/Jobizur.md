@@ -26,30 +26,32 @@ data:
           Held in service or debt to a household, and answerable through its head rather than in their own name.
       - level: 2
         title: Kinsman
-        description: Of a household's blood, entitled to its protection, its feud and its share.
+        description: >-
+          Of a household's blood, entitled to its protection, its feud and its share.
       - level: 3
         title: Householder
         description: >-
           Head of a tent, holding its herds and its people and speaking for them at the moot.
       - level: 4
         title: Elder
-        description: Senior of a lineage, whose memory of custom and precedent settles what the young dispute.
-      - level: 5
-        title: Dovaq
         description: >-
-          Chief of the tribe, chosen by the elders from the strongest line and holding the office while the herds are fat and the wells held.
+          Senior of a lineage, seated at the moot, whose memory of custom and precedent settles what the young dispute.
     offices:
-      Dovaq: Chief of the tribe, speaking last at the moot and unable to raise a raid, move a camp or sell passage without its assent.
-      Elder: Senior of a lineage, seated at the moot, whose recollection of custom settles what the young dispute.
-      Shaman: Keeper of the storm rites, the weather-reading and the laying-out ground.
-      War Captain: Leader of the warband, held by whoever the riders will follow.
+      Dovaq: >-
+        Chief of the tribe, speaking last at the moot and unable to raise a raid, move a camp or sell passage without its assent. Held by a Householder or an Elder.
+      Shaman: >-
+        Keeper of the storm rites, the weather-reading and the laying-out ground. Held by a Kinsman or above.
+      War Captain: >-
+        Leader of the warband, held by whoever the riders will follow. Held by a Kinsman or above.
       Guide: >-
-        Holder of the tribe's routes and wells, sent with a caravan that has bought passage.
+        Holder of the tribe's routes and wells, sent with a caravan that has bought passage. Held by a Householder or an Elder.
       Keeper of the Feud: >-
-        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned.
-      Water-Warden: Keeper of the tribe's wells and owned oases, and of the order in which the herds are watered.
+        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by a Householder or an Elder.
+      Water-Warden: >-
+        Keeper of the tribe's wells and owned oases, and of the order in which the herds are watered. Held by a Householder or an Elder.
   seat: null
-  population: {actual: null}
+  range: [hskrrgn]
+  population: {actual: 6000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
@@ -99,7 +101,7 @@ The Jobizur have held the northern grass and the wells round Ekon as long as the
 ## Hooks {#hooks}
 
 - Khilodlun wants a witness from outside the steppe to the spoken terms of the Koserur protection, because the Koserur trust no witness from another tribe. A witness who hears the terms becomes a party to them, and the Koserur warband will want to know what was said.
-- Khilodlun wants her offer carried to a starving Savaghur camp at the mouth of a Ghotakur valley before the snow, by someone who belongs to neither tribe: [[scenario-vllysfrstfrst|The Valleys at First Frost]].
+- Khilodlun wants her offer carried to a starving Savaghur camp at the mouth of a Ghotakur valley before the snow, by someone who belongs to neither tribe: [[scenario-vllysfrstfrst|The Valleys at First Frost]]{.show}.
 - The Jobizur fur party that went north to the forest bands this summer is a month overdue. Its leader carried the tribe's salt and the dovaq's gift to a band that has never failed to send the party home.
 
 ## See Also {#see-also}

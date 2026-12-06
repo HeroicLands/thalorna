@@ -4,7 +4,7 @@ name: {full: Lekhebur}
 type: being
 subType: npc
 description: "A corrupt noble whose arrangements are widely suspected and nowhere documented"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

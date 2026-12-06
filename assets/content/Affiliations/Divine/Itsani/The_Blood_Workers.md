@@ -30,40 +30,24 @@ data:
         description: >-
           Has bound his own blood to the order's ledger by vow on the sun's opened day, and marches with a band.
       - level: 3
-        title: Bearer of the Tables
-        description: >-
-          Carries a band's copied day-tables and reads them each dawn, and is the first to be asked whether a day is open.
-      - level: 4
-        title: Dedicator of the Field
-        description: >-
-          Receives warriors' vows over captives on the field itself, and assigns each captive to a working the band will speak on its next opened day.
-      - level: 5
-        title: Captain of the Band
-        description: >-
-          Leads a band of Blood-Workers beside a Shok'almah's army, and decides which workings the band will spend and when.
-      - level: 6
-        title: Master of Ishtal'hun
-        description: >-
-          Holds the training ground at Ishtal'hun, admits the Takers and judges when a Blood-Sworn may first march.
-      - level: 7
         title: First of the Blood-Workers
         description: >-
           Chosen by the captains from among themselves, for life or until he is Spent; answers to the Q'emul Tq'an for the order's ledger.
     offices:
       First of the Blood-Workers: >-
-        Commands the order, and presents its ledger to the Q'emul Tq'an at each solstice.
+        Commands the order, and presents its ledger to the Q'emul Tq'an at each solstice. Held by a First of the Blood-Workers, the rung he keeps for life or until he is Spent.
       Captain of the Band: >-
-        Leads one band on campaign, and speaks for it to the Shok'almah of the army it marches with.
+        Leads one band on campaign, and speaks for it to the Shok'almah of the army it marches with. Held by a Blood-Sworn.
       Master of Ishtal'hun: >-
-        Holds the training ground at Ishtal'hun, where Takers learn the set forms of the field workings and the taking of captives alive.
+        Holds the training ground at Ishtal'hun, where Takers learn the set forms of the field workings and the taking of captives alive. Held by a Blood-Sworn.
       Captain of the Southern Garrison: >-
-        Holds the order's garrison at Q'aptel'ul Ne'ok and sends its bands south with the expeditions.
+        Holds the order's garrison at Q'aptel'ul Ne'ok and sends its bands south with the expeditions. Held by a Blood-Sworn.
       Keeper of the Field Ledger: >-
-        Keeps the account of blood each band spends, entered against the home city's ledger, and brings it to the Warden of the Debt at each month's close.
+        Keeps the account of blood each band spends, entered against the home city's ledger, and brings it to the Warden of the Debt at each month's close. Held by a Blood-Sworn.
       Bearer of the Tables: >-
-        Carries a band's copied tables, reads the day at dawn, and records every working spoken on a day the tables could not vouch for.
+        Carries a band's copied tables, reads the day at dawn, and records every working spoken on a day the tables could not vouch for. Held by a Blood-Sworn.
       Dedicator of the Field: >-
-        Receives warriors' vows over captives taken in the field and assigns each to a working the band will speak.
+        Receives warriors' vows over captives taken in the field and assigns each to a working the band will speak. Held by a Blood-Sworn.
   seat: null
   population: {actual: null}
   economy: []

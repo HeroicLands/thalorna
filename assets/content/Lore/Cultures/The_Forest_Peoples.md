@@ -4,7 +4,7 @@ name: {full: The Forest Peoples, ekpe: [Biko]}
 type: lore
 subType: culture
 description: "The forest peoples of central Zerathia: many small tribes in four loose traditions, one tongue, four standings and nothing above the tribe."
-tags: [draft]
+tags: []
 data:
   lang: ekpe
   appearanceProfile:

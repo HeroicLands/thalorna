@@ -17,7 +17,7 @@ data:
       A sworn order within the secular companies of the garrison towns. Each town's Wall-Sworn serve under a Captain of the Wall, and the captains under the First of the Wall at Q'aptel'ul Ne'ok, who is chosen by the captains and confirmed by the town's garrison lord, the Sh'ukelmah, in whose companies the order serves.
     ranks:
       - level: 0
-        title: Off the Wall
+        title: "Off the Wall"
         description: >-
           A brother who deserted his wall, or turned back from an escort and left the party he was guiding on the flats. His wall-name is taken from him, and no company of the garrison towns takes him again.
       - level: 1
@@ -28,27 +28,15 @@ data:
         title: Wall-Sworn
         description: >-
           A brother of the wall, who holds its towers, marches with the companies and is owed a grave at its foot.
-      - level: 3
-        title: Guide of the Flats
-        description: >-
-          Has crossed the flats of Q'aptel Tsa'kul to Shelem Ch'alish and back many times, and leads the escorts that take the expeditions there.
-      - level: 4
-        title: Captain of the Wall
-        description: >-
-          Commands the Wall-Sworn of one garrison town and their share of its walls, and answers to the town's Sh'ukelmah for them.
-      - level: 5
-        title: First of the Wall
-        description: >-
-          Chosen by the captains and confirmed by the Sh'ukelmah of Q'aptel'ul Ne'ok, who holds the order's rolls and its graves, and speaks for it to the lords of the plateau.
     offices:
       First of the Wall: >-
-        Holds the order's rolls of wall-names and its burial ground, and speaks for it to the Sh'ukelmah and to the Ts'enmah's envoys.
+        Holds the order's rolls of wall-names and its burial ground, and speaks for it to the Sh'ukelmah and to the Ts'enmah's envoys. Held by a Wall-Sworn.
       Captain of the Wall: >-
-        Commands a town's Wall-Sworn on its walls and in the field, and names the Guides for each escort.
+        Commands a town's Wall-Sworn on its walls and in the field, and names the Guides for each escort. Held by a Wall-Sworn.
       Guide of the Flats: >-
-        Leads an expedition from Q'aptel'ul Ne'ok across Q'aptel Tsa'kul to the north gate of Shelem Ch'alish, and brings the escort home.
+        Leads an expedition from Q'aptel'ul Ne'ok across Q'aptel Tsa'kul to the north gate of Shelem Ch'alish, and brings the escort home. Held by a Wall-Sworn.
       Keeper of the Wall-Names: >-
-        Keeps in memory every wall-name the order has given and the name each man set aside, and says neither to anyone outside the order.
+        Keeps in memory every wall-name the order has given and the name each man set aside, and says neither to anyone outside the order. Held by a Wall-Sworn.
   seat: qptlulneok
   population: {actual: null}
   economy: []
@@ -95,6 +83,10 @@ The First of the Wall is [[being-shlmishtmtsl|Shelem Ishtem Tsul]], a small, bow
 - **Swear.** Anyone may take the wall. A party member who needs to stop being who he was can stop at Q'aptel'ul Ne'ok, and the order never asks.
 - **Find a man.** A party hunting someone who came south may ask the Keeper of the Wall-Names. He will say whether a man of that description took the wall, and he will not say which wall-name he took.
 - **News of the flats.** The Guides know which springs have turned, which paths have fallen in and which parties have not come back, and they tell it to a party they are about to walk with.
+
+## What It Wants Now {#present}
+
+The order wants to keep the wall manned and the flats crossed. [[being-shlmishtmtsl|Shelem Ishtem Tsul]] is First of the Wall at [[place-qptlulneok|Q'aptel'ul Ne'ok]] and has guided more expeditions to the gate than any brother living. The garrison lord, [[being-tsulishkul|Tsul Ishkul]], confirms the First and counts the Wall-Sworn among his stores, and the order holds that its wall-names bind a man more closely than his lord does. Two orders are its rivals. The Blood-Workers hold the same walls and march with the same expeditions and do not eat with them, and the Severers wait at the gate for each returning band's ledger and look hard at every Wall-Sworn who comes in with it. The Severers say a sentence still stands on a Blood-Denied brother, and the Wall-Sworn say the wall-name stands on him instead. Merchants who sell the expeditions their own guides undercut the order's escorts, and the Wall-Sworn call them the quickest way onto the flats and the slowest way back.
 
 ## See Also {#see-also}
 

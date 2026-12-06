@@ -447,7 +447,7 @@ Stemios stands 5'8" tall with a heavy build. He has light weathered skin, gray h
 
 # Dossier {#dossier}
 
-Stemios was born the second son of [Stratégios]{.name data-type="being/npc"}, a merchant of modest success in the port city of [[place-nesthiros2|Nesthiros]]. His elder brother inherited the family's trading operations while Stemios, spirited and imaginative from youth, apprenticed with his mother's brother [[being-bugonvodidek|Bugon]], proprietor of the celebrated inn called the [Starlight Crown]{.name data-type="place/structure"}. Those early years instilled in him a deep philosophy: a good inn is a sanctuary, a stage where the great and small dramas of human life unfold.
+Stemios was born the second son of [Stratégios]{.name data-type="being/npc"}, a merchant of modest success in the port city of [[place-nesthiros2|Nesthiros]]. His elder brother inherited the family's trading operations while Stemios, spirited and imaginative from youth, apprenticed with his mother's brother [[being-bugonvodidek|Bugon]], proprietor of the celebrated inn called the Starlight Crown. Those early years instilled in him a deep philosophy: a good inn is a sanctuary, a stage where the great and small dramas of human life unfold.
 
 At thirty-two, following Bugon's death, Stemios inherited and expanded the Starlight Crown, transforming it from a simple waystation into one of the most famous inns in the [[affiliation-byzarianlg|Bizarian League]], at the foot of the Silver Citadel's pass. Over the following decades, he earned his name through the rare art of hospitality—the subtle skill of making every guest feel simultaneously welcomed and known.
 
@@ -526,7 +526,7 @@ Traveling Scholars and Healers
 : A merchant woman of rival house who has accused Stemios of spreading false rumors about her trading practices, damaging her reputation and business. The two families maintain cold antagonism, though the rift may not be irreparable.
 
 The monks of a mountain monastery
-: Certain brothers of the eastern rite believe Stemios's inn has become "too permissive" regarding who is served and what discussions are tolerated. They have preached against the inn and encouraged the faithful to boycott it, viewing him as spiritually corrupted by worldliness.
+: Certain brothers of the [[affiliation-eastrnrite|Eastern Rite]] believe Stemios's inn has become "too permissive" regarding who is served and what discussions are tolerated. They have preached against the inn and encouraged the faithful to boycott it, viewing him as spiritually corrupted by worldliness.
 
 ### Affiliations
 

@@ -4,7 +4,7 @@ name: {full: Genzet'Zabu, en: [The Local Nobility Council]}
 type: affiliation
 subType: governmental
 description: The titled families of a district sitting together, where traditionalist and military thinking generally carries the room
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null
@@ -14,7 +14,7 @@ data:
   governance:
     model: council
     summary: >-
-      A district council of titled families, convened wherever enough noble households sit close enough to meet. Traditionalist and military thinking generally carries the room.
+      A district council of titled families, convened wherever enough noble households sit close enough to meet. Traditionalist and military thinking generally carries the room. Each district's council has no single head.
     ranks:
       - level: 0
         title: Unseated
@@ -26,6 +26,7 @@ data:
           Of a titled family that sits in the district's council.
     offices: {}
   seat: null
+  range: [aukhelathrgq]
   population: {actual: 0}
   economy: []
   lore: [humanflk]
@@ -46,7 +47,7 @@ The council is conservative. Traditionalist and military thinking generally carr
 
 ## Relations
 
-The council gathers the titled families of a district, wherever enough noble households sit close enough together to meet regularly. Distance decides it: a district with scattered estates has no council worth the name, and a district with neighbors has a standing body that sets the tone for the area. Its members are neighbors first, councillors second, and the order shows in how they vote.
+The council gathers the titled families of a district, wherever enough noble households sit close enough together to meet regularly. Distance decides it: a district with scattered estates has no council worth the name, and a district with neighbors has a standing body that sets the tone for the area. Its members are neighbors first, councilors second, and the order shows in how they vote.
 
 ## What It Deals In
 

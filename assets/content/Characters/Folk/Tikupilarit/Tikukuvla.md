@@ -4,7 +4,7 @@ name: {full: Tikukuvla}
 type: being
 subType: npc
 description: A young hunter of Walrus Place who wants Whale Point made to answer for the bladders it no longer sends, and would bring back the bone armor to do it.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -50,8 +50,51 @@ A party that wants a guide on the tundra, or a bow in a fight, finds him eager a
 
 What he wants is Whale Point brought to Walrus Place's ice hole with its bladders, whatever it takes to bring it.
 
+## Background
+
+He was born at Walrus Place and grew up on the benches listening to the old men tell of the armor years. His family has no kayak to spare, so he hunts on foot for his parents and his elders, and the bow is the thing he does best.
+
+## Psyche
+
+### Personality
+
+Restless, eager and quick to take offense for his village.
+
+### Motivation
+
+He wants Whale Point brought to Walrus Place's ice hole with its bladders, whatever it takes to bring it.
+
+### Strengths
+
+He is the best shot with a bow among the young men of the largest village.
+
+### Weaknesses
+
+He takes the Whale Point quarrel as a personal insult and asks after armor no one has worn in a war.
+
+## Social
+
+### Companions
+
+The young men of the men's house.
+
+His friend [[being-nalaqmalu|Nalaqmalu]], who calls the quarrel foolish.
+
+### Patrons
+
+[[being-kavrukali|Kavrukali]], the speaker whose teaching he follows.
+
+### Enemies
+
+Whale Point, and anyone who insults Walrus Place in his hearing, [[being-nalvaqkuvla|Nalvaqkuvla]] first among them, who asks strangers to say at Walrus Place that the Taking was a gift received.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Tikukuvla is a youth of the men's house of Walrus Place.
+
 ## Plot Hooks
 
 1. **A guide on the tundra.** A party that wants a guide on the tundra, or a bow in a fight, finds Tikukuvla eager and good.
 2. **Word from Whale Point.** A party that brings word from Whale Point is questioned hard by Tikukuvla.
 3. **The armor.** Tikukuvla asks the party to help him find a family that still keeps a set of the old bone armor, and to learn how it was laced.
+4. **Disputed ice.** A party that says at Walrus Place that the Taking was a gift received, as Nalvaqkuvla asks, meets Tikukuvla's answer, and a Walrus Place hunting party and a Whale Point crew meet on the disputed ice.

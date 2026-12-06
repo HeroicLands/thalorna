@@ -6311,6 +6311,7 @@ data:
       - "khonash"
       - "parvandar"
       - "mazhen"
+      - "teshvaran"
   sounds:
     edges:
       - {edge: closeConsonant, sounds: [n, r, d, z, sh, kh, k, m, h, v, s]}
@@ -6493,7 +6494,6 @@ data:
     - {name: vazhmader, tongue: dunhari, built: [vazhm-, -ader]}
     - {name: venrad, tongue: dunhari}
     - {name: venzelakhend, tongue: dunhari, built: [venzel-, -akhend]}
-    - {name: Vessel, tongue: translation}
     - {name: Vessel of Bazhrámish, tongue: translation}
     - {name: Water-Warden, tongue: translation}
     - {name: yorvabun, tongue: dunhari, built: [yorv-, -abun]}
@@ -6605,7 +6605,11 @@ data:
     - {name: The Tagemader of Tahrodan, tongue: translation}
     - {name: melkhur, tongue: dunhari}
     - {name: mehrava, tongue: dunhari}
+    - {name: razashar teshvaran, tongue: dunhari}
     - {name: vahrun marzuvan, tongue: dunhari}
+    - {name: tevuran padvan, tongue: dunhari}
+    - {name: tizhas namirun, tongue: dunhari}
+    - {name: bazudar tahridan, tongue: dunhari}
     - {name: The Self-Styled Master of the Tower, tongue: translation}
     - {name: dorvakhend, tongue: dunhari}
     - {name: rezhakhend, tongue: dunhari}
@@ -7274,7 +7278,7 @@ Fazhina, Rosharan, Azadam, Shavineh, Dehna, Mazinan, Mizhara, Tavura, Sharanaz, 
 
 ### Clan and Tribal Names
 
-Afsheran, Ferudan, Vardozan, Tamaran, Shavend, Zandun, Barmandan, Qarush, Kaveran, Razdanak, Durmand, Parivan, Azardan, Girani, Shadavan, Vahdrak, Zarnush, Gholshan, Darvarid, Nemud, Golshani, Paresak, Serdom, Khorzand, Zarid, Bazakan, Afrun, Mazanid, Goravan, Parvandar, Sarani, Turvand, Parvaran, Mahvaran, Shamayan, Razhak, Khonash, Varakan, Kaviran, Mazhen, Shiradar, Darvani, Khozrun, Gorgaz, Shirzari, Zarmana, Perudan, Gazvan, Farumak, Baravi, Tamiran, Dargan, Shivash, Mervaran, Goharan, Bakarin, Nazari, Padvan, Narshad, Sivadar, Arshin, Tamirun, Sobukan, Sahaz, Bazhon, Mahkun, Tavrud, Ashazad, Khavandar, Varidan, Kamruz, Tahvan, Darush, Shahran, Farrud, Padeshun, Khareman, Namirun, Shahrun, Gavandar, Narsafi, Mehrun, Shavan, Parnazar, Sharman, Bergoz, Zanavi, Beluri, Khafur, Khormaz, Shirana, Farumaz, Darkaran, Mushtan, Tahridan, Gildash, Namiran, Khusham, Sazadar, Parkad
+Afsheran, Ferudan, Vardozan, Tamaran, Shavend, Zandun, Barmandan, Qarush, Kaveran, Razdanak, Durmand, Parivan, Azardan, Girani, Shadavan, Vahdrak, Zarnush, Gholshan, Darvarid, Nemud, Golshani, Paresak, Serdom, Khorzand, Zarid, Bazakan, Afrun, Mazanid, Goravan, Parvandar, Sarani, Turvand, Parvaran, Mahvaran, Shamayan, Razhak, Khonash, Varakan, Kaviran, Mazhen, Shiradar, Darvani, Khozrun, Gorgaz, Shirzari, Zarmana, Perudan, Gazvan, Farumak, Baravi, Tamiran, Dargan, Shivash, Mervaran, Goharan, Bakarin, Nazari, Padvan, Narshad, Sivadar, Arshin, Tamirun, Sobukan, Sahaz, Bazhon, Mahkun, Tavrud, Ashazad, Khavandar, Varidan, Kamruz, Tahvan, Darush, Shahran, Farrud, Padeshun, Khareman, Namirun, Shahrun, Gavandar, Narsafi, Mehrun, Shavan, Parnazar, Sharman, Bergoz, Zanavi, Beluri, Khafur, Khormaz, Shirana, Farumaz, Darkaran, Mushtan, Tahridan, Gildash, Namiran, Khusham, Sazadar, Parkad, Teshvaran
 
 ## Dunhari Lexicon {#lexicon}
 

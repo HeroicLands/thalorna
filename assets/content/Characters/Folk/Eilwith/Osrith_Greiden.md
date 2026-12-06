@@ -33,7 +33,7 @@ data:
 
 # Appearance {#appearance}
 
-Osrith Greiden is a 50-year-old woman of 5'4" and medium build, with light, clear skin, greying brown hair pinned flat and brown eyes. Her fingers are stained with ink to the second joint, and she carries the day's decrees in a leather case.
+Osrith Greiden is a 50-year-old woman of 5'4" and medium build, with light, clear skin, graying brown hair pinned flat and brown eyes. Her fingers are stained with ink to the second joint, and she carries the day's decrees in a leather case.
 
 # Dossier {#dossier}
 

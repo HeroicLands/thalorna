@@ -4,7 +4,7 @@ name: {full: Etherita Zarukhét, khel: [ethe]}
 type: being
 subType: npc
 description: "Formerly Thaz'Lekhau of Qe'aret, now retired from the office and still consulted by those who remember how she held it"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

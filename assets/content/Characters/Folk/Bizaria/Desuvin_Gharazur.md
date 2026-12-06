@@ -4,7 +4,7 @@ name: {full: Desuvin Gharazur, en: [Lord Desuvin Gharazur]}
 type: being
 subType: npc
 description: A landholder of the hills inland of the coast, named in Ghimaráhr Rores.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Landholder
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [kostaros]
   affiliations: {}
   gender: male
   species: humanflk

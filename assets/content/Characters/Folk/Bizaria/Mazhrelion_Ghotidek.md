@@ -4,7 +4,7 @@ name: {full: Mazhrelion Ghotidek, en: [Ser Mazhrelion Ghotidek]}
 type: being
 subType: npc
 description: A lieutenant who served under Ághrazur Pirgikot in the Black Serpent Company and survived its dissolution.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Lieutenant
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [byzariargn]
   affiliations: {}
   gender: male
   species: humanflk
@@ -42,4 +42,4 @@ Mazhrelion Ghotidek is a 40-year-old man who stands 6'0" tall with a heavy build
 
 # Dossier {#dossier}
 
-Mazhrelion Ghotidek is a Bizarian officer, a lieutenant who served under [[being-aghrzrpyrgkt|Ághrazur Pirgikot]] in the [Black Serpent Company]{.name data-type="affiliation/venture"} and survived its dissolution. He was reported killed in action five years ago and reappears claiming that the official report was false.
+Mazhrelion Ghotidek is a Bizarian officer, a lieutenant who served under [[being-aghrzrpyrgkt|Ághrazur Pirgikot]] in the Black Serpent Company and survived its dissolution. He was reported killed in action five years ago and reappears claiming that the official report was false.

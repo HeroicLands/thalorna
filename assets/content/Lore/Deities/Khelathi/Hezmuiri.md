@@ -3,7 +3,7 @@ shortcode: hezmuiridty
 name: {full: Hezmu'iri}
 type: lore
 subType: deity
-tags: [draft]
+tags: []
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---
 

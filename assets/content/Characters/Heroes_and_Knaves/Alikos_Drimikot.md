@@ -460,7 +460,7 @@ Alikos stands 6'0" tall with a medium build. He has light weathered skin, grayin
 
 Alikos was born into the timber-working tradition of the [[affiliation-byzarianlg|Bizarian League]], son of a master craftsman whose reputation was built on the quality of ships' frames and architectural beams. From age eight, Alikos worked alongside his father [Drimikot the Elder]{.name data-type="being/npc"}, learning to read the grain of timber as one reads text, understanding which trees would yield which properties of wood, and mastering the traditional techniques passed through generations of his family line.
 
-At twenty-two, he completed his formal apprenticeship and became a journeyman, traveling throughout the League to work on prestigious projects—the reinforced beams of merchant halls, the masts of noble vessels, the ornamental woodwork of temple interiors. At thirty, he established his own workshop and took the title of Master when his improvements in joinery earned recognition from [The Timberwrights' Guild of the Bizarian League]{.name data-type="affiliation/guild"}. For the next twenty-two years, he built a reputation as a craftsman of the first skill, his work commissioned by the most demanding clients, his designs influencing standards throughout the trade.
+At twenty-two, he completed his formal apprenticeship and became a journeyman, traveling throughout the League to work on prestigious projects—the reinforced beams of merchant halls, the masts of noble vessels, the ornamental woodwork of temple interiors. At thirty, he established his own workshop and took the title of Master when his improvements in joinery earned recognition from the timberwrights' guild of the [[affiliation-byzarianlg|Bizarian League]]. For the next twenty-two years, he built a reputation as a craftsman of the first skill, his work commissioned by the most demanding clients, his designs influencing standards throughout the trade.
 
 Now, at fifty-two, Alikos operates a successful workshop while increasingly training apprentices and consulting on major projects. Yet the passing decades have made him aware that his way of working—the traditional methods that have served him well—may not survive into the next generation. Younger timberwrights increasingly employ new techniques, newer tools, and ever faster methods that put speed before the patience of masterful craft.
 
@@ -527,15 +527,15 @@ Limited Combat Ability
 The Timberwrights' Guild
 : His guild affiliation provides him with regular commissions, referrals, and standing. However, his occasional criticism of newer techniques creates some tension with the guild's forward-looking members.
 
-[The Noble House of Theodakis]{.name data-type="affiliation/lineage"}
+The Noble House of Theodakis
 : A merchant-noble family that has commissioned Alikos for three major projects over two decades, including the beams for their primary residence. They value his reliability and quality.
 
-[The Master Builders' Association]{.name data-type="affiliation"}
+Architects and master craftspeople
 : An informal group of architects and master craftspeople who value his consultation on projects requiring skill with timber, particularly those where traditional aesthetics are desired.
 
 ### Enemies
 
-[The Modernist Faction]{.name data-type="affiliation"}
+The younger timberwrights
 : A loosely organized group of younger timberwrights and craftspeople who view traditional methods as wasteful and who actively undercut Alikos's commissions by offering faster, cheaper alternatives. Their leader, [Vektor the Innovator]{.name data-type="being/npc"}, has directly challenged Alikos's design choices on several projects.
 
 His Own Son, [[being-tcharzilikon|Charzilikon Drimikot]]
@@ -546,7 +546,7 @@ His Own Son, [[being-tcharzilikon|Charzilikon Drimikot]]
 The Timberwrights' Guild of the Bizarian League
 : A formal organization maintaining standards for timber-working and managing guild commissions. Alikos holds status as a Master, the highest rank.
 
-[The Master Craftspeople's Association]{.name data-type="affiliation"}
+Fellow master craftspeople
 : An informal group meeting quarterly to share techniques and discuss the future of craft trades in the League.
 
 ## Plot Hooks

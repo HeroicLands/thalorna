@@ -4,7 +4,7 @@ name: {full: Érkhiros Ghanides}
 type: being
 subType: npc
 description: "A Helionite teamster of Korinthea with thirty years on the trade roads, trusted by regular merchants and asked for advice by younger drivers."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
@@ -418,7 +418,7 @@ Experienced navigator, skilled in repairs, good with people.
 
 ## Social
 
-Érkhiros is affiliated with the [Teamsters' Guild]{.name data-type="affiliation/guild"}.
+Érkhiros is affiliated with the teamsters' guild.
 
 As a Helionite teamster, Érkhiros occupies a recognized social niche within Helionis society.
 

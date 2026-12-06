@@ -4,7 +4,7 @@ name: {full: The Empty Hold}
 type: scenario
 subType: adventure
 description: "The last grain ship of the sailing year is three weeks late to Kostaros, bread is rising in Kostaros and Mirtelos, and in ten days the assembly votes on a motion to take the city's grain contract from the house whose ship it is."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [kostaros2, myrtillos, kostaros]

@@ -4,7 +4,7 @@ name: {full: Hasembe Tribe, en: [The Hasembe]}
 type: affiliation
 subType: polity
 description: The eastern herding tribe of the South Marches, which holds the wells along the road toward the Khelathi frontier and sells the riders and the water that caravans need.
-tags: [tribe, marcher, south-marches, draft]
+tags: [tribe, marcher, south-marches]
 data:
   templatePriority: null
   demonym: Hasembe
@@ -35,16 +35,17 @@ data:
         title: Elder
         description: >-
           Senior of a clan, whose memory of grazing, water and old bargains with the border selatu settles what the young dispute.
-      - level: 5
-        title: Headman
-        description: >-
-          Leading the tribe by descent and by consent together, and losing the place when either fails.
     offices:
-      Headman: Head of the tribe, holding by descent and consent together and losing it when either fails.
-      Elder of the Grazing: Assigner of the forage belts, who says which clan grazes where in each season.
-      Hirer of Riders: Agent who contracts the tribe's young horsemen to caravans and free companies and takes the tribe's share of their pay.
-      Keeper of the Feud: Recorder of blood owed and blood paid between clans, without whom a settlement cannot be reckoned.
-      Envoy to the Selatu: Sent to treat with the Halzi'a of the grazing selatu over strayed herds, shared wells and the dry-season frontier.
+      Headman: >-
+        Head of the tribe, holding by descent and consent together and losing it when either fails. Held by a Tent-Father or an Elder.
+      Elder of the Grazing: >-
+        Assigner of the forage belts, who says which clan grazes where in each season. Held by an Elder.
+      Hirer of Riders: >-
+        Agent who contracts the tribe's young horsemen to caravans and free companies and takes the tribe's share of their pay. Held by a Tent-Father.
+      Keeper of the Feud: >-
+        Recorder of blood owed and blood paid between clans, without whom a settlement cannot be reckoned. Held by a Tent-Father or an Elder.
+      Envoy to the Selatu: >-
+        Sent to treat with the Halzi'a of the grazing selatu over strayed herds, shared wells and the dry-season frontier. Held by a Tent-Father or an Elder.
   seat: hasembecamp
   settlements:
     - settlement: Tarembe Camp
@@ -77,7 +78,7 @@ data:
       population: {actual: 400}
       market: subsistence
       notes: A far-belt camp the herds reach at the end of the dry months.
-  population: {actual: null}
+  population: {actual: 220000}
   territorial_population: {actual: 220000}
   economy: [lore-bartercnmy, lore-aukhlthcrncy]
   lore: [humanflk]

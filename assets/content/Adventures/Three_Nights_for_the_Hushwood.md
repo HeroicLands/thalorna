@@ -4,7 +4,7 @@ name: {full: Three Nights for the Hushwood}
 type: scenario
 subType: adventure
 description: An elder needs three nights among her people’s dead, while the knights who bar the wood offer strangers work on the road into the survivors’ last valleys.
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [hushwood, teilvari, kelivren]

@@ -4,7 +4,7 @@ name: {full: The Dry Reach}
 type: place
 subType: feature
 description: "A reach of channel in Kolembozi country whose landing has no water in it, with a reach above it where water stands in a new backwater."
-tags: [water, river, wetlands, draft]
+tags: [water, river, wetlands]
 data:
   culture: nyalubaclt
   demonym: null
@@ -52,5 +52,5 @@ The dry landing wants the hand that cut the channel found and named. The reach a
 [[place-hetolubemo|Heto Lubemo]]
 : the enclosure where the sitting hears the war
 
-[[scenario-cnvnrspkslst|The Convener Speaks Last]]
+[[scenario-cnvnrspkslst|The Convener Speaks Last]]{.show}
 : a scenario: the party stands witness at the reading of the channel

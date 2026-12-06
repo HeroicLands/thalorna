@@ -546,7 +546,7 @@ Master Herbalist [Zareshu]{.name data-type="being/npc"}
 The Village Healer [[being-letheshu|Letheshu]]
 : A local healer who refers complex cases to Zanut and defends her against criticism, seeing in her work a worthy extension of her own practice.
 
-Noblewoman [Qiya]{.name data-type="being/npc"} of [Gar-Theqeru]{.name data-type="place"}
+Noblewoman [Qiya]{.name data-type="being/npc"} of [[affiliation-gartheqeru|Gar-Theqeru]]
 : A wealthy patron who employs Zanut to create custom remedies. Though Qiya pays well, her actual motivation may be less pure than it appears—she may be cultivating Zanut for purposes Zanut does not yet understand.
 
 ### Enemies
@@ -577,7 +577,7 @@ The Fever Barge
 : A barge from downriver ties up at the port with a fever aboard that she has not seen, and Letheshu, a village healer of [[place-galezkara|Galezkara]], sends the worst cases on to her. The grain-factors want it kept quiet until the harvest render is counted. Naming the sickness puts the render off and the barge in quarantine; keeping silent lets it spread.
 
 The Request for a Sleeping Death
-: Qiya, who pays well and asks few questions, now asks for a draught that gives the appearance of death while the sleeper lives. She does not say who is to sleep. She holds a letter that would end Zanut's practice, and she names a date.
+: Qiya, who pays well and asks few questions, now asks for a draft that gives the appearance of death while the sleeper lives. She does not say who is to sleep. She holds a letter that would end Zanut's practice, and she names a date.
 
 The Girl Who Hears the Count
 : A girl from the port's poor, who went to Anlagh-Zetun with her neighbors for the Bread for the Gate, comes back unable to sleep and says she hears grain being poured in the night. Zanut's remedies do nothing, and the girl's mother has begun to say that Zanut's tinctures are the cause. The only place the sound stops is far from the sealed dome where the girl first heard it.
@@ -585,5 +585,5 @@ The Girl Who Hears the Count
 :::secret {title="What the Game Master knows"}
 Geron sells bulk remedies under a copy of Zanut's mark, and the poison that killed the man was in his tincture, not hers. Zinlegir has been paid by a grain-factor who buys from Geron.
 
-Qiya wants the sleeping death for her own husband, who would otherwise be sent to the Halzi'a's court for a debt on the sealed granaries. She does not know Zanut once made a draught like it, for the former patient who used her remedies as a murder weapon.
+Qiya wants the sleeping death for her own husband, who would otherwise be sent to the Halzi'a's court for a debt on the sealed granaries. She does not know Zanut once made a draft like it, for the former patient who used her remedies as a murder weapon.
 :::

@@ -4,7 +4,7 @@ name: {full: Pinaqaklu}
 type: being
 subType: npc
 description: The shaman of Napamiq, held the strongest alive on the Ice Coast, who will tell what the whales said only before Whale Point and Kavrumiq together.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tikupilaritclt
   homes: [napamiq]
-  affiliations: {}
+  affiliations: {tikupilarit: {rank: 3, office: aklutiq}}
   gender: female
   species: humanflk
   born: "670.27"
@@ -48,8 +48,53 @@ Last winter the boat-holders of [[place-imlakkagaq|Whale Point]] sent for her. T
 
 What she wants is Whale Point and Kavrumiq on one set of benches, to hear what the whales said together.
 
+## Background
+
+She was born at Cliff Place, and the nine days she was gone on the floe made the island's old shaman take her as a pupil. She learned to go beneath from him, and has been the island's shaman since he died.
+
+## Psyche
+
+### Personality
+
+Calm and remote, a woman who has been gone nine days and has gone beneath since too many times to count.
+
+### Motivation
+
+She wants Whale Point and Kavrumiq on one set of benches, to hear what the whales said together.
+
+### Strengths
+
+The coast holds her the strongest shaman alive, and her Tellings are said to empty a men's house of every breach in it.
+
+### Weaknesses
+
+She has bound her answer to a meeting neither village will ask for.
+
+## Social
+
+### Companions
+
+The carvers of Cliff Place, whose masks follow her descriptions.
+
+[[being-aliqkalvi|Aliqkalvi]], the mask maker, who carves every mask to her description.
+
+### Patrons
+
+The villages that send men across the ice to see the Asking.
+
+[[being-tikumalu|Tikumalu]], who sent for her to ask the whales and who hears what they said only at a Telling of both villages.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Pinaqaklu is the shaman of Cliff Place.
+
 ## Plot Hooks
 
 1. **The Asking.** A party that crosses the ice in late winter to see the Asking danced at Napamiq sees the dancers come down the ladders from the cliff in the dark carrying lamps.
 2. **A Telling.** A party with a breach it cannot mend asks Pinaqaklu for a Telling, and she asks what the party will confess on the benches.
 3. **One set of benches.** Pinaqaklu asks the party to bring Whale Point and Walrus Place to one men's house, to hear what the whales said together.
+4. **A fuller description.** [[being-aliqkalvi|Aliqkalvi]] asks Pinaqaklu for a fuller description of a mask, and Pinaqaklu asks the party to bring Aliqkalvi to the Telling she holds for Whale Point and Walrus Place.

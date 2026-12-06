@@ -41,7 +41,8 @@ data:
       Marker: The tattooer who marks each child with the beasts of its line.
       War Captain: Leader of the riders sent after a debt, held by whoever the riders follow.
   seat: null
-  population: {actual: null}
+  range: [idwkrrgn]
+  population: {actual: 3000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
@@ -68,7 +69,7 @@ The mound stands until his blood is paid, by a death, by horses or by a marriage
 
 The moot chooses the dovaq, who leads the riders sent after a debt. The mound-keeper holds the count, and no feud of the tribe is closed, by the dovaq or the moot, while its mound stands. A dovaq who makes peace with a tribe that owes for a mound has made a peace the tribe does not keep.
 
-The dovaq is [Tijodkharu Tijodur]{.name data-type="being/npc"}, "star-patience", a lean man of about forty whose father lies under a mound the [[affiliation-khqdrtrb|Khaaqidur]] owe for.
+The dovaq is [[being-tijodkharutjdr|Tijodkharu Tijodur]], "star-patience", a lean man of about forty whose father lies under a mound the [[affiliation-khqdrtrb|Khaaqidur]] owe for.
 
 ## Feuds
 

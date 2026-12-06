@@ -37,7 +37,7 @@ data:
 
 # Appearance {#appearance}
 
-Ithrel Ildavel is a 51-year-old man of 5'8" and medium build, with light, indoor skin, short grey hair and hazel eyes behind spectacles he wears on a ribbon. He carries the Synod's seal on a chain under his robe and touches it when he is thinking.
+Ithrel Ildavel is a 51-year-old man of 5'8" and medium build, with light, indoor skin, short gray hair and hazel eyes behind spectacles he wears on a ribbon. He carries the Synod's seal on a chain under his robe and touches it when he is thinking.
 
 # Dossier {#dossier}
 

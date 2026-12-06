@@ -66,6 +66,7 @@ data:
       Agent in the Lost Cities: >-
         Held by one Of the Tablets. Lives in a held city as a merchant, a clerk or a water-master, and tells the exile houses how matters stand there.
   seat: null
+  range: [swoasisbelt]
   population: {actual: 800000}
   territorial_population: {actual: 800000}
   settlements:
@@ -129,13 +130,21 @@ Ninety years after the Breaking the Confederation holds three oases, claims seve
 
 ## Origins: The Ancient Settlement {#history}
 
-Tellumi tradition holds that the first Tellumi came down from the Grazian Mountains by **[[place-wstrndscnt|the Western Descent]]**, the last three hundred miles of the range, where the wall breaks into brown foothills above the oasis-belt. They came in the deep first age, one lineage after another, and settled the great springs at the foot of the foothills as their families spread. The older genealogies still root each house in a named peak above the Descent, and most of those peaks no living member of the house has seen. The seven cities they built stand on one another: of the original walls only foundations remain, buried beneath the rebuilt walls of every generation since.
+Tellumi tradition holds that the first Tellumi came down from the Grazian Mountains in the deep first age, one lineage after another, and settled the great springs at the foot of the foothills as their families spread. It gives the coming down one cause: the snow came and did not go, the water froze in the high passages and the children were born blue, and the high country would not hold the lineages. On the road the tradition divides. The old houses hold that the lineages came down through [[place-vurdil|Vurdish]], the labyrinth cut into the north face; the houses of the west hold that they walked down **[[place-wstrndscnt|the Western Descent]]**, the last three hundred miles of the range, where the wall breaks into brown foothills above the oasis-belt. The [[affiliation-cnclprinces|Council of the Princes]] keeps both accounts and has never ruled between them ([[lore-comingdown|The Coming Down]]).
 
-In order of founding, the seven are [[place-oasishirvn|Shirvan]] (the holiest and the first, built at the great spring under the [Vurinkarvem cliff]{.name data-type="place/feature"}), then [[place-ashkarad|Ashkarad]], [[place-zargandur|Zargandur]], [[place-kethramir|Kethramír]], [[place-vahurdash|Vahurdash]], [[place-mehrnagord|Mernagord]] and [[place-ushtraber|Ushtra-ber]]. They lie in a single line along the belt, from Mernagord at its western end by the salt pans of the Descent to Ushtra-ber at its eastern end under [[place-estrnreach|the Eastern Reach]]. No city of the seven stands anywhere else. A later city, [[place-caldar|Kaldar]], rose in the belt round a scholars' college and is not counted among them.
+Each house roots its genealogy in a named peak of the north face, the seven of the roll: [[place-gilsumtnhr|Gilsumtenhur]] for Shirvan, [[place-viluntnhr|Viluntenhur]] for Ashkarad, [[place-kulsamtnhr|Kulsamtenhur]] for Zargandur, [[place-talhishtnhr|Talhishtenhur]] for Kethramír, [[place-darhertnhr|Darhertenhur]] for Vahurdash, [[place-vursettnhr|Vursettenhur]] for Mernagord and [[place-yermimtnhr|Yermimtenhur]] for Ushtra-ber. Most of those peaks no living member of the house has seen. In the high valleys under the wind peak, above the Descent, live the [[affiliation-tenhurmi|Tenhurmi]], a small herding people who name the same seven peaks and say they are the lineages that stayed. The seven cities the lineages built stand on one another: of the original walls only foundations remain, buried beneath the rebuilt walls of every generation since.
+
+:::secret {title="The truth of the coming down"}
+The snow that did not go is true. About 2300 BF a run of cold centuries shortened the summers in the high valleys under the seven peaks until they could not feed every lineage that lived in them. The lineages did not leave the high country. The eldest of each kept its peak and its pastures and sent the younger lines down to the springs, with the tools, the horse and the count of the days that the roll names. Each line went down by the way nearest its valley: the lines of the middle belt through Vurdish, which stood open before them, the western line by the Western Descent, and the eastern line down the glacier valley of Ushtra-ber. Both accounts are true of the houses that tell them, and each is false only where it denies the other. The signs on the lintels of Vurdish are the house-signs the descending lines cut.
+
+The seven princely houses are the younger lines. The senior lines held on under the peaks, and as the cold went on the valleys under the eastern peaks emptied and their people drew west to the kinder valleys above the Descent. The Tenhurmi are what remains of them, and the founders' names in their roll agree with the oldest tablets of the houses. By the law both accounts keep, that a house is its peak and the owner of a peak owns the water that comes down from it, the Tenhurmi hold the better claim to every peak of the seven. No house has set their roll beside its tablets, and a house that proves its peak at Vurdish proves it for its elder kin.
+:::
+
+In order of founding, the seven are [[place-oasishirvn|Shirvan]] (the holiest and the first, built at the great spring under the [[place-vurinkarvem|Vurinkarvem]] cliff), then [[place-ashkarad|Ashkarad]], [[place-zargandur|Zargandur]], [[place-kethramir|Kethramír]], [[place-vahurdash|Vahurdash]], [[place-mehrnagord|Mernagord]] and [[place-ushtraber|Ushtra-ber]]. They lie in a single line along the belt, from Mernagord at its western end by the salt pans of the Descent to Ushtra-ber at its eastern end under [[place-estrnreach|the Eastern Reach]]. No city of the seven stands anywhere else. A later city, [[place-caldar|Kaldar]], rose in the belt round a scholars' college and is not counted among them.
 
 Four of the seven are Atárzád-held: the Oasis of Shirvan, Ashkarad, Zargandur and Kethramír. Mernagord and Ushtra-ber remain under their own princes. Vahurdash, on the dry northern rim of the belt where the streams fail, was given back to the desert by a drought in the deep past and has been resettled within the last generation beside the stones of [[place-velkunar|Veshkun]], Old Vahurdash.
 
-The civilization that flourished before [The Breaking]{.name data-type="lore/history"} was urban, literate and polytheistic, and old enough to have absorbed and outlasted several waves of nomadic incursion. Its scribes kept their records on baked-clay tablets in the [[skill-tellumilng|Tellumi tongue]], written in a syllabary brought down from the mountains, and the archive runs nearly two thousand years back from the Breaking without a gap. The Shekhulsighots of the Great Temple of [[affiliation-ahurdaen|Ahurdaen]] at Shirvan maintained the calendar, the records of dynastic succession, the treaties between the seven cities, and the commentary tradition that gave Ashaian theology much of its shape outside the Kingdom. Most of this archive burned when Shirvan fell. What survived was carried out by the fleeing princely households and is scattered across the exile courts in Amradad.
+The civilization that flourished before [[lore-turembrkng|The Breaking]] was urban, literate and polytheistic, and old enough to have absorbed and outlasted several waves of nomadic incursion. Its scribes kept their records on baked-clay tablets in the [[skill-tellumilng|Tellumi tongue]], written in a syllabary brought down from the mountains, and the archive runs nearly two thousand years back from the Breaking without a gap. The Shekhulsighots of the Great Temple of [[affiliation-ahurdaen|Ahurdaen]] at Shirvan maintained the calendar, the records of dynastic succession, the treaties between the seven cities, and the commentary tradition that gave Ashaian theology much of its shape outside the Kingdom. Most of this archive burned when Shirvan fell. What survived was carried out by the fleeing princely households and is scattered across the exile courts in Amradad.
 
 ## The Breaking
 
@@ -223,7 +232,7 @@ Whether that restraint would survive an actual reconquest is doubtful. The gener
 
 **Hemvanai of Mernagord**, ruling prince of the largest free oasis. He is the voice of accommodation on the Council. Atarzád merchant interests have sounded him out about limited normalization, and he has answered neither way.
 
-**The Hidden Shekhul of Shirvan**, an unnamed and possibly mythical figure said to keep the original ritual office at a secret place near the Shirvan spring, conducting the proper observances for Ahurdaen in defiance of the Atarzád prohibition. The Tellumi of the Shirvan quarter believe the office exists and that its succession has run unbroken since the Breaking. The Atarzád launch periodic searches and have never found anyone. Whether the Hidden Shekhul is a person or a useful story, the belief shapes religious life in the quarter.
+**The Hidden Shekhul of Shirvan**, an unnamed and possibly mythical figure said to keep the original ritual office at a secret place near the Shirvan spring, conducting the proper observances for Ahurdaen in defiance of the Atarzád prohibition. The Tellumi of the Shirvan quarter believe the office exists and that its succession has run unbroken since the Breaking. The Atarzád launch periodic searches and have never found anyone. The quarter also tells that the office is consecrated under the snow peak, Gilsumtenhur, and the Ozhmarod fire-wardens have followed that story up the mountain as far as the Tenhurmi valleys and been turned back. Whether the Hidden Shekhul is a person or a useful story, the belief shapes religious life in the quarter.
 
 ## Commerce and Currency
 
@@ -269,3 +278,12 @@ A person under an unsettled feud stands outside the confederation's protection u
 : the Shekhulukhem's reckoning
 
 [[affiliation-hshldrlvnnsh|Household of Relvanninesh]]
+
+[[affiliation-tenhurmi|The Tenhurmi]]
+: the herders above the Western Descent who name the same seven peaks
+
+[[place-gilsumtnhr|Gilsumtenhur]] · [[place-viluntnhr|Viluntenhur]] · [[place-kulsamtnhr|Kulsamtenhur]] · [[place-talhishtnhr|Talhishtenhur]] · [[place-darhertnhr|Darhertenhur]] · [[place-vursettnhr|Vursettenhur]] · [[place-yermimtnhr|Yermimtenhur]]
+: the seven peaks of the roll
+
+[[lore-khzrnhist|The History of the Khazrin]]
+: the Tellumi in the longer history of the desert

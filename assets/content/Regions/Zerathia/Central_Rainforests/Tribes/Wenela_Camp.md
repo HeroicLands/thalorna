@@ -4,7 +4,7 @@ name: {full: Wenela Camp}
 type: place
 subType: settlement
 description: "The mist-forest clearing where the four bands of the Wenela gather in the honey season and the song band sits through the nights of a failing season."
-tags: [camp, rainforest, draft]
+tags: [camp, rainforest]
 data:
   demonym: null
   lore: []

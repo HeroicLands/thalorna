@@ -74,7 +74,7 @@ Every house on the street is a lodging-house, and a party has its choice of them
 [[affiliation-vylarinmpr|Vilérian Empire]]
 : imperial overview
 
-[[scenario-hllsndrfrtrs|The Hulls Under the Fortress]]
+[[scenario-hllsndrfrtrs|The Hulls Under the Fortress]]{.show}
 : a scenario set here
 
 # The Truth of Kurzalora {#truth .secret}

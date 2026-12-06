@@ -4,7 +4,7 @@ name: {full: The Forgotten Shrine of the Túravel Hills}
 type: scenario
 subType: adventure
 description: "A hill guide who led a scholar of the Order to the forgotten shrine of the Túravel Hills has not come down, the scholar is writing down the night prayers at Palvote's spring to go back without him, and an old priest of Zunelas has dreamed where the guide is."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [shrinethuravelhills, thuravelhills, palvothe]

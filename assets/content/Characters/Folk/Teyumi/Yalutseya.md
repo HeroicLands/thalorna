@@ -4,7 +4,7 @@ name: {full: Yalutseya}
 type: being
 subType: npc
 description: The house head of the Grandmother House, who keeps the canyon's greatest storerooms and has said nothing in public about her brother's call for a Dry Search.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: teyumiclt
   homes: [yaahosa]
-  affiliations: {teyumi: {rank: 3}}
+  affiliations: {teyumi: {rank: 3, office: hosamota}}
   gender: female
   species: humanflk
   born: "659.80"
@@ -50,8 +50,53 @@ A party at the Grandmother House for the feast is fed from her storerooms, and a
 
 What she wants is the canyon feast ended without a Dry Search, and with every town fed.
 
+## Background
+
+She was born in the Grandmother House of the Cloud clan and learned the storerooms from the house head before her, counting jars as a girl. She became house head twenty years ago and swore her oath in the doorway of the Door House across the canyon.
+
+## Psyche
+
+### Personality
+
+Heavy, quiet and watchful; her silence in public is a statement.
+
+### Motivation
+
+She wants the canyon feast ended without a Dry Search, and with every town fed.
+
+### Strengths
+
+She decides who eats, and she has kept the storerooms of the Grandmother House for twenty years.
+
+### Weaknesses
+
+She has stopped agreeing with her brother, and she has said nothing in public, which leaves his search unanswered.
+
+## Social
+
+### Companions
+
+Her house's storekeepers and the kin of her house.
+
+[[being-yalusana|Yalusana]], the clown, who like her wants the canyon feast to end without a Dry Search; [[being-teyuhesi|Teyuhesi]], house head of the Door House, whom she feeds; [[being-lumawesa|Lumawesa]], the runner, of her Cloud clan; and [[being-teyukwa|Teyukwa]], the pit keeper, whose Turquoise Hill camp her storerooms fill.
+
+### Patrons
+
+Her oath, which she swore in the doorway of the Door House.
+
+### Enemies
+
+[[being-waimahalu|Waimahalu]], her younger brother, who asks for the search.
+
+She and her brother have stopped agreeing over the Dry Search, and her silence is itself a statement.
+
+### Affiliations
+
+- **[[affiliation-teyumi|Turquoise People]]**: Yalutseya is the house head of the Grandmother House.
+
 ## Plot Hooks
 
 1. **Fed from the storerooms.** A party at the Grandmother House for the feast is fed from Yalutseya's storerooms.
 2. **Something to say.** A party that can tell Yalutseya truly who is coming down the roads, and why, gives her something to say when she decides to speak.
 3. **Corn across the canyon.** Yalutseya sends corn to the Door House a third time, and asks the party to carry it across the canyon floor by night.
+4. **The camp's count.** Yalutseya asks the party to count how many the camp at Turquoise Hill is feeding from her storerooms.

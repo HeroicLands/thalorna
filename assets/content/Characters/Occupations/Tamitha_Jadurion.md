@@ -3,7 +3,8 @@ shortcode: tamithjdrn
 name: {full: Tamitha Jadurion}
 type: being
 subType: npc
-tags: [draft, tradesfolk]
+description: "A mason of Pelagora who lays brick and stone on the harbor works and public buildings and is judged by her wall."
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null
@@ -422,7 +423,7 @@ A first-rate bricklayer, tireless, exact in every detail.
 
 ## Social
 
-Tamitha holds her seal from the [Masons' Guild of Pelagora]{.name data-type="affiliation/guild"}, which examined her and passed her and has not yet given her a public work in her own name.
+Tamitha holds her seal from the masons' guild of [[affiliation-pelagora|Pelagora]], which examined her and passed her and has not yet given her a public work in her own name.
 
 ## Companions
 

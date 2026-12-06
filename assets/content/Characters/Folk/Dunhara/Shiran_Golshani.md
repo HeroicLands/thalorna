@@ -4,7 +4,7 @@ name: {full: Shiran Golshani, en: [Lady Shiran Golshani, Lady Shiran]}
 type: being
 subType: npc
 description: "A widow and landholder of Golmakhend, styled Lady, who collects sacred objects and has commissioned three pieces from Darzash Shavan."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: Genzet'Qeztu, en: [The Military Council]}
 type: affiliation
 subType: governmental
 description: The senior commanders of the empire in session, where a retired general's counsel still carries weight with those he trained
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null
@@ -14,7 +14,7 @@ data:
   governance:
     model: council
     summary: >-
-      The empire's senior commanders in session, retired officers among them. Standing in the council runs on reputation as much as current rank.
+      The empire's senior commanders in session, retired officers among them. It has no single head, and standing in the council runs on reputation as much as current rank.
     ranks:
       - level: 0
         title: Unseated
@@ -26,10 +26,11 @@ data:
           A senior or retired commander whose counsel the officers he trained still seek.
     offices: {}
   seat: null
+  range: [aukhelathrgq]
   population: {actual: 0}
   economy: []
   lore: [humanflk]
-  parents: []
+  parents: [empireakhlth]
   relations: {}
   packFolder: regkhaff
 ---

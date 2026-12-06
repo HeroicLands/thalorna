@@ -4,7 +4,7 @@ name: {full: The Field at Kivarel}
 type: scenario
 subType: adventure
 description: "The tenants of Kivarel's quickened field need this harvest and the next to clear their debts to the baron's yards, and a factor who would sell the fruit under a name, the priests who would settle the field and the Earl of Hárivren's people who would make it a byword all want the field talked about first."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [kyvarel, bldfldkyvarel, elthrembis]

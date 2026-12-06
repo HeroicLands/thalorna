@@ -37,33 +37,23 @@ data:
         title: Ts'obanal
         description: >-
           A reckoner: computes one count's share of a table, and has passed the examination of prediction once before the house.
-      - level: 5
-        title: Table-Maker
-        description: >-
-          Joins the four counts into a finished table for a city, and answers by name for every day it opens.
-      - level: 6
-        title: Examiner
-        description: >-
-          Sets the examinations of prediction, checks them against the sky and enters each result, success or failure, beside the candidate's name.
-      - level: 7
-        title: First of the Star House
-        description: >-
-          The reckoner the house has elected for the soundest record of prediction; he signs the great tables and answers for them to the whole priesthood.
     offices:
       First of the Star House: >-
-        Signs the great tables before they leave K'ankul and answers for them to every Presiding Ch'alish Tq'an whose city keeps them.
+        Signs the great tables before they leave K'ankul and answers for them to every Presiding Ch'alish Tq'an whose city keeps them. Held by a Ts'obanal.
       Keeper of the Great Tables: >-
-        Holds the master tables from which every city's copy is made, and the list of corrections entered against them.
+        Holds the master tables from which every city's copy is made, and the list of corrections entered against them. Held by a Ts'obanal.
       Keeper of Errors: >-
-        Holds the record of every failed prediction the house has made, with the reckoner's name beside it; the house regards it as its most valuable book.
+        Holds the record of every failed prediction the house has made, with the reckoner's name beside it; the house regards it as its most valuable book. Held by a Ts'obanal.
       Master of the Cords: >-
-        Has each city's tables knotted into k'otsel cord and handed to the Speaking Road, and keeps the record of which cord went to which city on which day.
+        Has each city's tables knotted into k'otsel cord and handed to the Speaking Road, and keeps the record of which cord went to which city on which day. Held by a Ts'obanal.
       Examiner of Predictions: >-
-        Sets each candidate's observations, holds the sealed prediction until the night it can be checked, and opens it before the house.
+        Sets each candidate's observations, holds the sealed prediction until the night it can be checked, and opens it before the house. Held by a Ts'obanal.
       Warden of the Sighting Stones: >-
-        Keeps the house's monoliths and platforms true, and checks each against the record at every solstice.
+        Keeps the house's monoliths and platforms true, and checks each against the record at every solstice. Held by a Ts'obanal.
       Envoy to Kul'taq'an: >-
-        Lives at Ts'omal Ch'alish, carries the house's tables to the Q'emul Tq'an, and brings back the hierarchy's questions about them.
+        Lives at Ts'omal Ch'alish, carries the house's tables to the Q'emul Tq'an, and brings back the hierarchy's questions about them. Held by a Ts'obanal.
+      Table-Maker: >-
+        Joins the four counts into a finished table for a city, and answers by name for every day it opens. Held by a Ts'obanal.
   seat: kankul2
   population: {actual: null}
   economy: []
@@ -114,3 +104,7 @@ With [[affiliation-shaqalob|the Severers]] the house is aligned and uneasy. Ever
 With [[affiliation-tsumulob|the Blood-Workers]] the house quarrels every campaigning season. An army in the field wants its days computed months ahead and as far from the cords as it means to march. The house computes field tables, marks every day beyond the cords' reach as an answer it cannot vouch for, and refuses to open a day because a war-leader needs it. The Blood-Workers call the tables timid. The house calls a day opened to suit a war-leader the shortest road to a closed-day working.
 
 [[affiliation-tzumaqkalanil|The Serpent Awakeners]] (Ts'umaq K'alanil) are its nemesis and its standing danger. A reckoner who works the counts back far enough reaches the first day of the Fifth Age, where every count the house keeps begins. The Awakeners teach that the first day was chosen and not found in the sky, and that a count which begins by choice can end by one. A few reckoners in each generation come to believe it. The house records each one as a failed prediction, in the Keeper of Errors' book, under the reckoner's name.
+
+## What It Wants Now {#present}
+
+The house guards its honesty against every body that needs its tables. The Severers rest every sentence on a closed-day working on a Star House table, so they need the house's honesty more than anyone and ask for the arithmetic behind a disputed day more often than anyone, and the house shows it to a Severer's inspector in K'ankul and nowhere else. The Blood-Workers quarrel with the house every campaigning season. An army in the field wants its days computed months ahead and as far from the cords as it means to march, and the house marks every day beyond the cords' reach as an answer it cannot vouch for and refuses to open a day because a war-leader needs it. The Blood-Workers call the tables timid. The house calls a day opened to suit a war-leader the shortest road to a closed-day working. The Serpent Awakeners teach that the first day of the Fifth Age was chosen and not found in the sky, so a count that begins by choice can end by one, and a few reckoners in each generation come to believe it. The house records each of them as a failed prediction in the Keeper of Errors' book.

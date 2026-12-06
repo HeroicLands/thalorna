@@ -4,7 +4,7 @@ name: {full: Gáberos Khaddaris}
 type: being
 subType: npc
 description: "A town guard of Athenikos who polices the agorin under the magistrate and respects the scholars of the Epistémion."
-tags: [draft, soldiery]
+tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null

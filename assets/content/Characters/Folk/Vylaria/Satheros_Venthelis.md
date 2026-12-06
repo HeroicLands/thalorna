@@ -12,7 +12,7 @@ data:
   occupation: Zetmarendos
   culture: vylarianclt
   homes: [orzara]
-  affiliations: {ordoarcanis: {rank: 6, office: Zetmarendos}}
+  affiliations: {ordoarcanis: {rank: 5, office: Zetmarendos}}
   gender: male
   species: humanflk
   born: "651.226"

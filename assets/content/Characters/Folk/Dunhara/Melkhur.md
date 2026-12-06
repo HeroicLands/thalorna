@@ -86,7 +86,7 @@ None among the living. The tribes say that his sorcery comes up out of the deepe
 
 ### Enemies
 
-The tribes whose lines he has taken, who cannot prove what they lost. The Lawkeeper at Ghavulavad, who needs a bench of a third tribe for every dispute and has none to send to. [[being-trvshshrdr|Torvash Shiradar]], whose poets went to the weighing-place with a dispute and have not come back.
+The tribes whose lines he has taken, who cannot prove what they lost. The Lawkeeper at [[place-ghavulavad|Ghavulavad]], who needs a bench of a third tribe for every dispute and has none to send to. [[being-trvshshrdr|Torvash Shiradar]], whose poets went to the weighing-place with a dispute and have not come back.
 
 ### Affiliations
 

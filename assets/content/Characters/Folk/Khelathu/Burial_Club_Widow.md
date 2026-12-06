@@ -422,6 +422,6 @@ She belongs to her husband's club and to the village it buried, and she lives wi
 
 ## Plot Hooks
 
-1. [[scenario-clublstvltadv|The Unwritten Vault]]: her husband lies in his club's walled vault in the western margin, refused the rite at two temples, and she asks to be taken to his niche.
+1. [[scenario-clublstvltadv|The Unwritten Vault]]{.show}: her husband lies in his club's walled vault in the western margin, refused the rite at two temples, and she asks to be taken to his niche.
 2. **The last of the purse.** The club's treasurer went downriver with the last of its copper, and she wants a party to find out whether it is owed back to the members' families.
 3. **A name for the niche.** She asks a party that can cut the common hand to cut her husband's name on a stone for his niche, because nobody at the temples will write it.

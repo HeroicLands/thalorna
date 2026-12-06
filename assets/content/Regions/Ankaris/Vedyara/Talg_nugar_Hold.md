@@ -3,10 +3,9 @@ shortcode: talgnugarhld
 name: {full: Talg-nugár Hold, khaz: [talg-nugár], en: [The Watching of the Snow]}
 type: affiliation
 subType: polity
-description: "The Khazari hold in the cliff the Lunvharn call Hvolvern, on the Tantsou side of the Eastern Reach, governed by the council of its houses' elders and fed by the Lunvharn of the valley beneath it."
+description: "A hold of the Khazár Folk above the tree line, governed by the council of its houses' elders and fed by the farmers of the valley beneath it."
 tags: []
 data:
-  pack: gm-items
   templatePriority: null
   demonym: null
   epithet: null
@@ -14,7 +13,7 @@ data:
   governance:
     model: council
     summary: >-
-      The council of the elders of the hold's houses governs it, and no house leads it. The Lunvharn of the valley beneath it live under its protection, keep their own hearth-heads, and send the eldest of them to the gate to speak for the valley.
+      The council of the elders of the hold's houses governs it, and no house leads it. The farmers of the valley beneath it live under its protection, keep their own hearth-heads, and send the eldest of them to the gate to speak for the valley.
     ranks:
       - level: 0
         title: Exile
@@ -23,7 +22,7 @@ data:
       - level: 1
         title: Under the Hold's Protection
         description: >-
-          One of the Lunvharn of the valley, under the hold's protection, and owing it a share of every harvest at the gate.
+          One of the farmers of the valley, under the hold's protection, and owing it a share of every harvest at the gate.
       - level: 2
         title: Of a House
         description: >-
@@ -36,18 +35,18 @@ data:
       Elder of a House: >-
         Sits for a house at the council of the hold. The council governs together, and no elder sits first.
       Speaker at the Gate: >-
-        The elder the council sends to the gate to hear the Lunvharn and answer them.
+        The elder the council sends to the gate to hear the valley and answer it.
       Master of Works: >-
         Keeps the valley's channels and terraces and the hold's own works, and sends the engineers down to mend them.
       Warden of the Watch: >-
         Keeps the watch on the cols and the slopes above the valley, and carries word of whoever climbs toward the cliff.
-      Hearth-head of the Lunvharn: >-
-        Chosen by the Lunvharn hearths. Speaks for the valley at the gate, and answers to the Speaker at the Gate.
+      Hearth-head of the Valley: >-
+        Chosen by the valley's hearths. Speaks for the valley at the gate, and answers to the Speaker at the Gate.
   seat: hvolvern
   population: {actual: 2400}
   territorial_population: {actual: 2400}
   settlements:
-    - settlement: The Valley Hearths of the Lunvharn
+    - settlement: The Valley Hearths
       polity: affiliation-talgnugarhld
       location: place-hvolvern
       type: village
@@ -56,7 +55,7 @@ data:
       holder: affiliation-talgnugarhld
       population: {actual: 1800}
       market: local
-      notes: "The Lunvharn hearths on the terraces of the valley below the hold, counted together; each keeps its own hearth-head, the eldest of whom speaks for the valley at the gate, and the Master of Works keeps their channels, terraces and granaries."
+      notes: "The farming hearths on the terraces of the valley below the hold, counted together; each keeps its own hearth-head, the eldest of whom speaks for the valley at the gate, and the Master of Works keeps their channels, terraces and granaries."
   economy: []
   lore: [flkkhazar]
   parents: []
@@ -67,15 +66,19 @@ sohl: {system: {commonSkills: [khazarlng, hvarnlng]}}
 
 ## Overview {#overview}
 
-**Talg-nugár Hold** is the hold of the [[lore-flkkhazar|Khazár Folk]] in the cliff at the head of a high valley, the cliff its farmers call [[place-hvolvern|Hvolvern]] in the tongue of the [[affiliation-hvarnguides|Hvarn]], on the side of [[place-estrnreach|the Eastern Reach]] that faces [[place-tantsouregin|Tantsou]], and the valley beneath it. Its name, _talg-nugár_ (_tahlg-noo-GAHR_), is "the watching of the snow", the work it was cut for: the hold looks out over the cols of the Reach and the snowfields above them. About six hundred Khazari of six houses live in the rock, and about eighteen hundred of the [Lunvharn]{.name data-type="affiliation"}, a Hvarn-speaking people, farm the valley below.
+**Talg-nugár Hold** is a hold of the [[lore-flkkhazar|Khazár Folk]] in a cliff at the head of a high valley, and the valley beneath it. Its name, _talg-nugár_ (_tahlg-noo-GAHR_), is "the watching of the snow", the work it was cut for: the hold looks out over the cols and the snowfields above them. About six hundred Khazari of six houses live in the rock, and about eighteen hundred farmers work the valley below.
 
-Outside the valley the hold is a rumor of Khazari halls above the tree line. The Lunvharn tell no outsider anything more than that the cave houses are full.
+Outside the valley the hold is a rumor of Khazari halls above the tree line. The farmers of the valley tell no outsider anything about it.
+
+:::secret {title="Where it lies"}
+The cliff is [[place-hvolvern|Hvolvern]], as its farmers call it in the tongue of the [[affiliation-hvarnguides|Hvarn]], on the side of [[place-estrnreach|the Eastern Reach]] that faces [[place-tantsouregin|Tantsou]]. The farmers are the [Lunvharn]{.name data-type="affiliation"}, a Hvarn-speaking people, and the eldest of their hearth-heads is [[being-ourn|Ourn]]. "The cave houses are full" is all the Lunvharn tell an outsider.
+:::
 
 ## How It Is Ruled {#how-it-is-ruled}
 
 **Inside the rock** the hold is governed as every Khazari hold is, by the council of the elders of its houses, sitting together with no one first among them. The council judges the hold's quarrels from its archive, apportions its stores and sends its people to their work. It sends one of its elders to the gate as **Speaker**, to hear what the valley brings up and to give the hold's answer. A second elder is **Master of Works**, who keeps the channels, terraces and granaries of the valley and the hold's own works, and a third is **Warden of the Watch**, who keeps the watch on the cols.
 
-**In the valley** the Lunvharn keep their own hearths and choose their own hearth-heads, and the eldest of them comes up to the gate for the valley. The hold does not choose him and does not question the choice.
+**In the valley** the farmers keep their own hearths and choose their own hearth-heads, and the eldest of them comes up to the gate for the valley. The hold does not choose him and does not question the choice.
 
 ### The Officers
 
@@ -91,8 +94,8 @@ Master of Works
 Warden of the Watch
 : Darakh Tanv-guráz.
 
-Hearth-head of the Lunvharn
-: [Ourn]{.name data-type="being/npc"}, the eldest of the valley's hearth-heads.
+Hearth-head of the Valley
+: The eldest of the valley's hearth-heads.
 
 ## Current Situation {#present}
 
@@ -110,26 +113,32 @@ The silver the prospector is following runs north under the Reach, and the hold'
 
 ## Holdings {#holdings}
 
+The cliff, where the Khazari live and the council sits, and the valley beneath it, where its farmers work the terraces.
+
+:::secret {title="The hold's ground"}
 [[place-hvolvern|Hvolvern]]
 : the cliff, where the Khazari live and the council sits, and the valley beneath it, where the Lunvharn farm.
+:::
 
 ## History {#history}
 
-The houses that found the cave behind the cliff came east along the range from the country of [[lore-khazarturn|Khazartúrn]] in the centuries the city stood, and the hold's archive counts its years from that finding. They taught the people of the valley to lay terraces, lead the water and keep a granary, and the valley has fed the hold since. The Lunvharn took the Hvarn tongue from the long house of their neighbors long after, and they have never wintered under its roof.
+The houses that found the cave behind the cliff came from the country of [[lore-khazarturn|Khazartúrn]] in the centuries the city stood, and the hold's archive counts its years from that finding. They taught the people of the valley to lay terraces, lead the water and keep a granary, and the valley has fed the hold since.
+
+:::secret {title="The valley's tongue"}
+The Lunvharn took the Hvarn tongue from the long house of their neighbors long after, and they have never wintered under its roof.
+:::
 
 Khazartúrn fell in 2427 BF to [[lore-grukarfolk|Grukar]] driven by a Senali outlaw, and since then the hold has read the account of the fall in the deep at intervals, as every hold does, and kept a watch on the cols against Grukar as well as men.
 
 ## Relations {#relations}
 
-The hold has no treaty, embassy or correspondence with any realm, and no realm knows it is there. The Hvarn of Nurvharn know the Lunvharn as kin who keep another roof, and do not ask what the yak-trains carry up the valley head. [[affiliation-tantsouempr|Tantsou]]'s frontier officers register the caravans on the Jnanadvar road and have never registered the valley.
+The hold has no treaty, embassy or correspondence with any realm, and no realm knows it is there.
+
+:::secret {title="The neighbors who do not ask"}
+The Hvarn of [[place-nurvhrn|Nurvharn]] know the Lunvharn as kin who keep another roof, and do not ask what the yak-trains carry up the valley head. [[affiliation-tantsouempr|Tantsou]]'s frontier officers register the caravans on the Jnanadvar road and have never registered the valley.
+:::
 
 ## See Also {#see-also}
-
-[[place-hvolvern|Hvolvern]]
-: the cliff and the valley
-
-[[place-estrnreach|The Eastern Reach]]
-: the sub-range the hold watches
 
 [[lore-flkkhazar|The Khazár Folk]]
 : the Deep Folk

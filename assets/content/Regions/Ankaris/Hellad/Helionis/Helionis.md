@@ -23,7 +23,7 @@ data:
 
 ## Overview {#overview}
 
-When the city-states of Helionis meet at a sacred site for the games, they send runners, wrestlers and chariot teams against one another, and they treat taking part as a duty owed to the gods. A season later the same city-states may be at war. Helionis is seven independent city-states that share a tongue, a pantheon, a calendar of festivals and an unshakable confidence in their own civilization, and agree about almost nothing else. About 1.2 million people live there, in the hills and valleys east of [[place-vylariargn|Viléria]] and along one short stretch of coast. An outsider remembers Helionis for its philosophers and its theaters, for the hetairin of [[place-kalydria2|Kalidria]], and for the fact that the [[affiliation-ordoarcanis|Thordimalon]] was born out of its academies.
+Helionis is seven independent city-states of the Aureldian west, the country of philosophers, theaters and magic. When they meet at a sacred site for the games, they send runners, wrestlers and chariot teams against one another, and they treat taking part as a duty owed to the gods. A season later the same city-states may be at war. They share a tongue, a pantheon, a calendar of festivals and an unshakable confidence in their own civilization, and agree about almost nothing else. About 1.2 million people live there, in the hills and valleys east of [[place-vylariargn|Viléria]] and along one short stretch of coast. An outsider remembers Helionis for its philosophers and its theaters, for the hetairin of [[place-kalydria2|Kalidria]], and for the fact that the [[affiliation-ordoarcanis|Thordimalon]] was born out of its academies.
 
 Helionis was once the cultural heart of the [[affiliation-vylarinmpr|Vilérian Empire]], and it is still the place the rest of the west goes to learn. Philosophy, art and magic are its traditions, old gods and heroes are its history, and it carries all of them forward while the empire that conquered it fades.
 
@@ -188,3 +188,6 @@ Of its 1.2 million people, about 300,000 live in [[place-khaddaria|Khaddaria]], 
 
 [[place-hrldsstone|Heralds' Stone]]
 : where the heralds exchanged the dead and touch the stone before each war season
+
+[[scenario-ssnhrldsltr|The Season at the Heralds' Altar]]{.show}
+: the campaign frame for the year of the Games and the truce

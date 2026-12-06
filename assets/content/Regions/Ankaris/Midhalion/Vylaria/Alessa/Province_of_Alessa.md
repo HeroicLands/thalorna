@@ -19,10 +19,12 @@ data:
           Named in a proscription; property forfeit to the treasury and life forfeit to whoever collects it.
       - level: 1
         title: Slave
-        description: Owned outright, with no standing at law except through an owner.
+        description: >-
+          Owned outright, with no standing at law except through an owner.
       - level: 2
         title: Freedman
-        description: Manumitted, and in the imperial household often far more powerful than the rank suggests.
+        description: >-
+          Manumitted, and in the imperial household often far more powerful than the rank suggests.
       - level: 3
         title: Palvethos
         description: >-
@@ -35,31 +37,25 @@ data:
         title: Gulmen
         description: >-
           Of the propertied order from which the usalar, the karezalar and the great commands are filled.
-      - level: 6
-        title: Kurthos
-        description: >-
-          Of the senatorial families, holding a seat for life and the empire's highest civil offices with it.
-      - level: 7
-        title: Tavalen
-        lore: formermagrnk
-        description: Having held the tavalon, and eligible thereafter for the greatest provincial commands.
-      - level: 8
-        title: Therkos
-        description: >-
-          Holding the province for the emperor, commanding its garrison and its courts, and answerable to him alone.
     offices:
       Therkos: >-
-        Holder of the province in the emperor's name, commanding its garrison, its revenue and its courts.
-      Vandraks: Commander of the legion stationed in the province, and the therkos's deputy in the field.
+        Holder of the province in the emperor's name, commanding its garrison, its revenue and its courts. Held by a Gulmen; the therkos is a Kurthos or a Tavalen of the empire.
+      Vandraks: >-
+        Commander of the legion stationed in the province, and the therkos's deputy in the field. Held by a Gulmen.
       Karezos: >-
-        Officer of the imperial revenue within the province, reporting past the therkos to the emperor.
-      Tarkelos: Officer of the provincial treasury and of its accounts.
-      Zoralus: Commander of the province's urban cohorts and keeper of its peace.
-      Pozerus: Warden of the imperial roads, their posts, their bridges and the levy that maintains them.
-      Tavemos: One of the two annually elected chief magistrates of a chartered town within the province.
-      Kurthalos: Member of a town's council, liable in his own person for the taxes it owes.
+        Officer of the imperial revenue within the province, reporting past the therkos to the emperor. Held by a Gulmen.
+      Tarkelos: >-
+        Officer of the provincial treasury and of its accounts. Held by a Gulmen.
+      Zoralus: >-
+        Commander of the province's urban cohorts and keeper of its peace. Held by a Gulmen.
+      Pozerus: >-
+        Warden of the imperial roads, their posts, their bridges and the levy that maintains them. Held by a Gulmen.
+      Tavemos: >-
+        One of the two annually elected chief magistrates of a chartered town within the province. Held by a Citizen or a Gulmen.
+      Kurthalos: >-
+        Member of a town's council, liable in his own person for the taxes it owes. Held by a Citizen or a Gulmen.
       Zalvos: >-
-        Priest of the provincial cult, presiding over the rites that bind the province to the capital.
+        Priest of the provincial cult, presiding over the rites that bind the province to the capital. Held by a Citizen or a Gulmen.
   seat: alyssar
   population: {actual: 7000000}
   territorial_population: {actual: 7000000}
@@ -310,6 +306,8 @@ Alessan society is intensely political. Every conversation carries subtext and e
 Alessa is the empire at its most cultivated and its most political: paved roads, aqueducts, market towns and great estates, where almost nothing is more than a day's ride from a temple, a magistrate and a tax-collector. The province is full of senatorial intrigue, Arcane Order surveillance, religious patronage-fights, debt and inheritance suits, and the patronage networks that decide everything.
 
 What is scarce is food, which arrives from the [[affiliation-provnchyln|Province of Hilen]] and the [[affiliation-provincvld|Province of Salkalon]], and privacy. What is abundant is law, rumor, money and witnesses.
+
+The province's own cities and market towns hold only about 2.6 percent of its seven million people. That share leaves out Orzara, the imperial capital, which is counted separately and whose 900,000 people are not part of it. The empire's urban share is about 6 percent only with Orzara counted. The rest of Alessa lives in villages and villa-estates, where almost everyone works the grain valleys, olive terraces and vineyards that feed the towns.
 
 ## Current Situation {#present}
 

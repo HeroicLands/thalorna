@@ -523,7 +523,7 @@ Accumulated Trauma
 
 ### Patrons
 
-Mother Superior [[being-hezogezesogi|Hezogeze Sogipidek]] of the [House of Lizelas]{.name data-type="affiliation"}
+Mother Superior [[being-hezogezesogi|Hezogeze Sogipidek]] of the [[affiliation-lizelas|Faith of Lizelas]]
 : The abbess of a local convent dedicated to fertility, growth, and mercy periodically provides shelter and food to Arkhea. They share a spiritual understanding despite their vastly different circumstances.
 
 Merchant's Widow [Kraria Margikos]{.name data-type="being/npc"}
@@ -534,7 +534,7 @@ Young Scholar [Dmitris]{.name data-type="being/npc"}
 
 ### Enemies
 
-[The Brass Knuckles]{.name data-type="affiliation/criminal"}
+The extortion crew
 : A crew of street thugs led by a brutal enforcer named [Rahvárion]{.name data-type="being/npc"} who run extortion rackets against beggars. They have beaten Arkhea multiple times for "protection" money she could not pay.
 
 [Zerarzan]{.name data-type="being/npc"}
@@ -542,7 +542,7 @@ Young Scholar [Dmitris]{.name data-type="being/npc"}
 
 ### Affiliations
 
-[The Unseen Community]{.name data-type="affiliation"}
+The town's street-dwellers
 : Arkhea is an elder figure among the town's street-dwellers, respected for her longevity and wisdom.
 
 The [[affiliation-lizelas|Order of Lizelas]] (Fertility Aspect)

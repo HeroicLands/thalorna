@@ -4,7 +4,7 @@ name: {full: Dolvar}
 type: place
 subType: settlement
 description: "The legion fortress-town of the northern march: a garrison of about six thousand on a shoulder above the Black Marsh, where the vandraks rules by camp law, the smoke tallies come down from the towers, and the sons of the Vandstein villages live inside the wall as surety for the truce."
-tags: [fortress, frontier]
+tags: [town, fortress, frontier]
 data:
   demonym: null
   lore: []
@@ -90,7 +90,7 @@ The lower town has three taverns with beds, and the best of them is the [Gold Ba
 [[place-vandgrund|Vandgrund]]
 : a Vandstein village under the truce
 
-[[scenario-lttrnbdypnd|The Letter Nobody Opened]]
+[[scenario-lttrnbdypnd|The Letter Nobody Opened]]{.show}
 : a scenario set here
 
 # The Truth of Dolvar {#truth .secret}

@@ -55,8 +55,8 @@ A sealed letter from the throne bound for [[place-hawu|Hawu]] must cross here to
 [[place-lengwou|Lengwou]]
 : the capital at the end of the road
 
-[[scenario-ltrforhawu|A Letter for Hawu]]
+[[scenario-ltrforhawu|A Letter for Hawu]]{.show}
 : a scenario: the Emperor's sealed answer to a petition, crossing Muwojai's ferry on its way to the lord who petitioned
 
-[[scenario-vcntbld|The Vacant Blade]]
+[[scenario-vcntbld|The Vacant Blade]]{.show}
 : a campaign frame: the contest for the vacant office of Teng Ja, from the first frost to the Dawn Rite

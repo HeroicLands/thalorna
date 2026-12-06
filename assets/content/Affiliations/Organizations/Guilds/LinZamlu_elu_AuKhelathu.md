@@ -4,7 +4,7 @@ name: {full: Lin'Zamlu elu Au'Khelathu, en: [The Minstrels' Guild of Au'Khelathu
 type: affiliation
 subType: guild
 description: The chartered guild of the empire's musicians and singers, which its members attend sporadically and invoke constantly
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

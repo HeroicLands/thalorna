@@ -423,13 +423,13 @@ The clerks serve the [[affiliation-muwojaidmn|Muwojai Domain]] and its lord. The
 
 ## Plot Hooks
 
-1. [[scenario-ltrforhawu|A Letter for Hawu]]: a clerk asks a courier of the throne for his name, and three heads at the toll-house door turn at once.
+1. [[scenario-ltrforhawu|A Letter for Hawu]]{.show}: a clerk asks a courier of the throne for his name, and three heads at the toll-house door turn at once.
 2. **Under whose name.** A party crosses under its own names or under a lord's pass, and the roll holds whichever it gives for anyone who reads it later.
 3. **The roll and the toll.** The roll holds one name more than the tolls counted for the lord's granary at Kowu, and the clerk wants a party to carry the roll there before anyone else reads it.
 
 :::secret {title="Who has read the roll"}
 A clerk knows which houses' agents have asked about the roll this season and which parties they asked after. He answers a question about the roll, or about who has been reading it, for a letter delivered to Kowu, and in the end the roll is read by the house whose clerk is paid most.
 
-1. [[scenario-ltrforhawu|A Letter for Hawu]]: a house's agent wants to know who crossed in the last month, and a clerk's price is a letter delivered to Kowu.
+1. [[scenario-ltrforhawu|A Letter for Hawu]]{.show}: a house's agent wants to know who crossed in the last month, and a clerk's price is a letter delivered to Kowu.
 
 :::

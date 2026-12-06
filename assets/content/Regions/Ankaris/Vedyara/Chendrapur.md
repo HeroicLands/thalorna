@@ -39,30 +39,24 @@ data:
         description: >-
           Born to the priestly tarona, keeper of rite and learning, without whose sanction no royal act is complete.
       - level: 6
-        title: Kulena
-        description: >-
-          The head of one of the Nine Houses, holding his seat at court by his house's charter and the temples' confirmation rather than by any grant of land.
-      - level: 8
         title: Maharava
         description: >-
           The great king himself, raised by descent, confirmed by the temples, and seated at the head of the court the Nine Houses fill.
     offices:
-      Maharava: >-
-        The great king of the Moon House, ruling by descent and confirmed by the rites the Varnuka ushtakas perform.
-      Rojni: The chief queen, holding her own revenues, household and voice at court.
       Yuvarava: >-
-        The designated heir, commonly given the customs of the river mouth to govern as his apprenticeship.
-      Purohata: Royal chaplain, who performs the rites on which the king's legitimacy rests.
+        The designated heir, commonly given the customs of the river mouth to govern as his apprenticeship. Held by a Sentija of the royal line.
+      Purohata: >-
+        Royal chaplain, who performs the rites on which the king's legitimacy rests. Held by a Ritrija.
       Koshadyoksha: >-
-        Superintendent of the treasury, answerable for revenue, the gem-assay and the mint.
+        Superintendent of the treasury, answerable for revenue, the gem-assay and the mint. Held by a Danhija or a Ritrija.
       Dutsa: >-
-        Envoy to a foreign court, whose person is protected by custom on both sides of the passes.
+        Envoy to a foreign court, whose person is protected by custom on both sides of the passes. Held by a Ritrija or a Sentija.
       Ganoka: >-
-        Court astrologer, fixing the auspicious hour for sailings, marriages and coronations.
+        Court astrologer, fixing the auspicious hour for sailings, marriages and coronations. Held by a Ritrija.
       Kulena: >-
-        Head of one of the Nine Houses, holding one of the nine seats at court, the charters of his own trade and the quarter of the city his house has always kept.
+        Head of one of the Nine Houses, holding one of the nine seats at court, the charters of his own trade and the quarter of the city his house has always kept. Held by a Danhija.
       Nau-senapavi: >-
-        Commander of the fleet, who answers for the river mouth and the coast and lets the galleys out by the sailing season.
+        Commander of the fleet, who answers for the river mouth and the coast and lets the galleys out by the sailing season. Held by a Sentija. The Maharava may name a man of another rung, who holds it on the king's word alone while the temples withhold their confirmation.
   seat: chendrapur2
   population: {actual: 6000000}
   territorial_population: {actual: 6000000}
@@ -105,6 +99,14 @@ The court sits in [[place-moonhouse|the Moon House]] above the river stair, on n
 
 The rest of the court fills out the ordinary offices of a Vedyari crown. The **Rojni** holds her own revenues, household and voice; the **Yuvarava** is commonly given the customs of the river mouth to govern as his apprenticeship; the **Purohata** performs the rites the king's legitimacy rests on; the **Koshadyoksha** answers for the revenue, the gem-assay and the mint; and the **Ganoka** fixes the auspicious hour for sailings, marriages and coronations. The reckoners of the [[affiliation-ganokashalda|Ganoka-shalda]] compute the civil year here, and a court that follows them may find itself a day apart from a court that follows the year sighted at [[place-surtatempl|the Surta temple]].
 
+## Current Situation {#present}
+
+The bargain between crown and Nine holds, and both sides press on its edges. Two refusals stand unexplained: the temples refused a claimant to the crown a second time about 600, and the crown refused a House's succession a second time about 640. A Kulena's seat descends within his house, and the crown confirms each succession, so each refusal sends the other eight houses looking for the Maharava's reasons.
+
+The fleet is a sore point. The **Nau-senapavi** answers for the river mouth, and the post stands unconfirmed: the temples have neither confirmed nor refused the candidate in three years, and the Nine Houses press three candidates of their own. Vyalendra's offer of the Triyacharya's voice for a fixed hire ties the choice to the rate [[affiliation-vyalendra2|Vyalendra]] pays for its escort, which is settled late each sailing season.
+
+The calendar is a second quarrel. The **Ganoka** follows the year the reckoners of the [[affiliation-ganokashalda|Ganoka-shalda]] compute, and the **Purohata** holds the Surta temple's sighting, a day later, so the hour of the season's first sailing depends on which of them the Maharava declares. The pilots' queue forms behind his answer.
+
 ## The Fleet
 
 The war-galleys at the river mouth are the only standing fighting fleet in Vedyara. Every other power on the coast hires hulls in the season it needs them and lays them off after. Chendrapur keeps its own, builds them in its own yards at [[place-chandrmukha|the Moon-Mouth]], and mans them off its own shore.
@@ -116,6 +118,14 @@ A galley is oared and carries no cargo. The coasting ships that carry the trade 
 The fleet works a season and not a year. When the rains come the roadstead outside the bar is untenable, the galleys come up into the yards, and the crews are paid off; when the rain stops they go back out. A Nau-senapavi therefore spends two months fighting and ten months building, victualling and arguing about money, and the office is filled with that in mind.
 
 A galley's crew works outside the order of stations, as every crew on this coast does, and nobody aboard asks to see a wrist. The men who owe the Maharava service in his host owe it aboard as well, and the deck is the one place in the city where they serve beside men the temples will not admit.
+
+## History {#history}
+
+The court's present shape dates from about 312, when the temples of Chendrapur refused to crown the dead king's son, Ratnasura. The nine great cutting houses brokered a cousin, Elvunata, onto the throne on their terms: nine seats of one height, each House's quarter its own, and the crown's revenue the tenth district of waterfront and market ground that belongs to no house ([[lore-moonsettle|the Moon House Settlement]]). The court has sat on those terms since, and the settlement belongs to the age of the small kingdoms ([[lore-hundredcrwn|the Hundred Crowns]]).
+
+About 525 a kingdom up the river took the head-gate village of the Rajepur janpoda for a season. Chendrapur's money and a hired company put it out, and the janpoda signed a formal protection with the city for grain and copyists ([[lore-rjprprotct|Rajepur Under Protection]]). The protection is the model for the arrangements of the age ([[lore-agepatrons|the Age of Patrons]]): Chendrapur holds a weaker polity by protecting it, not by garrisoning it.
+
+Two later refusals are on the record and unexplained. About 600 the temples refused a claimant for the second time, and about 640 the crown refused a House's succession for the second time. The temples' first refusal was the one of 312.
 
 ## Relations
 

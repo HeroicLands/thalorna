@@ -25,7 +25,7 @@ data:
         description: >-
           Merchants and usurers—wealthy, indispensable, and ranked beneath the peasantry for the offense of profiting without producing.
       - level: 2
-        title: Nouwen
+        title: "Nouwen"
         description: >-
           Peasant farmers and laborers, the base on which the celestial order rests and the caste it constrains most.
       - level: 3
@@ -53,17 +53,20 @@ data:
         description: >-
           Sons of the Dragon—the imperial house alone, in whom the celestial mandate is held to run.
     offices:
-      Emperor: The Dragon, apex of the celestial order and warrant of the caste order; he issues the patent of each mountain and confers the court dignities.
+      Emperor: >-
+        The Dragon, apex of the celestial order and warrant of the caste order; he issues the patent of each mountain and confers the court dignities. Held by a Zhazho.
       Teng Ja: >-
-        Heaven's Blade, the Emperor's sword-arm, who speaks for him to the other lords, keeps the peace between them by force and forwards the rice of the court estates. A Dauzhwo holds the office by the Emperor's conferral, and it lapses with its holder; it stands vacant.
+        Heaven's Blade, the Emperor's sword-arm, who speaks for him to the other lords, keeps the peace between them by force and forwards the rice of the court estates. A Dauzhwo holds the office by the Emperor's conferral, and it lapses with its holder; it stands vacant. Held by a Dauzhwo.
       Celestial Minister: >-
-        Court dignity conferring precedence at the Dawn Rite and no function; the Emperor grants it to a lord he wishes to honor.
-      Omen-Reader: Tanchei charged with interpreting the heavens for the timing of imperial acts; a working post at court, with an observatory on Zijai.
-      Keeper of the Sacred Texts: Tanchei warden of the canon against which every proposal at court is measured; a working post.
+        Court dignity conferring precedence at the Dawn Rite and no function; the Emperor grants it to a lord he wishes to honor. Held by a Shwizhwo or a Dauzhwo.
+      Omen-Reader: >-
+        Tanchei charged with interpreting the heavens for the timing of imperial acts; a working post at court, with an observatory on Zijai. Held by a Tanchei.
+      Keeper of the Sacred Texts: >-
+        Tanchei warden of the canon against which every proposal at court is measured; a working post. Held by a Tanchei.
       Caste-Registrar: >-
-        Court dignity conferring precedence and no function; each domain keeps its own rolls.
+        Court dignity conferring precedence and no function; each domain keeps its own rolls. Held by a Shwizhwo or a Dauzhwo.
       Censor of Purity: >-
-        Court dignity conferring precedence and no function; each domain keeps its own watch over its officials.
+        Court dignity conferring precedence and no function; each domain keeps its own watch over its officials. Held by a Shwizhwo or a Dauzhwo.
   seat: lengwou
   population: {actual: 500000}
   territorial_population: {actual: 500000}

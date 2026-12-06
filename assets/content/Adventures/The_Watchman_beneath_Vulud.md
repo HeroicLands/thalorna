@@ -4,24 +4,24 @@ name: {full: The Watchman beneath Vulud}
 type: scenario
 subType: adventure
 description: "A sandstorm drives the party into a counting-house of the drowned tower city, where a stone watchman has already met the last treasure hunters and is closing the house for the night."
-tags: [dread, hosikor]
+tags: [gm, dread, hosikor]
 data:
   parents: []
-  locations: [bolidqiso, wilud]
-  cast: []
+  locations: [bolidqiso, wilud, hskrrgn]
+  cast: [uruvolun, kesukenod, bnscrpn, thresholdstatue, numek]
   factions: []
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [infiltrator, warrior, courtier, woodsman]}
   packFolder: adventures
 ---
 
-The dunes of the [[place-hskrrgn|Ghoshiqor]] have scoured open again the street of [[place-wilud|Vulud]] that [Uruvolun]{.name data-type="being/npc"} sold twice four years ago, and at its end the counting-house tower of the league of [[lore-towercities|the Tower Cities]] whose door the [[lore-tantsouclt|Tantsou]] collector's men forced then, the first to enter it in some nine hundred years. [[affiliation-rwlstrb|An Uruvol guide]] brings the party to it a day behind a rival crew. A sandstorm drives the party inside, where it finds the rival crew's work half done, one of them crushed flat with nothing on top of him, and a stone watchman at the foot of the stair that is never quite where the party left it. The watchman is not hunting the party. It keeps the house's goods, and it comes for whatever the party carries.
+The dunes of the [[place-hskrrgn|Ghoshiqor]] have scoured open again the street of [[place-wilud|Vulud]] that [[being-uruvolun|Uruvolun]] sold twice four years ago, and at its end the counting-house tower of the league of [[lore-towercities|the Tower Cities]] whose door the [[lore-tantsouclt|Tantsou]] collector's men forced then, the first to enter it in some nine hundred years. [[affiliation-rwlstrb|An Uruvol guide]] brings the party to it a day behind a rival crew. A sandstorm drives the party inside, where it finds the rival crew's work half done, one of them crushed flat with nothing on top of him, and a stone watchman at the foot of the stair that is never quite where the party left it. The watchman is not hunting the party. It keeps the house's goods, and it comes for whatever the party carries.
 
 ## Overview {#overview}
 
 The adventure runs over one storm, from noon to the next dawn. Its clock is the sand: from the moment the storm breaks, sand pours through the doorways and windows of the ground floor, the shaded entrance fills by nightfall, and the lower passages fill after it, until the only ways out are the service door, which the watchman is blocking, and the roof, which is in the storm.
 
-Vulud was abandoned, not massacred, and nothing in [[place-bolidqiso|Bolidqiiso]] is a ghost. The danger is the **watchman**, one of the [[lore-golemcrtr|Constructs]] of the league that still keeps the house by orders nobody can read. It cannot be frightened or bargained with. It can be understood, and every scene below hands the party a piece of how it works. Every scene gives several ways through and says how play carries on if the party skips, fails or cuts short what the scene offers.
+Vulud was abandoned, not massacred, and nothing in [[place-bolidqiso|Bolidqiiso]] is a ghost. The danger is the **watchman**, one of the [[lore-golemcrtr|Constructs]] of the league that still keeps the house by orders nobody can read. It cannot be frightened or bargained with. Use [[being-thresholdstatue|Thaurandon]] for it: its moving only while unwatched, its following the house's goods and its weighing of thieves in the great balance are this watchman's own rule. It can be understood, and every scene below hands the party a piece of how it works. Every scene gives several ways through and says how play carries on if the party skips, fails or cuts short what the scene offers.
 
 **The essential clues** the party needs to meet the watchman prepared, and where each can be found:
 
@@ -64,7 +64,7 @@ The reveal belongs in Scene Three, when the house closes and the watchman moves 
 - **A party that has pocketed weights or glass.** It walks past the nearest of the party, past Uruvolun in its path, to the one with the weights. Uruvolun steps aside and it does not look at her.
 - **A party that has taken nothing.** It walks past them all to the dead hunter, lifts him with his pack and carries both through to the great balance.
 - **A party that laid the decoy.** It walks past them to the counting-floor pan where it put the decoy's weights, gathers them, and then goes for the dead hunter.
-- **A party freeing [Kesukenod]{.name data-type="being/npc"}.** The blocks go home on the service door, the watchman turns from the niche without a glance at the people round it, and goes to whoever carries anything.
+- **A party freeing [[being-kesukenod|Kesukenod]].** The blocks go home on the service door, the watchman turns from the niche without a glance at the people round it, and goes to whoever carries anything.
 
 > [!TIP]
 > Land the reveal on its walk. Describe it coming straight at the party, and then describe it going past them: past the first, past Uruvolun, past the second, to the pack. Say nothing about why. The players who turn to look at their own packs have found it.
@@ -87,7 +87,7 @@ Once the reveal lands, the treasure is the danger, and the greed that brought th
 - **The thief.** A Tantsou collector paid Uruvolun for the news of the street and is a day behind. Four years ago his men were the first into this house and came home with seals and weights, and he has paid the party to go ahead of him and bring out the seals before anyone else does. He tells the party his men worked a whole day in the house and the stone figure never moved.
 - **The mercenary or common soldier.** A [[lore-byzarianclt|Bizarian]] factor bought the same news, and his own crew went in ahead. Four years ago he paid for this street and reached it a day too late, and this time he sent his crew the hour he paid. He hires the party to follow, find out why his crew has not come back, and bring out what they found.
 - **The leader.** The party's company needs money, and Uruvolun sells it the news cheap because she has already sold it twice. She guides whoever arrives first, and the party is first of the paying buyers, but not the first into the street.
-- **The lone wanderer.** One of the rival crew is the wanderer's kin, or owes the wanderer money, and went in two days ago without saying goodbye.
+- **The lone wanderer.** One of the rival crew is the wanderer's kin, or owes the wanderer money, and went in a day ahead of the party without saying goodbye.
 
 > [!NOTE]
 > Uruvolun tells the tale of this street at the fire at Qiiso, in [[lore-roadnights|The Nights of the Road]]: the street sold twice, the counting-house door at its end, the Tantsou's men carrying out seals and weights. A party that has heard the tale knows the house was opened four years ago and that nobody died of it.

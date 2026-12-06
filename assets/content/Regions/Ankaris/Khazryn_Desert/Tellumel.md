@@ -7,7 +7,7 @@ description: "The irrigated strip along the north foot of the Grazian Mountains�
 tags: [region]
 data:
   demonym: null
-  lore: [humanflk]
+  lore: [humanflk, khzrnclndr]
   parents: [khzryndsrtrgn]
   borders: [{to: dkrqrrgn, bearing: N}, {to: graznmntns, bearing: S}]
   population: {actual: 1800000}
@@ -45,7 +45,7 @@ The Tellumi law of water is older than the conquest, and it runs in all seven ci
 - **In a short year every hour is cut alike.** When the river falls the keeper shortens every hour on the channel by the same share, the prince's hours included.
 - **The tablet decides.** A dispute is settled by reading the parties' tablets aloud and sending for an older one from the archive. An authority with no tablet in the matter has no standing in it.
 
-The Atarzád lay their own claim over that law. The [Promise of the Tellumel]{.name data-type="lore"} gives them the land below [[place-mountshofar|Mount Shofar]] as far as the Grazian wall, and in their reckoning the water comes with the land. In each held city the tribe that holds it levies a water-tax at the basin gate or the weir, in coin or in kind. Its magistrate hears any water dispute that touches an Atarzád household, and in a dry year it sets its own order: the garrison and the herds first, the settlers' fields next and the Tellumi plots last. Quarrels over water between tribes go to the [Council of the Twelve]{.name data-type="affiliation/governmental"}, which settles the boundaries of the irrigated districts at its yearly session in [[place-beitshofar|Beit-Shofár]].
+The Atarzád lay their own claim over that law. The [Promise of the Tellumel]{.name data-type="lore"} gives them the land below [[place-mountshofar|Mount Shofar]] as far as the Grazian wall, and in their reckoning the water comes with the land. In each held city the tribe that holds it levies a water-tax at the basin gate or the weir, in coin or in kind. Its magistrate hears any water dispute that touches an Atarzád household, and in a dry year it sets its own order: the garrison and the herds first, the settlers' fields next and the Tellumi plots last. Quarrels over water between tribes go to the [[affiliation-cncltwelve|Council of the Twelve]], which settles the boundaries of the irrigated districts at its yearly session in [[place-beitshofar|Beit-Shofár]].
 
 The two laws meet at every sluice. The Tellumi water-masters keep the ledgers of all four held cities because nobody else can read them, and the order they open the sluices in is the order the tribe has set.
 
@@ -100,7 +100,7 @@ The days are a loaded camel's; a rider on a good horse takes about half.
 
 ## The Western End
 
-The western end is the oldest Tellumi ground and the quietest. Mernagord stands where the last foothills come down to the belt and the road over the Descent ends, and its oasis country holds the salt pans on a dry lake-bed three hours west of the walls. Caravans from the west reach it without a guide and leave with salt, dates and hard cheese. Above it the older Tellumi genealogies root each princely house in a named peak of the Descent, and most of those peaks have not been climbed by anyone of the house in living memory.
+The western end is the quietest Tellumi ground, and the oldest by the account of the houses of the west. Mernagord stands where the last foothills come down to the belt and the road over the Descent ends, and its oasis country holds the salt pans on a dry lake-bed three hours west of the walls. Caravans from the west reach it without a guide and leave with salt, dates and hard cheese. Above it the older Tellumi genealogies root each princely house in a named peak of the Descent, and most of those peaks have not been climbed by anyone of the house in living memory.
 
 The tribe that holds Shirvan sits a few days east and could take Mernagord in a season. It does not, because a free Tellumi city is more useful to the Atarzád than a conquered one: its prince keeps a channel open to Amradad, and its salt reaches markets theirs cannot. The danger at this end comes from the other side. When the winter is hard in Dunhara, the Dunhari tribes come east over the Descent in numbers, and a hungry tribe does not ask whose water it is.
 
@@ -130,6 +130,18 @@ The held cities export dates, palm-sugar, leather, salt from the western pans, a
 
 In the free oases the economy is the oasis economy it has always been: dates, palm-sugar, garden produce, Mernagord's salt, and trade with passing caravans. The free oases are small, their surpluses are modest, and their people reckon their wealth in continuity.
 
+## History {#history}
+
+Tellumi tradition holds that the first Tellumi came down from the Grazian Mountains in the deep first age and settled the great springs. The old houses hold that they came through [[place-vurdil|Vurdish]], and the houses of the west that they walked down [[place-wstrndscnt|the Western Descent]] ([[lore-comingdown|The Coming Down]]). The seven cities stand in the order of their founding: [[place-oasishirvn|Shirvan]], [[place-ashkarad|Ashkarad]], [[place-zargandur|Zargandur]], [[place-kethramir|Kethramír]], [[place-vahurdash|Vahurdash]], [[place-mehrnagord|Mernagord]] and [[place-ushtraber|Ushtra-ber]]. Their scribes keep the records on baked clay for nearly two thousand years before the Breaking, and hereditary princes rule the cities for most of three thousand. Vahurdash is given back to the desert by a drought in the deep past and is resettled beside the stones of Old Vahurdash within the last generation.
+
+- **About 315 AF.** [[lore-hndrdbnnrs|The Storm of the Hundred Banners]] goes round the Western Descent into Vedyara and Dunhara. The Tellumel is largely spared, because the storm-chief respects the Kingdom of Amradad's missions to its cities.
+- **In the years before the Breaking.** The Atarzád come off the stone uplands past Mount Shofar. In the Tellumi account the cities receive them as guests and settle them on marginal land at the edge of the belt.
+- **About 619 to 630 AF.** The war the Tellumi call Turem, the Breaking, and the Atarzád call the War of the Twelve Years ([[lore-turembrkng|The Breaking]]). The cities send to Amradad for help in its first years, and no host comes, because the Kingdom is occupied with a disputed succession. Zargandur falls in the second year ([[lore-zargandfall|The Fall of Zargandur]]), Ashkarad in the fifth, Kethramír in the eighth and Shirvan in the eleventh. Most of the Great Temple's archive burns with Shirvan.
+- **About 620 to 629 AF.** The princely houses of the four fallen cities go into exile in the Kingdom of Amradad, one by one, and are received as guests of the throne ([[lore-exilecoming|The Exile Houses Come to Amradad]]).
+- **About 660 AF.** The High Shekhul of Ahurdaen takes up the convening of the exile Council.
+
+Mernagord and Ushtra-ber stay under their own princes. In the generations after the war the Council of the Twelve abolishes the formal bondage that binds the Tellumi survivors of the four cities, and the water-tax falls on Tellumi heads of household alone.
+
 ## Hooks {#hooks}
 
 - **The new channel.** An Atarzád settler family has cut a channel past the last of Mernagord's terraces, and a Tellumi village now drinks from it. The prince wants the tablets that show which water the village drank before; the tribe that holds Shirvan wants the village. Both will pay a party that can find the tablets first.
@@ -138,6 +150,9 @@ In the free oases the economy is the oasis economy it has always been: dates, pa
 - **The last valley.** A caravan for Tantsou has reached Ushtra-ber in late autumn, and its master wants to go on before the snow. The guide he has hired has a feud in the Hvarn villages above the valley.
 
 ## See Also {#see-also}
+
+[[lore-khzrnclndr|The Tellumi Calendar]]
+: the year that opens at the spring equinox
 
 [[affiliation-tribestrzd|Tribes of Atarzád]]
 : Hold the four great cities
@@ -164,5 +179,5 @@ In the free oases the economy is the oasis economy it has always been: dates, pa
 
 [[place-velkunar|Veshkun]]
 
-[[scenario-sprngbfrbnnr|The Spring Before the Banner]]
+[[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}
 : a scenario set here

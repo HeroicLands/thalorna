@@ -3,6 +3,7 @@ shortcode: theldnkhldr
 name: {full: Théldina Khalidra, given: Théldina, clan: Khalidra}
 type: being
 subType: character
+description: "A courtesan of Theradon trained at the Academy of the Silver Veil, a licensed companion of the Tamzir crew who reads people as other artists read music."
 tags: [tamzir-crew, administration]
 data:
   banner: tamzirbnr

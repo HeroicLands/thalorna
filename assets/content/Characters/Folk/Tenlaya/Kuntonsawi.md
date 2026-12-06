@@ -4,7 +4,7 @@ name: {full: Kuntonsawi}
 type: being
 subType: npc
 description: A young contrary of the Cairn band who dreamed of the Thunders in the spring, and who said loudly that this autumn's drive at Thunder Cliff would certainly succeed.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tenlayaclt
   homes: [wehioshtergn]
-  affiliations: {tenlaya: {rank: 2}}
+  affiliations: {tenlaya: {rank: 2, office: kewitaka}}
   gender: male
   species: humanflk
   born: "699.80"
@@ -50,8 +50,48 @@ He is twenty, wiry and very serious, and he finds being a contrary harder than a
 
 What he wants is to learn what the Thunders dreamed him for, and to be freed once he has done it.
 
+## Background
+
+He grew up in the Cairn band among the cairn lanes, restacking stones with the other boys each autumn. He dreamed of the Thunders in the spring and took up the contrary's reversals as the dream required. The band has watched him for omens since.
+
+## Psyche
+
+### Personality
+
+Serious, wiry and worn by a vow that makes every statement its opposite.
+
+### Motivation
+
+He wants to learn what the Thunders dreamed him for, and to be freed once he has done it.
+
+### Strengths
+
+He is the first into any fight, and his word of yes or no is read as an omen.
+
+### Weaknesses
+
+He finds the contrary's life harder than any fight, and he cannot answer a plain question plainly.
+
+## Social
+
+### Companions
+
+The lodges of the Cairn band, where he is watched and kept company.
+
+### Patrons
+
+The Thunders who dreamed him, whose voice is a spring storm.
+
+### Enemies
+
+None is named.
+
+### Affiliations
+
+- **[[affiliation-tenlaya|Grass People]]**: Kuntonsawi is a contrary of the Cairn band who holds no office in council.
+
 ## Plot Hooks
 
 1. **The right way round.** A party that answers Kuntonsawi's yes as a no is the first company in months that has not watched him for omens, and he attaches himself to it.
 2. **First into the fight.** A contrary is the first into any fight. Kuntonsawi follows the party into one it would rather have avoided.
-3. **What the Thunders dreamed.** Kuntonsawi asks the party, backward, to help him learn what the Thunders dreamed him for.
+3. **What the Thunders dreamed.** Kuntonsawi asks the party, backward, to help him learn what the Thunders dreamed him for. Mahintayu and Toshewiwan both read his saying that the drive would certainly succeed, each in their own way, and each asks the party to learn which way round he meant it.

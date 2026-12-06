@@ -4,7 +4,7 @@ name: {full: Aguri Itha'Letu}
 type: being
 subType: npc
 description: "The Halzi'a of the Green Waters, a marshy floodbasin of flax and waterfowl."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -53,3 +53,5 @@ Aguri Itha'Letu is a 44-year-old man who stands 5'8" tall with a light build. He
 # Dossier {#dossier}
 
 Aguri Itha'Letu is the Halzi'a of [[affiliation-selatgadjuml|The Selat of Gadju-Mulu]], the Green Waters, the wettest of the upper selatu. From [[place-gadjumulu|Gadju-Mulu]] he governs a floodbasin where the water stands longer than elsewhere on the river, and he keeps a survey of its channels that he has the villages re-cut every season.
+
+He wants the drained channels re-cut and the flood-basin refilled, and the waterfowl pools kept for his own people.

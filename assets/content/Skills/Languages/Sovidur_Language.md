@@ -6976,6 +6976,29 @@ data:
     - {name: Ghotazkharu Koserur, tongue: gloss, built: [Ghotazkharu, koserur]}
     - {name: Orqazkenod, tongue: sowides, built: [orqaz, kenod]}
     - {name: Orqazkenod Koserur, tongue: gloss, built: [Orqazkenod, koserur]}
+    - {name: Koyozdovaq, tongue: sowides, built: [koyoz, dovaq]}
+    - {name: Koyozdovaq Koserur, tongue: gloss, built: [Koyozdovaq, koserur]}
+    - {name: Jilaqlun, tongue: sowides, built: [jilaq, -lun]}
+    - {name: Vuraqtoliz, tongue: sowides, built: [vuraq, toliz]}
+    - {name: Vuraqtoliz Koserur, tongue: gloss, built: [Vuraqtoliz, koserur]}
+    - {name: Jiboqyemok, tongue: sowides, built: [jiboq, yemok]}
+    - {name: Jiboqyemok Koserur, tongue: gloss, built: [Jiboqyemok, koserur]}
+    - {name: Iqodbiiloq, tongue: sowides, built: [iqod, biiloq]}
+    - {name: Iqodbiiloq Koserur, tongue: gloss, built: [Iqodbiiloq, koserur]}
+    - {name: Soqritjibun, tongue: sowides, built: [soqrit, jibun]}
+    - {name: Soqritjibun Koserur, tongue: gloss, built: [Soqritjibun, koserur]}
+    - {name: Koduyaqnar, tongue: sowides, built: [kodu, yaqnar]}
+    - {name: Koduyaqnar Koserur, tongue: gloss, built: [Koduyaqnar, koserur]}
+    - {name: Numaqyitboq, tongue: sowides, built: [numaq, yitboq]}
+    - {name: Numaqyitboq Koserur, tongue: gloss, built: [Numaqyitboq, koserur]}
+    - {name: Atazghakhiq, tongue: sowides, built: [ataz, ghakhiq]}
+    - {name: Atazghakhiq Koserur, tongue: gloss, built: [Atazghakhiq, koserur]}
+    - {name: Savaghkenod, tongue: sowides, built: [savagh, kenod]}
+    - {name: Savaghkenod Koserur, tongue: gloss, built: [Savaghkenod, koserur]}
+    - {name: Khuvanyemok, tongue: sowides, built: [khuvan, yemok]}
+    - {name: Khuvanyemok Koserur, tongue: gloss, built: [Khuvanyemok, koserur]}
+    - {name: Tijodbeyuk, tongue: sowides, built: [tijod, beyuk]}
+    - {name: Tijodbeyuk Koserur, tongue: gloss, built: [Tijodbeyuk, koserur]}
     - {name: Kodujibun, tongue: sowides, built: [kodu, jibun]}
     - {name: Kodujibun Qibudur, tongue: gloss, built: [Kodujibun, qibudur]}
     - {name: Yovaqbeyuk, tongue: sowides, built: [yovaq, beyuk]}
@@ -7131,6 +7154,18 @@ data:
     - {form: Timan, instead: Ghotazkharu, why: "a Dunhari given name"}
     - {form: Bahrazad, instead: Orqazkenod, why: "a Dunhari given name"}
     - {form: Darush, instead: Koserur, why: "a Dunhari clan name"}
+    - {form: Shirvand Khorzand, instead: Koyozdovaq Koserur, why: "a Dunhari name"}
+    - {form: Razashar Varidan, instead: Vuraqtoliz Koserur, why: "a Dunhari name"}
+    - {form: Kavezhan Mahvaran, instead: Jiboqyemok Koserur, why: "a Dunhari name"}
+    - {form: Ashudar Khavandar, instead: Iqodbiiloq Koserur, why: "a Dunhari name"}
+    - {form: Parvuzhan Sazadar, instead: Soqritjibun Koserur, why: "a Dunhari name"}
+    - {form: Rostadar Tavrud, instead: Koduyaqnar Koserur, why: "a Dunhari name"}
+    - {form: Nersad Barkarin, instead: Numaqyitboq Koserur, why: "a Dunhari name"}
+    - {form: Torvash Kaviran, instead: Atazghakhiq Koserur, why: "a Dunhari name"}
+    - {form: Armanad Gazvan, instead: Khuvanyemok Koserur, why: "a Dunhari name"}
+    - {form: Darizhan Narshad, instead: Savaghkenod Koserur, why: "a Dunhari name"}
+    - {form: Jamaris Parvaran, instead: Tijodbeyuk Koserur, why: "a Dunhari name"}
+    - {form: Fazhina, instead: Jilaqlun, why: "a Dunhari given name"}
     - {form: Shabar, instead: Kodujibun, why: "a Dunhari given name"}
     - {form: Goravan, instead: Qibudur, why: "a Dunhari clan name"}
     - {form: Bazudar, instead: Yovaqbeyuk, why: "a Dunhari given name"}

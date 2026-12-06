@@ -4,7 +4,7 @@ name: {full: Zhambelina Keramakit, en: [Guild Master Zhambelina Keramakit]}
 type: being
 subType: npc
 description: The current head of the Teamsters' Guild, who values Órashkar Naulakit as an unofficial advisor on standards and practices.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Guild Master
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [chrysamar]
   affiliations: {}
   gender: female
   species: humanflk
@@ -42,4 +42,4 @@ Zhambelina Keramakit is a 57-year-old woman who stands 5'10" tall with a light b
 
 # Dossier {#dossier}
 
-Zhambelina Keramakit is the current head of the [Teamsters' Guild]{.name data-type="affiliation/guild"}. She values [[being-orshkrnlkt|Órashkar Naulakit]] as an unofficial advisor on standards and practices and consults him on disputes and policy.
+Zhambelina Keramakit is the current head of the teamsters' guild. She values [[being-orshkrnlkt|Órashkar Naulakit]] as an unofficial advisor on standards and practices and consults him on disputes and policy.

@@ -19,6 +19,10 @@ A week into [[place-thethirst|the Thirst]], on the gravel plains below the first
 
 The ridge shows above the gravel in stretches of a few hundred paces to a day's walk, and between them it runs under the plain, with nothing on the surface to say where it goes. The longest stretch that shows is the one the returners know.
 
+## History {#history}
+
+For a generation the clear stretch of the ridge has been growing shorter. The walkers step over the gray now near both its ends, where they never crossed before, and a camp that once lay safely at its southern end has moved twice toward the middle. The ridge itself looks exactly as it did. The Serpent Awakeners hold that it is the back of the storm-serpent lying asleep under the waste.
+
 ## What It Is Like
 
 Everything in the Thirst is hot at noon, and the Cold Spine is cold: as cold as well water to the hand under the white sky, and no warmer at the end of the day. It is a smooth, even gray, and it gives a little under the palm, and comes back. No blade has marked it and nothing has chipped it. The returners have scratched their names and their counts of days on the stones of the plain beside it for as long as there have been returners, and the scratching stops at the gray.
@@ -32,6 +36,10 @@ For a generation that stretch has been growing shorter. The walkers step over th
 ## What the Awakeners Hold
 
 [[affiliation-tzumaqkalanil|The Serpent Awakeners]] hold that the Cold Spine is the back of [[lore-puqilchaqundty|P'uqil Ch'akun]], the storm-serpent, lying asleep under the waste, and that the walkers keep away from it out of fear of what it will be when it wakes. They take its shortening as the serpent stirring. A few of their devoted go south through the gate each year to sleep one night with their backs against the gray, and come home, if they come home, to be honored in their cells.
+
+## What Is There Now {#present}
+
+The ridge is cold at noon, and the walkers of the plains stand on its north-west side and do not cross it, so parties camp against its south-east face. The stretch where that holds has been growing shorter for a generation, and the walkers step over the gray near both its ends. The gate's priests want the safe stretch paced and knotted afresh, because the last two parties back say the accounts of its length are wrong. [[affiliation-tzumaqkalanil|The Serpent Awakeners]] take its shortening as the serpent stirring.
 
 ## Hooks {#hooks}
 

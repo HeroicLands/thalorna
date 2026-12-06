@@ -4,7 +4,7 @@ name: {full: Great Fire-Temple of Amradad, en: [Great Fire-Temple]}
 type: place
 subType: structure
 description: "The fire-temple of Ahurdaen in the precinct below the palace of Shebarakhend, whose flame is never let out: seat of the High Shekhul, formal head of the Ashaian priesthood, and the place where the Council of the Princes opens every year."
-tags: [temple, religion, observatory, draft]
+tags: [temple, religion, observatory]
 data:
   culture: dunhariclt
   demonym: null
@@ -71,5 +71,5 @@ The temple stands at the heart of the precinct, below the palace and above the g
 [[place-twofirestemple|Temple of Two Fires]]
 : the Kudumel temple whose fire-lineage the envoy has come to read
 
-[[scenario-undrtmplsl|What Passes Under the Seal]]
+[[scenario-undrtmplsl|What Passes Under the Seal]]{.show}
 : a scenario: a whole caravan held under one fire-temple's seal, and a toll dispute at the gate

@@ -23,7 +23,7 @@ data:
       - level: 1
         title: Vowed Paddler
         description: >-
-          A Debt-Bearer of the faith who has vowed a season at the paddle against a debt of blood, and works off the vow in the temple's canoes.
+          One of the faithful who has vowed a season at the paddle against a debt of blood, and works off the vow in the temple's canoes.
       - level: 2
         title: Temple Crewman
         description: >-
@@ -32,21 +32,15 @@ data:
         title: Steersman
         description: >-
           An ordained priest who steers a war canoe by the shore shrines, reads the day called at each dawn, and decides when a canoe must put in to a beach and wait.
-      - level: 4
-        title: Captain of the Canoe
-        description: >-
-          A priest who commands one war canoe, its crew and the cargo it escorts, and enters every cargo it watches in the temple's cords.
-      - level: 5
-        title: Captain of the Storm Fleet
-        description: >-
-          A Ch'alish of the storm god's branch, named by the temple's Ch'alish Tq'an, who commands the fleet and answers for the priesthood's levy on the sea.
     offices:
       Captain of the Storm Fleet: >-
-        Commands the temple's war canoes from the basin under the temple, and presents the account of the sea levy to the temple's Ch'alish Tq'an at each month's close.
+        Commands the temple's war canoes from the basin under the temple, and presents the account of the sea levy to the temple's Ch'alish Tq'an at each month's close. Held by a Steersman.
       Keeper of the Sea Levy: >-
-        Counts every cargo that enters the harbor against the cords, and takes the priesthood's share before it is landed.
+        Counts every cargo that enters the harbor against the cords, and takes the priesthood's share before it is landed. Held by a Steersman.
       Binder of the Coast: >-
-        Speaks the binding of storms over the coast on an opened day before the first voyage of each season.
+        Speaks the binding of storms over the coast on an opened day before the first voyage of each season. Held by a Steersman.
+      Captain of the Canoe: >-
+        A priest who commands one war canoe, its crew and the cargo it escorts, and enters every cargo it watches in the temple's cords. Held by a Steersman.
   seat: tzalamne
   population: {actual: null}
   economy: []
@@ -73,7 +67,7 @@ The shore shrines carry the [[affiliation-chumishlan|Ch'um Ish'lan]]'s slow post
 
 ## Membership {#membership}
 
-The paddlers are mostly **Vowed Paddlers**: faithful of the storm god who have pledged a season at the paddle against a debt of blood, Debt-Bearers in [[affiliation-itsanihierarchy|the Itsani Hierarchy]]'s ladder, and who go home when the season ends with the debt paid. Fishermen's sons vow seasons at the paddle the way inland boys vow pilgrimages. The **Temple Crewmen** are sworn to the temple for life and are the fleet's fighters. The Steersmen and Captains are ordained priests of the storm god's branch, the water-priests and serpent-keepers, and the **Captain of the Storm Fleet** is a Ch'alish of the branch, named by the temple's Ch'alish Tq'an.
+The paddlers are mostly **Vowed Paddlers**: faithful of the storm god who have pledged a season at the paddle against a debt of blood, Water-Marked of [[affiliation-itsanihierarchy|the Itsani Hierarchy]] bound by that vow, and who go home when the season ends with the debt paid. Fishermen's sons vow seasons at the paddle the way inland boys vow pilgrimages. The **Temple Crewmen** are sworn to the temple for life and are the fleet's fighters. The Steersmen and Captains are ordained priests of the storm god's branch, the water-priests and serpent-keepers, and the **Captain of the Storm Fleet** is a Ch'alish of the branch, named by the temple's Ch'alish Tq'an.
 
 The present Captain is [[being-kushiqaptel|K'ushi Q'aptel]], a quiet, heavy-shouldered priest who has steered the coast from end to end and who reads cords better than any Keeper of the Levy the temple has had.
 
@@ -95,6 +89,10 @@ The priesthood takes its share of every cargo that comes into Ts'alam Ne', and t
 - **An escort.** A cargo that pays a gift to the temple may sail with a temple canoe beside it. The canoe watches the cargo for the levy as closely as it guards it.
 - **A season at the paddle.** A party member with a debt of blood to clear may vow a season as a Vowed Paddler.
 - **A hidden cargo.** The Captain of the Storm Fleet pays well for proof of a cargo that came into the harbor without being counted, and pays best for proof of one of the Ne'kalmah's.
+
+## What It Wants Now {#present}
+
+The fleet wants proof of cargoes the levy has missed. [[being-kushiqaptel|K'ushi Q'aptel]], its Captain, reads cords better than any Keeper of the Levy the temple has had, and he pays well for proof of a cargo that came into the harbor without being counted, and best for proof against the fleet of the Ne'kalmah, [[being-chakulish|Ch'akul Ish]]. The two fleets share one harbor and escort different cargoes, and each holds that the other's cords are not the only ones that count its ships. The fleet cannot sail without the shore shrines of [[affiliation-xilanixlan|the Faith of Shilan Ish'lan]], and the road priests who keep them can hold a temple canoe on a beach by calling the day late. The temple's tables open days to the storm god, and the Binder of the Coast speaks the binding of storms before each season's first voyage. [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]] counts the fleet as a rival, so each season's levy is also a measure of the temple against the city.
 
 ## See Also {#see-also}
 

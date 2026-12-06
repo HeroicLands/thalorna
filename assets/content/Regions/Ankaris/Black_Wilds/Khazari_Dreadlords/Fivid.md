@@ -6,7 +6,6 @@ subType: npc
 description: "A Khazár woman of Clan Lummáv, archivist of the council of Nuuvakoldi."
 tags: [gm, draft]
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [scholar]
@@ -64,7 +63,7 @@ She commands her host and, through the Harrowers (_Gazadir_) and the empty ones 
 
 ### Weaknesses
 
-Her command rests on the fragment in her bracelet and ends when it is removed. The white artifact in the Wall, _Malz-bugán_ to the Khazari, nullifies the black on contact, which destroys the undead.
+Her command rests on the shard in her bracelet and ends when it is removed. The white artifact in the Wall, _Malz-bugán_ to the Khazari, nullifies the black on contact, which destroys the undead.
 
 ## Social
 

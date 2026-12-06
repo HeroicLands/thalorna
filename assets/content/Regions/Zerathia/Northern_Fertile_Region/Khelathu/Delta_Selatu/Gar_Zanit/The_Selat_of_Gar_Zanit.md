@@ -53,7 +53,7 @@ data:
       type: town
       fortification: minimal
       stronghold: null
-      holder: "The chief temple of Saq'aru"
+      holder: affiliation-psaqaru
       population: {actual: 2600}
       market: local
       notes: "Estate of the Loom. A weaving estate-town on the estates of the chief temple of Saq'aru, whose looms turn the selat's flax into linen bolts sold up and down the river."
@@ -102,6 +102,10 @@ The flax fields of Gar-Zanit depend on wet ground, and two low floods leave the 
 ## Commerce and Currency {#commerce}
 
 Gar-Zanit uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The local chapter of [[affiliation-garhalzi|Gar-Hálzi]] attached to the chief temple attests the weight-pieces and holds the granary accounts, which means a weaver's bolt of linen and a farmer's sack of grain are measured against the same attested standard. See [[lore-aukhlthcrncy|Au'Khelathu Currency]] for the full system.
+
+## History {#history}
+
+**The Selat of Gar-Zanit** is one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. Its seat, [[place-garzanit|Gar-Zanit]], records the same membership ([[place-garzanit#history|Gar-Zanit's history]]). The delta's recorded events are told in the histories of [[affiliation-selatchathu#history|Chathu]] and [[affiliation-selatkhelaga#history|Khelaga]].
 
 ## See Also {#see-also}
 

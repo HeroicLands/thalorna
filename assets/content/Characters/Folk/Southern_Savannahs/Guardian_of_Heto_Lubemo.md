@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nyalubaclt
   homes: [hetolubemo]
-  affiliations: {ngonzi: {rank: 5, office: Guardian of Heto Lubemo}}
+  affiliations: {ngonzi: {rank: 4, office: Guardian of Heto Lubemo}}
   socialTies: {}
   gender: null
   species: humanflk
@@ -418,5 +418,5 @@ The Guardian serves the Ngonzi paramount, [[being-ndamesongnz|Ndameso nu Ngonzi]
 
 ## Plot Hooks
 
-1. [[scenario-cnvnrspkslst|The Convener Speaks Last]]: the Guardian asks the party whose guest it is.
-2. [[scenario-trnsatsprng|The Turns at the Spring]]: the Guardian asks each arrival at the wall whose guest it is.
+1. [[scenario-cnvnrspkslst|The Convener Speaks Last]]{.show}: the Guardian asks the party whose guest it is.
+2. [[scenario-trnsatsprng|The Turns at the Spring]]{.show}: the Guardian asks each arrival at the wall whose guest it is.

@@ -46,8 +46,8 @@ That Way belonged to a house four and a half centuries gone, and its story is th
 
 The necropolis-guard keep an order as old as the curse: any soul seen seeking the cursed road, for any reason, is killed where they stand, without question or appeal. And still they come—grave-robbers certain that four and a half centuries of dust hide the richest unplundered tomb in the world, scholars who would test the wards, and now and again a cult that would not bind the False Uqa'a but _wake_ him. The sand takes them, and the guard say nothing.
 
-:::secret
-For the GM: Khelafiru was no mere tyrant but one of the great sorcerers of his age, which is why his claim to be Uqa'a in the flesh was not laughed down at once, and his living entombment was less a punishment than a binding. The priests of Uqa'a did not merely kill him; they sealed his death-magic into the tomb with him and warded his whole Way to hold for all time, for the curse is not only shame but a lock. Should the seal ever be broken and the False Uqa'a loosed, he would rise a [[being-tereb|terebu]]—a sorcerer-king with his wits and his death-magic intact—and spread ruin across the empire, famine again and worse. The temple keeps this out of the records, and it is why the warning stela is no idle superstition.
+:::secret {title="What the tomb seals"}
+Khelafiru was no mere tyrant but one of the great sorcerers of his age, which is why his claim to be Uqa'a in the flesh was not laughed down at once, and his living entombment was less a punishment than a binding. The priests of Uqa'a did not merely kill him; they sealed his death-magic into the tomb with him and warded his whole Way to hold for all time, for the curse is not only shame but a lock. Should the seal ever be broken and the False Uqa'a loosed, he would rise a [[being-tereb|terebu]]—a sorcerer-king with his wits and his death-magic intact—and spread ruin across the empire, famine again and worse. The temple keeps this out of the records, and it is why the warning stela is no idle superstition.
 :::
 
 ## Notable Features

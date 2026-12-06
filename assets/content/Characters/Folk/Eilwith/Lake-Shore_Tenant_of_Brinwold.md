@@ -17,16 +17,17 @@ data:
   socialTies: {}
   gender: male
   species: humanflk
-  born: null
+  born: "675.110"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 8"
+  weight: 160 lbs
+  frame: medium
   appearance:
-    eye_color: null
-    hair_color: null
-    skin_color: null
-    complexion: []
+    eye_color: grey
+    hair_color: brown
+    skin_color: fair
+    complexion: [weathered, ruddy]
+    hair_style: short
     extra_features: []
   packFolder: aureldiaaelwyth
   items:
@@ -408,7 +409,7 @@ sohl:
 
 # Appearance {#appearance}
 
-A Lake-Shore Tenant of Brinwold is a weather-reddened upland man in a wool tunic and trousers, with a reed-hook and a knife at his belt and a fish-spear in his boat, who stands on his own shingle as though he owns it.
+A Lake-Shore Tenant of Brinwold is a man of about forty-four, 5'8" and medium build, with weathered, ruddy skin, short brown hair and gray eyes, a weather-reddened upland man in a wool tunic and trousers, with a reed-hook and a knife at his belt and a fish-spear in his boat, who stands on his own shingle as though he owns it.
 
 # Dossier {#dossier}
 
@@ -455,7 +456,7 @@ He takes every cut line for Koldmere's work, and he does not believe a word a Ko
 3. **The levy and the terms.** A tenant whose lord is pressed for men for the Wiindmarch's levy wants witnesses who can say before his lord what the old terms of the shore require of him.
 
 :::secret {title="The other cut lines"}
-Not every cut net on Koldmere's beach is the work of the nest. Brinwold's tenants cut Koldmere's lines on the disputed beds in summer, as Koldmere's cutters cut theirs, and about half the damage on both shores is human. A tenant who has cut lines keeps it from his own lord as well as from Koldmere, and the clean cuts left by [[lore-grukaraelwyth|the Grukar of Eilwìth]] at [[place-reedgill|Reedgill]] cover his. See [[scenario-reedgillnets|Nets from Both Shores]].
+Not every cut net on Koldmere's beach is the work of the nest. Brinwold's tenants cut Koldmere's lines on the disputed beds in summer, as Koldmere's cutters cut theirs, and about half the damage on both shores is human. A tenant who has cut lines keeps it from his own lord as well as from Koldmere, and the clean cuts left by [[lore-grukaraelwyth|the Grukar of Eilwìth]] at [[place-reedgill|Reedgill]] cover his. See [[scenario-reedgillnets|Nets from Both Shores]]{.show}.
 
 **Hook: the marked net.** A tenant who cut Koldmere lines last summer wants the party's evidence from the nest to show only the nest's work, and offers the party a safe landing on his shingle in return for leaving his share out of the account.
 :::

@@ -4,7 +4,7 @@ name: {full: Okharis Adventurer's Guide}
 type: doc
 subType: settingguide
 description: A short player and GM introduction to Okharis—the three temple-cities, the herding clans, the eternal flame and the ways a campaign begins there.
-tags: [draft]
+tags: []
 data: {packFolder: adventurersguides, culture: okharinclt}
 ---
 
@@ -48,11 +48,11 @@ ORDER BY name.full COLLATE NOCASE
 
 ## Ways In
 
-The Oracle's silence has set the realm on edge, and parties enter by whichever door is nearest. Ngalu Rómara wants someone to ride the grazing country and learn which clans are keeping their horsemen at home, and the clans will not answer a Captain's question as they answer a stranger's. Omare Sónkara pays for scouts on the southern frontier, where the rainforest begins and nobody has charted it.
+The Oracle's silence has set the realm on edge, and parties enter by whichever door is nearest. Ngalu Rómara wants someone to ride the grazing country and learn which clans are keeping their horsemen at home, and the clans will not answer a Captain's question as they answer a stranger's. Omare Sónkara pays for scouts on the southern frontier, where the rainforest begins and nobody has charted it. In a ruined temple estate the clans will not graze, a fire gives no light and the cattle that stray near it come out as ash ([[scenario-shuremisadv|The Hearth Without Light]]{.show}).
 
 A clan of the [[affiliation-talumengtrb|Tálumeng Tribe]] hires you to drive its herd to the festival through country where a rival clan claims the grazing. The Khamunda and the Wámbuchi each carry a count to the temple granaries at Zarhanis: Kithma Rembi wants every jar entered at her own count, and Mbika Pánawe will not let this year's raised entry for grain stand. Either will take a witness who is nobody's kin. A merchant swore falsely on the Scales of Kaljekor, the year and a day is nearly out, and his family wants someone to find out what is coming for him; Fúmbari Mákora can say on which day he swore.
 
-The Magara have lost a [Spirit Blade]{.name data-type="weapongear"} to raiders, and Omilo Tárombu, whose horsemen the Khelathi court, wants it found. A shaman of the Shókuma wants an escort into Yanda Zohiring and will not say what she means to ask.
+A Khelathi envoy waits in the outer court of the temple at Zarhanis to ride on to the Magara folds and name a price for their horsemen, and the King, the Captain of the Host and the Magara chieftain each want someone at the fire when he names it ([[scenario-gftmgrflds|A Gift for the Magara Folds]]{.show}). The Magara have lost a [Spirit Blade]{.name data-type="weapongear"} to raiders, and Omilo Tárombu, whose horsemen the Khelathi court, wants it found. A shaman of the Shókuma wants an escort into Yanda Zohiring and will not say what she means to ask.
 
 ## What Is Chanted and Told
 

@@ -4,7 +4,7 @@ name: {full: Hira Wenela}
 type: being
 subType: npc
 description: "The leader at whose fire the bands of the Wenela camp, a woman in a season when the song band has sung every night for a moon."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

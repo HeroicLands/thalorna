@@ -14,8 +14,8 @@ data:
   culture: nyalubaclt
   homes: [ndelushivlg]
   affiliations:
-    ngonzi: {rank: 6, office: Paramount of the Ngonzi}
-    nylbtrblntn: {rank: 7}
+    ngonzi: {rank: 4, office: Paramount of the Ngonzi}
+    nylbtrblntn: {rank: 5, office: Paramount}
     greatlubemo: {rank: 3}
   gender: male
   species: humanflk

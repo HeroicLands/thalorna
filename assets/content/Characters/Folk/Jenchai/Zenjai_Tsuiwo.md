@@ -13,7 +13,7 @@ data:
   lore: []
   culture: jenchaiclt
   homes: [buiwu]
-  affiliations: {zenjaidmn: {rank: 5, office: Dauzhwo}, jenchaiempr: {rank: 7}}
+  affiliations: {zenjaidmn: {rank: 4, office: Dauzhwo}, jenchaiempr: {rank: 7}}
   socialTies: {being-wojaidoja: rival}
   gender: male
   species: humanflk

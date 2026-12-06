@@ -422,6 +422,6 @@ The Warden answers to no tribe and knows the hunters of [[place-lpdkngcrt|the Le
 
 ## Plot Hooks
 
-1. [[scenario-hshcrclslnt|The Hush at the Heart of the Wood]]: the Ash-Warden keeps the line of bells at the rim of the Silent Clearing and meets anyone who comes to cross it.
+1. [[scenario-hshcrclslnt|The Hush at the Heart of the Wood]]{.show}: the Ash-Warden keeps the line of bells at the rim of the Silent Clearing and meets anyone who comes to cross it.
 2. **Oil before the burning.** The Warden's oil runs short before the season's burning, and a party that brings it up from the rivers is shown the safe stones.
 3. **A cord past counting.** The Warden's tally-cord has no room left for knots, and the Warden wants it carried to the Leopard King's Court by someone the Guard will let pass.

@@ -4,7 +4,7 @@ name: {full: Mákrion Nafrines}
 type: being
 subType: npc
 description: "A self-taught astrologer of Thirenae who advises farmers on planting and harvest times and has a local following among common folk."
-tags: [draft, mages]
+tags: [mages]
 data:
   icon: icon-person
   templatePriority: null

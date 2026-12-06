@@ -4,7 +4,7 @@ name: {full: Flurnvir Glarvumak}
 type: being
 subType: npc
 description: "A jeweler of Kraldstead who sets amber and northern silver into small pieces for couriers to carry to either end of the road."
-tags: [draft, guilded, tradesfolk]
+tags: [guilded, tradesfolk]
 data:
   icon: icon-person
   templatePriority: null
@@ -397,7 +397,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Flurnvir Glarvumak is a 31-year-old man who stands 5'6" tall and is of moderate build. He has an oval face with wide-set cheekbones, a lined forehead, and a strong jaw that leads to a broad chin. His hooded green eyes sit beneath straight brows, lending him a guarded gaze. A strong nose and curved lips complete his features. He has light skin. His red hair is pulled back in a warrior's knot.
+Flurnvir Glarvumak is a 30-year-old man who stands 5'6" tall and is of moderate build. He has an oval face with wide-set cheekbones, a lined forehead, and a strong jaw that leads to a broad chin. His hooded green eyes sit beneath straight brows, lending him a guarded gaze. A strong nose and curved lips complete his features. He has light skin. His red hair is pulled back in a warrior's knot.
 
 # Dossier {#dossier}
 

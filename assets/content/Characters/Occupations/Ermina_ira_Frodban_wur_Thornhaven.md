@@ -4,7 +4,7 @@ name: {full: Ermina ira Frodbán wur Thornhaven}
 type: being
 subType: npc
 description: "A fisher and netmaker who works the waters near Thornhaven with her own crew and kin."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
@@ -394,11 +394,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Ermina ira Frodbán wur Thornhaven is a 30-year-old woman who stands 5'11" tall and is slender. She has a broad face with angular cheekbones, a broad forehead, and a square jaw that leads to a strong chin. Her large gray eyes sit beneath prominent brows, lending her an expressive gaze. A straight nose and firm lips complete her features. She has pale skin with a ruddy complexion. Her red hair is woven with small braids.
+Ermina ira Frodbán wur Thornhaven is a 29-year-old woman who stands 5'11" tall and is slender. She has a broad face with angular cheekbones, a broad forehead, and a square jaw that leads to a strong chin. Her large gray eyes sit beneath prominent brows, lending her an expressive gaze. A straight nose and firm lips complete her features. She has pale skin with a ruddy complexion. Her red hair is woven with small braids.
 
 # Dossier {#dossier}
 
-Born in the [[place-vrystwald|Vristwald]] region to a freeman family of [[lore-varokhiclt|Varokhi]] heritage, Ermina came into the world of the fisher through a combination of circumstance and aptitude.
+Ermina is a fisher of [[place-thornhaven|Thornhaven]], a [[lore-varokhiclt|Varokh]] of a free household who took to the water when her father's boat needed another pair of hands.
 
 Ermina grew up near the shore, where she developed a love for the sea. She became a fisher to support her family and enjoys the freedom that comes with being on the water. Ermina is known for her quick thinking and ability to adapt to changing conditions at sea. She is also a skilled netmaker, often mending her own nets and selling spares to other fishers.
 
@@ -406,15 +406,15 @@ Ermina grew up near the shore, where she developed a love for the sea. She becam
 
 ### Personality
 
-Tends to take risks when fishing, sometimes overconfident.
+She takes risks on the water and trusts her own judgment over the weather's.
 
 ### Motivation
 
-Ermina is driven by the desire to master her craft and secure a stable future. The uncertainties of life in fisher work keep her vigilant and adaptable.
+Ermina wants a boat of her own, and a catch that feeds her household through the winter without help from its neighbors.
 
 ### Strengths
 
-Skilled in fishing and netmaking, quick thinker, adaptable.
+She is a fine fisher and netmaker, and she thinks fast when the water turns.
 
 ## Social
 
@@ -428,7 +428,7 @@ Thornhaven households buy her fresh catch, while river traders sometimes take wh
 
 ### Enemies
 
-Few, though some older fishers question her methods.
+Older fishers of Thornhaven think her methods reckless and say so at the landing.
 
 ## Plot Hooks
 

@@ -4,7 +4,7 @@ name: {full: Lin'Zethu elu Au'Khelathu, en: [The Scribes' Guild of Au'Khelathu]}
 type: affiliation
 subType: guild
 description: The chartered body of the empire's scribes, which sets the hands, examines the pupils, and guards the standing of a trade the whole administration rests on
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

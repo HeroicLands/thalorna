@@ -4,7 +4,7 @@ name: {full: Vandarik ira Garskald wur Thornhaven}
 type: being
 subType: npc
 description: "The ostler who keeps Thornhaven's stable for river traders, visiting scouts and the War Chief's riders."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
@@ -397,11 +397,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Vandarik ira Garskald wur Thornhaven is a 21-year-old man who stands 6'1" tall and is of moderate build. He has a long face with wide-set cheekbones, a wide forehead, and an angular jaw that leads to a firm chin. His deep-set brown eyes sit beneath heavy brows, lending him a watchful gaze. A strong nose and firm lips complete his features. He has medium-toned skin with a rough complexion. His blonde hair is long and gathered with a leather thong.
+Vandarik ira Garskald wur Thornhaven is a 20-year-old man who stands 6'1" tall and is of moderate build. He has a long face with wide-set cheekbones, a wide forehead, and an angular jaw that leads to a firm chin. His deep-set brown eyes sit beneath heavy brows, lending him a watchful gaze. A strong nose and firm lips complete his features. He has medium-toned skin with a rough complexion. His blonde hair is long and gathered with a leather thong.
 
 # Dossier {#dossier}
 
-Born in the [[place-vrystwald|Vristwald]] region to a freeman family of [[lore-varokhiclt|Varokhi]] heritage, Vandarik came into the world of the ostler through a combination of circumstance and aptitude.
+Vandarik keeps the horses of a lodging-house at [[place-thornhaven|Thornhaven]], a [[lore-varokhiclt|Varokh]] of a free household who grew up in the stalls.
 
 Vandarik grew up around horses and has always had a natural affinity for caring for them. As an ostler, he manages the stables of a local inn, ensuring that the horses are well-fed, groomed, and ready for travel. Known for his gentle demeanor, Vandarik has a way of calming even the most skittish animals. He takes pride in his work and is respected by both travelers and locals for his expertise in horse care.
 
@@ -409,15 +409,15 @@ Vandarik grew up around horses and has always had a natural affinity for caring 
 
 ### Personality
 
-Can be overly cautious, struggles with conflict.
+He is gentle and cautious, and he backs away from a quarrel even when he is in the right.
 
 ### Motivation
 
-Vandarik is driven by the desire to master his craft and secure a stable future. The uncertainties of life in ostler work keep him vigilant and adaptable.
+Vandarik wants the stables to be his one day, and the horses in them to be the best kept on the frontier.
 
 ### Strengths
 
-Skilled in animal care, patient, hardworking.
+He calms the most skittish horse, and he works from dawn to dark without complaint.
 
 ## Social
 
@@ -431,7 +431,7 @@ Travelers and Thornhaven households pay him for feed, shelter and the care of th
 
 ### Enemies
 
-Few; well-liked among the community.
+He has none; the village likes him.
 
 ## Plot Hooks
 

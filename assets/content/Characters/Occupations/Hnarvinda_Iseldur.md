@@ -4,7 +4,7 @@ name: {full: Hnarvinda Iseldur}
 type: being
 subType: npc
 description: "A woodcutter of Odholm who finds her way through dense forest to the best trees and works beside her brothers."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
@@ -401,7 +401,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Hnarvinda Iseldur is a 34-year-old woman who stands 5'10" tall and is of moderate build. She has an oval face with sharp cheekbones, a wide forehead, and a square jaw that leads to a strong chin. Her bright hazel eyes sit beneath straight brows and give her a lively gaze. She has a broad nose and firm lips. She has pale skin with a pale complexion. Her dark blonde hair is plaited in a single thick braid.
+Hnarvinda Iseldur is a 33-year-old woman who stands 5'10" tall and is of moderate build. She has an oval face with sharp cheekbones, a wide forehead, and a square jaw that leads to a strong chin. Her bright hazel eyes sit beneath straight brows and give her a lively gaze. She has a broad nose and firm lips. She has pale skin with a pale complexion. Her dark blonde hair is plaited in a single thick braid.
 
 # Dossier {#dossier}
 

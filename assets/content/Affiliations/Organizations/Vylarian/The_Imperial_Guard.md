@@ -29,22 +29,16 @@ data:
         description: >-
           Leader of a file of guardsmen and the officer's link to the rank and file.
       - level: 3
-        title: Officer of the Guard
+        title: "Officer of the Guard"
         description: >-
           A junior officer of the guard, standing night watches at the Guard Camp and the palace.
-      - level: 4
-        title: Watch-Captain
-        description: >-
-          An officer commanding one of the watches, whose loyalty can decide a succession.
-      - level: 5
-        title: Thaurusos
-        description: >-
-          Commander of the whole guard, second man in the empire in practice.
     offices:
       Thaurusos: >-
-        Commander of the whole imperial guard, answering to the Orzas alone.
+        Commander of the whole imperial guard, answering to the Orzas alone. Held by an Officer of the Guard.
       Captain of the Palace Detail: >-
-        Commander of the permanent palace detail, who shares the securing of the imperial strongroom.
+        Commander of the permanent palace detail, who shares the securing of the imperial strongroom. Held by an Officer of the Guard.
+      Watch-Captain: >-
+        An officer commanding one of the watches, whose loyalty can decide a succession. Held by an Officer of the Guard.
   seat: thaurzurgalis
   population: {actual: null}
   economy: [affiliation-tarmex]
@@ -116,7 +110,7 @@ The Guard Camp is weighing a donative. Whoever the old Orzas adopts owes the Sor
 A senior officer has stretched the guard's keeping of order into arrests and detentions that belong to the imperial tribunals, and the Orzas lets him. Outside the walls [[affiliation-cleanshlds|the Clean Shields]], three hundred strong on the grain road, are the only armed company within a day of the capital that answers to neither the legions, the Watch nor the guard.
 
 :::secret {title="The watches and the coin"}
-At the officers' supper in the cookshop below the camp, two watches hold to Kolvenas's promise, three lean to the coin and one is waiting. A captain who leaves the supper early goes to a house on the Heights that is no claimant's. Halzoras's coin is [[being-amrzvlds|Amarza Veldis]]'s, lent through her house's chapter at Delalara in his brother-in-law's name, and the Clean Shields are hers too. See [[scenario-prmsndcoin|The Promise and the Coin]].
+At the officers' supper in the cookshop below the camp, two watches hold to Kolvenas's promise, three lean to the coin and one is waiting. A captain who leaves the supper early goes to a house on the Heights that is no claimant's. Halzoras's coin is [[being-amrzvlds|Amarza Veldis]]'s, lent through her house's chapter at Delalara in his brother-in-law's name, and the Clean Shields are hers too. See [[scenario-prmsndcoin|The Promise and the Coin]]{.show}.
 :::
 
 ## Plot Hooks

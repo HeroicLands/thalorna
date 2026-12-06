@@ -4,7 +4,7 @@ name: {full: Amqelina, khel: [amqe]}
 type: being
 subType: npc
 description: "High priestess of Reth'Sa'ar's temple, who holds the archives and decides what may be read from them"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

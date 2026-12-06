@@ -4,7 +4,7 @@ name: {full: Khankhor Gharithos}
 type: being
 subType: npc
 description: "An ostler of Theradon who runs the stable of an inn with long experience of horse breeds and trains younger ostlers."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null

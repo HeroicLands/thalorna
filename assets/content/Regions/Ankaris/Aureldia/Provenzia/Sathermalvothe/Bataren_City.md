@@ -57,7 +57,7 @@ for anyone who would rather they did.
 
 ## Politics {#present}
 
-The grinding has started to draw blood. This year an Élavendren merchant was beaten in the fish market, a Provénzian warehouse burned on the waterfront, and a crown notary who refused to register an Élavendren inheritance was found in the harbor. Each community blames the other, and each incident arrives at exactly the moment the last one was being smoothed over. The crown's officers are more anxious to keep the news from Jalnasdal than to find who is responsible, the Élavendren elders meet behind closed doors, and the young countess [[being-kiramailthor|Kirama Iltoris]], whose house stands in the city and who sits among the Peers at Jalnasdal, wants the notary's death explained before the next sitting. The families coming in from the withering country around [[place-bldfldyharvalen|Yarvalen]] add hungry men to both sides. See [[scenario-slntwrbtrn|The Silent War in Bataren]].
+The grinding has started to draw blood. This year an Élavendren merchant was beaten in the fish market, a Provénzian warehouse burned on the waterfront, and a crown notary who refused to register an Élavendren inheritance was found in the harbor. Each community blames the other, and each incident arrives at exactly the moment the last one was being smoothed over. The crown's officers are more anxious to keep the news from Jalnasdal than to find who is responsible, the Élavendren elders meet behind closed doors, and the young countess [[being-kiramailthor|Kirama Iltoris]], whose house stands in the city and who sits among the Peers at Jalnasdal, wants the notary's death explained before the next sitting. The families coming in from the withering country around [[place-bldfldyharvalen|Yarvalen]] add hungry men to both sides. See [[scenario-slntwrbtrn|The Silent War in Bataren]]{.show}.
 
 ## History {#history}
 
@@ -68,6 +68,6 @@ The Nordheim fleets came into the gulf from 519 to 530 AF ([[lore-southrnfleets|
 ## See Also {#see-also}
 
 - [[place-batarengulf|Gulf of Bataren]] · [[place-elavendre|Élavendre]] · [[place-darvenaroad|The Darvena Road]]
-- [[lore-elavendrnppl|Élavendren People]] · [[scenario-slntwrbtrn|The Silent War in Bataren]]
-- [[scenario-ghstshpsglfbtrn|The Ghost Ships of the Gulf of Bataren]] · [[scenario-crsyhrvlnhng|The Curse of Yarvalen Henge]]
-- [[scenario-lstrlcmnvrby|The Lost Relic of Ménavar Abbey]] · [[scenario-crsmnthydrvn|The Curse of Mount Hidraven]]
+- [[lore-elavendrnppl|Élavendren People]] · [[scenario-slntwrbtrn|The Silent War in Bataren]]{.show}
+- [[scenario-ghstshpsglfbtrn|The Ghost Ships of the Gulf of Bataren]]{.show} · [[scenario-crsyhrvlnhng|The Curse of Yarvalen Henge]]{.show}
+- [[scenario-lstrlcmnvrby|The Lost Relic of Ménavar Abbey]]{.show} · [[scenario-crsmnthydrvn|The Curse of Mount Hidraven]]{.show}

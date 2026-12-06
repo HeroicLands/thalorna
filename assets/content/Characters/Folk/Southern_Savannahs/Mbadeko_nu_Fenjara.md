@@ -14,7 +14,7 @@ data:
   culture: nyalubaclt
   homes: [fenjaravlg]
   affiliations:
-    fenjara: {rank: 6, office: Chieftain}
+    fenjara: {rank: 5, office: Chieftain}
     nylbtrblntn: {rank: 5}
     nyalbleop: {rank: 1}
   gender: male

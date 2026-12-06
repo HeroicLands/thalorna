@@ -4,7 +4,7 @@ name: {full: Birches, oset: [kaniestraten]}
 type: place
 subType: settlement
 description: "Birches, a Birch People village on the last edge of the forest, which trades with the Grass People every summer, is raided by them some springs, and sends the Grove's best speaker to the Red Quarry."
-tags: [town, draft]
+tags: [town]
 data:
   culture: osetakonaclt
   demonym: null
@@ -12,6 +12,7 @@ data:
   parents: [kahnionrgn]
   population: {actual: 1000}
   type: town
+  fortification: palisade
   market: local
   government: osetakona
   packFolder: osetakona
@@ -40,7 +41,7 @@ Skahniotiaro goes to the Red Quarry each summer as one of the Grove's delegates,
 
 The Grass People raid Birches in some springs, when a band's young men want war names, and trade at the ring in the same summer. The village has learned to live with both. In a raid year the women work the fields with the men posted at the edge of the grass, the palisade gates are shut at dusk, and the summer's trading goes on as if nothing had happened, because both sides need it.
 
-## What the Village Argues About
+## The Present {#present}
 
 The village argues about Skahniotiaro, in the way the Grove argues about adopted men. The last raid, two springs ago, came from his birth band, and two of the village's young men died. He carried the pipe to the band that summer and brought home a truce and two of their sons as hostages, raised in the village as Elk kin. Half the village calls it the best answer anyone could have given. The other half asks why the raid came from his band, and why the truce was so easy to get. Kaniestrakerens has heard both, and has not taken his copper.
 

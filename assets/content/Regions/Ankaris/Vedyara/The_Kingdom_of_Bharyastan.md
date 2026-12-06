@@ -21,7 +21,8 @@ data:
           A Bihra—an outcaste, one outside the order—is put out of every order of the Maharava's kingdom, barred from the temples and owed no protection.
       - level: 1
         title: Bonded Servant
-        description: Bound by debt or birth to a household, owing labor and lacking the standing to hold land.
+        description: >-
+          Bound by debt or birth to a household, owing labor and lacking the standing to hold land.
       - level: 2
         title: Karmija
         description: >-
@@ -32,32 +33,37 @@ data:
           Born to the productive tarona—merchants, herders and landholders, whose wealth sustains the court and its temples.
       - level: 4
         title: Sentija
-        description: Born to the warrior tarona, bearing arms by right and owing service in the Maharava's host.
+        description: >-
+          Born to the warrior tarona, bearing arms by right and owing service in the Maharava's host.
       - level: 5
         title: Ritrija
         description: >-
           Born to the priestly tarona, keeper of rite and learning, without whose sanction no royal act is complete.
       - level: 6
-        title: Samonta
-        description: A clan-chieftain holding land of the Maharava and sitting on the martial council.
-      - level: 8
         title: Maharava
         description: >-
           The great king himself, in whom the martial council and the priestly court alike find their sanction.
     offices:
-      Maharava: The great king, ruling by descent and confirmed by the rites the Varnuka ushtakas perform.
-      Rojni: The chief queen, holding her own revenues, household and voice at court.
-      Yuvarava: The designated heir, commonly given a province to govern as his apprenticeship.
-      Montrin: Minister of the crown, one of the small council through which the kingdom is actually run.
-      Purohata: Royal chaplain, who performs the rites on which the king's legitimacy rests.
-      Rajagorva: The king's own teacher and spiritual authority, whose counsel outweighs any minister's.
-      Senapavi: Commander of the host, holding the martial council's confidence as well as the king's.
-      Dandanayeka: Magistrate and keeper of the king's justice within a district.
-      Koshadyoksha: Superintendent of the treasury, answerable for revenue, stores and the mint.
+      Yuvarava: >-
+        The designated heir, commonly given a province to govern as his apprenticeship. Held by a Sentija of the royal line.
+      Montrin: >-
+        Minister of the crown, one of the small council through which the kingdom is actually run. Held by a Ritrija or a Sentija.
+      Purohata: >-
+        Royal chaplain, who performs the rites on which the king's legitimacy rests. Held by a Ritrija.
+      Rajagorva: >-
+        The king's own teacher and spiritual authority, whose counsel outweighs any minister's. Held by a Ritrija.
+      Senapavi: >-
+        Commander of the host, holding the martial council's confidence as well as the king's. Held by a Sentija.
+      Dandanayeka: >-
+        Magistrate and keeper of the king's justice within a district. Held by a Sentija or a Ritrija.
+      Koshadyoksha: >-
+        Superintendent of the treasury, answerable for revenue, stores and the mint. Held by a Danhija or a Ritrija.
       Samonta: >-
-        A chieftain holding land of the king in return for service, and the kingdom's chief source of both strength and rebellion.
-      Dutsa: Envoy to a foreign court, whose person is protected by custom on both sides of the frontier.
-      Ganoka: Court astrologer, fixing the auspicious hour for campaigns, marriages and coronations.
+        A chieftain holding land of the king in return for service, and the kingdom's chief source of both strength and rebellion. Held by a Sentija.
+      Dutsa: >-
+        Envoy to a foreign court, whose person is protected by custom on both sides of the frontier. Held by a Ritrija or a Sentija.
+      Ganoka: >-
+        Court astrologer, fixing the auspicious hour for campaigns, marriages and coronations. Held by a Ritrija.
   seat: bharyastan2
   population: {actual: 120000}
   territorial_population: {actual: 120000}
@@ -93,6 +99,20 @@ The Maharava rules with a martial council of the eight valley **Samontas** and a
 
 Succession is hereditary and is confirmed by the council, as it is in the larger kingdoms. The kingdom has changed hands by acclamation twice in four hundred years and by inheritance every other time. One of the two followed [[lore-hghlndwar|the Highland War]], when the council passed over an heir who had not ridden to [[place-sharamukha|Sharamukha]].
 
+## Current Situation {#present}
+
+The treaty is renewed at every succession, and the next succession is near. The Maharava [[being-pritivita|Pritivita]] is old, and his heir, the **Yuvarava** [[being-kritakana|Kritakana]], has never ridden the tribute road. The martial council has passed over an heir once before for staying home, so the Yuvarava means to ride this spring's escort and be seen come back with its respect.
+
+The tribute is in question. Sunarsha Bhimarna has said at a fire that the tribute must rise or the treaty lapse, and there are buyers for four hundred horse on the plain and in Chendrapur; Suvargeri's convening priest wants to know whether he has written to any of them. The escort that carries the gold up each spring split at a washed-out ford two springs ago, and a mule and its load went missing from the Suvargeri bank. That loss is argued before each renewal. The Assembly of the Compact raises the gold's passage outside the Gold Constitution's reach and does not raise it twice in a decade.
+
+The eight Samontas hold the kingdom's weight, and the ones with estates on the plain below the highland are the men both courts send for.
+
+## History {#history}
+
+The kingdom's founding event is the last gold raid. About 80 BF raiders from a neighboring hill kingdom took a month's gold off Suvargeri's weighing-station and carried it down toward the gorges, along the road that runs past Bharyastan. Its king, Dursabira, had four hundred horse and a district that grew barley and walnuts. He rode the raiders down in a gorge, killed most of them, and brought the gold back to the weighing-station, where it weighed to the grain. At the next new moon he and Suvargeri's sabhra swore the treaty both sides still keep ([[lore-lastgldrd|the Last Gold Raid]]).
+
+About 415 the treaty was called again when the mountain kingdom of Daunapur marched on Suvargeri. Bharyastan's four hundred horse rode with the Danurkot graduates to the gorge-mouth of Sharamukha and stopped the host ([[lore-hghlndwar|the Highland War]]). The palace was fortified that year, and an heir who had not ridden to Sharamukha was passed over by the council at the next succession, one of the kingdom's two acclamations in four hundred years.
+
 ## Relations
 
 Suvargeri is the whole of the kingdom's foreign relations and rather more than half of its revenue. Beyond it, Bharyastan deals with the river janpodas as a neighbor and with [[affiliation-chendrapur|Chendrapur]] as a customer for the little iron and the walnut timber it sells. It holds no seat at the great pilgrimage assembly and does not ask for one.
@@ -109,7 +129,7 @@ A person placed outside the tarona, by transgression or by birth, is excluded fr
 
 - **The mule in the stream.** [[being-vrnntklnt|Vrinnati Kalanat]] wants to know who moved a pack-mule and its load away from the Suvargeri bank two springs ago, the night the tribute escort split at a washed-out ford. She asks the party to ride this spring's escort and find out before the treaty's renewal is argued.
 - **Said at a fire.** [[being-snrshbhmrn|Sunarsha Bhimarna]] has said that the tribute must rise or the treaty lapse, and there are buyers for four hundred horse on the plain and in Chendrapur. Suvargeri's convening priest asks the party to learn whether he has written to any of them.
-- **The heir who has not ridden.** The Maharava is old, and his heir, the **Yuvarava** Kritakana, has never ridden the tribute road. The council has passed over an heir once before for staying home. Kritakana asks the party to ride the road with him this spring and see him come back with the escort's respect.
+- **The heir who has not ridden.** The Maharava is old, and his heir, the **Yuvarava** [[being-kritakana|Kritakana]], has never ridden the tribute road. The council has passed over an heir once before for staying home. Kritakana asks the party to ride the road with him this spring and see him come back with the escort's respect.
 
 ## See Also
 

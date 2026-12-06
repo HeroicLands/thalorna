@@ -4,7 +4,7 @@ name: {full: Métrimos Thálimides}
 type: being
 subType: npc
 description: "A veteran yeoman of the Kalidria militia who trains younger yeomen in melee and defense for a patron family of the town."
-tags: [draft, soldiery]
+tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null

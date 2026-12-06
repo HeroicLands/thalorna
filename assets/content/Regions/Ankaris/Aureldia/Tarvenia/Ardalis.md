@@ -69,5 +69,5 @@ The same lowland money is pressing on the iron. The merchants of [[affiliation-k
 - [[place-lezkora|Lezkora]]—the High King's city at the top of the road
 - [[affiliation-kngdmstrth|Kingdom of Asturath]]—the kingdom that holds the iron hill
 - [[affiliation-sacredforge|The Sacred Forge]]—the faith whose fire lights the forges
-- [[scenario-trmsnwrtng|The Terms in Writing]]—a scenario: the terms of the crown copied fair and carried to Lezkora
-- [[scenario-whlhrthbrns|While the Hearth Burns]]—the campaign frame: the season before the next High King is elected
+- [[scenario-trmsnwrtng|The Terms in Writing]]{.show}—a scenario: the terms of the crown copied fair and carried to Lezkora
+- [[scenario-whlhrthbrns|While the Hearth Burns]]{.show}—the campaign frame: the season before the next High King is elected

@@ -4,7 +4,7 @@ name: {full: The Great Brightness, nyal: [shorinya ndafo]}
 type: lore
 subType: deity
 description: "The Great Brightness of the Nyáluba—the diffuse source from which every spirit came and to which all return, named and never addressed."
-tags: [draft, nyaluba]
+tags: [nyaluba]
 data: {packFolder: deitiesnyaluba, culture: nyalubaclt}
 ---
 

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: sowidesclt
   homes: [hskrrgn]
-  affiliations: {ksrrtrb: {rank: 5, office: Dovaq}}
+  affiliations: {ksrrtrb: {rank: 4, office: Dovaq}}
   socialTies:
     being-khilodlunbii: acquaintance
     affiliation-tghsvrnksrr: dependent
@@ -52,7 +52,7 @@ He has held a three-well tribe together for twenty-two years by patience: by mar
 
 **The dovaq.** The elders chose him at forty-nine, over a fiercer cousin, because the tribe had just lost a well to a feud and needed a man who would not lose another. It has not lost one since.
 
-**The present.** He has given the war captain of [[affiliation-tghsvrnksrr|the Tigh'Savaran]], [Orqazkenod Koserur]{.name data-type="being/npc"}, leave to act as he sees fit for one season to bring the captives home. He has also opened talks with the Jobizur about a protection that would end the Koserur's independence in all but name. He is leaning toward the second, and the warband toward the first.
+**The present.** He has given the war captain of [[affiliation-tghsvrnksrr|the Tigh'Savaran]], [[being-orqazkenodksrr|Orqazkenod Koserur]], leave to act as he sees fit for one season to bring the captives home. He has also opened talks with the Jobizur about a protection that would end the Koserur's independence in all but name. He is leaning toward the second, and the warband toward the first.
 
 ## Psyche
 

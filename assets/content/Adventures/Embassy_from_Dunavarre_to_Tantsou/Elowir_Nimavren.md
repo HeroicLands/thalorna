@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Elowir Nimavren is a 26-year-old man who stands 5'7" tall and is of light build. He has fair, freckled skin, auburn hair worn to the shoulder and tied back for work, and grey eyes, and he stands slightly stooped, as though the writing desk has shaped him. He has ink on his fingers and a satchel of rolled documents and sealing wax at his hip, and he dresses in dull, serviceable cloth.
+Elowir Nimavren is a 26-year-old man who stands 5'7" tall and is of light build. He has fair, freckled skin, auburn hair worn to the shoulder and tied back for work, and gray eyes, and he stands slightly stooped, as though the writing desk has shaped him. He has ink on his fingers and a satchel of rolled documents and sealing wax at his hip, and he dresses in dull, serviceable cloth.
 
 # Dossier {#dossier}
 
@@ -86,8 +86,8 @@ None.
 
 ## Plot Hooks
 
-1. **The register.** At [[place-zhowen|Zhowen]], Elowir's register of correspondence records the chancellery's lodging order, the day it came and the member to whom he passed it to read. A party that asks for the register gets it, with his exact account of every entry ([[scenario-flngnwrgn|A Filing in the New Reign]]).
-2. **The calendar.** A party back from [[place-ukuaraelwen|Úkua-Araelwen]] can set its own count of days beside the dates in Elowir's register. He wants the difference entered in the embassy's records in the party's own words ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]).
+1. **The register.** At [[place-zhowen|Zhowen]], Elowir's register of correspondence records the chancellery's lodging order, the day it came and the member to whom he passed it to read. A party that asks for the register gets it, with his exact account of every entry ([[scenario-flngnwrgn|A Filing in the New Reign]]{.show}).
+2. **The calendar.** A party back from [[place-ukuaraelwen|Úkua-Araelwen]] can set its own count of days beside the dates in Elowir's register. He wants the difference entered in the embassy's records in the party's own words ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}).
 
 :::secret {title="What the Game Master knows"}
 Elowir and Loris Taravel are lovers, against the moral teaching of the [[affiliation-ardavon|Faith of Árdavon]], and Elowir is deeply in love. He does not know that Loris is a Vilérian agent who uses his access to the correspondence and regards him as a pawn. Exposure would ruin them both. The secret leaves Elowir open to blackmail.

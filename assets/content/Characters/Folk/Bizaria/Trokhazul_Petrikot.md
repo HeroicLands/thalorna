@@ -4,7 +4,7 @@ name: {full: Trokhazul Petrikot, en: [Father Trokhazul Petrikot]}
 type: being
 subType: npc
 description: The head priest, who shares Kumetara Pissakit's conservation philosophy.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Head Priest
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [karvashion2]
   affiliations: {}
   gender: male
   species: humanflk

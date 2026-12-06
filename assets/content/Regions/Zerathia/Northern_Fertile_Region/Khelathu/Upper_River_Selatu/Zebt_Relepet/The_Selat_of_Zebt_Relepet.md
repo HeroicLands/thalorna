@@ -94,6 +94,10 @@ Zebt-Relepet is a workmanlike mortuary selat of cavern-tombs and natron, and the
 
 Zebt-Relepet uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The [[affiliation-garhalzi|Gar-Hálzi]] chapter at the chief temple attests the weight-pieces and holds the granary accounts, and the natron that dries the dead is sold by weight like anything else. See [[lore-aukhlthcrncy|Au'Khelathu Currency]] for the full system.
 
+## History {#history}
+
+**The Selat of Zebt-Relepet** is one of [[affiliation-upperrivrslt|the Upper River Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. Its seat, [[place-zebtrelepet|Zebt-Relepet]], records the same membership ([[place-zebtrelepet#history|Zebt-Relepet's history]]). The histories of [[place-lenennezut|Lenen-Nezut]] ([[affiliation-selatlennnzt#history|its selat]]) and [[place-iqeru|Iqeru]] ([[affiliation-selatiqeru#history|its selat]]) hold the upriver throne and its war with Galezkara.
+
 ## See Also {#see-also}
 
 [[affiliation-upperrivrslt|The Upper River Selatu]]

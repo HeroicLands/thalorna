@@ -4,7 +4,7 @@ name: {full: The Key Above the Dye Vats}
 type: scenario
 subType: adventure
 description: Water-carts wait outside a locked village spring-house, while the shore asks who owns the water and the city asks who has authority to refuse it.
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [calypsashore, calypsacity]

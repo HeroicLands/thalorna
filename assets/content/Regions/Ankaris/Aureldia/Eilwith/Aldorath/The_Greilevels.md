@@ -46,4 +46,4 @@ Ships are being lost on the bar below [[place-greywater|Greiwater]] in weather t
 
 - [[affiliation-kngdmldrth|Kingdom of Aldorath]] · [[place-greywater|Greiwater]]
 - [[place-threnhallow|Threnhallow]]—the drowned house of the Silent Judge at the Levels' seaward edge
-- [[scenario-bellsgreylvl|The Bells Beneath the Greilevels]]—a scenario set at Threnhallow
+- [[scenario-bellsgreylvl|The Bells Beneath the Greilevels]]{.show}—a scenario set at Threnhallow

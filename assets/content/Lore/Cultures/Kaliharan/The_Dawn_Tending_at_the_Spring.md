@@ -4,7 +4,7 @@ name: {full: The Dawn Tending at the Spring}
 type: lore
 subType: literature
 description: "The sequence a kaan-vaar of Mirthaan says over the spring-stone of a terrace village in the hour before sunrise, every morning in every weather: the round of the stone, the hand on each named place, the old words whose sense the custodians hold and the words whose sense nobody holds, the lines said of the water whatever the water is doing, and the closing the village hears once, at a Last Tending."
-tags: [draft, kalihara]
+tags: [kalihara]
 data:
   culture: kaliharanclt
   packFolder: settinglore

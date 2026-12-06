@@ -31,7 +31,7 @@ on the eastern side of [[place-eilwith|Eilwìth]], at the south-eastern tip of [
 
 ## Arriving {#arriving}
 
-The river leaves the lake at Dunmere and runs down the [[place-aldorvale|Aldorvale]] to [[place-ashford|Ashford]] at its crossing. [[place-crownroad|The Crown Road]] starts at a ford below the last foresters' lodge and runs south under the oaks of [[place-thornwold|the Thornwold]] toward [[place-hallowwood|Seirasto]]. North of the city the lake shore is farm and mill country, and in the autumn the [[affiliation-durrask|Durrask]] raiders under [[being-kadrum|Kadrum]] burned a mill on it a morning's ride from the walls and drove off the plough-oxen of three manors.
+The river leaves the lake at Dunmere and runs down the [[place-aldorvale|Aldorvale]] to [[place-ashford|Ashford]] at its crossing. [[place-crownroad|The Crown Road]] starts at a ford below the last foresters' lodge and runs south under the oaks of [[place-thornwold|the Thornwold]] toward [[place-hallowwood|Seirasto]]. North of the city the lake shore is farm and mill country, and in the autumn the [[affiliation-durrask|Durrask]] raiders under [[being-kadrum|Kadrum]] burned a mill on it a morning's ride from the walls and drove off the plow-oxen of three manors.
 
 ## History {#history}
 
@@ -84,4 +84,4 @@ The cathedral below the castle is dedicated to the Aureldian Pantheon. The court
 ## See Also {#see-also}
 
 - [[affiliation-kngdmldrth|Kingdom of Aldorath]] · [[place-eilwith|Eilwìth]] · [[place-eilissa|Lake Eilìssa]] · [[place-kingsholow|Kingshollow]]
-- [[scenario-lampswenlorne|Pale Lamps on the Crown Road]]
+- [[scenario-lampswenlorne|Pale Lamps on the Crown Road]]{.show}

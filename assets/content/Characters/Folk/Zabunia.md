@@ -4,7 +4,7 @@ name: {full: Zabunia}
 type: being
 subType: npc
 description: "A rival actress who has begun offering generous patronage and connections to elite audiences, and expects them returned"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

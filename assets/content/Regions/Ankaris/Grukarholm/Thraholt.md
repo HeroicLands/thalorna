@@ -6,11 +6,10 @@ subType: site
 description: "The young Grukar nest budding at the edge of the Grimak thicket in Skathwald's marsh, a day's walk east of Mahnreth, where the Skathwald villages burned the last nest."
 tags: [site, marsh, forest]
 data:
-  pack: gm-journals
   demonym: null
   lore: [grukarfolk, grimakburning]
   parents: [skathwald, grkrhlmrgn]
-  population: {actual: null}
+  population: {actual: 40}
   packFolder: grukarholm
 ---
 

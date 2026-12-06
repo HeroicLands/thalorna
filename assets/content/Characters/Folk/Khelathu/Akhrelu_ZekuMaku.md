@@ -4,7 +4,7 @@ name: {full: Akhrelu Zeku'Maku}
 type: being
 subType: npc
 description: "The Halzi'a of the delta apex, who keeps the old shrines and reads the river's division as the first sign of the flood."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -53,3 +53,5 @@ Akhrelu Zeku'Maku is a 52-year-old man who stands 5'10" tall with a medium build
 # Dossier {#dossier}
 
 Akhrelu Zeku'Maku is the Halzi'a of [[affiliation-selatkhelaga|The Selat of Khelaga]], the delta apex where the river first divides. From [[place-khelaga|Khelaga]] he keeps the old shrines and the customs-stations on both branches, and he reads the river's division at the apex as the first sign of what the flood will bring.
+
+He wants the river's division at the apex read early and the barges at the fork kept moving, so that his customs keep coming.

@@ -7,7 +7,7 @@ description: The largest and emptiest country of Ankaris—desert and dry grassl
 tags: [region]
 data:
   demonym: null
-  lore: [humanflk]
+  lore: [humanflk, swdsclndr]
   parents: [ankrscntnnt]
   borders:
     - {to: velanthrgn, bearing: W}
@@ -16,11 +16,13 @@ data:
     - {to: tantsouregin, bearing: E}
     - {to: byzariargn, bearing: W}
     - {to: amradadrgn, bearing: SW}
+    - {to: heladrgn, bearing: W}
   routes:
     - {to: meghadvar, bearing: S, mode: land, days: 30}
     - {to: gudesroad, bearing: S, mode: land, days: 45}
     - {to: suryadvar, bearing: S, mode: land, days: 30}
     - {to: tamradvar, bearing: S, mode: land, days: 30}
+    - {to: amradadrgn, bearing: SW, mode: land, days: 10, terrain: [desert, road]}
   population: {actual: 3000000}
   packFolder: khazryndesert
   government: null
@@ -72,7 +74,7 @@ The tribes are hostile to outsiders as a rule and sell exceptions to the rule. A
 
 ## The Tellumel
 
-At the foot of the mountains, in the strip where the snowmelt reaches, lives a civilization older than any tribe's memory and unlike them in everything. The Tellumi came down out of the Grazian Mountains by [[place-wstrndscnt|the Western Descent]], founded seven walled cities at the great springs, and kept two thousand years of records on baked clay. They worship all the gods of the [[affiliation-ashanpnthn|Ashaian Pantheon]], and three generations ago the [[affiliation-tribestrzd|Atarzád]], twelve tribes with a single god, took four of their greatest cities. See [[place-swoasisbelt|Tellumel]], the [[affiliation-khzrncnfdrtn|Tellumi Confederation]] and the [[affiliation-tribestrzd|Tribes of Atarzád]] for the full account.
+At the foot of the mountains, in the strip where the snowmelt reaches, lives a civilization older than any tribe's memory and unlike them in everything. The Tellumi lineages came down out of the Grazian Mountains to the great springs, by the labyrinth of [[place-vurdil|Vurdish]] as the old houses tell it or by [[place-wstrndscnt|the Western Descent]] as the houses of the west tell it, founded seven walled cities there, and kept two thousand years of records on baked clay. They worship all the gods of the [[affiliation-ashanpnthn|Ashaian Pantheon]], and three generations ago the [[affiliation-tribestrzd|Atarzád]], twelve tribes with a single god, took four of their greatest cities. See [[place-swoasisbelt|Tellumel]], the [[affiliation-khzrncnfdrtn|Tellumi Confederation]] and the [[affiliation-tribestrzd|Tribes of Atarzád]] for the full account.
 
 Outsiders who hear "the Khazrin" often picture this corner. It holds most of the region's people, and it has almost nothing to do with the tribes of the waste, who regard it as foreign and raid its outer gardens when they dare. The nomads camped two days' ride to the north are less like the Tellumi than the [[affiliation-kngdmmrdd|Kingdom of Amradad]] is.
 
@@ -88,7 +90,7 @@ Living creatures gather where water is. [[being-gntcmlsp|Giant camel spiders]] c
 
 The northern third of the region is not desert. [[place-gwtkrrgn|Ghotaqor]] is the same cold forest that covers upper Velanthia, all of [[place-targud|Targud]] and much of [[place-malagna|Malagna]]: taiga, bog and frozen river, with a few thousand hunters scattered over a land the size of a kingdom. Some hunters take seals along the icy coast; others follow deer inland. They have no leaders to speak of and no part in the road. Hunters tell of walls and passages in the forest that no one of theirs cut, and some travelers call them halls of the [[lore-khazariclt|Khazari]]; no one has been far enough in to say.
 
-Along the south the Grazian Mountains stand as a wall of year-round glaciers and enormous peaks, with six crossings in two thousand miles and the Tellumi cities below them. The range is old ground for ruins and labyrinths, and the Tellumi trace their ancestry to peaks above its north face. Its passes lead into Vedyara; the road across the Khazrin does not use them.
+Along the south the Grazian Mountains stand as a wall of year-round glaciers and enormous peaks, with six crossings in two thousand miles and the Tellumi cities below them. The range is old ground for ruins and labyrinths, and the Tellumi trace their ancestry to seven named peaks of its north face, from [[place-vursettnhr|Vursettenhur]] above the Western Descent to [[place-yermimtnhr|Yermimtenhur]] under the Eastern Reach. In the high valleys under the wind peak live the [[affiliation-tenhurmi|Tenhurmi]], a small herding people who name the same peaks and say they are the lineages that stayed. The range's passes lead into Vedyara; the road across the Khazrin does not use them.
 
 ## Religion
 
@@ -133,9 +135,29 @@ To the **east** lie the passes to Tantsou, where the tribes of Idvaqor sell the 
 
 To the **northwest**, beyond Velanthia, lies [[place-vrystwald|Vristwald]], nearly a thousand miles off. Contact is sparse, since the [[lore-varokhiclt|Varokhi]] forest tribes have little use for open steppe, but the few routes across Velanthia carry a trickle of furs, amber and Khazrin silver, with horses going the other way. The hunters of Ghotaqor and the northeastern Varokhi keep the only continuous contact between the two.
 
+## History {#history}
+
+The Khazrin's past comes in layers, and the oldest have no names. The tribes keep wells, feuds and a count of years from the last union to rise. The Tellumi keep tablets, most of them burned or scattered since the Breaking. The settled lands on the region's edges keep the rest.
+
+- **About 2600 BF.** A people with no name for themselves farm the shores of a great lake in the heart of the region, cut canals and dig stair-wells far below the water. The lake fails over some five centuries, from about 2200 BF to about 1700 BF, and the people fall with it ([[lore-basinbldrs|The Basin Builders]]).
+- **About 2300 BF.** The first Tellumi come down from the Grazian Mountains to the great springs of the belt, one lineage after another, and in time build the seven cities ([[lore-comingdown|The Coming Down]]).
+- **About 1000 BF.** [[lore-towercities|The Tower League]], a chain of caravan cities lit by towers, rises along the first road across the waste and digs the deep wells the road still drinks from.
+- **158 BF.** A great host from the steppe crosses the eastern passes of Hellád and dies on the spring-forts of the foothills ([[lore-heladwells|The Battle of the Wells]]).
+- **About 190 BF.** The steppe is forced together for the first time. [[lore-frstorqwnq|The First Orghunoq]] demands tribute of the league, kills Jilaq when it refuses, and ends the league. The wells pass to the tribes, and the steppe's count of years begins ([[lore-swdsclndr|The Sovidur Reckoning]]).
+- **About 312 to 315 AF.** The orghun who raises the second great union kills the last tribe that refuses his banner at the Green Oasis ([[lore-wemaqbattle|The Battle of Vomek]]). [[lore-hndrdbnnrs|The Storm of the Hundred Banners]] goes round the western end of the Grazian wall, overruns Vedyara's northwestern march, crosses Dunhara to the walls of Amradad and breaks up on its orghun's death.
+- **About 548 AF.** [[lore-thrdorqwnq|The Third Orghunoq]] kills everyone in Qiimod in the week of the autumn market and overruns the eastern fringe of Velanthia. The tribes hold that it is the last union to rise and expect a fourth.
+- **About 619 to 630 AF.** The Atarzád take four of the seven Tellumi cities in the war the Tellumi call the Breaking ([[lore-turembrkng|The Breaking]]), and the Tellumi princely houses of those cities go into exile in Amradad ([[lore-exilecoming|The Exile Houses Come to Amradad]]).
+
+The Vilérian Empire at its height holds a handful of forts on the western margin. The Kingdom of Amradad and Tantsou deal with the region from its edges.
+
+Each region's own history is in its note: [[place-gwtkrrgn|Ghotaqor]], [[place-wlqtrrgn|Volketor]], [[place-hskrrgn|Ghoshiqor]], [[place-dkrqrrgn|Diqraqor]], [[place-idwkrrgn|Idvaqor]] and the [[place-swoasisbelt|Tellumel]].
+
+The whole of it is told as one story in [[lore-khzrnhist|The History of the Khazrin]].
+
 ## See Also {#see-also}
 
 - [[lore-celestialroad|The Celestial Road]]—the caravan road to Tantsou
+- [[lore-khzrnhist|The History of the Khazrin]]—the desert's past, from the lake people to the Breaking
 - [[lore-ownedoasis|The Owned Oasis]]—a tribe's small spring, and the stranger who finds it
 - [[place-qisomrktcmp|Qiiso]]—the market-camp at the road's heart
 - [[place-cutridge|The Cut Ridge]] and [[place-snowlesshlw|The Snowless Hollow]]—the two places the Ghotaqor hunters avoid

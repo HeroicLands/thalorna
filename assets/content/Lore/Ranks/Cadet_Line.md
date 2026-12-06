@@ -1,34 +1,39 @@
 ---
 shortcode: cadetlinernk
-name: {full: Cadet Line, en: [Cadet Branch]}
+name: {full: Cadet Line, en: [Cadet Branch, Head of a Cadet Branch]}
 type: lore
 subType: law
-description: "Head of a junior line of a house, holding lands or offices of its own and standing behind the senior line."
+description: "The post of the head of a junior line of a house, held by a kinsman of its blood, who commands the line's lands and offices and stands behind the senior line."
 tags: []
 ---
 
-Cadet Line is the standing of the head of a junior line of a house, holding lands or offices of its own and standing behind the senior line.
+The head of a cadet line holds a post within a house: command of a junior line
+that holds lands or offices of its own and stands behind the senior line. The
+holder is a kinsman of the house's blood, and remains one whether or not he
+heads a branch.
 
-## What This Standing Is
+## What the Post Is
 
 A house that has lasted several generations throws off lines. A younger son is
 settled with land or an office, his descendants keep it, and what began as a
 household inside the house becomes a branch with property, dependents and dealings
-of its own. The head of such a branch holds this standing: of the house's blood,
-above every other kinsman in it, and under the senior line in every matter where
-the two could differ.
+of its own. The head of such a branch holds this post: he commands the branch, and
+under the senior line he answers for it in every matter where the two could differ.
 
 The branch is not a separate house. It takes the house's name, it is counted in the
 house's strength, and its lands were the house's grant.
 
-## How the Law Treats a Person Here
+## How the Law Treats the Holder
 
-The order of claims is the whole of this standing. A cadet head commands his own
-line and answers for it, and he stands behind the senior line in succession, in
-precedence and in any dispute between the two—which is what keeps a house with
+The order of claims is the whole of the post. A cadet head commands his own line
+and answers for it, and he stands behind the senior line in succession, in
+precedence and in any dispute between the two, which is what keeps a house with
 several branches from being several houses. Where the senior line fails entirely,
-the claim falls to the cadet heads in order, and this is the standing from which a
+the claim falls to the cadet heads in order, and this is the post from which a
 house is continued.
+
+When the head of a branch dies or gives it up, the post passes to the next head
+of that line. The former holder keeps his standing as kin by blood.
 
 ## Privileges
 

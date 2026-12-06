@@ -4,7 +4,7 @@ name: {full: Khelafra Zebenmeryu}
 type: being
 subType: npc
 description: "First Smith of the Gar-Au and chair of the Gar'Melnu, presiding over the most contentious internal politics the guild has seen in a generation"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

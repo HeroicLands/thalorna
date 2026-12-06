@@ -13,7 +13,7 @@ data:
   lore: []
   culture: okharinclt
   homes: [yeshirovlg]
-  affiliations: {yeshirotrb: {rank: 5, office: Chieftain}, okharis: {rank: 3}}
+  affiliations: {yeshirotrb: {rank: 4, office: Chieftain}, okharis: {rank: 3}}
   gender: male
   species: humanflk
   born: "686.120"

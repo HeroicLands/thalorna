@@ -4,7 +4,7 @@ name: {full: Genreku Let'Lerau}
 type: being
 subType: npc
 description: "The Halzi'a of the eastern mining march, a soldier first, who sits at Balku with his Steward over the mines and smelter-towns."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -52,3 +52,5 @@ Genreku Let'Lerau is a 48-year-old man who stands 5'11" tall with a medium build
 # Dossier {#dossier}
 
 Genreku Let'Lerau is the Halzi'a of [[affiliation-selatzuzlqtt|The Selat of Zu-Zel-Iaqtet]], the eastern mining march. He holds the mines, the smelter-towns and the quarry-roads as a hereditary military governor and keeps his court at [[place-balqu|Balku]], where his Steward keeps the granaries and the corvée. He is a soldier first, and his court sits beside that of the Commander of the Marches.
+
+He wants the crown's share of the metal to reach the treasury without anyone at the capital doubting his weights.

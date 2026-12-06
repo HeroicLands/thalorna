@@ -4,7 +4,7 @@ name: {full: While the Hearth Burns}
 type: scenario
 subType: campaign
 description: "A campaign frame for the season before the next High King of Tarvénia is elected, when an old king in a borrowed city has not left his rooms for a month and every power in the realm decides what it will pay for the crown."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations:

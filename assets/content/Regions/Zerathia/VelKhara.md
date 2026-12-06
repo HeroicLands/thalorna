@@ -4,7 +4,7 @@ name: {full: Vel'Khara, en: [Kingdom of Vel'Khara]}
 type: place
 subType: region
 description: "A distant kingdom whose agents come to Au'Khelathu buying timber of extraordinary size and rarity for siege engines."
-tags: [draft]
+tags: []
 data: {demonym: null, lore: [], parents: [xerathia], population: {actual: 0}, packFolder: xerathia}
 ---
 

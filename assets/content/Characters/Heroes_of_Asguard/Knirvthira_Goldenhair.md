@@ -3,6 +3,7 @@ shortcode: knrvthyrgldnhr
 name: {full: Knirvthira Goldenhair, given: Knirvthira, en: [Goldenhair]}
 type: being
 subType: character
+description: "A courtesan and power broker who rises from a brothel to the city's elite."
 tags: [hero, heroes-of-asguard, administration]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, solrun: {rank: 1}}
   gender: female
   species: humanflk
-  born: 689.301
+  born: unknown
   height: 5' 5"
   weight: 106 lbs
   frame: light
@@ -385,7 +386,7 @@ Knirvthira seeks to build an empire of influence that will protect her and those
 
 ### Strengths
 
-Knirvthira's network of informants and clients spans the highest levels of Gnaldurholm society, giving her access to secrets that can make or break fortunes. Her salon, the Gilded Cage, is the most exclusive gathering place in the city, and an invitation is worth more than gold. She is a master of reading people and situations, and her business acumen has turned her establishment into one of the most profitable enterprises in the north. Her personal guard, drawn from women she has rescued from exploitation, is fiercely loyal and surprisingly well-trained.
+In the songs, Knirvthira's network of informants and clients spans the highest levels of Gnaldurholm society, giving her access to secrets that can make or break fortunes. Her salon, the Gilded Cage, is the most exclusive gathering place in the city, and an invitation is worth more than gold. She is a master of reading people and situations, and her business acumen has turned her establishment into one of the most profitable enterprises in the north. Her personal guard, drawn from women she has rescued from exploitation, is fiercely loyal and surprisingly well-trained.
 
 ## Social
 
@@ -393,20 +394,22 @@ Knirvthira's network of informants and clients spans the highest levels of Gnald
 
 ### Patrons
 
-**Jarl Hrundvir Blackwood**—A powerful noble whose political fortunes Knirvthira has guided for years. He provides political protection and legitimate business connections.
+**Jarl Hrundvir Blackwood**—In the songs, a powerful noble whose political fortunes Knirvthira guides for years. He provides political protection and legitimate business connections.
 
-**Tvarnmil Ironfist**—A wealthy merchant who owes much of his success to Knirvthira's counsel. He funds her operations and provides commercial intelligence.
+**Tvarnmil Ironfist**—In the songs, a wealthy merchant who owes much of his success to Knirvthira's counsel. He funds her operations and provides commercial intelligence.
 
 ### Enemies
 
-**Vruldmil's Surviving Allies**—The slave trader's former associates who fear Knirvthira's growing power and the exposure of their own crimes.
+**Vruldmil's Surviving Allies**—In the songs, the slave trader's former associates who fear Knirvthira's growing power and the exposure of their own crimes.
 
-[The Morality Council of Gnaldurholm]{.name data-type="affiliation"}—A group of religious conservatives in [[place-gnaldurholm|Gnaldurholm]] who view Knirvthira's establishment as a den of sin and her influence as a corruption of the city's values. They seek to shut down the Gilded Cage and exile Knirvthira.
+[The Morality Council of Gnaldurholm]{.name data-type="affiliation"}—A group of religious conservatives in [[place-gnaldurholm|Gnaldurholm]] who view Knirvthira's establishment as a den of sin and her influence as a corruption of the city's values. In the songs, they seek to shut down the Gilded Cage and exile Knirvthira. The Council still presses for the same against the salon's present mistress, [[being-krldsldslvrltch|Kraldselda Silverlatch]].
 
 ## Plot Hooks
 
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}. In the present, the mistress of the Gilded Cage is [[being-krldsldslvrltch|Kraldselda Silverlatch]], and a party that wants the salon's help deals with her.
+
 The Slave Ring
-: Knirvthira has discovered that Vruldmil's slave trading network is still operating under new management, and children are among the victims. She needs agents who can infiltrate the ring and destroy it from within.
+: In the songs, Knirvthira discovers that Vruldmil's slave trading network is still operating under new management, and children are among the victims. She needs agents who can infiltrate the ring and destroy it from within.
 
 The Gilded Cage's Secret
 : One of Knirvthira's most trusted allies has been turned by the Morality Council and is feeding them information. Knirvthira must identify the traitor before her enemies have enough evidence to move against her.

@@ -60,7 +60,7 @@ It was spring, in the first years of the count,/
 before the light, on the river flats,/
 and the Senator came down from [[place-antel|the Old Hill]]/
 with no cloak of office on,/
-in the plain grey gown a son puts on/
+in the plain gray gown a son puts on/
 to go to the tomb of his father,/
 and behind the Senator/
 the priests of the Keeper of the Gates/
@@ -72,7 +72,7 @@ and on the flats, in their cohorts,/
 under their eagles, the legions,/
 the legions that had carried the Senator/
 up out of the Senate to the seat above it,/
-standing in the grey/
+standing in the gray/
 as a vineyard stands in its rows/
 before the pickers come,/
 each stake in its place,/
@@ -321,7 +321,7 @@ and does not stop/
 to see how high the water is,/
 because the seed is the year, so the Senator went/
 up and down the slope of the Old Hill/
-in the grey gown,/
+in the gray gown,/
 and nobody helped,/
 because nobody may carry another house's dead,/
 and the Senator's house was the Senator.
@@ -403,7 +403,7 @@ and inside the mark the stone is smooth.
 
 But that evening the mason smoothed it,/
 and the Senator walked back in at the gate alone,/
-with no legion and no guard, in the grey gown,/
+with no legion and no guard, in the gray gown,/
 with the dust of the road on it,/
 the first sovereign of the city,/
 the first who could not bring the legions home,/

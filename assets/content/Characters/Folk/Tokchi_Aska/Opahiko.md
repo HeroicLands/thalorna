@@ -4,7 +4,7 @@ name: {full: Opahiko}
 type: being
 subType: npc
 description: The old Great Sun of the One Fire at Hayo Pokta, whose coming funeral divides the Keepers of the Fire from the Shell Chiefs.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tokchiliclt
   homes: [hayopokta]
-  affiliations: {tokchiaska: {rank: 4}}
+  affiliations: {tokchiaska: {rank: 4, office: Hayo Hasko}}
   gender: male
   species: humanflk
   born: "646.140"
@@ -62,8 +62,51 @@ Naksochi wants a war before the Great Sun dies, to win the choice and to give th
 
 What he wants is to die without his funeral breaking the Gathering.
 
+## Background
+
+He was born a Sun on the great mound and was chosen Great Sun by the Sun Mother of his day from among her sons and sisters' sons. He has held the fire on Sun Mound for many years and is old and dying.
+
+## Psyche
+
+### Personality
+
+Old and dying, mindful of what his funeral will settle.
+
+### Motivation
+
+He wants to die without his funeral breaking the Gathering.
+
+### Strengths
+
+His fire burns on the great mound of the Third Gathering, which has lasted five Great Suns.
+
+### Weaknesses
+
+He is dying with the question of the funeral and of his heir unanswered.
+
+## Social
+
+### Companions
+
+His wives, his retainers and the Suns' households on the great mound.
+
+His sister's sons [[being-sohiyo|Sohiyo]] and [[being-naksochi|Naksochi]], Suns of his line and the two candidates for his fire.
+
+### Patrons
+
+[[being-shimaya|Shimaya]], the Sun Mother, his sister, who advises him.
+
+### Enemies
+
+[[being-ipasho|Ipasho]], the Eldest Keeper, who will conduct his funeral and means to send him up with the full following that the Shell Chiefs say breaks the Shell Promise.
+
+### Affiliations
+
+- **[[affiliation-tokchiaska|One Fire]]**: Opahiko is the Great Sun, whose fire burns on the great mound of Sun Mound.
+
 ## Plot Hooks
 
 1. **Gifts for a dying Sun.** The towns of the One Fire send gifts up the river to the dying Great Sun, and the party is hired to carry one and to see who else is waiting on the mound.
 2. **The volunteers.** Opahiko asks to see the coastal volunteers who have offered to go with him, and the party is the only company the Keepers and the Shell Chiefs will both let bring them.
 3. **A last word.** Opahiko wants a message carried to the Eastern Mothers of the Other Fire in the hills before he dies, and he will not tell the party what it says.
+4. **The funeral.** Opahiko asks the party to learn what the Keepers and the Shell Chiefs each mean to do at his funeral, because Ipasho wants the full following and he wants the Gathering whole.

@@ -31,7 +31,7 @@ The coastal belt is the most densely settled part of the League, and Oinelena st
 
 ## Who Rules and Keeps Order {#who-rules}
 
-[[affiliation-khryshteikhos|Krusteikhos]] holds the town, which lies nearer the capital than the seaport, through a prefect appointed by the Merchant Hall. The council of the oil and wine guilds sets the price of the pressing and the seal on each cask. The capital's guards patrol the road to the seaport, and the town's watch keeps the market. This is the most peaceable of the League's towns, and its disputes are over cask marks and terrace boundaries.
+[[affiliation-khryshteikhos|Krusteikhos]] holds the town, which lies nearer the capital than the seaport, through a prefect appointed by the [[place-merchanthall|Merchant Hall of Krusteikhos]]. The council of the oil and wine guilds sets the price of the pressing and the seal on each cask. The capital's guards patrol the road to the seaport, and the town's watch keeps the market. This is the most peaceable of the League's towns, and its disputes are over cask marks and terrace boundaries.
 
 ## The Present {#present}
 

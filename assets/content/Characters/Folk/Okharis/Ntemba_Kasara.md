@@ -4,7 +4,7 @@ name: {full: Ntemba Kásara, en: [Chief Ntemba]}
 type: being
 subType: npc
 description: The chief of Kiroba of the Shókuma's tribe, who sees great potential in him and has tasked him with protecting the tribe.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: okharinclt
   homes: [shokumavlg]
-  affiliations: {shokumatrb: {rank: 5, office: Chieftain}, okharis: {rank: 3}}
+  affiliations: {shokumatrb: {rank: 4, office: Chieftain}, okharis: {rank: 3}}
   gender: male
   species: humanflk
   born: "669.50"

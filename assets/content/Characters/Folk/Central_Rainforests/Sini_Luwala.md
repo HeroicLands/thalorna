@@ -4,7 +4,7 @@ name: {full: Sini Luwala}
 type: being
 subType: npc
 description: "Leader of the Luwala at the last camp on the Dark River, whose elders hold the water above him forbidden."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

@@ -17,7 +17,8 @@ data:
     ranks:
       - level: 0
         title: Outcast
-        description: Struck from the temple and village rolls and denied its rites, its grain and its justice.
+        description: >-
+          Struck from the temple and village rolls and denied its rites, its grain and its justice.
       - level: 1
         title: Bondsman
         description: >-
@@ -28,28 +29,35 @@ data:
           Resident of one of the rural tribes or temple-cities, entitled to protection, markets, and courts of the temple-cities.
       - level: 3
         title: Honored One
-        description: Low retainer, courtier, or village elder trusted with official duties of the temple or villages.
+        description: >-
+          Low retainer, courtier, or village elder trusted with official duties of the temple or villages.
       - level: 4
         title: Exalted One
-        description: A trusted retainer or of the king's house by blood or marriage, with significant control over the operation of the temple-cities.
+        description: >-
+          A trusted retainer or of the king's house by blood or marriage, with significant control over the operation of the temple-cities.
       - level: 5
         title: King
         description: >-
           Hereditary sovereign over the three temple-cities, holding them by descent and by the gods' sanction alike.
     offices:
-      King: Hereditary sovereign of the three temple-cities and the tribes that owe them tribute.
-      Queen: The king's principal wife, holding her own estates and a place in the temple rites.
       High Priest: >-
-        Head of one of the three great temple-cities, ruling its lands, its granaries and its people.
-      Temple Steward: Administrator of a temple's estates, herds and workshops.
+        Head of one of the three great temple-cities, ruling its lands, its granaries and its people. Held by an Exalted One.
+      Temple Steward: >-
+        Administrator of a temple's estates, herds and workshops. Held by an Honored One or an Exalted One.
       Granary-Keeper: >-
-        Warden of the stores on which the cities live between harvests, and the realm's true measure of power.
-      Priest: Ordained to the rites of a temple, holding authority over its dependents and its lands.
-      Chief Scribe: Keeper of the temple registers—tribute owed, labor due, land held.
-      Captain of the Host: Commander of the king's armed men, drawn from the cities and the tribes together.
-      Tribute-Warden: Collector of the rural tribes' dues, traveling with an escort and a scribe.
-      Oracle: Speaker of the god's answer, consulted before any royal undertaking of consequence.
-      Warden of the Frontier: Holder of a border district, charged with the tribes beyond it.
+        Warden of the stores on which the cities live between harvests, and the realm's true measure of power. Held by an Honored One or an Exalted One.
+      Priest: >-
+        Ordained to the rites of a temple, holding authority over its dependents and its lands. Held by an Honored One or an Exalted One.
+      Chief Scribe: >-
+        Keeper of the temple registers—tribute owed, labor due, land held. Held by an Honored One.
+      Captain of the Host: >-
+        Commander of the king's armed men, drawn from the cities and the tribes together. Held by an Exalted One.
+      Tribute-Warden: >-
+        Collector of the rural tribes' dues, traveling with an escort and a scribe. Held by an Honored One.
+      Oracle: >-
+        Speaker of the god's answer, consulted before any royal undertaking of consequence. Held by an Honored One or an Exalted One.
+      Warden of the Frontier: >-
+        Holder of a border district, charged with the tribes beyond it. Held by an Exalted One.
   seat: zarhanis
   population: {actual: 4000000}
   territorial_population: {actual: 4000000}
@@ -96,20 +104,20 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: "The temple of Zarhanis"
+      holder: affiliation-nkaruthar
       population: {actual: 200}
       market: local
-      notes: "Gate of the Flame. A temple estate on the grazing country east of Zarhanis, with a granary for the tribute-grain, pens for the temple's herds, a yard of bondsmen and the flame-marked cairn at its gate."
+      notes: "Gate of the Flame. The temple estate of Shuremis, the Ash-Fold, on the grazing country east of Zarhanis, with a granary for the tribute-grain, pens for the temple's herds, a yard of bondsmen and the flame-marked cairn at its gate. The temple of Shuremis holds it under the Eternal Flame, and the temple answers to the faith in doctrine only."
     - settlement: Ombelu Shimbing
       polity: affiliation-okharis
       location: place-okharisrgn
       type: village
       fortification: none
       stronghold: null
-      holder: "The temple of Kaljekor"
+      holder: affiliation-nkaruthar
       population: {actual: 250}
       market: local
-      notes: "House of Gold. A temple estate of the Golden Flame behind the coast, whose bondsmen work its fields and herds for the temple's granaries."
+      notes: "House of Gold. The estate of the Golden Flame temple at Kaljekor, behind the coast, whose bondsmen work its fields and herds for the temple's granaries. The Golden Flame temple holds it under the Eternal Flame, and the temple answers to the faith in doctrine only."
   economy: [lore-aukhlthcrncy, affiliation-crwntrdskhrs, affiliation-garhalzi]
   lore: [humanflk]
   parents: []

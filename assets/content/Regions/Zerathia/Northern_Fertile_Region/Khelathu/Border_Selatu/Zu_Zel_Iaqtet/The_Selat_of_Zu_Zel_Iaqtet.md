@@ -133,6 +133,10 @@ Adventure here is the roughest kind: convoy-guarding and convoy-robbing, a mine 
 
 Zu-Zel-Iaqtet uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]], and as the source of much of the empire's gold and copper it sits at the head of the coined economy, though its own daily life runs on garrison pay and rationed supply rather than open markets. The assay-house at [[place-balqu|Balku]] weighs and seals the crown's metal, and [[affiliation-garhalzi|Gar-Hálzi]] agents travel with the gold-convoys. See [[lore-aukhlthcrncy|Au'Khelathu Currency]] for the full system.
 
+## History {#history}
+
+**The Selat of Zu-Zel-Iaqtet** is one of [[affiliation-borderselatu|the Border Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. Its seat, [[place-balqu|Balku]], records the same membership ([[place-balqu#history|Balku's history]]). The Tha'Ulgau house of the border selatu is told in [[affiliation-selatzuqeztu#history|Zu-Qeztu's history]].
+
 ## See Also {#see-also}
 
 [[affiliation-borderselatu|The Border Selatu]]

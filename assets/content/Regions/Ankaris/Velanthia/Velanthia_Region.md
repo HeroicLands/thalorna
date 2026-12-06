@@ -90,6 +90,8 @@ The **river-prince kingdoms** of the heartland
 
 Three of the princely states are told in full: the [[affiliation-prncdmzhtvsh|Princedom of Zhitavesh]], which holds the grain lowlands and their granaries from its seat at [[place-zhtvsh|Zhitavesh]]; the [[affiliation-prncdmbrlvsh|Princedom of Brelavesh]], which holds the river-port and its merchant houses from [[place-brlvsh|Brelavesh]], the one city of the land; and the [[affiliation-prncdmbrvvsh|Princedom of Brevavesh]], which holds the frontier forts against the Grukar from [[place-brvvsh|Brevavesh]]. Together they hold about 1,500,000 of Velanthia's 4,000,000 people, and about 300,000 of those live in the country of the three Hosts. The other princely states hold the remaining 2,500,000 and are told here only in outline. Their capitals are towns.
 
+The roughly 2,500,000 people who live outside the named polities stand in a tail: the unnamed towns, villages and farms of the lesser princely states, which carry no settlement rows of their own.
+
 The **Velanthian Hosts** of the eastern frontier
 : formally subordinate to nearby river-princes, practically self-governing under their atamans and Host councils. Each Host serves a river-prince for pay, musters its own forces, makes its own peace with the steppe tribes across the frontier, and sometimes makes its own war. A Host wants autonomy, pay and plunder rights, and it can walk away from a prince who pays late or badly. The princes fear a Host changing sides more than any raid, because the frontier it guards then opens from the inside.
 
@@ -121,6 +123,8 @@ Raiding is constant on the western and northwestern frontier. Captives taken the
 
 Velanthia's economy is built on grain, furs, horses, and the trade-routes that move them. The rivers carry grain to the markets and to the passes, and the pass roads carry it south to Helionis and Bizaria and on to Midhalión, where Velanthian wheat fills the granaries of the Hellád and beyond. Furs from the northern forest belt travel the same rivers and roads. Horses bred in the eastern Host country are exported east to the Khazrin tribes (which prize Velanthian-bred crossbreeds) and west to the Aureldian heavy cavalry market.
 
+Three ways carry the trade of the three named princedoms. [[place-velbargerun|The Barge Run]] takes the lowland grain down the river from [[place-zhtvsh|Zhitavesh]] to the quays of [[place-brlvsh|Brelavesh]]. [[place-velgrainroad|The Grain Road]] takes it south by wagon from Zhitavesh, over the river at the Ferry Granary, to the pass market of [[place-tvskvsh|Tveskavesh]] under Karvogora. [[place-velriverroad|The River Road]] takes the port's silver up the river to the wardens at [[place-brvvsh|Brevavesh]] and brings the frontier's furs and ransoms down.
+
 In return, Velanthia imports Aureldian and Vilérian finished goods (textiles, glassware, fine metalwork, books), Midhalión luxuries (wine, olive oil, citrus when shipping permits), Helládian philosophical-and-medical literature, Khazrin silver and salt, and the small steady trickle of distant Tantsou silk and porcelain that reaches the eastern grain-belt through Khazrin intermediaries.
 
 The merchant houses of the grain-belt towns are the principal financial intermediaries; the river-princes maintain the mints; the monastic establishments hold the grain reserves; the Hosts collect tolls on the eastern caravan routes. The whole system runs on overlapping authority, hand-to-mouth in any given year, and has never produced the great unified mercantile institutions of Midhalión—but it sustains a population of perhaps four million people in a region that no single power has ever managed to govern.
@@ -133,7 +137,7 @@ Major external threats have come from two directions: the western Nordmal kingdo
 
 ## History {#history}
 
-The recorded history of Velanthia is a series of overrun frontiers and recovered ground. The Hosts took shape about 470 AF and served the river-princes for pay ([[lore-hostsforpay|The Hosts Take Pay]]). About 548 AF the third great union of the steppe ([[lore-thrdorqwnq|The Third Orghunoq]]) overran the region's eastern fringe, and the Hosts retook it for the princes within two generations (The Hosts Take Pay). About 590 AF a river-prince raised a fort on the Thornwald frontier against the Grukar ([[lore-princesfort|The Prince's Fort]]). About 625 to 631 AF the jarls of Malagna and Norgaad pressed the northwestern frontier, and the Hosts marched west for pay ([[lore-northernwar|The Border War with the Jarls]]). In 641 AF the rains failed and the granary monasteries fed the villages from barns the princes could not count ([[lore-leanyear|The Year of the Barns]]). From 660 AF captives taken on the Velanthian frontier went down Vristwald's rivers to Nordmen buyers ([[lore-thrallrivers|The Thrall Rivers]]). In 697 AF the Tarvál Host took the port's pay in place of the lowland prince's, and the princes have feared a Host changing sides since ([[lore-tarvalturn|The Tarvál Host Changes Sides]]).
+The recorded history of Velanthia is a series of overrun frontiers and recovered ground. The Hosts took shape about 470 AF and served the river-princes for pay ([[lore-hostsforpay|The Hosts Take Pay]]). About 548 AF the third great union of the steppe ([[lore-thrdorqwnq|The Third Orghunoq]]) overran the region's eastern fringe, and the Hosts retook it for the princes within two generations (The Hosts Take Pay). About 590 AF a river-prince raised a fort on the Thornwald frontier against the Grukar ([[lore-princesfort|The Prince's Fort]]). About 625 to 631 AF the jarls of Malagna and Norgaad pressed the northwestern frontier, and the Hosts marched west for pay ([[lore-northernwar|The Border War with the Jarls]]). In 641 AF the rains failed and the granary monasteries fed the villages from barns the princes could not count ([[lore-leanyear|The Year of the Barns]]). From 660 AF captives taken on the Velanthian frontier went down Vristwald's rivers to Nordmen buyers ([[lore-thrallrivers|The Thrall Rivers]]). In 697 AF the Tarvál Host took the port's pay in place of the lowland prince's, and the princes have feared a Host changing sides since ([[lore-tarvalturn|The Tarvál Host Changes Sides]]). [[lore-hstryvelanth|The History of Velanthia]] tells it as one account.
 
 ## Relations with Neighboring Regions
 
@@ -209,11 +213,17 @@ To the **south**, beyond the mountain line, lie Viléria, the Hellád, Helionis 
 [[place-frrygrnry|Ferry Granary]]
 : a granary monastery on the grain road
 
+[[place-velgrainroad|The Grain Road]], [[place-velbargerun|The Barge Run]], [[place-velriverroad|The River Road]]
+: the wagon road to the passes, the barge passage to the port and the road up the river to the forts
+
 [[place-hrsoks|Horse Oaks]]
 : a sacred grove above the river-port
 
 [[place-teshobor|Teshobor]]
 : a river meadow in the northern pine woods, with willows grown into arches
+
+[[lore-hstryvelanth|The History of Velanthia]]
+: the land's history as one account, from the Hosts' founding lines to the harvest of 720
 
 [[lore-hostsforpay|The Hosts Take Pay]], [[lore-northernwar|The Border War with the Jarls]], [[lore-leanyear|The Year of the Barns]], [[lore-tarvalturn|The Tarvál Host Changes Sides]]
 : the history of the Hosts, the frontier and the granaries
@@ -233,5 +243,5 @@ To the **south**, beyond the mountain line, lie Viléria, the Hellád, Helionis 
 [[place-ankrscntnnt|Ankaris Continent]]
 : parent continent
 
-[[scenario-hrvstpy|The Harvest Pay]]
+[[scenario-hrvstpy|The Harvest Pay]]{.show}
 : a campaign frame: the season from the late rain to the snow on the passes, when the Hosts' pay is in doubt

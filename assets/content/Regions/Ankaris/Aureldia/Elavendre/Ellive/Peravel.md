@@ -76,7 +76,7 @@ Péravel was the market of the Berav's lower houses before it was a capital, and
 ## See Also {#see-also}
 
 - [[place-ellive|Éllive]] · [[place-beravriver|the Berav]] · [[affiliation-kngdmlvndr|Kingdom of Élavendre]]
-- [[scenario-kprscphr|The Keeper's Cipher]], a scenario set here
-- [[scenario-thprncssmmr|The Prince's Summer]], a scenario set here
-- [[scenario-smmrpsttrln|The Summer Past the Tree Line]], a scenario set here
-- [[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]
+- [[scenario-kprscphr|The Keeper's Cipher]]{.show}, a scenario set here
+- [[scenario-thprncssmmr|The Prince's Summer]]{.show}, a scenario set here
+- [[scenario-smmrpsttrln|The Summer Past the Tree Line]]{.show}, a scenario set here
+- [[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}

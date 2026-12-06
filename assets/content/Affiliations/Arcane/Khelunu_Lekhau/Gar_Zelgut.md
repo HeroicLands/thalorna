@@ -3,6 +3,7 @@ shortcode: garzelgut
 name: {full: Gar-Zelgút, en: [House of the Unmaking, The House of Chaos]}
 type: affiliation
 subType: arcanetradition
+description: "The House of the Unmaking, the warded Khelathi college of treatises on the chaos god, whose members are seconded from the other Houses."
 tags: [gethunu-lekhau, arcane, khelathi]
 data:
   culture: khelathiclt

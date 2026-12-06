@@ -33,7 +33,7 @@ data:
 
 # Appearance {#appearance}
 
-Rennim Kollek is a 58-year-old man of 5'7" and heavy build, with light, ruddy skin, grey hair and beard and blue eyes. Flour is worked permanently into the lines of his hands. He wears a miller's smock, dusted white, and a fuller's leather apron over it on cloth days.
+Rennim Kollek is a 58-year-old man of 5'7" and heavy build, with light, ruddy skin, gray hair and beard and blue eyes. Flour is worked permanently into the lines of his hands. He wears a miller's smock, dusted white, and a fuller's leather apron over it on cloth days.
 
 # Dossier {#dossier}
 

@@ -4,7 +4,7 @@ name: {full: Lut-Reth'Sa'ar, en: [The Temple of Reth'Sa'ar]}
 type: affiliation
 subType: faithtradition
 description: The house of Reth'Sa'ar, god of knowledge and of the written hand, holding the archives, the observatory and the schools that feed them
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   icon: rethsaar

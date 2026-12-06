@@ -4,7 +4,7 @@ name: {full: Ithnetáu}
 type: lore
 subType: arcana
 description: "The westward road: the dead, passage, gates, resurrection, the night."
-tags: [generated, draft]
+tags: [generated]
 data: {packFolder: regkharc, culture: khelathiclt}
 ---
 

@@ -4,7 +4,7 @@ name: {full: Bugon Vodidek}
 type: being
 subType: npc
 description: The deceased uncle of Stemios Hodikot, proprietor of the celebrated inn called the Starlight Crown.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Innkeeper
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [argyrteikhos2]
   affiliations: {}
   gender: male
   species: humanflk
@@ -42,4 +42,4 @@ Bugon Vodidek was a 52-year-old man who stood 5'11" tall with a massive build. H
 
 # Dossier {#dossier}
 
-Bugon Vodidek was the proprietor of the celebrated inn called the [Starlight Crown]{.name data-type="place/structure"}. He was the mother's brother of [[being-ftnshdkt|Stemios Hodikot]], who apprenticed with him and inherited the inn at his death.
+Bugon Vodidek was the proprietor of the celebrated inn called the Starlight Crown. He was the mother's brother of [[being-ftnshdkt|Stemios Hodikot]], who apprenticed with him and inherited the inn at his death.

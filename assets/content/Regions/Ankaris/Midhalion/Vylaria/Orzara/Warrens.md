@@ -85,10 +85,10 @@ The Warrens fear fire, the short dole and dear bread, and every power in the cit
 [[affiliation-aediles|Pelthralon]]
 : the ward magistrates who license the shops and condemn the buildings
 
-[[scenario-hlfwrdshrt|Half a Ward Short]]
+[[scenario-hlfwrdshrt|Half a Ward Short]]{.show}
 : a scenario of a short pension day on the Spire Circle
 
-[[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]
+[[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]{.show}
 : a scenario set here
 
 # The Truth of the Warrens {#truth .secret}

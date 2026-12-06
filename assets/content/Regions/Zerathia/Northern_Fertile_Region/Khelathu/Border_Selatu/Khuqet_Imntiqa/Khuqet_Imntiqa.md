@@ -23,6 +23,10 @@ data:
 
 Cross it with a caravan and you measure the country in forts rather than villages. The oasis-forts stand where the sand gives way to water, and the trade-tracks run from one to the next; around each a little ground is farmed, and the farmers owe their share of the harvest and labor on the water-works like any in the empire. Between the forts the desert is empty, and the garrisons keep it that way.
 
+## Current Situation {#present}
+
+The flood reaches the oasis-forts only through the grain tithe and the caravans. The tithe is late and light. The caravans carry the news: Okharik envoys are crossing the empire's western edge on their way to Galezkara, and the houses at court are receiving them. The Halzi'a holds the wells and the tracks, charges the tolls and feeds the envoys. Two factions ask him what the riders said at the wells, and he tells each what the other already knows. The oasis-forts keep their water.
+
 ## Settlements {#settlements}
 
 [[place-khuqet|Khuqet]] (~4,700)

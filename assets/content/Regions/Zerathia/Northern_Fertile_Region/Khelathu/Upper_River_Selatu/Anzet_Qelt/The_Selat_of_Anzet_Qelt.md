@@ -94,6 +94,10 @@ Anzet-Qelt has embalmers and tomb-guards, and a hungry year is a lean one for th
 
 Anzet-Qelt uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The Gar-Hálzi chapter attached to the chief temple attests the weight-pieces and holds the granary accounts, so a payment at Anzet is weighed by the same house that keeps the selat's grain in ledger. See [[lore-aukhlthcrncy|Au'Khelathu Currency]] for the full system.
 
+## History {#history}
+
+**The Selat of Anzet-Qelt** is one of [[affiliation-upperrivrslt|the Upper River Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. The histories of [[place-lenennezut|Lenen-Nezut]] ([[affiliation-selatlennnzt#history|its selat]]) and [[place-iqeru|Iqeru]] ([[affiliation-selatiqeru#history|its selat]]) hold the upriver throne and its war with Galezkara.
+
 ## See Also {#see-also}
 
 [[affiliation-upperrivrslt|The Upper River Selatu]]

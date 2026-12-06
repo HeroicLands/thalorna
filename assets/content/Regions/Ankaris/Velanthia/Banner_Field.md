@@ -4,7 +4,7 @@ name: {full: Banner Field}
 type: place
 subType: site
 description: "The open ground on the steppe margin where the three Velanthian Hosts gather before harvest to swear oaths under the sky, hear their price and settle what they will do together, around a standing battle-shrine."
-tags: [draft, sacred, military, velanthia]
+tags: [sacred, military, velanthia]
 data:
   demonym: null
   lore: [humanflk, thrdorqwnq]
@@ -43,6 +43,7 @@ Outside the gathering the field is empty grass, the shrine with its fire and its
 
 - **The pay.** The prince of Zhitavesh's arrears for the Khorad Host are late, and they and the Sevret Host's harvest pay need an escort across the grass to the ring.
 - **The Soqritur's answer.** The community the Soqritur hold wants someone to carry its protest to the gathering before the Khorad riders return.
+- **The guest at the rampart.** A stranger who comes to the field during the gathering is fed at the rampart and not admitted to the ring, and an ataman who wants something said there without saying it himself looks for exactly such a guest.
 
 ## See Also {#see-also}
 
@@ -58,5 +59,5 @@ Outside the gathering the field is empty grass, the shrine with its fire and its
 [[place-velanthrgn|Velanthia Region]]
 : the land
 
-[[scenario-hrvstpy|The Harvest Pay]]
+[[scenario-hrvstpy|The Harvest Pay]]{.show}
 : a campaign frame: the season from the late rain to the snow on the passes, when the Hosts' pay is in doubt

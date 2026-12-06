@@ -25,7 +25,7 @@ data:
         description: >-
           Merchants and usurers—wealthy, indispensable, and ranked beneath the peasantry for the offense of profiting without producing.
       - level: 2
-        title: Nouwen
+        title: "Nouwen"
         description: >-
           Peasant farmers and laborers, the base on which the celestial order rests and the caste it constrains most.
       - level: 3
@@ -53,24 +53,30 @@ data:
         description: >-
           The Dragon himself, in whom the celestial administration and the caste order alike find their justification.
     offices:
-      Emperor: The Dragon, apex of the celestial administration and warrant of the caste order.
+      Emperor: >-
+        The Dragon, apex of the celestial administration and warrant of the caste order. Held by an Emperor.
       Speaker: >-
-        The voice of the throne: hears the question of anyone the Emperor does not receive, whispers it to the Emperor and speaks his answer aloud. Only the Emperor's attendants and the Princes address the Emperor directly.
+        The voice of the throne: hears the question of anyone the Emperor does not receive, whispers it to the Emperor and speaks his answer aloud. Only the Emperor's attendants and the Princes address the Emperor directly. Held by a Tanchei.
       Celestial Minister: >-
-        Head of a ministry of the imperial administration, which tracks comets and officials with equal rigor.
-      Omen-Reader: Tanchei charged with interpreting the heavens for the timing of imperial acts.
-      Keeper of the Sacred Texts: Tanchei warden of the canon against which every proposal is measured.
+        Head of a ministry of the imperial administration, which tracks comets and officials with equal rigor. Held by a Wohou or a Tanchei.
+      Omen-Reader: >-
+        Tanchei charged with interpreting the heavens for the timing of imperial acts. Held by a Tanchei.
+      Keeper of the Sacred Texts: >-
+        Tanchei warden of the canon against which every proposal is measured. Held by a Tanchei.
       Caste-Registrar: >-
-        Officer of the rolls on which every subject's caste, and therefore every subject's law, is recorded.
+        Officer of the rolls on which every subject's caste, and therefore every subject's law, is recorded. Held by a Tanchei.
       District Registrar: >-
-        Tanchei officer who keeps one district's rolls under the Caste-Registrar. The registrar is rotated from district to district, and the district's seal passes with the office, never with the person.
+        Tanchei officer who keeps one district's rolls under the Caste-Registrar. The registrar is rotated from district to district, and the district's seal passes with the office, never with the person. Held by a Tanchei.
       Governor of Zhowen: >-
-        Officer who holds the capital for the throne: its two shores, its administrative centers and its caste quarters, outside the walls of the enclave.
-      Warden of the Bound: Keeper of the Wandwo—their bindings, their assignment and their disposal.
-      Commandant: Wohou officer commanding a garrison or a field army.
-      Provincial Administrator: Wohou officer holding a district's revenue, courts and corvée.
+        Officer who holds the capital for the throne: its two shores, its administrative centers and its caste quarters, outside the walls of the enclave. Held by a Wohou.
+      Warden of the Bound: >-
+        Keeper of the Wandwo—their bindings, their assignment and their disposal. Held by a Wohou.
+      Commandant: >-
+        Wohou officer commanding a garrison or a field army. Held by a Wohou.
+      Provincial Administrator: >-
+        Wohou officer holding a district's revenue, courts and corvée. Held by a Wohou.
       Censor of Purity: >-
-        Inspector of the ritual purity of provincial officials, and the most feared visitor in any prefecture.
+        Inspector of the ritual purity of provincial officials, and the most feared visitor in any prefecture. Held by a Tanchei.
   seat: zhowen
   population: {actual: 120000000}
   territorial_population: {actual: 120000000}
@@ -199,7 +205,7 @@ Every frontier is pressed at once. The steppe warlord [[being-wogenhenzhuo|Wogen
 The new head of Yanchai Zhau has staked what is left of the house's standing on a secret alliance with the [[affiliation-haluozhao|Ha Lwo Zhau]], the Black Lotus Society, and most of his own council does not know of it.
 :::
 
-The embassy of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] asks for direct relations with the Empire. The court reads the request as a breach of the Speaker's protocol, since a foreigner reaches the Emperor only through the Speaker; the Prince of Doulwen takes it up, and the game, not the Emperor, decides it ([[scenario-embsydnvrtantsou|Embassy from Dunavarre to Tantsou]]).
+The embassy of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] asks for direct relations with the Empire. The court reads the request as a breach of the Speaker's protocol, since a foreigner reaches the Emperor only through the Speaker; the Prince of Doulwen takes it up, and the game, not the Emperor, decides it ([[scenario-embsydnvrtantsou|Embassy from Dunavarre to Tantsou]]{.show}).
 
 ## The Capital and the Provinces {#holdings}
 

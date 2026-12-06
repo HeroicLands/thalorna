@@ -3,15 +3,15 @@ shortcode: guesthouseblkpn
 name: {full: The Guesthouse in the Black Pines}
 type: scenario
 subType: adventure
-description: "The bridge goes into the river behind the party, and the only roof on the far bank belongs to a keeper who opens the door before anyone knocks."
-tags: [draft]
+description: "The bridge goes into the river behind the party, and the only roof north of the gorge belongs to a keeper who opens the door before anyone knocks."
+tags: [gm]
 data:
   parents: []
   locations: [dunkelholt]
   cast: []
   factions: [ordoarcanis, blckpnwlvs]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [warrior, scholar, infiltrator]}
   packFolder: adventures
 ---
 
@@ -19,7 +19,7 @@ A party crossing the [[place-vandstein|Vandstein]] highlands by the old road tak
 
 ## Overview {#overview}
 
-North of the passes [[lore-legionsroad|the Legions' Road]] crosses a gorge on four Vilérian piers and climbs into the black pines of [[place-dunkelholt|Dunkelholt]], where a stone shell of an imperial post has been roofed again as a guesthouse. Its keeper, [Othric ira Vandwald wur Vandgrund]{.name data-type="being/npc"}, has a wife the Master below has kept alive after a bear mauled her, and he pays for that by sending travelers down the cellar stair. The Master is [Siremos]{.name data-type="being/npc"}, a Vilérian of the [[affiliation-ordoarcanis|Thordimalon]] whose house struck him from its rolls; [[affiliation-sekran|The Arcane Inquisition]] (the Sekran) wants him dead for the arts he practices, and its file describes an old man. His servants are [[lore-golemcrtr|constructs]] of dead flesh, each held by a ring of signs cut into its skin, and the largest, the [Choir]{.name data-type="being/creature"}, hunts the near bank of the river at night. A thin young woman, [Sundrún ira Eichrúnd wur Erthhaven]{.name data-type="being/npc"}, serves at the keeper's table, and she is the party's best guide to all of it.
+North of the passes [[lore-legionsroad|the Legions' Road]] crosses a gorge on four Vilérian piers and climbs into the black pines of [[place-dunkelholt|Dunkelholt]], where a stone shell of an imperial post has been roofed again as a guesthouse. Its keeper, [Othric ira Vandwald wur Vandgrund]{.name data-type="being/npc"}, has a wife the Master below has kept alive after a bear mauled her, and he pays for that by sending travelers down the cellar stair. The Master is [Siremos]{.name data-type="being/npc"}, a Vilérian of the [[affiliation-ordoarcanis|Thordimalon]] whose house struck him from its rolls; [[affiliation-sekran|The Arcane Inquisition]] (the Sekran) wants him dead for the arts he practices, and its file describes an old man. His servants are [[lore-golemcrtr|constructs]] of dead flesh, each held by a ring of signs cut into its skin, and the largest, the [Choir]{.name data-type="being/creature"}, hunts the inn bank of the river at night: the north side, where the house stands, as against the pass bank the party came down to. A thin young woman, [Sundrún ira Eichrúnd wur Erthhaven]{.name data-type="being/npc"}, serves at the keeper's table, and she is the party's best guide to all of it.
 
 That is the story as the party first meets it, and every sentence of it holds. The section that follows, What Is Really Happening, says how the rest of it reaches the party.
 
@@ -51,7 +51,7 @@ The full truth of the house—who Sundrún is, what sits by the brazier, what Ot
 | A lamp burns in the window at dusk, and Sundrún carries it to light the party in                                         | The Opening; Scene One        | A keeper's welcome                                   | It is her lamp, the one she holds at the table                                                 |
 | Sundrún tells the party, too loudly, to keep its weapons by it even here                                                 | Scene One, at supper          | A frightened girl who has seen the Wolves' work      | She wants the party armed: an armed party can kill an old man in a cellar                      |
 | Othric sends her to the kitchen, and leans aside without looking when she passes behind his chair                        | Scene One, at supper          | He is silencing a servant who talks too much         | He is afraid of her, and keeping her from choosing among his guests                            |
-| The thing circling the camp goes still while she walks out to it with bread                                              | Scene One, if the party camps | A brave girl, and a lucky one                        | The hunter of the near bank is hers, and never touches her                                     |
+| The thing circling the camp goes still while she walks out to it with bread                                              | Scene One, if the party camps | A brave girl, and a lucky one                        | The hunter of the inn bank is hers, and never touches her                                      |
 | "I hold the lamp at the Master's table, because my hands are steady"                                                     | Scene Two                     | A girl forced to assist                              | The steady hands are the surgeon's, and the lamp is hers                                       |
 | She reads the factor's Semaron script without stumbling                                                                  | Scene Two                     | She learned letters from the merchants she came with | A Vilérian scholar reading the hand he wrote                                                   |
 | The factor wrote that the girl carried the lamp down the cellar stair alone at midnight, and the screaming began after   | Scene Two                     | She is sent down to assist                           | Nobody drives her down; she goes alone, and the work waits for her lamp                        |
@@ -137,7 +137,7 @@ Othric sends her away because he is afraid of her, and because a girl who linger
 
 **Consequences.** A party that answers the keeper's questions truthfully tells him how long he has before anyone comes looking. A party that lies well buys a night. The hound is the first thing the party sees that has no ordinary explanation.
 
-**If bypassed, failed or cut short.** A party that camps in the pines hears its own words repeated back from the trees after dark, in voices that are not its own, and something heavy circles the camp without crossing the stream the party has camped beside. Sundrún comes out at full dark with bread and the same warning, and begs them inside. While she walks from the house to the fire, the circling stops, and it starts again after she has reached the camp. The Choir is hers and lets her pass. A party that kills or binds the keeper at once finds the cellar door locked from beneath and Sundrún too frightened to say why, and the night of Scene Three begins without him.
+**If bypassed, failed or cut short.** A party that camps in the pines hears its own words repeated back from the trees after dark, in voices that are not its own, and something heavy circles the camp without crossing the stream the party has camped beside. Sundrún comes out at full dark with bread and the same warning, and begs them inside. While she walks from the house to the fire, the circling stops, and it starts again after she has reached the camp. The Choir is hers and lets her pass. A party that kills or binds the keeper at once finds the cellar door barred from beneath, so that the key on his belt turns and the door does not move until something below lifts the bar, and Sundrún too frightened to say why, and the night of Scene Three begins without him.
 
 > [!TIP]
 > If the party camps, describe the stillness and nothing more. Do not have Sundrún remark on it. A player who asks why the thing let her by has found the first thread, and Sundrún's answer is true: it does not hunt her.
@@ -234,7 +234,7 @@ The last pages are the Master's work, written into a dead man's book and left wh
 > [!TIP]
 > Once the party knows, Othric is a man to free. A party that tells him it knows what Sundrún is hears the first honest words he has spoken: he gives up the cellar key and asks the party to carry Athalwen out of the house before anything else is done.
 
-**Consequences.** If Arngar reaches the voice, the Choir takes him and carries him down into the cellar, and he is alive on the first table in Scene Four. If the party kills Athalwen, as she asks, Othric turns on the party with everything he has; if the party spares her and carries her with it, he opens the cellar for them. Either way there is no way back across the gorge, the shutters are fastened, and the Choir is between the house and the pines.
+**Consequences.** If Arngar reaches the voice, the Choir takes him and carries him down into the cellar, and he is alive on the first table in Scene Four. If the party kills Athalwen, as she asks, Othric turns on the party with everything he has; if the party spares her and carries her with it, he opens the cellar for them. Either way there is no way back across the gorge tonight: the span stays down until somebody lays it again by daylight from the woodshed stack (Scene Five), the shutters are fastened, and the Choir is between the house and the pines.
 
 **If bypassed, failed or cut short.** Every path from here leads down. If the Choir takes anyone, its trail of blood runs to the cellar door, which it leaves open behind it. If the party breaks out of the loft and runs for the pines, the Choir drives it back toward the walls, and Sundrún is waiting at the woodshed with a lamp, at the head of the sally passage. A party that holds the loft until dawn finds the yard empty and the cellar door open, and goes down knowing someone was taken in the night.
 
@@ -297,9 +297,9 @@ He is the Master's former body, a construct with its ring of signs under the sti
 
 > Behind the iron door the legions hung, the strongroom is dry and orderly. Bags and bales stand along the walls in rows, each row with a merchant's mark chalked above it, and at the far end, on a shelf of its own, is a cedar chest.
 
-**Situation.** Off the operating chamber, behind an iron door the legions hung, is the strongroom. Its key is on Sundrún's belt or Othric's. Inside are the goods of every party that stayed at Dunkelholt, sorted and kept, because the Master sells them south through Vandgrund to pay for materials. The merchant party Sundrún came with two summers ago never left: its goods are here, in a row of their own.
+**Situation.** Off the operating chamber, behind an iron door the legions hung, is the strongroom. Its key is on Sundrún's belt; Othric's key opens only the cellar door at the head of the stair. A party that lets Sundrún escape with her key, or cannot take it from her, has to force the iron door. The legions hung it to hold, and with the woodshed's tools it takes the rest of the night and makes enough noise to bring whatever still keeps the house to the warded door. Inside are the goods of every party that stayed at Dunkelholt, sorted and kept, because the Master sells them south through Vandgrund to pay for materials. The merchant party Sundrún came with two summers ago never left: its goods are here, in a row of their own.
 
-**NPCs and threats.** If the Choir still stands, it keeps the house, and the party has to leave by water or by the Choir's leave. If Othric lives, he can be talked out of his post or left to it. His kin at Vandgrund are already guiding the next party north.
+**NPCs and threats.** If the Choir still stands, it keeps the house, and the party has to leave by water, by the Choir's leave or by the span. The planks and rope in the woodshed lay the span again in a long day of daylight work, and once the party is on the pass bank the Choir cannot follow, because it will not set foot on the span over running water. Othric lays it alone in two days, and a party that waits for him walks out when he does. A party that burns the woodshed strands everyone on the inn bank, itself included, until new timber is cut. If Othric lives, he can be talked out of his post or left to it. His kin at Vandgrund are already guiding the next party north.
 
 **Player choices.**
 
@@ -316,14 +316,18 @@ He is the Master's former body, a construct with its ring of signs under the sti
 
 **Consequences.** The manuscripts draw the Sekran, which pays for them and then asks who else has read them; the last working changes what the Sekran's file says it is hunting. The furs belong to houses that will pay to have them back. A party that leaves the cellars intact leaves them for the next mage who needs a quiet place.
 
-**If bypassed, failed or cut short.** A party that escaped by the river in Scene Four without the strongroom can come back by boat on a later day, through the sally passage, with the Master gone or upstairs; the strongroom key is on Othric's belt or Sundrún's, and Athalwen knows where both of them sleep.
+**If bypassed, failed or cut short.** A party that escaped by the river in Scene Four without the strongroom can come back by boat on a later day, through the sally passage, with the Master gone or upstairs; the cellar key is on Othric's belt and the strongroom key on Sundrún's, and Athalwen knows where both of them sleep. If Sundrún has gone with her key, the iron door has to be forced as the Situation describes.
+
+## If the Party Does Nothing {#if-the-party-does-nothing}
+
+The house does not wait. A party that keeps to the barracks loft and makes no move is shut in at dusk by the bars on the outside of its doors and the hasps on its shutters, and on the first night the Choir walks the yard below the loft. On the second day Sundrún comes up with the bowls and tells the party what she would have told it in Scene Two, a little more urgently, and leaves the drain route in a dead guest's day-book by the stair. If the party still sits, Othric sends it down the stair on the third night: a fire in the woodshed, a cry from the stable, and a lamp at the cellar door. A party that is never herded down is taken where it sleeps, and its goods stand in a row of their own in the strongroom by the thaw.
 
 ## Aftermath {#aftermath}
 
 - **If the Choir was broken and the Master killed.** The road north of the passes is quiet, and the villages of Vandstein go on calling what hunted it a hrag. Arngar takes his brother's pack home to Thrastein. A young woman of Erthhaven is dead by the party's hand, and her kindred is owed an account: with the manuscripts and Arngar's word the party can give one, and without them her kin seek blood payment before their Other Chief.
 - **If the party killed only the old man.** The Sekran's file on Siremos closes, and a young woman with a lamp takes service at another roadhouse farther along another road. If the party took her south, she leaves it at Waldburg with thanks.
 - **If the Master escaped, unmasked.** She moves farther north and starts again, and a party that knows her face is the first thing she looks for.
-- **If the Choir still stands.** It keeps the house it was told to keep, and the near bank of the gorge has a hunter on it at night that no village can name.
+- **If the Choir still stands.** It keeps the house it was told to keep, and the inn bank of the gorge has a hunter on it at night that no village can name.
 - **If Othric went home.** The Vandgrund elders call a reckoning on the guides who sent parties north, and the families concerned are the same ones the War Chief fears to drive away.
 - **If the manuscripts went to the Sekran.** The Arcane Order pays well, and opens a file on the party. If the last working went with them, the Sekran's file on Siremos describes a young Varokh woman.
 

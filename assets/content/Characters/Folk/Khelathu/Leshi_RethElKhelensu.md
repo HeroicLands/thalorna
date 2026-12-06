@@ -4,7 +4,7 @@ name: {full: Leshi Reth'El'Khelensu}
 type: being
 subType: npc
 description: "The Halzi'a of the great mortuary selat, who stands between the temple and the tomb-workers' guilds."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -53,3 +53,5 @@ Leshi Reth'El'Khelensu is a 51-year-old man who stands 5'10" tall with a medium 
 # Dossier {#dossier}
 
 Leshi Reth'El'Khelensu is the Halzi'a of [[affiliation-selatkhelzrt|The Selat of Khelzuret]], whose temple-city and western-bank necropolis make it the empire's great mortuary selat. His revenue is embalming, tomb-building and the burial fees of every family that can afford a tomb. He sits at [[place-khelzuret|Khelzuret]] between the temple and the tomb-workers' guilds and takes the side of neither.
+
+He wants the tombs finished and the tomb-workers fed, so that the work and the peace between temple and guilds hold.

@@ -4,7 +4,7 @@ name: {full: The Handing of the Account}
 type: lore
 subType: literature
 description: "A Koathevoi woman's sílhari account, said through by her daughter at the first Deepwater after her death: sixty years of one terrace, its frogs, its swifts and its wall, the lake climbing the wall course by course until the terrace lies under the water, the custodian who said the count back and nothing else, and the morning the daughter looked in her place."
-tags: [draft, kalihara]
+tags: [kalihara]
 data:
   culture: kaliharanclt
   packFolder: settinglore
@@ -21,7 +21,7 @@ data:
 # terran_analog: "The farmer's day-book and the weather diary kept for a lifetime, and the oral household histories of island peoples recited at a death. Departs: nothing in it mourns, nothing in it explains, and the dead woman's words are said unchanged by the one who now holds them."
 ---
 
-A [[lore-kaliharanclt|Kaliharan]] keeps a sílhari account from the evening she is given it at six or seven, adds to it every day of her life, and recites it to her household; at her death it passes into the household's recitation and is said in her words by whoever now holds her part. **The Handing of the Account** is the first saying of a dead woman's account by the one who holds it after her, at the first [Deepwater]{.name data-type="lore/calendar"} after the death, when the household keeps to its threshold and says its accounts over so that none drifts. The holder says the account through in the dead woman's words, adding nothing and leaving nothing out, and then says one entry of her own, which is the last entry of the account and the first of the holding.
+A [[lore-kaliharanclt|Kaliharan]] keeps a sílhari account from the evening she is given it at six or seven, adds to it every day of her life, and recites it to her household; at her death it passes into the household's recitation and is said in her words by whoever now holds her part. **The Handing of the Account** is the first saying of a dead woman's account by the one who holds it after her, at the first [[lore-walksreckon|Deepwater]] after the death, when the household keeps to its threshold and says its accounts over so that none drifts. The holder says the account through in the dead woman's words, adding nothing and leaving nothing out, and then says one entry of her own, which is the last entry of the account and the first of the holding.
 
 The account rendered here is that of [Naeluvao Koathevoi]{.name data-type="being/npc"}, who held the lowest terrace of a household of [[place-koathevoi|Koathevoi]] on the eastern shore of [[place-klhrlake|the Bowl Lake]], as her daughter [Reithani Koathevoi]{.name data-type="being/npc"} said it at the Deepwater after she died. A full account holds an entry for every day of a life, and the saying of one takes the whole of a Deepwater. The household chose the entries rendered here as the ones it says when it says Naeluvao's account short, as households do for a guest. Where the daughter says her mother's household name, the rendering gives the full name, as the house would give it to anyone outside it.
 
@@ -91,7 +91,7 @@ _Stillwater, the same year._ I looked at the terrace from the second wall. The w
 
 _Wet-Turn, the third year after the Walk._ The custodian who visits came on the third day. I gave her the count. The terrace under the water, the top course under, the reeds, the fish. She said it back to me. She did not say anything else. I did not ask her anything.
 
-_Stillwater, the fifth year after the Walk._ Reed herons on the terrace. Four. They stood in the water over the furrows where the seed-bed was, and fished. I watched them from the second wall from the hour until the sun was on the Massif. They took the small fish. That is what I saw.
+_Stillwater, the fifth year after the Walk._ Reed herons on the terrace. Four. They stood in the water over the furrows where the seed-bed was, and fished. I watched them from the second wall from the hour until the sun was on [[place-klhrmassif|the Massif]]. They took the small fish. That is what I saw.
 
 _Deepwater, the same year._ I said my account to the house, all of it. My daughter said hers. She has the swifts and the frogs of the neighbor's terrace. Her frogs are the frogs that were ours.
 
@@ -119,7 +119,7 @@ _Deepwater, the eight hundred and first Walk, the year of it, the eleventh day._
 : the terrace town on the eastern shore, whose lowest walls stand in the lake
 
 [[place-stillwatersill|The Still-Water Sill]]
-: the work the Kuethori hold keeps the lake to its level, and the marks the Kuethori keep
+: the work the [[affiliation-lineagekuethori|Kuethori]] hold keeps the lake to its level, and the marks the Kuethori keep
 
 [[place-klhrestrrc|The Eastern Terraces]]
 : the terraced country of the Bowl, and the households that hold its walls

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tarvenanclt
   homes: [valthari]
-  affiliations: {frctyvlthr: {rank: 6}}
+  affiliations: {frctyvlthr: {rank: 3, office: House Head}}
   socialTies: {being-eldiragarrun: patron}
   gender: female
   species: humanflk

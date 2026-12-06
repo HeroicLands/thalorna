@@ -6,7 +6,6 @@ subType: npc
 description: "A Khazár of Clan Gurráz, guardian of the gates of the council of Nuuvakoldi."
 tags: [gm, draft]
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [warrior]
@@ -64,7 +63,7 @@ He commands his host and, through the Harrowers (_Gazadir_) and the empty ones (
 
 ### Weaknesses
 
-His command rests on the fragment in his headband and ends when it is removed. The white artifact in the Wall, _Malz-bugán_ to the Khazari, nullifies the black on contact, which destroys the undead.
+His command rests on the shard in his headband and ends when it is removed. The white artifact in the Wall, _Malz-bugán_ to the Khazari, nullifies the black on contact, which destroys the undead.
 
 ## Social
 

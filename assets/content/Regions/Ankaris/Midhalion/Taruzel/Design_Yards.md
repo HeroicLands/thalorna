@@ -24,11 +24,11 @@ The Design Yards line the western arm of the bay of [[place-bazunel2|Bazunel]], 
 
 ## Who Works There
 
-The yards belong to the shipwrights of Bazunel, and the [Taruzelian Shipwrights' Guild]{.name data-type="affiliation/guild"} keeps them closed to women: its masters, the Rusakuni first among them, vote it so every year. Draughtsmen, shipwrights, sawyers, caulkers, riggers and their apprentices work the slips and the sheds. The guild's master shipwrights are counted artists in Bazunel as much as engineers, and one of them always sits on the city's council as Councilor of the Crafts. A launch is a public day. The hull goes down the slip on greased timbers with the harbor watching from the quays, and the yards stand the whole waterfront a drink.
+The yards belong to the shipwrights of Bazunel, and the [Taruzelian Shipwrights' Guild]{.name data-type="affiliation/guild"} keeps them closed to women: its masters, the Rusakuni first among them, vote it so every year. Draftsmen, shipwrights, sawyers, caulkers, riggers and their apprentices work the slips and the sheds. The guild's master shipwrights are counted artists in Bazunel as much as engineers, and one of them always sits on the city's council as Councilor of the Crafts. A launch is a public day. The hull goes down the slip on greased timbers with the harbor watching from the quays, and the yards stand the whole waterfront a drink.
 
 ## What Is Said of It
 
-The shipwrights say a master who walks a line barefoot can feel a bad curve through his soles before his eye finds it. The apprentices say the old lines under the whitewash show through the floor on damp mornings, and that a draughtsman who draws over one of them draws a ship that sails like the old one. The riggers of Yamuzel say a Bazunel hull is a beautiful thing until something carries away, and then it is a puzzle.
+The shipwrights say a master who walks a line barefoot can feel a bad curve through his soles before his eye finds it. The apprentices say the old lines under the whitewash show through the floor on damp mornings, and that a draftsman who draws over one of them draws a ship that sails like the old one. The riggers of Yamuzel say a Bazunel hull is a beautiful thing until something carries away, and then it is a puzzle.
 
 ## Layers {#history}
 
@@ -62,7 +62,7 @@ The yards are busy and owed. The League owes the Rusakuni their fees on several 
 
 # The Truth of the Lines {#truth .secret}
 
-**The last two lines the loft accepted from a journeyman were drawn by his sister.** [Pazasu Rasuni]{.name data-type="being/npc"}, a journeyman draughtsman of the yards, is a steady hand of no great gift. His sister [Helaruya Rasuni]{.name data-type="being/npc"}, who keeps his rooms and has never been apprenticed, draws better than anyone in the loft but its master. She learned from watching her brother's work and correcting it, and for two years she has drawn by night on the floor of a rented warehouse in [Zatturel]{.name data-type="place/site"}, the newcomers' quarter, and her brother has carried her lines into the loft by day as his own. Both lines were accepted and sold. One of them is a fast merchantman now building in three yards at once.
+**The last two lines the loft accepted from a journeyman were drawn by his sister.** [Pazasu Rasuni]{.name data-type="being/npc"}, a journeyman draftsman of the yards, is a steady hand of no great gift. His sister [Helaruya Rasuni]{.name data-type="being/npc"}, who keeps his rooms and has never been apprenticed, draws better than anyone in the loft but its master. She learned from watching her brother's work and correcting it, and for two years she has drawn by night on the floor of a rented warehouse in [Zatturel]{.name data-type="place/site"}, the newcomers' quarter, and her brother has carried her lines into the loft by day as his own. Both lines were accepted and sold. One of them is a fast merchantman now building in three yards at once.
 
 **Who knows.** [[being-brshrskn|Abarash Rusakuni]], the master of the loft, knows. He watched Pazasu chalk out the second line on the loft floor and saw a man copying a drawing he did not understand. He has said nothing, because the guild's masters would strike the brother from the yards and Abarash wants the lines. Helaruya does not know that he knows.
 

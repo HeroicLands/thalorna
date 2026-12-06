@@ -27,11 +27,16 @@ Four centuries ago the whole of a steppe host, [[lore-hndrdbnnrs|the Storm of th
 
 The foothills are uplands with a desert under them, which is an unusual combination and the reason the [[affiliation-svapnasarisameja|Svapnasari-sameja]] keeps its houses here. The dream-sect's monasteries stand at a handful of edge-towns along the march road, high enough for the cold and dry enough for the quiet. The Sameja contests nobody's authority over public religion. That suits a frontier where the public religion changes every fifty miles.
 
-The [[affiliation-khzrncnfdrtn|Khazrin]] hold the Descent to be their ancestral country and trace lineage-origins to named peaks above it, most of which no living member of the house concerned has seen. Their own name for it, **Dranavár**, is close enough to [[place-drenavrspn|the Drenavar Spine]] half a world away that travelers' tales confuse the two with some regularity.
+The [[affiliation-khzrncnfdrtn|Tellumi]] houses of the west hold the Descent to be the road their ancestors walked down, and every Tellumi house traces its lineage to one of the seven named peaks of the north face, from [[place-vursettnhr|Vursettenhur]], the wind peak at the western end above the Descent, to [[place-yermimtnhr|Yermimtenhur]] under the Eastern Reach. Most of those peaks no living member of the house concerned has seen. In the high valleys under the wind peak, above the Descent's eastern hills, live the [[affiliation-tenhurmi|Tenhurmi]], a small herding people who name the same seven peaks and come down to Mernagord once a year for salt. The Tellumi name for the Descent, **Dranavár**, is close enough to [[place-drenavrspn|the Drenavar Spine]] half a world away that travelers' tales confuse the two with some regularity.
+
+## Converging Interests {#present}
+
+No pass is needed here, and a caravan crosses with a drover who has been that way before and no guide. Salt, horses and hides come east on [[place-marchroad|the march road]], and cotton, worked metal and grain go west. In a lean season the [[affiliation-dunhartrbs|Dunhara tribes]] come east too, in numbers, which is why a kingdom holds the march and no janpoda does. The [[affiliation-svapnasarisameja|Svapnasari-sameja]] keeps its monasteries at a handful of edge-towns along the road, high enough for the cold and dry enough for the quiet, and contests nobody's authority over public religion on a frontier where the public religion changes every fifty miles. The Tellumi houses of the west hold the Descent to be the road their ancestors walked down, and the [[affiliation-tenhurmi|Tenhurmi]] herders in the high valleys above it come down to Mernagord for salt and name the same seven peaks the Tellumi houses root themselves in.
 
 ## See Also {#see-also}
 
 - [[place-graznmntns|The Grazian Mountains]] · [[place-sthrnwall|the Southern Wall]]
 - [[place-dunharargn|Dunhara]] · [[place-khzryndsrtrgn|Khazrin Desert]] · [[place-drenavrspn|the Drenavar Spine]]
-- [[scenario-roadroundwall|The Road Round the Wall]]
-- [[scenario-sprngbfrbnnr|The Spring Before the Banner]]
+- [[place-vursettnhr|Vursettenhur]] · [[affiliation-tenhurmi|the Tenhurmi]] · [[place-vurdil|Vurdish]]
+- [[scenario-roadroundwall|The Road Round the Wall]]{.show}
+- [[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}

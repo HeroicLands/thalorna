@@ -13,7 +13,7 @@ data:
   lore: [zhazho]
   culture: tantsouclt
   homes: [doulwen]
-  affiliations: {doulwenprv: {rank: 5, office: Prince}, tantsouempr: {rank: 7}}
+  affiliations: {doulwenprv: {rank: 2, office: Prince}, tantsouempr: {rank: 7}}
   socialTies:
     being-tengrauemp: patron
     being-rinzhowngsn: rival
@@ -401,7 +401,7 @@ Chengzho (Rising Dragon) is the Prince of [[affiliation-doulwenprv|Doulwen Provi
 
 **The ear.** He is the Prince the young Emperor listens to. The other three Princes watch him in [[lore-weizhairui|The Jade Fan Dance]] (_Wei Zhai Rwi_), since the court's favor shifts with every reading of the stars, and a Prince who rises quickly is the one they work hardest to bring down.
 
-**The embassy.** When the embassy of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] reaches [[place-zhowen|Zhowen]] asking for direct relations with the Empire, he takes it up first and openly, for the foreign weight it adds to his hold on the Emperor's ear. The court reads the request as a breach of the Speaker's protocol, and the other three Princes each read the embassy as a move against them and work to turn it against him ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]).
+**The embassy.** When the embassy of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] reaches [[place-zhowen|Zhowen]] asking for direct relations with the Empire, he takes it up first and openly, for the foreign weight it adds to his hold on the Emperor's ear. The court reads the request as a breach of the Speaker's protocol, and the other three Princes each read the embassy as a move against them and work to turn it against him ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}).
 
 ## Psyche
 
@@ -439,6 +439,6 @@ He rises quickly, which makes him every other Prince's first target, and his hol
 
 ## Plot Hooks
 
-1. [[scenario-flngnwrgn|A Filing in the New Reign]]: Chengzho's officers need the embassy's papers filed in the right office of the chancellery ahead of the cross-referencing that would hold them for a year, and three other households want them misfiled.
+1. [[scenario-flngnwrgn|A Filing in the New Reign]]{.show}: Chengzho's officers need the embassy's papers filed in the right office of the chancellery ahead of the cross-referencing that would hold them for a year, and three other households want them misfiled.
 2. **The reading.** A reading of the stars could raise his family or destroy it, and his officers want a party to learn which Tanchei is to give the next reading before the other Princes reach him.
 3. **The foreign weight.** He wants the embassy seen with him and not without him, and asks a party to keep an embassy servant from carrying a message to another Prince's officers.

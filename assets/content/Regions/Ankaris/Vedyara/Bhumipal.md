@@ -21,7 +21,8 @@ data:
           A Bihra—an outcaste, one outside the order—is put out of every order of the Maharava's kingdom, barred from the temples and owed no protection.
       - level: 1
         title: Bonded Servant
-        description: Bound by debt or birth to a household, owing labor and lacking the standing to hold land.
+        description: >-
+          Bound by debt or birth to a household, owing labor and lacking the standing to hold land.
       - level: 2
         title: Karmija
         description: >-
@@ -32,32 +33,37 @@ data:
           Born to the productive tarona—merchants, herders and landholders, whose wealth sustains the court and its temples.
       - level: 4
         title: Sentija
-        description: Born to the warrior tarona, bearing arms by right and owing service in the Maharava's host.
+        description: >-
+          Born to the warrior tarona, bearing arms by right and owing service in the Maharava's host.
       - level: 5
         title: Ritrija
         description: >-
           Born to the priestly tarona, keeper of rite and learning, without whose sanction no royal act is complete.
       - level: 6
-        title: Samonta
-        description: A clan-chieftain holding land of the Maharava and sitting on the martial council.
-      - level: 8
         title: Maharava
         description: >-
           The great king himself, in whom the martial council and the priestly court alike find their sanction.
     offices:
-      Maharava: The great king, ruling by descent and confirmed by the rites the Varnuka ushtakas perform.
-      Rojni: The chief queen, holding her own revenues, household and voice at court.
-      Yuvarava: The designated heir, commonly given a province to govern as his apprenticeship.
-      Montrin: Minister of the crown, one of the small council through which the kingdom is actually run.
-      Purohata: Royal chaplain, who performs the rites on which the king's legitimacy rests.
-      Rajagorva: The king's own teacher and spiritual authority, whose counsel outweighs any minister's.
-      Senapavi: Commander of the host, holding the martial council's confidence as well as the king's.
-      Dandanayeka: Magistrate and keeper of the king's justice within a district.
-      Koshadyoksha: Superintendent of the treasury, answerable for revenue, stores and the mint.
+      Yuvarava: >-
+        The designated heir, commonly given a province to govern as his apprenticeship. Held by a Sentija of the royal line.
+      Montrin: >-
+        Minister of the crown, one of the small council through which the kingdom is actually run. Held by a Ritrija or a Sentija.
+      Purohata: >-
+        Royal chaplain, who performs the rites on which the king's legitimacy rests. Held by a Ritrija.
+      Rajagorva: >-
+        The king's own teacher and spiritual authority, whose counsel outweighs any minister's. Held by a Ritrija.
+      Senapavi: >-
+        Commander of the host, holding the martial council's confidence as well as the king's. Held by a Sentija.
+      Dandanayeka: >-
+        Magistrate and keeper of the king's justice within a district. Held by a Sentija or a Ritrija.
+      Koshadyoksha: >-
+        Superintendent of the treasury, answerable for revenue, stores and the mint. Held by a Danhija or a Ritrija.
       Samonta: >-
-        A chieftain holding land of the king in return for service, and the kingdom's chief source of both strength and rebellion.
-      Dutsa: Envoy to a foreign court, whose person is protected by custom on both sides of the frontier.
-      Ganoka: Court astrologer, fixing the auspicious hour for campaigns, marriages and coronations.
+        A chieftain holding land of the king in return for service, and the kingdom's chief source of both strength and rebellion. Held by a Sentija.
+      Dutsa: >-
+        Envoy to a foreign court, whose person is protected by custom on both sides of the frontier. Held by a Ritrija or a Sentija.
+      Ganoka: >-
+        Court astrologer, fixing the auspicious hour for campaigns, marriages and coronations. Held by a Ritrija.
   seat: sandyapur
   population: {actual: 2000000}
   territorial_population: {actual: 2000000}
@@ -115,11 +121,27 @@ The treaty binds the Kingdom. It does not bind the [[affiliation-dunhartrbs|Dunh
 
 Four centuries ago a steppe host, [[lore-hndrdbnnrs|the Storm of the Hundred Banners]], came down the Western Descent and overran the whole of the march before it turned west across the desert. Every fort on the road was built after that, and with it in mind. Marupal's host lies unburned where the Descent opens onto the road, on [[place-lantustal|Lantustal]], a cursed field the road bends round and the companies chain off at dusk, and its burned capital, [[place-ludrapur|Ludrapur]], is where the companies winter.
 
+## Current Situation {#present}
+
+The crown's standing is a matter of arrears. The Maharava keeps the road by paying the five companies out of the escort money, and the **Koshadyoksha** reads the revenue and the charge against it out together at the season's end. One company, Umarti Daritan's, has gone two seasons without its full pay, and a lean season is coming. A caravan master who finds the escort dear can decline it and pay the same money at the next well, so every unpaid month moves a little of the road's revenue out of the crown's hands and into the companies'.
+
+The **Martial Council** confirms the line of Maharavas and sits before and after each caravan season. Its Samontas hold the forts and the wells between them, and a Samonta's loyalty to the court lasts as long as the court's pay. The **Priestly Court**, small and drawn from the town temples, keeps the calendar and the law, and its **Ganoka** fix the hours for the crown's ceremonies.
+
+The treaty with [[affiliation-kngdmmrdd|the Kingdom of Amradad]] is in force and is not the danger. The danger is the [[affiliation-dunhartrbs|Dunhara tribes]], who signed nothing, and a lean season sends their sheikhs to the road. Meanwhile the dream-tower at [[place-svapnastambha|Svapnastambha]] is a dispute between the **Montrin** and the monastery over who may read the sleepers' record, and the Collective's letters on the sand are exposed to a closed road.
+
 ## Economy
 
 Salt is raked on the coast and goes inland and west by the wagonload, and dried fish goes the same way. Horses, hides and the wool of the sand come east; cotton, grain, worked metal and the manufactured goods of the river country go west. The march grows little and carries much.
 
 The crown does not tax the road by the bale. It sells escort, by the wagon and by the stage, collected at Sandyapur for the first stage and at [[place-ashvapada|Ashvapada]] for the second, and a caravan that declines the escort pays the same money at the next well. The escort money is the largest item of royal revenue and the companies are the largest charge against it, and the two figures are read out together at the season's end.
+
+## History {#history}
+
+The Bhumipal were Samontas of the salt coast, a family with a fort, salt pans and boats behind the spit at Sandyapur. The march before them was [Marupal]{.name data-type="affiliation/polity"}, whose last king died with his host at [[place-lantustal|Lantustal]] in the spring of 315 when [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] came down the Western Descent ([[lore-marupalfl|the Fall of Marupal]]). The clan had put its people and horses in the boats and stood off behind the spit until the host turned west, which left it the one fighting family of the march still whole.
+
+About 325 it rode up the road and held the empty march ([[lore-bhmplraise|the Raising of Bhumipal]]). The first Maharava, [Kavrabira]{.name data-type="being/npc"}, seated his court at Sandyapur, swore the first treaty with Amradad, hired the first companies by the season and began the forts of [[place-marchroad|the march road]], one at each stage of water. Ludrapur, Marupal's burned capital, was never reoccupied as a court. The men who built the forts became the Martial Council that confirmed him, and it has confirmed every Maharava since.
+
+The Third Compact was sworn at the Mahva-Melka of 320 ([[lore-thirdcmpct|the Third Compact]]), five years before the raising, and the kingdom holds no seat in the Assembly of the Compact that grew from it. Its history after the raising is the history of the road: the forts kept, the treaty renewed each generation, the companies paid or not paid.
 
 ## Relations
 

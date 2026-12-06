@@ -39,29 +39,23 @@ data:
         title: Ritrija
         description: >-
           Born to the priestly tarona, keeper of rite and learning, without whose sanction no act of the sabhra is complete.
-      - level: 6
-        title: Sabhasadaka
-        description: >-
-          A seated member of the sabhra, sent by a constituent village at its turn or by a shrena holding a reserved seat, and answerable to those who sent him.
-      - level: 7
-        title: Sabhapavi
-        description: >-
-          The convening priest, who puts the sabhra's questions and declares what it has agreed. He presides and does not rule, and only the ordained may hold the office.
     offices:
       Sabhapavi: >-
-        The senior priest of the central temple, who convenes the sabhra, puts its questions and declares what it has agreed.
+        The senior priest of the central temple, who convenes the sabhra, puts its questions and declares what it has agreed. Held by a Ritrija.
       Smiritibhara: >-
-        The Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents, and recites them when the sabhra asks.
+        The Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents, and recites them when the sabhra asks. Held by a Ritrija.
       Koshadyoksha: >-
-        Superintendent of the temple treasury, answerable for the granary reserve, the endowments and the tithe rolls.
+        Superintendent of the temple treasury, answerable for the granary reserve, the endowments and the tithe rolls. Held by a Danhija or a Ritrija.
       Ganoka: >-
-        The reckoner, who fixes the ritual calendar, keeps the survey of the fields and computes each village's share of the water.
+        The reckoner, who fixes the ritual calendar, keeps the survey of the fields and computes each village's share of the water. Held by a Ritrija.
       Dutsa: >-
-        The envoy who carries the sabhra's word to a neighboring janpoda, to a patron court and to the Melka.
+        The envoy who carries the sabhra's word to a neighboring janpoda, to a patron court and to the Melka. Held by a Ritrija or a Sentija.
       Senoni: >-
-        Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends.
+        Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends. Held by a Sentija.
       The Twenty-Eight: >-
-        The heads of the twenty-eight hereditary panning-families, who meet quarterly, settle disputes among themselves and speak with one voice on the panning regime.
+        The heads of the twenty-eight hereditary panning-families, who meet quarterly, settle disputes among themselves and speak with one voice on the panning regime. Held by a Danhija.
+      Sabhasadaka: >-
+        A seated member of the sabhra, sent by a constituent village at its turn or by a shrena holding a reserved seat, and answerable to those who sent him. Held by a Karmija or above.
   seat: suvargeri
   population: {actual: 35000}
   territorial_population: {actual: 35000}
@@ -100,7 +94,7 @@ The three are of a size, were built within a century of each other, and house Ma
 Three senior priests hold the temples:
 
 - [Suryamaha Hirenya-Padsa]{.name data-type="being/npc"} of Upper Suvargeri, in his seventies, the senior of the three by age and the senior theologian of the Suvargeri Mahajaya tradition.
-- [Podmashri Kaneka-Hasta]{.name data-type="being/npc"} of Middle Suvargeri, a woman in her fifties, reckoned the most politically able of the three. By the rotation she is the present convening priest.
+- [[being-podmaskaneka|Podmashri Kaneka-Hasta]] of Middle Suvargeri, a woman in her fifties, reckoned the most politically able of the three. By the rotation she is the present convening priest.
 - [Vajranata Tomra-Mukhva]{.name data-type="being/npc"} of Lower Suvargeri, in his early forties, the youngest, recently elevated and still establishing his own voice.
 
 ## The Sabhra
@@ -128,6 +122,14 @@ Suvargeri is a Mahajaya janpoda through and through. In that tradition, the pres
 Shrines to [[affiliation-vyalendra|Vyalendra]] and [[affiliation-rasikara|Rasikara]] stand throughout the villages. The Rasikara shrine sits on the back slope of the mountain at the head of [[place-rasikarastrm|the Rasikara Stream]], a small stream that yields no gold, and panning in that stream is forbidden by tradition. Not all of the mountain's wealth belongs to Mahajaya's order, and Rasikara is allowed his own portion.
 
 The [Weighing]{.name data-type="lore/custom"} is Suvargeri's own rite. At each new moon, at the weighing-station, the previous moon's gold is weighed in public before the sabhra's representatives and the weights are recorded. Any Suvargeri may attend and watch. The whole mechanism rests on it: the gold is _visible_, nobody accumulates quietly, and the community knows every month how much gold has come out of the mountain and where it has gone.
+
+## Current Situation {#present}
+
+The gold is read aloud at the rail every new moon, and this season the figure is in question. Last moon's gold reads lighter than the panning families' own count when checked against the Reckoners' College's assay constants, and the convening priest, Podmashri Kaneka-Hasta of Middle Suvargeri, has to see an examiner up from Chendrapur before the next weighing. A buyer at the edge of the territory is also selling more gold to the coast than the distribution share explains, which points to a household holding more than the cap allows.
+
+Among **The Twenty-Eight**, a family head means to name his daughter to the family's seat while he lives to defend it, and no woman has sat at that table. The quarterly meeting decides it, and each of the other twenty-seven has been promised something by one side or the other.
+
+The Assembly of the Compact would like a sixth seat and the gold behind it, and the Twenty-Eight would like the cap kept exactly where it is. Suvargeri stays outside the Compact by its own constitution, and the janpoda's gold reaches the coast anyway.
 
 ## Defense
 
@@ -158,6 +160,14 @@ The Twenty-Eight
 ## Commerce and Currency {#commerce}
 
 Suvargeri's gold leaves the territory as the tribute weighed out to Bharyastan and as metal sold at the edge of the territory to buyers who pay in coin, and Chendrapur strikes its gold [[miscgear-suvorna|suvorna]] from it. Inside the janpoda, ordinary trade runs on the Vedyaran coin the Merchant Collective clears, and the common treasury does the lending a Collective house would do elsewhere. See [[lore-vdyrnbnkng|Vedyaran Banking]] for the system.
+
+## History {#history}
+
+The three Mahajaya temples were raised about fifteen centuries ago, within a century of one another and of a size, around the Gold Mountain ([[lore-hghlndfndn|the Highland Foundations]]). The Gold Constitution came in one provision at a time across those centuries, each following a near-failure of the arrangement before it. The cap on personal holdings is six centuries old: a wealthy family tried to buy an amendment to the panning rolls in its own favor, the attempt was found out, the family was stripped of all its gold and exiled, and the cap was written into law.
+
+About 80 BF raiders from a neighboring hill kingdom took a month's gold from the weighing-station. Bharyastan's king Dursabira rode them down in the gorges and returned the gold by weight, and at the next weighing the janpoda and the king swore the treaty of horse for gold ([[lore-lastgldrd|the Last Gold Raid]]). The guard was raised to three hundred, observation posts were set on the high slopes and the Raiders' Cairn stands where the raiders fell.
+
+About 415 the kingdom of Daunapur marched on Suvargeri with Danurkot graduates in its companies. The academies recalled them, and they rode with Bharyastan's horse to stop the host at Sharamukha ([[lore-hghlndwar|the Highland War]]). Suvargeri has not been seriously threatened since.
 
 ## Outside the Ladder
 

@@ -22,7 +22,7 @@ sohl: {system: {weightBase: 120, valueBase: 0, qualityBase: 0, durabilityBase: 2
 The town does not know. A party of [[affiliation-univperavel|University]] scholars lodged at Lámanis in the autumn, measured the well, and left a day later with a long case on a mule. At midwinter the water sank, and by spring the basin was dry. The grove-elder of the orchard, [[being-gulmandelvan|Gulmand Élvannde]], says that the stone was taken, and he has written to the court at Péravel and been answered with an invitation to submit a petition.
 
 :::secret {title="Where the stone is"}
-The stone is in a chapterhouse collection at Péravel, entered in the catalog of the Keeper of the Collections, [[being-netharahalre|Néthara Halren]], as a bowl of worked stone, without the name of the well. The Keeper records its origin, the day it was lifted and the name of the guard who lifted it in a private ledger in a cipher of her own, and a copied leaf of that ledger is loose in the capital ([[scenario-kprscphr|The Keeper's Cipher]]).
+The stone is in a chapterhouse collection at Péravel, entered in the catalog of the Keeper of the Collections, [[being-netharahalre|Néthara Halren]], as a bowl of worked stone, without the name of the well. The Keeper records its origin, the day it was lifted and the name of the guard who lifted it in a private ledger in a cipher of her own, and a copied leaf of that ledger is loose in the capital ([[scenario-kprscphr|The Keeper's Cipher]]{.show}).
 :::
 
 ## Its Story {#its-story}

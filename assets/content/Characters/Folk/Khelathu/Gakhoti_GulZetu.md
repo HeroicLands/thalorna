@@ -4,7 +4,7 @@ name: {full: Gakhoti Gul'Zetu}
 type: being
 subType: npc
 description: "The Overseer of the Sea-Gate at Gar-Anlaghet, who collects the Gar-Au's customs duty from the ten delta selatu and licenses the foreign factors."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

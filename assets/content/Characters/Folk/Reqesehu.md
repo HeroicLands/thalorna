@@ -4,7 +4,7 @@ name: {full: Reqesehu, khel: [reqe]}
 type: being
 subType: npc
 description: "A scribe whose estate, when it fell in, proved to contain rather more than anyone had expected, and rather more than one party wanted found"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

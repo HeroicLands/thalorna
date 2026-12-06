@@ -4,7 +4,7 @@ name: {full: Wítharik ira Druthgar wur Waldburg}
 type: being
 subType: npc
 description: "A shipwright who builds river-boats at Waldburg with his kin and apprentices for traders and war-bands."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null
@@ -402,11 +402,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Wítharik ira Druthgar wur Waldburg is a 38-year-old man who stands 6'0" tall and is broad and solidly built. He has a diamond face with broad cheekbones, a lined forehead, and a heavy jaw that leads to a strong chin. His blue eyes sit beneath thick brows and run along a hull plank to find the line it should follow. A broad nose and thin lips complete his features. He has medium-toned skin weathered by outdoor work. His dark brown hair is matted from years of outdoor work. A notable feature is a burn scar on the right forearm.
+Wítharik ira Druthgar wur Waldburg is a 37-year-old man who stands 6'0" tall and is broad and solidly built. He has a diamond face with broad cheekbones, a lined forehead, and a heavy jaw that leads to a strong chin. His blue eyes sit beneath thick brows and run along a hull plank to find the line it should follow. A broad nose and thin lips complete his features. He has medium-toned skin weathered by outdoor work. His dark brown hair is matted from years of outdoor work. A notable feature is a burn scar on the right forearm.
 
 # Dossier {#dossier}
 
-Born at [[place-waldburg|Waldburg]] to a [[lore-varokhiclt|Varokh]] boatbuilding family, Wítharik came into the world of the shipwright through a combination of circumstance and aptitude.
+Born at [[place-waldburg|Waldburg]] to a [[lore-varokhiclt|Varokh]] boatbuilding family, Wítharik builds the river-boats that carry furs and captives down to the Nordmen buyers.
 
 Wítharik hails from a long line of shipwrights and inherited his family's business. He builds river-boats prized for carrying people and cargo through the shallow forest channels. Wítharik is a hard worker but struggles with the administrative side of the business. His temper can flare when things don't go according to plan, especially with clients who constantly change their requirements.
 
@@ -414,15 +414,15 @@ Wítharik hails from a long line of shipwrights and inherited his family's busin
 
 ### Personality
 
-Poor management skills, quick-tempered under stress.
+He is quick-tempered under pressure, and he keeps his accounts badly.
 
 ### Motivation
 
-Wítharik is driven by the desire to master his craft and secure a stable future. The uncertainties of life in shipwright work keep him vigilant and adaptable.
+Wítharik wants his boats to be the ones every crew on the rivers asks for, and his family's yard to outlast him.
 
 ### Strengths
 
-Expertise in constructing durable river-boats, strong work ethic.
+He builds river-boats that last in the shallow channels, and he works harder than anyone in his yard.
 
 ## Social
 

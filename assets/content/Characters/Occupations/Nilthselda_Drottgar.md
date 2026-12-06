@@ -4,7 +4,7 @@ name: {full: Nilthselda Drottgar}
 type: being
 subType: npc
 description: "The apothecary of Raltholm, who treats the hersvald's men and the poor alike and often gives her remedies away."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null
@@ -401,7 +401,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Nilthselda Drottgar is a 34-year-old woman who stands 5'7" tall and is slender. She has an oval face with sharp cheekbones, a broad forehead, and a heavy jaw that leads to a broad chin. Her deep-set gray eyes sit beneath straight brows, lending her a watchful gaze. A broad nose and wide lips complete her features. She has fair skin. Her blonde hair is braided and coiled at the nape.
+Nilthselda Drottgar is a 33-year-old woman who stands 5'7" tall and is slender. She has an oval face with sharp cheekbones, a broad forehead, and a heavy jaw that leads to a broad chin. Her deep-set gray eyes sit beneath straight brows, lending her a watchful gaze. A broad nose and wide lips complete her features. She has fair skin. Her blonde hair is braided and coiled at the nape.
 
 # Dossier {#dossier}
 

@@ -15,6 +15,18 @@ data:
   affiliations: {ordoarcanis: {rank: 4}, kingdmdnvr: {rank: 4, office: Ambassador}}
   gender: male
   species: humanflk
+  born: "667.120"
+  died: null
+  height: 6' 0"
+  weight: 170 lbs
+  frame: medium
+  appearance:
+    eye_color: grey
+    hair_color: grey
+    skin_color: fair
+    complexion: [clear]
+    hair_style: short
+    extra_features: []
   packFolder: adventures
 sohl:
   items:
@@ -366,7 +378,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Aran Kélavren carries himself as a noble and a master of the Order: upright, unhurried, and dressed in good cloth cut for travel rather than display. He wears the Order's colors at his collar and the kingdom's at his shoulder, and he addresses strangers with the careful courtesy of a trained diplomat.
+Aran Kélavren is a 52-year-old man of 6'0" and medium build, with fair, clear skin, short gray hair and gray eyes. He carries himself as a noble and a master of the Order: upright, unhurried, and dressed in good cloth cut for travel rather than display. He wears the Order's colors at his collar and the kingdom's at his shoulder, and he addresses strangers with the careful courtesy of a trained diplomat.
 
 # Dossier {#dossier}
 

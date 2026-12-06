@@ -11,6 +11,7 @@ data:
   parents: [qapteltzaklrgn]
   population: {actual: 490}
   type: village
+  fortification: fortress
   market: local
   government: qapteltzakl
   packFolder: qapteltzakul
@@ -32,6 +33,10 @@ The priesthood is intensely focused on two deities: [[lore-puqilchaqundty|P'uqil
 ## Reagents
 
 Alchemists and mystics venture into the poisoned lands for crystalline formations ground into potent reagents, and for sulfurous compounds sold to alchemists in the northern cities. The cost in lives is enormous, and the priesthood keeps trade in them restricted.
+
+## The Failing or the Quarrel {#present}
+
+The temple's quartermaster sells every party its guides, provisions and blessings before the crossing south, and the priesthood takes heavy fees on the transit trade. Blood flows on the altars for P'uqil Ch'akun and Ts'uqil Ish'bal for the safe passage of whoever pays. Water is carried in or dug from deep wells, for the one lake is undrinkable. The priesthood restricts the trade in the reagents that alchemists and mystics bring out of the poisoned lands.
 
 ## See Also {#see-also}
 

@@ -4,7 +4,7 @@ name: {full: Grandmother House, teyu: [yaahosa]}
 type: place
 subType: settlement
 description: "The Grandmother House: the first and largest great house of the Canyon of Houses, where the canyon feast is held, the sun watcher names the days for every town, and the rain chief has called for a Dry Search."
-tags: [town, draft]
+tags: [town]
 data:
   culture: teyumiclt
   demonym: null
@@ -36,7 +36,7 @@ Outside the south wall lies the great mound, a long heap of earth and broken pot
 
 The sun watcher (_waimayo_) of the Grandmother House stands each morning at a marked stone on the roof of the back rooms and reads the sunrise against the canyon's south rim. On the morning of the sun-turning the sun comes up in a single notch in the rim, and the watcher calls the day from the roof. Every town reads its own sunrise against its own wall, but the canyon feast is held on the day the Grandmother House names, and runners (_ponuyo_) carry the count out along the roads so that the towns can start walking in time.
 
-## The Rain Chief and the House Head
+## The Present {#present}
 
 The house head (_hosamota_) is [[being-yalutseya|Yalutseya]] of the Cloud clan, a heavy, quiet woman of sixty who has kept the storerooms for twenty years and swore her oath in the doorway of [[place-hepuhosa|Hepuhosa]] across the canyon. Her younger brother [[being-waimahalu|Waimahalu]] is the rain chief (_lumamota_). At the feast he speaks first, and she decides who eats.
 
@@ -60,5 +60,5 @@ The Grandmother House kept its ladders up through all nine years of the [Year of
 [[lore-lumaponu|Rain Road]]
 : the faith of the chambers, and the Dry Search
 
-[[scenario-searchcnynfst|A Search at the Canyon Feast]]
+[[scenario-searchcnynfst|A Search at the Canyon Feast]]{.show}
 : a scenario set here

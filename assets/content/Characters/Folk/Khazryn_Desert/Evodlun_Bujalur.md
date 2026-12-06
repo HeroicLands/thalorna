@@ -438,7 +438,7 @@ She cannot keep a guest's question unanswered when the answer worries her.
 2. **The women's quarrel.** Two families of the camp dispute a mare, and she wants a witness the League will believe that the mare was bred in the camp.
 
 :::secret {title="What she knows"}
-She knows that the riders of the man gathering the northern tribes ate her husband's salt at the end of summer and offered him herds, and she fears what the custom asks of a camp that broke the truce. Asked about those riders as a guest, she answers before he can: [[scenario-trcecmpsmrch|The Truce Camps of the March]].
+She knows that the riders of the man gathering the northern tribes ate her husband's salt at the end of summer and offered him herds, and she fears what the custom asks of a camp that broke the truce. Asked about those riders as a guest, she answers before he can: [[scenario-trcecmpsmrch|The Truce Camps of the March]]{.show}.
 
 **Hook: the answer at the fire.** A guest who asks about the riders who came at the end of summer hears her answer first.
 :::

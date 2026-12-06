@@ -27,7 +27,7 @@ The foothills above the city are cut by dry watercourses that carry snowmelt for
 
 ## Trade and Life
 
-Mernagord lives on the road and on salt. The salt pans lie on a dry lake-bed three hours west of the walls, and from them comes the white and the gray salt that is sold across the Descent into the [[place-vedyarargn|Vedyara Region]]'s northwestern marches and west as far as the Dunhari oases. Caravans from the west reach Mernagord without a guide, for the Descent is the one stretch of the range that needs none, and they leave with salt, dates, palm-sugar and the hard cheese of the oasis herds. The remainder of the economy is the traditional oasis life: gardens, groves, date wine for the [[affiliation-kngdmmrdd|Kingdom's merchants]], and the spare cash of caravans resting between the sand and the sea.
+Mernagord lives on the road and on salt. At the end of every summer the Tenhurmi come down from the mountain to the salt market outside the walls with wool, hard cheese and hides, and go back up with salt and grain. The salt pans lie on a dry lake-bed three hours west of the walls, and from them comes the white and the gray salt that is sold across the Descent into the [[place-vedyarargn|Vedyara Region]]'s northwestern marches and west as far as the Dunhari oases. Caravans from the west reach Mernagord without a guide, for the Descent is the one stretch of the range that needs none, and they leave with salt, dates, palm-sugar and the hard cheese of the oasis herds. The remainder of the economy is the traditional oasis life: gardens, groves, date wine for the [[affiliation-kngdmmrdd|Kingdom's merchants]], and the spare cash of caravans resting between the sand and the sea.
 
 The city is plain and old. Its walls stand on the foundations of the original city, rebuilt by every generation since, and the courtyard houses inside are of the same adobe and palm-beam as the first Tellumi built. A family counts its grandfathers' wells and its great-grandfathers' graves.
 
@@ -41,7 +41,7 @@ Atarzád merchants have sounded Hemvanai out about a trade compact. The exile ho
 
 - **The compact.** Hemvanai wants an envoy he can trust to carry an offer to Amradad and a reply back, and the exile houses want to be sure he does not. A party could carry both messages and be paid by both.
 - **The lean season.** When winter is hard in [[place-dunharargn|Dunhara]] the tribes come east over the Descent, in numbers and hungry. The oasis has seen it before, and Hemvanai's men are not enough to turn them. A party on the road in that season finds out how much of its safety depends on a purchase made last autumn.
-- **The ancestral peaks.** The older genealogies root the houses in named peaks above the Descent, and a family with a dispute over precedence would pay to have a peak climbed and a claim proved. The upper slopes are cold, steep and unmapped.
+- **The ancestral peaks.** The genealogies root each house in one of the seven peaks of the roll, and the house of Mernagord's is [[place-vursettnhr|Vursettenhur]], the wind peak above the city. A family with a dispute over precedence pays to have a peak climbed and a claim proved. The upper slopes are cold and steep, and the only people who know them are the [[affiliation-tenhurmi|Tenhurmi]], the herders of the high valleys under the wind peak, who come down to the city's salt market at the end of every summer and take a climber up for a price.
 - **The pans.** The salt-lake is a white glare in summer, and the crust over the brine will bear a camel in the morning and not at noon. Workers lost to it are not recovered.
 
 ## See Also {#see-also}
@@ -61,5 +61,11 @@ Atarzád merchants have sounded Hemvanai out about a trade compact. The exile ho
 [[place-ushtraber|Ushtra-ber]] and [[place-vahurdash|Vahurdash]]
 : the other two cities still under Tellumi princes
 
-[[scenario-sprngbfrbnnr|The Spring Before the Banner]]
+[[place-vursettnhr|Vursettenhur]]
+: the wind peak, the house's peak, above the city
+
+[[affiliation-tenhurmi|The Tenhurmi]]
+: the herders of the mountain, who come down to the salt market
+
+[[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}
 : a scenario set here

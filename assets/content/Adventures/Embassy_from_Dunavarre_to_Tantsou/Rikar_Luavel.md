@@ -88,7 +88,7 @@ None.
 
 ## Plot Hooks
 
-1. **The horse lines.** At the margin of [[place-ukuaraelwen|Úkua-Araelwen]], the horses and the main retinue stay outside the trees. Rikar asks the party how long it means to be gone by the outside count, because his fodder will not wait on the forest's ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]).
+1. **The horse lines.** At the margin of [[place-ukuaraelwen|Úkua-Araelwen]], the horses and the main retinue stay outside the trees. Rikar asks the party how long it means to be gone by the outside count, because his fodder will not wait on the forest's ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}).
 2. **The huntsman's place.** The embassy's huntsman's place stands vacant, and Rikar wants someone in it who can find game and water on the road. He asks a party member who knows the country to take it.
 
 :::secret {title="What the Game Master knows"}

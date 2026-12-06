@@ -33,7 +33,7 @@ data:
 
 # Appearance {#appearance}
 
-Thalmthira Vruldaruk is a 46-year-old woman of 5'8" and heavy build, with fair, ruddy, weathered skin, greying brown hair under a wool hood and hazel eyes. She carries a tally-board and a knife at her belt and uses both.
+Thalmthira Vruldaruk is a 46-year-old woman of 5'8" and heavy build, with fair, ruddy, weathered skin, graying brown hair under a wool hood and hazel eyes. She carries a tally-board and a knife at her belt and uses both.
 
 # Dossier {#dossier}
 

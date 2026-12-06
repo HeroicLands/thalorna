@@ -49,10 +49,8 @@ data:
       - level: 8
         title: Sovereign
         description: >-
-          The crown itself, from which all other standing in the realm derives and to which all fealty within it ultimately runs.
+          The crown itself, from which all other standing in the realm derives and to which all fealty within it ultimately runs. Reigns under the Charter of Rights: takes counsel of the Council of Peers on war, the great offices and the crown's grants, levies only by the estates' consent, leaves the chartered cities their own law, and appoints and dismisses the great officers below.
     offices:
-      King: >-
-        Held by the Sovereign. Reigns under the Charter of Rights: takes counsel of the Council of Peers on war, the great offices and the crown's grants, levies only by the estates' consent, leaves the chartered cities their own law, and appoints and dismisses the great officers below.
       Chancellor: >-
         Held by a member of the Greater Nobility or above, appointed by the King. Keeps the great seal, issues the crown's writs, charters and grants under it, keeps their archive at Jalnasdal, and reads the King's business to the Council of Peers.
       Treasurer: >-

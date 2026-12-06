@@ -58,9 +58,9 @@ priests of the Twelve who would rather the whole question stayed closed.
 
 The shrine has survived because nobody could find it. That protection is wearing thin. This year more than one party is in the hills at once, each with a different manuscript, and the hill families who know how to speak to the guardians are being asked, bribed and threatened by turns to say what they know.
 
-See [[scenario-frgtnshrnthrvlhls|The Forgotten Shrine of the Túravel Hills]].
+See [[scenario-frgtnshrnthrvlhls|The Forgotten Shrine of the Túravel Hills]]{.show}.
 
 ## See Also {#see-also}
 
 - [[place-thuravelhills|Túravel Hills]] · [[affiliation-firstgods|the First Gods]]
-- [[scenario-frgtnshrnthrvlhls|The Forgotten Shrine of the Túravel Hills]]
+- [[scenario-frgtnshrnthrvlhls|The Forgotten Shrine of the Túravel Hills]]{.show}

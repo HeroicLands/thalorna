@@ -4,7 +4,7 @@ name: {full: Aqenmose, khel: [aqe]}
 type: being
 subType: npc
 description: "A cleric of middling rank in the house of Saq'aru, competent and unremarkable, and content to be both"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

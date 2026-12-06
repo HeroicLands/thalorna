@@ -3,7 +3,7 @@ shortcode: southrnmrch
 name: {full: Southern March}
 type: place
 subType: region
-description: The Bizarian League's southern frontier district—dry pastoral upland and hunting country on the caravan road from Karvashion toward Dunhara, held by Lord Vaskan for the League council.
+description: The Bizarian League's southern frontier district—dry pastoral upland and hunting country on the caravan road from Karvashion toward Dunhara, held in common by its village councils.
 tags: [region]
 data:
   demonym: null
@@ -11,15 +11,15 @@ data:
   parents: [byzariargn]
   borders: [{to: amradadrgn, bearing: S}]
   routes: [{to: amradadrgn, bearing: S, mode: land, days: 10, terrain: [road, hills]}]
-  population: {actual: null}
+  population: {actual: 730}
   packFolder: byzaria
 
 # terran_analog: "The dry south-eastern Anatolian plateau and its descent toward the Syrian steppe—Cilicia and the upper Euphrates marches."
 ---
 
-The Southern March is the frontier district of the [[affiliation-byzarianlg|Bizarian League]] on the south-eastern flank of [[place-byzariargn|Bizaria]], where the plateau dries out toward the border of the [[affiliation-kngdmmrdd|Kingdom of Amradad]] and the caravan road leaves [[place-karvashion2|Karvashion]] for [[place-dunharargn|Dunhara]]. It is pastoral upland—sheep, goats and horses on thin grass, hunting in the scrub and the gorges—and it is held for the League by a landed lord rather than a soldier, because the trouble it faces is the kind a landed lord handles: tolls, grazing rights, poachers, feuds and the occasional raid.
+The Southern March is the frontier district of the [[affiliation-byzarianlg|Bizarian League]] on the south-eastern flank of [[place-byzariargn|Bizaria]], where the plateau dries out toward the border of the [[affiliation-kngdmmrdd|Kingdom of Amradad]] and the caravan road leaves [[place-karvashion2|Karvashion]] for [[place-dunharargn|Dunhara]]. It is pastoral upland—sheep, goats and horses on thin grass, hunting in the scrub and the gorges—and it is held in common by its village councils rather than by a lord or a soldier, because the trouble it faces is the kind a village council handles: tolls, grazing rights, poachers, feuds and the occasional raid.
 
-Like the League's other marches it is common territory outside any city-state's charter. Its lord holds a commission from the League council in [[place-khryshteikhos2|Krusteikhos]] and answers to it for the paying and staffing of the district's garrison, a detachment of the joint army, while imperial officers hold the passes, the tariff and the muster in law. The commission is at present held by **Lord [[being-vaskan|Vaskan]] of the Southern March**, whose house has hunted this country for generations and who governs it in the manner of a great landowner: from the saddle, by custom, and with a memory for every family in it.
+Like the League's other marches it is common territory outside any city-state's charter. Its villages' councils hold it together, each governing its own village and its own grazing, and the district has no lord. The League council in [[place-khryshteikhos2|Krusteikhos]] pays and staffs the district's garrison, a detachment of the joint army, while imperial officers hold the passes, the tariff and the muster in law. The one great household in the upland is that of **Lord [[being-vaskan|Vaskan]]**, whose house has hunted this country for generations and who holds an estate in it by custom, from the saddle, with a memory for every family.
 
 ## Geography
 
@@ -31,27 +31,27 @@ The March's southern edge is Amradi border country—a line of hills and customs
 
 ## Hunting Country
 
-The upland is the finest hunting ground in the [[place-heladrgn|Hellád]], and its lords treat it as such. Wild boar root in the gorges, gazelle and wild sheep graze the high ridges, wolves follow the herds, and leopard are taken in the remotest country. The great hunts of the Southern March are its political season: the League's merchant-princes and foreign envoys are invited, the lord's hospitality is lavish, and more League business is settled around the hunting fires than in half the sessions of the council.
+The upland is the finest hunting ground in the [[place-heladrgn|Hellád]], and the landed households treat it as such. Wild boar root in the gorges, gazelle and wild sheep graze the high ridges, wolves follow the herds, and leopard are taken in the remotest country. The great hunts of the Southern March are its political season: the League's merchant-princes and foreign envoys are invited, Lord Vaskan's hospitality is lavish, and more League business is settled around the hunting fires than in half the sessions of the council.
 
-Vaskan hunts with trained beasts—hounds, hawks and coursing cats—and pays well for them. His animals come from the best trainers he can find, including [[being-akhrelrthllr|Akhrelu Reth'el'Leru]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]] across the sea, who has supplied the lord's kennels and mews for decades and whom Vaskan values because he treats the animals with consideration. The lord's huntsmen double as the March's rangers, and the lord's kennels have furnished war-dogs and scouting beasts for the League's border campaigns more than once.
+Vaskan hunts with trained beasts—hounds, hawks and coursing cats—and pays well for them. His animals come from the best trainers he can find, including [[being-akhrelrthllr|Akhrelu Reth'el'Leru]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]] across the sea, who has supplied the lord's kennels and mews for decades and whom Vaskan values because he treats the animals with consideration. Vaskan's huntsmen double as rangers on the upland, and his kennels have furnished war-dogs and scouting beasts for the League's border campaigns more than once.
 
 ## Garrison and Governance
 
-The March has no citadel. Its strength is the lord's own household—a mounted retinue of huntsmen, rangers and kinsmen who know the country—and a League detachment of conscript foot posted at the caravanserai-forts along the road, whose captains report to the lord and, through him, to the council. Justice is the lord's, under League law and the customs of the upland: grazing disputes, water rights, blood-feuds between herding clans and the assessment of tolls.
+The March has no citadel and no seat of government. Its strength is its villages' own herders and huntsmen, who know the country, and a League detachment of conscript foot posted at the caravanserai-forts along the road, whose captains report to the League council. Each village council gives justice for its own village, under League law and the customs of the upland: grazing disputes, water rights and blood-feuds between herding clans, with the assessment of tolls on the road settled between the councils.
 
-The relationship with [[affiliation-karvashion|Karvashion]] is close and unequal. The town's caravansary masters depend on the March to keep the Dunhara road open and its wells clean, and they pay for the privilege in tolls and in gifts to the lord; the lord depends on Karvashion for grain, coin and a market for the March's wool. Neither could do without the other.
+The relationship with [[affiliation-karvashion|Karvashion]] is close and unequal. The town's caravansary masters depend on the March to keep the Dunhara road open and its wells clean, and they pay for the privilege in tolls to the village councils and in gifts to the landed lord Vaskan; the March depends on Karvashion for grain, coin and a market for the March's wool. Neither could do without the other.
 
 ## Peoples {#peoples}
 
-The March's people are herders and villagers of upland Bizarian stock, conservative, clan-minded and worshippers of the [[affiliation-arldnpnthn|Aureldian Pantheon]] in the eastern rite, with a scattering of Dunhari-descended families along the caravan road who keep [[affiliation-ashanpnthn|Ashaian shrines]] and the honor code of the desert. Dunhari caravans pass through under the League's truce and camp at the caravanserais; Amradi drovers come up from Shorvakhend to buy sheep. The upland speaks [[skill-byzarnlng|Bizarian]] with its own accent and regards the coastal towns and cities as rich, soft and far away.
+The March's people are herders and villagers of upland Bizarian stock, conservative, clan-minded and worshippers of the [[affiliation-arldnpnthn|Aureldian Pantheon]] in the [[affiliation-eastrnrite|Eastern Rite]], with a scattering of Dunhari-descended families along the caravan road who keep [[affiliation-ashanpnthn|Ashaian shrines]] and the honor code of the desert. Dunhari caravans pass through under the League's truce and camp at the caravanserais; Amradi drovers come up from Shorvakhend to buy sheep. The upland speaks [[skill-byzarnlng|Bizarian]] with its own accent and regards the coastal towns and cities as rich, soft and far away.
 
 ## Economy
 
-The March lives on stock and passage. It sends wool, hides, cheese and horses down to Karvashion and [[place-byzaris|Bizaris]]—the hideworkers of Bizaris take the greater part of the March's leather—and sells sheep across the Amradi line. The caravan road brings tolls, escort fees and the trade of the caravanserais; incense, dyestuffs and Dunhari silver come up it, and Órashion iron and coastal wine go down. The hunts bring the lord prestige and the March the custom of the League's richest men, which the villages along the road have learned to charge for.
+The March lives on stock and passage. It sends wool, hides, cheese and horses down to Karvashion and [[place-byzaris|Bizaris]]—the hideworkers of Bizaris take the greater part of the March's leather—and sells sheep across the Amradi line. The caravan road brings tolls, escort fees and the trade of the caravanserais; incense, dyestuffs and Dunhari silver come up it, and Órashion iron and coastal wine go down. The hunts bring Vaskan prestige and the March the custom of the League's richest men, which the villages along the road have learned to charge for.
 
 ## Current Situation {#present}
 
-[[being-vaskan|Lord Vaskan]] holds the March for the League council, and the Dunhara road stays open on the strength of his household and the League's detachment of conscript foot at the caravanserai-forts. The caravansary masters of [[place-karvashion2|Karvashion]] pay him in tolls and gifts for its wells and their safety, and he depends on the town for grain, coin and a market for the March's wool. The great hunts are the March's political season, and the League's merchant-princes and foreign envoys are invited to the lord's fires. Imperial officers hold the passes, the tariff and the muster in law.
+The village councils hold the March together, and the Dunhara road stays open on the strength of their villages and the League's detachment of conscript foot at the caravanserai-forts. The caravansary masters of [[place-karvashion2|Karvashion]] pay tolls to the village councils and gifts to [[being-vaskan|Lord Vaskan]] for the road's wells and their safety, and the March depends on the town for grain, coin and a market for its wool. The great hunts of [[being-vaskan|Lord Vaskan]] are the March's political season, and the League's merchant-princes and foreign envoys are invited to his fires. Imperial officers hold the passes, the tariff and the muster in law.
 
 ## See Also {#see-also}
 
@@ -59,7 +59,7 @@ The March lives on stock and passage. It sends wool, hides, cheese and horses do
 : the region the March belongs to
 
 [[affiliation-byzarianlg|Bizarian League]]
-: the confederation that commissions its lord
+: the confederation whose council pays its garrison
 
 [[affiliation-karvashion|Karvashion]]
 : the town that anchors it
@@ -77,4 +77,4 @@ The March lives on stock and passage. It sends wool, hides, cheese and horses do
 : the League's other marches
 
 [[being-akhrelrthllr|Akhrelu Reth'el'Leru]]
-: trainer of the lord's beasts
+: trainer of Vaskan's beasts

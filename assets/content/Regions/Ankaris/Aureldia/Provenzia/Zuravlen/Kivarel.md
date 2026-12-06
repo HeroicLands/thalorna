@@ -50,5 +50,5 @@ The best land in the barony is the Blood-field of Kivarel, a quickening where th
 [[place-elthrembis|Eltrembis]]
 : the baron's seat
 
-[[scenario-kvrlfld|The Field at Kivarel]]
+[[scenario-kvrlfld|The Field at Kivarel]]{.show}
 : a harvest the tenants want seen through before the field is talked about

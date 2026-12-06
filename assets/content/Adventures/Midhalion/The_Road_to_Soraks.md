@@ -4,7 +4,7 @@ name: {full: The Road to Soraks}
 type: scenario
 subType: adventure
 description: "Up Alessa's north road to a city that sells its colonnades to pay its taxes, carrying an act that would take away its court, sealed with a dying governor's ring that makes every act since spring a forgery."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [alyssa, alyssar, vennara, lentora, skoraz]

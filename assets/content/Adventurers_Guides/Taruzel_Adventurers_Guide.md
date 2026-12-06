@@ -119,7 +119,7 @@ The empire in [[place-vylariargn|Viléria]] is officially correct and privately 
 
 ## People to Meet
 
-Every side on the coast courts [[being-zbzmjkdn|Zabuzum Jakuduni]], captain of [[affiliation-thetamzir|the Tamzir]] and a hero of the Shoals. In the veterans' halls a party meets [[being-rzznpddn|Razzina Padduni]] of Yamuzel and [[being-zlmrzzn|Zilmar Ezzinu]] of Besikar; on the water, the Free Captain [[being-nzzntrshn|Nazzuna Tarshuni]]; and in Besikar the banker [[being-trmnqzkn|Tirmana Qizikuni]], the Kubasum, [[being-yshdyjkdn|Yushuduya Jakuduni]], and this year's Arch-Consul, [[being-dnshkmn|Danashu Kumuni]]. At Yamuzel the admiral [[being-dlzrtndn|Delzuru Tanaduni]] wants a toll on the narrows. A chandler in Sharimun, a gladiator who won his freedom in its arena and a glassmaker whose birds stand in guild halls have their own business in the islands. These Taruzelians offer places to begin:
+Every side on the coast courts [[being-zbzmjkdn|Zabuzum Jakuduni]], captain of [[affiliation-thetamzir|the Tamzir]] and a hero of the Shoals. In the veterans' halls a party meets [[being-rzznpddn|Razzina Padduni]] of Yamuzel and [[being-zlmrzzn|Zilmar Ezzinu]] of Besikar; on the water, the Free Captain [[being-nzzntrshn|Nazzuna Tarshuni]]; and in Besikar the banker [[being-trmnqzkn|Tirmana Qizikuni]], the Kubasum [[being-yshdyjkdn|Yushuduya Jakuduni]] and this year's Arch-Consul, [[being-dnshkmn|Danashu Kumuni]]. At Yamuzel the admiral [[being-dlzrtndn|Delzuru Tanaduni]] wants a toll on the narrows. A chandler in Sharimun, a gladiator who won his freedom in its arena and a glassmaker whose birds stand in guild halls have their own business in the islands. These Taruzelians offer places to begin:
 
 ```sql
 SELECT address.slug AS _ref,
@@ -144,7 +144,7 @@ Campaigns start well from a debt. A house calls in a loan from a captain who can
 :::
 
 :::secret {title="How the ways in fit together"}
-**For the GM:** These ways in are written as scenarios. [[scenario-mnthbfrrvw|The Month Before the Review]] is the campaign frame for the month before the Fleet Review, and it gathers four: [[scenario-lstbtnrrws|The Last Boat Through the Narrows]] for the Review and the rising, [[scenario-frmnspttn|The Freeman's Petition]] for a Free Captain's claim carried into the Grand Council Hall, [[scenario-clsdroll|The Closed Roll]] for the Qizikuni's letters and the treasury's audit, and [[scenario-hllsndrfrtrs|The Hulls Under the Fortress]] for the strait seen from the Vilérian side. Across the strait, [[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]] is the frame in the capital of the empire Taruzel left.
+**For the GM:** These ways in are written as scenarios. [[scenario-mnthbfrrvw|The Month Before the Review]]{.show} is the campaign frame for the month before the Fleet Review, and it gathers four: [[scenario-lstbtnrrws|The Last Boat Through the Narrows]]{.show} for the Review and the rising, [[scenario-frmnspttn|The Freeman's Petition]]{.show} for a Free Captain's claim carried into the Grand Council Hall, [[scenario-clsdroll|The Closed Roll]]{.show} for the Qizikuni's letters and the treasury's audit, and [[scenario-hllsndrfrtrs|The Hulls Under the Fortress]]{.show} for the strait seen from the Vilérian side. Across the strait, [[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]{.show} is the frame in the capital of the empire Taruzel left.
 :::
 
 ## Where to Read Next

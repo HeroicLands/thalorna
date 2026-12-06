@@ -49,6 +49,10 @@ West, the plain ends at the foothills and the mountains, and the passes beyond l
 
 The herds move through it first, and the bands follow them. Meat, fat, robes and hides go east to the villages each autumn. Mountain sheep horn, obsidian and dried roots come over the passes from the western bands. Robes and pemmican go south to the Turquoise People, and once in a while a southern good comes back: a macaw feather, a copper bell, a piece of turquoise strung on a society head's necklace.
 
+## Current Situation {#present}
+
+The bands gather for the summer gathering at the Cottonwood Bend in early summer, and every band takes its place in the mile-wide camp circle. Each autumn the bands drive the herds between the cairn lanes, and several bands drive together at [[place-kuntontoshe|Kunton Toshe]]. Meat, fat, robes and hides go east to the villages each autumn, mountain sheep horn, obsidian and dried roots come over the passes from the western bands, and robes and pemmican go south to the Turquoise People.
+
 ## See Also {#see-also}
 
 [[place-tenlayargn|Tenlaya Region]]

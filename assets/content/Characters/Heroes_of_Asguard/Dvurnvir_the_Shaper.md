@@ -3,6 +3,7 @@ shortcode: dvrnvrshpr
 name: {full: Dvurnvir the Shaper, given: Dvurnvir, en: [the Shaper]}
 type: being
 subType: character
+description: "An alchemist and scholar of the Dreadspawn who tries to fuse two of them into a more perfect creature."
 tags: [paragon, heroes-of-asguard, mages]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {motefnir: {rank: 1}}
   gender: male
   species: humanflk
-  born: 668.146
+  born: unknown
   height: 5' 10"
   weight: 209 lbs
   frame: heavy

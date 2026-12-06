@@ -4,7 +4,7 @@ name: {full: Hasembe Camp}
 type: place
 subType: settlement
 description: "The well-camp on the Marches Road where the Hasembe hire out their riders and sell water to caravans."
-tags: [camp, well, south-marches, draft]
+tags: [camp, well, south-marches]
 data:
   demonym: null
   lore: []
@@ -31,5 +31,5 @@ A caravan comes here to water, to buy a skin of water for the stage beyond and t
 [[place-marchesroad|The Marches Road]]
 : the road the camp stands on
 
-[[scenario-nxtwllst|The Next Well East]]
+[[scenario-nxtwllst|The Next Well East]]{.show}
 : a scenario: a Bethuan caravan at Hasembe Camp needs an escort past the eastern stages before the Jackals sell it one

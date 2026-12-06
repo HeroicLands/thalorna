@@ -3,6 +3,7 @@ shortcode: garathenuqa
 name: {full: Gar-Thelqen'Uqa, en: [House of the Disk, The House of Sun]}
 type: affiliation
 subType: arcanetradition
+description: "The House of the Disk, the Khelathi arcane tradition of light, purifying heat and kingship, worked in the open at fixed hours."
 tags: [gethunu-lekhau, arcane, khelathi]
 data:
   culture: khelathiclt

@@ -31,7 +31,7 @@ Siderash buys nearly all it eats. The barley and sheep villages of the upper pla
 
 ## Who Rules and Keeps Order {#who-rules}
 
-[[affiliation-khryshteikhos|Krusteikhos]] holds the town, which lies nearer the capital than any other mining place, and its Merchant Hall farms the iron to three houses that buy it at a fixed price each season. A resident bailiff chosen by those houses sits in the gatehouse, and a squad of the city's guards keeps the road. The Lord of the Northern March, who is by custom a Krustéikhian, has no authority inside the walls, and the bailiff says so politely and often.
+[[affiliation-khryshteikhos|Krusteikhos]] holds the town, which lies nearer the capital than any other mining place, and the [[place-merchanthall|Merchant Hall of Krusteikhos]] farms the iron to three houses that buy it at a fixed price each season. A resident bailiff chosen by those houses sits in the gatehouse, and a squad of the city's guards keeps the road. The Lord of the Northern March, who is by custom a Krustéikhian, has no authority inside the walls, and the bailiff says so politely and often.
 
 ## The Present {#present}
 

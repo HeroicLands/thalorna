@@ -37,7 +37,7 @@ data:
 
 # Appearance {#appearance}
 
-Kessa Torrek is a 47-year-old woman of 5'4" and light build, with light, clear skin, greying brown hair pinned up under a cap and hazel eyes. Ink is worn into the creases of her fingers. She dresses in dark wool and carries a bundle of tally-sticks on a thong at her belt.
+Kessa Torrek is a 47-year-old woman of 5'4" and light build, with light, clear skin, graying brown hair pinned up under a cap and hazel eyes. Ink is worn into the creases of her fingers. She dresses in dark wool and carries a bundle of tally-sticks on a thong at her belt.
 
 # Dossier {#dossier}
 

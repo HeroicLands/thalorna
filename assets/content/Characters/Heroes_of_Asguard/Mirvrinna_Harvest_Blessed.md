@@ -3,6 +3,7 @@ shortcode: mrvrnhrvstblsd
 name: {full: Mirvrinna Harvest-Blessed, given: Mirvrinna, en: [Harvest-Blessed]}
 type: being
 subType: character
+description: "A priest of Frodvin who saves her village from famine with a rite at the standing stones of Vuldvangur."
 tags: [paragon, heroes-of-asguard, clergy]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, frodvin: {rank: 3}}
   gender: female
   species: humanflk
-  born: 684.47
+  born: unknown
   height: 5' 5"
   weight: 141 lbs
   frame: medium

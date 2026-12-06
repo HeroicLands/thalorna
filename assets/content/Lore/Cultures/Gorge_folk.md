@@ -4,7 +4,7 @@ name: {full: Gorge-folk}
 type: lore
 subType: culture
 description: "The gorge-folk of the Central Rainforests: portage and trade-post tribes where the north-flowing rivers cut through the highland spurs."
-tags: [draft]
+tags: []
 data:
   lang: ekpe
   appearanceProfile:

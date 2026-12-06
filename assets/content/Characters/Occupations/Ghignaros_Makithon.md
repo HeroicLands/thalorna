@@ -4,7 +4,7 @@ name: {full: Ghígnaros Makithon}
 type: being
 subType: npc
 description: "A herald of Thirenae from a minor noble family, with thirty years of service crying notices for the council and the town's nobility."
-tags: [draft, administration]
+tags: [administration]
 data:
   icon: icon-person
   templatePriority: null
@@ -422,7 +422,7 @@ Authoritative, experienced, respected for his deep understanding of heraldic tra
 
 ## Social
 
-Ghígnaros is affiliated with the [City Heralds' Guild]{.name data-type="affiliation/guild"}.
+Ghígnaros is affiliated with the heralds' guild.
 
 As a Helionite herald, Ghígnaros occupies a recognized social niche within Helionis society.
 

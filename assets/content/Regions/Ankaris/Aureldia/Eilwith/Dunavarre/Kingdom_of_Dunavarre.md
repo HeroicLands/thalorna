@@ -24,13 +24,14 @@ data:
           Bound in service or debt, and answerable through a master rather than at the Synod's courts.
       - level: 2
         title: Subject
-        description: Free at law, taxed, protected and governed—and with no voice whatever in how.
+        description: >-
+          Free at law, taxed, protected and governed—and with no voice whatever in how.
       - level: 3
         title: Freeman of a Chartered Town
         description: >-
           Enrolled in a town holding a Synod charter, with its markets, its courts and its guild rights.
       - level: 4
-        title: Noble
+        title: "Noble"
         description: >-
           Permitted to practice an art the Synod regulates—physic, letters, minor sorcery—under its inspection.
       - level: 5
@@ -38,15 +39,20 @@ data:
         description: >-
           Admitted to the Synod's instruction, sworn to its discipline and beginning to be trusted with its business.
     offices:
-      Prime Marendos: Presiding mage of the Synod and the realm's head of state, chosen by the Elder Marendos from among themselves.
-      Captain-General: Commander of the realm's forces, serving the Synod that appoints him and never himself a mage.
-      Justiciar: Chief of the realm's courts, applying a law the Synod writes and may revise at will.
-      Bursar: Keeper of the realm's revenue and of the Synod's own considerable endowment.
-      Warden of the Ports: Officer of the harbors, their customs, and the licensing of what may enter the realm.
+      Prime Marendos: >-
+        Presiding mage of the Synod and the realm's head of state, chosen by the Elder Marendos from among themselves. Held by a Synod Member.
+      Captain-General: >-
+        Commander of the realm's forces, serving the Synod that appoints him and never himself a mage. Held by a Freeman of a Chartered Town or above, never a mage.
+      Justiciar: >-
+        Chief of the realm's courts, applying a law the Synod writes and may revise at will. Held by a Noble or a Synod Member.
+      Bursar: >-
+        Keeper of the realm's revenue and of the Synod's own considerable endowment. Held by a Synod Member.
+      Warden of the Ports: >-
+        Officer of the harbors, their customs, and the licensing of what may enter the realm. Held by a Freeman of a Chartered Town or above.
       Archivist: >-
-        Keeper of the Synod's records—and, it is widely believed, of a great deal that is not written down.
+        Keeper of the Synod's records—and, it is widely believed, of a great deal that is not written down. Held by a Synod Member.
       Ambassador: >-
-        Envoy to a foreign court, invariably a mage, and invariably assumed to be more than an envoy.
+        Envoy to a foreign court, invariably a mage, and invariably assumed to be more than an envoy. Held by a Noble or a Synod Member.
   seat: ravenmoor
   population: {actual: 75000}
   territorial_population: {actual: 75000}

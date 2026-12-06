@@ -36,19 +36,13 @@ data:
         title: Elder of the Village
         description: >-
           Senior of a village lineage, who speaks in the village council in the slow order custom fixes.
-      - level: 5
-        title: Senior Griot
-        description: >-
-          Memory-bearer of a village and custodian of its baobab; the foremost of them carries the Long Pact and the genealogies of all five clans.
-      - level: 6
-        title: Paramount
-        description: >-
-          Head of the clan, holding by descent and the elders' consent together, who speaks for the Lobwezi at the Great Lubemo.
     offices:
       Paramount of the Lobwezi: >-
-        Heads the clan, speaks for it at the Great Lubemo, and keeps the clan's villages and their griots in one order of precedence.
+        Heads the clan, speaks for it at the Great Lubemo, and keeps the clan's villages and their griots in one order of precedence. Held by an Elder of the Village.
       Senior Griot of the Long Pact: >-
-        Carries the terms of the Pact, the genealogies of the five paramounts and the recorded judgments of every Lubemo, recites them at the renewal, and enters into the Lubemo's record which clan holds each claim.
+        Carries the terms of the Pact, the genealogies of the five paramounts and the recorded judgments of every Lubemo, recites them at the renewal, and enters into the Lubemo's record which clan holds each claim. Held by an Elder of the Village.
+      Senior Griot: >-
+        Memory-bearer of a village and custodian of its baobab; the foremost of them carries the Long Pact and the genealogies of all five clans. Held by a Householder or an Elder of the Village.
   seat: lombesavlg
   population: {actual: 200000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]

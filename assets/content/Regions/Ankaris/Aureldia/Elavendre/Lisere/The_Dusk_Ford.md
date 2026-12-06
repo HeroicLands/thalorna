@@ -59,7 +59,7 @@ The track runs inland from the shingle between two beacon stations of [[place-li
 
 ## See Also {#see-also}
 
-- [[scenario-tlldskfrd|The Toll You Will Not Miss]]—a scenario set here
+- [[scenario-tlldskfrd|The Toll You Will Not Miss]]{.show}—a scenario set here
 - [[place-lisere|Lísere]] · [[place-liserebay|Lísere Bay]]
 - [[lore-theasking|The Asking]]—how a pact is asked, and what is kept
 - [[affiliation-bardicolgs|The Bardic Colleges]] · [[affiliation-groveconcl|the Grove Council]]

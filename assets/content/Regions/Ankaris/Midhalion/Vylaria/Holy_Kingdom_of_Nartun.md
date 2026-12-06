@@ -38,27 +38,23 @@ data:
         title: Of the Anointed House
         description: >-
           Of the royal house by blood, eligible to be anointed when the throne falls vacant or is emptied by judgment.
-      - level: 6
-        title: King or Queen
-        description: >-
-          The anointed sovereign, from whom the crown's courts, lands and host derive, reigning only while the high priesthood suffers it.
     offices:
       Holy Mother: >-
-        The high priestess of Nartun, held for life by a priestess of a priest-noble family, chosen by the high priests from among themselves; she anoints the sovereign, may refuse to, and takes the anointing back when the high priesthood deposes one.
+        The high priestess of Nartun, held for life by a priestess of a priest-noble family, chosen by the high priests from among themselves; she anoints the sovereign, may refuse to, and takes the anointing back when the high priesthood deposes one. Held by a Priest-Noble.
       High Priest: >-
-        The head of one god's priesthood in the kingdom, of priest-noble rank (_holzathos_); the high priests together are the high priesthood, which chooses the Holy Mother and sits in judgment on a sovereign.
+        The head of one god's priesthood in the kingdom, of priest-noble rank (_holzathos_); the high priests together are the high priesthood, which chooses the Holy Mother and sits in judgment on a sovereign. Held by a Priest-Noble.
       King: >-
-        The anointed sovereign of the royal house, who commands the host, keeps the king's court and the crown forests, and is crowned in the Mother's Hall by the Holy Mother's hand.
+        The anointed sovereign of the royal house, who commands the host, keeps the king's court and the crown forests, and is crowned in the Mother's Hall by the Holy Mother's hand. Held by one Of the Anointed House.
       Prior: >-
-        A priest of priest-noble rank who governs a temple-estate for its temple: its villages, its forest, its court and its dues, and which stands may be cut.
+        A priest of priest-noble rank who governs a temple-estate for its temple: its villages, its forest, its court and its dues, and which stands may be cut. Held by a Priest-Noble.
       Forester: >-
-        A freeman or baron in the service of a temple or the crown, who marks the trees that may be felled, walks the stands and reports the Withering to the prior.
+        A freeman or baron in the service of a temple or the crown, who marks the trees that may be felled, walks the stands and reports the Withering to the prior. Held by a Freeman or a Baron.
       Keeper of the Scales: >-
-        The priest-noble who keeps the House of Scales in the holy city, the standard weights of the kingdom and the temple treasury's ledgers, by which every coin in Nartun is weighed.
+        The priest-noble who keeps the House of Scales in the holy city, the standard weights of the kingdom and the temple treasury's ledgers, by which every coin in Nartun is weighed. Held by a Priest-Noble.
       Examiner: >-
-        A priest of priest-noble rank who examines doctrine and judges blasphemy and heresy, answerable to the high priesthood and never to the king.
+        A priest of priest-noble rank who examines doctrine and judges blasphemy and heresy, answerable to the high priesthood and never to the king. Held by a Priest-Noble.
       Lord of the Seal: >-
-        The priest-noble who keeps the king's seal and writes the crown's charters and grants, sitting in the king's council and in his own temple's chapter at once.
+        The priest-noble who keeps the king's seal and writes the crown's charters and grants, sitting in the king's council and in his own temple's chapter at once. Held by a Priest-Noble.
   seat: nartum
   population: {actual: 2500000}
   territorial_population: {actual: 2500000}
@@ -114,6 +110,8 @@ The secretary of a Nartunese priest-noble, briefing a visiting Vilérian envoy b
 ## Character
 
 Its people practice the Aureldian faiths with an intensity that makes even Vilérian priests uncomfortable, and they regard the kingdom as the true spiritual heir of Vilérian civilization, purified of the empire's corruption. They speak an archaic dialect of [[skill-vylarilng|Vilari]], and every rite in the kingdom is said in the kingdom's older ritual dialect, which keeps sounds the empire's speech has lost. Every dedication on a temple wall is cut in the runes of [[skill-thrvrknscrpt|Tharavarkon]], and a priest who cannot read them cannot serve.
+
+The holy city of Nartun holds about 2.4 percent of the kingdom's two and a half million people. The empire's urban share is about 6 percent with Orzara counted, and the kingdom stays below it because nearly everyone else lives in villages and on the temple estates of the forest, where the temples hold the land through their priors.
 
 ### The Holy Mother and the King
 

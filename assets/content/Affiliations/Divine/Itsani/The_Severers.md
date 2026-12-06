@@ -30,41 +30,30 @@ data:
         description: >-
           Received into the order from a branch, and learns the law of the closed day and the reading of the tables.
       - level: 3
-        title: Inspector
-        description: >-
-          Examines a disputed working: establishes its day, checks the day against the tables, and finds whether anything was worked.
-      - level: 4
         title: Shaq'al'ob
         description: >-
           A professed Severer, who may pronounce the sentence of the order and is answerable for it to the First Severer.
-      - level: 5
-        title: Speaker of the Sentence
-        description: >-
-          Pronounces the Blood-Denied sentence in a city, before the temple, in the presence of the condemned's lineage.
-      - level: 6
-        title: Severer of the City
-        description: >-
-          Holds the order in one city, and sits beside its Presiding Ch'alish Tq'an whenever a closed-day working is tried.
-      - level: 7
-        title: First Severer
-        description: >-
-          Head of the order on the whole continent, named by the Q'emul Tq'an from among the Severers of the cities, and the only Severer who answers to no city.
     offices:
       First Severer: >-
-        Holds the order and its law, and brings to the Q'emul Tq'an every case that touches more than one city.
+        Holds the order and its law, and brings to the Q'emul Tq'an every case that touches more than one city. Held by a Shaq'al'ob.
       Speaker of the Sentence: >-
-        Pronounces the Blood-Denied sentence, and keeps the roll of those under it.
+        Pronounces the Blood-Denied sentence, and keeps the roll of those under it. Held by a Shaq'al'ob.
       Inspector of the Chambers: >-
-        Brings the Witnesses from two other branches to each inspection of the Sealed Chambers, and records that the seals were whole.
+        Brings the Witnesses from two other branches to each inspection of the Sealed Chambers, and records that the seals were whole. Held by a Shaq'al'ob.
       Examiner of Ledgers: >-
-        Inspects the Blood-Workers' field ledgers on their return, and every working spoken on a day the tables could not vouch for.
+        Inspects the Blood-Workers' field ledgers on their return, and every working spoken on a day the tables could not vouch for. Held by a Shaq'al'ob.
       Examiner of Foreigners: >-
-        Questions every foreigner known to work, and decides whether what he does is a working at all.
+        Questions every foreigner known to work, and decides whether what he does is a working at all. Held by a Shaq'al'ob.
       Keeper of the Burned: >-
-        Keeps the list of every codex the order has burned and why, and nothing of what the codex said.
+        Keeps the list of every codex the order has burned and why, and nothing of what the codex said. Held by a Shaq'al'ob.
       Warden of the Severed: >-
-        Holds those of the order's own who are under sentence until the sentence is carried out.
+        Holds those of the order's own who are under sentence until the sentence is carried out. Held by a Shaq'al'ob.
+      Inspector: >-
+        Examines a disputed working: establishes its day, checks the day against the tables, and finds whether anything was worked. Held by a Hearer or a Shaq'al'ob.
+      Severer of the City: >-
+        Holds the order in one city, and sits beside its Presiding Ch'alish Tq'an whenever a closed-day working is tried. Held by a Shaq'al'ob.
   seat: null
+  range: [kankul2, ishtalhun]
   population: {actual: null}
   economy: []
   lore: [chumtsena]
@@ -130,3 +119,9 @@ With [[affiliation-tsumulob|the Blood-Workers]] the order is a rival. The **Exam
 Toward [[affiliation-pikob|the Owl Keepers]] (Pik'ob) the order is wary. A grove is a place where the owl keepers have undertaken to speak nothing, and a place where nothing is spoken is also a place where nobody is watching for what is. Pik'ob who vanish into the jungle are the Severers' business, and the order asks after each one.
 
 [[affiliation-pikultzumaq|The Owl of the Serpent]] (Pik'ul Ts'umaq) is its nemesis beside the Awakeners. The order counts every Keeper of the Door it finds as Blood-Denied, and every place where the boundary has been opened is sealed and recorded.
+
+## What It Wants Now {#present}
+
+The order's quarrel is with the Blood-Workers and the bands they send beyond the cords. A band that stands past the last knotted table works on its best reckoning, and the **Examiner of Ledgers** reads each returning ledger for a day the Star House would have closed. Every ledger that shows one is a case the order must try, and the Blood-Workers answer that the order tries them from a chair in K'ankul. The Severers want the Star House to say, in writing, how far its tables can be trusted from the cords, because until it does they have no measure for a day that no table covers.
+
+The serpent-keepers bring the order cells of Awakeners faster than its Inspectors can establish their days, and the **Warden of the Severed** holds more of the order's own than its cells have room for. Both are waiting on the Q'emul Tq'an to rule whether an Inspector may pronounce without a Witness from a second branch, which would double the number of cases the order can close in a season.

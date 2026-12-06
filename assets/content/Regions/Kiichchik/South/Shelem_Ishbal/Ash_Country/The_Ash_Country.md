@@ -49,7 +49,7 @@ The accounts knotted at the gate agree on very little about the Ash Country, and
 
 Some returners bring back black glass from Mirror Mountain and wear it at the throat, and in the southern cities a shard of it is the mark of a warrior who has seen his death. Others bring back crystals that glow from the canyons below the cones, which the gate's storehouses buy before they ever reach a northern market.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 The Ash Country quarrels over what comes out of it. The keepers of the storehouses at Shelem Ch'alish buy the crystals from the canyons below the cones at the gate's price before any northern market sees them, and the treasure-seekers who carried them out of the ash call that price theft. The merchants who back the treasure-seekers, in [[place-nepaxel|Ne' P'ashel]] and the cities of the north, want the crystals carried past the gate, and the priesthood keeps the trade in what the waste yields restricted. The black glass of Mirror Mountain is the other quarrel. In the southern cities a shard of it at the throat is the mark of a warrior who has seen his death, and shards are sold in the camps outside the gate to men who never went farther than the foot of the Ash Stair.
 
@@ -94,5 +94,5 @@ The Ash Country quarrels over what comes out of it. The keepers of the storehous
 [[place-thethirst|The Thirst]]
 : the desert to the south-west
 
-[[scenario-namesouthgate|A Name at the South Gate]]
+[[scenario-namesouthgate|A Name at the South Gate]]{.show}
 : a scenario set here

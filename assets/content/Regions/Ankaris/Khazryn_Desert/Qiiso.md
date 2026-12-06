@@ -71,8 +71,8 @@ Thieves work the camp, and the moot's law is severe: a man caught stealing a cam
 [[lore-celestialroad|The Celestial Road]]
 : the caravan road to Tantsou
 
-[[scenario-sltnthmth|Salt in the Mouth]]
+[[scenario-sltnthmth|Salt in the Mouth]]{.show}
 : a scenario set here
 
-[[scenario-sprngbfrbnnr|The Spring Before the Banner]]
+[[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}
 : a scenario set here

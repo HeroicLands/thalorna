@@ -4,7 +4,7 @@ name: {full: Zeshegezu, khel: [zeshe]}
 type: being
 subType: npc
 description: "A master scribe and former rival who has come to respect the man he competed with, and collaborates with him on matters of legal interpretation"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

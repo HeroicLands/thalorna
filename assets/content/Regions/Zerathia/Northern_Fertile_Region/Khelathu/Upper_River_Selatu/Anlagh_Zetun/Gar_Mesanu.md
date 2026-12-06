@@ -4,7 +4,7 @@ name: {full: Gar-Mesanu}
 type: place
 subType: settlement
 description: "A grain-village of 160 people in the flood-basin country of Anlagh-Zetun Selat"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

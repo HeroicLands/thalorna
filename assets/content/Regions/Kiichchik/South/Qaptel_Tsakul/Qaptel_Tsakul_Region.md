@@ -43,7 +43,7 @@ Some rare minerals and alchemical substances are harvested from the poisoned lan
 
 Most true trade flows through the region in transit rather than originating there. The great fortresses of Q'aptel Tsa'kul serve as staging grounds and resting places, where supplies are purchased and prayers made before the southern crossing.
 
-## The Country's Quarrel
+## Current Situation {#present}
 
 Q'aptel Tsa'kul lives on the fee, and it quarrels with everyone who takes a party across the flats without its leave. The Q'aptelmah sets a fee for every party bound south, and the fortress-temples sell the guides, the water and the blessing. The guides are their own families, who pass the paths from parent to child. [[affiliation-wallsworn|The Wall-Sworn]] of Q'aptel'ul Ne'ok know the same paths and guide parties down across the flats to the gate for a fee paid into their own garrison's storehouse, and the guide families call that their paths sold by soldiers of another realm. The outfitters of the plateau sell guides of their own, men who have crossed the flats once or twice, whom the Wall-Sworn call the quickest way onto the flats and the slowest way back. The flats themselves are worked without leave as well: the priesthood restricts the trade in the crystals and sulfur of the poisoned ground, and gatherers go out onto it for the alchemists of the north regardless.
 

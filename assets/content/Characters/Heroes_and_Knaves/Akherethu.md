@@ -4,7 +4,7 @@ name: {full: Akherethu, given: Akherethu, khel: [akhe]}
 type: being
 subType: character
 description: "Commander of the Imperial Guard, answerable to the Gar-Au alone, and careful never to be seen taking a side at court"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

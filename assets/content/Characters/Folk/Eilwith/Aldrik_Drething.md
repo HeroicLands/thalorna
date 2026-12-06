@@ -13,7 +13,7 @@ data:
   lore: []
   culture: aelwythanclt
   homes: [dunmere]
-  affiliations: {kngdmldrth: {rank: 8, office: King}}
+  affiliations: {kngdmldrth: {rank: 8}}
   socialTies:
     being-aldrithwlfl: friend
     being-godwaldstrl: rival

@@ -4,7 +4,7 @@ name: {full: Lin'Zemnu elu Au'Khelathu, en: [The Artisans' Guild of Au'Khelathu]
 type: affiliation
 subType: guild
 description: The chartered guild of the empire's artisans, which benefits from the prestige of its finest members and disapproves of most of what they do to earn it
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

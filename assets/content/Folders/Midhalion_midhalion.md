@@ -1,6 +1,6 @@
 ---
 shortcode: midhalion
-name: {full: "Midhalion"}
+name: {full: "Midhalión"}
 type: folder
 data: {parent: ankaris, color: "#4CAF50"}
 ---

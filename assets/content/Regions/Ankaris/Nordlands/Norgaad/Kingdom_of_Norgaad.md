@@ -11,7 +11,7 @@ data:
   symbol: null
   governance:
     model: monarchy
-    summary: Hereditary monarchy with a ting (assembly) tradition.
+    summary: Hereditary monarchy under the strongest ting in the north, whose Lawspeaker can call the Great Moot at Asgarthul.
     ranks:
       - level: 0
         title: Niding
@@ -54,11 +54,13 @@ data:
         description: >-
           Chosen from the royal clans and acclaimed at the ting, holding the realm on the assembly's continuing consent; that same assembly can refuse to hand his arm-ring back.
     offices:
+      King: >-
+        Chosen from the royal clans and acclaimed at the ting, holding the realm on the assembly's continuing consent; the same assembly can refuse to hand his arm-ring back.
       Queen: >-
         The king's wife, keeper of the hall's keys and mistress of its household and stores, and herself a Hringberi or higher by the marriage.
       Jarl: Holding a named province of the king, commanding its levies and answering for its dues.
       Hersvald: Answers for a named district, leading its men to the muster and speaking for them at the ting.
-      Lawspeaker: Keeper of the law in memory, who recites it at the assembly and declares what it is.
+      Lawspeaker: Keeper of the law in memory, who recites it at the assembly, declares what it is and can call the Great Moot at Asgarthul.
       Hirvstjori: The king's marshal, commander of his household men and master of the muster.
       Buvordur: >-
         Steward of a royal estate, answerable for its yield and for the king's rights within it; the same office seats the hall's honored old at Veturnetur.
@@ -103,7 +105,7 @@ The crown carries one open question of right. A king's brother led an expedition
 
 ## The Royal Line
 
-Norgaad's kings come from the [Tvurnidrok]{.name data-type="affiliation/lineage"}, the royal clan at Asgarthul. Its most honored king is [Snirvthann]{.name data-type="being/npc"}, about 462 to 490, who called the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]] and the [[affiliation-kingdomlgn|Kingdom of Malagna]] to his hall after the ice at [[place-skalfvatan|Skalfvatan]] and made the peace from which the Great Moot comes; the same peace refused him the two more seats on Domsei that Norgaad has asked for ever since ([[lore-nordkinwars|The Kin-Wars]]). The present king is [Ilthmil]{.name data-type="being/npc"}, acclaimed about 684 over his elder brother [Ilthorv]{.name data-type="being/npc"}, the king's brother who was lost on the Saddle in 688. Ilthorv's line keeps the claim that the ting chose wrongly, and Ilthmil has sons of his own.
+Norgaad's kings come from the [Tvurnidrok]{.name data-type="affiliation/lineage"}, the royal clan at Asgarthul. Its most honored king is [Snirvthann]{.name data-type="being/npc"}, about 462 to 490, who called the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]] and the [[affiliation-kingdomlgn|Kingdom of Malagna]] to his hall after the ice at [[place-skalfvatan|Skalfvatan]] and made the peace from which the Great Moot comes; the same peace refused him the two more seats on Domsei that Norgaad has asked for ever since ([[lore-nordkinwars|The Kin-Wars]]). The present king is [[being-lthmltvrndrk|Ilthmil Tvurnidrok]], acclaimed about 684 over his elder brother [Ilthorv]{.name data-type="being/npc"}, the king's brother who was lost on the Saddle in 688. Ilthorv's line keeps the claim that the ting chose wrongly, and Ilthmil has sons of his own.
 
 ## The People and the Old Ways
 
@@ -123,9 +125,15 @@ The kingdom strikes no coin. Where a deal is made in money, the money is [[lore-
 
 ## Current Situation {#present}
 
-The crown carries a quarrel of right that the ting has not closed. [Ilthmil]{.name data-type="being/npc"} holds it and has sons of his own, while the line of his elder brother [Ilthorv]{.name data-type="being/npc"}, lost on the road toward the [[place-shtrdpks|Shattered Peaks]], keeps its claim that the assembly chose wrongly. At [[place-asgarthul|Asgarthul]] the Lawspeaker recites the law, and the king holds the realm on the assembly's continuing consent.
+The crown carries a quarrel of right that the ting has not closed. Ilthmil holds it and has sons of his own, while the line of his elder brother [Ilthorv]{.name data-type="being/npc"}, lost on the road toward the [[place-shtrdpks|Shattered Peaks]], keeps its claim that the assembly chose wrongly. At [[place-asgarthul|Asgarthul]] the Lawspeaker recites the law, and the king holds the realm on the assembly's continuing consent.
 
 Norgaad keeps the part of go-between that its central place gives it. When Nordheim and Malagna quarrel it brokers the peace, when the [[lore-grukarfolk|Grukar]] press north the Lawspeaker's voice can call the Great Moot, and on [[place-domsey|Domsei]] it holds that its seats undercount the realm. The mines work through the seasons: a district's officer weighs each camp's ore against what the king's smiths are owed, silver comes out of [[place-flarnbrekka|Flarnbrekka]], and the road carries iron, timber and salt south to [[place-tvarnmark|Tvarnmark]]. Pilgrims cross the kingdom to the seid of [[place-gnaldurfjord|Gnaldurfjord]], and at [[place-holafell|Holafell]] the Wound is renewed at the turn of each winter.
+
+## History {#history}
+
+Norgaad acclaimed its first king in the generation of the acclamations, around 260 to 290, with the other four land-names, and its king was among the five who landed on [[place-domsey|Domsei]] at Somarmál of 287 ([[lore-nordfirstsit|The First Sitting on Domsei]]). The kingdom's standing among the five comes from 471, when King Snirvthann called the crowns of [[affiliation-kngdmnrdhm|Nordheim]] and [[affiliation-kingdomlgn|Malagna]] to his hall at [[place-asgarthul|Asgarthul]] after the ice at [[place-skalfvatan|Skalfvatan]] and brokered the peace from which the Great Moot comes ([[lore-nordkinwars|The Kin-Wars]]).
+
+In 660 Norgaad's fleet sailed with Nordheim's and Vithgard's to Stormveld ([[lore-stormveldtkn|The Taking of Stormveld]]). While much of that fleet was away, a smith of [[place-vrathavan|Vrathavan]] made the iron guard that stood the winter and walked into the fjord. In 684 Ilthmil was acclaimed over his elder brother Ilthorv, who led forty companions up the road from [[place-tvarnmark|Tvarnmark]] toward the [[place-shtrdpks|Shattered Peaks]] in 688 and did not come back. The claim of Ilthorv's line that the ting chose wrongly dates from that loss. [[lore-nrgadhstry|Histories and Legends of Norgaad]] gives both accounts.
 
 ## See Also
 

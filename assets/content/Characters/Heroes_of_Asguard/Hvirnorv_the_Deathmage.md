@@ -3,6 +3,7 @@ shortcode: hvrnrvdthmg
 name: {full: Hvirnorv the Deathmage, given: Hvirnorv, en: [the Deathmage]}
 type: being
 subType: character
+description: "A necromancer in Nahild's service who leads an army of Helspawn against a temple of Eidgar."
 tags: [demigod, heroes-of-asguard, unguilded, mages]
 data:
   icon: icon-person
@@ -15,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 0}}
   gender: male
   species: humanflk
-  born: 653.189
+  born: unknown
   height: 6'
   weight: 168 lbs
   frame: medium

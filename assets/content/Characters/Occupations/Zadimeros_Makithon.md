@@ -4,7 +4,7 @@ name: {full: Zádimeros Makithon}
 type: being
 subType: npc
 description: "A Helionite cartographer and former artist of Thirenae whose detailed maps of the surrounding region are sought by merchants, explorers and nobles."
-tags: [draft, guilded, tradesfolk]
+tags: [guilded, tradesfolk]
 data:
   icon: icon-person
   templatePriority: null
@@ -421,7 +421,7 @@ Highly skilled in drawing and mapmaking, excellent attention to detail.
 
 ## Social
 
-Zádimeros is affiliated with the [Cartographers' Guild]{.name data-type="affiliation/guild"}.
+Zádimeros is affiliated with the cartographers' guild.
 
 As a Helionite cartographer/artist, Zádimeros occupies a recognized social niche within Helionis society.
 

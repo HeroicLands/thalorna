@@ -408,11 +408,11 @@ The Head Librarian of Thirenae is a Helionite woman past fifty in a plain wool m
 
 **Keeper of the [[place-thyrnelbrry|Library of Thirenae]]. Chosen by, and answers to, the common assembly of the [[affiliation-panepistmm|Epistémion]] at Thirenae.**
 
-The library belongs to the Epistémion's common assembly at Thirenae, and a head librarian whom the assembly chooses keeps it. She admits the scholars of the colleges, and others by letter. She keeps the catalogue, the register of codices given out and returned, and a day-book of every request a reader makes of her. She enters the library's finds, with a second witness from a college other than the finder's, in the library's book of finds. Once a find is entered, it cannot leave the library without the assembly's vote. Her copyists, porters and binder answer to her, and she answers to the assembly for every book in the presses.
+The library belongs to the Epistémion's common assembly at Thirenae, and a head librarian whom the assembly chooses keeps it. She admits the scholars of the colleges, and others by letter. She keeps the catalog, the register of codices given out and returned, and a day-book of every request a reader makes of her. She enters the library's finds, with a second witness from a college other than the finder's, in the library's book of finds. Once a find is entered, it cannot leave the library without the assembly's vote. Her copyists, porters and binder answer to her, and she answers to the assembly for every book in the presses.
 
 ## Background
 
-**The presses.** She was a copyist, then a keeper of the catalogue, and the assembly chose her because nobody knew the presses better.
+**The presses.** She was a copyist, then a keeper of the catalog, and the assembly chose her because nobody knew the presses better.
 
 **The rules.** She keeps the library's rules exactly, because the library's rules are the reason it has lost so little.
 

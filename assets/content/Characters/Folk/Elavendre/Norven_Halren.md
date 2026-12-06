@@ -83,7 +83,7 @@ The [[affiliation-alndnwrdns|Áelendan Wardens]], whose ground the band poaches.
 
 ## Plot Hooks
 
-1. **The barred door.** A Warden asks a party to help her into the lodge at the Hunter's Ring, where a poacher has barred himself in with a story she does not like ([[scenario-lodgesilvbgh|The Lodge beneath the Silver Boughs]]).
+1. **The barred door.** A Warden asks a party to help her into the lodge at the Hunter's Ring, where a poacher has barred himself in with a story she does not like ([[scenario-lodgesilvbgh|The Lodge beneath the Silver Boughs]]{.show}).
 2. **The man from the wood.** A wounded poacher comes down to Elanmere from the Silver Forests begging to be taken to the crown's courts, any court, before the Wardens find him.
 
 :::secret {title="The robbery"}

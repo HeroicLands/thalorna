@@ -14,7 +14,7 @@ data:
   governance:
     model: autocracy
     summary: >-
-      The Keeper of the Failing Works holds the House in an office the Council has never admitted to; a deputy and the counters serve under the Keeper, and the custodians of dark works are its members.
+      The Keeper of the Failing Works holds the House; a deputy and the counters serve under the Keeper, and the custodians of dark works are its members.
     ranks:
       - level: 0
         title: Turned Out
@@ -26,7 +26,7 @@ data:
           A custodian whose work has gone white, living at Kuomethei with no work left to tend. Keeps the count of the work the custodian held.
     offices:
       Keeper of the Failing Works: >-
-        Held by a Custodian of a Dark Work. Charged with the structures that falter and the ones that have ended, in an office of recent and unadmitted creation, kept at Kuomethei on the southern crest. Keeps the count of the white works.
+        Held by a Custodian of a Dark Work. Charged with the structures that falter and the ones that have ended, kept at Kuomethei on the southern crest. Keeps the count of the white works.
       Deputy Keeper: >-
         Held by a Custodian of a Dark Work. Keeps the House when the Keeper is away and carries its count to the sanctuaries that ask for it.
       Holder of the Count: >-
@@ -45,7 +45,7 @@ sohl: {system: {commonSkills: []}}
 
 ## Overview {#overview}
 
-The Keeper's House is the household of the Keeper of the Failing Works, the office of [[affiliation-kalihara|Kalihara]] that the Council has never admitted to. It stands at [[place-kuomethei|Kuomethei]], high on the southern crest of [[place-klhrring|the Ring]], and its members are the custodians of dark works: [[affiliation-tharivaan|Ithakan]] whose works have gone white, who have nothing left to tend, and who keep the count of the white ones. The custodians of the wind-stones winter in the same village.
+The Keeper's House is the household of the Keeper of the Failing Works, an office of [[affiliation-kalihara|Kalihara]]. It stands at [[place-kuomethei|Kuomethei]], high on the southern crest of [[place-klhrring|the Ring]], and its members are the custodians of dark works: [[affiliation-tharivaan|Ithakan]] whose works have gone white, who have nothing left to tend, and who keep the count of the white ones. The custodians of the wind-stones winter in the same village.
 
 ## Character
 
@@ -55,11 +55,17 @@ The House has nothing to tend, and its members are the one body of custodians th
 
 ## What the House Wants {#present}
 
-The Council has never named the House, and the House does not ask to be named. It wants something to tend, and it wants the office that holds the count recognized as an office.
+The House wants something to tend.
+
+:::secret {title="The Keeper's Office"}
+
+The office of the Keeper of the Failing Works is of recent and unadmitted creation. [[affiliation-councilisland|The Council of the Island]] has never admitted to it or named the House, does not admit the House among its bodies, and gives it no seat. The House does not ask to be named, and it wants the office that holds the count recognized as an office.
+
+:::
 
 ## Relations
 
-The House belongs to the custodianship and keeps its ranks. [[affiliation-councilisland|The Council of the Island]] does not admit it among its bodies, and the House holds no seat in it. Its custodians have lost the most to the failing, and [[affiliation-silharicircle|the Sílhari circle]] argues that the principles behind the works must be found.
+The House belongs to the custodianship and keeps its ranks. Its custodians have lost the most to the failing, and [[affiliation-silharicircle|the Sílhari circle]] argues that the principles behind the works must be found.
 
 ## See Also {#see-also}
 

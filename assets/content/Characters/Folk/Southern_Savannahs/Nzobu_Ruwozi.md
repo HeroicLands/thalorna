@@ -14,8 +14,8 @@ data:
   culture: nyalubaclt
   homes: [mbolewevlg]
   affiliations:
-    ruwozi: {rank: 6, office: Nyoli Ruwozi}
-    nylbtrblntn: {rank: 7, office: Convener}
+    ruwozi: {rank: 5, office: Nyoli Ruwozi}
+    nylbtrblntn: {rank: 5, office: [Paramount, Convener]}
     greatlubemo: {rank: 3, office: Convener}
   gender: female
   species: humanflk

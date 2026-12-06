@@ -40,7 +40,8 @@ data:
       Copyist of the Court: >-
         Held by one Of the Court. Copies the house's works for the schools of Amradad and the ports, and for the caravans going east.
   seat: null
-  population: {actual: null}
+  range: [kethramir]
+  population: {actual: 600}
   economy: []
   lore: [humanflk]
   parents: [khzrncnfdrtn]
@@ -56,11 +57,11 @@ sohl: {system: {commonSkills: [tellumilng]}}
 
 ## Overview {#overview}
 
-The **House of Kethramír** is the priest-house of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]], the house of the sun peak, [Talhishtenhur]{.name data-type="place/feature"}, where the light comes first in the morning on the whole range. The roll of the peaks says its lineage brought down the order of the gods, the count of the days and the change of the seasons, and settled the three wells of [[place-kethramir|Kethramír]] that have never failed. It stands closest of the seven to the [Shekhulukhem]{.name data-type="affiliation"}, the Tellumi priesthood, and it took the worst of the killing of the clergy in [The Breaking]{.name data-type="lore/history"} and the least of the land. The [Tozhirod]{.name data-type="affiliation/polity"}, the scholar-tribe of the [[affiliation-tribestrzd|Atarzád]], have held its city since the eighth year of that war, and the house keeps its court in exile in the [[affiliation-kngdmmrdd|Kingdom of Amradad]].
+The **House of Kethramír** is the priest-house of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]], the house of the sun peak, [[place-talhishtnhr|Talhishtenhur]], where the light comes first in the morning on the whole range. The roll of the peaks says its lineage brought down the order of the gods, the count of the days and the change of the seasons, and settled the three wells of [[place-kethramir|Kethramír]] that have never failed. It stands closest of the seven to the [Shekhulukhem]{.name data-type="affiliation"}, the Tellumi priesthood, and it took the worst of the killing of the clergy in [[lore-turembrkng|The Breaking]] and the least of the land. The [Tozhirod]{.name data-type="affiliation/polity"}, the scholar-tribe of the [[affiliation-tribestrzd|Atarzád]], have held its city since the eighth year of that war, and the house keeps its court in exile in the [[affiliation-kngdmmrdd|Kingdom of Amradad]].
 
 ## The Head and the Book
 
-The head of the house is [Narvuna of Kethramír]{.name data-type="being/npc"}, herself a Delkoshekh of considerable reputation, the most rigorous of the exile theologians, and the author of major commentaries on the Breaking. Her best-known work is _[On the Ungrantable Land]{.name data-type="lore/literature"}_, the formal refutation of the Atarzád Promise: that no god, [[lore-atarosdty|Ataros]] included, can give one people the land of another. It is required reading in Tellumi religious education and contraband in Atarzád territory. A copy passes through Kethramír in every caravan from the west, hidden in a bale of cloth.
+The head of the house is [[being-narvunakethr|Narvuna of Kethramír]], herself a Delkoshekh of considerable reputation, the most rigorous of the exile theologians, and the author of major commentaries on the Breaking. Her best-known work is _[On the Ungrantable Land]{.name data-type="lore/literature"}_, the formal refutation of the Atarzád Promise: that no god, [[lore-atarosdty|Ataros]] included, can give one people the land of another. It is required reading in Tellumi religious education and contraband in Atarzád territory. A copy passes through Kethramír in every caravan from the west, hidden in a bale of cloth.
 
 The court keeps the oldest commentary any house owns, and keeps it in exile. Its people recite the house's losses in the Breaking without a change of voice, as the roll does, and a Tellumi who hears that a man is of Kethramír hears _priest-house_ without being told anything else.
 
@@ -87,3 +88,6 @@ The Tozhirod are an unusual enemy. They keep the scriptural archive and the law-
 
 [[affiliation-khzrncnfdrtn|Tellumi Confederation]]
 : the seven houses together
+
+[[place-talhishtnhr|Talhishtenhur]]
+: the sun peak, the house's peak

@@ -5801,6 +5801,22 @@ data:
     - {form: hov, class: n, field: Everyday speech, gloss: a roofed temple}
     - {form: horgur, class: n, field: Everyday speech, gloss: an open stone altar}
     - {form: dreng, class: n, field: Everyday speech, gloss: a warrior of standing}
+    - form: gudi
+      class: n
+      field: Everyday speech
+      gloss: a priest who keeps a hov
+      plural: gudar
+    - form: gudja
+      class: n
+      field: Everyday speech
+      gloss: a priestess who keeps a hov
+      plural: gydjur
+    - {form: velva, class: n, field: Everyday speech, gloss: a wandering seeress, plural: velvur}
+    - form: hersvald
+      class: n
+      field: Everyday speech
+      gloss: "the leader of a district's men at the muster"
+      plural: hersvaldar
     - {form: hirvman, class: n, field: Everyday speech, gloss: a man of a king's household troop}
     - {form: landvordur, class: n, field: Everyday speech, gloss: a land ward}
     - {form: buvordur, class: n, field: Everyday speech, gloss: a steward}
@@ -6208,6 +6224,23 @@ data:
     - {name: vrellnes, tongue: nordmal}
     - {name: hvelmnes, tongue: nordmal}
     - {name: glervhavan, tongue: nordmal}
+    - {name: hlomvík, tongue: nordmal, built: [hlom-], gloss: the gray inlet}
+    - {name: skromvík, tongue: nordmal, built: [skrom-], gloss: the crag inlet}
+    - {name: snivlavík, tongue: nordmal, built: [snivla], gloss: the stream inlet}
+    - {name: flomvík, tongue: nordmal, built: [flom-], gloss: the blubber inlet}
+    - {name: thresknes, tongue: nordmal, built: [thresk-], gloss: the keel headland}
+    - {name: snirnes, tongue: nordmal, built: [snir-], gloss: the wind headland}
+    - {name: vatanvík, tongue: nordmal, built: [vatan-], gloss: the water inlet}
+    - {name: fosknes, tongue: nordmal, built: [fosk-], gloss: the ash headland}
+    - {name: hrafanvík, tongue: nordmal, built: [hrafan-], gloss: the raven inlet}
+    - {name: hrumvík, tongue: nordmal, built: [hrum-], gloss: the barrow inlet}
+    - {name: skipvík, tongue: nordmal, built: [skip-], gloss: the ship inlet}
+    - {name: solvanes, tongue: nordmal, built: [solva], gloss: the sun headland}
+    - {name: hrimstead, tongue: nordmal, built: [hrim-], gloss: the rime farmstead}
+    - {name: hrendstead, tongue: nordmal, built: [hrend-], gloss: the boundary farmstead}
+    - {name: steinstead, tongue: nordmal, built: [stein-], gloss: the stone farmstead}
+    - {name: mosstead, tongue: nordmal, built: [mos], gloss: the moss farmstead}
+    - {name: frildstead, tongue: nordmal, built: [frild-], gloss: the free farmstead}
     - {name: tvarnidrok, tongue: nordmal}
     - {name: thraskumak, tongue: nordmal}
     - {name: druskaruk, tongue: nordmal}

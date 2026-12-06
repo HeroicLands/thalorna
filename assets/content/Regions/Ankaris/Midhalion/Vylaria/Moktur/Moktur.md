@@ -95,5 +95,5 @@ Moktur's settlements are few, fortified, and strung along the mountain valleys a
 [[place-tyrellan|Tirellan]]
 : the provincial capital
 
-[[scenario-lttrnbdypnd|The Letter Nobody Opened]]
+[[scenario-lttrnbdypnd|The Letter Nobody Opened]]{.show}
 : a scenario set here

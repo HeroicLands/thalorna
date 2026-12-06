@@ -4,7 +4,7 @@ name: {full: Lut-Zethu}
 type: place
 subType: settlement
 description: "A village of the Gar-Reth'Sa'ar grain-country, one of several that take in the households of scholars and keep a school of their own"
-tags: [generated, draft]
+tags: [generated]
 data:
   demonym: null
   lore: []

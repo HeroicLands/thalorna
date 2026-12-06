@@ -513,7 +513,7 @@ The shipmasters of Kostaros
 Advocate [[being-sturashtulva|Sturash Tulvazát]]
 : Younger, more charismatic rival who has been slowly taking Nomasáhr's clients and position. Nomasáhr blames Sturash for the scandal that forced his reduction.
 
-[House Malassian]{.name data-type="affiliation/lineage"}
+House Malassian
 : A merchant dynasty Nomasáhr once defeated decisively in court, causing them significant financial harm. They have long memories and resources for vengeance.
 
 ### Affiliations

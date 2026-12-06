@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [vandyabhumi]
-  affiliations: {gomarga: {rank: 3}, vrnkpnthn: {rank: 1}}
+  affiliations: {gomarga: {rank: 3, office: Kupapala}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
   born: "674.45"

@@ -3,7 +3,7 @@ shortcode: tzililnetzik
 name: {full: The Island of Swallows, kiichek: [Ts'ilil Ne'ts'ik]}
 type: place
 subType: settlement
-description: "The Island of Swallows: Ne'ok Ba'ate's island port off the eastern coast, ruled by a royal lady, which holds an archipelago with its own war canoes, carries much of K'ankul's sea trade, and keeps a spring where women come to ask for children."
+description: "The Island of Swallows: Ne'ok Ba'ate's island port off the eastern coast, ruled in her own right by a royal lady whose war canoes answer to her alone, which holds an archipelago, carries much of K'ankul's sea trade, and keeps a spring where women come to ask for children."
 tags: []
 data:
   demonym: null
@@ -14,7 +14,7 @@ data:
   type: town
   government: neokbaate
   packFolder: neokbaate
-  notes: "The Island of Swallows: Ne'ok Ba'ate's island port off the eastern coast, ruled by a royal lady, which holds an archipelago with its own war canoes, carries much of K'ankul's sea trade, and keeps a spring where women come to ask for children."
+  notes: "The Island of Swallows: Ne'ok Ba'ate's island port off the eastern coast, ruled in her own right by a royal lady whose war canoes answer to her alone, which holds an archipelago, carries much of K'ankul's sea trade, and keeps a spring where women come to ask for children."
 
 # terran_analog: Cozumel, the island of swallows, its port of trade and the women's pilgrimage to the shrine of the moon goddess; the name joins ts'ilil (a swallow) to ne'ts'ik (an island)
 ---
@@ -45,6 +45,10 @@ The island's quarrel is with Ts'okilkul. The two ports compete for every K'ankul
 The war canoes carry more than escorts. Sealed gourds come out to the island from the Ts'enmah of Ne'ok Ba'ate by his own messengers, and the Ish'kanmah's canoes carry them on, unopened, to his envoys and his allies along the coast, outside the Speaking Road. She reads none of them, and she knows what they are. In return the Ts'enmah has promised to ask nothing of her canoes in the new round that she does not offer. The priestesses of the spring have noticed that the war canoes go out to sea on nights when there is nothing to escort.
 :::
 
+## The Present {#present}
+
+[[being-ishblnkkush|Ish'bal Ne'ok K'ushi]] rules the island as Ish'kanmah, and the war canoes answer to her alone. The island's quarrel is with Ts'okilkul: two of its merchant canoes have broken on the reef off that port in the past two years, and its canoe-masters say the reef has moved. Women still come from the heartland to bathe in the spring, and the water priestesses keep it.
+
 ## See Also {#see-also}
 
 [[affiliation-neokbaate|Ne'ok Ba'ate]]
@@ -59,5 +63,5 @@ The war canoes carry more than escorts. Sealed gourds come out to the island fro
 [[affiliation-xaqikhanal|Faith of Shaq'ik Ha'nal]]
 : the goddess of the island's spring
 
-[[scenario-plumesnewfire|Plumes Before the New Fire]]
+[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here

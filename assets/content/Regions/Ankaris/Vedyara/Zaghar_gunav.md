@@ -6,7 +6,6 @@ subType: site
 description: "The first Khazari hold cut outside Khazartúrn, sealed and in good order."
 tags: [mountain]
 data:
-  pack: gm-journals
   demonym: null
   lore: [flkkhazar]
   parents: [ankrscntnnt]

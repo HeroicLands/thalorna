@@ -105,14 +105,14 @@ About 470 AF a Harbormaster who would not give up the office brought on a civil 
 [[affiliation-kingdomlgn|Kingdom of Malagna]]
 : the principal Nordmen trading partner
 
-[[scenario-kalipsahulls|The Third Night and the Spring Count]]
+[[scenario-kalipsahulls|The Third Night and the Spring Count]]{.show}
 : a scenario: three lost hulls, a disputed pilot roster and a census before the Sea-Law Hall
 
-[[scenario-vrellnesspring|The Key Above the Dye Vats]]
+[[scenario-vrellnesspring|The Key Above the Dye Vats]]{.show}
 : a scenario: a locked spring-house and the question of who owns the water
 
-[[scenario-oldmoleface|Before the Stone Is Covered]]
+[[scenario-oldmoleface|Before the Stone Is Covered]]{.show}
 : a scenario: a carving laid bare below the harbor stonework, to be copied before the repairs bury it
 
-[[scenario-sprngsttng|The Spring Sitting of 720]]
+[[scenario-sprngsttng|The Spring Sitting of 720]]{.show}
 : a scenario set here

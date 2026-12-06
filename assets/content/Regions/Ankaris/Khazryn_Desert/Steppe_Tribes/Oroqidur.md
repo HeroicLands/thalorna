@@ -26,30 +26,32 @@ data:
           Held in service or debt to a household, and answerable through its head rather than in their own name.
       - level: 2
         title: Kinsman
-        description: Of a household's blood, entitled to its protection, its feud and its share.
+        description: >-
+          Of a household's blood, entitled to its protection, its feud and its share.
       - level: 3
         title: Householder
         description: >-
           Head of a tent, holding its herds and its people and speaking for them at the moot.
       - level: 4
         title: Elder
-        description: Senior of a lineage, whose memory of custom and precedent settles what the young dispute.
-      - level: 5
-        title: Dovaq
         description: >-
-          Chief of the tribe, chosen by the elders from the strongest line and holding the office while the herds are fat and the wells held.
+          Senior of a lineage, seated at the moot, whose memory of custom and precedent settles what the young dispute.
     offices:
-      Dovaq: Chief of the tribe, speaking last at the moot and unable to raise a raid, move a camp or sell passage without its assent.
-      Elder: Senior of a lineage, seated at the moot, whose recollection of custom settles what the young dispute.
-      Shaman: Keeper of the storm rites, the weather-reading and the laying-out ground.
-      War Captain: Leader of the warband, held by whoever the riders will follow.
+      Dovaq: >-
+        Chief of the tribe, speaking last at the moot and unable to raise a raid, move a camp or sell passage without its assent. Held by a Householder or an Elder.
+      Shaman: >-
+        Keeper of the storm rites, the weather-reading and the laying-out ground. Held by a Kinsman or above.
+      War Captain: >-
+        Leader of the warband, held by whoever the riders will follow. Held by a Kinsman or above.
       Guide: >-
-        Holder of the tribe's routes and wells, sent with a caravan that has bought passage.
+        Holder of the tribe's routes and wells, sent with a caravan that has bought passage. Held by a Householder or an Elder.
       Keeper of the Feud: >-
-        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned.
-      Water-Warden: Keeper of the tribe's wells and owned oases, and of the order in which the herds are watered.
+        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by a Householder or an Elder.
+      Water-Warden: >-
+        Keeper of the tribe's wells and owned oases, and of the order in which the herds are watered. Held by a Householder or an Elder.
   seat: null
-  population: {actual: null}
+  range: [hskrrgn]
+  population: {actual: 200}
   economy: [lore-bartercnmy, lore-kinhalcrdt]
   lore: [humanflk]
   parents: []
@@ -76,7 +78,7 @@ The Oroqidur are known for their rangers, who patrol the tribe's waters on foot 
 
 ## The Dovaq
 
-The dovaq is [Evurlun Oroqidur]{.name data-type="being/npc"}, whose given name means sky. She is the tribe's best reader of the stars after its eldest singer, and she was chosen for that as much as for her line. The tribe has a handful of lineages and a moot that fits round one fire, and Evurlun speaks last at it as every dovaq does.
+The dovaq is [[being-evurlunrqdr|Evurlun Oroqidur]], whose given name means sky. She is the tribe's best reader of the stars after its eldest singer, and she was chosen for that as much as for her line. The tribe has a handful of lineages and a moot that fits round one fire, and Evurlun speaks last at it as every dovaq does.
 
 ## Current Situation {#present}
 

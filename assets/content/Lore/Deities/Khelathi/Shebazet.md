@@ -3,7 +3,8 @@ shortcode: shebazetdty
 name: {full: Shebazet}
 type: lore
 subType: deity
-tags: [draft]
+description: "The Cobra-Goddess of the delta's papyrus marshes, whose reed-beds supply the material the empire's records are written on."
+tags: []
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---
 

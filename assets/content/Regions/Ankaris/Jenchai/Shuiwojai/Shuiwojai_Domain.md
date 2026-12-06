@@ -33,18 +33,18 @@ data:
         description: >-
           Holds one to three villages of the domain and owes the Dauzhwo men in war.
       - level: 4
-        title: Heir
-        description: >-
-          The Dauzhwo's named successor, who climbs the mountain for him when he cannot.
-      - level: 5
         title: Dauzhwo
         description: >-
           Holds Rojai by the Emperor's patent, with his own army, fleet, justice and taxes.
     offices:
       Dauzhwo: >-
         Great Lord of Rojai, who holds the mountain by the Emperor's patent with his own army, fleet, justice and taxes, and rules it from Hawu. Held by a Dauzhwo.
-      Judge: Chosen from the Dauzhwo's retainers to sit in the hall at Hawu and hear the cases of the town and the harbor.
-      Keeper of the Salt Records: Held by the Besheju, who keep the roll of the salt pans and the salt owed to the granary at Hawu.
+      Judge: >-
+        Chosen from the Dauzhwo's retainers to sit in the hall at Hawu and hear the cases of the town and the harbor. Held by a Retainer.
+      Keeper of the Salt Records: >-
+        The charge of the Besheju, who keep the roll of the salt pans and the salt owed to the granary at Hawu. Held by a Retainer.
+      Heir: >-
+        The Dauzhwo's named successor, who climbs the mountain for him when he cannot. Held by a Subject of the Dauzhwo's household.
   seat: hawu
   population: {actual: 105000}
   territorial_population: {actual: 110000}

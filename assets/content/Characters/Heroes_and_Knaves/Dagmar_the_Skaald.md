@@ -14,7 +14,10 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [flarnbrekka]
-  affiliations: {kingdmnrgd: {rank: 2}, svartbrandur: {rank: 1}}
+  affiliations:
+    skaldscrcl: {rank: 3, office: Hirvskáld}
+    kingdmnrgd: {rank: 4, office: Skald}
+    svartbrandur: {rank: 1}
   gender: male
   species: humanflk
   born: "690.36"
@@ -447,6 +450,10 @@ Ralthvir stands 5'7\" tall with a light build. He has light skin, brown hair, an
 # Dossier {#dossier}
 
 Ralthvir is a skald from the far northern reaches of [[place-norgaad|Norgaad]], where he wandered from clan to clan, composing songs and telling tales of great heroes and battles. He is clanless, having been exiled for an unknown crime—though some whisper that he had an affair with a powerful lord’s wife, others say he was involved in a conspiracy against his clan. [[being-grosdrnrgd|Tvarninda]] met Ralthvir at a village blet, where the skald’s sharp wit and knowledge of ancient lore impressed her. Ralthvir’s songs often contain veiled warnings and prophecies, hinting at the deeper wisdom he possesses. When he is not on the road with Tvarninda, he winters at [[place-flarnbrekka|Flarnbrekka]], the silver camp whose cold hospitality he has made a theme of his verse.
+
+He holds the Circle's standing as Hirvskáld, a court skald in formal service to a king.
+
+Ralthvir is court skald of the [[affiliation-kingdmnrgd|Kingdom of Norgaad]], whose verse is the realm's memory and whose standing belongs to the [[affiliation-skaldscrcl|Skalds' Circle]].
 
 ## Background
 

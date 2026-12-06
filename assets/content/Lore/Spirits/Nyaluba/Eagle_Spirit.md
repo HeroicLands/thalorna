@@ -4,7 +4,7 @@ name: {full: Eagle Spirit, en: [The Eagle Guide, Eagle of the Ngonzi]}
 type: lore
 subType: spirit
 description: "The eagle-guide of the Ngonzi as a being—the carrier between worlds, and the only guide that deals routinely with the stone-builder dead."
-tags: [draft, nyaluba]
+tags: [nyaluba]
 data: {packFolder: lorespiritsnyaluba, culture: nyalubaclt}
 ---
 

@@ -4,7 +4,7 @@ name: {full: The Suit of the Scribe and the Builder, khel: [genzat reth'sa'ar ez
 type: lore
 subType: literature
 description: "The players' comedy of the first house on the mound, which the Builder raised and the Scribe entered as his own, and of the first lease Qe'aret made to be rid of them both."
-tags: [draft, khelathu]
+tags: [khelathu]
 data:
   packFolder: settinglore
   culture: khelathiclt

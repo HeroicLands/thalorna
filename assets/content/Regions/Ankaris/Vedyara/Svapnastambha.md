@@ -24,6 +24,10 @@ The tower is the last roof in [[place-vedyarargn|Vedyara]] a traveler sleeps und
 
 The crown's post below has no authority over the tower and the tower asks nothing of the post. The two institutions share a cistern and, in a bad season, a wall.
 
+## The Present {#present}
+
+The tower has room for nine of the sect and about thirty guests. Petitioners sleep in the two upper stories while a keeper watches, and what they bring back is read in the morning and written into the house's record. A caravan master going west sleeps here and is read before he loads. The reading costs nothing, and the grain he leaves afterward is what keeps the house. The crown's post below has no authority over the tower and the tower asks nothing of the post; the two share a cistern and, in a bad season, a wall.
+
 ## See Also {#see-also}
 
 [[affiliation-svapnasarisameja|Svapnasari-sameja]]
@@ -35,5 +39,5 @@ The crown's post below has no authority over the tower and the tower asks nothin
 [[place-bhumipalland|Bhumipal]]
 : the land
 
-[[scenario-roadroundwall|The Road Round the Wall]]
+[[scenario-roadroundwall|The Road Round the Wall]]{.show}
 : a scenario set here

@@ -86,6 +86,14 @@ The few passes through the region are held in the priesthood's name, but there i
 
 Passage is the realm's trade. The Q'aptelmah sets a fee for every party that passes south, the cord-keepers knot each party and its fee into the _k'otsel_, and the keepers of the storehouses sell each one its food, its cloths and its amulets. The priesthood profits immensely from this transit trade, and the fees are the realm's tribute.
 
+## Current Situation {#present}
+
+The realm lives on its fee, and no Ts'enmah stands over it to take the fees as tribute or to dispute them, so the Presiding Ch'alish Tq'an of the seat decides what the south costs. The [[affiliation-wallsworn|Wall-Sworn]] of [[affiliation-kuxiixbal|K'ushi Ish'bal]] guide the expeditions across the flats to [[place-xelemchalix|Shelem Ch'alish]], where parties wait for an opened day, hear their own funerals recited and go out through the last gate on the continent.
+
+## History {#history}
+
+The two fortress-temples were built to endure at the last edge of the continent, and the priests have ruled the threshold from them without a Sun Lord for as long as any cord records. Every party that has gone south has touched the Ninth Post, the gray post at the south gate of Shelem Ch'alish, on its way out.
+
 ## See Also {#see-also}
 
 [[place-qapteltzaklrgn|Q'aptel Tsa'kul Region]]

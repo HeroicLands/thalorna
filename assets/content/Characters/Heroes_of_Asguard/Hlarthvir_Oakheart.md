@@ -3,6 +3,7 @@ shortcode: hlrthvrokhrt
 name: {full: Hlarthvir Oakheart, given: Hlarthvir, en: [Oakheart]}
 type: being
 subType: character
+description: "A woodsman and guardian of the sacred forest who goes to the Tree of Life against the fire-worms."
 tags: [demigod, heroes-of-asguard, clergy]
 data:
   icon: icon-person
@@ -14,7 +15,7 @@ data:
   homes: [nrdlndsrgn]
   gender: male
   species: humanflk
-  born: 670.197
+  born: unknown
   height: 6' 6"
   weight: 240 lbs
   frame: massive

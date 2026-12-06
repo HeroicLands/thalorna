@@ -413,4 +413,4 @@ The royal guard answers to its sergeants and, above them, to the Gar-Au.
 
 ## Plot Hooks
 
-1. [[scenario-nightbfrrdng|The Night Before the Reading]]: a sergeant reads the party's summons twice by torchlight and lists the people who crossed to the island.
+1. [[scenario-nightbfrrdng|The Night Before the Reading]]{.show}: a sergeant reads the party's summons twice by torchlight and lists the people who crossed to the island.

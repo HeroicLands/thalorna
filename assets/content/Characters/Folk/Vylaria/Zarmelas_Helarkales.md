@@ -107,7 +107,7 @@ He has no declared enemy and many patient ones.
 4. **The offering.** The Orzas is to be carried to the Temple of the Twelve for the state's day, and the Imperial Guard has doubled his escort without saying why. A party hired to the procession's train sees which officers are watching the crowd and which are watching the litter.
 
 :::secret {title="How the Orzas plays the succession"}
-The Orzas knows he has months. His physician told him in the spring, and the apothecary's ledger in the Gilded Quarter says the same to anyone who can read it.
+The Orzas knows he has months. His physician told him in the spring, and the apothecary's ledger in the Gilded Quarter records the same.
 
 He also knows what the succession is worth to him while it is open. Every house that lends to the throne lends partly on the hope that its candidate will be named and its paper honored by the next reign. The moment he adopts, the houses whose men were not chosen stop lending, call what they can, and begin to buy the Guard. The throne would default before the new heir was dressed. So the succession is his last collateral, and he spends it slowly. He lets each house's candidate believe he is favored, through the old man's courtesy, through a seat at a feast, through a sentence the court repeats, and he takes each house's loan on the strength of it.
 

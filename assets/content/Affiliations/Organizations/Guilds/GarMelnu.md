@@ -37,13 +37,11 @@ data:
         title: Master
         description: >-
           Lem-Mesnu—promoted by senior vote after a presented original work, permitted to seal weapons and armor for imperial commissions, take apprentices and sit on chapter councils.
-      - level: 5
-        title: Great Smith
-        description: >-
-          Wer-Mesnu—the most senior masters, convened as the Council of Smiths, advising the Gar-Au's quartermasters and adjudicating guild disputes.
     offices:
       First Smith of the Gar-Au: >-
-        Ilmy-Qelt Melnu—chair of the Council of Smiths, presently Khelafra Zebenmeryu, who coordinates the guild's central affairs and its bargaining with the Gar-Au's court.
+        Ilmy-Qelt Melnu—chair of the Council of Smiths, presently Khelafra Zebenmeryu, who coordinates the guild's central affairs and its bargaining with the Gar-Au's court. Held by a Master who sits as a Great Smith.
+      Great Smith: >-
+        Wer-Mesnu—the most senior masters, convened as the Council of Smiths, advising the Gar-Au's quartermasters and adjudicating guild disputes. Held by a Master.
   range: [aukhelathrgq]
   seat: null
   population: {actual: null}
@@ -135,7 +133,7 @@ A guild master's seal is a brass die carrying his personal mark and the cartouch
 
 ## The Present Quarrel {#present}
 
-The Council of Smiths is divided over [[affiliation-lethunu2|the Lethunu]], younger Great Smiths and senior Masters pressing to have apprentices trained faster, recruits taken from outside the smithing families and the books kept in the modern way. The First Smith, [[being-khelfrzbnmry|Khelafra Zebenmeryu]], works against them without declaring it, and the vote on their petition is close. A second grievance runs alongside: the quartermasters' contract gives [[being-shezurzingat|Shezur Zin'Gatau]] first pick of the metal in the imperial stores, and some councillors name that a breach of the equality between masters.
+The Council of Smiths is divided over [[affiliation-lethunu2|the Lethunu]], younger Great Smiths and senior Masters pressing to have apprentices trained faster, recruits taken from outside the smithing families and the books kept in the modern way. The First Smith, [[being-khelfrzbnmry|Khelafra Zebenmeryu]], works against them without declaring it, and the vote on their petition is close. A second grievance runs alongside: the quartermasters' contract gives [[being-shezurzingat|Shezur Zin'Gatau]] first pick of the metal in the imperial stores, and some councilors name that a breach of the equality between masters.
 
 ## Plot Hooks
 

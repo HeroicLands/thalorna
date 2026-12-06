@@ -6,7 +6,7 @@ name:
 type: being
 subType: npc
 description: A merchant captain and new crime boss moving into the bazaar and encroaching on Khasrikon Damakláhr's territory, named in Ghorigios Pedinikot.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -14,7 +14,7 @@ data:
   occupation: Merchant Captain and Crime Boss
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [karvashion2]
   affiliations: {}
   gender: female
   species: humanflk

@@ -6,7 +6,6 @@ subType: npc
 description: "The youngest hunter of the Senali enclave at the head of the valley the upper Bharava calls the Hermits' Hollow, who spoke to a dying renunciant at its stone and told him to go home."
 tags: [gm]
 data:
-  pack: gm-actors
   icon: icon-person
   templatePriority: null
   archetypes: [woodsman, skirmisher]

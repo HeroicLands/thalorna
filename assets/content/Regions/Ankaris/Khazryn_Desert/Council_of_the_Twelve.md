@@ -37,7 +37,7 @@ data:
       Envoy of the Twelve: >-
         Held by a Delegate. Carries the Council's word to a foreign court, and keeps the cool correspondence with the Kingdom of Amradad that the Teghumod merchants need unbroken.
   seat: beitshofar
-  population: {actual: null}
+  population: {actual: 100}
   economy: []
   lore: [humanflk]
   parents: [tribestrzd]
@@ -54,7 +54,7 @@ The **Council of the Twelve**, the _ghizolukhem_ in [[skill-atarzadilng|Atárzad
 
 The Covenant forbids a king. [Yotekhor]{.name data-type="being/npc"} gave the prohibition at the mountain where the Council meets, and every Atarzád child learns its words: _You shall have no king, for I, [[lore-atarosdty|Ataros]], am king of the Flame-born._ The Council takes the prohibition so seriously that it has no presiding officer. The twelve Rezhuls give their tribes' words as equals, and a question is settled when they have all given them.
 
-When a crisis is too large for twelve equals, the Council acclaims a **Zhudek** (judge): one person, by tradition a prophet or a warrior of proven capability, chosen after the Council has consulted the Toqel, the Keeper of the [Unconsuming Flame]{.name data-type="place/site"}, who reads the will of Ataros in the Flame. A Zhudek holds broad authority over all twelve tribes for as long as the war, the drought, the schism or the rising lasts, and not a day past it. Twenty-three have been acclaimed since [The Breaking]{.name data-type="lore/history"}, the Atarzád Conquest. The last died fourteen years ago, after putting down a Tellumi rising in the Shirvan district, and the office has stood empty since. The [Zhoqarod]{.name data-type="affiliation/polity"} have given the tribes five of the last seven, and [Khemozor of Zhoqarod]{.name data-type="being/npc"}, their Rezhul, is the man most likely to be acclaimed when the next crisis comes.
+When a crisis is too large for twelve equals, the Council acclaims a **Zhudek** (judge): one person, by tradition a prophet or a warrior of proven capability, chosen after the Council has consulted the Toqel, the Keeper of the [Unconsuming Flame]{.name data-type="place/site"}, who reads the will of Ataros in the Flame. A Zhudek holds broad authority over all twelve tribes for as long as the war, the drought, the schism or the rising lasts, and not a day past it. Twenty-three have been acclaimed since [The Breaking]{.name data-type="lore/history"}, the Atarzád Conquest. The last was acclaimed fourteen years ago for a Tellumi rising in the Shirvan district and died in office when it was put down, and the office has stood empty since. The [Zhoqarod]{.name data-type="affiliation/polity"} have given the tribes five of the last seven, and [Khemozor of Zhoqarod]{.name data-type="being/npc"}, their Rezhul, is the man most likely to be acclaimed when the next crisis comes.
 
 The Council guards the limit closely. Every attempt to raise a successful Zhudek to a permanent kingship has ended in repudiation, and the most ambitious, by the Zhoqarod war-leader [Tulqenor the Bold]{.name data-type="being/npc"} two generations ago, ended with Tulqenor repudiated and sent into exile by the Council.
 
@@ -63,6 +63,10 @@ The Council guards the limit closely. Every attempt to raise a successful Zhudek
 The session follows the business it has to do. The tribes present their contributions to the treasury first, since there is no tax-collector and each tribe raises its own share. The Rezhuls then hear the quarrels between tribes, over grazing on the uplands, over a share of the caravan tolls, over a boundary in the irrigated districts of a held city, and settle the disposition of any disputed ground. The common policy on defense comes next, and the twelve warrior societies agree how they will move together if the tribes have to act as one. The session closes with the renewal of the Covenant, recited in full.
 
 Its acts reach far past Beit-Shofár. Two generations ago the Council abolished the formal bondage that had bound the Tellumi survivors of the war, and the Tellumi of the four held cities have not been slaves since. Its policy on taxation includes the water-tax that falls on Tellumi heads of household alone, and its policy on the held cities keeps the Tellumi from land, arms and public worship outside their quarters. It leaves the University at [[place-caldar|Kaldar]] alone, because the University earns money and Atarzád sons study there. And it decides what the tribes say to the world: the [[lore-garauu|Gar-Au]] of [[affiliation-empireakhlth|Au'Khelathu]] has made overtures in recent years, and the Council has not deigned to reply.
+
+## The Officers
+
+The Council keeps three standing offices, each held by a Delegate. [[being-teqemortegh|Teqemor Teghumod]], an elder of the merchant-tribe, is Keeper of the Treasury: he receives the contributions, keeps the treasury at Beit-Shofár between sessions and pays out what the Council votes. [[being-dokhimorozhm|Dokhimor Ozhmarod]], senior priest of the strict tribe, is Reciter of the Covenant and closes each session with the renewal. [[being-ghazrelortoz|Ghazrelor Tozhirod]], an elder of the scholar-tribe of [[place-kethramir|Kethramír]], is Envoy of the Twelve and carries the Council's word abroad. The fourth office, the Zhudek's, stands empty.
 
 ## What It Has Not Decided {#present}
 
@@ -78,7 +82,7 @@ Only a tribe has standing at the session. An outsider with business there, a car
 
 - **A tribe to bring it.** A Tellumi family of a held city has a water-right in dispute and no standing at the session. It needs a Rezhul to take the matter up, and the Teghumod, whose counting-houses need Tellumi hands, are the likeliest to listen and the likeliest to want a favor back.
 - **Testimony about the Prophet.** The Ozhmarod want Aqeshat honored and the Teghumod want her repudiated, and each wants a witness who heard her preach to stand before the Rezhuls. A witness the Council finds lying is repudiated or expelled, whichever tribe sent him.
-- **Word from the north.** The Envoy of the Twelve wants to know, before the session closes, whether the northern dovaq is a man to send an envoy to or a man to acclaim a Zhudek against, and needs riders who can reach his camp and come back.
+- **Word from the north.** [[being-ghazrelortoz|Ghazrelor Tozhirod]], the Envoy of the Twelve, wants to know, before the session closes, whether the northern dovaq is a man to send an envoy to or a man to acclaim a Zhudek against, and needs riders who can reach his camp and come back.
 
 ## See Also {#see-also}
 

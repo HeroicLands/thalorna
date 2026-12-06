@@ -4,7 +4,7 @@ name: {full: Before the Stone Is Covered}
 type: scenario
 subType: adventure
 description: A newly exposed carving lies below the harbor’s damaged stonework, and the next tide leaves little time to copy it before repairs bury it again.
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [oldmole, calypsacity, lantrnklps]

@@ -3,6 +3,7 @@ shortcode: graznmntns
 name: {full: The Grazian Mountains, en: [The Grazian Range, The Grazian Wall]}
 type: place
 subType: region
+description: "The unaligned wall of snow and glacier north of the Vedyari subcontinent, crossed by six guided roads that open briefly in late summer."
 data:
   demonym: null
   lore: []
@@ -50,7 +51,7 @@ Scholars in Vedyara and in the Khazrin country name three sub-ranges:
 : the sub-range that arcs eastward toward Tantsou's western frontier. It is less massive than the Southern Wall and still formidable, and it is the principal overland barrier between the Vedyari and Tantsou civilizations.
 
 [[place-wstrndscnt|The Western Descent]]
-: the last three hundred miles, where the wall comes apart. The ridges drop, the glaciers give out, and the range breaks into a belt of dry brown foothills between the oasis-belt to the north and the Vedyari marches to the south, before running out altogether in the Dunhari desert-margin. It is the one stretch of the range a caravan crosses without a guide, and the way [[lore-hndrdbnnrs|a steppe host]] came down into Vedyara four centuries ago. The Tellumi tradition holds that the first Tellumi came down here into the great springs of the desert in the deep first age, and the older Tellumi genealogies still trace lineage-origins to particular peaks above the descent.
+: the last three hundred miles, where the wall comes apart. The ridges drop, the glaciers give out, and the range breaks into a belt of dry brown foothills between the oasis-belt to the north and the Vedyari marches to the south, before running out altogether in the Dunhari desert-margin. It is the one stretch of the range a caravan crosses without a guide, and the way [[lore-hndrdbnnrs|a steppe host]] came down into Vedyara four centuries ago. The Tellumi houses of the west hold that the first Tellumi came down here into the great springs of the desert in the deep first age, and every Tellumi genealogy traces its lineage to one of the seven named peaks of the north face, [[place-vursettnhr|Vursettenhur]] above the Descent the westernmost of them.
 
 :::secret {title="The sealed city"}
 [[place-khazarturn|Khazartúrn]] stands in a high valley of [[place-sthrnwall|the Southern Wall]].
@@ -62,7 +63,9 @@ A handful of mountain peoples live scattered across the range, in the few high v
 
 They speak their own languages, [[skill-osketlng|Osket Language]] and [[skill-hvarnlng|Hvarn Language]], which are related to nothing in the lowland families and not to each other, and they keep their own austere religious traditions. Hereditary lines carry the detailed knowledge: the passes open in a given year, the loads a yak-route will take, and the weather signs that run ahead of the storms that close the high country in days.
 
-The trans-Grazian peoples number thirty thousand across the entire range. They live in villages of stacked stone built into south-facing slopes: [[place-oskhelt|Oskhelt]] above the greatest pass, [[place-tsokhar|Tsokhar]] in the western valleys, [[place-nurvhrn|Nurvharn]] under the Eastern Reach. They raise yaks and the small mountain horses bred to their altitudes, and spend about a third of every year hosting and guiding caravans through the passes whose keys they alone hold. Out of the trade season the lowlands forget them until the next caravan needs to cross.
+The guide peoples number thirty thousand across the entire range. They live in villages of stacked stone built into south-facing slopes: [[place-oskhelt|Oskhelt]] above the greatest pass, [[place-tsokhar|Tsokhar]] in the western valleys, [[place-nurvhrn|Nurvharn]] under the Eastern Reach. They raise yaks and the small mountain horses bred to their altitudes, and spend about a third of every year hosting and guiding caravans through the passes whose keys they alone hold. Out of the trade season the lowlands forget them until the next caravan needs to cross.
+
+One more people lives on the wall and guides nobody over it. On the north face above the Western Descent, in the high valleys under [[place-vursettnhr|Vursettenhur]], the [[affiliation-tenhurmi|Tenhurmi]] keep two winter villages and summer their flocks east along the face toward [[place-gilsumtnhr|Gilsumtenhur]]. They are some three thousand herders who speak an old form of the [[skill-tellumilng|Tellumi]] tongue, name the seven peaks of the Tellumi roll as their own, and come down to Mernagord once a year for salt.
 
 Each Osket lineage keeps a high pasture of its own. One of them, [[place-qorshel|Qorshel]], is a hanging valley on the Vedyari face west of [[place-forestnoroad|the Forest of No Road]], greener than its height allows, around a ring of junipers that the charcoal-burners of [[place-slvrgorges|the Silver Gorges]] have begun to cut.
 
@@ -75,7 +78,7 @@ In the high northern country where the arc begins, far above the last trees, the
 Each people that looks at the range reads something different in it.
 
 - For the [[lore-vedyariclt|Vedyari]], specific Southern Wall peaks are the dwelling-places of [[affiliation-vrnkpnthn|Varnuka]] deities, and the glacier-springs that feed the great rivers are sites of major pilgrimage. The annual ascent-pilgrimages to the lower slopes draw hundreds of thousands of devotees in the favorable months.
-- For the Tellumi, the Western Descent is the ancestral homeland, the country their forebears came down from in the first age. Tellumi genealogies root themselves in particular peaks, and the surviving Tellumi princely houses keep ceremonial hereditary connections to particular valleys of the descent, most of which they have not visited in many generations.
+- For the Tellumi, the north face above the belt is the ancestral homeland, the country their forebears came down from in the first age, through Vurdish as the old houses tell it or by the Western Descent as the houses of the west tell it. Tellumi genealogies root themselves in the seven peaks of the north face, one to each princely house, and most of those peaks no living member of the house has seen.
 - For the [[affiliation-tribestrzd|Atarzád]], the range is theologically irrelevant. In their teaching, the land was promised to them at [[place-mountshofar|Mount Shofar]] in the southeastern Khazrin highlands, and the wall marks the southern edge of the geographic frame of the [Promise of the Tellumel]{.name data-type="lore"}.
 - For the trans-Grazian peoples themselves, the whole range is the dwelling-place of forces they call by names they do not share with outsiders. The travel-protocols a lowland caravan must keep to cross safely come from that reckoning, and outsiders are told what to do and not why.
 - For the [[lore-tantsouclt|Tantsou]] of the eastern frontier, the Eastern Reach is the western edge of the celestial empire's mandate, beyond which, in the standard Tantsou view, geography itself becomes increasingly suspect.
@@ -112,6 +115,32 @@ On the Vedyari side the trade is governed as well as taxed. The kingdom of [[aff
 
 Vedyari and Tellumi folk-tradition sometimes confuses the Grazian Mountains with [[place-drenavrspn|the Drenavar Spine]] of [[place-elavendre|Élavendre]], a range half a continent away in the western Aureldian world. The two share no geology, no culture and no mythology. The Tellumi name for the Western Descent, [[place-wstrndscnt|Dranavár]], is close enough to the Áelendan name for the Drenavar that travelers mistake one for the other in stories, and the two ranges are entirely separate.
 
+## Peaks and Passes
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Place",
+       description  AS "Overview"
+FROM notes
+WHERE type = 'place'
+  AND subType = 'feature'
+  AND list_contains(data.parents, 'thalorna-note-place-graznmntns')
+ORDER BY name.full COLLATE NOCASE
+```
+
+## Sites
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Site",
+       description  AS "Overview"
+FROM notes
+WHERE type = 'place'
+  AND subType = 'site'
+  AND list_contains(data.parents, 'thalorna-note-place-graznmntns')
+ORDER BY name.full COLLATE NOCASE
+```
+
 ## See Also {#see-also}
 
 [[place-vedyarargn|Vedyara]]
@@ -140,6 +169,12 @@ Vedyari and Tellumi folk-tradition sometimes confuses the Grazian Mountains with
 
 [[affiliation-osketguides|The Osket]] · [[affiliation-hvarnguides|the Hvarn]]
 : The guide-peoples of the wall
+
+[[affiliation-tenhurmi|The Tenhurmi]]
+: The herders of the north face above the Western Descent
+
+[[place-gilsumtnhr|Gilsumtenhur]] · [[place-viluntnhr|Viluntenhur]] · [[place-kulsamtnhr|Kulsamtenhur]] · [[place-talhishtnhr|Talhishtenhur]] · [[place-darhertnhr|Darhertenhur]] · [[place-vursettnhr|Vursettenhur]] · [[place-yermimtnhr|Yermimtenhur]]
+: The seven peaks of the Tellumi roll on the north face
 
 [[place-slvrgorges|The Silver Gorges]]
 : The lapis and silver valleys of the Eastern Reach

@@ -16,15 +16,15 @@ data:
   affiliations:
     orderwaters: {rank: 2, office: Izet-Mu}
     sacredcollege: {rank: 3}
-    mtrrchybth: {rank: 7}
+    mtrrchybth: {rank: 6}
   socialTies: {}
   gender: female
   species: humanflk
-  born: null
+  born: "671.140"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 7"
+  weight: 138 lbs
+  frame: medium
   appearance:
     eye_color: null
     hair_color: null
@@ -390,7 +390,7 @@ sohl:
 
 # Appearance {#appearance}
 
-The Izet-Mu is an unhurried woman in a linen robe with a stylus-callus on her fingers, who writes the College's account under her seal and rises from a qanat head's rim with dust to her knees.
+The Izet-Mu is a 48-year-old woman who stands 5'7" tall and is of medium build. She is unhurried, wears a linen robe, has a stylus-callus on her fingers, writes the College's account under her seal and rises from a qanat head's rim with dust to her knees.
 
 # Dossier {#dossier}
 
@@ -426,8 +426,8 @@ She answers to the Metrissa, [[being-amithenakrvn|Amithena of House Kervanion]],
 
 ## Plot Hooks
 
-1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]: her count is the second roll on the Metrissa's table.
-2. [[scenario-grnpstthln|The Green Past the Line]]: a tunnel-well of the southern interior has failed, and she sends no gang under the fallen roof until she knows why it fell.
+1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]{.show}: her count is the second roll on the Metrissa's table.
+2. [[scenario-grnpstthln|The Green Past the Line]]{.show}: a tunnel-well of the southern interior has failed, and she sends no gang under the fallen roof until she knows why it fell.
 3. **The cisterns.** She wants the College's case heard on what the cisterns truly hold, and asks a party to walk the channel-head granaries of one canton with her and set what it finds beside her gate-rolls.
 
 :::secret {title="The gate-rolls"}

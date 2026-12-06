@@ -28,8 +28,8 @@ anything they did.
 
 ## The Oldest Arrangement on Thalorna
 
-The Vardain are not a curiosity of one island. They are the **last surviving instance of the oldest
-relationship between humans and any other people**.
+The Vardain are not a curiosity of one island. They are the **oldest tie still kept between humans and any other
+people**.
 
 A [[lore-flkkhazar|Khazari]] hold grows nothing and will not be supplied by strangers, so every hold has
 always needed farmers at its gate. When the Deep Folk arrived around 5300 BF there were none anywhere—humanity was hunter-gatherers, who cannot provision anybody—and so, in the uplands around their first
@@ -38,9 +38,9 @@ They were not making a civilization; they were making a larder.
 
 The Vardain's own line runs two ways. Part of it is the people of the island's shore whom Vorgald's founders took into the valley to farm. The rest runs back more than a hundred generations, to the country around what is now eastern [[place-aukhelathrgq|Au'Khelathu]] and western [[place-dunharargn|Dunhara]]: those ancestors were a people of that country before they took service with the Khazari, and that service carried them to Eilwìth in the springs after the founding. They are neither [[lore-pelwarpepl|Pelwar]] nor [Varkhad]{.name data-type="lore/folk"}, and no kin to either.
 
-Every other such arrangement has lapsed in the six thousand years since—the peoples changed, the
-holds closed, the ground was conquered by somebody. The valleys beneath [[place-vorgald|Vorgald]] are
-the one that did not.
+Most such arrangements have lapsed in the six thousand years since—the peoples changed, the holds
+closed, the ground was conquered by somebody. The valleys beneath [[place-vorgald|Vorgald]] are the
+oldest that did not, and the other lived-in holds keep ties of their own with the peoples who feed them.
 
 The Vardain are aware of some of this and do not make much of it. Asked, they will say that their
 people have always farmed for the lords of the mountain, which is true, and rather more literally true

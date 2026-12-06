@@ -67,7 +67,7 @@ The boatmen's inns stand at the top of the cutting, where the road reaches the b
 [[place-orzara|Orzara]]
 : where the grain goes
 
-[[scenario-sndbnthcrst|The Sand Beneath the Crust]]
+[[scenario-sndbnthcrst|The Sand Beneath the Crust]]{.show}
 : a scenario set here
 
 # The Truth of Ostenna {#truth .secret}

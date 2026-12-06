@@ -4,7 +4,7 @@ name: {full: Lin'Walgir, en: [The Gray Ranger Fellowship]}
 type: affiliation
 subType: fellowship
 description: Scouts and wilderness-hands who take work no caravan master wants to advertise, and who keep to their own company on the road
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null
@@ -25,6 +25,7 @@ data:
         description: >-
           Tracks, guides and clears a path through country the road crews leave alone.
     offices: {}
+  range: [aukhelathrgq]
   seat: null
   population: {actual: 0}
   economy: []
@@ -45,6 +46,10 @@ data:
 The silence is part of the price.
 
 If you want to hire one, do not advertise. Ask the quietest member of the caravan crew, and expect to be told nothing until the ranger decides to be found.
+
+## The Fellowship Now {#present}
+
+The Gray Rangers work the country of [[place-aukhelathrgq|Au'Khelathu]] that the road crews leave alone, tracking, guiding and clearing a path for caravan masters who would rather not advertise the hire. They take the work without a hall or a master to petition and coordinate among themselves without hierarchy. A ranger keeps to her own company on the road and says nothing of a job afterward, which is the reason the work pays well.
 
 ## See Also {#see-also}
 

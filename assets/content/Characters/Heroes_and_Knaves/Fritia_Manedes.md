@@ -448,7 +448,7 @@ Fritia was born in the maritime town of [[place-thalassos|Thálassos]] into a me
 
 Her formal training under the exacting Master [Osthiros]{.name data-type="being/npc"}, a teacher of minstrels, lasted six grueling years. While other students labored over composition theory and courtly decorum, Fritia proved herself an improviser without equal, her fingers dancing across the strings with an intuitive grace that left her instructors both awed and unsettled. Yet her reluctance to master the rigid constraints of formal composition ultimately limited her advancement among the minstrel masters—a source of quiet frustration to this day.
 
-Now twenty-five and a journeyman performer of growing reputation, Fritia travels the taverns, festivals, and public squares of the [[affiliation-byzarianlg|Bizarian League]]. She earns her bread through impromptu performances, custom ballads, and occasional teaching, but her heart yearns for something more: the discovery of the fabled "[Lost Anthem]{.name data-type="lore"}," a pre-ancient melody said to be woven into the land itself.
+Now twenty-five and a journeyman performer of growing reputation, Fritia travels the taverns, festivals, and public squares of the [[affiliation-byzarianlg|Bizarian League]]. She earns her bread through impromptu performances, custom ballads, and occasional teaching, but her heart yearns for something more: the discovery of the fabled "Lost Anthem," a pre-ancient melody said to be woven into the land itself.
 
 ## Psyche
 
@@ -501,7 +501,7 @@ Obsessive about the Lost Anthem
 ### Patrons
 
 [Varekos the Heartful]{.name data-type="being/npc"}
-: Proprietor of [The Siren's Repose]{.name data-type="place/structure"}, a beloved tavern in Thálassos's harbor district. He has become something of a father figure to Fritia, offering her steady employment and shelter, though he worries about her increasingly dangerous quests. Their relationship is complex—he has never concealed romantic interest, which Fritia gently deflects with affection but firm boundaries.
+: Proprietor of The Siren's Repose, a beloved tavern in Thálassos's harbor district. He has become something of a father figure to Fritia, offering her steady employment and shelter, though he worries about her increasingly dangerous quests. Their relationship is complex—he has never concealed romantic interest, which Fritia gently deflects with affection but firm boundaries.
 
 Lady [[being-ambarenalina|Ambarena Linakit]]
 : An aging widow of minor noble standing who became enchanted with Fritia's playing at a merchant's wedding. She now sponsors the musician's travels and has deep connections throughout the League's nobility, which Fritia leverages despite her distaste for aristocratic politics.

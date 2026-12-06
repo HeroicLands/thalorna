@@ -429,7 +429,7 @@ He cannot go a step above his post for any party, however it asks.
 
 ## Plot Hooks
 
-1. [[scenario-pgrgstrhld|A Page the Register Can Hold]]: weather shuts the col with the embassy above the place where the escort starts, and the captain does not bring his soldiers a step higher.
+1. [[scenario-pgrgstrhld|A Page the Register Can Hold]]{.show}: weather shuts the col with the embassy above the place where the escort starts, and the captain does not bring his soldiers a step higher.
 2. **The silent road.** A traveler who walked down behind the escort wants to know whether the soldiers can be asked anything at all, and what the captain answers when his men do not.
 3. **The tablet at the gate.** A party arrives whose members carry no tablets, and the captain wants to know who is to answer for them at the gate.
 

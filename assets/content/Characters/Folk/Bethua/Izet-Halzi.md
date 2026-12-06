@@ -13,15 +13,15 @@ data:
   lore: []
   culture: bethuanclt
   homes: [bethura]
-  affiliations: {mtrrchybth: {rank: 6, office: Treasuress}}
+  affiliations: {mtrrchybth: {rank: 3, office: [Matriarch, Treasuress]}}
   socialTies: {}
   gender: female
   species: humanflk
-  born: null
+  born: "675.60"
   died: null
-  height: null
-  weight: null
-  frame: null
+  height: 5' 5"
+  weight: 124 lbs
+  frame: light
   appearance:
     eye_color: null
     hair_color: null
@@ -393,7 +393,7 @@ sohl:
 
 # Appearance {#appearance}
 
-The Izet-Halzi sits behind a table of tallies in a silk robe, a weighing balance at her elbow and her seal on the table beside her hand, and writes the Council of Houses' account while clerks stand. She reads a figure aloud before she writes it.
+The Izet-Halzi is a 44-year-old woman who stands 5'5" tall and is of light build. She sits behind a table of tallies in a silk robe, a weighing balance at her elbow and her seal on the table beside her hand, and writes the Council of Houses' account while clerks stand. She reads a figure aloud before she writes it.
 
 # Dossier {#dossier}
 
@@ -429,7 +429,7 @@ She answers to the Metrissa, and [[affiliation-bthntrdhss|The Bethuan Trade-Hous
 
 ## Plot Hooks
 
-1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]: her count is one of the two rolls the Metrissa lays side by side.
+1. [[scenario-hrvstcntdtwc|A Harvest Counted Twice]]{.show}: her count is one of the two rolls the Metrissa lays side by side.
 
 :::secret {title="The bond receipts"}
 **For the GM:** Her count is honest and stands on what the bond sees. The bond records only what is unloaded at the bond, so grain that a House carries past it is missing from her roll without any clerk's fault.

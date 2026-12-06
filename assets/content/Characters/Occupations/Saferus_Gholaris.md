@@ -4,7 +4,7 @@ name: {full: Sáferus Gholaris}
 type: being
 subType: npc
 description: "A master clothier of Pelagora who has served the town's nobility for decades with luxurious garments and the latest fashions of the other city-states."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null
@@ -422,7 +422,7 @@ Expertise in luxury fabrics, knowledge of fashion trends.
 
 ## Social
 
-Sáferus is affiliated with the [City Tailors' Guild]{.name data-type="affiliation/guild"} and upper-class social circles.
+Sáferus is affiliated with the tailors' guild and upper-class social circles.
 
 As a Helionite clothier, Sáferus occupies a recognized social niche within Helionis society.
 

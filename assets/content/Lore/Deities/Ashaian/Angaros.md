@@ -4,7 +4,7 @@ name: {full: Angaros}
 type: lore
 subType: deity
 description: "The Shadowed Serpent of the Ashaian pantheon—chaos, and the falsehood the desert faith sets its whole cosmology against."
-tags: [draft]
+tags: []
 data: {packFolder: deitiesashalan, culture: dunhariclt}
 ---
 

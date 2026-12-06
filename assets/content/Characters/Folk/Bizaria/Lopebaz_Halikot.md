@@ -4,7 +4,7 @@ name: {full: Lopebáz Halikot, en: [Baron Lopebáz Halikot]}
 type: being
 subType: npc
 description: The ruthless owner of several of the largest mining operations in the Bizarian League, named in Agápeia Varzanes.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Mining Baron
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [kostaros]
   affiliations: {}
   gender: male
   species: humanflk

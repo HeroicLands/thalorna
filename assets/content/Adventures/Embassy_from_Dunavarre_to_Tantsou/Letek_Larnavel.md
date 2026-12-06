@@ -13,7 +13,7 @@ data:
   lore: []
   culture: aelwythanclt
   homes: [ravenmoor]
-  affiliations: {kingdmdnvr: {rank: 2}, ardavon: {rank: 4, office: Sentan}}
+  affiliations: {kingdmdnvr: {rank: 2}, ardavon: {rank: 3, office: Sentan}}
   socialTies: {being-arancelavren: patron, being-toradhtaravren: acquaintance}
   gender: male
   species: humanflk
@@ -87,7 +87,7 @@ None.
 
 ## Plot Hooks
 
-1. **The ruling.** Aran asks Letek whether Árdavon's law permits the embassy to send its members into [[place-ukuaraelwen|Úkua-Araelwen]]. Letek wants the law of the [[affiliation-alndnwrdns|Áelendan Wardens]] heard in their own words before he rules, and asks the party to bring it back exactly ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]).
+1. **The ruling.** Aran asks Letek whether Árdavon's law permits the embassy to send its members into [[place-ukuaraelwen|Úkua-Araelwen]]. Letek wants the law of the [[affiliation-alndnwrdns|Áelendan Wardens]] heard in their own words before he rules, and asks the party to bring it back exactly ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}).
 2. **The undertaking.** At [[place-beravel|Péravel]], the Loremaster lends the embassy the [[miscgear-temprlcmpss|Temporal Compass]] and asks for its return. Letek is to witness the undertaking, and he asks the party to agree its terms with her before he does.
 
 :::secret {title="What the Game Master knows"}

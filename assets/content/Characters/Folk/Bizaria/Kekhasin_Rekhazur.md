@@ -4,7 +4,7 @@ name: {full: Kekhasin Rekhazur, en: [Captain Kekhasin Rekhazur, Captain Kekhasin
 type: being
 subType: npc
 description: A rival corsair from Bokhenon Hodikot's pirate days, now commanding his own fleet.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Corsair Captain
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [chrysamar]
   affiliations: {}
   gender: male
   species: humanflk

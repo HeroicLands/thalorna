@@ -418,7 +418,7 @@ He serves the Empire of Tantsou and answers to it for his prefecture, and his fa
 
 ## Plot Hooks
 
-1. [[scenario-prfctrdhll|The Prefect in the Red Hall]]: the court, the Strait and the mainland each want the prefect, and his host has to choose whom to give him to.
+1. [[scenario-prfctrdhll|The Prefect in the Red Hall]]{.show}: the court, the Strait and the mainland each want the prefect, and his host has to choose whom to give him to.
 2. **What he would give.** A party asks the prefect what he would give for his freedom, and he answers exactly.
 3. **The family's waiting.** His family on the mainland waits for word of him, and the prefect asks a party whether any road to the mainland lets word through without shaming his office or his empire.
 

@@ -167,14 +167,14 @@ data:
   packFolder: eilwith
 sohl: {system: {commonSkills: [nordmalng]}}
 
-# terran_analog: "Northern Scotland—the fjord-cut Highland coast (Caithness, Sutherland, Orkney-and-Shetland-analog islands). The mountainous north-centre of the compact Eilwìthan island."
+# terran_analog: "Northern Scotland—the fjord-cut Highland coast (Caithness, Sutherland, Orkney-and-Shetland-analog islands). The mountainous north-center of the compact Eilwìthan island."
 ---
 
 ## Overview
 
 Sixty years ago this was somebody else's plain; now it feeds the hall at [[place-stormveil|Stormveil]], and the hall feeds the kinsfolk who cross from [[place-nordheim|Nordheim]] to take service in it, who are advised to learn to like barley.
 
-The Jarldom of Stormveld holds the land of [[place-stormveld|Stormveld]], the north of [[place-eilwith|Eilwìth]], and it is not, in the sense the other realms of the island are, an Eilwìthan polity at all. Nordmen took it about sixty years ago and hold it still. About 150,000 people live in it, around 30,000 of them Nordmen and around 120,000 native Eilwìthan thralls, and an outsider knows it as the one place on the island where the north rules.
+The Jarldom of Stormveld holds the land of [[place-stormveld|Stormveld]], the north of [[place-eilwith|Eilwìth]], and it is not, in the sense the other realms of the island are, an Eilwìthan polity at all. Nordmen took it about sixty years ago and hold it still. About 150,000 people live in it, around 30,000 of them Nordmen and around 120,000 native Eilwìthan thralls. It is the one place on the island where the north rules.
 
 ## The Conquest
 

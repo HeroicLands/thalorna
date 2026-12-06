@@ -14,7 +14,7 @@ data:
   lore: []
   culture: tarvenanclt
   homes: [nebralis]
-  affiliations: {thetamzir: {rank: 6}, cnclnbrls: {rank: 2}}
+  affiliations: {thetamzir: {rank: 4, office: Lieutenant}, cnclnbrls: {rank: 2}}
   gender: female
   species: humanflk
   born: 685.56

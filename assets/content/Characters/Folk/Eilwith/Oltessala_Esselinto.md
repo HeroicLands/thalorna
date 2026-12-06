@@ -38,7 +38,7 @@ data:
 # Appearance {#appearance}
 
 Oltessala Esselinto is a woman of 3,028 years who stands 6'3" tall and is of light build. Her hair is
-white and falls loose to her waist, her eyes are grey and very steady, and her pale skin is clear and
+white and falls loose to her waist, her eyes are gray and very steady, and her pale skin is clear and
 unlined. A thin white scar crosses the palm of her left hand. She wears a long gray-green robe and goes
 barefoot in the wood in every season.
 

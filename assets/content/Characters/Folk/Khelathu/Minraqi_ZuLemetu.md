@@ -4,7 +4,7 @@ name: {full: Minraqi Zu'Lemetu}
 type: being
 subType: npc
 description: "The Halzi'a of the river-island fortress at the second cataract, who tolls every barge that passes."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -52,3 +52,5 @@ Minraqi Zu'Lemetu is a 48-year-old man who stands 5'9" tall with a medium build.
 # Dossier {#dossier}
 
 Minraqi Zu'Lemetu is the Halzi'a of [[affiliation-selatlinmut|The Selat of Linmut]], whose island fortress at [[place-linmut|Linmut]] stands in the second cataract and tolls every barge that passes. He reads the river's stage each morning, because the channel closes to loaded barges below a set height, and he fixes the toll by that reading.
+
+He wants the toll on the southern traffic to keep the fortress in repair, and the capital to hear the river's stage without the sums.

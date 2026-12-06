@@ -4,7 +4,7 @@ name: {full: Zetmeryu-Khela, khel: [zetme]}
 type: being
 subType: npc
 description: "Chief officer of the Gar-Hálzi, who holds the temple account-houses together across the empire"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

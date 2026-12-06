@@ -105,6 +105,8 @@ The two great crowns fought each other for two generations and settled it under 
 
 Three fields of the dead lie in the north, Domsei, Skalfvatan and [[place-dvulgvangur|Dvulgvangur]], and a fourth that northern hands made in [[place-provenzrgn|Provénzia]]; [[lore-bloodfield|Blood-fields]] says what a _vrellvoll_ is and what the halls do about one. The sixty-third sitting is due at the next Somarmál, with Malagna's crown unsettled, Vithgard's truce waiting on a funeral and the sea going wrong, and every kingdom's history, from [[lore-nrdhmhstry|Nordheim]]'s to [[lore-vthgdhstry|Vithgard]]'s, ends on a question the sitting will have to hear.
 
+[[lore-hstrynrdlnds|The History of the Nordlands]] tells the ages as one account, from the Fjord-Taking to the sitting that is due.
+
 ## The Present {#present}
 
 The Nordlands live by the sea and by the season. The longships carry the north's trade south and, when trade falls short, its raiders. The five kingdoms wait on the next sitting at Domsei, due at the next Somarmál, with Malagna's crown unsettled, Vithgard's truce waiting on a funeral and the sea going wrong. Targud keeps one hand on a weapon against the Grukar on its eastern border, while the frontier with Vristwald stays a long, wooded contest between Nordmen settlers and the Varokh tribes. On the Eilwìthan plain the thralls of Stormveld work land the conquerors hold, and Grukar raids on the coastal settlements draw punitive expeditions in return.
@@ -116,6 +118,9 @@ The Nordlands live by the sea and by the season. The longships carry the north's
 
 [[lore-domseycount|The Domsei Count]]
 : the reckoning and the ages of the north
+
+[[lore-hstrynrdlnds|The History of the Nordlands]]
+: the ages of the north told as one account
 
 [[lore-nordheimnclt|Nordheimn]]
 : the culture: oath, reputation, hall and ting
@@ -158,3 +163,57 @@ The Nordlands live by the sea and by the season. The longships carry the north's
 
 [[place-ankrscntnnt|Ankaris Continent]]
 : parent continent
+
+[[place-nordheim|Nordheim]]
+: the land of the Kingdom of Nordheim
+
+[[place-norgaad|Norgaad]]
+: the land of the Kingdom of Norgaad
+
+[[place-malagna|Malagna]]
+: the land of the Kingdom of Malagna
+
+[[place-targud|Targud]]
+: the land of the Kingdom of Targud
+
+[[place-vithgard|Vithgard]]
+: the land of the Kingdom of Vithgard
+
+[[place-shtrdpks|Shattered Peaks]]
+: the frost-split mountains of Norgaad's interior
+
+[[place-braldfjall|Braldfjall]]
+: the mountain of the Flame Temple
+
+[[place-frodfjall|Frodfjall]]
+: the mountain of the waters of life
+
+[[place-vyldvangur|Vuldvangur]]
+: the field of standing stones Frodvin blessed
+
+[[place-gnaldurholm|Gnaldurholm]]
+: the port city of money and organized crime
+
+[[place-tvurnholm|Tvurnholm]]
+: the city of strict laws and its bounty
+
+[[place-logthul|Logthul]]
+: the town of the oldest Court of Justice
+
+[[place-rilthheim|Rilthheim]]
+: the Skalds' Hall and its saga archives
+
+[[place-kruldheim|Kruldheim]]
+: the settlement where thralls are bought
+
+[[place-flurnheim|Flurnheim]]
+: the realm a rune lifted a blight from
+
+[[place-hvulgdal|Hvulgdal]]
+: the farming dale under Jarl Hlaskinda
+
+[[place-ralthvik|Ralthvík]]
+: the fishing village Skalforv Thunderstrike saved
+
+[[place-snarvfjord|Snarvfjord]]
+: the fjord seat of Jarl Hvurnvir

@@ -419,10 +419,10 @@ She answers for her husband and the men of her household, and her household take
 
 ## Plot Hooks
 
-1. [[scenario-grnpstthln|The Green Past the Line]]: a tunnel-well her husband's gang keeps has failed, and while he is away with the gang she answers for him at Soredia.
+1. [[scenario-grnpstthln|The Green Past the Line]]{.show}: a tunnel-well her husband's gang keeps has failed, and while he is away with the gang she answers for him at Soredia.
 2. **A man gone to the coast.** A young digger of her household has left Soredia for the ports without her leave, and she wants a party to find him and bring him home before the Order's next round needs every pair of hands.
 3. **Bread for a far line.** Her husband's gang is at work on a line days from Soredia and short of lamp oil and bread, and she wants a party to carry the household's provisions out to the shaft-heads.
 
 :::secret {title="The bargain and the crack"}
-**For the GM:** In [[scenario-grnpstthln|The Green Past the Line]], she made the bargain by which the holder of the upper ground hired her husband and a few diggers of his gang to cut a branch from the line to the holder's field, and she took the pay in Khelathi weight-pieces. Her husband saw a crack in the roof while setting the stone and told her. She carried it to the holder's overseer, the holder sent back word to finish, and nobody told the Order. Faced with the cut before Day Six, she says all of it. On the night of Day Five the overseer's rider pays the household for its silence, and from Day Six she denies all of it unless the party gives her a reason the money cannot outweigh. Her husband's word reaches the Izet-Mu only if she stands for him at the mouth.
+**For the GM:** In [[scenario-grnpstthln|The Green Past the Line]]{.show}, she made the bargain by which the holder of the upper ground hired her husband and a few diggers of his gang to cut a branch from the line to the holder's field, and she took the pay in Khelathi weight-pieces. Her husband saw a crack in the roof while setting the stone and told her. She carried it to the holder's overseer, the holder sent back word to finish, and nobody told the Order. Faced with the cut before Day Six, she says all of it. On the night of Day Five the overseer's rider pays the household for its silence, and from Day Six she denies all of it unless the party gives her a reason the money cannot outweigh. Her husband's word reaches the Izet-Mu only if she stands for him at the mouth.
 :::

@@ -4,7 +4,7 @@ name: {full: Selímara}
 type: place
 subType: settlement
 description: "Trading Town"
-tags: [town, trading, draft]
+tags: [town, trading]
 data:
   demonym: null
   lore: []

@@ -4,7 +4,7 @@ name: {full: Cinders in the Dead Pines}
 type: scenario
 subType: adventure
 description: In a ruined priory ringed by gray pines a black fire still burns, and the dead who guard it kneel at the door as if in prayer.
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [blackkilnpriory, pshtrwldrns, thornbury]

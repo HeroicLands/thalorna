@@ -33,7 +33,7 @@ data:
         title: Arbiter
         description: "Sits on the bench at the Sanctuary of the Games that keeps the Truce of the Games among the member city-states."
     offices:
-      Arbiter: "Member of the bench of arbiters that meets at the Sanctuary of the Games and keeps the Truce of the Games; the bench has no army, no revenue and no power to order a member city-state."
+      Arbiter: "Member of the bench of arbiters that meets at the Sanctuary of the Games and keeps the Truce of the Games. The bench acts as a council, finding together with no presiding arbiter, and it has no army, no revenue and no power to order a member city-state."
       Envoy: "Delegate of one member city-state to the assembly of envoys, which meets at the Sanctuary of the Games; each member city-state sends its own and the assembly has no executive above them."
       Herald: "Officer of a member city-state who swears the truce at the heralds' altar, crosses any field in any war and may not be harmed."
       "Priest of the Sanctuary": "Keeper of the altar and of the oath-tablets of the member city-states, serving no city-state in particular."
@@ -71,6 +71,8 @@ Each city-state decides for itself. Three of them lead the region, and each is a
 - [[affiliation-kalydria|Kalidria]] is known across [[place-midhalnrgn|Midhalión]] for its artists, playwrights and musicians. The [[affiliation-slvrvlacdmy|Academy of the Silver Veil]] is based there, and its theater festivals draw audiences from across the Vilérian Sea. An oligarchy of wealthy patron families governs it, competing to fund the most lavish productions. Its patron is [[lore-zunelasdty|Zunelas]], goddess of dreams and visions.
 
 The other four are [[affiliation-theradon|Theradon]], [[affiliation-athenikos|Athenikos]], [[affiliation-korinthea|Korinthea]] and [[affiliation-kostaros2|Kostaros]], the last a small coastal city-state that governs the district around it. Their constitutions run to oligarchy, government by the wealthy patron families or by the wealthiest and most educated citizens. Kostaros joined the Games late. The older six let it compete but not sit on the bench of arbiters, and it resents the exclusion.
+
+The federation has no single head. The bench of arbiters that keeps [[lore-heladtruce|the Truce of the Games]] at [[place-gamessanct|the Sanctuary of the Games]] is a council: it sits together and gives its findings together, and no arbiter speaks for it alone. The assembly of envoys meets there beside it, each city-state sending its own, and neither body can order a city-state to do anything.
 
 Whatever a city-state calls its constitution, it works through broadly the same forms, and each city-state names and apportions its own offices. The citizen body, citizens by descent, meets in the assembly, which stays sovereign. A council chosen by lot prepares the assembly's business for a single year, and no one sits on it twice. Magistrates are elected or allotted to the city-state's markets, walls, treasury and courts, and an auditor examines every magistrate's accounts at the end of his year; until he clears them, the magistrate may not leave the city or town where he served. The _strátimor_ commands the city-state's forces by land and sea and is the one officer the citizens elect, without term limit. The _arsir_ presides for a year, gives the year his name and hands the office back.
 

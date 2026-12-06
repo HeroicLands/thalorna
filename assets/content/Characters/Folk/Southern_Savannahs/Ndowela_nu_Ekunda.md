@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nyalubaclt
   homes: [ekundavlg]
-  affiliations: {ekunda: {rank: 6, office: Chieftain}, nylbtrblntn: {rank: 5}}
+  affiliations: {ekunda: {rank: 5, office: Chieftain}, nylbtrblntn: {rank: 5}}
   gender: female
   species: humanflk
   born: "679.200"

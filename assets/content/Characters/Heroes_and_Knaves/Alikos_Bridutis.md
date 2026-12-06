@@ -523,13 +523,13 @@ Social Isolation
 
 ### Patrons
 
-[House Tredis]{.name data-type="affiliation/lineage"}
+House Tredis
 : A noble merchant family that has engaged Alikos for decades as their personal physician, providing stable income and access to their extensive private library for research purposes.
 
 The healers of the plateau roads
 : Alikos consults for the physicians of the inland towns, who send him referrals and borrow his texts. His heterodox approaches create friction with the more traditionalist among them.
 
-The infirmary of an eastern-rite monastery
+The infirmary of a monastery of the [[affiliation-eastrnrite|Eastern Rite]]
 : The monks have engaged Alikos to advise on public health matters and the treatment of pilgrims afflicted with various ailments, providing both financial support and access to the monastery's old medical manuscripts.
 
 ### Enemies

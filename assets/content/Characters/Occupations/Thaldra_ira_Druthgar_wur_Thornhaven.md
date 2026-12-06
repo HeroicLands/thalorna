@@ -4,7 +4,7 @@ name: {full: Thaldrá ira Druthgar wur Thornhaven}
 type: being
 subType: npc
 description: "A seaman who crews the river-boats carrying Thornhaven's goods toward Velanthian markets and is known as Thorn."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
@@ -398,11 +398,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Thaldrá ira Druthgar wur Thornhaven is a 23-year-old woman who stands 5'10" tall and is of moderate build. She has a square face with defined cheekbones, a broad forehead, and a heavy jaw that leads to a strong chin. Her hooded hazel eyes sit beneath prominent brows, lending her a guarded gaze. A straight nose and firm lips complete her features. She has light skin browned by sun and river wind. Her brown hair is loose and wavy.
+Thaldrá ira Druthgar wur Thornhaven is a 22-year-old woman who stands 5'10" tall and is of moderate build. She has a square face with defined cheekbones, a broad forehead, and a heavy jaw that leads to a strong chin. Her hooded hazel eyes sit beneath prominent brows, lending her a guarded gaze. A straight nose and firm lips complete her features. She has light skin browned by sun and river wind. Her brown hair is loose and wavy.
 
 # Dossier {#dossier}
 
-Born in the [[place-vrystwald|Vristwald]] region to a freeman family of [[lore-varokhiclt|Varokhi]] heritage, Thaldrá came into the world of the common seaman through a combination of circumstance and aptitude.
+Thaldrá crews the river-boats out of [[place-thornhaven|Thornhaven]], a [[lore-varokhiclt|Varokh]] of a free household who went aboard at fifteen and has not wanted to come ashore since.
 
 Known as "Thorn" for her sharp wit and tenacity, Thaldrá is a fierce seaman who has proven herself in a male-dominated profession. She is skilled in rigging and often takes on the role of lookout during voyages. Thaldrá is determined to earn her place among the crew and dreams of one day captaining her own ship. She has a reputation for being tough and resilient, admired by her peers.
 
@@ -410,15 +410,15 @@ Known as "Thorn" for her sharp wit and tenacity, Thaldrá is a fierce seaman who
 
 ### Personality
 
-Can be overly competitive, struggles with vulnerability.
+She is competitive and proud, and she never admits that anything frightens her.
 
 ### Motivation
 
-Thaldrá is driven by the desire to master her craft and secure a stable future. The uncertainties of life in common seaman work keep her vigilant and adaptable.
+Thaldrá wants a boat and a crew of her own, and she wants the men who doubted her to sign on with her.
 
 ### Strengths
 
-Agile and quick, skilled in rigging and navigation, good problem solver.
+She is quick in the rigging, reads the river well and keeps her head when a crossing goes wrong.
 
 ## Social
 
@@ -432,7 +432,7 @@ Boat crews and village traders hire Thaldrá for difficult passages and pay her 
 
 ### Enemies
 
-Few; generally well-respected, but may face jealousy from some.
+Crewmen who resent a woman made lookout over them.
 
 ## Plot Hooks
 

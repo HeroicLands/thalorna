@@ -54,8 +54,8 @@ The recruiting officers of the frontier legion are at the spring fair, taking hi
 [[place-eilissa|Lake Eilìssa]]
 : the lake, a day's ride east
 
-[[scenario-reedgillnets|Nets from Both Shores]]
+[[scenario-reedgillnets|Nets from Both Shores]]{.show}
 : a scenario: a missing boat and the nets two shores cut from one another
 
-[[scenario-durraskcount|Forty Mares and One Name]]
+[[scenario-durraskcount|Forty Mares and One Name]]{.show}
 : a scenario: brood mares taken and the names of the riders who killed a war-leader's brother

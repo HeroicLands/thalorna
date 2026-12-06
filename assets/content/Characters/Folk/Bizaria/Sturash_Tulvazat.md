@@ -4,7 +4,7 @@ name: {full: Sturash Tulvazát, en: [Advocate Sturash Tulvazát]}
 type: being
 subType: npc
 description: A younger, more charismatic advocate who is slowly taking Nomasáhr Paraklavos's clients and position.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Advocate
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [kostaros]
   affiliations: {}
   gender: male
   species: humanflk

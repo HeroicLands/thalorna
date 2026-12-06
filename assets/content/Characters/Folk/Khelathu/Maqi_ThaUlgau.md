@@ -4,7 +4,7 @@ name: {full: Maqi Tha'Ulgau}
 type: being
 subType: npc
 description: "The Halzi'a of the western grazing margin and head of house Tha'Ulgau, who breeds the horses that draw the empire's chariots."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -55,3 +55,5 @@ Maqi Tha'Ulgau is a 47-year-old man who stands 6'0" tall with a heavy build. He 
 # Dossier {#dossier}
 
 Maqi Tha'Ulgau is the Halzi'a of [[affiliation-selatzuqeztu|The Selat of Zu-Qeztu]], the western grazing margin, and head of [[affiliation-thaulgau|Tha'Ulgau]], the kin of the hill-nomad conquerors. He breeds the horses that draw the empire's chariots on the pastures around [[place-zileti|Zileti]]. He rides the margin each season to count foals and read the tracks of raiders, and he trusts the herders' report over the garrison's.
+
+He wants the herds kept sound through the short flood, and no promise of foals made that the herds cannot keep.

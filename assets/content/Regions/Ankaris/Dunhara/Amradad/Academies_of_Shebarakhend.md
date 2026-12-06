@@ -4,7 +4,7 @@ name: {full: Academies of Shebarakhend}
 type: place
 subType: structure
 description: "The endowed schools and libraries at the edges of Shebarakhend's temple precinct, where priestly scholars teach theology, astronomy, mathematics and medicine, and whose copyists supply books to the whole Ashaian world."
-tags: [library, school, draft]
+tags: [library, school]
 data:
   culture: dunhariclt
   demonym: null
@@ -57,3 +57,6 @@ The masters want something the exile courts will not give. The court of the [[af
 
 [[affiliation-kngdmmrdd|Kingdom of Amradad]]
 : the realm whose officers the academies educate
+
+[[being-bazudartahrd|Bazudar Tahridan]]
+: a copyist who carries books and letters between the academies and the Tellumi quarter

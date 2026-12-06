@@ -31,6 +31,10 @@ A hall that teaches concealment and declines to say whom it works for draws the 
 
 The sabhra has never inquired. The four reserved seats include the Hidden String's, and the master has voted on every military question of the last thirty years.
 
+## The Present {#present}
+
+The master alone decides which contracts are dishonorable, and the academy refuses them without explanation and without appeal to the sabhra or to the other three masters. It has turned down work from two of the janpoda's own patron kingdoms, and neither withdrew its patronage. Its graduates serve as scouts and on operations a kingdom does not name in its dispatches, and recruiters find it the hardest of the four halls to recruit from. The classical-orthodox raise the suspicion that goes with concealment whenever Danurkot's customs of station are under attack, and the academy answers that it trains soldiers and nothing else. The master holds one of the four reserved seats on the sabhra and votes on military questions.
+
 ## See Also {#see-also}
 
 - [[place-bowfort|The Bow-Fort]] · [[place-danurkot|Danurkot]]

@@ -68,9 +68,12 @@ Government
 Land held
 : [[place-kostarosdst|Kostaros District]], including Mirtelos
 
+Arsir
+: [[being-ghgnrntzns|Ghígnirion Tázines]]
+
 ## Who Decides
 
-Kostaros works inside the forms the seven city-states share. The assembly of citizens is sovereign, a council chosen by lot prepares its business for a year, magistrates answer to an auditor, the citizens elect a strátimor and the arsir names the year. The patron families hold the city's government within those forms.
+Kostaros works inside the forms the seven city-states share. The assembly of citizens is sovereign, a council chosen by lot prepares its business for a year, magistrates answer to an auditor, the citizens elect a strátimor and the arsir names the year. The patron families hold the city's government within those forms. This year's arsir is [[being-ghgnrntzns|Ghígnirion Tázines]], of a patron family in the coasting trade, who wants Kostaros seated among the arbiters before his year ends.
 
 Standing is the common Helionite ladder, and the metic's complaint belongs to its middle rung: a resident foreigner is taxed and liable to the levy, with no vote and no right to own land. A citizen by descent votes in the assembly and serves in the militia.
 

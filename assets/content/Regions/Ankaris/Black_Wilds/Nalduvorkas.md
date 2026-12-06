@@ -25,14 +25,13 @@ data:
     hair_color: null
     skin_color: null
     complexion: []
-    extra_features: [a fragment of black ore set in the brow]
-  pack: gm-actors
+    extra_features: [a shard of black ore set in the brow]
   packFolder: ankaristantsou
 ---
 
 # Appearance {#appearance}
 
-A tall Senalo stands before you, and a dark fragment of ore is set into his brow. He speaks, and the sounds come in pieces that do not join into sense.
+A tall Senalo stands before you, and a dark shard of ore is set into his brow. He speaks, and the sounds come in pieces that do not join into sense.
 
 # Dossier {#dossier}
 
@@ -51,7 +50,7 @@ Before he became the Sovereign he was Sìlketti, the name he was born with. The 
 :::
 
 :::secret {title="In his brow"}
-The Prime fragment of the black artifact, which the Senali call Naldumervel, the Khazari Dhamv-vulád and the court of Tantsou Hagau, is embedded in his brow. He is the only one with a fragment set into him; every other fragment sits in an item. The black artifact controls him, and nobody realizes it.
+The black artifact is Naldumervel to the Senali, Dhamv-vulád to the Khazari and Hagau to the court of Tantsou, and one of its Black Shards is embedded in his brow. He is the only one with a shard set into him; every other shard sits in an item. The black artifact controls him, and nobody realizes it.
 
 A shard in a living person's keeping slowly kills the person in mind and body until the person wakes as sentient undead. That slow death is the turning. A living holder can assert their will on others through a shard, and each use hastens the turning; only a sentient undead commands a Host with one.
 :::
@@ -83,7 +82,7 @@ The hunger of the dead is to destroy all life. He is constantly seeking a way to
 The Dreadlords each command a Host.
 
 :::secret {title="What he commands"}
-Every undead of the city is bound to his will. The Dreadlords serve him because they have no choice. Removing a Dreadlord's fragment ends that lord's command, and the fragment in his own brow is the Prime fragment. Because the undead cannot go where the white artifact lies, the living agents of the Sovereign, the [[affiliation-hazhao|The Shadow Sect]] among them, are the means by which he acts on what the dead know.
+Every undead of the city is bound to his will. The Dreadlords serve him because they have no choice. Removing a Dreadlord's shard ends that lord's command, and his own brow holds a Black Shard. Because the undead cannot go where the white artifact lies, the living agents of the Sovereign, the [[affiliation-hazhao|The Shadow Sect]] among them, are the means by which he acts on what the dead know.
 :::
 
 ### Weaknesses

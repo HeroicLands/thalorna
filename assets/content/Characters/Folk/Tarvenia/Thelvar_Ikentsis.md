@@ -13,7 +13,7 @@ data:
   lore: []
   culture: tarvenanclt
   homes: [besikar2]
-  affiliations: {frctyvlthr: {rank: 5, office: Consul Abroad}, pozeras: {rank: 1}}
+  affiliations: {frctyvlthr: {rank: 3, office: [House Factor, Consul Abroad]}, pozeras: {rank: 1}}
   socialTies: {being-orthemaiken: patron, being-durrekaikent: friend}
   gender: male
   species: humanflk

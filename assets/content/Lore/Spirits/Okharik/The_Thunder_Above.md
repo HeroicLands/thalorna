@@ -4,7 +4,7 @@ name: {full: The Thunder Above, okha: [Gorombe]}
 type: lore
 subType: spirit
 description: "Zohira of storms—loud, brief, indifferent to petition, and appeased before the season rather than during it."
-tags: [draft, nkaruthar]
+tags: [nkaruthar]
 data: {packFolder: lorespiritsokharic, culture: okharinclt}
 ---
 

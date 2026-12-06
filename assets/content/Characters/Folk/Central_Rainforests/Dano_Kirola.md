@@ -4,7 +4,7 @@ name: {full: Dano Kirola}
 type: being
 subType: npc
 description: "Leader of the Kirola, an edge-person whose gift at the northern edge most members have taken."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null

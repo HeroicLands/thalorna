@@ -13,7 +13,7 @@ data:
   lore: []
   culture: jenchaiclt
   homes: [zuwu]
-  affiliations: {wejaidmn: {rank: 5, office: Dauzhwo}, jenchaiempr: {rank: 7}}
+  affiliations: {wejaidmn: {rank: 4, office: Dauzhwo}, jenchaiempr: {rank: 7}}
   socialTies: {being-tsuijairezo: acquaintance}
   gender: male
   species: humanflk

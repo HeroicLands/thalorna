@@ -6,7 +6,6 @@ subType: polity
 description: "The Senali enclave on the ridge the gatherers of the upper Bharava call the Standing Lights, kept by its Tilvainno and divided over the gatherers an estate keeper has licensed past the old line."
 tags: [gm]
 data:
-  pack: gm-items
   templatePriority: null
   demonym: null
   epithet: null
@@ -87,8 +86,12 @@ No Vedyari record says when the Senali came to the forest below the Eastern Reac
 
 - **The gathering peoples** work the margin below the ridge and turn back when the ridge turns them. The enclave has never spoken with them.
 - **The keeper of the last estate** claims the ground to the ridge's foot under his endowment, and the enclave does not recognize the claim or answer it.
-- **The [[lore-flkkhazar|Khazari]]** keep [[affiliation-talgnugarhld|Talg-nugár Hold]] above the tree line on the far side of the Reach. The enclave has no dealings with it, and the Senali do not speak to the Khazari.
+- **The [[lore-flkkhazar|Khazari]]** keep a hold somewhere above the tree line. The enclave has no dealings with it, and the Senali do not speak to the Khazari.
 - **[[affiliation-nclvhlsst|Helsaisto]]**, the other enclave of the forest, keeps its own counsel, and the two take no part in each other's affairs.
+
+### The hold beyond the ridge
+
+The hold is [[affiliation-talgnugarhld|Talg-nugár Hold]], above the tree line on the far side of the Reach.
 
 ## Hooks {#hooks}
 

@@ -4,7 +4,7 @@ name: {full: The Last Guest, dunh: [gholmer tarvand]}
 type: lore
 subType: literature
 description: "The reading the desert mystic Firanash of the Parkad brought back from a fast in the deep sand, which the voice-bearers of the storm cults recite in rhymed prose on the last night of the Summer Vigil: the sand walking north over every well, the last tribe at the last water, and the last host breaking bread for a guest who gives his name only after he has eaten."
-tags: [draft, dunhara]
+tags: [dunhara]
 data:
   culture: dunhariclt
   packFolder: settinglore

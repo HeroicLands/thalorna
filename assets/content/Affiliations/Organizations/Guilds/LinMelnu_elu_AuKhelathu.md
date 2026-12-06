@@ -4,7 +4,7 @@ name: {full: Lin'Melnu elu Au'Khelathu, en: [The Metalworkers' Guild of Au'Khela
 type: affiliation
 subType: guild
 description: The chartered guild of the empire's metalworkers, heirs to the ancient forge-companies and jealous of the standards they inherited
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

@@ -39,27 +39,21 @@ data:
         title: Ritrija
         description: >-
           Born to the priestly tarona, keeper of rite and learning, without whose sanction no act of the sabhra is complete.
-      - level: 6
-        title: Sabhasadaka
-        description: >-
-          A seated member of the sabhra, sent by a constituent village at its turn or by a shrena holding a reserved seat, and answerable to those who sent him.
-      - level: 7
-        title: Sabhapavi
-        description: >-
-          The convening priest, who puts the sabhra's questions and declares what it has agreed. He presides and does not rule, and only the ordained may hold the office.
     offices:
       Sabhapavi: >-
-        The senior priest of the central temple, who convenes the sabhra, puts its questions and declares what it has agreed.
+        The senior priest of the central temple, who convenes the sabhra, puts its questions and declares what it has agreed. Held by a Ritrija.
       Smiritibhara: >-
-        The Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents, and recites them when the sabhra asks.
+        The Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents, and recites them when the sabhra asks. Held by a Ritrija.
       Koshadyoksha: >-
-        Superintendent of the temple treasury, answerable for the granary reserve, the endowments and the tithe rolls.
+        Superintendent of the temple treasury, answerable for the granary reserve, the endowments and the tithe rolls. Held by a Danhija or a Ritrija.
       Ganoka: >-
-        The reckoner, who fixes the ritual calendar, keeps the survey of the fields and computes each village's share of the water.
+        The reckoner, who fixes the ritual calendar, keeps the survey of the fields and computes each village's share of the water. Held by a Ritrija.
       Dutsa: >-
-        The envoy who carries the sabhra's word to a neighboring janpoda, to a patron court and to the Melka.
+        The envoy who carries the sabhra's word to a neighboring janpoda, to a patron court and to the Melka. Held by a Ritrija or a Sentija.
       Senoni: >-
-        Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends.
+        Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends. Held by a Sentija.
+      Sabhasadaka: >-
+        A seated member of the sabhra, sent by a constituent village at its turn or by a shrena holding a reserved seat, and answerable to those who sent him. Held by a Karmija or above.
   seat: rajepur
   population: {actual: 25000}
   territorial_population: {actual: 25000}
@@ -79,7 +73,15 @@ The "King's-Town" of the name is a memory. There has been no king here for nine 
 
 Visiting scholars are met at the gate of [[place-rajavalilib|the Rajavali Library]] by one of the **Memory-Keeper**'s junior scribes, and the first thing the scribe tells them is a warning. "If you have come for the [Day of the Dissolution]{.name data-type="lore/gathering"}, you will get nothing done on it. Nobody sells, nobody works, nobody opens a book but the one being read aloud. Come the day after, and the whole town will want to tell you why."
 
-## The Fall of the Kingdom
+## Current Situation {#present}
+
+The sabhra's standing is its argument that a government can end. Karunamoya Podma-Hasta, who holds the offices of **Sabhapavi** and senior priest of the Vyalendra temple, convenes it, and the **Memory-Keeper** opens every formal session with the recitation of the Kings of Mahanodi. The argument now travels. The scholar Shemapal Rajapali, resident in Chendrapur, writes to several kingdoms urging further dissolutions on the Rajapuri model; the kingdoms call him a dangerous radical and have asked Chendrapur to expel him, and Chendrapur has declined.
+
+An envoy of one kingdom has asked for the dry room of the Rajavali Library, the Cold Chamber, whose correspondence shelf holds Shemapal's letters, and the Memory-Keeper cannot refuse him. The upper-river villages send no delegate to any assembly that sits on the anniversary of the Unburned Ford, and a session the whole janpoda must attend falls on that day this year.
+
+Rajepur has no army, and its security rests on Chendrapur's protection and the Mahva-Sangra's disapproval of any aggressor.
+
+## The Fall of the Kingdom {#history}
 
 [[place-rajepur|Rajepur]] was the later capital of [[lore-mhndkngdm|the Kingdom of Mahanodi]], a middling Vedyari kingdom of the early classical period. Its ruling dynasty traced its descent from a heroic ancestor of legendary virtue, as Vedyari dynasties generally do. The chronicles give it some four centuries of flourishing. For the last two and a half of them it ruled from Rajepur, where its kings founded their capital in the year of [[lore-stndrdmdstn|the standardization at Madustan]]. Across the four centuries it dominated the upper Mahanodi valley, fielded a respectable army, kept extensive temple-patronage, and produced several monarchs the classical chronicles recount as exemplary.
 
@@ -116,6 +118,8 @@ _Gloss._ The last four words are the whole of the matter, and the chronicler wro
 shaltun. kaldunganstal sotra shaltu kartum varsu orsa, le lepika vena nortu navu shaltu shem lipak.
 :::
 
+The janpoda kept no soldiers after the dissolution. About 525 a kingdom up the river took its head-gate village of Khandapur for a season and was put out by Chendrapur's money and a hired company, and the sabhra signed a formal protection with the city for grain and copyists ([[lore-rjprprotct|Rajepur Under Protection]]).
+
 ## The Memory-Keeper
 
 Rajepur's government carries one office no other janpoda has, the Memory-Keeper (Smiritibhara). A single family has held it in continuous succession since the dissolution, and its duties are four:
@@ -143,7 +147,7 @@ janpoda vi ro stanra bhe nayu,/
 .nu samrak, vi nayu.
 :::
 
-The Memory-Keepers are one of the most respected scholarly families in the inland part of the [[place-vedyarargn|Vedyara Region]]. Historians from across the region consult their library, their authority on Vedyari political history has no rival, and their ceremonial role in the sabhra is taken with great seriousness. The present Memory-Keeper, [Ramavahan Smiritibhara]{.name data-type="being/npc"}, is a quiet scholar in his late fifties and the author of the most respected modern commentary on the dissolution.
+The Memory-Keepers are one of the most respected scholarly families in the inland part of the [[place-vedyarargn|Vedyara Region]]. Historians from across the region consult their library, their authority on Vedyari political history has no rival, and their ceremonial role in the sabhra is taken with great seriousness. The present Memory-Keeper, [[being-ramavasmirit|Ramavahan Smiritibhara]], is a quiet scholar in his late fifties and the author of the most respected modern commentary on the dissolution.
 
 Visiting scholars ask why a dynasty that cannot return is kept in memory at all. The Rajapuri answer is that the dissolution was a _judgment_: the kingdom failed because it deserved to fail, and the recitation is the standing reminder of why kingship is dangerous. The sabhra governs by consent of the constituent villages, and the recitation reminds it that any government, its own included, can fail and be dissolved by the process that ended the Kingdom of Mahanodi. The [[lore-rcitkngsmhnd|Recitation]] says it of the janpoda itself in its close: [What ended once may end again: this too,/.if it should earn its end.]{.verse}
 
@@ -153,7 +157,7 @@ The sabhra has thirty-six members, convened by the senior priest of the great Vy
 
 The great **Vyalendra temple** at [[place-rajepur|Rajepur]] is the religious and political heart of the janpoda. In Varnuka teaching, [[lore-vyalendradty|Vyalendra]] is the creator of the [[affiliation-vrnkpnthn|Varnuka pantheon]], the world's first light, the shaper from whom all forms emerge. The temple's main hall holds [[place-sandstonealtr|the Sandstone Altar]], the original altar of Vyalendra, a sandstone block cut at the founding of the dynastic capital twelve centuries ago, and the great hall in which the sabhra meets. The outer courts hold the four-story granary, still the community store; the Rajavali Library; the school open to the children of every constituent village; and the great hostel that lodges the pilgrims who come from across central Vedyara at the spring festival.
 
-By long custom the senior priest of the temple convenes the sabhra. [Karunamoya Podma-Hasta]{.name data-type="being/npc"} holds both offices. She is a woman of about sixty, the third woman to hold the position in nine centuries, and a respected theologian of the Vyalendra tradition. She has presided over the sabhra for fourteen years, and with the Memory-Keeper she is the senior ceremonial figure of the polity.
+By long custom the senior priest of the temple convenes the sabhra. [[being-karunapodma|Karunamoya Podma-Hasta]] holds both offices. She is a woman of about sixty, the third woman to hold the position in nine centuries, and a respected theologian of the Vyalendra tradition. She has presided over the sabhra for fourteen years, and with the Memory-Keeper she is the senior ceremonial figure of the polity.
 
 ## Society
 
@@ -190,7 +194,7 @@ Ramavahan Smiritibhara
 [Shemapal Rajapali]{.name data-type="being/npc"}
 : a Rajapuri-born scholar resident in [[place-chendrapur2|Chendrapur]], who corresponds with several of the major Vedyari kingdoms on the merits of further dissolutions on the Rajapuri model. He is controversial and well received in some janpodas. The kingdoms call him a dangerous radical and have asked Chendrapur to expel him; Chendrapur has declined.
 
-## Commerce and Currency {#commerce}
+## Commerce and Currency
 
 Rajepur holds one of the five seats in the [[affiliation-assmblycmpct|Assembly of the Compact]], so its sabhra has a voice in the [[lore-vdyrnbnkng|Vedyaran banking system]] that [[affiliation-mrchntclctvvdyr|the Merchant Collective]] runs. Like every janpoda it strikes no coin of its own; its river traders deal in the silver chendra [[place-moonhouse|the Moon House]] strikes at Chendrapur and in whatever copper comes up the river. See [[lore-vdyrnbnkng|Vedyaran Banking]] for the system and [[affiliation-mrchntclctvvdyr|the Merchant Collective of Vedyara]] for the institution.
 

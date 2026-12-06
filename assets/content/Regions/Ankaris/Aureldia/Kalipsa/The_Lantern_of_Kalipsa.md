@@ -64,8 +64,8 @@ The tower stands at the end of a walled path along the headland from the old cit
 [[place-kalipsarun|The Kalipsa Run]]
 : the crossing that steers for the light
 
-[[scenario-oldmoleface|Before the Stone Is Covered]]
+[[scenario-oldmoleface|Before the Stone Is Covered]]{.show}
 : a scenario: a carving laid bare below the harbor stonework, to be copied before the repairs bury it
 
-[[scenario-kalipsahulls|The Third Night and the Spring Count]]
+[[scenario-kalipsahulls|The Third Night and the Spring Count]]{.show}
 : a scenario: three lost hulls, a disputed pilot roster and a census before the Sea-Law Hall

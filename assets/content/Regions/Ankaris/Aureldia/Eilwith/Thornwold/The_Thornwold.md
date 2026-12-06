@@ -39,8 +39,8 @@ The Durrask fight [[lore-grukaraelwyth|Grukar]] wherever they meet them in the c
 [[place-crownroad|The Crown Road]]
 : the old road from Dunmere to Seirasto through its eastern oak woods
 
-[[scenario-durraskcount|Forty Mares and One Name]]
+[[scenario-durraskcount|Forty Mares and One Name]]{.show}
 : a scenario: brood mares taken and the names of the riders who killed a war-leader's brother
 
-[[scenario-lampswenlorne|Pale Lamps on the Crown Road]]
+[[scenario-lampswenlorne|Pale Lamps on the Crown Road]]{.show}
 : a scenario: pale lamps that light a relay house on the old road south of Dunmere

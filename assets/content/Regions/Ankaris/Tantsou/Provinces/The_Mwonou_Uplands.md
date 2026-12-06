@@ -82,5 +82,5 @@ Hunger, and the risings of the Nouwen in the districts where the tribute is coll
 [[place-tantsouregin|Tantsou Region]]
 : the region
 
-[[scenario-doornvrexst|A Door That Has Never Existed]]
+[[scenario-doornvrexst|A Door That Has Never Existed]]{.show}
 : a scenario in which a party passes the Scholars' Door into Tantsou

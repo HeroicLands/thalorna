@@ -86,7 +86,7 @@ None he names.
 
 ## Plot Hooks
 
-1. **The slow days.** Before an expedition goes into [[place-ukuaraelwen|Úkua-Araelwen]], Alananor fills a case of remedies for it and asks the party to note which ones it uses and how long, by its own count, each wound takes to close. He wants to know how his preparations keep in a forest where a day can cost a month ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]).
+1. **The slow days.** Before an expedition goes into [[place-ukuaraelwen|Úkua-Araelwen]], Alananor fills a case of remedies for it and asks the party to note which ones it uses and how long, by its own count, each wound takes to close. He wants to know how his preparations keep in a forest where a day can cost a month ([[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}).
 2. **The light cask.** A cask of distilled spirit, which Alananor uses to draw his tinctures, comes up light at [[place-beravel|Péravel]]. He asks the party to find out who has been at his stores before he has to ask the steward for money to replace it.
 
 :::secret {title="What the Game Master knows"}

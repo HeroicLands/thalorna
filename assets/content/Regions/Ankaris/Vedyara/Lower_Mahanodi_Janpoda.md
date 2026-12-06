@@ -4,7 +4,7 @@ name: {full: Lower Mahanodi Janpoda}
 type: affiliation
 subType: polity
 description: "The janpoda of the lower Mahanodi circuit, to which the pilgrim town of Bharanya belongs."
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null
@@ -39,28 +39,23 @@ data:
         title: Ritrija
         description: >-
           Born to the priestly tarona, keeper of rite and learning, without whose sanction no act of the sabhra is complete.
-      - level: 6
-        title: Sabhasadaka
-        description: >-
-          A seated member of the sabhra, sent by a constituent village at its turn or by a shrena holding a reserved seat, and answerable to those who sent him.
-      - level: 7
-        title: Sabhapavi
-        description: >-
-          The convening priest, who puts the sabhra's questions and declares what it has agreed. He presides and does not rule, and only the ordained may hold the office.
     offices:
       Sabhapavi: >-
-        The senior priest of the Mahajaya temple at Bharanya, who convenes the sabhra, puts its questions and declares what it has agreed.
+        The senior priest of the Mahajaya temple at Bharanya, who convenes the sabhra, puts its questions and declares what it has agreed. Held by a Ritrija.
       Smiritibhara: >-
-        The Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents, and recites them when the sabhra asks.
+        The Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents, and recites them when the sabhra asks. Held by a Ritrija.
       Koshadyoksha: >-
-        Superintendent of the temple treasury, answerable for the granary reserve, the endowments and the tithe rolls.
+        Superintendent of the temple treasury, answerable for the granary reserve, the endowments and the tithe rolls. Held by a Danhija or a Ritrija.
       Ganoka: >-
-        The reckoner, who fixes the ritual calendar, keeps the survey of the fields and computes each village's share of the water.
+        The reckoner, who fixes the ritual calendar, keeps the survey of the fields and computes each village's share of the water. Held by a Ritrija.
       Dutsa: >-
-        The envoy who carries the sabhra's word to a neighboring janpoda, to a patron court and to the Melka.
+        The envoy who carries the sabhra's word to a neighboring janpoda, to a patron court and to the Melka. Held by a Ritrija or a Sentija.
       Senoni: >-
-        Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends.
+        Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends. Held by a Sentija.
+      Sabhasadaka: >-
+        A seated member of the sabhra, sent by a constituent village at its turn or by a shrena holding a reserved seat, and answerable to those who sent him. Held by a Karmija or above.
   seat: null
+  range: [bharanya]
   population: {actual: null}
   territorial_population: {actual: 5400}
   economy: []
@@ -72,6 +67,16 @@ sohl: {system: {commonSkills: [vedyarlng]}}
 ---
 
 The **Lower Mahanodi Janpoda** is the janpoda of the [[place-mahanodi|Mahanodi circuit]] to which [[place-bharanya|Bharanya]] belongs. The town holds no seat of its own at the [Mahva-Melka]{.name data-type="lore/gathering"}; what it has instead is the standing of its [[affiliation-mahajaya|Mahajaya]] temple, which is greater than the janpoda's and older.
+
+## Current Situation {#present}
+
+The river sets the janpoda's year. At the second flood-rite the priests of the Mahajaya Temple at Bharanya read out what the water took, village by village, and the reading is a legal record, so a village that thinks its loss was read short has no remedy except to count before the next reading. In the flood season the causeways of Bharanya go under, the town is four islands for a month, and the temple's three days of charity at the gate are all that stands between pilgrims on the wrong mound and the granary.
+
+The janpoda and the temple disagree about where to rebuild the landing, which the river has taken five times. The **Sabhapavi**, who is the temple's senior priest, convenes the sabhra, and the **Ganoka** computes each village's share of the water.
+
+## History {#history}
+
+The Mahajaya temple at Bharanya is older and greater than the janpoda that bears its circuit's name, and the town keeps no seat of its own at the Mahva-Melka. The janpoda is governed as every janpoda is, through a sabhra convened by the temple's senior priest ([[lore-janpdform|the Janpoda Form]]). The river has taken Bharanya's landing five times, and each loss has been argued between the temple and the janpoda.
 
 ## Hooks {#hooks}
 

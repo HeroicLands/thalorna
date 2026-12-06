@@ -72,5 +72,5 @@ A water-clock carried down runs at the bowl's pace and tells the bearer nothing 
 
 - [[lore-aralwen|Araelwen]] · [[place-drenavrspn|The Drenavar Spine]]
 - [[affiliation-alndnwrdns|Áelendan Wardens]] · [[affiliation-ordoarcanis|The Thordimalon]]
-- [[scenario-rpctfrmblw|The Rope Cut from Below]], a scenario set here
-- [[scenario-smmrpsttrln|The Summer Past the Tree Line]], a scenario set here
+- [[scenario-rpctfrmblw|The Rope Cut from Below]]{.show}, a scenario set here
+- [[scenario-smmrpsttrln|The Summer Past the Tree Line]]{.show}, a scenario set here

@@ -31,7 +31,7 @@ The interior is high, broken hill country, wooded on its western slopes and bare
 ## Harbors and Roads
 
 - **Sazumun and the Alz mouth.** The city spreads along the natural harbor at the river's mouth on the western coast. A bar of sand and gravel lies across the mouth, and ships cross it on the flood tide by marked channels, with a harbor pilot aboard.
-- **The western coast.** North of Sazumun the coast runs in low headlands and sandy coves, and [[place-hitusel|Hitusel]] stands on one of them, a fishing village with tanning pits below it.
+- **The western coast.** North of Sazumun the coast runs in low headlands and sandy coves, and [[place-hitusel|Hitusel]] stands on one of them, a fishing town with tanning pits below it.
 - **The eastern coast.** The fishing harbors on the channel side trade with [[place-khamisar|Khamisar]] and look out over the [[place-tamzirshoals|Tamzir Shoals]].
 - **The valley road.** A road runs up the Alz valley from Sazumun to the woods, built for timber carts and ox teams, with toll posts of the city's guilds at the bridges.
 - **The coast road.** A cart road runs north along the western coast from Sazumun to Hitusel and the fishing coves, and buyers from the city ride it for Hitusel's hides.
@@ -42,7 +42,7 @@ The interior is high, broken hill country, wooded on its western slopes and bare
 : the white-walled port at the mouth of the Alz, whose guilds govern the flow of goods between the desert trade and the western sea.
 
 [[place-hitusel|Hitusel]] (~2,000)
-: a fishing village on the western coast north of Sazumun, known for its tanning pits and its leather.
+: a fishing town on the western coast north of Sazumun, known for its tanning pits and its leather.
 
 Farm villages fill the western plain and the lower valley, and timberwrights' camps the upper valley.
 
@@ -50,7 +50,7 @@ Farm villages fill the western plain and the lower valley, and timberwrights' ca
 
 The road up the Alz is the island's main way inland, and a party on it walks with the timber trade. In the lower valley the road passes mills, orchards and the brick villages of the plain, and the guilds' toll posts stop every cart at every bridge and ask its owner's name. Above the last bridge the woods close in, and the road becomes a track of rutted clay between felling camps, where the timberwrights live in the summer in huts of bark and boards. The camps welcome a traveler who brings news and wine. Above the woods the track gives out at the tribes' boundary, marked by a stone heap the timberwrights do not pass without leave, and the hills beyond it are crossed only with a hill guide.
 
-The coast road north to Hitusel is easier going, through sandy country of fishing coves and smokehouses, and a traveler smells Hitusel's tanning pits a mile before reaching the village.
+The coast road north to Hitusel is easier going, through sandy country of fishing coves and smokehouses, and a traveler smells Hitusel's tanning pits a mile before reaching the town.
 
 ## The Bar at the Alz Mouth
 

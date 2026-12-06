@@ -3,31 +3,31 @@ shortcode: shamular
 name: {full: Shamular}
 type: place
 subType: settlement
-description: "The merchant town of Milazun, on the island's one good harbor: a market square that smells of attar of rose and resin, perfumers who make a scent for one wearer, and a Warden of the Seals who keeps the mark of every still-house on the island."
-tags: [town, merchant]
+description: "The merchant city of Milazun, on the island's one good harbor: a market square that smells of attar of rose and resin, perfumers who make a scent for one wearer, and a Warden of the Seals who keeps the mark of every still-house on the island."
+tags: [city, merchant]
 data:
   demonym: null
   lore: []
   parents: [milazun]
   population: {actual: 12000}
-  type: town
+  type: city
   market: regional
   government: gldbrdshmlr
   packFolder: taruzel
-  notes: "The merchant town of Milazun, on the island's one good harbor: a market square that smells of attar of rose and resin, perfumers who make a scent for one wearer, and a Warden of the Seals who keeps the mark of every still-house on the island."
+  notes: "The merchant city of Milazun, on the island's one good harbor: a market square that smells of attar of rose and resin, perfumers who make a scent for one wearer, and a Warden of the Seals who keeps the mark of every still-house on the island."
 ---
 
 ## Overview {#overview}
 
-The smell of Shamular's market square comes from a perfume shop: attar of rose from the island valleys, resins off the Khelathi ships, ambergris when the corsairs have some. Shamular is a merchant town of about 12,000 on the southern shore of [[place-milazun|Milazun]], the island of roses in the [[place-taruzelrgn|Taruzel Region]], and it is the island's one town and its one good harbor. The rose-water, the attar and the thyme honey of the valleys all leave Milazun from its quay, and the island belongs, with [[place-khamisar|Khamisar]], to the city-state of [[affiliation-yamuzel|Yamuzel]].
+The smell of Shamular's market square comes from a perfume shop: attar of rose from the island valleys, resins off the Khelathi ships, ambergris when the corsairs have some. Shamular is a merchant city of about 12,000 on the southern shore of [[place-milazun|Milazun]], the island of roses in the [[place-taruzelrgn|Taruzel Region]], and it is the island's one city and its one good harbor. The rose-water, the attar and the thyme honey of the valleys all leave Milazun from its quay, and the island belongs, with [[place-khamisar|Khamisar]], to the city-state of [[affiliation-yamuzel|Yamuzel]].
 
 The name is the harbor's luck: _shamul-_, to blow fair, with _-ar_, where the thing is kept. The bay faces south, out of the north wind, and a _shamulu_ (fair wind) carries a laden ship out of it in most weathers.
 
 ## Arriving {#arriving}
 
-A ship comes into Shamular's bay between two low headlands planted with olive, and the town lies round the head of it in tiers of whitewashed houses with flat roofs, where the households dry rose petals on cloths in the harvest weeks. The quay is short and crowded. Merchant ships load at its outer end, and fishing boats and the island boats from Khamisar and [[place-tashilar|Tashilar]] tie up at its inner one. The Harbormaster's clerk counts a ship's cargo onto a slate as it goes aboard and charges the dues by the flask and the jar, and a captain who loads attar pays more for a crate the size of a loaf than for a hold full of honey.
+A ship comes into Shamular's bay between two low headlands planted with olive, and the city lies round the head of it in tiers of whitewashed houses with flat roofs, where the households dry rose petals on cloths in the harvest weeks. The quay is short and crowded. Merchant ships load at its outer end, and fishing boats and the island boats from Khamisar and [[place-tashilar|Tashilar]] tie up at its inner one. The Harbormaster's clerk counts a ship's cargo onto a slate as it goes aboard and charges the dues by the flask and the jar, and a captain who loads attar pays more for a crate the size of a loaf than for a hold full of honey.
 
-From the land, the walled lanes of the valleys come down into the town from the north, wide enough for a donkey with two baskets of petals, and in the harvest weeks they are full before dawn.
+From the land, the walled lanes of the valleys come down into the city from the north, wide enough for a donkey with two baskets of petals, and in the harvest weeks they are full before dawn.
 
 ## The Market Square
 
@@ -41,9 +41,9 @@ Every still-house on Milazun seals its flasks with its own mark pressed in wax, 
 
 ## Who Rules and Keeps Order {#who-rules}
 
-The town is governed by its [[affiliation-gldbrdshmlr|Guild Board]], the heads of the guild families of the perfumers, the still-house factors, the honey merchants and the shipping houses, who meet in the guild hall on the square. Its First of the Board is [[being-lmrndmni|Lamiran Dammuni]], a moneylender whose house has lent to the still-houses for three generations against the coming harvest. The board answers to Yamuzel for the city-state's dues and keeps the rest of the town's business to itself.
+The city is governed by its [[affiliation-gldbrdshmlr|Guild Board]], the heads of the guild families of the perfumers, the still-house factors, the honey merchants and the shipping houses, who meet in the guild hall on the square. Its First of the Board is [[being-lmrndmni|Lamiran Dammuni]], a moneylender whose house has lent to the still-houses for three generations against the coming harvest. The board answers to Yamuzel for the city-state's dues and keeps the rest of the city's business to itself.
 
-A shopkeeper robbed in the night goes to the board's clerk at the guild hall, who sends for the watch, a dozen hired men with staves. Most thefts in Shamular are thefts of a few drops: a flask lifted from a shop counter, attar cut and resold. A thief caught with a stolen flask pays its price four times over, and a seal-breaker is put out of the town and struck from its register.
+A shopkeeper robbed in the night goes to the board's clerk at the guild hall, who sends for the watch, a dozen hired men with staves. Most thefts in Shamular are thefts of a few drops: a flask lifted from a shop counter, attar cut and resold. A thief caught with a stolen flask pays its price four times over, and a seal-breaker is put out of the city and struck from its register.
 
 ## The Present {#present}
 
@@ -51,11 +51,11 @@ Shamular's quarrels are quiet and expensive, and they turn on seals and debts. S
 
 ## Where a Party Lodges {#lodging}
 
-Shamular has two inns on the quay, both clean and both full in the harvest, when buyers come from every island. Outside the harvest a party can take rooms above a honey merchant's or a rose-water seller's shop, where the hosts feed their guests on bread, cheese and candied fruit and charge by the week. The guild families' houses on the hills above the town take only guests who come with a letter.
+Shamular has two inns on the quay, both clean and both full in the harvest, when buyers come from every island. Outside the harvest a party can take rooms above a honey merchant's or a rose-water seller's shop, where the hosts feed their guests on bread, cheese and candied fruit and charge by the week. The guild families' houses on the hills above the city take only guests who come with a letter.
 
 ## History {#history}
 
-No account dates the first still-house on Milazun or the founding of the town on its harbor. The seals are the town's oldest custom: the board has governed the scent trade from the guild hall for as long as the still-houses have sealed their flasks, and the oldest perfumer's license on the square has carried a seat on the board without election. Lamiran Dammuni's house has lent to the still-houses against the harvest for three generations. Since independence the Confederation has given Khelathi commerce reduced harbor fees, and the resins of the square come in on Khelathi ships.
+No account dates the first still-house on Milazun or the founding of the city on its harbor. The seals are the city's oldest custom: the board has governed the scent trade from the guild hall for as long as the still-houses have sealed their flasks, and the oldest perfumer's license on the square has carried a seat on the board without election. Lamiran Dammuni's house has lent to the still-houses against the harvest for three generations. Since independence the Confederation has given Khelathi commerce reduced harbor fees, and the resins of the square come in on Khelathi ships.
 
 ## Hooks {#hooks}
 
@@ -66,7 +66,7 @@ No account dates the first still-house on Milazun or the founding of the town on
 ## See Also {#see-also}
 
 [[affiliation-gldbrdshmlr|Guild Board of Shamular]]
-: the town's government
+: the city's government
 
 [[place-milazun|Milazun]]
 : the island of roses and its still-houses

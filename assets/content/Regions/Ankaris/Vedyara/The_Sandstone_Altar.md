@@ -37,6 +37,10 @@ shalda ro dorna ve druk chintuna,/
 
 Nobody has ever proposed replacing it, and the classical commentators make a point of that. The dissolution ended a dynasty and kept its stone.
 
+## The Present {#present}
+
+The altar is the oldest object in continuous ritual use in the janpoda, by three hundred years, and the sabhra meets in the hall it stands in. Vyalendra's rites are performed at it at the spring festival, before fifteen thousand visitors in a town of eighteen hundred. The [[lore-rcitkngsmhnd|Recitation of the Kings of Mahanodi]] names it at every session. Nobody proposes replacing it, and the classical commentators make a point of that.
+
 ## See Also {#see-also}
 
 - [[place-rajepur|Rajepur]] · [[affiliation-rajeprjnpd|Rajepur Janpoda]]

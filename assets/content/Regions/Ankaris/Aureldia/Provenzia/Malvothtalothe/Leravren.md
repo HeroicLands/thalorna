@@ -70,5 +70,5 @@ The road through Leravren is the march's oldest way into the mountains, and its 
 [[place-talothe|Talote]]
 : the march it belongs to
 
-[[scenario-firsbldhls|The Fires of the Blood Hills]]
+[[scenario-firsbldhls|The Fires of the Blood Hills]]{.show}
 : a party climbs into the hills beyond the march with a map to the maul's shrine

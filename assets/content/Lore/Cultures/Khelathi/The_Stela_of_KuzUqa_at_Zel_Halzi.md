@@ -4,7 +4,7 @@ name: {full: The Stela of Kuz'Uqa at Zel-Halzi, khel: [qedlet elu kuz'uqa]}
 type: lore
 subType: literature
 description: "The victory stela the first Gar-Au of the hill house set on the floodplain below Lenen-Nezut in the year he took the throne, as it stands: the boast whole, the plunder counted, and under them the rows a scribe cut for the dead of Galezkara with every name left blank, and the five names that families have brought since."
-tags: [draft, khelathu]
+tags: [khelathu]
 data:
   packFolder: settinglore
   culture: khelathiclt

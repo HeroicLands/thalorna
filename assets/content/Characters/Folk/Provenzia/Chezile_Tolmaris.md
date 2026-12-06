@@ -13,7 +13,7 @@ data:
   lore: []
   culture: provenzianclt
   homes: [jalnazdal]
-  affiliations: {prvnzthtrclctv: {rank: 6, office: First Speaker}, kngdmprvnz: {rank: 2}}
+  affiliations: {prvnzthtrclctv: {rank: 4, office: First Speaker}, kngdmprvnz: {rank: 2}}
   socialTies: {being-melvrelvns: patron, being-kelnstylgn: friend}
   gender: male
   species: humanflk

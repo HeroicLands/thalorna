@@ -4,7 +4,7 @@ name: {full: Kruldorv Drottgar}
 type: being
 subType: npc
 description: "An enslaved farmer of the Nalthmark frontier farms, born into slavery, strong and enduring, who has not accepted his overseers' authority."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nalthmark]
-  affiliations: {kngdmnrdhm: {rank: 3}, frodvin: {rank: 1}}
+  affiliations: {kngdmnrdhm: {rank: 1}, frodvin: {rank: 1}}
   gender: male
   species: humanflk
   born: 689.108
@@ -401,7 +401,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Kruldorv Drottgar is a 31-year-old man who stands 6'3" tall and is broad and solidly built. He has an angular face with high cheekbones, a narrow forehead, and a broad jaw that leads to a cleft chin. His hooded brown eyes sit beneath straight brows, lending him a guarded gaze. A strong nose and expressive lips complete his features. He has pale skin with a ruddy complexion. His dark blonde hair is braided at the temples.
+Kruldorv Drottgar is a 30-year-old man who stands 6'3" tall and is broad and solidly built. He has an angular face with high cheekbones, a narrow forehead, and a broad jaw that leads to a cleft chin. His hooded brown eyes sit beneath straight brows, lending him a guarded gaze. A strong nose and expressive lips complete his features. He has pale skin with a ruddy complexion. His dark blonde hair is braided at the temples.
 
 # Dossier {#dossier}
 
@@ -425,7 +425,7 @@ Physically strong, resilient, skilled in farm labor.
 
 ## Social
 
-Kruldorv is affiliated with none; he lacks freedom to associate with groups.
+Nordheim's law counts Kruldorv a thrall: he may not bear arms or be heard at the ting, and no clan or following takes him in. He keeps the faith of [[affiliation-frodvin|Frodvin]] as a thrall may, at the edge of the farm's rites.
 
 As a Nordheimn farmer, Kruldorv occupies a recognized social niche within Nordheim society.
 
@@ -433,7 +433,7 @@ As a Nordheimn farmer, Kruldorv occupies a recognized social niche within Nordhe
 
 ### Patrons
 
-Kruldorv's primary patron is none; he is seen merely as property by his owners. This relationship provides both opportunity and obligation.
+Kruldorv has no patron. His owners count him as property, and anyone who wants him heard at the ting needs a free man to speak for him.
 
 ### Enemies
 

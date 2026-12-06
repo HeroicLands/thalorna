@@ -420,4 +420,4 @@ He serves a Khelathi house and travels with his scribe. He waits on the King, [[
 
 ## Plot Hooks
 
-1. [[scenario-gftmgrflds|A Gift for the Magara Folds]]: the envoy waits forty days in the outer court and asks an honest guide to take him to a chieftain's fold.
+1. [[scenario-gftmgrflds|A Gift for the Magara Folds]]{.show}: the envoy waits forty days in the outer court and asks an honest guide to take him to a chieftain's fold.

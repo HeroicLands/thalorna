@@ -4,7 +4,7 @@ name: {full: Lin'Legharu elu Wazu, en: [The Independent Alchemists Alliance]}
 type: affiliation
 subType: guild
 description: Alchemists without a patron, allied to defend the standing of those who work outside the great houses
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

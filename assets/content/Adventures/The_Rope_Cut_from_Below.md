@@ -4,7 +4,7 @@ name: {full: The Rope Cut from Below}
 type: scenario
 subType: adventure
 description: "An Order party camped below the Held Hour means to lower a man on a rope while the Wardens change watch, and the man already on the floor of the bowl has been waiting a month for a rope that moves."
-tags: []
+tags: [gm]
 data:
   parents: []
   locations: [hldhr, drenavrspn]

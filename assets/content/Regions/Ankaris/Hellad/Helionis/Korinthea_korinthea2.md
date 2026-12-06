@@ -4,7 +4,7 @@ name: {full: Korinthea}
 type: place
 subType: settlement
 description: "A Helionite town of law and honor, where the Temple of Árdavon works as the town's court beside a council of patron families."
-tags: [city-state, town, draft]
+tags: [city-state, town]
 data:
   demonym: null
   lore: []
@@ -50,3 +50,6 @@ The temple keeps the town's law, and the town holds two hinterland towns. [[plac
 
 [[being-dumarsrfrs|Dumares Rafiros]]
 : High Judge of the Temple of Árdavon
+
+[[scenario-ssnhrldsltr|The Season at the Heralds' Altar]]{.show}
+: the campaign frame for the year of the Games and the truce

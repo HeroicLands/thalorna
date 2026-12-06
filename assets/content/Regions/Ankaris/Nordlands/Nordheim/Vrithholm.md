@@ -4,12 +4,14 @@ name: {full: Vrithholm}
 type: place
 subType: settlement
 description: "A Nordheim islet trading post where agents of a foreign merchant consortium buy timber and press for industrial-scale felling."
-tags: [draft]
+tags: []
 data:
   demonym: null
   lore: []
   parents: [nordheim]
-  population: {actual: null}
+  population: {actual: 150}
+  type: village
+  market: international
   government: kngdmnrdhm
   packFolder: nordheim
   notes: "A Nordheim islet trading post where agents of a foreign merchant consortium buy timber and press for industrial-scale felling."
@@ -29,6 +31,11 @@ The consortium's house is the islet's business. The agents of [[affiliation-linz
 
 The standoff centers on [[being-krldmylvtrdmr|Kralmil Veturdomur]] of [[place-raltholm|Raltholm]]. The consortium keeps trying to buy out or absorb his operation, and he refuses every offer.
 
+## Hooks {#hooks}
+
+- **The offer.** A factor on the wharf offers silver for a whole season's felling, on terms the consortium wrote. A party carries a cutter's refusal or acceptance to the house.
+- **The holdout.** The consortium keeps trying to buy out Kralmil Veturdomur of Raltholm, and he refuses every offer. A party sent to him with a better price learns why he refuses.
+
 ## See Also {#see-also}
 
 [[affiliation-linzwrtkhlth|Lin'Zuwaret elu Au'Khelathu]]
@@ -36,3 +43,6 @@ The standoff centers on [[being-krldmylvtrdmr|Kralmil Veturdomur]] of [[place-ra
 
 [[being-krldmylvtrdmr|Kralmil Veturdomur]]
 : a woodcutter who refuses them
+
+[[being-vldrnslvrcnt|Veldrun Silvercount]]
+: the wharf bookkeeper

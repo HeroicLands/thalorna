@@ -4,7 +4,7 @@ name: {full: The Swearing Under the Baobab}
 type: lore
 subType: literature
 description: "The lion cult's memory-song of the Long Pact's swearing: the five clans, the five terms and Nyoli Ruwozi's words, sung by a griot and answered by the gathered."
-tags: [draft, nyaluba]
+tags: [nyaluba]
 data:
   packFolder: politiesnyaluba
   culture: nyalubaclt

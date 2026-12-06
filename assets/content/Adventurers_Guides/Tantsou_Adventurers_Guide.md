@@ -86,12 +86,16 @@ The empire writes everything down, and its best-known works are written the way 
 The empire is the throne's own basins around Zhowen and four provinces, each held by a Prince from a seat of his own: the rich delta and coasts of Wongsen, the terraced uplands of Mwonou in the southwest, the western basins of Doulwen where the caravan road comes in, and the cold north of Kwozheng behind its marches. Its cities and towns:
 
 ```sql
-WITH RECURSIVE tantsou(place) AS (
+WITH RECURSIVE edges(parent, place) AS (
+  SELECT unnest(n.data.parents), n.address.canonical
+  FROM notes n
+),
+tantsou(place) AS (
   SELECT 'thalorna-note-place-tantsouregin'
   UNION
-  SELECT n.address.canonical
-  FROM notes n, tantsou r
-  WHERE list_contains(n.data.parents, r.place)
+  SELECT e.place
+  FROM edges e
+  JOIN tantsou r ON e.parent = r.place
 )
 SELECT address.slug AS _ref,
        name.full AS "Town",
@@ -142,11 +146,11 @@ At court you deal with the Caste-Registrar, [[being-cstrgstrtnts|Third Son of th
 
 ## Ways In
 
-[[scenario-embsydnvrtantsou|The Embassy from Dúnavarre to Tantsou]] carries a party east as part of a western embassy, into the middle of the Princes' game. Its eastern leg is the campaign frame [[scenario-doornvrexst|A Door That Has Never Existed]], which follows the embassy from the pass to the court's verdict through three adventures:
+[[scenario-embsydnvrtantsou|The Embassy from Dúnavarre to Tantsou]]{.show} carries a party east as part of a western embassy, into the middle of the Princes' game. Its eastern leg is the campaign frame [[scenario-doornvrexst|A Door That Has Never Existed]]{.show}, which follows the embassy from the pass to the court's verdict through three adventures:
 
-- **At the door.** At [[place-kwisen|Kwisen]], below the Scholars' Door, [[scenario-pgrgstrhld|A Page the Register Can Hold]] runs two hooks: weather shuts the col with a party still above the place where the escort waits, and the registrar's daughter finds the party has no caste to answer with and wants an account her register can hold.
-- **At the chancellery.** At Zhowen the embassy's first business is paper: in [[scenario-flngnwrgn|A Filing in the New Reign]] two clerks of the chancellery come to the compound gate for the embassy's papers, each for a different hall, and the roll for the next hearing closes at sunset on the fourth day.
-- **At the port.** At Wongsen, in [[scenario-tbltwrnghnd|A Tablet from the Wrong Hand]], a merchant's trading classification is about to expire with his goods still in a warehouse of [[place-wongsenfrgnqrtr|The Foreign Quarter of Wongsen]]. A tablet bought from the wrong person in the same quarter is either a forgery or a trap, and each answer has someone who wants it found.
+- **At the door.** At [[place-kwisen|Kwisen]], below the Scholars' Door, [[scenario-pgrgstrhld|A Page the Register Can Hold]]{.show} runs two hooks: weather shuts the col with a party still above the place where the escort waits, and the registrar's daughter finds the party has no caste to answer with and wants an account her register can hold.
+- **At the chancellery.** At Zhowen the embassy's first business is paper: in [[scenario-flngnwrgn|A Filing in the New Reign]]{.show} two clerks of the chancellery come to the compound gate for the embassy's papers, each for a different hall, and the roll for the next hearing closes at sunset on the fourth day.
+- **At the port.** At Wongsen, in [[scenario-tbltwrnghnd|A Tablet from the Wrong Hand]]{.show}, a merchant's trading classification is about to expire with his goods still in a warehouse of [[place-wongsenfrgnqrtr|The Foreign Quarter of Wongsen]]. A tablet bought from the wrong person in the same quarter is either a forgery or a trap, and each answer has someone who wants it found.
 
 If you come from the empire itself, you might be a Tanchei clerk rotated to a district that does not want you, as the registrars of [[place-jenshouhall|The District Hall of Jenshou]] are rotated, a [[lore-wohou|Wohou]] officer's younger son waiting on a name he has not been granted, or a grain merchant's clerk at a canal lock above [[place-zhowen|Zhowen]], where a string of rice barges from Wongsen is held on a question of seals while the price rises on both shores. The frame's Ways In bring a party like this to the embassy from the other side of the gate.
 
@@ -154,7 +158,7 @@ A party that comes east by the Celestial Road meets [[place-tantsouwall|the Pale
 
 ## Where to Read Next
 
-[[scenario-doornvrexst|A Door That Has Never Existed]]
+[[scenario-doornvrexst|A Door That Has Never Existed]]{.show}
 : the embassy's eastern leg, from the way-station to the Speaker's gate-court
 
 [[lore-tantsouclt|The Tantsou]]

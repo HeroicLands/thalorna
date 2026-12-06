@@ -29,6 +29,10 @@ The cove is deep enough to hide a hull under repair from the open water, which i
 
 Skraldborg's tension is the one every watch-post meets. A cry raised too often for a sail that proves friendly costs the hersvald his hearing the one time it matters, and a cry raised too late is not survived to be argued about.
 
+## History {#history}
+
+No account dates the raising of the hill fort; the watch has kept the fires and the horn for longer than any of its two hundred people can date. It is the [[place-nordheim|Nordheim]] coast's standing alarm, and its cry is the one that carries over the water ahead of a sail. [[lore-nrdhmhstry|Histories and Legends of Nordheim]] keeps what is told of the coast.
+
 ## Politics {#present}
 
 The hersvald's charge is narrow: the watch fires laid and the horn-blower sober, over the height and the cove and nothing else. He holds it jealously, and the office rests on keeping them.

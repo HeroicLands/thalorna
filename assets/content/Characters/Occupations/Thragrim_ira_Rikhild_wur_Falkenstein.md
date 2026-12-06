@@ -4,7 +4,7 @@ name: {full: Thragrim ira Rikhild wur Falkenstein}
 type: being
 subType: npc
 description: "A timberwright who chooses and shapes timber near Falkenstein for builders and boatwrights and prefers to work alone."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null
@@ -396,11 +396,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Thragrim ira Rikhild wur Falkenstein is a 48-year-old man who stands 6'3" tall and is broad and solidly built. He has a broad face with prominent cheekbones, a lined forehead, and a square jaw that leads to a strong chin. His bright blue eyes sit beneath thick brows and give him a lively gaze. He has a broad nose and wide lips. He has light skin weathered by work among the timber. His gray hair is thick and unkempt.
+Thragrim ira Rikhild wur Falkenstein is a 47-year-old man who stands 6'3" tall and is broad and solidly built. He has a broad face with prominent cheekbones, a lined forehead, and a square jaw that leads to a strong chin. His bright blue eyes sit beneath thick brows and give him a lively gaze. He has a broad nose and wide lips. He has light skin weathered by work among the timber. His gray hair is thick and unkempt.
 
 # Dossier {#dossier}
 
-Born in the [[place-vrystwald|Vristwald]] region to a freeman family of [[lore-varokhiclt|Varokhi]] heritage, Thragrim is a timberwright.
+Thragrim cuts and shapes the timber of [[place-falkensten|Falkenstein]]'s palisade, a [[lore-varokhiclt|Varokh]] of a free household who learned the axe and the adze from his father.
 
 Thragrim has spent most of his life working in the forests, felling trees and shaping timber for building. He learned the trade from his father and has a reputation for skill and quick work. He is a hardworking man who takes pride in his craft, but his rough manner can be off-putting. He often works alone, preferring the solitude of the woods to the bustle of the village.
 
@@ -430,7 +430,7 @@ Village builders and boatwrights pay him for sound timber cut at the right seaso
 
 ### Enemies
 
-Few, though some villagers find his solitary nature strange.
+He has none; the fort's households find him strange and leave him be.
 
 ## Plot Hooks
 

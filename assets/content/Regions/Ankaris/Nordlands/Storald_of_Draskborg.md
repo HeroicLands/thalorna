@@ -4,7 +4,7 @@ name: {full: Storald of Draskborg, en: [The Saga of the Moved Stone]}
 type: lore
 subType: literature
 description: "A Targud fort-duty saga of a moved boundary stone, the winter its mover and his neighbor's son stood one watch at Draskborg against the Grukar, and the grave-ale at which the stone was settled."
-tags: [draft, nordlands]
+tags: [nordlands]
 data:
   packFolder: nordlands
   culture: nordheimnclt

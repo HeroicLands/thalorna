@@ -4,7 +4,7 @@ name: {full: The Leopard King's Court, en: [The Spotted Court, The Court of Pelt
 type: place
 subType: site
 description: "The hidden seat of a forest tribe whose sorcerer-leader is said to take the leopard's shape, and to whom its neighbors bring gifts out of fear."
-tags: [draft, hidden]
+tags: [hidden]
 data:
   demonym: null
   lore: [humanflk]
@@ -85,5 +85,5 @@ Gift-bearers report that no delegation has met the King in two seasons, and that
 [[being-leopard|Leopard]]
 : the animal
 
-[[scenario-trbtlpdkng|The Unseen King of the Spotted Court]]
+[[scenario-trbtlpdkng|The Unseen King of the Spotted Court]]{.show}
 : a scenario set here

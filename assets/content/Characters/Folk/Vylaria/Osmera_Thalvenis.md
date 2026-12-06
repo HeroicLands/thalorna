@@ -13,7 +13,7 @@ data:
   lore: []
   culture: vylarianclt
   homes: [arvon, pnthnrldnm]
-  affiliations: {ardavon: {rank: 4, office: Sentan}}
+  affiliations: {ardavon: {rank: 3, office: Sentan}}
   socialTies:
     being-trzmsbrkrts: nemesis
     being-ankhelossath: friend

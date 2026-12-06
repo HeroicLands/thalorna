@@ -4,7 +4,7 @@ name: {full: Luwa Gbasa, en: [The Dark River]}
 type: place
 subType: feature
 description: "The black-water river of the southern forest, whose drowned plain holds the dead court of the serpent and whose lower reach runs south into flooded forest and the savannah's edge."
-tags: [river, rainforest, draft]
+tags: [river, rainforest]
 data:
   demonym: null
   lore: []

@@ -4,7 +4,7 @@ name: {full: The Unreceived, en: [The Levy on the Plain]}
 type: lore
 subType: literature
 description: "The choral odes of Theldos's tragedy of the Sour Plain, whose chorus is the dead levy of Korinthea standing in its ranks on the anniversary: the march out in the morning, the man on the rise who has no mask and no lines, the working that turned, the herald at the ring of stones who calls and cannot cross, the city that will not say it, and the ranks kept for an order that has not come."
-tags: [draft, helionis]
+tags: [helionis]
 data:
   culture: helioniteclt
   packFolder: settinglore

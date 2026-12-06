@@ -4,7 +4,7 @@ name: {full: Frolázira Fabidek, en: [Guild Master Frolázira Fabidek, Guild Mas
 type: being
 subType: npc
 description: The current head of the Timberwrights' Guild, named in Morzáhr Zilakit.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Guild Master
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [selimara]
   affiliations: {}
   gender: female
   species: humanflk
@@ -42,4 +42,4 @@ Frolázira Fabidek is a 54-year-old woman who stands 5'9" tall with a heavy buil
 
 # Dossier {#dossier}
 
-Frolázira Fabidek is the current head of the [Timberwrights' Guild]{.name data-type="affiliation/guild"}. The note on [[being-morzhrxylkt|Morzáhr Zilakit]] names her.
+Frolázira Fabidek is the current head of the timberwrights' guild. The note on [[being-morzhrxylkt|Morzáhr Zilakit]] names her.

@@ -420,6 +420,6 @@ A bearer answers to the leader of the Lihola and, on the trail, to the eldest be
 
 ## Plot Hooks
 
-1. [[scenario-trbtlpdkng|The Unseen King of the Spotted Court]]: a Lihola gift caravan walks the gift road to the Court, and its headwoman wants a party's silence more than its company.
+1. [[scenario-trbtlpdkng|The Unseen King of the Spotted Court]]{.show}: a Lihola gift caravan walks the gift road to the Court, and its headwoman wants a party's silence more than its company.
 2. **Porters for the smoked fish.** A file of bearers short of hands takes on strangers as porters, if they wear the tribe's markings and keep quiet on the Terrace.
 3. **Less than the tally.** The bearers carry less fish than last season, and the eldest wants someone beside them when the Receiver of Gifts counts it.

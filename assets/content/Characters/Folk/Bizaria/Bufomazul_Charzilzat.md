@@ -4,7 +4,7 @@ name: {full: Bufomazul Charzilzát, en: [Lord Bufomazul Charzilzát]}
 type: being
 subType: npc
 description: A mysterious nobleman of wealth and connections but ambiguous loyalties who has funded Dókhehran Fefes's expeditions.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Nobleman
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [byzaris]
   affiliations: {}
   gender: male
   species: humanflk

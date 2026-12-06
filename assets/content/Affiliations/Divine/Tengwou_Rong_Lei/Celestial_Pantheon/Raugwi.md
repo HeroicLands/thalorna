@@ -32,45 +32,31 @@ data:
         title: Clerk
         description: >-
           The ordinary temple officer, and the tradition's plain description of its own clergy: not a pastor but a clerk who knows the correct forms, the correct seals and the correct bureau. Charges fees, because preparing a petition correctly is expertise.
-      - level: 4
-        title: Seal-Holder
-        description: >-
-          Holds a temple's seals and stamps. Nothing is transmitted without them, which makes this the office at which a petition is in practice granted or refused.
-      - level: 5
-        title: Registrar
-        description: >-
-          Keeps the region's ledgers and rules on whether a petition is correctly addressed, adequately supported by precedent, and free of conflict with standing allocations.
-      - level: 6
-        title: Intendant
-        description: >-
-          Heads one bureau's temple in a province, answering for its filings, its revenues and its record-keeping, and hiring the scholars who research precedent for difficult petitions.
-      - level: 7
-        title: Chief Intendant
-        description: >-
-          Senior mortal officer of a bureau's whole temple establishment, who signs what is transmitted upward to its Teng Gwi and answers for it if the bureau rejects it.
     offices:
       Raugwi, Minister of Storms: >-
-        Teng Gwi of the Raushou Sei, who administers the celestial schedules of rainfall rather than judging the merits of those who want it.
+        Teng Gwi of the Raushou Sei, who administers the celestial schedules of rainfall rather than judging the merits of those who want it. Held by the god, never by a mortal member.
       Lanei: >-
-        Lightning Clerk—processes strike orders received from higher authority, each one documented and therefore appealable.
+        Lightning Clerk—processes strike orders received from higher authority, each one documented and therefore appealable. Held by a spirit of the celestial administration, never by a mortal member.
       Zhozhwo: >-
-        River Administrator—executes water-based punishments and allocations at the local level.
+        River Administrator—executes water-based punishments and allocations at the local level. Held by a spirit of the celestial administration, never by a mortal member.
       Intendant of the Bureau: >-
-        Heads a Raushou Sei temple in a farming region or port city, and answers for its filings.
+        Heads a Raushou Sei temple in a farming region or port city, and answers for its filings. Held by a Clerk.
       Registrar of Allocations: >-
-        Keeps the region-by-region rainfall ledgers against which every petition is checked.
+        Keeps the region-by-region rainfall ledgers against which every petition is checked. Held by a Clerk.
       Seal-Holder: >-
-        Holds the stamps a weather petition requires; an unsealed petition is not a petition.
+        Holds the stamps a weather petition requires; an unsealed petition is not a petition. Held by a Clerk.
       Clerk of Transmission: >-
-        Burns the completed petition, which is the act that files it. A farming village's temple has a single censer and can address the Raushou Sei and little else; the great port temples keep a censer for each bureau they are licensed to address. A household may burn a small sacrifice at its own shrine against a bad season, but a village's emergency water petition goes to the temple.
+        Burns the completed petition, which is the act that files it. A farming village's temple has a single censer and can address the Raushou Sei and little else; the great port temples keep a censer for each bureau they are licensed to address. A household may burn a small sacrifice at its own shrine against a bad season, but a village's emergency water petition goes to the temple. Held by a Clerk.
       Illuminator: >-
-        Paints the weather-scenes a substantial petition carries—the parched field, the swollen river, the storm turned aside—which the bureau is held to read as evidence.
+        Paints the weather-scenes a substantial petition carries—the parched field, the swollen river, the storm turned aside—which the bureau is held to read as evidence. Held by a Clerk.
       Precedent-Scholar: >-
-        Researches prior droughts, prior allocations and prior rulings, and is hired at considerable expense when a petition is contested.
+        Researches prior droughts, prior allocations and prior rulings, and is hired at considerable expense when a petition is contested. Held by a Clerk.
       Receiver of Tribute: >-
-        Takes the sacrifice a weather petition carries—grain, livestock, coin, cloth—and enters it to the village's credit before the petition goes to the censer.
+        Takes the sacrifice a weather petition carries—grain, livestock, coin, cloth—and enters it to the village's credit before the petition goes to the censer. Held by a Clerk.
       Advocate of the Strike: >-
-        Prosecutes a family's appeal that a lightning strike breached the protocols for proportional punishment—a recognized social practice, and usually unsuccessful.
+        Prosecutes a family's appeal that a lightning strike breached the protocols for proportional punishment—a recognized social practice, and usually unsuccessful. Held by a Clerk.
+      Chief Intendant: >-
+        Senior mortal officer of a bureau's whole temple establishment, who signs what is transmitted upward to its Teng Gwi and answers for it if the bureau rejects it. Held by a Clerk.
   seat: null
   population: {actual: null}
   economy: [lore-tantsoucrncy]

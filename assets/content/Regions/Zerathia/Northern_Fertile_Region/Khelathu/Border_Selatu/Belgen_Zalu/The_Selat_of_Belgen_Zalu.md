@@ -111,6 +111,10 @@ Belgen-Zalu is the last province before the tribal frontier, and two low floods 
 
 Belgen-Zalu uses the [[lore-aukhlthcrncy|Au'Khelathu currency]]. The [[affiliation-garhalzi|Gar-Hálzi]] chapter attached to the chief temple attests the weight-pieces and keeps the granary accounts, which are the figures that tell the Halzi'a how long his forts can hold. See the currency note for the full system.
 
+## History {#history}
+
+**The Selat of Belgen-Zalu** is one of [[affiliation-borderselatu|the Border Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. Its seat, [[place-belgen|Belgen]], records the same membership ([[place-belgen#history|Belgen's history]]). The Tha'Ulgau house of the border selatu is told in [[affiliation-selatzuqeztu#history|Zu-Qeztu's history]].
+
 ## See Also {#see-also}
 
 [[affiliation-borderselatu|The Border Selatu]]

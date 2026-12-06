@@ -409,7 +409,7 @@ A debt a man dies owing is a debt his house inherits, and the courts of Sazumun 
 
 **The schooling.** She was schooled in rhetoric, mathematics and mercantile law, as children of the guild families are, and reads and writes the [[skill-merazanscrpt|Merazan script]] as fast as the clerks of the court.
 
-**The courts.** She came to Sazumun to plead for the house and has stayed, because inheritance in a port city of 200,000 is never short of cases.
+**The courts.** She came to Sazumun to plead for the house and has stayed, because inheritance in a busy port town is never short of cases.
 
 ## Psyche
 

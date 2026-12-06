@@ -33,17 +33,16 @@ data:
         description: >-
           Holds one to three villages of the domain and owes the Dauzhwo men in war.
       - level: 4
-        title: Heir
-        description: >-
-          The Dauzhwo's named successor, who climbs the mountain for him when he cannot.
-      - level: 5
         title: Dauzhwo
         description: >-
           Holds Rinjai by the Emperor's patent, with his own army, fleet, justice and taxes.
     offices:
       Dauzhwo: >-
         Great Lord of Rinjai, who holds the mountain by the Emperor's patent with his own army, fleet, justice and taxes, and rules it from Rinwu. Held by a Dauzhwo.
-      Judge: Chosen from the Dauzhwo's retainers to hear the cases of the town of Rinwu.
+      Judge: >-
+        Chosen from the Dauzhwo's retainers to hear the cases of the town of Rinwu. Held by a Retainer.
+      Heir: >-
+        The Dauzhwo's named successor, who climbs the mountain for him when he cannot. Held by a Subject of the Dauzhwo's household.
   seat: rinwu
   population: {actual: 41000}
   territorial_population: {actual: 41000}

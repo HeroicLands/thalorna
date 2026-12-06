@@ -4,7 +4,7 @@ name: {full: Athunopu Meku'Qeru}
 type: being
 subType: npc
 description: "The Halzi'a of the sun-temple wheatlands of Iqeru, who pays the throne from his own rolls and leaves the temple's stores alone."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -53,3 +53,5 @@ Athunopu Meku'Qeru is a 38-year-old man who stands 5'10" tall with a medium buil
 # Dossier {#dossier}
 
 Athunopu Meku'Qeru is the Halzi'a of [[affiliation-selatiqeru|The Selat of Iqeru]], the sun-temple wheatland. He collects the render and holds the levy from [[place-iqeru|Iqeru]], where the temple of the [[affiliation-uqaa|Faith of Uqa'a]] holds the tithe and most of the land. He pays the throne from his own rolls, leaves the temple granaries alone, and sits beside the Canal-Warden's assize when two villages quarrel over a gate.
+
+He wants to pay the throne from his own rolls and to keep the peace with the temples of Uqa'a, whose granaries hold the wheat.

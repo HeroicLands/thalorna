@@ -4,7 +4,7 @@ name: {full: Gezedafu Balene'Reku}
 type: being
 subType: npc
 description: "The Halzi'a of the western delta port, whose factors run the trade road to Bethua."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -53,3 +53,5 @@ Gezedafu Balene'Reku is a 49-year-old man who stands 5'10" tall with a medium bu
 # Dossier {#dossier}
 
 Gezedafu Balene'Reku is the Halzi'a of [[affiliation-selatgezazab|The Selat of Gezazabu]], the western delta port. His curing-houses at [[place-gezazabu|Gezazabu]] ship salt-fish up the river, and his factors run the trade road to Bethua, where he keeps correspondents in the Bethuan trade-houses.
+
+He wants the trade road to Bethua kept open at a toll that holds the Trade-Houses and the delta's merchants as friends.

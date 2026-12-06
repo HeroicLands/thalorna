@@ -105,4 +105,4 @@ The [[affiliation-univperavel|University of Péravel]] holds the capital's court
 ## See Also {#see-also}
 
 - [[place-elavendre|Élavendre]] · [[affiliation-kngdmlvndr|Kingdom of Élavendre]]
-- [[scenario-kprscphr|The Keeper's Cipher]], a scenario set here
+- [[scenario-kprscphr|The Keeper's Cipher]]{.show}, a scenario set here

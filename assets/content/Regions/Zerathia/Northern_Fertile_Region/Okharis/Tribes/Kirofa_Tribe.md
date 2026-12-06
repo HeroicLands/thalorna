@@ -4,7 +4,7 @@ name: {full: Kirofa Tribe}
 type: affiliation
 subType: polity
 description: A river tribe of the Okharis that tends date palms and fig orchards along the banks.
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null
@@ -25,28 +25,27 @@ data:
           Held in service or debt to a household, and answerable through its head rather than in their own name.
       - level: 2
         title: Kinsman
-        description: Of a household's blood, entitled to its protection, its feud and its share.
+        description: >-
+          Of a household's blood, entitled to its protection, its feud and its share.
       - level: 3
         title: Householder
         description: >-
           Head of a tent or hall, holding its herds and its people and speaking for them at the moot.
       - level: 4
         title: Elder
-        description: Senior of a lineage, whose memory of custom and precedent settles what the young dispute.
-      - level: 5
-        title: Chieftain
         description: >-
-          Leading a clan or tribe by descent and by consent together, and losing it when either fails.
+          Senior of a lineage, whose memory of custom and precedent settles what the young dispute.
     offices:
-      Chieftain: Head of the tribe, holding by descent and consent together and losing it when either fails.
-      Elder: Senior of a lineage, whose recollection of custom settles what the young dispute.
+      Chieftain: >-
+        Head of the tribe, holding by descent and consent together and losing it when either fails. Held by a Householder or an Elder.
       Keeper of the Groves: >-
-        Allots the date palms and fig trees of the watered banks among the households, calls the harvest, and keeps the count of dried fruit owed in tribute.
+        Allots the date palms and fig trees of the watered banks among the households, calls the harvest, and keeps the count of dried fruit owed in tribute. Held by a Householder.
       Delegate: >-
-        The chieftain or an elder sent to the moots in the temple-cities, where matters affecting the tribes are decided.
+        The chieftain or an elder sent to the moots in the temple-cities, where matters affecting the tribes are decided. Held by an Elder.
       Keeper of the Feud: >-
-        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned.
-      Envoy: Sent to treat with the other tribes and with settled powers, and protected by custom while he carries the word.
+        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by a Householder or an Elder.
+      Envoy: >-
+        Sent to treat with the other tribes and with settled powers, and protected by custom while he carries the word. Held by a Householder or an Elder.
   seat: kirofavlg
   population: {actual: 280000}
   territorial_population: {actual: 280000}

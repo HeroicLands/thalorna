@@ -56,4 +56,4 @@ The curse was awakened on purpose. The cult of the Black Flame has been rousing 
 ## See Also {#see-also}
 
 - [[lore-bloodfields|The Blood-fields of Provénzia]] · [[place-yharvalenhenge|Yarvalen Henge]]
-- [[affiliation-blackflame|The Black Flame]] · [[scenario-crsyhrvlnhng|The Curse of Yarvalen Henge]]
+- [[affiliation-blackflame|The Black Flame]] · [[scenario-crsyhrvlnhng|The Curse of Yarvalen Henge]]{.show}

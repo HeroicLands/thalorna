@@ -4,7 +4,7 @@ name: {full: The Marches Road}
 type: place
 subType: route
 description: "The one road across the South Marches worth the name, a track from the Bethuan frontier along the forage belts and the wells toward the Khelathi frontier, taken by caravans when the coast is closed to them."
-tags: [road, steppe, frontier, south-marches, draft]
+tags: [road, steppe, frontier, south-marches]
 data:
   demonym: null
   lore: []
@@ -65,8 +65,8 @@ The Marches' tribute to Bethua is late, the Bethuan patrols are watching the fro
 [[place-aukhelathrgq|Au'Khelathu Region]]
 : where the road leads
 
-[[scenario-trbtftrdrv|The Tribute After the Drive]]
+[[scenario-trbtftrdrv|The Tribute After the Drive]]{.show}
 : a scenario: the Marches' tribute is late, and the Dorumbe have lost the stock set aside for it
 
-[[scenario-nxtwllst|The Next Well East]]
+[[scenario-nxtwllst|The Next Well East]]{.show}
 : a scenario: a Bethuan caravan at Hasembe Camp needs an escort past the eastern stages before the Jackals sell it one

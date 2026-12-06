@@ -4,7 +4,7 @@ name: {full: The Wrapped Wrist}
 type: scenario
 subType: adventure
 description: "A campaign frame for those who hide a station in Vedyara and those sent after them, from an Outcaste courier walking south to the sea with a mine's figures in her head to a runaway weaver hidden in a bale."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [slvrgorges, suryagarha, chandrmukha, nilatir, vyalendra3, chendrapur2, danurkot]
@@ -18,9 +18,11 @@ data:
     - blknsrtn
     - umrtdrtn
     - nagaritgaj
+    - sumerakulava
+    - veshansurtas
   factions: [mrchntclctvvdyr, chendrapur, vyalendra2, agmipantra, thresholdkeepers, twilighths]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: [infiltrator, mariner, trader, cleric]}
   packFolder: adventures
 ---
 
@@ -97,9 +99,11 @@ The bodies
 
 ## The Secret
 
-One of the [Nine Houses]{.name data-type="affiliation"} of Chendrapur has a candidate of its own for the fleet. It has asked the **Purohata** to rule that a crew's wrists be read at the quay of Chendramukhva before a hull is let out over the bar. The temples of the port stopped saying anything about the deck long ago. A ruling would make them say it, and it would put Vajratan's bare wrist in front of every temple of the coast at once. The ruling is meant for him. It would also end the coast's one settled exception in the season Piyadi arrives, and every runaway on the waterfront would make for [[place-nilatir|Nilatir]], which answers to Vyalendra and not to the Moon House.
+The house of [[being-sumerakulava|Sumeran Kulavardhan]], one of the [Nine Houses]{.name data-type="affiliation"} of Chendrapur, has a candidate of its own for the fleet: Sumeran's sister's son, a galley captain. It has asked the **Purohata**, [[being-veshansurtas|Veshantar Surtasavan]], to rule that a crew's wrists be read at the quay of Chendramukhva before a hull is let out over the bar. The temples of the port stopped saying anything about the deck long ago. A ruling would make them say it, and it would put Vajratan's bare wrist in front of every temple of the coast at once. The ruling is meant for him. It would also end the coast's one settled exception in the season Piyadi arrives, and every runaway on the waterfront would make for [[place-nilatir|Nilatir]], which answers to Vyalendra and not to the Moon House.
 
 The Purohata has not decided. He is waiting to see whether Vyalendra's offer to speak for Vajratan's confirmation is made in earnest, and a party that learns of the ruling before he gives it can warn Vajratan, Jasili or Vyalendra, and each warning starts a different quarrel.
+
+The petition was entered with a guarantor who answers for its costs, as every petition to the temple is, and the guarantor is the clerk who carries Sumeran's charter chest. The temple's petition roll is open to anyone who pays the copying fee. A party that shows the Purohata the house behind the petition gets the inspection withdrawn, and the quay stays the coast's settled exception. The same house started the rumor against Prituraja Samudraya's coasters in [[scenario-seasonbar|The Season Over the Bar]], and the two pieces of evidence together give the party a lever on all of it.
 
 ## The Hooks It Gathers
 

@@ -172,11 +172,19 @@ The great council names the Grove's delegates each spring: two speakers, one of 
 
 North and west of the Pine People's villages the far ridges belong, the Pine People say, to the tall people of the [[affiliation-nclvhrsllnk|Enclave of Hersellonku]]. The Grove sends nobody to them and asks nothing of them.
 
-The Grove contests [[place-hanalxilanrgn|Ha'nal Shi'lan]], the river frontier to the southwest, with the One Fire, and each accuses the other of raiding there. The Grass People raid the Birch People's villages in the west. Two dangers fall on the Grove before anyone else. [[lore-nordheimnclt|Nordmen]] from the [[place-nrdlndsrgn|Nordlands]] have crossed the eastern ocean, and last summer they burned Tsiorhenten, a Dawn People village, and carried four of its people away; the Maple People have no name for them. And in the north, hunting bands driven out of the far woods by newcomers from the ice are moving into the Pine People's country.
+The Grove contests [[place-hanalxilanrgn|Ha'nal Shi'lan]], the river frontier to the southwest, with the One Fire, and each accuses the other of raiding there. Two dangers fall on the Grove before anyone else. [[lore-nordheimnclt|Nordmen]] from the [[place-nrdlndsrgn|Nordlands]] have crossed the eastern ocean, and last summer they burned Tsiorhenten, a Dawn People village, and carried four of its people away; the Maple People have no name for them. And in the north, hunting bands driven out of the far woods by newcomers from the ice are moving into the Pine People's country.
 
 ## Trade
 
 The Grove's lake country is where the north's copper comes from. It lies in the ground pure on the shores of the [Copper Lake]{.name data-type="place/feature"}, and the Copper People's smiths hammer it cold into blades, awls and sheets that the other nations want. Canoes carry it with furs, maple sugar and dried fish along the waterways to Ha'nal Shi'lan and beyond. Southern goods reach the Grove last and fewest, by way of the Turquoise People and the One Fire.
+
+## Current Situation {#present}
+
+Three questions are before the great council at once, and none has boiled down. The Dawn People of [[place-tsiorhenten|Tsiorhenten]] want warriors to hold the coves against the men from the water and the next Kettle moved nearer the shore, and the Grove has carried the same request to the [[affiliation-redstncmpct|Red Stone Compact]], where the other nations answer slowly. The Pine People cannot agree whether to adopt, trade with or drive off the hunting bands coming into their country from the north. The copper trade with the [[affiliation-tokchiaska|One Fire]] is still an unboiled kettle, while the One Fire's war parties burn the River People's villages in [[place-hanalxilanrgn|Ha'nal Shi'lan]]. The Kettle itself is about to move, and First Sugar wants to be its next host.
+
+## History {#history}
+
+The Grove began when Kiontsarosta, a clan mother of the Falls People, sent her brother's son Siwenkatiro with a kettle of sugar to the Rapids People in place of a mourning war, and the two nations laid their dead in one pit. The rememberers count eleven generations from that first sugar. The other six nations joined one by one, each with its own sugar and its own feast. Seven generations ago the Grove broke the Island People, who had refused it three times, and divided their women and children among the eight nations; the rememberers call it the Grafting, and the Island People's descendants call it the Breaking. In eleven generations the great council has let two nations' pots go cold and taken the whole Grove to war four times. Twenty-one summers ago a strange ship stood off the Dawn shore and left, and last summer a boat of men from the water burned Tsiorhenten ([[lore-mplshrstrngrs|The Strangers on the Maple Coast]]).
 
 ## See Also {#see-also}
 

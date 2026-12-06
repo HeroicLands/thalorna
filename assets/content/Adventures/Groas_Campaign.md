@@ -3,7 +3,7 @@ shortcode: groascmpgn
 name: {full: Tvarninda's Campaign}
 type: scenario
 subType: adventure
-tags: [draft]
+tags: [draft, gm]
 data:
   parents: []
   locations: []

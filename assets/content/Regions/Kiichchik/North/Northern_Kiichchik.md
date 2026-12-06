@@ -82,13 +82,21 @@ The [Red Quarry]{.name data-type="place/site"}, where the compact's council meet
 
 North of the Maple People and the grasslands lies the [[place-kawiskakrgn|Kawiskak Region]], the boreal forest of spruce, rock and lakes, which runs out into tundra at the treeline. It is sparse hunting country, held by the family bands of the [[lore-kawiskakclt|Spruce People]], who meet at the fishing lakes in summer and trade furs and copper south at the forest's edge. Beyond the treeline small bands of caribou hunters live on the barren grounds, between the Maple People's reach and the Ice-Edge People's coast.
 
+## Current Situation {#present}
+
+The compact holds, and none of the three dangers has brought its nations to act as one. The Maple People ask the other four for help against the men from the water, and the One Fire and the Grass People answer them coolly. The Turquoise People remember that only the Grass People answered their pipe against the south three summers ago. On the plains the One Fire and the Grass People are trading raids, and in the deep snow a war party of the One Fire burned the Forks. In the far north the Spruce People's bands decide one by one whether to feed the hungry families coming south through the trees or drive them back onto the barrens.
+
 ## See Also {#see-also}
+
+[[lore-hstrykiich|The History of Kì'ìch'chik]]
+: the continent's history, region by region, from the first sun of the Fifth Age to the winter of 720
 
 [[affiliation-redstncmpct|Red Stone Compact]]
 : the agreement that binds the five nations
 
 [[affiliation-shuqash|Shuqash]]
 : the Shell-Bead People, the towns of the western coast outside the compact
+
 [[affiliation-tikupilarit|Tikupilarit]]
 : the Ice-Edge People, the sea hunters of the far northwest outside the compact
 
@@ -108,19 +116,28 @@ North of the Maple People and the grasslands lies the [[place-kawiskakrgn|Kawisk
 : the heartland of the southern city-states
 
 [[place-shuqhalaqrgn|Bead Coast]]
+: the beaches and bead islands of the Shell-Bead People
 
 [[place-tikumanikrgn|Ice Coast]]
+: the hunting shore of the Ice-Edge People
 
 [[place-kelwanukrgn|Kelwanuk Region]]
+: the fjords and salmon rivers of the Cedar People
 
 [[place-taluqnapiqrgn|Lake Tundra]]
+: the lake delta of the Ice-Edge People's river villages
 
 [[place-tulishlumuqrgn|Oak Valleys]]
+: the acorn country behind the western coast
 
 [[place-osetakonargn|Osetakona Region]]
+: the lakes and maple forest of the Maple People
 
 [[place-tenlayargn|Tenlaya Region]]
+: the grassland of the Grass People
 
 [[place-teyumirgn|Teyumi Region]]
+: the mesas and canyons of the Turquoise People
 
 [[place-tokchiaskargn|Tokchi Aska Region]]
+: the river valley and shell coasts of the One Fire

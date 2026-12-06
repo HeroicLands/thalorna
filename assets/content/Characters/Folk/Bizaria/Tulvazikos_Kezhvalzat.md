@@ -4,7 +4,7 @@ name: {full: Tulvazikos Kezhvalzát, en: [Lord Tulvazikos Kezhvalzát]}
 type: being
 subType: npc
 description: A wealthy merchant prince who collects unique fragrances as investments, named in Fodios Timiakit.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Merchant Prince
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [nesthiros2]
   affiliations: {}
   gender: male
   species: humanflk

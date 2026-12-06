@@ -4,7 +4,7 @@ name: {full: Belzurion Vughash, en: [Lord Belzurion Vughash]}
 type: being
 subType: npc
 description: A regional noble of the frontier who maintains vast estates, named in Mivios Zapemes.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Frontier Noble
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [karvashion2]
   affiliations: {}
   gender: male
   species: humanflk

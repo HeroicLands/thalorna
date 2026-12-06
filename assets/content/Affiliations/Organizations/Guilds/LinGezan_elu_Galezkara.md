@@ -4,7 +4,7 @@ name: {full: Lin'Gezan elu Galezkara, en: [The Debt Collectors' Guild of Galezka
 type: affiliation
 subType: guild
 description: The chartered collectors of Galezkara, who enforce what the ledgers say is owed and are disliked in exact proportion to their usefulness
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

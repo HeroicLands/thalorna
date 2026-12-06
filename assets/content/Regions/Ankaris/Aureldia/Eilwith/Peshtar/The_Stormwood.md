@@ -25,6 +25,10 @@ It is the country of [[affiliation-kelgar|the Kelgar]], about twenty-two thousan
 
 The glens nearest the plain have been raided and burned since the jarls' pact of 718, and the clans that held them have taken their herds west into the deeper forest.
 
+The Kelgar are riders and raiders before they are anything else. Their wealth is the herds they drive into the forest glens each summer and back to the sheltered valleys each winter, and they win as many cattle from their enemies as they breed. Gronkel is a winter valley in the deeper forest, where a clan of the emptied glens has driven its herds. Senlob is a clan's winter valley below the largest glen, and its herds pass through that glen's ring of standing stones on the drive up each summer. Rodgel is a summer camp on the high pastures toward the Bradhar country, where Kelgar herds graze ground the Bradhar call theirs.
+
+The forty clans each follow a war-chief and a shaman, and the shamans meet at the stone circle at the turns of the year. No Kelgar carries a blade inside the ring. The War-Leader is [[being-bronnakh|Bronnakh]], war-chief of the clan whose glen lay nearest the plain. The forest edge on the Stormplain side is Stormveld's frontier, watched from the steadings of [[place-vuldstead|Vuldstead]]. The western high pastures are shared, unwillingly, with [[affiliation-bradhar|the Bradhar]], and the deeper forest holds the Grukar nests.
+
 ## Current Situation {#present}
 
 The glen nearest the plain is held now by a young [[lore-grukaraelwyth|Grukar]] nest, [[place-kineglen|Kineglen]], which raids Vuldstead's forest edge. Deeper in, the nest at Hazelbrake raids the Kelgar herds driven west into its range.
@@ -36,3 +40,6 @@ The glen nearest the plain is held now by a young [[lore-grukaraelwyth|Grukar]] 
 
 [[place-vuldstead|Vuldstead]]
 : the jarl's hall-town on its eastern edge
+
+[[place-kineglen|Kineglen]]
+: the young Grukar nest in the glen nearest the plain

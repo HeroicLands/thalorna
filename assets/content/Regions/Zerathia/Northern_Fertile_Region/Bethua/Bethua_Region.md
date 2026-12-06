@@ -22,6 +22,8 @@ data:
 
 ## Overview {#overview}
 
+The Bethua Region is a land of water engineered into grain, where the Matriarchy of Bethua keeps its coast and interior fed with aqueducts, qanats and cisterns, and where the Council of Houses and the Sacred College dispute what becomes of the surplus.
+
 The Bethua Region is the middle of the
 [[place-nrthrnfrtlrgn|Northern Fertile Region]], between [[place-okharisrgn|Okharis]] to the west and
 [[place-aukhelathrgq|Au'Khelathu]] to the east—the coast and hinterland held
@@ -170,5 +172,5 @@ Along the eastern frontier the strain shows first. Khelathi herders graze closer
 [[place-avenia|Avenia]]
 : an olive-hill town on the western upland of Bethua Region, not far from Oshira
 
-[[scenario-grnpstthln|The Green Past the Line]]
+[[scenario-grnpstthln|The Green Past the Line]]{.show}
 : a scenario: a tunnel-well of the dry southern interior has failed, and the Izet-Mu wants to know whether the collapse was an accident before she sends a gang down

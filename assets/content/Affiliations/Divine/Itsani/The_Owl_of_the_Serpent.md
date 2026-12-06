@@ -41,34 +41,32 @@ data:
         description: >-
           Able to work the reversal and draw a soul back out of the labyrinth, and answerable to nobody for what comes back.
       - level: 5
-        title: Owl-Spoken
-        description: >-
-          Speaks with the owl's voice and is understood to be doing so; the nearest thing the veneration has to an authority, and it is on loan.
-      - level: 6
         title: Threshold-Held
         description: >-
           One whose own soul the owl holds at the boundary rather than releasing—intercepted, returned intact, and no longer counted among the living.
-      - level: 7
+      - level: 6
         title: Talon of the Threshold
         description: >-
           The highest standing any mortal reaches, and still a servant: the owl itself stands above every rank and is not of them.
     offices:
       Keeper of the Door: >-
-        Holds a place where the boundary has been opened before and can be opened again—a cave mouth, a drowned sinkhole, a grave-field.
+        Holds a place where the boundary has been opened before and can be opened again—a cave mouth, a drowned sinkhole, a grave-field. Held by a Threshold-Watcher or above.
       Speaker for the Owl: >-
-        Carries what the owl has said, which is rarely much and never written down.
+        Carries what the owl has said, which is rarely much and never written down. Held by a Threshold-Watcher or above.
       Reclaimer: >-
-        Performs the reversal that draws a soul back out of Ch'al Ts'umaq before its trials are done.
+        Performs the reversal that draws a soul back out of Ch'al Ts'umaq before its trials are done. Held by a Threshold-Watcher or above.
       Warder of the Returned: >-
-        Attends the reclaimed through their degradation and decides when they can no longer be shown to the family.
+        Attends the reclaimed through their degradation and decides when they can no longer be shown to the family. Held by a Threshold-Watcher or above.
       Namer of the Lost: >-
-        Keeps the roll of the ts'uqilob—souls the owl holds were failed by the orthodox rites—which is the veneration's central evidence and its chief recruiting document.
+        Keeps the roll of the ts'uqilob—souls the owl holds were failed by the orthodox rites—which is the veneration's central evidence and its chief recruiting document. Held by a Threshold-Watcher or above.
       Reckoner of Failed Passages: >-
-        Maintains the count of souls the owl claims Ch'al Ts'umaq consumed, against which the whole heretical argument is made.
+        Maintains the count of souls the owl claims Ch'al Ts'umaq consumed, against which the whole heretical argument is made. Held by a Threshold-Watcher or above.
       Guide of the Newly Dead: >-
-        Meets a death at the moment of it, since interception is only possible before the soul enters the labyrinth.
+        Meets a death at the moment of it, since interception is only possible before the soul enters the labyrinth. Held by a Threshold-Watcher or above.
       Shepherd of the Degrading: >-
-        Takes charge of the returned once nothing recognizable is left, and puts them where they will do the movement's work.
+        Takes charge of the returned once nothing recognizable is left, and puts them where they will do the movement's work. Held by a Threshold-Watcher or above.
+      Owl-Spoken: >-
+        Speaks with the owl's voice and is understood to be doing so; the nearest thing the veneration has to an authority, and it is on loan. Held by a Door-Opener or above, and only on the owl's loan.
   seat: null
   population: {actual: null}
   economy: []

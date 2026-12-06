@@ -4,7 +4,7 @@ name: {full: Tabisa Marinades}
 type: being
 subType: npc
 description: "A huscarl of Kalidria in the retinue of Lady Nimaris, who leads scouting missions to keep her lord's territory safe."
-tags: [draft, soldiery]
+tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null

@@ -651,16 +651,12 @@ the derived lists and in site search whatever the secret blocks hide.
 **A scenario is the exception: it is wholly GM material**, and its truth is
 stated plainly.
 
-**GM-only notes carry `tags: [gm]` and reach the GM in the GM Journals
-compendium, which the site and the book omit.** A being tagged `gm` routes there
-on its own. A place, lore, doc or scenario note tagged `gm` must also declare
-`data.pack: gm-journals`; without it the note lands in the public journals pack,
-which drops it.
+**GM-only notes carry `tags: [gm]`.** The site shows a `gm` note with a GM
+banner, and the note's Foundry document lands in the ordinary journals, actors
+or items compendium like any other note's. A note needs no `data.pack` for this.
 
 ```yaml
 tags: [history, gm]
-data:
-  pack: gm-journals
 ```
 
 ## Coining words

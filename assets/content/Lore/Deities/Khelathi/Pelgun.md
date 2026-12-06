@@ -3,7 +3,8 @@ shortcode: pelgundty
 name: {full: Pelgun}
 type: lore
 subType: deity
-tags: [draft]
+description: "The Khelathi fertility-god of harvest-festivals and virility cults, asked for a good harvest and a safe road."
+tags: []
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---
 

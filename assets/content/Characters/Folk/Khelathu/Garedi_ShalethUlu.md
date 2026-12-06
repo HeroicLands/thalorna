@@ -4,7 +4,7 @@ name: {full: Garedi Shaleth'Ulu}
 type: being
 subType: npc
 description: "The Halzi'a of the quarries and temple-workshops that cut the empire's monuments."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -53,3 +53,5 @@ Garedi Shaleth'Ulu is a 49-year-old man who stands 5'8" tall with a light build.
 # Dossier {#dossier}
 
 Garedi Shaleth'Ulu is the Halzi'a of [[affiliation-selatlegirus|The Selat of Legirusi]], where the quarries and the temple-workshops cut the monuments the empire raises. At [[place-legirusi|Legirusi]] he allots the quarry faces by season and the masons by guild, and he releases no block to any house until the temple's order is filled.
+
+He wants the temple's orders for stone filled first and the quarry gangs kept at work through the dry fields.

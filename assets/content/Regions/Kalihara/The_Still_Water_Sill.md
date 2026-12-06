@@ -20,13 +20,13 @@ The Still-Water Sill lies across the bed of the river at the head of [[place-klh
 
 ## What It Does
 
-The Kuethori, who hold the sill, and the custodians who tend it believe that it keeps the lake to its level. Until the present rise, every account they keep has the lake holding its level through [Deepwater]{.name data-type="lore/calendar"} and not draining in the dry months, with the terraces on its shores neither drowned nor dried. Every terrace wall on the lake was built to that level. Nothing confirms that the one follows from the other.
+The Kuethori, who hold the sill, and the custodians who tend it believe that it keeps the lake to its level. Until the present rise, every account they keep has the lake holding its level through [[lore-walksreckon|Deepwater]] and not draining in the dry months, with the terraces on its shores neither drowned nor dried. Every terrace wall on the lake was built to that level. Nothing confirms that the one follows from the other.
 
 ## The Holding
 
 [[affiliation-lineagekuethori|The lineage Kuethori]] holds the sill, and has held it since the lineage's memory begins; its village stands on pilings at the lip of the gorge, along the last quiet water above the work. The custodians of [[place-mirthaan|Mirthaan]] tend the sill jointly with the Kuethori, who walk it with them and keep the marks by which the lake's level is read.
 
-## The Failing
+## The Failing {#present}
 
 The lake stands three hands above the Kuethori's marks, and the lowest terraces of [[place-koathevoi|Koathevoi]], on the eastern shore, are under water. The sill is as gray, and gives as much under the hand, as in the oldest account anyone has of it, and the river still slides over it smooth.
 
@@ -59,3 +59,6 @@ The sill is a day along the southern shore of the lake from the terrace country,
 
 [[lore-itharisul|Ithasul]]
 : the substance of the works, and the states a work passes through
+
+[[scenario-hourunnamed|The Hour Not Named]]{.show}
+: a scenario set here

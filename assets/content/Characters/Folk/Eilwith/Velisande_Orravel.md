@@ -16,7 +16,7 @@ data:
   affiliations:
     dunavarsynod: {rank: 4, office: Prime Marendos}
     kingdmdnvr: {rank: 5, office: Prime Marendos}
-    ordoarcanis: {rank: 5}
+    ordoarcanis: {rank: 4, office: Holmarendos}
   socialTies:
     being-ithrelildvl: friend
     being-torvinasmvrn: acquaintance
@@ -41,7 +41,7 @@ data:
 
 # Appearance {#appearance}
 
-Velisande Orravel is a 57-year-old woman of 5'6" and light build, with fair, smooth skin, silver hair worn in a single braid and grey eyes. A thin white scar runs through her left eyebrow. She dresses in the plain dark grey of the Synod, without ornament, and the seal-ring of the session is the only ring she wears.
+Velisande Orravel is a 57-year-old woman of 5'6" and light build, with fair, smooth skin, silver hair worn in a single braid and gray eyes. A thin white scar runs through her left eyebrow. She dresses in the plain dark gray of the Synod, without ornament, and the seal-ring of the session is the only ring she wears.
 
 # Dossier {#dossier}
 

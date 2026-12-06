@@ -524,7 +524,7 @@ Vulnerability to Burnout
 Admiral [[being-yulizehrankh|Yulizehran Kalkakit]] of the League's joint fleet
 : The supreme naval commander of the [[affiliation-byzarianlg|Bizarian League]] maintains a permanent contract with Trufios for advanced warship design and construction. Yulizehran shields Trufios from bureaucratic interference and sees that his projects get first call on materials.
 
-[House Margarakit]{.name data-type="affiliation/lineage"}
+House Margarakit
 : A wealthy merchant dynasty that has commissioned multiple high-speed merchant vessels and naval support ships. Their patriarch, Lord [[being-karvashikosm|Karvashikos Margarakit]], personally negotiates with Trufios and values his counsel on maritime matters.
 
 Guild Master [[being-vokhiashlori|Vokhiásh Loridek]]

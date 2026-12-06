@@ -4,7 +4,7 @@ name: {full: The Green Past the Line}
 type: scenario
 subType: adventure
 description: "A tunnel-well in Bethua's dry southern interior has failed and the village below it is watching its barley brown, and the Izet-Mu hires strangers to learn whether the collapse was an accident before she sends a gang down."
-tags: [draft]
+tags: [gm]
 data:
   parents: []
   locations: [bethuargn, soredia]

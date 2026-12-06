@@ -81,7 +81,7 @@ The cadet lines serve. [[being-arislkrsvr|Arisla Kórisvar]] is the herald of th
 
 **The compact.** Kalveza's charter council has retained an advocate to challenge the fishing compact before the high courts at [[place-aureliane|Aurelane]].
 
-**The march.** Chinara's barrels in the garrison's winter store at Durvalis have begun to spoil, carrying a mark she says is forged, and Arisla carries the Warden's word over a pass where a ransom is still unanswered ([[scenario-hndsrdngssn|Hands for the Raiding Season]]).
+**The march.** Chinara's barrels in the garrison's winter store at Durvalis have begun to spoil, carrying a mark she says is forged, and Arisla carries the Warden's word over a pass where a ransom is still unanswered ([[scenario-hndsrdngssn|Hands for the Raiding Season]]{.show}).
 
 ## History as Told {#history}
 

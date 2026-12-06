@@ -36,6 +36,10 @@ The long voyage from this coast runs west and then north-west to the delta citie
 
 What reaches the [[place-vylarianse|Vilérian Sea]] from Vedyara goes through Khelathi hands and at Khelathi rates. The Vedyari houses know this and have never found a way around it. Au'Khelathu keeps its own year, its own weights and its own account of what a cargo is worth at the quay, and a Vedyari factor at the delta learns all three or is beaten on every contract.
 
+## Current Situation {#present}
+
+The coast takes the heaviest fall of rain in [[place-worldthlrn|Thalorna]], and the rains come ashore in a few days: a port has its last clear week and then four months of wet, and every master knows the date the way a farmer knows the sowing. The wet season is a working season ashore and a dead one afloat, hulls come up the rivers or lie behind the bars, crews are paid off and the yards do their building. The sea is sailed on the same calendar as [[place-surtasamdra|the eastern sea]]. The deep-water trade of Vedyara is worked from the harbors at the mouth of [[place-chandrmahi|the Chandramahi]]. The long voyage west and north-west to the delta cities of the [[affiliation-empireakhlth|Empire of Au'Khelathu]] is a month's sailing in a fair season, the most valuable passage any Vedyari ship makes, with spice, gems, worked ivory and fine cotton going out and grain, linen, papyrus and gold coming back. What reaches the [[place-vylarianse|Vilérian Sea]] from Vedyara goes through Khelathi hands at Khelathi rates, and a Vedyari factor at the delta learns the Empire's year, weights and valuation of a cargo or is beaten on every contract.
+
 ## See Also {#see-also}
 
 [[place-vedyarargn|Vedyara Region]]
@@ -53,5 +57,5 @@ What reaches the [[place-vylarianse|Vilérian Sea]] from Vedyara goes through Kh
 [[place-sandvsmdr|The Sandva-samedra]]
 : the western sea
 
-[[scenario-seasonbar|The Season Over the Bar]]
+[[scenario-seasonbar|The Season Over the Bar]]{.show}
 : a scenario set here

@@ -4,7 +4,7 @@ name: {full: Tinkapi}
 type: being
 subType: npc
 description: The eldest woman of the Eastern Mothers of the Other Fire, descended from the sister of the hill towns' rival Sun, to whom the hill clans bring their quarrels first.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -58,11 +58,52 @@ A party in the hill towns hears her name in every quarrel, and a party that need
 
 What she wants is the hill towns' quarrels settled in the hills, and the river's men kept out of them.
 
+## Background
+
+She was born in Other Fire among the descendants of Apiyo's sister and ate at the Eastern Mothers' table as a girl. She became the eldest of the house when the older women died, and the clan mothers have brought their quarrels to her since.
+
+## Psyche
+
+### Personality
+
+Tall, heavy and sparing with her words at the feasts where she is served first.
+
+### Motivation
+
+She wants the hill towns' quarrels settled in the hills, and the river's men kept out of them.
+
+### Strengths
+
+The clan mothers bring their quarrels to her before anyone else, and she is served before the Mound Chief.
+
+### Weaknesses
+
+She keeps the hills apart from the river, and the river's men take that as an affront.
+
+## Social
+
+### Companions
+
+The clan mothers of the hill towns.
+
+### Patrons
+
+The line of the Eastern Suns, whose house she heads.
+
+### Enemies
+
+The river's men who meddle in the hills.
+
+### Affiliations
+
+- **[[affiliation-tokchiaska|One Fire]]**: Tinkapi is the eldest of the Eastern Mothers of Other Fire.
+
 ## Plot Hooks
 
 1. **A safe road east.** A party that needs the hills' help, salt, mica, skins or a safe road east, gets it through Tinkapi or not at all.
 2. **A hill quarrel.** The river's men come into the hills to settle a quarrel between two hill clans, and Tinkapi asks the party to see it settled in the hills before they arrive.
 3. **The walking coal.** At the New Fire the Other Fire's Keeper carries the town's coal home from the great mound on foot. Tinkapi asks the party to walk with him.
+4. **A word from the Great Sun.** A party that carries [[being-opahiko|Opahiko]]'s last message to the Eastern Mothers is received by Tinkapi, who asks what the Great Sun wants of her house before she lets it leave.
 
 :::secret {title="The fire in the hills"}
 

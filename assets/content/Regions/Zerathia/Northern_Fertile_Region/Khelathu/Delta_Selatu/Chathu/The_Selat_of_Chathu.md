@@ -53,7 +53,7 @@ data:
       type: village
       fortification: none
       stronghold: null
-      holder: "The chief temple of Weth'ur"
+      holder: affiliation-wethur
       population: {actual: 620}
       market: local
       notes: "Salt Mound. A village of salt-rakers on the shore pans, on the estates of the chief temple of Weth'ur that hold much of the shore, with its white heaps drying beside the brine beds."

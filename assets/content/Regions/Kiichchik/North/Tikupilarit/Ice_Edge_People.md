@@ -45,6 +45,7 @@ data:
       malutiq: >-
         Messenger: a young man sent by his men's house to carry its invitation and its list of requests to another village for the Messenger Feast.
   seat: null
+  range: [tikumanikrgn, taluqnapiqrgn]
   population: {actual: 50000}
   territorial_population: {actual: 50000}
   settlements:
@@ -118,6 +119,14 @@ The Ice-Edge People deal with outsiders as little as they can.
 ## War
 
 The Ice-Edge People fight with sinew-backed bows, spears and knives of stone and copper, and in the old wars they wore armor (_salaq_) of bone and ivory plates. They have fought no war between peoples in living memory. Feuds between families still end in killings, and a killing still ends in a name or in blood. Their danger to the compact is not war. It is the East People, who outhunt every people they meet with skin boats, dogs and the toggling harpoon, and whose advance pushes Those Who Give Way into the hunting country at the edge of the [[affiliation-osetakona|Maple People]].
+
+## Current Situation {#present}
+
+The coast is quiet and its edges are not. Crews still go east from Whale Point every spring, and the argument over the Taking has kept Whale Point and Kavrumiq from holding the Bladder Feast together since it began. [[place-simimanik|Simi Manik]] keeps its watch on the headland for the Cedar war canoes. The forest hunters come down to [[place-taqvamiq|Taqvamiq]] in spring as they always have, while far to the east Those Who Give Way, pushed south by the East People, are reaching the hunting country at the edge of the [[affiliation-osetakona|Maple People]]. The [[affiliation-redstncmpct|Red Stone Compact]] has no part in any of it.
+
+## History {#history}
+
+The peoples of the coast fought each other for generations, in raids that burned men's houses with the men inside, until Piqanmalu of Kavrumiq walked unarmed into the men's house of the people who had killed his brothers and invited them to a feast; the Messenger Feast has been held every winter since. Three generations ago a Whale Point crew under the boat-holder Imlakaklu wintered among Those Who Give Way, killed the camp's hunters over a whale and took the point, and crews have gone east every spring since. Eighteen years ago the fish failed at Weir Place, and Taluqivi kept the village alive by dividing every cache equally.
 
 ## See Also {#see-also}
 

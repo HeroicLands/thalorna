@@ -4,7 +4,7 @@ name: {full: Lin'Zeghet elu Au'Khelathu, en: [The Hunters' Guild of Au'Khelathu]
 type: affiliation
 subType: guild
 description: The chartered guild of the empire's hunters, licensing the taking of game and the handling of dangerous beasts
-tags: [generated, draft]
+tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null

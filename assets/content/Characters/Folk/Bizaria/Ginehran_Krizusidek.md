@@ -4,7 +4,7 @@ name: {full: Ginehran Krizusidek, en: [Duchess Ginehran Krizusidek]}
 type: being
 subType: npc
 description: An aging woman of the merchant-princes' circle with considerable power who is Fodios Timiakit's most steadfast patron.
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
@@ -12,7 +12,7 @@ data:
   occupation: Merchant-princess
   lore: []
   culture: byzarianclt
-  homes: []
+  homes: [nesthiros2]
   affiliations: {}
   gender: female
   species: humanflk

@@ -121,95 +121,95 @@ I will not shut the window till 'tis out.
 :::
 
 ::: {.verse form=lament lang=aelw enc=aelwsemaronenc work=naming}
-The kandle is set. Jòj, here is the lait./
-This is the first night, and shut is everi door,/
-And dhain is shut, and all dhai temple dark./
-Onli the windows down the street ben lit,/
-And everi window hath a woman in it,/
-And everi woman hath her names to sei./
-Here ben mi names, Jòj. Slow I sei them nau.
+Dhò kàndòl ìz set. Jòj, hiir ìz dhò lait./
+Dhìs ìz dhò fùrst nait, ànd shòt ìz évòri dor,/
+Ànd dhain ìz shòt, ànd aal dhai tempòl dark./
+Onli dhò wìndoz daun dhò striit ben lìt,/
+Ànd évòri wìndo hàth ò wùmòn ìn ìt,/
+Ànd évòri wùmòn hàth hùr neimz tuu sei./
+Hiir ben mai neimz, Jòj. Slo Ai sei dhem nau.
 
-The first is Mildwald. Hii was mi husband./
-Hii rode out with the wàch at kandlelight/
-The night the fires were siin among the triiz./
-Hii took his bill down from above the door/
-And sed, «Keep up the fire‼» And I kept it./
-That night I kept it, and the nekst night tuu,/
-And all that winter long. Hii kame not home./
-Naught of him kame. The horseses traks thei found,/
-And where the traks went in, and none kame out./
-There is no bodi, Jòj. There is no grave./
-I kannot bring him to dhai gatees mouth,/
-Nor wash him, nor sìt bi him, nor give him rites./
-His name I have. I give dhii that. Take it‼/
-Mildwald. Mildwald of Ashwold. Take him bi it‼
+Dhò fùrst ìz Mildwald. Hii wòz mai hòzbònd./
+Hii rod aut wìdh dhò wàch àt kà́ndòllait/
+Dhò nait dhò faiòrz wùr siin òmò́ng dhò triiz./
+Hii tùk hìz bìl daun fròm òbò́v dhò dor/
+Ànd sed, «Kiip òp dhò faiòr‼» Ànd Ai kept ìt./
+Dhàt nait Ai kept ìt, ànd dhò nekst nait tuu,/
+Ànd aal dhàt wìntòr long. Hii keim not hom./
+Naat òv hìm keim. Dhò hórsòzes tràks dhei faund,/
+Ànd hwer dhò tràks went ìn, ànd nòn keim aut./
+Dher ìz no bodi, Jòj. Dher ìz no greiv./
+Ai kànot brìng hìm tuu dhai geites mauth,/
+Nor wash hìm, nor sìt bai hìm, nor gìv hìm raits./
+Hìz neim Ai hàv. Ai gìv dhii dhàt. Teik ìt‼/
+Mildwald. Mildwald òv Ashwold. Teik hìm bai ìt‼
 
-The sekond is Osrun. Shii was his mother./
-When we went down shii would not kome with us./
-Shii sed, «Beneath this roof I was a bride,/
-And a korse beneath it I will bii, then./
-I have outlived the man that kut the beams./
-The beams I will not nau outlive. Go down‼»/
-Shii sat down at the hearth and turned her bak,/
-And we went down, and in the spring it burned./
-From here we saw the smoke. Shii would not kome./
-Osrun. Osrun of Ashwold. Take her bi it‼
+Dhò sekònd ìz Osrun. Shii wòz hìz mòdhòr./
+Hwen wii went daun shii wùd not kòm wìdh òs./
+Shii sed, «Bìníith dhìs ruuf Ai wòz ò braid,/
+Ànd ò kors bìníith ìt Ai wìl bii, dhen./
+Ai hàv autlì́vd dhò màn dhàt kòt dhò biimz./
+Dhò biimz Ai wìl not nau autlì́v. Go daun‼»/
+Shii sàt daun àt dhò harth ànd tùrnd hùr bàk,/
+Ànd wii went daun, ànd ìn dhò sprìng ìt bùrnd./
+Fròm hiir wii saa dhò smok. Shii wùd not kòm./
+Osrun. Osrun òv Ashwold. Teik hùr bai ìt‼
 
-The third is Wilwin. Hii was mi son./
-Fourteen hii was, and of his fatheres height./
-Hii sed, «I will go up and lùk for him.»/
-And I sed, «There is naught there to find.»/
-And hii sed, «Then I will find the naught, mother,/
-And kome home and tell dhii where it is.»/
-Up to the woodes edge hii went in spring,/
-Before the lait, and hii went in, and steid./
-I kno not that hii is dead. I sei it/
-Bekause the kandle wanteth all the names./
-Wilwin. Wilwin of Ashwold. Take him bi it‼
+Dhò thùrd ìz Wilwin. Hii wòz mai sòn./
+Fortiin hii wòz, ànd òv hìz fádhòres hait./
+Hii sed, «Ai wìl go òp ànd lùk for hìm.»/
+Ànd Ai sed, «Dher ìz naat dher tuu faind.»/
+Ànd hii sed, «Dhen Ai wìl faind dhò naat, mòdhòr,/
+Ànd kòm hom ànd tel dhii hwer ìt ìz.»/
+Òp tuu dhò wùdes ej hii went ìn sprìng,/
+Bìfór dhò lait, ànd hii went ìn, ànd steid./
+Ai kno not dhàt hii ìz ded. Ai sei ìt/
+Bìkáaz dhò kàndòl wanteth aal dhò neimz./
+Wilwin. Wilwin òv Ashwold. Teik hìm bai ìt‼
 
-The fourth is Ashwold, and it was our house./
-It is no name for dhii, Jòj. It never died./
-Yet I will sei it, for none else will sei it./
-Where is the ash that stood above the door?/
-The wood hath it. Where is the door? The wood./
-Where is the hearth that Osrun kept so long?/
-The nettles haven it, and the nettles keepen it./
-Where is the strip that Mildwaldes father kleared,/
-And his before him, out of the forestes foot?/
-The forestes foot is on it. Where is the well?/
-Choked up with leaves, and something drinketh there./
-Where is the bench, the board, the salt, the bed,/
-The pot, the hook, the kradle of mi son?/
-The wood hath all of it, and asketh more./
-Ashwold. Ashwold in the march. I name it.
+Dhò forth ìz Ashwold, ànd ìt wòz aur haus./
+Ìt ìz no neim for dhii, Jòj. Ìt nevòr daid./
+Yet Ai wìl sei ìt, for nòn els wìl sei ìt./
+Hwer ìz dhò àsh dhàt stùd òbò́v dhò dor?/
+Dhò wùd hàth ìt. Hwer ìz dhò dor? Dhò wùd./
+Hwer ìz dhò harth dhàt Osrun kept so long?/
+Dhò netòlz hàven ìt, ànd dhò netòlz kiipen ìt./
+Hwer ìz dhò strìp dhàt Mildwaldes fadhòr kliird,/
+Ànd hìz bìfór hìm, aut òv dhò fóròstes fùt?/
+Dhò fóròstes fùt ìz on ìt. Hwer ìz dhò wel?/
+Chokt òp wìdh liivz, ànd sòmthìng drìngketh dher./
+Hwer ìz dhò bench, dhò bord, dhò saalt, dhò bed,/
+Dhò pot, dhò hùk, dhò kreidòl òv mai sòn?/
+Dhò wùd hàth aal òv ìt, ànd àsketh mor./
+Ashwold. Ashwold ìn dhò march. Ai neim ìt.
 
-Nau hear what the steward hath of all of dhiiz‼/
-The spring we kame down, hii wrote it in his book,/
-«Four steadings lost at the woodes edge this year,/
-And of the wàch, siks men.» And that was all./
-One lain. I meid him read it mii. One lain./
-Hii sed, «Good woman, it is everi year./
-It is the march. The book is full of them.»/
-I kno the book is full. I sed the names./
-Hii wrote them not. Hii hath no room for names./
-I have the room. I have the window, Jòj,/
-And the blak kandle, and the night, and this.
+Nau hiir hwòt dhò stuuòrd hàth òv aal òv dhiiz‼/
+Dhò sprìng wii keim daun, hii rot ìt ìn hìz bùk,/
+«For stedìngz lost àt dhò wùdes ej dhìs yiir,/
+Ànd òv dhò wàch, sìks men.» Ànd dhàt wòz aal./
+Wòn lain. Ai meid hìm riid ìt mii. Wòn lain./
+Hii sed, «Gùd wùmòn, ìt ìz évòri yiir./
+Ìt ìz dhò march. Dhò bùk ìz fùl òv dhem.»/
+Ai kno dhò bùk ìz fùl. Ai sed dhò neimz./
+Hii rot dhem not. Hii hàth no ruum for neimz./
+Ai hàv dhò ruum. Ai hàv dhò wìndo, Jòj,/
+Ànd dhò blàk kàndòl, ànd dhò nait, ànd dhìs.
 
-Kome here, mi girl‼ Stand bi mii at the sill‼/
-Dhau hast heard the names. Nau sei them after mii‼/
-Mildwald. Osrun. Wilwin. And the house./
-Again‼ And slower‼ So. Dhau hast them nau./
-When I am in the stewardes book, a lain,/
-Dhau shalt stand here, and set the kandle up,/
-And sei them, and sei main after Wilwines,/
-And give them to dhai daughter at the sill./
-While yet a window standeth in the march/
-And a woman in it, thei ben not in the wood./
-The wood hath all the rest. It hath not dhiiz.
+Kòm hiir, mai gùrl‼ Stànd bai mii àt dhò sìl‼/
+Dhau hàst hùrd dhò neimz. Nau sei dhem àftòr mii‼/
+Mildwald. Osrun. Wilwin. Ànd dhò haus./
+Ògén‼ Ànd sloòr‼ So. Dhau hàst dhem nau./
+Hwen Ai àm ìn dhò stúuòrdes bùk, ò lain,/
+Dhau shàlt stànd hiir, ànd set dhò kàndòl òp,/
+Ànd sei dhem, ànd sei main àftòr Wilwines,/
+Ànd gìv dhem tuu dhai daatòr àt dhò sìl./
+Hwail yet ò wìndo stàndeth ìn dhò march/
+Ànd ò wùmòn ìn ìt, dhei ben not ìn dhò wùd./
+Dhò wùd hàth aal dhò rest. Ìt hàth not dhiiz.
 
-The kandle burneth. Jòj, I have sed them all./
-Take them bi the names‼ I have naught else./
-I will not shut the window till it is out.
+Dhò kàndòl bùrneth. Jòj, Ai hàv sed dhem aal./
+Teik dhem bai dhò neimz‼ Ai hàv naat els./
+Ai wìl not shòt dhò wìndo tìl ìt ìz aut.
 :::
 
 ## See Also

@@ -4,7 +4,7 @@ name: {full: Agosi}
 type: being
 subType: npc
 description: "A merchant's daughter whose sponsorship launched a performer's career, and who has never entirely let the performer forget it"
-tags: [generated, draft]
+tags: [generated]
 data:
   icon: icon-person
   templatePriority: null

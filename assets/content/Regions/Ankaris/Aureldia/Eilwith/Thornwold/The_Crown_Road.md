@@ -71,5 +71,5 @@ The forest was the Joint Crown's, and the road ran through it to Seirasto. Every
 [[place-thornwold|The Thornwold]]
 : the oak and thorn country it crosses
 
-[[scenario-lampswenlorne|Pale Lamps on the Crown Road]]
+[[scenario-lampswenlorne|Pale Lamps on the Crown Road]]{.show}
 : a scenario: pale lamps that light a relay house on the old road south of Dunmere

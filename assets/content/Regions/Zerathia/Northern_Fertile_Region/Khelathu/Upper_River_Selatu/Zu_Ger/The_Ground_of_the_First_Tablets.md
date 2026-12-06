@@ -37,14 +37,18 @@ Below the shelf run the marker stones, a long row of upright slabs worn smooth, 
 
 The first two houses lie here, and their tombs were never moved when the court crossed to the mound in 1006 ST (1105 BF) ([[lore-akhfirsttab|The First Tablets]], [[lore-crossmound|the Crossing to the Mound]]).
 
+## What Is There Now {#present}
+
+The farmers of Zu-Ger plow round the marker stones as their fathers did, and keep to the rules about them: no fire beside them, no digging within a plow's length, and no gleaning of the crop at their feet. The temple of Hezmu'iri at Chegu keeps watch over the tombs with a guard thinner than the one at Zu-Gezer, and the age of the ground does most of the work. Pilgrims come to be near the oldest kings. Foreign scholars are shown as much of the ground as the temple decides, and robbers go after the inscribed tablets, for which a dealer in Galezkara pays more than for a gold collar. The temple says the ground is the god's to keep and the Gar-Au's to visit.
+
 ## Hooks {#hooks}
 
 - **The extra chambers.** A scholar who has surveyed the ground finds more burial chambers than eleven Gar-Auu need. The Keepers will not discuss it.
 - **The stone with a name.** A farmer's plow turns up a marker stone carved with a name the king-list does not hold, and the farmer wants to know whether to bury it again.
 - **The sealed tablet.** A robber sells a tablet in the capital that the temple at Chegu says it never lost.
 
-:::secret
-For the GM, one answer the chambers can have: the round reigns of 150, 120 and 110 years cover more than eleven kings, and the tablets folded several into one name. The extra chambers are theirs. The Keepers will not discuss it because the god's list does not need correcting.
+:::secret {title="The extra chambers"}
+One answer the chambers can have: the round reigns of 150, 120 and 110 years cover more than eleven kings, and the tablets folded several into one name. The extra chambers are theirs. The Keepers will not discuss it because the god's list does not need correcting.
 :::
 
 ## See Also {#see-also}

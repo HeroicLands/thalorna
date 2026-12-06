@@ -4,7 +4,7 @@ name: {full: Gar-Auu, en: [The Line of the Gar-Au], khel: [gar-au]}
 type: lore
 subType: law
 description: "The plural of Gar-Au—the line of divine sovereigns of Au'Khelathu taken together, and the temple king-list that reckons them from the Qet Telgu to Meqes XVI."
-tags: [draft]
+tags: []
 data: {culture: khelathiclt, packFolder: regkhlaw}
 ---
 

@@ -4,7 +4,7 @@ name: {full: Kherzulakhem Camp}
 type: affiliation
 subType: polity
 description: "The hunters' camp at the oasis of Kherzulakhem, where the Laws of the Well keep the peace between trackers of both deserts however their tribes stand."
-tags: [draft]
+tags: []
 data:
   templatePriority: null
   demonym: null
@@ -31,7 +31,7 @@ data:
       Keeper of the Basin: >-
         Holder of the basin and of the order in which hunters, trackers and their animals water, whose word keeps the peace of the camp at the water under the Laws of the Well.
   seat: kherzulakhem
-  population: {actual: null}
+  population: {actual: 400}
   territorial_population: {actual: 400}
   economy: []
   lore: [humanflk]
@@ -41,7 +41,7 @@ data:
 sohl: {system: {commonSkills: [dunharlng]}}
 ---
 
-Kherzulakhem Camp is the gathering of hunters and trackers at the oasis of [[place-kherzulakhem|Kherzulakhem]]. Nobody lives there the year round. The [Laws of the Well]{.name data-type="lore/law"} keep the peace between those who water there, trade hides and sleep in the shade, however their tribes stand.
+Kherzulakhem Camp is the gathering of hunters and trackers at the oasis of [[place-kherzulakhem|Kherzulakhem]]. Nobody lives there the year round: the four hundred counted are the camp at its peak. The [Laws of the Well]{.name data-type="lore/law"} keep the peace between those who water there, trade hides and sleep in the shade, however their tribes stand.
 
 The Keeper of the Basin holds the order in which hunters, trackers and their animals water, and the peace beside the water. [[being-atenhershr|Atazkharu Oroqidur]], the Khazrin wanderer who calls the camp home between his journeys, holds the keeping in the seasons he spends there. While he travels, the campers draw the basin in the order he set, and the eldest hunter at the water holds the peace in his name.
 

@@ -52,40 +52,19 @@ const COVERED = [
 const LEAGUES = ["ctysttshlns", "byzarianlg"];
 
 const ALLOWED = {
-    sharedOffices: [
-        "argyrteikhos",
-        "byzarianlg",
-        "karvashion",
-        "khryshteikhos",
-        "nesthiros",
-        "orashion",
-    ],
-    cityRanks: ["byzarianlg"],
-    noOffices: [
+    sharedOffices: [],
+    cityRanks: [],
+    noOffices: [],
+    noHead: [
         "cnclkstrsh",
         "cnclslmr",
         "cncltwlvbzrs",
+        "ctysttshlns",
         "hrbrbrdthsln",
+        "korinthea",
         "mgstrcythls",
         "mrchntcnsrtchr",
-        "vllgcnclmrshfld",
         "vllgcnclvrdn",
-    ],
-    noHead: [
-        "argyrteikhos",
-        "athenikos",
-        "byzarianlg",
-        "ctysttshlns",
-        "kalydria",
-        "karvashion",
-        "khryshteikhos",
-        "korinthea",
-        "kostaros2",
-        "nesthiros",
-        "orashion",
-        "pelagora",
-        "theradon",
-        "thyrenae",
     ],
 };
 

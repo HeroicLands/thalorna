@@ -4,7 +4,7 @@ name: {full: Mahvarad Parvaran, en: [Chieftain Mahvarad]}
 type: being
 subType: npc
 description: "The chieftain of the Soltrev, a clan driven from its pastures by Shadezan Kamruz, who grazes his flocks on the plain round Parzavad and seeks other displaced chieftains to ride against him."
-tags: [draft]
+tags: []
 data:
   icon: icon-person
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: dunhariclt
   homes: [parzavad]
-  affiliations: {dunhartrbs: {rank: 6, office: Chieftain}}
+  affiliations: {dunhartrbs: {rank: 5, office: Chieftain}}
   socialTies: {being-shadznkmrz: nemesis}
   gender: male
   species: humanflk
