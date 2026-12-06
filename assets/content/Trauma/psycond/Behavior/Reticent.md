@@ -36,6 +36,6 @@ Constant self-scrutiny: "If I say this, will they judge me? Will my words be mis
 
 ### Emotional Distress
 
-Loneliness and a sense of profound disconnection from others. Frustration at the gap between what one wishes to express and what one can actually voice. Shame about the wall one has built, coupled with inability to dismantle it.
+Loneliness, and a feeling of being cut off from others. Frustration at the gap between what one wishes to express and what one can actually voice. Shame about the wall one has built, coupled with inability to dismantle it.
 
 **Example:** A scholar who has withdrawn so completely into silence that when an injustice befalls him—an accusation of theft by a rival—he cannot summon the words to defend himself, allowing false accusations to stand and his reputation to be destroyed by his own enforced muteness.

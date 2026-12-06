@@ -8,19 +8,19 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Goal-Oriented refers to an individual's focus on achieving specific objectives and outcomes. A goal-oriented person is driven, organized, and persistent, often structuring their time and efforts around their ambitions. While being goal-oriented is generally a positive trait that leads to productivity and success, an excessive focus on goals can lead to neglect of personal well-being or relationships, as the individual becomes consumed by their pursuit of achievement.
+Goal-Oriented refers to an individual's focus on achieving specific objectives and outcomes. A goal-oriented person is driven, organized, and persistent, often structuring their time and efforts around their ambitions. While being goal-oriented generally helps a person get things done, an excessive focus on goals can lead to neglect of personal well-being or relationships, as the individual becomes consumed by their pursuit of achievement.
 
 ### Quirk
 
-The individual sets clear goals and works steadily towards achieving them. They are organized and motivated, balancing their ambition with other aspects of life, such as relationships and personal interests. They are able to adjust their approach if needed and are open to feedback, all while maintaining a strong sense of purpose. **Example:** Lady Helena has a clear vision for expanding her estate’s trade routes. She creates a detailed plan and steadily works toward her goal, collaborating with merchants and ensuring her workers are cared for. Helena’s focused approach allows her to succeed without sacrificing her relationships or health.
+The individual sets clear goals and works steadily towards achieving them. They are organized and motivated, balancing their ambition with other aspects of life, such as relationships and personal interests. They adjust their approach when needed and listen to advice without losing sight of the goal. **Example:** Lady Helena has a clear vision for expanding her estate’s trade routes. She creates a detailed plan and steadily works toward her goal, bargaining with merchants and seeing that her workers are fed and paid. She succeeds without neglecting her family, her friends, or her health.
 
 ### Impulse
 
-The individual becomes more intensely focused on their goals, sometimes prioritizing them over other important aspects of life. While they remain effective and driven, they may begin to neglect social interactions, relaxation, or self-care in their pursuit of achievement. Others may see them as overly focused, but they still maintain a functional balance. **Example:** Lady Helena becomes increasingly focused on her trade expansion, spending late nights reviewing reports and meeting with merchants. She starts to cancel social events and neglects her personal hobbies, telling herself that these sacrifices are necessary to achieve her ambitions. Though still effective in her role, Helena’s friends and family begin to notice her growing distance.
+The individual becomes more intensely focused on their goals, sometimes putting them ahead of other important aspects of life. While they remain effective and driven, they may begin to neglect friends, rest, or their own health in their pursuit of achievement. Others may see them as overly focused, but they still maintain a functional balance. **Example:** Lady Helena becomes increasingly focused on her trade expansion, spending late nights reviewing reports and meeting with merchants. She starts to cancel social events and neglects her personal hobbies, telling herself that these sacrifices are necessary to achieve her ambitions. Though still effective in her role, Helena’s friends and family begin to notice her growing distance.
 
 ### Disorder
 
-As goal orientation intensifies, the individual may become completely consumed by their pursuit of success, often at the expense of their health, relationships, or emotional well-being. They may become rigid in their approach, refusing to deviate from their goals or accept setbacks. Their obsession with achievement can lead to burnout, stress, and a sense of isolation as they prioritize their objectives above all else.
+As goal orientation intensifies, the individual may become completely consumed by their pursuit of success, often at the expense of their health, relationships, or emotional well-being. They may become rigid in their approach, refusing to deviate from their goals or accept setbacks. Their obsession with achievement can lead to burnout, stress, and isolation as they put their objectives above all else.
 
 ### Physical Symptoms
 

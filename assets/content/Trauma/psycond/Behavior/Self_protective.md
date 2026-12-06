@@ -14,13 +14,13 @@ Self-protectiveness is the habit of guarding oneself—one's goods, one's feelin
 
 At its most reasonable, self-protectiveness is practical caution. A traveler who avoids well-known bandit roads is self-protective. A woman who does not display her jewels in the market is self-protective. A man who listens more than he speaks until he has taken the full measure of a stranger is engaging in self-protection of the sensible sort. Such people remain open to genuine connection; they simply take their time, observe carefully, and do not expose their vulnerabilities to those who have not earned the privilege.
 
-**Example:** A traveling merchant who is always wary of bandits and thieves, concealing his wealth by dressing plainly, varying his routes to avoid predictability, and taking care never to reveal the full extent of his goods to potential rivals—ensuring the safety of both himself and his valuable cargo.
+**Example:** A traveling merchant who is always wary of bandits and thieves, concealing his wealth by dressing plainly, varying his routes to avoid predictability, and taking care never to reveal the full extent of his goods to potential rivals, so that he and his cargo arrive safely.
 
 ### Impulse
 
 When self-protectiveness becomes compulsive, it hardens into emotional rigidity. The person begins to see threat everywhere, even where none exists. They cannot accept gifts without suspicion that the giver intends manipulation. They cannot form close friendships without testing, repeatedly, whether the friend will betray them. They create distance even with those who have proven loyal, unable to rest in trust. This constant vigilance exhausts them and isolates them; those around them grow weary of the endless questioning and begin to withdraw, confirming the self-protective person's belief that connection is impossible.
 
-**Example:** A noble whose repeated checking that his servants are not stealing from him, whose constant testing of his wife's faithfulness through small deceits and traps, gradually destroys his household until even those who were genuinely loyal begin to resent him and draw away.
+**Example:** A noble whose repeated checking that his servants are not stealing from him, whose constant testing of his wife's faithfulness through small deceits and traps, gradually destroys his household until even those who were loyal to him begin to resent him and draw away.
 
 ### Disorder
 
