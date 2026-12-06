@@ -48,7 +48,7 @@ data:
       unresolved: ["the fate of the party, and the cache said to lie in a high cleft"]
 ---
 
-[[affiliation-kingdmnrgd|Norgaad]]'s Lawspeaker can call the [Great Moot]{.name data-type="lore/gathering"} at [[place-asgarthul|Asgarthul]] between the septennial assemblies on [[place-nordheim|Nordheim]]'s island whenever two kingdoms are at war. Its mines and high passes have also taken travelers whose names survive on memorial stones; explanations for what lives there belong to the tellers.
+[[affiliation-kingdmnrgd|Norgaad]]'s Lawspeaker can call the [Great Moot]{.name data-type="lore/gathering"} at [[place-asgarthul|Asgarthul]] when a kingdom seeks a meeting between the septennial assemblies on [[place-nordheim|Nordheim]]'s island. Its mines and high passes have also taken travelers whose names survive on memorial stones; explanations for what lives there belong to the tellers.
 
 ## The Kingdom's Past
 

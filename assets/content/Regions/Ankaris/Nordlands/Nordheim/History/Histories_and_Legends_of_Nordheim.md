@@ -53,7 +53,7 @@ the fight belong to the family's telling.
 Travelers tell of a child crying between the last farm and the forest. The tale places the child in
 the Three Winters and says its mother left it unnamed when food failed. Some call the voice a
 _frostnár_, a lingering spirit, and say a name spoken by its mother's kin could lay it. Settlers and
-[[lore-varokhiclt|Varokhi]] each fear the sound and sometimes blame the other.
+[[lore-varokhiclt|Varokhi]] each fear the sound and sometimes blame the other. Neither the cry nor the old mother's choice is evidence against any living family.
 
 ## The Night-Rider of Raltholm
 
