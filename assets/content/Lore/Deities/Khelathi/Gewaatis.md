@@ -3,6 +3,7 @@ shortcode: gewaatisdty
 name: {full: Gewa'atis}
 type: lore
 subType: deity
+description: "The Guiding Falcon, Khelathi god of travelers and explorers, who promises sight and not safety, served through shrine-stations on the roads."
 tags: []
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---
@@ -17,4 +18,9 @@ The symbol says it twice over. The falcon sees from great height, steers the win
 
 His cult is unusual among the [[lore-khelathiclt|Khelathi]] for how close it stands to ordinary practical life. It keeps no great temple estates. It spreads through shrine-stations along the major travel routes, and its priests travel constantly, so what they know of conditions and dangers stays current and worth having.
 
-His cult teaches that Gewa'atis promises sight and not protection. What he owes a traveler who is lost through no fault of their own is a sign, not a rescue: a way to see where they are, whether a star, a landmark or a dream of the road. The walking out is the traveler's. His shrine-stations exist so that the next traveler is not lost.
+In his cult's teaching, what he owes a traveler who is lost through no fault of their own is a sign, not a rescue: a way to see where they are, whether a star, a landmark or a dream of the road. The walking out is the traveler's. His shrine-stations exist so that the next traveler is not lost.
+
+## See Also {#see-also}
+
+[[affiliation-gewaatis|Faith of Gewa'atis]]
+: the cult and its shrine-stations

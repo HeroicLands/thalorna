@@ -12,11 +12,11 @@ data: {packFolder: regkhdeit, culture: khelathiclt}
 
 _Patron of the Hunt._
 
-A hunter of [[affiliation-garnul|Gar'Nul]] never invokes **Linhur** alone. He and [[lore-linkurdty|Linkur]] are the two hunt-patrons of [[affiliation-empireakhlth|Au'Khelathu]], paired in every rite that matters. The guild's senior elevations are conducted as rites at both temples in tandem, and neither counts without the other.
+A hunter of [[affiliation-garnul|Gar'Nul]] never invokes **Linhur** alone. He and [[lore-linkurdty|Linkur]] are the two hunt-patrons of [[affiliation-empireakhlth|Au'Khelathu]], paired in every rite that matters. In the guild's tradition they are brothers, and the guild swears to both because a brother's judgment is never given alone.
 
-What marks Linhur is that his patronage does not end at the kill. His concern is understood to reach the conduct of the hunter, and that is the religious weight behind the guild's standing principle: the beast is a creature of the [[lore-garauu|Gar-Au]]'s lands, and wantonness in killing it offends the gods as much as the imperial order.
+What marks Linhur is that his patronage does not end at the kill. His concern is understood to reach the conduct of the hunter, who he was while he hunted, and that is the religious weight behind the guild's [Hunter's Respect]{.name data-type="lore/custom"}: the beast is a creature of the [[lore-garauu|Gar-Au]]'s lands, and wantonness in killing it offends the gods as much as the imperial order. His cult holds that scrutiny as an office, the Scrutineer of the Hunt.
 
-In the guild's tradition, Linhur and Linkur are brothers, and the guild swears to both because a brother's judgment is never given alone.
+Gar'Nul, the Gar-Au's chartered guild of hunters, keeps his cult and Linkur's as its religious foundation. The guild's senior elevations are conducted as rites at both temples in tandem, and a hunter raised at one temple and not the other has not been raised.
 
 ## See Also {#see-also}
 
