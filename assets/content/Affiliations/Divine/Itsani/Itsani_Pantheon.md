@@ -76,6 +76,9 @@ data:
     xaqikhanal: aligned
     tzenultqan: aligned
     tzuqilixbal: aligned
+    ixilanchalix: aligned
+    puqilchaqun: aligned
+    xilanixlan: aligned
     pikob: aligned
     pikultzumaq: nemesis
     tzumaqkalanil: nemesis
