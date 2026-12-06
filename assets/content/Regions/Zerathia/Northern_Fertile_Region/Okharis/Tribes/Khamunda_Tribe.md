@@ -84,7 +84,7 @@ The Khamunda Tribe owes fealty to [[affiliation-okharis|Okharis]]. Their seat is
 
 They dig clay from their own pits and fire it into the great storage jars in which the temple-cities keep their grain and dried fruit. The jars they owe as dues are entered in the temple registers beside the grain that the other tribes deliver.
 
-The tribe follows Okharis customs of lineage, elders, and leadership by descent and consent. Its chieftain and elders attend the moots held in the temple-cities, and every Khamunda belongs to Okharis as well as to the tribe.
+A chieftain who holds by descent and consent leads the tribe with the lineage elders, and the Master of the Kilns allots the clay-pits among the households and sets the firing. At the moots in the temple-cities the chieftain and elders speak for the potters, and a Khamunda is a member of Okharis as much as of the tribe.
 
 ## History {#history}
 

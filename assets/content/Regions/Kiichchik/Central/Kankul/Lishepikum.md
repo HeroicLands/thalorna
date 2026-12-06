@@ -25,7 +25,7 @@ The lowlands of the [[place-kankulrgn|K'ankul Region]] are flat, and Lishep'ikum
 
 ## The Platform
 
-The platform has been raised three times. Each time the builders filled the courts of the old platform with rubble, buried its lower buildings and faced the new one over the old, so the lowest temples of the city lie inside it with their roofs still on. The tops of two old pyramids come up through the present platform as low mounds in its plazas, and the priests keep shrines on them. Raised walkways of white plaster join the temple groups across the top, so that a priest can walk from one end of the platform to the other without coming down.
+Each new platform was built over the old one, and the present platform holds the older city inside it. Its lowest temples lie buried in the fill with their roofs still on, and the tops of two old pyramids come up through the present platform as low mounds in its plazas, where the priests keep shrines. Raised walkways of white plaster join the temple groups across the top, so that a priest can walk from one end of the platform to the other without coming down.
 
 The height is for the reckoners. From the platform's edge they sight the rising and setting points of the sun, the moon and the bright star [K'inish'ilan]{.name data-type="place/celestial"} against the bare horizon, and every building on top is turned to one of those points. The court reckoners of Lishep'ikum keep tables of the moon that the other cities of K'ankul copy.
 
@@ -43,9 +43,7 @@ A Ts'enmah rules Lishep'ikum by descent, with Kulmah over the lesser seats in th
 
 ## History {#history}
 
-The platform has been raised three times. Each time the builders filled the courts of the old platform with rubble, buried its lower buildings and faced the new one over the old, so the lowest temples of the city lie inside it with their roofs still on, and the tops of two old pyramids come up through the present platform as low mounds in its plazas. The name Thrice-Built is a boast about that platform, and the court reckoners keep tables of the moon that the other cities of K'ankul copy.
-
-The platform has been raised three times. Each time the builders filled the courts of the old platform with rubble, buried its lower buildings and faced the new one over the old, so the lowest temples of the city lie inside it with their roofs still on. The tops of two old pyramids come up through the present platform as low mounds in its plazas, where the priests keep shrines. The third raising buried the drains of the second, and the eastern facing sweats after a storm.
+The platform has been raised three times. Each time the builders filled the courts of the old platform with rubble, buried its lower buildings and faced the new one over the old. The third raising buried the drains of the second, and the eastern facing sweats after a storm.
 
 ## See Also {#see-also}
 

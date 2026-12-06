@@ -8,11 +8,11 @@ data: {kind: disorder, icon: battlegear, templatePriority: 0, packFolder: disord
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Energetic refers to an individual's naturally high level of physical and mental vitality. Energetic people are often active, enthusiastic, and driven, bringing a sense of dynamism to their tasks and interactions. Their high energy levels allow them to engage with multiple activities without tiring easily. However, excessive energy can sometimes lead to impulsiveness, difficulty focusing, or overcommitment to tasks, leaving the individual feeling overwhelmed or burned out.
+Energetic refers to an individual's naturally high level of physical and mental vitality. Energetic people are often active, enthusiastic, and driven, and they bring that drive to their work and their dealings with others. Their high energy levels allow them to engage with multiple activities without tiring easily. However, excessive energy can sometimes lead to impulsiveness, difficulty focusing, or overcommitment to tasks, leaving the individual feeling overwhelmed or burned out.
 
 ### Quirk
 
-The individual has a lively, active demeanor and is able to tackle multiple tasks with enthusiasm. Their energy motivates those around them and allows them to remain productive without becoming overextended. They balance their high energy with moments of rest, ensuring they stay efficient and focused.
+The individual has a lively, active demeanor and is able to tackle multiple tasks with enthusiasm. Their energy motivates those around them and allows them to remain productive without becoming overextended. They balance their high energy with moments of rest, so they stay efficient and focused.
 
 **Example:** Lady Eleanor is constantly on the move, organizing events, overseeing her household, and finding time for her hobbies. Her energy is contagious, encouraging her staff and friends to keep up with her pace. She manages her duties without losing focus or overworking herself, making her both efficient and inspiring to those around her.
 
@@ -20,7 +20,7 @@ The individual has a lively, active demeanor and is able to tackle multiple task
 
 The individual becomes more driven by their energy, often taking on too many tasks at once or moving quickly from one activity to another. While still effective, they may find it difficult to slow down or take breaks, causing minor stress or disorganization. Others may struggle to keep up with their pace, and they may occasionally overcommit themselves.
 
-**Example:** Lady Eleanor now takes on so many projects that her advisors struggle to keep up. She moves from one task to another, eager to keep everything running smoothly but often neglects to take a break or prioritize her commitments. Although her energy remains a positive influence, some of her plans begin to overlap, causing mild confusion among her staff.
+**Example:** Lady Eleanor now takes on so many projects that her advisors struggle to keep up. She moves from one task to another, eager to keep everything running smoothly, but she often forgets to take a break or to decide which of her commitments come first. Although her energy remains a positive influence, some of her plans begin to overlap, causing mild confusion among her staff.
 
 ### Disorder
 
