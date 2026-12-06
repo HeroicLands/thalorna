@@ -110,7 +110,7 @@ An ordinary Kaliharan keeps the three observances. _[Sílhari]{.name data-type="
 
 The [[affiliation-tharivaan#the-ithakan|Ithakan]] carry the same observances to the works. A custodian, trained from childhood in ecology, seasonal cycles, agriculture and the care of the ancient structures, performs [The Dawn Tending]{.name data-type="lore/custom"} in every weather: the hour before sunrise, a walk around a structure's perimeter, a sequence of words of which half the meaning is lost, a hand laid on its surface in a fixed order.
 
-Maintenance here means tending and procedure and nothing else, because the fabric of the works cannot be worked on. In eight thousand years there has never been anything for a custodian to mend, replace or shore up—only a sequence of actions performed at appointed times. Over eighty centuries the procedures have acquired layers of ritual meaning. The Ithakan perform them as liturgy and to the letter, in the settled conviction that the health of the island depends on it; that conviction does not establish what the teachers intended.
+Maintenance here means tending and procedure and nothing else, because the fabric of the works cannot be worked on. In eight thousand years there has never been anything for a custodian to mend, replace or shore up—only a sequence of actions performed at appointed times. Over that span the procedures have acquired layers of ritual meaning. The Ithakan perform them as liturgy and to the letter, in the settled conviction that the health of the island depends on it; that conviction does not establish what the teachers intended.
 
 ## The Answering
 
@@ -192,7 +192,7 @@ The unit is the household, a line that runs through the mother. Membership is th
 
 ## What the Tending Hides
 
-The Kaliharans' blind spot is the exactness itself. A people who hold that the balance has lasted ten thousand years because the practice was never altered find the practice failing, and have only the practice to answer with. Thoughtful Kaliharans dispute when the old way has demonstrably failed, and whether the question is answered by the custodians who convene the councils or by the people who live beside the works that no longer answer.
+Kaliharans dispute when the old way has demonstrably failed, and whether that question is answered by the custodians who convene the councils or by the people who live beside the works that no longer answer. They hold that the balance has lasted eighty centuries because the practice was never altered, and now the practice is failing and they have only the practice to answer with.
 
 The works are failing, and the Keeper of the Failing Works keeps the count of the white ones at Kuomethei. A household that is not answered on its terrace learns of it from its own account and not from its custodian. The habit of not explaining, which keeps the interior closed to the world, has reached the people it was meant to protect.
 

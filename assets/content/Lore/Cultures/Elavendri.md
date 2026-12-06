@@ -193,7 +193,7 @@ Membership is by blood proved before the Colleges, by marriage, by fosterage and
 
 ## What the House Does Not Say
 
-The Élavendri's blind spot is descent. A claim to the old blood is the currency of the first rank, and it is maintained gracefully whether or not it is true. Thoughtful Élavendri dispute whether the Colleges' proofs are a courtesy or a fraud, and whether a kingdom whose crown rests on the old blood can afford to ask.
+The Colleges prove the old blood of every house of the first rank, and a claim to that blood is maintained gracefully whether or not it is true, because it is the currency of the rank. Élavendri dispute whether the Colleges' proofs are a courtesy or a fraud, and whether a kingdom whose crown rests on the old blood can afford to ask.
 
 The sin is the welcome. The crown's cordiality to the Order is warm and sincere, the [University of Péravel]{.name data-type="affiliation"} dominates the capital, and the Order has taken artifacts out of the sacred sites for as long as it has been permitted into the kingdom. The Áelendan count the permission, and not any single theft, as the offense. The crown profits from an institution that is robbing its own ancestor-people, and the guides it provides are excellent, courteous and do not lead the Order anywhere that matters. The Colleges teach it to every student in [[lore-harproomqs|the Questions of the Harp-Room]]: [The crown's guides are excellent. They show/the guest all he can bear to know.]{.verse} Everyone concerned understands the arrangement, and the Élavendri call it diplomacy.
 

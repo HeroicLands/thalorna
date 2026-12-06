@@ -251,7 +251,7 @@ Defense is the janpoda's own militia, raised from its villages at need, with Sen
 
 ## What the Order Does Not See
 
-The Vedyari's blind spot is the person the order has no seat for. The teaching holds that a station is a road out of itself, in the next life. The Outcaste, the one born outside the order, has no station to practice and no road to walk. Thoughtful Vedyari dispute whether a teaching that makes every duty a road can leave the born-outside's duty without one.
+The Outcaste, the one born outside the order, has no seat in it, no station to practice and no road to walk. The teaching holds that a station is a road out of itself, in the next life, and Vedyari dispute whether a teaching that makes every duty a road can leave the born-outside's duty without one.
 
 The sin is the unburned dead. A king at the ford of [[place-olurtaran|Olurtaran]] forbade the pyre for the villages that came down to be heard, and the ground stands cursed to this day. The orthodox temples did not light it afterward. When the Agmi-pantra's founder spent a season burning the ford, the temples held that the unburned dead were Kalavrata's affair, and the cities put his priests out. Some centuries later the kings of [[lore-hundredcrwn|the Hundred Crowns]] forbade the sect to touch [[place-gajastal|Gajastal]], and three capitals banned its priests for going anyway. The ground is a recurrence still, and the villages along its foot have built its bones into well-heads and walls. A people whose whole rite is to see the dead off within the day left a field of dead standing in the doorway for centuries, and the orthodox account is that it was never theirs to light.
 
