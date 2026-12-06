@@ -25,9 +25,9 @@ data:
           Brings a case to the court with a witness and waits to be heard.
     offices:
       Law-Reciter: >-
-        Held by [[being-vlgthrnlwrctr|Vilgthrun Lawreciter]], who recites the law at the court.
+        Recites the law at the court.
       Itinerant Judge: >-
-        Holds standing from the court, as [[being-vrldrvonhnd|Vraldorv One-Hand]] does in the songs, to give rulings with authority across clan boundaries.
+        Holds standing from the court, as Vraldorv One-Hand does in the songs, to give rulings with authority across clan boundaries.
   seat: logthul
   population: {actual: null}
   territorial_population: {actual: 600}

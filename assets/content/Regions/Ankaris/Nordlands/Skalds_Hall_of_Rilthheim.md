@@ -29,7 +29,7 @@ data:
           A skald or loremaster the Hall has taken in, who may read in its archives. A member the Hall counts among its finest may also speak with its authority.
     offices:
       Keeper of the Archive: >-
-        Held by [[being-thrlvyrlngbnch|Thrulvira Longbench]]. Holds the key to the archive vault, opens it to the Hall's own and for a dispute raised before the assembly, and speaks with the Hall's authority.
+        Holds the key to the archive vault, opens it to the Hall's own and for a dispute raised before the assembly, and speaks with the Hall's authority.
   seat: rilthheim
   population: {actual: null}
   territorial_population: {actual: 350}

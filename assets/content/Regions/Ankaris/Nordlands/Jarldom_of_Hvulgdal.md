@@ -25,9 +25,9 @@ data:
           Works the dale's fields and takes a quarrel over seed-corn or a share of the threshing to the steward of harvests.
     offices:
       Jarl: >-
-        Held by [[being-hlaskynda|Hlaskinda]], the jarl of Hvulgdal, a ruler known for her wisdom.
+        Rules the dale of Hvulgdal.
       Steward of Harvests: >-
-        Held by [[being-flrnrvsdkpr|Flirnorv Seedkeeper]]. Manages, on the jarl's authority, when the fields are sown, what is stored against the winter and what goes to market, and hears a quarrel over seed-corn or a share of the threshing before it reaches the jarl.
+        Manages, on the jarl's authority, when the fields are sown, what is stored against the winter and what goes to market, and hears a quarrel over seed-corn or a share of the threshing before it reaches the jarl.
   seat: hvulgdal
   population: {actual: 400}
   territorial_population: {actual: 400}
