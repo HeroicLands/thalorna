@@ -378,44 +378,44 @@ sohl:
 
 # Dossier {#dossier}
 
-Ághrazur was born in a Bizarian trading family that was more interested in commerce than he was in the family business. At sixteen, instead of accepting a position in his father's company, he took his military training into the field and joined a private military company that defended merchant convoys across the [[place-byzariargn|Bizaria Region]] crossroads. The Black Serpent Company was not prestigious, but they were effective, and for eight years Ághrazur worked himself into a senior position through competence and a willingness to do the work others considered beneath them.
+Ághrazur was born into a Bizarian trading family and never wanted its counting-house. At sixteen, instead of taking a position in his father's company, he joined the Black Serpent Company, a private military company that guarded merchant convoys through the crossroads of the [[place-byzariargn|Bizaria Region]]. The company had no great name, but it brought its convoys through, and in eight years Ághrazur rose to a senior post by doing well the work others thought beneath them.
 
-At twenty-four, the Black Serpent Company disbanded after a disastrous campaign against bandits who had political protection. Ághrazur was left without a command structure and with a serpent tattoo that marked him as military personnel. He has since worked as an independent caravan escort, hiring himself out to merchants moving goods across the Bizarian territories and toward the western realms. The work is variable: sometimes it is routine protection from casual bandits, sometimes it is complex work involving military-grade combat, sometimes it is simply being an enormous armed presence that discourages most casual violence.
+When he was twenty-four, the Black Serpent Company disbanded after a disastrous campaign against bandits who had political protection. Ághrazur was left with no company and a serpent tattoo that marks him as a soldier wherever he goes. He has since hired himself out as a caravan escort to merchants moving goods across the Bizarian territories and toward the western realms. Most contracts ask him to walk beside a wagon and look too large to rob; a few end in a fight against men trained as soldiers.
 
-Now at twenty-nine years old, Ághrazur has established a reputation as reliable but expensive security. He has saved enough money to consider retirement within a decade, though the prospect of settled civilian life deeply unsettles him. He is highly competent at his work, personally isolated, and quietly haunted by the company dissolution—specifically, by the knowledge that the military leadership was corrupted by political pressure and abandoned soldiers in the field.
+Now twenty-nine, Ághrazur is known as reliable and expensive. He has saved enough to think of retiring within a decade, and the thought of a settled civilian life unsettles him more than the roads do. He keeps to himself, and the end of his company stays with him: its commanders gave way to political pressure and abandoned their soldiers in the field.
 
 ## Psyche
 
 ### Personality
 
-Ághrazur is quiet in the manner of a man who learned early that his size makes language unnecessary. He observes before acting, thinks before speaking, and is patient with people who are trying to communicate. When he does speak, his words carry weight because they are infrequent. He has a dry, understated appreciation for absurdity and occasionally surprises people with observations of unusual insight.
+Ághrazur is quiet, a man whose size has long done his talking for him. He watches before he acts and is patient with anyone struggling to explain themselves. His humor is dry and rare, and an employer's account of his own cargo is its favorite target.
 
 ### Motivation
 
-Ághrazur wants personal autonomy more than anything else. After serving under command structures that were compromised and corrupted, he has no interest in institutional loyalty. His motivation is excellence at his work and financial independence—the security of knowing that he will never need to compromise his judgment to survive. His secondary motivation, which he acknowledges rarely, is the desire to save soldiers from the kind of betrayal he experienced during the Black Serpent dissolution.
+Ághrazur wants to answer to nobody. The commanders who spent his company under political orders taught him that institutional loyalty is a debt only the soldier pays, and he means to have enough money that he never again has to follow an order he judges wrong. He admits his second want less readily: to keep other soldiers from being betrayed as the Black Serpents were.
 
 ### Strengths
 
-His combat ability is outstanding, honed through years of actual field experience rather than training ground posturing. He thinks ahead and can assess threat quickly and accurately. He is difficult to intimidate and maintains composure under extreme pressure.
+He learned to fight in eight years of convoy work with the company and five on his own since, and he reads a threat quickly and correctly. He is hard to intimidate and keeps his head under pressure.
 
 ## Social
 
-Ághrazur operates in the liminal space between military structures and civilian commerce. He is respected by soldiers and merchants both, but belongs fully to neither world. His Bizarian origin is evident but not particularly important to him. He keeps no fixed home: his home is the [[place-byzariargn|Bizaria Region]] at large, wherever the caravan roads take him, and the Game Master places him where the campaign needs him.
+Soldiers and merchants both respect Ághrazur, and he belongs fully to neither. His Bizarian origin shows and matters little to him. He keeps no fixed home: his home is the [[place-byzariargn|Bizaria Region]] at large, wherever the caravan roads take him, and the Game Master places him where the campaign needs him.
 
 ## Companions
 
 ### Patrons
 
-**Master Merchant [Storon Kantakouzenios]{.name data-type="being/npc"}**—A wealthy merchant who has retained Ághrazur for significant operations over the past five years. Storon recognizes Ághrazur's value and pays generously, but more importantly, he does not attempt to dictate every step or demand unnecessary risks. Their relationship is purely one of business, but Storon has begun suggesting that Ághrazur consider permanent employment with his merchant house—a position that would provide wealth and security beyond what freelance work offers.
+**Master Merchant [Storon Kantakouzenios]{.name data-type="being/npc"}**—A wealthy merchant who has hired Ághrazur for his larger shipments over the past five years. Storon pays generously and, which Ághrazur values more, does not dictate every step or ask for needless risks. Their dealings are business only, but Storon has begun suggesting that Ághrazur take permanent employment with his merchant house, with wealth and security that freelance work does not offer.
 
 ### Enemies
 
-[Nikómarzan Varakazur]{.name data-type="being/npc"}—The military officer who commanded the operational decisions that led to the Black Serpent Company's dissolution. Nikómarzan was acting under political pressure but knew what the orders would cost. He sacrificed soldiers he commanded to satisfy higher authorities. Ághrazur has heard rumors that Nikómarzan was promoted for his "effective command" of a difficult situation. The knowledge that political corruption was rewarded rather than punished drives Ághrazur's deepest resentment.
+[Nikómarzan Varakazur]{.name data-type="being/npc"}—The military officer whose orders broke the Black Serpent Company. Nikómarzan acted under political pressure and knew what the orders would cost; he sacrificed soldiers he commanded to satisfy higher authorities. Ághrazur has heard rumors that Nikómarzan was promoted for his "effective command" of a difficult situation, and that promotion is what he cannot forgive.
 
 ## Plot Hooks
 
 Sealed Crates at Double Rates
-: Master Merchant Storon Kantakouzenios hires Ághrazur at twice his usual rate to escort a caravan of sealed crates that nobody may open. Bandits then strike with exact knowledge of the route and the day, and Ághrazur must decide whether to keep guarding a cargo he cannot inspect.
+: Master Merchant Storon Kantakouzenios hires Ághrazur at twice his usual rate to escort a caravan of sealed crates that nobody may open. Bandits then strike with exact knowledge of the route and the day. Somebody sold that route, and Ághrazur wants to know who before the next stage, while the contract still forbids him to look inside the crates.
 
 The Lieutenant Who Was Reported Dead
 : An injured man staggers into a caravan camp and proves to be [[being-mazhreliongh|Mazhrelion Ghotidek]], Ághrazur's lieutenant, reported killed five years ago. He says the official report is false and asks Ághrazur to help him carry his evidence against Nikómarzan Varakazur to a public hearing, at the risk of both their lives.
@@ -425,7 +425,7 @@ A Place in the House
 
 :::secret {title="Further hooks"}
 What Kantakouzenios Moves
-: The sealed crates Kantakouzenios has Ághrazur guard hold restricted military supplies bound for a political faction, and the bandits are soldiers sent to seize them. Ághrazur must choose between his respect for his best patron and his hatred of military corruption.
+: The sealed crates Kantakouzenios has Ághrazur guard hold restricted military supplies bound for a political faction, and the bandits are soldiers sent to seize them. The patron Ághrazur respects most is arming the kind of men who ruined his company.
 
 The Report Mazhrelion Carries
 : The Black Serpent soldiers listed as killed in action were executed on command to cover the political corruption behind the disaster. Mazhrelion holds evidence of it, and his life is in danger for it.

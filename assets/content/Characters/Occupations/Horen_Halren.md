@@ -422,7 +422,7 @@ Strong, experienced in close fighting, disciplined.
 
 ## Social
 
-Horen holds the crown's serjeanty at Liranel, and his name stays on the roll of the Lirve levy, which can call him back to the shore.
+Horen holds the crown's serjeanty at Liranel, and his name stays on the roll of the Lirve levy, which can call him back to the shore. Among the yeomen he musters is [[being-ermynvldrn|Ermin Véldarin]], a child of the road whom he took on and sets to the watches that need patience.
 
 ## Companions
 
