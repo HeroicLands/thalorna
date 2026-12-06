@@ -29,22 +29,38 @@ data:
         description: >-
           A noble, the rank of one born or married into a titled house. Estate-rulers, ladies of the court and the hereditary governors of a selat are all Zabu, and the standing descends with the house.
     offices:
-      Halzi'a: >-
-        Halzi'a, governing a selat with armies, taxes and courts of his own. Held by a Zabu.
-      Legha'lutu: >-
-        Ruler of an estate—manor, fields and village—answerable to the Halzi'a. Held by a Zabu.
-      Zabet'lutu: >-
-        Mistress of an estate, holding the same authority in her own right. Held by a Zabu.
-      Zabet: >-
-        Lady of the court, whose standing comes from position rather than from land. Held by a Zabu.
-      Zemelu: >-
-        Companion of the Gar-Au: a title of royal favor and access rather than territorial authority. Held by a Zabu.
-      Overseer of Scribes: >-
-        Head of a bureau of the administration, commanding the lettered men who actually govern. Held by a Zelar.
-      Halzi'a's Steward: >-
-        Administrator of the selat's revenue, its granaries and its corvée. Held by a Zabu.
-      Canal-Warden: >-
-        Keeper of the irrigation works on which the selat's harvest—and its tax—depends. Held by a Zabu.
+      Halzi'a:
+        description: >-
+          Halzi'a, governing a selat with armies, taxes and courts of his own. Held by a Zabu.
+        heldBy: 3
+      Legha'lutu:
+        description: >-
+          Ruler of an estate—manor, fields and village—answerable to the Halzi'a. Held by a Zabu.
+        heldBy: 3
+      Zabet'lutu:
+        description: >-
+          Mistress of an estate, holding the same authority in her own right. Held by a Zabu.
+        heldBy: 3
+      Zabet:
+        description: >-
+          Lady of the court, whose standing comes from position rather than from land. Held by a Zabu.
+        heldBy: 3
+      Zemelu:
+        description: >-
+          Companion of the Gar-Au: a title of royal favor and access rather than territorial authority. Held by a Zabu.
+        heldBy: 3
+      Overseer of Scribes:
+        description: >-
+          Head of a bureau of the administration, commanding the lettered men who actually govern. Held by a Zelar.
+        heldBy: 2
+      Halzi'a's Steward:
+        description: >-
+          Administrator of the selat's revenue, its granaries and its corvée. Held by a Zabu.
+        heldBy: 3
+      Canal-Warden:
+        description: >-
+          Keeper of the irrigation works on which the selat's harvest—and its tax—depends. Held by a Zabu.
+        heldBy: 3
   seat: iqeru
   population: {actual: 440000}
   territorial_population: {actual: 440000}

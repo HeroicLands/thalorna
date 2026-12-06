@@ -29,10 +29,14 @@ data:
         description: >-
           The head of a camp, chosen by its households, who speaks for the camp among the tribe's elders and at the Council of the Hills.
     offices:
-      Keeper of the Cisterns: >-
-        Held by an Elder for one year, by turn among the camps of the ridge. Holds the cisterns of the ruined forts on Qalirel's pass road and sells their water to the caravans at the council's price.
-      Teller of the Winter Fire: >-
-        Held by one Of the Qazishuni in each camp, named by its elder. Keeps the tellings of the tribe and gives them at the fire on winter nights, word for word as they were given before.
+      Keeper of the Cisterns:
+        description: >-
+          Held by an Elder for one year, by turn among the camps of the ridge. Holds the cisterns of the ruined forts on Qalirel's pass road and sells their water to the caravans at the council's price.
+        heldBy: 2
+      Teller of the Winter Fire:
+        description: >-
+          Held by one Of the Qazishuni in each camp, named by its elder. Keeps the tellings of the tribe and gives them at the fire on winter nights, word for word as they were given before.
+        heldBy: 1
   seat: ralumar
   population: {actual: 110000}
   economy: []

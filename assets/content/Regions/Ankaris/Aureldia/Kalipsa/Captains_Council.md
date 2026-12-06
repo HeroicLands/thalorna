@@ -29,8 +29,10 @@ data:
         description: >-
           A Councilor who has served a term as Harbormaster, who speaks first after the Harbormaster on every question and keeps that precedence for life.
     offices:
-      Harbormaster: >-
-        Held by a Councilor, elected by the Council's voices at the spring sitting for a single three-year term, and barred from the next. Calls and keeps the sittings, certifies the spring census, and holds the harbor, the forts, the customs and the navy between sittings.
+      Harbormaster:
+        description: >-
+          Held by a Councilor, elected by the Council's voices at the spring sitting for a single three-year term, and barred from the next. Calls and keeps the sittings, certifies the spring census, and holds the harbor, the forts, the customs and the navy between sittings.
+        heldBy: 1
   seat: calypsacity
   population: {actual: null}
   economy: []

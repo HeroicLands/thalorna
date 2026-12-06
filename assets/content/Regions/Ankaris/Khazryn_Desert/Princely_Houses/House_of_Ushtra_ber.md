@@ -33,14 +33,22 @@ data:
         description: >-
           A senior kinsman whose counsel binds the prince in practice if not in form, and who goes with the prince to the Council.
     offices:
-      Prince of Ushtra-ber: >-
-        Held by a Kinsman of the House. Rules the city and its valley, hears every petition in person, and sits at the Council of the Princes.
-      Keeper of the Tablets: >-
-        Held by a Delkoshekh Of the Court. Reads each petition aloud before the petitioner may speak, presses the prince's decision in clay, and keeps the court's archive of ritual and legal practice.
-      Watchman of the Upper Terraces: >-
-        Held by one Of the Court. Keeps the watch on the heights in a warm summer, and sounds the horn that sends the valley to its roofs when the stream rises.
-      Captain of the Household Guard: >-
-        Held by a Kinsman of the House. Commands the fifty men of the guard.
+      Prince of Ushtra-ber:
+        description: >-
+          Held by a Kinsman of the House. Rules the city and its valley, hears every petition in person, and sits at the Council of the Princes.
+        heldBy: 2
+      Keeper of the Tablets:
+        description: >-
+          Held by a Delkoshekh Of the Court. Reads each petition aloud before the petitioner may speak, presses the prince's decision in clay, and keeps the court's archive of ritual and legal practice.
+        heldBy: 1
+      Watchman of the Upper Terraces:
+        description: >-
+          Held by one Of the Court. Keeps the watch on the heights in a warm summer, and sounds the horn that sends the valley to its roofs when the stream rises.
+        heldBy: 1
+      Captain of the Household Guard:
+        description: >-
+          Held by a Kinsman of the House. Commands the fifty men of the guard.
+        heldBy: 2
   seat: ushtraber
   population: {actual: 700}
   economy: []

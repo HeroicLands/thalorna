@@ -37,12 +37,18 @@ data:
         description: >-
           Holds Zijai by the Emperor's patent, with his own army, justice and taxes.
     offices:
-      Dauzhwo: >-
-        Great Lord of Zijai, who holds the mountain by the Emperor's patent with his own army, justice and taxes, and rules it from Kowu. Held by a Dauzhwo.
-      Keeper of the Court Treasury: >-
-        The charge of the Weiju, who keep the strongroom of the Dawn Court at Tsaimu and the roll of what is paid into it. Held by a Retainer.
-      Heir: >-
-        The Dauzhwo's named successor, who climbs the mountain for him when he cannot. Held by a Subject of the Dauzhwo's household.
+      Dauzhwo:
+        description: >-
+          Great Lord of Zijai, who holds the mountain by the Emperor's patent with his own army, justice and taxes, and rules it from Kowu. Held by a Dauzhwo.
+        heldBy: 4
+      Keeper of the Court Treasury:
+        description: >-
+          The charge of the Weiju, who keep the strongroom of the Dawn Court at Tsaimu and the roll of what is paid into it. Held by a Retainer.
+        heldBy: 2
+      Heir:
+        description: >-
+          The Dauzhwo's named successor, who climbs the mountain for him when he cannot. Held by a Subject of the Dauzhwo's household.
+        heldBy: 1
   seat: kowu
   population: {actual: 42000}
   territorial_population: {actual: 42000}

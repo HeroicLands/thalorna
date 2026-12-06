@@ -29,12 +29,18 @@ data:
         description: >-
           One of the five representatives each city-state sends to the Council, named by the council of his own city and voting as it instructs.
     offices:
-      Arch-Consul: >-
-        Held by a Councilor of the city whose year it is. Presides over the Council for one year, holds the Confederation's seal, receives envoys, signs the Council's acts, casts the deciding head in a tied count and sets the order in which business is read.
-      Clerk of the Council: >-
-        Held by an Officer of the Council. Keeps the Council's rolls and its acts, reads each measure aloud before the count, and explains the Council's forms to those who must appear before it.
-      Reckoner of the Weight: >-
-        Held by an Officer of the Council, seconded from the Merazuni by the Kubasum. Reads each city's weight from the Merazuni's register at the opening of a session and declares the weight of every count.
+      Arch-Consul:
+        description: >-
+          Held by a Councilor of the city whose year it is. Presides over the Council for one year, holds the Confederation's seal, receives envoys, signs the Council's acts, casts the deciding head in a tied count and sets the order in which business is read.
+        heldBy: 2
+      Clerk of the Council:
+        description: >-
+          Held by an Officer of the Council. Keeps the Council's rolls and its acts, reads each measure aloud before the count, and explains the Council's forms to those who must appear before it.
+        heldBy: 1
+      Reckoner of the Weight:
+        description: >-
+          Held by an Officer of the Council, seconded from the Merazuni by the Kubasum. Reads each city's weight from the Merazuni's register at the opening of a session and declares the weight of every count.
+        heldBy: 1
   seat: besikar2
   population: {actual: null}
   economy: []

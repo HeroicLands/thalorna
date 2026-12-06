@@ -33,8 +33,10 @@ data:
         description: >-
           The Veiled Mother, Queen and High Priestess of Bethua.
     offices:
-      Metrissa: >-
-        The sovereign, whose word is the law of the realm and whose household the court is. Held at the rank of Metrissa.
+      Metrissa:
+        description: >-
+          The sovereign, whose word is the law of the realm and whose household the court is. Held at the rank of Metrissa.
+        heldBy: 3
       Archivist: >-
         Keeps the genealogies on which every House's standing rests.
   seat: bethura

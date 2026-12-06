@@ -37,8 +37,10 @@ data:
         description: >-
           Long practiced, teaching initiates and sitting on the council, where their word carries the greater weight in what the younger Spirit-Speakers dispute.
     offices:
-      Guardian of an Old Heto: >-
-        Warden of one ruin of the stone-builders and of who may enter it; held by a different Spirit-Speaker for each, and by no outsider ever.
+      Guardian of an Old Heto:
+        description: >-
+          Warden of one ruin of the stone-builders and of who may enter it; held by a different Spirit-Speaker for each, and by no outsider ever.
+        heldBy: 3
       Zherami Nyende: >-
         Spirit-Speaker of the eagle, who carries word between the living clan and the dead who built in stone.
       Griot of the Ngonzi: >-

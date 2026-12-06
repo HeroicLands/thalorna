@@ -38,26 +38,46 @@ data:
         description: >-
           Senior of a lineage, whose memory of custom and precedent settles what the young dispute.
     offices:
-      Speaker of the Council: >-
-        Presiding officer of the common council, keeper of its peace and of the order of speaking. Held by an Elder.
-      Chieftain: >-
-        Head of a clan or tribe, holding by descent and consent together. Held by an Elder of the clan's leading lineage.
-      Lawkeeper: >-
-        Keeper of the customs the tribes hold in common, and arbiter where two tribes' customs differ. Held by an Elder.
-      Host-Caller: >-
-        Summoner of the common muster when a threat concerns every tribe. Held by an Elder who holds a chieftainship.
-      Truce-Warden: >-
-        Holder of the peace at the council and at the seasonal markets, empowered to enforce it. Held by an Elder.
-      Water-Warden: >-
-        Keeper of the wells, springs or pastures the tribes share, and of the order in which they are used. Held by a Householder.
-      Guide: >-
-        Holder of the routes—their water, their seasons and their dangers—and hired at a price accordingly. Held by a Kinsman.
-      Envoy: >-
-        Sent to treat with a settled power, and protected by custom while he carries the word. Held by an Elder.
-      Keeper of the Feud: >-
-        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by an Elder.
-      Delegate: >-
-        Sent by a tribe to the common council, empowered to argue and not to bind. Held by an Elder.
+      Speaker of the Council:
+        description: >-
+          Presiding officer of the common council, keeper of its peace and of the order of speaking. Held by an Elder.
+        heldBy: 5
+      Chieftain:
+        description: >-
+          Head of a clan or tribe, holding by descent and consent together. Held by an Elder of the clan's leading lineage.
+        heldBy: 5
+      Lawkeeper:
+        description: >-
+          Keeper of the customs the tribes hold in common, and arbiter where two tribes' customs differ. Held by an Elder.
+        heldBy: 5
+      Host-Caller:
+        description: >-
+          Summoner of the common muster when a threat concerns every tribe. Held by an Elder who holds a chieftainship.
+        heldBy: 5
+      Truce-Warden:
+        description: >-
+          Holder of the peace at the council and at the seasonal markets, empowered to enforce it. Held by an Elder.
+        heldBy: 5
+      Water-Warden:
+        description: >-
+          Keeper of the wells, springs or pastures the tribes share, and of the order in which they are used. Held by a Householder.
+        heldBy: 4
+      Guide:
+        description: >-
+          Holder of the routes—their water, their seasons and their dangers—and hired at a price accordingly. Held by a Kinsman.
+        heldBy: 3
+      Envoy:
+        description: >-
+          Sent to treat with a settled power, and protected by custom while he carries the word. Held by an Elder.
+        heldBy: 5
+      Keeper of the Feud:
+        description: >-
+          Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by an Elder.
+        heldBy: 5
+      Delegate:
+        description: >-
+          Sent by a tribe to the common council, empowered to argue and not to bind. Held by an Elder.
+        heldBy: 5
   seat: ghavulavad
   population: {actual: 1000000}
   territorial_population: {actual: 1000000}

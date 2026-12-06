@@ -29,10 +29,14 @@ data:
         description: >-
           Born of House Lédravren or married into it, its cadet branches included, and so a prince or princess of the blood of the realm.
     offices:
-      Head of House Lédravren: >-
-        Held by one Of the Blood, the reigning king. Heads the house and every branch of it, consents to the marriages of the blood, and holds the house's own lands with the crown's.
-      Head of the Gefavel Branch: >-
-        Held by one Of the Blood, of the line of the house's younger son who founded the branch. Holds Gefavel and its castle, heads the branch under the head of the house, and sits for it in the Council of Peers.
+      Head of House Lédravren:
+        description: >-
+          Held by one Of the Blood, the reigning king. Heads the house and every branch of it, consents to the marriages of the blood, and holds the house's own lands with the crown's.
+        heldBy: 2
+      Head of the Gefavel Branch:
+        description: >-
+          Held by one Of the Blood, of the line of the house's younger son who founded the branch. Holds Gefavel and its castle, heads the branch under the head of the house, and sits for it in the Council of Peers.
+        heldBy: 2
   seat: jalnazdal
   population: {actual: null}
   economy: []

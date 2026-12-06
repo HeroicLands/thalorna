@@ -34,24 +34,42 @@ data:
         description: >-
           A professed Severer, who may pronounce the sentence of the order and is answerable for it to the First Severer.
     offices:
-      First Severer: >-
-        Holds the order and its law, and brings to the Q'emul Tq'an every case that touches more than one city. Held by a Shaq'al'ob.
-      Speaker of the Sentence: >-
-        Pronounces the Blood-Denied sentence, and keeps the roll of those under it. Held by a Shaq'al'ob.
-      Inspector of the Chambers: >-
-        Brings the Witnesses from two other branches to each inspection of the Sealed Chambers, and records that the seals were whole. Held by a Shaq'al'ob.
-      Examiner of Ledgers: >-
-        Inspects the Blood-Workers' field ledgers on their return, and every working spoken on a day the tables could not vouch for. Held by a Shaq'al'ob.
-      Examiner of Foreigners: >-
-        Questions every foreigner known to work, and decides whether what he does is a working at all. Held by a Shaq'al'ob.
-      Keeper of the Burned: >-
-        Keeps the list of every codex the order has burned and why, and nothing of what the codex said. Held by a Shaq'al'ob.
-      Warden of the Severed: >-
-        Holds those of the order's own who are under sentence until the sentence is carried out. Held by a Shaq'al'ob.
-      Inspector: >-
-        Examines a disputed working: establishes its day, checks the day against the tables, and finds whether anything was worked. Held by a Hearer or a Shaq'al'ob.
-      Severer of the City: >-
-        Holds the order in one city, and sits beside its Presiding Ch'alish Tq'an whenever a closed-day working is tried. Held by a Shaq'al'ob.
+      First Severer:
+        description: >-
+          Holds the order and its law, and brings to the Q'emul Tq'an every case that touches more than one city. Held by a Shaq'al'ob.
+        heldBy: 3
+      Speaker of the Sentence:
+        description: >-
+          Pronounces the Blood-Denied sentence, and keeps the roll of those under it. Held by a Shaq'al'ob.
+        heldBy: 3
+      Inspector of the Chambers:
+        description: >-
+          Brings the Witnesses from two other branches to each inspection of the Sealed Chambers, and records that the seals were whole. Held by a Shaq'al'ob.
+        heldBy: 3
+      Examiner of Ledgers:
+        description: >-
+          Inspects the Blood-Workers' field ledgers on their return, and every working spoken on a day the tables could not vouch for. Held by a Shaq'al'ob.
+        heldBy: 3
+      Examiner of Foreigners:
+        description: >-
+          Questions every foreigner known to work, and decides whether what he does is a working at all. Held by a Shaq'al'ob.
+        heldBy: 3
+      Keeper of the Burned:
+        description: >-
+          Keeps the list of every codex the order has burned and why, and nothing of what the codex said. Held by a Shaq'al'ob.
+        heldBy: 3
+      Warden of the Severed:
+        description: >-
+          Holds those of the order's own who are under sentence until the sentence is carried out. Held by a Shaq'al'ob.
+        heldBy: 3
+      Inspector:
+        description: >-
+          Examines a disputed working: establishes its day, checks the day against the tables, and finds whether anything was worked. Held by a Hearer or a Shaq'al'ob.
+        heldBy: 2
+      Severer of the City:
+        description: >-
+          Holds the order in one city, and sits beside its Presiding Ch'alish Tq'an whenever a closed-day working is tried. Held by a Shaq'al'ob.
+        heldBy: 3
   seat: null
   range: [kankul2, ishtalhun]
   population: {actual: null}

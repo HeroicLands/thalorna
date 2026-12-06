@@ -40,16 +40,26 @@ data:
         description: >-
           Senior of a lineage and one of those who run the village, whose word on the water weighs more than the chieftain's.
     offices:
-      Chieftain: >-
-        Head of the tribe by descent and consent together; the elders run the village more than the chieftain does, and the chieftain's work is the tribe's standing among the clans. Held by an Elder.
-      Keeper of the Spring: >-
-        The elder who allots the water in a dry season, herd by herd and clan by clan, and closes it to anyone who sheds blood at it. Held by an Elder.
-      Warden of the Trading Ground: >-
-        Keeper of the peace and the fair price on the ground beside the spring, where savannah herders, Sengala traders and foreign travelers meet. Held by a Householder or an Elder.
-      Delegate: >-
-        Sent to the Great Lubemo, who may speak for the tribe and may bind it only with the elders' agreement. Held by an Elder.
-      Envoy: >-
-        Sent to treat with the clans and with settled powers, and protected by custom while carrying the word. Held by a Householder or an Elder.
+      Chieftain:
+        description: >-
+          Head of the tribe by descent and consent together; the elders run the village more than the chieftain does, and the chieftain's work is the tribe's standing among the clans. Held by an Elder.
+        heldBy: 5
+      Keeper of the Spring:
+        description: >-
+          The elder who allots the water in a dry season, herd by herd and clan by clan, and closes it to anyone who sheds blood at it. Held by an Elder.
+        heldBy: 5
+      Warden of the Trading Ground:
+        description: >-
+          Keeper of the peace and the fair price on the ground beside the spring, where savannah herders, Sengala traders and foreign travelers meet. Held by a Householder or an Elder.
+        heldBy: 4
+      Delegate:
+        description: >-
+          Sent to the Great Lubemo, who may speak for the tribe and may bind it only with the elders' agreement. Held by an Elder.
+        heldBy: 5
+      Envoy:
+        description: >-
+          Sent to treat with the clans and with settled powers, and protected by custom while carrying the word. Held by a Householder or an Elder.
+        heldBy: 4
   seat: ekundavlg
   population: {actual: 400}
   territorial_population: {actual: 400}

@@ -38,22 +38,38 @@ data:
         description: >-
           A reckoner: computes one count's share of a table, and has passed the examination of prediction once before the house.
     offices:
-      First of the Star House: >-
-        Signs the great tables before they leave K'ankul and answers for them to every Presiding Ch'alish Tq'an whose city keeps them. Held by a Ts'obanal.
-      Keeper of the Great Tables: >-
-        Holds the master tables from which every city's copy is made, and the list of corrections entered against them. Held by a Ts'obanal.
-      Keeper of Errors: >-
-        Holds the record of every failed prediction the house has made, with the reckoner's name beside it; the house regards it as its most valuable book. Held by a Ts'obanal.
-      Master of the Cords: >-
-        Has each city's tables knotted into k'otsel cord and handed to the Speaking Road, and keeps the record of which cord went to which city on which day. Held by a Ts'obanal.
-      Examiner of Predictions: >-
-        Sets each candidate's observations, holds the sealed prediction until the night it can be checked, and opens it before the house. Held by a Ts'obanal.
-      Warden of the Sighting Stones: >-
-        Keeps the house's monoliths and platforms true, and checks each against the record at every solstice. Held by a Ts'obanal.
-      Envoy to Kul'taq'an: >-
-        Lives at Ts'omal Ch'alish, carries the house's tables to the Q'emul Tq'an, and brings back the hierarchy's questions about them. Held by a Ts'obanal.
-      Table-Maker: >-
-        Joins the four counts into a finished table for a city, and answers by name for every day it opens. Held by a Ts'obanal.
+      First of the Star House:
+        description: >-
+          Signs the great tables before they leave K'ankul and answers for them to every Presiding Ch'alish Tq'an whose city keeps them. Held by a Ts'obanal.
+        heldBy: 4
+      Keeper of the Great Tables:
+        description: >-
+          Holds the master tables from which every city's copy is made, and the list of corrections entered against them. Held by a Ts'obanal.
+        heldBy: 4
+      Keeper of Errors:
+        description: >-
+          Holds the record of every failed prediction the house has made, with the reckoner's name beside it; the house regards it as its most valuable book. Held by a Ts'obanal.
+        heldBy: 4
+      Master of the Cords:
+        description: >-
+          Has each city's tables knotted into k'otsel cord and handed to the Speaking Road, and keeps the record of which cord went to which city on which day. Held by a Ts'obanal.
+        heldBy: 4
+      Examiner of Predictions:
+        description: >-
+          Sets each candidate's observations, holds the sealed prediction until the night it can be checked, and opens it before the house. Held by a Ts'obanal.
+        heldBy: 4
+      Warden of the Sighting Stones:
+        description: >-
+          Keeps the house's monoliths and platforms true, and checks each against the record at every solstice. Held by a Ts'obanal.
+        heldBy: 4
+      Envoy to Kul'taq'an:
+        description: >-
+          Lives at Ts'omal Ch'alish, carries the house's tables to the Q'emul Tq'an, and brings back the hierarchy's questions about them. Held by a Ts'obanal.
+        heldBy: 4
+      Table-Maker:
+        description: >-
+          Joins the four counts into a finished table for a city, and answers by name for every day it opens. Held by a Ts'obanal.
+        heldBy: 4
   seat: kankul2
   population: {actual: null}
   economy: []

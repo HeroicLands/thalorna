@@ -33,24 +33,42 @@ data:
         description: >-
           Ship-mistress: commands a war-galley or a squadron, and in the private and privateer service is commonly the owner of her own vessel.
     offices:
-      Warrant-Captain: >-
-        A Nauklera of the Purple, sailing under a commission of private war: she arms her vessel, takes enemy shipping as lawful prize and keeps the bulk of what she takes. Held by a Nauklera.
-      Keeper of the Purple Warrant: >-
-        Issuer and recorder of the letters under which a privateer sails, and the realm's deniability when one is disowned. Held by a Nauklera.
-      Sailing-Master: >-
-        Navigator and handler of a hull, answerable for her passage. Held by a Petty Officer.
-      Master of Ordnance: >-
-        Keeper of a ship's engines, shot and fire. Held by a Petty Officer.
-      Bosun: >-
-        Master of the working of the ship and of her people at their stations. Held by a Petty Officer.
-      Harbor-Mistress: >-
-        Warden of a naval haven, its stores, its slipways and its dues. Held by a Nauklera.
-      Prize-Court Assessor: >-
-        Judge of what a privateer took and whether the taking was lawful under the warrant. Held by a Nauklera.
-      Naukrátissa: >-
-        Sea-mistress: admiral of the fleet and the realm's chief naval commander, and a frequent stepping-stone to the highest circles of both councils. Held by a Nauklera.
-      Stratégissa: >-
-        Supreme command of the whole host, army and fleet alike, held as the Metrissa's lent authority. Held by a Nauklera.
+      Warrant-Captain:
+        description: >-
+          A Nauklera of the Purple, sailing under a commission of private war: she arms her vessel, takes enemy shipping as lawful prize and keeps the bulk of what she takes. Held by a Nauklera.
+        heldBy: 4
+      Keeper of the Purple Warrant:
+        description: >-
+          Issuer and recorder of the letters under which a privateer sails, and the realm's deniability when one is disowned. Held by a Nauklera.
+        heldBy: 4
+      Sailing-Master:
+        description: >-
+          Navigator and handler of a hull, answerable for her passage. Held by a Petty Officer.
+        heldBy: 3
+      Master of Ordnance:
+        description: >-
+          Keeper of a ship's engines, shot and fire. Held by a Petty Officer.
+        heldBy: 3
+      Bosun:
+        description: >-
+          Master of the working of the ship and of her people at their stations. Held by a Petty Officer.
+        heldBy: 3
+      Harbor-Mistress:
+        description: >-
+          Warden of a naval haven, its stores, its slipways and its dues. Held by a Nauklera.
+        heldBy: 4
+      Prize-Court Assessor:
+        description: >-
+          Judge of what a privateer took and whether the taking was lawful under the warrant. Held by a Nauklera.
+        heldBy: 4
+      Naukrátissa:
+        description: >-
+          Sea-mistress: admiral of the fleet and the realm's chief naval commander, and a frequent stepping-stone to the highest circles of both councils. Held by a Nauklera.
+        heldBy: 4
+      Stratégissa:
+        description: >-
+          Supreme command of the whole host, army and fleet alike, held as the Metrissa's lent authority. Held by a Nauklera.
+        heldBy: 4
   seat: null
   range: [bethura, vylarianse]
   population: {actual: null}

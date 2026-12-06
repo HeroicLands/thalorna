@@ -31,14 +31,22 @@ data:
     offices:
       Convenor of the Council: >-
         Held from outside the ranks by the High Shekhul of Ahurdaen at the Great Fire-Temple of Amradad. Calls the session, keeps its order and its peace, and rules on nothing. The Kingdom of Amradad underwrites the Council through the convenor, and its courtesy is the ground the Council meets on.
-      First of the Seven: >-
-        Held by a Seated Prince, by long custom the prince of the House of Shirvan. Speaks first at every session and on every question, and commands nothing by it.
-      Keeper of the Codes: >-
-        Held by an Attendant who is a Delkoshekh. Keeps the codes by which the Tellumi quarters of the four held cities govern their own affairs, and answers a Delkoshekh of a quarter who writes to ask what a code means.
-      Keeper of the Two Accounts: >-
-        Held by an Attendant who is a Delkoshekh. Keeps both Tellumi accounts of the coming down in the Council's hall, and gives both in one voice whenever either is asked for.
-      Envoy of the Council: >-
-        Held by an Attendant. Carries the Council's single position to a foreign court, and carries nothing else.
+      First of the Seven:
+        description: >-
+          Held by a Seated Prince, by long custom the prince of the House of Shirvan. Speaks first at every session and on every question, and commands nothing by it.
+        heldBy: 2
+      Keeper of the Codes:
+        description: >-
+          Held by an Attendant who is a Delkoshekh. Keeps the codes by which the Tellumi quarters of the four held cities govern their own affairs, and answers a Delkoshekh of a quarter who writes to ask what a code means.
+        heldBy: 1
+      Keeper of the Two Accounts:
+        description: >-
+          Held by an Attendant who is a Delkoshekh. Keeps both Tellumi accounts of the coming down in the Council's hall, and gives both in one voice whenever either is asked for.
+        heldBy: 1
+      Envoy of the Council:
+        description: >-
+          Held by an Attendant. Carries the Council's single position to a foreign court, and carries nothing else.
+        heldBy: 1
   seat: null
   range: [swoasisbelt]
   population: {actual: 80}

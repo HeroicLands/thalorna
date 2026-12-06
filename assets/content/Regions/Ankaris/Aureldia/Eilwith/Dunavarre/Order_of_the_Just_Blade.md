@@ -33,8 +33,10 @@ data:
         description: >-
           A commander of the Order, appointed by the Knight-Marshal to a company, a charge or a march, and answerable to him and through him to the Synod.
     offices:
-      Knight-Marshal: >-
-        Held by a Knight-Captain, chosen by the Knight-Captains for life. Keeps the commandery at Kelivren and the Order's roll, presides over the Royal Kelivren Tournament of Chivalry, and is appointed by the Synod Captain-General of the realm.
+      Knight-Marshal:
+        description: >-
+          Held by a Knight-Captain, chosen by the Knight-Captains for life. Keeps the commandery at Kelivren and the Order's roll, presides over the Royal Kelivren Tournament of Chivalry, and is appointed by the Synod Captain-General of the realm.
+        heldBy: 3
       Knight-Captain of the West: >-
         Appointed by the Knight-Marshal. Commands the war on the Seilvri from Kelivren, the road into Teilvari and the companies that ride west each summer.
       Chaplain of the Order: >-

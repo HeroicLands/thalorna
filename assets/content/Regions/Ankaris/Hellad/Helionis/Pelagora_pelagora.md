@@ -29,12 +29,24 @@ data:
         title: Citizen
         description: "A free citizen who votes in the assembly on war, trade and law and is expected to serve in the fleet or the militia. A citizen is not yet a member of the council."
     offices:
-      Strátimor: "Held by a Citizen, elected by the assembly without limit of terms. Commander of the forces of Pelagora by land and sea; neither he nor the arsir overrides the assembly."
-      Arsir: "Held by a Citizen, for a year. Presiding magistrate, who gives the year his name; he does not override the assembly."
-      Councilor: "Held by a Citizen, chosen by lot for one year and never twice. Member of the council that prepares the assembly's business."
-      Magistrate: "Held by a Citizen, elected or allotted for a year. Officer of the city-state's markets, walls, treasury or courts, audited at the end of the year."
-      Admiral: "Held by a Citizen. Flag officer of the fleet, which defends Helionite waters against incursions, rival powers and pirates."
-      Trierarch: "Held by a Citizen. Captain of a galley of the fleet, whose crew of citizens voted for the voyage they row."
+      Strátimor:
+        description: "Held by a Citizen, elected by the assembly without limit of terms. Commander of the forces of Pelagora by land and sea; neither he nor the arsir overrides the assembly."
+        heldBy: 4
+      Arsir:
+        description: "Held by a Citizen, for a year. Presiding magistrate, who gives the year his name; he does not override the assembly."
+        heldBy: 4
+      Councilor:
+        description: "Held by a Citizen, chosen by lot for one year and never twice. Member of the council that prepares the assembly's business."
+        heldBy: 4
+      Magistrate:
+        description: "Held by a Citizen, elected or allotted for a year. Officer of the city-state's markets, walls, treasury or courts, audited at the end of the year."
+        heldBy: 4
+      Admiral:
+        description: "Held by a Citizen. Flag officer of the fleet, which defends Helionite waters against incursions, rival powers and pirates."
+        heldBy: 4
+      Trierarch:
+        description: "Held by a Citizen. Captain of a galley of the fleet, whose crew of citizens voted for the voyage they row."
+        heldBy: 4
   seat: pelagora2
   population: {actual: 160000}
   territorial_population: {actual: 160000}

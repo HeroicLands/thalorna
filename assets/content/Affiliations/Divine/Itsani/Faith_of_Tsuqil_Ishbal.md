@@ -40,26 +40,46 @@ data:
         description: >-
           "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles and holds the calculations that predict when an age will end.
     offices:
-      Ch'alish Ish'bal: >-
-        Keeper of the death-walkers—head of the funerary branch in a temple complex, and the priest who answers to the city when a burial goes wrong. Held by a Ch'alishbal.
-      Keeper of the Codices: >-
-        Holds the funerary texts and tests every Ish'bal'ob on them by recitation, since a misspoken prayer can strand a soul. Held by a Ch'alishbal.
-      Speaker of the Trials: >-
-        Recites the chambers and deceptions of Ch'al Ts'umaq over the newly dead, naming each in the order the soul will meet it. Held by a Ch'alishbal.
-      Master of the Descent: >-
-        Keeps the descending stair and the pool chamber beneath it, and rules who may go down and on which night. Held by a Ch'alishbal.
-      Warden of the Threshold: >-
-        Watches for souls that have come back out—the office the priesthood created after Pik'ul Ts'umaq's fall, and the one it least likes to discuss. Held by a Ch'alishbal.
-      Ch'alish Pik'ob: >-
-        Keeper of the owls—head of the contemplative branch, who teaches the theology of dissolution and answers for its philosophers. Held by a Ch'alishbal.
-      Keeper of the Sacred Groves: >-
-        Maintains the Shik'tel K'anal, where decay is permitted to proceed without interference, and records what the forest takes. Held by a Ch'alishbal.
-      Master of the Platforms: >-
-        Oversees sky burial where it is practiced: the exposure of bodies, the reading of the birds, and the gathering of the bared bone. Held by a Ch'alishbal.
-      Ch'alish: >-
-        "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
-      Presiding Ch'alish Tq'an: >-
-        The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
+      Ch'alish Ish'bal:
+        description: >-
+          Keeper of the death-walkers—head of the funerary branch in a temple complex, and the priest who answers to the city when a burial goes wrong. Held by a Ch'alishbal.
+        heldBy: 3
+      Keeper of the Codices:
+        description: >-
+          Holds the funerary texts and tests every Ish'bal'ob on them by recitation, since a misspoken prayer can strand a soul. Held by a Ch'alishbal.
+        heldBy: 3
+      Speaker of the Trials:
+        description: >-
+          Recites the chambers and deceptions of Ch'al Ts'umaq over the newly dead, naming each in the order the soul will meet it. Held by a Ch'alishbal.
+        heldBy: 3
+      Master of the Descent:
+        description: >-
+          Keeps the descending stair and the pool chamber beneath it, and rules who may go down and on which night. Held by a Ch'alishbal.
+        heldBy: 3
+      Warden of the Threshold:
+        description: >-
+          Watches for souls that have come back out—the office the priesthood created after Pik'ul Ts'umaq's fall, and the one it least likes to discuss. Held by a Ch'alishbal.
+        heldBy: 3
+      Ch'alish Pik'ob:
+        description: >-
+          Keeper of the owls—head of the contemplative branch, who teaches the theology of dissolution and answers for its philosophers. Held by a Ch'alishbal.
+        heldBy: 3
+      Keeper of the Sacred Groves:
+        description: >-
+          Maintains the Shik'tel K'anal, where decay is permitted to proceed without interference, and records what the forest takes. Held by a Ch'alishbal.
+        heldBy: 3
+      Master of the Platforms:
+        description: >-
+          Oversees sky burial where it is practiced: the exposure of bodies, the reading of the birds, and the gathering of the bared bone. Held by a Ch'alishbal.
+        heldBy: 3
+      Ch'alish:
+        description: >-
+          "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
+        heldBy: 3
+      Presiding Ch'alish Tq'an:
+        description: >-
+          The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
+        heldBy: 4
   seat: null
   population: {actual: null}
   economy: []

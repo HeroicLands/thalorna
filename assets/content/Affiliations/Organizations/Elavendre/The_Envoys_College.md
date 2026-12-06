@@ -33,10 +33,14 @@ data:
         description: >-
           One of the College's most trusted envoys, seated in the Bardic Circle and sent where the crown does not wish to be seen to send.
     offices:
-      Master of the College: >-
-        Held by one Bard of the Circle. Keeps the curriculum and the degrees, and chooses which envoy goes to which court.
-      Envoy of the College: >-
-        Held by one Bard. Carries the College's word to a house or a foreign court, under the College's name and its protection.
+      Master of the College:
+        description: >-
+          Held by one Bard of the Circle. Keeps the curriculum and the degrees, and chooses which envoy goes to which court.
+        heldBy: 3
+      Envoy of the College:
+        description: >-
+          Held by one Bard. Carries the College's word to a house or a foreign court, under the College's name and its protection.
+        heldBy: 2
   seat: portaelion
   population: {actual: null}
   economy: []

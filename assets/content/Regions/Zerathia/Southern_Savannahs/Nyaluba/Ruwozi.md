@@ -41,12 +41,18 @@ data:
         description: >-
           Senior of a lineage, whose memory of custom and of cattle owed and lent settles what the young dispute.
     offices:
-      Nyoli Ruwozi: >-
-        Heads the clan, keeps the clan's personal relations with the dry-country chieftains, and as Convener summons the Great Lubemo and speaks last in it. Held by an Elder of the Lineage who is a daughter of the senior lineage.
-      Regiment-Caller: >-
-        Held by an Elder of the Lineage. Calls the regiments of an age-cohort out when the paramount orders the clan to muster.
-      Griot of the Ruwozi: >-
-        Keeps the lion genealogies, the memory-song of the swearing and the recital of the women who have borne the title. Held by a Kinsman of the Lion or above.
+      Nyoli Ruwozi:
+        description: >-
+          Heads the clan, keeps the clan's personal relations with the dry-country chieftains, and as Convener summons the Great Lubemo and speaks last in it. Held by an Elder of the Lineage who is a daughter of the senior lineage.
+        heldBy: 5
+      Regiment-Caller:
+        description: >-
+          Held by an Elder of the Lineage. Calls the regiments of an age-cohort out when the paramount orders the clan to muster.
+        heldBy: 5
+      Griot of the Ruwozi:
+        description: >-
+          Keeps the lion genealogies, the memory-song of the swearing and the recital of the women who have borne the title. Held by a Kinsman of the Lion or above.
+        heldBy: 2
   seat: mbolewevlg
   population: {actual: 800000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]

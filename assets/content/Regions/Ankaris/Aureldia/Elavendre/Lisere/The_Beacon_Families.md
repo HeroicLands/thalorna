@@ -33,12 +33,18 @@ data:
         description: >-
           The oldest of a line's household, who keeps its station, holds its fuel and sits on the council.
     offices:
-      Chain-Keeper: >-
-        Held by a Head of a Line chosen by the council. Keeps the roster of stations, the order of the signals and the council's tally of fires, and speaks to the Castellan of Durmelen.
-      Reckoner of Fuel: >-
-        Held by a Head of a Line named by the council. Counts the pine, the pitch and the oil each station draws, and settles what the villages owe the chain.
-      Speaker to the Crown: >-
-        Held by a Head of a Line named by the council. Treats with the sheriff of Lísere and the crown's clerks for the chain's rights in the forest fuel and in the levy.
+      Chain-Keeper:
+        description: >-
+          Held by a Head of a Line chosen by the council. Keeps the roster of stations, the order of the signals and the council's tally of fires, and speaks to the Castellan of Durmelen.
+        heldBy: 3
+      Reckoner of Fuel:
+        description: >-
+          Held by a Head of a Line named by the council. Counts the pine, the pitch and the oil each station draws, and settles what the villages owe the chain.
+        heldBy: 3
+      Speaker to the Crown:
+        description: >-
+          Held by a Head of a Line named by the council. Treats with the sheriff of Lísere and the crown's clerks for the chain's rights in the forest fuel and in the levy.
+        heldBy: 3
   seat: harnasel
   population: {actual: null}
   territorial_population: {actual: 450}

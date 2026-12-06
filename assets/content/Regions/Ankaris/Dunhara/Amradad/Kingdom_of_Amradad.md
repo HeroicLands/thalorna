@@ -39,36 +39,66 @@ data:
         description: >-
           The throne itself, from which every other standing in the realm is granted and may be revoked.
     offices:
-      Shebarader: >-
-        The sovereign, ruling in his own right over the oases, the cities and the roads between them. Held by the Shebarader.
-      Grand Vashkader: >-
-        Head of the administration, through whom the Shebarader's orders pass and to whom the divans answer. Held by an Officer of the Court.
-      Vashkader: >-
-        Minister of one department of state—the treasury, the army, the post, the waters. Held by an Officer of the Court.
-      Vazhmader: >-
-        Judge of a city, ruling on law and custom and administering pious endowments. Held by an Officer of the Court.
-      Yorvabun: >-
-        Keeper of the registers and of the realm's revenue, answerable for its receipt and audit. Held by an Officer of the Court.
-      Gholvabun: >-
-        Chamberlain, controlling access to the Shebarader's person and the order of his court. Held by an Officer of the Court.
-      Tagemader: >-
-        Governor of a city or oasis, holding the Shebarader's authority within it. Held by an Officer of the Court.
-      Ghedvader of the Host: >-
-        Commander of the standing army in the field. Held by an Officer of the Court.
-      Master of the Post: >-
-        Keeper of the courier routes and, in practice, of the Shebarader's intelligence. Held by an Officer of the Court.
-      Nuzgader: >-
-        Inspector of markets, weights, and public morals, and the most resented office in any city. Held by an Officer of the Court.
-      Keeper of the Wells: >-
-        Warden of the oases' water rights, whose rulings decide which caravans may cross. Held by an Officer of the Court.
-      Caravan-Master: >-
-        Chartered leader of a trading caravan, answerable to the Shebarader for its conduct and its dues. Held by a Notable.
-      Court Physician: >-
-        Keeper of the Shebarader's health, and by that a confidant of unusual reach. Held by an Officer of the Court.
-      Court Astrologer: >-
-        Reader of the heavens for the timing of campaigns, marriages and journeys. Held by an Officer of the Court.
-      Ghedvader: >-
-        A great officer commanding armies or provinces, whose position rests on the Shebarader's favor rather than on descent. Held by an Officer of the Court.
+      Shebarader:
+        description: >-
+          The sovereign, ruling in his own right over the oases, the cities and the roads between them. Held by the Shebarader.
+        heldBy: 5
+      Grand Vashkader:
+        description: >-
+          Head of the administration, through whom the Shebarader's orders pass and to whom the divans answer. Held by an Officer of the Court.
+        heldBy: 4
+      Vashkader:
+        description: >-
+          Minister of one department of state—the treasury, the army, the post, the waters. Held by an Officer of the Court.
+        heldBy: 4
+      Vazhmader:
+        description: >-
+          Judge of a city, ruling on law and custom and administering pious endowments. Held by an Officer of the Court.
+        heldBy: 4
+      Yorvabun:
+        description: >-
+          Keeper of the registers and of the realm's revenue, answerable for its receipt and audit. Held by an Officer of the Court.
+        heldBy: 4
+      Gholvabun:
+        description: >-
+          Chamberlain, controlling access to the Shebarader's person and the order of his court. Held by an Officer of the Court.
+        heldBy: 4
+      Tagemader:
+        description: >-
+          Governor of a city or oasis, holding the Shebarader's authority within it. Held by an Officer of the Court.
+        heldBy: 4
+      Ghedvader of the Host:
+        description: >-
+          Commander of the standing army in the field. Held by an Officer of the Court.
+        heldBy: 4
+      Master of the Post:
+        description: >-
+          Keeper of the courier routes and, in practice, of the Shebarader's intelligence. Held by an Officer of the Court.
+        heldBy: 4
+      Nuzgader:
+        description: >-
+          Inspector of markets, weights, and public morals, and the most resented office in any city. Held by an Officer of the Court.
+        heldBy: 4
+      Keeper of the Wells:
+        description: >-
+          Warden of the oases' water rights, whose rulings decide which caravans may cross. Held by an Officer of the Court.
+        heldBy: 4
+      Caravan-Master:
+        description: >-
+          Chartered leader of a trading caravan, answerable to the Shebarader for its conduct and its dues. Held by a Notable.
+        heldBy: 3
+      Court Physician:
+        description: >-
+          Keeper of the Shebarader's health, and by that a confidant of unusual reach. Held by an Officer of the Court.
+        heldBy: 4
+      Court Astrologer:
+        description: >-
+          Reader of the heavens for the timing of campaigns, marriages and journeys. Held by an Officer of the Court.
+        heldBy: 4
+      Ghedvader:
+        description: >-
+          A great officer commanding armies or provinces, whose position rests on the Shebarader's favor rather than on descent. Held by an Officer of the Court.
+        heldBy: 4
   seat: shebarakhend
   population: {actual: 2000000}
   territorial_population: {actual: 2000000}

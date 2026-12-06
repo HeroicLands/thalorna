@@ -33,8 +33,10 @@ data:
         description: >-
           Holder of the imperial commission for life, which passes within the commander's house from parent to child, and with it the fort, the pass and everyone in the fort's shadow.
     offices:
-      Commander: >-
-        Held by Kalmethar Ronethen, the aging holder of the hereditary imperial commission, who governs the fort, pass and household. The commission passes from parent to child at death; the heir now demands confirmation from the chancery before accepting it.
+      Commander:
+        description: >-
+          Held by Kalmethar Ronethen, the aging holder of the hereditary imperial commission, who governs the fort, pass and household. The commission passes from parent to child at death; the heir now demands confirmation from the chancery before accepting it.
+        heldBy: 3
       Rider of the Report: >-
         A soldier of the garrison who carries the yearly report to the chancery at Orzara every spring and comes back every autumn.
       Keeper of the Toll: >-

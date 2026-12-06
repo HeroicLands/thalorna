@@ -40,24 +40,42 @@ data:
         description: >-
           "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles and holds the calculations that predict when an age will end.
     offices:
-      Presiding Ch'alish Tq'an: >-
-        High priest of the solar pyramid and first hierarch of the city-state; his reading of the cycle fixes when every other temple may act. Held by a Ch'alish Tq'an.
-      Ts'enbal: >-
-        Sun-Sayer—computes the solstice hours and the length of the year, and announces the day on which the great rites fall. Held by a Ch'alishbal.
-      Keeper of the Binding: >-
-        Leads the chant that holds the sun to its path of return at the winter solstice, when the Ts'enmah opens his own veins into the eternal flames. Held by a Ch'alishbal.
-      Master of the Channels: >-
-        Oversees the jade vessels and the carved stone channels down which the summer-solstice blood is poured, and reads the flow for omen. Held by a Ch'alishbal.
-      Warden of the Debt: >-
-        Keeps the reckoning of blood owed against blood given, the ledger on which the priesthood claims the age still stands. Held by a Ch'alishbal.
-      Dedicator of Captives: >-
-        Receives warriors' vows over the captives they have taken and assigns each to a coming rite. Held by a Ch'alishbal.
-      Voice of Succession: >-
-        Puts the question to the god when a Ts'enmah dies, and declares whether the heir is sanctioned—a power that has made and unmade dynasties. Held by a Ch'alish Tq'an.
-      Master of Ascent: >-
-        Marshals the procession up the pyramid and the order of precedence upon its terraces, by which the whole city reads its own hierarchy. Held by a Ch'alishbal.
-      Ch'alish: >-
-        "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
+      Presiding Ch'alish Tq'an:
+        description: >-
+          High priest of the solar pyramid and first hierarch of the city-state; his reading of the cycle fixes when every other temple may act. Held by a Ch'alish Tq'an.
+        heldBy: 4
+      Ts'enbal:
+        description: >-
+          Sun-Sayer—computes the solstice hours and the length of the year, and announces the day on which the great rites fall. Held by a Ch'alishbal.
+        heldBy: 3
+      Keeper of the Binding:
+        description: >-
+          Leads the chant that holds the sun to its path of return at the winter solstice, when the Ts'enmah opens his own veins into the eternal flames. Held by a Ch'alishbal.
+        heldBy: 3
+      Master of the Channels:
+        description: >-
+          Oversees the jade vessels and the carved stone channels down which the summer-solstice blood is poured, and reads the flow for omen. Held by a Ch'alishbal.
+        heldBy: 3
+      Warden of the Debt:
+        description: >-
+          Keeps the reckoning of blood owed against blood given, the ledger on which the priesthood claims the age still stands. Held by a Ch'alishbal.
+        heldBy: 3
+      Dedicator of Captives:
+        description: >-
+          Receives warriors' vows over the captives they have taken and assigns each to a coming rite. Held by a Ch'alishbal.
+        heldBy: 3
+      Voice of Succession:
+        description: >-
+          Puts the question to the god when a Ts'enmah dies, and declares whether the heir is sanctioned—a power that has made and unmade dynasties. Held by a Ch'alish Tq'an.
+        heldBy: 4
+      Master of Ascent:
+        description: >-
+          Marshals the procession up the pyramid and the order of precedence upon its terraces, by which the whole city reads its own hierarchy. Held by a Ch'alishbal.
+        heldBy: 3
+      Ch'alish:
+        description: >-
+          "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
+        heldBy: 3
   seat: null
   population: {actual: null}
   economy: []

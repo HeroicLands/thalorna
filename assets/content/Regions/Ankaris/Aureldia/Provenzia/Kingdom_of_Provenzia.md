@@ -51,20 +51,34 @@ data:
         description: >-
           The crown itself, from which all other standing in the realm derives and to which all fealty within it ultimately runs. Reigns under the Charter of Rights: takes counsel of the Council of Peers on war, the great offices and the crown's grants, levies only by the estates' consent, leaves the chartered cities their own law, and appoints and dismisses the great officers below.
     offices:
-      Chancellor: >-
-        Held by a member of the Greater Nobility or above, appointed by the King. Keeps the great seal, issues the crown's writs, charters and grants under it, keeps their archive at Jalnasdal, and reads the King's business to the Council of Peers.
-      Treasurer: >-
-        Held by a member of the Gentry or above, appointed by the King. Receives and audits the crown's revenue from its estates, its tolls and the levies the estates grant, pays out what the court, the frontier and the coasts cost, and borrows against the revenue to come.
-      Chamberlain: >-
-        Held by a member of the Gentry or above, appointed by the King. Keeps the King's chamber and household at Jalnasdal, his private purse and the door to his person.
-      Justiciar: >-
-        Held by a Knight or above, appointed by the King. Chief justice of the realm: presides over the high courts at Aurelane, hears the claims that the crown has broken the Charter, names the justice of the Winter Assize each autumn, and rules as regent when the King is abroad or cannot rule.
-      Admiral: >-
-        Held by a Knight or above, appointed by the King. Commands the crown's ships and the coasts they guard, from Válaren City.
-      Marshal of the Western Army: >-
-        Held by a member of the Lesser Nobility or above, appointed by the King. Commands the Western Army, the crown's standing host on the Tarvénian frontier, from Torvila Keravel, and is liege of the lesser lords of Keravel Vale. The army takes its name from the old province of the West.
-      Warden of the Talote: >-
-        Held by a member of the Lesser Nobility or above, appointed by the King. Holds the eastern march for the crown from Durvalis: its walls and garrison, the spring muster and autumn dispersal of its levy, and the peace of the Winter Assize while it sits.
+      Chancellor:
+        description: >-
+          Held by a member of the Greater Nobility or above, appointed by the King. Keeps the great seal, issues the crown's writs, charters and grants under it, keeps their archive at Jalnasdal, and reads the King's business to the Council of Peers.
+        heldBy: 6
+      Treasurer:
+        description: >-
+          Held by a member of the Gentry or above, appointed by the King. Receives and audits the crown's revenue from its estates, its tolls and the levies the estates grant, pays out what the court, the frontier and the coasts cost, and borrows against the revenue to come.
+        heldBy: 3
+      Chamberlain:
+        description: >-
+          Held by a member of the Gentry or above, appointed by the King. Keeps the King's chamber and household at Jalnasdal, his private purse and the door to his person.
+        heldBy: 3
+      Justiciar:
+        description: >-
+          Held by a Knight or above, appointed by the King. Chief justice of the realm: presides over the high courts at Aurelane, hears the claims that the crown has broken the Charter, names the justice of the Winter Assize each autumn, and rules as regent when the King is abroad or cannot rule.
+        heldBy: 4
+      Admiral:
+        description: >-
+          Held by a Knight or above, appointed by the King. Commands the crown's ships and the coasts they guard, from Válaren City.
+        heldBy: 4
+      Marshal of the Western Army:
+        description: >-
+          Held by a member of the Lesser Nobility or above, appointed by the King. Commands the Western Army, the crown's standing host on the Tarvénian frontier, from Torvila Keravel, and is liege of the lesser lords of Keravel Vale. The army takes its name from the old province of the West.
+        heldBy: 5
+      Warden of the Talote:
+        description: >-
+          Held by a member of the Lesser Nobility or above, appointed by the King. Holds the eastern march for the crown from Durvalis: its walls and garrison, the spring muster and autumn dispersal of its levy, and the peace of the Winter Assize while it sits.
+        heldBy: 5
   seat: jalnazdal
   population: {actual: 5000000}
   territorial_population: {actual: 5000000}

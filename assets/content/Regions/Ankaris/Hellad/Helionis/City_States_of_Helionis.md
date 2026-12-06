@@ -22,11 +22,21 @@ data:
         description: >-
           A citizen of one of the seven member city-states, covered by the Truce of the Games and eligible to be sent to the Sanctuary for his city-state. Each city-state keeps its own ladder.
     offices:
-      Arbiter: "Held by a Citizen of a Member City-State who sits on the bench. Member of the bench of arbiters that meets at the Sanctuary of the Games and keeps the Truce of the Games. The bench acts as a council, finding together with no presiding arbiter, and it has no army, no revenue and no power to order a member city-state."
-      Envoy: "Held by a Citizen of a Member City-State, sent by his own city-state. Delegate to the assembly of envoys, which meets at the Sanctuary of the Games, answerable for what he agrees to the assembly that sent him; each member city-state sends its own and the assembly has no executive above them."
-      Herald: "Held by a Citizen of a Member City-State. Swears the truce for his city-state at the heralds' altar, crosses any field in any war and may not be harmed."
-      "Priest of the Sanctuary": "Held by a Citizen of a Member City-State. Keeps the altar and the oath-tablets of the member city-states, serving no city-state in particular."
-      Athlete: "Held by a Citizen of a Member City-State, sent by his own city-state. Runs, wrestles or drives the chariot at the Games, under the truce proclaimed for the days of the meeting."
+      Arbiter:
+        description: "Held by a Citizen of a Member City-State who sits on the bench. Member of the bench of arbiters that meets at the Sanctuary of the Games and keeps the Truce of the Games. The bench acts as a council, finding together with no presiding arbiter, and it has no army, no revenue and no power to order a member city-state."
+        heldBy: 1
+      Envoy:
+        description: "Held by a Citizen of a Member City-State, sent by his own city-state. Delegate to the assembly of envoys, which meets at the Sanctuary of the Games, answerable for what he agrees to the assembly that sent him; each member city-state sends its own and the assembly has no executive above them."
+        heldBy: 1
+      Herald:
+        description: "Held by a Citizen of a Member City-State. Swears the truce for his city-state at the heralds' altar, crosses any field in any war and may not be harmed."
+        heldBy: 1
+      "Priest of the Sanctuary":
+        description: "Held by a Citizen of a Member City-State. Keeps the altar and the oath-tablets of the member city-states, serving no city-state in particular."
+        heldBy: 1
+      Athlete:
+        description: "Held by a Citizen of a Member City-State, sent by his own city-state. Runs, wrestles or drives the chariot at the Games, under the truce proclaimed for the days of the meeting."
+        heldBy: 1
   seat: gamessanct
   population: {actual: 1200000}
   territorial_population: {actual: 1200000}

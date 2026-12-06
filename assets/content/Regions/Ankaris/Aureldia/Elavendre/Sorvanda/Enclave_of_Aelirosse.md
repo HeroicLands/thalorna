@@ -28,8 +28,10 @@ data:
         description: >-
           A Senalo of Aelirosse raised to the enclave's respect for things done and by every voice. The standing is a rank and not a holding: a lord holds no ground and governs nothing by it.
     offices:
-      Lord of the Enclave: >-
-        Held by a Lord, raised to it for things done and by every voice. Governs Aelirosse after the Senali manner, which is not the manner of a human lordship.
+      Lord of the Enclave:
+        description: >-
+          Held by a Lord, raised to it for things done and by every voice. Governs Aelirosse after the Senali manner, which is not the manner of a human lordship.
+        heldBy: 2
   seat: aelirosse
   population: {actual: 120}
   territorial_population: {actual: 120}

@@ -35,10 +35,14 @@ data:
         description: >-
           Ordained priests throughout the cities, who keep local temples, witness oaths and contracts, and perform the ceremonies of blessing and condemnation.
     offices:
-      Volsarnor: >-
-        High Judge and keeper of cosmic law; final arbiter of doctrine, whose counsel weighs on kings and city councils across western Ankaris. Held by a Volsar.
-      Sentan: >-
-        Temple Judges—fifteen or twenty seniors of the Sarnal who oversee the major temples and form the priesthood's administrative body. Held by a Volsar.
+      Volsarnor:
+        description: >-
+          High Judge and keeper of cosmic law; final arbiter of doctrine, whose counsel weighs on kings and city councils across western Ankaris. Held by a Volsar.
+        heldBy: 3
+      Sentan:
+        description: >-
+          Temple Judges—fifteen or twenty seniors of the Sarnal who oversee the major temples and form the priesthood's administrative body. Held by a Volsar.
+        heldBy: 3
   seat: null
   range: [provenzrgn, eilwith]
   population: {actual: null}

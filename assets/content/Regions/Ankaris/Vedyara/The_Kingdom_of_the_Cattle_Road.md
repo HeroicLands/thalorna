@@ -44,20 +44,34 @@ data:
         description: >-
           The king of the cattle-road, in whom the droveways and the wells are held together and whose court has no fixed roof.
     offices:
-      Yuvarava: >-
-        The designated heir, given one droveway to hold as his apprenticeship and judged on how quiet he keeps it. Held by a Sentija of the royal line.
-      Margapala: >-
-        Keeper of a droveway—its width, its watering rights, the tolls taken along it and the settlement of every quarrel that starts on it. Held by a Sentija.
-      Kupapala: >-
-        Keeper of a single well, named by the lineage that cut it and confirmed by the crown, who sets what a passing herd pays to drink. Held by a Danhija.
-      Purohata: >-
-        Royal chaplain, who performs the rites the crown's legitimacy rests on and names the day the herds move. Held by a Ritrija.
-      Senapavi: >-
-        Commander of the mounted escort, which exists to make raiding a herd more expensive than buying one. Held by a Sentija.
-      Dutsa: >-
-        Envoy to a river court or a janpoda sabhra, and in practice the kingdom's cattle-broker as well. Held by a Ritrija or a Sentija.
-      Samonta: >-
-        Holder of a droveway of the crown, answerable for its wells, its grazing rights and the peace kept along it. Held by a Sentija.
+      Yuvarava:
+        description: >-
+          The designated heir, given one droveway to hold as his apprenticeship and judged on how quiet he keeps it. Held by a Sentija of the royal line.
+        heldBy: 4
+      Margapala:
+        description: >-
+          Keeper of a droveway—its width, its watering rights, the tolls taken along it and the settlement of every quarrel that starts on it. Held by a Sentija.
+        heldBy: 4
+      Kupapala:
+        description: >-
+          Keeper of a single well, named by the lineage that cut it and confirmed by the crown, who sets what a passing herd pays to drink. Held by a Danhija.
+        heldBy: 3
+      Purohata:
+        description: >-
+          Royal chaplain, who performs the rites the crown's legitimacy rests on and names the day the herds move. Held by a Ritrija.
+        heldBy: 5
+      Senapavi:
+        description: >-
+          Commander of the mounted escort, which exists to make raiding a herd more expensive than buying one. Held by a Sentija.
+        heldBy: 4
+      Dutsa:
+        description: >-
+          Envoy to a river court or a janpoda sabhra, and in practice the kingdom's cattle-broker as well. Held by a Ritrija or a Sentija.
+        heldBy: 4
+      Samonta:
+        description: >-
+          Holder of a droveway of the crown, answerable for its wells, its grazing rights and the peace kept along it. Held by a Sentija.
+        heldBy: 4
   seat: null
   range: [vandyabhumi]
   population: {actual: 1200000}

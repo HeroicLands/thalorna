@@ -35,10 +35,14 @@ data:
         title: First Senator
         description: Presiding over the chamber for a term of three years.
     offices:
-      First Senator: >-
-        Held by a senator, elected by the Senate for three years. Calls the chamber, sets the order of its business, speaks first in every debate and puts every question to the vote.
-      Clerk of the Senate: >-
-        Held by a Servant of the Senate, appointed by the First Senator. Keeps the roll of the chamber, the record of its decrees and its correspondence, and reads each decree aloud on the Senate house steps.
+      First Senator:
+        description: >-
+          Held by a senator, elected by the Senate for three years. Calls the chamber, sets the order of its business, speaks first in every debate and puts every question to the vote.
+        heldBy: 2
+      Clerk of the Senate:
+        description: >-
+          Held by a Servant of the Senate, appointed by the First Senator. Keeps the roll of the chamber, the record of its decrees and its correspondence, and reads each decree aloud on the Senate house steps.
+        heldBy: 1
   seat: thornbury
   population: {actual: null}
   economy: []

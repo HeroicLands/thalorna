@@ -38,24 +38,42 @@ data:
         description: >-
           Of the propertied order from which the usalar, the karezalar and the great commands are filled.
     offices:
-      Therkos: >-
-        Holder of the province in the emperor's name, commanding its garrison, its revenue and its courts. Held by a Gulmen; the therkos is a Kurthos or a Tavalen of the empire.
-      Vandraks: >-
-        Commander of the legion stationed in the province, and the therkos's deputy in the field. Held by a Gulmen.
-      Karezos: >-
-        Officer of the imperial revenue within the province, reporting past the therkos to the emperor. Held by a Gulmen.
-      Tarkelos: >-
-        Officer of the provincial treasury and of its accounts. Held by a Gulmen.
-      Zoralus: >-
-        Commander of the province's urban cohorts and keeper of its peace. Held by a Gulmen.
-      Pozerus: >-
-        Warden of the imperial roads, their posts, their bridges and the levy that maintains them. Held by a Gulmen.
-      Tavemos: >-
-        One of the two annually elected chief magistrates of a chartered town within the province. Held by a Citizen or a Gulmen.
-      Kurthalos: >-
-        Member of a town's council, liable in his own person for the taxes it owes. Held by a Citizen or a Gulmen.
-      Zalvos: >-
-        Priest of the provincial cult, presiding over the rites that bind the province to the capital. Held by a Citizen or a Gulmen.
+      Therkos:
+        description: >-
+          Holder of the province in the emperor's name, commanding its garrison, its revenue and its courts. Held by a Gulmen; the therkos is a Kurthos or a Tavalen of the empire.
+        heldBy: 5
+      Vandraks:
+        description: >-
+          Commander of the legion stationed in the province, and the therkos's deputy in the field. Held by a Gulmen.
+        heldBy: 5
+      Karezos:
+        description: >-
+          Officer of the imperial revenue within the province, reporting past the therkos to the emperor. Held by a Gulmen.
+        heldBy: 5
+      Tarkelos:
+        description: >-
+          Officer of the provincial treasury and of its accounts. Held by a Gulmen.
+        heldBy: 5
+      Zoralus:
+        description: >-
+          Commander of the province's urban cohorts and keeper of its peace. Held by a Gulmen.
+        heldBy: 5
+      Pozerus:
+        description: >-
+          Warden of the imperial roads, their posts, their bridges and the levy that maintains them. Held by a Gulmen.
+        heldBy: 5
+      Tavemos:
+        description: >-
+          One of the two annually elected chief magistrates of a chartered town within the province. Held by a Citizen or a Gulmen.
+        heldBy: 4
+      Kurthalos:
+        description: >-
+          Member of a town's council, liable in his own person for the taxes it owes. Held by a Citizen or a Gulmen.
+        heldBy: 4
+      Zalvos:
+        description: >-
+          Priest of the provincial cult, presiding over the rites that bind the province to the capital. Held by a Citizen or a Gulmen.
+        heldBy: 4
   seat: aravantia
   population: {actual: 7000000}
   territorial_population: {actual: 7000000}

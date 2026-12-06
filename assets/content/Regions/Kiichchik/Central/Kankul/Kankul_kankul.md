@@ -50,24 +50,42 @@ data:
         description: >-
           Sun Lord: holy king of the city by descent, who bleeds for it at the calendar's turns and embodies it in war.
     offices:
-      Ts'enmah: >-
-        Sun Lord: holy king of the city, succeeded by his son or his brother and enthroned by the priests, whose blood offered at the calendar's turns sustains the city. Held by a Ts'enmah.
-      Ts'enilbal: >-
-        Heir to the sun: the son or brother a Ts'enmah names in a public rite while the heir is still a child, and who stands beside him at every rite after it. Held by a Ts'omilbal or a K'anulmah of the royal line.
-      Ish'kanmah: >-
-        Royal lady: a woman of the royal line, married into another city to bind it, regent for a son too young to rule, and ruler in her own right where the line requires it. Held by a K'anulmah of the royal line.
-      Kulmah: >-
-        Subordinate lord: holds a lesser seat for the Ts'enmah, takes its tribute and sends its warriors when he is called. Held by a K'anulmah.
-      Ha'nalmah: >-
-        Town governor: holds a town under a Kulmah by inheritance in his house, collects its tribute and hears its disputes. Held by a K'anulmah.
-      Shok'almah: >-
-        War-leader: named for one campaign, who keeps apart from his household for its length and is set aside when it ends. Held by a Ts'omilbal or a K'anulmah.
-      Kulumbal: >-
-        Keeper of the stones: a P'ilambal of the royal house who chooses what each new stone records of the Ts'enmah's reign, and raises one at every turn of the count. Held by a P'ilambal.
-      Ts'obanal: >-
-        Court reckoner: a P'ilambal who keeps the city's stone tables of the sun, the moon and the dawn star, and whose new calculations the Ts'enmah announces as the city's own. Held by a P'ilambal.
-      Ilkanmah: >-
-        Lord of the shore: holds a port for the Ts'enmah, takes his share of the salt, fish and feathers that are landed there, and keeps the sea roads open. Held by a K'anulmah.
+      Ts'enmah:
+        description: >-
+          Sun Lord: holy king of the city, succeeded by his son or his brother and enthroned by the priests, whose blood offered at the calendar's turns sustains the city. Held by a Ts'enmah.
+        heldBy: 7
+      Ts'enilbal:
+        description: >-
+          Heir to the sun: the son or brother a Ts'enmah names in a public rite while the heir is still a child, and who stands beside him at every rite after it. Held by a Ts'omilbal or a K'anulmah of the royal line.
+        heldBy: 4
+      Ish'kanmah:
+        description: >-
+          Royal lady: a woman of the royal line, married into another city to bind it, regent for a son too young to rule, and ruler in her own right where the line requires it. Held by a K'anulmah of the royal line.
+        heldBy: 6
+      Kulmah:
+        description: >-
+          Subordinate lord: holds a lesser seat for the Ts'enmah, takes its tribute and sends its warriors when he is called. Held by a K'anulmah.
+        heldBy: 6
+      Ha'nalmah:
+        description: >-
+          Town governor: holds a town under a Kulmah by inheritance in his house, collects its tribute and hears its disputes. Held by a K'anulmah.
+        heldBy: 6
+      Shok'almah:
+        description: >-
+          War-leader: named for one campaign, who keeps apart from his household for its length and is set aside when it ends. Held by a Ts'omilbal or a K'anulmah.
+        heldBy: 4
+      Kulumbal:
+        description: >-
+          Keeper of the stones: a P'ilambal of the royal house who chooses what each new stone records of the Ts'enmah's reign, and raises one at every turn of the count. Held by a P'ilambal.
+        heldBy: 5
+      Ts'obanal:
+        description: >-
+          Court reckoner: a P'ilambal who keeps the city's stone tables of the sun, the moon and the dawn star, and whose new calculations the Ts'enmah announces as the city's own. Held by a P'ilambal.
+        heldBy: 5
+      Ilkanmah:
+        description: >-
+          Lord of the shore: holds a port for the Ts'enmah, takes his share of the salt, fish and feathers that are landed there, and keeps the sea roads open. Held by a K'anulmah.
+        heldBy: 6
   seat: kankul2
   population: {actual: null}
   territorial_population: {actual: 240000}

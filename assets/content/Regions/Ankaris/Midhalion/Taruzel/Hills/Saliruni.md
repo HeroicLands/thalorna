@@ -29,10 +29,14 @@ data:
         description: >-
           The head of a camp, chosen by its households, who speaks for the camp among the tribe's elders and at the Council of the Hills.
     offices:
-      Keeper of a Well: >-
-        Held by one Of the Saliruni for each well, handed down in a household. Keeps the well clean and covered, sells its water by the skin at the council's price, and offers every traveler the cup.
-      Keeper of a Fire: >-
-        Held by one Of the Saliruni for each hilltop shrine, chosen by the elders of the camps nearest it. Keeps the fire in the shrine burning and lights the fires of the camps from it.
+      Keeper of a Well:
+        description: >-
+          Held by one Of the Saliruni for each well, handed down in a household. Keeps the well clean and covered, sells its water by the skin at the council's price, and offers every traveler the cup.
+        heldBy: 1
+      Keeper of a Fire:
+        description: >-
+          Held by one Of the Saliruni for each hilltop shrine, chosen by the elders of the camps nearest it. Keeps the fire in the shrine burning and lights the fires of the camps from it.
+        heldBy: 1
   seat: null
   range: [nishurel]
   population: {actual: 80000}

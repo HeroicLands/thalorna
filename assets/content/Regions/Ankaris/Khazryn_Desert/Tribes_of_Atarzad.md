@@ -35,22 +35,38 @@ data:
         description: >-
           The hereditary chieftain of a tribe, who answers for its ground, its warrior society and its contribution to the common treasury, and gives the tribe's word at the Council.
     offices:
-      Zhudek: >-
-        Held by a Flame-born acclaimed by the Council of the Twelve, by tradition a prophet or a warrior of proven capability, chosen after consultation with the Toqel. Holds broad authority over all twelve tribes in war, drought, schism or a dangerous Tellumi rising, for the length of the crisis. The office is empty.
-      Keeper of the Unconsuming Flame: >-
-        Held for life by an Elder of the Burqalod, the Toqel, raised only when the previous Keeper dies. Keeps the Flame on Mount Shofar, reads the will of Ataros in it, and is consulted before a Zhudek is acclaimed; the senior religious authority of the tribes.
-      Senior Priest of a Tribe: >-
-        Held by a Flame-born ordained to the fire of Ataros. Keeps the tribe's fire-temples and sits for its priesthood at the Council of the Twelve.
-      Keeper of the Treasury: >-
-        Held by an Elder. Receives each tribe's contribution at the Council's session and keeps the standing treasury at Beit-Shofár.
-      Prefect of a City: >-
-        Held by an Elder of the tribe that holds the city. Sits in the old palace of a held city, as the Zhoqarod prefect does at Zargandur, and hears complaints on feast days.
-      Magistrate: >-
-        Held by a Flame-born of the holding tribe. Collects the water-tax and the assessed taxes in a held city, and judges where Atarzád law meets the Tellumi quarter.
-      Fire-Warden: >-
-        Held by a Flame-born of a warrior society. Walks the streets of a held city keeping the Covenant's public law: Tellumi shops shut on Atarzád festivals, no courtyard fires on the forbidden nights, no other god worshipped in the open.
-      Keeper of the Gate: >-
-        Held by a Flame-born of the holding tribe. Takes the toll on every loaded camel, the fee for a guide through the canal country and the levy for lodging where the caravan road enters the belt.
+      Zhudek:
+        description: >-
+          Held by a Flame-born acclaimed by the Council of the Twelve, by tradition a prophet or a warrior of proven capability, chosen after consultation with the Toqel. Holds broad authority over all twelve tribes in war, drought, schism or a dangerous Tellumi rising, for the length of the crisis. The office is empty.
+        heldBy: 1
+      Keeper of the Unconsuming Flame:
+        description: >-
+          Held for life by an Elder of the Burqalod, the Toqel, raised only when the previous Keeper dies. Keeps the Flame on Mount Shofar, reads the will of Ataros in it, and is consulted before a Zhudek is acclaimed; the senior religious authority of the tribes.
+        heldBy: 2
+      Senior Priest of a Tribe:
+        description: >-
+          Held by a Flame-born ordained to the fire of Ataros. Keeps the tribe's fire-temples and sits for its priesthood at the Council of the Twelve.
+        heldBy: 1
+      Keeper of the Treasury:
+        description: >-
+          Held by an Elder. Receives each tribe's contribution at the Council's session and keeps the standing treasury at Beit-Shofár.
+        heldBy: 2
+      Prefect of a City:
+        description: >-
+          Held by an Elder of the tribe that holds the city. Sits in the old palace of a held city, as the Zhoqarod prefect does at Zargandur, and hears complaints on feast days.
+        heldBy: 2
+      Magistrate:
+        description: >-
+          Held by a Flame-born of the holding tribe. Collects the water-tax and the assessed taxes in a held city, and judges where Atarzád law meets the Tellumi quarter.
+        heldBy: 1
+      Fire-Warden:
+        description: >-
+          Held by a Flame-born of a warrior society. Walks the streets of a held city keeping the Covenant's public law: Tellumi shops shut on Atarzád festivals, no courtyard fires on the forbidden nights, no other god worshipped in the open.
+        heldBy: 1
+      Keeper of the Gate:
+        description: >-
+          Held by a Flame-born of the holding tribe. Takes the toll on every loaded camel, the fee for a guide through the canal country and the levy for lodging where the caravan road enters the belt.
+        heldBy: 1
   seat: beitshofar
   population: {actual: 1000000}
   territorial_population: {actual: 1000000}

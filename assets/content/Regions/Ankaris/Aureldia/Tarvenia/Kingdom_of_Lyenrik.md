@@ -51,30 +51,54 @@ data:
         description: >-
           Holder of the crown of Lyenrik by descent, from which every place on the Roll derives, and a candidate in his own right for the elective High Kingship of Tarvénia above it. The sovereign of Lyenrik, of the house of Oltris, holding the crown by descent to the eldest son and keeping his court in the king's hall at Torvaleth.
     offices:
-      Heir of Lyenrik: >-
-        Held by a Prince or Princess of Oltris. The king's eldest son, who sits in the Court of Pleas from his sixteenth year to learn the kingdom's law.
-      Castellan of Ornetho: >-
-        Held by a Prince or Princess of Oltris. Holder of the walled city of Ornetho, its gates, tolls and garrison, given by custom to a son or brother of the king.
-      Crown Councilor: >-
-        Held by a Great Lord. A great lord sworn to the king's council, which advises him on war, on the Roll of Houses and on Lyenrik's claim to the High Kingship.
-      Master of Commerce: >-
-        Held by a Great Lord who sits as a Crown Councilor. Advises the king on the kingdom's trade, its markets and tolls and its dealings with the Free City of Valthari, and keeps factors who carry the crown's business abroad.
-      Master of the Pleas: >-
-        Held by a Great Lord. President of the Court of Pleas, which hears the cases between the lords of Lyenrik and every appeal from a bailiff's court, and keeper of its plea rolls.
-      Keeper of the Roll of Houses: >-
-        Held by Gentry or above. Keeper of the Roll of Houses, the written order of precedence of every noble house of Lyenrik, who hears a house's claim to a higher place on it and rules on the records it brings.
-      Marshal of Lyenrik: >-
-        Held by a Great Lord. Commander of the king's host, who calls the lords' musters and keeps the roll of the fees that owe the crown service.
-      Warden of the Towers: >-
-        Held by a Landed Lord or above. Commander of the chain of watchtowers down the Thalsira and of the beacons that pass warning along it, and castellan of Bruthena and its bridge.
-      Towerkeeper: >-
-        Held by Gentry. Hereditary keeper of one watchtower and its beacon, who takes the light-due in grain from every village in sight of it and answers to the Warden of the Towers.
-      Bailiff: >-
-        Held by Gentry or a Knight. The crown's officer over one of the kingdom's sixteen districts, holding its court, raising its watch and answering for its dues.
-      River Warden: >-
-        Held by Gentry or a Knight. Keeper of the Thalsira's fords, ferries, quays and flood banks below Ornetho, who levies the river tolls and calls the villages out to the banks when the snowmelt comes.
-      Master of the Fair: >-
-        Held by Gentry. Officer of the harvest fair at Torvaleth, who keeps its peace and its measures, takes its tolls and hears its quarrels on the day they arise.
+      Heir of Lyenrik:
+        description: >-
+          Held by a Prince or Princess of Oltris. The king's eldest son, who sits in the Court of Pleas from his sixteenth year to learn the kingdom's law.
+        heldBy: 7
+      Castellan of Ornetho:
+        description: >-
+          Held by a Prince or Princess of Oltris. Holder of the walled city of Ornetho, its gates, tolls and garrison, given by custom to a son or brother of the king.
+        heldBy: 7
+      Crown Councilor:
+        description: >-
+          Held by a Great Lord. A great lord sworn to the king's council, which advises him on war, on the Roll of Houses and on Lyenrik's claim to the High Kingship.
+        heldBy: 6
+      Master of Commerce:
+        description: >-
+          Held by a Great Lord who sits as a Crown Councilor. Advises the king on the kingdom's trade, its markets and tolls and its dealings with the Free City of Valthari, and keeps factors who carry the crown's business abroad.
+        heldBy: 6
+      Master of the Pleas:
+        description: >-
+          Held by a Great Lord. President of the Court of Pleas, which hears the cases between the lords of Lyenrik and every appeal from a bailiff's court, and keeper of its plea rolls.
+        heldBy: 6
+      Keeper of the Roll of Houses:
+        description: >-
+          Held by Gentry or above. Keeper of the Roll of Houses, the written order of precedence of every noble house of Lyenrik, who hears a house's claim to a higher place on it and rules on the records it brings.
+        heldBy: 3
+      Marshal of Lyenrik:
+        description: >-
+          Held by a Great Lord. Commander of the king's host, who calls the lords' musters and keeps the roll of the fees that owe the crown service.
+        heldBy: 6
+      Warden of the Towers:
+        description: >-
+          Held by a Landed Lord or above. Commander of the chain of watchtowers down the Thalsira and of the beacons that pass warning along it, and castellan of Bruthena and its bridge.
+        heldBy: 5
+      Towerkeeper:
+        description: >-
+          Held by Gentry. Hereditary keeper of one watchtower and its beacon, who takes the light-due in grain from every village in sight of it and answers to the Warden of the Towers.
+        heldBy: 3
+      Bailiff:
+        description: >-
+          Held by Gentry or a Knight. The crown's officer over one of the kingdom's sixteen districts, holding its court, raising its watch and answering for its dues.
+        heldBy: 3
+      River Warden:
+        description: >-
+          Held by Gentry or a Knight. Keeper of the Thalsira's fords, ferries, quays and flood banks below Ornetho, who levies the river tolls and calls the villages out to the banks when the snowmelt comes.
+        heldBy: 3
+      Master of the Fair:
+        description: >-
+          Held by Gentry. Officer of the harvest fair at Torvaleth, who keeps its peace and its measures, takes its tolls and hears its quarrels on the day they arise.
+        heldBy: 3
   seat: torvaleth
   population: {actual: 1000000}
   territorial_population: {actual: 1000000}

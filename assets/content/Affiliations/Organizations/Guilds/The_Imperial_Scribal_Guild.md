@@ -40,8 +40,10 @@ data:
         description: >-
           Promoted by senior vote, permitted to seal imperial edicts and to hold positions on the Council of the Guild.
     offices:
-      High Hand: >-
-        Chair of the Guild and its Council of Guildmasters, holding the position for life or until resignation. Held by a Guildmaster.
+      High Hand:
+        description: >-
+          Chair of the Guild and its Council of Guildmasters, holding the position for life or until resignation. Held by a Guildmaster.
+        heldBy: 4
   seat: platandstr
   population: {actual: null}
   economy: [affiliation-tevran]

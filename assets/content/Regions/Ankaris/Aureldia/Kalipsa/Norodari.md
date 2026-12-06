@@ -29,8 +29,10 @@ data:
         description: >-
           Born, married or contracted into the house, carrying its trade name and sharing in its voyages and its debts.
     offices:
-      Head of the Norodari: >-
-        Held by one Of the House. Holds the house's seat on the Captains' Council, its hulls and its counting-rooms, and signs its contracts.
+      Head of the Norodari:
+        description: >-
+          Held by one Of the House. Holds the house's seat on the Captains' Council, its hulls and its counting-rooms, and signs its contracts.
+        heldBy: 2
   seat: calypsacity
   population: {actual: null}
   economy: []

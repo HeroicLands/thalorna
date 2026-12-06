@@ -23,7 +23,9 @@ data:
         description: >-
           Lives and trades in Krisamar among its consortia.
     offices:
-      "Head of a Consortium": "Head of one of the merchant consortia whose warehouses line the harborfront, held by a Resident; the heads run the port's affairs together and informally, with no single head over them."
+      "Head of a Consortium":
+        description: "Head of one of the merchant consortia whose warehouses line the harborfront, held by a Resident; the heads run the port's affairs together and informally, with no single head over them."
+        heldBy: 1
   seat: chrysamar
   population: {actual: null}
   territorial_population: {actual: 4500}

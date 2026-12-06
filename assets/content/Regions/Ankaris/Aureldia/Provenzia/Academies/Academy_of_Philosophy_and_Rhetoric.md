@@ -33,8 +33,10 @@ data:
         description: >-
           A reader the masters have voted into their number, who teaches in his own right, admits students and votes in the choice of the Rector.
     offices:
-      Rector: >-
-        Held by a Master, chosen by the masters for life. Keeps the academy's roll and its charter, sends down the unruly, and answers for the academy to the crown and to the city of Aurelane.
+      Rector:
+        description: >-
+          Held by a Master, chosen by the masters for life. Keeps the academy's roll and its charter, sends down the unruly, and answers for the academy to the crown and to the city of Aurelane.
+        heldBy: 3
   seat: aureliane
   population: {actual: null}
   economy: []

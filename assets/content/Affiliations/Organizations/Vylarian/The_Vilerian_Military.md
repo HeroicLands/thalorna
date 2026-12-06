@@ -55,32 +55,58 @@ data:
         Chief war-minister of the empire, a court appointee presiding over the war council. Held by a court appointee, who needs no rung of the army.
       Sodar Orzas: >-
         Imperial companion and member of the war council, holding a nominal command title. Held by an imperial companion, who needs no rung of the army.
-      Parthan: >-
-        Commander of a cohort, confirming the promotion of squad leaders and watch officers. Held by a Hundar.
-      Gelmalor: >-
-        Prefect of the cavalry and specialist troops attached to a legion. Held by a Hundar or a Lusar.
-      Kelor: >-
-        Leader of a fire team of four. Held by a Vandor or an Antar.
-      Masar: >-
-        Leader of a squad of eight. Held by a Vandor or an Antar.
-      "Nokar": >-
-        Watch officer and third in command of a century. Held by an Antar.
-      Sekor: >-
-        Deputy centurion and second in command of a century. Held by an Antar.
-      Hundar Kerval: >-
-        Senior centurion of a cohort. Held by a Hundar.
-      Hundar Maldor: >-
-        Senior centurion of the whole legion, the commoner track's summit. Held by a Hundar.
-      Vallar: >-
-        The camp prefect and third in command of a legion, the one rank reached from both tracks. Held by a Hundar or a Lusar.
-      Lusar Maldor: >-
-        The senior tribune and second in command of a legion. Held by a Lusar.
-      Vandraks: >-
-        Commander of a legion. Held by a Lusar.
-      Bandren: >-
-        Commander of a field army raised for a campaign. Held by a Lusar.
-      Kamdor: >-
-        Commander of a theater, chosen for capacity to fight a war. Held by a Lusar.
+      Parthan:
+        description: >-
+          Commander of a cohort, confirming the promotion of squad leaders and watch officers. Held by a Hundar.
+        heldBy: 4
+      Gelmalor:
+        description: >-
+          Prefect of the cavalry and specialist troops attached to a legion. Held by a Hundar or a Lusar.
+        heldBy: 4
+      Kelor:
+        description: >-
+          Leader of a fire team of four. Held by a Vandor or an Antar.
+        heldBy: 2
+      Masar:
+        description: >-
+          Leader of a squad of eight. Held by a Vandor or an Antar.
+        heldBy: 2
+      "Nokar":
+        description: >-
+          Watch officer and third in command of a century. Held by an Antar.
+        heldBy: 3
+      Sekor:
+        description: >-
+          Deputy centurion and second in command of a century. Held by an Antar.
+        heldBy: 3
+      Hundar Kerval:
+        description: >-
+          Senior centurion of a cohort. Held by a Hundar.
+        heldBy: 4
+      Hundar Maldor:
+        description: >-
+          Senior centurion of the whole legion, the commoner track's summit. Held by a Hundar.
+        heldBy: 4
+      Vallar:
+        description: >-
+          The camp prefect and third in command of a legion, the one rank reached from both tracks. Held by a Hundar or a Lusar.
+        heldBy: 4
+      Lusar Maldor:
+        description: >-
+          The senior tribune and second in command of a legion. Held by a Lusar.
+        heldBy: 7
+      Vandraks:
+        description: >-
+          Commander of a legion. Held by a Lusar.
+        heldBy: 7
+      Bandren:
+        description: >-
+          Commander of a field army raised for a campaign. Held by a Lusar.
+        heldBy: 7
+      Kamdor:
+        description: >-
+          Commander of a theater, chosen for capacity to fight a war. Held by a Lusar.
+        heldBy: 7
   seat: orzara
   population: {actual: null}
   economy: [affiliation-tarmex, affiliation-danvar, lore-vylrncrncy]

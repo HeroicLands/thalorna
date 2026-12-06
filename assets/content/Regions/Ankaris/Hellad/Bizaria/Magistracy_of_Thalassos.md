@@ -27,7 +27,9 @@ data:
         description: >-
           One of the handful of bonded merchants to whom the magistrate leaves the harbor dues.
     offices:
-      Magistrate: "Head of the town, held by a Resident; keeps minimal customs authority at the harbor and leaves the harbor dues to the bonded merchants."
+      Magistrate:
+        description: "Head of the town, held by a Resident; keeps minimal customs authority at the harbor and leaves the harbor dues to the bonded merchants."
+        heldBy: 1
   seat: thalassos
   population: {actual: null}
   territorial_population: {actual: 4000}

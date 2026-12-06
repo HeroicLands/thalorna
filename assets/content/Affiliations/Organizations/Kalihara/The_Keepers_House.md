@@ -25,14 +25,22 @@ data:
         description: >-
           A custodian whose work has gone white, living at Kuomethei with no work left to tend. Keeps the count of the work the custodian held.
     offices:
-      Keeper of the Failing Works: >-
-        Held by a Custodian of a Dark Work. Charged with the structures that falter and the ones that have ended, kept at Kuomethei on the southern crest. Keeps the count of the white works.
-      Deputy Keeper: >-
-        Held by a Custodian of a Dark Work. Keeps the House when the Keeper is away and carries its count to the sanctuaries that ask for it.
-      Holder of the Count: >-
-        Held by a Custodian of a Dark Work. Keeps the master tally of the white works, entered as each Rite of Last Tending is reported to the House.
-      Counter of the White: >-
-        Held by a Custodian of a Dark Work. Keeps the count of the white works of one part of the island, and walks to see a work declared dead before the House enters it.
+      Keeper of the Failing Works:
+        description: >-
+          Held by a Custodian of a Dark Work. Charged with the structures that falter and the ones that have ended, kept at Kuomethei on the southern crest. Keeps the count of the white works.
+        heldBy: 1
+      Deputy Keeper:
+        description: >-
+          Held by a Custodian of a Dark Work. Keeps the House when the Keeper is away and carries its count to the sanctuaries that ask for it.
+        heldBy: 1
+      Holder of the Count:
+        description: >-
+          Held by a Custodian of a Dark Work. Keeps the master tally of the white works, entered as each Rite of Last Tending is reported to the House.
+        heldBy: 1
+      Counter of the White:
+        description: >-
+          Held by a Custodian of a Dark Work. Keeps the count of the white works of one part of the island, and walks to see a work declared dead before the House enters it.
+        heldBy: 1
   seat: kuomethei
   population: {actual: null}
   economy: []

@@ -31,10 +31,14 @@ data:
         description: >-
           Presides over the council, speaks for the town to Sazumun and keeps the council's chest.
     offices:
-      First of the Council: >-
-        Held by a Householder, chosen by the council each spring before the boats go out. Presides over the council, speaks for the town to the Sazumun buyers and the city-state's tax collectors, and keeps the council's chest.
-      Keeper of the Strand: >-
-        Held by a Householder named by the council. Allots the beach of the southern cove and the drying racks among the boats, and keeps the reef channel's marks.
+      First of the Council:
+        description: >-
+          Held by a Householder, chosen by the council each spring before the boats go out. Presides over the council, speaks for the town to the Sazumun buyers and the city-state's tax collectors, and keeps the council's chest.
+        heldBy: 2
+      Keeper of the Strand:
+        description: >-
+          Held by a Householder named by the council. Allots the beach of the southern cove and the drying racks among the boats, and keeps the reef channel's marks.
+        heldBy: 2
   seat: hitusel
   population: {actual: null}
   territorial_population: {actual: 2000}

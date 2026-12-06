@@ -33,10 +33,14 @@ data:
         description: >-
           One of the College's finest singers, seated in the Bardic Circle and given the closed songs to hold.
     offices:
-      Master of the College: >-
-        Held by one Bard of the Circle. Keeps the curriculum and the degrees, and decides which workings are shown to which pupil and when.
-      Keeper of the Closed Songs: >-
-        Held by one Bard of the Circle. Holds the workings the College does not teach in the open, and decides each time whether one is sung.
+      Master of the College:
+        description: >-
+          Held by one Bard of the Circle. Keeps the curriculum and the degrees, and decides which workings are shown to which pupil and when.
+        heldBy: 3
+      Keeper of the Closed Songs:
+        description: >-
+          Held by one Bard of the Circle. Holds the workings the College does not teach in the open, and decides each time whether one is sung.
+        heldBy: 3
   seat: elanmere
   population: {actual: null}
   economy: []

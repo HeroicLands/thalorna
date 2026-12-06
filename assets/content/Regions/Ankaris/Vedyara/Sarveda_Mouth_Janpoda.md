@@ -40,20 +40,34 @@ data:
         description: >-
           Born to the priestly tarona, keeper of rite and learning, without whose sanction no act of the sabhra is complete.
     offices:
-      Sabhapavi: >-
-        The senior priest of the Mahajaya temple at Naughat, who convenes the sabhra, puts its questions and declares what it has agreed. Held by a Ritrija.
-      Smiritibhara: >-
-        The Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents, and recites them when the sabhra asks. Held by a Ritrija.
-      Koshadyoksha: >-
-        Superintendent of the temple treasury, answerable for the granary reserve, the endowments and the tithe rolls. Held by a Danhija or a Ritrija.
-      Ganoka: >-
-        The reckoner, who fixes the ritual calendar, keeps the survey of the fields and computes each village's share of the water. Held by a Ritrija.
-      Dutsa: >-
-        The envoy who carries the sabhra's word to a neighboring janpoda, to a patron court and to the Melka. Held by a Ritrija or a Sentija.
-      Senoni: >-
-        Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends. Held by a Sentija.
-      Sabhasadaka: >-
-        A seated member of the sabhra, sent by a constituent village at its turn or by a shrena holding a reserved seat, and answerable to those who sent him. Held by a Karmija or above.
+      Sabhapavi:
+        description: >-
+          The senior priest of the Mahajaya temple at Naughat, who convenes the sabhra, puts its questions and declares what it has agreed. Held by a Ritrija.
+        heldBy: 5
+      Smiritibhara:
+        description: >-
+          The Memory-Keeper, who holds the janpoda's genealogies, boundary records and precedents, and recites them when the sabhra asks. Held by a Ritrija.
+        heldBy: 5
+      Koshadyoksha:
+        description: >-
+          Superintendent of the temple treasury, answerable for the granary reserve, the endowments and the tithe rolls. Held by a Danhija or a Ritrija.
+        heldBy: 3
+      Ganoka:
+        description: >-
+          The reckoner, who fixes the ritual calendar, keeps the survey of the fields and computes each village's share of the water. Held by a Ritrija.
+        heldBy: 5
+      Dutsa:
+        description: >-
+          The envoy who carries the sabhra's word to a neighboring janpoda, to a patron court and to the Melka. Held by a Ritrija or a Sentija.
+        heldBy: 4
+      Senoni:
+        description: >-
+          Captain of the militia, raised from the villages at the sabhra's call and dismissed when the need ends. Held by a Sentija.
+        heldBy: 4
+      Sabhasadaka:
+        description: >-
+          A seated member of the sabhra, sent by a constituent village at its turn or by a shrena holding a reserved seat, and answerable to those who sent him. Held by a Karmija or above.
+        heldBy: 2
   seat: null
   range: [naughat]
   population: {actual: null}

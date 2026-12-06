@@ -37,18 +37,30 @@ data:
         description: >-
           Senior of a lineage, seated at the moot, whose memory of custom and precedent settles what the young dispute.
     offices:
-      Dovaq: >-
-        Chief of the tribe, speaking last at the moot and unable to raise a raid, move a camp or sell passage without its assent. Held by a Householder or an Elder.
-      Shaman: >-
-        Keeper of the storm rites, the weather-reading and the laying-out ground. Held by a Kinsman or above.
-      War Captain: >-
-        Leader of the warband, held by whoever the riders will follow. Held by a Kinsman or above.
-      Guide: >-
-        Holder of the tribe's routes and wells, sent with a caravan that has bought passage. Held by a Householder or an Elder.
-      Keeper of the Feud: >-
-        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by a Householder or an Elder.
-      Water-Warden: >-
-        Keeper of the tribe's wells and owned oases, and of the order in which the herds are watered. Held by a Householder or an Elder.
+      Dovaq:
+        description: >-
+          Chief of the tribe, speaking last at the moot and unable to raise a raid, move a camp or sell passage without its assent. Held by a Householder or an Elder.
+        heldBy: 3
+      Shaman:
+        description: >-
+          Keeper of the storm rites, the weather-reading and the laying-out ground. Held by a Kinsman or above.
+        heldBy: 2
+      War Captain:
+        description: >-
+          Leader of the warband, held by whoever the riders will follow. Held by a Kinsman or above.
+        heldBy: 2
+      Guide:
+        description: >-
+          Holder of the tribe's routes and wells, sent with a caravan that has bought passage. Held by a Householder or an Elder.
+        heldBy: 3
+      Keeper of the Feud:
+        description: >-
+          Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by a Householder or an Elder.
+        heldBy: 3
+      Water-Warden:
+        description: >-
+          Keeper of the tribe's wells and owned oases, and of the order in which the herds are watered. Held by a Householder or an Elder.
+        heldBy: 3
   seat: null
   range: [hskrrgn]
   population: {actual: 6000}

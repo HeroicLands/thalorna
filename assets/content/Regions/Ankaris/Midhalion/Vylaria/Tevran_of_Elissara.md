@@ -27,12 +27,18 @@ data:
         description: >-
           Sent by a guild to sit for it on the council of the Tevran, for the term the guild sets.
     offices:
-      Holkelros: >-
-        Held by a Kelros, chosen by the council for one year to preside over it, keep the charter and the city's seal, and answer for the city to the Orzas.
-      Keeper of the Light: >-
-        Held by a Tevran Member the council appoints, who keeps the light at the river mouth burning and the channel dredged, as the charter requires.
-      Kelros of the Watch: >-
-        Held by a Kelros, who sets which guild keeps which night of the city's watch.
+      Holkelros:
+        description: >-
+          Held by a Kelros, chosen by the council for one year to preside over it, keep the charter and the city's seal, and answer for the city to the Orzas.
+        heldBy: 2
+      Keeper of the Light:
+        description: >-
+          Held by a Tevran Member the council appoints, who keeps the light at the river mouth burning and the channel dredged, as the charter requires.
+        heldBy: 1
+      Kelros of the Watch:
+        description: >-
+          Held by a Kelros, who sets which guild keeps which night of the city's watch.
+        heldBy: 2
   seat: aelissium
   population: {actual: 40000}
   territorial_population: {actual: 40000}

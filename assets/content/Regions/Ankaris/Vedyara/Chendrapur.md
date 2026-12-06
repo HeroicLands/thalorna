@@ -43,20 +43,34 @@ data:
         description: >-
           The great king himself, raised by descent, confirmed by the temples, and seated at the head of the court the Nine Houses fill.
     offices:
-      Yuvarava: >-
-        The designated heir, commonly given the customs of the river mouth to govern as his apprenticeship. Held by a Sentija of the royal line.
-      Purohata: >-
-        Royal chaplain, who performs the rites on which the king's legitimacy rests. Held by a Ritrija.
-      Koshadyoksha: >-
-        Superintendent of the treasury, answerable for revenue, the gem-assay and the mint. Held by a Danhija or a Ritrija.
-      Dutsa: >-
-        Envoy to a foreign court, whose person is protected by custom on both sides of the passes. Held by a Ritrija or a Sentija.
-      Ganoka: >-
-        Court astrologer, fixing the auspicious hour for sailings, marriages and coronations. Held by a Ritrija.
-      Kulena: >-
-        Head of one of the Nine Houses, holding one of the nine seats at court, the charters of his own trade and the quarter of the city his house has always kept. Held by a Danhija.
-      Nau-senapavi: >-
-        Commander of the fleet, who answers for the river mouth and the coast and lets the galleys out by the sailing season. Held by a Sentija. The Maharava may name a man of another rung, who holds it on the king's word alone while the temples withhold their confirmation.
+      Yuvarava:
+        description: >-
+          The designated heir, commonly given the customs of the river mouth to govern as his apprenticeship. Held by a Sentija of the royal line.
+        heldBy: 4
+      Purohata:
+        description: >-
+          Royal chaplain, who performs the rites on which the king's legitimacy rests. Held by a Ritrija.
+        heldBy: 5
+      Koshadyoksha:
+        description: >-
+          Superintendent of the treasury, answerable for revenue, the gem-assay and the mint. Held by a Danhija or a Ritrija.
+        heldBy: 3
+      Dutsa:
+        description: >-
+          Envoy to a foreign court, whose person is protected by custom on both sides of the passes. Held by a Ritrija or a Sentija.
+        heldBy: 4
+      Ganoka:
+        description: >-
+          Court astrologer, fixing the auspicious hour for sailings, marriages and coronations. Held by a Ritrija.
+        heldBy: 5
+      Kulena:
+        description: >-
+          Head of one of the Nine Houses, holding one of the nine seats at court, the charters of his own trade and the quarter of the city his house has always kept. Held by a Danhija.
+        heldBy: 3
+      Nau-senapavi:
+        description: >-
+          Commander of the fleet, who answers for the river mouth and the coast and lets the galleys out by the sailing season. Held by a Sentija. The Maharava may name a man of another rung, who holds it on the king's word alone while the temples withhold their confirmation.
+        heldBy: 4
   seat: chendrapur2
   population: {actual: 6000000}
   territorial_population: {actual: 6000000}

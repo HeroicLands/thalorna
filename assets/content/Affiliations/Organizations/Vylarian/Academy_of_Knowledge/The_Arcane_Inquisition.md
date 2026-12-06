@@ -33,12 +33,18 @@ data:
         description: >-
           A senior inquirer who keeps one of the regional offices, assigns its sekeroi, and decides which dormant files are opened again.
     offices:
-      Head of the Sekran: >-
-        Held by a holsekeros whom the Verdan Maldor chooses and seats among its holmarendoi; answerable to the Verdan, and keeper of the register of the hunted and the first file of the commission.
-      Keeper of the Office: >-
-        Held by a holsekeros: charge of a regional office, its cells and its archive of files.
-      Warden of the Inner Keep: >-
-        Held by a sekeros: charge of one of the Sekran's holding places, and the only key to it.
+      Head of the Sekran:
+        description: >-
+          Held by a holsekeros whom the Verdan Maldor chooses and seats among its holmarendoi; answerable to the Verdan, and keeper of the register of the hunted and the first file of the commission.
+        heldBy: 3
+      Keeper of the Office:
+        description: >-
+          Held by a holsekeros: charge of a regional office, its cells and its archive of files.
+        heldBy: 3
+      Warden of the Inner Keep:
+        description: >-
+          Held by a sekeros: charge of one of the Sekran's holding places, and the only key to it.
+        heldBy: 2
   seat: orzara
   population: {actual: null}
   economy: []

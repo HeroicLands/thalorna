@@ -32,8 +32,10 @@ data:
         description: >-
           The archbishop of the Great Temple, ruling the city with its chapter.
     offices:
-      Prelate: >-
-        Held by the Prelate, elected by the chapter from its canons and holding for life. Presides over the chapter, rules and judges in the city under the royal charter, and seals the arbitrations and commissions of the faith's traveling priests.
+      Prelate:
+        description: >-
+          Held by the Prelate, elected by the chapter from its canons and holding for life. Presides over the chapter, rules and judges in the city under the royal charter, and seals the arbitrations and commissions of the faith's traveling priests.
+        heldBy: 3
   seat: polthamis
   population: {actual: 8000}
   territorial_population: {actual: 8000}

@@ -29,12 +29,18 @@ data:
         description: >-
           Born into the house of Hálvireth, or married into it, and sung in its line at the feast from the night of the naming.
     offices:
-      Head of the House of Hálvireth: >-
-        Held by one Of the Line. Holds the river-meadows and the house's proof, gives its feasts, and keeps its harper.
-      Heir of Hálvireth: >-
-        Held by one Of the Line. The head's eldest child, counted into the line at the naming feast.
-      Bard of the House: >-
-        Held by one Of the Meadows who is a Bard of the Colleges. Sings the line at the house's feasts exactly as the Colleges proved it.
+      Head of the House of Hálvireth:
+        description: >-
+          Held by one Of the Line. Holds the river-meadows and the house's proof, gives its feasts, and keeps its harper.
+        heldBy: 2
+      Heir of Hálvireth:
+        description: >-
+          Held by one Of the Line. The head's eldest child, counted into the line at the naming feast.
+        heldBy: 2
+      Bard of the House:
+        description: >-
+          Held by one Of the Meadows who is a Bard of the Colleges. Sings the line at the house's feasts exactly as the Colleges proved it.
+        heldBy: 1
   seat: null
   range: [beravriver, elanmere]
   population: {actual: null}

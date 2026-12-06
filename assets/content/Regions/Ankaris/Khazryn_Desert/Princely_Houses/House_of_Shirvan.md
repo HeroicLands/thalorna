@@ -33,14 +33,22 @@ data:
         description: >-
           A senior kinsman whose counsel binds the prince in practice if not in form, and who goes with the prince to the Council.
     offices:
-      Heir-in-Exile of Shirvan: >-
-        Held by a Kinsman of the House. Heads the house, keeps its court at Amradad and its claim to the city, and sits at the Council of the Princes as First of the Seven.
-      Keeper of the Case: >-
-        Held by a Kinsman of the House or a scholar Of the Court. Keeps the library of the house's legal and historical case for the recovery of Shirvan, and enters every tablet that comes out of the city into it.
-      Keeper of the First Tablet: >-
-        Held by an Elder of the House. Keeps the tablet the first lineage pressed at the spring, and shows it to nobody outside the house.
-      Steward of the Exile Court: >-
-        Held by a Kinsman of the House. Runs the court's household, revenues and clients in Amradad.
+      Heir-in-Exile of Shirvan:
+        description: >-
+          Held by a Kinsman of the House. Heads the house, keeps its court at Amradad and its claim to the city, and sits at the Council of the Princes as First of the Seven.
+        heldBy: 2
+      Keeper of the Case:
+        description: >-
+          Held by a Kinsman of the House or a scholar Of the Court. Keeps the library of the house's legal and historical case for the recovery of Shirvan, and enters every tablet that comes out of the city into it.
+        heldBy: 1
+      Keeper of the First Tablet:
+        description: >-
+          Held by an Elder of the House. Keeps the tablet the first lineage pressed at the spring, and shows it to nobody outside the house.
+        heldBy: 3
+      Steward of the Exile Court:
+        description: >-
+          Held by a Kinsman of the House. Runs the court's household, revenues and clients in Amradad.
+        heldBy: 2
   seat: null
   range: [oasishirvn]
   population: {actual: 800}

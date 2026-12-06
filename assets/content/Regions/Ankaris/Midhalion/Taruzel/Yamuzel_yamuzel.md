@@ -33,20 +33,34 @@ data:
         description: >-
           Having commanded a squadron of the city's warships, and head of one of the admirals' families on the strength of it.
     offices:
-      First of the Council: >-
-        Held by a Freeman or an Admiral who sits as a Councilor, elected by the Admiral's Council for a fixed term. Presides over the council and holds the city's seal.
-      Councilor: >-
-        Held by a Freeman or an Admiral, by the weight of his house, which is usually a naval one. Sits on the Admiral's Council.
-      Captain: >-
-        Held by a Freeman or an Admiral. Commands a ship of the city, and counts her in his family's standing.
-      Warden of the Strait Fortress: >-
-        Held by an Admiral. Commands the fortress over the narrows, under whose walls every hull passing through the archipelago must go.
-      Master of the Naval Yards: >-
-        Held by an Admiral, or by a Freeman who commands a ship. Keeps the yards that build and maintain the Confederation's warships.
-      Commander of the Marines: >-
-        Held by an Admiral. Commands the marine infantry, the nearest thing Taruzel has to a professional standing army.
-      Harbormaster: >-
-        Held by a Freeman who commands a ship, named by the council. Keeps the port, its pilots and the order of ships at the Fleet Review.
+      First of the Council:
+        description: >-
+          Held by a Freeman or an Admiral who sits as a Councilor, elected by the Admiral's Council for a fixed term. Presides over the council and holds the city's seal.
+        heldBy: 3
+      Councilor:
+        description: >-
+          Held by a Freeman or an Admiral, by the weight of his house, which is usually a naval one. Sits on the Admiral's Council.
+        heldBy: 3
+      Captain:
+        description: >-
+          Held by a Freeman or an Admiral. Commands a ship of the city, and counts her in his family's standing.
+        heldBy: 3
+      Warden of the Strait Fortress:
+        description: >-
+          Held by an Admiral. Commands the fortress over the narrows, under whose walls every hull passing through the archipelago must go.
+        heldBy: 4
+      Master of the Naval Yards:
+        description: >-
+          Held by an Admiral, or by a Freeman who commands a ship. Keeps the yards that build and maintain the Confederation's warships.
+        heldBy: 3
+      Commander of the Marines:
+        description: >-
+          Held by an Admiral. Commands the marine infantry, the nearest thing Taruzel has to a professional standing army.
+        heldBy: 4
+      Harbormaster:
+        description: >-
+          Held by a Freeman who commands a ship, named by the council. Keeps the port, its pilots and the order of ships at the Fleet Review.
+        heldBy: 3
   seat: yamuzel2
   population: {actual: 2200000}
   territorial_population: {actual: 2200000}

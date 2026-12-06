@@ -42,24 +42,42 @@ data:
         The Ten Magistrates of the Dead, each presiding over a different category of moral failing. Held by a spirit of the celestial administration, never by a mortal member.
       Halei: >-
         Transit Spirits, who escort souls from death to processing. Held by a spirit of the celestial administration, never by a mortal member.
-      Chief Intendant: >-
-        Senior mortal officer of this bureau's temples, who signs what is transmitted upward. Held by a Clerk.
-      Registrar: >-
-        Keeps the region's ledgers and rules whether a petition is correctly addressed and supported by precedent. Held by a Clerk.
-      Seal-Holder: >-
-        Holds the stamps this bureau requires; an unsealed petition is not a petition. Held by a Clerk.
-      Master of Forms: >-
-        Holds the opening formulae and order of citation, and does not teach them outside the temple. Held by a Clerk.
-      Illuminator: >-
-        Paints the scenes, creatures and divine symbolism a weighty petition carries, on which its reception measurably depends. Held by a Clerk.
-      Clerk of Transmission: >-
-        Conducts the burning that files a sealed petition. A petition burned at the wrong censer reaches the wrong bureau and is lost. Held by a Clerk.
-      Receiver of Tribute: >-
-        Takes the sacrifice that pays a petition's carriage, and enters its value to the petitioner's credit. Held by a Clerk.
-      Advocate: >-
-        Prosecutes appeals before the Supreme Administrative Court, citing precedent against a ruling. Most fail; the avenue exists. Held by a Clerk.
-      Intendant: >-
-        Heads one bureau's temple in a province, answering for its filings, its revenues and its record-keeping, and hiring the scholars who research precedent for difficult petitions. Held by a Clerk.
+      Chief Intendant:
+        description: >-
+          Senior mortal officer of this bureau's temples, who signs what is transmitted upward. Held by a Clerk.
+        heldBy: 3
+      Registrar:
+        description: >-
+          Keeps the region's ledgers and rules whether a petition is correctly addressed and supported by precedent. Held by a Clerk.
+        heldBy: 3
+      Seal-Holder:
+        description: >-
+          Holds the stamps this bureau requires; an unsealed petition is not a petition. Held by a Clerk.
+        heldBy: 3
+      Master of Forms:
+        description: >-
+          Holds the opening formulae and order of citation, and does not teach them outside the temple. Held by a Clerk.
+        heldBy: 3
+      Illuminator:
+        description: >-
+          Paints the scenes, creatures and divine symbolism a weighty petition carries, on which its reception measurably depends. Held by a Clerk.
+        heldBy: 3
+      Clerk of Transmission:
+        description: >-
+          Conducts the burning that files a sealed petition. A petition burned at the wrong censer reaches the wrong bureau and is lost. Held by a Clerk.
+        heldBy: 3
+      Receiver of Tribute:
+        description: >-
+          Takes the sacrifice that pays a petition's carriage, and enters its value to the petitioner's credit. Held by a Clerk.
+        heldBy: 3
+      Advocate:
+        description: >-
+          Prosecutes appeals before the Supreme Administrative Court, citing precedent against a ruling. Most fail; the avenue exists. Held by a Clerk.
+        heldBy: 3
+      Intendant:
+        description: >-
+          Heads one bureau's temple in a province, answering for its filings, its revenues and its record-keeping, and hiring the scholars who research precedent for difficult petitions. Held by a Clerk.
+        heldBy: 3
   seat: null
   population: {actual: null}
   economy: [lore-tantsoucrncy]

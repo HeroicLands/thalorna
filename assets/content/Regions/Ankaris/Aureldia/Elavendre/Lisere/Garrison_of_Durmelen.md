@@ -37,12 +37,18 @@ data:
         description: >-
           Commands the whole garrison under the crown's commission, with the right to take the fort's command when the Castellan falls.
     offices:
-      Castellan: >-
-        Held by a Captain whom the crown names. Answers to the crown for the fort, its garrison, its stores and its defense, and judges the garrison's quarrels.
-      Muster-Serjeant: >-
-        Held by a Serjeant named by the Castellan. Keeps the levy rolls of the shore's villages and calls each village's turn to the fort.
-      Keeper of the Great Fire: >-
-        Held by a Serjeant named by the Castellan. Keeps the beacon on the tower laid and lit, and answers for the signals sent from it to the shore.
+      Castellan:
+        description: >-
+          Held by a Captain whom the crown names. Answers to the crown for the fort, its garrison, its stores and its defense, and judges the garrison's quarrels.
+        heldBy: 4
+      Muster-Serjeant:
+        description: >-
+          Held by a Serjeant named by the Castellan. Keeps the levy rolls of the shore's villages and calls each village's turn to the fort.
+        heldBy: 3
+      Keeper of the Great Fire:
+        description: >-
+          Held by a Serjeant named by the Castellan. Keeps the beacon on the tower laid and lit, and answers for the signals sent from it to the shore.
+        heldBy: 3
   seat: durmelen
   population: {actual: 340}
   territorial_population: {actual: 340}

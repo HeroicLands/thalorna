@@ -32,10 +32,14 @@ data:
         description: >-
           A merchant or a master craftsman of the town with a seat on its council.
     offices:
-      First of the Council: >-
-        Held by a Councilor, chosen by the council. Presides over its sittings and speaks for Herthema.
-      Keeper of the Roll: >-
-        Held by a Councilor named by the council. Keeps the sellswords' roll of Herthema, entering the men who may take hire in the town lawfully and striking those who may not.
+      First of the Council:
+        description: >-
+          Held by a Councilor, chosen by the council. Presides over its sittings and speaks for Herthema.
+        heldBy: 3
+      Keeper of the Roll:
+        description: >-
+          Held by a Councilor named by the council. Keeps the sellswords' roll of Herthema, entering the men who may take hire in the town lawfully and striking those who may not.
+        heldBy: 3
   seat: herthema
   population: {actual: null}
   territorial_population: {actual: 4000}

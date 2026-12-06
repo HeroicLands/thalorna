@@ -39,16 +39,26 @@ data:
         description: >-
           Long enough of the fellowship that its customs are remembered through them.
     offices:
-      First Speaker: >-
-        Elected by the companies each year. Presides over the Convocation of Companies, puts a play to it for endorsement and speaks for the fellowship when a production it has endorsed is attacked. Held by a Full Member or an Elder Member.
-      Master of the Stage: >-
-        Elected each year. Settles which company mounts which play in which season, so that endorsed work is not staged against itself. Held by a Full Member or an Elder Member.
-      Mistress of the Patrons: >-
-        Elected each year. Admits patrons on a member's sponsorship and keeps the fellowship's dealings with them. Held by a Full Member or an Elder Member.
-      Keeper of the Repertoire: >-
-        Elected each year. Records the Convocation's deliberations and keeps the list of endorsed plays. Held by a Full Member or an Elder Member.
-      "Officer": >-
-        Elected for the year to a standing office of the Convocation of Companies—the stage, the patrons or the repertoire. Held by a Full Member or an Elder Member.
+      First Speaker:
+        description: >-
+          Elected by the companies each year. Presides over the Convocation of Companies, puts a play to it for endorsement and speaks for the fellowship when a production it has endorsed is attacked. Held by a Full Member or an Elder Member.
+        heldBy: 3
+      Master of the Stage:
+        description: >-
+          Elected each year. Settles which company mounts which play in which season, so that endorsed work is not staged against itself. Held by a Full Member or an Elder Member.
+        heldBy: 3
+      Mistress of the Patrons:
+        description: >-
+          Elected each year. Admits patrons on a member's sponsorship and keeps the fellowship's dealings with them. Held by a Full Member or an Elder Member.
+        heldBy: 3
+      Keeper of the Repertoire:
+        description: >-
+          Elected each year. Records the Convocation's deliberations and keeps the list of endorsed plays. Held by a Full Member or an Elder Member.
+        heldBy: 3
+      "Officer":
+        description: >-
+          Elected for the year to a standing office of the Convocation of Companies—the stage, the patrons or the repertoire. Held by a Full Member or an Elder Member.
+        heldBy: 3
   seat: jalnazdal
   population: {actual: null}
   economy: [affiliation-tevran]

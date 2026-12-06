@@ -24,7 +24,9 @@ data:
         description: >-
           Lives in Veridon under its council.
     offices:
-      "Village Councilor": "Member of the village council, held by a Resident; the councilors govern the village together, with no single head."
+      "Village Councilor":
+        description: "Member of the village council, held by a Resident; the councilors govern the village together, with no single head."
+        heldBy: 1
   seat: veridon
   population: {actual: null}
   territorial_population: {actual: 600}

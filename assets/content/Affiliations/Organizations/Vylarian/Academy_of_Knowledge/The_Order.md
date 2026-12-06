@@ -41,10 +41,14 @@ data:
         description: >-
           The single most powerful position in the arcane world, elected by the holmarendoi for life, presiding over the Verdan Maldor and speaking for the Order to foreign powers.
     offices:
-      Zetmarendos: >-
-        Elected by the holmarendoi for life, presiding over the Verdan Maldor and speaking for the Order to foreign powers. Held by a Zetmarendos.
-      Holmarendos: >-
-        A seat on the Verdan Maldor, by appointment of the existing Verdan, typically with the leadership of a chapter. Held by a Marendos.
+      Zetmarendos:
+        description: >-
+          Elected by the holmarendoi for life, presiding over the Verdan Maldor and speaking for the Order to foreign powers. Held by a Zetmarendos.
+        heldBy: 5
+      Holmarendos:
+        description: >-
+          A seat on the Verdan Maldor, by appointment of the existing Verdan, typically with the leadership of a chapter. Held by a Marendos.
+        heldBy: 4
   seat: orzara
   population: {actual: null}
   economy: []

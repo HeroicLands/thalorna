@@ -40,28 +40,50 @@ data:
         description: >-
           Bears a charge on the renown a deed has already won, assisting the village's three elders in everyday duties; the apprentice who will succeed a Shaman, the hunting-band leader who may yet be raised to War Chief, and the other help a seat's work requires. The three seats that govern a village are filled from this standing.
     offices:
-      Weskár: >-
-        Shaman of a village, keeper of its one totem and every rite and spiritual need of its people; one of the three co-equal elders, the [[lore-frodradrnk|Frodrád]]. Held by a Hrodthúl.
-      Rikár: >-
-        Chairs a gathering of several villages' elders called to answer imminent danger, keeping its peace and the order of its speaking; the elders choose one of their number, and the charge ends when they disperse. Held by a Hrodthúl.
-      Harthúl: >-
-        War Chief of a village; one may command several villages only when their elders agree to face an imminent danger together, and that wider command ends with the response; see [[lore-frodradrnk|Frodrád]]. Held by a Hrodthúl.
-      Theodár: >-
-        Answers for the village in everything that is neither war nor the spirit's business—its trade and custom, a particular dispute it accepts for arbitration, and blood owed and paid between kindreds; see [[lore-frodradrnk|Frodrád]]. Held by a Hrodthúl.
-      Domrád: >-
-        Arbiter of a village's customs, or of a particular dispute whose parties accept the judgment; no common court stands above the villages. Held by a Hrodthúl.
-      Hildskald: >-
-        Reciter of a battle, who holds a fight word for word for the tellings and recites its dead at Weskskald. Held by a Druthmund or above.
-      Frithmund: >-
-        Holder of the peace at a meeting or seasonal market by the custom observed by those present, without a wider command. Held by a Druthmund or above.
-      Thalthúl: >-
-        Keeper of a village's wells, springs or pastures and of the order in which they are used. Held by a Druthmund or above.
-      Vethrith: >-
-        Holder of the routes—their water, their seasons and their dangers—and hired at a price accordingly. Held by a Druthmund or above.
-      Athalthúl: >-
-        Sent by a village to treat with a settled power and protected by custom while carrying its word. Held by a Druthmund or above.
-      Skathár: >-
-        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by a Hrodthúl.
+      Weskár:
+        description: >-
+          Shaman of a village, keeper of its one totem and every rite and spiritual need of its people; one of the three co-equal elders, the [[lore-frodradrnk|Frodrád]]. Held by a Hrodthúl.
+        heldBy: 4
+      Rikár:
+        description: >-
+          Chairs a gathering of several villages' elders called to answer imminent danger, keeping its peace and the order of its speaking; the elders choose one of their number, and the charge ends when they disperse. Held by a Hrodthúl.
+        heldBy: 4
+      Harthúl:
+        description: >-
+          War Chief of a village; one may command several villages only when their elders agree to face an imminent danger together, and that wider command ends with the response; see [[lore-frodradrnk|Frodrád]]. Held by a Hrodthúl.
+        heldBy: 4
+      Theodár:
+        description: >-
+          Answers for the village in everything that is neither war nor the spirit's business—its trade and custom, a particular dispute it accepts for arbitration, and blood owed and paid between kindreds; see [[lore-frodradrnk|Frodrád]]. Held by a Hrodthúl.
+        heldBy: 4
+      Domrád:
+        description: >-
+          Arbiter of a village's customs, or of a particular dispute whose parties accept the judgment; no common court stands above the villages. Held by a Hrodthúl.
+        heldBy: 4
+      Hildskald:
+        description: >-
+          Reciter of a battle, who holds a fight word for word for the tellings and recites its dead at Weskskald. Held by a Druthmund or above.
+        heldBy: 3
+      Frithmund:
+        description: >-
+          Holder of the peace at a meeting or seasonal market by the custom observed by those present, without a wider command. Held by a Druthmund or above.
+        heldBy: 3
+      Thalthúl:
+        description: >-
+          Keeper of a village's wells, springs or pastures and of the order in which they are used. Held by a Druthmund or above.
+        heldBy: 3
+      Vethrith:
+        description: >-
+          Holder of the routes—their water, their seasons and their dangers—and hired at a price accordingly. Held by a Druthmund or above.
+        heldBy: 3
+      Athalthúl:
+        description: >-
+          Sent by a village to treat with a settled power and protected by custom while carrying its word. Held by a Druthmund or above.
+        heldBy: 3
+      Skathár:
+        description: >-
+          Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by a Hrodthúl.
+        heldBy: 4
   population: {actual: 500000}
   economy: [affiliation-danvar, lore-bartercnmy, lore-kinhalcrdt, lore-vylrncrncy]
   lore: [varokhiclt]

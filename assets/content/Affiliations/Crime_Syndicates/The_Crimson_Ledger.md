@@ -35,8 +35,10 @@ data:
     offices:
       Council of Principals: >-
         Held collectively by the principals in Besikar and Yamuzel. It directs the network's dealings through its managers; no single principal holds the council's authority alone.
-      Manager of Operations: >-
-        Held by a Manager, directing loan collection, bribery schedules and laundering flows for the businesses in that manager's charge.
+      Manager of Operations:
+        description: >-
+          Held by a Manager, directing loan collection, bribery schedules and laundering flows for the businesses in that manager's charge.
+        heldBy: 2
       Handler: >-
         The immediate contact who gives a local crew its orders and keeps its enforcers apart from the counting houses above them.
   seat: null

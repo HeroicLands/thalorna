@@ -37,16 +37,26 @@ data:
         description: >-
           Senior of a clan, whose memory of grazing, water and old bargains with the border selatu settles what the young dispute.
     offices:
-      Headman: >-
-        Head of the tribe, holding by descent and consent together and losing it when either fails. Held by a Tent-Father or an Elder.
-      Elder of the Grazing: >-
-        Assigner of the forage belts, who says which clan grazes where in each season. Held by an Elder.
-      Hirer of Riders: >-
-        Agent who contracts the tribe's young horsemen to caravans and free companies and takes the tribe's share of their pay. Held by a Tent-Father.
-      Keeper of the Feud: >-
-        Recorder of blood owed and blood paid between clans, without whom a settlement cannot be reckoned. Held by a Tent-Father or an Elder.
-      Envoy to the Selatu: >-
-        Sent to treat with the Halzi'a of the grazing selatu over strayed herds, shared wells and the dry-season frontier. Held by a Tent-Father or an Elder.
+      Headman:
+        description: >-
+          Head of the tribe, holding by descent and consent together and losing it when either fails. Held by a Tent-Father or an Elder.
+        heldBy: 3
+      Elder of the Grazing:
+        description: >-
+          Assigner of the forage belts, who says which clan grazes where in each season. Held by an Elder.
+        heldBy: 4
+      Hirer of Riders:
+        description: >-
+          Agent who contracts the tribe's young horsemen to caravans and free companies and takes the tribe's share of their pay. Held by a Tent-Father.
+        heldBy: 3
+      Keeper of the Feud:
+        description: >-
+          Recorder of blood owed and blood paid between clans, without whom a settlement cannot be reckoned. Held by a Tent-Father or an Elder.
+        heldBy: 3
+      Envoy to the Selatu:
+        description: >-
+          Sent to treat with the Halzi'a of the grazing selatu over strayed herds, shared wells and the dry-season frontier. Held by a Tent-Father or an Elder.
+        heldBy: 3
   seat: hasembecamp
   settlements:
     - settlement: Tarembe Camp

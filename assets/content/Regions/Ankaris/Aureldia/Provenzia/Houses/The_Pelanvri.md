@@ -29,8 +29,10 @@ data:
         description: >-
           Born a Pélanvri or married into the house, and entitled to its colors and its name.
     offices:
-      Head of the Pélanvri: >-
-        Held by one Of the House, the Earl of Degavel. Holds the earldom and Degavel Castle of the crown, heads the house, and places its sons and kinsmen.
+      Head of the Pélanvri:
+        description: >-
+          Held by one Of the House, the Earl of Degavel. Holds the earldom and Degavel Castle of the crown, heads the house, and places its sons and kinsmen.
+        heldBy: 2
   seat: degavelcstl
   population: {actual: null}
   economy: []

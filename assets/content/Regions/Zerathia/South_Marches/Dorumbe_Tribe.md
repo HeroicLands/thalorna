@@ -37,16 +37,26 @@ data:
         description: >-
           Senior of a clan, whose memory of well-rights and of blood owed and paid settles what the young dispute.
     offices:
-      Headman: >-
-        Head of the tribe, holding by descent and consent together and losing it when either fails. Held by a Herd-Master or an Elder.
-      Elder of the Wells: >-
-        Keeper of every claim to water in the tribe's country, who says which clan waters where and in what order. Held by an Elder.
-      Tribute-Bearer: >-
-        The headman's deputy, who drives the tribute stock to the frontier posts and treats with the Hégissa for the grazing it buys. Held by a Herd-Master or an Elder.
-      Keeper of the Feud: >-
-        Recorder of blood owed and blood paid between clans, without whom a settlement cannot be reckoned. Held by a Herd-Master or an Elder.
-      Master of Riders: >-
-        Captain of the tribe's young horsemen when they ride together against raiders or for hire. Held by a Rider or above.
+      Headman:
+        description: >-
+          Head of the tribe, holding by descent and consent together and losing it when either fails. Held by a Herd-Master or an Elder.
+        heldBy: 3
+      Elder of the Wells:
+        description: >-
+          Keeper of every claim to water in the tribe's country, who says which clan waters where and in what order. Held by an Elder.
+        heldBy: 4
+      Tribute-Bearer:
+        description: >-
+          The headman's deputy, who drives the tribute stock to the frontier posts and treats with the Hégissa for the grazing it buys. Held by a Herd-Master or an Elder.
+        heldBy: 3
+      Keeper of the Feud:
+        description: >-
+          Recorder of blood owed and blood paid between clans, without whom a settlement cannot be reckoned. Held by a Herd-Master or an Elder.
+        heldBy: 3
+      Master of Riders:
+        description: >-
+          Captain of the tribe's young horsemen when they ride together against raiders or for hire. Held by a Rider or above.
+        heldBy: 2
   seat: dorumbecamp
   settlements:
     - settlement: Ngarali Well

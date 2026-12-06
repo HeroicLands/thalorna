@@ -31,14 +31,22 @@ data:
         description: >-
           Head of a house holding one of the town's licenses to sell attar, perfume, honey or freight, and with it a vote for the board.
     offices:
-      First of the Board: >-
-        Held by a Licensed House who sits as a Member of the Board, elected by the board for a term of four years. Presides over the board and holds the town's seal.
-      Member of the Board: >-
-        Held by a Licensed House, elected by the licensed houses of one of the town's trades. Sits on the Guild Board for that trade.
-      Warden of the Seals: >-
-        Held by a Freeman named by the board. Keeps an impression of every still-house seal on Milazun and compares any seal brought to the guild hall against it.
-      Harbormaster: >-
-        Held by a Licensed House named by the board. Keeps the quay and collects the dues on every flask and jar loaded there.
+      First of the Board:
+        description: >-
+          Held by a Licensed House who sits as a Member of the Board, elected by the board for a term of four years. Presides over the board and holds the town's seal.
+        heldBy: 3
+      Member of the Board:
+        description: >-
+          Held by a Licensed House, elected by the licensed houses of one of the town's trades. Sits on the Guild Board for that trade.
+        heldBy: 3
+      Warden of the Seals:
+        description: >-
+          Held by a Freeman named by the board. Keeps an impression of every still-house seal on Milazun and compares any seal brought to the guild hall against it.
+        heldBy: 2
+      Harbormaster:
+        description: >-
+          Held by a Licensed House named by the board. Keeps the quay and collects the dues on every flask and jar loaded there.
+        heldBy: 3
   seat: shamular
   population: {actual: null}
   territorial_population: {actual: 12000}

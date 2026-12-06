@@ -29,16 +29,26 @@ data:
         description: >-
           A soldier-settler of a garrison colony, who holds his land for service on the march and answers its muster.
     offices:
-      Prince: >-
-        Of the Zhazho, holding the north and its marches for the Emperor with their armies and sorcerers, and answering to the Emperor alone. Held by a Subject of the Zhazho caste.
-      Commandant of the Marches: >-
-        Wohou officer over the watchtowers, the signal fires and the garrison colonies of the northern frontier. Held by a Subject of the Wohou caste.
-      Keeper of the Muster Rolls: >-
-        Tanchei officer who keeps the rolls of the garrison colonies, by which each colonist's land is held and each muster called. Held by a Subject of the Tanchei caste.
-      Magistrate: >-
-        Reads the Teng Lou in the Prince's courts and hears the cases of a district behind the marches. Held by a Subject.
-      "Officer": >-
-        A Wohou who commands a tower, a garrison colony or a field army of the Prince's, or holds a district's revenue, courts and corvée. Held by a Subject of the Wohou caste.
+      Prince:
+        description: >-
+          Of the Zhazho, holding the north and its marches for the Emperor with their armies and sorcerers, and answering to the Emperor alone. Held by a Subject of the Zhazho caste.
+        heldBy: 1
+      Commandant of the Marches:
+        description: >-
+          Wohou officer over the watchtowers, the signal fires and the garrison colonies of the northern frontier. Held by a Subject of the Wohou caste.
+        heldBy: 1
+      Keeper of the Muster Rolls:
+        description: >-
+          Tanchei officer who keeps the rolls of the garrison colonies, by which each colonist's land is held and each muster called. Held by a Subject of the Tanchei caste.
+        heldBy: 1
+      Magistrate:
+        description: >-
+          Reads the Teng Lou in the Prince's courts and hears the cases of a district behind the marches. Held by a Subject.
+        heldBy: 1
+      "Officer":
+        description: >-
+          A Wohou who commands a tower, a garrison colony or a field army of the Prince's, or holds a district's revenue, courts and corvée. Held by a Subject of the Wohou caste.
+        heldBy: 1
   seat: kwozheng
   population: {actual: 20000000}
   territorial_population: {actual: 20000000}

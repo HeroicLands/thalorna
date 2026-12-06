@@ -29,8 +29,10 @@ data:
         description: >-
           Born of the line that holds the estate, or married into it, and sharing in the estate's income and the house's seat.
     offices:
-      Head of House Kórisvar: >-
-        Held by one Of the Main Line. Holds the Kórisvar estate, the fishing rights and the share of the salt pans, sits on Lizela's charter council, and answers for every Kórisvar.
+      Head of House Kórisvar:
+        description: >-
+          Held by one Of the Main Line. Holds the Kórisvar estate, the fishing rights and the share of the salt pans, sits on Lizela's charter council, and answers for every Kórisvar.
+        heldBy: 2
   seat: lizela
   population: {actual: null}
   economy: []

@@ -33,10 +33,14 @@ data:
         description: >-
           Kin who is a registered master shipwright of the Vezakuni, with a seat at the head's table and the right to sign the house's drawings.
     offices:
-      Master Designer: >-
-        Held by a Master of the Blood. Head of the house; holds its drawings and its loft, signs every set of lines that leaves it, and sits for the shipwrights on the council of Bazunel.
-      Keeper of the Drawings: >-
-        Held by Kin of the House. Keeps the house's drawings under lock, copies them for the yards that pay for them, and knows where every copy is.
+      Master Designer:
+        description: >-
+          Held by a Master of the Blood. Head of the house; holds its drawings and its loft, signs every set of lines that leaves it, and sits for the shipwrights on the council of Bazunel.
+        heldBy: 3
+      Keeper of the Drawings:
+        description: >-
+          Held by Kin of the House. Keeps the house's drawings under lock, copies them for the yards that pay for them, and knows where every copy is.
+        heldBy: 2
   seat: bazunel2
   population: {actual: null}
   economy: []

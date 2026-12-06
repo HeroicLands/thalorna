@@ -32,22 +32,38 @@ data:
         description: >-
           A noble, the rank of one born or married into a titled house. Estate-rulers, ladies of the court and the hereditary governors of a selat are all Zabu, and the standing descends with the house.
     offices:
-      Overseer of the Sea-Gate: >-
-        Named by the Gar-Au and keeping office at Gar-Anlaghet, he collects the Gar-Au's customs duty at the ten delta selatu, licenses the foreign factors and their warehouses, and answers to the throne for the customs. Each selat keeps its own harbor fees. Held by a Zabu.
-      Halzi'a: >-
-        Hereditary governor of one of the ten delta selatu, as much merchant and diplomat as governor. Held by a Zabu.
-      Harbor-Master: >-
-        Keeper of a delta port's quays and anchorage, who berths the ships, holds the bonded warehouses and settles the quarrels of the waterfront. Held by a Zabu.
-      Customs-Scribe: >-
-        Assessor of the dues on a cargo, entering every bale and jar that crosses a quay in the customs rolls. Held by a Zelar.
-      Dike-Warden: >-
-        Keeper of a stretch of the delta's dikes, channels and marsh-cuts, on which the garden strip and the ports both depend. Held by a Zabu.
-      Overseer of Scribes: >-
-        Head of a selat's bureau, where the trade of the delta is reckoned for the treasury. Held by a Zelar.
-      Legha'lutu: >-
-        Ruler of an estate—manor, fields and village—answerable to the Halzi'a. Held by a Zabu.
-      Zabet'lutu: >-
-        Mistress of an estate, holding the same authority in her own right. Held by a Zabu.
+      Overseer of the Sea-Gate:
+        description: >-
+          Named by the Gar-Au and keeping office at Gar-Anlaghet, he collects the Gar-Au's customs duty at the ten delta selatu, licenses the foreign factors and their warehouses, and answers to the throne for the customs. Each selat keeps its own harbor fees. Held by a Zabu.
+        heldBy: 3
+      Halzi'a:
+        description: >-
+          Hereditary governor of one of the ten delta selatu, as much merchant and diplomat as governor. Held by a Zabu.
+        heldBy: 3
+      Harbor-Master:
+        description: >-
+          Keeper of a delta port's quays and anchorage, who berths the ships, holds the bonded warehouses and settles the quarrels of the waterfront. Held by a Zabu.
+        heldBy: 3
+      Customs-Scribe:
+        description: >-
+          Assessor of the dues on a cargo, entering every bale and jar that crosses a quay in the customs rolls. Held by a Zelar.
+        heldBy: 2
+      Dike-Warden:
+        description: >-
+          Keeper of a stretch of the delta's dikes, channels and marsh-cuts, on which the garden strip and the ports both depend. Held by a Zabu.
+        heldBy: 3
+      Overseer of Scribes:
+        description: >-
+          Head of a selat's bureau, where the trade of the delta is reckoned for the treasury. Held by a Zelar.
+        heldBy: 2
+      Legha'lutu:
+        description: >-
+          Ruler of an estate—manor, fields and village—answerable to the Halzi'a. Held by a Zabu.
+        heldBy: 3
+      Zabet'lutu:
+        description: >-
+          Mistress of an estate, holding the same authority in her own right. Held by a Zabu.
+        heldBy: 3
   seat: garanlaghet
   population: {actual: 6000000}
   territorial_population: {actual: 6000000}

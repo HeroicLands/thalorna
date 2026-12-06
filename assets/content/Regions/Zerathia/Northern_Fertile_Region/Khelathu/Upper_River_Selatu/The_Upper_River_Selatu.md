@@ -32,20 +32,34 @@ data:
         description: >-
           A noble, the rank of one born or married into a titled house. Estate-rulers, ladies of the court and the hereditary governors of a selat are all Zabu, and the standing descends with the house.
     offices:
-      Overseer of the Granaries: >-
-        Named by the Gar-Au and keeping office at Anlagh-Zetun, he reckons the grain-render of the eighteen selatu after each harvest and reports to the throne what each owes. The stores stay under the Halzi'a of Anlagh-Zetun. Held by a Zabu.
-      Halzi'a: >-
-        Hereditary governor of one of the eighteen river selatu, a landowner whose wealth is reckoned in granaries. Held by a Zabu.
-      Granary-Keeper: >-
-        Warden of a selat's granaries, answerable for every sack received in render and every sack sent downriver. Held by a Zabu.
-      Canal-Warden: >-
-        Keeper of the irrigation works on which the selat's harvest—and its tax—depends. Held by a Zabu.
-      Overseer of Scribes: >-
-        Head of a selat's bureau, where the fields are measured again after each flood and the render is assessed. Held by a Zelar.
-      Legha'lutu: >-
-        Ruler of an estate—manor, fields and village—answerable to the Halzi'a. Held by a Zabu.
-      Zabet'lutu: >-
-        Mistress of an estate, holding the same authority in her own right. Held by a Zabu.
+      Overseer of the Granaries:
+        description: >-
+          Named by the Gar-Au and keeping office at Anlagh-Zetun, he reckons the grain-render of the eighteen selatu after each harvest and reports to the throne what each owes. The stores stay under the Halzi'a of Anlagh-Zetun. Held by a Zabu.
+        heldBy: 3
+      Halzi'a:
+        description: >-
+          Hereditary governor of one of the eighteen river selatu, a landowner whose wealth is reckoned in granaries. Held by a Zabu.
+        heldBy: 3
+      Granary-Keeper:
+        description: >-
+          Warden of a selat's granaries, answerable for every sack received in render and every sack sent downriver. Held by a Zabu.
+        heldBy: 3
+      Canal-Warden:
+        description: >-
+          Keeper of the irrigation works on which the selat's harvest—and its tax—depends. Held by a Zabu.
+        heldBy: 3
+      Overseer of Scribes:
+        description: >-
+          Head of a selat's bureau, where the fields are measured again after each flood and the render is assessed. Held by a Zelar.
+        heldBy: 2
+      Legha'lutu:
+        description: >-
+          Ruler of an estate—manor, fields and village—answerable to the Halzi'a. Held by a Zabu.
+        heldBy: 3
+      Zabet'lutu:
+        description: >-
+          Mistress of an estate, holding the same authority in her own right. Held by a Zabu.
+        heldBy: 3
   seat: anlaghzetun
   population: {actual: 8000000}
   territorial_population: {actual: 8000000}

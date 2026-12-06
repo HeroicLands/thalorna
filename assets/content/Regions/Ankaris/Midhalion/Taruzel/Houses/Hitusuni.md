@@ -33,10 +33,14 @@ data:
         description: >-
           Kin with the age and standing to sit at the head's table, and trusted with what the house keeps out of its books.
     offices:
-      Head of the House: >-
-        Held by an Elder of the House. Holds the warehouses and the seals, sits for the house in the House of Factors, and decides what the house keeps and what it lets go.
-      Keeper of the Seals: >-
-        Held by Kin of the House. Seals every cargo that enters a Hitusuni warehouse until its tariff is paid, and breaks the seal when it is.
+      Head of the House:
+        description: >-
+          Held by an Elder of the House. Holds the warehouses and the seals, sits for the house in the House of Factors, and decides what the house keeps and what it lets go.
+        heldBy: 3
+      Keeper of the Seals:
+        description: >-
+          Held by Kin of the House. Seals every cargo that enters a Hitusuni warehouse until its tariff is paid, and breaks the seal when it is.
+        heldBy: 2
   seat: sazumun2
   population: {actual: null}
   economy: []

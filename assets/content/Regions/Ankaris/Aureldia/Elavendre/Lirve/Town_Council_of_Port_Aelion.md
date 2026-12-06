@@ -32,10 +32,14 @@ data:
         description: >-
           A freeman with a seat on the town council: either chosen for the town's trades, or the head of one of its older families, who sits by custom.
     offices:
-      Speaker of the Council: >-
-        Held by a Councilor, chosen by the council. Presides over its sittings, speaks for Port Aelion to the crown's officers, and states what the council has agreed.
-      Keeper of the Wharves: >-
-        Held by a Councilor named by the council. Keeps the town's wharves and gives the berths at them to the merchant vessels and fishing boats that use the harbor.
+      Speaker of the Council:
+        description: >-
+          Held by a Councilor, chosen by the council. Presides over its sittings, speaks for Port Aelion to the crown's officers, and states what the council has agreed.
+        heldBy: 3
+      Keeper of the Wharves:
+        description: >-
+          Held by a Councilor named by the council. Keeps the town's wharves and gives the berths at them to the merchant vessels and fishing boats that use the harbor.
+        heldBy: 3
   seat: portaelion
   population: {actual: 9000}
   territorial_population: {actual: 9000}

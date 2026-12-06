@@ -47,24 +47,42 @@ data:
         description: >-
           Has undergone the ritual—torture, death and immediate reanimation—and come through it whole; named for the rite that made them.
     offices:
-      Cell-Master: >-
-        Holds one cell and everything in it, and is the only authority the movement recognizes as binding. Held by an Awakener or above.
-      Keeper of the Ritual: >-
-        Conducts the Ts'uqil Ch'alish—the willing torture, killing and reanimation by which a soul is intercepted before it enters Ch'al Ts'umaq. Held by a Ts'uqil Ch'alish.
-      Reclaimer: >-
-        Draws a recently dead soul back out of the labyrinth, which is the movement's chief recruiting instrument and its chief cruelty. Held by a Priest of the Broken Round or above.
-      Warder of the Returned: >-
-        Attends the reclaimed through the weeks of degradation and decides when the family may no longer see them. Held by an Awakener or above.
-      Comforter: >-
-        Approaches the newly bereaved, usually at a funeral the orthodox rites have just failed to make convincing. Held by an Awakener or above.
-      Reckoner of the Failed: >-
-        Holds the count of souls the movement says Ch'al Ts'umaq has consumed, and the argument built on it. Held by an Awakener or above.
-      Shepherd of the Damut: >-
-        Takes charge of the returned once nothing recognizable remains, and directs what they are turned loose upon. Held by an Awakener or above.
-      Watcher: >-
-        Keeps the cell ahead of the Ts'umaq'ob who hunt it—routes, informers, and the point at which a village must be abandoned. Held by an Awakener or above.
-      Voice of the Owl: >-
-        Believed to carry Pik'ul Ts'umaq's own word; never more than one in a region, often none, and the claim is never made twice in the same generation without bloodshed. Held by a Ts'uqil Ch'alish.
+      Cell-Master:
+        description: >-
+          Holds one cell and everything in it, and is the only authority the movement recognizes as binding. Held by an Awakener or above.
+        heldBy: 4
+      Keeper of the Ritual:
+        description: >-
+          Conducts the Ts'uqil Ch'alish—the willing torture, killing and reanimation by which a soul is intercepted before it enters Ch'al Ts'umaq. Held by a Ts'uqil Ch'alish.
+        heldBy: 6
+      Reclaimer:
+        description: >-
+          Draws a recently dead soul back out of the labyrinth, which is the movement's chief recruiting instrument and its chief cruelty. Held by a Priest of the Broken Round or above.
+        heldBy: 5
+      Warder of the Returned:
+        description: >-
+          Attends the reclaimed through the weeks of degradation and decides when the family may no longer see them. Held by an Awakener or above.
+        heldBy: 4
+      Comforter:
+        description: >-
+          Approaches the newly bereaved, usually at a funeral the orthodox rites have just failed to make convincing. Held by an Awakener or above.
+        heldBy: 4
+      Reckoner of the Failed:
+        description: >-
+          Holds the count of souls the movement says Ch'al Ts'umaq has consumed, and the argument built on it. Held by an Awakener or above.
+        heldBy: 4
+      Shepherd of the Damut:
+        description: >-
+          Takes charge of the returned once nothing recognizable remains, and directs what they are turned loose upon. Held by an Awakener or above.
+        heldBy: 4
+      Watcher:
+        description: >-
+          Keeps the cell ahead of the Ts'umaq'ob who hunt it—routes, informers, and the point at which a village must be abandoned. Held by an Awakener or above.
+        heldBy: 4
+      Voice of the Owl:
+        description: >-
+          Believed to carry Pik'ul Ts'umaq's own word; never more than one in a region, often none, and the claim is never made twice in the same generation without bloodshed. Held by a Ts'uqil Ch'alish.
+        heldBy: 6
   seat: null
   population: {actual: null}
   economy: []

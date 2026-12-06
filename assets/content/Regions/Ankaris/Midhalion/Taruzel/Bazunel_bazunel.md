@@ -33,18 +33,30 @@ data:
         description: >-
           A master of one of the craftsmen's guilds, a ship-designer of the Design Yards first among them, or a fellow of an academy.
     offices:
-      First of the Council: >-
-        Held by a Freeman or a Master who sits on the council, elected by the council for a fixed term. Presides over the council and holds the city's seal.
-      Councilor of the Houses: >-
-        Held by a Freeman who heads a merchant house, named by the merchant houses. Speaks for the trade of the Painted Harbor.
-      Councilor of the Crafts: >-
-        Held by a Master named by the craftsmen's guilds, usually a master shipwright of the Design Yards.
-      Councilor of the Academies: >-
-        Held by a Master named by the academies, usually the head of the Academy of the Tides.
-      Councilor of the Old Families: >-
-        Held by a Freeman who heads an old noble family, named by the old families, whose seats are older than the guilds' presence in the city.
-      House Head: >-
-        Held by a Freeman. Masters a merchant house or one of the city's old noble families, its name and its vote.
+      First of the Council:
+        description: >-
+          Held by a Freeman or a Master who sits on the council, elected by the council for a fixed term. Presides over the council and holds the city's seal.
+        heldBy: 3
+      Councilor of the Houses:
+        description: >-
+          Held by a Freeman who heads a merchant house, named by the merchant houses. Speaks for the trade of the Painted Harbor.
+        heldBy: 3
+      Councilor of the Crafts:
+        description: >-
+          Held by a Master named by the craftsmen's guilds, usually a master shipwright of the Design Yards.
+        heldBy: 4
+      Councilor of the Academies:
+        description: >-
+          Held by a Master named by the academies, usually the head of the Academy of the Tides.
+        heldBy: 4
+      Councilor of the Old Families:
+        description: >-
+          Held by a Freeman who heads an old noble family, named by the old families, whose seats are older than the guilds' presence in the city.
+        heldBy: 3
+      House Head:
+        description: >-
+          Held by a Freeman. Masters a merchant house or one of the city's old noble families, its name and its vote.
+        heldBy: 3
   seat: bazunel2
   population: {actual: 2000000}
   territorial_population: {actual: 2000000}

@@ -30,8 +30,10 @@ data:
         description: >-
           Of the royal house and the most exalted families, the highest hereditary rank below the throne. The council's de facto mediators come from among them, and wield enormous informal power.
     offices:
-      Halzi'a: >-
-        Governor of a selat, seated in the council for the house he heads. Held by a Zabu.
+      Halzi'a:
+        description: >-
+          Governor of a selat, seated in the council for the house he heads. Held by a Zabu.
+        heldBy: 1
   seat: garmedjatozo
   population: {actual: null}
   economy: []
