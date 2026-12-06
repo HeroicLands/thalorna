@@ -17,9 +17,9 @@ data:
   gender: male
   species: humanflk
   born: unknown
-  height: 6' 2"
-  weight: 187 lbs
-  frame: heavy
+  height: 5' 11"
+  weight: 185 lbs
+  frame: medium
   appearance:
     eye_color: grey
     hair_color: greying_brown
@@ -367,9 +367,9 @@ Vraldorv stands 5'11" with a lean, disciplined frame, weighing about 185 pounds.
 
 # Dossier {#dossier}
 
-Vraldorv was a renowned warrior known for his unyielding sense of justice and fairness. Born into a noble family, he was raised with a strong sense of duty and honor. His life took a dramatic turn when he lost his right hand in battle while defending a village from marauding raiders. Rather than seeing this as a defeat, Vraldorv took it as a sign from Eidgar, the god said to have sacrificed his hand to bind the great wolf [[lore-vetrulfur|Vetrulfur]]. Determined to continue his fight for justice, Vraldorv trained himself to fight with his left hand, becoming even more skilled and disciplined than before.
+Vraldorv was a warrior known for his unyielding sense of justice and fairness. Born into a noble family, he was raised with a strong sense of duty and honor. He lost his right hand in battle while defending a village from marauding raiders, and he took the loss as a sign from Eidgar, the god said to have sacrificed his hand to bind the great wolf [[lore-vetrulfur|Vetrulfur]]. Determined to continue his fight for justice, Vraldorv trained himself to fight with his left hand, becoming even more skilled and disciplined than before.
 
-The saga of Vraldorv One-Hand tells of his confrontation with a corrupt jarl who oppressed his people with unjust laws and cruel punishments. Despite his injury, Vraldorv challenged the jarl to single combat, invoking the right of trial by combat to decide the fate of the jarl's rule. Armed with his sword and shield, Vraldorv fought with the precision and honor that Eidgar himself embodied. In a fierce battle that lasted until dusk, Vraldorv defeated the jarl, sparing his life but demanding that he step down and restore justice to the land.
+The saga of Vraldorv One-Hand tells of his confrontation with a corrupt jarl who oppressed his people with unjust laws and cruel punishments. Despite his injury, Vraldorv challenged the jarl to single combat, invoking the right of trial by combat to decide the fate of the jarl's rule. Armed with his sword and shield, Vraldorv fought with the precision and honor of Eidgar himself. In a fierce battle that lasted until dusk, Vraldorv defeated the jarl, sparing his life but demanding that he step down and restore justice to the land.
 
 ## Psyche
 
@@ -379,25 +379,29 @@ Vraldorv is grave and deliberate, a man who weighs every word and action against
 
 ### Motivation
 
-Vraldorv seeks to establish a code of justice that transcends the petty feuds and blood-vengeance cycles of the northern clans. He believes that law, fairly administered, is the only thing that separates civilization from barbarism. He is haunted by the raiders he could not stop in time and the village that paid the price for his absence, and he drives himself relentlessly to ensure no community is left unprotected.
+Vraldorv seeks to establish a code of justice that stands above the petty feuds and endless blood-vengeance of the northern clans. He believes that law, fairly administered, is the only thing that separates civilization from barbarism. He is haunted by the raiders he could not stop in time and the village that paid the price for his absence, and he drives himself relentlessly to leave no community unprotected.
 
 ### Strengths
 
-Vraldorv's left-handed fighting style is unorthodox and catches many opponents off guard. His reputation for absolute fairness makes him the most trusted arbiter in the northern lands, and his judgments carry weight even among rival clans. His missing hand, rather than being a weakness, has become a symbol of his devotion to [[affiliation-eidgar|Eidgar]] and inspires those who witness his resolve.
+Vraldorv's left-handed fighting style is unorthodox and catches many opponents off guard. His reputation for absolute fairness makes him the most trusted arbiter in the northern lands, and his judgments carry weight even among rival clans. His missing hand has become a sign of his devotion to [[affiliation-eidgar|Eidgar]], and his resolve inspires those who witness it.
 
 ## Social
 
 ## Companions
 
+[[being-krldthnshldbr|Krildthann Shieldbearer]]—The warrior who held the gates alone, whom Vraldorv has appointed his personal protector on dangerous journeys through hostile territory.
+
 ### Patrons
 
 The [[affiliation-crtfjstctlgt|Court of Justice at Logthul]]—The oldest seat of law in the northern territories, in [[place-logthul|Logthul]], where Vraldorv has been granted permanent standing as an itinerant judge with authority across clan boundaries.
 
-[[being-knlthnlwgvr|Knalthann Lawgiver]]—A fellow devotee of Eidgar who works alongside Vraldorv, providing legal expertise to complement Vraldorv's martial authority.
+[[being-knlthnlwgvr|Knalthann Lawgiver]]—A fellow devotee of Eidgar who works alongside Vraldorv; Knalthann brings the learning in law, and Vraldorv the martial authority.
 
 ### Enemies
 
 **The former Jarl [[being-skruldthann|Skruldthann]]**—The corrupt lord Vraldorv defeated in combat has never forgiven the humiliation. Though stripped of his title, Skruldthann still commands loyal followers and plots revenge.
+
+[[being-hvrnrvdthmg|Hvirnorv the Deathmage]]—The necromancer who desecrated the Heart of Judgment and ruined a temple of Eidgar. Vraldorv has sworn a personal oath to bring him to justice.
 
 [The Blood Eagle Clan]{.name data-type="affiliation/lineage"}—A raider clan that follows the old ways of blood-vengeance and views Vraldorv's legal reforms as an attack on their traditions and honor.
 

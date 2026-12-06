@@ -17,9 +17,9 @@ data:
   gender: female
   species: humanflk
   born: unknown
-  height: 5' 5"
-  weight: 106 lbs
-  frame: light
+  height: 5' 8"
+  weight: 150 lbs
+  frame: medium
   appearance:
     eye_color: blue
     hair_color: blonde
@@ -370,23 +370,23 @@ Knirvthira stands 5'8" with a medium, curvaceous frame, weighing about 150 pound
 
 # Dossier {#dossier}
 
-Knirvthira was born into poverty, her family struggling to make ends meet in a small, barren village. Despite her humble beginnings, Knirvthira possessed a radiant beauty that turned heads wherever she went. Her fortunes seemed to change when a wealthy merchant promised her a life of comfort and abundance, but his true intentions were far darker. Instead of luxury, Knirvthira found herself sold to a brothel in the city of [[place-gnaldurholm|Gnaldurholm]]. Refusing to be broken, Knirvthira saw this as a twisted opportunity to reshape her destiny. With determination and what she believed to be [[lore-solrundty|Solrún]]'s blessing, she rose within the establishment, eventually taking control and transforming the [Gilded Cage]{.name data-type="affiliation/venture"} from a brothel into a luxurious salon where the city's most influential figures came for both pleasure and guidance.
+Knirvthira was born into poverty, her family struggling to make ends meet in a small, barren village. Despite her humble beginnings, Knirvthira possessed a radiant beauty that turned heads wherever she went. Her fortunes seemed to change when a wealthy merchant promised her a life of comfort and abundance, but his true intentions were far darker. Instead of luxury, Knirvthira found herself sold to a brothel in the city of [[place-gnaldurholm|Gnaldurholm]]. Knirvthira refused to be broken and set out to turn the brothel to her own advantage. With determination and what she believed to be [[lore-solrundty|Solrún]]'s blessing, she rose within the establishment, eventually taking control and transforming the [Gilded Cage]{.name data-type="affiliation/venture"} from a brothel into a luxurious salon where the city's most influential figures came for both pleasure and guidance.
 
-The saga of Knirvthira Goldenhair is one of resilience, transformation, and triumph. She learned the art of persuasion and business from [Snirvinda the Silver-Tongued]{.name data-type="being/npc"}, the brothel's madam, and used her beauty and intelligence to captivate the city's elite. Her most famous achievement came when she orchestrated the downfall of [Vruldmil]{.name data-type="being/npc"}, the very merchant who had sold her. Using her network of clients, she uncovered his illicit dealings and ensured his disgrace. When the destitute merchant came to the brothel seeking solace, Knirvthira offered him a place—not as a lover, but as a servant, a living testament to her rise from the ashes of her past. Under her guidance, powerful men like **Jarl [Hrundvir Blackwood]{.name data-type="being/npc"}** and [Tvarnmil Ironfist]{.name data-type="being/npc"} prospered, while she accumulated wealth and influence that rivaled any noble house.
+The saga of Knirvthira Goldenhair tells how she learned the art of persuasion and business from [Snirvinda the Silver-Tongued]{.name data-type="being/npc"}, the brothel's madam, and used her beauty and intelligence to captivate the city's elite. Her most famous achievement came when she orchestrated the downfall of [Vruldmil]{.name data-type="being/npc"}, the very merchant who had sold her. Using her network of clients, she uncovered his illicit dealings and brought about his disgrace. When the destitute merchant came to the brothel seeking solace, Knirvthira offered him a place—not as a lover, but as a servant in the house he had sold her to. Under her guidance, powerful men like **Jarl [Hrundvir Blackwood]{.name data-type="being/npc"}** and [Tvarnmil Ironfist]{.name data-type="being/npc"} prospered, while she accumulated wealth and influence that rivaled any noble house.
 
 ## Psyche
 
 ### Personality
 
-Knirvthira is magnetic and dangerous, a woman who has transformed suffering into power. She is utterly pragmatic, having learned early that sentiment is a luxury the poor cannot afford. She is warm and charming when it serves her purpose and cold as northern steel when it does not. Despite the hardness that her experiences have forged in her, she retains a fierce protectiveness toward those who have been exploited and uses her power to shelter and empower women in circumstances similar to her own past. She never forgets a slight, and her patience in pursuing vengeance is famous.
+Knirvthira is magnetic and dangerous. She is pragmatic to the bone, having learned early that sentiment is a luxury the poor cannot afford. She is warm and charming when it serves her purpose and cold as northern steel when it does not. Hard as she is, she is fiercely protective of the exploited, and she uses her power to shelter women caught where she once was and to set them on their feet. She never forgets a slight, and her patience in pursuing vengeance is famous.
 
 ### Motivation
 
-Knirvthira seeks to build an empire of influence that will protect her and those she cares about from ever being vulnerable again. She uses wealth, information, and strategic alliances to ensure that no one can threaten her position. Beneath her ambition, she is driven by a desire to prove that her worth was never defined by the circumstances of her birth or the cruelty of those who exploited her. She also quietly seeks the merchant Vruldmil's network of contacts in the slave trade, working to dismantle it from within.
+Knirvthira seeks to build an empire of influence that will protect her and those she cares about from ever being vulnerable again. She uses wealth, information, and alliances to keep anyone from threatening her position. Under the ambition lies a need to prove that neither her birth nor the people who exploited her decided what she is worth. She also quietly seeks the merchant Vruldmil's network of contacts in the slave trade, working to dismantle it from within.
 
 ### Strengths
 
-In the songs, Knirvthira's network of informants and clients spans the highest levels of Gnaldurholm society, giving her access to secrets that can make or break fortunes. Her salon, the Gilded Cage, is the most exclusive gathering place in the city, and an invitation is worth more than gold. She is a master of reading people and situations, and her business acumen has turned her establishment into one of the most profitable enterprises in the north. Her personal guard, drawn from women she has rescued from exploitation, is fiercely loyal and surprisingly well-trained.
+In the songs, Knirvthira's network of informants and clients spans the highest levels of Gnaldurholm society, giving her access to secrets that can make or break fortunes. Her salon, the Gilded Cage, is the most exclusive gathering place in the city, and its invitations are fought over. She is a master of reading people and situations, and her business acumen has turned her establishment into one of the most profitable enterprises in the north. Her personal guard, drawn from women she has rescued from exploitation, is fiercely loyal and surprisingly well-trained.
 
 ## Social
 
