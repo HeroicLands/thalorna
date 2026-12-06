@@ -30,7 +30,7 @@ data:
       unresolved: [the name of the dovaq made to watch, which tribe the dead belonged to]
 ---
 
-The best water on [[lore-celestialroad|the Celestial Road]] is [[place-wemaq|Vomek]], and nobody camps at it. The Battle of Vomek is the reason: on the morning in 312 AF, the second great orghun came to it.
+The best water on [[lore-celestialroad|the Celestial Road]] is [[place-wemaq|Vomek]], and nobody camps at it. The Battle of Vomek is the reason: one morning about 312 AF, the second great orghun came to it.
 
 ## The Last Refusal
 
@@ -46,6 +46,9 @@ The oasis is a moderate blood-field of the quickening kind: the palms fruit twic
 
 [[place-wemaq|Vomek]]
 : the oasis and its field
+
+[[lore-wemaqcalling|The Calling at Vomek]]
+: the dead of the morning, named to the four winds
 
 [[lore-hndrdbnnrs|The Storm of the Hundred Banners]]
 : the union it began

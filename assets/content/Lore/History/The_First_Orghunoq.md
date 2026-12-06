@@ -58,7 +58,7 @@ data:
       unresolved: [how many cities beside Jilaq refused and were taken]
 ---
 
-The first of the steppe's great unions, is remembered by what it did at one city, and the city is [[place-jilaq|Jilaq]].
+The first of the steppe's great unions is remembered by what it did at one city, [[place-jilaq|Jilaq]].
 
 ## The Union
 

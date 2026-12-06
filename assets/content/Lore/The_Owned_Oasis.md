@@ -64,6 +64,9 @@ The same spring can open a session three different ways.
 [[lore-celestialroad|The Celestial Road]]
 : the road, its named wells and the passage that is sold
 
+[[lore-roadnights|The Nights of the Road]]
+: a caravan-master's halt at an owned spring
+
 [[skill-sowideslng|Sovidur Language]]
 : the tongue in which the price is named
 
