@@ -8,7 +8,7 @@ data: {kind: physcond, icon: battlegear, templatePriority: 0, packFolder: trauma
 sohl: {kbcat: physdisability, system: {category: debility}}
 ---
 
-Muteness is the complete inability to speak, either due to physical, neurological, or psychological factors. Individuals with muteness are unable to produce verbal speech and must rely entirely on alternative methods of communication, such as gestures, written language, or sign language. The loss of speech can lead to profound social isolation, frustration, and emotional distress.
+Muteness is the complete inability to speak, either due to physical, neurological, or psychological factors. Individuals with muteness are unable to produce verbal speech and must rely entirely on alternative methods of communication, such as gestures, written language, or sign language. The loss of speech can cut a person off from others and leave them frustrated and distressed.
 
 ### Debility
 
@@ -24,6 +24,6 @@ Constant fears about being misunderstood or ignored, anxiety about losing the ab
 
 ### Emotional Distress
 
-Deep feelings of frustration, helplessness, and loneliness stemming from the inability to communicate verbally. The individual may withdraw from social interactions, feeling isolated and misunderstood, leading to sadness or depression.
+Deep feelings of frustration, helplessness, and loneliness stemming from the inability to communicate verbally. The individual may withdraw from company, feeling isolated and misunderstood, leading to sadness or depression.
 
-**Example:** Once a vibrant storyteller, Willem is now completely mute. Unable to speak, he finds himself relying on gestures and written notes to communicate. The once warm conversations he shared with his fellow villagers have become brief and awkward, leaving him feeling alone in the crowd. His inability to express his thoughts and emotions weighs heavily on him, causing a deep sense of isolation and frustration.
+**Example:** Once a storyteller, Willem is now completely mute. Unable to speak, he finds himself relying on gestures and written notes to communicate. The once warm conversations he shared with his fellow villagers have become brief and awkward, leaving him feeling alone in the crowd. Being unable to say what he thinks and feels weighs heavily on him, and he grows lonely and frustrated.

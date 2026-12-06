@@ -84,7 +84,7 @@ The Kirofa Tribe owes fealty to [[affiliation-okharis|Okharis]]. Their seat is
 
 Their date palms and fig trees crowd the watered banks, and the dried fruit keeps through the hottest months and travels well to market.
 
-The tribe follows Okharis customs of lineage, elders, and leadership by descent and consent. Its chieftain and elders attend the moots held in the temple-cities, and every Kirofa belongs to Okharis as well as to the tribe.
+The chieftain holds by descent and consent, with the lineage elders, and the Keeper of the Groves allots the palms and fig trees among the households, calls the harvest and keeps the count of dried fruit owed in tribute. The chieftain and elders go up to the moots in the temple-cities, where matters affecting the tribes are decided, and each Kirofa holds standing in Okharis as well as in the tribe.
 
 ## History {#history}
 

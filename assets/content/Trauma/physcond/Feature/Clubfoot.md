@@ -12,15 +12,15 @@ Clubfoot is a congenital malformation in which one or both feet twist inward or 
 
 ### Trait
 
-At its mildest, clubfoot affects one foot only and is relatively mild in its twist. The person can walk, though with a noticeable limp and some discomfort after long standing or traveling. They develop a particular way of moving, a rhythm that others learn to recognize. They may tire more readily than their peers, or require rest after market day, but they are not entirely disabled. They can apprentice to a trade that does not demand rapid movement—a scribe, a miller, a craftsman at a loom. They are pitied rather than reviled.
+At its mildest, clubfoot affects one foot only, and the twist is slight. The person can walk, though with a noticeable limp and some discomfort after long standing or traveling. They develop a particular way of moving, a rhythm that others learn to recognize. They may tire more readily than their peers, or require rest after market day, but they are not entirely disabled. They can apprentice to a trade that does not demand rapid movement—a scribe, a miller, a craftsman at a loom. They are pitied rather than reviled.
 
-**Example:** A child born with his foot twisted inward who, despite the deformity, learns to move with adaptability. As a youth, he becomes a capable herbalist's apprentice, gathering plants and preparing remedies. His twisted foot prevents him from becoming a soldier, but he gains a livelihood and modest respect within his community.
+**Example:** A child born with his foot twisted inward who, despite the deformity, learns to move easily. As a youth, he becomes a capable herbalist's apprentice, gathering plants and preparing remedies. His twisted foot prevents him from becoming a soldier, but he gains a livelihood and modest respect within his community.
 
 ### Impediment
 
 When the deformity is more severe—both feet affected, or the twist pronounced—the person's gait becomes a conspicuous, painful struggle. Each step requires concentration and effort; the joints ache at day's end. They cannot undertake long journeys without great suffering. Their choice of labor is severely curtailed; many doors close to them entirely. They may be excluded from certain guilds or religious processions. Children may mock their walk, and they begin to internalize shame about their visible difference. Some avoid public places, preferring to remain within their household.
 
-**Example:** A merchant's son whose both feet are twisted such that he walks on the outer edges of his feet, each step deliberate and pained. He cannot ride a horse without agony, cannot chase after the maidservants for jest, cannot stand for the hours required to learn his father's trade. He has taken to spending his days in the house, and his parents have begun to arrange for a match with a village girl of modest prospects, hoping at least to see him married and settled.
+**Example:** A merchant's son, both of whose feet are twisted so that he walks on the outer edges of his feet, each step deliberate and pained. He cannot ride a horse without agony, cannot chase after the maidservants for jest, cannot stand for the hours required to learn his father's trade. He has taken to spending his days in the house, and his parents have begun to arrange for a match with a village girl of modest prospects, hoping at least to see him married and settled.
 
 ### Debility
 
@@ -36,6 +36,6 @@ The afflicted person's mind often turns obsessively to their foot. _Why was I bo
 
 ### Emotional Distress
 
-Benign clubfoot may bring only occasional sadness or frustration. Impulse level introduces persistent shame, resentment at one's limitations, and the sting of exclusion or mockery. In disorder, the emotional burden becomes crushing—despair, profound isolation, and a sense of being subhuman or cursed. Many sufferers at disorder level struggle with suicidal ideation.
+Benign clubfoot may bring only occasional sadness or frustration. Impulse level introduces persistent shame, resentment at one's limitations, and the sting of exclusion or mockery. In disorder, the emotional burden becomes crushing: despair, isolation, and the belief that one is subhuman or cursed. Many sufferers at disorder level think of taking their own lives.
 
 **Example:** A boy named Walter, born with both feet twisted severely inward, cannot walk more than a few paces without pain forcing him to stop. His parents, having exhausted prayer and folk remedies, have begun to keep him away from visitors, ashamed of his appearance and fearing further cost. Walter spends his days sitting at the window watching other children play, believing himself cursed and seeing no future where he might earn a living or start a family. His despair has deepened to such a degree that he has begun to speak of wishing he were dead.

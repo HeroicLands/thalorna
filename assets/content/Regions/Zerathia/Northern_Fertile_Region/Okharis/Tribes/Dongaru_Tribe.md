@@ -84,7 +84,7 @@ The Dóngaru Tribe owes fealty to [[affiliation-okharis|Okharis]]. Their seat is
 
 They fell the forest's hardwoods and burn charcoal in earth-covered stacks, supplying the smithies and the building work of the temple-cities.
 
-The tribe follows Okharis customs of lineage, elders, and leadership by descent and consent. Its chieftain and elders attend the moots held in the temple-cities, and every Dóngaru belongs to Okharis as well as to the tribe.
+The chieftain holds by descent and consent and governs with the lineage elders, and the Master of the Stacks shares out the felling and the burning among the households and answers for the charcoal the tribe owes the temple smithies. The chieftain and elders speak for the tribe at the moots in the temple-cities, and every Dóngaru holds standing in Okharis as well as in the tribe.
 
 ## History {#history}
 
