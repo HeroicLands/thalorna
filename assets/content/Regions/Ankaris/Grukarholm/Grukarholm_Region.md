@@ -16,6 +16,47 @@ data:
     - {to: velanthrgn, bearing: SE}
   parents: [ankrscntnnt]
   population: {actual: 50000}
+  sites:
+    - site: Skathak
+      location: place-skathengrund
+      type: nest
+      condition: intact
+      occupants: lore-grukarfolk
+      notes: "Lays the Grimhreth cause-walk from the Skathwald forest into the marsh."
+    - site: Dunkelwern
+      location: place-skathengrund
+      type: nest
+      condition: intact
+      occupants: lore-grukarfolk
+      notes: "Stands on a lake of black water beyond the end of any cause-walk."
+    - site: Lervobor
+      location: place-grkrhlmrgn
+      type: nest
+      condition: intact
+      occupants: lore-grukarfolk
+      notes: "The canoe nests upstream of Zvek Bregad, counted together."
+    - site: Thraholt
+      location: place-grkrhlmrgn
+      type: nest
+      condition: intact
+      occupants: lore-grukarfolk
+      notes: "A young nest budding at the edge of the Grimak thicket."
+    - site: Grimak
+      location: place-grkrhlmrgn
+      type: nest
+      condition: ruined
+      notes: "A nest the Skathwald villages burned with its spawner, now a blood-field."
+    - site: Dorgenstein
+      location: place-grkrhlmrgn
+      type: nest
+      condition: intact
+      occupants: lore-grukarfolk
+      notes: "A split granite tor whose cleft is cut into steps and walled across its head."
+    - site: Volkobor
+      location: place-grkrhlmrgn
+      type: nest
+      condition: ruined
+      notes: "A silent nest among hollow oaks, where wolves den."
   packFolder: grukarholm
 
 # terran_analog: "Belarus—a forest-and-marsh region overlying eastern Vristwald and western Velanthia."
