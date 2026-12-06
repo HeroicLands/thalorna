@@ -414,7 +414,7 @@ Arrogant and demanding, often dismisses potential customers who can't afford his
 
 ### Motivation
 
-Sáferus cuts for the nobility of Pelagora before anyone else and turns away every customer who cannot pay his prices, so that his shop stays the one they go to first. Each customer he turns away is a competitor's gain or a grudge carried to the assembly.
+Sáferus cuts for the nobility of [[place-pelagora2|Pelagora]] before anyone else and turns away every customer who cannot pay his prices, so that his shop stays the one they go to first. Each customer he turns away is a competitor's gain or a grudge carried to the assembly.
 
 ### Strengths
 

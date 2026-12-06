@@ -410,7 +410,7 @@ Slower than he used to be, sometimes struggles with long days on the road.
 
 ### Motivation
 
-Érkhiros drives every load himself while the merchants still ask for him by name, and he counts each crate onto the wagon and off it again. He means to stop with his good name whole, so a slow day on the road worries him less than a crate he cannot account for.
+Érkhiros drives every load himself while the merchants still ask for him by name, and he counts each crate onto the wagon and off it again. His good name is what the merchants pay for, so a slow day on the road worries him less than a crate he cannot account for.
 
 ### Strengths
 

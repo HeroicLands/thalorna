@@ -427,7 +427,7 @@ Knurvthann is affiliated with the local [Longshoremen's Union]{.name data-type="
 
 ### Patrons
 
-Knurvthann's primary patrons are ships' masters and the merchants of the quays. They want their holds cleared fast and their disputes settled in their favor, and a ruling or a refusal can cost him either.
+Knurvthann's primary patrons are ships' masters and the merchants of the quays. They want their holds cleared fast and their disputes settled in their favor, and a ruling or a refusal can cost him one of them.
 
 ### Enemies
 

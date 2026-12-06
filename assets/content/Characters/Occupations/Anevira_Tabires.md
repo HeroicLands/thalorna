@@ -428,7 +428,7 @@ Skilled in decorative stitching and embroidery, creative.
 
 ### Patrons
 
-Ánevira's primary patrons are local travelers who appreciate her craftsmanship. The carters who haul iron down from Khasidon buy from her as well, and a carter's custom depends on a tent that lasts a season of weather.
+Ánevira's primary patrons are local travelers who appreciate her craftsmanship. The carters who haul iron down from [[place-khasidon|Khasidon]] buy from her as well, and a carter's custom depends on a tent that lasts a season of weather.
 
 ### Enemies
 

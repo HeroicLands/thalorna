@@ -402,7 +402,7 @@ Ghígnaros Makithon is a 49-year-old man who stands 5'10" tall and is of moderat
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a minor noble family of [[lore-helioniteclt|Helionite]] heritage, Ghígnaros Makithon cries the notices of the council and the nobility of Thirenae.
+Born in the [[place-helionis|Helionis]] region to a minor noble family of [[lore-helioniteclt|Helionite]] heritage, Ghígnaros Makithon cries the notices of the council and the nobility of [[place-thyrenae2|Thirenae]].
 
 Ghígnaros is a seasoned herald with over thirty years of service. As a member of minor nobility, he carries the weight of his family's long-standing tradition of serving the council. He is known for his authoritative presence and ability to capture the attention of even the most unruly crowds. While he adheres to the traditional styles of heraldry, he understands the need for subtle adaptation when dealing with different audiences. His experience makes him a trusted figure among the nobility, though he is not without his detractors.
 

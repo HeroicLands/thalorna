@@ -417,7 +417,7 @@ Rebellious nature, struggles to accept authority.
 
 ### Motivation
 
-Kruldorv holds to the hope of freedom and bows to none of the overseers while he waits for it. Each refusal brings him trouble with them and puts that hope further off.
+Kruldorv holds to the hope of freedom, and he struggles to bow to the overseers while he waits for it. Each refusal brings him trouble with them and puts that hope further off.
 
 ### Strengths
 

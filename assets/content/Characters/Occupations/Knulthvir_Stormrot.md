@@ -401,7 +401,7 @@ Knulthvir Stormrót is a 33-year-old man who stands 5'6" tall and is of moderate
 
 # Dossier {#dossier}
 
-Born in the [[place-nordheim|Nordheim]] region to a noble family of [[lore-nordheimnclt|Nordheimn]] heritage, Knulthvir Stormrót argues cases for his living, like the rest of a family prominent in the law.
+Born in the [[place-nordheim|Nordheim]] region to a noble family of [[lore-nordheimnclt|Nordheimn]] heritage, Knulthvir Stormrót argues contract and property cases, as a family prominent in the law does.
 
 Knulthvir is Landvordur of a district of Nordheim, the king's reeve who collects his dues and holds his courts in the hall at Thraldfjord.
 

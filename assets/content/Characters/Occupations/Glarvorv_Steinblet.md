@@ -428,7 +428,7 @@ Glarvorv is affiliated with the local [Artisans' Guild]{.name data-type="affilia
 
 ### Patrons
 
-Glarvorv's primary patrons are nobles and adventurers seeking unique fragrances. They pay for his strangest work, and the couriers who carry his goods bring him the rare plants it needs.
+Glarvorv's primary patrons are nobles and adventurers seeking unique fragrances. They pay for his strangest work.
 
 ### Enemies
 

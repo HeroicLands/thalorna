@@ -412,7 +412,7 @@ Gruff and demanding, struggles with delegating tasks.
 
 ### Motivation
 
-Métrimos trains every recruit in his charge himself and sends none to a post until he judges the recruit ready. He trusts no one else with the drill, so each posting his patrons order before he is done comes out of his own time.
+Métrimos drills every recruit in his charge himself and decides alone when each is ready for a post. He trusts no one else with the drill, so each posting his patrons order before he is done comes out of his own time.
 
 ### Strengths
 

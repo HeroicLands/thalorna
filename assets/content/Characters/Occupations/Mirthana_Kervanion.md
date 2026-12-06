@@ -413,7 +413,7 @@ Sometimes overconfident, struggles with heavy lifting.
 
 ### Motivation
 
-Mirthana takes every cut and demolition that builds her name toward master sapper and the fortification design that comes with the title. She plans and fires her own charges with full confidence, and the guild's trial asks her to put one in someone else's hands.
+Mirthana takes every cut and demolition that builds her name toward master sapper and the fortification design she wants. She plans and fires her own charges with full confidence, and the guild's trial asks her to put one in someone else's hands.
 
 ### Strengths
 

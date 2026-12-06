@@ -417,7 +417,7 @@ Can be stubborn, occasionally struggles with more delicate tasks.
 
 ### Motivation
 
-Nulthinda answers for her crew: she goes to the farmer when the pay is late and carries the loads the others cannot. She means to keep the crew paid and together from one summer to the next, and when the Laborers' Union and the farmer claim it, or the hersvald's horn sounds over uncut grain, the crew looks to her to choose.
+Nulthinda answers for her crew: she goes to the farmer when the pay is late and carries the loads the others cannot. She means to keep the crew paid and together from one summer to the next, and when the Laborers' Union and the farmer claim the crew, or the hersvald's horn sounds over uncut grain, the crew looks to her to choose.
 
 ### Strengths
 
