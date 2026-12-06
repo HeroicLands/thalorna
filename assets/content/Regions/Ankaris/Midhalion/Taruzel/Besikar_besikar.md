@@ -122,7 +122,7 @@ Besikar is where the Confederation's quarrels come to be counted, and this year 
 
 ## Commerce and Currency {#commerce}
 
-Besikar's harbor counts its dues in the [[lore-trzlncrncy|Taruzelian currency]], whose treasury, the [[affiliation-merazuni|Merazuni]] of the [[affiliation-vezakuni|Vezakuni]], has its strongroom here. The coins carry the Vilérian denominations (Solden, Ardin and Bit) on Taruzelian reserves rather than on the Vilérian reserves of [[affiliation-tarmex|the Tarmeks Orzan]], and the Taruzelian Solden is slightly underweight by the Vilérian standard. Merazuni-affiliated moneylenders carry the city's banking; they refuse Vilérian script, and no Vilérian house takes theirs.
+Besikar's harbor counts its dues in the [[lore-trzlncrncy|Taruzelian currency]], whose treasury, the [[affiliation-merazuni|Merazuni]] of the [[affiliation-vezakuni|Vezakuni]], has its strongroom here. The coins carry the Vilérian denominations (Solden, Ardin and Bit) on Taruzelian reserves rather than on the Vilérian reserves of [[affiliation-tarmex|the Tarmeks Orzan]], and the Taruzelian Solden is slightly underweight by the Vilérian standard. Merazuni-affiliated moneylenders carry the city's banking; they refuse Vilérian scrip, and no Vilérian house takes theirs.
 
 ## History {#history}
 

@@ -116,6 +116,6 @@ Pashinar's main street is the foot of the old military road over Qalirel's pass,
 
 # The Truth of the Forgetting {#truth .secret}
 
-**Names are entered at a price.** The Warden of the Weights, Ashuran Dapumi, has entered four names on the Forgetting in the last two seasons on the oaths of witnesses he was paid to believe. All four belong to caravan masters who land at Pashinar every year and never at Kudumel. The man who brought the witnesses, and paid the Warden, pays in Kudumel script and calls himself a cloth broker; nobody in Pashinar's cloth market has bought or sold from him.
+**Names are entered at a price.** The Warden of the Weights, Ashuran Dapumi, has entered four names on the Forgetting in the last two seasons on the oaths of witnesses he was paid to believe. All four belong to caravan masters who land at Pashinar every year and never at Kudumel. The man who brought the witnesses, and paid the Warden, pays in Kudumel scrip and calls himself a cloth broker; nobody in Pashinar's cloth market has bought or sold from him.
 
 **Rasunum knows.** Rasunum Gatituni wrote the four names in and recognized two of the witnesses, who swore to other bargains broken in other years by other men. He has said nothing, because the Warden names the clerk of the Forgetting and can unname him. He has copied the four entries and the witnesses' names onto a separate sheet, which he keeps in the lining of his writing-case. The Dunhari caravan master in the first hook is the fourth name.

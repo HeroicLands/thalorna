@@ -87,7 +87,7 @@ The League's neutrality is its foreign policy. The [[affiliation-vylarinmpr|Vil�
 
 ## Trade
 
-Bizaria lives on transfer. Eastern goods come down the passes and the Dunhara road to Karvashion, cross the plateau to Krusteikhos, where they are banked, and descend to Nesthiros or Krisamar to be shipped west. Western goods make the journey in reverse. The League takes its cut at every step, and the [[lore-vylrncrncy|Vilérian currency]] and the paper-script of the [[affiliation-danvar|Danvar]] make the whole system liquid.
+Bizaria lives on transfer. Eastern goods come down the passes and the Dunhara road to Karvashion, cross the plateau to Krusteikhos, where they are banked, and descend to Nesthiros or Krisamar to be shipped west. Western goods make the journey in reverse. The League takes its cut at every step, and the [[lore-vylrncrncy|Vilérian currency]] and the paper-scrip of the [[affiliation-danvar|Danvar]] make the whole system liquid.
 
 The region's own exports are the silver of Argirteikhos, the iron, arms and metalwork of Órashion, the ceramics and leather of Bizaris, the silks its weavers finish from eastern thread, and the wool, hides and horses of the plateau. It imports grain from Velanthia and the coast of Midhalión, timber for its shipyards, and the luxuries of every market it sells to.
 

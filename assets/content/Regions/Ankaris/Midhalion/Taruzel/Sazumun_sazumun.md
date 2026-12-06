@@ -131,7 +131,7 @@ Sazumun's people are a polyglot mixture of Taruzeli merchants, Dunhari traders, 
 
 ## Commerce and Currency {#commerce}
 
-The tariffs the House of Factors sets are paid in the [[lore-trzlncrncy|Taruzelian currency]], issued under the [[affiliation-merazuni|Merazuni]] of the [[affiliation-vezakuni|Vezakuni]]. Its denominations are the Vilérian ones—Solden, Ardin and Bit—on Taruzelian reserves rather than the Vilérian reserves of [[affiliation-tarmex|the Tarmeks Orzan]], and the Taruzelian Solden is slightly underweight by the Vilérian standard. The Merazuni's moneylenders carry the banking; Vilérian script goes unhonored on Sazumun's quays, as Taruzelian script does in Vilérian territory.
+The tariffs the House of Factors sets are paid in the [[lore-trzlncrncy|Taruzelian currency]], issued under the [[affiliation-merazuni|Merazuni]] of the [[affiliation-vezakuni|Vezakuni]]. Its denominations are the Vilérian ones—Solden, Ardin and Bit—on Taruzelian reserves rather than the Vilérian reserves of [[affiliation-tarmex|the Tarmeks Orzan]], and the Taruzelian Solden is slightly underweight by the Vilérian standard. The Merazuni's moneylenders carry the banking; Vilérian scrip goes unhonored on Sazumun's quays, as Taruzelian scrip does in Vilérian territory.
 
 ## History {#history}
 

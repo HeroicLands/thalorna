@@ -106,7 +106,7 @@ What the Empire still had was the note system. The Tarmeks minted the coin, [[af
 In the year after the [[lore-chrtrrghts|Charter of Rights]]'s peace, the Orzas **Azénales**, born to [[affiliation-mardovanes|House Mardovanes]] and adopted into House Helarkales as an heirless Orzas's successor, who had ruled for fifteen years and spent them watching the provinces go, received the envoys of the crowns and the League in Orzara and set the terms down in one settlement.
 
 - **Provénzia's Charter** was recognized. The Empire stopped sending _therkoi_, and the Charter's king was acknowledged in the chancery's own style.
-- **The crowns** were free of imperial governance and imperial tax. They kept the Vilérian coin and the paper-script, and paid a two-percent fee on every note issued, which went to the Tarmeks.
+- **The crowns** were free of imperial governance and imperial tax. They kept the Vilérian coin and the paper-scrip, and paid a two-percent fee on every note issued, which went to the Tarmeks.
 - **The League** stayed a province in law. Its cities kept their councils, imperial officers kept the passes, the tariffs and the muster, and its notes paid the same fee.
 - **Helionis** stayed on the chancery's roll as a province. Its cities kept their own magistrates, and a legion sat in a Helionite city only where the city had asked for one by treaty. The roll names a province, and the cities govern themselves ([[place-helionis|Helionis]]).
 - **The far forts** went unpaid. A fortress commander who held a post in the [[place-heladrgn|Hellád]] on an imperial commission kept the post and lost the pay, and some of their heirs hold the posts still.

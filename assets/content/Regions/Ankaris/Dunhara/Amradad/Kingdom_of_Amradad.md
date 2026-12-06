@@ -120,7 +120,7 @@ The **Ghedvader of the Host** commands the standing army in the field, and the a
 
 ## Commerce and Currency {#commerce}
 
-The Kingdom uses [[lore-vylrncrncy|Vilérian coin]]—ethla, ankhra and bit—at the port of [[place-valmakhend|Valmakhend]], in its two cities and in the towns of the caravan roads, where it is the main money of trade. The Vilérian paper script does not work here, since no chapter of [[affiliation-danvar|the Danvar]] operates in the Kingdom. Out along the desert roads, trade turns to [[lore-bartercnmy|the Barter Economy]] and [[lore-kinhalcrdt|Kin and Hall Credit]], as everywhere in the [[place-dunhardsrtrgn|Dunhara Desert]]. [[lore-trzlncrncy|Taruzelian coin]] from the secession trade is accepted at Valmakhend and Tahrodan, through changers who deal with the Taruzelian treasury, the [[affiliation-merazuni|Merazuni]].
+The Kingdom uses [[lore-vylrncrncy|Vilérian coin]]—ethla, ankhra and bit—at the port of [[place-valmakhend|Valmakhend]], in its two cities and in the towns of the caravan roads, where it is the main money of trade. The Vilérian paper scrip does not work here, since no chapter of [[affiliation-danvar|the Danvar]] operates in the Kingdom. Out along the desert roads, trade turns to [[lore-bartercnmy|the Barter Economy]] and [[lore-kinhalcrdt|Kin and Hall Credit]], as everywhere in the [[place-dunhardsrtrgn|Dunhara Desert]]. [[lore-trzlncrncy|Taruzelian coin]] from the secession trade is accepted at Valmakhend and Tahrodan, through changers who deal with the Taruzelian treasury, the [[affiliation-merazuni|Merazuni]].
 
 ## History {#history}
 

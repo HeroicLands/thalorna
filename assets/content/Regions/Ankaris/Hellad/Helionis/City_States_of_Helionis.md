@@ -98,7 +98,7 @@ The city-states stand together with the Aureldian Pantheon, the Epistémion and 
 
 ## Commerce and Currency
 
-The City-States of Helionis use the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as their standard currency, with full access to the paper-script system through [[affiliation-danvar|the Danvar]] moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. [[affiliation-tolvan|The Tolvan]] still claims the city-states' taxes on paper, and the city-states do not pay them. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
+The City-States of Helionis use the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as their standard currency, with full access to the paper-scrip system through [[affiliation-danvar|the Danvar]] moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. [[affiliation-tolvan|The Tolvan]] still claims the city-states' taxes on paper, and the city-states do not pay them. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
 
 ## Current Situation {#present}
 

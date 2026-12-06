@@ -76,9 +76,9 @@ Taruzel divides sharply, and a character's place in it shapes every encounter.
 
 Spiced meats, flatbreads, honeyed pastries and strong coffee are the food of every port, and [[skill-taruzelilng|Taruzeli]], rhythmic and long-voweled, is the working language of the guilds and the shipping lanes.
 
-## Coin and Script
+## Coin and Scrip
 
-Land with Vilérian traveler's notes and the first moneylender you visit pushes them back across the table. The [[lore-trzlncrncy|Taruzelian currency]] uses the Vilérian denominations—1 Solden is 160 Ardin, and 1 Ardin is 8 Bits—but the coins are struck in Taruzel and banked through the [[affiliation-merazuni|Merazuni]], the treasury the Kubasum runs. The Taruzelian Solden is about 7 percent light by the Vilérian standard. It passes at face value anywhere in the islands; a Vilérian or Khelathi changer weighs it and pays less. Merazuni script is honored at any Merazuni-affiliated moneylender in the Confederation and at no Vilérian house, and the reverse holds too. A merchant crossing between the two converts through coin, usually at the Helionite houses that keep accounts on both sides.
+Land with Vilérian traveler's notes and the first moneylender you visit pushes them back across the table. The [[lore-trzlncrncy|Taruzelian currency]] uses the Vilérian denominations—1 Solden is 160 Ardin, and 1 Ardin is 8 Bits—but the coins are struck in Taruzel and banked through the [[affiliation-merazuni|Merazuni]], the treasury the Kubasum runs. The Taruzelian Solden is about 7 percent light by the Vilérian standard. It passes at face value anywhere in the islands; a Vilérian or Khelathi changer weighs it and pays less. Merazuni scrip is honored at any Merazuni-affiliated moneylender in the Confederation and at no Vilérian house, and the reverse holds too. A merchant crossing between the two converts through coin, usually at the Helionite houses that keep accounts on both sides.
 
 ## The Anger Under the Coast
 
@@ -154,7 +154,7 @@ Campaigns start well from a debt. A house calls in a loan from a captain who can
 - [[place-taruzelrgn|The region]] for the islands, the five cities and the waters between them
 - [[lore-taruzelianclt|The culture]] for the houses, the bargain and what a Taruzelian owes
 - [[affiliation-auricompct|The Compact]], [[affiliation-corsairleg|the League]], [[affiliation-mrchntryvl|the Merchantry]] and [[affiliation-vezakuni|the Vezakuni]] for the guilds that rule
-- [[lore-trzlncrncy|Money]] and [[skill-taruzelilng|the language]] for coin, script and names
+- [[lore-trzlncrncy|Money]] and [[skill-taruzelilng|the language]] for coin, scrip and names
 - [[affiliation-thetamzir|The Tamzir]] for a ship and crew ready to sail
 
 ## Glossary

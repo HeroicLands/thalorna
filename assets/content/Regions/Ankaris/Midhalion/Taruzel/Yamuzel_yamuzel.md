@@ -143,7 +143,7 @@ The Commander of the Marines has placed a League galley outside the Fleet Review
 
 ## Commerce and Currency {#commerce}
 
-The yards and the fleet are paid in the [[lore-trzlncrncy|Taruzelian currency]], administered through the [[affiliation-merazuni|Merazuni]] of the [[affiliation-vezakuni|Vezakuni]]. It keeps the Vilérian denominations (Solden, Ardin and Bit), backed by Taruzelian reserves rather than the Vilérian reserves of [[affiliation-tarmex|the Tarmeks Orzan]], with a Solden slightly underweight by the Vilérian standard. Merazuni-affiliated moneylenders handle the banking. Vilérian script is not honored in Yamuzel, and Taruzelian script is not honored in Vilérian territory.
+The yards and the fleet are paid in the [[lore-trzlncrncy|Taruzelian currency]], administered through the [[affiliation-merazuni|Merazuni]] of the [[affiliation-vezakuni|Vezakuni]]. It keeps the Vilérian denominations (Solden, Ardin and Bit), backed by Taruzelian reserves rather than the Vilérian reserves of [[affiliation-tarmex|the Tarmeks Orzan]], with a Solden slightly underweight by the Vilérian standard. Merazuni-affiliated moneylenders handle the banking. Vilérian scrip is not honored in Yamuzel, and Taruzelian scrip is not honored in Vilérian territory.
 
 ## History {#history}
 
