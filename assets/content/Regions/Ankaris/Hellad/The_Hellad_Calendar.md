@@ -86,27 +86,27 @@ So 1 [Lizelandi]{.name data-type="lore/calendar"} 571 in the Vilérian Calendar 
 
 | Age                          | Written | Its years (Vilérian Calendar) | What marks it                                                                                |
 | ---------------------------- | ------- | ----------------------------- | -------------------------------------------------------------------------------------------- |
-| The Landings                 | HL      | about 1300 BF to about 800 BF | ships from the north-west, the first sanctuaries, and the first Games                        |
-| The Daughter-Cities          | HD      | about 800 BF to about 400 BF  | the cities send colonists over the sea and up onto the eastern plateau                       |
-| The Federation and the Fire  | HF      | about 400 BF to 312 BF        | the Epistémion federates the schools, and the Republic's war breaks them                     |
-| The Province and the Compact | HP      | 312 BF to about 209 AF        | Helionis keeps its councils under the Republic, and the five eastern cities bind themselves  |
+| The Landings                 | HL      | about 1300 BF to about 801 BF | ships from the north-west, the first sanctuaries, and the first Games                        |
+| The Daughter-Cities          | HD      | about 800 BF to about 401 BF  | the cities send colonists over the sea and up onto the eastern plateau                       |
+| The Federation and the Fire  | HF      | about 400 BF to 313 BF        | the Epistémion federates the schools, and the Republic's war breaks them                     |
+| The Province and the Compact | HP      | 312 BF to about 208 AF        | Helionis keeps its councils under the Republic, and the five eastern cities bind themselves  |
 | The Imperial Peace           | HI      | 209 to 511                    | Bizaria annexed, the Celestial Road at its busiest, and Helionis the empire's cultural heart |
 | The Drift                    | HR      | 512 to 619                    | the legions leave, the cities defend themselves, and the Compact is sworn again              |
 | The Free Cities              | HC      | 620 to the present, 720       | a province on paper, a neutral League, and forts the empire no longer pays                   |
 
-### The Landings, about 1300 BF to about 800 BF
+### The Landings, about 1300 BF to about 801 BF
 
 A seafaring people who speak [Proto-Helonik]{.name data-type="skill/language"} come down the coast and take the peninsulas and islands, burying their dead beside tombs already old ([[lore-heladlandngs|The Landings]]). The cities that grow in the valleys meet at one sanctuary for contests under a herald's truce ([[lore-firstgames|The First Games]]). The age ends when the valleys are full and the younger sons begin to cross the sea.
 
-### The Daughter-Cities, about 800 BF to about 400 BF
+### The Daughter-Cities, about 800 BF to about 401 BF
 
 Cities short of land send out colonists: [[affiliation-pelagora|Pelagora]] plants a colony in the [[place-bethuargn|Bethua Region]] on the southern shore, and settlers found the harbors of the eastern straits and climb to the plateau ([[lore-daughtercts|The Daughter-Cities]]). Thirenae's schools grow, and mages study in them as one branch of philosophy. The age ends when the leading schools federate as the [[affiliation-panepistmm|Epistémion]].
 
-### The Federation and the Fire, about 400 BF to 312 BF
+### The Federation and the Fire, about 400 BF to 313 BF
 
 Some sixty-five years of the Epistémion (the Academy of Knowledge) are followed by the [Vilérian Republic]{.name data-type="affiliation/polity"}'s war on [[place-helionis|Helionis]] ([[lore-helionscnq|The Conquest of Helionis]]). A Korinthean mage-warlord's working turns on his own levy ([[lore-heladturnedwrk|The Turned Working]]), Pelagora makes a separate peace ([[lore-heladpelagtrty|The Pelagoran Treaty]]), and Thirenae falls ([[lore-heladthyrsiege|The Siege of Thirenae]]). It ends when the commissioners of [[affiliation-seldan|Seldan]], the Senate, walk into the colleges.
 
-### The Province and the Compact, 312 BF to about 209 AF
+### The Province and the Compact, 312 BF to about 208 AF
 
 Helionis is a province whose cities keep their councils and teach their conquerors; the [[affiliation-slvrvlacdmy|Academy of the Silver Veil]] is founded to win by influence what was lost by arms ([[lore-heladsilverveil|The Founding of the Silver Veil]]). In the east the five cities break a steppe host at the springs ([[lore-heladwells|The Battle of the Wells]]) and bind themselves ([[lore-heladcompact|The Compact of the Five]]). It ends when the legions come over the mountains into [[place-byzariargn|Bizaria]] ([[lore-heladeastwar|The Eastern War]]).
 
