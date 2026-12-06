@@ -62,13 +62,17 @@ In the Watsai cultus, [[lore-watsaidty|Watsai]] is described as once an Archival
 
 The result was not chaos but something more insidious: _false order_. Things that should not exist were given classifications and therefore became real. Creatures that the Great Sorting had dissolved were given new names and reformed. Boundaries between domains were shifted to create jurisdictional gaps that no bureau oversaw—unmonitored spaces in which anything could happen.
 
-By the time the Bureau of All Records detected the forgeries, Watsai had fled into the [[lore-infrnlrlms|Infernal Realms]] with copies of records no other being possesses. He is now the most sought-after entity in the demonic hierarchy—not for his power (which is modest by Demon Lord standards) but for his _knowledge_. Watsai knows the true names and original classifications of things the celestial administration has deliberately forgotten. He trades in information the way other demons trade in souls, and his price is always the same: bring him a record from the celestial archive, and he will tell you something that was never meant to be known.
+By the time the Bureau of All Records detected the forgeries, Watsai had fled into the [[lore-infrnlrlms|Infernal Realms]] with copies of records no other being possesses. He is now the most sought-after entity in the demonic hierarchy—not for his power (which is modest by Demon Lord standards) but for his _knowledge_. Watsai knows the true names and original classifications of things the celestial administration has deliberately forgotten. He trades in information the way other demons trade in souls, and his price is always the same: a record from the celestial archive, for which he tells the seller something that was never meant to be known.
 
 ### Mortal Cultus: The Nwotsou Rwi
 
 Watsai is the celestial patron of the [[affiliation-nuotsourui|Nwotsou Rwi]]'s most patient and most consequential work: the corruption of the imperial classification apparatus from within. The cult's agents inside the lower bureaucracy—clerks, copyists, registration functionaries—understand their mis-filings, duplications, and deliberate errors as service to the Forger. Small Watsai-sigils are cut into the undersides of desks where cult operatives work and hidden in the bindings of defaced registers. A successful archive corruption is said to be "signed" by the Counterfeit Scribe. The cult regards Watsai's continued existence as proof that the Bureaucracy's records are always partly false—that every imperial claim to classificatory authority rests on archives that have been edited, and that the editing is ongoing.
 
-### See Also
+## Outside the Ladder
+
+A person the Bureau of All Records has noticed has a file opened and the forgery known, and the cult is finished with them. Where an orthodox clerk fears being struck from the rolls, here the catastrophe is being entered on them.
+
+## See Also
 
 [[affiliation-nuotsourui|Nwotsou Rwi]]
 : The cult whose bureaucratic sabotage is dedicated to Watsai
@@ -79,6 +83,5 @@ Watsai is the celestial patron of the [[affiliation-nuotsourui|Nwotsou Rwi]]'s m
 [[affiliation-tengwouronglei|Tengwou Rong Lei]]
 : The Celestial Bureaucracy whose archives Watsai forges
 
-## Outside the Ladder
-
-A person the Bureau of All Records has noticed has a file opened and the forgery known, and the cult is finished with them. Where an orthodox clerk fears being struck from the rolls, here the catastrophe is being entered on them.
+[[affiliation-yozhuo|Yozhwo]]
+: The Custodian of Lost Seals, whom Watsai consults on obscure falsifications

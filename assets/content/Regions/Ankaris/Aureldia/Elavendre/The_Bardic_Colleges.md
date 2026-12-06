@@ -63,7 +63,7 @@ The Colleges trace their origins to the earliest Pelwar bardic traditions carrie
 
 ## What the Colleges Teach {#what-it-controls}
 
-The Bardic curriculum is famously broad. A fully trained bard is expected to be competent in:
+The Bardic curriculum is broad. A fully trained bard is expected to be competent in:
 
 Music
 : Composition, performance, improvisation, and mastery of multiple instruments. The harp is the principal bardic instrument, but the Colleges train bards on strings, winds, and percussion as the material demands.

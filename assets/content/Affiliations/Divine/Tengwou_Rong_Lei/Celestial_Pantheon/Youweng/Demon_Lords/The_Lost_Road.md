@@ -68,7 +68,11 @@ The Bureau of Passage has never explained how one of its waymark spirits became 
 
 Douyo occupies a lesser but real place in the devotional life of the [[affiliation-nuotsourui|Nwotsou Rwi]]. Where the cult's primary patrons serve its ideological and bureaucratic programs, Douyo serves its _operational_ discipline—the practical arts of misdirection, evasion, and escape. Cult handlers who lead imperial investigators down false trails, couriers who use bureaucratic labyrinths to lose pursuers, and operatives who survive interrogation by steering the questioning into unresolvable categorical disputes are all said to be doing "Douyo's work." The cult preserves a handful of small rituals, typically performed immediately before a handler goes to work, that invoke the Guide Who Leads Astray to confuse the paths of those who follow.
 
-### See Also
+## Outside the Ladder
+
+A person [[affiliation-wantou|Wantou]]'s Bureau of All Records has noticed has a file opened and the forgery known, and the cult is finished with them. Where an orthodox clerk fears being struck from the rolls, here the catastrophe is being entered on them.
+
+## See Also
 
 [[affiliation-nuotsourui|Nwotsou Rwi]]
 : The cult that venerates Douyo for misdirection and escape
@@ -78,7 +82,3 @@ Douyo occupies a lesser but real place in the devotional life of the [[affiliati
 
 [[affiliation-tengwouronglei|Tengwou Rong Lei]]
 : The Celestial Bureaucracy whose waymarks Douyo corrupted
-
-## Outside the Ladder
-
-A person [[affiliation-wantou|Wantou]]'s Bureau of All Records has noticed has a file opened and the forgery known, and the cult is finished with them. Where an orthodox clerk fears being struck from the rolls, here the catastrophe is being entered on them.

@@ -37,7 +37,7 @@ data:
         Head of the organization, whose word is its law for as long as it is feared. Held by a Made Member.
       Second: >-
         Second, running the organization day to day and standing between the boss and everyone else. Held by a Made Member.
-      Counsellor: >-
+      Counselor: >-
         Adviser to the boss, holding no crew and no territory and more influence than either. Held by a Made Member.
       Crew Boss: >-
         Holder of a crew and a territory, answerable for what both produce. Held by a Made Member.
@@ -67,9 +67,9 @@ sohl: {system: {commonSkills: []}}
 
 ## Overview
 
-A maritime crime network operating where the [[place-vylarianse|Vilérian Sea]] meets the cold northern waters. The Gray Tide gathers [[place-nordheim|Nordheim]] smugglers, [[place-eilwith|Eilwìth]] fences, and [[place-vrystwald|Vristwald]] coastal raiders under one Boss, whose word is its only law and whose captains answer for the coasts they hold. The simple economics of geography keep it in business: the northern Vilérian Sea is vast, poorly patrolled, dotted with islands and hidden coves, and absolutely critical to legitimate trade. Every merchant ship passing through pays tariffs to someone. The Gray Tide makes sure some of those tariffs are paid to them.
+A maritime crime network operating where the [[place-vylarianse|Vilérian Sea]] meets the cold northern waters. The Gray Tide gathers [[place-nordheim|Nordheim]] smugglers, [[place-eilwith|Eilwìth]] fences, and [[place-vrystwald|Vristwald]] coastal raiders under one Boss, whose word is its only law and whose captains answer for the coasts they hold. Geography keeps it in business: the northern Vilérian Sea is vast, poorly patrolled, dotted with islands and hidden coves, and carries much of the legitimate trade. Every merchant ship passing through pays tariffs to someone, and the Gray Tide sees that some of them are paid to it.
 
-The Tide is rougher and more violent than the other syndicates, and its authority runs through ship captains rather than counting houses. It has no equivalent of [[affiliation-crimsnldgr|the Crimson Ledger]]'s financial sophistication or [[affiliation-velvethand|the Velvet Hand]]'s aristocratic pretensions. Its captains, harbor masters, and brothel madams are practical people who solve problems with pragmatism and, when pragmatism fails, with hatchets.
+The Tide is rougher and more violent than the other syndicates, and its authority runs through ship captains rather than counting houses. It has no equivalent of [[affiliation-crimsnldgr|the Crimson Ledger]]'s financial sophistication or [[affiliation-velvethand|the Velvet Hand]]'s aristocratic pretensions. Its captains, harbor masters and brothel madams settle problems by bargain and, when a bargain fails, with hatchets.
 
 ## Territory
 
@@ -79,15 +79,15 @@ The Tide is rougher and more violent than the other syndicates, and its authorit
 
 ## Operations
 
-**Smuggling:** The core business. The Gray Tide moves contraband—untaxed luxury goods, stolen cargo, prohibited substances, weapons—through a network of fishing boats, coastal traders, and purpose-built fast vessels. Legitimate fishing fleets provide cover; a fleet of twenty boats returning with the day's catch can easily include two or three carrying something other than fish. Hidden coves along the Vristwald coast serve as transfer points.
+**Smuggling:** The core business. The Gray Tide moves contraband—untaxed luxury goods, stolen cargo, prohibited substances, weapons—through a network of fishing boats, coastal traders, and purpose-built fast vessels. Legitimate fishing fleets provide cover; a fleet of twenty boats returning with the day's catch can include two or three carrying something other than fish. Hidden coves along the Vristwald coast serve as transfer points.
 
-**Human trafficking:** The Tide's most profitable and most despised operation. People are moved along coastal routes—escaped slaves seeking passage to free territories (for a price), kidnap victims bound for buyers elsewhere, and indentured workers sold between employers who'd rather not involve customs. The sea leg of human trafficking operations often connects with [[affiliation-theashroad|the Ash Road]]'s overland routes, creating a circuit that spans the known world.
+**Human trafficking:** The Tide's most profitable and most despised operation. People are moved along coastal routes—escaped slaves seeking passage to free territories (for a price), kidnap victims bound for buyers elsewhere, and indentured workers sold between employers who'd rather not involve customs. The sea leg of human trafficking operations often connects with [[affiliation-theashroad|the Ash Road]]'s overland routes, and together they make a circuit from the northern coasts to the desert.
 
 **Piracy:** The Tide maintains several fast ships that prey on merchant vessels, particularly those carrying high-value cargo through the less-patrolled northern routes. Piracy is seasonal—concentrated in the warmer months when shipping is heaviest—and selective. The Tide avoids attacking Nordheim vessels (bad for local relations) and Taruzelian warships (suicidal). Vilérian merchants and independent traders are preferred targets.
 
-**Fencing stolen goods:** Stolen cargo needs buyers, and the Tide provides them. A network of shops, market stalls, and traveling merchants throughout Eilwìth and Vristwald moves stolen goods into legitimate commerce. The chandler who sells suspiciously cheap rope, the tavern that always has imported wine at local prices, the farmer's wife who wears silk—all signs of the Tide's reach into everyday commerce.
+**Fencing stolen goods:** Stolen cargo needs buyers, and the Tide provides them. A network of shops, market stalls, and traveling merchants throughout Eilwìth and Vristwald moves stolen goods into legitimate commerce. The chandler who sells cheap rope, the tavern that always has imported wine at local prices and the farmer's wife who wears silk are the Tide's reach into everyday commerce.
 
-**Intelligence gathering:** The Tide's brothels and taverns are intelligence hubs. Madams and tavernkeepers track ship movements, cargo manifests, crew rosters, and the drinking habits of harbor officials. Sailors talk freely in bed and in their cups, and the Tide listens. This intelligence is used to plan operations but is also sold—sometimes to the Velvet Hand, which infuriates the Tide's own leadership but is too profitable to stop.
+**Intelligence gathering:** The Tide's brothels and taverns are intelligence hubs. Madams and tavernkeepers track ship movements, cargo manifests, crew rosters, and the drinking habits of harbor officials. Sailors talk freely in bed and in their cups, and the Tide listens. The Tide plans its operations on this intelligence and also sells it, sometimes to the Velvet Hand, which infuriates the Tide's own leadership and pays too well to stop.
 
 ## Organization
 
@@ -101,11 +101,11 @@ Legitimate fronts include fishing fleets, coastal taverns, brothels, chandlers' 
 
 ## Relations with Other Syndicates
 
-The Gray Tide's relationship with the Crimson Ledger is one of mutual dependency and mutual contempt. The Tide needs the Ledger to launder its revenue; the Ledger needs the Tide's smuggling network to move certain goods. But the Tide resents the Ledger's financial control and periodically attempts to set up its own laundering operations, which the Ledger systematically destroys—usually by anonymously informing customs officials. The cycle of attempted independence and brutal suppression repeats itself and shows no sign of ending.
+The Gray Tide and the Crimson Ledger need each other and despise each other. The Tide needs the Ledger to launder its revenue; the Ledger needs the Tide's smuggling network to move certain goods. But the Tide resents the Ledger's financial control and periodically attempts to set up its own laundering operations, which the Ledger destroys each time, usually by informing customs officials without signing its name.
 
 The Ash Road is the Tide's most important partner for human trafficking. The Tide handles the sea routes; the Road handles the desert. This cooperation works because their territories don't overlap. Where they do border—particularly in [[place-qudumel2|Kudumel]]—relations are tense. The profit-sharing the Crimson Ledger brokered after a decade-long war over Kudumel's eastern docks holds, and both sides scheme to undermine it.
 
-The Velvet Hand is regarded with a mixture of suspicion and grudging respect. The Tide buys harbor intelligence from the Hand and occasionally contracts it for targeted killings of problematic officials. But the Tide's captains and the Boss know that the Hand sells information about the Tide just as readily, and any Velvet Hand agent caught operating in Tide territory without prior arrangement faces summary execution—a policy enforced inconsistently, since the agents usually have something valuable to offer first.
+The Tide regards the Velvet Hand with suspicion and grudging respect. The Tide buys harbor intelligence from the Hand and occasionally contracts it for targeted killings of problematic officials. But the Tide's captains and the Boss know that the Hand sells information about the Tide just as readily, and any Velvet Hand agent caught operating in Tide territory without prior arrangement faces summary execution—a policy enforced inconsistently, since the agents usually have something valuable to offer first.
 
 ## The Present {#present}
 

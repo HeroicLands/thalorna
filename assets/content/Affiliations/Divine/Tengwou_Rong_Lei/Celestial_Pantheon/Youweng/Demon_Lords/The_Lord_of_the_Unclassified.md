@@ -68,7 +68,11 @@ In this account, [[affiliation-genhen|Genhwen]]'s Bureau of Entropy (Hwen Sei) w
 
 Hwenzhwo is not prayed to in the conventional sense—the Lord of the Unclassified cannot be invoked, because invocation requires categorization and Hwenzhwo _is_ the refusal of category. The [[affiliation-nuotsourui|Nwotsou Rwi]] nevertheless takes Hwenzhwo as its foundational theological figure. The cult's members do not worship the First Refusal; they _imitate_ it. A cult member who accepts the classification-condemnation rather than seeking redemption, who refuses to petition the bureaus for reclassification, who chooses to stand outside the categorical order, is said to walk in the First Refusal. This is the deepest of the cult's commitments and, by the cult's own reckoning, the most dangerous: those who walk too far in Hwenzhwo's way begin to lose the distinctions that make thought possible.
 
-### See Also
+## Outside the Ladder
+
+A person [[affiliation-wantou|Wantou]]'s Bureau of All Records has noticed has a file opened and the forgery known, and the cult is finished with them. Where an orthodox clerk fears being struck from the rolls, here the catastrophe is being entered on them.
+
+## See Also
 
 [[affiliation-nuotsourui|Nwotsou Rwi]]
 : The cult whose foundational theological figure is the First Refusal
@@ -78,7 +82,3 @@ Hwenzhwo is not prayed to in the conventional sense—the Lord of the Unclassifi
 
 [[affiliation-tengwouronglei|Tengwou Rong Lei]]
 : The Celestial Bureaucracy whose Great Sorting Hwenzhwo refused
-
-## Outside the Ladder
-
-A person [[affiliation-wantou|Wantou]]'s Bureau of All Records has noticed has a file opened and the forgery known, and the cult is finished with them. Where an orthodox clerk fears being struck from the rolls, here the catastrophe is being entered on them.

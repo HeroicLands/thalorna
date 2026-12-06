@@ -114,7 +114,7 @@ Master of Works
 
 ## The Tie
 
-The people of the gate send up the gardens' yams and plantains, goats, fowl, eggs and river fish to the gate, and the hold sends down tools and iron, keeps the channels that water the gardens, and keeps the approaches up the gorge. In a hungry year the hold opens its caches to the community, and in a war it opens its refuge. They know the hold's gate and its people closely and are never taken inside.
+The people of the gate send up the gardens' yams and plantains, goats, fowl, eggs and river fish to the gate, and the hold sends down tools and iron, keeps the channels that water the gardens, and keeps the approaches up the gorge. In a hungry year the hold opens its caches to the community, and in a war it opens its refuge. The people of the gate know the hold's gate and its people closely and are never taken inside.
 
 ## Holdings {#holdings}
 

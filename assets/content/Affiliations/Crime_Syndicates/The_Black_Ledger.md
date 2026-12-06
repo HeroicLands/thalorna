@@ -65,7 +65,7 @@ The League's City Guard
 :::secret {title="What the Black Ledger is"}
 The Black Ledger is the shadow institution of the Cartographers' Guild. Almost all of its members are guild-trained, most hold guild credentials, and the Ledger could not exist without the technical apparatus the guild provides. It takes that apparatus into territory the charter forbids: maps for smugglers and rival merchant lords, maps for foreign powers paying premium rates for the League's military dispositions, maps of forbidden territories, maps that document what was never meant to be documented.
 
-It is not, in any conventional sense, a syndicate. It has no captain, no membership rolls, no fees, no headquarters. It is a network of acquaintance: a Ledger member is someone whom other Ledger members agree to call when a certain kind of work needs doing. The agreements are informal, the introductions personal, the work done one commission at a time with no obligation to repeat. The Ledger does not protect its members or adjudicate disputes between them.
+It is not a syndicate. It has no captain, no membership rolls, no fees, no headquarters. It is a network of acquaintance: a Ledger member is someone whom other Ledger members agree to call when a certain kind of work needs doing. The agreements are informal, the introductions personal, the work done one commission at a time with no obligation to repeat. The Ledger does not protect its members or adjudicate disputes between them.
 
 What it provides is access. A guild master facing financial difficulty discovers commissions he can take through introductions from older colleagues. Once he has done the work and been paid, he is by tacit recognition of the Ledger. He is expected to make the introduction when someone he knows needs similar work, and to keep his counsel about what he has seen.
 
@@ -82,7 +82,7 @@ Master Damáklios Bridutis is a member. The senior coordinators are unnamed, and
 - **The Cursed Maps.** Maps commissioned by patrons who suspect the territory itself responds to being mapped. Cartographers who accept these report vivid dreams, premonitions and the sense of being watched by the territory. Most members refuse the work, and those who accept charge accordingly.
 - **Counterfeit guild maps.** Maps passed off as the work of named guild masters, complete with forged seals. This is the riskiest work, since it attacks the institution most members also belong to.
 
-The Ledger and the guild are parasitic. The Ledger cannot exist without the guild's training, and the guild cannot eliminate the Ledger without expelling a substantial fraction of its own membership. Senior figures on each side know senior figures on the other and pretend in public not to.
+The Ledger lives on the guild. It cannot exist without the guild's training, and the guild cannot eliminate the Ledger without expelling a substantial fraction of its own membership. Senior figures on each side know senior figures on the other and pretend in public not to.
 
 The crime syndicates are major clients. [[affiliation-velvethand|The Velvet Hand]] buys document specialists, [[affiliation-crimsnldgr|the Crimson Ledger]] (no relation despite the similar name) buys financial-route maps, and [[affiliation-theashroad|the Ash Road]] buys desert and caravan charts. [[affiliation-kingdmtrvn|Tarvénia]], an unidentified northern confederation, at least one Vilérian province and irregularly the [[affiliation-khzrncnfdrtn|Tellumi Confederation]] keep standing arrangements with brokers for League maps.
 

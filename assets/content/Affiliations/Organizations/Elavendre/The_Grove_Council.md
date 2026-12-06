@@ -42,7 +42,7 @@ data:
   economy: []
   lore: []
   parents: []
-  relations: {}
+  relations: {bardicolgs: aligned}
 sohl: {system: {commonSkills: []}}
 ---
 
@@ -57,7 +57,7 @@ Sister institutions
 
 ## Overview {#overview}
 
-The Grove Council is the oldest of [[place-elavendre|Élavendre]]'s three native magical institutions—older than the kingdom itself, older than the [[affiliation-panepistmm|Epistémion]]'s arrival on the continent, older than the conflict with the [[affiliation-ordoarcanis|Thordimalon]] that now defines so much of Élavendren political life. Where [[affiliation-bardicolgs|the Bardic Colleges]] preserve song, memory, and the fae-touched arts of voice, and where the [[affiliation-alndnwrdns|Áelendan Wardens]] enforce the [Kindred Pact]{.name data-type="lore/law"} with sword and patrol, the Grove Council deliberates. It is the body that decides what the forests need, what the fae are owed, and what the kingdom must refuse the Order.
+The Grove Council is the oldest of [[place-elavendre|Élavendre]]'s three native magical institutions—older than the kingdom itself, older than the [[affiliation-panepistmm|Epistémion]]'s arrival on the continent, older than the conflict with the [[affiliation-ordoarcanis|Thordimalon]] that defines so much of Élavendren political life. Where [[affiliation-bardicolgs|the Bardic Colleges]] preserve song, memory, and the fae-touched arts of voice, and where the [[affiliation-alndnwrdns|Áelendan Wardens]] enforce the [Kindred Pact]{.name data-type="lore/law"} with sword and patrol, the Grove Council deliberates. It is the body that decides what the forests need, what the fae are owed, and what the kingdom must refuse the Order.
 
 The Council meets at the great groves: ancient circles of standing oaks, holly, and ash that mark the places where the membrane between the mortal world and the fae thins. Each major grove has its own elder—a grove-elder—and the Council itself is the body of all elders gathered, traditionally on the four hinge-days of the year (the equinoxes and solstices). In practice the Council also convenes in emergency when a sacred site is threatened, an Order expedition is suspected, or a working of wild magic has gone so wrong that no one grove can hold the consequences alone.
 
@@ -117,9 +117,9 @@ The Council does not, however, make war, and it commands no force. The [[affilia
 
 **The [[affiliation-bardicolgs|Bardic Colleges]]** are the Council's closest ally and most frequent friction. The two institutions share doctrine but compete for influence. Bardic-trained singers and grove-trained keepers draw from the same fae well, and the lines between their arts blur in practice. Tension flares when the Colleges accept Order patronage for some research project, or when the Council overrides a Bardic ruling on a wild-magic question.
 
-**The [[affiliation-alndnwrdns|Áelendan Wardens]]** hold the Kindred Pact as sacred as the Council does, but they are not the Council's to command: they answer to the Áelendan alone, and their captains take no writ from the grove-elders.
+**The [[affiliation-alndnwrdns|Áelendan Wardens]]** hold the Kindred Pact as sacred as the Council does, but they are not the Council's to command: they answer to the Áelendan alone, and their Elder Wardens take no writ from the grove-elders.
 
-**The [[affiliation-ordoarcanis|Thordimalon]]** is the enemy. The Council has never recognized the Order's authority within Élavendre and never will. Every Order chapterhouse in the kingdom—including the [[affiliation-univperavel|University of Péravel]]—operates over Council objection. The conflict is conducted through legal obstruction in the cities and through more direct measures beyond the city walls.
+**The [[affiliation-ordoarcanis|Thordimalon]]** is the enemy. The Council does not recognize the Order's authority within Élavendre. Every Order chapterhouse in the kingdom—including the [[affiliation-univperavel|University of Péravel]]—operates over Council objection. The conflict is conducted through legal obstruction in the cities and through more direct measures beyond the city walls.
 
 **The Crown of Élavendre** treats the Council with careful, public deference and quiet private exasperation. The crown needs the Council's tacit cooperation to maintain rural order; the Council needs the crown's protection from the Order. Both sides have learned to live with the other.
 
@@ -134,8 +134,13 @@ Elders wear circlets of woven living wood—different species per grove—that a
 ## Plot Hooks {#hooks}
 
 - **The Empty Seat.** Signs and portents suggest the lost elder of Sirmenne may at last be returning—or that something wearing his shape is. The Council must decide whether to receive what comes, kill it, or refuse to choose.
-- **The Compromised Grove.** A grove-elder has been quietly accepting Order coin in exchange for permission to "study" his grove. The compromise is discovered. The Council must investigate without itself fracturing.
 - **The Pact Broken.** A village destroys a fae-touched copse to expand pasture. The fae have responded—children sicken, crops fail, a herd-bull is found drowned in a dry well. The Council must broker terms before the fae's response escalates beyond what mortal authorities can manage.
 - **Word to the Wardens.** A hedge-affiliate has seen an Order fellow hiring guards in her village for a survey of the interior, and the Council needs someone to carry the word up the valleys faster than the fellow can travel.
 - **The Grove That Is Not Ours.** A license-holder has cut into a grove that a grove-elder believed was the Council's. The Wardens say it is Áelendan ground, and the elder asks a party to learn whose it is before the Wardens act.
 - **The Singer's Petition.** A Bardic Master requests a Council ruling that a particular forbidden working—long suppressed—be reauthorized for a single performance. Grant the petition and risk catastrophe; refuse and risk a public schism with the Colleges.
+
+:::secret {title="Hook"}
+
+- **The Compromised Grove.** A grove-elder has been quietly accepting Order coin in exchange for permission to "study" his grove. The compromise is discovered. The Council must investigate without itself fracturing.
+
+:::

@@ -62,13 +62,17 @@ In the Zhausou cultus, [[lore-zhaosoudty|Zhausou]] is the paradox the [[lore-tan
 
 The Tanchei believe Zhausou emerged during [Dau Zhaulei]{.name data-type="lore/cosmology"}, the Great Sorting itself—a thing that was in the process of being classified when the sorting moved on, leaving it permanently between states. It is, in bureaucratic terms, an open case that was never closed: a petition filed with every bureau and accepted by none.
 
-Zhausou does not destroy. It _confuses_. Regions where its influence is believed to be felt experience categorical breakdown: crops grow in wrong seasons, rivers change direction, social hierarchies invert without apparent cause. [Tengwou Dau]{.name data-type="affiliation/governmental"} (the Bureau of Order) considers Zhausou the single greatest administrative embarrassment in the celestial system—proof that the Great Sorting was not, in fact, perfect. This is an opinion they do not share publicly.
+Zhausou does not destroy. It _confuses_. Regions where its influence is believed to be felt experience categorical breakdown: crops grow in wrong seasons, rivers change direction, social hierarchies invert without apparent cause. [Tengwou Dau]{.name data-type="affiliation/governmental"} (the Bureau of Order) considers Zhausou the greatest administrative embarrassment in the celestial system—proof that the Great Sorting was not, in fact, perfect. This is an opinion they do not share publicly.
 
 ### Mortal Cultus: The Nwotsou Rwi
 
 Zhausou is the celestial patron of those whom the [[affiliation-nuotsourui|Nwotsou Rwi]] recruits most successfully—the classification-condemned, whose moral ledgers have accumulated debits so severe that no ritual redemption is possible, and whose categorical status the imperial system can no longer resolve. The cult offers such persons a theological reframe: if an entity like Zhausou exists among the celestials, their own condition is not an aberration but a cosmically grounded state. Zhausou is invoked in the cult's recruitment rituals and in the ceremonies by which new members mark their passage beyond the reach of imperial classification. The cult's doctrine holds that the Walking Contradiction's endurance within the celestial system is proof that the Great Sorting was not merely incomplete but _cannot_ be completed—a conclusion the Bureau of Order would very much prefer were not available to mortal worshippers.
 
-### See Also
+## Outside the Ladder
+
+A person [[affiliation-wantou|Wantou]]'s Bureau of All Records has noticed has a file opened and the forgery known, and the cult is finished with them. Where an orthodox clerk fears being struck from the rolls, here the catastrophe is being entered on them.
+
+## See Also
 
 [[affiliation-nuotsourui|Nwotsou Rwi]]
 : The cult whose recruits take Zhausou as their patron
@@ -78,7 +82,3 @@ Zhausou is the celestial patron of those whom the [[affiliation-nuotsourui|Nwots
 
 [[affiliation-tengwouronglei|Tengwou Rong Lei]]
 : The Celestial Bureaucracy that cannot classify Zhausou
-
-## Outside the Ladder
-
-A person [[affiliation-wantou|Wantou]]'s Bureau of All Records has noticed has a file opened and the forgery known, and the cult is finished with them. Where an orthodox clerk fears being struck from the rolls, here the catastrophe is being entered on them.

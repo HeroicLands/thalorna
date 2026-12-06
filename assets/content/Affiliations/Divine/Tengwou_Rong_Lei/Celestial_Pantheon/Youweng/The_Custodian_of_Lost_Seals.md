@@ -78,9 +78,13 @@ Yozhwo is said to deal directly with mortals only rarely. Its transactions are r
 
 The price is invariably specific: bring Yozhwo a document from the celestial bureaucracy, preferably something that bears an actual seal. Yozhwo collects such items, studying their composition and authentication marks in its repository. In return, the petitioner receives access to the Infernal Archive or a single seal that can be affixed to a mortal-crafted document to grant it temporary authority within the classified cosmos. Such authority is fragile—celestial inspectors have means of detecting counterfeit seals—but brief windows of legitimacy have proven sufficient for acts of significant consequence.
 
-The [[affiliation-nuotsourui|Nwotsou Rwi]] maintains discrete contact attributed to Yozhwo through a single trusted intermediary, a former records clerk who understands the protocols of celestial authentication. The cult's archive corruptions and falsified directives often carry Yozhwo's seals, a partnership of mutual interest: the cult provides Yozhwo with fresh celestial documents to study and copy, while Yozhwo provides the cult with the tools to conduct its bureaucratic sabotage.
+The [[affiliation-nuotsourui|Nwotsou Rwi]] maintains discreet contact attributed to Yozhwo through a single trusted intermediary, a former records clerk who understands the protocols of celestial authentication. The cult's archive corruptions and falsified directives often carry Yozhwo's seals, a partnership of mutual interest: the cult provides Yozhwo with fresh celestial documents to study and copy, while Yozhwo provides the cult with the tools to conduct its bureaucratic sabotage.
 
-### See Also
+## Outside the Ladder
+
+A person the Bureau of All Records has noticed has a file opened and the forgery known, and the cult is finished with them. Where an orthodox clerk fears being struck from the rolls, here the catastrophe is being entered on them.
+
+## See Also
 
 [[affiliation-youweng|Youweng]]
 : The Demon Realm where Yozhwo maintains custody
@@ -96,7 +100,3 @@ The [[affiliation-nuotsourui|Nwotsou Rwi]] maintains discrete contact attributed
 
 [[affiliation-nuotsourui|Nwotsou Rwi]]
 : The mortal cult that traffics with Yozhwo for forged documents
-
-## Outside the Ladder
-
-A person the Bureau of All Records has noticed has a file opened and the forgery known, and the cult is finished with them. Where an orthodox clerk fears being struck from the rolls, here the catastrophe is being entered on them.
