@@ -32,7 +32,7 @@ What varies along the spectrum is primarily the **scale and capacity of the soul
 
 This continuity matters. It means there is no clean metaphysical line separating "natural" beings from "supernatural" ones. The peasant and the god are made of the same kind of stuff, in the same kind of structure, just at radically different scales. It also means that all the mechanisms that operate on souls—death and transit, framework-magic, predator spirits in the spirit realm, the protections of community—operate across the whole spectrum, with appropriate adjustments for scale.
 
-The soul-spectrum permits, in principle, movement up and down it, though such movement is rare and usually one-directional. A mortal soul of great Aura may, through long development and unusual circumstance, become something more than mortal—a saint, a demi-divine entity, perhaps in extreme cases more. A diminished god may, conversely, fall in capacity over long ages—an entropy of divinity that no one observes directly but that the cosmology does not preclude.
+The soul-spectrum permits, in principle, movement up and down it, though such movement is rare and usually one-directional. A particularly remarkable mortal soul may, through long development and unusual circumstance, become something more than mortal—a saint, a demi-divine entity, perhaps in extreme cases more. A diminished god may, conversely, fall in capacity over long ages—an entropy of divinity that no one observes directly but that the cosmology does not preclude.
 
 ## The Spirit Realm
 
