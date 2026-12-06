@@ -18,7 +18,7 @@ A council decides nothing for a tribe that has not agreed to it. What it reaches
 
 ## The Day After
 
-On the day after each sitting the shamans of the three tribes whose ground meets the wood sit as [[affiliation-mtslvrfrsts|the Moot of the Silver Forests]], in the stone-walled hall beside the ceremonial one. The Wardens bring their reports to both: what the passes saw, what a watch lacked, who was turned back.
+On the day after each sitting the shamen of the three tribes whose ground meets the wood sit as [[affiliation-mtslvrfrsts|the Moot of the Silver Forests]], in the stone-walled hall beside the ceremonial one. The Wardens bring their reports to both: what the passes saw, what a watch lacked, who was turned back.
 
 The **Truce-Warden** holds the seasonal market, which opens when the Moot rises. The tribes trade carved goods, wool and hides, and the peace of the market is the peace of the Lodge, and the Truce-Warden enforces it. A quarrel that began in a valley is not settled in the market and is not fought there either.
 
@@ -47,7 +47,7 @@ A party does not attend a council. It meets the council's result: a Warden who w
 : the tribes whose delegates sit
 
 [[affiliation-mtslvrfrsts|The Moot of the Silver Forests]]
-: the shamans' sitting on the day after
+: the shamen's sitting on the day after
 
 [[affiliation-alndnwrdns|Áelendan Wardens]]
 : the order that changes its watches at the turns

@@ -30,7 +30,7 @@ The name "People of the Pact" refers to the [Kindred Pact]{.name data-type="lore
 
 ## Culture and Society
 
-Áelendan communities are organized tribally, with authority vested in councils of elders rather than hereditary nobility. Leadership is earned through demonstrated wisdom, skill in the old ways, and service to the community. The Áelendan are so deeply conservative that the trait nearly defines them, and their beliefs, mores and obligations are described in the culture note.
+Áelendan communities are organized tribally, with authority vested in councils of elders rather than hereditary nobility. Leadership is earned through demonstrated wisdom, skill in the old ways, and service to the community. The Áelendan are so deeply conservative that the trait nearly defines them, and their beliefs, mores and obligations are described in [[lore-aelendanclt|the Áelendan culture note]].
 
 The Áelendan speak [[skill-aelendlng|Áelendi]], a Proto-Pelwar tongue heavily influenced by Senali, with many Senali loanwords; they do not speak Senali. They write it in the [[skill-clthndscrpt|Veldikko]], and carve in the [[skill-thrvrdhscrpt|Thurarth]] runes.
 

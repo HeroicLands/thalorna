@@ -55,7 +55,7 @@ data:
       unresolved: []
 ---
 
-The Ústaran Schism divided the worshippers of [[lore-ustarondty|Ústaron]] the Forge-Lord. In their tradition he holds both aspects of flame at once—the forge that shapes and the inferno that consumes—and for most of the [[affiliation-arldnpnthn|Aureldian Pantheon]]'s history his clergy carried that duality without difficulty: a god of fire was a god of both what fire makes and what it takes. About 220 AF a faction within the Ústaran clergy declared that this was an evasion: that the god's true nature was destruction, purification through fire, and the dominance of the strong over the weak, and that the forge was merely destruction put to temporary use.
+The Ústaran Schism divided the worshippers of [[lore-ustarondty|Ústaron]] the Forge-Lord. In their tradition he holds both aspects of flame at once—the forge that shapes and the inferno that consumes—and for most of the [[affiliation-arldnpnthn|Aureldian Pantheon]]'s history his clergy carried that duality without difficulty: to them a god of fire was a god of both what fire makes and what it takes. About 220 AF a faction within the Ústaran clergy declared that this was an evasion: that the god's true nature was destruction, purification through fire, and the dominance of the strong over the weak, and that the forge was merely destruction put to temporary use.
 
 The claim could not be accommodated, because it was a claim about which half of the god was real.
 
