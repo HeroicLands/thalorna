@@ -42,7 +42,7 @@ The two councils do not at present agree who is to be acclaimed after the presen
 - **The Martial Council** reads it as proof that acclamation is the council's to give to whomever it judges fit, heir or not, and that the Priestly Court's candidates have been refused before.
 - **The Priestly Court** reads it as proof that the council will act in the open season while the far chieftains are present to outvote the near ones, and that a question of succession belongs in the months when the Court can sit alone.
 
-Everyone at court can name which side a given delay belongs to.
+Any delay in naming an heir counts as a move by one council or the other.
 
 ## See Also {#see-also}
 
