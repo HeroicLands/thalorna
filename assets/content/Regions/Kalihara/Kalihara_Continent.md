@@ -29,7 +29,7 @@ The ridges climb to the Ring, a circle of tall volcanic mountains that closes th
 
 Forest covers most of the island, and the cleared land is the terraces and the gardened villages. Volcanic soil, terraced for thousands of years, feeds the island's three million people without any trade in staple goods.
 
-The climate is hot and humid the year round, cooler on the heights, and governed by the monsoon, whose four turnings order the island's year: the [[lore-walksreckon|Dry-Turn]] about the fourth month, when the rains end; [Stillwater]{.name data-type="lore/calendar"}, the height of the dry season; the [Wet-Turn]{.name data-type="lore/calendar"} about the seventh month, when the rains return; and [Deepwater]{.name data-type="lore/calendar"}, the heart of the wet season late in the year, when travel in the interior stops. The jungle holds an extraordinary range of plants and animals, some of them found nowhere else on Thalorna, such as the [[being-mbrydct|Ember-eyed Cat]], the [[being-cnpyglr|Canopy Glider]], the [[being-slndtrtl|Island Turtle]] and the [[being-mngbhmth|Mangrove Behemoth]] of the eastern shore, with the trees and blooms of its [[lore-klhrflora|flora]], and Ankarian naturalists who have seen the specimens suspect that some were cultivated deliberately in a very distant age. They cannot test the suspicion, because the island explains nothing to them.
+The climate is hot and humid the year round, cooler on the heights, and governed by the monsoon, whose four turnings order the island's year: the [[lore-walksreckon|Dry-Turn]] about the fourth month, when the rains end; [Stillwater]{.name data-type="lore/calendar"}, the height of the dry season; the [Wet-Turn]{.name data-type="lore/calendar"} about the seventh month, when the rains return; and [Deepwater]{.name data-type="lore/calendar"}, the heart of the wet season late in the year, when travel in the interior stops. The jungle holds a great range of plants and animals, some of them found nowhere else on Thalorna, such as the [[being-mbrydct|Ember-eyed Cat]], the [[being-cnpyglr|Canopy Glider]], the [[being-slndtrtl|Island Turtle]] and the [[being-mngbhmth|Mangrove Behemoth]] of the eastern shore, with the trees and blooms of its [[lore-klhrflora|flora]], and Ankarian naturalists who have seen the specimens suspect that some were cultivated deliberately in a very distant age. They cannot test the suspicion, because the island explains nothing to them.
 
 The waters around the island are the other half of its defenses. Currents off the Kaliharan coast set across the wind, reverse without warning and run hard over reefs that show nothing on the surface, and experienced sailors call them uncanny. No foreign master attempts the approaches without a Kaliharan pilot, and the pilots are not for hire to anyone the island has not chosen to admit. Terrain, jungle and sea together have kept Kalihara closed to every force it did not invite, and that fact has shaped the island's history as decisively as any act of policy.
 
@@ -72,7 +72,7 @@ The Kaliharans kept what they were given, and eighty centuries later they keep i
 
 ## The Elder Races on Kalihara
 
-The Kaliharan record remembers receiving the [[lore-flksenali|Senali]] and later the [[lore-flkkhazar|Khazari]] with courtesy and refusing both peoples settlement. Each was welcome to trade at the ports, while the interior remained closed. The refusals expressed the islanders' conviction that their civilization was complete.
+The Kaliharan record remembers receiving the [[lore-flksenali|Senali]] and later the [[lore-flkkhazar|Khazari]] with courtesy and refusing both peoples settlement ([[lore-elderrefusd|The Elder Peoples Refused]]). Each was welcome to trade at the ports, while the interior remained closed. The refusals rest on the islanders' conviction that their civilization is complete.
 
 :::secret
 
@@ -82,9 +82,9 @@ The islanders place the Senali visit after the teachers' departure and the Khaza
 
 ## The Ports and the World
 
-The island has never been disconnected from the world; it has decided exactly where the world may touch it. Four ports on the eastern coast and its islets serve as the interface. [[place-ilovanu|Ilovanu]] is the greatest, a city of eighteen thousand with a foreign quarter, merchant palaces and an [[affiliation-arldnpnthn|Aureldian temple]] for the traders; [[place-nalurithan|Nalurithan]], [[place-vashuran|Vashurán]] and Telvari are smaller and more tightly held. Foreign merchants keep to designated quarters under the eyes of the harbor-wardens, goods move in and out, and information flows both ways through a careful filter. Centuries of Ankarian, Taruzelian and Vedyaran contact have made the ports genuinely cosmopolitan, with mixed populations, foreign shrines and a culture quite distinct from the interior's.
+The island decides where the world may touch it, and four ports on the eastern coast and its islets are that place ([[lore-klhrprttrd|The Ankarian Trade at the Ports]]). [[place-ilovanu|Ilovanu]] is the greatest, a city of eighteen thousand with a foreign quarter, merchant palaces and an [[affiliation-arldnpnthn|Aureldian temple]] for the traders; [[place-nalurithan|Nalurithan]], [[place-vashuran|Vashurán]] and Telvari are smaller and more tightly held. Foreign merchants keep to designated quarters under the eyes of the harbor-wardens. Centuries of Ankarian, Taruzelian and Vedyaran contact have made the ports cosmopolitan, with mixed populations, foreign shrines and a culture quite distinct from the interior's.
 
-Ankarian contact with Kalihara is commercially significant and culturally thin. A merchant who has traded there for twenty years has usually seen nothing of the island beyond the walls of the foreign quarter, and western scholarship on Kalihara is a patchwork of such accounts and the theories built on them. In the Kaliharan view most of those theories describe Ankarian assumptions, and the Kaliharans see no reason to correct them.
+Ankarian contact with Kalihara is commercially significant and culturally thin: a merchant who has traded there for twenty years has usually seen nothing of the island beyond the walls of the foreign quarter, and western scholarship on Kalihara is a patchwork of such accounts and the theories built on them.
 
 ## See Also
 
@@ -106,6 +106,9 @@ Ankarian contact with Kalihara is commercially significant and culturally thin. 
 [[place-ilovanu|Ilovanu]]
 : the principal port
 
+[[lore-klhrprttrd|The Ankarian Trade at the Ports]]
+: the four ports and the merchants who trade there
+
 [[place-provenzrgn|Provénzia Region]] and [[place-okharisrgn|Okharis Region]]
 : the nearest coasts, four hundred and fifty to seven hundred miles east
 
@@ -116,7 +119,7 @@ Ankarian contact with Kalihara is commercially significant and culturally thin. 
 : the next land west, across open ocean
 
 [[lore-flksenali|Senali]], [[lore-flkkhazar|Khazari]]
-: Elder Races whose settlement Kalihara refused
+: Elder Races whose settlement Kalihara refused ([[lore-elderrefusd|The Elder Peoples Refused]])
 
 [[place-worldthlrn|The World of Thalorna]]
 : world overview
