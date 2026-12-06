@@ -13,7 +13,7 @@ data:
   lore: []
   culture: osketclt
   homes: [oskhelt]
-  affiliations: {osketguides: {rank: 5, office: Road-holder}}
+  affiliations: {osketguides: {rank: 5}}
   gender: male
   species: humanflk
   born: "665.21"

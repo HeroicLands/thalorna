@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [gnarthborg]
-  affiliations: {kingdomlgn: {rank: 5, office: Hirvstjori}}
+  affiliations: {kingdomlgn: {rank: 4, office: Hirvstjori}}
   gender: male
   species: humanflk
   height: 5' 11"

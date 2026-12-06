@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [driskborg]
-  affiliations: {kingdmtrgd: {rank: 6, office: Jarl}}
+  affiliations: {kingdmtrgd: {rank: 4, office: Jarl}}
   gender: male
   species: humanflk
   height: 6' 0"

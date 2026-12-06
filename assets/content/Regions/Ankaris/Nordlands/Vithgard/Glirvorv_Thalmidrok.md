@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [hrandstead]
-  affiliations: {kngdmvthgrd: {rank: 6, office: Jarl}}
+  affiliations: {kngdmvthgrd: {rank: 4, office: Jarl}}
   gender: male
   species: humanflk
   height: 5' 11"

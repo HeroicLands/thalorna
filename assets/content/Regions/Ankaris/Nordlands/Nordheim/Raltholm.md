@@ -29,13 +29,9 @@ The [[lore-hersvaldrnk|hersvald]] leads those farmsteads to the muster and speak
 
 The district feeds itself and the fleet both. [[being-nlthyndeldskr|Nulthinda Eldskari]] works the inland fields each summer, and [[being-krldmylvtrdmr|Kralmil Veturdomur]] cuts the timber a longship needs. A standing complement of [[lore-bondirnk|bundi]] owe the fort-watch and the archery a frontier district expects of its free men, and [[being-ilthvrblthl|Ilthvir Bletholl]] is one of them, a yeoman archer by the duty his land carries and not by trade. [[being-nlthslddrtgr|Nilthselda Drottgar]] keeps the apothecary that a muster-point this size cannot do without, treating the hersvald's men as readily as a farmer's burned hand.
 
-Raltholm's grievance is the ordinary one of a district asked to send men and grain both. A hard winter that costs the horn its answer costs the hersvald his standing as surely as a lost battle would, because the men who answer the horn are the same men whose consent keeps him in his hall.
-
 ## The Failing or the Quarrel {#present}
 
-The horn is the district's strain. Raltholm is asked for both men and grain, and the same farmers who answer the muster raise the harvest that feeds the fleet. A hard winter that costs the horn its answer costs the hersvald his standing, since the men who answer are the men whose consent keeps him in his hall.
-
-Meanwhile the work of the holm continues. The fort-watch and the archery duty fall on the bundi, a Lawspeaker on circuit from [[place-knalthstead|Knalthstead]] stops often enough that a dispute can wait for him, and the apothecary treats the hersvald's men as readily as a farmer's burned hand.
+The horn is the district's strain. Raltholm is asked for both men and grain, and the same farmers who answer the muster raise the harvest that feeds the fleet. A hard winter that costs the horn its answer can cost the hersvald the district's lead as surely as a lost battle would, because the men who answer the horn are the same men whose consent keeps him at its head. If they settle the post on another man, he keeps his own standing, and only the leading of the district passes to the other man.
 
 ## See Also {#see-also}
 
