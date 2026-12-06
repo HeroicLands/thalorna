@@ -20,7 +20,7 @@ Physical
 : Lean, agile physique; sharp, penetrating eyes.
 
 Behavioral
-: Extremely cautious, prefers to stay under the radar, secretive.
+: Extremely cautious, secretive, and careful to go unnoticed.
 
 Positive
 : Cautious, observant, and strategic.

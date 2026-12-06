@@ -22,11 +22,11 @@ The Vedyaran banking system is the money and credit the Collective runs across t
 
 The clerk draws the table on a slate and has the factor copy it before saying anything else.
 
-| Coin                          | Metal  | Struck by                                                                                                               | Common use                                                 | Conversion |
-| ----------------------------- | ------ | ----------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- | ---------- |
-| [[miscgear-suvorna\|Suvorna]] | Gold   | [[affiliation-chendrapur\|Chendrapur]], from Suvargeri gold bought at the **Weighing**                                  | Land, dowries, tribute, the largest commercial settlements | 16 chendra |
-| [[miscgear-chendra\|Chendra]] | Silver | The [[place-moonhouse                                                                    \| Moon House]], at Chendrapur | Ordinary formal commerce—contracts, tolls, rents           | 8 tomra    |
-| [[miscgear-tomra\|Tomra]]     | Copper | Every kingdom, Chendrapur and Vyalendra, independently                                                                  | Everyday trade—bread, wages, market change                 | 1 tomra    |
+| Coin                          | Metal  | Struck by                                                                              | Common use                                                 | Conversion |
+| ----------------------------- | ------ | -------------------------------------------------------------------------------------- | ---------------------------------------------------------- | ---------- |
+| [[miscgear-suvorna\|Suvorna]] | Gold   | [[affiliation-chendrapur\|Chendrapur]], from Suvargeri gold bought at the **Weighing** | Land, dowries, tribute, the largest commercial settlements | 16 chendra |
+| [[miscgear-chendra\|Chendra]] | Silver | The [[place-moonhouse\|Moon House]], at Chendrapur                                     | Ordinary formal commerce—contracts, tolls, rents           | 8 tomra    |
+| [[miscgear-tomra\|Tomra]]     | Copper | Every kingdom, Chendrapur and Vyalendra, independently                                 | Everyday trade—bread, wages, market change                 | 1 tomra    |
 
 A suvorna is therefore worth 128 tomra. The suvorna and the chendra carry their metal, so either is assayed and exchanged for its gold or silver wherever it goes, and the metal comes to its face: by its metal a suvorna is four-fifths of a Vilérian Solden and a chendra eight Ardin. The tomra does not leave the realm that struck it at face value. A Shikhalaya tomra pays Shikhalaya's taxes and temple offerings and is redeemed at Shikhalaya's treasury; in Chendrapur it is a scrap of copper.
 

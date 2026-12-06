@@ -8,17 +8,17 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Diligent refers to an individual's consistent and careful effort in their work or responsibilities. A diligent person is dedicated, thorough, and persistent, ensuring tasks are completed with precision and care. This trait often leads to high-quality results and reliability, as diligent individuals take pride in doing things properly. However, excessive diligence can sometimes lead to perfectionism, overwork, or a lack of flexibility when things don’t go as planned.
+Diligent refers to an individual's consistent and careful effort in their work or responsibilities. A diligent person is dedicated, thorough, and persistent, and completes tasks with precision and care. This trait often leads to high-quality results and reliability, as diligent individuals take pride in doing things properly. However, excessive diligence can sometimes lead to perfectionism, overwork, or a lack of flexibility when things don’t go as planned.
 
 ### Quirk
 
-The individual consistently works hard, pays attention to detail, and completes tasks with care and precision. They are reliable and trustworthy, ensuring that everything they do is done to the best of their ability without overburdening themselves or others. Their diligence results in high-quality outcomes and makes them a valued member of any team.
+The individual consistently works hard, pays attention to detail, and completes tasks with care and precision. They are reliable and trustworthy, and do everything as well as they can without overburdening themselves or others. Their diligence produces work of high quality and makes them valued in any workshop or household.
 
-**Example:** Elric, a blacksmith’s apprentice, is known for his diligent work ethic. He carefully hammers each piece of iron with precision, ensuring the weapons and tools he helps create are of the highest quality. His master praises him for his thoroughness, knowing that Elric never cuts corners and takes pride in every piece he produces.
+**Example:** Elric, a blacksmith’s apprentice, is known for his diligent work ethic. He carefully hammers each piece of iron with precision, so that the weapons and tools he helps make are of the highest quality. His master praises him for his thoroughness, knowing that Elric never cuts corners and takes pride in every piece he produces.
 
 ### Impulse
 
-The individual becomes more focused on the details of their work, sometimes prioritizing thoroughness to the point of slowing down progress. While their diligence still results in high-quality work, they may take longer to complete tasks as they strive for perfection. This may cause minor frustrations for others who are waiting for results, as the individual may focus too much on the small details instead of the bigger picture. **Example:** Elric’s attention to detail becomes more intense as he tries to perfect every weapon and tool he forges. He spends extra hours polishing each blade and adjusting the smallest imperfections, often working late into the night. His master appreciates the quality but begins to worry that Elric’s obsession with perfection is causing delays in fulfilling larger orders.
+The individual becomes more focused on the details of their work, sometimes putting thoroughness first to the point of slowing down progress. While their diligence still results in high-quality work, they may take longer to complete tasks as they strive for perfection. This may cause minor frustrations for others who are waiting for results, as the individual may focus too much on the small details instead of the bigger picture. **Example:** Elric’s attention to detail becomes more intense as he tries to perfect every weapon and tool he forges. He spends extra hours polishing each blade and adjusting the smallest imperfections, often working late into the night. His master appreciates the quality but begins to worry that Elric’s obsession with perfection is causing delays in fulfilling larger orders.
 
 ### Disorder
 
