@@ -15,7 +15,7 @@ data:
   governance:
     model: theocracy
     summary: >-
-      What this cult confers is taught in secret rather than offered at a public rite: a hidden hov's gudi admits an offerer, teaches an initiate the observances known only to Nahild's own, and takes the sacrifices nobody outside the faith may witness. No rank of the land reaches here, and nothing above a hidden hov's gudi answers for it, because the pattern the seven other faiths of the Ten share depends on a public blet this cult cannot keep.
+      What this cult confers is taught in secret rather than offered at a public rite: a hidden hov's gudi admits an offerer, teaches an initiate the observances known only to Nahild's own, and takes the sacrifices nobody outside the faith may witness. No rank of the land reaches here, and nothing above a hidden hov's gudi answers for it, because the pattern the eight other faiths of the Ten share depends on a public blet this cult cannot keep.
     ranks:
       - level: 0
         title: Navargur
