@@ -8,6 +8,7 @@ subType: venture
 description: "The armed bands that live off the Marches' herds, caravans and wells, the Jackals foremost among them, and sell their riders to anyone who pays."
 tags: [organization, mercenary, raiders, south-marches]
 data:
+  culture: okharinclt
   templatePriority: null
   demonym: null
   epithet: null

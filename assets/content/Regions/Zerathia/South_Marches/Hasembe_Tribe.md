@@ -6,6 +6,7 @@ subType: polity
 description: The eastern herding tribe of the South Marches, which holds the wells along the road toward the Khelathi frontier and sells the riders and the water that caravans need.
 tags: [tribe, marcher, south-marches]
 data:
+  culture: okharinclt
   templatePriority: null
   demonym: Hasembe
   epithet: null
