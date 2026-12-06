@@ -30,7 +30,7 @@ data:
     hair_style: braided
     face_shape: long
     nose: crooked
-    brow: straight
+    brow: level
     mouth: thin
     extra_features: []
   packFolder: ankarisnordlands

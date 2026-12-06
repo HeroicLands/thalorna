@@ -25,10 +25,10 @@ data:
     eye_color: brown
     hair_color: light_brown
     skin_color: pale
-    complexion: []
+    complexion: [ink-stained]
     hair_texture: straight
     hair_style: cropped
-    face_shape: long
+    face_shape: narrow
     nose: narrow
     brow: thin
     mouth: thin

@@ -23,7 +23,7 @@ data:
     complexion: [weathered]
     hair_style: short
     face_shape: square
-    nose: crooked
+    nose: broken
     brow: heavy
     mouth: thin
     extra_features: []

@@ -25,7 +25,7 @@ data:
     eye_color: hazel
     hair_color: greying_brown
     skin_color: pale
-    complexion: []
+    complexion: [ink-stained]
     hair_texture: straight
     hair_style: pinned_up
     face_shape: oval

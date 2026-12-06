@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [trader]
+  archetypes: [trader, commoner]
   occupation: Gate Trader
   lore: []
   culture: varokhiclt

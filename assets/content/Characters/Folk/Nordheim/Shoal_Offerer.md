@@ -25,7 +25,7 @@ data:
     eye_color: null
     hair_color: null
     skin_color: fair
-    complexion: [wan]
+    complexion: [frostbitten]
     extra_features: []
   packFolder: ankarisnordlands
 ---
