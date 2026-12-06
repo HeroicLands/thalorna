@@ -58,7 +58,7 @@ data:
       unresolved: [whether the settlement was ordered or only allowed]
 ---
 
-The [[affiliation-byzarianlg|League]] tolerates the clans above [[place-orashion2|Órashion]] as its eastern shield, and the clans fight the desert raiders in country the garrison cannot hold. They are descended from a cohort established in The Vezhnur Settlement.
+The [[affiliation-byzarianlg|League]] tolerates the clans above [[place-orashion2|Órashion]] as its eastern shield, and the clans fight the desert raiders in country the garrison cannot hold. They descend from a cohort of the legions, and **the Vezhnur Settlement** is how that cohort came to the passes.
 
 ## The Cohort
 

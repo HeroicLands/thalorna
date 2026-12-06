@@ -553,3 +553,17 @@ herni es ul nodri, helm,/
 livma na halv fast, fasttrun,/
 svelth na andri buen, sannri.
 :::
+
+## See Also {#see-also}
+
+[[lore-aldarlok|Aldarlok]]
+: the muster the honored dead train for
+
+[[place-valsal|Valsal]] · [[place-valsalhall|Ódvarsholl]]
+: Odvar's hall of the honored dead
+
+[[place-solvangur|Solvangur]] · [[place-solvangurhall|Sólrunsholl]]
+: Solrún's hall of the honored dead
+
+[[place-vigvoll|Vigvoll]]
+: the plain of the last muster

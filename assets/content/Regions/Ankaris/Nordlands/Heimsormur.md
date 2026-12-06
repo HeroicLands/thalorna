@@ -8,11 +8,11 @@ tags: [asguardian]
 data: {packFolder: nordlands, culture: nordheimnclt}
 ---
 
-Ask for the World-Wyrm on a northern coast and you are offered two stories for the price of one. A skald at a coastal hall will sing both, one after the other, and stop between them. **Heimsormur** is the wyrm of both.
+The northern coasts tell two stories of the World-Wyrm, and a skald at a coastal hall sings both, one after the other, with a pause between them. **Heimsormur** is the wyrm of both.
 
 In the standard Asguardian telling of [[lore-aldarlok|Aldarlok]], [[lore-thrunvalddty|Thrunvald]] strikes the World-Wyrm down, walks nine steps and dies of its venom. His priesthood reads those nine steps as the whole of the victory that is possible against a doom already fixed.
 
-The other story belongs to a hero. A saga gives [[being-sklfrvthndrstrk|Skalforv Thunderstrike]] a battle with a sea serpent large enough to encircle the earth, whose thrashing threatens the coastal villages with floods. It ends with Skalforv splitting the serpent's head and sending it down into the depths. The saga and the telling of the god's last battle give two different encounters with the same named wyrm.
+The other story belongs to a hero. A saga gives [[being-sklfrvthndrstrk|Skalforv Thunderstrike]] a battle with a sea serpent large enough to encircle the earth, whose thrashing threatens the coastal villages with floods. It ends with Skalforv splitting the serpent's head and sending it down into the depths.
 
 ## The Wyrm in Two Tellings
 
@@ -463,3 +463,17 @@ hnat hremna, vri metva hratt./
 strandva halv vakt, vakti./
 ner eldva safna ok samna andva na vri.
 :::
+
+## See Also {#see-also}
+
+[[lore-aldarlok|Aldarlok]]
+: the close of the age, where Thrunvald strikes the wyrm
+
+[[lore-thrunvalddty|Thrunvald]]
+: the god who dies of its venom
+
+[[being-sklfrvthndrstrk|Skalforv Thunderstrike]]
+: the hero whose saga splits the serpent's head
+
+[[lore-thrunhamarr|Thrúnhamarr]]
+: the hammer that strikes it

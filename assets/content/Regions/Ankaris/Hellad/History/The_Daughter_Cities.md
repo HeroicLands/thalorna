@@ -61,7 +61,7 @@ data:
         - whether any colony of these years lies behind the tradition at the Old Mole of Kalipsa
 ---
 
-A Pelagoran ship's master, asked where [[place-bethuargn|Bethua]] lies, answers by pointing across the water and adding that the council of [[affiliation-pelagora|Pelagora]] governed it for twelve centuries. **The Daughter-Cities** are the colonies that Helionite cities planted over the sea in the two and a half centuries after [[lore-firstgames|the First Games]], when the valleys were full and younger sons had no land.
+[[place-bethuargn|Bethua]] lies across the water from [[affiliation-pelagora|Pelagora]], whose council governed it for twelve centuries. **The Daughter-Cities** are the colonies that Helionite cities planted over the sea in the two and a half centuries after [[lore-firstgames|the First Games]], when the valleys were full and younger sons had no land.
 
 ## Bethua
 

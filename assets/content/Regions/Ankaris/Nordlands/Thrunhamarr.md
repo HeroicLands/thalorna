@@ -8,7 +8,7 @@ tags: [asguardian]
 data: {packFolder: nordlands, culture: nordheimnclt}
 ---
 
-When the thunder comes up the seamount on [[place-thrumufjall|Thrumufjall]], the hov says it is the hammer, and a Storm-Speaker who reads the storm does not argue with the hov. **Thrúnhamarr** is the hammer of [[lore-thrunvalddty|Thrunvald]], depicted as powerful enough to crush mountains and summon thunder and lightning. The [[affiliation-thrunvald|faith]] treats it as the god's weapon against the forces pressing on the ordered world and as a tool of blessing and protection, so that battle and the sanctifying of ships meet in one symbol. The hammer stone stands for that strength and that protection.
+When the thunder comes up the seamount on [[place-thrumufjall|Thrumufjall]], the hov says it is the hammer. **Thrúnhamarr** is the hammer of [[lore-thrunvalddty|Thrunvald]], depicted as powerful enough to crush mountains and summon thunder and lightning. The [[affiliation-thrunvald|faith]] treats it as the god's weapon against the forces pressing on the ordered world and as a tool of blessing and protection, so that battle and the sanctifying of ships meet in one symbol. The hammer stone stands for that strength and that protection.
 
 In the saga of [[being-skrldmylstrmbrn|Skrilmil Stormborn]], Thrumufjall is the mountain where the god is said to have struck the earth with the hammer. In the standard telling of [[lore-aldarlok|Aldarlok]] it lies where Thrunvald drops it, and [Hamarberi]{.name data-type="lore/deity"}, his daughter and one of the [[lore-tvelgaett|Tvelgaett]], lifts it out of the fire.
 
@@ -461,3 +461,20 @@ vredi gronma vindri firn thuv./
 halv hamri na halv hurvi‼/
 halv ul nafma na vri helm‼
 :::
+
+## See Also {#see-also}
+
+[[lore-thrunvalddty|Thrunvald]]
+: the god who wields the hammer
+
+[[affiliation-thrunvald|Faith of Thrunvald]]
+: the faith that blesses ships under the hammer stone
+
+[[place-thrumufjall|Thrumufjall]]
+: the seamount where the god struck the earth, in the saga of Skrilmil Stormborn
+
+[[lore-heimsormur|Heimsormur]]
+: the World-Wyrm the hammer strikes at Aldarlok
+
+[[lore-tvelgaett|Tvelgaett]]
+: Hamarberi, who lifts the hammer out of the fire

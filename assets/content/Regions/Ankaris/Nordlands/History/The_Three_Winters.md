@@ -98,7 +98,7 @@ The famine reached the forest. In [[place-vrystwald|Vristwald]] the stores faile
 
 ## The Oath at the Thirty-Fourth Sitting
 
-The first sitting after the famine fell in 518, the thirty-fourth by [[lore-domseycount|the Domsei count]]. King [Bruldmil]{.name data-type="being/npc"} of [[affiliation-kngdmnrdhm|Nordheim]], who had been king through all three winters and had sent his own grain west to Vithgard in the second of them, came to the island with the other four kings, and at the law-rock, the [[affiliation-skaldscrcl|Skalds' Circle]] says, they swore together that no hall should send its old to the fell while another hall had bread. The Circle recites the oath in fixed words and teaches it as history. The skalds of [Hliskvir]{.name data-type="being/npc"}'s school decline it: they say the tale gives a shape to a duty older than the famine, that the words were made by a skald a generation later, and that five kings who had each let halls starve would not have sworn anything that named what they had done. The culture note says the plainer thing, that the obligation of kin to feed their old depends on nobody proving the oath.
+The first sitting after the famine fell in 518, the thirty-fourth by [[lore-domseycount|the Domsei count]]. King [Bruldmil]{.name data-type="being/npc"} of [[affiliation-kngdmnrdhm|Nordheim]], who had been king through all three winters and had sent his own grain west to Vithgard in the second of them, came to the island with the other four kings, and at the law-rock, the [[affiliation-skaldscrcl|Skalds' Circle]] says, they swore together that no hall should send its old to the fell while another hall had bread. The Circle recites the oath in fixed words and teaches it as history. The skalds of [Hliskvir]{.name data-type="being/npc"}'s school decline it: they say the tale gives a shape to a duty older than the famine, that the words were made by a skald a generation later, and that five kings who had each let halls starve would not have sworn anything that named what they had done. The halls' own reckoning of kin-duty, as the [[lore-nordheimnclt|Nordheimn]] keep it, is plainer: the obligation of kin to feed their old depends on nobody proving the oath.
 
 What is not disputed is the door-seat. From that generation on, the steward of every hall seats the honored old by the door at Veturnetur and serves them first, and a hall that cannot provision its elders goes to its kin and its neighbors for help, which enters [[lore-kinhalcrdt|hall credit]] and diminishes a house that leaves it unpaid. The seat nearest the way out became the seat of honor because that is the way the old had gone.
 
@@ -109,7 +109,7 @@ What is not disputed is the door-seat. From that generation on, the steward of e
 - **The crying child.** Travelers on the [[place-nalthmark|Nalthmark]] road hear a child between the last farm and the forest, and the tale places it in these winters, left unnamed when its mother's food failed.
 - **The fleets.** The famine sent every hull in the north south within five years ([[lore-southrnfleets|The Southern Fleets]]), and the shame of the fell is the reason the skalds give for the ferocity of what followed.
 
-A hall in the interior still carries a claim from these winters: that it holds the odel of two halls whose old "ate on" its own, and that the debt was never reckoned. A party asked to witness such a claim at a ting will find that both halls can name the dead and neither can name who sent them.
+A hall in the interior still carries a claim from these winters: that it holds the odel of two halls whose old "ate on" its own, and that the debt was never reckoned. Both halls in such a claim can name the dead, and neither can name who sent them.
 
 ## See Also {#see-also}
 
@@ -126,4 +126,4 @@ A hall in the interior still carries a claim from these winters: that it holds t
 : what the hunger did next
 
 [[lore-domseycount|The Domsei Count]]
-: the age of the Hunger and the Fleets
+: the reckoning whose age of the Hunger and the Fleets opens with these winters
