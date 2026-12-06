@@ -7095,6 +7095,7 @@ data:
     - {name: Jiboqlun Ghotakur, tongue: gloss, built: [Jiboqlun, Ghotakur]}
     - {name: Voghaltoliz, tongue: sowides, built: [voghal, toliz]}
     - {name: Voghaltoliz Ghotakur, tongue: gloss, built: [voghaltoliz, Ghotakur]}
+    - {name: Bujaltoliz, tongue: sowides, built: [bujal, toliz]}
     - {name: Savaghjilaq, tongue: sowides, built: [savagh, jilaq]}
     - {name: Savaghjilaq Savaghur, tongue: gloss, built: [Savaghjilaq, Savaghur]}
     - {name: Jiboq, tongue: sowides, built: [jiboq]}

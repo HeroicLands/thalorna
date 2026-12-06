@@ -4,10 +4,9 @@ name: {full: Terran Analogs Reference}
 type: doc
 subType: reference
 tags: [draft]
-data: {pack: none}
 ---
 
-_Private worldbuilding reference—not published to the website._
+_A worldbuilding reference for Game Masters and writers._
 
 ## Continents
 
