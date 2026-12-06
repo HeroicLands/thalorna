@@ -121,3 +121,6 @@ To the **far south** lie the coasts of an unnamed ocean and whatever exists beyo
 
 [[place-lombesavlg|Lombesa]]
 : the Lobwezi paramount's village-sized seat
+
+[[lore-nyalubahist|The History of the Nyáluba]]
+: the history of the Nyáluba, a people of the region

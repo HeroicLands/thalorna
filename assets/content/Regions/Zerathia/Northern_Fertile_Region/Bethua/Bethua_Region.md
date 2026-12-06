@@ -174,3 +174,6 @@ Along the eastern frontier the strain shows first. Khelathi herders graze closer
 
 [[scenario-grnpstthln|The Green Past the Line]]{.show}
 : a scenario: a tunnel-well of the dry southern interior has failed, and the Izet-Mu wants to know whether the collapse was an accident before she sends a gang down
+
+[[lore-bethuahist|The History of Bethua]]
+: the region's history
