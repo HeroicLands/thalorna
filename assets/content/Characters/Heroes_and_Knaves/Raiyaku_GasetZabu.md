@@ -473,7 +473,7 @@ Where many young nobles of her station view their position primarily as privileg
 
 **Current Position**
 
-Now at twenty-seven, Raiyaku serves on [[affiliation-genzetzabu|Genzet'Zabu]], the Local Nobility Council, where she speaks for the support of the arts and the protection of artisan guilds. She maintains a palatial residence that doubles as a venue for cultural events, and her guest lists are among the most coveted in the empire. She has thus far resisted pressure to marry, preferring to remain independent and focused on her works of cultural patronage. Her reputation for integrity is such that even those who might not appreciate her reforming values understand that her word is absolute and her loyalty steadfast.
+Now at twenty-six, Raiyaku serves on [[affiliation-genzetzabu|Genzet'Zabu]], the Local Nobility Council, where she speaks for the support of the arts and the protection of artisan guilds. She maintains a palatial residence that doubles as a venue for cultural events, and her guest lists are among the most coveted in the empire. She has thus far resisted pressure to marry, preferring to remain independent and focused on her works of cultural patronage. Her reputation for integrity is such that even those who might not appreciate her reforming values understand that her word is absolute and her loyalty steadfast.
 
 ## Psyche
 

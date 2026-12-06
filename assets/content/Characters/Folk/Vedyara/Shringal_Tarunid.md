@@ -33,7 +33,7 @@ Shringal Tarunid is a wiry, unsmiling woman of thirty-seven with a cloth tied ov
 
 ## Background
 
-Shringal heads the largest horn-working house at [[place-vishanagram|Vishanagram]], where horn and sinew are prepared for the bowyers, and became headwoman because the others did not want to argue with her. She is thirty-seven, wiry and unsmiling, with a cloth tied over her nose and hands roughened by lye and soaking-pits. She does the work nobody else will touch and does not apologize for the smell. She keeps the quality marks and signs the bundles, and she settles disputes between the houses on the spot and does not accept appeal. The bowyers praise her facings and keep upwind of her.
+Shringal heads the largest horn-working house at [[place-vishanagram|Vishanagram]], where horn and sinew are prepared for the bowyers, and became headwoman because the others did not want to argue with her. She is thirty-six, wiry and unsmiling, with a cloth tied over her nose and hands roughened by lye and soaking-pits. She does the work nobody else will touch and does not apologize for the smell. She keeps the quality marks and signs the bundles, and she settles disputes between the houses on the spot and does not accept appeal. The bowyers praise her facings and keep upwind of her.
 
 The wind has turned and the smell now reaches the academy halls. The masters have asked that the soaking-pits be moved down the valley. Shringal says the pits sit on the only ground that does not foul the water, and has invited the masters to come and smell the alternative.
 

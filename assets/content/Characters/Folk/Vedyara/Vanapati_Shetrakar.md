@@ -431,7 +431,7 @@ Vanapati holds the office of **Shetrapalda** in [[affiliation-bhrvdvbhon|the For
 
 ### The Present
 
-He is fifty-nine and carries a staff of ash wood marked with the estate's seals near [[place-bharavaban|the Bharava Forest]]. A chapter of the Agmi-pantra means to cross his estate in the dry season, and a man who marked a tree in an old stand of hardwood forty years ago wants it.
+He is fifty-eight and carries a staff of ash wood marked with the estate's seals near [[place-bharavaban|the Bharava Forest]]. A chapter of the Agmi-pantra means to cross his estate in the dry season, and a man who marked a tree in an old stand of hardwood forty years ago wants it.
 
 ## Psyche
 

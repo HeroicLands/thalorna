@@ -413,7 +413,7 @@ Ramavahan holds the office of **Smiritibhara** in [[affiliation-rajeprjnpd|the J
 
 ### The Present
 
-He is fifty-eight and opens each session in a low voice. He is the author of the most respected modern commentary on the dissolution, and the scholar Shemapal Rajapali, resident at Chendrapur, writes to several kingdoms urging further dissolutions on the Rajapuri model. An envoy of one kingdom has asked for the Cold Chamber of the Rajavali Library, which holds Shemapal's letters on its correspondence shelf, and Ramavahan cannot refuse him.
+He is fifty-seven and opens each session in a low voice. He is the author of the most respected modern commentary on the dissolution, and the scholar Shemapal Rajapali, resident at Chendrapur, writes to several kingdoms urging further dissolutions on the Rajapuri model. An envoy of one kingdom has asked for the Cold Chamber of the Rajavali Library, which holds Shemapal's letters on its correspondence shelf, and Ramavahan cannot refuse him.
 
 ## Psyche
 

@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Gezehutyu Menkhezerre is a 30-year-old man who stands 5'7" tall with a light build. He has dark brown skin, black hair, and brown eyes.
+Gezehutyu Menkhezerre is a 29-year-old man who stands 5'7" tall with a light build. He has dark brown skin, black hair, and brown eyes.
 
 # Dossier {#dossier}
 

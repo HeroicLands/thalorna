@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Zokhothu is a 49-year-old man who stands 6'3" tall with a heavy build. He has olive skin, dark brown hair, and dark brown eyes.
+Zokhothu is a 48-year-old man who stands 6'3" tall with a heavy build. He has olive skin, dark brown hair, and dark brown eyes.
 
 # Dossier {#dossier}
 

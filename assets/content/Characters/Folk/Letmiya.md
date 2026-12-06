@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Letmiya is a 38-year-old woman who stands 6'1" tall with a heavy build. She has golden skin, black hair, and dark brown eyes.
+Letmiya is a 37-year-old woman who stands 6'1" tall with a heavy build. She has golden skin, black hair, and dark brown eyes.
 
 # Dossier {#dossier}
 

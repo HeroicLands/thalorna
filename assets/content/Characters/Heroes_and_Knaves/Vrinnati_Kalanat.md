@@ -429,7 +429,7 @@ Vrinnati is a tall, strong young woman of 5'7", tawny-skinned and sun-browned, w
 
 [[affiliation-bharyastan|The Kingdom of Bharyastan]] keeps four hundred horse it could not otherwise afford, out of the gold [[affiliation-suvrgrjnpd|the Janpoda of the Gold Mountain]] pays it under the treaty. They are mustered at the horse-ground below the palace at [[place-bharyastan2|Bharyastan]] twice a year and quartered there through the winter. Vrinnati is one of them. She is **Sentija**, of the warrior station, bearing arms by right and owing service in the Maharava's host, and her household has sent a rider to the four hundred in every generation since the kingdom was a kingdom.
 
-She is twenty-six and has ridden in the tribute escort every spring for ten years. She rides the gorge to [[place-sharamukha|Sharamukha]] on exercise, where Bharyastan's horse and the recalled graduates of [[affiliation-dnrktjnpd|the Janpoda of the Bow-Fort]] stopped the host of Daunapur in [[lore-hghlndwar|the Highland War]], and she has drunk at the stream below the shrine there by day and by night.
+She is twenty-five and has ridden in the tribute escort every spring for ten years. She rides the gorge to [[place-sharamukha|Sharamukha]] on exercise, where Bharyastan's horse and the recalled graduates of [[affiliation-dnrktjnpd|the Janpoda of the Bow-Fort]] stopped the host of Daunapur in [[lore-hghlndwar|the Highland War]], and she has drunk at the stream below the shrine there by day and by night.
 
 ## The Escort
 

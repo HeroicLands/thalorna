@@ -33,7 +33,7 @@ Taravit Sethran is a spare, sun-dried man of sixty-six with a gray braid, a boat
 
 ## Background
 
-Taravit leads the nineteen households of the boat-shreni of [[place-rushaghat|the Dust Landing]]. He is sixty-six, spare and sun-dried, with a gray braid, a boatman's rolling walk and a hand that still rests on the rail of any step he climbs. He has never worked a boat on water, and he has kept the register of every household that did. The boat-shreni has no boats and keeps its hall, its register, its seat in the village assembly and its one boat although the river has gone. Once a year he oversees the carrying of the shreni's boat down the ghat-steps, and he is the person the sabhra's delegate asks first when the dead channel rises.
+Taravit leads the nineteen households of the boat-shreni of [[place-rushaghat|the Dust Landing]]. He is sixty-five, spare and sun-dried, with a gray braid, a boatman's rolling walk and a hand that still rests on the rail of any step he climbs. He has never worked a boat on water, and he has kept the register of every household that did. The boat-shreni has no boats and keeps its hall, its register, its seat in the village assembly and its one boat although the river has gone. Once a year he oversees the carrying of the shreni's boat down the ghat-steps, and he is the person the sabhra's delegate asks first when the dead channel rises.
 
 ## Psyche
 

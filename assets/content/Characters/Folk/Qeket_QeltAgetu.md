@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Qeket Qelt'Agetu is a 42-year-old woman who stands 5'8" tall with a medium build. She has dark brown skin, dark brown hair, and hazel eyes.
+Qeket Qelt'Agetu is a 41-year-old woman who stands 5'8" tall with a medium build. She has dark brown skin, dark brown hair, and hazel eyes.
 
 # Dossier {#dossier}
 

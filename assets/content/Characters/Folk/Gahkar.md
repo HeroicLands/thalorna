@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Gahkar is a 44-year-old woman who stands 5'2" tall with a scant build. She has brown skin, weathered complexion, black hair, and brown eyes.
+Gahkar is a 43-year-old woman who stands 5'2" tall with a scant build. She has brown skin, weathered complexion, black hair, and brown eyes.
 
 # Dossier {#dossier}
 

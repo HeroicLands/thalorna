@@ -441,7 +441,7 @@ His Name
 ### Weaknesses
 
 Age
-: He is eighty-five, and seasoning hardwood takes years he may not have.
+: He is eighty-four, and seasoning hardwood takes years he may not have.
 
 The One Tree
 : He will not take another, and he will not be told why he cannot have this one.

@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Talet Akun'Rasheku is a 42-year-old man who stands 6'2" tall with a heavy build. He has dark brown skin, dark brown hair, and brown eyes.
+Talet Akun'Rasheku is a 41-year-old man who stands 6'2" tall with a heavy build. He has dark brown skin, dark brown hair, and brown eyes.
 
 # Dossier {#dossier}
 

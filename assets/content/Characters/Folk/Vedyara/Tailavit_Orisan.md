@@ -33,7 +33,7 @@ Tailavit Orisan is a heavy, slow-moving man of forty-six who smells of sesame, w
 
 ## Background
 
-Tailavit owns the largest press at [[place-tilaban|Tilaban]] and was chosen head by the press-owners, and has been head for nine years. He is forty-six, heavy and slow-moving, smelling of sesame, with forearms like a wrestler's from the press-beam and a smile that comes late and stays. He sells oil by the measure and knows to the cup how much of it every lamp in the valley will burn. He keeps the measures sealed, settles disputes over short jars and sends the temple's oil to [[place-danurkot|Danurkot]] on the first of each month. He is generous with the oil he gives to the temple and exact with the oil he sells.
+Tailavit owns the largest press at [[place-tilaban|Tilaban]] and was chosen head by the press-owners, and has been head for nine years. He is forty-five, heavy and slow-moving, smelling of sesame, with forearms like a wrestler's from the press-beam and a smile that comes late and stays. He sells oil by the measure and knows to the cup how much of it every lamp in the valley will burn. He keeps the measures sealed, settles disputes over short jars and sends the temple's oil to [[place-danurkot|Danurkot]] on the first of each month. He is generous with the oil he gives to the temple and exact with the oil he sells.
 
 The sabhra has fixed a lower price for lamp-oil, and the pressers say the price will not cover the sesame. Tailavit has agreed to sell at the old price for one season and no more. The presses stand idle on three days of the week while the households decide what to plant instead.
 

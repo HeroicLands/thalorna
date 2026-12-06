@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Ahmetega Zekar is a 39-year-old man who stands 6'4" tall with a heavy build. He has tawny skin, weathered complexion, black hair, and brown eyes.
+Ahmetega Zekar is a 38-year-old man who stands 6'4" tall with a heavy build. He has tawny skin, weathered complexion, black hair, and brown eyes.
 
 # Dossier {#dossier}
 

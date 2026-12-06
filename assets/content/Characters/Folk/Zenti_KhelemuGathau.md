@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Zenti Khelemu'Gathau is a 39-year-old man who stands 5'10" tall with a medium build. He has brown skin, black hair, and dark brown eyes.
+Zenti Khelemu'Gathau is a 38-year-old man who stands 5'10" tall with a medium build. He has brown skin, black hair, and dark brown eyes.
 
 # Dossier {#dossier}
 

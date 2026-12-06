@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Khelosufu is a 53-year-old man who stands 6'0" tall with a heavy build. He has olive skin, white hair, and brown eyes.
+Khelosufu is a 52-year-old man who stands 6'0" tall with a heavy build. He has olive skin, white hair, and brown eyes.
 
 # Dossier {#dossier}
 

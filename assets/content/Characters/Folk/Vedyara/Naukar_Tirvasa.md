@@ -33,7 +33,7 @@ Naukar Tirvasa is a self-contained man of thirty-three with a boatman's rolling 
 
 ## Background
 
-Naukar Tirvasa took the ferry at [[place-uttaratir|Uttaratir]] when the last keeper's hands could no longer hold the great rope, and the village made him its head because he was the one man who had counted its stores through a closing. He is thirty-three. He has learned to plan the whole year around the four months the river closes, keeps the village's stores against them and rations them by his own judgment. He is the only headman who has spent a whole winter without a letter from the sabhra, and he thinks it did the village no harm.
+Naukar Tirvasa took the ferry at [[place-uttaratir|Uttaratir]] when the last keeper's hands could no longer hold the great rope, and the village made him its head because he was the one man who had counted its stores through a closing. He is thirty-two. He has learned to plan the whole year around the four months the river closes, keeps the village's stores against them and rations them by his own judgment. He is the only headman who has spent a whole winter without a letter from the sabhra, and he thinks it did the village no harm.
 
 The ferry's great rope has begun to fray. A new one must come from [[place-rajepur|Rajepur]] before the closing, the [[affiliation-rajeprjnpd|Janpoda of the King's-Town]] has authorized it, and the rope-maker says it will not be ready before the water rises.
 

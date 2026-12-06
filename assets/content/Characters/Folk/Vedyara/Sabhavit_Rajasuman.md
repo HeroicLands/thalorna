@@ -411,7 +411,7 @@ Sabhavit holds the office of **Circuit-Speaker** in [[affiliation-janpdsvdyr|Jan
 
 ### The Present
 
-He is fifty-one and carries the circuit's copy of the last Melka's roll in a silk wrap. The confederation is between gatherings, and what it holds is a roll and a succession: the next Mahva-Melka is the last that Mahaprasoda of the Sarveda presides over, and the choice of his successor is under negotiation before the gathering opens.
+He is fifty and carries the circuit's copy of the last Melka's roll in a silk wrap. The confederation is between gatherings, and what it holds is a roll and a succession: the next Mahva-Melka is the last that Mahaprasoda of the Sarveda presides over, and the choice of his successor is under negotiation before the gathering opens.
 
 ## Psyche
 

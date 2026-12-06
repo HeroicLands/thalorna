@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Zekhenti is a 44-year-old woman who stands 5'8" tall with a light build. She has tawny skin, black hair, and dark brown eyes.
+Zekhenti is a 43-year-old woman who stands 5'8" tall with a light build. She has tawny skin, black hair, and dark brown eyes.
 
 # Dossier {#dossier}
 

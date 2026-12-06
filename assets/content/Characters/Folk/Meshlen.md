@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Meshlen is a 44-year-old woman who stands 5'4" tall with a light build. She has ebony skin, dark brown hair, and dark brown eyes.
+Meshlen is a 43-year-old woman who stands 5'4" tall with a light build. She has ebony skin, dark brown hair, and dark brown eyes.
 
 # Dossier {#dossier}
 

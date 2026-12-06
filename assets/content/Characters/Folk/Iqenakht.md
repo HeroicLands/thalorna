@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Iqenakht is a 48-year-old man who stands 6'1" tall with a heavy build. He has tawny skin, black hair, and dark brown eyes.
+Iqenakht is a 47-year-old man who stands 6'1" tall with a heavy build. He has tawny skin, black hair, and dark brown eyes.
 
 # Dossier {#dossier}
 

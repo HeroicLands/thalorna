@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Reqesehu is a 47-year-old man who stands 5'9" tall with a light build. He has dark brown skin, black hair, and dark brown eyes.
+Reqesehu is a 46-year-old man who stands 5'9" tall with a light build. He has dark brown skin, black hair, and dark brown eyes.
 
 # Dossier {#dossier}
 

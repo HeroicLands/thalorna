@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Agosi is a 54-year-old woman who stands 5'6" tall with a medium build. She has dark brown skin and dark brown eyes. Her features include a bald head.
+Agosi is a 53-year-old woman who stands 5'6" tall with a medium build. She has dark brown skin and dark brown eyes. Her features include a bald head.
 
 # Dossier {#dossier}
 

@@ -432,7 +432,7 @@ Surtamoya holds the office of **The Council of Three** in [[affiliation-janpdsvd
 
 ### The Present
 
-She is sixty-three, wears a high-collared priest's robe of heavy wool and a lamp-black ash-mark that never quite washes off. Four of her priests stay through the closed months so that someone sees the sun clear the peak on the morning the year turns. The Surta temple's sighting is a day later than the reckoners' computed year, and the quarrel over which governs the first sailing at Chendrapur begins at her temple.
+She is sixty-two, wears a high-collared priest's robe of heavy wool and a lamp-black ash-mark that never quite washes off. Four of her priests stay through the closed months so that someone sees the sun clear the peak on the morning the year turns. The Surta temple's sighting is a day later than the reckoners' computed year, and the quarrel over which governs the first sailing at Chendrapur begins at her temple.
 
 ## Psyche
 

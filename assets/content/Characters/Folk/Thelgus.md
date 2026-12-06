@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Thelgus is a 33-year-old man who stands 5'8" tall with a light build. He has olive skin, black hair, and hazel eyes.
+Thelgus is a 32-year-old man who stands 5'8" tall with a light build. He has olive skin, black hair, and hazel eyes.
 
 # Dossier {#dossier}
 

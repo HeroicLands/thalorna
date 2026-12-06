@@ -407,7 +407,7 @@ Taralik is a middle-sized woman of 34, 5' 5", with medium skin, dark brown hair 
 
 ## Background
 
-Taralik is a Pilot of [[affiliation-nshrnchmk|the Pilots' Shrena of Chendramukhva]], the guild of pilots who survey the shifting bar at the mouth of the Chandramahi and take every deep-water hull across it. She is thirty-four, middle-sized, with amber eyes and a pilot's short coat. She brings the deep-water hulls over the bar from a narrow boat at the head of the queue, and she is a Karmija of [[affiliation-chendrapur|Chendrapur]].
+Taralik is a Pilot of [[affiliation-nshrnchmk|the Pilots' Shrena of Chendramukhva]], the guild of pilots who survey the shifting bar at the mouth of the Chandramahi and take every deep-water hull across it. She is thirty-three, middle-sized, with amber eyes and a pilot's short coat. She brings the deep-water hulls over the bar from a narrow boat at the head of the queue, and she is a Karmija of [[affiliation-chendrapur|Chendrapur]].
 
 The first sailing is given by the hour, and the master who is first over the bar sells first, so a place near the head of the queue is worth more than the fee. She wants that place, and the shrena's council gives it by seniority and by Nauvik's reading of the year.
 

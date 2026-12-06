@@ -33,7 +33,7 @@ Sarakin Vetran is a sinewy man of thirty-four with hazel eyes, black hair tied b
 
 ## Background
 
-Sarakin cuts reed in the marsh at [[place-shiraban|Shiraban]] and counts bundles for a living. He took the headship when the old head drowned in the marsh, and he is the only man who will still go out alone. He is thirty-four, sinewy, and walks as if testing each step. He holds the book and carries the count to [[place-danurkot|Danurkot]] himself, and he has kept the bundle-count so exactly that the academies' quartermasters do not check it. He is a poor sleeper and walks the marsh edge at night.
+Sarakin cuts reed in the marsh at [[place-shiraban|Shiraban]] and counts bundles for a living. He took the headship when the old head drowned in the marsh, and he is the only man who will still go out alone. He is thirty-three, sinewy, and walks as if testing each step. He holds the book and carries the count to [[place-danurkot|Danurkot]] himself, and he has kept the bundle-count so exactly that the academies' quartermasters do not check it. He is a poor sleeper and walks the marsh edge at night.
 
 A fletcher has been selling shafts to an arms merchant of the town under the village's mark, and the shafts are crooked. The academies have noticed. Sarakin knows who it is and has not named him, because the fletcher is his wife's brother.
 

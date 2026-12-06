@@ -430,7 +430,7 @@ Sarvamoya holds the office of **Sabhapavi** in [[affiliation-mddlsrvdjnpd|Middle
 
 ### The Present
 
-She is sixty-two. The janpoda's work is the copyists' shrena at Dirmapur, and its quarrel is over style: a court has commissioned an illuminated text from a younger master and will wait two years for it, while the older masters, led by [[being-lipivanpatr|Lipivan Patrasen]], hold that a hand drawing attention to itself has failed at the work. She convenes the sabhra and refuses to let the quarrel split it.
+She is sixty-one. The janpoda's work is the copyists' shrena at Dirmapur, and its quarrel is over style: a court has commissioned an illuminated text from a younger master and will wait two years for it, while the older masters, led by [[being-lipivanpatr|Lipivan Patrasen]], hold that a hand drawing attention to itself has failed at the work. She convenes the sabhra and refuses to let the quarrel split it.
 
 ## Psyche
 

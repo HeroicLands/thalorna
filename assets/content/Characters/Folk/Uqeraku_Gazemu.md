@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Uqeraku Gazemu is a 51-year-old man who stands 5'7" tall with a medium build. He has dark brown skin, white hair, and brown eyes.
+Uqeraku Gazemu is a 50-year-old man who stands 5'7" tall with a medium build. He has dark brown skin, white hair, and brown eyes.
 
 # Dossier {#dossier}
 

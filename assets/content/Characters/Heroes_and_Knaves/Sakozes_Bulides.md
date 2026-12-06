@@ -517,7 +517,7 @@ Judgment of Others
 : His tendency to view those who embrace change or informality as somehow lesser has made him enemies among the reform-minded. His dismissal can be cutting and has wounded people who might otherwise respect his knowledge.
 
 Vulnerability to Time
-: At forty-five, he is becoming aware that his power and relevance depend on continued employment in a ceremonial role. He has begun to worry about what will happen if the council decides to move away from formal ceremonies or if his age begins to affect his performance.
+: At forty-four, he is becoming aware that his power and relevance depend on continued employment in a ceremonial role. He has begun to worry about what will happen if the council decides to move away from formal ceremonies or if his age begins to affect his performance.
 
 Emotional Restraint
 : His training in perfect control sometimes creates a barrier between himself and real human connection. Those closest to him have noted that he can seem distant or emotionally unavailable despite his intellectual warmth.

@@ -419,7 +419,7 @@ Pracchan is a middle-sized woman of 31, 5' 5", with brown skin, black hair and b
 
 Pracchan holds the office of **Preparer** in [[affiliation-chayavreta|the Chaya-vreta]]: she works the misdirection in advance of someone else's business and is gone before it happens. It is the rank of the trade most lines will admit to. She learned it at [[place-nilatir|Nilatir]], where the street works at night as well as by day for eleven weeks of the year and a stranger in dock-worker's clothes is unremarked.
 
-She is thirty-one and works a trade in the harbor as cover for the work. The shadow-brotherhoods hire preparers by the job, and the lines that refuse them go on refusing.
+She is thirty and works a trade in the harbor as cover for the work. The shadow-brotherhoods hire preparers by the job, and the lines that refuse them go on refusing.
 
 ## Psyche
 

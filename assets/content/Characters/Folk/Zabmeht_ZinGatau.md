@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Zabmeht Zin'Gatau is a 50-year-old man who stands 5'9" tall with a light build. He has tawny skin, weathered complexion, gray hair, and hazel eyes.
+Zabmeht Zin'Gatau is a 49-year-old man who stands 5'9" tall with a light build. He has tawny skin, weathered complexion, gray hair, and hazel eyes.
 
 # Dossier {#dossier}
 

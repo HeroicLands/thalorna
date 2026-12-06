@@ -39,11 +39,11 @@ data:
 
 # Appearance {#appearance}
 
-Thavokai Avothani is a 52-year-old man who stands 5'6" tall with a heavy build. He has dark brown, leathery skin, short graying black hair, and dark brown eyes under heavy brows in a square face. His nose has been broken, and his shoulders are worn bare by the carrying straps of forty years.
+Thavokai Avothani is a 51-year-old man who stands 5'6" tall with a heavy build. He has dark brown, leathery skin, short graying black hair, and dark brown eyes under heavy brows in a square face. His nose has been broken, and his shoulders are worn bare by the carrying straps of forty years.
 
 # Dossier {#dossier}
 
-**Age 52. Market-Warden of Siravao. Wants the stair open and the loads of the crest coming down.**
+**Age 51. Market-Warden of Siravao. Wants the stair open and the loads of the crest coming down.**
 
 Thavokai Avothani is the Market-Warden of [[place-siravao|Siravao]], the town at the foot of [[place-klhrsthstr|the Southern Stair]] and the seat of the district of [[affiliation-thuari|Thuari]]. He keeps the town's measures and market days and settles disputes on the market terraces, and on assembly days he stands at the edge of the terraced court and says nothing unless the assembly asks him what the market holds.
 

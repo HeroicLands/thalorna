@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Baleneri Mesheget is a 33-year-old man who stands 5'9" tall with a medium build. He has tawny skin and dark brown eyes. His features include a bald head.
+Baleneri Mesheget is a 32-year-old man who stands 5'9" tall with a medium build. He has tawny skin and dark brown eyes. His features include a bald head.
 
 # Dossier {#dossier}
 

@@ -33,7 +33,7 @@ Rakshavan Durgesh is a heavy, sun-cured man of forty-eight with grey eyes, black
 
 ## Background
 
-Rakshavan commands the crown's post at the wells of [[place-marukupa|Marukupa]], the four wells whose water is sold under the practice of the march and not of the sand. He is forty-eight, an old rider with a stiff gait, and he reads the sky, the wells and the caravan's water-skins before he reads its papers. He keeps the water-ledger, decides whether a caravan may go on and is obeyed, because a party that has gone on against his word is not looked for.
+Rakshavan commands the crown's post at the wells of [[place-marukupa|Marukupa]], the four wells whose water is sold under the practice of the march and not of the sand. He is forty-seven, an old rider with a stiff gait, and he reads the sky, the wells and the caravan's water-skins before he reads its papers. He keeps the water-ledger, decides whether a caravan may go on and is obeyed, because a party that has gone on against his word is not looked for.
 
 A Dunhari party arriving thirsty is watered first and charged afterward, by an arrangement nobody has written down and everybody keeps. West of the wells a caravan is on the sand for two days before it reaches another. He has never held a caravan for money alone, and he sends nothing west when the sand is wrong, whoever has paid.
 

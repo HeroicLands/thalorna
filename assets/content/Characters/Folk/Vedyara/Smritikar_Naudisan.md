@@ -413,7 +413,7 @@ Smritikar holds the office of **Smiritibhara** in [[affiliation-srvdmthjnpd|Sarv
 
 ### The Present
 
-He is sixty, with salt at the hem of his gray coat, and carries the janpoda's boundary and tide records in an oilcloth bag. The anchorage dues are the sabhra's largest revenue and the temple has asked for a larger share. The agreement that divides them is lost, and his tide roll is the nearest thing to a record of how the dues have been paid.
+He is fifty-nine, with salt at the hem of his gray coat, and carries the janpoda's boundary and tide records in an oilcloth bag. The anchorage dues are the sabhra's largest revenue and the temple has asked for a larger share. The agreement that divides them is lost, and his tide roll is the nearest thing to a record of how the dues have been paid.
 
 ## Psyche
 

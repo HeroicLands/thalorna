@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Khelafra Zebenmeryu is a 45-year-old man who stands 5'9" tall with a medium build. He has tawny skin, weathered complexion, gray hair, and brown eyes.
+Khelafra Zebenmeryu is a 44-year-old man who stands 5'9" tall with a medium build. He has tawny skin, weathered complexion, gray hair, and brown eyes.
 
 # Dossier {#dossier}
 

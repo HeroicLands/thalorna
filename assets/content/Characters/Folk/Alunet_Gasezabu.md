@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Alunet Gasezabu is a 41-year-old man who stands 6'2" tall with a heavy build. He has dark brown skin, dark brown hair, and brown eyes.
+Alunet Gasezabu is a 40-year-old man who stands 6'2" tall with a heavy build. He has dark brown skin, dark brown hair, and brown eyes.
 
 # Dossier {#dossier}
 

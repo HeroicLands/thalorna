@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Gajegulu Kuztar is a 41-year-old man who stands 5'11" tall with a medium build. He has tawny skin, weathered complexion, black hair, and hazel eyes.
+Gajegulu Kuztar is a 40-year-old man who stands 5'11" tall with a medium build. He has tawny skin, weathered complexion, black hair, and hazel eyes.
 
 # Dossier {#dossier}
 

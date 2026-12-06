@@ -3,7 +3,7 @@ shortcode: anandabira
 name: {full: Anandabira}
 type: being
 subType: npc
-description: "The sixteen-year-old son of the Samonta of Madukupa, who does not drink the water and does not say why."
+description: "The fifteen-year-old son of the Samonta of Madukupa, who does not drink the water and does not say why."
 tags: []
 data:
   icon: icon-person

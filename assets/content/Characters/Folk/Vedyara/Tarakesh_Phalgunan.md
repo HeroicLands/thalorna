@@ -413,7 +413,7 @@ Tarakesh holds the office of **Keeper of the Tables** in [[affiliation-ganokasha
 
 ### The Present
 
-He is sixty-seven, wears the college's gray and carries a bound ephemeris in a leather satchel. The quarrel over the year is the college's standing business, and every sailing season puts it to work: the first sailing is given by the college's computed year or by the Surta temple's sighting, and the two can stand a day apart.
+He is sixty-six, wears the college's gray and carries a bound ephemeris in a leather satchel. The quarrel over the year is the college's standing business, and every sailing season puts it to work: the first sailing is given by the college's computed year or by the Surta temple's sighting, and the two can stand a day apart.
 
 ## Psyche
 

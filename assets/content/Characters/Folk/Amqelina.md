@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Amqelina is a 38-year-old woman who stands 5'5" tall with a light build. She has golden skin, black hair, and dark brown eyes.
+Amqelina is a 37-year-old woman who stands 5'5" tall with a light build. She has golden skin, black hair, and dark brown eyes.
 
 # Dossier {#dossier}
 

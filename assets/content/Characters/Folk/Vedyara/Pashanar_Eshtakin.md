@@ -37,7 +37,7 @@ Pashanar Eshtakin is a broad, deliberate man of forty-nine with dark brown hair 
 
 ## Background
 
-Pashanar has laid brick all his life and holds that every house in [[place-puranagram|Puranagram]] stands on a king's wall. He is forty-nine, keeps the stamp-roll that records every brick type in the village and settles quarrels about which wall belongs to which family. He lets travelers look at the old stamps in the brick and does not let them take any. He answers to the sabhra for the stamps and to nobody else.
+Pashanar has laid brick all his life and holds that every house in [[place-puranagram|Puranagram]] stands on a king's wall. He is forty-eight, keeps the stamp-roll that records every brick type in the village and settles quarrels about which wall belongs to which family. He lets travelers look at the old stamps in the brick and does not let them take any. He answers to the sabhra for the stamps and to nobody else.
 
 A fisherman's village upstream has asked to settle on Puranagram's high ground, and Pashanar has not answered. The ground is the old kingdom's, the sabhra has not said who holds it, and the village fears that a new house on it will be built of the old brick.
 

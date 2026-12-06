@@ -471,7 +471,7 @@ Her family wealth meant she never needed to rely on commissions for survival, wh
 
 ### The Present Uncertainty
 
-Now twenty-eight, Ghofa is at the top of her trade, with a reputation without rival. Her family notes that she talks more easily to birds than to them, and that she has begun to turn down commissions for no reason she gives.
+Now twenty-seven, Ghofa is at the top of her trade, with a reputation without rival. Her family notes that she talks more easily to birds than to them, and that she has begun to turn down commissions for no reason she gives.
 
 ## Psyche
 

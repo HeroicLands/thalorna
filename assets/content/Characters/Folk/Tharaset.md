@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Tharaset is a 37-year-old woman who stands 5'9" tall with a heavy build. She has dark brown skin, weathered and scarred complexion, black hair, and dark brown eyes. Her features include a seam of scar from the left ear to the collarbone and a mail shirt kept oiled.
+Tharaset is a 36-year-old woman who stands 5'9" tall with a heavy build. She has dark brown skin, weathered and scarred complexion, black hair, and dark brown eyes. Her features include a seam of scar from the left ear to the collarbone and a mail shirt kept oiled.
 
 # Dossier {#dossier}
 

@@ -426,7 +426,7 @@ Ngawan is a slight woman of 53, 5' 6", with medium skin, gray hair and brown eye
 
 Ngawan is the Cord-keeper of an Osket lineage, a holder of the knotted route-record that the lineage has kept for the road over the wall. The Osket are hereditary guide-lineages who hold the roads over the wall and keep the one road nobody else knows; they answer to no authority below the cols. She was given the cords by the woman who kept them before her, and she has since knotted into them every season's changes, every washed-out ledge and every fee owed.
 
-She is fifty-three and lives at [[place-oskhelt|Oskhelt]], where a lowlander arranges a crossing and is never granted one. Nobody outside the blood has read the cords, and she keeps them at her belt.
+She is fifty-two and lives at [[place-oskhelt|Oskhelt]], where a lowlander arranges a crossing and is never granted one. Nobody outside the blood has read the cords, and she keeps them at her belt.
 
 ## Psyche
 

@@ -413,7 +413,7 @@ Vakyasan holds the office of **Framer of the Question** in [[affiliation-thresho
 
 ### The Present
 
-She is forty-nine and wears a gray robe, with a scribe's pen behind the ear and a slate held open on the arm. A merchant house of [[place-chendrapur2|the Moon City]] is trying to have the warrants read to cover a question they refuse, so every dispute she frames is also a question about the warrant.
+She is forty-eight and wears a gray robe, with a scribe's pen behind the ear and a slate held open on the arm. A merchant house of [[place-chendrapur2|the Moon City]] is trying to have the warrants read to cover a question they refuse, so every dispute she frames is also a question about the warrant.
 
 ## Psyche
 

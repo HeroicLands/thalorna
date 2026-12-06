@@ -33,7 +33,7 @@ Ratnuvel Kupadhar is a fine-boned, neat man of forty with magnifying-glass marks
 
 ## Background
 
-Ratnuvel is the master of the largest cutting-house at [[place-ratnakupa|Ratnakupa]] and has handled every kind of stone that comes up from the south. He is forty, fine-boned and neat, with magnifying-glass marks around one eye. He keeps the stone-ledger and signs the grade of every parcel, answering to the jewelers' quarter and to the sabhra for the same book. He grades by eye and is never wrong by more than a shade. He is cautious with strangers and generous with apprentices.
+Ratnuvel is the master of the largest cutting-house at [[place-ratnakupa|Ratnakupa]] and has handled every kind of stone that comes up from the south. He is thirty-nine, fine-boned and neat, with magnifying-glass marks around one eye. He keeps the stone-ledger and signs the grade of every parcel, answering to the jewelers' quarter and to the sabhra for the same book. He grades by eye and is never wrong by more than a shade. He is cautious with strangers and generous with apprentices.
 
 A parcel of rough stones from [[place-chendrapur2|the Moon City]] has arrived one stone short, and the ledger shows no theft. He has searched the shop and the cutters' houses. The jewelers' agent says the janpoda's record is wrong, and the village's name is in the ledger.
 

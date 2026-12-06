@@ -427,7 +427,7 @@ Pemba is a middle-sized man of 49, 5' 5", with brown skin, dark brown hair and b
 
 Pemba is the Snow-watcher of the [[affiliation-osketguides|Osket]]: the reader of the summit at first light, whose word moves a caravan or halts it. He learned the reading from the man who held the lookout before him, and has stood at the lookout stone before dawn through every season of the road since.
 
-He is forty-nine and lives at [[place-oskhelt|Oskhelt]], where for two months of the year the village is a market and caravan-masters come up to negotiate. The lowlander arranges a crossing here instead of being granted one, and the Snow-watcher's reading is the price of the arrangement.
+He is forty-eight and lives at [[place-oskhelt|Oskhelt]], where for two months of the year the village is a market and caravan-masters come up to negotiate. The lowlander arranges a crossing here instead of being granted one, and the Snow-watcher's reading is the price of the arrangement.
 
 ## Psyche
 

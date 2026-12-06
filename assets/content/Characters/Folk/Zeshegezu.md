@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Zeshegezu is a 38-year-old man who stands 5'9" tall with a light build. He has olive skin, black hair, and amber eyes.
+Zeshegezu is a 37-year-old man who stands 5'9" tall with a light build. He has olive skin, black hair, and amber eyes.
 
 # Dossier {#dossier}
 

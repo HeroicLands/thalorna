@@ -408,7 +408,7 @@ Rajatesh holds the office of **Koshadyoksha** in [[affiliation-bharyastan|the Ki
 
 ### The Present
 
-He is fifty-six and keeps the account in a locked box at his feet in [[place-bharyastan2|Bharyastan]]. The escort that carries the gold up each spring split at a washed-out ford two springs ago, and a mule and its load went missing from the Suvargeri bank. The loss is argued before each renewal, and the count that Rajatesh read at one end has not matched the count read at the other.
+He is fifty-five and keeps the account in a locked box at his feet in [[place-bharyastan2|Bharyastan]]. The escort that carries the gold up each spring split at a washed-out ford two springs ago, and a mule and its load went missing from the Suvargeri bank. The loss is argued before each renewal, and the count that Rajatesh read at one end has not matched the count read at the other.
 
 ## Psyche
 

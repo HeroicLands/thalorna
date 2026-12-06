@@ -41,11 +41,11 @@ data:
 
 # Appearance {#appearance}
 
-Oruanei Kuathivel is a 45-year-old man who stands 5'8" tall with a medium build. He has clear brown skin, long black wavy hair worn loose, and dark brown eyes under bushy brows in an angular face. A band of glider fur circles his left wrist, and he moves along the walks of the town as quietly as he moves through the forest.
+Oruanei Kuathivel is a 44-year-old man who stands 5'8" tall with a medium build. He has clear brown skin, long black wavy hair worn loose, and dark brown eyes under bushy brows in an angular face. A band of glider fur circles his left wrist, and he moves along the walks of the town as quietly as he moves through the forest.
 
 # Dossier {#dossier}
 
-**Age 45. Market-Warden of Narukaan. Wants the landing to stay one market for every lineage that comes to it, Narivothei's included.**
+**Age 44. Market-Warden of Narukaan. Wants the landing to stay one market for every lineage that comes to it, Narivothei's included.**
 
 Oruanei Kuathivel is the Market-Warden of [[place-narukaan|Narukaan]], the town on the northern shore of [[place-klhrlake|the Bowl Lake]] where the forest lineages trade with the boats of the eastern shore, and the seat of the district of [[affiliation-luorei|Luorei]]. He keeps the measures and market days of the landing and settles disputes on it, and on assembly days he clears the market off the deck. The town's delegates named him at Dry-Turn for one year.
 

@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Gezebari is a 42-year-old woman who stands 5'3" tall with a scant build. She has tawny skin, gray hair, and brown eyes.
+Gezebari is a 41-year-old woman who stands 5'3" tall with a scant build. She has tawny skin, gray hair, and brown eyes.
 
 # Dossier {#dossier}
 

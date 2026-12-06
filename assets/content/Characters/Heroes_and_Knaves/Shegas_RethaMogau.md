@@ -474,7 +474,7 @@ When Meshaqa died at an extraordinary age, Shegas inherited her practice and her
 
 ### Present Struggles and Moral Conflict
 
-Now at thirty-four, Shegas has become a legend in the lower quarters—a saint to some, a source of hope to many. However, her generosity has created severe financial difficulties. She barely maintains her shop, and she has been forced to sell family properties and assets to continue her work. Her family views her as wasteful and have largely disowned her, considering her commitment to the poor as a betrayal of merchant principles. Recently, an ambitious apothecary of the upper streets opened an expensive shop catering to wealthy patients, spreading rumors that Shegas's free treatments are low-quality and that her methods are outdated. He has begun systematically trying to drive her out of business.
+Now at thirty-three, Shegas has become a legend in the lower quarters—a saint to some, a source of hope to many. However, her generosity has created severe financial difficulties. She barely maintains her shop, and she has been forced to sell family properties and assets to continue her work. Her family views her as wasteful and have largely disowned her, considering her commitment to the poor as a betrayal of merchant principles. Recently, an ambitious apothecary of the upper streets opened an expensive shop catering to wealthy patients, spreading rumors that Shegas's free treatments are low-quality and that her methods are outdated. He has begun systematically trying to drive her out of business.
 
 ## Psyche
 

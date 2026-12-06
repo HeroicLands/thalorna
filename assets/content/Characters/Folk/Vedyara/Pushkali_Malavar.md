@@ -33,7 +33,7 @@ Pushkali Malavar is a slender, brisk woman of thirty with flower-stained fingers
 
 ## Background
 
-Pushkali is the youngest headwoman in the [[affiliation-rajeprjnpd|Janpoda of the King's-Town]] and was chosen at [[place-pushpaban|Pushpaban]] because she could count the garlands for the festival without a tally. She is thirty, practical and prickly, and cannot abide waste. She has trained nine girls to make the temple garland and has kept the best for the festival. She holds the festival order, which names the number of garlands due on each day, and carries the first garland to the temple herself.
+Pushkali is the youngest headwoman in the [[affiliation-rajeprjnpd|Janpoda of the King's-Town]] and was chosen at [[place-pushpaban|Pushpaban]] because she could count the garlands for the festival without a tally. She is twenty-nine, practical and prickly, and cannot abide waste. She has trained nine girls to make the temple garland and has kept the best for the festival. She holds the festival order, which names the number of garlands due on each day, and carries the first garland to the temple herself.
 
 The Spring Festival of Vyalendra is a month away, and a blight has marked the jasmine. Pushkali has a plan to substitute marigold for half the garlands, and the temple's ritual-keeper has said that jasmine is the god's flower. The festival order is not hers to change.
 

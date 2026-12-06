@@ -409,7 +409,7 @@ Kalyanika is a small, brisk woman of thirty-two, 5'3", tawny-skinned and smooth-
 
 The heralds of [[place-chendrapur2|the Moon City]] keep the rolls of [[place-moonhouse|the Moon House]], of the [Nine Houses]{.name data-type="affiliation"} and of the lesser houses of the city: lineages, arms, marriages and the descent of every title. A household that must prove a lineage, at a marriage or a succession or before a court, brings its question to the archive, and a senior herald reads the rolls and gives the answer. The reading is done in a set form, with the precedents recited, and it takes as long as the herald's leisure allows.
 
-Kalyanika is a **Danhija**, daughter of a cloth-factor's house, and was taken into the archive at fourteen for her hand. At thirty-two she is the youngest herald to give a reading in her own name, and the best copyist the archive has.
+Kalyanika is a **Danhija**, daughter of a cloth-factor's house, and was taken into the archive at thirty-one for her hand. At thirty-one she is the youngest herald to give a reading in her own name, and the best copyist the archive has.
 
 ## The Modernizer
 

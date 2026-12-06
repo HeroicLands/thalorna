@@ -430,7 +430,7 @@ Pravaladhar holds the office of **Purohata** in [[affiliation-gomarga|the Kingdo
 
 ### The Present
 
-He is fifty-four and travels with the crown in a hide-covered cart, naming the day the herds move from the dawn star. The lineage that filled the Empty Well means to clear it and has asked the moving court whether it is a new well or the old one still owed the guarantee, and the court answers petitions only as the circuit brings it to them.
+He is fifty-three and travels with the crown in a hide-covered cart, naming the day the herds move from the dawn star. The lineage that filled the Empty Well means to clear it and has asked the moving court whether it is a new well or the old one still owed the guarantee, and the court answers petitions only as the circuit brings it to them.
 
 ## Psyche
 

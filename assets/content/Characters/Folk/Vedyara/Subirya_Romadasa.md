@@ -429,7 +429,7 @@ Subirya holds the office of **High Speaker of the Collective** in [[affiliation-
 
 ### The Present
 
-He is seventy-two and sits in the Assembly at [[place-suryagarha|Suryagarha]] with a small silver bell at his elbow. The Collective is the dominant Vedyaran commercial federation, with mining holdings it works by lease where it cannot hold the rock, and the Assembly renews and amends the standing agreement that holds its banking system in common.
+He is seventy-one and sits in the Assembly at [[place-suryagarha|Suryagarha]] with a small silver bell at his elbow. The Collective is the dominant Vedyaran commercial federation, with mining holdings it works by lease where it cannot hold the rock, and the Assembly renews and amends the standing agreement that holds its banking system in common.
 
 ## Psyche
 
@@ -455,7 +455,7 @@ The Slow Hand
 : He will not allow a question to a vote before it has been ruled on three times.
 
 The Elder
-: He is seventy-two and knows that another High Speaker will be elected after him, and he is reluctant to settle a question the next one will inherit.
+: He is seventy-one and knows that another High Speaker will be elected after him, and he is reluctant to settle a question the next one will inherit.
 
 ## Social
 

@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Akhoku is a 40-year-old man who stands 6'0" tall with a medium build. He has dark brown skin, black hair, and brown eyes.
+Akhoku is a 39-year-old man who stands 6'0" tall with a medium build. He has dark brown skin, black hair, and brown eyes.
 
 # Dossier {#dossier}
 

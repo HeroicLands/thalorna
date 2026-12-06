@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Menlaha is a 33-year-old man who stands 5'10" tall with a medium build. He has ebony skin, black hair, and amber eyes.
+Menlaha is a 32-year-old man who stands 5'10" tall with a medium build. He has ebony skin, black hair, and amber eyes.
 
 # Dossier {#dossier}
 

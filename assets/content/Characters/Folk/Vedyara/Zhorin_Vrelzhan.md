@@ -431,7 +431,7 @@ Zhorin holds the office of **Winter-speaker** in [[affiliation-hvarnguides|the H
 
 ### The Present
 
-He is sixty-four and wears a hearth-head's heavy wool, sitting in the council's circle through the closed months. The long house holds the whole Hvarn people until the thaw, and the winter council does the whole of the people's public business: the coming season's crossings and the debts between hearths.
+He is sixty-three and wears a hearth-head's heavy wool, sitting in the council's circle through the closed months. The long house holds the whole Hvarn people until the thaw, and the winter council does the whole of the people's public business: the coming season's crossings and the debts between hearths.
 
 ## Psyche
 

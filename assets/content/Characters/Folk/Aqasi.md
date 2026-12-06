@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Aqasi is a 36-year-old woman who stands 5'10" tall with a medium build. She has dark brown skin, weathered complexion, black hair, and dark brown eyes.
+Aqasi is a 35-year-old woman who stands 5'10" tall with a medium build. She has dark brown skin, weathered complexion, black hair, and dark brown eyes.
 
 # Dossier {#dossier}
 

@@ -430,7 +430,7 @@ Sarvamukha holds the office of **Sabhapavi** in [[affiliation-srvdmthjnpd|Sarved
 
 ### The Present
 
-He is sixty-four and keeps the temple's records in a locked cupboard in the landing-house. The anchorage dues are the sabhra's largest revenue, and the temple has asked for a larger share. The agreement that divides them lies among the temple's records, and he has not found it.
+He is sixty-three and keeps the temple's records in a locked cupboard in the landing-house. The anchorage dues are the sabhra's largest revenue, and the temple has asked for a larger share. The agreement that divides them lies among the temple's records, and he has not found it.
 
 ## Psyche
 

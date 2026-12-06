@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Qiya is a 56-year-old woman who stands 5'3" tall with a light build. She has ebony skin, white hair, and hazel eyes.
+Qiya is a 55-year-old woman who stands 5'3" tall with a light build. She has ebony skin, white hair, and hazel eyes.
 
 # Dossier {#dossier}
 

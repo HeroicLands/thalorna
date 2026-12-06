@@ -408,7 +408,7 @@ Sumeran holds the office of **Kulena** in [[affiliation-chendrapur|Chendrapur]]:
 
 ### The Present
 
-He is fifty, wears the house's color at the collar and is followed everywhere by a clerk with the charter chest. Two refusals stand unexplained: the temples have refused a claimant to the crown twice, and the crown has refused a House's succession twice. Each refusal sends the other eight houses looking for the Maharava's reasons.
+He is forty-nine, wears the house's color at the collar and is followed everywhere by a clerk with the charter chest. Two refusals stand unexplained: the temples have refused a claimant to the crown twice, and the crown has refused a House's succession twice. Each refusal sends the other eight houses looking for the Maharava's reasons.
 
 ## Psyche
 

@@ -33,7 +33,7 @@ Phalavi Amrasen is a graceful, soft-spoken woman of thirty-six with amber eyes, 
 
 ## Background
 
-Phalavi has pruned the same trees since she was twelve and knows which tree will give a good crop in which year. She is thirty-six and calls the harvest and assigns the pickers at [[place-madabana|Madabana]], keeping the tree-roll that names each tree and its keeper. She is gentle with the trees and exacting with the pickers. She sells the best of the fruit to the temples and the rest to the pilgrims.
+Phalavi has pruned the same trees since she was twelve and knows which tree will give a good crop in which year. She is thirty-five and calls the harvest and assigns the pickers at [[place-madabana|Madabana]], keeping the tree-roll that names each tree and its keeper. She is gentle with the trees and exacting with the pickers. She sells the best of the fruit to the temples and the rest to the pilgrims.
 
 A late frost has taken the blossom on the upper rows. She must tell the temples that the kitchens will have half the fruit, and the pickers that they will have half the pay. She is writing the message and has not sent it.
 

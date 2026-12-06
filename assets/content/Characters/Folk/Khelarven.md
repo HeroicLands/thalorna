@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Khelarven is a 46-year-old man who stands 5'6" tall with a light build. He has ebony skin, dark brown hair, and brown eyes.
+Khelarven is a 45-year-old man who stands 5'6" tall with a light build. He has ebony skin, dark brown hair, and brown eyes.
 
 # Dossier {#dossier}
 

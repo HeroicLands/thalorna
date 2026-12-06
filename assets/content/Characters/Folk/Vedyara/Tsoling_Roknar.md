@@ -430,7 +430,7 @@ Tsoling holds the office of **Speaker of the Cols** in [[affiliation-osketguides
 
 ### The Present
 
-He is sixty-one and wears a heavy goat-hair cloak, standing at the head of the meeting holding nothing and settling nothing. He lives at [[place-oskhelt|Oskhelt]]. He has held the meeting at the cols in peace for seven years, and the quarrels among the lineages over the sixth road and the fees come to him to be heard.
+He is sixty and wears a heavy goat-hair cloak, standing at the head of the meeting holding nothing and settling nothing. He lives at [[place-oskhelt|Oskhelt]]. He has held the meeting at the cols in peace for seven years, and the quarrels among the lineages over the sixth road and the fees come to him to be heard.
 
 ## Psyche
 

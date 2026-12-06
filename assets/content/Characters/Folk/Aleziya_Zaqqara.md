@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Aleziya Zaqqara is a 32-year-old woman who stands 5'7" tall with a medium build. She has brown skin, black hair, and dark brown eyes.
+Aleziya Zaqqara is a 31-year-old woman who stands 5'7" tall with a medium build. She has brown skin, black hair, and dark brown eyes.
 
 # Dossier {#dossier}
 

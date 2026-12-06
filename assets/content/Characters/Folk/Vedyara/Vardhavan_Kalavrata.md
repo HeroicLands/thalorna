@@ -430,7 +430,7 @@ Vardhavan holds the office of **Warrant-holder** in [[affiliation-thresholdkeepe
 
 ### The Present
 
-He is sixty-three and wears a gray robe with a small brass lamp hung at the belt, speaking softly in rooms where people are dying at [[place-vyalendra3|the City of Ten Thousand Looms]]. A merchant house of Chendrapur is trying to have the warrants read to cover a question they refuse, and each consultation answers to the court that warranted it and is entered in the Keeper of the Register's record.
+He is sixty-two and wears a gray robe with a small brass lamp hung at the belt, speaking softly in rooms where people are dying at [[place-vyalendra3|the City of Ten Thousand Looms]]. A merchant house of Chendrapur is trying to have the warrants read to cover a question they refuse, and each consultation answers to the court that warranted it and is entered in the Keeper of the Register's record.
 
 ## Psyche
 

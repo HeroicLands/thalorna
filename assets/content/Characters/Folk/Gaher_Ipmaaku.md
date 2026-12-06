@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Gaher Ipmaaku is a 50-year-old man who stands 6'2" tall with a heavy build. He has dark brown skin and brown eyes. His features include a bald head.
+Gaher Ipmaaku is a 49-year-old man who stands 6'2" tall with a heavy build. He has dark brown skin and brown eyes. His features include a bald head.
 
 # Dossier {#dossier}
 

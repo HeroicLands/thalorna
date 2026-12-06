@@ -409,7 +409,7 @@ Sivanath holds the office of **Montrin** in [[affiliation-bharyastan|the Kingdom
 
 ### The Present
 
-He is sixty and reads a document in the saddle without losing the road. The next succession is near, the Maharava is old and his heir has never ridden the tribute road. The tribute is in question, and every word of the old treaty is a position.
+He is fifty-nine and reads a document in the saddle without losing the road. The next succession is near, the Maharava is old and his heir has never ridden the tribute road. The tribute is in question, and every word of the old treaty is a position.
 
 ## Psyche
 

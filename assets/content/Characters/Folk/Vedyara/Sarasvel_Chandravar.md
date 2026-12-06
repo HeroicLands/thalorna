@@ -408,7 +408,7 @@ Sarasvel holds the office of **Yuvarava** in [[affiliation-chendrapur|Chendrapur
 
 ### The Present
 
-He is twenty-four and wears a river captain's short coat; he spends more time at the harbor wall than the court likes. The bargain between crown and Nine holds, and both sides press on its edges. The fleet is a sore point, and the Nau-senapavi's post stands unconfirmed.
+He is twenty-three and wears a river captain's short coat; he spends more time at the harbor wall than the court likes. The bargain between crown and Nine holds, and both sides press on its edges. The fleet is a sore point, and the Nau-senapavi's post stands unconfirmed.
 
 ## Psyche
 

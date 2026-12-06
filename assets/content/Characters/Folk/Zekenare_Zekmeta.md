@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Zekenare Zekmeta is a 49-year-old man who stands 5'6" tall with a light build. He has dark brown skin, black hair, and brown eyes.
+Zekenare Zekmeta is a 48-year-old man who stands 5'6" tall with a light build. He has dark brown skin, black hair, and brown eyes.
 
 # Dossier {#dossier}
 

@@ -450,7 +450,7 @@ Anuraja is a medium-built man of 6'0" with golden skin, dark brown hair, a strai
 
 Anuraja was born in [[place-chendrapur2|Chendrapur]], the youngest child of a middling merchant household whose living came from careful friendships more than from trade. When he was eight his father paid for instruction that no school in the city offers: the poisons, the silent step, the clean killing and the patience that a shadow-brotherhood hires out. The lessons were arranged through a broker, the way the brotherhoods' work reaches its buyers, with neither side learning the other's name. By twenty-three he had taken his first paid contract.
 
-He is thirty-one now. He takes work only through a broker: a parcel and a fee go in, and a different parcel and a different fee come back. He keeps a record of contracts finished and none abandoned, because he drops any contract that shows a sign of being watched before it is dropped for him.
+He is thirty now. He takes work only through a broker: a parcel and a fee go in, and a different parcel and a different fee come back. He keeps a record of contracts finished and none abandoned, because he drops any contract that shows a sign of being watched before it is dropped for him.
 
 ## The Craft and the Vow
 

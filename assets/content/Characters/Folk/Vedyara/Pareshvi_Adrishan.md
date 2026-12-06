@@ -413,7 +413,7 @@ Pareshvi holds the office of **Reckoner of the Hall** in [[affiliation-ganokasha
 
 ### The Present
 
-She is fifty-five and sits at the examination table with a board of three on either side. The quarrel over the year is the college's standing business and every sailing season puts it to work, so a graduate's competence is public in a way it is in few other trades.
+She is fifty-four and sits at the examination table with a board of three on either side. The quarrel over the year is the college's standing business and every sailing season puts it to work, so a graduate's competence is public in a way it is in few other trades.
 
 ## Psyche
 

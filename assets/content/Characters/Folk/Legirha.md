@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Legirha is a 38-year-old woman who stands 5'8" tall with a medium build. She has ebony skin, black hair, and hazel eyes.
+Legirha is a 37-year-old woman who stands 5'8" tall with a medium build. She has ebony skin, black hair, and hazel eyes.
 
 # Dossier {#dossier}
 

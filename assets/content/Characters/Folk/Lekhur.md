@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Lekhur is a 57-year-old man who stands 5'7" tall with a light build. He has dark brown skin, black hair, and hazel eyes.
+Lekhur is a 56-year-old man who stands 5'7" tall with a light build. He has dark brown skin, black hair, and hazel eyes.
 
 # Dossier {#dossier}
 

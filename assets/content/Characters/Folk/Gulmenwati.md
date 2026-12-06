@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Gulmenwati is a 53-year-old man who stands 5'6" tall with a light build. He has dark brown skin, black hair, and brown eyes.
+Gulmenwati is a 52-year-old man who stands 5'6" tall with a light build. He has dark brown skin, black hair, and brown eyes.
 
 # Dossier {#dossier}
 

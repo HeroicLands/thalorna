@@ -413,7 +413,7 @@ Smaranvana holds the office of **Smiritibhara** in [[affiliation-bhrvdvbhon|the 
 
 ### The Present
 
-He is sixty-two and travels between estates with a boundary-roll in a hollow staff. Price is the one matter on which the mother-temples act together, and a keeper who refuses every license for an old stand of hardwood against a man who marked a tree in it forty years ago has given him a boundary to recite.
+He is sixty-one and travels between estates with a boundary-roll in a hollow staff. Price is the one matter on which the mother-temples act together, and a keeper who refuses every license for an old stand of hardwood against a man who marked a tree in it forty years ago has given him a boundary to recite.
 
 ## Psyche
 

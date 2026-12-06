@@ -447,7 +447,7 @@ Pavandi is a woman of 5'8" and light build, with rich brown skin, black hair wor
 
 Pavandi was born in [[place-rajepur|Rajepur]] to a Danhija spice trader who prided himself on honest dealing. At twelve she lost both parents and the family's trading house to a fire, and she left the town on a performers' wagon rather than wait for her kulpa's elders to find her a bond. Her first master taught her misdirection and tumbling, and by her late teens she was the company's brightest act. At twenty-two she left to work alone.
 
-She is twenty-seven now, and she travels from the festivals of the janpodas to the courts of the Kulenas and the Samontas, a fool for hire in a country that has little use for one. She returns to Rajepur each spring for the [Spring Festival of Vyalendra]{.name data-type="lore/gathering"}, when every court of the temple wants a performer and she can work them all for a week.
+She is twenty-six now, and she travels from the festivals of the janpodas to the courts of the Kulenas and the Samontas, a fool for hire in a country that has little use for one. She returns to Rajepur each spring for the [Spring Festival of Vyalendra]{.name data-type="lore/gathering"}, when every court of the temple wants a performer and she can work them all for a week.
 
 ## The Fool's Office
 
