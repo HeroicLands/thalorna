@@ -757,13 +757,7 @@ data:
       gloss: child
       concept: child
       variants: [chìldròn]
-    - form: sòn
-      class: n
-      sense: son
-      field: Kindred and society
-      gloss: son
-      concept: son
-      native: [{enc: aelwsemaronenc, text: "󰉀󰈽󠄖󰈼"}]
+    - {form: sòn, class: n, sense: son, field: Kindred and society, gloss: son, concept: son}
     - {form: sònz, class: n, field: Kindred and society, gloss: sons}
     - form: daatòr
       class: n
@@ -1020,13 +1014,7 @@ data:
     - {form: sno, class: n, field: Land and living things, gloss: snow, concept: snow}
     - {form: ais, class: n, field: Land and living things, gloss: ice, concept: ice}
     - {form: skai, class: n, field: Land and living things, gloss: sky, concept: sky}
-    - form: sòn
-      class: n
-      sense: sun
-      field: Land and living things
-      gloss: sun
-      concept: sun
-      native: [{enc: aelwsemaronenc, text: "󰉀󰈽󠄖󰈼"}]
+    - {form: sòn, class: n, sense: sun, field: Land and living things, gloss: sun, concept: sun}
     - {form: sònes, class: n, field: Land and living things, gloss: of the sun}
     - {form: muun, class: n, field: Land and living things, gloss: moon, concept: moon}
     - {form: star, class: n, field: Land and living things, gloss: star, concept: star}
@@ -3034,12 +3022,7 @@ data:
     - {form: empti, class: adj, field: Ordinary speech, gloss: containing nothing}
     - {form: er, class: conj, field: Ordinary speech, gloss: before a time or event}
     - {form: evòr, class: adv, field: Ordinary speech, gloss: at any time; continually}
-    - form: yuu
-      class: n
-      sense: ewe
-      field: Ordinary speech
-      gloss: an adult female sheep
-      native: [{enc: aelwsemaronenc, text: "󰉅󰉂󰉂"}]
+    - {form: yuu, class: n, sense: ewe, field: Ordinary speech, gloss: an adult female sheep}
     - {form: fer, class: n, field: Ordinary speech, gloss: a gathering for trade or celebration}
     - form: farm
       class: n
@@ -3620,12 +3603,7 @@ data:
       field: Ordinary speech
       gloss: mark words or letters on a surface
       variants: [raiteth, rot]
-    - form: yuu
-      class: n
-      sense: yew
-      field: Ordinary speech
-      gloss: a dark evergreen tree
-      native: [{enc: aelwsemaronenc, text: "󰉅󰉂󰉂"}]
+    - {form: yuu, class: n, sense: yew, field: Ordinary speech, gloss: a dark evergreen tree}
     - {form: yondòr, class: adv, field: Ordinary speech, gloss: "over there, at some distance"}
     - {form: get, class: v, field: Ordinary speech, gloss: obtain; become, variants: [geteth, got]}
     - form: bériòl
