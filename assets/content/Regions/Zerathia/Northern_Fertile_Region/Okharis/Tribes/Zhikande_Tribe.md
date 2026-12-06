@@ -84,7 +84,7 @@ The Zhíkande Tribe owes fealty to [[affiliation-okharis|Okharis]]. Their seat i
 
 They grow flax in the river-watered fields, ret it in the shallows and weave it into linen prized for its fineness in the temple-cities.
 
-The tribe follows Okharis customs of lineage, elders, and leadership by descent and consent. Its chieftain and elders attend the moots held in the temple-cities, and every Zhíkande belongs to Okharis as well as to the tribe.
+The chieftain holds by descent and consent, with the lineage elders, and the Keeper of the Looms allots the retting shallows and judges each household's linen before it leaves for the temple-cities, where a bolt that carries the Zhíkande name fetches a better price. The chieftain and elders attend the moots in the temple-cities, and every Zhíkande belongs to Okharis as well as to the tribe.
 
 ## History {#history}
 

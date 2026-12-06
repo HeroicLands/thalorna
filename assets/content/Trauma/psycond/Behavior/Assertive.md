@@ -8,17 +8,17 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Assertive refers to an individual's ability to express their thoughts, needs, and desires confidently and directly, without being aggressive or submissive. An assertive person is clear in communicating their boundaries and expectations, while also respecting the rights and opinions of others. This balance allows them to navigate social and professional situations effectively, earning respect and fostering productive relationships. However, excessive assertiveness can sometimes come across as domineering or overbearing if not tempered with empathy and tact.
+Assertive refers to an individual's ability to express their thoughts, needs, and desires confidently and directly, without being aggressive or submissive. An assertive person is clear in communicating their boundaries and expectations, while also respecting the rights and opinions of others. This balance earns them respect and good working relations, at home and in trade. However, excessive assertiveness can come across as domineering or overbearing unless it is tempered with tact and consideration for others.
 
 ### Quirk
 
-The individual communicates their needs clearly and confidently, standing up for themselves while maintaining respect for others. They are able to negotiate effectively and resolve conflicts without resorting to aggression or passive behavior. Their assertiveness allows them to achieve their goals while fostering positive relationships.
+The individual communicates their needs clearly and confidently, standing up for themselves while maintaining respect for others. They bargain well and settle disagreements without bullying or giving way, and they get what they want while keeping others' goodwill.
 
 **Example:** Baldwin, a traveling merchant, confidently negotiates fair prices with other traders and townspeople. When a buyer tries to undercut his goods, Baldwin calmly and firmly explains the value of his wares, standing his ground without becoming hostile. His assertiveness ensures that he gets a fair deal while maintaining a good relationship with his customers.
 
 ### Impulse
 
-The individual becomes more focused on asserting their position, occasionally coming across as overly forceful or insistent in their communication. While they are still respectful, their assertiveness begins to border on dominance, as they prioritize their own needs or opinions over others. This behavior may cause tension in negotiations or relationships, as others feel pressured or overshadowed by their assertive nature.
+The individual becomes more focused on asserting their position, occasionally coming across as overly forceful or insistent in their communication. While they are still respectful, their assertiveness begins to border on dominance, as they put their own needs or opinions ahead of others'. This behavior may cause tension in negotiations or relationships, as others feel pressured or overshadowed by their assertive nature.
 
 **Example:** Baldwin’s assertiveness starts to escalate as he becomes more insistent on getting the best deal. He pushes harder in negotiations, occasionally interrupting or talking over his trading partners to make sure his point is heard. While he still conducts business fairly, some customers start to feel intimidated by his forcefulness, and a few traders begin avoiding deals with him, sensing that Baldwin’s assertiveness is becoming too aggressive.
 
@@ -28,11 +28,11 @@ As assertiveness intensifies, the individual becomes overly dominant, often dism
 
 ### Physical Symptoms
 
-The individual may experience heightened stress or tension from constantly trying to maintain control or dominance in interactions. The pressure to assert themselves may lead to irritability, headaches, or exhaustion.
+The individual may experience heightened stress or tension from constantly trying to keep control or the upper hand in every dealing. The pressure to assert themselves may lead to irritability, headaches, or exhaustion.
 
 ### Intrusive Thoughts
 
-Persistent thoughts of needing to control situations, be heard, or get their way. The individual may struggle to listen to others, constantly focused on pushing their own agenda, believing that if they don’t assert themselves, they will be taken advantage of.
+Persistent thoughts of needing to control situations, be heard, or get their way. The individual may struggle to listen to others, constantly pressing their own case, believing that if they don’t assert themselves, they will be taken advantage of.
 
 ### Emotional Distress
 

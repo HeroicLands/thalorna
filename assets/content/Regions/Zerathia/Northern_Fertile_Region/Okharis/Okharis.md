@@ -146,8 +146,8 @@ The three great temple-cities—[[place-zarhanis|Zarhanis]], [[place-kaljekor|Ka
 
 ## Challenges
 
-- There are whispers of rising tensions between Kaljekor and Vuthraka, as trade wealth fuels Kaljekor's ambitions while Vuthraka demands more resources for defense.
-- [[being-takorozanethar|Tákoro]] must navigate these challenges while ensuring that the rural tribes, who often feel neglected, do not rebel or seek autonomy.
+- Kaljekor and Vuthraka are said to be drawing apart, as trade wealth fuels Kaljekor's ambitions while Vuthraka demands more resources for defense.
+- [[being-takorozanethar|Tákoro]] must keep the rural tribes, who often feel neglected, from rebelling or seeking autonomy.
 
 ## Central Religion
 
@@ -190,31 +190,31 @@ The kingdom grew from rain-fed country and the herds, under a compact between th
 ## See Also {#see-also}
 
 [[affiliation-kirofatrb|Kirofa Tribe]]
-: a village tribe that owes tribute to the King
+: the river tribe of the date palms and fig orchards
 
 [[affiliation-magaratrb|Magara Tribe]]
-: a village tribe that owes tribute to the King
+: the warlike horse-breeders of the plains
 
 [[affiliation-khamundatrb|Khamunda Tribe]]
-: a village tribe that owes tribute to the King
+: the clay-diggers who fire the storage jars of the temple granaries
 
 [[affiliation-dongarutrb|Dóngaru Tribe]]
-: a village tribe that owes tribute to the King
+: the forest tribe of timber and charcoal
 
 [[affiliation-talumengtrb|Tálumeng Tribe]]
-: a village tribe that owes tribute to the King
+: the cattle-herders of the open plains, largest of the village tribes
 
 [[affiliation-shokumatrb|Shókuma Tribe]]
-: a village tribe that owes tribute to the King
+: the forest and river tribe of wild honey, beeswax and spirit communion
 
 [[affiliation-ngorashatrb|Ngorasha Tribe]]
-: a village tribe that owes tribute to the King
+: the river tribe that nets and smokes fish
 
 [[affiliation-wambuchitrb|Wámbuchi Tribe]]
-: a village tribe that owes tribute to the King
+: the farmers of barley and sorghum on the plains
 
 [[affiliation-yeshirotrb|Yéshiro Tribe]]
-: a village tribe that owes tribute to the King
+: the forest tribe that tans hides with acacia bark
 
 [[affiliation-zhikandetrb|Zhíkande Tribe]]
-: a village tribe that owes tribute to the King
+: the river tribe of flax and linen

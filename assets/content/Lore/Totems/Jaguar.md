@@ -14,7 +14,7 @@ Stealthy and powerful, jaguars are solitary hunters that rely on their strength 
 
 ## Human Personality
 
-A Jaguar person is solitary and calculating, and relies on strength and stealth to reach goals. Work is done efficiently and usually alone.
+A Jaguar person is solitary and calculating, and relies on strength and stealth to reach goals: they wait unseen for the right moment, then act, usually alone, in one sudden burst.
 
 Physical
 : Muscular and agile; quiet but powerful movements.
