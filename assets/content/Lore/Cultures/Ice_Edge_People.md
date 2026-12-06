@@ -57,6 +57,8 @@ data:
     - name: "kipirit"
       definition: "Those Who Give Way: the coast's name for the older people of the eastern tundra."
     - {name: "mapirit", definition: "The East People: the kin who have gone east along the ice."}
+    - {name: "akluqun"}
+    - {name: "tayuqun"}
   appearanceProfile:
     frame: {medium: 4, heavy: 5, massive: 1}
     eye_color: {dark_brown: 7, brown: 3}

@@ -58,6 +58,14 @@ data:
       definition: "A dream; what the soul wants, and asks for while the body sleeps."
     - name: "ohsterio"
       definition: "Corn soup; the pot that is always on a longhouse fire, for anyone who comes in."
+    - {name: "kiontsa ohnerakwa"}
+    - {name: "ostakahen"}
+    - {name: "tsiotsi okwaria"}
+    - name: "otsiskwen ostaka"
+      definition: "The Cold Pot: the great council's sentence on a nation that will neither keep an agreement nor sweeten its breach. Until the nation sweetens, the council sends it no sugar at the Sap Feast, receives none of its runners and feeds none of its speakers at the Kettle."
+    - {name: "tiatorenhsa"}
+    - name: "tsiakwen"
+      definition: "A Face: one of the shapeless powers of the deep woods that wander through the villages unseen, bringing sickness, bad luck and quarrels and able to take them away; also the mask a healer carves from a living maple to speak to them."
   appearanceProfile:
     frame: {light: 3, medium: 6, heavy: 1}
     eye_color: {dark_brown: 6, brown: 4}

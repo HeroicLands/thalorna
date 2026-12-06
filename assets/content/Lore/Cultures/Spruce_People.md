@@ -14,6 +14,8 @@ data:
       definition: "A shaking lodge: the narrow lodge of poles in which a lodge-shaker speaks with the spirits, and which sways while they answer."
     - name: "mohkisk"
       definition: "The starving spirit: the cold that takes hold of a person in famine and makes them hunger for human flesh."
+    - name: "ostinak"
+      definition: "The Givers: the animals, each a person with its own country, kin and mind, who give themselves to a hunter who deserves them."
   appearanceProfile:
     frame: {light: 4, medium: 5, heavy: 1}
     eye_color: {dark_brown: 5, brown: 4, amber: 1}

@@ -56,6 +56,9 @@ data:
     - name: "kowiqash"
       definition: "Acorn people: the coast's word for the people of the oak valleys, not always kindly meant."
     - {name: "tulishash", definition: "Oak people: the valley people's own name for themselves."}
+    - {name: "tiyup tahai"}
+    - name: "tiyup pilikin"
+      definition: "The Sky's Count, the faith of the Shell-Bead People: the sky keeps count of every day it lends, the world runs on credit, and the debt falls due."
   appearanceProfile:
     frame: {light: 2, medium: 5, heavy: 3}
     eye_color: {dark_brown: 5, brown: 5}
