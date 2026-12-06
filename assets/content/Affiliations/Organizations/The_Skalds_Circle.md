@@ -121,13 +121,18 @@ The Hirvskaldar at the five courts are known by the sagas they compose more than
 
 ## The Circle Now {#present}
 
-The Circle's third principle, the truth of the recital, is the one that costs, and three matters test it now. A skald has been killed at the hall of a powerful jarl after his recitation embarrassed his host; the Circle is composing his memorial saga, and the jarl is preparing to demand that it be softened. Two skalds recite incompatible versions of a recent battle, each with first-hand authority and an employer who gains from his version, and the next Skaldating must decide between them. A claimant to a contested throne has produced genealogies that the standing record contradicts, and the Logskaldar have been summoned.
+The Circle's third principle, the truth of the recital, is the one that costs, and three matters test it now. A skald has been killed at the hall of a powerful jarl after his recitation embarrassed his host. The Circle is composing his memorial saga, which by tradition names the jarl in terms that follow his line for generations; the jarl is preparing to demand that it be softened, and the Circle's answer sets what the institution is willing to enforce.
 
-A fourth matter is inside the craft. A master has trained a girl in secret without acknowledging her, against standing protocol, and her geldra is first-rate.
+Two skalds recite incompatible versions of a recent battle, each with first-hand authority and an employer who gains from his version. The next Skaldating must decide between them, and its decision settles which version enters the standing repertoire and which jarl's reputation survives the generation.
 
-## Disputes a Skald May Carry
+A claimant to a contested throne has produced genealogies tracing his line to a royal ancestor seven generations back, and the standing record disagrees. The discrepancy is large enough to matter and small enough to pass for a memorial error. The Logskaldar have been summoned, and their finding decides the succession.
 
-- **The Disputed Saga.** Two skalds recite incompatible versions of a recent battle, both with first-hand authority and both with employers who gain from the version recited. The next Skaldating must resolve the dispute. Its resolution decides which version enters the standing repertoire, and which jarl's reputation survives the generation.
-- **The Killed Skald.** A skald has been killed at the hall of a powerful jarl after his recitation embarrassed his host. The Circle convenes to compose his memorial saga, and by tradition the saga names the jarl in terms that follow his line for generations. The jarl is preparing to demand that the saga be softened, and the Circle's answer will define what the institution is willing to enforce.
-- **The Lost Lineage.** A claimant to a contested throne produces genealogies tracing his line to a royal ancestor seven generations back. The skalds' standing record disagrees. The discrepancy is large enough to matter and small enough to pass for a memorial error. The Logskaldar are summoned, and their finding decides the succession.
-- **The Hidden Apprentice.** A girl has trained in secret under a master who has never acknowledged her publicly. Female skalds are permitted in principle and rare in practice, and the master has broken standing protocol. Her geldra, when she presents it, is first-rate. The Circle must choose between recognizing her, which condones the master's breach, and refusing her, which loses a talent the craft cannot easily replace.
+:::secret {title="The Hidden Apprentice"}
+A master has trained a girl in secret and never acknowledged her, against standing protocol. Female skalds are permitted in principle and rare in practice. Her geldra, when she presents it at the Skaldating, is first-rate, and the Circle must choose between recognizing her, which condones the master's breach, and refusing her, which loses a talent the craft cannot easily replace.
+:::
+
+## Disputes a Skald May Carry {#hooks}
+
+- **The Killed Skald.** The jarl looks for anyone who can persuade the composing skalds to soften the memorial saga, and the Circle looks for witnesses to the killing.
+- **The Disputed Saga.** Each skald's employer wants witnesses to the battle who will support his skald's version before the Skaldating sits.
+- **The Lost Lineage.** The claimant's rivals want proof that his genealogy is invented before the Logskaldar give their finding, and the claimant wants proof that the standing record erred.
