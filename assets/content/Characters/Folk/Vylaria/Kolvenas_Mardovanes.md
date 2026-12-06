@@ -55,7 +55,7 @@ The court has expected a man to be named before. The old Orzas was himself adopt
 
 ## Background
 
-**The second son.** He was raised for the Seldan while his brother was raised for the grain. He studied law at the University under the best _marendoi_ (masters) his father could buy, spoke his first oration at twenty-two and was the youngest _vornos_ (magistrate of the courts) of his year. The old houses, who would not sit at his father's table, came to his court because his judgments held on appeal.
+**The second son.** He was raised for the Seldan while his brother was raised for the grain. He studied law at the University under the best marendoi (masters) his father could buy, spoke his first oration at twenty-two and was the youngest _vornos_ (magistrate of the courts) of his year. The old houses, who would not sit at his father's table, came to his court because his judgments held on appeal.
 
 **The magistrate and the governor.** He was _tavos_ ten years ago, the year of [[lore-commissioncmp|the Commission Compromise]], and he presided over the sitting of the Seldan that voted it, leaving the purchased commissions untouched after the Taruzelian war. He governed Hilen for three years after his year, from [[place-aravantia|Aravantara]], and came home with a reputation for clean accounts, which very few governors bring home. He knows the master of [[affiliation-ganothandis|House Ganothandis]] from those years, and the Hilen houses speak of him as their own.
 

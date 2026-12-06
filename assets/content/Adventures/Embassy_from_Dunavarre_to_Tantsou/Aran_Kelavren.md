@@ -384,7 +384,7 @@ Aran Kélavren is a 52-year-old man of 6'0" and medium build, with fair, clear s
 
 Aran Kélavren leads the embassy from [[place-dunavarre|Dúnavarre]] to the [[affiliation-tantsouempr|Empire of Tantsou]], holding its commission and making its decisions. The mission seeks direct relations with the eastern court, independent of Vilérian mediation.
 
-**Background.** A _marendos_ (master) of [[affiliation-ordoarcanis|the Order]] and a noble of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]], an experienced diplomat and a trusted adviser of the [[affiliation-dunavarsynod|Dúnavarre Synod]]. As the kingdom's custom requires, the Ambassador is a mage.
+**Background.** A marendos (master) of [[affiliation-ordoarcanis|the Order]] and a noble of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]], an experienced diplomat and a trusted adviser of the [[affiliation-dunavarsynod|Dúnavarre Synod]]. As the kingdom's custom requires, the Ambassador is a mage.
 
 At [[place-beravel|Péravel]], he offers the embassy’s assistance when [[being-aelithraenewyn|Áelithra Énevin]] asks for an expedition to retrieve the [[miscgear-heartofdhirikri|Heart of Dirikri]]. He needs his agents alive and the mission intact; a precise report can give him grounds to reconsider an imprudent promise.
 

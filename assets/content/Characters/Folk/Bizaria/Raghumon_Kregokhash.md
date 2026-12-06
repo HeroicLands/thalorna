@@ -42,4 +42,4 @@ Raghumon Kregokhash is a 58-year-old man who stands 6'2" tall with a heavy build
 
 # Dossier {#dossier}
 
-Raghumon Kregokhash is a conservative _marendos_ (master) of the [[affiliation-fisera|Fisera]] fellowship of [[affiliation-ordoarcanis|The Order]] (the Thordimalon), allied with the conservatives of the chapterhouse. [[being-dkhhrnbsrn|Dókhehran Fefes]] publicly discredited his theoretical work on the stability of ancient magical foundations, and he has spent the years since cultivating allies within the leadership of [[affiliation-panepistmm|The Academy]] against her.
+Raghumon Kregokhash is a conservative marendos (master) of the [[affiliation-fisera|Fisera]] fellowship of [[affiliation-ordoarcanis|The Order]] (the Thordimalon), allied with the conservatives of the chapterhouse. [[being-dkhhrnbsrn|Dókhehran Fefes]] publicly discredited his theoretical work on the stability of ancient magical foundations, and he has spent the years since cultivating allies within the leadership of [[affiliation-panepistmm|The Academy]] against her.

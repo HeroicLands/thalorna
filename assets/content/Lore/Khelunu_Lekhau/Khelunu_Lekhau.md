@@ -17,7 +17,7 @@ The Khelunu Lekhau—the **Eight Powers**—is the arcane philosophy of
 the [[affiliation-empireakhlth|Empire of Au'Khelathu]], which the [[lore-khelathiclt|Khelathi]] hold to be the oldest continuously taught account of
 magical practice in the known world. It holds that the arcane divides into eight _domains_, each a
 region of the cosmic order over which a correctly known name has authority. Its practitioners are the
-_lekhau_, those who hold sacred power; the title of every high priest in the empire—Thaz'Lekhau, "Great of Sacred Power"—names the greatest of them.
+lekhau, those who hold sacred power; the title of every high priest in the empire—Thaz'Lekhau, "Great of Sacred Power"—names the greatest of them.
 
 It predates the [[affiliation-zemorhodhis|Zemor Hodhis]] by some thousands of years, and it is not a variant of
 it. The two traditions are not rival schools within one framework. They are two complete and
@@ -42,7 +42,7 @@ the power it gives is licensed by temple authority, not held by a separate class
 
 _The two partitions cut across one another._ There is no table of equivalences and there cannot be
 one, because neither set of lines is a subdivision of the other. A working in the [[place-zulaten|Zulaten]] draws on what a
-_Marendos_ (master) would have to call Spirit and Earth at once; a working of the River spans his Water and his
+Marendos (master) would have to call Spirit and Earth at once; a working of the River spans his Water and his
 Earth. This is the practical reason the traditions cannot see each other. An Arcane Order observer watching a
 lekhau does not see foreign magic—he sees _impure_ magic, several **rheza** (currents) braided into a single
 coherent act, which by his own doctrine should not be castable at all. And it works in front of him.

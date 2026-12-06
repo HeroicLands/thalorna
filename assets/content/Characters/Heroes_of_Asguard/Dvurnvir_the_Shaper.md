@@ -398,7 +398,7 @@ Dvurnvir's understanding of the Dreadspawn is unparalleled; he can predict their
 
 ### Enemies
 
-The [[affiliation-ordoarcanis|Thordimalon]]—The Arcane Order views Dvurnvir's unsanctioned manipulation of magical creatures as a serious threat and has dispatched _sekeroi_ (inquirers) to investigate his activities.
+The [[affiliation-ordoarcanis|Thordimalon]]—The Arcane Order views Dvurnvir's unsanctioned manipulation of magical creatures as a serious threat and has dispatched sekeroi (inquirers) to investigate his activities.
 
 [The Dreadspawn Hunters]{.name data-type="affiliation"}—A vigilante group dedicated to destroying all Dreadspawn, who view Dvurnvir as a dangerous madman whose work creates more monsters for the world to suffer.
 
@@ -411,4 +411,4 @@ The Guardian's Awakening
 : The Forsaken Guardian has begun displaying independent thought and emotions. Dvurnvir must decide whether this is a breakthrough or a catastrophe.
 
 The Arcane Order's Ultimatum
-: _Sekeroi_ have arrived with an ultimatum: submit to the Arcane Order's authority or be destroyed. Dvurnvir must choose between his independence and his survival, or find a third option.
+: Sekeroi have arrived with an ultimatum: submit to the Arcane Order's authority or be destroyed. Dvurnvir must choose between his independence and his survival, or find a third option.

@@ -461,7 +461,7 @@ Fodios was born to a learned merchant family within the [[affiliation-byzarianlg
 
 ### The Breaking Point
 
-At nineteen, Fodios experienced a revelation that would shape the remainder of his life. While assisting _Marendos_ (master) Zevidin in the preparation of a healing ritual for a dying child in [[place-chrysamar|Krisamar]], he found the formal approach failing—the mathematics were correct, the incantations perfect, the ritual geometry flawless—yet the child's wound would not close. In desperation, Fodios abandoned the script, instead placing his hands directly on the child's injury and allowing his own vital force to flow into the wound through pure will and intuition rather than learned formula. The child lived. Zevidin was appalled, declaring Fodios' actions to constitute dangerous, uncontrolled sorcery rather than legitimate academic thaumaturgy—a violation of the very principles that the Epistémion (the Academy of Knowledge) exists to preserve and regulate. Their relationship ended bitterly, with his former master declaring him a disgrace to magical tradition and demanding that Fodios be censured by the chapterhouse council.
+At nineteen, Fodios experienced a revelation that would shape the remainder of his life. While assisting Marendos (master) Zevidin in the preparation of a healing ritual for a dying child in [[place-chrysamar|Krisamar]], he found the formal approach failing—the mathematics were correct, the incantations perfect, the ritual geometry flawless—yet the child's wound would not close. In desperation, Fodios abandoned the script, instead placing his hands directly on the child's injury and allowing his own vital force to flow into the wound through pure will and intuition rather than learned formula. The child lived. Zevidin was appalled, declaring Fodios' actions to constitute dangerous, uncontrolled sorcery rather than legitimate academic thaumaturgy—a violation of the very principles that the Epistémion (the Academy of Knowledge) exists to preserve and regulate. Their relationship ended bitterly, with his former master declaring him a disgrace to magical tradition and demanding that Fodios be censured by the chapterhouse council.
 
 ### The Path Unorthodox
 
@@ -477,7 +477,7 @@ Now forty-one, Fodios has achieved quiet renown in the hill villages as a healer
 
 Fodios is contemplative and patient, speaking seldom but with great consideration when he does. He possesses a dry, understated humor that emerges in quiet moments with those he trusts, and his green eyes betray sharp intelligence beneath their dreamy surface. He is thoroughly non-dogmatic, viewing rigid adherence to any single system—magical, philosophical, or practical—with gentle skepticism. This open-mindedness makes him seem almost naive to conventional practitioners, yet it also grants him a kind of wisdom that formal training cannot provide. He is humble about his accomplishments, never claiming mastery, always remaining aware of the vastness of what he does not know.
 
-Under the calm exterior runs a current of deep frustration—frustration with the Epistémion's inflexibility and the Order's rigid orthodoxy, with the suffering he cannot heal despite his power, with the chasm between his capabilities and his understanding of his own nature. He carries a peculiar guilt for each person he fails to save, as though it reflects some personal insufficiency rather than the limitations of mortality itself. More deeply, he harbors unresolved resentment toward _Marendos_ Zevidin, whose rejection shaped his exile from formal magical society—a rejection he has spent two decades both escaping and simultaneously seeking to vindicate.
+Under the calm exterior runs a current of deep frustration—frustration with the Epistémion's inflexibility and the Order's rigid orthodoxy, with the suffering he cannot heal despite his power, with the chasm between his capabilities and his understanding of his own nature. He carries a peculiar guilt for each person he fails to save, as though it reflects some personal insufficiency rather than the limitations of mortality itself. More deeply, he harbors unresolved resentment toward Marendos Zevidin, whose rejection shaped his exile from formal magical society—a rejection he has spent two decades both escaping and simultaneously seeking to vindicate.
 
 ### Motivation
 
@@ -532,7 +532,7 @@ The Village Elder [Thovrin]{.name data-type="being/npc"}
 
 ### Enemies
 
-_Marendos_ Zevidin of the Hidalis Zulen (fellowship)
+Marendos Zevidin of the Hidalis Zulen (fellowship)
 : His former teacher remains Fodios' most bitter opponent, viewing his break with orthodoxy as a personal betrayal and a corruption of magical tradition. Zevidin holds significant influence within the Epistémion's chapterhouse and has repeatedly argued to the council that Fodios should be formally expelled and reported to the Thordimalon for practicing uncontrolled, unregistered sorcery. Their enmity, once a matter of doctrine, is now deeply personal—Zevidin sees in Fodios a living refutation of everything he believes about the necessity of formal discipline, and Fodios sees in Zevidin the rigidity of the orders that he fled.
 
 [[affiliation-sekran|The Arcane Inquisition]] (the Sekran)
@@ -544,7 +544,7 @@ Rival Healer [Kalesara of Karvashion]{.name data-type="being/npc"}
 ### Affiliations
 
 Epistémion Chapterhouse (Bizarian League)
-: Nominal membership, though increasingly contentious and conditional on his continued discretion. His status within the organization is precarious and likely to collapse if _Marendos_ Zevidin or _Sekeros_ (inquirer) Ghesáz gain the upper hand within the local council, or if his work becomes widely known outside remote villages.
+: Nominal membership, though increasingly contentious and conditional on his continued discretion. His status within the organization is precarious and likely to collapse if Marendos Zevidin or Sekeros (inquirer) Ghesáz gain the upper hand within the local council, or if his work becomes widely known outside remote villages.
 
 The Informal Network of Folk Healers and Independent Practitioners
 : Though not formally organized, Fodios maintains correspondence and occasional meetings with other non-traditional magic workers throughout the Bizarian League and neighboring regions—herbalists, folk healers, and hedge witches who operate outside official structures. These connections provide both practical knowledge-sharing and mutual protection against official pressure. However, this network is fragile, scattered, and increasingly viewed with suspicion by both the Epistémion and the Order.

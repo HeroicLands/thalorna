@@ -120,7 +120,7 @@ The Storm Cults recognize five working lineages, each focused on a distinct prac
 - [The Storm-Walkers]{.name data-type="affiliation"} (_Ghuzmogar_)—physical practitioners; walk into the storms to interpret them from within; specialty includes the reading of the great seasonal weather-systems. A demanding and dangerous practice.
 - [The Voice-Bearers]{.name data-type="affiliation"} (_Sehvogar_)—orators and reciters; carry the cults' standing repertoire of myth, hymn, and ritual formula; train the apprentices in textual matters.
 
-Each lineage has its own internal hierarchy: apprentice (_hamelogar_), recognized practitioner (_pevrogar_), senior elder (_ruzhogar_). Cross-lineage gatherings occur at the season-turns at the Stone of Ranaz, where the [Council of Elders]{.name data-type="affiliation/governmental"} (the assembled senior elders of all five lineages) deliberates on matters affecting the cults as a whole—most importantly, the recognition of vessels.
+Each lineage has its own internal hierarchy: apprentice (_hamelogar_), recognized practitioner (pevrogar), senior elder (ruzhogar). Cross-lineage gatherings occur at the season-turns at the Stone of Ranaz, where the [Council of Elders]{.name data-type="affiliation/governmental"} (the assembled senior elders of all five lineages) deliberates on matters affecting the cults as a whole—most importantly, the recognition of vessels.
 
 ## Notable Members
 

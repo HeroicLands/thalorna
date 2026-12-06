@@ -38,7 +38,7 @@ Teremos Zenothenos is a 45-year-old man who stands 5'6" tall and is of heavy bui
 
 # Dossier {#dossier}
 
-Teremos Zenothenos is a _marendos_ (master) of the Thordimalon and a _sekeros_ (inquirer) of [[affiliation-sekran|The Arcane Inquisition]] (the Sekran), working its investigations in the west. His field is "irregular practice": hedge-healers, cunning folk and alchemists whose remedies actually work and who learned them from somebody off the Order's register.
+Teremos Zenothenos is a marendos (master) of the Thordimalon and a sekeros (inquirer) of [[affiliation-sekran|The Arcane Inquisition]] (the Sekran), working its investigations in the west. His field is "irregular practice": hedge-healers, cunning folk and alchemists whose remedies actually work and who learned them from somebody off the Order's register.
 
 His present inquiry is in the borderlands of [[place-eilwith|Eilwìth]], where the Order's reach is thin. He goes from village to village, holds his hearings in the back rooms of inns, and asks the same questions everywhere: who treats the sick here, where did that person learn it, and from whom.
 
@@ -46,9 +46,9 @@ His permanent rooms are in [[place-orzara|Orzara]], where he leaves the copies h
 
 ## Background
 
-**The master.** Teremos rose to _marendos_ in the Order before the Sekran asked his chapter for him. He keeps his rank in the Order while he serves.
+**The master.** Teremos rose to marendos in the Order before the Sekran asked his chapter for him. He keeps his rank in the Order while he serves.
 
-**The west.** The Sekran set him to its western inquiries, where the Order keeps chapters but holds no law, and a _sekeros_ works on his standing, his reputation and his hired help.
+**The west.** The Sekran set him to its western inquiries, where the Order keeps chapters but holds no law, and a sekeros works on his standing, his reputation and his hired help.
 
 **The healer.** In the Eilwìth borderlands he has heard, more than once, of a traveling healer and scholar who sells remedies in the less-settled villages and knows more than a hedge-healer should.
 
@@ -74,8 +74,8 @@ Outside the Empire he has no law to stand on, only his standing and the coin he 
 
 ### Affiliations
 
-- **[[affiliation-sekran|The Arcane Inquisition]]**: a _sekeros_, holding the commission, assigned to the western investigations.
-- **[[affiliation-ordoarcanis|Thordimalon]]**: a _marendos_, with a vote in his chapter's council.
+- **[[affiliation-sekran|The Arcane Inquisition]]**: a sekeros, holding the commission, assigned to the western investigations.
+- **[[affiliation-ordoarcanis|Thordimalon]]**: a marendos, with a vote in his chapter's council.
 
 ## Plot Hooks
 
@@ -89,7 +89,7 @@ Outside the Empire he has no law to stand on, only his standing and the coin he 
 :::secret {title="The healer called Thalos Graymoor"}
 The healer is [[being-alfrdbrnwl|Wilred Barnwell]], a lapsed adept of the Epistémion who left the Order and lives as Thalos Greimoor, out of [[place-kingsholow|Kingshollow]]. Teremos does not know his name. A villager has described the healer to him in passing detail, and he is matching the description against the Epistémion's old records of students who left. He is asking the right questions.
 
-Wilred has a network of contacts and will hear of the inquiry. He can disappear, make an alibi, or offer Teremos something a _marendos_ cannot refuse. He also has a friend inside the Epistémion's chapterhouse at [[place-dunavarre|Dúnavarre]] who sends him copies of restricted texts, and if Teremos's request for the records passes through that chapterhouse, the friend sees it first.
+Wilred has a network of contacts and will hear of the inquiry. He can disappear, make an alibi, or offer Teremos something a marendos cannot refuse. He also has a friend inside the Epistémion's chapterhouse at [[place-dunavarre|Dúnavarre]] who sends him copies of restricted texts, and if Teremos's request for the records passes through that chapterhouse, the friend sees it first.
 
 **Hook: the letter.** The party carrying the third hook's letter is met on the road by a stranger who offers them twice Teremos's fee to let him read it.
 :::

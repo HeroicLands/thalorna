@@ -34,19 +34,19 @@ data:
 
 # Appearance {#appearance}
 
-Tholmarar Orthemandis is a 54-year-old woman who stands 5'9" tall and is of medium build. She has light skin, browned by the sun, black hair worn in a severe knot, and amber eyes. She wears the dark robe of a _marendos_ (master) of the [[affiliation-ordoarcanis|Thordimalon]] without ornament, and she sits very still while others talk. Her voice is low and precise.
+Tholmarar Orthemandis is a 54-year-old woman who stands 5'9" tall and is of medium build. She has light skin, browned by the sun, black hair worn in a severe knot, and amber eyes. She wears the dark robe of a marendos (master) of the [[affiliation-ordoarcanis|Thordimalon]] without ornament, and she sits very still while others talk. Her voice is low and precise.
 
 # Dossier {#dossier}
 
-Tholmarar Orthemandis is a _marendos_ of the Thordimalon in the Zulen (fellowship) [[affiliation-fisera|Fisera]], the fellowship of earth and substance, and she chairs its examination board, which decides which aspirants are ready to take the oath. Her influence in the [[affiliation-panepistmm|Epistémion]] has grown steadily, and the examination board is the seat from which she uses it.
+Tholmarar Orthemandis is a marendos of the Thordimalon in the Zulen (fellowship) [[affiliation-fisera|Fisera]], the fellowship of earth and substance, and she chairs its examination board, which decides which aspirants are ready to take the oath. Her influence in the [[affiliation-panepistmm|Epistémion]] has grown steadily, and the examination board is the seat from which she uses it.
 
-Thirteen years ago [[being-azatodmzns|Azato Damzanis]], a fellow _marendos_ of the Fisera, took apart her theoretical framework on mineral essences in a published response. She has not forgiven him. She has begun careful inquiries into his methods, through the channels her office gives her.
+Thirteen years ago [[being-azatodmzns|Azato Damzanis]], a fellow marendos of the Fisera, took apart her theoretical framework on mineral essences in a published response. She has not forgiven him. She has begun careful inquiries into his methods, through the channels her office gives her.
 
 She keeps rooms at the [[place-aulpnpstmm|Court of the Academy]], the Ombalon in [[place-arvon|Inner City]], where she is available when the senior scholars need an account of the Fisera's examinations or a judgment on a disputed mineral specimen. The board's teaching and examinations remain outside the Inner Wall in the [[place-scholarsdstr|Scholars' District]]. Residence at the court gives her access to requests from great houses; it gives her no place on the Order's governing Verdan.
 
 ## Background
 
-**The fellowship.** Tholmarar trained in the Fisera and rose to _marendos_ on the strength of her theory of mineral essences.
+**The fellowship.** Tholmarar trained in the Fisera and rose to marendos on the strength of her theory of mineral essences.
 
 **The response.** Azato's published response dismantled the framework point by point. It was read across the Order.
 
@@ -74,11 +74,11 @@ Her grudge is known, so anything she brings against Azato is read as a grudge fi
 
 ### Enemies
 
-- [[being-azatodmzns|Azato Damzanis]]: The _marendos_ who demolished her framework in print. She is watching his work, and he knows she is.
+- [[being-azatodmzns|Azato Damzanis]]: The marendos who demolished her framework in print. She is watching his work, and he knows she is.
 
 ### Affiliations
 
-- **[[affiliation-ordoarcanis|Thordimalon]]**: a _marendos_, with a vote in her chapter's council.
+- **[[affiliation-ordoarcanis|Thordimalon]]**: a marendos, with a vote in her chapter's council.
 - **[[affiliation-fisera|Fisera]]**: chair of the fellowship's examination board, the Warden of the Threshold, the last check before an aspirant's oath.
 
 ## Plot Hooks

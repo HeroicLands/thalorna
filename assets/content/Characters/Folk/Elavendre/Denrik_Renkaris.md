@@ -95,9 +95,9 @@ He holds the working and every walker in it. He can bind a foot to the ground, w
 
 His clerk, who packed lead pegs plated in silver to confuse a rescuer, and Parkel Darel both walk the circuit now. The guide [[being-alenaalvrn|Alena Alverin]] has told him what she thinks of him every dusk for a season.
 
-**Hook: the ring of birch.** A party that follows the silver wire finds the _marendos_ in the middle of the ring, asking whether they will take his place.
+**Hook: the ring of birch.** A party that follows the silver wire finds the marendos in the middle of the ring, asking whether they will take his place.
 
-**Hook: the chest.** The _marendos_'s chest holds a decade of licensed survey: lintels, a spring-cup, a harp-key of white birch, each tagged with a place and a date. He bargains for his life with what he knows of where each came from.
+**Hook: the chest.** The marendos's chest holds a decade of licensed survey: lintels, a spring-cup, a harp-key of white birch, each tagged with a place and a date. He bargains for his life with what he knows of where each came from.
 :::
 
 :::secret {title="The letter"}

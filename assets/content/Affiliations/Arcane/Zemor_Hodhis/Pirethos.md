@@ -114,7 +114,7 @@ The sympathy with Rhezin Neumenos is darker and more intense. Both schools are w
 
 The **Zulen Pirethos**—the Fellowship of Fire—is among the most politically influential of the six Zulethalar. Its members are aggressive, ambitious, and well-represented in the Sekran, which gives the fellowship disproportionate institutional power. When the Order needs to _do_ something—suppress a renegade, respond to a crisis, project force—it is often a Pirethos mage who leads the effort.
 
-The fellowship's internal culture prizes decisiveness and personal power. Advancement within the Zulen is competitive, and the informal hierarchy among Fire mages is as much about demonstrated capability as formal rank. A young _therman_ (adept) who has distinguished themselves in a Sekran operation may command more respect within the fellowship than a politically appointed _marendos_ (master) who has spent their career in an archive.
+The fellowship's internal culture prizes decisiveness and personal power. Advancement within the Zulen is competitive, and the informal hierarchy among Fire mages is as much about demonstrated capability as formal rank. A young _therman_ (adept) who has distinguished themselves in a Sekran operation may command more respect within the fellowship than a politically appointed marendos (master) who has spent their career in an archive.
 
 This meritocratic streak makes the Zulen Pirethos simultaneously one of the most dynamic and most unstable of the fellowships. Internal feuds are frequent and occasionally spectacular. The fellowship produces more than its share of Order leaders—and more than its share of disciplinary cases.
 

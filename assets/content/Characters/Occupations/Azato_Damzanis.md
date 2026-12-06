@@ -409,7 +409,7 @@ At forty-nine, Azato Damzanis is a sparse, scholarly figure, a little over five 
 
 # Dossier {#dossier}
 
-Azato Damzanis is the alchemist of the [[affiliation-ordoarcanis|Thordimalon]] at [[place-tyrellan|Tirellan]], a _marendos_ (master) of the Zulen (fellowship) [[affiliation-fisera|Fisera]], the fellowship of earth and substance, and the city's best-known scholar. He is the son of the [Damzanis]{.name data-type="affiliation/lineage"}, a merchant house that holds a seat on the town council below the three _kurthoi_ (senators) who govern it, and his family's standing gave him the [[affiliation-panepistmm|Epistémion]] but no share of real power.
+Azato Damzanis is the alchemist of the [[affiliation-ordoarcanis|Thordimalon]] at [[place-tyrellan|Tirellan]], a marendos (master) of the Zulen (fellowship) [[affiliation-fisera|Fisera]], the fellowship of earth and substance, and the city's best-known scholar. He is the son of the [Damzanis]{.name data-type="affiliation/lineage"}, a merchant house that holds a seat on the town council below the three _kurthoi_ (senators) who govern it, and his family's standing gave him the [[affiliation-panepistmm|Epistémion]] but no share of real power.
 
 His reputation rests on mineral transmutation that borders on the uncanny, and on a knowledge of herbs and of embalming that points to the question he cares about most: how living substance becomes inert matter, and whether it can be held at the boundary. He works in a laboratory on a rented estate outside the city. His talk is eloquent and commanding, and it is a performance: he feels almost nothing for other people.
 
@@ -417,11 +417,11 @@ For work that skirts what [[affiliation-sekran|The Arcane Inquisition]] (the Sek
 
 ## Background
 
-**The marked child.** Azato showed a gift for number and the study of substances young, and was marked for the Order as every gifted child in Viléria is. He rose to _marendos_ in the Fisera by his thirties, more slowly and with more quarrels than his gifts alone would explain.
+**The marked child.** Azato showed a gift for number and the study of substances young, and was marked for the Order as every gifted child in Viléria is. He rose to marendos in the Fisera by his thirties, more slowly and with more quarrels than his gifts alone would explain.
 
-**The partner.** He worked for a time with the _marendos_ [[being-hiltheristho|Hiltheris Tholmaris]] on a project neither of them entered in the Order's records. The partnership ended when he published a demolition of her theories as "fundamentally confused about the nature of mineral essence". She died soon after, about sixteen years ago, in circumstances never fully cleared, and the Sekran's inquiry touched him at its edge. He moved his laboratory to the rented estate and took the second name soon after.
+**The partner.** He worked for a time with the marendos [[being-hiltheristho|Hiltheris Tholmaris]] on a project neither of them entered in the Order's records. The partnership ended when he published a demolition of her theories as "fundamentally confused about the nature of mineral essence". She died soon after, about sixteen years ago, in circumstances never fully cleared, and the Sekran's inquiry touched him at its edge. He moved his laboratory to the rented estate and took the second name soon after.
 
-**The response.** Thirteen years ago he took apart the framework of another _marendos_ of the Fisera, [[being-tholmararort|Tholmarar Orthemandis]], in a published response read across the Order. She now chairs the fellowship's examination board.
+**The response.** Thirteen years ago he took apart the framework of another marendos of the Fisera, [[being-tholmararort|Tholmarar Orthemandis]], in a published response read across the Order. She now chairs the fellowship's examination board.
 
 **The river.** A trading venture by river and coast, to buy crystal specimens ten years ago, made him a competent pilot, an odd skill for an alchemist of the inland valleys.
 
@@ -447,8 +447,8 @@ He has no friends, his apprentices resent his exacting coldness, and his name is
 
 ### Enemies
 
-- [[being-tholmararort|Tholmarar Orthemandis]]: The _marendos_ whose framework he took apart in print, who chairs the Fisera's examination board and is making careful inquiries into his methods.
-- [[being-ronethoszurm|Ronethos Zurmelates]]: A _sekeros_ (inquirer) of the Sekran following thefts from the Epistémion's mineral stores and new compounds on the black market, whose path keeps crossing his.
+- [[being-tholmararort|Tholmarar Orthemandis]]: The marendos whose framework he took apart in print, who chairs the Fisera's examination board and is making careful inquiries into his methods.
+- [[being-ronethoszurm|Ronethos Zurmelates]]: A sekeros (inquirer) of the Sekran following thefts from the Epistémion's mineral stores and new compounds on the black market, whose path keeps crossing his.
 
 ### Others
 
@@ -458,7 +458,7 @@ He has no friends, his apprentices resent his exacting coldness, and his name is
 
 ### Affiliations
 
-- **[[affiliation-ordoarcanis|Thordimalon]]**: a _marendos_, with a vote in his chapter's council.
+- **[[affiliation-ordoarcanis|Thordimalon]]**: a marendos, with a vote in his chapter's council.
 - **[[affiliation-fisera|Fisera]]**: a Master of the Art, with authority over the fellowship's junior alchemists and apprentices at Tirellan.
 - **[[affiliation-vylarinmpr|Vilérian Empire]]**: a _gulmen_ of the propertied order, by his family's standing.
 - **[[affiliation-marendas|Faith of Marendas]]**: one of the lay faithful.

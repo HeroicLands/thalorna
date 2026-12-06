@@ -102,7 +102,7 @@ Rhezin Zefaris stands directly opposite Rhezin Sideris on the Thizaron (the Seal
 
 The rivalry between the two Zulethalar is less fiery than the [[affiliation-pirethos|Pirethos]]-[[affiliation-hidalis|Hidalis]] antagonism but more philosophically bitter. Sideris practitioners view Air mages as unreliable, evasive, and dangerously comfortable with ambiguity. Zefaris practitioners view Metal mages as rigid, unimaginative, and so committed to their categories that they cannot see what does not fit. The disagreement is a dispute about the nature of reality: whether the world is structured and the mage's task is to discover its order, or whether structure is a story people tell themselves about a world more fluid and uncertain.
 
-In chapter politics, the two fellowships rarely clash directly—their domains of interest seldom overlap. But when they do engage, the arguments are memorable. A Sideris _marendos_ (master) proposing new regulations and a Zefaris _marendos_ questioning whether the categories being regulated even exist can produce debates that last for years.
+In chapter politics, the two fellowships rarely clash directly—their domains of interest seldom overlap. But when they do engage, the arguments are memorable. A Sideris marendos (master) proposing new regulations and a Zefaris marendos questioning whether the categories being regulated even exist can produce debates that last for years.
 
 ## Adjacencies
 

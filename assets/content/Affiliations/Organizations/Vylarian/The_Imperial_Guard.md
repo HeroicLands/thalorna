@@ -105,7 +105,7 @@ The court factions
 
 ## Identifying Marks
 
-A guardsman in full harness is unmistakable, and meant to be. The guard wears armor far richer than any line legion's, burnished and gilded and worked with the imperial _orkaima_, and it is meant to be seen on the walls and at the palace gates as a standing display of the throne's wealth and reach. Their standards and liveries set them visibly apart from the field army.
+A guardsman in full harness is unmistakable, and meant to be. The guard wears armor far richer than any line legion's, burnished and gilded and worked with the imperial orkaima, and it is meant to be seen on the walls and at the palace gates as a standing display of the throne's wealth and reach. Their standards and liveries set them visibly apart from the field army.
 
 The captaincy of the permanent palace detail is among the most trusted postings in the empire. Its holder shares with the Imperial _Tarkelos_ (treasury officer) and the _holrozimos_ (chief auditor) of [[affiliation-tarmex|the Tarmeks]] the securing of the imperial strongroom.
 

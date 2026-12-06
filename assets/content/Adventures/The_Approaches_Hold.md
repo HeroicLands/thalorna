@@ -117,7 +117,7 @@ The stakes are what the Council tells the island and the quay, whether the door 
 : The spring-stone of her village, [[place-narivothei|Narivothei]], has gone white and its spring runs muddy, and she wants the Council to answer the petition her Elder sent.
 
 The bodies
-: The Wardens, whose pilots are chosen from those the current-stones answer; the House of Factors and its three families; [[affiliation-lineagekuethori|The Lineage Kuethori]], who hold the Gap; [[affiliation-lineageavoluthei|The Lineage Avoluthei]], who hold the gate; [[affiliation-keepershouse|The Keeper's House]], the custodians of dark works at Kuomethei; and _Marendos_ (master) [Velaro Thessan]{.name data-type="being/npc"}, a scholar in Ilovanu's quarter whose [[miscgear-thessansdiagrams|Thessan's Diagrams]] record a failing work from nearer than any outsider has stood.
+: The Wardens, whose pilots are chosen from those the current-stones answer; the House of Factors and its three families; [[affiliation-lineagekuethori|The Lineage Kuethori]], who hold the Gap; [[affiliation-lineageavoluthei|The Lineage Avoluthei]], who hold the gate; [[affiliation-keepershouse|The Keeper's House]], the custodians of dark works at Kuomethei; and Marendos (master) [Velaro Thessan]{.name data-type="being/npc"}, a scholar in Ilovanu's quarter whose [[miscgear-thessansdiagrams|Thessan's Diagrams]] record a failing work from nearer than any outsider has stood.
 
 ## The Arcs
 

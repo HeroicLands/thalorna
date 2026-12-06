@@ -54,7 +54,7 @@ sohl: {system: {commonSkills: []}}
 
 ## Overview
 
-The Sílhari circle takes its name from the first observance of [[affiliation-tharivaan|Thári-vaan]], _sílhari_ (clear looking). Its members are Ithakan custodians, with a few Elders of the lineages among them, and they hold one position the rest of the custodianship does not: that kaan-vaar has failed. The procedures, kept exactly for eighty centuries, will not keep the works any longer, and the principles behind them must be sought, abroad if the island cannot supply them. What follows from that is the circle's whole business: read the slabs whose procedures have been lost, find the person who can read them, and, if it comes to that, let one outsider in.
+The Sílhari circle takes its name from the first observance of [[affiliation-tharivaan|Thári-vaan]], sílhari (clear looking). Its members are Ithakan custodians, with a few Elders of the lineages among them, and they hold one position the rest of the custodianship does not: that kaan-vaar has failed. The procedures, kept exactly for eighty centuries, will not keep the works any longer, and the principles behind them must be sought, abroad if the island cannot supply them. What follows from that is the circle's whole business: read the slabs whose procedures have been lost, find the person who can read them, and, if it comes to that, let one outsider in.
 
 ## Character
 

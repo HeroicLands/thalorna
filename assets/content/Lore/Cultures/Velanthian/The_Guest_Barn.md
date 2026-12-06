@@ -12,13 +12,13 @@ data: {culture: velanthclt, packFolder: velanthia}
 
 ## The Welcome
 
-A guest comes to the gate and is met there by a monk, a _bratar_, who bows from the waist with his hands folded in his sleeves. He bows to a carter, a prince's rider and a beggar to the same depth, and says _dobrogesh_, good guest, and the guest says it back and takes the welcome. A guest who says nothing is fed anyway. The monks do not ask a guest's name, his river or his business, and a guest who offers them is thanked and not questioned.
+A guest comes to the gate and is met there by a monk, a bratar, who bows from the waist with his hands folded in his sleeves. He bows to a carter, a prince's rider and a beggar to the same depth, and says dobrogesh, good guest, and the guest says it back and takes the welcome. A guest who says nothing is fed anyway. The monks do not ask a guest's name, his river or his business, and a guest who offers them is thanked and not questioned.
 
 The guest barn gives straw, a blanket in winter, bread and a bowl of porridge in the evening and another in the morning. A guest eats at the monks' long table with the laborers of the house and keeps the hours with them: he rises at the bell, is silent while the grace is said, and does not leave the table before the monks do.
 
 ## The Hour in the Yard
 
-In return a guest works an hour in the yard. He carries sacks, mends harness, splits wood, turns the threshing floor or sweeps the barn floor, whatever the yard needs that morning, under the eye of the granary-keeper, the _zhitnar_. The work is the price. A traveler in a hurry may pay the price of the hour in grain instead, and a wagon train that shelters at a house on the road leaves a measure from its load. At the [[place-frrygrnry|Ferry Granary]], on the grain road, the guest barn takes any traveler for a night against a bowl's worth of labor or its price in grain.
+In return a guest works an hour in the yard. He carries sacks, mends harness, splits wood, turns the threshing floor or sweeps the barn floor, whatever the yard needs that morning, under the eye of the granary-keeper, the zhitnar. The work is the price. A traveler in a hurry may pay the price of the hour in grain instead, and a wagon train that shelters at a house on the road leaves a measure from its load. At the [[place-frrygrnry|Ferry Granary]], on the grain road, the guest barn takes any traveler for a night against a bowl's worth of labor or its price in grain.
 
 The hour is a matter of standing as much as payment. A prince's rider who sweeps a monastery's yard has not been shamed, because the sons of the halls do it when they are sent to the houses to learn their letters, and a merchant's factor who pays in grain instead is thought of as a man in a hurry.
 

@@ -106,7 +106,7 @@ The College is the cover for the throne's own intelligence network. Lord Aimilon
 **The rival services.** Four bodies gather intelligence for Vilérian masters, and they watch one another as closely as they watch anyone abroad.
 
 - **The throne's network**, in the College, under Aimilon. It answers to the Orzas alone, and the Orzas keeps the relationship concealed.
-- **The Sekran's informants.** [[affiliation-sekran|The Arcane Inquisition]] runs its own network across western Ankaris to report unsanctioned magic. It overlaps the throne's without being part of it, and the senior _sekeroi_ and the throne's spymasters trade favors and watch one another.
+- **The Sekran's informants.** [[affiliation-sekran|The Arcane Inquisition]] runs its own network across western Ankaris to report unsanctioned magic. It overlaps the throne's without being part of it, and the senior sekeroi and the throne's spymasters trade favors and watch one another.
 - **The Order's own operatives.** The [[affiliation-ordoarcanis|Thordimalon]] keeps intelligence operatives beyond the Sekran's hunters, drawn heavily from its Fellowship of Air, and its masters read the powerful by divination. The court plants agents in the Order's administration, and the Order knows it.
 - **The Seldan's agents abroad.** [[affiliation-seldan|The Vilérian Senate]] runs its own apparatus, which plants agents inside foreign embassies and pays them with coin and the promise of a place in the Empire's diplomatic service.
 

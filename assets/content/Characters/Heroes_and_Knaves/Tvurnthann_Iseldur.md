@@ -559,7 +559,7 @@ His Own Irreconcilable Contradictions
 ### Affiliations
 
 Epistémion (the Academy of Knowledge) (Distant & Precarious)
-: Tvurnthann maintains a loose affiliation with the Epistémion, having studied there decades ago. However, his formal credentials are suspect, his current activities are at best tolerated and at worst unknown to Epistémion leadership, and his reputation as a "provincial spirit-worker" rather than a true _marendos_ (master) means he has little institutional standing. The Epistémion sees his work as ethnographic curiosity rather than legitimate arcane scholarship.
+: Tvurnthann maintains a loose affiliation with the Epistémion, having studied there decades ago. However, his formal credentials are suspect, his current activities are at best tolerated and at worst unknown to Epistémion leadership, and his reputation as a "provincial spirit-worker" rather than a true marendos (master) means he has little institutional standing. The Epistémion sees his work as ethnographic curiosity rather than legitimate arcane scholarship.
 
 Vithgard Community (Complicated & Hidden)
 : Tvurnthann is both embedded in and alienated from Thrunborg society. The community needs his shamanic gifts—his ability to divine the future, to commune with spirits, to provide counsel on matters spiritual. Yet this same need comes paired with cultural shame around his ergi status. Publicly, respectable people maintain distance from him; privately, they seek his counsel and pay for his services.

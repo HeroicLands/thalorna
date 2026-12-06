@@ -77,7 +77,7 @@ There are two working ranks above the candidacy, and two offices drawn from them
 - **Sworn Twinblade** (_zaros_)—the working knight; serves a station or rides a circuit of stations.
 - **Senior Twinblade** (_holzaros_)—elevated by chapter vote; commands a station of importance or a short circuit of stations; may take wards.
 - **Marendos of the Gate**—chapter leader; one per chapter house; presides over chapter affairs.
-- **Voice of the Twin Gate**—the order's chair; one position; chosen by the assembled _marendoi_ (masters); serves for life or until resignation.
+- **Voice of the Twin Gate**—the order's chair; one position; chosen by the assembled marendoi (masters); serves for life or until resignation.
 
 The order has chapter houses at each of the most consequential thresholds in [[place-aureldirgn|Aureldia]]: the great gates of [[place-olvestria|Ólvestra]], [[place-beravel|Péravel]], [[place-aelissium|Elissara]], [Karatos]{.name data-type="place/settlement"}, and [[place-liranel|Liranel]]; the principal treaty-borders between the [[affiliation-kingdmtrvn|Kingdom of Tarvénia]] and the [[affiliation-kngdmprvnz|Kingdom of Provénzia]], Provénzia and [[affiliation-kngdmlvndr|Élavendre]], and Élavendre and [[place-eilwith|Eilwìth]]; the more important fae-touched groves with [[affiliation-groveconcl|the Grove Council]] recognition; and a small number of historical battlefields whose threshold-status the order maintains.
 
@@ -86,7 +86,7 @@ The order has chapter houses at each of the most consequential thresholds in [[p
 Voice [[being-alzemathalu|Alzema Thaluris]]
 : current Voice of the Twin Gate; a woman in her early sixties whose distinguished career as Marendos of the Ólvestran [[place-twingate|Twin Gate]] preceded her elevation.
 
-The _marendoi_ of the major chapter houses
+The marendoi of the major chapter houses
 : each presiding over a station of substantial diplomatic importance.
 
 ## Doctrine and Practice

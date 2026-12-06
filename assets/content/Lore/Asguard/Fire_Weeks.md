@@ -17,7 +17,7 @@ The Fire-Weeks are the defining ordeal of the [[affiliation-svartbrandur|Faith o
 ## Who Keeps Them
 
 - A _Hofsmadur_ is given to a forge-hov young and labors at its bellows and its Fire-Weeks for years before any claim on the priesthood.
-- A _Gudi_ or _Gudja_ is ordained to keep a hov's rites and its Fire-Weeks outright.
+- A Gudi or Gudja is ordained to keep a hov's rites and its Fire-Weeks outright.
 - A _Hofgudi_ or _Hofgudja_ performs the Fire-Weeks, with the great blet, at a season's turning.
 - A _Hofsgudi_ keeps a named forge-hov together with its Fire-Weeks, its stores and its blet.
 

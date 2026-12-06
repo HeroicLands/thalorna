@@ -15,7 +15,7 @@ sohl: {kbcat: scribe, system: {weightBase: 0.4, valueBase: 0, qualityBase: 0, du
 
 ## Overview {#overview}
 
-Thessan's diagrams are sheets of measured drawings made by _Marendos_ (master) [Velaro Thessan]{.name data-type="being/npc"}, a scholar from beyond the island who watched a failing work of the island from nearer than any outsider has stood. The sheets mark where the work was warm and where it was cool, on which days, and by how much against the scholar's own reckoning.
+Thessan's diagrams are sheets of measured drawings made by Marendos (master) [Velaro Thessan]{.name data-type="being/npc"}, a scholar from beyond the island who watched a failing work of the island from nearer than any outsider has stood. The sheets mark where the work was warm and where it was cool, on which days, and by how much against the scholar's own reckoning.
 
 ## Who Holds It {#who-holds-it}
 

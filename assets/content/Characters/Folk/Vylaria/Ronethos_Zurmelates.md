@@ -39,7 +39,7 @@ Ronethos Zurmelates is a 58-year-old man who stands 5'10" tall and is of light b
 
 # Dossier {#dossier}
 
-Ronethos Zurmelates is a _sekeros_ (inquirer) of [[affiliation-sekran|The Arcane Inquisition]] (the Sekran), the enforcement arm of the [[affiliation-ordoarcanis|Thordimalon]], and he holds its commission: he may compel testimony, search property, seize arcane materials and detain a suspect, and he answers for every file he opens. His reputation in the Sekran is for persistence. He does not drop a file because it has gone quiet.
+Ronethos Zurmelates is a sekeros (inquirer) of [[affiliation-sekran|The Arcane Inquisition]] (the Sekran), the enforcement arm of the [[affiliation-ordoarcanis|Thordimalon]], and he holds its commission: he may compel testimony, search property, seize arcane materials and detain a suspect, and he answers for every file he opens. His reputation in the Sekran is for persistence. He does not drop a file because it has gone quiet.
 
 His present file concerns two things that may be one: minerals stolen from the stores of the [[affiliation-panepistmm|Epistémion]], and new alchemical compounds that have begun to appear in black-market channels. He has no evidence against [[being-azatodmzns|Azato Damzanis]], the alchemist of the Order at [[place-tyrellan|Tirellan]], but their paths cross more often than he likes, and he has noticed it.
 
@@ -47,7 +47,7 @@ He keeps his rooms and active files at [[place-tyrellan|Tirellan]], close enough
 
 ## Background
 
-**The Order.** Ronethos is a mage of the Thordimalon first, as every _sekeros_ is, and he keeps his rank in the Order while he serves the Sekran.
+**The Order.** Ronethos is a mage of the Thordimalon first, as every sekeros is, and he keeps his rank in the Order while he serves the Sekran.
 
 **The commission.** The Sekran does not take volunteers. A regional office asked his chapter for him, the head of the Sekran approved, and he was told. He has held the commission since, and he has a name for finishing files other men set down.
 
@@ -69,17 +69,17 @@ He holds the commission and its powers under imperial law. He has the Sekran's a
 
 ### Weaknesses
 
-He has no proof, and an inquirer who accuses a _marendos_ (master) of the Order without proof loses his commission. He works alone more than the Sekran likes.
+He has no proof, and an inquirer who accuses a marendos (master) of the Order without proof loses his commission. He works alone more than the Sekran likes.
 
 ## Social
 
 ### Others
 
-- [[being-azatodmzns|Azato Damzanis]]: A _marendos_ of the [[affiliation-fisera|Fisera]] fellowship at Tirellan, a scholar of the minerals that are going missing. Ronethos has no evidence against him and keeps meeting him anyway.
+- [[being-azatodmzns|Azato Damzanis]]: A marendos of the [[affiliation-fisera|Fisera]] fellowship at Tirellan, a scholar of the minerals that are going missing. Ronethos has no evidence against him and keeps meeting him anyway.
 
 ### Affiliations
 
-- **[[affiliation-sekran|The Arcane Inquisition]]**: a _sekeros_, holding the commission.
+- **[[affiliation-sekran|The Arcane Inquisition]]**: a sekeros, holding the commission.
 - **[[affiliation-ordoarcanis|Thordimalon]]**: a member of the Order, whose rank he keeps while he serves the Sekran.
 
 ## Plot Hooks
@@ -87,7 +87,7 @@ He has no proof, and an inquirer who accuses a _marendos_ (master) of the Order 
 1. **The compound.** Ronethos buys a sample of a new compound from a black-market dealer and wants it traced back to its maker. He hires a party to buy more, without the dealer learning who is asking.
 2. **The stores.** The Epistémion's storekeeper says the thefts are a clerk's errors. Ronethos asks a party to watch the stores for a month of nights and to write down everyone who comes in after the bell.
 3. **The hearing.** A cunning-woman whom Ronethos has summoned to a hearing has fled, and he asks a party to bring her back unharmed, because she has named a buyer he wants to hear about.
-4. **The informant.** A carter offers a party information on the black-market compounds for a price, and says the Sekran's _sekeros_ will pay double for it.
+4. **The informant.** A carter offers a party information on the black-market compounds for a price, and says the Sekran's sekeros will pay double for it.
 
 :::secret {title="The trained hand and the dormant file"}
 The Sekran's file on the death of [[being-hiltheristho|Hiltheris Tholmaris]], set down sixteen years ago, has Azato Damzanis's name in it, and its agents never lost their suspicion of him. Ronethos has not read it. If his own file brings Azato's name to a _holsekeros_, the old file can be opened again, and Ronethos becomes the man who reads both.
