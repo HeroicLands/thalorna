@@ -21,7 +21,7 @@ The Tantsou model is administrative. Lei is the energy that keeps sorted things 
 
 Other peoples divide existence into body and spirit, or the material and the divine. Leiwo divides it into sorted and unsorted.
 
-**The sorted world** is everything the Great Sorting classified: the elements, the creatures, the spirits, the laws of nature and the celestial bureaus themselves. It takes in the mortal plane and the heavens alike, because both were classified. Gods and mortals stand in one system, and the gods are simply filed at a higher level.
+**The sorted world** is everything the Great Sorting classified: the elements, the creatures, the spirits, the laws of nature and the celestial bureaus themselves. It takes in the mortal plane and the heavens alike, because both were classified. Gods and mortals stand in one system, and the gods are filed at a higher level.
 
 The Hwenlei is not a place but a condition: what exists wherever classification breaks down. It waits at the edges of every category, in the gaps between the elements, in paradox and contradiction. When a thing loses its classification—a fire that does not behave as fire, a person whose caste is in doubt, a rite performed wrongly—the Hwenlei seeps in through the gap.
 
@@ -112,7 +112,7 @@ Marriage, ritual and daily custom are all arranged to keep Lei flowing properly 
 
 **The rites of passage.** Births, marriages and deaths must each be registered with the celestial administration. A birth is classified: the child's caste confirmed, its channels read and its existence filed with the bureaus. A [[lore-marriage|marriage]] merges the spiritual accounts of two households. A death sends a soul to the Ministry of Final Account, and the rite eases its journey.
 
-The [Festival of Harmonious Lei]{.name data-type="lore/gathering"}. The greatest festival of the year, the Hou Lei Jwi, celebrates the continued success of the Great Sorting. The Emperor performs its central rite, an audit of the empire's Lei in which he and his Tanchei review the classification and declare it in good order. It is a religious observance, a state ceremony and an administrative procedure at once, and any failure or interruption in it is taken as a dire omen for the coming year.
+**The [Festival of Harmonious Lei]{.name data-type="lore/gathering"}.** The greatest festival of the year, the Hou Lei Jwi, celebrates the continued success of the Great Sorting. The Emperor performs its central rite, an audit of the empire's Lei in which he and his Tanchei review the classification and declare it in good order. It is a religious observance, a state ceremony and an administrative procedure at once, and any failure or interruption in it is taken as a dire omen for the coming year.
 
 ## See Also {#see-also}
 

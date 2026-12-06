@@ -14,7 +14,7 @@ data: {culture: khelathiclt, packFolder: regkhlaw}
 
 ## What an Estate Is
 
-The estate is a house's land and the standing of its holder. The Zabu rank descends with the house, and the estate is the ground the household lives on: a manor, the fields around it and a village attached to it. Bondsmen are bound to an estate or a temple and hold nothing of their own. A Zabet'lutu holds the same authority in her own right.
+The estate is a house's land and the standing of its holder. The Zabu rank descends with the house, and the estate is the ground the household lives on. A Zabet'lutu holds the same authority as a Legha'lutu, in her own right. Bondsmen are bound to an estate or a temple and hold nothing of their own.
 
 The title always comes before the personal name, so a party greets the ruler of an estate as Legha'lutu or Zabet'lutu and then the name: Zabet'lutu Thaminra.
 

@@ -74,7 +74,7 @@ A chancery clerk, copying a map of the western provinces for the fourth time, ru
 
 ## The Lowlands and Lyenrik
 
-The legions came west in earnest about the middle of the second century. They took the lowlands of [[place-tarvenirgn|Tarvénia]] and the southern coast, and held [[place-leonrik|Lyenrik]] as an occupied march with walled towns and a chain of watchtowers to give warning of risings. [[place-asturath|Asturath]] they never took. Four expeditions went into its mountains, and the worst of them, in the reign of the Orzas [Zoranthos]{.name data-type="being/npc"}, was lost in the mountains. After that the Empire held the lowland approaches and left the mountains alone.
+The legions came west in earnest about the middle of the second century. They took the lowlands of [[place-tarvenirgn|Tarvénia]] and the southern coast, and held [[place-leonrik|Lyenrik]] as an occupied march with walled towns and a chain of watchtowers to give warning of risings. [[place-asturath|Asturath]] they never took. Four expeditions went into its mountains, and the worst of them, in the reign of the Orzas [Zoranthos]{.name data-type="being/npc"}, was lost there. After that the Empire held the lowland approaches and left the mountains alone.
 
 ## Provénzia and Élavendre
 
@@ -95,7 +95,7 @@ The western strait is the sea's only door to the ocean. The Empire fortified the
 - **The boundary-stones.** At the Kervaron passes, listed by the chancery and honored by the clans on the clans' terms.
 - **The [Paldor]{.name data-type="place/feature"}.** [[place-orzara|Orzara City]]'s avenue of the wars' trophies, the longest boast in the city.
 - **The strait forts.** The northern shore's fortifications, still garrisoned by whoever holds them.
-- **Provénzia's Vilérian law.** The architecture and the legal forms of the western province, which the [[affiliation-kngdmprvnz|kingdom]] kept after it left.
+- **Provénzia's Vilérian law.** The architecture and the legal forms of the western province, which the [[affiliation-kngdmprvnz|kingdom]] kept after the legions left.
 
 ## See Also {#see-also}
 
