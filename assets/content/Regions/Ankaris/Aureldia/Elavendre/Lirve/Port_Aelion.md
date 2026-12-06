@@ -50,7 +50,7 @@ The [[affiliation-hsekardeth|House of Kardeth]] has its own trouble. Lord [[bein
 
 ## Faith {#faith}
 
-The town's patron hero is [Aelion]{.name data-type="being/npc"}, a half-legendary Élavendren hero said to have kept the peace between human and fae communities centuries ago. Her shrine stands at the highest point of the town, and captains make an offering there before they sail. The faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] keep their houses below it.
+The town's patron hero is [Aelion]{.name data-type="being/npc"}, an Élavendren hero said to have kept the peace between human and fae communities centuries ago. Her shrine stands at the highest point of the town, and captains make an offering there before they sail. The faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] keep their houses below it.
 
 ## Hooks {#hooks}
 

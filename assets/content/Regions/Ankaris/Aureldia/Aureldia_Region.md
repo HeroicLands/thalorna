@@ -23,9 +23,9 @@ Aureldia is a region bound by faith. It is the western heartland of the [[affili
 
 Aureldia occupies western Ankaris, from the pine forests along the [[place-nrdlndsrgn|Nordlands]] and [[place-vrystwald|Vristwald]] borders in the north down to the [[place-vylarianse|Vilérian Sea]]. Élavendre lies north of Provénzia and west of Tarvénia, which meets [[place-vylariargn|Viléria]] on its eastern side. The western coast faces the open ocean; the great island of Eilwìth—the Misty Isle—lies offshore, with the smaller [[place-calypsaisle|Isle of Kalipsa]] and its free port closer to the mainland.
 
-The terrain is remarkably varied. Élavendre's rolling plains and silver-birch forests give way inland to [[place-drenavrspn|the Drenavar Spine]], a natural divide between the Aureldian core and the interior regions. [[place-silvrfrsts|The Silver Forests]] are famous for a near-supernatural luminance at dawn and dusk—a landscape so distinctive that Aureldian painting, tapestry, and song return to it again and again. Farther south, Provénzia's coastal plains, hills, and river valleys produce some of the finest wine, glass, and illuminated work in all of [[place-worldthlrn|Thalorna]]. Tarvénia's mountain kingdoms lie east of Provénzia and reach the sea along their southern edge.
+Élavendre's rolling plains and silver-birch forests give way inland to [[place-drenavrspn|the Drenavar Spine]], a natural divide between the Aureldian core and the interior regions. [[place-silvrfrsts|The Silver Forests]] are famous for a near-supernatural luminance at dawn and dusk, and Aureldian painting, tapestry, and song return to them again and again. Farther south, Provénzia's coastal plains, hills, and river valleys produce some of the finest wine, glass, and illuminated work in all of [[place-worldthlrn|Thalorna]]. Tarvénia's mountain kingdoms lie east of Provénzia and reach the sea along their southern edge.
 
-Climate varies correspondingly: cool and rain-washed in the north and west, temperate through the central heartlands, and warm and dry along the southern coast. The region's many rivers—flowing both westward to the open ocean and southward to the Vilérian Sea—have long served as the arteries of Aureldian trade.
+Climate varies correspondingly: cool and rain-washed in the north and west, temperate through the central heartlands, and warm and dry along the southern coast. The region's many rivers—flowing both westward to the open ocean and southward to the Vilérian Sea—are the main roads of Aureldian trade.
 
 ## Polities
 
@@ -84,7 +84,7 @@ On Eilwìth the [[lore-nordheimnclt|Nordmen]] of the [[affiliation-jrldmstrmvld|
 
 ## Politics and Power
 
-Aureldia has no emperor, no paramount king, no unified church-state. What it has is an intricate web of sovereign polities bound by shared faith, dynastic intermarriage, common legal traditions descended loosely from old Vilérian law, and the constant low-level friction of competing ambitions. A Tarvenan knight, a Provénzian merchant, and an Eilwìthan bard know one another at sight for fellow Aureldians—and may still go to war the following season.
+Aureldia has no emperor, no paramount king and no unified church-state. Its sovereign polities are bound to one another by shared faith, dynastic intermarriage and common legal traditions descended loosely from old Vilérian law, and they rub against one another in the constant low-level friction of competing ambitions. A Tarvenan knight, a Provénzian merchant, and an Eilwìthan bard know one another at sight for fellow Aureldians—and may still go to war the following season.
 
 The major powers of the region are:
 

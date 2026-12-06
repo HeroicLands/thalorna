@@ -35,7 +35,7 @@ It has two coasts and they are nothing alike. The Vilérian Sea forms its southe
 
 The whole region is **temperate**, but not uniformly so. The southern reaches along the Vilérian Sea
 are the warmest and grow what warmth allows; the western seaboard is cooler and grayer than its
-latitude suggests, the cold ocean seeing to that; and the northern mountains are genuinely
+latitude suggests, the cold ocean seeing to that; and the northern mountains are
 cold and **very nearly impassable in winter**, when the passes close and the high valleys are left to
 themselves for months at a time.
 
@@ -61,7 +61,7 @@ can. Three of the named fields have a battle on record: [[place-bldfldtiravlen|B
 
 ## Culture and Society
 
-Provénzian society blends Vilérian sophistication with Élavendren mysticism. The cities are architectural marvels—marble buildings, grand amphitheaters, intricate aqueducts and soaring towers—that show both the legacy of the Vilérian Empire and the Provénzians' own taste.
+Provénzian society blends Vilérian sophistication with Élavendren mysticism. The cities are built of marble, with grand amphitheaters, aqueducts and soaring towers that show both the legacy of the Vilérian Empire and the Provénzians' own taste.
 
 The cities are not states. Each is a chartered city of the [[affiliation-kngdmprvnz|Kingdom of Provénzia]], holding a city charter (_daktela_) that the crown has written and sealed, and governing itself on local matters under it: its own courts, its own treasurer, its own council of citizens and guild masters, and the crown's officers beside them for everything the charter does not grant. Above the cities sits the crown, bound by the [[lore-chrtrrghts|Charter of Rights]] won in [[lore-charterwar|the War of the Charter]] to take counsel of a [[affiliation-councilpeers|Council of Peers]] and to levy only by consent. Power is shared among the three, and the share is always being argued. A Provénzian names his city before his family, and he takes his city's charter for a birthright.
 
@@ -71,7 +71,7 @@ Education is highly valued. The three academies of [[place-aureliane|Aurelane]],
 
 ## Religion
 
-The twelve faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] dominate religious life. [[affiliation-marendas|Marendas]] (knowledge) and [[affiliation-olvenia|Ólvenia]] (prosperity and seduction) are especially popular, reflecting Provénzian priorities of learning and sensual appreciation of life. [[affiliation-sacredforge|The Sacred Forge]] (fire and the forge) is honored by the region's many skilled craftsmen.
+The twelve faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] dominate religious life. [[affiliation-marendas|Marendas]] (knowledge) and [[affiliation-olvenia|Ólvenia]] (prosperity and seduction) are especially popular, because Provénzians prize learning and the pleasures of the senses. [[affiliation-sacredforge|The Sacred Forge]] (fire and the forge) is honored by the region's many skilled craftsmen.
 
 Temples in Provénzia tend toward the grand and beautiful, doubling as galleries, concert halls, and centers of community life. Religious festivals are elaborate affairs combining solemn ritual with carnival-like celebration.
 
@@ -83,7 +83,7 @@ The Élavendren influence is strong, particularly in the use of fae magic and na
 
 ## Relations
 
-Provénzia was once a part of the Vilérian Empire: a colony on the great road ([[lore-aurelianefound|The Founding of Aurelane]]), a province from the breaking of the Tanevar kings at [[lore-tiravlenbattle|Tiravlen]], and a kingdom since [[lore-charterwar|the War of the Charter]]. While it is no longer formally under Vilérian control, the Vilérian influence remains deeply ingrained in its political and cultural life. The two regions maintain close economic ties, and many Provénzian noble families have Vilérian ancestry. However, [[affiliation-kngdmprvnz|Provénzia]] jealously guards its independence and has no desire to return to imperial subjection.
+Provénzia was once a part of the Vilérian Empire: a colony on the great road ([[lore-aurelianefound|The Founding of Aurelane]]), a province from the breaking of the Tanevar kings at [[lore-tiravlenbattle|Tiravlen]], and a kingdom since [[lore-charterwar|the War of the Charter]]. It is independent of the Empire, but Vilérian influence runs deep in its political and cultural life. The two regions maintain close economic ties, and many Provénzian noble families have Vilérian ancestry. However, [[affiliation-kngdmprvnz|Provénzia]] jealously guards its independence and has no desire to return to imperial subjection.
 
 [[affiliation-kngdmlvndr|Élavendre]] to the north is a cultural cousin and Provénzia's closest friend among the kingdoms—the two share Pelwar heritage and a love of art and magic, though the Élavendren lean more toward the mystical while the Provénzians favor the intellectual. **Relations between the two crowns are very cordial**, and have been for long enough that neither court treats the other as a contingency: the border is open, the trade is heavy and goes overland by [[place-darvenaroad|the Darvena Road]] and by sea from Bataren, scholars and artists move freely in both directions, and the two have repeatedly taken the same side in Vilérian disputes.
 
