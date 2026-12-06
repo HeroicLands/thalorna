@@ -7,6 +7,7 @@ description: "The court-keepers of the central Zerathian forest: foraging tribes
 tags: []
 data:
   lang: ekpe
+  glossary: [{name: "kelendo"}]
   appearanceProfile:
     frame: {light: 3, medium: 5, heavy: 1}
     eye_color: {dark_brown: 6, brown: 3, black: 1}
