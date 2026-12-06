@@ -418,7 +418,7 @@ The Kórisvars built their wealth on coastal trade and the salt pans east of the
 
 Within a year of inheriting, Arnela used the estate's modest income to found a small, practical school in Lizela, teaching navigation, natural philosophy and commercial law to the sons and daughters of merchants and tradesmen. In a kingdom where noble prestige is measured by patronage the move was shrewd, and it was also sincere. The school cost little, won the goodwill of the merchant houses and gave her a name as a patron of learning.
 
-She has since turned that name into influence. She brokered the fishing compact between Lizela and [[place-kalveza|Kalveza]], which is now a teaching text in commercial law, and she has twice represented Lizela at court in [[place-jalnazdal|Jalnasdal]], where she keeps a modest townhouse. She has never married, and those who know her well enough to ask know better than to.
+She has since turned that name into influence. She brokered the fishing compact between Lizela and [[place-kalveza|Kalveza]], which is now a teaching text in commercial law, and she has twice represented Lizela at court in [[place-jalnazdal|Jalnasdal]], where she keeps a modest townhouse. She has never married, and she does not discuss it.
 
 ## The Salt Loan
 
@@ -428,7 +428,7 @@ The salt has made her quarrels dangerous. The crown's treasurer has asked the co
 
 ### Personality
 
-Arnela is precise, composed and relentlessly practical. She listens more than she speaks and chooses her words with care, because in Provénzian politics a careless sentence can undo a year's work. She can charm when it serves her, but her natural mode is directness: she states what she wants and negotiates from there. She has a real interest in ideas, reads widely and writes to the scholars of the [[affiliation-panepistmm|Epistémion]] chapterhouse at [[place-durvalis|Durvalis]], and she spends evenings debating with her instructors when she should be reviewing accounts.
+Arnela is precise, composed and thoroughly practical. She listens more than she speaks and chooses her words with care, because in Provénzian politics a careless sentence can undo a year's work. She can charm when it serves her, but by habit she is direct: she states what she wants and negotiates from there. She has a real interest in ideas, reads widely and writes to the scholars of the [[affiliation-panepistmm|Epistémion]] chapterhouse at [[place-durvalis|Durvalis]], and she spends evenings debating with her instructors when she should be reviewing accounts.
 
 ### Motivation
 

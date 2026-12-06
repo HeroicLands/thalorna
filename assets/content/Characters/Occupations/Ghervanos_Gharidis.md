@@ -404,9 +404,9 @@ Ghérvanos Gharidís is a 50-year-old man who stands 6'0" tall and is broad and 
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Ghérvanos Gharidís is a hideworker.
+Ghérvanos Gharidís is a hideworker of Pelagora, in the [[place-helionis|Helionis]] region, a [[lore-helioniteclt|Helionite]] freeman who has worked hides for decades.
 
-Ghérvanos has been a hideworker for decades and is known for his skill with the tougher hides of larger animals. He mostly makes durable leather goods, such as armor and heavy bags. His experience keeps him in demand, though his blunt manner can be intimidating. He takes pride in his work and knows a great deal about the different methods of tanning.
+He is known for his skill with the tough hides of large animals, and most of what he makes is for hard use: leather armor and heavy bags. His experience keeps him in demand, though his bluntness puts some buyers off. He knows a great deal about the different methods of tanning, and he will not hurry a hide for anyone.
 
 ## Psyche
 
@@ -430,7 +430,7 @@ Ghérvanos belongs to no guild and prefers to work on his own.
 
 ### Patrons
 
-Ghérvanos's patrons are the local warriors and merchants who need strong leather goods.
+Ghérvanos's patrons are the citizens who arm themselves when the assembly calls up the militia, and the merchants who ship goods with the fleet.
 
 ### Enemies
 

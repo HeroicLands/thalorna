@@ -402,9 +402,9 @@ Hvurnvir Stormrót is a 53-year-old man who stands 5'10" tall and is broad and s
 
 # Dossier {#dossier}
 
-Born in the [[place-nordheim|Nordheim]] region to a freeman family of [[lore-nordheimnclt|Nordheimn]] heritage, Hvurnvir Stormrót is a fisher.
+Hvurnvir Stormrót is a fisher of the [[place-nordheim|Nordheim]] coast, a [[lore-nordheimnclt|Nordheimn]] freeman who has spent his whole life on the water.
 
-Hvurnvir has spent his whole life on the water, fishing the coastal seas. He is known for his toughness and endurance, and often stays out longer than others to bring in a good catch. Though his body has grown weary with age, he remains a fixture at the docks and is respected for the wisdom of his years. He enjoys telling stories of the sea and teaching younger fishers the ways of the trade.
+He is known for his toughness and endurance, and for staying out longer than the others to bring in a catch. Age has slowed him, but he is at the docks every day, respected for what he knows of the coastal grounds, and he likes to tell stories of the sea and teach the younger fishers the trade.
 
 ## Psyche
 

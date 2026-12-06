@@ -402,11 +402,11 @@ Murvir Hrafansvald is a 43-year-old man who stands 5'10" tall and is broad and s
 
 # Dossier {#dossier}
 
-Born in the [[place-nordheim|Nordheim]] region to a guilded family of [[lore-nordheimnclt|Nordheimn]] heritage, Murvir Hrafansvald is a jeweler.
+Murvir Hrafansvald is a jeweler of [[place-knalthstead|Knalthstead]], the seat of the kingdom in [[place-nordheim|Nordheim]], a [[lore-nordheimnclt|Nordheimn]] of a guilded family.
 
 Murvir is Hringvordur of the king's hall, keeper of the rings the king gives and the silver of his table, and the court's amber and silver pass through his bench.
 
-Murvir has spent more than two decades in the jewelry trade, honing his skill at both traditional and newer pieces. He has a reputation for valuing gemstones well and negotiating prices hard. He runs a successful shop that draws clients from nobles to common folk, and for all his success he enjoys teaching young apprentices the craft.
+He has worked the trade for more than two decades, at traditional pieces and newer ones alike. He values a stone well and bargains hard, and his name for honest valuation is what brings nobles and traders to his shop; it serves common folk too. He enjoys teaching his apprentices the craft.
 
 ## Psyche
 
@@ -434,7 +434,7 @@ Murvir's patrons are the nobles and local traders who trust his valuations.
 
 ### Enemies
 
-Few; generally respected within the industry.
+Few; most of the trade respects him, and the few who do not say his valuations can be bought.
 
 ## Plot Hooks
 
