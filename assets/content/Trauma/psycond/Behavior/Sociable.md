@@ -8,13 +8,13 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Sociability is the natural draw toward others, the ease of mind that comes in company and conversation. A sociable person finds energy in gatherings, derives pleasure from exchange, and moves comfortably among strangers. They remember names, sense when someone needs a kind word, and can talk at length on a dozen topics. In the tight-knit world of village and town, where news and trade flow through face-to-face meeting, the sociable person becomes a vital thread in the community's fabric.
+Sociability is the natural draw toward others, the ease of mind that comes in company and conversation. A sociable person finds energy in gatherings, derives pleasure from exchange, and moves comfortably among strangers. They remember names, sense when someone needs a kind word, and can talk at length on a dozen topics. In village and town, where news and trade pass face to face, the sociable person is often the one who carries them.
 
 ### Quirk
 
-At its best, sociability manifests as genuine warmth and interest in others. A sociable merchant remembers his regular customers' children by name and asks after their wellbeing; a sociable soldier becomes the heart of camp morale. Such folk are excellent news-carriers, not from mischief but from a natural interest in people's lives. They make friends readily, settle disputes through conversation, and thrive in taverns and market-squares. Their company is sought because they make others feel noticed and valued.
+At its best, sociability is warmth and interest in others. A sociable merchant remembers his regular customers' children by name and asks after their wellbeing; a sociable soldier becomes the heart of camp morale. Such folk carry news readily, out of interest in people's lives rather than mischief. They make friends readily, settle disputes through conversation, and thrive in taverns and market-squares. Their company is sought because they make others feel noticed and valued.
 
-**Example:** A tavern owner who knows all the villagers by name and enjoys engaging in lively conversation with patrons, recalling details of their lives, their trades, their troubles. His establishment becomes a popular gathering place for news, gossip, and community bonding—not because the ale is exceptional, but because he makes every guest feel welcome.
+**Example:** A tavern owner who knows all the villagers by name and enjoys engaging in lively conversation with patrons, recalling details of their lives, their trades, their troubles. His tavern becomes the village's gathering place for news and gossip because he makes every guest feel welcome.
 
 ### Impulse
 

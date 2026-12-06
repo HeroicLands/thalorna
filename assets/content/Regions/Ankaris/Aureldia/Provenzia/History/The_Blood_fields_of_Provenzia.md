@@ -119,7 +119,7 @@ strongest argument for making one, and the single strongest argument against.
 [[place-bldfldcalvenza|Kalvenza]]
 : the southern coast; a **silence**.
 
-These are the ones with names. Provénzians will tell you there are many more, and that a field does
+These are the ones with names. Provénzians count many more, and hold that a field does
 not need a name to be a blood-field.
 
 ## See Also {#see-also}

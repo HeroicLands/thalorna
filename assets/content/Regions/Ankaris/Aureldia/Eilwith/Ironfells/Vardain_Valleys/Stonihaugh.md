@@ -27,7 +27,7 @@ the valleys contributes to. Visitors invariably assume the [[lore-flkkhazar|Khaz
 the first courses of it a very long time ago and have not touched a wall since.
 
 The village keeps the rota, judges the disputes it generates, and regards the annual walling season as
-the single most important thing that happens in the Vardain year—more important, they will tell you,
+the single most important thing that happens in the Vardain year—more important
 than anything that goes up the mountain.
 
 ## See Also {#see-also}

@@ -19,6 +19,12 @@
  * - `, and anyone who ... <perceives>`, with or without a modal;
  * - `, and you will|would|can|could find|notice|discover`.
  *
+ * One shape is reported as a warning and does not fail the run:
+ *
+ * - `, and the/every/any/each <subject> will|would|can|could <perceive or react>`,
+ *   with only the verbs that perceive or react whatever follows them ("and the
+ *   village will say so", "and every carter can say why").
+ *
  * The verb list is narrow on purpose: "and a windstorm can bury a camp" and
  * "and a craftsperson can tell when a repair conceals damage" state a capacity
  * or a hazard and pass. A speaker's words inside quotation marks pass, because
@@ -27,7 +33,7 @@
  *
  * Findings are written `file:line:column: error: message`, the path first and
  * relative to the working directory, to stderr; the summary goes to stdout and the
- * exit status is 1 when there is a finding.
+ * exit status is 1 when there is an error. Warnings never change the exit status.
  */
 
 import fs from "node:fs";
@@ -68,6 +74,11 @@ const YOU = `[,—–]\\s?and\\s+you\\s+${MODAL}\\s+(?:find|notice|discover)\\b`
 
 const OBSERVER = new RegExp(`${PERSON}|${ANYONE}|${YOU}`, "giu");
 
+const DETERMINED = `[,—–;]\\s?and\\s+(?:the|every|any|each)\\s+${SUBJECT}\\s+${MODAL}\\s+${STRONG}\\b`;
+
+/** The report-only shape: a determiner other than a/an before a perceiving verb. */
+const DETERMINED_OBSERVER = new RegExp(DETERMINED, "giu");
+
 /**
  * @param {string} line
  * @param {number} index
@@ -83,9 +94,11 @@ function inQuotation(line, index) {
 /**
  * @param {string} file path shown in the finding
  * @param {string} text the note
+ * @param {RegExp} [pattern] the shape to find
+ * @param {"error" | "warning"} [severity] the severity written in each finding
  * @returns {string[]} one finding per observer clause in the note's prose
  */
-export function findObservers(file, text) {
+export function findObservers(file, text, pattern = OBSERVER, severity = "error") {
     const lines = text.split("\n");
     if (lines[0] === EXEMPT_TITLE) return [];
     let i = 0;
@@ -121,10 +134,10 @@ export function findObservers(file, text) {
             fence = opener[1];
             continue;
         }
-        for (const m of line.matchAll(OBSERVER)) {
+        for (const m of line.matchAll(pattern)) {
             if (inQuotation(line, m.index)) continue;
             findings.push(
-                `${file}:${i + 1}:${m.index + 1}: error: "${m[0].trim()}" appends an invented observer; stop at the fact or make the consequence the subject`,
+                `${file}:${i + 1}:${m.index + 1}: ${severity}: "${m[0].trim()}" appends an invented observer; stop at the fact or make the consequence the subject`,
             );
         }
     }
@@ -142,18 +155,39 @@ function walk(dir) {
     });
 }
 
-/** @returns {string[]} every finding across the notes */
+/**
+ * @param {string} file path shown in the finding
+ * @param {string} text the note
+ * @returns {string[]} one warning per report-only observer clause in the note's prose
+ */
+export function findDeterminedObservers(file, text) {
+    return findObservers(file, text, DETERMINED_OBSERVER, "warning");
+}
+
+/** @returns {string[]} every note path beneath the content directory */
+function notes() {
+    return walk(CONTENT_DIR).filter((f) => f.endsWith(".md"));
+}
+
+/** @returns {string[]} every error across the notes */
 export function scan() {
-    return walk(CONTENT_DIR)
-        .filter((f) => f.endsWith(".md"))
-        .flatMap((f) => findObservers(f, fs.readFileSync(f, "utf8")));
+    return notes().flatMap((f) => findObservers(f, fs.readFileSync(f, "utf8")));
+}
+
+/** @returns {string[]} every warning across the notes */
+export function scanWarnings() {
+    return notes().flatMap((f) => findDeterminedObservers(f, fs.readFileSync(f, "utf8")));
 }
 
 /** Prints the findings and the summary; returns the exit status. */
 export function main() {
     const findings = scan();
-    for (const f of findings) console.error(f);
-    console.log(`observer-shape: ${findings.length} finding${findings.length === 1 ? "" : "s"}`);
+    const warnings = scanWarnings();
+    for (const f of [...findings, ...warnings]) console.error(f);
+    const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
+    console.log(
+        `observer-shape: ${plural(findings.length, "error")}, ${plural(warnings.length, "warning")}`,
+    );
     return findings.length ? 1 : 0;
 }
 
