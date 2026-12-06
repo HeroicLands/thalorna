@@ -13,10 +13,10 @@ data:
       definition: "An offering and shared meal joining the gods, the living and the dead"
       common: true
     - name: "gudi"
-      definition: "A priest or priestess who keeps a hov's rites, often also leading the district; plural gudar, gydjur"
+      definition: "A priest or priestess who keeps a hov's rites, often also leading the district; plural gudar, gudjur"
       common: true
     - name: "gudja"
-      definition: "A priest or priestess who keeps a hov's rites, often also leading the district; plural gudar, gydjur"
+      definition: "A priest or priestess who keeps a hov's rites, often also leading the district; plural gudar, gudjur"
       common: true
     - name: "hov"
       definition: "A shrine-hall where a blet is made, oaths are sworn and a ting may gather"

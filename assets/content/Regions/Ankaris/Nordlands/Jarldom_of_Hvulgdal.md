@@ -47,6 +47,14 @@ The Jarldom of Hvulgdal is the dale of [[place-hvulgdal|Hvulgdal]] under **Jarl 
 
 The jarl rules the dale and gives her steward of harvests, [[being-flrnrvsdkpr|Flirnorv Seedkeeper]], authority over the management of her lands' harvests. The dale accepts the steward's word on a quarrel over seed-corn or a share of the threshing, and a trader who wants more of the surplus bargains with the steward rather than the jarl.
 
+## Current Situation {#present}
+
+The farming year runs through Flirnorv Seedkeeper. When the fields are sown, what is stored against the winter and what goes to market are settled by him on Jarl Hlaskinda's authority, and a quarrel over seed-corn or a share of the threshing comes to him before it reaches her.
+
+## History {#history}
+
+The dale's harvest songs remember [[being-brldrvgrnshld|Bruldorv Greenshield]], the farmer of the [[doc-heroessgrd|Heroes of Asguard]] who went into the ancient forest to end a drought in [The Age of Halls]{.name data-type="lore/calendar"}, as the counselor to whom a jarl of the dale gave charge of its harvests. [[being-hlaskynda|Hlaskinda]] gives the same charge to [[being-flrnrvsdkpr|Flirnorv Seedkeeper]]. He worked the fields of the lower dale until he was thirty, and in a wet year he saved the dale's seed-corn from rot by drying it in the jarl's own hall; Hlaskinda made him her steward of harvests the next spring.
+
 ## See Also {#see-also}
 
 [[place-hvulgdal|Hvulgdal]]

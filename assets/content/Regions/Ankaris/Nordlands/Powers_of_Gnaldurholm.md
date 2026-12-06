@@ -45,6 +45,14 @@ The Powers of [[place-gnaldurholm|Gnaldurholm]] are the three bodies that pull a
 
 The Gilded Cage is the salon where the city's most influential figures come for pleasure and guidance, and its mistress, [[being-krldsldslvrltch|Kraldselda Silverlatch]], decides who is invited. The Underworld Guild is the organized crime network. The Morality Council is a group of religious conservatives who want the salon shut and its mistress exiled. A newcomer learns which of the three a person answers to before trusting a word.
 
+## Current Situation {#present}
+
+The city lives by the contest among its three powers. The Gilded Cage trades in invitations and in what Kraldselda Silverlatch's informants and clients carry to her, the Underworld Guild plans the next heist or con and shields its hands from the law, and the Morality Council presses to have the salon shut and its mistress exiled.
+
+## History {#history}
+
+The Gilded Cage began as a brothel. The songs of the [[doc-heroessgrd|Heroes of Asguard]] tell how [[being-knrvthyrgldnhr|Knirvthira Goldenhair]] was sold into it in [The Age of Halls]{.name data-type="lore/calendar"}, rose within it, took control of it and made it the salon it is, and the Underworld Guild boasts that the songs make [[being-dvrnmyldcvr|Dvirnmil the Deceiver]] one of its own. Kraldselda Silverlatch came to the Gilded Cage at sixteen as a pourer of mead. Her predecessor made her keeper of the invitations at twenty-five and left the latch-key to her at thirty, in about 711.
+
 ## See Also {#see-also}
 
 [[place-gnaldurholm|Gnaldurholm]]
