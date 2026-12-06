@@ -497,7 +497,7 @@ At thirty-nine, Thulmvir is primarily motivated by the desire to preserve authen
 ### Patrons
 
 [The Merchant House Vraldendik]{.name data-type="affiliation/lineage"}
-: A wealthy merchant family that has commissioned custom tableware and storage vessels from Thulmvir for the past fifteen years. The patriarch, Lord [[being-althmylvrald|Althmil Vraldendik]], respects traditional craftsmanship and keeps **Thulmvir's** work in demand among the upper classes.
+: A wealthy merchant family that has commissioned custom tableware and storage vessels from Thulmvir for the past ten years. The patriarch, Lord [[being-althmylvrald|Althmil Vraldendik]], respects traditional craftsmanship and keeps **Thulmvir's** work in demand among the upper classes.
 
 [The Miller's Cooperatives]{.name data-type="affiliation"}
 : Multiple miller families depend on Thulmvir's storage and measurement vessels, which are prized for their durability and accuracy of form.
@@ -527,7 +527,7 @@ Lyra and the Offer from Artisan Ilthann
 : **Thulmvir's** most talented current apprentice, a young woman named [Lyra Stonecraft]{.name data-type="being/npc"}, has been offered a substantial position with **Artisan Ilthann**, involving travel to distant centers of the potter's art and the opportunity to experiment with new techniques. Lyra is torn between loyalty to her mentor and hunger for growth in directions Thulmvir refuses to explore. She asks him for permission to pursue the opportunity, but his refusal forces her to choose between obedience and ambition.
 
 The Crisis of the Kiln
-: Thulmvir's primary kiln, a structure he's rebuilt and maintained for twenty years, develops catastrophic structural damage during firing. Reconstruction would be expensive and time-consuming, potentially leaving him unable to work for weeks or months. He's offered a partnership by the wealthy merchant **Lord Althmil Vraldendik** to use a new, hotter kiln in exchange for exclusive production rights. Accepting would secure his future but would compromise his independence and force him to fire in a kiln he doesn't trust. Refusing risks his livelihood.
+: Thulmvir's primary kiln, a structure he's rebuilt and maintained for ten years, develops catastrophic structural damage during firing. Reconstruction would be expensive and time-consuming, potentially leaving him unable to work for weeks or months. He's offered a partnership by the wealthy merchant **Lord Althmil Vraldendik** to use a new, hotter kiln in exchange for exclusive production rights. Accepting would secure his future but would compromise his independence and force him to fire in a kiln he doesn't trust. Refusing risks his livelihood.
 
 The Competition of Prestige
 : The King's court announces a grand competition for artisans across the realm—the winner will be commissioned to create the ceremonial vessels for a royal wedding, earning both significant payment and extraordinary prestige. Despite his reservations, Thulmvir's peers urge him to enter, and he's uncertain whether his traditional work can compete against younger, more innovative potters. The court wants something new, and Thulmvir does not know whether he can give it that and still work in his own way.
