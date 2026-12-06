@@ -52,7 +52,7 @@ data:
   economy: [lore-tantsoucrncy]
   lore: []
   parents: [tengwouronglei]
-  relations: {tengwouronglei: aligned, youweng: aligned}
+  relations: {tengwouronglei: nemesis, youweng: aligned}
   packFolder: youweng
 sohl: {system: {commonSkills: []}}
 ---

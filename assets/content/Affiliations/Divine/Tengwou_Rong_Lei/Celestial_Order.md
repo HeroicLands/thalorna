@@ -76,6 +76,8 @@ data:
     wengdaozhouwo: aligned
     wojingja: aligned
     zhoushouzho: aligned
+    youweng: nemesis
+    youwenglsrdmns: nemesis
   packFolder: pantheonstengwouronglei
 sohl: {system: {commonSkills: []}}
 ---
