@@ -8,11 +8,7 @@ tags: [nyaluba]
 data: {packFolder: lorespiritsnyaluba, culture: nyalubaclt}
 ---
 
-Eagle Spirit is the totemic being venerated by the [[affiliation-ngonzi|Ngonzi]] of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]]. For the cult, its
-offices and its observances, see [[affiliation-nyalbeagl|Eagle Totem]]; for the kinds of guide
-and the three postures, see [[lore-nyalbsprts|Nyáluba Spirits]].
-
-The eagle-guide is a carrier (see [[being-eagle|Eagle]] for the animal). Where the other four hold ground or hold a lineage, this one
+The eagle-guide, venerated by the [[affiliation-ngonzi|Ngonzi]] of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]], is a carrier (see [[being-eagle|Eagle]] for the animal). Where the other four hold ground or hold a lineage, this one
 crosses between—between the highland and the plain, between the living clan and the dead who
 built in stone, and between the Nyáluba guides and whatever the [[place-oldhetos|Old Hetos]] contain. It is the
 messenger, and the tradition treats its manifestations as errands rather than visits.
@@ -28,3 +24,11 @@ The eagle deals with them anyway. Whether it does so on the Ngonzi's behalf or o
 question the clan does not answer to outsiders.
 
 The [[affiliation-lobwezi|Lobwezi]] say the eagle-guide was in the highlands first and the Ngonzi came under it. The Ngonzi say it came with them, and they do not discuss the point with outsiders.
+
+## See Also {#see-also}
+
+[[affiliation-nyalbeagl|Eagle Totem]]
+: the cult, its offices and its observances
+
+[[lore-nyalbsprts|Nyáluba Spirits]]
+: the kinds of guide and the three postures

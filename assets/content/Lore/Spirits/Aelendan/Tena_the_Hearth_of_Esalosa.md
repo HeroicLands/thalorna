@@ -3,7 +3,7 @@ shortcode: tenaspr
 name: {full: "Tena, the Hearth of Ésalosa", en: [The Hearth]}
 type: lore
 subType: spirit
-description: "Hearth-kin of the great hall at Ésalosa—the oldest tended fire in Áelendan country, keeper of guest-right, and the one Kindred that came into being because people kept returning."
+description: "Hearth-kin of the great hall at Ésalosa—the oldest tended fire in Áelendan country, keeper of guest-right, and the greatest of the hearth-kin, who exist only because people keep returning."
 tags: [first-gods]
 data: {packFolder: lorespiritsaelendan, culture: aelendanclt}
 ---

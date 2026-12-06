@@ -92,7 +92,7 @@ The crown stands between them. It keeps the Order warm inside the walls and guid
 ## Named Araelwen
 
 [[place-ukuaraelwen|Úkua-Araelwen]]
-: a _slow_ Araelwen of deep [Terrae]{.name data-type="lore/arcana"} resonance in the high forest of Satvote, all ancient trees and dryads, whose time runs at its own rate: a day inside can be a month outside. Few who enter come out. Its flora is not merely large but occasionally mobile and hostile.
+: a _slow_ Araelwen of deep [Terrae]{.name data-type="lore/arcana"} resonance in the high forest of Satvote, all ancient trees and dryads, whose time runs at its own rate: a day inside can be a month outside. Few who enter come out. Its trees and undergrowth grow huge, and some of them move and attack.
 
 [[place-talve|Talve]]
 : the fog-hollow at the edge of the Silver Forests, a door to fell things, and the oldest watch in the Áelendan keeping.

@@ -3,6 +3,7 @@ shortcode: pirethos
 name: {full: Pirethos, helo: [Rhezin Pirethos], vyl: [Zulen Pirethos]}
 type: affiliation
 subType: arcanetradition
+description: "The current of fire in the Zemor Hodhis—heat, light, energy and transformation through destruction—and the Fellowship of Fire, the Thordimalon's warrior school and the backbone of the Sekran."
 tags: [zemor-hodhis]
 data:
   icon: pirethos
@@ -69,9 +70,9 @@ Rhezin **Pirethos** is the current of heat, light, energy, and transformation th
 
 ## Philosophy
 
-The Pirethos mage perceives reality as a system of energies in tension—heat trapped in matter, light bound in darkness, potential waiting to be released. To a Fire mage, the natural state of the world is not stillness but transformation: everything is in the process of becoming something else, and the mage's art is to accelerate, direct, or intensify that process. A log is already becoming ash; the Fire mage simply hastens the conversation. A wound is already becoming a scar—or a death. A fortress is already becoming rubble. The Fire mage does not create destruction so much as reveal the destruction that was always latent in things.
+The Pirethos mage perceives reality as a system of energies in tension—heat trapped in matter, light bound in darkness, potential waiting to be released. To a Fire mage, the natural state of the world is transformation: everything is in the process of becoming something else, and the mage's art is to accelerate, direct, or intensify that process. A log is already becoming ash; the Fire mage simply hastens the conversion. A wound is already becoming a scar—or a death. A fortress is already becoming rubble. As the Fire mage sees it, the art reveals a destruction that was always latent in things.
 
-This philosophy gives Pirethos mages a reputation for aggression, which is not entirely undeserved but is also not the whole truth. The deeper principle of Pirethos is _transformation through release_—the liberation of energy from the forms that contain it. A master of the school understands that fire illuminates as readily as it burns, that heat sustains life as readily as it ends it, and that the energy released by destruction can be shaped to build anew. The forge is as much a symbol of Pirethos as the inferno.
+This philosophy gives Pirethos mages a reputation for aggression, and the reputation is partly deserved. The deeper principle of Pirethos is _transformation through release_—the liberation of energy from the forms that contain it. A master of the school understands that fire illuminates as readily as it burns, that heat sustains life as readily as it ends it, and that the energy released by destruction can be shaped to build anew. The forge is as much a symbol of Pirethos as the inferno.
 
 In practice, however, the Order tends to train its Pirethos mages toward combat applications. Fire magic is the most immediately devastating of the six schools on the battlefield, and [[affiliation-sekran|The Arcane Inquisition]] (the Sekran, of the [[affiliation-ordoarcanis|Thordimalon]])—the Order's enforcement arm—draws disproportionately from the Zulen (fellowship) Pirethos. This creates a self-reinforcing cycle: the school attracts bold, ambitious students; the Order channels those students into enforcement and military roles; and the school's reputation as the "warrior school" attracts more bold, ambitious students.
 
@@ -79,7 +80,7 @@ In practice, however, the Order tends to train its Pirethos mages toward combat 
 
 Rhezin Pirethos stands directly opposite Rhezin [[affiliation-hidalis|Hidalis]] on the Thizaron (the Seal), and their opposition is the most viscerally obvious of the three. Fire consumes; Water adapts. Fire releases energy in sudden bursts; Water circulates energy in patient cycles. A Pirethos mage who attempts Water magic finds it maddening—the instinct is always to _push_, to intensify, to force a change, and Hidalis magic demands the opposite: surrender to the current, let the flow carry you, yield where you would resist.
 
-The rivalry between the two Zulethalar (fellowships) is ancient and personal. Pirethos mages regard Hidalis practitioners as passive, indecisive, and maddeningly willing to let problems resolve themselves. Hidalis mages regard Pirethos practitioners as reckless, destructive, and incapable of solving any problem without setting something on fire. Both characterizations contain enough truth to sting. In chapter councils, the Fire and Water fellowships are almost always on opposite sides of any debate—not because their political interests necessarily diverge, but because their instinctive approaches to _every_ problem are fundamentally incompatible.
+The rivalry between the two Zulethalar (fellowships) is ancient and personal. Pirethos mages regard Hidalis practitioners as passive, indecisive, and maddeningly willing to let problems resolve themselves. Hidalis mages regard Pirethos practitioners as reckless, destructive, and incapable of solving any problem without setting something on fire. Both characterizations contain enough truth to sting. In chapter councils, the Fire and Water fellowships are almost always on opposite sides of any debate, whether or not their political interests diverge, because their instinctive approaches to _every_ problem are incompatible.
 
 ## Adjacencies
 
@@ -87,7 +88,7 @@ Rhezin Pirethos shares its edges of the Thizaron with Rhezin [[affiliation-zefar
 
 The sympathy with Rhezin Zefaris is one of _dynamism_—both _rheza_ deal in energy, motion, and change. Fire and Air are natural allies: wind feeds flame, and both schools prize action over contemplation. A Pirethos mage learning weather magic or the manipulation of sound finds the underlying principles surprisingly familiar—it is all energy in motion, merely expressed in different media. The two Zulethalar frequently collaborate and form political alliances within the Order.
 
-The sympathy with Rhezin Neumenos is darker and more intense. Both schools are willing to reach beyond safe limits—Pirethos through raw destructive power, Neumenos through communion with forces beyond the material world. There is a shared quality of _recklessness_ in the best practitioners of both _rhezin_, a willingness to push past the boundary where lesser mages would stop. This creates a wary mutual respect, though the two _rhezin_ approach danger from opposite directions: Pirethos risks burning itself out through excess of power, while Neumenos risks losing itself through excess of openness.
+The sympathy with Rhezin Neumenos is darker and more intense. Both schools are willing to reach beyond safe limits—Pirethos through raw destructive power, Neumenos through communion with forces beyond the material world. There is a shared quality of _recklessness_ in the best practitioners of both _rheza_, a willingness to push past the boundary where lesser mages would stop. This creates a wary mutual respect, though the two _rheza_ approach danger from opposite directions: Pirethos risks burning itself out through excess of power, while Neumenos risks losing itself through excess of openness.
 
 ## The Zulen Pirethos
 
@@ -110,6 +111,9 @@ This meritocratic streak makes the Zulen Pirethos simultaneously one of the most
 
 [[affiliation-neumenos|Rhezin Neumenos]]
 : Adjacent _rhezin_ (intensity)
+
+[[lore-zmrhdhsncnttns|Zemor Hodhis Incantations]]
+: The incantations of Pirethos and the other _rheza_
 
 [[affiliation-ordoarcanis|Thordimalon]]
 : The institution that teaches and regulates Pirethos magic
