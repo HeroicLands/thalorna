@@ -72,7 +72,7 @@ A steward she dismissed for skimming spreads word that the queen starves the kin
 
 ### Affiliations
 
-- [[affiliation-kngdmnrdhm|Kingdom of Nordheim]]: Hvilgselda holds the household as Queen, and her marriage lifts her to the standing of a jarl's wife.
+- [[affiliation-kngdmnrdhm|Kingdom of Nordheim]]: Hvilgselda holds the household as Queen, and her marriage makes her a [[lore-hringberirnk|hringberi]].
 
 ## Plot Hooks
 

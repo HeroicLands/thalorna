@@ -8,7 +8,7 @@ tags: []
 data: {culture: nordheimnclt}
 ---
 
-At [[place-raltholm|Raltholm]] the hersvald's horn calls the levy, and the men who answer it are the same men whose consent keeps him in his hall. That is the post in one picture: a hersvald leads a district because the district agrees to be led.
+At [[place-raltholm|Raltholm]] the hersvald's horn calls the levy, and the men who answer it are the same men whose consent keeps him at the district's head. That is the post in one picture: a hersvald leads a district because the district agrees to be led.
 
 ## What the Post Is
 
@@ -16,7 +16,7 @@ A hersvald leads the men of a district in war and speaks for them in peace, hold
 
 ## How the Law Treats the Holder
 
-Consent is what sets him apart from a jarl: a weak hersvald's own grown sons can find themselves led instead by a cousin the district judges better, because the post is held on the district's continued agreement and not on descent. When the district settles the post on another man, the former hersvald keeps his standing and his voice at the ting.
+Consent is what sets him apart from a jarl: a weak hersvald's own grown sons can find themselves led instead by a cousin the district judges better, because the post is held on the district's continued agreement and not on descent. When the district withdraws its consent and settles the post on another man, the former hersvald no longer leads its muster or speaks for it. He keeps his own standing as a bundi or hringberi, and with it his own voice at the ting.
 
 ## Privileges
 
