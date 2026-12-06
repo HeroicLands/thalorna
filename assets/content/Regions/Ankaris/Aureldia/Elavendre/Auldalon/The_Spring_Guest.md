@@ -12,7 +12,7 @@ The Aureldian calendar has no name for the night, and the priests sent up from t
 
 ## The Night
 
-At the first thaw, when the spring at the head of the village first runs clear, every hearth of Kélpasi sends its _sorhand_ to the flat stones where the [[affiliation-thrglnklps|Thárgalon]] sits. The council does not sit that night. The Keeper of the Spring sets a bowl of the spring's water, a loaf and a place on the stones for a guest, and the hearth-heads sit round it in silence until the loaf is broken.
+At the first thaw, when the spring at the head of the village first runs clear, every hearth of Kélpasi sends its _sorhand_ (head of the household) to the flat stones where the [[affiliation-thrglnklps|Thárgalon]] sits. The council does not sit that night. The Keeper of the Spring sets a bowl of the spring's water, a loaf and a place on the stones for a guest, and the hearth-heads sit around it in silence until the loaf is broken.
 
 If an Áelendan has come down out of the hills in the days before, the place is his. He is washed at the spring, given the bread and the water, and asked nothing, and the village feeds him through the night. If no Áelendan has come, the loaf is left on the stone and the bowl is left beside the water, and in the morning both are gone, and the village does not say who took them.
 
@@ -24,7 +24,7 @@ The lowland priests have reported the village devout. The Speaker to the Lowland
 
 ## What a Party Finds
 
-A party that arrives in Kélpasi at the thaw is given the dry barn and bread and is asked, courteously, to keep to the barn until morning. A party that has an Áelendan in it, a Warden's guest or a shaman's, may be asked to sit the night. The village feeds it and says nothing.
+A party that arrives in Kélpasi at the thaw is given the dry barn and bread and is asked, courteously, to keep to the barn until morning. A party that has an Áelendan in it, a Warden's guest or a shaman's, may be asked to sit the night, and the village feeds it and says nothing.
 
 ## See Also {#see-also}
 

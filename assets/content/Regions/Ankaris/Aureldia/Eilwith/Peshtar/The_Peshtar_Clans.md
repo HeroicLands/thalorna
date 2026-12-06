@@ -25,7 +25,7 @@ data: {packFolder: eilwith}
 
 ## Clan and Tribe
 
-A clan is a few hundred people of one descent with its own valleys, herds and summer pastures. It is ruled by its **war-chief** and its **shaman**, as the wilderness note sets out, and it owes its tribe nothing but attendance at the gathering and a share in the tribe's wars.
+A clan is a few hundred people of one descent with its own valleys, herds and summer pastures. It is ruled by its **war-chief** and its **shaman**, and it owes its tribe nothing but attendance at the gathering and a share in the tribe's wars.
 
 A tribe has no ruler. When a war comes on it, the war-chiefs of its clans meet at the tribe's stone circle, and the shamans name a **war-leader** from among them, a war-chief the other clans will follow for that war. The clans follow her or him while the war goes well and leave when it does not. A tribe at peace has no war-leader at all. All three tribes have one now.
 

@@ -64,13 +64,13 @@ data:
         - how old the ports are; the record of the elder peoples' visits already speaks of trade there
 ---
 
-[[affiliation-kalihara|Kalihara]] has never been disconnected from the world. It has decided exactly where the world may touch it, and **the Ankarian trade at the ports** is what touches it there: centuries of merchants from the continent to the east, trading at four ports on the island's eastern coast and its islets and going no farther.
+[[affiliation-kalihara|Kalihara]] has never been disconnected from the world. It has decided where the world may touch it, and **the Ankarian trade at the ports** is what touches it there: centuries of merchants from the continent to the east, trading at four ports on the island's eastern coast and its islets and going no farther.
 
 ## The Four Ports
 
 [[place-ilovanu|Ilovanu]] is the greatest of the ports, open to every flag, and the anchorage most foreign masters ever use. [[place-nalurithan|Nalurithan]] serves the island's own coasting trade and admits a foreign hull on a factor's letter from Ilovanu. [[place-vashuran|Vashurán]] is the Taruzelian captains' port. [[place-telvari|Telvari]], on its islet off the approaches, keeps the pilots who take every foreign hull in, for no foreign ship enters without one, and the pilots answer to [[affiliation-wardensapproaches|the Wardens of the Approaches]] and not to any merchant.
 
-Ankarian, Taruzelian and Vedyaran merchants have traded at these ports for centuries. Through them pass the island's cardamom, cloves and colored stones, which command extraordinary prices in the [[place-vedyarargn|Vedyara Region]], in the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]] and in the western kingdoms. Foreign merchants keep to designated quarters under the eyes of the harbor-wardens, goods move in and out, and information passes both ways through a careful filter.
+Ankarian, Taruzelian and Vedyaran merchants have traded at these ports for centuries. Through them pass the island's cardamom, cloves and colored stones, which command high prices in the [[place-vedyarargn|Vedyara Region]], in the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]] and in the western kingdoms. Foreign merchants keep to designated quarters under the eyes of the harbor-wardens, goods move in and out, and information passes both ways through a careful filter.
 
 ## A World Apart
 

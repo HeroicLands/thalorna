@@ -194,6 +194,6 @@ launel onsa ummes ilnavatos/
 
 ## See Also
 
-- [[lore-khazarturn|The Fall of Khazartúrn]] · [[lore-oldcompact|the Old Compact]] · [[lore-flksenali|Senali]]
+- [[lore-khazarturn|The Fall of Khazartúrn]] · [[lore-oldcompact|the Old Compact]] · [[lore-flksenali|Senali]] · [[lore-theasking|The Asking]]
 - [[place-aelirosse|Aelirosse]] · [[affiliation-bardicolgs|the Bardic Colleges]] ·
   [[lore-aelendnppl|Áelendan People]] · [[lore-faecourts|the Fae Courts]]
