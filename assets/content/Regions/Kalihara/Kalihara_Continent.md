@@ -119,7 +119,10 @@ Ankarian contact with Kalihara is commercially significant and culturally thin: 
 : the next land west, across open ocean
 
 [[lore-flksenali|Senali]], [[lore-flkkhazar|Khazari]]
-: Elder Races whose settlement Kalihara refused ([[lore-elderrefusd|The Elder Peoples Refused]])
+: Elder Races whose settlement Kalihara refused
+
+[[lore-elderrefusd|The Elder Peoples Refused]]
+: the Senali and Khazari asking to settle, and the island's refusal
 
 [[place-worldthlrn|The World of Thalorna]]
 : world overview
