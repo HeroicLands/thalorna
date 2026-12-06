@@ -23,3 +23,11 @@ FROM notes
 WHERE type = 'being'
   AND sohl.kbcat = 'construct'
 ```
+
+## See Also {#see-also}
+
+[[lore-dreadspawncrtr|Dreadspawn]]
+: made creatures whose life is attributed to a celestial hand
+
+[[lore-undead|Undead]]
+: the dead walking under necrotic force

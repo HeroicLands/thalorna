@@ -46,6 +46,9 @@ Seals and banners
 [[lore-clndrstrlgy|Calendar and Astrology]]
 : the calendar the numbers are read against
 
+[[lore-unnumberedtwr|The Song of the Unnumbered Tower]]
+: the tower after the third, which carries no number
+
 [[lore-phlsphyleiwo|Philosophy of Leiwo]]
 : the domains that give the numbers their meaning
 

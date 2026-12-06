@@ -61,7 +61,7 @@ data:
       unresolved: [whether the Atarzád planned the war from their arrival or came to it later]
 ---
 
-The Tellumi call the war **Turem**, the Breaking, and recite it at every festival, court ceremonial and funeral of a senior member of a princely house. The Atarzád call it the Conquest and the War of the Twelve Years, and tell it as the fulfilment of a promise.
+The [[lore-khazrynclt|Tellumi]] call the war **Turem**, the Breaking, and recite it at every festival, court ceremonial and funeral of a senior member of a princely house. The Atarzád call it the Conquest and the War of the Twelve Years, and tell it as the fulfillment of a promise.
 
 ## The Four Cities
 
@@ -72,3 +72,14 @@ The Atarzád took the cities in order. [[place-zargandur|Zargandur]] fell in the
 - **The held cities.** The Atarzád hold the four cities and the ground around [[place-mountshofar|Mount Shofar]], and have taken no more.
 - **The exile.** The four princely houses went to the Kingdom of Amradad ([[lore-exilecoming|The Exile Houses Come to Amradad]]).
 - **The archive.** Most of the records of the Great Temple burned at Shirvan, and the rest is scattered across the exile courts.
+
+## See Also {#see-also}
+
+[[lore-zargandfall|The Fall of Zargandur]]
+: the second year, and the first city taken
+
+[[lore-turemrecital|The Recitation of the Breaking]]
+: the war as the Tellumi recite it
+
+[[lore-exilecoming|The Exile Houses Come to Amradad]]
+: where the princely houses went

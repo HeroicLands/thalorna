@@ -81,3 +81,17 @@ The tribes agree on one thing, that the lake did not dry but drained. The water 
 ## Where It Stands
 
 Nobody knows what the builders called the lake, how many they were, or why the dead lie so far from the water. The question the tribes and the scholars share is the plainest: the wells were cut to reach a water table that stood hundreds of feet below the lake itself, and a people with a lake to draw on had no reason to dig them. No one has explained that, and the [[affiliation-rwlstrb|Uruvolur]], who have walked the basin longer than any, give the same answer each time they are asked, which is to name a price.
+
+## See Also {#see-also}
+
+[[place-ewod|Evod]]
+: the dry lake bed and its mounds
+
+[[place-qelod|Kelod]]
+: the greatest of the stair-wells
+
+[[place-osikor|Oshiqor]]
+: the ravine tombs of the rulers
+
+[[lore-waterunder|The Buried Water]]
+: the Oroqidur song of the lake people
