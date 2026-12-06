@@ -81,6 +81,6 @@ He cannot judge work he cannot place in a tradition, and he has never seen Parya
 
 ## Plot Hooks
 
-1. **Gold from a grave.** A dealer from the desert side brings Harumaz a tray of worn gold that he suspects came out of a grave. The priests of the town's fire-temple preach against the trade, and he asks a party to learn where the dealer found it before the priests learn that he held it.
+1. **The tray of old gold.** A dealer from the desert side brings Harumaz a tray of worn gold that he suspects came out of a grave. The priests of the town's fire-temple preach against the trade, and he asks a party to learn where the dealer found it before the priests learn that he held it.
 2. **The royal commission.** A great house wants a classical set made for the Shebarader's household, and Harumaz and Paryan both bid. He asks a party to carry his pattern-book to the court's clerks of the household.
 3. **The apprentice who left.** His best apprentice has gone to Paryan's bench. Harumaz wants him back, and he asks a party to learn what Paryan has offered him.

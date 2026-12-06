@@ -17,8 +17,12 @@
  * An Adventurer's Guide is a note of type `doc` and subType `settingguide`. It is
  * swept for the forms its culture's language lists in `data.retired`, found
  * through the culture's `lang` key and the build configuration's language table.
- * Only capitalized forms are swept: a lowercase retired form may be an ordinary
- * English word.
+ * A row is vocabulary when its `instead` is a form or variant of the language's
+ * `data.words`, and a name otherwise. A guide is written in English, where
+ * retired vocabulary such as the pronoun `I` is an ordinary English word: a
+ * name is swept from all of the guide's prose, capitalized forms only, and
+ * vocabulary only from its passages in the language, the spans, divs and verse
+ * whose `lang` is the language's key or tag.
  *
  * Read past, because they are not prose: a `shortcode:` line, a
  * `# terran_analog:` comment, a language note's `data.retired` row, a
@@ -31,6 +35,9 @@ import os from "node:os";
 import path from "node:path";
 import test from "node:test";
 import YAML from "yaml";
+import { scanBlocks } from "@heroiclands/package-build/engine/content-blocks";
+import { scanSpans } from "@heroiclands/package-build/engine/content-spans";
+import { scanVerse } from "@heroiclands/package-build/engine/content-verse";
 import { frontmatterOf, noteFilesWhere, noteIndex, notePath } from "./note-index.mjs";
 
 const CONTENT_DIR = "assets/content";
@@ -464,9 +471,55 @@ function notes(dir) {
 }
 
 /**
- * The forms a guide's culture's language retires, with the guide's file.
+ * Every place a retired form stands in prose inside one of `ranges`, as
+ * `file:line:column`.
+ * @param {string} file
+ * @param {string} text
+ * @param {string[]} forms
+ * @param {{start: number, end: number}[]} ranges Offsets into `text`.
+ * @returns {string[]}
+ */
+export function sightingsWithin(file, text, forms, ranges) {
+    const starts = [0];
+    for (const m of text.matchAll(/\n/g)) starts.push(m.index + 1);
+    return sightings(file, text, forms).filter((found) => {
+        const [, line, column] = found.slice(file.length).split(":");
+        const offset = starts[Number(line) - 1] + Number(column) - 1;
+        return ranges.some((r) => r.start <= offset && offset < r.end);
+    });
+}
+
+/**
+ * The passages of `text` written in a language: the content of every span,
+ * div and verse whose `lang` is one of `tags`.
+ * @param {string} text
+ * @param {string[]} tags The language's configuration key and tag.
+ * @returns {{start: number, end: number}[]}
+ */
+export function passages(text, tags) {
+    const starts = [0];
+    for (const m of text.matchAll(/\n/g)) starts.push(m.index + 1);
+    const lineStart = (i) => starts[Math.min(i, starts.length - 1)];
+    const ours = (lang) => tags.includes(lang);
+    const ranges = [];
+    for (const span of scanSpans(text).spans)
+        if (ours(Object.fromEntries(span.attrs).lang))
+            ranges.push({ start: span.start + 1, end: span.contentEnd });
+    for (const block of scanBlocks(text).blocks)
+        if (ours(block.attributes.lang))
+            ranges.push({ start: lineStart(block.start + 1), end: lineStart(block.end) });
+    for (const verse of scanVerse(text, { checkWorks: false }).blocks)
+        if (ours(verse.attributes.lang))
+            ranges.push({ start: verse.bodyStart, end: verse.bodyEnd });
+    return ranges;
+}
+
+/**
+ * The forms a guide's culture's language retires, with the guide's file: the
+ * capitalized retired names, the retired vocabulary, and the `lang` values
+ * that mark a passage in the language.
  * @param {string} root The directory holding `assets/content`.
- * @returns {{file: string, forms: string[]}[]}
+ * @returns {{file: string, names: string[], words: string[], tags: string[]}[]}
  */
 export function guideForms(root = ".") {
     const languages =
@@ -479,16 +532,40 @@ export function guideForms(root = ".") {
             const key = culture && frontmatterOf(culture, root).data?.lang;
             const note = key && languages[key]?.note;
             const language = note && byAddress.get(note);
-            const rows = (language && frontmatterOf(language, root).data?.retired) || [];
-            const proper = rows
+            const data = (language && frontmatterOf(language, root).data) || {};
+            const lexicon = new Set(
+                (data.words ?? []).flatMap((w) => [w.form, ...(w.variants ?? [])]),
+            );
+            const rows = (data.retired ?? []).filter((row) => row.form);
+            const words = rows.filter((row) => lexicon.has(row.instead)).map((row) => row.form);
+            const names = rows
+                .filter((row) => !lexicon.has(row.instead))
                 .map((row) => row.form)
-                .filter((form) => /^\p{Lu}/u.test(form ?? ""));
-            return { file, forms: proper };
+                .filter((form) => /^\p{Lu}/u.test(form));
+            const tags = key ? [key, languages[key]?.tag].filter(Boolean) : [];
+            return { file, names, words, tags };
         },
     );
 }
 
-test("a guide using a form its culture's language retires is a sighting", () => {
+/**
+ * Every sighting in a guide: a retired name anywhere in its prose, retired
+ * vocabulary in its passages in the language.
+ * @param {{file: string, names: string[], words: string[], tags: string[]}} guide
+ * @param {string} text The guide's source.
+ * @returns {string[]}
+ */
+export function guideSightings({ file, names, words, tags }, text) {
+    return [
+        ...(names.length ? sightings(file, text, names) : []),
+        ...(words.length && tags.length ?
+            sightingsWithin(file, text, words, passages(text, tags))
+        :   []),
+    ];
+}
+
+/** A guide whose culture's language retires a name and two words. */
+const guideFixture = () => {
     const root = fs.mkdtempSync(path.join(os.tmpdir(), "retired-guide-"));
     const write = (name, text) => {
         const file = path.join(root, "assets/content", name);
@@ -497,11 +574,26 @@ test("a guide using a form its culture's language retires is a sighting", () => 
     };
     fs.writeFileSync(
         path.join(root, "package-build.config.yaml"),
-        "languages:\n  zz: {note: skill-zzlng, tag: zz}\n",
+        "languages:\n  zz: {note: skill-zzlng, tag: art-x-zz}\n",
     );
     write(
         "lang.md",
-        "---\nshortcode: zzlng\ntype: skill\nsubType: language\ndata:\n  retired:\n    - {form: Alveryn, instead: Alverin, why: x}\n---\n",
+        [
+            "---",
+            "shortcode: zzlng",
+            "type: skill",
+            "subType: language",
+            "data:",
+            "  words:",
+            "    - {form: Ai, class: pronoun, gloss: I}",
+            "    - {form: sorve, class: verb, gloss: serve, variants: [sorv]}",
+            "  retired:",
+            "    - {form: Alveryn, instead: Alverin, why: x}",
+            "    - {form: I, instead: Ai, why: x}",
+            "    - {form: serv, instead: sorv, why: x}",
+            "---",
+            "",
+        ].join("\n"),
     );
     write(
         "culture.md",
@@ -509,18 +601,75 @@ test("a guide using a form its culture's language retires is a sighting", () => 
     );
     write(
         "guide.md",
-        "---\nshortcode: zzguide\ntype: doc\nsubType: settingguide\ndata: {culture: zzclt}\n---\nHouse Alveryn rules.\n",
+        [
+            "---",
+            "shortcode: zzguide",
+            "type: doc",
+            "subType: settingguide",
+            "data: {culture: zzclt}",
+            "---",
+            "House Alveryn rules. I am the reeve, and I serve the house.",
+            "",
+            "She answers: [I serv dhii]{lang=zz}.",
+            "",
+            "::: {lang=zz}",
+            "I serv.",
+            ":::",
+            "",
+            "::: {.verse lang=zz}",
+            "I serv/",
+            ":::",
+            "",
+            "[I serv]{lang=en}",
+            "",
+        ].join("\n"),
     );
-    const [{ file, forms }] = guideForms(root);
-    assert.deepEqual(forms, ["Alveryn"]);
-    assert.equal(sightings(file, fs.readFileSync(path.join(root, file), "utf8"), forms).length, 1);
+    return { root, file: guideForms(root)[0].file };
+};
+
+test("a guide's culture's language sorts its retired forms into names and vocabulary", () => {
+    const { root } = guideFixture();
+    const [{ names, words, tags }] = guideForms(root);
+    assert.deepEqual(names, ["Alveryn"]);
+    assert.deepEqual(words, ["I", "serv"]);
+    assert.deepEqual(tags, ["zz", "art-x-zz"]);
+});
+
+test("a retired name is a sighting anywhere in a guide's prose", () => {
+    const { root, file } = guideFixture();
+    const text = fs.readFileSync(path.join(root, file), "utf8");
+    const [guide] = guideForms(root);
+    assert(guideSightings(guide, text).some((s) => s.endsWith(": Alveryn")));
+});
+
+test("retired vocabulary in a guide's ordinary English is no sighting", () => {
+    const { root, file } = guideFixture();
+    const text = fs.readFileSync(path.join(root, file), "utf8");
+    const [guide] = guideForms(root);
+    const prose =
+        text.split("\n").indexOf("House Alveryn rules. I am the reeve, and I serve the house.") + 1;
+    assert.deepEqual(
+        guideSightings(guide, text).filter((s) => s.startsWith(`${file}:${prose}:`)),
+        [`${file}:${prose}:7: Alveryn`],
+    );
+});
+
+test("retired vocabulary in a guide's passage in the language is a sighting", () => {
+    const { root, file } = guideFixture();
+    const text = fs.readFileSync(path.join(root, file), "utf8");
+    const [guide] = guideForms(root);
+    const found = guideSightings(guide, text).filter((s) => !s.endsWith(": Alveryn"));
+    // The span, the div and the verse each hold "I" and "serv"; the English span is not a passage.
+    assert.deepEqual(
+        found.map((s) => s.slice(file.length + 1)),
+        ["9:15: I", "9:17: serv", "12:1: I", "12:3: serv", "16:1: I", "16:3: serv"],
+    );
 });
 
 test("no Adventurer's Guide uses a form its culture's language retires", () => {
     const findings = [];
-    for (const { file, forms } of guideForms()) {
-        if (forms.length) findings.push(...sightings(file, fs.readFileSync(file, "utf8"), forms));
-    }
+    for (const guide of guideForms())
+        findings.push(...guideSightings(guide, fs.readFileSync(guide.file, "utf8")));
     assert.deepEqual(findings, []);
 });
 
