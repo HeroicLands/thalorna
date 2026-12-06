@@ -12,7 +12,7 @@ A Hrodthúl bears a charge on the renown a deed has already won, assisting the e
 
 ## What This Standing Is
 
-A Hrodthúl is drawn from the [[lore-druthmundrnk|Druthmund]] for a renown some deed has already won them, and assists the village's three elders in everyday duties rather than holding a seat of their own. The standing is few against the whole village: a Shaman takes one apprentice, a hunting band raises one leader, and an elder takes on whatever other help a seat's work requires, and no more than that.
+A Hrodthúl is drawn from the [[lore-druthmundrnk|Druthmund]] for a renown some deed has already won them, and assists the village's three elders in everyday duties rather than holding a seat of their own. Few in a village hold it: a Shaman takes one apprentice, a hunting band raises one leader, and an elder takes on whatever other help a seat's work requires, and no more than that.
 
 ## How the Law Treats a Person Here
 

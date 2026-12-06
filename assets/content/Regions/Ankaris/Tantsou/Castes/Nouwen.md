@@ -71,7 +71,7 @@ A Leigen is Nouwen by caste and treated in the village almost as the [[lore-tanc
 
 ## Adopted Wandwo Children
 
-Every child in the empire is tested at the age of ten. A child of the [[lore-wanduo|Wandwo]] who shows too little of the gift is given in adoption to another caste, usually that of a prized or honored vassal of the [[lore-zhazho|Zhazho]], and the giving is an honor. Now and then the Zhazho honor a prized vassal's Nouwen household with one. The child is raised as the family's own and is Nouwen for the rest of its life.
+Every child in the empire is tested at the age of ten. A child of the [[lore-wanduo|Wandwo]] who shows too little of the gift is given in adoption to another caste, usually that of a prized or honored vassal of the Zhazho, and the giving is an honor. Now and then the Zhazho honor a prized vassal's Nouwen household with one. The child is raised as the family's own and is Nouwen for the rest of its life.
 
 ## Philosophy of Lei
 
