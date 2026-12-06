@@ -468,31 +468,31 @@ Now, at fifty-two, Alikos operates a successful workshop while increasingly trai
 
 ### Personality
 
-Alikos is a man of few words but great presence. He speaks deliberately, with precision born of decades spent communicating through work rather than words. When he does speak, his observations carry weight; he sees solutions where others see problems. There is a contemplative quality to him; he is someone who thinks best while working, whose understanding emerges through doing rather than discussion.
+Alikos is a man of few words. He speaks deliberately and precisely, as a man who has spent decades saying what he means with his hands. When he does speak, his observations carry weight, and they usually point to the fix. He thinks best while working, and he understands a problem by handling it.
 
-Despite his outward gravity, Alikos possesses a dry, understated wit that surfaces occasionally among those he trusts. He appreciates humor that reflects truth, and dismisses empty flattery or social performance. With apprentices who show real commitment, he becomes a patient, almost grandfatherly figure, willing to take time explaining principles and teaching the why behind techniques and not the how alone.
+Despite his outward gravity, Alikos possesses a dry, understated wit that surfaces occasionally among those he trusts. He enjoys a joke that is true and has no time for flattery or show. With apprentices who show real commitment, he becomes a patient, almost grandfatherly figure, willing to take time explaining principles and teaching the why behind techniques and not the how alone.
 
-His calm covers a man struggling with the recognition of mortality and obsolescence. The changes sweeping through his craft feel like a personal rejection—not of him specifically, but of the values and methods that define who he is. He masks this concern with studied indifference, but those close to him recognize the weight he carries.
+Under his calm, Alikos is afraid of growing old and of becoming useless to his trade. He takes the changes in his craft as a rejection of the values and methods that define him. He masks this concern with studied indifference, but those close to him recognize the weight he carries.
 
 ### Motivation
 
-Alikos is motivated by a desire to preserve and transmit the traditional craftsmanship of his lineage before it disappears entirely. He believes that in rushing toward novelty and speed, the League risks losing knowledge and artistry that took centuries to develop. He seeks an apprentice or successor who can truly understand that timber-working is a form of expression as well as a utility—a way of imposing beauty and functionality into material that will outlast its creator.
+Alikos is motivated by a desire to preserve and transmit the traditional craftsmanship of his lineage before it disappears entirely. He believes that in rushing toward novelty and speed, the League risks losing knowledge and artistry that took centuries to develop. He seeks an apprentice or successor who can truly understand that timber-working is a form of expression as well as a utility—a way of putting beauty and use into material that will outlast its maker.
 
 Secondarily, Alikos is driven by pride in his craft. He wants to complete significant works that demonstrate that traditional methods produce results equal or superior to the newer approaches. If he can secure one major commission that showcases the value of his craftsmanship, it might influence the direction of his trade.
 
 ### Strengths
 
 Masterful Timbercraft
-: His timbercraft, with five specializations, combined with twenty-two years as a master craftsman, makes him one of the League's finest timber-workers. He can design and construct wooden structures of great complexity and durability.
+: Five specialties in timbercraft and twenty-two years as a master craftsman make him one of the League's finest timber-workers. He can design and construct wooden structures of great complexity and durability.
 
 Physical Strength
-: Despite his age, his strength allows him to continue performing physically demanding work. Combined with his technical knowledge, this makes him ideally suited to the demands of timber manipulation.
+: Despite his age, his strength allows him to continue performing physically demanding work. With his technical knowledge, he can still do the heavy work of timber framing himself.
 
 Teaching and Communication
 : While his eloquence is modest, his ability to teach through demonstration and patient explanation makes him an excellent instructor. Apprentices under his tutelage consistently become skilled craftspeople.
 
 Extensive Knowledge
-: His knowledge of timber types, wood working properties, joinery, and traditional construction techniques is nearly complete. His folklore, philosophy, and mathematics skills reflect deep understanding of principles underlying his craft.
+: His knowledge of timber types, wood working properties, joinery, and traditional construction techniques is nearly complete. His folklore, philosophy, and mathematics give him the principles behind his craft.
 
 Judgment and Will
 : A strong will combined with decades of decision-making in challenging situations makes him excellent at evaluating materials and options. His judgment rarely fails.
@@ -515,7 +515,7 @@ Philosophical Rigidity
 : His belief that traditional methods are inherently superior sometimes blinds him to real value in newer approaches, limiting his ability to adapt to changing circumstances or needs.
 
 Emotional Distance
-: His reserved nature and tendency to express himself through work rather than words means he struggles to build strong emotional connections, even with apprentices who admire his skill.
+: He is reserved and says what he feels through his work, so he struggles to build strong emotional connections, even with apprentices who admire his skill.
 
 Limited Combat Ability
 : While he possesses basic martial capability, he is not a fighter, making him vulnerable in situations requiring violence.
@@ -558,7 +558,7 @@ Charzilikon at His Bedside
 : Word reaches Alikos that his son [[being-tcharzilikon|Charzilikon Drimikot]], estranged for fifteen years, has been gravely hurt in a workshop accident and asks for his father. The message says he took up the new methods to step out of his father's shadow rather than to reject him, and that he wants to be reconciled. Alikos must decide whether to go, and whether the quarrel can be settled.
 
 Deaths in the Old Workshop
-: Competitors and younger timberwrights who worked in Alikos's workshop decades ago begin to die, in injuries that seemed minor and deaths that seemed natural. Alikos must decide whether the workshop is haunted or someone is deliberately picking off those tied to his lineage.
+: Competitors and younger timberwrights who worked in Alikos's workshop decades ago begin to die, in injuries that seemed minor and deaths that seemed natural. Alikos wants to know whether the workshop is haunted or someone is deliberately killing those tied to his lineage.
 
 :::secret {title="Further hooks"}
 Elara's Errand

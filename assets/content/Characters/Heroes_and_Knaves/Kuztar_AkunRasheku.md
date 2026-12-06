@@ -455,19 +455,19 @@ By his thirtieth year, Kuztar had established himself as the premier thatcher of
 
 ### The Long Afternoon
 
-Now fifty-eight, Kuztar has entered the last years of his working life, though his skills have not diminished. Rather, the world has begun to shift around him. Younger thatchers, many of them his own students, have begun experimenting with hybrid techniques, incorporating newer materials available through expanded trade routes, and charging substantially less than Kuztar's traditional fees. While Kuztar maintains that these new methods sacrifice durability for economy, the difference is subtle enough that many property owners can no longer justify the premium they once paid without hesitation. Yet the finest buildings in the land, and those whose owners understand the true value of work that lasts generations rather than decades, still seek him out. He moves more slowly now, and refuses work involving the steepest pitches, yet the work he does accept remains flawless.
+Now fifty-seven, Kuztar has entered the last years of his working life. His skills have not diminished, but his trade has changed around him. Younger thatchers, many of them his own students, have begun experimenting with hybrid techniques, incorporating newer materials available through expanded trade routes, and charging substantially less than Kuztar's traditional fees. While Kuztar maintains that these new methods sacrifice durability for economy, the difference is subtle enough that many property owners can no longer justify the premium they once paid without hesitation. Yet the owners of the finest buildings in the land, and of buildings meant to stand for generations, still seek him out. He moves more slowly now, and refuses work involving the steepest pitches, yet the work he does accept remains flawless.
 
 ## Psyche
 
 ### Personality
 
-Kuztar is a dignified, reserved man given to thoughtful pauses. He speaks rarely but with precision, every word weighted with intention. His long decades of observation have made him philosophical, prone to seeing in the patterns of reed and water the deeper truths of existence—resilience, adaptation, the beauty of form serving function. He has developed a wry, subtle humor that manifests more in knowing looks than in laughter, and his students learn to recognize the gentle mockery in his silences when they suggest approaches he views as inferior.
+Kuztar is a dignified, reserved man given to thoughtful pauses. He speaks rarely but with precision. Decades of watching reed and water have made him philosophical: he finds in them lessons about resilience, adaptation, and the beauty of form serving function. He has developed a wry, subtle humor that manifests more in knowing looks than in laughter, and his students learn to recognize the gentle mockery in his silences when they suggest approaches he views as inferior.
 
 Despite his masterful skill, Kuztar remains humble about his reputation, often deflecting praise by insisting that he is merely a steward of knowledge passed down through generations. The modesty rests on a deep confidence: he knows he is among the greatest craftsmen of his age, and that knowledge has freed him from the need to defend or prove himself. His one passion these days is passing his knowledge to younger craftsmen, and he takes great pains to see that his most promising students develop the philosophical understanding that turns good work into great craftsmanship, and not technical skill alone.
 
 ### Motivation
 
-Kuztar's primary motivation is the preservation of craft excellence in an age increasingly driven by economy and speed. He is determined that the knowledge accumulated by his family and refined through his own decades of practice should not perish with him. He sees each apprentice he teaches, each young thatcher he mentors, as a vessel carrying forward the legacy of generations. At the same time, he wrestles with the question of legacy itself—will the new methods of his students ultimately prove superior to the traditions he has spent a lifetime perfecting? This question troubles him more than he would admit to most.
+Kuztar wants fine work to survive in a trade that now pays for cheapness and speed. He is determined that the knowledge accumulated by his family and refined through his own decades of practice should not perish with him. He sees each apprentice he teaches, each young thatcher he mentors, as a vessel carrying forward the legacy of generations. At the same time, he wrestles with the question of legacy itself—will the new methods of his students ultimately prove superior to the traditions he has spent a lifetime perfecting? This question troubles him more than he would admit to most.
 
 ### Strengths
 
@@ -481,7 +481,7 @@ Deep Knowledge of Materials
 : Kuztar understands reeds, grasses, and binding materials in their subtlest aspects. He can assess a reed bundle by sight and touch, determine its lifespan, and select from his suppliers so exactingly that only the finest materials arrive at his work sites.
 
 Innovative Problem-Solving
-: Though traditional in his philosophy, Kuztar is not rigid in his practice. When faced with unusual architectural challenges or environmental conditions, his deep understanding of principles allows him to devise solutions that preserve quality while addressing novel circumstances.
+: Though traditional in his philosophy, Kuztar is not rigid in his practice. When faced with unusual architectural challenges or environmental conditions, he knows the principles well enough to devise a solution that keeps the quality.
 
 Physical Endurance
 : Despite his age, Kuztar maintains the strength and balance necessary for roof work. His movements, though slightly slower than in youth, remain economical and safe, and he has never suffered a serious fall or injury in all his working years.
@@ -495,13 +495,13 @@ Limited Physical Capacity for Heavy Labor
 : As he ages, Kuztar finds himself unable to undertake the most demanding jobs—those involving extremely steep pitches, complex multi-level roofs, or projects that demand extended periods of continuous labor. He must now decline work or hire younger craftsmen to handle the physically taxing components, diminishing his autonomy.
 
 Economic Vulnerability
-: His insistence on traditional, time-intensive methods means his rates are substantially higher than competitors. As economic pressure increases among property owners, fewer can afford his services, gradually eroding his opportunities and income.
+: His insistence on traditional, time-intensive methods means his rates are substantially higher than competitors. As property owners grow more careful with their money, fewer can afford his services, gradually eroding his opportunities and income.
 
 Emotional Distance from His Children
 : Kuztar's complete dedication to his craft left limited space for family relationships. His own children, who inherited his surname but not his passion for the trade, view him with respect but also distance. He has no close family relationships to sustain him in his later years.
 
 Perfectionism That Borders on Obsession
-: Kuztar cannot accept work from his students that he considers substandard, even after they have become accomplished craftsmen themselves. This has created tensions with former apprentices who view his persistent criticism as undermining rather than educational.
+: Kuztar cannot accept work from his students that he considers substandard, even after they have become accomplished craftsmen themselves. This has created tensions with former apprentices, who find that his persistent criticism undermines them more than it teaches them.
 
 ## Social
 
@@ -511,7 +511,7 @@ The [[affiliation-lutuznera|Lut-Uzn'era]], High Priestess [[being-amqelinamkl|Am
 : The great temple dedicated to the deity of fertility and renewal has commissioned Kuztar for all major thatching work for the past three decades. Amqelina views Kuztar's work as a reflection of divine craftsmanship and insists that none other touch the temple's iconic roof.
 
 [[affiliation-linzegarmglt|Lin'Zegaru elu Miglet]]
-: A consortium of the region's most successful farming families maintains a standing agreement with Kuztar to maintain and repair the complex system of storage buildings, granaries, and shelters that form the backbone of their operation. They pay him an annual retainer that provides a measure of financial security.
+: A consortium of the region's most successful farming families maintains a standing agreement with Kuztar to maintain and repair the complex system of storage buildings, granaries, and shelters on which their harvests depend. They pay him an annual retainer that provides a measure of financial security.
 
 Lord [[being-gezhtymnkhz2|Gezehutyu Menkhezerre]]
 : A noble administrator of considerable influence, Gezehutyu commissions Kuztar for all his various holdings and has been known to delay important projects waiting for Kuztar's availability, trusting no other with such significant investments.
@@ -535,10 +535,10 @@ Aqasi's Failed Roof
 : One of Kuztar's most talented students, a young man named [[being-aqasi|Aqasi]], secretly takes a lucrative contract with a wealthy merchant known for cutting corners on quality. When one of Aqasi's roofs fails catastrophically in a storm, injuring multiple people, Kuztar can distance himself from the scandal or risk his own reputation by publicly supporting his student through the consequences.
 
 Mathematics in the Temple Roofwork
-: While working on repairs to an ancient temple, Kuztar discovers evidence that the original builders encoded mathematical and astronomical knowledge into the structure and angles of their roofwork. This discovery suggests that traditional thatch-making may have sacred or mystical dimensions lost to time. Kuztar becomes obsessed with decoding this knowledge, believing it represents a direct connection to the masters who preceded him.
+: While working on repairs to an ancient temple, Kuztar discovers evidence that the original builders encoded mathematical and astronomical knowledge into the structure and angles of their roofwork. This discovery suggests that traditional thatch-making may have sacred or mystical dimensions lost to time. Kuztar becomes obsessed with decoding this knowledge, believing it connects him directly to the masters who preceded him.
 
 The Trade War Over Resources
 : A conflict between different reed suppliers in the delta threatens the supply of reed that has served Kuztar for decades. When one supplier allies with younger thatchers to monopolize the finest reed stock, Kuztar is drawn into the politics he has always avoided, and may have to take a side in a trade dispute to preserve his craft.
 
 A Temple-Palace to Close His Life
-: A distant noble, hearing of Kuztar's age and skill, offers him an extraordinary commission—to design and oversee the construction of the most ambitious thatched structure ever attempted, a hybrid temple-palace that would represent the apex of the art form. The project would occupy the last years of his life and cement his legacy forever—but success is not guaranteed, and failure could tarnish his reputation, while refusal means accepting that his greatest work has already been created.
+: A distant noble, hearing of Kuztar's age and skill, offers him an extraordinary commission—to design and oversee the construction of the largest thatched structure ever attempted, a hybrid temple-palace. The project would occupy the last years of his life and make his name for good—but success is not guaranteed, and failure could tarnish his reputation, while refusal means accepting that his greatest work has already been created.
