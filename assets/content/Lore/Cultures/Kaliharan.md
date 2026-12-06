@@ -81,7 +81,7 @@ The Kaliharans admire in him the habit their whole practice rests on: a thing ob
 
 [[being-olvlthlr|Olivael Ithaluor]], the astrologer of [[place-telvari|Telvari]], is the Kaliharan who watches the longest. She was born to a merchant family in Ilovanu and wept at a conjunction over the harbor when she was ten. At fifteen she ran away to the pilots' islet of Telvari, where she learned the practical astronomy of tides and navigation from the old keeper of its observatory. Foreign factors now have their voyages charted by her, and her name has crossed the water. She is close to finishing an atlas of the heavens for the two centuries to come, and she has seen the sky depart from the patterns she has trusted all her life.
 
-The Kaliharans admire in her the discipline of looking and the honesty of saying so. She will not shade a reading to suit a patron. She is hard to know, seldom speaks first and answers a question with startling literalness, which is the Kaliharan manner taken to its limit. Her admiration is not a lesser form of Ilumanei's: he keeps the record that others can use, and she keeps the watch that finds out what the record must say. Her cost is what the looking shows. The sky is departing from its pattern, and a woman who will not shade a reading has no way to soften this one.
+The Kaliharans admire in her the discipline of looking and the honesty of saying so. She will not shade a reading to suit a patron. She is hard to know, seldom speaks first and answers a question with startling literalness, which is the Kaliharan manner taken to its limit. Ilumanei keeps the record that others can use, and Olivael keeps the watch that finds out what the record must say. Her cost is what the looking shows. The sky is departing from its pattern, and a woman who will not shade a reading has no way to soften this one.
 
 ## What the Island Keeps
 
@@ -110,7 +110,7 @@ An ordinary Kaliharan keeps the three observances. _[Sílhari]{.name data-type="
 
 The [[affiliation-tharivaan#the-ithakan|Ithakan]] carry the same observances to the works. A custodian, trained from childhood in ecology, seasonal cycles, agriculture and the care of the ancient structures, performs [The Dawn Tending]{.name data-type="lore/custom"} in every weather: the hour before sunrise, a walk around a structure's perimeter, a sequence of words of which half the meaning is lost, a hand laid on its surface in a fixed order.
 
-Maintenance here means tending and procedure and nothing else, because the fabric of the works cannot be worked on. In eight thousand years there has never been anything for a custodian to mend, replace or shore up—only a sequence of actions performed at appointed times. Over eighty centuries the procedures have acquired layers of ritual meaning. The Ithakan perform them as liturgy, with meticulous precision, in the settled conviction that the health of the island depends on it; that conviction does not establish what the teachers intended.
+Maintenance here means tending and procedure and nothing else, because the fabric of the works cannot be worked on. In eight thousand years there has never been anything for a custodian to mend, replace or shore up—only a sequence of actions performed at appointed times. Over eighty centuries the procedures have acquired layers of ritual meaning. The Ithakan perform them as liturgy and to the letter, in the settled conviction that the health of the island depends on it; that conviction does not establish what the teachers intended.
 
 ## The Answering
 
@@ -150,7 +150,7 @@ You will hear a Kaliharan woman called _Koaluethei_ in the market and _Luethei_ 
 
 ## The Ports
 
-[[place-ilovanu|Ilovanu]] and the smaller settlements at [[place-vashuran|Vashurán]], [[place-nalurithan|Nalurithan]] and [[place-telvari|Telvari]] are where the two worlds touch. Centuries of contact with Ankarian, [[lore-taruzelianclt|Taruzelian]] and [[lore-vedyariclt|Vedyaran]] merchants have left them genuinely cosmopolitan: mixed populations, mixed marriages, and well-kept temples of the faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] serving foreign traders, long-settled immigrant families, and Kaliharans who have chosen the cosmopolitan zone over the interior.
+[[place-ilovanu|Ilovanu]] and the smaller settlements at [[place-vashuran|Vashurán]], [[place-nalurithan|Nalurithan]] and [[place-telvari|Telvari]] are where the two worlds touch. Centuries of contact with Ankarian, [[lore-taruzelianclt|Taruzelian]] and [[lore-vedyariclt|Vedyaran]] merchants have left them cosmopolitan: mixed populations, mixed marriages, and well-kept temples of the faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] serving foreign traders, long-settled immigrant families, and Kaliharans who have chosen the cosmopolitan zone over the interior.
 
 A port Kaliharan is not a lesser Kaliharan and is not treated as one. He is understood to be doing necessary work at the boundary, and the interior's distance from him is philosophical and not contemptuous. He is also almost never admitted inland, and both he and the custodians know it, and it is not discussed.
 
@@ -168,7 +168,7 @@ The living cannot affect the dead, and the dead do not reach the living. There i
 
 Ask a Kaliharan of the interior what a person owes, and he answers: the balance first, then the household, then whatever council has asked something of him this season.
 
-He will not say he owes anything to a god, because there is none, and he will not say he owes anything to posterity, because posterity is not separate from the whole. What he means by the balance is that a person is accountable for the condition in which he hands the world on—and that this accounting is continuous, immediate, and visible in the part itself—a stricter arrangement, in his telling, than judgment after death.
+He will not say he owes anything to a god, because there is none, and he will not say he owes anything to posterity, because posterity is not separate from the whole. What he means by the balance is that a person is accountable for the condition in which he hands the world on, and that this accounting is continuous, immediate, and visible in the part itself.
 
 In return the household owes a member a part to tend, a place in its recitation and the use of its name. The lineage owes its kin the feature it is named for and holds, and the memory of how to tend it. A teacher owes a pupil the exact sequence she was taught. The council owes the island the decision about what outsiders may be told. The Whole owes nothing.
 
@@ -180,7 +180,7 @@ The limit is the line. A Bondservant is held in service to a lineage and answera
 
 ## Those Who Cannot Work
 
-A custodian's duties are reduced as strength fails, and retirement is not recognized. The same holds for the household. An old person keeps the part they have tended and the looking, which needs no strength, and the house takes over the carrying and the digging. A person who cannot tend the whole of a part tends what they can reach. The looking needs no strength, and a person too weak to rise watches from the doorway and tells the household the day's page.
+A custodian's duties are reduced as strength fails, and retirement is not recognized. The same holds for the household. An old person keeps the part they have tended and the looking, and the house takes over the carrying and the digging. A person who cannot tend the whole of a part tends what they can reach. The looking needs no strength, and a person too weak to rise watches from the doorway and tells the household the day's page.
 
 ## Shelter, Teaching and Defense
 
@@ -192,12 +192,12 @@ The unit is the household, a line that runs through the mother. Membership is th
 
 ## What the Tending Hides
 
-Every real culture has a blind spot its own thoughtful members argue about, and the Kaliharans' is the exactness itself. A people who hold that the balance has lasted ten thousand years because the practice was never altered find the practice failing, and have only the practice to answer with. Thoughtful Kaliharans dispute when the old way has demonstrably failed, and whether the question is answered by the custodians who convene the councils or by the people who live beside the works that no longer answer.
+The Kaliharans' blind spot is the exactness itself. A people who hold that the balance has lasted ten thousand years because the practice was never altered find the practice failing, and have only the practice to answer with. Thoughtful Kaliharans dispute when the old way has demonstrably failed, and whether the question is answered by the custodians who convene the councils or by the people who live beside the works that no longer answer.
 
 The works are failing, and the Keeper of the Failing Works keeps the count of the white ones at Kuomethei. A household that is not answered on its terrace learns of it from its own account and not from its custodian. The habit of not explaining, which keeps the interior closed to the world, has reached the people it was meant to protect.
 
 :::secret {title="The silence"}
-The silkan who carry the count of failures speak of it to no one outside their rank. A people whose first duty is to hand the world on in the condition they found it keep from their own households how far the world they were handed has gone. The Keeper of the Failing Works holds an office of recent and unadmitted creation, and the Council has never admitted to it.
+The silkan who carry the count of failures speak of it to no one outside their rank. A people whose first duty is to hand the world on in the condition they found it keep from their own households how far the world they were handed has gone. The Keeper of the Failing Works holds an office of recent creation, and the Council has never admitted to it.
 :::
 
 ## See Also {#see-also}
