@@ -33,7 +33,7 @@ South of Belgen-Zalu there is only tribal country, so the selat's villages and e
 : the selat capital, the seat of the Halzi'a, and the home of the chief temple of [[affiliation-qeztu|Qeztu]].
 
 The villages and estate-towns
-: a few hundred to a few thousand people each, clustered on the cultivable ground and the temple estates.
+: the temple estates of Qeztu around Belgen, the canal villages on the cultivable strip and the walled villages near the last fort, fewer with every league south, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

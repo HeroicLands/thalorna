@@ -39,7 +39,7 @@ The gold-road is counted, taxed and escorted, and the counting is where the sela
 : a caravan station in Wagaru Selat where the gold road meets the tribute route from the south
 
 The villages and estate-towns
-: a few hundred to a few thousand people each, clustered on the cultivable ground and the temple estates.
+: the villages and estate-towns beside the gold-road, whose grain goes to the caravans and the mines, and the river farms that supply the stations, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

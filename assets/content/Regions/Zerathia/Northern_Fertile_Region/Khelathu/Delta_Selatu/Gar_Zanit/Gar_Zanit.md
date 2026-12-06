@@ -34,7 +34,7 @@ The Halzi'a of Gar-Zanit is a hereditary governor and a Zabu who commands the le
 
 ## What the City Lives By {#what-the-city-lives-by}
 
-Gar-Zanit lives by flax and linen. The flax is grown on the selat's fields, retted in water, spun and woven in the city and its towns, and sold up and down the river and out through the delta ports. Cloth is also the delta's small coin: a village that has no flax pays its debts in whatever it can weave. The flax-farming villages around the city supply the fiber and take bread-grain and beer in payment, and the weavers eat what those villages grow. Away from the flax the villages and temple estates of [[place-garzanitselt|Gar-Zanit Selat]] grow grain on the usual terms, and the scribes are the one reliable ladder out of the fields. The chief temple and its estates anchor the weaving towns.
+Gar-Zanit lives by flax and linen. The flax is grown on the selat's fields, retted in water, spun and woven in the city and its towns, and sold up and down the river and out through the delta ports. Cloth is also the delta's small coin: a village that has no flax pays its debts in whatever it can weave. The flax-farming villages around the city supply the fiber and take bread-grain and beer in payment, and the weavers eat what those villages grow. Away from the flax the villages and temple estates of [[place-garzanitselt|Gar-Zanit Selat]] grow grain, owing a share of it to the granaries and labor to the canals. The chief temple and its estates anchor the weaving towns.
 
 ## History {#history}
 
