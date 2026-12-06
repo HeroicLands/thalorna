@@ -468,34 +468,34 @@ Skraldthann stands 5'9" tall with a medium build. He has light ruddy skin, gray 
 
 # Dossier {#dossier}
 
-Skraldthann was born into a merchant family of the [[affiliation-kingdmnrgd|Kingdom of Norgaad]], with modest connections but substantial ambition. His father, a trader in fabrics, recognized his son's unusual eye for color and design early. Rather than follow traditional merchant paths, Skraldthann was apprenticed to **Master Tailor [Tvirnmil Ashstrider]{.name data-type="being/npc"}**, one of the finest clothiers in Norgaard's history. For fifteen years, he learned not merely to sew but to understand the subtleties of how fabric moved, how color interacted with skin, how a perfectly fitted garment could transform not just appearance but bearing and confidence.
+Skraldthann was born into a merchant family of the [[affiliation-kingdmnrgd|Kingdom of Norgaad]], with modest connections but substantial ambition. His father, a trader in fabrics, recognized his son's unusual eye for color and design early. Instead of entering the family trade, Skraldthann was apprenticed to **Master Tailor [Tvirnmil Ashstrider]{.name data-type="being/npc"}**, one of the finest clothiers in Norgaad's history. For fifteen years he learned to sew, and with it how fabric moves, how color sits against skin, and how a perfectly fitted garment changes a wearer's bearing and confidence as well as appearance.
 
 After earning his mastership at thirty, Skraldthann established his own workshop in the city's elite district. His designs caught the attention of nobility and high merchants, and within a decade he had become the clothier of choice for anyone of consequence. His garments became status symbols—statements that one was wealthy and discriminating enough to afford Skraldthann's services.
 
-By his fifties, Skraldthann had transformed himself entirely. Where he had once been merely the son of a merchant, he now moved in elite circles, dined with nobility, and shaped the very aesthetics of fashion in his realm. He has never married, pouring his life instead into his art and his business. The scar on his abdomen came from an unspecified incident in his younger days—something he will not discuss, though it occurred during a period when he briefly disappeared from the city.
+By his fifties, Skraldthann had transformed himself entirely. Where he had once been merely the son of a merchant, he now moved in elite circles, dined with nobility, and set the fashions of the realm. He has never married, pouring his life instead into his art and his business. The scar on his abdomen came from an incident in his younger days that he will not discuss; it happened during a period when he briefly disappeared from the city.
 
 ## Psyche
 
 ### Personality
 
-Skraldthann is brilliant, ambitious, and insufferable to those who cannot appreciate his standards. He views his craft as high art and treats it with the seriousness of a sculptor or painter. Unfortunately, he has come to view humanity largely through the lens of whether they are worthy of wearing his creations. He has harsh opinions about bodies he considers unsuitable for his designs, tastes he deems crude, and aesthetic sensibilities he finds pedestrian.
+Skraldthann is brilliant, ambitious, and insufferable to those who cannot appreciate his standards. He views his craft as high art and treats it with the seriousness of a sculptor or painter. He has come to judge people largely by whether they are worthy of wearing his creations. He has harsh opinions about bodies he considers unsuitable for his designs, tastes he deems crude, and aesthetic sensibilities he finds pedestrian.
 
-Despite his arrogance, there is real passion beneath his sharp exterior. When discussing fabric or design, his whole demeanor changes—his eyes light up, his gestures become fluid and expressive, and one can glimpse the young man who fell in love with the clothier's craft decades ago. He is capable of unexpected generosity with those he respects, particularly younger artisans he deems worthy of mentorship.
+His arrogance covers a real passion. When discussing fabric or design, his whole demeanor changes—his eyes light up, his gestures become fluid and expressive, and one can glimpse the young man who fell in love with the clothier's craft decades ago. He is capable of unexpected generosity with those he respects, particularly younger artisans he deems worthy of mentorship.
 
 ### Motivation
 
-Skraldthann is motivated by a desire for recognition and immortality through his art. He wants his name remembered as one of the great clothiers of the age—perhaps of all ages. He also seeks validation that his standards and refusal to compromise are justified, that beauty and excellence are objectively recognizable and worthy of pursuit regardless of cost. Beneath this lies a fear: that his tastes will become obsolete, that fashion will change and leave him irrelevant, that he will be forgotten.
+Skraldthann is motivated by a desire for recognition and immortality through his art. He wants his name remembered as one of the great clothiers of the age—perhaps of all ages. He also seeks validation that his standards and refusal to compromise are justified, that beauty and excellence are objectively recognizable and worthy of pursuit regardless of cost. He is also afraid: afraid that his tastes will become obsolete, that fashion will change and leave him irrelevant, that he will be forgotten.
 
 ### Strengths
 
 Design Skill
-: Skraldthann's ability to envision a garment and understand how it will move, fit, and transform the wearer is extraordinary. He can look at someone and immediately perceive what designs would suit them.
+: Skraldthann can envision a garment and know how it will move, fit, and change its wearer before a stitch is cut. He can look at someone and immediately perceive what designs would suit them.
 
 Master Craftsman
 : His technical skill is outstanding. His stitching is perfect, his understanding of fabric handling is encyclopedic, and his ability to execute complex designs flawlessly is famous.
 
 Knowledge of Rare Materials
-: He has access to fabrics from across the known world and understands their properties in ways most clothiers never achieve. He can identify quality and authenticity at a glance.
+: He has access to fabrics from across the known world and understands their properties better than most clothiers. He can identify quality and authenticity at a glance.
 
 Connections and Influence
 : Through decades in elite circles, Skraldthann has cultivated connections with nobility, wealthy merchants, and influential patrons who value his opinion on matters beyond fashion.
@@ -512,7 +512,7 @@ Rigid Standards
 : His refusal to compromise on his vision, while artistically admirable, has occasionally led him to refuse profitable commissions or to clash with powerful patrons who wanted something different from what he envisioned.
 
 Commercial Naiveté
-: Despite his success, Skraldthann sometimes makes poor business decisions, being motivated by artistic principle rather than profit. He has occasionally taken heavy losses rather than cut corners.
+: Despite his success, Skraldthann sometimes makes poor business decisions for the sake of artistic principle. He has occasionally taken heavy losses rather than cut corners.
 
 Fear of Obsolescence
 : His anxiety about changing fashion and potential irrelevance sometimes drives him to increasingly extreme designs meant to shock and command attention rather than serve his clients.
@@ -536,7 +536,7 @@ Duke [[being-svalthvirhna|Svalthvir Hnarvaruk]]
 ### Enemies
 
 Master Tailor [Knarvthann Vraldumak]{.name data-type="being/npc"}
-: Skraldthann's primary rival, whose more accessible and commercially successful designs have challenged Skraldthann's market dominance. Their competition is a matter of trade but venomous.
+: Skraldthann's primary rival, whose more accessible and commercially successful designs have challenged Skraldthann's market dominance. Their rivalry is over trade, and it is venomous.
 
 [The City Tailors' Guild]{.name data-type="affiliation/guild"}
 : While Skraldthann holds prestigious membership, many guild members resent his elitism and his tendency to poach the best apprentices with promises of training superior to what the guild provides.
@@ -561,16 +561,16 @@ Elite Social Circles of Norgaad
 ## Plot Hooks
 
 A Garment No One May See
-: A cloaked figure offers Skraldthann an astronomical sum to design a single garment with very specific requirements: it must include fabric the client provides (unusual material with strange properties), must be completed in secret, and must never be worn publicly. The client hints that the garment has supernatural significance. Skraldthann must decide whether artistic pride allows him to create something that will never be seen and whether taking the job involves deeper conspiracies.
+: A cloaked figure offers Skraldthann an astronomical sum to design a single garment with very specific requirements: it must include fabric the client provides (unusual material with strange properties), must be completed in secret, and must never be worn publicly. The client hints that the garment has supernatural significance. Skraldthann wants the fee and hates the thought of work no one will see, and before he cuts the cloth he wants to know who the client is and what the fabric does.
 
 The Apprentice's Secret
 : A brilliant young apprentice, [Althmil Skrildendik]{.name data-type="being/npc"}, shows extraordinary talent and potential as a designer. Skraldthann begins mentoring him intensively, planning to eventually name him successor. Then Skraldthann discovers that **Althmil** is secretly selling designs to **Knarvthann Vraldumak**. The betrayal forces Skraldthann to confront whether his isolation and elitism created this outcome, and whether his legacy has already begun to fail.
 
 The Fashion Revolution
-: A movement emerges claiming that fashion should serve all people, not just the wealthy, and that tailors like Skraldthann perpetuate inequality. Charismatic advocates for functional, egalitarian clothing begin gaining traction among common people. Skraldthann's designs are mocked as elitist excess. He must decide whether to fight this movement, adapt to it, or find some synthesis that preserves his artistic integrity.
+: A movement emerges claiming that fashion should serve all people, not just the wealthy, and that tailors like Skraldthann perpetuate inequality. Charismatic advocates for functional, egalitarian clothing begin gaining traction among common people. Skraldthann's designs are mocked as elitist excess. He must decide whether to fight this movement, adapt to it, or make clothes for common people that he can still put his name to.
 
 The Scarred Past
 : Someone from Skraldthann's earlier years—someone he has worked hard to forget—appears with knowledge of the scar and what caused it. They threaten exposure unless Skraldthann undertakes a series of tasks. Investigating reveals that what happened decades ago was far more significant and darker than anyone suspected, potentially involving **magical artifacts or dangerous secrets** that remain relevant.
 
 Coronation Garments
-: The reigning **King of Norgaad** personally commissions Skraldthann to design coronation garments for an heir, granting him unprecedented access to the royal family. This should be the high point of his career, but court intrigues reveal that factions are using the commission as a pawn in larger games. Skraldthann discovers that his designs themselves might carry political significance and be used to make statements about succession and power.
+: The reigning **King of Norgaad** personally commissions Skraldthann to design coronation garments for an heir, granting him unprecedented access to the royal family. This should be the high point of his career, but court factions are using the commission in their quarrel over the succession, and Skraldthann discovers that his designs themselves might be read as statements about who should rule.

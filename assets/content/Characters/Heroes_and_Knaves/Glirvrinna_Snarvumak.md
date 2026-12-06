@@ -454,23 +454,23 @@ Glirvrinna stands 5'7" tall with a light build. She has pale fair skin, blonde h
 
 **Glirvrinna** was born in the [[affiliation-kingdomlgn|Kingdom of Malagna]] to **[[being-mirvirsnarvu|Mirvir Snarvumak]]**, a skilled tentmaker of considerable reputation, and [[being-ilthyra|Ilthira]], a woman known for her excellence in textile dyeing and pattern design. From infancy, she was surrounded by fabrics, dyes, and the rhythmic sounds of looms and needles. Where her father Mirvir was practical—designing tents to withstand mountain gales and desert heat—her mother Ilthira was artistic, creating patterns that made functional items beautiful.
 
-Glirvrinna inherited gifts from both parents, but early on demonstrated her mother's inclination toward artistry over pure function. She trained first under her father, learning structure and practical construction, but spent her true passion studying under her mother, discovering the secrets of dyes and the possibilities of decorative design. At twenty-four, Mirvir retired due to arthritis in his hands and left the shop to Glirvrinna on the condition that she maintain both their family's traditions—functional excellence and artistic beauty.
+Glirvrinna inherited gifts from both parents, but early on demonstrated her mother's inclination toward artistry over pure function. She trained first under her father, learning structure and practical construction, but spent her true passion studying under her mother, discovering the secrets of dyes and the possibilities of decorative design. When she was twenty-four, Mirvir retired with arthritis in his hands and left the shop to Glirvrinna on the condition that she maintain both their family's traditions—functional excellence and artistic beauty.
 
-Since then, Glirvrinna has transformed the family shop at [[place-braldheim|Braldheim]] from a utilitarian tentmaker into a workshop celebrated across Malagna and beyond for bespoke, beautiful, and surprisingly durable textiles. Her commissions are sought by nobles, wealthy merchants, and traveling companies that value appearing grand as much as being protected. At thirty-two, she is unmarried by choice—she sees her craft as her life's partner and views most potential suitors as threats to her independence rather than complements to it.
+Since then, Glirvrinna has transformed the family shop at [[place-braldheim|Braldheim]] from a utilitarian tentmaker into a workshop celebrated across Malagna and beyond for bespoke, beautiful, and surprisingly durable textiles. Her commissions are sought by nobles, wealthy merchants, and traveling companies that value appearing grand as much as being protected. At thirty-one, she is unmarried by choice—she sees her craft as her life's partner and views most suitors as a threat to her independence.
 
 ## Psyche
 
 ### Personality
 
-Glirvrinna is animated, passionate, and wholly absorbed in her creative work. She experiences conversation as secondary to the world of form, color, and texture; people are interesting primarily as they relate to art. This makes her seem scattered or self-absorbed to those who don't understand her nature, though those who work with her recognize a mind operating at considerable depth, just not on conventional social channels.
+Glirvrinna is animated, passionate, and wholly absorbed in her creative work. She experiences conversation as secondary to the world of form, color, and texture; people are interesting primarily as they relate to art. This makes her seem scattered or self-absorbed to those who don't understand her nature, though those who work with her know how much thought goes into everything she makes.
 
-She is ambitious in an artistic sense—not seeking power or wealth but recognition that her work equals that of the great painters, sculptors, and craftspeople of the realm. She views each commission as an opportunity to advance her technique and prove that textiles are capable of conveying the same aesthetic sophistication as more "elevated" arts. She can be frustrated by clients who want beauty but refuse to pay the price such artistry demands, or who compromise her vision for practicality.
+She is ambitious in an artistic sense—not seeking power or wealth but recognition that her work equals that of the great painters, sculptors, and craftspeople of the realm. She views each commission as an opportunity to advance her technique and prove that textiles can be as fine as the more "elevated" arts. She can be frustrated by clients who want beauty but refuse to pay the price such artistry demands, or who compromise her vision for practicality.
 
 Despite her artistic temperament, Glirvrinna is surprisingly pragmatic about the business aspects of her work. She maintains scrupulous records, meets deadlines (mostly), and understands that her vision must occasionally bend to client reality. However, her pragmatism has limits—she will refuse work that compromises her principles, losing profitable commissions rather than create something she considers mediocre.
 
 ### Motivation
 
-Glirvrinna is driven by a desire to create beauty that endures, to produce work that moves the heart and demonstrates that functional craft and artistic expression can be joined rather than opposed. She also harbors a quiet wound from always being compared to her father—recognized as talented but somehow derivative of his example rather than an original in her own way. She works, in part, to establish that Glirvrinna Snarvumak is an artist in her own standing and not only Mirvir's daughter.
+Glirvrinna is driven by a desire to create beauty that endures, to produce work that moves the heart, and to show that useful craft and art can be the same work. It also hurts her to be compared always to her father—recognized as talented but somehow derivative of his example rather than an original in her own way. She works, in part, to establish that Glirvrinna Snarvumak is an artist in her own standing and not only Mirvir's daughter.
 
 ### Strengths
 
@@ -478,16 +478,16 @@ Extraordinary Decorative Technique
 : Glirvrinna's embroidery, dyeing, and pattern design are superb. Her work conveys emotion and narrative through purely textile means, creating garments and furnishings that tell stories through color and form.
 
 Color Theory Mastery
-: She possesses an intuitive understanding of how colors interact, complement, and transform each other. Her dye work produces hues that seem impossible—shades of green that appear to shift in different light, crimsons that seem to pulse with warmth.
+: She understands by instinct how colors sit together and change one another. Her dyes produce hues that seem impossible—shades of green that appear to shift in different light, crimsons that seem to pulse with warmth.
 
 Innovative Design
-: While rooted in traditional forms, Glirvrinna's designs push boundaries, incorporating techniques and combinations that are truly novel. Her work frequently becomes copied by lesser artisans attempting to replicate her success.
+: While rooted in traditional forms, Glirvrinna's designs use techniques and combinations that no other workshop uses. Her work frequently becomes copied by lesser artisans attempting to replicate her success.
 
 Steady Production
 : Despite her focus on beauty, she has learned to balance artistic ambition with practical schedules. She manages her workshop expertly, maintaining quality while meeting deadlines that would overwhelm less organized makers.
 
 Patron Engagement
-: Unlike many artists, Glirvrinna enjoys discussing commissions with clients, translating their desires into artistic visions. She can elevate a vague request into something beautiful through collaborative process.
+: Unlike many artists, Glirvrinna enjoys discussing commissions with clients, translating their desires into artistic visions. She can turn a vague request into something beautiful by working it out with the client.
 
 ### Weaknesses
 
@@ -504,7 +504,7 @@ Limited Technical Diversity
 : Her genius lies in decoration and artistry, but she is less skilled at the structural engineering and advanced construction techniques her father mastered. Complex structural problems cause her frustration.
 
 Financial Naïveté
-: She undercharges for her work, not fully valuing her own skill. She has lost money on commissions that consumed more time and materials than initially calculated, reflecting poor business acumen despite her pragmatic inclinations.
+: She undercharges for her work, not fully valuing her own skill. She has lost money on commissions that consumed more time and materials than she calculated; her pragmatism does not reach her prices.
 
 ## Social
 
