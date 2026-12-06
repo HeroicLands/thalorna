@@ -55,7 +55,7 @@ Symbol
 : A lotus with golden petals
 
 Pronunciation
-: _VYAH-len-drah_
+: _vyah-LEN-drah_
 
 Pantheon
 : [[affiliation-vrnkpnthn|Varnuka Pantheon]]
@@ -64,13 +64,13 @@ Pantheon
 
 In Varnukan theology, Vyalendra is the architect of existence. He gave shape to the earth, the skies and all living things, and he gives shape to every new work of human making. Varnukan theology holds that every founded city, every raised temple, every dedicated bridge and irrigation channel repeats the original act of cosmic shaping in miniature. To build well is to serve him, and to build poorly is to mar the pattern the world itself was made from.
 
-His worship is strongest in the cities of the [[place-vedyarargn|Vedyara Region]], where he is invoked at the founding of settlements, the laying of foundations and the consecration of public works. Master architects, temple-builders and the shrenis of masons and engineers all maintain household shrines to him. At [[affiliation-rajeprjnpd|Rajepur]] the great Vyalendra temple is the heart of the janpoda, and its senior priest convenes the sabhra. [[affiliation-triyangasampradeya|Triyanga-sampradeya]] reads him as one form of three, and [[affiliation-vyalendravada|Vyalendravada]] holds him supreme.
+His worship is strongest in the cities of the [[place-vedyarargn|Vedyara Region]], where he is invoked at the founding of settlements, the laying of foundations and the consecration of public works. Master architects, temple-builders and the shrena of masons and engineers all maintain household shrines to him. At [[affiliation-rajeprjnpd|Rajepur]] the great Vyalendra temple is the heart of the janpoda, and its senior priest convenes the sabhra. [[affiliation-triyangasampradeya|Triyanga-sampradeya]] reads him as one form of three, and [[affiliation-vyalendravada|Vyalendravada]] holds him supreme.
 
 ### What You See at His Temples
 
 He is pictured as a figure of serene focus, often four-armed, holding the tools of creation: the compass of proportion, the measuring cord, the chisel, and the lotus of perfected form. The golden lotus is the moment in which the formless takes form, pattern opening out of possibility.
 
-Three objects carry the cult. The golden lotus medallion is worn by master craftsmen and senior clergy as a sign of their vocation. The measuring cord is a knotted ritual cord used in the consecration of new foundations. The carved foundation-stone is the first stone of any major construction, incised with an invocation to the god, and the priesthood lays it in the [Rite of the First Stone]{.name data-type="lore/custom"}.
+His sacred objects are the tools of a builder. The golden lotus medallion is worn by master craftsmen and senior clergy as a sign of their vocation. The measuring cord is a knotted ritual cord used in the consecration of new foundations. The carved foundation-stone is the first stone of any major construction, incised with an invocation to the god, and the priesthood lays it in the [Rite of the First Stone]{.name data-type="lore/custom"}.
 
 The **Shilpra-Kalas**, his crafting spirits, are minor celestial kin who inspire mortals in art, architecture and innovation. Artisans report their presence as a quiet clarity of mind at moments of breakthrough.
 

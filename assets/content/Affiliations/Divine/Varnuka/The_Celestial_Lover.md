@@ -53,7 +53,7 @@ Symbol
 : A blooming lotus entwined with flowering vines
 
 Pronunciation
-: _KAH-mah-vrah-tah_
+: _kah-mah-VRAH-tah_
 
 Pantheon
 : [[affiliation-vrnkpnthn|Varnuka Pantheon]]
@@ -66,7 +66,7 @@ He is the patron of lovers, the newly married and those hoping for a child, and 
 
 The image is a youthful figure of great beauty, garlanded with flowers, holding a lotus and playing a stringed instrument. His bow is a bow of sugarcane, and his arrows are the five arrows of desire, each fletched with a different flower. His colors are the rose of dawn and the deep green of the flowering garden.
 
-Three objects carry the cult. The floral garland is worn by the clergy, offered to images of the god, and placed on the shoulders of newly married couples. Scented oil is consecrated in the temple and used in the rites of marriage and of prayer for conception. The sugarcane bow and flower-arrow are a ceremonial instrument, carried at festivals.
+Garland, oil and bow are his sacred objects. The floral garland is worn by the clergy, offered to images of the god, and placed on the shoulders of newly married couples. Scented oil is consecrated in the temple and used in the rites of marriage and of prayer for conception. The sugarcane bow and flower-arrow are a ceremonial instrument, carried at festivals.
 
 ### What the Devout Do
 

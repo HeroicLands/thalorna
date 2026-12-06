@@ -80,18 +80,18 @@ Emphasis
 : Monistic; scholarly; tied to the building trades and the great academies
 
 Pronunciation
-: _VYAH-len-drah-VAH-dah_
+: _vyah-len-drah-VAH-dah_
 
 Pantheon
 : [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 
-"Twenty years you laid courses of stone and never asked why the joints were staggered. Here you will be asked to say why, and then to say it to a council." An **Antevosin** ("One who dwells near") of some seasons' standing says this to the newly arrived mason of mature age who has traded the yard for the academy. The new acolyte is typical of the order: many Antevasins come from the building trades and the academies, and they arrive with their hands already trained.
+"Twenty years you laid courses of stone and never asked why the joints were staggered. Here you will be asked to say why, and then to say it to a council." An **Antevosin** ("One who dwells near") of some seasons' standing says this to the newly arrived mason of mature age who has traded the yard for the academy. The new acolyte is typical of the order: many Antevosins come from the building trades and the academies, and they arrive with their hands already trained.
 
 The Vyalendravada is a monistic sect and one of the oldest philosophical schools in the Varnukan tradition. It holds [[lore-vyalendradty|Vyalendra]] to be the single supreme deity from whom the whole pantheon emanates, and it reads the other gods as particular expressions of his shaping work. [[lore-mahajayadty|Mahajaya]] is the shape sustained, [[lore-rasikaradty|Rasikara]] the shape broken for reshaping, and [[lore-kalavratadty|Kalavrata]] the shape released at its term. To worship the pantheon honestly, in this doctrine, is to worship Vyalendra through whichever aspect the occasion asks for.
 
 ### The Sect and Its Neighbors
 
-The sect is strongest among the building trades, the great shrenis of masons and architects, and the philosophical academies of the [[place-vedyarargn|Vedyara Region]]. Its temples are fewer than the [[affiliation-triyangasampradeya|Triyanga-sampradeya]]'s, and they are magnificent buildings. A well-proportioned temple, the sect holds, is the fullest argument the doctrine has. Its priests are often trained as deeply in geometry and engineering as in theology, and several of the great public works of the Vedyaran cities are the sect's.
+The sect is strongest among the building trades, the great shrena of masons and architects, and the philosophical academies of the [[place-vedyarargn|Vedyara Region]]. Its temples are fewer than the [[affiliation-triyangasampradeya|Triyanga-sampradeya]]'s, and they are magnificent buildings. A well-proportioned temple, the sect holds, is the fullest argument the doctrine has. Its priests are often trained as deeply in geometry and engineering as in theology, and several of the great public works of the Vedyaran cities are the sect's.
 
 Relations with the orthodox Triyanga-sampradeya are cordial and not without friction. Orthodox priests call the Vyalendravada's reading of the lesser gods reductive. Its scholars call the orthodox triad a teaching convenience mistaken for the deepest truth. Most Vedyarans move freely between the temples of both.
 
@@ -103,11 +103,11 @@ An Antevosin is an acolyte, often of mature age, drawn from the building trades 
 
 ### Rites and Festivals
 
-The [Tracing of the Pattern]{.name data-type="lore/custom"} is a daily rite in which the temple's central diagram is refreshed in chalk on the sanctum floor and the priest walks its lines, naming the aspects as he passes each. The [Student's Dialectic]{.name data-type="lore/custom"} is held weekly: Achoryas and senior Antevasins gather for a formal philosophical exchange on a chosen point of doctrine, with the Parema-Achorya presiding.
+The [Tracing of the Pattern]{.name data-type="lore/custom"} is a daily rite in which the temple's central diagram is refreshed in chalk on the sanctum floor and the priest walks its lines, naming the aspects as he passes each. The [Student's Dialectic]{.name data-type="lore/custom"} is held weekly: Achoryas and senior Antevosins gather for a formal philosophical exchange on a chosen point of doctrine, with the Parema-Achorya presiding.
 
 The [Consecration of the Pattern]{.name data-type="lore/custom"} is performed at the completion of a temple or major civic work. The proportions of the work are shown to conform to the canonical cosmic diagram, and the work is dedicated as an offering. The [Great Dialectic]{.name data-type="lore/gathering"} is an annual philosophical assembly at the chief temple of each large city. It lasts three days and ends with the public statement of the sect's position on any question of the year.
 
-The [Founder's Day]{.name data-type="lore/gathering"} falls at the spring equinox and commemorates the semi-legendary first articulation of the doctrine. New works are dedicated and new Antevasins formally admitted.
+The [Founder's Day]{.name data-type="lore/gathering"} falls at the spring equinox and commemorates the semi-legendary first articulation of the doctrine. New works are dedicated and new Antevosins formally admitted.
 
 ### Ordeals for Favor
 
@@ -123,4 +123,4 @@ The [Academy of the Shining Pattern]{.name data-type="affiliation"} is the philo
 
 ### Geographic Presence
 
-Vyalendravada is strongest in the old scholarly capitals of Vedyara and in cities where the building shrenis hold particular political weight. It has little presence in the villages, and its priests are rarely found traveling rural circuits.
+Vyalendravada is strongest in the old scholarly capitals of Vedyara and in cities where the building shrena hold particular political weight. It has little presence in the villages, and its priests are rarely found traveling rural circuits.

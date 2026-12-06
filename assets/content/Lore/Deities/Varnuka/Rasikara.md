@@ -10,9 +10,9 @@ data: {packFolder: deitiesvarnuka, culture: vedyariclt}
 
 _The Flame of Renewal—a lean, burning figure standing within a ring of broken chains._
 
-In Vedyari theology, Rasikara is fire and the change fire compels. He is the burning that strips corruption away and the kindling that starts new growth.
+Rasikara is fire and the change fire compels. He is the burning that strips corruption away and the kindling that starts new growth.
 
-In this theology, [[lore-mahajayadty|Mahajaya]] preserves and [[lore-vyalendradty|Vyalendra]] shapes; Rasikara breaks. Vedyari theology holds the breaking sacred. Without the forest-fire there is no green flush of new shoots, without the fever's crisis no end to the sickness, without the cremation no release of the soul from what it has been.
+In Vedyari theology [[lore-mahajayadty|Mahajaya]] preserves, [[lore-vyalendradty|Vyalendra]] shapes and Rasikara breaks, and the breaking is sacred. Without the forest-fire there is no green flush of new shoots, without the fever's crisis no end to the sickness, without the cremation no release of the soul from what it has been.
 
 He is venerated for courage and not for comfort. The courage asked is to meet what must be destroyed with the fire proper to the task, no more and no less.
 

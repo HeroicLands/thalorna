@@ -10,7 +10,7 @@ data: {packFolder: deitiesvarnuka, culture: vedyariclt}
 
 _The Celestial Lover—a youth garlanded with flowers, a sugarcane bow strung with five flower-arrows._
 
-In Vedyari theology, Kamavrata is desire and the creative joy that issues from it. He is the god of lovers, of the newly married and of those hoping for a child. He is also the god of poetry, music, dance, sculpture, the preparation of scented oils and the keeping of gardens, the arts by which the beauty of the world is drawn out and celebrated.
+Kamavrata is desire, and the creative joy that issues from it. He is the god of lovers, of the newly married and of those hoping for a child. He is also the god of poetry, music, dance, sculpture, the preparation of scented oils and the keeping of gardens, the arts by which the beauty of the world is drawn out and celebrated.
 
 The pantheon reckons his work the counterpart of [[lore-vyalendradty|Vyalendra]]'s. Vyalendra gives the world its form and Kamavrata gives it its delight. Vedyari theology holds the two necessary to each other, and no worshipper is asked to choose between them.
 
