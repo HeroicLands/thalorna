@@ -17,9 +17,9 @@ data:
   gender: male
   species: humanflk
   born: unknown
-  height: 5' 9"
-  weight: 181 lbs
-  frame: medium
+  height: 6' 3"
+  weight: 230 lbs
+  frame: heavy
   appearance:
     eye_color: blue
     hair_color: dark_blonde

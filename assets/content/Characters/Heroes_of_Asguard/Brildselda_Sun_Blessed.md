@@ -17,9 +17,9 @@ data:
   gender: female
   species: humanflk
   born: unknown
-  height: 5' 9"
-  weight: 196 lbs
-  frame: massive
+  height: 5' 6"
+  weight: 140 lbs
+  frame: medium
   appearance:
     eye_color: green
     hair_color: red
