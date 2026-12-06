@@ -378,9 +378,9 @@ Ghorigios stands 5'10" with a medium, well-proportioned frame that moves with th
 
 # Dossier {#dossier}
 
-Ghorigios was born into a minor Bizarian merchant family and chose military service partly from inclination and partly from need when the family's business failed. He joined the bazaar patrol at nineteen and found he was good at the work. His record holds no dramatic arrests and no famous cases, and nothing in it has earned him a promotion, but the bazaar's evenings are quiet under him. Its stallholders say he sees a brawl coming before the men in it know.
+Ghorigios was born into a minor Bizarian merchant family and chose military service partly from inclination and partly from need when the family's business failed. He joined the bazaar patrol at nineteen and found he was good at the work. His record holds no dramatic arrests and no famous cases, nothing that marks a man for higher office, but the bazaar's evenings are quiet under him. Its stallholders say he sees a brawl coming before the men in it know.
 
-Now thirty-eight, he commands the evening bazaar patrol and keeps order in the bazaars of [[place-karvashion2|Karvashion]], where the spices, silk, incense and gemstones of the east first pass into League hands. His patrol answers to the [[affiliation-karvashion|council of caravansary masters and merchant-princes]]. His thick mustache has gone more gray than black. He looks half asleep at his post, and people underestimate him on sight.
+Now thirty-eight, he commands the evening bazaar patrol and keeps order in the bazaars of [[place-karvashion2|Karvashion]], where the spices, silk, incense and gemstones of the east first pass into League hands. His patrol answers to the [[affiliation-karvashion|council of caravansary masters and merchant-princes]]. His thick mustache has gone more gray than blond. He looks half asleep at his post, and people underestimate him on sight.
 
 Ghorigios knows what being underestimated is worth. Thieves and crooked merchants watch for loud, obvious authority, and they do not watch the sleepy guard bent over his paperwork. He has worked behind that face since he joined the patrol.
 
@@ -424,7 +424,7 @@ The Merchant in Irons
 : Months ago Ghorigios arrested a merchant for smuggling contraband on what seemed solid evidence. New evidence now suggests that the merchant was framed with paid witnesses and false documents. To clear him, Ghorigios must prove perjury and bribery against witnesses he once believed, and the merchant stays in prison on his arrest until he does.
 
 The Ransom
-: A wealthy merchant who has been paying protection money to Khasrikon comes to Ghorigios privately. She says her family has been taken, and that Khasrikon demands more ransom although she has already paid extraordinary sums. She asks him to help rescue them. That means moving openly against the criminal order Ghorigios has long managed, and the kidnappers have not said how long they will wait.
+: A wealthy merchant who has been paying protection money to Khasrikon comes to Ghorigios privately. She says her family has been taken, and that Khasrikon demands more ransom although she has already paid extraordinary sums. She asks him to help rescue them. That means moving openly against the criminal order Ghorigios has long managed, and her family is still in Khasrikon's hands.
 
 :::secret {title="What the Game Master knows"}
 The criminals behind the merchant robberies are protected by Bazaar Master Agóranash, who takes Khasrikon's bribes to look away. Agóranash has been Ghorigios's patron and protector for years, and when Ghorigios brings him the pattern he knows at once what it means.

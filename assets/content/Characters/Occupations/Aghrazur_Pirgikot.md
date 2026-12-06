@@ -388,7 +388,7 @@ Now twenty-nine, Ághrazur is known as reliable and expensive. He has saved enou
 
 ### Personality
 
-Ághrazur is quiet, a man whose size has long done his talking for him. He watches before he acts and is patient with anyone struggling to explain themselves. His humor is dry and rare, and an employer's account of his own cargo is its favorite target.
+Ághrazur is quiet, a man whose size has long done his talking for him. He watches before he acts and is patient with anyone struggling to explain themselves. His humor is dry and rare, and it fastens on the absurd.
 
 ### Motivation
 
