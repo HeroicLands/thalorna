@@ -10,7 +10,7 @@ data: {banner: creaturebnr, packFolder: loretotems}
 
 ![[icon-hawktotem|Hawk]]{float=top-left size=medium}
 
-Observant and swift, hawks use their sharp vision to spot prey from great distances and strike with incredible speed and accuracy.
+Observant and swift, hawks use their sharp vision to spot prey from great distances and strike fast and true.
 
 ## Human Personality
 
@@ -26,7 +26,7 @@ Positive
 : Highly observant, quick-witted, and effective.
 
 Negative
-: May be impulsive and overly focused, potentially missing broader contexts.
+: May be impulsive and overly focused, and may miss the wider picture.
 
 Minor Trait ([[thalorna-note-trauma-focused|Focused]])
 : Locks onto a task with intense concentration, sometimes becoming so absorbed that everything else fades into the background.

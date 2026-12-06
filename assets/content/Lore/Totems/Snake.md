@@ -14,7 +14,7 @@ Silent and patient, snakes are stealthy hunters that rely on ambush tactics, wai
 
 ## Human Personality
 
-A Snake person moves stealthily and waits for the right moment to strike. The surface is calm, and when action is needed it is decisive and effective.
+A Snake person moves stealthily and waits for the right moment to strike. Such a person seems calm on the surface, and acts decisively and effectively when action is needed.
 
 Physical
 : Sinuous, fluid movements; steady gaze.

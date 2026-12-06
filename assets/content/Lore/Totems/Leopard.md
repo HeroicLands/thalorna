@@ -14,7 +14,7 @@ Independent and secretive, leopards are solitary predators that prefer to hunt a
 
 ## Human Personality
 
-The Leopard person is self-reliant and keeps to themselves. Successes are hidden from others so as not to draw attention.
+The Leopard person is self-reliant and keeps to themselves. Such a person hides successes from others so as not to draw attention.
 
 Physical
 : Lean and muscular; quiet and agile.

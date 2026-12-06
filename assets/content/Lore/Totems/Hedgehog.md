@@ -14,7 +14,7 @@ Defensive and solitary, hedgehogs rely on their spines for protection and prefer
 
 ## Human Personality
 
-Hedgehog people stay hidden and alone, and rely on their defenses when they must deal with others. Solitude is chosen over company.
+Hedgehog people keep to themselves, and raise their defenses when they must deal with others. They choose solitude over company.
 
 Physical
 : Small, round build; defensive body language.
