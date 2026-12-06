@@ -34,7 +34,6 @@ data:
     nose: broad
     brow: straight
     mouth: full
-    extra_features: [a tally cord wound around her wrist]
   packFolder: kiichchikixilankul
 ---
 

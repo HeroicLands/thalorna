@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, artisan]
+  archetypes: [artisan]
   occupation: Delegate of Koathevoi
   lore: []
   culture: kaliharanclt

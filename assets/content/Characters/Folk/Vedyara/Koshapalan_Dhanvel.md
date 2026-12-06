@@ -26,7 +26,7 @@ data:
     skin_color: tanned
     complexion: [clear]
     hair_style: short
-    extra_features: ["A keeper of lac and resin, with sticky fingers"]
+    extra_features: [resin-stained fingers]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}

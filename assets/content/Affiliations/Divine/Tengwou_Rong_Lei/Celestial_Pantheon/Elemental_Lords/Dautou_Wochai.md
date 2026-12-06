@@ -3,7 +3,7 @@ shortcode: daotouwochai
 name: {full: Dautou Wochai}
 type: affiliation
 subType: faithtradition
-description: "Metal."
+description: "The Elemental Lord of Metal in the Celestial Order, who keeps the registry of every celestial seal and classifies base, precious, worked and ritual metal."
 tags: [celestial-order, elemental-lord, metal]
 data:
   banner: faithbnr
@@ -67,9 +67,9 @@ sohl: {system: {commonSkills: []}}
 
 ## Dautou Wochai—The Lord of Metal
 
-The Elemental Lord of Metal, manifests in the celestial records as a figure of absolute rigidity and reflection—an official whose appearance never varies, whose rulings are issued in identical format regardless of circumstance, whose authority extends equally across all classifications of metal without preference or exception. Some [[lore-tanchei|Tanchei]] scholars suggest that Dautou Wochai does not merely _administrate_ the metallic element but _is_ the principle of hardness itself made bureaucratic: unyielding, reflective, and utterly indifferent to appeal.
+Dautou Wochai, the Elemental Lord of Metal, appears in the celestial records as an official of fixed rigidity: his appearance never varies, his rulings are issued in identical format whatever the circumstance, and his authority runs equally across every classification of metal. Some [[lore-tanchei|Tanchei]] scholars hold that he _is_ the principle of hardness made bureaucratic as well as its administrator: unyielding, reflective and indifferent to appeal.
 
-Like all Elemental Lords, Dautou Wochai answers directly to the Jade Sovereign ([[lore-weizhuodty|Weizhwo]] Daunei) rather than to a specific bureau overseer. His authority extends across all manifestations of metal—precious and base, worked and raw, decorative and functional. In the Tantsou cosmology, metal is not merely a material substance but a _category of being_: the hard boundary that separates one thing from another, the reflective surface that reveals truth, the conductor of forces that would otherwise dissipate. Dautou Wochai administers all of these simultaneously, maintaining the distinction between metal-as-boundary and metal-as-substance with obsessive precision.
+He answers to the Jade Sovereign ([[lore-weizhuodty|Weizhwo]] Daunei) directly, as each Elemental Lord does, and to no bureau overseer. His authority covers metal precious and base, worked and raw, decorative and functional. In the Tantsou cosmology metal is a _category of being_ as well as a material: the hard boundary that separates one thing from another, the reflective surface that reveals truth, the conductor of forces that would otherwise dissipate. Dautou Wochai administers all of these at once and keeps the line between metal-as-boundary and metal-as-substance exact.
 
 ### The Classification of Metals
 
@@ -77,7 +77,7 @@ The Lord of Metal maintains the boundary between four primary administrative cat
 
 **Base Metals (Wochau Zhou)**—Iron, copper, tin, lead, and other common metallurgical materials. This category includes the raw ore in the earth (supervised jointly with [[lore-wengdaozhouwodty|Wengdau Zhouwo]], the Earth Lord), its extraction and initial refinement, and its delivery to craftspeople. Dautou Wochai delegates most routine supervision of this category to the clerk-spirit [Tuigui]{.name data-type="lore/spirit"}, who maintains the registry of all known ore deposits and their spiritual allocations. A mining operation that wishes to extract metal from a given site must file a petition through proper channels, requesting authorization from both Dautou Wochai and the territorial Earth Official (Touwo).
 
-**Precious Metals (Wochai Fa)**—Gold, silver, platinum, and rarer metallic substances of ceremonial or commercial value. This category is supervised with particular strictness, since precious metals serve as the material substrate for the seals that authenticate celestial documents. A single falsified seal could theoretically compromise the integrity of the entire celestial filing system. For this reason, Dautou Wochai maintains direct personal oversight of the precious metal registry and delegates its supervision to no clerk-spirit. Access to precious metals requires not merely a petition but a character assessment filed by the requesting party's household monitor (Tsaiken) and explicit approval from the local Touwo (territorial administrator).
+**Precious Metals (Wochai Fa)**—Gold, silver, platinum, and rarer metallic substances of ceremonial or commercial value. This category is supervised with particular strictness, since precious metals serve as the material substrate for the seals that authenticate celestial documents. A single falsified seal could theoretically compromise the integrity of the entire celestial filing system. For this reason, Dautou Wochai maintains direct personal oversight of the precious metal registry and delegates its supervision to no clerk-spirit. Access to precious metals requires a petition and a character assessment filed by the requesting party's household monitor (Tsaiken) and explicit approval from the local Touwo (territorial administrator).
 
 **Worked Metals (Ho Wochai)**—Tools, weapons, decorative objects, and ceremonial implements forged or cast from metallic material. This category overlaps with the [[affiliation-zhenho|Bureau of Transformation]] (Ho Sei) and creates significant jurisdictional tension. The formal understanding is that Dautou Wochai maintains authority over the _metallic integrity_ of the finished object (its purity, hardness, and reflective properties) while [[affiliation-zhenho|Zhinho]] of the Bureau of Transformation claims authority over the _functional transformation_ involved in the working (the forging, casting, and shaping). In practice, disputes over where metalworking ends and transformation begins are filed constantly with the [[affiliation-weizhuo|Supreme Administrative Court]].
 
@@ -93,7 +93,7 @@ A tertiary administrative burden falls to Dautou Wochai through his role in the 
 
 ### Mortal Engagement
 
-Mortals petition Dautou Wochai through formal offerings at temple shrines dedicated to the Elemental Lord, through the burning of spirit-documents requesting metallic prosperity or protection, or through the mediation of the Tanchei priesthood. Petitions to Dautou Wochai are characteristically formal and rigid—the Lord of Metal will not accept improvised or emotionally-charged prayers. All petitions must be filed according to established protocol, with correct spacing, proper seal placement, and unambiguous language.
+Mortals petition Dautou Wochai through formal offerings at temple shrines dedicated to the Elemental Lord, through the burning of spirit-documents requesting metallic prosperity or protection, or through the mediation of the Tanchei priesthood. Petitions to Dautou Wochai are characteristically formal and rigid—the Lord of Metal accepts no improvised or emotional prayer. All petitions must be filed according to established protocol, with correct spacing, proper seal placement, and unambiguous language.
 
 **Blacksmiths and Metalworkers** form the primary petitioning constituency. A smith petitions Dautou Wochai before beginning work with a new ore source, requesting that the metal comply with technique and expectation. Unlike petitions to [[lore-wojingjadty|Wojing Ja]] (the Fire Lord), which focus on the behavior of the flame, petitions to Dautou Wochai focus on the _integrity_ and _responsiveness_ of the metal itself. A smith might petition: "Grant that this iron, being drawn from the [Tuichai]{.name data-type="place/site"} mines and identified in the registry as Wochai-grade base metal, shall maintain its purity through the forging process and respond reliably to temperature and technique." The metal's responsiveness to the smith's craft is understood as a celestial administrative grace, not a mechanical property.
 
@@ -101,7 +101,7 @@ Mortals petition Dautou Wochai through formal offerings at temple shrines dedica
 
 **Merchants and Traders** handling precious metals petition Dautou Wochai for protection against adulteration and theft. A trader transporting gold across trade routes may offer to the Lord of Metal in hopes that the precious metal will remain unmolested and maintain its purity during transit.
 
-**Temple Officials and Record-Keepers** petition Dautou Wochai as part of routine maintenance of the bureaucratic infrastructure. New seals must be registered; old seals must be properly retired and recycled. The creation of new official documents that require authentic metallic seals flows through Dautou Wochai's office, making the Lord of Metal a subtle but essential gatekeeper in the celestial administrative system.
+**Temple Officials and Record-Keepers** petition Dautou Wochai as part of routine maintenance of the bureaucratic infrastructure. New seals must be registered; old seals must be properly retired and recycled. The creation of new official documents that require authentic metallic seals flows through Dautou Wochai's office, so the Lord of Metal stands at a gate every new document must pass.
 
 ### See Also
 

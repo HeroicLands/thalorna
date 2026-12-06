@@ -26,7 +26,6 @@ data:
     skin_color: tawny
     complexion: [smooth]
     hair_style: cropped
-    extra_features: ["A magistrate's cord, worn thin"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

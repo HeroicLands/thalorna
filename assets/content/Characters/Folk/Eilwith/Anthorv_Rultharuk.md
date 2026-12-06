@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [vuldstead]
-  affiliations: {jrldmstrmvld: {rank: 5, office: Hersvald}}
+  affiliations: {jrldmstrmvld: {rank: 4, office: Hersvald}}
   socialTies: {being-vrithorvmrvd: patron}
   gender: male
   species: humanflk

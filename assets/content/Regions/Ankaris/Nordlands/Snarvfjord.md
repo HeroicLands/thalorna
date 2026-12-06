@@ -3,7 +3,7 @@ shortcode: snarvfjord
 name: {full: Snarvfjord}
 type: place
 subType: settlement
-description: "A fjord seat of the Nordlands, the court of the cautious Jarl Hvurnvir in the songs of the Age of Halls, who decides nothing of weight without Hnirmil the Wise."
+description: "A fjord seat of the Nordlands under Jarl Glarvthann Skyreader, who decides nothing of weight without his counselor Nalthorv Firstword, as Jarl Hvurnvir of the songs decided nothing without Hnirmil the Wise."
 tags: []
 data:
   demonym: null
@@ -14,7 +14,7 @@ data:
   market: local
   government: jrldmfsnrvfj
   packFolder: nordlands
-  notes: "A fjord seat of the Nordlands, the court of the cautious Jarl Hvurnvir in the songs of the Age of Halls, who decides nothing of weight without Hnirmil the Wise."
+  notes: "A fjord seat of the Nordlands under Jarl Glarvthann Skyreader, who decides nothing of weight without his counselor Nalthorv Firstword, as Jarl Hvurnvir of the songs decided nothing without Hnirmil the Wise."
 ---
 
 ## Overview {#overview}
@@ -25,7 +25,7 @@ Snarvfjord is a fjord seat of the [[place-nrdlndsrgn|Nordlands]], and the songs 
 
 ## A Cautious Court
 
-In the song, Jarl Hvurnvir is a cautious ruler who makes no major decision without first hearing [[being-hnirvmylwise|Hnirmil the Wise]], to whom he gives shelter, resources and access to his court in exchange for guidance on war and diplomacy. Hvurnvir belongs to the song. The jarls of Snarvfjord who come after him have kept a counselor's seat beside their own, and the court still runs at the pace of that caution. A petitioner who wants an answer from Snarvfjord learns to put the case to whoever sits in Hnirmil's seat first.
+In the song, Jarl Hvurnvir is a cautious ruler who makes no major decision without first hearing [[being-hnirvmylwise|Hnirmil the Wise]], to whom he gives shelter, resources and access to his court in exchange for guidance on war and diplomacy. Hvurnvir belongs to the song. The jarls of Snarvfjord who come after him have kept a counselor's seat beside their own, and the court still runs at the pace of that caution. The present jarl is [[being-glrvthnskyrdr|Glarvthann Skyreader]], and the seat beside his is held by his counselor, [[being-nlthrvfrstwrd|Nalthorv Firstword]]. A petitioner who wants an answer from Snarvfjord learns to put the case to Nalthorv first.
 
 ## The Name
 
@@ -33,14 +33,20 @@ The name warns of the water: _snarv-_ is the hour before weather arrives, and th
 
 ## The Present {#present}
 
-The court at the head of the fjord decides slowly and on counsel. The jarl takes no major step on war or diplomacy before the counselor in Hnirmil's seat has been heard, so an envoy or petitioner is routed to that seat first and the hall moves only after. Boatmen read the sky before they leave the shore, because squalls come down the fjord fast.
+The court at the head of the fjord decides slowly and on counsel. Jarl Glarvthann takes no major step on war or diplomacy before Nalthorv Firstword, the counselor in Hnirmil's seat, has been heard, so an envoy or petitioner is routed to that seat first and the hall moves only after. Boatmen read the sky before they leave the shore, because squalls come down the fjord fast.
 
 ## Hooks {#hooks}
 
-- **The counselor first.** An envoy who tries to hurry the jarl past his counselor finds the hall in no hurry at all. A party that wants a decision on war or diplomacy courts whoever sits in Hnirmil's seat before it courts the jarl.
+- **The counselor first.** An envoy who tries to hurry the jarl past his counselor finds the hall in no hurry at all. A party that wants a decision on war or diplomacy courts Nalthorv Firstword, who sits in Hnirmil's seat, before it courts the jarl.
 - **Squalls.** Weather comes down the fjord fast, and the boatmen read the sky before anything else. A party leaving by water on the counselor's word leaves when the sky allows.
 
 ## See Also {#see-also}
+
+[[being-glrvthnskyrdr|Glarvthann Skyreader]]
+: the jarl of Snarvfjord
+
+[[being-nlthrvfrstwrd|Nalthorv Firstword]]
+: the jarl's counselor, in Hnirmil's seat
 
 [[being-hnirvmylwise|Hnirmil the Wise]]
 : the counselor of the song, whose seat the court keeps

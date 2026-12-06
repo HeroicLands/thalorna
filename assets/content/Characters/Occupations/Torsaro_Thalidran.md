@@ -398,13 +398,13 @@ Tórsaro Thalidran is a 28-year-old man who stands 6'0" tall and is of medium bu
 
 Tórsaro Thalidran is a yeoman of [[place-durgalis|Dúrgalis]], a castle town of [[place-tarvenirgn|Tarvénia]], a [[lore-tarvenanclt|Tarvenan]] freeman of the barley farms who fights on foot in the valley's militia.
 
-Tórsaro grew up on a farm, but his strength and eagerness to serve led him to the life of a yeoman infantryman. He is known for his agility and ability to adapt quickly in battle. While he lacks the years of experience of some of his comrades, his enthusiasm and quick learning have earned him respect among his peers.
+Tórsaro grew up on a farm, and he was strong and eager to serve, so he took up a yeoman's spear in the militia. He is agile and adapts quickly in a fight. He has fewer years in the ranks than most of his comrades, and his eagerness and quick learning have won their respect.
 
 ## Psyche
 
 ### Personality
 
-Lacks the experience of older soldiers, sometimes impulsive.
+Tórsaro is eager and sometimes impulsive, and he lacks the older men's experience to check it.
 
 ### Motivation
 
@@ -412,7 +412,7 @@ Tórsaro wants a place in the valley's militia that does not depend on a leader'
 
 ### Strengths
 
-Agile, quick learner, strong in close combat.
+He is agile, learns quickly and is strong in close combat.
 
 ## Social
 
@@ -426,7 +426,7 @@ Tórsaro's patron is the militia leader of the valley, who saw promise in him an
 
 ### Enemies
 
-Bandits who often raid the countryside.
+The bandits who raid the farms below the pass.
 
 ## Plot Hooks
 

@@ -26,7 +26,6 @@ data:
     skin_color: golden
     complexion: [smooth]
     hair_style: knotted
-    extra_features: ["A signet ring on the first finger of each hand"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}
@@ -397,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Sunavela is a slight woman of 58, 5' 3", with golden skin, greying black hair and gray eyes. She dresses in dark silk and keeps one of the court's two keys to the queen's storerooms at her belt.
+Sunavela is a slight woman of 58, 5' 3", with golden skin, greying black hair and gray eyes. She dresses in dark silk and keeps one of the court's two keys to the queen's storerooms at her belt. She wears a signet ring on the first finger of each hand.
 
 # Dossier {#dossier}
 

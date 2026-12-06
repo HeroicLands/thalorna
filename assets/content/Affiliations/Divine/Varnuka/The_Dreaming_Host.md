@@ -53,7 +53,7 @@ Symbol
 : A crescent moon cradling a lotus stem
 
 Pronunciation
-: _SWAP-nah-day-vahs_
+: _svahp-nah-DEH-vahs_
 
 Pantheon
 : [[affiliation-vrnkpnthn|Varnuka Pantheon]]
@@ -66,7 +66,7 @@ The [[lore-svapnadevasdty|Svapnadevas]] are a celestial court, a host of spirits
 
 The Host is pictured as a company of slender, silver-robed figures moving together in a gentle dance, their faces half-lit by moonlight and half-lost in shadow. Iconography favors the Host as a whole over any single figure, and the crescent moon and lotus stand as the collective sign of its presence.
 
-Three objects carry the cult. The dream-stone is a dark moonstone kept beneath the sleeper's pillow, said to steady and clarify the dreams of the faithful. The silver mirror serves the rites of divination, and the seer meditates on its polished surface until the waking mind quiets. The lotus-cord is a braided cord worn about the wrist of someone undertaking a dream-vigil. It is untied when the vigil ends and the dream is spoken aloud.
+The devotion uses a stone, a mirror and a cord. The dream-stone is a dark moonstone kept beneath the sleeper's pillow, said to steady and clarify the dreams of the faithful. The silver mirror serves the rites of divination, and the seer meditates on its polished surface until the waking mind quiets. The lotus-cord is a braided cord worn about the wrist of someone undertaking a dream-vigil. It is untied when the vigil ends and the dream is spoken aloud.
 
 ### What the Devout Do
 

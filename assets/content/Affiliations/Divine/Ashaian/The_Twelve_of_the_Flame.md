@@ -55,49 +55,49 @@ data:
   economy: []
   lore: []
   parents: []
-  relations: {}
+  relations: {angaros: nemesis}
   packFolder: ashaian
 sohl: {system: {commonSkills: []}}
 ---
 
-**Pronunciation**: _Ah-SHY-uhn_
+**Pronunciation**: _ah-SHY-ahn_
 
-The Ashaian pantheon is the religious tradition of the desert and steppe peoples of the central and south-central parts of the [[place-ankrscntnnt|Ankaris Continent]]—the nomadic tribes of the [[place-dunharargn|Dunhara Region]] and the [[place-khzryndsrtrgn|Khazrin Desert Region]], the settled civilization of the [[affiliation-kngdmmrdd|Kingdom of Amradad]] on the eastern shore of the [[place-vylarianse|Vilérian Sea]], and the eastern islands of the [[affiliation-cnfdrtntrzlnstts|Taruzelian Confederation]] across the strait from it. The pantheon comprises twelve deities, each governing a fundamental aspect of existence—the same twelve domains found in the [[affiliation-arldnpnthn|Aureldian Pantheon]] of the west and the [[affiliation-khelathpnthn|Khelathi Pantheon]] of [[place-aukhelathrgq|Au'Khelathu]], though the faithful would insist that the Ashaian names are the true ones, spoken first by the first peoples in the first desert beneath the first stars.
+The Ashaian pantheon is the religious tradition of the desert and steppe peoples of the central and south-central parts of the [[place-ankrscntnnt|Ankaris Continent]]—the nomadic tribes of the [[place-dunharargn|Dunhara Region]] and the [[place-khzryndsrtrgn|Khazrin Desert Region]], the settled civilization of the [[affiliation-kngdmmrdd|Kingdom of Amradad]] on the eastern shore of the [[place-vylarianse|Vilérian Sea]], and the eastern islands of the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]] across the strait from it. The pantheon comprises twelve deities, each governing a fundamental aspect of existence—the same twelve domains found in the [[affiliation-arldnpnthn|Aureldian Pantheon]] of the west and the [[affiliation-khelathpnthn|Khelathi Pantheon]] of [[place-aukhelathrgq|Au'Khelathu]]. The Ashaian faithful hold that their names are the true ones, spoken first by the first peoples in the first desert beneath the first stars.
 
-The Ashaian faith is shaped by its environment. Where the Khelathi religion is institutional—massive temples, hierarchical priesthood, intimate ties to an ancient state—the Ashaian tradition is both older in spirit and looser in structure. Its core theology emerged among nomadic peoples for whom fire was survival itself: warmth against the killing cold of desert nights, light against predators, the transformation of raw meat into sustenance. Fire sits at the theological center of the Ashaian faith in a way that has no parallel in the other major pantheons. [[lore-atarosdty|Ataros]], the Sacred Flame, is held to be not merely one god among twelve but the living presence through which all the other gods make themselves known. Every prayer begins with the kindling of fire. Every sacred site maintains an eternal flame. The great fire-temples of Amradad are architectural wonders precisely because the entire Ashaian faith is built around the principle that divine truth is revealed through flame.
+The Ashaian faith is shaped by its environment. Where the Khelathi religion is institutional—massive temples, hierarchical priesthood, intimate ties to an ancient state—the Ashaian tradition is both older in spirit and looser in structure. Its core theology emerged among nomadic peoples for whom fire was survival itself: warmth against the killing cold of desert nights, light against predators, the transformation of raw meat into sustenance. Fire sits at the theological center of the Ashaian faith in a way that has no parallel in the other major pantheons. [[lore-atarosdty|Ataros]], the Sacred Flame, is held to be the living presence through which all the other gods make themselves known. Every prayer begins with the kindling of fire. Every sacred site maintains an eternal flame. The great fire-temples of Amradad are built as wonders because the whole faith holds that divine truth is revealed through flame.
 
 The central theological framework is the cosmic struggle between [Ozhmar]{.name data-type="lore/cosmology"} (truth, order, righteousness) and [Ghuzdak]{.name data-type="lore/cosmology"} (falsehood, chaos, corruption). [[lore-ahurdaendty|Ahurdaen]], the supreme deity, created the world in accordance with Ozhmar and sustains it through the cooperation of the righteous gods. [[lore-angarosdty|Angaros]], the Shadowed Serpent, opposes creation with Ghuzdak—deception, entropy, and the slow dissolution of all things. Every mortal, every spirit, every act of will is understood as a choice between these two principles. Unlike the Khelathi theology, where the cosmic struggle is largely fought by the gods while mortals are judged after death, the Ashaian faith places the struggle squarely in the hands of the living. Each person is a soldier in the war between truth and falsehood. Good thoughts, good words, good deeds—this is the threefold path of Ozhmar, repeated at every fire-ritual, inscribed on every temple wall, taught to every child before they can walk.
 
-In this doctrine, after death the soul crosses the [Mozhelurbek]{.name data-type="place/structure"}—the Bridge of the Dead—which spans the abyss between the world of the living and the realm of the blessed. For the righteous, the bridge is wide and steady, and the soul passes easily into paradise. For the wicked, the bridge narrows to a razor's edge, and the soul plunges into the darkness below. This eschatological doctrine, while structurally similar to the Khelathi Weighing, tests the soul's own conduct rather than a reckoning of what it owed and whether it closed. The crossing is not a trial imposed from without but the natural consequence of how one has lived.
+In this doctrine, after death the soul crosses the [Mozhelurbek]{.name data-type="place/structure"}—the Bridge of the Dead—which spans the abyss between the world of the living and the realm of the blessed. For the righteous, the bridge is wide and steady, and the soul passes easily into paradise. For the wicked, the bridge narrows to a razor's edge, and the soul plunges into the darkness below. The doctrine resembles the Khelathi Weighing in shape, but it tests the soul's own conduct where the Weighing reckons what the soul owed and whether it closed. No judge imposes the crossing: its width is the consequence of how one has lived.
 
 ## The Twelve
 
 | Domain     | Deity          | Epithet                   | Symbol                                         | Faith                                          |
 | ---------- | -------------- | ------------------------- | ---------------------------------------------- | ---------------------------------------------- |
-| Dreams     | **Zárvanya**   | The Weaver of Visions     | Silver crescent moon with trailing threads     | [[affiliation-zarvanya\|Faith of Zarvanya]]    |
+| Dreams     | **Zárvanya**   | The Weaver of Visions     | Silver crescent moon with trailing threads     | [[affiliation-zarvanya\|Faith of Zárvanya]]    |
 | Death      | **Azravan**    | Lord of the Final Horizon | Black sun with a golden edge                   | [[affiliation-azravan\|Faith of Azravan]]      |
 | Storms     | **Bazhrámish** | The Thunder Rider         | Spear wrapped in a spiral of clouds            | [[affiliation-bazhramis\|Faith of Bazhrámish]] |
 | Order      | **Ahurdaen**   | The Keeper of Harmony     | Golden flame encircled by stars                | [[affiliation-ahurdaen\|Faith of Ahurdaen]]    |
-| Knowledge  | **Khórsadra**  | Bearer of Eternal Light   | Golden sunburst with radiant beams             | [[affiliation-korsadra\|Faith of Khorshadra]]  |
-| Prosperity | **Aravesta**   | The Golden Giver          | Golden chalice overflowing with wine and fruit | [[affiliation-aravesta\|Faith of Araveshta]]   |
-| Fertility  | **Zúrathra**   | Mother of the Oasis       | Flowing spring encircled by palm fronds        | [[affiliation-zurathra\|Faith of Zurathra]]    |
+| Knowledge  | **Khórsadra**  | Bearer of Eternal Light   | Golden sunburst with radiant beams             | [[affiliation-korsadra\|Faith of Khórsadra]]   |
+| Prosperity | **Aravesta**   | The Golden Giver          | Golden chalice overflowing with wine and fruit | [[affiliation-aravesta\|Faith of Aravesta]]    |
+| Fertility  | **Zúrathra**   | Mother of the Oasis       | Flowing spring encircled by palm fronds        | [[affiliation-zurathra\|Faith of Zúrathra]]    |
 | Fire       | **Ataros**     | The Sacred Flame          | Flame atop an altar, encircled by sparks       | [[affiliation-ataros\|Faith of Ataros]]        |
-| Creation   | **Míthara**    | The World's First Light   | Tree with roots entwined in a circle           | [[affiliation-mizhara\|Faith of Mizhara]]      |
+| Creation   | **Míthara**    | The World's First Light   | Tree with roots entwined in a circle           | [[affiliation-mizhara\|Faith of Míthara]]      |
 | Chaos      | **Angaros**    | The Shadowed Serpent      | Serpent coiled around a broken blade           | [[affiliation-angaros\|Faith of Angaros]]      |
 | Voyages    | **Sirvadar**   | The Wandering Guide       | Star chart etched on a golden disc             | [[affiliation-sirvadar\|Faith of Sirvadar]]    |
 | Decay      | **Mórvahna**   | The Silent Keeper         | Crescent moon cradling a wilting flower        | [[affiliation-morvahna\|Faith of Mórvahna]]    |
 
 ## Temple and Priesthood Structure
 
-The Ashaian faith does not maintain the massive, state-integrated temple hierarchies of the Khelathi tradition. Its priestly structure reflects its origins among nomadic peoples and its development in the settled courts of Amradad and the Khazrin oasis-cities.
+The Ashaian faith keeps none of the massive, state-bound temple hierarchies of the Khelathi tradition. Its priesthood took shape among nomadic peoples and grew in the settled courts of Amradad and the oasis-cities of the Khazrin.
 
 - **Shekhul** ("Master of Fire")—the senior priest of a major fire-temple or a regional spiritual authority. The Shekhul tends the sacred flame, interprets divine will through fire-reading, and adjudicates theological disputes. In the Kingdom of Amradad, the Shekhul of the [[place-grtfiretmpl|Great Fire-Temple of Amradad]] holds political influence rivaling that of the Shebarader's vashkader.
 
 - **Delkoshekh** ("Teacher-Priest")—the working priesthood, responsible for daily rituals, instruction of the faithful, care of the sacred fires, and pastoral duties. Delkoshekhs serve in fire-temples, travel with caravans, and minister to tribal communities. They are trained in theology, astronomy, medicine, and the interpretation of omens.
 
-- **Roqeshekh** ("Fire-Keeper")—initiates and acolytes who tend the sacred fires and study under the guidance of a Delkoshekh. The training period varies but typically lasts several years. An Roqeshekh who demonstrates mastery of the liturgy, the sacred texts, and the care of flame may be ordained as a Delkoshekh.
+- **Roqeshekh** ("Fire-Keeper")—initiates and acolytes who tend the sacred fires and study under the guidance of a Delkoshekh. The training period varies but typically lasts several years. A Roqeshekh who demonstrates mastery of the liturgy, the sacred texts, and the care of flame may be ordained as a Delkoshekh.
 
-Among the nomadic tribes of Dunhara and the Khazrin, the formal temple hierarchy is often replaced by a looser structure centered on tribal holy men—desert mystics, fire-seers, and wandering Delkoshekhs who carry the sacred flame from camp to camp. These practitioners hold enormous respect within tribal society, and their spiritual authority can override even a sheikh's temporal power in matters of faith and cosmic law.
+Among the nomadic tribes of Dunhara and the Khazrin, the formal temple hierarchy is often replaced by a looser structure centered on tribal holy men—desert mystics, fire-seers, and wandering Delkoshekhs who carry the sacred flame from camp to camp. These practitioners are deeply respected in tribal society, and in matters of faith and cosmic law their authority can override a sheikh's.
 
 ## The Cosmic Struggle
 
@@ -105,7 +105,11 @@ The Ashaian pantheon is organized around the central opposition of **Ozhmar** (t
 
 Every other deity occupies a position within this framework. Ataros is the weapon of Ozhmar—fire that burns away falsehood and purifies the corrupt. [[lore-khorsadradty|Khórsadra]] is the light of Ozhmar—knowledge that exposes deception. [[lore-bazhramisdty|Bazhrámish]] is the shield of Ozhmar—the storm that defends the righteous against chaos. [[lore-azravandty|Azravan]] and [[lore-morvahnadty|Mórvahna]] maintain the ordered transitions between life and death that chaos would dissolve into meaninglessness. Even the apparently gentler deities—[[lore-zurathradty|Zúrathra]] nurturing life, [[lore-aravestadty|Aravesta]] blessing prosperity, [[lore-mitharadty|Míthara]] sustaining creation—are understood as warriors in this cosmic struggle, holding back the tide of Ghuzdak through the affirmation of life, abundance, and creative power.
 
-This theology gives the Ashaian faithful a martial quality that permeates even the most peaceful aspects of worship. To till a field is to defy chaos. To kindle a fire is to push back darkness. To speak truth is to wound the Serpent. The Ashaian faithful are not passive recipients of divine grace—they are participants in a cosmic war, and their daily choices are the weapons with which that war is fought.
+This theology gives even the most peaceful Ashaian worship a martial edge. To till a field is to defy chaos, to kindle a fire is to push back darkness, and to speak truth is to wound the Serpent: the faithful count themselves participants in a cosmic war, fought with their daily choices.
+
+## The Present {#present}
+
+The faith is the established worship of the [[affiliation-kngdmmrdd|Kingdom of Amradad]], where the High Shekhul of the Great Fire-Temple, [[being-aravdnstrgz|Aravdán the Stargazer]], is as much a minister of the Kingdom as a priest. Its deepest division runs through the [[place-khzryndsrtrgn|Khazrin Desert Region]]. The [[affiliation-tribestrzd|Tribes of Atarzád]] give their devotion to Ataros alone and let no temple of another god stand on their land, including the four cities they took from the [[affiliation-khzrncnfdrtn|Tellumi]]; the Kingdom and the Tellumi hold that exclusive worship of Ataros breaks the order Ahurdaen established.
 
 ## See Also {#see-also}
 

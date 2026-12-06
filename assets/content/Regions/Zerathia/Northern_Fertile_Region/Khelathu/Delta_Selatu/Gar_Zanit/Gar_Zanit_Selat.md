@@ -23,7 +23,7 @@ Gar-Zanit Selat is the land of [[affiliation-selatgarzant|the Selat of Gar-Zanit
 
 ## Character
 
-Away from the flax, the villages and temple estates grow grain on the usual terms, with a share of the harvest owed to the granaries and labor owed to the canals, and the scribes are the one reliable ladder out of the fields. What the selat gives the empire beyond grain is cloth: the flax is grown on its fields, spun and woven in its towns, and sold up and down the river and out through the delta ports. The chief temple of [[affiliation-psaqaru|Saq'aru]] and its estates anchor the weaving towns.
+Away from the flax, the villages and temple estates grow grain, and the granaries take their share of it and the canals their share of the villagers' labor. Beyond grain, the selat gives the empire cloth: the flax is grown on its fields, spun and woven in its towns, and sold up and down the river and out through the delta ports. The chief temple of [[affiliation-psaqaru|Saq'aru]] and its estates anchor the weaving towns.
 
 ## Current Situation {#present}
 
@@ -35,7 +35,7 @@ The linen towns of Gar-Zanit make cloth from flax that has to ret in water, and 
 : the selat capital and the seat of the Halzi'a.
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand each, clustered on the cultivable ground and the temple estates.
+: the flax villages that pull, ret and beat the fiber for the linen towns, and the grain villages and temple estates away from the flax, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

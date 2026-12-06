@@ -32,7 +32,6 @@ data:
     nose: straight
     brow: straight
     mouth: full
-    extra_features: ["ink-stained cuffs from the logbook she carries"]
   packFolder: kiichchikkankul
 ---
 

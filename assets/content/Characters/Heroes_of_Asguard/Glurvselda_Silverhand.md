@@ -17,9 +17,9 @@ data:
   gender: female
   species: humanflk
   born: unknown
-  height: 5' 3"
-  weight: 123 lbs
-  frame: light
+  height: 5' 6"
+  weight: 145 lbs
+  frame: medium
   appearance:
     eye_color: hazel
     hair_color: silver
@@ -369,7 +369,7 @@ Glurvselda stands 5'6" with a medium, well-proportioned frame, weighing about 14
 
 # Dossier {#dossier}
 
-Glurvselda was born into a family of merchants, raised amid the wealth and luxury of the trade routes. From a young age, she displayed an uncanny ability to turn even the smallest amount of silver into a fortune, earning her the nickname Silverhand. Glurvselda was not only skilled in commerce but also in diplomacy, using her charm and wit to negotiate deals that brought prosperity to her family and her people. She saw herself as an instrument of [[lore-solrundty|Solrún]], the goddess of love, beauty, and wealth, and dedicated her life to spreading the blessings of prosperity wherever she went.
+Glurvselda was born into a family of merchants, raised amid the wealth and luxury of the trade routes. From a young age, she displayed an uncanny ability to turn even the smallest amount of silver into a fortune, earning her the nickname Silverhand. Glurvselda was as skilled in diplomacy as in commerce, using her charm and wit to negotiate deals that brought prosperity to her family and her people. She saw herself as an instrument of [[lore-solrundty|Solrún]], the goddess of love, beauty, and wealth, and dedicated her life to spreading the blessings of prosperity wherever she went.
 
 The saga of Glurvselda Silverhand tells of her journey to a distant land where a great treasure was guarded by a dragon that had hoarded wealth for centuries. Glurvselda did not draw a sword; instead, she approached the dragon with an offer—a portion of her silver in exchange for a share of the treasure. Using her silver tongue, she convinced the dragon that by sharing its wealth, it could gain something even more valuable: respect and a lasting legacy. The dragon agreed, and Glurvselda used the shared treasure to rebuild towns, establish trade routes, and bring prosperity to the people.
 
@@ -377,11 +377,11 @@ The saga of Glurvselda Silverhand tells of her journey to a distant land where a
 
 ### Personality
 
-Glurvselda is shrewd and charismatic, with an eye for value that extends beyond mere coin. She sees potential in everything—in people, in places, in ideas—and has a gift for bringing out the best in whatever she touches. She is generous with her wealth but strategic in her generosity, always ensuring that her investments yield returns both material and social. She has a competitive streak and takes delight in outsmarting opponents in negotiation. Despite her wealth, she maintains simple personal habits and is happiest when closing a deal rather than spending its profits.
+Glurvselda is shrewd and charismatic. She judges the worth of people, places and ideas as readily as the worth of goods, and she makes the most of each. She is generous with her wealth, but she gives where the gift will come back to her in goods or goodwill. She has a competitive streak and takes delight in outsmarting opponents in negotiation. Despite her wealth, she maintains simple personal habits and is happiest when closing a deal rather than spending its profits.
 
 ### Motivation
 
-Glurvselda believes that prosperity is the foundation of peace and that trade connects people in ways that treaties and marriages cannot. She seeks to build a trade network that spans the known world, believing that mutual economic dependence will make war unprofitable and therefore unlikely. She also searches for the mythical [Golden Market]{.name data-type="place/site"}, a legendary bazaar said to appear once every century where anything can be bought or sold.
+Glurvselda believes that prosperity is the foundation of peace and that trade connects people in ways that treaties and marriages cannot. She seeks to build a trade network that spans the known world, believing that mutual economic dependence will make war unprofitable and therefore unlikely. She also searches for the [Golden Market]{.name data-type="place/site"}, a bazaar said to appear once every century where anything can be bought or sold.
 
 ### Strengths
 
@@ -393,7 +393,7 @@ Glurvselda is one of the wealthiest individuals in the northern lands, and her t
 
 ### Patrons
 
-[The Merchant Guild of the Northern Coast]{.name data-type="affiliation/guild"}—The most powerful trade organization in the north, which Glurvselda effectively controls through a combination of investment, alliance, and strategic favors.
+[The Merchant Guild of the Northern Coast]{.name data-type="affiliation/guild"}—The most powerful trade organization in the north, which Glurvselda controls in practice through her investments, her alliances and the favors owed to her.
 
 [The Dragon of the Northern Mountains]{.name data-type="being/creature"}—The dragon she negotiated with has become an unlikely ally, providing protection for her most valuable caravans in exchange for a share of the profits.
 
@@ -401,7 +401,7 @@ Glurvselda is one of the wealthiest individuals in the northern lands, and her t
 
 [The Pirate Lords of the Eastern Seas]{.name data-type="affiliation/criminal"}—Maritime raiders who target Glurvselda's trade ships and view her growing trade network as a threat to their control of the sea lanes.
 
-**Jarl [[being-kraldmylthem|Kralmil the Miser]]**—A lord who has built his power on controlling trade through his territory and views Glurvselda's alternative trade routes as an existential threat to his wealth.
+**Jarl [[being-kraldmylthem|Kralmil the Miser]]**—A lord who has built his power on controlling trade through his territory and views the routes Glurvselda has opened around his lands as a threat to the tolls his wealth rests on.
 
 ## Plot Hooks
 

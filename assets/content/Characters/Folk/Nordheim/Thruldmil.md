@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [marvstead]
-  affiliations: {kngdmvthgrd: {rank: 5, office: Hersvald}}
+  affiliations: {kngdmvthgrd: {rank: 4, office: Hersvald}}
   gender: male
   species: humanflk
   born: "667.63"

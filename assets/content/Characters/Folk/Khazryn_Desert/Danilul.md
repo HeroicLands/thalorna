@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [scholar, commoner]
+  archetypes: [scholar]
   occupation: "Digger"
   lore: []
   culture: khazrynclt

@@ -401,15 +401,15 @@ Kolrith Delvanor is a 24-year-old man who stands 5'11" tall and is of medium bui
 
 # Dossier {#dossier}
 
-Born in [[place-valthari|Valthari]] to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage, Kolrith Delvanor is a pilot.
+Kolrith Delvanor is a pilot of [[place-valthari|Valthari]], born there to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage.
 
-Kolrith is a daring pilot of the Pilots' Guild of Valthari, known for his adventurous spirit and quick reflexes. He often takes on challenging crossings of the harbor bar and is not afraid to push the limits of his boat. With a background in racing, he enjoys the thrill of speed and competition. While his boldness can lead to risky situations, Kolrith has a knack for finding innovative solutions on the water, making him a respected figure among his peers.
+Kolrith is the boldest pilot of the Pilots' Guild of Valthari. He takes the hard crossings of the harbor bar that other pilots turn down and pushes his boat harder than they would. He raced boats before he took the guild's token, and he still likes speed and a contest. His boldness takes him into trouble, and on the water he finds ways out of it that older pilots would not have tried, which has earned him their respect.
 
 ## Psyche
 
 ### Personality
 
-Can be reckless, struggles with authority.
+Kolrith is reckless, and he takes orders badly.
 
 ### Motivation
 
@@ -417,7 +417,7 @@ Kolrith wants the best bar of any pilot in the guild, and a share in a ship he n
 
 ### Strengths
 
-Fast reflexes, skilled at maneuvers, resourceful in challenging situations.
+He has fast reflexes, handles a boat well in tight water, and keeps his head when a crossing goes wrong.
 
 ## Social
 
@@ -427,11 +427,11 @@ Kolrith is a master of the [Pilots' Guild of Valthari]{.name data-type="affiliat
 
 ### Patrons
 
-Kolrith's primary patrons are the merchant houses and shipmasters who need a fast, sure crossing of the harbor bar, and the owners' council that hires the guild's boldest pilot when a hard passage cannot wait for the tide.
+Kolrith's patrons are the merchant houses and shipmasters who need a fast, sure crossing of the harbor bar, and the owners' council that hires the guild's boldest pilot when a hard passage cannot wait for the tide.
 
 ### Enemies
 
-Few; generally well-liked, but some competitors may resent his success.
+Few. Most pilots like him, and some resent the crossings he takes from them.
 
 ## Plot Hooks
 

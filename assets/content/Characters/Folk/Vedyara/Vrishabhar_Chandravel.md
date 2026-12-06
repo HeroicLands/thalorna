@@ -26,7 +26,7 @@ data:
     skin_color: dark_brown
     complexion: [wrinkled]
     hair_style: short
-    extra_features: ["A white ash-mark, thumb-wide, worn at the brow"]
+    extra_features: [a thumb-wide white ash-mark on the brow]
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}

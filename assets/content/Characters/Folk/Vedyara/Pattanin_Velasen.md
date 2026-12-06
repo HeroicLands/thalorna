@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [trader, commoner]
+  archetypes: [trader]
   occupation: Quaymaster
   lore: []
   culture: vedyariclt

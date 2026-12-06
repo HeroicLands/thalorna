@@ -56,15 +56,15 @@ Region
 
 ## Overview {#overview}
 
-Where [[affiliation-ordershnvw|the Order of the Ashen Vow]] is [[affiliation-blackflame|the Black Flame]]'s doctrinal arm—sworn to a public theology of purification and committed to acts of cleansing whose justifications are themselves part of the doctrine—the Iron Cinder is its operational arm. The Iron Cinder does not preach. It does not justify. It does not, in the conventional sense, exist. What it does is the work that the Ashen Vow's doctrinal commitments make difficult: the targeted assassination, the discrete arson, the quiet removal of a witness who has become inconvenient, the destruction of an archive that has begun to record what the Black Flame would prefer not to be recorded.
+Where [[affiliation-ordershnvw|the Order of the Ashen Vow]] is [[affiliation-blackflame|the Black Flame]]'s doctrinal arm—sworn to a public theology of purification and committed to acts of cleansing whose justifications are themselves part of the doctrine—the Iron Cinder is its operational arm. The Iron Cinder neither preaches nor justifies itself, and officially it does not exist. What it does is the work that the Ashen Vow's doctrinal commitments make difficult: the targeted assassination, the discreet arson, the quiet removal of a witness who has become inconvenient, the destruction of an archive that has begun to record what the Black Flame would prefer not to be recorded.
 
-The Iron Cinder is small. Estimates by the orthodox authorities put its sworn membership at perhaps forty operatives across the whole of [[place-aureldirgn|Aureldia]], though the precision of these estimates is suspect because the order has been very effective at concealing its own numbers. It is also, by the consistent report of those who have encountered it, capable: members are recruited from the most physically and tactically gifted of Ashen Vow candidates, are trained beyond ordinary order discipline, and operate with a level of professional ruthlessness that orthodox investigators have privately compared to [[affiliation-velvethand|the Velvet Hand]]'s direct-action cadre. The comparison would offend both organizations equally.
+The Iron Cinder is small. Estimates by the orthodox authorities put its sworn membership at perhaps forty operatives across the whole of [[place-aureldirgn|Aureldia]], though the precision of these estimates is suspect because the order has been very effective at concealing its own numbers. It is also, by the consistent report of those who have encountered it, capable: members are selected from the most physically and tactically gifted of Ashen Vow candidates, are trained beyond ordinary order discipline, and operate with a ruthlessness that orthodox investigators have privately compared to [[affiliation-velvethand|the Velvet Hand]]'s direct-action cadre. The comparison would offend both organizations equally.
 
-The Iron Cinder operates on the central assumption that, if exposed, it will be destroyed. [[affiliation-sacredforge|The Sacred Forge]] would condemn it; the Aureldian Crowns would suppress it; the [[affiliation-ordoarcanis|Thordimalon]] (the Arcane Order) would hunt it; the Árdavon orders would refuse it sanctuary; even the Ashen Vow's sympathetic noble protectors would be unable to publicly defend it. The order's structure, its operational discipline, and its working culture all reflect this assumption.
+The Iron Cinder operates on the central assumption that, if exposed, it will be destroyed. [[affiliation-sacredforge|The Sacred Forge]] would condemn it; the Aureldian Crowns would suppress it; the [[affiliation-ordoarcanis|Thordimalon]] (the Arcane Order) would hunt it; the Árdavon orders would refuse it sanctuary; even the Ashen Vow's sympathetic noble protectors would be unable to publicly defend it. Everything about the order follows from that: it keeps no fixed base, its members live under cover identities, and a captured brother silences himself before he can be made to speak.
 
 ## Membership and Structure
 
-Members are not recruited; they are selected. The selection is made by the **First Cinder** (the order's chair) from among Ashen Vow brothers who have demonstrated, over years of orthodox order service, the specific combination of physical capability, theological commitment, and personal psychology that the Iron Cinder's work requires. The selection is private. The selected brother is approached at a time and place of the First Cinder's choosing, presented with the offer, and either accepts (in which case he is detached from the Ashen Vow's cell structure and incorporated into the Cinder) or refuses (in which case the approach is denied to have occurred and the brother is left to continue his Ashen Vow service).
+Members are not recruited; they are selected. The selection is made by the **First Cinder** (the order's head) from among Ashen Vow brothers who have shown, over years of orthodox order service, the physical capability, theological commitment and temperament that the Iron Cinder's work requires. The selection is private. The selected brother is approached at a time and place of the First Cinder's choosing, presented with the offer, and either accepts (in which case he is detached from the Ashen Vow's cell structure and incorporated into the Cinder) or refuses (in which case the approach is denied to have occurred and the brother is left to continue his Ashen Vow service).
 
 Refusal is rare. Acceptance is permanent.
 
@@ -73,7 +73,7 @@ There are two ranks beneath the First Cinder:
 - **Cinder Hand**—the working operative; assigned to operations by the First Cinder or by a Senior Cinder; operates alone or in small teams.
 - **Senior Cinder** (_holzaros_)—coordinates regional operations; reports directly to the First Cinder; perhaps four to six at any time.
 
-The **First Cinder** is the order's chair; one position; chosen by the surviving Senior Cinders on the death or incapacity of the prior holder; identity is among the most closely guarded secrets in Aureldian heretical circles.
+The **First Cinder** is the order's head; one position; chosen by the surviving Senior Cinders on the death or incapacity of the prior holder; identity is among the most closely guarded secrets in Aureldian heretical circles.
 
 ## Doctrine and Practice
 
@@ -109,13 +109,13 @@ The [[affiliation-sacredforge|Sacred Forge]]
 : the primary theological enemy and the primary investigative threat. The Forge maintains a small cadre of investigators dedicated specifically to identifying Cinder operatives.
 
 The [[affiliation-ordrsldwrd|Order of the Sealed Word]] and [[affiliation-twinbldrdr|Twinblade Order]]
-: formal enemies; both orders carry standing arrangements with the Sacred Forge for cooperation against Cinder activity. The Cinder regards the Árdavon orders as professional opponents to be respected, evaded where possible, and removed where evasion fails.
+: formal enemies; both orders carry standing arrangements with the Sacred Forge for cooperation against Cinder activity. The Cinder regards the Árdavon orders as capable opponents to be respected, evaded where possible, and removed where evasion fails.
 
 The Aureldian Crowns
 : formally suppressive; informally less so where Black Flame protection extends.
 
 The [[affiliation-velvethand|Velvet Hand]]
-: operational counterparty. The two organizations occasionally find themselves on opposite sides of the same operation; the recognition of professional capability has produced an informal protocol by which each will withdraw rather than engage the other if the recognition is mutual and the operations are not mutually exclusive.
+: a rival in the same work. The two organizations occasionally find themselves on opposite sides of the same operation. Each respects the other's skill, and by an unwritten understanding, when operatives of the two recognize each other and their tasks do not collide outright, both withdraw rather than fight.
 
 ## Identifying Marks
 

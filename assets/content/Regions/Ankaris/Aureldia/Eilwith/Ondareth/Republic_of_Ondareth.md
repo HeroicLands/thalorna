@@ -46,28 +46,27 @@ data:
         lore: formermagrnk
         description: >-
           Having held the chief magistracy and vacated it, and speaking with the weight that carries ever after.
-      - level: 8
-        title: First Senator
-        description: >-
-          Presiding over the council and speaking first in it—an office of precedence, held for a term, not a sovereign.
     offices:
       First Senator: >-
-        Elected by the Senate from among its members for three years, presiding over it and speaking first in it; the first office of the republic, held by precedence and not as a sovereign.
+        Held by a Senator or a Tavalen, elected by the Senate from among its members for three years. Presides over the Senate and speaks first in it; the first office of the republic, held by precedence and not as a sovereign.
       Tavos: >-
-        One of the two chief magistrates for the year, who between them hold command in the field and preside over the senate in the First Senator's absence.
+        Held by a Gulmen, a Senator or a Tavalen, chosen for the year; a man who has held it is Tavalen for life. One of the two chief magistrates for the year, who between them hold command in the field and preside over the senate in the First Senator's absence.
       Vornos: >-
-        Magistrate of the courts, who declares the law for his year and hears what the lesser courts will not.
+        Held by a Gulmen, a Senator or a Tavalen, chosen for the year. Magistrate of the courts, who declares the law for his year and hears what the lesser courts will not.
       Theronos: >-
-        Keeper of the citizen roll and of the census on which every rank depends; may strike a senator from his seat.
+        Held by a Gulmen, a Senator or a Tavalen, chosen for the year. Keeper of the citizen roll and of the census on which every rank depends; may strike a senator from his seat.
       Tarkelos: >-
-        Officer of the treasury, answerable for revenue, disbursement and the accounts of the magistrates.
+        Held by a Gulmen, a Senator or a Tavalen, chosen for the year. Officer of the treasury, answerable for revenue, disbursement and the accounts of the magistrates.
       Peltros: >-
-        Officer of the city—its markets, its streets, its water, its games—and the usual first step in a public career.
+        Held by a Gulmen, chosen for the year. Officer of the city—its markets, its streets, its water, its games—and the usual first step in a public career.
       Lusos: >-
-        Elected to speak for the citizen body and to interpose against a magistrate's act on its behalf.
-      Vandraks: Commander of a legion in the field, commissioned by the senate and answerable to it.
-      Prefect of the Fleet: Commander of the republic's ships and of the coasts they patrol.
-      Ambassador: Envoy to a foreign power, instructed by the senate and reporting to it on return.
+        Held by a Citizen, elected to speak for the citizen body and to interpose against a magistrate's act on its behalf.
+      Vandraks: >-
+        Held by a Gulmen, a Senator or a Tavalen, commissioned by the senate and answerable to it. Commander of a legion in the field.
+      Prefect of the Fleet: >-
+        Held by a Gulmen, a Senator or a Tavalen. Commander of the republic's ships and of the coasts they patrol.
+      Ambassador: >-
+        Held by a Gulmen, a Senator or a Tavalen, instructed by the senate and reporting to it on return. Envoy to a foreign power.
   seat: thornbury
   population: {actual: 150000}
   territorial_population: {actual: 150000}
@@ -222,7 +221,7 @@ Ondareth has cultivated diplomatic channels with the [[affiliation-vylarinmpr|Vi
 
 ## Commerce and Currency
 
-Republic of Ondareth uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-script system through moneylenders belonging to [[affiliation-danvar|the Danvar]] and chartered under [[affiliation-tevran|the Tevran Maldor]]. Republic of Ondareth is a post-imperial commonwealth member—it participates fully in the trade and banking infrastructure of the Vilérian system but is not subject to imperial governance or imperial taxation. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
+Republic of Ondareth uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-scrip system through moneylenders belonging to [[affiliation-danvar|the Danvar]] and chartered under [[affiliation-tevran|the Tevran Maldor]]. Republic of Ondareth is a post-imperial commonwealth member—it participates fully in the trade and banking infrastructure of the Vilérian system but is not subject to imperial governance or imperial taxation. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
 
 ## Extent
 
@@ -268,8 +267,7 @@ second-hand, decades old, and filtered through people with an interest in flatte
 is nobody in Thornburi able to say _that is not how it is done_, and there has not been for
 generations; the Vilérians who could say it treat the titles as a courtesy and answer with courtesy.
 
-Viléria knows Ondareth, because Ondareth sends diplomats to Viléria. Viléria has on occasion sent
-missions to Ondareth to keep its options open, and has no regular relations with it.
+Viléria knows Ondareth, because Ondareth sends diplomats to Viléria.
 
 ## The Republic in Practice
 

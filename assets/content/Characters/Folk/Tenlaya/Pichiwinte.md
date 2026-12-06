@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, entertainer]
+  archetypes: [entertainer]
   occupation: Crier
   lore: []
   culture: tenlayaclt
@@ -33,7 +33,6 @@ data:
     nose: aquiline
     brow: bushy
     mouth: wide
-    extra_features: ["a crier's staff hung with deer hooves"]
   packFolder: kiichchiktenlaya
 ---
 

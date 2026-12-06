@@ -16,7 +16,7 @@ A signed captain swears his company into the Compact before the [[affiliation-cn
 
 ## How the Law Treats a Person Here
 
-His oath is the company's oath: the Compact holds him answerable for his company's conduct under the [Sworn Word]{.name data-type="lore/law"}, the [Quiet Withdrawal]{.name data-type="lore/law"}, the [Open Field]{.name data-type="lore/law"}, and the [Hall's Due]{.name data-type="lore/law"}, and it is his ring—not any mark on his warriors—that the Council can take back to end the standing.
+The Compact holds him answerable for his company's conduct under the [Sworn Word]{.name data-type="lore/law"}, the [Quiet Withdrawal]{.name data-type="lore/law"}, the [Open Field]{.name data-type="lore/law"}, and the [Hall's Due]{.name data-type="lore/law"}, and it is his ring—not any mark on his warriors—that the Council can take back to end the standing.
 
 ## Privileges
 

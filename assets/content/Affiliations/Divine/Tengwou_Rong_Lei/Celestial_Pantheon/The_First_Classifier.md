@@ -3,7 +3,7 @@ shortcode: tanzho
 name: {full: The First Classifier, en: [The Celestial Dragon], tant: [Tanzho]}
 type: affiliation
 subType: faithtradition
-description: "Order."
+description: "Tanzho, the Celestial Dragon at the apex of the Celestial Order: the principle of classification itself, who hears no petitions and keeps no temples."
 tags: [celestial-official, celestial-order, first-classifier, apex-of-hierarchy]
 data:
   banner: faithbnr
@@ -67,7 +67,7 @@ sohl: {system: {commonSkills: []}}
 
 ## Tanzho—The First Classifier
 
-In the Tanzho tradition, [[lore-tanzhodty|Tanzho]] is not a being in the manner of the other celestial officials. The [[lore-tanchei|Tanchei]] make a clear distinction: Tanzho is not a minister with a bureau, not an administrator with subordinates, not an official who hears petitions or issues directives. Tanzho is the _principle of classification itself_—the originating act from which all other existence flows. In the Tantsou cosmology, Tanzho is not named in prayers because Tanzho is not prayed to. Tanzho cannot be petitioned, cannot grant favors, cannot be appeased or angered. Tanzho simply _is_—and because Tanzho _is_, all other things _become_.
+No prayer in Tantsou names [[lore-tanzhodty|Tanzho]], because he is not a being in the manner of the other celestial officials. The [[lore-tanchei|Tanchei]] make a clear distinction: Tanzho is not a minister with a bureau, not an administrator with subordinates, not an official who hears petitions or issues directives. Tanzho is the _principle of classification itself_—the originating act from which all other existence flows. Tanzho cannot be petitioned, cannot grant favors, cannot be appeased or angered. Tanzho simply _is_—and because Tanzho _is_, all other things _become_.
 
 In this cosmology, in the beginning, before the drawing of any boundary, before the establishment of any category, was the [Hwenlei]{.name data-type="lore/cosmology"}—undifferentiated chaos, raw potential without form or distinction. The Hwenlei was not sentient; it was not hostile; it was not anything recognizable as a state of being. It was the absence of _being itself_, the negation of all possible categories.
 
@@ -77,7 +77,7 @@ Once that first boundary existed, all other boundaries became possible. Tanzho t
 
 ### The Apex Without Authority
 
-The paradox at the heart of Tantsou theology is this: Tanzho is simultaneously the highest authority in the celestial hierarchy and completely removed from all day-to-day administrative work. The Jade Sovereign [[lore-weizhuodty|Weizhwo]] processes petitions, issues rulings, and coordinates the bureaus—this is ordinary administration. Tanzho does nothing of the kind. Tanzho does not hear cases, does not settle jurisdictional disputes, does not issue new directives. Tanzho's authority is not legislative or executive—it is _originating_. All administrative legitimacy in the celestial bureaucracy derives from Tanzho not because Tanzho grants it, but because Tanzho _is_ the foundational principle from which all categories flow.
+Tanzho is at once the highest authority in the celestial hierarchy and completely removed from all day-to-day administrative work. The Jade Sovereign [[lore-weizhuodty|Weizhwo]] processes petitions, issues rulings, and coordinates the bureaus—this is ordinary administration. Tanzho does nothing of the kind. Tanzho does not hear cases, does not settle jurisdictional disputes, does not issue new directives. Tanzho's authority is not legislative or executive—it is _originating_. All administrative legitimacy in the celestial bureaucracy derives from Tanzho not because Tanzho grants it, but because Tanzho _is_ the foundational principle from which all categories flow.
 
 This means that an ambitious bureau overseer cannot appeal to Tanzho for authority to expand their portfolio, cannot file a petition requesting reclassification of jurisdictional boundaries at the highest level. Tanzho does not receive petitions. Tanzho does not rule on precedent disputes. Tanzho, quite simply, is not available for bureaucratic transaction.
 

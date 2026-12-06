@@ -469,11 +469,11 @@ Bazebos stands 5'9" tall with a medium build. He has warm tanned skin, dark brow
 
 # Dossier {#dossier}
 
-Born into the Porfirakit family of minor nobility within the [[affiliation-byzarianlg|Bizarian League]], Bazebos was trained in the traditional scholarly arts—mathematics, heraldry, classical texts. He showed early aptitude for drawing, and his family eventually allowed him to apprentice with the cartographer **Master [Kyrillazur]{.name data-type="being/npc"}** rather than forcing him into administrative service. Under Kyrillazur's tutelage, he mastered both the technical precision required of military and merchant cartography and the artistic rendering that transforms maps into objects of beauty.
+Born into the Porfirakit family of minor nobility within the [[affiliation-byzarianlg|Bizarian League]], Bazebos was trained in the traditional scholarly arts—mathematics, heraldry, classical texts. He showed early aptitude for drawing, and his family eventually allowed him to apprentice with the cartographer **Master [Kyrillazur]{.name data-type="being/npc"}** rather than forcing him into administrative service. Under Kyrillazur's tutelage, he mastered both the technical precision required of military and merchant cartography and the draftsmanship that makes a map beautiful.
 
 By his early thirties, Bazebos had established himself as the League's finest cartographer, creating detailed maps commissioned by traders and military commanders. But charts of known territories no longer satisfied him. At thirty-five, he began funding his own expeditions into unmapped regions, often at significant personal expense. Each expedition brought him closer to the edges of the known world—and closer to danger. The thigh scar came during an expedition to the Zhurvalek range five years ago, when, he says, he was ambushed by something that should not exist according to any of his sources.
 
-Now at thirty-nine, Bazebos is something of a legend—part explorer, part artist, part reckless adventurer. He maintains a workshop in [[place-karvashion2|Karvashion]], where caravan masters buy road charts and expeditions outfit, but spends at least a third of each year on expedition, mapping uncharted lands and returning with stories as intriguing as his maps.
+Now at thirty-eight, Bazebos is something of a legend—part explorer, part artist, part reckless adventurer. He maintains a workshop in [[place-karvashion2|Karvashion]], where caravan masters buy road charts and expeditions outfit, but spends at least a third of each year on expedition, mapping uncharted lands and returning with stories as intriguing as his maps.
 
 ## Psyche
 
@@ -481,11 +481,11 @@ Now at thirty-nine, Bazebos is something of a legend—part explorer, part artis
 
 Bazebos is a man of charm and enthusiasm. In social settings, he is witty and engaging, his mind making unexpected connections between seemingly disparate subjects. He speaks eloquently about art, geography, history, and philosophy, and his passion for discovery is compelling. He cultivates relationships carefully, understanding that patronage and partnerships depend on goodwill.
 
-However, beneath this polished exterior lies something more driven and potentially reckless. In the field, away from civilized society, he becomes almost feral in his focus—pushing beyond prudent limits, taking risks that seasoned explorers would consider suicidal. There is something almost compulsive about his need to see what lies beyond the next ridge, to chart what others have not. His colleagues sometimes wonder if he is seeking something specific rather than merely exploration for its own sake.
+In the field, away from civilized society, he is a different man: almost feral in his focus, pushing beyond prudent limits and taking risks that come close to suicide. There is something almost compulsive about his need to see what lies beyond the next ridge, to chart what others have not. His colleagues sometimes wonder whether he is looking for something specific.
 
 ### Motivation
 
-Bazebos is driven by the deep human desire to know, to map the unmapped, to leave a legacy of discovery and artistic beauty. On the surface, he seeks to expand the League's knowledge and influence, to create maps so beautiful and comprehensive that they become treasured objects themselves.
+Bazebos wants to know, to map the unmapped, and to leave a legacy of discovery and beautiful work. On the surface, he seeks to expand the League's knowledge and influence, to create maps so beautiful and comprehensive that they become treasured objects themselves.
 
 ### Strengths
 
@@ -493,7 +493,7 @@ Master Cartographer
 : His Script, Drawing, and Mathematical skills all exceed 15, making him capable of creating maps of unprecedented accuracy and detail.
 
 Artistic Vision
-: With Creativity at 16, he sees maps not merely as functional documents but as works of art, which drives demand for his commissions among wealthy collectors.
+: With Creativity at 16, he makes his maps works of art as well as working documents, and wealthy collectors compete for his commissions.
 
 Seasoned Explorer
 : His high Survival, Awareness, and Stealth scores, combined with practical experience, make him one of the safest people to have on expedition—when he is being cautious, which is not always.

@@ -9,6 +9,7 @@ import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { test } from "node:test";
 import yaml from "yaml";
+import { CONTENT_DIR } from "./note-index.mjs";
 
 const workflow = yaml.parse(fs.readFileSync(".gitea/workflows/lint.yml", "utf8"));
 const step = (job, name) => workflow.jobs[job].steps.find((entry) => entry.name === name);
@@ -123,17 +124,17 @@ test("a pull request runs the font guards only when a file they read changes", (
     const pull = (options) => gateScope(t, "pull_request", options);
     assert.deepEqual(pull(), { full: "false", fonts: "false" });
     assert.equal(
-        pull({ change: ({ write }) => write("assets/content/a/Person.md", plain) }).fonts,
+        pull({ change: ({ write }) => write(`${CONTENT_DIR}/a/Person.md`, plain) }).fonts,
         "false",
     );
     for (const file of ["utils/font-lexicon-guard.py", "package-lock.json", "utils/note-index.mjs"])
         assert.equal(pull({ change: ({ write }) => write(file, "x\n") }).fonts, "true", file);
     assert.equal(
-        pull({ change: ({ write }) => write("assets/content/a/Language.md", language) }).fonts,
+        pull({ change: ({ write }) => write(`${CONTENT_DIR}/a/Language.md`, language) }).fonts,
         "true",
     );
     assert.equal(
-        pull({ change: ({ write }) => write("assets/content/a/Encoding.md", encoding) }).fonts,
+        pull({ change: ({ write }) => write(`${CONTENT_DIR}/a/Encoding.md`, encoding) }).fonts,
         "true",
     );
     assert.equal(pull().full, "false");
@@ -141,33 +142,33 @@ test("a pull request runs the font guards only when a file they read changes", (
 
 test("a deleted, renamed or retyped language or encoding note counts for the font guards", (t) => {
     const files = {
-        "assets/content/a/Language.md": language,
-        "assets/content/a/Encoding.md": encoding,
-        "assets/content/a/Person.md": plain,
+        [`${CONTENT_DIR}/a/Language.md`]: language,
+        [`${CONTENT_DIR}/a/Encoding.md`]: encoding,
+        [`${CONTENT_DIR}/a/Person.md`]: plain,
     };
     const pull = (change) => gateScope(t, "pull_request", { files, change }).fonts;
     assert.equal(
-        pull(({ dir }) => fs.rmSync(path.join(dir, "assets/content/a/Language.md"))),
+        pull(({ dir }) => fs.rmSync(path.join(dir, `${CONTENT_DIR}/a/Language.md`))),
         "true",
     );
     assert.equal(
-        pull(({ dir }) => fs.rmSync(path.join(dir, "assets/content/a/Encoding.md"))),
+        pull(({ dir }) => fs.rmSync(path.join(dir, `${CONTENT_DIR}/a/Encoding.md`))),
         "true",
     );
     assert.equal(
-        pull(({ git }) => git("mv", "assets/content/a/Language.md", "assets/content/a/Renamed.md")),
+        pull(({ git }) => git("mv", `${CONTENT_DIR}/a/Language.md`, `${CONTENT_DIR}/a/Renamed.md`)),
         "true",
     );
     assert.equal(
-        pull(({ write }) => write("assets/content/a/Language.md", plain)),
+        pull(({ write }) => write(`${CONTENT_DIR}/a/Language.md`, plain)),
         "true",
     );
     assert.equal(
-        pull(({ dir }) => fs.rmSync(path.join(dir, "assets/content/a/Person.md"))),
+        pull(({ dir }) => fs.rmSync(path.join(dir, `${CONTENT_DIR}/a/Person.md`))),
         "false",
     );
     assert.equal(
-        pull(({ git }) => git("mv", "assets/content/a/Person.md", "assets/content/a/Moved.md")),
+        pull(({ git }) => git("mv", `${CONTENT_DIR}/a/Person.md`, `${CONTENT_DIR}/a/Moved.md`)),
         "false",
     );
 });

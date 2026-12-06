@@ -8,7 +8,7 @@ tags: []
 data: {culture: nordheimnclt}
 ---
 
-"I keep this hov's rites and I answer for the people who gather at it," says a priest holding Gudi / Gudja standing who keeps a farm hov in the [[affiliation-kingdmnrgd|Norgaad passes]]. "If I refuse a man the blet, he is out of the faith's law, the way a ting's sentence puts a man out of his clan. That much of the ting's power I hold over the people of this hov."
+"I keep this hov's rites and I answer for the people who gather at it," says the gudi of a farm hov in the [[affiliation-kingdmnrgd|Norgaad passes]]. "If I refuse a man the blet, he is out of the faith's law, the way a ting's sentence puts a man out of his clan. That much of the ting's power I hold over the people of this hov."
 
 ## What This Standing Is
 

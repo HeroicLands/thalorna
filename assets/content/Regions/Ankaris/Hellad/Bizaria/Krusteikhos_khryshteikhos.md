@@ -29,30 +29,17 @@ data:
         title: Freeman of Krusteikhos
         description: >-
           Enrolled in the city-state's register, trading in its markets and pleading in its courts.
-      - level: 4
-        title: Guild Master
-        description: >-
-          Head of a chartered trade, who speaks for it before the council and answers for its members' conduct.
-      - level: 5
-        title: House Factor
-        description: >-
-          Runs a great house's warehouses, ships and agents abroad.
-      - level: 6
-        title: House Head
-        description: >-
-          Masters a merchant house, its capital and its name, and helps elect the council.
-      - level: 7
-        title: Merchant-Prince
-        description: >-
-          Sits on the council by the weight of his house, in a seat the same families have held for generations.
     offices:
-      "First of the Council": "Presiding officer of the council, held by a Merchant-Prince; elected by the council for a fixed term and holding the city-state's seal while he presides."
-      Councilor: "Member of the council, held by a Merchant-Prince, whose seat is weighed by the house behind him."
-      Treasurer: "Keeper of the customs, the tolls and the loans raised against them, held by a Merchant-Prince."
-      Chancellor: "Keeper of the charters, treaties and correspondence on which the city-state's loans rest."
-      "Warden of the Weights": "Elected keeper of the city-state's standard, who inspects measures, coin and quality in the markets; the highest civic honor in the League."
-      "Master of the Mint": "Keeper of the coin Krusteikhos strikes in its own name and of the standard it is struck to."
-      "Captain of the Watch": "Commander of the city guard and of the militia the guilds are bound to raise."
+      "First of the Council": "Held by a Freeman of Krusteikhos who sits as a Councilor, elected by the council for a fixed term. Presiding officer of the council, holding the city-state's seal while he presides."
+      Councilor: "Held by a Freeman of Krusteikhos who heads a merchant house, by the weight of the house behind him, in a seat the same families have held for generations. Member of the council."
+      Treasurer: "Held by a Freeman of Krusteikhos who sits as a Councilor. Keeps the customs, the tolls and the loans raised against them."
+      Chancellor: "Held by a Freeman of Krusteikhos. Keeps the charters, treaties and correspondence on which the city-state's loans rest."
+      House Head: "Held by a Freeman of Krusteikhos. Masters a merchant house, its capital and its name, and helps elect the council."
+      House Factor: "Held by a Freeman of Krusteikhos. Runs a great house's warehouses, ships and agents abroad."
+      Guild Master: "Held by a Freeman of Krusteikhos, elected by the masters of his trade. Head of a chartered trade, who speaks for it before the council and answers for its members' conduct."
+      "Warden of the Weights": "Held by a Freeman of Krusteikhos, elected. Keeps the city-state's standard and inspects measures, coin and quality in the markets; the highest civic honor in the League."
+      "Master of the Mint": "Held by a Freeman of Krusteikhos. Keeps the coin Krusteikhos strikes in its own name and the standard it is struck to."
+      "Captain of the Watch": "Held by a Freeman of Krusteikhos. Commands the city guard and the militia the guilds are bound to raise."
   seat: khryshteikhos2
   population: {actual: 300000}
   territorial_population: {actual: 300000}
@@ -132,7 +119,7 @@ The city-state is aligned with the [[affiliation-arldnpnthn|Aureldian Pantheon]]
 
 ## Commerce and Currency
 
-Krusteikhos uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-script system through [[affiliation-danvar|the Danvar]]-member moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. Krusteikhos, a member of a province of the empire in law, takes full part in the trade and banking infrastructure of the Vilérian system. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
+Krusteikhos uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-scrip system through [[affiliation-danvar|the Danvar]]-member moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. Krusteikhos, a member of a province of the empire in law, takes full part in the trade and banking infrastructure of the Vilérian system. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
 
 ## Current Situation {#present}
 

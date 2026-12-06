@@ -26,7 +26,6 @@ data:
     skin_color: dark_brown
     complexion: [sun_kissed]
     hair_style: long
-    extra_features: ["A droveway's dust worn into his boots"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}
@@ -397,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Vandyaraj is a heavily built man of 23, 5' 9", with dark brown skin, dark brown hair and amber eyes. He wears a herd-boy's jacket and holds one droveway for the crown, judged on how quiet he keeps it.
+Vandyaraj is a heavily built man of 23, 5' 9", with dark brown skin, dark brown hair and amber eyes. He wears a herd-boy's jacket and holds one droveway for the crown, judged on how quiet he keeps it. A droveway's dust is worn into his boots.
 
 # Dossier {#dossier}
 

@@ -18,7 +18,7 @@ data:
   species: humanflk
   born: unknown
   height: 6' 1"
-  weight: 218 lbs
+  weight: 215 lbs
   frame: heavy
   appearance:
     eye_color: green
@@ -370,23 +370,23 @@ Hnirmil stands 6'1" with a heavy, slightly stooped frame, weighing around 215 po
 
 # Dossier {#dossier}
 
-Hnirmil was born under a sky darkened by ravens, taken as a sign that [[lore-odvardty|Odvar]] himself was watching over his birth. As a child, he displayed an insatiable curiosity, often wandering far from his village to explore ancient ruins and forgotten forests. He claimed to hear the whispers of [[lore-hugvin|Hugvin]] and [[lore-munvin|Munvin]] in the wind, guiding him to hidden knowledge and lost lore. By the time he reached adulthood, Hnirmil had become a renowned seer and runemaster, his wisdom sought by kings and warriors alike.
+Hnirmil was born under a sky darkened by ravens, taken as a sign that [[lore-odvardty|Odvar]] himself was watching over his birth. As a child, he displayed an insatiable curiosity, often wandering far from his village to explore ancient ruins and forgotten forests. He claimed to hear the whispers of [[lore-hugvin|Hugvin]] and [[lore-munvin|Munvin]] in the wind, guiding him to hidden knowledge and lost lore. By the time he reached adulthood, Hnirmil had become a seer and runemaster whose counsel kings and warriors alike sought.
 
-The most famous saga of Hnirmil the Wise tells of the time he was called upon to save his people from an impending war. Two powerful jarls were on the brink of battle, their armies ready to clash, when Hnirmil, guided by Odvar's ravens, discovered an ancient rune that foretold the doom of both kingdoms if they went to war. With this knowledge, Hnirmil ventured into the heart of the enemy camp alone, using his mastery of runes to weave illusions and speak directly to the jarl's fears and ambitions. He revealed the prophecy, convincing both leaders to lay down their arms and unite against a common enemy—a monstrous jotunn that threatened their lands. Hnirmil's wisdom not only averted war but forged an alliance that saved countless lives, forever earning him the favor of Odvar.
+The most famous saga of Hnirmil the Wise tells of the time he was called upon to save his people from an impending war. Two powerful jarls were on the brink of battle, their armies ready to clash, when Hnirmil, guided by Odvar's ravens, discovered an ancient rune that foretold the doom of both kingdoms if they went to war. With this knowledge, Hnirmil ventured into the heart of the enemy camp alone, using his mastery of runes to weave illusions and speak directly to the jarl's fears and ambitions. He revealed the prophecy, convincing both leaders to lay down their arms and unite against a common enemy—a monstrous jotunn that threatened their lands. Hnirmil averted the war and forged an alliance that saved countless lives, and it earned him the favor of Odvar forever.
 
 ## Psyche
 
 ### Personality
 
-Hnirmil is contemplative and measured, speaking only when his words carry weight. He possesses a dry wit that surfaces unexpectedly, and his long silences can unsettle those who mistake stillness for inattention. He is deeply patient, willing to sit with a problem for days before acting. Though he projects calm authority, he struggles with the burden of foresight—knowing what may come yet being unable to prevent all suffering. He treats knowledge as sacred and hoards secrets not from greed but from the conviction that truth revealed too early can be as destructive as any blade.
+Hnirmil is contemplative and measured, speaking only when his words carry weight. He possesses a dry wit that surfaces unexpectedly, and his long silences can unsettle those who mistake stillness for inattention. He is deeply patient, willing to sit with a problem for days before acting. Though he projects calm authority, he struggles with the burden of foresight—knowing what may come yet being unable to prevent all suffering. He treats knowledge as sacred and keeps secrets close, convinced that truth revealed too early can be as destructive as any blade.
 
 ### Motivation
 
-Hnirmil seeks to preserve the accumulated wisdom of the northern peoples and to avert catastrophes before they unfold. He fears that the old lore is dying as younger generations turn from the runes, and he quietly searches for an apprentice worthy of inheriting his knowledge. Beneath his scholarly exterior lies a deep longing to understand the will of Odvar—whether the god truly speaks to him, or whether his visions are merely the projections of an old man's hopes.
+Hnirmil seeks to preserve the accumulated wisdom of the northern peoples and to avert catastrophes before they unfold. He fears that the old lore is dying as younger generations turn from the runes, and he quietly searches for an apprentice worthy of inheriting his knowledge. Above all he longs to know the will of Odvar: whether the god truly speaks to him, or whether his visions are only an old man's hopes.
 
 ### Strengths
 
-Hnirmil's runic mastery is unmatched in the northern lands; he can read omens in bird flight, weather, and the casting of carved bones. His diplomatic skill has ended conflicts that seemed intractable, and his reputation alone can open doors that would be barred to warriors. He possesses a near-eidetic memory for sagas, genealogies, and treaties, making him an invaluable counselor to any jarl wise enough to listen.
+Hnirmil is a master of the runes: he can read omens in bird flight, weather, and the casting of carved bones. His diplomatic skill has ended conflicts that seemed intractable, and his name alone admits him to halls that would turn a warrior away. He possesses a near-eidetic memory for sagas, genealogies, and treaties, and a jarl wise enough to listen to him has all of it at call.
 
 ## Social
 
@@ -407,7 +407,7 @@ Hnirmil's runic mastery is unmatched in the northern lands; he can read omens in
 ## Plot Hooks
 
 The Shattered Rune
-: Hnirmil has discovered fragments of an ancient rune that, when assembled, could reveal the location of Odvar's lost eye. Rival factions—including Gnildurmil Iron-Eye and agents of the Thordimalon—are also hunting the fragments. The party must help Hnirmil recover the pieces before they fall into the wrong hands.
+: Hnirmil has discovered fragments of an ancient rune that, when assembled, could reveal the location of Odvar's lost eye. Rival factions—including Gnildurmil Iron-Eye and agents of the Thordimalon—are also hunting the fragments. The party must help Hnirmil recover the pieces before his rivals do.
 
 The Silent Ravens
 : [[lore-hugvin|Hugvin]] and [[lore-munvin|Munvin]] have gone silent. Hnirmil can no longer hear their whispers and fears something terrible has happened in the spirit realm. He needs companions to journey to the [World Tree]{.name data-type="place/feature"}'s roots and investigate what has disrupted the ravens' flight.

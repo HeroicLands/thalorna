@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [courtier, commoner]
+  archetypes: [courtier]
   occupation: "Ts'ikmah of Q'aptel Tsa'kul"
   lore: []
   culture: southkiichchikclt
@@ -33,7 +33,6 @@ data:
     nose: broad
     brow: straight
     mouth: wide
-    extra_features: [a staff of office topped with a copper star]
   packFolder: kiichchikqapteltzakul
 ---
 

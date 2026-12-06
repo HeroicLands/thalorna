@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [courtier, commoner]
+  archetypes: [courtier]
   occupation: Speaker of Kulanoa
   lore: []
   culture: kaliharanclt
@@ -36,7 +36,6 @@ data:
     nose: straight
     brow: arched
     mouth: full
-    extra_features: [damp-stained sleeves she wears to the hall in all weather]
   packFolder: kalihara
 ---
 

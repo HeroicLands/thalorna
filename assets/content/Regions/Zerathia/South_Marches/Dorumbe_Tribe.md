@@ -6,6 +6,7 @@ subType: polity
 description: The western herding tribe of the South Marches, whose wells lie nearest Bethua and whose headman carries the tribute to the frontier posts.
 tags: [tribe, marcher, south-marches]
 data:
+  culture: okharinclt
   templatePriority: null
   demonym: Dorumbe
   epithet: null

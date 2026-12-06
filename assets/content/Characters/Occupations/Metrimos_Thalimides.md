@@ -396,13 +396,13 @@ sohl:
 
 # Appearance {#appearance}
 
-Métrimos Thálimides is a 42-year-old man who stands 6'3" tall and is broad and solidly built. He has an angular face with sharp cheekbones, a prominent forehead, and an angular jaw that leads to a prominent chin. His hazel eyes sit beneath heavy brows and follow a trainee's feet and shield arm rather than his face. A strong nose and firm lips complete his features. He has tanned skin with an olive-toned complexion. His dark brown hair is tied in a low tail.
+Métrimos Thálimides is a 41-year-old man who stands 6'3" tall and is broad and solidly built. He has an angular face with sharp cheekbones, a prominent forehead, and an angular jaw that leads to a prominent chin. His hazel eyes sit beneath heavy brows and follow a trainee's feet and shield arm rather than his face. A strong nose and firm lips complete his features. He has tanned skin with an olive-toned complexion. His dark brown hair is tied in a low tail.
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Métrimos Thálimides came into the world of the yeoman infantry through a combination of circumstance and aptitude.
+Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Métrimos Thálimides has fought through many skirmishes and battles in the yeoman infantry and trains its recruits.
 
-Métrimos is a seasoned veteran who has fought in numerous skirmishes and battles. He is tough and resilient, respected for his leadership on the battlefield. Métrimos often trains younger yeomen in the arts of melee combat and defense. Despite his gruff demeanor, he cares deeply for those who fight beside him.
+He is tough and resilient, respected for his leadership on the battlefield, and he trains the younger yeomen in melee and defense. For all his gruffness, he cares deeply for those who fight beside him.
 
 ## Psyche
 
@@ -412,7 +412,7 @@ Gruff and demanding, struggles with delegating tasks.
 
 ### Motivation
 
-Métrimos is driven by the desire to master his craft and secure a stable future. The uncertainties of life in yeoman infantry work keep him vigilant and adaptable.
+Métrimos drills every recruit in his charge himself and decides alone when each is ready for a post. He trusts no one else with the drill, so each posting his patrons order before he is done comes out of his own time.
 
 ### Strengths
 
@@ -420,15 +420,13 @@ Strong, resilient, skilled in melee and defensive tactics.
 
 ## Social
 
-Métrimos is affiliated with Local Militia.
-
-As a Helionite yeoman infantryman, Métrimos occupies a recognized social niche within Helionis society.
+Métrimos serves in the local militia.
 
 ## Companions
 
 ### Patrons
 
-Métrimos's primary patron is a patron family of [[place-kalydria2|Kalidria]] that values his experience in training new recruits. This relationship provides both opportunity and obligation.
+Métrimos's primary patron is a patron family of [[place-kalydria2|Kalidria]] that values his experience in training new recruits. The family sends him the recruits and sets their postings, so it decides how much time he has to make them ready.
 
 ### Enemies
 

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [asgarthul]
-  affiliations: {kingdmnrgd: {rank: 7, office: King}}
+  affiliations: {kingdmnrgd: {rank: 5}}
   gender: male
   species: humanflk
   height: 5' 10"
@@ -26,7 +26,6 @@ data:
     complexion: [weathered]
     hair_style: tied_back
     face_shape: square
-    extra_features: [an arm-ring too broad for his wrist]
   packFolder: norgaad
 ---
 

@@ -23,7 +23,7 @@ Lut-Getha-Zalu is the land of [[affiliation-selatltgthzl|the Selat of Lut-Getha-
 
 ## Character
 
-The land is the river strip, with fields and villages between the canals and the dry uplands, and among the villages stand the smith-towns, each built around its forges and a craft-temple of the [[affiliation-psaqaru|Faith of Saq'aru]]. Farmers owe their share of the harvest and their labor on the canals as everywhere, and the scribes remain the ladder out of the fields. Beyond the cultivated strip lie the high desert and chaparral.
+The land is the river strip, with fields and villages between the canals and the dry uplands, and among the villages stand the smith-towns, each built around its forges and a craft-temple of the [[affiliation-psaqaru|Faith of Saq'aru]]. Farmers owe their share of the harvest and their labor on the canals as everywhere. Beyond the cultivated strip lie the high desert and chaparral.
 
 ## Economy
 
@@ -54,7 +54,7 @@ Lut-Getha (~7,200)
 : a charcoal-and-ore depot of Lut-Getha-Zalu Selat, on the mound where the hill-roads meet the river
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand each, clustered on the cultivable ground and the temple estates.
+: the villages that supply the smith-towns with charcoal and reed-fuel and the estate-towns that send them grain, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

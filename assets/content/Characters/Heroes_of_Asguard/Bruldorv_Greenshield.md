@@ -18,7 +18,7 @@ data:
   species: humanflk
   born: unknown
   height: 6'
-  weight: 192 lbs
+  weight: 210 lbs
   frame: heavy
   appearance:
     eye_color: green
@@ -369,7 +369,7 @@ Bruldorv stands 6'0" with a heavy, broad-shouldered frame, weighing about 210 po
 
 # Dossier {#dossier}
 
-Bruldorv was born into a family of farmers who lived in harmony with the land. From an early age, he showed an innate connection to nature, able to coax life from even the most barren soil. As he grew, he became known as Greenshield, a protector of the fields and forests, ensuring that the land remained fertile and that his people prospered. Bruldorv's dedication to [[lore-frodvindty|Frodvin]], the god of fertility, agriculture, peace, and healing, was evident in all he did. He became a leader in his community, teaching others to respect the earth and to live in harmony with it.
+Bruldorv was born into a family of farmers who lived in harmony with the land. From an early age, he showed an innate connection to nature, able to coax life from even the most barren soil. As he grew, he became known as Greenshield, a protector of the fields and forests, and under his care the land stayed fertile and his people prospered. Bruldorv served [[lore-frodvindty|Frodvin]], the god of fertility, agriculture, peace, and healing, in all he did, and he became a leader in his community, teaching others to respect the earth and to live in harmony with it.
 
 The saga of Bruldorv Greenshield tells of his battle against a terrible drought that threatened to starve his people. For months, no rain fell, and the crops withered. Bruldorv journeyed deep into the ancient forest to find the [Heart of the Wild]{.name data-type="place/site"}, a sacred grove where Frodvin himself had once walked. He found the grove guarded by a fearsome beast—a manifestation of the drought's anger. Unarmed, Bruldorv faced the beast with nothing but his faith in Frodvin, calming its rage with words of peace. In a final act of devotion, Bruldorv offered his own life in exchange for the return of the rains. Moved by his selflessness, Frodvin granted him the power to heal the land without sacrifice.
 
@@ -381,11 +381,11 @@ Bruldorv is warm, patient, and deeply connected to the rhythms of the natural wo
 
 ### Motivation
 
-Bruldorv seeks to ensure that the balance between humanity and nature is maintained, believing that the northern peoples have grown too focused on war and conquest and have forgotten their duty to the land that sustains them. He dreams of establishing a network of sacred groves throughout the north where Frodvin's blessings can protect the harvests and heal the wounded earth.
+Bruldorv wants the northern peoples to keep faith with the land that feeds them; he believes they have grown too focused on war and conquest and have forgotten their duty to it. He dreams of establishing a network of sacred groves throughout the north where Frodvin's blessings can protect the harvests and heal the wounded earth.
 
 ### Strengths
 
-Bruldorv's connection to the earth gives him an intuitive understanding of agriculture, weather patterns, and natural cycles that borders on the supernatural. He can sense blight, drought, and corruption in the land and knows how to address each. His willingness to sacrifice himself for others inspires fierce loyalty in those who know him. In combat, he fights with a staff and shield, using a defensive style that channels the patience and endurance of the earth itself.
+Bruldorv's connection to the earth gives him an intuitive understanding of agriculture, weather patterns, and natural cycles that borders on the supernatural. He can sense blight, drought, and corruption in the land and knows how to address each. His willingness to sacrifice himself for others inspires fierce loyalty in those who know him. In combat, he fights with a staff and shield, using a defensive style built on patience and endurance.
 
 ## Social
 
@@ -401,7 +401,7 @@ Bruldorv's connection to the earth gives him an intuitive understanding of agric
 
 [The Ash Reavers]{.name data-type="affiliation"}—Raiders who practice scorched earth tactics, burning fields and salting the land as they go. Bruldorv has sworn to stop them.
 
-[[being-svlthsldashnmdn|Svilthselda Ashenmaiden]]—Though Svilthselda serves [[affiliation-svartbrandur|Svartbrandur]] with nobler intentions than most, her belief in purifying fire is antithetical to Bruldorv's dedication to growth and nurture. Their philosophical conflict has led to tense confrontations.
+[[being-svlthsldashnmdn|Svilthselda Ashenmaiden]]—Though Svilthselda serves [[affiliation-svartbrandur|Svartbrandur]] with nobler intentions than most, her belief in purifying fire sets her against Bruldorv, who works for growth and nurture. Their philosophical conflict has led to tense confrontations.
 
 ## Plot Hooks
 

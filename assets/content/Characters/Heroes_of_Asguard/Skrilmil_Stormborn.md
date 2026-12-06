@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 5}, thrunvald: {rank: 1}}
+  affiliations: {kngdmnrdhm: {rank: 4, office: Hersvald}, thrunvald: {rank: 1}}
   gender: male
   species: humanflk
   born: unknown
@@ -365,19 +365,19 @@ sohl:
 
 # Appearance {#appearance}
 
-Skrilmil stands 6'1" with a heavy, solid frame, weighing around 220 pounds. His fair skin is weathered from decades of northern campaigning, and his dark blonde hair is worn long and braided in the fashion of a northern chieftain. His blue eyes carry quiet authority, and a faint haze of static seems to cling to him, causing his hair to rise slightly in dry weather. His features are strong and commanding, with a broad forehead, a straight nose, a heavy jaw shadowed with stubble, and deep-set eyes framed by crow's feet. His bearing is that of a man accustomed to being obeyed—not through bluster, but through the steady confidence of proven leadership. He wears a fine mail hauberk beneath a heavy fur cloak pinned with a silver thunderbolt brooch, and carries a warhammer and a round shield bearing his clan's emblem.
+Skrilmil stands 6'1" with a heavy, solid frame, weighing around 220 pounds. His fair skin is weathered from decades of northern campaigning, and his dark blonde hair is worn long and braided in the fashion of a northern chieftain. His eyes are blue, and a faint haze of static seems to cling to him, causing his hair to rise slightly in dry weather. His features are strong and commanding, with a broad forehead, a straight nose, a heavy jaw shadowed with stubble, and deep-set eyes framed by crow's feet. His bearing is that of a man accustomed to being obeyed. He wears a fine mail hauberk beneath a heavy fur cloak pinned with a silver thunderbolt brooch, and carries a warhammer and a round shield bearing his clan's emblem.
 
 # Dossier {#dossier}
 
 Skrilmil was born to a warrior clan that had long worshiped [[lore-thrunvalddty|Thrunvald]] as their protector. From a young age, he was taught the ways of battle, learning to wield a hammer and shield in honor of the thunder god. Skrilmil was known for his indomitable spirit and his ability to rally his fellow warriors even in the face of overwhelming odds. His connection to Thrunvald was evident to all who knew him; lightning seemed to follow him wherever he went, and his war cry was said to echo like thunder across the battlefield.
 
-The saga of Skrilmil Stormborn is one of endurance and unwavering faith. During a brutal winter, Skrilmil's village was beset by devastating storms that threatened to destroy everything they held dear. The people, fearing that Thrunvald had forsaken them, turned to Skrilmil for guidance. Skrilmil, believing that Thrunvald was testing their faith, led his people in a desperate journey to the sacred mountain of [[place-thrumufjall|Thrumufjall]], where it was said Thrunvald had struck the earth with [[lore-thrunhamarr|Thrúnhamarr]]. Through blizzards and freezing winds, Skrilmil led his people, never faltering in his belief that Thrunvald would protect them. At the peak of the mountain, Skrilmil called out to Thrunvald, and in response, the storms ceased, and the skies cleared.
+During a brutal winter, Skrilmil's village was beset by devastating storms that threatened to destroy everything they held dear. The people, fearing that Thrunvald had forsaken them, turned to Skrilmil for guidance. Skrilmil, believing that Thrunvald was testing their faith, led his people in a desperate journey to the sacred mountain of [[place-thrumufjall|Thrumufjall]], where it was said Thrunvald had struck the earth with [[lore-thrunhamarr|Thrúnhamarr]]. Through blizzards and freezing winds, Skrilmil led his people, never faltering in his belief that Thrunvald would protect them. At the peak of the mountain, Skrilmil called out to Thrunvald, and in response, the storms ceased, and the skies cleared.
 
 ## Psyche
 
 ### Personality
 
-Skrilmil is the epitome of a northern leader—charismatic, decisive, and unyielding in adversity. He leads by example, always the first into danger and the last to retreat. He carries himself with a quiet confidence that inspires trust, though he can be stubborn to the point of recklessness when he believes he is right. He is deeply devoted to his clan and considers their welfare his sacred responsibility. In private moments, he worries constantly about living up to the expectations placed upon him.
+Skrilmil is charismatic, decisive, and unyielding in adversity. He leads by example, always the first into danger and the last to retreat. He carries himself with a quiet confidence that inspires trust, though he can be stubborn to the point of recklessness when he believes he is right. He is deeply devoted to his clan and considers their welfare his sacred responsibility. In private moments, he worries constantly about living up to the expectations placed upon him.
 
 ### Motivation
 
@@ -395,7 +395,7 @@ Skrilmil is a natural leader whose presence on the battlefield can turn the tide
 
 [The Council of Elders]{.name data-type="affiliation/governmental"}—The governing body of his clan, who support Skrilmil's leadership and provide him with warriors, resources, and political backing.
 
-[[being-hnirvmylwise|Hnirmil the Wise]]—The renowned seer is Skrilmil's advisor, providing prophetic guidance and diplomatic counsel that complements Skrilmil's martial approach.
+[[being-hnirvmylwise|Hnirmil the Wise]]—The seer is Skrilmil's advisor, providing prophetic guidance and diplomatic counsel that complements Skrilmil's martial approach.
 
 ### Enemies
 
@@ -406,7 +406,7 @@ Skrilmil is a natural leader whose presence on the battlefield can turn the tide
 ## Plot Hooks
 
 The Great Moot
-: Skrilmil has called a gathering of all the northern jarls to discuss unification. Political intrigue, assassination attempts, and old grudges threaten to derail the proceedings. The party must help navigate the dangerous politics and keep Skrilmil alive.
+: Skrilmil has called a gathering of all the northern jarls to discuss unification. Political intrigue, assassination attempts, and old grudges threaten to derail the proceedings. The party must help Skrilmil through the moot and keep him alive.
 
 The Winter Witch
 : The sorceress who claims responsibility for the devastating storms has issued a challenge to Skrilmil. She offers peace in exchange for something Skrilmil cannot give—and war if he refuses.

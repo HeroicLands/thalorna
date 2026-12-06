@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [scholar, commoner]
+  archetypes: [scholar]
   occupation: Scribe of the death-count
   lore: []
   culture: kiichchikclt

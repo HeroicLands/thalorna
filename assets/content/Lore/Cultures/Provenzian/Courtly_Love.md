@@ -8,7 +8,7 @@ tags: [custom, provenzia, court]
 data: {culture: provenzianclt, packFolder: provenzia}
 ---
 
-**Courtly love** is the code of conduct of the [[lore-provenzianclt|Provénzians]], and its influence runs across the whole [[place-vylarianse|Vilérian Sea]]. It governs romance, patronage and the lyric, and it is mostly about the second. It is the precise management of admiration, obligation, discretion and public regard, and a great deal of it passes between people with no romantic interest in one another whatever. It is how patronage is negotiated without either side saying the ugly part aloud. A Provénzian who plays it badly loses real money and real access.
+**Courtly love** is the code of conduct of the [[lore-provenzianclt|Provénzians]], and its influence runs across the whole [[place-vylarianse|Vilérian Sea]]. It governs romance, patronage and the lyric, and it is mostly about patronage. It is the precise management of admiration, obligation, discretion and public regard, and a great deal of it passes between people with no romantic interest in one another whatever. It is how patronage is negotiated without either side saying the ugly part aloud. A Provénzian who plays it badly loses real money and real access.
 
 ## The Code {#the-code}
 

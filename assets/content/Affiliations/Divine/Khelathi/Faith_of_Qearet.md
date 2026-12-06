@@ -74,7 +74,7 @@ Her order is neutral and absolute, not kind. A just man who lives in poverty can
 
 Her temples are temples of justice as well. A Lem'Nelgir of Qe'aret may sit as judge in a dispute between nobles, between merchants or between common people. The priesthood keeps the legal codes, interprets divine law and sees that contracts and covenants are honored. To swear an oath at her altar is to invoke her direct judgment, and to break it is to invite divine retribution.
 
-The Thaz'Lekhau of Qe'aret in the capital is [[being-thaluraiqelr|Thalura Iqe'Leru]], a formidable woman whose authority in matters of justice and law rivals the [[lore-garauu|Gar-Au]]'s. She has deposed corrupt magistrates and overturned unjust decrees, and her word carries the weight of cosmic law.
+The Thaz'Lekhau of Qe'aret in the capital is [[being-thaluraiqelr|Thalura Iqe'Leru]], whose authority in matters of justice and law rivals the [[lore-garauu|Gar-Au]]'s. She has deposed corrupt magistrates and overturned unjust decrees, and her word carries the weight of cosmic law.
 
 ## Worship
 
@@ -86,7 +86,7 @@ Each month the Wazu of her temples perform the [Ritual of the Scales]{.name data
 
 ## Organization {#organization}
 
-At the head stands the Thaz'Lekhau, the High Priest or High Priestess, among the most powerful positions in [[affiliation-empireakhlth|Au'Khelathu]] because the holder is the final arbiter of divine law and justice. Below stand the Lem'Nelgir, the ordained priests who serve as judges, keepers of law and interpreters of Qe'aret's will. They are chosen for wisdom, impartiality and unwavering commitment to truth, and many train in law, rhetoric and theology for decades before ordination.
+At the head stands the Thaz'Lekhau, the High Priest or High Priestess, among the most powerful positions in [[affiliation-empireakhlth|Au'Khelathu]] because the holder is the final arbiter of divine law and justice. Below stand the Lem'Nelgir, the ordained priests who sit as judges, keep the law and interpret Qe'aret's will. They are chosen for wisdom, impartiality and fidelity to truth, and many train in law, rhetoric and theology for decades before ordination.
 
 The third tier is the Wazu, young men and women who serve the temples in preparation for possible ordination. They study the legal codes, learn to read and write the sacred scripts, and serve as scribes and administrators within the temple complex. A Wazu must show absolute fidelity to Qe'aret's principles before advancement is even considered.
 
@@ -98,9 +98,9 @@ Her temple complexes employ hundreds of minor functionaries: record-keepers, scr
 
 The faith stands in harmony with the [[affiliation-uqaa|Faith of Uqa'a]], since the solar god's power of illumination and clarity is held to reveal truth. In their theology, where [[lore-uqaadty|Uqa'a]] burns away shadow and deception with his golden light, Qe'aret makes truth universal and inviolable. The two faiths work in close partnership, and their Thaz'Lekhau often consult on matters of law and divine will.
 
-With the [[affiliation-uznera|Faith of Uzn'era]] the tie is theological partnership. [[lore-uzneradty|Uzn'era]]'s emphasis on balance, the necessary cooperation of masculine and feminine divine principles in creation, fits Qe'aret's vision of cosmic order. In their teaching, the two goddesses are the spiritual foundation of Khelathi society: Uzn'era ensures life and renewal through proper balance, and Qe'aret ensures that the balance is kept through law and truth.
+With the [[affiliation-uznera|Faith of Uzn'era]] the tie is theological partnership. [[lore-uzneradty|Uzn'era]]'s emphasis on balance, the necessary cooperation of masculine and feminine divine principles in creation, fits Qe'aret's vision of cosmic order. In their teaching, the two goddesses are the spiritual foundation of Khelathi society: Uzn'era gives life and renewal through proper balance, and Qe'aret keeps that balance through law and truth.
 
-The relation with the [[affiliation-wethur|Faith of Weth'ur]] is complex. In their theology, both gods care about order and proper process: [[lore-wethurdty|Weth'ur]] ensures the spiritual passage of the dead and Qe'aret their judgment. When a soul reaches Weth'ur's realm it has already been weighed by Qe'aret, and Weth'ur reveres her authority while keeping his own role in the underworld.
+The relation with the [[affiliation-wethur|Faith of Weth'ur]] is complex. In their theology, both gods care about order and proper process: [[lore-wethurdty|Weth'ur]] keeps the spiritual passage of the dead and Qe'aret their judgment. When a soul reaches Weth'ur's realm it has already been weighed by Qe'aret, and Weth'ur reveres her authority while keeping his own role in the underworld.
 
 Her priesthood stands against every force of chaos and deception. Her followers actively suppress the worship of [[lore-azuathisdty|Azu'athis]], the chaos serpent. Liars, oath-breakers and anyone working to undermine the social order count as her enemies, and those who abuse power to commit injustice meet the priesthood's righteous wrath.
 

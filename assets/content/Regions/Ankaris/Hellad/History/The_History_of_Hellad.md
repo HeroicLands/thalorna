@@ -8,11 +8,11 @@ tags: [history, hellad]
 data: {packFolder: hellad}
 ---
 
-Hellád is a country of city-states that has argued with itself since the Landings, and two ceremonies keep the argument's rules. In the west the heralds of the [[lore-helioniteclt|Helionite]] cities touch the [[place-hrldsstone|Heralds' Stone]] before each war season begins. In the east the chair of the [[affiliation-byzarianlg|Bizarian League]] council opens each session by reading the Compact aloud, and the clerks of the [[place-merchanthall|Merchant Hall of Krusteikhos]] listen for a clause that is not in the old text. One custom limits how the cities fight, and the other binds them to pay together. The history below is how each came to be needed.
+Hellád is a country of city-states that has argued with itself since the Landings, and two ceremonies keep the argument's rules. In the west the heralds of the [[lore-helioniteclt|Helionite]] cities touch the [[place-hrldsstone|Heralds' Stone]] before each war season begins. In the east the chair of the [[affiliation-byzarianlg|Bizarian League]] council opens each session by reading the Compact aloud, and the clerks of the [[place-merchanthall|Merchant Hall of Krusteikhos]] follow the reading against the old text. One custom limits how the cities fight, and the other binds them to pay together. The history below is how each came to be needed.
 
 The lands this history follows are the two halves of the [[place-heladrgn|Hellád Region]]: [[place-helionis|Helionis]] in the west, with the [[affiliation-ctysttshlns|City-States of Helionis]], and the [[place-byzariargn|Bizaria Region]] in the east, with the League's five cities. Their history is told here in the seven ages of [[lore-helladcal|The Hellád Calendar]], which the old families, the keepers of the Games and the temples still write beside the official count. Every year below is a year of [[lore-commoncal|the Vilérian Calendar]]. Each age closes on what it left behind, because a party in Hellád walks among the ages' walls, roads, customs and grudges.
 
-## The Landings, about 1300 to about 800 BF
+## The Landings, about 1300 to about 801 BF
 
 The founding peoples came by sea. From about 1300 BF to about 1150 BF a seafaring people who spoke [Proto-Helonik]{.name data-type="skill/language"} came down the western coast at the southern edge of [[lore-pelwarmigr|The Pelwar Migration]], the part of that displacement that kept to the water and went south ([[lore-heladlandngs|The Landings]]). They took the peninsulas first, because a peninsula is a harbor with one road, then the islands, and then they climbed the valleys to the terraces where olives grow. Every Helionite city claims a founding ship and a founding hero, and each shows a keel-stone in its agorin as proof. [[affiliation-thyrenae|Thirenae]] holds that its ship came first; [[affiliation-pelagora|Pelagora]] holds that nobody followed anybody. Those who climbed to the eastern plateau found stepped tombs and rock-cut chambers already standing and buried their own dead beside them, in the ground that is now the oldest quarter of [[place-nykhtion|Nikhtion]]. No record names the people who raised the tombs.
 
@@ -20,7 +20,7 @@ The cities that grew in the valleys were close enough to raid one another's floc
 
 **What it left.** [[place-gamessanct|The Sanctuary of the Games]] and the Games held there, where taking part is a sacred duty. The herald's inviolability and the return of the dead, the reason a war between Helionite cities leaves no [[lore-bloodfield|blood-field]]. The founding legends, kept alive by contradicting one another. The interior highland dialect, the oldest speech in the region. The burial ground on the plateau and the tombs no one can explain.
 
-## The Daughter-Cities, about 800 to about 400 BF
+## The Daughter-Cities, about 800 to about 401 BF
 
 When the valleys filled, the younger sons went over the sea ([[lore-daughtercts|The Daughter-Cities]]). About 650 BF Pelagora planted a colony on the southern shore it could see from its own harbor, in the [[place-bethuargn|Bethua Region]], and a council in Pelagora appointed the colony's harbor officers and collected its dues. Colonists and traders from several cities founded the harbors of the eastern straits, among them the fortress isle of [[place-nesthiros2|Nesthiros]], and climbed the escarpments to the plateau. The east became Helonik at root, and the [[lore-byzarianclt|Bizarian]] people are of that stock, with a tongue the harbors clipped. The [[affiliation-kostaros2|City-State of Kostaros]] sent a daughter-port that kept its mother's name, and the Bizarian port of [[place-kostaros|Kostaros]] has been confused with its mother ever since.
 
@@ -28,7 +28,7 @@ At home Thirenae's schools grew, and mages studied in them as one branch of phil
 
 **What it left.** The Bizarian people, Helonik at root and a people of their own. Nesthiros's sea trade. The two Kostaros, and the lawsuits that confuse them. The long tie between Bethua and Pelagora, which lasted through the Republic and the Empire. The Epistémion and its colleges.
 
-## The Federation and the Fire, about 400 to 312 BF
+## The Federation and the Fire, about 400 to 313 BF
 
 The age of the Epistémion ended in the [Vilérian Republic]{.name data-type="affiliation/polity"}'s war on Helionis, fought from 335 to 312 BF, in which the legions took the city-states one at a time and the cities answered with their mages ([[lore-helionscnq|The Conquest of Helionis]]). In 330 BF, in the first year of the new [Dragon Riders]{.name data-type="affiliation"}, the Republic took [[affiliation-theradon|Theradon]] and its mage-warlord's workshop ([[lore-dragondead|The Dragon Dead at Theradon]]).
 
@@ -40,7 +40,7 @@ The last of those was Thirenae ([[lore-heladthyrsiege|The Siege of Thirenae]]). 
 
 **What it left.** [[place-sourplain|The Sour Plain]], the region's worst blood-field, and the bend in the western road that goes around it. Korinthea's shame and its High Judges. Pelagora's boast that it has never been conquered, the bronze copy of the Treaty in its agorin, and the rivalry with Thirenae that Thirenaeans date to that year. The walled-up [[place-cmmssnrsgate|Commissioners' Gate]], the whole [[place-thyrnelbrry|Library of Thirenae]], the colleges' day of silence, and Thirenae's claim to be the birthplace of [[affiliation-ordoarcanis|the Thordimalon]] (the Arcane Order) and its first victim. The Helionite reading that magic failing on a battlefield is what a large working does.
 
-## The Province and the Compact, 312 BF to about 209 AF
+## The Province and the Compact, 312 BF to about 208 AF
 
 Helionis became a province whose cities kept their councils. About 260 BF the patron families of [[affiliation-kalydria|Kalidria]], which kept its council and theaters but no influence over the men who governed it, saw that whoever taught the households of the Republic's governors and senators would be heard in the Senate ([[lore-heladsilverveil|The Founding of the Silver Veil]]). [Lékhisira Kálides]{.name data-type="being/npc"} founded the [[affiliation-slvrvlacdmy|Academy of the Silver Veil]] to train girls of the city's best houses in music, philosophy, rhetoric and the social arts and place them as companions in those households. Its first rule is that the city could not keep its freedom by arms and would keep it by conversation, and it names no opponent.
 

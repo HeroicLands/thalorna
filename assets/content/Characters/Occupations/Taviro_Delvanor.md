@@ -397,15 +397,15 @@ Taviro Delvanor is a 21-year-old man who stands 6'2" tall and is broad and heavi
 
 # Dossier {#dossier}
 
-Born in [[place-nebralis|Nebralis]] to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage, Taviro Delvanor is a common seaman.
+Taviro Delvanor is a seaman of [[place-nebralis|Nebralis]], born there to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage.
 
-Taviro has always loved the sea, and has worked as a seaman since he was a teenager. Known for his strength and stamina, he excels at the heavy work of a ship, hoisting sails and loading cargo. He is a reliable crewman who values the fellowship of his shipmates. He dreams of one day sailing to distant lands and seeing other peoples.
+Taviro has loved the sea all his life and has worked aboard ship since he was a boy. He is strong and tireless at the heavy work of a ship, hoisting sail and loading cargo, and his shipmates can count on him as he counts on them. He wants to sail to distant lands and see the peoples there.
 
 ## Psyche
 
 ### Personality
 
-He can be too blunt, and struggles with delicate tasks.
+Taviro is blunt and earnest, and clumsy at any task that needs a light hand.
 
 ### Motivation
 
@@ -427,7 +427,7 @@ Taviro's patrons are the ship captains and merchants who want hardworking crew.
 
 ### Enemies
 
-Few; he is generally respected, though some see him as overly serious.
+Few. His shipmates respect him, though some find him too serious.
 
 ## Plot Hooks
 

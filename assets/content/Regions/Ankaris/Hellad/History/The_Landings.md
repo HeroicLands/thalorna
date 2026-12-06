@@ -58,7 +58,7 @@ Ask a Thirenaean which ship brought the first families to the valley and he name
 
 ## The Coast
 
-The people of the ships spoke [Proto-Helonik]{.name data-type="skill/language"}, and they came down the western coast in the last generations of [[lore-pelwarmigr|the Pelwar Migration]], the Pelwar displacement, at its southern edge. The movement that pushed the [[lore-pelwarpepl|Pelwar peoples]] north and west ran out of land against the sea; the people of the Landings were the part of it that kept to the water and went south. They took the peninsulas first, because a peninsula is a harbor with one road, and the islands after, and from the harbors they climbed the valleys to the terraces where olives would grow.
+The people of the ships spoke [Proto-Helonik]{.name data-type="skill/language"}, and they came down the western coast in the last generations of [[lore-pelwarmigr|the Pelwar Migration]], at its southern edge. The movement that pushed the [[lore-pelwarpepl|Pelwar peoples]] north and west ran out of land against the sea; the people of the Landings were the part of it that kept to the water and went south. They took the peninsulas first, because a peninsula is a harbor with one road, and the islands after, and from the harbors they climbed the valleys to the terraces where olives would grow.
 
 ## The Founding Ships
 

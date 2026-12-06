@@ -38,7 +38,7 @@ WHERE type = 'mysticalability'
 ORDER BY sohl.system.levelBase, name.full COLLATE NOCASE
 ```
 
-## Fisera (Earth/Life)
+## Fisera (Earth)
 
 ```sql
 SELECT address.slug          AS _ref,
@@ -94,7 +94,7 @@ WHERE type = 'mysticalability'
 ORDER BY sohl.system.levelBase, name.full COLLATE NOCASE
 ```
 
-## Kentra (_The Center All_)
+## Kentra (The Center)
 
 ```sql
 SELECT address.slug          AS _ref,
@@ -110,4 +110,8 @@ ORDER BY sohl.system.levelBase, name.full COLLATE NOCASE
 
 ## See Also {#see-also}
 
-- [[affiliation-zemorhodhis|Zemor Hodhis]]
+[[affiliation-zemorhodhis|Zemor Hodhis]]
+: the six currents and the Thizaron
+
+[[affiliation-kentra|Kentra]]
+: the mastery of all six currents

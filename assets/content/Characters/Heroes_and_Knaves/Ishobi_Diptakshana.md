@@ -456,7 +456,7 @@ She wants the hour of the next acclamation fixed by her own reckoning and by no 
 ### Strengths
 
 The Tables
-: She is the best reckoner in the highlands, and the college in Chendrapur would say so.
+: She is the best reckoner in the highlands.
 
 The Office
 : Her hour is a royal instrument. Nobody at court can fix it but her.

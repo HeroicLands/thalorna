@@ -14,7 +14,7 @@ Cautious and hoarding, hamsters instinctively gather and store food in their che
 
 ## Human Personality
 
-The Hamster person is always preparing for lean times, gathering supplies and keeping something in reserve. Needs are secured well ahead.
+The Hamster person is always preparing for lean times: gathering supplies, keeping something in reserve, and securing what they need well ahead.
 
 Physical
 : Small, compact frame; nimble, capable of quick movements.

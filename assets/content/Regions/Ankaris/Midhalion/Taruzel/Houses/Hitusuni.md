@@ -77,9 +77,9 @@ The head of the house is a heavy, soft-spoken man of about fifty with a black be
 
 During the war the captains of the flotilla stored their prize cargoes in Hitusuni warehouses, under the house's seal, to be sold when the war was won. When the guilds declared the most stubborn of those captains outlaws, the house kept the cargoes, and the seals on them. Some of the outlaw captains who now call themselves the [[affiliation-freecaptains|Free Captains]] still hold the house's receipts, and the house owes them what is written on the receipts.
 
-What Ashuraz wants is a moneylender's charter. A moneylender house of the [Treasurers' Guild]{.name data-type="affiliation/guild"} deposits bullion with the [[affiliation-merazuni|Merazuni]] and draws script against it, and script cleared by the Merazuni is good anywhere in the Confederation. A Hitusuni charter would let the Merchantry's money come out of the warehouses as clean Merazuni script, and Ashuraz has been courting the Kubasum's clerks for it with great patience and very good dinners.
+What Ashuraz wants is a moneylender's charter. A moneylender house of the [Treasurers' Guild]{.name data-type="affiliation/guild"} deposits bullion with the [[affiliation-merazuni|Merazuni]] and draws scrip against it, and scrip cleared by the Merazuni is good anywhere in the Confederation. A Hitusuni charter would let the Merchantry's money come out of the warehouses as clean Merazuni scrip, and Ashuraz has been courting the Kubasum's clerks for it with great patience and very good dinners.
 
-The house is patient this season and busy. Ashuraz gives dinners for the Merazuni's clerks of the script and waits on the charter. [[being-pzsnkhdzm|Pazasan Khidizum]]'s record of what leaves the warehouses unsealed has gone missing from his lodgings, and Ashuraz did not take it. The [[affiliation-freecaptains|Free Captains]] still carry the house's receipts for the war's prize cargoes, and the halls ashore talk of a rising in which the Captains would be on the water. Ashuraz has offered [[being-zbzmjkdn|Zabuzum Jakuduni]] a cargo of Merchantry silk for the Amradi shore, and the captain has not come to Sazumun to hear it.
+The house is patient this season and busy. Ashuraz gives dinners for the Merazuni's clerks of the scrip and waits on the charter. [[being-pzsnkhdzm|Pazasan Khidizum]]'s record of what leaves the warehouses unsealed has gone missing from his lodgings, and Ashuraz did not take it. The [[affiliation-freecaptains|Free Captains]] still carry the house's receipts for the war's prize cargoes, and the halls ashore talk of a rising in which the Captains would be on the water. Ashuraz has offered [[being-zbzmjkdn|Zabuzum Jakuduni]] a cargo of Merchantry silk for the Amradi shore, and the captain has not come to Sazumun to hear it.
 
 ## Meeting the House
 
@@ -90,7 +90,7 @@ The house has rivals on the same quays. The [Visizuni]{.name data-type="affiliat
 :::secret {title="The Hitusuni warehouses"}
 **For the GM:** Two people want the Hitusuni brought down, and neither can do it alone. Pazasan Khidizum compiled the record of what has left the warehouses unsealed, but it has vanished from his lodgings. Even if he recovers it, no court in Sazumun will hear him while Ashuraz sits in the House of Factors. One of the Free Captains has a receipt for a cargo the house sealed during the war and still holds: if she can prove the cargo is still in its warehouse, the house is a thief on its own seal, which no house in Taruzel survives.
 
-A party can carry the receipt to Pazasan, or recover his record and carry it to the captain; Ashuraz will pay handsomely for either to be lost. If the moneylender's charter comes through first, the house will have the Merazuni's script on its side, and both the record and the receipt will be worth much less.
+A party can carry the receipt to Pazasan, or recover his record and carry it to the captain; Ashuraz will pay handsomely for either to be lost. If the moneylender's charter comes through first, the house will have the Merazuni's scrip on its side, and both the record and the receipt will be worth much less.
 :::
 
 ## Hooks {#hooks}

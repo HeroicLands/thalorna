@@ -18,11 +18,11 @@ In the early stages, the individual may begin to experience occasional memory la
 
 ### Disorder
 
-As dementia progresses, the individual’s memory loss and cognitive decline become more pronounced. They may struggle to recognize familiar faces, get lost in familiar places, or become easily disoriented. Their ability to make decisions, solve problems, or communicate effectively deteriorates, leading to confusion, frustration, and anxiety. The individual may also experience mood swings, paranoia, or hallucinations, further complicating their interactions with others.
+As dementia progresses, the individual’s memory loss and cognitive decline become more pronounced. They may struggle to recognize familiar faces, get lost in familiar places, or become easily disoriented. Their ability to make decisions, solve problems, or communicate effectively deteriorates, leading to confusion, frustration, and anxiety. The individual may also experience mood swings, paranoia, or hallucinations, further straining their dealings with others.
 
 ### Physical Symptoms
 
-Disorientation, difficulty with coordination, and challenges performing basic tasks, such as dressing or eating. The individual may appear agitated or restless due to their confusion and inability to navigate their environment.
+Disorientation, difficulty with coordination, and challenges performing basic tasks, such as dressing or eating. The individual may appear agitated or restless due to their confusion and inability to find their way about.
 
 ### Intrusive Thoughts
 
@@ -30,6 +30,6 @@ The individual may experience persistent confusion about time, place, or identit
 
 ### Emotional Distress
 
-The individual may experience profound feelings of frustration, fear, and sadness as they become increasingly aware of their cognitive decline. They may withdraw from social interactions, fearing embarrassment or judgment, and suffer from depression or anxiety as their condition worsens.
+The individual may feel deep frustration, fear, and sadness as they become increasingly aware of their failing mind. They may withdraw from company, fearing embarrassment or judgment, and suffer from depression or anxiety as their condition worsens.
 
 **Example:** Sir Robert’s dementia has advanced to the point where he no longer recognizes his own children. He becomes easily confused, wandering around his keep and asking for people who have long since passed. His once sharp mind has deteriorated, leaving him unable to make decisions or participate in conversations. When his servants try to assist him, he grows paranoid, accusing them of plotting against him. His family is heartbroken as they watch him slip further into confusion, yet Robert remains unaware of his declining mental state.

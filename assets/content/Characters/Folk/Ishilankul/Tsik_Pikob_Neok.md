@@ -33,7 +33,6 @@ data:
     nose: broad
     brow: arched
     mouth: small
-    extra_features: ["a patient smile that never reaches the eyes"]
   packFolder: kiichchikixilankul
 ---
 

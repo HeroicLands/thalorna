@@ -33,7 +33,6 @@ data:
     nose: broad
     brow: arched
     mouth: small
-    extra_features: ["a voice of unusual range and carrying power"]
   packFolder: kiichchikixilankul
 ---
 

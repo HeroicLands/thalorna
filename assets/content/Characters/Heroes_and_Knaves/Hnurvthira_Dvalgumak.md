@@ -449,27 +449,27 @@ Hnurvthira stands 5'6" tall with a light build. She has pale fair skin, auburn h
 
 **Early Life and Training**
 
-Hnurvthira was born in the stone town of [[place-tvarnmark|Tvarnmark]], at the foot of the mountains. Her mother, a weaver of considerable skill, taught her the fundamentals of textile work before she could read, and her father, a merchant of furs and hides, instilled in her an instinct for the market. By age twelve, she had already begun experimenting with natural dyes—extracting color from madder root, woad, and the rare indigo traders brought from southern lands. Her most formative years were spent apprenticed to the dyer [Rulthorv Kraldumak]{.name data-type="being/npc"}, a master craftsperson whose works were prized throughout [[place-norgaad|Norgaad]]. From Rulthorv, she learned not merely technique but philosophy: that every thread tells a story, and that true craftsmanship is an act of honor to [[lore-motefnirdty|Mótefnir]], the Maker.
+Hnurvthira was born in the stone town of [[place-tvarnmark|Tvarnmark]], at the foot of the mountains. Her mother, a weaver of considerable skill, taught her the fundamentals of textile work before she could read, and her father, a merchant of furs and hides, instilled in her an instinct for the market. By age twelve, she had already begun experimenting with natural dyes—extracting color from madder root, woad, and the rare indigo traders brought from southern lands. Her most formative years were spent apprenticed to the dyer [Rulthorv Kraldumak]{.name data-type="being/npc"}, a master craftsperson whose works were prized throughout [[place-norgaad|Norgaad]]. From Rulthorv, she learned technique and a philosophy: that every thread tells a story, and that true craftsmanship is an act of honor to [[lore-motefnirdty|Mótefnir]], the Maker.
 
 **Journey to Independence**
 
-At twenty-two, Hnurvthira established her own workshop in the market quarter, drawing upon her combined knowledge of weaving, dyeing, and tailoring. Her reputation grew swiftly, particularly among families who needed clothing that would survive the harsh northern climate. She earned the nickname "the Thread-Singer" for her ability to coax extraordinary durability and beauty from modest materials. Word of her integrity spread—she never cheated on materials, never rushed orders, and treated poor merchants and wealthy nobles with equal respect. This reputation became her greatest asset: customers returned again and again, and they brought their friends.
+At twenty-two, Hnurvthira established her own workshop in the market quarter, drawing upon her combined knowledge of weaving, dyeing, and tailoring. Her reputation grew swiftly, particularly among families who needed clothing that would survive the harsh northern climate. She earned the nickname "the Thread-Singer" for her ability to coax durability and beauty from modest materials. Word of her integrity spread—she never cheated on materials, never rushed orders, and treated poor merchants and wealthy nobles with equal respect. This reputation became her greatest asset: customers returned again and again, and they brought their friends.
 
 **Current Situation**
 
-Now at the height of her craft, Hnurvthira finds herself at a crossroads. Her small workshop has become profitable, but opportunity and ambition gnaw at her. She possesses the skill to work with the finest fabrics imported from [[place-vedyarargn|Vedyara]] and beyond, yet her customers remain largely of modest means. A wealthy merchant from the market town of [[place-asgarthul|Asgarthul]] recently visited, commissioning elaborate garments for his wife. He hinted at patronage that could lift Hnurvthira into the ranks of the realm's most prestigious craftspeople. Yet accepting such work would mean leaving her town and abandoning the community that trusted her. Her heart remains divided between ambition and loyalty.
+Now at the height of her craft, Hnurvthira has a choice to make. Her small workshop has become profitable, and she wants more. She possesses the skill to work with the finest fabrics imported from [[place-vedyarargn|Vedyara]] and beyond, yet her customers remain largely of modest means. A wealthy merchant from the market town of [[place-asgarthul|Asgarthul]] recently visited, commissioning elaborate garments for his wife. He hinted at patronage that could lift Hnurvthira into the ranks of the realm's most prestigious craftspeople. Yet accepting such work would mean leaving her town and abandoning the community that trusted her.
 
 ## Psyche
 
 ### Personality
 
-Hnurvthira possesses a quiet intensity that those who meet her often underestimate. She speaks little but listens with attention, asking each customer careful questions about their needs, their life, their hopes. This empathy translates directly into her work: she creates garments not merely for bodies but for the people within them. Her humor emerges in dry, knowing observations about human nature and the foibles of fashion. She maintains a fierce independence born of self-reliance, yet paradoxically, she is deeply invested in the welfare of her community and takes pride in its success.
+Hnurvthira possesses a quiet intensity that those who meet her often underestimate. She speaks little but listens with attention, asking each customer careful questions about their needs, their life, their hopes. What she learns goes into the work: she cuts each garment for the life its wearer leads. Her humor emerges in dry, knowing observations about human nature and the foibles of fashion. She is fiercely independent, yet she is deeply invested in the welfare of her community and takes pride in its success.
 
-Though she is warm and personable, Hnurvthira maintains certain boundaries. She does not gossip, and she holds secrets shared by her customers with sacred trust. This discretion, combined with her kindness, has made her one of the few people in the town to whom people reveal their true selves. She possesses a practical wisdom about life that comes not from books but from years of intimate observation.
+Though she is warm and personable, Hnurvthira maintains certain boundaries. She does not gossip, and she holds secrets shared by her customers with sacred trust. This discretion, combined with her kindness, has made her one of the few people in the town to whom people reveal their true selves. She has a practical wisdom about life, learned from years of listening to her customers.
 
 ### Motivation
 
-Hnurvthira's driving force is the pursuit of mastery—not for its own sake, but as a form of worship to the Maker. She believes that Mótefnir granted her hands and mind as tools to bring beauty and utility to the world, and that to waste such gifts through mediocrity would be a betrayal of faith. She seeks recognition not out of vanity, but because she believes that greater opportunity would allow her to help more people and to create works of lasting significance. Beneath her calm exterior burns an ambition that rivals any adventurer's hunger for glory: she wishes to be remembered as a master craftsperson whose creations endured across generations, whose work brought honor to her clan and realm.
+Hnurvthira's driving force is the pursuit of mastery—not for its own sake, but as a form of worship to the Maker. She believes that Mótefnir granted her hands and mind as tools to bring beauty and utility to the world, and that to waste such gifts through mediocrity would be a betrayal of faith. She seeks recognition not out of vanity, but because she believes that greater opportunity would allow her to help more people and to create works of lasting significance. She is as ambitious as any adventurer hungry for glory: she wishes to be remembered as a master craftsperson whose creations endured across generations, whose work brought honor to her clan and realm.
 
 ### Strengths
 
@@ -477,13 +477,13 @@ Master Dyer and Colorist
 : Hnurvthira can extract bright, long-lasting colors from nearly any natural material, and her knowledge of which dyes complement each other and create harmony is nearly instinctive. Customers often describe her color choices as almost magical in their ability to enhance beauty.
 
 Expert Textile Worker
-: Her skill with spinning, weaving, and the integration of different materials is extraordinary. She can create fabrics of strength, flexibility, and aesthetic appeal from modest raw materials.
+: She spins and weaves with great skill and knows how to join different materials in one cloth. She can create fabrics of strength, flexibility, and aesthetic appeal from modest raw materials.
 
 Keen Perception of Detail
 : Her creative perception (rating 15) allows her to notice subtle flaws in fabric and thread that others miss, and her artistic sensibility guides her in creating pieces that harmonize form and function.
 
 Sincere Interpersonal Connection
-: Hnurvthira's high empathy and charm create deep bonds of trust with her customers. They return not merely for her goods but for her attentive presence and interest in their lives.
+: Hnurvthira's warmth and charm earn her customers' trust. They return for her attention and her interest in their lives as much as for her goods.
 
 Resourcefulness and Flexibility
 : Her agricultural skill and working knowledge of leather, ceramics, and other crafts make her able to solve unexpected problems and adapt to unusual requests.

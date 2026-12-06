@@ -32,7 +32,6 @@ data:
     nose: broad
     brow: arched
     mouth: small
-    extra_features: ["a bundle of tally cords on a hook at the belt"]
   packFolder: kiichchikneokbaate
 ---
 

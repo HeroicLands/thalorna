@@ -8,11 +8,11 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Pessimism refers to an individual's tendency to expect negative outcomes or focus on the worst possible scenarios. A pessimistic person often anticipates difficulties or failure and may view challenges with a sense of defeat before even attempting to overcome them. While pessimism can sometimes help avoid unnecessary risks by preparing for potential problems, it often leads to missed opportunities, discouragement, and a tendency to overlook positive possibilities.
+Pessimism refers to an individual's tendency to expect negative outcomes or focus on the worst possible scenarios. A pessimistic person often anticipates difficulties or failure and may count a challenge lost before they even attempt it. While pessimism can sometimes help avoid unnecessary risks by preparing for potential problems, it often leads to missed opportunities, discouragement, and a tendency to overlook positive possibilities.
 
 ### Quirk
 
-The individual has a tendency to see things in a negative light, always expecting the worst possible outcome. However, this mindset helps them prepare for setbacks and difficulties, ensuring they are never caught off guard. While they may often expect failure or problems, they use this outlook to stay vigilant and take precautions. Though others may view them as overly cautious or negative, their approach helps them avoid surprises and ensures they are prepared for adversity. **Example:** Mathilde, a farmer, always assumes the worst when it comes to her crops. She constantly worries about droughts, pests, and storms, and as a result, she takes extra precautions like building strong storage facilities and planting hardy crops that can withstand difficult conditions. While her neighbors sometimes tease her for being so negative, Mathilde’s pessimism keeps her well-prepared when tough times do come, and her farm is rarely caught off guard by sudden challenges.
+The individual has a tendency to see things in a negative light, always expecting the worst possible outcome. However, this mindset helps them prepare for setbacks and difficulties, so they are seldom caught off guard. While they may often expect failure or problems, they use this outlook to stay vigilant and take precautions. Others may view them as overly cautious or negative. **Example:** Mathilde, a farmer, always assumes the worst when it comes to her crops. She constantly worries about droughts, pests, and storms, and as a result, she takes extra precautions like building a stout granary and planting hardy crops that can withstand difficult conditions. While her neighbors sometimes tease her for being so negative, Mathilde’s pessimism keeps her well-prepared when tough times do come, and a bad year rarely catches her farm short.
 
 ### Impulse
 
@@ -20,7 +20,7 @@ The individual’s pessimism becomes more pronounced, causing them to focus prim
 
 ### Disorder
 
-As pessimism intensifies, the individual becomes consumed by negative expectations, which start to create a self-fulfilling prophecy. They begin to act in ways that ensure failure, as their belief in inevitable disaster causes them to give up before trying. Their chronic pessimism leads to passivity, missed opportunities, and mistakes that could have been avoided. This belief in failure not only harms their own motivation but also spreads to those around them, creating an environment of defeat. The individual becomes emotionally withdrawn, seeing the world as a place where nothing will ever improve, and their actions—or lack of action—end up causing the very failures they feared.
+As pessimism intensifies, the individual becomes consumed by negative expectations, which start to create a self-fulfilling prophecy. They begin to act in ways that bring about failure, as their belief in inevitable disaster causes them to give up before trying. Their chronic pessimism leads to passivity, missed opportunities, and mistakes that could have been avoided. This belief in failure saps their own will and spreads to those around them, who lose heart as well. The individual becomes emotionally withdrawn, seeing the world as a place where nothing will ever improve, and their actions—or lack of action—end up causing the very failures they feared.
 
 ### Physical Symptoms
 

@@ -26,7 +26,7 @@ There is no deep natural harbor on the whole of this coast. The anchorages are o
 
 ## The Coast
 
-The western rains are thin and late. The monsoon that drowns the southern coast arrives here spent, and the road down from the passes shows it at once: herding country runs to within a few miles of the beach, and the cultivation is what the wells will carry.
+[[place-sandyapur|Sandyapur]] is the only town on it. The western rains are thin and late. The monsoon that drowns the southern coast arrives here spent, and the road down from the passes shows it at once: herding country runs to within a few miles of the beach, and the cultivation is what the wells will carry.
 
 Two trades keep the coast working. Salt is raked from pans along the whole shore and goes inland by [[place-marchroad|the march road]]. Dried fish goes the same way, and in a year when the desert caravans are moving, the coast sells more of both than its own people eat.
 
@@ -38,7 +38,7 @@ The far shore is the eastern coast of [[place-xerathia|Zerathia]], a month of op
 
 ## Current Situation {#present}
 
-The coast has no deep natural harbor, only open roadsteads behind sand spits, where a master lies with his cables ready and an eye on the weather. Salt raked from pans along the whole shore and dried fish go inland by [[place-marchroad|the march road]], and in a year when the desert caravans are moving the coast sells more of both than its own people eat. The western rains are thin and late, herding country runs to within a few miles of the beach and cultivation is what the wells will carry. Vedyari shipping on this sea is coastwise, working between roadsteads and round the southern turn into the [[place-meghrsmdra|Meghra-samedra]], and no house of the west coast keeps a factor on a farther shore or pays a master to cross open water. What the men of this coast know of the Zerathian shore they have from Khelathi masters met at the delta and from crews blown out and back.
+The coast has no deep harbor and no overseas trade: no house keeps a factor on a farther shore and no master is paid to cross open water. Its salt and dried fish go inland by [[place-marchroad|the march road]], and whether the desert caravans are moving decides how much the coast sells beyond its own table.
 
 ## See Also {#see-also}
 
@@ -52,3 +52,4 @@ The coast has no deep natural harbor, only open roadsteads behind sand spits, wh
 : the wall whose western end the coast runs south from
 
 [[place-sandyapur|Sandyapur]]
+: the only town on the coast, at a roadstead behind a sand spit

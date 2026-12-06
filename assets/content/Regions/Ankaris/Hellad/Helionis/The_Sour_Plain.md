@@ -13,7 +13,7 @@ data:
   packFolder: helionis
 ---
 
-The road carters take into [[place-helionis|Helionis]] from the west bends a day's walk out of its way for a plain it passes at a distance, and every carter can say why. The **Sour Plain** is a blood-field of the withering kind, the rarest of the five, and the worst in the region. A legion and the citizen levy of [[affiliation-korinthea|Korinthea]] died on it in one afternoon in 327 BF ([[lore-heladturnedwrk|the Turned Working]]), and no herald could cross the ground to take them home.
+The road carters take into [[place-helionis|Helionis]] from the west bends a day's walk out of its way for a plain it passes at a distance. The **Sour Plain** is a blood-field of the withering kind, the rarest of the five, and the worst in the region. A legion and the citizen levy of [[affiliation-korinthea|Korinthea]] died on it in one afternoon in 327 BF ([[lore-heladturnedwrk|the Turned Working]]), and no herald could cross the ground to take them home.
 
 ## The Ground
 

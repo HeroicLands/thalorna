@@ -3,7 +3,7 @@ shortcode: zhenho
 name: {full: The Minister of Fire, en: [The Bureau of Transformation], tant: [Zhinho, Ho Sei]}
 type: affiliation
 subType: faithtradition
-description: "Fire."
+description: "The Bureau of Transformation in the Celestial Order, which governs fire and so carries every petition burned to every bureau."
 tags: [pantheon]
 data:
   banner: faithbnr
@@ -78,18 +78,11 @@ Domain
 Parent
 : [[affiliation-tengwouronglei|Tengwou Rong Lei]]
 
-In Zhinho's teaching, Ho Sei administers transformation, and therefore administers the entire postal system of the
-cosmos: fire is the medium by which a document passes from the mortal plane to the celestial one,
-so every petition filed to every bureau is carried by this one. Burning a correctly addressed
-petition actually files it; burning spirit money actually credits an account; burning offerings for
-the dead actually provisions them.
+Every petition to every bureau travels by fire, and Ho Sei carries it. Zhinho's Bureau of Transformation governs fire in each of its classifications, the hearth, the forge, ritual burning and wildfire, and with it the transmission of spirit documents: burning a correctly addressed petition files it, burning spirit money credits an account, and burning offerings for the dead provisions them.
 
-This makes Zhinho structurally indispensable and personally unpopular. The other overseers resent
-depending on a colleague to deliver their own mail, and the Tanchei note that no bureau has ever
-successfully petitioned to have the arrangement changed.
+That makes Zhinho indispensable to the administration and unpopular in it. The other overseers resent depending on a colleague to deliver their own mail, and the Tanchei note that no bureau has ever petitioned successfully to change the arrangement. The bureau also seats a **Tsaiken** in every household in Tantsou, so it holds the raw observations on which every moral ledger is built.
 
-The bureau also seats the **Tsaiken** in every household in Tantsou, which means it holds the raw
-observations on which every moral ledger is built.
+Its sharpest rivalry is with [[affiliation-neitsai|Neitsai]]'s Bureau of Creation, which resists the change Ho Sei administers. At its edges it disputes ritual burning with [[affiliation-wojingja|Wojing Ja]], the Elemental Lord of Fire, metalworking with [[affiliation-daotouwochai|Dautou Wochai]], and fuel wood with [[affiliation-rinhodaoweng|Rinho Dauweng]].
 
 ### Lesser Spirits
 

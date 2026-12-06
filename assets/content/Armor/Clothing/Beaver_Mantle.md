@@ -21,4 +21,4 @@ sohl:
     perceptionPenaltyBase: 0
 ---
 
-Made from dense beaver fur, the Beaver Mantle offers exceptional warmth and a touch of luxury. It’s perfect for cold climates, combining function and status for those who require both comfort and elegance.
+The Beaver Mantle is a short wrap of dense beaver fur that covers the shoulders, the upper arms and the chest. It keeps the upper body warm in cold climates, and because beaver fur is costly, it marks its wearer as someone of means.

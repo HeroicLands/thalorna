@@ -27,7 +27,7 @@ The land lies where the eastern desert meets the river. To the east the ground r
 
 ## Economy
 
-The selat feeds its granaries from the flood like every [[lore-khelathiclt|Khelathi]] selat, owing labor to the canals and a share of everything to the temples and the crown. What it adds is the caravan trade: it is the head of the eastern desert roads, where loads come down from the hills and are sold on into the valley.
+The selat feeds its granaries from the flood like every [[lore-khelathiclt|Khelathi]] selat, owing labor to the canals and a share of everything to the temples and the crown. Its own trade is the caravans: it is the head of the eastern desert roads, where loads come down from the hills and are sold on into the valley.
 
 ## Notable Features
 
@@ -54,7 +54,7 @@ Iku (~7,000)
 : a well-and-pasture town of Selat-Pelgun on the edge of the desert, where herders bring their flocks to water
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand each, clustered on the cultivable ground and the temple estates.
+: the farming villages that keep the harvest-festivals of Pelgun and the estate-towns of the strip, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

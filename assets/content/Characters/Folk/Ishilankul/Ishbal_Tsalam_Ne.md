@@ -33,13 +33,12 @@ data:
     nose: straight
     brow: thin
     mouth: full
-    extra_features: ["a faint smell of chocolate in his cloak"]
   packFolder: kiichchikixilankul
 ---
 
 # Appearance {#appearance}
 
-Ish'bal Ts'alam Ne' is a 49-year-old man who stands 5'5" tall with a heavy build. He has dark brown, sun kissed skin, short greying black hair, and dark brown eyes under thin brows in an angular face. He carries a pouch of beans that he counts, and he never spends one without saying a short prayer.
+Ish'bal Ts'alam Ne' is a 49-year-old man who stands 5'5" tall with a heavy build. He has dark brown, sun kissed skin, short greying black hair, and dark brown eyes under thin brows in an angular face. He carries a pouch of beans that he counts, and he never spends one without saying a short prayer. A faint smell of chocolate clings to his cloak.
 
 # Dossier {#dossier}
 

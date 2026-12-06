@@ -31,24 +31,16 @@ data:
         description: >-
           Enrolled in the register of a member city-state or of a town that answers to the League, which gives him the trade privileges the members grant one another and their common defense.
       - level: 4
-        title: Servant of the Council
-        description: >-
-          Holds a post the League council commissions or pays: a clerk of the Merchant Hall, a collector at a toll post, an officer of a march or of a way-fort, or a march lord.
-      - level: 5
         title: Merchant-Prince
         description: >-
           Heads, or is born to, a great house whose trade runs across the member city-states under the League's common tolls.
-      - level: 6
-        title: League Councilor
-        description: >-
-          Sits on the League council in the Merchant Hall for a member city-state, by the weight of the house behind him or, for the military governor of Argirteikhos, by the garrison.
     offices:
-      "Chair of the League Council": "Presiding officer of the League council, held by a League Councilor; opens each session by reading the Compact of the Five aloud and keeps the council to its business: the pay of the forts, the common tolls, the joint fleet and army, the three marches and quarrels between members."
-      "League Councilor": "Member of the League council for a member city-state, held by a League Councilor. The military governor of Argirteikhos holds a seat by the terms on which the Silver Citadel surrendered."
-      "Lord Commander": "Commander of the Eastern March and the League's senior soldier, held by a Servant of the Council under the council's commission, which it can revoke; answers to the council, not to the military governor of Argirteikhos, and contracts mercenaries when the frontier turns dangerous."
-      "Lord of the Northern March": "Holder of the Northern March under the council's revocable commission, held by a Servant of the Council; by custom a younger son of a Krustéikhian house, who guards the grain road to Velanthia."
-      "Clerk of the Merchant Hall": "Keeper of the League council's records and of the text of the Compact, held by a Servant of the Council."
-      Arbiter: "Professional named by both parties to a dispute between chartered men under the council's Ordinance of Arbiters, held by a Freeman of the League; rules on the clause and not on the man, and the guilds enforce the ruling."
+      "Chair of the League Council": "Held by a League Councilor, elected by the council from among its members: a Merchant-Prince sent by a member city-state, or the military governor of Argirteikhos, a Freeman of the League who holds the governor's seat. Presiding officer of the League council; opens each session by reading the Compact of the Five aloud and keeps the council to its business: the pay of the forts, the common tolls, the joint fleet and army, the three marches and quarrels between members."
+      "League Councilor": "Held by a Merchant-Prince sent by a member city-state, by the weight of the house behind him, or by the military governor of Argirteikhos, a Freeman of the League, by the terms on which the Silver Citadel surrendered. Member of the League council in the Merchant Hall."
+      "Lord Commander": "Held by a Freeman of the League under the council's commission, which it can revoke. Commander of the Eastern March and the League's senior soldier; answers to the council, not to the military governor of Argirteikhos, and contracts mercenaries when the frontier turns dangerous."
+      "Lord of the Northern March": "Held by a Freeman of the League under the council's revocable commission; by custom a younger son of a Krustéikhian house. Holds the Northern March and guards the grain road to Velanthia."
+      "Clerk of the Merchant Hall": "Held by a Freeman of the League in the council's pay. Keeps the League council's records and the text of the Compact."
+      Arbiter: "Held by a Freeman of the League, named by both parties to a dispute between chartered men under the council's Ordinance of Arbiters. Rules on the clause and not on the man, and the guilds enforce the ruling."
   seat: khryshteikhos2
   population: {actual: 1200000}
   territorial_population: {actual: 1200000}
@@ -172,7 +164,7 @@ A city-state's officers are the people a trader meets, and each city-state keeps
 
 A house factor of Nesthiros explains the order of things to a Taruzelian buyer at his first contract: "Do not take a quarrel to the council. The council has never heard of you. Take it to an arbitrator you and your counterpart both name, and bring your copy of the terms, because he will ask for it before he asks your name."
 
-Standing in the League is counted across the member city-states. A freeman of the League is enrolled in the register of a member city-state, or of a town that answers to the League, and that enrollment gives him the trade privileges the members grant one another and their common defense. Below him the dweller lives within the League's bounds, in the marches or under a member's protection, without enrollment in any register, and the stranger trades or camps under the League's truce and pays its common tolls. Below them all is the charterless man, who has taken private revenge and lost his charter and his contracts under the Ordinance. Above the freeman stand the servants of the council, who hold its commissions or take its pay, the merchant-princes of the great houses, and the League Councilors who sit in the Merchant Hall. Inside its own walls each city-state keeps its own ladder.
+Standing in the League is counted across the member city-states. A freeman of the League is enrolled in the register of a member city-state, or of a town that answers to the League, and that enrollment gives him the trade privileges the members grant one another and their common defense. Below him the dweller lives within the League's bounds, in the marches or under a member's protection, without enrollment in any register, and the stranger trades or camps under the League's truce and pays its common tolls. Below them all is the charterless man, who has taken private revenge and lost his charter and his contracts under the Ordinance. Above the freeman stands the merchant-prince, who heads or is born to a great house. The council's commissions and its pay, and the League Councilors' seats in the Merchant Hall, are offices a freeman or a merchant-prince holds; he keeps his standing when he gives one up. Inside its own walls each city-state keeps its own ladder.
 
 ## People and Faith
 
@@ -192,7 +184,7 @@ The League is annexed in law and governed by its own councils; the council in th
 
 ## Commerce and Currency {#commerce}
 
-Each city-state strikes its own coin, and the League as a whole uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard, with full access to the paper-script system through [[affiliation-danvar|Danvar]] moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. The Bizarian League, a province of the empire in law, takes full part in the trade and banking infrastructure of the Vilérian system. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
+Each city-state strikes its own coin, and the League as a whole uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard, with full access to the paper-scrip system through [[affiliation-danvar|Danvar]] moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. The Bizarian League, a province of the empire in law, takes full part in the trade and banking infrastructure of the Vilérian system. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
 
 ## History {#history}
 

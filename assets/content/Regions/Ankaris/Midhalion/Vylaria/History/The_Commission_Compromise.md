@@ -67,7 +67,7 @@ The Orzas's position is that the matter is "under continuing review." It stays t
 
 ## What It Left {#what-it-left}
 
-- **The centurions' grievance.** A real and continuing discontent among the army's senior career soldiers.
+- **The centurions' grievance.** The army's senior career centurions call the examination the insult, and their discontent continues.
 - **"Under continuing review."** The Orzas's answer to every petition on the subject.
 
 ## See Also {#see-also}

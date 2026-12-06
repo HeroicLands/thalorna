@@ -409,11 +409,11 @@ Gorazendis Bares is a locksmith of [[place-corvinus|Korvenara]], the garrison to
 
 ### Personality
 
-Gorazendis is quick, proud of her work and reckless with risk, and she argues with herself about the right and wrong of some of her work more than she lets it stop her.
+Gorazendis is quick, proud of her work and reckless with risk.
 
 ### Motivation
 
-She wants her shop to stand on its own, and some of her customers to stay secret.
+She wants her shop to stand on its own.
 
 ### Strengths
 
@@ -421,7 +421,7 @@ She is skilled in fine and hidden lockwork and in opening locks she did not make
 
 ### Weaknesses
 
-She is young, she takes chances for the pleasure of them, and she has customers who know more about her than she knows about them.
+She is young, and she takes chances for the pleasure of them.
 
 ## Social
 
@@ -447,7 +447,7 @@ A sergeant of the Vallar's gate patrol has noticed that two locks she fitted wer
 4. **The masterpiece.** A veteran of the town council wants a lock with hidden wards for a box he keeps under his bed, and he will not say what is in it.
 
 :::secret {title="The second trade"}
-Gorazendis works for [[affiliation-velvethand|the Velvet Hand]], which buys secrets in the aristocratic households of Alessa, and a locksmith who keeps the keys of a legion's camp is worth more to it than most. The Hand found her through a buyer who wanted a lock opened without its key, and it has paid her since for a copy of a key now and then, and for the names of the men who ordered the locks. She knows its contact only by the inn table where he waits.
+Gorazendis works for [[affiliation-velvethand|the Velvet Hand]], which buys secrets in the aristocratic households of Alessa, and a locksmith who keeps the keys of a legion's camp is worth more to it than most. The Hand found her through a buyer who wanted a lock opened without its key, and it has paid her since for a copy of a key now and then, and for the names of the men who ordered the locks. She knows its contact only by the inn table where he waits. She argues with herself about the right and wrong of the work more than she lets it stop her, she wants these customers to stay secret, and they know more about her than she knows about them.
 
 The Hand wants a second key to the paymaster's new chest, and it is the Hand that wants the officer's dispatch case opened. The store-room the sergeant asks about was opened with a key she copied.
 :::

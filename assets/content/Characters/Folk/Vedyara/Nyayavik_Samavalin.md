@@ -26,7 +26,6 @@ data:
     skin_color: brown
     complexion: [clear]
     hair_style: braided
-    extra_features: ["A mediator's patient smile and a small brass bell"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}
@@ -415,7 +414,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Nyayavik is a slight woman of 57, 5' 2", with brown skin, gray hair and black eyes. She wears a merchant's plain coat and sits at a low table, with the parties on either side and a bell at her hand.
+Nyayavik is a slight woman of 57, 5' 2", with brown skin, gray hair and black eyes. She wears a merchant's plain coat and sits at a low table, with the parties on either side and a bell at her hand. She has a mediator's patient smile.
 
 # Dossier {#dossier}
 

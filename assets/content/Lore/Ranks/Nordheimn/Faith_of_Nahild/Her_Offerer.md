@@ -12,11 +12,11 @@ Every other faith of the [[affiliation-asguardian|Asguardian Pantheon]] treats t
 
 ## What This Standing Is
 
-Her offerer brings the offering a hidden hov asks, without holding any of the secret observances known only to the cult's own initiates. Turning to her is itself an admission of a kind.
+Turning to Nahild is itself an admission of a kind: no observance is taught at this standing, and the offering a hidden hov asks is what an offerer brings.
 
 ## How the Law Treats a Person Here
 
-He is known to the hidden hov he offers to and shares in the secrecy that protects it, without yet being trusted with the observances that mark an initiate—a lesser trust than an initiate's, but a trust nonetheless, since naming him to the wrong ears endangers the hov he offers to.
+He is known to the hidden hov he offers to and shares in the secrecy that protects it, without yet being trusted with the observances that mark an initiate. The trust is lesser than an initiate's, but naming him to the wrong ears still endangers the hov.
 
 ## Privileges
 

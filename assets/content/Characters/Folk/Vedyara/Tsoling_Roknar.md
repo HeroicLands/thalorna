@@ -13,7 +13,7 @@ data:
   lore: []
   culture: osketclt
   homes: [oskhelt]
-  affiliations: {osketguides: {rank: 7, office: Speaker of the Cols}}
+  affiliations: {osketguides: {rank: 5, office: Speaker of the Cols}}
   gender: male
   species: humanflk
   born: "659.137"
@@ -24,9 +24,8 @@ data:
     eye_color: gray
     hair_color: greying_black
     skin_color: brown
-    complexion: [clear]
+    complexion: [clear, weathered]
     hair_style: cropped
-    extra_features: ["A weather-beaten face and a goat-hair cloak"]
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}

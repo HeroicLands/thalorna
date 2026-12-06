@@ -133,7 +133,7 @@ The bodies
 
 ## The Secret {#the-secret}
 
-**The treasury is short.** Among the reserves the Merazuni enters as held is the war indemnity Viléria refuses to pay, written in the ledger as though it were gold in the vault. It made the first script good when there was almost nothing behind it. The coast's paper is sound so long as nobody counts the strongroom against the book, and the Qizikuni's audit would count it. The Khelathi factorage has twice offered Yushuduya bullion to close the gap, in return for the Confederation's acknowledgment of the war debt, and she has twice refused.
+**The treasury is short.** Among the reserves the Merazuni enters as held is the war indemnity Viléria refuses to pay, written in the ledger as though it were gold in the vault. It made the first scrip good when there was almost nothing behind it. The coast's paper is sound so long as nobody counts the strongroom against the book, and the Qizikuni's audit would count it. The Khelathi factorage has twice offered Yushuduya bullion to close the gap, in return for the Confederation's acknowledgment of the war debt, and she has twice refused.
 
 **One hall is sold.** Zilmar Ezzinu has informed for the Auric Compact since the first year of the outlawing, when its enforcers took his son for a debt and gave him back for a name. Razzina has sent him the day of the rising. He has not passed it on, and his next meeting with the Compact's enforcer falls before the Review.
 

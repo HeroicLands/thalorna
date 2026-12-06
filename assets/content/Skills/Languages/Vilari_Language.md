@@ -9358,7 +9358,7 @@ data:
     - {name: Tarkelos, tongue: vylari}
     - {name: Holrozimos, tongue: vylari}
     - {name: Orsan of Treasury Operations, tongue: translation}
-    - {name: Orsan of the Script, tongue: translation}
+    - {name: Orsan of the Scrip, tongue: translation}
     - {name: Orsan of the Strongroom, tongue: translation}
     - {name: The Danvar, tongue: vylari}
     - {name: The Bankers' Guild, tongue: translation}

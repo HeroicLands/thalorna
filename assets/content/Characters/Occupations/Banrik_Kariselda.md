@@ -415,7 +415,7 @@ Banrik wants every client he takes to walk home, because his living is the recor
 
 ### Strengths
 
-Quick and agile, good at reading people and rooms, excellent at spotting a threat before it moves.
+He is quick and agile, reads people and rooms well, and sees a threat before it moves.
 
 ## Social
 

@@ -65,9 +65,9 @@ The Faith of Solrún honors [[lore-solrundty|Solrún]] as the goddess of love, b
 
 ## The Hov and the Priestesses
 
-Her temples are grand structures that serve as centers of commerce and as pleasure palaces, and their rich decoration joins the awe of divine beauty to the wealth of mercantile success. Inside are luxurious halls where bargains are struck and sumptuous chambers given to hedonistic pursuits. The priestesses are renowned for their mastery of seduction, and they are enchantresses as well as spiritual guides, skilled in attraction, charm and negotiation. They serve as intermediaries who can turn desires into reality, whether the desire is of the heart or of the purse.
+Her temples are grand structures that serve as centers of commerce and as pleasure palaces, and their rich decoration joins the awe of divine beauty to the wealth of mercantile success. Inside are luxurious halls where bargains are struck and sumptuous chambers given to hedonistic pursuits. The priestesses are renowned for their mastery of seduction, and they are enchantresses as well as spiritual guides, skilled in attraction, charm and negotiation. They broker between a petitioner and what the petitioner wants, whether the desire is of the heart or of the purse.
 
-Solrún is shown as a radiant and sensual goddess of striking beauty and irresistible charm, dressed in elegant garments and jewels. In her hands she may hold a mirror, which stands for beauty and self-reflection, or a cornucopia, which stands for prosperity and abundance. A worshipper carries a rose petal for love and beauty, a silver coin for prosperity and wealth, a mirror shard used in rites of self-reflection, or a honeycomb for abundance and sweetness in life. Two relics belong to the faith. The [Mirror of Desire]{.name data-type="miscgear"} is a sacred mirror said to show a person's truest desires. [The Cornucopia of Abundance]{.name data-type="miscgear"} is unique, a divine horn that pours out endless wealth and prosperity.
+Solrún is shown as a radiant and sensual goddess of striking beauty and irresistible charm, dressed in elegant garments and jewels. In her hands she may hold a mirror, which stands for beauty and self-reflection, or a cornucopia, which stands for prosperity and abundance. Her worshippers carry a rose petal for love and beauty, a silver coin for prosperity and wealth, a mirror shard used in rites of self-reflection, or a honeycomb for abundance and sweetness in life. The faith keeps two relics. The [Mirror of Desire]{.name data-type="miscgear"} is a sacred mirror said to show a person's truest desires. [The Cornucopia of Abundance]{.name data-type="miscgear"} is unique, a divine horn said to pour out endless wealth and prosperity.
 
 ## The Clergy
 
@@ -88,7 +88,7 @@ Gudi / Gudja
 Hofgudi / Hofgudja
 : consecrates feast-hall hovs, ordains their gudar, and performs the great blet at a season's turning.
 
-The faith teaches seduction and charm, mercantilism and mathematics. Two kinds of servant belong to the goddess: the **Seraphs of Desire**, ethereal beings who embody her allure and guide the rites of love and beauty, and the **Gilded Wisps**, spirits that bring wealth and prosperity to her followers and often appear as shimmering lights.
+The faith teaches seduction and charm, mercantilism and mathematics. Solrún is served by the **Seraphs of Desire**, ethereal beings who embody her allure and guide the rites of love and beauty, and by the **Gilded Wisps**, spirits that bring wealth and prosperity to her followers and often appear as shimmering lights.
 
 ## Ceremonies and Festivals
 
@@ -98,7 +98,7 @@ Two festivals mark the year. The [Festival of the Rose]{.name data-type="lore/ga
 
 ## Ordeals for Favor
 
-Three ordeals are held to win her favor. The [Golden Pilgrimage]{.name data-type="lore/custom"} is a journey to Solrún's grandest temples, where the faithful offer their most prized possessions in hope of her blessings. In the [Blessing of the Mirror]{.name data-type="lore/custom"} the faithful look into the Mirror of Desire for a whole night and contemplate their deepest desires. The [Gilded Harvest]{.name data-type="lore/custom"} asks participants to accumulate a significant amount of wealth through trade, negotiation or other means and dedicate it to her temples.
+Her favor is sought through three ordeals. The [Golden Pilgrimage]{.name data-type="lore/custom"} is a journey to Solrún's grandest temples, where the faithful offer their most prized possessions in hope of her blessings. In the [Blessing of the Mirror]{.name data-type="lore/custom"} the faithful look into the Mirror of Desire for a whole night and contemplate their deepest desires. The [Gilded Harvest]{.name data-type="lore/custom"} asks participants to accumulate a significant amount of wealth through trade, negotiation or other means and dedicate it to her temples.
 
 ## See Also {#see-also}
 

@@ -397,15 +397,15 @@ Ilmara Ornethran is a 47-year-old woman who stands 5'10" tall and is of medium b
 
 # Dossier {#dossier}
 
-Born in [[place-herthema|Herthema]] to a guilded family of [[lore-tarvenanclt|Tarvenan]] heritage, Ilmara Ornethran is an innkeeper.
+Ilmara Ornethran is an innkeeper of [[place-herthema|Herthema]], born there to a guilded family of [[lore-tarvenanclt|Tarvenan]] heritage.
 
-Ilmara took over the [Ornethran Inn]{.name data-type="place/structure"} after her husband passed away. She is known for her strength and resilience, managing the inn single-handedly while providing a warm and inviting atmosphere. Ilmara prides herself on her homemade dishes and has built a reputation for her signature stews. While she faces challenges as a single innkeeper, her determination keeps the inn thriving.
+Ilmara has kept the [Ornethran Inn]{.name data-type="place/structure"} since her husband died. She runs it single-handed, cooks for it herself and keeps it warm and welcoming, and her stews are what the town comes for. The work is too much for one woman, and she does it anyway, and the inn does well.
 
 ## Psyche
 
 ### Personality
 
-Can be overly strict with staff, struggles with stress.
+Ilmara is strict with her staff, too strict at times, and the strain of carrying the inn alone shows on a full night.
 
 ### Motivation
 
@@ -413,7 +413,7 @@ Ilmara wants the Ornethran Inn to stay hers, with its stews and its rule that no
 
 ### Strengths
 
-Skilled cook, strong work ethic, resilient.
+She is a fine cook, she works from before dawn until the last guest is abed, and she does not give up.
 
 ## Social
 
@@ -423,11 +423,11 @@ Ilmara belongs to no guild. She keeps the inn as a Freeman of Herthema, entitled
 
 ### Patrons
 
-Ilmara's primary patrons are regular guests and local families.
+Ilmara's patrons are her regular guests and the families of the town who eat at her tables.
 
 ### Enemies
 
-Few; generally respected in her community.
+Few. The town respects her.
 
 ## Plot Hooks
 

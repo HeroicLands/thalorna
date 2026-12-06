@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [priest]
+  archetypes: [cleric]
   occupation: Priest
   lore: []
   culture: velanthclt

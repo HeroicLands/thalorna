@@ -401,9 +401,9 @@ Knurvthann Hafringur is a 40-year-old man who stands 6'0" tall and is broad and 
 
 # Dossier {#dossier}
 
-Born in the [[place-nordheim|Nordheim]] region to a freeman family of [[lore-nordheimnclt|Nordheimn]] heritage, Knurvthann Hafringur came into the world of the longshoreman through a combination of circumstance and aptitude.
+Born in the [[place-nordheim|Nordheim]] region to a freeman family of [[lore-nordheimnclt|Nordheimn]] heritage, Knurvthann Hafringur is the longshoreman the younger hands on the quays follow.
 
-Knurvthann is a veteran longshoreman with over twenty years of experience in loading work, nearly all of it on the quays of [[place-knalthstead|Knalthstead]], where ships beach beside the caulking sheds and salting houses. He has seen the trade change and is known for his knowledge of loading practices and safety rules. Knurvthann takes pride in mentoring younger workers and is often called upon to resolve disputes or oversee complex loading operations. He values hard work and camaraderie, making him a respected figure among his peers.
+Knurvthann is a veteran longshoreman with over twenty years of experience in loading work, nearly all of it on the quays of [[place-knalthstead|Knalthstead]], where ships beach beside the caulking sheds and salting houses. He has seen the trade change and is known for his knowledge of loading practices and safety rules. Knurvthann takes pride in teaching younger workers, and he is called on to settle disputes and oversee difficult loads. He values hard work and the company of the gang.
 
 ## Psyche
 
@@ -413,7 +413,7 @@ Can be resistant to change, sometimes too protective of younger workers.
 
 ### Motivation
 
-Knurvthann is driven by the desire to master his craft and secure a stable future. The uncertainties of life in longshoreman work keep him vigilant and adaptable.
+Knurvthann refuses any lift the safety rules forbid, whoever is in a hurry, and he puts himself between the younger hands and a master who wants them under one. He settles the gang's pay before the first crate moves and works the quays by the rules he learned.
 
 ### Strengths
 
@@ -423,13 +423,11 @@ Highly experienced, knowledgeable about safety practices, strong leader.
 
 Knurvthann is affiliated with the local [Longshoremen's Union]{.name data-type="affiliation"}.
 
-As a Nordheimn longshoreman, Knurvthann occupies a recognized social niche within Nordheim society.
-
 ## Companions
 
 ### Patrons
 
-Knurvthann's primary patrons are ships' masters and the merchants of the quays. This relationship provides both opportunity and obligation.
+Knurvthann's primary patrons are ships' masters and the merchants of the quays. They want their holds cleared fast and their disputes settled in their favor, and a ruling or a refusal can cost him one of them.
 
 ### Enemies
 

@@ -55,7 +55,7 @@ Symbol
 : A black conch shell
 
 Pronunciation
-: _KAH-lah-vrah-tah_
+: _kah-lah-VRAH-tah_
 
 Pantheon
 : [[affiliation-vrnkpnthn|Varnuka Pantheon]]
@@ -70,7 +70,7 @@ Kalavratan households keep no elaborate shrine, because the threshold itself is 
 
 Where the god is pictured, he is a tall, shrouded figure standing at a bridge or a threshold with a dark conch at his lips. The face is left blank. No living soul may look on it before the hour of its own passage, and so the painter does not try. His color is the indigo-black of deepest night, and the figure is still, cool and absolute.
 
-Three objects carry the cult. The black conch is the god's signature relic, and temple conches are sounded at the threshold-moments of life: birth, coming-of-age and the final breath. The threshold lamp is a small oil lamp kept burning through the night in which a family member is dying, and it signifies the household's readiness to release the soul. The [[miscgear-coinpassage|Coin of Passage]] is a small copper disc placed in the hand of the deceased at cremation. It is no offering to the god. It reminds the dead that every soul stands at the threshold with only what it has made of its life.
+A conch, a lamp and a coin are all the cult requires. The black conch is the god's signature relic, and temple conches are sounded at the threshold-moments of life: birth, coming-of-age and the final breath. The threshold lamp is a small oil lamp kept burning through the night in which a family member is dying, and it signifies the household's readiness to release the soul. The [[miscgear-coinpassage|Coin of Passage]] is a small copper disc placed in the hand of the deceased at cremation. It is no offering to the god. It reminds the dead that every soul stands at the threshold with only what it has made of its life.
 
 The **Margapalas** are the guiding spirits who lead souls along the paths of the afterlife until they reach the gate of rebirth. They have no names, and the faithful pray to them as a kind and never to a particular guide.
 

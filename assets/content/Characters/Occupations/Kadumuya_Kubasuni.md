@@ -13,7 +13,10 @@ data:
   lore: []
   culture: taruzelianclt
   homes: [shamular]
-  affiliations: {cnfdrtntrzlnstts: {rank: 3}, lizelas: {rank: 1}, gldbrdshmlr: {rank: 4}}
+  affiliations:
+    cnfdrtntrzlnstts: {rank: 3}
+    lizelas: {rank: 1}
+    gldbrdshmlr: {rank: 3, office: Member of the Board}
   gender: female
   species: humanflk
   born: 694.79

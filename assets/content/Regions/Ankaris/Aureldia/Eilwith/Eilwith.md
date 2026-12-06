@@ -119,7 +119,7 @@ Eilwìth is one of the most magically active regions in the known world. The gre
 
 The Epistémion maintains five chapterhouses on Eilwìth, at [[place-dunmere|Dunmere]], [[place-ravenmoor|Ravenmoor]], [[place-thornbury|Thornburi]], [[place-stormveil|Stormveil]] and [[place-veldareth|Veldareth]], functioning as they do everywhere—as houses of knowledge and learning, teaching all subjects and hosting sages of every philosophical discipline. As on the mainland, the [[affiliation-ordoarcanis|Thordimalon]] operates through these chapterhouses, using them to extend its influence over arcane practice. In [[affiliation-kingdmdnvr|Dúnavarre]], this influence has reached its logical extreme: the Arcane Order governs the kingdom outright through a [[affiliation-dunavarsynod|Synod]] of mages, the only polity anywhere on Ankaris where the Arcane Order holds direct political power.
 
-Elsewhere on the island, the relationship between the local rulers and their Epistémion (the Academy of Knowledge) chapterhouses varies—Aldorath's feudal lords defer to their own seers on matters of prophecy, Ondareth's senate insists on civic oversight, and the Nordmen of Stormveld are culturally indifferent to scholarly institutions. But even where the Epistémion (the Academy) is viewed with suspicion, the chapterhouses are respected and their presence tolerated. The Epistémion's power is not military but intellectual: its scholars educate the gentry's children, its sages provide expertise no local tradition can match, and its libraries hold knowledge available nowhere else. A polity that earns the Epistémion's sanction—losing access to its teachers, its specialists, and its accumulated wisdom—finds life considerably harder for its ruling class. This quiet leverage ensures that chapterhouse doors remain open across the island, whatever the local rulers may think of the Arcane Order lurking behind them.
+Elsewhere on the island, the relationship between the local rulers and their Epistémion (the Academy of Knowledge) chapterhouses varies—Aldorath's feudal lords defer to their own seers on matters of prophecy, Ondareth's senate insists on civic oversight, and the Nordmen of Stormveld are culturally indifferent to scholarly institutions. But even where the Epistémion (the Academy) is viewed with suspicion, the chapterhouses are respected and their presence tolerated. The Epistémion's power is intellectual: its scholars educate the gentry's children, its sages provide expertise no local tradition can match, and its libraries hold knowledge available nowhere else. A polity that earns the Epistémion's sanction—losing access to its teachers, its specialists, and its accumulated wisdom—finds life considerably harder for its ruling class. So the chapterhouse doors stay open across the island, whatever the local rulers think of the Arcane Order behind them.
 
 ## Relations
 
@@ -209,7 +209,7 @@ the forests are not safe, the tribes take heads, and the ruling class of one kin
 answer to nobody. Mainland factors quote higher for the crossing. Mainland mothers use it in
 warnings.
 
-Most inhabitants of Eilwìth would be astonished to hear any of it. Their lives are boring and normal in
+Most inhabitants of Eilwìth have never heard any of it. Their lives are boring and normal in
 the way lives generally are—market days, tithes, weather, the harvest, the neighbors—and the most
 alarming thing the great majority will ever meet is a bad winter.
 
@@ -223,7 +223,7 @@ There are [[lore-grukaraelwyth|Grukar on Eilwìth]], and there have been for the
 eradicate. The mainland's talk of fell creatures in the Eilwìthan woods is very old, and so are they.
 It is entirely possible the reputation was always about them.
 
-There genuinely are places on Eilwìth where the fae are strong—sites of real and unpredictable power,
+Eilwìth does have places where the fae are strong—sites of real and unpredictable power,
 concentrated in the deep forest of the interior and in the wilder north, in country that the settled
 realms have never brought under the plow and do not pretend to govern. These are not folklore. The
 tribes of those regions organize their lives around them, the realms' borders bend to avoid them, and
@@ -313,8 +313,8 @@ outsiders make about Eilwìth. They are the free remnant of [[place-vardanreach|
 whole north until the Nordmen took it sixty years ago—a settled, literate, farming people whose
 kin make up the hundred and twenty thousand thralls of Stormveld. Nine
 thousand of them live in [[place-vardainvalleys|the Vardain Valleys]] (the high valleys) of the
-Ironfells under the protection of the Khazari, which is why they
-belong to no Eilwìthan realm and why they are not barbarians in any sense whatever.
+Ironfells under the protection of the Khazari. That protection keeps them outside every Eilwìthan
+realm, and they are not barbarians in any sense whatever.
 
 The remaining **575,000** are divided between four settled realms, each holding a different part of the
 coast:

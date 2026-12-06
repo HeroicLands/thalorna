@@ -26,7 +26,6 @@ data:
     skin_color: brown
     complexion: [smooth]
     hair_style: knotted
-    extra_features: ["A slate on a cord and faint chalk on the sleeves"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}
@@ -401,7 +400,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Gananika is a middle-sized woman of 53, 5' 5", with brown skin, gray hair and dark brown eyes. She wears the college's gray and walks the village canals each season with a surveyor's chain.
+Gananika is a middle-sized woman of 53, 5' 5", with brown skin, gray hair and dark brown eyes. She wears the college's gray and walks the village canals each season with a surveyor's chain. She carries a slate on a cord, and faint chalk marks her sleeves.
 
 # Dossier {#dossier}
 

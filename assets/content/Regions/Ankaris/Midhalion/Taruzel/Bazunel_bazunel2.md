@@ -4,7 +4,7 @@ name: {full: Bazunel}
 type: place
 subType: settlement
 description: "The cultural heart of Taruzel on Tashilar's southern shore: a harbor of painted houses and open-air theaters, the Design Yards on its western arm, astronomers on its roofs, and a council that will not hand a fugitive back to the guilds he fled."
-tags: [city-state, metropolis]
+tags: [city-state]
 data:
   demonym: Bazunelian
   lore: [humanflk]
@@ -50,7 +50,7 @@ Bazunel is small enough to cross on foot in an hour, and each of its quarters lo
 
 Bazunel sells skill. Its most valuable goods leave on paper: the drawings of the Design Yards, sold to yards across the [[place-vylarianse|Vilérian Sea]], and the Academy's charts, which captains buy at the stalls on the Academy stair and copy at their peril. Behind them come the trades of a city that paints, plays and reckons for a living: pigments and painted cloth, playbooks and broadsheets, sand-glasses, sounding-leads and brass sighting-instruments, and the services of physicians and navigators. The terraces of Tashilar send in wine, figs and almonds, and the Khelathi ships bring southern hardwoods, dyes and fine cotton.
 
-The fish market fills the eastern quay at dawn and is gone by the second hour. The water-sellers work all day, and in a dry summer the price of a jar of water is the first thing the city argues about. The money is the [[lore-trzlncrncy|Taruzelian Currency]], and Vilérian script is not honored on the quays. Moneylenders affiliated with the [[affiliation-merazuni|Merazuni]] keep their tables at the foot of the Academy stair, and they change Khelathi coin at a better rate than the card tables do.
+The fish market fills the eastern quay at dawn and is gone by the second hour. The water-sellers work all day, and in a dry summer the price of a jar of water is the first thing the city argues about. The money is the [[lore-trzlncrncy|Taruzelian Currency]], and Vilérian scrip is not honored on the quays. Moneylenders affiliated with the [[affiliation-merazuni|Merazuni]] keep their tables at the foot of the Academy stair, and they change Khelathi coin at a better rate than the card tables do.
 
 The theaters play from late spring to the first autumn gales. A company is paid by a patron, a merchant house or one of the old families, whose name is painted over the stage for the season; the steps are free to stand on, and a cushion to sit on costs a copper. In summer the companies take their plays up the ridge road to the hill villages of Tashilar and play on the village stages.
 

@@ -414,7 +414,7 @@ Estara wants her father's business kept and grown under her name, and she wants 
 
 ### Strengths
 
-Resourceful, skilled at working a team through crowded streets, good with horses and mules.
+She is resourceful, can work a team through a crowded street, and is good with horses and mules.
 
 ## Social
 

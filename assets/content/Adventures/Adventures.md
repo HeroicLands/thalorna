@@ -10,7 +10,7 @@ data: {banner: null}
 
 Playable adventures and modules.
 
-```sql
+```sql {allow-empty=true}
 SELECT address.slug AS _ref,
        name.full    AS "Name",
        description  AS "Description"

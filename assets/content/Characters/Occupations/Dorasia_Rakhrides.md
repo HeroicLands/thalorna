@@ -401,9 +401,9 @@ Dorasia Rakhrides is a 30-year-old woman who stands 5'11" tall and is of moderat
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a noble family of [[lore-helioniteclt|Helionite]] heritage, Dorasia Rakhrides is a merchant.
+Dorasia Rakhrides is a merchant of Kalidria, a [[lore-helioniteclt|Helionite]] of a noble family of the [[place-helionis|Helionis]] region, who imports spices and rarer goods from distant lands.
 
-Dorasia is a savvy merchant who specializes in the import of spices and exotic goods from distant lands. She has built a reputation for her skill in sourcing unique products and establishing fair trade agreements. She is well-connected in both local and foreign markets, which lets her handle the complexities of trade with ease.
+She has made her name by finding goods other importers cannot, and by keeping fair agreements with the suppliers abroad who send them. She knows the buyers at home and the markets overseas, and the cooks of Kalidria now ask for her by name.
 
 ## Psyche
 
@@ -431,7 +431,7 @@ Dorasia's patrons are the cooks and fine eating-houses seeking unique ingredient
 
 ### Enemies
 
-Few; generally well-respected but has competitors in the spice trade.
+Few beyond her rivals in the spice trade, who are losing buyers to her.
 
 ## Plot Hooks
 

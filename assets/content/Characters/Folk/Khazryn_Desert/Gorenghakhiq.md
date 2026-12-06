@@ -27,7 +27,6 @@ data:
     skin_color: tanned
     complexion: [weathered, wrinkled]
     hair_style: short
-    extra_features: [a tied cloth at his belt for owned wells]
   packFolder: ankariskhazryndesert
 ---
 

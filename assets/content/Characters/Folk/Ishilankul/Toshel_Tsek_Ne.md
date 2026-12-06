@@ -33,7 +33,6 @@ data:
     nose: broad
     brow: heavy
     mouth: wide
-    extra_features: [a walking-staff cut with stage-marks]
   packFolder: kiichchikixilankul
 ---
 

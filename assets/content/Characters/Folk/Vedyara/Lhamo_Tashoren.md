@@ -8,7 +8,7 @@ tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, healer]
+  archetypes: [healer]
   occupation: Hearth-warden
   lore: []
   culture: osketclt

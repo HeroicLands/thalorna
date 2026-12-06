@@ -80,7 +80,7 @@ The Dunhari admire in him the art the whole law is for: he found the exit that c
 
 [[being-mhrv|Mehrava]], the senior elder (_ruzhogar_) of [The Lightning-Marked]{.name data-type="affiliation"}, is the woman whose word [[affiliation-strmcltsbzhrms|the storm cults]] cannot set aside. The Lightning-Marked are the smallest and most prestigious lineage of the cults, regarded by them as touched by the god in vision or by lightning, and she leads them with an authority that is personal and not inherited. The accuracy of what she reads is the source of it, and it is also the source of friction: when her reading of the sky stands against the readings of the larger lineages, the cults have two readings and one season.
 
-Her admiration is not a lesser form of the chieftain's. Torvash keeps a tribe whole, and Mehrava keeps the word of the storm honest. Misreading is the most serious failure a storm-cult practitioner can commit, and falsifying a reading is among the gravest offenses the cults recognize, so a practitioner whose readings prove true carries what the camp has no other way to buy. Her cost is the quarrel. A woman who will not soften a reading to keep the peace among the lineages is a woman the lineages cannot ignore, and the Dunhari prefer the argument to the comfort.
+Torvash keeps a tribe whole; Mehrava keeps the word of the storm honest. Misreading is the most serious failure a storm-cult practitioner can commit, and falsifying a reading is among the gravest offenses the cults recognize, so a practitioner whose readings prove true carries what the camp has no other way to buy. Her cost is the quarrel. A woman who will not soften a reading to keep the peace among the lineages is a woman the lineages cannot ignore, and the Dunhari prefer the argument to the comfort.
 
 ## What the Desert Keeps
 
@@ -98,7 +98,7 @@ A feud is a state of affairs with known exits, and the whole art of a sheikh's l
 
 The Dunhari keep the Ashaian pantheon, and the faith of fire and light suits a people who live by what can be seen at a distance. Observance is portable by necessity—a hearth, a rite, a season—and no temple priesthood sits anywhere in the open desert. The foundation of an ordinary Dunhari's practice is the household fire-ritual at sunrise and at sunset, which needs no priest. A traveling fire-priest carries the flame from camp to camp and ministers to those beyond any temple's reach, and a storm-cult practitioner sits in every camp of consequence.
 
-The storm is the god most often addressed. The practitioners of the Storm Cults of Bazhrámish read the weather before a chieftain moves his herds, conduct the rain rites at the season-turns and in drought, and take part in births, deaths, marriages and war-rites. Beside them go the desert mystics, who fast alone in the open sand and are housed, followed and obeyed for life if they come back with visions that prove true. Religious and tribal obligation run together, and the Dunhari want it so: an oath sworn at a fire is a crime and a sacrilege at once, which is exactly the redundancy a people with no police force requires.
+The storm is the god most often addressed. The practitioners of the Storm Cults of Bazhrámish read the weather before a chieftain moves his herds, conduct the rain rites at the season-turns and in drought, and take part in births, deaths, marriages and war-rites. Beside them go the desert mystics, who fast alone in the open sand and are housed, followed and obeyed for life if they come back with visions that prove true. Religious and tribal obligation run together, and the Dunhari want it so: an oath sworn at a fire is a crime and a sacrilege at once, which is exactly the redundancy a people with no watchmen or magistrates requires.
 
 The holy places are features of the land, and pilgrimage to them is central to the faith. A Dunhari who has completed the whole round carries a prestige no other deed can earn.
 
@@ -122,7 +122,7 @@ Two bodies stand beside the council and answer to no sheikh. The Circle gathers 
 
 ## The Poets
 
-Dunhari oral tradition is one of the wonders of [[place-worldthlrn|Thalorna]], and the poets who carry it are the keepers of law and identity, holding genealogies, histories, legal precedent, and the terms of treaties with other tribes and with distant empires, all preserved in verse and transmitted across generations.
+The poets who carry Dunhari oral tradition are the keepers of law and identity in the open desert, holding genealogies, histories, legal precedent, and the terms of treaties with other tribes and with distant empires, all preserved in verse and transmitted across generations.
 
 A poet recites for days without repetition. The ability to compose and recite is a mark of nobility, and a sheikh who cannot do it adequately is at a permanent disadvantage against one who can. Written records exist here and there and are afterthoughts—a tribe's real archive walks, breathes, and can be asked questions.
 
@@ -178,7 +178,7 @@ A child belongs to the tent and learns by the fire. A young person moves to the 
 
 ## What the Old Promise Costs
 
-Every real culture has a blind spot its own thoughtful members argue about, and the Dunhari's is the promise that holds their union together. The Old Promise says no Dunhari blade is raised against another while an outside enemy walks Dunhari land. It binds every tribe in the desert, and it has been tested twice.
+The Dunhari's blind spot is the promise that holds their union together. The Old Promise says no Dunhari blade is raised against another while an outside enemy walks Dunhari land. It binds every tribe in the desert, and it has been tested twice.
 
 The sin is what the Circle did with it. Twice the Circle was petitioned to act against a Dunhari tribe whose leaders had done what the petitioners found intolerable, and twice it refused. One of those tribes became a vassal of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]]. The other was swallowed by its neighbors within a generation. The Circle counted both as the price of keeping the Old Promise whole. A people who will not give up a guest gave up two of their own, and the poets keep the account. Thoughtful Dunhari dispute whether a law that never lifts a blade against a Dunhari can hold a Dunhari tribe to account, and whether the confederation was kept whole or only kept.
 

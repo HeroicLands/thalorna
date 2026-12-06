@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [asgarthul]
-  affiliations: {kingdmnrgd: {rank: 6, office: Jarl}}
+  affiliations: {kingdmnrgd: {rank: 4, office: Jarl}}
   gender: male
   species: humanflk
   height: 6' 0"

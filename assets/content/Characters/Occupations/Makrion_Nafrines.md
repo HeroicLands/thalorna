@@ -403,13 +403,13 @@ sohl:
 
 # Appearance {#appearance}
 
-Mákrion Nafrines is a 46-year-old man who stands 5'11" tall and is of moderate build. He has an oval face with sharp cheekbones, a smooth forehead, and a strong jaw that leads to a strong chin. His sharp hazel eyes sit beneath heavy brows, lending him an incisive gaze. An aquiline nose and full lips complete his features. He has warm-toned skin with a smooth complexion. His graying brown hair is falling in loose waves.
+Mákrion Nafrines is a 45-year-old man who stands 5'11" tall and is of moderate build. He has an oval face with sharp cheekbones, a smooth forehead, and a strong jaw that leads to a strong chin. His sharp hazel eyes sit beneath heavy brows, lending him an incisive gaze. An aquiline nose and full lips complete his features. He has warm-toned skin with a smooth complexion. His graying brown hair is falling in loose waves.
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Mákrion Nafrines came into the world of the astrologer through a combination of circumstance and aptitude.
+Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Mákrion Nafrines taught himself the stars from his farmstead and sells his reckoning to farmers.
 
-Mákrion is a self-taught astrologer who began his practice by observing the stars from his farmstead. He eventually moved to a nearby town, where he now provides astrological advice to farmers regarding planting and harvest times. Though less educated than other astrologers, his practical insights have earned him a local following.
+He moved to a nearby town, where he advises farmers on the days to plant and to harvest. He is less educated than other astrologers, but his practical reckoning has earned him a local following.
 
 ## Psyche
 
@@ -419,7 +419,7 @@ Limited formal education, not well-versed in high courtly matters.
 
 ### Motivation
 
-Mákrion is driven by the desire to master his craft and secure a stable future. The uncertainties of life in astrologer work keep him vigilant and adaptable.
+Mákrion gives the farmers planting days reckoned from the stars as he taught himself to read them, and he defends that reckoning to the educated astrologers who call it unsophisticated, though he cannot do it in the colleges' terms. Every day he names is staked on his name: a failed planting or a raid on that day is laid at his door.
 
 ### Strengths
 
@@ -429,13 +429,11 @@ Practical approach to astrology, good rapport with common folk.
 
 Mákrion holds no place in the colleges of the [[affiliation-panepistmm|Epistémion]] at Thirenae; his standing rests on the farmers and villagers who plant by his dates.
 
-As a Helionite astrologer, Mákrion occupies a recognized social niche within Helionis society.
-
 ## Companions
 
 ### Patrons
 
-Mákrion's primary patrons are local farmers and villagers. This relationship provides both opportunity and obligation.
+Mákrion's primary patrons are local farmers and villagers, and travelers such as the spring carters ask him for safe days as well. When a day he gives goes wrong, they hold him to it.
 
 ### Enemies
 

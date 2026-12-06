@@ -407,9 +407,9 @@ Glirvinda Hrafansvald is a 30-year-old woman who stands 5'11" tall and is of mod
 
 # Dossier {#dossier}
 
-Born in the [[place-nordheim|Nordheim]] region to a freeman family of [[lore-nordheimnclt|Nordheimn]] heritage, Glirvinda Hrafansvald is a shipwright.
+Glirvinda Hrafansvald is a shipwright of [[place-skraldborg|Skraldborg]], in [[place-nordheim|Nordheim]], a [[lore-nordheimnclt|Nordheimn]] freewoman from a family of fishermen.
 
-Glirvinda grew up in a family of fishermen, but she was more interested in building boats than sailing on them. She apprenticed with a well-known shipwright and quickly earned a reputation for designing fast and sturdy vessels. She is forever trying new methods, which sets her apart in a trade with few women in it.
+She cared more for building boats than for sailing them, apprenticed herself to a well-known shipwright, and soon had a name for fast, sturdy vessels. She is one of few women in the trade, and she is forever trying new methods in it, which wins her the clients who want speed and costs her the ones who want a hull like their father's.
 
 ## Psyche
 

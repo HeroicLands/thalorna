@@ -20,12 +20,7 @@ data:
   height: 5' 6"
   weight: 118 lbs
   frame: light
-  appearance:
-    eye_color: dark_brown
-    hair_color: black
-    skin_color: tawny
-    complexion: [smooth]
-    extra_features: ["A thin cord of gray silk round the right wrist"]
+  appearance: {eye_color: dark_brown, hair_color: black, skin_color: tawny, complexion: [smooth]}
   packFolder: ankarisvedyara
   items:
     - {key: wdress, model: armorgear-wdress, kind: clothing}

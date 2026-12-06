@@ -43,8 +43,8 @@ sohl: {system: {commonSkills: []}}
 
 "They do not preach in the market," a harbor-reeve says of the Harbingers of Despair. "They cannot."
 
-Námelendir carry the doctrine of the [[affiliation-nahild|Faith of Nahild]] beyond her hidden hovs and spread it through fear and terror, since open preaching is a risk the hidden cult cannot take. A member works alone or in pairs, and finds converts in places a public blet could never reach.
+Námelendir, the Harbingers of Despair, carry the doctrine of the [[affiliation-nahild|Faith of Nahild]] beyond her hidden hovs and spread it through fear and terror. A Drottmadur carries the doctrine to a single convert at a time, working alone or in pairs; a Dróttstjori leads the order's spread of the doctrine.
 
 ## The Order Now {#present}
 
-The Harbingers of Despair carry the doctrine of the [[affiliation-nahild|Faith of Nahild]] out of her hidden hovs. A member works alone or in pairs and spreads the doctrine through fear and terror, because the cult cannot preach in the market. Converts come from places a public blet could never reach.
+Open preaching is a risk the hidden cult cannot take, so the order finds its converts in places a public blet could never reach.

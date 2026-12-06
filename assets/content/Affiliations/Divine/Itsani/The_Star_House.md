@@ -65,6 +65,8 @@ data:
     shaqalob: aligned
     tsumulob: rival
     tzumaqkalanil: nemesis
+    pikob: unaligned
+    pikultzumaq: unaligned
   packFolder: pantheonitzani
 sohl: {system: {commonSkills: [ixilanchalix]}}
 ---

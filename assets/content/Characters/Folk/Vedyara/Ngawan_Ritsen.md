@@ -26,7 +26,6 @@ data:
     skin_color: medium
     complexion: [sun_kissed]
     hair_style: braided
-    extra_features: ["Knotted-cord bracelets at both wrists"]
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}
@@ -419,7 +418,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Ngawan is a slight woman of 53, 5' 6", with medium skin, gray hair and brown eyes. She wears wool with a coil of knotted cords at the belt, and nobody outside the blood has read them.
+Ngawan is a slight woman of 53, 5' 6", with medium skin, gray hair and brown eyes. She wears wool with a coil of knotted cords at the belt, and nobody outside the blood has read them. Knotted-cord bracelets circle both her wrists.
 
 # Dossier {#dossier}
 

@@ -104,15 +104,15 @@ Daughters inherit, and a matriarch names her successor from among them. The nami
 
 In law and custom a Bethuan man is the dependent and charge of a woman—his mother, then the House matriarch, then the wife or mistress to whom he is bound. He cannot own property, inherit, make a binding contract in his own name, or stand before a court except through the woman responsible for him. He is, in plain terms, a kind of property: valued, often cherished, and property nonetheless. Below the free-born man sits a small population of outright male slaves, bought and sold, and the difference between the two is one of regard, not of right.
 
-What a man is prized for is his person—his strength, his skill and his beauty. A handsome, well-made man is an ornament to a House and a mark of his mistress's standing, and a gifted craftsman, husbandman or seafarer is a genuine asset. Such a man may be courteously styled _kiris_, master, a title of real esteem that confers, pointedly, nothing. The labor of Bethua's workshops and fleets is largely men's labor; the workshops and fleets belong to women. A man does not trade in Bethua—he trades _for_ the woman who holds him.
+What a man is prized for is his person—his strength, his skill and his beauty. A handsome, well-made man is an ornament to a House and a mark of his mistress's standing, and a gifted craftsman, husbandman or seafarer adds to its wealth. Such a man may be courteously styled _kiris_, master, a title of real esteem that confers, pointedly, nothing. The labor of Bethua's workshops and fleets is largely men's labor; the workshops and fleets belong to women. A man does not trade in Bethua—he trades _for_ the woman who holds him.
 
-Beneath the regard runs a constant and sober fear. The matriarchy has never forgotten that its men are on average the stronger sex and outnumber its warrior-women many times over, and the nightmare of every sovereign is the rising in the harbor-quarter. The order is engineered against it: no man may possess a weapon or a piece of armor on pain of death, martial training for men is forbidden and actively watched for, and men are watched in the wards, on the docks and in the fields as a permanent and unremarkable fact of civic life. The velvet of Bethuan regard is wrapped tight around that iron, and a Bethuan sees no contradiction in it whatever.
+The regard comes with a constant and sober fear. The matriarchy has never forgotten that its men are on average the stronger sex and outnumber its warrior-women many times over, and the nightmare of every sovereign is the rising in the harbor-quarter. The order is engineered against it: no man may possess a weapon or a piece of armor on pain of death, martial training for men is forbidden and actively watched for, and men are watched in the wards, on the docks and in the fields as a permanent and unremarkable fact of civic life. The velvet of Bethuan regard is wrapped tight around that iron. Bethuans see no contradiction in it.
 
 ### The Spadai
 
 The single exception is the Spadai, the sworn eunuch-warriors who fight beside the women of the [[affiliation-spearsisterhood|Spear-Sisterhood]]. They are the most honored men in Bethua, and they are trusted with steel precisely because they have been set outside the thing the matriarchy fears: no House to raise, no sons to make patriarchs of, no stake in any male revolt.
 
-Bethua repays this with genuine reverence. The Spadai are praised in song and ceremony, equipped at the crown's expense, and held up as the ideal of what a man may become once he has surrendered what makes men dangerous. A Bethuan mother of a beautiful and gifted son may put him forward for it, and be proud.
+Bethua reveres them for it. The Spadai are praised in song and ceremony, equipped at the crown's expense, and held up as the ideal of what a man may become once he has surrendered what makes men dangerous. A Bethuan mother of a beautiful and gifted son may put him forward for it, and be proud.
 
 ## The Grace
 
@@ -130,7 +130,7 @@ The Bethuan admire in him what the realm asks of every man and asks hardest of t
 
 Matriarch [[being-aseliakhlthmr|Aselia of House Khalath-Mara]], the senior voice of the [[affiliation-councilmatriarchs|Council of Matriarchs]], is the woman the trading Houses point to when they say what a matriarch is for. Her House is the oldest and most prestigious of the Great Houses, seated at [[place-ashira|Oshira]], and trades in premium wine and olive oil. She has held her place for decades, and she is the most politically capable of the Bethuan trade-house figures of her generation. She is the dominant voice on the Council when she chooses to speak.
 
-Her admiration is not a lesser form of the Spados's. Dorashos held a quarter quiet with his own body, and Aselia holds a federation of rival Houses to one standard of credit with her own word. Her cost is the weight of that silence. A matriarch who speaks only when she chooses answers for everything the Council does when she does not.
+Dorashos held a quarter quiet with his own body, and Aselia holds a federation of rival Houses to one standard of credit with her own word. Her cost is the weight of that silence. A matriarch who speaks only when she chooses answers for everything the Council does when she does not.
 
 ## What the Realm Keeps
 
@@ -223,7 +223,7 @@ The lines a Bethuan quotes in the garden, at the Archivist's table, on the quay 
 
 ## What the Order Fears
 
-Every real culture has a blind spot its own thoughtful members argue about, and the Bethuan's is that the order is built on fear. The nightmare of every sovereign is the rising in the harbor-quarter, and the whole apparatus of the law on men exists so that the nightmare cannot come. Thoughtful Bethuans dispute whether an order that must be defended this carefully is an order or a standing siege, and whether a realm that loves its men and fears them in the same breath can ever settle which it does more.
+Every culture has a blind spot its own thoughtful members argue about, and the Bethuan blind spot is that the order is built on fear: the law on men exists so that the rising in the harbor-quarter cannot come. Thoughtful Bethuans dispute whether an order that must be defended this carefully is an order or a standing siege, and whether a realm that loves its men and fears them in the same breath can ever settle which it does more.
 
 The sin is the Spadai. The realm takes boys young, unmakes them, binds them by oath and sings of them, and a mother who puts a beautiful and gifted son forward does it with pride. The Houseless are the other half of the account. A woman is cast out when the Houses need a failure to blame, and some of those cast out are the Spadai the realm unmade, now loose in the south with a grievance the [[affiliation-courtveil|Court of the Veil]] would rather not admit it made. The order is paid for by the men it holds and the women it casts out, and no council has put either account on its agenda.
 

@@ -5801,16 +5801,8 @@ data:
     - {form: hov, class: n, field: Everyday speech, gloss: a roofed temple}
     - {form: horgur, class: n, field: Everyday speech, gloss: an open stone altar}
     - {form: dreng, class: n, field: Everyday speech, gloss: a warrior of standing}
-    - form: gudi
-      class: n
-      field: Everyday speech
-      gloss: a priest who keeps a hov
-      plural: gudar
-    - form: gudja
-      class: n
-      field: Everyday speech
-      gloss: a priestess who keeps a hov
-      plural: gydjur
+    - {form: gudi, class: n, field: Everyday speech, gloss: a priest-chieftain, plural: gudar}
+    - {form: gudja, class: n, field: Everyday speech, gloss: a priestess-chieftain, plural: gudjur}
     - {form: velva, class: n, field: Everyday speech, gloss: a wandering seeress, plural: velvur}
     - form: hersvald
       class: n
@@ -6420,11 +6412,11 @@ sohl:
 
 Nordmal is a tongue of the [Pelwar Family]{.name data-type="lore"}. Fluency measures the sophistication of expression in Nordmal, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
-Nordmal is the tongue of the frozen north, spoken across the five [[lore-nordheimnclt|Nordmen]] kingdoms of [[affiliation-kngdmnrdhm|Kingdom of Nordheim]], [[affiliation-kingdomlgn|Kingdom of Malagna]], [[affiliation-kingdmnrgd|Kingdom of Norgaad]], [[affiliation-kingdmtrgd|Kingdom of Targud]], and [[affiliation-kngdmvthgrd|Kingdom of Vithgard]], as well as in [[place-stormveld|Stormveld]], in north-central [[place-eilwith|Eilwìth]], where Nordman settlers rule Eilwìthan communities. A language of harsh beauty, Nordmal reflects the strength, resilience, and warrior culture of its speakers.
+Nordmal is the tongue of the frozen north, spoken across the five [[lore-nordheimnclt|Nordmen]] kingdoms of [[affiliation-kngdmnrdhm|Kingdom of Nordheim]], [[affiliation-kingdomlgn|Kingdom of Malagna]], [[affiliation-kingdmnrgd|Kingdom of Norgaad]], [[affiliation-kingdmtrgd|Kingdom of Targud]], and [[affiliation-kngdmvthgrd|Kingdom of Vithgard]], as well as in [[place-stormveld|Stormveld]], in north-central [[place-eilwith|Eilwìth]], where Nordman settlers rule Eilwìthan communities.
 
 ## Overview
 
-Nordmal speakers are known for direct, forceful speech. The language employs strong stress patterns, guttural consonants, and harsh consonant clusters that give it a martial character. Yet beneath this severity lies a poetic tradition of considerable depth—the skalds (bards and poets) of the north compose intricate verse in Nordmal, using complex alliterative patterns and kennings (metaphorical names) that require years of training to master.
+Nordmal speakers are known for direct, forceful speech. The language employs strong stress patterns, guttural consonants, and harsh consonant clusters that give it a martial character. The skalds (bards and poets) of the north compose verse in Nordmal bound by alliteration and kennings (metaphorical names), a craft that takes years of training to master.
 
 The language stands apart from southern Pelwar tongues, having developed in relative isolation across centuries of harsh climate and independent kingdom politics. Mutual intelligibility with [[skill-vylarilng|Vilari]] exists but requires effort; Nordmal speakers and southern Pelwar speakers often resort to simplified trade speech or the more neutral [[skill-provnzlng|Provenzal]] when diplomatic precision is required.
 
@@ -6448,7 +6440,7 @@ Nordmal is hammer-stressed and short: it favors one or two syllables, with the w
 
 Nordmal employs a consonant-heavy inventory with particular emphasis on stops and fricatives, creating the characteristic "harsh" quality northern speakers are known for:
 
-**Consonants:** The language employs a full complement of stop consonants (p, b, t, d, k, g) with strong aspiration in some contexts. Fricatives include f, v, s, z and the voiceless dental fricative _th_ (as in _thin_). Nordmal has **no voiced dental fricative**: the sound older Pelwar carried in that slot merged into plain _d_ generations before the five kingdoms were founded, which is why _seid_ is said SAYD and not SAYTH. The runic row still keeps two separate staves for a distinction the tongue gave up, and rune-masters treat that as proof the staves are older than the speech. The combination of these fricatives with the heavy stress patterns creates the characteristic "crackling" sound of Nordmal speech. Initial consonant clusters are common and well-tolerated (str-, skr-, kn- are typical).
+**Consonants:** The language employs a full complement of stop consonants (p, b, t, d, k, g) with strong aspiration in some contexts. Fricatives include f, v, s, z and the voiceless dental fricative _th_ (as in _thin_). Nordmal has **no voiced dental fricative**: the sound older Pelwar carried in that slot merged into plain _d_ generations before the five kingdoms were founded, which is why _seid_ is said SEID and not SEITH. The runic row still keeps two separate staves for a distinction the tongue gave up, and rune-masters treat that as proof the staves are older than the speech. The combination of these fricatives with the heavy stress patterns creates the characteristic "crackling" sound of Nordmal speech. Initial consonant clusters are common and well-tolerated (str-, skr-, kn- are typical).
 
 **Vowels:** Nordmal maintains five vowel positions (a, e, i, o, u). Diphthongs are limited in inventory but phonemic. Nasal vowels do not occur.
 

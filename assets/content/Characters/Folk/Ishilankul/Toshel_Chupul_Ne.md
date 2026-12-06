@@ -33,7 +33,7 @@ data:
     nose: straight
     brow: arched
     mouth: small
-    extra_features: [ink-stained cord-callused fingers]
+    extra_features: [ink-stained callused fingers]
   packFolder: kiichchikixilankul
 ---
 

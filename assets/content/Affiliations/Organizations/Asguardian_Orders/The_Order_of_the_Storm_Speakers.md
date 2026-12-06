@@ -55,7 +55,7 @@ sohl: {system: {commonSkills: []}}
 
 A candidate for the order is stood on the exposed summit of [[place-thrumufjall|Thrumufjall]] as the thunderheads pile up over the sea, and asked whether he can feel the storm coming when everyone else on the rock can only hear the weather. The examiners watch for the trained signs that a candidate has registered the storm, and one who shows none is dismissed, whatever else he can do.
 
-The Order of the Storm-Speakers, _Stormmelendir_, is the warrior-shaman order of [[lore-thrunvalddty|Thrunvald]], the god whose hammer is said to hold back the chaos beyond the walls of the world. Its members fight as the storm fights: they swing a heavy two-handed hammer with an order-bred warrior's skill, and they read the weather and, within the limits [[affiliation-thrunvald|Thrunvald's faith]] allows, call it. A Speaker can call wind, read an approaching storm with great precision and, in certain circumstances, draw down a localized lightning strike. No other tradition in the [[place-nrdlndsrgn|Nordlands]] cultivates the combination, which is what the order is for.
+The Order of the Storm-Speakers, _Stormmelendir_, is the warrior-shaman order of [[lore-thrunvalddty|Thrunvald]], the god whose hammer is said to hold back the chaos beyond the walls of the world. Its members fight as the storm fights: they swing a heavy two-handed hammer with an order-bred warrior's skill, and they read the weather and, within the limits the [[affiliation-thrunvald|Faith of Thrunvald]] allows, call it. A Speaker can call wind, read an approaching storm with great precision and, in certain circumstances, draw down a localized lightning strike. No other tradition in the [[place-nrdlndsrgn|Nordlands]] cultivates the combination, which is what the order is for.
 
 Type
 : fighting religious order
@@ -121,7 +121,7 @@ The combat doctrine is built on heavy weapons: the two-handed hammer, the short 
 - **[[affiliation-eidhond|The Order of the Sworn Hand]]** is a peer, and the two cooperate when a matter needs both legal and tactical authority.
 - **[[affiliation-gronverdir|The Green Wardens]]** cooperate with the Speakers formally in winter, since weather and harvest are interrelated concerns.
 - **[[affiliation-thursborn|The Giant's Children]]** are the order's closest neighbors in belief, because both orders take an interest in primal forces. They cooperate in the field more often than the Speakers do with the more domestic orders.
-- **The [[affiliation-ordoarcanis|Thordimalon]]** has tried formal cooperation with no other Asguardian fighting order. It proposed joint research into weather-craft, the order politely declined, and the order regards Arcane Order interest in its weather-craft with grave suspicion.
+- **The [[affiliation-ordoarcanis|Thordimalon]]** has sought formal cooperation with this order alone among the Asguardian fighting orders. It proposed joint research into weather-craft, the order politely declined, and the order regards Arcane Order interest in its weather-craft with grave suspicion.
 
 ## How to Know a Speaker
 
@@ -129,13 +129,19 @@ A Sworn Speaker wears the order's harness, heavy mail under a dark gray surcoat,
 
 ## The Order Now {#present}
 
-The order's weak point is the reading itself. A Speaker may call the weather only when his reading shows that doing so serves the engagement's just purpose, and a reading that proves wrong costs ships and lives. The coastal settlements renew their arrangements with the order every year, so its standing rests on readings that hold.
+The order's weak point is the reading itself. A Speaker may call the weather only when his reading shows that doing so serves the engagement's just purpose, a reading that proves wrong costs ships and lives, and the coastal settlements renew their arrangements with the order every year. A senior Speaker, consulted on the weather for a major fleet movement, gave a reading that proved disastrously wrong, and ships were lost and lives with them. He swears his reading was correct and that the weather changed in a way no Speaker could have predicted. The Storm-Captains must decide whether the cause was incompetence, an honest misreading of unprecedented conditions, or something more troubling: that in one region the weather itself is becoming illegible.
 
-Voice Thrildmil Hamarsmál presides through a generation in which the order's coastal services are in high demand. A Storm-Captain who identifies a chaos incursion usually commits a unit of Speakers without waiting for the Voice of the Hammer to authorize it, and the order regards Arcane Order interest in its weather-craft with grave suspicion.
+Voice Thrildmil Hamarsmál presides through a generation in which the order's coastal services are in high demand, and two matters wait on the order's judgment. A senior Thordimalon representative has proposed, through diplomatic channels, a formal exchange of weather-craft research, with large financial inducements and the discreet implication that refusal might be unwise; the Voice's answer is awaited and will set the order's posture toward the Arcane Order for a generation. A powerful jarl has complained formally that a young Sworn Speaker called a squall to embarrass the jarl's son, his rival in love, which the order counts a trivial purpose. The Speaker denies it, the accusation is plausible, and the Storm-Captain of his chapter must investigate.
 
-## Trouble on the Coast
+On the western coast, unexplained storms have risen in the deep waters off one chapter, and ships have gone missing in them.
 
-- **The Arcane Order Approach.** A senior Thordimalon (the Arcane Order) representative proposes, through diplomatic channels, a formal exchange of weather-craft research. The proposal comes with large financial inducements and the discreet implication that refusal might be unwise. The Voice of the Hammer's answer will set the order's posture toward the Arcane Order for a generation.
-- **The Wasted Storm.** Rumor says a young Sworn Speaker called a squall for a purpose the order counts as trivial, to embarrass a romantic rival. The accusation is plausible. The rival is the son of a powerful jarl, who has complained formally, and the Speaker denies it. The Storm-Captain of his chapter must investigate.
-- **The Reading That Was Wrong.** A senior Speaker, consulted on weather for a major fleet movement, gave a reading that proved disastrously wrong; ships were lost and lives with them. He swears his reading was correct and that the weather changed in a way no Speaker could have predicted. The Storm-Captains must decide whether the cause was incompetence, an honest misreading of unprecedented conditions, or something more troubling: that in one region the weather itself is becoming illegible.
-- **The Incursion Beneath.** A Storm-Captain on the western coast has identified, by readings she cannot explain in public, what she believes is an imminent chaos incursion in the deep waters off her chapter. Inexplicable storms and disappearances support her. She is gathering a unit of Speakers and intends to act, and the Voice of the Hammer has not yet been told.
+:::secret {title="The Incursion Beneath"}
+The Storm-Captain of that western chapter has identified, by readings she cannot explain in public, what she believes is an imminent chaos incursion in the deep waters off her chapter, and the storms and disappearances support her. She is gathering a unit of Speakers and intends to act, and the Voice of the Hammer has not been told.
+:::
+
+## Trouble on the Coast {#hooks}
+
+- **The Arcane Order Approach.** The Thordimalon's envoys look for anyone close to the Voice of the Hammer who will speak for the exchange before he answers.
+- **The Wasted Storm.** The Storm-Captain investigating the young Speaker needs witnesses to the squall who answer to neither the jarl nor the order.
+- **The Reading That Was Wrong.** The Storm-Captains judging the senior Speaker want an account of the weather on the day the fleet was lost from someone who was at sea in it.
+- **The Missing Ships.** The shipowners of the western coast pay for anyone who will sail into the storms off that chapter and learn what is taking their ships.

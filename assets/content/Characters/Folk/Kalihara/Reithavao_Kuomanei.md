@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, artisan]
+  archetypes: [artisan]
   occupation: Delegate of the Kuomanei
   lore: []
   culture: kaliharanclt
@@ -33,7 +33,7 @@ data:
     nose: broad
     brow: heavy
     mouth: full
-    extra_features: [a stooped left shoulder from years of carrying stone]
+    extra_features: [a stooped left shoulder]
   packFolder: kalihara
 ---
 

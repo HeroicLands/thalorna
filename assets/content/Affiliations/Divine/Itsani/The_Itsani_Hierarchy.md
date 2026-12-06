@@ -69,6 +69,7 @@ data:
     shaqalob: aligned
     tzumaqkalanil: nemesis
     pikultzumaq: nemesis
+    pikob: aligned
   packFolder: pantheonitzani
 sohl: {system: {commonSkills: []}}
 ---

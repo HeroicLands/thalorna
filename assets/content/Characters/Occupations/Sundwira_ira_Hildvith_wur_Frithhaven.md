@@ -400,7 +400,7 @@ Sundwira ira Hildvith wur Frithhaven is a 25-year-old woman who stands 5'9" tall
 
 Sundwira keeps the horses at [[place-frithhaven|Frithhaven]], a [[lore-varokhiclt|Varokh]] of a free household who has handled horses since she could reach a bridle.
 
-Sundwira has worked as an ostler for many years, focusing on the health and well-being of horses. She is known for her ability to identify problems early, ensuring that horses remain in peak condition. Sundwira often assists travelers in saddling their horses and provides advice on care and feeding. Her reputation for excellence has earned her the trust of both locals and visiting merchants.
+Sundwira has worked in the stable most of her life. She spots a sickness early, helps travelers saddle their horses and tells them how to feed and care for them, and locals and visiting merchants alike trust her with their animals.
 
 ## Psyche
 

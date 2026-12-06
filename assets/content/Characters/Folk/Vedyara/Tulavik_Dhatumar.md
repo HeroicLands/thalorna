@@ -26,7 +26,6 @@ data:
     skin_color: tawny
     complexion: [weathered]
     hair_style: cropped
-    extra_features: ["A goldsmith's squint and a small bronze weight on a cord"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}
@@ -401,7 +400,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Tulavik is a middle-sized man of 51, 5' 7", with tawny skin, greying black hair and black eyes. He wears the college's gray and attends the gold-weighing with a case of brass weights.
+Tulavik is a middle-sized man of 51, 5' 7", with tawny skin, greying black hair and black eyes. He wears the college's gray and attends the gold-weighing with a case of brass weights. He has a goldsmith's squint and wears a small bronze weight on a cord.
 
 # Dossier {#dossier}
 

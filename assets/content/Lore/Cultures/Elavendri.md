@@ -67,7 +67,7 @@ The Élavendri relationship to them is complicated and mostly unspoken. They are
 
 ## Bards, and Why They Matter
 
-The oral tradition is deeply embedded and the bards are legendary beyond the kingdom's borders. Poetry and storytelling are not entertainment here: they are how a house's history is held, how prophecy is transmitted, and how a judgment is made memorable enough to bind.
+The kingdom's bards are famous beyond its borders, and at home poetry and storytelling are not entertainment: they are how a house's history is held, how prophecy is transmitted, and how a judgment is made memorable enough to bind.
 
 An Élavendri therefore listens to form as well as content. A thing said well is more likely to be believed and much more likely to be repeated, and a house that retains a great bard has bought something closer to a chancery than a musician. This has an edge to it—a satire composed by a bard of standing is a real weapon, and the law recognizes it as one.
 
@@ -116,7 +116,7 @@ The Élavendri admire in him the oath sworn at every crowning, that the crown st
 
 [[being-ylthklmrth|Jalith Kálmereth]] is the Élavendri's admired bard. She is a traveling singer born at [[place-liranel|Liranel]] to a family of performers, named Kálmereth for the clarity of her voice and keeping the name. She sings the ballads of the common folk from village to village and comes home to the timber town only between roads. Liranel gave her a subject: it is the town where people hire guides into the old wood, and where some families wait for someone who does not come back. She has sung in noble halls and been well paid there and has never stayed, and she has turned down a settled place at a lord's table more than once, because the formalities of court sit badly on her and she says so.
 
-Her admiration is not a lesser form of Ranthor's. He holds the line between the kingdom and the interior by standing on it, and she holds the account of the ones who crossed it. The Colleges keep the genealogies of the houses that can pay for proofs, and her songs keep the families the genealogies leave out. [[lore-roadsendlmnt|The Lament at the Road's End]], a song of the market singers, says it near its close: [If you know more, then sing them here./A name's kept, or it's not.]{.verse} She belongs to no college and sings for pay in any Élavendri market that will have her, and she is as much at ease at the market stall as at the high table. Her cost is the road. A bard who will not take a lord's table has no house, no patron and no College behind her, and the memory she keeps is held by no one but herself.
+Ranthor holds the line between the kingdom and the interior by standing on it, and Jalith holds the account of the ones who crossed it. The Colleges keep the genealogies of the houses that can pay for proofs, and her songs keep the families the genealogies leave out. [[lore-roadsendlmnt|The Lament at the Road's End]], a song of the market singers, says it near its close: [If you know more, then sing them here./A name's kept, or it's not.]{.verse} She belongs to no college and sings for pay in any Élavendri market that will have her, and she is as much at ease at the market stall as at the high table. Her cost is the road. A bard who will not take a lord's table has no house, no patron and no College behind her, and the memory she keeps is held by no one but herself.
 
 ## What the Houses and the Groves Keep
 
@@ -193,7 +193,7 @@ Membership is by blood proved before the Colleges, by marriage, by fosterage and
 
 ## What the House Does Not Say
 
-Every real culture has a blind spot its own thoughtful members argue about, and the Élavendri's is the descent. A claim to the old blood is the currency of the first rank, and it is maintained gracefully whether or not it is true. Thoughtful Élavendri dispute whether the Colleges' proofs are a courtesy or a fraud, and whether a kingdom whose crown rests on the old blood can afford to ask.
+Every house of the first rank has its old blood proved before the Colleges, and the claim is maintained gracefully whether or not it is true, because it is the currency of the rank. Some Élavendri dispute whether the Colleges' proofs are a courtesy or a fraud, and whether a kingdom whose crown rests on the old blood can afford to ask.
 
 The sin is the welcome. The crown's cordiality to the Order is warm and sincere, the [University of Péravel]{.name data-type="affiliation"} dominates the capital, and the Order has taken artifacts out of the sacred sites for as long as it has been permitted into the kingdom. The Áelendan count the permission, and not any single theft, as the offense. The crown profits from an institution that is robbing its own ancestor-people, and the guides it provides are excellent, courteous and do not lead the Order anywhere that matters. The Colleges teach it to every student in [[lore-harproomqs|the Questions of the Harp-Room]]: [The crown's guides are excellent. They show/the guest all he can bear to know.]{.verse} Everyone concerned understands the arrangement, and the Élavendri call it diplomacy.
 

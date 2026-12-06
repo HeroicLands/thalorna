@@ -29,7 +29,7 @@ The land is the river strip with the cliffs at its back. Flood-silt fields and v
 
 ## Economy
 
-Legirusi grows grain for its granaries and owes labor to the canals and a share of everything to the temples and the crown, like every [[lore-khelathiclt|Khelathi]] selat. What it adds for the empire is stone and the hands that shape it: quarrymen on the cliffs, master masons in the villages and the temple-workshops that carve the monuments.
+Legirusi grows grain for its granaries and owes labor to the canals and a share of everything to the temples and the crown, like every [[lore-khelathiclt|Khelathi]] selat. For the empire it supplies stone and the hands that shape it: quarrymen on the cliffs, master masons in the villages and the temple-workshops that carve the monuments.
 
 ## Notable Features
 
@@ -56,7 +56,7 @@ Legirusi (~7,400)
 : a mason's estate-town in Legirusi Selat, with its own grain-lands and its own granary
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand each, clustered on the cultivable ground and the temple estates.
+: the farming villages below the cliffs, whose men become quarry gangs and bargemen in the flood season, and the estate-towns, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

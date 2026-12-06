@@ -33,13 +33,13 @@ data:
     nose: crooked
     brow: bushy
     mouth: thin
-    extra_features: [bare feet in every weather, hard as boot leather]
+    extra_features: [bare feet in every weather]
   packFolder: kalihara
 ---
 
 # Appearance {#appearance}
 
-Irivael Luakovan is a 58-year-old man who stands 5'7" tall with a medium build. He has dark brown, weathered and lined skin, grey hair cropped close, and dark brown eyes under bushy brows in a square face. His nose has been broken once. He goes barefoot in every weather, on the ridge path and on the quay's stones alike.
+Irivael Luakovan is a 58-year-old man who stands 5'7" tall with a medium build. He has dark brown, weathered and lined skin, grey hair cropped close, and dark brown eyes under bushy brows in a square face. His nose has been broken once. He goes barefoot in every weather, on the ridge path and on the quay's stones alike. His soles are as hard as boot leather.
 
 # Dossier {#dossier}
 

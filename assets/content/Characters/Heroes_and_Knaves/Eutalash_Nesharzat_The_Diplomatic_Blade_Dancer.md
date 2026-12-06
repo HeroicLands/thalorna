@@ -17,7 +17,7 @@ data:
   lore: []
   culture: byzarianclt
   homes: [orashion2]
-  affiliations: {byzarianlg: {rank: 5}, blackflame: {rank: 1}}
+  affiliations: {orashion: {rank: 3}, byzarianlg: {rank: 3}, blackflame: {rank: 1}}
   gender: male
   species: humanflk
   born: 692.286
@@ -481,7 +481,7 @@ Eutalash stands 6'0" tall with a light build. He has dark skin, black hair, and 
 
 # Dossier {#dossier}
 
-Eutalash Nesharzát was born to a merchant-diplomat house of [[place-orashion2|Órashion]], in the mountainous interior of [[place-byzariargn|Bizaria]], whose trade runs up into the [[place-vezhnrholds|Vezhnur Holds]] in the high passes above the town, where [[affiliation-blackflame|the Black Flame]] burns openly. His family brokers between the [[affiliation-byzarianlg|Bizarian League]] and the holds, and Eutalash grew up on the Black Flame’s teachings—that strength is virtue, that the strong shape the world, and that fire is the truest expression of [[lore-ustarondty|Ústaron]]’s will. For Eutalash, the faith is not merely spiritual; it is a practical philosophy that governs how he conducts business, forges alliances, and reads the intentions of others.
+Eutalash Nesharzát was born to a merchant-diplomat house of [[place-orashion2|Órashion]], in the mountainous interior of [[place-byzariargn|Bizaria]], whose trade runs up into the [[place-vezhnrholds|Vezhnur Holds]] in the high passes above the town, where [[affiliation-blackflame|the Black Flame]] burns openly. His family brokers between the [[affiliation-byzarianlg|Bizarian League]] and the holds, and Eutalash grew up on the Black Flame’s teachings—that strength is virtue, that the strong shape the world, and that fire is the truest expression of [[lore-ustarondty|Ústaron]]’s will. For Eutalash the faith is a working philosophy: it governs how he conducts business, forges alliances, and reads the intentions of others.
 
 Eutalash met [[being-klstrtsxrchds|Kalestratos]] during a diplomatic mission in [[place-velysara|Velisara]], where he immediately recognized a kindred spirit in the young mage. Eutalash was drawn to Kalestratos’s fiery ambition and saw in him Ústaron’s power at work—a man capable of wielding fire to shape the future. Eager to expand his own influence and advance the Black Flame’s reach, Eutalash offered his services as a diplomat and political advisor, knowing that Kalestratos’s rise would serve both their ambitions and the faith.
 
@@ -508,7 +508,7 @@ Comeliness
 : His refined appearance and charming demeanor make him attractive, with a charisma that aids in his diplomatic endeavors.
 
 Aura
-: His aura reflects his strong connection to the metaphysical.
+: He has a strong aura.
 
 Will
 : Eutalash has a strong will, using his mental and emotional strength to remain composed under pressure and handle difficult political situations.

@@ -23,7 +23,7 @@ Gadju-Mulu Selat is the land of [[affiliation-selatgadjuml|the Selat of Gadju-Mu
 
 ## Character
 
-The marsh gives the selat its two specialties. Flax grows on the wet ground and goes to the linen the valley is known for, and waterfowl nest in the reed-beds and fall to the fowlers who know the channels. The rest of the selat is ordinary [[lore-khelathiclt|Khelathi]] country: villages and estate-towns of a few hundred to a few thousand people, clustered on the cultivable ground and the temple estates. The farmers owe a share of the harvest and labor on the canals, and the scribes among them are the one reliable ladder out of the fields. The grain goes to the granaries, and the temples and the crown take their share of everything else.
+The marsh gives the selat its two specialties. Flax grows on the wet ground and goes to the linen the valley is known for, and waterfowl nest in the reed-beds and fall to the fowlers who know the channels. The drier ground is ordinary [[lore-khelathiclt|Khelathi]] country, where the farmers owe a share of the harvest and labor on the canals, the grain goes to the granaries, and the temples and the crown take their share of everything else.
 
 Its patron is [[lore-thubaidty|Thuba'i]], the god of plenty, and a wet, abundant selat suits him.
 
@@ -43,7 +43,7 @@ The flood-basin of Gadju-Mulu is marsh in a good year, and this year it is half 
 : a market town on the dry rim of Gadju-Mulu Selat
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand people each, clustered on the cultivable ground and the temple estates.
+: the flax-and-fowling villages of the reed-beds and the grain villages and estate-towns of the drier ground, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

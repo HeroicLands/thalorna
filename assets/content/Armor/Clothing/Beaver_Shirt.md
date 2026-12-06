@@ -21,4 +21,4 @@ sohl:
     perceptionPenaltyBase: 0
 ---
 
-A Beaver Shirt, made from dense beaver fur, offers exceptional warmth and a touch of luxury. Perfect for cold climates, it combines function and status, providing both comfort and elegance.
+The Beaver Shirt is a shirt of dense beaver fur that covers the shoulders, the upper arms, the chest and the belly. It is warm enough for cold climates, and its cost makes it a garment of the well-off.

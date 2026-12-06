@@ -73,8 +73,7 @@ defending. Nobody up there distinguishes, and after two thousand years there is 
 
 What is not in doubt is which half the **ferocity** came from. The Pelwar who stayed to be conquered were
 not the ones who broke armies in the forest. The Varokh are, and they got the temperament from the people
-who conquered their other ancestors—which is the sort of observation an outsider makes once, in a
-Varokh hall, and does not make twice.
+who conquered their other ancestors.
 
 It also explains a thing that puzzles Aureldian scholars: how the Varokh can be simultaneously descended from the people
 who **drove [[lore-pelwarmigr|the Pelwar Migration]]**—the great displacement that scattered Pelwar peoples across half a
@@ -87,7 +86,7 @@ Vristwald holds about **500,000** people, spread thinly across some eighty-five 
 six souls to the square mile, averaged out, which is a figure that means nothing until you stand in the
 forest and understand that the average is a lie in both directions.
 
-The taiga is sparsely inhabited by hunters, fishers and trappers; most people live in mixed-forest clearings and along river courses. The river landings and the [[place-thornwald|Velanthian reach]] draw more people than the deep interior. These patterns cross the five frontier reaches rather than defining village governments of their own.
+The taiga is sparsely inhabited by hunters, fishers and trappers; most people live in mixed-forest clearings and along river courses. The river landings and the [[place-thornwald|Velanthian reach]] draw more people than the deep interior. These patterns run across all five frontier reaches, and none of the reaches is a government.
 
 That is a **small** people by any standard an Aureldian would apply—a fraction of what the
 Nordlands carry, and a rounding error beside the grain kingdoms of the west. The
@@ -122,7 +121,7 @@ growing. Above 500, the three elders could no longer govern directly; someone wo
 someone between them and the people. The Varokh refuse that hierarchy. Instead the village splits, and
 a daughter village of its own kin takes ground the parent once used. That division often gives the two
 villages their first feud. Waldburg, with 800 people at its river crossing, is the
-conspicuous exception whose strained triad must be understood on its own terms. The repeated split,
+conspicuous exception, and its size strains its triad. The repeated split,
 rather than growth into towns, makes Vristwald a country of many villages and no urban center.
 
 This is the plainest statement of what the Varokh are. A people with no urban places has no seat of
@@ -216,12 +215,12 @@ The shape of the trade follows from having no cities. The Varokh are not a plant
 not be: a village keeps a few captives to work and to marry into, and everything else goes **down the
 river**. Vristwald is a **conduit** rather than a destination—people taken on the Velanthian frontier or
 off a raided coast, moved by water, and sold on to Nordmen buyers, to eastern traders working up from the
-Khazrin margins, and through enough intermediaries that the eventual purchaser is
-seldom aware of where the goods entered the system.
+Khazrin margins, and through enough intermediaries that the eventual purchaser
+seldom knows where the goods entered the trade.
 
 The Aureldian kingdoms deplore this and buy the furs, which travel the same rivers in the same boats.
 
-There is an irony in it that nobody in Vristwald has ever been in a position to appreciate. The Varokh
+The trade has an irony in it. The Varokh
 exist because the Varkhad conquered the Pelwar and drove the survivors west, south and east in the
 Migration. Two thousand years on, their descendants make a living moving displaced people down the same
 rivers.
@@ -258,8 +257,7 @@ It produces a country whose two halves know entirely different worlds.
 **A foreigner trading in Vristwald deals with women, exclusively.** They run the landings, set the prices,
 keep the reckonings and conduct the negotiation, and they are extremely good at it—a Varokh trader has
 been down the rivers, knows what furs fetch in three markets, and speaks enough of two or three
-languages to know when she is being lied to in them. Aureldian merchants who arrive expecting to talk to
-a chief make the mistake once.
+languages to know when she is being lied to in them.
 
 **A foreigner fighting in Vristwald fights men**, who are the most dangerous people in the north and have
 in most cases never left the forest, never met a foreigner they were not killing, and have no idea what
@@ -268,8 +266,7 @@ anything is worth.
 So the people who understand the outside world are the ones who never fight it, and the people who fight
 it understand nothing about it.
 
-Where power actually sits is a question Vristwald has never had to answer out loud, and an outsider
-counting it up gets an uncomfortable result. The men hold **war**—the standing, the ground, and the
+Where power actually sits is a question Vristwald has never had to answer out loud. The men hold **war**—the standing, the ground, and the
 reputation the whole culture is organized around. The women hold the furs, the boats, the trade, the
 languages, the stores, the household, the labor force and every relationship the country has with
 anywhere else.
@@ -301,7 +298,7 @@ outlasted every enemy it ever had without ever once threatening to conquer one.
 
 Each Varokh village has its own triad of elders and its own war-band. Villages distrust and often fight one another. When imminent danger demands several villages' strength, their elders can agree on a joint response and raise a common War Chief; both the agreement and his wider command end with that response. This brief unity has broken more than one Vilérian legion without leaving a government behind it.
 
-Varokh culture prizes personal courage, loyalty to one's war-band, and a deep reverence for the forest and its spirits. Their oral traditions are rich with tales of giant-slayers, spirit-walkers, and great heroes whose deeds echo through the ages. Craftwork—particularly woodcarving, leatherwork, and ironsmithing—is highly valued, and Varokh weapons, while less refined than Vilérian steel, are sturdy and effective.
+Varokh culture prizes personal courage, loyalty to one's war-band, and a deep reverence for the forest and its spirits. Their oral traditions are rich with tales of giant-slayers, spirit-walkers, and great heroes. Craftwork—particularly woodcarving, leatherwork, and ironsmithing—is highly valued, and Varokh weapons, while less refined than Vilérian steel, are sturdy and effective.
 
 Settlements range from small forest homesteads to hilltop fortresses surrounded by timber palisades. The Varokh practice a mix of agriculture and hunting, with the forest providing much of their sustenance.
 
@@ -313,7 +310,7 @@ The village's rites are its own, even when a visitor or a household member bring
 
 ## Magic
 
-Legends tell of giants who once roamed these lands, and of great heroes whose spirits still protect the people. The deep forests are said to harbor ancient powers—fae creatures, elemental spirits, and the lingering echoes of whatever civilization left the crumbling ruins that dot the landscape. The Varokh's magical traditions are rooted in nature: herbalism, divination through natural signs, and communion with forest spirits.
+Legends tell of giants who once roamed these lands, and of great heroes whose spirits still protect the people. The deep forests are said to harbor ancient powers—fae creatures, elemental spirits, and what remains of whatever civilization left the crumbling ruins that dot the landscape. The Varokh's magical traditions are rooted in nature: herbalism, divination through natural signs, and communion with forest spirits.
 
 The [[affiliation-ordoarcanis|Thordimalon]] considers Vristwald a lawless frontier and has made periodic attempts to extend its authority here, always with limited success. The Varokh view the Arcane Order as just another face of Vilérian imperial overreach.
 

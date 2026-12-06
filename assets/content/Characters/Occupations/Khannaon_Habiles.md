@@ -397,13 +397,13 @@ sohl:
 
 # Appearance {#appearance}
 
-Khánnaon Habiles is a 53-year-old man who stands 6'0" tall and is of moderate build. He has a square face with defined cheekbones, a lined forehead, and a square jaw that leads to a firm chin. His almond-shaped blue eyes sit beneath heavy brows, lending him a measured gaze. A strong nose and expressive lips complete his features. He has olive-tanned skin with a smooth complexion. His brown hair is falling in loose waves.
+Khánnaon Habiles is a 52-year-old man who stands 6'0" tall and is of moderate build. He has a square face with defined cheekbones, a lined forehead, and a square jaw that leads to a firm chin. His almond-shaped blue eyes sit beneath heavy brows, lending him a measured gaze. A strong nose and expressive lips complete his features. He has olive-tanned skin with a smooth complexion. His brown hair is falling in loose waves.
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Khánnaon Habiles came into the world of the timberwright through a combination of circumstance and aptitude.
+Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Khánnaon Habiles has cut and joined timber for more than three decades and works it the way he was taught.
 
-Khánnaon has been a timberwright for over three decades, providing wood for countless homes, bridges, and ships. Known for his storytelling as much as his woodwork, he often mentors younger timberwrights. Though age has slowed him down, his experience allows him to complete difficult tasks that others avoid. Khánnaon is stubborn about using traditional techniques and has little patience for newfangled methods.
+His beams go into houses, bridges and ships. Known for his storytelling as much as his woodwork, he mentors younger timberwrights. Age has slowed him, but his experience lets him finish difficult work that others avoid. Khánnaon is stubborn about using traditional techniques and has little patience for newfangled methods.
 
 ## Psyche
 
@@ -413,7 +413,7 @@ Resistant to change, slower due to age.
 
 ### Motivation
 
-Khánnaon is driven by the desire to master his craft and secure a stable future. The uncertainties of life in timberwright work keep him vigilant and adaptable.
+When a patron wants beams sooner than seasoned wood allows, Khánnaon's first answer is no. He works timber the way he was taught so that it lasts, and he spends what time age leaves him teaching those methods to the younger timberwrights, even the ones who call them outdated.
 
 ### Strengths
 
@@ -423,13 +423,11 @@ Vast experience, skilled in traditional techniques, good teacher.
 
 Khánnaon is affiliated with the timberwrights' guild.
 
-As a Helionite timberwright, Khánnaon occupies a recognized social niche within Helionis society.
-
 ## Companions
 
 ### Patrons
 
-Khánnaon's primary patrons are builders and craftsmen who value his expertise. This relationship provides both opportunity and obligation.
+Khánnaon's primary patrons are builders and craftsmen who bring him the difficult work others avoid, and they want it faster than seasoned wood and his own pace allow.
 
 ### Enemies
 

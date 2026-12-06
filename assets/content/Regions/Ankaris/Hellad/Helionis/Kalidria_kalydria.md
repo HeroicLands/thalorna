@@ -28,23 +28,12 @@ data:
       - level: 4
         title: Citizen
         description: "Of the citizen body by descent, voting in the assembly and serving in the militia; the patron families stand among the citizens. A citizen is not yet a member of the council."
-      - level: 5
-        title: Councilor
-        description: "Chosen by lot to the council that prepares the assembly's business, for one year and never twice."
-      - level: 6
-        title: Magistrate
-        description: "Elected or allotted to an office of the city-state, its markets, its walls, its treasury, its courts, and audited at the end of the year."
-      - level: 7
-        title: Strátimor
-        description: "Elected to command the city-state's forces, the one office the citizens elect rather than allot, and re-elect without limit."
-      - level: 8
-        title: Arsir
-        description: "Presiding magistrate of the year, who gives it his name and hands it back, while the assembly remains sovereign throughout."
     offices:
-      Arsir: "Presiding magistrate for the year, who gives the year his name."
-      Patron: "Head of a patron family who pays for a production, a temple or a festival; the families hold power in Kalidria by what they fund and compete to fund the most lavish."
-      Councilor: "Member of the council chosen by lot to prepare the assembly's business, serving a single year."
-      Strátimor: "Elected commander of the forces of Kalidria by land and sea."
+      Arsir: "Held by a Citizen, for a year. Presiding magistrate, who gives the year his name and hands it back, while the assembly remains sovereign throughout."
+      Patron: "Held by a Citizen who heads a patron family. Pays for a production, a temple or a festival; the families hold power in Kalidria by what they fund and compete to fund the most lavish."
+      Councilor: "Held by a Citizen, chosen by lot for one year and never twice. Member of the council that prepares the assembly's business."
+      Magistrate: "Held by a Citizen, elected or allotted for a year. Officer of the city-state's markets, walls, treasury or courts, audited at the end of the year."
+      Strátimor: "Held by a Citizen, elected without limit of terms. Commander of the forces of Kalidria by land and sea, the one officer the citizens elect rather than allot."
   seat: kalydria2
   population: {actual: 180000}
   territorial_population: {actual: 180000}
@@ -144,7 +133,7 @@ Kalidria holds two of the twelve hinterland towns: [[place-jalimea|Jalimea]], wh
 
 ## Commerce and Currency {#commerce}
 
-Kalidria uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-script system through [[affiliation-danvar|the Danvar]] moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. [[affiliation-tolvan|The Tolvan]] still claims the city-states' taxes on paper, and the city-states do not pay them. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
+Kalidria uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-scrip system through [[affiliation-danvar|the Danvar]] moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. [[affiliation-tolvan|The Tolvan]] still claims the city-states' taxes on paper, and the city-states do not pay them. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
 
 ## History {#history}
 

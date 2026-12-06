@@ -12,11 +12,11 @@ Machiavellian refers to an individual’s tendency to manipulate, deceive, or ex
 
 ### Impulse
 
-The individual begins to increasingly manipulate situations or people to gain an advantage. They may use subtle deception, half-truths, or exploit others' weaknesses to achieve their objectives. While still maintaining a semblance of fairness or ethical boundaries, they prioritize self-interest over honesty, resulting in strained relationships as those around them begin to sense their manipulative behavior. **Example:** Lord Marcus starts to use covert manipulation to keep his rivals in check. He subtly undermines them by withholding information or spreading rumors, carefully maintaining plausible deniability. While his tactics give him an edge in politics, his allies begin to distrust him, sensing that his loyalty is conditional and his methods are underhanded.
+The individual begins to increasingly manipulate situations or people to gain an advantage. They may use subtle deception, half-truths, or exploit others' weaknesses to achieve their objectives. While still maintaining a semblance of fairness or ethical boundaries, they put self-interest before honesty, resulting in strained relationships as those around them begin to sense their manipulative behavior. **Example:** Lord Marcus starts to use covert manipulation to keep his rivals in check. He subtly undermines them by withholding information or spreading rumors, carefully maintaining plausible deniability. While his tactics give him an edge in politics, his allies begin to distrust him, sensing that his loyalty is conditional and his methods are underhanded.
 
 ### Disorder
 
-As Machiavellianism intensifies, the individual becomes deeply manipulative, deceitful, and morally unscrupulous. They prioritize power and personal gain above all else, using manipulation, coercion, and outright lies to maintain control. Others are viewed purely as pawns to be exploited or discarded. This extreme form of manipulation leads to widespread mistrust, alienation, and eventual isolation, as their constant scheming damages relationships and invites retaliation.
+As Machiavellianism intensifies, the individual becomes deeply manipulative, deceitful, and morally unscrupulous. They put power and personal gain above all else, using manipulation, coercion, and outright lies to maintain control. Others are viewed purely as pawns to be exploited or discarded. This extreme form of manipulation leads to widespread mistrust, alienation, and eventual isolation, as their constant scheming damages relationships and invites retaliation.
 
 ### Physical Symptoms
 

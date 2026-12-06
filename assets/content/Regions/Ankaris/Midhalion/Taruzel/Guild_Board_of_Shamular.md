@@ -30,17 +30,11 @@ data:
         title: Licensed House
         description: >-
           Head of a house holding one of the town's licenses to sell attar, perfume, honey or freight, and with it a vote for the board.
-      - level: 4
-        title: Member of the Board
-        description: >-
-          Sits on the Guild Board for one of the town's trades, elected by the licensed houses of that trade.
-      - level: 5
-        title: First of the Board
-        description: >-
-          Presides over the board for his term and holds the town's seal while he does.
     offices:
       First of the Board: >-
-        Held by a Member of the Board, elected by the board for a term of four years. Presides over the board and holds the town's seal.
+        Held by a Licensed House who sits as a Member of the Board, elected by the board for a term of four years. Presides over the board and holds the town's seal.
+      Member of the Board: >-
+        Held by a Licensed House, elected by the licensed houses of one of the town's trades. Sits on the Guild Board for that trade.
       Warden of the Seals: >-
         Held by a Freeman named by the board. Keeps an impression of every still-house seal on Milazun and compares any seal brought to the guild hall against it.
       Harbormaster: >-

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: helioniteclt
   homes: [thyrenae2]
-  affiliations: {thyrenae: {rank: 8, office: [Arsir, Councilor]}}
+  affiliations: {thyrenae: {rank: 4, office: [Arsir, Councilor]}}
   socialTies: {being-thblsyssrs: rival, being-nmdrsafrs: friend, affiliation-ordoarcanis: rival}
   gender: male
   species: humanflk
@@ -22,12 +22,7 @@ data:
   height: 5' 6"
   weight: 145 lbs
   frame: light
-  appearance:
-    eye_color: brown
-    hair_color: white
-    skin_color: olive
-    complexion: [wrinkled]
-    extra_features: [spectacles on a cord]
+  appearance: {eye_color: brown, hair_color: white, skin_color: olive, complexion: [wrinkled]}
   packFolder: helladhelionis
 ---
 

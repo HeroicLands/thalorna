@@ -43,7 +43,6 @@ data:
     nose: hooked
     brow: arched
     mouth: thin
-    extra_features: [a squint from years of reading worn marks by lamplight]
   packFolder: kalihara
 ---
 

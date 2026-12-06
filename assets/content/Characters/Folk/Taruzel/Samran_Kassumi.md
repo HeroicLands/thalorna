@@ -12,7 +12,7 @@ data:
   occupation: First of the Council
   culture: taruzelianclt
   homes: [qudumel2]
-  affiliations: {qudumel: {rank: 5, office: First of the Council}}
+  affiliations: {qudumel: {rank: 3, office: [Councilor, First of the Council]}}
   gender: male
   species: humanflk
   born: "672.086"

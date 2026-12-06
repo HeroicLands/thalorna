@@ -407,13 +407,13 @@ Kaldrén Gútharen is a 37-year-old man who stands 6'1" tall and is of medium bu
 
 Born in [[place-ardalis|Ardalis]] to a family of [[lore-tarvenanclt|Tarvenan]] heritage, Kaldrén Gútharen is a miner.
 
-Kaldrén is unfree: he is bound to the king's land at the iron hill of [[place-ardalis|Ardalis]], owing the crown labor and a share of what he digs, and he cannot leave it without the Warden of the Iron's leave. The work taught him to endure harsh conditions. He keeps a rebellious spirit and has left the land without leave several times. Each attempt has only brought harsher treatment, but he refuses to give up on the idea of freedom.
+Kaldrén is unfree: he is bound to the king's land at the iron hill of [[place-ardalis|Ardalis]], owing the crown labor and a share of what he digs, and he cannot leave it without the Warden of the Iron's leave. The galleries have taught him to endure almost anything and have not taught him to accept it. He has left the land without leave several times, each time he has been brought back to harsher treatment, and he has not given up on being free.
 
 ## Psyche
 
 ### Personality
 
-Reckless, often punished for leaving the land without leave.
+Kaldrén is reckless and defiant, and the overseers have punished him again and again for leaving the land without leave.
 
 ### Motivation
 
@@ -421,21 +421,21 @@ Kaldrén wants the Warden's leave to go and a freeman's standing, and until he h
 
 ### Strengths
 
-Determined, physically strong, skilled in mining and hard labor.
+He is determined and strong, and skilled at mining and hard labor.
 
 ## Social
 
-Kaldrén is affiliated with none; he cannot leave the king's land to join any group.
+Kaldrén belongs to nothing; he cannot leave the king's land to join any group.
 
 ## Companions
 
 ### Patrons
 
-Kaldrén's primary patron is none; he is treated as expendable by the Warden's overseers.
+Kaldrén has no patron; the Warden's overseers treat him as expendable.
 
 ### Enemies
 
-Overseers who resent his rebellious nature.
+The Warden's overseers, who resent his defiance.
 
 ## Plot Hooks
 

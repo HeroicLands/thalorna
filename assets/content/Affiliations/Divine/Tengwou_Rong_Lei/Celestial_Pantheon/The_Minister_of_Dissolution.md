@@ -3,7 +3,7 @@ shortcode: nuowo
 name: {full: The Minister of Dissolution, en: [The Bureau of Returns], tant: [Nwowo, Nwo Sei]}
 type: affiliation
 subType: faithtradition
-description: "Dissolution."
+description: "The Bureau of Returns in the Celestial Order, which breaks down what has finished being one thing and returns its parts for reuse."
 tags: [pantheon]
 data:
   banner: faithbnr
@@ -78,15 +78,9 @@ Domain
 Parent
 : [[affiliation-tengwouronglei|Tengwou Rong Lei]]
 
-In Nwowo's teaching, Nwo Sei is the reclamation office. What has finished being one thing is broken down here and
-returned as material for something else, which is why it works so closely with the
-[[affiliation-neitsai|Neitsai]] bureau, the Bureau of Creation, and quarrels so persistently with
-[[affiliation-fawo|Fawo]], the Bureau of Allocation—one wants resources distributed, the other wants them
-back.
+When a tree rots, a body decays or a dynasty falls, the pieces go to Nwo Sei, the reclamation office of the celestial administration. Nwowo's bureau breaks down what has finished being one thing and returns its parts to their elemental categories as material for something else. Where [[affiliation-genhen|Genhwen]]'s Bureau of Unraveling conducts controlled dissolution, this bureau handles what the dissolution leaves. It works closely with [[affiliation-neitsai|Neitsai]]'s Bureau of Creation, to which its Zhawo feed the recycled material, and quarrels persistently with [[affiliation-fawo|Fawo]]'s Bureau of Allocation: one wants resources distributed and the other wants them back. It also claims burned wood as returned matter, a claim [[affiliation-zhenho|Zhinho]] and [[affiliation-rinhodaoweng|Rinho Dauweng]] both dispute.
 
-Mortals rarely petition it directly and are wary when they must. A request to Nwo Sei is a request
-that something be ended, and the bureau is scrupulous about establishing that the petitioner
-understands what they have asked for.
+Mortals rarely petition it directly and are wary when they must. A request to Nwo Sei is a request that something be ended, and the bureau makes sure the petitioner understands what has been asked for.
 
 ### Lesser Spirits
 

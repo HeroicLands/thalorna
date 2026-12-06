@@ -33,9 +33,7 @@ data:
     nose: broad
     brow: straight
     mouth: full
-    extra_features:
-      - a long reef scar down one calf
-      - and a new tally-cord at her belt beside an old one she has not thrown away
+    extra_features: [a long reef scar down one calf]
   packFolder: kalihara
 ---
 

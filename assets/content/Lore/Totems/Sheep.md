@@ -20,13 +20,13 @@ Physical
 : Soft appearance; docile body language.
 
 Behavioral
-: Extremely social, follows group dynamics, generally docile.
+: Extremely social, goes where the group goes, generally docile.
 
 Positive
 : Cooperative, social, and mild-mannered.
 
 Negative
-: Overly dependent on group dynamics, lacking in individual initiative.
+: Overly dependent on the group, lacking in individual initiative.
 
 Minor Trait ([[thalorna-note-trauma-agree|Agreeable]])
 : Goes along easily with the group, finding comfort in consensus and preferring to follow a trusted leader rather than strike out alone.

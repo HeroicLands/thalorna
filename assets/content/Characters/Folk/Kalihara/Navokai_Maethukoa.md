@@ -33,7 +33,6 @@ data:
     nose: broad
     brow: bushy
     mouth: wide
-    extra_features: [a hat of woven leaf that he never removes in the hall]
   packFolder: kalihara
 ---
 

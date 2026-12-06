@@ -26,7 +26,6 @@ data:
     skin_color: tawny
     complexion: [clear]
     hair_style: long
-    extra_features: ["A thin braid of silver wire wound into her hair"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}
@@ -397,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Taravel is a middle-sized woman of 43, 5' 6", with tawny skin, dark brown hair and amber eyes. She wears a traveling coat of mountain wool and carries the envoy's seal in a sealed tin against the weather.
+Taravel is a middle-sized woman of 43, 5' 6", with tawny skin, dark brown hair and amber eyes. She wears a traveling coat of mountain wool and carries the envoy's seal in a sealed tin against the weather. A thin braid of silver wire is wound into her hair.
 
 # Dossier {#dossier}
 

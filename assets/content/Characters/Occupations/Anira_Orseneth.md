@@ -393,15 +393,15 @@ sohl:
 
 # Dossier {#dossier}
 
-Born in [[place-thorgila|Thórgila]] to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage, Ánira Órseneth is a musician (lute).
+Ánira Órseneth is a lute player of [[place-thorgila|Thórgila]], born there to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage.
 
-Ánira grew up poor in the lanes of the town and found solace in music. She learned to play the lute from a traveling bard, and now performs in the inns and at the fairs of the Thórgila valleys. Her music is known for its warmth and beauty, and she has a talent for improvising melodies that suit the mood of the crowd. While popular among common folk, she aspires to perform for nobility.
+Ánira grew up poor in the lanes of the town, learned the lute from a traveling bard, and plays in the inns and at the fairs of the Thórgila valleys. Her playing is warm, and she makes up melodies on the spot to suit the mood of a crowd. The common folk love her, and she wants to play for lords.
 
 ## Psyche
 
 ### Personality
 
-Inexperienced with courtly etiquette, struggles with composing original music.
+Ánira is warm and quick in front of a crowd. She knows nothing of the manners of a lord's hall, and she can improvise all night and still struggles to compose a piece of her own.
 
 ### Motivation
 
@@ -409,7 +409,7 @@ Inexperienced with courtly etiquette, struggles with composing original music.
 
 ### Strengths
 
-Talented musician, quick improviser, charming stage presence.
+She is a fine player and a quick improviser, and a room takes to her.
 
 ## Social
 
@@ -419,11 +419,11 @@ Talented musician, quick improviser, charming stage presence.
 
 ### Patrons
 
-Ánira's primary patrons are tavern owners and common folk who enjoy her music.
+Ánira's patrons are the innkeepers who hire her and the common folk who pay to hear her.
 
 ### Enemies
 
-Jealous musicians who see her as competition.
+Other musicians of the valleys, who see her taking their evenings.
 
 ## Plot Hooks
 

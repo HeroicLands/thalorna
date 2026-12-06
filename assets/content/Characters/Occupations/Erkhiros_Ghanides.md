@@ -394,13 +394,13 @@ sohl:
 
 # Appearance {#appearance}
 
-Érkhiros Ghanides is a 51-year-old man who stands 5'11" tall and is of moderate build. He has a diamond face with prominent cheekbones, a high forehead, and a sharp jaw that leads to a prominent chin. His almond-shaped amber eyes sit beneath prominent brows, lending him a measured gaze. A prominent nose and curved lips complete his features. He has olive skin weathered by thirty years on the trade roads. His white hair is tied in a low tail. A notable feature is crow's feet at the corners of sharp eyes.
+Érkhiros Ghanides is a 50-year-old man who stands 5'11" tall and is of moderate build. He has a diamond face with prominent cheekbones, a high forehead, and a sharp jaw that leads to a prominent chin. His almond-shaped amber eyes sit beneath prominent brows, lending him a measured gaze. A prominent nose and curved lips complete his features. He has olive skin weathered by thirty years on the trade roads. His white hair is tied in a low tail. A notable feature is crow's feet at the corners of sharp eyes.
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Érkhiros Ghanides came into the world of the teamster through a combination of circumstance and aptitude.
+Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Érkhiros Ghanides has driven wagons on the trade roads for more than thirty years, and the merchants who hire him trust him to bring a load in whole.
 
-Érkhiros has been a teamster for over thirty years, traveling countless miles and weathering many storms. He is a familiar face on the trade routes and is often sought after for advice by younger teamsters. Known for his easygoing nature, he enjoys the freedom of the open road, but age is starting to catch up with him.
+He is a familiar face on the trade routes, and younger teamsters come to him for advice. He is easygoing and enjoys the freedom of the open road, but age is catching up with him.
 
 ## Psyche
 
@@ -410,7 +410,7 @@ Slower than he used to be, sometimes struggles with long days on the road.
 
 ### Motivation
 
-Érkhiros is driven by the desire to master his craft and secure a stable future. The uncertainties of life in teamster work keep him vigilant and adaptable.
+Érkhiros drives every load himself while the merchants still ask for him by name, and he counts each crate onto the wagon and off it again. His good name is what the merchants pay for, so a slow day on the road worries him less than a crate he cannot account for.
 
 ### Strengths
 
@@ -420,13 +420,11 @@ Experienced navigator, skilled in repairs, good with people.
 
 Érkhiros is affiliated with the teamsters' guild.
 
-As a Helionite teamster, Érkhiros occupies a recognized social niche within Helionis society.
-
 ## Companions
 
 ### Patrons
 
-Érkhiros's primary patrons are regular merchants who have trusted him for years. This relationship provides both opportunity and obligation.
+Érkhiros's primary patrons are regular merchants who have trusted him for years. They hire him on his name, so a late wagon or a crate he cannot explain costs him their custom as well as the fee.
 
 ### Enemies
 

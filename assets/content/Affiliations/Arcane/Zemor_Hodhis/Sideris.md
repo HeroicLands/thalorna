@@ -3,6 +3,7 @@ shortcode: sideris
 name: {full: Sideris, helo: [Rhezin Sideris], vyl: [Zulen Sideris]}
 type: affiliation
 subType: arcanetradition
+description: "The current of metal in the Zemor Hodhis—craft, binding, warding and enchantment—and the Fellowship of Metal, which holds the College of Enchantment and anchors the Thordimalon's conservatives."
 tags: [zemor-hodhis]
 data:
   icon: sideris
@@ -65,23 +66,23 @@ sohl: {system: {commonSkills: []}}
 #   school: metal
 ---
 
-Rhezin **Sideris** is the current of craft, precision, binding, and the material world made orderly. It occupies the lower-right vertex of the [[affiliation-zemorhodhis|Thizaron]], directly opposite Rhezin [[affiliation-zefaris|Zefaris]]. Where Air dissolves and obscures, Metal defines and clarifies. Where Air deals in the intangible, Metal deals in the unyielding. Sideris is the school of the artificer, the ward-maker, the enchanter, and the lawgiver—the mage who believes that the world has a structure and that magic's highest purpose is to discover, reinforce, and perfect it.
+Rhezin **Sideris** is the current of craft, precision, binding, and the material world made orderly. It occupies the lower-left vertex of the [[affiliation-zemorhodhis|Thizaron]], directly opposite Rhezin [[affiliation-zefaris|Zefaris]]. Where Air dissolves and obscures, Metal defines and clarifies. Where Air deals in the intangible, Metal deals in the unyielding. Sideris is the school of the artificer, the ward-maker, the enchanter, and the lawgiver—the mage who believes that the world has a structure and that magic's highest purpose is to discover, reinforce, and perfect it.
 
 ## Philosophy
 
-The Sideris mage perceives reality as a system of structures—patterns, laws, boundaries, and hierarchies that exist whether or not anyone chooses to acknowledge them. Matter has crystalline order. Forces obey consistent rules. Even the arcane itself, for all its strangeness, follows principles that can be codified, tested, and relied upon. To a Metal mage, the task of the arcanist is not to impose order on a chaotic world but to _discover_ the order that is already there and learn to work with it—or, where the world's natural order is insufficient, to extend it through craft.
+For a Sideris mage, reality is a system of structures—patterns, laws, boundaries, and hierarchies that exist whether or not anyone chooses to acknowledge them. Matter has crystalline order. Forces obey consistent rules. Even the arcane itself, for all its strangeness, follows principles that can be codified, tested, and relied upon. To a Metal mage, the arcanist's task is to _discover_ the order already in the world and learn to work with it—or, where the world's natural order is insufficient, to extend it through craft.
 
-This philosophy produces practitioners who are meticulous, disciplined, and sometimes insufferably precise. A Sideris mage does not gesture vaguely at arcane forces and hope for the best; they construct their magic with the care of an engineer building a bridge, accounting for every stress, every load, every point of potential failure. Their spells are architectures, their enchantments are mechanisms, and their wards are fortifications built in the fabric of reality itself.
+Sideris mages are meticulous, disciplined, and sometimes insufferably precise. They construct their magic with the care of an engineer building a bridge, accounting for every stress, every load, every point of potential failure. Their spells are architectures, their enchantments are mechanisms, and their wards are fortifications built in the fabric of reality itself.
 
 The school's signature domains reflect this character. Binding is the quintessential Sideris art—the creation of magical constraints that hold things in place, whether the thing being bound is an entity, a force, a person, or a door. Warding is binding's defensive cousin: structures of arcane force that protect, contain, or exclude. Enchantment is the art of imbuing objects with lasting magical properties—the creation of artifacts, weapons, and tools that carry the mage's craft forward long after the spell is cast. And the study of arcane law—the attempt to codify the rules by which magic itself operates—is perhaps the most characteristically Sideris pursuit of all.
 
-The deeper principle of Sideris is _the power of form_. A sword is steel given purpose by its shape. A ward is force given purpose by its structure. A law is human behavior given purpose by its framework. The Metal mage understands that raw power is nothing without the form that gives it direction—and that the most enduring works of magic are not the most powerful but the most precisely crafted.
+Beneath its crafts, Sideris teaches _the power of form_. A sword is steel given purpose by its shape. A ward is force given purpose by its structure. A law is human behavior given purpose by its framework. The Metal mage understands that raw power is nothing without the form that gives it direction—and that the most enduring works of magic are the most precisely crafted.
 
 ## The Opposition: Zefaris
 
 Rhezin Sideris stands directly opposite Rhezin Zefaris on the Thizaron (the Seal), and their opposition cuts to the bone of how each school understands reality. Metal insists that the world has structure—real, discoverable, and reliable. Air insists that apparent structure is a projection of the observer's mind—useful perhaps, but not fundamental. A Sideris mage attempting Air magic finds the experience disorienting: the magic _refuses to hold still_. It shifts, it blurs, it slides out of the precise categories the Metal mage needs in order to work. It is like trying to build with fog.
 
-The rivalry between the two Zulethalar (fellowships) is cold rather than hot—a disagreement between the meticulous and the mercurial. Sideris practitioners view Air mages as slippery, unreliable, and fundamentally unserious: if nothing is fixed and everything is mutable, what is the point of building anything? Zefaris practitioners view Metal mages as brittle, dogmatic, and so enamored of their own categories that they mistake the cage for the bird. The two rarely come into open conflict—their interests diverge too sharply for direct competition—but when a Sideris _marendos_ (master) and a Zefaris _marendos_ find themselves on opposite sides of a debate, the argument often becomes a proxy war for a much deeper philosophical disagreement that neither side can win.
+The rivalry between the two Zulethalar (fellowships) is cold rather than hot—a disagreement between the meticulous and the mercurial. Sideris practitioners view Air mages as slippery, unreliable, and fundamentally unserious: if nothing is fixed and everything is mutable, what is the point of building anything? Zefaris practitioners view Metal mages as brittle, dogmatic, and so enamored of their own categories that they mistake the cage for the bird. The two rarely come into open conflict—their interests diverge too sharply for direct competition—but when they meet in debate, the argument turns on a philosophical disagreement that neither side can win.
 
 ## Adjacencies
 
@@ -95,9 +96,9 @@ The sympathy with Neumenos is more unexpected, but it runs deep. Both schools de
 
 The **Zulen Sideris**—the Fellowship of Metal—is precise, disciplined, and deeply invested in [The College of Enchantment]{.name data-type="affiliation"} ([[affiliation-ordoarcanis|Thordimalon]]), which it dominates, though not without competition from other schools. Its members tend toward institutional loyalty and organizational thinking—Sideris mages believe in systems, and the Order is, at its best, a very good system.
 
-The fellowship's internal culture prizes rigor and craftsmanship. A Sideris mage's reputation rests on the quality of their work—the durability of their wards, the elegance of their enchantments, the precision of their bindings. Sloppy work is the fellowship's cardinal sin, and a Metal mage whose enchantment fails under stress faces a harder judgment from their own Zulen (fellowship) than from any external critic.
+The fellowship's internal culture prizes rigor and craftsmanship. A Sideris mage's reputation rests on the quality of their work—the durability of their wards, the elegance of their enchantments, the precision of their bindings. Sloppy work is the fellowship's cardinal sin, and a Metal mage whose enchantment fails under stress faces a harder judgment from their own fellowship than from any external critic.
 
-Politically, the Zulen Sideris tends toward conservatism—it defends existing structures, supports established hierarchies, and resists institutional change unless the change can be shown to improve the system's overall coherence. This makes the fellowship a reliable anchor for the Order's leadership but also a frequent obstacle for reformers. When other Zulethalar push for change, it is often Sideris that insists on procedure, precedent, and proper process. The fellowship's critics call this obstruction; its members call it responsible governance.
+Politically, the Zulen Sideris tends toward conservatism—it defends existing structures, supports established hierarchies, and resists institutional change unless the change can be shown to improve the system's overall coherence. This makes the fellowship a reliable anchor for the Order's leadership but also a frequent obstacle for reformers. When other Zulethalar push for change, it is often Sideris that insists on procedure, precedent, and proper process. Its members count that insistence a duty of governance.
 
 ## See Also {#see-also}
 
@@ -112,6 +113,9 @@ Politically, the Zulen Sideris tends toward conservatism—it defends existing s
 
 [[affiliation-neumenos|Rhezin Neumenos]]
 : Adjacent _rhezin_ (binding)
+
+[[lore-zmrhdhsncnttns|Zemor Hodhis Incantations]]
+: The incantations of Sideris and the other _rheza_
 
 [[affiliation-ordoarcanis|Thordimalon]]
 : The institution that teaches and regulates Sideris magic

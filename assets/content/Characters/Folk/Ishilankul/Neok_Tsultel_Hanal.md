@@ -33,7 +33,7 @@ data:
     nose: broad
     brow: arched
     mouth: small
-    extra_features: [ink-stained fingers and a ledger bag of knotted cord]
+    extra_features: [ink-stained fingers]
   packFolder: kiichchikixilankul
 ---
 

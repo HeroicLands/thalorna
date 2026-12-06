@@ -17,9 +17,9 @@ data:
   gender: male
   species: humanflk
   born: unknown
-  height: 6'
+  height: 5' 10"
   weight: 168 lbs
-  frame: medium
+  frame: scant
   appearance:
     eye_color: dark_brown
     hair_color: black
@@ -369,7 +369,7 @@ Hvirnorv stands 5'10" with a gaunt, wasted frame that belies the terrible power 
 
 # Dossier {#dossier}
 
-Hvirnorv was once a powerful and malevolent human sorcerer dedicated to [[lore-nahilddty|Nahild]], feared across the lands for his mastery of dark magic. Obsessed with the secrets of death, he delved into forbidden rituals, sacrificing countless innocents in his quest for power. His cruelty knew no bounds, and his name became synonymous with terror. Hvirnorv's ultimate goal was to transcend mortality itself. His saga tells how Nahild offered him a chance to become one of her favored servants—a Nightwight, a [[being-tereb|tereb]] in the learned word—in return for his immortal soul. Hvirnorv eagerly accepted, embracing his new existence as an [[lore-undead|Undead]] (Helspawn) sorcerer with even greater powers.
+Hvirnorv was once a powerful and malevolent human sorcerer dedicated to [[lore-nahilddty|Nahild]], feared across the lands for his mastery of dark magic. Obsessed with the secrets of death, he practiced forbidden rituals, sacrificing countless innocents in his quest for power, and his name became a byword for terror. Above all, Hvirnorv wanted to escape mortality. His saga tells how Nahild offered him a chance to become one of her favored servants—a Nightwight, a [[being-tereb|tereb]] in the learned word—in return for his immortal soul. Hvirnorv eagerly accepted, embracing his new existence as an [[lore-undead|Undead]] (Helspawn) sorcerer with even greater powers.
 
 The most infamous saga of Hvirnorv the Deathmage recounts his assault on a grand temple of [[affiliation-eidgar|Eidgar]]. Nahild, desiring to undermine [[lore-eidgardty|Eidgar]]'s influence, tasked Hvirnorv with retrieving the Heart of Judgment, a relic said to discern and destroy evil. Hvirnorv created an army of [[lore-haugverdir|hrúmverdir]]—mindless Helspawn soldiers—and descended upon the temple under cover of night. The priests of Eidgar fought valiantly but were no match for Hvirnorv's necromantic powers. He confronted the High Priest, bound him in chains of shadow, desecrated the Heart of Judgment, and made the High Priest into the lowest of his hrúmverdir, leaving the temple in ruins.
 
@@ -377,15 +377,15 @@ The most infamous saga of Hvirnorv the Deathmage recounts his assault on a grand
 
 ### Personality
 
-Hvirnorv is cold, calculating, and utterly without remorse. He views living beings as raw materials and dead ones as tools, and this utilitarian cruelty extends to his own followers, whom he considers expendable. He is intellectually brilliant and takes pleasure in the elegance of a well-executed plan, though his definition of elegance includes acts of staggering cruelty. The one vestige of his former humanity is a fascination with beautiful objects—he collects art, jewelry, and fine craftsmanship, perhaps the last echo of the man he once was.
+Hvirnorv is cold, calculating, and utterly without remorse. He views living beings as raw materials and dead ones as tools, and this utilitarian cruelty extends to his own followers, whom he considers expendable. He is intellectually brilliant and takes pleasure in the elegance of a well-executed plan, though his definition of elegance includes acts of staggering cruelty. The one vestige of his former humanity is a fascination with beautiful objects—he collects art, jewelry, and fine craftsmanship.
 
 ### Motivation
 
-Hvirnorv seeks complete dominion over death itself, answering to no one—not even Nahild. His service to the goddess is a means to an end; he gathers power and knowledge with the ultimate goal of transcending even undeath and becoming something entirely new. He is driven by a bottomless hunger for power and the conviction that mortality was a prison he has escaped only partially.
+Hvirnorv seeks complete dominion over death itself, answering to no one—not even Nahild. His service to the goddess is a means to an end; he gathers power and knowledge in order to pass beyond undeath itself and become something entirely new. He is driven by a bottomless hunger for power and the conviction that mortality was a prison he has escaped only partially.
 
 ### Strengths
 
-Hvirnorv's necromantic powers are staggering: he can raise armies of the dead, bind spirits, drain life force, and project devastating shadow magic. As a Nightwight, he is immune to most physical attacks and conventional weapons. His intellect and centuries of accumulated knowledge make him a terrifyingly effective strategist. The Heart of Judgment, though corrupted, still retains some of its original power, which Hvirnorv has bent to his own purposes.
+Hvirnorv's necromantic powers are staggering: he can raise armies of the dead, bind spirits, drain life force, and project devastating shadow magic. As a Nightwight, he is immune to most physical attacks and conventional weapons. His intellect and centuries of accumulated knowledge make him a cold and dangerous strategist. The Heart of Judgment, though corrupted, still retains some of its original power, which Hvirnorv has bent to his own purposes.
 
 ## Social
 
@@ -403,15 +403,17 @@ Hvirnorv's necromantic powers are staggering: he can raise armies of the dead, b
 
 **The [[lore-flksenali|Senali]] of [[place-haulonna|Haulonna]]**—The Senali whose sanctuary was later devastated by [[being-hlskmylsvrtrnr|Hlusmil]] under Hvirnorv's indirect influence seek to eliminate all of Nahild's champions.
 
-[[being-vrldrvonhnd|Vraldorv One-Hand]]—The champion of Eidgar views Hvirnorv as his ultimate quarry and has sworn a personal oath to bring the necromancer to justice.
+[[being-vrldrvonhnd|Vraldorv One-Hand]]—The champion of Eidgar has made Hvirnorv his chief quarry and has sworn a personal oath to bring the necromancer to justice.
+
+[[being-brldsldsnsblsng|Brildselda Sun-Blessed]]—The healer of Frodvin, whose power threatens his Helspawn legions. Hvirnorv has marked her for destruction.
 
 ## Plot Hooks
 
 The Dark Resurrection
-: Hvirnorv is attempting to raise an ancient dragon from death to serve as his ultimate weapon. The ritual requires components scattered across the northern lands, and agents of Eidgar race to destroy them before Hvirnorv can collect them all.
+: Hvirnorv is attempting to raise an ancient dragon from death to serve as his weapon. The ritual requires components scattered across the northern lands, and agents of Eidgar race to destroy them before Hvirnorv can collect them all.
 
 The Heart of Judgment
 : The corrupted relic still contains a spark of its original divine power. A vision suggests that if it can be reclaimed and purified, it could be the key to destroying Hvirnorv permanently.
 
 Nightwight Civil War
-: Hvirnorv's ambition has drawn the suspicion of other Nightwight lords, who fear he plans to usurp Nahild's authority. A power struggle among the Helspawn could be exploited—or could make things far worse.
+: Hvirnorv's ambition has drawn the suspicion of other Nightwight lords, who fear he plans to usurp Nahild's authority. A power struggle among the Helspawn could be exploited, but if Hvirnorv wins it, the Council is wholly his.

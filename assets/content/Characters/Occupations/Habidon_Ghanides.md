@@ -377,39 +377,39 @@ Habidon Ghanides is a giant of a man—6'6" and 227 pounds of broad-shouldered, 
 
 # Dossier {#dossier}
 
-Habidon was born into [[place-helionis|Helionis]]'s maritime culture where the sea is as fundamental as breath. His family worked the docks: loading cargo, maintaining vessels, repairing rigging. He grew up watching combat-ready naval forces and was conscripted into the Helionite marine service at nineteen. The transition from dock labor to naval infantry was surprisingly natural; the work required the same problem-solving and physical competence, only with higher stakes.
+Habidon was born among [[place-helionis|Helionis]]'s seafaring people, to a family that worked the docks: loading cargo, keeping vessels and repairing rigging. He grew up watching the fleet's fighting crews and was conscripted into the Helionite marine service at nineteen. The change from dock labor to naval infantry came easily to him; the work asked the same strength and the same quick thinking, with more at stake.
 
-His eight years of marine service have made him entirely at home at sea. He has fought in boarding actions, defended merchant convoys against pirates, been involved in three major sea battles. He moves through the rigging of a ship with the same ease he walks on solid ground. His knuckles are scarred from boarding combat where his size and strength count for most.
+In eight years of service he has fought in boarding actions, defended merchant convoys against pirates and served in three major sea battles. He goes through a ship's rigging as easily as he walks a street, and in a boarding fight his size and strength count for most.
 
-At twenty-seven, he is the oldest marine in his current detachment, and he has developed a reputation as steady and reliable under the chaos of naval combat. He has been offered promotion to naval officer multiple times and has refused each time; he has no interest in the paperwork that comes with rank. He simply wants to keep doing the work he is good at for as long as his body permits.
+At twenty-seven he is the oldest marine in his detachment, known as steady under the confusion of a sea fight. He has been offered an officer's commission several times and has refused each time. He wants none of the paperwork that comes with rank, only the work he is good at, for as long as his body lasts.
 
 ## Psyche
 
 ### Personality
 
-Habidon is relaxed in his manner and hard to rattle. He is superstitious in the way maritime people are superstitious—he respects the sea's power and takes precautions, but without paranoia. He is sociable with his fellow marines and less comfortable in formal social settings. He has a bawdy sense of humor and an appreciation for crude practical jokes. Despite his size and martial capability, he is gentle with smaller people and patient with those learning naval skills.
+Habidon is easygoing and hard to rattle. He is superstitious as sailors are, respectful of the sea's power and careful with his precautions, but not fearful. He is good company among his fellow marines and awkward on formal occasions. He has a bawdy sense of humor and a weakness for crude practical jokes. For all his size and strength, he is gentle with smaller people and patient with anyone learning a sailor's skills.
 
 ### Motivation
 
-Habidon wants to remain part of the Helionite marine service until age or injury makes it impossible. He has no ambitions for fame and no interest in advancing beyond his current role. What drives him is the plain satisfaction of mastering a craft, of being very good at something that matters to his people. He also loves the sea itself, and treats it almost as a living thing to be respected and worked with.
+Habidon wants to stay in the Helionite marine service until age or injury puts him out of it. He wants neither fame nor promotion; he wants to be very good at work that matters to his people. He also loves the sea itself, and treats it almost as a living thing to be respected and worked with.
 
 ### Strengths
 
-He is a superb fighter aboard ship. He understands ship-handling and the supplying of a vessel better than many officers. His physical strength is extraordinary and particularly useful in boarding actions. He thinks clearly in the chaos of a fight.
+He is a superb fighter aboard ship, and he understands ship-handling and the provisioning of a vessel better than many officers. His great strength tells most in a boarding action, and he thinks clearly in the confusion of a fight.
 
 ## Social
 
-Habidon occupies an unusual social position within Helionis: respected for his skill but firmly of the docks. He is at home with dock workers and fellow marines but visibly uncomfortable among the merchant aristocracy that technically employs him.
+Habidon is respected in Helionis for his skill and is plainly of the docks. He is at home with dock workers and fellow marines and visibly uncomfortable among the merchant aristocracy that employs him.
 
 ## Companions
 
 ### Patrons
 
-**Admiral [[being-domirthahabi|Dómirtha Habines]]**—The senior naval commander overseeing Habidon's current detachment. Dómirtha is an officer of long service who recognizes Habidon's value and has explicitly protected him from promotion pressure, understanding that Habidon is far more useful as a senior marine than as a reluctant officer. Dómirtha has also seen to it that Habidon's service record is exemplary, which will mean a strong pension when he retires.
+**Admiral [[being-domirthahabi|Dómirtha Habines]]**—The senior naval commander over Habidon's detachment. Dómirtha, an officer of long service, values Habidon and has shielded him from pressure to take promotion, knowing he is worth more as a senior marine than as a reluctant officer. Dómirtha has also kept his service record spotless, which secures him a good pension when he leaves the service.
 
 ### Enemies
 
-**Captain [[being-maravionsari|Máravion Sarinos]]**—A younger officer commanding one of the merchant navy vessels that operates under the Helionite military umbrella. Máravion is ambitious and politically connected, and he views Habidon's refusal of promotion as insulting to military hierarchy. He has repeatedly requested Habidon be "reassigned" (essentially dismissed) from the service for insubordination. His requests have been denied, which has made him resentful.
+**Captain [[being-maravionsari|Máravion Sarinos]]**—A younger officer commanding one of the merchant navy's vessels that sail under Helionite military command. Máravion is ambitious and well connected, and he takes Habidon's refusal of promotion as an insult to rank. He has asked more than once that Habidon be "reassigned", which means dismissed from the service, for insubordination. The requests have been refused, and he resents it.
 
 ## Plot Hooks
 
@@ -427,6 +427,6 @@ Máravion's Aim
 : The order that would sink Habidon's ship was issued to be rid of him and his fellow marines, an execution dressed as tactics. Dómirtha has evidence that Máravion created the danger on purpose, but proving attempted murder through the military command is politically hard, and she suggests Habidon disappear for a season while the matter is handled quietly.
 
 The Prisoners Called Refugees
-: The fleet Habidon is ordered to turn back is a cover. Its passengers are political prisoners being carried toward execution. Obedience and conscience cannot both be satisfied.
+: The fleet Habidon is ordered to turn back is a cover. Its passengers are political prisoners being carried toward execution.
 
 :::

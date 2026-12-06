@@ -403,7 +403,7 @@ Wulfrád ira Hildvith wur Skathburg is a 35-year-old man who stands 6'1" tall an
 
 Wulfrád builds and breaks palisades for the war-band of [[place-skathburg|Skathburg]], a [[lore-varokhiclt|Varokh]] of a free household who learned his trade digging the village's ditches against the Grukar.
 
-Wulfrád has dedicated his life to the art of siege warfare as a sapper. With years of experience, he is skilled in constructing defensive structures and demolishing enemy fortifications. Known for his practical knowledge and leadership, he often trains new recruits in the art of engineering. Wulfrád believes in the importance of teamwork and often emphasizes safety in his training.
+Wulfrád has spent his working life on siege craft, raising ditches and palisades and pulling down an enemy's. He leads the gangs that do the work, trains the war-band's new recruits in it, and keeps them safe at it.
 
 ## Psyche
 

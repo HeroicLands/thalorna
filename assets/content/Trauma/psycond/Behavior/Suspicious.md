@@ -14,7 +14,7 @@ Suspicion is a wariness toward others' intentions and a tendency to doubt their 
 
 At its most practical, suspicion is simply careful discernment. A suspicious person is unlikely to be cheated in a trade, for they examine goods closely and question prices. They do not reveal secrets to unreliable folk and do not trust their valuables to untested hands. They are good judges of character, having developed an ear for evasion and an eye for inconsistency. In positions of authority—a bailiff, a gatekeeper, a purser—this trait makes them effective guardians. They are rarely surprised or made a fool of, and they protect those dependent upon them through watchful caution.
 
-**Example:** A blacksmith's apprentice who, after hearing rumors of theft in the village, begins to closely watch anyone who enters the workshop. He carefully monitors customers and fellow apprentices, ensuring that no tools or materials go missing. Though his suspicions keep the workshop secure, those around him feel his watchfulness as neither oppressive nor unfounded—he is protecting honest work.
+**Example:** A blacksmith's apprentice who, after hearing rumors of theft in the village, begins to closely watch anyone who enters the workshop. He keeps an eye on customers and fellow apprentices, and no tools or materials go missing. His suspicions keep the workshop secure, and those around him find his watchfulness neither oppressive nor unfounded, since he is protecting honest work.
 
 ### Impulse
 
@@ -36,6 +36,6 @@ What are they hiding? Why did they say that? Are they laughing at me? At disorde
 
 ### Emotional Distress
 
-Benign suspicion brings a sense of security born from clear-eyed assessment. Impulse level introduces constant low-grade anxiety and an undertone of hurt—the person feels surrounded by dishonesty and cannot understand why no one seems truly honest. In disorder, the emotional toll is catastrophic—profound isolation, fear bordering on panic, and often a deep sense of betrayal and unworthiness that manifests as rage or despair.
+Benign suspicion brings security, since the person judges others clearly. Impulse level introduces constant low-grade anxiety and an undertone of hurt—the person feels surrounded by dishonesty and cannot understand why no one seems truly honest. In disorder, the person lives in isolation and in fear bordering on panic, and often feels betrayed and unworthy, which shows as rage or despair.
 
 **Example:** A miller's wife named Eleanor, once cautious but reasonable, has descended into consuming suspicion. She believes her husband is unfaithful despite no evidence; she suspects her servants are stealing despite careful accounting; she interprets her neighbors' kindnesses as mockery. She has begun to refuse visitors and keeps her daughter confined, convinced the girl will be corrupted. She checks the locks on doors multiple times each night and hides valuables in dangerous places, then forgets where they are. Her family despairs; Eleanor is trapped in a prison of her own making, convinced that safety lies only in complete isolation and control.

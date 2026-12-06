@@ -16,7 +16,7 @@ data:
   affiliations:
     rusakuni: {rank: 3, office: Master Designer}
     corsairleg: {rank: 1}
-    bazunel: {rank: 6, office: Councilor of the Crafts}
+    bazunel: {rank: 4, office: Councilor of the Crafts}
   socialTies:
     being-dlzrtndn: rival
     being-ashurazhitus: acquaintance

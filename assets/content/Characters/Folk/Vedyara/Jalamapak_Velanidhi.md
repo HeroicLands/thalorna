@@ -411,7 +411,7 @@ Jalamapak holds the office of **Tide-reader** in [[affiliation-ganokashalda|The 
 
 ## Background
 
-Jalamapak came to [[place-chandrmukha|Chandramukha]] as a girl and learned the bar by rowing it. She trained at the Reckoners' College and became Tide-reader, publishing the harbor tables the coastal polities' pilots work from.
+Jalamapak came to [[place-chandrmukha|Chendramukhva]] as a girl and learned the bar by rowing it. She trained at the Reckoners' College and became Tide-reader, publishing the harbor tables the coastal polities' pilots work from.
 
 She revises them each season. The pilots' queue forms behind her figures and behind the Maharava's answer on the sailing hour.
 

@@ -28,7 +28,6 @@ data:
     skin_color: fair
     complexion: [sun_kissed]
     hair_style: braided
-    extra_features: [hair so pale it reads as white]
   packFolder: ankariskhazryndesert
 ---
 

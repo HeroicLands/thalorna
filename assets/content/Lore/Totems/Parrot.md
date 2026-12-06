@@ -10,7 +10,7 @@ data: {banner: creaturebnr, packFolder: loretotems}
 
 ![[icon-parrottotem|Parrot]]{float=top-left size=medium}
 
-Social and vocal, parrots are intelligent birds that thrive on interaction and are known for their ability to mimic sounds and engage with their environment.
+Social and vocal, parrots are intelligent birds that thrive on company and can mimic the sounds around them.
 
 ## Human Personality
 

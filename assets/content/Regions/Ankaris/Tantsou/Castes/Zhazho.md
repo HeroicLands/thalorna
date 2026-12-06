@@ -7,7 +7,7 @@ description: "The first caste of Tantsou—the Emperor, his family and the Princ
 data: {packFolder: castes, culture: tantsouclt}
 ---
 
-The Zhazho are the people in [[affiliation-tantsouempr|Tantsou]] who are never asked what they are, because the question has only one answer: the Emperor, his immediate family, and the Princes (_Zho Zhei_) who hold the provinces in his name. A clerk at the frontier way-station, told to describe the first caste to a classified foreigner, does it in a sentence. They are the administrative lineage of the mortal plane. Their authority comes from the celestial bureaucracy's designation of their family as the rightful administrators of the sorted world, and from nothing so unreliable as divine blood.
+The Zhazho are the people in [[affiliation-tantsouempr|Tantsou]] whom nobody asks what they are: the Emperor, his immediate family, and the Princes (_Zho Zhei_) who hold the provinces in his name. They are the first caste and the administrative lineage of the mortal plane. Their authority comes from the celestial bureaucracy's designation of their family as the rightful administrators of the sorted world, and from nothing so unreliable as divine blood.
 
 ## The Son of Heaven
 
@@ -51,7 +51,7 @@ Marriage within the caste
 
 A Zhazho may be granted a personal name for great service, as a Wohou or a Tanchei may, and the names given to the first caste speak of dragons, of heaven's authority and of the Mandate. [[lore-personlnms|Personal Names]] describes the grant.
 
-Nine is the number of the throne. Rites of the Emperor and his caste are reckoned in nines—nine steps to the dais, nine bows, nine dishes at a coronation banquet—because nine is held to be the fullest expression of the Tengwo. [[lore-numerology|Numerology]] explains the rest of the reckoning.
+Nine is the number of the throne. Rites of the Emperor and his caste are reckoned in nines—nine steps to the dais, nine bows, nine dishes at a coronation banquet—because nine is held to be the fullest expression of the Tengwo, the Mandate of Heaven. [[lore-numerology|Numerology]] explains the rest of the reckoning.
 
 ## The Elder Races
 

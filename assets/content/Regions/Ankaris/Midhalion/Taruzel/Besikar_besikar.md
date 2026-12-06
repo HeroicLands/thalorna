@@ -31,25 +31,19 @@ data:
         title: Elector
         description: >-
           A freeman holding a property entered in the Roll at the Closing, and with it a vote for the Council of Elders.
-      - level: 5
-        title: House Head
-        description: >-
-          Master of a merchant house of the Guild Quarter, whose wealth is what sends a man to the council.
-      - level: 6
-        title: Elder
-        description: Sitting on the Council of Elders, elected by the property-holders and seated by the weight of his house.
-      - level: 7
-        title: First of the Council
-        description: Presiding over the Council of Elders for his term, and holding the city's seal while he does.
     offices:
       First of the Council: >-
-        Held by an Elder, elected by the Council of Elders for a fixed term. Presides over the council and holds the city's seal.
+        Held by an Elector who sits as an Elder, elected by the Council of Elders for a fixed term. Presides over the council and holds the city's seal.
+      Elder: >-
+        Held by an Elector, elected by the property-holders and seated by the weight of his house. Sits on the Council of Elders.
       Chancellor: >-
-        Held by an Elder. Keeps the city's charters, treaties and correspondence.
+        Held by an Elector who sits as an Elder. Keeps the city's charters, treaties and correspondence.
       Treasurer: >-
-        Held by an Elder. Keeps the city's revenue: the customs, the tolls, and the loans the city raises against them.
+        Held by an Elector who sits as an Elder. Keeps the city's revenue: the customs, the tolls, and the loans the city raises against them.
       Harbormaster: >-
-        Held by a House Head named by the council. Keeps the Grand Harbor, its naval yards on the northern arm and its fishing quays on the southern, and the dues levied on every hull that enters.
+        Held by an Elector who heads a house, named by the council. Keeps the Grand Harbor, its naval yards on the northern arm and its fishing quays on the southern, and the dues levied on every hull that enters.
+      House Head: >-
+        Held by an Elector. Masters a merchant house of the Guild Quarter, whose wealth is what sends a man to the council.
   seat: besikar2
   population: {actual: 3000000}
   territorial_population: {actual: 3000000}
@@ -122,7 +116,7 @@ Besikar is where the Confederation's quarrels come to be counted, and this year 
 
 ## Commerce and Currency {#commerce}
 
-Besikar's harbor counts its dues in the [[lore-trzlncrncy|Taruzelian currency]], whose treasury, the [[affiliation-merazuni|Merazuni]] of the [[affiliation-vezakuni|Vezakuni]], has its strongroom here. The coins carry the Vilérian denominations (Solden, Ardin and Bit) on Taruzelian reserves rather than on the Vilérian reserves of [[affiliation-tarmex|the Tarmeks Orzan]], and the Taruzelian Solden is slightly underweight by the Vilérian standard. Merazuni-affiliated moneylenders carry the city's banking; they refuse Vilérian script, and no Vilérian house takes theirs.
+Besikar's harbor counts its dues in the [[lore-trzlncrncy|Taruzelian currency]], whose treasury, the [[affiliation-merazuni|Merazuni]] of the [[affiliation-vezakuni|Vezakuni]], has its strongroom here. The coins carry the Vilérian denominations (Solden, Ardin and Bit) on Taruzelian reserves rather than on the Vilérian reserves of [[affiliation-tarmex|the Tarmeks Orzan]], and the Taruzelian Solden is slightly underweight by the Vilérian standard. Merazuni-affiliated moneylenders carry the city's banking; they refuse Vilérian scrip, and no Vilérian house takes theirs.
 
 ## History {#history}
 

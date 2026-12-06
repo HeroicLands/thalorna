@@ -40,5 +40,11 @@ consecrates at birth counts most of a population as its own.
 None before the age the faith sets. From that age the same standing carries the
 ordinary observance expected of an adult, with the duties and the sanctions that
 come with it, and the consecration is not performed a second time. A faith that
-counts its whole laity in one standing, as the Itsani faiths do under the name
-Water-Marked, keeps the child and the observant adult on the same rung.
+counts its whole laity in one standing, as the faiths of the
+[[affiliation-itzanpnthn|Itsani Pantheon]] do under the name Water-Marked, keeps
+the child and the observant adult on the same rung.
+
+## See Also {#see-also}
+
+[[affiliation-itzanpnthn|Itsani Pantheon]]
+: whose faiths count their laity at this standing as the Water-Marked

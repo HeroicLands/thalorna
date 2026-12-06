@@ -30,19 +30,13 @@ data:
         title: Factor
         description: >-
           Keeps a licensed house that lends, stores and brokers for the caravan trade, and answers to the board for its dealings.
-      - level: 4
-        title: Member of the Board
-        description: >-
-          Sits on the Guild Board, chosen by the factors and the caravanserai keepers of the town.
-      - level: 5
-        title: First of the Board
-        description: >-
-          Presides over the board for her term and holds the town's seal while she does.
     offices:
       First of the Board: >-
-        Held by a Member of the Board, elected by the board for a term of two years. Presides over the board and holds the town's seal.
+        Held by a Freeman or a Factor who sits as a Member of the Board, elected by the board for a term of two years. Presides over the board and holds the town's seal.
+      Member of the Board: >-
+        Held by a Freeman or a Factor, chosen by the factors and the caravanserai keepers of the town. Sits on the Guild Board.
       Warden of the Weights: >-
-        Held by a Member of the Board named by the board. Keeps the weigh-house and its measurers, hears oaths of broken bargains, and keeps the Forgetting.
+        Held by a Freeman or a Factor who sits as a Member of the Board, named by the board. Keeps the weigh-house and its measurers, hears oaths of broken bargains, and keeps the Forgetting.
       Clerk of the Forgetting: >-
         Held by a Freeman named by the Warden. Enters the names on the Forgetting and keeps the board's books.
       Keeper of the Quay: >-

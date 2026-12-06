@@ -12,7 +12,7 @@ data:
   occupation: First of the Council
   culture: taruzelianclt
   homes: [besikar2]
-  affiliations: {besikar: {rank: 6, office: First of the Council}}
+  affiliations: {besikar: {rank: 4, office: [Elder, First of the Council]}}
   gender: male
   species: humanflk
   born: "658.249"

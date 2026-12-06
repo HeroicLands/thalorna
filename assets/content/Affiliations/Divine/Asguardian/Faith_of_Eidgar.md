@@ -67,7 +67,7 @@ Bring a dispute to a hov of Eidgar and the first question is what you are prepar
 
 Images show Eidgar as a noble, stoic figure whose one remaining hand holds a sword or a pair of scales, for he is warrior and judge together, and he commands respect as the moral compass for warriors and leaders. In the faith’s account of the cosmic struggle between order and chaos he stands in direct opposition to [[lore-svartbrandurdty|Svartbrandur]], and the faithful read their battles as that eternal contest in miniature. His bond with [[lore-frodvindty|Frodvin]] runs the other way, toward mutual respect and shared purpose: Frodvin nurtures the earth and fosters peace, and Eidgar makes certain that justice prevails, which gives growth and order a balance.
 
-A worshipper carries an iron scale for balance and fairness in judgment, a broken sword for sacrifice for the greater good, a shield fragment for the defense of justice, or an oath ring, which is used in the rites that bind oaths and keep honor. Three relics belong to the faith. [The Hand of Justice]{.name data-type="armorgear"} is unique, a finely made gauntlet of silver and iron forged to replace the god's lost hand; its wearer can tell truth from lies. [Oathkeeper's Sword]{.name data-type="weapongear"} is a ceremonial blade inscribed with runes of truth and justice, found in the larger or more important temples, and any oath sworn on it is held unbreakable, bound by Eidgar's authority. The [Shield of Honor]{.name data-type="armorgear"} is a sturdy shield painted with the scales of justice, believed to give its bearer better protection against treachery and deceit.
+The faithful carry an iron scale for balance and fairness in judgment, a broken sword for sacrifice for the greater good, a shield fragment for the defense of justice, or an oath ring, which is used in the rites that bind oaths and keep honor. The faith keeps three relics. [The Hand of Justice]{.name data-type="armorgear"} is unique, a finely made gauntlet of silver and iron forged to replace the god's lost hand; its wearer can tell truth from lies. [Oathkeeper's Sword]{.name data-type="weapongear"} is a ceremonial blade inscribed with runes of truth and justice, found in the larger or more important temples, and any oath sworn on it is held unbreakable, bound by Eidgar's authority. The [Shield of Honor]{.name data-type="armorgear"} is a sturdy shield painted with the scales of justice, believed to give its bearer better protection against treachery and deceit.
 
 ## The Clergy
 
@@ -88,7 +88,7 @@ Gudi / Gudja
 Hofgudi / Hofgudja
 : consecrates the hovs where tings sit, ordains their gudar, and performs the great blet at a season's turning.
 
-The faith's skills are legal knowledge and judgment, combat and strategy, oathbinding and mediation, and sacrifice and self-discipline. Two kinds of servant belong to Eidgar: the **Honorguard**, divine warriors who protect the sanctity of law and order, and **Vetrulfur's Bane**, spirits that uphold justice and often appear in times of conflict to see that it is done fairly.
+The faith's skills are legal knowledge and judgment, combat and strategy, oathbinding and mediation, and sacrifice and self-discipline. Eidgar is served by the **Honorguard**, divine warriors who protect the sanctity of law and order, and by **Vetrulfur's Bane**, spirits that uphold justice and often appear in times of conflict to see that it is done fairly.
 
 ## Ceremonies and Festivals
 
@@ -96,7 +96,7 @@ The low ceremony is the [Shield's Blessing]{.name data-type="lore/custom"}, in w
 
 ## Ordeals for Favor
 
-Three ordeals are held to win the god's favor. In the [Sword's Trial]{.name data-type="lore/custom"} a participant must defend a sacred site or person from harm. The [Oathkeeper's Challenge]{.name data-type="lore/custom"} asks the faithful to keep a difficult oath, showing their commitment to justice and honor. In the [Sacrifice of the Hand]{.name data-type="lore/custom"}, a participant symbolically gives up a part of themselves, to show willingness to give all for justice.
+A worshipper who wants the god's particular favor undertakes one of three ordeals. In the [Sword's Trial]{.name data-type="lore/custom"} a participant must defend a sacred site or person from harm. The [Oathkeeper's Challenge]{.name data-type="lore/custom"} asks the faithful to keep a difficult oath, showing their commitment to justice and honor. In the [Sacrifice of the Hand]{.name data-type="lore/custom"}, a participant symbolically gives up a part of themselves, to show willingness to give all for justice.
 
 ## See Also {#see-also}
 

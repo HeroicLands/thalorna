@@ -26,7 +26,6 @@ data:
     skin_color: tawny
     complexion: [smooth]
     hair_style: cropped
-    extra_features: ["A gentle smile and a dust-colored coat"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

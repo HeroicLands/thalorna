@@ -470,17 +470,17 @@ By her twentieth year, Sharminah had earned the rank of priestess-warrior and be
 
 ### Current Role and Conflicts
 
-Now at thirty-two, Sharminah is one of the temple's primary enforcers and spiritual counselors, though her methods are harsh and her theology increasingly questioned even by her own order. She leads mercenaries and warriors seeking the god's blessing and has begun consulting with various political factions within the desert kingdoms, believing that spreading the influence of Ataros's transformative power justifies almost any alliance. Recent actions have earned her both admiration from fanatics and contempt from those who see her zealotry as corrupting the ancient traditions of the faith. She has become a divisive figure, even within the temple hierarchy, with some believing her methods have strayed from true piety into mere cruelty.
+Now at thirty-one, Sharminah is one of the temple's primary enforcers and spiritual counselors, though her methods are harsh and her theology increasingly questioned even by her own order. She leads mercenaries and warriors seeking the god's blessing and has begun consulting with various political factions within the desert kingdoms, believing that spreading the influence of Ataros's transformative power justifies almost any alliance. Recent actions have earned her both admiration from fanatics and contempt from those who see her zealotry as corrupting the ancient traditions of the faith. She has become a divisive figure, even within the temple hierarchy, with some believing her methods have strayed from true piety into mere cruelty.
 
 ## Psyche
 
 ### Personality
 
-Sharminah is a paradox of conviction and cruelty, her personality shaped by a theology that equates transformation and purification with the elimination of weakness. She speaks with absolute certainty about what the god demands, and her eloquence of 16 makes her arguments compelling to those predisposed to believe them. Her words flow like heated molten metal, burning away ambiguity and doubt, leaving only the stark clarity of her interpretation of the Sacred Flame's will. To her followers and fellow believers, she is inspiring and righteous; to her enemies, she is a zealot and a monster.
+Sharminah's conviction and her cruelty come from one theology, which equates transformation and purification with the elimination of weakness. She speaks with absolute certainty about what the god demands, and her eloquence of 16 makes her arguments compelling to those predisposed to believe them. Her words leave no room for ambiguity or doubt, only her own reading of the Sacred Flame's will. To her followers and fellow believers, she is inspiring and righteous; to her enemies, she is a zealot and a monster.
 
-Her low empathy score of 8 reflects her inability to comprehend or value others' emotional suffering. This is not mere callousness; rather, Sharminah has internalized the belief that compassion is an obstacle to righteousness. She can observe suffering without discomfort because she has convinced herself that the sufferer deserves their fate, or that their suffering serves some greater purpose. Her morality of 7 reveals that her ethical system is highly alien to standard virtue—she operates entirely within a framework of divine transformation and order, where concepts like mercy, fairness, and human dignity are irrelevant.
+With an empathy of only 8, Sharminah does not understand or value others' suffering, and she has taught herself that compassion is an obstacle to righteousness. She can observe suffering without discomfort because she has convinced herself that the sufferer deserves their fate, or that their suffering serves some greater purpose. With a morality of 7, she judges every act by whether it serves divine transformation and order; mercy, fairness, and human dignity do not enter into it.
 
-Yet despite her cruelty, Sharminah is not mad. She operates within an internally consistent (if terrifying) logical framework. She keeps her word when oath-bound, honors the rules of her faith strictly, and demonstrates loyalty to those she considers part of her sacred order. For her followers, she is a magnificent leader—strong, decisive, capable, and absolutely certain in her convictions.
+Yet despite her cruelty, Sharminah is not mad: she reasons consistently from what she believes. She keeps her word when oath-bound, honors the rules of her faith strictly, and demonstrates loyalty to those she considers part of her sacred order. For her followers, she is a magnificent leader—strong, decisive, capable, and absolutely certain in her convictions.
 
 ### Motivation
 
@@ -506,10 +506,10 @@ Willful Determination
 ### Weaknesses
 
 Absolute Rigidity and Inability to Compromise
-: Sharminah cannot negotiate or compromise on matters of principle, and her principles are rigid and absolute. This makes her a catastrophically bad diplomat and leaves no room for creative solutions or understanding other perspectives.
+: Sharminah cannot negotiate or compromise on matters of principle, and her principles are rigid and absolute. This makes her a disastrous diplomat, and she cannot see a problem from another side.
 
 Lack of Empathy
-: With empathy of only 8, Sharminah cannot understand or care about the emotional impact of her actions on others. She will cause tremendous suffering to others without any sense of regret or shame, making her dangerous to anyone under her command.
+: With empathy of only 8, Sharminah neither understands nor cares what her actions do to others. She causes great suffering without regret or shame, and anyone under her command is in danger from her.
 
 Poor Reasoning and Creativity
 : Her reasoning of 11 and creativity of 10 mean she struggles with complex problem-solving that requires thinking outside her framework. She is excellent at executing what she believes to be divine will, but terrible at adapting to situations her theology does not account for.
@@ -555,7 +555,7 @@ The Great Fire-Temple of Ataros
 ## Plot Hooks
 
 The Heretical Priesthood
-: Sharminah discovers that **High Priestess Valsuma**, her beloved mentor and the woman who shaped her entire worldview, may have been harboring doubts about the rigid orthodoxy they have both served. Among Valsuma's private possessions, Sharminah finds hidden writings suggesting that the High Priestess secretly believes compassion and mercy might be compatible with serving Ataros. This discovery strikes at the core of Sharminah's understanding of her purpose. Rather than abandoning her convictions, Sharminah must decide whether to suppress this evidence to preserve her faith or confront the possibility that she has fundamentally misunderstood what the god demands.
+: Sharminah discovers that **High Priestess Valsuma**, her beloved mentor and the woman who shaped her entire worldview, may have been harboring doubts about the rigid orthodoxy they have both served. Among Valsuma's private possessions, Sharminah finds hidden writings suggesting that the High Priestess secretly believes compassion and mercy might be compatible with serving Ataros. Rather than abandoning her convictions, Sharminah must decide whether to suppress this evidence to preserve her faith or confront the possibility that she has fundamentally misunderstood what the god demands.
 
 The Child Survivor
 : Sharminah leads a purge against what she believes is a heretical settlement, only to discover afterward that many of those she killed were innocent civilians. Among the ruins, she finds a young child—perhaps five years old—who miraculously survived. As the child grows under Sharminah's reluctant care, she begins to show signs of unusual spiritual power, speaking of visions and demonstrating uncanny abilities. Sharminah must confront the possibility that this child, product of her "righteous violence," might be a saint or chosen one, forcing her to re-evaluate whether her interpretations of divine will have been correct.
@@ -567,4 +567,4 @@ The Rival Priestess
 : A priestess of Ataros named [Yavenne]{.name data-type="being/npc"} emerges in a rival temple, preaching a more moderate interpretation of the god's will that emphasizes purification through understanding rather than zealotry and violence. As Yavenne's following grows, Sharminah is dispatched to eliminate the heresy. However, the confrontation between them becomes increasingly difficult because Sharminah cannot entirely dismiss Yavenne's theological arguments, and she finds herself reluctantly respecting her rival's conviction, even as she plots her destruction.
 
 The Burning Question
-: Sharminah's faith is based on the belief that the god's flames protected her as a child while consuming everyone else in her settlement. She learns of an ancient text, hidden in a monastery in a far land, that might contain the truth about what really happened that night—whether it was divine protection or merely luck and chance. To retrieve the text, she must journey beyond the desert and question everything she has been taught. The journey itself begins to reveal contradictions in her theology that threaten to unravel her entire understanding of her purpose.
+: Sharminah's faith is based on the belief that the god's flames protected her as a child while consuming everyone else in her settlement. She learns of an ancient text, hidden in a monastery in a far land, that might contain the truth about what really happened that night—whether it was divine protection or merely luck and chance. To retrieve the text, she must journey beyond the desert, and the journey itself begins to show her contradictions in her theology.

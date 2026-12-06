@@ -26,7 +26,6 @@ data:
     skin_color: dark_brown
     complexion: [weathered]
     hair_style: long
-    extra_features: ["A jeweler's loupe on a chain"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}
@@ -397,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Hirandal is a heavily built man of 58, 5' 9", with dark brown skin, greying brown hair and hazel eyes. He wears a plain dark coat and weighs a coin in the palm of his hand while others speak.
+Hirandal is a heavily built man of 58, 5' 9", with dark brown skin, greying brown hair and hazel eyes. He wears a plain dark coat and weighs a coin in the palm of his hand while others speak. He carries a jeweler's loupe on a chain.
 
 # Dossier {#dossier}
 

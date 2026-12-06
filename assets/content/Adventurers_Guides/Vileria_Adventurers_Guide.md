@@ -100,7 +100,7 @@ ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
 
 ## Money and the Law
 
-The [[lore-vylrncrncy|Vilérian currency]] is the standard coinage of western Ankaris. The Solden is a thick gold coin worth 160 silver Ardini, rare enough that pulling one out at a market stall is the financial equivalent of drawing a sword. The Ardin is what the city runs on: one buys four loaves of common bread. The Ogdel, called the Bit, is a wedge of silver cut from an Ardin along the eight lines struck into its back, and it buys a loaf, a pint, or a porter's tip. Large sums move in script, paper notes issued by the moneylenders against the treasury.
+The [[lore-vylrncrncy|Vilérian currency]] is the standard coinage of western Ankaris. The Solden is a thick gold coin worth 160 silver Ardini, rare enough that pulling one out at a market stall is the financial equivalent of drawing a sword. The Ardin is what the city runs on: one buys four loaves of common bread. The Ogdel, called the Bit, is a wedge of silver cut from an Ardin along the eight lines struck into its back, and it buys a loaf, a pint, or a porter's tip. Large sums move in scrip, paper notes issued by the moneylenders against the treasury.
 
 The law is the empire's one unambiguous gift to the world: codified, written, and appealable. A Vilérian's first instinct in a dispute is to reach for a legal remedy where any other people on the continent would reach for a knife or a kinsman. He is often disappointed, and he tries anyway.
 
@@ -141,7 +141,7 @@ A party can arrive by sea at Delalara, by grain ship up the Vilaris, over the Ke
 Campaigns start well from the forms. A patron needs a client to stand beside him in court. A household's waiver is about to lapse, and its servants must find a new master or leave the city. A child in a market town has shown talent nobody reported. A _Hundar Maldor_ wants proof that his examination was rigged. A grain convoy is late and the Circles are turning ugly.
 
 :::secret {title="What tests the forms"}
-**For the GM:** A forged waiver, a commission bought with worthless script, a pension paid short, or an unregistered mage in a _kurthos_'s household each tests whether the forms still hold, and each draws the Watch, the Sekran, or the Senate's lobbies into the answer.
+**For the GM:** A forged waiver, a commission bought with worthless scrip, a pension paid short, or an unregistered mage in a _kurthos_'s household each tests whether the forms still hold, and each draws the Watch, the Sekran, or the Senate's lobbies into the answer.
 :::
 
 :::secret {title="How the ways in fit together"}

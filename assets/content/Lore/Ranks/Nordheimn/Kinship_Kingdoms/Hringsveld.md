@@ -32,4 +32,4 @@ None above it. The King of All Clans assembly meets every seventh year on [[plac
 
 ## Where This Standing Is Held
 
-The five kingdoms—[[affiliation-kngdmnrdhm|Nordheim]], [[affiliation-kingdomlgn|Malagna]], [[affiliation-kingdmnrgd|Norgaad]], [[affiliation-kingdmtrgd|Targud]], and [[affiliation-kngdmvthgrd|Vithgard]]—each acclaim their own king under this standing. The Jarldom of Stormveld holds no king; its highest standing is [[lore-highjarlrnk|High Jarl]].
+The five kingdoms—[[affiliation-kngdmnrdhm|Nordheim]], [[affiliation-kingdomlgn|Malagna]], [[affiliation-kingdmnrgd|Norgaad]], [[affiliation-kingdmtrgd|Targud]], and [[affiliation-kngdmvthgrd|Vithgard]]—each acclaim their own king under this standing. The Jarldom of Stormveld holds no king; its highest standing is [[lore-jarlrnk|jarl]], and one jarl holds the post of [[lore-highjarlrnk|High Jarl]] above the rest.

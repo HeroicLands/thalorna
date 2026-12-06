@@ -644,7 +644,7 @@ test("reads the emitter's untyped notes, stubs, documentation journals and asset
     );
     fs.writeFileSync(
         path.join(assets, "images/provenance.yaml"),
-        "attribution: Fixture\nlicense: CC0-1.0\nai: false\n",
+        "attribution: Fixture\nlicense: CC0-1.0\nai: false\nsubject: graphic\n",
     );
     const emitterConfig = {
         ...config,

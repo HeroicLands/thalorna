@@ -437,9 +437,9 @@ Torvash is a tall, weathered herder of 6'1" with tanned skin, dark brown hair an
 
 # Dossier {#dossier}
 
-Torvash was born into the [Mazanid clan]{.name data-type="affiliation/lineage"}, a family of herders whose flocks have grazed the steppes of [[place-amradadrgn|Amradad]] for generations beyond counting. His childhood was spent in the company of sheep and goats, learning the language of animals before he fully mastered human speech. His father, a herder of some reputation, recognized early that Torvash possessed an unusual gift—an almost preternatural understanding of animal nature and the ability to manage large flocks with minimal violence or coercion.
+Torvash was born into the [Mazanid clan]{.name data-type="affiliation/lineage"}, a family of herders whose flocks have grazed the steppes of [[place-amradadrgn|Amradad]] for generations beyond counting. His childhood was spent in the company of sheep and goats, learning the language of animals before he fully mastered human speech. His father, a herder of some reputation, recognized early that Torvash had an unusual gift: he understood animals and could manage large flocks with little force or coercion.
 
-At sixteen, Torvash began managing his own flock, gradually expanding it through careful breeding and wise grazing management. Over twenty years, he has built one of the largest independent herds in the region, producing wool of quality and cheese known for its subtle complexity. He has never married, though several families have offered daughters, finding no one whose company he prefers to that of his animals. His relationship with the land and his flocks is his primary passion, perhaps his only passion.
+At sixteen, Torvash began managing his own flock, gradually expanding it through careful breeding and wise grazing management. Over twenty years, he has built one of the largest independent herds in the region, producing wool of quality and cheese known for its subtle complexity. He has never married, though several families have offered daughters, finding no one whose company he prefers to that of his animals. The land and his flocks are his passion, perhaps his only one.
 
 Torvash works independently, beholden to no merchant syndicate or provincial governor, though he maintains cordial relationships with the farmers and larger landholders who purchase his products. He is known throughout the region as a man of his word—goods promised will be delivered exactly as specified, prices will be honored, and he will assist those in legitimate need. He is equally known as inflexible in matters of principle.
 
@@ -447,18 +447,18 @@ Torvash works independently, beholden to no merchant syndicate or provincial gov
 
 ### Personality
 
-Torvash is taciturn and uncomfortable in human company, speaking in short, direct phrases and avoiding unnecessary interaction. This is not shyness or social anxiety, but indifference to the concerns of other people. He finds it easier to understand the emotional states of animals than those of humans, and he moves through human society with the careful caution of someone in an unfamiliar landscape. Yet beneath his quietness runs a current of dry humor and unexpected kindness—he will assist someone in difficulty, though he will do so without sentimentality or expectation of gratitude.
+Torvash is taciturn and uncomfortable in human company, speaking in short, direct phrases and avoiding talk he does not need. He is not shy; he is indifferent to other people's concerns. He finds it easier to understand the emotional states of animals than those of humans, and he moves through human society with the careful caution of someone in an unfamiliar landscape. He has a dry humor and a plain kindness: he will assist someone in difficulty, though he will do so without sentimentality or expectation of gratitude.
 
-He is extraordinarily stubborn, rooted in the belief that the old ways—the traditional methods of herding, breeding, and production that his family has practiced for generations—are correct precisely because they have endured. Changes in procedure agitate him and must be justified by clear, practical advantage. He views innovation with suspicion and new theories with outright disdain. This stubbornness extends to his personal life; having chosen a certain way of living, he will not deviate from it, regardless of circumstance.
+He is very stubborn, sure that the old ways—the traditional methods of herding, breeding, and production that his family has practiced for generations—are right because they have endured. Changes in procedure agitate him and must be justified by clear, practical advantage. He distrusts new methods and despises new theories. This stubbornness extends to his personal life; having chosen a certain way of living, he will not deviate from it, regardless of circumstance.
 
 ### Motivation
 
-Torvash is motivated by a simple desire: to steward his flocks well and to maintain the integrity of his craft across generations. He works because work is the natural expression of his being. He has no ambition to wealth beyond sufficiency, no desire for status or recognition. He is driven by a deep, almost religious conviction that the relationship between herder and herd is sacred, and that his duty is to honor that relationship perfectly. He serves [[lore-zurathradty|Zúrathra]], god of fertility, not through grand gestures but through the daily care that keeps his animals thriving.
+Torvash is motivated by a simple desire: to steward his flocks well and to maintain the integrity of his craft across generations. He has no ambition to wealth beyond sufficiency, no desire for status or recognition. He is driven by a deep, almost religious conviction that the relationship between herder and herd is sacred, and that his duty is to honor that relationship perfectly. He serves [[lore-zurathradty|Zúrathra]], god of fertility, not through grand gestures but through the daily care that keeps his animals thriving.
 
 ### Strengths
 
 Master of Animal Husbandry
-: Torvash's understanding of animal behavior, health, and breeding is nearly preternatural. He can read an animal's condition at a glance and respond with precise, effective intervention.
+: Torvash understands animal behavior, health, and breeding thoroughly. He can read an animal's condition at a glance and respond with precise, effective intervention.
 
 Wilderness Navigation
 : The steppes are his home. He can navigate without landmarks, predict weather changes, find water in drought, and survive in conditions that would kill ordinary people.
@@ -475,10 +475,10 @@ Reliability
 ### Weaknesses
 
 Social Inadequacy
-: He is deeply uncomfortable in human social settings and struggles to understand complex interpersonal dynamics. He is easily manipulated through his lack of understanding of social nuance.
+: He is deeply uncomfortable in human social settings and misses what people mean beneath what they say, which makes him easy to manipulate.
 
 Stubborn Resistance to Change
-: His commitment to traditional methods can blind him to necessary innovation. He will defend failing practices simply because they are established.
+: His commitment to traditional methods can blind him to changes he needs to make. He will defend failing practices simply because they are established.
 
 Combat Inexperience
 : While he is strong and quick, he has never trained for combat. A skilled fighter would defeat him despite his physical advantages.

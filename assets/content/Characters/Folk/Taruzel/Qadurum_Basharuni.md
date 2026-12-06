@@ -12,7 +12,7 @@ data:
   occupation: "First of the Board"
   culture: taruzelianclt
   homes: [sharimun]
-  affiliations: {gldbrdshrmn: {rank: 4, office: "First of the Board"}}
+  affiliations: {gldbrdshrmn: {rank: 3, office: [Member of the Board, First of the Board]}}
   gender: male
   species: humanflk
   born: "659.094"

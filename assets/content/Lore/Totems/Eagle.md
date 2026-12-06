@@ -10,11 +10,11 @@ data: {banner: creaturebnr, packFolder: loretotems}
 
 ![[icon-eagletotem|Eagle]]{float=top-left size=medium}
 
-Blunt, impatient, and merciless, eagles are apex predators that strike with precision, showing little tolerance for any hindrances in their pursuit of prey.
+Blunt, impatient, and merciless, eagles are hunters that nothing hunts; they strike with precision and tolerate nothing that hinders them in pursuit of prey.
 
 ## Human Personality
 
-An Eagle person is blunt and decisive, has little patience with obstacles and pursues goals ruthlessly. Once the person has chosen a mark, nothing turns the person aside.
+An Eagle person is blunt and decisive, has little patience with obstacles and pursues goals ruthlessly. Once they have chosen a mark, nothing turns them aside.
 
 Physical
 : Sharp vision; strong, prominent features, especially the nose and brow.

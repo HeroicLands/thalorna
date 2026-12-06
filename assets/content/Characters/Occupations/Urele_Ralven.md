@@ -420,7 +420,7 @@ She wants a shop of her own name in the best street of Válaren, and she wants n
 
 ### Strengths
 
-She has an exceptional nose and knows flowers, resins and oils thoroughly, and she is well liked by her customers and their households.
+She knows flowers, resins and oils by smell alone, and she is well liked by her customers and their households.
 
 ### Weaknesses
 

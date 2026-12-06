@@ -56,7 +56,7 @@ The admiration has a cost the culture sees. His house owes its standing to him a
 
 The most admired woman in Kalipsa is a master arbitrator of the Sea-Law Hall. She learned the Sea-Law over seven years of recitation, has heard cases for forty, and can give back word for word the rules and the verdicts that bear on any dispute a house can bring. Every great house has chosen her as its arbitrator at least once, and every great house has lost a hearing before her. No house has ever bought her, and the whole quay knows it.
 
-Her admiration is not a lesser form of the master's. He brings the hulls home; she keeps the law that says who owes what when one does not come home, and the culture holds that the two are the same work done on different ground. Its cost is visible in her too. The houses she has ruled against choose other arbitrators when they can, her fees are smaller than a bought arbitrator's, and in a year like this one, with an election hanging on a hearing, both parties want her and neither trusts her.
+The master brings the hulls home; she keeps the law that says who owes what when one does not come home, and the culture holds that the two are the same work done on different ground. Its cost is visible in her too. The houses she has ruled against choose other arbitrators when they can, her fees are smaller than a bought arbitrator's, and in a year like this one, with an election hanging on a hearing, both parties want her and neither trusts her.
 
 ## What the City Keeps
 

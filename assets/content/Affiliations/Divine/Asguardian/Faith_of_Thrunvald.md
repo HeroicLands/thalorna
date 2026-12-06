@@ -353,13 +353,13 @@ hupra skipmann na skipfarda framri.
 
 ## Objects, Relics and Servants
 
-A worshipper carries a hammer stone for strength and protection, which stands for Thrúnhamarr; an iron nail for the hardiness and resilience of warriors; a sea shell for the god's dominion over the seas; or stormwater, collected during a thunderstorm, for his power over storms. Three relics belong to the faith. [Thrúnhamarr's Fragment]{.name data-type="miscgear"} is a shard said to come from the god's hammer that crackles with energy within a faint aura of lightning, and those who carry it into battle are granted great might and the power to summon storms. The [Stormcaller's Amulet]{.name data-type="miscgear"} is a pendant of polished sky iron, worn by priests and warriors and said to bolster their strength in battle. The [Thunderstruck Ring]{.name data-type="miscgear"} is a plain iron band said to be infused with the essence of lightning and forged during a thunderstorm, and it gives the wearer greater speed and reflexes.
+The faithful carry a hammer stone for strength and protection, which stands for Thrúnhamarr; an iron nail for the hardiness and resilience of warriors; a sea shell for the god's dominion over the seas; or stormwater, collected during a thunderstorm, for his power over storms. The faith keeps three relics. [Thrúnhamarr's Fragment]{.name data-type="miscgear"} is a shard said to come from the god's hammer that crackles with energy within a faint aura of lightning, and those who carry it into battle are said to be granted great might and the power to summon storms. The [Stormcaller's Amulet]{.name data-type="miscgear"} is a pendant of polished sky iron, worn by priests and warriors and said to bolster their strength in battle. The [Thunderstruck Ring]{.name data-type="miscgear"} is a plain iron band said to be infused with the essence of lightning and forged during a thunderstorm, and believed to give the wearer greater speed and reflexes.
 
-Two kinds of servant belong to Thrunvald. The **Storm Giants** are massive beings who command storms and wield great power over the seas. The **Thunderbears** are massive, imposing bears whose fur shimmers like storm clouds and whose eyes glow with the light of distant lightning; their roars echo like thunder and their footsteps make the ground tremble, and they serve as the god's guardians and enforcers.
+Two kinds of servant belong to Thrunvald. The **Storm Giants** are massive beings who command storms and wield great power over the seas. The **Thunderbears** are great bears whose fur shimmers like storm clouds and whose eyes glow with the light of distant lightning; their roars echo like thunder and their footsteps make the ground tremble, and they serve as the god's guardians and enforcers.
 
 ## The Clergy
 
-Every rung belongs to a coastal hov:
+Thrunvald's clergy keep the shared ladder of the Ten, each rung held at a coastal hov:
 
 Refused the Blet
 : denied the offering at a coastal hov, and cut from the clergy and from the crew that shares its blessing.

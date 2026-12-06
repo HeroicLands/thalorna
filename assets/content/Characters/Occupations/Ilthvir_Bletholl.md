@@ -404,9 +404,9 @@ Ilthvir Bletholl is a 31-year-old man who stands 6'1" tall and is of moderate bu
 
 # Dossier {#dossier}
 
-Born in the [[place-nordheim|Nordheim]] region to a freeman family of [[lore-nordheimnclt|Nordheimn]] heritage, Ilthvir Bletholl is a yeoman archer.
+Ilthvir Bletholl is a yeoman archer of [[place-raltholm|Raltholm]], in [[place-nordheim|Nordheim]], a [[lore-nordheimnclt|Nordheimn]] freeman who serves among the local lord's yeomen and answers the hersvald's horn with the militia.
 
-Ilthvir has always had a knack for archery, learning to hunt with a bow from a young age. His skill with a longbow earned him a place among the local lord’s yeomen. Known for his accuracy and steady hand, he has made a name for himself as one of the best archers in the region. He often goes out as a scout and marksman, and prefers to keep his distance from the press of melee.
+He learned to hunt with a bow as a boy, and his skill with the longbow earned him his place among the yeomen. He is accurate and steady, counted among the best archers in the region, and the lord sends him out as scout and marksman. He keeps away from the press of a melee when he can.
 
 ## Psyche
 
@@ -424,7 +424,7 @@ He is a skilled archer with excellent vision, and steady under pressure.
 
 ## Social
 
-Ilthvir belongs to the Local Militia.
+Ilthvir serves in the local militia.
 
 ## Companions
 

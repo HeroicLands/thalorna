@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [healer, commoner]
+  archetypes: [healer]
   occupation: Herb-woman
   lore: []
   culture: kaliharanclt

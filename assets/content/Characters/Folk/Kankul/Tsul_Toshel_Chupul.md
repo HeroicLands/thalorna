@@ -33,7 +33,6 @@ data:
     nose: broad
     brow: thin
     mouth: full
-    extra_features: ["a woodsman's weathered hands"]
   packFolder: kiichchikkankul
 ---
 

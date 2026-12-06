@@ -28,23 +28,13 @@ data:
       - level: 4
         title: Citizen
         description: "A free citizen who votes in the assembly on war, trade and law and is expected to serve in the fleet or the militia. A citizen is not yet a member of the council."
-      - level: 5
-        title: Councilor
-        description: "Chosen by lot to the council that prepares the assembly's business, for one year and never twice."
-      - level: 6
-        title: Magistrate
-        description: "Elected or allotted to an office of the city-state, its markets, its walls, its treasury, its courts, and audited at the end of the year."
-      - level: 7
-        title: Strátimor
-        description: "Elected by the assembly to command the forces of Pelagora by land and sea, without power to override it."
-      - level: 8
-        title: Arsir
-        description: "Presiding magistrate of the year, who gives it his name; he does not override the assembly."
     offices:
-      Strátimor: "Commander of the forces of Pelagora by land and sea, elected by the assembly; neither he nor the arsir overrides it."
-      Arsir: "Presiding magistrate for the year, who gives the year his name."
-      Admiral: "Flag officer of the fleet, which defends Helionite waters against incursions, rival powers and pirates."
-      Trierarch: "Captain of a galley of the fleet, whose crew of citizens voted for the voyage they row."
+      Strátimor: "Held by a Citizen, elected by the assembly without limit of terms. Commander of the forces of Pelagora by land and sea; neither he nor the arsir overrides the assembly."
+      Arsir: "Held by a Citizen, for a year. Presiding magistrate, who gives the year his name; he does not override the assembly."
+      Councilor: "Held by a Citizen, chosen by lot for one year and never twice. Member of the council that prepares the assembly's business."
+      Magistrate: "Held by a Citizen, elected or allotted for a year. Officer of the city-state's markets, walls, treasury or courts, audited at the end of the year."
+      Admiral: "Held by a Citizen. Flag officer of the fleet, which defends Helionite waters against incursions, rival powers and pirates."
+      Trierarch: "Held by a Citizen. Captain of a galley of the fleet, whose crew of citizens voted for the voyage they row."
   seat: pelagora2
   population: {actual: 160000}
   territorial_population: {actual: 160000}
@@ -153,7 +143,7 @@ Pelagora is aligned with the [[affiliation-arldnpnthn|Aureldian pantheon]]. Its 
 
 ## Commerce and Currency
 
-Pelagora uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-script system through [[affiliation-danvar|the Danvar]] moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. [[affiliation-tolvan|The Tolvan]] still claims the city-states' taxes on paper, and the city-states do not pay them. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
+Pelagora uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-scrip system through [[affiliation-danvar|the Danvar]] moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. [[affiliation-tolvan|The Tolvan]] still claims the city-states' taxes on paper, and the city-states do not pay them. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
 
 ## Current Situation {#present}
 

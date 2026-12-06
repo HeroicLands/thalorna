@@ -59,10 +59,10 @@ data:
         - by: affiliation-tenlaya
           says: >-
             Raiding is how a young man of the plains makes a name.
-          agrees: fully
+          agrees: full
 ---
 
-The One Fire's war party did not come for the Forks. It came because the Coyote band of the Long Grass had raided two of its western towns the autumn before, and the Coyote band was a hundred miles away on the winter grass.
+The [[affiliation-tokchiaska|One Fire]]'s war party did not come for the Forks. It came because the Coyote band of the Long Grass, a band of the [[affiliation-tenlaya|Grass People]], had raided two of its western towns the autumn before, and the Coyote band was a hundred miles away on the winter grass.
 
 ## The Raids and the Answer {#raids}
 
@@ -70,7 +70,7 @@ The Coyote band (Kanweya) took robes, copper and a dozen captives from the One F
 
 ## The Refusal {#refusal}
 
-The lodge owners of the Forks have said at every autumn trading for twenty years that the bands make the names and the villages pay for them. This year they refuse the Coyote band at the trading ([[affiliation-tenlaya|Grass People]]).
+The lodge owners of the Forks have said at every autumn trading for twenty years that the bands make the names and the villages pay for them. This year they refuse the Coyote band at the trading.
 
 ## See Also {#see-also}
 

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [knalthstead]
-  affiliations: {kngdmnrdhm: {rank: 7, office: King}}
+  affiliations: {kngdmnrdhm: {rank: 5}}
   gender: male
   species: humanflk
   height: 5' 11"
@@ -26,7 +26,6 @@ data:
     complexion: [weathered]
     hair_style: long
     face_shape: long
-    extra_features: [a heavy arm-ring worn high on the forearm]
   packFolder: nordheim
 ---
 

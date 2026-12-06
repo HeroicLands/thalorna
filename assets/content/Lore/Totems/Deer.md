@@ -14,7 +14,7 @@ Alert and elusive, deer are constantly vigilant, using their keen senses to dete
 
 ## Human Personality
 
-The Deer person is always watching the surroundings and is quick to slip away from danger. Blending into the background is preferred to open confrontation.
+The Deer person is always watching the surroundings, is quick to slip away from danger, and would sooner blend into the background than face an open confrontation.
 
 Physical
 : Lean, light build; graceful and delicate movements.

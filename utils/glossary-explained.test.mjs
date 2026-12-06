@@ -12,6 +12,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { check } from "./glossary-explained.mjs";
+import { CONTENT_DIR } from "./note-index.mjs";
 import {
     affiliation,
     culture,
@@ -44,7 +45,7 @@ test("a native word with no entry is one finding on its first use", () => {
     const [f] = findings;
     assert.deepEqual(
         [f.file, f.line, f.column, f.severity, f.rule],
-        ["assets/content/n1.md", 9, 11, "warning", "unexplained-word"],
+        [`${CONTENT_DIR}/n1.md`, 9, 11, "warning", "unexplained-word"],
     );
 });
 
@@ -78,7 +79,7 @@ test("an entry with no explanation is a finding on the entry", () => {
     const rules = findings.map((f) => f.rule).sort();
     assert.deepEqual(rules, ["empty-explanation", "unexplained-word"]);
     const entry = findings.find((f) => f.rule === "empty-explanation");
-    assert.equal(entry.file, "assets/content/culture.md");
+    assert.equal(entry.file, `${CONTENT_DIR}/culture.md`);
 });
 
 test("a clean tree reports nothing", () => {

@@ -14,18 +14,18 @@ Tenacious and solitary, badgers are fiercely independent animals that will defen
 
 ## Human Personality
 
-A Badger person works alone by preference and holds to a few principles with great stubbornness. Anyone who trespasses on that private ground meets a defender who does not tire.
+A Badger person works alone by preference and holds to a few principles with great stubbornness. A trespass on that private ground meets a defender who does not tire.
 
 Physical
-: Strong, stocky build; possibly sharper, more penetrating gaze.
+: Strong, stocky build; possibly a sharper, more penetrating gaze.
 
 Behavioral
 : Highly determined, fiercely independent, unwilling to let go of tasks.
 
-Positive Aspects
+Positive
 : Determined, fiercely independent, and resilient.
 
-Negative Aspects
+Negative
 : Stubborn, isolated, unwilling to let go of tasks, and resistant to collaboration.
 
 Minor Trait ([[thalorna-note-trauma-selfsuf|Self-sufficient]])

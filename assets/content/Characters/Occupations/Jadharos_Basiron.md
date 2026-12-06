@@ -400,13 +400,13 @@ sohl:
 
 # Appearance {#appearance}
 
-Jadharos Basiron is a 26-year-old man who stands 6'2" tall and is of moderate build. He has a long face with wide-set cheekbones, a wide forehead, and a strong jaw that leads to a firm chin. His deep-set gray eyes sit beneath arched brows, lending him a watchful gaze. A straight nose and wide lips complete his features. He has olive skin with an olive-toned complexion. His dark brown hair is cropped short.
+Jadharos Basiron is a 25-year-old man who stands 6'2" tall and is of moderate build. He has a long face with wide-set cheekbones, a wide forehead, and a strong jaw that leads to a firm chin. His deep-set gray eyes sit beneath arched brows, lending him a watchful gaze. A straight nose and wide lips complete his features. He has olive skin with an olive-toned complexion. His dark brown hair is cropped short.
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Jadharos Basiron came into the world of the common seaman through a combination of circumstance and aptitude.
+Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Jadharos Basiron signs on as a hired hand with any ship that will take him, and means to captain one of his own.
 
-Jadharos is an experienced seaman who has spent years sailing the coastal waters. Known for his reliability and work ethic, he is often called upon to handle various tasks aboard the ship. Jadharos is well-liked by his crewmates for his sense of humor and ability to lift spirits during long voyages. He dreams of one day becoming a captain himself.
+Jadharos has spent years sailing the coastal waters. Captains rely on him and set him to whatever work the ship is short of, and his crewmates like him for the humor that lifts their spirits on long voyages.
 
 ## Psyche
 
@@ -416,7 +416,7 @@ Can be overly laid-back, struggles with authority figures.
 
 ### Motivation
 
-Jadharos is driven by the desire to master his craft and secure a stable future. The uncertainties of life in common seaman work keep him vigilant and adaptable.
+Jadharos signs on with any ship that will take him and saves toward a ship of his own, where no master gives him orders. He speaks against an order he thinks wrong, and every captain who puts him ashore for it is one fewer who might give him a deck.
 
 ### Strengths
 
@@ -426,13 +426,11 @@ Skilled in navigation and sailing, good teamwork, strong physical endurance.
 
 Jadharos is affiliated with none; he works as a hired hand.
 
-As a Helionite common seaman, Jadharos occupies a recognized social niche within Helionis society.
-
 ## Companions
 
 ### Patrons
 
-Jadharos's primary patrons are ship captains and merchants requiring crew members. This relationship provides both opportunity and obligation.
+Jadharos's primary patrons are ship captains and merchants requiring crew members. They decide whether he sails and what he is paid, and any of them can put him ashore for speaking against an order.
 
 ### Enemies
 

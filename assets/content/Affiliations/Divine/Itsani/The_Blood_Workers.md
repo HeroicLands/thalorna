@@ -60,6 +60,7 @@ data:
     shaqalob: rival
     tzumaqkalanil: nemesis
     pikultzumaq: nemesis
+    pikob: unaligned
   packFolder: pantheonitzani
 sohl: {system: {commonSkills: [tzenultqan]}}
 ---
@@ -74,7 +75,7 @@ They train at Ishtal'hun in [[affiliation-ixilankul|Ish'ilankul]], the Place of 
 
 ## The Working
 
-The Blood-Workers harness. A city's greatest workings wait on the city's tables, the city's ledger and the city's pyramid, and an army in the field has none of the three. The Blood-Workers carry substitutes for all of them.
+The Blood-Workers make the workings portable. A city's greatest workings wait on the city's tables, the city's ledger and the city's pyramid, and an army in the field has none of the three. The Blood-Workers carry substitutes for all of them.
 
 **The tables.** A band marches with copied day-tables, computed at [[affiliation-ishilanshulum|the Star House]] for the ground the army means to cross, and its **Bearer of the Tables** reads the day each dawn. Inside the reach of the cords the copies are as good as a city's. Beyond it, the Star House has marked each day as an answer it cannot vouch for, and the band speaks a working on such a day at its own risk and enters it as such.
 

@@ -33,7 +33,6 @@ data:
     nose: narrow
     brow: thin
     mouth: wide
-    extra_features: ["a ring of jade beads around the right wrist"]
   packFolder: kiichchikneokbaate
 ---
 

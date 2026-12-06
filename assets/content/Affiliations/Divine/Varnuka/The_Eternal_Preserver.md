@@ -53,7 +53,7 @@ Symbol
 : A balanced scale encircled by wheat
 
 Pronunciation
-: _MAH-ha-jah-yah_
+: _mah-hah-JAH-yah_
 
 Pantheon
 : [[affiliation-vrnkpnthn|Varnuka Pantheon]]
@@ -70,7 +70,7 @@ Some of her temples govern. At [[affiliation-dnrktjnpd|Danurkot]] her temple hal
 
 She is pictured as a serene matriarch, crowned with sheaves of wheat and holding a balanced scale. The scale is the scale of measure, the careful weighing that keeps an exchange honest, a portion fair, and giving and receiving in balance. Her color is the gold of ripe grain, and her seasons are the seasons of cultivation.
 
-Three objects carry the cult. The brass weighing scale is kept in village shrines and temples and used in ceremonial weighings at festivals. The sheaf of wheat is carried in procession, and a stalk of it is laid on the household shrine at the beginning of each harvest. The bowl of mixed grains is a sign of the wholeness that arises when many parts are kept in proper relation. Her servants are the **Nivara-Kshetras**, the spirits of the fields, who guard the sown ground, guide the rains and keep the ripening grain from blight.
+Her sacred objects come from the market and the field. The brass weighing scale is kept in village shrines and temples and used in ceremonial weighings at festivals. The sheaf of wheat is carried in procession, and a stalk of it is laid on the household shrine at the beginning of each harvest. The bowl of mixed grains is a sign of the wholeness that arises when many parts are kept in proper relation. Her servants are the **Nivara-Kshetras**, the spirits of the fields, who guard the sown ground, guide the rains and keep the ripening grain from blight.
 
 ### What the Devout Do
 

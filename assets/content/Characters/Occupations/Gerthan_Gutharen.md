@@ -402,15 +402,15 @@ Gerthan Gútharen is a 52-year-old man who stands 6'0" tall and is of medium bui
 
 # Dossier {#dossier}
 
-Born in [[place-thorgila|Thórgila]] to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage, Gerthan Gútharen is a tentmaker.
+Gerthan Gútharen is a tentmaker of [[place-thorgila|Thórgila]], born there to a freeman family of [[lore-tarvenanclt|Tarvenan]] heritage.
 
-Gerthan has been making tents and tarpaulins for the companies that march from the Thórgila valleys for over thirty years, and a Gútharen tent is known to stand through a mountain storm. He runs a busy workshop in [[place-thorgila|Thórgila]], often employing apprentices to keep up with demand. Although Gerthan is a skilled craftsman, he is stubborn and set in his ways, refusing to experiment with new materials or techniques.
+Gerthan has made tents and tarpaulins for the companies that march from the Thórgila valleys for over thirty years, and a Gútharen tent is known to stand through a mountain storm. He runs a busy workshop in the town and takes on apprentices to keep up with the orders. He is a skilled craftsman and a stubborn one, and he will not try a new cloth or a new way of cutting it.
 
 ## Psyche
 
 ### Personality
 
-Resistant to change, slow to adopt new methods.
+Gerthan is stubborn, and slow to take up any method he did not learn as an apprentice.
 
 ### Motivation
 
@@ -418,7 +418,7 @@ Gerthan wants the contract to make the tents for the autumn fair and for the com
 
 ### Strengths
 
-Experienced in making durable tents for harsh conditions, strong work ethic.
+His tents stand up to mountain weather, and he works as long as an order needs.
 
 ## Social
 
@@ -432,7 +432,7 @@ Gerthan's patrons are the captains of the companies who buy their tents at the a
 
 ### Enemies
 
-Younger tentmakers who see him as outdated.
+Younger tentmakers of the town, who call his work old-fashioned.
 
 ## Plot Hooks
 

@@ -33,13 +33,12 @@ data:
     nose: straight
     brow: heavy
     mouth: thin
-    extra_features: ["a polished bone staff of office"]
   packFolder: kiichchikixbaltzaku
 ---
 
 # Appearance {#appearance}
 
-Puq'em Tsul Q'aptel is a 47-year-old man who stands 5'6" tall with a heavy build. He has brown, sun kissed skin, short black hair, and dark brown eyes under heavy brows in a square face. He is proud, well fed and dressed in his house colors.
+Puq'em Tsul Q'aptel is a 47-year-old man who stands 5'6" tall with a heavy build. He has brown, sun kissed skin, short black hair, and dark brown eyes under heavy brows in a square face. He is proud, well fed and dressed in his house colors. He carries a polished bone staff of office.
 
 # Dossier {#dossier}
 

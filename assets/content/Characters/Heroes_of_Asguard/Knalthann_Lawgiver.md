@@ -17,9 +17,9 @@ data:
   gender: male
   species: humanflk
   born: unknown
-  height: 5' 11"
-  weight: 201 lbs
-  frame: heavy
+  height: 5' 8"
+  weight: 155 lbs
+  frame: light
   appearance:
     eye_color: blue
     hair_color: grey
@@ -368,15 +368,15 @@ Knalthann stands 5'8" with a slight, scholarly frame, weighing about 155 pounds.
 
 # Dossier {#dossier}
 
-Knalthann was born into a family of judges and lawmen, known for their strict adherence to the principles of fairness and justice. From a young age, he displayed a keen understanding of the law and an unwavering commitment to the truth. Knalthann traveled the lands, settling disputes and bringing justice to those who had been wronged. He was known for his impartiality and his ability to see through deception, earning the respect and admiration of both common folk and nobility. Knalthann carried with him a staff inscribed with Eidgar's runes, which he used to administer justice and maintain order.
+Knalthann was born into a family of judges and lawmen known for strict fairness. He understood the law from a young age and would not bend the truth for anyone. Knalthann traveled the lands, settling disputes and bringing justice to those who had been wronged. He was impartial and hard to deceive, and common folk and nobility alike trusted his judgments. Knalthann carried with him a staff inscribed with Eidgar's runes, which he used to administer justice and maintain order.
 
-The saga of Knalthann Lawgiver is told in the context of a great trial that took place in the town of [[place-logthul|Logthul]]. A powerful hersvald was accused of treason against the king, but the evidence was scarce, and the witnesses were divided. Knalthann arrived and spent days listening to testimonies, examining evidence, and meditating on the principles of [[affiliation-eidgar|Eidgar]]. On the day of the verdict, Knalthann revealed that he had discovered a hidden piece of evidence—an incriminating rune hidden within the accused's personal items. This revelation turned the trial on its head, leading to the hersvald's conviction. Knalthann's wisdom and dedication to justice earned him the title of Lawgiver, and his staff became a symbol of justice throughout the land.
+The saga of Knalthann Lawgiver turns on a great trial in the town of [[place-logthul|Logthul]]. A powerful hersvald was accused of treason against the king, but the evidence was scarce, and the witnesses were divided. Knalthann arrived and spent days listening to testimonies, examining evidence, and meditating on the principles of [[affiliation-eidgar|Eidgar]]. On the day of the verdict, Knalthann revealed that he had discovered a hidden piece of evidence—an incriminating rune hidden within the accused's personal items. The find reversed the course of the trial, and the hersvald was convicted. The verdict earned Knalthann the title of Lawgiver, and his staff became a symbol of justice throughout the land.
 
 ## Psyche
 
 ### Personality
 
-Knalthann is methodical and patient, possessing the kind of quiet authority that silences a room when he speaks. He listens far more than he talks, and when he does speak, his words are chosen with surgical precision. He has an extraordinary memory for details and can recall the specifics of trials he presided over decades ago. Despite his stern professional demeanor, Knalthann has a dry sense of humor and enjoys riddles and word games. He is deeply troubled by cases where the law produces unjust outcomes and spends sleepless nights wrestling with such contradictions.
+Knalthann is methodical and patient, and a room falls silent when he speaks. He listens far more than he talks, and when he does speak, he chooses his words exactly. He remembers the details of trials he presided over decades ago. Stern as he is in court, Knalthann has a dry sense of humor and enjoys riddles and word games. He is deeply troubled by cases where the law produces unjust outcomes and lies awake over them.
 
 ### Motivation
 
@@ -384,7 +384,7 @@ Knalthann seeks to codify the scattered oral laws of the northern peoples into a
 
 ### Strengths
 
-Knalthann's legal knowledge is encyclopedic, encompassing the traditions of dozens of clans and settlements. His runic staff can compel truth from witnesses, though he uses this power sparingly and only in the most serious cases. His reputation for absolute impartiality means that even bitter enemies will accept his judgments, making him one of the few people who can mediate between warring clans.
+Knalthann knows the legal traditions of dozens of clans and settlements. His runic staff can compel truth from witnesses, though he uses this power sparingly and only in the most serious cases. His reputation for absolute impartiality means that even bitter enemies will accept his judgments, making him one of the few people who can mediate between warring clans.
 
 ## Social
 
@@ -411,4 +411,4 @@ The Lawspeaker's Kidnapping
 : Knalthann has been abducted by the Rune Forgers, who plan to force him to authenticate their false evidence. The party must rescue him before the criminals can compel his cooperation.
 
 Justice Undone
-: A man Knalthann convicted years ago has escaped imprisonment and is murdering the witnesses who testified against him. The twist: new evidence suggests the man may have been innocent all along.
+: A man Knalthann convicted years ago has escaped imprisonment and is murdering the witnesses who testified against him. Yet new evidence suggests the man may have been innocent all along.

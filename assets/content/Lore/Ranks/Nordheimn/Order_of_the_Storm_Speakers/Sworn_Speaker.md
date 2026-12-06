@@ -8,7 +8,7 @@ tags: []
 data: {culture: nordheimnclt}
 ---
 
-A [[lore-ordrcandidrnk|Candidate of a Sworn Order]], called a Storm-Aspirant, at [[place-thrumufjall|Thrumufjall]] who has passed the martial and the devotional examinations still faces the third, which is the storm: if it finds nothing in him, he goes home, however good he is.
+A Storm-Aspirant, the order's [[lore-ordrcandidrnk|Candidate of a Sworn Order]] at [[place-thrumufjall|Thrumufjall]], who has passed the martial and the devotional examinations still faces the third, which is the storm: if it finds nothing in him, he goes home, however good he is.
 
 ## What This Standing Is
 
@@ -28,7 +28,7 @@ He keeps the [Hammer Held]{.name data-type="lore/law"}, the [Storm Honored]{.nam
 
 ## Offices Open at This Standing
 
-None above the rank itself short of advancement to [[lore-ordrseniorrnk|Senior of a Sworn Order]] as Storm-Captain.
+Storm-Captain, on advancement to [[lore-ordrseniorrnk|Senior of a Sworn Order]].
 
 ## Where This Standing Is Held
 

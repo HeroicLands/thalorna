@@ -35,7 +35,6 @@ data:
     nose: aquiline
     brow: straight
     mouth: thin
-    extra_features: ["a severer's obsidian blade worn at his neck"]
   packFolder: kiichchikixilankul
 ---
 

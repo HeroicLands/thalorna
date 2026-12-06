@@ -14,7 +14,7 @@ Destructive and unpredictable, bulls are powerful animals that can quickly becom
 
 ## Human Personality
 
-Strength and strong feeling mark a Bull person, who turns aggressive when provoked. The reaction, when it comes, is forceful.
+A Bull person is strong and feels strongly, and turns aggressive when provoked. The reaction, when it comes, is forceful.
 
 Physical
 : Thick, muscular neck and broad shoulders; imposing stance.

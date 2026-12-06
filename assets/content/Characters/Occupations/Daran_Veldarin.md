@@ -396,15 +396,15 @@ sohl:
 
 # Appearance {#appearance}
 
-Daran Véldarin is a 40-year-old man who stands 6'3" tall and is of heavy build, the kind of frame earned through years of drill and hard riding rather than careful diet. He has a diamond face with defined cheekbones, a lined forehead and a rounded jaw that leads to a blunt chin. His gray eyes sit beneath heavy brows, and he has the steady, appraising stare of a man used to sizing people up quickly. A nose broken and set at least once and firm, unyielding lips complete his features. He has pale skin with a smooth complexion, and his auburn hair is cropped short in the soldier's fashion. He wears a mail shirt under a surcoat bearing the arms of the [[affiliation-kngdmlvndr|Crown of Élavendre]] as a matter of course, and carries his warhammer as other men carry a walking stick.
+Daran Véldarin is a 40-year-old man who stands 6'3" tall and is of heavy build, a frame earned through years of drill and hard riding. He has a diamond face with defined cheekbones, a lined forehead and a rounded jaw that leads to a blunt chin. His gray eyes sit beneath heavy brows, and he has the steady, appraising stare of a man used to sizing people up quickly. A nose broken and set at least once and firm, unyielding lips complete his features. He has pale skin with a smooth complexion, and his auburn hair is cropped short in the soldier's fashion. He wears a mail shirt under a surcoat bearing the arms of the [[affiliation-kngdmlvndr|Crown of Élavendre]] as a matter of course, and carries his warhammer as other men carry a walking stick.
 
 # Dossier {#dossier}
 
-Daran Véldarin is the captain of the crown's garrison at [[place-elanmere|Elanmere]], the force that answers for order in the district around the lake town, patrols the forest margin and the lake road, and investigates the crimes and heresies of a wide rural country. He was born to the [[affiliation-hseveldarin|House of Véldarin]], a minor noble family of the [[lore-elavendriclt|Élavendri]] with a long tradition of service on the kingdom's borders. His father commanded a garrison; his grandfather died fighting border raiders. Daran took to the sword with an aptitude that surprised no one. He was strong, aggressive and possessed of the kind of presence that makes other men fall in line without quite knowing why.
+Daran Véldarin is the captain of the crown's garrison at [[place-elanmere|Elanmere]], the force that answers for order in the district around the lake town, patrols the forest margin and the lake road, and investigates the crimes and heresies of a wide rural country. He was born to the [[affiliation-hseveldarin|House of Véldarin]], a minor noble family of the [[lore-elavendriclt|Élavendri]] with a long tradition of service on the kingdom's borders. His father commanded a garrison; his grandfather died fighting border raiders. Daran took to the sword early and well. He was strong and aggressive, and other men fell in line behind him.
 
 He went to the border garrisons at sixteen and earned a commission by twenty. Stationed at a frontier post, he saw raiders and bandits who respected nothing but force, and he watched [[affiliation-bardicolgs|the Bardic Circle]] send envoys to men who understood only the blade and [[affiliation-groveconcl|the Grove Council]] debate while villages burned. The Élavendri way of wisdom and contemplation struck him not as noble but as a kind of cowardice, and he has never entirely hidden that he thinks so.
 
-Over the next twenty years he rose through the garrison at Elanmere and earned his captaincy on merit. He is a strong fighter and a decisive commander, his forty men respect him because he leads from the front, and his men catch more bandits and recover more stolen goods than any comparable company in the kingdom. None of this is pretense. Daran is, by any honest measure, a capable officer.
+Over the next twenty years he rose through the garrison at Elanmere and earned his captaincy on merit. He is a strong fighter and a decisive commander, his forty men respect him because he leads from the front, and his men catch more bandits and recover more stolen goods than any comparable company in the kingdom.
 
 He has also reached his ceiling. Officers who wish to rise beyond a captaincy must show they can manage the political landscape as well as the physical one, and Daran manages it badly. He attends the functions he is expected to attend and says the correct things, mostly in the correct order, but the courtesies sit on him like borrowed clothing. He has been reprimanded twice: once for a questioning that left a suspect unable to stand at his own trial, and once for a curt exchange with a Bardic Circle envoy that crossed from blunt into discourteous. His record saved him both times. His superiors value what he does and have passed him over twice for anything more, and he tells himself it does not matter.
 
@@ -444,11 +444,11 @@ Daran believes that strength earns authority and that authority must be exercise
 
 ### Strengths
 
-Daran is a dangerous fighter, heavy, skilled with his warhammer and hardened by years on the frontier. His command is extraordinary, he knows the country around Elanmere intimately, and he organizes the garrison’s patrols.
+Daran is a dangerous fighter, heavy, skilled with his warhammer and hardened by years on the frontier. His soldiers follow his orders without hesitation, he knows the country around Elanmere intimately, and he organizes the garrison’s patrols.
 
 ### Weaknesses
 
-He cannot work outside his element: anything that needs political judgment or social grace exposes the gap between what he is and what the kingdom expects of its officers. His contempt for the Élavendri way blinds him to its strengths, and his low empathy makes him a poor judge of loyalty.
+He cannot work outside his element: anything that needs political judgment or social grace exposes the gap between what he is and what the kingdom expects of its officers. His contempt for the Élavendri way blinds him to its strengths, and he gives little thought to what other men feel, which makes him a poor judge of loyalty.
 
 ## Social
 

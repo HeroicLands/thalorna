@@ -32,27 +32,19 @@ data:
         title: Master
         description: >-
           A master of one of the craftsmen's guilds, a ship-designer of the Design Yards first among them, or a fellow of an academy.
-      - level: 5
-        title: House Head
-        description: Master of a merchant house or of one of the city's old noble families, its name and its vote.
-      - level: 6
-        title: Councilor
-        description: >-
-          Sitting on the council for the merchant houses, the craftsmen's guilds, the academies or the old families.
-      - level: 7
-        title: First of the Council
-        description: Presiding over the council for his term, and holding the city's seal while he does.
     offices:
       First of the Council: >-
-        Held by a Councilor, elected by the council for a fixed term. Presides over the council and holds the city's seal.
+        Held by a Freeman or a Master who sits on the council, elected by the council for a fixed term. Presides over the council and holds the city's seal.
       Councilor of the Houses: >-
-        Held by a Councilor named by the merchant houses. Speaks for the trade of the Painted Harbor.
+        Held by a Freeman who heads a merchant house, named by the merchant houses. Speaks for the trade of the Painted Harbor.
       Councilor of the Crafts: >-
-        Held by a Councilor named by the craftsmen's guilds, usually a master shipwright of the Design Yards.
+        Held by a Master named by the craftsmen's guilds, usually a master shipwright of the Design Yards.
       Councilor of the Academies: >-
-        Held by a Councilor named by the academies, usually the head of the Academy of the Tides.
+        Held by a Master named by the academies, usually the head of the Academy of the Tides.
       Councilor of the Old Families: >-
-        Held by a Councilor named by the old noble families, whose seats are older than the guilds' presence in the city.
+        Held by a Freeman who heads an old noble family, named by the old families, whose seats are older than the guilds' presence in the city.
+      House Head: >-
+        Held by a Freeman. Masters a merchant house or one of the city's old noble families, its name and its vote.
   seat: bazunel2
   population: {actual: 2000000}
   territorial_population: {actual: 2000000}
@@ -119,7 +111,7 @@ The city's academies are modest beside those of [[place-helionis|Helionis]] or t
 
 ## Commerce and Currency {#commerce}
 
-Bazunel's studios and yards are paid in the [[lore-trzlncrncy|Taruzelian currency]], the Confederation's own system under the [[affiliation-merazuni|Merazuni]] of the [[affiliation-vezakuni|Vezakuni]]. It uses the Vilérian denominations (Solden, Ardin and Bit), but Taruzelian reserves back it rather than the Vilérian reserves of [[affiliation-tarmex|the Tarmeks Orzan]], and its Solden is slightly underweight by the Vilérian standard. Merazuni-affiliated moneylenders do the city's banking. Neither side's script crosses the border: Vilérian paper is not honored here, and Taruzelian paper is not honored in Vilérian territory.
+Bazunel's studios and yards are paid in the [[lore-trzlncrncy|Taruzelian currency]], the Confederation's own system under the [[affiliation-merazuni|Merazuni]] of the [[affiliation-vezakuni|Vezakuni]]. It uses the Vilérian denominations (Solden, Ardin and Bit), but Taruzelian reserves back it rather than the Vilérian reserves of [[affiliation-tarmex|the Tarmeks Orzan]], and its Solden is slightly underweight by the Vilérian standard. Merazuni-affiliated moneylenders do the city's banking. Neither side's scrip crosses the border: Vilérian paper is not honored here, and Taruzelian paper is not honored in Vilérian territory.
 
 ## History {#history}
 

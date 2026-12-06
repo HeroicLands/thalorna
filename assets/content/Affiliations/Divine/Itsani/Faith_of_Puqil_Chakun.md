@@ -66,7 +66,7 @@ data:
   economy: []
   lore: [puqilchaqundty]
   parents: [itzanpnthn]
-  relations: {itzanpnthn: aligned}
+  relations: {itzanpnthn: aligned, tzumaqkalanil: nemesis}
   packFolder: pantheonitzani
 sohl: {system: {commonSkills: [puqilchaqun]}}
 ---

@@ -4,7 +4,7 @@ name: {full: Vilérian Steps, en: [The Legions' Ramp]}
 type: place
 subType: feature
 description: "The siege ramp and two level camps the legions built on the mountainside below Argirteikhos in the Two Winters, where the city's own garrison drills, its children play, and its monks say their gate-stander went down to read the terms."
-tags: [ramp, siege, byzaria, hellad]
+tags: [siege, byzaria, hellad]
 data:
   demonym: null
   lore: []

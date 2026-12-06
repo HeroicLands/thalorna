@@ -12,7 +12,7 @@ data:
   occupation: First of the Council
   culture: taruzelianclt
   homes: [yamuzel2]
-  affiliations: {yamuzel: {rank: 6, office: First of the Council}}
+  affiliations: {yamuzel: {rank: 3, office: [Councilor, First of the Council]}}
   gender: female
   species: humanflk
   born: "663.194"

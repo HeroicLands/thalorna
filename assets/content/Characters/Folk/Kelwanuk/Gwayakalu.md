@@ -32,7 +32,6 @@ data:
     nose: straight
     brow: arched
     mouth: small
-    extra_features: [counting cords of cedar bark at her belt]
   packFolder: kiichchikkelwanuk
 ---
 

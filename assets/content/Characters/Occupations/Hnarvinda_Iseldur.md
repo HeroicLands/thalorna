@@ -405,9 +405,9 @@ Hnarvinda Iseldur is a 33-year-old woman who stands 5'10" tall and is of moderat
 
 # Dossier {#dossier}
 
-Born in the [[place-nordheim|Nordheim]] region to a freeman family of [[lore-nordheimnclt|Nordheimn]] heritage, Hnarvinda Iseldur is a woodcutter.
+Hnarvinda Iseldur is a woodcutter of the forest near Odholm, in [[place-nordheim|Nordheim]], a [[lore-nordheimnclt|Nordheimn]] freewoman from a family of woodcutters who fells with her brothers' crew.
 
-Hnarvinda grew up in a family of woodcutters and took to the trade naturally. She is known for her quick work and for finding her way through dense forest to the best trees for cutting. She works alongside her brothers, who have come to respect her skill and knowledge of the craft. Despite the physical demands of the job, she enjoys the work and feels free in the forest.
+She took to the trade young. She works fast and can find her way through dense forest to the best trees, so the crew relies on her to choose where it cuts. Her brothers respect her skill and have only lately taken her as an equal. She likes the heavy work and feels free in the forest.
 
 ## Psyche
 

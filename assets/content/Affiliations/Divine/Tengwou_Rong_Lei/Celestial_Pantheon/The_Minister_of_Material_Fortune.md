@@ -6,7 +6,7 @@ name:
   tant: [Fawo, Falou Sei]
 type: affiliation
 subType: faithtradition
-description: "Prosperity."
+description: "The Bureau of Allocation in the Celestial Order, which distributes harvest and commercial fortune by each household's moral ledger."
 tags: [pantheon]
 data:
   banner: faithbnr
@@ -81,14 +81,9 @@ Domain
 Parent
 : [[affiliation-tengwouronglei|Tengwou Rong Lei]]
 
-In Fawo's teaching, prosperity is allocated, not granted. Falou Sei holds the schedules by which harvest quality and
-commercial fortune are distributed, and a merchant house's good years are its allocation rather than
-its luck—a distinction the Tantsou consider obvious and foreigners find bleak.
+A merchant house's good years are its allocation, not its luck. Falou Sei, Fawo's Bureau of Allocation, holds the schedules by which harvest quality and commercial fortune are distributed according to the moral ledger: a merchant who prospers does so because the household's ledger is favorable, and one who fails has been placed in spiritual deficit. The Tantsou consider this obvious and foreigners find it bleak, and the doctrine makes poverty a moral judgment.
 
-The bureau is in perpetual conflict with [[affiliation-nuowo|Nwowo]], the Bureau of Returns, over whether
-a given resource should be distributed or reclaimed, and the two file counter-petitions against one
-another as a matter of routine. Merchants who understand this pay to have their filings timed for
-when Falou Sei is winning.
+The bureau is in perpetual conflict with [[affiliation-nuowo|Nwowo]]'s Bureau of Returns over whether a given resource should be distributed or reclaimed, and the two file counter-petitions against each other as routine. Merchants who understand this pay to have their filings timed for when Falou Sei is winning.
 
 ### Lesser Spirits
 

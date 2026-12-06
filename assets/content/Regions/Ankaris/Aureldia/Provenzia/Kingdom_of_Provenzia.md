@@ -260,15 +260,15 @@ sohl: {system: {commonSkills: [provnzlng]}}
 
 The Kingdom of Provénzia is a prosperous, cultured realm in the southwest of [[place-aureldirgn|Aureldia]], and it holds the land of the [[place-provenzrgn|Provénzia Region]]. Its king, [[being-kralenldrvn|Kralen Lédravren]] of [[affiliation-hseledravren|House Lédravren]], reigns from [[place-jalnazdal|Jalnasdal]] on the warm southern coast over some five million people, Provénzian city-dwellers and the Tanevar of the old country. He reigns under the [[lore-chrtrrghts|Charter of Rights]], which binds him to take counsel of the [[affiliation-councilpeers|Council of Peers]], to levy only by the estates' consent and to leave the chartered cities their own law.
 
-The kingdom won its independence from the [[affiliation-vylarinmpr|Vilérian Empire]] roughly a century ago, in [[lore-charterwar|the War of the Charter]], fought for the estates' rights against a _therkos_ (governor) rather than for a crown against an emperor. That is long enough that the memory of imperial rule has faded into a sense of cultural inheritance rather than resentment. Provénzia took the best of Vilérian civilization, its law, its learning and its architecture, and married it to a native tradition of artistic expression and courtly refinement.
+The kingdom won its independence from the [[affiliation-vylarinmpr|Vilérian Empire]] roughly a century ago, in [[lore-charterwar|the War of the Charter]], fought for the estates' rights against a _therkos_ (governor) rather than for a crown against an emperor. A century is long enough that Provénzians count the Empire's rule as part of their inheritance, not as a grievance. Provénzia took the best of Vilérian civilization, its law, its learning and its architecture, and married it to a native tradition of artistic expression and courtly refinement.
 
 The tension that defines its present is the oldest one in it: a crown that wants to govern and a Council that makes it pay for every act, with the magnates' rivalries deciding which side the Council takes.
 
 ## How It Is Ruled {#how-it-is-ruled}
 
-The king decides, and the Charter decides what he may decide alone. He appoints and dismisses the great officers, grants land and office, makes war and peace and keeps the high justice. He takes counsel of the Council of Peers on war, the great offices and the crown's grants, and a levy needs the estates' consent, which the crown asks for in the Council. The major cities keep chartered rights, among them self-governance on local matters, under their own councils, and the crown's officers do not govern inside their walls. This produces a political culture of negotiation and consensus that is more stable than Viléria's factional scheming, though no less intricate.
+The king decides, and the Charter decides what he may decide alone. He appoints and dismisses the great officers, grants land and office, makes war and peace and keeps the high justice. He takes counsel of the Council of Peers on war, the great offices and the crown's grants, and a levy needs the estates' consent, which the crown asks for in the Council. The major cities keep chartered rights, among them self-governance on local matters, under their own councils, and the crown's officers do not govern inside their walls. This produces a politics of negotiation and consensus, more stable than Viléria's factional scheming and just as tangled.
 
-The crown's relationship with the [[affiliation-ordoarcanis|Thordimalon]] is distinctive: Provénzia welcomes the Arcane Order but insists on royal oversight of its activities. Mages in Provénzia answer to the crown as well as to the Arcane Order, a compromise that irritates the Arcane Order's leadership but has produced a more open magical culture than exists anywhere else in the [[place-midhalnrgn|Midhalión Region]].
+The crown welcomes the [[affiliation-ordoarcanis|Thordimalon]] and insists on royal oversight of what it does. Mages in Provénzia answer to the crown as well as to the Arcane Order, a compromise that irritates the Arcane Order's leadership but has produced a more open magical culture than exists anywhere else in the [[place-midhalnrgn|Midhalión Region]].
 
 ### The Great Officers
 
@@ -346,7 +346,7 @@ The crown has two standing forces and calls a levy for the rest. The Western Arm
 
 ## Commerce and Currency {#commerce}
 
-Kingdom of Provénzia uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-script system through [[affiliation-danvar|the Danvar]]-member moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. Kingdom of Provénzia is a post-imperial commonwealth member—it participates fully in the trade and banking infrastructure of the Vilérian system but is not subject to imperial governance or imperial taxation. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
+Kingdom of Provénzia uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-scrip system through [[affiliation-danvar|the Danvar]]-member moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. Kingdom of Provénzia is a post-imperial commonwealth member—it participates fully in the trade and banking infrastructure of the Vilérian system but is not subject to imperial governance or imperial taxation. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
 
 The crown lives on its own estates, on the tolls of its roads and ports, and on the salt of the southern coast, and it borrows from the coastal houses when those fall short.
 
@@ -382,7 +382,7 @@ The chartered cities, [[place-valarencity|Válaren City]] and [[place-kalveza|Ka
 
 Provénzia's identity is built on beauty, learning, and refinement. Its learning is kept at [[place-aureliane|Aurelane]], in three academies: the [[affiliation-acadrhetrc|Academy of Philosophy and Rhetoric]], the [[affiliation-acadlaw|Academy of Law]] and the [[affiliation-acadmedcn|Academy of Medicine and Manuscripts]]. The arts are the patrons' and the cities', and the [[affiliation-ordoarcanis|Thordimalon]] teaches magical theory under the crown's oversight. The Provénzian court is the most elegant in the western part of the [[place-ankrscntnnt|Ankaris Continent]], and its fashions, music, and literary forms set the standard for aristocratic culture across the region.
 
-This emphasis on culture is not mere decoration. Provénzians believe that civilization's highest expression is artistic and intellectual achievement, and they invest accordingly. Patronage of scholars, artists, and musicians is not just expected of the nobility—it is the primary measure of a noble house's prestige.
+Provénzians hold that civilization's highest expression is artistic and intellectual achievement, and they spend accordingly: every noble house is expected to keep scholars, artists, and musicians, and its patronage is the primary measure of its prestige.
 
 ## History {#history}
 

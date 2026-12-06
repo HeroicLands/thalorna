@@ -30,7 +30,7 @@ data:
     hair_style: cropped
     facial_hair: stubble
     face_shape: square
-    nose: broken
+    nose: crooked
     brow: heavy
     mouth: thin
     extra_features: [a nose broken twice and a wall-name tattooed in short strokes on his forearm]

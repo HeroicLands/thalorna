@@ -25,7 +25,7 @@ data:
     eye_color: dark_brown
     hair_color: black
     skin_color: brown
-    complexion: [smooth]
+    complexion: [smooth, chapped]
     hair_texture: straight
     hair_style: short
     facial_hair: none
@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: heavy
     mouth: full
-    extra_features: ["chapped hands"]
   packFolder: kiichchikkuxiixbal
 ---
 

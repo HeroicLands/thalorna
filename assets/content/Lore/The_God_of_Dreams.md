@@ -7,7 +7,7 @@ tags: [deity, elder-races, senali, khazari, dreams, light]
 data: {packFolder: pantheons}
 ---
 
-The God of Dreams—a deity of dreams, light, and the stewardship of the natural world—is the oldest continuously worshipped god in [[place-worldthlrn|Thalorna]]. The [[lore-flksenali|Senali Folk]] and [[lore-flkkhazar|Khazár Folk]] each venerated this god for millennia before the first human civilizations arose. Every human faith that touches this deity's domains is, knowingly or not, derivative of the elder races' original worship.
+The God of Dreams—a deity of dreams, light, and the stewardship of the natural world—is the oldest continuously worshipped god in [[place-worldthlrn|Thalorna]]. The [[lore-flksenali|Senali Folk]] and [[lore-flkkhazar|Khazár Folk]] each venerated this god for millennia before the first human civilizations arose, and the elder races hold that every human faith that touches this deity's domains derives, knowingly or not, from their original worship.
 
 The Senali and Khazari do not acknowledge the human faiths as legitimate expressions of their god. They tolerate them.
 
@@ -25,7 +25,7 @@ The Senali and Khazari do not acknowledge the human faiths as legitimate express
 | [[affiliation-ashanpnthn\|Ashaian]]              | Zárvanya                                   | Female                  | Dreams, celestial visions, omens                                                                 |
 | [[affiliation-vrnkpnthn\|Varnuka]]               | _(unnamed)_                                | —                       | Worshipped indirectly through the Svapnadevas (the Dreaming Host), divine servants of this deity |
 
-The Senali and Khazari both regard the deity as beyond mortal categories of gender—the human tendency to assign male or female identity is seen as a limitation of younger minds. The Senali name, **Aulveira**, evokes radiance and the living dream; the Khazari name, **Lubát**, speaks of the light that endures in deep places and the wisdom found in patient craft. These are not translations of each other—they reflect genuinely different relationships with the same divine presence.
+The Senali and Khazari both regard the deity as beyond mortal categories of gender—the human tendency to assign male or female identity is seen as a limitation of younger minds. The Senali name, **Aulveira**, evokes radiance and the living dream; the Khazari name, **Lubát**, speaks of the light that endures in deep places and the wisdom found in patient craft. The two names are not translations of each other: each records a different relationship with the same divine presence.
 
 ## The Senalian Tradition
 
@@ -46,16 +46,16 @@ The Khazari recognize Lubát and ask little of the god. The Deep Folk share even
 
 ## The Old Compact
 
-Before the sundering of the [[lore-flksenali|Senali]] and [[lore-flkkhazar|Khazari]], both elder races worshipped this deity together—or at least in parallel, under the terms of the Old Compact. Whatever shattered the Compact shattered this shared worship as well. The Senali and the Khazari have not spoken to each other in thousands of years, and their traditions have diverged completely. Whether Aulveira and Lubát would even recognize each other's rites is an open question—one that neither race has any interest in answering.
+Before the sundering of the [[lore-flksenali|Senali]] and [[lore-flkkhazar|Khazari]], both elder races worshipped this deity together—or at least in parallel, under the terms of the Old Compact. [[lore-fallkhazturn|The Fall of Khazartúrn]] in 2427 BF shattered the Compact, and this shared worship with it. On [[place-eilwith|Eilwìth]] a sub-group of each race later joined in a single kingdom, which ended when its Senali king was killed at [[place-threesisters|the Three Sisters]]. In [[affiliation-tantsouempr|Tantsou]] the Senali and the Khazari still live as close neighbors. Elsewhere the two races have not spoken to each other in thousands of years, and their traditions have diverged completely. For the worshippers of each, whether Aulveira and Lubát would even recognize each other's rites is an open question, and one that neither race has any interest in answering.
 
 ## Human Adoption
 
-How humans first encountered this deity is unclear. The Asguardian tradition holds that Bjart revealed himself to the first seers of the north; the Aureldian tradition claims Zunelas appeared to the dream-oracles of ancient [[place-helionis|Helionis]]. The elder races, if asked, would note that humans have a gift for stumbling into things that were not meant for them and then claiming they discovered something new.
+How humans first encountered this deity is unclear. The Asguardian tradition holds that Bjart revealed himself to the first seers of the north; the Aureldian tradition claims Zunelas appeared to the dream-oracles of ancient [[place-helionis|Helionis]]. The elder races hold that humans have a gift for stumbling into things not meant for them and then claiming to have discovered them.
 
 Every major human pantheon makes provision for this deity—under one name or another, the god of dreams has a place in every theological framework. But across all cultures, active worship is unusual. This is not a god of warriors, farmers, or merchants. The faithful are overwhelmingly mystics, seers, dream-interpreters, and those who live at the boundary between the waking world and what lies beyond it. In most communities, a village might have a shrine to this deity tucked in a quiet corner, visited occasionally for dream interpretation or before a difficult journey, but rarely the center of religious life.
 
 The notable exception is the [[affiliation-ordoarcanis|Thordimalon]]. Practitioners of [[affiliation-neumenos|Neumenos]], the College of Spirit, are frequently drawn to this deity—particularly in the Aureldian form as Zunelas—because of the deep resonance between the deity's dream-domain and the College's work with the spirit realm. This connection is informal rather than institutional; the Arcane Order as a whole takes no official position on religious devotion. But in practice, a disproportionate number of Spirit convocation members maintain private devotion to Zunelas, and some of the most accomplished spirit-workers credit their breakthroughs to dreams they believe were divinely sent.
 
-Regardless of origin, the human faiths regard their prayers and dreams as genuine expressions of a real divine connection—they hold that the deity answers human prayers and sends dreams to human worshippers. The relationship is simply younger, shallower, and filtered through cultural assumptions that the elder races find alternately amusing and baffling.
+Whatever their origin, the human faiths hold that the deity answers human prayers and sends dreams to human worshippers. To the elder races the human relationship is younger, shallower and filtered through cultural assumptions they find alternately amusing and baffling.
 
 For details on the human traditions, see [[affiliation-bjartur|Faith of Bjart]] (Asguardian), [[affiliation-zunelas|Faith of Zunelas]] (Aureldian), [[affiliation-naliktzuqal|Nal'ik Ts'uqal]] (Itsani), [[affiliation-nehleat|Nehle'at]] (Khelathi), [[affiliation-meiwo|Mei Sei]] (Tantsou), [[affiliation-zarvanya|Zárvanya]] (Ashaian), and the [[affiliation-svapnadevas|Svapnadevas]] (Varnuka—who revere the deity's servants rather than the deity itself).

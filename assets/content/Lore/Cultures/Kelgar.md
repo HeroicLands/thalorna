@@ -76,7 +76,7 @@ A clan's **war-chief** leads its riders, chosen by their acclaim and kept while 
 
 The dead go to **Kalmara's pasture**, a glen without winter where every beast a person gave away in life is waiting for them. What a Kelgar kept stays behind. At a burial the people who received cattle from the dead stand at the grave and say so, one by one, and the shaman counts the herd the dead person drives into the pasture.
 
-This is why the giving-out is not generosity but sense. A rider gives the year's winnings away quickly, because a beast given is a beast kept forever; an old Kelgar spends the last years giving away the herd they built; and a Kelgar who dies with a full pen and no one to speak at the grave goes into Kalmara's pasture alone. It is also why a cattle-price for a killing is paid in full, beast by beast: the beasts go with the dead.
+The belief makes the giving-out a matter of sense. A rider gives the year's winnings away quickly, because a beast given is a beast kept forever; an old Kelgar spends the last years giving away the herd they built; and a Kelgar who dies with a full pen and no one to speak at the grave goes into Kalmara's pasture alone. It is also why a cattle-price for a killing is paid in full, beast by beast: the beasts go with the dead.
 
 The living cannot reach the dead, but they can add to their herd. A family that gives a beast in a dead person's name, to the old or to a widow, has the gift spoken at the drive up as part of that person's herd. The shamans charge nothing for it.
 

@@ -412,7 +412,7 @@ She is patient with a hesitant customer and reckless with an interesting design.
 
 ## Social
 
-Her workshop serves merchant households, their creditors and the visitors to the drove fair. She buys metal through the town's traders and worships with [[affiliation-sacredforge|The Sacred Forge]]. A repaired clasp pays for the wax she uses to try another design.
+Her workshop serves merchant households, their creditors and the visitors to the drove fair. She buys metal through the town's traders and worships with [[affiliation-sacredforge|The Sacred Forge]]. A repaired clasp pays for the wax she uses to try another design. [[being-edmndwlfrd|Harred Wolford]] buys her clasps for his better coats, and the two have not settled which fastening best survives a wet winter.
 
 ## Plot Hooks
 

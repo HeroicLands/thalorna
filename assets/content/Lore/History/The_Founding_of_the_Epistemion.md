@@ -48,8 +48,8 @@ data:
       unresolved: []
 ---
 
-The Founding of the Epistémion established the most significant of the institutions of [[place-helionis|Helionis]]: the
-[[affiliation-panepistmm|Epistémion]]—the _place of all knowledge_, a Helonik name
+The Founding of the Epistémion established the [[affiliation-panepistmm|Epistémion]] of [[place-helionis|Helionis]]—the
+_place of all knowledge_, a Helonik name
 the Vilérians kept when the schools came under their rule, and which these pages also call the Academy of Knowledge.
 
 It was conceived as a federation of all philosophical inquiry. Each city-state had its own scholarly
@@ -58,7 +58,7 @@ Epistémion was an attempt to unite them under a shared framework of standards a
 It was not a guild or a government body: it maintained its standards through peer reputation and
 scholarly consensus rather than legal authority, and it had no power to compel anyone.
 
-For roughly a century the arrangement flourished, and the colleges were roughly equal. Its [College of
+For roughly sixty-five years the arrangement flourished, and the colleges stood about equal. Its [College of
 Arcane Philosophy]{.name data-type="affiliation"} developed the foundational theories of elemental classification, oppositional
 forces and structured magical practice—but the arcane was one college among many, and in its
 original form the Epistémion gave equal standing to the study of ethics, logic, law, the nature of

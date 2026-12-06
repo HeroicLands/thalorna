@@ -378,9 +378,9 @@ Gnurthselda stands 5'3" with a lean, weathered frame that has been carved down t
 
 # Dossier {#dossier}
 
-Gnurthselda Hafringur was born to a shield-maiden lineage in [[place-nordheim|Nordheim]]'s frozen northern coast. Her mother, [Mirvinda Stormborn]{.name data-type="being/npc"}, was famous along the fjord at [[place-thraldfjord|Thraldfjord]]: a warrior who commanded a crew of twenty raiders and died defending her hold against an Ibeerian incursion when Gnurthselda was barely four winters old. Gnurthselda has no memory of her mother, only the stories—how Mirvinda stood alone in a mountain pass, holding back thirty soldiers until the rest of her crew escaped. Those stories became a weight.
+Gnurthselda Hafringur was born to a shield-maiden lineage in [[place-nordheim|Nordheim]]'s frozen northern coast. Her mother, [Mirvinda Stormborn]{.name data-type="being/npc"}, was famous along the fjord at [[place-thraldfjord|Thraldfjord]]: a warrior who commanded a crew of twenty raiders and died defending her hold against an Ibeerian incursion when Gnurthselda was barely four winters old. Gnurthselda has no memory of her mother, only the stories—how Mirvinda stood alone in a mountain pass, holding back thirty soldiers until the rest of her crew escaped—and she has measured herself against them all her life.
 
-Her father, [Gnirthmil the Smith]{.name data-type="being/npc"}, remarried quickly to a merchant woman and wanted Gnurthselda to abandon the warrior's path. He built her a life in trade, away from fighting. But at fourteen, Gnurthselda watched her father's new wife's nephew push a merchant off a dock during a dispute, and nobody moved to stop him. Something in her broke. She took up her mother's spear, left her father's house without farewell, and presented herself to the [Skraldborg fort]{.name data-type="place/structure"} commander demanding service as a shield-maiden in the traditional way.
+Her father, [Gnirthmil the Smith]{.name data-type="being/npc"}, remarried quickly to a merchant woman and wanted Gnurthselda to abandon the warrior's path. He built her a life in trade, away from fighting. But at fourteen, Gnurthselda watched her father's new wife's nephew push a merchant off a dock during a dispute, and nobody moved to stop him. That settled it. She took up her mother's spear, left her father's house without farewell, and presented herself to the [Skraldborg fort]{.name data-type="place/structure"} commander demanding service as a shield-maiden in the traditional way.
 
 The fort's hersvald **[[being-vruthvirhrun|Vruthvir Hrundendik]]** laughed at her—a girl, barely taller than his adolescent son, claiming warrior status. He gave her a job mucking stalls and said she could train if she kept working. Gnurthselda never asked for easier treatment. For twenty-five years, she has served the fortress: first as an unpaid trainee, then as irregular cavalry, eventually as professional soldier-for-hire during the Taruzelian independence conflicts. She has killed seventeen people in direct combat—a modest number, but each one documented in the fortress records. The younger soldiers claim her spear moves like water flowing around stone.
 
@@ -390,25 +390,25 @@ Now at forty years old, she is graying, scarred, and the only woman in Skraldbor
 
 ### Personality
 
-Gnurthselda speaks rarely and never wastes words. She observes people the way a hunter observes prey—noting habits, weaknesses, patterns. This makes her appear cold, but those who have worked closely with her recognize a grim compassion. She is disgusted by casual cruelty and will walk away from commissions involving the abuse of the helpless. She respects only two things in humans: competence and honor. Everything else is noise.
+Gnurthselda speaks rarely and never wastes words. She watches people the way a hunter watches game, noting habits, weaknesses and patterns. It makes her seem cold, but those who have worked closely with her know her grim compassion. Casual cruelty disgusts her, and she walks away from any commission that involves abusing the helpless. She respects two things in people, competence and honor, and has little time for anything else.
 
 ### Motivation
 
-Gnurthselda has spent forty years trying to prove that her mother's sacrifice meant something—that women in Nordheim do not have to accept the roles men assign them. She has no love for fame and actively dislikes being known. Her primary motivation is quiet: to die on her feet as her mother did, not in a bed surrounded by people she never cared for. Secondary to that is a burning need to mentor younger women into the warrior's path, to ensure that her mother's legacy becomes a tradition rather than an anomaly.
+Gnurthselda has spent her life trying to prove that her mother's sacrifice meant something—that women in Nordheim do not have to accept the roles men assign them. She has no love for fame and dislikes being known. What she wants first is quiet: to die on her feet as her mother did, not in a bed among people she never cared for. Next to that, she wants to bring younger women into the warrior's path, so that what her mother did becomes a tradition and not a single story.
 
 ### Strengths
 
-Her combat skill is outstanding—spear work with a fluidity that suggests decades of meditation alongside training. She reads people's intentions from their body language alone. She is immune to fear-tactics and intimidation, having already accepted her own likely death a thousand times.
+She is a superb fighter, and her spear work is fluid and economical after twenty-five years of practice. She reads people's intentions from the way they stand and move. Threats and intimidation do not work on her, because she has long since accepted that she will probably die fighting.
 
 ## Social
 
-Gnurthselda occupies a liminal space in Nordheim society: respected by warriors, distrusted by merchants, pitied by the nobility who do not understand her choice to refuse elevation. She has no family beyond the fortress and no intention of starting one.
+Gnurthselda stands outside the usual places in Nordheim society: respected by warriors, distrusted by merchants, pitied by the nobility, who do not understand why she refuses advancement. She has no family beyond the fortress and no intention of starting one.
 
 ## Companions
 
 ### Patrons
 
-**Hersvald Vruthvir Hrundendik**—The commander of the hill fort at Skraldborg. Vruthvir is in his sixties and increasingly aware that his time is ending. He has come to rely on Gnurthselda absolutely—she is the only person in his court he trusts completely. In his will, he has made arrangements for her to receive a small pension and permanent fortress residence, though he cannot guarantee his successor will honor it.
+**Hersvald Vruthvir Hrundendik**—The commander of the hill fort at Skraldborg. Vruthvir is in his sixties and knows his time is ending. He relies on Gnurthselda entirely; she is the only person in his court he trusts completely. In his will, he has made arrangements for her to receive a small pension and permanent fortress residence, though he cannot guarantee his successor will honor it.
 
 ### Enemies
 
@@ -420,7 +420,7 @@ The Hersvald's Heir
 : Hersvald Vruthvir dies, and his chosen heir sees the old warrior ways as an expensive sentiment. Gnurthselda's pension and her post at [[place-skraldborg|Skraldborg]] go with him. The new hersvald means to hire the fort's watch out to foreign employers, among them Vilérian imperial agents who want a presence on the Nordheim coast. She can serve the new hersvald, rally the old warrior families against the succession at the ting, or leave the fort that raised her.
 
 The Cry Raised Too Often
-: Younger watchmen at the fort raise the alarm for every sail. A hersvald whose cries prove false loses his hearing when it matters, and the fort has begun to ignore the horn. Gnurthselda knows an alarm raised too late is not survived. She can silence the young watchmen and risk a late cry, or let them shout and let the fort tire of its own alarm.
+: Younger watchmen at the fort raise the alarm for every sail, and the fort has begun to ignore the horn; an alarm nobody heeds is as useless as one raised too late, and on this coast a late alarm is not survived. She can silence the young watchmen and risk a late cry, or let them shout and let the fort tire of its own alarm.
 
 The Aging Blade
 : Gnurthselda's left knee is worsening, and chest pain strikes when she climbs stairs. The fort's physician, Morvain, tells her in private that she has perhaps five years of fighting left. She can take the post of training-master, which is safe and respected, or accept a last commission that will likely kill her and let her die as a warrior. The younger soldiers are already watching her.
@@ -429,7 +429,7 @@ The Informer in the Fort
 : Someone inside Skraldborg is feeding the merchant [[being-knarvmylkral|Knarvmil Kraldendik]] the fort's patrol routes and schedules. Gnurthselda starts to look for the informer among the watch, and every name she weighs is someone she trusts. She can search quietly and risk missing him, or tell the hersvald and have the whole watch questioned.
 
 :::secret {title="What the Game Master knows"}
-The informer is [[being-hnarvir|Hnarvir]], the young warrior raised in the fort and treated as her unofficial successor, and Knarvmil holds his younger sister's debt-contract and uses it to extort him. Revealing it destroys a young warrior she was beginning to love as a daughter.
+The informer is [[being-hnarvir|Hnarvir]], the young warrior raised in the fort and treated as her unofficial successor, and Knarvmil holds his younger sister's debt-contract and uses it to extort him. Revealing it destroys a young warrior she was beginning to love as a son.
 
 A young woman named Thraskinda arrives at Skraldborg, wants to become a shield-maiden, and will not say what she flees. Gnurthselda takes her in and trains her. Weeks later assassins come for her. Thraskinda is the illegitimate daughter of a Nordwoman and a Taruzelian merchant lord, and her mother named her. The merchant lord fears that she could expose him as he rises to power, and wants her dead. Protecting her means war with Taruzelian commercial interests, and Taruzelian merchants have money.
 :::

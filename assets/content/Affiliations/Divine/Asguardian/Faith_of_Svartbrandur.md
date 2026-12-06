@@ -69,7 +69,7 @@ Images show Svartbrandur as a massive, menacing figure whose skin has been black
 
 His followers are warriors who embrace the chaos and brutality of battle. They see war as a purifying force that burns away the weak and the unworthy and leaves the strong to claim victory. Worship is intense and often involves acts of ritual violence or symbolic destruction. His altars are simple and are usually made of stone or metal, set in places associated with fire: volcanoes, forges, and the aftermath of a great fire.
 
-A worshipper carries an ember for the destructive power of fire, a charred bone for what remains of battle and destruction, volcanic rock for the primal force of fire and earth, or ash for what the flames leave. Three relics belong to the faith. The [Heart of Aldarlok]{.name data-type="miscgear"} is unique, a molten core said to be part of Svartbrandur's fiery essence, held in a blackened iron vessel and radiating intense heat; anyone who touches it directly is said to be consumed. The [Ashen Gauntlets]{.name data-type="armorgear"} are a pair of gloves forged from volcanic ash and said to be steeped in the god's essence, giving the wearer greater strength and the ability to withstand extreme heat. The [Emberstone Amulet]{.name data-type="miscgear"} is a small, fiery gem set in a simple iron pendant, said to hold a fragment of his eternal flame; it protects against fire and lets the wearer ignite flames at will.
+The tokens of his faith are the leavings of fire: an ember for the destructive power of fire, a charred bone for what remains of battle and destruction, volcanic rock for the primal force of fire and earth, or ash for what the flames leave. Three relics belong to the faith. The [Heart of Aldarlok]{.name data-type="miscgear"} is unique, a molten core said to be part of Svartbrandur's fiery essence, held in a blackened iron vessel and radiating intense heat; anyone who touches it directly is said to be consumed. The [Ashen Gauntlets]{.name data-type="armorgear"} are a pair of gloves forged from volcanic ash and said to be steeped in the god's essence, giving the wearer greater strength and the ability to withstand extreme heat. The [Emberstone Amulet]{.name data-type="miscgear"} is a small, fiery gem set in a simple iron pendant, said to hold a fragment of his eternal flame and believed to protect against fire and let the wearer ignite flames at will.
 
 ## The Clergy
 
@@ -90,7 +90,7 @@ Gudi / Gudja
 Hofgudi / Hofgudja
 : consecrates forge-hovs, ordains their gudar, and performs the great blet and the Fire-Weeks at a season's turning.
 
-The faith teaches fire manipulation and pyromancy, battle tactics and warfare, the rites of destruction and rebirth, and forge and metalworking. Two kinds of servant belong to the god: the **Fire Giants**, massive beings of flame and stone who serve as his warriors and guardians, and the **Infernal Hounds**, fierce, flame-breathing beasts that hunt down his enemies.
+The faith teaches fire manipulation and pyromancy, battle tactics and warfare, the rites of destruction and rebirth, and forge and metalworking. His servants are the **Fire Giants**, massive beings of flame and stone who serve as his warriors and guardians, and the **Infernal Hounds**, fierce, flame-breathing beasts that hunt down his enemies.
 
 ## Ceremonies and Festivals
 
@@ -100,7 +100,7 @@ Three festivals mark the year. The Fire-Weeks are the faith's defining ordeal, k
 
 ## Ordeals for Favor
 
-Two ordeals are held to win his favor. In the [Firewalk]{.name data-type="lore/custom"} participants cross a bed of hot coals barefoot to prove their devotion. In the [Flame's Trial]{.name data-type="lore/custom"} the faithful must survive in a volcanic region, relying on Svartbrandur's protection to endure its heat and danger.
+His favor is sought through two ordeals. In the [Firewalk]{.name data-type="lore/custom"} participants cross a bed of hot coals barefoot to prove their devotion. In the [Flame's Trial]{.name data-type="lore/custom"} the faithful must survive in a volcanic region, relying on Svartbrandur's protection to endure its heat and danger.
 
 ## See Also {#see-also}
 

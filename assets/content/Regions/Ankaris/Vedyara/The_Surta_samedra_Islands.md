@@ -23,7 +23,7 @@ The [[skill-vedyarlng|Vedyari]] spoken in the colonies is the Eastern Outlier di
 
 ## Current Situation {#present}
 
-Each of the larger islands holds a coastal kingdom of its own, and the Vedyari deal with them as with any foreign court. On a dozen of the islands there is a Vedyari merchant colony, planted for the spice and the shell: a quarter of a port town, a warehouse, a shrine and the families that work them. A colony answers to the island's king in everything but its own disputes, and no mainland polity has sent it an official. What Vedyara knows of the chain it knows through its own shipping, and the charts are the property of the houses that made them. The [[skill-vedyarlng|Vedyari]] spoken in the colonies is the Eastern Outlier dialect and has drifted furthest of any: case and agreement have gone, the gender distinctions are going, and a second and a third language are mixed into ordinary speech. A scholar of the northern dialect can follow a colony merchant's letter and cannot follow his household.
+The colonies stand on the island kings' terms and not on any mainland authority. A colony answers to its king in everything but its own disputes, and no mainland polity has sent an official to any of them. Vedyara knows the chain only through its own shipping, on charts that belong to the houses that drew them, and the colonies' Vedyari is still drifting from the mainland's.
 
 ## Settlements {#settlements}
 

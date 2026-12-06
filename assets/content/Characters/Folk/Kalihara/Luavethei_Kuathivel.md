@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, woodsman]
+  archetypes: [woodsman]
   occupation: Delegate of the Hamlets of Nalusari
   lore: []
   culture: kaliharanclt
@@ -33,7 +33,6 @@ data:
     nose: snub
     brow: thin
     mouth: small
-    extra_features: [a basket of woven bark carried even in the hall]
   packFolder: kalihara
 ---
 

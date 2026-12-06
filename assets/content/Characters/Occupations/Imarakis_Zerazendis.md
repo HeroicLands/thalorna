@@ -423,7 +423,7 @@ She wants to play to a full arena and be paid like it, and she wants never to go
 
 ### Strengths
 
-She has mastered many drums and rhythms, she has stamina for a whole day of games, and she can read a crowd as well as a dancer.
+She plays every drum a traveling troupe carries, she has the stamina for a whole day of games, and she can read a crowd as well as a dancer.
 
 ### Weaknesses
 

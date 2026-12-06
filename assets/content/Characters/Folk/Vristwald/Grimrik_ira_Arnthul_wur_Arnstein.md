@@ -13,7 +13,7 @@ data:
   lore: []
   culture: varokhiclt
   homes: [arnstein]
-  affiliations: {vrystwldtrbs: {rank: 5, office: Theodár}}
+  affiliations: {vrystwldtrbs: {rank: 4, office: Theodár}}
   gender: male
   species: humanflk
   born: "672.210"

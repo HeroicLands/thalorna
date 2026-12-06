@@ -378,55 +378,55 @@ Gáberos stands 5'9" with a light, lean build—narrow in the shoulders and spar
 
 # Dossier {#dossier}
 
-Gáberos was born into a scholarly family in [[place-helionis|Helionis]] and spent his early years surrounded by philosophy, rhetoric, and intellectual discourse. His father was a minor scholar at the [[affiliation-panepistmm|Epistémion]]. Gáberos was educated beyond most soldiers' expectations but discovered early that pure intellectual work did not satisfy him—he wanted to apply knowledge to practical problems. At twenty, he joined the agorin patrol, the city guard detail responsible for maintaining order in Helionis's central marketplace and intellectual gathering spaces.
+Gáberos was born into a scholarly family in [[place-helionis|Helionis]] and grew up among philosophy and rhetoric; his father was a minor scholar at the [[affiliation-panepistmm|Epistémion]]. He was better educated than most soldiers, but study alone did not satisfy him, and he wanted to put what he knew to use. At twenty he joined the agorin patrol, the city guard detail that keeps order in Helionis's central marketplace and the places where its scholars gather to argue.
 
-The agorin patrol is different from other city guard work. It requires the ability to understand complex commercial disputes, recognize when intellectual debate is beginning to shift into incitement to violence, manage both merchants and philosophers with equal authority. Gáberos thrived in this role. He became known as the guard who would explain the law instead of merely enforcing it, who would engage in actual discussion rather than wielding authority blindly.
+The agorin is not ordinary guard work. A patrolman there must follow a commercial dispute to its point, see when a debate is turning into incitement, and hold merchants and philosophers to the same law. Gáberos was good at it, and he became known as the guard who explains the law before he enforces it and will argue a case with the man he has stopped.
 
-Now at thirty-nine, he is the senior patrol commander for the agorin and has become something of an institution. Merchants respect him because he understands commerce. Scholars respect him because he understands philosophy. He maintains order through persuasion rather than force. His clean-shaven jaw and careful appearance mark him as someone who takes personal presentation seriously, a Helionite cultural value.
+At thirty-nine he is the senior patrol commander of the agorin. Merchants respect him because he understands a contract, and scholars because he can follow an argument. He keeps order by persuasion and uses force last. He keeps himself clean-shaven and neat, as Helionite custom expects of a man in public office.
 
 ## Psyche
 
 ### Personality
 
-Gáberos is patient and thoughtful, approaching conflicts as problems to be solved rather than situations to be dominated. He enjoys intellectual discussion and will engage with both merchants and philosophers on their own terms. He is not condescending and is willing to learn from the people he polices. He can be stubborn when he believes he is correct, but his stubbornness is expressed through argument rather than force.
+Gáberos is patient and thoughtful, and treats a conflict as a problem to solve. He enjoys a discussion and meets merchants and philosophers on their own terms, without condescension, and he learns from the people he polices. When he believes he is right he is stubborn, but his stubbornness takes the form of argument.
 
 ### Motivation
 
-Gáberos's primary motivation is maintaining the agorin as a functional space for both commerce and intellectual discourse. He believes that these two aspects of Helionite culture should reinforce each other rather than conflict, and he works toward that integration. His secondary motivation is proving that intelligent policing is more effective than authoritarian enforcement.
+Gáberos wants the agorin to remain a place where trade and debate go on side by side, each strengthening the other, as he believes Helionite life requires. He also wants to prove that a guard who understands the people he polices keeps better order than one who only commands them, which is why the pressure to silence protesters weighs on him.
 
 ### Strengths
 
-His intellect allows him to understand complex disputes. His rhetorical skill allows him to talk a conflict down. He is physically capable and experienced in combat, though he prefers avoiding it. His understanding of Helionite culture and values is comprehensive.
+He grasps a tangled dispute quickly and can talk a conflict down. He is fit and experienced in a fight, though he avoids one when he can, and he knows Helionite custom thoroughly.
 
 ## Social
 
-Gáberos is fully integrated into Helionis's intellectual and commercial establishments. He is respected by both academics and merchants, which is unusual in a town where these groups often antagonize each other. His position gives him unusual social authority.
+Gáberos is at home among both the scholars and the merchants of Helionis, and is respected by both, which is rare in a town where the two often quarrel. That double respect gives him more authority than his rank alone.
 
 ## Companions
 
 ### Patrons
 
-**Master Academician [Theron Philosophos]{.name data-type="being/npc"}**—A senior scholar at the Epistémion (the Academy of Knowledge) who has mentored Gáberos intellectually and has become his patron within the academy. Theron sees that Gáberos has access to scholarly resources and support for his continued intellectual development alongside his guard work.
+**Master Academician [Theron Philosophos]{.name data-type="being/npc"}**—A senior scholar at the Epistémion (the Academy of Knowledge) who has mentored Gáberos and is his patron within the academy. Theron keeps the academy's resources open to him, so that his studies continue alongside his guard work.
 
 ### Enemies
 
-**Merchant Lord [[being-dokharesfadi|Dókhares Fadiros]]**—A wealthy merchant who has been engaged in systematic fraud within the agorin marketplace—misrepresenting goods and engaging in deceptive practices. Gáberos has been aware of the fraud but lacks sufficient evidence for legal prosecution. Dókhares views Gáberos as an obstacle and has begun working to discredit him through rumors of bias and prejudicial treatment.
+**Merchant Lord [[being-dokharesfadi|Dókhares Fadiros]]**—A wealthy merchant who systematically defrauds buyers in the agorin marketplace, misrepresenting his goods. Gáberos knows of the fraud but lacks the evidence to prosecute. Dókhares sees Gáberos as an obstacle and is spreading rumors that the commander is biased against him.
 
 ## Plot Hooks
 
 Speeches in the Agorin That Stop Short of a Crime
-: A charismatic philosopher begins gathering followers in the agorin and delivering speeches that are technically legal but are clearly inciting social unrest and potentially violence against the merchant community. Gáberos cannot arrest him for speech alone, but he can see that the situation is escalating toward actual conflict. He is in a difficult position: prevent speech to maintain order, or maintain free expression and risk violence.
+: A charismatic philosopher gathers followers in the agorin with speeches that stay within the law but stir the crowd toward unrest and possibly violence against the merchant community. Gáberos cannot arrest a man for speech alone, and he can see the crowd moving toward a fight. Stopping the speeches keeps order at the cost of the agorin's freedom of debate; letting them go on risks blood.
 
 A Student and a Slaving Merchant
-: A young scholar, [Kevia]{.name data-type="being/npc"}, becomes involved with a merchant involved in slavery. Gáberos recognizes the situation but the student is an adult and technically making choices freely. He attempts to warn Kevia, but she resents his interference and begins spreading rumors that he is abusing his authority to prevent her from making personal choices. Gáberos is caught between warning her against actual danger and respecting her autonomy.
+: A young scholar, [Kevia]{.name data-type="being/npc"}, becomes involved with a merchant who deals in slaves. Gáberos sees where it leads, but she is an adult and the choice is hers. When he warns her she resents it and spreads word that he abuses his authority to run her private life, which feeds the rumors of bias Dókhares is already spreading.
 
 Orders to Silence the Protesters
-: The merchant council approaches Gáberos with pressure to be more aggressive in suppressing protesting workers and philosophers who are criticizing merchant practices. They are using political pressure and threatening to have him reassigned if he does not comply. Gáberos believes the protesters have legitimate grievances but is being pressured to silence them through guard authority.
+: The merchant council presses Gáberos to deal harder with the workers and philosophers protesting merchant practices, and threatens to have him reassigned if he does not. He believes the protesters' grievances are just, and the council wants the patrol to silence them.
 
 :::secret {title="Hooks: the patron and the Epistémion"}
 A Prosecution His Patron Asks Him to Delay
-: Gáberos finally secures enough evidence to prosecute Merchant Lord Dókhares for fraud. The case is strong and Gáberos is prepared to present it to the magistrate. But during the preparation, Gáberos discovers that Master Academician Theron, his patron, has a financial relationship with Dókhares—Theron borrowed money from Dókhares years ago and is still paying it back. Theron, aware that the prosecution will damage Dókhares and potentially interrupt the loan arrangement, asks Gáberos to delay or suppress the case. His patron and his integrity now ask different things of him.
+: Gáberos at last has the evidence to prosecute Merchant Lord Dókhares for fraud, and the case is strong enough to put before the magistrate. Preparing it, he learns that Master Academician Theron, his patron, borrowed money from Dókhares years ago and is still paying it back. Theron, knowing the prosecution will damage Dókhares and could upset the loan, asks Gáberos to delay the case or drop it.
 
 Falsified Arguments at the Epistémion
-: Gáberos discovers evidence that some of the scholars at the Epistémion (the Academy) are engaged in a scheme to manipulate agorin merchants through falsified intellectual arguments—deliberately creating philosophical justifications for harmful economic practices. Master Academician Theron is aware of the scheme and may even be involved. Gáberos can expose the conspiracy, which damages the academy he respects and the patron who has supported him, or allow it to continue.
+: Gáberos finds evidence that some scholars of the Epistémion (the Academy) are manipulating agorin merchants with falsified arguments, building philosophical justifications for harmful trade practices. Master Academician Theron knows of the scheme and may be part of it. Exposing it damages the academy Gáberos respects and the patron who has supported him; keeping quiet lets it go on.
 :::

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: varokhiclt
   homes: [eichengrnd]
-  affiliations: {vrystwldtrbs: {rank: 5, office: Harthúl}}
+  affiliations: {vrystwldtrbs: {rank: 4, office: Harthúl}}
   gender: female
   species: humanflk
   born: 678.152

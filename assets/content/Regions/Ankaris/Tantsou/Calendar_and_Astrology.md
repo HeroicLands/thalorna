@@ -49,7 +49,7 @@ Ten of the twelve run thirty days. [Jingyou]{.name data-type="lore/calendar"}, t
 : Late Spring. The [Bureau of Transformation]{.name data-type="affiliation"} (Ho Sei) is ascendant. A month of change and purification, when old classifications are burned away to make room for new ones. Households burn the year's spent spirit paper: denied petitions, lapsed contracts and documents that no longer apply. The forges are blessed, and metalworkers file their annual production reports.
 
 [Houyou]{.name data-type="lore/calendar"} - "Month of Balance"
-: Early Summer. The midpoint of the year, when the [Celestial Administration]{.name data-type="affiliation"} conducts its mid-year review. [Leng]{.name data-type="lore/cosmology"} and [Ha]{.name data-type="lore/cosmology"} flows are at equilibrium. This is the most important month for resolving inter-bureau disputes, settling jurisdictional conflicts, and ensuring that no domain has accumulated more authority than its classification warrants. The mid-year festival ([Hou Nye Jwi]{.name data-type="lore/gathering"}) is held here.
+: Early Summer. The midpoint of the year, when the [Celestial Administration]{.name data-type="affiliation"} conducts its mid-year review. [Leng]{.name data-type="lore/cosmology"} and [Ha]{.name data-type="lore/cosmology"} flows are at equilibrium. This is the most important month for resolving inter-bureau disputes, settling jurisdictional conflicts, and curbing any domain that has accumulated more authority than its classification warrants. The mid-year festival ([Hou Nye Jwi]{.name data-type="lore/gathering"}) is held here.
 
 [Touyou]{.name data-type="lore/calendar"} - "Month of Earth"
 : Mid-Summer. Stability and foundation. The earth element is ascendant, and this month belongs to repair: roads are mended, walls and dikes shored up, and granaries made sound. The Nouwen begin preparing for harvest, and the Bureau of Allocation processes crop-yield projections.
@@ -117,7 +117,7 @@ Each Generation moves through three **Phases of Lei**, each lasting nine years:
 
 [Cheng Lei]{.name data-type="lore/calendar"} (Ascending Phase)—Years 1–9. Leng flow is ascendant. New classifications are established, new projects initiated, new filings opened. This is a phase of expansion, dynamism, and institutional growth. The empire tends toward ambition, conquest, and innovation during Ascending phases—all of which the classification system tolerates because the cosmic administration has surplus capacity.
 
-[Hou Lei]{.name data-type="lore/calendar"} (Harmonized Phase)—Years 10–18. Leng and Ha are in balance. The classification system operates at peak efficiency. This is the phase of maintenance, stability, and administrative consolidation. The empire's institutions run smoothly, the bureaus process their workloads without backlog, and the boundaries between sorted categories are at their strongest. The Tantsou consider this the ideal state—the way things are supposed to be.
+[Hou Lei]{.name data-type="lore/calendar"} (Harmonized Phase)—Years 10–18. Leng and Ha are in balance. This is the phase of maintenance, stability, and administrative consolidation. The empire's institutions run smoothly, the bureaus process their workloads without backlog, and the boundaries between sorted categories are at their strongest. The Tantsou consider this the ideal state—the way things are supposed to be.
 
 [Jong Lei]{.name data-type="lore/calendar"} (Descending Phase)—Years 19–27. Ha flow is ascendant. Classifications begin to loosen, boundaries blur, and the cosmic administration approaches the limits of its current cycle. Old filings expire. Institutional fatigue sets in. The risk of Hwenlei seepage increases. This is a phase of consolidation, retrenchment, and preparation for the next cycle's renewal. Wise emperors focus on preservation during Descending phases; ambitious ones who attempt expansion during this phase risk overextending the classification system.
 
@@ -185,7 +185,7 @@ Time
 
 ## The Mid-Year Festival of Balance (Hou Nye Jwi)
 
-Held at the height of summer in Houyou, this is the mid-year reconciliation, when heaven balances its half-year accounts. Disputes are settled, conflicts resolved, and inter-bureau jurisdictional issues addressed. For ordinary people, this is the time to settle debts, resolve family quarrels, and ensure that their moral ledgers are not accumulating hidden debits.
+Held at the height of summer in Houyou, this is the mid-year reconciliation, when heaven balances its half-year accounts. Disputes are settled, conflicts resolved, and inter-bureau jurisdictional issues addressed. For ordinary people, this is the time to settle debts, resolve family quarrels, and check their moral ledgers for hidden debits.
 
 ## Moon Festival (You Jwi)
 
@@ -193,7 +193,7 @@ Celebrated during Youjwi in late autumn, when the lunar aspect of Youbwi, Keeper
 
 ## Festival of the Dead (Singlei Jwi)
 
-The most elaborate and expensive festival in the calendar, held during Zhenyou in mid-winter. This is the yearly settlement with the ancestor spirits, when families burn massive quantities of spirit money and goods to provision their ancestors for the coming year, review the ancestral ledgers, and receive commands from the dead through the Leigen. See [[lore-ancstrwrshp|Ancestor Worship]] for the full implications of this festival, including its role in reinforcing the spiritual aristocracy.
+The most elaborate and expensive festival in the calendar, held during Zhenyou in mid-winter. This is the yearly settlement with the ancestor spirits, when families burn massive quantities of spirit money and goods to provision their ancestors for the coming year, review the ancestral ledgers, and receive commands from the dead through the Leigen. [[lore-ancstrwrshp|Ancestor Worship]] describes the festival in full, including how it reinforces the spiritual aristocracy.
 
 ## New Year Purification (Shwi Nye Wo)
 

@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: straight
     mouth: full
-    extra_features: ["a staff of ash carved with a wolf"]
   packFolder: kiichchikosetakona
 ---
 

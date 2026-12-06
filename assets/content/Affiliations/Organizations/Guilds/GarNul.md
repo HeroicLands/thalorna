@@ -109,8 +109,6 @@ Master Hunter (_lem-nul_)
 Great Hunter (_wer-nul_)
 : the most senior masters, who convene as the [Council of the Long Spear]{.name data-type="affiliation/governmental"} at the central guildhouse, advise the imperial administration and adjudicate the highest guild disputes.
 
-A member who falsifies game counts, returns or pricing is subject to revocation.
-
 Licensing runs by specialty. A journeyman is licensed in one specialty at elevation, and each further specialty needs a further examination. The specialty divisions follow the range of Khelathi game:
 
 River-hunters
@@ -140,7 +138,7 @@ The guild drills three principles into apprentices from the first season at the 
 
 - **[The Hunter's Restraint]{.name data-type="lore/custom"}.** A professional hunter takes only what his commission requires and leaves the rest of the population to renew. A mass cull happens only under an emergency charter from a chapter council and is documented in detail.
 - **[The Hunter's Honesty]{.name data-type="lore/custom"}.** The report of a hunt binds as tightly as the hunt. A member who falsifies game counts, returns conditions or pricing is subject to revocation.
-- **[The Hunter's Respect]{.name data-type="lore/custom"}.** The beast hunted is a creature of the Gar-Au's lands, and wantonness in its killing offends both the gods and the imperial order. Kills are carried out with all the speed and efficiency the beast's nature allows.
+- **[The Hunter's Respect]{.name data-type="lore/custom"}.** The beast hunted is a creature of the Gar-Au's lands, and wantonness in its killing offends both the gods and the imperial order. Kills are made as quickly and cleanly as the beast's nature allows.
 
 The third principle has a religious edge. The Khelathi pantheon includes gods of the hunt, notably [[lore-linhurdty|Linhur]] and [[lore-linkurdty|Linkur]], whose patronage is understood to include scrutiny of the hunter's conduct. For that reason the guild's senior elevations include rites at both temples, performed in tandem.
 
@@ -148,7 +146,7 @@ A member carries a stamped bronze token, the _nul-mudra_, bearing his license nu
 
 ## What the Guild Does
 
-- Market supply. Routine professional hunting for the urban meat markets, the largest single volume of guild work.
+- Market supply. Routine hunting for the city meat markets, the largest share of guild work.
 - Beast control. Cullings of crocodiles and hippopotami that threaten farming villages along the Zumelesh, lion suppressions on the southern frontier, and serpent specialists for the desert routes.
 - Imperial menagerie procurement. The Gar-Au's mews and beast-courts are stocked by guild specialists, with standing arrangements for raptors, hounds and exotic procurements.
 - Temple supply. Ritual hunts for temple offerings. Certain temples hold standing commissions with named masters.
@@ -156,7 +154,7 @@ A member carries a stamped bronze token, the _nul-mudra_, bearing his license nu
 
 ## Relations
 
-- [[affiliation-genzetgarau|Genzet'Gar-Au]] is patron. The guild's charter and the court's standing favor reinforce each other.
+- [[affiliation-genzetgarau|Genzet'Gar-Au]] is patron. The court's favor upholds the guild's charter, and guild specialists stock the Gar-Au's mews and beast-courts.
 - The Meglai caste coexists with the guild formally, with mutual non-interference backed by informal payments and courtesies.
 - The [[affiliation-zeghetnelgu|Zeghet'Nelgu]] are a peer Khelathi hunting institution, with a jurisdictional accommodation along the Zumelesh.
 - [[affiliation-garmelnu|Gar'Melnu]] is a sibling imperial chartered guild. The two cooperate, and they buy certain materials jointly: the hunters need blades and traps, and the smiths' suppliers need hides.
@@ -173,7 +171,7 @@ A Meglai noble runs hunts at commercial scale under his hereditary exemption and
 - **The Falsified Cull.** A village on the Zumelesh has reported, and been paid for, a crocodile cull that a later inspection suggests was heavily exaggerated. The Master Hunter who sealed the report has produced documentation, and the headman swears it is false. The chapter council must investigate, and the master's seal is at stake either way.
 - **The Legendary Beast.** Master Latari, near death, has summoned [[being-akhrelrthllr|Akhrelu Reth'el'Leru]] to hand on knowledge of a creature he has never taught anyone: a beast of immense rarity that Latari has hunted, declined to kill and concealed for forty years. Once passed on, the knowledge will leak to powerful interests who will commission a hunt that the guild can neither openly support nor refuse.
 - **The Meglai Provocation.** A Meglai noble has begun running commercial-scale hunts under cover of his hereditary exemption, undercutting guild prices in the meat markets. The Council of the Long Spear's answer will test the accommodation that has kept the two bodies at peace for centuries.
-- **The Foreign Specialist.** A [[lore-vylarianclt|Vilérian]] beast-master claims an [[affiliation-ordoarcanis|Thordimalon]] license to procure rare fauna for arcane study and has begun working in Khelathi territory without a Gar'Nul license. The court has declined to intervene. The guild must decide whether to obstruct him, accommodate him or petition the Gar-Au to refuse **Arcane Order** procurement permits.
+- **The Foreign Specialist.** A [[lore-vylarianclt|Vilérian]] beast-master claims a [[affiliation-ordoarcanis|Thordimalon]] license to procure rare fauna for arcane study and has begun working in Khelathi territory without a Gar'Nul license. The court has declined to intervene. The guild must decide whether to obstruct him, accommodate him or petition the Gar-Au to refuse **Arcane Order** procurement permits.
 
 ## See Also {#see-also}
 

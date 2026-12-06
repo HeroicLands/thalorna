@@ -426,7 +426,7 @@ He wants to know why the people of the district fall ill and how to stop them, a
 
 ### Strengths
 
-He is a skilled diagnostician and surgeon, he knows his herbs and minerals thoroughly, and his case books are the best record of the district's health that exists.
+He is a skilled diagnostician and surgeon, he knows his herbs and minerals thoroughly, and his case books hold twenty years of the district's illnesses.
 
 ### Weaknesses
 

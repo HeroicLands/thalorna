@@ -58,7 +58,7 @@ Selling a road is the one capital offense. The man who does it is **Roadless**: 
 
 ## The Guide-mother
 
-The knowledge of a road is a woman's and the walking of it is a man's. A guide-mother holds the weather-signs, the years a shelf has moved, the loads a yak-route will carry, and the count of the dead and where each of them stopped. She says whether the road is open on a given morning, and her word ends the question. The distinction is not ceremonial, and no lowlander has ever successfully bought round it.
+The knowledge of a road is a woman's and the walking of it is a man's. A guide-mother holds the weather-signs, the years a shelf has moved, the loads a yak-route will carry, and the count of the dead and where each of them stopped. She says whether the road is open on a given morning, and her word ends the question. No lowlander has ever bought his way round the distinction.
 
 A daughter who will hold a road is taught by the woman who holds it now. A son is taught the ground. Neither instruction is written down anywhere.
 
@@ -76,7 +76,7 @@ The Osket carry no wrist-line and read nobody else's. A traveler's station is no
 
 ## What Is Said, and What Is Not
 
-An Osket tells an outsider what to do and not why. This is not mystification. It is what a people does when the alternative is arguing at nineteen thousand feet with a man who does not know what he is looking at.
+An Osket tells an outsider what to do and not why, because the alternative is arguing at nineteen thousand feet with a man who does not know what he is looking at.
 
 The tongue makes the habit cheap to keep. [[skill-osketlng|Osket]] marks on every finite verb whether the speaker saw a thing, was told it, or infers it, so a guide cannot report that the pass is open without saying how he knows. The road-pidgin the lowlanders learn is perhaps two hundred words and carries no such mark. The Osket teach the pidgin willingly and the language not at all, and the misunderstandings that follow are held to be the lowlanders' own.
 
@@ -106,9 +106,9 @@ The names carry two front rounded vowels no lowland tongue has, and a Vedyari wh
 
 **Good is the road kept: the morning's word obeyed, the party taken over and brought down, the door opened to whoever reaches it. Evil is the road sold, the party lost to carelessness, and the door shut on a stranger.** An Osket weighs a deed by the road: it is good if the party comes down, and reasons are not asked for. A guide who took a caravan over a shelf the guide-mother had refused has put his word above hers, and her word is the one that ends the question.
 
-Success is a road held by descent and a hearth consulted at the cols. Standing comes from the road, not the herd, and the two are not traded for one another: a hearth with beasts and no road is fed and is not consulted. A lineage of Suryadvar is rich and lends at interest, a lineage of Meghadvar lives off its yaks, and both are heard on the same terms, because both hold a road. Failure is a hearth with beasts and no road, a Fosterling who holds no share, and at the bottom the **Roadless**, who are out of every hearth, fed by none and taken over the wall by nobody.
+Success is a road held by descent and a hearth consulted at the cols, and a rich lineage of Suryadvar and a lineage of Meghadvar that lives off its yaks are heard on the same terms. Failure is a hearth with beasts and no road, a Fosterling who holds no share, and at the bottom the Roadless.
 
-The Osket value most the road, the guide-mother's word, the door and the count of the dead. They value least explanation, paper and rank that has to be asked for. They carry no wrist-line and read nobody else's, they tell an outsider what to do and not why, and the lowland habit of arguing a refusal on the col does not strike them as manners.
+The Osket value most the road, the guide-mother's word, the door and the count of the dead. They value least explanation, paper and rank that has to be asked for, and the lowland habit of arguing a refusal on the col does not strike them as manners.
 
 ## The Man Admired
 
@@ -120,15 +120,15 @@ The Osket admire in him what the division of the road asks of a man. The knowled
 
 [Yolte]{.name data-type="being/npc"} of [[place-suryadvar|Suryadvar]], who meets the climbers at [[place-oskhelt|Oskhelt]], is the woman the Osket name when they say what the door is. She is broad-faced and wears a sheepskin coat, with a guide-cord of knotted hide looped twice around her wrist. She gives the road first and herself second. She looks at a stranger's boots, then his hands, then the sky behind him, in that order, and opens the nearest door, steps aside and points him to the hearth and the steaming pot. She does not ask his business, his name or whether he can pay.
 
-Her admiration is not a lesser form of Urtal's. He keeps the road against those who would hurry it, and she keeps the rule the road stands on, that whoever reaches a door is fed and housed, with no exception but the Roadless. The cord on her wrist marks a woman who has walked a road, and the three things she looks at are the three a guide reads before taking anyone anywhere. Her cost is the abuse. The door is the one Osket custom lowlanders find entirely legible and the one they most often take advantage of, the hearth treats the abuse as the price of the custom, and the woman at the door bears it first.
+Urtal keeps the road against those who would hurry it, and she keeps the rule the road stands on, that whoever reaches a door is fed and housed, with no exception but the Roadless. The cord on her wrist marks a woman who has walked a road, and the three things she looks at are the three a guide reads before taking anyone anywhere. Her cost is the abuse the door draws, and the woman at the door bears it first.
 
 ## What the Hearths Keep
 
-An Osket can point to the things that hold a lineage in place. **The [[miscgear-guidecord|guide-cord]]** is a knotted hide cord recording a road: its stages, loads, days, water and the places the ice moves, and the dead and where each stopped. A cord is read by its keeper and by no one outside the blood. **The common store** at Oskhelt is held by the hearth-wardens and drawn on by everyone, provisioned out of the fees of the Suryadvar lineages. **The door** is not an object, and it is the Osket's oldest rule: whoever reaches it is fed and housed. **The opening of [[place-shunydvar|Shunyadvar]]** on the col of [[place-gudesroad|the Guides' Road]] is the one thing every Osket crossing walks through, single file, hooded lowlanders and all, and the one subject on which the lineages stop talking. **The slab of [[place-himashila|Himashila]]** at the head of the outflow of [[place-chandrprbh|Chandraprabhava]] is the mountain's own; the Osket step round it without touching. The [[place-pssshrines|Pass-Shrines]]' summit blessing is not the Osket's, and the Osket honor it on the five blessed roads.
+An Osket can point to the things that hold a lineage in place. **The [[miscgear-guidecord|guide-cord]]** is a knotted hide cord recording a road: its stages, loads, days, water and the places the ice moves, and the dead and where each stopped. A cord is read by its keeper and by no one outside the blood. **The common store** at Oskhelt is held by the hearth-wardens and drawn on by everyone, provisioned out of the fees of the Suryadvar lineages. **The door** is not an object, and it is the Osket's oldest rule: whoever reaches it is fed and housed. **The opening of [[place-shunydvar|Shunyadvar]]** on the col of [[place-gudesroad|the Guides' Road]] is the one subject on which the lineages stop talking. **The slab of [[place-himashila|Himashila]]** at the head of the outflow of [[place-chandrprbh|Chandraprabhava]] is the mountain's own; the Osket step round it without touching. The [[place-pssshrines|Pass-Shrines]]' summit blessing is not the Osket's, and the Osket honor it on the five blessed roads.
 
 ## The Day Kept
 
-On an ordinary day the religion is reading the summit. At first light the snow-watcher looks at the peak and not at the sky, and what the cloud on the summit is doing settles whether a caravan moves that day. [[place-meghashkhr|Meghashikhar]] is read before a caravan on the western road moves; the reading is given to the caravan-master as an instruction and never as an explanation. The guide-mother says whether the road is open, and her word ends the question. On a storm day no fire is lit in the open and the mules are hobbled close under rock. A stranger at the door is fed. A hearth-warden checks the store. A cord-keeper ties what the day has added. The Osket hold the whole range the dwelling-place of forces they call by names they do not share with outsiders, and the practice they show a stranger is the practice he can see.
+On an ordinary day the religion is reading the summit. At first light the snow-watcher looks at the peak and not at the sky, and what the cloud on the summit is doing settles whether a caravan moves that day. [[place-meghashkhr|Meghashikhar]] is read before a caravan on the western road moves; the reading is given to the caravan-master as an instruction and never as an explanation. On a storm day no fire is lit in the open and the mules are hobbled close under rock. A stranger at the door is fed. A hearth-warden checks the store. A cord-keeper ties what the day has added. The Osket hold the whole range the dwelling-place of forces they call by names they do not share with outsiders, and the practice they show a stranger is the practice he can see.
 
 ## The Round of the Year
 
@@ -142,7 +142,7 @@ The year is told by the passes.
 
 Reward is the road and what the road brings. A Carrier who learns the ground a season at a time becomes a Road-holder entitled to take a caravan over his own crossing. A Herdholder who holds beasts and a stake in a high pasture answers for both at the hearth. A hearth-kin is entitled to the shelter of the hearth, its herds and a share of a season's fee. The guide-mother's word ends a morning's question. A hearth with a road is consulted at the cols.
 
-Penalty runs from silence to the wall. A hearth with beasts and no road is fed and not consulted. The fee-reckoner keeps what lineages owe each other, and an unpaid debt between lineages is heard at a col. A caravan unblessed by the summit shrine finds no Osket willing to take it down. Selling a road is the one capital offense. The man who does it is **Roadless**: out of every hearth, fed by none of them and taken over the wall by nobody. A party lost through carelessness earns the same sentence.
+Penalty runs from silence to the wall. The fee-reckoner keeps what lineages owe each other, and an unpaid debt between lineages is heard at a col. A caravan unblessed by the summit shrine finds no Osket willing to take it down. Selling a road makes a man Roadless, and a party lost through carelessness earns the same sentence.
 
 ## The Guide-mother and the Cols
 
@@ -172,7 +172,7 @@ In return a person is owed what the hearth gives. A hearth-kin is owed the shelt
 
 ## The Weak
 
-The door is the first resort and the common store the second. Anyone who reaches an Osket door is fed and housed, without payment and without exception, and the Roadless are the only people the rule leaves out. The obligation falls on the hearth-warden who keeps the winter stores, and it holds hardest through the closed months. A **Fosterling** is taken into a hearth without being of its blood, fed and taught and holding no share. A widow, an orphan or an aged relation is hearth-kin or a Fosterling, and is fed either way.
+The door is the first resort and the common store the second, and both rest on the hearth-warden's winter stores. A **Fosterling** is taken into a hearth without being of its blood, fed and taught and holding no share. A widow, an orphan or an aged relation is hearth-kin or a Fosterling, and is fed either way.
 
 Scarcity is met by the store and by the herds. At Oskhelt the Suryadvar lineages provision the common store out of their own fees. The poor western lineages live off their yaks and horses and take the share of two caravans, and the herd is what outlasts a bad year. At [[place-tsokhar|Tsokhar]], where the ground carries a herd through a winter, the village lives as it did before there was any trade at all.
 
@@ -182,17 +182,17 @@ A person who cannot walk a road is kept by the hearth, and his work changes. The
 
 ## Shelter, Teaching and Defense
 
-Shelter is the door and, past the door, the hearth. Teaching goes by the road: a daughter who will hold a road is taught by the woman who holds it, a son is taught the ground, and the cord is taught to one person in a generation. Neither instruction is written down anywhere. Defense is the road itself. Nothing goes over the western and central crossings without an Osket guide, and the lineage that holds the road decides who goes over it. At Tsokhar a watch is kept on the approaches through the open months, which no other village on the wall does, and the Osket describe it as a precaution against weather.
+Shelter is the door and, past the door, the hearth. Teaching goes by the road: a daughter who will hold a road is taught by the woman who holds it, a son is taught the ground, and the cord is taught to one person in a generation. Defense is the road itself. Nothing goes over the western and central crossings without an Osket guide, and the lineage that holds the road decides who goes over it. At Tsokhar a watch is kept on the approaches through the open months, which no other village on the wall does, and the Osket describe it as a precaution against weather.
 
 ## The Line at Every Age
 
 The hearth is the unit and the road its spine. A child is hearth-kin by blood or a Fosterling by the hearth's decision, and is fed either way. A boy is taught the ground, holds beasts and a stake in a high pasture as a Herdholder, and walks the roads under another's word as a Carrier, learning a season at a time. A girl who will hold a road is taught by the woman who holds it. A man becomes a Road-holder when he is entitled to take a caravan over his own crossing. A woman becomes a guide-mother when she is the senior woman of her lineage. An old person keeps the knowledge, or the cord, or the store, or the summit watch. The dying are attended at the hearth, and the dead are counted into the cord with the place where each stopped.
 
-Membership is blood or the hearth's decision. A hearth holds a crossing by descent, and a name is a single word, most often of two syllables, taken from weather, ground, beast or condition and is not inherited. The crossing is the inheritance. A stranger who must be told whom he is dealing with is told the road first and the man second. The unit is the hearth, which is wider than the pair and their children, and the extended family is the road's lineage.
+Membership is blood or the hearth's decision. A hearth holds a crossing by descent: the name is a person's own, and the crossing is the inheritance. The unit is the hearth, which is wider than the pair and their children, and the extended family is the road's lineage.
 
 ## What the Osket Do Not Say
 
-Every real culture has a blind spot its own thoughtful members argue about, and the Osket's is the silence. The Osket tell an outsider what to do and not why, and the misunderstandings that follow are held to be the lowlanders' own. Thoughtful Osket dispute whether the habit protects the road or protects the lineages from having to answer for it to anyone, and the door's abuse, the capital offense and the closed subject at Shunyadvar all rest on the same refusal.
+The Osket's blind spot is the silence. Thoughtful Osket dispute whether the habit protects the road or protects the lineages from having to answer for it to anyone, and the door's abuse, the capital offense and the closed subject at Shunyadvar all rest on the same refusal.
 
 The sin is the sale of the road. The Osket remember in detail the two occasions on which a lineage sold the Guides' Road, and say what they say about them among themselves. A lowlander who learned the road would be worth killing, and an Osket who sold it is worth more, and the Osket deal with the seller themselves and have never explained how. The sixth road carries passage for people and packets that cannot be seen to cross, paid in advance and in gold, and the Pass-Shrines' refusal to bless it is older than any of the four reasons given for it. The lineages of the western passes do not discuss the lowlander at all.
 

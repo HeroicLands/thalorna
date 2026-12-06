@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: arched
     mouth: small
-    extra_features: [a diver's knife of reef shell on a cord round her neck]
   packFolder: kalihara
 ---
 

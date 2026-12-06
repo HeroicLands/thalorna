@@ -17,9 +17,9 @@ data:
   gender: female
   species: humanflk
   born: unknown
-  height: 5' 5"
-  weight: 141 lbs
-  frame: medium
+  height: 5' 7"
+  weight: 165 lbs
+  frame: heavy
   appearance:
     eye_color: brown
     hair_color: dark_blonde
@@ -370,7 +370,7 @@ Mirvrinna stands 5'7" with a sturdy, strong-limbed frame, weighing about 165 pou
 
 # Dossier {#dossier}
 
-Mirvrinna was born during a bountiful harvest, a time of great prosperity for her village. Her birth was seen as an omen of continued plenty, and from a young age, Mirvrinna showed a talent for agriculture. Under her care, crops grew larger and more plentiful, and the animals of the village thrived. Mirvrinna believed that her abilities were a gift from [[lore-frodvindty|Frodvin]], and she devoted herself to the god, performing rituals and ceremonies to honor him and ensure the continued prosperity of her people.
+Mirvrinna was born during a bountiful harvest, a time of great prosperity for her village. Her birth was seen as an omen of continued plenty, and from a young age, Mirvrinna showed a talent for agriculture. Under her care, crops grew larger and more plentiful, and the animals of the village thrived. Mirvrinna believed that her abilities were a gift from [[lore-frodvindty|Frodvin]], and she devoted herself to the god, performing rituals and ceremonies to honor him and to keep her people prosperous.
 
 The saga of Mirvrinna Harvest-Blessed tells of how she saved her village from a terrible famine. After several years of prosperity, the rains failed and the crops withered. Mirvrinna journeyed to the ancient standing stones of [[place-vyldvangur|Vuldvangur]], where Frodvin himself had blessed the earth. There, she performed a ritual of renewal, offering the last of her village's grain to the earth and praying for Frodvin's mercy. A great wind arose, the skies darkened, and rain began to fall. Under her guidance, the villagers replanted their fields, and the harvest that followed was the largest and most bountiful in memory.
 
@@ -378,15 +378,15 @@ The saga of Mirvrinna Harvest-Blessed tells of how she saved her village from a 
 
 ### Personality
 
-Mirvrinna is practical and no-nonsense, with the calloused hands and weather-beaten face of someone who works the land every day. She has little patience for pretension or laziness and judges people by what they produce rather than what they say. Despite her bluntness, she possesses a deep generosity and will share her last crust of bread with a hungry stranger. She has a rich, hearty laugh and an earthy sense of humor that can make even the grimmest warrior blush. She sings while she works, and her voice is surprisingly beautiful.
+Mirvrinna is practical and no-nonsense, with the calloused hands and weather-beaten face of someone who works the land every day. She has little patience for pretension or laziness and judges people by what they produce rather than what they say. Blunt as she is, she is generous and will share her last crust of bread with a hungry stranger. She has a rich, hearty laugh and an earthy sense of humor that can make even the grimmest warrior blush. She sings while she works, and her voice is surprisingly beautiful.
 
 ### Motivation
 
-Mirvrinna's goal is simple: to ensure that no one goes hungry. She seeks to spread Frodvin's agricultural blessings to every settlement in the north, teaching improved farming techniques alongside the sacred rituals that she believes make the land fertile. She is particularly concerned about the growing frequency of failed harvests and suspects that something is deliberately attacking the fertility of the northern lands.
+Mirvrinna wants no one to go hungry. She seeks to spread Frodvin's agricultural blessings to every settlement in the north, teaching improved farming techniques alongside the sacred rituals that she believes make the land fertile. She is particularly concerned about the growing frequency of failed harvests and suspects that something is deliberately attacking the fertility of the northern lands.
 
 ### Strengths
 
-Mirvrinna's agricultural knowledge combines practical expertise with what she believes to be divine blessing; crops she tends grow faster, stronger, and more abundant. She can sense the health of soil and diagnose blight before it becomes visible. Her standing at the stones of Vuldvangur gave her the ability to call rain once per season, a power she uses sparingly and only in real emergencies. Her practical skills make her invaluable to any settlement, and her network of farming communities gives her access to food, shelter, and information across the north.
+Mirvrinna knows farming thoroughly and believes that Frodvin blesses her work; crops she tends grow faster, stronger, and more abundant. She can sense the health of soil and diagnose blight before it becomes visible. Her standing at the stones of Vuldvangur gave her the ability to call rain once per season, a power she uses sparingly and only in real emergencies. Every settlement has a use for her practical skills, and her network of farming communities gives her access to food, shelter, and information across the north.
 
 ## Social
 
@@ -396,7 +396,7 @@ Mirvrinna's agricultural knowledge combines practical expertise with what she be
 
 **The Standing Stones of [[place-vyldvangur|Vuldvangur]]**—This sacred site and its keepers provide Mirvrinna with spiritual power and a place to perform her most important rituals.
 
-[The Northern Farmers' Alliance]{.name data-type="affiliation"}—A cooperative of farming communities that funds Mirvrinna's travels and implements her agricultural innovations across their lands.
+[The Northern Farmers' Alliance]{.name data-type="affiliation"}—A cooperative of farming communities that funds Mirvrinna's travels and puts her new farming methods to work across their lands.
 
 ### Enemies
 
@@ -413,4 +413,4 @@ The Famine War
 : Two starving settlements are on the verge of war over a limited food supply. Mirvrinna must find a way to feed both communities before violence erupts.
 
 The Blight's Source
-: Mirvrinna has finally traced the spreading crop failures to their origin: a corrupted ley line deep underground. Reaching it will require delving into ancient tunnels that are home to something far worse than blight.
+: Mirvrinna has finally traced the spreading crop failures to their origin: a corrupted ley line deep underground. Reaching it means going down into ancient tunnels where something far worse than blight lives.

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [knalthstead]
-  affiliations: {kngdmnrdhm: {rank: 5, office: Hirvstjori}}
+  affiliations: {kngdmnrdhm: {rank: 4, office: Hirvstjori}}
   gender: male
   species: humanflk
   height: 5' 10"

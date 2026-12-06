@@ -27,7 +27,7 @@ The land is a gorge-stretch of the upper river, the narrowest part of the valley
 
 ## Economy
 
-Yath-Lemet runs on the flood and the harvest on a smaller scale than any other upper selat, and its grain, labor and render go to the granaries, the canals and the temples as elsewhere. What it adds is its place on the river and its god.
+Yath-Lemet runs on the flood and the harvest on a smaller scale than any other upper selat, and its grain, labor and render go to the granaries, the canals and the temples as elsewhere. Beyond that it has the gorge, which the river traffic passes through, and Chelsur, the god of the river-beasts that share its banks.
 
 ## Notable Features
 
@@ -45,7 +45,7 @@ Yath-Lemet (~6,000)
 : the selat capital and the seat of the Halzi'a.
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand each, clustered on the cultivable ground and the temple estates.
+: the small villages and estate-towns on the strip under the cliffs, some no more than a few families, none more than a few thousand people.
 
 ## See Also {#see-also}
 

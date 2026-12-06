@@ -18,25 +18,15 @@ data:
         title: Pilgrim
         description: "Comes to the Sanctuary of the Games for its gods, in the season of the Games or out of it, and holds no standing in the assembly of envoys."
       - level: 1
-        title: Athlete
-        description: "Sent by a member city-state to run, wrestle or drive the chariot at the Games, under the truce proclaimed for the days of the meeting."
-      - level: 2
-        title: Herald
-        description: "Speaks for a member city-state at the altar and swears the truce there; his person is inviolable and he crosses any field in any war."
-      - level: 3
-        title: Priest of the Sanctuary
-        description: "Keeps the altar and the oath-tablets for no member city-state in particular."
-      - level: 4
-        title: Envoy
-        description: "Sent by a member city-state to the assembly of envoys, answerable for what he agrees to the assembly that sent him and to no common executive."
-      - level: 5
-        title: Arbiter
-        description: "Sits on the bench at the Sanctuary of the Games that keeps the Truce of the Games among the member city-states."
+        title: Citizen of a Member City-State
+        description: >-
+          A citizen of one of the seven member city-states, covered by the Truce of the Games and eligible to be sent to the Sanctuary for his city-state. Each city-state keeps its own ladder.
     offices:
-      Arbiter: "Member of the bench of arbiters that meets at the Sanctuary of the Games and keeps the Truce of the Games. The bench acts as a council, finding together with no presiding arbiter, and it has no army, no revenue and no power to order a member city-state."
-      Envoy: "Delegate of one member city-state to the assembly of envoys, which meets at the Sanctuary of the Games; each member city-state sends its own and the assembly has no executive above them."
-      Herald: "Officer of a member city-state who swears the truce at the heralds' altar, crosses any field in any war and may not be harmed."
-      "Priest of the Sanctuary": "Keeper of the altar and of the oath-tablets of the member city-states, serving no city-state in particular."
+      Arbiter: "Held by a Citizen of a Member City-State who sits on the bench. Member of the bench of arbiters that meets at the Sanctuary of the Games and keeps the Truce of the Games. The bench acts as a council, finding together with no presiding arbiter, and it has no army, no revenue and no power to order a member city-state."
+      Envoy: "Held by a Citizen of a Member City-State, sent by his own city-state. Delegate to the assembly of envoys, which meets at the Sanctuary of the Games, answerable for what he agrees to the assembly that sent him; each member city-state sends its own and the assembly has no executive above them."
+      Herald: "Held by a Citizen of a Member City-State. Swears the truce for his city-state at the heralds' altar, crosses any field in any war and may not be harmed."
+      "Priest of the Sanctuary": "Held by a Citizen of a Member City-State. Keeps the altar and the oath-tablets of the member city-states, serving no city-state in particular."
+      Athlete: "Held by a Citizen of a Member City-State, sent by his own city-state. Runs, wrestles or drives the chariot at the Games, under the truce proclaimed for the days of the meeting."
   seat: gamessanct
   population: {actual: 1200000}
   territorial_population: {actual: 1200000}
@@ -78,7 +68,7 @@ Whatever a city-state calls its constitution, it works through broadly the same 
 
 Around them stand the offices a stranger is likeliest to meet. The _agóranir_ is warden of the market: its weights, its coin, its quality and its disputes. The _nomasfilir_ guards the laws and may halt a decree of the assembly that contradicts them. The herald speaks for the assembly and for the city-state abroad, and his person is inviolable even among enemies. An ambassador is elected to treat with another city-state and answers to the assembly for what he agrees. The _ghimarir_ keeps the gymnasium and pays for it from his own purse, which makes the office an honor.
 
-Standing runs in a short ladder. At the bottom is the _átimor_ (the dishonored), stripped of civic honor by the courts and barred from the assembly, the agorin and the temples while still living among those who barred him. Above him come the slave, owned outright; the freedman, who works and trades but is barred from the assembly for life; and the metic, a resident foreigner who is taxed and liable to the levy, with no vote and no right to own land. The citizen votes and serves in the militia. Councilor, magistrate, strátimor and arsir are the rungs a citizen climbs by lot and election.
+Standing runs in a short ladder. At the bottom is the _átimor_ (the dishonored), stripped of civic honor by the courts and barred from the assembly, the agorin and the temples while still living among those who barred him. Above him come the slave, owned outright; the freedman, who works and trades but is barred from the assembly for life; and the metic, a resident foreigner who is taxed and liable to the levy, with no vote and no right to own land. The citizen votes and serves in the militia. Councilor, magistrate, strátimor and arsir are offices a citizen holds by lot and election, and he is a citizen still when his year is out.
 
 ## War Between Neighbors
 
@@ -98,7 +88,7 @@ The city-states stand together with the Aureldian Pantheon, the Epistémion and 
 
 ## Commerce and Currency
 
-The City-States of Helionis use the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as their standard currency, with full access to the paper-script system through [[affiliation-danvar|the Danvar]] moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. [[affiliation-tolvan|The Tolvan]] still claims the city-states' taxes on paper, and the city-states do not pay them. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
+The City-States of Helionis use the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as their standard currency, with full access to the paper-scrip system through [[affiliation-danvar|the Danvar]] moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. [[affiliation-tolvan|The Tolvan]] still claims the city-states' taxes on paper, and the city-states do not pay them. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
 
 ## Current Situation {#present}
 

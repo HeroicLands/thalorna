@@ -4,10 +4,9 @@ name: {full: Units Reference}
 type: doc
 subType: reference
 tags: []
-data: {pack: none}
 ---
 
-_Private worldbuilding reference—not published to the website._
+_A worldbuilding reference for Game Masters and writers._
 
 ## Definitions
 

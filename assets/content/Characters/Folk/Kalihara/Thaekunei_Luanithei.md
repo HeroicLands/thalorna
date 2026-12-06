@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, trader]
+  archetypes: [trader]
   occupation: Delegate of the Hamlets of Manoroa
   lore: []
   culture: kaliharanclt
@@ -33,7 +33,6 @@ data:
     nose: snub
     brow: straight
     mouth: wide
-    extra_features: [a carrying-frame worn smooth at the shoulders]
   packFolder: kalihara
 ---
 

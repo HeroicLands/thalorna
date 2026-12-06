@@ -18,7 +18,7 @@ data:
   affiliations:
     hitusuni: {rank: 3, office: Head of the House}
     mrchntryvl: {rank: 2}
-    sazumun: {rank: 7}
+    sazumun: {rank: 4, office: Merchant Prince}
   socialTies:
     being-pzsnkhdzm: nemesis
     being-nzzntrshn: rival
@@ -59,7 +59,7 @@ He is intelligent, well connected and very careful. A warehouse guard, [[being-p
 
 **The war.** During the war the captains of the flotilla stored their prize cargoes in Hitusuni warehouses, under the house's seal, to be sold when the war was won. Ashuraz kept the receipts for his father. When the guilds outlawed the most stubborn of those captains, the house kept the cargoes, and the house became his a year later with the cargoes still in it.
 
-**The present.** He wants a moneylender's charter of the [[affiliation-merazuni|Merazuni]], so that his house can draw clean script against its own deposits, and he courts the Kubasum's clerks for it with patience and very good dinners. He keeps two mages of the [[affiliation-ordoarcanis|Thordimalon]] on the house's account to ward its strongrooms, and he says plainly in the House of Factors that the Merchantry hires whoever does the work best.
+**The present.** He wants a moneylender's charter of the [[affiliation-merazuni|Merazuni]], so that his house can draw clean scrip against its own deposits, and he courts the Kubasum's clerks for it with patience and very good dinners. He keeps two mages of the [[affiliation-ordoarcanis|Thordimalon]] on the house's account to ward its strongrooms, and he says plainly in the House of Factors that the Merchantry hires whoever does the work best.
 
 ## Psyche
 
@@ -101,7 +101,7 @@ His house kept the flotilla's cargoes, and the receipts for them are in the hand
 ## Plot Hooks
 
 1. **The guard's book.** Pazasan Khidizum's record of unsealed cargoes has gone missing from his lodgings. Ashuraz did not take it, and he hires a party to learn who did, because whoever has it now has the power to ruin him and has not said what they want.
-2. **The dinner for the clerks.** Ashuraz gives a dinner for the Merazuni's clerks of the script and needs guests who can talk to clerks: a party with a scholar or a reckoner among it is welcome at his table and asked, afterward, what the clerks said when he left the room.
+2. **The dinner for the clerks.** Ashuraz gives a dinner for the Merazuni's clerks of the scrip and needs guests who can talk to clerks: a party with a scholar or a reckoner among it is welcome at his table and asked, afterward, what the clerks said when he left the room.
 3. **The Tamzir's cargo.** Ashuraz offers the captain of [[affiliation-thetamzir|the Tamzir]] a cargo of Merchantry silk for the Amradi shore and needs someone to carry the offer, since the captain will not come to Sazumun to hear it.
 4. **The seal that does not match.** A Hitusuni seal on a cargo landed in Besikar is a forgery, and the cargo is the Compact's. Ashuraz wants the forger found before the Compact asks him why the house's mark is on it.
 

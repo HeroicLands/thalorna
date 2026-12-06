@@ -14,10 +14,10 @@ Willful and stubborn, boars are highly determined and will fight vigorously when
 
 ## Human Personality
 
-A Boar person meets trouble head-on. Giving up is not in the nature, and the person pushes through even the worst going.
+A Boar person meets trouble head-on, does not give up, and pushes through even the worst going.
 
 Physical
-: Strong, solid body; possibly more facial hair or hirsute.
+: Strong, solid body; possibly more facial and body hair than most.
 
 Behavioral
 : Willful, confrontational, takes a headstrong approach to challenges.

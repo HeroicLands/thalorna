@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [guildsperson, commoner]
+  archetypes: [guildsperson]
   occupation: "Water-Master"
   lore: []
   culture: khazrynclt
@@ -27,7 +27,6 @@ data:
     skin_color: tawny
     complexion: [weathered]
     hair_style: braided
-    extra_features: [a keyring at her belt]
   packFolder: ankariskhazryndesert
 ---
 
