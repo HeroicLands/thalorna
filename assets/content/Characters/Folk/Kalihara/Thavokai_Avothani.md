@@ -33,7 +33,7 @@ data:
     nose: crooked
     brow: heavy
     mouth: full
-    extra_features: [shoulders worn bare of hair by forty years of carrying straps]
+    extra_features: [shoulders rubbed bare of hair]
   packFolder: kalihara
 ---
 

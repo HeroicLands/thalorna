@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: straight
     mouth: full
-    extra_features: ["a sand-timer on a cord at her neck"]
   packFolder: kiichchikixilankul
 ---
 

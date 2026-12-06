@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: thin
     mouth: full
-    extra_features: ["a faint smell of chocolate in his cloak"]
   packFolder: kiichchikixilankul
 ---
 

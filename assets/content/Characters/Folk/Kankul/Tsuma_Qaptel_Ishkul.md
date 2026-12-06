@@ -33,7 +33,6 @@ data:
     nose: broad
     brow: straight
     mouth: full
-    extra_features: ["a nervous habit of tapping three fingers on her wrist"]
   packFolder: kiichchikkankul
 ---
 

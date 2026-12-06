@@ -33,9 +33,7 @@ data:
     nose: aquiline
     brow: straight
     mouth: thin
-    extra_features:
-      - a green-dyed cord of knots at her wrist
-      - one for each reach of forest she has led through
+    extra_features: [one for each reach of forest she has led through]
   packFolder: kalihara
 ---
 

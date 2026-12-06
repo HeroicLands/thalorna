@@ -26,7 +26,6 @@ data:
     skin_color: dark_brown
     complexion: [weathered]
     hair_style: long
-    extra_features: ["A bolt-of-cloth seal at the hip and a ship-captain's gaze"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

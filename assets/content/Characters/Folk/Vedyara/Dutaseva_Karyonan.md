@@ -26,7 +26,6 @@ data:
     skin_color: tanned
     complexion: [smooth]
     hair_style: knotted
-    extra_features: ["A cattle-broker's tally-cord on the wrist"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}

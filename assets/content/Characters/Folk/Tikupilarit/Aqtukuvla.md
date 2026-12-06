@@ -25,7 +25,7 @@ data:
   died: null
   height: 5' 4"
   weight: 128 lbs
-  frame: lean
+  frame: light
   appearance:
     eye_color: dark_brown
     hair_color: black

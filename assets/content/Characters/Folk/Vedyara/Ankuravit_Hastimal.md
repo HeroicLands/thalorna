@@ -26,7 +26,6 @@ data:
     skin_color: dark_brown
     complexion: [smooth]
     hair_style: knotted
-    extra_features: ["A water-surveyor's chain wound round the left forearm"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}

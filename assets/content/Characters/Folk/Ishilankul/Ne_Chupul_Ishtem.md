@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, courtier]
+  archetypes: [courtier]
   occupation: "Ts'ulbal"
   lore: []
   culture: kiichchikclt
@@ -33,7 +33,6 @@ data:
     nose: broad
     brow: straight
     mouth: thin
-    extra_features: ["a worn cord of office at the wrist"]
   packFolder: kiichchikixilankul
 ---
 

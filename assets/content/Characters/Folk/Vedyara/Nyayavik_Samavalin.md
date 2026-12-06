@@ -26,7 +26,6 @@ data:
     skin_color: brown
     complexion: [clear]
     hair_style: braided
-    extra_features: ["A mediator's patient smile and a small brass bell"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}

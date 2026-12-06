@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [warrior, commoner]
+  archetypes: [warrior]
   occupation: "Ch'almah of Q'aptel Tsa'kul"
   lore: []
   culture: southkiichchikclt
@@ -30,7 +30,7 @@ data:
     hair_style: short
     facial_hair: stubble
     face_shape: square
-    nose: broken
+    nose: crooked
     brow: heavy
     mouth: thin
     extra_features: [shoulders broad from the wall-building turn]

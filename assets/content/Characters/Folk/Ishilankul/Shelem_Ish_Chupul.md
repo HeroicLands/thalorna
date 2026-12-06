@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: arched
     mouth: full
-    extra_features: ["a stately bearing and a shaved crown"]
   packFolder: kiichchikixilankul
 ---
 

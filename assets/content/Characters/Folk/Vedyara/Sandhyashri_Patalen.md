@@ -28,7 +28,6 @@ data:
     skin_color: brown
     complexion: [weathered]
     hair_style: long
-    extra_features: ["Gold bangles that chime when she moves her hand"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

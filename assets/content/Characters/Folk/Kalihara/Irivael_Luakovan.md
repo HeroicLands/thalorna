@@ -33,7 +33,7 @@ data:
     nose: crooked
     brow: bushy
     mouth: thin
-    extra_features: [bare feet in every weather, hard as boot leather]
+    extra_features: [bare feet in every weather]
   packFolder: kalihara
 ---
 

@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, woodsman]
+  archetypes: [woodsman]
   occupation: Delegate of Theinuvael
   lore: []
   culture: kaliharanclt
@@ -33,7 +33,6 @@ data:
     nose: aquiline
     brow: straight
     mouth: thin
-    extra_features: [a walking-staff worn pale at the grip]
   packFolder: kalihara
 ---
 

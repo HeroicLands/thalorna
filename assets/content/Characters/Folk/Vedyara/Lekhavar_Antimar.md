@@ -26,7 +26,7 @@ data:
     skin_color: medium
     complexion: [weathered]
     hair_style: long
-    extra_features: ["A clerk's stoop and a gray silk cord at the wrist"]
+    extra_features: [a clerk's stoop]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}

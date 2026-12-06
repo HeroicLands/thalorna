@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, woodsman]
+  archetypes: [woodsman]
   occupation: Bamboo-grower and village head
   lore: []
   culture: vedyariclt

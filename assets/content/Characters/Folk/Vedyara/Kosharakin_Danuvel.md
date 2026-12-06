@@ -26,7 +26,6 @@ data:
     skin_color: tawny
     complexion: [weathered]
     hair_style: cropped
-    extra_features: ["The loupe of a bow-merchant on a cord"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: straight
     mouth: thin
-    extra_features: [a wolf skin worn over his shoulders]
   packFolder: kiichchiktenlaya
 ---
 

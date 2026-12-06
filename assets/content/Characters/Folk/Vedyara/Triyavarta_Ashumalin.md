@@ -28,7 +28,6 @@ data:
     skin_color: tanned
     complexion: [weathered]
     hair_style: long
-    extra_features: ["A plain gray robe and a three-colored cord"]
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}

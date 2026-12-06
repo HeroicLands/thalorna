@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: straight
     mouth: full
-    extra_features: ["a calm, round face and soft, unhurried hands"]
   packFolder: kiichchikneokbaate
 ---
 

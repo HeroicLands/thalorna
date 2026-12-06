@@ -28,7 +28,7 @@ data:
     complexion: [weathered, scarred]
     hair_texture: straight
     hair_style: cropped
-    face_shape: narrow
+    face_shape: long
     nose: broad
     brow: straight
     mouth: thin

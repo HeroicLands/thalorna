@@ -24,9 +24,8 @@ data:
     eye_color: brown
     hair_color: dark_brown
     skin_color: golden
-    complexion: [smooth]
+    complexion: [smooth, weathered]
     hair_style: cropped
-    extra_features: ["A boatman's weathered hands"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

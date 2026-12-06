@@ -26,7 +26,6 @@ data:
     skin_color: dark_brown
     complexion: [wrinkled]
     hair_style: knotted
-    extra_features: ["A gray scholar's robe with ash-stains at the cuffs"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}

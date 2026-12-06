@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [scholar, commoner]
+  archetypes: [scholar]
   occupation: Keeper of the Agreements
   lore: []
   culture: kaliharanclt
@@ -33,7 +33,6 @@ data:
     nose: narrow
     brow: bushy
     mouth: thin
-    extra_features: [a habit of tapping each finger against his thumb as he recites]
   packFolder: kalihara
 ---
 

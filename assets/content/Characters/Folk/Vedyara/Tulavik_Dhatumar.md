@@ -26,7 +26,6 @@ data:
     skin_color: tawny
     complexion: [weathered]
     hair_style: cropped
-    extra_features: ["A goldsmith's squint and a small bronze weight on a cord"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}

@@ -33,8 +33,7 @@ data:
     nose: aquiline
     brow: heavy
     mouth: thin
-    extra_features:
-      - a thick red cord of the Blood-Sworn about his neck and hands stained dark to the wrist
+    extra_features: [hands stained dark to the wrist]
   packFolder: kiichchikixilankul
 ---
 

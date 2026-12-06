@@ -33,7 +33,6 @@ data:
     nose: aquiline
     brow: heavy
     mouth: full
-    extra_features: ["a sharp, amused gaze"]
   packFolder: kiichchikneokbaate
 ---
 

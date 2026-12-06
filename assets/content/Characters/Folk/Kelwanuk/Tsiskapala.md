@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, entertainer]
+  archetypes: [entertainer]
   occupation: Slave of the Orca House and winter dancer
   lore: []
   culture: kelwanukclt
@@ -21,7 +21,7 @@ data:
   died: null
   height: 4' 11"
   weight: 84 lbs
-  frame: lean
+  frame: light
   appearance:
     eye_color: dark_brown
     hair_color: black

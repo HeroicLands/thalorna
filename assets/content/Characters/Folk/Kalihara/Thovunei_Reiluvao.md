@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, trader]
+  archetypes: [trader]
   occupation: Delegate of the Hamlets of Mavuranu
   lore: []
   culture: kaliharanclt
@@ -33,7 +33,7 @@ data:
     nose: snub
     brow: straight
     mouth: wide
-    extra_features: [a missing front tooth that shows when he smiles]
+    extra_features: [a missing front tooth]
   packFolder: kalihara
 ---
 

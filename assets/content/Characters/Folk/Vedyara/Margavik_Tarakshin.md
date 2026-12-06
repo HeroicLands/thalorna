@@ -24,9 +24,8 @@ data:
     eye_color: gray
     hair_color: greying_brown
     skin_color: tawny
-    complexion: [sun_kissed]
+    complexion: [sun_kissed, weathered]
     hair_style: long
-    extra_features: ["A drover's weathered neck and a road-warden's cap"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}

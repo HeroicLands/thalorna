@@ -29,7 +29,6 @@ data:
     skin_color: tanned
     complexion: [weathered]
     hair_style: short
-    extra_features: ["A riverman's rolled gait and a brass seal on a cord"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

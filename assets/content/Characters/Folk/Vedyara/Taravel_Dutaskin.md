@@ -26,7 +26,6 @@ data:
     skin_color: tawny
     complexion: [clear]
     hair_style: long
-    extra_features: ["A thin braid of silver wire wound into her hair"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

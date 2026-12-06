@@ -26,7 +26,7 @@ data:
     skin_color: dark_brown
     complexion: [sun_kissed]
     hair_style: knotted
-    extra_features: ["A gray ash-mark and a herder's staff of ash wood"]
+    extra_features: [a gray ash-mark on the brow]
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}

@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, courtier]
+  archetypes: [courtier]
   occupation: "Nalashmah"
   lore: []
   culture: southkiichchikclt
@@ -33,7 +33,6 @@ data:
     nose: aquiline
     brow: heavy
     mouth: full
-    extra_features: ["a deep voice"]
   packFolder: kiichchikkuxiixbal
 ---
 

@@ -33,7 +33,6 @@ data:
     nose: aquiline
     brow: heavy
     mouth: thin
-    extra_features: ["sun-darkened skin and a clipped manner"]
   packFolder: kiichchikkuxiixbal
 ---
 

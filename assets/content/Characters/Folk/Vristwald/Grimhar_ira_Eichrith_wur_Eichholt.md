@@ -29,7 +29,7 @@ data:
     hair_texture: straight
     hair_style: braided
     face_shape: square
-    nose: broken
+    nose: crooked
     brow: heavy
     mouth: thin
     extra_features: []

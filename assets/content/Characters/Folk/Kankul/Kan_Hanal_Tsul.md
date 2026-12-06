@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [entertainer, commoner]
+  archetypes: [entertainer]
   occupation: Mourning-singer
   lore: []
   culture: kiichchikclt
@@ -33,7 +33,6 @@ data:
     nose: narrow
     brow: thin
     mouth: wide
-    extra_features: ["a small clay whistle on a cord"]
   packFolder: kiichchikkankul
 ---
 

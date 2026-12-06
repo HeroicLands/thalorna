@@ -32,7 +32,6 @@ data:
     nose: aquiline
     brow: arched
     mouth: full
-    extra_features: [a medicine bag of otter skin]
   packFolder: kiichchiktenlaya
 ---
 

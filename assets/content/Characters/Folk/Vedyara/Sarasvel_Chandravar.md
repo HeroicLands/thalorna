@@ -26,7 +26,6 @@ data:
     skin_color: dark_brown
     complexion: [sun_kissed]
     hair_style: long
-    extra_features: ["A sailor's tanned hands, unusual in a prince"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

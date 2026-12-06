@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: thin
     mouth: wide
-    extra_features: ["an unreadable face and a lifetime habit of silence"]
   packFolder: kiichchikixilankul
 ---
 

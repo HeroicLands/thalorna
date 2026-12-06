@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, artisan]
+  archetypes: [artisan]
   occupation: Delegate of Mavuranu
   lore: []
   culture: kaliharanclt
@@ -33,7 +33,7 @@ data:
     nose: straight
     brow: thin
     mouth: full
-    extra_features: [a clear, low singing voice she uses to quiet a hall]
+    extra_features: [a clear]
   packFolder: kalihara
 ---
 

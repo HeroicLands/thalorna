@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, warrior]
+  archetypes: [warrior]
   occupation: Delegate of Soravari
   lore: []
   culture: kaliharanclt

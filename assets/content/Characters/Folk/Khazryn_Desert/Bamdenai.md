@@ -28,10 +28,7 @@ data:
     skin_color: pale
     complexion: [clear]
     hair_style: short
-    extra_features:
-      - skin with a faint green translucence
-      - a steward's robe
-      - a bowl of water and a folded cloth
+    extra_features: [skin with a faint green translucence, a bowl of water and a folded cloth]
   packFolder: ankariskhazryndesert
 ---
 

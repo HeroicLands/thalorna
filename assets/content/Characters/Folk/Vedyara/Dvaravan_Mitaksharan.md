@@ -26,7 +26,6 @@ data:
     skin_color: tawny
     complexion: [wrinkled]
     hair_style: knotted
-    extra_features: ["A broad doorman's frame and a gentle manner"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}

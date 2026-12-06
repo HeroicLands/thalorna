@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: straight
     mouth: full
-    extra_features: ["a slow, gentle manner and a stooped back"]
   packFolder: kiichchikneokbaate
 ---
 

@@ -26,7 +26,6 @@ data:
     skin_color: brown
     complexion: [smooth]
     hair_style: knotted
-    extra_features: ["A slate on a cord and faint chalk on the sleeves"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}

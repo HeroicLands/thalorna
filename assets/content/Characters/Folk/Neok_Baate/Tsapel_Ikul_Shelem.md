@@ -32,7 +32,6 @@ data:
     nose: narrow
     brow: thin
     mouth: wide
-    extra_features: ["a mason's trowel of obsidian on a cord"]
   packFolder: kiichchikneokbaate
 ---
 

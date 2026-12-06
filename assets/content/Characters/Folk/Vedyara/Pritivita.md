@@ -26,7 +26,7 @@ data:
     skin_color: tawny
     complexion: [wrinkled]
     hair_style: short
-    extra_features: ["A white mustache worn long and an old lance-wound he never mentions"]
+    extra_features: [an old wound scar]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

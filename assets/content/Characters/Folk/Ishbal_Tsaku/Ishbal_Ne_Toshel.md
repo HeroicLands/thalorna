@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: heavy
     mouth: full
-    extra_features: ["a weathered travel cloak and a worn cord pouch"]
   packFolder: kiichchikixbaltzaku
 ---
 

@@ -26,7 +26,6 @@ data:
     skin_color: golden
     complexion: [smooth]
     hair_style: long
-    extra_features: ["A treasurer's counting-cord on a gold ring"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [cleric, commoner]
+  archetypes: [cleric]
   occupation: Caller of the Count
   lore: []
   culture: kiichchikclt

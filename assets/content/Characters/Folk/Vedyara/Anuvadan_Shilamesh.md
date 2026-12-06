@@ -26,7 +26,7 @@ data:
     skin_color: dark_brown
     complexion: [wrinkled]
     hair_style: long
-    extra_features: ["A white beard cut square and a gray ash-mark worn at the brow"]
+    extra_features: [a gray ash-mark on the brow]
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}

@@ -33,7 +33,6 @@ data:
     nose: upturned
     brow: arched
     mouth: small
-    extra_features: [a set of knotted cords at his belt one for each wall-name given]
   packFolder: kiichchikkuxiixbal
 ---
 

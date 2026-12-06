@@ -26,7 +26,6 @@ data:
     skin_color: dark_brown
     complexion: [sun_kissed]
     hair_style: long
-    extra_features: ["A droveway's dust worn into his boots"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

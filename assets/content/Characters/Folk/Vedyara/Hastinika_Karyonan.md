@@ -8,7 +8,7 @@ tags: [administration]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [courtier, commoner]
+  archetypes: [courtier]
   occupation: Rojni
   lore: []
   culture: vedyariclt
@@ -26,7 +26,6 @@ data:
     skin_color: brown
     complexion: [sun_kissed]
     hair_style: pinned_up
-    extra_features: ["A thick braid wrapped round the head and a ring of herd-brass"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

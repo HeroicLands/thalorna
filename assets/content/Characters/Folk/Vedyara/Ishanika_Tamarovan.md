@@ -26,7 +26,6 @@ data:
     skin_color: brown
     complexion: [wrinkled]
     hair_style: pinned_up
-    extra_features: ["White hair worn pinned and a cough she conceals"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

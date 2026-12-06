@@ -35,7 +35,6 @@ data:
     nose: broad
     brow: heavy
     mouth: wide
-    extra_features: [a plumb line of knotted cord at his belt]
   packFolder: kiichchikkankul
 ---
 

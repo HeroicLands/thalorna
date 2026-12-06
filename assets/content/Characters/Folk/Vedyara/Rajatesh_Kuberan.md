@@ -26,7 +26,6 @@ data:
     skin_color: golden
     complexion: [weathered]
     hair_style: cropped
-    extra_features: ["A small abacus of copper beads on a cord at the belt"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

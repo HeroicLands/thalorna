@@ -26,7 +26,6 @@ data:
     skin_color: dark_brown
     complexion: [clear]
     hair_style: knotted
-    extra_features: ["A hand-width gray shawl and a habit of walking last into a room"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}

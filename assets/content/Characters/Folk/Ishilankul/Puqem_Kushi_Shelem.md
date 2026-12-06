@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: thin
     mouth: full
-    extra_features: ["a ring of green stone on each hand"]
   packFolder: kiichchikixilankul
 ---
 

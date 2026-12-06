@@ -33,7 +33,6 @@ data:
     nose: broad
     brow: heavy
     mouth: full
-    extra_features: ["a warm, carrying voice"]
   packFolder: kiichchikixilankul
 ---
 

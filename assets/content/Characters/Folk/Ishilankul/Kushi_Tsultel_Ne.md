@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: thin
     mouth: wide
-    extra_features: ["a knotted counting-cord tied around her wrist"]
   packFolder: kiichchikixilankul
 ---
 

@@ -26,7 +26,6 @@ data:
     skin_color: golden
     complexion: [smooth]
     hair_style: knotted
-    extra_features: ["A signet ring on the first finger of each hand"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

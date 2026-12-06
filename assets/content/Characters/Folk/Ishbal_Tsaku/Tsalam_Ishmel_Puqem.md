@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: straight
     mouth: full
-    extra_features: [a cord of knotted gray strands wound about her left wrist]
   packFolder: kiichchikixbaltzaku
 ---
 

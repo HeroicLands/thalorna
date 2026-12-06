@@ -26,7 +26,6 @@ data:
     complexion: [ruddy]
     hair_style: knotted
     face_shape: square
-    extra_features: [a silver ring through the left ear]
   packFolder: malagna
 ---
 

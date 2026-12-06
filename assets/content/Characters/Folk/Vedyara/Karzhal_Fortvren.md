@@ -26,7 +26,7 @@ data:
     skin_color: golden
     complexion: [smooth]
     hair_style: cropped
-    extra_features: ["A pack-carrier's shoulders and a trader's easy manner"]
+    extra_features: [a pack-carrier's shoulders]
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}

@@ -31,7 +31,7 @@ data:
     hair_texture: straight
     hair_style: cropped
     face_shape: angular
-    nose: broken
+    nose: crooked
     brow: heavy
     mouth: thin
     extra_features: []

@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [craftsperson]
+  archetypes: [artisan]
   occupation: Fisher-Wife
   lore: []
   culture: velanthclt

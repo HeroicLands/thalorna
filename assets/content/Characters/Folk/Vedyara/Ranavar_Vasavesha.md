@@ -26,7 +26,6 @@ data:
     skin_color: brown
     complexion: [smooth]
     hair_style: cropped
-    extra_features: ["A gold collar worn every day he sits in court"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

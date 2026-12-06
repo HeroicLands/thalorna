@@ -26,7 +26,6 @@ data:
     skin_color: dark_brown
     complexion: [weathered]
     hair_style: pinned_up
-    extra_features: ["A pass-token of silver on a red cord"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

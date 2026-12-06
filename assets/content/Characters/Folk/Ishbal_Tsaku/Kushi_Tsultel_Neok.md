@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: arched
     mouth: wide
-    extra_features: ["quick, ink-free hands"]
   packFolder: kiichchikixbaltzaku
 ---
 

@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: heavy
     mouth: thin
-    extra_features: ["a polished bone staff of office"]
   packFolder: kiichchikixbaltzaku
 ---
 

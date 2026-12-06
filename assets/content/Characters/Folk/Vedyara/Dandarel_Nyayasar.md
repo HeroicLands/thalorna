@@ -26,7 +26,6 @@ data:
     skin_color: medium
     complexion: [smooth]
     hair_style: short
-    extra_features: ["A cord of the king's justice knotted at the left wrist"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

@@ -26,7 +26,7 @@ data:
     skin_color: dark_brown
     complexion: [wrinkled]
     hair_style: knotted
-    extra_features: ["A copyist's stoop and ash-gray hair"]
+    extra_features: [a copyist's stoop]
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}

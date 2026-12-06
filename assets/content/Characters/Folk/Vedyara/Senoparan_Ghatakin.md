@@ -8,7 +8,7 @@ tags: [soldiery]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [warrior, commoner]
+  archetypes: [warrior]
   occupation: Senoni
   lore: []
   culture: vedyariclt

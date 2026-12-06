@@ -42,7 +42,6 @@ data:
     nose: straight
     brow: heavy
     mouth: small
-    extra_features: [a plaited palm-fiber cord at his neck, its knots worn smooth]
   packFolder: kalihara
 ---
 

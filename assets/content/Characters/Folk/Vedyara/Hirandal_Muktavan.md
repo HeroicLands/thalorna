@@ -26,7 +26,6 @@ data:
     skin_color: dark_brown
     complexion: [weathered]
     hair_style: long
-    extra_features: ["A jeweler's loupe on a chain"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

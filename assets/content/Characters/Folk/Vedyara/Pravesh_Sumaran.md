@@ -26,7 +26,6 @@ data:
     skin_color: brown
     complexion: [weathered]
     hair_style: short
-    extra_features: ["A silver pen and a leather purse worn on one belt"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

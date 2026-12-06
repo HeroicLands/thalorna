@@ -23,12 +23,7 @@ data:
   height: 5' 11"
   weight: 142 lbs
   frame: light
-  appearance:
-    eye_color: gray
-    hair_color: gray
-    skin_color: tawny
-    complexion: [clear]
-    extra_features: [A witness-cord of knotted gray silk round the left wrist]
+  appearance: {eye_color: gray, hair_color: gray, skin_color: tawny, complexion: [clear]}
   packFolder: ankarisvedyara
   items:
     - {key: dgr, model: weapongear-dgr, kind: weapon}

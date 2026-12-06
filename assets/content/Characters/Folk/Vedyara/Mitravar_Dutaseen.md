@@ -26,7 +26,6 @@ data:
     skin_color: tawny
     complexion: [smooth]
     hair_style: knotted
-    extra_features: ["A brass seal worn on a green cord"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

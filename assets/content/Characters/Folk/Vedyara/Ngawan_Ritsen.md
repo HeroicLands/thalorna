@@ -26,7 +26,6 @@ data:
     skin_color: medium
     complexion: [sun_kissed]
     hair_style: braided
-    extra_features: ["Knotted-cord bracelets at both wrists"]
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}

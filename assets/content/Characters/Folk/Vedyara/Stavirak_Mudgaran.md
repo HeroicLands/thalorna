@@ -26,7 +26,6 @@ data:
     skin_color: dark_brown
     complexion: [wrinkled]
     hair_style: long
-    extra_features: ["A long white beard and a ring of the shrena's seal"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}

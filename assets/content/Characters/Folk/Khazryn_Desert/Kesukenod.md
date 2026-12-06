@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, skirmisher]
+  archetypes: [skirmisher]
   occupation: "Hired Hand"
   lore: []
   culture: sowidesclt

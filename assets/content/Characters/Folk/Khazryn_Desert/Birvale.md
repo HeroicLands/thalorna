@@ -28,7 +28,7 @@ data:
     skin_color: tawny
     complexion: [wrinkled]
     hair_style: braided
-    extra_features: [a fine indigo shroud, a band of silver on one wrist, a voice like paper]
+    extra_features: [a fine indigo shroud, a band of silver on one wrist]
   packFolder: ankariskhazryndesert
 ---
 

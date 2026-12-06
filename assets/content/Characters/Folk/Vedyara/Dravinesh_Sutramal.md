@@ -26,7 +26,6 @@ data:
     skin_color: tawny
     complexion: [weathered]
     hair_style: cropped
-    extra_features: ["A locksmith's tool-roll tied at the belt"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

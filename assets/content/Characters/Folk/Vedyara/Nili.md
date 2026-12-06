@@ -25,7 +25,7 @@ data:
     hair_color: black
     skin_color: brown
     complexion: [smooth]
-    extra_features: ["A bond-token on a cord at the neck", "The left wrist wrapped in cloth"]
+    extra_features: [The left wrist wrapped in cloth]
   packFolder: ankarisvedyara
   items:
     - {key: wdress, model: armorgear-wdress, kind: clothing}

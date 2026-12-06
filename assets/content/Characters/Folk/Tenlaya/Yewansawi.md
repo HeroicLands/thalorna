@@ -30,7 +30,7 @@ data:
     hair_style: braided
     facial_hair: none
     face_shape: square
-    nose: broken
+    nose: crooked
     brow: heavy
     mouth: wide
     extra_features: [a lance cut across his left cheek]

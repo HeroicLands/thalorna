@@ -33,7 +33,7 @@ data:
     nose: broad
     brow: heavy
     mouth: thin
-    extra_features: ["a wide, plain scar across the chin"]
+    extra_features: [a wide scar across the chin]
   packFolder: kiichchikkuxiixbal
 ---
 

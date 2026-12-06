@@ -26,7 +26,6 @@ data:
     skin_color: medium
     complexion: [smooth]
     hair_style: long
-    extra_features: ["A surveyor's chain and a faint chalk dust"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}

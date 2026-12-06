@@ -26,7 +26,6 @@ data:
     skin_color: brown
     complexion: [smooth]
     hair_style: knotted
-    extra_features: ["A keeper's ring of three keys and spectacles of horn"]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}

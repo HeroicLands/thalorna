@@ -33,7 +33,6 @@ data:
     nose: aquiline
     brow: arched
     mouth: wide
-    extra_features: ["a wide, easy smile"]
   packFolder: kiichchikixilankul
 ---
 

@@ -33,7 +33,7 @@ data:
     nose: aquiline
     brow: heavy
     mouth: thin
-    extra_features: [one eye clouded white]
+    extra_features: [one clouded eye]
   packFolder: kiichchikkuxiixbal
 ---
 

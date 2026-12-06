@@ -26,7 +26,7 @@ data:
     skin_color: dark_brown
     complexion: [smooth]
     hair_style: long
-    extra_features: ["A clerk's round shoulders and a gray silk cord at the wrist"]
+    extra_features: [round shoulders]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}

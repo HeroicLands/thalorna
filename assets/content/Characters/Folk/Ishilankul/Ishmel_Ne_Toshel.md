@@ -35,7 +35,6 @@ data:
     nose: straight
     brow: heavy
     mouth: full
-    extra_features: ["a voice roughened to a whisper by years of chanting"]
   packFolder: kiichchikixilankul
 ---
 

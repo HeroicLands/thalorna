@@ -36,7 +36,6 @@ data:
     nose: straight
     brow: bushy
     mouth: thin
-    extra_features: [a custodian's cord knotted at the count of the springs he has tended]
   packFolder: kalihara
 ---
 

@@ -26,7 +26,6 @@ data:
     skin_color: tanned
     complexion: [clear]
     hair_style: knotted
-    extra_features: ["A still face and the habit of listening with the head slightly tilted"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

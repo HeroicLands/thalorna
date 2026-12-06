@@ -26,7 +26,6 @@ data:
     skin_color: tawny
     complexion: [sun_kissed]
     hair_style: long
-    extra_features: ["A counting-cord of knotted gray silk at the wrist"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

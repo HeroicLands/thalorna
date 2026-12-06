@@ -33,7 +33,6 @@ data:
     nose: straight
     brow: straight
     mouth: thin
-    extra_features: ["a ring of keys on his belt"]
   packFolder: kiichchikixilankul
 ---
 

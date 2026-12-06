@@ -28,7 +28,7 @@ data:
     skin_color: tawny
     complexion: [wrinkled]
     hair_style: knotted
-    extra_features: ["A white beard and a gray ash-mark worn thumb-wide"]
+    extra_features: [a thumb-wide gray ash-mark on the brow]
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}

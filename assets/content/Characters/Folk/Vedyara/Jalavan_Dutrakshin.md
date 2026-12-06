@@ -26,7 +26,6 @@ data:
     skin_color: golden
     complexion: [sun_kissed]
     hair_style: knotted
-    extra_features: ["A sea-captain's walk, rolling and wide"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

@@ -37,7 +37,6 @@ data:
     nose: aquiline
     brow: heavy
     mouth: thin
-    extra_features: [a cloak of close-woven bark-cloth beaded with cloud damp]
   packFolder: kalihara
 ---
 

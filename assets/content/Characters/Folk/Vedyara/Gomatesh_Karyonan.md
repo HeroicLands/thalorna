@@ -26,7 +26,6 @@ data:
     skin_color: tanned
     complexion: [smooth]
     hair_style: short
-    extra_features: ["A drover's sun-darkened face and a bull-hide belt"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

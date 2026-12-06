@@ -26,7 +26,6 @@ data:
     skin_color: brown
     complexion: [clear]
     hair_style: cropped
-    extra_features: ["A gold ring in each ear and a pass-token"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}

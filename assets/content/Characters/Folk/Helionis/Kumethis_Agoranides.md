@@ -22,12 +22,7 @@ data:
   height: 5' 6"
   weight: 145 lbs
   frame: light
-  appearance:
-    eye_color: brown
-    hair_color: white
-    skin_color: olive
-    complexion: [wrinkled]
-    extra_features: [spectacles on a cord]
+  appearance: {eye_color: brown, hair_color: white, skin_color: olive, complexion: [wrinkled]}
   packFolder: helladhelionis
 ---
 

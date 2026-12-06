@@ -33,7 +33,6 @@ data:
     nose: broad
     brow: heavy
     mouth: full
-    extra_features: ["a ring of storehouse keys"]
   packFolder: kiichchikixbaltzaku
 ---
 

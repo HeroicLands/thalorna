@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [woodsman, commoner]
+  archetypes: [woodsman]
   occupation: Charcoal-burner and village head
   lore: []
   culture: vedyariclt

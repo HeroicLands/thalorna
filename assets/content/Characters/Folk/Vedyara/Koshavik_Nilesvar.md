@@ -26,7 +26,6 @@ data:
     skin_color: medium
     complexion: [smooth]
     hair_style: cropped
-    extra_features: ["A counting-cord of blue silk at the wrist"]
   packFolder: ankarisvedyara
   items:
     - {key: shkhlynswd, model: weapongear-shkhlynswd, kind: weapon}
