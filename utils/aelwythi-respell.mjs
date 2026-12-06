@@ -47,7 +47,8 @@ export function respellWord(word) {
 }
 
 let current;
-/** The single-word `retired` rows of the language note, as folded old form to new form. */
+/** The lower-case `retired` rows of the language note, words and phrases, as folded old
+ * form to new form. */
 function currentForms() {
     current ??= new Map(
         (readDocument(notePath("skill-aelwthlng")).data.data.retired ?? [])
@@ -55,7 +56,6 @@ function currentForms() {
                 ({ form, instead }) =>
                     typeof form === "string" &&
                     typeof instead === "string" &&
-                    !/\s/u.test(form) &&
                     form === form.toLowerCase(),
             )
             .map(({ form, instead }) => [fold(form), instead]),
@@ -63,10 +63,31 @@ function currentForms() {
     return current;
 }
 
-/** A word's spelling in the language note's current form, in the case it was written. */
+/** A word's spelling in the language note's current form, in the case it was written. A
+ * compound split into separate words takes the note's phrase when it has one, and
+ * otherwise each word's current spelling.
+ */
 function currentSpelling(word) {
     const instead = currentForms().get(fold(word));
-    if (!instead) return word;
+    if (!instead) return /\s/u.test(word) ? word.split(/(\s+)/u).map(currentWord).join("") : word;
+    return inCase(word, instead);
+}
+
+/** One word of a split compound in the language note's current form. */
+function currentWord(word) {
+    const instead = /\s/u.test(word) ? undefined : currentForms().get(fold(word));
+    return instead ? inCase(word, instead) : word;
+}
+
+/** The current spelling in the case the source was written, word by word for a phrase
+ * of the same length. */
+function inCase(word, instead) {
+    const words = word.split(/(\s+)/u);
+    const insteads = instead.split(/(\s+)/u);
+    if (words.length > 1 && words.length === insteads.length)
+        return insteads
+            .map((part, index) => (index % 2 ? words[index] : inCase(words[index], part)))
+            .join("");
     return word === word.toUpperCase() && word !== word.toLowerCase() ?
             instead.toUpperCase()
         :   likeCase(word, instead);

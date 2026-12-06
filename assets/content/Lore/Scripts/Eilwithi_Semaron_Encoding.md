@@ -185,7 +185,7 @@ SHORT and then STRESS, in that order. No other grave is accepted.
 
 Possessives are written with -es and no apostrophe, as kìnges. Other elisions
 omit the apostrophe, as or. Compounds are either joined, as kà́ndòllait, or
-separate words, as sweet smelling. There are no apostrophe or hyphen mappings.
+separate words, as swiit smelìng. There are no apostrophe or hyphen mappings.
 
 ## Punctuation and literal characters
 

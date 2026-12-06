@@ -149,8 +149,9 @@ test("possessives, elisions and compounds follow the owner's unambiguous spellin
         ["o'er", "or"],
         ["'tis", "tis"],
         ["kandle-light", "kà́ndòllait"],
-        ["sweet-smelling", "sweet smelling"],
-        ["full-fed", "full fed"],
+        ["sweet-smelling", "swiit smelìng"],
+        ["full-fed", "fùl fed"],
+        ["Sweet-Smelling", "Swiit Smelìng"],
     ])
         assert.equal(respellWord(source), target, source);
     const source =
