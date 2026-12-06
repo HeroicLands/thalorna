@@ -51,6 +51,19 @@ data:
     - name: "Thaz'Lekhau"
       definition: "The high priest or high priestess of a god's temple"
       common: true
+    - name: "Gar-Auu"
+      definition: "The plural of Gar-Au: the divine sovereigns of Au'Khelathu taken together, the line the temple king-lists reckon from the Qet Telgu"
+    - {name: "khanigel"}
+    - name: "Legha'lutu"
+      definition: "The master of an estate, who holds a manor, its lands and its attached village and answers to the Halzi'a of the selat; the mistress is the Zabet'lutu"
+    - {name: "makhalar"}
+    - {name: "meglar"}
+    - {name: "shalqazet"}
+    - {name: "thazmakhalar"}
+    - name: "Zelgeru"
+      definition: "The great temple-estates of Au'Khelathu, each with its granaries, workshops and tenant villages, rivaling the Gar-Au's palace in power"
+    - name: "Zemelu"
+      definition: "A court office held by a Zabu: the companion of the Gar-Au; as a title it comes before its holder's name"
   appearanceProfile:
     frame: {scant: 1, light: 4, medium: 5, heavy: 2}
     eye_color: {brown: 5, dark_brown: 4, hazel: 2, amber: 1}

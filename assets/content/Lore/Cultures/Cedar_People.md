@@ -55,6 +55,7 @@ data:
       definition: "A Keeper of the Masks, the head of a winter dance society, who rules the village in the dancing season."
     - name: "tukwamis"
       definition: "The Seat Holder, the noble who holds the coast's seat at the council of the Red Stone Compact."
+    - {name: "yatsala"}
   appearanceProfile:
     frame: {light: 1, medium: 4, heavy: 4, massive: 1}
     eye_color: {dark_brown: 6, brown: 4}
