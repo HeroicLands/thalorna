@@ -3,34 +3,36 @@ shortcode: hrafanvar
 name: {full: Hrafanvar}
 type: affiliation
 subType: polity
-description: "A polity of Malagna, under the crown at Gnarthborg."
+description: "One of the two great clans of Malagna, under the crown at Gnarthborg, which keeps its half of the split oath-stave and holds the Málstead wergild settled."
 tags: []
 data:
   templatePriority: null
-  demonym: null
+  demonym: Hrafanvar
   epithet: null
   symbol: null
   governance:
     model: council
     summary: >-
-      A polity of Malagna, under the crown at Gnarthborg.
+      A jarl speaks for the clan, which stands under the crown at Gnarthborg like every other clan of Malagna and means to see its own candidate chosen when the ting next names a king.
     ranks:
       - level: 0
         title: Niding
         description: >-
           A Niding, a man outlawed at the ting, is one cast beyond the ting's protection for an offense no wergild settles, whom any may kill without penalty.
       - level: 1
-        title: Member of the Polity
+        title: Kin of the Hrafanvar
         description: >-
-          Belongs to Hrafanvar, a polity of Malagna under the crown at Gnarthborg.
-    offices: {}
+          Born into the Hrafanvar, counts the clan's dead of the Málstead wergild as its own, and holds that the surviving half of the oath-stave still binds.
+    offices:
+      Jarl: >-
+        Speaks for the clan. The Hrafanvar jarl marked the split oath-stave of the Málstead wergild before the priest of Frodvin, and the clan keeps its half.
   seat: null
   range: [malagna]
   population: {actual: 70000}
   economy: []
   lore: []
   parents: [kingdomlgn]
-  relations: {}
+  relations: {grimvar: rival}
   packFolder: malagna
 sohl: {system: {commonSkills: []}}
 ---
@@ -66,7 +68,7 @@ The Grimvar keep [[miscgear-crwnwyrm|the Crown of the Wyrm]] in a howe at Braldh
 ## At a Glance
 
 Kind
-: a polity of Malagna, under the crown at Gnarthborg.
+: one of the two great clans of Malagna, under the crown at Gnarthborg.
 
 Rival
 : the Grimvar, over the Málstead wergild.

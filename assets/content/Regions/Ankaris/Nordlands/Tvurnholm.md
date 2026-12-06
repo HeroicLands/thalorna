@@ -33,7 +33,7 @@ The name is a reckoner's word: _tvurn-_ is two things that must be counted as on
 
 ## The Present {#present}
 
-Tvurnholm keeps to strict laws and a rigid order, and everyone in the city knows their place. The Rulers of Tvurnholm govern it as a council, and at every new year they read the bounty on Skulfmil Fire-Tongue into their rolls. A bard who passes the gates is looked at twice.
+Tvurnholm keeps to strict laws and a rigid order, and everyone in the city knows their place. The Rulers of Tvurnholm govern it as a council, and at every new year they read the bounty on Skulfmil Fire-Tongue into their rolls. Their watch-captain is [[being-knrvrvskldrk|Knurvorv Skalfaruk]], the marshal of the watch, who answers to the council for the order of the streets. A bard who passes the gates is looked at twice.
 
 ## Hooks {#hooks}
 
@@ -50,6 +50,9 @@ Tvurnholm keeps to strict laws and a rigid order, and everyone in the city knows
 
 [[place-nrdlndsrgn|Nordlands]]
 : the region the city stands in
+
+[[being-knrvrvskldrk|Knurvorv Skalfaruk]]
+: the marshal of the watch, the council's watch-captain
 
 [[being-brnvldgtwtch|Brenvald Gatewatch]]
 : the gate-guard
