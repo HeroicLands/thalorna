@@ -493,7 +493,7 @@ Encyclopedic Memory
 : He has committed to perfect recollection the vast corpus of northern sagas, genealogies, historical chronicles, and mythological narratives—a living library of accumulated cultural knowledge.
 
 Unquestionable Authority
-: His thirty-year reputation and position within the Skalds' Circle grant him unequaled credibility when authenticating tales, resolving disputes about proper traditions, and influencing cultural opinion among the nobility.
+: His twenty-year reputation and position within the Skalds' Circle grant him unequaled credibility when authenticating tales, resolving disputes about proper traditions, and influencing cultural opinion among the nobility.
 
 Seasoned Warrior's Discipline
 : Though he has long abandoned combat, his youth spent among fighters has given him understanding of warfare, strategy, and the warrior's code that lends authenticity to his martial narratives.
