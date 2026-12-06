@@ -10,7 +10,7 @@ data: {packFolder: regkharc, culture: khelathiclt}
 
 **Zelgút** is the unmaking: decay, curses, the serpent, entropy. It is one of the eight domains of the [[lore-khelunulekha|Khelunu Lekhau]], and the only one whose House is not entered by initiation. In the tradition's account, it is what [[lore-azuathisdty|Azu'athis]] is and what he never stops trying to restore, and it is not evil in the moral sense so much as prior, the state that obtained before the world and would obtain again. With [[lore-qarquzu|Qar'kuzu]] it frames the other six.
 
-The tradition teaches it in full because it has to: nothing can be warded against that is not understood, and the most valuable magic in [[affiliation-empireakhlth|Au'Khelathu]] is protective. It proscribes the practice. The line falls between knowledge and use, to work Zelgút is a capital matter, and the temples do not attempt to explain that line to outsiders.
+The tradition teaches it in full because it has to: nothing can be warded against that is not understood, and the most valuable magic in [[affiliation-empireakhlth|Au'Khelathu]] is protective. It proscribes the practice: the line falls between knowledge and use, and to work Zelgút is a capital matter. The temples do not explain to outsiders why it falls there.
 
 ## The College
 

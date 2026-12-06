@@ -20,7 +20,11 @@ For that reason he has no priesthood and could have none. What worship exists is
 
 The frontier reads him more gently, and the temples count that reading as the same truth differently framed, not as an error. The herders of the western grazing country and the hill-dwellers of the east take him for an aspect of storm, earthquake and drought, and work protections accordingly.
 
-The sect that would wake the [[being-falseuqaa|False Uqa'a]] holds him to be Azu'athis's instrument and counts waking him as worship, which makes it a heresy the temples can name and hunt.
+The temples hunt as heresy any cult that would wake the [[being-falseuqaa|False Uqa'a]].
+
+:::secret {title="The Sect of the Waking"}
+A hidden sect holds the False Uqa'a to be Azu'athis's instrument and counts waking him as worship. That it exists at all is a secret the temples keep close.
+:::
 
 ## See Also {#see-also}
 
