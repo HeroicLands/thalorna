@@ -3,7 +3,7 @@ shortcode: hawiseshby
 name: {full: Hawise Ashbi}
 type: being
 subType: npc
-description: "Hawise Ashbi is a household guard at Thornburi, a freeman who sells trained service to a shipping household rather than a legionary."
+description: "Hawise Ashbi is a household guard at Thornburi, a freeman who sells her trained service to a shipping household and serves in no legion."
 tags: [soldiery]
 data:
   icon: icon-person
