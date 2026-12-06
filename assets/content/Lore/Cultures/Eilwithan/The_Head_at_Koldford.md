@@ -318,7 +318,7 @@ Opòn bìháind mii, ànd ìt gìveth no saund./
 Ìt nevòr kaaleth. Ìt hàth no heist nor thùrst./
 Sevòn yiirz ìt weitìd, ànd ìt geiv no graund.
 
-No màn mei kiip ò ford for ei. Mein ìz kept/
+No màn mei kiip ò ford for ei. Main ìz kept/
 Sevòn wìntòrz pàst dhò dei dhò geit wòz duu./
 Tel dhò sìks faiòrz Ai wàcht dhem hwail dhei slept,/
 Ànd tel dhò ston hwòt bred Ai o ìt tuu‼

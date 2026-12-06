@@ -3130,6 +3130,10 @@ data:
       class: pron
       field: Ordinary speech
       gloss: belonging to the male person referred to
+    - form: holo
+      class: n
+      field: Ordinary speech
+      gloss: a sheltered low place among hills or trees
     - {form: hom, class: adv, field: Ordinary speech, gloss: to or at one's dwelling}
     - {form: hùk, class: n, field: Ordinary speech, gloss: a bent piece for hanging or catching}
     - form: horn
