@@ -72,7 +72,7 @@ Its cost is that it is the most watched creature in the nest. An old Hushk is th
 
 The second admired figure is a [[being-grkrsh|Sha]] that goes out and comes back. It watches human roads for three seasons, learns enough of a human tongue to hear what a market says about the soldiers, studies the walls and the guard changes, and brings all of it home to the spawner. It is the only Grukar that can be told a thing rather than survive it, and the only one that can carry an idea in from beyond the tribe. The deference it collects is the deference owed to something uncanny.
 
-Its admiration is not a lesser kind of the Hushk's. The Hushk keeps the tribe alive this season; the Sha that comes home is the reason the next laying hatches knowing the roads. Its cost is the same as its reward. Sooner or later it knows more than the tribe can afford to lose, and it is received in the spawn-chamber with every honor the tribe can muster, and its brain and the long cord of its nerves are fed to the Ahk. A Sha that comes home many times and is never invited has made itself exactly useful enough and never remarkable, and that is the greatest skill a Sha can have.
+The Hushk keeps the tribe alive this season; the Sha that comes home is the reason the next laying hatches knowing the roads. Its cost is the same as its reward. Sooner or later it knows more than the tribe can afford to lose, and it is received in the spawn-chamber with every honor the tribe can muster, and its brain and the long cord of its nerves are fed to the Ahk. A Sha that comes home many times and is never invited has made itself exactly useful enough and never remarkable, and that is the greatest skill a Sha can have.
 
 ## What the Nest Keeps
 

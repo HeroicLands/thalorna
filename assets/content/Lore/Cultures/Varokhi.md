@@ -87,7 +87,7 @@ That ethic has a boundary its victims know well. The Varkhad invasion took anoth
 
 ## The Warrior Admired
 
-[[being-thrnkbldtscbr|Thornak Bludtusk Barsk]] embodies the admired male warrior: strong, enduring, skilled at tracking and stubborn in defense of his people. His loyalty and knowledge of the forest give his courage a purpose. His ambition also exposes the danger in the ideal: protecting the clan can become an excuse for advancing oneself.
+[[being-thrnkbldtscbr|Thornak Bludtusk Barsk]] is the warrior the Varokh admire: strong, enduring, skilled at tracking and stubborn in defense of his people. His loyalty and knowledge of the forest give his courage a purpose. His ambition also exposes the danger in the ideal: protecting the clan can become an excuse for advancing oneself.
 
 Thornak is of the [Mahnlin]{.name data-type="affiliation/lineage"} kindred and of the village of [[place-eichengrnd|Eichengrund]], whose wesk is [[lore-boarttm|the boar]]. His bond with that spirit gives a particular form to virtues other villages recognize through their own totems.
 
@@ -186,7 +186,7 @@ Elderly Varokh who can no longer work or produce effectively often choose to sto
 
 ## Shelter, Teaching and Defense
 
-When family support fails, the Other Chief coordinates a receiving household and draws on common stores or pledged contributions. The clan must arrange teaching as well as food and shelter. The Shaman guards the person's rites and standing; the War Chief ensures physical protection. An unsupported child stays within the clan and receives the naming and introduction that other children do.
+When family support fails, the Other Chief coordinates a receiving household and draws on common stores or pledged contributions. The clan must arrange teaching as well as food and shelter. The Shaman guards the person's rites and standing; the War Chief guards their body. An unsupported child stays within the clan and receives the naming and introduction that other children do.
 
 The obligation reaches beyond a gift made once. A household that receives someone must carry the promised care; scarcity brings the matter back to the kindreds and elders rather than extinguishing the person's belonging.
 
