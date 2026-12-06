@@ -7,6 +7,7 @@ description: "The forest peoples of central Zerathia: many small tribes in four 
 tags: []
 data:
   lang: ekpe
+  glossary: [{name: "gbenindo"}, {name: "kpaso"}, {name: "mbeli"}, {name: "tolu"}, {name: "wibo"}]
   appearanceProfile:
     frame: {light: 3, medium: 5, heavy: 2}
     eye_color: {dark_brown: 6, brown: 3, black: 1}
