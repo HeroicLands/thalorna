@@ -414,7 +414,7 @@ Can be too experimental, sometimes alienates traditional customers.
 
 ### Motivation
 
-Glarvorv wants to make scents no one has made before. The nobles and adventurers who pay for novelty keep him working, and his experiments cost him the traditional customers who want the scents they know.
+Glarvorv mixes for the scent no one has made before. The nobles and adventurers who pay for novelty keep him at it, the couriers bring him the rare plants it needs, and he keeps experimenting as the customers who want the scents they know go elsewhere.
 
 ### Strengths
 

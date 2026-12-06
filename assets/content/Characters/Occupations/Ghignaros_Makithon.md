@@ -414,7 +414,7 @@ Can be dismissive of younger heralds, struggles with adapting to informal events
 
 ### Motivation
 
-Ghígnaros wants to keep the place his family's long service has earned him at the council, and he wants its notices cried as they have always been cried. The young heralds who want his post threaten the first, and every informal event he is asked to cry tests the second.
+Ghígnaros cries each notice of the council in the form his family has always used, and he cries every one himself, so that none of the young heralds who want his post can say he gave one up. His family's place at the council rests on that service, and a street feast or a request to hold a notice tests it.
 
 ### Strengths
 

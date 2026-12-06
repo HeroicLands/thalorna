@@ -414,7 +414,7 @@ Morally flexible and willing to bend the rules for the right price.
 
 ### Motivation
 
-Rísakos wants his shop kept open and well paid, and he bends the rules for the right price to keep it so. The watch's suspicion is the cost.
+Rísakos sells to anyone who pays, and for the right price he mixes what an honest apothecary would refuse. That trade keeps his shop open and well paid, and he lives with the watch's suspicion as its cost.
 
 ### Strengths
 

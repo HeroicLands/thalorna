@@ -417,7 +417,7 @@ Often overworks herself and struggles to turn away those in need, leading to fin
 
 ### Motivation
 
-Nilthselda wants no one turned away from her door for want of coin. Her shop still has to pay for the remedies she gives, and each one given free brings nearer the day she has none left to give.
+Nilthselda turns no one away from her door for want of coin. She gives away remedies her shop still has to pay for, and each one given brings nearer the day she has none left.
 
 ### Strengths
 

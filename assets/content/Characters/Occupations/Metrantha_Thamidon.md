@@ -415,7 +415,7 @@ Can be underestimated due to her gender, sometimes takes on too much responsibil
 
 ### Motivation
 
-Métrantha wants her team treated fairly and paid for the stones it cuts, and she wants to keep its lead against the men who say a woman cannot hold it. She takes too much on herself to get both.
+Métrantha argues her miners' pay and conditions with every company that hires the team, and she keeps the lead at the face against the men who say a woman cannot hold it. She takes the hardest cuts and the hardest arguments on herself, more than one foreman can carry.
 
 ### Strengths
 

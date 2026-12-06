@@ -410,7 +410,7 @@ Can be overly stubborn, struggles with more technical aspects of shipping.
 
 ### Motivation
 
-Gharidos wants the standing his strength has earned him among the dockworkers, and he means to keep it on strength alone. The technical side of shipping, the stowage plans most of all, is where he is weak, and he is too stubborn to learn it.
+Gharidos takes the heaviest end of every lift, because his strength is what earned him his standing among the dockworkers. Handed a stowage plan, he loads by his own judgment rather than admit he cannot read its marks.
 
 ### Strengths
 

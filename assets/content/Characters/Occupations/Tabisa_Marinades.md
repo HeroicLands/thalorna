@@ -414,7 +414,7 @@ Can be overly protective of her comrades, struggles with societal expectations.
 
 ### Motivation
 
-Tabisa wants every comrade she leads out brought back, even when an order puts one of them at risk, and she wants her scouting record to settle the doubts about a woman leading scouts. The first can set her against the lord she serves.
+Tabisa counts her scouts out and counts them back, and an order that sends one of them too far sets her against the lord she serves. She relies on her scouting record to settle the doubts about a woman leading scouts.
 
 ### Strengths
 

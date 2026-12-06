@@ -419,7 +419,7 @@ Limited formal education, not well-versed in high courtly matters.
 
 ### Motivation
 
-Mákrion wants the farmers who plant by his dates to keep trusting them, and he wants the educated astrologers to admit that a farmer's reckoning can be right. He cannot win the second in the colleges' terms, and a failed planting or a raid on a day he named would cost him the first.
+Mákrion gives the farmers planting days reckoned from the stars as he taught himself to read them, and he defends that reckoning to the educated astrologers who call it unsophisticated, though he cannot do it in the colleges' terms. Every day he names is staked on his name: a failed planting or a raid on that day is laid at his door.
 
 ### Strengths
 

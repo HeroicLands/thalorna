@@ -416,7 +416,7 @@ Can be overly laid-back, struggles with authority figures.
 
 ### Motivation
 
-Jadharos wants a ship of his own, and he wants it without a master over him, since he struggles with authority. The captains and merchants who could give him a ship all ask for obedience in return.
+Jadharos signs on with any ship that will take him and saves toward a ship of his own, where no master gives him orders. He speaks against an order he thinks wrong, and every captain who puts him ashore for it is one fewer who might give him a deck.
 
 ### Strengths
 

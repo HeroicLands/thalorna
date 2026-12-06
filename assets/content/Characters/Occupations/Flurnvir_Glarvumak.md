@@ -413,7 +413,7 @@ Can be overly meticulous, struggles with time management during busy periods.
 
 ### Motivation
 
-Flurnvir wants every piece that leaves his bench finished to his own standard, and he wants the couriers' trade that carries his work up and down the road. A full bench and a waiting courier set the two against each other.
+Flurnvir lets no piece leave his bench until it meets his own standard, even with a courier waiting at the door for it. The couriers carry his work up and down the road, and each one he keeps waiting is trade that may go to another bench.
 
 ### Strengths
 

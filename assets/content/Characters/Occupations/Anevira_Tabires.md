@@ -414,7 +414,7 @@ Focuses on aesthetics, which sometimes compromises durability.
 
 ### Motivation
 
-Ánevira wants to keep her father's shop, and she wants it known for the decorative work that sets her tents apart. Each customer who doubts her seams threatens both, and she is slow to give up beauty for strength.
+Ánevira sells no plain tent from her father's shop. Every one carries the embroidery that sets her work apart, and when a customer brings back a seam that failed, she mends the stitching before she thinks of a heavier seam.
 
 ### Strengths
 

@@ -413,7 +413,7 @@ Can be resistant to change, sometimes too protective of younger workers.
 
 ### Motivation
 
-Knurvthann wants the gang paid fairly, the young hands kept whole under the loads, and the quays worked by the rules he learned. A master in a hurry or a payment in hall credit tests all three.
+Knurvthann refuses any lift the safety rules forbid, whoever is in a hurry, and he puts himself between the younger hands and a master who wants them under one. He settles the gang's pay before the first crate moves and works the quays by the rules he learned.
 
 ### Strengths
 

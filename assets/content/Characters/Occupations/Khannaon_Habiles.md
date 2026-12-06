@@ -413,7 +413,7 @@ Resistant to change, slower due to age.
 
 ### Motivation
 
-Khánnaon wants his timber to last, and he wants the traditional methods that make it last passed to the younger timberwrights while he can still teach them. A patron who wants beams sooner than seasoned wood allows tests the first, and the younger timberwrights who call his methods outdated test the second.
+When a patron wants beams sooner than seasoned wood allows, Khánnaon's first answer is no. He works timber the way he was taught so that it lasts, and he spends what time age leaves him teaching those methods to the younger timberwrights, even the ones who call them outdated.
 
 ### Strengths
 

@@ -413,7 +413,7 @@ Greed has led him to sell maps to less-than-reputable clients.
 
 ### Motivation
 
-Zádimeros wants the money a good map can earn and the standing his guild gives him, and the first keeps putting the second at risk.
+Zádimeros draws for whoever pays best, and less-than-reputable clients pay better than the nobles and merchants whose commissions give him his guild standing. Every map he sells to a buyer of that sort puts that standing at risk.
 
 ### Strengths
 

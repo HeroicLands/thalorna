@@ -413,7 +413,7 @@ Can be overly critical, struggles with modern techniques.
 
 ### Motivation
 
-Khankhor wants a stable run his way: every horse sound, every stall in order, and the younger ostlers taught as he was taught. A full inn and a hurried caravan master push against all three.
+Khankhor sends no horse out of his stable until it is sound, whatever the caravan master's hurry, and he keeps every stall in the order he was taught. He teaches the younger ostlers the same way, and corrects them when they try anything newer.
 
 ### Strengths
 

@@ -412,7 +412,7 @@ Gruff and demanding, struggles with delegating tasks.
 
 ### Motivation
 
-Métrimos wants the recruits in his charge ready before they face a fight, and he trusts no one else to make them so. That is why he cannot hand the training to others, and why every posting his patrons ask of the recruits weighs on him.
+Métrimos trains every recruit in his charge himself and sends none to a post until he judges the recruit ready. He trusts no one else with the drill, so each posting his patrons order before he is done comes out of his own time.
 
 ### Strengths
 

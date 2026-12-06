@@ -418,7 +418,7 @@ He struggles to express his emotions and is sometimes overly aggressive.
 
 ### Motivation
 
-Dorghár wants to know who gives the orders before he stands a watch, and he wants the young fighters he trains ready for the next muster. A bargain that leaves a fort with two commanders troubles the first, and his own aggression troubles the second.
+Dorghár asks who gives the orders before a bargain is sealed, not after, and he stands no watch until somebody answers him. At drill he works the young fighters as hard as he fights, to have them ready for the next muster, and he cannot tell whether his aggression is teaching them or marking them.
 
 ### Strengths
 

@@ -413,7 +413,7 @@ Can be hot-headed, struggles with traditional gender roles.
 
 ### Motivation
 
-Rakhimea wants Lady Lomaris's escort to be hers to lead, and she wants the traditionalists who doubt her proved wrong. Her temper is the risk to both, since an answer given in anger hands the doubters their case.
+Rakhimea leads Lady Lomaris's escort herself and answers every traditionalist who doubts that a woman can. Her temper is the danger, since an answer given in anger hands the doubters their case.
 
 ### Strengths
 

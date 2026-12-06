@@ -415,7 +415,7 @@ Can be overly ambitious, sometimes prioritizes career over personal relationship
 
 ### Motivation
 
-Knulthvir wants rulings that stand and a name that rises with them. His ambition puts his cases before his personal relationships, and a case a rival reopens threatens both.
+Knulthvir takes the contract and property cases that make a name and argues each one until the ruling stands. He gives them the hours his personal relationships might have had, and when a rival reopens a case he has won, he argues it again.
 
 ### Strengths
 

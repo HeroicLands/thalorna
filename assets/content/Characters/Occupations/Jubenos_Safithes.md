@@ -411,7 +411,7 @@ Keeps emotional distance, can be overly self-indulgent.
 
 ### Motivation
 
-Júbenos wants the comforts his patrons pay for and the freedom of giving none of them his heart. A patron who wants more than his company, or a rumor that he has given it, threatens both.
+Júbenos takes the comforts his patrons pay for and gives none of them his heart. He keeps every attachment light, and a patron who wants more than his company, or a rumor that he has given it, threatens the freedom the work buys him.
 
 ### Strengths
 
