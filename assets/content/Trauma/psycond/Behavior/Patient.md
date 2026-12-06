@@ -8,11 +8,11 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Patient refers to an individual's ability to remain calm and composed in the face of delays, challenges, or difficulties. A patient person does not rush or become easily frustrated, instead allowing time for things to unfold naturally. They are willing to wait for the right moment and understand that some tasks or goals take time to achieve. Patience fosters resilience and careful planning, though excessive patience can sometimes cause harm when individuals wait for ideal conditions, even if it negatively affects their interests or well-being.
+Patient refers to an individual's ability to remain calm and composed in the face of delays, challenges, or difficulties. A patient person does not rush or become easily frustrated, instead allowing time for things to unfold naturally. They are willing to wait for the right moment and understand that some tasks or goals take time to achieve. Patience makes for endurance and careful planning, though excessive patience can sometimes cause harm when individuals wait for ideal conditions, even if it negatively affects their interests or well-being.
 
 ### Quirk
 
-The individual approaches tasks and situations with calmness, taking the necessary time to complete things thoroughly without feeling rushed. They remain composed, even when progress is slow or setbacks occur, understanding that persistence leads to better outcomes. Their patience allows them to produce high-quality work and navigate challenges with ease. **Example:** Edmund, a woodworker, is known for his patience. He spends hours carefully sanding each piece of furniture, ensuring that every detail is perfect. When carving intricate designs, he does not rush the process, understanding that true craftsmanship takes time. His clients appreciate the quality of his work, knowing that Edmund’s patience ensures a lasting, beautifully made product.
+The individual approaches tasks and situations with calmness, taking the necessary time to complete things thoroughly without feeling rushed. They remain composed, even when progress is slow or setbacks occur, understanding that persistence leads to better outcomes. Their patience shows in well-made work and in setbacks taken calmly. **Example:** Edmund, a woodworker, is known for his patience. He spends hours carefully sanding each piece of furniture until every surface is smooth. When carving intricate designs, he does not rush the process, understanding that true craftsmanship takes time. His clients prize his work, because his furniture is beautiful and lasts.
 
 ### Impulse
 

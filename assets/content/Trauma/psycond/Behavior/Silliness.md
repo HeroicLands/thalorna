@@ -36,6 +36,6 @@ Make a joke. Make them laugh. Do not let anyone see you are serious or hurting. 
 
 ### Emotional Distress
 
-Benign silliness often masks shyness or sensitivity. At impulse levels, the person begins to sense they are not being taken seriously and feel a growing loneliness beneath their jests. In disorder, they experience profound alienation—they perform constantly to keep others engaged, yet no real connection forms. Exhaustion, despair, and a creeping sense of being utterly alone accompany the incessant laughter.
+Benign silliness often masks shyness or sensitivity. At impulse levels, the person begins to sense they are not being taken seriously and feel a growing loneliness beneath their jests. In disorder, they perform constantly to hold others' attention, yet no one comes close to them. Exhaustion, despair, and a creeping sense of being utterly alone accompany the incessant laughter.
 
 **Example:** A young court musician named Cedric, once merely cheerful, has descended into a compulsive, almost frantic jocularity. He cannot attend a funeral without making quips, and when a fellow musician fell from a horse, Cedric made jest of it even as the man lay in agony. The court has begun to shun him, and some whisper he is touched by demons. Cedric senses the rejection but finds he cannot stop—the moment silence falls, a dreadful panic rises in his chest, and he must perform again, must make them laugh, or he fears he will dissolve into something far darker.
