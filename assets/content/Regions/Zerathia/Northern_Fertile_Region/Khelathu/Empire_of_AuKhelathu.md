@@ -238,7 +238,7 @@ The visual arts are highly developed and deeply conservative. They keep conventi
 
 ### The Khelathi Calendar and Dating {#the-khelathi-calendar-and-dating}
 
-The Khelathi do not use the western Ankarian calendar, and suggesting it gives offense. Their own dating, they will tell you, is older than the Vilérian people, and they are probably right, though the details are disputed. The full reckoning is in the Khelathi calendar.
+The Khelathi do not use the western Ankarian calendar, and suggesting it gives offense. They hold that their own dating is older than the Vilérian people, and they are probably right, though the details are disputed. The full reckoning is in the Khelathi calendar.
 
 _Daily life runs on regnal years_—"Year 12 of [[being-garaumeqesxv|Gar-Au Meqes XVI]]," for instance. Every document, contract and temple record is dated by the reigning Gar-Au, and the count starts again at Year 1 with each reign. Tax rolls, lawsuits and commercial records all use it.
 
