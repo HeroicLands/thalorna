@@ -49,7 +49,7 @@ The watch, the _zórala_, keeps the streets and the quays under the Captain of t
 
 Valthari buys most of what [[place-leonrik|Lyenrik]] sells to the world, at prices Valthari sets: the grain and the cattle of the plain and the wine of [[place-enthara|Enthara]], which the houses buy on the vine. Galváreni ships bring salt fish to the city and carry salt home, and the salt comes from the city's own pans at [[place-threskon|Threskon]]. The houses sell all of it across the [[place-vylarianse|Vilérian Sea]] to [[place-provenzrgn|Provénzia]], [[place-helionis|Helionis]] and the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]], and the dockside markets trade in goods from all over [[place-midhalnrgn|Midhalión]].
 
-The city also sells men. The hiring yards behind the quays are where the Tarvenan companies sign on for service abroad, and a captain from the high valleys is "of the Gray Highlands" in them ([[place-grayhghlnds|Gray Highlands]]). Its banks are the [[affiliation-danvar|Danvar]]-member moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]], and the paper script of the Vilérian system passes in its counting-houses.
+The city also sells men. The hiring yards behind the quays are where the Tarvenan companies sign on for service abroad, and a captain from the high valleys is "of the Gray Highlands" in them ([[place-grayhghlnds|Gray Highlands]]). Its banks are the [[affiliation-danvar|Danvar]]-member moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]], and the paper scrip of the Vilérian system passes in its counting-houses.
 
 ## Quarters {#quarters}
 

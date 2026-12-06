@@ -364,7 +364,7 @@ The harbor is the economy. Kalipsa levies modest tariffs on cargo landed, seriou
 
 The island itself produces little. There is fishing, a valued trade in the purple-red dye gathered from shellfish on the rocks of the South Shore, and enough rough grazing on the upper slopes to keep a sparse stock of goats and sheep. The terraced vineyards above the city make a wine that, by the admission of its drinkers, is indifferent. The island is steep, thin-soiled and short of fresh water, and **Kalipsa eats what it buys**: grain from the Élavendri mainland, timber and furs from the Nordlands, fine cloth from Provénzia and the southern [[place-aureldirgn|Aureldian]] courts, metalwork from [[affiliation-orashion|Órashion]], and the luxury goods of the east that trickle north through [[affiliation-byzarianlg|Bizarian]] and Vilérian intermediaries.
 
-Kalipsa uses the [[lore-vylrncrncy|Vilérian currency]] (Solden, Ardin and Ogdel) as its standard, with full access to the paper-script system through [[affiliation-danvar|the Danvar]]-member moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. It is a post-imperial commonwealth member: it takes part fully in the trade and banking of the Vilérian system and is subject to neither imperial governance nor imperial taxation.
+Kalipsa uses the [[lore-vylrncrncy|Vilérian currency]] (Solden, Ardin and Ogdel) as its standard, with full access to the paper-scrip system through [[affiliation-danvar|the Danvar]]-member moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. It is a post-imperial commonwealth member: it takes part fully in the trade and banking of the Vilérian system and is subject to neither imperial governance nor imperial taxation.
 
 ## Faith {#faith}
 

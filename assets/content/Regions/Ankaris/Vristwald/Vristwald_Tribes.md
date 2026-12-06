@@ -99,7 +99,7 @@ The [[place-vrystwald|Vristwald]]'s frontier with [[affiliation-provncmktr|Moktu
 
 ## Commerce and Currency {#commerce}
 
-The Vristwald Tribes use the [[lore-vylrncrncy|Vilérian Currency]] (Solden / Ardin / Bit) as their _de facto_ currency for transactions conducted in money—no native coin exists, and no chapters of [[affiliation-danvar|the Danvar]] operate in Vristwald. The Vilérian script system is **not** honored here: traveler's notes and other paper instruments must be exchanged for physical coin before crossing into the region. Practical commerce above coin-carryable amounts operates through [[lore-bartercnmy|barter]] (furs, sealskins, smoked meat, ale, iron tools) and through [[lore-kinhalcrdt|clan credit]] customs that have no relationship with the Vilérian banking system.
+The Vristwald Tribes use the [[lore-vylrncrncy|Vilérian Currency]] (Solden / Ardin / Bit) as their _de facto_ currency for transactions conducted in money—no native coin exists, and no chapters of [[affiliation-danvar|the Danvar]] operate in Vristwald. The Vilérian scrip system is **not** honored here: traveler's notes and other paper instruments must be exchanged for physical coin before crossing into the region. Practical commerce above coin-carryable amounts operates through [[lore-bartercnmy|barter]] (furs, sealskins, smoked meat, ale, iron tools) and through [[lore-kinhalcrdt|clan credit]] customs that have no relationship with the Vilérian banking system.
 
 ## History {#history}
 

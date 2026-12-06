@@ -113,7 +113,7 @@ It is also the city where the [[affiliation-ordoarcanis|Thordimalon]] is weakest
 
 ## Commerce and Currency {#commerce}
 
-The caravans that unload at Kudumel settle in the [[lore-trzlncrncy|Taruzelian currency]], issued under the [[affiliation-merazuni|Merazuni]] of the [[affiliation-vezakuni|Vezakuni]]. Its Solden, Ardin and Bit follow the Vilérian denominations but rest on Taruzelian reserves rather than on the Vilérian reserves of [[affiliation-tarmex|the Tarmeks Orzan]], and its Solden is slightly underweight by the Vilérian standard. The banking runs through Merazuni-affiliated moneylenders, who honor no Vilérian script and whose own script is honored nowhere in Vilérian territory.
+The caravans that unload at Kudumel settle in the [[lore-trzlncrncy|Taruzelian currency]], issued under the [[affiliation-merazuni|Merazuni]] of the [[affiliation-vezakuni|Vezakuni]]. Its Solden, Ardin and Bit follow the Vilérian denominations but rest on Taruzelian reserves rather than on the Vilérian reserves of [[affiliation-tarmex|the Tarmeks Orzan]], and its Solden is slightly underweight by the Vilérian standard. The banking runs through Merazuni-affiliated moneylenders, who honor no Vilérian scrip and whose own scrip is honored nowhere in Vilérian territory.
 
 ## History {#history}
 

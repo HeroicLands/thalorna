@@ -109,7 +109,7 @@ The hills went the other way. The ruined forts of [[lore-easternline|The Eastern
 
 None of it was acknowledged. The Khelathi court kept up the fiction of "humanitarian commerce" with a troubled neighbor, the merchant princes knew that foreign backing would spoil the story of Taruzelian self-determination, and the empire's protests were met with bland assurances that fooled nobody. The [[affiliation-kngdmmrdd|Kingdom of Amradad]], long antagonistic to Viléria, also helped across the strait, and the islands have kept cordial relations with the Kingdom since.
 
-The first crisis of the war was financial. Taruzel's paper script was cleared through [[affiliation-tarmex|The Tarmeks Orzan]], the imperial treasury, and within weeks of the rising the Tarmeks froze the clearing accounts, so that moneylenders could not honor their own notes before the first engagement was fought. [[affiliation-vezakuni|The Council of the Guild-Wardens]] (the Vezakuni), founded by the rebels' council in the war's last weeks, and its treasury, the [[affiliation-merazuni|Merazuni]], are the islands' answer to that morning.
+The first crisis of the war was financial. Taruzel's paper scrip was cleared through [[affiliation-tarmex|The Tarmeks Orzan]], the imperial treasury, and within weeks of the rising the Tarmeks froze the clearing accounts, so that moneylenders could not honor their own notes before the first engagement was fought. [[affiliation-vezakuni|The Council of the Guild-Wardens]] (the Vezakuni), founded by the rebels' council in the war's last weeks, and its treasury, the [[affiliation-merazuni|Merazuni]], are the islands' answer to that morning.
 
 ## The Flotilla
 

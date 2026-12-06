@@ -6738,7 +6738,7 @@ data:
     - "form": "hushadu merazan"
       "class": "n"
       "field": "Reckoning, credit and debt"
-      "gloss": "script; written money issued against bullion"
+      "gloss": "scrip; written money issued against bullion"
       "built": ["hushadu", "merazan"]
       "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
     - "form": "rusakush mi zabiru"

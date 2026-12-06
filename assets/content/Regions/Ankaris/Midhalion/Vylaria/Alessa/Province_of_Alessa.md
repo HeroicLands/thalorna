@@ -320,7 +320,7 @@ The province waits on two deaths. The _therkos_, [[being-kldrmslthzs|Kaldremas E
 
 ## Commerce and Currency {#commerce}
 
-Alessa uses the [[lore-vylrncrncy|Vilérian currency]] (Solden, Ardin and Ogdel) as its standard, with full access to the paper-script system through [[affiliation-danvar|the Danvar]], the moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. [[affiliation-tolvan|The Tolvan]] administers imperial taxation, and the revenues flow to [[affiliation-tarmex|the Tarmeks Orzan]]. The full system is set out in [[lore-vylrncrncy|Vilérian Currency]].
+Alessa uses the [[lore-vylrncrncy|Vilérian currency]] (Solden, Ardin and Ogdel) as its standard, with full access to the paper-scrip system through [[affiliation-danvar|the Danvar]], the moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. [[affiliation-tolvan|The Tolvan]] administers imperial taxation, and the revenues flow to [[affiliation-tarmex|the Tarmeks Orzan]]. The full system is set out in [[lore-vylrncrncy|Vilérian Currency]].
 
 ## History {#history}
 

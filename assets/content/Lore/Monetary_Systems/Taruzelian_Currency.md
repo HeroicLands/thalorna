@@ -3,7 +3,7 @@ shortcode: trzlncrncy
 name: {full: Taruzelian Currency, en: [Taruzelian Currency System]}
 type: lore
 subType: economy
-description: "Post-secession Taruzelian monetary system—Vilérian-derived denominations (Solden, Ardin, Bit) issued and cleared through the Vezakuni's Merazuni rather than the Vilérian Tarmeks Orzan; uses Taruzelian-struck coin (slightly underweight Solden, standard-weight Ardin) and Merazuni script."
+description: "Post-secession Taruzelian monetary system—Vilérian-derived denominations (Solden, Ardin, Bit) issued and cleared through the Vezakuni's Merazuni rather than the Vilérian Tarmeks Orzan; uses Taruzelian-struck coin (slightly underweight Solden, standard-weight Ardin) and Merazuni scrip."
 tags: [reference, currency, taruzel, economy]
 data: {culture: taruzelianclt}
 ---
@@ -18,13 +18,13 @@ The Taruzelian currency is the Confederation's post-secession monetary system. I
 
 The Taruzelian Solden is, by standard Vilérian assay, **slightly underweight**—about 7 percent below the Vilérian gold content. The discount is acknowledged in cross-border transactions but not advertised; in inter-Taruzelian commerce the coin passes at face value. Taruzelian Ardin are struck to the full Vilérian standard (about 1.5 g, three parts silver to one of alloy) and pass at full value in all systems where silver is silver.
 
-The Merazuni issues script (the Taruzelian equivalent of Vilérian traveler's notes and master notes) honored at any Merazuni-affiliated moneylender house across the Confederation. The script is not honored at any chapter of [[affiliation-danvar|the Danvar]], the Vilérian institution; cross-border travel between Taruzelian and Vilérian territory requires conversion to physical coin at a changer's office (typically Helionite intermediaries who maintain accounts at both institutions).
+The Merazuni issues scrip (the Taruzelian equivalent of Vilérian traveler's notes and master notes) honored at any Merazuni-affiliated moneylender house across the Confederation. The scrip is not honored at any chapter of [[affiliation-danvar|the Danvar]], the Vilérian institution; cross-border travel between Taruzelian and Vilérian territory requires conversion to physical coin at a changer's office (typically Helionite intermediaries who maintain accounts at both institutions).
 
 The Taruzelian currency exists because the Confederation refused to remain dependent on Vilérian banking infrastructure after secession but had no realistic alternative to the existing denomination structure. The result is Vilérian denominations under Taruzelian sovereignty: a Confederation politically independent of the empire and commercially next door to it.
 
 ## The Institutions Behind It
 
-The institutional infrastructure of the Taruzelian currency—the Merazuni, the Kubasum's office, the [Treasurers' Guild]{.name data-type="affiliation/guild"} (the Taruzelian moneylenders' guild), the cross-border script arrangements with Helionite intermediaries, the inter-system tensions and their resolutions—is described in detail in the [[affiliation-vezakuni|Vezakuni]] institutional note (see the _Kubasum's Office_ section).
+The institutional infrastructure of the Taruzelian currency—the Merazuni, the Kubasum's office, the [Treasurers' Guild]{.name data-type="affiliation/guild"} (the Taruzelian moneylenders' guild), the cross-border scrip arrangements with Helionite intermediaries, the inter-system tensions and their resolutions—is described in detail in the [[affiliation-vezakuni|Vezakuni]] institutional note (see the _Kubasum's Office_ section).
 
 ## Conversion Ratios
 
@@ -43,7 +43,7 @@ In casual commerce within Taruzelian territory the underweight Solden passes at 
 | Region                              | Status                                                                                                                              |
 | ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
 | Confederation of Taruzelian States  | Native standard                                                                                                                     |
-| Vilérian Sea trading ports          | Accepted at the Helionite intermediary houses for conversion to Vilérian script; otherwise rare                                     |
+| Vilérian Sea trading ports          | Accepted at the Helionite intermediary houses for conversion to Vilérian scrip; otherwise rare                                      |
 | [[place-helionis\|Helionis]] proper | Specific Danvar chapters maintain quiet correspondent arrangements with named Merazuni-affiliated houses; not publicly acknowledged |
 | Northern Fertile Region             | Accepted as foreign currency through changers; conversion to Khelathi weight-pieces                                                 |
 | Elsewhere                           | Effectively absent                                                                                                                  |

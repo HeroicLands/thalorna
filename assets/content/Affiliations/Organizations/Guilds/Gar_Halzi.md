@@ -69,7 +69,7 @@ Gar-Hálzi is the network of temple-treasuries that forms the banking system of 
 - attesting the weight-pieces that circulate as the empire's currency;
 - holding the great granaries that anchor the grain-credit economy;
 - keeping the ledgers that record every Khelathi noble house's commercial affairs;
-- issuing the temple chits that serve as the region's paper script.
+- issuing the temple chits that serve as the region's paper scrip.
 
 The institution is religious in form. Priests administer it, religious authority governs it, and Khelathi doctrine holds it in place: every act is temple service, every fee is a votive offering, and every senior officer is a priest of one of the great gods. That is the structural difference from its [[lore-vylarianclt|Vilérian]] counterpart, [[affiliation-tarmex|the Tarmeks Orzan]], which is a state institution under imperial governance. The services are similar, covering treasury, central bank, ledger-clearing and credit issuance, but the logic and the politics differ.
 

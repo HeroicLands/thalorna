@@ -85,7 +85,7 @@ The three tribes are the council, and no tribe takes a quarrel with another anyw
 
 ## Commerce and Currency
 
-The council takes no tax and keeps no treasury. Its prices are paid to the tribe that keeps the well or the ground, in silver weighed on the tribe's scales or in goats. The hills take the coast's [[lore-trzlncrncy|Taruzelian Currency]] by weight and not by face, and refuse the Confederation's paper script entirely.
+The council takes no tax and keeps no treasury. Its prices are paid to the tribe that keeps the well or the ground, in silver weighed on the tribe's scales or in goats. The hills take the coast's [[lore-trzlncrncy|Taruzelian Currency]] by weight and not by face, and refuse the Confederation's paper scrip entirely.
 
 ## What It Is Fighting About {#present}
 

@@ -17,7 +17,7 @@ data:
     - name: "First of the Council"
       definition: "The presiding officer of a city's council, elected by it for a fixed term and holding the city's seal."
       common: true
-    - name: "Merazuni script"
+    - name: "Merazuni scrip"
       definition: "Paper credit issued by the Merazuni, honored by its moneylenders and by no Vilérian house."
       common: true
     - name: "Pazasuni"
@@ -115,13 +115,13 @@ The coast admires in him its characteristic figure, the captain who owns his hul
 
 ## The Woman Admired
 
-[[being-yshdyjkdn|Yushuduya Jakuduni]] is the Kubasum, the Counter, of the Vezakuni, and the woman who kept Taruzel's paper good. When the war began, the clearing accounts that carried every merchant's script were frozen within weeks, and the harbor cities faced commercial collapse before the first engagement. She was a banker of Taruzelian lineage who had spent twenty years in the empire's moneylenders' college before the secession, and she became the founding Kubasum. Out of nothing she built the Merazuni, the Company of the Ledger, which takes bullion, issues master script against it and clears for the moneylender houses of the Confederation. She has held the office for twelve years.
+[[being-yshdyjkdn|Yushuduya Jakuduni]] is the Kubasum, the Counter, of the Vezakuni, and the woman who kept Taruzel's paper good. When the war began, the clearing accounts that carried every merchant's scrip were frozen within weeks, and the harbor cities faced commercial collapse before the first engagement. She was a banker of Taruzelian lineage who had spent twenty years in the empire's moneylenders' college before the secession, and she became the founding Kubasum. Out of nothing she built the Merazuni, the Company of the Ledger, which takes bullion, issues master scrip against it and clears for the moneylender houses of the Confederation. She has held the office for twelve years.
 
-Her admiration is not a lesser form of the man's. Zabuzum keeps a hull afloat on his own name, and Yushuduya keeps the name of the whole coast good enough that a stranger will take its paper. Her cost is the border. The Merazuni's script is honored at no Vilérian house, its reserves are small beside the empire's, and the Helionite houses that profit from converting between the two are tolerated for as long as no agreement is possible.
+Her admiration is not a lesser form of the man's. Zabuzum keeps a hull afloat on his own name, and Yushuduya keeps the name of the whole coast good enough that a stranger will take its paper. Her cost is the border. The Merazuni's scrip is honored at no Vilérian house, its reserves are small beside the empire's, and the Helionite houses that profit from converting between the two are tolerated for as long as no agreement is possible.
 
 ## What the Coast Keeps
 
-A Taruzelian can point to a handful of things that make the system work. **The seal** of a house or a guild closes a contract, and the Vezakuni's own is an open ledger over a coiled rope and an anchor under the Confederation's eight-pointed star. **The charter** of a trade is granted and enforced by the Vezakuni. **The master script** of the Merazuni is printed on distinctive paper struck with the same star and the issuing moneylender's seal. The [[place-tamzirmonument|Tamzir Monument]], a captured Vilérian warship in dry-dock at [[place-besikar2|Besikar]], is the nearest thing the Confederation has to a standard kept in a temple. **The broadsheets** pinned in the veterans' halls are the nearest thing it has to a founding document that the founders did not write. The [Recovered Compacts]{.name data-type="lore"}, the Vezakuni's program of restoring the old compact-houses and their treaties, are the Confederation's attempt to find an ancestry older than the empire.
+A Taruzelian can point to a handful of things that make the system work. **The seal** of a house or a guild closes a contract, and the Vezakuni's own is an open ledger over a coiled rope and an anchor under the Confederation's eight-pointed star. **The charter** of a trade is granted and enforced by the Vezakuni. **The master scrip** of the Merazuni is printed on distinctive paper struck with the same star and the issuing moneylender's seal. The [[place-tamzirmonument|Tamzir Monument]], a captured Vilérian warship in dry-dock at [[place-besikar2|Besikar]], is the nearest thing the Confederation has to a standard kept in a temple. **The broadsheets** pinned in the veterans' halls are the nearest thing it has to a founding document that the founders did not write. The [Recovered Compacts]{.name data-type="lore"}, the Vezakuni's program of restoring the old compact-houses and their treaties, are the Confederation's attempt to find an ancestry older than the empire.
 
 ## Faith, Lightly Worn
 
@@ -145,7 +145,7 @@ Each is for something concrete. The Review keeps the war that founded the Confed
 
 Authority is layered, and the guilds hold most of it. The city is governed by a Council whose First holds the seal, and the offices under him keep the charters, the customs and the port. The Grand Council at Besikar gives each city an equal voice on paper and counts the votes by property in practice, and the Arch-Consul rotates among the cities and is mostly ceremonial. The guilds hold the weight: the Compact lends, the [[affiliation-corsairleg|Corsair League]] sails and the [[affiliation-mrchntryvl|Merchantry of the Veil]] trades in luxuries and information. Beneath the three, the Vezakuni charters the trades, registers masters, examines apprentices and judges disputes between them, and the Confederation backs its rulings.
 
-The temple is the fourth, and it lives in partnership with the guilds. Temples are endowed by houses and the endowments are publicized. The [[affiliation-ordoarcanis|Thordimalon]] (the Arcane Order) is restricted, because the guilds regard it as a possible instrument of Vilérian influence. Where the answers conflict, the seal decides. A contract under the Compact's seal binds as tightly as any court order, the Vezakuni judges the disputes between trades, and the Grand Council, nominally the highest authority, follows the guilds. The Merazuni is the Confederation's treasury and mint, clearing its script and striking its coin; the Compact is its creditor, and a confederation in debt does what its creditor prefers.
+The temple is the fourth, and it lives in partnership with the guilds. Temples are endowed by houses and the endowments are publicized. The [[affiliation-ordoarcanis|Thordimalon]] (the Arcane Order) is restricted, because the guilds regard it as a possible instrument of Vilérian influence. Where the answers conflict, the seal decides. A contract under the Compact's seal binds as tightly as any court order, the Vezakuni judges the disputes between trades, and the Grand Council, nominally the highest authority, follows the guilds. The Merazuni is the Confederation's treasury and mint, clearing its scrip and striking its coin; the Compact is its creditor, and a confederation in debt does what its creditor prefers.
 
 ## What the Name Earns and Costs
 
@@ -217,7 +217,7 @@ The sin is the betrayal that followed. Within two years of independence the Conf
 : the gods, and the ones sailors actually address
 
 [[affiliation-vezakuni|Vezakuni]]
-: the Council of the Guild-Wardens, and the Merazuni that keeps the script
+: the Council of the Guild-Wardens, and the Merazuni that keeps the scrip
 
 [[place-tamzirshoals|Tamzir Shoals]]
 : the battle the Confederation was founded on

@@ -80,9 +80,9 @@ On paper the Confederation's Grand Council gives each city-state an equal voice,
 
 Beneath the three, the [[affiliation-vezakuni|Vezakuni]], the Council of the Guild-Wardens seated at Besikar, charters the guilds, registers masters, examines apprentices and judges disputes between trades, and the Confederation backs its rulings.
 
-## Coin and Script
+## Coin and Scrip
 
-A traveler who lands with Vilérian traveler's notes finds the first moneylender pushing them back across the table unhonored. The [[lore-trzlncrncy|Taruzelian currency]] uses the Vilérian denominations—1 **Solden** is 160 **Ardin**, and 1 Ardin is 8 **Bits**—but the coins are struck in Taruzel, and the banking behind them is the [[affiliation-merazuni|Merazuni]], the House of the Treasury that the Vezakuni's treasurer runs. The Taruzelian Solden is about 7 percent underweight by the Vilérian standard; it passes at face value anywhere in Taruzel, and a Vilérian or Khelathi changer who assays it pays less. The Ardin is struck to full weight. Merazuni script is honored at any Merazuni-affiliated moneylender in the Confederation and at no Vilérian house, and Vilérian script is honored at no Taruzelian one, so a merchant crossing between the two converts through coin, most often at the Helionite houses that keep accounts on both sides.
+A traveler who lands with Vilérian traveler's notes finds the first moneylender pushing them back across the table unhonored. The [[lore-trzlncrncy|Taruzelian currency]] uses the Vilérian denominations—1 **Solden** is 160 **Ardin**, and 1 Ardin is 8 **Bits**—but the coins are struck in Taruzel, and the banking behind them is the [[affiliation-merazuni|Merazuni]], the House of the Treasury that the Vezakuni's treasurer runs. The Taruzelian Solden is about 7 percent underweight by the Vilérian standard; it passes at face value anywhere in Taruzel, and a Vilérian or Khelathi changer who assays it pays less. The Ardin is struck to full weight. Merazuni scrip is honored at any Merazuni-affiliated moneylender in the Confederation and at no Vilérian house, and Vilérian scrip is honored at no Taruzelian one, so a merchant crossing between the two converts through coin, most often at the Helionite houses that keep accounts on both sides.
 
 ## The Anger Under the Coast
 

@@ -12,7 +12,7 @@ data:
     - name: "orkaima"
       definition: "A legion's consecrated eagle standard; a legion that loses it is disbanded"
       common: true
-    - name: "paper-script"
+    - name: "paper-scrip"
       definition: "Paper notes issued by the moneylenders against the treasury's reserves"
       common: true
     - name: "Sekeros"
@@ -108,7 +108,7 @@ The coast keeps a third example in the widow [Ilthera Salken]{.name data-type="b
 
 ## What the City Keeps
 
-A Vilérian can point to a short list of objects. The Code of Imperial Law is the written law, codified, argued, appealable, and copied in illuminated hands. The **orkaima** is a legion's consecrated eagle, and a legion that loses it is disbanded. The **thrima** is the sacred line walked and consecrated at [[lore-thefounding|the Founding]], marked with boundary-stones, inside which citizens live by right and no legion may march and beyond which, and never within, the dead must lie. The **wax masks** a house keeps in the cupboard beside its door are its charter in the only sense that matters to the house. [[lore-veteranslaw|The Veterans' Law]] has become a speech: every year a centurion tells the recruits that there is one door and the army holds it open, and he does not know the words come from a statute. The **statue of the Founder** in the [Orzas's Circle]{.name data-type="place/site"} bears a crowned rune where the script puts a name, enclosing a patch of stone worked smooth, and the clerks of the Seldan refer anyone who asks to a record that does not give the name. [[lore-commoncal|The Vilérian Calendar]] counts every year from the Founding and is kept far past the empire's borders, and each of its months belongs to one of the Twelve gods of the [[affiliation-arldnpnthn|Aureldian Pantheon]].
+A Vilérian can point to a short list of objects. The Code of Imperial Law is the written law, codified, argued, appealable, and copied in illuminated hands. The **orkaima** is a legion's consecrated eagle, and a legion that loses it is disbanded. The **thrima** is the sacred line walked and consecrated at [[lore-thefounding|the Founding]], marked with boundary-stones, inside which citizens live by right and no legion may march and beyond which, and never within, the dead must lie. The **wax masks** a house keeps in the cupboard beside its door are its charter in the only sense that matters to the house. [[lore-veteranslaw|The Veterans' Law]] has become a speech: every year a centurion tells the recruits that there is one door and the army holds it open, and he does not know the words come from a statute. The **statue of the Founder** in the [Orzas's Circle]{.name data-type="place/site"} bears a crowned rune where the scrip puts a name, enclosing a patch of stone worked smooth, and the clerks of the Seldan refer anyone who asks to a record that does not give the name. [[lore-commoncal|The Vilérian Calendar]] counts every year from the Founding and is kept far past the empire's borders, and each of its months belongs to one of the Twelve gods of the [[affiliation-arldnpnthn|Aureldian Pantheon]].
 
 None of these is a scripture. The Vilérians keep law, memory and boundary, and each is something a person can hold, show or walk.
 

@@ -77,7 +77,7 @@ Her admiration is not a lesser form of the man's. Alikos earns his standing by s
 
 A Bizarian can point to a handful of things that make the system work. **The register** of each city-state lists who is a freeman, and being struck from it voids every contract the person holds. **The charter** of a trade states its privileges and obligations in that order. **The seal** is a brass die with the master's own mark and the year it was issued; the cartographers' impressions are red wax on a civil commission and black on a military one, and no general in the League marches on a chart without a guild seal. **The standards** against which the Warden of the Weights inspects measures, coin and quality are the nearest the city-states come to a sacred object. The [[place-crtgrphcarch|Cartographic Archive]] holds every map a guild master has sealed since the charter was granted, and is the guild's treasure and its weak point.
 
-The **common tariff** of the Compact, which imperial officers keep, is the closest the League has to a founding document, and the [[place-merchanthall|Merchant Hall of Krusteikhos]], where council and exchange share one roof, is its standing temple of business. Each house keeps its own copies of every paper that binds it. **The paper-script** of [[affiliation-danvar|the Danvar]] carries large sums across the League's borders and across the sea.
+The **common tariff** of the Compact, which imperial officers keep, is the closest the League has to a founding document, and the [[place-merchanthall|Merchant Hall of Krusteikhos]], where council and exchange share one roof, is its standing temple of business. Each house keeps its own copies of every paper that binds it. **The paper-scrip** of [[affiliation-danvar|the Danvar]] carries large sums across the League's borders and across the sea.
 
 ## Faith on the Road and at the Tomb
 
@@ -224,4 +224,4 @@ The Cartographers' Guild rests on the same ethic in a smaller place: its seal ma
 
 The full dictionary is in the [[skill-byzarnlng#dictionary|Bizarian Language]].
 
-Ardin, Solden, Bit and paper-script are loanwords from the [[lore-vylarianclt#glossary|Vilérian]] culture.
+Ardin, Solden, Bit and paper-scrip are loanwords from the [[lore-vylarianclt#glossary|Vilérian]] culture.

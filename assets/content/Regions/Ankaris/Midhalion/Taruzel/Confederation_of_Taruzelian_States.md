@@ -211,7 +211,7 @@ The [[affiliation-tribestrzd|Atarzád]] of the Khazrin count an old obligation t
 
 ## Commerce and Currency
 
-The Confederation pays in the [[lore-trzlncrncy|Taruzelian currency]], the system it built after secession and administers through the Merazuni, the treasury of the [[affiliation-vezakuni|Vezakuni]]. Its denominations are the Vilérian ones (Solden, Ardin and Bit), but they are backed by Taruzelian reserves rather than by the Vilérian reserves of [[affiliation-tarmex|the Tarmeks Orzan]], and the Taruzelian Solden is slightly underweight by the Vilérian standard. A network of Merazuni-affiliated moneylenders carries the banking. Vilérian script is not honored in Taruzel, and Taruzelian script is not honored in Vilérian territory.
+The Confederation pays in the [[lore-trzlncrncy|Taruzelian currency]], the system it built after secession and administers through the Merazuni, the treasury of the [[affiliation-vezakuni|Vezakuni]]. Its denominations are the Vilérian ones (Solden, Ardin and Bit), but they are backed by Taruzelian reserves rather than by the Vilérian reserves of [[affiliation-tarmex|the Tarmeks Orzan]], and the Taruzelian Solden is slightly underweight by the Vilérian standard. A network of Merazuni-affiliated moneylenders carries the banking. Vilérian scrip is not honored in Taruzel, and Taruzelian scrip is not honored in Vilérian territory.
 
 ## Hooks {#hooks}
 

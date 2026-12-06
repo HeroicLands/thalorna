@@ -56,7 +56,7 @@ The Tarmeks's books are his. The figures the [[affiliation-seldan|Seldan]] hears
 
 ## Background
 
-**The clerk of the strongroom.** He was born to a family of the propertied order in the river towns below the capital, the son of a grain factor, and entered the Tarmeks at seventeen as an assayer's clerk. He spent twenty years in the strongroom and the script office and became _Orsan_ (senior deputy) of the Strongroom at forty. He has never held a post outside the treasury.
+**The clerk of the strongroom.** He was born to a family of the propertied order in the river towns below the capital, the son of a grain factor, and entered the Tarmeks at seventeen as an assayer's clerk. He spent twenty years in the strongroom and the scrip office and became _Orsan_ (senior deputy) of the Strongroom at forty. He has never held a post outside the treasury.
 
 **The war.** He was made _Tarkelos_ two years before the Taruzelian war. He paid for the war, for the defeat and for the pensions of a generation of discharged men, all of it on borrowed money, and he kept the throne's credit whole through every month of it. The great houses learned in those years that he never lies to them, and the Seldan learned that he never tells it more than it asks.
 
