@@ -4,7 +4,7 @@ name: {full: Skaldár ira Balthhelm wur Falkenstein}
 type: being
 subType: npc
 description: "A former war-band fighter of Falkenstein, lamed by a Grukar spear, who carves jointed wooden animals for the fort's children and the river-traders."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null

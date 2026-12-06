@@ -27,6 +27,8 @@ data:
 
 The Shaman holds the strongest of the village's three seats, but the other two elders retain their own authority. The Shaman keeps the [[lore-eaglettm|eagle]] as the village’s single totem. The neighboring villages are reached by narrow forest tracks, used by messengers and small parties; no village commands the next one along the path.
 
+The Other Chief is [[being-grmrkrnthl|Grimrik ira Arnthúl wur Arnstein]].
+
 ## The Present {#present}
 
 The Shaman's ban on quarrying and cutting stands, and the Other Chief's offer of timber for the household that lost its roof stands beside it. Whether the household takes the timber is the village's question, and neither elder settles it alone, because the other two seats keep their own authority. Messengers and small parties come and go by the forest tracks toward [[place-falkensten|Falkenstein]] and [[place-edrihaven|Edrihaven]].

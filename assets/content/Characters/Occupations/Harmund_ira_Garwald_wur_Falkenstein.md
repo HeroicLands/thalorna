@@ -4,7 +4,7 @@ name: {full: Harmund ira Garwald wur Falkenstein}
 type: being
 subType: npc
 description: "A smith who works his own forge in Falkenstein, makes and repairs blades and armor for warriors and households, and teaches apprentices at his hearth."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null
@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Harmund ira Garwald wur Falkenstein is a 55-year-old man who stands 6'0" tall and is broad and solidly built. He has an angular face with prominent cheekbones, a prominent forehead, and an angular jaw that leads to a broad chin. His deep-set green eyes sit beneath prominent brows and give him a watchful gaze. He has a strong nose and expressive lips. He has light skin, lined with age. His graying brown hair is thinning on top.
+Harmund ira Garwald wur Falkenstein is a 54-year-old man who stands 6'0" tall and is broad and solidly built. He has an angular face with prominent cheekbones, a prominent forehead, and an angular jaw that leads to a broad chin. His deep-set green eyes sit beneath prominent brows and give him a watchful gaze. He has a strong nose and expressive lips. He has light skin, lined with age. His graying brown hair is thinning on top.
 
 # Dossier {#dossier}
 

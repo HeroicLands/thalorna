@@ -4,7 +4,7 @@ name: {full: Edrigar ira Sundreth wur Falkenstein}
 type: being
 subType: npc
 description: "A miner who works the stony ground near Falkenstein with relatives and neighbors and sells ore to the village smiths."
-tags: [draft, common-folk]
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
@@ -398,11 +398,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Edrigar ira Sundreth wur Falkenstein is a 45-year-old man who stands 6'1" tall and is broad and solidly built. He has an angular face with sharp cheekbones, a wide forehead, and an angular jaw that leads to a square chin. His bright brown eyes sit beneath prominent brows, lending him a lively gaze. A straight nose and wide lips complete his features. He has light skin with a rough complexion. His auburn hair is pulled back in a warrior's knot.
+Edrigar ira Sundreth wur Falkenstein is a 43-year-old man who stands 6'1" tall and is broad and solidly built. He has an angular face with sharp cheekbones, a wide forehead, and an angular jaw that leads to a square chin. His bright brown eyes sit beneath prominent brows, lending him a lively gaze. A straight nose and wide lips complete his features. He has light skin with a rough complexion. His auburn hair is pulled back in a warrior's knot.
 
 # Dossier {#dossier}
 
-Born in the [[place-vrystwald|Vristwald]] region to a freeman family of [[lore-varokhiclt|Varokhi]] heritage, Edrigar came into the world of the miner through a combination of circumstance and aptitude.
+Edrigar digs the ore of the hill at [[place-falkensten|Falkenstein]], a [[lore-varokhiclt|Varokh]] of a free household who learned the stony ground from his father and has worked it all his life.
 
 Edrigar is a veteran miner with decades of experience in the field. He has worked in various mines and has a deep understanding of geology and extraction methods. Known for his wisdom and mentoring abilities, Edrigar often trains younger miners and shares his knowledge of the trade. He values the importance of safety and has fought for better conditions in the mines.
 
@@ -410,15 +410,15 @@ Edrigar is a veteran miner with decades of experience in the field. He has worke
 
 ### Personality
 
-Can be resistant to change, struggles with the physical demands of mining due to age.
+He is careful and set in his ways, and his back keeps him from the long days the young diggers work.
 
 ### Motivation
 
-Edrigar is driven by the desire to master his craft and secure a stable future. The uncertainties of life in miner work keep him vigilant and adaptable.
+Edrigar wants to see the young diggers he has taught work the hill safely after him, and Harmund's forge never short of ore while he lives.
 
 ### Strengths
 
-Highly knowledgeable, excellent mentor, strong work ethic.
+He knows the hill's stone better than anyone living, teaches patiently and works without complaint.
 
 ## Social
 
@@ -432,7 +432,7 @@ The village smiths take his ore, and households pay him for stone and metal they
 
 ### Enemies
 
-Few; generally respected but sometimes viewed as old-fashioned.
+He has no enemies, and the young diggers call him old-fashioned behind his back.
 
 ## Plot Hooks
 

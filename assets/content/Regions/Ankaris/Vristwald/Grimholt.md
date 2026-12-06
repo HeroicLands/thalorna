@@ -25,6 +25,10 @@ The women who work the landing set the prices and keep the reckonings, as they d
 
 Grimholt's one standing argument is with the tribes further up the same river, who hold that a landing fortified this well has started acting like something more than a village even if its council insists otherwise—a complaint the upriver villages bring to the [[place-waldburg|Waldburg]] market every season and never see resolved, because resolving it would mean admitting a Varokh settlement can become a town.
 
+## History {#history}
+
+Grimholt's past is its landing's. The village grew past a clearing's size on the furs that come down from the taiga and the goods that come up from the Velanthian frontier, and it raised its palisade once the wharves held enough to be worth a raid. The rivers became the forest's road to the world in the age the reciters call [[lore-thrallrivers|the Thrall Rivers]], when captives went down them by the boatload to the Nordmen of Stormveld, and the river-landings grew with the traffic. The upriver villages' complaint is as old as Grimholt's size, and the reciters count no winter in which Waldburg's market settled it.
+
 ## The Present {#present}
 
 Furs from the northern taiga and grain-belt goods from the Velanthian frontier change hands at the wharves, and the women who work the landing set the prices and keep the reckonings, so a foreign merchant bargains with them and not with the War Chief. The Other Chief holds the strongest seat here, and the War Chief answers for the palisade and the patrols. Men cast out of their kindreds elsewhere find work on the wharves. The upriver villages bring their complaint that Grimholt acts like more than a village to the Waldburg market every season, and the council still insists it is one.

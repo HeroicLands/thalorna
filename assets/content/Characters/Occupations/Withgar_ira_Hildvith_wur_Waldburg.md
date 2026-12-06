@@ -4,7 +4,7 @@ name: {full: Wíthgar ira Hildvith wur Waldburg}
 type: being
 subType: npc
 description: "A smith who forges arms at Waldburg for households and visiting war-bands and is known for blades that survive use."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null
@@ -398,11 +398,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Wíthgar ira Hildvith wur Waldburg is a 47-year-old man who stands 6'3" tall and is broad and solidly built. He has an angular face with defined cheekbones, a wide forehead, and a heavy jaw that leads to a broad chin. His large brown eyes sit beneath prominent brows, lending him an expressive gaze. A strong nose and expressive lips complete his features. He has fair skin with a sun-tanned complexion. His dark brown hair is thick and unkempt.
+Wíthgar ira Hildvith wur Waldburg is a 46-year-old man who stands 6'3" tall and is broad and solidly built. He has an angular face with defined cheekbones, a wide forehead, and a heavy jaw that leads to a broad chin. His large brown eyes sit beneath prominent brows, lending him an expressive gaze. A strong nose and expressive lips complete his features. He has fair skin with a sun-tanned complexion. His dark brown hair is thick and unkempt.
 
 # Dossier {#dossier}
 
-Born in the [[place-vrystwald|Vristwald]] region to a freeman family of [[lore-varokhiclt|Varokhi]] heritage, Wíthgar came into the world of the weaponcrafter (armorer) through a combination of circumstance and aptitude.
+Wíthgar forges the weapons a [[lore-varokhiclt|Varokh]] warrior trains his whole working life to use, at a forge at [[place-waldburg|Waldburg]]'s crossing where the visiting war-bands come to be armed.
 
 Wíthgar grew up in a small village, where he learned the basics of blacksmithing from his father. He later ventured into weaponcrafting and developed a reputation for crafting sturdy, reliable weapons. Wíthgar focuses on creating functional weapons with no frills, catering mainly to soldiers and mercenaries. He is practical and down-to-earth but often clashes with weaponcrafters who emphasize aesthetics over durability.
 
@@ -410,15 +410,15 @@ Wíthgar grew up in a small village, where he learned the basics of blacksmithin
 
 ### Personality
 
-Lacks creativity in design, tends to be dismissive of ornamental work.
+He is plain and practical, and he has no patience for ornament.
 
 ### Motivation
 
-Wíthgar is driven by the desire to master his craft and secure a stable future. The uncertainties of life in weaponcrafter (armorer) work keep him vigilant and adaptable.
+Wíthgar wants every blade that leaves his forge to hold in a fight, and he cares nothing for how it looks.
 
 ### Strengths
 
-Skilled at forging durable weapons, strong work ethic, reliable.
+He forges durable weapons, works hard and never misses a promised day.
 
 ## Social
 
@@ -432,7 +432,7 @@ Village warriors and hired fighters bring him damaged arms or commission weapons
 
 ### Enemies
 
-Blacksmiths who specialize in decorative weapons.
+Smiths who sell decorated blades to the traders, and who say his work is crude.
 
 ## Plot Hooks
 

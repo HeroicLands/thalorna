@@ -4,7 +4,7 @@ name: {full: Vethar ira Balthhelm wur Waldburg}
 type: being
 subType: npc
 description: "The innkeeper of the Old Stone Inn at Waldburg's crossing, a cook and storyteller who hosts travelers and traders."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null
@@ -395,11 +395,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Vethar ira Balthhelm wur Waldburg is a 56-year-old man who stands 5'8" tall and is broad and solidly built. He has a diamond face with soft cheekbones, a narrow forehead, and a strong jaw that leads to a strong chin. His large green eyes sit beneath prominent brows, lending him an expressive gaze. A broad nose and narrow lips complete his features. He has medium-toned skin with a rough complexion. His red hair is pulled back in a warrior's knot.
+Vethar ira Balthhelm wur Waldburg is a 55-year-old man who stands 5'8" tall and is broad and solidly built. He has a diamond face with soft cheekbones, a narrow forehead, and a strong jaw that leads to a strong chin. His large green eyes sit beneath prominent brows, lending him an expressive gaze. A broad nose and narrow lips complete his features. He has medium-toned skin with a rough complexion. His red hair is pulled back in a warrior's knot.
 
 # Dossier {#dossier}
 
-Born at [[place-waldburg|Waldburg]] to a [[lore-varokhiclt|Varokh]] household of hosts, Vethar came into the world of the innkeeper through a combination of circumstance and aptitude.
+Born at [[place-waldburg|Waldburg]] to a [[lore-varokhiclt|Varokh]] household of hosts, Vethar keeps the hall that houses the visitors trade and danger bring to the crossing.
 
 Vethar has been the innkeeper of the [Old Stone Inn]{.name data-type="place/structure"} for over thirty years. Known for his hearty laugh and welcoming nature, he has built a loyal clientele. Vethar is a skilled cook, often sharing recipes passed down through generations. While he enjoys the camaraderie of guests, he also values the peace and tranquility of the countryside.
 
@@ -407,15 +407,15 @@ Vethar has been the innkeeper of the [Old Stone Inn]{.name data-type="place/stru
 
 ### Personality
 
-Sometimes overly nostalgic, struggles with physical tasks due to age.
+He is genial and nostalgic, and his knees do not carry him up the stair as often as his guests call him.
 
 ### Motivation
 
-Vethar is driven by the desire to master his craft and secure a stable future. The uncertainties of life in innkeeper work keep him vigilant and adaptable.
+Vethar wants his hall kept as his household has always kept it, open to any guest who keeps the market peace, and a child of his house ready to take it on.
 
 ### Strengths
 
-Skilled cook, excellent host, great storyteller.
+He is a fine cook, a generous host and a teller of long stories.
 
 ## Social
 
@@ -429,7 +429,7 @@ Visiting traders and local households pay for a bed, a meal and a place to settl
 
 ### Enemies
 
-Few; well-respected in the area.
+He has none at the crossing, where every trader needs his roof.
 
 ## Plot Hooks
 

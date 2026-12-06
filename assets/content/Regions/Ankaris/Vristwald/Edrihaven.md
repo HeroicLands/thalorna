@@ -27,6 +27,8 @@ data:
 
 The Other Chief holds the strongest of the village's three seats, but the other two elders retain their own authority. The Shaman keeps the [[lore-otterttm|otter]] as the village’s single totem. The neighboring villages are reached by narrow forest tracks, used by messengers and small parties; no village commands the next one along the path.
 
+The Other Chief's daughter, [[being-edrrnfrdrnd|Edrarún ira Frodrúnd wur Edrihaven]], is the one who lets strangers through the grove.
+
 ## The Present {#present}
 
 Visitors who land at the bay are met by the Other Chief's record of boat dues and of the promises made to Aelendan visitors. The way to the shore now crosses the village grove, which her daughter opens to strangers and the Shaman calls trespass. The families whose ground the path cuts wait on an answer that neither elder can give alone.

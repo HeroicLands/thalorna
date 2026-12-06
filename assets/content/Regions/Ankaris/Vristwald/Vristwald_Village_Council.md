@@ -25,6 +25,7 @@ data:
           Holds one of the three seats that govern a village together: the Shaman, the War Chief or the Other Chief.
     offices: {}
   seat: null
+  range: [vrystwald]
   population: {actual: null}
   territorial_population: {actual: 500000}
   settlements:
@@ -500,3 +501,15 @@ The **Vristwald Village Council** is the form of government every Varokh village
 ## The Council Now {#present}
 
 In each village the three [[lore-frodradrnk|Frodrád]] seats each hold one vote, so a decision cannot tie. The Shaman keeps the village's _wesk_ and its rites, the War Chief keeps the war-band and the village's security, and the Other Chief keeps trade, debts and dealings with outsiders. A village sends no order to the next one along the forest tracks.
+
+## History {#history}
+
+The tellings give the three seats no founding. The reciters hold that the Varokh village has been ruled by a Shaman, a War Chief and an Other Chief since the Mound Centuries, when the elders of [[place-vrystengrund|Vristengrund]] walked out rather than accept a chief over them ([[lore-wintertally|The Tally of Winters]]). The one change the tellings record came after the legion was taken at [[place-skathhreth|Skathhreth]] in 291: the elders broke the talisman of the common command at [[place-waldburg|Waldburg]], so that a War Chief acclaimed for one danger gives the command back when it ends and no seat outlasts a muster ([[lore-skathhrethlss|The Loss of the Legion at Skathhreth]]).
+
+## See Also {#see-also}
+
+[[affiliation-vrystwldtrbs|Vristwald Tribes]]
+: the villages the council governs, one by one
+
+[[place-vrystwald|Vristwald]]
+: the forest they stand in

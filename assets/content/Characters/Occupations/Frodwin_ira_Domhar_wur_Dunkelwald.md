@@ -4,7 +4,7 @@ name: {full: Frodwin ira Domhár wur Dunkelwald}
 type: being
 subType: npc
 description: "A Varokh woman of a War Chief's house at Dunkelwald who walks the forest with the wise-women of a dozen villages and writes their healing lore down in Varokhi."
-tags: [draft, tradesfolk]
+tags: [tradesfolk]
 data:
   icon: icon-person
   templatePriority: null

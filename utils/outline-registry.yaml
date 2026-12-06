@@ -35,6 +35,7 @@ lands:
     vedyara: [vedyarargn, graznmntns]
     velanthia: [velanthrgn]
     grukarholm: [grkrhlmrgn]
+    vristwald: [vrystwald]
 
 # The archetypes a land's beings are expected to cover (the plan's C.6.1). The
 # coverage guard (utils/coverage-guard.mjs) reports each one a land lacks.
@@ -101,6 +102,8 @@ archetypeAbsences:
         artisan: "No artisan is cast in a Tantsou scenario; the Tsaihwo are the caste of artisans, and the notes describe their craft and workshops without casting a craftsman."
         entertainer: "No note names a performer in Tantsou, and no scenario casts one."
         guildsperson: "No guild is cast in a Tantsou scenario; the Tsaihwo district guilds register their members' craft, and no note or scenario gives a guild's agent a part."
+    vristwald:
+        guildsperson: "Vristwald has no guild; nothing above the village holds any standing, a village's trade is its Other Chief's and the women who keep its landing's reckonings, and the market peace at Waldburg is a custom of those present."
 
 # Addresses of affiliations whose shared governance block an owner ruling keeps.
 sharedGovernance:
@@ -146,6 +149,7 @@ sharedGovernance:
 # Settlements an owner exception excuses from a homed being: address, then the reason.
 homedBeingExceptions:
     place-khazarturn: The city is sealed and holds no living people.
+    place-arnwern: The village is a burned clearing; the Sons of Eldheim killed or took its people.
 
 # Ids of the lands held to this registry. A finding in a finished land is an
 # error; in every other land it is a warning, except `see-also-not-last`, which
@@ -168,6 +172,7 @@ finished:
         kiichchik,
         vedyara,
         velanthia,
+        vristwald,
         kalihara,
     ]
 

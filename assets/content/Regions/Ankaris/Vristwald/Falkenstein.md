@@ -29,6 +29,10 @@ A [[lore-frodradrnk|War Chief]] of sufficient standing keeps the fort manned yea
 
 Falkenstein's argument is the frontier's oldest one, repeated in both directions: a Nordman who loses cattle to a Varokh raid and a Varokh who loses a cousin to a Nordmal expedition both call the other side the aggressor, and the hill fort has never once settled which account is owed. Inside the timber ring the same logic holds in miniature: a War Chief who commands every season commands every season's harvest and every season's dispute as well, so the two seats beside his hold less of the village's business than their counterparts do anywhere further from the border.
 
+## History {#history}
+
+The reciters of Falkhaven count the hill's past by its raids, not by a founding: every age of the forest has a Nordmal expedition that reached the slopes and a Varokh counter-raid that answered from them. The largest came about 692, when the Stormhand Brotherhood, six hundred Nordmal swords on a Nordheim jarl's contract, crossed the frontier and took the empty hill to hold its crossing. The western villages' elders met under the pines at [[place-harholt|Harholt]], laid their fragments of the talisman together for a common War Chief, and broke the company a week's march beyond the hill; they ransomed its survivors and let them carry their dead home ([[lore-stormhandfld|The Stormhand's Field]]). The fort has been manned in every season since, and its War Chief's word has carried further inside its timber ring than any other War Chief's in the forest.
+
 ## The Present {#present}
 
 The War Chief keeps the fort manned year-round, and the Shaman and the Other Chief answer to his drum before anything of their own. Frithgár serves him as his sworn huscarl. The forges and workshops run busier than the farms, with Harmund arming the warband and Thragrim cutting the timber the palisade constantly needs. The hill commands the easiest crossing for leagues, so whoever holds it decides who moves between the Varokh and Nordmal country, and each side calls the other the aggressor after every expedition and counter-raid.

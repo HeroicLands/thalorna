@@ -4,7 +4,7 @@ name: {full: Radrún ira Vithrúnd wur Grimholt}
 type: being
 subType: npc
 description: "A woman who works in a Grimholt brothel for wealthy clients who pay for her company and discretion."
-tags: [draft, underworld]
+tags: [underworld]
 data:
   icon: icon-person
   templatePriority: null
@@ -16,7 +16,7 @@ data:
   affiliations: {vrystwldtrbs: {rank: 3}}
   gender: female
   species: humanflk
-  born: 702.73
+  born: 701.73
   height: 5' 9"
   weight: 141 lbs
   frame: light
@@ -401,7 +401,7 @@ Radrún ira Vithrúnd wur Grimholt is an 18-year-old woman who stands 5'9" tall 
 
 # Dossier {#dossier}
 
-Born in the [[place-vrystwald|Vristwald]] region to a freeman family of [[lore-varokhiclt|Varokhi]] heritage, Radrún is a prostitute.
+Radrún is a [[lore-varokhiclt|Varokh]] of a free household who works the wharves of [[place-grimholt|Grimholt]], among the crews who winter over waiting for the thaw.
 
 Radrún works in a [[place-grimholt|Grimholt]] brothel. She is known for her ability to blend into the background and overhear what is worth knowing.
 
@@ -413,7 +413,7 @@ Radrún secretly serves [[affiliation-graytide|the Gray Tide]]. While she entert
 
 ### Personality
 
-She can be overly cautious.
+She is quiet and careful, and she trusts nobody she has not watched for a season.
 
 ### Motivation
 
@@ -441,7 +441,7 @@ Radrún's patrons are the wealthy clients who pay for her company and discretion
 
 ### Enemies
 
-Few; she is well liked in her trade.
+She has none among the crews, who like her.
 
 :::secret {title="Rivals in the Tide"}
 Some rival Tide members may challenge her loyalty.
