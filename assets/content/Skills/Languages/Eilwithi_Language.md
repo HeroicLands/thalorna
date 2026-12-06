@@ -28,7 +28,7 @@ data:
     - name: Ability and conversation
       holds: Ability, permission, obligation and everyday exchanges.
   words:
-    - {form: eksakt, class: v, gloss: require or demand, field: Ordinary speech}
+    - {form: ìgzà́kt, class: v, gloss: require or demand, field: Ordinary speech}
     - {form: kongkòr, class: v, gloss: overcome or subdue, field: Ordinary speech}
     - {form: skeptìk, class: n, gloss: one who doubts, field: Ordinary speech}
     - {form: pàk, class: n, field: Needs and the household, gloss: a bundle carried for a journey}
@@ -38,7 +38,7 @@ data:
       field: Ordinary speech
       gloss: a gift presented
       variants: [ofrìng]
-    - form: kourteous
+    - form: kù́rtiòs
       class: adj
       field: Ordinary speech
       gloss: showing courtesy or respect

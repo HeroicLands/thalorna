@@ -48,7 +48,7 @@ export function respellWord(word) {
 /** English words whose vowels the guide reads differently from their letters. */
 const REVIEWED = new Map([
     ["sceptic", "skeptìk"],
-    ["exact", "eksakt"],
+    ["exact", "ìgzà́kt"],
     ["pack", "pàk"],
     ["silence", "sailòns"],
 ]);

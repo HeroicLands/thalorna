@@ -16,7 +16,7 @@ test("approved respelling is deterministic and preserves case and ch/qu", () => 
         ["pack", "pàk"],
         ["pluck", "pluk"],
         ["cold", "kold"],
-        ["exact", "eksakt"],
+        ["exact", "ìgzà́kt"],
         ["exist", "egzist"],
         ["box", "boks"],
         ["Xen", "Zen"],
@@ -102,7 +102,7 @@ test("encoding-only spans and fences select Aelwythi without changing other lang
             ["Pack", "Pàk"],
             ["pluck", "pluk"],
             ["pack", "pàk"],
-            ["exact", "eksakt"],
+            ["exact", "ìgzà́kt"],
         ],
     );
     for (const edit of edits) assert.equal(source.slice(edit.from, edit.to), edit.form);
