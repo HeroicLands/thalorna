@@ -77,7 +77,7 @@ The crew's most dangerous entanglement is the Serenthis siblings. [[being-lucern
 
 ## Shared Enemies
 
-The crew's enemies are varied and persistent. The [[affiliation-ordoarcanis|Thordimalon]] hunts Kivella and will not stop. Taruzelian guild enforcers hold old debts from the war—grudges that compound with interest. And Vilérian imperial agents, often manipulated by the Order, represent the long arm of an empire that has not forgotten the Taruzelian rebellion or forgiven those who fought in it.
+The [[affiliation-ordoarcanis|Thordimalon]] hunts Kivella without letup. Taruzelian guild enforcers hold old debts from the war—grudges that compound with interest. And Vilérian imperial agents, often manipulated by the Order, represent the long arm of an empire that has not forgotten the Taruzelian rebellion or forgiven those who fought in it.
 
 ## Crew
 

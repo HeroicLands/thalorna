@@ -82,7 +82,7 @@ Jade is weighed on a beam against the weight-stones the temples keep, smooth bas
 
 ### Carrying Money
 
-Cacao is heavy for what it buys. A sack of eight thousand beans weighs about 8 kilograms (18 pounds) and is worth some two hundred Ardin, and it spoils if it gets wet. Cloth is bulkier still. Jade is the only Kì'ìch'chik money that carries a fortune in a closed hand, which is why a merchant bound south on the rivers carries cacao for the road and jade for the bargain.
+Cacao is heavy for what it buys. A sack of eight thousand beans weighs about 8 kilograms (18 pounds) and is worth some two hundred Ardin, and it spoils if it gets wet. Cloth is bulkier still. Jade is the only Kì'ìch'chik money that carries a fortune in a closed hand, so a merchant bound south on the rivers carries cacao for the road and jade for the bargain.
 
 ## Where Used
 
