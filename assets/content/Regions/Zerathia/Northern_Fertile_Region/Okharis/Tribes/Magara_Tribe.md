@@ -82,10 +82,10 @@ The Magara Tribe owes fealty to [[affiliation-okharis|Okharis]]. Their seat is
 [[place-magaravlg|Magara Village]], one of the settled villages of
 [[place-okharisrgn|Okharis]].
 
-They breed and break horses on the open grassland and are the most warlike of the village tribes, given to raids and quarrels with their neighbors. Their families keep the [Spirit Blades]{.name data-type="weapongear"} in which [[lore-shengelspr|Zohu Shéngeling]] is seated.
+They breed and break horses on the open grassland and are the most warlike of the village tribes, given to raids and quarrels with their neighbors. Their families keep and hand down the [Spirit Blades]{.name data-type="weapongear"} in which [[lore-shengelspr|Zohu Shéngeling]] is seated.
 
-The tribe follows Okharis customs of lineage, elders, and leadership by descent and consent. Its chieftain and elders attend the moots held in the temple-cities, and every Magara belongs to Okharis as well as to the tribe.
+The chieftain holds by descent and consent, and with the lineage elders chooses a War-Leader to take the riders out; the War-Leader's command ends when the riders come home. The families who keep the Spirit Blades carry weight at every council. The chieftain and elders sit at the moots in the temple-cities, and every Magara belongs to Okharis as well as to the tribe.
 
 ## History {#history}
 
-Under the [[lore-okharishist|Three-Flame Settlement]], the clans bring the cities herds and warriors. The Magara families hand down the Spirit Blades, in which [[lore-shengelspr|Zohu Shéngeling]] is seated, and the Ngáleza lineage tells how it yielded the Valley of the Two Baobabs to the Sángweri at the moot in Zarhanis to pay for a coal of new fire ([[lore-emberroad|The Ember on the Road]]).
+Under the [[lore-okharishist|Three-Flame Settlement]], the clans bring the cities herds and warriors. The Ngáleza lineage of the Magara tells how it yielded the Valley of the Two Baobabs to the Sángweri at the moot in Zarhanis to pay for a coal of new fire ([[lore-emberroad|The Ember on the Road]]).

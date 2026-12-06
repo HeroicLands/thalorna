@@ -20,7 +20,7 @@ In addition to trait intensity behaviors: Overwhelming fear or panic at the thou
 
 ### Physical Symptoms
 
-Rapid heartbeat, sweating, trembling, shortness of breath, nausea, or dizziness. These symptoms simply reinforce the fear rapidly.
+Rapid heartbeat, sweating, trembling, shortness of breath, nausea, or dizziness. Each symptom seems to confirm the fear and quickly makes it worse.
 
 ### Intrusive Thoughts
 

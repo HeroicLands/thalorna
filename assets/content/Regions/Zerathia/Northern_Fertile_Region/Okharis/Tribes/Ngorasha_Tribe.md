@@ -84,7 +84,7 @@ The Ngorasha Tribe owes fealty to [[affiliation-okharis|Okharis]]. Their seat is
 
 They net the river shallows from reed boats and smoke their catch over slow fires, trading it inland and down to the temple-cities' markets.
 
-The tribe follows Okharis customs of lineage, elders, and leadership by descent and consent. Its chieftain and elders attend the moots held in the temple-cities, and every Ngorasha belongs to Okharis as well as to the tribe.
+The chieftain holds by descent and consent and governs with the lineage elders, and the Keeper of the Reaches allots the shallows among the households' boats, settles quarrels over nets and catch, and keeps the count of the smoked fish the tribe owes in dues. The tribe sends its chieftain or an elder to the moots in the temple-cities, and every Ngorasha is a member of Okharis as well as of the tribe.
 
 ## History {#history}
 
