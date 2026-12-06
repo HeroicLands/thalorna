@@ -16,7 +16,7 @@ data:
   affiliations:
     balinuni: {rank: 3, office: Head of the House}
     auricompct: {rank: 3}
-    qudumel: {rank: 5}
+    qudumel: {rank: 3, office: Councilor}
   socialTies:
     being-dnshkmn: dependent
     being-trmnqzkn: friend

@@ -14,8 +14,8 @@ data:
   culture: byzarianclt
   homes: [khryshteikhos2]
   affiliations:
-    byzarianlg: {rank: 6, office: Chair of the League Council}
-    khryshteikhos: {rank: 6}
+    byzarianlg: {rank: 4, office: [League Councilor, Chair of the League Council]}
+    khryshteikhos: {rank: 3, office: House Head}
   gender: male
   species: humanflk
   born: "659.210"
@@ -80,8 +80,8 @@ None declared. A councilor who wants the council to take up business the Compact
 
 ### Affiliations
 
-- **[[affiliation-byzarianlg|Bizarian League]]**: Kutmarzan is a League Councilor and holds the office of Chair of the League Council.
-- **[[affiliation-khryshteikhos|Krusteikhos]]**: He is a House Head of the city-state.
+- **[[affiliation-byzarianlg|Bizarian League]]**: Kutmarzan is a merchant-prince who sits as a League Councilor and holds the office of Chair of the League Council.
+- **[[affiliation-khryshteikhos|Krusteikhos]]**: He is a freeman of the city-state and heads a house there.
 
 ## Plot Hooks
 

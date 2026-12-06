@@ -15,8 +15,8 @@ data:
   homes: [qudumel2, besikar2]
   affiliations:
     grandcouncil: {rank: 2, office: Arch-Consul}
-    qudumel: {rank: 5}
-    cnfdrtntrzlnstts: {rank: 5, office: Arch-Consul}
+    qudumel: {rank: 3, office: Councilor}
+    cnfdrtntrzlnstts: {rank: 3, office: [Councilor, Arch-Consul]}
   socialTies:
     being-llmnblnn: patron
     being-yshdyjkdn: acquaintance

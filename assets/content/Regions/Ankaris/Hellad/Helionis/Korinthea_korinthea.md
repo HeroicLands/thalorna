@@ -28,24 +28,13 @@ data:
       - level: 4
         title: Citizen
         description: "Of the citizen body by descent, voting in the assembly and serving in the militia. A citizen is not yet a member of the council."
-      - level: 5
-        title: Councilor
-        description: "Chosen by lot to the council that prepares the assembly's business, for one year and never twice."
-      - level: 6
-        title: Magistrate
-        description: "Elected or allotted to an office of the city-state, its markets, its walls, its treasury, its courts, and audited at the end of the year. A judge of Árdavon holds a civic office of this kind."
-      - level: 7
-        title: Strátimor
-        description: "Elected to command the city-state's forces, the one office the citizens elect rather than allot, and re-elect without limit."
-      - level: 8
-        title: Arsir
-        description: "Presiding magistrate of the year, who gives it his name and hands it back, while the assembly remains sovereign throughout."
     offices:
-      "High Judge of the Temple": "Regional head of the judges of the Temple of Árdavon, serving beneath the Volsarnor, the faith's one High Judge; consulted by the council on law and civic honor, and his judgment on a dispute is final in most cases."
-      "Judge of Árdavon": "Priest-judge who says what the council's rules mean when two people disagree about them; priesthood and civic office are held together."
-      Councilor: "Member of the Council of Korinthea, chosen by lot to prepare the assembly's business and serving a single year."
-      Arsir: "Presiding magistrate for the year, who gives the year his name."
-      Strátimor: "Elected commander of the forces of Korinthea by land and sea."
+      "High Judge of the Temple": "Held by a Citizen who is a judge of Árdavon. Regional head of the judges of the Temple of Árdavon, serving beneath the Volsarnor, the faith's one High Judge; consulted by the council on law and civic honor, and his judgment on a dispute is final in most cases."
+      "Judge of Árdavon": "Held by a Citizen who is a priest of Árdavon; priesthood and civic office are held together, and the judgeship is a magistracy. Says what the council's rules mean when two people disagree about them."
+      Councilor: "Held by a Citizen, chosen by lot for one year and never twice. Member of the Council of Korinthea, which prepares the assembly's business."
+      Magistrate: "Held by a Citizen, elected or allotted for a year. Officer of the city-state's markets, walls, treasury or courts, audited at the end of the year."
+      Arsir: "Held by a Citizen, for a year. Presiding magistrate, who gives the year his name and hands it back."
+      Strátimor: "Held by a Citizen, elected without limit of terms. Commander of the forces of Korinthea by land and sea, the one officer the citizens elect rather than allot."
   seat: korinthea2
   population: {actual: 160000}
   territorial_population: {actual: 160000}

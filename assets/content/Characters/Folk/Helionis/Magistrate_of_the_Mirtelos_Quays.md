@@ -13,7 +13,7 @@ data:
   lore: []
   culture: helioniteclt
   homes: [myrtillos]
-  affiliations: {kostaros2: {rank: 6}}
+  affiliations: {kostaros2: {rank: 4, office: Magistrate}}
   socialTies: {}
   gender: male
   species: humanflk

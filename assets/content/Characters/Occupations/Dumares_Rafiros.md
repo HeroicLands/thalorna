@@ -14,7 +14,7 @@ data:
   culture: helioniteclt
   homes: [korinthea2]
   affiliations:
-    korinthea: {rank: 6, office: High Judge of the Temple}
+    korinthea: {rank: 4, office: High Judge of the Temple}
     ardavon: {rank: 3, office: Sentan}
   gender: male
   species: humanflk

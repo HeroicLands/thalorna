@@ -16,7 +16,7 @@ data:
   affiliations:
     tanaduni: {rank: 3, office: Admiral of the House}
     corsairleg: {rank: 1}
-    yamuzel: {rank: 6}
+    yamuzel: {rank: 4, office: Councilor}
   socialTies:
     being-trmnqzkn: rival
     being-brshrskn: acquaintance

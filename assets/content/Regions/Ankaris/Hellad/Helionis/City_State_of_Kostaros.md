@@ -28,23 +28,12 @@ data:
       - level: 4
         title: Citizen
         description: "Of the citizen body by descent, voting in the assembly and serving in the militia. A citizen is not yet a member of the council."
-      - level: 5
-        title: Councilor
-        description: "Chosen by lot to the council that prepares the assembly's business, for one year and never twice."
-      - level: 6
-        title: Magistrate
-        description: "Elected or allotted to an office of the city, its markets, its walls, its treasury, its courts, and audited at the end of the year."
-      - level: 7
-        title: Strátimor
-        description: "Elected to command the city's forces, the one office the citizens elect rather than allot, and re-elect without limit."
-      - level: 8
-        title: Arsir
-        description: "Presiding magistrate of the year, who gives it his name and hands it back, while the assembly remains sovereign throughout."
     offices:
-      Arsir: "Presiding magistrate for the year, who names the year."
-      Strátimor: "Elected commander of the forces of Kostaros, chosen by the citizens."
-      Councilor: "Member of the council chosen by lot to prepare the assembly's business for a year."
-      Auditor: "Examiner to whom the magistrates answer for their accounts."
+      Arsir: "Held by a Citizen, for a year. Presiding magistrate, who names the year and hands it back, while the assembly remains sovereign throughout."
+      Strátimor: "Held by a Citizen, elected without limit of terms. Commander of the forces of Kostaros, the one officer the citizens elect rather than allot."
+      Councilor: "Held by a Citizen, chosen by lot for one year and never twice. Member of the council that prepares the assembly's business."
+      Magistrate: "Held by a Citizen, elected or allotted for a year. Officer of the city's markets, walls, treasury or courts, audited at the end of the year."
+      Auditor: "Held by a Citizen. Examiner to whom the magistrates answer for their accounts."
   seat: kostaros2
   population: {actual: 70000}
   territorial_population: {actual: 70000}

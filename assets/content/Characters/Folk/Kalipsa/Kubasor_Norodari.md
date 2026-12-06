@@ -14,7 +14,7 @@ data:
   culture: kalipsanclt
   homes: [calypsacity]
   affiliations:
-    calypsa: {rank: 6, office: Councilor}
+    calypsa: {rank: 5, office: Councilor}
     captnscncl: {rank: 1}
     hsenorodari: {rank: 2, office: Head of the Norodari}
   socialTies: {being-knilthtvrn: rival, being-telusorbzn: acquaintance}

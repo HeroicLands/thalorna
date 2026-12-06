@@ -17,7 +17,7 @@ data:
   lore: []
   culture: byzarianclt
   homes: [orashion2]
-  affiliations: {byzarianlg: {rank: 5}, blackflame: {rank: 1}}
+  affiliations: {orashion: {rank: 3}, byzarianlg: {rank: 3}, blackflame: {rank: 1}}
   gender: male
   species: humanflk
   born: 692.286

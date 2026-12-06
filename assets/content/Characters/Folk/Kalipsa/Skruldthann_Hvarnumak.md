@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kalipsanclt
   homes: [calypsacity]
-  affiliations: {calypsa: {rank: 7, office: Councilor}, captnscncl: {rank: 2}}
+  affiliations: {calypsa: {rank: 6, office: Councilor}, captnscncl: {rank: 2}}
   socialTies: {being-knilthtvrn: friend}
   gender: male
   species: humanflk

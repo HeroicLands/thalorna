@@ -29,34 +29,18 @@ data:
         title: Freeman of Nesthiros
         description: >-
           Enrolled in the city-state's register, trading in its markets and pleading in its courts.
-      - level: 4
-        title: Captain
-        description: >-
-          Master of a hull, for a house or on his own account, and the waterfront's first step toward a guild mastership.
-      - level: 5
-        title: Guild Master
-        description: >-
-          Head of a chartered trade of the port, its shipwrights among them, speaking for it before the council.
-      - level: 6
-        title: House Factor
-        description: >-
-          Runs a great house's cargoes, ships and correspondents in foreign ports.
-      - level: 7
-        title: House Head
-        description: >-
-          Masters a shipping house, its hulls and its name, and helps elect the council.
-      - level: 8
-        title: Councilor
-        description: >-
-          Sits at the table the council shares with the admiralty, by the weight of the house behind him.
     offices:
-      "First of the Council": "Presiding officer of the council, held by a Councilor; elected by the council for a fixed term and holding the city's seal."
-      Councilor: "Member of the council of merchant-princes, held by a Councilor, which governs together with the admiralty."
-      Admiral: "Officer of the admiralty, held by a Councilor, which keeps the war-galleys built in Nesthiros's own yards, the League's joint fleet among them, and shares the government with the council."
-      Harbormaster: "Keeper of the pilots, the wharves and the dues levied on every hull that enters; in Nesthiros the office that matters most."
-      "Consul Abroad": "The city-state's resident agent in a foreign port, holding its seal for trade disputes there."
-      "Warden of the Weights": "Elected keeper of the city-state's standard, who inspects measures, coin and quality on the quays and in the markets."
-      "Master of the Mint": "Keeper of the coin Nesthiros strikes in its own name and of the standard it is struck to."
+      "First of the Council": "Held by a Freeman of Nesthiros who sits as a Councilor, elected by the council for a fixed term. Presiding officer of the council, holding the city's seal."
+      Councilor: "Held by a Freeman of Nesthiros who heads a house, by the weight of the house behind him. Member of the council of merchant-princes, which shares its table and the government with the admiralty."
+      Admiral: "Held by a Freeman of Nesthiros who sits as a Councilor. Officer of the admiralty, which keeps the war-galleys built in Nesthiros's own yards, the League's joint fleet among them, and shares the government with the council."
+      Harbormaster: "Held by a Freeman of Nesthiros. Keeps the pilots, the wharves and the dues levied on every hull that enters; in Nesthiros the office that matters most."
+      "Consul Abroad": "Held by a Freeman of Nesthiros. The city-state's resident agent in a foreign port, holding its seal for trade disputes there."
+      House Head: "Held by a Freeman of Nesthiros. Masters a shipping house, its hulls and its name, and helps elect the council."
+      House Factor: "Held by a Freeman of Nesthiros. Runs a great house's cargoes, ships and correspondents in foreign ports."
+      Guild Master: "Held by a Freeman of Nesthiros, elected by the masters of his trade. Head of a chartered trade of the port, its shipwrights among them, speaking for it before the council."
+      Captain: "Held by a Freeman of Nesthiros. Master of a hull, for a house or on his own account, and the waterfront's first step toward a guild mastership."
+      "Warden of the Weights": "Held by a Freeman of Nesthiros, elected. Keeps the city-state's standard and inspects measures, coin and quality on the quays and in the markets."
+      "Master of the Mint": "Held by a Freeman of Nesthiros. Keeps the coin Nesthiros strikes in its own name and the standard it is struck to."
   seat: nesthiros2
   population: {actual: 300000}
   territorial_population: {actual: 300000}
@@ -117,7 +101,7 @@ In a port the office that matters most is the Harbormaster's, who keeps the pilo
 
 A quarrel between two Nesthirian houses opens at an arbitrator's table, and the arbitrator's scribe reads both sets of terms aloud before anyone argues. Say the scribe reads a freight contract's third clause and the factor of one house stops him: that is the dispute, found in the first quarter hour, and the arbitrator settles it on the clause rather than on the houses' names. The arbitrator is a professional named by both sides, and his standing depends on being thought fair.
 
-Standing follows the register, with one rung of the waterfront's own: the captain, master of a hull for a house or on his own account. The freeman is enrolled, trades in the markets and pleads in the courts; the resident works under the city's protection without a vote. A captain's rise to guild master, or a house factor's to house head, is how a Nesthirian of the waterfront comes to sit near the council, and the council's own seats go by the weight of the houses behind them.
+Standing follows the register. The waterfront's own post is the captain's, master of a hull for a house or on his own account. The freeman is enrolled, trades in the markets and pleads in the courts; the resident works under the city's protection without a vote. A captain's rise to guild master, or a house factor's to house head, is how a Nesthirian of the waterfront comes to sit near the council, and the council's own seats go by the weight of the houses behind them.
 
 ## Relations
 

@@ -18,7 +18,7 @@ data:
   affiliations:
     hitusuni: {rank: 3, office: Head of the House}
     mrchntryvl: {rank: 2}
-    sazumun: {rank: 7}
+    sazumun: {rank: 4, office: Merchant Prince}
   socialTies:
     being-pzsnkhdzm: nemesis
     being-nzzntrshn: rival

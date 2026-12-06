@@ -14,7 +14,7 @@ data:
   culture: kalipsanclt
   homes: [calypsacity]
   affiliations:
-    calypsa: {rank: 6, office: Councilor}
+    calypsa: {rank: 5, office: Councilor}
     captnscncl: {rank: 1}
     hsetvarnidrok: {rank: 2, office: Head of Tvarnidrok}
   socialTies: {being-kubasornrd: rival, being-skruldhvrn: friend}
