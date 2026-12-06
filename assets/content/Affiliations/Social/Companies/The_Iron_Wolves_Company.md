@@ -107,7 +107,7 @@ The village had refused the lord's tax collectors and his garrison, and, most pr
 The man is [[being-ghymrhrptrks|Ghimaráhr Rores]], who served in the company's ranks and never returned to the company's camp after Trianthion. The company's standing position is that he is a deserter and a security risk whose silence cannot be assumed. A quiet bounty stands on him, and [[being-parzheliontr|Parzhelion Trividek]] is the reason it has never been retired. No one in the company knows where he is.
 :::
 
-Trianthion is said to be the central wound in the company's modern history. It is said to have produced a story the barracks tell, that one of the company's swordsmen walked out the next night and was never seen again. It is said to have produced the lasting reputation that has since made the company synonymous, in League political discourse, with the kinds of work that the League prefers not to acknowledge purchasing. And it is said to have produced the internal culture—a self-perception of professional ruthlessness—that has shaped the company's recruitment, training, and contract selection ever since.
+Trianthion is said to be the central wound in the company's modern history, and three things are traced to it: a story the barracks tell, that one of the company's swordsmen walked out the next night and was never seen again; the lasting reputation that makes the company synonymous, in League political discourse, with the kinds of work the League prefers not to acknowledge purchasing; and the company's own culture, a self-perception of ruthlessness that shapes its recruitment, training and choice of contracts.
 
 ## Organization
 
@@ -123,7 +123,7 @@ Five Section-Lieutenants
 : each commanding a section of approximately twenty effectives organized for combined operations (heavy infantry, light infantry, archery, scouts, support).
 
 Quartermaster and Paymaster
-: civilian staff under contract; manage logistics and accounts.
+: civilian staff under contract; keep the stores, the pay and the accounts.
 
 Standing Cadre of Sergeants
 : six to ten experienced veterans below the lieutenants; the company's backbone in any engagement.
@@ -137,14 +137,14 @@ First-Sergeant [[being-parzheliontr|Parzhelion Trividek]]
 : Filazur's senior field deputy and said to be a Trianthion veteran. Parzhelion is said to have been a lieutenant at Trianthion under the previous captain. He is said to keep a standing inquiry running for any rumor of the man who walked out after it, and the company's older hands say he is the reason a quiet bounty has never been retired.
 
 First-Sergeant [Ghorigios Aikastos]{.name data-type="being/npc"}
-: the administrative deputy; a former Vilérian quartermaster recruited for his logistics. Universally respected, occasionally feared.
+: the administrative deputy; a former Vilérian quartermaster recruited for his skill at supply. Universally respected, occasionally feared.
 
 Lieutenant [Áneveze Pédhikot]{.name data-type="being/npc"}
 : commands the company's archery section; the only senior woman in command; widely considered the most tactically gifted officer in the company.
 
 ## Territory and Operations
 
-The Iron Wolves maintain a permanent base of operations at a fortified compound outside the small village of [[place-veridon|Veridon]] in the Bizarian hinterland. The compound includes barracks, training fields, an extensive armory, stables for the cavalry detachment, and the company's archives. The village of Veridon depends economically on the company's presence, an arrangement that has produced both stability and a population whose attitudes toward the company are uniformly opaque to outsiders.
+The Iron Wolves maintain a permanent base of operations at a fortified compound outside the small village of [[place-veridon|Veridon]] in the Bizarian hinterland. The compound includes barracks, training fields, an extensive armory, stables for the cavalry detachment, and the company's archives. The village of Veridon lives on the company's custom, and its people keep what they think of the company to themselves.
 
 Operational deployments take the company throughout western Ankaris under whatever contract is current. Recent work has included:
 
@@ -155,7 +155,7 @@ Operational deployments take the company throughout western Ankaris under whatev
 
 ## Methods
 
-The company's operational doctrine is conventional military, applied at mercenary scale. The Iron Wolves favor disciplined heavy infantry supported by archery and light scouting elements; they do not specialize in any exotic warfare style but execute conventional tactics with notable competence. What distinguishes them is their willingness to apply this competence in contexts other professional companies refuse: against civilian populations, against insurrectionary movements with substantial popular support, against targets that others say were defending themselves.
+The company fights in the ordinary way, at a mercenary company's scale. The Iron Wolves favor disciplined heavy infantry supported by archers and light scouts; they have no unusual style of war, and a good deal of skill at the usual one. What distinguishes them is their willingness to use that skill where other companies refuse: against civilian populations, against insurrectionary movements with substantial popular support, against targets that others say were defending themselves.
 
 Training is rigorous and selective. The company recruits primarily from cashiered League regulars and from frontier-hardened freemen.
 
@@ -191,7 +191,7 @@ The company's heraldry is a wolf's head, in profile, in dull gray on a black fie
 - _The Trianthion Survivor._ An elderly woman has begun, openly and publicly, claiming to be a survivor of Trianthion and demanding the League's intervention against the company. Whether her claim is true is the Game Master's to settle. The company must decide between waiting out the political storm and acting to silence her—and acting carries risks neither Captain Filazur nor the League's quiet patrons are quite ready to authorize.
 
 :::secret {title="Inside the company"}
-Parzhelion's search for the man who walked out is real and consumes administrative bandwidth. It produces standing tensions with Filazur, who considers it a personal grievance conducted on the company's time and tolerates it because Parzhelion is otherwise indispensable.
+Parzhelion's search for the man who walked out is real and takes time the company's administration can ill spare. It produces standing tensions with Filazur, who considers it a personal grievance conducted on the company's time and tolerates it because Parzhelion is otherwise indispensable.
 
 Áneveze argues in officers' council against the worst class of contracts on the grounds that such work increasingly attracts League investigation. Filazur has not ruled and is privately persuadable.
 
@@ -199,7 +199,7 @@ The company accepts contracts that it understands to be syndicate-funded through
 :::
 
 :::secret {title="Hook"}
-**Hook: the compromised officer.** Ghorigios Aikastos, the administrative First-Sergeant, quietly accepts payments from a [[affiliation-velvethand|Velvet Hand]] handler in exchange for the company's contract and movement records. Its discovery would be a major internal crisis: Ghorigios is universally respected, and his information is operationally devastating.
+**Hook: the compromised officer.** Ghorigios Aikastos, the administrative First-Sergeant, quietly accepts payments from a [[affiliation-velvethand|Velvet Hand]] handler in exchange for the company's contract and movement records. Its discovery would be a major internal crisis: Ghorigios is universally respected, and what he passes on could ruin the company in the field.
 :::
 
 ## See Also {#see-also}

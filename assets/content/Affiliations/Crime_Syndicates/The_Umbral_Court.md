@@ -162,7 +162,7 @@ position that it does not exist is the least embarrassing one available.
 
 ## Relations
 
-- **The Synod.** Existential and asymmetric. The Synod could destroy the Court if it could find it,
+- **The Synod.** A matter of survival, and unequal. The Synod could destroy the Court if it could find it,
   and each has spent generations ensuring the other cannot prove what it knows.
 - **The [[affiliation-justbladeordr|Order of the Just Blade]].** The Court's greatest hope and its
   greatest danger. The Order is Árdavonian, sworn to order and justice, answerable to the Synod, and

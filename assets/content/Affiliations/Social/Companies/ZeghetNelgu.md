@@ -126,7 +126,7 @@ The equipment is made for the work: sacred harpoons tipped with barbed bone, cer
 
 After a major kill the whole party joins the ritual butchering, which takes nearly a full day. Custom divides the meat: prime cuts go to the temple and the Halzi'a, secondary cuts to the farming villages, bones and hides to the craftspeople. The party sings, and the animal's spirit is honored and commended to Igelnaru for judgment.
 
-The scale of the present cull breaks with tradition, because it requires killing more animals than ritual normally permits. Azunmat had to seek a special dispensation from the temple, which **Zebenra** granted grudgingly and with conditions that amount to political surveillance of the hunt.
+The scale of the present cull breaks with tradition, because it requires killing more animals than ritual normally permits. Azunmat had to seek a special dispensation from the temple, which **Zebenra** granted grudgingly and with conditions that let the temple watch the hunt for its failures.
 
 ## Internal Dynamics
 
@@ -156,7 +156,7 @@ The company serves a game master in several ways:
 - A moral problem for characters who care about the beasts or the sacred water, since the cull is exactly the scale of killing ritual normally forbids.
 - A possible ally, if the party's own politics allow one.
 - A way into Khelathi religion, caste and temple politics through one concrete job.
-- A route to a dungeon crawl in the drowned ruins of the southern marshes.
+- An expedition into the drowned ruins of the southern marshes.
 
 ## What It Wants Now {#present}
 

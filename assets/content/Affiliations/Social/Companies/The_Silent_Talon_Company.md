@@ -73,49 +73,49 @@ _Precision, Discretion, and Expertise for Every Mission_
 
 ## Who We Are
 
-The Silent Talon is an elite mercenary company specializing in high-stakes, covert operations. With a handpicked team of experts in scouting, infiltration, combat, and tactical intelligence, we excel in missions requiring precision, secrecy, and specialized skills. Whether you need an operation handled without a trace or require intelligence gathered from behind enemy lines, the Silent Talon is your answer. We offer a tailored, strategic approach to challenging situations where subtlety, adaptability, and expertise are paramount.
+The Silent Talon is a mercenary company of five sworn members, and we take the work a larger company cannot do quietly: scouting a country before you march into it, getting into a guarded place and out again, taking back a hostage, cutting a supply line, and keeping a person alive who must not look guarded. Our captain has led men on the Tarvénian frontier and in Keravel Vale, and he is known there for bringing his people home. If you need something done or learned behind your enemy's lines, without a banner on the road to say who paid for it, the Silent Talon will hear your terms.
 
 ## Our Capabilities
 
-The Silent Talon’s mixed composition allows us to excel in a variety of specialized missions:
+Between the five of us we cover these kinds of work:
 
 Infiltration & Espionage
-: Need information without causing a stir? Our operatives are trained to infiltrate even the most secure locations undetected, retrieve intelligence, and leave no evidence behind.
+: Need to know what is said behind a locked door? Our man goes in under a borrowed name and trade, learns it, and leaves nothing to show he was there.
 
 Stealth Operations
-: Whether it's sabotage, hostage extraction, or dismantling enemy supply lines, we work quietly and efficiently, ensuring the job is done without drawing attention.
+: Sabotage, taking back a hostage, or cutting an enemy's supply line, done at night and in small numbers, so that nobody sees a company on the road.
 
 Reconnaissance & Scouting
-: Our scouts can navigate the most difficult terrains, gather critical information, and report back before your enemy even knows they've been watched.
+: Our tracker follows a trail over rock and through water, counts the enemy's camp, and is back with the count before they know they have been watched.
 
 Targeted Strikes
-: When a direct confrontation is unavoidable, we excel in quick, decisive engagements that neutralize key threats before they escalate.
+: When it has to come to a fight, we choose the ground and the hour, strike the one who matters, and are gone before the rest can form up.
 
 Specialized Protection
-: If you require the protection of high-profile individuals or assets, we provide discreet, highly skilled security that operates outside the traditional "wall of soldiers" approach.
+: If someone must be kept alive without looking guarded, we travel beside them as servants, carters or friends rather than standing around them as the usual "wall of soldiers."
 
 ## Meet the Team
 
 - [[being-branwldrgr|Branval Dorgal]] --- _Captain_
 
-With a sharp mind for strategy and command, [[being-branwldrgr|Branval]] has led men through some of the most dangerous fighting on the Tarvénian frontier and in [[place-ceravelvale|Keravel Vale]]. He brings unparalleled leadership and tactical insight to the group, ensuring that every mission is executed with precision. His focus is on calculated decisions, ensuring the safety and success of his team.
+[[being-branwldrgr|Branval]] has led men for more than ten years, through some of the hardest fighting on the Tarvénian frontier and in [[place-ceravelvale|Keravel Vale]], and he is known there as a captain who brings his people home alive. He holds that a fight is won before it starts: he plans the work, takes only the risks he has measured, and is plain with clients and careful of his people.
 
 - [[being-dornsyndlr|Doren Sindalre]] --- _Assault Specialist_
 
-A formidable force on the battlefield, [[being-dornsyndlr|Doren]] is the heavy hitter of the Silent Talon. Towering in stature and wielding his axe with deadly efficiency, he’s a warrior who knows how to get the job done. When combat is needed, Doren is the first to charge in and the last to back down.
+[[being-dornsyndlr|Doren]] is the Silent Talon's axeman, a head taller than most men, who fights with axe and shield in the old hill style. Our captain recruited him after watching him hold a ford alone. When it comes to blows, Doren is the first in and the last to give ground, and he will stand over a fallen companion until he cannot.
 
 - [[being-chlbrhydyn|Chelebe Riddin]] --- _Scout_
 
-A master of the wilderness, [[being-chlbrhydyn|Chelebe]] hails from the [Jerinálian Mountains]{.name data-type="place/feature"}, where he honed his skills in tracking, survival, and archery. His keen senses and deep knowledge of nature make him the group’s go-to for scouting missions and reconnaissance. Chelebe can blend seamlessly into the terrain, uncovering vital information with ease.
+[[being-chlbrhydyn|Chelebe]] comes from the [Jerinálian Mountains]{.name data-type="place/feature"}, where he learned tracking, survival and archery as a child. He follows a trail over rock and through water, lives off whatever country he is set down in, and stands so still at the edge of a camp that strangers walk past him. He does our scouting, and he is a patient and deadly bowman.
 
 - [[being-torniskbry|Tornis Kubri]] --- _Intelligence Operative_
 
-Silent, adaptable, and resourceful, [[being-torniskbry|Tornis]] is the man you call when you need to get into places no one else can. With an unrivaled talent for blending in, he excels in espionage, gathering intelligence, and handling missions that require discretion. Tornis’ ability to operate covertly makes him an indispensable part of the Silent Talon.
+[[being-torniskbry|Tornis]] is the man we send where a stranger should not be able to go. He has a pleasant, forgettable face and a ready joke, takes on a name and a trade as easily as a coat, and walks into a guarded house as though he belongs there. He rides ahead of the company to learn who is waiting for us and what they know.
 
 - [[being-elyseskyrn|Élithe Sarneth]] --- _Field Medic_
 
-Every team needs someone who can keep them going, and [[being-elyseskyrn|Élithe]] is the heart of Silent Talon’s support. A skilled healer and apothecary, Élithe ensures that no injury goes untreated and no poison goes unpurged. Her knowledge of herbs and remedies allows the team to recover quickly, no matter how dangerous the mission.
+[[being-elyseskyrn|Élithe]] is our healer and apothecary, trained in both medicine and alchemy. She cleans and stitches wounds in the field, knows a remedy for most poisons the road offers, and gathers herbs wherever we travel. She is the reason so few of the Silent Talon's wounded die of their wounds.
 
 ---
 
-When precision, discretion, and expertise are required, the Silent Talon is ready to act. Let us handle your most delicate operations with the care they deserve.
+If the work is quiet, dangerous and better done by five than by a company in the field, send for the Silent Talon.
