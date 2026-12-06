@@ -25,18 +25,18 @@ Thraskvík is a port town on the coast of [[place-norgaad|Norgaad]], counted amo
 
 ## The Yards
 
-The town's standing rests on those families, and a renowned yard passes its craft down the line from parent to child. Children of the yards learn to shape a strake before they learn their letters, and a yard measures its pride in the hulls it built that are still sailing. Not every child stays. [[being-vrthmylfrhr|Vrathmil Firehair]] was the son of one of Thraskvík's renowned shipwright families and trained in the craft from a young age, until the arcane drew him away from the yard, for all his family's pride in their trade.
+The town's standing rests on those families. Each builds on the strand and passes its craft down the line from parent to child; the children of the yards learn to shape a strake before they learn their letters; and a yard measures its pride in the hulls it built that are still sailing. Not every child stays. [[being-vrthmylfrhr|Vrathmil Firehair]] is the son of one of Thraskvík's shipwright families and trained in the craft from a young age, until the arcane drew him away from the yard his family is proud of.
 
 ## The Present {#present}
 
-The yards of Thraskvík are the town. Each renowned shipwright family builds on the strand and passes the craft to its children, who learn to shape a strake before they learn their letters, and the hulls the yards launch are the longships the [[affiliation-kingdmnrgd|Kingdom of Norgaad]] is known for. A yard measures its pride in the hulls it built that are still sailing.
+The yards of Thraskvík are the town, and the hulls they launch are the longships the [[affiliation-kingdmnrgd|Kingdom of Norgaad]] is known for.
 
-Not every child works the adze. [[being-vrthmylfrhr|Vrathmil Firehair]], the son of one of the renowned yards, follows the arcane and not the family craft, and the yard keeps its pride in its trade.
+[[being-vrthmylfrhr|Vrathmil Firehair]] follows the arcane and not the family craft. His family's yard has a longship half built for a jarl's fleet, and his father wants him home to finish it.
 
 ## Hooks {#hooks}
 
-- **A hull for hire.** A party that needs a longship deals with the renowned yards, and each yard names its price in the hulls it built that are still sailing.
-- **The shipwright's son.** Vrathmil Firehair left his family's yard for the arcane. A party that carries word of him to Thraskvík is received with the pride of a yard that keeps its trade.
+- **A hull for hire.** A party that needs a longship deals with the yards directly, and each yard argues its price from the hulls it built that are still sailing.
+- **The shipwright's son.** Vrathmil Firehair left his family's yard for the arcane. A party that carries word of him to Thraskvík brings it to a yard that is waiting on him to finish a jarl's hull.
 
 ## See Also {#see-also}
 

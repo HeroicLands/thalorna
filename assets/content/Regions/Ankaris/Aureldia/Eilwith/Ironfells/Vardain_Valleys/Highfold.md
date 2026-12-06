@@ -27,8 +27,8 @@ women and older children make the **cheese**—hard, dark, keeping for years, an
 year is not known and has never been asked.
 
 Highfold is also the loneliest place in the valleys and the one most exposed to the weather off
-[[place-nordfells|the Nordfells]], and its people have a reputation among other Vardain for being taciturn
-even by Vardain standards, which is a remarkable claim.
+[[place-nordfells|the Nordfells]], and among the other Vardain its people have a reputation as the most
+taciturn of a taciturn folk.
 
 ## See Also {#see-also}
 

@@ -35,7 +35,7 @@ Vilérian manufactures moving inland. [[place-valarencity|Válaren]] takes the g
 freight; Kalveza takes the tonnage.
 
 Its merchant houses are consequently less grand and considerably more liquid than Válaren's, and the
-two cities' factors regard each other with a rivalry that is entirely genuine and entirely commercial.
+two cities' factors are rivals in earnest, and only over trade.
 When credit tightens anywhere in the southern part of the [[place-provenzrgn|Provénzia Region]] it tightens at Kalveza first, because Kalveza is
 where the goods are.
 
