@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [asgarthul]
-  affiliations: {kingdmnrgd: {rank: 5, office: Queen}}
+  affiliations: {kingdmnrgd: {rank: 4}}
   gender: female
   species: humanflk
   height: 5' 6"

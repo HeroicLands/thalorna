@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [glarvey]
-  affiliations: {kingdomlgn: {rank: 5, office: Hersvald}}
+  affiliations: {kingdomlgn: {rank: 4, office: Hersvald}}
   gender: male
   species: humanflk
   born: "669.186"

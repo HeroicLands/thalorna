@@ -13,7 +13,7 @@ data:
   lore: []
   culture: hvarnclt
   homes: [nurvhrn]
-  affiliations: {hvarnguides: {rank: 7, office: Winter-speaker}}
+  affiliations: {hvarnguides: {rank: 5, office: Winter-speaker}}
   gender: male
   species: humanflk
   born: "656.335"

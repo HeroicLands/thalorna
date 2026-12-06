@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 5}, thrunvald: {rank: 1}}
+  affiliations: {kngdmnrdhm: {rank: 4, office: Hersvald}, thrunvald: {rank: 1}}
   gender: male
   species: humanflk
   born: unknown

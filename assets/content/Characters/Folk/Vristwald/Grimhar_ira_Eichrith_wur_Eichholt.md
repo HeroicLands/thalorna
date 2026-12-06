@@ -13,7 +13,7 @@ data:
   lore: []
   culture: varokhiclt
   homes: [eichholt]
-  affiliations: {vrystwldtrbs: {rank: 5, office: Harthúl}}
+  affiliations: {vrystwldtrbs: {rank: 4, office: Harthúl}}
   gender: male
   species: humanflk
   born: "684.90"

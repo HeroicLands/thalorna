@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [thrunborg]
-  affiliations: {kngdmvthgrd: {rank: 5, office: Queen}}
+  affiliations: {kngdmvthgrd: {rank: 4}}
   gender: female
   species: humanflk
   height: 5' 8"

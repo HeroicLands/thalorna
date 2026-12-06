@@ -13,7 +13,7 @@ data:
   lore: []
   culture: varokhiclt
   homes: [erthhaven]
-  affiliations: {vrystwldtrbs: {rank: 5, office: Weskár}}
+  affiliations: {vrystwldtrbs: {rank: 4, office: Weskár}}
   gender: female
   species: humanflk
   born: "666.40"

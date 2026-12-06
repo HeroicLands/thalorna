@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [vuldstead]
-  affiliations: {jrldmstrmvld: {rank: 6, office: Jarl}}
+  affiliations: {jrldmstrmvld: {rank: 5}}
   socialTies:
     being-ulthorvhrnd: acquaintance
     being-draskmilglrv: rival

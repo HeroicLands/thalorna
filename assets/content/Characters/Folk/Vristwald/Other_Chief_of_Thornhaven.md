@@ -13,7 +13,7 @@ data:
   lore: []
   culture: varokhiclt
   homes: [thornhaven]
-  affiliations: {vrystwldtrbs: {rank: 5}}
+  affiliations: {vrystwldtrbs: {rank: 4, office: Theodár}}
   socialTies: {}
   gender: female
   species: humanflk

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [knalthstead]
-  affiliations: {kngdmnrdhm: {rank: 5, office: Queen}}
+  affiliations: {kngdmnrdhm: {rank: 4}}
   gender: female
   species: humanflk
   height: 5' 7"

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [malstead]
-  affiliations: {kingdomlgn: {rank: 6, office: Jarl}, hrafanvar: {rank: 1}}
+  affiliations: {kingdomlgn: {rank: 4, office: Jarl}, hrafanvar: {rank: 1}}
   gender: male
   species: humanflk
   height: 6' 1"

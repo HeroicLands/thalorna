@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [drasknes]
-  affiliations: {jrldmstrmvld: {rank: 6, office: Jarl}}
+  affiliations: {jrldmstrmvld: {rank: 5}}
   socialTies:
     being-ulthorvhrnd: rival
     being-vrithorvmrvd: rival

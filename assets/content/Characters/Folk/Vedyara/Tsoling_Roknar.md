@@ -13,7 +13,7 @@ data:
   lore: []
   culture: osketclt
   homes: [oskhelt]
-  affiliations: {osketguides: {rank: 7, office: Speaker of the Cols}}
+  affiliations: {osketguides: {rank: 5, office: Speaker of the Cols}}
   gender: male
   species: humanflk
   born: "659.137"
