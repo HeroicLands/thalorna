@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Mitravar is a heavily built man of 46, 5' 6", with tawny skin, dark brown hair and gray eyes. He wears an envoy's dust-colored coat and speaks both the plain's speech and the highland's.
+Mitravar is a heavily built man of 46, 5' 6", with tawny skin, dark brown hair and gray eyes. He wears an envoy's dust-colored coat and speaks both the plain's speech and the highland's. He wears a brass seal on a green cord.
 
 # Dossier {#dossier}
 

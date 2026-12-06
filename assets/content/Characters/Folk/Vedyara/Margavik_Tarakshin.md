@@ -414,7 +414,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Margavik is a slight man of 50, 5' 6", with tawny skin, greying brown hair and gray eyes. He wears a road-warden's brown coat and keeps the shrena's takings in a belt under his shirt.
+Margavik is a slight man of 50, 5' 6", with tawny skin, greying brown hair and gray eyes. He wears a road-warden's brown coat and keeps the shrena's takings in a belt under his shirt. His neck is weathered from droving, and he wears a road-warden's cap.
 
 # Dossier {#dossier}
 

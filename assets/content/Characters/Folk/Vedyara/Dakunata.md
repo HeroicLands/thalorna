@@ -25,7 +25,7 @@ data:
     hair_color: black
     skin_color: tawny
     complexion: [wan]
-    extra_features: [The brand of a Patuta on the left cheek]
+    extra_features: [the brand of a Patuta on the left cheek]
   packFolder: ankarisvedyara
   items:
     - {key: stf, model: weapongear-stf, kind: weapon}

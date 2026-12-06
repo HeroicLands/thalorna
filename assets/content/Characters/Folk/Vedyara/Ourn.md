@@ -26,6 +26,7 @@ data:
     skin_color: tanned
     complexion: [wrinkled, weathered]
     hair_style: short
+    facial_hair: full_beard
   packFolder: ankarisvedyara
   items:
     - {key: pkaxe, model: weapongear-pkaxe, kind: weapon}

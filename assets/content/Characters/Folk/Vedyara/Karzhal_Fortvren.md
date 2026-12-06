@@ -419,7 +419,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Karzhal is a middle-sized man of 47, 5' 8", with golden skin, dark brown hair and amber eyes. He wears a carrier's heavy wool and is the one Hvarn who speaks to lowland officers.
+Karzhal is a middle-sized man of 47, 5' 8", with golden skin, dark brown hair and amber eyes. He wears a carrier's heavy wool and is the one Hvarn who speaks to lowland officers. He has a trader's easy manner.
 
 # Dossier {#dossier}
 

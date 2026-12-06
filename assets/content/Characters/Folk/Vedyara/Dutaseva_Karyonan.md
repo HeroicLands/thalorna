@@ -414,7 +414,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Dutaseva is a slight man of 49, 5' 11", with tanned skin, black hair and amber eyes. He travels in a drover's coat with the crown's seal tucked into his boot and talks cattle with every court.
+Dutaseva is a slight man of 49, 5' 11", with tanned skin, black hair and amber eyes. He travels in a drover's coat with the crown's seal tucked into his boot and talks cattle with every court. He wears a cattle-broker's tally-cord on his wrist.
 
 # Dossier {#dossier}
 

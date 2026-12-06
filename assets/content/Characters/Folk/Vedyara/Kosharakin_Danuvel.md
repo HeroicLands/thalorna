@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Kosharakin is a middle-sized man of 54, 5' 8", with tawny skin, gray hair and brown eyes. He wears a treasurer's dark coat and reads the temple's granary and the academies' stipends against the wall's upkeep.
+Kosharakin is a middle-sized man of 54, 5' 8", with tawny skin, gray hair and brown eyes. He wears a treasurer's dark coat and reads the temple's granary and the academies' stipends against the wall's upkeep. He carries a bow-merchant's loupe on a cord.
 
 # Dossier {#dossier}
 

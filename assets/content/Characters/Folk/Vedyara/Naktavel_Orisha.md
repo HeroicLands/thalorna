@@ -410,7 +410,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Naktavel is a middle-sized woman of 60, 5' 1", with dark brown skin, greying black hair and brown eyes. She is a woman who leaves little impression: middling height, middling dress and a face people forget within the hour.
+Naktavel is a middle-sized woman of 60, 5' 1", with dark brown skin, greying black hair and brown eyes. She is a woman who leaves little impression: middling height, middling dress and a face people forget within the hour. She wears a narrow gray shawl and walks last into a room.
 
 # Dossier {#dossier}
 

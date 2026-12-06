@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Jalavan is a slight man of 47, 5' 5", with golden skin, black hair and black eyes. He wears an envoy's blue coat with a river-pearl at the collar and a brass seal on a cord.
+Jalavan is a slight man of 47, 5' 5", with golden skin, black hair and black eyes. He wears an envoy's blue coat with a river-pearl at the collar and a brass seal on a cord. He walks with a sea-captain's gait, rolling and wide.
 
 # Dossier {#dossier}
 

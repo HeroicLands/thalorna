@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Ish'bal Ne' Toshel is a 53-year-old woman who stands 5'1" tall with a light build. She has brown, smooth skin, long greying black hair, and dark brown eyes under heavy brows in an oval face. She is sharp-eyed and thin and travels with one runner.
+Ish'bal Ne' Toshel is a 53-year-old woman who stands 5'1" tall with a light build. She has brown, smooth skin, long greying black hair, and dark brown eyes under heavy brows in an oval face. She is sharp-eyed and thin and travels with one runner. Her travel cloak is weathered and her cord pouch worn.
 
 # Dossier {#dossier}
 

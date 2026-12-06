@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Ch'akul Ne'ok Ts'uma is a 45-year-old woman who stands 5'6" tall with a light build. She has brown, smooth skin, tied back black hair, and dark brown eyes under heavy brows in a round face. She is often seen mouthing lines to herself and writing on her palm.
+Ch'akul Ne'ok Ts'uma is a 45-year-old woman who stands 5'6" tall with a light build. She has brown, smooth skin, tied back black hair, and dark brown eyes under heavy brows in a round face. She is often seen mouthing lines to herself and writing on her palm. Her voice is warm and carries.
 
 # Dossier {#dossier}
 

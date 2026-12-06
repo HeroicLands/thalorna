@@ -26,6 +26,7 @@ data:
     skin_color: dark_brown
     complexion: [wrinkled]
     hair_style: long
+    facial_hair: full_beard
     extra_features: [a gray ash-mark on the brow]
   packFolder: ankarisvedyara
   items:
@@ -418,7 +419,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Anuvadan is a middle-sized man of 71, 5' 11", with dark brown skin, white hair and gray eyes. He wears undyed cotton and walks with a staff of black wood that the royal pages carry when he tires.
+Anuvadan is a middle-sized man of 71, 5' 11", with dark brown skin, white hair and gray eyes. He wears undyed cotton and walks with a staff of black wood that the royal pages carry when he tires. His white beard is cut square.
 
 # Dossier {#dossier}
 

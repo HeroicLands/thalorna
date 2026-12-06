@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Ishtem Ne' Q'aptel is a 45-year-old woman who stands 5'4" tall with a medium build. She has dark brown, sun kissed skin, braided black hair, and dark brown eyes under arched brows in a round face. She is stocky, calm and wears the carvers' leather apron over her robe.
+Ishtem Ne' Q'aptel is a 45-year-old woman who stands 5'4" tall with a medium build. She has dark brown, sun kissed skin, braided black hair, and dark brown eyes under arched brows in a round face. She is stocky, calm and wears the carvers' leather apron over her robe. She wears a plain bronze ring.
 
 # Dossier {#dossier}
 

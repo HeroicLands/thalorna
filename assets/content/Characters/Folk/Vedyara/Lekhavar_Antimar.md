@@ -401,7 +401,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Lekhavar is a middle-sized man of 56, 5' 9", with medium skin, gray hair and brown eyes. He wears a gray robe and keeps the register in a locked cedar chest at the foot of his bed.
+Lekhavar is a middle-sized man of 56, 5' 9", with medium skin, gray hair and brown eyes. He wears a gray robe and keeps the register in a locked cedar chest at the foot of his bed. A gray silk cord is tied at his wrist.
 
 # Dossier {#dossier}
 

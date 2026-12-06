@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Ne' Ch'upul Ishtem is a 43-year-old woman who stands 5'5" tall with a light build. She has dark brown, smooth skin, tied back black hair, and dark brown eyes under straight brows in a long face. She wears the plain cloak of her ward and speaks briskly.
+Ne' Ch'upul Ishtem is a 43-year-old woman who stands 5'5" tall with a light build. She has dark brown, smooth skin, tied back black hair, and dark brown eyes under straight brows in a long face. She wears the plain cloak of her ward and speaks briskly. A worn cord of office is tied at her wrist.
 
 # Dossier {#dossier}
 

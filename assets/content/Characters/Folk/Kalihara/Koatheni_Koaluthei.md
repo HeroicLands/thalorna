@@ -33,13 +33,12 @@ data:
     nose: straight
     brow: thin
     mouth: full
-    extra_features: [a clear]
   packFolder: kalihara
 ---
 
 # Appearance {#appearance}
 
-Koatheni Koaluthei is a 41-year-old woman who stands 5'5" tall with a light build. She has brown, clear skin, black hair worn long, and brown eyes in a heart face. She has a clear, low voice, and she hums under her breath while others speak.
+Koatheni Koaluthei is a 41-year-old woman who stands 5'5" tall with a light build. She has brown, clear skin, black hair worn long, and brown eyes in a heart face. She has a clear, low singing voice that she uses to quiet a hall, and she hums under her breath while others speak.
 
 # Dossier {#dossier}
 

@@ -400,7 +400,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Ganakavit is a middle-sized man of 52, 5' 10", with medium skin, gray hair and brown eyes. He wears the college's gray and walks the terraces with a slate and a measuring cord.
+Ganakavit is a middle-sized man of 52, 5' 10", with medium skin, gray hair and brown eyes. He wears the college's gray and walks the terraces with a slate and a measuring cord. He also carries a surveyor's chain, and faint chalk dust clings to him.
 
 # Dossier {#dossier}
 

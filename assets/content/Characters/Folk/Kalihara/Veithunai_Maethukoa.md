@@ -33,7 +33,6 @@ data:
     nose: aquiline
     brow: straight
     mouth: thin
-    extra_features: [one for each reach of forest she has led through]
   packFolder: kalihara
 ---
 

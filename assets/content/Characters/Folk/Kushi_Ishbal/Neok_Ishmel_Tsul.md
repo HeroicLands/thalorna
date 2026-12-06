@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Ne'ok Ish'mel Tsul is a 47-year-old woman who stands 5'5" tall with a light build. She has brown, smooth skin, long black hair, and dark brown eyes under heavy brows in an angular face. She is lean and brisk and carries a war club of the plateau.
+Ne'ok Ish'mel Tsul is a 47-year-old woman who stands 5'5" tall with a light build. She has brown, smooth skin, long black hair, and dark brown eyes under heavy brows in an angular face. She is lean and brisk and carries a war club of the plateau. Her manner is clipped.
 
 # Dossier {#dossier}
 

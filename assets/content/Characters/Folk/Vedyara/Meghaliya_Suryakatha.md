@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Meghaliya is a heavily built woman of 49, 5' 2", with dark brown skin, black hair and brown eyes. She wears a high-necked robe against the cold of the pass and sits at the north window of every room.
+Meghaliya is a heavily built woman of 49, 5' 2", with dark brown skin, black hair and brown eyes. She wears a high-necked robe against the cold of the pass and sits at the north window of every room. She wears a pass-token of silver on a red cord.
 
 # Dossier {#dossier}
 

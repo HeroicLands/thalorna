@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Ts'ultel K'ushi Ish is a 50-year-old woman who stands 5'5" tall with a light build. She has brown, smooth skin, braided greying black hair, and dark brown eyes under straight brows in a broad face. She counts under her breath and checks the sand every few minutes.
+Ts'ultel K'ushi Ish is a 50-year-old woman who stands 5'5" tall with a light build. She has brown, smooth skin, braided greying black hair, and dark brown eyes under straight brows in a broad face. A sand-timer hangs on a cord at her neck. She counts under her breath and checks the sand every few minutes.
 
 # Dossier {#dossier}
 

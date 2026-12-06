@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Ishanika is a slight woman of 78, 5' 4", with brown skin, white hair and amber eyes. She wears gray silk and sits in the House's long hall with a shawl across her knees and a tea cup that is never refilled.
+Ishanika is a slight woman of 78, 5' 4", with brown skin, white hair and amber eyes. She wears gray silk and sits in the House's long hall with a shawl across her knees and a tea cup that is never refilled. She wears her white hair pinned and conceals a cough.
 
 # Dossier {#dossier}
 

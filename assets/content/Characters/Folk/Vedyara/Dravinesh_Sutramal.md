@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Dravinesh is a heavily built man of 54, 5' 10", with tawny skin, greying brown hair and amber eyes. He wears a treasurer's plain brown coat and reads the tithe-rolls by lamp in the temple's granary-office.
+Dravinesh is a heavily built man of 54, 5' 10", with tawny skin, greying brown hair and amber eyes. He wears a treasurer's plain brown coat and reads the tithe-rolls by lamp in the temple's granary-office. A locksmith's tool-roll is tied at his belt.
 
 # Dossier {#dossier}
 

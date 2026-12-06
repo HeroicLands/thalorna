@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Ts'uma Q'aptel Ishkul is a 49-year-old woman who stands 5'6" tall with a medium build. She has brown, smooth skin, long greying black hair, and dark brown eyes under straight brows in a round face. She wears a simple cloak with a row of small bone beads, each a symbol.
+Ts'uma Q'aptel Ishkul is a 49-year-old woman who stands 5'6" tall with a medium build. She has brown, smooth skin, long greying black hair, and dark brown eyes under straight brows in a round face. She wears a simple cloak with a row of small bone beads, each a symbol. She has a nervous habit of tapping three fingers on her wrist.
 
 # Dossier {#dossier}
 

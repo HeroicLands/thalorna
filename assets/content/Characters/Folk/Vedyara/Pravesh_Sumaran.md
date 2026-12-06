@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Pravesh is a middle-sized man of 57, 5' 10", with brown skin, greying black hair and brown eyes. He wears a clerk's gray coat and stamps the pass-token receipts with the customs-house's seal.
+Pravesh is a middle-sized man of 57, 5' 10", with brown skin, greying black hair and brown eyes. He wears a clerk's gray coat and stamps the pass-token receipts with the customs-house's seal. He wears a silver pen and a leather purse on one belt.
 
 # Dossier {#dossier}
 

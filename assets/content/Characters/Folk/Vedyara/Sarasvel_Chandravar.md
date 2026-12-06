@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Sarasvel is a middle-sized man of 24, 5' 8", with dark brown skin, dark brown hair and dark brown eyes. He wears a river captain's short coat and spends more time at the harbor wall than the court likes.
+Sarasvel is a middle-sized man of 24, 5' 8", with dark brown skin, dark brown hair and dark brown eyes. He wears a river captain's short coat and spends more time at the harbor wall than the court likes. His hands are tanned like a sailor's, which is unusual in a prince.
 
 # Dossier {#dossier}
 

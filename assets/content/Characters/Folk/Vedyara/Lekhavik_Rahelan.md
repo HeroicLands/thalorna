@@ -401,7 +401,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Lekhavik is a slight man of 50, 5' 7", with dark brown skin, greying black hair and brown eyes. He wears a plain gray coat and keeps the ledger in a locked inner room.
+Lekhavik is a slight man of 50, 5' 7", with dark brown skin, greying black hair and brown eyes. He wears a plain gray coat and keeps the ledger in a locked inner room. A gray silk cord is tied at his wrist.
 
 # Dossier {#dossier}
 

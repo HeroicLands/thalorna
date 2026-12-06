@@ -419,7 +419,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Triyavarta is a slight woman of 58, 5' 5", with tanned skin, gray hair and hazel eyes. She wears a priest's gray robe and keeps the temple's calendar of the three forms on a wooden board.
+Triyavarta is a slight woman of 58, 5' 5", with tanned skin, gray hair and hazel eyes. She wears a priest's gray robe and keeps the temple's calendar of the three forms on a wooden board. She wears a three-colored cord.
 
 # Dossier {#dossier}
 

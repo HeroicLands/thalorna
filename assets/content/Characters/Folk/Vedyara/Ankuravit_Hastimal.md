@@ -400,7 +400,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Ankuravit is a slight woman of 50, 5' 2", with dark brown skin, greying black hair and dark brown eyes. She wears a surveyor's mud-colored coat and walks the village boundaries with a chain and a slate.
+Ankuravit is a slight woman of 50, 5' 2", with dark brown skin, greying black hair and dark brown eyes. She wears a surveyor's mud-colored coat and walks the village boundaries with a chain and a slate. She winds the chain round her left forearm.
 
 # Dossier {#dossier}
 

@@ -36,7 +36,6 @@ data:
     nose: straight
     brow: thin
     mouth: small
-    extra_features: [knotted at the count of the works she has tended]
   packFolder: kalihara
 ---
 

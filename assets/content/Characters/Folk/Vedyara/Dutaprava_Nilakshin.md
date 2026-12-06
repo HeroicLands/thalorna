@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Dutaprava is a slight woman of 46, 5' 5", with dark brown skin, black hair and dark brown eyes. She wears an envoy's blue coat and carries a sample-book of Vyalendra's cloth for every court.
+Dutaprava is a slight woman of 46, 5' 5", with dark brown skin, black hair and dark brown eyes. She wears an envoy's blue coat and carries a sample-book of Vyalendra's cloth for every court. A bolt-of-cloth seal hangs at her hip, and she has a ship-captain's gaze.
 
 # Dossier {#dossier}
 

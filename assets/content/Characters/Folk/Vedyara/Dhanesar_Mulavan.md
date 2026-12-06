@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Dhanesar is a heavily built man of 55, 5' 10", with tawny skin, greying brown hair and black eyes. He wears a treasurer's dull blue coat and reads the season's accounts aloud to the court in a flat voice.
+Dhanesar is a heavily built man of 55, 5' 10", with tawny skin, greying brown hair and black eyes. He wears a treasurer's dull blue coat and reads the season's accounts aloud to the court in a flat voice. A counting-cord of knotted gray silk is tied at his wrist.
 
 # Dossier {#dossier}
 

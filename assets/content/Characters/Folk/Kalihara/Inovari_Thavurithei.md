@@ -33,7 +33,6 @@ data:
     nose: broad
     brow: straight
     mouth: wide
-    extra_features: [one knot for each load still owed to the market]
   packFolder: kalihara
 ---
 

@@ -418,7 +418,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Pravaladhar is a heavily built man of 54, 5' 4", with dark brown skin, greying brown hair and hazel eyes. He travels with the crown in a hide-covered cart and names the day the herds move from the dawn star.
+Pravaladhar is a heavily built man of 54, 5' 4", with dark brown skin, greying brown hair and hazel eyes. He travels with the crown in a hide-covered cart and names the day the herds move from the dawn star. He carries a herder's staff of ash wood.
 
 # Dossier {#dossier}
 

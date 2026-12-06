@@ -26,7 +26,7 @@ data:
     hair_color: null
     skin_color: fair
     complexion: []
-    extra_features: [a frostbitten hand]
+    extra_features: [frostbitten cheeks]
   packFolder: ankarisnordlands
 ---
 

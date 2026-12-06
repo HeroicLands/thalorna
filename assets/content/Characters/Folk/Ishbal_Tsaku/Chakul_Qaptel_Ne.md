@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Ch'akul Q'aptel Ne' is a 49-year-old man who stands 5'4" tall with a light build. He has brown, smooth skin, short greying black hair, and dark brown eyes under heavy brows in a round face. He is stout and cautious and walks the rows each dawn.
+Ch'akul Q'aptel Ne' is a 49-year-old man who stands 5'4" tall with a light build. He has brown, smooth skin, short greying black hair, and dark brown eyes under heavy brows in a round face. He is stout and cautious and walks the rows each dawn. He carries a ring of storehouse keys.
 
 # Dossier {#dossier}
 

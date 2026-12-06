@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Tsul Q'emul Ts'alam is a 51-year-old man who stands 5'9" tall with a medium build. He has brown, smooth skin, braided greying black hair, and dark brown eyes under straight brows in a long face. He is lean and tired-looking and walks the granary rows each morning.
+Tsul Q'emul Ts'alam is a 51-year-old man who stands 5'9" tall with a medium build. He has brown, smooth skin, braided greying black hair, and dark brown eyes under straight brows in a long face. He is lean and tired-looking and walks the granary rows each morning. He keeps a ring of keys on his belt.
 
 # Dossier {#dossier}
 

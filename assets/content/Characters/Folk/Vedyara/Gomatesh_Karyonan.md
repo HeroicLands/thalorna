@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Gomatesh is a middle-sized man of 61, 5' 10", with tanned skin, gray hair and gray eyes. He wears a drover's coat and a crown of braided cattle-hair that the court sets on a cart before the dust.
+Gomatesh is a middle-sized man of 61, 5' 10", with tanned skin, gray hair and gray eyes. He wears a drover's coat and a crown of braided cattle-hair that the court sets on a cart before the dust. His face is sun-darkened, and he wears a bull-hide belt.
 
 # Dossier {#dossier}
 

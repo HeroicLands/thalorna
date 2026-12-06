@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Sunavela is a slight woman of 58, 5' 3", with golden skin, greying black hair and gray eyes. She dresses in dark silk and keeps one of the court's two keys to the queen's storerooms at her belt.
+Sunavela is a slight woman of 58, 5' 3", with golden skin, greying black hair and gray eyes. She dresses in dark silk and keeps one of the court's two keys to the queen's storerooms at her belt. She wears a signet ring on the first finger of each hand.
 
 # Dossier {#dossier}
 

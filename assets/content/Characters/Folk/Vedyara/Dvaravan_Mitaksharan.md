@@ -414,7 +414,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Dvaravan is a middle-sized man of 62, 5' 10", with tawny skin, white hair and dark brown eyes. He wears a plain gray coat and stands at the threshold of the House with a lantern at his feet.
+Dvaravan is a middle-sized man of 62, 5' 10", with tawny skin, white hair and dark brown eyes. He wears a plain gray coat and stands at the threshold of the House with a lantern at his feet. He has a doorman's broad frame and a gentle manner.
 
 # Dossier {#dossier}
 

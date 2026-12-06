@@ -400,7 +400,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Tulavik is a middle-sized man of 51, 5' 7", with tawny skin, greying black hair and black eyes. He wears the college's gray and attends the gold-weighing with a case of brass weights.
+Tulavik is a middle-sized man of 51, 5' 7", with tawny skin, greying black hair and black eyes. He wears the college's gray and attends the gold-weighing with a case of brass weights. He has a goldsmith's squint and wears a small bronze weight on a cord.
 
 # Dossier {#dossier}
 

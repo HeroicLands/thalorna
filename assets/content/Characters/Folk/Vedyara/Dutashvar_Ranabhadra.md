@@ -396,7 +396,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Dutashvar is a middle-sized man of 47, 5' 9", with tawny skin, black hair and gray eyes. He wears an envoy's dust-colored coat and carries a case of the four academies' letters to patron courts.
+Dutashvar is a middle-sized man of 47, 5' 9", with tawny skin, black hair and gray eyes. He wears an envoy's dust-colored coat and carries a case of the four academies' letters to patron courts. He wears a bow-merchant's ring and a brass seal on a cord.
 
 # Dossier {#dossier}
 
