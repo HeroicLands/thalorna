@@ -3,7 +3,7 @@ shortcode: knrvrvskldrk
 name: {full: Knurvorv Skalfaruk, en: [Marshal Knurvorv]}
 type: being
 subType: npc
-description: "The marshal of the watch of Tvurnholm, who answers to the council for the order of the streets."
+description: "The marshal of the watch of Tvurnholm, who holds the council's office of watch-captain and answers to it for the order of the streets."
 tags: []
 data:
   icon: icon-person
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [tvurnholm]
-  affiliations: {}
+  affiliations: {rlrsftvrnhlm: {rank: 1, office: Watch-Captain}}
   gender: male
   species: humanflk
   born: "675.05"
@@ -76,13 +76,17 @@ He mistakes order for truth. He does not ask what a voice is saying before he de
 
 ## Social
 
+### Companions
+
+- [[being-hnrvnnsklmndk|Hnarvinna Skalmendik]], captain of the gate, who brings him the gate's list each night.
+
 ### Patrons
 
-- The council of Tvurnholm, to whom he answers for the order of the streets.
+- The [[affiliation-rlrsftvrnhlm|Rulers of Tvurnholm]], the council to whom he answers for the order of the streets.
 
 ### Affiliations
 
-- The watch of Tvurnholm, whose files he commands.
+- [[affiliation-rlrsftvrnhlm|Rulers of Tvurnholm]]: he holds the council's office of watch-captain and commands the watch of Tvurnholm, which the council posts and pays.
 
 ## Plot Hooks
 
