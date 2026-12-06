@@ -25,7 +25,7 @@ data:
     eye_color: grey
     hair_color: greying_brown
     skin_color: pale
-    complexion: [ink-stained]
+    complexion: []
     hair_texture: straight
     hair_style: short
     face_shape: long

@@ -26,7 +26,7 @@ data:
     complexion: [weathered, scarred]
     hair_style: braided
     face_shape: long
-    extra_features: [a heavy arm-ring of whale ivory and iron]
+    extra_features: []
   packFolder: vithgard
 ---
 

@@ -29,7 +29,7 @@ data:
     hair_texture: straight
     hair_style: long
     face_shape: long
-    nose: long
+    nose: narrow
     brow: bushy
     mouth: wide
     extra_features: []
