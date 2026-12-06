@@ -10,7 +10,6 @@ data:
   templatePriority: null
   packFolder: khazryndesert
   unique: true
-  parents: [place-roqid]
 sohl: {system: {weightBase: 40, valueBase: 0, qualityBase: 0, durabilityBase: 10}}
 ---
 
