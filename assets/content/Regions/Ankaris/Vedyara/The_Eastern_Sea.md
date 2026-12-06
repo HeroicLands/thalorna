@@ -40,13 +40,13 @@ The harbors speak a simplified trade pidgin of their own, and a captain who spea
 
 ## The Deck
 
-A ship's crew works outside the order of stations, the rank every Vedyari carries as a mark on the wrist, and this is the one settled exception in Vedyara. Nobody aboard asks to see a wrist, and the harbor does not ask either while a man is signed. A coastal city that lives by its ships lives by men its own temples will not admit, and the arrangement is old enough that the temples no longer raise it.
+A ship's crew works outside the order of stations, the rank a Vedyari carries marked on the wrist, and this is the one settled exception in Vedyara. Nobody aboard asks to see a wrist, and the harbor does not ask either while a man is signed. A coastal city that lives by its ships lives by men its own temples will not admit, and the temples leave the arrangement alone.
 
 What the deck gives, it gives only afloat. A sailor who takes his pay and stays ashore is what he was before he signed.
 
 ## Current Situation {#present}
 
-The sea is one road with one sailing window. Tantsou junks, Jenchai hulls, Vedyari coasting ships and the deep-water hulls of [[place-chandrmukha|Chendramukhva]] load, carry and sell inside the same open season, and a master who does not know a river mouth waits for a pilot while the season runs down. Crews sail outside the order of stations, and the temples of the coastal cities leave the arrangement alone.
+The sea is one road with one sailing window. Tantsou junks, Jenchai hulls, Vedyari coasting ships and the deep-water hulls of [[place-chandrmukha|Chendramukhva]] load, carry and sell inside the same open season, and a master who does not know a river mouth waits for a pilot while the season runs down. Crews sail outside the order of stations, and only for as long as they are signed.
 
 ## See Also {#see-also}
 

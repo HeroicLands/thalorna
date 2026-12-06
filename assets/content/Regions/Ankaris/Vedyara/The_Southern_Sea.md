@@ -38,7 +38,7 @@ What reaches the [[place-vylarianse|Vilérian Sea]] from Vedyara goes through Kh
 
 ## Current Situation {#present}
 
-The Vedyari houses hold the most valuable passage on the coast and none of its terms. Every cargo bound for the [[place-vylarianse|Vilérian Sea]] passes through Khelathi hands at Khelathi rates, the houses have found no way round, and a Vedyari factor at the delta learns the Empire's year, weights and valuation of a cargo or is beaten on every contract.
+Vedyari ships sail the most valuable passage on the coast and set none of its terms. The open season carries spice, gems, ivory and cotton out to the Khelathi delta, and every cargo bound on for the [[place-vylarianse|Vilérian Sea]] is valued there at Khelathi rates.
 
 ## See Also {#see-also}
 

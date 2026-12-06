@@ -86,7 +86,7 @@ The Melka that next sat, in 320 AF on the twelve-yearly cycle that put a Melka i
 
 The signatures constituted the [[affiliation-assmblycmpct|Assembly of the Compact]], which sits twice a year—in the spring at [[place-chendrapur2|Chendrapur]], in the autumn at [[place-vyalendra3|Vyalendra]]—to renew and amend the law, and the same instrument made the Merchant Collective answerable to it. Five polities hold seats: [[affiliation-chendrapur|Chendrapur]], [[affiliation-vyalendra2|Vyalendra]], [[affiliation-shikhalaya|Shikhalaya]], [[affiliation-rajeprjnpd|Rajepur Janpoda]] and [[affiliation-dnrktjnpd|Danurkot Janpoda]]. They have signed every renewal since, and they share [[lore-vdyrnbnkng|Vedyaran Banking]], the system that grew out of it. [[affiliation-suvrgrjnpd|Suvargeri]] stands outside by its own constitution, because a seat would open its gold to the Collective's factors.
 
-Chendrapur's settlement between its crown and its [Nine Houses]{.name data-type="affiliation"} has held since the same generation, and the city has kept the gem trade its own for as long. For the four centuries since, the Collective has run the weights, road-taxes and credit that every cargo in Vedyara passes through.
+Chendrapur's settlement between its crown and its [Nine Houses]{.name data-type="affiliation"} has held since the same generation, and the city has kept the gem trade its own for as long. For the four centuries since, the Collective has run the weights, road-taxes and credit of every cargo moving through the signatory polities.
 
 ## See Also {#see-also}
 
