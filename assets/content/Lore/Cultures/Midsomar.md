@@ -13,11 +13,11 @@ Midsomar is the summer-solstice festival, the brightest night of the northern ye
 
 ## What Is Done
 
-Three things make up the night, and the boy on the headland names them as a child would, in the order of what he cares about: the fire, the food and the jump.
+Three things make up the night, and a child on the headland names them in the order a child cares about: the fire, the food and the jump.
 
 - _The bonfires._ They are kindled on the promontories, so that every stead along the shore can see the next one burning.
 - _The feast._ It is shared, and the whole community takes part. Midsomar is a festival of fellowship and joy, and the long table is as much the point of the night as the flame.
-- _The leap._ The faithful leap the low flames for luck. The boy points out that the jumpers wait for the fire to burn down to them.
+- _The leap._ The faithful leap the low flames for luck, and the jumpers wait for the fire to burn down to them.
 
 ## The Festival of Light
 

@@ -30,7 +30,7 @@ The two rules make one custom in the Velanthian reckoning. The house feeds anyon
 
 ## The Sick and the Poor
 
-Most houses keep sick-beds beside the guest barn, under an infirmarian. At Zhitavesh the great house's infirmarian, [[being-grnmlvnch|Gorena Milvanich]], keeps them. The poor of a town come to the guest barn in a hard winter, and a famine year shows how many of a prince's people eat from a monastic barn. The houses keep the same welcome then: bread, porridge and an hour's work for anyone who can work, and bread for anyone who cannot.
+Most houses keep sick-beds beside the guest barn, under an infirmarian. At Zhitavesh the great house's infirmarian, [[being-grnmlvnch|Gorena Milvanich]], keeps them. The poor of a town come to the guest barn in a hard winter, and in a famine year many of a prince's people eat from a monastic barn. The houses keep the same welcome then: bread, porridge and an hour's work for anyone who can work, and bread for anyone who cannot.
 
 ## In the Towns
 

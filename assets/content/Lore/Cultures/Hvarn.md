@@ -78,7 +78,7 @@ Nine thousand people with two crossings and no store of their own are poor by an
 
 A Hvarn carries a given name and a hearth name, and the hearth name changes if he is taken into another hearth. The given names come off the roll of the dead. The hearth names are the winter house's, and a man who has been taken in answers to a name his children will not carry.
 
-There is no script and there is no cord. What the Hvarn keep, they keep by recitation. The tongue is not related to [[skill-osketlng|Osket]], which surprises everyone who has assumed it must be: the two peoples live three hundred miles apart along the same wall, do much the same work, marry across the gap occasionally, and speak languages with no demonstrable common stock. Both peoples state this without interest, and lowland scholars find it difficult to accept.
+There is no script and there is no cord. What the Hvarn keep, they keep by recitation. The tongue is not related to [[skill-osketlng|Osket]]: the two peoples live three hundred miles apart along the same wall, do much the same work, marry across the gap occasionally, and speak languages with no demonstrable common stock. Both peoples state this without interest, and lowland scholars find it difficult to accept.
 
 Hvarn words are short and heavy, and every word has a vowel. The people's own word for themselves, _hvarn_, is no exception.
 
@@ -99,11 +99,11 @@ Nothing the Hvarn keep is written, so what they hold is said aloud in the long h
 
 Success is a crossing drawn in the winter rotation and a season that ends with nothing owed: the party home, the fee at the hearth, the debts between hearths said and settled. A hearth that is owed something stands well in the long house and one that owes stands badly, and the council floor is where the difference is read. A name the roll has placed belongs to a person who was found. Failure is a party lost, a hearth that draws no road until the council allows it, and at the bottom the person put out of the winter house, whom no hearth feeds.
 
-The Hvarn value most the party, the roll, the open floor and a house kept clean enough to share. They value least the lone feat and the room of one's own. The verbs keep one form for what a man did himself and another for what he did as one of a party, and the Drover who kept the beasts on the lower stages is not held to have made the crossing at all.
+The Hvarn value most the party, the roll, the open floor and a house kept clean enough to share. They value least the lone feat and the room of one's own, and the paired verbs of the tongue are the plainest sign of it.
 
 ## The Man Admired
 
-[Hevrel of the Klemverd hearth]{.name data-type="being/npc"}, the Fort-carrier, is the man the Hvarn point to when they say what the contract is for. He is a broad man who speaks lowland Vedyari slowly and carefully, and he is the one member of the people whom the garrison's officers know by name. A stranger who reaches his hearth has his pack lifted off his shoulders before he can object, is set down between Hevrel's daughter and a sleeping dog, and is given barley and butter, and is shown the janpodas' seal in its box once he has eaten. His name comes from the roll. The first [Hevrel]{.name data-type="being/npc"} was found under the upper shelf of [[place-jnanadvar|Jnanadvar]], and Hevrel answers a question about his name with that place.
+[Hevrel of the Klemverd hearth]{.name data-type="being/npc"}, the Fort-carrier, is the man the Hvarn point to when they say what the contract is for. He is a broad man who speaks lowland Vedyari slowly and carefully. A stranger who reaches his hearth has his pack lifted off his shoulders before he can object, is set down between Hevrel's daughter and a sleeping dog, and is given barley and butter, and is shown the janpodas' seal in its box once he has eaten. His name comes from the roll. The first [Hevrel]{.name data-type="being/npc"} was found under the upper shelf of [[place-jnanadvar|Jnanadvar]], and Hevrel answers a question about his name with that place.
 
 The Hvarn admire in him the bargain the whole people lives on, carried by a man who does not dress it up. The fort contract is the single largest piece of Hvarn income, it is renewed every third year, and he is the one who sits across from the lowland factor for it. He holds the lowlanders at the edge of the village, feeds them, shows them the seal and does not invite them to stay the winter. His cost is that the people regard the traffic as a nuisance they are paid for, and the man who carries it is the one they do not quite thank. The kingdom of [[affiliation-shikhalaya|Shikhalaya]] resents the fort's supply line and the Hvarn decline to discuss it, and both of those fall on the same broad shoulders.
 
@@ -111,7 +111,7 @@ The Hvarn admire in him the bargain the whole people lives on, carried by a man 
 
 [Rhevzhen of the Shulner hearth]{.name data-type="being/npc"}, a Reach-guide of [[place-shankhadvr|Shankhadvar]], is the woman the long house names for the refusal the contract depends on. In a week the storm-reader had closed, the commander of the fort pressed her for a crossing, and she declined. On the first clear day she took the fort's supplies up on her own rope. The worst crossing on the wall has a record of no party lost, and her hearth keeps it without explaining it.
 
-Her admiration is not a lesser form of Hevrel's. He holds the people's bargain with the lowland, and she holds the line the bargain stands behind: a garrison fed on Hvarn pack-trains is fed by people who will say no to its commander. Her cost is kinship. Her hearth is small and related by marriage to half the garrison, so every refusal is made to relatives, and a commander refused once stops asking and stops granting the small favors that kin extend. A Reach-guide answers to the council for whoever does not come back, and the weight of the office is the weight she carries.
+Hevrel holds the people's bargain with the lowland, and she holds the line the bargain stands behind: a garrison fed on Hvarn pack-trains is fed by people who will say no to its commander. Her cost is kinship. Her hearth is small and related by marriage to half the garrison, so every refusal is made to relatives, and a commander refused once stops asking and stops granting the small favors that kin extend. A Reach-guide answers to the council for whoever does not come back, and the weight of the office is the weight she carries.
 
 ## What the Winter House Keeps
 
@@ -119,35 +119,35 @@ A Hvarn can point to the things that hold the people together. **The roll** is t
 
 ## The Day Kept
 
-On an ordinary day the Hvarn religion is work done in the right order, and its names are not shared with strangers. The people keep austere traditions and say what they do and not what it is for. In the closed months the day belongs to the long house: rope greased, pack-saddles mended, the pot stirred by someone arguing with three people at once, children asleep in heaps of hides. In the open months a party leaves on the storm-reader's word, and a refusal ends a day's travel whatever the fee. At the summit shrines of Jnanadvar and Shankhadvar a party takes the road-rite of [[affiliation-passshrineushtakas|the Pass-Shrine ushtakas]], the one lowland practice the guide-peoples respect, because they have watched it work in weather they know better than anyone. A child asked its name answers with a place.
+On an ordinary day the Hvarn religion is work done in the right order, and its names are not shared with strangers. The people keep austere traditions and say what they do and not what it is for. In the closed months the day belongs to the long house: rope greased, pack-saddles mended, the pot stirred by someone arguing with three people at once, children asleep in heaps of hides. In the open months a party leaves on the storm-reader's word, and a refusal ends a day's travel whatever the fee. At the summit shrines of Jnanadvar and Shankhadvar a party takes the road-rite of [[affiliation-passshrineushtakas|the Pass-Shrine ushtakas]], the one lowland practice the guide-peoples respect, because they have watched it work in weather they know better than anyone.
 
 ## The Round of the Year
 
 The Hvarn have no feast that is not a piece of business. The year is told by where the hearths are.
 
 - **The coming-down** falls with the first hard frost, when the hearths leave the high pastures for the long house and are counted in. It is for knowing who is under the roof and who is not.
-- **The rotation** falls in the weeks after midwinter. The hearth-heads take the middle of the long house and say aloud who walks which crossing and what each hearth still owes another. It is for making the year's road from nothing.
+- **The rotation** falls in the weeks after midwinter, when the hearth-heads assign the crossings and say the debts. It is for making the year's road from nothing.
 - **The recitation** is the Bone-bringer's yearly telling of the roll at the winter council. It is for renewing the map of the ground and the names of those who are on it.
 - **The renewal** is the fort contract, every third year, at the edge of the village. A lowland factor is fed, shown the seal in its box, and not asked to stay. It is for tying the lowland to the people's winter without letting the lowland in.
 - **The thaw** ends the closed months and sends the hearths up again, with the year's debts said and the crossings assigned.
 
 ## Favor and the Unhoused
 
-Reward is a road, a place at a fire, and the standing the two give. A hearth that drew the conch-door two years running is owed something by the others. A Roadwalker learning the weather under another's charge is owed his place at a fire and nothing more. A Drover becomes a Roadwalker, a Roadwalker a Reach-guide entrusted with a crossing alone, and a Reach-guide may become the head of a winter hearth, who sits on the council and speaks for those who eat at his fire.
+Reward is a road, a place at a fire, and the standing the two give. A hearth that drew the conch-door two years running is owed something by the others. A Drover becomes a Roadwalker, a Roadwalker a Reach-guide entrusted with a crossing alone, and a Reach-guide may become the head of a winter hearth, who sits on the council and speaks for those who eat at his fire.
 
-Penalty runs from the council floor to the door. A fault carried down off the pastures is settled in front of everyone with an interest in it. A hearth that lost a party is given no road until the council says so, and the council wants work, a witness or the body back. A Reach-guide answers to the council for whoever does not come back. At the bottom is the **Unhoused**, put out of the winter house for a fault the council has named, and fed by nobody.
+Penalty runs from the council floor to the door. A hearth that lost a party is given no road until the council says so, and the council wants work, a witness or the body back. At the bottom is the **Unhoused**, put out of the winter house for a fault the council has named, and fed by nobody.
 
 ## The Hearth and the Summit
 
 The Hvarn have one authority above the hearth, and it holds no power. The winter council of hearth-heads sits in the middle of the long house and does the whole of the people's public business: the crossings, the debts, the fault of whoever lost a party, the terms on which the fort is fed. Civil and religious authority are not two bodies here. The council settles what the hearths owe one another, and the Pass-Shrine ushtakas at the summits keep the rite and the register of the road, and neither reaches into the other's work.
 
-The Winter-speaker presides over the council and holds the order of speaking and no authority when it rises. The Turn-keeper keeps the rotation and the debts it leaves. The Bone-bringer keeps the roll. Cases are heard on the floor by the council in front of the parties and their kin, and records are held by recitation. The Fort-carrier negotiates the single account the Hvarn keep with the janpodas, and the fee of a season comes to the hearth that earned it. The council cannot compel, and it has never needed to, because nobody who ignored it would be given a road. The Storm-reader's refusal ends a day's travel and is not argued with, and where the council and the weather disagree, the weather is the Storm-reader's.
+The Winter-speaker presides over the council and holds the order of speaking and no authority when it rises. The Turn-keeper keeps the rotation and the debts it leaves. The Bone-bringer keeps the roll. Cases are heard on the floor by the council in front of the parties and their kin, and records are held by recitation. The Fort-carrier negotiates the single account the Hvarn keep with the janpodas, and the fee of a season comes to the hearth that earned it. The Storm-reader's refusal ends a day's travel and is not argued with, and where the council and the weather disagree, the weather is the Storm-reader's.
 
 ## What the Roll Asks of an Ordinary Day
 
 The Hvarn do not say where the dead go. They say where the dead were found. The belief that settles an ordinary day is that a person is a place: the ground that took him is named, kept and recited, and the person is not finished with until it is.
 
-So the dead are fetched. A body in the eastern gorges is brought up wherever recovery is possible at all, and the place it lay is recorded before anything else is done. A hearth that can bring its dead up is a hearth that can draw a road again. A child is named for someone in the roll and carries the duty to know where that person was found. A guide choosing a stage goes by the roll. The winter store pays for recovery parties before it pays for anything that can wait, and a rope kept greased in the closed months is the ordinary shape of the belief. Debts are said aloud before the house, because an unspoken debt is an unplaced body of another kind.
+So the dead are fetched. A body in the eastern gorges is brought up wherever recovery is possible at all, and the place it lay is recorded before anything else is done. A hearth that can bring its dead up is a hearth that can draw a road again. A guide choosing a stage goes by the roll. The winter store pays for recovery parties before it pays for anything that can wait, and a rope kept greased in the closed months is the ordinary shape of the belief. Debts are said aloud before the house, because an unspoken debt is an unplaced body of another kind.
 
 ## Reaching the Dead
 
@@ -185,7 +185,7 @@ Membership is blood or the winter's decision. Hearth-kin are of a hearth's blood
 
 ## What the Council Names
 
-Every real culture has a blind spot its own thoughtful members argue about, and the Hvarn's is the roll. The same recitation that maps the ground names the hearth that lost each person, and a hearth that lost a party is given no road until it brings back work, a witness or the body. The council has no power and is obeyed in everything, so the sentence falls without anyone having passed it. Thoughtful Hvarn dispute whether the roll warns the living or accuses them.
+The Hvarn's blind spot is the roll. The same recitation that maps the ground names the hearth that lost each person, and a hearth that lost a party is given no road until it brings back work, a witness or the body. The council has no power and is obeyed in everything, so the sentence falls without anyone having passed it. Thoughtful Hvarn dispute whether the roll warns the living or accuses them.
 
 The sin is the Unhoused. A person put out of the winter house for a fault the council has named is fed by nobody, and the closed months are not a season in which a person who is fed by nobody lives. The council cannot compel anything, so the sentence is carried out by every hearth declining to feed him, and no one hearth-head has to say it. The mercy the Hvarn grant in every other matter, the place at the fire for the stranger and the widow, is not extended to the person the house has named. It is rarely done, and the council has no form for undoing it.
 

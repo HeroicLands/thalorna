@@ -7,13 +7,11 @@ description: "Cartography of religious tradition across Thalorna, showing panthe
 data: {packFolder: pantheons}
 ---
 
-This note maps which pantheons are worshipped in which regions of [[place-worldthlrn|Thalorna]].
-
-One item of interest is that many of the gods called the god/goddess of dreams are possibly the same deity, [[lore-goddreams|the God of Dreams]].
+The pantheons of [[place-worldthlrn|Thalorna]] are listed here with the regions that worship them. Many of the gods called the god or goddess of dreams may be one deity, [[lore-goddreams|the God of Dreams]].
 
 ## [[affiliation-arldnpnthn|Aureldian Pantheon]]
 
-The [[affiliation-arldnpnthn|Aureldian Pantheon]] is the dominant pantheon of western [[place-ankrscntnnt|Ankaris Continent]] and [[place-midhalnrgn|Midhalión]]. Originally supported through its twelve distinct faiths as state religions of the [[affiliation-vylarinmpr|Vilérian Empire]], it spread throughout the empire's territories and persists even where imperial control has faded.
+The [[affiliation-arldnpnthn|Aureldian Pantheon]] is the dominant pantheon of western [[place-ankrscntnnt|Ankaris Continent]] and [[place-midhalnrgn|Midhalión]]. Its twelve distinct faiths are the state religions of the [[affiliation-vylarinmpr|Vilérian Empire]], and they are kept across the empire's territories and beyond them, where imperial control has faded.
 
 **Primary regions:**
 
@@ -26,8 +24,8 @@ The [[affiliation-arldnpnthn|Aureldian Pantheon]] is the dominant pantheon of we
 [[place-provenzrgn|Provénzia]]
 : strong institutional presence, integrated with artistic life
 
-[[place-elavendre|Elavendre]]
-: practiced alongside the older Áelendan tradition of [[affiliation-theoldway|the Old Way]] and its fae/nature traditions
+[[place-elavendre|Élavendre]]
+: practiced alongside the older Áelendan tradition of [[affiliation-theoldway|the Old Way]] and its fae and nature traditions
 
 [[place-eilwith|Eilwìth]]
 : dominant in southern kingdoms
@@ -68,7 +66,7 @@ Northern [[place-vrystwald|Vristwald]]
 
 ## [[affiliation-ashanpnthn|Ashaian Pantheon]]
 
-The [[affiliation-ashanpnthn|Ashaian Pantheon]] is an eastern pantheon centered on cosmic balance, fire, and light. Predates Vilérian influence in the eastern lands.
+The [[affiliation-ashanpnthn|Ashaian Pantheon]] is an eastern pantheon centered on cosmic balance, fire and light, and it predates Vilérian influence in the eastern lands.
 
 **Primary regions:**
 
@@ -97,7 +95,7 @@ The [[affiliation-khelathpnthn|Khelathi Pantheon]] is the ancient faith of the g
 
 ## [[affiliation-tengwouronglei|Tengwou Rong Lei]]
 
-[[affiliation-tengwouronglei|Tengwou Rong Lei]], the **Celestial Order** ("The Celestial Court of Ten Thousand Spirits")—a vast celestial bureaucracy mirroring the imperial government of the east.
+[[affiliation-tengwouronglei|Tengwou Rong Lei]], the **Celestial Order** ("The Celestial Court of Ten Thousand Spirits"), is a vast celestial bureaucracy mirroring the imperial government of the east.
 
 **Primary region:**
 
@@ -132,7 +130,7 @@ The [[affiliation-vrnkpnthn|Varnuka Pantheon]] is a complex spiritual system cen
 
 ## [[affiliation-firstgods|The First Gods]]
 
-[[affiliation-firstgods|The First Gods]] are the ancestral pantheon of the [[lore-aelendnppl|Áelendan]] and, through them, of the broader [[lore-pelwarpepl|Pelwar People]] line. Two primordial Powers—the [[affiliation-firstgods#the-bright|Bright]] and the [[affiliation-firstgods#the-dark|Dark]]—locked in eternal contention, together with [[lore-thekindred|their Kindred]]: the animal, place, and water spirits who serve them. Honored through [[affiliation-theoldway|the Old Way]], a shamanic tradition in which the Two Powers are not petitioned and the Kindred are not worshipped but rather **venerated, appeased, or warded against** according to their character; the Áelendan hold the Old Way to be older than the settled pantheons and the source from which all other gods descend.
+[[affiliation-firstgods|The First Gods]] are the ancestral pantheon of the [[lore-aelendnppl|Áelendan]] and, through them, of the broader [[lore-pelwarpepl|Pelwar People]] line. They are two primordial Powers, the [[affiliation-firstgods#the-bright|Bright]] and the [[affiliation-firstgods#the-dark|Dark]], locked in eternal contention, with [[lore-thekindred|their Kindred]], the animal, place and water spirits who serve them. They are honored through [[affiliation-theoldway|the Old Way]], a shamanic tradition in which nobody petitions the Two Powers and the Kindred are **venerated, appeased or warded against** according to their character, never worshipped. The Áelendan hold the Old Way to be older than the settled pantheons and the source from which all other gods descend.
 
 **Primary regions:**
 
@@ -142,12 +140,12 @@ The [[affiliation-vrnkpnthn|Varnuka Pantheon]] is a complex spiritual system cen
 **Secondary influence:**
 
 [[place-elavendre|Élavendre]]
-: preserved in noble houses that claim Áelendan ancestry and in the older fae/nature traditions that inflect local Aureldian practice
+: preserved in noble houses that claim Áelendan ancestry and in the older fae and nature traditions that inflect local Aureldian practice
 
-## Xera
+## Zerathia
 
 [[place-xerathia|Zerathia]] south of [[place-okharisrgn|Okharis Region]]
-: The [[place-cntrlrnfrsts|Central Rainforests]] and [[place-sthrnsvnhs|Southern Savannahs]] of Zerathia are home to diverse spiritual traditions that have not been systematically documented by Ankarian scholars. What is known suggests considerable variety: structured priesthoods and named spirit-courts in the more settled rainforest communities, ancestor veneration and landscape-tied spirit relationships among the pastoral peoples of the south. These traditions do not map neatly onto the pantheon model familiar to western Ankaris, and any attempt to impose such a framework would likely obscure more than it reveals.
+: The [[place-cntrlrnfrsts|Central Rainforests]] and [[place-sthrnsvnhs|Southern Savannahs]] of Zerathia are home to diverse spiritual traditions that have not been systematically documented by Ankarian scholars. What is known shows considerable variety: structured priesthoods and named spirit-courts in the more settled rainforest communities, and ancestor veneration and landscape-tied spirit relationships among the pastoral peoples of the south. These traditions do not map onto the pantheon model familiar to western Ankaris.
 
 ## [[affiliation-nkaruthar|Nkaru'thar]]
 

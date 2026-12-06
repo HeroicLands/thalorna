@@ -34,7 +34,7 @@ At the [Holding of the Sun]{.name data-type="lore/gathering"}, when the sunrise 
 
 If the Morning Star wins, the Sun pays: a year of rain in the winter, fish in the kelp and acorns in the valleys, and the Sun comes back north along the mountains. If the Sun wins, he takes his winnings in the year that follows, a life at a time, from whoever he chooses.
 
-The priests at the pole are not idle spectators. They sing to steady the Morning Star's hands, and their songs are counted as stakes on his side. A priest who knows the game well can tell from the first morning's sunrise how it is going, and from the third whether the towns should lay up acorns. The Sky Elder announces the result at dawn on the fourth morning, and the chiefs of the coast go home with it. A year the Sun has won is a year in which no town launches a canoe in doubtful weather, and the chiefs give more feasts than usual, to keep the town's count square in case the Sun comes to collect.
+The priests at the pole take part in the game. They sing to steady the Morning Star's hands, and their songs are counted as stakes on his side. A priest who knows the game well can tell from the first morning's sunrise how it is going, and from the third whether the towns should lay up acorns. The Sky Elder announces the result at dawn on the fourth morning, and the chiefs of the coast go home with it. A year the Sun has won is a year in which no town launches a canoe in doubtful weather, and the chiefs give more feasts than usual, to keep the town's count square in case the Sun comes to collect.
 
 ## The Guardian
 

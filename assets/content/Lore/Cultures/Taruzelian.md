@@ -75,7 +75,7 @@ The ladder is the house's. A child of the guild families is schooled in rhetoric
 
 ## Three Taruzels
 
-The guild elite live in palatial urban estates, patronize the arts, and school their children in rhetoric, mathematics and mercantile law. They are cultivated, cosmopolitan, and entirely clear-eyed about what their money is for.
+The guild elite live in palatial urban estates and patronize the arts. They are cultivated, cosmopolitan, and entirely clear-eyed about what their money is for.
 
 The middle—independent merchants, skilled craftspeople and ship captains—is large and is the actual economic backbone. A Taruzelian captain owning his own hull is the characteristic figure of the region: proud, indebted, competent, and one bad season from working for a house.
 
@@ -101,9 +101,9 @@ So the coast is scrupulous about debt in a way that surprises people who expect 
 
 ## Justice as a Merchant Means It
 
-The Taruzelian word for justice is _kurrim_, the return of what is owed, justice as a merchant means it. **Good is the bargain struck and held (_qatush_), the price named fairly (_pashinu_) and the debt (_fusanush_) settled when it falls due; evil is the bargain not honored, which the coast calls theft, and the promise that was never meant.** The two are not the same offense. A hard-driven bargain is a bargain, and a deal broken after the clasp is a crime against everyone who lends on a name. The broadsheet of the war is the plain case: the men who printed it spoke of freedom, and Taruzel is free of the empire's taxes, _therkoi_ (governors) and conscription, but what the people who fought heard in the same word was a promise nobody had made.
+The Taruzelian word for justice is _kurrim_, the return of what is owed, justice as a merchant means it. **Good is the bargain struck and held (_qatush_), the price named fairly (_pashinu_) and the debt (_fusanush_) settled when it falls due; evil is the bargain not honored, which the coast calls theft, and the promise that was never meant.** A deal broken after the clasp is a crime against everyone who lends on a name. The broadsheet of the war is the plain case: the men who printed it spoke of freedom, and Taruzel is free of the empire's taxes, _therkoi_ (governors) and conscription, but what the people who fought heard in the same word was a promise nobody had made.
 
-Success is a name that lenders will stand behind (_mardu_, credit, the worth of a man's name in the market). The marks run in order: a hull of one's own, a partnership (_balinu_), a seat on the council of one's city, a house that other houses marry into, a surety (_rumukum_) whom other men ask to stand for them. Failure is not poverty. It is to be unfinanceable: the merchant who defaulted and has lost his credit from Shamular to Helionis, the captain refused every harbor, the house whose debts are called in all at once. A broke man with a clean name can borrow. A rich man with a bad one cannot.
+Success is a name that lenders will stand behind (_mardu_, credit, the worth of a man's name in the market). The marks run in order: a hull of one's own, a partnership (_balinu_), a seat on the council of one's city, a house that other houses marry into, a surety (_rumukum_) whom other men ask to stand for them. Failure is not poverty. It is to be unfinanceable: the merchant who defaulted, the captain refused every harbor, the house whose debts are called in all at once. A broke man with a clean name can borrow. A rich man with a bad one cannot.
 
 A Taruzelian values the name, the fair price, patience with a debtor and the display of credit. He values least the improviser with no one to stand for him, the sharpness that survives into the settlement, and loyalty to the Confederation as a thing in itself.
 
@@ -117,7 +117,7 @@ The coast admires in him its characteristic figure, the captain who owns his hul
 
 [[being-yshdyjkdn|Yushuduya Jakuduni]] is the Kubasum, the Counter, of the Vezakuni, and the woman who kept Taruzel's paper good. When the war began, the clearing accounts that carried every merchant's scrip were frozen within weeks, and the harbor cities faced commercial collapse before the first engagement. She was a banker of Taruzelian lineage who had spent twenty years in the empire's moneylenders' college before the secession, and she became the founding Kubasum. Out of nothing she built the Merazuni, the Company of the Ledger, which takes bullion, issues master scrip against it and clears for the moneylender houses of the Confederation. She has held the office for twelve years.
 
-Her admiration is not a lesser form of the man's. Zabuzum keeps a hull afloat on his own name, and Yushuduya keeps the name of the whole coast good enough that a stranger will take its paper. Her cost is the border. The Merazuni's scrip is honored at no Vilérian house, its reserves are small beside the empire's, and the Helionite houses that profit from converting between the two are tolerated for as long as no agreement is possible.
+Zabuzum keeps a hull afloat on his own name, and Yushuduya keeps the name of the whole coast good enough that a stranger will take its paper. Her cost is the border. The Merazuni's scrip is honored at no Vilérian house, its reserves are small beside the empire's, and the Helionite houses that profit from converting between the two are tolerated for as long as no agreement is possible.
 
 ## What the Coast Keeps
 
@@ -145,7 +145,7 @@ Each is for something concrete. The Review keeps the war that founded the Confed
 
 Authority is layered, and the guilds hold most of it. The city is governed by a Council whose First holds the seal, and the offices under him keep the charters, the customs and the port. The Grand Council at Besikar gives each city an equal voice on paper and counts the votes by property in practice, and the Arch-Consul rotates among the cities and is mostly ceremonial. The guilds hold the weight: the Compact lends, the [[affiliation-corsairleg|Corsair League]] sails and the [[affiliation-mrchntryvl|Merchantry of the Veil]] trades in luxuries and information. Beneath the three, the Vezakuni charters the trades, registers masters, examines apprentices and judges disputes between them, and the Confederation backs its rulings.
 
-The temple is the fourth, and it lives in partnership with the guilds. Temples are endowed by houses and the endowments are publicized. The [[affiliation-ordoarcanis|Thordimalon]] (the Arcane Order) is restricted, because the guilds regard it as a possible instrument of Vilérian influence. Where the answers conflict, the seal decides. A contract under the Compact's seal binds as tightly as any court order, the Vezakuni judges the disputes between trades, and the Grand Council, nominally the highest authority, follows the guilds. The Merazuni is the Confederation's treasury and mint, clearing its scrip and striking its coin; the Compact is its creditor, and a confederation in debt does what its creditor prefers.
+The temple is the fourth, and it lives in partnership with the guilds through the houses' endowments. The [[affiliation-ordoarcanis|Thordimalon]] (the Arcane Order) is restricted, because the guilds regard it as a possible instrument of Vilérian influence. Where the answers conflict, the seal decides. A contract under the Compact's seal binds as tightly as any court order, the Vezakuni judges the disputes between trades, and the Grand Council, nominally the highest authority, follows the guilds. The Merazuni is the Confederation's treasury and mint, clearing its scrip and striking its coin; the Compact is its creditor.
 
 ## What the Name Earns and Costs
 
@@ -157,7 +157,7 @@ Penalty climbs the other way. A broken bargain costs the name, and the lenders' 
 
 The Taruzelian faith is light on doctrine and carries two teachings about the dead side by side. The Aureldian temple teaches that [[lore-selmorosdty|Sélmoros]] judges and claims the soul, and the priesthood of Sélmoros buries the dead, keeps the records of the dead and counsels the dying. The Ashaian temple teaches that the soul crosses the [Mozhelurbek]{.name data-type="place/structure"}, the Bridge of the Dead, wide for the righteous and a razor's edge for the wicked. The [Festival of the Departed]{.name data-type="lore/gathering"} has families speak their dead aloud around a fire. A Taruzelian takes whichever his house patronizes, and many houses patronize both.
 
-What the belief changes on an ordinary day is the ledger. A Taruzelian reserves loyalty for institutions that have outlasted him, and the house is the one institution he hopes will outlast him, so he leaves it solvent: a debt he dies owing is a debt the house inherits, and a house is judged by its payments. The temples are endowed by houses and the endowments are publicized, so the endowment is both the offering and the credit. He does not expect the Confederation to remember him. He expects his name, and the house's, to be read where credit is read.
+What the belief changes on an ordinary day is the ledger. A Taruzelian reserves loyalty for institutions that have outlasted him, and the house is the one institution he hopes will outlast him, so he leaves it solvent: a debt he dies owing is a debt the house inherits, and a house is judged by its payments. A house's publicized endowment is both the offering and the credit. He does not expect the Confederation to remember him. He expects his name, and the house's, to be read where credit is read.
 
 ## Reaching the Dead
 
@@ -167,19 +167,19 @@ The living reach the dead through the temple the house patronizes and the rite i
 
 A Taruzelian owes the house first—his family and his firm in one breath, because they are one thing—then his partners, then his crew, then the city whose harbor he uses.
 
-He owes his creditors payment and his debtors patience, and by the coast's reckoning the second is the harder discipline and the more profitable one. He does not put the Confederation high on the list: it is twelve years old, it is run by people he can name, and a Taruzelian reserves loyalty for institutions that have outlasted him.
+He owes his creditors payment and his debtors patience, and by the coast's reckoning the second is the harder discipline and the more profitable one. He does not put the Confederation high on the list: it is twelve years old, and it is run by people he can name.
 
 In return the house owes its members a name that lenders will read and a place in the firm. The partner owes a share of the venture and is owed the same. The crew is owed wages and a captain who keeps his hull. The guild owes its masters a charter and its seal. The surety owes the debt he stood for. The city owes a freeman the register, the market and the court. The Confederation owes the veterans of the Shoals the land, the guild membership, the pensions and the voice they were promised, and has not paid.
 
 ## The Weak
 
-Care is the house's first. A family and a firm are one body, so the house carries its own, and its honor (_ilammu_, the worth of a house to be spent) is the reason. Beyond the house the guilds are creditors and not charities, and the temples live on endowments. The harbor districts, the fishing villages and the hill tribes have the least: the dock workers and fishermen who won the war were promised land, guild membership, pensions and a voice, and received a discharge and a small purse of silver. The Free Captains, the [[affiliation-unchained|Unchained]] and the [[affiliation-shoalsbrthd|Shoals Brotherhood]] keep loose networks of mutual aid among the dispossessed. A Taruzelian owes his debtor patience, which the coast reckons the harder discipline and the more profitable one.
+Care is the house's first. A family and a firm are one body, so the house carries its own, and its honor (_ilammu_, the worth of a house to be spent) is the reason. Beyond the house the guilds are creditors and not charities, and the temples live on endowments. The harbor districts, the fishing villages and the hill tribes have the least: the dock workers and fishermen who won the war were promised land, guild membership, pensions and a voice, and received a discharge and a small purse of silver. The Free Captains, the [[affiliation-unchained|Unchained]] and the [[affiliation-shoalsbrthd|Shoals Brotherhood]] keep loose networks of mutual aid among the dispossessed.
 
-The limit is the name. A person with no house, no guild and no one to stand surety (_rumukum_) has nothing a lender will read. The veteran bought off with a minor post and a small pension is the case the notes keep returning to.
+The limit is the name. A person with no house, no guild and no one to stand surety (_rumukum_) has nothing a lender will read. The veteran bought off with a minor post and a small pension is the commonest case.
 
 ## Those Who Cannot Work
 
-A house carries its injured and its old as long as its name can afford it, and the old stand as elders (_kalurum_) in its counsels. The limit shows in the harbor districts. The veterans of the Shoals are growing old in tenements, and the Compact and the other great guilds regard them as a nuisance. A debtor in a bad year is owed patience.
+A house carries its injured and its old as long as its name can afford it, and the old stand as elders (_kalurum_) in its counsels. The limit shows in the harbor districts. The veterans of the Shoals are growing old in tenements, and the Compact and the other great guilds regard them as a nuisance.
 
 ## Shelter, Teaching and Defense
 
@@ -198,7 +198,7 @@ The coast is literate where it pays to be, and its oldest works are written roll
 
 ## What the Broadsheet Promised
 
-Every real culture has a blind spot its own thoughtful members argue about, and the Taruzelians' is the promise made to people who were not at the table. A people who hold that a bargain not honored is theft raised a broken chain and a rising sun in a broadsheet and spoke to the dock workers, the fishermen and the hill tribes in the words of freedom. The merchant princes had not lied exactly. They had meant their own freedom: to trade without an emperor's interference, to set their own tariffs. The common people heard something different in the same word. Thoughtful Taruzelians dispute whether a promise made in a broadsheet to the people of Taruzel is a bargain at all, and if it is not, what a people who live by the bargain owed the ones who fought.
+The Taruzelians' blind spot is the promise made to people who were not at the table. A people who hold that a bargain not honored is theft raised a broken chain and a rising sun in a broadsheet and spoke to the dock workers, the fishermen and the hill tribes in the words of freedom. The merchant princes had not lied exactly. They had meant their own freedom: to trade without an emperor's interference, to set their own tariffs. The common people heard something different in the same word. Thoughtful Taruzelians dispute whether a promise made in a broadsheet to the people of Taruzel is a bargain at all, and if it is not, what a people who live by the bargain owed the ones who fought.
 
 The sin is the betrayal that followed. Within two years of independence the Confederation was an oligarchy in all but name, and the men who had financed the war wrote its charter. The Compact called in its debts, the Corsair League was turned from a brotherhood of veterans into a shipping cartel, and the veterans were accused of debts they did not owe and crimes they did not commit, bought off with small posts, tried in guild-friendly courts or declared outlaws. The hill tribes, who had sent their warriors to die for the port cities, received nothing and were worse off than before. The veterans keep the broadsheet on the wall of the hall and read it as a promise the guilds made and did not keep. The coast treats the settlement of a debt as the basis of the trade, and the debt of the Shoals is unsettled.
 

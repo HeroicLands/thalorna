@@ -82,7 +82,7 @@ On the frontier the prince's riders do not stand the watch themselves. A _tverad
 
 ## The Hosts
 
-Along the eastern and southeastern steppe margin live the Hosts: farmer-warriors who keep horses and sow grain and have taken from the steppe as much of its way of life as suits them. A Host is led by a _polvod_, called an ataman in the common speech of these pages, and the office passes in the founding line. A Host takes its name from its first _polvod_ or its river, and it keeps its own law, its own muster and its own battle-shrine, a portable altar carried to the gathering ground.
+Along the eastern and southeastern steppe margin live the Hosts: farmer-warriors who keep horses and sow grain and have taken from the steppe as much of its way of life as suits them. A Host is led by a _polvod_, called an ataman in common speech, and the office passes in the founding line. A Host takes its name from its first _polvod_ or its river, and it keeps its own law, its own muster and its own battle-shrine, a portable altar carried to the gathering ground.
 
 A Host wants three things: to be left alone, to be paid, and to be free to take what the frontier offers. It serves a river-prince for silver and grain, and its _polvod_ can walk away. The princes know it, and it is the fear they live with. A Host that changes sides takes the riders who hold the frontier and the toll roads that feed the princes' mints, and no levy of the heartland can hold the grass without it. A prince pays well, feasts the _polvod_ in his hall and marries into the Host's founding line where he can, because the alternative is to find out what the Host would cost on the other side.
 

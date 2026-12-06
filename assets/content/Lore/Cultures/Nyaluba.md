@@ -123,7 +123,7 @@ The Nyáluba admire in him what their whole tradition rests on: that he remember
 
 [[being-lusheyaklm|Lusheya nu Kolembozi]], senior spirit-speaker of the Kolembozi, is the Nyáluba's admired woman. She walked into an Old Heto at her initiation and walked out speaking [The Stone Tongue]{.name data-type="skill/language"}, the speech the Ngonzi elders say belonged to the stone-builders and no living Nyáluban understands. The griots have entered the report in the record of the Lubemo, and the Ngonzi have confirmed it. She says nothing of what the tongue is for.
 
-The Nyáluba admire in her the same restraint the griots show with words, turned to the spirits: she stood at the border of the world the clans share with the dead, and she came back without claiming what she brought. Her admiration is not a lesser form of Bonzimbe's. He keeps what has been given, and she goes where the giving is hard. [[being-nzoburwz|Nzobu Ruwozi]], the sixth woman to bear the title Nyoli Ruwozi, convenes the Lubemo and holds the higher rank; Lusheya holds the harder office. Her cost is that she cannot say what she knows: the Ngonzi hold one answer on whose dead the builders were and the baobab griots another, and the record holds only that the two differ.
+The Nyáluba admire in her the same restraint the griots show with words, turned to the spirits: she stood at the border of the world the clans share with the dead, and she came back without claiming what she brought. Bonzimbe keeps what has been given, and she goes where the giving is hard. [[being-nzoburwz|Nzobu Ruwozi]], the sixth woman to bear the title Nyoli Ruwozi, convenes the Lubemo and holds the higher rank; Lusheya holds the harder office. Her cost is that she cannot say what she knows: the Ngonzi hold one answer on whose dead the builders were and the baobab griots another, and the record holds only that the two differ.
 
 ## What the Five Keep
 
@@ -162,9 +162,7 @@ Penalty is the same account run the other way, and it is specific and attributab
 
 Wealth is cattle among the Ruwozi, gold among the Ngonzi, trade among the Sengala, grain among the Lobwezi and the river among the Kolembozi, and each clan quietly believes its own kind is the real kind.
 
-Decision is by consensus, and consensus here is a technique with rules. A council does not vote: it talks until the objections stop, in an order fixed by custom, with the senior speaker last. The Ruwozi paramount and the Lobwezi griot therefore hold the same instrument—the right to speak into a silence everyone else has already filled—and the slowness foreigners take for indecision is the most sophisticated thing in Nyáluban public life.
-
-Feuds between clans are forsworn. Feuds within a clan are not, and elders settle them in cattle.
+Decision is by consensus, and consensus here is a technique with rules. A council does not vote: it talks until the objections stop, in an order fixed by custom, with the senior speaker last. The Ruwozi paramount and the Lobwezi griot therefore hold the same instrument—the right to speak into a silence everyone else has already filled—and the slowness foreigners take for indecision is the most practiced skill in Nyáluban public life.
 
 ## Where Civil and Spiritual Authority Meet
 
@@ -174,7 +172,7 @@ No priesthood and no throne stands above the clans. Religious function is spread
 
 The Nyáluba carry messages by drum-language, a tonal encoding of the tongue relayed through stations across all five territories, and a message crosses the whole confederation in about two days. The Great Lubemo meets once in four years; the paramounts are in near-continuous consultation.
 
-Defense, disaster, deaths in senior lineages, ceremonial timing, market prices and herd movements all travel by drum. Northern peoples who depend on relay riders would find the speed startling if they knew of it, and the Sengala have been carefully unforthcoming with their rainforest neighbors about how the drums actually work.
+Defense, disaster, deaths in senior lineages, ceremonial timing, market prices and herd movements all travel by drum. The drums outrun any relay rider of the northern kingdoms, and the Sengala have been carefully unforthcoming with their rainforest neighbors about how the drums actually work.
 
 ## What the Brightness Asks of an Ordinary Day
 
@@ -182,7 +180,7 @@ The Nyáluba recognize no supreme god and would not accept that [[lore-shorinyad
 
 The Lobwezi and Ngonzi griots tell how the Brightness came differently, and neither telling is ruled true. In the first it was a root, patient and under everything, and each guide is a piece of it that took the shape of the ground it fell on. In the second it was a flight across the sky from the east, the guides are the sparks it shed over the highlands, and it returns at the end of all things by the road it left. Neither clan has ever brought the difference to the Great Lubemo.
 
-That is why an ordinary day looks as it does. A person speaks carefully, because what is said before a griot is entered. A host asks a stranger's name, his father's and where he slept, and repeats all three back, because a name once entered cannot be taken back. A man does not marry a person of his own totem, and a hunter does not return full-handed without the offering. The great fund of a lineage is its memory, and a death in a senior lineage travels by drum before the lineage has finished mourning.
+Memory sets the shape of an ordinary day. A person speaks carefully, because what is said before a griot is entered. A host asks a stranger's name, his father's and where he slept, and repeats all three back, because a name once entered cannot be taken back. A man does not marry a person of his own totem, and a hunter does not return full-handed without the offering. The great fund of a lineage is its memory, and a death in a senior lineage travels by drum before the lineage has finished mourning.
 
 ## Reaching the Dead
 
@@ -220,7 +218,7 @@ The household is the unit, and membership runs through the totem. Two of the sam
 
 ## What the Pact Leaves Outside
 
-Every real culture has a blind spot its own thoughtful members argue about, and the Nyáluban one is the edge of the five. The Pact binds five clans to each other and shares the pastures, the rivers and the rains among them, and it says nothing about anyone outside. The dry-country tribes west of the Ruwozi are not part of it and do not think themselves Nyáluban. Relations with them are mixed, with trade and intermarriage in some places and sustained low raiding in others, and the Ruwozi paramounts keep personal relations with their chieftains and no policy.
+The Nyáluban blind spot is the edge of the five. The Pact binds five clans to each other and shares the pastures, the rivers and the rains among them, and it says nothing about anyone outside. The dry-country tribes west of the Ruwozi are not part of it and do not think themselves Nyáluban. Relations with them are mixed, with trade and intermarriage in some places and sustained low raiding in others, and the Ruwozi paramounts keep personal relations with their chieftains and no policy.
 
 The sin is the drought-war. Three generations ago famine pushed neighboring tribes into the Sengala country, and the regiments were called out against them. The Nyáluba have not lost a war in living memory, and this is one of the wars they did not lose. The Pact's third term shares the rain with the five, and the starving were not among them. The term as [[lore-swearbaobab|The Swearing Under the Baobab]] sings it, [Third: the grass, the rivers and the rains are shared,]{.verse} does not say among whom. Thoughtful Nyáluba differ on whether the third term was ever meant to stop at the five. The Sengala, who trade out and marry out, have the most reason to doubt it, and the Pact's own simplicity gives the others the most reason to leave it alone. The Lubemo has never held the question.
 
