@@ -404,7 +404,7 @@ Kadmeros Harordis is a 37-year-old man who stands 6'1" tall and is of moderate b
 
 Kadmeros Harordis is a woodworker of [[place-velysara|Velisara]], a secondary city of the [[affiliation-provinclys|Province of Alessa]], who keeps a workshop in a lane off the old quarter. He makes what the city's old families still order and can no longer quite afford: carved chests and tables, doors and shutters for their town houses, panelling, picture frames, and the wooden fittings of the forums, which are mended rather than renewed. He works in iron and brass as well as wood, and fits his own hinges, locks and mounts.
 
-He also carves for the city's masons, cutting patterns and molds from their drawings for the repairs to the forums. He is the best carver in the city, and the masons bring him more of this work every season.
+He also carves for the city's masons, cutting patterns and molds from their drawings for the repairs to the forums. No carver in the city cuts a mold closer to a drawing, and the masons bring him more of this work every season.
 
 ## Background
 

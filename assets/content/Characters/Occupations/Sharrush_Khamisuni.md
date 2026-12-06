@@ -425,7 +425,7 @@ He wants his locks to keep out everyone they are meant to keep out, and his trad
 
 ### Strengths
 
-He is a master of his craft in metal and wood, knows the locks of half the city, and is a good teacher.
+He makes locks in iron and in wood, knows the locks of half the city, and is a good teacher.
 
 ### Weaknesses
 
