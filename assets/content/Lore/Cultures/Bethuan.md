@@ -223,7 +223,7 @@ The lines a Bethuan quotes in the garden, at the Archivist's table, on the quay 
 
 ## What the Order Fears
 
-Every real culture has a blind spot its own thoughtful members argue about, and the Bethuan's is that the order is built on fear. The nightmare of every sovereign is the rising in the harbor-quarter, and the whole apparatus of the law on men exists so that the nightmare cannot come. Thoughtful Bethuans dispute whether an order that must be defended this carefully is an order or a standing siege, and whether a realm that loves its men and fears them in the same breath can ever settle which it does more.
+Every culture has a blind spot its own thoughtful members argue about, and the Bethuan blind spot is that the order is built on fear: the law on men exists so that the rising in the harbor-quarter cannot come. Thoughtful Bethuans dispute whether an order that must be defended this carefully is an order or a standing siege, and whether a realm that loves its men and fears them in the same breath can ever settle which it does more.
 
 The sin is the Spadai. The realm takes boys young, unmakes them, binds them by oath and sings of them, and a mother who puts a beautiful and gifted son forward does it with pride. The Houseless are the other half of the account. A woman is cast out when the Houses need a failure to blame, and some of those cast out are the Spadai the realm unmade, now loose in the south with a grievance the [[affiliation-courtveil|Court of the Veil]] would rather not admit it made. The order is paid for by the men it holds and the women it casts out, and no council has put either account on its agenda.
 

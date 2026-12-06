@@ -55,13 +55,13 @@ The temples produce, attest, and circulate pieces of metal in standardized weigh
 | Gold Qelu piece    | ~2.3 g  | 20 Ardin               | Same value as silver gezan but lighter; used for ceremonial gifts and high-status payment |
 | Gold Gezan piece   | ~22.7 g | 200 Ardin (1¼ Solden)  | Large purchases, ceremonial offerings, temple tributes                                    |
 
-A trader's purse normally contains a mix sized to his transaction needs. Cheap purchases (bread, beer, market goods) are paid in copper qelu or copper gezan; medium purchases in silver qelu or silver gezan; large purchases call for gold or temple chits. The metal a trader chooses for a given payment is itself a social signal—paying in gold gezan for a small purchase is conspicuous and ostentatious; paying in copper for a large purchase is insulting. The cultural expectation is that the metal match the transaction's scale and dignity.
+A trader's purse normally contains a mix sized to his transaction needs. Cheap purchases (bread, beer, market goods) are paid in copper qelu or copper gezan; medium purchases in silver qelu or silver gezan; large purchases call for gold or temple chits. The metal chosen carries social meaning, described under _The Cultural Significance of Metal_ below.
 
 For "making change," the temples and most market stalls maintain small balances against which pieces can be weighed in case of dispute, but the standardized pieces normally pass at face value without verification. A piece of unknown provenance—hack-silver from foreign trade, irregular pieces from minor uncertified mints, recovered pieces from old hoards—is weighed and assayed at receipt and accepted at intrinsic value, often at a small discount for the friction.
 
 ## Conversion with Vilérian Currency
 
-The conversion ratio between the Vilérian and Khelathi systems is fixed by the metal in the pieces. An Ardin carries the silver of half a silver qelu, and an Solden the gold of eight-tenths of a gold gezan, so the par of exchange is:
+The conversion ratio between the Vilérian and Khelathi systems is fixed by the metal in the pieces. An Ardin carries the silver of half a silver qelu, and a Solden the gold of eight-tenths of a gold gezan, so the par of exchange is:
 
 | Vilérian | Khelathi                                           |
 | -------- | -------------------------------------------------- |

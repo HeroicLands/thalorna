@@ -166,7 +166,7 @@ This is the deeper reason the Khelathi regard western practitioners as half-educ
 the empire has no mage class to speak of. The Eight are not a curriculum a temple offers. They are
 the shape the temple believes reality has.
 
-### Reth'zethu and Qelt'nu in Practice
+### Correct Address in Practice
 
 Because the domains are functions rather than substances, the technique of reaching them is not the
 Arcane Order's either. Khelathi power derives from knowledge of sacred words, divine names and ritual formulae,
