@@ -110,6 +110,10 @@ The Tenhurmi are what they say. When the cold shortened the summers of the high 
 Every few years a man or woman of the Shirvan quarter comes up from Mernagord with the herders after the salt market and spends the winter at the autumn fire at Silumash. The Tenhurmi ask no name and give none, and send the guest down in spring. Whether any of those guests is the Hidden Shekhul, or the one who keeps the story going, the Tenhurmi do not say, and nothing in the valleys settles it.
 :::
 
+## History {#history}
+
+Tellumi tradition sets the coming down about 2300 BF, when the first lineages left the high country for the great springs at the foot of [[place-graznmntns|the Grazian Mountains]] and in time built seven cities on seven springs. [[lore-comingdown|The Coming Down]] tells it, and the whole tradition gives the cause as the snow that came and did not go. The Tenhurmi tell it from the peaks: the lineages sent their younger lines down to the springs in that cold and kept the high pastures themselves, and so the Tenhurmi call themselves the elder. They keep the founders' names in the roll their Keeper recites at every burial, and no tablets. Their one regular dealing with the belt is the salt market outside the walls of [[place-mehrnagord|Mernagord]], where they come down at the end of every summer with wool, hard cheese and hides and go back up with salt and grain.
+
 ## Hooks {#hooks}
 
 - **The roll beside the tablets.** An exile court pays a party to bring a Tenhurmi Keeper of the Roll down to Amradad, or to carry a copy of the court's oldest founders' tablet up to Silumash, and to say whether the names agree.
