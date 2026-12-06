@@ -26,7 +26,7 @@ A fisherman here will tell you the bargain is a fair one: a fishing village a mi
 
 ## The Village {#the-village}
 
-Nadipada is boats and nets. The houses stand on the bank itself with the hulls drawn up at the door, and the nets hang from the walls to dry. The market meets at dawn on the shingle, and the catch is sold within the hour or smoked for the temple town.
+Nadipada is boats and nets. The market meets at dawn on the shingle, and the catch is sold within the hour or smoked for the temple town.
 
 ## The Holding {#the-holding}
 

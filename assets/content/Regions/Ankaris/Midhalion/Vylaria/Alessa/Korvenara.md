@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-Korvenara is the garrison town of [[place-alyssa|Alessa]], a town of about 9,000 anchoring the interior of a province where towns, villas and senatorial estates form a near-continuous quilt around the imperial capital. The [[affiliation-vylarinmpr|Vilérian Empire]] holds its enemies at distant frontiers, so a garrison in the middle of Alessa watches no foreign border, only the bandit hills. It anchors the interior.
+Korvenara is the garrison town of [[place-alyssa|Alessa]], a town of about 9,000 anchoring the interior of a province where towns, villas and senatorial estates form a near-continuous quilt around the imperial capital. The [[affiliation-vylarinmpr|Vilérian Empire]] holds its enemies at distant frontiers, so a garrison in the middle of Alessa watches no foreign border, only the bandit hills.
 
 A drover who has delivered into Korvenara for twenty years tells the lads new to the road where to take their meals: "Eat where the soldiers eat, and you will be served quickly. Korvenara keeps the garrison's hours, and a stranger learns them by missing a meal."
 
@@ -43,7 +43,7 @@ Outside the wall Korvenara is a chartered town under the [[affiliation-provincly
 
 ## The Present {#present}
 
-An officer is coming from Orzara to inspect the legion. The _vandraks_ spends most of the year at court, the Vallar keeps the camp, and the Vallar would like the officer three days late. The legion takes the province's recruits at fifteen, though recruits are fewer every year, and a widow wants her son home before he swears. Two veterans claim the same plot along the road on two genuine-looking surveyor's papers, and the Vallar wants the forger found before the quarrel comes to knives.
+An officer is coming from Orzara to inspect the legion. The _vandraks_ spends most of the year at court, the Vallar keeps the camp, and the Vallar would like the officer three days late. The legion takes the province's recruits at fifteen, though recruits are fewer every year, and a widow wants her son home before he swears. Two veterans claim the same plot along the road with rival surveyor's papers, and the Vallar wants the forger found before the quarrel comes to knives.
 
 ## Where a Party Lodges {#lodging}
 

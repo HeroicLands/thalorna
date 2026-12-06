@@ -24,7 +24,7 @@ Domain
 Bureau
 : Administers the channels through which all classifications flow—the carrier medium that connects sorted things to each other and prevents the classified world from stagnating.
 
-[[lore-wengdaozhouwodty|Wengdau Zhouwo]] is the administrator of the Air domain, responsible for ensuring that Lei flows between classifications rather than pooling or stagnating. Wind is the circulation of Lei through the classified world, keeping sorted things connected. A windless day is the circulation slowing, and a gale is the circulation running fast; a storm's thunder and its rain belong to the Minister of Storms, and the wind that carries them belongs to this bureau.
+[[lore-wengdaozhouwodty|Wengdau Zhouwo]] is the administrator of the Air domain, who keeps Lei flowing between classifications so that it does not pool or stagnate. Wind is the circulation of Lei through the classified world, keeping sorted things connected. A windless day is the circulation slowing, and a gale is the circulation running fast; a storm's thunder and its rain belong to the Minister of Storms, and the wind that carries them belongs to this bureau.
 
 He is depicted as a towering figure in billowing robes, his form half-dissolved into wind, with a great war banner that snaps in a gale that affects nothing else around him. His weapon is a spear that trails a perpetual streamer of cloud. Petitions filed with his bureau request favorable winds for travel and sailing, the dispersal of miasma and stagnant air, and, above all, the unimpeded flow of communication across distances. Messages, omens, and bureaucratic dispatches all travel through his domain.
 
@@ -62,7 +62,7 @@ Bureau
 
 He is depicted as a massive, solid figure, with skin like stone and eyes like deep ancient caves. His weapon is a hammer made from the heart of the earth, representing the bureau's capacity to enforce stability. The Tanchei read an earthquake as a disruption in the Earth domain that needs correcting, and never as a punishment, and the empire's ministries of earthquakes work from that reading.
 
-Builders, miners, and engineers file petitions with this bureau for structural integrity, safe excavation, and the stability of foundations. The [[lore-flkkhazar|Khazari]], whose legendary mastery of stone and engineering falls within this domain, have a complex relationship with the bureau—they work within its jurisdiction when operating in the empire, while understanding their craft through an entirely different framework within their own enclaves.
+Builders, miners, and engineers file petitions with this bureau for structural integrity, safe excavation, and the stability of foundations. The stonework and engineering of the [[lore-flkkhazar|Khazari]] fall within this domain. Inside the empire they work under the bureau's jurisdiction; within their own enclaves they understand their craft by their own tradition and not by the bureau's.
 
 ## Wojing Ja—Sword of Pure Metal
 

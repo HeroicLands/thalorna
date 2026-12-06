@@ -25,7 +25,7 @@ Where the Tantsou Region is a continental civilization of imperial bureaucracy a
 
 ## Geography
 
-The archipelago takes its name—"Nine Mountains"—from its nine volcanic peaks, eight on the great island and one on the lesser island at the strait's mouth. Each peak serves as both geographic center and cultural emblem of the province around it, and each province is named for a feature of its mountain. The great mountains rise straight out of the sea, their shoulders terraced for rice and their summits kept for shrines. Between them, coastal plains are narrow but intensively cultivated; interior valleys hold forests of cedar, pine, and sacred bamboo. The north is harsh and cold, the south mild, and the east faces the open ocean. The Emperor's own mountain, [[place-zojai|Zojai]], stands in the interior of the great island, with the capital [[place-lengwou|Lengwou]] on its lowest slope and the observatory mountain [[place-zijai|Zijai]] beside it.
+The archipelago takes its name—"Nine Mountains"—from its nine volcanic peaks, eight on the great island and one on the lesser island at the strait's mouth. Each peak is the center and the emblem of the province around it, and each province is named for a feature of its mountain. The great mountains rise straight out of the sea, their shoulders terraced for rice and their summits kept for shrines. Between them, coastal plains are narrow but intensively cultivated; interior valleys hold forests of cedar, pine, and sacred bamboo. The north is harsh and cold, the south mild, and the east faces the open ocean. The Emperor's own mountain, [[place-zojai|Zojai]], stands in the interior of the great island, with the capital [[place-lengwou|Lengwou]] on its lowest slope and the observatory mountain [[place-zijai|Zijai]] beside it.
 
 [[place-easternstrt|The Eastern Strait]], separating Jenchai from the mainland, is the archipelago's single most important defensive feature. Notorious for sudden storms and shifting currents, it has repeatedly wrecked Tantsou invasion fleets and has shaped the islanders' attitude toward the sea as something closer to reverence than mastery. Shrines to the storm-aspect of the [[affiliation-tengwouronglei|Celestial Order]] stand at every significant headland.
 
@@ -47,7 +47,7 @@ The Jenchai call every ritual death, ordered or chosen, [Rwising]{.name data-typ
 
 The islands' faith is a divergent form of the Celestial Order. The broad pantheon—[[lore-tanzhodty|Tanzho]], the Celestial Dragon, and [[lore-weizhuodty|Weizhwo]], the Jade Sovereign, [[lore-raoguidty|Raugwi]], the Minister of Storms, [[lore-youweidty|Youbwi]], Keeper of the Jade Seal, the [[lore-fvlmntlrds|Five Elemental Lords]]—is recognizable, but interpretation has fragmented along regional and domain lines. Coastal provinces elevate the storm and sea aspects; mountain provinces emphasize earth and metal; island shrines host cults specific to their locality. Each Great Lord claims some portion of heavenly favor for his own line, and the Mandate of Heaven—which in Tantsou is held singularly by the Emperor—has fractured into competing local claims; the Emperor's is the one claim to the whole.
 
-The ceremonial Emperor of Jenchai serves this fragmented theology well: his role is to hold the symbolic center while the Great Lords pursue their regional pieties.
+The ceremonial Emperor of Jenchai holds the symbolic center of this fragmented theology, and the Great Lords pursue their regional pieties around him.
 
 ## Politics and Power
 
