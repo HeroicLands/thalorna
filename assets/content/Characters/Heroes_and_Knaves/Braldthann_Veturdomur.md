@@ -525,10 +525,10 @@ Merchant [[being-flarnthannbr|Flarnthann Braldaruk]]
 ### Enemies
 
 [Snurvmil Fastworker]{.name data-type="being/npc"}
-: A talented younger tentmaker who undercuts Braldthann's prices by thirty percent while maintaining adequate quality. To Braldthann, Snurvmil stands for everything wrong with the new generation, and their quarrel has split the tentmakers.
+: A talented younger tentmaker who undercuts Braldthann's prices by thirty percent while maintaining adequate quality. To Braldthann, Snurvmil stands for everything wrong with the new generation, and their quarrel has set the tentmakers against each other.
 
 The Younger Tentmakers
-: A group of journeymen seeking to reform the tentmakers' rigid apprenticeship system. They view Braldthann as the chief obstacle to reform.
+: A group of journeymen seeking to reform the tentmakers' rigid apprenticeship system. They view Braldthann as an obstacle to reform.
 
 ### Affiliations
 

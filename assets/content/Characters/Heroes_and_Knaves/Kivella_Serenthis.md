@@ -424,7 +424,7 @@ What the Order told Kivella's family and what they actually did were vastly diff
 
 ### Aftermath
 
-When Lukeros found her and extracted her from the facility, Kivella was a shattered version of the brilliant girl who had entered. She suffers from partial amnesia, panic disorder, paranoia, post-traumatic stress, and episodes of dissociation. She is sometimes lucid—sharp, present, and devastatingly intelligent. Other times she retreats into herself, speaking in fragments, reacting to stimuli no one else can perceive, or going rigid with terror at triggers only she understands. The Order's experiments gave her extraordinary abilities—an intuitive understanding of arcane theory, preternatural physical reflexes, runecraft beyond that of Order scholars with decades more experience—but the cost was her stability, her trust, and much of her childhood.
+When Lukeros found her and extracted her from the facility, Kivella was a shattered version of the brilliant girl who had entered. She suffers from partial amnesia, panic disorder, paranoia, post-traumatic stress, and episodes of dissociation. She is sometimes lucid—sharp, present, and devastatingly intelligent. Other times she retreats into herself, speaking in fragments, reacting to stimuli no one else can perceive, or going rigid with terror at triggers only she understands. The Order's experiments gave her extraordinary abilities—an intuitive understanding of arcane theory, preternatural physical reflexes, runecraft no one taught her—but the cost was her stability, her trust, and much of her childhood.
 
 ### Aboard the Tamzir
 
@@ -478,4 +478,4 @@ Recognition
 
 # Playing Kivella
 
-The tragedy of Kivella Serenthis is this: the Order's experiments unlocked something truly staggering, but they destroyed the mind that would have been able to wield it. She is arguably the most dangerous person on the [[place-vylarianse|Vilérian Sea]], and she spends her days watching spiders and being led to meals by her brother. The Order wants her back for her power, and because they believe they can finish what they started and rebuild the controls they destroyed. Whether that is possible, and what it would cost her, is for the Game Master to decide.
+The tragedy of Kivella Serenthis is this: the Order's experiments unlocked something truly staggering, but they destroyed the mind that would have been able to wield it. She is arguably the most dangerous person on the [[place-vylarianse|Vilérian Sea]], and she spends her days watching spiders and being led to meals by her brother. The Order wants her back for her power, and because they believe they can finish what they started and rebuild the controls they destroyed. Whether that is possible, and what it would cost, is for the Game Master to decide.

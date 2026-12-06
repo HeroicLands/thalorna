@@ -565,7 +565,7 @@ Zabet [[being-amqelimun2|Amqelimun]]
 : Conservative priests within Qe'aret's own order who view Thalura's political entanglements as a corruption of the goddess's purpose. They believe a Thaz'Lekhau should serve the divine, not the Genzet'Palu, and they have the ear of several provincial temple leaders who share their distaste.
 
 Thaz'Lekhau [[being-anlaghafu|Anlaghafu]] of [[place-khelunu|Khelunu]]
-: The Thaz'Lekhau of Qe'aret at Khelunu, far from the capital and technically subordinate to Thalura's authority. His handling of the [[being-legezaqu|Legez Aqu]] heresy case has raised questions she has not investigated. Anlaghafu is careful to maintain the appearance of deference while operating with considerable independence, and Thalura suspects, but cannot prove, that his judicial pronouncements serve local political interests rather than the goddess's truth. Their relationship is outwardly correct and quietly poisonous.
+: The Thaz'Lekhau of Qe'aret at Khelunu, far from the capital and technically subordinate to Thalura's authority. His handling of the [[being-legezaqu|Legez Aqu]] heresy case has raised questions she has chosen not to investigate. Anlaghafu is careful to maintain the appearance of deference while operating with considerable independence, and Thalura suspects, but cannot prove, that his judicial pronouncements serve local political interests rather than the goddess's truth. Their relationship is outwardly correct and quietly poisonous.
 
 ### Affiliations
 
