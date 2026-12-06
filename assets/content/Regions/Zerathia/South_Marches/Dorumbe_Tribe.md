@@ -86,6 +86,7 @@ data:
   parents: []
   relations: {mtrrchybth: rival, okharis: aligned, jcklsthmrchs: unaligned}
   packFolder: xerathia
+  english: {demonym: "Dorumbe", reading: "doh-ROOM-bay", plural: "Dorumbe"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

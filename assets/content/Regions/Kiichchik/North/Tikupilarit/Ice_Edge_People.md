@@ -72,6 +72,7 @@ data:
   parents: []
   relations: {redstncmpct: unaligned}
   packFolder: tikupilarit
+  english: {demonym: "Ice-Edge People", reading: "ISE-ej PEE-pul", plural: "Ice-Edge People"}
 sohl: {system: {commonSkills: [tikupilaritlng]}}
 
 # terran_analog: the Bering Sea coast of Alaska from Bristol Bay to Point Hope, with the Yukon-Kuskokwim delta behind it, Nunivak and King Island offshore, and the Arctic coast running east from Point Hope

@@ -78,6 +78,7 @@ data:
     shikhalaya: unaligned
     tantsouempr: unaligned
   packFolder: vedyara
+  english: {demonym: "Hvarn", reading: "HVARN", plural: "Hvarn"}
 sohl: {system: {commonSkills: [hvarnlng]}}
 ---
 

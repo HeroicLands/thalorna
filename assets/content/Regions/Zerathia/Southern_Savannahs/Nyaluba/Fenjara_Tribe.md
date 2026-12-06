@@ -72,6 +72,7 @@ data:
   parents: [nylbtrblntn]
   relations: {nylbtrblntn: aligned, nyalbleop: aligned}
   packFolder: politiesnyaluba
+  english: {demonym: "Fenjara", reading: "FEN-jah-ruh", plural: "Fenjara"}
 sohl: {system: {commonSkills: [nyalbnlng, sohl-sohl-skill-trak]}}
 ---
 

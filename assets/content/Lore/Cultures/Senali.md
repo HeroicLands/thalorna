@@ -61,6 +61,7 @@ data:
     brow: {arched: 5, straight: 3, thin: 2}
     mouth: {thin: 4, full: 3, small: 2}
     height: {female: {min: 5' 9", max: 6' 6"}, male: {min: 6' 0", max: 6' 9"}}
+  english: {demonym: "Senali", reading: "seh-NAH-lee", adjective: "Senalian", plural: "Senali"}
 ---
 
 The Senali are the Firstborn, the eldest of the speaking peoples, and they carry themselves as a people who were old before there was anyone to be old beside. They came to [[place-worldthlrn|Thalorna]] from a prior realm roughly eight thousand years ago, and of that realm they tell outsiders nothing. Fewer than one in ten thousand of the world's people is a Senalo, so for nearly everyone the Senali are a rumor: a grandmother's story of a figure at the edge of a forest at twilight. They are real, and they have no interest in being found.

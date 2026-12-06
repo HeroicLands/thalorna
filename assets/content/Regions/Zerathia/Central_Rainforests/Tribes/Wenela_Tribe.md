@@ -78,6 +78,7 @@ data:
   parents: []
   relations: {}
   packFolder: centralrainforests
+  english: {demonym: "Wenela", reading: "weh-NEH-luh", plural: "Wenela"}
 sohl: {system: {commonSkills: [ekpelulng]}}
 ---
 

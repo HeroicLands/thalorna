@@ -83,6 +83,7 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
+  english: {demonym: "Khamunda", reading: "kah-MOON-duh", plural: "Khamunda"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

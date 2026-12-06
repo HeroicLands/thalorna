@@ -79,6 +79,7 @@ data:
     brow: {arched: 4, straight: 3, thin: 1, bushy: 1}
     mouth: {full: 4, wide: 2, thin: 1, small: 1}
     height: {female: {min: 5' 2", max: 5' 10"}, male: {min: 5' 6", max: 6' 3"}}
+  english: {demonym: "Khelathi", reading: "keh-LATH-ee", plural: "Khelathi", land: "Khelathu"}
 
 # terran_analog: "Egypt and Sudan (Nile valley civilization): a river-set year, a scribal and archival culture, titles that precede the personal name, weighing and burial customs for the dead. Appearance, dress and naming follow an Egyptian palette. Departs: twelve canonical gods with some forty local patron gods, magic taught as a learned profession by the Khelunu Lekhau, and ledgers of written and unwritten obligation at the center of ethics."
 ---

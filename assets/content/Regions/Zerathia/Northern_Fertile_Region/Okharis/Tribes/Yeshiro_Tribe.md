@@ -83,6 +83,7 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
+  english: {demonym: "Yeshiro", reading: "YEH-shih-roh", plural: "Yeshiro"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

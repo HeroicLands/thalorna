@@ -68,6 +68,7 @@ data:
   parents: []
   relations: {}
   packFolder: centralrainforests
+  english: {demonym: "Sewila", reading: "seh-WEE-luh", plural: "Sewila"}
 sohl: {system: {commonSkills: [ekpelulng]}}
 ---
 

@@ -54,6 +54,7 @@ data:
     brow: {arched: 3, bushy: 3, heavy: 2, straight: 1}
     mouth: {full: 4, wide: 2, thin: 2}
     height: {female: {min: 5' 2", max: 6' 0"}, male: {min: 5' 4", max: 6' 3"}}
+  english: {demonym: "Atarzad", reading: "ah-tar-ZAHD", plural: "Atarzad", land: "Atarzad"}
 
 # terran_analog: "The Israelites of the Exodus and the Conquest, seen from inside: a twelve-tribe people out of bondage, a covenant that forbids images and kings, judges raised for one crisis, a promised land taken from an older urban people. Carries over: genealogy as membership, dietary law, first fruits and pilgrimage, prophets the council cannot place. Departs: a monolatrous fire-cult inside a wider pantheon, the household flame as the term of the land-grant, and the dead given to the fire."
 ---

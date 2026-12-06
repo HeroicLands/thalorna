@@ -5,7 +5,10 @@ type: lore
 subType: folk
 description: Grukar Folk
 tags: []
-data: {packFolder: settinglore, culture: grukarclt}
+data:
+  packFolder: settinglore
+  culture: grukarclt
+  english: {demonym: "Grukar", reading: "GROO-kar", plural: "Grukar"}
 ---
 
 The Grukar are a brutal and prolific folk, feared wherever their guttural war-cries echo across the hills. Thick-skinned, tusked, foul-tempered, never still and rank with their own stink, they inhabit the blighted wastes, the deep ravines, and the ruined places of the world where no civilized folk would willingly tread. Ranging in height from roughly four and a half feet among the stunted common breed to a towering six and a half feet among the rarest and most fearsome of their kind, the Grukar are four fractious subspecies locked in constant struggle among themselves, and that struggle is what keeps their tribes alive.

@@ -33,6 +33,7 @@ data:
     brow: {bushy: 3, straight: 3, heavy: 2, arched: 1}
     mouth: {thin: 3, wide: 2, full: 2, small: 1}
     height: {female: {min: 5' 2", max: 5' 11"}, male: {min: 5' 5", max: 6' 3"}}
+  english: {demonym: "Aelendan", reading: "ay-LEN-dun", plural: "Aelendan"}
 
 # terran_analog: "The high Alpine valleys of Switzerland and eastern France: transhumant herding, lodge and hall, councils of elders, and a mountain people who change slowly by choice. Departs: the Áelendan live beside an Elder Race and the thin places, keep an unwritten compact with the land, and own none of it."
 ---

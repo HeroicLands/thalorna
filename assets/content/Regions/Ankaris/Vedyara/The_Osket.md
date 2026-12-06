@@ -75,6 +75,7 @@ data:
     svapnasarisameja: aligned
     mrchntclctvvdyr: unaligned
   packFolder: vedyara
+  english: {demonym: "Osket", reading: "OS-ket", plural: "Osket"}
 sohl: {system: {commonSkills: [osketlng]}}
 ---
 

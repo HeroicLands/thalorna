@@ -84,6 +84,7 @@ data:
   parents: []
   relations: {repblcndrth: nemesis, kelgar: rival, lonagar: unaligned}
   packFolder: eilwith
+  english: {demonym: "Bradhar", reading: "BRAD-har", plural: "Bradhar"}
 sohl: {system: {commonSkills: [peshtarilng]}}
 ---
 

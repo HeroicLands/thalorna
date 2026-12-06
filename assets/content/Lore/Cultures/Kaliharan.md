@@ -71,6 +71,7 @@ data:
     brow: {arched: 4, straight: 3, bushy: 1}
     mouth: {full: 4, wide: 2, thin: 2, small: 1}
     height: {female: {min: 5' 0", max: 5' 8"}, male: {min: 5' 5", max: 6' 1"}}
+  english: {demonym: "Kaliharan", reading: "kal-ih-HAR-un", land: "Kalihara"}
 
 # terran_analog: "Atlantis as Plato describes it in the Timaeus and Critias, not the modern legend."
 ---

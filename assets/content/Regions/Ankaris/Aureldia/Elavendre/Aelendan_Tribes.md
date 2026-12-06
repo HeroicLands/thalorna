@@ -160,6 +160,7 @@ data:
   parents: []
   relations: {firstgods: aligned, kngdmlvndr: aligned, alndnwrdns: aligned, ordoarcanis: nemesis}
   packFolder: elavendre
+  english: {demonym: "Aelendan", reading: "ay-LEN-dun", plural: "Aelendan"}
 sohl: {system: {commonSkills: [aelendlng]}}
 ---
 

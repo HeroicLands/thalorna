@@ -83,6 +83,7 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
+  english: {demonym: "Shokuma", reading: "SHOH-koo-muh", plural: "Shokuma"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

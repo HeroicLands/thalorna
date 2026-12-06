@@ -53,6 +53,7 @@ data:
     brow: {arched: 3, bushy: 3, heavy: 2, straight: 1}
     mouth: {full: 4, thin: 2, wide: 2, small: 1}
     height: {female: {min: 5' 5", max: 6' 2"}, male: {min: 5' 6", max: 6' 3"}}
+  english: {demonym: "Taruzelian", reading: "tar-oo-ZEL-ee-un", land: "Taruzel"}
 
 # terran_analog: "Israel and Lebanon with their island coasts (a Phoenician-and-Levantine maritime confederation: trader city-states, naval power, merchant oligarchs), with archaic-speaking inland tribes. Carries over: trading houses as family firms, independent ship captains, banking and shipping combined. Departs: the confederation won independence from the Vilérian Empire by force of arms, women captain ships and hold partnerships, and the Auric Compact banking cartel holds its treasury."
 ---

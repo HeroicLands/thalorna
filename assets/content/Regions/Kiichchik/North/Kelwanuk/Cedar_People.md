@@ -75,6 +75,7 @@ data:
   parents: []
   relations: {redstncmpct: aligned, shuqash: rival, canoekin: rival}
   packFolder: kelwanuk
+  english: {demonym: "Cedar People", reading: "SEE-der PEE-pul", plural: "Cedar People"}
 sohl: {system: {commonSkills: [kelwanuklng]}}
 
 # terran_analog: the Pacific Northwest coast, from the Columbia River to the Alaska panhandle (Oregon, Washington and British Columbia), west of the Cascades and the Coast Mountains

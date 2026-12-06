@@ -83,6 +83,7 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
+  english: {demonym: "Zhikande", reading: "ZHEE-kahn-day", plural: "Zhikande"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

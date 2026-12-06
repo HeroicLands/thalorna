@@ -23,6 +23,7 @@ data:
     brow: {arched: 3, straight: 3, thin: 2, heavy: 1}
     mouth: {full: 4, wide: 2, thin: 2, small: 1}
     height: {female: {min: 4' 8", max: 5' 3"}, male: {min: 4' 11", max: 5' 7"}}
+  english: {demonym: "Court-keeper", reading: "KORT-kee-per"}
 
 # terran_analog: "The sacred groves and shrine-keeping lineages of forest and savanna peoples in central Africa, set among foragers. Carries over: one place-bound spirit per community, an elder who keeps its rules, burial at the shrine, and healing sought there. Departs: no priesthood and no shrine-building, a leader chosen by a night spent at the spirit-place, and a rule that the keeper may never lead."
 ---

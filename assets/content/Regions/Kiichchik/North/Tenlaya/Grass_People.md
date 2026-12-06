@@ -83,6 +83,7 @@ data:
   parents: []
   relations: {redstncmpct: aligned, tokchiaska: rival}
   packFolder: tenlaya
+  english: {demonym: "Grass People", reading: "GRASS PEE-pul", plural: "Grass People"}
 sohl: {system: {commonSkills: [tenlayalng]}}
 
 # terran_analog: the Great Plains east of the Rockies, from Texas to Alberta, Saskatchewan and Manitoba, with the Columbia Plateau and the Great Basin beyond the mountains

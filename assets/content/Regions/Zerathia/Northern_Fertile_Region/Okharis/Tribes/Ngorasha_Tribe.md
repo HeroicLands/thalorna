@@ -83,6 +83,7 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
+  english: {demonym: "Ngorasha", reading: "ng-goh-RAH-shuh", plural: "Ngorasha"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

@@ -83,6 +83,7 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
+  english: {demonym: "Dongaru", reading: "DONG-gah-roo", plural: "Dongaru"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

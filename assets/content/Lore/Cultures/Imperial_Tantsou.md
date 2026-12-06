@@ -5,7 +5,9 @@ type: lore
 subType: culture
 description: "The imperial core of the Tantsou—the river basins and plains where the Empire's court, ministries and registers sit."
 tags: []
-data: {parents: [lore-tantsouclt]}
+data:
+  parents: [lore-tantsouclt]
+  english: {demonym: "Tantsou", reading: "TANT-soo", plural: "Tantsou"}
 
 # terran_analog: "The Han heartland of Imperial China: the river basins and plains of the capital provinces, where the examination-trained bureaucracy, the court and the written register of persons are at their densest."
 ---

@@ -68,6 +68,7 @@ data:
   parents: [nylbtrblntn]
   relations: {nylbtrblntn: aligned}
   packFolder: politiesnyaluba
+  english: {demonym: "Ekunda", reading: "EH-koon-duh", plural: "Ekunda"}
 sohl: {system: {commonSkills: [nyalbnlng]}}
 ---
 

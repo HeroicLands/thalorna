@@ -27,6 +27,7 @@ data:
     brow: {arched: 4, straight: 3, bushy: 2, thin: 1}
     mouth: {full: 4, thin: 2, wide: 1, small: 2}
     height: {female: {min: 5' 4", max: 6' 0"}, male: {min: 5' 6", max: 6' 4"}}
+  english: {demonym: "Provenzian", reading: "proh-VEN-zee-un", land: "Provenzia"}
 
 # terran_analog: "Southwestern France, the Atlantic coast of Spain and Portugal (vineyards, river-mouth ports, illuminated-manuscript scriptoria and glass work), with cities of marble and aqueduct inherited from the Roman-analog empire. Carries over: city-first loyalty, self-governing chartered cities (noble, citizen or guild councils), dress and table as the public record of a family's standing. Departs: regional feeling arises only against a Vilérian or a Nordman."
 ---

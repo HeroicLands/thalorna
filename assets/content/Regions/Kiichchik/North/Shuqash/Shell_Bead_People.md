@@ -83,6 +83,10 @@ data:
   parents: []
   relations: {redstncmpct: unaligned, kelwanuk: rival}
   packFolder: shuqash
+  english:
+    demonym: "Shell-Bead People"
+    reading: "SHEL-beed PEE-pul"
+    plural: "Shell-Bead People"
 sohl: {system: {commonSkills: [shuqashlng]}}
 
 # terran_analog: the California coast from Point Conception to Monterey Bay, the Santa Barbara Channel and its islands, and the Central Valley and Sierra Nevada foothills behind the Coast Ranges

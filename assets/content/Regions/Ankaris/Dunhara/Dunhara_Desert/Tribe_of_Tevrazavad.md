@@ -38,6 +38,7 @@ data:
   parents: [dunhartrbs]
   relations: {}
   packFolder: dunharadesert
+  english: {demonym: "Tevrazavad", reading: "tev-RAZ-uh-vad", plural: "Tevrazavad"}
 sohl: {system: {commonSkills: [dunharlng]}}
 ---
 

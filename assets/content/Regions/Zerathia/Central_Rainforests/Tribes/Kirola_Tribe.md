@@ -68,6 +68,7 @@ data:
   parents: []
   relations: {}
   packFolder: centralrainforests
+  english: {demonym: "Kirola", reading: "kih-ROH-luh", plural: "Kirola"}
 sohl: {system: {commonSkills: [ekpelulng]}}
 ---
 

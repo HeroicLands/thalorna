@@ -54,6 +54,7 @@ data:
     brow: {arched: 4, straight: 2, thin: 2, bushy: 1}
     mouth: {full: 5, wide: 2, thin: 1, small: 1}
     height: {female: {min: 5' 2", max: 5' 10"}, male: {min: 5' 6", max: 6' 4"}}
+  english: {demonym: "Vedyari", reading: "ved-YAR-ee", plural: "Vedyari", land: "Vedyara"}
 
 # terran_analog: "The Indian subcontinent, especially medieval South Indian temple-republics (Chola-era sabhra and ur village federations governed by temple-anchored assemblies). Carries over: appearance, dress and naming follow an Indian palette, a hereditary system of orders and lineages that settles profession, marriage and standing, pilgrimage networks. Departs: order and lineage are cut as two signs inside the left wrist at naming, and a wrapped wrist hides a station."
 ---

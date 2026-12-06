@@ -73,6 +73,7 @@ data:
     brow: {straight: 3, arched: 3, bushy: 2, thin: 1, heavy: 1}
     mouth: {thin: 3, full: 3, wide: 1, small: 1}
     height: {female: {min: 5' 1", max: 6' 1"}, male: {min: 5' 5", max: 6' 5"}}
+  english: {demonym: "Aureldian", reading: "aw-REL-dee-un", land: "Aureldia"}
 ---
 
 The Aureldian culture is a civilization several peoples hold in common, not a people of its own. The [[lore-vylarianclt|Vilérians]], [[lore-elavendriclt|Élavendri]], [[lore-kalipsanclt|Kalipsan]], [[lore-aelwythanclt|Eilwìthan]], [[lore-tarvenanclt|Tarvenan]] and [[lore-provenzianclt|Provénzian]] peoples each keep their own culture, language, practices and books; what they share is a pantheon of twelve gods, the faiths that serve those gods, and the sworn orders that grew out of two of them. This note is about that common ground. Everything particular to one people belongs to that people's own culture.

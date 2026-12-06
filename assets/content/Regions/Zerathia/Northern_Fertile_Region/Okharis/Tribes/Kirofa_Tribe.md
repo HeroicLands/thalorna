@@ -83,6 +83,7 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
+  english: {demonym: "Kirofa", reading: "kih-ROH-fuh", plural: "Kirofa"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

@@ -84,6 +84,7 @@ data:
   parents: []
   relations: {jrldmstrmvld: nemesis, repblcndrth: unaligned, kelgar: unaligned, bradhar: unaligned}
   packFolder: eilwith
+  english: {demonym: "Lonagar", reading: "LON-uh-gar", plural: "Lonagar"}
 sohl: {system: {commonSkills: [peshtarilng]}}
 ---
 

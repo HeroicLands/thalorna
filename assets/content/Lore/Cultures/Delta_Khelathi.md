@@ -22,6 +22,7 @@ data:
     brow: {arched: 3, straight: 3, bushy: 2, thin: 1}
     mouth: {full: 4, wide: 2, thin: 1}
     height: {female: {min: 5' 1", max: 5' 9"}, male: {min: 5' 5", max: 6' 0"}}
+  english: {demonym: "Khelathi", reading: "keh-LATH-ee", plural: "Khelathi"}
 
 # terran_analog: "The Nile delta and the Mediterranean coast of Egypt: a lowland of marsh channels, ports and orchards where the river meets the sea and a long run of traders, settlers and sailors has mixed with the valley people. Carries over: a cosmopolitan, polyglot, mercantile coast and a river-valley neighbor that thinks it faintly suspect. Departs: the delta provinces are ten selatu of an empire whose gods, script and law are the valley's own."
 ---

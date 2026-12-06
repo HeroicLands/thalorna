@@ -81,6 +81,7 @@ data:
     brow: {straight: 4, arched: 2, heavy: 2, thin: 1}
     mouth: {full: 3, wide: 2, thin: 2, small: 1}
     height: {female: {min: 4' 8", max: 5' 2"}, male: {min: 5' 0", max: 5' 6"}}
+  english: {demonym: "Kiichchik", reading: "ki-ICH-chik", plural: "Kiichchik"}
 
 # terran_analog: "Mesoamerica: the Classic Maya and the Mexica above all, with the Zapotec and the highland Andes for the south. Carries over: the 365-day and 260-day counts and the fifty-two-year round, the New Fire, the five unlucky days at the year's end, maize-dough humankind, bloodletting and captive sacrifice, the flower-war captive-hunt, the calpolli ward with its house of youths, cacao and jade as money, the paid death rites of the underworld journey, and the Andean counted households, labor turn and knotted cords in the south. Departs: one priesthood serves all ten gods and holds the calendar, the roads and the relay, warriors fight in steel, and the house name rule decides who may shorten whose name."
 ---

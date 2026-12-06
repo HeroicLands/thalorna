@@ -40,6 +40,7 @@ data:
       female: {min: 4' 4", max: 6' 8"}
       male: {min: 4' 4", max: 6' 8"}
       none: {min: 4' 4", max: 6' 8"}
+  english: {demonym: "Grukar", reading: "GROO-kar", plural: "Grukar", land: "Grukarholm"}
 ---
 
 The Grukar have a culture, and none of them learned it. A Grukar hatches knowing how to hold a spear, which fungus is safe, where the tribe's water lies and what a Hushk's raised chin means, and it hatches wanting what its tribe's spawner wants. Everything a human would call the Grukar way of life follows from three facts about them: a tribe is one fertile [[being-grkrahk|Grukar-ahk]] and everything it has laid; a Grukar's mind arrives with its body and grows, if at all, only in the channel its caste allows; and nothing passes between them in words. [[lore-grukarfolk|Grukar Folk]] describes the body and the society. This note describes what that society holds a Grukar to be for. The Grukar give no names, and every term below is a human one, coined by the frontier peoples who watch them.

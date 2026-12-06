@@ -83,6 +83,7 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
+  english: {demonym: "Wambuchi", reading: "WAHM-boo-chee", plural: "Wambuchi"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

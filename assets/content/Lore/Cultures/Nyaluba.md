@@ -43,6 +43,7 @@ data:
     brow: {straight: 3, arched: 3, heavy: 2, thin: 1}
     mouth: {full: 4, wide: 3, thin: 1, small: 1}
     height: {female: {min: 5' 1", max: 5' 8"}, male: {min: 5' 5", max: 6' 0"}}
+  english: {demonym: "Nyaluba", reading: "nyah-LOO-buh", adjective: "Nyaluban", plural: "Nyaluba"}
 
 # terran_analog: "Iroquois Confederacy (Haudenosaunee), Sotho-Tswana morafe and Shona heirs of Great Zimbabwe: five clan-nations bound by an ancient pact, cattle-pastoral, with a stone-ruin heritage. Carries over: a league of distinct nations under a shared covenant renewed in person, council by consensus, cattle wealth, totem clans. Departs: the five clans keep lion, crocodile, eagle, leopard and baobab totems and differ in dress, dialect and marriage custom."
 ---

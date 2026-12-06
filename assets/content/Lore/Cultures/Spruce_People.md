@@ -31,6 +31,7 @@ data:
     brow: {straight: 4, heavy: 2, arched: 2, thin: 1}
     mouth: {thin: 3, full: 3, wide: 2, small: 1}
     height: {female: {min: 5' 0", max: 5' 6"}, male: {min: 5' 4", max: 5' 11"}}
+  english: {demonym: "Spruce People", reading: "SPROOSS PEE-pul", plural: "Spruce People"}
 
 # terran_analog: "The boreal Algonquian hunters of about 1100, with the Woods and Swampy Cree as the guide and the Selkirk and Blackduck peoples of the archaeological record behind them. Carries over: winter bands of a few related families, each with its customary hunting ground, summer gatherings at fishing lakes and sturgeon runs, leadership by the best hunter and consensus, birch-bark canoes, snowshoes and toboggans, the respect owed to animals and the hanging of bones, the bear's skull set in a tree, the shaking tent, and the windigo, the famine spirit that makes a person a cannibal, with the executions it brought. Departs: no real people is depicted, the dead go north beyond the treeline, and the killing of the strangers at Loon Lake and the argument it leaves are invented."
 ---

@@ -20,6 +20,7 @@ data:
     brow: {straight: 3, bushy: 3, thin: 1}
     mouth: {full: 3, wide: 2, thin: 2, small: 1}
     height: {female: {min: 5' 0", max: 5' 9"}, male: {min: 5' 5", max: 6' 2"}}
+  english: {demonym: "Lonagar", reading: "LON-uh-gar", plural: "Lonagar"}
 ---
 
 The **Lonagar** are a forest people, the smallest of [[lore-peshtarclans|the Peshtar's three tribes]]. Their clans live in the wooded folds that run down through [[place-nordmoor|the Nordmoor]] to the sea, under oak, birch and alder that the wind cannot reach, and their life is the wood's: its timber builds their houses and their boats, its deer, nuts and honey carry them through the winter, and its paths lead their dead out into the fog. The moor above is pasture and the sea below a larder, but neither is home, and a Lonagar who must sleep on the open moor sleeps badly. Of the three tribes they deal most with strangers.

@@ -66,6 +66,7 @@ data:
   parents: []
   relations: {}
   packFolder: centralrainforests
+  english: {demonym: "Morola", reading: "moh-ROH-luh", plural: "Morola"}
 sohl: {system: {commonSkills: [ekpelulng]}}
 ---
 

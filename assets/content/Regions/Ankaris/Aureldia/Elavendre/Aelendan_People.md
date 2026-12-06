@@ -4,7 +4,10 @@ name: {full: Áelendan People, en: [People of the Pact]}
 type: lore
 subType: folk
 description: "Mountain dwellers who preserve the ancestral Pelwar ways and hold a sacred pact with the land itself through unwritten tradition, ritual, and kinship with fae beings."
-data: {packFolder: elavendre, culture: aelendanclt}
+data:
+  packFolder: elavendre
+  culture: aelendanclt
+  english: {demonym: "Aelendan", reading: "ay-LEN-dun", plural: "Aelendan"}
 ---
 
 Parent realm

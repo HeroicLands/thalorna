@@ -113,6 +113,7 @@ data:
   parents: []
   relations: {ashanpnthn: aligned, khzrncnfdrtn: nemesis, kngdmmrdd: unaligned}
   packFolder: khazryndesert
+  english: {demonym: "Atarzad", reading: "ah-tar-ZAHD", plural: "Atarzad"}
 sohl: {system: {commonSkills: [atarzadilng]}}
 
 # terran_analog: "Israelites of the Exodus and Conquest—twelve-tribe nomadic-pastoral confederation, monolatrous fire-cult, covenantal land-claim, post-bondage founding narrative under a singular prophet, blood-feud with the indigenous urban polytheists whose territory they seized"

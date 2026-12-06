@@ -129,6 +129,7 @@ data:
       unresolved:
         - how much of the seven-city confederation's fall was decline and how much was Atarzád skill
         - why the Kingdom of Amradad did not intervene
+  english: {demonym: "Tellumi", reading: "teh-LOO-mee", plural: "Tellumi", land: "Tellumel"}
 
 # terran_analog: "The Canaanites of the post-Conquest period, and the Persianate oasis belt of Central Asia (Uzbek and Tajik analog): an old, literate, urban oasis people with princely houses, a learned priesthood and a devotion to an oasis-mother. Carries over: urban polytheist civilization dispossessed of its cities by a newcomer fire-cult, hereditary princes in exile, a subject diaspora, polytheist Ashaian observance with particular devotion to the oasis-mother and order-keeper, and an enduring blood-feud with the newcomer fire-cult that took the choicest land. Departs: the exile houses keep legal and genealogical records for recovering their cities."
 ---

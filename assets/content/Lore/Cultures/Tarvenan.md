@@ -51,6 +51,7 @@ data:
     brow: {bushy: 3, arched: 3, heavy: 2, straight: 1}
     mouth: {thin: 3, full: 3, wide: 1, small: 1}
     height: {female: {min: 5' 5", max: 6' 1"}, male: {min: 5' 6", max: 6' 4"}}
+  english: {demonym: "Tarvenian", reading: "tar-VEE-nee-un", land: "Tarvenia"}
 
 # terran_analog: "Central Spain, Andorra and southeastern France up to the southern Alps (a patchwork of feudal kingdoms, free cities and contested mountain marches). Carries over: independent feudal kingdoms and free cities, mercenary swordsmen and crossbowmen, women running holdings while men are under contract. Departs: a deep skepticism of institutional magic and of the Thordimalon."
 ---

@@ -52,6 +52,7 @@ data:
     brow: {heavy: 4, bushy: 4, straight: 1}
     mouth: {wide: 3, full: 3, thin: 2, small: 1}
     height: {female: {min: 4' 4", max: 5' 0"}, male: {min: 4' 8", max: 5' 4"}}
+  english: {demonym: "Khazari", reading: "kuh-ZAR-ee", plural: "Khazari"}
 
 # terran_analog: "No human people. The governing attitude is the Sakuteiki's (11th-century Japanese garden manual): set each stone as the stone asks. The Khazari extend it to architecture, mining, craft and ethics."
 ---

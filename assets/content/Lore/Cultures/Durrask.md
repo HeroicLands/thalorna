@@ -20,6 +20,7 @@ data:
     brow: {heavy: 4, straight: 2, bushy: 2}
     mouth: {thin: 3, wide: 3, full: 1}
     height: {female: {min: 5' 0", max: 5' 8"}, male: {min: 5' 5", max: 6' 1"}}
+  english: {demonym: "Durrask", reading: "DUR-ask", plural: "Durrask"}
 ---
 
 The **Durrask** are the forest people of [[place-thornwold|the Thornwold]], the rough wooded upland between the south-western shore of [[place-eilissa|Lake Eilìssa]] and the edge of [[place-hallowwood|Seirasto]]. Their steads stand on the ridges and their lives are lived in the oak folds below, and they are at war with every realm they can reach. They descend from Peshtar clans who went south before the first king of Aldorath was crowned at [[place-kingsholow|Kingshollow]], and they keep nothing of the Peshtar now but that descent: their speech is their own, their gods are fewer, and their law is the count.

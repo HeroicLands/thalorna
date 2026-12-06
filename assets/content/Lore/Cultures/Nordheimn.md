@@ -116,6 +116,7 @@ data:
     brow: {heavy: 3, straight: 3, bushy: 2, arched: 1}
     mouth: {thin: 3, wide: 2, full: 2, small: 1}
     height: {female: {min: 5' 1", max: 5' 11"}, male: {min: 5' 4", max: 6' 6"}}
+  english: {demonym: "Nordman", reading: "NORD-mun", plural: "Nordmen", land: "Nordheim"}
 
 # terran_analog: "The Norse and Germanic world together with the Baltic and Scandinavian forest peoples (Germany, Poland, Czechia, the Baltic states, Denmark, Norway, Sweden and Finland). Carries over: longships that trade and raid, assemblies (ting) and a Lawspeaker, skalds, runes, blet offerings, oaths, wergild and outlawry, halls and kin. Departs: five kingdoms meeting every seventh year in a King of All Clans assembly, and the Asguardian faiths of near gods. Norse settlement on Eilwìth (Stormveld, Northern Scotland analog) stays culturally tied to its kindred kingdom across the sea."
 ---

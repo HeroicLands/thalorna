@@ -65,6 +65,7 @@ data:
     brow: {bushy: 3, heavy: 3, arched: 2, straight: 1}
     mouth: {thin: 3, full: 3, wide: 1}
     height: {female: {min: 5' 6", max: 6' 3"}, male: {min: 5' 6", max: 6' 5"}}
+  english: {demonym: "Dunhari", reading: "dun-HAR-ee", plural: "Dunhari", land: "Dunhara"}
 
 # terran_analog: "The Persian-and-Arabian world, specifically the Bedouin tribal desert (sheikhs, salt hospitality, poet-genealogists, codified blood-feud and its settlement) with a fire-and-light faith on the Persianate side. Carries over: lineage and seasonal-circuit organization, law and genealogy kept in verse. Departs: an oath sworn at a fire is a single legal and religious instrument, and disputed histories are judged by poets of a third tribe."
 ---

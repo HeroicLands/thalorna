@@ -5,7 +5,9 @@ type: lore
 subType: folk
 description: "The Deep Folk: ancient stone-wrights of mountain and forge, vanishingly rare, living in the cliff faces of the world's high places in cities that read as weathered rock."
 tags: [lore, lineage]
-data: {packFolder: settinglore}
+data:
+  packFolder: settinglore
+  english: {demonym: "Khazari", reading: "kuh-ZAR-ee", plural: "Khazari"}
 ---
 
 Common Names

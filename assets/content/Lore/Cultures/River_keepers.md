@@ -22,6 +22,7 @@ data:
     brow: {straight: 3, heavy: 2, arched: 2, thin: 1}
     mouth: {full: 4, wide: 3, thin: 1, small: 1}
     height: {female: {min: 5' 0", max: 5' 7"}, male: {min: 5' 4", max: 6' 0"}}
+  english: {demonym: "River-keeper", reading: "RIV-er-kee-per"}
 
 # terran_analog: "The riverine fishing peoples of the Congo basin, who traded fish and foreign goods with the foraging bands of the interior. Carries over: villages on the high bank, dugouts, weirs and traps, small plantain gardens, matrilineal reckoning and hereditary trade partners. Departs: no chiefs, no farming villages of any size, and the river itself treated as the host of every guest."
 ---

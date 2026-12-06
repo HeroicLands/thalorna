@@ -5,7 +5,7 @@ type: lore
 subType: folk
 description: "The Human Folk"
 tags: [lore, lineage]
-data: {packFolder: settinglore}
+data: {packFolder: settinglore, english: {demonym: "Human", reading: "HYOO-mun"}}
 ---
 
 Humans live in farming villages, trading towns and great cities, and among

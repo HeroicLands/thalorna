@@ -83,6 +83,7 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
+  english: {demonym: "Magara", reading: "muh-GAR-uh", plural: "Magara"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

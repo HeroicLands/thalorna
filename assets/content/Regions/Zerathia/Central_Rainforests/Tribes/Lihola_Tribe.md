@@ -77,6 +77,7 @@ data:
   parents: []
   relations: {}
   packFolder: centralrainforests
+  english: {demonym: "Lihola", reading: "lih-HOH-luh", plural: "Lihola"}
 sohl: {system: {commonSkills: [ekpelulng]}}
 ---
 

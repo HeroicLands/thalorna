@@ -92,6 +92,7 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
+  english: {demonym: "Talumeng", reading: "TAH-loo-meng", plural: "Talumeng"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

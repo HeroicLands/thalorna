@@ -62,6 +62,7 @@ data:
     brow: {straight: 4, heavy: 2, bushy: 2, arched: 1}
     mouth: {full: 3, thin: 3, wide: 2, small: 1}
     height: {female: {min: 5' 1", max: 5' 9"}, male: {min: 5' 5", max: 6' 2"}}
+  english: {demonym: "Velanthian", reading: "veh-LAN-thee-un", land: "Velanthia"}
 
 # terran_analog: "Kievan Rus and its steppe frontier: river-princes with druzhina retinues on the Dnieper-Volga river system, Cossack-style free frontier hosts under their atamans on the southern frontier, a monastic network that holds grain and literacy, and merchant houses on the rivers, all within reach of the Pontic steppe and its Turkic nomads. Carries over: princely rivalry checked by mutual need, hired frontier cavalry that can change sides, ransom and tribute across the steppe edge, a church-literate courtly speech. Departs: the Aureldian Pantheon in place of Orthodox Christianity, and no single princely seat that outranks the rest."
 ---

@@ -100,6 +100,7 @@ data:
     empireakhlth: unaligned
     jcklsthmrchs: unaligned
   packFolder: xerathia
+  english: {demonym: "Hasembe", reading: "hah-SEM-bay", plural: "Hasembe"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

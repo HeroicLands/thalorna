@@ -20,6 +20,11 @@ data:
     brow: {straight: 4, heavy: 3, bushy: 1, arched: 1}
     mouth: {wide: 3, thin: 3, full: 2, small: 1}
     height: {female: {min: 5' 3", max: 5' 10"}, male: {min: 5' 8", max: 6' 3"}}
+  english:
+    demonym: "Hwenhatoutsou"
+    reading: "hwen-hah-TOO-tsoo"
+    plural: "Hwenhatoutsou"
+    land: "Hwenhatou"
 ---
 
 The Hwenhatoutsou are the tribes of [[place-blackwilds|the Black Wilds]], _Hwenhatou_: the steppe and broken hill-country that lies north of the [[affiliation-tantsouempr|Empire of Tantsou]], beyond the northern marches, where [[lore-grukarfolk|Grukar]] nests lie. They are horse-riders who live from grazing, and their wells and grazing grounds are what they fight over.

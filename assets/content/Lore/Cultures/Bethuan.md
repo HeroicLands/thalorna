@@ -80,6 +80,7 @@ data:
     brow: {arched: 3, heavy: 2, bushy: 2, straight: 1}
     mouth: {full: 4, wide: 2, thin: 1, small: 1}
     height: {female: {min: 5' 4", max: 6' 0"}, male: {min: 5' 5", max: 5' 11"}}
+  english: {demonym: "Bethuan", reading: "BETH-oo-un", land: "Bethua"}
 
 # terran_analog: "Maghreb and Carthage (Mediterranean coast shading into the Saharan interior): a naval, mercantile coast state. Carries over: seafaring, fleets and privateering, a patron relationship with the Nile-valley empire. Departs: a matriarchy in which men are property, with sworn eunuch-warriors (Spadai) as the one armed exception and a women's open-hand martial art; no real-world counterpart for that order."
 ---
