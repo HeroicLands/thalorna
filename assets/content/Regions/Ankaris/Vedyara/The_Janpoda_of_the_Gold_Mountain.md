@@ -71,8 +71,6 @@ sohl: {system: {commonSkills: [vedyarlng]}}
 
 The **Suvargeri Janpoda** sits on a mountain of gold and has made nobody rich from it in fifteen centuries. It is the federation of the villages of the [[place-bharavarivr|Bharava highlands]], thirty-five thousand people governed jointly through three great temples of [[affiliation-mahajaya|Mahajaya]] that ring the slopes of the gold-bearing mountain the janpoda is named for: _suvorna_ (gold), _girka_ (mountain). It is one of the wealthier and more elaborately governed janpodas of the [[affiliation-janpdsvdyr|Mahva-Sangra]], and every Vedyari treatise on political economy takes it as the case-study in how a temple-republic holds mineral wealth without failing and without turning itself into a kingdom. The janpoda holds the land of [[place-suvargerijnpd|Suvargeri Janpoda]], and it is known beyond its borders for its gold, its jewelers and its constitution, in that order.
 
-That it has neither failed nor become a kingdom in fifteen centuries is the central political fact of Suvargeri.
-
 The place to understand it is the rail of [[place-weighingstn|the weighing-station]] at [Middle Suvargeri]{.name data-type="place/site"} on the night of a new moon, when the clerk reads the month's gold aloud. A clerk who has done it for twenty years will tell a stranger at the rail what the ceremony is for. "Everything that came out of the mountain this month is on that table. You will hear the weight, and so will every household in the valleys by tomorrow. That is the whole of our law: nobody gets rich here in the dark."
 
 ## The Mountain and Where the Gold Goes
@@ -111,7 +109,7 @@ Suvargeri keeps the ordinary Vedyari order of stations with one Suvargeri specia
 - **The distribution share** is the last quarter, paid out yearly to every Suvargeri household. The payment is by household and not by head, so a household of two takes what a household of ten takes, and the gold does not gather again in the larger families.
 - **Personal accumulation** is capped. No household may hold more than a set weight of gold in any form, at present about twelve ounces. A household's excess is deposited in the common treasury, where it earns a small yearly return and remains the household's to draw on request.
 
-The provisions came in one at a time across fifteen centuries, each sabhra amendment following some near-failure of the arrangement before it. The cap on personal holdings is six centuries old: a wealthy family tried to buy an amendment to the panning rolls in its own favor, the attempt was discovered, the family was stripped of all its gold and exiled, and the cap was written into law.
+The provisions came in one at a time across fifteen centuries, each sabhra amendment following some near-failure of the arrangement before it. The cap on personal holdings is six centuries old (see _History_ below).
 
 A foreign buyer should understand what the cap means for him. No household holds more than twelve ounces, so there is no private hoard inside the territory to buy, and a man who goes looking for one is looking for a household that is breaking the law.
 
@@ -128,8 +126,6 @@ The [Weighing]{.name data-type="lore/custom"} is Suvargeri's own rite. At each n
 The gold is read aloud at the rail every new moon, and this season the figure is in question. Last moon's gold reads lighter than the panning families' own count when checked against the Reckoners' College's assay constants, and the convening priest, Podmashri Kaneka-Hasta of Middle Suvargeri, has to see an examiner up from Chendrapur before the next weighing. A buyer at the edge of the territory is also selling more gold to the coast than the distribution share explains, which points to a household holding more than the cap allows.
 
 Among **The Twenty-Eight**, a family head means to name his daughter to the family's seat while he lives to defend it, and no woman has sat at that table. The quarterly meeting decides it, and each of the other twenty-seven has been promised something by one side or the other.
-
-The Assembly of the Compact would like a sixth seat and the gold behind it, and the Twenty-Eight would like the cap kept exactly where it is. Suvargeri stays outside the Compact by its own constitution, and the janpoda's gold reaches the coast anyway.
 
 ## Defense
 

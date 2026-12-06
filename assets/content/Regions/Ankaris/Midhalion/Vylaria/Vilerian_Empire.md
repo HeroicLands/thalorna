@@ -143,7 +143,7 @@ The Founder's line held the throne for the first ninety-five years. The first Or
 
 Three centuries of conquest followed. The legions fought west and north-west for the best part of that time ([[lore-westernwars|The Western Wars]]). About 224 the high priesthood of [[place-nartum|Nartun]] refused obedience to an Orzas who would not proscribe [[affiliation-blackflame|the Black Flame]], and the [[affiliation-hlykngdmnrtm|kingdom]] has stood apart since ([[lore-nartumrefuse|Nartun Refuses the Empire]]). After [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] broke at [[affiliation-kngdmmrdd|Amradad]]'s walls, the eastern legions raised a line of hill forts across Taruzel's islands ([[lore-easternline|The Eastern Line]]), and the imperial archive on Arvel burned ([[lore-archivefire|The Archive Fire]]). In 377 the Orzas [Barnakis]{.name data-type="being/npc"} sent the strongest field army the Empire had across the sea to the Khelathi delta, and its commander was crowned there ([[lore-deltaexped|The Delta Expedition]]). He died in 389 with no heir named, and for sixteen years the guard, the Senate and the legions of Moktur each carried an eagle before an Orzas of their own ([[lore-brkensuccsn|The Broken Succession]]). The legions fought one another at [[place-olcassafld|the Blood-field of Olkassa]] (Olkassa) in Hilen ([[lore-olcassabtl|The Battle of Olkassa]]), the dole failed and the capital burned ([[lore-greatburnng|The Great Burning]]), and about 406 [Makandas]{.name data-type="being/npc"} took the city and founded House Helarkales ([[lore-restorehouse|The Restoration]]). His successor [Arzanas]{.name data-type="being/npc"} closed the western conquests and gave the Empire the institutions it keeps ([[lore-arzanasedict|The Edicts of Arzanas]]). The historians divide the years of [[lore-commoncal|the Vilérian Calendar]] into eight ages ([[lore-vylariages|The Vilérian Ages]]), and these events fall in the first five.
 
-At its height the empire held most of western Ankaris, from the forests of [[place-vrystwald|Vristwald]] to the edge of the [[place-dunharargn|Dunhari deserts]], and from the shores of [[place-elavendre|Élavendre]] to the harbors of Taruzel. Its legions were unmatched, its bureaucracy efficient, and its culture the measure every other was held against.
+At its height the empire held most of western Ankaris, from the forests of [[place-vrystwald|Vristwald]] to the edge of the [[place-dunharargn|Dunhari deserts]], and from the shores of [[place-elavendre|Élavendre]] to the harbors of Taruzel. No army in the west could face its legions, its offices governed and taxed every province, and its culture was the measure every other was held against.
 
 ### The Decline
 
@@ -163,7 +163,7 @@ The calendar is a product of Vilérian political authority, not a feature of the
 
 ## Culture and Society
 
-The [[lore-vylarianclt|Vilérian]] note gives the people's manners and what they hold a person owes. In brief, Vilérian culture is sophisticated, proud and haunted by the memory of greatness. The cities set magnificent temples, forums and aqueducts beside crumbling tenements and neglected public works. The aristocracy clings to the old forms: elaborate social hierarchy, patronage networks, and a Senate that still debates while its authority erodes.
+The [[lore-vylarianclt|Vilérian]] note gives the people's manners and what they hold a person owes. In brief, Vilérians are proud and live in the memory of greatness, and their cities show both: magnificent temples, forums and aqueducts stand beside crumbling tenements and neglected public works. The aristocracy clings to the old forms: elaborate social hierarchy, patronage networks, and a Senate that still debates while its authority erodes.
 
 Society is stratified, and the ladder is short to state:
 
@@ -176,7 +176,7 @@ Mobility exists and is limited, and the gap between the senatorial elite and the
 
 Vilérians are renowned craftsmen and traders. [[miscgear-vylsteel|Vilérian Steel]], an alloy produced by the empire's metalsmiths, is prized across Ankaris for its strength and resilience; the secret of its forging is jealously guarded, and weapons and armor made of it command extraordinary prices.
 
-Education, rhetoric and law are central to Vilérian identity. The legal tradition is the most sophisticated in Ankaris, and courts across the continent have adopted or adapted Vilérian law. A Vilérian of means is expected to be well spoken and to know the classics, but reading and composing continuous text is a narrower skill: it belongs to the clergy, the professional scribes and a minority of the nobility, and most of the rest keep a scribe.
+Education, rhetoric and law are central to Vilérian identity. Vilérian law is the most widely borrowed in Ankaris: courts across the continent have adopted or adapted it. A Vilérian of means is expected to be well spoken and to know the classics, but reading and composing continuous text is a narrower skill: it belongs to the clergy, the professional scribes and a minority of the nobility, and most of the rest keep a scribe.
 
 ## Government
 
@@ -195,7 +195,7 @@ Weak emperors become puppets of the Senate or the Order; strong ones face conspi
 
 Worship of the gods of the [[affiliation-arldnpnthn|Aureldian Pantheon]] is the state religion, and [[lore-ardavondty|Árdavon]] (order, justice and honorable struggle) holds the highest place as patron of the empire, in name at least. Vilérian religious life is far busier and more disorderly than the official picture.
 
-Viléria is remarkably tolerant of other faiths and remarkably fickle about them. The empire has always absorbed the religions of the peoples it conquered, and the capital is a bazaar of competing cults, temples and movements. Aureldian temples dominate the old city. [[affiliation-ashanpnthn|Ashaian fire-shrines]] draw fashionable devotees, [[affiliation-asguardian|Asguardian warrior-cults]] draw military officers, and mystery traditions from Helionis offer initiation to a curious aristocracy. New movements arrive every season, enjoy a burst of court patronage, and either take root or fade. The Senate and the great families use religious patronage as a political tool: backing a temple signals allegiance, builds a network and undercuts a rival.
+Viléria takes up other faiths readily and drops them as readily. The empire has always absorbed the religions of the peoples it conquered, and the capital is a bazaar of competing cults, temples and movements. Aureldian temples dominate the old city. [[affiliation-ashanpnthn|Ashaian fire-shrines]] draw fashionable devotees, [[affiliation-asguardian|Asguardian warrior-cults]] draw military officers, and mystery traditions from Helionis offer initiation to a curious aristocracy. New movements arrive every season, enjoy a burst of court patronage, and either take root or fade. The Senate and the great families use religious patronage as a political tool: backing a temple signals allegiance, builds a network and undercuts a rival.
 
 The [[affiliation-imperialcult|Imperial Cult]], the veneration of deceased emperors as divine or half-divine, is the one institution that cuts across all of this. Temples to deified emperors stand in every city, the Emperor himself holds the office of Sarnaks Maldor, a Senate-named _holzathos_ administers the cult as his officer and hears the oaths sworn in court, and taking part in the cult is a religious act and a declaration of political loyalty at once. It binds subjects of every faith to one ritual of allegiance.
 
@@ -207,7 +207,7 @@ The [[affiliation-ordoarcanis|Thordimalon]] has its deepest roots in Viléria. C
 
 The Order guards arcane talent jealously. Every child who shows magical aptitude is expected to be reported to it and enrolled in its academies. A practitioner outside its control is hunted as a rogue mage, which can mean anything from forced enrollment to imprisonment to death, depending on how great a threat the Order judges him.
 
-The Order and the imperial government need each other and do not trust each other. The Order supplies magical support, intelligence and enforcement; the empire grants it legal authority and protection. The Order has its own agenda, and its leaders do not always agree with the Emperor or the Senate.
+The Order and the imperial government need each other and do not trust each other. The Order supplies magical support, intelligence and enforcement; the empire grants it legal authority and protection. The Order serves its own ends, and its leaders do not always agree with the Emperor or the Senate.
 
 ## Population and Scale
 
@@ -222,12 +222,12 @@ A census clerk of the Scribal Guild, asked how large the empire is, answers in t
 | [[affiliation-ctysttshlns\|Helionis]] | another 1,200,000 | practically independent; a province on paper   |
 | [[place-byzariargn\|Bizaria]]         | about 1,200,000   | annexed in law, governed by its own councils   |
 
-Some **21 million** people live under direct imperial governance in the four core provinces, and about twenty-three million if Bizaria, annexed in law, and Helionis, tied to the empire in form only, are counted. These are the numbers of a great power, and a fraction of what the empire commanded at its height, when its writ ran across most of the continent and its subjects numbered many tens of millions. The capital's nearly a million mouths are fed by Hilen's grain, Salkalon's fisheries and seaborne imports, and the granaries and markets of the [[affiliation-verdanorzara|Veramus of the Grain]], the same logistics that make so large a city possible at all.
+Some **21 million** people live under direct imperial governance in the four core provinces, and about twenty-three million if Bizaria, annexed in law, and Helionis, tied to the empire in form only, are counted. These are the numbers of a great power, and a fraction of what the empire commanded at its height, when its writ ran across most of the continent and its subjects numbered many tens of millions. The capital's nearly a million mouths are fed by Hilen's grain, Salkalon's fisheries and seaborne imports, and the granaries and markets of the [[affiliation-verdanorzara|Veramus of the Grain]].
 
 ## The Four Provinces
 
 [[affiliation-provinclys|Alessa]]
-: the heartland, holding the capital and the Senate; the most urban and politically sophisticated province, home to the oldest senatorial families and the seat of the Thordimalon.
+: the heartland, holding the capital and the Senate; the most urban province and the center of imperial politics, home to the oldest senatorial families and the seat of the Thordimalon.
 
 [[affiliation-provnchyln|Hilen]]
 : the breadbasket, whose fertile lowlands grow grain, wine and olive oil; its landed aristocracy is conservative, traditionalist and resistant to change.
@@ -248,7 +248,7 @@ The navy is still competent and holds key points in the [[place-vylarianse|Vilé
 
 ## Relations
 
-The long shadow of empire defines Viléria's dealings with its neighbors.
+Most of Viléria's neighbors were once its provinces or its enemies.
 
 - **The [[affiliation-kngdmprvnz|Kingdom of Provénzia]] and the [[affiliation-kingdmtrvn|Kingdom of Tarvénia]]** were provinces once and keep a strong Vilérian cultural stamp, and both guard their independence fiercely.
 - **[[affiliation-cnfdrtntrzlnstts|Taruzel]]** won its independence roughly twelve years ago, and relations remain tense: the empire has not forgotten the humiliation, and Taruzelian merchant guilds are pushing hard into markets the empire once dominated.
