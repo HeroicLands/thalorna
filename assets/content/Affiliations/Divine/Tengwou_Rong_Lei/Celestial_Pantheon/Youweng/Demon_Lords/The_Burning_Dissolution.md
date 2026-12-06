@@ -51,7 +51,7 @@ data:
   economy: [lore-tantsoucrncy]
   lore: [nuohodty]
   parents: [tengwouronglei]
-  relations: {tengwouronglei: aligned, youweng: aligned}
+  relations: {tengwouronglei: nemesis, youweng: aligned}
   packFolder: demonlords
 sohl: {system: {commonSkills: []}}
 ---
@@ -62,15 +62,19 @@ In the Nwoho cultus, where [[affiliation-nuowo|Nwowo]]'s Bureau of Returns (Nwo 
 
 The [[lore-tanchei|Tanchei]] teach that Nwoho was born from a jurisdictional failure: a moment in the early cycles of the celestial administration when the Bureau of Returns and the Bureau of Transformation issued contradictory directives regarding the same cosmic material. The resulting conflict—dissolution and transformation applied simultaneously to the same thing—produced an entity that embodies both functions taken to their most destructive extreme.
 
-Nwoho is invoked (never worshipped) by those who wish to destroy something so completely that the celestial administration itself loses track of it. This is, needless to say, illegal under celestial law. The equivalent of [[affiliation-sekran|The Arcane Inquisition]] (the Sekran) within the Tantsou system—the Celestial Marshals (Teng Wozhwo)—treat any evidence of Nwoho invocation as a matter of the highest urgency.
+Nwoho is invoked (never worshipped) by those who wish to destroy something so completely that the celestial administration itself loses track of it. Celestial law forbids it. The equivalent of [[affiliation-sekran|The Arcane Inquisition]] (the Sekran) within the Tantsou system—the Celestial Marshals (Teng Wozhwo)—treat any evidence of Nwoho invocation as a matter of the highest urgency.
 
 ### Mortal Cultus: The Nwotsou Rwi
 
-The orthodox Tantheological claim that Nwoho is "invoked, never worshipped" has become empirically false. The [[affiliation-nuotsourui|Nwotsou Rwi]]—the Cult of the Forsaken—has taken Nwoho as its primary celestial patron, and it worships the Unmaker openly within its secret gatherings. The cult's doctrine of _destruction total and everlasting_ is a direct invocation of Nwoho's domain: the dissolution that does not feed a cycle of renewal, the fire that annihilates without remainder. The cult's suicide incendiaries, its archive burnings, and its public atrocities at festivals are all dedicated to Nwoho, and the small rituals its operatives perform before a strike invoke the Unmaker's name.
+The orthodox Tantheological claim that Nwoho is "invoked, never worshipped" is false in practice. The [[affiliation-nuotsourui|Nwotsou Rwi]]—the Cult of the Forsaken—has taken Nwoho as its primary celestial patron, and it worships the Unmaker openly within its secret gatherings. The cult's doctrine of _destruction total and everlasting_ is a direct invocation of Nwoho's domain: the dissolution that does not feed a cycle of renewal, the fire that annihilates without remainder. The cult's suicide incendiaries, its archive burnings, and its public atrocities at festivals are all dedicated to Nwoho, and the small rituals its operatives perform before a strike invoke the Unmaker's name.
 
-The Celestial Marshals are aware of this development and regard it as the single most alarming religious innovation within the empire's borders in centuries. Imperial suppression of the cult has, to date, been unsuccessful.
+The Celestial Marshals know of the cult's worship and regard it as the most alarming religious innovation within the empire's borders in centuries. Imperial suppression has not broken the cult.
 
-### See Also
+## Outside the Ladder
+
+Once [[affiliation-wantou|Wantou]]'s Bureau of All Records notices a member, it opens a file on them, and the cult is finished with them. Where an orthodox clerk fears being struck from the rolls, here the catastrophe is being entered on them.
+
+## See Also
 
 [[affiliation-nuotsourui|Nwotsou Rwi]]
 : The cult that has taken Nwoho as its primary patron
@@ -81,6 +85,5 @@ The Celestial Marshals are aware of this development and regard it as the single
 [[affiliation-tengwouronglei|Tengwou Rong Lei]]
 : The Celestial Bureaucracy whose failures produced Nwoho
 
-## Outside the Ladder
-
-A person [[affiliation-wantou|Wantou]]'s Bureau of All Records has noticed has a file opened and the forgery known, and the cult is finished with them. Where an orthodox clerk fears being struck from the rolls, here the catastrophe is being entered on them.
+[[affiliation-yozhuo|Yozhwo]]
+: The Custodian of Lost Seals, whose counterfeit seals Nwoho has employed

@@ -33,8 +33,10 @@ data:
         description: >-
           Head of a clan-nation, who speaks for it at the Lubemo.
     offices:
-      Convener: >-
-        Summons the Great Lubemo, keeps its order of speaking and speaks last; held by the Ruwozi paramount.
+      Convener:
+        description: >-
+          Summons the Great Lubemo, keeps its order of speaking and speaks last; held by the Ruwozi paramount.
+        heldBy: 3
   seat: hetolubemo
   population: {actual: null}
   economy: []

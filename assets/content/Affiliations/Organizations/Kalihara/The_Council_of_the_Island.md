@@ -33,18 +33,30 @@ data:
         description: >-
           Holds a seat in the Council: an Elder for the lineage the Elder heads, or a custodian for the works in the custodian's charge, with a Councilor for the ports beside them.
     offices:
-      Speaker for the Island: >-
-        Held by a Councilor. Presides at the Council's sessions and answers any foreign power on its behalf. The Speaker keeps a house at Ilovanu.
-      Councilor of the Ports: >-
-        Held by a Councilor. Sits for the four ports, which run under a structure apart from the interior's, and speaks to the trade, the foreign quarters and what the harbor-wardens report.
-      Councilor for a Charge: >-
-        Held by a Councilor. A custodian seated for the works in the custodian's charge. Holds the procedure; the decision rests with the Council.
-      Councilor for a Lineage: >-
-        Held by a Councilor. An Elder seated for the lineage the Elder heads, with its lands, its memory and its share of what the island knows.
-      Keeper of the Record: >-
-        Held by a Recorder. Keeps the record of the Council's decisions in the long raised hall above the landing at Ithorinu, held in memory by the lineage and recited afresh in every Tenth-Year Walk.
-      Envoy: >-
-        Held by a Councilor. Sent abroad on the Council's business, briefed in what to say and, more carefully, in what not to.
+      Speaker for the Island:
+        description: >-
+          Held by a Councilor. Presides at the Council's sessions and answers any foreign power on its behalf. The Speaker keeps a house at Ilovanu.
+        heldBy: 3
+      Councilor of the Ports:
+        description: >-
+          Held by a Councilor. Sits for the four ports, which run under a structure apart from the interior's, and speaks to the trade, the foreign quarters and what the harbor-wardens report.
+        heldBy: 3
+      Councilor for a Charge:
+        description: >-
+          Held by a Councilor. A custodian seated for the works in the custodian's charge. Holds the procedure; the decision rests with the Council.
+        heldBy: 3
+      Councilor for a Lineage:
+        description: >-
+          Held by a Councilor. An Elder seated for the lineage the Elder heads, with its lands, its memory and its share of what the island knows.
+        heldBy: 3
+      Keeper of the Record:
+        description: >-
+          Held by a Recorder. Keeps the record of the Council's decisions in the long raised hall above the landing at Ithorinu, held in memory by the lineage and recited afresh in every Tenth-Year Walk.
+        heldBy: 2
+      Envoy:
+        description: >-
+          Held by a Councilor. Sent abroad on the Council's business, briefed in what to say and, more carefully, in what not to.
+        heldBy: 3
   seat: ilovanu
   population: {actual: null}
   economy: []

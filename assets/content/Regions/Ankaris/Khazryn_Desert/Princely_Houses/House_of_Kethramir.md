@@ -33,12 +33,18 @@ data:
         description: >-
           A senior kinsman whose counsel binds the prince in practice if not in form, and who goes with the prince to the Council.
     offices:
-      Head of the House of Kethramír: >-
-        Held by a Kinsman of the House. Heads the house, keeps its court at Amradad and its claim to the city, and sits at the Council of the Princes.
-      Keeper of the Commentary: >-
-        Held by a Kinsman of the House who is a Delkoshekh. Keeps the oldest commentary the house owns, which the fourth lineage is held to have brought down with the order of the gods and the count of the days.
-      Copyist of the Court: >-
-        Held by one Of the Court. Copies the house's works for the schools of Amradad and the ports, and for the caravans going east.
+      Head of the House of Kethramír:
+        description: >-
+          Held by a Kinsman of the House. Heads the house, keeps its court at Amradad and its claim to the city, and sits at the Council of the Princes.
+        heldBy: 2
+      Keeper of the Commentary:
+        description: >-
+          Held by a Kinsman of the House who is a Delkoshekh. Keeps the oldest commentary the house owns, which the fourth lineage is held to have brought down with the order of the gods and the count of the days.
+        heldBy: 2
+      Copyist of the Court:
+        description: >-
+          Held by one Of the Court. Copies the house's works for the schools of Amradad and the ports, and for the caravans going east.
+        heldBy: 1
   seat: null
   range: [kethramir]
   population: {actual: 600}

@@ -40,26 +40,46 @@ data:
         description: >-
           "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles and holds the calculations that predict when an age will end.
     offices:
-      Ish'tq'an: >-
-        Star-Voice—senior priest of the observatory, who must hold mastery of mathematics and astronomy and is examined on it, not appointed to it. Held by a Ch'alishbal or a Ch'alish Tq'an.
-      Keeper of the Star-Houses: >-
-        Holds the ish'ilan ch'umbal where the most sacred codices are kept, and the list of those authorized to consult them. Held by a Ch'alishbal.
-      Warden of the Moon-Houses: >-
-        Keeps the ch'umbal ts'uqal and their record of the lunar cycle, on which all ritual timing depends. Held by a Ch'alishbal.
-      Master of the Monoliths: >-
-        Maintains the aligned sighting stones that fix the solstice positions, and checks them against the record each year. Held by a Ch'alishbal.
-      Reckoner of Conjunctions: >-
-        Computes the planetary meetings of the Tq'an Cycle and issues the auspicious and forbidden days to every other branch. Held by a Ch'alishbal.
-      Scribe-Master: >-
-        Trains the hands that render the glyphs, and rules on which copies of a damaged codex are to be trusted. Held by a Ch'alishbal.
-      Master of Inks: >-
-        Oversees the making of bark-paper and the mixing of pigments, each stage conducted as ritual action rather than craft. Held by a Ch'alishbal.
-      Keeper of the First Codex: >-
-        Holds the doctrine that all human calendars are imperfect copies of the goddess's original, and the record of every correction made toward it. Held by a Ch'alishbal.
-      Ch'alish: >-
-        "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
-      Presiding Ch'alish Tq'an: >-
-        The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
+      Ish'tq'an:
+        description: >-
+          Star-Voice—senior priest of the observatory, who must hold mastery of mathematics and astronomy and is examined on it, not appointed to it. Held by a Ch'alishbal or a Ch'alish Tq'an.
+        heldBy: 3
+      Keeper of the Star-Houses:
+        description: >-
+          Holds the ish'ilan ch'umbal where the most sacred codices are kept, and the list of those authorized to consult them. Held by a Ch'alishbal.
+        heldBy: 3
+      Warden of the Moon-Houses:
+        description: >-
+          Keeps the ch'umbal ts'uqal and their record of the lunar cycle, on which all ritual timing depends. Held by a Ch'alishbal.
+        heldBy: 3
+      Master of the Monoliths:
+        description: >-
+          Maintains the aligned sighting stones that fix the solstice positions, and checks them against the record each year. Held by a Ch'alishbal.
+        heldBy: 3
+      Reckoner of Conjunctions:
+        description: >-
+          Computes the planetary meetings of the Tq'an Cycle and issues the auspicious and forbidden days to every other branch. Held by a Ch'alishbal.
+        heldBy: 3
+      Scribe-Master:
+        description: >-
+          Trains the hands that render the glyphs, and rules on which copies of a damaged codex are to be trusted. Held by a Ch'alishbal.
+        heldBy: 3
+      Master of Inks:
+        description: >-
+          Oversees the making of bark-paper and the mixing of pigments, each stage conducted as ritual action rather than craft. Held by a Ch'alishbal.
+        heldBy: 3
+      Keeper of the First Codex:
+        description: >-
+          Holds the doctrine that all human calendars are imperfect copies of the goddess's original, and the record of every correction made toward it. Held by a Ch'alishbal.
+        heldBy: 3
+      Ch'alish:
+        description: >-
+          "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
+        heldBy: 3
+      Presiding Ch'alish Tq'an:
+        description: >-
+          The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
+        heldBy: 4
   seat: null
   range: [centralkiichchik, southkiichchik]
   population: {actual: null}

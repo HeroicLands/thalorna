@@ -23,7 +23,7 @@ The Yaiwo work within the cosmology of the [[lore-celestlrdr|Celestial Order]]. 
 
 **Body and spirit together.** Body and spirit are two sortings of one person, and the Yaiwo treat both: with meditation to settle the flow of Lei, with petitions to the celestial bureaus asking that the patient's classification be restored, and with rites that set the patient back in step with the cosmic order.
 
-The [Mandate of Health]{.name data-type="lore/theology"}. As the Emperor's [[lore-mandatehvn|Mandate of Heaven]] keeps the empire in order, the healer's Mandate of Health keeps its people in order. Every person is classified to do a work—fight, study, farm—and a sickness that stops the work is a fault in the classification. The Yaiwo keep bodies sorted so that each person can do what the Great Sorting assigned.
+**The [Mandate of Health]{.name data-type="lore/theology"}.** As the Emperor's [[lore-mandatehvn|Mandate of Heaven]] keeps the empire in order, the healer's Mandate of Health keeps its people in order. Every person is classified to do a work—fight, study, farm—and a sickness that stops the work is a fault in the classification. The Yaiwo keep bodies sorted so that each person can do what the Great Sorting assigned.
 
 ## The Herb-Masters
 

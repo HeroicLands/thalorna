@@ -462,7 +462,7 @@ He holds the Circle's standing as Hirvskáld, a court skald in formal service to
 
 Knilthann is court skald of the [[affiliation-kingdmtrgd|Kingdom of Targud]], whose verse is the realm's memory and whose standing belongs to the [[affiliation-skaldscrcl|Skalds' Circle]].
 
-Knilthann was born into the [Skraldumak clan]{.name data-type="affiliation/lineage"} during an age when the old ways still held dominion over the hearts of the northern peoples. His father, a respected warrior-poet, recognized early the boy's gift for memorization and the peculiar cadence of his voice—a voice that could carry across mead-halls and mountainous valleys alike. At seven years, Knilthann was apprenticed to the Stóraldstjori [Hvarnmil Skalfendik]{.name data-type="being/npc"}, a famed storyteller whose repertoire encompassed the entire history of the [[affiliation-kingdmtrgd|Kingdom of Targud]] and the exploits of its greatest heroes. For thirty years, he learned the words of the ancient sagas and their spirit—the pauses that make hearts quicken, the inflections that bring tears to hardened warriors' eyes, the rhythms that echo in memory long after the final verse.
+Knilthann was born into the [Skraldumak clan]{.name data-type="affiliation/lineage"} during an age when the old ways still held dominion over the hearts of the northern peoples. His father, a respected warrior-poet, recognized early the boy's gift for memorization and the peculiar cadence of his voice—a voice that could carry across mead-halls and mountainous valleys alike. At seven years, Knilthann was apprenticed to the Stóraldstjori [Hvarnmil Skalfendik]{.name data-type="being/npc"}, a famed storyteller whose repertoire encompassed the entire history of the [[affiliation-kingdmtrgd|Kingdom of Targud]] and the exploits of its greatest heroes. For fifteen years, he learned the words of the ancient sagas and their spirit—the pauses that make hearts quicken, the inflections that bring tears to hardened warriors' eyes, the rhythms that echo in memory long after the final verse.
 
 **The Skald's Mastery**
 
@@ -470,7 +470,7 @@ As a young man, Knilthann earned his scar defending the honor of [[affiliation-s
 
 **The Current Twilight**
 
-Now at forty-three winters, Knilthann, who sings the sagas that keep the levy at [[place-tvalgard|Tvalgard]] from forgetting what it is fighting for, maintains an almost religious adherence to the traditional methods of his craft. His vast wealth and position allow him to be selective in his commissions, accepting only those performances that align with the authentic traditions he has spent a lifetime perfecting. Yet the world around him shifts in ways both subtle and deep. Younger skalds arrive in the great halls with new compositions, introducing foreign melodies and new tales that draw the applause of lords and ladies alike. Where once his voice alone could command silence and rapt attention, he now finds himself competing with spectacle and novelty. This reality sits uneasily with him, though he masks it beneath layers of gravitas and nostalgic wisdom.
+Now at forty-two winters, Knilthann, who sings the sagas that keep the levy at [[place-tvalgard|Tvalgard]] from forgetting what it is fighting for, maintains an almost religious adherence to the traditional methods of his craft. His vast wealth and position allow him to be selective in his commissions, accepting only those performances that align with the authentic traditions he has spent a lifetime perfecting. Yet the world around him shifts in ways both subtle and deep. Younger skalds arrive in the great halls with new compositions, introducing foreign melodies and new tales that draw the applause of lords and ladies alike. Where once his voice alone could command silence and rapt attention, he now finds himself competing with spectacle and novelty. This reality sits uneasily with him, though he masks it beneath layers of gravitas and nostalgic wisdom.
 
 ## Psyche
 
@@ -493,7 +493,7 @@ Encyclopedic Memory
 : He has committed to perfect recollection the vast corpus of northern sagas, genealogies, historical chronicles, and mythological narratives—a living library of accumulated cultural knowledge.
 
 Unquestionable Authority
-: His thirty-year reputation and position within the Skalds' Circle grant him unequaled credibility when authenticating tales, resolving disputes about proper traditions, and influencing cultural opinion among the nobility.
+: His twenty-year reputation and position within the Skalds' Circle grant him unequaled credibility when authenticating tales, resolving disputes about proper traditions, and influencing cultural opinion among the nobility.
 
 Seasoned Warrior's Discipline
 : Though he has long abandoned combat, his youth spent among fighters has given him understanding of warfare, strategy, and the warrior's code that lends authenticity to his martial narratives.

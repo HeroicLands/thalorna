@@ -29,11 +29,21 @@ data:
         title: Citizen
         description: "Of the citizen body by descent, voting in the assembly and serving in the militia. A citizen is not yet a member of the council."
     offices:
-      Arsir: "Held by a Citizen, for a year. Presiding magistrate, who names the year and hands it back, while the assembly remains sovereign throughout."
-      Strátimor: "Held by a Citizen, elected without limit of terms. Commander of the forces of Kostaros, the one officer the citizens elect rather than allot."
-      Councilor: "Held by a Citizen, chosen by lot for one year and never twice. Member of the council that prepares the assembly's business."
-      Magistrate: "Held by a Citizen, elected or allotted for a year. Officer of the city's markets, walls, treasury or courts, audited at the end of the year."
-      Auditor: "Held by a Citizen. Examiner to whom the magistrates answer for their accounts."
+      Arsir:
+        description: "Held by a Citizen, for a year. Presiding magistrate, who names the year and hands it back, while the assembly remains sovereign throughout."
+        heldBy: 4
+      Strátimor:
+        description: "Held by a Citizen, elected without limit of terms. Commander of the forces of Kostaros, the one officer the citizens elect rather than allot."
+        heldBy: 4
+      Councilor:
+        description: "Held by a Citizen, chosen by lot for one year and never twice. Member of the council that prepares the assembly's business."
+        heldBy: 4
+      Magistrate:
+        description: "Held by a Citizen, elected or allotted for a year. Officer of the city's markets, walls, treasury or courts, audited at the end of the year."
+        heldBy: 4
+      Auditor:
+        description: "Held by a Citizen. Examiner to whom the magistrates answer for their accounts."
+        heldBy: 4
   seat: kostaros2
   population: {actual: 70000}
   territorial_population: {actual: 70000}

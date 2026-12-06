@@ -29,16 +29,26 @@ data:
         description: >-
           A sworn member of one of the Irons' stand-clubs, who pays its dues each month after the dole, sits with it at the Racecourse, is buried by it when he dies, and turns out for it in the street when it calls.
     offices:
-      Master of the Irons: >-
-        Held by a Brother of the Stand. Owns the faction's stables, teams and betting books, chooses its drivers, and speaks for the Irons to the throne and to anyone who wants the crowd.
-      Keeper of the Book: >-
-        Held by a Brother of the Stand. Keeps the Irons' betting books and their debts, and sends the men who collect them.
-      Master of the Stables: >-
-        Held by a Brother of the Stand. Keeps the faction's horses in its stables beyond the Clearance, and brings the teams across the line on race days.
-      Captain of a Stand: >-
-        Held by a Brother of the Stand, one to each stand-club. Leads his club at the Racecourse and in the street, collects its dues and answers to the Master for it.
-      First Driver: >-
-        Held by a Brother of the Stand. Drives the Irons' best team in every great race, and is the most famous man in the Warrens while he lives.
+      Master of the Irons:
+        description: >-
+          Held by a Brother of the Stand. Owns the faction's stables, teams and betting books, chooses its drivers, and speaks for the Irons to the throne and to anyone who wants the crowd.
+        heldBy: 2
+      Keeper of the Book:
+        description: >-
+          Held by a Brother of the Stand. Keeps the Irons' betting books and their debts, and sends the men who collect them.
+        heldBy: 2
+      Master of the Stables:
+        description: >-
+          Held by a Brother of the Stand. Keeps the faction's horses in its stables beyond the Clearance, and brings the teams across the line on race days.
+        heldBy: 2
+      Captain of a Stand:
+        description: >-
+          Held by a Brother of the Stand, one to each stand-club. Leads his club at the Racecourse and in the street, collects its dues and answers to the Master for it.
+        heldBy: 2
+      First Driver:
+        description: >-
+          Held by a Brother of the Stand. Drives the Irons' best team in every great race, and is the most famous man in the Warrens while he lives.
+        heldBy: 2
   seat: orzara
   population: {actual: null}
   economy: []

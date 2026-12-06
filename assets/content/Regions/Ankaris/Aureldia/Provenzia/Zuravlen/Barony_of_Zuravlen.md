@@ -23,8 +23,10 @@ data:
         description: >-
           Lives or holds land under the Baron of Zuravlen.
     offices:
-      Baron: >-
-        Held by a Subject of the Lesser Nobility of the realm, who holds the barony of the Earl of Hárivren for the crown. Keeps the barony's courts and records, appoints the graders of Eltrembis for terms of three years, owns the drying yards and takes their share, and brings the barony's levy to the Earl.
+      Baron:
+        description: >-
+          Held by a Subject of the Lesser Nobility of the realm, who holds the barony of the Earl of Hárivren for the crown. Keeps the barony's courts and records, appoints the graders of Eltrembis for terms of three years, owns the drying yards and takes their share, and brings the barony's levy to the Earl.
+        heldBy: 1
   seat: elthrembis
   population: {actual: 12000}
   territorial_population: {actual: 12000}

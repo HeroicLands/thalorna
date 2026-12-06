@@ -37,6 +37,7 @@ data:
     - name: "strátimor"
       definition: "Elected commander of a city-state's forces by land and sea, re-electable without limit"
       common: true
+    - {name: "kléandir"}
   appearanceProfile:
     frame: {light: 3, medium: 6, heavy: 2}
     eye_color: {hazel: 4, brown: 4, dark_brown: 2, blue: 2, grey: 1, amber: 1, green: 1}

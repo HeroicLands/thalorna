@@ -1134,7 +1134,12 @@ description: "" # descriptive title for this affiliation
 tags: [draft]
 data:
   templatePriority: null
-  demonym: ""
+  english: # polity only: the English name of its people; omit for every other subType
+    demonym: "" # English word for one of the people, letters A to Z with no diacritic, capitalized, e.g. Vylarian
+    reading: "" # how English says the demonym, capitals marking the stress, e.g. vy-LAIR-ee-un
+    # adjective: "" # optional; only where English uses one besides the demonym
+    # plural: "" # optional; only where it is not the demonym with an s added
+    land: "" # optional; omit unless English names the land, e.g. Vylaria
   epithet: null
   symbol: null
   governance:
@@ -1321,7 +1326,6 @@ subType: settlement
 description: "" # short description of the settlement
 tags: [draft]
 data:
-  demonym: null # specify if able
   lore: []
   parents: [] # shortcodes of containing places
   population: {actual: null} # the figure, null when unknown, 0 when abandoned
@@ -1363,7 +1367,6 @@ subType: region
 description: "" # Short one-line description of the region
 tags: [draft]
 data:
-  demonym: ""
   lore: [humanflk]
   parents: [] # parent region shortcodes
   population: {actual: 0} # population of region
@@ -1408,7 +1411,6 @@ subType: "" # site, structure, feature, or route
 description: "" # short description of the place
 tags: [draft]
 data:
-  demonym: null # specify if able
   lore: []
   parents: [] # shortcode of the place or polity this one sits within
   population: {actual: 0} # 0 where nobody lives there, which is usual

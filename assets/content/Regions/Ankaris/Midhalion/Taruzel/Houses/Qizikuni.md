@@ -33,12 +33,18 @@ data:
         description: >-
           Kin with the age and standing to sit at the head's table and be heard on the house's loans and ventures.
     offices:
-      Head of the House: >-
-        Held by an Elder of the House. Holds the capital and the seal, sits for the house among the masters of the Auric Compact and on the council of Besikar, and names the heir.
-      Heir: >-
-        Held by Kin of the House. Named by the head; runs a desk of the house's own to learn the firm, and stands as the pledge of the marriage that binds the house to another.
-      Underwriter of the Quay: >-
-        Held by Kin of the House. Prices the risk on a cargo, writes the bond that insures it, and pays when the ship is lost.
+      Head of the House:
+        description: >-
+          Held by an Elder of the House. Holds the capital and the seal, sits for the house among the masters of the Auric Compact and on the council of Besikar, and names the heir.
+        heldBy: 3
+      Heir:
+        description: >-
+          Held by Kin of the House. Named by the head; runs a desk of the house's own to learn the firm, and stands as the pledge of the marriage that binds the house to another.
+        heldBy: 2
+      Underwriter of the Quay:
+        description: >-
+          Held by Kin of the House. Prices the risk on a cargo, writes the bond that insures it, and pays when the ship is lost.
+        heldBy: 2
   seat: besikar2
   population: {actual: null}
   economy: []

@@ -40,26 +40,46 @@ data:
         description: >-
           "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles and holds the calculations that predict when an age will end.
     offices:
-      Ch'alish Pu'itz: >-
-        Master of Sacred Work—head of the branch, and almost always a master mason of long experience rather than a theologian. Held by a Ch'alishbal.
-      Master of the Foundation: >-
-        Conducts Kul'qat Tik'il, the foundation-laying, and rules whether ground is fit to carry what is proposed for it. Held by a Ch'alishbal.
-      Master of the Dedication: >-
-        Conducts Kul'qat Ts'apel at a work's completion, and is the only priest empowered to declare a building finished. Held by a Ch'alishbal.
-      Master of the Cord: >-
-        Sets out the lines and levels, working from the astronomers' alignments, and answers for a structure that is out of true. Held by a Ch'alishbal.
-      Keeper of the Quarries: >-
-        Holds the stone, the obsidian and the lime, and allocates them among the city's competing works. Held by a Ch'alishbal.
-      Master of Mortar: >-
-        Oversees the mixing and the placing of jade into it, and trains the hands that do both. Held by a Ch'alishbal.
-      Warden of the Ruins: >-
-        Keeps the record of what has fallen and why, which the branch reads as the goddess's own working notes rather than as failure. Held by a Ch'alishbal.
-      Keeper of the Craft Rolls: >-
-        Holds the register of masons, plasterers, carvers and carpenters admitted to sacred work, and strikes from it. Held by a Ch'alishbal.
-      Ch'alish: >-
-        "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
-      Presiding Ch'alish Tq'an: >-
-        The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
+      Ch'alish Pu'itz:
+        description: >-
+          Master of Sacred Work—head of the branch, and almost always a master mason of long experience rather than a theologian. Held by a Ch'alishbal.
+        heldBy: 3
+      Master of the Foundation:
+        description: >-
+          Conducts Kul'qat Tik'il, the foundation-laying, and rules whether ground is fit to carry what is proposed for it. Held by a Ch'alishbal.
+        heldBy: 3
+      Master of the Dedication:
+        description: >-
+          Conducts Kul'qat Ts'apel at a work's completion, and is the only priest empowered to declare a building finished. Held by a Ch'alishbal.
+        heldBy: 3
+      Master of the Cord:
+        description: >-
+          Sets out the lines and levels, working from the astronomers' alignments, and answers for a structure that is out of true. Held by a Ch'alishbal.
+        heldBy: 3
+      Keeper of the Quarries:
+        description: >-
+          Holds the stone, the obsidian and the lime, and allocates them among the city's competing works. Held by a Ch'alishbal.
+        heldBy: 3
+      Master of Mortar:
+        description: >-
+          Oversees the mixing and the placing of jade into it, and trains the hands that do both. Held by a Ch'alishbal.
+        heldBy: 3
+      Warden of the Ruins:
+        description: >-
+          Keeps the record of what has fallen and why, which the branch reads as the goddess's own working notes rather than as failure. Held by a Ch'alishbal.
+        heldBy: 3
+      Keeper of the Craft Rolls:
+        description: >-
+          Holds the register of masons, plasterers, carvers and carpenters admitted to sacred work, and strikes from it. Held by a Ch'alishbal.
+        heldBy: 3
+      Ch'alish:
+        description: >-
+          "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
+        heldBy: 3
+      Presiding Ch'alish Tq'an:
+        description: >-
+          The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
+        heldBy: 4
   seat: null
   population: {actual: null}
   economy: []

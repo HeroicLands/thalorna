@@ -33,8 +33,10 @@ data:
         description: >-
           Commanding a crown galley, or a merchant ship taken under the Admiral's flag, by the Admiral's commission.
     offices:
-      Admiral: >-
-        Held by a Captain, the King's Admiral of the realm. Commands the crown's ships and the coasts they guard from Válaren City, commissions their captains, keeps the Admiral's court, and asks the Treasurer for the money to keep them at sea.
+      Admiral:
+        description: >-
+          Held by a Captain, the King's Admiral of the realm. Commands the crown's ships and the coasts they guard from Válaren City, commissions their captains, keeps the Admiral's court, and asks the Treasurer for the money to keep them at sea.
+        heldBy: 3
   seat: valarencity
   population: {actual: null}
   economy: []

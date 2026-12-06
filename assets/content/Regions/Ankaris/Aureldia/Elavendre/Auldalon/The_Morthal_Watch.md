@@ -37,10 +37,14 @@ data:
         description: >-
           Commands the whole Watch under the crown's commission, with the right to take the Warden's place when the Warden falls.
     offices:
-      Warden of Morthal: >-
-        Held by a Captain whom the crown names. Commands the Watch, answers to the crown for the road, and treats with the Áelendan Wardens of the heights through the crown's Liaison to the Tribes.
-      Tally-Serjeant: >-
-        Held by a Post-Serjeant named by the Warden. Keeps the tally-post on the causeway, counts every pack-train, boat-load and party that crosses, turns back the armed and unannounced, and files the count with the sheriff at Sarmelis.
+      Warden of Morthal:
+        description: >-
+          Held by a Captain whom the crown names. Commands the Watch, answers to the crown for the road, and treats with the Áelendan Wardens of the heights through the crown's Liaison to the Tribes.
+        heldBy: 4
+      Tally-Serjeant:
+        description: >-
+          Held by a Post-Serjeant named by the Warden. Keeps the tally-post on the causeway, counts every pack-train, boat-load and party that crosses, turns back the armed and unannounced, and files the count with the sheriff at Sarmelis.
+        heldBy: 3
   seat: null
   range: [morthalmrch]
   population: {actual: null}

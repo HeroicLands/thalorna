@@ -37,12 +37,18 @@ data:
         description: >-
           Holds Rinjai by the Emperor's patent, with his own army, fleet, justice and taxes.
     offices:
-      Dauzhwo: >-
-        Great Lord of Rinjai, who holds the mountain by the Emperor's patent with his own army, fleet, justice and taxes, and rules it from Rinwu. Held by a Dauzhwo.
-      Judge: >-
-        Chosen from the Dauzhwo's retainers to hear the cases of the town of Rinwu. Held by a Retainer.
-      Heir: >-
-        The Dauzhwo's named successor, who climbs the mountain for him when he cannot. Held by a Subject of the Dauzhwo's household.
+      Dauzhwo:
+        description: >-
+          Great Lord of Rinjai, who holds the mountain by the Emperor's patent with his own army, fleet, justice and taxes, and rules it from Rinwu. Held by a Dauzhwo.
+        heldBy: 4
+      Judge:
+        description: >-
+          Chosen from the Dauzhwo's retainers to hear the cases of the town of Rinwu. Held by a Retainer.
+        heldBy: 2
+      Heir:
+        description: >-
+          The Dauzhwo's named successor, who climbs the mountain for him when he cannot. Held by a Subject of the Dauzhwo's household.
+        heldBy: 1
   seat: rinwu
   population: {actual: 41000}
   territorial_population: {actual: 41000}

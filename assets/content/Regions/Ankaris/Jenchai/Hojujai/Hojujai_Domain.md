@@ -37,14 +37,22 @@ data:
         description: >-
           Holds Hojai by the Emperor's patent, with his own army, fleet, justice and taxes.
     offices:
-      Dauzhwo: >-
-        Great Lord of Hojai, who holds the mountain by the Emperor's patent with his own army, fleet, justice and taxes, and holds it from Yanwu, his mother governing as regent while he is a minor. Held by a Dauzhwo.
-      Judge: >-
-        Appointed by the household from among its retainers to hear the cases of Yanwu. Held by a Retainer.
-      Regent: >-
-        Governs the domain in the name of the Dauzhwo, who is a minor, with the keys of the castle and its granary; the Dauzhwo's mother holds the office. Held by a Subject of the Dauzhwo's household.
-      Heir: >-
-        The Dauzhwo's named successor, who climbs the mountain for him when he cannot. Held by a Subject of the Dauzhwo's household.
+      Dauzhwo:
+        description: >-
+          Great Lord of Hojai, who holds the mountain by the Emperor's patent with his own army, fleet, justice and taxes, and holds it from Yanwu, his mother governing as regent while he is a minor. Held by a Dauzhwo.
+        heldBy: 4
+      Judge:
+        description: >-
+          Appointed by the household from among its retainers to hear the cases of Yanwu. Held by a Retainer.
+        heldBy: 2
+      Regent:
+        description: >-
+          Governs the domain in the name of the Dauzhwo, who is a minor, with the keys of the castle and its granary; the Dauzhwo's mother holds the office. Held by a Subject of the Dauzhwo's household.
+        heldBy: 1
+      Heir:
+        description: >-
+          The Dauzhwo's named successor, who climbs the mountain for him when he cannot. Held by a Subject of the Dauzhwo's household.
+        heldBy: 1
   seat: yanwu
   population: {actual: 92000}
   territorial_population: {actual: 92000}

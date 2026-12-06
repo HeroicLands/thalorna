@@ -41,16 +41,26 @@ data:
         description: >-
           The warlord, whose will is the band's only law; when she falls, the band has nothing to pass on.
     offices:
-      Warlord: >-
-        Head of the band, holder of its feuds and its contracts, answering to no House and no clan. Held by the Jackal.
-      Lieutenant: >-
-        Commander of part of the band and of a riding-party in the warlord's name. Held by an Old Houseless.
-      Rider-Leader: >-
-        Leader of a riding-party on the open marches or on a stage of the road. Held by a Houseless or an Old Houseless.
-      Well-Warden: >-
-        Holder of one of the walled wells of Khuqet-Zalu and of the passage dues charged there. Held by a Houseless or an Old Houseless.
-      Quartermaster: >-
-        Keeper of the band's stores and of the division of loot between the Houseless and the hired riders. Held by a Houseless or an Old Houseless.
+      Warlord:
+        description: >-
+          Head of the band, holder of its feuds and its contracts, answering to no House and no clan. Held by the Jackal.
+        heldBy: 5
+      Lieutenant:
+        description: >-
+          Commander of part of the band and of a riding-party in the warlord's name. Held by an Old Houseless.
+        heldBy: 4
+      Rider-Leader:
+        description: >-
+          Leader of a riding-party on the open marches or on a stage of the road. Held by a Houseless or an Old Houseless.
+        heldBy: 3
+      Well-Warden:
+        description: >-
+          Holder of one of the walled wells of Khuqet-Zalu and of the passage dues charged there. Held by a Houseless or an Old Houseless.
+        heldBy: 3
+      Quartermaster:
+        description: >-
+          Keeper of the band's stores and of the division of loot between the Houseless and the hired riders. Held by a Houseless or an Old Houseless.
+        heldBy: 3
   range: [sthmrchsrgn]
   seat: null
   population: {actual: null}

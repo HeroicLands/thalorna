@@ -30,16 +30,36 @@ data:
         description: >-
           Enrolled in the city-state's register, trading in its markets and pleading in its courts.
     offices:
-      "First of the Council": "Held by a Freeman of Argirteikhos who sits as a Councilor, elected by the council for a fixed term. Presiding officer of the city-state's council, holding the city-state's seal."
-      "Military Governor": "Held by a Freeman of Argirteikhos who sits as a Councilor, since he sits with the council. Commander of the walls and of the city-state's own garrison; keeps the principal eastern pass and the seat on the League council reserved for him. The office descends from the imperial usos of the pass that the Citadel accepted when it surrendered."
-      Councilor: "Held by a Freeman of Argirteikhos who heads a house, by the weight of the house behind him. Member of the council of merchant-princes, which governs beside the military governor."
-      House Head: "Held by a Freeman of Argirteikhos. Masters a merchant house and its name, and helps elect the council."
-      House Factor: "Held by a Freeman of Argirteikhos. Runs a great house's trade, the garrison contracts among it."
-      Guild Master: "Held by a Freeman of Argirteikhos, elected by the masters of his trade. Head of a chartered trade, speaking for it before the council."
-      Commandant: "Held by a Freeman of Argirteikhos, separately in each garrison town Argirteikhos holds. Runs the town and answers to the military governor."
-      "Toll Warden": "Held by a Freeman of Argirteikhos, separately in each town Argirteikhos holds. Keeps a gatehouse toll there, answering to the military governor."
-      "Warden of the Weights": "Held by a Freeman of Argirteikhos, elected. Keeps the city-state's standard and inspects measures, coin and quality in the markets."
-      "Master of the Mint": "Held by a Freeman of Argirteikhos. Keeps the coin struck from the silver of the peaks in the city-state's name, and the standard it is struck to."
+      "First of the Council":
+        description: "Held by a Freeman of Argirteikhos who sits as a Councilor, elected by the council for a fixed term. Presiding officer of the city-state's council, holding the city-state's seal."
+        heldBy: 3
+      "Military Governor":
+        description: "Held by a Freeman of Argirteikhos who sits as a Councilor, since he sits with the council. Commander of the walls and of the city-state's own garrison; keeps the principal eastern pass and the seat on the League council reserved for him. The office descends from the imperial usos of the pass that the Citadel accepted when it surrendered."
+        heldBy: 3
+      Councilor:
+        description: "Held by a Freeman of Argirteikhos who heads a house, by the weight of the house behind him. Member of the council of merchant-princes, which governs beside the military governor."
+        heldBy: 3
+      House Head:
+        description: "Held by a Freeman of Argirteikhos. Masters a merchant house and its name, and helps elect the council."
+        heldBy: 3
+      House Factor:
+        description: "Held by a Freeman of Argirteikhos. Runs a great house's trade, the garrison contracts among it."
+        heldBy: 3
+      Guild Master:
+        description: "Held by a Freeman of Argirteikhos, elected by the masters of his trade. Head of a chartered trade, speaking for it before the council."
+        heldBy: 3
+      Commandant:
+        description: "Held by a Freeman of Argirteikhos, separately in each garrison town Argirteikhos holds. Runs the town and answers to the military governor."
+        heldBy: 3
+      "Toll Warden":
+        description: "Held by a Freeman of Argirteikhos, separately in each town Argirteikhos holds. Keeps a gatehouse toll there, answering to the military governor."
+        heldBy: 3
+      "Warden of the Weights":
+        description: "Held by a Freeman of Argirteikhos, elected. Keeps the city-state's standard and inspects measures, coin and quality in the markets."
+        heldBy: 3
+      "Master of the Mint":
+        description: "Held by a Freeman of Argirteikhos. Keeps the coin struck from the silver of the peaks in the city-state's name, and the standard it is struck to."
+        heldBy: 3
   seat: argyrteikhos2
   population: {actual: 190000}
   territorial_population: {actual: 190000}

@@ -8,7 +8,7 @@ tags: [asguardian]
 data: {packFolder: nordlands, culture: nordheimnclt}
 ---
 
-Put your hand flat on the ground of any hall in the north and, the hovs teach, you are touching a giant. That is not a figure of speech at a hov; it is the first fact of the faith. In their telling, when the Ten of the [[affiliation-asguardian|Asguardian Pantheon]] had broken the giant-kin and shut the rest of them into the void, one of the kin lay dead on the field: [[lore-hrimthurspr|Hrimthur]], the Rime-Giant. The Ten cut the world out of him. The act has a name, the **Thursblet**—_thurs-_, a giant, and _-blet_, a sacrifice—and the name is a quarrel the north has never finished.
+Put your hand flat on the ground of any hall in the north and, the hovs teach, you are touching a giant. At a hov that is the first fact of the faith. In their telling, when the Ten of the [[affiliation-asguardian|Asguardian Pantheon]] had broken the giant-kin and shut the rest of them into the void, one of the kin lay dead on the field: [[lore-hrimthurspr|Hrimthur]], the Rime-Giant. The Ten cut the world out of him. The act has a name, the **Thursblet**—_thurs-_, a giant, and _-blet_, a sacrifice—and the name is a quarrel the north has never finished.
 
 ## The Cutting
 

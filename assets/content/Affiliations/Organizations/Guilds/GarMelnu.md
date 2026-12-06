@@ -38,10 +38,14 @@ data:
         description: >-
           Lem-Mesnu—promoted by senior vote after a presented original work, permitted to seal weapons and armor for imperial commissions, take apprentices and sit on chapter councils.
     offices:
-      First Smith of the Gar-Au: >-
-        Ilmy-Qelt Melnu—chair of the Council of Smiths, presently Khelafra Zebenmeryu, who coordinates the guild's central affairs and its bargaining with the Gar-Au's court. Held by a Master who sits as a Great Smith.
-      Great Smith: >-
-        Wer-Mesnu—the most senior masters, convened as the Council of Smiths, advising the Gar-Au's quartermasters and adjudicating guild disputes. Held by a Master.
+      First Smith of the Gar-Au:
+        description: >-
+          Ilmy-Qelt Melnu—chair of the Council of Smiths, presently Khelafra Zebenmeryu, who coordinates the guild's central affairs and its bargaining with the Gar-Au's court. Held by a Master who sits as a Great Smith.
+        heldBy: 4
+      Great Smith:
+        description: >-
+          Wer-Mesnu—the most senior masters, convened as the Council of Smiths, advising the Gar-Au's quartermasters and adjudicating guild disputes. Held by a Master.
+        heldBy: 4
   range: [aukhelathrgq]
   seat: null
   population: {actual: null}

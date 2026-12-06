@@ -30,17 +30,39 @@ data:
         description: >-
           Enrolled in the city-state's register, trading in its markets and pleading in its courts.
     offices:
-      "First of the Council": "Held by a Freeman of Nesthiros who sits as a Councilor, elected by the council for a fixed term. Presiding officer of the council, holding the city's seal."
-      Councilor: "Held by a Freeman of Nesthiros who heads a house, by the weight of the house behind him. Member of the council of merchant-princes, which shares its table and the government with the admiralty."
-      Admiral: "Held by a Freeman of Nesthiros who sits as a Councilor. Officer of the admiralty, which keeps the war-galleys built in Nesthiros's own yards, the League's joint fleet among them, and shares the government with the council."
-      Harbormaster: "Held by a Freeman of Nesthiros. Keeps the pilots, the wharves and the dues levied on every hull that enters; in Nesthiros the office that matters most."
-      "Consul Abroad": "Held by a Freeman of Nesthiros. The city-state's resident agent in a foreign port, holding its seal for trade disputes there."
-      House Head: "Held by a Freeman of Nesthiros. Masters a shipping house, its hulls and its name, and helps elect the council."
-      House Factor: "Held by a Freeman of Nesthiros. Runs a great house's cargoes, ships and correspondents in foreign ports."
-      Guild Master: "Held by a Freeman of Nesthiros, elected by the masters of his trade. Head of a chartered trade of the port, its shipwrights among them, speaking for it before the council."
-      Captain: "Held by a Freeman of Nesthiros. Master of a hull, for a house or on his own account, and the waterfront's first step toward a guild mastership."
-      "Warden of the Weights": "Held by a Freeman of Nesthiros, elected. Keeps the city-state's standard and inspects measures, coin and quality on the quays and in the markets."
-      "Master of the Mint": "Held by a Freeman of Nesthiros. Keeps the coin Nesthiros strikes in its own name and the standard it is struck to."
+      "First of the Council":
+        description: "Held by a Freeman of Nesthiros who sits as a Councilor, elected by the council for a fixed term. Presiding officer of the council, holding the city's seal."
+        heldBy: 3
+      Councilor:
+        description: "Held by a Freeman of Nesthiros who heads a house, by the weight of the house behind him. Member of the council of merchant-princes, which shares its table and the government with the admiralty."
+        heldBy: 3
+      Admiral:
+        description: "Held by a Freeman of Nesthiros who sits as a Councilor. Officer of the admiralty, which keeps the war-galleys built in Nesthiros's own yards, the League's joint fleet among them, and shares the government with the council."
+        heldBy: 3
+      Harbormaster:
+        description: "Held by a Freeman of Nesthiros. Keeps the pilots, the wharves and the dues levied on every hull that enters; in Nesthiros the office that matters most."
+        heldBy: 3
+      "Consul Abroad":
+        description: "Held by a Freeman of Nesthiros. The city-state's resident agent in a foreign port, holding its seal for trade disputes there."
+        heldBy: 3
+      House Head:
+        description: "Held by a Freeman of Nesthiros. Masters a shipping house, its hulls and its name, and helps elect the council."
+        heldBy: 3
+      House Factor:
+        description: "Held by a Freeman of Nesthiros. Runs a great house's cargoes, ships and correspondents in foreign ports."
+        heldBy: 3
+      Guild Master:
+        description: "Held by a Freeman of Nesthiros, elected by the masters of his trade. Head of a chartered trade of the port, its shipwrights among them, speaking for it before the council."
+        heldBy: 3
+      Captain:
+        description: "Held by a Freeman of Nesthiros. Master of a hull, for a house or on his own account, and the waterfront's first step toward a guild mastership."
+        heldBy: 3
+      "Warden of the Weights":
+        description: "Held by a Freeman of Nesthiros, elected. Keeps the city-state's standard and inspects measures, coin and quality on the quays and in the markets."
+        heldBy: 3
+      "Master of the Mint":
+        description: "Held by a Freeman of Nesthiros. Keeps the coin Nesthiros strikes in its own name and the standard it is struck to."
+        heldBy: 3
   seat: nesthiros2
   population: {actual: 300000}
   territorial_population: {actual: 300000}

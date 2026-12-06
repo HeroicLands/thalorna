@@ -50,26 +50,46 @@ data:
         description: >-
           Sun Lord: ruler of a city for life, chosen from its royal line, who bleeds for it at the calendar's turns and leads it in war.
     offices:
-      Ts'enmah: >-
-        Sun Lord: chosen by the four P'eshalmah from the brothers, sons and nephews of the last, confirmed by the Presiding Ch'alish Tq'an, and ruler for life. He leads the tribute-armies and the captive-hunts and treats with other cities. Held by a Ts'enmah.
-      Ch'ikalmah: >-
-        Lord Within: the second ruler of the city, a K'anulmah of the royal line, who hears appeals from every court, keeps the granaries and the treasury, holds the city while the Ts'enmah is in the field, and calls the P'eshalmah together when the Ts'enmah dies. Held by a K'anulmah of the royal line.
-      P'eshalmah: >-
-        Quarter lord: one of the four lords of the city's quarters, who commands his quarter's levy in war, answers for its wards, and sits with the other three as the council that chooses the Ts'enmah. Held by a K'anulmah.
-      Ts'ulbal: >-
-        Ward head: chosen by a ward's elders from one of its households, who keeps the ward's roll, allots its fields, leads its levy and speaks for it to the quarter lord. Held by a Ts'omalil.
-      Ts'omilmah: >-
-        Master of youths: a Ts'omilbal who keeps a ward's house of youths, where its boys sleep from their fifteenth year, work the ward's labor and train for the levy and the captive-hunts. Held by a Ts'omilbal.
-      Ch'imelbal: >-
-        Tribute steward: posted by the Ts'enmah to live in a subject town, who keeps the count of what it owes in cloth, maize, cacao and feathers, sends it on at the fixed days, and sends word when it falls short. Held by a Ts'omilbal or a K'anulmah.
-      Ts'ekulbal: >-
-        Judge: a K'anulmah who sits in the lord's hall from dawn to dusk under the Ch'ikalmah, in the noble court or the commoners' court. A judge who takes a gift from a party is put out of office. Held by a K'anulmah.
-      Ch'eshmah: >-
-        Lord of traders: an elder of the merchant guild, who sends its caravans to Shelem and the south, judges its members in the guild's own court, and brings the Ts'enmah what its traders saw abroad. Held by a P'ik'ulbal.
-      Kulmah: >-
-        A subordinate lord: ruler of a subject town, who keeps his seat and his own house for as long as the town's tribute arrives in full. Held by a K'anulmah.
-      Q'emulmah: >-
-        Overlord: the Ts'enmah whose city holds the respect of the Ch'alish Tq'an and the great temples, and to whom the other Sun Lords of the plateau send tribute for as long as it holds. Held by a Ts'enmah.
+      Ts'enmah:
+        description: >-
+          Sun Lord: chosen by the four P'eshalmah from the brothers, sons and nephews of the last, confirmed by the Presiding Ch'alish Tq'an, and ruler for life. He leads the tribute-armies and the captive-hunts and treats with other cities. Held by a Ts'enmah.
+        heldBy: 7
+      Ch'ikalmah:
+        description: >-
+          Lord Within: the second ruler of the city, a K'anulmah of the royal line, who hears appeals from every court, keeps the granaries and the treasury, holds the city while the Ts'enmah is in the field, and calls the P'eshalmah together when the Ts'enmah dies. Held by a K'anulmah of the royal line.
+        heldBy: 6
+      P'eshalmah:
+        description: >-
+          Quarter lord: one of the four lords of the city's quarters, who commands his quarter's levy in war, answers for its wards, and sits with the other three as the council that chooses the Ts'enmah. Held by a K'anulmah.
+        heldBy: 6
+      Ts'ulbal:
+        description: >-
+          Ward head: chosen by a ward's elders from one of its households, who keeps the ward's roll, allots its fields, leads its levy and speaks for it to the quarter lord. Held by a Ts'omalil.
+        heldBy: 3
+      Ts'omilmah:
+        description: >-
+          Master of youths: a Ts'omilbal who keeps a ward's house of youths, where its boys sleep from their fifteenth year, work the ward's labor and train for the levy and the captive-hunts. Held by a Ts'omilbal.
+        heldBy: 5
+      Ch'imelbal:
+        description: >-
+          Tribute steward: posted by the Ts'enmah to live in a subject town, who keeps the count of what it owes in cloth, maize, cacao and feathers, sends it on at the fixed days, and sends word when it falls short. Held by a Ts'omilbal or a K'anulmah.
+        heldBy: 5
+      Ts'ekulbal:
+        description: >-
+          Judge: a K'anulmah who sits in the lord's hall from dawn to dusk under the Ch'ikalmah, in the noble court or the commoners' court. A judge who takes a gift from a party is put out of office. Held by a K'anulmah.
+        heldBy: 6
+      Ch'eshmah:
+        description: >-
+          Lord of traders: an elder of the merchant guild, who sends its caravans to Shelem and the south, judges its members in the guild's own court, and brings the Ts'enmah what its traders saw abroad. Held by a P'ik'ulbal.
+        heldBy: 4
+      Kulmah:
+        description: >-
+          A subordinate lord: ruler of a subject town, who keeps his seat and his own house for as long as the town's tribute arrives in full. Held by a K'anulmah.
+        heldBy: 6
+      Q'emulmah:
+        description: >-
+          Overlord: the Ts'enmah whose city holds the respect of the Ch'alish Tq'an and the great temples, and to whom the other Sun Lords of the plateau send tribute for as long as it holds. Held by a Ts'enmah.
+        heldBy: 7
   seat: ixilankul2
   population: {actual: null}
   territorial_population: {actual: 380000}

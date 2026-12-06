@@ -40,20 +40,34 @@ data:
         description: >-
           Born to the priestly tarona, keeper of rite and learning, without whose sanction no felling season opens and no boundary is moved.
     offices:
-      Devapavi: >-
-        Senior priest of a mother-temple on the river, holding the endowment itself and confirming the keeper of every estate cut out of it. Held by a Ritrija.
-      Shetrapalda: >-
-        The keeper of one estate, who opens and closes its season, issues its gathering licenses and renders its tribute. Held by a Ritrija.
-      Vanapalda: >-
-        The warden who walks an estate's bounds, marks the trees that may be felled and turns back anyone gathering without a license. Held by a Karmija or above.
-      Koshapala: >-
-        Keeper of an estate's stores and its takings, and the man a buyer deals with when the keeper is at the temple. Held by a Karmija or above.
-      Smiritibhara: >-
-        The Memory-Keeper, who holds the bounds of the estates and the terms of each endowment and recites them when two keepers disagree, there being no sabhra to ask. Held by a Ritrija.
-      Ganoka: >-
-        The reckoner, who fixes the felling season, the tapping rounds and the day the rafts go down on the flood. Held by a Ritrija.
-      Dutsa: >-
-        The envoy the mother-temples send jointly to a patron court, to the Melka and to the coastal houses that buy the timber. Held by a Ritrija or a Sentija.
+      Devapavi:
+        description: >-
+          Senior priest of a mother-temple on the river, holding the endowment itself and confirming the keeper of every estate cut out of it. Held by a Ritrija.
+        heldBy: 5
+      Shetrapalda:
+        description: >-
+          The keeper of one estate, who opens and closes its season, issues its gathering licenses and renders its tribute. Held by a Ritrija.
+        heldBy: 5
+      Vanapalda:
+        description: >-
+          The warden who walks an estate's bounds, marks the trees that may be felled and turns back anyone gathering without a license. Held by a Karmija or above.
+        heldBy: 2
+      Koshapala:
+        description: >-
+          Keeper of an estate's stores and its takings, and the man a buyer deals with when the keeper is at the temple. Held by a Karmija or above.
+        heldBy: 2
+      Smiritibhara:
+        description: >-
+          The Memory-Keeper, who holds the bounds of the estates and the terms of each endowment and recites them when two keepers disagree, there being no sabhra to ask. Held by a Ritrija.
+        heldBy: 5
+      Ganoka:
+        description: >-
+          The reckoner, who fixes the felling season, the tapping rounds and the day the rafts go down on the flood. Held by a Ritrija.
+        heldBy: 5
+      Dutsa:
+        description: >-
+          The envoy the mother-temples send jointly to a patron court, to the Melka and to the coastal houses that buy the timber. Held by a Ritrija or a Sentija.
+        heldBy: 4
   seat: null
   range: [bharavaban]
   population: {actual: 2400000}

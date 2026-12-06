@@ -34,7 +34,7 @@ data:
   economy: []
   lore: []
   parents: []
-  relations: {}
+  relations: {bardicolgs: aligned}
   packFolder: organizations
 sohl: {system: {commonSkills: []}}
 ---
@@ -52,13 +52,13 @@ Region
 
 ### Overview
 
-The **Áelendan Wardens** are an ancient order tasked with protecting the [[lore-aralwen|Araelwen]]—the sacred thin places—of the mountains and deep forests of [[place-elavendre|Élavendre]], particularly those connected to the fae. The Wardens patrol the boundary between the settled lowlands and the wild interior, and they take their charge with absolute seriousness. They are the living instrument of the [Kindred Pact]{.name data-type="lore/law"}—the ancient compact between the [[lore-aelendnppl|Áelendan]] and the land itself—and their authority over sacred territory is recognized by both Áelendan custom and the crown of [[affiliation-kngdmlvndr|Élavendre]].
+The **Áelendan Wardens** are an ancient order tasked with protecting the [[lore-aralwen|Araelwen]]—the sacred thin places—of the mountains and deep forests of [[place-elavendre|Élavendre]], particularly those connected to the fae. The Wardens patrol the boundary between the settled lowlands and the wild interior. They are the living instrument of the [Kindred Pact]{.name data-type="lore/law"}—the ancient compact between the [[lore-aelendnppl|Áelendan]] and the land itself—and their authority over sacred territory is recognized by both Áelendan custom and the crown of [[affiliation-kngdmlvndr|Élavendre]].
 
 ### Origin and Purpose
 
 The Wardens are as old as the Kindred Pact. Tradition holds that the order was founded at the earliest Pelwar settlement of the Élavendre interior, when the ancestors of the Áelendan entered into sacred agreement with the land, the forests, and the fae beings who dwelled there. The Wardens have protected the sites of that agreement ever since, generation after generation, their membership passing down through family lines and through tribal selection. The order began as the watch set on the fog-hollow at the edge of [[place-silvrfrsts|the Silver Forests]] ([[lore-lowestpoolpct|The Pact at the Lowest Pool]]), and its charge widened to the passes when the Áelendan were given the wood ([[lore-firesnelgan|The Fires on Nelgan]]).
 
-Their purpose is explicitly custodial, not expansionist. The Wardens do not conquer territory, do not pursue enemies beyond the boundaries of sacred ground, and do not involve themselves in political disputes of the lowland kingdom. Their charge is narrow and absolute: to ensure that the sacred sites are not violated, and that the Kindred Pact's terms are upheld.
+Their purpose is custodial. The Wardens do not conquer territory, do not pursue enemies beyond the boundaries of sacred ground, and do not involve themselves in political disputes of the lowland kingdom. Their charge is narrow and absolute: to ensure that the sacred sites are not violated, and that the Kindred Pact's terms are upheld.
 
 ### Skills and Training
 
@@ -71,7 +71,7 @@ Archery
 : The preferred combat discipline, suited to forest and mountain engagements
 
 Survival
-: Wardens can live indefinitely in the wilderness, subsisting on what the land provides
+: Wardens can live indefinitely in the wilderness on what the land provides
 
 Knowledge of sacred geography
 : Every Warden knows the locations, histories, and specific protocols of the sites within their patrol territory
@@ -86,11 +86,11 @@ The old tongue
 
 The Wardens operate by a doctrine of graduated response. Trespassers who stumble into sacred territory by accident are warned once and escorted out. Those who ignore warnings, return after being escorted out, or who desecrate a site are dealt with harshly. The Wardens do not engage in elaborate trials or appeals; the sacred territory is not a place where outside authorities hold sway, and the Wardens' judgment is final within it.
 
-This doctrine has come into particular prominence in recent decades as the [[affiliation-ordoarcanis|Thordimalon]]—operating from its substantial presence at the [[affiliation-univperavel|University of Péravel]] and the Zulen (fellowship) chapterhouses in Élavendre's cities—has increasingly sent agents into rural territory to study and map the fae-touched landscapes. Arcane Order surveyors who venture too deep into the forests sometimes do not return. Research camps are found abandoned, notes scattered, equipment destroyed. The Wardens regard Arcane Order intrusions into sacred territory as violations of the oldest pacts of the land, and they respond accordingly—with warnings first, and with lethal force when warnings are ignored. The Arcane Order publicly deplores these "incidents" as barbarism; privately, it tallies its losses and sends more agents.
+The doctrine is tested most by the [[affiliation-ordoarcanis|Thordimalon]], which sends agents from the [[affiliation-univperavel|University of Péravel]] and the Zulen (fellowship) chapterhouses in Élavendre's cities into rural territory to study and map the fae-touched landscapes. Arcane Order surveyors who venture too deep into the forests sometimes do not return. Research camps are found abandoned, notes scattered, equipment destroyed. The Wardens regard Arcane Order intrusions into sacred territory as violations of the oldest pacts of the land, and they respond accordingly—with warnings first, and with lethal force when warnings are ignored. The Arcane Order publicly deplores these "incidents" as barbarism; privately, it tallies its losses and sends more agents.
 
 ### Relationship with the Crown
 
-The kingdom of Élavendre's authorities accept the Wardens' jurisdiction over sacred sites without question. Even the most ambitious Élavendri noble knows better than to challenge a Warden on their own ground. This arrangement is not a concession to necessity but a reflection of respect—the nobility's own cultural memory ties them to the Áelendan and the Kindred Pact, and they understand what the Wardens protect. Royal magistrates will not accept complaints from parties who entered sacred territory and were subsequently "mistreated"; the first question in any such case is whether the complainant had been warned, and the Wardens' answer is authoritative.
+The kingdom of Élavendre's authorities accept the Wardens' jurisdiction over sacred sites without question, and no Élavendri noble challenges a Warden on Warden ground. The arrangement rests on respect: the nobility's own cultural memory ties them to the Áelendan and the Kindred Pact, and they understand what the Wardens protect. Royal magistrates will not accept complaints from parties who entered sacred territory and were subsequently "mistreated"; the first question in any such case is whether the complainant had been warned, and the Wardens' answer is authoritative.
 
 ### Organization
 
@@ -124,7 +124,7 @@ At a place that **disturbs time**, such as [[place-hldhr|the Held Hour]], the Wa
 
 At every one of them the law is the same. Warden leave can take a stranger along a sacred road; it never takes him into an Araelwen. The Wardens warn a trespasser once and escort him out, and one who returns or desecrates is dealt with finally. A device of the art carried inside, such as a [[miscgear-temprlcmpss|Temporal Compass]], counts as a working, and a working there as desecration.
 
-What the order wants now is to hold that line against an Order that has stopped relying on the crown's guides. The [[affiliation-ordoarcanis|Thordimalon]] hires mercenaries and guards to protect its scholars from the Wardens, at Péravel and Liranel, and sends them past the margins in numbers. The Wardens make no distinction between the scholar and the guard, and warn each once. They are stretched: this season an Order party camps below the Held Hour, another waits above [[place-sngngtrn|the Singing Tarn]], a survey has lost a guard on [[place-wndrngrdg|the Wandering Ridge]], and the watch at the Fen Door is down to a single Warden.
+What the order wants is to hold that line against the [[affiliation-ordoarcanis|Thordimalon]], which does not rely on the crown's guides. It hires mercenaries and guards to protect its scholars from the Wardens, at Péravel and Liranel, and sends them past the margins in numbers. The Wardens make no distinction between the scholar and the guard, and warn each once. They are stretched: this season an Order party camps below the Held Hour, another waits above [[place-sngngtrn|the Singing Tarn]], a survey has lost a guard on [[place-wndrngrdg|the Wandering Ridge]], and the watch at the Fen Door is down to a single Warden.
 
 ## Hooks {#hooks}
 

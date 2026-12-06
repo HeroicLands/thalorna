@@ -9,7 +9,7 @@ data: {packFolder: celestialorder, culture: tantsouclt}
 
 A temple clerk in a river city, taking a petition for rain from a farmer who has walked two days to bring it, checks the seal, corrects the address and sends it to the brazier with a word of advice: "Next time, write to the Minister of Storms, not the Lord of Water. Water is his to keep, not to send." That is the faith of the [[affiliation-tantsouempr|Empire of Tantsou]]. The Celestial Order, formally the [[affiliation-tengwouronglei|Tengwou Rong Lei]] ("Celestial Court of Ten Thousand Spirits"), is the religion, the cosmology and the administrative frame of every part of Tantsou life, and its believers speak of it as a set of procedures before they speak of it as a faith.
 
-In the Celestial Order the universe is a work of classification. The gods are officials who hold posts. Morality is a balance on an account. Magic is a petition carried through the proper channels. A visitor from the Aureldian west finds nearly every expectation he brought about the divine, the soul and the believer's place in the cosmos turned on its head.
+In the Celestial Order the universe is a work of classification. The gods are officials who hold posts. Morality is a balance on an account. Magic is a petition carried through the proper channels. Nearly every Aureldian assumption about the divine, the soul and the believer's place in the cosmos runs the other way here.
 
 ## The Founding Axiom
 

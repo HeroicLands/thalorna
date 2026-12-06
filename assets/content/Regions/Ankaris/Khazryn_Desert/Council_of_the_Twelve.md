@@ -30,12 +30,18 @@ data:
     offices:
       Zhudek: >-
         Held by a Flame-born the Council acclaims, who need not have sat in it: by tradition a prophet or a warrior of proven capability, chosen after consultation with the Toqel. Holds broad authority over the tribes in war, drought, schism or a dangerous Tellumi rising, for the length of the crisis and not a day past it. The office is empty.
-      Keeper of the Treasury: >-
-        Held by a Delegate. Receives each tribe's contribution at the session, keeps the Council's standing treasury at Beit-Shofár, and pays out what the Council votes.
-      Reciter of the Covenant: >-
-        Held by a Delegate who is a senior priest. Recites the Covenant in full at the renewal that closes the session, and corrects any Rezhul who falters in his part of it.
-      Envoy of the Twelve: >-
-        Held by a Delegate. Carries the Council's word to a foreign court, and keeps the cool correspondence with the Kingdom of Amradad that the Teghumod merchants need unbroken.
+      Keeper of the Treasury:
+        description: >-
+          Held by a Delegate. Receives each tribe's contribution at the session, keeps the Council's standing treasury at Beit-Shofár, and pays out what the Council votes.
+        heldBy: 1
+      Reciter of the Covenant:
+        description: >-
+          Held by a Delegate who is a senior priest. Recites the Covenant in full at the renewal that closes the session, and corrects any Rezhul who falters in his part of it.
+        heldBy: 1
+      Envoy of the Twelve:
+        description: >-
+          Held by a Delegate. Carries the Council's word to a foreign court, and keeps the cool correspondence with the Kingdom of Amradad that the Teghumod merchants need unbroken.
+        heldBy: 1
   seat: beitshofar
   population: {actual: 100}
   economy: []

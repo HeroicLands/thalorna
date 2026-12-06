@@ -59,15 +59,15 @@ data:
       unresolved: [how many of Lyenrik's lords took the Empire's offices and how many refused them]
 ---
 
-The Lowlands Taken left the lords of the [[affiliation-kingdmlnrk|Kingdom of Lyenrik]] with an order of precedence the occupation taught them, and the kingdom does not acknowledge where it came from. The watchtowers across the lowlands are the other half of the lesson.
+The Lowlands Taken, the legions' conquest of Tarvénia's coast and lowlands from about 140 to about 160 AF, left the lords of the [[affiliation-kingdmlnrk|Kingdom of Lyenrik]] with an order of precedence the occupation taught them, and the kingdom does not acknowledge where it came from. The watchtowers across the lowlands are the other half of the lesson.
 
 ## The Coast and the Lowlands
 
-The legions came west about 140 AF, the first great wave of [[lore-westernwars|the Western Wars]], and took the southern coast of the Tarvénian peninsula first. The harbors there were the best on the western side of the [[place-vylarianse|Vilérian Sea]], and the [[affiliation-vylarinmpr|Empire]] made one of them, [[place-valthari|Valthari]], an imperial port. The central lowlands followed, farm country the legions could march across and keep. The mountainous [[affiliation-kngdmstrth|Kingdom of Asturath]] was beyond them, and the legions did not go into it ([[lore-horngorgebtl|the Horn Gorge]]).
+The legions came west about 140 AF, the first great wave of [[lore-westernwars|the Western Wars]], and took the southern coast of the Tarvénian peninsula first. The harbors there were the best on the western side of the [[place-vylarianse|Vilérian Sea]], and the [[affiliation-vylarinmpr|Empire]] made one of them, [[place-valthari|Valthari]], an imperial port. The central lowlands followed, farm country the legions could march across and keep. The mountainous [[affiliation-kngdmstrth|Kingdom of Asturath]] was beyond them, and the legions never held it ([[lore-horngorgebtl|The Battle of the Horn Gorge]]).
 
 ## Lyenrik
 
-[[place-leonrik|Lyenrik]] was held as an occupied march. The Tarvénian lords of the lowlands were not dispossessed, but they were watched, by a chain of watchtowers across the country that gave warning of a rising and by walled towns that gave the garrisons somewhere to retreat. The lords built fortified manors of their own and learned the Empire's law, because the Empire's courts were the ones that decided their disputes. A generation of living under it left them with administrative habits their neighbors in the mountains never acquired, and a sense of precedence the Empire had made necessary.
+[[place-leonrik|Lyenrik]] was held as an occupied march. The Tarvénian lords of the lowlands were not dispossessed, but they were watched, by a chain of watchtowers across the country that gave warning of a rising and by walled towns that gave the garrisons somewhere to retreat. The lords built fortified manors of their own and learned the Empire's law, because the Empire's courts were the ones that decided their disputes. A generation of living under it left them with administrative habits their neighbors in the mountains never acquired, and with the order of precedence the Empire had made necessary.
 
 ## Eskarath
 
@@ -84,5 +84,5 @@ A _therkos_ (governor) sent to rule the high country of [[place-eskarath|Eskarat
 
 - [[place-leonrik|Lyenrik]] · [[affiliation-kingdmlnrk|Kingdom of Lyenrik]]
 - [[place-eskarath|Eskarath]] · [[place-valthari|Valthari]]
-- [[lore-horngorgebtl|The Horn Gorge]]—where the legions stopped
+- [[lore-horngorgebtl|The Battle of the Horn Gorge]]—where the legions stopped
 - [[lore-westernwars|The Western Wars]]—the conquests it belongs to

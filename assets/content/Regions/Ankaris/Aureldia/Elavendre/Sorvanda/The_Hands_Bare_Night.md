@@ -8,17 +8,17 @@ tags: [custom, sourimel]
 data: {culture: elavendriclt, packFolder: elavendre}
 ---
 
-[[place-sourimael|Sóurimel]] keeps the old festivals rather than the Aureldian calendar, and the one that outsiders remember is the **Hands-Bare Night**. It is kept on the longest night of the year, at the edge of the birch wood above the village, and nobody in Sóurimel will say that it is a festival.
+[[place-sourimael|Sóurimel]] keeps the old festivals rather than the Aureldian calendar, and the one that outsiders remember is the **Hands-Bare Night**. It is kept on the longest night of the year, at the edge of the birch wood above the village, and Sóurimel does not call it a festival.
 
 ## The Night
 
 At dusk the whole village goes up to the birches and sits among the standing trees in the cold, with hands bare of gloves and wraps, and does not light a fire. The villagers sing in the manner of [[lore-theasking|The Asking]], low and in answering lines, from the dusk to the first gray. The singers are the village's own. They hold what the village has of the song and add nothing to it.
 
-The silver that left the bark on the night of the felling ([[lore-blacksnow|The Black Snow]]) came back to the standing birch slowly, over four lives, and the village does not forget what it cost. Sóurimel sits to ask to keep the wood, as the people asked at the wood's edge when they went back, and it does not say what it asks or what answer it waits for.
+The silver that left the bark on the night of the felling ([[lore-blacksnow|The Black Snow]]) came back to the standing birch slowly, over four lives, and the village does not forget what it cost. Sóurimel sits to ask to keep the wood, and it does not say what it asks or what answer it waits for.
 
 ## The Law Behind It
 
-No standing silver birch is felled at Sóurimel, ever, by anyone, for any reason. The night is the law's yearly sitting: the night is the village's way of asking again, as the chief's sister led the people back to the wood's edge to ask. The Senali of [[place-aelirosse|Aelirosse]], whose dwellings are worked into living birch, are the other party to the law.
+No standing silver birch is felled at Sóurimel, ever, by anyone, for any reason. The night is the law's yearly sitting, the village asking again as the chief's sister led the people back to the wood's edge to ask. The Senali of [[place-aelirosse|Aelirosse]], whose dwellings are worked into living birch, are the other party to the law.
 
 ## Outsiders
 

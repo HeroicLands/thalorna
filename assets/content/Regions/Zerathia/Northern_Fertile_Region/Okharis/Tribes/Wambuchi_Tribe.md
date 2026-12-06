@@ -36,16 +36,26 @@ data:
         description: >-
           Senior of a lineage, whose memory of custom and precedent settles what the young dispute.
     offices:
-      Chieftain: >-
-        Head of the tribe, holding by descent and consent together and losing it when either fails. Held by a Householder or an Elder.
-      Keeper of the Threshing Floors: >-
-        Measures each household's barley and sorghum on the threshing floors and fills the clay granaries, and answers to the Tribute-Warden for the fixed grain the temple registers record. Held by a Householder.
-      Delegate: >-
-        The chieftain or an elder sent to the moots in the temple-cities, where matters affecting the tribes are decided. Held by an Elder.
-      Keeper of the Feud: >-
-        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by a Householder or an Elder.
-      Envoy: >-
-        Sent to treat with the other tribes and with settled powers, and protected by custom while he carries the word. Held by a Householder or an Elder.
+      Chieftain:
+        description: >-
+          Head of the tribe, holding by descent and consent together and losing it when either fails. Held by a Householder or an Elder.
+        heldBy: 3
+      Keeper of the Threshing Floors:
+        description: >-
+          Measures each household's barley and sorghum on the threshing floors and fills the clay granaries, and answers to the Tribute-Warden for the fixed grain the temple registers record. Held by a Householder.
+        heldBy: 3
+      Delegate:
+        description: >-
+          The chieftain or an elder sent to the moots in the temple-cities, where matters affecting the tribes are decided. Held by an Elder.
+        heldBy: 4
+      Keeper of the Feud:
+        description: >-
+          Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by a Householder or an Elder.
+        heldBy: 3
+      Envoy:
+        description: >-
+          Sent to treat with the other tribes and with settled powers, and protected by custom while he carries the word. Held by a Householder or an Elder.
+        heldBy: 3
   seat: wambuchivlg
   population: {actual: 340000}
   territorial_population: {actual: 340000}

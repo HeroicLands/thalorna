@@ -460,9 +460,9 @@ Legiret is a slight man of 5'6" with deep brown skin, tightly curled black hair 
 
 Legiret Ilmy-Za was a rising scholar in the **[[affiliation-lutzethu|Lut-Zethu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]** in [[place-khelunu|Khelunu]], known for his knowledge of ancient astrological texts and obscure prophecies. As a curator, he had access to hidden archives, many of which contained lost and forbidden knowledge related to the stars and the mystical traditions of the empire’s past. Legiret’s work had already garnered attention, but he sought something more—a discovery that would cement his place among the great scholars of history.
 
-His life took a sudden turn when [[being-amqltzlmlglq|Amqelet-Zelemu Legulu’akun]] appeared in the Lut-Zethu, desperate to find answers to the celestial visions that had begun to haunt him. Intrigued by the astrologer’s claims, Legiret aided him in deciphering several ancient scrolls that described similar phenomena, prophecies about celestial shifts that heralded great changes. However, the deeper they dug into the texts, the more unsettling their findings became. The visions [[being-amqltzlmlglq|Amqelet-Zelemu Legulu’akun]] described aligned too closely with prophecies foretelling a cosmic upheaval that could reshape the world.
+Then [[being-amqltzlmlglq|Amqelet-Zelemu Legulu’akun]] appeared in the Lut-Zethu, desperate to find answers to the celestial visions that had begun to haunt him. Intrigued by the astrologer’s claims, Legiret aided him in deciphering several ancient scrolls that described similar phenomena, prophecies about celestial shifts that heralded great changes. However, the deeper they dug into the texts, the more unsettling their findings became. The visions [[being-amqltzlmlglq|Amqelet-Zelemu Legulu’akun]] described aligned too closely with prophecies foretelling a cosmic upheaval that could reshape the world.
 
-Legiret, driven by both curiosity and a hunger for knowledge, decided to accompany [[being-amqltzlmlglq|Amqelet-Zelemu Legulu’akun]] on his journey. He believed that understanding these celestial mysteries would not only expand his scholarly reputation but also unlock powers that could alter the course of history. With the possibility of such a monumental discovery at hand, Legiret saw [[being-amqltzlmlglq|Amqelet-Zelemu Legulu’akun]]’s quest as the key to unraveling the greatest mysteries of the cosmos.
+Legiret, driven by both curiosity and a hunger for knowledge, decided to accompany [[being-amqltzlmlglq|Amqelet-Zelemu Legulu’akun]] on his journey. He believed that understanding these celestial mysteries would make his name as a scholar and unlock powers that could alter the course of history.
 
 ## Background
 
@@ -526,11 +526,11 @@ Folklore Knowledge
 
 ### Personality
 
-Legiret is highly intelligent and ambitious, with a thirst for knowledge that sometimes borders on obsession. His intellect makes him useful when interpreting ancient texts and astrological charts, but his single-minded pursuit of knowledge can sometimes lead him to take risks others would avoid. Beneath his academic exterior, Legiret is deeply loyal to [[being-amqltzlmlglq|Amqelet-Zelemu Legulu’akun]], seeing him as the key to fulfilling his scholarly ambitions.
+Legiret is highly intelligent and ambitious, and his hunger for knowledge sometimes becomes obsession. His intellect makes him useful when interpreting ancient texts and astrological charts, but his single-minded pursuit of knowledge can sometimes lead him to take risks others would avoid. Legiret is deeply loyal to [[being-amqltzlmlglq|Amqelet-Zelemu Legulu’akun]], seeing him as the key to fulfilling his scholarly ambitions.
 
 ### Motivation
 
-Legiret is driven by a desire for discovery and recognition. He believes that helping [[being-amqltzlmlglq|Amqelet-Zelemu Legulu’akun]] unlock the mysteries of the stars will not only elevate his scholarly standing but also provide him with the knowledge needed to reshape the world. He is committed to seeing the quest through, convinced that the celestial upheavals described in [[being-amqltzlmlglq|Amqelet-Zelemu Legulu’akun]]’s visions are the key to unlocking ancient power.
+Legiret is driven by a desire for discovery and recognition. He believes that helping [[being-amqltzlmlglq|Amqelet-Zelemu Legulu’akun]] unlock the mysteries of the stars will raise his standing as a scholar and give him the knowledge to reshape the world. He is committed to seeing the quest through, convinced that the celestial upheavals described in [[being-amqltzlmlglq|Amqelet-Zelemu Legulu’akun]]’s visions are the key to unlocking ancient power.
 
 ### Strengths
 

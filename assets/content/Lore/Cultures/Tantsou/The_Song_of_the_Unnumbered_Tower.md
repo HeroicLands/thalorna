@@ -312,6 +312,9 @@ gwi wan tsyau, jen wan tsyau.
 [[lore-grukarfolk|Grukar Folk]]
 : the raiders from beyond the ditch and the wall, whom the Empire counts a nuisance
 
+[[lore-tantsoumrchclt|Tantsou Frontier Peoples]]
+: the march villages and garrison colonies that sing it
+
 [[lore-tsaihuo|Tsaihwo]]
 : the craft caste, and the Wonong who serve from it
 

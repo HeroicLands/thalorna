@@ -343,3 +343,4 @@ Ti en al senthron róugathen al kórthelon. Nond sóknathen tose gene‼ Reik gy
 - [[lore-faecourts|The Fae Courts]] · [[affiliation-vylrnmltry|the Vilérian Military]] · [[lore-aelendnppl|the Áelendan]]
 - [[place-kptfr|The Kept Fire]] · [[miscgear-keptstandard|the Standard of the Kept Cohort]] · [[place-trbtrd|the Tribute Road]]
 - [[lore-elavendriclt|Élavendri]] · [[lore-treelinelay|The Lay of the Tree Line]]
+- [[lore-longthread|The Long Thread]]—the inner coast's tale of a spinner's bargain with one of the deeper places

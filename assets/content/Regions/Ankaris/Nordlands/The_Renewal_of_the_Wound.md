@@ -12,7 +12,7 @@ Once a year, at the turn of winter, an adherent of the [[affiliation-hrimthur|Fa
 
 ## The Cutting
 
-Whichever adherent the Holafell faction has put forward that year makes the cut. As many of [[affiliation-thursborn|the Giant's Children]] as have made the journey stand by to see it done, and the order holds its senior initiations at Holafell in the same season. What is cut stays cut through the year; the wound is kept open on purpose, because the faith's whole teaching is that the world was made by a violence done to a living giant and held together by that violence being renewed.
+Whichever adherent the Holafell faction has put forward that year makes the cut. As many of [[affiliation-thursborn|the Giant's Children]] as have made the journey stand by to see it done, and the order holds its senior initiations at Holafell in the same season. The wound is kept open on purpose, because the faith's whole teaching is that the world was made by a violence done to a living giant and held together by that violence being renewed.
 
 ## The Walk
 

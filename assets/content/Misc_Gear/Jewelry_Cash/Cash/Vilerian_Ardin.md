@@ -15,4 +15,4 @@ The workhorse of imperial commerce, struck at [[place-orzara|Orzara]] and at the
 
 It is not fine silver. The coin weighs about 1.5 grams, struck three parts silver to one part alloy, and the silver in it comes to just under the worth of one Ardin; the difference is the mint's charge for striking. Issues from a mint known to debase are weighed rather than counted.
 
-Contracts and imperial accounting write the plural, _Ardini_.
+Contracts and imperial accounting write the plural, Ardini.

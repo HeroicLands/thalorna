@@ -7,7 +7,7 @@ description: "The twelve nights of midwinter feasts, vigil and remembrance."
 tags: [asguardian]
 ---
 
-On the first of the twelve nights the lamp in the hov's doorway is kept lit, and the boys sent to trim the wicks learn that everything else done that week is for the same reason. Behind them the hov is blazing, every sconce and brazier lit, and across the water the jarl's hall has opened its doors for the feast.
+On the first of the twelve nights boys are sent to trim the wicks of the lamp in the hov's doorway, and the lamp stays lit until the season ends, against the [[lore-jelride|Jel-Ride]], which is the reason for every other custom of the week. Behind them the hov is blazing, every sconce and brazier lit, and across the water the jarl's hall has opened its doors for the feast.
 
 Jel is the twelve-night midwinter season around the solstice, when hovs keep their lights burning and halls open their feasts. The dead are invited to the table, and the living keep vigil against the long dark.
 

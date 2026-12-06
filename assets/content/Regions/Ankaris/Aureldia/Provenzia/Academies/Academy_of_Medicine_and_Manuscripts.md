@@ -33,8 +33,10 @@ data:
         description: >-
           A licentiate the masters have voted into their number, who teaches, keeps a part of the archive and votes in the choice of the Rector.
     offices:
-      Rector: >-
-        Held by a Master, chosen by the masters for life. Keeps the academy's roll, its charter and the keys of the archive, licenses physicians and copyists on the masters' vote, and takes the scriptorium's commissions.
+      Rector:
+        description: >-
+          Held by a Master, chosen by the masters for life. Keeps the academy's roll, its charter and the keys of the archive, licenses physicians and copyists on the masters' vote, and takes the scriptorium's commissions.
+        heldBy: 3
   seat: aureliane
   population: {actual: null}
   economy: []

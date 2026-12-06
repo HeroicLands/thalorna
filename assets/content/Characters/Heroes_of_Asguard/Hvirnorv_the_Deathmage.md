@@ -410,10 +410,16 @@ Hvirnorv's necromantic powers are staggering: he can raise armies of the dead, b
 ## Plot Hooks
 
 The Dark Resurrection
-: Hvirnorv is attempting to raise an ancient dragon from death to serve as his weapon. The ritual requires components scattered across the northern lands, and agents of Eidgar race to destroy them before Hvirnorv can collect them all.
+: Hvirnorv's servants are gathering ritual components scattered across the northern lands, and agents of Eidgar race to destroy them before Hvirnorv can collect them all.
 
 The Heart of Judgment
-: The corrupted relic still contains a spark of its original divine power. A vision suggests that if it can be reclaimed and purified, it could be the key to destroying Hvirnorv permanently.
+: The corrupted relic still contains a spark of its original divine power, and it hangs at Hvirnorv's chest.
 
 Nightwight Civil War
 : Hvirnorv's ambition has drawn the suspicion of other Nightwight lords, who fear he plans to usurp Nahild's authority. A power struggle among the Helspawn could be exploited, but if Hvirnorv wins it, the Council is wholly his.
+
+:::secret {title="What the Game Master knows"}
+The ritual of the Dark Resurrection is Hvirnorv's attempt to raise an ancient dragon from death to serve as his weapon.
+
+A vision suggests that if the Heart of Judgment can be reclaimed and purified, it could be the key to destroying Hvirnorv permanently.
+:::

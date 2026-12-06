@@ -33,6 +33,25 @@ data:
       definition: "A member of the Warrior's Circle, named by acclamation; plural bahvaran"
     - name: "voice-bearer"
       definition: "Storm-cult orator who carries the repertoire of myth, hymn and ritual formula; sehvogar"
+    - {name: "Belgogar"}
+    - {name: "ghuzmogar"}
+    - name: "hamelogar"
+      definition: "An apprentice of a storm-cult lineage, learning its craft, whether the reading of wind, the calling of rain or the walking into storms; built from hamel- (to learn) and -ogar (the one who does it, by calling or rank)"
+    - {name: "Qeshvi"}
+    - {name: "Sehvogar"}
+    - {name: "Zevrogar"}
+    - {name: "Shebarader"}
+    - {name: "Vashkader"}
+    - {name: "Gholvabun"}
+    - {name: "Yorvabun"}
+    - {name: "ghedvader"}
+    - {name: "tagemader"}
+    - {name: "vazhmader"}
+    - {name: "nuzgader"}
+    - name: "Qavrogar"
+      definition: "The Crag-Roc, a single made bird of prey of the Dunhara Desert that takes one beast at a time from the herds and carries it to its ledge; built from qavr- (to take) and -ogar (the one who does it, by calling or rank): the taker"
+    - name: "sevrabun"
+      definition: "A made guardian of gates with a lion's body and a human face, which asks each comer one question in the comer's own tongue; built from sevr- (to ask) and -abun (the keeper of a thing, a door or a household): the keeper of the asking"
   appearanceProfile:
     frame: {light: 3, medium: 4, heavy: 2, massive: 1}
     eye_color: {brown: 4, green: 3, dark_brown: 3, amber: 2}

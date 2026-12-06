@@ -39,6 +39,10 @@ data:
     - name: "dovaq"
       definition: "The chief of a tribe, chosen by its elders and bound by its moot"
       common: true
+    - name: "Budaq"
+      definition: "Vulture; the Road-Vulture, a carrion bird that follows a caravan for days and settles on the weakest beast"
+    - name: "Numaq"
+      definition: "Night; the Tower-Roost Colony, a night-flying creature that roosts by the thousand in the dead light-towers and pours out at dusk to hunt, the word naming one creature and the whole colony alike"
   appearanceProfile:
     frame: {light: 3, medium: 5, heavy: 1}
     eye_color: {brown: 4, dark_brown: 3, amber: 2, green: 1}

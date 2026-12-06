@@ -55,7 +55,7 @@ The Vilérian Calendar takes a temple calendar-keeper one afternoon to teach a n
 
 The **Vilérian Calendar** counts twelve months from [Lizelandi]{.name data-type="lore/calendar"} to [Kalpezandi]{.name data-type="lore/calendar"}, running thirty and thirty-one days by turns and breaking that turn once, where [Elthezandi]{.name data-type="lore/calendar"} and [Karnavar]{.name data-type="lore/calendar"} both run thirty. The twelve sum to a full solar year. Lizelandi opens on the vernal equinox, and the calendar's own name for that day is **1 Lizelandi**.
 
-Four days in the year are fixed and never move: the vernal equinox on **1 Lizelandi**, the summer solstice on **1 [Thumbandi]{.name data-type="lore/calendar"}**, the autumnal equinox on **1 Karnavar**, and the winter solstice on **1 [Kalmethandi]{.name data-type="lore/calendar"}**. Each quarter opens a month rather than falling inside one, and nothing in the calendar drifts, so the same four dates carry the same four events in every year.
+Four days in the year are fixed and never move: the vernal equinox on **1 Lizelandi**, the summer solstice on **1 [Thumbandi]{.name data-type="lore/calendar"}**, the autumnal equinox on **1 Karnavar**, and the winter solstice on **1 [Kalmethandi]{.name data-type="lore/calendar"}**. Each quarter day opens a month, and nothing in the calendar drifts, so the same four dates carry the same four events in every year.
 
 The seasons are a different division from the quarter days, and confusing the two is the commonest error in reading a Vilérian date. A season is a plain quarter of the year's days, counted off from **1 Lizelandi**: spring takes the first ninety-one, summer the next ninety-one, fall the ninety-one after that, winter the rest. A quarter day is an event of the sky, and it lands where the sky puts it—**1 Thumbandi** a month into summer, **1 Karnavar** a month into fall. The tax year runs on the seasons, the temple year on the quarter days. "Midsummer" therefore names two different weeks depending on which office says it.
 
@@ -109,7 +109,7 @@ Seven days run on through the months without a break, so a weekday belongs to no
 [Setday]{.name data-type="lore/calendar"}
 : the week set down, and nothing begun on it.
 
-Nothing divides the year evenly into weeks, so the seven run across the turn of the year as they run across the turn of a month. A date keeps its place in the calendar and does not keep its weekday, and a Vilérian who wants both consults an almanac like everybody else.
+Nothing divides the year evenly into weeks, so the seven run across the turn of the year as they run across the turn of a month. A date keeps its place in the calendar and does not keep its weekday, and a Vilérian who wants both consults an almanac.
 
 ## The Year in Orzara
 

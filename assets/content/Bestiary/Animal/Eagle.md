@@ -3,7 +3,7 @@ shortcode: eagle
 name: {full: Eagle}
 type: being
 subType: creature
-description: "A solitary apex raptor of high ridges and passes, patrolling vast territory to snatch small mammals and fish with sudden violence."
+description: "A dark brown eagle holds its wings partly open, its white head turned to one side."
 tags: [animal, creature]
 data: {packFolder: animals, icon: sohl-none-icon-eaglehead, templatePriority: 0}
 sohl:
@@ -233,7 +233,7 @@ sohl:
 
 ![[eagle|Eagle]]{float=top-left}
 
-A shadow slides over the scree, much faster than any cloud, and you look up. The bird is a thousand feet over the ridge, wings flat, turning in a long circle on the wind. It is so high that it is no bigger than a thumb-nail. It stops turning. For a moment it hangs, and then it folds and falls, and the sound of the stoop comes down the mountain a long time after.
+The eagle turns its head in profile. White feathers hang in sharp points over its dark brown breast. Above the heavy yellow hook of the beak, a pale gold eye shows a round black pupil. Layers of brown feathers overlap along the partly open wings.
 
 # Dossier {#dossier}
 

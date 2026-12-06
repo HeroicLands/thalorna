@@ -23,7 +23,7 @@ Somarmál is the traditional season of the great assemblies: the tings at which 
 
 On the frontier, neighbors use the season to settle where one household ends and the next begins. A bundi walks the boundary stones with the neighboring householder and a witness for the landvordur (king's reeve). They read each mark aloud and strike its stone, so that both households can later say where the line lay.
 
-A stone found moved becomes a matter for the ting: the mover, or the mover's kin after death, must answer the claim. The tale says a stone-mover whose kin refuse that duty comes back after death carrying the stone, still asking where to set it. A child who hears it does not forget where a boundary runs, though the ting settles title on the word of living witnesses.
+A stone found moved becomes a matter for the ting: the mover, or the mover's kin after death, must answer the claim. The tale says a stone-mover whose kin refuse that duty comes back after death carrying the stone, still asking where to set it. The tale is told to children so that they remember where a boundary runs; the ting itself settles title on the word of living witnesses.
 
 ## See Also {#see-also}
 

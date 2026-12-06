@@ -30,16 +30,36 @@ data:
         description: >-
           Enrolled in the city-state's register, trading in its markets and pleading in its courts.
     offices:
-      "First of the Council": "Held by a Freeman of Krusteikhos who sits as a Councilor, elected by the council for a fixed term. Presiding officer of the council, holding the city-state's seal while he presides."
-      Councilor: "Held by a Freeman of Krusteikhos who heads a merchant house, by the weight of the house behind him, in a seat the same families have held for generations. Member of the council."
-      Treasurer: "Held by a Freeman of Krusteikhos who sits as a Councilor. Keeps the customs, the tolls and the loans raised against them."
-      Chancellor: "Held by a Freeman of Krusteikhos. Keeps the charters, treaties and correspondence on which the city-state's loans rest."
-      House Head: "Held by a Freeman of Krusteikhos. Masters a merchant house, its capital and its name, and helps elect the council."
-      House Factor: "Held by a Freeman of Krusteikhos. Runs a great house's warehouses, ships and agents abroad."
-      Guild Master: "Held by a Freeman of Krusteikhos, elected by the masters of his trade. Head of a chartered trade, who speaks for it before the council and answers for its members' conduct."
-      "Warden of the Weights": "Held by a Freeman of Krusteikhos, elected. Keeps the city-state's standard and inspects measures, coin and quality in the markets; the highest civic honor in the League."
-      "Master of the Mint": "Held by a Freeman of Krusteikhos. Keeps the coin Krusteikhos strikes in its own name and the standard it is struck to."
-      "Captain of the Watch": "Held by a Freeman of Krusteikhos. Commands the city guard and the militia the guilds are bound to raise."
+      "First of the Council":
+        description: "Held by a Freeman of Krusteikhos who sits as a Councilor, elected by the council for a fixed term. Presiding officer of the council, holding the city-state's seal while he presides."
+        heldBy: 3
+      Councilor:
+        description: "Held by a Freeman of Krusteikhos who heads a merchant house, by the weight of the house behind him, in a seat the same families have held for generations. Member of the council."
+        heldBy: 3
+      Treasurer:
+        description: "Held by a Freeman of Krusteikhos who sits as a Councilor. Keeps the customs, the tolls and the loans raised against them."
+        heldBy: 3
+      Chancellor:
+        description: "Held by a Freeman of Krusteikhos. Keeps the charters, treaties and correspondence on which the city-state's loans rest."
+        heldBy: 3
+      House Head:
+        description: "Held by a Freeman of Krusteikhos. Masters a merchant house, its capital and its name, and helps elect the council."
+        heldBy: 3
+      House Factor:
+        description: "Held by a Freeman of Krusteikhos. Runs a great house's warehouses, ships and agents abroad."
+        heldBy: 3
+      Guild Master:
+        description: "Held by a Freeman of Krusteikhos, elected by the masters of his trade. Head of a chartered trade, who speaks for it before the council and answers for its members' conduct."
+        heldBy: 3
+      "Warden of the Weights":
+        description: "Held by a Freeman of Krusteikhos, elected. Keeps the city-state's standard and inspects measures, coin and quality in the markets; the highest civic honor in the League."
+        heldBy: 3
+      "Master of the Mint":
+        description: "Held by a Freeman of Krusteikhos. Keeps the coin Krusteikhos strikes in its own name and the standard it is struck to."
+        heldBy: 3
+      "Captain of the Watch":
+        description: "Held by a Freeman of Krusteikhos. Commands the city guard and the militia the guilds are bound to raise."
+        heldBy: 3
   seat: khryshteikhos2
   population: {actual: 300000}
   territorial_population: {actual: 300000}

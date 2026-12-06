@@ -38,20 +38,34 @@ data:
         description: >-
           Having taken a hippopotamus or a crocodile in open water, and reckoned a hunter rather than a hand.
     offices:
-      Steersman of the Sacred Waters: >-
-        Holder of the charter and leader of the hunt, answerable to the Halzi'a for what the river does. Held by a Blooded.
-      Wazu of the Hunt: >-
-        Ritualist of the company, who reads the river gods' will before each expedition. Held by a Sworn of the Hunt or a Blooded.
-      Harpooner: >-
-        Striker at the quarry from the bow, the post that decides whether a hunt ends well. Held by a Sworn of the Hunt or a Blooded.
-      Boat-Steerer: >-
-        Holder of a boat in the marshes, answerable for its crew in water that kills them if he is wrong. Held by a Blooded.
-      Keeper of the Charter: >-
-        Warden of the grant itself and of the record of every hunt made under it. Held by a Blooded.
-      Butcher of the Offering: >-
-        Divider of what is taken between the temples, the selatu and the company. Held by a Bearer or above.
-      Scout of the Marshes: >-
-        Reader of the herds and the channels, sent ahead of the hunt and often alone. Held by a Sworn of the Hunt or a Blooded.
+      Steersman of the Sacred Waters:
+        description: >-
+          Holder of the charter and leader of the hunt, answerable to the Halzi'a for what the river does. Held by a Blooded.
+        heldBy: 4
+      Wazu of the Hunt:
+        description: >-
+          Ritualist of the company, who reads the river gods' will before each expedition. Held by a Sworn of the Hunt or a Blooded.
+        heldBy: 3
+      Harpooner:
+        description: >-
+          Striker at the quarry from the bow, the post that decides whether a hunt ends well. Held by a Sworn of the Hunt or a Blooded.
+        heldBy: 3
+      Boat-Steerer:
+        description: >-
+          Holder of a boat in the marshes, answerable for its crew in water that kills them if he is wrong. Held by a Blooded.
+        heldBy: 4
+      Keeper of the Charter:
+        description: >-
+          Warden of the grant itself and of the record of every hunt made under it. Held by a Blooded.
+        heldBy: 4
+      Butcher of the Offering:
+        description: >-
+          Divider of what is taken between the temples, the selatu and the company. Held by a Bearer or above.
+        heldBy: 2
+      Scout of the Marshes:
+        description: >-
+          Reader of the herds and the channels, sent ahead of the hunt and often alone. Held by a Sworn of the Hunt or a Blooded.
+        heldBy: 3
   seat: null
   range: [zumeleshrvr]
   population: {actual: null}

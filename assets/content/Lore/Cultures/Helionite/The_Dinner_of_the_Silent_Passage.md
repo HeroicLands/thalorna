@@ -205,3 +205,38 @@ Dokhis looked at her for a long time. Then he turned to me.
 ## The Morning
 
 We talked until the lamp was out again, about other things, and then about this again, and nobody settled it. When the sky was gray Dokhis stood up and said that the temples would be open soon and that he meant to go and hear the names, though he had no dead that year, and that anyone who wished could come with him. Thálimos went with him, though it was not his city. Sfradia went down to the harbor. I went home and wrote this, and I have written it as it was said, and I have not made Dokhis win.
+
+## See Also
+
+[[affiliation-cllgofethcs|College of Ethics]]
+: the college that reads the dialogue with its students on the first night of the Silent Passage
+
+[[lore-silentpassage|Festival of the Silent Passage]]
+: the nights the temples close to the living, on the first of which the dinner is set
+
+[[lore-selmorosdty|Sélmoros]]
+: the Silent Judge, who receives the dead
+
+[[lore-heladharbors|The War of the Harbors]]
+: the war Thálimos fought as a marine, in whose first battle Ghignis fell
+
+[[lore-firstgames|The First Games]]
+: the custom of the herald who walks out under truce and asks for the dead
+
+[[place-sourplain|The Sour Plain]]
+: the field whose ranks stand waiting beyond the stone in Ghignis's story
+
+[[lore-heladturnedwrk|The Turned Working]]
+: the afternoon on the plain that made the Sour Plain
+
+[[affiliation-thyrenae|Thirenae]]
+: the city of the schools, to which Sfradia came with Thálimos
+
+[[affiliation-pelagora|Pelagora]]
+: the city of Thálimos, the ship-master
+
+[[lore-heladsilverveil|The Founding of the Silver Veil]]
+: how Kalidria came to found the academy whose companion Sfradia is
+
+[[lore-helioniteclt|Helionite]]
+: the dead who belong to their city

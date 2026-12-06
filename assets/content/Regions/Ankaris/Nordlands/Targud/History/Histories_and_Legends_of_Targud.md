@@ -38,9 +38,7 @@ data:
 ---
 
 [[place-targud|Targud]]'s eastern border is marked by burned farms, abandoned watchtowers and forts whose duty passes
-from one district to the next. Its skalds remember defenses that failed as readily as victories. The
-watch learns the [[lore-grukarfolk|Grukar]] from patrols and survivors; their raids are part of the
-frontier's history, not evidence of a peace bought from a nest.
+from one district to the next. Its skalds remember defenses that failed as readily as victories. The watch learns the [[lore-grukarfolk|Grukar]] from patrols and survivors, and no border lord has a peace to buy from a nest.
 
 ## The Kingdom's Past
 
@@ -56,10 +54,7 @@ placed before the land to the east was burned, about 590. A teller warns that it
 on the one who draws it. One older king's kinsman is said to have spared his own men by killing a
 hound when the enemy fled before he could strike.
 
-Targud's fatalist skalds say the sword will be drawn once more at [[lore-aldarlok|Aldarlok]]. Others
-hear a warning about the next war. These are readings of the tale, not a prophecy confirmed by the
-king or a rule every blade obeys. The binding at Tvalgard matters because people who live under the
-frontier's pressure must decide what it would mean to find the knots cut.
+Targud's fatalist skalds say the sword will be drawn once more at [[lore-aldarlok|Aldarlok]]. Others hear a warning about the next war. Both are readings of the tale, and the king has confirmed neither.
 
 ## See Also {#see-also}
 

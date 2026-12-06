@@ -7,7 +7,7 @@ tags: [souls, spirits, metaphysics, gm]
 data: {packFolder: settinglore}
 ---
 
-In the cosmology of [[place-worldthlrn|the World of Thalorna]] holds that the **soul** is the locus of identity and the connection between a being and the non-physical layer of reality. **Aura**, in game terms, is the measure of the soul's strength—its depth, coherence, and capacity to engage with the formless arcane potential.
+The cosmology of [[place-worldthlrn|the World of Thalorna]] holds that the **soul** is the locus of identity and the connection between a being and the non-physical layer of reality. **Aura**, in game terms, is the measure of the soul's strength—its depth, coherence, and capacity to engage with the formless arcane potential.
 
 Every living being has Aura. To have zero Aura would be to have no soul, and to have no soul would be not to live. The soul is what _makes_ the being living, in the metaphysical sense that matters. A body without a soul is meat. A soul without a body is a spirit. The two together are a mortal life.
 
@@ -38,7 +38,7 @@ The soul-spectrum permits, in principle, movement up and down it, though such mo
 
 The **spirit realm** (or simply _the Spirit world_) is the non-corporeal layer of reality. It is where souls go when bodies die, where elementals reside between manifestations, where the gods' agents move when not on errands, where ancestor spirits gather, where the fae come and go.
 
-Critically, the spirit realm is **the connective tissue of all reality**. It is not just a part of Thalorna's cosmology; it is the layer through which all planes of existence are joined. Other planes exist—parallel material universes, the gods' own planes, perhaps stranger places besides—and the spirit realm is the only thing that connects them. Travel between planes, where it occurs, occurs through the spirit realm. There is no plane "beyond" the spirit realm except the planes of existence of the gods, which are accessed _through_ the spirit realm rather than apart from it.
+The spirit realm is **the connective tissue of all reality**: the layer through which all planes of existence are joined. Other planes exist—parallel material universes, the gods' own planes, perhaps stranger places besides—and the spirit realm is the only thing that connects them. Travel between planes, where it occurs, occurs through the spirit realm. There is no plane "beyond" the spirit realm except the planes of existence of the gods, which are accessed _through_ the spirit realm rather than apart from it.
 
 This single architectural feature—_one spirit realm, many planes_—has consequences that ripple through the rest of the cosmology.
 
@@ -72,7 +72,7 @@ The risks come from several sources:
 
 This is the deepest reason religion matters in Thalorna. Beyond the blessings (real but mundane), beyond the priestly thaumaturgy (real magic), beyond the inspiration (real social and psychological benefit), religion provides _post-mortem reception_. A tradition's adherents are received and protected. The unaffiliated are not. The atheist's belief that "dead is dead" is, ironically, almost correct—for the atheist themselves. They will probably end. They are wrong only in their assumption that this is universal; people whose gods, ancestors, or totems claim them have a different fate.
 
-The earliest and most naturalistic peoples understood this clearly. This is why ancestor worship works and why every culture that has lived close to the earth has practiced some form of it. The animistic traditions are not engaged in superstition; they are doing the genuinely necessary work of maintaining a soul-community that will receive and protect their members after death. Their cosmology is closer to the truth than many "more sophisticated" theologies'. Civilizations that have abandoned ancestor practices in favor of more institutional religions sometimes leave their members _more_ vulnerable in the after-state, not less—depending on whether the new religion's gods actually claim and protect their adherents.
+The earliest and most naturalistic peoples understood this clearly. This is why ancestor worship works and why every culture that has lived close to the earth has practiced some form of it. The animistic traditions are not engaged in superstition; they maintain the soul-community that will receive and protect their members after death. Their cosmology is closer to the truth than many "more sophisticated" theologies'. Civilizations that have abandoned ancestor practices in favor of more institutional religions sometimes leave their members _more_ vulnerable in the after-state, not less—depending on whether the new religion's gods actually claim and protect their adherents.
 
 ### Hiding and Banding Together
 
@@ -108,13 +108,13 @@ Mortals can also cross planes, though the mechanisms are different. A mortal who
 
 Several categories of being native to other planes are nevertheless present on Thalorna, having come through thin places either deliberately or accidentally.
 
-**The fae** are the most prominent example. They are not native to Thalorna's material plane; they come from another plane (or possibly several other planes, depending on the tradition asked) via thin places that connect to their home. They may stay in Thalorna briefly—a season, a year—or for long periods that mortals find difficult to track. Their nature is genuinely foreign. Their concerns, their values, their forms of intelligence are not Thalornan. They observe Thalorna from a distance even when physically present. Engagements with the fae are engagements with outsiders whose home is elsewhere and whose presence here is partial.
+**The fae** are the most prominent example. They are not native to Thalorna's material plane; they come from another plane (or possibly several other planes, depending on the tradition asked) via thin places that connect to their home. They may stay in Thalorna briefly—a season, a year—or for long periods that mortals find difficult to track. Their nature is foreign. Their concerns, their values, their forms of intelligence are not Thalornan. They observe Thalorna from a distance even when physically present. Engagements with the fae are engagements with outsiders whose home is elsewhere and whose presence here is partial.
 
 The fae are a varied category. Some are small and trickster-like; some are great and dangerous; some are curious and benign; some are predatory in ways that target mortals specifically. What unites them is their non-native origin. They are visitors. Their long presence in Thalorna does not naturalize them.
 
 **The Senali and the [[lore-flkkhazar|Khazar peoples]]** are another instance of cross-planar arrival, though far older. Both peoples came originally from another plane—different planes, possibly, or perhaps the same one—through thin places, in ages so distant that for the Senali the journey is reverently remembered tradition rather than lived history, and for the Khazar it is mostly forgotten or mythologized.
 
-This origin explains a great deal about both peoples. The Senali's longevity is not a strange variant on the human pattern; it is the natural lifespan of their species, brought from elsewhere. Their philosophical sophistication is not just the product of having lived long; it is the product of having _cross-planar perspective_. They came from somewhere else. They know that Thalorna's particular configuration of reality is one configuration among others. This is part of why their cosmological humility runs so deep: they have lived through making sense of a foreign reality, and they know that any framework—including the ones they themselves use—is always one possible framing among many.
+This origin explains a great deal about both peoples. The Senali's longevity is not a strange variant on the human pattern; it is the natural lifespan of their species, brought from elsewhere. Their philosophical sophistication comes from _cross-planar perspective_ as much as from long life. They came from somewhere else. They know that Thalorna's particular configuration of reality is one configuration among others. This is part of why their cosmological humility runs so deep: they have lived through making sense of a foreign reality, and they know that any framework—including the ones they themselves use—is always one possible framing among many.
 
 The Khazar peoples bear similar marks of foreign origin, though differently inflected by their cultural development since arrival.
 
@@ -156,7 +156,7 @@ The Ancestor regions are among the safer places in the spirit realm, by virtue o
 
 This pathway is available primarily to those whose lives were already deeply aligned with a totem. A casual devotee will probably go to the general ancestor pool of their tradition; a shaman or dedicated practitioner of totemic relation may follow their totem instead.
 
-**Reincarnation.** Some souls give themselves up to be _reused_ and _reforged_ into new bodies. The mechanism strips most memory and identity; the soul that emerges in the new body is mostly new, with only fragments of the old surfacing as deja vu, dream-imagery, or unaccountable affinities. A few exceptional souls retain or recover more of their past—these are remarkable and possibly disturbing figures, and their tradition may or may not value such recall.
+**Reincarnation.** Some souls give themselves up to be _reused_ and _reforged_ into new bodies. The mechanism strips most memory and identity; the soul that emerges in the new body is mostly new, with only fragments of the old surfacing as deja vu, dream-imagery, or unaccountable affinities. A few exceptional souls retain or recover more of their past. Such figures can be disturbing, and their tradition may or may not value the recall.
 
 Different traditions hold different things about reincarnation. Some traditions hold it as the proper path, with karmic consequences shaping each new life. Some hold it as one option among several, available to souls who have not been claimed by other pathways. Some hold it as the universal default, with the apparent diversity of afterlife pathways being illusions or partial perceptions of the underlying single truth. The cosmology does not commit. Multiple traditions may be partly correct; reincarnation may be available to some souls and not to others, by mechanisms the GM can decide.
 
@@ -176,7 +176,7 @@ This is the cosmological reason religion functions in Thalorna. Not the only rea
 
 ## The Origin of Souls
 
-Where do new souls come from? On this question, the cosmology is genuinely unclear, and different traditions hold different things—none verifiable from inside.
+Where do new souls come from? On this question, the cosmology is unclear, and different traditions hold different things—none verifiable from inside.
 
 **The reincarnation traditions** are the most certain. They hold that all souls are recycled. Every birth involves a soul that lived before, generally without retaining memory. The soul-pool is finite; what exists has always existed; nothing is lost and nothing is created. The cosmological elegance of this view is appealing, and traditions that hold it (including some Vedyaran lineages and the ports of [[place-klhrcntnnt|Kalihara]]) build sophisticated theologies around it.
 
@@ -204,7 +204,7 @@ The spirit realm contains many kinds of beings beyond the categories already dis
 
 Totems can be pursued by mortal shamans for guidance, contact, or alliance. They can also send manifestations into the material plane—typically as elementals (if the totem has an elemental affinity) or as visions, dreams, and other indirect contacts. Some totems are great enough to warrant their own pocket-regions in the spirit realm, populated by the spirits of their dedicated devotees.
 
-**Lost Souls.** Souls that have transited but not been received, persisting in the realm without home. Most are eventually consumed; some hide for long periods before being found; very rarely some are recovered by an interested party (a divine agent, a shaman who has heard their cries, a remarkable saint who collects them). The lost souls are a continuing tragedy of the realm.
+**Lost Souls.** Souls that have transited but not been received, persisting in the realm without home. Most are eventually consumed; some hide for long periods before being found; very rarely some are recovered by an interested party (a divine agent, a shaman who has heard their cries, a saint who gathers them). The lost souls are a continuing tragedy of the realm.
 
 **Ghosts (Lingering Spirits).** Souls that refused transit and persist near the place of their death or other meaningful location. Distinct from lost souls in that ghosts are _anchored_ to a specific place rather than wandering the realm, and they may have presence in both the spirit realm and the material plane (their hauntings are perceptible to the living, though usually faintly). Ghosts degrade over time and may eventually become indistinguishable from lost souls if their anchor is destroyed.
 
@@ -282,7 +282,7 @@ This is the property the [Vilérian Republic]{.name data-type="affiliation/polit
 
 When a dragon dies, its soul transits to the spirit realm. There it joins the _dragon ancestor pool_—a powerful collective of dragon souls that has accumulated across whatever ages dragons have existed. The pool is not the same as a human ancestor pool. It is larger in some respects, smaller in others (there have presumably been fewer dragons over history than humans), and it operates by dragon norms—whatever those are—rather than human ones.
 
-What is certain is that the dragon ancestor pool is _powerful_. Other forces in the spirit realm do not mess with it. Predator spirits do not attack it. Other gods' agents do not interfere with it. The dragon ancestors' collective Aura, even diluted across however many dragon souls have accumulated, is enough to ward against any threat the realm contains. Dragons in death are even more imposing, as a collective, than they were individually in life.
+What is certain is that the dragon ancestor pool is _powerful_. Other forces in the spirit realm do not challenge it. Predator spirits do not attack it. Other gods' agents do not interfere with it. The dragon ancestors' collective Aura, even diluted across however many dragon souls have accumulated, is enough to ward against any threat the realm contains. Dragons in death are even more imposing, as a collective, than they were individually in life.
 
 The pool functions as the dragons' totem and afterlife in one. Surviving dragons, in life, presumably have some relationship with their ancestor pool—whether through dreams, through ritual, through the mediation of dragons who serve as bridges to the dead, or through some other means is not part of mortal-accessible knowledge. The dragons do not share their internal cosmology.
 
@@ -351,7 +351,7 @@ The simplest form of this work is _fragmentation animation_: the necromancer doe
 
 More skillful animation seeks to retrieve the soul intact (or nearly so) and bind it to the corpse with more delicacy. This is much harder. It produces damutu further along the spectrum of degradation—the Recently Returned, who retain identity and personality, at least at first. This kind of work is what people commission when they want a specific dead person back, knowing the result will be diminished. The diminishment is not optional; even the most skillful necromantic work cannot fully restore the soul to its body's animation. The soul has departed, and the framework binding it back is a poor substitute for the natural body-soul coupling.
 
-**Sponsored Tereb Creation.** The most sophisticated form of necromantic work is the creation of a tereb. This requires not just necromantic skill but a willing or unwilling subject who has undergone the preparatory rituals during life. Terebu are described in detail in [[lore-undead|Undead]].
+**Sponsored Tereb Creation.** The most sophisticated form of necromantic work is the creation of a tereb. It requires necromantic skill and a subject, willing or unwilling, who has undergone the preparatory rituals during life. Terebu are described in detail in [[lore-undead|Undead]].
 
 ### What Necromancy Costs the Practitioner
 
@@ -392,7 +392,7 @@ A soul can be damaged. The damage shows up in life as reduced Aura—which trans
 
 Several mechanisms can damage a mortal's Aura:
 
-**Magical attack on the soul directly.** Certain framework-magic can target the soul rather than the body. Aural Shock effects in HMK terms; soul-strike abilities of certain magical creatures (particularly terebu of regeneration-via-Aura traditions); curses that specifically attack the victim's connection to the potential. These are the most direct cause of soul damage.
+**Magical attack on the soul directly.** Certain framework-magic can target the soul rather than the body. Workings that inflict [[sohl-note-doc-arlshck|Aural Shock]], tearing the soul loose from what anchors it; soul-strike abilities of certain magical creatures (particularly terebu of regeneration-via-Aura traditions); curses that specifically attack the victim's connection to the potential. These are the most direct cause of soul damage.
 
 **Necromantic involvement.** A soul that has been pulled back, even briefly, even with some attempt at care, takes damage. The pulling itself disturbs the soul's coherence. Souls that have been animated as damutu and then somehow released back to their proper transit are severely damaged. Souls used in necromantic consultation are damaged less but still meaningfully.
 
@@ -426,23 +426,21 @@ The damaged soul's fate is therefore proportionally worse, on average, than the 
 
 ## GM Notes: Running Soul Material
 
-Several practical implications follow from the cosmology established here.
-
-**The dark default is significant.** The cosmological position that unprotected souls face predation is one of the most consequential pieces of Thalorna's metaphysics. It changes the moral and existential weight of religion, ancestor practices, and other tradition-maintenance work. The GM should keep this in mind when running campaigns: characters who think about death seriously should think about _what awaits them_. Characters who are atheists in a real sense (not just irreligious in passing but committed unbelievers) should know—or should be confronted with—the cosmological implications. The GM does not need to make every campaign about post-mortem destinations, but the option is always there.
+**The dark default is significant.** The cosmological position that unprotected souls face predation is one of the most consequential pieces of Thalorna's metaphysics. It changes the moral and existential weight of religion, ancestor practices, and other tradition-maintenance work. The GM should keep this in mind when running campaigns: characters who think about death seriously should think about _what awaits them_. Characters who are committed unbelievers, as opposed to the casually irreligious, should know, or be confronted with, what the cosmology holds for them. The GM does not need to make every campaign about post-mortem destinations, but the option is always there.
 
 **Most NPCs do not know all of this.** The dark default, the spirit realm's structure, the universal first transit, the existence of cross-planar visitors—these are not commonly known. Most of Thalorna's mortals know what their tradition teaches them, which is partial and possibly mistaken. A wise village priest will know roughly what their religion holds; a Senali sage will know much more; a peasant who has never thought about the question will know almost nothing. The GM should let the setting's knowledge be unevenly distributed.
 
-**The Senali are again the cosmological-honest narrators.** When the GM needs an NPC to articulate the cosmology accurately, a Senali sage is the best source. They will speak with appropriate care—they know that telling unprotected mortals about the dark default can be cruel—but they will not deceive a sincere inquirer. A campaign that brings characters into contact with a Senali sage on these matters can be transformative for the characters' worldview.
+**The Senali are again the cosmologically honest narrators.** When the GM needs an NPC to articulate the cosmology accurately, a Senali sage is the best source. They will speak with appropriate care—they know that telling unprotected mortals about the dark default can be cruel—but they will not deceive a sincere inquirer. A campaign that brings characters into contact with a Senali sage on these matters can be transformative for the characters' worldview.
 
-**Death is consequential and should feel so.** The cosmology supports treating mortal death—the death of player characters, of beloved NPCs, of major figures—as cosmically weighty. The death of a beloved ally is not just emotionally significant; it is the start of that ally's own transit, with whatever uncertainty that involves. The GM should consider letting the players think about what happens to their characters' souls, and to NPCs they care about, when those souls' transits are at issue.
+**Death is consequential and should feel so.** The cosmology supports treating mortal death—the death of player characters, of beloved NPCs, of major figures—as cosmically weighty. The death of a beloved ally is also the start of that ally's own transit, with whatever uncertainty that involves. The GM should consider letting the players think about what happens to their characters' souls, and to NPCs they care about, when those souls' transits are at issue.
 
-**Necromancy is serious.** Beyond the legal and theological consequences, the metaphysical reality of necromancy—that it damages souls, that it produces beings whose suffering is real, that it interferes with the proper transit of the dead—is something the GM can convey through encounters. A damut that retains fragments of identity is genuinely tragic. A tereb is genuinely a person whose existence is built on continuing harm. The cosmology supports treating these as moral weights, not just mechanical challenges.
+**Necromancy is serious.** Beyond the legal and theological consequences, the metaphysical reality of necromancy—that it damages souls, that it produces beings whose suffering is real, that it interferes with the proper transit of the dead—is something the GM can convey through encounters. A damut that retains fragments of identity is a tragedy. A tereb is still a person, one whose existence is built on continuing harm. The cosmology supports treating these as moral weights as well as mechanical challenges.
 
 **Shamanism is sacred.** When players encounter shamanic traditions or undertake shamanic practices, the GM should distinguish them sharply from necromancy. The shaman's spirit-travel to the ancestor pool is not in the same category as a necromancer's pulling-back of a recalcitrant soul. The shaman's tradition—and the cosmology—treats these as morally and metaphysically different. The GM should respect that.
 
 **Cross-planar elements add depth without requiring detail.** The fact that Thalorna's cosmology includes other planes, the fae, the Senali's non-native origin, and other cross-planar features adds richness without requiring the GM to develop those other planes in detail. A campaign can mention, hint at, gesture toward these things without having to flesh them out. The fae who appear briefly are foreigners whose home is elsewhere; that is enough. The Senali's origin is tradition that informs how the Senali are; the original plane never needs to be visited.
 
-**Dragons are a special story material.** The Vilérian betrayal and its potential aftermath are a substantial cosmological hook for major campaigns. The GM should consider whether a particular campaign engages with this hook (in which case it deserves significant development) or merely acknowledges it (in which case dragons are background ancient history). Both modes work; mixed treatment in a single campaign is risky because the betrayal is either central to a story arc or it isn't.
+**Dragons are special story material.** The Vilérian betrayal and its potential aftermath are a substantial cosmological hook for major campaigns. The GM should consider whether a particular campaign engages with this hook (in which case it deserves significant development) or merely acknowledges it (in which case dragons are background ancient history). Both modes work; mixed treatment in a single campaign is risky because the betrayal is either central to a story arc or it isn't.
 
 **The spirit realm itself can be a setting.** Campaigns can involve travel to the spirit realm—by shamans, by mortals using thin places, by characters undergoing near-death experiences. Such episodes are dangerous (predators, lost-soul vulnerability) and require careful framing. Few mortals can survive prolonged time in the spirit realm; the GM should set the limits clearly.
 

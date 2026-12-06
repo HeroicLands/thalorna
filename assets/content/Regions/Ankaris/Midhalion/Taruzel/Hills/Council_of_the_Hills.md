@@ -29,14 +29,22 @@ data:
         description: >-
           The head of a camp, chosen by its households, who sits at the council for the camp, accepts or refuses a decision aloud for it, and carries the decision home.
     offices:
-      Lawspeaker: >-
-        Held by an Elder, chosen by the whole sitting and held for life. Presides at the council, speaks the law of the hills from memory at the opening of each sitting, and says what the law is when the elders dispute it.
-      Keeper of the Doors: >-
-        Held by an Elder of the Qazishuni, chosen by that tribe's elders. Keeps Ralumar, calls the council to it in autumn and at need, and keeps the peace of the court while it sits.
-      Councilor at Kudumel: >-
-        Held by an Elder named by the council for as long as the council chooses. Takes one of the seats Kudumel's council keeps for the hill tribes, carries the hills' word to it and brings back what the coast has decided.
-      Speaker to the Coast: >-
-        Held by an Elder named for one errand. Goes down to a coastal city with a message from the council, speaks it once, and brings back the answer.
+      Lawspeaker:
+        description: >-
+          Held by an Elder, chosen by the whole sitting and held for life. Presides at the council, speaks the law of the hills from memory at the opening of each sitting, and says what the law is when the elders dispute it.
+        heldBy: 2
+      Keeper of the Doors:
+        description: >-
+          Held by an Elder of the Qazishuni, chosen by that tribe's elders. Keeps Ralumar, calls the council to it in autumn and at need, and keeps the peace of the court while it sits.
+        heldBy: 2
+      Councilor at Kudumel:
+        description: >-
+          Held by an Elder named by the council for as long as the council chooses. Takes one of the seats Kudumel's council keeps for the hill tribes, carries the hills' word to it and brings back what the coast has decided.
+        heldBy: 2
+      Speaker to the Coast:
+        description: >-
+          Held by an Elder named for one errand. Goes down to a coastal city with a message from the council, speaks it once, and brings back the answer.
+        heldBy: 2
   seat: ralumar
   population: {actual: 240000}
   economy: []

@@ -39,30 +39,54 @@ data:
         description: >-
           "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles and holds the calculations that predict when an age will end.
     offices:
-      Reckoner of Conjunctions: >-
-        Computes the interlocking cycles and issues the auspicious and forbidden days, and so fixes the hour of every significant act in the city. Held by a Ch'alishbal.
-      Warden of the Debt: >-
-        Keeps the reckoning of blood owed against blood given, and announces the surplus or shortfall at the close of each twenty-day month. Held by a Ch'alishbal.
-      Master of the Sacrifice: >-
-        Marshals the great rites at the turning of the cosmic cycles, and the order in which the branches take part in them. Held by a Ch'alish Tq'an.
-      Master of the Living Flame: >-
-        Holds the obsidian mirrors and jade by which fire is drawn from the rising sun every fifty-two years, and the roster of runners who carry it. Held by a Ch'alishbal.
-      Voice of Succession: >-
-        Puts the question to the gods when a Ts'enmah dies and declares whether the heir is sanctioned. Held by a Ch'alish Tq'an.
-      Keeper of the Codices: >-
-        Holds the temple archive—funerary texts, astronomical records, dream registers and ruin-registers alike—and rules who may consult it. Held by a Ch'alishbal.
-      Warden of the Sealed Chambers: >-
-        Guards the serpent-skin calculations of the age's ending, inspected at each turning of the Ts'uqal Cycle before witnesses from two other branches. Held by a Ch'alishbal.
-      Master of the Liminal Days: >-
-        Governs the five days of terrible power at the year's end, when the boundary between worlds grows thin and ordinary observance is suspended. Held by a Ch'alishbal.
-      Master of Initiates: >-
-        Admits the Tq'an'ik, assigns them to branches, and holds the disciplines of autosacrifice through which they are trained. Held by a Ch'alishbal.
-      Steward of the Temple Estates: >-
-        Administers the lands, granaries, workshops, tribute and fees on which the whole priestly caste subsists. Held by a Ch'alishbal.
-      Ch'alish: >-
-        "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
-      Presiding Ch'alish Tq'an: >-
-        The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
+      Reckoner of Conjunctions:
+        description: >-
+          Computes the interlocking cycles and issues the auspicious and forbidden days, and so fixes the hour of every significant act in the city. Held by a Ch'alishbal.
+        heldBy: 3
+      Warden of the Debt:
+        description: >-
+          Keeps the reckoning of blood owed against blood given, and announces the surplus or shortfall at the close of each twenty-day month. Held by a Ch'alishbal.
+        heldBy: 3
+      Master of the Sacrifice:
+        description: >-
+          Marshals the great rites at the turning of the cosmic cycles, and the order in which the branches take part in them. Held by a Ch'alish Tq'an.
+        heldBy: 4
+      Master of the Living Flame:
+        description: >-
+          Holds the obsidian mirrors and jade by which fire is drawn from the rising sun every fifty-two years, and the roster of runners who carry it. Held by a Ch'alishbal.
+        heldBy: 3
+      Voice of Succession:
+        description: >-
+          Puts the question to the gods when a Ts'enmah dies and declares whether the heir is sanctioned. Held by a Ch'alish Tq'an.
+        heldBy: 4
+      Keeper of the Codices:
+        description: >-
+          Holds the temple archive—funerary texts, astronomical records, dream registers and ruin-registers alike—and rules who may consult it. Held by a Ch'alishbal.
+        heldBy: 3
+      Warden of the Sealed Chambers:
+        description: >-
+          Guards the serpent-skin calculations of the age's ending, inspected at each turning of the Ts'uqal Cycle before witnesses from two other branches. Held by a Ch'alishbal.
+        heldBy: 3
+      Master of the Liminal Days:
+        description: >-
+          Governs the five days of terrible power at the year's end, when the boundary between worlds grows thin and ordinary observance is suspended. Held by a Ch'alishbal.
+        heldBy: 3
+      Master of Initiates:
+        description: >-
+          Admits the Tq'an'ik, assigns them to branches, and holds the disciplines of autosacrifice through which they are trained. Held by a Ch'alishbal.
+        heldBy: 3
+      Steward of the Temple Estates:
+        description: >-
+          Administers the lands, granaries, workshops, tribute and fees on which the whole priestly caste subsists. Held by a Ch'alishbal.
+        heldBy: 3
+      Ch'alish:
+        description: >-
+          "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
+        heldBy: 3
+      Presiding Ch'alish Tq'an:
+        description: >-
+          The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
+        heldBy: 4
   seat: null
   population: {actual: null}
   economy: []

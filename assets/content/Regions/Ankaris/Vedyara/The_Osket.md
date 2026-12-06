@@ -43,16 +43,26 @@ data:
         description: >-
           Senior woman of a lineage, in whom its knowledge of the road is held and by whom a crossing is permitted or refused.
     offices:
-      Speaker of the Cols: >-
-        Convener of the meeting at the cols, holder of its peace, and empowered to settle nothing. Held by a Road-holder or a Guide-mother.
-      Cord-keeper: >-
-        Keeper of the lineage's knotted route-record, which is read by nobody outside the blood. Held by a Road-holder or a Guide-mother.
-      Snow-watcher: >-
-        Reader of the summit at first light, whose word moves a caravan or halts it. Held by a Carrier or above.
-      Hearth-warden: >-
-        Holder of the winter stores and of the obligation to shelter whoever reaches the door. Held by a Herdholder or above.
-      Fee-reckoner: >-
-        Setter of a season's price against a caravan's worth, and keeper of what is owed between lineages. Held by a Road-holder or a Guide-mother.
+      Speaker of the Cols:
+        description: >-
+          Convener of the meeting at the cols, holder of its peace, and empowered to settle nothing. Held by a Road-holder or a Guide-mother.
+        heldBy: 5
+      Cord-keeper:
+        description: >-
+          Keeper of the lineage's knotted route-record, which is read by nobody outside the blood. Held by a Road-holder or a Guide-mother.
+        heldBy: 5
+      Snow-watcher:
+        description: >-
+          Reader of the summit at first light, whose word moves a caravan or halts it. Held by a Carrier or above.
+        heldBy: 4
+      Hearth-warden:
+        description: >-
+          Holder of the winter stores and of the obligation to shelter whoever reaches the door. Held by a Herdholder or above.
+        heldBy: 3
+      Fee-reckoner:
+        description: >-
+          Setter of a season's price against a caravan's worth, and keeper of what is owed between lineages. Held by a Road-holder or a Guide-mother.
+        heldBy: 5
   seat: oskhelt
   population: {actual: 21000}
   territorial_population: {actual: 21000}

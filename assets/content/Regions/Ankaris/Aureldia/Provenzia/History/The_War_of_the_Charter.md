@@ -67,7 +67,7 @@ data:
         - what the Orzas's chancery thought it had granted
 ---
 
-A province becomes a realm without ever declaring it, and keeps the forms. [[affiliation-kngdmprvnz|Provénzia]] is the case that is told best, and it is told as a war about a charter.
+The War of the Charter made a province of the Empire into the [[affiliation-kngdmprvnz|Kingdom of Provénzia]], and nobody ever declared the kingdom. From about 609 to 618 AF the province's estates fought the Empire's governor for nine years, and the peace gave them a charter held by a king of their own choosing.
 
 ## The Refusal
 
@@ -75,18 +75,18 @@ The [province of the West]{.name data-type="affiliation/polity"} had been a prov
 
 ## Nine Years
 
-The war was fought for a charter and not for a crown. The estates did not ask to leave the Empire and the Empire did not ask them to; the dispute was over who had the right to tax the province and to call out its men. The port cities held the coast, and [[affiliation-sacredforge|the Sacred Forge]], which had never forgiven an Empire that would not choose between its faith and [[affiliation-blackflame|the Black Flame]] ([[lore-bloodhillsbtl|The Battle of the Blood Hills]]), preached the cause from every temple. The [[lore-provenzianclt|Tanevar country]] fought for the old principle that a free people governs itself, and for its own reasons, which were not the cities'.
+The war was fought for a charter. The estates did not ask to leave the Empire and the Empire did not ask them to; the dispute was over who had the right to tax the province and to call out its men. The port cities held the coast, and [[affiliation-sacredforge|the Sacred Forge]], which had never forgiven an Empire that would not choose between its faith and [[affiliation-blackflame|the Black Flame]] ([[lore-bloodhillsbtl|The Battle of the Blood Hills]]), preached the cause from every temple. The [[lore-provenzianclt|Tanevar country]] fought for the old principle that a free people governs itself, and for its own reasons, which were not the cities'.
 
 The _therkos_'s legion kept the great road and [[place-aureliane|Aurelane]]. It could not keep the country, and the war settled into nine years of marches, sieges and levies that neither side could end. The Tarvénian hosts came down the passes to see what the province would yield while it was busy.
 
 ## The Charter
 
-The peace was a settlement, not a victory. The estates agreed to a king, so that the [[lore-chrtrrghts|Charter of Rights]] would have a holder, and chose one from among themselves: [Ilarven Lédravren]{.name data-type="being/npc"}, of the Korvatis [[affiliation-hseledravren|House **Lédravren**]], whose lands lay on the southern coast. The Charter of Rights bound the king to take counsel of a [[affiliation-councilpeers|Council of Peers]], to levy only by the estates' consent and to leave the cities their own law. The Empire recognized the Charter, and its chancery stopped sending _therkoi_ to the province; the terms were set down with the other realms that had left the Empire in [[lore-crownssettle|the Settlement of the Crowns]]. Nobody declared a kingdom, and the Provénzians do not date one. They date the Charter.
+The peace was a settlement, not a victory. The estates agreed to a king, so that the [[lore-chrtrrghts|Charter of Rights]] would have a holder, and chose one from among themselves: [Ilarven Lédravren]{.name data-type="being/npc"}, of the Korvatis [[affiliation-hseledravren|House Lédravren]], whose lands lay on the southern coast. The Charter of Rights bound the king to take counsel of a [[affiliation-councilpeers|Council of Peers]], to levy only by the estates' consent and to leave the cities their own law. The Empire recognized the Charter, and its chancery stopped sending _therkoi_ to the province; the terms were set down with the other realms that had left the Empire in [[lore-crownssettle|the Settlement of the Crowns]]. Nobody declared a kingdom, and the Provénzians do not date one. They date the Charter.
 
 ## What It Left {#what-it-left}
 
 - **The Charter of Rights and the Council of Peers.** The kingdom's constitution, and the long contest between the crown and the Council ([[affiliation-kngdmprvnz|The Kingdom of Provénzia]]).
-- **[[place-jalnazdal|Jalnasdal]] as the capital.** The court settles on the coast, and [[place-aureliane|Aurelane]] keeps the law and the learning ([[place-jalnazdal|Jalnasdal]]).
+- **[[place-jalnazdal|Jalnasdal]] as the capital.** The court settles on the coast, and [[place-aureliane|Aurelane]] keeps the law and the learning.
 - **The House of Lédravren.** The Charter's first king and his line, who hold the crown still.
 - **The Tanevar country's sense that the Charter was the cities'.** The country people keep the grievance in every generation.
 

@@ -43,6 +43,14 @@ data:
       definition: "Fire, and the hearth-fire every household relights each year from the fire on the great mound."
     - name: "Tokchi Falisi"
       definition: "The New Fire: the midsummer festival of the green maize, when every fire is put out and lit again from the great mound."
+    - {name: "Kiyo Imala"}
+    - {name: "Koyo Imala"}
+    - {name: "Sakko Hapilo"}
+    - {name: "Tako Wasilo"}
+    - {name: "Tokchi Hapilo"}
+    - {name: "iklilo"}
+    - name: "tokchi hapaka"
+      definition: "Fire-Keeping, the faith of the One Fire: the keeping of the fire that came down from the sun, in every hearth, on every mound and in every person who must come to it clean."
   appearanceProfile:
     frame: {light: 1, medium: 5, heavy: 4}
     eye_color: {dark_brown: 7, brown: 3}

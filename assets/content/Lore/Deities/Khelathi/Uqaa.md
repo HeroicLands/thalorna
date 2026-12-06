@@ -3,6 +3,7 @@ shortcode: uqaadty
 name: {full: Uqa'a}
 type: lore
 subType: deity
+description: "The Solar Flame, the primordial fire of Khelathi cosmology, who wars on Azu'athis each night and whose priesthood legitimizes the throne."
 tags: []
 data: {packFolder: regkhdeit, culture: khelathiclt}
 ---
@@ -19,4 +20,15 @@ His cult holds the throne itself. The [[lore-garauu|Gar-Au]] is understood as Uq
 
 Unlike the **Aureldian** traditions divided by [[lore-ustaranschism|the Ústaran Schism]], whose god is understood as split into a sacred forge and a black flame, Uqa'a has no schism. His nature is singular: fire as purification and illumination, never as destruction or domination. Foreign observers find the unity suspicious and suspect hidden mysteries. The [[lore-khelathiclt|Khelathi]] answer that the unity is itself one of the god's gifts.
 
-The priesthood trains only its most promising acolytes in the god's nightly battle and the hidden names of power, and it keeps its treatises on the chaos serpent from everyone else. The mysteries stay hidden. They concern the nightly battle and the serpent's names, and outsiders know no more than that.
+The priesthood trains only its most promising acolytes in the god's nightly battle and the hidden names of power, and it keeps its treatises on the chaos serpent from everyone else. Outsiders know only that its mysteries concern the battle and the serpent's names.
+
+## See Also {#see-also}
+
+[[affiliation-uqaa|Faith of Uqa'a]]
+: the solar priesthood
+
+[[lore-azuathisdty|Azu'athis]]
+: the serpent of the nightly battle
+
+[[lore-athenuqa|Thelqen'Uqa]]
+: the domain of the disk in its heat

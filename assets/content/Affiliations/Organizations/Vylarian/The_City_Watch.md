@@ -37,14 +37,22 @@ data:
         description: >-
           A Parthan commanding a watch-cohort of four to five hundred men; every watch-house captain and the Nokaran above them hold this rank.
     offices:
-      Nokaran: >-
-        Held by a Captain of the Watch. The zoralus (prefect of the watch), commanding the whole Watch, its jails and its watch-houses, and answering to the Veramus of Order on the Verdan Orzara.
-      Captain of a Watch-House: >-
-        Held by a Captain of the Watch, one to each watch-house. Commands its watch-cohort and answers for the peace of its Circle and the wards around it.
-      Keeper of the Engines: >-
-        Held by a Centurion of the Watch, one to each watch-house. Keeps its hand-engines, hooks, ladders and cistern, and commands its men at a fire.
-      Gate-Sergeant: >-
-        Held by a Watch-Sergeant, one to each gate-road across the Clearance. Holds the gate, the residence-check and the declaring of blades, beside the customs-men.
+      Nokaran:
+        description: >-
+          Held by a Captain of the Watch. The zoralus (prefect of the watch), commanding the whole Watch, its jails and its watch-houses, and answering to the Veramus of Order on the Verdan Orzara.
+        heldBy: 4
+      Captain of a Watch-House:
+        description: >-
+          Held by a Captain of the Watch, one to each watch-house. Commands its watch-cohort and answers for the peace of its Circle and the wards around it.
+        heldBy: 4
+      Keeper of the Engines:
+        description: >-
+          Held by a Centurion of the Watch, one to each watch-house. Keeps its hand-engines, hooks, ladders and cistern, and commands its men at a fire.
+        heldBy: 3
+      Gate-Sergeant:
+        description: >-
+          Held by a Watch-Sergeant, one to each gate-road across the Clearance. Holds the gate, the residence-check and the declaring of blades, beside the customs-men.
+        heldBy: 2
   seat: orzara
   population: {actual: 5000}
   economy: [affiliation-tarmex]

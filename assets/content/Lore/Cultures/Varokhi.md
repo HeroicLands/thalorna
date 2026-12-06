@@ -48,6 +48,14 @@ data:
     - name: "Weskár"
       definition: "The Shaman, who keeps the village's totem and every rite of its people."
       common: true
+    - name: "Hildskald"
+      definition: "The reciter who keeps a battle word for word and names its dead."
+    - name: "Theodár"
+      definition: "The Other Chief, one of a village's three seats, who hears trade, custom, debts, inheritance and blood-payment before witnesses and in most villages answers for its dealings with outsiders."
+    - name: "Weskmund"
+      definition: "The Totem Protection, a late-summer day spent tending sacred ground and renewing the clan's duty to the forest."
+    - name: "Weskskald"
+      definition: "The Totem Reciter, a deep-winter evening when each household recites its eldskorn, the tally of its dead, name by name."
   appearanceProfile:
     frame: {light: 2, medium: 4, heavy: 4, massive: 1}
     eye_color: {blue: 3, grey: 3, green: 3, brown: 3, hazel: 2}
@@ -87,7 +95,7 @@ That ethic has a boundary its victims know well. The Varkhad invasion took anoth
 
 ## The Warrior Admired
 
-[[being-thrnkbldtscbr|Thornak Bludtusk Barsk]] embodies the admired male warrior: strong, enduring, skilled at tracking and stubborn in defense of his people. His loyalty and knowledge of the forest give his courage a purpose. His ambition also exposes the danger in the ideal: protecting the clan can become an excuse for advancing oneself.
+[[being-thrnkbldtscbr|Thornak Bludtusk Barsk]] is the warrior the Varokh admire: strong, enduring, skilled at tracking and stubborn in defense of his people. His loyalty and knowledge of the forest give his courage a purpose. His ambition also exposes the danger in the ideal: protecting the clan can become an excuse for advancing oneself.
 
 Thornak is of the [Mahnlin]{.name data-type="affiliation/lineage"} kindred and of the village of [[place-eichengrnd|Eichengrund]], whose wesk is [[lore-boarttm|the boar]]. His bond with that spirit gives a particular form to virtues other villages recognize through their own totems.
 
@@ -186,7 +194,7 @@ Elderly Varokh who can no longer work or produce effectively often choose to sto
 
 ## Shelter, Teaching and Defense
 
-When family support fails, the Other Chief coordinates a receiving household and draws on common stores or pledged contributions. The clan must arrange teaching as well as food and shelter. The Shaman guards the person's rites and standing; the War Chief ensures physical protection. An unsupported child stays within the clan and receives the naming and introduction that other children do.
+When family support fails, the Other Chief coordinates a receiving household and draws on common stores or pledged contributions. The clan must arrange teaching as well as food and shelter. The Shaman guards the person's rites and standing; the War Chief guards their body. An unsupported child stays within the clan and receives the naming and introduction that other children do.
 
 The obligation reaches beyond a gift made once. A household that receives someone must carry the promised care; scarcity brings the matter back to the kindreds and elders rather than extinguishing the person's belonging.
 

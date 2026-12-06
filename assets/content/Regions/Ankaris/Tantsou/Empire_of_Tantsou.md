@@ -53,30 +53,54 @@ data:
         description: >-
           The Dragon himself, in whom the celestial administration and the caste order alike find their justification.
     offices:
-      Emperor: >-
-        The Dragon, apex of the celestial administration and warrant of the caste order. Held by an Emperor.
-      Speaker: >-
-        The voice of the throne: hears the question of anyone the Emperor does not receive, whispers it to the Emperor and speaks his answer aloud. Only the Emperor's attendants and the Princes address the Emperor directly. Held by a Tanchei.
-      Celestial Minister: >-
-        Head of a ministry of the imperial administration, which tracks comets and officials with equal rigor. Held by a Wohou or a Tanchei.
-      Omen-Reader: >-
-        Tanchei charged with interpreting the heavens for the timing of imperial acts. Held by a Tanchei.
-      Keeper of the Sacred Texts: >-
-        Tanchei warden of the canon against which every proposal is measured. Held by a Tanchei.
-      Caste-Registrar: >-
-        Officer of the rolls on which every subject's caste, and therefore every subject's law, is recorded. Held by a Tanchei.
-      District Registrar: >-
-        Tanchei officer who keeps one district's rolls under the Caste-Registrar. The registrar is rotated from district to district, and the district's seal passes with the office, never with the person. Held by a Tanchei.
-      Governor of Zhowen: >-
-        Officer who holds the capital for the throne: its two shores, its administrative centers and its caste quarters, outside the walls of the enclave. Held by a Wohou.
-      Warden of the Bound: >-
-        Keeper of the Wandwo—their bindings, their assignment and their disposal. Held by a Wohou.
-      Commandant: >-
-        Wohou officer commanding a garrison or a field army. Held by a Wohou.
-      Provincial Administrator: >-
-        Wohou officer holding a district's revenue, courts and corvée. Held by a Wohou.
-      Censor of Purity: >-
-        Inspector of the ritual purity of provincial officials, and the most feared visitor in any prefecture. Held by a Tanchei.
+      Emperor:
+        description: >-
+          The Dragon, apex of the celestial administration and warrant of the caste order. Held by an Emperor.
+        heldBy: 8
+      Speaker:
+        description: >-
+          The voice of the throne: hears the question of anyone the Emperor does not receive, whispers it to the Emperor and speaks his answer aloud. Only the Emperor's attendants and the Princes address the Emperor directly. Held by a Tanchei.
+        heldBy: 4
+      Celestial Minister:
+        description: >-
+          Head of a ministry of the imperial administration, which tracks comets and officials with equal rigor. Held by a Wohou or a Tanchei.
+        heldBy: 4
+      Omen-Reader:
+        description: >-
+          Tanchei charged with interpreting the heavens for the timing of imperial acts. Held by a Tanchei.
+        heldBy: 4
+      Keeper of the Sacred Texts:
+        description: >-
+          Tanchei warden of the canon against which every proposal is measured. Held by a Tanchei.
+        heldBy: 4
+      Caste-Registrar:
+        description: >-
+          Officer of the rolls on which every subject's caste, and therefore every subject's law, is recorded. Held by a Tanchei.
+        heldBy: 4
+      District Registrar:
+        description: >-
+          Tanchei officer who keeps one district's rolls under the Caste-Registrar. The registrar is rotated from district to district, and the district's seal passes with the office, never with the person. Held by a Tanchei.
+        heldBy: 4
+      Governor of Zhowen:
+        description: >-
+          Officer who holds the capital for the throne: its two shores, its administrative centers and its caste quarters, outside the walls of the enclave. Held by a Wohou.
+        heldBy: 5
+      Warden of the Bound:
+        description: >-
+          Keeper of the Wandwo—their bindings, their assignment and their disposal. Held by a Wohou.
+        heldBy: 5
+      Commandant:
+        description: >-
+          Wohou officer commanding a garrison or a field army. Held by a Wohou.
+        heldBy: 5
+      Provincial Administrator:
+        description: >-
+          Wohou officer holding a district's revenue, courts and corvée. Held by a Wohou.
+        heldBy: 5
+      Censor of Purity:
+        description: >-
+          Inspector of the ritual purity of provincial officials, and the most feared visitor in any prefecture. Held by a Tanchei.
+        heldBy: 4
   seat: zhowen
   population: {actual: 120000000}
   territorial_population: {actual: 120000000}

@@ -33,8 +33,10 @@ data:
         description: >-
           The divine sovereign, whose ear the factions of the court contend for.
     offices:
-      Gar-Au: >-
-        The divine sovereign at the center of the household and council, whose favor the court distributes. Held at the rank of Gar-Au.
+      Gar-Au:
+        description: >-
+          The divine sovereign at the center of the household and council, whose favor the court distributes. Held at the rank of Gar-Au.
+        heldBy: 3
       Zemelu: >-
         A companion of the Gar-Au, holding favor and access rather than territory. Held by a Zabu.
       Zabet: >-

@@ -3,11 +3,11 @@ shortcode: clstlpnthn
 name: {full: Celestial Pantheon}
 type: lore
 subType: theology
-description: "The great powers of Tantsou's Celestial Order—Tanzho the First Classifier, the Jade Sovereign who runs heaven's administration, and the Ministers of Storms and of the Moon."
+description: "The great powers of Tantsou's Celestial Order—Tanzho the First Classifier, the Jade Sovereign who runs heaven's administration, the Minister of Storms, and the Keeper of the Jade Seal who governs the night."
 data: {packFolder: celestialorder, culture: tantsouclt}
 ---
 
-In the faith of the [[affiliation-tantsouempr|Empire of Tantsou]], the gods keep office hours. The great powers of the Celestial Pantheon are the senior staff of the celestial bureaucracy: beings of immense power who hold posts in the cosmic classification and whose authority comes from the office, not from any divinity of their own. The Tantsou approach them by petition, by transaction and by following the correct procedure, and an Aureldian priest would hardly recognize what they do as worship.
+In the faith of the [[affiliation-tantsouempr|Empire of Tantsou]], the gods keep office hours. The great powers of the Celestial Pantheon are the senior staff of the celestial bureaucracy: beings of immense power who hold posts in the cosmic classification and whose authority comes from the office, not from any divinity of their own. The Tantsou approach them by petition, by transaction and by following the correct procedure, which has little in common with Aureldian worship.
 
 At the head of the pantheon stands [[lore-tanzhodty|Tanzho]], the principle of classification. Beneath him [[lore-weizhuodty|Weizhwo]], known as Weizhwo Daunei, the Jade Sovereign, runs the administration, the Minister of Storms holds a portfolio and the Keeper of the Jade Seal holds the seal, and below them the [[lore-fvlmntlrds|Five Elemental Lords]] each govern one of the material domains.
 

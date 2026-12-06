@@ -75,14 +75,14 @@ The place where the line runs is the tree line, and the oath is the Tree-Line oa
 
 ## The Counsel
 
-[[affiliation-bardicolgs|The Bardic Colleges]] (the Bardic Circle) and [[affiliation-groveconcl|the Grove Council]] were already old when the first king was acclaimed, older than the crown that came to need them. They became his counsel. The bards kept the genealogy that the kingdom's claim to rule rests on: the king is of the old blood, and the old blood is the Áelendan's.
+[[affiliation-bardicolgs|The Bardic Colleges]] (the Bardic Circle) and [[affiliation-groveconcl|the Grove Council]] were already old when the first king was acclaimed, and they became his counsel. The bards kept the genealogy that the kingdom's claim to rule rests on: the king is of the old blood, and the old blood is the Áelendan's.
 
 ## What It Left {#what-it-left}
 
 - **The Tree-Line oath,** sworn at every crowning, and the reason no royal magistrate, soldier or tax-collector enters Áelendan country without being asked ([[place-drenavrspn|The Drenavar Spine]]).
 - **The honor-song at Ésalosa.** The monarchs the Áelendan have invited to the Lodge are remembered in a song, and its list of kings does not match the Colleges' on one name ([[place-eshalshldg|Ésalosa Lodge]]).
 - **A crown that rules by descent.** The right to the throne is the right of a house to say it comes from the Áelendan, and the houses of the kingdom have been proving it since.
-- **[[place-beravel|Péravel]].** The king's court grew at the crossing of the Berav, and the capital grew around the court ([[place-beravel|Péravel]]).
+- **[[place-beravel|Péravel]].** The king's court grew at the crossing of the Berav, and the capital grew around the court.
 
 The kingdom is the oldest continuously governed realm in the west of [[place-ankrscntnnt|Ankaris]], older than the [[affiliation-vylarinmpr|Empire]] by more than five centuries, and a good deal younger than the [Kindred Pact]{.name data-type="lore/law"}.
 

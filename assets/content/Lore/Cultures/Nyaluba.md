@@ -26,6 +26,8 @@ data:
       definition: "The sitting of the five paramounts that renews the Pact every fourth dry season at Heto Lubemo"
     - name: "Shorinya Ndafo"
       definition: "The Great Brightness, the source of all spirits, which receives no offering"
+    - name: "zherami nyende"
+      definition: "A spirit-speaker: one taken through the ordeal and trained to perceive, address and negotiate with the guides, each by its own discipline; those of the Kolembozi are sought across the savannahs for judgment, healing and the negotiation of difficult spirits; built from zherami (the spirits, the guides) and nyende (to speak): speakers with the spirits"
   appearanceProfile:
     frame: {light: 1, medium: 5, heavy: 4}
     eye_color: {dark_brown: 7, brown: 2, black: 1}

@@ -47,8 +47,10 @@ data:
         Also called Acolytes of Ash—the newest members, who have passed the basic ordeals and sworn oaths to Ústaron's destructive vision.
       Ashlord: >-
         An alternative style for a Flame-Warden, used where the warband is large enough to hold territory.
-      High Flame-Warden of Viléria: >-
-        Held by a Flame-Warden. Oversees the faith's registered temples in the Vilérian Empire from the Ashen Temple in Orzara and keeps order among their Flame-Wardens by the weight of his own standing, not by any rank above theirs.
+      High Flame-Warden of Viléria:
+        description: >-
+          Held by a Flame-Warden. Oversees the faith's registered temples in the Vilérian Empire from the Ashen Temple in Orzara and keeps order among their Flame-Wardens by the weight of his own standing, not by any rank above theirs.
+        heldBy: 4
   seat: null
   range: [aureldirgn, orzara, sarkenaelzen]
   population: {actual: null}

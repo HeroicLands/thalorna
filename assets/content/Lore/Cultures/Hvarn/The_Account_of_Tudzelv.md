@@ -121,6 +121,9 @@ Now go and grease something.
 [[lore-rollupshelf|The Roll of the Upper Shelf]]
 : the roll's entry for Klemsi at the Knee, and the other dead on the shelf
 
+[[lore-ropesayings|The Sayings at the Rope]]
+: the saying about the wide place, taken from this account
+
 [[lore-hvarnclt|Hvarn]]
 : the Reach-guide, the council floor and the paired forms of the verbs
 

@@ -33,16 +33,26 @@ data:
         description: >-
           A senior officer of the treasury, named by the Kubasum, with authority to sign for the treasury in one part of its work.
     offices:
-      Kubasum: >-
-        Held by a Keeper. The Counter, the Vezakuni's treasurer and head of the Merazuni: keeps the Confederation's reserves and the Vezakuni's common fund, and answers to the Dirabum and to the Grand Council.
-      Master of the Strike: >-
-        Held by a Keeper. Keeps the mint, the dies and the furnaces, and strikes the Solden, the Ardin and the Bit.
-      Keeper of the Scrip: >-
-        Held by a Keeper. Keeps the star-struck paper and the plates, issues master scrip against the reserves, and registers every moneylender's seal that may stand on it.
-      Master of the Clearing: >-
-        Held by a Keeper. Sits at the clearing table each evening and settles the day's scrip between the moneylender houses of the Treasurers' Guild.
-      Keeper of the Strongroom: >-
-        Held by a Keeper. Holds one of the two keys of the strongroom; the captain of the marine detachment that guards it holds the other.
+      Kubasum:
+        description: >-
+          Held by a Keeper. The Counter, the Vezakuni's treasurer and head of the Merazuni: keeps the Confederation's reserves and the Vezakuni's common fund, and answers to the Dirabum and to the Grand Council.
+        heldBy: 3
+      Master of the Strike:
+        description: >-
+          Held by a Keeper. Keeps the mint, the dies and the furnaces, and strikes the Solden, the Ardin and the Bit.
+        heldBy: 3
+      Keeper of the Scrip:
+        description: >-
+          Held by a Keeper. Keeps the star-struck paper and the plates, issues master scrip against the reserves, and registers every moneylender's seal that may stand on it.
+        heldBy: 3
+      Master of the Clearing:
+        description: >-
+          Held by a Keeper. Sits at the clearing table each evening and settles the day's scrip between the moneylender houses of the Treasurers' Guild.
+        heldBy: 3
+      Keeper of the Strongroom:
+        description: >-
+          Held by a Keeper. Holds one of the two keys of the strongroom; the captain of the marine detachment that guards it holds the other.
+        heldBy: 3
   seat: besikar2
   population: {actual: null}
   economy: [lore-trzlncrncy, affiliation-tarmex]

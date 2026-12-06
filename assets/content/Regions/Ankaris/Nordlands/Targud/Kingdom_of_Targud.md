@@ -44,30 +44,54 @@ data:
         description: >-
           Chosen from the royal clans and acclaimed at the ting, holding the realm on the assembly's continuing consent; that same assembly can refuse to hand his arm-ring back.
     offices:
-      Jarl: >-
-        Holding a named province of the king, commanding its levies and answering for its dues; see [[lore-jarlrnk|Jarl]]. Held by a Hringberi.
-      Hersvald: >-
-        Answers for a named district, leading its men to the muster and speaking for them at the ting; see [[lore-hersvaldrnk|Hersvald]]. Held by a Bundi or a Hringberi.
-      Lawspeaker: >-
-        Keeper of the law in memory, who recites it at the assembly and declares what it is. Held by a Bundi or a Hringberi.
-      Hirvstjori: >-
-        The king's marshal, commander of his household men and master of the muster. Held by a Hringberi.
-      Buvordur: >-
-        Steward of a royal estate, answerable for its yield and for the king's rights within it; the same office seats the hall's honored old at Veturnetur. Held by a Hringberi.
-      Hringvordur: >-
-        Keeper of the rings the king gives, his tribute and the silver of his hall. Held by a Hringberi.
-      Merkberi: >-
-        Bearer of the king's standard in battle, a post of the highest honor and shortest life. Held by a Hringberi.
-      Skald: >-
-        Court poet, whose verse is the realm's memory and whose praise or scorn makes reputations; the standing behind the post belongs to the Skalds' Circle. Held by a Hringberi.
-      Hirvman: >-
-        Sworn man of the king's household troop, fed at his table and bound to his person, and raised by that oath to Hringberi. Held by a Hringberi.
-      Landvordur: >-
-        The king's reeve in a district, collecting his dues and holding his courts. Held by a Hringberi.
-      Skipstjori: >-
-        Master of a ship, commanding her crew at sea and answering for her in the levy. Held by a Bundi or a Hringberi.
-      Harbor-reeve: >-
-        Keeper of a haven, collecting its tolls and adjudicating disputes on its wharves. Held by a Bundi or a Hringberi.
+      Jarl:
+        description: >-
+          Holding a named province of the king, commanding its levies and answering for its dues; see [[lore-jarlrnk|Jarl]]. Held by a Hringberi.
+        heldBy: 4
+      Hersvald:
+        description: >-
+          Answers for a named district, leading its men to the muster and speaking for them at the ting; see [[lore-hersvaldrnk|Hersvald]]. Held by a Bundi or a Hringberi.
+        heldBy: 3
+      Lawspeaker:
+        description: >-
+          Keeper of the law in memory, who recites it at the assembly and declares what it is. Held by a Bundi or a Hringberi.
+        heldBy: 3
+      Hirvstjori:
+        description: >-
+          The king's marshal, commander of his household men and master of the muster. Held by a Hringberi.
+        heldBy: 4
+      Buvordur:
+        description: >-
+          Steward of a royal estate, answerable for its yield and for the king's rights within it; the same office seats the hall's honored old at Veturnetur. Held by a Hringberi.
+        heldBy: 4
+      Hringvordur:
+        description: >-
+          Keeper of the rings the king gives, his tribute and the silver of his hall. Held by a Hringberi.
+        heldBy: 4
+      Merkberi:
+        description: >-
+          Bearer of the king's standard in battle, a post of the highest honor and shortest life. Held by a Hringberi.
+        heldBy: 4
+      Skald:
+        description: >-
+          Court poet, whose verse is the realm's memory and whose praise or scorn makes reputations; the standing behind the post belongs to the Skalds' Circle. Held by a Hringberi.
+        heldBy: 4
+      Hirvman:
+        description: >-
+          Sworn man of the king's household troop, fed at his table and bound to his person, and raised by that oath to Hringberi. Held by a Hringberi.
+        heldBy: 4
+      Landvordur:
+        description: >-
+          The king's reeve in a district, collecting his dues and holding his courts. Held by a Hringberi.
+        heldBy: 4
+      Skipstjori:
+        description: >-
+          Master of a ship, commanding her crew at sea and answering for her in the levy. Held by a Bundi or a Hringberi.
+        heldBy: 3
+      Harbor-reeve:
+        description: >-
+          Keeper of a haven, collecting its tolls and adjudicating disputes on its wharves. Held by a Bundi or a Hringberi.
+        heldBy: 3
   seat: tvalgard
   population: {actual: 300000}
   territorial_population: {actual: 300000}

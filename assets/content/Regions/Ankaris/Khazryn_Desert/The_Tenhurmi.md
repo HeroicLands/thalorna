@@ -37,14 +37,22 @@ data:
         description: >-
           Head of a lineage and its valley, who settles its quarrels, divides its pastures and speaks for it at the autumn fire.
     offices:
-      Eldest of a Line: >-
-        Held by an Eldest of a Line. Keeps a lineage's valley, its winter stores and its summer pastures.
-      Keeper of the Roll: >-
-        Held by a Keeper of the Roll. Recites the lineages at the autumn fire and at every burial, ancestors and peaks together.
-      Keeper of the Fire: >-
-        Held by a Herder or an Eldest of a Line. Keeps the autumn fire under Vursettenhur, where the gods are honored in the order the Tenhurmi keep.
-      Speaker at the Salt Market: >-
-        Held by a Herder. Takes the wool, cheese and hides down to Mernagord at the end of summer, brings back salt and grain, and keeps the market's peace with the house that holds it.
+      Eldest of a Line:
+        description: >-
+          Held by an Eldest of a Line. Keeps a lineage's valley, its winter stores and its summer pastures.
+        heldBy: 4
+      Keeper of the Roll:
+        description: >-
+          Held by a Keeper of the Roll. Recites the lineages at the autumn fire and at every burial, ancestors and peaks together.
+        heldBy: 3
+      Keeper of the Fire:
+        description: >-
+          Held by a Herder or an Eldest of a Line. Keeps the autumn fire under Vursettenhur, where the gods are honored in the order the Tenhurmi keep.
+        heldBy: 2
+      Speaker at the Salt Market:
+        description: >-
+          Held by a Herder. Takes the wool, cheese and hides down to Mernagord at the end of summer, brings back salt and grain, and keeps the market's peace with the house that holds it.
+        heldBy: 2
   seat: null
   range: [vursettnhr, gilsumtnhr]
   population: {actual: 3000}

@@ -19,15 +19,15 @@ What the mortal game adds is that the players have something personal to lose. I
 
 ## The Players
 
-The [[lore-zhazho|Zhazho]]. The Zhazho—the Emperor's counselors, his ministers, the Princes and their families—are the main players, and the game is theirs.
+**The Zhazho.** The [[lore-zhazho|Zhazho]]—the Emperor's counselors, his ministers, the Princes and their families—are the main players, and the game is theirs.
 
-The Wohou. The great Wohou lords play as the holders of armies, and a faction that wins their support can carry any question.
+**The Wohou.** The great Wohou lords play as the holders of armies, and a faction that wins their support can carry any question.
 
-The [[lore-tanchei|Tanchei]]. The senior Tanchei play through their monopoly on reading heaven's signs. An omen read one way justifies a policy; read the other way, it ruins a minister.
+**The Tanchei.** The senior [[lore-tanchei|Tanchei]] play through their monopoly on reading heaven's signs. An omen read one way justifies a policy; read the other way, it ruins a minister.
 
 **The Emperor.** The Emperor sits at the top and governs through the same channels every other player works. An Emperor who cannot play finds his decrees delayed, his petitions misrouted, his appointments undercut and his policies reinterpreted by the officials who carry them out. The best players steer imperial policy without the Emperor ever learning that he was steered.
 
-The [[lore-wanduo|Wandwo]]. The Wandwo are pieces on the board, not players, since they are owned by the Zhazho. A sorcerer whose counsel shapes a Prince's choices nonetheless holds power his caste denies him. Ambitious Zhazho tend their Wandwo with care, and more than one great house has been built on a gifted sorcerer's craft: petition-forms laid to win favorable rulings, divinations timed to give useful omens, and wards that keep a household's secrets from rival sorcerers.
+**The Wandwo.** The [[lore-wanduo|Wandwo]] are pieces on the board, not players, since they are owned by the Zhazho. A sorcerer whose counsel shapes a Prince's choices nonetheless holds power his caste denies him. Ambitious Zhazho tend their Wandwo with care, and more than one great house has been built on a gifted sorcerer's craft: petition-forms laid to win favorable rulings, divinations timed to give useful omens, and wards that keep a household's secrets from rival sorcerers.
 
 ## How the Game Is Played
 
@@ -41,7 +41,7 @@ The [[lore-wanduo|Wandwo]]. The Wandwo are pieces on the board, not players, sin
 
 **Murder.** Rare, dangerous and ruinous when it is discovered. Murder makes one of the heaviest debits on the ledger, and the killer's household and ancestors share it. A death in the Dance is therefore arranged to look like an accident, an illness or, most elegantly, the natural end of a man already disgraced. The [[affiliation-haluozhao|Black Lotus Society]] takes such commissions, and hiring it is a ledger risk in itself.
 
-**Ancestor war.** The most insidious tactic, and the one visitors from the Aureldian west find hardest to believe. A rival's dead are his advocates in heaven, so a player may strike at them: intercept a family's shipments of spirit paper, pay temple clerks to misfile its petitions, deface or move its ancestor tablets, or, at the extreme, hire a Leigen to persuade a rival's ancestors to abandon him. That last is very dangerous, because meddling between the living and their dead may draw the attention of the Ministry of Final Account, which does not forgive trespass on its jurisdiction.
+**Ancestor war.** The most insidious tactic. A rival's dead are his advocates in heaven, so a player may strike at them: intercept a family's shipments of spirit paper, pay temple clerks to misfile its petitions, deface or move its ancestor tablets, or, at the extreme, hire a Leigen to persuade a rival's ancestors to abandon him. That last is very dangerous, because meddling between the living and their dead may draw the attention of the Ministry of Final Account, which does not forgive trespass on its jurisdiction.
 
 ## The Emperor's Shadow
 
@@ -78,6 +78,9 @@ The Shadow is not united. Its members are ambitious people joined by the wish to
 
 [[lore-marriage|Marriage]]
 : the alliance the Dance uses most
+
+[[lore-tantsouaccsn|The Young Emperor's Accession]]
+: the reign the Dance is played around now
 
 [[affiliation-tantsouempr|Empire of Tantsou]]
 : the empire whose court hosts the game

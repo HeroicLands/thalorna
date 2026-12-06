@@ -37,14 +37,22 @@ data:
         description: >-
           Holds Yujai by the Emperor's patent, with his own army, fleet, justice and taxes.
     offices:
-      Dauzhwo: >-
-        Great Lord of Yujai, who holds the mountain by the Emperor's patent with his own army, fleet, justice and taxes, and rules it from Yuwu. Held by a Dauzhwo.
-      Judge: >-
-        Chosen from the Dauzhwo's retainers to hear the harbor disputes of the anchorage at Showo and the quays at Yuwu. Held by a Retainer.
-      Keeper of the Harbors: >-
-        The charge of the Woju, who keep the roll of the anchorages, moorings and tolls of the domain. Held by a Retainer.
-      Heir: >-
-        The Dauzhwo's named successor, who climbs the mountain for him when he cannot. Held by a Subject of the Dauzhwo's household.
+      Dauzhwo:
+        description: >-
+          Great Lord of Yujai, who holds the mountain by the Emperor's patent with his own army, fleet, justice and taxes, and rules it from Yuwu. Held by a Dauzhwo.
+        heldBy: 4
+      Judge:
+        description: >-
+          Chosen from the Dauzhwo's retainers to hear the harbor disputes of the anchorage at Showo and the quays at Yuwu. Held by a Retainer.
+        heldBy: 2
+      Keeper of the Harbors:
+        description: >-
+          The charge of the Woju, who keep the roll of the anchorages, moorings and tolls of the domain. Held by a Retainer.
+        heldBy: 2
+      Heir:
+        description: >-
+          The Dauzhwo's named successor, who climbs the mountain for him when he cannot. Held by a Subject of the Dauzhwo's household.
+        heldBy: 1
   seat: yuwu
   population: {actual: 70000}
   territorial_population: {actual: 70000}

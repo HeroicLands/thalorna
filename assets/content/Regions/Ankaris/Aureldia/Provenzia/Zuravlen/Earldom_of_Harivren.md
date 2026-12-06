@@ -23,8 +23,10 @@ data:
         description: >-
           Lives under the Earl of Hárivren, who holds the western march for the Crown.
     offices:
-      Earl: >-
-        Held by a Subject of the Greater Nobility of the realm, who holds the western march of the crown directly. Governs the march from Hárivren City, keeps its courts and tolls, receives the fealty and levies of its barons, brings the march's levy to the crown, sits for the march in the Council of Peers, and hosts the Lordeme every fifth year.
+      Earl:
+        description: >-
+          Held by a Subject of the Greater Nobility of the realm, who holds the western march of the crown directly. Governs the march from Hárivren City, keeps its courts and tolls, receives the fealty and levies of its barons, brings the march's levy to the crown, sits for the march in the Council of Peers, and hosts the Lordeme every fifth year.
+        heldBy: 1
   seat: harivrencity
   population: {actual: 750000}
   territorial_population: {actual: 750000}

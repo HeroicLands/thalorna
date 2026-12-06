@@ -29,8 +29,10 @@ data:
         description: >-
           A knight sworn before a Hammer-Priest of the Forge to the order's vow, who wears the brand-badge and rides at the Master's call.
     offices:
-      Master of the Brand: >-
-        Held by a Knight of the Brand, chosen by the knights for life. Keeps the chapter house at Jalnasdal and the order's roll, calls the knights out, and speaks for the order to the Forge and to the Peers.
+      Master of the Brand:
+        description: >-
+          Held by a Knight of the Brand, chosen by the knights for life. Keeps the chapter house at Jalnasdal and the order's roll, calls the knights out, and speaks for the order to the Forge and to the Peers.
+        heldBy: 2
   seat: jalnazdal
   population: {actual: null}
   economy: []

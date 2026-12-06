@@ -29,10 +29,14 @@ data:
         description: >-
           Born or adopted into the house and carrying Zarkedis. The roll of the name is three people long.
     offices:
-      Master of the House: >-
-        Held by one Of the Name. Answers at law for the house, names its heir and would keep the masks, if the house still had them.
-      Heir: >-
-        Held by one Of the Name, named in the master's will; held by Kalestratos Zarkedis.
+      Master of the House:
+        description: >-
+          Held by one Of the Name. Answers at law for the house, names its heir and would keep the masks, if the house still had them.
+        heldBy: 2
+      Heir:
+        description: >-
+          Held by one Of the Name, named in the master's will; held by Kalestratos Zarkedis.
+        heldBy: 2
   seat: skoraz
   population: {actual: null}
   economy: []

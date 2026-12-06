@@ -29,8 +29,10 @@ data:
         description: >-
           Commander of the standing city guard of Galezkara.
     offices:
-      Captain of the Meglai: >-
-        Commands the standing city guard of Galezkara as an officer of the Capital Selat. Held by a Zabu at the rank of Captain of the Meglai.
+      Captain of the Meglai:
+        description: >-
+          Commands the standing city guard of Galezkara as an officer of the Capital Selat. Held by a Zabu at the rank of Captain of the Meglai.
+        heldBy: 2
   seat: galezkara
   population: {actual: null}
   economy: []

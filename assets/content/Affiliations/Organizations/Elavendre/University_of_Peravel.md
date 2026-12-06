@@ -37,22 +37,38 @@ data:
         description: >-
           Holding a chair in a court and a vote in the Chapter of Courts, which sets the University's rules and chooses the Rector from among its Masters.
     offices:
-      Rector: >-
-        Held by a Master. Chosen by the Chapter of Courts, presides over it, speaks for the University to the crown and to the Order, and holds the charter in trust.
-      Provost of the Oldest Court: >-
-        Held by a Master. Keeps the house the empire's envoy took, its precinct and its older rolls, and takes precedence at ceremonies over every other court's head.
-      Housemaster: >-
-        Held by a Master of a Zulen. Keeps one fellowship's chapterhouse, its reading room and its pupils, and answers to the Order's prelate for it.
-      Registrar: >-
-        Held by a Fellow. Keeps the roll of students and enters each child with arcane talent on the register the Order requires.
-      Proctor: >-
-        Held by a Fellow. Keeps discipline within the University's precinct and hears the quarrels of students before the Rector does.
-      Licenser of Copyists: >-
-        Held by a Fellow. Examines scribes, binders and translators for the book trade and licenses those who pass.
-      Keeper of the Collections: >-
-        Held by a Master. Keeps the catalog of the chapterhouses' collections and decides which objects are shown, lent or moved.
-      Fitter of Expeditions: >-
-        Held by a Master. Arranges a licensed expedition's license, its crown's guides and its hired guards, and sees to its supplies.
+      Rector:
+        description: >-
+          Held by a Master. Chosen by the Chapter of Courts, presides over it, speaks for the University to the crown and to the Order, and holds the charter in trust.
+        heldBy: 4
+      Provost of the Oldest Court:
+        description: >-
+          Held by a Master. Keeps the house the empire's envoy took, its precinct and its older rolls, and takes precedence at ceremonies over every other court's head.
+        heldBy: 4
+      Housemaster:
+        description: >-
+          Held by a Master of a Zulen. Keeps one fellowship's chapterhouse, its reading room and its pupils, and answers to the Order's prelate for it.
+        heldBy: 4
+      Registrar:
+        description: >-
+          Held by a Fellow. Keeps the roll of students and enters each child with arcane talent on the register the Order requires.
+        heldBy: 3
+      Proctor:
+        description: >-
+          Held by a Fellow. Keeps discipline within the University's precinct and hears the quarrels of students before the Rector does.
+        heldBy: 3
+      Licenser of Copyists:
+        description: >-
+          Held by a Fellow. Examines scribes, binders and translators for the book trade and licenses those who pass.
+        heldBy: 3
+      Keeper of the Collections:
+        description: >-
+          Held by a Master. Keeps the catalog of the chapterhouses' collections and decides which objects are shown, lent or moved.
+        heldBy: 4
+      Fitter of Expeditions:
+        description: >-
+          Held by a Master. Arranges a licensed expedition's license, its crown's guides and its hired guards, and sees to its supplies.
+        heldBy: 4
   seat: beravel
   population: {actual: null}
   economy: []

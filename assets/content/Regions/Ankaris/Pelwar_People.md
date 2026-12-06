@@ -28,18 +28,16 @@ Pelwar were the people they took. Peaceful, agricultural, patient and numerous, 
 **brought** to hold-country across Ankaris and beyond it, to work land for lords who did not farm.
 
 None of this was remembered by the Pelwar as an event. It is not in their traditions; it happened to
-particular villages over centuries and left no story. It is, however, why human communities turn up
-beside Khazari holds far earlier than any human migration accounts for—and
-[[lore-vardain|the Vardain]] of [[place-eilwith|Eilwìth]], who are not Pelwar but an older people, still farm for a hold and cannot say why they were taught to,
-and are the oldest such tie still kept.
+particular villages over centuries and left no story. It explains why human communities turn up
+beside Khazari holds far earlier than any human migration accounts for. The oldest such tie still kept
+is [[lore-vardain|the Vardain]] of [[place-eilwith|Eilwìth]], an older people than the Pelwar, who still farm for a hold and cannot say why they were taught to.
 
 ## What Drove Them: the Varkhad
 
-The Migration was not a wandering. It was a **displacement**, and it had a cause.
+The Migration was a **displacement**, and it had a cause.
 
 The Pelwar of the eastern grasslands were, by every account that survives, a comparatively **peaceful
-people**—herders and cultivators, tribal but not warlike, organized for grazing rather than for
-conquest. Into that country, out of the further east, came the [Varkhad]{.name data-type="lore/folk"}: a fierce people whose
+people**—herders and cultivators, tribal but not warlike, organized for grazing. Into that country, out of the further east, came the [Varkhad]{.name data-type="lore/folk"}: a fierce people whose
 kinsmen went south into the deserts and whose descendants there remain, and who arrived in the Pelwar
 lands as conquerors around **fourteen centuries before the Founding**.
 
@@ -47,23 +45,23 @@ They did not exterminate anybody. Over generations the Varkhad **took the countr
 it**, marrying into the tribes they had beaten and adopting a good deal of what they found, until the two
 stocks could no longer be told apart. What came out of that mixture were the peoples who hold the north
 and north-east today: the **[[lore-varokhiclt|Varokh]] of [[place-vrystwald|Vristwald]]** and the
-**Nordmen of the [[place-nrdlndsrgn|Nordlands]]**, who share that double ancestry and share, notably,
-the temperament that came with the eastern half of it.
+**Nordmen of the [[place-nrdlndsrgn|Nordlands]]**, who share that double ancestry and the
+temperament that came with its eastern half.
 
 The Pelwar who did not stay to be conquered went **west, south and east**, and that movement is the Migration:
 not one exodus but generations of pressure, pushing whole peoples ahead of it across half a continent.
 The displacement begins with the conquest, **approximately 1400 BF**, and the great westward movement
 runs from there to **approximately 1100 BF**.
 
-It stopped at the sea. The western coastline is where the Migration ran out of land, which is why the
-Pelwar-descended peoples are packed along it as densely as they are—and why a few communities did the
+It stopped at the sea. The western coastline is where the Migration ran out of land, and the
+Pelwar-descended peoples are packed densely along it. A few communities did the
 only thing left and **went across the water**.
 
 **Some of the Varkhad followed them.**
 
 ## Proto-Pelwar
 
-[Proto-Pelwar]{.name data-type="skill/language"} is the reconstructed ancestral tongue of the Pelwar family—the language that the earliest Pelwar migrants spoke before their descendants dispersed across Ankaris and began their slow linguistic divergence. No Proto-Pelwar texts survive, and indeed Proto-Pelwar was spoken long before any of its descendant peoples developed writing. What scholars and loremasters know about Proto-Pelwar is reconstructed through the comparative study of its surviving descendants—particularly [[skill-aelendlng|Áelendi]], which is the most conservative member of the family and preserves features the other languages have lost.
+[Proto-Pelwar]{.name data-type="skill/language"} is the reconstructed ancestral tongue of the Pelwar family—the language that the earliest Pelwar migrants spoke before their descendants dispersed across Ankaris and began their slow linguistic divergence. No Proto-Pelwar texts survive: Proto-Pelwar was spoken long before any of its descendant peoples developed writing. What scholars and loremasters know about Proto-Pelwar is reconstructed through the comparative study of its surviving descendants—particularly [[skill-aelendlng|Áelendi]], which is the most conservative member of the family and preserves features the other languages have lost.
 
 The [[lore-aelendnppl|Áelendan]] of [[place-elavendre|Élavendre]] claim—and with considerable justification—that their language, their songs, and their sacred traditions are the closest surviving echo of the Proto-Pelwar culture. The [Kindred Pact]{.name data-type="lore/law"} they uphold, by their understanding, traces back to the earliest Pelwar settlement of western Ankaris, when their forebears entered into sacred agreement with the land itself.
 
@@ -100,10 +98,10 @@ The major peoples descended from Pelwar migrations share certain cultural common
 - [[lore-elavendriclt|Élavendri]]—Refined urban descendants of the Pelwar, whose nobility still trace lineage to Áelendan ancestors
 - The [[lore-vylarianclt|Vilérian]] people—The imperial Pelwar, whose migrations laid the foundation for the later rise of the Vilérian Empire
 - **Nordmen** (of the northern kingdoms)—Pelwar migrants who settled the frozen north and developed warrior-seafarer cultures
-- Varokh (of [[place-vrystwald|Vristwald]])—Forest-dwelling Pelwar descendants who preserved a more tribal, barbarian way of life
-- Tarveni, Provénzian—Pelwar migrants who settled the western and southwestern regions, developing sophisticated mercantile and artistic cultures
+- Varokh (of [[place-vrystwald|Vristwald]])—Forest-dwelling Pelwar descendants who preserved a more tribal way of life
+- Tarveni, Provénzian—Pelwar migrants who settled the western and southwestern regions, developing mercantile and artistic cultures
 
-The Varokh of Vristwald share Pelwar ancestry with both the Nordmen of the north and the Élavendri of the west, though the three peoples are now profoundly different in culture, language, and outlook.
+The Varokh of Vristwald share Pelwar ancestry with both the Nordmen of the north and the Élavendri of the west, though the three peoples now differ widely in culture, language and outlook.
 
 ## See Also {#see-also}
 

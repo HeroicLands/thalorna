@@ -10,7 +10,7 @@ data: {packFolder: nordlands, culture: nordheimnclt}
 
 A spear that never misses leaves one question, and that is who throws it. **Skjalfgeir** is the spear of [[lore-odvardty|Odvar]], and the [[affiliation-odvar|faith]] depicts the god holding a weapon that never misses its mark. The hall reads the spear as a sign of his precision and authority.
 
-A relic called [Skjalfgeir's Echo]{.name data-type="miscgear"} is described as a fragment of the spear. The faithful believe it grants its bearer the same precision and authority in combat and in leadership, and that power remains a belief of the faithful.
+A relic called [Skjalfgeir's Echo]{.name data-type="miscgear"} is described as a fragment of the spear. The faithful believe it grants its bearer the same precision and authority in combat and in leadership.
 
 ## The Mark and the Knowing
 
@@ -461,3 +461,17 @@ eidma drak fasttrun tiv ferri./
 marl garpi ok rettlang nafma na gerth‼/
 marl miv minma na livma na thenva‼
 :::
+
+## See Also {#see-also}
+
+[[lore-odvardty|Odvar]]
+: the god who carries the spear
+
+[[affiliation-odvar|Faith of Odvar]]
+: the faith that depicts it
+
+[[lore-hugvin|Hugvin]] · [[lore-munvin|Munvin]] · [[lore-minnir|Minnir]]
+: the god's ravens and his counselor
+
+[[lore-aldarlok|Aldarlok]]
+: the close of the age, into which the recitation carries the spear's praise

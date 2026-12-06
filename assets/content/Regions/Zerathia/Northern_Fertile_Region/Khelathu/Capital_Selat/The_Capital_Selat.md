@@ -32,22 +32,38 @@ data:
         description: >-
           A noble, the rank of one born or married into a titled house. Estate-rulers, ladies of the court and the hereditary governors of a selat are all Zabu, and the standing descends with the house.
     offices:
-      Halzi'a: >-
-        Governor of the Capital Selat, named by the Gar-Au and serving at the throne's direct pleasure rather than by inheritance; in practice a senior officer of the court. Held by a Zabu.
-      Halzi'a's Steward: >-
-        Administrator of the selat's revenue and corvée, and of the granaries that feed the capital between floods. Held by a Zabu.
-      Captain of the Meglai: >-
-        Commander of the standing city guard of Galezkara, which keeps the public city and is separate from the army, the royal guard and the necropolis guard. Held by a Zabu.
-      Captain of the Necropolis Guard: >-
-        Commander of the guard of Zu-Gezer and the burial fields across the river, charged with the tombs of the royal dead. Held by a Zabu.
-      Canal-Warden: >-
-        Keeper of the selat's irrigation works and of the channels round the sacred island. Held by a Zabu.
-      Overseer of Scribes: >-
-        Head of one of the selat's bureaus, under whose clerks the empire's tribute is reckoned and stored. Held by a Zelar.
-      Legha'lutu: >-
-        Ruler of an estate—manor, fields and village—answerable to the Halzi'a. Held by a Zabu.
-      Zabet'lutu: >-
-        Mistress of an estate, holding the same authority in her own right. Held by a Zabu.
+      Halzi'a:
+        description: >-
+          Governor of the Capital Selat, named by the Gar-Au and serving at the throne's direct pleasure rather than by inheritance; in practice a senior officer of the court. Held by a Zabu.
+        heldBy: 3
+      Halzi'a's Steward:
+        description: >-
+          Administrator of the selat's revenue and corvée, and of the granaries that feed the capital between floods. Held by a Zabu.
+        heldBy: 3
+      Captain of the Meglai:
+        description: >-
+          Commander of the standing city guard of Galezkara, which keeps the public city and is separate from the army, the royal guard and the necropolis guard. Held by a Zabu.
+        heldBy: 3
+      Captain of the Necropolis Guard:
+        description: >-
+          Commander of the guard of Zu-Gezer and the burial fields across the river, charged with the tombs of the royal dead. Held by a Zabu.
+        heldBy: 3
+      Canal-Warden:
+        description: >-
+          Keeper of the selat's irrigation works and of the channels round the sacred island. Held by a Zabu.
+        heldBy: 3
+      Overseer of Scribes:
+        description: >-
+          Head of one of the selat's bureaus, under whose clerks the empire's tribute is reckoned and stored. Held by a Zelar.
+        heldBy: 2
+      Legha'lutu:
+        description: >-
+          Ruler of an estate—manor, fields and village—answerable to the Halzi'a. Held by a Zabu.
+        heldBy: 3
+      Zabet'lutu:
+        description: >-
+          Mistress of an estate, holding the same authority in her own right. Held by a Zabu.
+        heldBy: 3
   seat: galezkara
   population: {actual: 2500000}
   territorial_population: {actual: 2500000}

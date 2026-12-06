@@ -15,7 +15,7 @@ The customs differ by caste, and one rule holds at every level: a marriage creat
 
 When two clans agree a match, the new household receives three things. It has one moral ledger, opened from the balances of both families. It has one set of [[lore-ancstrwrshp|ancestor spirits]], drawn from both lineages, to argue its case in heaven. And it is assigned a [[lore-celestlrdr|Hearth Monitor]] (_Tsaiken_), the minor celestial official who watches the household and reports on it.
 
-That is why the clan council arranges the match and the couple does not. The council asks which families' ancestors will work well together, which pair of ledger balances makes the strongest new account, and which alliance best serves the clan's standing in heaven and on earth. The couple's feelings for each other do not enter into it.
+Because the match opens an account in heaven, the clan council arranges it and the couple does not. The council asks which families' ancestors will work well together, which pair of ledger balances makes the strongest new account, and which alliance best serves the clan's standing in heaven and on earth. The couple's feelings for each other do not enter into it.
 
 ## Who May Marry
 

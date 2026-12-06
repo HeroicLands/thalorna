@@ -38,7 +38,7 @@ The Ardin figures are the reckoning the gear catalog uses, at ten Ardin to the s
 | A plank canoe, sold only to the Canoe Kin                     | 100                           | 1,000    |
 | The ransom of a captive from the Cedar People                 | whatever the Cedar chiefs ask | —        |
 
-A theft is paid back twice over. A killing is paid to the dead person's kin at twenty strands, and once it is paid the kin may not take revenge. Entry into the society of astronomer-priests costs a fortune in beads, which is why most of them are chiefs' children.
+A theft is paid back twice over. A killing is paid to the dead person's kin at twenty strands, and once it is paid the kin may not take revenge. Entry into the society of astronomer-priests costs a fortune in beads, so most of them are chiefs' children.
 
 ## The Chief's Count
 

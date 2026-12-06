@@ -601,5 +601,8 @@ Sperin in.
 [[affiliation-lusinia|Faith of Lusinia]]
 : the state cult, whose Parthenai sing it
 
+[[lore-vigilwatch|The Watch-Song of the Vigil]]
+: the storm-priests' making, the world launched like a hull
+
 [[lore-bethuanclt|Bethuan]]
 : harmony, the House and the line where the water stops

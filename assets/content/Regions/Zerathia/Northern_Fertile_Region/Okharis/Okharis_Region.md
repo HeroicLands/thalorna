@@ -164,3 +164,6 @@ On the coast, [[place-kaljekor|Kaljekor]]'s quays are busy and its merchants pro
 
 [[place-zhikandevlg|Zhíkande Village]]
 : the village of [[affiliation-zhikandetrb|Zhíkande Tribe]]
+
+[[lore-okharishist|The History of Okharis]]
+: the region's history

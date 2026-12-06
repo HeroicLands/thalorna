@@ -29,10 +29,14 @@ data:
         description: >-
           Born into the house of Véldarin, or married into it, and sung in its line at the feast.
     offices:
-      Head of the House of Véldarin: >-
-        Held by one Of the Line. Holds the hall and the farms at Elanmere and the house's proof, names its heir, and speaks for its sons and daughters in the crown's service.
-      Heir of Véldarin: >-
-        Held by one Of the Line. Named by the head of the house, and counted into the line at a feast.
+      Head of the House of Véldarin:
+        description: >-
+          Held by one Of the Line. Holds the hall and the farms at Elanmere and the house's proof, names its heir, and speaks for its sons and daughters in the crown's service.
+        heldBy: 2
+      Heir of Véldarin:
+        description: >-
+          Held by one Of the Line. Named by the head of the house, and counted into the line at a feast.
+        heldBy: 2
   seat: elanmere
   population: {actual: null}
   economy: []

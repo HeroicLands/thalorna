@@ -45,24 +45,42 @@ data:
         description: >-
           Rules a jarldom in his own right, owing the High Jarl the confederation's nominal allegiance and nothing more.
     offices:
-      High Jarl: >-
-        Elected by the jarls from among their number, holding only the authority they lend him, to coordinate the confederation's defense and settle disputes between the jarldoms; see [[lore-highjarlrnk|High Jarl]]. Held by a Jarl.
-      Hersvald: >-
-        Chieftain of a district, leading its men to the muster; see [[lore-hersvaldrnk|Hersvald]]. Held by a Bundi or a Hringberi.
-      Lawspeaker: >-
-        Keeper of the law in memory, who recites it at the moot and declares what it is. Held by a Bundi or a Hringberi.
-      Hirvstjori: >-
-        Marshal of the High Jarl's household men and master of the common muster. Held by a Hringberi.
-      Skald: >-
-        Poet of a hall, whose verse is its memory and whose scorn is a weapon. Held by a Bundi or a Hringberi.
-      Skipstjori: >-
-        Master of a ship, commanding her crew at sea and answering for her in the levy. Held by a Bundi or a Hringberi.
-      Harbor-reeve: >-
-        Keeper of a haven, its tolls and its disputes. Held by a Bundi or a Hringberi.
-      Truce-Warden: >-
-        Holder of the peace declared for the moot, empowered to kill to keep it. Held by a Hringberi.
-      Host-Caller: >-
-        Bearer of the war-arrow that summons the jarldoms to a common muster. Held by a Hringberi.
+      High Jarl:
+        description: >-
+          Elected by the jarls from among their number, holding only the authority they lend him, to coordinate the confederation's defense and settle disputes between the jarldoms; see [[lore-highjarlrnk|High Jarl]]. Held by a Jarl.
+        heldBy: 5
+      Hersvald:
+        description: >-
+          Chieftain of a district, leading its men to the muster; see [[lore-hersvaldrnk|Hersvald]]. Held by a Bundi or a Hringberi.
+        heldBy: 3
+      Lawspeaker:
+        description: >-
+          Keeper of the law in memory, who recites it at the moot and declares what it is. Held by a Bundi or a Hringberi.
+        heldBy: 3
+      Hirvstjori:
+        description: >-
+          Marshal of the High Jarl's household men and master of the common muster. Held by a Hringberi.
+        heldBy: 4
+      Skald:
+        description: >-
+          Poet of a hall, whose verse is its memory and whose scorn is a weapon. Held by a Bundi or a Hringberi.
+        heldBy: 3
+      Skipstjori:
+        description: >-
+          Master of a ship, commanding her crew at sea and answering for her in the levy. Held by a Bundi or a Hringberi.
+        heldBy: 3
+      Harbor-reeve:
+        description: >-
+          Keeper of a haven, its tolls and its disputes. Held by a Bundi or a Hringberi.
+        heldBy: 3
+      Truce-Warden:
+        description: >-
+          Holder of the peace declared for the moot, empowered to kill to keep it. Held by a Hringberi.
+        heldBy: 4
+      Host-Caller:
+        description: >-
+          Bearer of the war-arrow that summons the jarldoms to a common muster. Held by a Hringberi.
+        heldBy: 4
   seat: stormveil
   population: {actual: 150000}
   territorial_population: {actual: 150000}

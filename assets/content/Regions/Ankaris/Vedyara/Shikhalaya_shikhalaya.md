@@ -44,26 +44,46 @@ data:
         description: >-
           The great king himself, in whom the martial council and the priestly court alike find their sanction.
     offices:
-      Yuvarava: >-
-        The designated heir, commonly given a province to govern as his apprenticeship. Held by a Sentija of the royal line.
-      Montrin: >-
-        Minister of the crown, one of the small council through which the kingdom is actually run. Held by a Ritrija or a Sentija.
-      Purohata: >-
-        Royal chaplain, who performs the rites on which the king's legitimacy rests. Held by a Ritrija.
-      Rajagorva: >-
-        The king's own teacher and spiritual authority, whose counsel outweighs any minister's. Held by a Ritrija.
-      Senapavi: >-
-        Commander of the host, holding the martial council's confidence as well as the king's. Held by a Sentija.
-      Dandanayeka: >-
-        Magistrate and keeper of the king's justice within a district. Held by a Sentija or a Ritrija.
-      Koshadyoksha: >-
-        Superintendent of the treasury, answerable for revenue, stores and the mint. Held by a Danhija or a Ritrija.
-      Samonta: >-
-        A chieftain holding land of the king in return for service, and the kingdom's chief source of both strength and rebellion. Held by a Sentija.
-      Dutsa: >-
-        Envoy to a foreign court, whose person is protected by custom on both sides of the passes. Held by a Ritrija or a Sentija.
-      Ganoka: >-
-        Court astrologer, fixing the auspicious hour for campaigns, marriages and coronations. Held by a Ritrija.
+      Yuvarava:
+        description: >-
+          The designated heir, commonly given a province to govern as his apprenticeship. Held by a Sentija of the royal line.
+        heldBy: 4
+      Montrin:
+        description: >-
+          Minister of the crown, one of the small council through which the kingdom is actually run. Held by a Ritrija or a Sentija.
+        heldBy: 4
+      Purohata:
+        description: >-
+          Royal chaplain, who performs the rites on which the king's legitimacy rests. Held by a Ritrija.
+        heldBy: 5
+      Rajagorva:
+        description: >-
+          The king's own teacher and spiritual authority, whose counsel outweighs any minister's. Held by a Ritrija.
+        heldBy: 5
+      Senapavi:
+        description: >-
+          Commander of the host, holding the martial council's confidence as well as the king's. Held by a Sentija.
+        heldBy: 4
+      Dandanayeka:
+        description: >-
+          Magistrate and keeper of the king's justice within a district. Held by a Sentija or a Ritrija.
+        heldBy: 4
+      Koshadyoksha:
+        description: >-
+          Superintendent of the treasury, answerable for revenue, stores and the mint. Held by a Danhija or a Ritrija.
+        heldBy: 3
+      Samonta:
+        description: >-
+          A chieftain holding land of the king in return for service, and the kingdom's chief source of both strength and rebellion. Held by a Sentija.
+        heldBy: 4
+      Dutsa:
+        description: >-
+          Envoy to a foreign court, whose person is protected by custom on both sides of the passes. Held by a Ritrija or a Sentija.
+        heldBy: 4
+      Ganoka:
+        description: >-
+          Court astrologer, fixing the auspicious hour for campaigns, marriages and coronations. Held by a Ritrija.
+        heldBy: 5
   seat: suryagarha
   population: {actual: 8000000}
   territorial_population: {actual: 8000000}

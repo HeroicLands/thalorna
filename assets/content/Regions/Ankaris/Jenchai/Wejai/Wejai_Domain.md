@@ -37,10 +37,14 @@ data:
         description: >-
           Holds Wejai by the Emperor's patent, with his own army, fleet, justice and taxes.
     offices:
-      Dauzhwo: >-
-        Great Lord of Wejai, who holds the mountain by the Emperor's patent with his own army, fleet, justice and taxes, and rules it from Zuwu. Held by a Dauzhwo.
-      Heir: >-
-        The Dauzhwo's named successor, who climbs the mountain for him when he cannot. Held by a Subject of the Dauzhwo's household.
+      Dauzhwo:
+        description: >-
+          Great Lord of Wejai, who holds the mountain by the Emperor's patent with his own army, fleet, justice and taxes, and rules it from Zuwu. Held by a Dauzhwo.
+        heldBy: 4
+      Heir:
+        description: >-
+          The Dauzhwo's named successor, who climbs the mountain for him when he cannot. Held by a Subject of the Dauzhwo's household.
+        heldBy: 1
   seat: zuwu
   population: {actual: 38000}
   territorial_population: {actual: 38000}

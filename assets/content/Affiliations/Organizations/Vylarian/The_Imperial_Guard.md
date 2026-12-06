@@ -33,12 +33,18 @@ data:
         description: >-
           A junior officer of the guard, standing night watches at the Guard Camp and the palace.
     offices:
-      Thaurusos: >-
-        Commander of the whole imperial guard, answering to the Orzas alone. Held by an Officer of the Guard.
-      Captain of the Palace Detail: >-
-        Commander of the permanent palace detail, who shares the securing of the imperial strongroom. Held by an Officer of the Guard.
-      Watch-Captain: >-
-        An officer commanding one of the watches, whose loyalty can decide a succession. Held by an Officer of the Guard.
+      Thaurusos:
+        description: >-
+          Commander of the whole imperial guard, answering to the Orzas alone. Held by an Officer of the Guard.
+        heldBy: 3
+      Captain of the Palace Detail:
+        description: >-
+          Commander of the permanent palace detail, who shares the securing of the imperial strongroom. Held by an Officer of the Guard.
+        heldBy: 3
+      Watch-Captain:
+        description: >-
+          An officer commanding one of the watches, whose loyalty can decide a succession. Held by an Officer of the Guard.
+        heldBy: 3
   seat: thaurzurgalis
   population: {actual: null}
   economy: [affiliation-tarmex]

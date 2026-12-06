@@ -31,22 +31,38 @@ data:
         description: >-
           Keeper of the ancient structures, trained from childhood in maintenance rites whose purpose is no longer wholly understood. Every custodian stands here, of whichever of the faith's four ranks—kaan-sili, kaan-vaar, kaan-thari or silkan—and the order among them is the faith's own.
     offices:
-      Speaker for the Island: >-
-        Held by an Islander or an Ithakan. Presiding officer of the Council, and the only Kaliharan authorized to treat with a foreign power.
-      Councilor: >-
-        Held by an Islander or an Ithakan. Member of the body that governs the island and decides, chiefly, what outsiders may be told, seated by lineage or by charge over the structures.
-      Elder of a Lineage: >-
-        Held by an Islander. Head of one of the old kindreds, holding its lands and the feature the kindred is named for, its memory and its share of what the island knows.
-      Warden of the Approaches: >-
-        Held by an Islander. Keeper of the sea-lanes, the pilots and the reception of anyone who arrives, charged with the strangers who must never be allowed to land uninvited. The pilots are chosen from those the current-stones answer.
-      Keeper of the Failing Works: >-
-        Held by an Ithakan. Charged with the structures that falter and the ones that have ended, held at Kuomethei on the southern crest, where the custodians of dark works serve under it and keep the count of the white ones.
-      Master of the Terraces: >-
-        Held by an Islander. Warden of the island's agriculture, and of the weather-works it has always depended on, keeping house at Koathevoi among the granaries; the custodians of Mirthaan serve the office.
-      Harbor-Warden: >-
-        Held by an Islander. Keeper of a port's anchorage—at Ilovanu the principal one open to foreign hulls—and of everything a foreigner is permitted to see from it.
-      Envoy: >-
-        Held by an Islander or an Ithakan. Sent abroad on the Council's business, briefed in what to say and, more carefully, in what not to.
+      Speaker for the Island:
+        description: >-
+          Held by an Islander or an Ithakan. Presiding officer of the Council, and the only Kaliharan authorized to treat with a foreign power.
+        heldBy: 2
+      Councilor:
+        description: >-
+          Held by an Islander or an Ithakan. Member of the body that governs the island and decides, chiefly, what outsiders may be told, seated by lineage or by charge over the structures.
+        heldBy: 2
+      Elder of a Lineage:
+        description: >-
+          Held by an Islander. Head of one of the old kindreds, holding its lands and the feature the kindred is named for, its memory and its share of what the island knows.
+        heldBy: 2
+      Warden of the Approaches:
+        description: >-
+          Held by an Islander. Keeper of the sea-lanes, the pilots and the reception of anyone who arrives, charged with the strangers who must never be allowed to land uninvited. The pilots are chosen from those the current-stones answer.
+        heldBy: 2
+      Keeper of the Failing Works:
+        description: >-
+          Held by an Ithakan. Charged with the structures that falter and the ones that have ended, held at Kuomethei on the southern crest, where the custodians of dark works serve under it and keep the count of the white ones.
+        heldBy: 3
+      Master of the Terraces:
+        description: >-
+          Held by an Islander. Warden of the island's agriculture, and of the weather-works it has always depended on, keeping house at Koathevoi among the granaries; the custodians of Mirthaan serve the office.
+        heldBy: 2
+      Harbor-Warden:
+        description: >-
+          Held by an Islander. Keeper of a port's anchorage—at Ilovanu the principal one open to foreign hulls—and of everything a foreigner is permitted to see from it.
+        heldBy: 2
+      Envoy:
+        description: >-
+          Held by an Islander or an Ithakan. Sent abroad on the Council's business, briefed in what to say and, more carefully, in what not to.
+        heldBy: 2
   seat: ilovanu
   population: {actual: 3000000}
   territorial_population: {actual: 3000000}

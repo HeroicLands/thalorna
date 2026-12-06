@@ -29,11 +29,21 @@ data:
         title: Citizen
         description: "Of the citizen body by descent, voting in the assembly and serving in the militia. A citizen is not yet a member of the council."
     offices:
-      Arsir: "Held by a Citizen, for a year. Presiding magistrate, who gives the year his name and hands it back, while the assembly remains sovereign throughout."
-      Councilor: "Held by a Citizen who is a senior scholar of the great academies or the head of one of the oldest patrician families. Member of the philosophical council that governs Thirenae and prepares the assembly's business."
-      Magistrate: "Held by a Citizen, elected or allotted for a year. Officer of the city-state's markets, walls, treasury or courts, audited at the end of the year."
-      Ghimarir: "Held by a Citizen. Patron of a gymnasium who pays for its benches and its lecturers' fees from his own purse; the office is an honor that costs the holder money and is remembered at the council table."
-      Strátimor: "Held by a Citizen, elected without limit of terms. Commander of the forces of Thirenae by land and sea, the one officer the citizens elect rather than allot."
+      Arsir:
+        description: "Held by a Citizen, for a year. Presiding magistrate, who gives the year his name and hands it back, while the assembly remains sovereign throughout."
+        heldBy: 4
+      Councilor:
+        description: "Held by a Citizen who is a senior scholar of the great academies or the head of one of the oldest patrician families. Member of the philosophical council that governs Thirenae and prepares the assembly's business."
+        heldBy: 4
+      Magistrate:
+        description: "Held by a Citizen, elected or allotted for a year. Officer of the city-state's markets, walls, treasury or courts, audited at the end of the year."
+        heldBy: 4
+      Ghimarir:
+        description: "Held by a Citizen. Patron of a gymnasium who pays for its benches and its lecturers' fees from his own purse; the office is an honor that costs the holder money and is remembered at the council table."
+        heldBy: 4
+      Strátimor:
+        description: "Held by a Citizen, elected without limit of terms. Commander of the forces of Thirenae by land and sea, the one officer the citizens elect rather than allot."
+        heldBy: 4
   seat: thyrenae2
   population: {actual: 230000}
   territorial_population: {actual: 230000}

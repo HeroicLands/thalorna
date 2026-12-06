@@ -37,12 +37,18 @@ data:
         description: >-
           A pilot who has held a station's channels for years and teaches its apprentices. Leads the station's boats when more than one hull waits.
     offices:
-      Warden of the Approaches: >-
-        Held by a Master Pilot. Head of the Wardens, keeping the watch from Telvari over the eastern approaches and answering to the Council. Pilots and watchers answer to this office and not to any merchant house.
-      Harbor-Warden: >-
-        Held by a Master Pilot. Keeper of one port's anchorage, one to each of the four ports, deciding what a foreigner may see from it; at Ilovanu, the principal anchorage open to foreign hulls. A cargo the Harbor-Warden holds for inquiry stays held until the Harbor-Warden is satisfied.
-      Keeper of the High Registry: >-
-        Held by a Master Pilot. Holds the register at the wardens' hall in Ilovanu in which contracts between the foreign quarters and the port households are entered.
+      Warden of the Approaches:
+        description: >-
+          Held by a Master Pilot. Head of the Wardens, keeping the watch from Telvari over the eastern approaches and answering to the Council. Pilots and watchers answer to this office and not to any merchant house.
+        heldBy: 4
+      Harbor-Warden:
+        description: >-
+          Held by a Master Pilot. Keeper of one port's anchorage, one to each of the four ports, deciding what a foreigner may see from it; at Ilovanu, the principal anchorage open to foreign hulls. A cargo the Harbor-Warden holds for inquiry stays held until the Harbor-Warden is satisfied.
+        heldBy: 4
+      Keeper of the High Registry:
+        description: >-
+          Held by a Master Pilot. Holds the register at the wardens' hall in Ilovanu in which contracts between the foreign quarters and the port households are entered.
+        heldBy: 4
   seat: telvari
   population: {actual: null}
   economy: []

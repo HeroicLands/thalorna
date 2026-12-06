@@ -54,7 +54,7 @@ data:
         - how many riders came over the passes
 ---
 
-A sergeant of the [[place-eastrnmrch|Eastern March]], asked by a recruit why the way-forts stand a day's march apart and each one on a spring, answers with the date of The Battle of the Wells, known as the Eleven Days, and the recruit is given a bucket and sent to the nearest well.
+A sergeant of the [[place-eastrnmrch|Eastern March]], asked by a recruit why the way-forts stand a day's march apart and each one on a spring, answers with the date of **The Battle of the Wells**, known as the Eleven Days, and the recruit is given a bucket and sent to the nearest well.
 
 ## The Host
 

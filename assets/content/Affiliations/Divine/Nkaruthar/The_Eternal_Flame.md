@@ -34,22 +34,38 @@ data:
         description: >-
           "Scholar of the Fire"—the ordained priest of Zarhanis. Kaljekor ordains the Shebari Shimbing ("Servant of Gold"); Vuthraka the Zhangari Nkaring ("Soldier of Fire"), a warrior-priest.
     offices:
-      Pyremant Thokorin: >-
-        Supreme spiritual leader of Okharis, advisor to the Overlord, and the only person who may enter the chamber of the First Ember. Held by a Talithari Nkaring.
-      Korthari Nkaring: >-
-        Warden of the Flame at Vuthraka, commanding the armies of Okharis in time of war. Held by a Talithari Nkaring.
-      Ngolu Nkaring: >-
-        The Council of Fire—the priest-nobles who rule Kaljekor collectively, where the other two aspects are headed by one person. Held by a Talithari Nkaring, as one of the council.
-      Ambelari Zheking: >-
-        Prophet of Light, temple master at Zarhanis: dreams, visions, and communion with the ancestors. Held by a Talithari Nkaring.
-      Ndumbari Zhabing: >-
-        Master of the Market at Kaljekor, whose temple doubles as the marketplace, and keeper of the Scales on which trade oaths are sworn. Held by a Talithari Nkaring.
-      Zhonkari Nkaring: >-
-        Commander of Fire at Vuthraka, who holds the Warden's Brand and conducts the Trial of Flames. Held by a Talithari Nkaring.
-      Korthari Zohiring: >-
-        Guardian of Spirits—the senior Zarhanis office charged with the passage of the soul after death, and the temple's point of friction with the Bone-Readers. Held by a Talithari Nkaring.
-      Keeper of the Ashmark: >-
-        Holder of the hearth-ash and sacred oils, and of the rite by which they are set on the forehead at passage, mourning and consecration. Held by a Talithari Nkaring.
+      Pyremant Thokorin:
+        description: >-
+          Supreme spiritual leader of Okharis, advisor to the Overlord, and the only person who may enter the chamber of the First Ember. Held by a Talithari Nkaring.
+        heldBy: 3
+      Korthari Nkaring:
+        description: >-
+          Warden of the Flame at Vuthraka, commanding the armies of Okharis in time of war. Held by a Talithari Nkaring.
+        heldBy: 3
+      Ngolu Nkaring:
+        description: >-
+          The Council of Fire—the priest-nobles who rule Kaljekor collectively, where the other two aspects are headed by one person. Held by a Talithari Nkaring, as one of the council.
+        heldBy: 3
+      Ambelari Zheking:
+        description: >-
+          Prophet of Light, temple master at Zarhanis: dreams, visions, and communion with the ancestors. Held by a Talithari Nkaring.
+        heldBy: 3
+      Ndumbari Zhabing:
+        description: >-
+          Master of the Market at Kaljekor, whose temple doubles as the marketplace, and keeper of the Scales on which trade oaths are sworn. Held by a Talithari Nkaring.
+        heldBy: 3
+      Zhonkari Nkaring:
+        description: >-
+          Commander of Fire at Vuthraka, who holds the Warden's Brand and conducts the Trial of Flames. Held by a Talithari Nkaring.
+        heldBy: 3
+      Korthari Zohiring:
+        description: >-
+          Guardian of Spirits—the senior Zarhanis office charged with the passage of the soul after death, and the temple's point of friction with the Bone-Readers. Held by a Talithari Nkaring.
+        heldBy: 3
+      Keeper of the Ashmark:
+        description: >-
+          Holder of the hearth-ash and sacred oils, and of the rite by which they are set on the forehead at passage, mourning and consecration. Held by a Talithari Nkaring.
+        heldBy: 3
       Keeper of the Three Flames: >-
         The Overlord's own religious title, borne by the temporal ruler rather than any priesthood, and the office in which the unity of the three aspects is embodied. Held by the Overlord, who needs no rung of the priesthood.
   seat: zarhanis

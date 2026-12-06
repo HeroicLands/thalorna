@@ -39,24 +39,42 @@ data:
         Lightning Clerk—processes strike orders received from higher authority, each one documented and therefore appealable. Held by a spirit of the celestial administration, never by a mortal member.
       Zhozhwo: >-
         River Administrator—executes water-based punishments and allocations at the local level. Held by a spirit of the celestial administration, never by a mortal member.
-      Intendant of the Bureau: >-
-        Heads a Raushou Sei temple in a farming region or port city, and answers for its filings. Held by a Clerk.
-      Registrar of Allocations: >-
-        Keeps the region-by-region rainfall ledgers against which every petition is checked. Held by a Clerk.
-      Seal-Holder: >-
-        Holds the stamps a weather petition requires; an unsealed petition is not a petition. Held by a Clerk.
-      Clerk of Transmission: >-
-        Burns the completed petition, which is the act that files it. A farming village's temple has a single censer and can address the Raushou Sei and little else; the great port temples keep a censer for each bureau they are licensed to address. A household may burn a small sacrifice at its own shrine against a bad season, but a village's emergency water petition goes to the temple. Held by a Clerk.
-      Illuminator: >-
-        Paints the weather-scenes a substantial petition carries—the parched field, the swollen river, the storm turned aside—which the bureau is held to read as evidence. Held by a Clerk.
-      Precedent-Scholar: >-
-        Researches prior droughts, prior allocations and prior rulings, and is hired at considerable expense when a petition is contested. Held by a Clerk.
-      Receiver of Tribute: >-
-        Takes the sacrifice a weather petition carries—grain, livestock, coin, cloth—and enters it to the village's credit before the petition goes to the censer. Held by a Clerk.
-      Advocate of the Strike: >-
-        Prosecutes a family's appeal that a lightning strike breached the protocols for proportional punishment—a recognized social practice, and usually unsuccessful. Held by a Clerk.
-      Chief Intendant: >-
-        Senior mortal officer of a bureau's whole temple establishment, who signs what is transmitted upward to its Teng Gwi and answers for it if the bureau rejects it. Held by a Clerk.
+      Intendant of the Bureau:
+        description: >-
+          Heads a Raushou Sei temple in a farming region or port city, and answers for its filings. Held by a Clerk.
+        heldBy: 3
+      Registrar of Allocations:
+        description: >-
+          Keeps the region-by-region rainfall ledgers against which every petition is checked. Held by a Clerk.
+        heldBy: 3
+      Seal-Holder:
+        description: >-
+          Holds the stamps a weather petition requires; an unsealed petition is not a petition. Held by a Clerk.
+        heldBy: 3
+      Clerk of Transmission:
+        description: >-
+          Burns the completed petition, which is the act that files it. A farming village's temple has a single censer and can address the Raushou Sei and little else; the great port temples keep a censer for each bureau they are licensed to address. A household may burn a small sacrifice at its own shrine against a bad season, but a village's emergency water petition goes to the temple. Held by a Clerk.
+        heldBy: 3
+      Illuminator:
+        description: >-
+          Paints the weather-scenes a substantial petition carries—the parched field, the swollen river, the storm turned aside—which the bureau is held to read as evidence. Held by a Clerk.
+        heldBy: 3
+      Precedent-Scholar:
+        description: >-
+          Researches prior droughts, prior allocations and prior rulings, and is hired at considerable expense when a petition is contested. Held by a Clerk.
+        heldBy: 3
+      Receiver of Tribute:
+        description: >-
+          Takes the sacrifice a weather petition carries—grain, livestock, coin, cloth—and enters it to the village's credit before the petition goes to the censer. Held by a Clerk.
+        heldBy: 3
+      Advocate of the Strike:
+        description: >-
+          Prosecutes a family's appeal that a lightning strike breached the protocols for proportional punishment—a recognized social practice, and usually unsuccessful. Held by a Clerk.
+        heldBy: 3
+      Chief Intendant:
+        description: >-
+          Senior mortal officer of a bureau's whole temple establishment, who signs what is transmitted upward to its Teng Gwi and answers for it if the bureau rejects it. Held by a Clerk.
+        heldBy: 3
   seat: null
   population: {actual: null}
   economy: [lore-tantsoucrncy]

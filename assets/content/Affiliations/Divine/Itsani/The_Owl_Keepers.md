@@ -34,22 +34,38 @@ data:
         description: >-
           A professed owl keeper, of the order for life, holding nothing of their own and maintaining nothing beyond what the grove requires.
     offices:
-      Ch'alish Pik'ob: >-
-        Head of the branch in a city, and the keeper who must answer to the wider priesthood for the order's more disturbing conclusions. Held by a Pik'ob.
-      Keeper of the Sacred Groves: >-
-        Maintains a Shik'tel K'anal, where the natural cycle of decay proceeds with minimal interference, and records what the forest takes. Held by a Pik'ob.
-      Master of the Platforms: >-
-        Oversees sky burial: the exposure of bodies, the reading of the birds, and the return of bone to the family. Held by a Pik'ob.
-      Teacher of Dissolution: >-
-        Instructs the Sitters, chiefly by sitting with them, and judges when one may profess. Held by a Pik'ob.
-      Warden of the Abandoned Temple: >-
-        Holds a structure the order has deliberately ceased to maintain, and prevents anyone from repairing it. Held by a Pik'ob.
-      Reader of the Birds: >-
-        Attends an exposure and reports what came, in what order and how long it took—the order's nearest thing to a record of the god's answer. Held by a Pik'ob.
-      Keeper of the Bone: >-
-        Gathers and returns the bared bone, and holds the ossuary where no family claims it. Held by a Pik'ob.
-      Warden of the Drifting: >-
-        Watches those whose philosophy is moving from acceptance toward acceleration, and is the reason the order can still be trusted with the argument at all. Held by a Pik'ob.
+      Ch'alish Pik'ob:
+        description: >-
+          Head of the branch in a city, and the keeper who must answer to the wider priesthood for the order's more disturbing conclusions. Held by a Pik'ob.
+        heldBy: 3
+      Keeper of the Sacred Groves:
+        description: >-
+          Maintains a Shik'tel K'anal, where the natural cycle of decay proceeds with minimal interference, and records what the forest takes. Held by a Pik'ob.
+        heldBy: 3
+      Master of the Platforms:
+        description: >-
+          Oversees sky burial: the exposure of bodies, the reading of the birds, and the return of bone to the family. Held by a Pik'ob.
+        heldBy: 3
+      Teacher of Dissolution:
+        description: >-
+          Instructs the Sitters, chiefly by sitting with them, and judges when one may profess. Held by a Pik'ob.
+        heldBy: 3
+      Warden of the Abandoned Temple:
+        description: >-
+          Holds a structure the order has deliberately ceased to maintain, and prevents anyone from repairing it. Held by a Pik'ob.
+        heldBy: 3
+      Reader of the Birds:
+        description: >-
+          Attends an exposure and reports what came, in what order and how long it took—the order's nearest thing to a record of the god's answer. Held by a Pik'ob.
+        heldBy: 3
+      Keeper of the Bone:
+        description: >-
+          Gathers and returns the bared bone, and holds the ossuary where no family claims it. Held by a Pik'ob.
+        heldBy: 3
+      Warden of the Drifting:
+        description: >-
+          Watches those whose philosophy is moving from acceptance toward acceleration, and is the reason the order can still be trusted with the argument at all. Held by a Pik'ob.
+        heldBy: 3
   seat: null
   population: {actual: null}
   economy: []

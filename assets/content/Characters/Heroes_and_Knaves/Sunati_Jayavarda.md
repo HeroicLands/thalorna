@@ -464,39 +464,39 @@ Sunati was born into the [House of Jayavarda]{.name data-type="affiliation/linea
 
 ### The Education
 
-From childhood, Sunati studied. She learned the twelve classical dance forms before her twelfth year, mastered musical instruments under the tutelage of masters, and studied languages, poetry, and the arts of conversation. Her training was grueling and exacting, designed not merely to make her beautiful, but to make her useful—a woman whose company elevated those who sought her. She learned to read emotion like a master reader interprets sacred texts, to guide conversations with invisible subtlety, and to create an experience of connection that made wealthy patrons feel seen and understood.
+From childhood, Sunati studied. She learned the twelve classical dance forms before her twelfth year, mastered musical instruments under the tutelage of masters, and studied languages, poetry, and the arts of conversation. Her training was grueling and exacting, and it aimed at usefulness as much as beauty: a woman whose company elevated those who sought her. She learned to read a patron's mood as a priest reads a sacred text, to steer a conversation without seeming to, and to make wealthy patrons feel understood.
 
-At eighteen, Sunati formally entered the courtesan's world, establishing herself in the households of the city's Shroshtins and of the lesser houses. Her reputation grew swiftly; she was wanted not merely for her beauty but for the sense that time spent with her was time spent with someone notable.
+At eighteen, Sunati formally entered the courtesan's world, establishing herself in the households of the city's Shroshtins and of the lesser houses. Her reputation grew swiftly; she was wanted for her beauty and still more for her company: an evening with her was an evening with someone notable.
 
 ### Present Mastery
 
-Now, at twenty-eight, Sunati has moved beyond simply accepting patronage to controlling it entirely. She has accumulated considerable wealth through careful management, has cultivated a network of powerful allies, and has positioned herself as one of the most selective and celebrated courtesans in Vedyara's upper circles. Yet beneath the elegant exterior lies a woman increasingly aware of the transience of her power—beauty fades, charm dulls, and the courtier's world is brutal to those who slip into obsolescence.
+Now, at twenty-seven, Sunati chooses her patrons instead of waiting to be chosen. She has accumulated considerable wealth through careful management, has cultivated a network of powerful allies, and has positioned herself as one of the most selective and celebrated courtesans in Vedyara's upper circles. She is increasingly aware of how briefly such power lasts: beauty fades, charm dulls, and the courtier's world is brutal to those who fall out of fashion.
 
 ## Psyche
 
 ### Personality
 
-Sunati is a paradox: deeply known and hidden. She possesses warmth and affection for those in her circle, yet maintains absolute control over which aspects of herself she reveals. Her conversation is luminous with intelligence, humor, and insight—she is never merely decorative but always a presence that elevates any gathering. Yet this very excellence creates distance; most of those who encounter her are aware that what they are experiencing is, in some sense, a performance—exquisitely crafted, but performance nonetheless.
+Many people know Sunati, and few know her well. She possesses warmth and affection for those in her circle, yet maintains absolute control over which aspects of herself she reveals. Her conversation is quick, funny and shrewd, and she lifts any gathering she joins. The polish keeps people at a distance: most of those who meet her know that they are watching a performance, however finely made.
 
 She is introspective and melancholic when alone, prone to philosophical reflection on the nature of connection and authenticity. She practices the worship of [[lore-vyalendradty|Vyalendra]], the creation-god, and views her work as a form of creation—the creation of beauty, meaning, and lasting experiences in the lives of those who seek her company. She is neither cynical nor naive about her work; she understands fully both its value and its limitations.
 
 ### Motivation
 
-Sunati is driven by a complex mixture of desires: the pursuit of security and independence in a world that constantly threatens to render women powerless; the creation of beauty and meaning as an end in itself; and the search for authentic connection in a life necessarily built on performance and controlled revelation. She seeks to build something beyond her current life—perhaps a legacy that extends beyond her years as a celebrated courtesan, perhaps a circle of equals with whom she can lower her carefully maintained guard.
+Sunati wants three things: security and independence in a world that constantly threatens to render women powerless; the creation of beauty and meaning as an end in itself; and real intimacy in a life necessarily built on performance and controlled revelation. She seeks to build something beyond her current life—perhaps a legacy that extends beyond her years as a celebrated courtesan, perhaps a circle of equals with whom she can lower her carefully maintained guard.
 
 ### Strengths
 
 Emotional Mastery and Perception
-: Sunati can read emotions with great precision. She understands what people need emotionally before they do, and creates experiences that fulfill those needs perfectly. Few can manipulate social situations as effectively as she does.
+: Sunati reads emotions precisely. She often knows what people want before they do, and gives it to them. Few in the city can steer a gathering as well as she does.
 
 Masterful Performance
-: Her skill in dance, music, poetry, and conversation has no equal in her circles. She is capable of creating moments of rare beauty that patrons remember for years.
+: Her skill in dance, music, poetry, and conversation has no equal in her circles. Patrons remember her best evenings for years.
 
 Cultivated Connections
-: Sunati has carefully cultivated relationships with the most powerful figures in Vedyara's political and commercial landscape. She understands patronage networks and can navigate them with expert precision.
+: Sunati has carefully cultivated relationships with the most powerful figures in Vedyara's political and commercial landscape. She knows who in the city owes favor to whom, and works those debts with care.
 
 Unarmed Combat and Concealed Weapons
-: Beneath her elegance lies dangerous training in moving silently, fighting lethally with her concealed dagger, and self-defense. She is more dangerous than her appearance suggests.
+: She is trained to move silently, to defend herself and to kill with the dagger she keeps hidden. She is more dangerous than she looks.
 
 ### Weaknesses
 
@@ -536,7 +536,7 @@ The independent courtesans
 : An informal association of independent courtesans (as opposed to those bound to houses) who provide mutual support, share information about patrons, and collectively maintain standards. Sunati holds considerable influence within this circle.
 
 Worshippers of the [[affiliation-vyalendra|Vyalendra]] faith
-: While not formally organized, Sunati maintains connections with other devotees of the creation-god, viewing her work as a sacred practice of creation and meaning-making.
+: While not formally organized, Sunati maintains connections with other devotees of the creation-god, viewing her work as a sacred practice of creation.
 
 ## Plot Hooks
 
@@ -554,5 +554,5 @@ A Kulena's Price for Intelligence
 
 :::secret {title="Further hooks"}
 What the Client Confessed
-: A powerful client of a great house confesses to Sunati that he plans to betray the court of the Nine in a trade agreement, believing his intimacy with her keeps her silent. She must decide whom to expose and at what cost.
+: A powerful client of a great house confesses to Sunati that he plans to betray the court of the Nine in a trade agreement, believing his intimacy with her keeps her silent. Exposing him spends the discretion her patrons pay for; keeping silent makes her party to the betrayal.
 :::

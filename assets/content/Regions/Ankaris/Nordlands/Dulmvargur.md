@@ -8,7 +8,7 @@ tags: [asguardian]
 data: {packFolder: nordlands, culture: nordheimnclt}
 ---
 
-There are two chained beasts in the telling of [[lore-aldarlok|Aldarlok]], and a newcomer who has heard only of [[lore-vetrulfur|Vetrulfur]], the Winter-Wolf, has heard half of it. In that telling, Vetrulfur is the one [[lore-eidgardty|Eidgar]] paid his hand to bind, and the one that takes [[lore-odvardty|Odvar]]. The other is **Dulmvargur**, the grave-hound—_dulm-_, a grave, and _-vargur_, an outlaw, a wolf in the law's eye—and it is the one that takes Eidgar himself.
+There are two chained beasts in the telling of [[lore-aldarlok|Aldarlok]], and [[lore-vetrulfur|Vetrulfur]], the Winter-Wolf, is only the better known of them. In that telling, Vetrulfur is the one [[lore-eidgardty|Eidgar]] paid his hand to bind, and the one that takes [[lore-odvardty|Odvar]]. The other is **Dulmvargur**, the grave-hound—_dulm-_, a grave, and _-vargur_, an outlaw, a wolf in the law's eye—and it is the one that takes Eidgar himself.
 
 ## The Hound at the Landing
 

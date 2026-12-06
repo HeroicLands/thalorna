@@ -55,16 +55,9 @@ data:
       unresolved: []
 ---
 
-The Ústaran Schism divided worshippers of **[[lore-ustarondty|Ústaron]]** the Forge-Lord. In their tradition, he holds both aspects of flame at once—the forge that shapes and the inferno
-that consumes—and for most of the [[affiliation-arldnpnthn|Aureldian Pantheon]]'s history that
-duality was carried without difficulty. A god of fire was understood to be a god of both what fire
-makes and what it takes. Roughly **five hundred years ago** a faction within the Ústaran clergy
-declared that this was an evasion: that the god's true nature was destruction, purification through
-fire, and the dominance of the strong over the weak, and that the forge was merely destruction put to
-temporary use.
+The Ústaran Schism divided the worshippers of [[lore-ustarondty|Ústaron]] the Forge-Lord. In their tradition he holds both aspects of flame at once—the forge that shapes and the inferno that consumes—and for most of the [[affiliation-arldnpnthn|Aureldian Pantheon]]'s history his clergy carried that duality without difficulty: to them a god of fire was a god of both what fire makes and what it takes. About 220 AF a faction within the Ústaran clergy declared that this was an evasion: that the god's true nature was destruction, purification through fire, and the dominance of the strong over the weak, and that the forge was merely destruction put to temporary use.
 
-The claim could not be accommodated, because it was not a claim about emphasis. It was a claim about
-which half of the god was real.
+The claim could not be accommodated, because it was a claim about which half of the god was real.
 
 ## The Two Faiths
 
@@ -78,17 +71,9 @@ The schism produced two bitterly opposed faiths, each holding the other heretica
 
 ## Why It Did Not Heal
 
-Schisms over practice can be papered over; this one could not, because each faith's central claim is
-that the other worships half a god and calls it whole. The Sacred Forge holds the Black Flame to be a
-perversion that mistook the ash for the fire. The Black Flame holds the Sacred Forge to be a
-comfortable lie told by people who wanted a patron for their workshops and could not face what they
-were praying to.
+A schism over practice can be papered over. This one could not, because each faith's central claim is that the other worships half a god and calls it whole. The Sacred Forge holds the Black Flame to be a perversion that mistook the ash for the fire. The Black Flame holds the Sacred Forge to be a comfortable lie told by people who wanted a patron for their workshops and could not face what they were praying to.
 
-Neither position leaves room for the other to be merely mistaken, and both are arguments about the
-same god rather than about different ones—which is what makes the enmity theological rather than
-merely political, and why five centuries have not worn it down. The conflict has shaped the religious
-and political landscape of western Ankaris ever since, and it still decides which shrines a kingdom
-tolerates and which it burns.
+Neither position leaves room for the other to be merely mistaken. Both are arguments about the same god, so the enmity is theological as well as political, and five centuries have not worn it down. The quarrel still divides the faiths and the courts of western Ankaris, and it decides which shrines a kingdom tolerates and which it burns.
 
 ## See Also {#see-also}
 

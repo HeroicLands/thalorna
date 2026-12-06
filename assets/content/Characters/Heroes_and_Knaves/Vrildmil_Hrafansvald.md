@@ -451,7 +451,7 @@ Vrildmil was born in a rural settlement of the [[affiliation-kngdmvthgrd|Kingdom
 
 At fifteen, his family's lands were attacked by a raider band. Vrildmil's mother died defending the property, and his younger brothers were too small to help. By the time word reached [[being-dvrnvrhrfnsvld|Dvarnvir]], it was over. The experience crystallized something in the young man: a burning desire to become strong enough to protect others from similar suffering—and a quiet resentment toward the father who had not been there when it mattered most.
 
-At eighteen, Vrildmil joined the local militia, impressing his commander almost immediately with his dedication and aptitude. **Captain [Bruldthann Stonefist]{.name data-type="being/npc"}**, a grizzled veteran of thirty years' service, recognized something in the earnest young warrior and took him under personal tutelage. In many ways, Bruldthann became the father figure Vrildmil had lacked growing up. For the past eleven years, Vrildmil has served with distinction, progressing from raw recruit to one of the militia's most capable fighters. He has become known for his quick thinking in chaotic situations, his willingness to volunteer for dangerous assignments, and an almost self-sacrificial approach to protecting the people he serves.
+At eighteen, Vrildmil joined the local militia, impressing his commander almost immediately with his dedication and aptitude. **Captain [Bruldthann Stonefist]{.name data-type="being/npc"}**, a grizzled veteran of thirty years' service, recognized something in the earnest young warrior and took him under personal tutelage. In many ways, Bruldthann became the father figure Vrildmil had lacked growing up. For the past ten years, Vrildmil has served with distinction, progressing from raw recruit to one of the militia's most capable fighters. He has become known for his quick thinking in chaotic situations, his willingness to volunteer for dangerous assignments, and an almost self-sacrificial approach to protecting the people he serves.
 
 [[being-dvrnvrhrfnsvld|Dvarnvir]], meanwhile, returned from military service around the same time, settling in [[place-vithgard|Vithgard]] as a tentmaker. The two live in the same kingdom now but their relationship remains complicated—marked by unspoken guilt on Dvarnvir's part and unresolved anger on Vrildmil's. They see each other occasionally, and there is love beneath the tension, but neither man finds it easy to bridge the years of absence.
 
@@ -489,7 +489,7 @@ Quick Learning
 ### Weaknesses
 
 Inexperience
-: At twenty-nine, Vrildmil has significant combat experience but lacks the decades of perspective that true mastery requires. There are situations he has never encountered and pitfalls he cannot anticipate.
+: At twenty-eight, Vrildmil has significant combat experience but lacks the decades of perspective that true mastery requires. There are situations he has never encountered and pitfalls he cannot anticipate.
 
 Impulsiveness
 : His earnestness sometimes becomes recklessness. He occasionally rushes into dangerous situations without fully considering alternatives or waiting for support.

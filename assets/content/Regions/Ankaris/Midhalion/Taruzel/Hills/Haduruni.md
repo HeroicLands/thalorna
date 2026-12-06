@@ -29,10 +29,14 @@ data:
         description: >-
           The head of a camp, chosen by its households, who speaks for the camp among the tribe's elders and at the Council of the Hills.
     offices:
-      Keeper of the Boundary: >-
-        Held by an Elder, chosen by the tribe's elders. Keeps the line of stone heaps above the Alz woods, gives or refuses a stranger's leave to pass it, and sends the guides who take a traveler over.
-      Marker of Trees: >-
-        Held by one Of the Haduruni for each stretch of the boundary, named by the Keeper. Walks the stands on the tribe's side of the valley with the timberwrights, and cuts the tribe's mark into every tree it has sold.
+      Keeper of the Boundary:
+        description: >-
+          Held by an Elder, chosen by the tribe's elders. Keeps the line of stone heaps above the Alz woods, gives or refuses a stranger's leave to pass it, and sends the guides who take a traveler over.
+        heldBy: 2
+      Marker of Trees:
+        description: >-
+          Held by one Of the Haduruni for each stretch of the boundary, named by the Keeper. Walks the stands on the tribe's side of the valley with the timberwrights, and cuts the tribe's mark into every tree it has sold.
+        heldBy: 1
   seat: null
   range: [visizel]
   population: {actual: 50000}

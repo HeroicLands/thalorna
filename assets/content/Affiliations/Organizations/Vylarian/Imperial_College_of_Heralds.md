@@ -32,12 +32,18 @@ data:
         description: >-
           A sworn herald of the College, who may settle precedence, read an act of the throne aloud and go to a court or a funeral in the throne's name.
     offices:
-      Master of the College: >-
-        Held by a Herald. Heads the College, sits among the usoi of the Imperial Offices and answers to the Keeper of the Seal; no act of the throne is proclaimed until he, or a herald under his hand, has settled who stands where.
-      Keeper of the Roll of Arms: >-
-        Held by a Herald. Keeps the roll of every house's arms, marks and liveries and of the order in which the houses stand, and enters each change the registry of the estates publishes in spring.
-      Herald of the Palor: >-
-        Held by a Herald. Receives the embassies of the Palace District for the throne and keeps their precedence at court.
+      Master of the College:
+        description: >-
+          Held by a Herald. Heads the College, sits among the usoi of the Imperial Offices and answers to the Keeper of the Seal; no act of the throne is proclaimed until he, or a herald under his hand, has settled who stands where.
+        heldBy: 2
+      Keeper of the Roll of Arms:
+        description: >-
+          Held by a Herald. Keeps the roll of every house's arms, marks and liveries and of the order in which the houses stand, and enters each change the registry of the estates publishes in spring.
+        heldBy: 2
+      Herald of the Palor:
+        description: >-
+          Held by a Herald. Receives the embassies of the Palace District for the throne and keeps their precedence at court.
+        heldBy: 2
   seat: arvon
   population: {actual: null}
   economy: []

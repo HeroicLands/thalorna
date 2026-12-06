@@ -29,11 +29,21 @@ data:
         title: Citizen
         description: "Of the citizen body by descent, voting in the assembly and serving in the militia; the patron families come from among the citizens. A citizen is not yet a member of the council."
     offices:
-      Arsir: "Held by a Citizen, for a year. Presiding magistrate, who gives the year his name and hands it back, while the assembly remains sovereign throughout; every record in Athenikos is dated by whoever held the office."
-      Strátimor: "Held by a Citizen, elected without limit of terms. Commander of the forces of Athenikos by land and sea, the one officer the citizens elect rather than allot."
-      Councilor: "Held by a Citizen, chosen by lot for one year and never twice. Member of the council that prepares the assembly's business."
-      Magistrate: "Held by a Citizen, elected or allotted for a year. Officer of the city-state's markets, walls, treasury or courts, audited at the end of the year."
-      Auditor: "Held by a Citizen. Examiner of a retiring magistrate's ledgers, who alone says when the accounts agree; until he does, the magistrate may not leave the town."
+      Arsir:
+        description: "Held by a Citizen, for a year. Presiding magistrate, who gives the year his name and hands it back, while the assembly remains sovereign throughout; every record in Athenikos is dated by whoever held the office."
+        heldBy: 4
+      Strátimor:
+        description: "Held by a Citizen, elected without limit of terms. Commander of the forces of Athenikos by land and sea, the one officer the citizens elect rather than allot."
+        heldBy: 4
+      Councilor:
+        description: "Held by a Citizen, chosen by lot for one year and never twice. Member of the council that prepares the assembly's business."
+        heldBy: 4
+      Magistrate:
+        description: "Held by a Citizen, elected or allotted for a year. Officer of the city-state's markets, walls, treasury or courts, audited at the end of the year."
+        heldBy: 4
+      Auditor:
+        description: "Held by a Citizen. Examiner of a retiring magistrate's ledgers, who alone says when the accounts agree; until he does, the magistrate may not leave the town."
+        heldBy: 4
   seat: athenikos2
   population: {actual: 210000}
   territorial_population: {actual: 210000}

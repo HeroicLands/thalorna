@@ -28,8 +28,10 @@ data:
         description: >-
           One who serves the court for the sitting: its justice, its clerk and the sworn men who keep its door and carry its summonses.
     offices:
-      Justice of the Winter Assize: >-
-        Held by an Officer of the Assize, named by the Justiciar each autumn before the passes close. Presides over the sitting, hears every plea, gives judgment and sets the penalty.
+      Justice of the Winter Assize:
+        description: >-
+          Held by an Officer of the Assize, named by the Justiciar each autumn before the passes close. Presides over the sitting, hears every plea, gives judgment and sets the penalty.
+        heldBy: 2
   seat: durvalis
   population: {actual: null}
   economy: []

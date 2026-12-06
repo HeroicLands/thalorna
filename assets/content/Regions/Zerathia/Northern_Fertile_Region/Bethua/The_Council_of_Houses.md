@@ -29,8 +29,10 @@ data:
         description: >-
           The sovereign, presiding over the Council as First of the Houses.
     offices:
-      First of the Houses: >-
-        The Metrissa's place at the head of the Council. Held at the rank of Metrissa.
+      First of the Houses:
+        description: >-
+          The Metrissa's place at the head of the Council. Held at the rank of Metrissa.
+        heldBy: 2
       Speaker of the Council of Houses: >-
         Presides in session and holds no vote beyond her own.
   seat: bethura

@@ -32,18 +32,30 @@ data:
         description: >-
           A freeman holding a property entered in the Roll at the Closing, and with it a vote for the Council of Elders.
     offices:
-      First of the Council: >-
-        Held by an Elector who sits as an Elder, elected by the Council of Elders for a fixed term. Presides over the council and holds the city's seal.
-      Elder: >-
-        Held by an Elector, elected by the property-holders and seated by the weight of his house. Sits on the Council of Elders.
-      Chancellor: >-
-        Held by an Elector who sits as an Elder. Keeps the city's charters, treaties and correspondence.
-      Treasurer: >-
-        Held by an Elector who sits as an Elder. Keeps the city's revenue: the customs, the tolls, and the loans the city raises against them.
-      Harbormaster: >-
-        Held by an Elector who heads a house, named by the council. Keeps the Grand Harbor, its naval yards on the northern arm and its fishing quays on the southern, and the dues levied on every hull that enters.
-      House Head: >-
-        Held by an Elector. Masters a merchant house of the Guild Quarter, whose wealth is what sends a man to the council.
+      First of the Council:
+        description: >-
+          Held by an Elector who sits as an Elder, elected by the Council of Elders for a fixed term. Presides over the council and holds the city's seal.
+        heldBy: 4
+      Elder:
+        description: >-
+          Held by an Elector, elected by the property-holders and seated by the weight of his house. Sits on the Council of Elders.
+        heldBy: 4
+      Chancellor:
+        description: >-
+          Held by an Elector who sits as an Elder. Keeps the city's charters, treaties and correspondence.
+        heldBy: 4
+      Treasurer:
+        description: >-
+          Held by an Elector who sits as an Elder. Keeps the city's revenue: the customs, the tolls, and the loans the city raises against them.
+        heldBy: 4
+      Harbormaster:
+        description: >-
+          Held by an Elector who heads a house, named by the council. Keeps the Grand Harbor, its naval yards on the northern arm and its fishing quays on the southern, and the dues levied on every hull that enters.
+        heldBy: 4
+      House Head:
+        description: >-
+          Held by an Elector. Masters a merchant house of the Guild Quarter, whose wealth is what sends a man to the council.
+        heldBy: 4
   seat: besikar2
   population: {actual: 3000000}
   territorial_population: {actual: 3000000}

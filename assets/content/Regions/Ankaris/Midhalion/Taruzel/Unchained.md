@@ -30,10 +30,14 @@ data:
         description: >-
           A veteran of the war sworn to the Unchained, with a voice in what the hall does, the right to stand for a new Link, and the hall's secrets in his keeping.
     offices:
-      Keeper of the Hall: >-
-        Held by an Old Hand, chosen by the hall's Old Hands. Keeps the hall, its broadsheet and the list of its sworn, which is kept in nobody's writing.
-      Breaker: >-
-        Held by a Link or an Old Hand, named by the hall for one night's work. Leads it, chooses who goes, and answers to the hall for everything done that night.
+      Keeper of the Hall:
+        description: >-
+          Held by an Old Hand, chosen by the hall's Old Hands. Keeps the hall, its broadsheet and the list of its sworn, which is kept in nobody's writing.
+        heldBy: 2
+      Breaker:
+        description: >-
+          Held by a Link or an Old Hand, named by the hall for one night's work. Leads it, chooses who goes, and answers to the hall for everything done that night.
+        heldBy: 1
   seat: null
   range: [taruzelrgn]
   population: {actual: null}

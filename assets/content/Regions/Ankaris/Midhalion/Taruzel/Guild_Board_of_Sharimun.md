@@ -31,16 +31,26 @@ data:
         description: >-
           A master of one of the town's guilds, with a voice in choosing the guild's member of the board.
     offices:
-      First of the Board: >-
-        Held by a Master who sits as a Member of the Board, elected by the board for a term of three years. Presides over the board and holds the town's seal.
-      Member of the Board: >-
-        Held by a Master, chosen by the masters of one of the town's guilds. Sits on the Guild Board for that guild.
-      Keeper of the Beacon: >-
-        Held by the Master who sits on the board for the harbor. Keeps the beacon on the headland lit every night of the sailing season and pays for its fuel from the harbor dues.
-      Harbormaster: >-
-        Held by a Master named by the board. Keeps the harbor, the mole and the quarry quay, and collects the dues on every hull that ties up.
-      Magistrate of the Board: >-
-        Held by a Master named by the board. Hears the town's debts, thefts and brawls, and sentences to fines, flogging or the arena.
+      First of the Board:
+        description: >-
+          Held by a Master who sits as a Member of the Board, elected by the board for a term of three years. Presides over the board and holds the town's seal.
+        heldBy: 3
+      Member of the Board:
+        description: >-
+          Held by a Master, chosen by the masters of one of the town's guilds. Sits on the Guild Board for that guild.
+        heldBy: 3
+      Keeper of the Beacon:
+        description: >-
+          Held by the Master who sits on the board for the harbor. Keeps the beacon on the headland lit every night of the sailing season and pays for its fuel from the harbor dues.
+        heldBy: 3
+      Harbormaster:
+        description: >-
+          Held by a Master named by the board. Keeps the harbor, the mole and the quarry quay, and collects the dues on every hull that ties up.
+        heldBy: 3
+      Magistrate of the Board:
+        description: >-
+          Held by a Master named by the board. Hears the town's debts, thefts and brawls, and sentences to fines, flogging or the arena.
+        heldBy: 3
   seat: sharimun
   population: {actual: null}
   territorial_population: {actual: 30000}

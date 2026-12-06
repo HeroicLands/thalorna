@@ -43,26 +43,46 @@ data:
         description: >-
           The crown of Asturath, held for life by the heir of the last king once the council of mountain lords has acknowledged them, and lord of the king's own valleys besides. The sovereign of Asturath, holding the crown for life once the council of mountain lords has acknowledged him at its oath stone, with three rights over the other lords: to call the ban, to judge a quarrel between two lords, and to hold the crown's offices; he keeps his court in the castle at the north end of Lezkora.
     offices:
-      Keeper of the Stone: >-
-        Presiding officer of the council of mountain lords, who opens each meeting, keeps the order of speaking at the council's oath stone and closes it; a mountain lord chosen by the council for that meeting. Held by a Mountain Lord.
-      Warden of the Plateau Gate: >-
-        Keeper of the gate of Lezkora, its road and its cisterns, who admits every traveler to the plateau and holds it for the king; held for life by a mountain lord. Held by a Mountain Lord.
-      Warden of the March: >-
-        The king's officer at Kávrenath, holding powers of war and justice along the eastern road and its frontier that no lord holds in the interior; a mountain lord or a knight. Held by a Knight.
-      Warden of the Iron: >-
-        Keeper of the king's right in the iron hill at Ardalis, who counts every smelting and takes the crown's bloom in ten; a knight. Held by a Knight.
-      Drove-Warden: >-
-        Keeper of the drove roads and the king's high meadows, who settles grazing quarrels between valleys and takes the crown's beast in forty at Tsaberis; a knight or a mountain lord. Held by a Knight or a Mountain Lord.
-      Captain of the Ban: >-
-        Commander of the kingdom's muster in the field when the king calls the ban, chosen by the king from the mountain lords for one campaign. Held by a Mountain Lord.
-      Keeper of the Roll: >-
-        Keeper of the kingdom's muster roll, which records what each valley owes the ban in men and arms; a knight of the king's household. Held by a Knight.
-      Steward of the King's Valleys: >-
-        Manager of the valleys the king holds as a lord, whose rents and flocks are the crown's own revenue; a knight of the king's household. Held by a Knight.
-      Herald: >-
-        Bearer of the king's word to the valleys and to other crowns, whose person is protected even among enemies; a sworn man of the king's household. Held by a Sworn Man.
-      Castellan: >-
-        Holder of a tower for the lord or the king who appointed them, answerable for its garrison and stores; a knight or a sworn man. Held by a Knight or a Sworn Man.
+      Keeper of the Stone:
+        description: >-
+          Presiding officer of the council of mountain lords, who opens each meeting, keeps the order of speaking at the council's oath stone and closes it; a mountain lord chosen by the council for that meeting. Held by a Mountain Lord.
+        heldBy: 4
+      Warden of the Plateau Gate:
+        description: >-
+          Keeper of the gate of Lezkora, its road and its cisterns, who admits every traveler to the plateau and holds it for the king; held for life by a mountain lord. Held by a Mountain Lord.
+        heldBy: 4
+      Warden of the March:
+        description: >-
+          The king's officer at Kávrenath, holding powers of war and justice along the eastern road and its frontier that no lord holds in the interior; a mountain lord or a knight. Held by a Knight.
+        heldBy: 3
+      Warden of the Iron:
+        description: >-
+          Keeper of the king's right in the iron hill at Ardalis, who counts every smelting and takes the crown's bloom in ten; a knight. Held by a Knight.
+        heldBy: 3
+      Drove-Warden:
+        description: >-
+          Keeper of the drove roads and the king's high meadows, who settles grazing quarrels between valleys and takes the crown's beast in forty at Tsaberis; a knight or a mountain lord. Held by a Knight or a Mountain Lord.
+        heldBy: 3
+      Captain of the Ban:
+        description: >-
+          Commander of the kingdom's muster in the field when the king calls the ban, chosen by the king from the mountain lords for one campaign. Held by a Mountain Lord.
+        heldBy: 4
+      Keeper of the Roll:
+        description: >-
+          Keeper of the kingdom's muster roll, which records what each valley owes the ban in men and arms; a knight of the king's household. Held by a Knight.
+        heldBy: 3
+      Steward of the King's Valleys:
+        description: >-
+          Manager of the valleys the king holds as a lord, whose rents and flocks are the crown's own revenue; a knight of the king's household. Held by a Knight.
+        heldBy: 3
+      Herald:
+        description: >-
+          Bearer of the king's word to the valleys and to other crowns, whose person is protected even among enemies; a sworn man of the king's household. Held by a Sworn Man.
+        heldBy: 2
+      Castellan:
+        description: >-
+          Holder of a tower for the lord or the king who appointed them, answerable for its garrison and stores; a knight or a sworn man. Held by a Knight or a Sworn Man.
+        heldBy: 2
   seat: lezkora
   population: {actual: 1000000}
   territorial_population: {actual: 1000000}

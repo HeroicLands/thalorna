@@ -24,7 +24,9 @@ data:
         description: >-
           Lives in Selímara under its council.
     offices:
-      Councilor: "Member of the council, held by a Resident; the councilors govern the market town together, with no single head."
+      Councilor:
+        description: "Member of the council, held by a Resident; the councilors govern the market town together, with no single head."
+        heldBy: 1
   seat: selimara
   population: {actual: null}
   territorial_population: {actual: 5000}

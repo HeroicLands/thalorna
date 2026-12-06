@@ -35,12 +35,18 @@ data:
         description: >-
           Ordained teachers throughout the cities, who keep schools, mentor apprentices and research in their fields.
     offices:
-      Mentara: >-
-        Master of Wisdom, chosen by vote of the senior scholars rather than by succession—this priesthood prioritizes scholarship over hierarchy. Held by a Dasken.
-      Daskeral: >-
-        Twenty or thirty senior scholars specializing in mathematics, medicine, philosophy, languages, craftsmanship and astronomy. Held by a Dasken.
-      "Notral Maldor": >-
-        The great libraries the priesthood maintains and to which its scholars are attached. Held by a Dasken attached to one of the libraries.
+      Mentara:
+        description: >-
+          Master of Wisdom, chosen by vote of the senior scholars rather than by succession—this priesthood prioritizes scholarship over hierarchy. Held by a Dasken.
+        heldBy: 3
+      Daskeral:
+        description: >-
+          Twenty or thirty senior scholars specializing in mathematics, medicine, philosophy, languages, craftsmanship and astronomy. Held by a Dasken.
+        heldBy: 3
+      "Notral Maldor":
+        description: >-
+          The great libraries the priesthood maintains and to which its scholars are attached. Held by a Dasken attached to one of the libraries.
+        heldBy: 3
   seat: null
   range: [provenzrgn]
   population: {actual: null}
