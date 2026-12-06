@@ -8,11 +8,11 @@ data: {kind: physcond, icon: battlegear, templatePriority: 0, packFolder: trauma
 sohl: {kbcat: physfeature, system: {category: impediment}}
 ---
 
-Morbus Monstruosus is a condition marked by the presence of numerous or large neurofibromas, benign tumors that grow from nerve tissue and typically appear as soft lumps on or under the skin. These tumors can grow large and multiply, significantly altering a person's physical appearance, leading to disfigurement. Beyond the aesthetic impact, these tumors may cause discomfort, pain, and interfere with normal bodily functions. The condition often results in social stigma, psychological distress, and physical limitations.
+Morbus Monstruosus is a condition marked by the presence of numerous or large neurofibromas, benign tumors that grow from nerve tissue and typically appear as soft lumps on or under the skin. These tumors can grow large and multiply, significantly altering a person's physical appearance, leading to disfigurement. Besides marring the body, these tumors may cause discomfort and pain and interfere with normal bodily functions. The condition often results in social stigma, psychological distress, and physical limitations.
 
 ### Impediment
 
-The early stages of Morbus Monstruosus are characterized by the appearance of a few small neurofibromas, which may cause mild discomfort or irritation but do not severely impact the individual’s appearance. Though noticeable, the condition may not yet lead to significant social or psychological consequences. **Example:** Villager Tomas notices several small, soft lumps forming on his arms and neck. Though they are painless, they attract occasional stares from others in the village. Tomas begins to feel self-conscious, but he continues his work and interactions, hoping the condition won’t worsen.
+The early stages of Morbus Monstruosus are characterized by the appearance of a few small neurofibromas, which may cause mild discomfort or irritation but do not severely impact the individual’s appearance. Others notice the lumps, but they do not yet change much in how the person is treated or how they feel. **Example:** Villager Tomas notices several small, soft lumps forming on his arms and neck. Though they are painless, they attract occasional stares from others in the village. Tomas begins to feel self-conscious, but he keeps to his work and his neighbors, hoping the condition won’t worsen.
 
 ### Debility
 
@@ -28,6 +28,6 @@ Anxiety about being shunned or judged by others, fear of further disfigurement, 
 
 ### Emotional Distress
 
-Profound feelings of isolation, depression, and frustration due to the social stigma attached to their altered appearance. The individual may feel rejected by their community and struggle with their self-image, leading to withdrawal from social interactions and increasing reliance on family members or close friends for emotional and physical support.
+Profound feelings of isolation, depression, and frustration due to the social stigma attached to their altered appearance. The individual may feel rejected by their community and struggle with their self-image, leading them to withdraw from company and rely more and more on family members or close friends for emotional and physical support.
 
 **Example:** Villager Rurik’s once strong frame is now covered in large neurofibromas that distort his features and make even simple tasks difficult. The villagers keep their distance, whispering behind his back and avoiding him out of fear. The physical pain and discomfort of the tumors, combined with the loneliness of being shunned, weigh heavily on Rurik, and he retreats into isolation, relying solely on his sister’s care and companionship.

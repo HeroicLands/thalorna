@@ -84,7 +84,7 @@ The Shókuma Tribe owes fealty to [[affiliation-okharis|Okharis]]. Their seat is
 
 They travel the rivers that wind through the forest toward the rainforests, climb for wild honey in the canopy, and render the comb into the beeswax the temples burn at their rites. Their shamans commune with the [[lore-zohira|zohira]] of the winds, rivers and wildlife.
 
-The tribe follows Okharis customs of lineage, elders, and leadership by descent and consent. Its chieftain and elders attend the moots held in the temple-cities, and every Shókuma belongs to Okharis as well as to the tribe.
+A chieftain who holds by descent and consent leads the tribe with the lineage elders, and a shaman is asked before a canopy is climbed or a river followed toward the rainforest. The chieftain and elders attend the moots in the temple-cities, and every Shókuma belongs to Okharis as well as to the tribe.
 
 ## History {#history}
 

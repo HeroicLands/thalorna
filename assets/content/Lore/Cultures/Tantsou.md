@@ -93,7 +93,7 @@ Society runs in eight castes, which dictate profession, legal standing, dress, m
 | 7   | [[lore-shuonong\|Shwonong]] | Merchants and usurers                                            |
 | 8   | [[lore-noutsou\|Nwitsou]]   | Slaves and outcasts                                              |
 
-Two features of that list unsettle foreigners, and a Tantsou explains both without heat, because to him neither needs defending.
+Two features of that list unsettle foreigners, and neither needs defending in Tantsou eyes.
 
 The sorcerers rank second and they are property. The Wandwo stand above generals and scholars and are chattel, bound to the houses they serve, and the two facts are one fact: their power is exactly why they are ranked high and exactly why they are owned. An unbound sorcerer is no free man in Tantsou thinking. He is an unclassified thing, which is the worst category there is.
 
@@ -163,7 +163,7 @@ The festivals are celebrations and filing days at once, and a district that miss
 
 ## Credit and Default
 
-Reward is credit on the ledger and the standing it buys. A kept rite, an alm and a duty done credit the household. A deed of outstanding service credits a person with a granted name, which only the Zhazho, the Wohou and the Tanchei may receive, conferred by a liege lord or a senior clan member before witnesses. A slave who shows extraordinary courage may petition for elevation, and the petition is almost never granted. A just judgment credits the Prince who gives it.
+Reward is credit on the ledger and the standing it buys. A kept rite, an alm and a duty done credit the household. A deed of outstanding service credits a person with a granted name, conferred by a liege lord or a senior clan member. A slave who shows extraordinary courage may petition for elevation, and the petition is almost never granted. A just judgment credits the Prince who gives it.
 
 Penalty runs from the household to the state, and both write on the ledger.
 
@@ -219,7 +219,7 @@ A Tantsou owes in the order the ledger falls due: the ancestors first, then the 
 
 Beneath all four he owes the sorting itself—the small daily correctness of doing what his classification requires, in the form it requires, at the time it requires. Nobody asks him to find this pleasant. He is asked to understand that the alternative is dissolution, and on that point the Tantsou are entirely serious.
 
-In return he is owed what the classification gives. The household is owed its place in the register, a shrine whose ancestors argue for it, a magistrate who must hear a paying household's grievance and a lord who may not evict a tenant who pays his tribute. A Nouwen is owed the right to his land, his ancestors and his petition. The craftsman is owed the right to trade and train others under his guild. The ancestors are owed offerings and the descendants advocacy. The Emperor is owed obedience and owes heaven an empire in order, and when the account is wrong the Mandate is what is reviewed.
+In return he is owed what the classification gives. The household is owed its place in the register, a shrine whose ancestors argue for it, a magistrate who must hear a paying household's grievance and a lord who may not evict a tenant who pays his tribute. A Nouwen is owed the right to his land, his ancestors and his petition. The craftsman is owed the right to trade and train others under his guild. The Emperor is owed obedience and owes heaven an empire in order, and when the account is wrong the Mandate is what is reviewed.
 
 ## The Weak
 
