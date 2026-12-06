@@ -401,7 +401,7 @@ Wilred Barnwell is a 41-year-old man of medium build, with light skin, brown eye
 
 **Age 41. Alchemist.**
 
-Wilred Barnwell compounds remedies and reads difficult texts for the households of [[place-kingsholow|Kingshollow]]. His bench holds mineral samples beside dried plants, with labels on both. He supplies washes, pigments and small preparations to craftspeople, explaining what each is for rather than promising wonders.
+Wilred Barnwell compounds remedies and reads difficult texts for the households of [[place-kingsholow|Kingshollow]]. His bench holds mineral samples beside dried plants, with labels on both. He supplies washes, pigments and small preparations to craftspeople, and tells each buyer what a preparation does and what it cannot do.
 
 The royal forest limits the plants and minerals he can gather without leave. The tenants' quarrel with the forest court makes even a healer's collecting bag a subject for questions. Wilred wants access by clear permission and buys material when a denied request makes gathering impossible.
 
@@ -411,7 +411,7 @@ Reserved and dryly humorous, Wilred likes a question that can be tested. He want
 
 ## Social
 
-Village households pay for remedies and readings. [[being-godabarnwl|Osrun Barnwell]] discusses glazes with him, and he treats her trials as craft rather than an excuse for extravagant claims. He honors [[affiliation-marendas|Faith of Marendas]] through study and the sharing of ordinary knowledge.
+Village households pay for remedies and readings. [[being-godabarnwl|Osrun Barnwell]] discusses glazes with him, and he judges her trials by the fired pot, as he judges his own. He honors [[affiliation-marendas|Faith of Marendas]] through study and the sharing of ordinary knowledge.
 
 :::secret {title="The books beneath the bench"}
 Wilred practices alchemy outside the sanction of [[affiliation-ordoarcanis|The Order]]. He keeps restricted texts from [[affiliation-panepistmm|The Academy]] and receives coded copies from an unnamed archivist in its chapterhouse in [[place-dunavarre|Dúnavarre]]. His ordinary trade conceals work in [[affiliation-fisera|Fisera]]. [[being-teremoszenot|Teremos Zenothenos]] of [[affiliation-sekran|The Arcane Inquisition]] investigates unauthorized practitioners; Wilred's identity and correspondence are not public knowledge. The collecting restrictions make clandestine research harder without making every remedy he sells unlawful.
