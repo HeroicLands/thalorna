@@ -8,7 +8,7 @@ data: {kind: physcond, icon: battlegear, templatePriority: 0, packFolder: trauma
 sohl: {kbcat: physdisability, system: {category: impediment}}
 ---
 
-Asthma is a chronic condition of the lungs, where the airways become narrowed and inflamed, causing difficulty in breathing. Without modern medicine, those afflicted rely on rest, avoiding known triggers, and natural remedies to manage their symptoms. The condition can be life-threatening during severe attacks.
+Asthma is a chronic condition of the lungs, where the airways become narrowed and inflamed, causing difficulty in breathing. Those afflicted rely on rest, avoiding known triggers, and natural remedies to manage their symptoms. The condition can be life-threatening during severe attacks.
 
 ### Impediment
 
@@ -18,7 +18,7 @@ Shortness of breath, wheezing, and chest tightness, especially during physical a
 
 ### Debility
 
-In addition to impulse intensity behaviors: Severe difficulty breathing, persistent coughing, and frequent asthma attacks, which may lead to life-threatening situations without immediate intervention. The condition significantly impacts daily life, causing anxiety and limiting physical activities.
+In addition to impulse intensity behaviors: Severe difficulty breathing, persistent coughing, and frequent asthma attacks, which may lead to life-threatening situations without immediate intervention. The condition causes anxiety and limits physical activity.
 
 ### Physical Symptoms
 

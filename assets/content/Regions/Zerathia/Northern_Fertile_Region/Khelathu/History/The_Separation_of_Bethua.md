@@ -69,7 +69,7 @@ The court at [[place-galezkara|Galezkara]] had its reasons. A free Bethua on the
 
 ## The Rebuilding
 
-The war was won, and the peace was built in Khelathi forms. Bethua rebuilt its treasury on the model of a Khelathi temple treasury, and its water-engineering corps on the model of a canal-warden's bureau. The two offices took Khelathi titles that Bethua uses to this day: the **Izet-Mu**, Overseer of the Waters, and the **Izet-Halzi**, Overseer of the Account. The kingdom strikes no coin of its own, and the weight-pieces of [[lore-aukhlthcrncy|Au'Khelathu Currency]] pass in every purse in the capital.
+The war was won, and the peace was built in Khelathi forms. Bethua rebuilt its treasury on the model of a Khelathi temple treasury, and its water-engineering corps on the model of a canal-warden's bureau. The two offices took Khelathi titles that Bethua uses to this day: the **Izet-Mu**, Overseer of the Waters, and the **Izet-Halzi**, Overseer of the Account. The Matriarchy strikes no coin of its own, and the weight-pieces of [[lore-aukhlthcrncy|Au'Khelathu Currency]] pass in every purse in the capital.
 
 The same queen chartered the guild of [[affiliation-garmelnu|Gar'Melnu]], so the court that was lending to a foreign sea-power was also putting its own guilds in order.
 

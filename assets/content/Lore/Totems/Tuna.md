@@ -17,7 +17,7 @@ Driven and enduring, tuna are powerful swimmers that migrate vast distances acro
 Tuna people are driven and resilient, and take up long pursuits with fixed determination. They are powerful, and they persist until the objective is reached.
 
 Physical
-: Robust, powerful build; exceptional stamina.
+: Robust, powerful build; the stamina to keep a hard pace for a long time.
 
 Behavioral
 : Highly driven, endures through long challenges and pursuits.

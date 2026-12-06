@@ -51,7 +51,7 @@ Okharis counts its years from the Qet Telgu as a matter of course, as the empire
 
 ## The Tribute That Failed
 
-The one recorded attempt to bring Okharis under the empire's hand came in the years of the sun-house of Magu-Thelqen, in the Restored Crown. The court sent an army and an embassy across the [[place-sthmrchsrgn|South Marches]] to make the eastern temple-cities pay tribute to the Gar-Au, dug wells and built a chain of forts for the road, and abandoned the whole when the house closed ([[lore-templetrib|the Tribute of the Temple-Cities]]). The kingdom never became a tributary. The temple-cities have treated a Khelathi embassy as a thing that wants something since, and the forts stand across the Marches as [[place-khuqetzalu|Khuqet-Zalu]].
+The one recorded attempt to bring Okharis under the empire's hand came in the years of the sun-house of Magu-Thelqen, in the Restored Crown. The court sent an army and an embassy across the [[place-sthmrchsrgn|South Marches]] to make the eastern temple-cities pay tribute to the Gar-Au, dug wells and built a chain of forts for the road, and abandoned the whole when the house closed ([[lore-templetrib|the Tribute of the Temple-Cities]]). The kingdom never became a tributary, and the forts stand across the Marches as [[place-khuqetzalu|Khuqet-Zalu]].
 
 ## The Eastern Clans and Bethua
 

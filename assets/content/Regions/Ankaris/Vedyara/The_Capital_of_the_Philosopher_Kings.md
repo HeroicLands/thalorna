@@ -15,7 +15,7 @@ data:
 # terran_analog: a classical Indian royal capital; the name keeps clear of Mādhava, an epithet of Krishna, and is built from madru, sweetness, and stonu, a seat
 ---
 
-**Madustan** stands on open pasture in the center of [[place-vandyabhumi|Vandyabhumi]], twelve centuries after the reign that raised it and the better part of nine since anyone lived in it. It is roofless. It has never been quarried. Its walls stand to the height of a man over most of their circuit, its street grid is legible from the ridge above it, and the dry air that makes the plateau poor ground for a plow has made it very good ground for a ruin.
+**Madustan** stands on open pasture in the center of [[place-vandyabhumi|Vandyabhumi]], twelve centuries after the reign that raised it. It took the better part of nine of those centuries to empty. It is roofless. It has never been quarried. Its walls stand to the height of a man over most of their circuit, its street grid is legible from the ridge above it, and the dry air that makes the plateau poor ground for a plow has made it very good ground for a ruin.
 
 Nothing on the plateau has been built at that scale since, and nothing on the plateau needs to be.
 
