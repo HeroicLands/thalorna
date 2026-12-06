@@ -7,7 +7,7 @@ description: "The law of Tantsou—the Heavenly Law, its courts and punishments,
 data: {packFolder: tantsou, culture: tantsouclt}
 ---
 
-A district magistrate of [[affiliation-tantsouempr|Tantsou]] explains his court to a newly classified foreigner in two sentences. A crime here is a thing moved out of the place heaven sorted it into, he says, and my work is to put it back, or to take it off the register altogether. Law in the empire is the enforcement of the classification: the same order that sorts the elements, assigns the gods to their bureaus and holds the line against the [Hwenlei]{.name data-type="lore/cosmology"}, the unsorted chaos, applied to people. Its gravest sentence is death, and beside it stands a death no court orders: _Tseising_, the ritual by which a Tantsou of rank answers a dishonor that no court can undo.
+A district magistrate of [[affiliation-tantsouempr|Tantsou]] explains his court to a newly classified foreigner in two sentences: "A crime here is a thing moved out of the place heaven sorted it into. My work is to put it back, or to take it off the register altogether." Law in the empire is the enforcement of the classification: the same order that sorts the elements, assigns the gods to their bureaus and holds the line against the [Hwenlei]{.name data-type="lore/cosmology"}, the unsorted chaos, applied to people. Its gravest sentence is death, and beside it stands a death no court orders: _Tseising_, the ritual by which a Tantsou of rank answers a dishonor that no court can undo.
 
 ## Tseising
 
@@ -35,13 +35,13 @@ The code of the empire is the [Teng Lou]{.name data-type="lore/law"} (Heavenly L
 
 **The Princes** (_Zho Zhei_). They are the judges, lawmakers and enforcers of their provinces, reading the Teng Lou to fit their lands and holding court through their magistrates. Their authority rests on their armies and on heaven together: a Prince's judgment makes entries on the ledger of everyone it touches, and a just one credits his own. A Prince's honor and integrity are his credentials, and an accusation of corruption against one is read as a sign that the classification is failing in his province.
 
-The [[lore-tanchei|Tanchei]] (celestial scholars). They advise on the cases where heaven and law meet: disputes over caste lines, questions of which bureau has jurisdiction, cases where an omen or an ancestor's command runs against the law of men. Their reading of a question of classification is authoritative, and Princes consult them on what a judgment will cost in heaven.
+**The [[lore-tanchei|Tanchei]]** (celestial scholars). They advise on the cases where heaven and law meet: disputes over caste lines, questions of which bureau has jurisdiction, cases where an omen or an ancestor's command runs against the law of men. Their reading of a question of classification is authoritative, and Princes consult them on what a judgment will cost in heaven.
 
 **The magistrates** (_Gwichai_). Appointed by the Princes, they hear the cases of towns and villages, settle disputes and order punishments, according to the Teng Lou, local custom and the castes of the people before them. A crime across caste lines is always graver than one within a caste, because it breaches the hierarchy as well as the law.
 
 **The clan elders** (_Zhaukwo_). Among the [[lore-nouwen|Nouwen]], the elders of a clan settle disputes among its own members by clan custom. Their rulings mix the Teng Lou with the commands of the ancestors, received through the village [[lore-ancstrwrshp|Leigen]].
 
-When a shopkeeper in a river town finds his shutters forced in the morning, he goes first to the Wonong who walks his street, and most such matters end there, with a thief found and goods returned. If they do not, the Wonong takes the matter to the magistrate, and only a crime across caste lines, or one that touches the rites, climbs higher.
+When a shopkeeper in a river town finds his shutters forced in the morning, he goes first to the Wonong who walks his street, one of the Tsaihwo soldiers who keep the town watch, and most such matters end there, with a thief found and goods returned. If they do not, the Wonong takes the matter to the magistrate, and only a crime across caste lines, or one that touches the rites, climbs higher.
 
 ## The Five Bodies of Law
 
