@@ -53,7 +53,7 @@ A Halzi'a sits in the council for the house he heads, not for his province, whic
 
 ## The Order Now {#present}
 
-The council meets in the council hall at [[place-garmedjatozo|Gar-Medjatozo]], where the great aristocratic families of the empire sit to advise the [[lore-garauu|Gar-Au]] on internal policy, succession disputes and quarrels between selatu. It passes no law. A Halzi'a sits in it for the house he heads, not for his province, unlike [[affiliation-genzethalzia|Genzet'Halzi'a]]. Its sessions follow full ceremonial protocol, and the quarrels they raise are eased afterward by mediators drawn from the Iru'palu, the highest hereditary rank below the throne, who move between the factions and bring the houses to one table.
+The council meets in the council hall at [[place-garmedjatozo|Gar-Medjatozo]], where the great aristocratic families of the empire sit to advise the [[lore-garauu|Gar-Au]] on internal policy, succession disputes and quarrels between selatu. It passes no law. A Halzi'a sits in it for the house he heads, not for his province, unlike [[affiliation-genzethalzia|Genzet'Halzi'a]]. Its sessions keep strict ceremony, and the quarrels they raise are eased afterward by mediators drawn from the Iru'palu, the highest hereditary rank below the throne, who move between the factions and bring the houses to one table.
 
 ## See Also {#see-also}
 
