@@ -12,12 +12,35 @@
  */
 
 import fs from "node:fs/promises";
+import { readFileSync } from "node:fs";
 import path from "node:path";
-import { pathToFileURL } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { spawnSync } from "node:child_process";
 
-/** The exact Wrangler release that creates the Pages project. */
-export const WRANGLER_VERSION = "4.169.1";
+const DEPLOY_WORKFLOW = fileURLToPath(
+    new URL("../.gitea/workflows/deploy-site.yml", import.meta.url),
+);
+
+/**
+ * The exact Wrangler release named by the deploy workflow's `wranglerVersion`.
+ * The same release creates the Pages project and deploys to it, and dependency
+ * updates move the workflow value.
+ *
+ * @param {string} [file] the workflow to read; the deploy-site workflow by default
+ * @returns {string} the release, as `major.minor.patch`
+ * @throws {Error} when the workflow does not name exactly one exact release
+ */
+export function wranglerVersion(file = DEPLOY_WORKFLOW) {
+    const found = [
+        ...readFileSync(file, "utf8").matchAll(/^\s*wranglerVersion:\s*["']?([^"'\s#]+)/gm),
+    ];
+    if (found.length !== 1 || !/^\d+\.\d+\.\d+$/.test(found[0][1]))
+        throw new Error(`${file}: error: name exactly one exact wranglerVersion release`);
+    return found[0][1];
+}
+
+/** The exact Wrangler release that creates the Pages project and deploys to it. */
+export const WRANGLER_VERSION = wranglerVersion();
 
 function located(root, key, message) {
     return new Error(`${root}/${key}: error: ${message}`);

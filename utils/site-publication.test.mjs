@@ -10,11 +10,13 @@ import {
     selectPublication,
     validatePages,
     ensurePublicProject,
+    wranglerVersion,
     WRANGLER_VERSION,
 } from "./site-publication.mjs";
+import { sharedWorkflowPin } from "./shared-workflow-pin.mjs";
 
 // Commit of the shared workflows that the workflows call.
-const SHARED = "e6ae1e7736d7e5857b15d3442b05b2312d0a18f9";
+const SHARED = sharedWorkflowPin();
 // Commit of the shared repository that the build job checks out.
 const TRUSTED = "37b1fa7cb6eb63fe6e54531e66a4d0ca61094442";
 
@@ -114,6 +116,27 @@ test("Cloudflare project identity stays fixed and credentials stay in environmen
         }),
         (error) => !error.message.includes(token),
     );
+});
+
+test("the Wrangler release is the one exact release the deploy workflow names", async () => {
+    const dir = await fs.mkdtemp(path.join(os.tmpdir(), "wrangler-version-"));
+    const workflow = async (body) => {
+        const file = path.join(dir, `${Math.random().toString(36).slice(2)}.yml`);
+        await fs.writeFile(file, body);
+        return file;
+    };
+    assert.equal(
+        wranglerVersion(await workflow('steps:\n  - with:\n      wranglerVersion: "4.171.0"\n')),
+        "4.171.0",
+    );
+    for (const body of [
+        "steps: []\n",
+        'with:\n  wranglerVersion: "latest"\n',
+        'a:\n  wranglerVersion: "4.1.0"\nb:\n  wranglerVersion: "4.2.0"\n',
+    ]) {
+        const file = await workflow(body);
+        assert.throws(() => wranglerVersion(file), new RegExp(`^Error: ${file}: error: `));
+    }
 });
 
 test("site workflow builds secret-free pages and delegates only internal artifact deployment", async () => {

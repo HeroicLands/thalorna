@@ -5,13 +5,14 @@ import test from "node:test";
 import { parse } from "yaml";
 import { previewRequest, previewDecision, writePreviewDiagnostic } from "./pr-preview.mjs";
 import * as helpers from "../trusted-preview-contracts/actions/internal-site-deploy/publish.mjs";
+import { sharedWorkflowPin } from "./shared-workflow-pin.mjs";
 
 const repository = "HeroicLands/thalorna";
 const sha = "a".repeat(40);
 // Commit of the shared repository that the contract checkouts and `trusted-ref` use.
 const revision = "37b1fa7cb6eb63fe6e54531e66a4d0ca61094442";
 // Commit of the shared workflows that the preview jobs call.
-const shared = "e6ae1e7736d7e5857b15d3442b05b2312d0a18f9";
+const shared = sharedWorkflowPin();
 const event = (action, changes) => ({
     action,
     changes,
