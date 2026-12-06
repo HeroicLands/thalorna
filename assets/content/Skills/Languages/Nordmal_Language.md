@@ -5801,16 +5801,8 @@ data:
     - {form: hov, class: n, field: Everyday speech, gloss: a roofed temple}
     - {form: horgur, class: n, field: Everyday speech, gloss: an open stone altar}
     - {form: dreng, class: n, field: Everyday speech, gloss: a warrior of standing}
-    - form: gudi
-      class: n
-      field: Everyday speech
-      gloss: a priest who keeps a hov
-      plural: gudar
-    - form: gudja
-      class: n
-      field: Everyday speech
-      gloss: a priestess who keeps a hov
-      plural: gydjur
+    - {form: gudi, class: n, field: Everyday speech, gloss: a priest-chieftain, plural: gudar}
+    - {form: gudja, class: n, field: Everyday speech, gloss: a priestess-chieftain, plural: gudjur}
     - {form: velva, class: n, field: Everyday speech, gloss: a wandering seeress, plural: velvur}
     - form: hersvald
       class: n
