@@ -23,11 +23,11 @@ Magu-Thelqen Selat is the land of [[affiliation-selatmaguthn|the Selat of Magu-T
 
 ## Character
 
-The land is ordinary valley country with an extraordinary town at its center. Flood-silt fields, canals and villages fill the strip between the river and the dry uplands, with high desert and chaparral beyond, and over it all stands a planned temple-city, built by one zealous dynasty and left half-abandoned. The farmers work their fields and keep the estates running while the city stands half empty. The city is the work of the house of [[affiliation-thelqenrelu|Thelqen'Relu]], the house of the sun, and its half emptied when the temples refused the house's doctrine and the court returned to [[place-galezkara|Galezkara]] ([[lore-sunhouse|the Sun-House at Magu-Thelqen]]).
+The land is ordinary valley country around a planned temple-city. Flood-silt fields, canals and villages fill the strip between the river and the dry uplands, with high desert and chaparral beyond, and the farmers work the fields and keep the estates running. The city is the work of one zealous dynasty, the house of [[affiliation-thelqenrelu|Thelqen'Relu]], the house of the sun, and it half emptied when the temples refused the house's doctrine and the court returned to [[place-galezkara|Galezkara]] ([[lore-sunhouse|the Sun-House at Magu-Thelqen]]).
 
 ## Economy
 
-The selat runs on the flood, the harvest and the render like every [[lore-khelathiclt|Khelathi]] selat: grain to the granaries, labor to the canals and the works of the flood season, and a share of everything to the temples and the crown. The temple-city is still inhabited, and its chief temple of [[affiliation-uqaa|Uqa'a]] still holds its estates.
+Its [[lore-khelathiclt|Khelathi]] farmers owe grain to the granaries, labor to the canals and the works of the flood season, and a share of everything to the temples and the crown. The temple-city is still inhabited, and its chief temple of [[affiliation-uqaa|Uqa'a]] still holds its estates.
 
 ## Notable Features
 
@@ -51,7 +51,7 @@ Magu-Thelqen (~5,500)
 : an estate-town of Magu-Thelqen Selat, at the edge of the old planned city
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand each, clustered on the cultivable ground and the temple estates.
+: the farming villages of the strip and the estate-towns whose stores are the selat's reserve, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

@@ -17,13 +17,13 @@ data:
 
 ## Overview {#overview}
 
-Gezazabu Selat is the land of [[affiliation-selatgezazab|the Selat of Gezazabu]], one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], and it lies within the [[place-aukhelathrgq|Au'Khelathu Region]]. It is an western delta port and its hinterland: the selat's trade is salt-fish and the curing-houses that make it, and the trade road to [[place-bethuargn|Bethua]] runs out of it.
+Gezazabu Selat is the land of [[affiliation-selatgezazab|the Selat of Gezazabu]], one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], and it lies within the [[place-aukhelathrgq|Au'Khelathu Region]]. It is a western delta port and its hinterland: the selat's trade is salt-fish and the curing-houses that make it, and the trade road to [[place-bethuargn|Bethua]] runs out of it.
 
 "Boats go out at night and come back with the dawn tide," says a curing-house hand, rinsing a scaled blade in a trough as the first baskets are hauled up the ramp. "By noon the fish is split and under salt. By the time the barrels are on a cart, they are already somebody's dinner."
 
 ## Character
 
-Inland of the port the villages and temple estates grow grain on the usual terms, with a share of the harvest owed to the granaries and labor owed to the canals, and the scribes are the one reliable ladder out of the fields. The chief temple of [[affiliation-thubai|Thuba'i]] and its estates hold land beside the curing-houses.
+Inland of the port the villages and temple estates grow grain on the river's tail, owe a share of it to the granaries and work the canals. The chief temple of [[affiliation-thubai|Thuba'i]] and its estates hold land beside the curing-houses.
 
 ## Current Situation {#present}
 
@@ -44,7 +44,7 @@ Gezazabu is a port of curing-houses and salt-fish, and its trade road to Bethua 
 : an estate-town of the salt-fish merchants in Gezazabu Selat, inland from the curing-houses
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand each, clustered on the cultivable ground and the temple estates.
+: the fishing villages of the coast and the estate-towns inland on the river's tail, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

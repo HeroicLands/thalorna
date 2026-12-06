@@ -21,7 +21,7 @@ data:
 
 ## Character
 
-The selat is papyrus marsh. Its people fowl the open water, build reed boats and cut the stems that become the empire's paper, and the cutting and the paper-making are the selat's trade. Inland of the marshes the villages and temple estates grow grain on the usual terms, with a share of the harvest owed to the granaries and labor owed to the canals, and the scribes are the one reliable ladder out of the fields.
+The selat is papyrus marsh. Its people fowl the open water, build reed boats and cut the stems that become the empire's paper, and the cutting and the paper-making are the selat's trade. Inland of the marshes the villages and temple estates grow grain for the granaries and send their labor to the canals, and the scribes are the one reliable ladder out of the fields.
 
 The chief temple of [[affiliation-shebazet|Shebazet]] and its estates hold much of the marsh. No priest has put the bond between the goddess and the reed-beds into words for an outsider; the delta treats it as too obvious to explain.
 
@@ -44,7 +44,7 @@ The reed-cutters of Gar-Shebazet pole farther into the marshes for each bundle, 
 : a market town on the marsh-edge of Gar-Shebazet Selat, where the marsh villages sell fish and reeds and the river farms sell grain and beer
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand each, clustered on the cultivable ground and the temple estates.
+: the fowling and reed-cutting villages of the marsh and the grain villages and temple estates inland of it, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

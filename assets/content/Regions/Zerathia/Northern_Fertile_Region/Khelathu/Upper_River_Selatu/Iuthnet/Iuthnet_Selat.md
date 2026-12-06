@@ -23,7 +23,7 @@ Iuthnet Selat is the land of [[affiliation-selatiuthnet|the Selat of Iuthnet]], 
 
 ## Character
 
-The goddess is [[lore-uzneradty|Uzn'era]], held to be the principle that sustains all life: the river that floods each year, the womb from which creation springs, and the healer who mends what is broken. Her temples are places where the sick are treated and where children are born, and her lotus and her serpent, renewal and the shedding of old forms, are her symbols. The rest of the selat is ordinary [[lore-khelathiclt|Khelathi]] country: villages and estate-towns of a few hundred to a few thousand people on the cultivable ground and the temple estates. The farmers owe a share of the harvest and labor on the canals, and the scribes among them are the one reliable ladder out of the fields. Past the water lies high desert and chaparral.
+The goddess is [[lore-uzneradty|Uzn'era]], held to be the principle that sustains all life: the river that floods each year, the womb from which creation springs, and the healer who mends what is broken. Her temples are places where the sick are treated and where children are born, and her lotus and her serpent, renewal and the shedding of old forms, are her symbols. The rest of the selat is ordinary [[lore-khelathiclt|Khelathi]] country, where the farmers owe a share of the harvest and labor on the canals. Past the water lies high desert and chaparral.
 
 ## Current Situation {#present}
 
@@ -44,7 +44,7 @@ The villages of Iuthnet gather around the healing-temples and birth-shrines of U
 : a farm-and-market town of Iuthnet Selat, on the river road, that supplies the shrines with flour, oil and honey
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand people each, clustered on the cultivable ground and the temple estates.
+: the farming villages gathered around the healing-temples and birth-shrines and the estate-towns of the manors, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

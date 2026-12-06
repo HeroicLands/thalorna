@@ -27,7 +27,7 @@ The land is the valley at its margins. Flood-fed fields lie along the river, and
 
 ## Economy
 
-Grain goes to the granaries, labor to the canals and a share of everything to the temples and the crown, as everywhere in the valley. What the selat adds is its pasture: the small, sturdy horses of the chariot corps are bred on margins like these, and the ram-cult of [[affiliation-uqaa|Uqa'a]] is the selat's other distinction.
+Grain goes to the granaries, labor to the canals and a share of everything to the temples and the crown, as everywhere in the valley. The selat's own wealth is its pasture: the small, sturdy horses of the chariot corps are bred on margins like these, and the ram-cult of [[affiliation-uqaa|Uqa'a]] is the selat's other distinction.
 
 ## Notable Features
 
@@ -52,7 +52,7 @@ Lenen-Nezut (~5,900)
 : a ram-shrine town in Lenen-Nezut Selat, upstream of Lenen-Nezut
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand each, clustered on the cultivable ground and the temple estates.
+: the farming villages along the flood-fed fields and the herding villages where the pasture begins, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

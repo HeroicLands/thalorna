@@ -27,7 +27,7 @@ The land is the river strip with a desert edge that does the mortuary trade's wo
 
 ## Economy
 
-The selat runs on the flood, the harvest and the render like every Khelathi selat. What it adds is the mortuary trade in its plain, steady form: cavern-tombs cut into the cliffs and natron dug from the flats for the embalmers, without the pilgrimage that makes [[place-khelzuret|Khelzuret]] famous.
+Its farms live by the flood and the harvest and pay the render. Its own trade is mortuary work in its plain, steady form: cavern-tombs cut into the cliffs and natron dug from the flats for the embalmers, without the pilgrimage that makes [[place-khelzuret|Khelzuret]] famous.
 
 ## Notable Features
 
@@ -45,7 +45,7 @@ Zebt-Relepet (~28,000)
 : the selat capital and the seat of the Halzi'a.
 
 The villages and estate-towns
-: the ordinary settlements of the selat, from a few hundred to a few thousand each, clustered on the cultivable ground and the temple estates.
+: the farming villages along the water, most of them working the cavern-tombs and the natron flats as well, and the estate-towns, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 
