@@ -167,3 +167,41 @@ test("possessives, elisions and compounds follow the owner's unambiguous spellin
         ],
     );
 });
+
+test("a retired phrase written with spaces takes the language note's current phrase", () => {
+    for (const [source, target] of [
+        ["sweet smelling", "swiit smelìng"],
+        ["Sweet  Smelling", "Swiit  Smelìng"],
+        ["SWEET SMELLING", "SWIIT SMELÌNG"],
+        ["the sweet smelling herb", "the swiit smelìng herb"],
+        ["sweet, smelling", "swiit, smelling"],
+        ["sweet\nsmelling", "swiit\nsmelling"],
+    ])
+        assert.equal(respellText(source), target, source);
+    const source = [
+        "English sweet smelling [sweet smelling]{lang=en}",
+        "[sweet smelling]{lang=aelw} [sweet `smelling`]{lang=aelw}",
+        "[sweet [smelling]{lang=en}]{lang=aelw}",
+        "::: {enc=aelwsemaronenc}",
+        "Sweet smelling [herb](/sweet-smelling/)",
+        ":::",
+        "",
+    ].join("\n");
+    const edits = scopedEdits(source).filter((entry) => entry.form !== entry.replacement);
+    assert.deepEqual(
+        edits.map(({ form, replacement }) => [form, replacement]),
+        [
+            ["sweet smelling", "swiit smelìng"],
+            ["sweet", "swiit"],
+            ["sweet", "swiit"],
+            ["Sweet smelling", "Swiit smelìng"],
+        ],
+    );
+    let changed = source;
+    for (const edit of [...edits].reverse())
+        changed = changed.slice(0, edit.from) + edit.replacement + changed.slice(edit.to);
+    assert(changed.startsWith("English sweet smelling [sweet smelling]{lang=en}"));
+    assert(changed.includes("[swiit `smelling`]{lang=aelw}"));
+    assert(changed.includes("[swiit [smelling]{lang=en}]{lang=aelw}"));
+    assert(changed.includes("(/sweet-smelling/)"));
+});

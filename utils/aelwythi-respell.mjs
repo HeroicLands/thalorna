@@ -93,6 +93,54 @@ function inCase(word, instead) {
         :   likeCase(word, instead);
 }
 
+let longest;
+/** The most words in one retired phrase of the language note. */
+function longestPhrase() {
+    longest ??= Math.max(1, ...[...currentForms().keys()].map((form) => form.split(" ").length));
+    return longest;
+}
+
+/** The language note's current phrase for the tokens of `text` from `start`, longest
+ * first, as one edit; only spaces or tabs separate the words of a phrase. A phrase is
+ * matched as written and after the mechanical rules, as a split compound is. */
+function currentPhrase(text, tokens, start) {
+    const forms = currentForms();
+    for (let end = Math.min(tokens.length, start + longestPhrase()); end > start + 1; end--) {
+        const span = tokens.slice(start, end);
+        if (span.some((token, k) => k && !/^[ \t]+$/u.test(text.slice(span[k - 1].to, token.from))))
+            continue;
+        const words = span.map(({ from, to }) => text.slice(from, to));
+        const instead =
+            forms.get(
+                words.map((word) => fold(respellVowelYWords(respellLetters(word)))).join(" "),
+            ) ?? forms.get(words.map(fold).join(" "));
+        if (!instead) continue;
+        const from = span[0].from,
+            to = span.at(-1).to,
+            form = text.slice(from, to);
+        return { from, to, form, replacement: inCase(form, instead), count: end - start };
+    }
+}
+
+/** The respelling of consecutive tokens of one text run, as edits: a retired phrase of the
+ * language note takes the words it spans, and every other token is respelled alone. */
+function runEdits(text, tokens) {
+    const edits = [];
+    for (let index = 0; index < tokens.length;) {
+        const phrase = currentPhrase(text, tokens, index);
+        if (phrase) {
+            const { count, ...edit } = phrase;
+            edits.push(edit);
+            index += count;
+            continue;
+        }
+        const { from, to } = tokens[index++];
+        const form = text.slice(from, to);
+        edits.push({ from, to, form, replacement: respellWord(form) });
+    }
+    return edits;
+}
+
 /** English words whose vowels the guide reads differently from their letters. */
 const REVIEWED = new Map([
     ["sceptic", "skeptìk"],
@@ -137,7 +185,21 @@ function respellLetters(word) {
             :   likeCase(group, replacement);
     });
 }
-export const respellText = (text) => text.replace(LETTERS, respellWord);
+/** Text with every word respelled, a retired phrase of the language note taking the words
+ * it spans. */
+export function respellText(text) {
+    const tokens = [...text.matchAll(LETTERS)].map((match) => ({
+        from: match.index,
+        to: match.index + match[0].length,
+    }));
+    let result = "",
+        at = 0;
+    for (const edit of runEdits(text, tokens)) {
+        result += text.slice(at, edit.from) + edit.replacement;
+        at = edit.to;
+    }
+    return result + text.slice(at);
+}
 
 /** Every authoritative spelling, including paradigm forms and naming references. */
 export function languageForms(file) {
@@ -290,19 +352,35 @@ export function scopedEdits(source, respell = respellWord) {
         masked.push([match.index, match.index + match[0].length]);
     for (const match of source.matchAll(/(`+)(?!`)[^\n]*?(?<!`)\1(?!`)/gu))
         masked.push([match.index, match.index + match[0].length]);
-    const edits = [];
+    // Eligible tokens group into runs: consecutive tokens with the same owning range and
+    // no skipped token between them. The default respelling matches retired phrases
+    // within a run; any other respelling takes one token at a time.
+    const groups = [];
+    let run;
     for (const match of source.matchAll(LETTERS)) {
         const from = match.index,
             to = from + match[0].length;
-        if (masked.some(([a, b]) => a < to && b > from)) continue;
-        const owner = ranges
-            .filter((range) => range.from <= from && range.to >= to)
-            .sort((a, b) => a.to - a.from - (b.to - b.from))[0];
-        if (!/^(?:aelw|art-x-aelw)$/i.test(owner?.lang ?? "")) continue;
-        const replacement = respell(match[0]);
-        edits.push({ from, to, form: match[0], replacement });
+        const owner =
+            masked.some(([a, b]) => a < to && b > from) ? undefined : (
+                ranges
+                    .filter((range) => range.from <= from && range.to >= to)
+                    .sort((a, b) => a.to - a.from - (b.to - b.from))[0]
+            );
+        if (!/^(?:aelw|art-x-aelw)$/i.test(owner?.lang ?? "")) {
+            run = undefined;
+            continue;
+        }
+        if (run?.owner !== owner) groups.push((run = { owner, tokens: [] }));
+        run.tokens.push({ from, to });
     }
-    return edits;
+    return groups.flatMap(({ tokens }) =>
+        respell === respellWord ?
+            runEdits(source, tokens)
+        :   tokens.map(({ from, to }) => {
+                const form = source.slice(from, to);
+                return { from, to, form, replacement: respell(form) };
+            }),
+    );
 }
 
 export function migrationReport(root = process.cwd()) {
