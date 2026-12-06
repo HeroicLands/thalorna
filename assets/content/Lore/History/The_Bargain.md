@@ -53,12 +53,11 @@ data:
         - whether the dragons hold the Republic's successors to an agreement the Republic never recorded
 ---
 
-In The Bargain, the [Vilérian Republic]{.name data-type="affiliation/polity"} had the jars and nothing else the dragons wanted. What it offered was the one thing only
+**The Bargain** is the agreement the [Vilérian Republic]{.name data-type="affiliation/polity"} made with the dragons in 330 BF, during [[lore-helionscnq|the Conquest of Helionis]]. The Republic held the jars taken at [[lore-dragondead|Theradon]] and nothing else the dragons wanted. What it offered was the one thing only
 it could offer: the return of the bound to the pool that is the dragons' totem and afterlife at once.
 The dragons' price was the war.
 
-The shape of the agreement is the part that matters, and it is visible from the outside without any
-of the terms being known. It was not made for the war's duration. It was a _term of years, renewed_—which is why the [Dragon Riders]{.name data-type="affiliation"} were a standing corps for more than two and a half centuries after the last
+The shape of the agreement is visible from outside, although none of its terms are known. It was not made for the war's duration. It was a _term of years, renewed_—which is why the [Dragon Riders]{.name data-type="affiliation"} were a standing corps for more than two and a half centuries after the last
 Helionite city-state fell, instead of disbanding with the legions that raised them, and why a
 Republican magistrate renewed a standing appropriation every year for the keeping of a thing his
 docket named only by a number. The chancery put a description on the line so that nobody would query
@@ -72,3 +71,17 @@ because it was never anywhere to be produced.
 
 Nearly three centuries later the term was not renewed and the return was refused, and
 [[lore-ridersdisb|what followed]] was a default rather than an ambush. The hold is still in force.
+
+## See Also {#see-also}
+
+[[lore-dragondead|The Dragon Dead at Theradon]]
+: how the Republic came to hold the jars
+
+[[lore-helionscnq|The Conquest of Helionis]]
+: the war the dragons were the price of
+
+[[lore-ridersdisb|The Lease Refused]]
+: the year the term was not renewed
+
+[[lore-vylarirpbl|The Establishment of the Vilérian Republic]]
+: the Republic that made the agreement

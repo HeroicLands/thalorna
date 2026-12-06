@@ -34,10 +34,18 @@ data:
 
 > **GM-only historical account.** This inherited record is not knowledge available to ordinary travelers.
 
-In **The Raising of Kalihara**, the islanders describe a civilization taught to them entire: agriculture, medicine, governance, a vocabulary for all of it, and [[affiliation-tharivaan|The Living Whole]], a disciplined account of the world as a single living whole to be observed and tended rather than mastered or appeased.
+In **The Raising of Kalihara**, the islanders describe a civilization taught to them entire: agriculture, medicine, governance, a vocabulary for all of it, and [[affiliation-tharivaan|The Living Whole]] (Thári-vaan), a disciplined account of the world as a single living whole to be observed and tended rather than mastered or appeased.
 
 The Kaliharans call their teachers Ithari and hold that they were taught because teaching was the right way to treat the people the teachers found. That is the islanders' understanding of the gift; the account does not explain the teachers' purposes beyond it.
 
 Kaliharan tradition places the raising ten thousand years before the present. The recorded year is a round figure, not a date fixed by a surviving record. The departure is the date the custodians hold to the year, because custodianship is counted from it.
 
 [[lore-itharisul|Precursor Stone]] gives the private custodial account.
+
+## See Also {#see-also}
+
+[[lore-ithariarrv|The Coming of the Teachers]]
+: the teachers' arrival on the island
+
+[[lore-itharidprt|The Departure of the Teachers]]
+: the date custodianship is counted from

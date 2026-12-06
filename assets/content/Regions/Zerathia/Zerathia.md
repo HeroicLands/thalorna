@@ -45,7 +45,7 @@ ORDER BY name.full COLLATE NOCASE
 
 The peoples of Zerathia are as varied as its landscapes, and no single framework captures them all.
 
-The great northern empires are as ancient and urbanized as anything on Thalorna. Empire of Au'Khelathu worships the [[affiliation-khelathpnthn|Khelathi Pantheon]] and is ruled by a divine Gar-Auu whose lineage is held to descend from the gods themselves; its pyramids, canal-lined cities, and temple-complexes are among the architectural wonders of the world. Okharis is a semi-feudal realm of three pyramidal city-states united under the Ruler of the Three Flames, worshipping [[lore-nkaruthardty|Nkaru'thar]]—the Eternal Flame—through three aspects bound to its three cities. The Matriarchy of Bethua, between Okharis and Au'Khelathu, is a matriarchal society where women rule and men are subservient; its religious and political order differs sharply from anything west of the Vilérian Sea.
+The great northern empires are as ancient and urbanized as anything on Thalorna. The Empire of Au'Khelathu worships the [[affiliation-khelathpnthn|Khelathi Pantheon]] and is ruled by a divine [[lore-garauu|Gar-Auu]] whose lineage is held to descend from the gods themselves; its pyramids, canal-lined cities, and temple-complexes are among the architectural wonders of the world. Okharis is a semi-feudal realm of three pyramidal city-states united under the Ruler of the Three Flames, worshipping [[lore-nkaruthardty|Nkaru'thar]]—the Eternal Flame—through three aspects bound to its three cities. The Matriarchy of Bethua, between Okharis and Au'Khelathu, is a matriarchal society where women rule and men are subservient; its religious and political order differs sharply from anything west of the Vilérian Sea.
 
 The rainforest and savannah peoples are far more diverse and far less documented. What Ankarian scholars know suggests considerable variety: structured priesthoods and named spirit-courts in the more settled rainforest communities, ancestor veneration and landscape-tied spirit relationships among the pastoral peoples of the south. These traditions do not map neatly onto the pantheon model familiar to western Ankaris, and attempts to force that framework onto them have produced more confusion than clarity.
 
@@ -53,7 +53,7 @@ Non-human peoples are extremely rare. A few scattered [[lore-flksenali|Senali]] 
 
 ## History
 
-Zerathia's recorded history is older than Ankaris's in some respects. Empire of Au'Khelathu reckons from [[lore-qettelgu|the Qet Telgu]] ("First Occasion"), the mythological unification of its river valley approximately 2,830 years ago—nearly four times as long as [[lore-commoncal|the Vilérian Calendar]]'s 720 years. Neighboring polities including Okharis adopted the Qet Telgu reckoning, and within the northern crescent it remains the standard dating system.
+Zerathia's recorded history is older than Ankaris's in some respects. The Empire of Au'Khelathu reckons from [[lore-qettelgu|the Qet Telgu]] ("First Occasion"), the mythological unification of its river valley approximately 2,830 years ago—nearly four times as long as [[lore-commoncal|the Vilérian Calendar]]'s 720 years. Neighboring polities including Okharis adopted the Qet Telgu reckoning, and within the northern crescent it remains the standard dating system.
 
 The [[affiliation-vylarinmpr|Vilérian Empire]] at its height exerted significant commercial and diplomatic influence over the northern Zerathian coast, and in places military pressure, but it never succeeded in subjugating the great indigenous powers of Au'Khelathu or Okharis. Those empires were ancient when Viléria was a cluster of fishing villages and have watched Viléria's rise and decline with the patience of civilizations that measure their own history in millennia.
 
@@ -61,7 +61,7 @@ The rainforests and savannahs have their own histories, almost entirely oral, an
 
 ## Trade and External Relations
 
-Zerathia's connection to the wider world runs primarily across the Vilérian Sea. The northern ports of the Fertile crescent have hosted Ankarian merchants for centuries, and the [[place-midhalnrgn|Midhalión trade zone]] is genuinely shared between the two continents—Au'Khelathu, Okharis, and the Matriarchy of Bethua all sit on its southern shore, and the cities of the [[place-vylariargn|Viléria Region]], the [[place-taruzelrgn|Taruzel Region]] and the [[place-provenzrgn|Provénzia Region]] on its northern. Grain, papyrus, linen, gold, gemstones, spices, and exotic animals flow north; wine, steel, wool, and timber flow south.
+Zerathia's connection to the wider world runs primarily across the Vilérian Sea. The northern ports of the Fertile Crescent have hosted Ankarian merchants for centuries, and the [[place-midhalnrgn|Midhalión trade zone]] is genuinely shared between the two continents—Au'Khelathu, Okharis, and the Matriarchy of Bethua all sit on its southern shore, and the cities of the [[place-vylariargn|Viléria Region]], the [[place-taruzelrgn|Taruzel Region]] and the [[place-provenzrgn|Provénzia Region]] on its northern. Grain, papyrus, linen, gold, gemstones, spices, and exotic animals flow north; wine, steel, wool, and timber flow south.
 
 Beyond the Vilérian Sea, Zerathia's contact with the rest of Thalorna is thin. The western coast touches the open ocean but has no significant seafaring tradition that has produced regular contact with the [[place-kiichchik|Kì'ìch'chik Continent]] or the [[place-klhrcntnnt|Kalihara Continent]]. The eastern coast faces the [[place-sandvsmdr|Sandva-samedra]] and the western shore of [[place-vedyarargn|Vedyara]] a month's sailing beyond it, and no regular traffic crosses that water either; what moves between the two continents goes round by the Khelathi delta. The continent's southern tip is known to be coastline, but beyond that coastline lies speculation rather than geography.
 
@@ -98,13 +98,19 @@ Beyond the Vilérian Sea, Zerathia's contact with the rest of Thalorna is thin. 
 : The northern continent
 
 [[place-aukhelathrgq|Au'Khelathu Region]]
+: the river valley and delta of the Khelathi heartland
 
 [[place-bethuargn|Bethua Region]]
+: the central coast of the northern shore
 
 [[place-okharisrgn|Okharis Region]]
+: the western end of the northern shore
 
 [[place-sthmrchsrgn|South Marches]]
+: the dry borderlands south of Bethua
 
 [[place-velkhara|Vel'Khara]]
+: a distant kingdom whose agents buy timber in Au'Khelathu
 
 [[place-venariasea|Venaria Sea]]
+: the sea on the astrologers' pilgrim road

@@ -15,7 +15,7 @@ data:
 # terran_analog: "Antarctica—the frozen southernmost continent: all but uninhabited, with ruins in its interior and summer visitors only."
 ---
 
-Iseron is the southernmost continent of [[place-worldthlrn|Thalorna]]—a vast ice-bound landmass at the southern pole, all but uninhabited and the least known of Thalorna's continents. Winter is too frigid for anyone to live there; hunters from the southern latitudes—the far south of [[place-xerathia|Zerathia]] and the islands south of it—cross in the summer months. Its interior holds ruins from milder ages, and perhaps works of the Precursors.
+Iseron is the southernmost continent of [[place-worldthlrn|Thalorna]]—a vast ice-bound landmass at the southern pole, all but uninhabited and the least known of Thalorna's continents. Winter is too frigid for anyone to live there; hunters from the southern latitudes—the far south of [[place-xerathia|Zerathia]] and the islands south of it—cross in the summer months. Its interior holds ruins from milder ages, and perhaps works of [[lore-theithari|the Precursors]].
 
 ## Geography
 
@@ -23,7 +23,7 @@ Iseron is a continent of ice. A thick ice sheet covers most of the interior, its
 
 Only along the northernmost coastal fringes does the landscape admit any softer variation. During the short summer, those fringes thaw enough to reveal bare rock, mosses and lichens, and—in a handful of places—small stretches of low vegetation clinging to sheltered valleys.
 
-The approaches to Iseron are as hostile as the interior. Sea ice extends far north in winter, enclosing the continent in an impassable shell; in summer the ice recedes but leaves behind broken pack, rogue icebergs, and treacherous currents. Iseronian waters have claimed more ships than all of Thalorna's pirates combined.
+The approaches to Iseron are as hostile as the interior. Sea ice extends far north in winter, enclosing the continent in an impassable shell; in summer the ice recedes but leaves behind broken pack, rogue icebergs, and treacherous currents. Iseronian waters have claimed many ships.
 
 ## Regions
 
@@ -42,13 +42,13 @@ ORDER BY name.full COLLATE NOCASE
 
 The most persistent stories about Iseron concern what lies in the interior. A handful of expeditions have returned with reports of ruined structures—walls, halls and architectural forms of a scale and design that point to ages when the climate was milder and the land could be lived on. Some who have seen them think them the work of the Precursors. The reports are fragmentary, often contradictory, and sometimes clearly the product of exhaustion and privation, and the cold, the distance and the lethality of Iseronian travel have so far prevented any systematic investigation. What has been recovered—the occasional carved object, the occasional inscription in a script no living scholar can read—has deepened the mystery rather than solved it.
 
-One thread of commentary comes from [[affiliation-kalihara|Kalihara]], and from nowhere else on Thalorna. Kaliharans who hear of the Iseronian ruins have been known to wonder aloud whether whoever built them was contemporary with—or related to—the people their own island credits with its founding. The remark is rarely repeated and rests on nothing: no Kaliharan has seen Iseron, no object out of the ice has ever been set beside anything of theirs, and the island says no more when asked. It is reported here as a thing Kaliharans have said, not as a lead. Nothing recovered from Iseron supports it, and no tradition anywhere else on Thalorna draws any connection at all.
+One thread of commentary comes from [[affiliation-kalihara|Kalihara]], and from nowhere else on Thalorna. Kaliharans who hear of the Iseronian ruins have been known to wonder aloud whether whoever built them was contemporary with—or related to—the people their own island credits with its founding. The remark is rarely repeated and rests on nothing: no Kaliharan has seen Iseron, no object out of the ice has ever been set beside anything of theirs, and the island says no more when asked. Nothing recovered from Iseron supports it, and no tradition anywhere else on Thalorna draws any connection at all.
 
 ## Relations with the Wider World
 
 For practical purposes, Iseron stands outside the trade and diplomatic networks of the rest of Thalorna. Its only visitors are the summer hunters and the occasional expedition. The Elder Races are effectively absent. The [[affiliation-vylarinmpr|Vilérian Empire]] at its height did not attempt Iseronian voyages. Even the most ambitious Ankarian maritime traditions treat the southern continent as a destination for obsession rather than for business.
 
-What draws the occasional expedition south is not trade but the ruins.
+The ruins are what draw the occasional expedition south.
 
 ## See Also
 
@@ -57,6 +57,9 @@ What draws the occasional expedition south is not trade but the ruins.
 
 [[place-arnscntnnt|Aurionis Continent]]
 : Northern neighbor across the southern ocean
+
+[[lore-theithari|The Precursors]]
+: the vanished makers some think built the ruins
 
 [[affiliation-kalihara|Kalihara]]
 : Source of the only commentary anywhere that speculates about the ruins

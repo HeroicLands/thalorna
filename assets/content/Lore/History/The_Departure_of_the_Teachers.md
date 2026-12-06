@@ -39,4 +39,12 @@ In their account, what followed was quick. The teachers went to the caretakers o
 
 The instructions survive within the practice of [[affiliation-tharivaan|The Living Whole]]. Nothing in the inherited tending marks which procedures were added at the end, and the custodians cannot explain what the additions were for.
 
-This is the one date in the teachers' history the Kaliharans hold precisely, because custodianship is counted from it. The arrival, the raising and the Senali visit are reckoned loosely. The record names no destination or subsequent fate.
+The custodians date the departure to 7,300 BF. It is the one date in the teachers' history the Kaliharans hold precisely, because custodianship is counted from it. The arrival, the raising and the Senali visit are reckoned loosely. The record names no destination or subsequent fate.
+
+## See Also {#see-also}
+
+[[lore-ithariarrv|The Coming of the Teachers]]
+: the arrival the departure ended
+
+[[affiliation-tharivaan|The Living Whole]]
+: the practice the last instructions survive in

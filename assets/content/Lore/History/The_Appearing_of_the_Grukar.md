@@ -40,17 +40,21 @@ data:
         - where the Grukar came from, which the only contemporary record declines to speculate about
 ---
 
-The [[lore-grukarfolk|Grukar]] have not always been on [[place-worldthlrn|Thalorna]].
+The [[lore-grukarfolk|Grukar]] have not always been on [[place-worldthlrn|Thalorna]]. **The Appearing of the Grukar** is their first entry in the archive of the [[lore-flkkhazar|Khazár Folk]] at Khazartúrn (see [[lore-khazarturn|the Fall of Khazartúrn]]), around 3000 BF. The Deep Folk had both the habit of writing things down and, at that date, the finest archive in the world. Nothing written there in its first twenty-one centuries mentions the Grukar. Then, within a generation, a great deal does.
 
-The Appearing of the Grukar is marked by their first records in the archive of the [[lore-flkkhazar|Khazár Folk]] at Khazartúrn (see [[lore-khazarturn|the Fall of Khazartúrn]])—the Deep Folk
-having both the habit of writing things down and, at that date, the finest archive in the world.
-Nothing written there in its first twenty-one centuries mentions them. Then, within a generation, a
-great deal does.
+Where they came from is not known. The Khazari account, which is the only contemporary one, does not speculate; it describes what arrived, in the manner of a people setting down evidence, and leaves the question open. No human record of the period exists.
 
-Where they came from is not known. The Khazari account, which is the only contemporary one, does not
-speculate; it describes what arrived, in the manner of a people setting down evidence, and leaves the
-question open. What is beyond dispute is the speed with which they spread.
+The Khazari studied the new species and wrote their assessment: a vicious but manageable vermin of the deep country, dangerous at a frontier, incapable of concentration, and permanently limited because Ahks do not cooperate and so can never combine into an army. The assessment was correct, and it is still correct. It lay in the archive when Grukar answering a single will destroyed the city ([[lore-fallkhazturn|the Fall of Khazartúrn]]), and the Khazari copy it out entire and read it at intervals.
 
-The assessment the Khazari wrote was correct in every particular, and it is still correct. It was in
-the archive, in their own hand, when the city fell—and it did not matter, which is the part they
-have never been able to put down.
+What is beyond dispute is the speed of their spread. Within three thousand years the Grukar held a substantial share of [[place-ankrscntnnt|Ankaris]], budding outward along the frontier of viable land, and their tribes still arrive in [[place-grkrhlmrgn|Grukarholm]] and settle country nobody else wanted.
+
+## See Also {#see-also}
+
+[[lore-grukarfolk|Grukar]]
+: the people who appeared
+
+[[lore-khazarturn|The Fall of Khazartúrn]]
+: the archive and the account the assessment is kept in
+
+[[lore-fallkhazturn|The Fall of Khazartúrn]]
+: the day the assessment stopped mattering

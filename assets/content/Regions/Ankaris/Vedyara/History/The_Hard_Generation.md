@@ -22,7 +22,7 @@ On the empty march a clan of the salt coast, the [[affiliation-bhumipal|Bhumipal
 
 - **Marupal:** [Ashvakirti]{.name data-type="being/npc"}, the last king, dead at Lantustal.
 - **Bhumipal:** [Kavrabira]{.name data-type="being/npc"}, the first Maharava, confirmed by a council of the men who built the forts.
-- The storm-orqun and the conch-door adventurer are unnamed in every Vedyari account, the first because nobody recorded his name and the second because the priests will not speak it.
+- The storm-orghun and the conch-door adventurer are unnamed in every Vedyari account, the first because nobody recorded his name and the second because the priests will not speak it.
 
 ## Its End
 

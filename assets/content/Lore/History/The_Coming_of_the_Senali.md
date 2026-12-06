@@ -75,6 +75,19 @@ humanity from learning a great deal simply by watching them back. That is the be
 [[lore-longnhrtnc|The Long Inheritance]], which neither Elder Race admits to and which is visible in
 every human craft that improved for a thousand years after appearing suddenly and badly.
 
-Where they made landfall is not recorded, and the date is approximate: nobody holds it more closely
+The Senali call the era their arrival opens the Age of Stars, and they remember it in song without describing it. Where they made landfall is not recorded, and the date is approximate: nobody holds it more closely
 than a century, the Senali least of all, since they do not share their reckoning of years with
 outsiders.
+
+Humans meet the Firstborn in only a few places. In [[place-elavendre|Élavendre]] the royal family and aristocracy keep the longest sustained contact anywhere, and the bardic colleges hold songs no human composed. Enclaves inside the borders of [[place-tantsouregin|Tantsou]] hold formal standing at the imperial court. On [[place-eilwith|Eilwìth]] the Senali of Seirasto once shared a crown with the Khazari for six centuries. [[place-kaliharargn|Kalihara]] received Senali wayfarers with courtesy and refused them settlement.
+
+## See Also {#see-also}
+
+[[lore-flksenali|Senali Folk]]
+: the people who came
+
+[[lore-longnhrtnc|The Long Inheritance]]
+: what humanity learned by watching them
+
+[[lore-khazararrv|The Coming of the Khazari]]
+: the second Elder Race, two thousand years later
