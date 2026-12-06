@@ -52,7 +52,7 @@ jobs:
                   path: trusted-deploy
                   persist-credentials: false
             - name: Setup Node
-              uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+              uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
               with:
                   node-version: ${{ vars.CI_NODE_VERSION || '24' }}
             - name: Read current PR and decide operations
@@ -76,7 +76,7 @@ jobs:
         permissions:
             contents: write
             actions: read
-        uses: HeroicLands/.github/.gitea/workflows/deploy-internal-preview.yml@e6ae1e7736d7e5857b15d3442b05b2312d0a18f9 # main
+        uses: HeroicLands/.github/.gitea/workflows/deploy-internal-preview.yml@ec7db96e1f245ab989cc1e429ceec78db36bd614 # main
         with:
             trusted-ref: 37b1fa7cb6eb63fe6e54531e66a4d0ca61094442 # main
             operation: reopen
@@ -94,7 +94,7 @@ jobs:
         concurrency:
             group: ${{ github.repository }}-pr-preview-build-${{ needs.controller.outputs.pr-number }}
             cancel-in-progress: true
-        uses: HeroicLands/.github/.gitea/workflows/build-internal-preview.yml@e6ae1e7736d7e5857b15d3442b05b2312d0a18f9 # main
+        uses: HeroicLands/.github/.gitea/workflows/build-internal-preview.yml@ec7db96e1f245ab989cc1e429ceec78db36bd614 # main
         permissions:
             contents: read
         with:
@@ -113,7 +113,7 @@ jobs:
         permissions:
             contents: write
             actions: read
-        uses: HeroicLands/.github/.gitea/workflows/deploy-internal-preview.yml@e6ae1e7736d7e5857b15d3442b05b2312d0a18f9 # main
+        uses: HeroicLands/.github/.gitea/workflows/deploy-internal-preview.yml@ec7db96e1f245ab989cc1e429ceec78db36bd614 # main
         with:
             trusted-ref: 37b1fa7cb6eb63fe6e54531e66a4d0ca61094442 # main
             operation: publish
@@ -132,7 +132,7 @@ jobs:
         permissions:
             contents: write
             actions: read
-        uses: HeroicLands/.github/.gitea/workflows/deploy-internal-preview.yml@e6ae1e7736d7e5857b15d3442b05b2312d0a18f9 # main
+        uses: HeroicLands/.github/.gitea/workflows/deploy-internal-preview.yml@ec7db96e1f245ab989cc1e429ceec78db36bd614 # main
         with:
             trusted-ref: 37b1fa7cb6eb63fe6e54531e66a4d0ca61094442 # main
             operation: cleanup
