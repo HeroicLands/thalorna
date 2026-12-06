@@ -90,7 +90,7 @@ A child is **of a stead**, fed from its stores and avenged by its fighters. At a
 
 The count can never be settled. Every death the Durrask set against a realm is answered with hangings and burnings, and every hanging goes onto the count. The Gray Heads know it and recite it anyway, and some of them have said at the autumn fire that the count is a fire that eats its own wood. The spears have never sworn to a War-Leader who said so.
 
-The count is owed by a realm, and so the Durrask settle it on whoever of that realm they can reach. The Order's knights who hanged five Durrask raiders on a western estate are not the people who die for it; the tenants of the western estates are. The steads hold that this is how the count works, and do not call it a wrong.
+The count is owed by a realm, and so the Durrask settle it on whoever of that realm they can reach. The knights of the [[affiliation-justbladeordr|Order of the Just Blade]] who hanged five Durrask raiders on a western estate are not the people who die for it; the tenants of the western estates are. The steads hold that this is how the count works, and do not call it a wrong.
 
 ## Faces of the Thornwold
 
@@ -103,7 +103,7 @@ The Durrask speak [[skill-peshtarilng|Peshtari]] in the hardest of its ways, dri
 ## Neighbors
 
 - **[[affiliation-kngdmldrth|The Kingdom of Aldorath]]** is the nearest enemy and the oldest, whose southern manors have pressed into the Thornwold's edge field by field.
-- **[[affiliation-kingdmdnvr|The Kingdom of Dúnavarre]]** is the richest to raid and the hardest, since the [[affiliation-justbladeordr|Order of the Just Blade]] keeps its roads and hangs every raider it takes.
+- **[[affiliation-kingdmdnvr|The Kingdom of Dúnavarre]]** is the richest to raid and the hardest, since the Order of the Just Blade keeps its roads and hangs every raider it takes.
 - **[[affiliation-repblcndrth|The Republic of Ondareth]]** owns the horse grazing of the Central Highlands, from which the Durrask take their mounts.
 - **[[place-hallowwood|Seirasto]]** is left alone. Its people owe nothing to the count, and the count owes nothing to them.
 - **[[lore-peshtarclans|The Peshtar]]** are kin by descent and strangers by every other measure, and the Durrask have no dealings with them.

@@ -44,7 +44,7 @@ The date of their arrival, about 7500 BF, is held no more closely than a century
 
 ## Forest and Starlight
 
-The Senali are tall, slender and very long-lived, so long-lived that a generation, as humans mean the word, has no meaning for them. Humans find their beauty unsettling rather than attractive: too perfect, too still, too aware. Their kinship with the living world runs deeper than any human tradition of the groves. It is not worship or reverence but something nearer to family, and the forests they inhabit answer it. Paths appear and vanish, distances shift, and the light changes in ways the angle of the sun does not explain.
+The Senali are tall, slender and very long-lived, so long-lived that a generation, as humans mean the word, has no meaning for them. Humans find their beauty unsettling rather than attractive: too perfect, too still, too aware. Their kinship with the living world runs deeper than any human tradition of the groves. It is nearer to family than to worship, and the forests they inhabit answer it. Paths appear and vanish, distances shift, and the light changes in ways the angle of the sun does not explain.
 
 Their arts are not sorted into schools or set down in texts. The power is woven into their nature and cannot be separated from their songs, their craft and their relationship with the living world. The [[affiliation-ordoarcanis|Thordimalon]] has tried at various points to study and classify it and has failed completely. The Senali find these attempts somewhere between amusing and insulting.
 
@@ -66,12 +66,12 @@ The Senali keep their songs in mouths, and the few that have reached human hands
 - [[lore-gatheringend|The Gathering on the End]] is the account of the open convocation called in the Age of Stars on how the world ends, which has never agreed and so has never closed, and it is sung whole only when someone rises to add a speech to it.
 - [[lore-theasking|The Asking]] is the Senali lay of the herdsman Dhargan, who sat four days at the wood's edge and asked, and of how his people came to keep the wood and to set the watch the Wardens walk.
 - [[lore-onewhostays|The Praise of the One Who Stays]] is the praise-song of the king who held the one crown of Eilwìth, one deed to a stanza and the king never named, and it shows how the Senali raise a lord: for things done, by every voice.
-- [[lore-seventowers|The Seven Towers]] is the elegy for a city of light cut into a cliff, and it breaks off at the word that would name the renegade who destroyed it.
+- [[lore-seventowers|The Seven Towers]] is the elegy for the city of light cut into a cliff, which the bards read without the Senali's word on it.
 - [[lore-longroad|The Long Road]] is the funny story the Senali who hold office in Tantsou tell the newest of them on the evening she is first entered on an imperial roll.
 
 ## Where They Live
 
-The Senali live in enclaves: hidden communities in deep forests, mist-filled valleys and island sanctuaries, placed far from human settlement and shown on no human map. An enclave is not a city. It is a place where the boundary between the natural world and something older grows thin, where the trees are impossibly ancient and the water impossibly clear.
+The Senali live in enclaves: hidden communities in deep forests, mist-filled valleys and island sanctuaries, placed far from human settlement and shown on no human map. An enclave is a place, never a city, where the boundary between the natural world and something older grows thin, where the trees are impossibly ancient and the water impossibly clear.
 
 Walls and armies do not protect an enclave. The land does. A path that leads to one uninvited leads somewhere else, and a traveler who approaches without welcome walks in circles, loses track of time, or is overcome by the conviction that turning back is right. None of this is hostile. The Senali have no interest in harming lost travelers, and the protection is absolute all the same.
 
@@ -81,7 +81,7 @@ Not every enclave endures. [[place-haulonna|Thalmdal]] (Haulonna), deep in the i
 
 ## Restraint
 
-The Senali are not hostile to humanity. They are profoundly uninterested in human politics, wars, religions and commerce, which they regard as the concerns of a younger people working through problems the Senali settled or abandoned long ago. Folk say the Senali do not recognize human political structures, and the saying stands as a belief. The Senali have kings, queens and lords of their own, who do not work as human ones do. To ask a Senalo to take sides in a human quarrel is to ask a grandparent to adjudicate between toddlers. The Senali might do it, but they would rather not.
+The Senali bear humanity no hostility and take no interest in human politics, wars, religions and commerce, which they regard as the concerns of a younger people working through problems the Senali settled or abandoned long ago. Folk say the Senali do not recognize human political structures, and the saying stands as a belief. The Senali have kings, queens and lords of their own, who do not work as human ones do. To ask a Senalo to take sides in a human quarrel is to ask a grandparent to adjudicate between toddlers. The Senali might do it, but they would rather not.
 
 This disengagement is older than any human memory of it. When they came to Thalorna, humans were already here, and the Senali chose then to let that younger people find its own way, neither shepherding its rise nor opposing it. That choice is the custom of guest-right, and [[lore-ellevirsa|Guest-Right]], the song cut at Sirmenne, gives it as the saying the first council in the valley agreed to: [Nobody asked us in./.Nobody turned us out./What was done for us, we do./.What was not done to us, we do not do.]{.verse} Individual Senali do occasionally meet individual humans: a traveler is given shelter, a scholar a cryptic answer, a lost child is guided home. These meetings are rare, unpredictable and always on the Senali's terms, and the Senali let the legends that follow them stand.
 
@@ -99,7 +99,7 @@ The Senali do not treat with human powers directly. They have not for millennia,
 
 In Élavendre a warning, a refusal, a question about a disturbed site or the return of something taken passes between a Senali enclave and a human authority through an Áelendan who has been asked to carry it. The Áelendan carry exactly, adding nothing, and none of them claims to speak for the Senali. The Tradition Keepers hold the songs the Senali have given freely, and sing what comes out of an enclave as it was received.
 
-The result is that Élavendre's relationship with the Senali has two layers. The royal family and the aristocracy hold the formal relation, which folk report as the whole of it. Day to day, the contact runs through Áelendan intermediaries, so the relationship is not the monarchy's to possess but the tribes' to grant. The Senali have never said why they opened themselves to the Áelendan and to no other human people, and the Áelendan do not discuss it. [[lore-theasking|The Asking]], the lay of Dhargan that the Tradition Keepers hold, names that silence as a keeping of its own: [You do not ask. We do not say./.That is a keeping, too.]{.verse}
+The result is that Élavendre's relationship with the Senali has two layers. The royal family and the aristocracy hold the formal relation, which folk report as the whole of it. Day to day, the contact runs through Áelendan intermediaries, so the tribes, and not the monarchy, grant it. The Senali have never said why they opened themselves to the Áelendan and to no other human people, and the Áelendan do not discuss it. [[lore-theasking|The Asking]], the lay of Dhargan that the Tradition Keepers hold, names that silence as a keeping of its own: [You do not ask. We do not say./.That is a keeping, too.]{.verse}
 
 Élavendre holds three enclaves, each at a different distance from the people who carry for them:
 
@@ -145,7 +145,7 @@ Then the two separated, long before any human city. Apart from one attempt on Ei
 
 Each people guards the secret for its own reason. The Khazari guard it as their humiliation. The Senali guard it because one of their own did it, and because of what they had failed to say beforehand.
 
-On Eilwìth the break was later attempted in earnest. A sub-group of the Senali and a sub-group of the Khazari joined in a single kingdom governing the whole island, before the [[lore-pelwarpepl|Pelwar]] arrived there. When the Senali king was killed at the Three Sisters, the Senali abandoned the field, and the Khazari took it very poorly. A scholar who presses the question meets a silence so absolute and so cold that the conversation is not attempted again.
+On Eilwìth the break was later attempted in earnest. A sub-group of the Senali and a sub-group of the Khazari joined in a single kingdom governing the whole island, before the [[lore-pelwarpepl|Pelwar]] arrived there. When the Senali king was killed at the Three Sisters, the Senali abandoned the field, and the Khazari took it very poorly. Both peoples meet a scholar's question on it with a silence so cold that it is not asked twice.
 
 ## What the Senali Keep Closed
 
