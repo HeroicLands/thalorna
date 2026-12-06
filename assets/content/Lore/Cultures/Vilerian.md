@@ -55,6 +55,138 @@ data:
     - {name: "Brasan", definition: "A legion's trumpeter"}
     - {name: "Tarvil", definition: "A light infantryman or skirmisher"}
     - {name: "Vexillar", definition: "The bearer of a cohort's banner"}
+    - name: "Ardin"
+      definition: "The silver coin of the Vilérian currency and the standard unit of account; 160 make a Solden"
+      common: true
+    - name: "Solden"
+      definition: "The gold coin of the Vilérian currency, worth 160 Ardin and minted only at Orzara"
+      common: true
+    - name: "Ogdel"
+      definition: "The Bit: a wedge of silver one-eighth of an Ardin, the everyday small coin"
+      common: true
+    - {name: "kurthos", common: true}
+    - {name: "therkos", common: true}
+    - {name: "Amrandar", definition: "The bringer: the imperial grain ship"}
+    - name: "Delandar"
+      definition: "The trader: the general merchantman, of the grain ship's rig and build at a smaller size"
+    - {name: "Felza", definition: "She who is sent: the merchant galley"}
+    - {name: "Holthorgila", definition: "The high tower: the towered war galley"}
+    - {name: "Kermandar", definition: "The breaker: the war galley with a ram"}
+    - {name: "Silkara", definition: "The watcher: the light war galley"}
+    - {name: "Ethlen"}
+    - {name: "Ankren"}
+    - {name: "gulmen"}
+    - {name: "palvethos"}
+    - {name: "Lusos"}
+    - {name: "tavos"}
+    - {name: "tavalen"}
+    - {name: "vornos"}
+    - {name: "theronos"}
+    - {name: "Tarkelos"}
+    - {name: "felzos"}
+    - {name: "karezos"}
+    - {name: "Therkalen"}
+    - {name: "Usos"}
+    - {name: "Veramus"}
+    - {name: "Peltros"}
+    - {name: "tavemos"}
+    - {name: "pozerus"}
+    - {name: "zoralus"}
+    - {name: "Thaurusos"}
+    - {name: "Kurthalos"}
+    - {name: "Rozimos"}
+    - {name: "Holrozimos"}
+    - {name: "Kelros"}
+    - {name: "holkelros"}
+    - {name: "Korvelos"}
+    - {name: "Zalvos"}
+    - {name: "Kosthemos"}
+    - {name: "Galethos"}
+    - {name: "Therman"}
+    - {name: "Marendos"}
+    - {name: "Holmarendos"}
+    - {name: "Zetmarendos"}
+    - {name: "Frenkos"}
+    - {name: "kelthalon"}
+    - {name: "Holsekeros"}
+    - {name: "thaurandon"}
+    - name: "rozimoi"
+      definition: "Auditors and discipline officers, the plural of rozimos; the Tarmeks, the Tevran, the Tolvan and the Danvar each keep their own"
+    - name: "Orsan"
+      definition: "A senior deputy of the Tarmeks over one of the treasury's three functions: its operations, its paper notes and clearing, or its strongroom and reserves"
+    - name: "Talkor"
+      definition: "The chair of the Council of the Tolvan and the fiscal court's chief officer, appointed by the Orzas for ten years"
+    - name: "Karvan"
+      definition: "A provincial officer of the Tolvan, who runs the fiscal court's work in his territory and prepares its revenue estimates"
+    - name: "Tevraks"
+      definition: "The First of the College: the chair of the Tevran, appointed by imperial edict for a renewable ten-year term"
+    - name: "Danvor Maldor"
+      definition: "The chief officer of the Danvar, elected by the Council of the Danvori for ten years, renewable once"
+    - name: "Danvel"
+      definition: "A senior moneylender elected by a chapterhouse's members for five years to run it, keep its strongroom and countersign notes drawn against it"
+    - name: "Sarnaks Maldor"
+      definition: "The chief priest of the Imperial Cult, an office the reigning Orzas holds in his own person"
+    - name: "Sodar Orzas"
+      definition: "An imperial companion: one of four to eight members of the war council, holding a nominal command title"
+    - name: "Kamdor"
+      definition: "A theater commander, a noble general chosen for his capacity to fight a war"
+    - name: "Bandren"
+      definition: "The commander of a field army raised for a campaign, a noble general"
+    - {name: "Vandraks", definition: "The commander of a legion, a noble officer"}
+    - {name: "Lusar Maldor", definition: "The senior tribune and second in command of a legion"}
+    - name: "Lusar"
+      definition: "A tribune of a legion on a second purchased commission, trusted to command in the field"
+    - name: "Lusel"
+      definition: "A junior tribune on a first purchased commission, one of five to a legion"
+    - name: "Kadel"
+      definition: "A noble cadet of fifteen to seventeen, the lowest rank of the noble track, serving as aide to a Vandraks or Lusar Maldor"
+    - name: "Vallar"
+      definition: "The camp prefect and third in command of a legion, the one rank reached from both the noble and the commoner track, usually a promoted Hundar Maldor"
+    - name: "Hundar Maldor"
+      definition: "The senior centurion of a legion, the summit of the commoner track"
+    - {name: "Hundar Kerval", definition: "The senior centurion of a cohort"}
+    - {name: "Hundar", definition: "A centurion: the commoner who commands a century"}
+    - name: "Vandor"
+      definition: "A legionary, the full enlisted soldier, promoted after a first year of training on his centurion's recommendation"
+    - {name: "Yunar", definition: "A recruit of the legion in his first year of training"}
+    - name: "Devran"
+      definition: "One of the lay faithful of an Aureldian faith, who keeps the god's feasts without holding office in the temple"
+    - name: "Sarnor"
+      definition: "An ordained priest or priestess of an Aureldian faith, who keeps a temple and its rites; pl. Sarnori"
+    - name: "Volsar"
+      definition: "An ordained priest of the faith of Árdavon, who keeps a local temple and witnesses oaths and contracts; pl. Volsari"
+    - name: "Sentan"
+      definition: "A Temple Judge of the faith of Árdavon: one of fifteen or twenty senior priests who oversee the major temples and run the priesthood; pl. Sentani"
+    - name: "Sarnal"
+      definition: "The council of the faith of Árdavon's Temple Judges, the fifteen or twenty senior Sentani who oversee the major temples beneath the Volsarnor"
+    - name: "Volgel"
+      definition: "The knightly orders of the faith of Árdavon, which enforce the god's will and hold their own territories and standing forces"
+    - name: "Bravsar"
+      definition: "A Priest of Storms: an ordained priest of the faith of Brazemas, who keeps a temple and advises farmers, merchants and sailors"
+    - name: "Dasken"
+      definition: "An ordained teacher of the faith of Marendas, who keeps a school, mentors apprentices and researches a field"
+    - name: "Daskeral"
+      definition: "The council of senior scholars of the faith of Marendas, each a master of one field, meeting quarterly below the Mentara"
+    - name: "Notral Maldor"
+      definition: "The great libraries of the faith of Marendas, kept with wealthy patrons as centers of preservation and research"
+    - name: "Dunir"
+      definition: "An acolyte of the faith of Zunelas, who keeps the temple through the night, tends its lamps and prepares the sleeping chambers"
+    - name: "Limor"
+      definition: "A Threshold Keeper: an ordained priest of the faith of Sélmoros, who performs funeral rites and keeps the temple records of the dead; pl. Limori"
+    - name: "Kolsarnor"
+      definition: "The head of the faith of Sélmoros, held by one of its Limori and rarely by the same one for more than a decade"
+    - name: "Lizena"
+      definition: "The High Priestess of the faith of Lizelas, occasionally a High Priest"
+    - name: "Sirela"
+      definition: "The High Priestess or High Priest of the faith of Lusinia, typically of great age and wisdom"
+    - name: "Valmena"
+      definition: "The High Priestess or High Priest of the faith of Morvana, typically an older priestess who has spent a lifetime at the bedsides of the dying"
+    - name: "Tramar"
+      definition: "The Master of Wayfaring, nominal head of the faith of Pozeras, who keeps its maps and route lore rather than commanding its priests"
+    - name: "Tramor"
+      definition: "A Keeper of Roads: an ordained priest of the faith of Pozeras, stationed at a way-shrine or crossing; pl. Tramori"
+    - name: "zemrolthauroi"
+      definition: "Tomb-guards: the Keepers of the Vaults, the clergy of Nahild who keep the Necropolis of Orzara; built from zemrol- (a tomb) and thauros (a guardsman) with the plural -oi"
   appearanceProfile:
     frame: {light: 3, medium: 6, heavy: 2}
     eye_color: {brown: 4, green: 3, hazel: 3, dark_brown: 2, blue: 1, grey: 1, amber: 1}

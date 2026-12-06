@@ -7,6 +7,17 @@ description: "The Aureldian culture—the pantheon, the faiths and the sworn ord
 tags: []
 data:
   lang: vyl
+  glossary:
+    - name: "Volsarnor"
+      definition: "The High Judge, head of the faith of Árdavon and final arbiter of its doctrine, whose counsel weighs on kings and city councils"
+    - name: "Bravsarnor"
+      definition: "The High Priest of the Storm, head of the faith of Brazemas, regarded as the god's voice and the interpreter of his will in weather and the signs of nature"
+    - name: "Mentara"
+      definition: "The Master of Wisdom, head of the faith of Marendas, chosen by the vote of its senior scholars and final authority on its doctrine"
+    - name: "Nirvena"
+      definition: "The High Priestess or High Priest of the faith of Zunelas, typically an elderly visionary whose dreams have guided kingdoms"
+    - name: "Hamsarnor"
+      definition: "The supreme priest or priestess of the Sacred Forge, over every Sacred Forge temple and its clergy in western Ankaris"
   appearanceProfile:
     frame: {medium: 50, light: 26, heavy: 22, massive: 2}
     eye_color: {brown: 22, green: 20, hazel: 16, blue: 12, grey: 12, dark_brown: 10, amber: 7}
