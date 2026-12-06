@@ -8,11 +8,11 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Cautious refers to an individual's tendency to carefully consider risks and potential outcomes before taking action. A cautious person is thoughtful, deliberate, and often avoids hasty decisions, prioritizing safety and security over speed or spontaneity. While caution can prevent mistakes and ensure stability, excessive caution can lead to missed opportunities, slow progress, or even indecision in critical situations.
+Cautious refers to an individual's tendency to carefully consider risks and potential outcomes before taking action. A cautious person is thoughtful, deliberate, and often avoids hasty decisions, putting safety and security before speed or spontaneity. While caution can prevent mistakes and keep things stable, excessive caution can lead to missed opportunities, slow progress, or even indecision in critical situations.
 
 ### Quirk
 
-The individual takes their time assessing situations and weighing options, ensuring that decisions are well-informed and risks are minimized. Their caution often prevents costly mistakes and ensures that plans are carried out smoothly and safely. However, they can still act decisively when necessary, balancing careful planning with effective action. **Example:** Thomas, the castle steward, is known for his meticulous attention to detail. Before approving any expenditures for the castle, he carefully examines the costs, ensuring that the funds are used wisely. When organizing a banquet for visiting nobles, Thomas double-checks all the preparations to ensure that nothing goes wrong. His cautious nature ensures the smooth running of the castle without any waste or unnecessary risk.
+The individual takes their time assessing situations and weighing options, so that their decisions are well informed and their risks small. Their caution often prevents costly mistakes and keeps plans running smoothly and safely. However, they can still act decisively when necessary, balancing careful planning with effective action. **Example:** Thomas, the castle steward, is known for his attention to detail. Before approving any expense for the castle, he examines the costs to see that the money is well spent. When organizing a banquet for visiting nobles, Thomas checks every preparation twice. Under him the castle runs smoothly, without waste or needless risk.
 
 ### Impulse
 
