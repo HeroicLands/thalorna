@@ -400,7 +400,7 @@ Ermina ira Frodbán wur Thornhaven is a 29-year-old woman who stands 5'11" tall 
 
 Ermina is a fisher of [[place-thornhaven|Thornhaven]], a [[lore-varokhiclt|Varokh]] of a free household who took to the water when her father's boat needed another pair of hands.
 
-Ermina grew up near the shore, where she developed a love for the sea. She became a fisher to support her family and enjoys the freedom that comes with being on the water. Ermina is known for her quick thinking and ability to adapt to changing conditions at sea. She is also a skilled netmaker, often mending her own nets and selling spares to other fishers.
+Ermina grew up on the lake shore, fishes to support her family and likes nothing better than being out on the water. She thinks fast when the weather on the lake turns. She makes and mends her own nets and sells spares to other fishers.
 
 ## Psyche
 

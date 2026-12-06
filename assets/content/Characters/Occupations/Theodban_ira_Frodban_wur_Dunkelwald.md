@@ -402,7 +402,7 @@ Theodbán ira Frodbán wur Dunkelwald is a 31-year-old man who stands 6'3" tall 
 
 Theodbán digs at [[place-dunkelwald|Dunkelwald]], a [[lore-varokhiclt|Varokh]] of a free household who followed his father underground at fourteen.
 
-Theodbán has worked in the mines since he was a teenager, following in his father's footsteps. He specializes in extracting precious metals and stones, using his strength and experience to handle the treacherous tunnels. Theodbán is known for his reliability and strong work ethic, often taking on the most challenging tasks. He values camaraderie among his fellow miners and believes in looking out for one another.
+Theodbán has worked underground since he was a boy, as his father did. He works the small vein near Dunkelwald that keeps the village in tools, takes the hardest and most dangerous work in the tunnels himself, and looks out for every digger beside him.
 
 ## Psyche
 

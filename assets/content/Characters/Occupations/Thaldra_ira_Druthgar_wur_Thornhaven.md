@@ -404,7 +404,7 @@ Thaldrá ira Druthgar wur Thornhaven is a 22-year-old woman who stands 5'10" tal
 
 Thaldrá crews the river-boats out of [[place-thornhaven|Thornhaven]], a [[lore-varokhiclt|Varokh]] of a free household who went aboard at fifteen and has not wanted to come ashore since.
 
-Known as "Thorn" for her sharp wit and tenacity, Thaldrá is a fierce seaman who has proven herself in a male-dominated profession. She is skilled in rigging and often takes on the role of lookout during voyages. Thaldrá is determined to earn her place among the crew and dreams of one day captaining her own ship. She has a reputation for being tough and resilient, admired by her peers.
+The crews call Thaldrá "Thorn" for her sharp wit and her tenacity. She is a seaman among men who did not expect a woman on the rigging. She works it well and often stands lookout on a passage. She means to earn her place among the crew and one day to captain her own ship.
 
 ## Psyche
 

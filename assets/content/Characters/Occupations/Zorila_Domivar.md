@@ -399,7 +399,7 @@ Zórila Dómivar is a 24-year-old woman who stands 5'8" tall and is slender. Her
 
 Zórila Dómivar is a hunter of a freeman hunting family of [[lore-tarvenanclt|Tarvenan]] heritage, the huntswoman of [[place-thornhillmnr|Thornhill Manor]], who keeps a house in [[place-valthari|Valthari]] and lodges at the manor in the hunting season.
 
-Zórila is the trusted huntswoman for Lord [[being-zurgadeugarr|Zurgade Ugarreta]]. Growing up in a hunting family, she excelled in the trade from a young age. She is known for her skill with a bow and her ability to move silently through the woods. She is often invited to hunt with the lord and his guests, and she is much relied on during the hunting season.
+Zórila is the trusted huntswoman for Lord [[being-zurgadeugarr|Zurgade Ugarreta]]. She grew up in a hunting family and took to the trade young; she shoots well and moves silently in the woods. The lord invites her to hunt with him and his guests, and the manor relies on her through the hunting season.
 
 ## Psyche
 
@@ -427,7 +427,7 @@ Zórila's patrons are Lord Zurgade and his family.
 
 ### Enemies
 
-Few; she is respected by her peers but sometimes viewed with skepticism by traditionalists.
+The old huntsman of Thornhill, who wants her gone. The other hunters respect her, and the traditionalists of the trade doubt a woman in it.
 
 ## Plot Hooks
 
