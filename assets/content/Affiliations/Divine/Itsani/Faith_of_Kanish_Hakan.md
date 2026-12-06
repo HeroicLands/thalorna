@@ -76,23 +76,23 @@ The Faith of K'anish Ha'kan teaches that in the beginning, before even the Four 
 
 ## Worship
 
-The planting season is marked by the [Chuqtik]{.name data-type="lore/custom"} ceremony, in which farmers gather at temples carrying seeds of maize, cacao, and beans for priestly blessing. The seed is not merely blessed but inspected: the Ul'omal turns it in his hands, rejects what is poor, and issues sound seed from the temple's own stores in its place. The rite is therefore also the branch's chief instrument of agricultural policy, and a farmer who arrives with bad seed leaves with good seed and a debt.
+The planting season is marked by the [Chuqtik]{.name data-type="lore/custom"} ceremony, in which farmers gather at temples carrying seeds of maize, cacao, and beans for priestly blessing. The Ul'omal inspects the seed as well as blessing it: he turns it in his hands, rejects what is poor, and issues sound seed from the temple's own stores in its place. The rite is therefore also the branch's chief instrument of agricultural policy, and a farmer who arrives with bad seed leaves with good seed and a debt.
 
 The harvest festivals are the most lavish celebrations in the Kì'ì'chek calendar—temples distribute food freely, markets overflow, and even slaves eat from the communal stores. The Ts'enmah themselves process to the temples not as sovereigns but as supplicants, carrying sheaves of maize. It is the one day of the Kì'ì'chek year on which the ordinary hierarchy is publicly inverted, and the priesthood is careful to stage the inversion in full view: the king walks, the Speaker of the Sheaves receives him standing, and the food is given out before any of it is offered.
 
 Everyday devotion to K'anish Ha'kan is domestic and constant. The first tortilla of a meal is broken and a fragment set aside; a kernel dropped on the floor is picked up and touched to the forehead rather than swept away, since to tread on maize is to tread on the substance of one's own body. Bloodletting in his honor is light—a few drops on the seed at planting, on the first ear at harvest—and the god is understood to prefer the labor to the blood.
 
-His mourning rites are unlike any other branch's. A field that has failed is not simply abandoned; the Ul'omal comes, the crop is cut and burned, and the ground is spoken over. The theology holds that maize which does not ripen has still given its substance, and that the debt runs from the farmer to the plant as much as from the plant to the farmer.
+His mourning rites are unlike any other branch's. When a field fails, the Ul'omal comes, the crop is cut and burned, and the ground is spoken over. The theology holds that maize which does not ripen has still given its substance, and that the debt runs from the farmer to the plant as much as from the plant to the farmer.
 
 ## Organization {#organization}
 
-K'anish Ha'kan's specialist priests—the Ts'ultsik for cacao and the Ul'omal for maize—maintain detailed agricultural knowledge, temple gardens serving as experimental grounds where new cultivation methods are tested. The gardens are the branch's pride and its practical foundation: seed-lines are kept separate and labeled across generations, soil types are matched to varieties, and failures are recorded in bark-paper registers alongside successes. The **Keeper of the Temple Gardens** is usually a priest of long service and no political ambition, and the office is considered a fine one to hold and a poor one from which to rise.
+K'anish Ha'kan's specialist priests—the Ts'ultsik for cacao and the Ul'omal for maize—maintain detailed agricultural knowledge, and their temple gardens are trial grounds where new cultivation methods are tested. The gardens are the branch's pride and its practical foundation: seed-lines are kept separate and labeled across generations, soil types are matched to varieties, and failures are recorded in bark-paper registers alongside successes. The **Keeper of the Temple Gardens** is usually a priest of long service and no political ambition, and the office is considered a fine one to hold and a poor one from which to rise.
 
 The branch's real power is the **Warden of the Common Stores**. The granaries that make the harvest festival possible are the same granaries that keep a city alive through a failed season, and their warden decides the ration. In a good year the office is invisible. In a bad one it is the most dangerous post in the priesthood, and more than one Warden has been surrendered to a hungry city by his own Ch'alish Ha'kan.
 
 Recruitment is broad and unfussy, drawing from farming families as readily as from the temple's own households, and the branch is one of the few in which a Ch'alishbal may be barely literate provided he can read a field. This earns it a certain condescension from the astronomers and the scribes, which the agricultural priests bear comfortably, on the grounds that nobody has ever starved for want of a conjunction.
 
-Together with [[lore-xaqikhanaldty|Shaq'ik Ha'nal]], K'anish Ha'kan is invoked as one of the "[Twin Givers]{.name data-type="lore/deity"}," the divine pair ensuring both agricultural and biological fertility.
+Together with [[lore-xaqikhanaldty|Shaq'ik Ha'nal]], K'anish Ha'kan is invoked as one of the "[Twin Givers]{.name data-type="lore/deity"}," the divine pair who give fertility to the field and to the womb.
 
 ## Relations
 
