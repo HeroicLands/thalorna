@@ -3,7 +3,7 @@ shortcode: cheetah
 name: {full: Cheetah}
 type: being
 subType: creature
-description: "A lightly built sprinting cat of the arid grasslands, built for blistering speed to run down gazelle across open gravel plains."
+description: "A tawny, black-spotted cheetah rests in the grass with its head raised."
 tags: [animal, creature, image-needed]
 data: {packFolder: animals, icon: sohl-none-icon-lion, templatePriority: 0}
 sohl:
@@ -234,7 +234,7 @@ sohl:
 
 ![[cheetah|Cheetah]]{float=top-left}
 
-On the gravel flat a line of gazelle lifts its heads together, and a slender, spotted shape rises from a termite mound and is already running. It crosses the open ground in long bounds, low and flat, and the herd breaks into a spray of white rumps. Half a minute later the shape has stopped, and lies panting beside a fallen gazelle, sides heaving, with black lines running from its eyes to its mouth.
+The cheetah lies low in the sunlit grass, its rounded ears pricked. A black line runs from the inner corner of each amber eye down to the mouth. The chin and throat are cream, and small black spots cover its tawny shoulders.
 
 # Dossier {#dossier}
 

@@ -3,7 +3,7 @@ shortcode: onager
 name: {full: Onager}
 type: being
 subType: creature
-description: "A wild ass of the arid steppe, a medium equine of legendary speed, endurance, and ferocity ranging across gravel plains and salt flats."
+description: "A sandy-colored wild ass stands beside a pale, shaggy foal."
 tags: [animal, creature, image-needed]
 data: {packFolder: animals, icon: sohl-none-icon-donkey, templatePriority: 0}
 sohl:
@@ -242,7 +242,7 @@ sohl:
 
 ![[onager|Onager]]{float=top-left}
 
-A band of pale, long-legged animals stands on the salt flat a long way off, every head turned toward you. They are smaller than horses and paler, with a dark stripe running down the back and long ears. The stallion stamps. Before you have decided what to do, the band has wheeled and gone, a plume of white dust rising behind them across the flat.
+The adult onager stands broadside, its pale muzzle lowered. A short, upright mane follows its neck and a darker stripe runs along its back. Close beside it stands a foal with a woolly coat and long ears cocked forward.
 
 # Dossier {#dossier}
 
