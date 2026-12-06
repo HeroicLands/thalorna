@@ -404,7 +404,7 @@ Waldarik ira Rikhild wur Grimholt is a 43-year-old man who stands 5'11" tall and
 
 Waldarik sews tent-cloth for the river-traders at [[place-grimholt|Grimholt]], a [[lore-varokhiclt|Varokh]] of a free household who took up the needle after a fall from a boat lamed his arm for the oar.
 
-Waldarik has been making tents and canvas goods for traveling merchants, soldiers, and wanderers for over twenty years. He works from his household near [[place-grimholt|Grimholt]]’s river landing, stitching and repairing tents, awnings and other cloth goods. His sturdy work brings boat crews and travelers back to him, though he has more requests than one household can always finish. He takes pride in his craftsmanship but sometimes sacrifices speed for quality.
+Waldarik has been making tents and canvas goods for traders, warriors and travelers for over twenty years. He works from his household near [[place-grimholt|Grimholt]]’s river landing, stitching and repairing tents, awnings and other cloth goods. His sturdy work brings boat crews and travelers back to him, though he has more requests than one household can always finish. He will not hurry a seam to finish sooner.
 
 ## Psyche
 

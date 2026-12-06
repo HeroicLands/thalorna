@@ -404,7 +404,7 @@ Wíthgar ira Hildvith wur Waldburg is a 46-year-old man who stands 6'3" tall and
 
 Wíthgar forges the weapons a [[lore-varokhiclt|Varokh]] warrior trains his whole working life to use, at a forge at [[place-waldburg|Waldburg]]'s crossing where the visiting war-bands come to be armed.
 
-Wíthgar grew up in a small village, where he learned the basics of blacksmithing from his father. He later ventured into weaponcrafting and developed a reputation for crafting sturdy, reliable weapons. Wíthgar focuses on creating functional weapons with no frills, catering mainly to soldiers and mercenaries. He is practical and down-to-earth but often clashes with weaponcrafters who emphasize aesthetics over durability.
+Wíthgar learned the basics of smithing from his father and turned to weapons, and his blades have a name for being sturdy and reliable. He makes plain, functional arms, mostly for warriors and hired fighters, and he quarrels with the smiths who put a blade's looks before its durability.
 
 ## Psyche
 

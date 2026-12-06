@@ -402,7 +402,7 @@ Othwin ira Domhár wur Falkholt is a 51-year-old man who stands 6'0" tall and is
 
 Othwin is a trapper of [[place-falkholt|Falkholt]], a [[lore-varokhiclt|Varokh]] of a free household who has worked the woods behind the village since his grandfather taught him the lines.
 
-Othwin has lived in the woods his entire life, learning to trap animals for food and furs from his grandfather. He is a grizzled veteran of the trade, well versed in the habits of forest creatures. His experience lets him find animals that others cannot, and he is often sent for to track dangerous predators. His gruff nature can be intimidating, but he is loyal to those who earn his trust.
+Othwin has followed the forest animals all his life and knows their habits. He finds animals that others cannot, and the farmers send for him when a dangerous predator has to be tracked. He is loyal to the few who earn his trust.
 
 ## Psyche
 
@@ -435,10 +435,10 @@ Falkholt's Other Chief, who sets the seasons for the village's trap-lines, and w
 ## Plot Hooks
 
 Where Traps Are Forbidden
-: The farmers want a predator removed from ground where the officials have forbidden Othwin to set traps, and he cannot serve the one without handing the other its case against him.
+: The farmers want a predator removed from ground where the Other Chief has forbidden Othwin to set traps, and he cannot serve the one without handing the other its case against him.
 
 The Officials' Cases
-: The local officials who object to Othwin's disregard for hunting regulations are gathering their cases against him.
+: The Other Chief and the elders who object to Othwin's disregard for the village's trapping seasons are gathering their cases against him.
 
 His Grandfather's Trapline
 : A trapline Othwin's grandfather ran is found again, and someone else claims the ground.

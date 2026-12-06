@@ -386,17 +386,17 @@ sohl:
 
 # Appearance {#appearance}
 
-Zolta Thelvaris is a 25-year-old woman, tall for a woman at 6'1", with a heavy, powerful build that commands attention in any formation. Her auburn hair is tied back in a thick braid that reaches the middle of her back, and her honey-brown eyes carry the steady, appraising look of an officer who has learned to assess threats before they arrive. Her skin is weathered from years on the [[place-kavrenath|Kávrenath]] frontier, and her nose is crooked from a break she took during a border skirmish, since healed but never straightened. Her hands are large and calloused, and she moves with the deliberate economy of someone trained to carry armor over long distances. She wears a mail habergeon over a gambeson tunic, both bearing the dust and minor repairs of active frontier service, and keeps a broadsword and round shield within arm's reach at all times.
+Zolta Thelvaris is a 25-year-old woman, tall for a woman at 6'1", with a heavy, powerful build. Her auburn hair is tied back in a thick braid that reaches the middle of her back, and her honey-brown eyes have the steady, appraising look of a frontier officer. Her skin is weathered from years on the [[place-kavrenath|Kávrenath]] frontier, and her nose is crooked from a break she took during a border skirmish, since healed but never straightened. Her hands are large and calloused, and she moves with the deliberate economy of someone trained to carry armor over long distances. She wears a mail habergeon over a gambeson tunic, both bearing the dust and minor repairs of active frontier service, and keeps a broadsword and round shield within arm's reach at all times.
 
 # Dossier {#dossier}
 
-Zolta comes from a family whose entire existence has been defined by the border. Her grandfather held a tower on the eastern road. Her father commanded a border garrison. Her mother was the daughter of a garrison commander, married into the family specifically to cement military-family ties. Zolta was taught soldiering the way other children are taught language—immersion from infancy, with the expectation that it would become who she was.
+Zolta comes from a family whose entire existence has been defined by the border. Her grandfather held a tower on the eastern road. Her father commanded a border garrison. Her mother was the daughter of a garrison commander, married into the family specifically to cement military-family ties. Zolta was raised to soldiering from infancy, on the expectation that it would become who she was.
 
-Zolta grew up in the garrison posts of the eastern march of [[place-asturath|Asturath]], along the road that climbs from Kávrenath toward the [[place-kervaron|Kervaron Spine]] and the frontier of the [[affiliation-vylarinmpr|Vilérian Empire]] beyond it. She received formal military training at fifteen and enlisted at eighteen, not because she needed to but because it was assumed. Her family has produced three garrison commanders and she is being groomed to become the fourth. She is also over six feet tall, 183 pounds of muscle and scar tissue, with a naturally authoritative bearing that makes people defer to her without thinking about it.
+Zolta grew up in the garrison posts of the eastern march of [[place-asturath|Asturath]], along the road that climbs from Kávrenath toward the [[place-kervaron|Kervaron Spine]] and the frontier of the [[affiliation-vylarinmpr|Vilérian Empire]] beyond it. She received formal military training at fifteen and enlisted at eighteen, not because she needed to but because it was assumed. Her family has produced three garrison commanders and she is being groomed to become the fourth. She is over six feet tall and 183 pounds, scarred, with a bearing that people defer to without thinking about it.
 
-At twenty-two, Zolta was assigned to the garrison at [[place-kavrenath|Kávrenath]], the most important and worst-manned posting on the frontier. The work is brutal: constant hunting of smugglers, the handling of refugees, the imperial deserters who come over the passes to sell their swords, and the bandits who prey on the mule trains. She has been in actual combat maybe forty times. She has killed nine people. Her crooked nose was broken two years ago by a smuggler's fist and never properly reset—she refused to leave her post to have it set.
+At twenty-two, Zolta was assigned to the garrison at [[place-kavrenath|Kávrenath]], the most important and worst-manned posting on the frontier. The work is brutal: constant hunting of smugglers, the handling of refugees, the imperial deserters who come over the passes to sell their swords, and the bandits who prey on the mule trains. She has fought in some forty actions. She has killed nine people. Her crooked nose was broken two years ago by a smuggler's fist and never properly reset—she refused to leave her post to have it set.
 
-Now at twenty-five, she holds the rank of captain and commands a mixed unit of fifty soldiers. She is already better at supplying a unit and leading it in the field than most senior officers. She is also deeply aware that her family's connections matter more than her actual competence, and this awareness is slowly poisoning her sense of who she is.
+Now at twenty-five, she holds the rank of captain and commands a mixed unit of fifty soldiers. She is already better at supplying a unit and leading it in the field than most senior officers. She knows that her family's connections count for more than her competence, and the knowledge is eating at her.
 
 ## Psyche
 
@@ -406,21 +406,21 @@ Zolta is direct and blunt to the point of tactlessness. She dislikes intrigue an
 
 ### Motivation
 
-What drives Zolta first is proving that she earned her position rather than inherited it. This drives everything she does at Kávrenath: she works twice as hard as any officer should have to, keeps her unit the readiest for combat on the frontier, and demonstrates a ruthlessness in command that unsettles some of her superiors. Second is protecting the border itself—not from ideology but from a conviction that the territories she commands require her specific kind of strength.
+What drives Zolta first is proving that she earned her position rather than inherited it. This drives everything she does at Kávrenath: she works twice as hard as any officer should have to, keeps her unit the readiest for combat on the frontier, and demonstrates a ruthlessness in command that unsettles some of her superiors. Second is protecting the border itself, because she is convinced that the territories she commands need her kind of strength.
 
 ### Strengths
 
-Her combat ability is far beyond the ordinary—she moves with a natural fluidity that suggests her body was built for violence. She is an inspired tactical commander who reads terrain instantly. She is physically brutal enough to command respect from veteran soldiers and officers twice her age.
+She fights far better than most soldiers, fast and fluid. She is an inspired tactical commander who reads terrain at a glance, and she is hard enough to command the respect of veteran soldiers and of officers twice her age.
 
 ## Social
 
-Zolta's social position is privileged and deeply uncomfortable. She is treated with deference because she is a Thelvaris, resented by ambitious officers who see her advancement as family favoritism, and secretly pitied by egalitarian-minded soldiers who assume her competence is secondary to her lineage. This mix of expectation and doubt defines her existence.
+Zolta's social position is privileged and uncomfortable. She is treated with deference because she is a Thelvaris, resented by ambitious officers who see her advancement as family favoritism, and quietly pitied by soldiers who assume her competence matters less than her lineage.
 
 ## Companions
 
 ### Patrons
 
-**[[being-estarildomi|Estaril Dómivar]], Warden of the March**—The senior officer commanding the entire Kávrenath frontier sector. Dómivar is Zolta's uncle by marriage and respects her abilities, but their dealings as officers are poisoned by the fact that nobody can ever quite believe his endorsements rest on merit. Dómivar desperately wants to see Zolta knighted and eventually to command the entire frontier, but fears that doing so will undermine her credibility with the soldiers.
+**[[being-estarildomi|Estaril Dómivar]], Warden of the March**—The senior officer commanding the entire Kávrenath frontier sector. Dómivar is Zolta's uncle by marriage and respects her abilities, but their dealings as officers are poisoned by the fact that nobody can ever quite believe his endorsements rest on merit. Dómivar wants to see Zolta knighted and eventually to command the entire frontier, but fears that doing so will undermine her credibility with the soldiers.
 
 ### Enemies
 

@@ -406,7 +406,7 @@ Radrún is a [[lore-varokhiclt|Varokh]] of a free household who works the wharve
 Radrún works in a [[place-grimholt|Grimholt]] brothel. She is known for her ability to blend into the background and overhear what is worth knowing.
 
 :::secret {title="The Gray Tide"}
-Radrún secretly serves [[affiliation-graytide|the Gray Tide]]. While she entertains clients, she acts as a lookout and messenger for the organization. For all her involvement with the Tide, she remains conflicted about her choices and the risks of her double life.
+Radrún secretly serves [[affiliation-graytide|the Gray Tide]]. While she entertains clients, she acts as a lookout and messenger for the organization.
 :::
 
 ## Psyche
@@ -417,10 +417,10 @@ She is quiet and careful, and she trusts nobody she has not watched for a season
 
 ### Motivation
 
-Radrún wants to stay safe and to be able to live with her choices.
+Radrún wants to stay safe.
 
 :::secret {title="What she wants from the Tide"}
-Radrún wants to stay safe in a double life, and to be able to live with what the Tide asks of her. She struggles with guilt over her involvement with the Tide.
+Radrún wants to come through her double life safely and to be able to live with what the Tide asks of her, and the work weighs on her conscience.
 :::
 
 ### Strengths
@@ -444,7 +444,7 @@ Radrún's patrons are the wealthy clients who pay for her company and discretion
 She has none among the crews, who like her.
 
 :::secret {title="Rivals in the Tide"}
-Some rival Tide members may challenge her loyalty.
+A rival in the Tide doubts her loyalty and means to test it.
 :::
 
 ## Plot Hooks

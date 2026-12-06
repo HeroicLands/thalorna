@@ -403,7 +403,7 @@ Vandarik ira Garskald wur Thornhaven is a 20-year-old man who stands 6'1" tall a
 
 Vandarik keeps the horses of a lodging-house at [[place-thornhaven|Thornhaven]], a [[lore-varokhiclt|Varokh]] of a free household who grew up in the stalls.
 
-Vandarik grew up around horses and has always had a natural affinity for caring for them. As an ostler, he manages the stables of a local inn, ensuring that the horses are well-fed, groomed, and ready for travel. Known for his gentle demeanor, Vandarik has a way of calming even the most skittish animals. He takes pride in his work and is respected by both travelers and locals for his expertise in horse care.
+Vandarik grew up around horses and keeps the stable of a Thornhaven lodging-house, where he sees that travelers' horses are fed, groomed and ready for the road. He handles them gently, and travelers and locals alike trust him with their mounts.
 
 ## Psyche
 

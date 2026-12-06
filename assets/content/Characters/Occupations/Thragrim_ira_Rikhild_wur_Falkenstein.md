@@ -402,7 +402,7 @@ Thragrim ira Rikhild wur Falkenstein is a 47-year-old man who stands 6'3" tall a
 
 Thragrim cuts and shapes the timber of [[place-falkensten|Falkenstein]]'s palisade, a [[lore-varokhiclt|Varokh]] of a free household who learned the axe and the adze from his father.
 
-Thragrim has spent most of his life working in the forests, felling trees and shaping timber for building. He learned the trade from his father and has a reputation for skill and quick work. He is a hardworking man who takes pride in his craft, but his rough manner can be off-putting. He often works alone, preferring the solitude of the woods to the bustle of the village.
+Thragrim has spent most of his life in the forests, felling trees and shaping timber for building. He learned the trade from his father, works quickly and well, and takes pride in timber cut at the right season.
 
 ## Psyche
 

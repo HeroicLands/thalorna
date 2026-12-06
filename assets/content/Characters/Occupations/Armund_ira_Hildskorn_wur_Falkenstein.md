@@ -400,7 +400,7 @@ Armund ira Hildskorn wur Falkenstein is a 25-year-old man who stands 5'7" tall a
 
 Armund is the jester of [[place-falkensten|Falkenstein]], a [[lore-varokhiclt|Varokh]] of a free household who has made a living of laughter in a fort that spends most of the year under arms.
 
-Armund grew up among the halls and landing places of [[place-falkensten|Falkenstein]], using humor and wit to entertain those around him. His wordplay, acrobatics and mimicry have made him welcome at more than one hearth. He travels between village feasts and market gatherings, though his cheer often masks deeper insecurities.
+Armund grew up among the halls and landing places of [[place-falkensten|Falkenstein]], and he has been making them laugh since. His wordplay, acrobatics and mimicry have made him welcome at more than one hearth, and he travels between village feasts and market gatherings. The cheer covers how little he thinks of himself.
 
 ## Psyche
 
