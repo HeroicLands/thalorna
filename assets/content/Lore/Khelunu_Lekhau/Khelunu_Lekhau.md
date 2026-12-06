@@ -153,7 +153,7 @@ The two traditions therefore train in opposite directions, and both know it.
 
 The Arcane Order channels students into a single **rhezin** early and accepts the cost: its mages are brilliant
 within their _rhezin_ and increasingly limited outside it, the opposing _rhezin_ becoming alien.
-This is efficient, and it is also what makes a _kosthemos_ (initiate) easy to examine and to regulate—which the
+The method is efficient, and it makes a _kosthemos_ (initiate) easy to examine and to regulate—which the
 history of the Zemor Hodhis itself concedes was among the reasons the six-fold model won out in the west.
 
 A lekhau trained that way would be understood in Au'Khelathu as _defective rather than specialized_.
@@ -174,7 +174,7 @@ kept in temple libraries open only to the initiated—so the act of magic is one
 address_: the true name, in the exact form, spoken or set down.
 
 Correctness is not a matter of care but of doctrine. A properly executed tomb painting does not depict
-the afterlife; it _is_ the afterlife, made real through correct form. This is why Khelathi art is
+the afterlife; it _is_ the afterlife, made real through correct form. Khelathi art is therefore
 conservative to a degree foreigners mistake for lack of skill—innovation in form is not undervalued
 but actively dangerous, and perfection of the established form is the whole of the discipline.
 

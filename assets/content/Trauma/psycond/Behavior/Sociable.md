@@ -18,7 +18,7 @@ At its best, sociability manifests as genuine warmth and interest in others. A s
 
 ### Impulse
 
-When sociability turns compulsive, a person can no longer bear solitude. They will seek out company even when it is poorly timed or unwelcome—interrupting work, lingering after conversation has grown stale, or following acquaintances about town. They begin to need constant validation through interaction, becoming restless and anxious when alone. They may talk excessively, dominating conversations, or offer unsolicited advice and opinions. Others begin to edge away, sensing something needy beneath the chattiness.
+When sociability turns compulsive, a person can no longer bear solitude. They will seek out company even when it is poorly timed or unwelcome—interrupting work, lingering after conversation has grown stale, or following acquaintances about town. They begin to need the reassurance of company at every hour, becoming restless and anxious when alone. They may talk excessively, dominating conversations, or offer unsolicited advice and opinions. Others begin to edge away, sensing something needy beneath the chattiness.
 
 **Example:** A cloth merchant's wife who has taken to visiting neighbors at all hours, sitting uninvited at their hearths, and discussing their private matters with other housewives at the market. Her energy exhausts those around her; she seems unable to read when she is no longer wanted, and her absence from a gathering wounds her deeply.
 
