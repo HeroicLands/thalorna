@@ -86,7 +86,23 @@ The houses of a clan hold crafts within its own, and each clan later held one of
 [[lore-khazarturn|The Fall of Khazartúrn]]. Clan and house names are patrilineal, the genealogies are kept as
 carefully as the craft-records, and every line on Thalorna traces to one of the seven.
 
+The clans took to the mountains and began cutting holds. A hold grows nothing and will not be supplied by strangers, and the humans the Khazari found were hunter-gatherers who could provision nobody; [[lore-firstfarmr|the Making of the First Farmers]] followed from that.
+
 For a long span afterward the two Elder Races lived and worked together, under what fragmentary
 tradition calls [[lore-oldcompact|the Old Compact]]: the Senali crafting in forest and starlight, the Khazari in stone and
 flame, and between them wonders neither could have made alone. Neither people will say when it began,
 and one of them will not say anything at all.
+
+## See Also {#see-also}
+
+[[lore-flkkhazar|Khazár Folk]]
+: the people who came
+
+[[lore-firstfarmr|The Making of the First Farmers]]
+: how the first holds were fed
+
+[[lore-oldcompact|The Old Compact]]
+: the accord with the Senali that followed
+
+[[lore-khazturnrsd|The Raising of Khazartúrn]]
+: the city the seven clans built together

@@ -18,7 +18,7 @@ data:
 
 ## One Summit, Two Callings
 
-The summit serves the Storm-Speakers' weather-craft training and the receptive examination held during thunderstorms. The god's Hofgudi keeps the hov's rites and sea-blessings beside the order, whose craft answers to different vows. The hov and the mother-hall share the height and keep separate promises.
+The summit serves the Storm-Speakers' weather-craft training and the receptive examination held during thunderstorms. The god's Hofgudi keeps the hov's rites and sea-blessings beside the order, whose craft answers to different vows.
 
 In the saga of [[being-skrldmylstrmbrn|Skrilmil Stormborn]], the mountain is where Thrunvald is said to have struck the earth with [[lore-thrunhamarr|Thrúnhamarr]]. The hero leads his people up it through winter storms, and the storms cease after his appeal at the summit.
 

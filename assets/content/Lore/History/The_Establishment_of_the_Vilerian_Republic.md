@@ -50,7 +50,7 @@ them. The Republic's answer was the [Dragon Riders]{.name data-type="affiliation
 broke the great mages where the legions had failed. What the Republic gave the dragons for that arm is in no account
 of the war (see [[lore-thebargain|the Bargain]]). In the year the last city fell, the
 Senate took the arcane college out of the Helionite [[affiliation-panepistmm|Epistémion]] and put it under a magistracy,
-the [Kandral]{.name data-type="affiliation/governmental"}, which held the Republic's arcanists on a register.
+[[affiliation-kandral|the Arcane Magistracy]] (the Kandral), which held the Republic's arcanists on a register.
 
 The Republic's last century was its least orderly. In 75 BF an unchanneled release at
 [[lore-recensio|the Therona of Alessa]] killed most of the Republic's senior arcanists, and in 73 BF the survivors
@@ -59,7 +59,21 @@ the dragons' standing lease was not renewed (see [[lore-ridersdisb|the Lease Ref
 [[place-arvel|Arvel]] was sealed. Civil wars, factional violence and the concentration of power in the
 hands of successful commanders carried the Senate toward its end.
 
-It matters to the rest of the world for two reasons that have nothing to do with the Senate. Its
+Beyond Viléria the Republic left two things that last. Its
 conquest of Helionis produced the institution that holds the monopoly on arcane
-practice across half a continent; and the year its Republic ended, [[lore-thefounding|the Founding]], is Year 1 of
+practice across half a continent; and the year the Republic ended, [[lore-thefounding|the Founding]], is Year 1 of
 the calendar most of the western part of [[place-ankrscntnnt|Ankaris Continent]] still counts by.
+
+## See Also {#see-also}
+
+[[affiliation-vylarinmpr|Vilérian Empire]]
+: the state the Republic became
+
+[[lore-helionscnq|The Conquest of Helionis]]
+: the war that shaped everything after it
+
+[[lore-thebargain|The Bargain]]
+: what the Republic gave the dragons
+
+[[place-vylarianse|Vilérian Sea]]
+: the sea the Republic came to dominate

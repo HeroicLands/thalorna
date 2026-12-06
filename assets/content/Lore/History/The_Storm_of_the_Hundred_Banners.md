@@ -41,7 +41,7 @@ data:
             knowledge: named
           - place: place-khzryndsrtrgn
             how: >-
-              the southwestern oasis-cities are largely spared, because the storm-orqun respects the Kingdom's diplomatic missions
+              the southwestern oasis-cities are largely spared, because the storm-orghun respects the Kingdom's diplomatic missions
             knowledge: named
           - place: place-wemaq
             how: >-

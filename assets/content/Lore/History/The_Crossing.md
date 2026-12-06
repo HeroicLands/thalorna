@@ -66,7 +66,7 @@ by both peoples together. Eilwìth was the one country in the world where Senali
 lived on the same ground, and therefore the only ground on which neither would be trusted to hold it
 alone.
 
-A convoy of **six ships** sailed from [[place-elavendre|Élavendre]] carrying it. It never arrived.
+A convoy of **six ships** sailed from [[place-elavendre|Élavendre]] carrying it in 1919 BF. It never arrived.
 
 There was no storm of any note. No wreckage came ashore, then or since—no spar, no cargo, no body,
 on any coast, in any year. Six hulls and every soul aboard them went off the water between Élavendre
@@ -74,8 +74,19 @@ and Eilwìth and left nothing whatever behind. The passage is not a long one, an
 before.
 
 The crews and the escort were above reproach, chosen for exactly that by people who understood
-precisely what they were entrusting and to whom: it forecloses the comfortable explanation without offering another. Both
+precisely what they were entrusting and to whom. Their choosing rules out the comfortable explanation and offers no other. Both
 peoples have been looking ever since, and the [[lore-flkkhazar|Khazari]] doctrine that follows from
 the search failing—that [[lore-grukarfolk|Grukar]] are ammunition, and are to be killed wherever
 they are found—is the one consequence of this crossing that anybody outside the Elder Races ever
 meets.
+
+## See Also {#see-also}
+
+[[miscgear-secondvoice|The Second Voice]]
+: the relic the convoy carried
+
+[[lore-fallkhazturn|The Fall of Khazartúrn]]
+: what the relic did, and the breach the trust answered
+
+[[place-eilwith|Eilwìth]]
+: the island the convoy never reached

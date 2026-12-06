@@ -64,7 +64,7 @@ which tower and when.
 ## Seen From Within
 
 Every one of the seven was built to be **indistinguishable, from outside, from a natural feature of the
-valley**—and it is worth being careful about why, because outsiders almost always get it wrong.
+valley**. Outsiders almost always read that as concealment.
 
 It was not concealment. The Khazari were not hiding Khazartúrn from anyone; there was nobody to hide it
 from in 5123 BF, and they have never behaved as though they thought there was.
@@ -77,23 +77,21 @@ not a surface for display. It is the mountain, and it should look like the mount
 
 Everything they have to say is said **inside**.
 
-Which is the same principle as the halls, stated twice. A people who finish the outside of their
+The halls follow the same principle. A people who finish the outside of their
 greatest work so that it cannot be told from a cliff, and then spend twenty-seven centuries raising vaults
 hundreds of feet high and painting the ceilings as open sky, are not being secretive and are not being
 modest. They are being consistent: **the wonder is for those within it**, and there is no version of a
 Khazari building where the point of it is visible from the valley floor.
 
-Humans, who build to be seen, read this as hiding and cannot easily be talked out of it.
-
-The relevant consequence for the present day is real all the same, whatever the intention behind it. When
+The aesthetic has one consequence for the present day. When
 the Khazari sealed the city they dressed the granite to the rock and left no seam—and they were not
 inventing that technique for the occasion. **They were doing what they had done from the first spur they finished.**
 The valley today looks exactly as it has always looked.
 
 Seven stone spires and a cliff. Somebody has probably camped there.
 
-It was, while it lived, **the greatest structure ever built on Thalorna**—and what the songs describe
-is not a warren, which is the thing everyone who hears them finds hardest to picture.
+It was, while it lived, **the greatest structure ever built on Thalorna**, and what the songs describe
+is not a warren.
 
 The whole design was an argument against being underground. Every choice in it—the heights, the light,
 the water, the painted vaults—was made to produce the feeling of standing **outside**, in the open air,
@@ -198,8 +196,7 @@ smiths in their shops, the archivists among the records, the households in their
 by one, by name, over a period the account states plainly and which is not comfortable reading.
 
 Then they **cleaned the city**. Every gallery, every stair, every hall, restored so far as it could be
-to the condition it had been kept in. This is the detail outsiders find hardest to understand and which
-requires no explanation at all to a Khazár: it was the finest thing they had ever made, and it was not
+to the condition it had been kept in. To a Khazár the reason needs no explaining: it was the finest thing they had ever made, and it was not
 going to be left in disorder.
 
 And then they **sealed it, for all generations**.

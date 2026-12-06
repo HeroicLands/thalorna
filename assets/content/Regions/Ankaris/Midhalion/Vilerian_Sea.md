@@ -91,6 +91,10 @@ No single faith governs the sea:
 
 Sailors are practical polytheists. They honor whichever god of the sea seems likeliest to be paying attention to the water they are on.
 
+## History {#history}
+
+The sea's recorded history is Vilérian. Around 650 BF the patrician Republic of Viléria began its growth from a city-state on one bay into the dominant power of the sea ([[lore-vylarirpbl|the Establishment of the Vilérian Republic]]), and the Empire that followed it held these waters for centuries. In the Empire's decline [[affiliation-cnfdrtntrzlnstts|Taruzel]] won its independence, and the Taruzelian fleet, ascendant since that war, holds the eastern sea.
+
 ## Hooks {#hooks}
 
 - **The toll.** A Delalara shipping house wants a party aboard its next eastbound hull to learn what [[being-dlzrtndn|Delzuru Tanaduni]]'s toll would cost before the Grand Council votes it.

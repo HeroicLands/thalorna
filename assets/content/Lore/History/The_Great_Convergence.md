@@ -45,8 +45,8 @@ data:
         - the Common year is a conversion of the Celestial Order's own count and is stated in no note
 ---
 
-The Celestial Calendar, the reckoning set out in [[lore-clndrstrlgy|Calendar and Astrology]], begins at **The Great Convergence**, which the
-[[lore-celestlrdr|Celestial Order]] reckons exactly. The figure is exact because the zero of a calendar
+The Celestial Calendar, the reckoning set out in [[lore-clndrstrlgy|Calendar and Astrology]], begins at **The Great Convergence** (Dau Rong Hou), which the
+[[lore-celestlrdr|Celestial Order]] reckons exactly. The Order teaches that it is the moment every celestial body, elemental force and spiritual energy came into its first perfect alignment after the Great Sorting, and the moment the first mortal was appointed to administer the mortal plane under the Mandate of Heaven. The figure is exact because the zero of a calendar
 is exact, and inside the empire it is not offered as tradition or as a way of speaking: it is the date
 every bureau files against, the date a [[lore-tanchei|Tanchei]] computes a Generation from, and the date a household
 names when it burns the year's spirit money.
@@ -59,7 +59,7 @@ together.
 
 The Tanchei account for the interval as a matter of jurisdiction rather than of
 history: the mortal [Bureau of Records]{.name data-type="affiliation/governmental"} was not staffed at the Convergence, and the filings of the
-earliest dynasties went upward into the celestial archive. That doctrine does precisely the work the
-empire needs done, and the scholars positioned to notice as much leave it where it lies.
+earliest dynasties went upward into the celestial archive. That doctrine closes exactly the gap the
+empire needs closed, and the scholars placed to question it do not.
 
-This record fixes the year the Celestial Order states and asserts nothing about what happened in it.
+Outside the Order's teaching, nothing is known of what happened in that year.

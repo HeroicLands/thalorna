@@ -10,7 +10,7 @@ data:
   lore: [flkkhazar]
   parents: [ankrscntnnt]
   population: {actual: 0}
-  packFolder: vedyara
+  packFolder: ankaris
   notes: "The sealed city of the Khazari, intact and the tomb of the thirty thousand who died in it."
 ---
 

@@ -41,12 +41,12 @@ data:
       unresolved: []
 ---
 
-[[affiliation-jenchaiempr|Jenchai]] is a mountainous island kingdom east of [[affiliation-tantsouempr|Tantsou]], off its south-eastern coast, separated from the mainland by a treacherous strait. It was once a
-province. It broke away in a bloody war, and has since developed a fiercely independent
+[[affiliation-jenchaiempr|Jenchai]] is a mountainous island kingdom east of [[affiliation-tantsouempr|Tantsou]], off its south-eastern coast, separated from the mainland by the treacherous water of [[place-easternstrt|the Eastern Strait]]. It was once a
+province. Around 280 BF it broke away in a bloody war of secession led by the imperial governor, from whom its emperors claim unbroken descent, and it has since developed a fiercely independent
 culture.
 
 The two sides have not agreed on a single word of it in a thousand years. The empire still refers to
-Jenchai by a dismissive name, has never formally recognized its sovereignty, and considers it a
+Jenchai by a dismissive name, _Chaiwong_ (Kingdom of Mountains and Seas), has never formally recognized its sovereignty, and considers it a
 renegade province; the practical reality is a sovereign kingdom that raids the imperial coast and has
 never been retaken.
 
@@ -56,4 +56,15 @@ Mountains—and they offer the unbroken imperial lineage as proof, where the mai
 interrupted by conquest and civil war. To the islanders this is evidence that they are heaven's chosen
 people and the mainland a fallen realm.
 
-The date is the empire's own count of the stalemate rather than a year either archive gives.
+The year is the empire's own count of the stalemate rather than a year either archive gives.
+
+## See Also {#see-also}
+
+[[place-easternstrt|The Eastern Strait]]
+: the water that keeps the stalemate
+
+[[affiliation-jenchaiempr|Jenchai Empire]]
+: the kingdom the secession made
+
+[[affiliation-tantsouempr|Empire of Tantsou]]
+: the empire it left

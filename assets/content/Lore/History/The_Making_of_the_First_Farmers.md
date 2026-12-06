@@ -60,13 +60,13 @@ Khazari have never been willing to accept. They arrived into a world whose human
 were hunter-gatherers, and hunter-gatherers cannot provision a hold.
 
 The Making of the First Farmers took place in the uplands around their first holds, where they taught the nearest peoples to farm: water-works,
-drainage, terracing, seed-storage, the granary—precisely the crafts the Khazari are best at, and
-precisely what turns thin mountain ground into a food supply.
+drainage, terracing, seed-storage, the granary—the crafts the Khazari are best at, and
+exactly what turns thin mountain ground into a food supply.
 
 Nothing about this was a gift and nothing about it was intended as an uplift. They were building a
 larder. They would have done the same for any creature that could be taught to hold a plow.
 
-What those people subsequently became was everything. The knowledge did not stay in the hills: it ran
+Every human agriculture on Thalorna descends from what those people were taught. The knowledge did not stay in the hills: it ran
 downhill and outward over centuries, into the great river valleys where soil and water made it
 explode. No human record reaches within two thousand years of the event, and the surviving trace of
 the arrangement is [[lore-vardain|the Vardain]], who still farm for a hold and still cannot say why
@@ -74,3 +74,14 @@ they were taught to.
 
 See [[lore-longnhrtnc|the Long Inheritance]] for the rest of what passed the same way, and for the
 argument about it that neither party will concede.
+
+## See Also {#see-also}
+
+[[lore-khazararrv|The Coming of the Khazari]]
+: the arrival that needed a larder
+
+[[lore-vardain|The Vardain]]
+: the people who still farm for a hold
+
+[[place-ankrscntnnt|Ankaris Continent]]
+: the river valleys the knowledge reached
