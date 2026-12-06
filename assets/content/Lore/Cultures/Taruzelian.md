@@ -36,6 +36,10 @@ data:
       definition: "The hall of a city's merchant princes in the centuries before the Vilérian conquest."
     - name: "compact-treaty"
       definition: "An agreement negotiated between the compact-houses of two cities, by which trade between them ran."
+    - name: "Qatilush"
+      definition: "The Keeping: the unwritten code the Shoals Brotherhood's founders swore on the sand of the Shoals, held by heart by the Reader of the Keeping and read at the spring muster and at every swearing; built from qatil- (to keep faith) and -ush (the thing that the act leaves behind)."
+    - name: "Qaturum"
+      definition: "The Hull-Gripper, a made thing of the Taruzelian channels that takes hold of a vessel from below in calm, shallow water, holds her where she lies and strips her of her metal; built from qatur- (to stop) and -um (the one who does it): the one that stops."
   appearanceProfile:
     frame: {light: 2, medium: 7, heavy: 2}
     eye_color: {brown: 4, dark_brown: 3, hazel: 3, green: 1, amber: 1}
