@@ -274,13 +274,13 @@ The steppe tribes hunt onagers for the meat and the hide and do not tame them. A
 
 ## Combat Strategy
 
-An onager's overwhelming preference is to run. It detects threats at extreme range and simply leaves, accelerating to speeds that outpace any pursuing horse over the first mile. However, an onager that is cornered, wounded, or defending a foal transforms from a flight animal into one of the most aggressive equines in existence. A cornered onager attacks without warning or hesitation, charging directly at the threat and delivering a rapid combination of bites, rearing strikes, and kicks that is far more violent than anything a wild horse produces. Onagers bite with real malice — they target faces, arms, and hands with snapping lunges and will hold and shake, behavior rarely seen in horses. Their kicks are delivered with precision, often spinning to present the hindquarters and then lashing out with both hind feet simultaneously. An onager that has been roped or restrained fights with an intensity that frequently injures handlers and has historically resulted in the death of the animal rather than its capture — they will throw themselves against restraints until bones break rather than submit.
+An onager runs. It sees a threat at extreme range and leaves, accelerating to speeds that outpace any pursuing horse over the first mile. An onager that is cornered, wounded, or defending a foal turns and fights, more fiercely than any other equine. A cornered onager attacks without warning or hesitation, charging directly at the threat and delivering a rapid combination of bites, rearing strikes, and kicks that is far more violent than anything a wild horse produces. Onagers bite with real malice — they target faces, arms, and hands with snapping lunges and will hold and shake, behavior rarely seen in horses. Their kicks are delivered with precision, often spinning to present the hindquarters and then lashing out with both hind feet simultaneously. An onager that has been roped or restrained fights so hard that it often injures its handlers and more often kills itself than ends up captive: it throws itself against the ropes until bones break rather than submit.
 
 ## Attack Methods
 
 ### Savage Bite
 
-Far more aggressive than a horse bite. The onager lunges with jaws open, seizes the target — arm, hand, face, throat — and shakes violently, tearing flesh and crushing tissue. The incisors are heavy and the jaw muscles are proportionally more powerful than a horse's, reflecting a lifetime of fighting that domestic equines never experience. An onager will bite repeatedly and with apparent intent to cause maximum damage, targeting the same wound multiple times.
+Far more aggressive than a horse bite. The onager lunges with jaws open, seizes the target — arm, hand, face, throat — and shakes violently, tearing flesh and crushing tissue. The incisors are heavy and the jaw muscles are proportionally more powerful than a horse's; a wild ass fights all its life, as a tame horse never does. An onager will bite repeatedly and with apparent intent to cause maximum damage, targeting the same wound multiple times.
 
 ### Double Kick
 
@@ -294,19 +294,19 @@ A cornered onager will charge directly at a threat, rearing at the last moment t
 
 ### Desert Speed
 
-The onager is the fastest equine on the arid steppe. Over short distances — the first half-mile of a pursuit — an onager can outrun any horse, reaching speeds that are simply inaccessible to heavier domestic breeds. Even over longer distances, an onager's speed drops only marginally, and it can sustain a pace that exhausts pursuing horses within a few miles. This speed, combined with the onager's ability to navigate rough terrain at full gallop without faltering, makes mounted pursuit a difficult proposition.
+The onager is the fastest equine on the arid steppe. Over short distances — the first half-mile of a pursuit — an onager can outrun any horse, at a speed no heavier domestic breed can reach. Even over longer distances, an onager's speed drops only marginally, and it can sustain a pace that exhausts pursuing horses within a few miles. It holds that pace over rough ground at full gallop without faltering, so mounted pursuit is hard going.
 
 ### Untameable Spirit
 
-The onager's famed willfulness is not merely stubbornness — it is an active, aggressive refusal to submit that has no parallel among equines. Historical attempts to domesticate onagers have universally failed. Captured animals injure handlers, refuse training, attack other livestock, and will starve themselves or fight restraints to the point of self-destruction rather than cooperate. This is not fear-based panic but something closer to rage — an onager that has been restrained becomes dangerous to everyone around it. The few steppe stories of warriors who managed to ride onagers describe animals that cooperated only on their own terms and that could never be fully trusted.
+The onager's famed willfulness is an active, aggressive refusal to submit, unmatched among equines. No attempt to domesticate onagers has succeeded. Captured animals injure handlers, refuse training, attack other livestock, and will starve themselves or fight restraints to the point of self-destruction rather than cooperate. What drives it looks more like rage than fear, and an onager that has been restrained is dangerous to everyone around it. The few steppe stories of warriors who managed to ride onagers describe animals that cooperated only on their own terms and that could never be fully trusted.
 
 ### Extreme Endurance
 
-Like the donkey to which it is related, the onager possesses extraordinary metabolic efficiency. It requires less water and food than a horse of comparable size, tolerates heat that would prostrate heavier equines, and can sustain activity through conditions — sandstorms, extreme cold, prolonged drought — that would leave domestic animals debilitated. An onager band can range across territories that no mounted pursuer can follow without supply lines.
+Like the donkey to which it is related, the onager lives on very little. It requires less water and food than a horse of comparable size, tolerates heat that would prostrate heavier equines, and can sustain activity through conditions — sandstorms, extreme cold, prolonged drought — that would leave domestic animals debilitated. An onager band can range across country that no mounted pursuer can follow without carrying water and fodder.
 
 ### Territorial Aggression
 
-Onager stallions are territorial in a way that wild horse stallions are not — they defend specific patches of ground rather than herds, and they respond to intrusion with immediate, escalating aggression. A stallion that perceives a horse-mounted rider as a territorial challenge may charge directly rather than flee, creating dangerous situations for travelers who unknowingly cross territorial boundaries near water sources or grazing grounds.
+Onager stallions are territorial in a way that wild horse stallions are not — they defend specific patches of ground rather than herds, and they respond to intrusion with immediate, escalating aggression. A stallion that perceives a horse-mounted rider as a territorial challenge may charge directly rather than flee; the danger falls on travelers who cross its ground near a water-hole or good grazing without knowing it is held.
 
 ## Attributes
 

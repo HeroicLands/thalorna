@@ -36,4 +36,4 @@ Dorlen Kirsal is a 34-year-old man who stands 5'9" tall and is of light build. H
 
 # Dossier {#dossier}
 
-Dorlen Kirsal runs untaxed cargo along the [[place-lisere|Lísere]] shore on dark nights, landing it in coves the sheriff's clerk does not visit. He is wary of strangers, armed with a knife and a boathook, and runs rather than fights unless he is cornered. He serves as a stock smuggler wherever a shore needs one.
+Dorlen Kirsal runs untaxed cargo along the [[place-lisere|Lísere]] shore on dark nights, landing it in coves the sheriff's clerk does not visit. He is wary of strangers, armed with a knife and a boathook, and runs rather than fights unless he is cornered. He is a stock smuggler, ready for any shore that needs one.

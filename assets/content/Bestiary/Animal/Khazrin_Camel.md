@@ -274,7 +274,7 @@ The Khazrin tribes sell the camel road by the mile, and it is crossed by camel s
 
 ## Combat Strategy
 
-A Khazrin camel is generally passive and prefers flight to fight. Only when cornered, protecting offspring, or defending a herd does it become aggressive. When it does attack, it does so with the force of an animal many times larger than it: the full weight of its body and the power of legs built to traverse mountains. An aggressor should expect powerful kicks aimed at the legs and torso, and bites delivered with surprising force. Multiple Khazrin camels acting together are a serious threat—they may surround a mounted rider and work to unseat or injure the horse as well as the human. In mountainous terrain, a frightened herd can trigger rockslides or avalanches, making the camel itself incidental to the real danger.
+A Khazrin camel is generally passive and prefers flight to fight. Only when cornered, protecting offspring, or defending a herd does it become aggressive. When it does attack, it puts the full weight of its body and the power of legs built for mountain passes behind every blow. An aggressor should expect powerful kicks aimed at the legs and torso, and bites delivered with surprising force. Multiple Khazrin camels acting together are a serious threat—they may surround a mounted rider and work to unseat or injure the horse as well as the human. In mountainous terrain, a frightened herd can start rockslides or avalanches, and then the falling rock and snow are the greater danger.
 
 ## Attack Methods
 
@@ -284,25 +284,25 @@ With a warning bellow and a slight rear, the camel drives both hind legs backwar
 
 ### Neck and Shoulder Slam
 
-The Khazrin swings its long neck with surprising force, using its considerable mass to batter an opponent against its shoulder or slam them directly with the meaty part of its neck. This attack is less precise than a bite but effective against multiple foes in close quarters.
+The camel swings its long neck with surprising force, using its considerable mass to batter an opponent against its shoulder or slam them directly with the meaty part of its neck. This attack is less precise than a bite but effective against multiple foes in close quarters.
 
 ### Bite
 
-When pressed into close combat, a Khazrin will bite with considerable force. Its teeth are blunt enough to crush bone, and its jaw leverage allows it to hang onto an opponent and shake violently.
+When pressed into close combat, the camel bites hard. Its teeth are blunt enough to crush bone, and its jaw leverage allows it to hang onto an opponent and shake violently.
 
 ## Special Abilities
 
 ### Cold Resistance and Endurance
 
-A Khazrin camel's thick double coat and efficient metabolism allow it to thrive in frozen environments where other beasts quickly succumb to cold. It requires far less water and food than animals of comparable size, storing energy in its humps with great efficiency. This makes it an invaluable desert or mountain animal, capable of surviving weeks with minimal sustenance.
+A Khazrin camel's thick double coat keeps it working in frozen country where other beasts quickly die of cold. It needs far less water and food than animals of comparable size and lives off the fat stored in its humps. It can go for weeks on very little, which is why caravans take it into deserts and over mountains.
 
 ### Keen Senses and Navigation
 
-Despite appearing placid, Khazrin camels possess excellent hearing and a keen sense of smell. They can navigate by scent and sound alone, finding water sources from miles away and detecting threats long before they become visible. In desert or mountain environments, a herd of these creatures is often more reliable than a human scout.
+Despite appearing placid, Khazrin camels possess excellent hearing and a keen sense of smell. They can find their way by scent and sound alone, finding water sources from miles away and detecting threats long before they become visible. In desert or mountain environments, a herd of these creatures is often more reliable than a human scout.
 
 ### Thick Hide
 
-Generations of natural selection for harsh environments have resulted in thick, tough skin overlaid with protective fur. Slashing weapons are notably less effective than piercing attacks, and the animal's sheer bulk gives it significant resilience to blunt trauma.
+The skin is thick and tough, under a heavy coat of fur. Slashing weapons are notably less effective than piercing attacks, and the animal's sheer bulk gives it significant resilience to blunt trauma.
 
 ## Attributes
 
