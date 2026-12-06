@@ -397,13 +397,13 @@ sohl:
 
 # Appearance {#appearance}
 
-Khankhor Gharithos is a 38-year-old man who stands 6'3" tall and is broad and solidly built. He has a square face with sharp cheekbones, a wide forehead, and a square jaw that leads to a strong chin. His bright gray eyes sit beneath prominent brows, lending him a lively gaze. An aquiline nose and firm lips complete his features. He has fair skin with a bronzed complexion. His black hair is falling in loose waves.
+Khankhor Gharithos is a 37-year-old man who stands 6'3" tall and is broad and solidly built. He has a square face with sharp cheekbones, a wide forehead, and a square jaw that leads to a strong chin. His bright gray eyes sit beneath prominent brows, lending him a lively gaze. An aquiline nose and firm lips complete his features. He has fair skin with a bronzed complexion. His black hair is falling in loose waves.
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Khankhor Gharithos came into the world of the ostler through a combination of circumstance and aptitude.
+Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Khankhor Gharithos keeps the stable of a caravan inn and trains its younger ostlers.
 
-Khankhor is a seasoned ostler who has managed stables for many years. With a wealth of knowledge about different horse breeds and their care requirements, he is often called upon for his expertise. Khankhor takes pride in maintaining a well-organized stable and often trains younger ostlers in proper care techniques. His strong presence and experience make him a respected figure in the community.
+Khankhor has managed stables for many years. He knows the horse breeds and what each needs, and innkeepers and merchants send for him when a horse is sick or lame. He takes pride in a well-ordered stable and teaches the younger ostlers to care for horses his way.
 
 ## Psyche
 
@@ -413,7 +413,7 @@ Can be overly critical, struggles with modern techniques.
 
 ### Motivation
 
-Khankhor is driven by the desire to master his craft and secure a stable future. The uncertainties of life in ostler work keep him vigilant and adaptable.
+Khankhor sends no horse out of his stable until it is sound, whatever the caravan master's hurry, and he keeps every stall in the order he was taught. He teaches the younger ostlers the same way, and corrects them when they try anything newer.
 
 ### Strengths
 
@@ -423,13 +423,11 @@ Highly knowledgeable about horses, strong leadership skills, good organizer.
 
 Khankhor is affiliated with none; he works independently for the inn.
 
-As a Helionite ostler, Khankhor occupies a recognized social niche within Helionis society.
-
 ## Companions
 
 ### Patrons
 
-Khankhor's primary patrons are local innkeepers and merchants needing horse care services. This relationship provides both opportunity and obligation.
+Khankhor's primary patrons are local innkeepers and merchants needing horse care services. The inn's keeper wants the stalls full and the caravans want their horses fit in days, and Khankhor's care for the horses sets him against both.
 
 ### Enemies
 

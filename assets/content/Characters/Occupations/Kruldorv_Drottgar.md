@@ -405,9 +405,9 @@ Kruldorv Drottgar is a 30-year-old man who stands 6'3" tall and is broad and sol
 
 # Dossier {#dossier}
 
-Born in the [[place-nordheim|Nordheim]] region to an enslaved family of [[lore-nordheimnclt|Nordheimn]] heritage, Kruldorv Drottgar came into the world of the farmer through a combination of circumstance and aptitude.
+Born in the [[place-nordheim|Nordheim]] region to an enslaved family of [[lore-nordheimnclt|Nordheimn]] heritage, Kruldorv Drottgar is a thrall, and the fields he works belong to his owners.
 
-Kruldorv was born into slavery on a frontier farm of [[place-nalthmark|Nalthmark]], where he has spent his entire life working in the fields and performing hard labor. Despite his harsh circumstances, he maintains a sense of resilience and holds onto the hope of freedom. Kruldorv is known for his physical strength and endurance, but his defiance has occasionally gotten him into trouble with his overseers.
+Kruldorv was born into slavery on a frontier farm of [[place-nalthmark|Nalthmark]], where he has spent his entire life working in the fields and performing hard labor. He has not given up the hope of freedom. Kruldorv is known for his physical strength and endurance, but his defiance has occasionally gotten him into trouble with his overseers.
 
 ## Psyche
 
@@ -417,7 +417,7 @@ Rebellious nature, struggles to accept authority.
 
 ### Motivation
 
-Kruldorv is driven by the desire to master his craft and secure a stable future. The uncertainties of life in farmer work keep him vigilant and adaptable.
+Kruldorv holds to the hope of freedom, and he struggles to bow to the overseers while he waits for it. Each refusal brings him trouble with them and puts that hope further off.
 
 ### Strengths
 
@@ -426,8 +426,6 @@ Physically strong, resilient, skilled in farm labor.
 ## Social
 
 Nordheim's law counts Kruldorv a thrall: he may not bear arms or be heard at the ting, and no clan or following takes him in. He keeps the faith of [[affiliation-frodvin|Frodvin]] as a thrall may, at the edge of the farm's rites.
-
-As a Nordheimn farmer, Kruldorv occupies a recognized social niche within Nordheim society.
 
 ## Companions
 

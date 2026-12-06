@@ -394,13 +394,13 @@ sohl:
 
 # Appearance {#appearance}
 
-Gharidos Murades is a 26-year-old man who stands 6'3" tall and is broad and solidly built. He has an oval face with angular cheekbones, a lined forehead, and a square jaw that leads to a square chin. His narrow hazel eyes sit beneath prominent brows, lending him a keen gaze. A prominent nose and firm lips complete his features. He has medium-toned skin with a bronzed complexion. His brown hair is falling in loose waves.
+Gharidos Murades is a 25-year-old man who stands 6'3" tall and is broad and solidly built. He has an oval face with angular cheekbones, a lined forehead, and a square jaw that leads to a square chin. His narrow hazel eyes sit beneath prominent brows, lending him a keen gaze. A prominent nose and firm lips complete his features. He has medium-toned skin with a bronzed complexion. His brown hair is falling in loose waves.
 
 # Dossier {#dossier}
 
-Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Gharidos Murades came into the world of the longshoreman through a combination of circumstance and aptitude.
+Born in the [[place-helionis|Helionis]] region to a freeman family of [[lore-helioniteclt|Helionite]] heritage, Gharidos Murades has worked the docks for a decade and is the man a crew puts under the heaviest load.
 
-Gharidos has spent the last decade working on the docks, where he has become a vital part of the shipping and cargo handling operations. Known for his strength and reliability, he often takes on the heaviest loads and is responsible for ensuring that cargo is loaded and unloaded safely and efficiently. Gharidos enjoys the camaraderie of his fellow workers and takes pride in the essential role he plays in trade.
+Captains and cargo merchants rely on him to load and unload their cargo without damage or delay. Gharidos enjoys the camaraderie of the other dockworkers and takes pride in what his work carries for the town's trade.
 
 ## Psyche
 
@@ -410,7 +410,7 @@ Can be overly stubborn, struggles with more technical aspects of shipping.
 
 ### Motivation
 
-Gharidos is driven by the desire to master his craft and secure a stable future. The uncertainties of life in longshoreman work keep him vigilant and adaptable.
+Gharidos takes the heaviest end of every lift, because his strength is what earned him his standing among the dockworkers. Handed a stowage plan, he loads by his own judgment rather than admit he cannot read its marks.
 
 ### Strengths
 
@@ -420,13 +420,11 @@ Physically strong, dependable, good at teamwork.
 
 Gharidos is affiliated with the local longshoremen's guild.
 
-As a Helionite longshoreman, Gharidos occupies a recognized social niche within Helionis society.
-
 ## Companions
 
 ### Patrons
 
-Gharidos's primary patrons are ship captains and cargo merchants. This relationship provides both opportunity and obligation.
+Gharidos's primary patrons are ship captains and cargo merchants. They compete for the same berth and the same crew, and each of them lays a cargo damaged in the lift at his feet.
 
 ### Enemies
 
