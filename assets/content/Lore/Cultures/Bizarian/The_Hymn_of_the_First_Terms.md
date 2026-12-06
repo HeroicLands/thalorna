@@ -698,5 +698,8 @@ koum herin statarin opit sfradin‼
 [[lore-selmorosdty|Sélmoros]]
 : the Silent Judge, who closes the account
 
+[[lore-terracemsrs|The Measures of the Terraces]]
+: the Helionite account of the same beginning, with eleven stones cast for measure
+
 [[lore-heladweighing|The Weighing at Krusteikhos]]
 : the two weights on the balance before the floor

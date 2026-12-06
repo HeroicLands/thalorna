@@ -877,6 +877,12 @@ zvazd hourd brouzd‼
 [[lore-hvarnrollnight|When the Roll Is Longer Than the Night]]
 : what the floor says at the close of the recitation in the longest nights
 
+[[lore-ropesayings|The Sayings at the Rope]]
+: the sayings that name the Knee, the Two Teeth and the Ear
+
+[[lore-droveralone|The Drover Who Went Over Alone]]
+: the Drover who walked the whole shelf alone, by the roll
+
 [[place-pssshrines|The Pass-Shrines]]
 : the summit wall at the end of the Long Lip, and the ushtakas' own count
 

@@ -181,3 +181,26 @@ Rhistne of the Cold Valley died old, in this house, sitting up, in the winter, o
 He is in the telling instead, which is a different thing, and the Klemverd hearth keeps him in it.
 
 That is told. Give me the other end of the rope. It is greased to here. Hands to the work.
+
+## See Also
+
+[[place-nurvhrn|Nurvharn]]
+: the long house whose beginning the telling gives
+
+[[place-jnanadvar|Jnanadvar]]
+: the scholars' door, whose upper shelf holds the Butter Stone
+
+[[lore-rollupshelf|The Roll of the Upper Shelf]]
+: the Butter Stone and the other places of the shelf, with the dead found at each
+
+[[lore-ropesayings|The Sayings at the Rope]]
+: the two sayings that come from this telling
+
+[[lore-hvarnrollnight|When the Roll Is Longer Than the Night]]
+: the answers on the end wall cut or the roof carried, and the oldest wall
+
+[[affiliation-hvarnguides|The Hvarn]]
+: the guide-people of the Eastern Reach and the council of the long house
+
+[[lore-hvarnclt|Hvarn]]
+: the hearth-telling, the closed months and the long house
