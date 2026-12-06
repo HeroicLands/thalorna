@@ -51,7 +51,7 @@ data:
   economy: [lore-tantsoucrncy]
   lore: [yozhuodty]
   parents: [tengwouronglei]
-  relations: {tengwouronglei: aligned, youweng: aligned}
+  relations: {tengwouronglei: nemesis, youweng: aligned}
   packFolder: youweng
 sohl: {system: {commonSkills: []}}
 ---
@@ -82,7 +82,7 @@ The [[affiliation-nuotsourui|Nwotsou Rwi]] maintains discreet contact attributed
 
 ## Outside the Ladder
 
-A person the Bureau of All Records has noticed has a file opened and the forgery known, and the cult is finished with them. Where an orthodox clerk fears being struck from the rolls, here the catastrophe is being entered on them.
+Once the Bureau of All Records notices a member, it opens a file on them and the forgery is known, and the cult is finished with them. Where an orthodox clerk fears being struck from the rolls, here the catastrophe is being entered on them.
 
 ## See Also
 

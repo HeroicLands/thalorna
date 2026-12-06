@@ -51,7 +51,7 @@ data:
   economy: [lore-tantsoucrncy]
   lore: [henzhuodty]
   parents: [tengwouronglei]
-  relations: {tengwouronglei: aligned, youweng: aligned}
+  relations: {tengwouronglei: nemesis, youweng: aligned}
   packFolder: demonlords
 sohl: {system: {commonSkills: []}}
 ---
@@ -70,7 +70,7 @@ Hwenzhwo is not prayed to in the conventional sense—the Lord of the Unclassifi
 
 ## Outside the Ladder
 
-A person [[affiliation-wantou|Wantou]]'s Bureau of All Records has noticed has a file opened and the forgery known, and the cult is finished with them. Where an orthodox clerk fears being struck from the rolls, here the catastrophe is being entered on them.
+Once [[affiliation-wantou|Wantou]]'s Bureau of All Records notices a member, it opens a file on them, and the cult is finished with them. Where an orthodox clerk fears being struck from the rolls, here the catastrophe is being entered on them.
 
 ## See Also
 

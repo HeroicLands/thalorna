@@ -87,7 +87,7 @@ The Tide is rougher and more violent than the other syndicates, and its authorit
 
 **Fencing stolen goods:** Stolen cargo needs buyers, and the Tide provides them. A network of shops, market stalls, and traveling merchants throughout Eilwìth and Vristwald moves stolen goods into legitimate commerce. The chandler who sells cheap rope, the tavern that always has imported wine at local prices and the farmer's wife who wears silk are the Tide's reach into everyday commerce.
 
-**Intelligence gathering:** The Tide's brothels and taverns are intelligence hubs. Madams and tavernkeepers track ship movements, cargo manifests, crew rosters, and the drinking habits of harbor officials. Sailors talk freely in bed and in their cups, and the Tide listens. The Tide plans its operations on this intelligence and also sells it, sometimes to the Velvet Hand, which infuriates the Tide's own leadership and pays too well to stop.
+**Intelligence gathering:** The Tide's brothels and taverns are intelligence hubs. Madams and tavernkeepers track ship movements, cargo manifests, crew rosters, and the drinking habits of harbor officials. Sailors talk freely in bed and in their cups, and the Tide listens. The Tide plans its operations on this intelligence and also sells it, sometimes to the Velvet Hand. The sales infuriate the Tide's own leadership and pay too well to stop.
 
 ## Organization
 

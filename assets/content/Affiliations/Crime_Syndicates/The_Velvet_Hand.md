@@ -91,7 +91,7 @@ Two rival accounts give its origin, and neither is established. The households o
 
 The Velvet Hand operates in isolated cells, each knowing only its immediate handler. A pleasure house madam in Orzara might manage six informants but knows nothing about operations in Provénzia. Handlers report to regional coordinators, who communicate through coded letters delivered via the Velvet Hand's own courier network—often traveling performers or itinerant scholars whose movements attract no suspicion.
 
-Leadership is deliberately opaque. The organization is rumored to be run by a council, possibly based in Helionis, but no one outside the highest levels knows for certain. The secrecy is deliberate: a member cannot betray what she does not know, and a rival cannot strike at a head it cannot find.
+Leadership is opaque. The organization is rumored to be run by a council, possibly based in Helionis, but no one outside the highest levels knows for certain. The secrecy is deliberate: a member cannot betray what she does not know, and a rival cannot strike at a head it cannot find.
 
 Legitimate fronts include pleasure houses, theaters, art dealerships, and a handful of prestigious servant placement agencies. The agencies matter most: when a noble family hires a new chambermaid or cook through a Hand-controlled agency, the organization gains a permanent listening post inside that household.
 
