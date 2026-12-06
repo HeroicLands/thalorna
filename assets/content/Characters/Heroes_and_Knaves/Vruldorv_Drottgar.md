@@ -455,7 +455,7 @@ In his early twenties, Vruldorv distinguished himself during the [Frontier Confl
 
 ### The Current Path
 
-Now thirty-four, Vruldorv stands a paid watch on the palisaded yard at [[place-nalthmark|Nalthmark]] and has stepped back from direct command, preferring the honest work of escort duties. He is respected among the paid watchmen, trusted by major trading houses, and regarded as unfailingly reliable. Yet a subtle weariness has settled into his bones—a sense that while he has excelled at protection, he has never discovered what he is meant to protect toward. The endless cycle of caravan runs, the repetition of routes and dangers, the transient nature of merchant relationships—these have begun to feel hollow, despite the steady income and solid reputation.
+Now thirty-three, Vruldorv stands a paid watch on the palisaded yard at [[place-nalthmark|Nalthmark]] and has stepped back from direct command, preferring the honest work of escort duties. He is respected among the paid watchmen, trusted by major trading houses, and regarded as unfailingly reliable. Yet a subtle weariness has settled into his bones—a sense that while he has excelled at protection, he has never discovered what he is meant to protect toward. The endless cycle of caravan runs, the repetition of routes and dangers, the transient nature of merchant relationships—these have begun to feel hollow, despite the steady income and solid reputation.
 
 ## Psyche
 

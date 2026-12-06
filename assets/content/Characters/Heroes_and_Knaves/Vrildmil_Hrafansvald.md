@@ -489,7 +489,7 @@ Quick Learning
 ### Weaknesses
 
 Inexperience
-: At twenty-nine, Vrildmil has significant combat experience but lacks the decades of perspective that true mastery requires. There are situations he has never encountered and pitfalls he cannot anticipate.
+: At twenty-eight, Vrildmil has significant combat experience but lacks the decades of perspective that true mastery requires. There are situations he has never encountered and pitfalls he cannot anticipate.
 
 Impulsiveness
 : His earnestness sometimes becomes recklessness. He occasionally rushes into dangerous situations without fully considering alternatives or waiting for support.

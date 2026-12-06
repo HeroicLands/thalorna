@@ -455,7 +455,7 @@ sohl:
 
 ![[snrvthnvtrdmr|Snurvthann Veturdomur]]{float=top-left}
 
-Snurvthann Veturdomur is a man shaped by nearly five decades of exposure to wind, weather, and the unforgiving demands of his craft. At 6'1" and forty-seven winters, he carries himself with the upright posture of one accustomed to working at dangerous heights, though his frame has begun to thicken slightly through the middle—evidence of a body aging while still demanding physical labor. His tanned skin is deeply weathered, creased by sun and wind into a topography of experience. His eyes, a warm hazel touched with flecks of green, hold the patient, observant gaze of someone who reads the sky as readily as others read text. Dark brown hair, showing significant silver, is bound in a traditional wrapped braid, a style common to [[affiliation-kingdomlgn|Malagna]]'s older craftspeople. His hands are perhaps his most telling feature—broad, calloused, with the careful strength of a man accustomed to working at terrible heights where a single careless movement means death. A faded scar traces along his left ribs, a souvenir from a fall that nearly killed him twenty years past.
+Snurvthann Veturdomur is a man shaped by nearly five decades of exposure to wind, weather, and the unforgiving demands of his craft. At 6'1" and forty-six winters, he carries himself with the upright posture of one accustomed to working at dangerous heights, though his frame has begun to thicken slightly through the middle—evidence of a body aging while still demanding physical labor. His tanned skin is deeply weathered, creased by sun and wind into a topography of experience. His eyes, a warm hazel touched with flecks of green, hold the patient, observant gaze of someone who reads the sky as readily as others read text. Dark brown hair, showing significant silver, is bound in a traditional wrapped braid, a style common to [[affiliation-kingdomlgn|Malagna]]'s older craftspeople. His hands are perhaps his most telling feature—broad, calloused, with the careful strength of a man accustomed to working at terrible heights where a single careless movement means death. A faded scar traces along his left ribs, a souvenir from a fall that nearly killed him twenty years past.
 
 # Dossier {#dossier}
 
@@ -497,7 +497,7 @@ Problem-Solving Under Constraint
 ### Weaknesses
 
 Physical Decline
-: At forty-seven, the cumulative damage from a lifetime of physical labor becomes apparent. Snurvthann experiences chronic pain in his joints, occasional dizziness at heights that never troubled him before, and lacks the boundless endurance of his younger years. His mortality is becoming difficult to ignore.
+: At forty-six, the cumulative damage from a lifetime of physical labor becomes apparent. Snurvthann experiences chronic pain in his joints, occasional dizziness at heights that never troubled him before, and lacks the boundless endurance of his younger years. His mortality is becoming difficult to ignore.
 
 Resistance to Innovation
 : While not rigid, Snurvthann approaches new materials or techniques conservatively. Newer materials and other kinds of roofing seem to him inferior to traditional reed, however well they perform. This conservatism may eventually make him irrelevant.

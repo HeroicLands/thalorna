@@ -467,7 +467,7 @@ Over the years, she has become the primary household servant, the one person who
 
 ### Present Circumstance
 
-Now twenty-seven years old and serving in a merchant's hall at [[place-malstead|Málstead]], Dvilgthira exists in the peculiar intersection of being valued and entirely disposable. Her master depends on her—more than he might recognize—but she remains slave, property that can be sold or traded at his whim. She has become highly skilled at managing the household, understanding financial matters, negotiating with merchants, and manipulating situations through subtle influence. Yet she remains bound by law and circumstance to absolute obedience. Recently, she has begun to wonder what freedom might look like, and the question itself terrifies her because to even ask it suggests rebellion.
+Now twenty-six years old and serving in a merchant's hall at [[place-malstead|Málstead]], Dvilgthira exists in the peculiar intersection of being valued and entirely disposable. Her master depends on her—more than he might recognize—but she remains slave, property that can be sold or traded at his whim. She has become highly skilled at managing the household, understanding financial matters, negotiating with merchants, and manipulating situations through subtle influence. Yet she remains bound by law and circumstance to absolute obedience. Recently, she has begun to wonder what freedom might look like, and the question itself terrifies her because to even ask it suggests rebellion.
 
 ## Psyche
 

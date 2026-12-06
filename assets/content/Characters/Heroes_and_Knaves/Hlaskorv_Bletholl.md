@@ -461,7 +461,7 @@ For the next thirty years, Hlaskorv has been regarded as the finest practitioner
 
 **The Twilight of Traditional Ways**
 
-Now at fifty-two winters, Hlaskorv finds himself increasingly out of step with his own profession. A new generation of woodcutters has emerged who put speed and volume before sustainability, who use newer, faster techniques that sacrifice the careful deliberation he believes essential. Younger merchants seek cheaper timber and care nothing for the philosophy of its sourcing. Hlaskorv remains committed to his ideals, but he recognizes that his way may die with him, and this knowledge weighs heavily on his spirit.
+Now at fifty-one winters, Hlaskorv finds himself increasingly out of step with his own profession. A new generation of woodcutters has emerged who put speed and volume before sustainability, who use newer, faster techniques that sacrifice the careful deliberation he believes essential. Younger merchants seek cheaper timber and care nothing for the philosophy of its sourcing. Hlaskorv remains committed to his ideals, but he recognizes that his way may die with him, and this knowledge weighs heavily on his spirit.
 
 ## Psyche
 
