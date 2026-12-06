@@ -42,7 +42,7 @@ The consequences are peculiar and mostly invisible to the rest of the world. Tra
 
 It is also, viewed from outside, a startling piece of arrogance. Every other human culture treats the Elder Races as older beings who withhold. Tantsou assigned them a rank in a system designed for humans and expects them to answer to it—and the cosmology that justifies the castes can categorize the Elder Races without being able to explain their magic at all, a gap the [[lore-tanchei|Tanchei]] are aware of and do not raise. The empire's own answer to what humanity owes the Elder Races is that the question is void: they hold rank, they are compensated, the ledger balances. Meanwhile it watches their enclaves closely for any sign of dissent.
 
-Whether this is the healthiest relationship any human polity has managed with the Elder Races, or the most complete failure to understand what they are, is a matter on which reasonable people differ, frequently at length, and never in Tantsou.
+Whether this is the healthiest relationship any human polity has managed with the Elder Races, or the most complete failure to understand what they are, is disputed everywhere except Tantsou.
 
 ## What it means to say aloud
 

@@ -51,7 +51,7 @@ data:
 # terran_analog: "A rain-fed North Africa in the west and the Sahel in the east (pastoral savanna with temple-city trading centers). Carries over: nomadic grazing clans and fixed temple-cities that depend on each other, metal-craft and entrepôt trade, arranged marriage as an alliance of grazing rights. Departs: a three-flame faith served from three temple-cities, with a pyramid and pilgrimage tradition."
 ---
 
-The Okhariks did not build their civilization out of canals, and they are quietly proud of it. Their neighbors upriver dug channels and made a world out of a flood; in western [[place-okharisrgn|Okharis]] the rain does that work unasked, and in the drier east the people put their wealth into herds instead. The village tribes of the wet west farm, fish, tend orchards and work timber from fixed seats. Eastward, toward the savanna at the border of the [[place-bethuargn|Bethua border]], most of the people are semi-nomadic pastoralists moving cattle, sheep, goats and small sturdy horses between seasonal grazings, on cycles so old they carry the weight of religious obligation.
+The Okhariks did not build their civilization out of canals, and they are quietly proud of it. Their neighbors upriver dug channels and made a world out of a flood; in western [[place-okharisrgn|Okharis]] the rain does that work unasked, and in the drier east the people put their wealth into herds instead. The village tribes of the wet west farm, fish, tend orchards and work timber from fixed seats. Eastward, toward the savanna at the border of [[place-bethuargn|Bethua]], most of the people are semi-nomadic pastoralists moving cattle, sheep, goats and small sturdy horses between seasonal grazings, on cycles so old they carry the weight of religious obligation.
 
 Between migrations a herding family works a small plot of sorghum, millet, pulses and tubers—enough to supplement the herds and never enough to replace them, which is exactly what everyone intends.
 
@@ -189,9 +189,9 @@ The household is the unit and the lineage its spine. Marriage is arranged betwee
 
 ## What the Cities Do Not Notice
 
-Every real culture has a blind spot its own thoughtful members argue about, and the Okhariks' is the distance between the cities and the clans. The cities rarely notice that the rural clans feel neglected, and the tribal leaders spend their authority mediating a grievance the cities rarely notice. Kaljekor's trade wealth feeds its ambitions while Vuthraka demands more for defense, while the tribal chieftains, who attend the moots, carry the grievances of the herds to both. Thoughtful Okhariks dispute whether the moot is where the clans are heard or where their complaints are absorbed.
+Every culture has a blind spot its own thoughtful members argue about, and the Okharik blind spot is the distance between the cities and the clans. Kaljekor's trade wealth feeds its ambitions while Vuthraka demands more for defense, while the tribal chieftains, who attend the moots, carry the grievances of the herds to both. Thoughtful Okhariks dispute whether the moot is where the clans are heard or where their complaints are absorbed.
 
-The sin is the treatment of the person who declines the Flame. The Okharik faith is professed, and what is professed can be professed otherwise, but the city-states do not allow it: the Vuthraka priesthood treats refusal of the Flame as touching the defense of Okharis, and the practical difference between heresy and treason has never been drawn with any care. The person who takes up a foreign god is not leaving the zohira, who were never a matter of profession, but the cities answer as if he had left the realm. It is done, and it is rarely done twice.
+The sin is the treatment of the person who declines the Flame. The Okharik faith is professed, and what is professed can be professed otherwise, but the city-states do not allow it. The person who takes up a foreign god is not leaving the zohira, who were never a matter of profession, but the cities answer as if he had left the realm. It is done, and it is rarely done twice.
 
 ## See Also {#see-also}
 
