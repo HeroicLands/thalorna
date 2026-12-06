@@ -185,7 +185,7 @@ The cosmology established in this document has several practical implications.
 
 **Spirit-agents are reserved for moments of weight.** A spirit-agent's appearance is a serious event. The GM should not deploy them casually. When a spirit-agent does appear, the encounter should feel weighty, consequential, and rare. Routine encounters with angels and demons cheapen the cosmology and erase the principle of divine restraint. The economy of spirit-agent appearances is itself part of how the world communicates its theology.
 
-**Demi-divine entities are historical figures more often than active ones.** Most demi-divine entities in Thalorna's world are figures of past ages, encountered through stories, ruins, surviving artifacts, and inherited consequences. An active demi-divine entity makes a campaign unusual, and the situation calls for responses to match.
+**Demi-divine entities are historical figures more often than active ones.** Most demi-divine entities in Thalorna's world are figures of past ages, encountered through stories, ruins, surviving artifacts, and inherited consequences. A campaign with an active demi-divine entity is rare, as is the entity itself, and the situation calls for unusual responses.
 
 **Cross-tradition divine politics is real.** The agents of different gods are aware of each other, sometimes at war with each other, sometimes in alliance, sometimes in negotiation. A campaign involving multiple religions can include a layer of divine politics in which the players' characters affect the engagements between agents of different gods. This layer is distinct from the human politics of the religions themselves; both can be active simultaneously.
 
