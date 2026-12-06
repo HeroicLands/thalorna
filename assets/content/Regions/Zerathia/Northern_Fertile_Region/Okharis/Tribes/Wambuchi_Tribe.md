@@ -84,7 +84,7 @@ The Wámbuchi Tribe owes fealty to [[affiliation-okharis|Okharis]]. Their seat i
 
 They grow barley and sorghum on the rain-fed plains, and the grain they owe in tribute is a fixed entry in the temple registers.
 
-The tribe follows Okharis customs of lineage, elders, and leadership by descent and consent. Its chieftain and elders attend the moots held in the temple-cities, and every Wámbuchi belongs to Okharis as well as to the tribe.
+A chieftain who holds by descent and consent leads the tribe with the lineage elders. The Keeper of the Threshing Floors measures each household's barley and sorghum, fills the clay granaries and answers to the Tribute-Warden for the fixed amount the temple registers record. The chieftain or an elder goes to the moots in the temple-cities, where matters affecting the tribes are decided, and every Wámbuchi holds standing in Okharis as well as in the tribe.
 
 ## History {#history}
 

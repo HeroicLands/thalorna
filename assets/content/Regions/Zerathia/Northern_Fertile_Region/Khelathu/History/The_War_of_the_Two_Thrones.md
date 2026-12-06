@@ -74,7 +74,7 @@ Iqeru is a temple town, and the war was fought between two armies that kept the 
 
 ## What It Left {#what-it-left}
 
-- The [[place-fieldiqeru|Field at Iqeru]]. An ordinary battlefield, farmed, with a basket of spearheads in the temple and a harvest-custom of setting the first sheaf at the field's edge.
+- **The field.** The [[place-fieldiqeru|Field at Iqeru]] is an ordinary battlefield, farmed, with a basket of spearheads in the temple and a harvest-custom of setting the first sheaf at the field's edge.
 - **A closed line.** The Lenen-Nezut house ceased to be Gar-Auu, was kept as Halzi'a, and has held the selat since.
 - **The feud.** Lenen-Nezut's pride has a grievance in it against the capital, and the capital's against the town.
 - **A precedent.** The upper river had crowned a Gar-Au and could do it again, and the priesthood and the court remember both.

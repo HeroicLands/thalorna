@@ -10,7 +10,7 @@ data: {banner: creaturebnr, packFolder: loretotems}
 
 ![[icon-liontotem|Lion]]{float=top-left size=medium}
 
-Dominant and strategic, lions are social big cats that work cooperatively within a pride to hunt and defend their territory with calculated precision.
+Dominant and social, lions are big cats that live in a pride, hunt as a team and defend their territory together.
 
 ## Human Personality
 
@@ -20,7 +20,7 @@ Physical
 : Strong, dominant presence; regal and authoritative appearance.
 
 Behavioral
-: Dominant, strategic in leadership and social engagements.
+: Dominant, plans ahead for the group, and takes the lead in company.
 
 Positive
 : Natural leader, cooperative, and strategic.

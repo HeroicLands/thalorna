@@ -59,7 +59,7 @@ Three reigns of the house were short or children's. The year of [Meqes III]{.nam
 - Meqes I (crowned 2580 ST, 470 AF), the founder.
 - Meqes VI (2639 ST, 529 AF; twenty-seven years), who ordered the Great Removal.
 - Meqes VII (2665 ST, 555 AF) and Meqes XI (2710 ST, 600 AF), under whom Gar'Nul and Gar'Melnu hold their charters.
-- **Meqes XVI** (2819 ST, 709 AF), the daughter of Meqes XV, who reigns now and has reached her twelfth year.
+- Meqes XVI (2819 ST, 709 AF), the daughter of Meqes XV, who reigns now and has reached her twelfth year.
 - Her nephew [[being-anlaghur|Anlaghur]] stands near enough the succession that the court asks the question seriously.
 
 The [[lore-garauu|king-list]] gives every reign of the house with its months.
