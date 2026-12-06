@@ -451,5 +451,9 @@ He has none of his own.
 ## Plot Hooks
 
 1. **The drawing loft.** The Master of the Naval Yards sends for Sharrush to change every lock in the yards' drawing loft, the day after a shipwright failed to come back through the gate, and wants it done before anyone asks why.
-2. **The window.** A ship model has vanished overnight from the window of an admirals' house, whose locks are Sharrush's work, and the house's steward wants to know how the window was opened. Sharrush can see how, and the one who did it is an apprentice's friend from the quarter.
+2. **The window.** A ship model has vanished overnight from the window of an admirals' house, whose locks are Sharrush's work, and the house's steward wants to know how the window was opened. Sharrush can see how.
 3. **The armory key.** A marine sergeant raised in the Veterans' Quarter asks Sharrush, quietly, whether he still has the pattern of the key to the yards' armories, and how long a copy would take.
+
+:::secret {title="What the Game Master knows"}
+The one who opened the admirals' window and took the ship model is a friend of one of Sharrush's apprentices, from the Veterans' Quarter.
+:::
