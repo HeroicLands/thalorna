@@ -127,3 +127,6 @@ Behind all of it stands the throne's standing. The [[lore-garauu|Gar-Au]] is 46 
 
 [[place-okharisrgn|Okharis Region]]
 : the irrigated and pastoral country beyond Bethua
+
+[[lore-khelathhist|The History of Au'Khelathu]]
+: the region's history, from the First Occasion

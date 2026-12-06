@@ -145,3 +145,6 @@ The rumored enclaves are two. [[place-benttrails|The Bent Trails]] is Solmeristo
 
 [[place-greenhuts|The Green Huts]] · [[place-brokenstair|The Broken Stair]]
 : the ring of living domes and the cliff stair in the spurs
+
+[[lore-rainforhist|The History of the Central Rainforests]]
+: the region's history
