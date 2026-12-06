@@ -3,7 +3,7 @@ shortcode: thrlvyrlngbnch
 name: {full: Thrulvira Longbench, en: [Longbench]}
 type: being
 subType: npc
-description: "A loremaster of the Skalds' Hall at Rilthheim who seats travelers on the long bench to hear a saga recited."
+description: "A loremaster and keeper of the archive of the Skalds' Hall at Rilthheim, who seats travelers on the long bench to hear a saga recited."
 tags: [nordlands]
 data:
   icon: icon-person
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [rilthheim]
-  affiliations: {}
+  affiliations: {skldshllfrlt: {rank: 2, office: Keeper of the Archive}}
   gender: female
   species: humanflk
   packFolder: nordlands
@@ -25,7 +25,7 @@ Thrulvira is a stately woman in her sixties with a deep voice, white-streaked br
 
 # Dossier {#dossier}
 
-Thrulvira Longbench is a loremaster of [[affiliation-skaldscrcl|the Skalds' Circle]] and of the [[affiliation-skldshllfrlt|Skalds' Hall]] at [[place-rilthheim|Rilthheim]]. She seats travelers who ask for a saga on the long bench, recites it herself and tells them the archive is read only by those the Hall has taken in.
+Thrulvira Longbench is a loremaster of [[affiliation-skaldscrcl|the Skalds' Circle]] and of the [[affiliation-skldshllfrlt|Skalds' Hall]] at [[place-rilthheim|Rilthheim]]. She seats travelers who ask for a saga on the long bench, recites it herself and tells them the archive is read only by those the Hall has taken in. As the Hall's keeper of the archive she holds the key to the vault, and the Hall counts her among its finest and lets her speak with its authority.
 
 She holds that a saga is heard before it is read. Her voice is the one visitors meet first, and her recitations set the standard the younger skalds of the Hall are measured by.
 
@@ -61,7 +61,7 @@ She is rigid about the archive. A visitor with a real need to read a saga that t
 
 ### Patrons
 
-- [[being-rlthrvrnskld|Rilthorv Runaskald]]: the skald the Hall counts among its finest, who speaks with the Hall's authority and who supports her keeping of the bench.
+- [[affiliation-skldshllfrlt|Skalds' Hall of Rilthheim]]: the Hall, which gave her the keeping of the bench and the key to the archive.
 
 ### Enemies
 

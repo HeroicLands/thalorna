@@ -26,8 +26,10 @@ data:
       - level: 2
         title: Member of the Hall
         description: >-
-          A skald or loremaster the Hall has taken in, who may read in its archives. A skald the Hall counts among its finest may also speak with its authority.
-    offices: {}
+          A skald or loremaster the Hall has taken in, who may read in its archives. A member the Hall counts among its finest may also speak with its authority.
+    offices:
+      Keeper of the Archive: >-
+        Held by [[being-thrlvyrlngbnch|Thrulvira Longbench]]. Holds the key to the archive vault, opens it to the Hall's own and for a dispute raised before the assembly, and speaks with the Hall's authority.
   seat: rilthheim
   population: {actual: null}
   territorial_population: {actual: 350}
@@ -45,9 +47,12 @@ The Skalds' Hall of Rilthheim is a prestigious gathering of northern skalds and 
 
 ## How It Governs {#how-it-governs}
 
-The Hall keeps archives of ancient sagas, and its members guard both the archives and the right to speak in the Hall's name. Every member may read in the archives, and only a skald the Hall counts among its finest may also speak with its authority.
+The Hall keeps archives of ancient sagas, and its members guard both the archives and the right to speak in the Hall's name. Every member may read in the archives, and only a member the Hall counts among its finest may also speak with its authority. The keeper of the archive, [[being-thrlvyrlngbnch|Thrulvira Longbench]], holds the key to the vault.
 
 ## See Also {#see-also}
 
 [[place-rilthheim|Rilthheim]]
 : the settlement of the Hall
+
+[[being-thrlvyrlngbnch|Thrulvira Longbench]]
+: the keeper of the archive
