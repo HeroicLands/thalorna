@@ -12,6 +12,7 @@ data:
   parents: [kahsiotargn]
   population: {actual: 1800}
   type: village
+  fortification: palisade
   market: local
   government: osetakona
   packFolder: osetakona

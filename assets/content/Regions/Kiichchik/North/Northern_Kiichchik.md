@@ -84,7 +84,7 @@ North of the Maple People and the grasslands lies the [[place-kawiskakrgn|Kawisk
 
 ## Current Situation {#present}
 
-Five nations bound by the [[affiliation-redstncmpct|Red Stone Compact]] hold most of the north, and the compact argues every summer whether a danger to one nation is a danger to all, and has never settled it. Three dangers press on it. Expeditions probing north across Ch'akul Tsa'kul reach the Turquoise People first and the One Fire after them. [[lore-nordheimnclt|Nordmen]] have come three times in twenty-one years across the eastern ocean, and the last landing on the Maple People's coast was a year ago. Kin of the Ice-Edge People are moving east along the arctic coasts and pushing older peoples south toward the Maple People's northern edge.
+The compact holds, and none of the three dangers has brought its nations to act as one. The Maple People ask the other four for help against the men from the water, and the One Fire and the Grass People answer them coolly. The Turquoise People remember that only the Grass People answered their pipe against the south three summers ago. On the plains the One Fire and the Grass People are trading raids, and in the deep snow a war party of the One Fire burned the Forks. In the far north the Spruce People's bands decide one by one whether to feed the hungry families coming south through the trees or drive them back onto the barrens.
 
 ## See Also {#see-also}
 
@@ -96,6 +96,7 @@ Five nations bound by the [[affiliation-redstncmpct|Red Stone Compact]] hold mos
 
 [[affiliation-shuqash|Shuqash]]
 : the Shell-Bead People, the towns of the western coast outside the compact
+
 [[affiliation-tikupilarit|Tikupilarit]]
 : the Ice-Edge People, the sea hunters of the far northwest outside the compact
 
@@ -115,19 +116,28 @@ Five nations bound by the [[affiliation-redstncmpct|Red Stone Compact]] hold mos
 : the heartland of the southern city-states
 
 [[place-shuqhalaqrgn|Bead Coast]]
+: the beaches and bead islands of the Shell-Bead People
 
 [[place-tikumanikrgn|Ice Coast]]
+: the hunting shore of the Ice-Edge People
 
 [[place-kelwanukrgn|Kelwanuk Region]]
+: the fjords and salmon rivers of the Cedar People
 
 [[place-taluqnapiqrgn|Lake Tundra]]
+: the lake delta of the Ice-Edge People's river villages
 
 [[place-tulishlumuqrgn|Oak Valleys]]
+: the acorn country behind the western coast
 
 [[place-osetakonargn|Osetakona Region]]
+: the lakes and maple forest of the Maple People
 
 [[place-tenlayargn|Tenlaya Region]]
+: the grassland of the Grass People
 
 [[place-teyumirgn|Teyumi Region]]
+: the mesas and canyons of the Turquoise People
 
 [[place-tokchiaskargn|Tokchi Aska Region]]
+: the river valley and shell coasts of the One Fire

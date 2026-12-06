@@ -99,7 +99,7 @@ The Grass People value most the herd, the open hand, courage, kin and the right 
 
 ## The Man Admired
 
-[[being-keshunwinte|Keshunwinte]] of the Cairn band is a hunter of the eastern grass, and the bands name him when they say what a man should be. He was born Kuntonwiwan, Stands in Thunder, and earned the name he carries now, Gives Robes, in his twentieth winter, when he came home from his first raid with four robes taken from a One Fire town and gave all four away before he reached his mother's lodge. He has counted seven coups since. He has been hunt chief of his band twice, and both times he laid the office down on the day the season ended, which the bands admire more than either drive.
+[[being-keshunwinte|Keshunwinte]] of the Cairn band is a hunter of the high western grass, and the bands name him when they say what a man should be. He was born Kuntonwiwan, Stands in Thunder, and earned the name he carries now, Gives Robes, in his twentieth winter, when he came home from his first raid with four robes taken from a One Fire town and gave all four away before he reached his mother's lodge. He has counted seven coups since. He has been hunt chief of his band twice, and both times he laid the office down on the day the season ended, which the bands admire more than either drive.
 
 The bands admire three things in him, and all three are the open hand. He gives first, and keeps nothing a widow lacks. He fights in front, and has never been seen to strike a man who was already down. He commands only while the work lasts. His cost is plain to everyone: he is the poorest man in his band. His wife has quilled three robes for him and seen two of them given away, and she says so, in public, at every giveaway he holds.
 

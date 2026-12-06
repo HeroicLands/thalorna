@@ -12,6 +12,7 @@ data:
   parents: [hokpargn]
   population: {actual: 6000}
   type: town
+  fortification: palisade
   market: regional
   government: tokchiaska
   packFolder: tokchiaska

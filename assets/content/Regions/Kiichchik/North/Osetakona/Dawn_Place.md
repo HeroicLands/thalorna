@@ -12,6 +12,7 @@ data:
   parents: [tsiorhenrgn]
   population: {actual: 900}
   type: village
+  fortification: palisade
   market: local
   government: osetakona
   packFolder: osetakona

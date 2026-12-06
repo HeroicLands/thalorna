@@ -149,11 +149,11 @@ Drought is the Turquoise People's great fear. A town's fields, its canals and th
 
 ## Current Situation {#present}
 
-Rain is the quarrel. The last three summers have been short of rain, and the rain chief of the Grandmother House has asked for a Dry Search at this autumn's canyon feast, the first such search since the Year of Shut Doors. Hungry families from the Cave Mesas are walking south to be fed at the Door House, and the canal towns quarrel over water turns. The rain dances cannot be danced without macaw feathers, and some elders say the people send their rain away in turquoise to buy the masks they call it with. A southern trader has wintered at the Canal House without going on to [[place-kwatuhosa|Kwatuhosa]], and the Keeper of the South Road has sent a runner to ask why. At the compact the towns' delegates demand every summer that a southern war party is everyone's danger. The Grass People smoked the towns' pipe and their warriors arrived after the war party had turned back, and the Maple People did not smoke, and the towns remember both answers. The other nations suspect the towns of standing too close to the south.
+The canyon feast this autumn decides whether the Grandmother House holds its Dry Search, and every town is choosing its side before it walks the roads. The Door House is already feeding hungry families from the Cave Mesas, the canal towns are quarreling over water turns, and the Keeper of the South Road wants to know why a southern trader has wintered at the Canal House instead of coming on to [[place-kwatuhosa|Kwatuhosa]]. At the Red Quarry the towns' delegates press their one demand every summer, and the other nations answer that the towns stand too close to the south.
 
 ## History {#history}
 
-The towns lived on the mesa tops beside their fields a generation ago, and now most live in the alcoves of the cliffs. The last Dry Search at the canyon feast was held in the Year of Shut Doors. Three years ago, when a war party was sighted at the desert's edge, the Turquoise People sent Pipe Bearers to every nation.
+The towns count themselves daughters of the Canyon of Houses, where Teyuwesa led the people north out of country that is desert now. Generations ago the Year of Shut Doors lasted nine years, until Hepuluma let down the ladders of the Door House, and the oath every house head swears comes from her; the last Dry Search at the canyon feast was held in those years. A generation ago the towns of the Cave Mesas lived on the mesa tops beside their fields, and now most of them live in the alcoves of the cliffs. Three years ago, when a war party was sighted at the desert's edge, the Turquoise People sent Pipe Bearers to every nation.
 
 ## See Also {#see-also}
 

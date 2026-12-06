@@ -3,7 +3,7 @@ shortcode: ishkulnktsl
 name: {full: Ishkul Ne'ok Ts'ultel}
 type: being
 subType: npc
-description: Sun Lord of Ne'ok Ba'ate, a tall, quick-tempered man with a merchant's head for numbers who resents his realm's tribute.
+description: Sun Lord of the city of Ne'ok Ba'ate, which holds the road over the isthmus, a tall, quick-tempered man with a merchant's head for numbers who resents his city's tribute.
 tags: [generated]
 data:
   icon: icon-person
@@ -90,7 +90,7 @@ Distrust of the dispatch
 
 ### Companions
 
-- [[being-ishblnkkush|Ish'bal Ne'ok K'ushi]]: The Ish'kanmah of the Island of Swallows sends him tribute and keeps an envoy at his court, and her canoes carry his sealed gourds.
+- [[being-ishblnkkush|Ish'bal Ne'ok K'ushi]]: The Ish'kanmah of the Island of Swallows sends him tribute and keeps an envoy at his court. Her canoes carry his sealed gourds because she agrees to it; they answer to her and not to him.
 - [[being-tsltlishkksh|Ts'ultel Ishkul K'ushi]]: The Ts'enmah of K'ankul writes to him by sea, and he answers each letter the same day.
 
 ### Enemies
@@ -99,7 +99,7 @@ Distrust of the dispatch
 
 ### Affiliations
 
-- [[affiliation-neokbaate|Ne'ok Ba'ate]]: He is its Ts'enmah and rules the seat of the realm.
+- [[affiliation-neokbaate|Ne'ok Ba'ate]]: He is Ts'enmah of the city of Ne'ok Ba'ate, the realm's seat, and speaks for his own city only. The Island of Swallows sends him tribute, but its Ish'kanmah rules it in her own right and commands its war canoes.
 - [[affiliation-itzanpnthn|Itsani Pantheon]]: He keeps its forms with a local flavor.
 
 ## Plot Hooks

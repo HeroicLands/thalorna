@@ -118,7 +118,7 @@ The plateau's people leave the deep swamp east of the rim to the [[affiliation-n
 
 ## Cities and Towns
 
-The realm's seat is the city of [[place-kuxiixbal2|K'ushi Ish'bal]], about 30,000 people on the open plateau. Two other places matter to everyone in the realm:
+The realm's seat is the city of [[place-kuxiixbal2|K'ushi Ish'bal]], about 2,300 people on the open plateau. Two other places matter to everyone in the realm:
 
 [[place-ixkulchalix|Ishkul Ch'alish]]
 : the temple-city of the sacred lake, whose priests own the lake, its boats and the greatest herds of the plateau
@@ -134,11 +134,11 @@ The passes and highland routes between the plateau's towns are disputed among th
 
 ## Current Situation {#present}
 
-The plateau's priests and its Ts'enmah disagree wherever their words differ, and the priests' word prevails. The temples take the largest share of the herds and harvests, and what remains goes to the storehouses that outfit the expeditions bound south. [[being-tsulishkul|Tsul Ishkul]] is Sh'ukelmah of [[place-qptlulneok|Q'aptel'ul Ne'ok]], the garrison town on the southern lip, and he counts the cloaks in each of its storehouses and the [[affiliation-wallsworn|Wall-Sworn]] who have crossed the flats as stores of the same kind. The garrison towns are settled by whole kin groups sent from the valleys of the north, who keep their own dress and shrines and answer to a lord of the Sun's kin. The lords of the passes dispute them from time to time, and the priesthood rules between them. The sacred lake belongs to the priesthood alone, with its boats and its closed southern shore. The Speaking Road thins at the plateau and falls silent beyond it, so the outpost towns learn the north's news days late. The Ts'enmah sends nobody to the Senali of the [[affiliation-nclvlkvst|Enclave of Ilkaivesto]] in the swamp east of the rim.
+The plateau's priests and its Ts'enmah disagree wherever their words differ, and the priests' word prevails. [[being-tsulishkul|Tsul Ishkul]] is Sh'ukelmah of [[place-qptlulneok|Q'aptel'ul Ne'ok]], the garrison town on the southern lip, and he counts the cloaks in each of its storehouses and the [[affiliation-wallsworn|Wall-Sworn]] who have crossed the flats as stores of the same kind. The lords of the passes dispute them from time to time, and the priesthood rules between them. The outpost towns learn the north's news days late, and the Ts'enmah sends nobody to the Senali of the [[affiliation-nclvlkvst|Enclave of Ilkaivesto]] in the swamp east of the rim.
 
 ## History {#history}
 
-The realm is the southern frontier of Kì'ìch'chik civilization, a cold plateau between the valleys of Ish'bal Tsa'ku and the poisoned threshold of Q'aptel Tsa'kul. The priesthood claims large portions of its herds and grain as tribute or tithe, and the sacred lake belongs to the priesthood alone. Messages from Ish'ilankul that reach K'ankul in two days take five or six to reach its outposts.
+The garrison towns of the plateau were settled by whole kin groups sent up from the valleys of the north, and their descendants still keep their own dress and their own shrines there. The priesthood has long held the sacred lake for itself, and has closed its southern shore to pilgrims. Every expedition bound south has been outfitted at Q'aptel'ul Ne'ok, where the last cord of the Speaking Road is read.
 
 ## See Also {#see-also}
 
@@ -158,3 +158,4 @@ The realm is the southern frontier of Kì'ìch'chik civilization, a cold plateau
 : the faith whose priesthood rules the plateau
 
 [[affiliation-wallsworn|The Wall-Sworn]]
+: the garrison brotherhood that guides the expeditions south

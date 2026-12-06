@@ -3,7 +3,7 @@ shortcode: tzililnetzik
 name: {full: The Island of Swallows, kiichek: [Ts'ilil Ne'ts'ik]}
 type: place
 subType: settlement
-description: "The Island of Swallows: Ne'ok Ba'ate's island port off the eastern coast, ruled by a royal lady, which holds an archipelago with its own war canoes, carries much of K'ankul's sea trade, and keeps a spring where women come to ask for children."
+description: "The Island of Swallows: Ne'ok Ba'ate's island port off the eastern coast, ruled in her own right by a royal lady whose war canoes answer to her alone, which holds an archipelago, carries much of K'ankul's sea trade, and keeps a spring where women come to ask for children."
 tags: []
 data:
   demonym: null
@@ -14,7 +14,7 @@ data:
   type: town
   government: neokbaate
   packFolder: neokbaate
-  notes: "The Island of Swallows: Ne'ok Ba'ate's island port off the eastern coast, ruled by a royal lady, which holds an archipelago with its own war canoes, carries much of K'ankul's sea trade, and keeps a spring where women come to ask for children."
+  notes: "The Island of Swallows: Ne'ok Ba'ate's island port off the eastern coast, ruled in her own right by a royal lady whose war canoes answer to her alone, which holds an archipelago, carries much of K'ankul's sea trade, and keeps a spring where women come to ask for children."
 
 # terran_analog: Cozumel, the island of swallows, its port of trade and the women's pilgrimage to the shrine of the moon goddess; the name joins ts'ilil (a swallow) to ne'ts'ik (an island)
 ---

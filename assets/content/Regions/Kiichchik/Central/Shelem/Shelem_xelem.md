@@ -128,7 +128,7 @@ The priesthood in Shelem is notably less hierarchical and less centralized than 
 
 ## Trade
 
-Most crucially, Shelem is the source of stability and prestige goods through which northern Ts'enmah establish and maintain their authority. A Ts'enmah who commands a steady supply of jaguar hides and quetzal feathers can dress his warriors for the rites, honor his priests, and demonstrate his power to rival city-states. Thus, maintaining good trading relationships with Shelem's merchant families and river settlements is essential to political survival in Ish'ilankul and K'ankul. The merchant families of Shelem have leveraged this dependence skillfully, maintaining their autonomy and prosperity through careful diplomacy and the judicious cultivation of competing interests among the northern powers.
+Shelem supplies the prestige goods through which northern Ts'enmah establish and maintain their authority. A Ts'enmah who commands a steady supply of jaguar hides and quetzal feathers can dress his warriors for the rites, honor his priests, and demonstrate his power to rival city-states. Thus, maintaining good trading relationships with Shelem's merchant families and river settlements is essential to political survival in Ish'ilankul and K'ankul. The merchant families of Shelem have leveraged this dependence skillfully, maintaining their autonomy and prosperity through careful diplomacy and the judicious cultivation of competing interests among the northern powers.
 
 ## Current Situation {#present}
 
@@ -141,18 +141,19 @@ The peoples of the river country have lived here since before the rise of the It
 ## See Also {#see-also}
 
 [[affiliation-ixilankul|Ish'ilankul]]
-: The paramount northern realm that depends on Shelem's luxury goods
+: the paramount northern realm that depends on Shelem's luxury goods
 
 [[affiliation-kankul|K'ankul]]
-: The trading power connected to Shelem through maritime and overland routes
+: the trading power connected to Shelem through maritime and overland routes
 
 [[affiliation-neokbaate|Ne'ok Ba'ate]]
-: The isthmus region that forms the buffer between Shelem and the central heartland
+: the isthmus region that forms the buffer between Shelem and the central heartland
 
 [[affiliation-itzanpnthn|Itsani Pantheon]]
-: The faith framework that Shelem inhabits distinctly, with notable local variations and synthesis with indigenous practices
+: the faith framework that Shelem inhabits distinctly, with notable local variations and synthesis with indigenous practices
 
 [[place-xelemrgn|Shelem Region]]
-: The land Shelem holds
+: the land Shelem holds
 
 [[affiliation-riverhouses|The River Houses]]
+: the merchant families of the river towns

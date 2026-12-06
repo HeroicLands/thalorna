@@ -104,7 +104,7 @@ data:
   economy: []
   lore: [kiichchikclt]
   parents: []
-  relations: {itzanpnthn: aligned}
+  relations: {itzanpnthn: aligned, riverhouses: rival}
   packFolder: ixilankul
 sohl: {system: {commonSkills: []}}
 
@@ -132,7 +132,7 @@ Ish'ilankul is also the hub of the [[affiliation-chumishlan|Ch'um Ish'lan]], the
 
 ## Current Situation {#present}
 
-The line between priesthood and crown is the standing quarrel of the plateau. [[being-tshlishtmtsl|Toshel Ishtem Ts'ultel]] is Ts'enmah of [[place-kultaqan|Kul'taq'an]], and the Presiding Ch'alish Tq'an must confirm each successor the four P'eshalmah choose, so a Ts'enmah whose tribute falls short or whose captive-hunt fails is exposed. The Ch'alish Tq'an keeps the Speaking Road in its own hands, so every city's news reaches its Ts'enmah through the priests. Each city-state holds the respect of the temples only while it outdoes its neighbors in buildings, astronomy and the scale of its rites, and the rivalry stays inside the form of the captive-hunts. The merchant guild judges its own members, and its eldest elder, [[being-pnqltslmksh|P'enqal Ts'alam K'ushi]], holds the office of Ch'eshmah at Tsa'mash with more cacao groves than any other person alive. The plateau's tributaries in [[affiliation-kankul|K'ankul]], [[affiliation-neokbaate|Ne'ok Ba'ate]] and [[affiliation-xelem|Shelem]] send their young nobles to its temples and pay homage, and the plateau counts on the obsidian, cacao and cloth that its caravans carry back.
+The plateau waits for the Living Flame at the winter solstice of 722, when the Presiding Ch'alish Tq'an of every city choose the next Q'emul Tq'an at [[place-kultaqan|Kul'taq'an]]. The plateau's high priests have been chosen at every conclave, and its Sun Lords mean to keep it so; [[affiliation-kankul|K'ankul]], [[affiliation-neokbaate|Ne'ok Ba'ate]] and [[affiliation-xelem|Shelem]] answer with the day-tables, the road south and the feathers that the plateau cannot do without. [[being-tshlishtmtsl|Toshel Ishtem Ts'ultel]], Ts'enmah of Kul'taq'an, needs new plumes for his warriors before the round turns, and their price is climbing. At Tsa'mash the merchant guild's Ch'eshmah, [[being-pnqltslmksh|P'enqal Ts'alam K'ushi]], who holds more cacao groves than any other person alive, sends the caravans south and brings the Ts'enmah what his traders saw.
 
 ## History {#history}
 
@@ -141,21 +141,22 @@ The hierarchy that gives Ish'ilankul its standing sits at the Sacred Foundation,
 ## See Also {#see-also}
 
 [[affiliation-kankul|K'ankul]]
-: The limestone lowlands to the east, tributary to Ish'ilankul's religious authority
+: the limestone lowlands to the east, tributary to Ish'ilankul's religious authority
 
 [[affiliation-neokbaate|Ne'ok Ba'ate]]
-: The isthmus gateway, where highland and coastal trade routes intersect
+: the isthmus gateway, where highland and coastal trade routes intersect
 
 [[affiliation-xelem|Shelem]]
-: The eastern frontier, source of exotic goods and sacred materials
+: the eastern frontier, source of exotic goods and sacred materials
 
 [[affiliation-itzanpnthn|Itsani Pantheon]]
-: The divine framework that grants Ish'ilankul its religious authority
+: the divine framework that grants Ish'ilankul its religious authority
 
 [[place-tzomalchalix|Ts'omal Ch'alish]]
-: The Sacred Foundation, holiest pilgrimage site in Kì'ìch'chik
+: the Sacred Foundation, holiest pilgrimage site in Kì'ìch'chik
 
 [[place-ixilankulrgn|Ish'ilankul Region]]
-: The land Ish'ilankul holds
+: the land Ish'ilankul holds
 
 [[affiliation-takingsocs|The Taking Societies]]
+: the warrior societies of Ishtal'hun that keep the law of the captive-hunt

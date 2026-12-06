@@ -3,7 +3,7 @@ shortcode: chpltslish
 name: {full: "Ch'upul Tsul Ish"}
 type: being
 subType: npc
-description: "A Kulmah of Ne'ok Ba'ate who holds Ne' Ts'umul for the Ts'enmah, takes its tribute and sends its warriors when he is called."
+description: "A Kulmah of Ne'ok Ba'ate who holds a lesser seat of Ne' Ts'umul for the city's Ts'enmah, takes its tribute and sends its warriors when he is called."
 tags: []
 data:
   icon: icon-person
@@ -45,7 +45,7 @@ Ch'upul Tsul Ish is a 48-year-old man who stands 5'5" tall with a light build. H
 
 **Age 48. Kulmah of Ne'ok Ba'ate at Ne' Ts'umul. Wants the tribute paid and the town left alone.**
 
-Ch'upul Tsul Ish is a Kulmah of [[affiliation-neokbaate|Ne'ok Ba'ate]], the lord of [[place-netsumul|Ne' Ts'umul]]. Under the Ts'enmah he takes the town's tribute and sends its warriors when he is called, and he keeps the full ceremony of the Itsani faith that makes the town a regular tributary of Ish'ilankul.
+Ch'upul Tsul Ish is a Kulmah of [[affiliation-neokbaate|Ne'ok Ba'ate]] who holds a lesser seat of [[place-netsumul|Ne' Ts'umul]] for the city's Ts'enmah. He takes the seat's tribute and sends its warriors when he is called, and he keeps the full ceremony of the Itsani faith that makes Ne' Ts'umul a regular tributary of Ish'ilankul.
 
 ## Background
 
@@ -77,7 +77,7 @@ He bends to Ish'ilankul more readily than the Ts'enmah wishes.
 
 ### Patrons
 
-[[being-ishkulnktsl|Ishkul Ne'ok Ts'ultel]].
+The Ts'enmah of Ne' Ts'umul.
 
 ### Enemies
 

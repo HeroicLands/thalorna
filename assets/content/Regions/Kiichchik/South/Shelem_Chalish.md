@@ -11,6 +11,7 @@ data:
   parents: [qapteltzaklrgn]
   population: {actual: 900}
   type: village
+  fortification: fortress
   market: local
   government: qapteltzakl
   packFolder: qapteltzakul

@@ -100,7 +100,7 @@ data:
   economy: []
   lore: [southkiichchikclt]
   parents: []
-  relations: {itzanpnthn: aligned}
+  relations: {itzanpnthn: aligned, stormfleet: rival}
   packFolder: ixbaltzaku
 sohl: {system: {commonSkills: []}}
 
@@ -116,7 +116,7 @@ The realm is fully part of the unified priesthood of the [[affiliation-itzanpnth
 
 ## Cities and Towns
 
-The realm's seat is the city of [[place-ixbaltzaku2|Ish'bal Tsa'ku]], about 60,000 people in the mountains. Four towns carry most of the rest of its business:
+The realm's seat is the city of [[place-ixbaltzaku2|Ish'bal Tsa'ku]], about 4,500 people in the mountains. Four towns carry most of the rest of its business:
 
 [[place-nepaxel|Ne' P'ashel]]
 : the market town at the junction of the highland and jungle rivers, whose two halves toll every cargo that passes
@@ -140,15 +140,15 @@ Inland, the highland towns command the rivers. Ne' P'ashel stands where the moun
 
 Tribute flows constantly to the temples: the finest goods, the most precious offerings, a share of every cargo. The priesthood's control of trade is absolute, and no large transaction takes place without a priestly assessor present to take the levy.
 
-The Ts'enmah of Ish'bal Tsa'ku chafes at one thing. [[affiliation-itsanihierarchy|The Itsani Hierarchy]] (Q'emul Tq'an), the supreme high priest of the whole faith, sits at Kul'taq'an in Ish'ilankul, and the Sun Lords of Ish'ilankul's cities treat him as their own. At each conclave the Presiding Ch'alish Tq'an of Ish'bal Tsa'ku goes north with his city's coal and his Ts'enmah's instruction to press for a Q'emul Tq'an from the south, and at each conclave the heartland's high priests choose one of their own. The Ts'enmah's court says openly that a realm whose cities rival Ish'ilankul's deserves a voice at the top of the ladder.
+The Ts'enmah of Ish'bal Tsa'ku chafes at one thing. The Q'emul Tq'an, head of [[affiliation-itsanihierarchy|the Itsani Hierarchy]] and supreme high priest of the whole faith, sits at Kul'taq'an in Ish'ilankul, and the Sun Lords of Ish'ilankul's cities treat him as their own. At each conclave the Presiding Ch'alish Tq'an of Ish'bal Tsa'ku goes north with his city's coal and his Ts'enmah's instruction to press for a Q'emul Tq'an from the south, and at each conclave the heartland's high priests choose one of their own. The Ts'enmah's court says openly that a realm whose cities rival Ish'ilankul's deserves a voice at the top of the ladder.
 
 ## Current Situation {#present}
 
-The realm wants a voice at the top of the priesthood and does not get one. At each conclave the Presiding Ch'alish Tq'an of Ish'bal Tsa'ku goes north with his Ts'enmah's instruction to press for a Q'emul Tq'an from the south, and the heartland's high priests choose one of their own. The Ts'enmah's court says openly that a realm whose cities rival those of Ish'ilankul deserves a seat at the top of the ladder, and it takes the refusal as the cost of its place under [[affiliation-itsanihierarchy|the Itsani Hierarchy]]. On the coast, [[being-chakulish|Ch'akul Ish]] is Ne'kalmah of [[place-tzalamne|Ts'alam Ne']] and keeps the city's fleet and its cords himself. The inspectors count what he shows them, while the temple's [[affiliation-stormfleet|Storm Fleet]] counts what it sees. [[being-penqalqaptl|P'enqal Q'aptel]] is Ts'ikmah of the upper half of the pass-fortress of [[place-tzalamtzltl|Ts'alam Ts'ultel]], which the valleys garrison in their labor turn. The lords of the sea guard their autonomy, and the rulers of [[place-nepaxel|Ne' P'ashel]] take a toll from every cargo that passes their two halves.
+The round of fifty-two years is near its turning, and the realm's Presiding Ch'alish Tq'an goes north to the conclave again with the old instruction, which the heartland's high priests have never granted. On the coast, [[being-chakulish|Ch'akul Ish]] is Ne'kalmah of [[place-tzalamne|Ts'alam Ne']] and keeps the city's fleet and its cords himself. The Ts'enmah's inspectors count what he shows them, while the temple's [[affiliation-stormfleet|Storm Fleet]] counts what it sees. [[being-penqalqaptl|P'enqal Q'aptel]] is Ts'ikmah of the upper half of the pass-fortress of [[place-tzalamtzltl|Ts'alam Ts'ultel]], which the valleys garrison in their labor turn, and the two halves of [[place-nepaxel|Ne' P'ashel]] quarrel over every wharf.
 
 ## History {#history}
 
-The realm is the uppermost reach of the south, fully joined to the unified Itsani Pantheon, and its priesthood has held absolute control of trade. The western coast belongs to the realm and to the priesthood, and its lords of the sea keep their own fleets and guards. Tribute flows to the temples constantly: the finest goods, the most precious offerings and a share of every cargo.
+Ish'bal Tsa'ku is bound to the heartland by the great southern white road through Ne'ok Ba'ate and by the one priesthood, and its priests have taken the levy on every cargo for as long as the realm's cords record. No conclave has chosen a Q'emul Tq'an from the south. The six smith kin of Ne' Ki'ahkul have kept the making of the south's steel among themselves, marrying only one another, and owe the Sun Lord a set weight of it each year.
 
 ## See Also {#see-also}
 
@@ -165,3 +165,4 @@ The realm is the uppermost reach of the south, fully joined to the unified Itsan
 : the faith whose priesthood binds the realm
 
 [[affiliation-steelkin|The Steel Kin]]
+: the smith kin of Ne' Ki'ahkul who alone know how the south's steel is made
