@@ -392,7 +392,7 @@ A soul can be damaged. The damage shows up in life as reduced Aura—which trans
 
 Several mechanisms can damage a mortal's Aura:
 
-**Magical attack on the soul directly.** Certain framework-magic can target the soul rather than the body. Aural Shock effects in HMK terms; soul-strike abilities of certain magical creatures (particularly terebu of regeneration-via-Aura traditions); curses that specifically attack the victim's connection to the potential. These are the most direct cause of soul damage.
+**Magical attack on the soul directly.** Certain framework-magic can target the soul rather than the body. Workings that inflict [[sohl-note-doc-arlshck|Aural Shock]], tearing the soul loose from what anchors it; soul-strike abilities of certain magical creatures (particularly terebu of regeneration-via-Aura traditions); curses that specifically attack the victim's connection to the potential. These are the most direct cause of soul damage.
 
 **Necromantic involvement.** A soul that has been pulled back, even briefly, even with some attempt at care, takes damage. The pulling itself disturbs the soul's coherence. Souls that have been animated as damutu and then somehow released back to their proper transit are severely damaged. Souls used in necromantic consultation are damaged less but still meaningfully.
 
