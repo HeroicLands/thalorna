@@ -23,7 +23,13 @@ data:
         lore: frodradrnk
         description: >-
           Holds one of the three seats that govern a village together: the Shaman, the War Chief or the Other Chief.
-    offices: {}
+    offices:
+      Weskár: >-
+        The Shaman, who holds one of the village's three Frodrád seats and one vote in it, and keeps the village's totem and its rites.
+      Harthúl: >-
+        The War Chief, who holds one of the village's three Frodrád seats and one vote in it, and keeps the war-band and the village's security.
+      Theodár: >-
+        The Other Chief, who holds one of the village's three Frodrád seats and one vote in it, and keeps trade, debts and dealings with outsiders.
   seat: null
   range: [vrystwald]
   population: {actual: null}
