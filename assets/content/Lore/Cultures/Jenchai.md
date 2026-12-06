@@ -39,6 +39,8 @@ data:
       definition: "A sorcerer, on the islands a retainer with a stipend and a name"
       language: skill-tantsoulng
     - {name: "Zojai", definition: "The Dragon's Mountain, the Emperor's own"}
+    - name: "Rija"
+      definition: "The war junk, built by the yards of Tantsou and of the Jenchai Empire; sail-blade, built from ri and ja, the two words of the mainland's Jari (blade-sail) turned round"
   appearanceProfile:
     frame: {light: 3, medium: 6, heavy: 1}
     eye_color: {dark_brown: 7, brown: 2, black: 1}
