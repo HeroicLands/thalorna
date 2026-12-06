@@ -36,5 +36,5 @@ have kept it without exception for as long as the songs record. What is given ot
 and given high.
 
 What he is consulted for is sight—weather coming over the Spine, movement on the far slopes, the
-state of a pass. A shaman with a standing relationship to Timel is valuable to a tribe in a way
-that needs no explaining, and such shamen are correspondingly reluctant to travel.
+state of a pass. A shaman with a standing relationship to Timel is valued by the tribe for that sight, and
+such shamen are reluctant to travel.

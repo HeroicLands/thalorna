@@ -3,6 +3,7 @@ shortcode: hidalis
 name: {full: Hidalis, helo: [Rhezin Hidalis], vyl: [Zulen Hidalis]}
 type: affiliation
 subType: arcanetradition
+description: "The current of water in the Zemor Hodhis—cold, flow, healing and divination—and the Fellowship of Water, the Thordimalon's healers, diviners and mediators."
 tags: [zemor-hodhis]
 data:
   icon: hidalis
@@ -65,19 +66,19 @@ sohl: {system: {commonSkills: []}}
 #   school: water
 ---
 
-Rhezin **Hidalis** is the school of cold, flow, healing, and transformation through adaptation. It sits at the lower-left vertex of the [[affiliation-zemorhodhis|Thizaron]], directly opposite Rhezin [[affiliation-pirethos|Pirethos]]. Where Fire transforms by destroying, Water transforms by _becoming_—by adapting, yielding, absorbing, and reshaping. Hidalis practitioners are [[affiliation-ordoarcanis|Thordimalon]]'s healers, its diviners, and its most patient diplomats.
+Rhezin **Hidalis** is the school of cold, flow, healing, and transformation through adaptation. It sits at the bottom vertex of the [[affiliation-zemorhodhis|Thizaron]], directly opposite Rhezin [[affiliation-pirethos|Pirethos]]. Where Fire transforms by destroying, Water transforms by _becoming_—by adapting, yielding, absorbing, and reshaping. Hidalis practitioners are [[affiliation-ordoarcanis|Thordimalon]]'s healers, its diviners, and its most patient diplomats.
 
 ## Philosophy
 
-The Hidalis mage perceives reality as a system of currents—forces in constant motion, flowing along paths of least resistance, pooling in hollows, eroding obstacles not through confrontation but through persistence. To a Water mage, nothing is static. A stone is being worn smooth by rain. A disease is a disrupted current within the body. A political crisis is an eddy in the flow of power, and the wise practitioner does not try to dam the river but to redirect it.
+The Hidalis mage perceives reality as a system of currents—forces in constant motion, flowing along paths of least resistance, pooling in hollows, wearing obstacles down by persistence. To a Water mage, nothing is static. A stone is being worn smooth by rain. A disease is a disrupted current within the body. A political crisis is an eddy in the flow of power, and the practitioner's work is to redirect the river, not to dam it.
 
-This philosophy produces practitioners who are, by temperament, observers before they are actors. A Hidalis mage's first instinct in any situation is to _read the current_—to understand the forces already in motion before attempting to influence them. This makes them superb diagnosticians, whether the patient is a sick body, a poisoned well, or a failing institution. It also makes them, in the eyes of their more action-oriented colleagues, exasperatingly slow to act.
+This philosophy produces practitioners who are, by temperament, observers before they are actors. A Hidalis mage's first instinct in any situation is to _read the current_—to understand the forces already in motion before attempting to influence them. That instinct makes them good diagnosticians, whether the patient is a sick body, a poisoned well, or a failing institution. It also makes them, in the eyes of their more action-oriented colleagues, exasperatingly slow to act.
 
-The deeper principle of Hidalis is _transformation through adaptation_. Water does not force—it finds another way. It fills the shape of its container, freezes when the world demands rigidity, evaporates when escape requires formlessness. A master of Hidalis understands that the most powerful transformations are not the violent ones but the persistent ones: the river that carved the canyon did not attack the stone but simply refused to stop flowing.
+The deeper principle of Hidalis is _transformation through adaptation_. Water finds another way: it fills the shape of its container, freezes when the world demands rigidity, evaporates when escape requires formlessness. A master of Hidalis holds that the lasting transformations are the persistent ones, and that the river carved its canyon by never stopping.
 
-Healing is the school's most celebrated application. The body is a system of flows—blood, breath, humors, vital energy—and Hidalis magic works with these flows rather than against them, accelerating natural recovery, redirecting vitality to where it is needed, and restoring disrupted patterns to their proper courses. The best Hidalis healers do not impose health on the body but _invite_ the body to heal itself.
+Healing is the school's best-known art. The body is a system of flows—blood, breath, humors, vital energy—and Hidalis magic works along them, hastening natural recovery, redirecting vitality to where it is needed, and restoring disrupted patterns to their proper courses. A Hidalis healer _invites_ the body to heal itself.
 
-Divination, too, falls naturally within Hidalis. The school's practitioners have a gift for reading currents—not only physical ones but temporal and causal. Scrying pools and water-gazing are not metaphors; for a trained Hidalis mage, still water becomes a lens through which currents of possibility can be perceived. [The College of Divination]{.name data-type="affiliation"} ([[affiliation-ordoarcanis|Thordimalon]]) draws heavily from the Zulen (fellowship) Hidalis.
+Divination belongs to Hidalis too: its practitioners read temporal and causal currents as well as physical ones. For a trained Hidalis mage, a scrying pool is a working instrument: still water becomes a lens through which currents of possibility can be perceived. [The College of Divination]{.name data-type="affiliation"} ([[affiliation-ordoarcanis|Thordimalon]]) draws heavily from the Zulen (fellowship) Hidalis.
 
 ## The Opposition: Pirethos
 
@@ -101,7 +102,7 @@ The **Zulen Hidalis**—the Fellowship of Water—is patient, adaptable, and val
 
 The fellowship's internal culture prizes empathy, diagnostic skill, and the ability to read situations before acting. Advancement is less competitive than in Pirethos; the fellowship tends toward consensus and seniority. Its members serve disproportionately in the College of Divination and in healing roles, and many chapter houses rely on their Hidalis practitioners to manage relationships with local communities—the healer-mage who tends to the sick children of a provincial town does more for the Order's reputation than a dozen operations of [[affiliation-sekran|The Arcane Inquisition]] (the Sekran).
 
-The Zulen Hidalis is not without its own ambitions, however. Its members understand power as well as anyone—they simply prefer to acquire it quietly, through networks of obligation and gratitude rather than through political confrontation. A Hidalis _holmarendos_ (prelate) who has spent decades healing the ailments of noble families across a region wields a kind of influence that no amount of Fire magic can match.
+The Zulen Hidalis has ambitions of its own, and pursues them quietly, through networks of obligation and gratitude. A Hidalis _holmarendos_ (prelate) who has spent decades healing the ailments of noble families across a region holds an influence that no Fire mage's power can buy.
 
 ## See Also {#see-also}
 
@@ -116,6 +117,9 @@ The Zulen Hidalis is not without its own ambitions, however. Its members underst
 
 [[affiliation-sideris|Rhezin Sideris]]
 : Adjacent _rhezin_ (patience)
+
+[[lore-zmrhdhsncnttns|Zemor Hodhis Incantations]]
+: The incantations of Hidalis and the other _rheza_
 
 [[affiliation-ordoarcanis|Thordimalon]]
 : The institution that teaches and regulates Hidalis magic

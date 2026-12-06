@@ -3,6 +3,7 @@ shortcode: faecourts
 name: {full: The Fae Courts}
 type: lore
 subType: spirit
+description: "The fae powers said to hold court in the deepest reaches of Élavendre's interior: known only through Áelendan songs and secondhand accounts, distinct from the Senali, and closed to the Thordimalon's study."
 data: {packFolder: elavendre, culture: elavendriclt}
 ---
 
@@ -32,7 +33,7 @@ That said, some Áelendan songs suggest that the Senali and the Fae Courts have 
 
 [[affiliation-ordoarcanis|Thordimalon]] theorists have attempted for centuries to develop a systematic account of the Fae Courts, with limited success. The Arcane Order's agents who venture deep enough into the Élavendren interior to gather firsthand evidence tend either not to return, or to return in states that make their testimony unreliable. The Arcane Order's standing position—its public position, at least—is that the Fae Courts are a literary conceit that encodes older memories of the Senali, conflated and mythologized over generations of oral transmission. Privately, senior members of [[affiliation-sekran|The Arcane Inquisition]] (the Sekran) are known to take the question more seriously.
 
-The Áelendan, for their part, regard Arcane Order curiosity about the Courts with particular wariness. The Courts are not a subject to be studied by outside scholars. They are not a phenomenon to be cataloged. The Áelendan have given no consent for such investigation and they consider unauthorized inquiry into Court matters to be among the more serious violations of the [Kindred Pact]{.name data-type="lore/law"}.
+The Áelendan regard Arcane Order curiosity about the Courts with particular wariness. To them the Courts are not a subject for outside scholars to study or catalog, they have given no consent for such investigation, and they count unauthorized inquiry into Court matters among the more serious violations of the [Kindred Pact]{.name data-type="lore/law"}.
 
 ## See Also {#see-also}
 
@@ -50,3 +51,9 @@ The Áelendan, for their part, regard Arcane Order curiosity about the Courts wi
 
 [[affiliation-alndnwrdns|Áelendan Wardens]]
 : The order that protects the approaches
+
+[[lore-aralwen|Araelwen]]
+: The thin places, some of them doors that open onto the fae
+
+[[lore-thekindred|The Kindred]]
+: The spirits of the mortal world, which the Áelendan keep distinct from the fae

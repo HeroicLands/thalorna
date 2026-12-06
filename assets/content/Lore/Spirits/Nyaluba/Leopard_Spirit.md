@@ -11,11 +11,7 @@ tags: [nyaluba]
 data: {packFolder: lorespiritsnyaluba, culture: nyalubaclt}
 ---
 
-Leopard Spirit is the totemic being venerated by the [[affiliation-sengala|Sengala]] of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]]. For the cult, its
-offices and its observances, see [[affiliation-nyalbleop|Leopard Totem]]; for the kinds of guide
-and the three postures, see [[lore-nyalbsprts|Nyáluba Spirits]].
-
-The leopard-guide is the anomaly of the five. Nyáluba spirits are territorial by nature—powerful on their ground and nowhere else—and this one is not. It accompanies Sengala parties
+The leopard-guide, venerated by the [[affiliation-sengala|Sengala]], one of the five clans of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]], is the anomaly among the clan totems. Nyáluba spirits are territorial by nature—powerful on their ground and nowhere else—and this one is not. It accompanies Sengala parties
 far beyond the savannah, into the rainforest margin and, the traders say, further still.
 
 The Sengala explanation is that the ordeal binds the person rather than the ground, and that the
@@ -31,3 +27,11 @@ Prohibitions it enforces upon the Sengala: not to hunt [[being-leopard|Leopard]]
 under its notice, and not to reveal the route by which a party came.
 
 The rainforest holds many peoples, and those among them who speak [[skill-okharclng|Okharik]] know the leopard-guide under a name of their own, _Ndawelari Thakwaring_, the Hunter's Rival. They hold it a hunter's rival and not a guide: a presence that contests the kill and keeps a hunter honest.
+
+## See Also {#see-also}
+
+[[affiliation-nyalbleop|Leopard Totem]]
+: the cult, its offices and its observances
+
+[[lore-nyalbsprts|Nyáluba Spirits]]
+: the kinds of guide and the three postures
