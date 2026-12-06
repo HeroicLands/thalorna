@@ -33,7 +33,7 @@ Sopanar Jelarin is a quiet, watchful man of forty-four with a high forehead, bla
 
 ## Background
 
-Sopanar maintains the terrace walls and the channels that fill them at [[place-nilakshetra|Nilakshetra]], whose rice terraces are the largest block of watered ground in the janpoda. He is forty-four, quiet and watchful, with a high forehead, black hair combed flat and mud-stained forearms, and carries a bamboo level and sights along it at everything. He assigns the wall-work and the water-turns and holds the channel-keys, opening each channel at the hour the sabhra's reckoner has set. He can tell by the sound of the water when a wall is going to slip. The village follows his instructions as it would follow a priest's.
+Sopanar maintains the terrace walls and the channels that fill them at [[place-nilakshetra|Nilakshetra]], whose rice terraces are the largest block of watered ground in the janpoda. He is forty-three, quiet and watchful, with a high forehead, black hair combed flat and mud-stained forearms, and carries a bamboo level and sights along it at everything. He assigns the wall-work and the water-turns and holds the channel-keys, opening each channel at the hour the sabhra's reckoner has set. He can tell by the sound of the water when a wall is going to slip. The village follows his instructions as it would follow a priest's.
 
 A terrace wall on the upper tier has slipped in the rain, and the water has gone down onto the next. He has repaired it with village labor, but the janpoda's engineers say the whole tier must be rebuilt. The cost is the village's allotment for three years.
 

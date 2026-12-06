@@ -28,8 +28,10 @@ data:
         description: >-
           A free man of the town, with a voice in its council.
     offices:
-      Horse-Judge: >-
-        Held by a Freeman who can read a horse's teeth. At the autumn horse fair he says each horse's age and soundness, and his word settles the sale. At the fair's verse-duel he gives each bout its theme, its parts and its vowel, and says which way the fair's stamping went.
+      Horse-Judge:
+        description: >-
+          Held by a Freeman who can read a horse's teeth. At the autumn horse fair he says each horse's age and soundness, and his word settles the sale. At the fair's verse-duel he gives each bout its theme, its parts and its vowel, and says which way the fair's stamping went.
+        heldBy: 2
   seat: thorgila
   population: {actual: null}
   territorial_population: {actual: 2500}

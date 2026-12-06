@@ -33,26 +33,46 @@ data:
         description: >-
           Competent to teach the tradition and to answer for what a pupil does with it.
     offices:
-      First of the Tradition: >-
-        Presiding elder, who speaks for the tradition where it must speak with one voice. Held by a Master of the Art.
-      Elder: >-
-        Of the body that decides doctrine, admission and expulsion. Held by a Master of the Art.
-      Marendos: >-
-        Master of a school, holding its teaching, its pupils and its reputation. Held by a Master of the Art.
-      Lorezos: >-
-        Charged with the instruction of initiates, and with judging when they are ready. Held by an Adept or a Master of the Art.
-      Keeper of the Grimoires: >-
-        Warden of the tradition's written work, and of who may read which part of it. Held by a Master of the Art.
-      Warden of the Threshold: >-
-        Examiner of aspirants, and the last check before an oath is taken. Held by a Master of the Art.
-      Sekeros: >-
-        Investigator of the tradition's own—unlicensed practice, broken oaths, and worse. Held by an Adept or a Master of the Art.
-      Frenkos: >-
-        Keeper of the tradition's endowment, its houses and its stipends. Held by a Master of the Art.
-      Envoy: >-
-        The tradition's representative to a court or a rival school. Held by an Adept or a Master of the Art.
-      Keeper of the Tradition: >-
-        Holding one of its bodies of knowledge or one of its houses, and answerable for its continuance. Held by a Master of the Art.
+      First of the Tradition:
+        description: >-
+          Presiding elder, who speaks for the tradition where it must speak with one voice. Held by a Master of the Art.
+        heldBy: 3
+      Elder:
+        description: >-
+          Of the body that decides doctrine, admission and expulsion. Held by a Master of the Art.
+        heldBy: 3
+      Marendos:
+        description: >-
+          Master of a school, holding its teaching, its pupils and its reputation. Held by a Master of the Art.
+        heldBy: 3
+      Lorezos:
+        description: >-
+          Charged with the instruction of initiates, and with judging when they are ready. Held by an Adept or a Master of the Art.
+        heldBy: 2
+      Keeper of the Grimoires:
+        description: >-
+          Warden of the tradition's written work, and of who may read which part of it. Held by a Master of the Art.
+        heldBy: 3
+      Warden of the Threshold:
+        description: >-
+          Examiner of aspirants, and the last check before an oath is taken. Held by a Master of the Art.
+        heldBy: 3
+      Sekeros:
+        description: >-
+          Investigator of the tradition's own—unlicensed practice, broken oaths, and worse. Held by an Adept or a Master of the Art.
+        heldBy: 2
+      Frenkos:
+        description: >-
+          Keeper of the tradition's endowment, its houses and its stipends. Held by a Master of the Art.
+        heldBy: 3
+      Envoy:
+        description: >-
+          The tradition's representative to a court or a rival school. Held by an Adept or a Master of the Art.
+        heldBy: 2
+      Keeper of the Tradition:
+        description: >-
+          Holding one of its bodies of knowledge or one of its houses, and answerable for its continuance. Held by a Master of the Art.
+        heldBy: 3
   seat: null
   population: {actual: null}
   economy: []
@@ -98,7 +118,7 @@ The sympathy with Sideris is one of _patience_. Water adapts and Metal endures; 
 
 ## The Zulen Hidalis
 
-The **Zulen Hidalis**—the Fellowship of Water—is patient, adaptable, and valued as mediators in the Order's internal disputes. Its members are less politically ambitious than the Pirethos fellowship, but their influence runs deeper than their formal power might suggest: when two factions on a chapter council cannot agree, it is often a Hidalis _marendos_ (master) who brokers the compromise.
+The **Zulen Hidalis**—the Fellowship of Water—is patient, adaptable, and valued as mediators in the Order's internal disputes. Its members are less politically ambitious than the Pirethos fellowship, but their influence runs deeper than their formal power might suggest: when two factions on a chapter council cannot agree, it is often a Hidalis marendos (master) who brokers the compromise.
 
 The fellowship's internal culture prizes empathy, diagnostic skill, and the ability to read situations before acting. Advancement is less competitive than in Pirethos; the fellowship tends toward consensus and seniority. Its members serve disproportionately in the College of Divination and in healing roles, and many chapter houses rely on their Hidalis practitioners to manage relationships with local communities—the healer-mage who tends to the sick children of a provincial town does more for the Order's reputation than a dozen operations of [[affiliation-sekran|The Arcane Inquisition]] (the Sekran).
 

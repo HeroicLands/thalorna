@@ -29,10 +29,14 @@ data:
         description: >-
           Of the royal family or one of the handful of exalted houses, immediately below the throne.
     offices:
-      Legha'lutu or Zabet'lutu: >-
-        Master or mistress of an estate, holding a manor, its lands and its attached village. Held by a Zabu.
-      Halzi'a: >-
-        Governs a selat, commanding its levies, collecting its taxes and dispensing its justice. Held by a Zabu.
+      Legha'lutu or Zabet'lutu:
+        description: >-
+          Master or mistress of an estate, holding a manor, its lands and its attached village. Held by a Zabu.
+        heldBy: 1
+      Halzi'a:
+        description: >-
+          Governs a selat, commanding its levies, collecting its taxes and dispensing its justice. Held by a Zabu.
+        heldBy: 1
   range: [aukhelathrgq]
   seat: null
   population: {actual: 0}

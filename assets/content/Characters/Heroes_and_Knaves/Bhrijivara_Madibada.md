@@ -471,7 +471,7 @@ Rite and Learning
 ### Weaknesses
 
 Age
-: He is sixty-five and has not walked a season's path in fifteen years.
+: He is sixty-four and has not walked a season's path in fifteen years.
 
 Secrecy
 : He has told no keeper why the felling-line is closed, and the younger keepers have begun to ask.

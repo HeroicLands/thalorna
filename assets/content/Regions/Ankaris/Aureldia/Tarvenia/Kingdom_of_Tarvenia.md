@@ -39,14 +39,22 @@ data:
         description: >-
           Of a house that holds land in Asturath, Galvaren or Lyenrik and brings its own banner to the ban of Tarvénia. The head of the house has a place on the benches of the High Hall.
     offices:
-      High King: >-
-        Held by a Lord, elected in the High Hall at Lezkora by two voices in every three of the electors, and holding until death or until enough lords come up to Lezkora to put out the hearth and elect another. Swears the terms of the crown at the hall's oath stone: calls the ban only against an enemy from outside Tarvénia, judges between lords who bring him their quarrel, keeps the charter of the Free City of Valthari and the old arrangement with the Free Territory of Eskarath, and takes nothing from any lord's land that the terms do not allow.
-      Elector: >-
-        Held by a Lord. A lord of Asturath, Galvaren or Lyenrik who brings his own banner to the ban and has his own place on the High Hall's benches. When the crown falls vacant he climbs to Lezkora with twelve sworn men, may name a candidate, and gives his voice aloud at the oath stone.
-      Keeper of the Hall: >-
-        Held by a Freeman or above, appointed by the High King. Lives at the High Hall at Lezkora, keeps its benches, its roof, its hearth and the chest of its roll, opens it to the lords, and puts out the hearth when a High King dies.
-      Herald of the Crown: >-
-        Held by a Freeman or above. Carries the crown's word to the lords, and rides to every lord with a seat in the High Hall when a High King dies.
+      High King:
+        description: >-
+          Held by a Lord, elected in the High Hall at Lezkora by two voices in every three of the electors, and holding until death or until enough lords come up to Lezkora to put out the hearth and elect another. Swears the terms of the crown at the hall's oath stone: calls the ban only against an enemy from outside Tarvénia, judges between lords who bring him their quarrel, keeps the charter of the Free City of Valthari and the old arrangement with the Free Territory of Eskarath, and takes nothing from any lord's land that the terms do not allow.
+        heldBy: 5
+      Elector:
+        description: >-
+          Held by a Lord. A lord of Asturath, Galvaren or Lyenrik who brings his own banner to the ban and has his own place on the High Hall's benches. When the crown falls vacant he climbs to Lezkora with twelve sworn men, may name a candidate, and gives his voice aloud at the oath stone.
+        heldBy: 5
+      Keeper of the Hall:
+        description: >-
+          Held by a Freeman or above, appointed by the High King. Lives at the High Hall at Lezkora, keeps its benches, its roof, its hearth and the chest of its roll, opens it to the lords, and puts out the hearth when a High King dies.
+        heldBy: 2
+      Herald of the Crown:
+        description: >-
+          Held by a Freeman or above. Carries the crown's word to the lords, and rides to every lord with a seat in the High Hall when a High King dies.
+        heldBy: 2
   seat: lezkora
   population: {actual: 3500000}
   territorial_population: {actual: 3500000}

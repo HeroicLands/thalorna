@@ -42,6 +42,7 @@ data:
     brow: {straight: 4, heavy: 3, bushy: 2, thin: 1}
     mouth: {thin: 3, wide: 2, full: 2, small: 1}
     height: {female: {min: 5' 0", max: 5' 8"}, male: {min: 5' 4", max: 6' 1"}}
+  english: {demonym: "Osket", reading: "OS-ket", plural: "Osket"}
 
 # terran_analog: "The Himalaya, Karakoram, Pamir and Tian Shan wall (the Grazian Mountains analogue): hereditary holders of mountain crossings. Carries over: yak and horse herding, tolls on caravans at the cols, the hearth as the only unit of authority. Departs: a crossing is held by descent and standing comes from the road, selling a road is the one capital offense, and a personal name is one word taken from weather, ground, beast or condition."
 ---

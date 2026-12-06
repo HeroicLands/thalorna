@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Zezabu Gasezabu is a 41-year-old woman who stands 5'5" tall with a light build. She has dark brown skin, black hair, and amber eyes.
+Zezabu Gasezabu is a 40-year-old woman who stands 5'5" tall with a light build. She has dark brown skin, black hair, and amber eyes.
 
 # Dossier {#dossier}
 

@@ -31,16 +31,26 @@ data:
         description: >-
           Keeps a licensed house that lends, stores and brokers for the caravan trade, and answers to the board for its dealings.
     offices:
-      First of the Board: >-
-        Held by a Freeman or a Factor who sits as a Member of the Board, elected by the board for a term of two years. Presides over the board and holds the town's seal.
-      Member of the Board: >-
-        Held by a Freeman or a Factor, chosen by the factors and the caravanserai keepers of the town. Sits on the Guild Board.
-      Warden of the Weights: >-
-        Held by a Freeman or a Factor who sits as a Member of the Board, named by the board. Keeps the weigh-house and its measurers, hears oaths of broken bargains, and keeps the Forgetting.
-      Clerk of the Forgetting: >-
-        Held by a Freeman named by the Warden. Enters the names on the Forgetting and keeps the board's books.
-      Keeper of the Quay: >-
-        Held by a Factor named by the board. Berths the ferries, collects the landing dues on every sealed bale and keeps the watch at the quay and the gate.
+      First of the Board:
+        description: >-
+          Held by a Freeman or a Factor who sits as a Member of the Board, elected by the board for a term of two years. Presides over the board and holds the town's seal.
+        heldBy: 2
+      Member of the Board:
+        description: >-
+          Held by a Freeman or a Factor, chosen by the factors and the caravanserai keepers of the town. Sits on the Guild Board.
+        heldBy: 2
+      Warden of the Weights:
+        description: >-
+          Held by a Freeman or a Factor who sits as a Member of the Board, named by the board. Keeps the weigh-house and its measurers, hears oaths of broken bargains, and keeps the Forgetting.
+        heldBy: 2
+      Clerk of the Forgetting:
+        description: >-
+          Held by a Freeman named by the Warden. Enters the names on the Forgetting and keeps the board's books.
+        heldBy: 2
+      Keeper of the Quay:
+        description: >-
+          Held by a Factor named by the board. Berths the ferries, collects the landing dues on every sealed bale and keeps the watch at the quay and the gate.
+        heldBy: 3
   seat: pashinar
   population: {actual: null}
   territorial_population: {actual: 12000}

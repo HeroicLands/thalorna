@@ -30,10 +30,14 @@ data:
         description: >-
           Master of a hull who sails against the guilds' cargoes and answers the flotilla's signals, outlawed by the Grand Council or with a warrant on its way, and entitled to sit in any council of the captains.
     offices:
-      Speaker of the Council: >-
-        Held by a Free Captain, chosen by the captains present when a council meets, for that council alone. Calls each matter, counts the voices and has none of her own.
-      Keeper of the Receipts: >-
-        Held by a Free Captain, chosen by a council. Keeps the receipts the Hitusuni gave the flotilla for its prize cargoes, and decides with the council when one is to be presented.
+      Speaker of the Council:
+        description: >-
+          Held by a Free Captain, chosen by the captains present when a council meets, for that council alone. Calls each matter, counts the voices and has none of her own.
+        heldBy: 2
+      Keeper of the Receipts:
+        description: >-
+          Held by a Free Captain, chosen by a council. Keeps the receipts the Hitusuni gave the flotilla for its prize cargoes, and decides with the council when one is to be presented.
+        heldBy: 2
   seat: null
   range: [taruzelrgn]
   population: {actual: 900}

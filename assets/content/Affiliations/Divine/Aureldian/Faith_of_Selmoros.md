@@ -39,8 +39,10 @@ data:
         description: >-
           Held by one among the Limori; the hierarchy is defined by wisdom and philosophical depth rather than administrative rank.
     offices:
-      Kolsarnor: >-
-        Held by one among the Limori; the hierarchy is defined by wisdom and philosophical depth rather than administrative rank.
+      Kolsarnor:
+        description: >-
+          Held by one among the Limori; the hierarchy is defined by wisdom and philosophical depth rather than administrative rank.
+        heldBy: 3
       Limor: >-
         The Threshold Keepers—twenty or thirty ordained priests across the cities of western Ankaris, who perform funeral rites and keep the temple records of the dead.
       Novices of the Silent Watch: >-

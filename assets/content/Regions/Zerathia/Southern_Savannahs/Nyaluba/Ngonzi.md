@@ -37,16 +37,26 @@ data:
         description: >-
           Senior of the households of one stretch of highland, who settles terrace, herd and boundary.
     offices:
-      Paramount of the Ngonzi: >-
-        Heads the clan, speaks for it at the Great Lubemo, and answers to the other four clans for the welcome of the delegations at Heto Lubemo. Held by an Elder of the Terraces.
-      Guardian of Heto Lubemo: >-
-        Eagle-shaman who holds the enclosure where the Lubemo sits. Makes the offerings that keep the Lubemo welcome and receives the delegations at its wall. Held by a Kinsman of the Eagle or above.
-      Master of the Gold: >-
-        Holds the clan's goldwork, the panning of the highland rivers and the order in which ingots go north. Held by a Smith or an Elder of the Terraces.
-      Griot of the Ngonzi: >-
-        Keeps the eagle genealogies and the clan's account of whose dead the builders were. Held by a Kinsman of the Eagle or above.
-      Guardian: >-
-        Eagle-shaman who holds one Old Heto and no other, makes its offerings and says who enters. Held by a Kinsman of the Eagle or above.
+      Paramount of the Ngonzi:
+        description: >-
+          Heads the clan, speaks for it at the Great Lubemo, and answers to the other four clans for the welcome of the delegations at Heto Lubemo. Held by an Elder of the Terraces.
+        heldBy: 4
+      Guardian of Heto Lubemo:
+        description: >-
+          Eagle-shaman who holds the enclosure where the Lubemo sits. Makes the offerings that keep the Lubemo welcome and receives the delegations at its wall. Held by a Kinsman of the Eagle or above.
+        heldBy: 2
+      Master of the Gold:
+        description: >-
+          Holds the clan's goldwork, the panning of the highland rivers and the order in which ingots go north. Held by a Smith or an Elder of the Terraces.
+        heldBy: 3
+      Griot of the Ngonzi:
+        description: >-
+          Keeps the eagle genealogies and the clan's account of whose dead the builders were. Held by a Kinsman of the Eagle or above.
+        heldBy: 2
+      Guardian:
+        description: >-
+          Eagle-shaman who holds one Old Heto and no other, makes its offerings and says who enters. Held by a Kinsman of the Eagle or above.
+        heldBy: 2
   seat: ndelushivlg
   population: {actual: 300000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]

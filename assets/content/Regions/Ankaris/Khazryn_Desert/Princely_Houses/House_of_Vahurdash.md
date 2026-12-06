@@ -33,12 +33,18 @@ data:
         description: >-
           A senior settler whose counsel binds the head in practice if not in form. Most of the elders came to the rim in the first seasons of the settlement.
     offices:
-      Head of the House of Vahurdash: >-
-        Held by a Kinsman of the House, by the acclamation of the settlers. Governs the town and sits at the Council of the Princes.
-      Steward of the House: >-
-        Held by a Kinsman of the House. Runs the house's household and sits beside the head whenever he receives an outsider.
-      Keeper of the Channel: >-
-        Held by an Elder of the House. Counts the days the water runs, shares the flow between the stretches, and says which household clears which.
+      Head of the House of Vahurdash:
+        description: >-
+          Held by a Kinsman of the House, by the acclamation of the settlers. Governs the town and sits at the Council of the Princes.
+        heldBy: 2
+      Steward of the House:
+        description: >-
+          Held by a Kinsman of the House. Runs the house's household and sits beside the head whenever he receives an outsider.
+        heldBy: 2
+      Keeper of the Channel:
+        description: >-
+          Held by an Elder of the House. Counts the days the water runs, shares the flow between the stretches, and says which household clears which.
+        heldBy: 3
   seat: vahurdash
   population: {actual: 400}
   economy: []

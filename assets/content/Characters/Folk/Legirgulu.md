@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Legirgulu is a 42-year-old woman who stands 6'2" tall with a heavy build. She has brown skin, black hair, and amber eyes.
+Legirgulu is a 41-year-old woman who stands 6'2" tall with a heavy build. She has brown skin, black hair, and amber eyes.
 
 # Dossier {#dossier}
 

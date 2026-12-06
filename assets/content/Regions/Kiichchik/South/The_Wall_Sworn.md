@@ -29,14 +29,22 @@ data:
         description: >-
           A brother of the wall, who holds its towers, marches with the companies and is owed a grave at its foot.
     offices:
-      First of the Wall: >-
-        Holds the order's rolls of wall-names and its burial ground, and speaks for it to the Sh'ukelmah and to the Ts'enmah's envoys. Held by a Wall-Sworn.
-      Captain of the Wall: >-
-        Commands a town's Wall-Sworn on its walls and in the field, and names the Guides for each escort. Held by a Wall-Sworn.
-      Guide of the Flats: >-
-        Leads an expedition from Q'aptel'ul Ne'ok across Q'aptel Tsa'kul to the north gate of Shelem Ch'alish, and brings the escort home. Held by a Wall-Sworn.
-      Keeper of the Wall-Names: >-
-        Keeps in memory every wall-name the order has given and the name each man set aside, and says neither to anyone outside the order. Held by a Wall-Sworn.
+      First of the Wall:
+        description: >-
+          Holds the order's rolls of wall-names and its burial ground, and speaks for it to the Sh'ukelmah and to the Ts'enmah's envoys. Held by a Wall-Sworn.
+        heldBy: 2
+      Captain of the Wall:
+        description: >-
+          Commands a town's Wall-Sworn on its walls and in the field, and names the Guides for each escort. Held by a Wall-Sworn.
+        heldBy: 2
+      Guide of the Flats:
+        description: >-
+          Leads an expedition from Q'aptel'ul Ne'ok across Q'aptel Tsa'kul to the north gate of Shelem Ch'alish, and brings the escort home. Held by a Wall-Sworn.
+        heldBy: 2
+      Keeper of the Wall-Names:
+        description: >-
+          Keeps in memory every wall-name the order has given and the name each man set aside, and says neither to anyone outside the order. Held by a Wall-Sworn.
+        heldBy: 2
   seat: qptlulneok
   population: {actual: null}
   economy: []

@@ -41,22 +41,38 @@ data:
         description: >-
           Takes apprentices and holds the tribe's long memory of its compacts, deeply respected and not a ruler—leadership sits with the elders and the council.
     offices:
-      Elder Shaman: >-
-        Holder of the tribe's long memory of its compacts, and the one who judges who may be taken as apprentice. Held by an Elder Shaman.
-      Shaman: >-
-        The tribe's negotiator with its Kindred, expected to act for the tribe as a whole and exiled if the power is turned to private ends. Held by a Shaman or an Elder Shaman.
-      Beast-Speaker: >-
-        Shaman whose rapport is strongest with the animal-kin; addresses the hunt-rites. Held by a Shaman or an Elder Shaman.
-      Water-Speaker: >-
-        Shaman whose rapport is strongest with the river-mothers and lake-spirits; consulted on crossing, drowning and cleansing. Held by a Shaman or an Elder Shaman.
-      Death-Speaker: >-
-        Shaman whose rapport is with the spirits of the dead; commends the departed to the river-mother who will carry them or the stone-warder who will keep their bones. Held by a Shaman or an Elder Shaman.
-      Song-Keeper: >-
-        Holder of the songs by which the Kindred are addressed, thanked and warded, in a tradition that writes nothing down. Held by a Shaman or an Elder Shaman.
-      Fire-Tender: >-
-        Keeper of the fire and smoke the rites are conducted through, and of what may be burned for which Kindred. Held by an Apprentice or above.
-      Warder: >-
-        Charged with the protective songs and objects carried against the hostile Kindred, and with knowing whose territory must not be entered. Held by a Shaman or an Elder Shaman.
+      Elder Shaman:
+        description: >-
+          Holder of the tribe's long memory of its compacts, and the one who judges who may be taken as apprentice. Held by an Elder Shaman.
+        heldBy: 5
+      Shaman:
+        description: >-
+          The tribe's negotiator with its Kindred, expected to act for the tribe as a whole and exiled if the power is turned to private ends. Held by a Shaman or an Elder Shaman.
+        heldBy: 4
+      Beast-Speaker:
+        description: >-
+          Shaman whose rapport is strongest with the animal-kin; addresses the hunt-rites. Held by a Shaman or an Elder Shaman.
+        heldBy: 4
+      Water-Speaker:
+        description: >-
+          Shaman whose rapport is strongest with the river-mothers and lake-spirits; consulted on crossing, drowning and cleansing. Held by a Shaman or an Elder Shaman.
+        heldBy: 4
+      Death-Speaker:
+        description: >-
+          Shaman whose rapport is with the spirits of the dead; commends the departed to the river-mother who will carry them or the stone-warder who will keep their bones. Held by a Shaman or an Elder Shaman.
+        heldBy: 4
+      Song-Keeper:
+        description: >-
+          Holder of the songs by which the Kindred are addressed, thanked and warded, in a tradition that writes nothing down. Held by a Shaman or an Elder Shaman.
+        heldBy: 4
+      Fire-Tender:
+        description: >-
+          Keeper of the fire and smoke the rites are conducted through, and of what may be burned for which Kindred. Held by an Apprentice or above.
+        heldBy: 3
+      Warder:
+        description: >-
+          Charged with the protective songs and objects carried against the hostile Kindred, and with knowing whose territory must not be entered. Held by a Shaman or an Elder Shaman.
+        heldBy: 4
   seat: null
   population: {actual: null}
   economy: []

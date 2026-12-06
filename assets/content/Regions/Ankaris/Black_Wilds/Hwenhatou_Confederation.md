@@ -33,8 +33,10 @@ data:
         description: >-
           The one man the tribes swear to, who commands them all.
     offices:
-      War-Leader: >-
-        Held at the third rung by the man the tribes swear to, commanding every sworn tribe and its riders in war.
+      War-Leader:
+        description: >-
+          Held at the third rung by the man the tribes swear to, commanding every sworn tribe and its riders in war.
+        heldBy: 3
   seat: null
   range: [blackwilds, kwozhngmrch]
   population: {actual: null}

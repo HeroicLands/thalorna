@@ -408,7 +408,7 @@ Praveshika holds the office of **Handler** in [[affiliation-twilighths|the Twili
 
 ### The Present
 
-She is forty-seven and wears gray silk. She debriefs each Companion in a small room with one chair at [[place-sandyagrha|the House of the Long Evening]], where the Mistress of the Long Evening is dying and three candidates contest the succession, each holding a different part of what the House knows about the last king.
+She is forty-six and wears gray silk. She debriefs each Companion in a small room with one chair at [[place-sandyagrha|the House of the Long Evening]], where the Mistress of the Long Evening is dying and three candidates contest the succession, each holding a different part of what the House knows about the last king.
 
 ## Psyche
 

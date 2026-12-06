@@ -413,7 +413,7 @@ Nakshavit holds the office of **Ganoka** in [[affiliation-srvdmthjnpd|Sarveda Mo
 
 ### The Present
 
-He is forty-nine and reads the bar from the landing before every meeting, with a pilot's tide-slate at his hip. The anchorage dues are the sabhra's largest revenue, and every master who pays them on arrival argues about them afterward, so his reckonings are quoted against him in the landing-house more often than in the temple.
+He is forty-eight and reads the bar from the landing before every meeting, with a pilot's tide-slate at his hip. The anchorage dues are the sabhra's largest revenue, and every master who pays them on arrival argues about them afterward, so his reckonings are quoted against him in the landing-house more often than in the temple.
 
 ## Psyche
 

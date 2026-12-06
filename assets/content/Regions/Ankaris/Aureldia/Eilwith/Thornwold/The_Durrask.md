@@ -144,6 +144,7 @@ data:
   parents: []
   relations: {kngdmldrth: nemesis, kingdmdnvr: nemesis, repblcndrth: nemesis}
   packFolder: eilwith
+  english: {demonym: "Durrask", reading: "DUR-ask", plural: "Durrask"}
 sohl: {system: {commonSkills: [peshtarilng]}}
 ---
 

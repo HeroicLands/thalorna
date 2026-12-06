@@ -462,7 +462,7 @@ At twenty-five, Shilabir became a master himself and began taking on oversight o
 
 ### Current Circumstances
 
-Now at thirty-six, Shilabir occupies a complex position. He is a senior foreman for the Merchant Collective but maintains his membership in the miners' shrena, understanding the importance of solidarity with ordinary workers. He oversees one of the most productive mines in [[place-vedyarargn|Vedyara]] and has trained numerous younger miners in his methods. He lives modestly despite the reasonable income his position provides, contributing much of his earnings to a fund that supports miners who have been injured or displaced by accidents or hard times. Yet recent changes in the mining trade—the introduction of new, more dangerous extraction techniques and pressure from the Merchant Collective to put profit before safety—have troubled him deeply.
+Now at thirty-five, Shilabir occupies a complex position. He is a senior foreman for the Merchant Collective but maintains his membership in the miners' shrena, understanding the importance of solidarity with ordinary workers. He oversees one of the most productive mines in [[place-vedyarargn|Vedyara]] and has trained numerous younger miners in his methods. He lives modestly despite the reasonable income his position provides, contributing much of his earnings to a fund that supports miners who have been injured or displaced by accidents or hard times. Yet recent changes in the mining trade—the introduction of new, more dangerous extraction techniques and pressure from the Merchant Collective to put profit before safety—have troubled him deeply.
 
 ## Psyche
 

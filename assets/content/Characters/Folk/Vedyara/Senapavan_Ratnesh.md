@@ -437,7 +437,7 @@ Senapavan holds the office of **Senoni** in [[affiliation-suvrgrjnpd|the Janpoda
 
 ### The Present
 
-He is forty-six. The gold is read aloud at the rail every new moon, and the janpoda is wealthy by janpoda standards, so the road is always watched. He wants the road kept in his own sight and does not delegate the cairn.
+He is forty-five. The gold is read aloud at the rail every new moon, and the janpoda is wealthy by janpoda standards, so the road is always watched. He wants the road kept in his own sight and does not delegate the cairn.
 
 ## Psyche
 

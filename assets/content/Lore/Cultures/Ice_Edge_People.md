@@ -74,6 +74,7 @@ data:
     brow: {straight: 5, thin: 3, arched: 1}
     mouth: {full: 3, small: 3, thin: 2, wide: 1}
     height: {female: {min: 4' 8", max: 5' 2"}, male: {min: 5' 0", max: 5' 6"}}
+  english: {demonym: "Ice-Edge People", reading: "ISE-ej PEE-pul", plural: "Ice-Edge People"}
 
 # terran_analog: "The Central Alaskan Yup'ik of the Bering Sea coast and the Yukon-Kuskokwim delta above all, with the Iñupiat of the northern whaling villages, the King Islanders and the early Thule. Carries over: the kayak and the umiak, the toggling harpoon and the sealskin float, the qasgiq where men and boys lived and the women's houses, the Bladder Festival, the Feast for the Dead, the Messenger Feast and the masked dances of Agayuyaraq, the seal's drink of fresh water, the first-catch distribution, naming after the recently dead, the Bow and Arrow Wars between regional groups and the bone-plate armor of the Bering Sea, the umialik whaling captain, and the Thule expansion east across the Arctic at the expense of the Dorset, whom Inuit tradition remembers as the Tuniit. Departs: the Messenger Feast is held to have ended the wars, a feud is settled by giving the dead man's name to a child of the killer's family, and the Taking is the culture's own named sin."
 ---

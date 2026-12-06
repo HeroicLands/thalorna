@@ -37,11 +37,11 @@ data:
       unresolved: [how many riders the war-house put on the field]
 ---
 
-[[place-zargandur|Zargandur]] was the war-city of the [[lore-khazrynclt|Tellumi]], and it was the first the [[affiliation-tribestrzd|Tribes of Atarzád]] took in The Fall of Zargandur.
+[[place-zargandur|Zargandur]] was the war-city of the [[lore-khazrynclt|Tellumi]], and it was the first city the [[affiliation-tribestrzd|Tribes of Atarzád]] took.
 
 ## The Last Morning
 
-In the second year of [Turem]{.name data-type="lore/history"}, the Breaking, about 620 AF, the war-house's cavalry rode out of the north gate to meet the [Zhoqarod]{.name data-type="affiliation/polity"} host on the pasture. It was the strongest cavalry in the belt. It was killed there to the last rider, the house's princes among them, and the city fell by noon.
+In the second year of [[lore-turembrkng|the Breaking]], _Turem_, about 620 AF, the war-house's cavalry rode out of the north gate to meet the [Zhoqarod]{.name data-type="affiliation/polity"} host on the pasture. It was the strongest cavalry in the belt. It was killed there to the last rider, the house's princes among them, and the city fell by noon.
 
 ## What Was Left
 
@@ -54,6 +54,12 @@ The Atarzád gave their own dead to the flame that night. The Tellumi dead were 
 
 [[place-zargandur|Zargandur]]
 : the city it opened the war for
+
+[[lore-turembrkng|The Breaking]]
+: the war it opened
+
+[[lore-turemrecital|The Recitation of the Breaking]]
+: the second year as the House of Zargandur recites it
 
 [[lore-khazrynclt|The Tellumi]]
 : who call the war Turem, the Breaking

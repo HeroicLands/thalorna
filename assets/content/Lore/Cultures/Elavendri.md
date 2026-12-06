@@ -24,6 +24,13 @@ data:
     - name: "memory-shaping"
       definition: "A bardic art that works through voice and narrative on memory"
     - {name: "song-binding", definition: "A bardic art that binds through song"}
+    - name: "Araelwen"
+      definition: "A thin place the Áelendan hold sacred, tied to the fae and forbidden to every outsider; the same word in the plural"
+    - {name: "lirthelkon"}
+    - {name: "ólvarne"}
+    - name: "salvegeiland"
+      definition: 'The Grove-Warden, "the tree-keeper": a dreadspawn in the shape of an old oak that keeps a grove with a dryad in the northern woods'
+    - {name: "sorhand"}
   appearanceProfile:
     frame: {light: 4, medium: 5, heavy: 2}
     eye_color: {green: 4, blue: 3, brown: 3, grey: 2, hazel: 2, amber: 1}
@@ -45,6 +52,7 @@ data:
     brow: {arched: 4, thin: 3, straight: 2}
     mouth: {thin: 3, full: 3, small: 2, wide: 1}
     height: {female: {min: 5' 3", max: 6' 0"}, male: {min: 5' 6", max: 6' 4"}}
+  english: {demonym: "Elavendrian", reading: "el-uh-VEN-dree-un", land: "Elavendria"}
 
 # terran_analog: "Northern France and Switzerland (the Pelwar courtly sphere with its bardic colleges and an Alpine highland interior). Carries over: courtly aristocratic houses, bards, mountain monasteries and highland kin peoples. Departs: the Élavendri live openly beside the Elder Races, and the ancestor tribes (Áelendan) hold the ranges as pact-bound keepers of the old ways."
 ---

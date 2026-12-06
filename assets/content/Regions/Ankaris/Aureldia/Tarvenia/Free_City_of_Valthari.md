@@ -35,34 +35,62 @@ data:
         description: >-
           A Freeman enrolled as a master in one of the city's chartered trades, answerable to the trade for his work and his apprentices, and bound with it to raise militia for the walls.
     offices:
-      First of the Council: >-
-        Held by a Freeman of the City who holds a Councilor's seat, elected by the Konsezarath for a fixed term. Presides over the council, holds the city's seal and speaks for the city when the council has agreed what to say.
-      Chancellor: >-
-        Held by a Freeman of the City who holds a Councilor's seat, named by the Konsezarath. Keeps the royal charter, the city's treaties and its letters in the charter room of the Charter Hall.
-      Treasurer: >-
-        Held by a Freeman of the City who holds a Councilor's seat, named by the Konsezarath. Keeps the customs, the tolls and the loans the city raises against them.
-      Harbormaster: >-
-        Held by a Freeman of the City, named by the Konsezarath. Keeps the port, its pilots and its wharves, and levies the dues on every hull that crosses the bar.
-      Master of the Mint: >-
-        Held by a Freeman of the City, named by the Konsezarath. Keeps the coin struck in the city's name and the standard it is struck to.
-      Consul Abroad: >-
-        Held by a Freeman of the City who is a House Factor, named by the Konsezarath. Keeps the city's seal in a foreign port, and settles there the trade disputes of the city's merchants.
-      Captain of the Watch: >-
-        Held by a Freeman of the City, named by the Konsezarath. Commands the _zórala_, the watch that keeps the streets and the quays, and the militia the chartered trades raise for the walls.
-      Warden of the Weights: >-
-        Held by a Freeman of the City, named by the Konsezarath. Keeps the standard measures and weights in the weighing room of the Charter Hall, fines short weight, false measure and debased coin, and forfeits the goods.
-      Guild Master: >-
-        Held by a Master of a Trade, elected by the Masters of his trade. Speaks for the trade before the Konsezarath.
-      Arbitrator: >-
-        Held by a Freeman of the City, sworn at the Charter Hall. Hears disputes between houses on the Arbitrators' bench under the commercial custom, and the Konsezarath enforces the ruling.
-      Reeve of Threskon: >-
-        Held by a Freeman of the City who heads a house owning pans at Threskon, named by the Konsezarath each year. Governs the salt town for the city, keeps its order and takes its dues.
-      Councilor: >-
-        A House Head sitting on the Konsezarath, by weight of the house behind him. Held by a Freeman of the City who heads a house.
-      House Head: >-
-        The head of a merchant house, answerable for its capital and its name. A head of a house on the Roll of Great Houses votes for the seats of the Konsezarath. Held by a Freeman of the City.
-      House Factor: >-
-        Managing the affairs of one of the merchant houses: its warehouses, its ships, its correspondents abroad. Held by a Freeman of the City.
+      First of the Council:
+        description: >-
+          Held by a Freeman of the City who holds a Councilor's seat, elected by the Konsezarath for a fixed term. Presides over the council, holds the city's seal and speaks for the city when the council has agreed what to say.
+        heldBy: 3
+      Chancellor:
+        description: >-
+          Held by a Freeman of the City who holds a Councilor's seat, named by the Konsezarath. Keeps the royal charter, the city's treaties and its letters in the charter room of the Charter Hall.
+        heldBy: 3
+      Treasurer:
+        description: >-
+          Held by a Freeman of the City who holds a Councilor's seat, named by the Konsezarath. Keeps the customs, the tolls and the loans the city raises against them.
+        heldBy: 3
+      Harbormaster:
+        description: >-
+          Held by a Freeman of the City, named by the Konsezarath. Keeps the port, its pilots and its wharves, and levies the dues on every hull that crosses the bar.
+        heldBy: 3
+      Master of the Mint:
+        description: >-
+          Held by a Freeman of the City, named by the Konsezarath. Keeps the coin struck in the city's name and the standard it is struck to.
+        heldBy: 3
+      Consul Abroad:
+        description: >-
+          Held by a Freeman of the City who is a House Factor, named by the Konsezarath. Keeps the city's seal in a foreign port, and settles there the trade disputes of the city's merchants.
+        heldBy: 3
+      Captain of the Watch:
+        description: >-
+          Held by a Freeman of the City, named by the Konsezarath. Commands the _zórala_, the watch that keeps the streets and the quays, and the militia the chartered trades raise for the walls.
+        heldBy: 3
+      Warden of the Weights:
+        description: >-
+          Held by a Freeman of the City, named by the Konsezarath. Keeps the standard measures and weights in the weighing room of the Charter Hall, fines short weight, false measure and debased coin, and forfeits the goods.
+        heldBy: 3
+      Guild Master:
+        description: >-
+          Held by a Master of a Trade, elected by the Masters of his trade. Speaks for the trade before the Konsezarath.
+        heldBy: 4
+      Arbitrator:
+        description: >-
+          Held by a Freeman of the City, sworn at the Charter Hall. Hears disputes between houses on the Arbitrators' bench under the commercial custom, and the Konsezarath enforces the ruling.
+        heldBy: 3
+      Reeve of Threskon:
+        description: >-
+          Held by a Freeman of the City who heads a house owning pans at Threskon, named by the Konsezarath each year. Governs the salt town for the city, keeps its order and takes its dues.
+        heldBy: 3
+      Councilor:
+        description: >-
+          A House Head sitting on the Konsezarath, by weight of the house behind him. Held by a Freeman of the City who heads a house.
+        heldBy: 3
+      House Head:
+        description: >-
+          The head of a merchant house, answerable for its capital and its name. A head of a house on the Roll of Great Houses votes for the seats of the Konsezarath. Held by a Freeman of the City.
+        heldBy: 3
+      House Factor:
+        description: >-
+          Managing the affairs of one of the merchant houses: its warehouses, its ships, its correspondents abroad. Held by a Freeman of the City.
+        heldBy: 3
   seat: valthari
   population: {actual: 300000}
   territorial_population: {actual: 300000}

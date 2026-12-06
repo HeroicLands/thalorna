@@ -33,8 +33,10 @@ data:
         description: >-
           An advocate the masters have voted into their number, who teaches in his own right, gives the academy's opinion when the justices ask for it and votes in the choice of the Rector.
     offices:
-      Rector: >-
-        Held by a Master of Law, chosen by the masters for life. Keeps the academy's roll and its charter, licenses advocates on the masters' vote, and carries the academy's opinions to the Justiciar.
+      Rector:
+        description: >-
+          Held by a Master of Law, chosen by the masters for life. Keeps the academy's roll and its charter, licenses advocates on the masters' vote, and carries the academy's opinions to the Justiciar.
+        heldBy: 3
   seat: aureliane
   population: {actual: null}
   economy: []

@@ -54,6 +54,7 @@ data:
     brow: {arched: 3, bushy: 3, heavy: 2, straight: 1}
     mouth: {full: 4, wide: 2, thin: 2}
     height: {female: {min: 5' 2", max: 6' 0"}, male: {min: 5' 4", max: 6' 3"}}
+  english: {demonym: "Atarzad", reading: "ah-tar-ZAHD", plural: "Atarzad", land: "Atarzad"}
 
 # terran_analog: "The Israelites of the Exodus and the Conquest, seen from inside: a twelve-tribe people out of bondage, a covenant that forbids images and kings, judges raised for one crisis, a promised land taken from an older urban people. Carries over: genealogy as membership, dietary law, first fruits and pilgrimage, prophets the council cannot place. Departs: a monolatrous fire-cult inside a wider pantheon, the household flame as the term of the land-grant, and the dead given to the fire."
 ---
@@ -68,7 +69,7 @@ The Covenant is short, and every child has it by heart before it can count:
 
 Each clause is a rule of daily life. The land lasts as long as a flame burns on a Flame-born hearth, so every Atarzád household keeps its fire, feeds it at sunrise and at sunset with the invocation every Ashaian household says, and does not let it die. A household whose fire goes out has broken the term of the Promise in its own house. It does not borrow coals from a neighbor; it carries new fire home from the tribe's fire-temple, before witnesses, and the street knows by evening.
 
-"Truth in your mouth" is the rest of the law in four words. Good is _ozhmar_, right order: the Covenant kept, the word honest, the hearth lit. Evil is _ghuzdak_, the lie, and the Atarzád count four kinds of it: the false word, the image, the other god and the king. A man who lies to the Council of the Twelve is repudiated. An image of Ataros, even a drawing of his flame, is a lie about him, which is why the fire-temples hold nothing but fire. Worship of any of the other eleven Ashaian gods is a lie told to the god who gave the land. A king is a lie about who rules the tribes, since the Covenant names Ataros as their only king.
+"Truth in your mouth" is the rest of the law in four words. Good is ozhmar, right order: the Covenant kept, the word honest, the hearth lit. Evil is ghuzdak, the lie, and the Atarzád count four kinds of it: the false word, the image, the other god and the king. A man who lies to the Council of the Twelve is repudiated. An image of Ataros, even a drawing of his flame, is a lie about him, which is why the fire-temples hold nothing but fire. Worship of any of the other eleven Ashaian gods is a lie told to the god who gave the land. A king is a lie about who rules the tribes, since the Covenant names Ataros as their only king.
 
 What the Atarzád value least is what their neighbors value most: being first. They do not deny that the [[lore-khazrynclt|Tellumi]] were in the belt before them. They deny that it matters, and a written deed, a tablet of descent or a centuries-old water-right weighs nothing against a promise from the Flame.
 
@@ -108,7 +109,7 @@ The year turns on [The Festival of the Promise]{.name data-type="lore/gathering"
 
 ## Where the Rezhul Ends and the Flame Begins
 
-The tribes have two authorities and keep them in different hands. Civil authority belongs to each tribe's hereditary chieftain, the _rezhul_, and the elders of its principal lineages, and above them to the _ghizolukhem_, the Council of the Twelve, which meets for six weeks each year at Beit-Shofár and has no presiding officer. Religious authority belongs to the _toqel_, the Keeper of the Unconsuming Flame, always an elder of the Burqalod, who reads the will of Ataros in the Flame, and to each tribe's senior priest, who sits at the Council for its priesthood.
+The tribes have two authorities and keep them in different hands. Civil authority belongs to each tribe's hereditary chieftain, the rezhul, and the elders of its principal lineages, and above them to the _ghizolukhem_, the Council of the Twelve, which meets for six weeks each year at Beit-Shofár and has no presiding officer. Religious authority belongs to the _toqel_, the Keeper of the Unconsuming Flame, always an elder of the Burqalod, who reads the will of Ataros in the Flame, and to each tribe's senior priest, who sits at the Council for its priesthood.
 
 A quarrel inside a lineage goes to its elder, and inside a tribe to its elders and its chieftain. A quarrel between tribes waits for the Council. Where Atarzád law meets the Tellumi quarter of a held city, the holding tribe's magistrate judges it, and the same magistrate collects the water-tax and the assessed taxes. The genealogies are kept by the lineages; the scriptural archive and the law-codes of Yotekhor are kept by the elders of the [Tozhirod]{.name data-type="affiliation/polity"}, the scholar-tribe. Each tribe raises its own share of the common treasury and presents it at the Council.
 

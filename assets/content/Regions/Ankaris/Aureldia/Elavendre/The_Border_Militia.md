@@ -37,12 +37,18 @@ data:
         description: >-
           Commands a company or a post's whole garrison under the crown's commission.
     offices:
-      Captain of the Border Militia: >-
-        Held by a Captain whom the crown names. Commands the sworn companies of the border and moves their serjeants between posts, and answers to the crown for the border's defense.
-      Hill-Captain of Valdun: >-
-        Held by a Captain who is a man of the hills. Calls the hill levy to muster at Valdun and leads it in the field, and answers to the Captain of the Border Militia.
-      Muster-Serjeant: >-
-        Held by a Serjeant. Keeps the levy rolls of a district and calls each village's turn to its post.
+      Captain of the Border Militia:
+        description: >-
+          Held by a Captain whom the crown names. Commands the sworn companies of the border and moves their serjeants between posts, and answers to the crown for the border's defense.
+        heldBy: 4
+      Hill-Captain of Valdun:
+        description: >-
+          Held by a Captain who is a man of the hills. Calls the hill levy to muster at Valdun and leads it in the field, and answers to the Captain of the Border Militia.
+        heldBy: 4
+      Muster-Serjeant:
+        description: >-
+          Held by a Serjeant. Keeps the levy rolls of a district and calls each village's turn to its post.
+        heldBy: 3
   seat: valdun
   population: {actual: null}
   territorial_population: {actual: null}

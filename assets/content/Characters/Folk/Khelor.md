@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Khelor is a 38-year-old man who stands 5'2" tall with a scant build. He has dark brown skin, dark brown hair, and dark brown eyes.
+Khelor is a 37-year-old man who stands 5'2" tall with a scant build. He has dark brown skin, dark brown hair, and dark brown eyes.
 
 # Dossier {#dossier}
 

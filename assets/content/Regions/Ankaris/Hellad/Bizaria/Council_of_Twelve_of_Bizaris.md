@@ -27,7 +27,9 @@ data:
         description: >-
           Heads one of the twelve greatest guilds of Bizaris, and by that sits on the Council of Twelve.
     offices:
-      "Councilor of the Twelve": "One of the twelve seats of the council, held by a Guild Head; the twelve govern the town together, with no single head, and negotiate precedence and resources among their guilds."
+      "Councilor of the Twelve":
+        description: "One of the twelve seats of the council, held by a Guild Head; the twelve govern the town together, with no single head, and negotiate precedence and resources among their guilds."
+        heldBy: 2
   seat: byzaris
   population: {actual: null}
   territorial_population: {actual: 5000}

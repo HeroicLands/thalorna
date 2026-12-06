@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Qeltiri is a 44-year-old woman who stands 5'7" tall with a light build. She has dark brown skin, dark brown hair, and brown eyes.
+Qeltiri is a 43-year-old woman who stands 5'7" tall with a light build. She has dark brown skin, dark brown hair, and brown eyes.
 
 # Dossier {#dossier}
 

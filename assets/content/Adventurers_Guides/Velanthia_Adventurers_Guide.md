@@ -145,7 +145,7 @@ Behind the three princes stand the officers who do the work. [[being-trvkmvrnch|
 
 ## What Gets a Newcomer into Trouble
 
-- **Answer the greeting.** The one who holds a place says _dobrogesh_, good guest, with a hand flat on the chest, and expects the word and the hand back; a monk greets every arriver with a bow, and a rider coming to a Host's muster shows an open palm before he is within hearing. A stranger who gives nothing back has not accepted the greeting, and a rider who comes in without the open palm, or with a hand on his sword, is met as a raider.
+- **Answer the greeting.** The one who holds a place says dobrogesh, good guest, with a hand flat on the chest, and expects the word and the hand back; a monk greets every arriver with a bow, and a rider coming to a Host's muster shows an open palm before he is within hearing. A stranger who gives nothing back has not accepted the greeting, and a rider who comes in without the open palm, or with a hand on his sword, is met as a raider.
 - **Give your name and your cargo at the quay.** A tally-clerk of the port-warden meets every boat at Brelavesh and writes its cargo, its master and its owner before a sack is carried.
 - **Leave your sword at the gate of Brelavesh.** The port is the richest place in the land and has the fewest soldiers of the three princes, and it asks a stranger with a sword to leave it with the guard.
 - **Do not ask a starbrat to open the barn.** A house that opens its barn to a prince has shown its price. The monks give a traveler a bowl of porridge and ask for an hour in the yard, and they do not discuss what the barn holds.

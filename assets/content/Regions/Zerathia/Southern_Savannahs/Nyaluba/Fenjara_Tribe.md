@@ -40,18 +40,30 @@ data:
         description: >-
           Senior of a lineage, whose memory of trails, waters and standing pacts settles what the young dispute.
     offices:
-      Chieftain: >-
-        Head of the tribe, holding by descent and consent together and losing it when either fails. Held by an Elder.
-      Delegate: >-
-        Sent to the Great Lubemo, who may speak for the tribe and may bind it only with the elders' agreement. Held by an Elder.
-      Master of the Hunt: >-
-        Holder of the tribe's grounds—their game, their seasons and their standing pacts—and the one who apportions a take. Held by a Hunter or an Elder.
-      Trail-Reader: >-
-        Charged with the reading of sign, and with teaching it; the office the tribe is known for beyond its own country. Held by a Hunter.
-      Keeper of the Feud: >-
-        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by a Hunter or an Elder.
-      Envoy: >-
-        Sent to treat with the other tribes and with settled powers, and protected by custom while carrying the word. Held by a Hunter or an Elder.
+      Chieftain:
+        description: >-
+          Head of the tribe, holding by descent and consent together and losing it when either fails. Held by an Elder.
+        heldBy: 5
+      Delegate:
+        description: >-
+          Sent to the Great Lubemo, who may speak for the tribe and may bind it only with the elders' agreement. Held by an Elder.
+        heldBy: 5
+      Master of the Hunt:
+        description: >-
+          Holder of the tribe's grounds—their game, their seasons and their standing pacts—and the one who apportions a take. Held by a Hunter or an Elder.
+        heldBy: 4
+      Trail-Reader:
+        description: >-
+          Charged with the reading of sign, and with teaching it; the office the tribe is known for beyond its own country. Held by a Hunter.
+        heldBy: 4
+      Keeper of the Feud:
+        description: >-
+          Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by a Hunter or an Elder.
+        heldBy: 4
+      Envoy:
+        description: >-
+          Sent to treat with the other tribes and with settled powers, and protected by custom while carrying the word. Held by a Hunter or an Elder.
+        heldBy: 4
   seat: fenjaravlg
   population: {actual: 250}
   territorial_population: {actual: 250}
@@ -60,6 +72,7 @@ data:
   parents: [nylbtrblntn]
   relations: {nylbtrblntn: aligned, nyalbleop: aligned}
   packFolder: politiesnyaluba
+  english: {demonym: "Fenjara", reading: "FEN-jah-ruh", plural: "Fenjara"}
 sohl: {system: {commonSkills: [nyalbnlng, sohl-sohl-skill-trak]}}
 ---
 

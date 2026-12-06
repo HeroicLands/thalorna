@@ -35,18 +35,30 @@ data:
         description: >-
           Sworn to the band for life, with a voice at its fire and a larger share, and named in the songs of its raids.
     offices:
-      War Captain: >-
-        Leader of the band, named by the dovaq and answerable to the moot. Held by a Sworn Blade.
-      Second: >-
-        The captain's chosen second, holding the band in his absence. Held by a Sworn Blade.
-      Master Archer: >-
-        The band's best bow, who trains the young riders to shoot at the gallop. Held by a Sworn Blade.
-      Scout: >-
-        Rider sent ahead alone to find water, camps and the enemy's patrols. Held by a Rider or a Sworn Blade.
-      Horse-Master: >-
-        Keeper of the war-steeds, and commonly a shaman's apprentice. Held by a Sworn Blade.
-      Keeper of the Songs: >-
-        Holder of the band's history in memory, who names the dead and the brave at its fire. Held by a Sworn Blade.
+      War Captain:
+        description: >-
+          Leader of the band, named by the dovaq and answerable to the moot. Held by a Sworn Blade.
+        heldBy: 3
+      Second:
+        description: >-
+          The captain's chosen second, holding the band in his absence. Held by a Sworn Blade.
+        heldBy: 3
+      Master Archer:
+        description: >-
+          The band's best bow, who trains the young riders to shoot at the gallop. Held by a Sworn Blade.
+        heldBy: 3
+      Scout:
+        description: >-
+          Rider sent ahead alone to find water, camps and the enemy's patrols. Held by a Rider or a Sworn Blade.
+        heldBy: 2
+      Horse-Master:
+        description: >-
+          Keeper of the war-steeds, and commonly a shaman's apprentice. Held by a Sworn Blade.
+        heldBy: 3
+      Keeper of the Songs:
+        description: >-
+          Holder of the band's history in memory, who names the dead and the brave at its fire. Held by a Sworn Blade.
+        heldBy: 3
   seat: null
   population: {actual: 12}
   economy: []

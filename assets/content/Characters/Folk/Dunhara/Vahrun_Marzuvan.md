@@ -42,13 +42,13 @@ The elders of the Lightning-Marked remember Vahrun Marzuvan as a tall, lean man 
 
 # Dossier {#dossier}
 
-Vahrun Marzuvan is a storm-walker of the _ghuzmogar_ and a _ruzhogar_ in his own lineage, and he stands among the Denounced of [[affiliation-strmcltsbzhrms|the Storm Cults]]. He took the title _Master of the Tower_ for himself. The Storm Cults are five lineages with no master over them, and the Council of Elders at the [[place-stoneofranaz|Stone of Ranaz]] never conferred it. The elders of [The Lightning-Marked]{.name data-type="affiliation"} say that he never died and that he went into the storm, and they say it the same way each time and decline to say what they mean by it.
+Vahrun Marzuvan is a storm-walker of the _ghuzmogar_ and a ruzhogar in his own lineage, and he stands among the Denounced of [[affiliation-strmcltsbzhrms|the Storm Cults]]. He took the title _Master of the Tower_ for himself. The Storm Cults are five lineages with no master over them, and the Council of Elders at the [[place-stoneofranaz|Stone of Ranaz]] never conferred it. The elders of [The Lightning-Marked]{.name data-type="affiliation"} say that he never died and that he went into the storm, and they say it the same way each time and decline to say what they mean by it.
 
 Thieves are coming south for [[miscgear-crwnvahrun|his iron crown]], because a fence in [[place-qarvelakhend|Qarvelakhend]] pays well and asks nothing. The Warrior's Circle has a question it has never ruled on: whether the Old Promise covers a Dunhari the elders say walked into the sky.
 
 ## Background
 
-**The lineage.** Vahrun was born into a storm-walking lineage of the _ghuzmogar_ and walked his first storm before he was grown. He rose to _ruzhogar_ of his lineage in middle life, by readings that proved true and a hand that could bring a bolt down where he pointed.
+**The lineage.** Vahrun was born into a storm-walking lineage of the _ghuzmogar_ and walked his first storm before he was grown. He rose to ruzhogar of his lineage in middle life, by readings that proved true and a hand that could bring a bolt down where he pointed.
 
 **The Floor.** In the years before about 690 AF he gathered the cults' youngest and boldest on the [[place-palefloor|Pale Floor]] and taught them to call the lightning down on purpose, to a spike and a place, and to read what he held to be the god's mood from where it fell. He took the title of Master of the Tower for the man who could do it.
 

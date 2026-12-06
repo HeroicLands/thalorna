@@ -26,6 +26,8 @@ data:
       definition: "The sitting of the five paramounts that renews the Pact every fourth dry season at Heto Lubemo"
     - name: "Shorinya Ndafo"
       definition: "The Great Brightness, the source of all spirits, which receives no offering"
+    - name: "zherami nyende"
+      definition: "A spirit-speaker: one taken through the ordeal and trained to perceive, address and negotiate with the guides, each by its own discipline; those of the Kolembozi are sought across the savannahs for judgment, healing and the negotiation of difficult spirits; built from zherami (the spirits, the guides) and nyende (to speak): speakers with the spirits"
   appearanceProfile:
     frame: {light: 1, medium: 5, heavy: 4}
     eye_color: {dark_brown: 7, brown: 2, black: 1}
@@ -41,6 +43,7 @@ data:
     brow: {straight: 3, arched: 3, heavy: 2, thin: 1}
     mouth: {full: 4, wide: 3, thin: 1, small: 1}
     height: {female: {min: 5' 1", max: 5' 8"}, male: {min: 5' 5", max: 6' 0"}}
+  english: {demonym: "Nyaluba", reading: "nyah-LOO-buh", adjective: "Nyaluban", plural: "Nyaluba"}
 
 # terran_analog: "Iroquois Confederacy (Haudenosaunee), Sotho-Tswana morafe and Shona heirs of Great Zimbabwe: five clan-nations bound by an ancient pact, cattle-pastoral, with a stone-ruin heritage. Carries over: a league of distinct nations under a shared covenant renewed in person, council by consensus, cattle wealth, totem clans. Departs: the five clans keep lion, crocodile, eagle, leopard and baobab totems and differ in dress, dialect and marriage custom."
 ---

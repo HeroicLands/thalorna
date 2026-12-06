@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Zefrethu Malu'Shegatu is a 39-year-old woman who stands 5'4" tall with a light build. She has dark brown skin, weathered complexion, black hair, and brown eyes.
+Zefrethu Malu'Shegatu is a 38-year-old woman who stands 5'4" tall with a light build. She has dark brown skin, weathered complexion, black hair, and brown eyes.
 
 # Dossier {#dossier}
 

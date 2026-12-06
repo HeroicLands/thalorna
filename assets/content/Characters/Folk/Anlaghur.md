@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Anlaghur is a 43-year-old man who stands 6'0" tall with a medium build. He has golden skin and brown eyes. His features include a bald head.
+Anlaghur is a 42-year-old man who stands 6'0" tall with a medium build. He has golden skin and brown eyes. His features include a bald head.
 
 # Dossier {#dossier}
 

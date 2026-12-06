@@ -409,7 +409,7 @@ Vyalanath holds the office of **Speaker of the Loom-Council** in [[affiliation-v
 
 ### The Present
 
-He is fifty-seven and wears a master's blue-and-gold shawl at [[place-vyalendra3|the City of Ten Thousand Looms]]. Vyalendra has the cargo and no deep-water hulls, so every sailing season the Council argues a new hire with Chendrapur and neither city has held terms for more than a year.
+He is fifty-six and wears a master's blue-and-gold shawl at [[place-vyalendra3|the City of Ten Thousand Looms]]. Vyalendra has the cargo and no deep-water hulls, so every sailing season the Council argues a new hire with Chendrapur and neither city has held terms for more than a year.
 
 ## Psyche
 

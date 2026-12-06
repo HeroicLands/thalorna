@@ -22,6 +22,7 @@ data:
     brow: {arched: 3, straight: 3, heavy: 2}
     mouth: {full: 4, wide: 2, thin: 1}
     height: {female: {min: 5' 3", max: 5' 11"}, male: {min: 5' 7", max: 6' 2"}}
+  english: {demonym: "Khelathi", reading: "keh-LATH-ee", plural: "Khelathi"}
 
 # terran_analog: "Lower Nubia and the cataract frontier of Egypt, with the eastern desert mining hills and the western oasis grazing country: garrison towns, gold-roads and fortress-lines held by soldier-governors, with Nubian, desert and herder peoples on the far side. Carries over: a militarized, mixed frontier that supplies the heartland with soldiers and metal. Departs: the frontier is ten selatu under hereditary Halzi'a, with the war-god Qeztu strong where the valley prefers gentler gods."
 ---

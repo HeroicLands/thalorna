@@ -52,30 +52,54 @@ data:
         description: >-
           The sovereign, whose authority rests on tradition, the loyalty of the armies and the senate's acquiescence—and who is a prisoner of all three.
     offices:
-      Orzas: >-
-        The sovereign, first among the senate in name and its master in fact, so long as the armies hold. Held by an Orzas.
-      Tavos: >-
-        Chief magistrate of the year—an office of enormous prestige and, under an emperor, of modest power. Held by a Kurthos.
-      Vornos: >-
-        Magistrate of the courts, declaring the law for his year. Held by a Kurthos.
-      Theronos: >-
-        Keeper of the citizen roll and of the senatorial census. Held by a Kurthos.
-      Tarkelos: >-
-        Officer of the treasury, answerable for revenue and disbursement. Held by a Gulmen or a Kurthos.
-      Peltros: >-
-        Officer of the city's markets, streets, water and games. Held by a Kurthos.
-      Lusos: >-
-        Speaker for the citizen body, and a title the Orzas holds himself for what it lets him block. Held by a Kurthos or the Orzas.
-      Thaurusos: >-
-        Commander of the Orzas's guard, and in practice the second man in the empire. Held by a Gulmen.
-      Felzos: >-
-        A man sent with the sovereign's authority—an envoy, or the therkos of an imperial province—commissioned by the Orzas. Held by a Gulmen or above.
-      Vandraks: >-
-        Commander of a legion. Held by a Gulmen or above.
-      Tavtherkos: >-
-        A therkos of a senatorial province, appointed by lot from among the tavalenoi. Held by a Tavalen.
-      Sarnaks Maldor: >-
-        Chief priest of the state cult, an office the Orzas holds in his own person. Held by the Orzas.
+      Orzas:
+        description: >-
+          The sovereign, first among the senate in name and its master in fact, so long as the armies hold. Held by an Orzas.
+        heldBy: 8
+      Tavos:
+        description: >-
+          Chief magistrate of the year—an office of enormous prestige and, under an emperor, of modest power. Held by a Kurthos.
+        heldBy: 6
+      Vornos:
+        description: >-
+          Magistrate of the courts, declaring the law for his year. Held by a Kurthos.
+        heldBy: 6
+      Theronos:
+        description: >-
+          Keeper of the citizen roll and of the senatorial census. Held by a Kurthos.
+        heldBy: 6
+      Tarkelos:
+        description: >-
+          Officer of the treasury, answerable for revenue and disbursement. Held by a Gulmen or a Kurthos.
+        heldBy: 5
+      Peltros:
+        description: >-
+          Officer of the city's markets, streets, water and games. Held by a Kurthos.
+        heldBy: 6
+      Lusos:
+        description: >-
+          Speaker for the citizen body, and a title the Orzas holds himself for what it lets him block. Held by a Kurthos or the Orzas.
+        heldBy: 6
+      Thaurusos:
+        description: >-
+          Commander of the Orzas's guard, and in practice the second man in the empire. Held by a Gulmen.
+        heldBy: 5
+      Felzos:
+        description: >-
+          A man sent with the sovereign's authority—an envoy, or the therkos of an imperial province—commissioned by the Orzas. Held by a Gulmen or above.
+        heldBy: 5
+      Vandraks:
+        description: >-
+          Commander of a legion. Held by a Gulmen or above.
+        heldBy: 5
+      Tavtherkos:
+        description: >-
+          A therkos of a senatorial province, appointed by lot from among the tavalenoi. Held by a Tavalen.
+        heldBy: 7
+      Sarnaks Maldor:
+        description: >-
+          Chief priest of the state cult, an office the Orzas holds in his own person. Held by the Orzas.
+        heldBy: 8
   seat: orzara
   population: {actual: 21000000}
   territorial_population: {actual: 21000000}

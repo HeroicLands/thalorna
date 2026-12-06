@@ -95,6 +95,7 @@ data:
   parents: []
   relations: {redstncmpct: aligned, tokchiaska: rival, nclvhrsllnk: unaligned}
   packFolder: osetakona
+  english: {demonym: "Maple People", reading: "MAY-pul PEE-pul", plural: "Maple People"}
 sohl: {system: {commonSkills: [osetakonalng]}}
 
 # terran_analog: the Northeast and the Great Lakes: New York, New England, Ontario and Quebec, with the copper of Lake Superior

@@ -3,7 +3,7 @@ shortcode: khzrncml
 name: {full: Khazrin Camel}
 type: being
 subType: creature
-description: "A hardy, two-humped pack animal of remarkable endurance, carrying merchants and soldiers across frozen passes and bitter deserts."
+description: "A shaggy, two-humped camel stands in profile with a lead rope hanging from its muzzle."
 tags: [animal, creature]
 data: {packFolder: animals, icon: sohl-none-icon-camelhead, templatePriority: 0}
 sohl:
@@ -242,7 +242,7 @@ sohl:
 
 ![[khzrncml|Khazrin Camel]]{float=top-left}
 
-The string of camels comes down the pass through the first snow, each shaggy animal tied to the one in front, each hump standing high and firm. Their breath smokes. The leader stops at the ice-glazed stones of the ford, groans, and lowers its long neck to look at the water. Behind it the whole string stops. They smell of sweat and wet wool and acid.
+The camel holds its neck out low, a long fringe of hair hanging beneath it. Thick tufts rise from the tops of both humps, and the broad, split feet rest flat on the ground. A thin lead rope hangs from its muzzle.
 
 # Dossier {#dossier}
 

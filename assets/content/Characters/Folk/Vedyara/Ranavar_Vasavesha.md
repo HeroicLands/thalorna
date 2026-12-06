@@ -408,7 +408,7 @@ Ranavar holds the office of **Maharava** in [[affiliation-bhumipal|Bhumipal]]: t
 
 ### The Arrears
 
-He is thirty-four and wears the old gold collar over a plain riding coat; the court's polish has never taken on him. He inherited a treasury that owes the companies a season's wages, and every payment he makes is already spoken for. A Maharava of the march who cannot pay the companies is not deposed. He is simply not obeyed at the wells, which comes to the same thing within a season.
+He is thirty-three and wears the old gold collar over a plain riding coat; the court's polish has never taken on him. He inherited a treasury that owes the companies a season's wages, and every payment he makes is already spoken for. A Maharava of the march who cannot pay the companies is not deposed. He is simply not obeyed at the wells, which comes to the same thing within a season.
 
 ### The Present
 

@@ -32,6 +32,7 @@ data:
       common: true
     - {name: "tob", definition: "One.", common: true}
     - {name: "vazath", definition: "A great count: sixteen sixteens, 256.", common: true}
+    - {name: "dagar-kurág"}
     - name: "gate-row"
       definition: "The reduced row of Pirzath a hold taught its tribe for tally, mark, measure and oath."
     - name: "oath-day"
@@ -51,6 +52,7 @@ data:
     brow: {heavy: 4, bushy: 4, straight: 1}
     mouth: {wide: 3, full: 3, thin: 2, small: 1}
     height: {female: {min: 4' 4", max: 5' 0"}, male: {min: 4' 8", max: 5' 4"}}
+  english: {demonym: "Khazari", reading: "kuh-ZAR-ee", plural: "Khazari"}
 
 # terran_analog: "No human people. The governing attitude is the Sakuteiki's (11th-century Japanese garden manual): set each stone as the stone asks. The Khazari extend it to architecture, mining, craft and ethics."
 ---

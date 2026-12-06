@@ -20,6 +20,11 @@ data:
     brow: {straight: 4, heavy: 3, bushy: 1, arched: 1}
     mouth: {wide: 3, thin: 3, full: 2, small: 1}
     height: {female: {min: 5' 3", max: 5' 10"}, male: {min: 5' 8", max: 6' 3"}}
+  english:
+    demonym: "Hwenhatoutsou"
+    reading: "hwen-hah-TOO-tsoo"
+    plural: "Hwenhatoutsou"
+    land: "Hwenhatou"
 ---
 
 The Hwenhatoutsou are the tribes of [[place-blackwilds|the Black Wilds]], _Hwenhatou_: the steppe and broken hill-country that lies north of the [[affiliation-tantsouempr|Empire of Tantsou]], beyond the northern marches, where [[lore-grukarfolk|Grukar]] nests lie. They are horse-riders who live from grazing, and their wells and grazing grounds are what they fight over.
@@ -30,6 +35,6 @@ For generations the tribes fought one another over grazing, wells and blood debt
 
 ## The Master Tiger's confederation
 
-[[being-wogenhenzhuo|Wogen Henzhwo]], the Master Tiger of the Steppes, began as the war-leader of a minor tribe and bound the others to him by marriage, by treaty and by slaughter. The tribes now swear to him as their single war-leader, in the [[affiliation-hwenhatoucnf|Hwenhatou Confederation]]. Their horsemen ride in disciplined companies, strike supply lines and outposts rather than towns, and withdraw before an imperial army can force a battle.
+[[being-wogenhenzhuo|Wogen Henzhwo]], the Master Tiger of the Steppes, began as the war-leader of a minor tribe and bound the others to him by marriage, by treaty and by slaughter ([[lore-wogenunion|Wogen's Union of the Black Wilds]]). The tribes now swear to him as their single war-leader, in the [[affiliation-hwenhatoucnf|Hwenhatou Confederation]]. Their horsemen ride in disciplined companies, strike supply lines and outposts rather than towns, and withdraw before an imperial army can force a battle.
 
 Hard winters and failing grazing drove the tribes south, and their riders raid the empire's northern districts. The confederation is held together by Wogen himself and by plunder.

@@ -7,6 +7,51 @@ description: "The Aureldian culture—the pantheon, the faiths and the sworn ord
 tags: []
 data:
   lang: vyl
+  glossary:
+    - name: "Volsarnor"
+      definition: "The High Judge, head of the faith of Árdavon and final arbiter of its doctrine, whose counsel weighs on kings and city councils"
+    - name: "Bravsarnor"
+      definition: "The High Priest of the Storm, head of the faith of Brazemas, regarded as the god's voice and the interpreter of his will in weather and the signs of nature"
+    - name: "Mentara"
+      definition: "The Master of Wisdom, head of the faith of Marendas, chosen by the vote of its senior scholars and final authority on its doctrine"
+    - name: "Nirvena"
+      definition: "The High Priestess or High Priest of the faith of Zunelas, typically an elderly visionary whose dreams have guided kingdoms"
+    - name: "Hamsarnor"
+      definition: "The supreme priest or priestess of the Sacred Forge, over every Sacred Forge temple and its clergy in western Ankaris"
+    - name: "Devran"
+      definition: "One of the lay faithful of an Aureldian faith, who keeps the god's feasts without holding office in the temple"
+    - name: "Sarnor"
+      definition: "An ordained priest of an Aureldian faith, who keeps a temple and its rites; pl. Sarnori"
+    - name: "Volsar"
+      definition: "An ordained priest of the faith of Árdavon, who keeps a local temple and witnesses oaths and contracts; pl. Volsari"
+    - name: "Sentan"
+      definition: "A Temple Judge of the faith of Árdavon: one of fifteen or twenty senior priests who oversee the major temples and run the priesthood; pl. Sentani"
+    - name: "Volgel"
+      definition: "The knightly orders of the faith of Árdavon, which enforce the god's will and hold their own territories and standing forces"
+    - name: "Bravsar"
+      definition: "A Priest of Storms: an ordained priest of the faith of Brazemas, who keeps a temple and advises farmers, merchants and sailors"
+    - name: "Dasken"
+      definition: "An ordained teacher of the faith of Marendas, who keeps a school, mentors apprentices and researches a field"
+    - name: "Daskeral"
+      definition: "The council of senior scholars of the faith of Marendas, each a master of one field, meeting quarterly below the Mentara"
+    - name: "Notral Maldor"
+      definition: "The great libraries of the faith of Marendas, kept with wealthy patrons as centers of preservation and research"
+    - name: "Dunir"
+      definition: "An acolyte of the faith of Zunelas, who keeps the temple through the night, tends its lamps and prepares the sleeping chambers"
+    - name: "Limor"
+      definition: "A Threshold Keeper: an ordained priest of the faith of Sélmoros, who performs funeral rites and keeps the temple records of the dead; pl. Limori"
+    - name: "Kolsarnor"
+      definition: "The head of the faith of Sélmoros, held by one of its Limori and rarely by the same one for more than a decade"
+    - name: "Lizena"
+      definition: "The High Priestess of the faith of Lizelas, occasionally a High Priest"
+    - name: "Sirela"
+      definition: "The High Priestess or High Priest of the faith of Lusinia, typically of great age and wisdom"
+    - name: "Valmena"
+      definition: "The High Priestess or High Priest of the faith of Morvana, typically an older priestess who has spent a lifetime at the bedsides of the dying"
+    - name: "Tramar"
+      definition: "The Master of Wayfaring, nominal head of the faith of Pozeras, who keeps its maps and route lore rather than commanding its priests"
+    - name: "Tramor"
+      definition: "A Keeper of Roads: an ordained priest of the faith of Pozeras, stationed at a way-shrine or crossing; pl. Tramori"
   appearanceProfile:
     frame: {medium: 50, light: 26, heavy: 22, massive: 2}
     eye_color: {brown: 22, green: 20, hazel: 16, blue: 12, grey: 12, dark_brown: 10, amber: 7}
@@ -28,6 +73,7 @@ data:
     brow: {straight: 3, arched: 3, bushy: 2, thin: 1, heavy: 1}
     mouth: {thin: 3, full: 3, wide: 1, small: 1}
     height: {female: {min: 5' 1", max: 6' 1"}, male: {min: 5' 5", max: 6' 5"}}
+  english: {demonym: "Aureldian", reading: "aw-REL-dee-un", land: "Aureldia"}
 ---
 
 The Aureldian culture is a civilization several peoples hold in common, not a people of its own. The [[lore-vylarianclt|Vilérians]], [[lore-elavendriclt|Élavendri]], [[lore-kalipsanclt|Kalipsan]], [[lore-aelwythanclt|Eilwìthan]], [[lore-tarvenanclt|Tarvenan]] and [[lore-provenzianclt|Provénzian]] peoples each keep their own culture, language, practices and books; what they share is a pantheon of twelve gods, the faiths that serve those gods, and the sworn orders that grew out of two of them. This note is about that common ground. Everything particular to one people belongs to that people's own culture.
@@ -117,3 +163,7 @@ Six peoples share the Aureldian culture. Each is a culture of its own, and what 
 
 [[place-aureldirgn|Aureldia]]
 : the region the peoples inhabit
+
+## Glossary {#glossary}
+
+The full dictionary is in the [[skill-vylarilng#lexicon|Vilari Language note]].

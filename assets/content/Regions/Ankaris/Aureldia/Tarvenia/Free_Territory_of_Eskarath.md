@@ -39,14 +39,22 @@ data:
         description: >-
           An elder sent by a clan to the Biltzarrath at the solstice, who may argue there and may not bind the clan that sent him.
     offices:
-      Speaker of the Council: >-
-        Held by a Delegate, for the sitting. Gives each delegate his turn in the meadow, and goes up to Lezkora to hear the terms of the crown sworn when the lords make a High King.
-      Host-Caller: >-
-        Held by a Delegate. Summons the warriors of the clans when the Biltzarrath has weighed a call of the ban against the terms of the crown and agreed that it stands.
-      Truce-Warden: >-
-        Held by a Delegate. Answers for the peace of Gaztorai from the first day of the Biltzarrath's sitting to the last, and enforces it on anyone who breaks it.
-      Water-Warden: >-
-        Held by an Elder. Keeps the order in which the clans draw on a shared spring and its pasture, as at Ibotsain.
+      Speaker of the Council:
+        description: >-
+          Held by a Delegate, for the sitting. Gives each delegate his turn in the meadow, and goes up to Lezkora to hear the terms of the crown sworn when the lords make a High King.
+        heldBy: 5
+      Host-Caller:
+        description: >-
+          Held by a Delegate. Summons the warriors of the clans when the Biltzarrath has weighed a call of the ban against the terms of the crown and agreed that it stands.
+        heldBy: 5
+      Truce-Warden:
+        description: >-
+          Held by a Delegate. Answers for the peace of Gaztorai from the first day of the Biltzarrath's sitting to the last, and enforces it on anyone who breaks it.
+        heldBy: 5
+      Water-Warden:
+        description: >-
+          Held by an Elder. Keeps the order in which the clans draw on a shared spring and its pasture, as at Ibotsain.
+        heldBy: 4
   seat: gaztorai
   population: {actual: 200000}
   territorial_population: {actual: 200000}

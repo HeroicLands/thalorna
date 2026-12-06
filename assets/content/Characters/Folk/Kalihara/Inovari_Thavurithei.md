@@ -38,11 +38,11 @@ data:
 
 # Appearance {#appearance}
 
-Inovari Thavurithei is a 48-year-old woman who stands 5'4" tall with a medium build. She has brown, weathered skin, black wavy hair tied back, and dark brown eyes in a broad face. A cord of knotted tally-strings hangs at her belt, and she counts along it with her thumb while she listens.
+Inovari Thavurithei is a 47-year-old woman who stands 5'4" tall with a medium build. She has brown, weathered skin, black wavy hair tied back, and dark brown eyes in a broad face. A cord of knotted tally-strings hangs at her belt, and she counts along it with her thumb while she listens.
 
 # Dossier {#dossier}
 
-**Age 48. Market-Warden of Manoroa. Wants the loads of the pass on her market ground on the day she set for them.**
+**Age 47. Market-Warden of Manoroa. Wants the loads of the pass on her market ground on the day she set for them.**
 
 Inovari Thavurithei is the Market-Warden of [[place-manoroa|Manoroa]], the market town at the foot of [[place-klhrcldpss|the Cloud Pass]] road and the seat of the district of [[affiliation-luanoa|Luanoa]]. The town's delegates named her to the office at Dry-Turn for one year, and named her again the year after. She keeps the market's measures, sets its market days and settles disputes on the market ground, and she sits beside the assembly when it meets in the market hall without being one of its delegates.
 

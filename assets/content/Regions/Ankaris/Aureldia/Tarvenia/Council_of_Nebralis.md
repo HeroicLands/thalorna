@@ -32,8 +32,10 @@ data:
         description: >-
           A Freeman with a seat on the council that governs the town. The merchant houses of the harbor hold most of the seats, and the fishing cooperative holds one for the common fishermen.
     offices:
-      First of the Council: >-
-        Held by an Alderman, chosen by the aldermen. Presides over the council and speaks for Nebralis.
+      First of the Council:
+        description: >-
+          Held by an Alderman, chosen by the aldermen. Presides over the council and speaks for Nebralis.
+        heldBy: 3
   seat: nebralis
   population: {actual: null}
   territorial_population: {actual: 6000}

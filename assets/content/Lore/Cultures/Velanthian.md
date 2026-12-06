@@ -62,11 +62,12 @@ data:
     brow: {straight: 4, heavy: 2, bushy: 2, arched: 1}
     mouth: {full: 3, thin: 3, wide: 2, small: 1}
     height: {female: {min: 5' 1", max: 5' 9"}, male: {min: 5' 5", max: 6' 2"}}
+  english: {demonym: "Velanthian", reading: "veh-LAN-thee-un", land: "Velanthia"}
 
 # terran_analog: "Kievan Rus and its steppe frontier: river-princes with druzhina retinues on the Dnieper-Volga river system, Cossack-style free frontier hosts under their atamans on the southern frontier, a monastic network that holds grain and literacy, and merchant houses on the rivers, all within reach of the Pontic steppe and its Turkic nomads. Carries over: princely rivalry checked by mutual need, hired frontier cavalry that can change sides, ransom and tribute across the steppe edge, a church-literate courtly speech. Departs: the Aureldian Pantheon in place of Orthodox Christianity, and no single princely seat that outranks the rest."
 ---
 
-[[place-velanthrgn|Velanthia Region]] has no throne, and it has never needed one. What it has is rivers, and every river has someone who holds it. A _zhuvar_, a river-prince, holds the landings, the mills, the ferries and the grain that comes down a river, and a Velanthian places a stranger by asking whose river the stranger lives on before asking anything else. The answer says what the stranger owes, who feeds him in a bad year, and which hall he would be sent to if he were taken.
+[[place-velanthrgn|Velanthia Region]] has no throne, and it has never needed one. What it has is rivers, and every river has someone who holds it. A zhuvar, a river-prince, holds the landings, the mills, the ferries and the grain that comes down a river, and a Velanthian places a stranger by asking whose river the stranger lives on before asking anything else. The answer says what the stranger owes, who feeds him in a bad year, and which hall he would be sent to if he were taken.
 
 ## The River and the Prince
 
@@ -76,31 +77,31 @@ The princely houses are old and intermarried, and a prince is addressed by his r
 
 ## The Hall and the Retinue
 
-A prince keeps a _dvorad_, a retinue of riders and household sworn to his hall. They eat at his table, ride at his stirrup and carry his word to the villages, and a rider who leaves a prince's hall takes nothing with him but his horse and his name. The hall is also where a prince's _pravad_, his judge, sits. Every princely house recognizes one body of customary law, [[lore-velriverlaw|the Custom of the Rivers]], and a _pravad_ rules by it, so that a dispute between two rivers is argued from the same custom on both banks.
+A prince keeps a dvorad, a retinue of riders and household sworn to his hall. They eat at his table, ride at his stirrup and carry his word to the villages, and a rider who leaves a prince's hall takes nothing with him but his horse and his name. The hall is also where a prince's pravad, his judge, sits. Every princely house recognizes one body of customary law, [[lore-velriverlaw|the Custom of the Rivers]], and a pravad rules by it, so that a dispute between two rivers is argued from the same custom on both banks.
 
-On the frontier the prince's riders do not stand the watch themselves. A _tverad_, a paid fort, is garrisoned by wardens who draw a prince's pay and answer to the warden of the fort, and the forts along the edge of the Grukar forest are such posts. Fur hunters go into the margins of that country in the cold months and come out again with their bales. The forts mark where the settled land ends, and the hunters do not go past them in numbers. The villages beneath the forts keep a watch of their own, [[lore-velbellfire|the bell and the fire]], and do not leave their safety to paid men.
+On the frontier the prince's riders do not stand the watch themselves. A tverad, a paid fort, is garrisoned by wardens who draw a prince's pay and answer to the warden of the fort, and the forts along the edge of the Grukar forest are such posts. Fur hunters go into the margins of that country in the cold months and come out again with their bales. The forts mark where the settled land ends, and the hunters do not go past them in numbers. The villages beneath the forts keep a watch of their own, [[lore-velbellfire|the bell and the fire]], and do not leave their safety to paid men.
 
 ## The Hosts
 
-Along the eastern and southeastern steppe margin live the Hosts: farmer-warriors who keep horses and sow grain and have taken from the steppe as much of its way of life as suits them. A Host is led by a _polvod_, called an ataman in common speech, and the office passes in the founding line. A Host takes its name from its first _polvod_ or its river, and it keeps its own law, its own muster and its own battle-shrine, a portable altar carried to the gathering ground.
+Along the eastern and southeastern steppe margin live the Hosts: farmer-warriors who keep horses and sow grain and have taken from the steppe as much of its way of life as suits them. A Host is led by a polvod, called an ataman in common speech, and the office passes in the founding line. A Host takes its name from its first polvod or its river, and it keeps its own law, its own muster and its own battle-shrine, a portable altar carried to the gathering ground.
 
-A Host wants three things: to be left alone, to be paid, and to be free to take what the frontier offers. It serves a river-prince for silver and grain, and its _polvod_ can walk away. The princes know it, and it is the fear they live with. A Host that changes sides takes the riders who hold the frontier and the toll roads that feed the princes' mints, and no levy of the heartland can hold the grass without it. A prince pays well, feasts the _polvod_ in his hall and marries into the Host's founding line where he can, because the alternative is to find out what the Host would cost on the other side.
+A Host wants three things: to be left alone, to be paid, and to be free to take what the frontier offers. It serves a river-prince for silver and grain, and its polvod can walk away. The princes know it, and it is the fear they live with. A Host that changes sides takes the riders who hold the frontier and the toll roads that feed the princes' mints, and no levy of the heartland can hold the grass without it. A prince pays well, feasts the polvod in his hall and marries into the Host's founding line where he can, because the alternative is to find out what the Host would cost on the other side.
 
 Hosts deal with the steppe tribes across the frontier on their own account. They make their own peace, trade horses for silver and salt, and sometimes make their own war.
 
 ## The Monasteries and the Granaries
 
-The grain-belt monasteries are houses of the [[affiliation-lizelas|Faith of Lizelas]], large and endowed, with fields, mills and barns. A _bratar_ works the land and keeps the offices, and the _starbrat_ who heads a house is a figure of real weight: he or she sits between princes and Hosts as a mediator that neither side can accuse of taking the other's part. A _zhitnad_ is a granary, and in the grain belt the same word names the monastery that keeps it. The monasteries hold grain against bad years and bad neighbors, and a famine year shows how many people in a prince's lands eat from a monastic barn. Every house keeps [[lore-velguestbarn|a guest barn]] beside its granary, where any traveler is fed for an hour's work in the yard and nobody is shown the granary.
+The grain-belt monasteries are houses of the [[affiliation-lizelas|Faith of Lizelas]], large and endowed, with fields, mills and barns. A bratar works the land and keeps the offices, and the starbrat who heads a house is a figure of real weight: he or she sits between princes and Hosts as a mediator that neither side can accuse of taking the other's part. A zhitnad is a granary, and in the grain belt the same word names the monastery that keeps it. The monasteries hold grain against bad years and bad neighbors, and a famine year shows how many people in a prince's lands eat from a monastic barn. Every house keeps [[lore-velguestbarn|a guest barn]] beside its granary, where any traveler is fed for an hour's work in the yard and nobody is shown the granary.
 
 They also hold the letters. Monks copy the liturgies and the court's letters in the [[skill-helnkscrpt|Helónika Script]], the script the courtly tongue is written in, and a village scribe is almost always a monk's pupil. A prince who wants a charter written sends to the nearest house.
 
 ## The Merchant Houses
 
-In the grain-belt towns the _torgad_, the merchant houses, live on credit. A house buys the harvest before it is cut, ships it down the river on its own boats and sells it in the south, and the profit is made on the delay between the two. The princes strike the coin, but the houses lend it, and a prince in a lean year owes more to a _torgad_ than any rider's pay. The houses are cosmopolitan and polyglot, and their ledgers and letters of credit cross every border the grain does.
+In the grain-belt towns the torgad, the merchant houses, live on credit. A house buys the harvest before it is cut, ships it down the river on its own boats and sells it in the south, and the profit is made on the delay between the two. The princes strike the coin, but the houses lend it, and a prince in a lean year owes more to a torgad than any rider's pay. The houses are cosmopolitan and polyglot, and their ledgers and letters of credit cross every border the grain does.
 
 ## The Eastern Reach
 
-The communities along the inland edge of the frontier, in the oasis-and-river country, are neither wholly Velanthian nor wholly of the steppe. They speak the [[skill-velanthlng|Velanthian Language]] with words of the [[skill-sowideslng|Sovidur Language]] in it, or Sovidur with Velanthian words for the plow and the mill, and they answer to the side that last had the better year. Their speech carries the vocabulary of a frontier that is crossed in both directions: _koser_, the safe-conduct and the toll for it, _lushik_, the ransom for a captive taken in a raid, _yadak_, the raid itself, and _semuk_, the guest under a tribe's protection.
+The communities along the inland edge of the frontier, in the oasis-and-river country, are neither wholly Velanthian nor wholly of the steppe. They speak the [[skill-velanthlng|Velanthian Language]] with words of the [[skill-sowideslng|Sovidur Language]] in it, or Sovidur with Velanthian words for the plow and the mill, and they answer to the side that last had the better year. Their speech carries the vocabulary of a frontier that is crossed in both directions: koser, the safe-conduct and the toll for it, lushik, the ransom for a captive taken in a raid, yadak, the raid itself, and semuk, the guest under a tribe's protection.
 
 ## Names and the Tongue
 
@@ -110,13 +111,13 @@ The courtly and liturgical tongue is [[skill-velanthlng|Velanthian]], unrelated 
 
 ## Greetings and Manners {#greetings}
 
-The greeting is _dobrogesh_, "good guest". The one who holds the place says it first: a warden on his quay, a keeper at a barn door, a householder at his gate, a prince in his hall. The one who arrives says it back, and in saying it takes the welcome. A stranger who answers nothing has not accepted the greeting. Three gestures go with the word, and each belongs to the people it suits.
+The greeting is dobrogesh, "good guest". The one who holds the place says it first: a warden on his quay, a keeper at a barn door, a householder at his gate, a prince in his hall. The one who arrives says it back, and in saying it takes the welcome. A stranger who answers nothing has not accepted the greeting. Three gestures go with the word, and each belongs to the people it suits.
 
 **The hand on the chest** is the everyday greeting of villages, quays, markets and merchant houses. The palm lies flat on the breastbone while the word is said. It means that the speaker's word is straight and will be kept as a word given at the ford is kept, the promise of [[lore-wordatford|The Word at the Ford]]. A merchant or a boatman offers it to anyone he deals with, and a stranger who gives the word without the hand is taken for a man who has not learned the country. A prince's retinue and the people of a prince's hall use it among themselves.
 
 **The open palm** belongs to the riders of the Hosts and the people who deal with them. The fingertips touch the brow, and the hand then opens outward at shoulder height with the fingers spread and pointing up and the palm forward. It says that the rider sees the other and that his hand is empty of any weapon. On the open grass a rider is a bowshot off before he can be heard, so the newcomer lifts the palm while still at a distance, and the camp's holder answers it with his own and says the word when the newcomer is within hearing. A rider who rides into a muster without the open palm, or with a hand on his sword, is met as a raider.
 
-**The bow** belongs to the monasteries and to formal petition. A _bratar_ or a monastery's _zhitnar_ bows from the waist with the hands folded in the sleeves, and he bows to every arriver to the same depth, a prince, a carter or a stranger, because a house that feeds anyone takes no side. A _starbrat_ is bowed to first by the monks of the house and returns a shallower bow. A petitioner at a prince's hall bows with a hand on the chest, holds the bow until the prince answers, and addresses him by his river before anything else. A prince answers with the word and does not bow.
+**The bow** belongs to the monasteries and to formal petition. A bratar or a monastery's zhitnar bows from the waist with the hands folded in the sleeves, and he bows to every arriver to the same depth, a prince, a carter or a stranger, because a house that feeds anyone takes no side. A starbrat is bowed to first by the monks of the house and returns a shallower bow. A petitioner at a prince's hall bows with a hand on the chest, holds the bow until the prince answers, and addresses him by his river before anything else. A prince answers with the word and does not bow.
 
 ## What Is Good, and What Succeeds
 
@@ -146,7 +147,7 @@ No office joins the rivers. When the whole country must act, against a great ste
 : the monasteries' welcome and the frontier villages' watch
 
 [[lore-wordatford|The Word at the Ford]]
-: the tale of the prince, the _polvod_ and the promise at the ford
+: the tale of the prince, the polvod and the promise at the ford
 
 [[lore-sowidesclt|Sovidur]]
 : the steppe tribes across the eastern frontier

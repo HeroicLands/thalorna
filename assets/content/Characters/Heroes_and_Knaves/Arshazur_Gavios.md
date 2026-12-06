@@ -509,7 +509,7 @@ Social Isolation
 : His military discipline and emotional suppression create distance from most people. He maintains few real friendships outside his immediate command.
 
 Declining Physical Peak
-: At thirty-six, Árshazur remains a dangerous fighter, but younger soldiers are beginning to match his abilities. He recognizes this decline with growing anxiety and occasionally compensates with unnecessary aggression.
+: At thirty-five, Árshazur remains a dangerous fighter, but younger soldiers are beginning to match his abilities. He recognizes this decline with growing anxiety and occasionally compensates with unnecessary aggression.
 
 ## Social
 

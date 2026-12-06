@@ -44,28 +44,50 @@ data:
         description: >-
           Having served a term as Harbormaster and stepped down, and speaking with the weight that carries ever after.
     offices:
-      Harbormaster: >-
-        Held by a Shipmaster or a Past Harbormaster who sits as a Councilor, elected by the Captains' Council for three years and barred from serving consecutive terms; an office of precedence, not a sovereign. Holds the harbor, the fortifications, the customs and the navy.
-      Councilor: >-
-        Held by a Shipmaster or a Past Harbormaster who heads a seafaring house, seated on the Captains' Council with weight informally but inflexibly set by the tonnage the house commands. Deliberates on war, treasury and Sea-Law.
-      Arbitrator: >-
-        Held by a Citizen. Professional settler of disputes between houses under the Sea-Law, a body of custom with no text and a dense oral tradition.
-      Guild Master: >-
-        Held by a Citizen. Head of one of the chartered guilds—shipwrights, chandlers, ropemakers, pilots—running its own affairs under Council charter.
-      Customs Officer: >-
-        Held by a Citizen. Collector of the dues on every hull and cargo, under the Harbormaster; the dues are the city's main revenue.
-      Master of the Watch: >-
-        Held by a Citizen. Commander of the city guard and of the garrisons of the forts, under the Harbormaster.
-      Pilot: >-
-        Held by a Citizen. Licensed guide of hulls into the anchorage, holding knowledge the city treats as a public asset.
-      Consul Abroad: >-
-        Held by a Citizen. The city's agent in a foreign port, holding its seal for trade disputes there.
-      Clerk of the Council: >-
-        Held by a Citizen, a salaried officer of the city, not a Councilor. Keeps the census roll, the record of every sitting of the Captains' Council, its charters, its seal and its correspondence, and counts the voices when the Harbormaster puts the question.
-      Keeper of the Lantern: >-
-        Held by a Citizen, by inheritance. Keeper of the Lantern of Kalipsa, who relights its beacon every night.
-      Village Elder: >-
-        Held by a Citizen, chosen by a village of the South Shore by its own custom. The villages have no seat on the Council.
+      Harbormaster:
+        description: >-
+          Held by a Shipmaster or a Past Harbormaster who sits as a Councilor, elected by the Captains' Council for three years and barred from serving consecutive terms; an office of precedence, not a sovereign. Holds the harbor, the fortifications, the customs and the navy.
+        heldBy: 5
+      Councilor:
+        description: >-
+          Held by a Shipmaster or a Past Harbormaster who heads a seafaring house, seated on the Captains' Council with weight informally but inflexibly set by the tonnage the house commands. Deliberates on war, treasury and Sea-Law.
+        heldBy: 5
+      Arbitrator:
+        description: >-
+          Held by a Citizen. Professional settler of disputes between houses under the Sea-Law, a body of custom with no text and a dense oral tradition.
+        heldBy: 4
+      Guild Master:
+        description: >-
+          Held by a Citizen. Head of one of the chartered guilds—shipwrights, chandlers, ropemakers, pilots—running its own affairs under Council charter.
+        heldBy: 4
+      Customs Officer:
+        description: >-
+          Held by a Citizen. Collector of the dues on every hull and cargo, under the Harbormaster; the dues are the city's main revenue.
+        heldBy: 4
+      Master of the Watch:
+        description: >-
+          Held by a Citizen. Commander of the city guard and of the garrisons of the forts, under the Harbormaster.
+        heldBy: 4
+      Pilot:
+        description: >-
+          Held by a Citizen. Licensed guide of hulls into the anchorage, holding knowledge the city treats as a public asset.
+        heldBy: 4
+      Consul Abroad:
+        description: >-
+          Held by a Citizen. The city's agent in a foreign port, holding its seal for trade disputes there.
+        heldBy: 4
+      Clerk of the Council:
+        description: >-
+          Held by a Citizen, a salaried officer of the city, not a Councilor. Keeps the census roll, the record of every sitting of the Captains' Council, its charters, its seal and its correspondence, and counts the voices when the Harbormaster puts the question.
+        heldBy: 4
+      Keeper of the Lantern:
+        description: >-
+          Held by a Citizen, by inheritance. Keeper of the Lantern of Kalipsa, who relights its beacon every night.
+        heldBy: 4
+      Village Elder:
+        description: >-
+          Held by a Citizen, chosen by a village of the South Shore by its own custom. The villages have no seat on the Council.
+        heldBy: 4
   seat: calypsacity
   population: {actual: 45000}
   territorial_population: {actual: 45000}

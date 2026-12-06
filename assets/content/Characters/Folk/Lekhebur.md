@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Lekhebur is a 40-year-old woman who stands 6'3" tall with a heavy build. She has dark brown skin, black hair, and hazel eyes.
+Lekhebur is a 39-year-old woman who stands 6'3" tall with a heavy build. She has dark brown skin, black hair, and hazel eyes.
 
 # Dossier {#dossier}
 

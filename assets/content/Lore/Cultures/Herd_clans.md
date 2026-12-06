@@ -22,6 +22,7 @@ data:
     brow: {straight: 3, arched: 3, thin: 2, heavy: 1}
     mouth: {full: 4, wide: 2, thin: 2, small: 1}
     height: {female: {min: 5' 0", max: 5' 8"}, male: {min: 5' 4", max: 6' 1"}}
+  english: {demonym: "Herd-clan", reading: "HURD-klan"}
 
 # terran_analog: "The pastoralist and hunter-gatherer peoples of the Kalahari and the southern African grasslands: Herero and Himba cattle-herders, Khoikhoi herders and San hunters. Carries over: clan and lineage in place of kingdom, cattle as wealth and dowry, cattle-raiding as a rite of passage, ancestor veneration, and rock-art in the dry country. Departs: a rough trade-pidgin shared with the forest intermediaries, and a recognized sky-creator who is called on only in crisis."
 ---

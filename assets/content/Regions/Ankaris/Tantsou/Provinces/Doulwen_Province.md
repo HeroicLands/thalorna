@@ -29,16 +29,26 @@ data:
         description: >-
           Entered in the registers of the province, whatever the caste.
     offices:
-      Prince: >-
-        Of the Zhazho, holding the western basins and the passes toward the Khazrin for the Emperor, and answering to the Emperor alone. Held by a Subject of the Zhazho caste.
-      Warden of the Passes: >-
-        Wohou officer commanding the garrisons of the western passes and the customs-house at the head of the Celestial Road. Held by a Subject of the Wohou caste.
-      Road Assessor: >-
-        Tanchei officer who documents, classifies and taxes the caravan goods unloaded at Doulwen. Held by a Subject of the Tanchei caste.
-      Magistrate: >-
-        Reads the Teng Lou in the Prince's courts, and settles a foreign traveler's classification when the road brings one in. Held by a Subject.
-      "Officer": >-
-        A Wohou who commands a pass garrison of the Prince's, or holds a district's revenue, courts and corvée. Held by a Subject of the Wohou caste.
+      Prince:
+        description: >-
+          Of the Zhazho, holding the western basins and the passes toward the Khazrin for the Emperor, and answering to the Emperor alone. Held by a Subject of the Zhazho caste.
+        heldBy: 2
+      Warden of the Passes:
+        description: >-
+          Wohou officer commanding the garrisons of the western passes and the customs-house at the head of the Celestial Road. Held by a Subject of the Wohou caste.
+        heldBy: 2
+      Road Assessor:
+        description: >-
+          Tanchei officer who documents, classifies and taxes the caravan goods unloaded at Doulwen. Held by a Subject of the Tanchei caste.
+        heldBy: 2
+      Magistrate:
+        description: >-
+          Reads the Teng Lou in the Prince's courts, and settles a foreign traveler's classification when the road brings one in. Held by a Subject.
+        heldBy: 2
+      "Officer":
+        description: >-
+          A Wohou who commands a pass garrison of the Prince's, or holds a district's revenue, courts and corvée. Held by a Subject of the Wohou caste.
+        heldBy: 2
   seat: doulwen
   population: {actual: 22000000}
   territorial_population: {actual: 22000000}

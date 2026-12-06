@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Therethu is a 45-year-old woman who stands 5'1" tall with a scant build. She has tawny skin, black hair, and dark brown eyes.
+Therethu is a 44-year-old woman who stands 5'1" tall with a scant build. She has tawny skin, black hair, and dark brown eyes.
 
 # Dossier {#dossier}
 

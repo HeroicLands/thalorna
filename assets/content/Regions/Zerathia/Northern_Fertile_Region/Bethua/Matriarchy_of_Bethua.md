@@ -56,28 +56,50 @@ data:
         description: >-
           Queen and High Priestess, elected by the Sacred College and ruling through the Two Pillars, never above them.
     offices:
-      Metrissa: >-
-        Queen and High Priestess, elected for life by the Sacred College and answerable to the Two Pillars. Held by the Metrissa.
-      High Priestess: >-
-        Head of a temple and its rites, and an elector of the Metrissa. Held by a Sister of the Sacred College.
-      Matriarch: >-
-        Head of a clan-house, commanding its property, its ships and its marriages. Held by a Daughter of a House.
-      Hégissa: >-
-        Provincial governess of a canton, a Dómissa appointed by the Metrissa who holds its courts, its levy and its waterworks-quotas in the sovereign's name. Held by a Daughter of a House.
-      Speaker of the Council of Houses: >-
-        Presiding officer of the Houses in session, holding no vote beyond her own. Held by a Daughter of a House.
-      Keeper of the Sacred College: >-
-        Warden of the College's rolls, its instruction and its elections. Held by a Sister of the Sacred College.
-      Navarch: >-
-        Commander of the Bethuan fleet, and by that the realm's principal instrument abroad. Held by a Daughter of a House.
-      Treasuress: >-
-        Keeper of the realm's revenue and of the correspondent accounts the trade-houses maintain. Held by a Daughter of a House.
-      Ambassadress: >-
-        Envoy to a foreign court, appointed by the Metrissa and instructed by the Council. Held by a Daughter of a House.
-      Archivist: >-
-        Keeper of the genealogies, on which every House's claim to standing rests. Held by a Priestess or a Daughter of a House.
-      Harbor-Mistress: >-
-        Warden of a port, collecting its dues and licensing the privateers that sail from it. Held by a Daughter of a House.
+      Metrissa:
+        description: >-
+          Queen and High Priestess, elected for life by the Sacred College and answerable to the Two Pillars. Held by the Metrissa.
+        heldBy: 7
+      High Priestess:
+        description: >-
+          Head of a temple and its rites, and an elector of the Metrissa. Held by a Sister of the Sacred College.
+        heldBy: 6
+      Matriarch:
+        description: >-
+          Head of a clan-house, commanding its property, its ships and its marriages. Held by a Daughter of a House.
+        heldBy: 3
+      Hégissa:
+        description: >-
+          Provincial governess of a canton, a Dómissa appointed by the Metrissa who holds its courts, its levy and its waterworks-quotas in the sovereign's name. Held by a Daughter of a House.
+        heldBy: 3
+      Speaker of the Council of Houses:
+        description: >-
+          Presiding officer of the Houses in session, holding no vote beyond her own. Held by a Daughter of a House.
+        heldBy: 3
+      Keeper of the Sacred College:
+        description: >-
+          Warden of the College's rolls, its instruction and its elections. Held by a Sister of the Sacred College.
+        heldBy: 6
+      Navarch:
+        description: >-
+          Commander of the Bethuan fleet, and by that the realm's principal instrument abroad. Held by a Daughter of a House.
+        heldBy: 3
+      Treasuress:
+        description: >-
+          Keeper of the realm's revenue and of the correspondent accounts the trade-houses maintain. Held by a Daughter of a House.
+        heldBy: 3
+      Ambassadress:
+        description: >-
+          Envoy to a foreign court, appointed by the Metrissa and instructed by the Council. Held by a Daughter of a House.
+        heldBy: 3
+      Archivist:
+        description: >-
+          Keeper of the genealogies, on which every House's claim to standing rests. Held by a Priestess or a Daughter of a House.
+        heldBy: 3
+      Harbor-Mistress:
+        description: >-
+          Warden of a port, collecting its dues and licensing the privateers that sail from it. Held by a Daughter of a House.
+        heldBy: 3
   seat: bethura
   population: {actual: 3000000}
   territorial_population: {actual: 3000000}

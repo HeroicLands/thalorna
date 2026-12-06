@@ -105,4 +105,4 @@ minimum reciprocity to respectful visitors. A transgressor finds, sometimes slow
 : the Áelendan parallel, structurally very similar
 
 [[affiliation-nkaruthar|Nkaru'thar]]
-: the Okharik Eternal Flame, whose _zohira_ fulfill a comparable role
+: the Okharik Eternal Flame, whose zohira fulfill a comparable role

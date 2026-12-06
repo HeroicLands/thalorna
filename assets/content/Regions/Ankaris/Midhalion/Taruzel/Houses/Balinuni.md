@@ -33,12 +33,18 @@ data:
         description: >-
           Kin with the age and standing to sit at the head's table and to answer for the house's partnerships.
     offices:
-      Head of the House: >-
-        Held by an Elder of the House. Holds the capital, the ferries and the seal, sits for the house on the council of Kudumel and keeps the Auric Compact's counting house in the city.
-      Ferry-Master: >-
-        Held by Kin of the House. Keeps the house's ferries across the strait and its landing at the Caravan Gate, and decides what is carried first.
-      Factor of the Shore: >-
-        Held by Kin of the House. Goes over the strait to meet the caravans on the Amradi shore and offers their masters the house's silver for a share.
+      Head of the House:
+        description: >-
+          Held by an Elder of the House. Holds the capital, the ferries and the seal, sits for the house on the council of Kudumel and keeps the Auric Compact's counting house in the city.
+        heldBy: 3
+      Ferry-Master:
+        description: >-
+          Held by Kin of the House. Keeps the house's ferries across the strait and its landing at the Caravan Gate, and decides what is carried first.
+        heldBy: 2
+      Factor of the Shore:
+        description: >-
+          Held by Kin of the House. Goes over the strait to meet the caravans on the Amradi shore and offers their masters the house's silver for a share.
+        heldBy: 2
   seat: qudumel2
   population: {actual: null}
   economy: []

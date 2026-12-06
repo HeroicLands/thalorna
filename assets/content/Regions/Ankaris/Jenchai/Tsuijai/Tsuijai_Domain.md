@@ -37,12 +37,18 @@ data:
         description: >-
           Holds Tsuijai by the Emperor's patent, with his own army, justice and taxes.
     offices:
-      Dauzhwo: >-
-        Great Lord of Tsuijai, who holds the mountain by the Emperor's patent with his own army, justice and taxes, and rules it from Tsuiwu. Held by a Dauzhwo.
-      Keeper of the Armory: >-
-        The charge of the Jaju, who keep the armory of the domain and the forge-village of Tsaigen. Held by a Retainer.
-      Heir: >-
-        The Dauzhwo's named successor, who climbs the mountain for him when he cannot. Held by a Subject of the Dauzhwo's household.
+      Dauzhwo:
+        description: >-
+          Great Lord of Tsuijai, who holds the mountain by the Emperor's patent with his own army, justice and taxes, and rules it from Tsuiwu. Held by a Dauzhwo.
+        heldBy: 4
+      Keeper of the Armory:
+        description: >-
+          The charge of the Jaju, who keep the armory of the domain and the forge-village of Tsaigen. Held by a Retainer.
+        heldBy: 2
+      Heir:
+        description: >-
+          The Dauzhwo's named successor, who climbs the mountain for him when he cannot. Held by a Subject of the Dauzhwo's household.
+        heldBy: 1
   seat: tsuiwu
   population: {actual: 40000}
   territorial_population: {actual: 40000}

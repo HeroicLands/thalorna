@@ -7,6 +7,7 @@ description: "The forest peoples of central Zerathia: many small tribes in four 
 tags: []
 data:
   lang: ekpe
+  glossary: [{name: "gbenindo"}, {name: "kpaso"}, {name: "mbeli"}, {name: "tolu"}, {name: "wibo"}]
   appearanceProfile:
     frame: {light: 3, medium: 5, heavy: 2}
     eye_color: {dark_brown: 6, brown: 3, black: 1}
@@ -22,6 +23,7 @@ data:
     brow: {straight: 3, arched: 2, thin: 2, heavy: 1}
     mouth: {full: 4, wide: 3, small: 1}
     height: {female: {min: 4' 8", max: 5' 5"}, male: {min: 5' 0", max: 5' 10"}}
+  english: {demonym: "Forest People", reading: "FOR-est PEE-pul", plural: "Forest People"}
 
 # terran_analog: "The forest peoples of the Congo basin: Mbuti and BaAka foraging bands, riverine fishing villages, and the long exchange between forest foragers and their farming and trading neighbors. Carries over: mobile net-hunting bands, honey and the night song, hereditary trade partnerships, bark cloth and the forest as a parent. Departs: one shared tongue, four loose traditions instead of many languages, and no chiefdom or kingdom anywhere in the forest."
 ---

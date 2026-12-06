@@ -447,7 +447,7 @@ Vidyakala holds the office of **Mistress of Instruction** in [[affiliation-twili
 
 ### The Present
 
-She is fifty-five and wears a gray silk gown at [[place-sandyagrha|the House of the Long Evening]], where the Mistress of the Long Evening is dying and the succession is contested. Every candidate wants the next Companions taught to lean toward her.
+She is fifty-four and wears a gray silk gown at [[place-sandyagrha|the House of the Long Evening]], where the Mistress of the Long Evening is dying and the succession is contested. Every candidate wants the next Companions taught to lean toward her.
 
 ## Psyche
 

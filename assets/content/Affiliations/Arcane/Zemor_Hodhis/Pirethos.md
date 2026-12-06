@@ -33,26 +33,46 @@ data:
         description: >-
           Competent to teach the tradition and to answer for what a pupil does with it.
     offices:
-      First of the Tradition: >-
-        Presiding elder, who speaks for the tradition where it must speak with one voice. Held by a Master of the Art.
-      Elder: >-
-        Of the body that decides doctrine, admission and expulsion. Held by a Master of the Art.
-      Marendos: >-
-        Master of a school, holding its teaching, its pupils and its reputation. Held by a Master of the Art.
-      Lorezos: >-
-        Charged with the instruction of initiates, and with judging when they are ready. Held by an Adept or a Master of the Art.
-      Keeper of the Grimoires: >-
-        Warden of the tradition's written work, and of who may read which part of it. Held by a Master of the Art.
-      Warden of the Threshold: >-
-        Examiner of aspirants, and the last check before an oath is taken. Held by a Master of the Art.
-      Sekeros: >-
-        Investigator of the tradition's own—unlicensed practice, broken oaths, and worse. Held by an Adept or a Master of the Art.
-      Frenkos: >-
-        Keeper of the tradition's endowment, its houses and its stipends. Held by a Master of the Art.
-      Envoy: >-
-        The tradition's representative to a court or a rival school. Held by an Adept or a Master of the Art.
-      Keeper of the Tradition: >-
-        Holding one of its bodies of knowledge or one of its houses, and answerable for its continuance. Held by a Master of the Art.
+      First of the Tradition:
+        description: >-
+          Presiding elder, who speaks for the tradition where it must speak with one voice. Held by a Master of the Art.
+        heldBy: 3
+      Elder:
+        description: >-
+          Of the body that decides doctrine, admission and expulsion. Held by a Master of the Art.
+        heldBy: 3
+      Marendos:
+        description: >-
+          Master of a school, holding its teaching, its pupils and its reputation. Held by a Master of the Art.
+        heldBy: 3
+      Lorezos:
+        description: >-
+          Charged with the instruction of initiates, and with judging when they are ready. Held by an Adept or a Master of the Art.
+        heldBy: 2
+      Keeper of the Grimoires:
+        description: >-
+          Warden of the tradition's written work, and of who may read which part of it. Held by a Master of the Art.
+        heldBy: 3
+      Warden of the Threshold:
+        description: >-
+          Examiner of aspirants, and the last check before an oath is taken. Held by a Master of the Art.
+        heldBy: 3
+      Sekeros:
+        description: >-
+          Investigator of the tradition's own—unlicensed practice, broken oaths, and worse. Held by an Adept or a Master of the Art.
+        heldBy: 2
+      Frenkos:
+        description: >-
+          Keeper of the tradition's endowment, its houses and its stipends. Held by a Master of the Art.
+        heldBy: 3
+      Envoy:
+        description: >-
+          The tradition's representative to a court or a rival school. Held by an Adept or a Master of the Art.
+        heldBy: 2
+      Keeper of the Tradition:
+        description: >-
+          Holding one of its bodies of knowledge or one of its houses, and answerable for its continuance. Held by a Master of the Art.
+        heldBy: 3
   seat: null
   population: {actual: null}
   economy: []
@@ -94,7 +114,7 @@ The sympathy with Rhezin Neumenos is darker and more intense. Both schools are w
 
 The **Zulen Pirethos**—the Fellowship of Fire—is among the most politically influential of the six Zulethalar. Its members are aggressive, ambitious, and well-represented in the Sekran, which gives the fellowship disproportionate institutional power. When the Order needs to _do_ something—suppress a renegade, respond to a crisis, project force—it is often a Pirethos mage who leads the effort.
 
-The fellowship's internal culture prizes decisiveness and personal power. Advancement within the Zulen is competitive, and the informal hierarchy among Fire mages is as much about demonstrated capability as formal rank. A young _therman_ (adept) who has distinguished themselves in a Sekran operation may command more respect within the fellowship than a politically appointed _marendos_ (master) who has spent their career in an archive.
+The fellowship's internal culture prizes decisiveness and personal power. Advancement within the Zulen is competitive, and the informal hierarchy among Fire mages is as much about demonstrated capability as formal rank. A young _therman_ (adept) who has distinguished themselves in a Sekran operation may command more respect within the fellowship than a politically appointed marendos (master) who has spent their career in an archive.
 
 This meritocratic streak makes the Zulen Pirethos simultaneously one of the most dynamic and most unstable of the fellowships. Internal feuds are frequent and occasionally spectacular. The fellowship produces more than its share of Order leaders—and more than its share of disciplinary cases.
 

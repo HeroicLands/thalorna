@@ -47,26 +47,46 @@ data:
         description: >-
           The crown of Galvaren, from which every other standing in the kingdom derives. Rules Galvaren, presides at the Long Table and answers to the High King of Tarvénia for the ban. The crown passes to the late king's eldest son, and failing sons to his eldest daughter.
     offices:
-      Lord of the Table: >-
-        Held by a Lord. One of the landed lords seated at the Long Table by right of a valley lordship.
-      Master of the Table: >-
-        Held by a Shipmaster. One of the masters a harbor's roll elects each autumn to sit at the Long Table for a year: Durvolka elects three, Ulhera two, and each lesser harbor one.
-      Keeper of the Seal: >-
-        Held by a Lord or a Knight of the king's choosing. Keeps the great seal, through which the king's writs, charters and grants of lordship are issued.
-      Keeper of the Salt: >-
-        Held by a Shipmaster or a Knight of the king's choosing. Buys the kingdom's salt by sea from the south and sells it to the curing houses at the crown's price; the crown's richest revenue and its most resented office.
-      Master of the Fleet: >-
-        Held by a Shipmaster. Commands the king's six galleys, and every fishing boat of the coast when the king calls the boats to war.
-      Marshal of the Ban: >-
-        Held by a Lord. Musters the knights and freemen of the valleys and leads them when the High King calls the ban.
-      Warden of the Strand: >-
-        Held by a Shipmaster. Holds the harbor of Durvolka for the king, collects its dues on hulls and catch, keeps its bell and harbor mouth, and judges the quarrels of the waterfront.
-      Harbor Reeve: >-
-        Held by a Freeman or a Shipmaster. The king's officer in a harbor town other than Durvolka, who collects the dues on the catch, keeps the crown's salt store and sends the lamp-due to Ezkoba.
-      Warden of Wrecks: >-
-        Held by a Knight. Claims for the crown what the sea brings ashore from a wreck whose owners are not living to claim it, and holds the inquest on a body the sea gives back.
-      Keeper of the Lamp: >-
-        Held by a Freeman of Ezkoba. The senior of the six keepers of the Long Lamp, answerable to the crown for the lamp-due and the oil and to the town for the fire.
+      Lord of the Table:
+        description: >-
+          Held by a Lord. One of the landed lords seated at the Long Table by right of a valley lordship.
+        heldBy: 5
+      Master of the Table:
+        description: >-
+          Held by a Shipmaster. One of the masters a harbor's roll elects each autumn to sit at the Long Table for a year: Durvolka elects three, Ulhera two, and each lesser harbor one.
+        heldBy: 3
+      Keeper of the Seal:
+        description: >-
+          Held by a Lord or a Knight of the king's choosing. Keeps the great seal, through which the king's writs, charters and grants of lordship are issued.
+        heldBy: 4
+      Keeper of the Salt:
+        description: >-
+          Held by a Shipmaster or a Knight of the king's choosing. Buys the kingdom's salt by sea from the south and sells it to the curing houses at the crown's price; the crown's richest revenue and its most resented office.
+        heldBy: 3
+      Master of the Fleet:
+        description: >-
+          Held by a Shipmaster. Commands the king's six galleys, and every fishing boat of the coast when the king calls the boats to war.
+        heldBy: 3
+      Marshal of the Ban:
+        description: >-
+          Held by a Lord. Musters the knights and freemen of the valleys and leads them when the High King calls the ban.
+        heldBy: 5
+      Warden of the Strand:
+        description: >-
+          Held by a Shipmaster. Holds the harbor of Durvolka for the king, collects its dues on hulls and catch, keeps its bell and harbor mouth, and judges the quarrels of the waterfront.
+        heldBy: 3
+      Harbor Reeve:
+        description: >-
+          Held by a Freeman or a Shipmaster. The king's officer in a harbor town other than Durvolka, who collects the dues on the catch, keeps the crown's salt store and sends the lamp-due to Ezkoba.
+        heldBy: 2
+      Warden of Wrecks:
+        description: >-
+          Held by a Knight. Claims for the crown what the sea brings ashore from a wreck whose owners are not living to claim it, and holds the inquest on a body the sea gives back.
+        heldBy: 4
+      Keeper of the Lamp:
+        description: >-
+          Held by a Freeman of Ezkoba. The senior of the six keepers of the Long Lamp, answerable to the crown for the lamp-due and the oil and to the town for the fire.
+        heldBy: 2
   seat: durvolka
   population: {actual: 1000000}
   territorial_population: {actual: 1000000}

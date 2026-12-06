@@ -29,16 +29,26 @@ data:
         description: >-
           Born into the households that hold the gorge and bearing the Kuethori name, with a share of the lineage's holding and a place in its argument.
     offices:
-      Elder of Kuethori: >-
-        Held by Kin of the Lineage. Head of the lineage, holding its lands and the gorge it is named for, its memory and its share of what the island knows. Sits in the Council of the Island for the lineage and is its voice there. The present Elder has said she will treat with anyone who can say what the lake will do.
-      Tender of the Sill: >-
-        Held by Kin of the Lineage. Walks the work across the riverbed with the custodians of Mirthaan and tends it jointly with them.
-      Ledge-Walker: >-
-        Held by Kin of the Lineage. Guides others along the ledge road, the one way down the gorge, and knows where the lower ledge goes under in Deepwater.
-      Keeper of the Marks: >-
-        Held by Kin of the Lineage. Keeps the lineage's marks on the gorge wall, by which the rise of the lake is measured, and the recitation of each season's reading.
-      Keeper of the Ledge: >-
-        Held by Kin of the Lineage. Holds the ledge road and says when it is closed.
+      Elder of Kuethori:
+        description: >-
+          Held by Kin of the Lineage. Head of the lineage, holding its lands and the gorge it is named for, its memory and its share of what the island knows. Sits in the Council of the Island for the lineage and is its voice there. The present Elder has said she will treat with anyone who can say what the lake will do.
+        heldBy: 2
+      Tender of the Sill:
+        description: >-
+          Held by Kin of the Lineage. Walks the work across the riverbed with the custodians of Mirthaan and tends it jointly with them.
+        heldBy: 2
+      Ledge-Walker:
+        description: >-
+          Held by Kin of the Lineage. Guides others along the ledge road, the one way down the gorge, and knows where the lower ledge goes under in Deepwater.
+        heldBy: 2
+      Keeper of the Marks:
+        description: >-
+          Held by Kin of the Lineage. Keeps the lineage's marks on the gorge wall, by which the rise of the lake is measured, and the recitation of each season's reading.
+        heldBy: 2
+      Keeper of the Ledge:
+        description: >-
+          Held by Kin of the Lineage. Holds the ledge road and says when it is closed.
+        heldBy: 2
   seat: kuethori
   population: {actual: null}
   economy: []

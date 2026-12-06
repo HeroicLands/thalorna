@@ -442,4 +442,4 @@ A Doubter on the Muster Ground
 : [[place-athenikos2|Athenikos]]'s citizens by descent serve in the militia, and a traditionalist there doubts that a woman can lead Lady Lomaris's escort to the fair. Rakhimea can prove it on the ground, but she is hot-headed, and an answer in anger would confirm his doubt.
 
 Lady Lomaris's Errand to the Fleet
-: Lady Lomaris sends Rakhimea to the _strátimor_ with word that her household's horses will not be ready for the spring escort to Daminea. The strátimor's officers will hear the message from a woman, and the strátimor is to answer through her.
+: Lady Lomaris sends Rakhimea to the strátimor with word that her household's horses will not be ready for the spring escort to Daminea. The strátimor's officers will hear the message from a woman, and the strátimor is to answer through her.

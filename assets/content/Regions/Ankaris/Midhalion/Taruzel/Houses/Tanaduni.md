@@ -33,12 +33,18 @@ data:
         description: >-
           Kin who has commanded a ship of the house in action, with the right to sit in its counsels and to fly its pennant on a ship of their own.
     offices:
-      Admiral of the House: >-
-        Held by a Captain of the Blood. Head of the house; holds its galleys and berths, sits for it on the Admiral's Council of Yamuzel and in the councils of the Corsair League, and names the house's captains.
-      Convoy Master: >-
-        Held by Kin of the House. Keeps the convoy roads below the Strait Fortress, gives each merchant ship its place in a convoy, and decides when the convoy sails.
-      Master of Berths: >-
-        Held by Kin of the House. Keeps the house's berths in the Yamuzel harbor and lets them to League captains and, at a higher rate, to everyone else.
+      Admiral of the House:
+        description: >-
+          Held by a Captain of the Blood. Head of the house; holds its galleys and berths, sits for it on the Admiral's Council of Yamuzel and in the councils of the Corsair League, and names the house's captains.
+        heldBy: 3
+      Convoy Master:
+        description: >-
+          Held by Kin of the House. Keeps the convoy roads below the Strait Fortress, gives each merchant ship its place in a convoy, and decides when the convoy sails.
+        heldBy: 2
+      Master of Berths:
+        description: >-
+          Held by Kin of the House. Keeps the house's berths in the Yamuzel harbor and lets them to League captains and, at a higher rate, to everyone else.
+        heldBy: 2
   seat: yamuzel2
   population: {actual: null}
   economy: []

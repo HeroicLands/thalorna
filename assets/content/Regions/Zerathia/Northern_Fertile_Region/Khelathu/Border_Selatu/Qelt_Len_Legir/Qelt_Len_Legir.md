@@ -39,7 +39,7 @@ The forts stand upriver of everything, so their garrisons see each flood begin b
 : a walled garrison town in Qelt-Len-Legir Selat, a day's march south of Qelt-Len
 
 The villages and estate-towns
-: a few hundred to a few thousand people each, clustered on the cultivable ground and the temple estates.
+: the farming villages behind the walls of Gar-Legir and the estate-towns on the narrow cultivable ground, whose render fills the granaries at Qelt-Len, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

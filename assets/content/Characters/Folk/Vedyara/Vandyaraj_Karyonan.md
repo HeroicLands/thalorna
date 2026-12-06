@@ -408,7 +408,7 @@ Vandyaraj holds the office of **Yuvarava** in [[affiliation-gomarga|the Kingdom 
 
 ### The Present
 
-He is twenty-three and wears a herd-boy's jacket at [[place-vandyabhumi|the Barren Country]]. A Margapala's drover has watched a dead droveway for twenty nights and found where his beasts went into the dark. The herd lineages are the kingdom's leverage and its risk, and a Maharava who loses the confidence of four or five of them faces an empty circuit.
+He is twenty-two and wears a herd-boy's jacket at [[place-vandyabhumi|the Barren Country]]. A Margapala's drover has watched a dead droveway for twenty nights and found where his beasts went into the dark. The herd lineages are the kingdom's leverage and its risk, and a Maharava who loses the confidence of four or five of them faces an empty circuit.
 
 ## Psyche
 

@@ -501,7 +501,7 @@ Limited Modern Influence
 : His years in hired companies and on the road have left him somewhat isolated from current politics and power structures. He doesn't understand or fit well into court intrigue or formal hierarchies.
 
 Age and Wear
-: At fifty, his reflexes are no longer what they once were. While still dangerous, he cannot match young warriors in pure speed. His dexterity and agility are adequate but far below his skill with a blade, so he relies more on experience than speed.
+: At forty-nine, his reflexes are no longer what they once were. While still dangerous, he cannot match young warriors in pure speed. His dexterity and agility are adequate but far below his skill with a blade, so he relies more on experience than speed.
 
 Difficulty with Civility
 : Years of military life have left him blunt and sometimes harsh in his communication. He can offend people through blunt honesty or apparent rudeness without intending to.

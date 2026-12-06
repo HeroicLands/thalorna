@@ -55,6 +55,7 @@ data:
       definition: "A Keeper of the Masks, the head of a winter dance society, who rules the village in the dancing season."
     - name: "tukwamis"
       definition: "The Seat Holder, the noble who holds the coast's seat at the council of the Red Stone Compact."
+    - {name: "yatsala"}
   appearanceProfile:
     frame: {light: 1, medium: 4, heavy: 4, massive: 1}
     eye_color: {dark_brown: 6, brown: 4}
@@ -70,6 +71,7 @@ data:
     brow: {straight: 4, heavy: 2, arched: 2, bushy: 1}
     mouth: {full: 3, wide: 3, thin: 2, small: 1}
     height: {female: {min: 5' 0", max: 5' 6"}, male: {min: 5' 4", max: 5' 10"}}
+  english: {demonym: "Cedar People", reading: "SEE-der PEE-pul", plural: "Cedar People"}
 
 # terran_analog: "The peoples of the Pacific Northwest coast: the Kwakwaka'wakw above all, with the Nuu-chah-nulth, Haida, Tlingit, Tsimshian and Coast Salish. Carries over: cedar-plank houses and carved house posts, crest poles, bentwood boxes, cedar-bark clothing, the salmon runs and the first-salmon rite, eulachon grease, seagoing dugouts, coppers and their breaking, the potlatch with its paid witnesses and ranked seats, hereditary names as property inherited through either parent, the winter ceremonial season with its own order of names, the Hamatsa initiation, food burned for the dead, and raid-taken slaves. Departs: no house rules another, the whole coast ranks its houses in one order of seats, and the killing of slaves at a feast is ended by a ruling of the count, not by outside law."
 ---

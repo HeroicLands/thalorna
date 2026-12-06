@@ -48,6 +48,24 @@ data:
       definition: "Maize, the grain the first people were shaped from, and the first gift a household owes back."
     - name: "ts'umulal"
       definition: "Blood, the coin of the sun's ledger, given in drops at the open days and in lives at the great rites."
+    - name: "ch'ishel"
+      definition: "Cacao beans as money: the small money of every heartland market and of wages and small tribute, counted by the twenty, the four hundred and the eight thousand."
+    - name: "ha'nakel"
+      definition: "Jade, the green stone, named for _ha'nak_, green: the money of lords, passed by weight, with its color and cutting counting for as much."
+    - {name: "k'otsel"}
+    - name: "kulikok"
+      definition: "The Ash Cairn: a headless heap of warm gray plates on many legs that stands in the ash of the waste and stings whoever rests against it at dusk. The name means full of plates."
+    - name: "ne'lumal"
+      definition: "The Jar-Keeper: a long armored thing of the waste, neither snake nor lizard, that lies buried by day and comes at night for the water a party carries. The name means the jar-keeper."
+    - name: "p'iltsilok"
+      definition: "The Threader: a slow, pale thing of the Sick Forest, part beast and part fungus, that creeps to the warmest sleeper in a camp and lays its threads over him. The name means full of threads."
+    - name: "shush'ikul"
+      definition: "The One More: a hairless, eyeless dog-shaped thing of the waste that hunts in packs, always one more in number than the party it follows. The name means hairless."
+    - name: "ts'ultel ts'akanal"
+      definition: "The Mountain-Shaker: a white thing of the Long Winter as large as a hill, lying under the snow and ice and felt far more often than seen. The name means the mountain that moves."
+    - {name: "Q'emul Tq'an"}
+    - name: "Ts'umaq'ob"
+      definition: "The serpent-keepers, the binding branch of P'uqil Ch'akun's priests, drawn from the scribal and noble houses: they keep the calculations of the world's ending sealed, keep the cities' fear of it short of panic, and hunt the Serpent Awakeners."
   appearanceProfile:
     frame: {light: 2, medium: 5, heavy: 3}
     eye_color: {dark_brown: 8, brown: 2}
@@ -63,6 +81,7 @@ data:
     brow: {straight: 4, arched: 2, heavy: 2, thin: 1}
     mouth: {full: 3, wide: 2, thin: 2, small: 1}
     height: {female: {min: 4' 8", max: 5' 2"}, male: {min: 5' 0", max: 5' 6"}}
+  english: {demonym: "Kiichchik", reading: "ki-ICH-chik", plural: "Kiichchik"}
 
 # terran_analog: "Mesoamerica: the Classic Maya and the Mexica above all, with the Zapotec and the highland Andes for the south. Carries over: the 365-day and 260-day counts and the fifty-two-year round, the New Fire, the five unlucky days at the year's end, maize-dough humankind, bloodletting and captive sacrifice, the flower-war captive-hunt, the calpolli ward with its house of youths, cacao and jade as money, the paid death rites of the underworld journey, and the Andean counted households, labor turn and knotted cords in the south. Departs: one priesthood serves all ten gods and holds the calendar, the roads and the relay, warriors fight in steel, and the house name rule decides who may shorten whose name."
 ---

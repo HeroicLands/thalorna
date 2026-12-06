@@ -22,6 +22,7 @@ data:
     brow: {straight: 4, heavy: 3, arched: 2, thin: 1}
     mouth: {full: 4, wide: 2, thin: 2, small: 1}
     height: {female: {min: 4' 7", max: 5' 1"}, male: {min: 4' 11", max: 5' 5"}}
+  english: {demonym: "Kiichchik", reading: "ki-ICH-chik", plural: "Kiichchik"}
 
 # terran_analog: "The Zapotec of the Oaxaca valleys and the highland Andes, the two models the central note names for the south. Carries over: terraced hillsides and valley irrigation, upper and lower halves in every town, households counted in twenties and in four hundreds, knotted-cord accounts, herds kept by the temples, and the mountain-top fortress-temples."
 ---

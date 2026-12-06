@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Lekhebu is a 40-year-old man who stands 6'3" tall with a massive build. He has dark brown skin, black hair, and dark brown eyes.
+Lekhebu is a 39-year-old man who stands 6'3" tall with a massive build. He has dark brown skin, black hair, and dark brown eyes.
 
 # Dossier {#dossier}
 

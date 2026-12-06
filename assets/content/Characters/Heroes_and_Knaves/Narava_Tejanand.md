@@ -457,7 +457,7 @@ Narava is a man of 6'2" and heavy build, with golden brown skin, jet black hair,
 
 Narava was born to a merchant family of standing in [[place-vyalendra3|Vyalendra]], the first son of a spice house. At seven his father took him to the workshop of Master [Davalakar]{.name data-type="being/npc"}, the foremost glassworker of the city, and he stood watching a gather of molten glass become a bowl. At twelve he gave up his inheritance and was apprenticed. Five years passed before he was allowed to make anything of his own.
 
-He inherited Davalakar's furnaces in his twenties. His reputation is secure, and his pieces fill the clerestory frames of temples and the cabinets of the loom households. He is thirty-seven, and he has spent more on his experiments than his commissions have repaid.
+He inherited Davalakar's furnaces in his twenties. His reputation is secure, and his pieces fill the clerestory frames of temples and the cabinets of the loom households. He is thirty-six, and he has spent more on his experiments than his commissions have repaid.
 
 ## The Workshop
 

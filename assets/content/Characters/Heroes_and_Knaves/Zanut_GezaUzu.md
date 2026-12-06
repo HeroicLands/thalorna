@@ -482,7 +482,7 @@ Khelor's death transformed Zanut's relationship to her craft. Rather than simple
 
 ### Current Station
 
-Now thirty-five, Zanut has achieved local recognition as a highly skilled healer whose remedies work. She has resisted all attempts to formalize her work or expand her practice into a larger trade, preferring to work at intimate scale, treating individuals whose cases come to her attention. This decision has both strengths and vulnerabilities—she maintains independence and refuses to compromise her standards, but she remains perpetually poor and vulnerable to pressure. Her tendency to give her remedies to those who cannot pay and to undercharge those of limited means keeps her chronically underfunded.
+Now thirty-four, Zanut has achieved local recognition as a highly skilled healer whose remedies work. She has resisted all attempts to formalize her work or expand her practice into a larger trade, preferring to work at intimate scale, treating individuals whose cases come to her attention. This decision has both strengths and vulnerabilities—she maintains independence and refuses to compromise her standards, but she remains perpetually poor and vulnerable to pressure. Her tendency to give her remedies to those who cannot pay and to undercharge those of limited means keeps her chronically underfunded.
 
 ## Psyche
 

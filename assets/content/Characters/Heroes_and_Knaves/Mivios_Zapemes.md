@@ -495,7 +495,7 @@ Isolated Decision-Making
 : His reluctance to trust others or seek counsel means he sometimes operates without information that would improve his tactical choices significantly.
 
 Aging Physical Capacity
-: At fifty-two, with significant injuries from his encounter with the great bear, his physical capabilities are beginning to diminish; his hand strength is not what it was, and extended pursuits exhaust him faster than previously.
+: At fifty-one, with significant injuries from his encounter with the great bear, his physical capabilities are beginning to diminish; his hand strength is not what it was, and extended pursuits exhaust him faster than previously.
 
 Unresolved Trauma
 : His encounter with the great bear left wounds of the mind alongside the physical scarring; he sometimes exhibits signs of obsession with that specific animal and with predators that resemble it.

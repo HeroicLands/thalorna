@@ -437,7 +437,7 @@ Senarakin holds the office of **Senoni** in [[affiliation-mddlsrvdjnpd|Middle Sa
 
 ### The Present
 
-He is forty-four and keeps the strongroom's keys on a cord. The shrena's quarrel is over illumination, and a younger master's commission from a court will take two years, so a text worth a great deal lies in the room for a long time.
+He is forty-three and keeps the strongroom's keys on a cord. The shrena's quarrel is over illumination, and a younger master's commission from a court will take two years, so a text worth a great deal lies in the room for a long time.
 
 ## Psyche
 

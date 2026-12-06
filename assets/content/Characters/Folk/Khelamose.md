@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Khelamose is a 31-year-old man who stands 6'2" tall with a heavy build. He has dark brown skin, weathered complexion, black hair, and dark brown eyes.
+Khelamose is a 30-year-old man who stands 6'2" tall with a heavy build. He has dark brown skin, weathered complexion, black hair, and dark brown eyes.
 
 # Dossier {#dossier}
 

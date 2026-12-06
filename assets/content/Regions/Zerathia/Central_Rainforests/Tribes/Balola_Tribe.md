@@ -68,6 +68,7 @@ data:
   parents: []
   relations: {}
   packFolder: centralrainforests
+  english: {demonym: "Balola", reading: "buh-LOH-luh", plural: "Balola"}
 sohl: {system: {commonSkills: [ekpelulng]}}
 ---
 

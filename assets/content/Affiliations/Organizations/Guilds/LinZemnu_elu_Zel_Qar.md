@@ -39,14 +39,22 @@ data:
         description: >-
           A master of one of the crafts, trusted with the whole of a work and with the knowledge of where it lies.
     offices:
-      Headman: >-
-        One of the village's own governors, holding its little courts and speaking for the brotherhood outside the walls. Held by a Master.
-      Keeper of the Locations: >-
-        The brotherhood's real secret is not how the tombs are cut but where they are. The men of Zel-Qar know better than anyone where the dead and their treasures lie, which is what makes the village at once the most trusted and the most watched community in the selat. Held by a Master.
-      Master Draftsman: >-
-        Sets out the work the cutters and painters follow. Khelathi art is held to be a magical act rather than a depiction—a properly executed tomb painting is the afterlife, made real through correct form—so the draftsman's fidelity to the established form is a religious duty, not a matter of taste. Held by a Master.
-      Warden of the Shrines: >-
-        Keeps the village's own shrines, which it maintains apart from the great temples it works for. Held by a Craftsman or a Master.
+      Headman:
+        description: >-
+          One of the village's own governors, holding its little courts and speaking for the brotherhood outside the walls. Held by a Master.
+        heldBy: 4
+      Keeper of the Locations:
+        description: >-
+          The brotherhood's real secret is not how the tombs are cut but where they are. The men of Zel-Qar know better than anyone where the dead and their treasures lie, which is what makes the village at once the most trusted and the most watched community in the selat. Held by a Master.
+        heldBy: 4
+      Master Draftsman:
+        description: >-
+          Sets out the work the cutters and painters follow. Khelathi art is held to be a magical act rather than a depiction—a properly executed tomb painting is the afterlife, made real through correct form—so the draftsman's fidelity to the established form is a religious duty, not a matter of taste. Held by a Master.
+        heldBy: 4
+      Warden of the Shrines:
+        description: >-
+          Keeps the village's own shrines, which it maintains apart from the great temples it works for. Held by a Craftsman or a Master.
+        heldBy: 3
   seat: zelqar
   population: {actual: null}
   economy: []

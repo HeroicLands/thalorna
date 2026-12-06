@@ -35,12 +35,24 @@ data:
         description: >-
           Heads, or is born to, a great house whose trade runs across the member city-states under the League's common tolls.
     offices:
-      "Chair of the League Council": "Held by a League Councilor, elected by the council from among its members: a Merchant-Prince sent by a member city-state, or the military governor of Argirteikhos, a Freeman of the League who holds the governor's seat. Presiding officer of the League council; opens each session by reading the Compact of the Five aloud and keeps the council to its business: the pay of the forts, the common tolls, the joint fleet and army, the three marches and quarrels between members."
-      "League Councilor": "Held by a Merchant-Prince sent by a member city-state, by the weight of the house behind him, or by the military governor of Argirteikhos, a Freeman of the League, by the terms on which the Silver Citadel surrendered. Member of the League council in the Merchant Hall."
-      "Lord Commander": "Held by a Freeman of the League under the council's commission, which it can revoke. Commander of the Eastern March and the League's senior soldier; answers to the council, not to the military governor of Argirteikhos, and contracts mercenaries when the frontier turns dangerous."
-      "Lord of the Northern March": "Held by a Freeman of the League under the council's revocable commission; by custom a younger son of a Krustéikhian house. Holds the Northern March and guards the grain road to Velanthia."
-      "Clerk of the Merchant Hall": "Held by a Freeman of the League in the council's pay. Keeps the League council's records and the text of the Compact."
-      Arbiter: "Held by a Freeman of the League, named by both parties to a dispute between chartered men under the council's Ordinance of Arbiters. Rules on the clause and not on the man, and the guilds enforce the ruling."
+      "Chair of the League Council":
+        description: "Held by a League Councilor, elected by the council from among its members: a Merchant-Prince sent by a member city-state, or the military governor of Argirteikhos, a Freeman of the League who holds the governor's seat. Presiding officer of the League council; opens each session by reading the Compact of the Five aloud and keeps the council to its business: the pay of the forts, the common tolls, the joint fleet and army, the three marches and quarrels between members."
+        heldBy: 3
+      "League Councilor":
+        description: "Held by a Merchant-Prince sent by a member city-state, by the weight of the house behind him, or by the military governor of Argirteikhos, a Freeman of the League, by the terms on which the Silver Citadel surrendered. Member of the League council in the Merchant Hall."
+        heldBy: 3
+      "Lord Commander":
+        description: "Held by a Freeman of the League under the council's commission, which it can revoke. Commander of the Eastern March and the League's senior soldier; answers to the council, not to the military governor of Argirteikhos, and contracts mercenaries when the frontier turns dangerous."
+        heldBy: 3
+      "Lord of the Northern March":
+        description: "Held by a Freeman of the League under the council's revocable commission; by custom a younger son of a Krustéikhian house. Holds the Northern March and guards the grain road to Velanthia."
+        heldBy: 3
+      "Clerk of the Merchant Hall":
+        description: "Held by a Freeman of the League in the council's pay. Keeps the League council's records and the text of the Compact."
+        heldBy: 3
+      Arbiter:
+        description: "Held by a Freeman of the League, named by both parties to a dispute between chartered men under the council's Ordinance of Arbiters. Rules on the clause and not on the man, and the guilds enforce the ruling."
+        heldBy: 3
   seat: khryshteikhos2
   population: {actual: 1200000}
   territorial_population: {actual: 1200000}

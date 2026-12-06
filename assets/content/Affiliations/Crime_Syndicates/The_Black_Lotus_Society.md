@@ -33,20 +33,34 @@ data:
         description: >-
           Works within a cell around a merchant house and knows only the immediate handler.
     offices:
-      Councilor: >-
-        One of the seven said to govern the Society in secret. Held by a Cell Member.
-      Coordinator: >-
-        A placed Zhazho who links the cells to the ministries and the omen readers. Held by a Cell Member.
-      Handler: >-
-        Runner of a cell and the only face its members know. Held by a Cell Member.
-      Bookkeeper: >-
-        Keeper of a cell's accounts of ledger deficits, petitions and favors owed. Held by a Cell Member.
-      Master of Routes: >-
-        Controller of the smuggling routes outside the formal caravan system. Held by a Cell Member.
-      Shopkeeper: >-
-        Keeper of a funeral or offering-goods shop, which is a front and a point of contact with every household that keeps the ancestors. Held by a Cell Member.
-      Assassin: >-
-        Arranger of deaths that read as the natural consequence of the victim's own disgrace. Held by a Cell Member.
+      Councilor:
+        description: >-
+          One of the seven said to govern the Society in secret. Held by a Cell Member.
+        heldBy: 3
+      Coordinator:
+        description: >-
+          A placed Zhazho who links the cells to the ministries and the omen readers. Held by a Cell Member.
+        heldBy: 3
+      Handler:
+        description: >-
+          Runner of a cell and the only face its members know. Held by a Cell Member.
+        heldBy: 3
+      Bookkeeper:
+        description: >-
+          Keeper of a cell's accounts of ledger deficits, petitions and favors owed. Held by a Cell Member.
+        heldBy: 3
+      Master of Routes:
+        description: >-
+          Controller of the smuggling routes outside the formal caravan system. Held by a Cell Member.
+        heldBy: 3
+      Shopkeeper:
+        description: >-
+          Keeper of a funeral or offering-goods shop, which is a front and a point of contact with every household that keeps the ancestors. Held by a Cell Member.
+        heldBy: 3
+      Assassin:
+        description: >-
+          Arranger of deaths that read as the natural consequence of the victim's own disgrace. Held by a Cell Member.
+        heldBy: 3
   range: [tantsouregin]
   seat: null
   population: {actual: null}

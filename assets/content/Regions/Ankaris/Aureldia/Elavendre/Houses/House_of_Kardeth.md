@@ -29,12 +29,18 @@ data:
         description: >-
           Born into the house of Kardeth, or married into it, and sung in its line at the feast.
     offices:
-      Head of the House of Kardeth: >-
-        Held by one Of the Line. Holds the house's estates, its proof and its chair on the Town Council of Port Aelion, and gives its feasts.
-      Keeper of Kardeth: >-
-        Held by one Of the Line. Holds the village of Kardeth, the house's old seat, under the crown, and answers for its people in a bad year.
-      Heir of Kardeth: >-
-        Held by one Of the Line. Named by the head of the house, and counted into the line at a feast.
+      Head of the House of Kardeth:
+        description: >-
+          Held by one Of the Line. Holds the house's estates, its proof and its chair on the Town Council of Port Aelion, and gives its feasts.
+        heldBy: 2
+      Keeper of Kardeth:
+        description: >-
+          Held by one Of the Line. Holds the village of Kardeth, the house's old seat, under the crown, and answers for its people in a bad year.
+        heldBy: 2
+      Heir of Kardeth:
+        description: >-
+          Held by one Of the Line. Named by the head of the house, and counted into the line at a feast.
+        heldBy: 2
   seat: cardeth
   population: {actual: null}
   economy: []

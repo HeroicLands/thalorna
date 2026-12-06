@@ -67,6 +67,7 @@ data:
     brow: {straight: 4, heavy: 3, arched: 2, thin: 1}
     mouth: {full: 3, wide: 3, thin: 2, small: 1}
     height: {female: {min: 5' 3", max: 5' 9"}, male: {min: 5' 8", max: 6' 3"}}
+  english: {demonym: "Grass People", reading: "GRASS PEE-pul", plural: "Grass People"}
 
 # terran_analog: "The pre-horse Plains bison hunters and the Plains Village farmers ancestral to the Mandan, Hidatsa and Pawnee, around 1100. Carries over: dogs and travois, buffalo jumps and pounds with drive lanes of cairns, such as Head-Smashed-In, the akicita who policed the communal hunt and broke the weapons of anyone who spoiled it, earth lodges owned by women and fortified villages with ditches and palisades, the corn-for-meat trade between villages and bands, winter counts, coups, giveaways, scaffold burial, the Lakota keeping of the soul for a year, and the Mandan ring of skulls outside the village. The Winter of the Ditch is drawn from the Crow Creek massacre of about 1325. Departs: the bands and the villages are one people of one tongue, the raiding ethic is named as the culture's own blind spot, and nobody rides."
 ---

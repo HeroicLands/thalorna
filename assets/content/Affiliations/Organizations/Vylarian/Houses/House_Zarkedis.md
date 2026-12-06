@@ -29,10 +29,14 @@ data:
         description: >-
           Born or adopted into the house and carrying Zarkedis. The roll of the name is three people long.
     offices:
-      Master of the House: >-
-        Held by one Of the Name. Answers at law for the house, names its heir and would keep the masks, if the house still had them.
-      Heir: >-
-        Held by one Of the Name, named in the master's will; held by Kalestratos Zarkedis.
+      Master of the House:
+        description: >-
+          Held by one Of the Name. Answers at law for the house, names its heir and would keep the masks, if the house still had them.
+        heldBy: 2
+      Heir:
+        description: >-
+          Held by one Of the Name, named in the master's will; held by Kalestratos Zarkedis.
+        heldBy: 2
   seat: skoraz
   population: {actual: null}
   economy: []
@@ -47,7 +51,7 @@ sohl: {system: {commonSkills: [vylarilng]}}
 
 A clerk of the provincial administration in [[place-skoraz|Soraks]], asked by a stranger for the Zarkedis house, takes him to the corner of the square and points. "That one, with the new shutters. It is not theirs. The creditors sold it with everything in it, the cupboard by the door included, and the buyer has not taken the faces out. You will find the old man in two rented rooms behind the tannery. Do not call him by the name in the street. He still answers to it."
 
-House Zarkedis is a _thurden_ (Bronze) house of Soraks, one of the lesser cities of the Empire. Three generations ago a Zarkedis was a provincial magistrate, and the name carried weight in the local courts long after the wealth behind it had gone. The fall came through a commercial venture on borrowed money, faithless partners and creditors placed to profit from it. The father, a trusted bureaucrat in the provincial administration, was disgraced; the land was seized and the house sold to cover the debts. An old ally, the _arsir_ [[being-lophiriaghal|Lofiria Ghaliros]], turned against the house in that season and hastened it.
+House Zarkedis is a _thurden_ (Bronze) house of Soraks, one of the lesser cities of the Empire. Three generations ago a Zarkedis was a provincial magistrate, and the name carried weight in the local courts long after the wealth behind it had gone. The fall came through a commercial venture on borrowed money, faithless partners and creditors placed to profit from it. The father, a trusted bureaucrat in the provincial administration, was disgraced; the land was seized and the house sold to cover the debts. An old ally, the arsir [[being-lophiriaghal|Lofiria Ghaliros]], turned against the house in that season and hastened it.
 
 ## A Name with Nothing Behind It
 

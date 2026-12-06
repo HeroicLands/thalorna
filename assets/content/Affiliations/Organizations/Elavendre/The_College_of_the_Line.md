@@ -33,12 +33,18 @@ data:
         description: >-
           One of the College's finest, seated in the Bardic Circle and trusted with the proof of a house that claims the crown.
     offices:
-      Master of the College: >-
-        Held by one Bard of the Circle. Keeps the College's curriculum and its degrees, and decides which proofs the College will hear.
-      Archivist of the Line: >-
-        Held by one Bard of the Circle. Keeps the College's library of songs and genealogies, with the proof of every house the College has made.
-      Singer at the Crowning: >-
-        Held by one Bard of the Circle. Sings the Lay of the Tree Line in the hall at Péravel before a monarch swears.
+      Master of the College:
+        description: >-
+          Held by one Bard of the Circle. Keeps the College's curriculum and its degrees, and decides which proofs the College will hear.
+        heldBy: 3
+      Archivist of the Line:
+        description: >-
+          Held by one Bard of the Circle. Keeps the College's library of songs and genealogies, with the proof of every house the College has made.
+        heldBy: 3
+      Singer at the Crowning:
+        description: >-
+          Held by one Bard of the Circle. Sings the Lay of the Tree Line in the hall at Péravel before a monarch swears.
+        heldBy: 3
   seat: beravel
   population: {actual: null}
   economy: []

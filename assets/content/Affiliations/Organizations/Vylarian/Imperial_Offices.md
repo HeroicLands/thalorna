@@ -33,18 +33,30 @@ data:
         description: >-
           A prefect of the Offices, appointed by the Orzas to a desk and answerable for everything that leaves it under seal.
     offices:
-      Keeper of the Seal: >-
-        Held by an Usos, appointed by the Orzas and by custom a freedman of the imperial household. Keeps the imperial seal and seals every act of the throne; an act sealed in his absence is a forgery. Heads the chancery and, through it, the Offices.
-      Usos of the Census: >-
-        Held by an Usos. Keeps the citizen roll and the senatorial census for the Theronos, the magistrate who takes the count.
-      Usos of the Dole: >-
-        Held by an Usos. Keeps the roll of the veterans owed the dole, each at the rate of his final rank, and the books of its monthly payments, against which the wards' pay-halls draw.
-      Usos of the Levies: >-
-        Held by an Usos. Keeps the musters, the levies and the rolls of the legions, and enters each legion's losses.
-      Usos of the Provinces: >-
-        Held by an Usos. Keeps the desks that write in the throne's name to the provinces and the crowns, one desk for every province on the chancery's roll.
-      Usher of Petitions: >-
-        Held by a Clerk. Receives petitions at the petition gate, takes the fee and gives each petitioner his number.
+      Keeper of the Seal:
+        description: >-
+          Held by an Usos, appointed by the Orzas and by custom a freedman of the imperial household. Keeps the imperial seal and seals every act of the throne; an act sealed in his absence is a forgery. Heads the chancery and, through it, the Offices.
+        heldBy: 3
+      Usos of the Census:
+        description: >-
+          Held by an Usos. Keeps the citizen roll and the senatorial census for the Theronos, the magistrate who takes the count.
+        heldBy: 3
+      Usos of the Dole:
+        description: >-
+          Held by an Usos. Keeps the roll of the veterans owed the dole, each at the rate of his final rank, and the books of its monthly payments, against which the wards' pay-halls draw.
+        heldBy: 3
+      Usos of the Levies:
+        description: >-
+          Held by an Usos. Keeps the musters, the levies and the rolls of the legions, and enters each legion's losses.
+        heldBy: 3
+      Usos of the Provinces:
+        description: >-
+          Held by an Usos. Keeps the desks that write in the throne's name to the provinces and the crowns, one desk for every province on the chancery's roll.
+        heldBy: 3
+      Usher of Petitions:
+        description: >-
+          Held by a Clerk. Receives petitions at the petition gate, takes the fee and gives each petitioner his number.
+        heldBy: 1
   seat: arvon
   population: {actual: null}
   economy: [affiliation-tarmex, affiliation-tolvan]

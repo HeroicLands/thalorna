@@ -28,10 +28,14 @@ data:
         description: >-
           A House Head who sits on the council, by the weight of the house behind him.
     offices:
-      First of the Council: >-
-        Held by a Councilor, elected by the council for a fixed term. Presides over the council, holds the city's seal, and sends a councilor to Lezkora to hear the terms of the crown sworn when a High King is made.
-      Keeper of the Roll: >-
-        Held by a Councilor, named by the council. Keeps the Roll of Great Houses, writes a house onto it when the council admits one, and strikes off a house that fails.
+      First of the Council:
+        description: >-
+          Held by a Councilor, elected by the council for a fixed term. Presides over the council, holds the city's seal, and sends a councilor to Lezkora to hear the terms of the crown sworn when a High King is made.
+        heldBy: 2
+      Keeper of the Roll:
+        description: >-
+          Held by a Councilor, named by the council. Keeps the Roll of Great Houses, writes a house onto it when the council admits one, and strikes off a house that fails.
+        heldBy: 2
   seat: valthari
   population: {actual: null}
   economy: []

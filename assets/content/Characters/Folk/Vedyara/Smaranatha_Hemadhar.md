@@ -413,7 +413,7 @@ Smaranatha holds the office of **Smiritibhara** in [[affiliation-suvrgrjnpd|the 
 
 ### The Present
 
-He is sixty-one and carries the sabhra's roll of the twenty-eight families in a scholar's gray coat. A family head means to name his daughter to the family's seat among the Twenty-Eight while he lives to defend it, and no woman has sat at that table. The quarterly meeting decides it.
+He is sixty and carries the sabhra's roll of the twenty-eight families in a scholar's gray coat. A family head means to name his daughter to the family's seat among the Twenty-Eight while he lives to defend it, and no woman has sat at that table. The quarterly meeting decides it.
 
 ## Psyche
 

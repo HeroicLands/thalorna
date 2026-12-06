@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Shelti is a 31-year-old man who stands 5'8" tall with a light build. He has dark brown skin, black hair, and amber eyes.
+Shelti is a 30-year-old man who stands 5'8" tall with a light build. He has dark brown skin, black hair, and amber eyes.
 
 # Dossier {#dossier}
 

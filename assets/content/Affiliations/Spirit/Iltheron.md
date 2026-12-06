@@ -34,8 +34,10 @@ data:
         description: >-
           A reader examined to teach, who trains readers and sits on the temple's examination for the license.
     offices:
-      Keeper of the Tables: >-
-        Held by a master reader: the temple's copy of the wheel's tables, from which every reader it licenses casts.
+      Keeper of the Tables:
+        description: >-
+          Held by a master reader: the temple's copy of the wheel's tables, from which every reader it licenses casts.
+        heldBy: 3
   seat: null
   population: {actual: null}
   economy: []

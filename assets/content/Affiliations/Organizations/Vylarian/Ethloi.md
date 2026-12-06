@@ -33,14 +33,22 @@ data:
         description: >-
           A man of a great house or the horse order who pays a share of the faction's stables and teams, sits on its board, and holds a seat in the Golds' box above the finishing line.
     offices:
-      Master of the Golds: >-
-        Held by a Patron, chosen by the board each year. Speaks for the faction, chooses its drivers with the Master of the Stables, and keeps the peace between its patrons.
-      Master of the Stables: >-
-        Held by a Patron, by custom a man of the horse order. Keeps the faction's horses in its stables beyond the Clearance and brings the teams across the line on race days.
-      Captain of a Stand: >-
-        Held by a Brother of the Stand, one to each stand-club. Leads his club at the Racecourse and in the street, and answers to the Master for it.
-      First Driver: >-
-        Held by a Brother of the Stand. Drives the Golds' best team in every great race.
+      Master of the Golds:
+        description: >-
+          Held by a Patron, chosen by the board each year. Speaks for the faction, chooses its drivers with the Master of the Stables, and keeps the peace between its patrons.
+        heldBy: 3
+      Master of the Stables:
+        description: >-
+          Held by a Patron, by custom a man of the horse order. Keeps the faction's horses in its stables beyond the Clearance and brings the teams across the line on race days.
+        heldBy: 3
+      Captain of a Stand:
+        description: >-
+          Held by a Brother of the Stand, one to each stand-club. Leads his club at the Racecourse and in the street, and answers to the Master for it.
+        heldBy: 2
+      First Driver:
+        description: >-
+          Held by a Brother of the Stand. Drives the Golds' best team in every great race.
+        heldBy: 2
   seat: orzara
   population: {actual: null}
   economy: []

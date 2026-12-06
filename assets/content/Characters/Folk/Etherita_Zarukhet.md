@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Etherita Zarukhét is a 56-year-old woman who stands 5'7" tall with a medium build. She has tawny skin, black hair, and brown eyes.
+Etherita Zarukhét is a 55-year-old woman who stands 5'7" tall with a medium build. She has tawny skin, black hair, and brown eyes.
 
 # Dossier {#dossier}
 

@@ -465,7 +465,7 @@ Under Zalmor's exacting tutelage for twelve seasons, Gulranah learned how air, h
 
 ### Present Standing
 
-Now twenty-nine winters old, Gulranah operates her kilns with renown throughout Amradad's trading districts. Her charcoal is sought by the realm's finest smiths for its purity and the metalsmiths for its control of heat. The herbalists—particularly the disciples of [Zúrathra's Fertility Rites]{.name data-type="lore/custom"}—prize her product for ceremonial fires. Yet success has cost her a measure of ease; the weight of reputation and the demands of quality work have drawn her into a solitary existence that outsiders sometimes mistake for arrogance.
+Now twenty-eight winters old, Gulranah operates her kilns with renown throughout Amradad's trading districts. Her charcoal is sought by the realm's finest smiths for its purity and the metalsmiths for its control of heat. The herbalists—particularly the disciples of [Zúrathra's Fertility Rites]{.name data-type="lore/custom"}—prize her product for ceremonial fires. Yet success has cost her a measure of ease; the weight of reputation and the demands of quality work have drawn her into a solitary existence that outsiders sometimes mistake for arrogance.
 
 ## Psyche
 

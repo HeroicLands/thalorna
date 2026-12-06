@@ -98,6 +98,7 @@ data:
   parents: []
   relations: {}
   packFolder: centralrainforests
+  english: {demonym: "Ngotola", reading: "ng-goh-TOH-luh", plural: "Ngotola"}
 sohl: {system: {commonSkills: [ekpelulng]}}
 ---
 

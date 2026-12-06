@@ -33,14 +33,22 @@ data:
         description: >-
           An ordained priest who steers a war canoe by the shore shrines, reads the day called at each dawn, and decides when a canoe must put in to a beach and wait.
     offices:
-      Captain of the Storm Fleet: >-
-        Commands the temple's war canoes from the basin under the temple, and presents the account of the sea levy to the temple's Ch'alish Tq'an at each month's close. Held by a Steersman.
-      Keeper of the Sea Levy: >-
-        Counts every cargo that enters the harbor against the cords, and takes the priesthood's share before it is landed. Held by a Steersman.
-      Binder of the Coast: >-
-        Speaks the binding of storms over the coast on an opened day before the first voyage of each season. Held by a Steersman.
-      Captain of the Canoe: >-
-        A priest who commands one war canoe, its crew and the cargo it escorts, and enters every cargo it watches in the temple's cords. Held by a Steersman.
+      Captain of the Storm Fleet:
+        description: >-
+          Commands the temple's war canoes from the basin under the temple, and presents the account of the sea levy to the temple's Ch'alish Tq'an at each month's close. Held by a Steersman.
+        heldBy: 3
+      Keeper of the Sea Levy:
+        description: >-
+          Counts every cargo that enters the harbor against the cords, and takes the priesthood's share before it is landed. Held by a Steersman.
+        heldBy: 3
+      Binder of the Coast:
+        description: >-
+          Speaks the binding of storms over the coast on an opened day before the first voyage of each season. Held by a Steersman.
+        heldBy: 3
+      Captain of the Canoe:
+        description: >-
+          A priest who commands one war canoe, its crew and the cargo it escorts, and enters every cargo it watches in the temple's cords. Held by a Steersman.
+        heldBy: 3
   seat: tzalamne
   population: {actual: null}
   economy: []

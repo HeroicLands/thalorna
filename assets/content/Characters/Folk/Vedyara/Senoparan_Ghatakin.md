@@ -437,7 +437,7 @@ Senoparan holds the office of **Senoni** in [[affiliation-lwrmhndjnpd|Lower Maha
 
 ### The Present
 
-He is forty-eight and carries a short spear; the militia knows him by the sound of his whistle. In the flood season the causeways of Bharanya go under and the town is four islands for a month, so his duty is the pilgrims' safety on the mounds and the granary's door.
+He is forty-seven and carries a short spear; the militia knows him by the sound of his whistle. In the flood season the causeways of Bharanya go under and the town is four islands for a month, so his duty is the pilgrims' safety on the mounds and the granary's door.
 
 ## Psyche
 

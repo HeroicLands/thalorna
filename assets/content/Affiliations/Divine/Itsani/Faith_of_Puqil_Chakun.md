@@ -40,26 +40,46 @@ data:
         description: >-
           "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles and holds the calculations that predict when an age will end.
     offices:
-      Ch'alish Ne'tq'an: >-
-        Keeper of the water-priests—head of the nourishing branch, answerable to the city when the rains do not come. Held by a Ch'alishbal.
-      Master of the Rain-Calling: >-
-        Leads the k'ishkan ch'alish on the pyramid peaks, sets the archaic chant and the pouring of the sacred water. Held by a Ch'alishbal.
-      Lightning-Marked: >-
-        A priest struck by the god and living; his scars are insignia, and his pronouncements are heard whether or not he is coherent. Held by a Ch'alishbal.
-      Master of the Water Drums: >-
-        Beats the drums that answer the god's thunder-voice at the coming of the first rains, and trains those who beat with him. Held by a Ch'alishbal.
-      Ch'alish Ts'umaq'ob: >-
-        Keeper of the serpent-keepers—head of the binding branch, and the priest charged with keeping the city's fear at a working temperature. Held by a Ch'alishbal.
-      Keeper of the Binding: >-
-        Conducts the Ts'umaq'tsuqalil, the mass bloodletting and word-chain by which the serpent is symbolically bound. Held by a Ch'alishbal.
-      Reckoner of Ages: >-
-        Recites the four dead ages and their destructions in full, and holds the count of days since the last realignment. Held by a Ch'alishbal.
-      Warden of the Sealed Chambers: >-
-        Guards the serpent-skin codices in their triple-sealed vaults, and is one of the few permitted to read the calculation of the end. Held by a Ch'alishbal.
-      Ch'alish: >-
-        "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
-      Presiding Ch'alish Tq'an: >-
-        The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
+      Ch'alish Ne'tq'an:
+        description: >-
+          Keeper of the water-priests—head of the nourishing branch, answerable to the city when the rains do not come. Held by a Ch'alishbal.
+        heldBy: 3
+      Master of the Rain-Calling:
+        description: >-
+          Leads the k'ishkan ch'alish on the pyramid peaks, sets the archaic chant and the pouring of the sacred water. Held by a Ch'alishbal.
+        heldBy: 3
+      Lightning-Marked:
+        description: >-
+          A priest struck by the god and living; his scars are insignia, and his pronouncements are heard whether or not he is coherent. Held by a Ch'alishbal.
+        heldBy: 3
+      Master of the Water Drums:
+        description: >-
+          Beats the drums that answer the god's thunder-voice at the coming of the first rains, and trains those who beat with him. Held by a Ch'alishbal.
+        heldBy: 3
+      Ch'alish Ts'umaq'ob:
+        description: >-
+          Keeper of the serpent-keepers—head of the binding branch, and the priest charged with keeping the city's fear at a working temperature. Held by a Ch'alishbal.
+        heldBy: 3
+      Keeper of the Binding:
+        description: >-
+          Conducts the Ts'umaq'tsuqalil, the mass bloodletting and word-chain by which the serpent is symbolically bound. Held by a Ch'alishbal.
+        heldBy: 3
+      Reckoner of Ages:
+        description: >-
+          Recites the four dead ages and their destructions in full, and holds the count of days since the last realignment. Held by a Ch'alishbal.
+        heldBy: 3
+      Warden of the Sealed Chambers:
+        description: >-
+          Guards the serpent-skin codices in their triple-sealed vaults, and is one of the few permitted to read the calculation of the end. Held by a Ch'alishbal.
+        heldBy: 3
+      Ch'alish:
+        description: >-
+          "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
+        heldBy: 3
+      Presiding Ch'alish Tq'an:
+        description: >-
+          The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
+        heldBy: 4
   seat: null
   range: [centralkiichchik, southkiichchik]
   population: {actual: null}

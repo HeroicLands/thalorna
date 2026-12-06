@@ -36,6 +36,10 @@ data:
       definition: "The hall of a city's merchant princes in the centuries before the Vilérian conquest."
     - name: "compact-treaty"
       definition: "An agreement negotiated between the compact-houses of two cities, by which trade between them ran."
+    - name: "Qatilush"
+      definition: "The Keeping: the unwritten code the Shoals Brotherhood's founders swore on the sand of the Shoals, held by heart by the Reader of the Keeping and read at the spring muster and at every swearing; built from qatil- (to keep faith) and -ush (the thing that the act leaves behind)."
+    - name: "Qaturum"
+      definition: "The Hull-Gripper, a made thing of the Taruzelian channels that takes hold of a vessel from below in calm, shallow water, holds her where she lies and strips her of her metal; built from qatur- (to stop) and -um (the one who does it): the one that stops."
   appearanceProfile:
     frame: {light: 2, medium: 7, heavy: 2}
     eye_color: {brown: 4, dark_brown: 3, hazel: 3, green: 1, amber: 1}
@@ -49,6 +53,7 @@ data:
     brow: {arched: 3, bushy: 3, heavy: 2, straight: 1}
     mouth: {full: 4, thin: 2, wide: 2, small: 1}
     height: {female: {min: 5' 5", max: 6' 2"}, male: {min: 5' 6", max: 6' 3"}}
+  english: {demonym: "Taruzelian", reading: "tar-oo-ZEL-ee-un", land: "Taruzel"}
 
 # terran_analog: "Israel and Lebanon with their island coasts (a Phoenician-and-Levantine maritime confederation: trader city-states, naval power, merchant oligarchs), with archaic-speaking inland tribes. Carries over: trading houses as family firms, independent ship captains, banking and shipping combined. Departs: the confederation won independence from the Vilérian Empire by force of arms, women captain ships and hold partnerships, and the Auric Compact banking cartel holds its treasury."
 ---

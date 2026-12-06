@@ -427,7 +427,7 @@ He is courteous, patient and ambitious, and he never raises his voice.
 
 ### Motivation
 
-He wants to rise to the rank of _marendos_, and to be remembered by the chapter as the clerk who kept the peace with the colleges of Thirenae.
+He wants to rise to the rank of marendos, and to be remembered by the chapter as the clerk who kept the peace with the colleges of Thirenae.
 
 ### Strengths
 

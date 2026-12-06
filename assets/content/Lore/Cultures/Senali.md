@@ -13,6 +13,39 @@ data:
     - {name: "senalo", definition: "One of the Senali", common: true}
     - {name: "Senali", definition: "The Firstborn; the people"}
     - {name: "Senalian", definition: "Of or belonging to the Senali"}
+    - name: "Ansorun"
+      definition: "One who keeps the long watch: a priest of Aulveira's faith, entrusted with the rites, the care of the faithful and the stewardship of sacred places, every Ansorun equal in standing; the Faith of Bjart takes the same structure"
+    - name: "Iltorin"
+      definition: "A seer: an acolyte of Aulveira's faith, newly called, who learns dream-reading, healing and the tending of sacred groves under an Ansorun's guidance; the Faith of Bjart takes the same structure"
+    - name: "Eikkanno"
+      definition: "The Keeper of the Yew, head office of the Enclave of Eikkasto, raised by every voice of the hearths; keeps the forest, says aloud what the hearths agree and drives out an outlaw when they ask it; built from eikka (a yew) and -nno (the one who does it)"
+    - name: "Helsainno"
+      definition: "The Keeper of the Shade, head office of the Enclave of Helsaisto, raised by every voice of the hearths and held for as long as they do not raise another; says aloud what the hearths agree; built from helsai (shade, shelter from the light) and -nno (the one who does it)"
+    - name: "Hemmikanno"
+      definition: "The Keeper of the Marsh, who governs the conclave of Ilkaivesto and answers for its herons, raised by every voice of the hearths and holding the office for as long as they do not raise another; built from hemmika (a marsh) and -nno (the one who does it)"
+    - name: "Issaltenno"
+      definition: "The one of the edge: the lord the Keeper of the Wood of Seirasto names to meet the wood's guests; built from issalte (an edge, the margin where a wood thins) and -nno (the one who does it)"
+    - name: "Lirnanno"
+      definition: "The Keeper of the Vines, raised from among the lords of Lirnasto by every voice of the hearths; holds the old jungle, drives out an outlaw and answers for the understanding; built from lirna (a vine) and -nno (the one who does it)"
+    - name: "Lonkunno"
+      definition: "The Keeper of the Wood, head of the Enclave of Seirasto, raised by every voice of the hearths; holds the wood and nothing beyond it, drives out the outlaw and decides which embassies the wood receives; built from lonku (the deep wood) and -nno (the one who does it)"
+    - {name: "lonkwolmarna"}
+    - name: "Mervunno"
+      definition: "The Keeper of the Stillness at Hersellonku, who holds the silence in which the council of the hearths speaks and says aloud what it concludes; built from mervu (stillness) and -nno (the one who does it)"
+    - name: "Nelpenno"
+      definition: "The Keeper of the Herbs, head office of the Enclave of Nelpesto, raised by every voice of the hearths; says aloud what the hearths agree and nothing they have not, and the empire classes the office Zhazho and deals with the enclave through it; built from nelpe (herbs) and -nno (the one who does it)"
+    - name: "Orvakkanno"
+      definition: "The Keeper of the Living Wood, head office of the Enclave of Orvakkasto, raised by every voice of the hearths; keeps the standing forest and says aloud what the hearths agree; built from orvakka (the living wood) and -nno (the one who does it)"
+    - name: "Solmerinno"
+      definition: "The Keeper of the Smell of Rain, head office of the Enclave of Solmeristo, raised by every voice of the hearths and held for as long as they do not raise another; built from solmeri (the smell of rain) and -nno (the one who does it)"
+    - name: "Talvenno"
+      definition: "The Keeper of the Low Fog, head office of the Enclave of Talvesto, raised by every voice of the hearths and held for as long as they do not raise another; built from talve (the low fog) and -nno (the one who does it)"
+    - name: "tellamesa"
+      definition: "Praise-sung: the standing of a lord whose deeds are many enough that the hearths make a praise-song of them, the highest standing the wood gives; built from tellame (a praise-song) and -sa (a word describing by it)"
+    - name: "Tilvainno"
+      definition: "The Keeper of the Seam of Light, head office of the Enclave of Tilvaisto, raised by every voice of the hearths and held for as long as they do not raise another; built from tilvai (the seam of light) and -nno (the one who does it)"
+    - name: "vyerka"
+      definition: "An outlaw: one the keeper or lord of an enclave drives out, given no standing or shelter by it"
   appearanceProfile:
     frame: {scant: 1, light: 7, medium: 2}
     eye_color: {grey: 4, green: 3, blue: 3, violet: 1}
@@ -28,6 +61,7 @@ data:
     brow: {arched: 5, straight: 3, thin: 2}
     mouth: {thin: 4, full: 3, small: 2}
     height: {female: {min: 5' 9", max: 6' 6"}, male: {min: 6' 0", max: 6' 9"}}
+  english: {demonym: "Senali", reading: "seh-NAH-lee", adjective: "Senalian", plural: "Senali"}
 ---
 
 The Senali are the Firstborn, the eldest of the speaking peoples, and they carry themselves as a people who were old before there was anyone to be old beside. They came to [[place-worldthlrn|Thalorna]] from a prior realm roughly eight thousand years ago, and of that realm they tell outsiders nothing. Fewer than one in ten thousand of the world's people is a Senalo, so for nearly everyone the Senali are a rumor: a grandmother's story of a figure at the edge of a forest at twilight. They are real, and they have no interest in being found.

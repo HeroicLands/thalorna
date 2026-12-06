@@ -37,7 +37,7 @@ Shilavik Tankar is a massive, dust-gray man of forty-one with scarred knuckles, 
 
 ## Background
 
-Shilavik is the quarry-master at [[place-shilamukha|Shilamukha]], whose quarry cut the stone of all three great temples. He is forty-one, massive and dust-gray, with scarred knuckles, a quarryman's deafness in one ear and a loud voice. He has cut stone since he was strong enough to lift a wedge, marks the faces to be cut, assigns the crews and keeps the block-roll that gives each of the three temples its turn. He is proud that the three temples are of one rock and quick to point it out. He is blunt with the temples' stewards and gentle with the apprentices.
+Shilavik is the quarry-master at [[place-shilamukha|Shilamukha]], whose quarry cut the stone of all three great temples. He is forty, massive and dust-gray, with scarred knuckles, a quarryman's deafness in one ear and a loud voice. He has cut stone since he was strong enough to lift a wedge, marks the faces to be cut, assigns the crews and keeps the block-roll that gives each of the three temples its turn. He is proud that the three temples are of one rock and quick to point it out. He is blunt with the temples' stewards and gentle with the apprentices.
 
 Upper Suvargeri has asked for a larger share of the next cut for a new cloister, and the other two temples have objected. Shilavik will cut for all three equally or for none. The sabhra has not met, and the quarry is idle while the wedges wait.
 

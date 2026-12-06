@@ -3,7 +3,7 @@ shortcode: madurvstrpl
 name: {full: Madurava Sutrapal, given: Madurava, clan: Sutrapal, vedy: [madru]}
 type: being
 subType: character
-description: "A fifty-year-old herald of Chendrapur and senior keeper of the heralds' archive, whose certification of a house's line is what the crown asks for before it confirms a Kulena's heir."
+description: "A forty-nine-year-old herald of Chendrapur and senior keeper of the heralds' archive, whose certification of a house's line is what the crown asks for before it confirms a Kulena's heir."
 tags: [heroes-and-knaves, guilded, administration]
 data:
   icon: icon-person

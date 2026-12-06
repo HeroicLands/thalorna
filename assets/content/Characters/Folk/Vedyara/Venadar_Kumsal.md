@@ -33,7 +33,7 @@ Venadar Kumsal is a thin, watchful man of forty-two with a long face, black hair
 
 ## Background
 
-Venadar was chosen head of [[place-veniban|Veniban]] by the shed-owners, who wanted the man who feared fire most. He is forty-two, thin and watchful, with a long face, black hair cropped close and a lantern-keeper's habit of glancing at the roof-beams whenever he comes indoors. He has kept the village's fire-watch since he was a boy and has been headman for eleven years. He runs the watch, keeps the rotation chart and walks the sheds each night with a lamp he is not permitted to light. He fines lamps, counts staves and does not let a stranger carry a flame past the first gate. The bowyers of the academies call him the most anxious man in the valley, and he takes it as praise.
+Venadar was chosen head of [[place-veniban|Veniban]] by the shed-owners, who wanted the man who feared fire most. He is forty-one, thin and watchful, with a long face, black hair cropped close and a lantern-keeper's habit of glancing at the roof-beams whenever he comes indoors. He has kept the village's fire-watch since he was a boy and has been headman for eleven years. He runs the watch, keeps the rotation chart and walks the sheds each night with a lamp he is not permitted to light. He fines lamps, counts staves and does not let a stranger carry a flame past the first gate. The bowyers of the academies call him the most anxious man in the valley, and he takes it as praise.
 
 A shed burned at the end of the dry season, and the sabhra's reckoner is asking whose lamp it was. Venadar says it was lightning. The shed's owner has said he was asleep. Nobody has said what the fire-watch was doing.
 

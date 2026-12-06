@@ -409,7 +409,7 @@ Padmasuri holds the office of **Rojni** in [[affiliation-bharyastan|the Kingdom 
 
 ### The Present
 
-She is sixty-five and keeps the hall's keys at her belt. The tribute is renewed at every succession, the Maharava is old, and the martial council has passed over an heir once before for staying home. Her husband is the Maharava [[being-pritivita|Pritivita]], her son is the Yuvarava [[being-kritakana|Kritakana]], and she watches every muster as a mother and as the Rojni.
+She is sixty-four and keeps the hall's keys at her belt. The tribute is renewed at every succession, the Maharava is old, and the martial council has passed over an heir once before for staying home. Her husband is the Maharava [[being-pritivita|Pritivita]], her son is the Yuvarava [[being-kritakana|Kritakana]], and she watches every muster as a mother and as the Rojni.
 
 ## Psyche
 

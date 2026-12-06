@@ -51,44 +51,82 @@ data:
         description: >-
           The crown of Élavendre, held in the house of Kírethel, from which every other standing derives and which swears at its crowning that it stops at the tree line.
     offices:
-      Sovereign: >-
-        Held by a Sovereign. Reigns in his or her own right from the court at Péravel, styled King or Queen as the holder is a man or a woman. Is crowned in the hall there and swears the Tree-Line oath with both hands open. The crown passes to the monarch's eldest child, son or daughter.
-      Heir: >-
-        Held by a Prince or Princess of the Blood. The monarch's eldest child, son or daughter, styled Prince or Princess, who is crowned in the hall at Péravel on the monarch's death.
-      Chancellor: >-
-        Held by Gentry or above. Heads the chancery, which keeps the crown's writs and the charters of its towns, its pilots and its University.
-      Treasurer: >-
-        Held by Gentry or above. Heads the treasury at Péravel, which takes the toll on the river traffic through the capital, a share of every pilot's fee and the road tolls the sheriffs collect.
-      Justiciar: >-
-        Held by one Of the First Rank. Heads the royal courts of the cities and shires, whose magistrates the University trains.
-      Magistrate: >-
-        Held by a Freeman or above. Sits in a royal court of a city or shire. Asks first whether a complainant was warned, and hears no complaint against the tribes, none from anyone hurt at an Araelwen and none from anyone who entered sacred ground unauthorized.
-      Councilor of the Crown: >-
-        Held by a Noble or above. Holds a chair at court on the royal advisory council, where the Bardic Circle's, the Grove Council's and the Order's voices are all heard.
-      Sheriff: >-
-        Held by Gentry or above. The crown's officer over a shire or a coast. Tries the crown's pleas, holds the posse, and collects the levy, the road toll and the duty entered at the tally-house through clerks and reeves.
-      Coroner: >-
-        Held by a Freeman or above. Holds the crown's inquest on a sudden death or a wreck within a sheriff's district.
-      Butler: >-
-        Held by Gentry or above. Holds the crown's right in wine and cider and its levy on them, which his levy-clerks collect at the quay.
-      Harbor-Clerk: >-
-        Held by a Freeman or above. The crown's clerk at a pilots' harbor, who counts every hull that enters with its flag, tonnage and cargo and files the count with the sheriff at Péravel.
-      Forester: >-
-        Held by Gentry or above. Holds the crown's forest court at Liranel, which licenses every stem cut in the licensed belt of the inner coast and has it measured at the tally-house.
-      Admiral: >-
-        Held by a Knight or above. Commands the crown's ships and coast-cutters as its supreme naval commander, through Lieutenants who keep its cutters at the harbors.
-      Lieutenant of the Admiral: >-
-        Held by a Knight. Keeps the crown's cutters at one harbor, as at the mole of Sarmelis, and answers to the Admiral for the coast.
-      Castellan: >-
-        Held by a Knight, named by the crown. Holds a crown fort, as Durmelen at the head of Lísere Bay, and answers to the crown for its wall, its garrison, its stores and its beacon.
-      Captain of the Border Militia: >-
-        Held by a Freeman or above. A professional soldier who commands the crown's border militia.
-      Liaison to the Tribes: >-
-        Held by a Freeman or above. A captain of the crown's forces who carries the crown's word to the Áelendan tribes and theirs back.
-      Royal Loremaster: >-
-        Held by a Freeman or above. Keeps the scrolls the court holds and speaks for the crown's learning, and sends the crown's parties after what the scrolls describe.
-      Crown Guide: >-
-        Held by a Freeman. Provided by the crown to every licensed expedition out of Liranel, and conducts it to the margins of the tribal country and back.
+      Sovereign:
+        description: >-
+          Held by a Sovereign. Reigns in his or her own right from the court at Péravel, styled King or Queen as the holder is a man or a woman. Is crowned in the hall there and swears the Tree-Line oath with both hands open. The crown passes to the monarch's eldest child, son or daughter.
+        heldBy: 8
+      Heir:
+        description: >-
+          Held by a Prince or Princess of the Blood. The monarch's eldest child, son or daughter, styled Prince or Princess, who is crowned in the hall at Péravel on the monarch's death.
+        heldBy: 7
+      Chancellor:
+        description: >-
+          Held by Gentry or above. Heads the chancery, which keeps the crown's writs and the charters of its towns, its pilots and its University.
+        heldBy: 3
+      Treasurer:
+        description: >-
+          Held by Gentry or above. Heads the treasury at Péravel, which takes the toll on the river traffic through the capital, a share of every pilot's fee and the road tolls the sheriffs collect.
+        heldBy: 3
+      Justiciar:
+        description: >-
+          Held by one Of the First Rank. Heads the royal courts of the cities and shires, whose magistrates the University trains.
+        heldBy: 6
+      Magistrate:
+        description: >-
+          Held by a Freeman or above. Sits in a royal court of a city or shire. Asks first whether a complainant was warned, and hears no complaint against the tribes, none from anyone hurt at an Araelwen and none from anyone who entered sacred ground unauthorized.
+        heldBy: 2
+      Councilor of the Crown:
+        description: >-
+          Held by a Noble or above. Holds a chair at court on the royal advisory council, where the Bardic Circle's, the Grove Council's and the Order's voices are all heard.
+        heldBy: 5
+      Sheriff:
+        description: >-
+          Held by Gentry or above. The crown's officer over a shire or a coast. Tries the crown's pleas, holds the posse, and collects the levy, the road toll and the duty entered at the tally-house through clerks and reeves.
+        heldBy: 3
+      Coroner:
+        description: >-
+          Held by a Freeman or above. Holds the crown's inquest on a sudden death or a wreck within a sheriff's district.
+        heldBy: 2
+      Butler:
+        description: >-
+          Held by Gentry or above. Holds the crown's right in wine and cider and its levy on them, which his levy-clerks collect at the quay.
+        heldBy: 3
+      Harbor-Clerk:
+        description: >-
+          Held by a Freeman or above. The crown's clerk at a pilots' harbor, who counts every hull that enters with its flag, tonnage and cargo and files the count with the sheriff at Péravel.
+        heldBy: 2
+      Forester:
+        description: >-
+          Held by Gentry or above. Holds the crown's forest court at Liranel, which licenses every stem cut in the licensed belt of the inner coast and has it measured at the tally-house.
+        heldBy: 3
+      Admiral:
+        description: >-
+          Held by a Knight or above. Commands the crown's ships and coast-cutters as its supreme naval commander, through Lieutenants who keep its cutters at the harbors.
+        heldBy: 4
+      Lieutenant of the Admiral:
+        description: >-
+          Held by a Knight. Keeps the crown's cutters at one harbor, as at the mole of Sarmelis, and answers to the Admiral for the coast.
+        heldBy: 4
+      Castellan:
+        description: >-
+          Held by a Knight, named by the crown. Holds a crown fort, as Durmelen at the head of Lísere Bay, and answers to the crown for its wall, its garrison, its stores and its beacon.
+        heldBy: 4
+      Captain of the Border Militia:
+        description: >-
+          Held by a Freeman or above. A professional soldier who commands the crown's border militia.
+        heldBy: 2
+      Liaison to the Tribes:
+        description: >-
+          Held by a Freeman or above. A captain of the crown's forces who carries the crown's word to the Áelendan tribes and theirs back.
+        heldBy: 2
+      Royal Loremaster:
+        description: >-
+          Held by a Freeman or above. Keeps the scrolls the court holds and speaks for the crown's learning, and sends the crown's parties after what the scrolls describe.
+        heldBy: 2
+      Crown Guide:
+        description: >-
+          Held by a Freeman. Provided by the crown to every licensed expedition out of Liranel, and conducts it to the margins of the tribal country and back.
+        heldBy: 2
   seat: beravel
   population: {actual: 1850000}
   territorial_population: {actual: 1900000}

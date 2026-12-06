@@ -408,7 +408,7 @@ Vahanvir holds the office of **Dutsa** in [[affiliation-lwrmhndjnpd|Lower Mahano
 
 ### The Present
 
-He is forty-five and wears an envoy's dust-colored coat with a brass seal on a cord, and has the temple's boatmen carry him downriver. The janpoda and the temple disagree about where to rebuild the landing, which the river has taken five times, and the sabhra means him to carry the case to a patron court.
+He is forty-four and wears an envoy's dust-colored coat with a brass seal on a cord, and has the temple's boatmen carry him downriver. The janpoda and the temple disagree about where to rebuild the landing, which the river has taken five times, and the sabhra means him to carry the case to a patron court.
 
 ## Psyche
 

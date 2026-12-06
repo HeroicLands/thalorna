@@ -39,6 +39,10 @@ data:
     - name: "dovaq"
       definition: "The chief of a tribe, chosen by its elders and bound by its moot"
       common: true
+    - name: "Budaq"
+      definition: "Vulture; the Road-Vulture, a carrion bird that follows a caravan for days and settles on the weakest beast"
+    - name: "Numaq"
+      definition: "Night; the Tower-Roost Colony, a night-flying creature that roosts by the thousand in the dead light-towers and pours out at dusk to hunt, the word naming one creature and the whole colony alike"
   appearanceProfile:
     frame: {light: 3, medium: 5, heavy: 1}
     eye_color: {brown: 4, dark_brown: 3, amber: 2, green: 1}
@@ -52,6 +56,7 @@ data:
     brow: {straight: 4, heavy: 3, thin: 2, bushy: 1}
     mouth: {thin: 3, wide: 2, full: 2, small: 1}
     height: {female: {min: 5' 3", max: 5' 10"}, male: {min: 5' 8", max: 6' 3"}}
+  english: {demonym: "Sovidur", reading: "SOV-ih-door", plural: "Sovidur"}
 
 # terran_analog: "The horse-and-camel nomads of the Eurasian steppe, in the broadest sense: herding tribes on seasonal circuits between owned water, hospitality sworn on salt, a sky-religion with shamans, and the periodic conqueror who binds the tribes by force for the length of one lifetime. Carries over: tribal independence, caravan tolls paid tribe by tribe, the dead laid out under open sky. Departs: no union outlives its founder, and no tribe keeps a successor in waiting."
 ---

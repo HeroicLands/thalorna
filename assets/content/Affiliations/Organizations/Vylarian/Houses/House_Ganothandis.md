@@ -29,11 +29,15 @@ data:
         description: >-
           Born or adopted into the house, carrying Ganothandis and the hallowed ending in the given name, and owed a mask at death for any office held.
     offices:
-      Master of the House: >-
-        Held by one Of the Name. Answers at law for the house and its estates, keeps the masks, names the heir and holds the house's seat in the Senate.
-      Heir: Held by one Of the Name, named in the master's will.
-      Steward of Olkassa: >-
-        Held by one Of the Household. Runs the Olkassa estate, its tenants and its harvest, and keeps the gate against anyone the master has not admitted.
+      Master of the House:
+        description: >-
+          Held by one Of the Name. Answers at law for the house and its estates, keeps the masks, names the heir and holds the house's seat in the Senate.
+        heldBy: 2
+      Heir: {description: "Held by one Of the Name, named in the master's will.", heldBy: 2}
+      Steward of Olkassa:
+        description: >-
+          Held by one Of the Household. Runs the Olkassa estate, its tenants and its harvest, and keeps the gate against anyone the master has not admitted.
+        heldBy: 1
   seat: aravantia
   population: {actual: null}
   economy: []

@@ -48,6 +48,14 @@ data:
     - name: "Weskár"
       definition: "The Shaman, who keeps the village's totem and every rite of its people."
       common: true
+    - name: "Hildskald"
+      definition: "The reciter who keeps a battle word for word and names its dead."
+    - name: "Theodár"
+      definition: "The Other Chief, one of a village's three seats, who hears trade, custom, debts, inheritance and blood-payment before witnesses and in most villages answers for its dealings with outsiders."
+    - name: "Weskmund"
+      definition: "The Totem Protection, a late-summer day spent tending sacred ground and renewing the clan's duty to the forest."
+    - name: "Weskskald"
+      definition: "The Totem Reciter, a deep-winter evening when each household recites its eldskorn, the tally of its dead, name by name."
   appearanceProfile:
     frame: {light: 2, medium: 4, heavy: 4, massive: 1}
     eye_color: {blue: 3, grey: 3, green: 3, brown: 3, hazel: 2}
@@ -61,6 +69,7 @@ data:
     brow: {heavy: 3, bushy: 3, straight: 2, arched: 1}
     mouth: {wide: 3, thin: 3, full: 2, small: 1}
     height: {female: {min: 5' 2", max: 5' 11"}, male: {min: 5' 7", max: 6' 6"}}
+  english: {demonym: "Varokh", reading: "vuh-ROKE", adjective: "Varokhi", plural: "Varokh"}
 
 # terran_analog: "The Visigoths."
 ---

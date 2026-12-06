@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Azunmat Khelafiru is a 42-year-old woman who stands 5'10" tall with a medium build. She has dark brown skin, weathered complexion, black hair, and dark brown eyes.
+Azunmat Khelafiru is a 41-year-old woman who stands 5'10" tall with a medium build. She has dark brown skin, weathered complexion, black hair, and dark brown eyes.
 
 # Dossier {#dossier}
 

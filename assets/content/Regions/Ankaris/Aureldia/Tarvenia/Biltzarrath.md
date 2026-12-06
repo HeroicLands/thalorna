@@ -24,15 +24,27 @@ data:
         description: >-
           An elder sent by a clan to the council, who may argue there and may not bind the clan that sent him.
     offices:
-      Speaker of the Council: >-
-        Held by a Delegate, for the sitting. Presides over the sitting, keeps the order of speaking, and carries the territory's word to Lezkora when a High King swears the terms of the crown.
-      Lawkeeper: >-
-        Held by a Delegate. Recites the customs the clans hold in common, and settles the sitting's question where two clans' customs differ.
-      Truce-Warden: Held by a Delegate. Holds the peace of the meadow during the sitting, and enforces it.
-      Keeper of the Feud: >-
-        Held by a Delegate. Reckons the blood owed and paid between kindreds, so that the sitting can settle a feud.
-      Host-Caller: Held by a Delegate. Summons the common muster when the council agrees that a threat concerns every clan.
-      Envoy: Held by a Delegate. Carries the council's word to a settled power, protected by custom while he carries it.
+      Speaker of the Council:
+        description: >-
+          Held by a Delegate, for the sitting. Presides over the sitting, keeps the order of speaking, and carries the territory's word to Lezkora when a High King swears the terms of the crown.
+        heldBy: 1
+      Lawkeeper:
+        description: >-
+          Held by a Delegate. Recites the customs the clans hold in common, and settles the sitting's question where two clans' customs differ.
+        heldBy: 1
+      Truce-Warden:
+        description: Held by a Delegate. Holds the peace of the meadow during the sitting, and enforces it.
+        heldBy: 1
+      Keeper of the Feud:
+        description: >-
+          Held by a Delegate. Reckons the blood owed and paid between kindreds, so that the sitting can settle a feud.
+        heldBy: 1
+      Host-Caller:
+        description: Held by a Delegate. Summons the common muster when the council agrees that a threat concerns every clan.
+        heldBy: 1
+      Envoy:
+        description: Held by a Delegate. Carries the council's word to a settled power, protected by custom while he carries it.
+        heldBy: 1
   seat: gaztorai
   population: {actual: null}
   economy: []

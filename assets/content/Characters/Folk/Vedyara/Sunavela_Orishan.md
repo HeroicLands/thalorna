@@ -408,7 +408,7 @@ Sunavela holds the office of **Rojni** in [[affiliation-bhumipal|Bhumipal]]: the
 
 ### The Present
 
-She is fifty-eight and keeps one of the court's two keys to the queen's storerooms at her belt. The crown's standing is a matter of arrears, and one company has gone two seasons without its full pay. Her household is the one part of the court that pays its debts on the day they fall due.
+She is fifty-seven and keeps one of the court's two keys to the queen's storerooms at her belt. The crown's standing is a matter of arrears, and one company has gone two seasons without its full pay. Her household is the one part of the court that pays its debts on the day they fall due.
 
 ## Psyche
 

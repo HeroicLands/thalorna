@@ -447,7 +447,7 @@ Four decades of painstaking work transformed Raiaku from a talented artisan into
 
 **The Present Master**
 
-Now at fifty-five, Raiaku operates from his spacious forge near the [Temple Quarter]{.name data-type="place/site"}, where nobles and generals still journey to commission arms of the finest quality. Though he moves with slightly less speed than in his youth, his accumulated knowledge and exactness of hand have only deepened. He trains a handful of apprentices—a privilege he grants rarely and only to those of rare character and aptitude. He lives modestly, pouring his considerable wealth back into his craft: acquiring rare metals, paying for trials of new tempering techniques, and collecting the finest whetstones and tools available across the known world.
+Now at fifty-four, Raiaku operates from his spacious forge near the [Temple Quarter]{.name data-type="place/site"}, where nobles and generals still journey to commission arms of the finest quality. Though he moves with slightly less speed than in his youth, his accumulated knowledge and exactness of hand have only deepened. He trains a handful of apprentices—a privilege he grants rarely and only to those of rare character and aptitude. He lives modestly, pouring his considerable wealth back into his craft: acquiring rare metals, paying for trials of new tempering techniques, and collecting the finest whetstones and tools available across the known world.
 
 ## Psyche
 

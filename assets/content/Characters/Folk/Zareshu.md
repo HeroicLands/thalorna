@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Zareshu is a 46-year-old man who stands 5'3" tall with a scant build. He has dark brown skin, weathered complexion, dark brown hair, and brown eyes.
+Zareshu is a 45-year-old man who stands 5'3" tall with a scant build. He has dark brown skin, weathered complexion, dark brown hair, and brown eyes.
 
 # Dossier {#dossier}
 

@@ -32,22 +32,38 @@ data:
         description: >-
           A noble, the rank of one born or married into a titled house. Estate-rulers, ladies of the court and the hereditary governors of a selat are all Zabu, and the standing descends with the house.
     offices:
-      Commander of the Marches: >-
-        Named by the Gar-Au from among the frontier Halzi'a and keeping his court at Balku, he calls the ten marches' garrisons and levies together when a raid or a war runs past one selat, and answers to the throne for the frontier. Held by a Zabu.
-      Halzi'a: >-
-        Hereditary governor of one of the ten marches in the capacity of military governor, holding its forts, its levies and its caravan tolls. Held by a Zabu.
-      Fort-Commander: >-
-        Holder of a fortress, a well-fort or a stretch of the fortress-line for a Halzi'a, with its garrison and its watch on the roads. Held by a Zabu.
-      Overseer of the Mines: >-
-        Keeper of the account of the hills' gold, copper and turquoise, who weighs what the mines and smelters render and sees the crown's share to the treasury. Held by a Zelar.
-      Caravan-Warden: >-
-        Collector of the caravan tolls at a march's wells and passes, and provider of the escort a toll buys. Held by a Zabu.
-      Overseer of Scribes: >-
-        Head of a march's bureau, keeping the garrison rolls, the pay and the stores. Held by a Zelar.
-      Legha'lutu: >-
-        Ruler of an estate—manor, fields and village—answerable to the Halzi'a. Held by a Zabu.
-      Zabet'lutu: >-
-        Mistress of an estate, holding the same authority in her own right. Held by a Zabu.
+      Commander of the Marches:
+        description: >-
+          Named by the Gar-Au from among the frontier Halzi'a and keeping his court at Balku, he calls the ten marches' garrisons and levies together when a raid or a war runs past one selat, and answers to the throne for the frontier. Held by a Zabu.
+        heldBy: 3
+      Halzi'a:
+        description: >-
+          Hereditary governor of one of the ten marches in the capacity of military governor, holding its forts, its levies and its caravan tolls. Held by a Zabu.
+        heldBy: 3
+      Fort-Commander:
+        description: >-
+          Holder of a fortress, a well-fort or a stretch of the fortress-line for a Halzi'a, with its garrison and its watch on the roads. Held by a Zabu.
+        heldBy: 3
+      Overseer of the Mines:
+        description: >-
+          Keeper of the account of the hills' gold, copper and turquoise, who weighs what the mines and smelters render and sees the crown's share to the treasury. Held by a Zelar.
+        heldBy: 2
+      Caravan-Warden:
+        description: >-
+          Collector of the caravan tolls at a march's wells and passes, and provider of the escort a toll buys. Held by a Zabu.
+        heldBy: 3
+      Overseer of Scribes:
+        description: >-
+          Head of a march's bureau, keeping the garrison rolls, the pay and the stores. Held by a Zelar.
+        heldBy: 2
+      Legha'lutu:
+        description: >-
+          Ruler of an estate—manor, fields and village—answerable to the Halzi'a. Held by a Zabu.
+        heldBy: 3
+      Zabet'lutu:
+        description: >-
+          Mistress of an estate, holding the same authority in her own right. Held by a Zabu.
+        heldBy: 3
   seat: balqu
   population: {actual: 2500000}
   territorial_population: {actual: 2500000}

@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Methisi is a 37-year-old man who stands 5'6" tall with a medium build. He has tawny skin, black hair, and amber eyes.
+Methisi is a 36-year-old man who stands 5'6" tall with a medium build. He has tawny skin, black hair, and amber eyes.
 
 # Dossier {#dossier}
 

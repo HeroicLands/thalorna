@@ -20,6 +20,7 @@ data:
     brow: {straight: 3, heavy: 2, bushy: 2}
     mouth: {thin: 4, wide: 2, full: 1}
     height: {female: {min: 5' 1", max: 5' 10"}, male: {min: 5' 6", max: 6' 3"}}
+  english: {demonym: "Kelgar", reading: "KEL-gar", plural: "Kelgar"}
 ---
 
 The **Kelgar** are the riders of [[place-stormwood|the Stormwood]], the easternmost of [[lore-peshtarclans|the Peshtar's three tribes]] and the fiercest. They are cattle people, but they win as many of their cattle as they breed. A Kelgar learns to ride before they learn to herd, to go two days without a fire, and to come out of the trees at night, take what they came for and be gone before the steadings are awake. The other two tribes share their speech, their gods and their stone circles; they do not share this way of living, and they keep their herds well away from it.

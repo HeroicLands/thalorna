@@ -39,24 +39,42 @@ data:
         description: >-
           "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles and holds the calculations that predict when an age will end.
     offices:
-      Q'emul Tq'an: >-
-        Supreme Boundary: consecrates every Presiding Ch'alish Tq'an and the head of each body of the hierarchy, rules on every dispute between one city's priesthood and another's, and names the First Severer. Held by a Ch'alish Tq'an.
-      Keeper of the Conclave: >-
-        Summons the Presiding Ch'alish Tq'an of every city to Kul'taq'an for the Living Flame, and keeps the order in which they speak and choose. Held by a Ch'alish Tq'an.
-      Steward of the Sacred Foundation: >-
-        Administers the estates of Ts'omal Ch'alish, on which the Q'emul Tq'an's household and the pilgrims' hostels subsist. Held by a Ch'alishbal.
-      First of the Star House: >-
-        Signs the day-tables computed at K'ankul for every city the cords reach, and answers for them to the Q'emul Tq'an. Held by a Ch'alishbal or a Ch'alish Tq'an.
-      First of the Blood-Workers: >-
-        Commands the warrior-priests who carry the workings into the field, and presents their ledger at each solstice. Held by a Ch'alishbal or a Ch'alish Tq'an.
-      First Severer: >-
-        Holds the law of the closed day, and brings to the Q'emul Tq'an every case that touches more than one city. Held by a Ch'alishbal or a Ch'alish Tq'an.
-      Warden of the Sealed Chambers: >-
-        Keeps, in each city's binding temples, the serpent-skin calculation of the age's ending and the account of the south written beside it. Held by a Ch'alishbal.
-      Ch'alish: >-
-        "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
-      Presiding Ch'alish Tq'an: >-
-        The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
+      Q'emul Tq'an:
+        description: >-
+          Supreme Boundary: consecrates every Presiding Ch'alish Tq'an and the head of each body of the hierarchy, rules on every dispute between one city's priesthood and another's, and names the First Severer. Held by a Ch'alish Tq'an.
+        heldBy: 4
+      Keeper of the Conclave:
+        description: >-
+          Summons the Presiding Ch'alish Tq'an of every city to Kul'taq'an for the Living Flame, and keeps the order in which they speak and choose. Held by a Ch'alish Tq'an.
+        heldBy: 4
+      Steward of the Sacred Foundation:
+        description: >-
+          Administers the estates of Ts'omal Ch'alish, on which the Q'emul Tq'an's household and the pilgrims' hostels subsist. Held by a Ch'alishbal.
+        heldBy: 3
+      First of the Star House:
+        description: >-
+          Signs the day-tables computed at K'ankul for every city the cords reach, and answers for them to the Q'emul Tq'an. Held by a Ch'alishbal or a Ch'alish Tq'an.
+        heldBy: 3
+      First of the Blood-Workers:
+        description: >-
+          Commands the warrior-priests who carry the workings into the field, and presents their ledger at each solstice. Held by a Ch'alishbal or a Ch'alish Tq'an.
+        heldBy: 3
+      First Severer:
+        description: >-
+          Holds the law of the closed day, and brings to the Q'emul Tq'an every case that touches more than one city. Held by a Ch'alishbal or a Ch'alish Tq'an.
+        heldBy: 3
+      Warden of the Sealed Chambers:
+        description: >-
+          Keeps, in each city's binding temples, the serpent-skin calculation of the age's ending and the account of the south written beside it. Held by a Ch'alishbal.
+        heldBy: 3
+      Ch'alish:
+        description: >-
+          "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
+        heldBy: 3
+      Presiding Ch'alish Tq'an:
+        description: >-
+          The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
+        heldBy: 4
   seat: tzomalchalix
   population: {actual: null}
   economy: []

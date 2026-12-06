@@ -85,7 +85,7 @@ Alena was paid in silver to take Denrik Rénkaris's party to a hollow she knew t
 
 She sits now by a cold hearth inside [[place-rngtrndpths|the Ring of Turned Paths]]. The working takes one walker each dusk, the one furthest from its footing, and the wood knows hers, so she keeps her mind. Her eyes are clear for an hour at each dusk and blank the rest of the day. She knows the party by name, how many walked in and how many are left, and that she is the next. She will not leave until the circuit is stopped for the others as well.
 
-She wants the walkers freed, the silver out of the ground and the _marendos_ made to do the one thing he would not do. She held the lamp when he drove his own pegs, and she knows which ones they were. The wood has kept her mind, and it may not keep it another night. She has told the _marendos_ what she thinks of him every dusk for a season.
+She wants the walkers freed, the silver out of the ground and the marendos made to do the one thing he would not do. She held the lamp when he drove his own pegs, and she knows which ones they were. The wood has kept her mind, and it may not keep it another night. She has told the marendos what she thinks of him every dusk for a season.
 
-**Hook: what the song says.** Alena tells a party what the _marendos_'s journal leaves out: that the first Dhargan did not command the wood, and that he sat four days with his hands bare.
+**Hook: what the song says.** Alena tells a party what the marendos's journal leaves out: that the first Dhargan did not command the wood, and that he sat four days with his hands bare.
 :::

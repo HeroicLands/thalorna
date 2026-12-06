@@ -33,7 +33,7 @@ Vrihan Kedaran is a heavy, deliberate man of fifty-two with black hair gone gray
 
 ## Background
 
-Vrihan has farmed rice since youth and has argued the village's share of the water at Khandapur for twenty years. He is fifty-two, heavy and deliberate, with black hair gone gray at the temples, a broad forehead and a farmer's patient stillness. He is the head of [[place-vrihistal|Vrihistal]], the largest rice village of the Rajepur Janpoda, and carries the village's claim to the head-gate and keeps its tally-board. He sits through all three days of the argument and does not leave until the share is written. He is the only man in the janpoda who has memorized the whole water-division since his father's time. He is stubborn, thorough and trusted.
+Vrihan has farmed rice since youth and has argued the village's share of the water at Khandapur for twenty years. He is fifty-one, heavy and deliberate, with black hair gone gray at the temples, a broad forehead and a farmer's patient stillness. He is the head of [[place-vrihistal|Vrihistal]], the largest rice village of the Rajepur Janpoda, and carries the village's claim to the head-gate and keeps its tally-board. He sits through all three days of the argument and does not leave until the share is written. He is the only man in the janpoda who has memorized the whole water-division since his father's time. He is stubborn, thorough and trusted.
 
 The rice has had a poor year and the tenth of the water that is argued over did not reach the lower fields. He has asked the sabhra to let the village draw from the upland reserve held at [[place-mashakshetra|Mashakshetra]], and has been told to wait for the reckoner.
 

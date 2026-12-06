@@ -42,12 +42,18 @@ data:
         description: >-
           Keeper of the lineage's custom and the totemic law, who settles what the young dispute and feuds within the clan, in cattle.
     offices:
-      Convener: >-
-        Summons the Great Lubemo, keeps its order of speaking and speaks last; by custom the Ruwozi paramount holds it. Held by an Elder.
-      Paramount: >-
-        Head of a clan-nation by descent and consent together, who speaks for it at the Great Lubemo. Held by an Elder.
-      Senior Griot: >-
-        Memory-bearer of the Long Pact and the genealogies, whose recital the paramounts hear at the Lubemo. Held by an Elder.
+      Convener:
+        description: >-
+          Summons the Great Lubemo, keeps its order of speaking and speaks last; by custom the Ruwozi paramount holds it. Held by an Elder.
+        heldBy: 5
+      Paramount:
+        description: >-
+          Head of a clan-nation by descent and consent together, who speaks for it at the Great Lubemo. Held by an Elder.
+        heldBy: 5
+      Senior Griot:
+        description: >-
+          Memory-bearer of the Long Pact and the genealogies, whose recital the paramounts hear at the Lubemo. Held by an Elder.
+        heldBy: 5
   seat: null
   range: [sthrnsvnhs]
   population: {actual: 2000000}
@@ -130,6 +136,7 @@ data:
   parents: []
   relations: {nyalbpnthn: aligned}
   packFolder: politiesnyaluba
+  english: {demonym: "Nyaluba", reading: "nyah-LOO-buh", adjective: "Nyaluban", plural: "Nyaluba"}
 sohl: {system: {commonSkills: [nyalbnlng]}}
 
 # terran_analog: "Iroquois Confederacy / Haudenosaunee + Sotho-Tswana morafe + Shona heirs of Great Zimbabwe—five distinct clan-nations bound by ancient pact, cattle-pastoral with stone-ruin heritage, drum-language as nervous system"

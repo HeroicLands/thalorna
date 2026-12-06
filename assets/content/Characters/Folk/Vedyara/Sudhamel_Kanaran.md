@@ -33,7 +33,7 @@ Sudhamel Kanaran is a heavy, cheerful man of thirty-two with burn-flecked forear
 
 ## Background
 
-Sudhamel boils cane in his father's shed at [[place-ikshukshetra|Ikshukshetra]] and holds the headship because the village trusts the man who weighs its sugar. He is thirty-two, heavy and cheerful, with burn-flecked forearms and a cane-knife in his belt. He was chosen head after the old headwoman's death, on the strength of his accounts, and he sells what the janpoda's surplus allows. He has never been accused of shorting a jar. The village sends him to the sabhra in the cold season to argue for the allotment of export jars.
+Sudhamel boils cane in his father's shed at [[place-ikshukshetra|Ikshukshetra]] and holds the headship because the village trusts the man who weighs its sugar. He is thirty-one, heavy and cheerful, with burn-flecked forearms and a cane-knife in his belt. He was chosen head after the old headwoman's death, on the strength of his accounts, and he sells what the janpoda's surplus allows. He has never been accused of shorting a jar. The village sends him to the sabhra in the cold season to argue for the allotment of export jars.
 
 The river bend has shifted and the lowest field is under water for the second year. Sudhamel wants the sabhra to dig a diversion and pay for it from the common store. The reckoner says the field is not worth the digging, and the families who farm it say it is the best cane ground in the village.
 

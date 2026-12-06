@@ -33,7 +33,7 @@ Pattanin Velasen is a broad, sunburnt man of forty-three with hazel eyes squinte
 
 ## Background
 
-Pattanin has weighed forest goods at the quay of [[place-bharavamukha|Bharavamukha]] since he was a clerk's boy, and he took the quaymaster's post when the old quaymaster's eyes failed. He is forty-three and talks quietly and counts aloud. He weighs every bale of lac, wax and bark that crosses the quay and names its price before the shippers can. No sabhra has a say in it, and he is careful to be seen answering to nobody else either, because the temple-domains sell their goods here and nowhere else.
+Pattanin has weighed forest goods at the quay of [[place-bharavamukha|Bharavamukha]] since he was a clerk's boy, and he took the quaymaster's post when the old quaymaster's eyes failed. He is forty-two and talks quietly and counts aloud. He weighs every bale of lac, wax and bark that crosses the quay and names its price before the shippers can. No sabhra has a say in it, and he is careful to be seen answering to nobody else either, because the temple-domains sell their goods here and nowhere else.
 
 The doorkeeper of the free hostel nearest the quay has noticed pilgrims carrying word upriver for a buyer's coin, so the price of lac and resin may be reaching the keepers by a road the temples did not choose.
 

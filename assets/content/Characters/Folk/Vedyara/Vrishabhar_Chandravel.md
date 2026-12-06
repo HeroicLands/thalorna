@@ -430,7 +430,7 @@ Vrishabhar holds the office of **Purohata** in [[affiliation-bharyastan|the King
 
 ### The Present
 
-He is seventy, wears a priest's gray cotton at [[place-bharyastan2|Bharyastan]] and has the horsemen's trust. The tribute is renewed at every succession, the Maharava is old, and his heir has never ridden the tribute road. Every spring the blessing is the kingdom's yearly sign that the treaty stands.
+He is sixty-nine, wears a priest's gray cotton at [[place-bharyastan2|Bharyastan]] and has the horsemen's trust. The tribute is renewed at every succession, the Maharava is old, and his heir has never ridden the tribute road. Every spring the blessing is the kingdom's yearly sign that the treaty stands.
 
 ## Psyche
 

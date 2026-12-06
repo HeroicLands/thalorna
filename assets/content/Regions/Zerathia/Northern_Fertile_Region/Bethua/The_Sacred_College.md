@@ -37,12 +37,18 @@ data:
         description: >-
           The sovereign, supreme priestess of Lusinia and First of the College.
     offices:
-      First of the College: >-
-        The Metrissa's place at the head of the College, which she holds as supreme priestess of Lusinia. Held at the rank of Metrissa.
-      Keeper of the Sacred College: >-
-        Holds the College's rolls, its instruction and its elections. Held by a Hiérissa.
-      Prohiérissa: >-
-        Deputy head of the Lúsinian state cult and the Metrissa's right hand. Held by a Hiérissa.
+      First of the College:
+        description: >-
+          The Metrissa's place at the head of the College, which she holds as supreme priestess of Lusinia. Held at the rank of Metrissa.
+        heldBy: 4
+      Keeper of the Sacred College:
+        description: >-
+          Holds the College's rolls, its instruction and its elections. Held by a Hiérissa.
+        heldBy: 3
+      Prohiérissa:
+        description: >-
+          Deputy head of the Lúsinian state cult and the Metrissa's right hand. Held by a Hiérissa.
+        heldBy: 3
   seat: bethura
   population: {actual: null}
   economy: []

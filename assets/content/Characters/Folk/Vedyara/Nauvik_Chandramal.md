@@ -413,7 +413,7 @@ Nauvik is a Master Pilot of [[affiliation-nshrnchmk|the Pilots' Shrena of Chendr
 
 ### The Present
 
-He has done the sounding for thirty years and redraws the chart from memory. The council refuses the [[affiliation-mrchntclctvvdyr|Merchant Collective of Vedyara]]'s factors the chart when the season opens, and the quarrel comes round with every season. He is fifty-six and walks to the head of the queue at [[place-chandrmukha|the Moon-Mouth]] wearing a pilot's short blue coat with a lead-line wound round his forearm.
+He has done the sounding for thirty years and redraws the chart from memory. The council refuses the [[affiliation-mrchntclctvvdyr|Merchant Collective of Vedyara]]'s factors the chart when the season opens, and the quarrel comes round with every season. He is fifty-five and walks to the head of the queue at [[place-chandrmukha|the Moon-Mouth]] wearing a pilot's short blue coat with a lead-line wound round his forearm.
 
 ## Psyche
 

@@ -33,7 +33,7 @@ Tarvasen Ghatiyar is a rope-armed man of forty-three with a ferryman's steady cr
 
 ## Background
 
-Tarvasen has worked the crossing at [[place-taranaghat|Taranaghat]] since boyhood and is the ferry-master of both flat boats. He is forty-three, rope-armed, with a ferryman's steady crouch and a coil of cord always over one shoulder, and he reads the river's color before he greets a visitor. He knows to the day when the ford will open. He runs the ferries, keeps the count and signs the toll receipts, and he decides whether a loaded cart can try the ford in the last week of the rains. He is firm about the toll and generous about the pilgrim.
+Tarvasen has worked the crossing at [[place-taranaghat|Taranaghat]] since boyhood and is the ferry-master of both flat boats. He is forty-two, rope-armed, with a ferryman's steady crouch and a coil of cord always over one shoulder, and he reads the river's color before he greets a visitor. He knows to the day when the ford will open. He runs the ferries, keeps the count and signs the toll receipts, and he decides whether a loaded cart can try the ford in the last week of the rains. He is firm about the toll and generous about the pilgrim.
 
 A carter has crossed against the ferry-master's word and lost a cart and two oxen at the ford. His house claims the village should have stopped him and has taken the matter to the sabhra. Tarvasen's book says he was told three times.
 

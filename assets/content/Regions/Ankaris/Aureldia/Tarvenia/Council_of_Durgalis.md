@@ -28,10 +28,14 @@ data:
         description: >-
           A free man of the town or the valley, with a voice in the assembly.
     offices:
-      Steward: >-
-        Held by a Freeman, named by the lord of the castle. Sits in the assembly as the lord's steward and speaks there for the lord.
-      Notary: >-
-        Held by a Freeman, named by the lord of the castle. Serves as the castle's notary: writes down the terms the assembly agrees, reads them aloud when they fall due, and seals them with the castle's seal.
+      Steward:
+        description: >-
+          Held by a Freeman, named by the lord of the castle. Sits in the assembly as the lord's steward and speaks there for the lord.
+        heldBy: 2
+      Notary:
+        description: >-
+          Held by a Freeman, named by the lord of the castle. Serves as the castle's notary: writes down the terms the assembly agrees, reads them aloud when they fall due, and seals them with the castle's seal.
+        heldBy: 2
   seat: durgalis
   population: {actual: null}
   territorial_population: {actual: 3000}

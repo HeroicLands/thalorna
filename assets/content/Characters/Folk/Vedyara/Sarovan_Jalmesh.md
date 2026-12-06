@@ -33,7 +33,7 @@ Sarovan Jalmesh is a stout, thoughtful man of forty-eight with hazel eyes, grayi
 
 ## Background
 
-Sarovan keeps the great tank's gauge and the sluice-keys at [[place-sarasapada|Sarasapada]]. He is forty-eight, stout and thoughtful, with an unconscious habit of glancing at the sky and then at the tank, and a sluice-key worn on a cord at his neck. He knows the level for every day of every year of the last twenty and can tell a dry season from a wet one by the first month. He opens the sluices on the reckoner's word and shows his gauge-book to any headman who asks.
+Sarovan keeps the great tank's gauge and the sluice-keys at [[place-sarasapada|Sarasapada]]. He is forty-seven, stout and thoughtful, with an unconscious habit of glancing at the sky and then at the tank, and a sluice-key worn on a cord at his neck. He knows the level for every day of every year of the last twenty and can tell a dry season from a wet one by the first month. He opens the sluices on the reckoner's word and shows his gauge-book to any headman who asks.
 
 The tank stands lower than at any time in his book, and the six villages below have all asked for more than the reckoner's share. Sarovan has been offered gifts and has refused them. The reckoner has asked him to hold the sluices until the sabhra decides.
 

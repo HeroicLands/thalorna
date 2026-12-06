@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Akherethu is a 39-year-old woman who stands a full six feet tall, with a medium build. Her skin is a deep, even brown and her head is bare, so her long face, straight nose, arched brows and wide mouth are all there is to read. Her brown eyes rest on a speaker without hurry.
+Akherethu is a 38-year-old woman who stands a full six feet tall, with a medium build. Her skin is a deep, even brown and her head is bare, so her long face, straight nose, arched brows and wide mouth are all there is to read. Her brown eyes rest on a speaker without hurry.
 
 # Dossier {#dossier}
 

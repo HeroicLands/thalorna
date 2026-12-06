@@ -24,7 +24,9 @@ data:
         description: >-
           Lives in the harbor town of Kostaros under its council.
     offices:
-      Councilor: "Member of the council, held by a Resident; the councilors govern the harbor town together, with no single head, and charge anchorage dues to the ships that lie in the harbor."
+      Councilor:
+        description: "Member of the council, held by a Resident; the councilors govern the harbor town together, with no single head, and charge anchorage dues to the ships that lie in the harbor."
+        heldBy: 1
   seat: kostaros
   population: {actual: null}
   territorial_population: {actual: 6000}

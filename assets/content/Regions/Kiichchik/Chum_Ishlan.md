@@ -29,14 +29,20 @@ data:
         description: >-
           "Voice Bearer": a runner ordained into the service of Ts'en'ul Tq'an, who runs one stage of the fast net with a cord he cannot read and a spoken message he has learned by heart.
     offices:
-      Master of the Dispatch: >-
-        Holds the central dispatch at Kul'taq'an and the order of priority on every road, and presents to the Q'emul Tq'an what the cords carry. Held by a Ch'umbal.
+      Master of the Dispatch:
+        description: >-
+          Holds the central dispatch at Kul'taq'an and the order of priority on every road, and presents to the Q'emul Tq'an what the cords carry. Held by a Ch'umbal.
+        heldBy: 2
       Master of Runners: >-
         A road priest of Shilan Ish'lan who chooses runners at the fairs, trains them and posts them to the way-stations, and holds the schedule by which a cord crosses the continent. Held by a road priest of Shilan Ish'lan, not by a runner of any rung.
-      Keeper of the Way-Station: >-
-        Holds one way-station of the fast net and its runners, and keeps the tally of cords in and out. Held by a Ch'umbal.
-      Reader of the Cords: >-
-        Reads and recopies the fast net's cords in a dispatch hall, and is the only person on the Road who may untie one. Held by a Ch'umbal who has learned to read the cords.
+      Keeper of the Way-Station:
+        description: >-
+          Holds one way-station of the fast net and its runners, and keeps the tally of cords in and out. Held by a Ch'umbal.
+        heldBy: 2
+      Reader of the Cords:
+        description: >-
+          Reads and recopies the fast net's cords in a dispatch hall, and is the only person on the Road who may untie one. Held by a Ch'umbal who has learned to read the cords.
+        heldBy: 2
       Road Shrine Keeper: >-
         The road priest of a single shrine, who takes the slow post from anyone who pays, knots or learns it, and hands it to the next traveler bound for the next shrine. Held by a road priest of Shilan Ish'lan, not by a runner of any rung.
       Keeper of the Traveler Rolls: >-

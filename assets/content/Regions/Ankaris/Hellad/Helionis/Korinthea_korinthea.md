@@ -29,12 +29,24 @@ data:
         title: Citizen
         description: "Of the citizen body by descent, voting in the assembly and serving in the militia. A citizen is not yet a member of the council."
     offices:
-      "High Judge of the Temple": "Held by a Citizen who is a judge of Árdavon. Regional head of the judges of the Temple of Árdavon, serving beneath the Volsarnor, the faith's one High Judge; consulted by the council on law and civic honor, and his judgment on a dispute is final in most cases."
-      "Judge of Árdavon": "Held by a Citizen who is a priest of Árdavon; priesthood and civic office are held together, and the judgeship is a magistracy. Says what the council's rules mean when two people disagree about them."
-      Councilor: "Held by a Citizen, chosen by lot for one year and never twice. Member of the Council of Korinthea, which prepares the assembly's business."
-      Magistrate: "Held by a Citizen, elected or allotted for a year. Officer of the city-state's markets, walls, treasury or courts, audited at the end of the year."
-      Arsir: "Held by a Citizen, for a year. Presiding magistrate, who gives the year his name and hands it back."
-      Strátimor: "Held by a Citizen, elected without limit of terms. Commander of the forces of Korinthea by land and sea, the one officer the citizens elect rather than allot."
+      "High Judge of the Temple":
+        description: "Held by a Citizen who is a judge of Árdavon. Regional head of the judges of the Temple of Árdavon, serving beneath the Volsarnor, the faith's one High Judge; consulted by the council on law and civic honor, and his judgment on a dispute is final in most cases."
+        heldBy: 4
+      "Judge of Árdavon":
+        description: "Held by a Citizen who is a priest of Árdavon; priesthood and civic office are held together, and the judgeship is a magistracy. Says what the council's rules mean when two people disagree about them."
+        heldBy: 4
+      Councilor:
+        description: "Held by a Citizen, chosen by lot for one year and never twice. Member of the Council of Korinthea, which prepares the assembly's business."
+        heldBy: 4
+      Magistrate:
+        description: "Held by a Citizen, elected or allotted for a year. Officer of the city-state's markets, walls, treasury or courts, audited at the end of the year."
+        heldBy: 4
+      Arsir:
+        description: "Held by a Citizen, for a year. Presiding magistrate, who gives the year his name and hands it back."
+        heldBy: 4
+      Strátimor:
+        description: "Held by a Citizen, elected without limit of terms. Commander of the forces of Korinthea by land and sea, the one officer the citizens elect rather than allot."
+        heldBy: 4
   seat: korinthea2
   population: {actual: 160000}
   territorial_population: {actual: 160000}

@@ -33,14 +33,22 @@ data:
         description: >-
           A senior kinsman whose counsel binds the prince in practice if not in form, and who goes with the prince to the Council.
     offices:
-      Heir-in-Exile of Ashkarad: >-
-        Held by a Kinsman of the House. Heads the house, keeps its court at Amradad and its claim to the city, and sits at the Council of the Princes.
-      Keeper of the Adze: >-
-        Held by an Elder of the House. Keeps the bronze adze the second lineage brought down, and sees its handle remade each generation from a palm of the house's own groves.
-      Factor of the House: >-
-        Held by a Kinsman of the House. Runs the house's trade on the Vilérian Sea from Amradad, and decides which craft families in Ashkarad the house lends to.
-      Steward of the Exile Court: >-
-        Held by a Kinsman of the House. Runs the court's household, revenues and clients in Amradad.
+      Heir-in-Exile of Ashkarad:
+        description: >-
+          Held by a Kinsman of the House. Heads the house, keeps its court at Amradad and its claim to the city, and sits at the Council of the Princes.
+        heldBy: 2
+      Keeper of the Adze:
+        description: >-
+          Held by an Elder of the House. Keeps the bronze adze the second lineage brought down, and sees its handle remade each generation from a palm of the house's own groves.
+        heldBy: 3
+      Factor of the House:
+        description: >-
+          Held by a Kinsman of the House. Runs the house's trade on the Vilérian Sea from Amradad, and decides which craft families in Ashkarad the house lends to.
+        heldBy: 2
+      Steward of the Exile Court:
+        description: >-
+          Held by a Kinsman of the House. Runs the court's household, revenues and clients in Amradad.
+        heldBy: 2
   seat: null
   range: [ashkarad]
   population: {actual: 700}

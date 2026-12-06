@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Imhugepu Zeber is a 40-year-old man who stands 5'5" tall with a light build. He has dark brown skin, weathered complexion, black hair, and brown eyes.
+Imhugepu Zeber is a 39-year-old man who stands 5'5" tall with a light build. He has dark brown skin, weathered complexion, black hair, and brown eyes.
 
 # Dossier {#dossier}
 

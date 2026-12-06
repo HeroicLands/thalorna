@@ -29,8 +29,10 @@ data:
         description: >-
           A _tsinga_, the village healer of the Mother's, who asks the sick in her way and is paid by the household she serves.
     offices:
-      Village Wise-Woman: >-
-        Held by a Wise-Woman. Tends the village's sick and its flocks, sets bones, delivers children, lifts the evil eye, makes charms against the dead, teaches the herbs and tells the Mother's tale in winter.
+      Village Wise-Woman:
+        description: >-
+          Held by a Wise-Woman. Tends the village's sick and its flocks, sets bones, delivers children, lifts the evil eye, makes charms against the dead, teaches the herbs and tells the Mother's tale in winter.
+        heldBy: 2
   seat: null
   population: {actual: null}
   economy: []

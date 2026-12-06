@@ -39,11 +39,11 @@ data:
 
 # Appearance {#appearance}
 
-Koamanu Vaelukoa is a 41-year-old man who stands 5'7" tall with a light build. He has smooth brown skin, black hair cropped short, and brown eyes in an oval face. The backs of both hands are crossed with fine pale scars from the cutters' grit, and he turns a stone over in his fingers whenever he holds one.
+Koamanu Vaelukoa is a 40-year-old man who stands 5'7" tall with a light build. He has smooth brown skin, black hair cropped short, and brown eyes in an oval face. The backs of both hands are crossed with fine pale scars from the cutters' grit, and he turns a stone over in his fingers whenever he holds one.
 
 # Dossier {#dossier}
 
-**Age 41. Market-Warden of Sorinei. Wants every stone of the rivers named on Sorinei's gravel before anyone buys it.**
+**Age 40. Market-Warden of Sorinei. Wants every stone of the rivers named on Sorinei's gravel before anyone buys it.**
 
 Koamanu Vaelukoa is the Market-Warden of [[place-sorinei|Sorinei]], the gravel market where the gem rivers behind [[place-nalurithan|Nalurithan]] meet, in the district of [[affiliation-luanoa|Luanoa]]. He keeps the measures of weight, decides the order in which the lineages stand at the speaking-stone, and settles disputes over a stone on the market ground. The town's delegates named him at Dry-Turn for one year.
 

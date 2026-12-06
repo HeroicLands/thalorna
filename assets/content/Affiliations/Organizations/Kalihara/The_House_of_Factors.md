@@ -29,14 +29,22 @@ data:
         description: >-
           Keeps a counting-house of the port under one of the families and a seat at the merchants' table of the House. Honors the families' letters of credit among the others.
     offices:
-      Agent of a House: >-
-        Held by a Licensed Trader. Acts for one of the three families: buys, sells and signs for it, and carries its letters.
-      Eldest Factor: >-
-        Held by a Factor. The holder is the head of the eldest of the three families. Presides at the House and answers for its trade to the harbor-wardens and the Councilor of the ports.
-      Head of a House: >-
-        Held by a Factor. Heads one of the three families, sits in the House for the whole family and speaks for it to the harbor-wardens.
-      Scribe of the House: >-
-        Held by a Licensed Trader. Keeps the ledgers of the three families, the letters of credit the houses honor among themselves, and the factor's letters that admit a foreign hull to Nalurithan.
+      Agent of a House:
+        description: >-
+          Held by a Licensed Trader. Acts for one of the three families: buys, sells and signs for it, and carries its letters.
+        heldBy: 1
+      Eldest Factor:
+        description: >-
+          Held by a Factor. The holder is the head of the eldest of the three families. Presides at the House and answers for its trade to the harbor-wardens and the Councilor of the ports.
+        heldBy: 2
+      Head of a House:
+        description: >-
+          Held by a Factor. Heads one of the three families, sits in the House for the whole family and speaks for it to the harbor-wardens.
+        heldBy: 2
+      Scribe of the House:
+        description: >-
+          Held by a Licensed Trader. Keeps the ledgers of the three families, the letters of credit the houses honor among themselves, and the factor's letters that admit a foreign hull to Nalurithan.
+        heldBy: 1
   seat: ilovanu
   population: {actual: null}
   economy: []

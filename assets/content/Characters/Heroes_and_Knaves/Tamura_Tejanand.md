@@ -460,7 +460,7 @@ Tamura was born into the Karmija station, in a kulpa of woodcrafters, in [[place
 
 In his youth, Tamura apprenticed under the celebrated craftsman Master [[being-tanavarnashu|Tanavarna Shuravan]], a figure of near-mythical status in [[lore-vedyariclt|Vedyaran woodcraft traditions]]. For thirteen years, he learned technique and philosophy—the belief that every wooden creation was a covenant with future generations, a promise that it would bear its intended weight without failure. This philosophy shaped him entirely. While his contemporaries chased profitable commissions from wealthy merchants seeking ornate furniture, Tamura established himself as the craftsman one employed when one's survival depended on quality.
 
-At fifty-four, Tamura has achieved something far more valuable than wealth: he has become indispensable. His reputation extends up and down the Mahanodi and well beyond it, and armies of agricultural workers have built their livelihoods around the tools and implements he crafts. More recently, he has taken on a role as mentor to younger craftsmen, though he admits he finds this frustrating—the younger generation seems more interested in quick profits than in the integrity of their work.
+At fifty-three, Tamura has achieved something far more valuable than wealth: he has become indispensable. His reputation extends up and down the Mahanodi and well beyond it, and armies of agricultural workers have built their livelihoods around the tools and implements he crafts. More recently, he has taken on a role as mentor to younger craftsmen, though he admits he finds this frustrating—the younger generation seems more interested in quick profits than in the integrity of their work.
 
 ## Psyche
 
@@ -503,7 +503,7 @@ Poor Interpersonal Skills
 : His plain speech and plain looks make him difficult to charm or be charmed by. He is not a salesman and dislikes negotiation, often accepting unfavorable terms rather than haggling.
 
 Aging Physicality
-: At fifty-four, his endurance, while solid, is beginning to show strain. Long projects that once took him a season now take longer, and he is increasingly aware of his physical limitations.
+: At fifty-three, his endurance, while solid, is beginning to show strain. Long projects that once took him a season now take longer, and he is increasingly aware of his physical limitations.
 
 Inflexibility in Thought
 : His will is strong, but it shows as stubbornness. Once convinced of a course of action, he is difficult to dissuade, even when circumstances suggest adjustment would be wise.

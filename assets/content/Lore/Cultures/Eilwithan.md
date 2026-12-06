@@ -31,6 +31,7 @@ data:
     brow: {straight: 3, bushy: 2, arched: 2, thin: 1}
     mouth: {thin: 3, full: 3, wide: 1, small: 1}
     height: {female: {min: 5' 1", max: 5' 11"}, male: {min: 5' 6", max: 6' 5"}}
+  english: {demonym: "Aelwythan", reading: "AYL-with-un", land: "Aelwyth"}
 
 # terran_analog: "The British Isles joined into one compact island (England-analog kingdoms in the south and east, Ireland-analog Peshtar country in the north-west, a Norse-settled Scottish-analog north). Carries over: rival petty kingdoms, insular parochialism, folk observance of stones, lakes and crossroads beneath the temple faith, a Norse-held conquered plain, and Peshtar tribes holding the highland-and-lake interior against every outside ambition. Departs: a single landmass of roughly seven hundred thousand people, strong fae places, Grukar in the empty third, a western republic imitating the Vilérian constitution from hearsay, and a Synod of mages governing Dúnavarre."
 ---

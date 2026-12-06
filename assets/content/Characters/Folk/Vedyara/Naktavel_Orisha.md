@@ -422,7 +422,7 @@ Naktavel holds the office of **Keeper of a Line** in [[affiliation-chayavreta|th
 
 ### The Present
 
-She is sixty and lives in [[place-chendrapur2|the Moon City]], where a face people forget within the hour is a working tool. The Council of the Dream condemns the vow and nobody pursues it, and the lines go on teaching one student or two apiece. She is near the age at which a Keeper is expected to choose who will hold the account after her.
+She is fifty-nine and lives in [[place-chendrapur2|the Moon City]], where a face people forget within the hour is a working tool. The Council of the Dream condemns the vow and nobody pursues it, and the lines go on teaching one student or two apiece. She is near the age at which a Keeper is expected to choose who will hold the account after her.
 
 ## Psyche
 

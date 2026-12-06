@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Retheku Iuthi'Gehtiu is a 39-year-old woman who stands 6'0" tall with a heavy build. She has olive skin, dark brown hair, and amber eyes.
+Retheku Iuthi'Gehtiu is a 38-year-old woman who stands 6'0" tall with a heavy build. She has olive skin, dark brown hair, and amber eyes.
 
 # Dossier {#dossier}
 

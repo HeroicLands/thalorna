@@ -29,12 +29,18 @@ data:
         description: >-
           Born or adopted into the house, carrying Varkalenis and the hallowed ending in the given name, and owed a mask at death for any office held.
     offices:
-      Master of the House: >-
-        Held by one Of the Name. The zorkos (master of the household) answers at law for everyone under the roof, keeps the masks, names the heir and holds the house's seat in the Senate for life.
-      Heir: >-
-        Held by one Of the Name, named in the master's will. The house has had no heir named for six years.
-      Keeper of the Seal of the House: >-
-        Held by one Of the Household, a freedman by custom. Seals the house's letters, contracts and debts, and is the only member of the household who knows all of them.
+      Master of the House:
+        description: >-
+          Held by one Of the Name. The zorkos (master of the household) answers at law for everyone under the roof, keeps the masks, names the heir and holds the house's seat in the Senate for life.
+        heldBy: 2
+      Heir:
+        description: >-
+          Held by one Of the Name, named in the master's will. The house has had no heir named for six years.
+        heldBy: 2
+      Keeper of the Seal of the House:
+        description: >-
+          Held by one Of the Household, a freedman by custom. Seals the house's letters, contracts and debts, and is the only member of the household who knows all of them.
+        heldBy: 1
   seat: orzara
   population: {actual: null}
   economy: []

@@ -34,16 +34,26 @@ data:
         description: >-
           Qualified to be hired. A court's Ganoka fixes the auspicious hour, and the college stands behind his figures as long as he states which method he used.
     offices:
-      Keeper of the Tables: >-
-        Holds the ephemeris, the tide-tables and the assay constants, and answers for every figure published under the college's name. Held by a Ganoka.
-      Reckoner of the Hall: >-
-        Sets the examination questions and sits the boards; the one office that may withdraw a published figure. Held by a Ganoka.
-      Court Ganoka: >-
-        A Ganoka in a court's pay, fixing the auspicious hour for a coronation, a marriage, a campaign or a sailing. Held by a Ganoka.
-      Reckoner of the Weighing: >-
-        Attends the gold-weighing at Suvargeri, checks the beam and the weights against the college's constants, and signs the assay. Held by a Ganoka.
-      Tide-reader: >-
-        Publishes the harbor tables the coastal polities' pilots work from, revised each season. Held by a Ganoka.
+      Keeper of the Tables:
+        description: >-
+          Holds the ephemeris, the tide-tables and the assay constants, and answers for every figure published under the college's name. Held by a Ganoka.
+        heldBy: 3
+      Reckoner of the Hall:
+        description: >-
+          Sets the examination questions and sits the boards; the one office that may withdraw a published figure. Held by a Ganoka.
+        heldBy: 3
+      Court Ganoka:
+        description: >-
+          A Ganoka in a court's pay, fixing the auspicious hour for a coronation, a marriage, a campaign or a sailing. Held by a Ganoka.
+        heldBy: 3
+      Reckoner of the Weighing:
+        description: >-
+          Attends the gold-weighing at Suvargeri, checks the beam and the weights against the college's constants, and signs the assay. Held by a Ganoka.
+        heldBy: 3
+      Tide-reader:
+        description: >-
+          Publishes the harbor tables the coastal polities' pilots work from, revised each season. Held by a Ganoka.
+        heldBy: 3
   seat: chendrapur2
   population: {actual: null}
   economy: []

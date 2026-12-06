@@ -74,6 +74,10 @@ data:
     brow: {straight: 4, arched: 2, heavy: 2, thin: 1}
     mouth: {full: 4, wide: 2, thin: 2, small: 1}
     height: {female: {min: 4' 10", max: 5' 4"}, male: {min: 5' 3", max: 5' 9"}}
+  english:
+    demonym: "Shell-Bead People"
+    reading: "SHEL-beed PEE-pul"
+    plural: "Shell-Bead People"
 
 # terran_analog: "The Chumash of the Santa Barbara Channel and its islands, with the acorn-and-basket peoples of the central California valleys and foothills (the Yokuts, Salinan and Miwok among them). Carries over: the sewn-plank tomol and the hereditary Brotherhood of the Tomol, olivella shell-bead money drilled on the Channel Islands and measured by wrapping a strand around the hand, hereditary town chiefs (wots) with heralds (ksens), chiefly polygyny that tied towns together, the 'antap society with its paid initiation, the astronomer-priests ('alchuklash) who named children by the sky and kept the winter solstice rite, painted caves such as Painted Cave, the datura drink at coming of age, the sweathouse, the mourning ceremony, souls leaving from Point Conception for an island of the dead in the west, acorn granaries and bedrock mortars, and watertight coiled baskets. Departs: the bead is held to be a fallen star, the crossing to the dead is paid in beads, debt bondage is a standing institution, and the paying of northern raiders to raid the valleys instead is the culture's own sin."
 ---

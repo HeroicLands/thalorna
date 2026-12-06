@@ -33,7 +33,7 @@ Rangavit Nilasen is a stocky man of forty-four with hands dyed blue to the wrist
 
 ## Background
 
-Rangavit runs the largest indigo vats at [[place-nilaban|Nilaban]] and has been headman since the year the dye failed and nobody else would take the blame. He is forty-four, with hands dyed blue to the wrist, and he keeps the vat register and walks the stream each week to see what it carries. He knows the vats by sound and the cloth by smell. He believes the blue of Nilaban is the best in the valley and has said so to weavers who disagreed.
+Rangavit runs the largest indigo vats at [[place-nilaban|Nilaban]] and has been headman since the year the dye failed and nobody else would take the blame. He is forty-three, with hands dyed blue to the wrist, and he keeps the vat register and walks the stream each week to see what it carries. He knows the vats by sound and the cloth by smell. He believes the blue of Nilaban is the best in the valley and has said so to weavers who disagreed.
 
 The stream below the vats has begun to run blue past the last field, and a farmer there says his rice has stained. Rangavit says the dye is harmless, and the farmer has taken the stained rice to the sabhra's reckoner and asked for a ruling.
 

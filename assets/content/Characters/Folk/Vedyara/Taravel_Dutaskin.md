@@ -408,7 +408,7 @@ Taravel holds the office of **Dutsa** in [[affiliation-shikhalaya|Shikhalaya]]: 
 
 ### The Present
 
-She is forty-three and carries the envoy's seal in a sealed tin against the weather. The crown still sells the date on the pass-token, and above the last shrine the guide-lineages of the Osket and the Hvarn keep their roads. A warden who overrules a guide-mother does so once.
+She is forty-two and carries the envoy's seal in a sealed tin against the weather. The crown still sells the date on the pass-token, and above the last shrine the guide-lineages of the Osket and the Hvarn keep their roads. A warden who overrules a guide-mother does so once.
 
 ## Psyche
 

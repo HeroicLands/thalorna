@@ -401,7 +401,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Sotharion Khalithon is a 44-year-old man who stands 6'2" tall and is broad and solidly built. He has an oval face with broad cheekbones, a broad forehead, and a sharp jaw that leads to a firm chin. His almond-shaped brown eyes sit beneath arched brows and give him a measured gaze. He has a straight nose and full lips. He has olive skin with an olive-toned complexion. His graying black hair falls in loose waves.
+Sotharion Khalithon is a 43-year-old man who stands 6'2" tall and is broad and solidly built. He has an oval face with broad cheekbones, a broad forehead, and a sharp jaw that leads to a firm chin. His almond-shaped brown eyes sit beneath arched brows and give him a measured gaze. He has a straight nose and full lips. He has olive skin with an olive-toned complexion. His graying black hair falls in loose waves.
 
 # Dossier {#dossier}
 

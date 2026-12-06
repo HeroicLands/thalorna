@@ -40,26 +40,46 @@ data:
         description: >-
           "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles and holds the calculations that predict when an age will end.
     offices:
-      Ch'alish Ish'lan: >-
-        Keeper of the paths—head of the branch in a city-state, and the priest who answers for a causeway that has been allowed to fail. Held by a Ch'alishbal.
-      Warden of the White Roads: >-
-        Holds a named stretch of causeway, its surface, its drainage and the shrines along it, and reports its condition each season. Held by a Ch'alishbal.
-      Road Shrine Keeper: >-
-        Resident priest of a single shrine: records travelers, gives refreshment, watches the road, and is a living node of the message network. Held by a Ch'alishbal.
-      Master of the Blessing: >-
-        Performs the Ish'lan Tsoqol over assembling caravans, anointing travelers and issuing charms cut with the god's glyph. Held by a Ch'alishbal.
-      Master of Runners: >-
-        Trains and posts the relay runners, and holds the schedule by which a message crosses the continent. Held by a Ch'alishbal.
-      Keeper of the Traveler Rolls: >-
-        Consolidates the shrine registers into the branch's record of who moved, when, and carrying what. Held by a Ch'alishbal.
-      Master of the Fair: >-
-        Convenes the trading festivals, fixes their peace, and adjudicates the disputes that arise under it. Held by a Ch'alishbal.
-      Reckoner of Distances: >-
-        Holds the measured lengths and stages between cities, worked with the astronomers, on which every itinerary and toll is based. Held by a Ch'alishbal.
-      Ch'alish: >-
-        "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
-      Presiding Ch'alish Tq'an: >-
-        The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
+      Ch'alish Ish'lan:
+        description: >-
+          Keeper of the paths—head of the branch in a city-state, and the priest who answers for a causeway that has been allowed to fail. Held by a Ch'alishbal.
+        heldBy: 3
+      Warden of the White Roads:
+        description: >-
+          Holds a named stretch of causeway, its surface, its drainage and the shrines along it, and reports its condition each season. Held by a Ch'alishbal.
+        heldBy: 3
+      Road Shrine Keeper:
+        description: >-
+          Resident priest of a single shrine: records travelers, gives refreshment, watches the road, and is a living node of the message network. Held by a Ch'alishbal.
+        heldBy: 3
+      Master of the Blessing:
+        description: >-
+          Performs the Ish'lan Tsoqol over assembling caravans, anointing travelers and issuing charms cut with the god's glyph. Held by a Ch'alishbal.
+        heldBy: 3
+      Master of Runners:
+        description: >-
+          Trains and posts the relay runners, and holds the schedule by which a message crosses the continent. Held by a Ch'alishbal.
+        heldBy: 3
+      Keeper of the Traveler Rolls:
+        description: >-
+          Consolidates the shrine registers into the branch's record of who moved, when, and carrying what. Held by a Ch'alishbal.
+        heldBy: 3
+      Master of the Fair:
+        description: >-
+          Convenes the trading festivals, fixes their peace, and adjudicates the disputes that arise under it. Held by a Ch'alishbal.
+        heldBy: 3
+      Reckoner of Distances:
+        description: >-
+          Holds the measured lengths and stages between cities, worked with the astronomers, on which every itinerary and toll is based. Held by a Ch'alishbal.
+        heldBy: 3
+      Ch'alish:
+        description: >-
+          "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
+        heldBy: 3
+      Presiding Ch'alish Tq'an:
+        description: >-
+          The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
+        heldBy: 4
   seat: null
   range: [centralkiichchik, southkiichchik]
   population: {actual: null}

@@ -427,7 +427,7 @@ Pattavik holds the office of **Loom-Master** in [[affiliation-vyalendra2|Vyalend
 
 ### The Present
 
-He is sixty-one, heavily built, and wears a master's blue shawl with a ring of pattern-keys on a chain. The Loom-Council governs without a king, and what it governs is a trade it cannot ship, so every sailing season the Dutsa and the Koshadyoksha argue out a new hire with Chendrapur.
+He is sixty, heavily built, and wears a master's blue shawl with a ring of pattern-keys on a chain. The Loom-Council governs without a king, and what it governs is a trade it cannot ship, so every sailing season the Dutsa and the Koshadyoksha argue out a new hire with Chendrapur.
 
 ## Psyche
 

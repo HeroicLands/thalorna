@@ -55,6 +55,100 @@ data:
     - {name: "Brasan", definition: "A legion's trumpeter"}
     - {name: "Tarvil", definition: "A light infantryman or skirmisher"}
     - {name: "Vexillar", definition: "The bearer of a cohort's banner"}
+    - name: "Ardin"
+      definition: "The silver coin of the Vilérian currency and the standard unit of account; 160 make a Solden"
+      common: true
+    - name: "Solden"
+      definition: "The gold coin of the Vilérian currency, worth 160 Ardin and minted only at Orzara"
+      common: true
+    - name: "Ogdel"
+      definition: "The Bit: a wedge of silver one-eighth of an Ardin, the everyday small coin"
+      common: true
+    - {name: "kurthos"}
+    - {name: "therkos"}
+    - {name: "Amrandar", definition: "The bringer: the imperial grain ship"}
+    - name: "Delandar"
+      definition: "The trader: the general merchantman, of the grain ship's rig and build at a smaller size"
+    - {name: "Felza", definition: "She who is sent: the merchant galley"}
+    - {name: "Holthorgila", definition: "The high tower: the towered war galley"}
+    - {name: "Kermandar", definition: "The breaker: the war galley with a ram"}
+    - {name: "Silkara", definition: "The watcher: the light war galley"}
+    - {name: "Ethlen"}
+    - {name: "Ankren"}
+    - {name: "gulmen"}
+    - {name: "palvethos"}
+    - {name: "Lusos"}
+    - {name: "tavos"}
+    - {name: "tavalen"}
+    - {name: "vornos"}
+    - {name: "theronos"}
+    - {name: "Tarkelos"}
+    - {name: "felzos"}
+    - {name: "karezos"}
+    - {name: "Therkalen"}
+    - {name: "Usos"}
+    - {name: "Veramus"}
+    - {name: "Peltros"}
+    - {name: "tavemos"}
+    - {name: "pozerus"}
+    - {name: "zoralus"}
+    - {name: "Thaurusos"}
+    - {name: "Kurthalos"}
+    - name: "Rozimos"
+      definition: "An auditor and discipline officer; the Tarmeks, the Tevran, the Tolvan and the Danvar each keep their own; pl. rozimoi"
+    - {name: "Holrozimos"}
+    - {name: "Kelros"}
+    - {name: "holkelros"}
+    - {name: "Korvelos"}
+    - {name: "Zalvos"}
+    - {name: "Kosthemos"}
+    - {name: "Galethos"}
+    - {name: "Therman"}
+    - {name: "Marendos"}
+    - {name: "Holmarendos"}
+    - {name: "Zetmarendos"}
+    - {name: "Frenkos"}
+    - {name: "kelthalon"}
+    - {name: "Holsekeros"}
+    - name: "thaurandon"
+      definition: "A threshold statue: a stone construct set on a shrine's step to keep it, named for its office, from thaurathen, to keep"
+    - name: "Orsan"
+      definition: "A senior deputy of the Tarmeks over one of the treasury's three functions: its operations, its paper notes and clearing, or its strongroom and reserves"
+    - name: "Talkor"
+      definition: "The chair of the Council of the Tolvan and the fiscal court's chief officer, appointed by the Orzas for ten years"
+    - name: "Karvan"
+      definition: "A provincial officer of the Tolvan, who runs the fiscal court's work in his territory and prepares its revenue estimates"
+    - name: "Tevraks"
+      definition: "The First of the College: the chair of the Tevran, appointed by imperial edict for a renewable ten-year term"
+    - name: "Danvor Maldor"
+      definition: "The chief officer of the Danvar, elected by the Council of the Danvori for ten years, renewable once"
+    - name: "Danvel"
+      definition: "A senior moneylender elected by a chapterhouse's members for five years to run it, keep its strongroom and countersign notes drawn against it"
+    - name: "Sarnaks Maldor"
+      definition: "The chief priest of the Imperial Cult, an office the reigning Orzas holds in his own person"
+    - name: "Sodar Orzas"
+      definition: "An imperial companion: one of four to eight members of the war council, holding a nominal command title"
+    - name: "Kamdor"
+      definition: "A theater commander, a noble general chosen for his capacity to fight a war"
+    - name: "Bandren"
+      definition: "The commander of a field army raised for a campaign, a noble general"
+    - {name: "Vandraks", definition: "The commander of a legion, a noble officer"}
+    - {name: "Lusar Maldor", definition: "The senior tribune and second in command of a legion"}
+    - name: "Lusar"
+      definition: "A tribune on a second commission, trusted to command in the field"
+    - name: "Lusel"
+      definition: "A junior tribune holding a purchased commission, one of five to a legion"
+    - name: "Kadel"
+      definition: "A noble cadet of fifteen to seventeen, the lowest rank of the noble track, serving as aide to a Vandraks or Lusar Maldor"
+    - name: "Vallar"
+      definition: "The camp prefect and third in command of a legion, the one rank reached from both the noble and the commoner track, usually a promoted Hundar Maldor"
+    - name: "Hundar Maldor"
+      definition: "The senior centurion of a legion, the summit of the commoner track"
+    - {name: "Hundar Kerval", definition: "The senior centurion of a cohort"}
+    - {name: "Hundar", definition: "A centurion: the commoner who commands a century"}
+    - name: "Vandor"
+      definition: "A legionary, the full enlisted soldier, promoted after a first year of training on his centurion's recommendation"
+    - {name: "Yunar", definition: "A recruit of the legion in his first year of training"}
   appearanceProfile:
     frame: {light: 3, medium: 6, heavy: 2}
     eye_color: {brown: 4, green: 3, hazel: 3, dark_brown: 2, blue: 1, grey: 1, amber: 1}
@@ -68,6 +162,7 @@ data:
     brow: {heavy: 3, straight: 3, arched: 2, bushy: 2}
     mouth: {thin: 4, full: 3, wide: 1, small: 1}
     height: {female: {min: 5' 3", max: 6' 0"}, male: {min: 5' 5", max: 6' 4"}}
+  english: {demonym: "Vylarian", reading: "vy-LAIR-ee-un", land: "Vylaria"}
 
 # terran_analog: "The Roman empire (Italy, Croatia, Bosnia, Serbia, Hungary and Austria): a Senate, senatorial and equestrian orders, citizens, slaves, patron and client, codified appealable law, aqueducts and forums. Carries over: precedence-worked manners, patronage, legal remedy as the civilized reflex. Departs: the Thordimalon operates as a licensed arm of the administration, the Aureldian pantheon is the imperial cult, and Vilérian Steel is a guild-guarded alloy."
 ---

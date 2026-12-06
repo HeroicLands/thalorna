@@ -34,14 +34,30 @@ data:
         description: >-
           A craftsman enrolled in a chartered guild, which gives him the political voice that workers in the other League city-states lack.
     offices:
-      "First of the Council": "Held by a Freeman or a Guildsman of Órashion who sits as a Councilor, elected by the council for a fixed term. Presiding officer of the council, holding the city-state's seal."
-      Councilor: "Held by a Guildsman who is a Guild Master, or by a Freeman of Órashion who heads a merchant house and is elected by the house heads. Member of the council that the guild masters and the merchant-princes share."
-      "Guild Master": "Held by a Guildsman, elected by the masters of his trade. Head of a chartered trade, who controls the quality and quantity of what it makes, answers for his members' conduct and sits at the council table with the same authority as a merchant-prince."
-      House Head: "Held by a Freeman of Órashion. Masters a merchant house and its name, and helps elect the merchant-princes who sit on the council."
-      House Factor: "Held by a Freeman of Órashion. Runs a great house's warehouses, wagons and trade."
-      "Warden of the Weights": "Held by a Freeman of Órashion, elected. Keeps the city-state's standard and inspects measures, coin and quality in the markets and the forge yards."
-      "Master of the Mint": "Held by a Freeman of Órashion. Keeps the coin Órashion strikes in its own name and the standard it is struck to."
-      "Captain of the Watch": "Held by a Freeman of Órashion. Commands the city-state's guard and the militia the guilds are bound to raise."
+      "First of the Council":
+        description: "Held by a Freeman or a Guildsman of Órashion who sits as a Councilor, elected by the council for a fixed term. Presiding officer of the council, holding the city-state's seal."
+        heldBy: 3
+      Councilor:
+        description: "Held by a Guildsman who is a Guild Master, or by a Freeman of Órashion who heads a merchant house and is elected by the house heads. Member of the council that the guild masters and the merchant-princes share."
+        heldBy: 3
+      "Guild Master":
+        description: "Held by a Guildsman, elected by the masters of his trade. Head of a chartered trade, who controls the quality and quantity of what it makes, answers for his members' conduct and sits at the council table with the same authority as a merchant-prince."
+        heldBy: 4
+      House Head:
+        description: "Held by a Freeman of Órashion. Masters a merchant house and its name, and helps elect the merchant-princes who sit on the council."
+        heldBy: 3
+      House Factor:
+        description: "Held by a Freeman of Órashion. Runs a great house's warehouses, wagons and trade."
+        heldBy: 3
+      "Warden of the Weights":
+        description: "Held by a Freeman of Órashion, elected. Keeps the city-state's standard and inspects measures, coin and quality in the markets and the forge yards."
+        heldBy: 3
+      "Master of the Mint":
+        description: "Held by a Freeman of Órashion. Keeps the coin Órashion strikes in its own name and the standard it is struck to."
+        heldBy: 3
+      "Captain of the Watch":
+        description: "Held by a Freeman of Órashion. Commands the city-state's guard and the militia the guilds are bound to raise."
+        heldBy: 3
   seat: orashion2
   population: {actual: 210000}
   territorial_population: {actual: 210000}

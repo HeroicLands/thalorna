@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Geron is a 43-year-old man who stands 5'7" tall with a light build. He has dark brown skin, gray hair, and hazel eyes.
+Geron is a 42-year-old man who stands 5'7" tall with a light build. He has dark brown skin, gray hair, and hazel eyes.
 
 # Dossier {#dossier}
 

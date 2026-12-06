@@ -29,14 +29,22 @@ data:
         description: >-
           A free townsman who holds a share in a boat, a berth or a stall, and may trade on the quay and plead before the council.
     offices:
-      Reeve of the Harbor: >-
-        Held by a Quay-Freeman sitting as Quay-Councilor, chosen by the council. Presides over its sittings, gives the berths, and speaks for the town to the sheriff and to the Admiral's lieutenant.
-      Quay-Councilor: >-
-        Held by a Quay-Freeman, chosen by the boat-masters of the inner quay for the year; votes on the harbor's business.
-      Fish-Reeve: >-
-        Held by a Quay-Freeman sitting as Quay-Councilor, named by the council. Weighs the catch on the quay, keeps the tally, and sets the price of salt-fish that the north follows.
-      Keeper of the Boom: >-
-        Held by a Quay-Freeman sitting as Quay-Councilor, named by the council. Closes the boom across the harbor mouth at the first fire of a raid and opens it on the all-clear from the Lamp Tower.
+      Reeve of the Harbor:
+        description: >-
+          Held by a Quay-Freeman sitting as Quay-Councilor, chosen by the council. Presides over its sittings, gives the berths, and speaks for the town to the sheriff and to the Admiral's lieutenant.
+        heldBy: 2
+      Quay-Councilor:
+        description: >-
+          Held by a Quay-Freeman, chosen by the boat-masters of the inner quay for the year; votes on the harbor's business.
+        heldBy: 2
+      Fish-Reeve:
+        description: >-
+          Held by a Quay-Freeman sitting as Quay-Councilor, named by the council. Weighs the catch on the quay, keeps the tally, and sets the price of salt-fish that the north follows.
+        heldBy: 2
+      Keeper of the Boom:
+        description: >-
+          Held by a Quay-Freeman sitting as Quay-Councilor, named by the council. Closes the boom across the harbor mouth at the first fire of a raid and opens it on the all-clear from the Lamp Tower.
+        heldBy: 2
   seat: sarmelis
   population: {actual: 5600}
   territorial_population: {actual: 5600}

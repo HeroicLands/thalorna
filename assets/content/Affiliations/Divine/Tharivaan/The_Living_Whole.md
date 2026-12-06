@@ -42,14 +42,22 @@ data:
         description: >-
           "Clear-seer of the keepers"—the rarest rank, perhaps a dozen at any time. Coordinates custodial practice across the whole island, convenes the councils that decide when an ancient procedure must be adjusted against structural failure, and carries in strict confidence how deep the crisis of the failing structures has become.
     offices:
-      Convener of the Councils: >-
-        A silkan calling the council that decides whether an inherited procedure may be adjusted in the face of a failing structure. Held by a silkan.
-      Bearer of the Crisis: >-
-        Holds, in strict confidence, the true extent of the structural failure. The knowledge does not descend below the silkan. Held by a silkan.
-      Warden of a Sanctuary: >-
-        Holds one of the two dozen interior sanctuaries—at once seminary, archive, workshop and working site. Veshvaan in the Bowl is oldest and holds the most extensive archives; Thal-ari on the western slopes forms custodians for coastal and oceanic structures; Mirthaan in the eastern river valleys trains custodians of the agricultural installations. No foreigner has ever been permitted to visit any of them. Held by a kaan-thari or a silkan.
-      Teacher of the kaan-sili: >-
-        The kaan-vaar's standing charge: the formation of the next generation, which is how an oral custodial tradition survives at all. Held by a kaan-vaar.
+      Convener of the Councils:
+        description: >-
+          A silkan calling the council that decides whether an inherited procedure may be adjusted in the face of a failing structure. Held by a silkan.
+        heldBy: 5
+      Bearer of the Crisis:
+        description: >-
+          Holds, in strict confidence, the true extent of the structural failure. The knowledge does not descend below the silkan. Held by a silkan.
+        heldBy: 5
+      Warden of a Sanctuary:
+        description: >-
+          Holds one of the two dozen interior sanctuaries—at once seminary, archive, workshop and working site. Veshvaan in the Bowl is oldest and holds the most extensive archives; Thal-ari on the western slopes forms custodians for coastal and oceanic structures; Mirthaan in the eastern river valleys trains custodians of the agricultural installations. No foreigner has ever been permitted to visit any of them. Held by a kaan-thari or a silkan.
+        heldBy: 4
+      Teacher of the kaan-sili:
+        description: >-
+          The kaan-vaar's standing charge: the formation of the next generation, which is how an oral custodial tradition survives at all. Held by a kaan-vaar.
+        heldBy: 3
   seat: null
   population: {actual: null}
   economy: []

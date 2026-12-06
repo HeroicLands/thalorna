@@ -37,7 +37,7 @@ Viravar Sentakin is a tall, heavy man of forty-seven with a straight back, black
 
 ## Background
 
-Viravar leads the Sentija households on the hill at [[place-virastal|Virastal]] and answers the sabhra's call for the host. He is forty-seven, tall and heavy, with a straight back, black hair knotted and gray at the edges, and the stiff manner of a man who has stood at many musters. He is head of the senior lineage and holds the village roll, calls the muster, keeps the order of march and speaks for the village at the ford when the sabhra sits. He speaks seldom and plainly, and he has never let a muster go out short. He has taught half the village's youths to shoot and sent the best of them down to the academies.
+Viravar leads the Sentija households on the hill at [[place-virastal|Virastal]] and answers the sabhra's call for the host. He is forty-six, tall and heavy, with a straight back, black hair knotted and gray at the edges, and the stiff manner of a man who has stood at many musters. He is head of the senior lineage and holds the village roll, calls the muster, keeps the order of march and speaks for the village at the ford when the sabhra sits. He speaks seldom and plainly, and he has never let a muster go out short. He has taught half the village's youths to shoot and sent the best of them down to the academies.
 
 The sabhra has called a muster for a campaign that the other villages say is a patron kingdom's war and not the janpoda's. Viravar will send the men, because the roll demands it, and has told the sabhra he will not send the boys under sixteen.
 

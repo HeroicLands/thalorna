@@ -412,7 +412,7 @@ Tulavik holds the office of **Reckoner of the Weighing** in [[affiliation-ganoka
 
 ### The Present
 
-He is fifty-one, wears the college's gray and attends the gold-weighing with a case of brass weights. The gold is read aloud at the rail every new moon, and last moon's gold reads lighter than the panning families' own count when checked against the assay constants. He signs the assay, so the lightness is a charge on him.
+He is fifty, wears the college's gray and attends the gold-weighing with a case of brass weights. The gold is read aloud at the rail every new moon, and last moon's gold reads lighter than the panning families' own count when checked against the assay constants. He signs the assay, so the lightness is a charge on him.
 
 ## Psyche
 

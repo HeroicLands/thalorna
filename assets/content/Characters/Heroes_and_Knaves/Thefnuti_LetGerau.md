@@ -478,7 +478,7 @@ From earliest childhood, Thefnuti was trained in the family traditions. Unlike s
 
 However, beginning in his forties, Thefnuti became increasingly troubled by what he perceived as the cheapening of the craft. Simpler toys turned out in bulk began undercutting the market, and younger toymakers enthusiastically adopted new materials and methods that Thefnuti viewed as compromising quality. Rather than adapt, he doubled down on his traditional techniques and began work on increasingly elaborate creations that became less toys and more works of engineering art. This shift in focus—away from practical toys children could play with and toward elaborate mechanical sculptures meant for display—has simultaneously enhanced his prestige among collectors and left him increasingly isolated from the rest of the toymaking trade.
 
-Now at fifty-one, Thefnuti maintains a prestigious workshop in [[place-anlaghzetun|Anlagh-Zetun]], where he continues to produce extraordinary works. However, the constant pressure from younger craftsmen and the changing market has made him bitter and defensive about his methods.
+Now at fifty, Thefnuti maintains a prestigious workshop in [[place-anlaghzetun|Anlagh-Zetun]], where he continues to produce extraordinary works. However, the constant pressure from younger craftsmen and the changing market has made him bitter and defensive about his methods.
 
 ## Psyche
 

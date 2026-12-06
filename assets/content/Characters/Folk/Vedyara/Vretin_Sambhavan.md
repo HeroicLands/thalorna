@@ -446,7 +446,7 @@ Vretin is a heavily built man of 39, 5' 9", with tanned skin, dark brown hair an
 
 ## Background
 
-Vretin is a Vreta-Holder, a pilgrim under a named Ordeal of the Varnuka Pantheon, and walks the pilgrim road barefoot in a patched gray robe with a staff and nothing else. He is thirty-nine, heavily built and tanned. The Ordeal for the god's favor is a vow with terms, and he has kept its terms through two hard winters. He is bound to complete it on the day appointed.
+Vretin is a Vreta-Holder, a pilgrim under a named Ordeal of the Varnuka Pantheon, and walks the pilgrim road barefoot in a patched gray robe with a staff and nothing else. He is thirty-eight, heavily built and tanned. The Ordeal for the god's favor is a vow with terms, and he has kept its terms through two hard winters. He is bound to complete it on the day appointed.
 
 He has reached [[place-naughat|Naughat]] on the last stages of the road, and the rains close the bar for four months. The pilgrim does not turn aside, and the road has ceased to be a road he chose.
 

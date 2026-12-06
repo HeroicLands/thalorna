@@ -398,7 +398,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Ghéranira Rafiros is a 33-year-old woman who stands 5'11" tall and is slender. She has a square face with defined cheekbones, a broad forehead, and an angular jaw that leads to a square chin. Her wide-set hazel eyes sit beneath prominent brows and give her an open gaze. She has a straight nose and expressive lips. She has olive skin with a ruddy complexion. Her dark brown hair is adorned with simple pins.
+Ghéranira Rafiros is a 32-year-old woman who stands 5'11" tall and is slender. She has a square face with defined cheekbones, a broad forehead, and an angular jaw that leads to a square chin. Her wide-set hazel eyes sit beneath prominent brows and give her an open gaze. She has a straight nose and expressive lips. She has olive skin with a ruddy complexion. Her dark brown hair is adorned with simple pins.
 
 # Dossier {#dossier}
 

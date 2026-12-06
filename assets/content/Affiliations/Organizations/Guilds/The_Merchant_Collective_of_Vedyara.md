@@ -74,7 +74,7 @@ The Collective stands outside [[affiliation-tevran|the Tevran Maldor]]. The Tevr
 
 There are three ways in, and each carries different rights.
 
-- **Kulena houses.** The great mercantile houses (_kulena_) belong by inheritance. A kulena's vote in the Collective's assemblies carries weight in proportion to his house's contribution to the common fund.
+- **Kulena houses.** The great mercantile houses (kulena) belong by inheritance. A kulena's vote in the Collective's assemblies carries weight in proportion to his house's contribution to the common fund.
 - **Pratisthas.** A new entrant comes in by sponsorship and probation, and votes only on matters concerning his probationary terms. This is where you start.
 - **Karmakaras.** The artisan suppliers belong by craft-shreni affiliation and take part through their shrena's elected representative.
 

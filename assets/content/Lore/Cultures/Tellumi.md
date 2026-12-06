@@ -24,6 +24,9 @@ data:
     - name: "Shekhulukhem"
       definition: "The body of the priesthood, which keeps the faith, the calendar, the law and the records"
     - {name: "sirveshpedin", definition: "A cursed field: a thin blood-field"}
+    - {name: "tselvun"}
+    - name: "varmesh hagmen"
+      definition: 'The Maze-Keeper, "the keeper of the branchings": a bull-headed dreadspawn hunter of the cut passages under the Grazian Mountains'
   appearanceProfile:
     frame: {light: 3, medium: 5, heavy: 1}
     eye_color: {brown: 3, amber: 3, green: 2, dark_brown: 2}
@@ -126,6 +129,7 @@ data:
       unresolved:
         - how much of the seven-city confederation's fall was decline and how much was Atarzád skill
         - why the Kingdom of Amradad did not intervene
+  english: {demonym: "Tellumi", reading: "teh-LOO-mee", plural: "Tellumi", land: "Tellumel"}
 
 # terran_analog: "The Canaanites of the post-Conquest period, and the Persianate oasis belt of Central Asia (Uzbek and Tajik analog): an old, literate, urban oasis people with princely houses, a learned priesthood and a devotion to an oasis-mother. Carries over: urban polytheist civilization dispossessed of its cities by a newcomer fire-cult, hereditary princes in exile, a subject diaspora, polytheist Ashaian observance with particular devotion to the oasis-mother and order-keeper, and an enduring blood-feud with the newcomer fire-cult that took the choicest land. Departs: the exile houses keep legal and genealogical records for recovering their cities."
 ---

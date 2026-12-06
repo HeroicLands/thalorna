@@ -43,28 +43,48 @@ data:
         description: >-
           Head of one of the seven houses, a relvan, ruling an oasis or keeping a court in exile; or, for a house in exile, the man or woman who would rule if the house were restored.
     offices:
-      First of the Seven: >-
-        Held by a Prince of a House, by long custom the prince of the House of Shirvan. Speaks first at every session of the Council of the Princes, and commands nothing by it.
+      First of the Seven:
+        description: >-
+          Held by a Prince of a House, by long custom the prince of the House of Shirvan. Speaks first at every session of the Council of the Princes, and commands nothing by it.
+        heldBy: 6
       Convenor of the Council: >-
         Held from outside the ladder by the High Shekhul of Ahurdaen at the Great Fire-Temple of Amradad. Calls the Council of the Princes, keeps its peace, and rules on nothing.
-      Heir-in-Exile: >-
-        Held by a Prince of a House whose city the Atarzád hold. Keeps the court, the genealogy and the claim, and sits at the Council as a ruling prince does.
-      Warden of the Oasis: >-
-        Held by a Retainer of a ruling house. Keeps a free oasis's water, walls and gates.
-      Captain of the Household Guard: >-
-        Held by a Retainer of a ruling house. Commands its guard: about a hundred men at Mernagord, fifty at Ushtra-ber and a token force at Vahurdash.
-      Steward of the Exile Court: >-
-        Held by a Retainer of a house in exile. Runs the court's affairs in Amradad: its revenues, its clients and its claims.
-      Caravan-Master: >-
-        Held by a Retainer. Carries a house's trade upon the routes, and is the practical source of its money.
-      Envoy to the Kingdom: >-
-        Held by a Kinsman of a House or a Retainer. Represents a house at the court of Amradad, where the Council meets on the Kingdom's courtesy.
-      Keeper of the Tablets: >-
-        Held by a Delkoshekh. Keeps the baked-clay record of a court, on which the house's claim to its city and its ruins rests; at Ushtra-ber reads every petition aloud before the prince hears it.
-      Keeper of the Feud: >-
-        Held by a Delkoshekh. Records blood owed and blood paid between houses and against the Atarzád.
-      Agent in the Lost Cities: >-
-        Held by one Of the Tablets. Lives in a held city as a merchant, a clerk or a water-master, and tells the exile houses how matters stand there.
+      Heir-in-Exile:
+        description: >-
+          Held by a Prince of a House whose city the Atarzád hold. Keeps the court, the genealogy and the claim, and sits at the Council as a ruling prince does.
+        heldBy: 6
+      Warden of the Oasis:
+        description: >-
+          Held by a Retainer of a ruling house. Keeps a free oasis's water, walls and gates.
+        heldBy: 3
+      Captain of the Household Guard:
+        description: >-
+          Held by a Retainer of a ruling house. Commands its guard: about a hundred men at Mernagord, fifty at Ushtra-ber and a token force at Vahurdash.
+        heldBy: 3
+      Steward of the Exile Court:
+        description: >-
+          Held by a Retainer of a house in exile. Runs the court's affairs in Amradad: its revenues, its clients and its claims.
+        heldBy: 3
+      Caravan-Master:
+        description: >-
+          Held by a Retainer. Carries a house's trade upon the routes, and is the practical source of its money.
+        heldBy: 3
+      Envoy to the Kingdom:
+        description: >-
+          Held by a Kinsman of a House or a Retainer. Represents a house at the court of Amradad, where the Council meets on the Kingdom's courtesy.
+        heldBy: 2
+      Keeper of the Tablets:
+        description: >-
+          Held by a Delkoshekh. Keeps the baked-clay record of a court, on which the house's claim to its city and its ruins rests; at Ushtra-ber reads every petition aloud before the prince hears it.
+        heldBy: 4
+      Keeper of the Feud:
+        description: >-
+          Held by a Delkoshekh. Records blood owed and blood paid between houses and against the Atarzád.
+        heldBy: 4
+      Agent in the Lost Cities:
+        description: >-
+          Held by one Of the Tablets. Lives in a held city as a merchant, a clerk or a water-master, and tells the exile houses how matters stand there.
+        heldBy: 1
   seat: null
   range: [swoasisbelt]
   population: {actual: 800000}

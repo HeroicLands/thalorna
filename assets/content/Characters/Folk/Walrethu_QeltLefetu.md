@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Walrethu Qelt'Lefetu is a 40-year-old man who stands 5'6" tall with a light build. He has dark brown skin, dark brown hair, and amber eyes.
+Walrethu Qelt'Lefetu is a 39-year-old man who stands 5'6" tall with a light build. He has dark brown skin, dark brown hair, and amber eyes.
 
 # Dossier {#dossier}
 

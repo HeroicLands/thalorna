@@ -51,16 +51,26 @@ data:
         description: >-
           The king, crowned in the chapel at Kingshollow once the barons have accepted him, from whom the realm's justice and its offices run. Crowned at Kingshollow once the barons have buried his predecessor and accepted him. Keeps the high justice and the royal forest, makes war and peace, appoints and dismisses the officers below, and calls the council of barons; a muster, a levy or a campaign needs the council's consent.
     offices:
-      Elder of the Council: >-
-        Held by a Baron, chosen by the council of barons. Speaks for the barons to the king, calls the council when it must sit without the crown, keeps the barons' record of the crowning, and presides over the council while the throne is empty.
-      Steward: >-
-        Held by a member of the Gentry or above, appointed by the King. Keeps the royal household at Dunmere and at Kingshollow, its servants, stores and purse, and the exchequer through which the crown's dues pass; answers in the king's place at Kingshollow when he is absent.
-      First Seer: >-
-        Held by a Freeman or above, appointed by the King from among the court seers. Reads the mists of Lake Eilìssa for the crown and the council before a campaign, a marriage or a crowning, and is the seer the court hears first.
-      Warden of the Wiindmarch: >-
-        Held by a Knight or above, appointed by the King. Holds Kaerwiind and the garrisons, beacons and levies of the Wiindmarch against the Stormveld passes and the forest, and receives each baron's levy for its season on the march.
-      Forester: >-
-        Held by a member of the Gentry or above, appointed by the King. Keeps the royal forest above Kingshollow under forest law, holds its forest court, and marks the tree the king gives the tenants each midwinter.
+      Elder of the Council:
+        description: >-
+          Held by a Baron, chosen by the council of barons. Speaks for the barons to the king, calls the council when it must sit without the crown, keeps the barons' record of the crowning, and presides over the council while the throne is empty.
+        heldBy: 6
+      Steward:
+        description: >-
+          Held by a member of the Gentry or above, appointed by the King. Keeps the royal household at Dunmere and at Kingshollow, its servants, stores and purse, and the exchequer through which the crown's dues pass; answers in the king's place at Kingshollow when he is absent.
+        heldBy: 3
+      First Seer:
+        description: >-
+          Held by a Freeman or above, appointed by the King from among the court seers. Reads the mists of Lake Eilìssa for the crown and the council before a campaign, a marriage or a crowning, and is the seer the court hears first.
+        heldBy: 2
+      Warden of the Wiindmarch:
+        description: >-
+          Held by a Knight or above, appointed by the King. Holds Kaerwiind and the garrisons, beacons and levies of the Wiindmarch against the Stormveld passes and the forest, and receives each baron's levy for its season on the march.
+        heldBy: 4
+      Forester:
+        description: >-
+          Held by a member of the Gentry or above, appointed by the King. Keeps the royal forest above Kingshollow under forest law, holds its forest court, and marks the tree the king gives the tenants each midwinter.
+        heldBy: 3
   seat: dunmere
   population: {actual: 200000}
   territorial_population: {actual: 200000}

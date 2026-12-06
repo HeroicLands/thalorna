@@ -68,6 +68,7 @@ data:
   parents: []
   relations: {}
   packFolder: centralrainforests
+  english: {demonym: "Gbelela", reading: "buh-LEH-luh", plural: "Gbelela"}
 sohl: {system: {commonSkills: [ekpelulng]}}
 ---
 

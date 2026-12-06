@@ -439,7 +439,7 @@ A Washer's Eye
 ### Weaknesses
 
 Age
-: He is seventy-five, and the question he means to settle may outlast him.
+: He is seventy-four, and the question he means to settle may outlast him.
 
 The Nephew's Friends
 : Rajabar has allies among the panning-families who resent the Padmadiksha's standing and resented his daughter's education first.

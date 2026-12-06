@@ -427,7 +427,7 @@ Stavirak holds the office of **Stovira** in [[affiliation-adanshreni|the Adanshr
 
 ### The Present
 
-He is seventy and wears the plain gray of an elder, and sits at the head of the Sabhra's table at every sitting at [[place-chendrapur2|the Moon City]]. The Chinnasutra is the matter that occupies every charter at once, and the Sabhra wants the cells removed and pays outsiders to remove them, because it cannot be seen anywhere near them.
+He is sixty-nine and wears the plain gray of an elder, and sits at the head of the Sabhra's table at every sitting at [[place-chendrapur2|the Moon City]]. The Chinnasutra is the matter that occupies every charter at once, and the Sabhra wants the cells removed and pays outsiders to remove them, because it cannot be seen anywhere near them.
 
 ## Psyche
 

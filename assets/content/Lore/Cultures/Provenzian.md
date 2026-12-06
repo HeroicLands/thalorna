@@ -27,6 +27,7 @@ data:
     brow: {arched: 4, straight: 3, bushy: 2, thin: 1}
     mouth: {full: 4, thin: 2, wide: 1, small: 2}
     height: {female: {min: 5' 4", max: 6' 0"}, male: {min: 5' 6", max: 6' 4"}}
+  english: {demonym: "Provenzian", reading: "proh-VEN-zee-un", land: "Provenzia"}
 
 # terran_analog: "Southwestern France, the Atlantic coast of Spain and Portugal (vineyards, river-mouth ports, illuminated-manuscript scriptoria and glass work), with cities of marble and aqueduct inherited from the Roman-analog empire. Carries over: city-first loyalty, self-governing chartered cities (noble, citizen or guild councils), dress and table as the public record of a family's standing. Departs: regional feeling arises only against a Vilérian or a Nordman."
 ---
@@ -93,7 +94,7 @@ Ordan earns his standing by weighing truly, and Arnela by making a school that w
 
 ## What the Kingdom Keeps
 
-A Provénzian can point to a handful of things that belong to a city or to all of them. The [[lore-chrtrrghts|Charter of Rights]] won in [[lore-charterwar|the War of the Charter]] limits the monarch, and a **city charter** (_daktela_), a grant written and sealed, gives each city its chartered rights and its self-governance on local matters. **The notary's seal** (_tizaro_) makes a contract an act. **The marble** that the empire left, the aqueducts and amphitheaters and columns, is a civic inheritance every city keeps in repair or lets be called resting. **The songs** of the _sílador_ tradition are the culture's canon, passed on by singers and recited by patrons' poets, and a song is what memory keeps. **The libraries and archives** of the academies of Aurelane, the scriptorium of the Academy of Medicine and Manuscripts first among them, hold the learning that makes the kingdom famous. The **reva**, the channels that carry river water along the valley terraces, are the working infrastructure of the countryside.
+A Provénzian can point to a handful of things that belong to a city or to all of them. The [[lore-chrtrrghts|Charter of Rights]] won in [[lore-charterwar|the War of the Charter]] limits the monarch, and a **city charter** (_daktela_), a grant written and sealed, gives each city its chartered rights and its self-governance on local matters. **The notary's seal** (_tizaro_) makes a contract an act. **The marble** that the empire left, the aqueducts and amphitheaters and columns, is a civic inheritance every city keeps in repair or lets be called resting. **The songs** of the sílador tradition are the culture's canon, passed on by singers and recited by patrons' poets, and a song is what memory keeps. **The libraries and archives** of the academies of Aurelane, the scriptorium of the Academy of Medicine and Manuscripts first among them, hold the learning that makes the kingdom famous. The **reva**, the channels that carry river water along the valley terraces, are the working infrastructure of the countryside.
 
 The nearest thing to a shared register is a list nobody keeps. The blood-fields of the kingdom have no register, and Provénzians name the ground and not the battle, so that what survives in common speech is where it happened and what the place is like now.
 

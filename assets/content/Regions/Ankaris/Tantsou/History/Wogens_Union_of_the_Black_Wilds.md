@@ -47,6 +47,9 @@ A run of hard winters and failing grazing drove the tribes south in any case, an
 [[place-blackwilds|The Black Wilds]]
 : the steppe the tribes hold
 
+[[lore-henhatoutsouclt|The Tribes of the Black Wilds]]
+: the Hwenhatoutsou, the people Wogen bound
+
 [[affiliation-hwenhatoucnf|Hwenhatou Confederation]]
 : the union of the tribes under Wogen
 

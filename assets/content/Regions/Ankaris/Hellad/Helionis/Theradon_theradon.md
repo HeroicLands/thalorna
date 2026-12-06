@@ -29,10 +29,18 @@ data:
         title: Citizen
         description: "Of the citizen body by descent, voting in the assembly and serving in the militia; the assembly's weight lies with the wealthiest and most educated of them. A citizen is not yet a member of the council."
     offices:
-      Arsir: "Held by a Citizen, for a year, drawn from the wealthiest and most educated citizens who run Theradon. Presiding magistrate, who gives the year his name and hands it back."
-      Strátimor: "Held by a Citizen, elected without limit of terms. Commander of the forces of Theradon by land and sea, the one officer the citizens elect rather than allot."
-      Councilor: "Held by a Citizen, chosen by lot for one year and never twice. Member of the council that prepares business for an assembly of the wealthiest and most educated citizens."
-      Magistrate: "Held by a Citizen, elected or allotted for a year. Officer of the city-state's markets, walls, treasury or courts, who treats government as a branch of philosophy and is audited at the end of the year."
+      Arsir:
+        description: "Held by a Citizen, for a year, drawn from the wealthiest and most educated citizens who run Theradon. Presiding magistrate, who gives the year his name and hands it back."
+        heldBy: 4
+      Strátimor:
+        description: "Held by a Citizen, elected without limit of terms. Commander of the forces of Theradon by land and sea, the one officer the citizens elect rather than allot."
+        heldBy: 4
+      Councilor:
+        description: "Held by a Citizen, chosen by lot for one year and never twice. Member of the council that prepares business for an assembly of the wealthiest and most educated citizens."
+        heldBy: 4
+      Magistrate:
+        description: "Held by a Citizen, elected or allotted for a year. Officer of the city-state's markets, walls, treasury or courts, who treats government as a branch of philosophy and is audited at the end of the year."
+        heldBy: 4
   seat: theradon2
   population: {actual: 190000}
   territorial_population: {actual: 190000}

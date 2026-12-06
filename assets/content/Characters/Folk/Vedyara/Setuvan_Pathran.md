@@ -37,7 +37,7 @@ Setuvan Pathran is a rangy, taciturn man of thirty-nine with a long jaw, black h
 
 ## Background
 
-Setuvan reads the causeway as another man reads a face. He is thirty-nine, rangy and taciturn, with a long jaw and a boatman's squint, and he carries a measuring-rod marked in notches and consults it often. He keeps the flood-post at [[place-setugram|Setugram]], knows how high the water stood in every year of his life and has marked each on a post by the road. He decides whether the causeway is open, and his word is the only one carters take. He is polite to travelers and terse with carters, and he does not take bribes to open a closed road.
+Setuvan reads the causeway as another man reads a face. He is thirty-eight, rangy and taciturn, with a long jaw and a boatman's squint, and he carries a measuring-rod marked in notches and consults it often. He keeps the flood-post at [[place-setugram|Setugram]], knows how high the water stood in every year of his life and has marked each on a post by the road. He decides whether the causeway is open, and his word is the only one carters take. He is polite to travelers and terse with carters, and he does not take bribes to open a closed road.
 
 The water-mark this year is higher than any on the post, and the causeway's lowest course has shifted. He has closed the road to loaded carts and the carters of [[place-rajepur|Rajepur]] are losing trade. The sabhra has asked him to open it, and he has asked the sabhra to send a mason.
 

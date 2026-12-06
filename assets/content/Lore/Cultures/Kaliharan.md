@@ -36,6 +36,28 @@ data:
     - name: "ithasul"
       definition: '"Precursor stone": the substance of the Ithari works, which takes no mark while the work lives'
       common: true
+    - {name: "kaan-sul"}
+    - name: "koavanu"
+      definition: 'The Deepwater Fish, "deep water": a pale, long-bodied bottom fish of twelve to fifteen feet, with barbels, a toothless sucking mouth and almost no eyes'
+    - name: "lirunei"
+      definition: 'The Reed Heron, "the one marked by the reed": a tall wading bird, pale gray with a rust stripe down the neck'
+    - name: "manulua"
+      definition: 'The Terrace Mole, "root dawn": a dog-sized burrower whose runs drain the terrace banks, tended by terrace households and left alone'
+    - name: "naokalo"
+      definition: 'The Ember-eyed Cat, "green ember": a heavy, dark-coated forest cat the size of a leopard that hunts by dropping from low branches'
+    - name: "olithuri"
+      definition: 'The Dusk Swift, "star wind": a sparrow-sized bird whose flock streams home to the village gardens at dusk; a household''s olithuri count is its daily count of that flock'
+    - name: "reikula"
+      definition: 'The Island Turtle, "the old one that goes round": a green-black sea turtle of seven to nine feet'
+    - {name: "sari-sul"}
+    - name: "sulkula"
+      definition: 'The Cloud Goat, "the one that goes round the stone": a white-coated goat of the cliffs of the Ring, which nobody hunts'
+    - name: "Vaarnei"
+      definition: '"Holders of record": the high masters of Vaarthari, before whom parties speak the terms of an agreement and who hold and attest to them, much as notaries do elsewhere'
+    - name: "vaarvanu"
+      definition: 'The Mangrove Behemoth, "the one that holds the water": the great monitor lizard of the mangrove edge, which lies still at the water''s edge for a day'
+    - name: "vaelvanu"
+      definition: 'The Reef Lantern, "gleam on the water": a drifting, bell-shaped sea animal that gives back a pale glow when disturbed'
   appearanceProfile:
     frame: {light: 3, medium: 5, heavy: 2}
     eye_color: {dark_brown: 5, brown: 3, amber: 2}
@@ -49,6 +71,7 @@ data:
     brow: {arched: 4, straight: 3, bushy: 1}
     mouth: {full: 4, wide: 2, thin: 2, small: 1}
     height: {female: {min: 5' 0", max: 5' 8"}, male: {min: 5' 5", max: 6' 1"}}
+  english: {demonym: "Kaliharan", reading: "kal-ih-HAR-un", land: "Kalihara"}
 
 # terran_analog: "Atlantis as Plato describes it in the Timaeus and Critias, not the modern legend."
 ---

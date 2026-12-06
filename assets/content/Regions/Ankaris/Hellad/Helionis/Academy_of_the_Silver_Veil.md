@@ -29,8 +29,10 @@ data:
         description: >-
           A graduate licensed at twenty as a companion, of higher standing than most of the nobility she serves. She is never called a courtesan in Kalidria, and she keeps in touch with the other graduates.
     offices:
-      Headmistress: >-
-        Held by a Hetairin. Leads the Academy and, with its teachers, hears each year's Lessons from the students at the year's end.
+      Headmistress:
+        description: >-
+          Held by a Hetairin. Leads the Academy and, with its teachers, hears each year's Lessons from the students at the year's end.
+        heldBy: 2
   seat: kalydria2
   population: {actual: null}
   economy: []

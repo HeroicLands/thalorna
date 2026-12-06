@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Aqenhofis is a 40-year-old woman who stands 5'11" tall with a heavy build. She has golden skin, black hair, and dark brown eyes.
+Aqenhofis is a 39-year-old woman who stands 5'11" tall with a heavy build. She has golden skin, black hair, and dark brown eyes.
 
 # Dossier {#dossier}
 

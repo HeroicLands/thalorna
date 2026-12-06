@@ -35,7 +35,7 @@ The empire places the Elder peoples by function. The placement is binding in law
 
 The empire recognizes the lands of the Senali and the Khazari, which lie along the north-western mountain line, facing the Khazrin and [[place-blackwilds|the Black Wilds]]. Within them the Elder peoples govern themselves, magic included, and the empire watches the enclaves closely for any sign of rebellion.
 
-The wall, the great wall on the empire's boundary, stands beyond the northern enclaves, which lie inside it and south of the Black Wilds. The Elder peoples were among those who first raised it, as they raised the enclaves. The wall is long and the Khazari are few. They are in charge of its key parts and maintain it at its strategic places, which are the gates on the major transit roads, the stretches near the capital and the north. Humans alone build and maintain the great majority of the wall. The Khazari who keep its gates and the north live in the strongholds of [[place-garnguraz|Garn-guráz]] and [[place-tanvdurakh|Tanv-durákh]] and serve on the wall by turns.
+The Palewall, the great wall on the empire's boundary, stands beyond the northern enclaves, which lie inside it and south of the Black Wilds. The Elder peoples were among those who first raised it, as they raised the enclaves. The wall is long and the Khazari are few: they keep and maintain its key parts—the gates on the major transit roads, the stretches near the capital and the north—and humans alone build and maintain the great majority of it. The Khazari who keep its gates and the north live in the strongholds of [[place-garnguraz|Garn-guráz]] and [[place-tanvdurakh|Tanv-durákh]] and serve on the wall by turns.
 
 **The Senalian forests** are old woods where few humans go. The Senali keep their traditions there and work their own magic, and to the human villages at the forest edge the woods are strange country. The empire leaves the forests to them on the understanding that they stay loyal, and the Senali send out rare herbs, medicinal plants and, now and then, an enchanted thing in return.
 
@@ -104,6 +104,9 @@ A few Senali and Khazari rise high in the empire as craftsmen, scholars or offic
 
 [[lore-flkkhazar|Khazari]]
 : the people of the cliff holds
+
+[[lore-khazariclt|Khazari]]
+: the culture of the holds, and what a Khazár owes
 
 [[place-tantsouwall|The Palewall]]
 : the great wall beyond the northern enclaves

@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Gathamose is a 35-year-old man who stands 5'11" tall with a medium build. He has dark brown skin, dark brown hair, and dark brown eyes.
+Gathamose is a 34-year-old man who stands 5'11" tall with a medium build. He has dark brown skin, dark brown hair, and dark brown eyes.
 
 # Dossier {#dossier}
 

@@ -22,6 +22,7 @@ data:
     brow: {straight: 3, heavy: 2, arched: 2, bushy: 1}
     mouth: {full: 5, wide: 3, small: 1}
     height: {female: {min: 5' 2", max: 5' 9"}, male: {min: 5' 6", max: 6' 1"}}
+  english: {demonym: "Gorge-folk", reading: "GORJ-fohk", plural: "Gorge-folk"}
 
 # terran_analog: "The Lower Congo peoples of the Livingstone Falls and the gorge country: river-portage and market communities in a forest whose rapids force every canoe ashore. Carries over: portage and toll work, trade-post markets, ridge gardens and fishing, and a standing between the interior and the coast. Departs: no kingdom, a leader who answers to his tribe, and a trade conducted through the forest's mediating intermediaries."
 ---

@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Amqelimun is a 48-year-old woman who stands 5'9" tall with a medium build. She has dark brown skin, gray hair, and hazel eyes.
+Amqelimun is a 47-year-old woman who stands 5'9" tall with a medium build. She has dark brown skin, gray hair, and hazel eyes.
 
 # Dossier {#dossier}
 

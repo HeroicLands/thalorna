@@ -51,6 +51,19 @@ data:
     - name: "Thaz'Lekhau"
       definition: "The high priest or high priestess of a god's temple"
       common: true
+    - name: "Gar-Auu"
+      definition: "The plural of Gar-Au: the divine sovereigns of Au'Khelathu taken together, the line the temple king-lists reckon from the Qet Telgu"
+    - {name: "khanigel"}
+    - name: "Legha'lutu"
+      definition: "The master of an estate, who holds a manor, its lands and its attached village and answers to the Halzi'a of the selat; the mistress is the Zabet'lutu"
+    - {name: "makhalar"}
+    - {name: "meglar"}
+    - {name: "shalqazet"}
+    - {name: "thazmakhalar"}
+    - name: "Zelgeru"
+      definition: "The great temple-estates of Au'Khelathu, each with its granaries, workshops and tenant villages, rivaling the Gar-Au's palace in power"
+    - name: "Zemelu"
+      definition: "A court office held by a Zabu: the companion of the Gar-Au; as a title it comes before its holder's name"
   appearanceProfile:
     frame: {scant: 1, light: 4, medium: 5, heavy: 2}
     eye_color: {brown: 5, dark_brown: 4, hazel: 2, amber: 1}
@@ -66,6 +79,7 @@ data:
     brow: {arched: 4, straight: 3, thin: 1, bushy: 1}
     mouth: {full: 4, wide: 2, thin: 1, small: 1}
     height: {female: {min: 5' 2", max: 5' 10"}, male: {min: 5' 6", max: 6' 3"}}
+  english: {demonym: "Khelathi", reading: "keh-LATH-ee", plural: "Khelathi", land: "Khelathu"}
 
 # terran_analog: "Egypt and Sudan (Nile valley civilization): a river-set year, a scribal and archival culture, titles that precede the personal name, weighing and burial customs for the dead. Appearance, dress and naming follow an Egyptian palette. Departs: twelve canonical gods with some forty local patron gods, magic taught as a learned profession by the Khelunu Lekhau, and ledgers of written and unwritten obligation at the center of ethics."
 ---

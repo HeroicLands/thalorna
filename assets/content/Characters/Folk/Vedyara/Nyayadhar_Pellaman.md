@@ -408,7 +408,7 @@ Nyayadhar holds the office of **Dandanayeka** in [[affiliation-bharyastan|the Ki
 
 ### The Present
 
-He is fifty-three and writes down every judgment. The horse of the kingdom are mustered in [[place-bharyastan2|Bharyastan]] twice a year and quartered there through the winter, so a quarrel between two Samontas over a stallion or a pasture reaches his verandah in the same season it starts.
+He is fifty-two and writes down every judgment. The horse of the kingdom are mustered in [[place-bharyastan2|Bharyastan]] twice a year and quartered there through the winter, so a quarrel between two Samontas over a stallion or a pasture reaches his verandah in the same season it starts.
 
 ## Psyche
 

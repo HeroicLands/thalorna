@@ -14,7 +14,7 @@ The custom has no book of its own. It is carried in the heads of the judges and 
 
 ## Who Rules by It
 
-Every prince keeps a judge, the _pravad_, who sits in the prince's hall and hears the disputes of his river by the custom. In [[place-zhtvsh|Zhitavesh]] the judge of the hall hears the town. In [[place-brlvsh|Brelavesh]] the judge of the quays hears boatmen and merchants. The frontier prince of [[place-brvvsh|Brevavesh]] has forts and no towns to speak of, so his judge rides circuit between the forts and sits in the fortress town for the cases that the wardens and the villages cannot settle.
+Every prince keeps a judge, the pravad, who sits in the prince's hall and hears the disputes of his river by the custom. In [[place-zhtvsh|Zhitavesh]] the judge of the hall hears the town. In [[place-brlvsh|Brelavesh]] the judge of the quays hears boatmen and merchants. The frontier prince of [[place-brvvsh|Brevavesh]] has forts and no towns to speak of, so his judge rides circuit between the forts and sits in the fortress town for the cases that the wardens and the villages cannot settle.
 
 A judge rules in the prince's name. A petitioner who brings a matter to the prince himself bows with a hand on the chest, names the prince by his river before anything else, and holds the bow until he is answered.
 
@@ -38,7 +38,7 @@ A rider sworn to a prince's hall eats at his table and rides at his stirrup, and
 
 ## Where It Does Not Reach
 
-The Hosts of the eastern margin keep their own law. A Host serves a prince for silver and grain, and it is bound to him by what was agreed and not by the custom of his river. Its riders answer to their _polvod_ and the Host's council under the Host's own law, and its _polvod_ can walk away from a prince who pays late or badly.
+The Hosts of the eastern margin keep their own law. A Host serves a prince for silver and grain, and it is bound to him by what was agreed and not by the custom of his river. Its riders answer to their polvod and the Host's council under the Host's own law, and its polvod can walk away from a prince who pays late or badly.
 
 The custom also stops at the edge of the settled land. Beyond the forts nobody keeps it, and a captive taken over the margin comes home by ransom where a family or a prince will pay. The peace of a ransom ford holds at the ford by the agreement of the people who use it, and the custom has no word for it.
 

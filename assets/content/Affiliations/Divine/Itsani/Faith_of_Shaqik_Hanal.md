@@ -43,26 +43,46 @@ data:
         description: >-
           "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles and holds the calculations that predict when an age will end.
     offices:
-      Ch'alish Ha'nal: >-
-        Keeper of Waters—head of the branch and chief healer of the city-state, consulted by the Ts'enmah on matters of sickness and water alike. Held by a Ch'alishbal.
-      Ch'alishbal Ts'ab: >-
-        Birth priestess—attends the significant births of the city, and is understood at the bedside to be the goddess's own hands. Held by a Ch'alishbal.
-      Ch'alishbal Pul'ik: >-
-        Healing priestess—treats the sick, and keeps the gardens of medicinal plants grown near the water sources. Held by a Ch'alishbal.
-      Warden of the Sacred Pools: >-
-        Guards the sinkholes against contamination, which is the branch's gravest sacrilege, and rules who may draw and who may bathe. Held by a Ch'alishbal.
-      Master of the Moon Water: >-
-        Conducts Ts'uqal Ne' at the first full moon of the rains, when every water source in the city is blessed. Held by a Ch'alishbal.
-      Speaker of the First Water: >-
-        Sets the water on a newborn's lips before any food, consecrating the child to the goddess. Held by a Ch'alishbal.
-      Keeper of the Physic Gardens: >-
-        Holds the medicinal plantings, their propagation and their preparation, and issues remedies to the healing priestesses. Held by a Ch'alishbal.
-      Keeper of the Healing Archives: >-
-        Maintains the accumulated record of treatments and outcomes that makes this branch the most advanced practitioners of medicine on the continent. Held by a Ch'alishbal.
-      Ch'alish: >-
-        "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
-      Presiding Ch'alish Tq'an: >-
-        The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
+      Ch'alish Ha'nal:
+        description: >-
+          Keeper of Waters—head of the branch and chief healer of the city-state, consulted by the Ts'enmah on matters of sickness and water alike. Held by a Ch'alishbal.
+        heldBy: 3
+      Ch'alishbal Ts'ab:
+        description: >-
+          Birth priestess—attends the significant births of the city, and is understood at the bedside to be the goddess's own hands. Held by a Ch'alishbal.
+        heldBy: 3
+      Ch'alishbal Pul'ik:
+        description: >-
+          Healing priestess—treats the sick, and keeps the gardens of medicinal plants grown near the water sources. Held by a Ch'alishbal.
+        heldBy: 3
+      Warden of the Sacred Pools:
+        description: >-
+          Guards the sinkholes against contamination, which is the branch's gravest sacrilege, and rules who may draw and who may bathe. Held by a Ch'alishbal.
+        heldBy: 3
+      Master of the Moon Water:
+        description: >-
+          Conducts Ts'uqal Ne' at the first full moon of the rains, when every water source in the city is blessed. Held by a Ch'alishbal.
+        heldBy: 3
+      Speaker of the First Water:
+        description: >-
+          Sets the water on a newborn's lips before any food, consecrating the child to the goddess. Held by a Ch'alishbal.
+        heldBy: 3
+      Keeper of the Physic Gardens:
+        description: >-
+          Holds the medicinal plantings, their propagation and their preparation, and issues remedies to the healing priestesses. Held by a Ch'alishbal.
+        heldBy: 3
+      Keeper of the Healing Archives:
+        description: >-
+          Maintains the accumulated record of treatments and outcomes that makes this branch the most advanced practitioners of medicine on the continent. Held by a Ch'alishbal.
+        heldBy: 3
+      Ch'alish:
+        description: >-
+          "Keeper"—head of one specialist branch within a temple complex, answerable to its Ch'alish Tq'an and contending with the other branches for resources, precedence and favor. Held by a Ch'alishbal.
+        heldBy: 3
+      Presiding Ch'alish Tq'an:
+        description: >-
+          The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
+        heldBy: 4
   seat: null
   population: {actual: null}
   economy: []

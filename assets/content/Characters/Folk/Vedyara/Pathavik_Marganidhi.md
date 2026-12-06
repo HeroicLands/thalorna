@@ -427,7 +427,7 @@ Pathavik chairs the Roads Committee of the [[affiliation-assmblycmpct|Assembly o
 
 ### The Present
 
-He is fifty-three, lives at [[place-chandrmukha|the Moon-Mouth]] and carries a road-book of the Compact's roads and wells. Two members dispute the tax on a stretch of road, and he is the one who must decide whose stretch it is.
+He is fifty-two, lives at [[place-chandrmukha|the Moon-Mouth]] and carries a road-book of the Compact's roads and wells. Two members dispute the tax on a stretch of road, and he is the one who must decide whose stretch it is.
 
 ## Psyche
 

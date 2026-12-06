@@ -37,14 +37,22 @@ data:
         description: >-
           Of the class whose standing approaches a hereditary specialty, who carries goods and word between the savannah and the forest.
     offices:
-      Paramount of the Sengala: >-
-        Heads the clan, speaks for it at the Great Lubemo, and answers for the clan's bargains with the rainforest tribes. Held by a Trader or a Regiment Member.
-      Drum-Master of Sengala: >-
-        Keeps the central relay station of the northern drum-network. The post has no public holder, and only the other drum-masters know who occupies it. Held by a Kinsman of the Leopard or above.
-      Griot of the Sengala: >-
-        Keeps the leopard genealogies, the clan's bargains and the memory-song of the Night Grass. Held by a Kinsman of the Leopard or above.
-      Head of a Trading House: >-
-        Holds a house's routes, its pacts with rainforest tribes and its debts, and sits with the elders. Held by a Trader.
+      Paramount of the Sengala:
+        description: >-
+          Heads the clan, speaks for it at the Great Lubemo, and answers for the clan's bargains with the rainforest tribes. Held by a Trader or a Regiment Member.
+        heldBy: 3
+      Drum-Master of Sengala:
+        description: >-
+          Keeps the central relay station of the northern drum-network. The post has no public holder, and only the other drum-masters know who occupies it. Held by a Kinsman of the Leopard or above.
+        heldBy: 2
+      Griot of the Sengala:
+        description: >-
+          Keeps the leopard genealogies, the clan's bargains and the memory-song of the Night Grass. Held by a Kinsman of the Leopard or above.
+        heldBy: 2
+      Head of a Trading House:
+        description: >-
+          Holds a house's routes, its pacts with rainforest tribes and its debts, and sits with the elders. Held by a Trader.
+        heldBy: 4
   seat: nkabewivlg
   population: {actual: 350000}
   economy: [lore-bartercnmy, lore-kinhalcrdt]

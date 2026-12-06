@@ -29,12 +29,18 @@ data:
         description: >-
           Keeper of a harbor's roll of the drowned, learned by heart from the teller before her over years of Nights of Lanterns and confirmed by the tellers of the neighboring harbors.
     offices:
-      Harbor Teller: >-
-        Held by a Teller. Keeps one harbor's roll, says each drowned name aloud at the door of the harbor's passage grave, and calls in a boat that has been out a year and a day.
-      Teller of Ezkoba: >-
-        Held by a Teller. The senior teller of the coast, who keeps the roll of everyone lost on the Black Cliffs and settles a name the tellers of two harbors dispute.
-      Grave-Keeper: >-
-        Held by one of the Shore Kin. Keeps a parish's passage grave, its door and its spider, and carries the drowned in when the sea gives them back.
+      Harbor Teller:
+        description: >-
+          Held by a Teller. Keeps one harbor's roll, says each drowned name aloud at the door of the harbor's passage grave, and calls in a boat that has been out a year and a day.
+        heldBy: 2
+      Teller of Ezkoba:
+        description: >-
+          Held by a Teller. The senior teller of the coast, who keeps the roll of everyone lost on the Black Cliffs and settles a name the tellers of two harbors dispute.
+        heldBy: 2
+      Grave-Keeper:
+        description: >-
+          Held by one of the Shore Kin. Keeps a parish's passage grave, its door and its spider, and carries the drowned in when the sea gives them back.
+        heldBy: 1
   seat: ezkoba
   population: {actual: null}
   economy: []

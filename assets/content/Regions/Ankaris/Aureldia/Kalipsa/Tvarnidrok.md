@@ -29,8 +29,10 @@ data:
         description: >-
           Born or married into the house and named in the line it recites to its founder, sharing in its voyages and its debts.
     offices:
-      Head of Tvarnidrok: >-
-        Held by one Of the Line. Holds the house's seat on the Captains' Council, its shares, its berths and its book, and recites the line at the house's feasts.
+      Head of Tvarnidrok:
+        description: >-
+          Held by one Of the Line. Holds the house's seat on the Captains' Council, its shares, its berths and its book, and recites the line at the house's feasts.
+        heldBy: 2
   seat: calypsacity
   population: {actual: null}
   economy: []

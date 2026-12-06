@@ -5,6 +5,7 @@ type: lore
 subType: folk
 description: "Small, cunning and fiercely individualistic followers of a trickster god, who thrive on chaos and rarely cooperate even with each other."
 tags: []
+data: {english: {demonym: "Goblin", reading: "GOB-lin"}}
 ---
 
 ## Overview

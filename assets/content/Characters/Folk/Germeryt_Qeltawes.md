@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Germeryt Qeltawes is a 41-year-old woman who stands 6'0" tall with a medium build. She has dark brown skin, weathered complexion, dark brown hair, and hazel eyes.
+Germeryt Qeltawes is a 40-year-old woman who stands 6'0" tall with a medium build. She has dark brown skin, weathered complexion, dark brown hair, and hazel eyes.
 
 # Dossier {#dossier}
 

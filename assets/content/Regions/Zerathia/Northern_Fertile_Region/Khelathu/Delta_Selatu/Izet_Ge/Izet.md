@@ -34,7 +34,7 @@ The Halzi'a of Izet-Ge is a hereditary governor and a Zabu who commands the sela
 
 ## What the City Lives By {#what-the-city-lives-by}
 
-Izet lives by the date-palm plantations and the sweet wines of the delta, which the empire knows it for. The climbers cut the clusters, the estate-towns dry and press the dates, and the vintners make the wine that the city's cellars and the temple's vaults hold. The plantations grow dates and vines rather than grain, so the city's bread comes down the river from the upper selatu and is paid for with the sales. Away from the palms, the villages and temple estates of [[place-izetgenome|Izet-Ge]] grow grain on the usual terms, with a share of the harvest owed to the granaries and labor to the canals, and the scribes are the one reliable ladder out of the fields. The chief temple and its estates hold much of the palm country.
+Izet lives by the date-palm plantations and the sweet wines of the delta, which the empire knows it for. The climbers cut the clusters, the estate-towns dry and press the dates, and the vintners make the wine that the city's cellars and the temple's vaults hold. The plantations grow dates and vines rather than grain, so the city's bread comes down the river from the upper selatu and is paid for with the sales. Away from the palms, the villages and temple estates of [[place-izetgenome|Izet-Ge]] grow barley between the groves, owing a share of the harvest to the granaries and labor to the canals. The chief temple and its estates hold much of the palm country.
 
 ## History {#history}
 

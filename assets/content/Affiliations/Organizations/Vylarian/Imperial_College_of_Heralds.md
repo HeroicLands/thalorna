@@ -32,12 +32,18 @@ data:
         description: >-
           A sworn herald of the College, who may settle precedence, read an act of the throne aloud and go to a court or a funeral in the throne's name.
     offices:
-      Master of the College: >-
-        Held by a Herald. Heads the College, sits among the usoi of the Imperial Offices and answers to the Keeper of the Seal; no act of the throne is proclaimed until he, or a herald under his hand, has settled who stands where.
-      Keeper of the Roll of Arms: >-
-        Held by a Herald. Keeps the roll of every house's arms, marks and liveries and of the order in which the houses stand, and enters each change the registry of the estates publishes in spring.
-      Herald of the Palor: >-
-        Held by a Herald. Receives the embassies of the Palace District for the throne and keeps their precedence at court.
+      Master of the College:
+        description: >-
+          Held by a Herald. Heads the College, sits among the usoi of the Imperial Offices and answers to the Keeper of the Seal; no act of the throne is proclaimed until he, or a herald under his hand, has settled who stands where.
+        heldBy: 2
+      Keeper of the Roll of Arms:
+        description: >-
+          Held by a Herald. Keeps the roll of every house's arms, marks and liveries and of the order in which the houses stand, and enters each change the registry of the estates publishes in spring.
+        heldBy: 2
+      Herald of the Palor:
+        description: >-
+          Held by a Herald. Receives the embassies of the Palace District for the throne and keeps their precedence at court.
+        heldBy: 2
   seat: arvon
   population: {actual: null}
   economy: []
@@ -100,7 +106,7 @@ The College is the cover for the throne's own intelligence network. Lord Aimilon
 **The rival services.** Four bodies gather intelligence for Vilérian masters, and they watch one another as closely as they watch anyone abroad.
 
 - **The throne's network**, in the College, under Aimilon. It answers to the Orzas alone, and the Orzas keeps the relationship concealed.
-- **The Sekran's informants.** [[affiliation-sekran|The Arcane Inquisition]] runs its own network across western Ankaris to report unsanctioned magic. It overlaps the throne's without being part of it, and the senior _sekeroi_ and the throne's spymasters trade favors and watch one another.
+- **The Sekran's informants.** [[affiliation-sekran|The Arcane Inquisition]] runs its own network across western Ankaris to report unsanctioned magic. It overlaps the throne's without being part of it, and the senior sekeroi and the throne's spymasters trade favors and watch one another.
 - **The Order's own operatives.** The [[affiliation-ordoarcanis|Thordimalon]] keeps intelligence operatives beyond the Sekran's hunters, drawn heavily from its Fellowship of Air, and its masters read the powerful by divination. The court plants agents in the Order's administration, and the Order knows it.
 - **The Seldan's agents abroad.** [[affiliation-seldan|The Vilérian Senate]] runs its own apparatus, which plants agents inside foreign embassies and pays them with coin and the promise of a place in the Empire's diplomatic service.
 

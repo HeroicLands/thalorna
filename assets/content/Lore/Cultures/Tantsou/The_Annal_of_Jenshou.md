@@ -192,6 +192,9 @@ Both readings note what the annal does not. The Prince's ancestral hall is enter
 [[lore-ancstrwrshp|Ancestor Worship]]
 : the shrine, the tablets and a household's arrears at the Festival of the Dead
 
+[[lore-lastrecordiron|The Last Record of Iron Gate of the Winter Mountain]]
+: a later administrator of the district, and the tablets of Rinnou in its hall
+
 [[lore-mandatehvn|Mandate of Heaven]]
 : the reign that names the year, and the slow review above it
 

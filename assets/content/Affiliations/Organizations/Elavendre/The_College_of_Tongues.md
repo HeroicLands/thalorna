@@ -33,10 +33,14 @@ data:
         description: >-
           One of the College's finest tongues, seated in the Bardic Circle and trusted to carry word to the Lodge.
     offices:
-      Master of the College: >-
-        Held by one Bard of the Circle. Keeps the curriculum and the degrees, and decides which pupils go up the valleys.
-      Examiner of Tongues: >-
-        Held by one Bard of the Circle. Tests each pupil in Áelendi and the carved word before the pupil is licensed to speak for a house or the crown.
+      Master of the College:
+        description: >-
+          Held by one Bard of the Circle. Keeps the curriculum and the degrees, and decides which pupils go up the valleys.
+        heldBy: 3
+      Examiner of Tongues:
+        description: >-
+          Held by one Bard of the Circle. Tests each pupil in Áelendi and the carved word before the pupil is licensed to speak for a house or the crown.
+        heldBy: 3
   seat: liranel
   population: {actual: null}
   economy: []

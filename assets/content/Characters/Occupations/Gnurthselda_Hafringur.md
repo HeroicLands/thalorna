@@ -384,7 +384,7 @@ Her father, [Gnirthmil the Smith]{.name data-type="being/npc"}, remarried quickl
 
 The fort's hersvald **[[being-vruthvirhrun|Vruthvir Hrundendik]]** laughed at her—a girl, barely taller than his adolescent son, claiming warrior status. He gave her a job mucking stalls and said she could train if she kept working. Gnurthselda never asked for easier treatment. For twenty-five years, she has served the fortress: first as an unpaid trainee, then as irregular cavalry, eventually as professional soldier-for-hire during the Taruzelian independence conflicts. She has killed seventeen people in direct combat—a modest number, but each one documented in the fortress records. The younger soldiers claim her spear moves like water flowing around stone.
 
-Now at forty years old, she is graying, scarred, and the only woman in Skraldborg fort command who has never been forced into a marriage-alliance. She has become indispensable to Hersvald Vruthvir as his personal guard and occasional scout. The work is steady if brutal.
+Now at thirty-nine years old, she is graying, scarred, and the only woman in Skraldborg fort command who has never been forced into a marriage-alliance. She has become indispensable to Hersvald Vruthvir as his personal guard and occasional scout. The work is steady if brutal.
 
 ## Psyche
 

@@ -33,6 +33,7 @@ data:
     brow: {arched: 3, bushy: 3, straight: 2, heavy: 1}
     mouth: {full: 3, thin: 3, wide: 1, small: 1}
     height: {female: {min: 5' 4", max: 6' 1"}, male: {min: 5' 6", max: 6' 5"}}
+  english: {demonym: "Byzarian", reading: "bih-ZAIR-ee-un", land: "Byzaria"}
 
 # terran_analog: "Classical and Byzantine-era Anatolia (philosophical city-states, caravan crossroads, an upland plateau behind the coast, frontier marches facing the Persian and Pontic worlds). Carries over: crossroads cities of mixed Helonik, Levantine and Persian-world families, guild-chartered trade, monasteries serving an eastern-rite civic faith. Departs: five cities held together by a reputation for keeping terms, with professional arbitrators and guild enforcement in place of feud."
 ---

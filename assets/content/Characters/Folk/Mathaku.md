@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Mathaku is a 49-year-old man who stands 6'3" tall with a heavy build. He has tawny skin, dark brown hair, and dark brown eyes.
+Mathaku is a 48-year-old man who stands 6'3" tall with a heavy build. He has tawny skin, dark brown hair, and dark brown eyes.
 
 # Dossier {#dossier}
 

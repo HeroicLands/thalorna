@@ -36,8 +36,10 @@ data:
         description: >-
           A House Head who sits on the council by the weight of his house.
     offices:
-      First of the Council: >-
-        Held by a Councilor, chosen by the council each year. Presides over the council, keeps the High King's charter and the city's seal, and answers to the crown for the city's yearly due.
+      First of the Council:
+        description: >-
+          Held by a Councilor, chosen by the council each year. Presides over the council, keeps the High King's charter and the city's seal, and answers to the crown for the city's yearly due.
+        heldBy: 4
   seat: olvestria
   population: {actual: 30000}
   territorial_population: {actual: 30000}

@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Zabuia is a 36-year-old woman who stands 5'3" tall with a light build. She has tawny skin, black hair, and brown eyes.
+Zabuia is a 35-year-old woman who stands 5'3" tall with a light build. She has tawny skin, black hair, and brown eyes.
 
 # Dossier {#dossier}
 

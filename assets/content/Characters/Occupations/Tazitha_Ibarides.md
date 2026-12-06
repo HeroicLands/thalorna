@@ -394,7 +394,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Tázitha Ibarides is a 29-year-old woman who stands 6'1" tall and is slender. She has an angular face with prominent cheekbones, a smooth forehead, and a sharp jaw that leads to a firm chin. Her almond-shaped hazel eyes sit beneath straight brows and give her a measured gaze. She has a prominent nose and firm lips. She has olive skin with an olive-toned complexion. Her brown hair is gathered in a practical bun. Her hands are calloused from years of hard work.
+Tázitha Ibarides is a 28-year-old woman who stands 6'1" tall and is slender. She has an angular face with prominent cheekbones, a smooth forehead, and a sharp jaw that leads to a firm chin. Her almond-shaped hazel eyes sit beneath straight brows and give her a measured gaze. She has a prominent nose and firm lips. She has olive skin with an olive-toned complexion. Her brown hair is gathered in a practical bun. Her hands are calloused from years of hard work.
 
 # Dossier {#dossier}
 

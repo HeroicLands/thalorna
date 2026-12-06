@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Aqenmose is a 37-year-old man who stands 5'10" tall with a medium build. He has dark brown skin, black hair, and brown eyes.
+Aqenmose is a 36-year-old man who stands 5'10" tall with a medium build. He has dark brown skin, black hair, and brown eyes.
 
 # Dossier {#dossier}
 

@@ -33,12 +33,18 @@ data:
         description: >-
           A senior kinsman whose counsel binds the prince in practice if not in form, and who goes with the prince to the Council.
     offices:
-      Heir-in-Exile of Zargandur: >-
-        Held by a Kinsman of the House. Heads the house, keeps its court at Amradad and its claim to the city, and sits at the Council of the Princes.
-      Captain of the Retinue: >-
-        Held by a Kinsman of the House. Commands the small protective retinue the Kingdom allows the court, and answers for its discretion.
-      Keeper of the Riders' Roll: >-
-        Held by an Elder of the House. Keeps the tablet of the riders who died in the sortie from the north gate, whose names have never been read over them.
+      Heir-in-Exile of Zargandur:
+        description: >-
+          Held by a Kinsman of the House. Heads the house, keeps its court at Amradad and its claim to the city, and sits at the Council of the Princes.
+        heldBy: 2
+      Captain of the Retinue:
+        description: >-
+          Held by a Kinsman of the House. Commands the small protective retinue the Kingdom allows the court, and answers for its discretion.
+        heldBy: 2
+      Keeper of the Riders' Roll:
+        description: >-
+          Held by an Elder of the House. Keeps the tablet of the riders who died in the sortie from the north gate, whose names have never been read over them.
+        heldBy: 3
   seat: null
   range: [zargandur]
   population: {actual: 650}

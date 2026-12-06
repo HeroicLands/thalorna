@@ -41,16 +41,26 @@ data:
         description: >-
           The divine sovereign, on whose claim all temple and secular authority rests—a fiction nobody believes and nobody may abandon.
     offices:
-      Gar-Au: >-
-        The sovereign and nominal supreme priest of every god, whose word is law; every Halzi'a and every high priest answers to the Gar-Au. Held at the rank of Gar-Au.
-      Zemelu: >-
-        Companion of the Gar-Au: a title of royal favor and access rather than territorial authority. Held by a Zabu or an Iru'palu.
-      Halzi'a: >-
-        Hereditary governor of a selat, answering to the throne for its army, its taxes and its courts. Held by a Zabu.
-      Overseer of Scribes: >-
-        Head of a bureau of the central administration, commanding the lettered men who carry a decree from the throne to the field. Held by a Zelar.
-      Zabet: >-
-        Lady of the court, whose standing comes from position rather than from land. Held by a Zabu.
+      Gar-Au:
+        description: >-
+          The sovereign and nominal supreme priest of every god, whose word is law; every Halzi'a and every high priest answers to the Gar-Au. Held at the rank of Gar-Au.
+        heldBy: 5
+      Zemelu:
+        description: >-
+          Companion of the Gar-Au: a title of royal favor and access rather than territorial authority. Held by a Zabu or an Iru'palu.
+        heldBy: 3
+      Halzi'a:
+        description: >-
+          Hereditary governor of a selat, answering to the throne for its army, its taxes and its courts. Held by a Zabu.
+        heldBy: 3
+      Overseer of Scribes:
+        description: >-
+          Head of a bureau of the central administration, commanding the lettered men who carry a decree from the throne to the field. Held by a Zelar.
+        heldBy: 2
+      Zabet:
+        description: >-
+          Lady of the court, whose standing comes from position rather than from land. Held by a Zabu.
+        heldBy: 3
   seat: galezkara
   population: {actual: 19000000}
   territorial_population: {actual: 19000000}

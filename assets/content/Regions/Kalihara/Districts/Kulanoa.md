@@ -27,18 +27,30 @@ data:
         description: >-
           Sent by a lineage village, a market town or a hamlet circle to sit in the assembly.
     offices:
-      Speaker of the District: >-
-        Held by a Delegate. Presides over the assembly, carries its agreements to the other districts and sits in the Meeting of Speakers. The delegates of the town whose year it is name the Speaker each Dry-Turn, in a fixed round of the district's towns, for one year and never two running.
-      Delegate of a Lineage: >-
-        Held by a Household. Named by the lineage's Elder with the assent of its households, for as long as they assent. Speaks for the lineage village and agrees or holds out for it.
-      Delegate of a Town: >-
-        Held by a Household. Two for each market town, named by the town's households at Dry-Turn for one year. They speak for the town and its market.
-      Delegate of the Hamlets: >-
-        Held by a Household. One for each market town, named in turn by the hamlets that bring their goods to that market, for one year. Speaks for the unnamed hamlets and farms around the town.
-      Keeper of the Agreements: >-
-        Held by a Delegate. Named by the assembly by agreement and kept until the assembly names another. Holds every agreement of the assembly word for word and recites it when it is questioned.
-      Market-Warden: >-
-        Held by a Household. One for each market town, named by the town's delegates for one year. Keeps the town's market days and measures and settles disputes on the market ground.
+      Speaker of the District:
+        description: >-
+          Held by a Delegate. Presides over the assembly, carries its agreements to the other districts and sits in the Meeting of Speakers. The delegates of the town whose year it is name the Speaker each Dry-Turn, in a fixed round of the district's towns, for one year and never two running.
+        heldBy: 2
+      Delegate of a Lineage:
+        description: >-
+          Held by a Household. Named by the lineage's Elder with the assent of its households, for as long as they assent. Speaks for the lineage village and agrees or holds out for it.
+        heldBy: 1
+      Delegate of a Town:
+        description: >-
+          Held by a Household. Two for each market town, named by the town's households at Dry-Turn for one year. They speak for the town and its market.
+        heldBy: 1
+      Delegate of the Hamlets:
+        description: >-
+          Held by a Household. One for each market town, named in turn by the hamlets that bring their goods to that market, for one year. Speaks for the unnamed hamlets and farms around the town.
+        heldBy: 1
+      Keeper of the Agreements:
+        description: >-
+          Held by a Delegate. Named by the assembly by agreement and kept until the assembly names another. Holds every agreement of the assembly word for word and recites it when it is questioned.
+        heldBy: 2
+      Market-Warden:
+        description: >-
+          Held by a Household. One for each market town, named by the town's delegates for one year. Keeps the town's market days and measures and settles disputes on the market ground.
+        heldBy: 1
       Voice of the Works: >-
         Held by an Ithakan. Sent by the custodians who tend the district's works. Heard first on any matter touching a work, and takes no part in the agreement.
   seat: koathevoi

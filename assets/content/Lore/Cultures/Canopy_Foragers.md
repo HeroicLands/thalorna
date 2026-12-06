@@ -22,6 +22,7 @@ data:
     brow: {straight: 3, arched: 3, thin: 2, heavy: 1}
     mouth: {full: 5, wide: 3, small: 2}
     height: {female: {min: 4' 5", max: 4' 11"}, male: {min: 4' 7", max: 5' 2"}}
+  english: {demonym: "Canopy Forager", reading: "KAN-uh-pee FOR-ij-er"}
 
 # terran_analog: "The Mbuti and BaAka foragers of the Congo basin. Carries over: small mobile bands, net-hunting, honey, leaf huts, the forest as a parent, strict sharing, a light and easily abandoned leadership, and the night song that wakes the forest. Departs: one tongue shared with every other forest tradition, no dependence on farming villages, and the dead left in an abandoned camp."
 ---

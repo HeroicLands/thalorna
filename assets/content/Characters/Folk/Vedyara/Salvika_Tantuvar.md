@@ -33,7 +33,7 @@ Salvika Tantuvar is a slight, quick-moving woman of thirty-nine with ink-stained
 
 ## Background
 
-Salvika heads the largest Karmija weaving house at [[place-karpasagram|Karpasagram]] and sits as headwoman because the others owe her thread. She is thirty-nine, slight and quick, with a pattern-weaver's habit of tapping the beat of a loom on whatever she is holding. She keeps the pattern roll, settles the quarrels over who copied whom and carries the village's bolts to [[place-danurkot|Danurkot]] herself in the first week of the dry season. She buys indigo in the lump and sells cloth by the bolt.
+Salvika heads the largest Karmija weaving house at [[place-karpasagram|Karpasagram]] and sits as headwoman because the others owe her thread. She is thirty-eight, slight and quick, with a pattern-weaver's habit of tapping the beat of a loom on whatever she is holding. She keeps the pattern roll, settles the quarrels over who copied whom and carries the village's bolts to [[place-danurkot|Danurkot]] herself in the first week of the dry season. She buys indigo in the lump and sells cloth by the bolt.
 
 A weaver of the lower lane has been selling a blue stripe that belongs to Salvika's house, and has done it under a Nilaban dyer's name. The pattern roll is clear, the weaver is a cousin by marriage, and the sabhra has been asked to decide whether a stripe can be owned.
 

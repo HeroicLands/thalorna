@@ -93,6 +93,7 @@ data:
   parents: []
   relations: {redstncmpct: aligned}
   packFolder: teyumi
+  english: {demonym: "Turquoise People", reading: "TUR-kwoyz PEE-pul", plural: "Turquoise People"}
 sohl: {system: {commonSkills: [teyumilng]}}
 
 # terran_analog: the Colorado Plateau and the Four Corners (Arizona, New Mexico, southern Utah and Colorado), south to the Sonoran lowlands

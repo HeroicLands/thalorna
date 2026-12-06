@@ -456,7 +456,7 @@ Vaidavel holds the office of **House Physician** in [[affiliation-twilighths|the
 
 ### The Present
 
-She is fifty-four, wears a gray physician's apron over silk and carries a small chest of herbs and oils at [[place-sandyagrha|the House of the Long Evening]]. The Mistress of the Long Evening is dying, and Vaidavel is the one person who knows how ill the Mistress is.
+She is fifty-three, wears a gray physician's apron over silk and carries a small chest of herbs and oils at [[place-sandyagrha|the House of the Long Evening]]. The Mistress of the Long Evening is dying, and Vaidavel is the one person who knows how ill the Mistress is.
 
 ## Psyche
 

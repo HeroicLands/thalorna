@@ -426,7 +426,7 @@ Nyayavik chairs the Disputes Committee of the [[affiliation-assmblycmpct|Assembl
 
 ### The Present
 
-She is fifty-seven and sits at a low table in [[place-vyalendra3|the City of Ten Thousand Looms]] with the parties on either side and a bell at her hand. A quarrel that reaches a ruler's court is a quarrel the Compact has failed to hold, and she is the one who answers for that failure.
+She is fifty-six and sits at a low table in [[place-vyalendra3|the City of Ten Thousand Looms]] with the parties on either side and a bell at her hand. A quarrel that reaches a ruler's court is a quarrel the Compact has failed to hold, and she is the one who answers for that failure.
 
 ## Psyche
 

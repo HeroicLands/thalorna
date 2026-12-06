@@ -426,7 +426,7 @@ Nyasavik holds the office of **Nyasapala** in [[affiliation-adanshreni|the Adans
 
 ### The Present
 
-He is fifty-five, lives in [[place-chendrapur2|the Moon City]] and keeps the shrena's keys on a chain that never leaves his neck. The Chinnasutra is the matter that occupies every charter at once, and every killing a cell makes in a taking is read as the shrena's. Each such killing is a charge on the pool, because a suspended charter is a loss he must pay.
+He is fifty-four, lives in [[place-chendrapur2|the Moon City]] and keeps the shrena's keys on a chain that never leaves his neck. The Chinnasutra is the matter that occupies every charter at once, and every killing a cell makes in a taking is read as the shrena's. Each such killing is a charge on the pool, because a suspended charter is a loss he must pay.
 
 ## Psyche
 

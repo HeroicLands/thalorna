@@ -55,32 +55,58 @@ data:
         Chief war-minister of the empire, a court appointee presiding over the war council. Held by a court appointee, who needs no rung of the army.
       Sodar Orzas: >-
         Imperial companion and member of the war council, holding a nominal command title. Held by an imperial companion, who needs no rung of the army.
-      Parthan: >-
-        Commander of a cohort, confirming the promotion of squad leaders and watch officers. Held by a Hundar.
-      Gelmalor: >-
-        Prefect of the cavalry and specialist troops attached to a legion. Held by a Hundar or a Lusar.
-      Kelor: >-
-        Leader of a fire team of four. Held by a Vandor or an Antar.
-      Masar: >-
-        Leader of a squad of eight. Held by a Vandor or an Antar.
-      "Nokar": >-
-        Watch officer and third in command of a century. Held by an Antar.
-      Sekor: >-
-        Deputy centurion and second in command of a century. Held by an Antar.
-      Hundar Kerval: >-
-        Senior centurion of a cohort. Held by a Hundar.
-      Hundar Maldor: >-
-        Senior centurion of the whole legion, the commoner track's summit. Held by a Hundar.
-      Vallar: >-
-        The camp prefect and third in command of a legion, the one rank reached from both tracks. Held by a Hundar or a Lusar.
-      Lusar Maldor: >-
-        The senior tribune and second in command of a legion. Held by a Lusar.
-      Vandraks: >-
-        Commander of a legion. Held by a Lusar.
-      Bandren: >-
-        Commander of a field army raised for a campaign. Held by a Lusar.
-      Kamdor: >-
-        Commander of a theater, chosen for capacity to fight a war. Held by a Lusar.
+      Parthan:
+        description: >-
+          Commander of a cohort, confirming the promotion of squad leaders and watch officers. Held by a Hundar.
+        heldBy: 4
+      Gelmalor:
+        description: >-
+          Prefect of the cavalry and specialist troops attached to a legion. Held by a Hundar or a Lusar.
+        heldBy: 4
+      Kelor:
+        description: >-
+          Leader of a fire team of four. Held by a Vandor or an Antar.
+        heldBy: 2
+      Masar:
+        description: >-
+          Leader of a squad of eight. Held by a Vandor or an Antar.
+        heldBy: 2
+      "Nokar":
+        description: >-
+          Watch officer and third in command of a century. Held by an Antar.
+        heldBy: 3
+      Sekor:
+        description: >-
+          Deputy centurion and second in command of a century. Held by an Antar.
+        heldBy: 3
+      Hundar Kerval:
+        description: >-
+          Senior centurion of a cohort. Held by a Hundar.
+        heldBy: 4
+      Hundar Maldor:
+        description: >-
+          Senior centurion of the whole legion, the commoner track's summit. Held by a Hundar.
+        heldBy: 4
+      Vallar:
+        description: >-
+          The camp prefect and third in command of a legion, the one rank reached from both tracks. Held by a Hundar or a Lusar.
+        heldBy: 4
+      Lusar Maldor:
+        description: >-
+          The senior tribune and second in command of a legion. Held by a Lusar.
+        heldBy: 7
+      Vandraks:
+        description: >-
+          Commander of a legion. Held by a Lusar.
+        heldBy: 7
+      Bandren:
+        description: >-
+          Commander of a field army raised for a campaign. Held by a Lusar.
+        heldBy: 7
+      Kamdor:
+        description: >-
+          Commander of a theater, chosen for capacity to fight a war. Held by a Lusar.
+        heldBy: 7
   seat: orzara
   population: {actual: null}
   economy: [affiliation-tarmex, affiliation-danvar, lore-vylrncrncy]
@@ -298,12 +324,12 @@ The **competence route** discounts the commission price by 60–85%. It applies 
 
 Each level of organization carries a sworn standard-bearer. His loss is a dishonor, and his recovery after a defeat can make a career.
 
-| Vilérian Term | Carries                                                                          | Echelon |
-| ------------- | -------------------------------------------------------------------------------- | ------- |
-| **Orkaimos**  | The bearer of the legion's eagle (_orkaima_), the most sacred object in the army | Legion  |
-| **Vexillar**  | A _Parthal_'s banner                                                             | Cohort  |
-| **Bandor**    | A _Hundal_'s standard                                                            | Century |
-| **Valdor**    | A portrait-standard of the reigning Orzas; one per legion                        | Legion  |
+| Vilérian Term | Carries                                                                        | Echelon |
+| ------------- | ------------------------------------------------------------------------------ | ------- |
+| **Orkaimos**  | The bearer of the legion's eagle (orkaima), the most sacred object in the army | Legion  |
+| **Vexillar**  | A _Parthal_'s banner                                                           | Cohort  |
+| **Bandor**    | A _Hundal_'s standard                                                          | Century |
+| **Valdor**    | A portrait-standard of the reigning Orzas; one per legion                      | Legion  |
 
 The Valdor is a politically loaded posting. An insult to the Valdor is an insult to the reigning Orzas's person, and a centurion who fails to defend the Valdor in battle can be executed whatever the rest of the engagement's outcome.
 
@@ -376,7 +402,7 @@ Each rank's mark depends on its track and tier.
 
 **Career NCOs and enlisted.** They wear no estate livery. Rank shows in transverse-crest helmet plumes (red horsehair for Hundar, white for Hundar Maldor, dyed red-and-white for Vallar) and in sleeve-stripes on the working tunic: one stripe for Kelor, two for Masar, three for Nokar, four for Sekor, five for Hundar, six for Hundar Kerval, seven for Hundar Maldor. The transverse crest is the most immediately legible rank indicator on a battlefield, and the sleeve stripes are the most legible in garrison.
 
-The **orkaima** of a legion, the eagle standard its _orkaimos_ bears, is the most sacred physical object in the imperial military. A legion that loses its _orkaima_ is disbanded, and the loss is formally recorded in the imperial archives. A legion that recovers an _orkaima_ lost in an earlier defeat is honored permanently with a gold band added to its name: the [Karsan Soldan Korvan]{.name data-type="affiliation"} recovered the Eagle of the [Pelsan Hilvan]{.name data-type="affiliation"} after **[[lore-blackmarshbtl|the Battle of the Black Marsh]]**, two centuries ago. The _orkaima_ is a brass-and-gilt sculpture on a polearm. Its materials are not precious in themselves, but its consecration is total.
+The **orkaima** of a legion, the eagle standard its _orkaimos_ bears, is the most sacred physical object in the imperial military. A legion that loses its orkaima is disbanded, and the loss is formally recorded in the imperial archives. A legion that recovers an orkaima lost in an earlier defeat is honored permanently with a gold band added to its name: the [Karsan Soldan Korvan]{.name data-type="affiliation"} recovered the Eagle of the [Pelsan Hilvan]{.name data-type="affiliation"} after **[[lore-blackmarshbtl|the Battle of the Black Marsh]]**, two centuries ago. The orkaima is a brass-and-gilt sculpture on a polearm. Its materials are not precious in themselves, but its consecration is total.
 
 ## The Present {#present}
 
@@ -396,5 +422,5 @@ A society of officers and veterans of the eastern legions, meeting on a stair of
 - **The Ethlen Kadel Crisis.** A fifteen-year-old Kadel of the Veroniani house, heir to an inherited Vandraks commission, has publicly insulted the Hundar Maldor of the Karsan Hilvan. The Hundar Maldor's Vandraks has formally asked for the Kadel's reassignment, the Kadel's family has rejected the request as insulting, and the Dukran is being asked to mediate. The Hundar Maldor is one of the army's most distinguished and the Kadel's family is among the empire's most senior, so the resolution will set a precedent for a generation of similar incidents.
 - **The Compromised Commission.** A wealthy _pelerenos_ merchant has bought a Lusel commission for his son at very nearly the published price, so the family received almost no political discount. Investigation shows that the moneylender who issued the scrip for the purchase was secretly insolvent at the moment of the transaction, and the scrip was honored only because the Tarmeks Orzan extended credit it should not have. The scrip has now matured and must be settled. The moneylender has fled, the Tarmeks is exposed, and the new Lusel is in the field with the [Zorman Ardan]{.name data-type="affiliation"}.
 - **The Sold-Out Commission.** A distinguished Lusar Maldor of a _thurden_ house has sold his commission to a wealthy _pelerenos_ family at a substantial premium and retired to his estates, after a campaign in which his Vandraks's recommendation should have won him a competence-route Vandraks promotion and he was passed over. The _thurden_'s friends in the army believe the Orzas personally blocked the promotion at the Dukran's request, and the _thurden_ himself says nothing. The _pelerenos_ family's son is now the Lusar Maldor, and the _thurden_'s friends are looking for the truth and for some appropriate response.
-- **The Recovered Eagle.** A border patrol has found, in a frontier ruin cleared of the undead, what may be the lost _orkaima_ of the [Doran Hilvan]{.name data-type="affiliation"}, which by official record was destroyed in a campaign forty years ago ([[lore-twelfthloss|The Loss of the Twelfth]]) but may only have been captured and hidden. Authenticating it will be politically explosive. The Twelfth was disbanded after the loss, and restoring it under a recovered standard would be a substantial imperial act. The families whose ancestors were cashiered in the disbandment will press their claims, and the families holding the commissions raised in the Twelfth's place will resist. Authentication rests on a single mark visible only to officers who served in the original legion, all of whom are dead.
+- **The Recovered Eagle.** A border patrol has found, in a frontier ruin cleared of the undead, what may be the lost orkaima of the [Doran Hilvan]{.name data-type="affiliation"}, which by official record was destroyed in a campaign forty years ago ([[lore-twelfthloss|The Loss of the Twelfth]]) but may only have been captured and hidden. Authenticating it will be politically explosive. The Twelfth was disbanded after the loss, and restoring it under a recovered standard would be a substantial imperial act. The families whose ancestors were cashiered in the disbandment will press their claims, and the families holding the commissions raised in the Twelfth's place will resist. Authentication rests on a single mark visible only to officers who served in the original legion, all of whom are dead.
 - **The Orzas's Quiet Question.** In a private conversation with a trusted Kamdor, the Orzas has asked whether the commission system could be reformed without a civil war. The Kamdor's answer matters. Whether he reports it faithfully to the Dukran, faithfully to the Reformist Faction, faithfully to nobody, or selectively so as to provoke a court realignment will shape the next decade of imperial politics. The Kamdor is in the field, and he has two months before he must return to Orzara and report.

@@ -34,17 +34,17 @@ data:
 
 # Appearance {#appearance}
 
-Melvaris Tharkis is a 69-year-old man who stands 5'10" tall and is of light build. He has fair, ruddy skin, dark brown hair cut close and gone gray at the temples, and green eyes. The backs of both hands are seamed with old burn scars. He moves like a younger man, wears a _marendos_'s dark robe belted for walking, and watches a room before he enters it.
+Melvaris Tharkis is a 69-year-old man who stands 5'10" tall and is of light build. He has fair, ruddy skin, dark brown hair cut close and gone gray at the temples, and green eyes. The backs of both hands are seamed with old burn scars. He moves like a younger man, wears a marendos's dark robe belted for walking, and watches a room before he enters it.
 
 # Dossier {#dossier}
 
-Melvaris Tharkis is a _marendos_ (master) of the [[affiliation-ordoarcanis|Thordimalon]] and one of the most respected practitioners of its chapter at [[place-velysara|Velisara]], where he holds a seat on the chapter's council. The chapter is famous across western Ankaris for its [[affiliation-pirethos|Pirethos]] tradition of fire-magic, and Melvaris is a veteran of that fellowship. He served for years as a field operative of [[affiliation-sekran|The Arcane Inquisition]] (the Sekran), whose regional office shares the chapter's precinct.
+Melvaris Tharkis is a marendos (master) of the [[affiliation-ordoarcanis|Thordimalon]] and one of the most respected practitioners of its chapter at [[place-velysara|Velisara]], where he holds a seat on the chapter's council. The chapter is famous across western Ankaris for its [[affiliation-pirethos|Pirethos]] tradition of fire-magic, and Melvaris is a veteran of that fellowship. He served for years as a field operative of [[affiliation-sekran|The Arcane Inquisition]] (the Sekran), whose regional office shares the chapter's precinct.
 
 He was the master of [[being-klstrtsxrchds|Kalestratos Zarkedis]] through the boy's eight years as a _galethos_ (student), and he still guides his former student's career. He encourages Kalestratos's research into the old fire-magic before the Order, quietly and in a way he can deny.
 
 ## Background
 
-**The fellowship.** Melvaris trained in the Pirethos at Velisara and rose to _marendos_ in it.
+**The fellowship.** Melvaris trained in the Pirethos at Velisara and rose to marendos in it.
 
 **The Sekran.** The Pirethos sends more of its members to the Sekran than any other fellowship, and Melvaris was one of them. He learned the physical conditioning and the field-craft the Sekran asks of its operatives, and he came back to the chapter with both.
 
@@ -78,7 +78,7 @@ His support for Kalestratos's research can be denied only while nobody looks clo
 
 ### Affiliations
 
-- **[[affiliation-ordoarcanis|Thordimalon]]**: a _marendos_, with a seat on the council of the Velisara chapter.
+- **[[affiliation-ordoarcanis|Thordimalon]]**: a marendos, with a seat on the council of the Velisara chapter.
 - **[[affiliation-pirethos|Pirethos]]**: a master of the fire fellowship, and its veteran at Velisara.
 - **[[affiliation-sekran|The Arcane Inquisition]]**: a veteran field operative, still known to its regional office.
 

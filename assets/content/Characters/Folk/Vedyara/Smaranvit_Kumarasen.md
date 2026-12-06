@@ -413,7 +413,7 @@ Smaranvit holds the office of **Smiritibhara** in [[affiliation-lwrmhndjnpd|Lowe
 
 ### The Present
 
-He is fifty-seven and carries the janpoda's boundary-roll in a leather tube at his back. The janpoda and the temple disagree about where to rebuild the landing, which the river has taken five times, and a boundary stone gone from a village's edge since the last flood is a quarrel waiting to be raised.
+He is fifty-six and carries the janpoda's boundary-roll in a leather tube at his back. The janpoda and the temple disagree about where to rebuild the landing, which the river has taken five times, and a boundary stone gone from a village's edge since the last flood is a quarrel waiting to be raised.
 
 ## Psyche
 

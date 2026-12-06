@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Imhoqar is a 42-year-old man who stands 5'9" tall with a light build. He has ebony skin, dark brown hair, and dark brown eyes.
+Imhoqar is a 41-year-old man who stands 5'9" tall with a light build. He has ebony skin, dark brown hair, and dark brown eyes.
 
 # Dossier {#dossier}
 

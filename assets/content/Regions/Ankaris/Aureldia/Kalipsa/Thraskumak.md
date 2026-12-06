@@ -29,8 +29,10 @@ data:
         description: >-
           Born or married into the house, apprenticed in its yards as a child, and sharing in its hulls and its debts.
     offices:
-      Head of Thraskumak: >-
-        Held by one Of the Line. Holds the house's seat on the Captains' Council, its yards and its hulls, and signs every contract the yards take.
+      Head of Thraskumak:
+        description: >-
+          Held by one Of the Line. Holds the house's seat on the Captains' Council, its yards and its hulls, and signs every contract the yards take.
+        heldBy: 2
   seat: calypsacity
   population: {actual: null}
   economy: []

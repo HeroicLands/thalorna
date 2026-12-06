@@ -29,18 +29,28 @@ data:
         title: Freeman
         description: Enrolled in the city's register, entitled to trade at the Caravan Gate and plead in the city's courts.
     offices:
-      First of the Council: >-
-        Held by a Freeman who sits as a Councilor, elected by the council for a fixed term. Presides over the council and holds the city's seal.
-      Councilor: >-
-        Held by a Freeman, for the city's merchants. Sits on the city's council.
+      First of the Council:
+        description: >-
+          Held by a Freeman who sits as a Councilor, elected by the council for a fixed term. Presides over the council and holds the city's seal.
+        heldBy: 3
+      Councilor:
+        description: >-
+          Held by a Freeman, for the city's merchants. Sits on the city's council.
+        heldBy: 3
       Tribal Councilor: >-
         Held by a man the hill tribes name, who need not be a Freeman of the city or live in it. Sits on the council beside the merchants for peoples who do not recognize guild authority.
-      Treasurer: >-
-        Held by a Freeman who sits as a Councilor. Keeps the customs and tolls of the sea trade and of the caravans landed by the ferries at the Caravan Gate.
-      Warden of the Weights: >-
-        Held by a Freeman who heads a house, named by the council. Inspects measures, coin and quality in the markets, in whatever language the bargain is struck.
-      House Head: >-
-        Held by a Freeman. Masters a merchant house of Kudumel, with networks of its own across the strait and the caravan roads.
+      Treasurer:
+        description: >-
+          Held by a Freeman who sits as a Councilor. Keeps the customs and tolls of the sea trade and of the caravans landed by the ferries at the Caravan Gate.
+        heldBy: 3
+      Warden of the Weights:
+        description: >-
+          Held by a Freeman who heads a house, named by the council. Inspects measures, coin and quality in the markets, in whatever language the bargain is struck.
+        heldBy: 3
+      House Head:
+        description: >-
+          Held by a Freeman. Masters a merchant house of Kudumel, with networks of its own across the strait and the caravan roads.
+        heldBy: 3
   seat: qudumel2
   population: {actual: 2300000}
   territorial_population: {actual: 2300000}

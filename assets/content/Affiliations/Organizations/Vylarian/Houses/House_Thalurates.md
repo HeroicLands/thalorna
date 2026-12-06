@@ -29,11 +29,15 @@ data:
         description: >-
           Born or adopted into the house and carrying Thalurates, the name an Orzas gave the founder's line when he raised it.
     offices:
-      Master of the House: >-
-        Held by one Of the Name. Answers at law for everyone under the roof, keeps the masks and names the heir.
-      Heir: Held by one Of the Name, named in the master's will.
-      Factor of the House: >-
-        Held by one Of the Household. Buys debts, deeds and notes in his own name for the house, so that the house's name appears on none of them.
+      Master of the House:
+        description: >-
+          Held by one Of the Name. Answers at law for everyone under the roof, keeps the masks and names the heir.
+        heldBy: 2
+      Heir: {description: "Held by one Of the Name, named in the master's will.", heldBy: 2}
+      Factor of the House:
+        description: >-
+          Held by one Of the Household. Buys debts, deeds and notes in his own name for the house, so that the house's name appears on none of them.
+        heldBy: 1
   seat: arvon
   population: {actual: null}
   economy: []

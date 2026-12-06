@@ -33,14 +33,22 @@ data:
         description: >-
           A senior kinsman whose counsel binds the prince in practice if not in form, and who goes with the prince to the Council.
     offices:
-      Prince of Mernagord: >-
-        Held by a Kinsman of the House. Rules the city and its oasis, and sits at the Council of the Princes.
-      Captain of the Household Guard: >-
-        Held by a Kinsman of the House. Commands the hundred men of the guard, the largest of the three free houses' guards, which is no army.
-      Warden of the Pans: >-
-        Held by one Of the Court. Keeps the salt pans on the dry lake-bed west of the walls, and says when the crust will bear a camel.
-      Warden of the Channels: >-
-        Held by one Of the Court. Keeps the record of which household clears which stretch of the buried channels, and when.
+      Prince of Mernagord:
+        description: >-
+          Held by a Kinsman of the House. Rules the city and its oasis, and sits at the Council of the Princes.
+        heldBy: 2
+      Captain of the Household Guard:
+        description: >-
+          Held by a Kinsman of the House. Commands the hundred men of the guard, the largest of the three free houses' guards, which is no army.
+        heldBy: 2
+      Warden of the Pans:
+        description: >-
+          Held by one Of the Court. Keeps the salt pans on the dry lake-bed west of the walls, and says when the crust will bear a camel.
+        heldBy: 1
+      Warden of the Channels:
+        description: >-
+          Held by one Of the Court. Keeps the record of which household clears which stretch of the buried channels, and when.
+        heldBy: 1
   seat: mehrnagord
   population: {actual: 1500}
   economy: []

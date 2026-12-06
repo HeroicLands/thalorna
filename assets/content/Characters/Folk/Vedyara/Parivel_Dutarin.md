@@ -408,7 +408,7 @@ Parivel holds the office of **Dutsa** in [[affiliation-bhumipal|Bhumipal]]: the 
 
 ### The Present
 
-He is forty-four and travels in a dust-colored coat with the envoy's brass seal on a cord. The treaty with Amradad is in force and is not the danger; the danger is the Dunhara tribes, who signed nothing, and a lean season sends their sheikhs to the road.
+He is forty-three and travels in a dust-colored coat with the envoy's brass seal on a cord. The treaty with Amradad is in force and is not the danger; the danger is the Dunhara tribes, who signed nothing, and a lean season sends their sheikhs to the road.
 
 ## Psyche
 

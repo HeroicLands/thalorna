@@ -39,22 +39,38 @@ data:
         description: >-
           Of the royal house by blood, eligible to be anointed when the throne falls vacant or is emptied by judgment.
     offices:
-      Holy Mother: >-
-        The high priestess of Nartun, held for life by a priestess of a priest-noble family, chosen by the high priests from among themselves; she anoints the sovereign, may refuse to, and takes the anointing back when the high priesthood deposes one. Held by a Priest-Noble.
-      High Priest: >-
-        The head of one god's priesthood in the kingdom, of priest-noble rank (_holzathos_); the high priests together are the high priesthood, which chooses the Holy Mother and sits in judgment on a sovereign. Held by a Priest-Noble.
-      King: >-
-        The anointed sovereign of the royal house, who commands the host, keeps the king's court and the crown forests, and is crowned in the Mother's Hall by the Holy Mother's hand. Held by one Of the Anointed House.
-      Prior: >-
-        A priest of priest-noble rank who governs a temple-estate for its temple: its villages, its forest, its court and its dues, and which stands may be cut. Held by a Priest-Noble.
-      Forester: >-
-        A freeman or baron in the service of a temple or the crown, who marks the trees that may be felled, walks the stands and reports the Withering to the prior. Held by a Freeman or a Baron.
-      Keeper of the Scales: >-
-        The priest-noble who keeps the House of Scales in the holy city, the standard weights of the kingdom and the temple treasury's ledgers, by which every coin in Nartun is weighed. Held by a Priest-Noble.
-      Examiner: >-
-        A priest of priest-noble rank who examines doctrine and judges blasphemy and heresy, answerable to the high priesthood and never to the king. Held by a Priest-Noble.
-      Lord of the Seal: >-
-        The priest-noble who keeps the king's seal and writes the crown's charters and grants, sitting in the king's council and in his own temple's chapter at once. Held by a Priest-Noble.
+      Holy Mother:
+        description: >-
+          The high priestess of Nartun, held for life by a priestess of a priest-noble family, chosen by the high priests from among themselves; she anoints the sovereign, may refuse to, and takes the anointing back when the high priesthood deposes one. Held by a Priest-Noble.
+        heldBy: 4
+      High Priest:
+        description: >-
+          The head of one god's priesthood in the kingdom, of priest-noble rank (_holzathos_); the high priests together are the high priesthood, which chooses the Holy Mother and sits in judgment on a sovereign. Held by a Priest-Noble.
+        heldBy: 4
+      King:
+        description: >-
+          The anointed sovereign of the royal house, who commands the host, keeps the king's court and the crown forests, and is crowned in the Mother's Hall by the Holy Mother's hand. Held by one Of the Anointed House.
+        heldBy: 5
+      Prior:
+        description: >-
+          A priest of priest-noble rank who governs a temple-estate for its temple: its villages, its forest, its court and its dues, and which stands may be cut. Held by a Priest-Noble.
+        heldBy: 4
+      Forester:
+        description: >-
+          A freeman or baron in the service of a temple or the crown, who marks the trees that may be felled, walks the stands and reports the Withering to the prior. Held by a Freeman or a Baron.
+        heldBy: 2
+      Keeper of the Scales:
+        description: >-
+          The priest-noble who keeps the House of Scales in the holy city, the standard weights of the kingdom and the temple treasury's ledgers, by which every coin in Nartun is weighed. Held by a Priest-Noble.
+        heldBy: 4
+      Examiner:
+        description: >-
+          A priest of priest-noble rank who examines doctrine and judges blasphemy and heresy, answerable to the high priesthood and never to the king. Held by a Priest-Noble.
+        heldBy: 4
+      Lord of the Seal:
+        description: >-
+          The priest-noble who keeps the king's seal and writes the crown's charters and grants, sitting in the king's council and in his own temple's chapter at once. Held by a Priest-Noble.
+        heldBy: 4
   seat: nartum
   population: {actual: 2500000}
   territorial_population: {actual: 2500000}

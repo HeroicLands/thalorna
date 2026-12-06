@@ -33,7 +33,7 @@ Rasivan Kunjadin is a thin, weathered man of fifty with a gray-streaked beard, g
 
 ## Background
 
-Rasivan keeps goats and tends the Rasikara shrine at the spring at [[place-vandyadara|Vandyadara]], where nobody pans. He is fifty, thin and weathered, with ash on his brow from the morning rite. The Rasikara priests above him keep the rites and he keeps the village. He holds that a mountain which gave up everything would be owed nothing, and that the stream is the god's portion. He is poor and unembarrassed by it.
+Rasivan keeps goats and tends the Rasikara shrine at the spring at [[place-vandyadara|Vandyadara]], where nobody pans. He is forty-nine, thin and weathered, with ash on his brow from the morning rite. The Rasikara priests above him keep the rites and he keeps the village. He holds that a mountain which gave up everything would be owed nothing, and that the stream is the god's portion. He is poor and unembarrassed by it.
 
 A panning family from another village has begun to try the stream at night, saying the law is old and the gold is lying there. Rasivan has caught them once and sent them away. He has asked the sabhra for a guard, and the sabhra has asked if he can hold the shrine alone.
 

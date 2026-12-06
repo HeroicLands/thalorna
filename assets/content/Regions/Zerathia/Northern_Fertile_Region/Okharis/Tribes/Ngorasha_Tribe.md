@@ -36,16 +36,26 @@ data:
         description: >-
           Senior of a lineage, whose memory of custom and precedent settles what the young dispute.
     offices:
-      Chieftain: >-
-        Head of the tribe, holding by descent and consent together and losing it when either fails. Held by a Householder or an Elder.
-      Keeper of the Reaches: >-
-        Allots the river shallows among the households' reed boats, settles quarrels over nets and catch, and keeps the count of smoked fish owed to the temple-cities' markets. Held by a Householder.
-      Delegate: >-
-        The chieftain or an elder sent to the moots in the temple-cities, where matters affecting the tribes are decided. Held by an Elder.
-      Keeper of the Feud: >-
-        Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by a Householder or an Elder.
-      Envoy: >-
-        Sent to treat with the other tribes and with settled powers, and protected by custom while he carries the word. Held by a Householder or an Elder.
+      Chieftain:
+        description: >-
+          Head of the tribe, holding by descent and consent together and losing it when either fails. Held by a Householder or an Elder.
+        heldBy: 3
+      Keeper of the Reaches:
+        description: >-
+          Allots the river shallows among the households' reed boats, settles quarrels over nets and catch, and keeps the count of smoked fish owed to the temple-cities' markets. Held by a Householder.
+        heldBy: 3
+      Delegate:
+        description: >-
+          The chieftain or an elder sent to the moots in the temple-cities, where matters affecting the tribes are decided. Held by an Elder.
+        heldBy: 4
+      Keeper of the Feud:
+        description: >-
+          Recorder of blood owed and blood paid between kindreds, without whom a settlement cannot be reckoned. Held by a Householder or an Elder.
+        heldBy: 3
+      Envoy:
+        description: >-
+          Sent to treat with the other tribes and with settled powers, and protected by custom while he carries the word. Held by a Householder or an Elder.
+        heldBy: 3
   seat: ngorashavlg
   population: {actual: 200000}
   territorial_population: {actual: 200000}
@@ -73,6 +83,7 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
+  english: {demonym: "Ngorasha", reading: "ng-goh-RAH-shuh", plural: "Ngorasha"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

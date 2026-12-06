@@ -41,10 +41,14 @@ data:
         description: >-
           The single most powerful position in the arcane world, elected by the holmarendoi for life, presiding over the Verdan Maldor and speaking for the Order to foreign powers.
     offices:
-      Zetmarendos: >-
-        Elected by the holmarendoi for life, presiding over the Verdan Maldor and speaking for the Order to foreign powers. Held by a Zetmarendos.
-      Holmarendos: >-
-        A seat on the Verdan Maldor, by appointment of the existing Verdan, typically with the leadership of a chapter. Held by a Marendos.
+      Zetmarendos:
+        description: >-
+          Elected by the holmarendoi for life, presiding over the Verdan Maldor and speaking for the Order to foreign powers. Held by a Zetmarendos.
+        heldBy: 5
+      Holmarendos:
+        description: >-
+          A seat on the Verdan Maldor, by appointment of the existing Verdan, typically with the leadership of a chapter. Held by a Marendos.
+        heldBy: 4
   seat: orzara
   population: {actual: null}
   economy: []
@@ -127,17 +131,17 @@ The Order outlasted the Republic's change into the Empire and helped to bring it
 
 ### The Ranks
 
-The Order sorts its members into four ranks, and the _zetmarendos_, elected for life, stands alone above them. Each rank has its own rights, duties and limits. A seat on the Verdan Maldor is an office held by a _marendos_, who remains a _marendos_ when the seat passes to another.
+The Order sorts its members into four ranks, and the _zetmarendos_, elected for life, stands alone above them. Each rank has its own rights, duties and limits. A seat on the Verdan Maldor is an office held by a marendos, who remains a marendos when the seat passes to another.
 
 - **Kosthemoi** (sing. _Kosthemos_)—Acolytes. The newly inducted, often children or adolescents identified as having arcane talent. They are evaluated, given basic instruction and brought into the Order's culture. They have no rights within the Order beyond instruction, and they may not practice magic unsupervised. Many never advance; those without enough talent or temperament are redirected into administrative or support roles.
 
-- **Galethoi** (sing. _Galethos_)—Apprentices. Those whose talent warrants formal training. Each is assigned to a _marendos_ (master) as mentor, and the education combines arcane theory, practical instruction and, just as important, indoctrination in the Order's institutional values. A _galethos_ (student) may practice magic only under direct supervision. The apprenticeship usually lasts five to ten years; gifted students move faster and mediocre ones may languish far longer.
+- **Galethoi** (sing. _Galethos_)—Apprentices. Those whose talent warrants formal training. Each is assigned to a marendos (master) as mentor, and the education combines arcane theory, practical instruction and, just as important, indoctrination in the Order's institutional values. A _galethos_ (student) may practice magic only under direct supervision. The apprenticeship usually lasts five to ten years; gifted students move faster and mediocre ones may languish far longer.
 
 - **Thermoi** (sing. _Therman_)—Journeymen. Qualified practitioners who have passed the Order's examinations and are licensed to practice independently. They are the backbone of day-to-day operations: they staff the regional chapters, carry out assignments, conduct research under direction, and provide the magical services that kingdoms and merchants pay handsomely for. A _therman_ (adept) has a voice in chapter meetings and no vote in governance.
 
-- **Marendoi** (sing. _Marendos_)—Masters. The governing rank. A _marendos_ has shown mastery of a discipline and the political skill to survive the Order's internal politics. Every _marendos_ has a vote in the chapter's council, and every chapter is governed by its council of _marendoi_ (masters). Seniority counts for far more than the vote: a _marendos_ who has held the rank for decades, controls key resources and has trained a generation of _galethoi_ (students) carries much more weight than one newly raised. The informal gradations of influence among the _marendoi_ are as complex and unwritten as the politics of a royal court.
+- **Marendoi** (sing. Marendos)—Masters. The governing rank. A marendos has shown mastery of a discipline and the political skill to survive the Order's internal politics. Every marendos has a vote in the chapter's council, and every chapter is governed by its council of marendoi (masters). Seniority counts for far more than the vote: a marendos who has held the rank for decades, controls key resources and has trained a generation of _galethoi_ (students) carries much more weight than one newly raised. The informal gradations of influence among the marendoi are as complex and unwritten as the politics of a royal court.
 
-- **Holmarendoi** (sing. _Holmarendos_)—Senior Masters. Not a rank but the office of a _marendos_ who sits on the Verdan. Each holds a seat on the [Verdan Maldor]{.name data-type="affiliation/governmental"}, the Order's supreme governing body. Smaller or less important chapters may have none, while the great chapters of [[affiliation-provinclys|Alessa]] and [[place-helionis|Helionis]] send several. The existing Verdan appoints each new _holmarendos_ (prelate), which makes elevation an intensely political process. A _holmarendos_ usually leads a chapter, though some prefer to wield influence from the Verdan without the burden of local administration, and some chapters are led by senior _marendoi_ who lack the connections or the ambition to claim a seat.
+- **Holmarendoi** (sing. _Holmarendos_)—Senior Masters. Not a rank but the office of a marendos who sits on the Verdan. Each holds a seat on the [Verdan Maldor]{.name data-type="affiliation/governmental"}, the Order's supreme governing body. Smaller or less important chapters may have none, while the great chapters of [[affiliation-provinclys|Alessa]] and [[place-helionis|Helionis]] send several. The existing Verdan appoints each new _holmarendos_ (prelate), which makes elevation an intensely political process. A _holmarendos_ usually leads a chapter, though some prefer to wield influence from the Verdan without the burden of local administration, and some chapters are led by senior marendoi who lack the connections or the ambition to claim a seat.
 
 ### The Verdan Maldor
 
@@ -147,15 +151,15 @@ The _zetmarendos_, [[being-sthrsvnthls|Satheros Venthelis]], leads the Verdan, a
 
 ### Chapter Governance
 
-Each regional chapter is governed by its council of _marendoi_, one vote each. The Order is not a democracy. Formal votes are rare, and most decisions come out of a deliberation in which every _marendos_ must be heard and some voices carry far more weight than others. Seniority, reputation, control of resources, networks of former students and alliances with powerful _holmarendoi_ settle most questions long before a vote is called.
+Each regional chapter is governed by its council of marendoi, one vote each. The Order is not a democracy. Formal votes are rare, and most decisions come out of a deliberation in which every marendos must be heard and some voices carry far more weight than others. Seniority, reputation, control of resources, networks of former students and alliances with powerful _holmarendoi_ settle most questions long before a vote is called.
 
-Most chapters are led by a _holmarendos_, who is both the chapter's internal authority and its representative on the Verdan Maldor. A chapter without one is governed by a senior _marendos_, often one angling for elevation and using the chapter as a stepping stone. Outsiders cannot follow the alliances, feuds and slow trade in favors owed and debts called in, and insiders find them consuming.
+Most chapters are led by a _holmarendos_, who is both the chapter's internal authority and its representative on the Verdan Maldor. A chapter without one is governed by a senior marendos, often one angling for elevation and using the chapter as a stepping stone. Outsiders cannot follow the alliances, feuds and slow trade in favors owed and debts called in, and insiders find them consuming.
 
 ### The Zemor Hodhis
 
 The Order teaches and sorts its members by the [[affiliation-zemorhodhis|Zemor Hodhis]], the Six Ways, a classification of all magical phenomena into six schools, the _rheza_ (currents), arranged on a hexagonal diagram called the Thizaron (the Seal). That note sets out the six _rheza_, the three oppositions that the Thizaron draws between them, and [[affiliation-kentra|Kentra]], the mastery of all six. Within the Order it is doctrine: a _kosthemos_ (initiate) is taught it as the structure of magic itself, and the Order's politics run along its lines.
 
-Two consequences matter here. Alliances across fellowships form most easily between neighboring _rheza_ on the Thizaron, so a _marendos_ seeking allies on a council looks first to the fellowships that flank their own. And the Order's promotions favor the politician over the master of the art: the practitioners who learn to work across all six schools, the Kentra, ought to be the natural _holmarendoi_, but the _holmarendoi_ are likelier to be gifted politicians than gifted mages, and many a Kentra mage has spent a career as a quietly respected _marendos_ while less talented and more ambitious colleagues rose to the Verdan.
+Two consequences matter here. Alliances across fellowships form most easily between neighboring _rheza_ on the Thizaron, so a marendos seeking allies on a council looks first to the fellowships that flank their own. And the Order's promotions favor the politician over the master of the art: the practitioners who learn to work across all six schools, the Kentra, ought to be the natural _holmarendoi_, but the _holmarendoi_ are likelier to be gifted politicians than gifted mages, and many a Kentra mage has spent a career as a quietly respected marendos while less talented and more ambitious colleagues rose to the Verdan.
 
 ### The Zulethalar (Fellowships)
 
@@ -254,9 +258,9 @@ A typical chapter house is a walled compound, sometimes grand and sometimes mode
 Four things keep a chapter house running:
 
 - **Money.** Endowments gathered over centuries, fees for magical services, income from properties and investments, and above all patronage. Wealthy individuals, noble families, merchant houses and governments support their local chapter in exchange for access. A patron who funds a library wing or endows a research position earns the right to request favors (a consultation, a divination, an enchantment) that the Order provides discreetly and at its own pace. The system is never a crude transaction. It runs on a fiction of scholarly generosity and grateful reciprocity, and everyone involved understands the exchange.
-- **Clerks.** _Galethoi_ and _thermoi_ (adepts) are often employed or loaned as scribes, mathematicians, legal scholars, cartographers, translators and advisors in fields that have nothing to do with magic. A provincial court that cannot afford a full _marendos_, or does not want one, may still rely on Order-trained clerks to keep its accounts, draft its contracts and interpret its laws. The service buys more than goodwill: it embeds the Order in the administration of every community it touches, gives its junior members practical experience and the chapter an income, and places eyes and ears in every institution that matters.
+- **Clerks.** _Galethoi_ and _thermoi_ (adepts) are often employed or loaned as scribes, mathematicians, legal scholars, cartographers, translators and advisors in fields that have nothing to do with magic. A provincial court that cannot afford a full marendos, or does not want one, may still rely on Order-trained clerks to keep its accounts, draft its contracts and interpret its laws. The service buys more than goodwill: it embeds the Order in the administration of every community it touches, gives its junior members practical experience and the chapter an income, and places eyes and ears in every institution that matters.
 - **Schools.** Many chapter houses are the finest schools in their region, teaching mathematics, law, rhetoric, history, natural philosophy and languages to the children of patrons and local elites, with no arcane content at all. Through the schools the Order decides what gets taught: the legal principles its _thermoi_ instill in a generation of provincial magistrates, the histories its scholars write, the mathematics and philosophy it treats as the foundation of learning. A lord educated at the local chapter house thinks in categories the Order defined, remembers history the way the Order tells it and reasons about law the way the Order taught him, without ever learning a spell.
-- **Knowledge of the powerful.** The _marendoi_ know the secrets of the powerful, since divination finds out what people hide, hold debts of gratitude from patrons they have served, and keep up relations with every significant power in their region. They do not rule, which would be conspicuous. They advise, they know and they remember. A lord who crosses the local chapter may find that his court astrologer has urgent business elsewhere, that the ward on his treasury has lapsed, or that the Order's healers are regrettably unavailable when his heir falls ill.
+- **Knowledge of the powerful.** The marendoi know the secrets of the powerful, since divination finds out what people hide, hold debts of gratitude from patrons they have served, and keep up relations with every significant power in their region. They do not rule, which would be conspicuous. They advise, they know and they remember. A lord who crosses the local chapter may find that his court astrologer has urgent business elsewhere, that the ward on his treasury has lapsed, or that the Order's healers are regrettably unavailable when his heir falls ill.
 
 ### Regional Chapters
 
@@ -321,7 +325,7 @@ The Order has tried to extend its influence across the rest of Thalorna with mix
 
 The Sekran, the Arcane Inquisition, is the Order's enforcement arm, the division that makes sure no one practices magic outside the Order's authority. Its members, the **sekeroi**, are investigators, hunters and, when necessary, executioners. The Kandrol constituted it a clause before the Order itself, and its first commission, to establish what happened at Alessa and who did it, has never been closed.
 
-A _sekeros_'s notary, writing up a search for the chapter's file, explains how the work is meant to look: "The _sekeros_ (inquirer) can compel testimony, search property, seize arcane materials and detain a suspect. In Viléria that rests on imperial law, and I cite the statute. Further out we rest on the _sekeros_'s own standing, on frightening people, and on hired hands, and I cite nothing, because there is nothing to cite. What goes in the file is the outcome, and the best outcome is the quietest one: a name on the register."
+A sekeros's notary, writing up a search for the chapter's file, explains how the work is meant to look: "The sekeros (inquirer) can compel testimony, search property, seize arcane materials and detain a suspect. In Viléria that rests on imperial law, and I cite the statute. Further out we rest on the sekeros's own standing, on frightening people, and on hired hands, and I cite nothing, because there is nothing to cite. What goes in the file is the outcome, and the best outcome is the quietest one: a name on the register."
 
 ### Methods
 
@@ -344,7 +348,7 @@ Elimination
 
 ### Reputation
 
-The Sekran is feared, respected and resented in roughly equal measure. In Viléria and its core territories the _sekeroi_ (inquirers) are seen as a necessary protection against the chaos unregulated magic would bring, and official history keeps the age before the Order alive as a cautionary tale. Further from the center of Order power the _sekeroi_ are often seen as Vilérian enforcers imposing foreign authority, and their investigations can provoke as much resistance as cooperation.
+The Sekran is feared, respected and resented in roughly equal measure. In Viléria and its core territories the sekeroi (inquirers) are seen as a necessary protection against the chaos unregulated magic would bring, and official history keeps the age before the Order alive as a cautionary tale. Further from the center of Order power the sekeroi are often seen as Vilérian enforcers imposing foreign authority, and their investigations can provoke as much resistance as cooperation.
 
 The Sekran also runs its own network of agents, informants and sympathizers across western Ankaris, who report signs of unsanctioned magic. The network overlaps with the Vilérian Empire's own spies without being part of them, and the two cooperate while each guards its own informants.
 
@@ -370,9 +374,9 @@ The Order supplies battlefield magic, intelligence through divination and arcane
 
 ### Espionage and Counter-Espionage
 
-Neither side simply commands the other. The Order has its own aims, factions and secrets, and the court knows it. _Kurthoi_ (senators), generals and court officials cultivate informants among the _marendoi_, bribe junior mages and plant agents in the Order's administration. Everyone at court wants to know what the Order is planning before the Order announces it.
+Neither side simply commands the other. The Order has its own aims, factions and secrets, and the court knows it. _Kurthoi_ (senators), generals and court officials cultivate informants among the marendoi, bribe junior mages and plant agents in the Order's administration. Everyone at court wants to know what the Order is planning before the Order announces it.
 
-The Order is not naive about this. Senior _sekeroi_ and imperial spymasters watch one another, trade favors and betray one another on purpose.
+The Order is not naive about this. Senior sekeroi and imperial spymasters watch one another, trade favors and betray one another on purpose.
 
 ### The Decline Problem, and the Opportunity
 

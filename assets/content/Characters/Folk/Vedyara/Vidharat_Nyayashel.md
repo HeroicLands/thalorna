@@ -408,7 +408,7 @@ Vidharat holds the office of **Dandanayeka** in [[affiliation-bhumipal|Bhumipal]
 
 ### The Present
 
-He is fifty-two and wears a magistrate's red cord, sitting on a low stool in the open court at [[place-sandyapur|Sandyapur]], as the custom of the district requires. The crown's standing is a matter of arrears, and a Samonta's loyalty lasts as long as the court's pay. A dispute at a well is a dispute about the wells' ownership.
+He is fifty-one and wears a magistrate's red cord, sitting on a low stool in the open court at [[place-sandyapur|Sandyapur]], as the custom of the district requires. The crown's standing is a matter of arrears, and a Samonta's loyalty lasts as long as the court's pay. A dispute at a well is a dispute about the wells' ownership.
 
 ## Psyche
 

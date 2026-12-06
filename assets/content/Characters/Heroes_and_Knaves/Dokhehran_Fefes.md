@@ -526,7 +526,7 @@ _Holmarendos_ (prelate) [[being-khezotontros|Kezoton Trosuskar]] of the [[affili
 
 ### Enemies
 
-_Marendos_ (master) [[being-raghumonkreg|Raghumon Kregokhash]]
+Marendos (master) [[being-raghumonkreg|Raghumon Kregokhash]]
 : A conservative member of the Zulen [[affiliation-fisera|Fisera]] whose theoretical work on the stability of ancient magical foundations Dókhehran publicly discredited in print five years ago, devastating his reputation and prospects. **Raghumon** has spent those years cultivating allies within the Epistémion's leadership, gathering what he claims is evidence of dangerous methodological flaws in her work and mounting a systematic campaign to discredit her scholarship. His vendetta has evolved from academic disagreement into something more personal and institutional.
 
 The Conservatives of the Chapterhouse

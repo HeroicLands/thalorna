@@ -457,7 +457,7 @@ By his late teens, Rulthvir had proven himself a fine herder, commanding respect
 
 ### The Current Era
 
-Now, at forty-five, Rulthvir sends young stock to the garrison and the raider crews of [[place-vrathavan|Vrathavan]] and has become something of a byword in Norgaad's pastoral communities. His herds are the healthiest, his livestock the strongest, and farmers from three regions seek his counsel on animal husbandry, disease prevention, and grazing strategies. He's watched the world change around him—new kingdoms rise, trade routes shift, younger herders adopt new techniques—and he's remained largely unmoved, maintaining methods that his grandfather used because those methods still work. There is a stability to Rulthvir Jarnskel; he seems as immovable as the mountains.
+Now, at forty-four, Rulthvir sends young stock to the garrison and the raider crews of [[place-vrathavan|Vrathavan]] and has become something of a byword in Norgaad's pastoral communities. His herds are the healthiest, his livestock the strongest, and farmers from three regions seek his counsel on animal husbandry, disease prevention, and grazing strategies. He's watched the world change around him—new kingdoms rise, trade routes shift, younger herders adopt new techniques—and he's remained largely unmoved, maintaining methods that his grandfather used because those methods still work. There is a stability to Rulthvir Jarnskel; he seems as immovable as the mountains.
 
 ## Psyche
 

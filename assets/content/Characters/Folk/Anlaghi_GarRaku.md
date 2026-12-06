@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Anlaghi Gar'Raku is a 45-year-old man who stands 5'6" tall with a light build. He has ebony skin, weathered complexion, dark brown hair, and hazel eyes.
+Anlaghi Gar'Raku is a 44-year-old man who stands 5'6" tall with a light build. He has ebony skin, weathered complexion, dark brown hair, and hazel eyes.
 
 # Dossier {#dossier}
 

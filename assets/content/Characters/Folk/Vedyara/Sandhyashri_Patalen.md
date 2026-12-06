@@ -410,7 +410,7 @@ Sandhyashri holds the office of **Mistress of a Satellite House** in [[affiliati
 
 ### The Present
 
-She is fifty-two and receives clients in a room lit by one lamp. The Mistress of the Long Evening is dying, and three candidates contest the succession at [[place-sandyagrha|the House of the Long Evening]]. She is one of them, and she says so more often than she should.
+She is fifty-one and receives clients in a room lit by one lamp. The Mistress of the Long Evening is dying, and three candidates contest the succession at [[place-sandyagrha|the House of the Long Evening]]. She is one of them, and she says so more often than she should.
 
 ## Psyche
 

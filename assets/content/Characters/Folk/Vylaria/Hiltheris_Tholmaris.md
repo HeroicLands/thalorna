@@ -33,11 +33,11 @@ data:
 
 # Appearance {#appearance}
 
-Hiltheris Tholmaris died at fifty-two, a woman of 5'8" and medium build. In life she had fair skin browned by the sun, auburn hair and brown eyes, and she wore the plain dark robe of a _marendos_ (master) of the [[affiliation-ordoarcanis|Thordimalon]] with its sleeves pushed up for work.
+Hiltheris Tholmaris died at fifty-two, a woman of 5'8" and medium build. In life she had fair skin browned by the sun, auburn hair and brown eyes, and she wore the plain dark robe of a marendos (master) of the [[affiliation-ordoarcanis|Thordimalon]] with its sleeves pushed up for work.
 
 # Dossier {#dossier}
 
-Hiltheris Tholmaris was a _marendos_ of the Thordimalon (the Order) and a scholar of mineral essence. Her theories were the ones [[being-azatodmzns|Azato Damzanis]] took apart in public as "fundamentally confused about the nature of mineral essence", and the quarrel between them was the talk of the Order for a season. She died soon after, in circumstances never fully cleared. The death prompted an inquiry by [[affiliation-sekran|The Arcane Inquisition]] (the Sekran) that touched Azato at its edge, and the inquiry was set down without a finding.
+Hiltheris Tholmaris was a marendos of the Thordimalon (the Order) and a scholar of mineral essence. Her theories were the ones [[being-azatodmzns|Azato Damzanis]] took apart in public as "fundamentally confused about the nature of mineral essence", and the quarrel between them was the talk of the Order for a season. She died soon after, in circumstances never fully cleared. The death prompted an inquiry by [[affiliation-sekran|The Arcane Inquisition]] (the Sekran) that touched Azato at its edge, and the inquiry was set down without a finding.
 
 Her name sits in other people's files: the Sekran's, the [[affiliation-panepistmm|Epistémion]]'s records, and Azato's memory.
 
@@ -45,7 +45,7 @@ Her former home is in [[place-orzara|Orzara]], where the Academy retains the add
 
 ## Background
 
-**The bench.** Hiltheris rose through the Order to the rank of _marendos_ and a vote in her chapter's council. Her work was on the essences of minerals, the field Azato also worked, and for a time she and Azato worked it together.
+**The bench.** Hiltheris rose through the Order to the rank of marendos and a vote in her chapter's council. Her work was on the essences of minerals, the field Azato also worked, and for a time she and Azato worked it together.
 
 **The rupture.** The partnership ended in public. Azato published his demolition of her theories, and the Order read it.
 
@@ -77,7 +77,7 @@ She trusted her partner, and she lost the argument with him in front of the Orde
 
 ### Affiliations
 
-- **[[affiliation-ordoarcanis|Thordimalon]]**: a _marendos_, with a vote in her chapter's council, until her death.
+- **[[affiliation-ordoarcanis|Thordimalon]]**: a marendos, with a vote in her chapter's council, until her death.
 - **[[affiliation-sekran|The Arcane Inquisition]]**: the inquirers who looked into her death, and whose file on it is set down rather than closed.
 
 ## Plot Hooks

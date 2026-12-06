@@ -39,7 +39,7 @@ The grazing margin of Zu-Qeztu is where the irrigated fields give out, and a low
 : a stud-estate town in Zu-Qeztu Selat, a short ride from Zileti on the canal that waters the pasture
 
 The villages and estate-towns
-: a few hundred to a few thousand people each, clustered on the cultivable ground and the temple estates.
+: the farming villages, estates and temple lands where the canals reach, and the estates that grow hay and barley for the studs, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

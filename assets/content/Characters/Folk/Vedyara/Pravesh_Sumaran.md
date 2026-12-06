@@ -408,7 +408,7 @@ Pravesh holds the office of **Koshadyoksha** in [[affiliation-shikhalaya|Shikhal
 
 ### The Present
 
-He is fifty-seven and wears a clerk's gray coat and stamps the pass-token receipts with the customs-house's seal. The Martial Council and the Priestly Court do not agree who is to be acclaimed after the present Maharava, and each side counts the customs-house's revenue as its own.
+He is fifty-six and wears a clerk's gray coat and stamps the pass-token receipts with the customs-house's seal. The Martial Council and the Priestly Court do not agree who is to be acclaimed after the present Maharava, and each side counts the customs-house's revenue as its own.
 
 ## Psyche
 

@@ -408,7 +408,7 @@ Taruvan holds the office of **Yuvarava** in [[affiliation-bhumipal|Bhumipal]]: t
 
 ### The Present
 
-He is nineteen and rides in a borrowed captain's coat; he talks too quickly when a company's pay is mentioned. The crown's standing is a matter of arrears, and one company has gone two seasons without its full pay. The younger captains like him and say so, which the older ones have noticed.
+He is eighteen and rides in a borrowed captain's coat; he talks too quickly when a company's pay is mentioned. The crown's standing is a matter of arrears, and one company has gone two seasons without its full pay. The younger captains like him and say so, which the older ones have noticed.
 
 ## Psyche
 

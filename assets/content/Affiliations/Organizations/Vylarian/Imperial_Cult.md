@@ -31,14 +31,22 @@ data:
     offices:
       Sarnaks Maldor: >-
         The cult's chief priest, an office the reigning Orzas holds in his own person from his accession; he offers first on every state's day.
-      Holzathos: >-
-        Held by a Zalvos, named by the Senate. Administers the cult for the Orzas, keeps its revenue and appointments, and hears the oaths sworn in the courts.
-      Keeper of the Masks: >-
-        Held by a Zalvos. Keeps the wax masks of the divine and half-divine Orzoi in the cult's hall, and chooses the men who wear them at an Orzas's funeral.
-      Zalvos of a Temple: >-
-        Held by a Zalvos. Keeps the rites, feast day and endowment of one divine Orzas's temple; the Varkalenis hold three of these by custom.
-      Zalvos of the Province: >-
-        Held by a Zalvos. Presides over the rites that bind a province to the capital, from the provincial seat.
+      Holzathos:
+        description: >-
+          Held by a Zalvos, named by the Senate. Administers the cult for the Orzas, keeps its revenue and appointments, and hears the oaths sworn in the courts.
+        heldBy: 2
+      Keeper of the Masks:
+        description: >-
+          Held by a Zalvos. Keeps the wax masks of the divine and half-divine Orzoi in the cult's hall, and chooses the men who wear them at an Orzas's funeral.
+        heldBy: 2
+      Zalvos of a Temple:
+        description: >-
+          Held by a Zalvos. Keeps the rites, feast day and endowment of one divine Orzas's temple; the Varkalenis hold three of these by custom.
+        heldBy: 2
+      Zalvos of the Province:
+        description: >-
+          Held by a Zalvos. Presides over the rites that bind a province to the capital, from the provincial seat.
+        heldBy: 2
   seat: orzara
   population: {actual: null}
   economy: []

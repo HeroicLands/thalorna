@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Kelilazul Frizipáhr was a 64-year-old man who stood 5'9" tall with a light build. He had tanned skin, sun-kissed complexion, auburn hair, and amber eyes.
+Kelilazul Frizipáhr was a 63-year-old man who stood 5'9" tall with a light build. He had tanned skin, sun-kissed complexion, auburn hair, and amber eyes.
 
 # Dossier {#dossier}
 

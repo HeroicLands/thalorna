@@ -413,7 +413,7 @@ Smaranjit holds the office of **Smiritibhara** in [[affiliation-dnrktjnpd|the Ja
 
 ### The Present
 
-He is fifty-nine and carries the janpoda's precedents and the academies' charters in a long tube. The four Danuracharyas answer together on any question of war and have not agreed, and the patron kingdoms are arming against each other. He wants every vote to rest on the charters.
+He is fifty-eight and carries the janpoda's precedents and the academies' charters in a long tube. The four Danuracharyas answer together on any question of war and have not agreed, and the patron kingdoms are arming against each other. He wants every vote to rest on the charters.
 
 ## Psyche
 

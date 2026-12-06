@@ -29,18 +29,30 @@ data:
         description: >-
           Born into the households of the pass and bearing the Avoluthei name, with a share of the road and a place at the gate.
     offices:
-      Elder of Avoluthei: >-
-        Held by Kin of the Lineage. Head of the lineage, holding its lands and the pass it is named for, its memory and its share of what the island knows. Sits in the Council of the Island for the lineage and is its voice there.
-      Gatekeeper: >-
-        Held by Kin of the Lineage. Stands at the gate in the village, stops every traveler and asks for a lineage's word. A traveler without one is turned back, and the matter is not discussed.
-      Pass-Walker: >-
-        Held by Kin of the Lineage. Walks travelers over the top of the pass and keeps the cut steps, the rope bridges and the shelters below the crest. Walks the wind-stone with the custodians out of Mirthaan.
-      Keeper of the Gate: >-
-        Held by Kin of the Lineage. Holds the gate at the village and says who is admitted to the road; a traveler's lineage word is read at the gate and nowhere else.
-      Leader of the Walk: >-
-        Held by Kin of the Lineage. Chooses who leads an outsider over the Ring blindfolded, when the custodians give leave, and walks with the outsider from the last coastal valley to the terraces below the inner face.
-      Weaver of the Band: >-
-        Held by Kin of the Lineage. Weaves the band by which an outsider's eyes are bound for the crossing; the band is made in the village.
+      Elder of Avoluthei:
+        description: >-
+          Held by Kin of the Lineage. Head of the lineage, holding its lands and the pass it is named for, its memory and its share of what the island knows. Sits in the Council of the Island for the lineage and is its voice there.
+        heldBy: 2
+      Gatekeeper:
+        description: >-
+          Held by Kin of the Lineage. Stands at the gate in the village, stops every traveler and asks for a lineage's word. A traveler without one is turned back, and the matter is not discussed.
+        heldBy: 2
+      Pass-Walker:
+        description: >-
+          Held by Kin of the Lineage. Walks travelers over the top of the pass and keeps the cut steps, the rope bridges and the shelters below the crest. Walks the wind-stone with the custodians out of Mirthaan.
+        heldBy: 2
+      Keeper of the Gate:
+        description: >-
+          Held by Kin of the Lineage. Holds the gate at the village and says who is admitted to the road; a traveler's lineage word is read at the gate and nowhere else.
+        heldBy: 2
+      Leader of the Walk:
+        description: >-
+          Held by Kin of the Lineage. Chooses who leads an outsider over the Ring blindfolded, when the custodians give leave, and walks with the outsider from the last coastal valley to the terraces below the inner face.
+        heldBy: 2
+      Weaver of the Band:
+        description: >-
+          Held by Kin of the Lineage. Weaves the band by which an outsider's eyes are bound for the crossing; the band is made in the village.
+        heldBy: 2
   seat: avoluthei
   population: {actual: null}
   economy: []

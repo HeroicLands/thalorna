@@ -38,11 +38,11 @@ data:
 
 # Appearance {#appearance}
 
-Ilavoani Koathevoi is a 60-year-old woman who stands 5'2" tall with a light build. She has brown, deeply lined skin, gray hair pinned up, and dark brown eyes in a heart-shaped face. Her voice carries to the top of the round at Vaanari without being raised.
+Ilavoani Koathevoi is a 59-year-old woman who stands 5'2" tall with a light build. She has brown, deeply lined skin, gray hair pinned up, and dark brown eyes in a heart-shaped face. Her voice carries to the top of the round at Vaanari without being raised.
 
 # Dossier {#dossier}
 
-**Age 60. Market-Warden of Vaanari. Wants the Recitation of the southern shore to be one account that every household can sit through.**
+**Age 59. Market-Warden of Vaanari. Wants the Recitation of the southern shore to be one account that every household can sit through.**
 
 Ilavoani Koathevoi is the Market-Warden of [[place-vaanari|Vaanari]], the gathering town of the southern shore of [[place-klhrlake|the Bowl Lake]], in the district of [[affiliation-kulanoa|Kulanoa]]. She keeps the measures and market days of the market terraces, and on Recitation days she keeps the order of the round: who recites, in what order, and that nobody speaks over a household's account. The town's delegates have named her to the office at Dry-Turn many years running.
 

@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Khelassepu is a 47-year-old woman who stands 5'9" tall with a medium build. She has ebony skin, black hair, and brown eyes.
+Khelassepu is a 46-year-old woman who stands 5'9" tall with a medium build. She has ebony skin, black hair, and brown eyes.
 
 # Dossier {#dossier}
 

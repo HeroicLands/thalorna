@@ -427,7 +427,7 @@ Strenzha is a heavily built woman of 52, 5' 3", with brown skin, greying black h
 
 Strenzha is the Storm-Reader of the [[affiliation-hvarnguides|Hvarn]]: the reader of the eastern weather, whose refusal ends a day's travel. The Hvarn are the guide-people of the Eastern Reach, fewer, poorer and better connected than the Osket, keeping the two eastern crossings and supplying the one fort on the wall. She learned the reading from the woman who held the lookout stone before her.
 
-She is fifty-two and climbs to the lookout stone at dawn before anyone else is awake. The Hvarn people lives in the long house at [[place-nurvhrn|Nurvharn]] through the closed months, and her reading decides which days a hearth may send a guide up.
+She is fifty-one and climbs to the lookout stone at dawn before anyone else is awake. The Hvarn people lives in the long house at [[place-nurvhrn|Nurvharn]] through the closed months, and her reading decides which days a hearth may send a guide up.
 
 ## Psyche
 

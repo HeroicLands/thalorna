@@ -437,7 +437,7 @@ Rakshavan holds the office of **Senapavi** in [[affiliation-shikhalaya|Shikhalay
 
 ### The Present
 
-He is fifty-one and wears the Martial Council's green sash over a worn buff coat. The Council and the Priestly Court do not agree who is to be acclaimed after the present Maharava, and each argues from the reign of Jvalasundi. He wants the near and far chieftains held in one host until the acclamation is done, because a host that splits is a king chosen by the part that remains.
+He is fifty and wears the Martial Council's green sash over a worn buff coat. The Council and the Priestly Court do not agree who is to be acclaimed after the present Maharava, and each argues from the reign of Jvalasundi. He wants the near and far chieftains held in one host until the acclamation is done, because a host that splits is a king chosen by the part that remains.
 
 ## Psyche
 

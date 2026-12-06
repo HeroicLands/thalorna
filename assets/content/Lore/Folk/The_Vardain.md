@@ -5,7 +5,7 @@ type: lore
 subType: folk
 description: "The people of Vardanreach—the northern nation that kept the Khazari's friendship for millennia, conquered by Nordmen sixty years ago and now largely thralls, whose only free remnant lives in the mountain valleys."
 tags: []
-data: {packFolder: eilwith}
+data: {packFolder: eilwith, english: {demonym: "Vardain", reading: "VAR-dane", plural: "Vardain"}}
 ---
 
 **The Vardain** are a people of the north of [[place-eilwith|Eilwìth]], and their history divides sharply into what

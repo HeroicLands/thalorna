@@ -7,7 +7,10 @@ type: lore
 subType: folk
 description: "The Firstborn elder race: tall, immortal folk of forest and starlight, vanishingly rare and withdrawn from human affairs."
 tags: [lore, lineage]
-data: {packFolder: settinglore, culture: senaliclt}
+data:
+  packFolder: settinglore
+  culture: senaliclt
+  english: {demonym: "Senali", reading: "seh-NAH-lee", adjective: "Senalian", plural: "Senali"}
 ---
 
 Common Names

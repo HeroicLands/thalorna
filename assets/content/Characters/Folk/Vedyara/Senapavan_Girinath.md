@@ -437,7 +437,7 @@ Senapavan holds the office of **Senoni** in [[affiliation-rajeprjnpd|the Janpoda
 
 ### The Present
 
-He is forty-seven and leads the militia in the temple's courtyard on the feast-days. Rajepur has no army, and its security rests on Chendrapur's protection and the disapproval of any aggressor by the confederation's great gathering. The pilgrim crowds fill the hostel at the spring festival, and the watch is the militia's largest regular duty.
+He is forty-six and leads the militia in the temple's courtyard on the feast-days. Rajepur has no army, and its security rests on Chendrapur's protection and the disapproval of any aggressor by the confederation's great gathering. The pilgrim crowds fill the hostel at the spring festival, and the watch is the militia's largest regular duty.
 
 ## Psyche
 

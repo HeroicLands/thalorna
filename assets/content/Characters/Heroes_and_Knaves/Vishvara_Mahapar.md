@@ -462,7 +462,7 @@ Vishvara is a very tall man, 6'4" and heavy, with golden brown skin, black hair,
 
 Vishvara was born to a fishing family on the shore below [[place-nilatir|Nilatir]], where the [Nilachari]{.name data-type="place/feature"} meets the eastern sea, the son of [Mahapar the Elder]{.name data-type="being/npc"}. At twelve he was taken on as a cabin boy aboard [The Merchant's Fortune]{.name data-type="vehicle"} under Captain [[being-samuratrat|Samurat Ratamar]], a master of exacting standards. Over twenty years he rose to rigger, mate and first mate and learned navigation by the stars and currents, how to stow a hold and how to keep a crew working in bad weather.
 
-When Samurat retired, Vishvara was offered the command and declined it. For five years he has hired out to merchant captains who want a seaman of his judgment. He is thirty-seven and looks older.
+When Samurat retired, Vishvara was offered the command and declined it. For five years he has hired out to merchant captains who want a seaman of his judgment. He is thirty-six and looks older.
 
 ## The Yards at Nilatir
 

@@ -40,24 +40,42 @@ data:
         description: >-
           Hereditary sovereign over the three temple-cities, holding them by descent and by the gods' sanction alike.
     offices:
-      High Priest: >-
-        Head of one of the three great temple-cities, ruling its lands, its granaries and its people. Held by an Exalted One.
-      Temple Steward: >-
-        Administrator of a temple's estates, herds and workshops. Held by an Honored One or an Exalted One.
-      Granary-Keeper: >-
-        Warden of the stores on which the cities live between harvests, and the realm's true measure of power. Held by an Honored One or an Exalted One.
-      Priest: >-
-        Ordained to the rites of a temple, holding authority over its dependents and its lands. Held by an Honored One or an Exalted One.
-      Chief Scribe: >-
-        Keeper of the temple registers—tribute owed, labor due, land held. Held by an Honored One.
-      Captain of the Host: >-
-        Commander of the king's armed men, drawn from the cities and the tribes together. Held by an Exalted One.
-      Tribute-Warden: >-
-        Collector of the rural tribes' dues, traveling with an escort and a scribe. Held by an Honored One.
-      Oracle: >-
-        Speaker of the god's answer, consulted before any royal undertaking of consequence. Held by an Honored One or an Exalted One.
-      Warden of the Frontier: >-
-        Holder of a border district, charged with the tribes beyond it. Held by an Exalted One.
+      High Priest:
+        description: >-
+          Head of one of the three great temple-cities, ruling its lands, its granaries and its people. Held by an Exalted One.
+        heldBy: 4
+      Temple Steward:
+        description: >-
+          Administrator of a temple's estates, herds and workshops. Held by an Honored One or an Exalted One.
+        heldBy: 3
+      Granary-Keeper:
+        description: >-
+          Warden of the stores on which the cities live between harvests, and the realm's true measure of power. Held by an Honored One or an Exalted One.
+        heldBy: 3
+      Priest:
+        description: >-
+          Ordained to the rites of a temple, holding authority over its dependents and its lands. Held by an Honored One or an Exalted One.
+        heldBy: 3
+      Chief Scribe:
+        description: >-
+          Keeper of the temple registers—tribute owed, labor due, land held. Held by an Honored One.
+        heldBy: 3
+      Captain of the Host:
+        description: >-
+          Commander of the king's armed men, drawn from the cities and the tribes together. Held by an Exalted One.
+        heldBy: 4
+      Tribute-Warden:
+        description: >-
+          Collector of the rural tribes' dues, traveling with an escort and a scribe. Held by an Honored One.
+        heldBy: 3
+      Oracle:
+        description: >-
+          Speaker of the god's answer, consulted before any royal undertaking of consequence. Held by an Honored One or an Exalted One.
+        heldBy: 3
+      Warden of the Frontier:
+        description: >-
+          Holder of a border district, charged with the tribes beyond it. Held by an Exalted One.
+        heldBy: 4
   seat: zarhanis
   population: {actual: 4000000}
   territorial_population: {actual: 4000000}

@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Theqas is a 40-year-old woman who stands 5'8" tall with a medium build. She has tawny skin, black hair, and brown eyes.
+Theqas is a 39-year-old woman who stands 5'8" tall with a medium build. She has tawny skin, black hair, and brown eyes.
 
 # Dossier {#dossier}
 

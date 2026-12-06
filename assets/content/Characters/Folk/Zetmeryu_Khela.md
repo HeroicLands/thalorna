@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Zetmeryu-Khela is a 42-year-old man who stands 6'0" tall with a heavy build. He has tawny skin, black hair, and hazel eyes.
+Zetmeryu-Khela is a 41-year-old man who stands 6'0" tall with a heavy build. He has tawny skin, black hair, and hazel eyes.
 
 # Dossier {#dossier}
 

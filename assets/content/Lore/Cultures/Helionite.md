@@ -37,6 +37,7 @@ data:
     - name: "strátimor"
       definition: "Elected commander of a city-state's forces by land and sea, re-electable without limit"
       common: true
+    - {name: "kléandir"}
   appearanceProfile:
     frame: {light: 3, medium: 6, heavy: 2}
     eye_color: {hazel: 4, brown: 4, dark_brown: 2, blue: 2, grey: 1, amber: 1, green: 1}
@@ -50,6 +51,7 @@ data:
     brow: {arched: 3, straight: 3, bushy: 3, heavy: 1}
     mouth: {full: 3, thin: 3, wide: 1, small: 1}
     height: {female: {min: 5' 3", max: 6' 1"}, male: {min: 5' 6", max: 6' 6"}}
+  english: {demonym: "Helionite", reading: "HEE-lee-uh-nite", land: "Helionis"}
 
 # terran_analog: "Greece, Bulgaria, North Macedonia and Albania (the Aegean and southern Balkan sphere of philosopher city-states and merchant confederations). Carries over: rival cities that unite for shared festivals and defense, agora debate, public athletics and theater, educated female companions (hetairai). Departs: seven cities, three of them leading, one a democratic naval power, with an academy at Kalidria that trains the companions as political agents across the region."
 ---

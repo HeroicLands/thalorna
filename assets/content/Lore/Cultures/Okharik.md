@@ -32,6 +32,26 @@ data:
     - name: "zohira"
       definition: "The intermediary spirits of fertility, storm, river, death and the hunt, servants of the Eternal Flame"
       common: true
+    - name: "Ambelari Zheking"
+      definition: '"Prophet of Light": the temple master at Zarhanis, keeper of dreams, visions and communion with the ancestors'
+    - name: "Korthari Nkaring"
+      definition: '"Warden of the Flame": the single holder at Vuthraka who joins the rule of the town to command of the realm''s armies in war'
+    - name: "Korthari Zohiring"
+      definition: '"Guardian of Spirits": the senior office at Zarhanis charged with the passage of the soul after death, and the temple''s point of friction with the Bone-Readers'
+    - name: "kwendari zohiring"
+      definition: '"Teacher of the spirit": a shaman who has survived the Spirit Hunt, is bound to the zohira and can commune with them, interpret their will and intercede for the people; held for life and outside every temple'
+    - name: "Kwendelo Nkaring"
+      definition: '"Student of the Flame": the initiate rank of the Eternal Flame, the one title the three cities share'
+    - name: "Ndumbari Zhabing"
+      definition: '"Master of the Market": the temple master at Kaljekor, whose temple doubles as the marketplace, and keeper of the Scales on which trade oaths are sworn'
+    - name: "Ngolu Nkaring"
+      definition: '"Council of Fire": the priest-nobles who rule Kaljekor together'
+    - name: "shurem"
+      definition: '"Ash": a person put out of the Flame, whom no temple receives, who is given no ashmark at a passage and whose fire is not reckoned descended from the First Ember'
+    - name: "Talithari Nkaring"
+      definition: '"Scholar of the Fire": the ordained priest of Zarhanis'
+    - name: "Zhonkari Nkaring"
+      definition: '"Commander of Fire": the temple master at Vuthraka who holds the Warden''s Brand and conducts the Trial of Flames'
   appearanceProfile:
     frame: {scant: 1, light: 5, medium: 3}
     eye_color: {dark_brown: 6, brown: 3, black: 1}
@@ -47,6 +67,7 @@ data:
     brow: {arched: 3, straight: 3, thin: 2, bushy: 1}
     mouth: {full: 4, thin: 2, wide: 2, small: 1}
     height: {female: {min: 5' 5", max: 6' 1"}, male: {min: 5' 9", max: 6' 5"}}
+  english: {demonym: "Okharyn", reading: "oh-KAR-in", plural: "Okharyn", land: "Okharis"}
 
 # terran_analog: "A rain-fed North Africa in the west and the Sahel in the east (pastoral savanna with temple-city trading centers). Carries over: nomadic grazing clans and fixed temple-cities that depend on each other, metal-craft and entrepôt trade, arranged marriage as an alliance of grazing rights. Departs: a three-flame faith served from three temple-cities, with a pyramid and pilgrimage tradition."
 ---

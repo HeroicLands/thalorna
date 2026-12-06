@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Zebenra Zu'Zekenu is a 42-year-old man who stands 5'9" tall with a medium build. He has dark brown skin, black hair, and brown eyes.
+Zebenra Zu'Zekenu is a 41-year-old man who stands 5'9" tall with a medium build. He has dark brown skin, black hair, and brown eyes.
 
 # Dossier {#dossier}
 

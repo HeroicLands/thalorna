@@ -41,24 +41,42 @@ data:
         description: >-
           Senior elder of a lineage, holding its apprentices and its practice, and sitting in the Council of Elders at the Stone of Ranaz at the season-turns.
     offices:
-      Vessel of Bazhrámish: >-
-        Recognized at the Stone of Ranaz by the assent of the gathered senior shamans, and the most politically consequential thing the cults do. Held by a Pevrogar or a Ruzhogar.
-      Ruzhogar: >-
-        Senior elder of one lineage and a member of the Council of Elders, which deliberates on what affects all five. Held by a Ruzhogar.
-      Zevrogar: >-
-        Wind-Reader—divinatory specialist who reads the wind for omens and the subtler signs of the god's mood. The largest lineage. Held by a Pevrogar or a Ruzhogar.
-      Belgogar: >-
-        Rain-Caller—conducts the great rain-rituals at the season-turns and the emergency rites in drought. The most ritually elaborate lineage. Held by a Pevrogar or a Ruzhogar.
-      Qeshvi: >-
-        Lightning-Marked—touched directly by the god, usually by vision or prophetic seizure and rarely by literal lightning, in which case the survivor's standing is higher still. The smallest lineage and the most prestigious. Held by a Pevrogar or a Ruzhogar.
-      Ghuzmogar: >-
-        Storm-Walker—walks into storms to read them from within, and reads the great seasonal weather-systems. Demanding and dangerous. Held by a Pevrogar or a Ruzhogar.
-      Sehvogar: >-
-        Voice-Bearer—orator and reciter, carrying the standing repertoire of myth, hymn and ritual formula, and training apprentices in it. Held by a Pevrogar or a Ruzhogar.
-      Camp Practitioner: >-
-        The resident wind-reader or rain-caller seated in every Dunhari encampment of consequence, who conducts its births, deaths, marriages and war-rituals. Held by a Pevrogar.
-      Keeper of the Marked Stones: >-
-        Holds, between gatherings, the marked stones by which the Warrior's Circle chooses its Voice of the Quarter—a small function of real constitutional weight. Held by a Ruzhogar.
+      Vessel of Bazhrámish:
+        description: >-
+          Recognized at the Stone of Ranaz by the assent of the gathered senior shamans, and the most politically consequential thing the cults do. Held by a Pevrogar or a Ruzhogar.
+        heldBy: 3
+      Ruzhogar:
+        description: >-
+          Senior elder of one lineage and a member of the Council of Elders, which deliberates on what affects all five. Held by a Ruzhogar.
+        heldBy: 4
+      Zevrogar:
+        description: >-
+          Wind-Reader—divinatory specialist who reads the wind for omens and the subtler signs of the god's mood. The largest lineage. Held by a Pevrogar or a Ruzhogar.
+        heldBy: 3
+      Belgogar:
+        description: >-
+          Rain-Caller—conducts the great rain-rituals at the season-turns and the emergency rites in drought. The most ritually elaborate lineage. Held by a Pevrogar or a Ruzhogar.
+        heldBy: 3
+      Qeshvi:
+        description: >-
+          Lightning-Marked—touched directly by the god, usually by vision or prophetic seizure and rarely by literal lightning, in which case the survivor's standing is higher still. The smallest lineage and the most prestigious. Held by a Pevrogar or a Ruzhogar.
+        heldBy: 3
+      Ghuzmogar:
+        description: >-
+          Storm-Walker—walks into storms to read them from within, and reads the great seasonal weather-systems. Demanding and dangerous. Held by a Pevrogar or a Ruzhogar.
+        heldBy: 3
+      Sehvogar:
+        description: >-
+          Voice-Bearer—orator and reciter, carrying the standing repertoire of myth, hymn and ritual formula, and training apprentices in it. Held by a Pevrogar or a Ruzhogar.
+        heldBy: 3
+      Camp Practitioner:
+        description: >-
+          The resident wind-reader or rain-caller seated in every Dunhari encampment of consequence, who conducts its births, deaths, marriages and war-rituals. Held by a Pevrogar.
+        heldBy: 3
+      Keeper of the Marked Stones:
+        description: >-
+          Holds, between gatherings, the marked stones by which the Warrior's Circle chooses its Voice of the Quarter—a small function of real constitutional weight. Held by a Ruzhogar.
+        heldBy: 4
   seat: null
   range: [dunhardsrtrgn]
   population: {actual: null}
@@ -102,7 +120,7 @@ The Storm Cults recognize five working lineages, each focused on a distinct prac
 - [The Storm-Walkers]{.name data-type="affiliation"} (_Ghuzmogar_)—physical practitioners; walk into the storms to interpret them from within; specialty includes the reading of the great seasonal weather-systems. A demanding and dangerous practice.
 - [The Voice-Bearers]{.name data-type="affiliation"} (_Sehvogar_)—orators and reciters; carry the cults' standing repertoire of myth, hymn, and ritual formula; train the apprentices in textual matters.
 
-Each lineage has its own internal hierarchy: apprentice (_hamelogar_), recognized practitioner (_pevrogar_), senior elder (_ruzhogar_). Cross-lineage gatherings occur at the season-turns at the Stone of Ranaz, where the [Council of Elders]{.name data-type="affiliation/governmental"} (the assembled senior elders of all five lineages) deliberates on matters affecting the cults as a whole—most importantly, the recognition of vessels.
+Each lineage has its own internal hierarchy: apprentice (_hamelogar_), recognized practitioner (pevrogar), senior elder (ruzhogar). Cross-lineage gatherings occur at the season-turns at the Stone of Ranaz, where the [Council of Elders]{.name data-type="affiliation/governmental"} (the assembled senior elders of all five lineages) deliberates on matters affecting the cults as a whole—most importantly, the recognition of vessels.
 
 ## Notable Members
 

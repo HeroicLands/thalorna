@@ -29,10 +29,14 @@ data:
         description: >-
           A shaman of a tribe whose ground meets the wood, seated for that tribe and speaking for its standing with the Kindred of the forest, to advise and not to bind.
     offices:
-      Speaker of the Moot: >-
-        Held by one Shaman of the Moot, named by the others at the first sitting of the year. Keeps the order of speaking and speaks for no tribe, his own included.
-      Carrier to Ethalosse: >-
-        Held by one Shaman of the Moot. Carries to the stone court what the Moot has agreed, exactly, and brings back what is said there, adding nothing.
+      Speaker of the Moot:
+        description: >-
+          Held by one Shaman of the Moot, named by the others at the first sitting of the year. Keeps the order of speaking and speaks for no tribe, his own included.
+        heldBy: 2
+      Carrier to Ethalosse:
+        description: >-
+          Held by one Shaman of the Moot. Carries to the stone court what the Moot has agreed, exactly, and brings back what is said there, adding nothing.
+        heldBy: 2
   seat: eshalshldg
   population: {actual: null}
   economy: []

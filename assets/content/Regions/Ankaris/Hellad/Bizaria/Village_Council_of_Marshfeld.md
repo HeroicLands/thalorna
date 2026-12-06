@@ -24,8 +24,12 @@ data:
         description: >-
           Lives in Marshfeld under its council.
     offices:
-      "Elder Magistrate": "Senior figure of the village council, held by a Resident."
-      "Village Councilor": "Member of the village council, held by a Resident; the council contracts a mercenary each year to protect the village against bandits and raiders."
+      "Elder Magistrate":
+        description: "Senior figure of the village council, held by a Resident."
+        heldBy: 1
+      "Village Councilor":
+        description: "Member of the village council, held by a Resident; the council contracts a mercenary each year to protect the village against bandits and raiders."
+        heldBy: 1
   seat: marshfeld
   population: {actual: null}
   territorial_population: {actual: 300}

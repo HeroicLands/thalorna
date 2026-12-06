@@ -502,7 +502,7 @@ data:
 sohl: {system: {commonSkills: [varokhlng]}}
 ---
 
-The **Vristwald Village Council** is the form of government every Varokh village of the [[place-vrystwald|Vristwald]] shares and none shares with another. Three seats govern a village: the Shaman, the War Chief and the Other Chief. The Shaman holds the strongest, and the other two elders keep their own authority. Each village has its own council, and no village commands the next one along the forest tracks. The wider web of independent villages is [[affiliation-vrystwldtrbs|Vristwald Tribes]]. Its territorial population is the Vristwald's own, about five hundred thousand people, most of them in villages beyond those named here.
+The **Vristwald Village Council** is the form of government every Varokh village of the [[place-vrystwald|Vristwald]] shares and none shares with another. Three seats govern a village: the Shaman, the War Chief and the Other Chief. Which seat is the strongest differs from village to village, and the other two elders keep their own authority. Each village has its own council. The wider web of independent villages is [[affiliation-vrystwldtrbs|Vristwald Tribes]]. Its territorial population is the Vristwald's own, about five hundred thousand people, most of them in villages beyond those named here.
 
 ## The Council Now {#present}
 

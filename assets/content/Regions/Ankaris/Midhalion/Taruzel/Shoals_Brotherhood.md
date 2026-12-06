@@ -34,14 +34,22 @@ data:
         description: >-
           A Brother who fought in the Shoals in the war. The Elders read the Qatilush aloud at every muster, settle any quarrel over what it means, and sit in judgment on a Brother accused under it.
     offices:
-      Caller: >-
-        Held by a Brother or an Elder, elected at the spring muster for the sailing season. Commands the Brotherhood's boats in a fight and in a chase, signals the crews by horn, and has no more say than any Brother at anchor.
-      Keeper of the Lots: >-
-        Held by a Brother, elected at the spring muster. Keeps the tally of every taking, draws the lots that divide it, and pays the dead's share to their families ashore.
-      Master of the Divers: >-
-        Held by a Brother, named by the divers themselves. Runs the diving on the wrecks of the squadron and answers to the muster for every piece of metal that comes up.
-      Reader of the Keeping: >-
-        Held by an Elder, chosen by the Elders. Keeps the Qatilush by heart, reads it at the muster and at every swearing, and speaks first when a Brother is judged.
+      Caller:
+        description: >-
+          Held by a Brother or an Elder, elected at the spring muster for the sailing season. Commands the Brotherhood's boats in a fight and in a chase, signals the crews by horn, and has no more say than any Brother at anchor.
+        heldBy: 2
+      Keeper of the Lots:
+        description: >-
+          Held by a Brother, elected at the spring muster. Keeps the tally of every taking, draws the lots that divide it, and pays the dead's share to their families ashore.
+        heldBy: 2
+      Master of the Divers:
+        description: >-
+          Held by a Brother, named by the divers themselves. Runs the diving on the wrecks of the squadron and answers to the muster for every piece of metal that comes up.
+        heldBy: 2
+      Reader of the Keeping:
+        description: >-
+          Held by an Elder, chosen by the Elders. Keeps the Qatilush by heart, reads it at the muster and at every swearing, and speaks first when a Brother is judged.
+        heldBy: 3
   seat: null
   range: [tamzirshoals]
   population: {actual: 400}

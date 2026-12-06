@@ -38,11 +38,11 @@ data:
 
 # Appearance {#appearance}
 
-Vaeluani Theinuvael is a 38-year-old woman who stands 5'6" tall with a light build. She has tawny skin, weathered and browned by the sea, black hair in a single braid, and brown eyes in a long face. She wears a diver's knife of reef shell on a cord round her neck and has not dived in years.
+Vaeluani Theinuvael is a 37-year-old woman who stands 5'6" tall with a light build. She has tawny skin, weathered and browned by the sea, black hair in a single braid, and brown eyes in a long face. She wears a diver's knife of reef shell on a cord round her neck and has not dived in years.
 
 # Dossier {#dossier}
 
-**Age 38. Market-Warden of Kalorakaan. Wants the boats of the west coast to stop going down on reefs their crews know.**
+**Age 37. Market-Warden of Kalorakaan. Wants the boats of the west coast to stop going down on reefs their crews know.**
 
 Vaeluani Theinuvael is the Market-Warden of [[place-kalorakaan|Kalorakaan]], the town of the west coast where the road from [[place-klhrwstsddl|the Western Saddle]] comes down to the sea, and the seat of the district of [[affiliation-theivao|Theivao]]. She keeps the measures and market days, credits each household for the wood it brings to the great hearth, and settles disputes on the market tier. The town's delegates named her at Dry-Turn for one year.
 

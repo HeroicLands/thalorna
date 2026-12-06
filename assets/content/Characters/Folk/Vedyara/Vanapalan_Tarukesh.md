@@ -425,7 +425,7 @@ Vanapalan is a slight man of 46, 5' 9", with medium skin, dark brown hair and da
 
 ## Background
 
-Vanapalan is the Vanapalda of the [[affiliation-bhrvdvbhon|Forest Estates]]: the warden who walks an estate's bounds, marks the trees that may be felled and turns back anyone gathering without a license. He is forty-six, slight, in a ranger's green coat, and walks the estate's bounds with a marking-axe near [[place-bharavaban|the Bharava Forest]]. A Vanapalda walks the bounds and asks to see the license; nobody in the estates has authority to do more than that.
+Vanapalan is the Vanapalda of the [[affiliation-bhrvdvbhon|Forest Estates]]: the warden who walks an estate's bounds, marks the trees that may be felled and turns back anyone gathering without a license. He is forty-five, slight, in a ranger's green coat, and walks the estate's bounds with a marking-axe near [[place-bharavaban|the Bharava Forest]]. A Vanapalda walks the bounds and asks to see the license; nobody in the estates has authority to do more than that.
 
 A Shetrapalda of one estate refuses every license for an old stand of hardwood, and a chapter of the Agmi-pantra means to cross the estates in the dry season to burn the City That Kept Its Dead. The forest has no army to turn it back, and he is the one who asks to see the license.
 

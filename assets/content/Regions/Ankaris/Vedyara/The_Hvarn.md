@@ -38,20 +38,34 @@ data:
         description: >-
           Entrusted with a crossing of the Reach alone, and answerable to the council for whoever does not come back.
     offices:
-      Winter-speaker: >-
-        Presiding officer of the council that sits at Nurvharn through the closed months, chosen from among the hearth-heads, holding the order of speaking and no authority when the council rises. Held by a Hearth-kin or above.
-      Hearth-head: >-
-        Head of a winter hearth, answerable for its people and its share of the crossings. Held by a Hearth-kin or above.
-      Reach-guide: >-
-        Holder of a crossing of the Eastern Reach for the season it is assigned to him. Held by a Reach-guide.
-      Turn-keeper: >-
-        Keeper of the rotation by which the crossings are shared out, and of the debts it leaves between hearths. Held by a Hearth-kin or above.
-      Storm-Reader: >-
-        Reader of the eastern weather, whose refusal ends a day's travel. Held by a Roadwalker or a Reach-guide.
-      Fort-carrier: >-
-        Holder of the contract by which the garrison on the col is fed, and the one Hvarn who deals with lowland officers. Held by a Hearth-kin or above.
-      Bone-bringer: >-
-        Recoverer of the dead from the gorges, and keeper of where each was found. Held by a Roadwalker or a Reach-guide.
+      Winter-speaker:
+        description: >-
+          Presiding officer of the council that sits at Nurvharn through the closed months, chosen from among the hearth-heads, holding the order of speaking and no authority when the council rises. Held by a Hearth-kin or above.
+        heldBy: 2
+      Hearth-head:
+        description: >-
+          Head of a winter hearth, answerable for its people and its share of the crossings. Held by a Hearth-kin or above.
+        heldBy: 2
+      Reach-guide:
+        description: >-
+          Holder of a crossing of the Eastern Reach for the season it is assigned to him. Held by a Reach-guide.
+        heldBy: 5
+      Turn-keeper:
+        description: >-
+          Keeper of the rotation by which the crossings are shared out, and of the debts it leaves between hearths. Held by a Hearth-kin or above.
+        heldBy: 2
+      Storm-Reader:
+        description: >-
+          Reader of the eastern weather, whose refusal ends a day's travel. Held by a Roadwalker or a Reach-guide.
+        heldBy: 4
+      Fort-carrier:
+        description: >-
+          Holder of the contract by which the garrison on the col is fed, and the one Hvarn who deals with lowland officers. Held by a Hearth-kin or above.
+        heldBy: 2
+      Bone-bringer:
+        description: >-
+          Recoverer of the dead from the gorges, and keeper of where each was found. Held by a Roadwalker or a Reach-guide.
+        heldBy: 4
   seat: nurvhrn
   population: {actual: 9000}
   territorial_population: {actual: 9000}
@@ -64,6 +78,7 @@ data:
     shikhalaya: unaligned
     tantsouempr: unaligned
   packFolder: vedyara
+  english: {demonym: "Hvarn", reading: "HVARN", plural: "Hvarn"}
 sohl: {system: {commonSkills: [hvarnlng]}}
 ---
 

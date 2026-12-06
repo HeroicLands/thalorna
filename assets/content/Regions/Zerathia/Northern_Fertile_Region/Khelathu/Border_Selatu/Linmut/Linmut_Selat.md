@@ -36,7 +36,7 @@ The boatmen who shoot the rapids report the river's stage to the toll-house befo
 : the mainland landing town opposite the river-island fortress of Linmut, in Linmut Selat
 
 The villages and estate-towns
-: a few hundred to a few thousand people each, clustered on the cultivable ground and the temple estates.
+: the east-bank farming villages whose grain and vegetables cross to the fortress by ferry, and the estate-towns along the banks, from a few hundred to a few thousand people each.
 
 ## See Also {#see-also}
 

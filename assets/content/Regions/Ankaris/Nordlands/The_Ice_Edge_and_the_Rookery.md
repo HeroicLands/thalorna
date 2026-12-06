@@ -8,7 +8,7 @@ tags: [asguardian]
 data: {packFolder: nordlands, culture: nordheimnclt}
 ---
 
-In The Ice-Edge and the Rookery, ice gives warning before it goes, and the men who drown are the ones who were too busy to listen. The _dvon_ (seal) feeds more northern households than the whale does, because a whale comes when it chooses and a seal can be gone out and fetched. The hunt has two grounds and two seasons: the _skelfur_ (ice-edge) at the end of winter, and the _dvonvangur_ (rookery) in autumn.
+The _dvon_ (seal) feeds more northern households than the whale does, because a whale comes when it chooses and a seal can be gone out and fetched. The hunt has two grounds and two seasons: the _skelfur_ (ice-edge) at the end of winter, and the _dvonvangur_ (rookery) in autumn.
 
 ## The Ice-Edge
 

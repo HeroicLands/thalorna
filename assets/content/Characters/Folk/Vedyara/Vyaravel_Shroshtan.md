@@ -426,7 +426,7 @@ Vyaravel holds the office of **Shroshtin** in [[affiliation-adanshreni|the Adans
 
 ### The Present
 
-He is sixty-four and wears dark cotton and a silver chain, receiving guests at [[place-chendrapur2|the Moon City]] with a low table between them and a lamp in the middle. Most of the work in any year is the work of renewal, and a charter is kept clean by what the shrena hands to the magistrates and by what it is never seen to do.
+He is sixty-three and wears dark cotton and a silver chain, receiving guests at [[place-chendrapur2|the Moon City]] with a low table between them and a lamp in the middle. Most of the work in any year is the work of renewal, and a charter is kept clean by what the shrena hands to the magistrates and by what it is never seen to do.
 
 ## Psyche
 

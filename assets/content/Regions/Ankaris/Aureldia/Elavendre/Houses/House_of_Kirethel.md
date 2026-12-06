@@ -29,12 +29,18 @@ data:
         description: >-
           Born into the house of Kírethel, or married into it, and sung in its line at the feast. In the kingdom, one Of the Blood stands as a Prince or Princess of the Blood.
     offices:
-      Head of the House of Kírethel: >-
-        Held by one Of the Blood. The reigning monarch: holds the house's proof of descent, names its bard, and sits at its feasts in the first seat.
-      Heir of Kírethel: >-
-        Held by one Of the Blood. The monarch's eldest child, who is crowned on the monarch's death and swears the Tree-Line oath at the crowning.
-      Bard of the House: >-
-        Held by one Of the Household who is a Bard of the Colleges. Sings the line at the house's feasts exactly as the Colleges proved it.
+      Head of the House of Kírethel:
+        description: >-
+          Held by one Of the Blood. The reigning monarch: holds the house's proof of descent, names its bard, and sits at its feasts in the first seat.
+        heldBy: 2
+      Heir of Kírethel:
+        description: >-
+          Held by one Of the Blood. The monarch's eldest child, who is crowned on the monarch's death and swears the Tree-Line oath at the crowning.
+        heldBy: 2
+      Bard of the House:
+        description: >-
+          Held by one Of the Household who is a Bard of the Colleges. Sings the line at the house's feasts exactly as the Colleges proved it.
+        heldBy: 1
   seat: beravel
   population: {actual: null}
   economy: []

@@ -430,7 +430,7 @@ Veshantar holds the office of **Purohata** in [[affiliation-chendrapur|Chendrapu
 
 ### The Present
 
-He is sixty-six and keeps a small brass sighting-tube in a pocket sewn inside the sleeve. The Ganoka follows the year the reckoners compute, and he holds the temple's sighting, so the hour of the season's first sailing depends on which of them the Maharava declares. The pilots' queue forms behind his answer.
+He is sixty-five and keeps a small brass sighting-tube in a pocket sewn inside the sleeve. The Ganoka follows the year the reckoners compute, and he holds the temple's sighting, so the hour of the season's first sailing depends on which of them the Maharava declares. The pilots' queue forms behind his answer.
 
 ## Psyche
 

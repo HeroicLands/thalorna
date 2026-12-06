@@ -38,7 +38,7 @@ data:
 
 # Appearance {#appearance}
 
-Gethor Iqe'Leru is a 44-year-old man who stands 5'11" tall with a medium build. He has dark brown skin, dark brown hair, and brown eyes.
+Gethor Iqe'Leru is a 43-year-old man who stands 5'11" tall with a medium build. He has dark brown skin, dark brown hair, and brown eyes.
 
 # Dossier {#dossier}
 

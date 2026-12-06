@@ -374,7 +374,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Gáberos stands 5'9" with a light, lean build—narrow in the shoulders and spare in the limbs, the frame of a runner rather than a brawler. His dark brown hair is thinning at the crown and kept cropped close, and his warm brown eyes are set in a bronzed, warm-skinned face that carries the permanent squint of a man who has spent decades patrolling sun-baked [[lore-helioniteclt|Helionite]] streets. His features are sharp and angular: a hawkish nose, prominent cheekbones, a thin-lipped mouth above a clean-shaven chin. At thirty-nine, he moves with a careful economy that suggests old injuries he does not discuss. He wears a light linen tunic over padded armor, sandals rather than boots in the Helionite fashion, and carries a short sword and wooden truncheon on a worn leather belt.
+Gáberos stands 5'9" with a light, lean build—narrow in the shoulders and spare in the limbs, the frame of a runner rather than a brawler. His dark brown hair is thinning at the crown and kept cropped close, and his warm brown eyes are set in a bronzed, warm-skinned face that carries the permanent squint of a man who has spent decades patrolling sun-baked [[lore-helioniteclt|Helionite]] streets. His features are sharp and angular: a hawkish nose, prominent cheekbones, a thin-lipped mouth above a clean-shaven chin. At thirty-eight, he moves with a careful economy that suggests old injuries he does not discuss. He wears a light linen tunic over padded armor, sandals rather than boots in the Helionite fashion, and carries a short sword and wooden truncheon on a worn leather belt.
 
 # Dossier {#dossier}
 
@@ -382,7 +382,7 @@ Gáberos was born into a scholarly family in [[place-helionis|Helionis]] and gre
 
 The agorin is not ordinary guard work. A patrolman there must follow a commercial dispute to its point, see when a debate is turning into incitement, and hold merchants and philosophers to the same law. Gáberos was good at it, and he became known as the guard who explains the law before he enforces it and will argue a case with the man he has stopped.
 
-At thirty-nine he is the senior patrol commander of the agorin. Merchants respect him because he understands a contract, and scholars because he can follow an argument. He keeps order by persuasion and uses force last. He keeps himself clean-shaven and neat, as Helionite custom expects of a man in public office.
+At thirty-eight he is the senior patrol commander of the agorin. Merchants respect him because he understands a contract, and scholars because he can follow an argument. He keeps order by persuasion and uses force last. He keeps himself clean-shaven and neat, as Helionite custom expects of a man in public office.
 
 ## Psyche
 

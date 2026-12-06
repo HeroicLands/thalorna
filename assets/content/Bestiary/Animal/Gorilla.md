@@ -3,7 +3,7 @@ shortcode: gorilla
 name: {full: Gorilla}
 type: being
 subType: creature
-description: "A massive, intelligent forest primate living in silverback-led troops, peaceful until provoked, when its defending alpha becomes a nightmare of muscle."
+description: "A broad-shouldered gorilla with a brown crown looks out from under a heavy brow."
 tags: [animal, creature]
 data: {packFolder: animals, icon: sohl-none-icon-gorilla, templatePriority: 0}
 sohl:
@@ -425,7 +425,7 @@ sohl:
 
 ![[gorilla|Gorilla]]{float=top-left}
 
-The undergrowth ahead of you is being crushed flat by something heavy and slow. A strong, musty smell like a stable comes down the slope. Then a great black shape rises at the edge of the thicket, seven feet tall, with a silver saddle across its back and arms that hang to its knees. It stands very still, looking at you under a heavy brow, and then it drums its chest, a hollow, ringing sound that goes on and on.
+Short brown hair covers the crown and darkens along the sides of the gorilla's face. Deep-set brown eyes lie under a heavy ridge of brow. Below the broad, flat nose the lips meet in a long crease. Dark hair covers the rounded shoulders.
 
 # Dossier {#dossier}
 

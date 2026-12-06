@@ -3,7 +3,7 @@ shortcode: crane
 name: {full: Crane, en: [Celestial Crane]}
 type: being
 subType: creature
-description: "A tall, elegant wading bird of temperate wetlands, so revered in imperial culture that harming one carries legal punishment."
+description: "A white crane with a crimson crown and a dark mask holds its long bill at a downward angle."
 tags: [animal, creature, image-needed]
 data: {packFolder: animals, icon: sohl-none-icon-pawprint, templatePriority: 0}
 sohl:
@@ -231,7 +231,7 @@ sohl:
 
 ![[crane|Crane]]{float=top-left}
 
-The pool is mirror-flat in the morning light, and in the shallows two tall white birds stand facing each other. One bows, the long neck sweeping low, and the other leaps straight up with its wings spread and drops back down. A cloud of reeds goes spinning into the air from a beak. Their trumpeting rolls across the water and comes back from the far shore.
+A long white neck rises from the curve of the crane's shoulder. Crimson skin covers the crown. A dark patch frames the pale yellow eye and runs down the cheek to the base of the long, pointed bill.
 
 # Dossier {#dossier}
 
