@@ -55,7 +55,7 @@ data:
   economy: []
   lore: []
   parents: []
-  relations: {}
+  relations: {angaros: nemesis}
   packFolder: ashaian
 sohl: {system: {commonSkills: []}}
 ---

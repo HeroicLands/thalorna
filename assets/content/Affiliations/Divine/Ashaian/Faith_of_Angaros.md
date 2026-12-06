@@ -42,7 +42,7 @@ data:
   economy: []
   lore: [angarosdty]
   parents: [ashanpnthn]
-  relations: {ashanpnthn: aligned}
+  relations: {ashanpnthn: nemesis}
   packFolder: ashaian
 sohl: {system: {commonSkills: []}}
 ---
