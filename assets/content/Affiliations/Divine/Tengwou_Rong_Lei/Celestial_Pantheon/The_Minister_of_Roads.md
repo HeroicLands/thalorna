@@ -3,7 +3,7 @@ shortcode: wodou
 name: {full: The Minister of Roads, en: [The Bureau of Passage], tant: [Wodou, Dou Sei]}
 type: affiliation
 subType: faithtradition
-description: "Transit."
+description: "The Bureau of Passage in the Celestial Order, which governs every road, river and crossing, and the boundaries between classified places."
 tags: [pantheon]
 data:
   banner: faithbnr
@@ -78,14 +78,9 @@ Domain
 Parent
 : [[affiliation-tengwouronglei|Tengwou Rong Lei]]
 
-In Wodou's teaching, Dou Sei administers movement between classified regions—which, in a cosmos where a boundary is a
-real administrative object, means it administers the boundaries themselves. Its Douzhi keep the
-waymarks that say where one classification ends and the next begins.
+Every road, river and trade route in the empire falls under Wodou's jurisdiction, and a traveler who leaves an offering at a roadside shrine is filing a transit petition for safe passage. Dou Sei, the Bureau of Passage, governs movement between classified spaces: travel, the passage of petitions between bureaus, the movement of souls after death and the flow of cosmic energy between planes. In a cosmos where a boundary is a real administrative object, that means it administers the boundaries themselves, and its Douzhi keep the waymarks that say where one classification ends and the next begins.
 
-Travelers and merchants petition it for safe passage, and its filings are the cheapest routine
-business in the empire because so many are made. It is also the bureau most damaged by the
-[[affiliation-youweng|Youweng]]'s Gap-Makers: every forged boundary is a waymark that no longer marks anything, and Dou Sei
-is the office that has to discover this, usually when somebody fails to arrive.
+Its filings are the cheapest routine business in the empire, because so many are made. It is also the bureau most damaged by the Youweng's Gap-Makers: every forged boundary is a waymark that no longer marks anything, and Dou Sei is the office that has to discover this, usually when somebody fails to arrive. It claims the sea as a passage against [[affiliation-zhoushouzho|Zhoushou Zho]], who claims it as water, and the Demon Lord [[lore-douyodty|Douyo]] is said to have been one of its own waymark spirits.
 
 ### Lesser Spirits
 

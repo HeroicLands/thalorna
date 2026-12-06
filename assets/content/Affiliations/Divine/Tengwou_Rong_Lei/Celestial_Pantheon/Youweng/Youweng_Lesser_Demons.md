@@ -3,6 +3,7 @@ shortcode: youwenglsrdmns
 name: {full: Youweng Lesser Demons, en: [The Youweng, The Demon-Swarm, The Infernal Functionaries]}
 type: affiliation
 subType: faithtradition
+description: "The lesser demons of the Youweng—ledger-gnawers, seal-thieves, threshold-whispers and their kind—through whom most mortals meet the Demon Realm."
 tags: [youweng, celestial-order, demon]
 data:
   banner: faithbnr
@@ -51,7 +52,7 @@ data:
   economy: [lore-tantsoucrncy]
   lore: []
   parents: [tengwouronglei]
-  relations: {tengwouronglei: aligned, youweng: aligned}
+  relations: {tengwouronglei: nemesis, youweng: aligned}
   packFolder: youweng
 sohl: {system: {commonSkills: []}}
 ---
@@ -69,7 +70,7 @@ they are cheaper to reach and their answers are smaller. A ledger-gnawer asked t
 a modest transaction; a Demon Lord asked for anything at all is not.
 
 Their practitioners are correspondingly modest—not rings but individuals, scattered through the
-empire's clerical classes exactly where the note above says they end up: scribes, monks, minor
+empire's clerical classes: scribes, monks, minor
 bureaucratic officials. A man who can reach a seal-thief is worth knowing; he is also, usually,
 employed doing something entirely respectable, and the two facts are not in tension.
 
@@ -105,7 +106,7 @@ Demons whose function is the theft, counterfeiting, and improper deployment of c
 
 #### **Threshold-Whispers** (Hameiyo)
 
-Demons who specialize in temptation, insinuation, and the exploitation of moral weakness. A threshold-whisper does not typically possess a mortal, but rather positions itself at the edge of consciousness—suggesting, encouraging, doubting. Over time, a persistent threshold-whisper can reshape a mortal's understanding of what is possible, what is permissible, what is necessary. They are favored agents for recruiting mortals into the [[affiliation-nuotsourui|Nwotsou Rwi]], as their methods are more subtle than direct possession or coercion.
+Demons who specialize in temptation, insinuation, and the exploitation of moral weakness. A threshold-whisper does not typically possess a mortal, but rather positions itself at the edge of consciousness—suggesting, encouraging, doubting. Over time, a persistent threshold-whisper can reshape a mortal's understanding of what is possible, what is permissible, what is necessary. They are favored agents for recruiting mortals into the [[affiliation-nuotsourui|Cult of the Forsaken]] (Nwotsou Rwi), as their methods are more subtle than direct possession or coercion.
 
 #### **Possession-Spirits** (Nongyo)
 
@@ -131,7 +132,11 @@ Direct bargains with lesser demons are possible but risky. A demon will agree to
 
 The **Nwotsou Rwi** maintains the most sustained organized relationship with the lesser demons. Cult operatives include those who have been possessed by lesser demons and never wholly purged themselves, those who have made formal bargains for esoteric knowledge or power, and those who serve as intermediaries between the cult's mortal structure and the Youweng's demonic hierarchy. The cult provides the lesser demons with resources they value—records to corrupt, mortals to possess, opportunities to expand their influence—in exchange for aid in the cult's program of bureaucratic subversion.
 
-Lesser demons can be exorcized through properly performed celestial rituals that invoke the authority of the Sun Bureaus and seal the boundaries between the classified cosmos and the Infernal Realms. However, such exorcisms require precise knowledge of celestial procedure and are most effectively conducted by trained members of the priesthood. Amateurs who attempt exorcism risk triggering a more violent demonic response or, alternatively, merely driving the demon temporarily away without achieving true expulsion. Some exorcized demons merely hide until the protection fades; others exact revenge on the mortals who sought to banish them.
+Lesser demons can be exorcised through properly performed celestial rituals that invoke the authority of the Sun Bureaus and seal the boundaries between the classified cosmos and the Infernal Realms. However, such exorcisms require precise knowledge of celestial procedure and are most effectively conducted by trained members of the priesthood. Amateurs who attempt exorcism risk triggering a more violent demonic response or, alternatively, merely driving the demon temporarily away without achieving true expulsion. Some exorcised demons merely hide until the protection fades; others exact revenge on the mortals who sought to banish them.
+
+### Outside the Ladder
+
+A person [[affiliation-wantou|Wantou]]'s Archive of All Records has noticed has a file opened and the forgery known, and the cult is finished with them. Where an orthodox clerk fears being struck from the rolls, here the catastrophe is being entered on them.
 
 ### See Also
 
@@ -149,7 +154,3 @@ Lesser demons can be exorcized through properly performed celestial rituals that
 
 [[affiliation-nuotsourui|Nwotsou Rwi]]
 : The mortal cult that traffics with lesser demons
-
-## Outside the Ladder
-
-A person [[affiliation-wantou|Wantou]]'s Bureau of All Records has noticed has a file opened and the forgery known, and the cult is finished with them. Where an orthodox clerk fears being struck from the rolls, here the catastrophe is being entered on them.

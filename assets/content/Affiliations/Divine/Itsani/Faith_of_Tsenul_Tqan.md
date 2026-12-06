@@ -63,7 +63,7 @@ data:
   economy: []
   lore: [tzenultqandty]
   parents: [itzanpnthn]
-  relations: {itzanpnthn: aligned}
+  relations: {itzanpnthn: aligned, tsumulob: aligned, courtkeepers: aligned}
   packFolder: pantheonitzani
 sohl: {system: {commonSkills: [tzenultqan]}}
 

@@ -3,7 +3,7 @@ shortcode: itzanpnthn
 name: {full: Itsani Pantheon, en: [The Ten of the Celestial Round]}
 type: affiliation
 subType: faithtradition
-description: "Unified Kì'ì'chek religion of ten gods orchestrating celestial cycles, blood sacrifice as reciprocity, and the fifth age's perpetual brink of cosmological dissolution."
+description: "The one Kì'ì'chek faith: ten gods served by a single priesthood, blood given as reciprocity, and a Fifth Age kept always on the brink of dissolution."
 tags: [pantheon, itzani, religion]
 data:
   culture: kiichchikclt
@@ -68,7 +68,20 @@ data:
   economy: []
   lore: [itsaniclndr]
   parents: []
-  relations: {}
+  relations:
+    kanixhakan: aligned
+    kayikchalix: aligned
+    naliktzuqal: aligned
+    piqalkulqat: aligned
+    xaqikhanal: aligned
+    tzenultqan: aligned
+    tzuqilixbal: aligned
+    ixilanchalix: aligned
+    puqilchaqun: aligned
+    xilanixlan: aligned
+    pikob: aligned
+    pikultzumaq: nemesis
+    tzumaqkalanil: nemesis
   packFolder: pantheonitzani
 sohl: {system: {commonSkills: []}}
 
@@ -79,27 +92,27 @@ sohl: {system: {commonSkills: []}}
 
 **Pronunciation**: _Eet-ZAH-nee_
 
-The Itsani faith is the unified religious tradition of the [[place-kiichchik|Kì'ìch'chik continent]]—the vast landmass across the western ocean, home to the Kì'ì'chek civilization of pyramidal city-states, priestly kings, and celestial worship. The faith encompasses ten deities, each governing fundamental aspects of existence—the same broad domains found in the [[affiliation-arldnpnthn|Aureldian Pantheon]] of the western part of the [[place-ankrscntnnt|Ankaris Continent]], the [[affiliation-khelathpnthn|Khelathi Pantheon]] of [[place-aukhelathrgq|Au'Khelathu]], and the [[affiliation-ashanpnthn|Ashaian Pantheon]] of the desert peoples, though the Kì'ì'chek would regard the Ankarian gods as pale reflections of the true celestial powers whose movements have been tracked and worshipped on Kì'ìch'chik since before the first stone was quarried.
+The Itsani faith is the unified religious tradition of the [[place-kiichchik|Kì'ìch'chik continent]]—the vast landmass across the western ocean, home to the Kì'ì'chek civilization of pyramidal city-states, priestly kings, and celestial worship. The faith encompasses ten deities, each governing fundamental aspects of existence—the same broad domains found in the [[affiliation-arldnpnthn|Aureldian Pantheon]] of the western part of the [[place-ankrscntnnt|Ankaris Continent]], the [[affiliation-khelathpnthn|Khelathi Pantheon]] of [[place-aukhelathrgq|Au'Khelathu]], and [[affiliation-ashanpnthn|the Twelve of the Flame]] of the desert peoples, though the Kì'ì'chek regard the Ankarian gods as pale reflections of the true celestial powers whose movements have been tracked and worshipped on Kì'ìch'chik since before the first stone was quarried.
 
 Unlike the Aureldian tradition, where separate and often competing priesthoods serve individual gods, the Itsani faith is a single religious institution. There is one priesthood, one hierarchy, one cosmic framework. The ten gods are aspects of one divine order, and the faithful do not "choose" a god to follow. A Kì'ì'chek farmer is Itsani. He calls upon [[lore-puqilchaqundty|P'uqil Ch'akun]] when the rains are late, [[lore-tzuqilixbaldty|Ts'uqil Ish'bal]] when his mother dies, [[lore-tzenultqandty|Ts'en'ul Tq'an]] at the solstice, and [[lore-xaqikhanaldty|Shaq'ik Ha'nal]] when his wife labors in childbirth. The gods are not rivals but the interlocking parts of a single cosmic machine, and the priesthood that serves them is trained in the whole of it.
 
-This unified structure gives the Itsani priesthood extraordinary power. Where an Aureldian city might see the priests of one god balanced against the priests of another, a Kì'ì'chek city-state has a single priestly caste that controls the calendar, manages the temples, interprets the celestial cycles, oversees the sacrifices, and mediates between every aspect of divine power and mortal need. The priesthood rivals—and in many city-states exceeds—the authority of the temporal rulers. No seed is planted, no war declared, no marriage consummated, no king crowned, and no building begun without the priests first consulting the celestial cycles to determine whether the day is auspicious. This gives the priestly caste an absolute monopoly on the timing of all significant human activity, and with it, political power without parallel in the known world.
+This unified structure gives the Itsani priesthood extraordinary power. Where an Aureldian city might see the priests of one god balanced against the priests of another, a Kì'ì'chek city-state has a single priestly caste that controls the calendar, manages the temples, interprets the celestial cycles, oversees the sacrifices, and mediates between every aspect of divine power and mortal need. The priesthood rivals—and in many city-states exceeds—the authority of the temporal rulers. No seed is planted, no war declared, no marriage consummated, no king crowned, and no building begun without the priests first consulting the celestial cycles to determine whether the day is auspicious. The priestly caste therefore holds a monopoly on the timing of every significant human act, and with it a political power no Ts'enmah can rule without.
 
 ### Theology
 
 #### Celestial Recurrence
 
-The central theological framework of the Itsani faith is the doctrine of [Celestial Recurrence]{.name data-type="lore/theology"}—the belief that time moves not in a line but in vast cycles, and that the gods do not merely watch creation but participate in its perpetual destruction and renewal. According to this doctrine, the world has been created and destroyed four times before the current age. Each age ended when the celestial cycles aligned in a configuration of total dissolution, and the gods sacrificed their own divine substance to kindle a new creation. This theology gives the Itsani faith a character fundamentally different from the other major traditions: the gods are not eternal and unchanging but active participants in the same cycles of creation, destruction, and renewal that govern mortal life. They bleed. They sacrifice. They die and are reborn. And they demand the same of their worshippers.
+The central theological framework of the Itsani faith is the doctrine of [Celestial Recurrence]{.name data-type="lore/theology"}—the belief that time moves not in a line but in vast cycles, and that the gods do not merely watch creation but participate in its perpetual destruction and renewal. According to this doctrine, the world has been created and destroyed four times before the current age. Each age ended when the celestial cycles aligned in a configuration of total dissolution, and the gods sacrificed their own divine substance to kindle a new creation. It sets the Itsani faith apart from the other major traditions: the gods are not eternal and unchanging but active participants in the same cycles of creation, destruction, and renewal that govern mortal life. They bleed. They sacrifice. They die and are reborn. And they demand the same of their worshippers.
 
 In this account, the [First Age]{.name data-type="lore/cosmology"} was destroyed by flood—waters so vast they covered every mountain and drowned every living thing. The [Second Age]{.name data-type="lore/cosmology"} ended in fire, when the sky itself burned. The [Third Age]{.name data-type="lore/cosmology"} collapsed in earthquake, mountains falling into valleys, the earth opening to swallow civilizations. The [Fourth Age]{.name data-type="lore/cosmology"} was lost to wind so powerful it stripped soil from stone. Each time, the cosmos fell silent, and the gods worked together to kindle a new creation. The current age, the [Fifth Age]{.name data-type="lore/cosmology"}, is governed by Ts'en'ul Tq'an, the Sun at the World's Edge, and will endure only as long as the accumulated debt of blood owed to the gods does not exceed what mortals have given. When the celestial mechanisms that sustain creation grind to a halt, the Fifth Age will end. The serpent will wake. The sky will fall. And the gods will sacrifice themselves once more to create the [Sixth Age]{.name data-type="lore/cosmology"}.
 
-This eschatology creates an extraordinary urgency that pervades all Kì'ì'chek religion. Every sunrise is a victory. Every harvest is a reprieve. Every sacrifice buys time. The Kì'ì'chek do not worship out of gratitude for a stable world; they worship because the world is not stable, because it must be actively maintained, and because the cost of failure is absolute.
+This eschatology gives all Kì'ì'chek religion its urgency. Every sunrise is a victory. Every harvest is a reprieve. Every sacrifice buys time. The Kì'ì'chek do not worship out of gratitude for a stable world; they worship because the world is not stable, because it must be actively maintained, and because the cost of failure is absolute.
 
 #### Blood and Reciprocity
 
-Blood sacrifice is the most visible—and to outsiders, the most troubling—expression of this theology. The Kì'ì'chek understanding of blood as the currency of cosmic renewal is not mere barbarism but the logical consequence of a theology in which the gods themselves bled to create the world. Blood given to the gods is not tribute extracted by fear but reciprocity—the mortal share of the cosmic bargain that keeps the sun rising and the rains falling.
+Blood sacrifice is the most visible—and to outsiders, the most troubling—expression of this theology. The Kì'ì'chek treat blood as the currency of cosmic renewal because, in their theology, the gods themselves bled to create the world. Blood given to the gods is not tribute extracted by fear but reciprocity—the mortal share of the cosmic bargain that keeps the sun rising and the rains falling.
 
-The scale and form of sacrifice varies enormously across the Kì'ìch'chik continent: from the personal bloodletting of pierced tongues and earlobes practiced by common worshippers, through the elaborate autosacrificial rites of the priestly caste, to the battlefield captive sacrifices that punctuate the great festivals. The ethical dimensions of these practices are debated even within Kì'ì'chek society, and the theological justifications are complex and internally coherent even where they horrify foreign observers.
+The scale and form of sacrifice varies enormously across the Kì'ìch'chik continent: from the personal bloodletting of pierced tongues and earlobes practiced by common worshippers, through the elaborate autosacrificial rites of the priestly caste, to the battlefield captive sacrifices that punctuate the great festivals. The ethics of these practices are debated within Kì'ì'chek society itself. They horrify most foreigners, and the theology that justifies them is complex and internally coherent.
 
 ### The Priesthood
 
@@ -156,7 +169,7 @@ wing sits uncomfortably close to the same argument. Each is documented in its ow
 : hunted jungle sects who teach that the Fifth Age is beyond saving and that hastening [[affiliation-puqilchaqun|P'uqil Ch'akun]]'s awakening would be a mercy, and who can demonstrably pull the recently dead back out of the labyrinth.
 
 [[affiliation-pikob|Pik'ob]], the Owl Keepers
-: orthodox, not heterodox: the contemplative order that tends the sacred groves and teaches acceptance of dissolution. Its theology shares a root with the Awakener heresy, and the boundary between accepting that all things end and hastening the ending is thinner than the priesthood would like.
+: orthodox, not heterodox: the contemplative order that tends the sacred groves and teaches acceptance of dissolution. Its theology shares a root with the Awakener heresy, and the order keeps a Warden of the Drifting to put out of its groves any philosopher moving from acceptance toward acceleration.
 
 ### Dreadspawn on Kì'ìch'chik
 
@@ -186,5 +199,5 @@ The Kì'ìch'chik term for Dreadspawn is **Kul'ik P'iqal**—"Living Works of th
 [[affiliation-khelathpnthn|Khelathi Pantheon]]
 : Au'Khelathu equivalent
 
-[[affiliation-ashanpnthn|Ashaian Pantheon]]
+[[affiliation-ashanpnthn|The Twelve of the Flame]]
 : Desert peoples equivalent

@@ -6,7 +6,7 @@ name:
   tant: [Wansou Zhwo, Singwou]
 type: affiliation
 subType: faithtradition
-description: "Death."
+description: "The Ministry of Final Account in the Celestial Order, whose Chief Auditor reviews every soul's moral ledger at death and passes its sentence."
 tags: [pantheon]
 data:
   banner: faithbnr
@@ -81,16 +81,9 @@ Domain
 Parent
 : [[affiliation-tengwouronglei|Tengwou Rong Lei]]
 
-In Wansou Zhwo's teaching, every soul passes through Singwou, which gives the ministry leverage no other bureau has and which it
-is not above using. At death the Chief Auditor reviews the moral ledger line by line—the running
-account of credits and debits that the household's Tsaiken has been filing on all along—and what
-the audit finds determines the quality of the afterlife and the power the spirit will have to
-advocate for its descendants.
+Every Tantsou soul ends up on this desk. At death the soul is arrested and brought to Singwou, where Wansou Zhwo, the Chief Auditor of Souls, reviews its moral ledger line by line: the running account of credits and debits that the household's Tsaiken has been filing all along. The balance decides the sentence. A favorable one earns a comfortable posting in the ancestor realm, from which the spirit can advocate for its living descendants; an unfavorable one earns a term of spiritual labor in the lower realms, or dissolution. The audit allows no mercy, no grace and no appeal to divine love.
 
-Families petition Singwou for the safe passage of a relative, and the fee is among the largest a
-household will pay. The ministry's reputation among the other bureaus is of an office that
-cooperates when it chooses to and cannot be compelled, because everyone's file ends up on its
-desk eventually.
+Families petition Singwou for a relative's safe passage, and the fee is among the largest a household pays. Because every file reaches its desk in the end, the ministry holds leverage no other bureau has, and it is not above using it. Among the other bureaus it has the name of an office that cooperates when it chooses and cannot be compelled.
 
 ### Lesser Spirits
 

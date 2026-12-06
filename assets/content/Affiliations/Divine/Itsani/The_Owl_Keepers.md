@@ -69,7 +69,7 @@ data:
 sohl: {system: {commonSkills: [tzuqilixbal]}}
 ---
 
-The **Pik'ob**—the owl keepers—represent the contemplative branch of [[affiliation-tzuqilixbal|Ts'uqil Ish'bal]]'s service. Where the Ish'bal'ob serve the jaguar who kills swiftly, the Pik'ob serve [Pik'ik]{.name data-type="being/creature"}, the owl on the death god's brow, who watches as the jungle slowly reclaims what death has taken. They maintain the **Shik'tel K'anal** ("Sacred Groves"), sanctuaries where the natural cycle of decay is allowed to proceed with minimal interference. In regions where the owl-aspect holds particular reverence, sky burial is practiced—bodies exposed on platforms where birds and insects reduce them to bare bone, accelerating the return to the earth.
+The **Pik'ob**, the owl keepers, are the contemplative branch of [[affiliation-tzuqilixbal|Ts'uqil Ish'bal]]'s service. Where the Ish'bal'ob serve the jaguar who kills swiftly, the Pik'ob serve [Pik'ik]{.name data-type="being/creature"}, the owl on the death god's brow, who watches as the jungle slowly reclaims what death has taken. They maintain the **Shik'tel K'anal** ("Sacred Groves"), sanctuaries where the natural cycle of decay is allowed to proceed with minimal interference. In regions where the owl-aspect holds particular reverence, sky burial is practiced—bodies exposed on platforms where birds and insects reduce them to bare bone, accelerating the return to the earth.
 
 The Pik'ob teach that the proper way to live is to create beautiful things knowing they will decay, to build communities knowing they will crumble, and to love people knowing they will die—and to embrace this not as tragedy but as freedom.
 
