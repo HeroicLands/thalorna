@@ -12,7 +12,7 @@ Barophobia is an intense, irrational fear of gravity or the effects of gravity. 
 
 ### Impulse
 
-Avoiding activities that prominently involve gravity, like roller coasters, elevators, or skydiving. Abberance (ABE) increases by 1 from the source of fear.
+Avoiding activities that prominently involve gravity, like climbing, crossing high bridges, or being lowered on a hoist. Abberance (ABE) increases by 1 from the source of fear.
 
 ### Disorder
 
