@@ -466,7 +466,7 @@ Braldthann was born into craft and hardship, the third son of a widowed tentmake
 
 ### The Craftsman's Rise
 
-At the age of twenty-five, Braldthann earned his falcon tattoo and full standing among the tentmakers of [[place-nordheim|Nordheim]]. In the twenty-eight years since, he has been their most reliable master, working at [[place-thraldfjord|Thraldfjord]], where the trappers carry his tents into the forest behind the village. His tents are known throughout the realm for enduring storms that tear lesser work to shreds. He perfected the art of the double-weave, a technique that locks water on the outside while sealing heat within—a method passed down through his family, jealously guarded from rivals. His workshop is where the trappers and the muster's agents come for tents, and merchants outfitting trading expeditions pay a premium there for quality.
+At the age of twenty-five, Braldthann earned his falcon tattoo and full standing among the tentmakers of [[place-nordheim|Nordheim]]. In the twenty-seven years since, he has been their most reliable master, working at [[place-thraldfjord|Thraldfjord]], where the trappers carry his tents into the forest behind the village. His tents are known throughout the realm for enduring storms that tear lesser work to shreds. He perfected the art of the double-weave, a technique that locks water on the outside while sealing heat within—a method passed down through his family, jealously guarded from rivals. His workshop is where the trappers and the muster's agents come for tents, and merchants outfitting trading expeditions pay a premium there for quality.
 
 ### Present Circumstances
 
