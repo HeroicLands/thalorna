@@ -3,7 +3,7 @@ shortcode: klhrcntnnt
 name: {full: Kalihara Continent}
 type: place
 subType: region
-description: A large tropical island in the western ocean, four hundred and fifty to seven hundred miles west of Okharis and Provénzia and about a week's sail in fair weather—one ancient civilization older than the Elder Races' arrival, closed to outsiders except through a few controlled ports on its eastern coast.
+description: A large tropical island in the western ocean, four hundred and fifty to seven hundred miles west of Okharis and Provénzia and about a week's sail in fair weather—one ancient civilization that counts itself older than the Elder Races' arrival, closed to outsiders except through a few controlled ports on its eastern coast.
 tags: [continent, kalihara]
 data:
   demonym: Kaliharan
@@ -19,7 +19,7 @@ data:
 
 Kalihara is the island that is easier to reach than to leave. It lies in the western ocean, four hundred and fifty to seven hundred miles west of the [[place-okharisrgn|Okharis Region]] and the [[place-provenzrgn|Provénzia Region]], off the mouth of the western strait through which the [[place-vylarianse|Vilérian Sea]] opens on the ocean, and a ship that clears the strait with a fair wind behind her and settled weather raises the peaks of [[place-klhrring|the Ring]] in about a week. Getting home again takes two or three times as long when it goes well, and the ports of [[place-midhalnrgn|Midhalión]] reckon that one return voyage in eight does not come home at all. Beyond Kalihara there is only open water until the coasts of [[place-kiichchik|Kì'ìch'chik]], which lie farther west still.
 
-The island is some four hundred miles across and nearly as far from north to south, with a scatter of islets off its coasts, and it is a single country. Where [[place-ankrscntnnt|Ankaris]] and [[place-xerathia|Zerathia]] are mosaics of cultures and empires, Kalihara carries one continuous civilization, one people, one language family and one philosophical tradition, all reaching back to an origin older than any other recorded history on [[place-worldthlrn|Thalorna]], and it has faced inward for ten thousand years. Geographers who class it a continent do so for that reason and no other: in size it is a large island, and the Kaliharans call it nothing but the island.
+The island is some four hundred miles across and nearly as far from north to south, with a scatter of islets off its coasts, and it is a single country. Where [[place-ankrscntnnt|Ankaris]] and [[place-xerathia|Zerathia]] are mosaics of cultures and empires, Kalihara carries one continuous civilization, one people, one language family and one philosophical tradition, all reaching back, by the islanders' own count, to an origin older than any other recorded history on [[place-worldthlrn|Thalorna]], and by the same count it has faced inward for more than a hundred centuries. Geographers who class it a continent do so for that reason and no other: in size it is a large island, and the Kaliharans call it nothing but the island.
 
 ## Geography
 
@@ -64,7 +64,7 @@ Foreign merchants know [[affiliation-kalihara|Kalihara]] through its ports. The 
 
 :::secret
 
-The Kaliharans hold that Ithari ("Those Who Came Before") came to the island in the deepest prehistory, long before the Elder Races reached Thalorna; found scattered human bands living there; took them in; and taught them agriculture, medicine, governance, a vocabulary for all of it, and the understanding of the world as one living whole that everything Kaliharan has been built on since. In 7,300 BF the Ithari departed, abruptly and for reasons the Kaliharans either do not know or do not share.
+The Kaliharans hold that Ithari ("Those Who Came Before") came to the island in the deepest prehistory, long before the Elder Races reached Thalorna; found scattered human bands living there; took them in; and taught them agriculture, medicine, governance, a vocabulary for all of it, and the understanding of the world as one living whole that everything Kaliharan has been built on since. Some eighty centuries ago, by their count, the Ithari departed, abruptly and for reasons the Kaliharans either do not know or do not share.
 
 The Kaliharans kept what they were given, and eighty centuries later they keep it still. That includes the [[affiliation-kalihara#the-ancient-structures|ancient structures]] standing across the interior, which they hold their teachers left, some of which continue to do their work in ways the Kaliharans themselves no longer wholly understand, and it includes [[affiliation-tharivaan|Thári-vaan]] ("The Living Whole"), a tradition with no gods, no prayers and no offerings, in which a person observes the world and tends the part of it that is his. The custodians of both, the [Ithakan]{.name data-type="affiliation/order"}, are the island's institutional heart. The polity note [[affiliation-kalihara|Kalihara]] carries the councils, the structures and the ports in detail.
 
@@ -74,9 +74,11 @@ The Kaliharans kept what they were given, and eighty centuries later they keep i
 
 The Kaliharan record remembers receiving the [[lore-flksenali|Senali]] and later the [[lore-flkkhazar|Khazari]] with courtesy and refusing both peoples settlement ([[lore-elderrefusd|The Elder Peoples Refused]]). Each was welcome to trade at the ports, while the interior remained closed. The refusals rest on the islanders' conviction that their civilization is complete.
 
+The Senali had met the island's teachers before. The people the Senali call the Earlier Strangers, whom they came upon soon after they reached [[place-worldthlrn|Thalorna]], were the teachers whose gift the Kaliharans keep.
+
 :::secret
 
-The islanders place the Senali visit after the teachers' departure and the Khazari visit later still. The teachers had left the island but were still in the world: they were the people the Senali met earlier and elsewhere and call the Earlier Strangers ([[lore-itharicntc|The Senali Meet the Earlier Strangers]]). The islanders' inherited account does not tell of that meeting, and it does not establish a common origin for works elsewhere. The private records of [[lore-ithariarrv|The Coming of the Teachers]], [[lore-kaliharupl|The Raising of Kalihara]] and [[lore-itharidprt|The Departure of the Teachers]] give the account's dating limits.
+The islanders place the Senali visit after the teachers' departure and the Khazari visit later still. The teachers had left the island but were still in the world when the wayfarers came. The islanders' inherited account does not tell of the Senali meeting with them ([[lore-itharicntc|The Senali Meet the Earlier Strangers]]), and it does not establish a common origin for works elsewhere. The private records of [[lore-ithariarrv|The Coming of the Teachers]], [[lore-kaliharupl|The Raising of Kalihara]] and [[lore-itharidprt|The Departure of the Teachers]] give the account's dating limits.
 
 :::
 

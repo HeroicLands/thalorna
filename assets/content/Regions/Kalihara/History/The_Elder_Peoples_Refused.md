@@ -68,6 +68,8 @@ Senalian wayfarers reached [[place-klhrcntnnt|Kalihara]] after [[lore-senaliarrv
 
 The Senali give no public account of the visit. Their histories pass around it in silence.
 
+The Senali had met the island's teachers before, earlier and elsewhere. The people they call the Earlier Strangers were the teachers whose gift the Kaliharans keep.
+
 ## The Khazari
 
 The Khazari came later, after [[lore-khazararrv|the Coming of the Khazari]], and asked the same thing. The island received the second people as it had received the first and gave them the first people's answer: courtesy, no settlement, and a welcome to trade at the ports. Neither record gives the visit a year.
@@ -78,11 +80,11 @@ The Khazari came later, after [[lore-khazararrv|the Coming of the Khazari]], and
 - **The ports as the limit.** Both peoples met the rule every later visitor meets: the ports are as far as a foreigner goes.
 
 :::secret
-The Kaliharans place the Senali visit after [[lore-itharidprt|the Departure of the Teachers]] and the Khazari visit later still. They hold the departure's year precisely and reckon the Senali visit loosely.
+The Kaliharans place the Senali visit after [[lore-itharidprt|the Departure of the Teachers]] and the Khazari visit later still. They reckon the departure itself as tradition, in centuries, and the visits more loosely still.
 
 The custodians' record keeps one thing more of the Senali visit: the Senali recognized something familiar in [[affiliation-tharivaan|Thári-vaan]]. No Kaliharan source says what it was, and it did not persuade the custodians to open the island any wider. [[lore-senalircgnzd|What the Senali Recognized]] holds that record and its limits.
 
-The Senali keep their own account of the visit and do not tell it to outsiders. The older people whose teaching the island keeps had left Kalihara but were still in the world when the wayfarers came. They were the people the Senali had met earlier and elsewhere and call the Earlier Strangers ([[lore-itharicntc|The Senali Meet the Earlier Strangers]]). The island has shared its own account with neither elder people.
+The Senali keep their own account of the visit and do not tell it to outsiders. The older people whose teaching the island keeps had left Kalihara but were still in the world when the wayfarers came ([[lore-itharicntc|The Senali Meet the Earlier Strangers]]). The island has shared its own account with neither elder people.
 :::
 
 ## See Also {#see-also}

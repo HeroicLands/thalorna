@@ -30,6 +30,8 @@ What the walkers report is little. The fog is cool when the ridge is hot. Sounds
 
 No band claims the valley. The bands that walk the salt path hold the path and the right to walk it in the dry season, as forest peoples hold a trail, and they treat the valley below as nobody's.
 
+The valley is the seat of the [[affiliation-nclvtalvst|Enclave of Talvesto]], about a hundred of the [[lore-flksenali|Senali Folk]]. The bands of the salt path know nothing of who lives there.
+
 ## Layers {#history}
 
 The bands have walked the ridge path to the shore for as long as anyone tells, and the fog has lain in the valley for all of it. Their elders teach the young to walk the ridge stretch quickly and keep the children close. The teaching gives no reason beyond the fog.

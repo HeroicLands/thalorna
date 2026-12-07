@@ -3,23 +3,23 @@ shortcode: itharidprt
 name: {full: The Departure of the Teachers, en: [The Great Silence]}
 type: lore
 subType: history
-description: Kaliharan custodians date the teachers’ hurried departure to 7,300 BF and preserve their final instructions within the tending.
+description: The teachers leave Kalihara in 7248 BF after a disturbance and hurried final instructions; the custodians keep the departure as tradition, some eighty centuries back, and preserve the instructions within the tending.
 tags: [history, spine, gm]
 data:
   packFolder: settinglore
   events:
-    - when: -7300
+    - when: -7248
       kind: departure
       depth: world
       sources: [lore-itharisul, affiliation-kalihara, place-klhrcntnnt, lore-longnhrtnc]
-      summary: Kaliharan custodians date the teachers’ departure to 7,300 BF. Their account describes a disturbance, hurried additional instructions to the caretakers, and an abrupt absence. Custodianship is counted from this year; the account names no destination.
+      summary: The teachers leave Kalihara in 7248 BF. The Kaliharan account describes a disturbance, hurried additional instructions to the caretakers, and an abrupt absence, and names no destination. The custodians hold the departure only as tradition, some eighty centuries back, and count custodianship from the year their tradition gives it.
       standing: single-source
       where: {locus: [place-kaliharargn]}
       who: [{ref: affiliation-tharivaan, role: witness}]
       follows:
         - event: lore-ithariarrv
           how: ended
-          note: the presence that began before 10,000 BF ends here, and nothing has revised it since
+          note: the presence Kaliharan tradition sets more than a hundred centuries back ends here, and nothing has revised it since
       accounts:
         - by: affiliation-kalihara
           says: They were no longer there, and the civilization they had built was left in the hands of those they had raised. We have kept it for eighty centuries.
@@ -39,7 +39,7 @@ In their account, what followed was quick. The teachers went to the caretakers o
 
 The instructions survive within the practice of [[affiliation-tharivaan|The Living Whole]]. Nothing in the inherited tending marks which procedures were added at the end, and the custodians cannot explain what the additions were for.
 
-The custodians date the departure to 7,300 BF. It is the one date in the teachers' history the Kaliharans hold precisely, because custodianship is counted from it. The arrival, the raising and the Senali visit are reckoned loosely. The record names no destination or subsequent fate.
+The departure falls in 7248 BF. The Kaliharans do not hold the year: their tradition puts the departure some eighty centuries back, and the custodians count their Walks from the year that tradition gives it ([[lore-walksreckon|the Reckoning by Walks]]). The arrival, the raising and the Senali visit are tradition too, reckoned in centuries. The record names no destination or subsequent fate.
 
 ## See Also {#see-also}
 

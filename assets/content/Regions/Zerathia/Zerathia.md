@@ -49,7 +49,7 @@ The great northern empires are as ancient and urbanized as anything on Thalorna.
 
 The rainforest and savannah peoples are far more diverse and far less documented. What Ankarian scholars know suggests considerable variety: structured priesthoods and named spirit-courts in the more settled rainforest communities, ancestor veneration and landscape-tied spirit relationships among the pastoral peoples of the south. These traditions do not map neatly onto the pantheon model familiar to western Ankaris, and attempts to force that framework onto them have produced more confusion than clarity.
 
-Non-human peoples are extremely rare. A few scattered [[lore-flksenali|Senali]] enclaves are rumored in the deepest rainforests; the [[lore-flkkhazar|Khazari]] are absent from almost all Zerathian accounts except for a handful of mountain halls in the continent's interior highlands.
+Non-human peoples are extremely rare. Two [[lore-flksenali|Senali]] enclaves stand in the Central Rainforests, [[affiliation-nclvslmrst|Solmeristo]] in the deep interior and [[affiliation-nclvtalvst|Talvesto]] in the eastern forest; the [[lore-flkkhazar|Khazari]] are absent from almost all Zerathian accounts except for a handful of mountain halls in the continent's interior highlands.
 
 ## History
 

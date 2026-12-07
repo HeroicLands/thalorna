@@ -203,7 +203,7 @@ test("Kalihari keeps the complete original stock, body and reserved interpretati
         /## Everyday speech\n[\s\S]*?(?=## Script and Literacy\n)/u,
         "",
     );
-    assert.equal(hash(body), "52057fdf54865846ee4ec0763159ec81fda9921490712bf701226f34ea926f90");
+    assert.equal(hash(body), "de5e7de423e880543255d7e5af92e08ae6c79e64e047b224c41533e8c943218c");
     const oldData = {
         ...language.fm.data,
         words: originalWords,

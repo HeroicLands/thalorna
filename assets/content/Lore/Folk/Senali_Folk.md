@@ -56,11 +56,13 @@ The full history of the Senali is known only to the Senali, and they do not shar
 
 The Senali hold themselves to be the first of the speaking peoples to walk Thalorna, and by their own telling they are. They came to this world from some prior realm whose nature they do not disclose, and for a time they walked alone—sharing the continents only with the creatures and spirits that humans would later call fae, and with scattered bands of humans who lived then as hunter-gatherers, without cities or letters or settled tongues. The Senali observed these human bands and left them to their own becoming—a restraint they held to, and which did not prevent humanity from learning a great deal simply by watching them back. See [[lore-longnhrtnc|the Long Inheritance]]. This is their [Age of Stars]{.name data-type="lore/history"}, a period they remember in song but never describe to outsiders in detail.
 
+Soon after their arrival, Senali wayfarers met a people they call the Earlier Strangers, and those strangers were the teachers whose gift the people of [[affiliation-kalihara|Kalihara]] keep.
+
 :::secret
 
 The one exception to this reckoning, which the Senali acknowledge obliquely if at all, is [[affiliation-kalihara|Kalihara]]. When Senalian wayfarers first reached that island, they found a human civilization already established and built on the teachings of an older people—a people who were, at that time, still in the world. The Kaliharans received the Senali with courtesy and refused them settlement. The Senali have never ventured a public account of this encounter, and their own histories pass around it in silence.
 
-They are equally reticent about an earlier meeting elsewhere. Their name for the people they met is _Ennosulkas Vennas_, “the Earlier Strangers.” The account recalls a brief, courteous reception and gives no meeting place. They also speak of receiving works from those strangers, but say neither how the receipt occurred nor what the works were for. The strangers were the same older people whose teaching the Kaliharans keep. The account does not identify the makers of any other people's ruins. [[lore-itharicntc|The meeting with the Earlier Strangers]] records its limits.
+They are equally reticent about an earlier meeting elsewhere. Their name for the people they met is _Ennosulkas Vennas_, “the Earlier Strangers.” The account recalls a brief, courteous reception and gives no meeting place. They also speak of receiving works from those strangers, but say neither how the receipt occurred nor what the works were for. The account does not identify the makers of any other people's ruins. [[lore-itharicntc|The meeting with the Earlier Strangers]] records its limits.
 
 :::
 

@@ -53,7 +53,7 @@ data:
   packFolder: adventureskalihara
 ---
 
-[[affiliation-kalihara|Kalihara]] has never had a war and has faced inward for ten thousand years, and the works it inherited are failing in front of it. Every lineage whose stone has gone white sees it go, and every pilot who recuts a tally-cord feels the water change under the boat. This frame runs from the day a foreign hull lies off [[place-telvari|Telvari]] and no pilot comes, through the quay at [[place-ilovanu|Ilovanu]], the gate of [[place-klhrcldpss|The Cloud Pass]], the lake at [[place-klhrkthrgap|The Kuethori Gap]], the crest at [[place-kuomethei|Kuomethei]] and the sanctuary on [[place-klhrmassif|The Massif]], to the season the Council must decide what it tells the island and the world. Nothing in it mends a work, and every body on the island wants something different from the failing.
+[[affiliation-kalihara|Kalihara]] has never had a war and has faced inward, by its own count, for more than a hundred centuries, and the works it inherited are failing in front of it. Every lineage whose stone has gone white sees it go, and every pilot who recuts a tally-cord feels the water change under the boat. This frame runs from the day a foreign hull lies off [[place-telvari|Telvari]] and no pilot comes, through the quay at [[place-ilovanu|Ilovanu]], the gate of [[place-klhrcldpss|The Cloud Pass]], the lake at [[place-klhrkthrgap|The Kuethori Gap]], the crest at [[place-kuomethei|Kuomethei]] and the sanctuary on [[place-klhrmassif|The Massif]], to the season the Council must decide what it tells the island and the world. Nothing in it mends a work, and every body on the island wants something different from the failing.
 
 ## The Situation and the Stakes {#the-situation}
 

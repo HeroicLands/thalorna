@@ -3,7 +3,7 @@ shortcode: kaliharargn
 name: {full: Kalihara Region}
 type: place
 subType: region
-description: The inhabited country of the island of Kalihara—jungle lowlands, terraced river valleys, a ring of tall mountains and a great central bowl with a lake, held by a single civilization that has faced inward for ten thousand years.
+description: The inhabited country of the island of Kalihara—jungle lowlands, terraced river valleys, a ring of tall mountains and a great central bowl with a lake, held by a single civilization that counts more than a hundred centuries of facing inward.
 tags: [region]
 data:
   demonym: Kaliharan

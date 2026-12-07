@@ -153,21 +153,23 @@ In the [[affiliation-tantsouempr|Empire of Tantsou]] the Senali keep a formal co
 
 In [[place-kiichchik|Kì'ìch'chik]] the Senali keep three conclaves: [[place-hersellonku|Hersellonku]] in a deep pine forest of the north, [[place-lirnasto|Lirnasto]] in the jungle of the central lowlands and [[place-ilkaivesto|Ilkaivesto]] in a swamp of the south, just north of the wastes. They have little to do with the peoples around them and give their attention to the forest, jungle and swamp they live in. The one standing arrangement is the realm of [[affiliation-kankul|K'ankul]]'s understanding with Lirnasto, by which its people stay out of the conclave's jungle and do not disturb those who live there.
 
-In [[place-xerathia|Zerathia]] enclaves are rumored in the deepest rainforest, and no human there deals with them.
+In [[place-xerathia|Zerathia]] the Senali keep two enclaves in [[place-cntrlrnfrsts|the Central Rainforests]], with no arrangement with anyone, and no human there deals with them. [[affiliation-nclvslmrst|Solmeristo]], about a hundred and eighty Senali, is the tract in the deep interior between the great rivers that the forest peoples call [[place-benttrails|the Bent Trails]]. [[affiliation-nclvtalvst|Talvesto]], about a hundred and the more withdrawn, is the valley in the eastern reach of the forest, four days' walk inland from the eastern shore, that they call [[place-foglake|the Fog Lake]].
 
 :::secret
-The Senali keep two enclaves in [[place-cntrlrnfrsts|the Central Rainforests]], with no arrangement with anyone. Solmeristo, about a hundred and eighty Senali, is the tract between the rivers that the forest peoples call [[place-benttrails|the Bent Trails]]. Talvesto, about a hundred and the more withdrawn, is the valley in the eastern forest they call [[place-foglake|the Fog Lake]]. A dry-season camp the Senali left to the Canopy Foragers, the Yesoma, [[place-greenhuts|the Green Huts]], stands empty west of the Dark River.
+A dry-season camp the Senali left to the Canopy Foragers, the Yesoma, [[place-greenhuts|the Green Huts]], stands empty west of the Dark River.
 :::
 
 ## Kalihara
 
 Senalian wayfarers once sought settlement on [[affiliation-kalihara|Kalihara]] and were refused it, as every people has been. The Senali give no public account of the visit.
 
+The Senali had met the island's teachers elsewhere, soon after they came to [[place-worldthlrn|Thalorna]]. The people they call the Earlier Strangers were the teachers whose gift the Kaliharans keep.
+
 :::secret
 
 On [[affiliation-kalihara|Kalihara]], Senalian wayfarers found a human civilization already established on the teachings of an older people who were still in the world. The Kaliharans received them with courtesy and refused them settlement. The Senali have never given a public account of it.
 
-Earlier and elsewhere, Senalian wayfarers came upon the people their own account calls _Ennosulkas Vennas_, “the Earlier Strangers.” They remember courtesy and the impression that they were found quaint; they have never said where the meeting happened. Senali accounts also say they received works from these strangers, without explaining the receipt or the works' purpose. The strangers were the same older people whose teaching the Kaliharans keep. See [[lore-itharicntc|the meeting with the Earlier Strangers]].
+Earlier and elsewhere, Senalian wayfarers came upon the people their own account calls _Ennosulkas Vennas_, “the Earlier Strangers.” They remember courtesy and the impression that they were found quaint; they have never said where the meeting happened. Senali accounts also say they received works from these strangers, without explaining the receipt or the works' purpose. See [[lore-itharicntc|the meeting with the Earlier Strangers]].
 
 :::
 

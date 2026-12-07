@@ -3,7 +3,7 @@ shortcode: kaliharupl
 name: {full: The Raising of Kalihara, en: [The Uplift of Kalihara]}
 type: lore
 subType: history
-description: Kaliharan tradition remembers a complete body of teaching—agriculture, medicine, governance, language and The Living Whole—and dates the raising only approximately.
+description: Kaliharan tradition remembers a complete body of teaching—agriculture, medicine, governance, language and The Living Whole—and places the raising more than a hundred centuries back.
 tags: [history, spine, gm]
 data:
   packFolder: settinglore
@@ -12,7 +12,7 @@ data:
       kind: founding
       depth: world
       sources: [lore-itharisul, affiliation-kalihara, place-klhrcntnnt]
-      summary: Kaliharan tradition places the raising around 9,280 BF. The islanders remember receiving agriculture, medicine, governance, a vocabulary for all of it and the philosophical tradition of The Living Whole as a complete body of teaching.
+      summary: Kaliharan tradition places the raising more than a hundred centuries back. The islanders remember receiving agriculture, medicine, governance, a vocabulary for all of it and the philosophical tradition of The Living Whole as a complete body of teaching.
       standing: reconstructed
       names:
         - name: Thári-vaan
@@ -28,7 +28,7 @@ data:
           says: We were taught because teaching was the right way to treat what they found, and Thári-vaan is true independently of who first said it.
           agrees: full
       unresolved:
-        - the year is a round Kaliharan figure counted back from the present, not a date any record fixes
+        - the tradition counts the raising in centuries back from the present, and no record fixes its year
   culture: kaliharanclt
 ---
 
@@ -38,7 +38,7 @@ In **The Raising of Kalihara**, the islanders describe a civilization taught to 
 
 The Kaliharans call their teachers Ithari and hold that they were taught because teaching was the right way to treat the people the teachers found. That is the islanders' understanding of the gift; the account does not explain the teachers' purposes beyond it.
 
-Kaliharan tradition places the raising ten thousand years before the present. The recorded year is a round figure, not a date fixed by a surviving record. The departure is the date the custodians hold to the year, because custodianship is counted from it.
+Kaliharan tradition places the raising more than a hundred centuries before the present. The figure is a count in centuries, not a year fixed by a surviving record. The departure is tradition in the same way, though custodianship is counted from it.
 
 [[lore-itharisul|Precursor Stone]] gives the private custodial account.
 
@@ -48,4 +48,4 @@ Kaliharan tradition places the raising ten thousand years before the present. Th
 : the teachers' arrival on the island
 
 [[lore-itharidprt|The Departure of the Teachers]]
-: the date custodianship is counted from
+: the end of the teachers' time, from which custodianship is counted

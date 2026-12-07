@@ -76,13 +76,13 @@ data:
 # terran_analog: "Atlantis as Plato describes it in the Timaeus and Critias, not the modern legend."
 ---
 
-There are two kinds of Kaliharan and they are not much alike. The Kaliharan of the interior is heir to eighty centuries of continuous custodianship, has probably never met a foreigner, and does not expect to. The Kaliharan of the ports has met a great many, speaks three trade tongues, and has more in common with a factor in [[place-helionis|Helionis]] than with a custodian in an interior sanctuary. Both understand the division and neither resents it: it is, in the Kaliharan view, the cost of keeping an interface with the outside world without letting that world come any further in than it should.
+There are two kinds of Kaliharan and they are not much alike. The Kaliharan of the interior is heir to what the custodians count as eighty centuries of continuous custodianship, has probably never met a foreigner, and does not expect to. The Kaliharan of the ports has met a great many, speaks three trade tongues, and has more in common with a factor in [[place-helionis|Helionis]] than with a custodian in an interior sanctuary. Both understand the division and neither resents it: it is, in the Kaliharan view, the cost of keeping an interface with the outside world without letting that world come any further in than it should.
 
 ## The Living Whole
 
 Kaliharan spirituality is not a religion in any sense an Ankarian theologian would recognize. There are no gods, no deities who answer prayers or grant blessings or require sacrifice, no afterlife, and no reward or punishment beyond death. There is [[affiliation-tharivaan|Thári-vaan]]—the Living Whole.
 
-All things are connected: the canopy and the reef, the volcanic soil and the monsoon, the village and the birds that nest in its gardens, and the health of any part affects every other part. To a Kaliharan this is neither metaphor nor doctrine but observed fact, confirmed by ten thousand years of very careful attention to a single island ecosystem; the suggestion that it is a matter of faith does not translate.
+All things are connected: the canopy and the reef, the volcanic soil and the monsoon, the village and the birds that nest in its gardens, and the health of any part affects every other part. To a Kaliharan this is neither metaphor nor doctrine but observed fact, confirmed, as Kaliharans count it, by more than a hundred centuries of very careful attention to a single island ecosystem; the suggestion that it is a matter of faith does not translate.
 
 What follows from it is a posture and not a creed. Kaliharans do not pray; they observe. They do not make offerings; they tend. The nearest thing to reverence is an abiding respect for the world as it is, with an obligation attached—to leave the balance no worse than it was found.
 
@@ -133,7 +133,7 @@ An ordinary Kaliharan keeps the three observances. _[Sílhari]{.name data-type="
 
 The [[affiliation-tharivaan#the-ithakan|Ithakan]] carry the same observances to the works. A custodian, trained from childhood in ecology, seasonal cycles, agriculture and the care of the ancient structures, performs [The Dawn Tending]{.name data-type="lore/custom"} in every weather: the hour before sunrise, a walk around a structure's perimeter, a sequence of words of which half the meaning is lost, a hand laid on its surface in a fixed order.
 
-Maintenance here means tending and procedure and nothing else, because the fabric of the works cannot be worked on. In eight thousand years there has never been anything for a custodian to mend, replace or shore up—only a sequence of actions performed at appointed times. Over that span the procedures have acquired layers of ritual meaning. The Ithakan perform them as liturgy and to the letter, in the settled conviction that the health of the island depends on it.
+Maintenance here means tending and procedure and nothing else, because the fabric of the works cannot be worked on. In the eighty centuries the custodians count there has never been anything for a custodian to mend, replace or shore up—only a sequence of actions performed at appointed times. Over that span the procedures have acquired layers of ritual meaning. The Ithakan perform them as liturgy and to the letter, in the settled conviction that the health of the island depends on it.
 
 ## The Answering
 
@@ -163,7 +163,7 @@ Records are the household's and the lineage's, and they are recited and not writ
 
 ## Patience as a Manner
 
-The Kaliharan temperament is unhurried to a degree that foreign merchants find maddening and foreign diplomats find impenetrable. A people who measure in cycles, and who have been doing one thing for eighty centuries, do not experience a season's delay as delay.
+The Kaliharan temperament is unhurried to a degree that foreign merchants find maddening and foreign diplomats find impenetrable. A people who measure in cycles, and who count eighty centuries of doing one thing, do not experience a season's delay as delay.
 
 A Kaliharan of the interior is courteous, watchful and extremely difficult to hurry into a commitment. He answers a direct question accurately and volunteers nothing, and he is not being evasive: he regards unsolicited explanation as a form of presumption, and assumes that whoever needed to know has already been told. Reticence about the interior is not policy handed down from a council—it is manners, held so consistently that it functions as policy.
 
@@ -215,7 +215,7 @@ The unit is the household, a line that runs through the mother. Membership is th
 
 ## What the Tending Hides
 
-Kaliharans are divided over when the old way has demonstrably failed, and over whether that question is answered by the custodians who convene the councils or by the people who live beside the works that no longer answer. They hold that the balance has lasted ten thousand years because the practice was never altered, and now the practice is failing and they have only the practice to answer with.
+Kaliharans are divided over when the old way has demonstrably failed, and over whether that question is answered by the custodians who convene the councils or by the people who live beside the works that no longer answer. They hold that the balance has lasted more than a hundred centuries because the practice was never altered, and now the practice is failing and they have only the practice to answer with.
 
 The works are failing, and the Keeper of the Failing Works keeps the count of the white ones at Kuomethei. A household that is not answered on its terrace learns of it from its own account.
 

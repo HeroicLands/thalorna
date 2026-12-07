@@ -79,7 +79,7 @@ The account puts the departure some eighty centuries back and describes a distur
 
 The custodians know how to perform inherited procedures, including opening a tended structure, without knowing why they work. Their accounts distinguish fixed structures, which have resisted every attempt to move them, from portable implements. They describe ribs and shallow vaults, exact curves without ornament or square corners, and openings that widen silently from their centers and close without a seam. They record no recognizable organism behind those forms, no mechanism or fuel, and no reliable relation between warmth and light. No quarry, smith or assayer admitted to a piece has identified its substance. These observations do not give the custodians an explanation of the works.
 
-The island’s refusal of Senali and later Khazari settlement belongs to its belief that the civilization it received is complete. The people keep the procedures through eighty centuries; they cannot supply the missing reasons.
+The island’s refusal of Senali and later Khazari settlement belongs to its belief that the civilization it received is complete. The people keep the procedures through the eighty centuries they count; they cannot supply the missing reasons.
 
 :::
 

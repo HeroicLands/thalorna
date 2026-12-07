@@ -52,7 +52,7 @@ Nearly every forest person lives first by hunting, fishing and gathering.
 
 The forest peoples, the [[lore-bikoclt|Biko]], share one small common tongue, [[skill-ekpelulng|Ekpelu]], which each of their four traditions speaks with its own accent.
 
-A small number of [[lore-flksenali|Senali]] enclaves are rumored in the deepest forest—settlements older than any human record, wholly indifferent to the affairs of the north, and visited (it is said) only by the occasional forest shaman on a spirit-journey. Verification of these rumors is not forthcoming; the rumors themselves persist.
+Two [[lore-flksenali|Senali]] enclaves stand in the forest: [[affiliation-nclvslmrst|Solmeristo]], about a hundred and eighty Senali, in [[place-benttrails|the Bent Trails]] in the deep interior between the great rivers, and [[affiliation-nclvtalvst|Talvesto]], about a hundred, at [[place-foglake|the Fog Lake]] in the eastern reach, four days' walk inland from the eastern shore. They are settlements older than any human record and wholly indifferent to the affairs of the north, where they are known only as rumors, visited (it is said) only by the occasional forest shaman on a spirit-journey.
 
 ## The Rivers and the Tribes {#places}
 
@@ -97,12 +97,12 @@ To the **south** lie the [[place-sthrnsvnhs|Southern Savannahs]] and the nomadic
 
 To the **east and west** the forests fade gradually into coastal terrain that has never supported significant settlement. The rainforest peoples are not seafarers; the coastal margins of the interior are known only through the seasonal visits of forest tribes who come to the shore for salt, shellfish, and ritual reasons of their own.
 
-:::secret {title="The Zerathian hold"}
+:::secret
 [[place-magarthubad|Magar-thubád]] stands in a high massif above the northern edge of the forests.
 :::
 
-:::secret {title="The Senali of the forest"}
-The rumored enclaves are two. [[place-benttrails|The Bent Trails]] is Solmeristo, about a hundred and eighty Senali, and [[place-foglake|the Fog Lake]] is Talvesto, about a hundred. [[place-greenhuts|The Green Huts]] is a dry-season camp of the Senali, long abandoned, and [[place-brokenstair|the Broken Stair]] is a closed hunting lodge of Magar-thubád.
+:::secret
+[[place-greenhuts|The Green Huts]] is a dry-season camp of the Senali, long abandoned, and [[place-brokenstair|the Broken Stair]] is a closed hunting lodge of Magar-thubád.
 :::
 
 ## See Also {#see-also}
@@ -132,7 +132,7 @@ The rumored enclaves are two. [[place-benttrails|The Bent Trails]] is Solmeristo
 : the portage tribes of the gorge
 
 [[lore-flksenali|Senali]]
-: rumored deep-forest enclaves
+: the two deep-forest enclaves
 
 [[place-drwndzgrt|The Drowned Ziggurat]]
 

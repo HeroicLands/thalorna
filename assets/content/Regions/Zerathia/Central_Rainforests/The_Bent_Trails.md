@@ -32,6 +32,8 @@ The region's northern scholars file the Bent Trails with the forest's other rumo
 
 No tribe ranges over the tract. Each Yesoma tribe whose stretch of forest touches it hunts to the edge and treats the edge as the end of its range, and the tribes have never quarreled over it. No outside power has a claim anywhere in the interior.
 
+The tract is the seat of the [[affiliation-nclvslmrst|Enclave of Solmeristo]], about a hundred and eighty of the [[lore-flksenali|Senali Folk]]. The Yesoma whose ranges touch it know nothing of who lives there.
+
 ## Layers {#history}
 
 The Yesoma have told of the place where the forest never sleeps for as long as the Luwando have traded honey with them, and the telling does not change: the trails bend, the game past the edge is plentiful, and the band that walks in walks out where it began. Nothing has ever been brought out of the tract.

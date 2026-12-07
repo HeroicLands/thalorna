@@ -3,7 +3,7 @@ shortcode: itharicntc
 name: {full: The Senali Meet the Earlier Strangers, en: [The Only Meeting]}
 type: lore
 subType: history
-description: Senali wayfarers remember a brief, courteous meeting with the people they call Ennosulkas Vennas, the Earlier Strangers; their account leaves the place and the strangers’ identity unspecified.
+description: Senali wayfarers remember a brief, courteous meeting with the people they call Ennosulkas Vennas, the Earlier Strangers, who were the teachers of Kalihara; their account leaves the place unspecified.
 tags: [history, spine, gm]
 data:
   culture: senaliclt
@@ -38,4 +38,4 @@ Their name for the people they met is _Ennosulkas Vennas_, “the Earlier Strang
 
 Senali accounts also say they received works from these strangers. They give neither the circumstances of that receipt nor the works' purpose. The meeting account does not establish that a gift or exchange occurred on that afternoon.
 
-The Earlier Strangers were the teachers remembered on [[place-klhrcntnnt|Kalihara]], the people the Kaliharans call Ithari, though the Senali account does not name them so. It does not identify the makers of any other people's ruins.
+The Earlier Strangers were the teachers remembered on [[place-klhrcntnnt|Kalihara]], the people the Kaliharans call Ithari. The Senali account does not identify the makers of any other people's ruins.
