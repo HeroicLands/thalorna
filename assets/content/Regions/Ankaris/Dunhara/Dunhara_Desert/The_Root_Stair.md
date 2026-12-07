@@ -57,6 +57,9 @@ A gorge between walls of red rock, its floor trodden to dust by the herds, narro
 [[place-marchroad|The March Road]]
 : the road round the end of the Grazian wall, two days south
 
+[[scenario-thirdstep|The Word at the Third Step]]{.show}
+: a scenario set here
+
 # The Truth of the Root Stair {#truth .secret}
 
 **The camp.** The gorge is **Nalleristo**, "the place of the root", a cool-season camp of the [[lore-flksenali|Senali]], abandoned. Companies of Senali came down to this spring from the mountains in the cool months, when the figs bear their winter crop, and stayed until it was eaten. They slept on the ledge out of the sun and above the floods, and when the crop was done they went back up into the mountains. They planted the figs in the cracks over the water and led the roots down the rock as they grew, so that the trees made the ladder, the shade and the floor of the ledge.
