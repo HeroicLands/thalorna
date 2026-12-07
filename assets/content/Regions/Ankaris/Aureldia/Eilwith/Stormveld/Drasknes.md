@@ -25,7 +25,7 @@ data:
 
 ## Arriving {#arriving}
 
-A ship comes to Drasknes along a coast of cliffs and narrow inlets, steering for the beacon. The inlet behind the headland is deep and sheltered, and a hull can lie there in any wind. By land the way is a track over the fells from the Stormplain, three days from [[place-stormveil|Stormveil]] in summer and closed for most of the winter.
+A ship comes to Drasknes along a coast of cliffs and narrow inlets, steering for the beacon. The inlet behind the headland is deep and sheltered, and a hull can lie there in any wind. By land the way is a track over the fells from the Stormplein, three days from [[place-stormveil|Stormveil]] in summer and closed for most of the winter.
 
 ## What the Town Lives By {#what-the-town-lives-by}
 

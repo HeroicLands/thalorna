@@ -3,7 +3,7 @@ shortcode: endgreatwar
 name: {full: The Ending of the Great War, en: [The Stopping]}
 type: lore
 subType: history
-description: "Within a decade of the Three Sisters the Khazari finished the Great War and did not take the island: they kept the Ironfells and the north plain for the Vardain and left everything else to the Pelwar they had fought."
+description: "Within a decade of the Three Sisters the Khazari finished the Great War and did not take the island: they kept the Aiòrnfells and the north plain for the Vardain and left everything else to the Pelwar they had fought."
 tags: [history]
 data:
   culture: aelwythanclt
@@ -20,7 +20,7 @@ data:
         - lore-flkkhazar
         - lore-pelwarpepl
       summary: >-
-        With the Senali gone into Seirasto, the Khazari finish the Great War in a few seasons and do not take the island. They keep the Ironfells and the north plain under their protection for the Vardain, and leave the rest of the country the Senali abandoned to the Pelwar who had fought for it. Nothing is written down and no oath is sworn; the Deep Folk simply stop. The works of the joint crown pass to whoever lives beside them.
+        With the Senali gone into Seirasto, the Khazari finish the Great War in a few seasons and do not take the island. They keep the Aiòrnfells and the north plain under their protection for the Vardain, and leave the rest of the country the Senali abandoned to the Pelwar who had fought for it. Nothing is written down and no oath is sworn; the Deep Folk simply stop. The works of the joint crown pass to whoever lives beside them.
       standing: reconstructed
       where:
         locus: [place-eilwith]
@@ -66,7 +66,7 @@ The Ending of the Great War is recalled in [[place-vardainvalleys|the Vardain va
 
 The Great War had been two centuries of arrival and reprisal between the refugees of the [[lore-pelwarpepl|Pelwar People]] on the island and the elder kingdom that could not absorb them. When the Senali king fell at [[place-threesisters|the Three Sisters]] in 984 BF the [[lore-flksenali|Senali]] left the field and the crown, and the Khazari stayed to finish a war they had joined as one half of a government. They did it in a few seasons, as they do anything that has been decided, and then they stopped.
 
-They did not take the island. A hold grows nothing and needs farmers within reach of its gate, and the Khazari had never wanted the lowlands, only the people on them who fed [[place-vorgald|Vorgald]]. So they kept what a hold needs: [[place-ironfells|the Ironfells]] and the northern plain, with the high valleys, held for [[lore-vardain|the Vardain]] who farmed it. Everything else, from the interior and the coast to the western uplands and the forest edge, they left to the Pelwar who had fought them. No oath was sworn and no line was drawn; the garrisons went back inside the mountain, and the Pelwar found that nobody remained to dispute the ground.
+They did not take the island. A hold grows nothing and needs farmers within reach of its gate, and the Khazari had never wanted the lowlands, only the people on them who fed [[place-vorgald|Vorgald]]. So they kept what a hold needs: [[place-ironfells|the Aiòrnfells]] and the northern plain, with the high valleys, held for [[lore-vardain|the Vardain]] who farmed it. Everything else, from the interior and the coast to the western uplands and the forest edge, they left to the Pelwar who had fought them. No oath was sworn and no line was drawn; the garrisons went back inside the mountain, and the Pelwar found that nobody remained to dispute the ground.
 
 ## Whose Roads
 
@@ -74,7 +74,7 @@ The works of [[lore-jointcrown|the Joint Crown]] stood on that ground and had no
 
 ## What It Left {#what-it-left}
 
-- **The bounds of [[place-vardanreach|Vardanreach]].** An eighth of the island, kept by the one hold that never claimed to rule it.
+- **The bounds of [[place-vardanreach|Vardanriich]].** An eighth of the island, kept by the one hold that never claimed to rule it.
 - **A friendship of thousands of years.** The Vardain's standing with Vorgald, which lasts until [[lore-stormveldtkn|the Taking of Stormveld]] by the Nordmen in 660 AF.
 - **Every Eilwìthan realm's ground.** Land that came to the humans because the elder races stopped, and not because anyone gave it.
 - **An unwritten ending.** The Khazari archive records the war and its end in the same entry, and the entry is two lines long.
@@ -87,5 +87,5 @@ The works of [[lore-jointcrown|the Joint Crown]] stood on that ground and had no
 [[lore-jointcrown|The Joint Crown of Eilwìth]]
 : the kingdom whose roads the Pelwar inherited
 
-[[place-vardanreach|Vardanreach]] · [[lore-vardain|the Vardain]]
+[[place-vardanreach|Vardanriich]] · [[lore-vardain|the Vardain]]
 : what the Khazari kept

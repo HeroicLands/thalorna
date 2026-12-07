@@ -37,7 +37,7 @@ Stoniford has no magistrate of its own. The great breeders of the district are s
 
 ## The Present {#present}
 
-The recruiting officers of the frontier legion are at the spring fair, taking highland men for the levy the Senate has voted [[place-kaermouth|Kaermouth]]. The breeders want their herdsmen and grooms left to them. The district's greatest breeder, [[being-alfmundkrtn|Alfmund Kaerton]], is one of the year's two _tavoi_, and he is taking the levy north himself, so the breeders cannot appeal to him against it.
+The recruiting officers of the frontier legion are at the spring fair, taking highland men for the levy the Senate has voted [[place-kaermouth|Kaermauth]]. The breeders want their herdsmen and grooms left to them. The district's greatest breeder, [[being-alfmundkrtn|Alfmund Kaerton]], is one of the year's two _tavoi_, and he is taking the levy north himself, so the breeders cannot appeal to him against it.
 
 ## Where a Party Lodges {#lodging}
 

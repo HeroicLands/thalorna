@@ -1,9 +1,9 @@
 ---
 shortcode: elfithwgdn
-name: {full: Elfith Wigden, en: [The Reed-Reeve of Koldmere]}
+name: {full: Elfith Wigden, en: [The Reed-Reeve of Koldmir]}
 type: being
 subType: npc
-description: "The reed-reeve of Koldmere, the free village on Lake Eilìssa's north-western shore, chosen by the village to set its reed-cutting and keep its boats, who is in the quarrel with Brinwold over the reed-beds at the lake's northern end."
+description: "The reed-reeve of Koldmir, the free village on Lake Eilìssa's north-western shore, chosen by the village to set its reed-cutting and keep its boats, who is in the quarrel with Brinwold over the reed-beds at the lake's northern end."
 tags: []
 data:
   icon: icon-person
@@ -38,11 +38,11 @@ Elfith Wigden is a 37-year-old woman of 5'6" and medium build, with fair, weathe
 
 # Dossier {#dossier}
 
-**Age 37. Reed-reeve of Koldmere. Wants the village's boats back and the reed-beds left to it.**
+**Age 37. Reed-reeve of Koldmir. Wants the village's boats back and the reed-beds left to it.**
 
-Elfith Wigden has been the reed-reeve of [[place-koldmere|Koldmere]], a free village on the north-western shore of [[place-eilissa|Lake Eilìssa]], for four springs running. She sets the days of the cutting, keeps the village's boats and speaks for it to the Ondarethan senators at [[place-stonyford|Stoniford]], who buy its fish and reed.
+Elfith Wigden has been the reed-reeve of [[place-koldmere|Koldmir]], a free village on the north-western shore of [[place-eilissa|Lake Eilìssa]], for four springs running. She sets the days of the cutting, keeps the village's boats and speaks for it to the Ondarethan senators at [[place-stonyford|Stoniford]], who buy its fish and reed.
 
-The best of the village's reed-beds lie at the lake's northern end, where the hill tenants of [[place-brynwold|Brinwold]] in the [[affiliation-kngdmldrth|Kingdom of Aldorath]] claim them too. This winter Brinwold's men took two Koldmere boats and the reed in them. Elfith has asked the Stoniford senators to take the matter to [[place-thornbury|Thornburi]] and put the [[affiliation-repblcndrth|Republic of Ondareth]]'s weight behind the village, and they have promised to.
+The best of the village's reed-beds lie at the lake's northern end, where the hill tenants of [[place-brynwold|Brinwold]] in the [[affiliation-kngdmldrth|Kingdom of Aldorath]] claim them too. This winter Brinwold's men took two Koldmir boats and the reed in them. Elfith has asked the Stoniford senators to take the matter to [[place-thornbury|Thornburi]] and put the [[affiliation-repblcndrth|Republic of Ondareth]]'s weight behind the village, and they have promised to.
 
 ## Psyche
 
@@ -66,7 +66,7 @@ The senators she has asked for help want something from her in return, and she h
 
 ### Companions
 
-The reed-cutters and fishers of Koldmere.
+The reed-cutters and fishers of Koldmir.
 
 ### Patrons
 
@@ -78,9 +78,9 @@ The Brinwold men who took the village's boats.
 
 ### Affiliations
 
-Elfith belongs to no realm. Koldmere is a free village, and its reeve answers only to it.
+Elfith belongs to no realm. Koldmir is a free village, and its reeve answers only to it.
 
 ## Plot Hooks
 
-1. **The boats.** Elfith wants the two Koldmere boats taken by Brinwold's men brought home, without starting a fight on the water.
+1. **The boats.** Elfith wants the two Koldmir boats taken by Brinwold's men brought home, without starting a fight on the water.
 2. **A light in the mist.** The cutters have seen a light moving on the reed-beds when the mist is down, and Elfith wants to know whether it is Brinwold's men or something the lake has put there.

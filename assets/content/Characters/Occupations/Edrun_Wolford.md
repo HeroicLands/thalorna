@@ -404,7 +404,7 @@ Edrun Wolford is a 24-year-old woman who stands 5'8" tall and is slender. She ha
 
 Edrun Wolford makes jewelry in [[place-ashford|Ashford]], drawing her patterns from horn, leaf and curling fleece. She lets customers handle the wax models before she casts a piece. Small alterations absorb hours that she is embarrassed to charge for.
 
-Ashford's wool merchants can afford fine silver but possess none of the standing land gives their noble debtors. Edrun makes clasps and chains for both. With baronial retinues passing toward the council at [[place-dunmere|Dunmere]], her shop holds more promised work than ready metal.
+Ashford's wool merchants can afford fine silver but possess none of the standing land gives their noble debtors. Edrun makes clasps and chains for both. With baronial retinues passing toward the council at [[place-dunmere|Dùnmir]], her shop holds more promised work than ready metal.
 
 ## Psyche
 

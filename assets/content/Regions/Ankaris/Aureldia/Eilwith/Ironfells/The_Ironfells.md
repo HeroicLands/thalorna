@@ -1,6 +1,6 @@
 ---
 shortcode: ironfells
-name: {full: The Ironfells}
+name: {full: The Aiòrnfells}
 type: place
 subType: feature
 description: "The great north-eastern range of Eilwìth—running east from Stormveld to the sea along Aldorath's northern side, claimed by no realm, and holding the island's Khazari."
@@ -19,20 +19,20 @@ data:
   culture: khazariclt
 ---
 
-The **Ironfells** are the spine of north-eastern [[place-eilwith|Eilwìth]]. They rise at the south-eastern corner of
-[[place-stormveld|Stormveld]], where they join the Sunderfells, and run **east to the sea**, with
+The **Aiòrnfells** are the spine of north-eastern [[place-eilwith|Eilwìth]]. They rise at the south-eastern corner of
+[[place-stormveld|Stormveld]], where they join the Sùndòrfells, and run **east to the sea**, with
 [[place-aldorathrgn|Aldorath]] along their southern side. No realm holds them.
 
 They are not high by continental standards and they do not need to be. Eilwìth is a **cool, wet
-island**, and the Ironfells are steep, sodden, thickly weathered and snow-covered for a third of the
+island**, and the Aiòrnfells are steep, sodden, thickly weathered and snow-covered for a third of the
 year—country that is crossed at two places and otherwise gone round.
 
 ## The Two Passes
 
 Only **two passes** carry traffic between the Stormveld plain and [[place-aldorathrgn|Aldorath]], and both run through deep
-wilderness on either approach. **Irongate**, the western, climbs out of the plain's south-western corner
-and comes down into the [[place-wyndmarch|Wiindmarch]] under [[place-caerwynd|Kaerwiind]]. **Sundergate**,
-the eastern, crosses [[place-sunderfells|the Sunderfells]] by the gorge that [[place-sunderwynd|Sunderwiind]]
+wilderness on either approach. **Aiòrn-geit**, the western, climbs out of the plain's south-western corner
+and comes down into the [[place-wyndmarch|Wiindmarch]] under [[place-caerwynd|Kaerwiind]]. **Sùndòrgeit**,
+the eastern, crosses [[place-sunderfells|the Sùndòrfells]] by the gorge that [[place-sunderwynd|Sùndòrwiind]]
 watches on its southern approach, and from its summit a path climbs east toward the high valleys. They are the reason the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]]'s expansion southward has never happened
 and the reason [[affiliation-kngdmldrth|Aldorath]] has never seriously attempted to take the north back: an army can get
 through, but only in single file, only in summer, and only if nobody is holding the far end.
@@ -44,10 +44,10 @@ of the jarl's men has currently displeased him.
 
 The range's other consequence is agricultural and out of all proportion to its size. The prevailing
 weather comes off the western ocean, wet and cold; by the time it has crossed the island and struck the
-Ironfells it has little left to give, and the **western slopes and the country in their lee are the
+Aiòrnfells it has little left to give, and the **western slopes and the country in their lee are the
 driest and warmest ground on Eilwìth**.
 
-That is why [[place-sunnerslade|Sunnerslade]] grows vines at a latitude that has no business growing
+That is why [[place-sunnerslade|Sunnersleid]] grows vines at a latitude that has no business growing
 them, and why Aldorath's wine is worth carrying to the mainland.
 
 ## The Khazari
@@ -71,12 +71,12 @@ others of their kind have ever tried.
 
 ## Converging Interests {#present}
 
-- **The passes.** The southern jarls of [[affiliation-jrldmstrmvld|Stormveld]] send raiders through Irongate and Sundergate into Aldorath whenever the snow allows, and Kaerwiind has fewer men each season to answer them.
-- **The runaways.** Thralls who run from the Stormplain take Sundergate and the path east to the valleys of [[affiliation-vrgldhld|Vorgald Hold]], a few in every open season, and the valleys still take them in.
-- **The Grukar.** The [[lore-grukaraelwyth|Grukar]] and the Khazari compete for the range's caves, and the hold kills every Grukar it finds. A band from [[place-hornhall|Hornhall]], an abandoned Khazari hunting hall in the heights north of the valleys, reached Vorgald's outer workings in the autumn and was killed there, and the Vardain watch at [[place-dorrin|Dorrin]] does not know how it came. Another of the hold's abandoned halls, [[place-staghall|Staghall]], far off in the forest above Teilvari, holds a nest; [[place-wolfgate|Wolfgate]] waits on the Sundergate path for the thaw; and the nest at Hartfell hunts the royal forest of the Wiindmarch.
+- **The passes.** The southern jarls of [[affiliation-jrldmstrmvld|Stormveld]] send raiders through Aiòrn-geit and Sùndòrgeit into Aldorath whenever the snow allows, and Kaerwiind has fewer men each season to answer them.
+- **The runaways.** Thralls who run from the Stormplein take Sùndòrgeit and the path east to the valleys of [[affiliation-vrgldhld|Vorgald Hold]], a few in every open season, and the valleys still take them in.
+- **The Grukar.** The [[lore-grukaraelwyth|Grukar]] and the Khazari compete for the range's caves, and the hold kills every Grukar it finds. A band from [[place-hornhall|Hornhall]], an abandoned Khazari hunting hall in the heights north of the valleys, reached Vorgald's outer workings in the autumn and was killed there, and the Vardain watch at [[place-dorrin|Dorrin]] does not know how it came. Another of the hold's abandoned halls, [[place-staghall|Stag-hall]], far off in the forest above Teilvari, holds a nest; [[place-wolfgate|Wolfgeit]] waits on the Sùndòrgeit path for the thaw; and the nest at Hartfell hunts the royal forest of the Wiindmarch.
 
 ## See Also {#see-also}
 
-- [[place-eilwith|Eilwìth]] · [[place-vorgald|Vorgald]] · [[place-sunderfells|the Sunderfells]]
-- [[place-sunderwynd|Sunderwiind]]—the watch-post above the gorge on the southern approach to the eastern pass
-- [[scenario-hangingdead|The Hanging Dead of the Ironfells]]{.show}—a scenario set at Sunderwiind
+- [[place-eilwith|Eilwìth]] · [[place-vorgald|Vorgald]] · [[place-sunderfells|the Sùndòrfells]]
+- [[place-sunderwynd|Sùndòrwiind]]—the watch-post above the gorge on the southern approach to the eastern pass
+- [[scenario-hangingdead|The Hanging Dead of the Aiòrnfells]]{.show}—a scenario set at Sùndòrwiind

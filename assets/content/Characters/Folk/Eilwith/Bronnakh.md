@@ -3,7 +3,7 @@ shortcode: bronnakh
 name: {full: Bronnakh, en: [The War-Leader of the Kelgar]}
 type: being
 subType: npc
-description: "War-Leader of the Kelgar of the Stormwood, whose clan's herds Stormveld's jarls took in 718 and who led the burning of the High Jarl's steadings in the Nordfells in 719."
+description: "War-Leader of the Kelgar of the Stormwùd, whose clan's herds Stormveld's jarls took in 718 and who led the burning of the High Jarl's steadings in the Nordfells in 719."
 tags: []
 data:
   icon: icon-person
@@ -42,9 +42,9 @@ Bronnakh is a 35-year-old man of 6'0" and heavy build, with fair, weathered and 
 
 # Dossier {#dossier}
 
-**Age 35. War-Leader of the Kelgar. Wants his clan's thirty people back from the thrall-halls, and the jarls of the plain to stop counting the Stormwood as theirs to raid.**
+**Age 35. War-Leader of the Kelgar. Wants his clan's thirty people back from the thrall-halls, and the jarls of the plain to stop counting the Stormwùd as theirs to raid.**
 
-Bronnakh is war-chief of the Kelgar clan whose glen lay nearest [[place-stormplain|the Stormplain]], and War-Leader of [[affiliation-kelgar|the Kelgar]], named by the shamans at the midsummer gathering of 718. That summer the men of [[place-vuldstead|Vuldstead]] and [[place-drasknes|Drasknes]] raided his clan's pastures under their jarls' pact, took most of its herd and thirty of its people, and left its glen empty.
+Bronnakh is war-chief of the Kelgar clan whose glen lay nearest [[place-stormplain|the Stormplein]], and War-Leader of [[affiliation-kelgar|the Kelgar]], named by the shamans at the midsummer gathering of 718. That summer the men of [[place-vuldstead|Vuldstead]] and [[place-drasknes|Drasknes]] raided his clan's pastures under their jarls' pact, took most of its herd and thirty of its people, and left its glen empty.
 
 In the spring of 719 he led the Kelgar's answer across the forest into the western [[place-nordfells|Nordfells]] and burned four steadings held by the High Jarl's sworn men. The moot of the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] awarded the High Jarl nothing for them. Bronnakh has said he will take the war to Vuldstead next, and he has also sent a shaman north to learn what a Nordman hall will pay for its own people.
 
@@ -60,7 +60,7 @@ He wants his thirty people home and his clan's glen grazed again.
 
 ### Strengths
 
-He knows the Stormwood and the Nordfells' western slopes as well as any man living, and the clans follow him because the burning of 719 went well.
+He knows the Stormwùd and the Nordfells' western slopes as well as any man living, and the clans follow him because the burning of 719 went well.
 
 ### Weaknesses
 

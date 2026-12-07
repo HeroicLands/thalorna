@@ -28,11 +28,11 @@ expense, and a town that exists because the garrison does.
 
 ## History {#history}
 
-The crown raised Kaerwiind as the march's fortress when the kings first went to war with the forest, and it has been the [[place-wyndmarch|Wiindmarch]]'s keep and muster since. Since the Nordmen took the Stormplain it has watched the Stormveld passes as well as the forest. The march's wake tale, [[lore-coldfordhead|the Head at Koldford]], is set at the board of a lord of Kaerwiind and at the fords below it.
+The crown raised Kaerwiind as the march's fortress when the kings first went to war with the forest, and it has been the [[place-wyndmarch|Wiindmarch]]'s keep and muster since. Since the Nordmen took the Stormplein it has watched the Stormveld passes as well as the forest. The march's wake tale, [[lore-coldfordhead|the Head at Koldford]], is set at the board of a lord of Kaerwiind and at the fords below it.
 
 ## Current Situation {#present}
 
-[[being-kenwaldhghd|Kenwald Highden]], the Warden of the Wiindmarch, holds Kaerwiind for the crown with a garrison that is short of men. The barons' levies come late and short while the council quarrels with the king, and the smugglers over the Sunderfells grow bolder.
+[[being-kenwaldhghd|Kenwald Haiden]], the Warden of the Wiindmarch, holds Kaerwiind for the crown with a garrison that is short of men. The barons' levies come late and short while the council quarrels with the king, and the smugglers over the Sùndòrfells grow bolder.
 
 ## The Watch
 
@@ -56,4 +56,4 @@ universal in practice.
 ## See Also {#see-also}
 
 - [[affiliation-kngdmldrth|Kingdom of Aldorath]] · [[place-pshtrwldrns|Peshtar Wilderness]]
-- [[scenario-hangingdead|The Hanging Dead of the Ironfells]]{.show}
+- [[scenario-hangingdead|The Hanging Dead of the Aiòrnfells]]{.show}

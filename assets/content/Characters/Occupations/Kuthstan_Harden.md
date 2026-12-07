@@ -416,7 +416,7 @@ Boisterous and hospitable, Kuthstan can make strangers laugh together before the
 
 ## Social
 
-Drivers, soldiers and traders keep the inn busy. He buys produce from [[being-elfrdlwknr|Kenrith Lewknor]] and hears from [[being-kenwaldhghd|Kenwald Highden]]'s men when a convoy needs beds. His welcome belongs to the house; it carries no promise of protection from the Warden.
+Drivers, soldiers and traders keep the inn busy. He buys produce from [[being-elfrdlwknr|Kenrith Lewknor]] and hears from [[being-kenwaldhghd|Kenwald Haiden]]'s men when a convoy needs beds. His welcome belongs to the house; it carries no promise of protection from the Warden.
 
 ## Plot Hooks
 

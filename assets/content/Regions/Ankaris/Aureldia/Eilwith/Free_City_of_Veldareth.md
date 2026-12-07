@@ -45,7 +45,7 @@ The **Free City of Veldareth** is the chartered government of [[place-veldareth|
 
 ## Current Situation {#present}
 
-Ondareth's envoys ask whose Speaker the Table's Speaker is. [[being-leofwldchlwl|Leofwald Chilwell]] presides as master of a chapterhouse that answers to the Synod's hierarchy, and the Synod governs one of the two realms the city is neutral between. He holds that the chapterhouse's scholarship and the Arcane Order's hierarchy are different things, and he has kept both realms at the Table for eleven years. [[affiliation-kingdmdnvr|Dúnavarre]] has asked to bring the matter of Ondareth's shipping and the compulsory call at Ravenmoor to the Table, and Ondareth has asked for the Table to meet without its Speaker. [[place-veldareth|Veldareth]] tells it in full.
+Ondareth's envoys ask whose Speaker the Table's Speaker is. [[being-leofwldchlwl|Leofwald Chilwell]] presides as master of a chapterhouse that answers to the Synod's hierarchy, and the Synod governs one of the two realms the city is neutral between. He holds that the chapterhouse's scholarship and the Arcane Order's hierarchy are different things, and he has kept both realms at the Table for eleven years. [[affiliation-kingdmdnvr|Dúnavarre]] has asked to bring the matter of Ondareth's shipping and the compulsory call at Reivònmuur to the Table, and Ondareth has asked for the Table to meet without its Speaker. [[place-veldareth|Veldareth]] tells it in full.
 
 ## History {#history}
 

@@ -413,12 +413,12 @@ Quiet and obstinate, Harwald trusts repeated work over clever shortcuts. He is c
 
 ## Social
 
-Farmers and garrison carters hire him directly, and [[being-elfrdlwknr|Kenrith Lewknor]] brings him her difficult draft animals. [[being-kenwaldhghd|Kenwald Highden]] needs sound transport for the Wiindmarch; Harwald's judgments reach the Warden through the officers buying teams. A rejected animal means an angry supplier as well as a safer cart.
+Farmers and garrison carters hire him directly, and [[being-elfrdlwknr|Kenrith Lewknor]] brings him her difficult draft animals. [[being-kenwaldhghd|Kenwald Haiden]] needs sound transport for the Wiindmarch; Harwald's judgments reach the Warden through the officers buying teams. A rejected animal means an angry supplier as well as a safer cart.
 
 ## Plot Hooks
 
 A team for the pass
-: A supply cart has two animals that pull apart under strain. Harwald asks for a quiet practice ground and a day with the driver before the officer sends them toward [[place-sunderfells|The Sunderfells]].
+: A supply cart has two animals that pull apart under strain. Harwald asks for a quiet practice ground and a day with the driver before the officer sends them toward [[place-sunderfells|The Sùndòrfells]].
 
 The borrowed ox
 : A levy arrives with an ox whose owner demands its return for plowing. Harwald needs the hiring terms read and a replacement found; neither a hungry field nor a stranded garrison can wait on a long lawsuit.

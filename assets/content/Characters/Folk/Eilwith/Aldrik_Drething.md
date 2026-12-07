@@ -3,7 +3,7 @@ shortcode: aldrikdrthng
 name: {full: Aldrik Drething, en: [King Aldrik]}
 type: being
 subType: npc
-description: "The reigning king of Aldorath, of the line of Drethar, who rules from Dunmere by the barons' consent and is asking the council of barons to accept his young son as king-to-be in his own lifetime."
+description: "The reigning king of Aldorath, of the line of Drethar, who rules from Dùnmir by the barons' consent and is asking the council of barons to accept his young son as king-to-be in his own lifetime."
 tags: []
 data:
   icon: icon-person
@@ -44,9 +44,9 @@ Aldrik Drething is a 43-year-old man who stands 6'0" tall and is of heavy build.
 
 **Age 43. King of Aldorath. Wants the council of barons to accept his son as king-to-be while he lives, so that the crown passes without the barons being asked for it.**
 
-Aldrik Drething is the king of the [[affiliation-kngdmldrth|Kingdom of Aldorath]], and he reigns from [[place-dunmere|Dunmere]] on the shore of [[place-eilissa|Lake Eilìssa]]. He is of the line of [Drethar of Kingshollow]{.name data-type="being/npc"}, the first king, whom the eastern barons crowned in the chapel at [[place-kingsholow|Kingshollow]] about 120 AF ([[lore-kingshlwcrwn|the Crowning at Kingshollow]]), and the royal line carries the byname of that descent. He was crowned in the same chapel in 711 AF, after his father was buried in the ground behind the hall.
+Aldrik Drething is the king of the [[affiliation-kngdmldrth|Kingdom of Aldorath]], and he reigns from [[place-dunmere|Dùnmir]] on the shore of [[place-eilissa|Lake Eilìssa]]. He is of the line of [Drethar of Kings-hollow]{.name data-type="being/npc"}, the first king, whom the eastern barons crowned in the chapel at [[place-kingsholow|Kings-hollow]] about 120 AF ([[lore-kingshlwcrwn|the Crowning at Kings-hollow]]), and the royal line carries the byname of that descent. He was crowned in the same chapel in 711 AF, after his father was buried in the ground behind the hall.
 
-Every king of Aldorath is crowned once the barons have buried his father and accepted him, and Aldrik means to be the first to settle it sooner. His son is nine. He has asked the council of barons to accept the boy at Kingshollow as king-to-be while his father lives, so that the barons have no empty throne to bargain over at his death. [[being-godwaldstrl|Godwald Storli]], the Elder of the Council, holds that the crown is the barons' to give each time it falls vacant, and most of the council stands with him. The king has kept the last three midwinter feasts at Dunmere instead of Kingshollow, so that his steward and not he stands at the hall door when the tenants sing [[lore-kingswassail|the Wassail]] and its verses about a gift that may be asked for again.
+Every king of Aldorath is crowned once the barons have buried his father and accepted him, and Aldrik means to be the first to settle it sooner. His son is nine. He has asked the council of barons to accept the boy at Kings-hollow as king-to-be while his father lives, so that the barons have no empty throne to bargain over at his death. [[being-godwaldstrl|Godwald Storli]], the Elder of the Council, holds that the crown is the barons' to give each time it falls vacant, and most of the council stands with him. The king has kept the last three midwinter feasts at Dùnmir instead of Kings-hollow, so that his steward and not he stands at the hall door when the tenants sing [[lore-kingswassail|the Wassail]] and its verses about a gift that may be asked for again.
 
 ## Psyche
 
@@ -70,7 +70,7 @@ He has no lever on the barons that they cannot pull back harder. A muster, a lev
 
 ### Companions
 
-[[being-aldrithwlfl|Aldrith Wolfli]], the Steward of his household, has kept his house since before his crowning and answers for him at Kingshollow when he does not go.
+[[being-aldrithwlfl|Aldrith Wolfli]], the Steward of his household, has kept his house since before his crowning and answers for him at Kings-hollow when he does not go.
 
 ### Patrons
 
@@ -86,6 +86,6 @@ Aldrik answers to no patron. He holds the crown by the barons' consent, and he k
 
 ## Plot Hooks
 
-1. **The barons' votes.** The council sits at Dunmere at midsummer. The king wants to know which barons of the Aldorvale would accept the boy for a grant of royal forest, and which have already promised the Elder their voice.
+1. **The barons' votes.** The council sits at Dùnmir at midsummer. The king wants to know which barons of the Aldorveil would accept the boy for a grant of royal forest, and which have already promised the Elder their voice.
 2. **The seer's reading.** [[being-elfrunthrnl|Elfrun Thornli]] has read the lake's mists three times on his son's matter and given no reading. The king wants to know what she saw, and whether anyone in the Elder's household has asked her first.
-3. **The march's levy.** [[being-kenwaldhghd|Kenwald Highden]], Warden of the Wiindmarch, reports that the barons' levies come to [[place-caerwynd|Kaerwiind]] late and short. The king wants a party to ride the march and tell him which barons are holding back men, and why.
+3. **The march's levy.** [[being-kenwaldhghd|Kenwald Haiden]], Warden of the Wiindmarch, reports that the barons' levies come to [[place-caerwynd|Kaerwiind]] late and short. The king wants a party to ride the march and tell him which barons are holding back men, and why.

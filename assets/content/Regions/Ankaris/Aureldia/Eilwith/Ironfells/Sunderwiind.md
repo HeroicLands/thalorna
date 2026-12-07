@@ -1,9 +1,9 @@
 ---
 shortcode: sunderwynd
-name: {full: Sunderwiind}
+name: {full: Sùndòrwiind}
 type: place
 subType: site
-description: "An Aldorathi watch-post on a crag above a gorge on the southern approach to one of the Ironfells passes, silent above the trail, with figures hanging in a dead pine below its walls."
+description: "An Aldorathi watch-post on a crag above a gorge on the southern approach to one of the Aiòrnfells passes, silent above the trail, with figures hanging in a dead pine below its walls."
 tags: [mountain, frontier, ruin, haunted]
 data:
   demonym: null
@@ -16,9 +16,9 @@ data:
 
 ## Overview {#overview}
 
-The southern approach to the more easterly of the two [[place-ironfells|Ironfells passes]] climbs for a day through steep, sodden forest and then enters a gorge, a narrow cleft with a torrent at the bottom and a trail cut along one wall. At the gorge's upper end, on a crag that overhangs the trail, stands **Sunderwiind**: a square stone tower, a walled yard, a gatehouse and a barrack range with arrow-slits on the gorge side. The name is the gorge's, the split way between the hills. Every pack-pony that crosses the pass from the south goes under the post's walls, and the post collects the crown's toll on it.
+The southern approach to the more easterly of the two [[place-ironfells|Aiòrnfells passes]] climbs for a day through steep, sodden forest and then enters a gorge, a narrow cleft with a torrent at the bottom and a trail cut along one wall. At the gorge's upper end, on a crag that overhangs the trail, stands **Sùndòrwiind**: a square stone tower, a walled yard, a gatehouse and a barrack range with arrow-slits on the gorge side. The name is the gorge's, the split way between the hills. Every pack-pony that crosses the pass from the south goes under the post's walls, and the post collects the crown's toll on it.
 
-Sunderwiind is an outpost of [[place-caerwynd|Kaerwiind]], which watches the southern ends of the passes. Its garrison is a captain and a score of men, relieved by a patrol up from Kaerwiind at intervals, and its life is weather, smugglers and the occasional skirmish with the jarl's men at the pass-head ([[place-sunderfells|the Sunderfells]]).
+Sùndòrwiind is an outpost of [[place-caerwynd|Kaerwiind]], which watches the southern ends of the passes. Its garrison is a captain and a score of men, relieved by a patrol up from Kaerwiind at intervals, and its life is weather, smugglers and the occasional skirmish with the jarl's men at the pass-head ([[place-sunderfells|the Sùndòrfells]]).
 
 ## The Post {#history}
 
@@ -52,7 +52,7 @@ The Hangman has no voice. The voices from the heights are the taken, alive, hung
 
 :::
 
-It is a [[lore-dreadspawncrtr|dreadspawn]], made and not born, and there is nothing else like it on [[place-eilwith|Eilwìth]]. A band of dark metal is sunk into one of its limbs, grown over at the edges, cut with marks nobody at the post could read. What it was made for, who made it and why it came down to Sunderwiind are not known.
+It is a [[lore-dreadspawncrtr|dreadspawn]], made and not born, and there is nothing else like it on [[place-eilwith|Eilwìth]]. A band of dark metal is sunk into one of its limbs, grown over at the edges, cut with marks nobody at the post could read. What it was made for, who made it and why it came down to Sùndòrwiind are not known.
 
 ## Who Knows, and What They Say
 
@@ -62,7 +62,7 @@ It is a [[lore-dreadspawncrtr|dreadspawn]], made and not born, and there is noth
 
 ## Reaching It
 
-The gorge trail is the only road to Sunderwiind. It is a day's climb from the last forest steading below, and the trail is cut into a wall of loose rock that comes down after heavy rain. Above the post the pass runs on into high country under snow for a third of the year. The post's drainage tunnel opens on the gorge face below the trail, and a climber who knows it is there can reach the trail from it, below any slide in the upper gorge.
+The gorge trail is the only road to Sùndòrwiind. It is a day's climb from the last forest steading below, and the trail is cut into a wall of loose rock that comes down after heavy rain. Above the post the pass runs on into high country under snow for a third of the year. The post's drainage tunnel opens on the gorge face below the trail, and a climber who knows it is there can reach the trail from it, below any slide in the upper gorge.
 
 ## Hooks {#hooks}
 
@@ -72,11 +72,11 @@ The gorge trail is the only road to Sunderwiind. It is a day's climb from the la
 
 ## See Also {#see-also}
 
-- [[scenario-hangingdead|The Hanging Dead of the Ironfells]]{.show}—a scenario set here
-- [[place-ironfells|The Ironfells]] · [[place-caerwynd|Kaerwiind]] · [[place-sunderfells|the Sunderfells]]
+- [[scenario-hangingdead|The Hanging Dead of the Aiòrnfells]]{.show}—a scenario set here
+- [[place-ironfells|The Aiòrnfells]] · [[place-caerwynd|Kaerwiind]] · [[place-sunderfells|the Sùndòrfells]]
 - [[lore-dreadspawncrtr|Dreadspawn]]—made things, of which the Hangman is one
 
-# The Truth of Sunderwiind {#truth .secret}
+# The Truth of Sùndòrwiind {#truth .secret}
 
 **The Hangman.** It is what the daybook says in every particular but two: it has no voice, and most of what it hangs is alive. It keeps to the heights, moving across walls, ceilings, beams and the hollow places in the masonry, and it never touches the ground. On open ground with nothing above it to climb it does not come, so the open yard is safe at any hour. Brought down to the floor it is slow, clumsy and badly placed, its reach is short, and it can be killed. Its body is light for its size and smells of nothing. Who made it, and to what end, is not known to anyone living.
 

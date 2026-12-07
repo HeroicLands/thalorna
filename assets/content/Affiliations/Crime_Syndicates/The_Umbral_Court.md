@@ -130,7 +130,7 @@ None of the three has ever been disproved.
 The Court's income is leverage before it is money.
 
 - **The tables.** Its gaming houses and private salons are the finest entertainment in
-  [[place-ravenmoor|Ravenmoor]] and the reason well-born Dúnavarrans come to the Court's attention.
+  [[place-ravenmoor|Reivònmuur]] and the reason well-born Dúnavarrans come to the Court's attention.
   The Court is not much interested in winning money from a gentleman. It is interested in his
   **debt**, which is an instrument, and which the Master of the Rolls will hold for years without
   pressing before spending it once on something that matters.
@@ -241,6 +241,6 @@ Aldorath's lords fund the idea of a restored Dúnavarran monarchy intermittently
 
 ## See Also {#see-also}
 
-- [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] · [[place-ravenmoor|Ravenmoor]] · [[place-eilwith|Eilwìth]]
+- [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] · [[place-ravenmoor|Reivònmuur]] · [[place-eilwith|Eilwìth]]
 - [[affiliation-ordoarcanis|Thordimalon]] · [[affiliation-justbladeordr|Order of the Just Blade]]
 - [[affiliation-crmsyndctsthlrn|Crime Syndicates of Thalorna]] · [[affiliation-velvethand|the Velvet Hand]]

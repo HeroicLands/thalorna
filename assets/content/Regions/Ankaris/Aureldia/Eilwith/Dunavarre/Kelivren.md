@@ -31,7 +31,7 @@ The kings of Dúnavarre built Kelivren as a hunting lodge and a fort against the
 
 ## Current Situation {#present}
 
-Spring at Kelivren is the tournament and summer is the war. The knights who ride the lists in the spring ride west with [[being-merraddovvrn|Sir Merrad Dovavren]] after it, and the village fills with drovers, axemen and carters hired for the season's stretch of road. This year the Order wants its largest muster since the Hushwood, and the Knight-Marshal has written to every house in the kingdom that owes the Order a knight. The Seilvri tenants on the estates of the taken valleys watch the road, and the Order watches them.
+Spring at Kelivren is the tournament and summer is the war. The knights who ride the lists in the spring ride west with [[being-merraddovvrn|Sir Merrad Dovavren]] after it, and the village fills with drovers, axemen and carters hired for the season's stretch of road. This year the Order wants its largest muster since the Hùshwùd, and the Knight-Marshal has written to every house in the kingdom that owes the Order a knight. The Seilvri tenants on the estates of the taken valleys watch the road, and the Order watches them.
 
 ## The Holder {#holder}
 
@@ -66,5 +66,5 @@ A hall, a chapel, stables for three hundred horses, an armory and the roll-room,
 [[place-teilvari|Teilvari]]
 : the forest the Order's road goes into
 
-[[scenario-seilvririte|Three Nights for the Hushwood]]{.show}
+[[scenario-seilvririte|Three Nights for the Hùshwùd]]{.show}
 : a scenario: three nights among a people's dead while knights bar the wood

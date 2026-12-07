@@ -535,7 +535,7 @@ The chandler [Draskorv]{.name data-type="being/npc"}
 The Established Chandlers
 : The older chandlers and their customers, while not directly opposed to Althinda, keep standards and habits that effectively exclude her; they view her as an outsider and resist her attempts to join their circle.
 
-Merchant [Dunred]{.name data-type="being/npc"}
+Merchant [Dùnred]{.name data-type="being/npc"}
 : A supplier and dealer who sees Althinda's inexperience as opportunity; he has deliberately sold her substandard materials at inflated prices and encourages her poor business decisions that benefit his interests.
 
 ### Affiliations
@@ -561,5 +561,5 @@ Draskorv's Rumor
 : The chandler Draskorv tells the valley that Althinda's candles burn short and smoke. The rumor reaches the elders at the reckoning-post before she hears it. She can answer him publicly with a trial of the two chandlers' candles, which a nervous woman would rather avoid, or let the rumor stand and trust the valley's winter to prove it wrong.
 
 :::secret {title="What the Game Master knows"}
-Her finished candles burn irregularly, their colors fail, and their scents turn rank for no reason she can find. Someone is spoiling her stock at night. The Game Master chooses whether it is Dunred, Draskorv or the same hand that has fouled the temple's sanctuary, and what that person wants.
+Her finished candles burn irregularly, their colors fail, and their scents turn rank for no reason she can find. Someone is spoiling her stock at night. The Game Master chooses whether it is Dùnred, Draskorv or the same hand that has fouled the temple's sanctuary, and what that person wants.
 :::

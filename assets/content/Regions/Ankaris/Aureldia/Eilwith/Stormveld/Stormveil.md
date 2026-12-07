@@ -35,7 +35,7 @@ in front of everybody. Eilwìthan forms have not been adopted and are not admire
 
 The harbor is the Jarldom's connection to the [[place-nrdlndsrgn|Nordlands]]—which is to say to the
 world it actually belongs to. Timber, hides and thrall-worked produce go north; iron, ships, men and
-quarrels come south. Nothing calls at [[place-ravenmoor|Ravenmoor]] and nothing is inspected, the **[[affiliation-dunavarsynod|Synod]]**
+quarrels come south. Nothing calls at [[place-ravenmoor|Reivònmuur]] and nothing is inspected, the **[[affiliation-dunavarsynod|Synod]]**
 having no interest in northern traffic.
 
 ## The Thralls

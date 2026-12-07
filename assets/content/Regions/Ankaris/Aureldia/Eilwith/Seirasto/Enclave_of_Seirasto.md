@@ -235,11 +235,11 @@ of Ilevanto.
 An envoy of the [[affiliation-dunavarsynod|Synod]] has waited at the eastern edge since midsummer with
 the Synod's old question about the Convoy of Six, and the Issaltenno has not fetched her in. The
 wardens of the northern edge watch the raiders' country toward [[place-eilissa|Lake Eilìssa]] and the
-Crown Road down from [[place-dunmere|Dunmere]]. The Keeper has said nothing about either, and
+Crown Road down from [[place-dunmere|Dùnmir]]. The Keeper has said nothing about either, and
 the hearths have not been called to the heart of the wood since the lament.
 
 The war with the Grukar goes on at every edge, as it does every year. The wardens have hunted bands
-off the northern and eastern edges since the thaw, and along the Dunmere road they fight in woods
+off the northern and eastern edges since the thaw, and along the Dùnmir road they fight in woods
 that is the Grukar's own.
 
 ## Arms {#arms}
@@ -265,7 +265,7 @@ of Haulonna leaves that line unsung. The rite is in the keeping of the seer
 
 ## History {#history}
 
-The Senali of the southern forest have kept hearths on Eilwìth since before [[lore-fallkhazturn|the fall of Khazartúrn]] in 2427 BF. With the Khazari of the Ironfells they accepted the trust of
+The Senali of the southern forest have kept hearths on Eilwìth since before [[lore-fallkhazturn|the fall of Khazartúrn]] in 2427 BF. With the Khazari of the Aiòrnfells they accepted the trust of
 [[miscgear-secondvoice|the Second Voice]] in 1919 BF, which never arrived
 ([[lore-thecrossing|the Crossing]]), and about 1585 BF they raised with them one crown over the whole
 island, held by a Senali king ([[lore-jointcrown|the Joint Crown]]).

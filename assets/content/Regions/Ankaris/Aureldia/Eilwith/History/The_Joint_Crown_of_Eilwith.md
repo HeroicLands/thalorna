@@ -3,7 +3,7 @@ shortcode: jointcrown
 name: {full: The Joint Crown of Eilwìth, en: [The Elder Kingdom]}
 type: lore
 subType: history
-description: "About 1585 BF the Senali of the southern forest and the Khazari of the Ironfells raised one crown over the whole of Eilwìth, held by a Senali king and governed by both peoples, and kept it for six centuries."
+description: "About 1585 BF the Senali of the southern forest and the Khazari of the Aiòrnfells raised one crown over the whole of Eilwìth, held by a Senali king and governed by both peoples, and kept it for six centuries."
 tags: [history]
 data:
   culture: aelwythanclt
@@ -20,7 +20,7 @@ data:
         - lore-flksenali
         - lore-flkkhazar
       summary: >-
-        Three centuries after the Convoy of Six went off the water, the Senali of the southern forest and the Khazari of the Ironfells, the only two of their kind who still share a country, try again with something larger than a trust: one crown over the whole island, held by a Senali king and governed by both peoples. The Khazari cut the roads and the footings and the Senali grow the rest. The Khazari's farmers, the Vardain among them, and the small parties of Pelwar who have come over since are its subjects. It lasts until the king dies at the Three Sisters.
+        Three centuries after the Convoy of Six went off the water, the Senali of the southern forest and the Khazari of the Aiòrnfells, the only two of their kind who still share a country, try again with something larger than a trust: one crown over the whole island, held by a Senali king and governed by both peoples. The Khazari cut the roads and the footings and the Senali grow the rest. The Khazari's farmers, the Vardain among them, and the small parties of Pelwar who have come over since are its subjects. It lasts until the king dies at the Three Sisters.
       standing: attested
       names: [{name: the Elder Kingdom, by: lore-flkkhazar}]
       where:
@@ -33,7 +33,7 @@ data:
             how: the Senali of the southern forest provide the crown's kings and plant the avenues that line its roads
             knowledge: named
           - place: place-vardanreach
-            how: the farmers of the Ironfells' gate become subjects of a crown and not only of a hold
+            how: the farmers of the Aiòrnfells' gate become subjects of a crown and not only of a hold
             knowledge: named
           - place: place-veldareth
             how: a footing of cut stone under the old quarter carries a door that does not open, and nobody in the city can say who laid it

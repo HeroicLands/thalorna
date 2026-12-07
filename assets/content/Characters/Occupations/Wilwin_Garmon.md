@@ -3,7 +3,7 @@ shortcode: edwingarmn
 name: {full: Wilwin Garmon}
 type: being
 subType: npc
-description: "Wilwin Garmon is a household man of Wilwald Dunwell at Kingshollow."
+description: "Wilwin Garmon is a household man of Wilwald Dùnwell at Kings-hollow."
 tags: [soldiery]
 data:
   icon: icon-person
@@ -404,7 +404,7 @@ Wilwin Garmon is a 23-year-old man who stands 6'2" tall and is of moderate build
 
 **Age 23. Household Guard.**
 
-Wilwin Garmon is a household man of [[being-oswaldunwl|Wilwald Dunwell]] at [[place-kingsholow|Kingshollow]]. He escorts rent carts, guards the manor's stores and practices swordplay whenever a steady opponent is available. He wants to command men, but most of his employer's work requires listening to tenants rather than driving enemies off.
+Wilwin Garmon is a household man of [[being-oswaldunwl|Wilwald Dùnwell]] at [[place-kingsholow|Kings-hollow]]. He escorts rent carts, guards the manor's stores and practices swordplay whenever a steady opponent is available. He wants to command men, but most of his employer's work requires listening to tenants rather than driving enemies off.
 
 The forest court's unpaid fines make his position uncomfortable. He serves a lord who argues for the tenants while continuing to answer the crown's claims. Wilwin can carry a petition to the Forester or stand beside a disputed woodpile; deciding whose side the sword is on requires more care.
 

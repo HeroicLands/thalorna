@@ -1,9 +1,9 @@
 ---
 shortcode: sunderfells
-name: {full: The Sunderfells}
+name: {full: The Sùndòrfells}
 type: place
 subType: region
-description: "Stormveld's southern mountain march—the northern arm of the Ironfells, holding the two passes that are the only ways between the Jarldom and Aldorath."
+description: "Stormveld's southern mountain march—the northern arm of the Aiòrnfells, holding the two passes that are the only ways between the Jarldom and Aldorath."
 tags: [region, mountain, frontier]
 data:
   demonym: null
@@ -15,7 +15,7 @@ data:
   government: jrldmstrmvld
 ---
 
-The **Sunderfells** are [[place-stormveld|Stormveld]]'s southern march: the northern arm of [[place-ironfells|the Ironfells]]
+The **Sùndòrfells** are [[place-stormveld|Stormveld]]'s southern march: the northern arm of [[place-ironfells|the Aiòrnfells]]
 where the range walls the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] off from the [[affiliation-kngdmldrth|Kingdom of Aldorath]]. Sixteen thousand people
 in high, wet, difficult country, and the most strategically important ground on [[place-eilwith|Eilwìth]].
 
@@ -38,14 +38,14 @@ to be worth.
 ## The Wilderness
 
 The approaches on both sides are wild—steep forest, no roads worth the name, and communities
-in the folds of it that answer to neither realm and trade with both. Smuggling over the Sunderfells is
+in the folds of it that answer to neither realm and trade with both. Smuggling over the Sùndòrfells is
 constant, seasonal and impossible to prevent, and a good deal of what Stormveld's thralls know about the
 outside world comes over these mountains on a pack-pony.
 
 ## Current Situation {#present}
 
-The snow is still on both passes. When it goes, the jarls' men at the northern pass-heads and [[affiliation-kngdmldrth|Aldorath]]'s garrison out of [[place-caerwynd|Kaerwiind]] resume their skirmishing, and Aldorath's Warden, [[being-kenwaldhghd|Kenwald Highden]], has fewer men to send up than he had last year. The jarls' quarrel over the High Jarl's seat keeps them looking north, and the smugglers on both slopes are counting on it. Above the path that runs east from Sundergate's summit to the Vardain valleys, the [[lore-grukaraelwyth|Grukar]] of [[place-wolfgate|Wolfgate]] wait for the thaw and the first runaways from the plain.
+The snow is still on both passes. When it goes, the jarls' men at the northern pass-heads and [[affiliation-kngdmldrth|Aldorath]]'s garrison out of [[place-caerwynd|Kaerwiind]] resume their skirmishing, and Aldorath's Warden, [[being-kenwaldhghd|Kenwald Haiden]], has fewer men to send up than he had last year. The jarls' quarrel over the High Jarl's seat keeps them looking north, and the smugglers on both slopes are counting on it. Above the path that runs east from Sùndòrgeit's summit to the Vardain valleys, the [[lore-grukaraelwyth|Grukar]] of [[place-wolfgate|Wolfgeit]] wait for the thaw and the first runaways from the plain.
 
 ## See Also {#see-also}
 
-- [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] · [[place-ironfells|the Ironfells]] · [[place-caerwynd|Kaerwiind]]
+- [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] · [[place-ironfells|the Aiòrnfells]] · [[place-caerwynd|Kaerwiind]]

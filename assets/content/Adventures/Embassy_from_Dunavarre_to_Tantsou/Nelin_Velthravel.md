@@ -44,7 +44,7 @@ Nelin Vélthravel treats the sick and wounded of the embassy from [[place-dunava
 
 ## Background
 
-He is reckoned among the best physicians in the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]], licensed by the [[affiliation-dunavarsynod|Dúnavarre Synod]] at [[place-ravenmoor|Ravenmoor]], and he keeps a casebook of every member he treats: pulse, sleep, appetite and the remedy given. [[being-alanoreneavel|Alananor Enéavel]], the alchemist, prepares what he prescribes.
+He is reckoned among the best physicians in the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]], licensed by the [[affiliation-dunavarsynod|Dúnavarre Synod]] at [[place-ravenmoor|Reivònmuur]], and he keeps a casebook of every member he treats: pulse, sleep, appetite and the remedy given. [[being-alanoreneavel|Alananor Enéavel]], the alchemist, prepares what he prescribes.
 
 The forests between Élavendre and Provénzia interest him more than the courts at the road's end. He has read that days pass slowly in [[place-ukuaraelwen|Úkua-Araelwen]], and he wants to examine anyone who comes out of it.
 

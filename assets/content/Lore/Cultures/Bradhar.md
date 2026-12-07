@@ -3,7 +3,7 @@ shortcode: bradharclt
 name: {full: Bradhar, pesh: [bradhar]}
 type: lore
 subType: culture
-description: "The Bradhar of the Highwood: horse-people of the high moor above the Peshtar pines, who count wealth in mares and ride with their dead in the winter hunt."
+description: "The Bradhar of the Haiwùd: horse-people of the high moor above the Peshtar pines, who count wealth in mares and ride with their dead in the winter hunt."
 tags: []
 data:
   lang: pesh
@@ -23,11 +23,11 @@ data:
   english: {demonym: "Bradhar", reading: "BRAD-har", plural: "Bradhar"}
 ---
 
-The **Bradhar** are the horse-people of [[place-highwood|the Highwood]], the largest of [[lore-peshtarclans|the Peshtar's three tribes]]. Their herds of moor horses run on the open heights above the pines, and a Bradhar's worth, a clan's standing and a marriage's terms are all reckoned in mares. They hunt from the saddle, fight from the saddle where the ground allows, and bury their dead with a horse to ride. The pines are where they shelter; the moor is where they live.
+The **Bradhar** are the horse-people of [[place-highwood|the Haiwùd]], the largest of [[lore-peshtarclans|the Peshtar's three tribes]]. Their herds of moor horses run on the open heights above the pines, and a Bradhar's worth, a clan's standing and a marriage's terms are all reckoned in mares. They hunt from the saddle, fight from the saddle where the ground allows, and bury their dead with a horse to ride. The pines are where they shelter; the moor is where they live.
 
 ## High Ground and Glen
 
-About twenty-four thousand Bradhar live in some forty clans in the Highwood, the granite and pine highlands of the southern [[place-pshtrwldrns|Peshtar Wilderness]]. The **hill clans** keep the high moor, where the horses summer and the deer go in the heat. The **river clans** keep the steep glens nearer [[place-kaermouth|Kaermouth]], where cattle winter and the trade with the lowlands is done. Both keep horses, but the hill clans keep more, and hold that the river clans have half forgotten what they are.
+About twenty-four thousand Bradhar live in some forty clans in the Haiwùd, the granite and pine highlands of the southern [[place-pshtrwldrns|Peshtar Wilderness]]. The **hill clans** keep the high moor, where the horses summer and the deer go in the heat. The **river clans** keep the steep glens nearer [[place-kaermouth|Kaermauth]], where cattle winter and the trade with the lowlands is done. Both keep horses, but the hill clans keep more, and hold that the river clans have half forgotten what they are.
 
 ## The Herds
 
@@ -55,13 +55,13 @@ A good mare is worth more than any coin, a straight answer more than a clever on
 
 Each household has its brand, and each Bradhar has a horse of their own from their naming, a foal given by the household when the child is a year old. The line of that foal, mare by mare, is the person's own line within the household's herd, and it is what they bring to a marriage.
 
-The tribe's stone circle stands on a bare shoulder of moor above the pines, where the sea and the legion's camp at Kaermouth can both be seen on a clear day. Around it, on low cairns, stand the **horse skulls** of the clans' dead, one to a grave, so that the circle is ringed by the horses of everyone buried on the moor.
+The tribe's stone circle stands on a bare shoulder of moor above the pines, where the sea and the legion's camp at Kaermauth can both be seen on a clear day. Around it, on low cairns, stand the **horse skulls** of the clans' dead, one to a grave, so that the circle is ringed by the horses of everyone buried on the moor.
 
 **The gathering of the herds** in autumn is the turn of the Bradhar year. The shamans keep it at the stone circle, the clans count their foals, the year's marriages are made by the giving of mares, and a War-Leader is named there if the clans need one. **The winter hunt** at midwinter is for Vharoth: the hunters ride the moor for three days, and what they take is shared among every hearth of the clan. **The spring turning-out**, when the herds are driven back up to the moor, is the year's feast.
 
 ## Horses Given and Taken
 
-A Bradhar is rewarded with horses: a colt from the war-chief's herd, a mare from the herd-mother's lines, or the right to put a mare to the clan's best stallion. Punishment runs, in order, from shame spoken at the gathering, through a horse paid in compensation to the wronged, to a person's own line of horses taken into the clan's herd, and to being put out as Clanless under [[lore-peshtarclans#clanless|the Peshtar law of the Clanless]], with no hearth in the Highwood and no hunting ground. Among the Bradhar a Clanless person is fair game for any clan whose kin they have killed.
+A Bradhar is rewarded with horses: a colt from the war-chief's herd, a mare from the herd-mother's lines, or the right to put a mare to the clan's best stallion. Punishment runs, in order, from shame spoken at the gathering, through a horse paid in compensation to the wronged, to a person's own line of horses taken into the clan's herd, and to being put out as Clanless under [[lore-peshtarclans#clanless|the Peshtar law of the Clanless]], with no hearth in the Haiwùd and no hunting ground. Among the Bradhar a Clanless person is fair game for any clan whose kin they have killed.
 
 ## Shaman and War-Chief
 
@@ -71,7 +71,7 @@ Each clan is ruled by its **war-chief**, chosen by the acclaim of its hunters an
 
 The dead ride with Vharoth. In the long winter nights the god hunts across the high moor with every Bradhar who has died, each on their own horse, and the sound of the hunt is the wind on the moor. A Bradhar is buried on the moor near the stone circle, and their horse is killed at the grave so that they have something to ride; the skull is set on the cairn. A dead person who goes into the ground without a horse walks behind the hunt for ever.
 
-This belief governs a Bradhar's ordinary day. Every Bradhar keeps a good horse to the end of their life, and an old Bradhar who can no longer ride still owns the best horse they ever bred. Selling a good mare out of the Highwood is selling someone's death, so no Bradhar sells a mare to a lowlander; the river clans trade cattle, hides and geldings at Kaermouth, and never mares. And no Bradhar is buried horseless: when a poor or Clanless person dies with no horse, the clan gives one, because a horseless dead walks too near the living.
+This belief governs a Bradhar's ordinary day. Every Bradhar keeps a good horse to the end of their life, and an old Bradhar who can no longer ride still owns the best horse they ever bred. Selling a good mare out of the Haiwùd is selling someone's death, so no Bradhar sells a mare to a lowlander; the river clans trade cattle, hides and geldings at Kaermauth, and never mares. And no Bradhar is buried horseless: when a poor or Clanless person dies with no horse, the clan gives one, because a horseless dead walks too near the living.
 
 The living affect the dead only through the hunt. A family that wants to honor its dead gives the first kill of the winter hunt to the shaman, who burns its heart on the moor for the dead to eat. The shamans charge for nothing but their keep.
 
@@ -87,7 +87,7 @@ A child rides before they walk well, and goes on the near moor with the herds at
 
 ## Iron from the River Clans
 
-The hill clans hold the river clans in contempt for living by the Kaermouth trade, and ride to war on the iron and salt that trade brings. The river clans' cattle buy the spearheads the hill clans carry against the legion, and the hill clans call them half-lowlanders for it.
+The hill clans hold the river clans in contempt for living by the Kaermauth trade, and ride to war on the iron and salt that trade brings. The river clans' cattle buy the spearheads the hill clans carry against the legion, and the hill clans call them half-lowlanders for it.
 
 The Bradhar also use being put out as a weapon: a clan that wants a feud settled has more than once persuaded a shaman to put a person out so that the killing could be done without a horse paid for it.
 
@@ -97,11 +97,11 @@ The Bradhar have the build and features of the lowland Eilwìthans, with whom th
 
 ## Bradhar Speech
 
-The Bradhar speak [[skill-peshtarilng|Peshtari]] with the softest sound of the three tribes, the _dh_ and _gh_ strong in it, and they have more words for horses, their colors and their gaits than for anything else. The river clans who trade at Kaermouth speak [[skill-aelwthlng|Eilwìthi]]; the hill clans mostly do not. A Bradhar carries one name, and to strangers gives the clan's.
+The Bradhar speak [[skill-peshtarilng|Peshtari]] with the softest sound of the three tribes, the _dh_ and _gh_ strong in it, and they have more words for horses, their colors and their gaits than for anything else. The river clans who trade at Kaermauth speak [[skill-aelwthlng|Eilwìthi]]; the hill clans mostly do not. A Bradhar carries one name, and to strangers gives the clan's.
 
 ## Neighbors
 
-- **[[affiliation-repblcndrth|The Republic of Ondareth]]** is the old enemy, whose legion at Kaermouth has burned the forest edge into a strip of ash for some two hundred and fifty years.
+- **[[affiliation-repblcndrth|The Republic of Ondareth]]** is the old enemy, whose legion at Kaermauth has burned the forest edge into a strip of ash for some two hundred and fifty years.
 - **[[affiliation-kelgar|The Kelgar]]** are rivals for the high pastures, and the only riders on the island the Bradhar take seriously.
 - **[[affiliation-lonagar|The Lonagar]]** are kin by many marriages and partners in trade for salt and fish.
 
@@ -113,8 +113,8 @@ The Bradhar speak [[skill-peshtarilng|Peshtari]] with the softest sound of the t
 [[lore-peshtarclans|The Peshtar Clans]]
 : the three tribes, their gods and their speech
 
-[[place-highwood|The Highwood]]
+[[place-highwood|The Haiwùd]]
 : the pine highlands and the high moor
 
 [[lore-aelwythanclt|Eilwìthan]]
-: the realms beyond the Highwood's burned edge
+: the realms beyond the Haiwùd's burned edge

@@ -3,7 +3,7 @@ shortcode: halvrasenvl
 name: {full: Halvra Senavel, en: [The Bursar]}
 type: being
 subType: npc
-description: "The Bursar of the Kingdom of Dúnavarre, a marendos of the Synod who keeps the realm's revenue and the Synod's endowment at Ravenmoor, and asks how many more summers the war on the Seilvri needs."
+description: "The Bursar of the Kingdom of Dúnavarre, a marendos of the Synod who keeps the realm's revenue and the Synod's endowment at Reivònmuur, and asks how many more summers the war on the Seilvri needs."
 tags: []
 data:
   icon: icon-person
@@ -53,7 +53,7 @@ Halvra Senavel is a 45-year-old woman of 5'7" and medium build, with pale, clear
 
 **Age 45. Bursar of Dúnavarre. Wants to know what the war in the west costs, and what it buys.**
 
-Halvra Senavel keeps the revenue of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] and the endowment of the [[affiliation-dunavarsynod|Dúnavarre Synod]] from the counting-house beside the hall at [[place-ravenmoor|Ravenmoor]]. Every customs duty from the compulsory call, every rent from the estates and every silver piece the Order of the Just Blade spends passes through her books.
+Halvra Senavel keeps the revenue of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] and the endowment of the [[affiliation-dunavarsynod|Dúnavarre Synod]] from the counting-house beside the hall at [[place-ravenmoor|Reivònmuur]]. Every customs duty from the compulsory call, every rent from the estates and every silver piece the Order of the Just Blade spends passes through her books.
 
 The war on the [[affiliation-saelvri|Seilvri]] is the largest line in them ([[lore-saelvricrusade|The Seilvri Crusade]]). She has asked the Knight-Marshal, [[being-orvandkthvl|Sir Orvand Kéthavel]], how many more summers the road into [[place-teilvari|Teilvari]] needs and what the forest is worth when it is taken, and he has answered that the question is not hers. She has taken it to the session.
 
@@ -79,7 +79,7 @@ The Order is the realm's pride, and a Bursar who counts its dead is easy to call
 
 ### Companions
 
-Her clerks, and the harbor-masters who send her the customs, [[being-alfrithbrnly|Alfrith Brinli]] of Wreimouth among them.
+Her clerks, and the harbor-masters who send her the customs, [[being-alfrithbrnly|Alfrith Brinli]] of Reimauth among them.
 
 ### Patrons
 
@@ -98,7 +98,7 @@ Sir Orvand Kéthavel, who wants the final campaign she is costing.
 ## Plot Hooks
 
 1. **An honest count.** Halvra wants a count of the Order's dead and wounded on the road this summer, from someone who is not the Order.
-2. **The furs.** Seilvri furs reach the mainland through Wreimouth, and Halvra wants to know what the trade is worth before the Order closes it.
+2. **The furs.** Seilvri furs reach the mainland through Reimauth, and Halvra wants to know what the trade is worth before the Order closes it.
 
 :::secret {title="A letter to Veldareth"}
 Halvra has written to Leofwald Chilwell, the Speaker of the Table at Veldareth, asking whether the Table would hear an envoy of the Seilvri. She has not told the session, and she has not told the Prime.

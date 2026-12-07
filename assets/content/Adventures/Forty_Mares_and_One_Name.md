@@ -25,7 +25,7 @@ The theft and the pursuit both happened. The count of [[affiliation-durrask|the 
 
 Kadrum also takes silver from an Aldorathi shore baron to spare that baron’s manors. That secret makes his public insistence on the count vulnerable, but the party does not discover the patron’s unnamed identity merely by asking for the mares. The pattern of selective treatment offers evidence of the bargain even while the patron remains unidentified.
 
-[[being-alfmundkrtn|Alfmund Kaerton]], a great breeder and one of the year’s tavoi, commands the levy at [[place-kaermouth|Kaermouth]]. His letters speak for his breeding interests, but he cannot simply cancel the Senate’s levy or leave his northern command. Use [[being-courser|Courser]] for riding horses when an animal actor is needed. The herdsmen and stead households are the communities making claims; Kadrum and Alfmund are their principal negotiating faces here.
+[[being-alfmundkrtn|Alfmund Kaerton]], a great breeder and one of the year’s tavoi, commands the levy at [[place-kaermouth|Kaermauth]]. His letters speak for his breeding interests, but he cannot simply cancel the Senate’s levy or leave his northern command. Use [[being-courser|Courser]] for riding horses when an animal actor is needed. The herdsmen and stead households are the communities making claims; Kadrum and Alfmund are their principal negotiating faces here.
 
 ## Hooks {#hooks}
 

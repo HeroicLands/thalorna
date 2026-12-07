@@ -25,7 +25,7 @@ data:
       - level: 2
         title: Freeman
         description: >-
-          Free at law to hold, trade and remove: a townsman of Dunmere or Ashford, a free tenant of the uplands or the slade, a shipmaster of the Levels. Answerable to the king's assize and a lord's court, but holding no rank in the realm.
+          Free at law to hold, trade and remove: a townsman of Dùnmir or Ashford, a free tenant of the uplands or the slade, a shipmaster of the Levels. Answerable to the king's assize and a lord's court, but holding no rank in the realm.
       - level: 3
         title: Gentry
         description: >-
@@ -49,7 +49,7 @@ data:
       - level: 8
         title: Sovereign
         description: >-
-          The king, crowned in the chapel at Kingshollow once the barons have accepted him, from whom the realm's justice and its offices run. Crowned at Kingshollow once the barons have buried his predecessor and accepted him. Keeps the high justice and the royal forest, makes war and peace, appoints and dismisses the officers below, and calls the council of barons; a muster, a levy or a campaign needs the council's consent.
+          The king, crowned in the chapel at Kings-hollow once the barons have accepted him, from whom the realm's justice and its offices run. Crowned at Kings-hollow once the barons have buried his predecessor and accepted him. Keeps the high justice and the royal forest, makes war and peace, appoints and dismisses the officers below, and calls the council of barons; a muster, a levy or a campaign needs the council's consent.
     offices:
       Elder of the Council:
         description: >-
@@ -57,7 +57,7 @@ data:
         heldBy: 6
       Steward:
         description: >-
-          Held by a member of the Gentry or above, appointed by the King. Keeps the royal household at Dunmere and at Kingshollow, its servants, stores and purse, and the exchequer through which the crown's dues pass; answers in the king's place at Kingshollow when he is absent.
+          Held by a member of the Gentry or above, appointed by the King. Keeps the royal household at Dùnmir and at Kings-hollow, its servants, stores and purse, and the exchequer through which the crown's dues pass; answers in the king's place at Kings-hollow when he is absent.
         heldBy: 3
       First Seer:
         description: >-
@@ -69,13 +69,13 @@ data:
         heldBy: 4
       Forester:
         description: >-
-          Held by a member of the Gentry or above, appointed by the King. Keeps the royal forest above Kingshollow under forest law, holds its forest court, and marks the tree the king gives the tenants each midwinter.
+          Held by a member of the Gentry or above, appointed by the King. Keeps the royal forest above Kings-hollow under forest law, holds its forest court, and marks the tree the king gives the tenants each midwinter.
         heldBy: 3
   seat: dunmere
   population: {actual: 200000}
   territorial_population: {actual: 200000}
   settlements:
-    - settlement: Aldorhaugh
+    - settlement: Aldorhaa
       polity: affiliation-kngdmldrth
       location: place-aldorvale
       type: village
@@ -84,8 +84,8 @@ data:
       holder: "The crown"
       population: {actual: 640}
       market: local
-      notes: "Kings' River-Meadow. One of the crown's own manors, on the river below Dunmere where it leaves the lake, whose tenants owe their labor on the royal demesne and their suit at the king's manor court."
-    - settlement: Ashslade
+      notes: "Kings' River-Meadow. One of the crown's own manors, on the river below Dùnmir where it leaves the lake, whose tenants owe their labor on the royal demesne and their suit at the king's manor court."
+    - settlement: Ashsleid
       polity: affiliation-kngdmldrth
       location: place-aldorvale
       type: village
@@ -95,7 +95,7 @@ data:
       population: {actual: 580}
       market: local
       notes: "Ash Valley-Floor. A grain manor of the vale held by Godwald Storli, Elder of the Council, whose tenants he keeps at home for the harvest while the march waits for his levy."
-    - settlement: Sunnerdale
+    - settlement: Sunnerdeil
       polity: affiliation-kngdmldrth
       location: place-aldorvale
       type: village
@@ -103,14 +103,14 @@ data:
       stronghold: null
       population: {actual: 520}
       market: local
-      notes: "Sun-Warmed Valley. A wheat village on the well-drained ground between Dunmere and Ashford, whose surplus goes down the river to the Dúnavarran grain buyers."
-    - settlement: Ravenhaugh
+      notes: "Sun-Warmed Valley. A wheat village on the well-drained ground between Dùnmir and Ashford, whose surplus goes down the river to the Dúnavarran grain buyers."
+    - settlement: Reivònhaa
       polity: affiliation-kngdmldrth
       location: place-aldorvale
       type: village
       fortification: none
       stronghold: null
-      holder: "A baron of the Aldorvale"
+      holder: "A baron of the Aldorveil"
       population: {actual: 460}
       market: local
       notes: "Raven River-Meadow. A manor of the lake's lower shore whose mill the Durrask burned in the autumn, and whose tenants, armed by their lord, watch the shore by night."
@@ -123,7 +123,7 @@ data:
       population: {actual: 310}
       market: local
       notes: "Hill Pen. A shepherds' village on the high wold, whose long-stapled clip is driven down to Ashford each summer to be graded and sold."
-    - settlement: Hallowdale
+    - settlement: Hallowdeil
       polity: affiliation-kngdmldrth
       location: place-brynwold
       type: village
@@ -133,7 +133,7 @@ data:
       population: {actual: 380}
       market: local
       notes: "Holy Valley. A hill parish under one of the old stones the uplands keep beside the Pantheon's gods, whose tenants wait on Brinhallow's refusal before they answer the levy."
-    - settlement: Nordhaugh
+    - settlement: Nord-haa
       polity: affiliation-kngdmldrth
       location: place-brynwold
       type: village
@@ -142,28 +142,28 @@ data:
       holder: "A lord of Brinwold"
       population: {actual: 340}
       market: local
-      notes: "North River-Meadow. A lake-shore manor at the northern end of Lake Eilìssa under the Sunderfells, whose tenants cut the reed-beds Koldmere claims and take its boats."
-    - settlement: Ironhollow
+      notes: "North River-Meadow. A lake-shore manor at the northern end of Lake Eilìssa under the Sùndòrfells, whose tenants cut the reed-beds Koldmir claims and take its boats."
+    - settlement: Aiòrnhollow
       polity: affiliation-kngdmldrth
       location: place-sunnerslade
       type: village
       fortification: none
       stronghold: null
-      holder: "A lord of Sunnerslade"
+      holder: "A lord of Sunnersleid"
       population: {actual: 290}
       market: local
-      notes: "Iron Hollow. A vine village in a sheltered fold under the Ironfells, whose cellars hold old vintages that fetch more than ever since the vintage failed."
-    - settlement: Stonislade
+      notes: "Iron Hollow. A vine village in a sheltered fold under the Aiòrnfells, whose cellars hold old vintages that fetch more than ever since the vintage failed."
+    - settlement: Stonisleid
       polity: affiliation-kngdmldrth
       location: place-sunnerslade
       type: village
       fortification: none
       stronghold: null
-      holder: "A lord of Sunnerslade"
+      holder: "A lord of Sunnersleid"
       population: {actual: 350}
       market: local
       notes: "Stony Valley-Floor. A vine village on a stony south-facing slope, whose tenants cannot pay their rents in coin this year and whose lord proposes labor service in their place."
-    - settlement: Greihaugh
+    - settlement: Greihaa
       polity: affiliation-kngdmldrth
       location: place-greylevels
       type: village
@@ -172,7 +172,7 @@ data:
       population: {actual: 410}
       market: local
       notes: "Gray River-Meadow. A grazing village on drained marsh, whose dikes the commission of sewers keeps and quarrels over."
-    - settlement: Hushbek
+    - settlement: Hùshbek
       polity: affiliation-kngdmldrth
       location: place-greylevels
       type: village
@@ -181,7 +181,7 @@ data:
       population: {actual: 220}
       market: local
       notes: "Silent Stream. A fowlers' village on the seaward edge of the Levels near Threnhallow, whose fowlers say the drowned house's bell has rung with no body brought in."
-    - settlement: Dunwater
+    - settlement: Dùnwater
       polity: affiliation-kngdmldrth
       location: place-greylevels
       type: hamlet
@@ -199,7 +199,7 @@ data:
       population: {actual: 430}
       market: local
       notes: "Fort Stream. A march village below Kaerwiind that keeps a fire of the beacon chain and sends its men to the fortress for their season."
-    - settlement: Sunderford
+    - settlement: Sùndòrford
       polity: affiliation-kngdmldrth
       location: place-wyndmarch
       type: village
@@ -207,8 +207,8 @@ data:
       stronghold: null
       population: {actual: 270}
       market: local
-      notes: "Split Ford. A village on the approach to the western pass over the Sunderfells, through which the smugglers' pack-ponies come and go."
-    - settlement: Dunwood
+      notes: "Split Ford. A village on the approach to the western pass over the Sùndòrfells, through which the smugglers' pack-ponies come and go."
+    - settlement: Dùnwùd
       polity: affiliation-kngdmldrth
       location: place-wyndmarch
       type: hamlet
@@ -216,7 +216,7 @@ data:
       stronghold: null
       population: {actual: 60}
       market: subsistence
-      notes: "Dark Wood. A hamlet of the crown's tenants at the edge of the royal forest above Kingshollow, who take the midwinter tree the Forester marks for them, and whose stock the Grukar of Hartfell take as the deer thin."
+      notes: "Dark Wood. A hamlet of the crown's tenants at the edge of the royal forest above Kings-hollow, who take the midwinter tree the Forester marks for them, and whose stock the Grukar of Hartfell take as the deer thin."
   economy: [lore-vylrncrncy, affiliation-danvar, affiliation-tevran]
   lore: [humanflk]
   parents: []
@@ -232,9 +232,9 @@ sohl: {system: {commonSkills: [aelwthlng, elvndrlng]}}
 
 ## Overview {#overview}
 
-The Kingdom of Aldorath is the heartland kingdom of [[place-eilwith|Eilwìth]], occupying the fertile lowlands and gentle hills east of the great central lake, [[place-eilissa|Lake Eilìssa]]. Aldorath is the most storied of the island's realms—a feudal monarchy of knights and castles, ancient oaths and courtly intrigue, where the boundary between history and legend is hopelessly blurred. The king rules from a lakeside fortress, advised by a council of barons whose families have held their lands since the earliest human settlement; the first of its kings, [Drethar of Kingshollow]{.name data-type="being/npc"}, was one of them, crowned by his peers about 120 AF ([[lore-kingshlwcrwn|the Crowning at Kingshollow]]). The kingdom holds the land of the [[place-aldorathrgn|Aldorath Region]]: the lake's eastern shore and the country east of it to the sea, under the Ironfells, while the western shore is upland that no realm holds.
+The Kingdom of Aldorath is the heartland kingdom of [[place-eilwith|Eilwìth]], occupying the fertile lowlands and gentle hills east of the great central lake, [[place-eilissa|Lake Eilìssa]]. Aldorath is the most storied of the island's realms—a feudal monarchy of knights and castles, ancient oaths and courtly intrigue, where the boundary between history and legend is hopelessly blurred. The king rules from a lakeside fortress, advised by a council of barons whose families have held their lands since the earliest human settlement; the first of its kings, [Drethar of Kings-hollow]{.name data-type="being/npc"}, was one of them, crowned by his peers about 120 AF ([[lore-kingshlwcrwn|the Crowning at Kings-hollow]]). The kingdom holds the land of the [[place-aldorathrgn|Aldorath Region]]: the lake's eastern shore and the country east of it to the sea, under the Aiòrnfells, while the western shore is upland that no realm holds.
 
-Its king is [[being-aldrikdrthng|Aldrik Drething]], of Drethar's line, and he reigns from [[place-dunmere|Dunmere]]. The tension that defines the kingdom's present is the one it was founded on: the crown was the barons' gift, and the king wants to settle who follows him before the barons can give it again.
+Its king is [[being-aldrikdrthng|Aldrik Drething]], of Drethar's line, and he reigns from [[place-dunmere|Dùnmir]]. The tension that defines the kingdom's present is the one it was founded on: the crown was the barons' gift, and the king wants to settle who follows him before the barons can give it again.
 
 ## Character
 
@@ -242,41 +242,41 @@ Prophecy and questing are woven into the fabric of Aldorathian culture; knights 
 
 ## How It Is Ruled {#how-it-is-ruled}
 
-The king keeps the high justice, the royal forest and the crown's own manors, makes war and peace, and appoints the officers of his household and his march. Everything beyond that passes through the barons. A muster, a levy, a campaign or a new due needs the consent of the council of barons, which the king calls to Dunmere and which sits under the Elder of the Council, and every baron sends men and dues from his own manors on his own terms. The barons' courts try their manors, and the king's assize at Dunmere hears the pleas of the crown and the barons' quarrels with each other.
+The king keeps the high justice, the royal forest and the crown's own manors, makes war and peace, and appoints the officers of his household and his march. Everything beyond that passes through the barons. A muster, a levy, a campaign or a new due needs the consent of the council of barons, which the king calls to Dùnmir and which sits under the Elder of the Council, and every baron sends men and dues from his own manors on his own terms. The barons' courts try their manors, and the king's assize at Dùnmir hears the pleas of the crown and the barons' quarrels with each other.
 
-The court seers read the mists of Lake Eilìssa before every great act: a campaign, a marriage, a crowning. The First Seer is heard first, and a king who acts against a clear reading has to explain himself to the council. Like every Eilwìthan court, Dunmere also keeps an advisor of the [[affiliation-ordoarcanis|Thordimalon]], whom the [[affiliation-dunavarsynod|Synod]] can withdraw.
+The court seers read the mists of Lake Eilìssa before every great act: a campaign, a marriage, a crowning. The First Seer is heard first, and a king who acts against a clear reading has to explain himself to the council. Like every Eilwìthan court, Dùnmir also keeps an advisor of the [[affiliation-ordoarcanis|Thordimalon]], whom the [[affiliation-dunavarsynod|Synod]] can withdraw.
 
 ### The Officers
 
 King
-: [[being-aldrikdrthng|Aldrik Drething]], the Sovereign, who reigns from Dunmere.
+: [[being-aldrikdrthng|Aldrik Drething]], the Sovereign, who reigns from Dùnmir.
 
 Elder of the Council
-: [[being-godwaldstrl|Godwald Storli]], a baron of [[place-aldorvale|the Aldorvale]], speaks for the barons and keeps their record of the crowning.
+: [[being-godwaldstrl|Godwald Storli]], a baron of [[place-aldorvale|the Aldorveil]], speaks for the barons and keeps their record of the crowning.
 
 Steward
-: [[being-aldrithwlfl|Aldrith Wolfli]] keeps the royal household at Dunmere and Kingshollow and the crown's exchequer.
+: [[being-aldrithwlfl|Aldrith Wolfli]] keeps the royal household at Dùnmir and Kings-hollow and the crown's exchequer.
 
 First Seer
 : [[being-elfrunthrnl|Elfrun Thornli]] reads the lake for the crown and the council.
 
 Warden of the Wiindmarch
-: [[being-kenwaldhghd|Kenwald Highden]] holds [[place-caerwynd|Kaerwiind]] and the march against the passes and the forest.
+: [[being-kenwaldhghd|Kenwald Haiden]] holds [[place-caerwynd|Kaerwiind]] and the march against the passes and the forest.
 
 Forester
-: [[being-dunrikbrndw|Dunrik Brandwik]] keeps the royal forest above [[place-kingsholow|Kingshollow]] and its forest court.
+: [[being-dunrikbrndw|Dùnrik Brandwik]] keeps the royal forest above [[place-kingsholow|Kings-hollow]] and its forest court.
 
 ## Current Situation {#present}
 
-Aldrik Drething was crowned at Kingshollow in 711 AF and has reigned since. He is a soldier king whose quarrel is with his own council.
+Aldrik Drething was crowned at Kings-hollow in 711 AF and has reigned since. He is a soldier king whose quarrel is with his own council.
 
-- **The heir.** The king has asked the council of barons to accept his nine-year-old son at Kingshollow as king-to-be, while the king lives. No king of Aldorath has been accepted before his father's burial, and Godwald Storli holds the council against it: the crown is the barons' to give at each vacancy. The council sits at Dunmere at midsummer, and the king is buying voices among the barons of the Aldorvale with royal forest and marriages.
-- **Midwinter.** The king has kept the last three midwinter feasts at Dunmere rather than at Kingshollow, and the Steward has stood at the hall door in his place when the tenants sang [[lore-kingswassail|the Wassail]]. The barons count each absence as a slight to the gift.
+- **The heir.** The king has asked the council of barons to accept his nine-year-old son at Kings-hollow as king-to-be, while the king lives. No king of Aldorath has been accepted before his father's burial, and Godwald Storli holds the council against it: the crown is the barons' to give at each vacancy. The council sits at Dùnmir at midsummer, and the king is buying voices among the barons of the Aldorveil with royal forest and marriages.
+- **Midwinter.** The king has kept the last three midwinter feasts at Dùnmir rather than at Kings-hollow, and the Steward has stood at the hall door in his place when the tenants sang [[lore-kingswassail|the Wassail]]. The barons count each absence as a slight to the gift.
 - **The seers.** Both the king and the Elder have asked the First Seer what the lake shows of the boy, and she has given neither of them a reading.
-- **The march.** The barons' levies reach Kaerwiind late and short, and the Warden reports that he cannot hold [[place-sunderfells|the Sunderfells]] passes against [[affiliation-jrldmstrmvld|Stormveld]] and the forest margin against the [[lore-grukaraelwyth|Grukar]] with the men he has. The barons answer that the king can have more men when he stops asking for their crown.
-- **The lower shore.** [[affiliation-durrask|The Durrask]] of the Thornwold, across the lake's south-eastern tip, burned a mill on the kingdom's shore above it in the autumn, a morning's ride from Dunmere, and drove off the plow-oxen of three manors. The shore barons have asked the king for men, and the king has none to spare from the march. The barons have armed their tenants to watch the shore by night, against the Durrask and the [[lore-grukaraelwyth|Grukar]] of [[place-aldermire|Aldermire]] alike.
-- **The lake.** At the lake's northern end the reed-beds and their fishing are claimed by Aldorath's barons and by the free village of [[place-koldmere|Koldmere]], and nobody has drawn a line on the water.
-- **The trade.** Every Aldorathi hull that sails for the mainland out of [[place-greywater|Greiwater]] calls at [[place-ravenmoor|Ravenmoor]] first under the Synod's requirement.
+- **The march.** The barons' levies reach Kaerwiind late and short, and the Warden reports that he cannot hold [[place-sunderfells|the Sùndòrfells]] passes against [[affiliation-jrldmstrmvld|Stormveld]] and the forest margin against the [[lore-grukaraelwyth|Grukar]] with the men he has. The barons answer that the king can have more men when he stops asking for their crown.
+- **The lower shore.** [[affiliation-durrask|The Durrask]] of the Thornwold, across the lake's south-eastern tip, burned a mill on the kingdom's shore above it in the autumn, a morning's ride from Dùnmir, and drove off the plow-oxen of three manors. The shore barons have asked the king for men, and the king has none to spare from the march. The barons have armed their tenants to watch the shore by night, against the Durrask and the [[lore-grukaraelwyth|Grukar]] of [[place-aldermire|Aldermair]] alike.
+- **The lake.** At the lake's northern end the reed-beds and their fishing are claimed by Aldorath's barons and by the free village of [[place-koldmere|Koldmir]], and nobody has drawn a line on the water.
+- **The trade.** Every Aldorathi hull that sails for the mainland out of [[place-greywater|Greiwater]] calls at [[place-ravenmoor|Reivònmuur]] first under the Synod's requirement.
 
 ## Population and Society
 
@@ -290,7 +290,7 @@ the usual way; above them sit a landed aristocracy with real hereditary claims, 
 thin merchant class. There is no equivalent of Dúnavarre's Synod-appointed stewardship, and no
 equivalent of Ondareth's civic politics.
 
-[[place-dunmere|Dunmere]], the seat, holds about **10,000**—the only place in the kingdom that is
+[[place-dunmere|Dùnmir]], the seat, holds about **10,000**—the only place in the kingdom that is
 a city rather than a market town, and the only one where anyone lives who is not directly answerable to
 a manor.
 
@@ -308,25 +308,25 @@ Kingdom of Aldorath uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ar
 
 ## Holdings {#holdings}
 
-[[place-dunmere|Dunmere]]
+[[place-dunmere|Dùnmir]]
 : the seat, at the south-eastern tip of Lake Eilìssa, where the king, the household, the assize and the council sit.
 
-[[place-kingsholow|Kingshollow]]
+[[place-kingsholow|Kings-hollow]]
 : the crowning chapel, the old hall of Drethar's line and the royal graves, where every king is crowned and buried and keeps the midwinter feast when he can.
 
 [[place-caerwynd|Kaerwiind]]
 : the march's fortress, held by the Warden of the Wiindmarch.
 
-[[place-aldorvale|The Aldorvale]], [[place-brynwold|Brinwold]], [[place-sunnerslade|Sunnerslade]], [[place-greylevels|the Greilevels]] and [[place-wyndmarch|the Wiindmarch]]
+[[place-aldorvale|The Aldorveil]], [[place-brynwold|Brinwold]], [[place-sunnerslade|Sunnersleid]], [[place-greylevels|the Greilevels]] and [[place-wyndmarch|the Wiindmarch]]
 : the kingdom's five countries, held in baronies and manors of the crown.
 
 ## History {#history}
 
-The eastern barons crowned Drethar of Kingshollow about 120 AF because they wanted a war-leader against the forest and a judge for their quarrels, and they crowned a man whose land they could ride across in a day ([[lore-kingshlwcrwn|the Crowning at Kingshollow]]). In the reign of [Tenral]{.name data-type="being/npc"} the court moved to the lakeside at Dunmere, and the kings kept the hall, the chapel and the graves at Kingshollow. [Réncaris]{.name data-type="being/npc"}, a king of the third century, led the crown's first campaign against the Grukar, and a dozen more have followed it, each declared a success. Since the Nordmen took the Stormplain in 660 AF the passes over the Sunderfells have been the kingdom's frontier with [[affiliation-jrldmstrmvld|Stormveld]].
+The eastern barons crowned Drethar of Kings-hollow about 120 AF because they wanted a war-leader against the forest and a judge for their quarrels, and they crowned a man whose land they could ride across in a day ([[lore-kingshlwcrwn|the Crowning at Kings-hollow]]). In the reign of [Tenral]{.name data-type="being/npc"} the court moved to the lakeside at Dùnmir, and the kings kept the hall, the chapel and the graves at Kings-hollow. [Réncaris]{.name data-type="being/npc"}, a king of the third century, led the crown's first campaign against the Grukar, and a dozen more have followed it, each declared a success. Since the Nordmen took the Stormplein in 660 AF the passes over the Sùndòrfells have been the kingdom's frontier with [[affiliation-jrldmstrmvld|Stormveld]].
 
 ## Relations {#relations}
 
-Aldorath's relationship with [[affiliation-kingdmdnvr|Dúnavarre]] is competitive—the two realms have long vied for influence over the island's interior. Where Dúnavarre looks outward to the mainland and the wider world, Aldorath looks inward to the lake, the forests, and the ancient mysteries of the island itself. Relations with the [[affiliation-repblcndrth|Republic of Ondareth]], beyond the lake and the Highlands to the west, are generally cordial but distant; the republic's pragmatic civic culture has little patience for Aldorathian mysticism. The Nordmen of [[affiliation-jrldmstrmvld|Stormveld]] to the north-west are a persistent concern—raiding parties from the fjords have troubled Aldorath's northern borders for generations, while [[place-vorgald|Vorgald]], the [[lore-flkkhazar|Khazari]] hold in [[place-ironfells|the Ironfells]] to the north, keeps apart from both realms. The Ironfells are unclaimed by any realm. The [[lore-grukaraelwyth|Grukar]] are at war with the kingdom as with everyone: the nest at Hartfell raids the Wiindmarch forest, [[place-fernbank|Fernbank]] the old road south of Dunmere, and [[place-aldermire|Aldermire]] the lake's lower shore.
+Aldorath's relationship with [[affiliation-kingdmdnvr|Dúnavarre]] is competitive—the two realms have long vied for influence over the island's interior. Where Dúnavarre looks outward to the mainland and the wider world, Aldorath looks inward to the lake, the forests, and the ancient mysteries of the island itself. Relations with the [[affiliation-repblcndrth|Republic of Ondareth]], beyond the lake and the Highlands to the west, are generally cordial but distant; the republic's pragmatic civic culture has little patience for Aldorathian mysticism. The Nordmen of [[affiliation-jrldmstrmvld|Stormveld]] to the north-west are a persistent concern—raiding parties from the fjords have troubled Aldorath's northern borders for generations, while [[place-vorgald|Vorgald]], the [[lore-flkkhazar|Khazari]] hold in [[place-ironfells|the Aiòrnfells]] to the north, keeps apart from both realms. The Aiòrnfells are unclaimed by any realm. The [[lore-grukaraelwyth|Grukar]] are at war with the kingdom as with everyone: the nest at Hartfell raids the Wiindmarch forest, [[place-fernbank|Fernbank]] the old road south of Dùnmir, and [[place-aldermire|Aldermair]] the lake's lower shore.
 
 ## See Also {#see-also}
 

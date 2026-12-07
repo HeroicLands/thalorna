@@ -3,7 +3,7 @@ shortcode: arvanir
 name: {full: Arvanir, en: [The War-Leader]}
 type: being
 subType: npc
-description: "War-leader of the Seilvri, chosen by the people's fighters, who was a boy at the Hushwood and now holds the valley heads of Teilvari against the Order of the Just Blade with the bow."
+description: "War-leader of the Seilvri, chosen by the people's fighters, who was a boy at the Hùshwùd and now holds the valley heads of Teilvari against the Order of the Just Blade with the bow."
 tags: []
 data:
   icon: icon-person
@@ -42,9 +42,9 @@ Arvanir is a 29-year-old man of 5'10" and light, wiry build, with light, weather
 
 Arvanir is the war-leader of the [[affiliation-saelvri|Seilvri]], chosen by the people's fighters and followed for as long as they choose. He leads the bowmen who hold the valley heads of [[place-teilvari|Teilvari]] above the Order's road, and he answers to the Elder, [[being-neilwa|Neilwa]], at the gathering.
 
-He was a boy of thirteen at [[place-hushwood|the Hushwood]] about 703, and he was carried out of it with the burn on his neck ([[lore-saelvricrusade|The Seilvri Crusade]]). He has fought the [[affiliation-justbladeordr|Order of the Just Blade]] since he could draw a bow. His bowmen take the Order's sentries at night and its scouts on the ridges, and the road goes a few miles deeper every summer regardless. He loses fighters he cannot replace.
+He was a boy of thirteen at [[place-hushwood|the Hùshwùd]] about 703, and he was carried out of it with the burn on his neck ([[lore-saelvricrusade|The Seilvri Crusade]]). He has fought the [[affiliation-justbladeordr|Order of the Just Blade]] since he could draw a bow. His bowmen take the Order's sentries at night and its scouts on the ridges, and the road goes a few miles deeper every summer regardless. He loses fighters he cannot replace.
 
-He holds that the living must come first, and that the people cannot spend their fighters holding the Hushwood for the Elder's rite. He loves Neilwa, and they disagree at every gathering.
+He holds that the living must come first, and that the people cannot spend their fighters holding the Hùshwùd for the Elder's rite. He loves Neilwa, and they disagree at every gathering.
 
 ## Psyche
 
@@ -76,7 +76,7 @@ Neilwa, the Elder.
 
 ### Enemies
 
-[[being-merraddovvrn|Sir Merrad Dovavren]], the Knight-Captain of the West, whose fingers his bowmen took, and [[being-orvandkthvl|Sir Orvand Kéthavel]], who commanded at the Hushwood.
+[[being-merraddovvrn|Sir Merrad Dovavren]], the Knight-Captain of the West, whose fingers his bowmen took, and [[being-orvandkthvl|Sir Orvand Kéthavel]], who commanded at the Hùshwùd.
 
 ### Affiliations
 

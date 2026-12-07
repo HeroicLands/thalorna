@@ -40,7 +40,7 @@ Ralthann Snarvidrok is a 41-year-old man of 5'8" and light build, with tanned, w
 
 **Age 41. Host-Caller of Stormveld. Wants never to carry the arrow against another Stormvelder.**
 
-Ralthann Snarvidrok bears the war-arrow of the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]]. When the High Jarl calls a common muster, Ralthann carries the arrow from hall to hall across the plain and the fells, and every jarl who receives it owes his men to the host. He has carried it twice, both times to hold the passes of [[place-sunderfells|the Sunderfells]] against Aldorath, and rides the circuit of the halls each year so that he knows the roads.
+Ralthann Snarvidrok bears the war-arrow of the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]]. When the High Jarl calls a common muster, Ralthann carries the arrow from hall to hall across the plain and the fells, and every jarl who receives it owes his men to the host. He has carried it twice, both times to hold the passes of [[place-sunderfells|the Sùndòrfells]] against Aldorath, and rides the circuit of the halls each year so that he knows the roads.
 
 The arrow is kept at [[place-stormveil|Stormveil]], in his charge. The High Jarl, [[being-ulthorvhrnd|Ulthorv Hrindaruk]], has not called a muster since the cattle pact's trouble began, and the jarls of the quarrel are asking Ralthann whom he would carry the arrow for, if it came to it.
 

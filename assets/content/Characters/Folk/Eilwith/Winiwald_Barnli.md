@@ -76,7 +76,7 @@ Winiwald answers to the Senate and to no man in it.
 
 ### Enemies
 
-[[being-harwingrymr|Harwin Greimore]], who wants a second term.
+[[being-harwingrymr|Harwin Greimor]], who wants a second term.
 
 ### Affiliations
 

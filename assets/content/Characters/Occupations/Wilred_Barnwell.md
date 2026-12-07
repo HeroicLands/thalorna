@@ -1,9 +1,9 @@
 ---
 shortcode: alfrdbrnwl
-name: {full: Wilred Barnwell, aelw: [Thalos Greimoor]}
+name: {full: Wilred Barnwell, aelw: [Thalos Greimuur]}
 type: being
 subType: npc
-description: "Wilred Barnwell compounds remedies and reads difficult texts for the households of Kingshollow."
+description: "Wilred Barnwell compounds remedies and reads difficult texts for the households of Kings-hollow."
 tags: [mages]
 data:
   icon: icon-person
@@ -401,7 +401,7 @@ Wilred Barnwell is a 41-year-old man of medium build, with light skin, brown eye
 
 **Age 41. Alchemist.**
 
-Wilred Barnwell compounds remedies and reads difficult texts for the households of [[place-kingsholow|Kingshollow]]. His bench holds mineral samples beside dried plants, with labels on both. He supplies washes, pigments and small preparations to craftspeople, and tells each buyer what a preparation does and what it cannot do.
+Wilred Barnwell compounds remedies and reads difficult texts for the households of [[place-kingsholow|Kings-hollow]]. His bench holds mineral samples beside dried plants, with labels on both. He supplies washes, pigments and small preparations to craftspeople, and tells each buyer what a preparation does and what it cannot do.
 
 The royal forest limits the plants and minerals he can gather without leave. The tenants' quarrel with the forest court makes even a healer's collecting bag a subject for questions. Wilred wants access by clear permission and buys material when a denied request makes gathering impossible.
 
@@ -423,4 +423,4 @@ The collecting leave
 : A household needs a preparation whose ingredients grow inside the royal wood. Wilred asks the party to seek permission from the Forester and bring the plants back under it, keeping the request separate from the dispute over poaching.
 
 A costly substitute
-: A supplier offers mineral powder from [[place-dunmere|Dunmere]] at a price the village potters cannot meet. Wilred asks for small samples from ordinary quarry spoil so he can test a local substitute before anyone commits to buying a cartload.
+: A supplier offers mineral powder from [[place-dunmere|Dùnmir]] at a price the village potters cannot meet. Wilred asks for small samples from ordinary quarry spoil so he can test a local substitute before anyone commits to buying a cartload.

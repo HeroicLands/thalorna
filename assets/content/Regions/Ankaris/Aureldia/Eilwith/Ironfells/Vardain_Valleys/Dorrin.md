@@ -32,4 +32,4 @@ up the mountain. What happens after that is not theirs to know.
 
 ## See Also {#see-also}
 
-- [[place-vardainvalleys|The Vardain Valleys]] · [[place-ironfells|the Ironfells]]
+- [[place-vardainvalleys|The Vardain Valleys]] · [[place-ironfells|the Aiòrnfells]]

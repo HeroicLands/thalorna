@@ -1,6 +1,6 @@
 ---
 shortcode: staghall
-name: {full: Staghall}
+name: {full: Stag-hall}
 type: place
 subType: site
 description: "An abandoned Khazari hunting hall cut into a crag on a wooded ridge above the valley heads of Teilvari, on the edge of Seirasto, whose Grukar nest preys on the Order's road camps and the Seilvri clearings alike."
@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-**Staghall** is a hunting hall the [[lore-flkkhazar|Khazari]] cut into a crag on a wooded ridge in [[place-dunavarre|Dúnavarre]]'s western forest, over the valley heads of [[place-teilvari|Teilvari]] near the edge of [[place-hallowwood|Seirasto]]. A stag cut in relief over its door gives it its name. A [[lore-grukaraelwyth|Grukar]] nest holds it, above the forest where the [[affiliation-justbladeordr|Order of the Just Blade]] and the [[affiliation-saelvri|Seilvri]] are at war.
+**Stag-hall** is a hunting hall the [[lore-flkkhazar|Khazari]] cut into a crag on a wooded ridge in [[place-dunavarre|Dúnavarre]]'s western forest, over the valley heads of [[place-teilvari|Teilvari]] near the edge of [[place-hallowwood|Seirasto]]. A stag cut in relief over its door gives it its name. A [[lore-grukaraelwyth|Grukar]] nest holds it, above the forest where the [[affiliation-justbladeordr|Order of the Just Blade]] and the [[affiliation-saelvri|Seilvri]] are at war.
 
 ## Who Holds It {#who-holds-it}
 

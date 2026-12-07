@@ -1,9 +1,9 @@
 ---
 shortcode: aldthchltn
-name: {full: Dunith Chilton, aelw: [Shénasene Lysandra Goldleaf]}
+name: {full: Dùnith Chilton, aelw: [Shénasene Lysandra Goldliif]}
 type: being
 subType: npc
-description: "Dunith Chilton is a priest of Ólvenia in Ashford."
+description: "Dùnith Chilton is a priest of Ólvenia in Ashford."
 tags: [clergy]
 data:
   icon: icon-person
@@ -399,31 +399,31 @@ sohl:
 
 # Appearance {#appearance}
 
-Dunith Chilton is a 25-year-old woman with gray eyes and auburn hair braided at the nape. She dresses carefully for her suppers and turns toward a speaker with an attention that draws the rest of the table after her.
+Dùnith Chilton is a 25-year-old woman with gray eyes and auburn hair braided at the nape. She dresses carefully for her suppers and turns toward a speaker with an attention that draws the rest of the table after her.
 
 # Dossier {#dossier}
 
 **Age 25. Priest.**
 
-Dunith Chilton is a priest of [[affiliation-olvenia|Faith of Ólvenia]] in [[place-ashford|Ashford]]. She hosts small suppers where the town's unlanded merchants meet the barons whose debts they hold. The seating matters as much as the food. She gives a lender a place close enough to speak without making a debtor seem summoned.
+Dùnith Chilton is a priest of [[affiliation-olvenia|Faith of Ólvenia]] in [[place-ashford|Ashford]]. She hosts small suppers where the town's unlanded merchants meet the barons whose debts they hold. The seating matters as much as the food. She gives a lender a place close enough to speak without making a debtor seem summoned.
 
-The quarrel over the king's son fills her rooms with people seeking an introduction on the road to [[place-dunmere|Dunmere]]. Dunith offers courtesy, a blessing and an attentive hearing. She cannot confer the landed standing her wealthiest guests lack, though several pay as if she can.
+The quarrel over the king's son fills her rooms with people seeking an introduction on the road to [[place-dunmere|Dùnmir]]. Dùnith offers courtesy, a blessing and an attentive hearing. She cannot confer the landed standing her wealthiest guests lack, though several pay as if she can.
 
 ## Psyche
 
-Dunith delights in making a room turn toward her. She is inventive, flattering and quick to resent indifference. She wants her gatherings indispensable to the town and promises introductions more easily than she reckons their obligations.
+Dùnith delights in making a room turn toward her. She is inventive, flattering and quick to resent indifference. She wants her gatherings indispensable to the town and promises introductions more easily than she reckons their obligations.
 
 ## Social
 
-[[being-godrunwinley|Godrun Winli]], the high priestess, values the income of the suppers. Fellow priest [[being-edwalddunmor|Edwald Dunmore]] insists that worship needs room among the negotiations. Dunith treats his objections politely and gives her best seats to the people paying for them. [[being-leofwingreyw|Mildstan Greiwik]], the wool merchant who holds the bridge tolls, has paid for her suppers for five years and counts them as his own.
+[[being-godrunwinley|Godrun Winli]], the high priestess, values the income of the suppers. Fellow priest [[being-edwalddunmor|Edwald Dùnmor]] insists that worship needs room among the negotiations. Dùnith treats his objections politely and gives her best seats to the people paying for them. [[being-leofwingreyw|Mildstan Greiwik]], the wool merchant who holds the bridge tolls, has paid for her suppers for five years and counts them as his own.
 
 ## Plot Hooks
 
 A chair between creditors
-: Two merchant families funding opposite sides of the barons' dispute each demand the same place of honor. Dunith needs a host or performer capable of giving both attention without presenting either as the temple's choice.
+: Two merchant families funding opposite sides of the barons' dispute each demand the same place of honor. Dùnith needs a host or performer capable of giving both attention without presenting either as the temple's choice.
 
 A blessing with conditions
-: Drovers ask Dunith to bless their passage through the ford while Mildstan, her patron, who profits from the bridge tolls, sits at her table. She asks the party to arrange a public meeting at the crossing, where the competing claims concern actual carts and cattle.
+: Drovers ask Dùnith to bless their passage through the ford while Mildstan, her patron, who profits from the bridge tolls, sits at her table. She asks the party to arrange a public meeting at the crossing, where the competing claims concern actual carts and cattle.
 
 Room for worship
-: [[being-edwalddunmor|Edwald Dunmore]] asks for an evening of plain devotion in Dunith's rooms, on the night she has promised the best seats to her paying guests. She offers a short blessing before the meal and asks the party to carry the offer to Edwald and to [[being-godrunwinley|Godrun Winli]], who values the income of the suppers.
+: [[being-edwalddunmor|Edwald Dùnmor]] asks for an evening of plain devotion in Dùnith's rooms, on the night she has promised the best seats to her paying guests. She offers a short blessing before the meal and asks the party to carry the offer to Edwald and to [[being-godrunwinley|Godrun Winli]], who values the income of the suppers.

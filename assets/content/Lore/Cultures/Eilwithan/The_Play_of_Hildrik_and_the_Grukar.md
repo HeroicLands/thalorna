@@ -3,7 +3,7 @@ shortcode: hildricplay
 name: {full: The Play of Hildrik and the Grukar, en: [The Drovers' Play]}
 type: lore
 subType: literature
-description: "The play the drovers of the march put on in the inn-yards of Ashford on the nights of the autumn drove fair: Old Tally sweeping the ring, Hildrik of the Wiindmarch and an Ahk of the Grukar matching boasts, the champion struck down, a Doctor of Ravenmoor who cures in court Élavendri and is stopped before he raises the dead, the ale-wife who knows better, and a second Grukar for every one killed."
+description: "The play the drovers of the march put on in the inn-yards of Ashford on the nights of the autumn drove fair: Old Tally sweeping the ring, Hildrik of the Wiindmarch and an Ahk of the Grukar matching boasts, the champion struck down, a Doctor of Reivònmuur who cures in court Élavendri and is stopped before he raises the dead, the ale-wife who knows better, and a second Grukar for every one killed."
 tags: [eilwith]
 data:
   culture: aelwythanclt
@@ -24,7 +24,7 @@ data:
 
 The Play of Hildrik and the Grukar belongs to the drovers. They bring the beasts of the manorial country down the drove roads to [[place-ashford|Ashford]] for the autumn fair, the one occasion on which a serf may lawfully stand a long way from his manor, and on the nights of the fair they put on the play in the inn-yards for whatever the yard will throw into the bowl. The money buys the drovers' ale. The players are men from the manors of [[place-wyndmarch|the Wiindmarch]] and the forest edge, and a part passes from a man to his son or his nephew. They wear their working clothes with strips of fleece sewn over them, and the Grukar wears a fleece turned inside out with his face blacked.
 
-The cast is fixed. [Old Tally]{.name data-type="being/npc"} opens the play and closes it, keeps the ring clear with a besom, and carries the notched stick a drover keeps his count of beasts on, which gives him his name. [Hildrik]{.name data-type="being/npc"} is the champion of the march. The Grukar calls himself an Ahk, the march's old name for a Grukar spawner, which the drovers take for a chief's title. The Grukar a drover meets in the wood says nothing, but the play's Grukar boasts in rhyme like every other part. The Doctor comes from [[place-ravenmoor|Ravenmoor]] and speaks the court register of the [[skill-elvndrlng|Élavendri Language]], and his one line of it is the greeting the [[affiliation-dunavarsynod|Synod]]'s harbor officers give every ship from the mainland. Nobody in an Ashford inn-yard knows what it means, and the Doctor uses it as a charm. The ale-wife is played by the oldest man in the company.
+The cast is fixed. [Old Tally]{.name data-type="being/npc"} opens the play and closes it, keeps the ring clear with a besom, and carries the notched stick a drover keeps his count of beasts on, which gives him his name. [Hildrik]{.name data-type="being/npc"} is the champion of the march. The Grukar calls himself an Ahk, the march's old name for a Grukar spawner, which the drovers take for a chief's title. The Grukar a drover meets in the wood says nothing, but the play's Grukar boasts in rhyme like every other part. The Doctor comes from [[place-ravenmoor|Reivònmuur]] and speaks the court register of the [[skill-elvndrlng|Élavendri Language]], and his one line of it is the greeting the [[affiliation-dunavarsynod|Synod]]'s harbor officers give every ship from the mainland. Nobody in an Ashford inn-yard knows what it means, and the Doctor uses it as a charm. The ale-wife is played by the oldest man in the company.
 
 The Grukar's boast about the twelve kings is the line every yard waits for. [[affiliation-kngdmldrth|Aldorath]] has mounted a formal campaign against the Grukar about a dozen times, and each was declared a success ([[lore-grukaraelwyth|The Grukar of Eilwìth]]). The Doctor's cure is stopped because the priests of the [[affiliation-selmoros|Faith of Sélmoros]] forbid bringing back the dead, and the drovers keep the scene so that the ale-wife can settle it. The second Grukar comes in at the end of every performance, however late it is.
 
@@ -364,7 +364,7 @@ For twenti Bìts Ai wìl pùt mai hed ìn.
 
 ::: {.verse form=mummers-play lang=en work=doctor-learning}
 Here come I, the Doctor, that was bred/
-At Ravenmoor, where all the books are read;/
+At Reivònmuur, where all the books are read;/
 I have my learning in a tongue so fine/
 Ye could not con a word of it, nor line./
 I cure the gout, the ague and the stone,/
@@ -375,7 +375,7 @@ A tooth as easy as a wisp of straw.
 
 ::: {.verse form=mummers-play lang=aelw enc=aelwsemaronenc work=doctor-learning}
 Hiir kòm Ai, dhò Doktòr, dhàt wòz bred/
-Àt Ravenmoor, hwer aal dhò bùks ben red./
+Àt Reivònmuur, hwer aal dhò bùks ben red./
 Ai hàv mai lùrnìng ìn ò tòng so fain/
 Yii kùd not kon ò wùrd òv ìt, nor lain./
 Ai kyùr dhò gaut, dhò eigyu ànd dhò ston,/
@@ -685,4 +685,4 @@ _The players go out singing, the Grukar and the Grukar's son behind them, still 
 ## See Also
 
 - [[place-ashford|Ashford]] · [[place-wyndmarch|the Wiindmarch]] · [[lore-grukaraelwyth|the Grukar of Eilwìth]]
-- [[place-ravenmoor|Ravenmoor]] · [[affiliation-selmoros|the Faith of Sélmoros]] · [[lore-vylrncrncy|Vilérian currency]]
+- [[place-ravenmoor|Reivònmuur]] · [[affiliation-selmoros|the Faith of Sélmoros]] · [[lore-vylrncrncy|Vilérian currency]]

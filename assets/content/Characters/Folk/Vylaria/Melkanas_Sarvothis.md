@@ -92,7 +92,7 @@ His income depends on cutting a forest that is dying. The barons and the old cha
 :::secret {title="What the prior has seen"}
 Melkanas has seen what the barons say, and has said nothing. The valleys his contract crews have cut are the valleys where the Withering came next, more often than not, and the old burners' chosen-tree grounds have suffered least. He does not know why. He has not tried to find out, because if the contracts are the cause he is the cause, and if they are not, nothing he does will matter. The dues his temple asks of him are what the contracts pay for, and a judgment on a village is no fault of a prior's.
 
-He also keeps a second purse. The timber house at [[place-ashenmere|Ashenmere]] that buys most of his contracts pays him a tenth over the temple's price in imperial silver, by weight, into the hands of a cousin in the lower city. The temple's ledger shows the price, and his cousin's strongbox shows the rest.
+He also keeps a second purse. The timber house at [[place-ashenmere|Ashenmir]] that buys most of his contracts pays him a tenth over the temple's price in imperial silver, by weight, into the hands of a cousin in the lower city. The temple's ledger shows the price, and his cousin's strongbox shows the rest.
 
 He holds [[being-ardmsvlthmn|Ardemos Velthamen]]'s rent book. The baron is two years behind and has borrowed from the temple's treasury besides. Melkanas has offered to forgive both if the baron lets a contract crew into the valley above [[place-dremenna|Dremenna]], the last uncut valley on the estate. Ardemos has not answered.
 

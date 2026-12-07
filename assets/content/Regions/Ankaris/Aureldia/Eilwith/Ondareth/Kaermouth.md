@@ -1,6 +1,6 @@
 ---
 shortcode: kaermouth
-name: {full: Kaermouth}
+name: {full: Kaermauth}
 type: place
 subType: settlement
 description: "The Republic of Ondareth's frontier town at the northern end of its coast, where the legion keeps its camp at a river mouth facing the Peshtar forest."
@@ -21,7 +21,7 @@ data:
 
 ## Overview {#overview}
 
-**Kaermouth** stands at the mouth of the last river on [[place-ondareth|Ondareth]]'s coast before the [[place-pshtrwldrns|Peshtar Wilderness]]. Its name is the fort at the river mouth. The [[affiliation-repblcndrth|Republic of Ondareth]] keeps its frontier legion in a standing camp on the bluff above the harbor, and the town of about three and a half thousand lives on the camp, the fishing and the frontier.
+**Kaermauth** stands at the mouth of the last river on [[place-ondareth|Ondareth]]'s coast before the [[place-pshtrwldrns|Peshtar Wilderness]]. Its name is the fort at the river mouth. The [[affiliation-repblcndrth|Republic of Ondareth]] keeps its frontier legion in a standing camp on the bluff above the harbor, and the town of about three and a half thousand lives on the camp, the fishing and the frontier.
 
 ## Arriving {#arriving}
 
@@ -33,7 +33,7 @@ The legion buys everything the town makes: bread, beer, boots, rope, washing and
 
 ## Who Rules and Keeps Order {#who-rules}
 
-The commander of the legion, the Vandraks, rules Kaermouth in all but name. The town has no magistrate of its own, and the camp's provosts keep its order. [[being-godstanhrdl|Godstan Hardli]] holds the command, and his word is the town's law.
+The commander of the legion, the Vandraks, rules Kaermauth in all but name. The town has no magistrate of its own, and the camp's provosts keep its order. [[being-godstanhrdl|Godstan Hardli]] holds the command, and his word is the town's law.
 
 ## The Present {#present}
 

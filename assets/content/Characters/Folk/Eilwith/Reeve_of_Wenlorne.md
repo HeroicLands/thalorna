@@ -50,7 +50,7 @@ The dead Reeve believes the Great War is in its last night. The Shadow holds him
 
 ## In the Land
 
-The stage stands on the old road south from [[place-dunmere|Dunmere]] through [[place-thornwold|The Thornwold]]. The crown’s marks remain on its lamps and strongbox. Porters carry belongings and set out supper.
+The stage stands on the old road south from [[place-dunmere|Dùnmir]] through [[place-thornwold|The Thornwold]]. The crown’s marks remain on its lamps and strongbox. Porters carry belongings and set out supper.
 
 ## Key Behaviors
 
@@ -58,7 +58,7 @@ The Reeve records arrivals and news of the road, then counts his guests. The boa
 
 ## What the Foresters Do
 
-Dunmere’s foresters count nine missing patrols and stop sending more. The last steadings’ carters speak of a free bed at the lit house. [[lore-vardain|The Vardain]] want the old ledger’s names recovered.
+Dùnmir’s foresters count nine missing patrols and stop sending more. The last steadings’ carters speak of a free bed at the lit house. [[lore-vardain|The Vardain]] want the old ledger’s names recovered.
 
 ## Signs
 

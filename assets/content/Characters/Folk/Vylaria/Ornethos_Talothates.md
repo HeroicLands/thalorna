@@ -3,7 +3,7 @@ shortcode: ornthstaloth
 name: {full: "Ornethos Talothates", en: ["Ornethos"]}
 type: being
 subType: npc
-description: "The freedman customs officer at Ashenmere, exact about the bridge’s lawful dues and reluctant to let a border incident travel beyond his own desk."
+description: "The freedman customs officer at Ashenmir, exact about the bridge’s lawful dues and reluctant to let a border incident travel beyond his own desk."
 tags: []
 data:
   icon: icon-person
@@ -26,7 +26,7 @@ Ornethos Talothates is 51 years old. His graying hair is cut close, his brown ey
 
 # Dossier {#dossier}
 
-Ornethos keeps the imperial Customs House at [[place-ashenmere|Ashenmere]]. He answers to the revenue officer at [[place-aravantia|Aravantara]], not to the town’s magistrates, and has eight provincial soldiers to search wagons and guard the bridge. Carters reckon him honest: his clerks collect the stated customs and nothing besides.
+Ornethos keeps the imperial Customs House at [[place-ashenmere|Ashenmir]]. He answers to the revenue officer at [[place-aravantia|Aravantara]], not to the town’s magistrates, and has eight provincial soldiers to search wagons and guard the bridge. Carters reckon him honest: his clerks collect the stated customs and nothing besides.
 
 The stream divides imperial ground from the [[affiliation-hlykngdmnrtm|Holy Kingdom of Nartun]]. Ornethos wants disputes settled before either bank turns them into a claim against the other. He will explain a tariff twice, but he will not let a merchant push a wagon past the barrier while its load is still in question.
 

@@ -1,6 +1,6 @@
 ---
 shortcode: kenwaldhghd
-name: {full: Kenwald Highden, en: [The Warden of the Wiindmarch]}
+name: {full: Kenwald Haiden, en: [The Warden of the Wiindmarch]}
 type: being
 subType: npc
 description: "The Warden of the Wiindmarch, a knight who holds Kaerwiind and the march's garrisons for the crown against the Stormveld passes and the forest, with fewer men each season than he asks for."
@@ -34,13 +34,13 @@ data:
 
 # Appearance {#appearance}
 
-Kenwald Highden is a 46-year-old man who stands 5'9" tall and is of medium build. He has tanned, weathered skin, dark brown hair cropped short and hazel eyes. A long scar runs from his left ear down his jaw. He wears a mail shirt under a plain surcoat whenever he is outside the keep.
+Kenwald Haiden is a 46-year-old man who stands 5'9" tall and is of medium build. He has tanned, weathered skin, dark brown hair cropped short and hazel eyes. A long scar runs from his left ear down his jaw. He wears a mail shirt under a plain surcoat whenever he is outside the keep.
 
 # Dossier {#dossier}
 
 **Age 46. Warden of the Wiindmarch. Wants the barons' levies at Kaerwiind on time and at full strength before the passes open.**
 
-Kenwald Highden is the Warden of the Wiindmarch for the [[affiliation-kngdmldrth|Kingdom of Aldorath]]. He holds [[place-caerwynd|Kaerwiind]] and the garrisons, levies and beacon chain of [[place-wyndmarch|the Wiindmarch]], watches the two passes over [[place-sunderfells|the Sunderfells]] into the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]], and answers for the forest margin where the [[lore-grukaraelwyth|Grukar]] and the forest tribes raid the steadings. He is a knight of a small Wiindmarch family and has served on the march all his life.
+Kenwald Haiden is the Warden of the Wiindmarch for the [[affiliation-kngdmldrth|Kingdom of Aldorath]]. He holds [[place-caerwynd|Kaerwiind]] and the garrisons, levies and beacon chain of [[place-wyndmarch|the Wiindmarch]], watches the two passes over [[place-sunderfells|the Sùndòrfells]] into the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]], and answers for the forest margin where the [[lore-grukaraelwyth|Grukar]] and the forest tribes raid the steadings. He is a knight of a small Wiindmarch family and has served on the march all his life.
 
 The march lives on the barons' levies, and the levies come late and short. Each baron owes men for a season, and each sends them when his own harvest is in. He has written to the king twice this year that he cannot hold the passes and the forest both with the men he has.
 
@@ -82,5 +82,5 @@ The Stormveld raiders who come over the passes, and the smugglers on both sides 
 
 ## Plot Hooks
 
-1. **The smugglers' path.** Stock stolen on the march reaches Stormveld by a path over the Sunderfells that the beacons do not watch. Kenwald wants it found before the snow goes.
+1. **The smugglers' path.** Stock stolen on the march reaches Stormveld by a path over the Sùndòrfells that the beacons do not watch. Kenwald wants it found before the snow goes.
 2. **The forest margin.** The Grukar of Hartfell have turned on the forest-edge steadings' stock as the deer thin, and Kenwald wants the nest found and counted before he asks the king for men to clear it.

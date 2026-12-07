@@ -47,7 +47,7 @@ Lady Thaeklia Maelvri assists the ambassador, [[being-arancelavren|Aran Kélavre
 
 ## Background
 
-She knows the customs of the eastern courts better than anyone else in the embassy from [[place-dunavarre|Dúnavarre]], from the merchants of the harbor at [[place-ravenmoor|Ravenmoor]] and from the Vilérian books on Tantsou that the [[affiliation-dunavarsynod|Dúnavarre Synod]] keeps, and she briefs the household before each reception on what to say, what to wear and what to refuse.
+She knows the customs of the eastern courts better than anyone else in the embassy from [[place-dunavarre|Dúnavarre]], from the merchants of the harbor at [[place-ravenmoor|Reivònmuur]] and from the Vilérian books on Tantsou that the [[affiliation-dunavarsynod|Dúnavarre Synod]] keeps, and she briefs the household before each reception on what to say, what to wear and what to refuse.
 
 She is ambitious and makes no secret of it. She sees the mission as the step from a noble's daughter with languages to an officer of the realm.
 

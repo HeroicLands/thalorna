@@ -256,7 +256,7 @@ The acidtoad is broad and flat, all head and body on short thick legs, with a hi
 
 ## In the Land
 
-The Greilevels are low, wet, tidal country, drained by generations of work into grazing and arable and laced with dikes, drains, sluices and channels, and the acidtoad uses all of them. It lies up in the still, scummed water of the drains and the old unreclaimed marsh at the edges of the mudflats, and it moves between them by night along the channels. It favors water near a sluice or a ford, where cattle and people come. Wherever it has lain long, the water is poisoned: fish die, the weed turns yellow, and the timber of the sluices rots. It does not go into the tidal river or onto the open flats, and it does not go up into the dry ground of [[place-aldorvale|the Aldorvale]].
+The Greilevels are low, wet, tidal country, drained by generations of work into grazing and arable and laced with dikes, drains, sluices and channels, and the acidtoad uses all of them. It lies up in the still, scummed water of the drains and the old unreclaimed marsh at the edges of the mudflats, and it moves between them by night along the channels. It favors water near a sluice or a ford, where cattle and people come. Wherever it has lain long, the water is poisoned: fish die, the weed turns yellow, and the timber of the sluices rots. It does not go into the tidal river or onto the open flats, and it does not go up into the dry ground of [[place-aldorvale|the Aldorveil]].
 
 ## Key Behaviors
 

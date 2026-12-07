@@ -19,7 +19,7 @@ A witch in a forest dell sells cures at the price of years, and the years feed t
 
 ## Overview {#overview}
 
-[[place-nethermootholw|Nethermoot Hollow]] is ringed with oaks into which a witch, [[being-nanwithkrake|Brodet]], bound the dead of the clan of the nine fords. She did it ten years ago at the war-chief's request, to make the clan's dead fight for the living in a feud, and the binding held after the feud ended. The dead are awake in the trees. They do not rest and she feeds them years, which she takes in payment from those who come to her. [[lore-theshadow|The Shadow]] has found the hollow through the binding, and what stands in the oaks is not wholly the clan's dead.
+[[place-nethermootholw|Nethermuut Hollow]] is ringed with oaks into which a witch, [[being-nanwithkrake|Brodet]], bound the dead of the clan of the nine fords. She did it ten years ago at the war-chief's request, to make the clan's dead fight for the living in a feud, and the binding held after the feud ended. The dead are awake in the trees. They do not rest and she feeds them years, which she takes in payment from those who come to her. [[lore-theshadow|The Shadow]] has found the hollow through the binding, and what stands in the oaks is not wholly the clan's dead.
 
 ## Hooks {#hooks}
 
@@ -131,7 +131,7 @@ Brodet continues selling years, and the Shadow takes a larger share of each paym
 
 ## See Also {#see-also}
 
-[[place-nethermootholw|Nethermoot Hollow]]
+[[place-nethermootholw|Nethermuut Hollow]]
 : the dell and its witch
 
 [[place-pshtrwldrns|Peshtar Wilderness]]

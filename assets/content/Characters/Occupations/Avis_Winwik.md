@@ -1,9 +1,9 @@
 ---
 shortcode: avicewnwck
-name: {full: Avis Winwik}
+name: {full: Eivis Winwik}
 type: being
 subType: npc
-description: "Avis Winwik sails from Thornburi as a supercargo, responsible for the goods rather than the handling of the ship."
+description: "Eivis Winwik sails from Thornburi as a supercargo, responsible for the goods rather than the handling of the ship."
 tags: [tradesfolk]
 data:
   icon: icon-person
@@ -397,28 +397,28 @@ sohl:
 
 # Appearance {#appearance}
 
-Avis Winwik is a 25-year-old woman who stands 5'10" tall and is slender. She has a heart-shaped face with broad cheekbones, a high forehead, and a narrow jaw that leads to a rounded chin. Her large green eyes sit beneath straight brows and give her an expressive gaze. She has a narrow nose and expressive lips. She has fair skin with a lightly freckled complexion. Her dark blonde hair flows past her shoulders.
+Eivis Winwik is a 25-year-old woman who stands 5'10" tall and is slender. She has a heart-shaped face with broad cheekbones, a high forehead, and a narrow jaw that leads to a rounded chin. Her large green eyes sit beneath straight brows and give her an expressive gaze. She has a narrow nose and expressive lips. She has fair skin with a lightly freckled complexion. Her dark blonde hair flows past her shoulders.
 
 # Dossier {#dossier}
 
 **Age 25. Merchant (Supercargo).**
 
-Avis Winwik sails from [[place-thornbury|Thornburi]] as a supercargo, responsible for the goods rather than the handling of the ship. She checks stowage, bargains at the destination and keeps the owners' shares separate down to the last damaged bale. She hires strong backs for the lifting and stays beside them until every mark agrees with her book.
+Eivis Winwik sails from [[place-thornbury|Thornburi]] as a supercargo, responsible for the goods rather than the handling of the ship. She checks stowage, bargains at the destination and keeps the owners' shares separate down to the last damaged bale. She hires strong backs for the lifting and stays beside them until every mark agrees with her book.
 
-The taking of a Thornburi coaster off [[place-nordfells|The Nordfells]] makes northern cargo hard to insure by handshake alone. Avis asks each owner to state who bears a ransom or a seizure before loading. Some call this disloyalty to the republic; she calls it a question that needs an answer on shore.
+The taking of a Thornburi coaster off [[place-nordfells|The Nordfells]] makes northern cargo hard to insure by handshake alone. Eivis asks each owner to state who bears a ransom or a seizure before loading. Some call this disloyalty to the republic; she calls it a question that needs an answer on shore.
 
 ## Psyche
 
-Reserved and scrupulous, Avis wants every cargo delivered on the terms she accepts. She adapts quickly to prices and slowly to people who refuse to put their promises in writing.
+Reserved and scrupulous, Eivis wants every cargo delivered on the terms she accepts. She adapts quickly to prices and slowly to people who refuse to put their promises in writing.
 
 ## Social
 
-The city's shipping houses hire her voyage by voyage. She works with [[being-osmndwnwck|Hildstan Winwik]], another supercargo, on dividing mixed consignments. Avis checks his loading tallies and expects him to check hers.
+The city's shipping houses hire her voyage by voyage. She works with [[being-osmndwnwck|Hildstan Winwik]], another supercargo, on dividing mixed consignments. Eivis checks his loading tallies and expects him to check hers.
 
 ## Plot Hooks
 
 Space for a ransom
-: A shipping house wants Avis to reserve hold space for goods demanded for the captive crew. The owners of the booked cargo refuse to surrender it. She needs an agreement before the tide, with each displaced consignment accounted for.
+: A shipping house wants Eivis to reserve hold space for goods demanded for the captive crew. The owners of the booked cargo refuse to surrender it. She needs an agreement before the tide, with each displaced consignment accounted for.
 
 The inspection copy
-: A manifest for [[place-ravenmoor|Ravenmoor]] gives a different weight from the loading tally. Avis stops the sailing and asks for an independent weighing; her captain complains that the delay costs more than the disputed freight.
+: A manifest for [[place-ravenmoor|Reivònmuur]] gives a different weight from the loading tally. Eivis stops the sailing and asks for an independent weighing; her captain complains that the delay costs more than the disputed freight.

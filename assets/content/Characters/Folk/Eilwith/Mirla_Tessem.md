@@ -3,7 +3,7 @@ shortcode: mirlatssm
 name: {full: Mirla Tessem, en: [The Keeper of the Dead]}
 type: being
 subType: npc
-description: "Keeper of the Dead at Threndale, the burial valley of the Vardain, ten years old when the Nordmen took the plain and one of the last of the generation born free in Vardanreach."
+description: "Keeper of the Dead at Threndeil, the burial valley of the Vardain, ten years old when the Nordmen took the plain and one of the last of the generation born free in Vardanriich."
 tags: []
 data:
   icon: icon-person
@@ -37,9 +37,9 @@ Mirla Tessem is a 69-year-old woman of 5'2" and light build, stooped from fifty 
 
 # Dossier {#dossier}
 
-**Age 69. Keeper of the Dead at Threndale. Wants every one of the last free generation buried by someone who remembers Vardanreach.**
+**Age 69. Keeper of the Dead at Threndeil. Wants every one of the last free generation buried by someone who remembers Vardanriich.**
 
-Mirla keeps [[place-threndale|Threndale]], the burial valley where the dead of all [[place-vardainvalleys|the Vardain Valleys]] are brought, and she buries them. She was ten when the Nordmen took the plain in 660, and she came up the passes with her grandmother. She is one of the last living Vardain born free in [[place-vardanreach|Vardanreach]], and the graves of that generation are still being added to, a few each winter.
+Mirla keeps [[place-threndale|Threndeil]], the burial valley where the dead of all [[place-vardainvalleys|the Vardain Valleys]] are brought, and she buries them. She was ten when the Nordmen took the plain in 660, and she came up the passes with her grandmother. She is one of the last living Vardain born free in [[place-vardanreach|Vardanriich]], and the graves of that generation are still being added to, a few each winter.
 
 She keeps the valleys' rites for the dead, which are older than the valleys' worship of the [[affiliation-arldnpnthn|Aureldian Pantheon]], and she keeps the names of the villages on the plain that the conquerors renamed.
 
@@ -55,7 +55,7 @@ She wants the old names kept alive after her generation is gone.
 
 ### Strengths
 
-She remembers Vardanreach, and every family in the valleys has brought her its dead.
+She remembers Vardanriich, and every family in the valleys has brought her its dead.
 
 ### Weaknesses
 
@@ -82,5 +82,5 @@ None living.
 ## Plot Hooks
 
 1. **The old names.** Mirla wants someone to write down the names of the plain's villages from her before she dies, and she will tell them anything they ask in return.
-2. **A grave on the plain.** Mirla's grandmother's sister is buried at a steading of the Stormplain, and Mirla wants the stone that marks her grave brought up to Threndale.
-3. **The stage's ledger.** Mirla wants the ledger of [[place-wenlornestage|Wenlorne Stage]] on the old Crown Road, which the Khazari say lists the Vardain who passed its gate in the last year of the war, so that every name on it is kept at Threndale with the valleys' dead ([[scenario-lampswenlorne|Pale Lamps on the Crown Road]]{.show}).
+2. **A grave on the plain.** Mirla's grandmother's sister is buried at a steading of the Stormplein, and Mirla wants the stone that marks her grave brought up to Threndeil.
+3. **The stage's ledger.** Mirla wants the ledger of [[place-wenlornestage|Wenlorne Stage]] on the old Crown Road, which the Khazari say lists the Vardain who passed its gate in the last year of the war, so that every name on it is kept at Threndeil with the valleys' dead ([[scenario-lampswenlorne|Pale Lamps on the Crown Road]]{.show}).

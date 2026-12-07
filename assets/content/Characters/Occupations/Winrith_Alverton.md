@@ -3,7 +3,7 @@ shortcode: wnfrdlvrtn
 name: {full: Winrith Alverton}
 type: being
 subType: npc
-description: "Winrith Alverton draws maps and landscapes in Dunmere."
+description: "Winrith Alverton draws maps and landscapes in Dùnmir."
 tags: [tradesfolk]
 data:
   icon: icon-person
@@ -406,7 +406,7 @@ Winrith Alverton is a 30-year-old woman who stands 5'2" tall and is slender. She
 
 **Age 30. Cartographer/Artist.**
 
-Winrith Alverton draws maps and landscapes in [[place-dunmere|Dunmere]]. She sketches a shore from a boat as carefully as from a tower and leaves space for a ferryman's correction. Her patrons like the painted reeds and trees; travelers pay for the landings and distances beneath them.
+Winrith Alverton draws maps and landscapes in [[place-dunmere|Dùnmir]]. She sketches a shore from a boat as carefully as from a tower and leaves space for a ferryman's correction. Her patrons like the painted reeds and trees; travelers pay for the landings and distances beneath them.
 
 [[place-eilissa|Lake Eilìssa]] runs far northwest from the city's southeastern tip. The council's visiting households want maps of its shores and the roads around them. Winrith distinguishes an observed path from a patron's claimed boundary, though a lord paying for a handsome map may expect both in the same ink.
 
@@ -416,7 +416,7 @@ Attentive and imaginative, she remembers a headland after one viewing. She wants
 
 ## Social
 
-Boatmen and road travelers supply practical corrections. Household stewards commission copies for the barons assembling at Dunmere. Winrith works independently and keeps her own field sketches rather than giving a patron the only record of what she sees.
+Boatmen and road travelers supply practical corrections. Household stewards commission copies for the barons assembling at Dùnmir. Winrith works independently and keeps her own field sketches rather than giving a patron the only record of what she sees.
 
 ## Plot Hooks
 
@@ -424,4 +424,4 @@ The west-shore color
 : A patron asks Winrith to shade the lake's unclaimed western upland as part of his realm. She seeks travelers who can identify the actual steadings and obligations before handing over a map dressed as evidence.
 
 The road beyond the stage
-: A commission needs the old Crown Road from Dunmere through [[place-thornwold|The Thornwold]] to the edge of [[place-hallowwood|Seirasto]]. Winrith asks for an escort to compare the road with her sketches, keeping the royal foresters' patrol route distinct from permission to enter the forest.
+: A commission needs the old Crown Road from Dùnmir through [[place-thornwold|The Thornwold]] to the edge of [[place-hallowwood|Seirasto]]. Winrith asks for an escort to compare the road with her sketches, keeping the royal foresters' patrol route distinct from permission to enter the forest.

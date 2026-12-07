@@ -42,7 +42,7 @@ Vadra Senek is a 34-year-old woman of 5'8" and light build, with fair, weathered
 
 Vadra keeps the watch at [[place-dorrin|Dorrin]], the highest village of [[place-vardainvalleys|the Vardain Valleys]], over the eastern approaches and the sea cliffs. Her watchers are the valleys' eyes, and when anything comes, they are the first to know and the ones who carry word to the Gate.
 
-In the autumn her people found the tracks of a band of [[lore-grukaraelwyth|Grukar]] crossing the high ground above Dorrin, a day before the band reached the outer workings of [[place-vorgald|Vorgald]] and was killed there. A herder of [[place-highfold|Highfold]], [[being-telvamdrk|Telva Midrek]], had found the same tracks on the high grazing a week before. Neither of them knows where the band came from, and Vadra is certain it did not come past her watch.
+In the autumn her people found the tracks of a band of [[lore-grukaraelwyth|Grukar]] crossing the high ground above Dorrin, a day before the band reached the outer workings of [[place-vorgald|Vorgald]] and was killed there. A herder of [[place-highfold|Haifold]], [[being-telvamdrk|Telva Midrek]], had found the same tracks on the high grazing a week before. Neither of them knows where the band came from, and Vadra is certain it did not come past her watch.
 
 ## Psyche
 
@@ -66,7 +66,7 @@ She is too proud to admit the watch missed something, and too honest to pretend 
 
 ### Companions
 
-The watchers of Dorrin, and Telva Midrek of Highfold.
+The watchers of Dorrin, and Telva Midrek of Haifold.
 
 ### Patrons
 

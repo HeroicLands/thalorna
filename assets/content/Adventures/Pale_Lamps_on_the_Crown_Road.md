@@ -19,13 +19,13 @@ A relay house on a road older than any realm lights its lamps every dusk, takes 
 
 ## Overview {#overview}
 
-[[place-wenlornestage|Wenlorne Stage]] stands halfway along a whole stretch of [[place-crownroad|the Crown Road]] between [[place-dunmere|Dunmere]] and [[place-hallowwood|Seirasto]], through the oak woods of [[place-thornwold|the Thornwold]]. Its keeper, the [[being-wenlornereeve|Reeve of Wenlorne]], is the dead officer of the elder kingdom, held to his post by an oath the Shadow reads as a command to keep every guest under his roof until the road is safe. He lights the road to the gate, feeds those who come, writes their names on a board and does not open the gate again. His **porters** are the dead of the last night of the [Great War]{.name data-type="lore/history"}, and they serve him because they believe he is protecting them.
+[[place-wenlornestage|Wenlorne Stage]] stands halfway along a whole stretch of [[place-crownroad|the Crown Road]] between [[place-dunmere|Dùnmir]] and [[place-hallowwood|Seirasto]], through the oak woods of [[place-thornwold|the Thornwold]]. Its keeper, the [[being-wenlornereeve|Reeve of Wenlorne]], is the dead officer of the elder kingdom, held to his post by an oath the Shadow reads as a command to keep every guest under his roof until the road is safe. He lights the road to the gate, feeds those who come, writes their names on a board and does not open the gate again. His **porters** are the dead of the last night of the [Great War]{.name data-type="lore/history"}, and they serve him because they believe he is protecting them.
 
 ## Hooks {#hooks}
 
-- **The thief.** An unsigned note left for the party at an inn in Dunmere offers a purse for the crown strongbox the old reeves kept, paid to whoever leaves the box with the innkeeper. It encloses a copy of the stage's plan from a surveyor's book and says the box is under the tower.
-- **The mercenary or common soldier.** A notice of the king's foresters at the market cross in Dunmere offers a purse to hired men who find the ninth patrol, which took the old road in the autumn and did not return. The foresters cannot spare their own.
-- **The leader.** [[being-mirlatssm|Mirla Tessem]], Keeper of the Dead of [[lore-vardain|the Vardain]] at [[place-threndale|Threndale]] in the valleys below [[place-ironfells|the Ironfells]], wants the stage's ledger. The [[lore-khazariclt|Khazari]] say it carries a list of the Vardain who passed the gate in the last year of the war, and she wants every name on it kept at Threndale with the valleys' dead.
+- **The thief.** An unsigned note left for the party at an inn in Dùnmir offers a purse for the crown strongbox the old reeves kept, paid to whoever leaves the box with the innkeeper. It encloses a copy of the stage's plan from a surveyor's book and says the box is under the tower.
+- **The mercenary or common soldier.** A notice of the king's foresters at the market cross in Dùnmir offers a purse to hired men who find the ninth patrol, which took the old road in the autumn and did not return. The foresters cannot spare their own.
+- **The leader.** [[being-mirlatssm|Mirla Tessem]], Keeper of the Dead of [[lore-vardain|the Vardain]] at [[place-threndale|Threndeil]] in the valleys below [[place-ironfells|the Aiòrnfells]], wants the stage's ledger. The [[lore-khazariclt|Khazari]] say it carries a list of the Vardain who passed the gate in the last year of the war, and she wants every name on it kept at Threndeil with the valleys' dead.
 - **The lone wanderer.** The wanderer is caught on the old road at dusk, with the forest dark on either side and a line of pale lamps showing the way.
 
 ## Cast and Stakes
@@ -135,9 +135,9 @@ The Reeve lights the lamps every dusk. Another traveler or carter enters each se
 : the relay house and its keeper
 
 [[place-crownroad|The Crown Road]]
-: the road the stage keeps, from Dunmere to Seirasto's edge
+: the road the stage keeps, from Dùnmir to Seirasto's edge
 
-[[place-dunmere|Dunmere]]
+[[place-dunmere|Dùnmir]]
 : where the old road begins
 
 [[place-hallowwood|Seirasto]]

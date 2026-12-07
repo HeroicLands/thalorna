@@ -1,6 +1,6 @@
 ---
 shortcode: nethermootholw
-name: {full: Nethermoot Hollow, en: [The Witch's Hollow, The Oaths' Moot]}
+name: {full: Nethermuut Hollow, en: [The Witch's Hollow, The Oaths' Moot]}
 type: place
 subType: site
 description: "An oak-ringed dell in Eilwìth’s interior, with a witch’s cottage below the old moot and faces visible in the bark."
@@ -16,7 +16,7 @@ data:
 
 ## Overview {#overview}
 
-At Nethermoot Hollow, far into the interior forest, in the folds where the Peshtar country gives way to the wooded settlements of the more warlike tribes, a ring of enormous oaks surrounds a round dell sunk twenty feet below the forest floor. The tribes of that country call it **Nethermoot**.
+At Nethermuut Hollow, far into the interior forest, in the folds where the Peshtar country gives way to the wooded settlements of the more warlike tribes, a ring of enormous oaks surrounds a round dell sunk twenty feet below the forest floor. The tribes of that country call it **Nethermuut**.
 
 ## The Old Moot {#history}
 

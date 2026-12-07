@@ -62,7 +62,7 @@ She notices faces, and she remembers where she has seen one before.
 
 ### Weaknesses
 
-She has never been far from [[place-ravenmoor|Ravenmoor]], and she goes where her curiosity takes her without telling anyone.
+She has never been far from [[place-ravenmoor|Reivònmuur]], and she goes where her curiosity takes her without telling anyone.
 
 ## Social
 

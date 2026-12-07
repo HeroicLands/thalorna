@@ -41,7 +41,7 @@ Rennim Kollek is a 58-year-old man of 5'7" and heavy build, with light, ruddy sk
 
 Rennim keeps the mill of [[place-coldbeck|Koldbek]], the mill village of [[place-vardainvalleys|the Vardain Valleys]], on the fast water below the basin's rim. He grinds the grain of every village and fulls their cloth, and every sack of meal that goes up to the Gate passes his stones first. He was born in the valleys the year after the taking of the plain and has never been below the passes.
 
-In the autumn a delivery of rye from [[place-kalm|Kalm]] reached [[place-vargate|Vargate]] three sacks short of the tally of [[place-barakth|Hudakal]], and the Tally-Keeper has asked him how many sacks he ground.
+In the autumn a delivery of rye from [[place-kalm|Kalm]] reached [[place-vargate|Vargeit]] three sacks short of the tally of [[place-barakth|Hudakal]], and the Tally-Keeper has asked him how many sacks he ground.
 
 ## Psyche
 

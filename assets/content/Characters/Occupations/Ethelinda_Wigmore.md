@@ -1,9 +1,9 @@
 ---
 shortcode: ethlndwgmr
-name: {full: Ethelinda Wigmore}
+name: {full: Ethelinda Wigmor}
 type: being
 subType: npc
-description: "Ethelinda Wigmore keeps the bailiff's lockup at Kingshollow."
+description: "Ethelinda Wigmor keeps the bailiff's lockup at Kings-hollow."
 tags: [soldiery]
 data:
   icon: icon-person
@@ -400,15 +400,15 @@ sohl:
 
 # Appearance {#appearance}
 
-Ethelinda Wigmore is a 29-year-old woman who stands 6'0" tall and is of moderate build. She has a round face with soft cheekbones, a broad forehead, and an angular jaw that leads to a pointed chin. Her round green eyes sit beneath arched brows and give her a candid gaze. She has a narrow nose and wide lips. She has fair skin. Her graying brown hair is woven with small braids.
+Ethelinda Wigmor is a 29-year-old woman who stands 6'0" tall and is of moderate build. She has a round face with soft cheekbones, a broad forehead, and an angular jaw that leads to a pointed chin. Her round green eyes sit beneath arched brows and give her a candid gaze. She has a narrow nose and wide lips. She has fair skin. Her graying brown hair is woven with small braids.
 
 # Dossier {#dossier}
 
 **Age 29. Jailer.**
 
-Ethelinda Wigmore keeps the bailiff's lockup at [[place-kingsholow|Kingshollow]]. Most of her prisoners await the forest court rather than judgment for violence. She separates quarreling neighbors, checks each meal and records who delivers a prisoner and on whose authority. The small room gives her little distance from the people she holds.
+Ethelinda Wigmor keeps the bailiff's lockup at [[place-kingsholow|Kings-hollow]]. Most of her prisoners await the forest court rather than judgment for violence. She separates quarreling neighbors, checks each meal and records who delivers a prisoner and on whose authority. The small room gives her little distance from the people she holds.
 
-Unpaid forest fines and growing poaching bring more tenants to her door. She works under the village bailiff and receives prisoners from [[being-dunrikbrndw|Dunrik Brandwik]], the Forester. She wants every detention tied to an actual hearing instead of becoming punishment by neglect.
+Unpaid forest fines and growing poaching bring more tenants to her door. She works under the village bailiff and receives prisoners from [[being-dunrikbrndw|Dùnrik Brandwik]], the Forester. She wants every detention tied to an actual hearing instead of becoming punishment by neglect.
 
 ## Psyche
 

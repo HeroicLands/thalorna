@@ -3,7 +3,7 @@ shortcode: nanwithkrake
 name: {full: Brodet}
 type: being
 subType: npc
-description: The quiet healer of Nethermoot Hollow, who names a price before she opens a jar.
+description: The quiet healer of Nethermuut Hollow, who names a price before she opens a jar.
 tags: []
 data:
   icon: icon-person
@@ -40,7 +40,7 @@ Brodet is a small, slight woman of 5'4" with pale, lined skin, long white hair a
 
 **Healer and Witch.**
 
-Brodet lives at [[place-nethermootholw|Nethermoot Hollow]], where people seek cures, curses and the finding of lost things. She states the price before a bargain and keeps the terms she gives. The neighboring clans say she has looked the same age longer than their elders remember.
+Brodet lives at [[place-nethermootholw|Nethermuut Hollow]], where people seek cures, curses and the finding of lost things. She states the price before a bargain and keeps the terms she gives. The neighboring clans say she has looked the same age longer than their elders remember.
 
 ## Background
 

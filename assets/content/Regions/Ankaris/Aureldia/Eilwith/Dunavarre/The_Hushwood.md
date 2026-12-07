@@ -1,6 +1,6 @@
 ---
 shortcode: hushwood
-name: {full: The Hushwood, en: [The Seilvri Wood]}
+name: {full: The Hùshwùd, en: [The Seilvri Wood]}
 type: place
 subType: site
 description: "The blood-field of the Seilvri crusade, a silence in the old forest of western Dúnavarre where several thousand of a forest people were killed about 703 AF, and the newest field in Aureldia: the Synod posts it, and the Seilvri cannot reach their dead to settle them."
@@ -13,7 +13,7 @@ data:
   packFolder: eilwith
 ---
 
-In the old forest of [[place-dunavarre|Dúnavarre]]'s west, between the estates and the deeper woods along Seirasto's edge, lies **the Hushwood**, a stand of old forest in which nothing sings. It is the newest of the [[place-aureldirgn|Aureldia Region]]'s [[lore-bloodfield|blood-fields]], made in three days at the turn of the year about 703 AF, and the only one in living memory.
+In the old forest of [[place-dunavarre|Dúnavarre]]'s west, between the estates and the deeper woods along Seirasto's edge, lies **the Hùshwùd**, a stand of old forest in which nothing sings. It is the newest of the [[place-aureldirgn|Aureldia Region]]'s [[lore-bloodfield|blood-fields]], made in three days at the turn of the year about 703 AF, and the only one in living memory.
 
 ## Who Holds It {#who-holds-it}
 
@@ -21,21 +21,21 @@ In the old forest of [[place-dunavarre|Dúnavarre]]'s west, between the estates 
 
 ## Layers {#history}
 
-The Hushwood was the oldest of the Seilvri woods and the ground where they laid their dead. In the crusade's ninth year the Order drove several thousand of the people into it, with their children, and killed them there in three days ([[lore-saelvricrusade|The Seilvri Crusade]]). The survivors went west into Teilvari. No Seilvri has entered the wood since.
+The Hùshwùd was the oldest of the Seilvri woods and the ground where they laid their dead. In the crusade's ninth year the Order drove several thousand of the people into it, with their children, and killed them there in three days ([[lore-saelvricrusade|The Seilvri Crusade]]). The survivors went west into Teilvari. No Seilvri has entered the wood since.
 
 ## A Silence
 
-The Hushwood is a field of the silent kind. The birds that fill every other wood on the island are absent from it, summer insects do not stir, and a traveler who enters hears only his own breath and the weather, and a lantern burns low and small. The field is thin. By day it is merely wrong; after dark things come out of it that harm the living, and the Order's patrols have lost men on its edge.
+The Hùshwùd is a field of the silent kind. The birds that fill every other wood on the island are absent from it, summer insects do not stir, and a traveler who enters hears only his own breath and the weather, and a lantern burns low and small. The field is thin. By day it is merely wrong; after dark things come out of it that harm the living, and the Order's patrols have lost men on its edge.
 
 At the edge of hearing, in the stillest hours, there are voices. Those who have listened describe a speech of a kind none of them knew, spoken at a distance and in numbers, never close enough to answer. It is the Seilvri tongue, which the people in Teilvari still speak.
 
 :::secret {title="The unreceived dead"}
-Beyond the voices, the predators of the spirit realm gather where souls are unreceived, and the Hushwood has not stopped drawing them since the killing.
+Beyond the voices, the predators of the spirit realm gather where souls are unreceived, and the Hùshwùd has not stopped drawing them since the killing.
 :::
 
 ## Whose Dead
 
-The dead of the Hushwood are the Seilvri, killed several thousand together with their children in the wood they had kept. They went to their deaths without the rite their own people keep, and the people who keep it are alive in Teilvari and cannot come to them.
+The dead of the Hùshwùd are the Seilvri, killed several thousand together with their children in the wood they had kept. They went to their deaths without the rite their own people keep, and the people who keep it are alive in Teilvari and cannot come to them.
 
 :::secret {title="The rite that closes the field"}
 The clergy of [[affiliation-selmoros|Faith of Sélmoros]] settle a field through a rite understood as placing in the god's keeping the dead who were his, and the Seilvri were not. Only a Seilvri rite can close this field, and the Synod's posts stand between the people and their dead.
@@ -66,5 +66,5 @@ The Synod's posts stand on the paths from the estates, and the Order's patrols k
 [[lore-bloodfield|Blood-fields]]
 : what a blood-field is and what ends one
 
-[[scenario-seilvririte|Three Nights for the Hushwood]]{.show}
+[[scenario-seilvririte|Three Nights for the Hùshwùd]]{.show}
 : a scenario: three nights among a people's dead while knights bar the wood

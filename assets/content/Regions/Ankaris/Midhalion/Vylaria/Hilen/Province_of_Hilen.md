@@ -223,7 +223,7 @@ data:
       holder: "An aristocratic family of Hilen"
       population: {actual: 290}
       market: local
-      notes: "A small estate on the province's march, near the border town of Ashenmere."
+      notes: "A small estate on the province's march, near the border town of Ashenmir."
     - settlement: Harvenna
       polity: affiliation-provnchyln
       location: place-hylen
@@ -333,7 +333,7 @@ The province is governed by an outsider and run by its houses. The _therkos_ (go
 - **The succession.** The old Orzas, [[being-zrmlshlrkls|Zarmelas Helarkales]], has adopted nobody, and the capital lives on Hilen's grain. Every master remembers that the one battle legion fought against legion was fought on a Hilen estate. [[affiliation-mardovanes|House Mardovanes]], the Grain House of [[being-nthrsmrdvns|Nethoras Mardovanes]], is marrying his daughter to the heir of [[affiliation-ganothandis|House Ganothandis]]'s Olkassa estate, and the man the court expects to be named is a Mardovanes kinsman.
 - **The land.** The estates buy out the free farmers at the [[place-messora|Messora]] settling and carry their tenants' debts from year to year. The crown's paling at [[place-cervalia|Kervalara]] takes tenant fields for the deer, and this year several villages refused to beat for the court's hunt.
 - **The tax.** [[being-ylzmsmlvrts|Yalzemas Molvarates]], whose house farms the land tax a year at a time, offers the throne three years' silver now for a ten-year contract. The houses that sit in the Seldan argue against it, because a farmer who has paid ten years in advance collects ten years' worth.
-- **The march.** At [[place-ashenmere|Ashenmere]] the forge-shrine of the Sacred Forge and the chapel of Nartun's knights face each other across the border stream, Nartunese priests come down to preach on the estates, and tenant households on the march have left their cottages in the night with nothing taken.
+- **The march.** At [[place-ashenmere|Ashenmir]] the forge-shrine of the Sacred Forge and the chapel of Nartun's knights face each other across the border stream, Nartunese priests come down to preach on the estates, and tenant households on the march have left their cottages in the night with nothing taken.
 
 ## Commerce and Currency {#commerce}
 
@@ -343,7 +343,7 @@ The Province of Hilen uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / 
 
 Hilen's estates grow the grain that is milled into the capital's bread, and the province's history turns on the one war that was fought for it.
 
-About 224 the high priesthood of [[place-nartum|Nartun]] withdrew from imperial obedience and anointed a king of its own ([[lore-nartumrefuse|Nartun Refuses the Empire]]). Since then Hilen's north-eastern march has been the Empire's border with the [[affiliation-hlykngdmnrtm|Holy Kingdom of Nartun]], at the stream below [[place-ashenmere|Ashenmere]] where a chapel of the Order of the Sacred Flame faces a forge-shrine of the Sacred Forge.
+About 224 the high priesthood of [[place-nartum|Nartun]] withdrew from imperial obedience and anointed a king of its own ([[lore-nartumrefuse|Nartun Refuses the Empire]]). Since then Hilen's north-eastern march has been the Empire's border with the [[affiliation-hlykngdmnrtm|Holy Kingdom of Nartun]], at the stream below [[place-ashenmere|Ashenmir]] where a chapel of the Order of the Sacred Flame faces a forge-shrine of the Sacred Forge.
 
 When the Orzas Barnakis died in 389 with no heir named, the Guard, the Senate and the legions of Moktur each acclaimed a man of their own ([[lore-brkensuccsn|The Broken Succession]]). Whoever held Hilen's granaries held the capital's bread, and about 401 the Senate's army and the Moktur legions met on the Olkassa estate, legions against legions under the same eagle with no quarter given ([[lore-olcassabtl|The Battle of Olkassa]]). Makandas won the field and lost half his army on it, and the harvest was lost with the granaries. About 403 the bread ran short in Orzara, the dole went unpaid and the capital burned for six days ([[lore-greatburnng|The Great Burning]]). About 406 Makandas took the city and founded the house that still reigns ([[lore-restorehouse|The Restoration]]).
 

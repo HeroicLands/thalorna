@@ -71,7 +71,7 @@ data:
   population: {actual: 75000}
   territorial_population: {actual: 75000}
   settlements:
-    - settlement: Wreidale
+    - settlement: Reideil
       polity: affiliation-kingdmdnvr
       location: place-dunavarre
       type: village
@@ -80,8 +80,8 @@ data:
       holder: affiliation-dunavarsynod
       population: {actual: 620}
       market: local
-      notes: "Nook Valley. An estate village on the valley road up the Wrei, whose steward sends its wool and hides down to Wreimouth for the Synod."
-    - settlement: Brindale
+      notes: "Nook Valley. An estate village on the valley road up the Rei, whose steward sends its wool and hides down to Reimauth for the Synod."
+    - settlement: Brindeil
       polity: affiliation-kingdmdnvr
       location: place-dunavarre
       type: village
@@ -91,7 +91,7 @@ data:
       population: {actual: 700}
       market: local
       notes: "Hill Valley. A grain estate of the coastal plain, administered for the Synod by an appointed steward who answers to the Bursar for its dues."
-    - settlement: Hushmouth
+    - settlement: Hùshmauth
       polity: affiliation-kingdmdnvr
       location: place-dunavarre
       type: village
@@ -100,7 +100,7 @@ data:
       holder: affiliation-dunavarsynod
       population: {actual: 380}
       market: local
-      notes: "Silent Mouth. A fishing village on an anchorage between two moor headlands, which salts its catch for the ships out of Wreimouth."
+      notes: "Silent Mouth. A fishing village on an anchorage between two moor headlands, which salts its catch for the ships out of Reimauth."
     - settlement: Threnbek
       polity: affiliation-kingdmdnvr
       location: place-dunavarre
@@ -162,7 +162,7 @@ The Synod's rule gives Dúnavarre a character unlike any other Eilwìthan polity
 
 ## Officers of the Realm
 
-The Synod governs through officers it appoints, and every one of them answers to the closed session at [[place-ravenmoor|Ravenmoor]]. Its Prime is the realm's head of state:
+The Synod governs through officers it appoints, and every one of them answers to the closed session at [[place-ravenmoor|Reivònmuur]]. Its Prime is the realm's head of state:
 
 Prime Marendos
 : [[being-velisndorrvl|Velisande Orravel]], who presides in the closed session and speaks for the realm.
@@ -177,7 +177,7 @@ Bursar
 : [[being-halvrasenvl|Halvra Senavel]], who keeps the realm's revenue and the Synod's endowment.
 
 Warden of the Ports
-: [[being-taliravenvl|Talira Venavel]], who keeps the harbors and the compulsory call at Ravenmoor.
+: [[being-taliravenvl|Talira Venavel]], who keeps the harbors and the compulsory call at Reivònmuur.
 
 Archivist
 : [[being-ithrelildvl|Ithrel Ildavel]], who is also Chancellor of the Synod.
@@ -187,7 +187,7 @@ Ambassador
 
 ## Current Situation {#present}
 
-**The war in the west.** The Order of the Just Blade is winning the Synod's war on the Seilvri, and it is not yet won. Each summer [[being-merraddovvrn|Sir Merrad Dovavren]] cuts the road a few miles deeper into [[place-teilvari|Teilvari]] from the Order's commandery at [[place-kelivren|Kelivren]], and about two thousand Seilvri are left in the forest. The realm honors the Order as its pride and its law on the roads, and on the western estates and in [[place-wraymouth|Wreimouth]] many of the same people call the war a murder. The Bursar wants to know how many more summers the road will cost, and the Order wants a final campaign.
+**The war in the west.** The Order of the Just Blade is winning the Synod's war on the Seilvri, and it is not yet won. Each summer [[being-merraddovvrn|Sir Merrad Dovavren]] cuts the road a few miles deeper into [[place-teilvari|Teilvari]] from the Order's commandery at [[place-kelivren|Kelivren]], and about two thousand Seilvri are left in the forest. The realm honors the Order as its pride and its law on the roads, and on the western estates and in [[place-wraymouth|Reimauth]] many of the same people call the war a murder. The Bursar wants to know how many more summers the road will cost, and the Order wants a final campaign.
 
 **The taken valleys.** The valleys the Order took from the Seilvri are granted to estates, and their stewards hold the Seilvri who came out under the Order's terms as unfree tenants. The tenants of the western estates trade with the forest, and the Order hangs those it catches.
 
@@ -236,7 +236,7 @@ Dúnavarre is the Arcane Order's **laboratory**, and the
 Synod governs a kingdom chiefly because governing one is the price of unrestricted access to an island.
 
 The Synod holds that access by an instrument nobody argues with: **every ship crossing between the
-mainland and Eilwìth must call first at [[place-ravenmoor|Ravenmoor]]**, inbound and outbound alike, to be inspected. Prohibited cargo is the stated purpose; anything magical is the real one, and is recorded, examined and often detained. No relic has left the island in living memory without the Arcane Order seeing it first.
+mainland and Eilwìth must call first at [[place-ravenmoor|Reivònmuur]]**, inbound and outbound alike, to be inspected. Prohibited cargo is the stated purpose; anything magical is the real one, and is recorded, examined and often detained. No relic has left the island in living memory without the Arcane Order seeing it first.
 
 The Synod also knows exactly how small and provincial Eilwìth is—being the only people on it who
 correspond with the mainland as equals—and has never corrected a single neighbor's illusions on the
@@ -262,7 +262,7 @@ Kingdom of Dúnavarre uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / 
 
 ## History {#history}
 
-The kings of Dúnavarre kept mage advisors as every Eilwìthan court did, and over three reigns the advisors took the treasury, the courts, the harbors and the host. The last king, [Yenral]{.name data-type="being/npc"}, was set aside about 490 AF, and the Synod has governed since ([[lore-dunavarresynod|The Mages Take Dúnavarre]]). It instituted the compulsory call at Ravenmoor in 660, the year the Nordmen took [[place-stormveld|Stormveld]], and declared the Seilvri a danger to the island in about 694. The Order killed several thousand of them in [[place-hushwood|the Hushwood]] about 703 and has fought the rest in Teilvari since ([[lore-saelvricrusade|The Seilvri Crusade]]).
+The kings of Dúnavarre kept mage advisors as every Eilwìthan court did, and over three reigns the advisors took the treasury, the courts, the harbors and the host. The last king, [Yenral]{.name data-type="being/npc"}, was set aside about 490 AF, and the Synod has governed since ([[lore-dunavarresynod|The Mages Take Dúnavarre]]). It instituted the compulsory call at Reivònmuur in 660, the year the Nordmen took [[place-stormveld|Stormveld]], and declared the Seilvri a danger to the island in about 694. The Order killed several thousand of them in [[place-hushwood|the Hùshwùd]] about 703 and has fought the rest in Teilvari since ([[lore-saelvricrusade|The Seilvri Crusade]]).
 
 ## See Also
 

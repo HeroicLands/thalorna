@@ -96,12 +96,12 @@ None.
 ## Plot Hooks
 
 1. **The felled avenue.** Someone has begun felling the old avenue along the Crown Road from
-   Dunmere for timber, and Solmerivo wants a party to learn who, and how many trees are down.
+   Dùnmir for timber, and Solmerivo wants a party to learn who, and how many trees are down.
 2. **A bow for a guest.** A party received in the wood is offered a bow of Solmerivo's making, and the
    bow will not draw for anyone who means the wood harm.
 
 :::secret {title="The night work"}
-Solmerivo goes out of the wood at night along the Crown Road toward Dunmere, past the place
+Solmerivo goes out of the wood at night along the Crown Road toward Dùnmir, past the place
 where Selkitte keeps watch, and tends the old avenue under the trees: binding storm-split limbs,
 clearing ivy, singing to oaks no Senalo has sung to since the withdrawal. The hearths do not return
 for the crown's avenues, and Selkitte, who lets him pass, has told no one.

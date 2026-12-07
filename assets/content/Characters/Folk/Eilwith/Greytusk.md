@@ -76,7 +76,7 @@ The Kingsdelf spawner.
 
 ### Enemies
 
-The breeders of Stoniford and their herders, the [[affiliation-repblcndrth|Republic of Ondareth]]'s officers when they come up, and the nest at Ravenkeld, whose raiders it fights where their ranges meet.
+The breeders of Stoniford and their herders, the [[affiliation-repblcndrth|Republic of Ondareth]]'s officers when they come up, and the nest at Reivònkeld, whose raiders it fights where their ranges meet.
 
 ## Plot Hooks
 

@@ -1,9 +1,9 @@
 ---
 shortcode: koldmermoot
-name: {full: Koldmere Moot, en: [The Moot, Koldmere's Moot]}
+name: {full: Koldmir Moot, en: [The Moot, Koldmir's Moot]}
 type: affiliation
 subType: polity
-description: "The village moot of Koldmere, which governs the free reed-cutting village on Lake Eilìssa without a lord and chooses a reed-reeve each spring to speak for it."
+description: "The village moot of Koldmir, which governs the free reed-cutting village on Lake Eilìssa without a lord and chooses a reed-reeve each spring to speak for it."
 tags: []
 data:
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   governance:
     model: democracy
     summary: >-
-      The village of Koldmere governing itself in moot, with no lord over it. Each spring the moot chooses a reed-reeve to set the cutting and keep the boats, and the reeve speaks for the village to anyone who comes asking.
+      The village of Koldmir governing itself in moot, with no lord over it. Each spring the moot chooses a reed-reeve to set the cutting and keep the boats, and the reeve speaks for the village to anyone who comes asking.
     ranks:
       - level: 0
         title: Stranger
@@ -37,7 +37,7 @@ sohl: {system: {commonSkills: []}}
 
 ## Overview {#overview}
 
-The moot is the whole government of [[place-koldmere|Koldmere]], the free village on the north-western shore of [[place-eilissa|Lake Eilìssa]]. It has no lord over it, and no realm holds the village.
+The moot is the whole government of [[place-koldmere|Koldmir]], the free village on the north-western shore of [[place-eilissa|Lake Eilìssa]]. It has no lord over it, and no realm holds the village.
 
 ## Who Sits {#who-sits}
 
@@ -48,8 +48,8 @@ Reed-Reeve
 
 ## What It Is Fighting About {#present}
 
-The best reed-beds lie east of the village, across the lake's northern end under the Sunderfells, where the hill tenants of [[place-brynwold|Brinwold]] in [[affiliation-kngdmldrth|Aldorath]] claim them too. This winter Brinwold's men took two Koldmere boats and the reed in them, and the reed-reeve has asked the Stoniford senators to put the [[affiliation-repblcndrth|Republic of Ondareth]]'s weight behind the village.
+The best reed-beds lie east of the village, across the lake's northern end under the Sùndòrfells, where the hill tenants of [[place-brynwold|Brinwold]] in [[affiliation-kngdmldrth|Aldorath]] claim them too. This winter Brinwold's men took two Koldmir boats and the reed in them, and the reed-reeve has asked the Stoniford senators to put the [[affiliation-repblcndrth|Republic of Ondareth]]'s weight behind the village.
 
 ## History {#history}
 
-Koldmere holds that the reed-beds east of the village have always been its own, the Brinwold manors across the water claim the same beds, and nobody has ever drawn a line on the water. The quarrel has gone unsettled from year to year, carried on with cut nets and impounded boats rather than arms. Each year the moot has asked the Ondarethan senators at Stoniford to carry its side to [[place-thornbury|Thornburi]], and each year they have promised to. The moot has chosen Elfith Wigden reed-reeve four springs running.
+Koldmir holds that the reed-beds east of the village have always been its own, the Brinwold manors across the water claim the same beds, and nobody has ever drawn a line on the water. The quarrel has gone unsettled from year to year, carried on with cut nets and impounded boats rather than arms. Each year the moot has asked the Ondarethan senators at Stoniford to carry its side to [[place-thornbury|Thornburi]], and each year they have promised to. The moot has chosen Elfith Wigden reed-reeve four springs running.

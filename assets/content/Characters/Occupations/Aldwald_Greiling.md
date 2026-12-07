@@ -3,7 +3,7 @@ shortcode: aldwngrylng
 name: {full: Aldwald Greiling}
 type: being
 subType: npc
-description: "Aldwald Greiling begs beside the inspection quay at Ravenmoor."
+description: "Aldwald Greiling begs beside the inspection quay at Reivònmuur."
 tags: [common-folk]
 data:
   icon: icon-person
@@ -402,7 +402,7 @@ Aldwald Greiling is a 47-year-old man who stands 6'0" tall and is of moderate bu
 
 **Age 47. Beggar.**
 
-Aldwald Greiling begs beside the inspection quay at [[place-ravenmoor|Ravenmoor]]. He offers to carry a bundle or sweep a landing before he asks for bread. His hands know farm work, and he measures a sack by its weight against his hip. Shipmasters waiting through the compulsory call sometimes pay him to mind their shoreward goods.
+Aldwald Greiling begs beside the inspection quay at [[place-ravenmoor|Reivònmuur]]. He offers to carry a bundle or sweep a landing before he asks for bread. His hands know farm work, and he measures a sack by its weight against his hip. Shipmasters waiting through the compulsory call sometimes pay him to mind their shoreward goods.
 
 The talk of a final campaign against the [[affiliation-saelvri|Seilvri]] brings buyers of provisions to the quay. Aldwald wants a place among the paid hands, with meals and a wage stated plainly. He refuses recruitment money that nobody can explain without lowering a voice.
 

@@ -87,7 +87,7 @@ The [[lore-grukaraelwyth|Grukar]], whom the hold kills wherever it finds them.
 
 1. **The tallies.** The Elder wants someone outside the hold and the valleys to read the Hudakal tallies against the Reeve's number, without the Reeve knowing who asked.
 2. **The nest at Hornhall.** She will not vote to send the hold's guards against the nest at [[place-hornhall|Hornhall]] until someone has counted the Grukar there and found the way they came to the outer workings above [[place-dorrin|Dorrin]].
-3. **Word of the plain.** She wants a stranger who has seen the thrall-fields of the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] to tell the council how many more people are likely to come over [[place-sunderfells|the Sunderfells]] before the snow.
+3. **Word of the plain.** She wants a stranger who has seen the thrall-fields of the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] to tell the council how many more people are likely to come over [[place-sunderfells|the Sùndòrfells]] before the snow.
 
 :::secret {title="The answer in the archive"}
 The Elder has written an answer to the letters of the [[affiliation-dunavarsynod|Dúnavarre Synod]], unasked by the council, and keeps it in the archive among her house's papers. She means to lay it before the council the winter the hold needs grain it cannot grow, and not before.

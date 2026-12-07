@@ -23,7 +23,7 @@ data:
 Khazari name, Hudakal, "the tally-house".
 
 Nine hundred and eighty people, and the **tallies**. Every delivery owed up the mountain and every
-consignment coming down is reckoned here before it reaches [[place-vargate|Vargate]], on tally-sticks
+consignment coming down is reckoned here before it reaches [[place-vargate|Vargeit]], on tally-sticks
 and in ledgers kept by four families who have kept them for longer than [[affiliation-kngdmldrth|Aldorath]] has had kings. The
 system is exact to a degree outsiders find unnerving, and the [[lore-flkkhazar|Khazari]] have never once queried a figure.
 

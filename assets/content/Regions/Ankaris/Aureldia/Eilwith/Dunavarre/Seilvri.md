@@ -292,7 +292,7 @@ data:
       holder: "Its households"
       population: {actual: 80}
       market: subsistence
-      notes: "Old ones' wood. Clearings on Teilvari's eastern side, toward the Hushwood, whose grandparents lie in the wood the Synod forbids them to enter."
+      notes: "Old ones' wood. Clearings on Teilvari's eastern side, toward the Hùshwùd, whose grandparents lie in the wood the Synod forbids them to enter."
     - settlement: Raivri
       polity: affiliation-saelvri
       location: place-teilvari
@@ -434,7 +434,7 @@ They are losing a war. Since about 694 AF the [[affiliation-justbladeordr|Order 
 
 Every household keeps its own clearing and its own fire. The households meet at a gathering, and the gathering chooses an **Elder** for life, who speaks for the people, keeps the rites of the dead and the names of the woods, and settles quarrels between households. The Elder is [[being-neilwa|Neilwa]].
 
-The fighters choose a **War-Leader** and follow for as long as they choose. The war-leader answers to the Elder at the gathering and nowhere else. The war-leader is [[being-arvanir|Arvanir]], who was a boy at the Hushwood.
+The fighters choose a **War-Leader** and follow for as long as they choose. The war-leader answers to the Elder at the gathering and nowhere else. The war-leader is [[being-arvanir|Arvanir]], who was a boy at the Hùshwùd.
 
 ## Range {#range}
 
@@ -448,13 +448,13 @@ Before the war the Seilvri held the wooded valleys between Dúnavarre's estates 
 
 ## History {#history}
 
-The Seilvri descend from Peshtar clans who came south into these woods long before the realms, and their speech and rites have grown into their own. They held their valleys before Dúnavarre's first estate was cut from them, by their own telling and by the kingdom's oldest charters, which grant land "to the edge of the Seilvri woods." Dúnavarre traded with them for centuries. In about 694 AF the Synod declared them a danger to the island, and the Order took the field. At the turn of the year about 703 the Order trapped several thousand of the people in [[place-hushwood|the Hushwood]], the oldest of their woods and the ground of their dead, and killed them in three days. The survivors went west into Teilvari, and the Order has followed them there.
+The Seilvri descend from Peshtar clans who came south into these woods long before the realms, and their speech and rites have grown into their own. They held their valleys before Dúnavarre's first estate was cut from them, by their own telling and by the kingdom's oldest charters, which grant land "to the edge of the Seilvri woods." Dúnavarre traded with them for centuries. In about 694 AF the Synod declared them a danger to the island, and the Order took the field. At the turn of the year about 703 the Order trapped several thousand of the people in [[place-hushwood|the Hùshwùd]], the oldest of their woods and the ground of their dead, and killed them in three days. The survivors went west into Teilvari, and the Order has followed them there.
 
 ## The Present Pressure {#present}
 
 Each summer the Knight-Captain of the West, [[being-merraddovvrn|Sir Merrad Dovavren]], rides out of [[place-kelivren|Kelivren]] with knights fresh from the tournament, cuts the road a few miles deeper into Teilvari and burns the clearings it reaches. Each winter the Seilvri take back what they can of the forest's edge. The road goes deeper every year. Arvanir's bowmen hold the passes into the deep wood, and they lose men they cannot replace.
 
-The people are divided over what the war is for. Neilwa holds that the people's first duty is to their dead, who lie unsettled in the Hushwood because no Seilvri has been able to reach them and keep the rite since the killing. Arvanir holds that the living must come first, and that a people that spends its fighters on a wood the Order has posted will have no one left to keep anything.
+The people are divided over what the war is for. Neilwa holds that the people's first duty is to their dead, who lie unsettled in the Hùshwùd because no Seilvri has been able to reach them and keep the rite since the killing. Arvanir holds that the living must come first, and that a people that spends its fighters on a wood the Order has posted will have no one left to keep anything.
 
 ## The Gathering Place {#gathering-place}
 
@@ -466,7 +466,7 @@ Seilvri names are shaped in the softest way of [[skill-peshtarilng|Peshtari]], a
 
 ## Hooks {#hooks}
 
-- **The rite.** Neilwa wants an escort into the Hushwood for the three nights the rite of the dead needs, past the Synod's posts and the Order's patrols.
+- **The rite.** Neilwa wants an escort into the Hùshwùd for the three nights the rite of the dead needs, past the Synod's posts and the Order's patrols.
 - **The ones who came out.** A Seilvri woman settled on an estate near Kelivren asks a party to carry a message into Teilvari for her, and the steward who holds her bond is paid to watch for exactly that.
 - **The road.** The Order is buying axes, oxen and labor for this summer's stretch of road, and pays well for scouts who know the forest edge.
 
@@ -481,7 +481,7 @@ Seilvri names are shaped in the softest way of [[skill-peshtarilng|Peshtari]], a
 [[lore-saelvricrusade|The Seilvri Crusade]]
 : the war waged on them
 
-[[place-hushwood|The Hushwood]]
+[[place-hushwood|The Hùshwùd]]
 : the wood of their dead
 
 [[affiliation-justbladeordr|The Order of the Just Blade]]

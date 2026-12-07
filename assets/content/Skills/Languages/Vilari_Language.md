@@ -9633,7 +9633,7 @@ data:
     - {name: Royal Chaplain, tongue: translation}
     - {name: Inquisitor, tongue: translation}
     - {name: Aravantara, tongue: vylari}
-    - {name: Ashenmere, tongue: other}
+    - {name: Ashenmir, tongue: other}
     - {name: Kervalara, tongue: vylari}
     - {name: Kelborara, tongue: vylari}
     - {name: Hilen, tongue: vylari}
@@ -10920,6 +10920,9 @@ data:
     - form: Aurvale
       instead: Yenthizenna
       why: "a word of an Earth tongue, for an estate of Hilen"
+    - form: Ashenmere
+      instead: Ashenmir
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

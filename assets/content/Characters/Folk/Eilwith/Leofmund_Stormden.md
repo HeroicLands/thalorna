@@ -73,7 +73,7 @@ The clerks of the treasury, and the factors of the shipping houses who lend to t
 
 ### Patrons
 
-[[being-harwingrymr|Harwin Greimore]], the First Senator, whose house lends to the treasury.
+[[being-harwingrymr|Harwin Greimor]], the First Senator, whose house lends to the treasury.
 
 ### Enemies
 
@@ -86,5 +86,5 @@ The clerks of the treasury, and the factors of the shipping houses who lend to t
 
 ## Plot Hooks
 
-1. **The legion's pay.** Leofmund wants a party to carry a chest of the treasury's silver to Kaermouth, enough to quiet the legion and not enough to pay it.
+1. **The legion's pay.** Leofmund wants a party to carry a chest of the treasury's silver to Kaermauth, enough to quiet the legion and not enough to pay it.
 2. **A clerk who counts.** One of the treasury's clerks has asked to see the year's ledger, and Leofmund wants to know who sent him.

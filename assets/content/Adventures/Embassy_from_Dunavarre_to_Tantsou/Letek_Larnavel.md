@@ -44,7 +44,7 @@ Letek Larnavel conducts the rites of the embassy from [[place-dunavarre|Dúnavar
 
 ## Background
 
-He is a Sentan, a temple judge of the [[affiliation-ardavon|Faith of Árdavon]], and he sat in the faith's temple court at [[place-ravenmoor|Ravenmoor]] until the [[affiliation-dunavarsynod|Dúnavarre Synod]] asked him to go with the mission.
+He is a Sentan, a temple judge of the [[affiliation-ardavon|Faith of Árdavon]], and he sat in the faith's temple court at [[place-ravenmoor|Reivònmuur]] until the [[affiliation-dunavarsynod|Dúnavarre Synod]] asked him to go with the mission.
 
 He witnesses the embassy's oaths and agreements, keeps the feasts on the road, and advises the ambassador, [[being-arancelavren|Aran Kélavren]], on order and justice. His counsel binds the embassy's own conscience. It gives the embassy no right over another people's sacred ground, and he says so.
 

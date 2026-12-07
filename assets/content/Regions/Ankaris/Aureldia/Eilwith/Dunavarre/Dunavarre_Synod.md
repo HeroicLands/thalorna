@@ -3,7 +3,7 @@ shortcode: dunavarsynod
 name: {full: Dúnavarre Synod, en: [Synod, The Synod]}
 type: affiliation
 subType: governmental
-description: "The closed session of Thordimalon mages at Ravenmoor that governs Dúnavarre directly, the Arcane Order's central chantry for Eilwìth, which writes the realm's law, appoints its officers and orders its war on the Seilvri."
+description: "The closed session of Thordimalon mages at Reivònmuur that governs Dúnavarre directly, the Arcane Order's central chantry for Eilwìth, which writes the realm's law, appoints its officers and orders its war on the Seilvri."
 data:
   culture: aelwythanclt
   templatePriority: null
@@ -53,11 +53,11 @@ sohl: {system: {commonSkills: []}}
 
 ## Overview {#overview}
 
-The **Dúnavarre Synod**, called simply the Synod, is the governing council of mages of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]]. Its members are mages of the [[affiliation-ordoarcanis|Thordimalon]], and it sits at [[place-ravenmoor|Ravenmoor]] in the hall of the last king, whose chair stands empty at the head of the room ([[lore-dunavarresynod|The Mages Take Dúnavarre]]). It is also the Arcane Order's central chantry for [[place-eilwith|Eilwìth]], and so it decides whether every other court on the island keeps its mage advisors.
+The **Dúnavarre Synod**, called simply the Synod, is the governing council of mages of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]]. Its members are mages of the [[affiliation-ordoarcanis|Thordimalon]], and it sits at [[place-ravenmoor|Reivònmuur]] in the hall of the last king, whose chair stands empty at the head of the room ([[lore-dunavarresynod|The Mages Take Dúnavarre]]). It is also the Arcane Order's central chantry for [[place-eilwith|Eilwìth]], and so it decides whether every other court on the island keeps its mage advisors.
 
 ## Who Sits {#who-sits}
 
-The Synod's decisions are made by the **Elder Marendos** in closed session. Below them the **Marendos** hold portfolios of state, a district, a court, a revenue or a garrison, and the **Galethoi** and **Kosthemoi** learn the Synod's business and do its writing. The Synod issues every writ under its seal and none under a name, and Ravenmoor knows who holds its offices:
+The Synod's decisions are made by the **Elder Marendos** in closed session. Below them the **Marendos** hold portfolios of state, a district, a court, a revenue or a garrison, and the **Galethoi** and **Kosthemoi** learn the Synod's business and do its writing. The Synod issues every writ under its seal and none under a name, and Reivònmuur knows who holds its offices:
 
 Prime Marendos
 : [[being-velisndorrvl|Velisande Orravel]], who presides in the closed session and is the realm's head of state.
@@ -80,7 +80,7 @@ The Elder Marendos meet behind a closed door and decide by agreement, and the Pr
 
 ## What It Is Fighting About {#present}
 
-**The war in the west.** The Synod ordered the war on the [[affiliation-saelvri|Seilvri]] in about 694 and has never revoked it ([[lore-saelvricrusade|The Seilvri Crusade]]). The [[affiliation-justbladeordr|Order of the Just Blade]] asks for a larger muster and a final campaign into [[place-teilvari|Teilvari]]. The Bursar, [[being-halvrasenvl|Halvra Senavel]], asks how many more summers the road needs and what the forest is worth when it is taken. The Sekeros wants the Seilvri elder brought to Ravenmoor alive. The session has not yet decided between them.
+**The war in the west.** The Synod ordered the war on the [[affiliation-saelvri|Seilvri]] in about 694 and has never revoked it ([[lore-saelvricrusade|The Seilvri Crusade]]). The [[affiliation-justbladeordr|Order of the Just Blade]] asks for a larger muster and a final campaign into [[place-teilvari|Teilvari]]. The Bursar, [[being-halvrasenvl|Halvra Senavel]], asks how many more summers the road needs and what the forest is worth when it is taken. The Sekeros wants the Seilvri elder brought to Reivònmuur alive. The session has not yet decided between them.
 
 **The Umbral Court.** The Synod's position is that [[affiliation-umbralcourt|the Umbral Court]] does not exist. Torvin Asmavren has spent six years trying to prove otherwise to the session.
 
@@ -88,7 +88,7 @@ The Elder Marendos meet behind a closed door and decide by agreement, and the Pr
 
 ## How a Party Meets It {#how-a-party-meets-it}
 
-Every ship between the mainland and Eilwìth calls first at Ravenmoor, and the Synod's officers meet every mainland party there before anyone else on the island does. A party with a petition is shown the empty chair on its way in and answered under the seal. A party with a relic meets the Warden of the Ports.
+Every ship between the mainland and Eilwìth calls first at Reivònmuur, and the Synod's officers meet every mainland party there before anyone else on the island does. A party with a petition is shown the empty chair on its way in and answered under the seal. A party with a relic meets the Warden of the Ports.
 
 ## Hooks {#hooks}
 
@@ -101,7 +101,7 @@ Every ship between the mainland and Eilwìth calls first at Ravenmoor, and the S
 [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]]
 : the realm it governs
 
-[[place-ravenmoor|Ravenmoor]]
+[[place-ravenmoor|Reivònmuur]]
 : its seat
 
 [[affiliation-ordoarcanis|Thordimalon]]

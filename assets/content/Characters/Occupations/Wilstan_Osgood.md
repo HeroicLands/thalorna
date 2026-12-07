@@ -1,9 +1,9 @@
 ---
 shortcode: wystanosgd
-name: {full: Wilstan Osgood}
+name: {full: Wilstan Osgùd}
 type: being
 subType: npc
-description: "Wilstan Osgood catches rats in Brinhallow with traps and his ferret, Squeak."
+description: "Wilstan Osgùd catches rats in Brinhallow with traps and his ferret, Squeak."
 tags: [common-folk]
 data:
   icon: icon-person
@@ -399,13 +399,13 @@ sohl:
 
 # Appearance {#appearance}
 
-Wilstan Osgood is a 29-year-old man who stands 5'9" tall and is of moderate build. He has a heart-shaped face with wide-set cheekbones, a high forehead, and a rounded jaw that leads to a delicate chin. His hooded green eyes sit beneath straight brows and give him a guarded gaze. He has a straight nose and narrow lips. He has light skin with a clear complexion. His blonde hair is shoulder-length and loose.
+Wilstan Osgùd is a 29-year-old man who stands 5'9" tall and is of moderate build. He has a heart-shaped face with wide-set cheekbones, a high forehead, and a rounded jaw that leads to a delicate chin. His hooded green eyes sit beneath straight brows and give him a guarded gaze. He has a straight nose and narrow lips. He has light skin with a clear complexion. His blonde hair is shoulder-length and loose.
 
 # Dossier {#dossier}
 
 **Age 29. Ratter.**
 
-Wilstan Osgood catches rats in [[place-brynhallow|Brinhallow]] with traps and his ferret, [Squeak]{.name data-type="being/creature"}. He inspects a store from the floor upward, looking for the route to the food before laying a trap. He talks freely about droppings and finds other small talk more difficult.
+Wilstan Osgùd catches rats in [[place-brynhallow|Brinhallow]] with traps and his ferret, [Squeak]{.name data-type="being/creature"}. He inspects a store from the floor upward, looking for the route to the food before laying a trap. He talks freely about droppings and finds other small talk more difficult.
 
 The upland rents are paid in kind. Cheese and wool waiting for the manor's receiver need sound storage even while the tenants dispute the demand for armed service. Wilstan wants the goods accepted on their merits, without damaged stores becoming an excuse to dismiss the tenants' argument.
 

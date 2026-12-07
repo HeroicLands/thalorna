@@ -3,7 +3,7 @@ shortcode: godabarnwl
 name: {full: Osrun Barnwell}
 type: being
 subType: npc
-description: "Osrun Barnwell fires pots at Kingshollow, using colored glazes on ordinary jugs as willingly as on pieces intended for the royal hall."
+description: "Osrun Barnwell fires pots at Kings-hollow, using colored glazes on ordinary jugs as willingly as on pieces intended for the royal hall."
 tags: [tradesfolk]
 data:
   icon: icon-person
@@ -400,7 +400,7 @@ Osrun Barnwell is a 24-year-old woman who stands 5'7" tall and is slender. She h
 
 **Age 24. Potter.**
 
-Osrun Barnwell fires pots at [[place-kingsholow|Kingshollow]], using colored glazes on ordinary jugs as willingly as on pieces intended for the royal hall. She keeps test shards above her bench, each marked to show the mixture and firing. A promising color can occupy her longer than an order of cooking pots.
+Osrun Barnwell fires pots at [[place-kingsholow|Kings-hollow]], using colored glazes on ordinary jugs as willingly as on pieces intended for the royal hall. She keeps test shards above her bench, each marked to show the mixture and firing. A promising color can occupy her longer than an order of cooking pots.
 
 Fuel is an expense in a village beside woodland its tenants may not freely cut. Osrun buys what she can document, stacks it dry and limits each firing accordingly. The tenants' request for a particular midwinter oak interests her as a question of household warmth before kiln fuel.
 

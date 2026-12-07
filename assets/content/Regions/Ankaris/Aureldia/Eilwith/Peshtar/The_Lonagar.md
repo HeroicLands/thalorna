@@ -3,7 +3,7 @@ shortcode: lonagar
 name: {full: The Lonagar, en: [Lonagar]}
 type: affiliation
 subType: polity
-description: "The forest tribe of the wooded folds of the Nordmoor, the moor and cliff coast of the Peshtar Wilderness's north and north-west, which lives by the coasters that put in at its inlets and has gone to war since Stormveld's ships closed the northern water to them."
+description: "The forest tribe of the wooded folds of the Nordmuur, the moor and cliff coast of the Peshtar Wilderness's north and north-west, which lives by the coasters that put in at its inlets and has gone to war since Stormveld's ships closed the northern water to them."
 tags: [tribe]
 data:
   culture: lonagarclt
@@ -14,7 +14,7 @@ data:
   governance:
     model: council
     summary: >-
-      Some twenty-five clans of the Nordmoor, each under its war-chief and its shaman, who gather on the headland above the largest inlet. The shamans name a War-Leader only for a war, and the Lonagar have seldom needed one.
+      Some twenty-five clans of the Nordmuur, each under its war-chief and its shaman, who gather on the headland above the largest inlet. The shamans name a War-Leader only for a war, and the Lonagar have seldom needed one.
     ranks:
       - level: 0
         title: Clanless
@@ -90,7 +90,7 @@ sohl: {system: {commonSkills: [peshtarilng]}}
 
 ## Overview {#overview}
 
-**The Lonagar** (_loh-NAH-gar_) are the smallest of [[lore-peshtarclans|the Peshtar's three tribes]], about seventeen thousand people in some twenty-five clans on [[place-nordmoor|the Nordmoor]], the open moor and cliff coast of the [[place-pshtrwldrns|Peshtar Wilderness]]'s north and north-west. They are a forest people: each clan lives in a wooded fold that runs down through the moor to an inlet. They herd sheep and black cattle on the moor above, fish the inlets from skin boats, and trade. Their shamans hold [Veirael]{.name data-type="lore/deity"}, the walker in the mist, first of the gods, and read the fog for the boats.
+**The Lonagar** (_loh-NAH-gar_) are the smallest of [[lore-peshtarclans|the Peshtar's three tribes]], about seventeen thousand people in some twenty-five clans on [[place-nordmoor|the Nordmuur]], the open moor and cliff coast of the [[place-pshtrwldrns|Peshtar Wilderness]]'s north and north-west. They are a forest people: each clan lives in a wooded fold that runs down through the moor to an inlet. They herd sheep and black cattle on the moor above, fish the inlets from skin boats, and trade. Their shamans hold [Veirael]{.name data-type="lore/deity"}, the walker in the mist, first of the gods, and read the fog for the boats.
 
 Of the three tribes they deal most with the lowlands, and most peaceably. The coasters of [[affiliation-repblcndrth|Ondareth]] and of the north shore put in at their inlets with salt, iron and cloth and take away wool, hides and salted fish. Since the autumn of 719 the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]]'s ships have closed that water, and the Lonagar have a War-Leader for the first time in a generation.
 
@@ -102,7 +102,7 @@ The War-Leader is [[being-sennog|Sennog]], the oldest war-chief of the tribe, na
 
 ## Range, Wells and Grounds {#range}
 
-The Nordmoor is bog and heather behind a cliff coast, with fog on most of it most of the year. Forest grows only in the sheltered folds that cut down through the moor to the sea, and the clans live in those woods. A handful of rocky inlets break the cliffs at the folds' feet, and each has its clan, its strand of skin boats and its trading place above the tide. The moor runs east along the northern coast until it rises into the western [[place-nordfells|Nordfells]], where Stormveld's steadings begin.
+The Nordmuur is bog and heather behind a cliff coast, with fog on most of it most of the year. Forest grows only in the sheltered folds that cut down through the moor to the sea, and the clans live in those woods. A handful of rocky inlets break the cliffs at the folds' feet, and each has its clan, its strand of skin boats and its trading place above the tide. The moor runs east along the northern coast until it rises into the western [[place-nordfells|Nordfells]], where Stormveld's steadings begin.
 
 ## Relations {#relations}
 
@@ -130,11 +130,11 @@ The Lonagar gather on the headland above the largest inlet, inside a ring of sto
 
 - **Salt.** A Lonagar clan will pay in hides and fish for a cargo of salt landed at its inlet before the spring, and a coaster's master in Thornburi will carry it if someone will sail with him past the Nordfells.
 - **The burned strand.** Sennog wants to know which of the pact's ships burned his clan's boats, and he will guide anyone who can tell him through the moor to the Nordfells and back.
-- **The western cape.** A clan of the western inlets is trading with a coaster that comes round the cape, and its master is asking questions about the Nordmoor's inlets that have nothing to do with salt.
+- **The western cape.** A clan of the western inlets is trading with a coaster that comes round the cape, and its master is asking questions about the Nordmuur's inlets that have nothing to do with salt.
 
 ## See Also {#see-also}
 
-[[place-nordmoor|The Nordmoor]]
+[[place-nordmoor|The Nordmuur]]
 : the tribe's country
 
 [[lore-peshtarclans|The Peshtar Clans]]

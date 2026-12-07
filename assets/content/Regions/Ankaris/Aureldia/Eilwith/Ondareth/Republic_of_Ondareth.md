@@ -91,7 +91,7 @@ data:
   population: {actual: 150000}
   territorial_population: {actual: 150000}
   settlements:
-    - settlement: Greimouth
+    - settlement: Greimauth
       polity: affiliation-repblcndrth
       location: place-ondareth
       type: village
@@ -101,7 +101,7 @@ data:
       population: {actual: 520}
       market: local
       notes: "Gray Mouth. A harbor village at the mouth of one of the short coast rivers, whose coasters carry fish and hides along the island's shores."
-    - settlement: Koldhaugh
+    - settlement: Kold-haa
       polity: affiliation-repblcndrth
       location: place-ondareth
       type: village
@@ -111,7 +111,7 @@ data:
       population: {actual: 450}
       market: local
       notes: "Cold River-Meadow. A village of the low coastal farmland, whose oats and barley grow on fields that are wet the year round under the fog."
-    - settlement: Kaerhaugh
+    - settlement: Kaerhaa
       polity: affiliation-repblcndrth
       location: place-ondareth
       type: village
@@ -120,7 +120,7 @@ data:
       holder: "Its citizen farmers"
       population: {actual: 380}
       market: local
-      notes: "Fort River-Meadow. A village of ditched fields on the coast road south of Kaermouth, which sells its bread and beer to the legion's camp."
+      notes: "Fort River-Meadow. A village of ditched fields on the coast road south of Kaermauth, which sells its bread and beer to the legion's camp."
     - settlement: Greiford
       polity: affiliation-repblcndrth
       location: place-ondareth
@@ -131,7 +131,7 @@ data:
       population: {actual: 300}
       market: local
       notes: "Gray Ford. A village where the coast road crosses a river flat, whose people guide travelers over the ford when the fog comes down."
-    - settlement: Thornslade
+    - settlement: Thornsleid
       polity: affiliation-repblcndrth
       location: place-ondareth
       type: village
@@ -141,7 +141,7 @@ data:
       population: {actual: 410}
       market: local
       notes: "Thorn Valley-Floor. A cattle estate on the green slopes between the coast and the upland, held by a family of the propertied order."
-    - settlement: Ravenwold
+    - settlement: Reivònwold
       polity: affiliation-repblcndrth
       location: place-ondareth
       type: village
@@ -194,7 +194,7 @@ Ondarethan legions—disciplined, well-drilled, and motivated by civic duty rath
 
 ## How It Is Ruled {#how-it-is-ruled}
 
-The [[affiliation-senatondrth|Senate]] governs. It sits at Thornburi under its First Senator, [[being-harwingrymr|Harwin Greimore]], votes the laws, the money, the levies and the wars, and chooses the magistrates for their year. The magistrates carry out what it votes, and answer to it when their year ends. The citizens vote in the assembly for the magistrates the Senate puts before them, and serve in the levy.
+The [[affiliation-senatondrth|Senate]] governs. It sits at Thornburi under its First Senator, [[being-harwingrymr|Harwin Greimor]], votes the laws, the money, the levies and the wars, and chooses the magistrates for their year. The magistrates carry out what it votes, and answer to it when their year ends. The citizens vote in the assembly for the magistrates the Senate puts before them, and serve in the levy.
 
 ### The Officers
 
@@ -202,7 +202,7 @@ Tavos
 : [[being-kuthwldashdn|Kuthwald Ashden]], who keeps the city and presides in the Senate when the First Senator is absent, and [[being-alfmundkrtn|Alfmund Kaerton]], who holds the field command on the northern frontier this year.
 
 Vornos
-: [[being-mildrikhshwl|Mildrik Hushwell]], who declares the law for the year and hears the suits that matter.
+: [[being-mildrikhshwl|Mildrik Hùshwell]], who declares the law for the year and hears the suits that matter.
 
 Theronos
 : [[being-winiwldbrnl|Winiwald Barnli]], who keeps the citizen roll and the Senate's roll.
@@ -211,29 +211,29 @@ Tarkelos
 : [[being-leofmndstrmd|Leofmund Stormden]], who answers for the treasury.
 
 Peltros
-: [[being-dunmundadly|Dunmund Adli]], who keeps Thornburi's markets, streets and water.
+: [[being-dunmundadly|Dùnmund Adli]], who keeps Thornburi's markets, streets and water.
 
 Lusos
-: [[being-wilrikbrnwl|Wilrik Brownwell]], who speaks for the citizens in the assembly.
+: [[being-wilrikbrnwl|Wilrik Braunwell]], who speaks for the citizens in the assembly.
 
 Vandraks
-: [[being-godstanhrdl|Godstan Hardli]], who commands the frontier legion at [[place-kaermouth|Kaermouth]].
+: [[being-godstanhrdl|Godstan Hardli]], who commands the frontier legion at [[place-kaermouth|Kaermauth]].
 
 Prefect of the Fleet
 : [[being-edstanbrnwk|Edstan Brinwik]], who commands the republic's ships from Thornburi.
 
 Ambassador
-: [[being-aldrunsmrl|Aldrun Somerli]], the Senate's envoy to [[place-veldareth|Veldareth]] and to the mainland.
+: [[being-aldrunsmrl|Aldrun Sòmòrli]], the Senate's envoy to [[place-veldareth|Veldareth]] and to the mainland.
 
 ## Current Situation {#present}
 
-- **The chair.** Harwin Greimore's three years as First Senator end with this year, and he wants a second term, which the Senate has never given. Kuthwald Ashden wants the chair and has put the Tyrant's Rock before the Senate again, because the houses at its foot have been bought in the name of one of Harwin's freedmen.
-- **The frontier.** [[affiliation-bradhar|The Bradhar]] of the Peshtar forest burned two watch-burgs north of Kaermouth in the autumn. The Senate has voted Godstan Hardli another legion's levies and no money to feed them, and Wilrik Brownwell has made the levy the cause of the assembly.
+- **The chair.** Harwin Greimor's three years as First Senator end with this year, and he wants a second term, which the Senate has never given. Kuthwald Ashden wants the chair and has put the Tyrant's Rock before the Senate again, because the houses at its foot have been bought in the name of one of Harwin's freedmen.
+- **The frontier.** [[affiliation-bradhar|The Bradhar]] of the Peshtar forest burned two watch-burgs north of Kaermauth in the autumn. The Senate has voted Godstan Hardli another legion's levies and no money to feed them, and Wilrik Braunwell has made the levy the cause of the assembly.
 - **The northern water.** Two jarls of [[affiliation-jrldmstrmvld|Stormveld]] took a Thornburi coaster off the Nordfells in the autumn under a pact between them. The shipping houses want the fleet sent north, and the treasury cannot pay for the fleet and the frontier both.
-- **Veldareth.** Aldrun Somerli presses the Table of Veldareth to say whether its Speaker answers to the [[affiliation-dunavarsynod|Dúnavarre Synod]], and is buying copies of his letters to [[place-ravenmoor|Ravenmoor]].
+- **Veldareth.** Aldrun Sòmòrli presses the Table of Veldareth to say whether its Speaker answers to the [[affiliation-dunavarsynod|Dúnavarre Synod]], and is buying copies of his letters to [[place-ravenmoor|Reivònmuur]].
 - **The upland grazing.** [[affiliation-durrask|The Durrask]] of the Thornwold drove forty brood mares off the republic's eastern upland grazing in the summer, and the herdsmen who followed killed their War-Leader's brother at a ford. The levy has taken the upland breeders' young men north.
-- **The highland nests.** The [[lore-grukaraelwyth|Grukar]] of the Highlands' crags and ravines raid the upland farms and horse runs while the levy takes the herders north: [[place-kingsdelf|Kingsdelf]] under the Three Sisters, [[place-reedgill|Reedgill]] above the lake, Ravenkeld and Stoneholt, and from the Thornwold [[place-aldermire|Aldermire]].
-- **The lake.** At the northern end of [[place-eilissa|Lake Eilìssa]] the reed-cutters of [[place-koldmere|Koldmere]], a free village that sells its fish at Stoniford, and the hill tenants of Aldorath's [[place-brynwold|Brinwold]] cut each other's nets over the reed-beds both claim, and Koldmere has asked the Stoniford senators to take its side at Thornburi.
+- **The highland nests.** The [[lore-grukaraelwyth|Grukar]] of the Highlands' crags and ravines raid the upland farms and horse runs while the levy takes the herders north: [[place-kingsdelf|Kingsdelf]] under the Three Sisters, [[place-reedgill|Riidgill]] above the lake, Reivònkeld and Stonholt, and from the Thornwold [[place-aldermire|Aldermair]].
+- **The lake.** At the northern end of [[place-eilissa|Lake Eilìssa]] the reed-cutters of [[place-koldmere|Koldmir]], a free village that sells its fish at Stoniford, and the hill tenants of Aldorath's [[place-brynwold|Brinwold]] cut each other's nets over the reed-beds both claim, and Koldmir has asked the Stoniford senators to take its side at Thornburi.
 
 ## Relations
 
@@ -359,7 +359,7 @@ are careful to be seen at both temples.
 [[place-thornbury|Thornburi]]
 : the seat, the chief harbor and the Senate house.
 
-[[place-kaermouth|Kaermouth]]
+[[place-kaermouth|Kaermauth]]
 : the frontier legion's town at the northern end of the coast.
 
 [[place-stonyford|Stoniford]]
@@ -370,7 +370,7 @@ are careful to be seen at both temples.
 
 ## History {#history}
 
-A king ruled the western coast until about 440 AF, when [Tralkar]{.name data-type="being/npc"} taxed the carrying trade to ruin and hanged the captains who complained. The coast's levies and the highland farms rose under [Zalmen]{.name data-type="being/npc"}, threw his castle down at Thornburi, and the captains built the republic out of what travelers had told them of Viléria ([[lore-ondarethfall|the Fall of the Last King of Ondareth]]). A generation later the Senate voted a standing legion for the northern frontier and raised its camp at Kaermouth. Since the Nordmen took the north in 660 AF, the Jarldom's ships have shared the northern water with Ondareth's.
+A king ruled the western coast until about 440 AF, when [Tralkar]{.name data-type="being/npc"} taxed the carrying trade to ruin and hanged the captains who complained. The coast's levies and the highland farms rose under [Zalmen]{.name data-type="being/npc"}, threw his castle down at Thornburi, and the captains built the republic out of what travelers had told them of Viléria ([[lore-ondarethfall|the Fall of the Last King of Ondareth]]). A generation later the Senate voted a standing legion for the northern frontier and raised its camp at Kaermauth. Since the Nordmen took the north in 660 AF, the Jarldom's ships have shared the northern water with Ondareth's.
 
 ## See Also
 

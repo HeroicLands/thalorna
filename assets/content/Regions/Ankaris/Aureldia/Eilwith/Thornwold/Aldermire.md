@@ -1,6 +1,6 @@
 ---
 shortcode: aldermire
-name: {full: Aldermire}
+name: {full: Aldermair}
 type: place
 subType: site
 description: "The bog and alder woods of the northern Thornwold above Lake Eilìssa's south-western shore, near its south-eastern tip, whose Grukar nest on the bog islands raids Aldorath's shore manors and the Highlands' horse-grazing alike."
@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-**Aldermire** is a bog in a wide wooded fold of the northern [[place-thornwold|Thornwold]], grown over with alder and willow, a short walk above the south-western shore of [[place-eilissa|Lake Eilìssa]] near its south-eastern tip. It lies between the horse-grazing of [[place-cntrlhghlnds|the Central Highlands]] to the west and the manors of [[affiliation-kngdmldrth|Aldorath]]'s lower shore across the tip to the east. A [[lore-grukaraelwyth|Grukar]] nest lives on the islands of firm ground in the middle of it.
+**Aldermair** is a bog in a wide wooded fold of the northern [[place-thornwold|Thornwold]], grown over with alder and willow, a short walk above the south-western shore of [[place-eilissa|Lake Eilìssa]] near its south-eastern tip. It lies between the horse-grazing of [[place-cntrlhghlnds|the Central Highlands]] to the west and the manors of [[affiliation-kngdmldrth|Aldorath]]'s lower shore across the tip to the east. A [[lore-grukaraelwyth|Grukar]] nest lives on the islands of firm ground in the middle of it.
 
 ## Who Holds It {#who-holds-it}
 

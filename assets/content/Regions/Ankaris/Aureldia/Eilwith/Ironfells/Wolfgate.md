@@ -1,9 +1,9 @@
 ---
 shortcode: wolfgate
-name: {full: Wolfgate}
+name: {full: Wolfgeit}
 type: place
 subType: site
-description: "Crag caves in the eastern Sunderfells above the path from Sundergate to the Vardain valleys, whose Grukar nest preys on smugglers and on the thralls who run from Stormveld."
+description: "Crag caves in the eastern Sùndòrfells above the path from Sùndòrgeit to the Vardain valleys, whose Grukar nest preys on smugglers and on the thralls who run from Stormveld."
 tags: [lair, mountain, pass, frontier]
 data:
   demonym: null
@@ -15,11 +15,11 @@ data:
 
 ## Overview {#overview}
 
-**Wolfgate** is a line of caves in a crag of the eastern [[place-sunderfells|Sunderfells]], above the path that climbs east from the summit of Sundergate toward the high valleys of [[affiliation-vrgldhld|Vorgald Hold]]. Its name is the smugglers', for the narrows below the crag where the path squeezes between rock and drop. A [[lore-grukaraelwyth|Grukar]] nest lives in the caves.
+**Wolfgeit** is a line of caves in a crag of the eastern [[place-sunderfells|Sùndòrfells]], above the path that climbs east from the summit of Sùndòrgeit toward the high valleys of [[affiliation-vrgldhld|Vorgald Hold]]. Its name is the smugglers', for the narrows below the crag where the path squeezes between rock and drop. A [[lore-grukaraelwyth|Grukar]] nest lives in the caves.
 
 ## Who Holds It {#who-holds-it}
 
-The nest holds the crag and the narrows, and everything that crosses them is its prey: the smugglers' pony trains, the jarl's men and [[affiliation-kngdmldrth|Aldorath]]'s when they skirmish at the pass-head, and the thralls who run from [[place-stormplain|the Stormplain]] over Sundergate and east to the [[place-vardainvalleys|Vardain Valleys]], a few in every open season.
+The nest holds the crag and the narrows, and everything that crosses them is its prey: the smugglers' pony trains, the jarl's men and [[affiliation-kngdmldrth|Aldorath]]'s when they skirmish at the pass-head, and the thralls who run from [[place-stormplain|the Stormplein]] over Sùndòrgeit and east to the [[place-vardainvalleys|Vardain Valleys]], a few in every open season.
 
 ## Layers {#history}
 
@@ -31,7 +31,7 @@ The snow is on the pass, and nothing crosses it. The nest dug in for the winter 
 
 ## Dangerous Neighbors {#dangerous-neighbors}
 
-The jarl's men at the northern pass-head and the garrison of [[place-caerwynd|Kaerwiind]] at the southern skirmish whenever the snow allows. Below the southern approach, the post at [[place-sunderwynd|Sunderwiind]] holds something worse than Grukar, and the nest's raiders do not go near it.
+The jarl's men at the northern pass-head and the garrison of [[place-caerwynd|Kaerwiind]] at the southern skirmish whenever the snow allows. Below the southern approach, the post at [[place-sunderwynd|Sùndòrwiind]] holds something worse than Grukar, and the nest's raiders do not go near it.
 
 ## What a Party Finds {#what-a-party-finds}
 
@@ -47,8 +47,8 @@ The narrows: a ledge path under an overhang, with a drop on the other side and t
 [[lore-grukaraelwyth|The Grukar of Eilwìth]]
 : the nests of the island
 
-[[place-sunderfells|The Sunderfells]]
+[[place-sunderfells|The Sùndòrfells]]
 : the range the pass crosses
 
-[[place-ironfells|The Ironfells]]
+[[place-ironfells|The Aiòrnfells]]
 : the mountains around it

@@ -1,9 +1,9 @@
 ---
 shortcode: aldredhrdn
-name: {full: Dunred Harden}
+name: {full: Dùnred Harden}
 type: being
 subType: npc
-description: "Dunred Harden trades fine cloth and worked metal from Kingshollow, supplying the royal household of the Kingdom of Aldorath."
+description: "Dùnred Harden trades fine cloth and worked metal from Kings-hollow, supplying the royal household of the Kingdom of Aldorath."
 tags: [tradesfolk]
 data:
   icon: icon-person
@@ -402,28 +402,28 @@ sohl:
 
 # Appearance {#appearance}
 
-Dunred Harden is a 37-year-old man who stands 5'11" tall and is of moderate build. He has a heart-shaped face with angular cheekbones, a wide forehead, and a strong jaw that leads to a firm chin. His hooded blue eyes sit beneath thin brows and give him a guarded gaze. He has a straight nose and narrow lips. He has medium-toned skin with a lightly freckled complexion. His blonde hair is combed neatly to one side.
+Dùnred Harden is a 37-year-old man who stands 5'11" tall and is of moderate build. He has a heart-shaped face with angular cheekbones, a wide forehead, and a strong jaw that leads to a firm chin. His hooded blue eyes sit beneath thin brows and give him a guarded gaze. He has a straight nose and narrow lips. He has medium-toned skin with a lightly freckled complexion. His blonde hair is combed neatly to one side.
 
 # Dossier {#dossier}
 
 **Age 37. Merchant.**
 
-Dunred Harden trades fine cloth and worked metal from [[place-kingsholow|Kingshollow]], supplying the royal household of the [[affiliation-kngdmldrth|Kingdom of Aldorath]]. His family holds a few farms below the hall; his warehouse at [[place-dunmere|Dunmere]] earns more than the fields. He knows the difference between a baron who wants good plate and one who wants whatever stands on the king's table.
+Dùnred Harden trades fine cloth and worked metal from [[place-kingsholow|Kings-hollow]], supplying the royal household of the [[affiliation-kngdmldrth|Kingdom of Aldorath]]. His family holds a few farms below the hall; his warehouse at [[place-dunmere|Dùnmir]] earns more than the fields. He knows the difference between a baron who wants good plate and one who wants whatever stands on the king's table.
 
-The king asks the council to accept his son in Kingshollow's chapel. Dunred keeps hangings ready without promising a crowning feast: the council has given no assent. Meanwhile the Steward's midwinter visit brings a modest order and the expectation of a royal discount.
+The king asks the council to accept his son in Kings-hollow's chapel. Dùnred keeps hangings ready without promising a crowning feast: the council has given no assent. Meanwhile the Steward's midwinter visit brings a modest order and the expectation of a royal discount.
 
 ## Psyche
 
-Shrewd and pleasant to paying customers, Dunred counts prestige among his expenses. He wants the household's custom badly enough to accept thin margins, but resents being treated as a storehouse the crown already owns.
+Shrewd and pleasant to paying customers, Dùnred counts prestige among his expenses. He wants the household's custom badly enough to accept thin margins, but resents being treated as a storehouse the crown already owns.
 
 ## Social
 
-The household under [[being-aldrithwlfl|Aldrith Wolfli]] is his largest buyer. Dunmere merchants supply him on credit; the village's bailiff expects deliveries whether the palace settles its account or not.
+The household under [[being-aldrithwlfl|Aldrith Wolfli]] is his largest buyer. Dùnmir merchants supply him on credit; the village's bailiff expects deliveries whether the palace settles its account or not.
 
 ## Plot Hooks
 
 The unconfirmed order
-: A household servant asks Dunred for hangings bearing the child's badge. Dunred wants the Steward's authority established before he lays out cloth that declares the council's answer for it.
+: A household servant asks Dùnred for hangings bearing the child's badge. Dùnred wants the Steward's authority established before he lays out cloth that declares the council's answer for it.
 
 Plate against grain
-: A baron offers grain in settlement for silver plate. Dunred asks for a buyer at Ashford, but the manor's tenants say that grain includes their seed. The exchange needs witnesses willing to hear both claims.
+: A baron offers grain in settlement for silver plate. Dùnred asks for a buyer at Ashford, but the manor's tenants say that grain includes their seed. The exchange needs witnesses willing to hear both claims.

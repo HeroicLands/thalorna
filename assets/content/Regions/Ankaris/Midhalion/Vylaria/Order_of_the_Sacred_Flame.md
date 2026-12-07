@@ -72,7 +72,7 @@ A knight who breaks his oath is Forsworn. His own small lamp, lit for him on the
 
 The chapter house stands over the main gate of the holy city, a tall block of gray stone with stables in the gate-passage below and the order's lamp in a window over the arch, where it is the first light a traveler on the road sees of Nartun. The Master lives there, with the council of elder knights and about a hundred knights and their novices.
 
-The chapels stand at the kingdom's borders and at the crossings of its forest roads, each kept by an elder knight called the Keeper of the Lamp with a dozen knights or fewer. The best known stands on the kingdom's bank of the border stream below the Hilen march-town of [[place-ashenmere|Ashenmere]], directly opposite a forge-shrine of the Sacred Forge, and the stretch of water between the chapel lamp and the forge-fire is called the Two Lights.
+The chapels stand at the kingdom's borders and at the crossings of its forest roads, each kept by an elder knight called the Keeper of the Lamp with a dozen knights or fewer. The best known stands on the kingdom's bank of the border stream below the Hilen march-town of [[place-ashenmere|Ashenmir]], directly opposite a forge-shrine of the Sacred Forge, and the stretch of water between the chapel lamp and the forge-fire is called the Two Lights.
 
 ## Who Commands
 
@@ -106,7 +106,7 @@ The Order holds the holy city's walls for a crown and a priesthood that are movi
 [[place-nartum|Nartun]]
 : the holy city whose walls the order holds
 
-[[place-ashenmere|Ashenmere]]
+[[place-ashenmere|Ashenmir]]
 : the march-town across the stream from the order's border chapel
 
 [[lore-nartumrefuse|Nartun Refuses the Empire]]
@@ -114,4 +114,4 @@ The Order holds the holy city's walls for a crown and a priesthood that are movi
 
 # The Truth of the Order {#truth .secret}
 
-The order takes people out of the empire. Knights of the Ashenmere chapel ford the border stream by night and carry worshippers of the Black Flame out of the villages of the Hilen march to be judged in the holy city, and the chapels on the kingdom's other borders do the same where they can. The Master acts on the Holy Mother's warrant. The king has never been shown it, and the order's captains in the king's host are under orders not to speak of the crossings in his hearing.
+The order takes people out of the empire. Knights of the Ashenmir chapel ford the border stream by night and carry worshippers of the Black Flame out of the villages of the Hilen march to be judged in the holy city, and the chapels on the kingdom's other borders do the same where they can. The Master acts on the Holy Mother's warrant. The king has never been shown it, and the order's captains in the king's host are under orders not to speak of the crossings in his hearing.

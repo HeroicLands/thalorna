@@ -3,7 +3,7 @@ shortcode: sennog
 name: {full: Sennog, en: [The War-Leader of the Lonagar]}
 type: being
 subType: npc
-description: "War-Leader of the Lonagar of the Nordmoor, the tribe's oldest war-chief, named at midwinter 719 after Stormveld's ships burned his clan's boats on its strand."
+description: "War-Leader of the Lonagar of the Nordmuur, the tribe's oldest war-chief, named at midwinter 719 after Stormveld's ships burned his clan's boats on its strand."
 tags: []
 data:
   icon: icon-person
@@ -88,5 +88,5 @@ None. The shamans named him.
 2. **The crew at Stormveil.** The crew of the taken coaster are held at Stormveil for ransom, and Sennog wants word carried to them that the Lonagar have not forgotten them.
 
 :::secret {title="The cliff road"}
-For twenty years Sennog's clan has passed thralls who run from the Stormplain along the cliffs to its inlet and onto the Ondarethan coasters, a few each year, and the coasters' masters land them in the south. The master of the taken coaster carried two of them. The High Jarl does not know why his pact's ships found the strand at Sennog's inlet worth burning, and Sennog fears that someone aboard the coaster told him.
+For twenty years Sennog's clan has passed thralls who run from the Stormplein along the cliffs to its inlet and onto the Ondarethan coasters, a few each year, and the coasters' masters land them in the south. The master of the taken coaster carried two of them. The High Jarl does not know why his pact's ships found the strand at Sennog's inlet worth burning, and Sennog fears that someone aboard the coaster told him.
 :::

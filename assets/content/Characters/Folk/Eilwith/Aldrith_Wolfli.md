@@ -3,7 +3,7 @@ shortcode: aldrithwlfl
 name: {full: Aldrith Wolfli, en: [The Steward]}
 type: being
 subType: npc
-description: "The Steward of Aldorath's royal household, who keeps the king's house at Dunmere and Kingshollow and its purse, and who answers at the hall door at Kingshollow when the king keeps midwinter elsewhere."
+description: "The Steward of Aldorath's royal household, who keeps the king's house at Dùnmir and Kings-hollow and its purse, and who answers at the hall door at Kings-hollow when the king keeps midwinter elsewhere."
 tags: []
 data:
   icon: icon-person
@@ -40,11 +40,11 @@ Aldrith Wolfli is a 51-year-old woman who stands 5'4" tall and is of medium buil
 
 # Dossier {#dossier}
 
-**Age 51. Steward of the royal household. Wants the household's accounts to come out even this year, and the king back at Kingshollow for midwinter.**
+**Age 51. Steward of the royal household. Wants the household's accounts to come out even this year, and the king back at Kings-hollow for midwinter.**
 
-Aldrith Wolfli is the Steward of the [[affiliation-kngdmldrth|Kingdom of Aldorath]]'s royal household. She keeps the king's house at [[place-dunmere|Dunmere]] and his old hall at [[place-kingsholow|Kingshollow]], its servants, its stores and its purse, and the crown's revenue passes through her exchequer at Dunmere before the king spends it. She is of a gentry family of the Aldorvale and has kept the king's house since he was a prince of twenty.
+Aldrith Wolfli is the Steward of the [[affiliation-kngdmldrth|Kingdom of Aldorath]]'s royal household. She keeps the king's house at [[place-dunmere|Dùnmir]] and his old hall at [[place-kingsholow|Kings-hollow]], its servants, its stores and its purse, and the crown's revenue passes through her exchequer at Dùnmir before the king spends it. She is of a gentry family of the Aldorveil and has kept the king's house since he was a prince of twenty.
 
-For three midwinters the king has kept the feast at Dunmere, and Aldrith has gone down to Kingshollow in his place. She stood at the shut hall door when the tenants sang [[lore-kingswassail|the Wassail]], gave them the tree the forester had marked, and heard the verse they do not sing to the king. She has told him what it says, and she has told him that the barons at Dunmere hear of it within the week.
+For three midwinters the king has kept the feast at Dùnmir, and Aldrith has gone down to Kings-hollow in his place. She stood at the shut hall door when the tenants sang [[lore-kingswassail|the Wassail]], gave them the tree the forester had marked, and heard the verse they do not sing to the king. She has told him what it says, and she has told him that the barons at Dùnmir hear of it within the week.
 
 ## Psyche
 
@@ -54,11 +54,11 @@ Aldrith is brisk, exact and kind to servants. She counts everything and says wha
 
 ### Motivation
 
-She wants the household paid for and the king well served. She also thinks the king is making a mistake at Kingshollow and has said so once.
+She wants the household paid for and the king well served. She also thinks the king is making a mistake at Kings-hollow and has said so once.
 
 ### Strengths
 
-She knows what everything in the king's house costs, and who in Dunmere is owed and who owes. The king trusts her completely.
+She knows what everything in the king's house costs, and who in Dùnmir is owed and who owes. The king trusts her completely.
 
 ### Weaknesses
 
@@ -68,7 +68,7 @@ She has no standing among the barons, who treat her as a servant, and the househ
 
 ### Companions
 
-The household's clerks and the bailiff at Kingshollow, and [[being-dunrikbrndw|Dunrik Brandwik]], the Forester, who marks the midwinter tree.
+The household's clerks and the bailiff at Kings-hollow, and [[being-dunrikbrndw|Dùnrik Brandwik]], the Forester, who marks the midwinter tree.
 
 ### Patrons
 
@@ -85,4 +85,4 @@ None of her own. The Elder of the Council's household treats her with a courtesy
 ## Plot Hooks
 
 1. **The short purveyance.** The manors that owe provisions to the household have sent short for two seasons. Aldrith wants to know whether the reeves are cheating the household or the barons have told them to.
-2. **The hall at Kingshollow.** The old hall's roof needs lead it has not had in a decade, and Aldrith wants a reliable party to escort the lead and the money for it from Dunmere.
+2. **The hall at Kings-hollow.** The old hall's roof needs lead it has not had in a decade, and Aldrith wants a reliable party to escort the lead and the money for it from Dùnmir.

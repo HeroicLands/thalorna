@@ -69,7 +69,7 @@ The doorkeepers and messengers of the chamber.
 
 ### Patrons
 
-[[being-harwingrymr|Harwin Greimore]], who appointed her to her third term.
+[[being-harwingrymr|Harwin Greimor]], who appointed her to her third term.
 
 ### Enemies
 
@@ -82,5 +82,5 @@ None she would name.
 
 ## Plot Hooks
 
-1. **A changed decree.** A copy of the Senate's decree on the frontier levy has reached Kaermouth with a sum in it the chamber never voted, and Osrith wants to know whose hand changed it.
+1. **A changed decree.** A copy of the Senate's decree on the frontier levy has reached Kaermauth with a sum in it the chamber never voted, and Osrith wants to know whose hand changed it.
 2. **The old rolls.** Osrith wants the Senate rolls of the rising's generation, which are missing from the record, found and returned.

@@ -17,13 +17,13 @@ data:
 
 ## Overview {#overview}
 
-[[being-elfithwgdn|Elfith Wigden]] wants [[place-koldmere|Koldmere]]’s missing boat and two cutters found. She blames [[place-brynwold|Brinwold]], whose [[being-brnwldtnnt|tenants]] really have impounded other boats. [[being-stillwader|Stillwader]], the Sha of [[place-reedgill|Reedgill]], keeps the shores looking at each other while its nest raids their beds. The party’s evidence can stop a reprisal without settling who owns the water.
+[[being-elfithwgdn|Elfith Wigden]] wants [[place-koldmere|Koldmir]]’s missing boat and two cutters found. She blames [[place-brynwold|Brinwold]], whose [[being-brnwldtnnt|tenants]] really have impounded other boats. [[being-stillwader|Stillwader]], the Sha of [[place-reedgill|Riidgill]], keeps the shores looking at each other while its nest raids their beds. The party’s evidence can stop a reprisal without settling who owns the water.
 
 ## What Is Really Happening {#what-is-really-happening}
 
-The autumn boat and its two cutters fall to Reedgill. Both cutters are dead; their remains and belongings lie in an outer den beside the boat. The nest cuts about half the nets on both shores. The rest of the damage and the winter impoundments are human. Stillwader understands enough shore speech to steer suspicion, but the nest is not a diplomatic party and offers no lasting peace. Its need is fish, boats and access to the reed-beds.
+The autumn boat and its two cutters fall to Riidgill. Both cutters are dead; their remains and belongings lie in an outer den beside the boat. The nest cuts about half the nets on both shores. The rest of the damage and the winter impoundments are human. Stillwader understands enough shore speech to steer suspicion, but the nest is not a diplomatic party and offers no lasting peace. Its need is fish, boats and access to the reed-beds.
 
-The Grukar are not cast. The nest is the danger on the beds, never a side to bargain with. Its raiders are [[being-grukaruk|Grukar-Uk]] and the warriors holding the bank are [[being-grkrhshk|Grukar-Hushk]], and their numbers are on those bestiary notes. Stillwader is a [[being-grkrsh|Grukar-Sha]] that keeps its distance, retreats from any boat that comes near and never speaks with the party. The spawner stays deep in the nest; this adventure does not require reaching or fighting it. [[being-alfmundkrtn|Alfmund Kaerton]] is the Stoniford breeder and senator to whom the village’s petition can go, while his northern levy competes for his attention. Use [[being-brnwldtnnt|Lake-Shore Tenant of Brinwold]] for the Brinwold tenants who drive Koldmere’s boats off their shingle and answer the party on their own beach.
+The Grukar are not cast. The nest is the danger on the beds, never a side to bargain with. Its raiders are [[being-grukaruk|Grukar-Uk]] and the warriors holding the bank are [[being-grkrhshk|Grukar-Hushk]], and their numbers are on those bestiary notes. Stillwader is a [[being-grkrsh|Grukar-Sha]] that keeps its distance, retreats from any boat that comes near and never speaks with the party. The spawner stays deep in the nest; this adventure does not require reaching or fighting it. [[being-alfmundkrtn|Alfmund Kaerton]] is the Stoniford breeder and senator to whom the village’s petition can go, while his northern levy competes for his attention. Use [[being-brnwldtnnt|Lake-Shore Tenant of Brinwold]] for the Brinwold tenants who drive Koldmir’s boats off their shingle and answer the party on their own beach.
 
 ## Hooks {#hooks}
 
@@ -39,7 +39,7 @@ The Grukar are not cast. The nest is the danger on the beds, never a side to bar
 
 ### The loss that is actually proved
 
-At [[place-koldmere|Koldmere]], Elfith lays out the autumn loss separately from the two boats seized this winter. The winter seizure has witnesses. The autumn disappearance has an empty berth and no returned cutter. She initially tells both as one accusation.
+At [[place-koldmere|Koldmir]], Elfith lays out the autumn loss separately from the two boats seized this winter. The winter seizure has witnesses. The autumn disappearance has an empty berth and no returned cutter. She initially tells both as one accusation.
 
 **Choices and clues.** Ask her to separate dates and witnesses; inspect the cut strands; or carry the accusation as given. No distinctive knife proves the culprit. The useful evidence is where a boat or its equipment goes. Elfith can identify her village’s net floats and the repair on the lost boat’s bow.
 
@@ -47,9 +47,9 @@ At [[place-koldmere|Koldmere]], Elfith lays out the autumn loss separately from 
 
 ### Across the disputed beds
 
-Brinwold’s answer reaches Koldmere by the boats that cross the beds: the manors admit impounding the winter boats and will not return them without their reed. Brinwold’s damaged nets hang on its own beach, and they have the same clean cuts. A boat that comes in under Koldmere’s banner is driven off the shingle; a party that lands to compare losses can lay the two kinds of net together.
+Brinwold’s answer reaches Koldmir by the boats that cross the beds: the manors admit impounding the winter boats and will not return them without their reed. Brinwold’s damaged nets hang on its own beach, and they have the same clean cuts. A boat that comes in under Koldmir’s banner is driven off the shingle; a party that lands to compare losses can lay the two kinds of net together.
 
-**Choices and clues.** Secure Koldmere’s witnesses and Brinwold’s answer by boat, arrange a night watch, or try to steal back the impounded boats. Theft answers the winter loss and leaves the autumn one unsolved. From either beach the party can see Stillwader at dusk; from the water it can follow the stream to Reedgill without guessing a hidden path.
+**Choices and clues.** Secure Koldmir’s witnesses and Brinwold’s answer by boat, arrange a night watch, or try to steal back the impounded boats. Theft answers the winter loss and leaves the autumn one unsolved. From either beach the party can see Stillwader at dusk; from the water it can follow the stream to Riidgill without guessing a hidden path.
 
 **If bypassed.** Evidence from the nest still identifies both shores’ equipment. Brinwold’s manors will want to inspect it themselves, and nothing the party says makes them trust Elfith.
 
@@ -76,13 +76,13 @@ The stream runs between rooted banks. Cut nets from both shores line the outer d
 
 Elfith receives the boat and the account of the cutters. Brinwold’s answer by boat demands its netting back. Both must distinguish the nest’s work from their own seizures, and neither has to abandon its claim to the reed-beds to coordinate a watch.
 
-**Choices and rewards.** The party can carry an offer across the beds for a witnessed return of the winter boats against the disputed reed, carry a joint petition to Alfmund, or leave the shores with proof and no agreement. A common watch is a practical bargain about boats and signals. It is not a grant of the lake to Ondareth, Aldorath or Reedgill.
+**Choices and rewards.** The party can carry an offer across the beds for a witnessed return of the winter boats against the disputed reed, carry a joint petition to Alfmund, or leave the shores with proof and no agreement. A common watch is a practical bargain about boats and signals. It is not a grant of the lake to Ondareth, Aldorath or Riidgill.
 
 **If bypassed.** Each shore hears a different account of the raid. Stillwader, if alive, has room to make the next loss another accusation.
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
-The shores seize more boats and keep fewer cutters on the open beds. Reedgill takes the gaps. The senators promise attention while the levy takes the men who might otherwise patrol the grazing.
+The shores seize more boats and keep fewer cutters on the open beds. Riidgill takes the gaps. The senators promise attention while the levy takes the men who might otherwise patrol the grazing.
 
 ## Aftermath {#aftermath}
 
@@ -90,5 +90,5 @@ A joint watch makes the bays harder to raid, even while ownership remains disput
 
 ## See Also {#see-also}
 
-- [[place-reedgill|Reedgill]] · [[being-stillwader|Stillwader]]
-- [[place-koldmere|Koldmere]] · [[place-brynwold|Brinwold]] · [[lore-grukaraelwyth|The Grukar of Eilwìth]]
+- [[place-reedgill|Riidgill]] · [[being-stillwader|Stillwader]]
+- [[place-koldmere|Koldmir]] · [[place-brynwold|Brinwold]] · [[lore-grukaraelwyth|The Grukar of Eilwìth]]

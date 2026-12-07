@@ -3,7 +3,7 @@ shortcode: kenrikbrandley
 name: {full: Kenrik Brandli}
 type: being
 subType: npc
-description: A patrolman of Sunderwiind who knows its yard, cistern and gorge trail.
+description: A patrolman of Sùndòrwiind who knows its yard, cistern and gorge trail.
 tags: []
 data:
   icon: icon-person
@@ -40,7 +40,7 @@ Kenrik Brandli is a 27-year-old man of 5'9" and medium build, with sallow, fair 
 
 **Patrolman.**
 
-Kenrik Brandli serves the garrison of [[place-sunderwynd|Sunderwiind]], on the Ironfells approach from [[place-caerwynd|Kaerwiind]]. He knows its rooms, yard, waterworks and the trail that supplies it.
+Kenrik Brandli serves the garrison of [[place-sunderwynd|Sùndòrwiind]], on the Aiòrnfells approach from [[place-caerwynd|Kaerwiind]]. He knows its rooms, yard, waterworks and the trail that supplies it.
 
 ## Background
 
@@ -77,5 +77,5 @@ Captain Hardwik commands him. Kaerwiind sends relief and supplies to the post.
 3. The garrison needs its men brought down before the pass closes.
 
 :::secret {title="The adventure’s truth"}
-Kenrik survives three nights in the open yard after the Hangman takes his captain. He honestly mistakes the living captives’ voices for mimicry and has refused to answer the captain. He knows the creature stays overhead, but not why it dips captives. When the captain answers a new question, Kenrik wants to climb to him at once. Keep his error sincere. See [[scenario-hangingdead|The Hanging Dead of the Ironfells]]{.show}.
+Kenrik survives three nights in the open yard after the Hangman takes his captain. He honestly mistakes the living captives’ voices for mimicry and has refused to answer the captain. He knows the creature stays overhead, but not why it dips captives. When the captain answers a new question, Kenrik wants to climb to him at once. Keep his error sincere. See [[scenario-hangingdead|The Hanging Dead of the Aiòrnfells]]{.show}.
 :::

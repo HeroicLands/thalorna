@@ -1,6 +1,6 @@
 ---
 shortcode: aldorvale
-name: {full: The Aldorvale}
+name: {full: The Aldorveil}
 type: place
 subType: region
 description: "The fertile heart of Aldorath and the breadbasket of Eilwìth—the grain country that feeds the island and makes the kingdom the largest power on it."
@@ -19,7 +19,7 @@ data:
   packFolder: eilwith
 ---
 
-The **Aldorvale** is the broad, lush, well-watered heart of [[affiliation-kngdmldrth|Aldorath]], and the
+The **Aldorveil** is the broad, lush, well-watered heart of [[affiliation-kngdmldrth|Aldorath]], and the
 reason the kingdom is the largest on [[place-eilwith|Eilwìth]]. Ninety-five thousand people live in it—half of
 Aldorath's total—on some of the best arable ground in the Aureldian west.
 
@@ -41,7 +41,7 @@ This is manorial country in its purest form. Demesne and tenantry, labor service
 the lord's oven, courts baron sitting four times a year—the whole apparatus, densely settled and
 long-established, and four in five of the people bound to it.
 
-[[place-dunmere|Dunmere]] sits at the vale's head, on the shore of [[place-eilissa|Lake Eilìssa]] where the river leaves the lake, and [[place-ashford|Ashford]] at its crossing;
+[[place-dunmere|Dùnmir]] sits at the vale's head, on the shore of [[place-eilissa|Lake Eilìssa]] where the river leaves the lake, and [[place-ashford|Ashford]] at its crossing;
 between them run the roads that carry everything the kingdom sells.
 
 ## Current Situation {#present}
@@ -50,4 +50,4 @@ The vale's barons are the council's core, and the council is divided. [[being-go
 
 ## See Also {#see-also}
 
-- [[affiliation-kngdmldrth|Kingdom of Aldorath]] · [[place-dunmere|Dunmere]] · [[place-ashford|Ashford]]
+- [[affiliation-kngdmldrth|Kingdom of Aldorath]] · [[place-dunmere|Dùnmir]] · [[place-ashford|Ashford]]

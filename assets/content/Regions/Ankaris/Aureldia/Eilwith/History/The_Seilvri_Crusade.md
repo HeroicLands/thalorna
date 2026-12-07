@@ -3,7 +3,7 @@ shortcode: saelvricrusade
 name: {full: The Seilvri Crusade, en: [The Hunting of the Seilvri, The War in the West]}
 type: lore
 subType: history
-description: "Since about 694 AF the Order of the Just Blade has waged the Synod of Dúnavarre's war on the Seilvri, a forest people of the western woods: it took their valleys, killed several thousand of them in the Hushwood about 703, and now cuts its road into Teilvari, the last forest they hold."
+description: "Since about 694 AF the Order of the Just Blade has waged the Synod of Dúnavarre's war on the Seilvri, a forest people of the western woods: it took their valleys, killed several thousand of them in the Hùshwùd about 703, and now cuts its road into Teilvari, the last forest they hold."
 tags: [history]
 data:
   culture: aelwythanclt
@@ -21,7 +21,7 @@ data:
         - place-teilvari
         - place-dunavarre
       summary: >-
-        The Synod of Dúnavarre declares the Seilvri, a forest people of the western woods, a danger to the island and sends the Order of the Just Blade against them. Over nine years the Order drives them out of their valleys, and at the turn of the year about 703 it kills several thousand of them, with their children, in the Hushwood, the wood of their dead, in three days. The survivors withdraw into Teilvari on the edge of Seirasto, and the Order follows them, cutting a road deeper into the forest every summer. The Synod's stated reason is raiding. The Order holds that it carries the light of Árdavon to a people outside every law and oath.
+        The Synod of Dúnavarre declares the Seilvri, a forest people of the western woods, a danger to the island and sends the Order of the Just Blade against them. Over nine years the Order drives them out of their valleys, and at the turn of the year about 703 it kills several thousand of them, with their children, in the Hùshwùd, the wood of their dead, in three days. The survivors withdraw into Teilvari on the edge of Seirasto, and the Order follows them, cutting a road deeper into the forest every summer. The Synod's stated reason is raiding. The Order holds that it carries the light of Árdavon to a people outside every law and oath.
       standing: attested
       names:
         - {name: the Seilvri Crusade, by: affiliation-justbladeordr}
@@ -64,14 +64,14 @@ data:
           withholds: nothing it is asked
       unresolved:
         - what the Seilvri keep that the Synod wants gone with them
-        - whether a Seilvri child was carried out of the Hushwood alive
+        - whether a Seilvri child was carried out of the Hùshwùd alive
 ---
 
 The [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]]'s own records call the [[affiliation-saelvri|Seilvri]] its nemesis. The war on them is the [[affiliation-justbladeordr|Order of the Just Blade]]'s longest campaign and its present one, and the [[affiliation-dunavarsynod|Dúnavarre Synod]] describes it briefly, as a necessary campaign against raiders. The Synod's account does not say why a people who raided could not be answered with a garrison.
 
 ## Nine Years
 
-The Seilvri held the valleys and woods of Dúnavarre's west, with their own speech, their own rites and their own dead. The Synod declared them a danger to the island in about 694 AF, and the Order of the Just Blade took the field. The Knight-Captains drove them out valley by valley, burning steadings and taking the passes, and the Seilvri withdrew toward the oldest of their woods. By the turn of the year about 703 several thousand of them, with their children, were gathered in it, and the Order went in. The killing took three days. The ground is [[place-hushwood|the Hushwood]].
+The Seilvri held the valleys and woods of Dúnavarre's west, with their own speech, their own rites and their own dead. The Synod declared them a danger to the island in about 694 AF, and the Order of the Just Blade took the field. The Knight-Captains drove them out valley by valley, burning steadings and taking the passes, and the Seilvri withdrew toward the oldest of their woods. By the turn of the year about 703 several thousand of them, with their children, were gathered in it, and the Order went in. The killing took three days. The ground is [[place-hushwood|the Hùshwùd]].
 
 ## The War in the West
 
@@ -85,7 +85,7 @@ The war has two names in Dúnavarre, and the same people use both.
 
 The Order is the realm's pride. Its knights keep the roads, sit as judges beside the priests of Árdavon, defend the weak by oath and are held to it, and it is the chivalry the island's other courts measure their own against. Its knights call the war the crusade. Its chaplain, [[being-edrintalvvl|Edrin Talvavel]], preaches it at every Sanctification of Swords as the light of Árdavon carried to a people outside every oath and law, and the knights who ride west each summer believe it.
 
-The Seilvri call it the Hunting. In Wreimouth, on the western estates and among the forest-edge tenants who trade with the Seilvri and are hanged for it, many who honor the Order call the war in the west a murder. The Order hears them, and does not answer.
+The Seilvri call it the Hunting. In Reimauth, on the western estates and among the forest-edge tenants who trade with the Seilvri and are hanged for it, many who honor the Order call the war in the west a murder. The Order hears them, and does not answer.
 
 ## What the Knights Heard
 
@@ -97,7 +97,7 @@ The stated reason was raiding, and the Order's knights, who were sent to answer 
 
 ## What It Left {#what-it-left}
 
-- **The Hushwood.** A blood-field in the western woods, forbidden by the Synod, whose dead the Seilvri cannot reach to settle.
+- **The Hùshwùd.** A blood-field in the western woods, forbidden by the Synod, whose dead the Seilvri cannot reach to settle.
 - **The road.** The Order's road into Teilvari, with its camps and the burned clearings beside it.
 - **The taken valleys.** The Seilvri valleys, granted by the Synod to estates whose stewards hold the settled Seilvri as unfree tenants.
 - **A nemesis in the records.** Dúnavarre's registers name the Seilvri an enemy and say no more.
@@ -111,7 +111,7 @@ The stated reason was raiding, and the Order's knights, who were sent to answer 
 [[place-teilvari|Teilvari]]
 : the forest the war is fought in
 
-[[place-hushwood|The Hushwood]]
+[[place-hushwood|The Hùshwùd]]
 : the wood where several thousand of them died
 
 [[affiliation-justbladeordr|The Order of the Just Blade]]

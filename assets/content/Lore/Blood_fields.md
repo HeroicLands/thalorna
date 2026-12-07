@@ -180,9 +180,9 @@ In Aureldia the dead are judged. The Threshold Keepers of Sélmoros perform the 
 
 **[[place-elavendre|Élavendre]] has none.** Its thin places are [[lore-aralwen|Araelwen]], natural and kept by the Wardens. Its wars were fought by not being where the army was, and [[lore-elvtribute|the war of the tribute]] and [[lore-sorvandaclose|the Sórvanda Closing]] cost lives without a slaughter. The [[lore-aelendnppl|Áelendan dead]] are commended onward by their shamans, and the Death-Speakers go to [[lore-ossendaspr|Óssenda]] to ask whether they have gone.
 
-**A rite must be the dead's own.** Sélmoros places in his keeping the dead who were his. The legion that died in [[place-horngorge|the Horn Gorge]] kept the Twelve, so a settlement could reach it, though no one has paid for one. The [[affiliation-saelvri|Seilvri]] do not keep the Twelve, and the rite they keep for their dead is theirs alone, so only a Seilvri rite can settle [[place-hushwood|the Hushwood]], and the Synod's posts keep the Seilvri out of it. It is the newest field in Aureldia and the only one in living memory.
+**A rite must be the dead's own.** Sélmoros places in his keeping the dead who were his. The legion that died in [[place-horngorge|the Horn Gorge]] kept the Twelve, so a settlement could reach it, though no one has paid for one. The [[affiliation-saelvri|Seilvri]] do not keep the Twelve, and the rite they keep for their dead is theirs alone, so only a Seilvri rite can settle [[place-hushwood|the Hùshwùd]], and the Synod's posts keep the Seilvri out of it. It is the newest field in Aureldia and the only one in living memory.
 
-Aureldia has eight fields: six in Provénzia, the Horn Gorge in [[place-asturath|Asturath]] and the Hushwood on Eilwìth. [[affiliation-twinbldrdr|The Twinblade Order]] keeps stations at a few battlefields as guards at a threshold, and keeps none of them. [[place-threesisters|The Three Sisters]], where the [Great War of Eilwìth]{.name data-type="lore/history"} ended, left no field, and nothing marks the ground.
+Aureldia has eight fields: six in Provénzia, the Horn Gorge in [[place-asturath|Asturath]] and the Hùshwùd on Eilwìth. [[affiliation-twinbldrdr|The Twinblade Order]] keeps stations at a few battlefields as guards at a threshold, and keeps none of them. [[place-threesisters|The Three Sisters]], where the [Great War of Eilwìth]{.name data-type="lore/history"} ended, left no field, and nothing marks the ground.
 
 ## Helionis: the Herald's Crossing
 
@@ -225,7 +225,7 @@ In order of their making. A dash marks a field whose battle no record dates.
 | [[place-dvulgvangur\|Dvulgvangur]]           | The Nordlands (Targud)     | [[lore-burningeast\|The Burning of the East]]                | 613 AF  | dread                | thin                            |
 | [[place-henhulpedin\|Henhutpedin]]           | Tellumel                   | the Breaking                                                 | ~620 AF | recurrence           | moderate                        |
 | [[place-relvanvesul\|Relvanvesut]]           | Tellumel                   | the Breaking                                                 | ~620 AF | recurrence           | moderate                        |
-| [[place-hushwood\|The Hushwood]]             | Eilwìth (the Seilvri dead) | [[lore-saelvricrusade\|The Seilvri Crusade]]                 | ~703 AF | silence              | thin                            |
+| [[place-hushwood\|The Hùshwùd]]              | Eilwìth (the Seilvri dead) | [[lore-saelvricrusade\|The Seilvri Crusade]]                 | ~703 AF | silence              | thin                            |
 | [[place-bldfldkyvarel\|Kivarel]]             | Provénzia                  | —                                                            | —       | quickening           | moderate                        |
 | [[place-bldfldcalvenza\|Kalvenza]]           | Provénzia                  | —                                                            | —       | silence              | slight                          |
 

@@ -3,7 +3,7 @@ shortcode: nerisekvlrn
 name: {full: Nerise Kavalren, en: [The Master of Kosthemoi]}
 type: being
 subType: npc
-description: "Master of Kosthemoi of the Dúnavarre Synod, who governs the Synod's students at Ravenmoor and its chapterhouse, and finds the island's children of talent for the Arcane Order."
+description: "Master of Kosthemoi of the Dúnavarre Synod, who governs the Synod's students at Reivònmuur and its chapterhouse, and finds the island's children of talent for the Arcane Order."
 tags: []
 data:
   icon: icon-person
@@ -43,9 +43,9 @@ Nerise Kavalren is a 39-year-old woman of 5'5" and medium build, with fair, frec
 
 **Age 39. Master of Kosthemoi of the Dúnavarre Synod. Wants every child of talent on the island under the Synod's instruction.**
 
-Nerise Kavalren governs the Kosthemoi of the [[affiliation-dunavarsynod|Dúnavarre Synod]], the students admitted to its instruction, who are taught in the chapterhouse of [[affiliation-panepistmm|the Academy]] beside the hall at [[place-ravenmoor|Ravenmoor]]. She sets their lessons, keeps their discipline and decides which of them go on to the Galethoi.
+Nerise Kavalren governs the Kosthemoi of the [[affiliation-dunavarsynod|Dúnavarre Synod]], the students admitted to its instruction, who are taught in the chapterhouse of [[affiliation-panepistmm|the Academy]] beside the hall at [[place-ravenmoor|Reivònmuur]]. She sets their lessons, keeps their discipline and decides which of them go on to the Galethoi.
 
-Her other work is finding them. The five chapterhouses on the island send her word of every child with a talent for the art, and she decides which families are offered a place at Ravenmoor. She corresponds with the master of every chapterhouse, [[being-leofwldchlwl|Leofwald Chilwell]] at [[place-veldareth|Veldareth]] among them.
+Her other work is finding them. The five chapterhouses on the island send her word of every child with a talent for the art, and she decides which families are offered a place at Reivònmuur. She corresponds with the master of every chapterhouse, [[being-leofwldchlwl|Leofwald Chilwell]] at [[place-veldareth|Veldareth]] among them.
 
 ## Psyche
 
@@ -87,5 +87,5 @@ None yet.
 
 ## Plot Hooks
 
-1. **A refused place.** A family in Wreimouth has refused Nerise's offer for its daughter, and she wants someone to persuade them before the Sekeros hears of it.
+1. **A refused place.** A family in Reimauth has refused Nerise's offer for its daughter, and she wants someone to persuade them before the Sekeros hears of it.
 2. **A Seilvri child.** The master at Veldareth has written that a child at the forest edge shows the talent, and that the child is Seilvri.

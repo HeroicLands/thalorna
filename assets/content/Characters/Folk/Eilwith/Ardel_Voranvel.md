@@ -3,7 +3,7 @@ shortcode: ardelvornvl
 name: {full: Ardel Voranvel, en: [The Justiciar]}
 type: being
 subType: npc
-description: "Justiciar of Dúnavarre and a temple judge of Árdavon, who keeps the realm's courts at Ravenmoor under a law the Synod writes, and hears the cases of tenants hanged for trading with the Seilvri."
+description: "Justiciar of Dúnavarre and a temple judge of Árdavon, who keeps the realm's courts at Reivònmuur under a law the Synod writes, and hears the cases of tenants hanged for trading with the Seilvri."
 tags: []
 data:
   icon: icon-person
@@ -40,7 +40,7 @@ Ardel Voranvel is a 55-year-old man of 5'11" and medium build, with light, lined
 
 **Age 55. Justiciar of Dúnavarre and a temple judge of Árdavon. Wants the law applied evenly, the Synod's law included.**
 
-Ardel Voranvel is the Justiciar of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]], chief of its courts, and a Sentan, a temple judge, of the [[affiliation-ardavon|Faith of Árdavon]]. He sits in the temple court of Árdavon at [[place-ravenmoor|Ravenmoor]], which is the realm's high court, and the stewards' courts on the estates answer to him. The law he applies is written by the Synod and may be revised by it at will, and he applies it as written.
+Ardel Voranvel is the Justiciar of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]], chief of its courts, and a Sentan, a temple judge, of the [[affiliation-ardavon|Faith of Árdavon]]. He sits in the temple court of Árdavon at [[place-ravenmoor|Reivònmuur]], which is the realm's high court, and the stewards' courts on the estates answer to him. The law he applies is written by the Synod and may be revised by it at will, and he applies it as written.
 
 This year his court has heard the appeals of tenants of the western estates hanged, or sentenced to hang, for carrying food to the [[affiliation-saelvri|Seilvri]]. The law is plain and he has upheld every sentence. He has also written to the session asking whether the law means what it says.
 

@@ -3,7 +3,7 @@ shortcode: godstanhrdl
 name: {full: Godstan Hardli, en: [Vandraks Godstan, The Vandraks]}
 type: being
 subType: npc
-description: "The Vandraks of the Republic of Ondareth's frontier legion at Kaermouth, a career soldier who wants another legion and the money to feed it after the tribes of the Peshtar forest burned two of his watch-burgs."
+description: "The Vandraks of the Republic of Ondareth's frontier legion at Kaermauth, a career soldier who wants another legion and the money to feed it after the tribes of the Peshtar forest burned two of his watch-burgs."
 tags: []
 data:
   icon: icon-person
@@ -44,12 +44,12 @@ Godstan Hardli is a 49-year-old man of 6'1" and heavy build, with light, weather
 
 **Age 49. Vandraks of the frontier legion. Wants the burned watch-burgs answered and his legion paid.**
 
-Godstan Hardli commands the [[affiliation-repblcndrth|Republic of Ondareth]]'s frontier legion at [[place-kaermouth|Kaermouth]], and in Kaermouth his word is the law. He has served on the frontier for thirty years and has commanded for six, and he knows the burned strip north of the river and the forest edge beyond it as well as any man in the republic.
+Godstan Hardli commands the [[affiliation-repblcndrth|Republic of Ondareth]]'s frontier legion at [[place-kaermouth|Kaermauth]], and in Kaermauth his word is the law. He has served on the frontier for thirty years and has commanded for six, and he knows the burned strip north of the river and the forest edge beyond it as well as any man in the republic.
 
 In the autumn the tribes of the forest burned two watch-burgs north of the river and killed their crews. Godstan has answered with patrols into the trees and has asked the Senate for another legion for the spring. The Senate has voted him the levy and not the pay. This spring the year's field command belongs to the _tavos_ [[being-alfmundkrtn|Alfmund Kaerton]], who wants the frontier quiet by midsummer, and Godstan thinks him a horse-dealer playing at war.
 
 :::secret {title="The patrol"}
-The watch-burgs were burned three days after a patrol of Godstan's crossed into the forest and drove off the cattle of a clan camped at the edge, which held trading terms with the factors of Kaermouth. Godstan ordered the patrol. He has reported the burnings to the Senate as an unprovoked attack.
+The watch-burgs were burned three days after a patrol of Godstan's crossed into the forest and drove off the cattle of a clan camped at the edge, which held trading terms with the factors of Kaermauth. Godstan ordered the patrol. He has reported the burnings to the Senate as an unprovoked attack.
 :::
 
 ## Psyche
@@ -82,7 +82,7 @@ The captains of the legion and the provosts of the camp.
 
 ### Enemies
 
-[[being-alfmundkrtn|Alfmund Kaerton]], who commands over him this year; [[being-wilrikbrnwl|Wilrik Brownwell]], who speaks against the levy; and [[being-leofmndstrmd|Leofmund Stormden]], who will not pay it.
+[[being-alfmundkrtn|Alfmund Kaerton]], who commands over him this year; [[being-wilrikbrnwl|Wilrik Braunwell]], who speaks against the levy; and [[being-leofmndstrmd|Leofmund Stormden]], who will not pay it.
 
 ### Affiliations
 

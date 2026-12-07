@@ -41,7 +41,7 @@ Leofwald Chilwell is a 53-year-old man of 5'8" and light build, with fair skin, 
 
 Leofwald Chilwell is the master of the chapterhouse of [[affiliation-panepistmm|the Academy]] at [[place-veldareth|Veldareth]], one of the five on the island, and by the city's charter the Speaker of its Table, the council of its burgesses ([[affiliation-freeveldareth|Free City of Veldareth]]). He presides over the Table and over every meeting of the envoys of Dúnavarre and Ondareth held in the chapterhouse hall.
 
-He is an Eilwìthan scholar of law and treaty, born in [[place-ashford|Ashford]], and he has been Speaker for eleven years. As every chapterhouse master does, he answers to the hierarchy of [[affiliation-ordoarcanis|the Order]], and on Eilwìth that is the Synod at Ravenmoor. Ondareth's envoys have begun to ask whose Speaker that makes him, and he answers that the chapterhouse's scholarship and the Arcane Order's hierarchy are different things.
+He is an Eilwìthan scholar of law and treaty, born in [[place-ashford|Ashford]], and he has been Speaker for eleven years. As every chapterhouse master does, he answers to the hierarchy of [[affiliation-ordoarcanis|the Order]], and on Eilwìth that is the Synod at Reivònmuur. Ondareth's envoys have begun to ask whose Speaker that makes him, and he answers that the chapterhouse's scholarship and the Arcane Order's hierarchy are different things.
 
 ## Psyche
 
@@ -69,7 +69,7 @@ The scholars and students of the chapterhouse, and the burgesses of the Table.
 
 ### Patrons
 
-The Epistémion, and through it the Arcane Order's hierarchy at Ravenmoor.
+The Epistémion, and through it the Arcane Order's hierarchy at Reivònmuur.
 
 ### Enemies
 
@@ -83,4 +83,4 @@ None he would name. Ondareth's envoys want him off the Table.
 ## Plot Hooks
 
 1. **A Seilvri envoy.** A Seilvri envoy has asked the Table to hear the people's case, and Leofwald wants her kept safe in Veldareth until the Table decides whether it will.
-2. **The letters.** Ondareth wants copies of Leofwald's letters to Ravenmoor, and Leofwald wants to know who in his household has been offered money for them.
+2. **The letters.** Ondareth wants copies of Leofwald's letters to Reivònmuur, and Leofwald wants to know who in his household has been offered money for them.

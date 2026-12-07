@@ -1,6 +1,6 @@
 ---
 shortcode: mildrikhshwl
-name: {full: Mildrik Hushwell, en: [Vornos Mildrik, The Vornos]}
+name: {full: Mildrik Hùshwell, en: [Vornos Mildrik, The Vornos]}
 type: being
 subType: npc
 description: "The vornos of the Republic of Ondareth for the year, who declares the law and hears the suits that matter in the Senate house at Thornburi, and whose rulings are known to have a price."
@@ -33,15 +33,15 @@ data:
 
 # Appearance {#appearance}
 
-Mildrik Hushwell is a 55-year-old man of 5'6" and light build, with pale, clear skin, graying brown hair combed flat and hazel eyes behind a reading-glass he wears on a cord. His mantle is the best-cut in the chamber.
+Mildrik Hùshwell is a 55-year-old man of 5'6" and light build, with pale, clear skin, graying brown hair combed flat and hazel eyes behind a reading-glass he wears on a cord. His mantle is the best-cut in the chamber.
 
 # Dossier {#dossier}
 
 **Age 55. Vornos of the Republic of Ondareth. Wants his year to pay for the seat he bought.**
 
-Mildrik Hushwell declares the law of the [[affiliation-repblcndrth|Republic of Ondareth]] for the year. He hears the suits the lesser courts will not, between senators, between shipping houses and between the republic and its citizens, in a side hall of the Senate house at [[place-thornbury|Thornburi]]. He is a careful jurist and knows the republic's law better than anyone in the chamber.
+Mildrik Hùshwell declares the law of the [[affiliation-repblcndrth|Republic of Ondareth]] for the year. He hears the suits the lesser courts will not, between senators, between shipping houses and between the republic and its citizens, in a side hall of the Senate house at [[place-thornbury|Thornburi]]. He is a careful jurist and knows the republic's law better than anyone in the chamber.
 
-He also sells his rulings, as every vornos before him has, and the city knows the price of a ruling for a senator and of one for a citizen. He bought his seat with [[being-harwingrymr|Harwin Greimore]]'s money, and he rules for Harwin's house when Harwin asks.
+He also sells his rulings, as every vornos before him has, and the city knows the price of a ruling for a senator and of one for a citizen. He bought his seat with [[being-harwingrymr|Harwin Greimor]]'s money, and he rules for Harwin's house when Harwin asks.
 
 ## Psyche
 
@@ -59,7 +59,7 @@ He knows the law, and he knows how to make a bought ruling read like a sound one
 
 ### Weaknesses
 
-He owes Harwin Greimore, and a vornos who rules for his creditor can be shown to have done it.
+He owes Harwin Greimor, and a vornos who rules for his creditor can be shown to have done it.
 
 ## Social
 
@@ -69,11 +69,11 @@ His clerks, and the advocates of the Senate house who know his prices.
 
 ### Patrons
 
-[[being-harwingrymr|Harwin Greimore]], the First Senator.
+[[being-harwingrymr|Harwin Greimor]], the First Senator.
 
 ### Enemies
 
-[[being-wilrikbrnwl|Wilrik Brownwell]], the lusos, who brings the citizens' suits he dismisses.
+[[being-wilrikbrnwl|Wilrik Braunwell]], the lusos, who brings the citizens' suits he dismisses.
 
 ### Affiliations
 
@@ -83,4 +83,4 @@ His clerks, and the advocates of the Senate house who know his prices.
 ## Plot Hooks
 
 1. **A suit for the coaster.** The shipping house that lost its coaster to Stormveld has brought a suit against the house that insured it, and Mildrik wants to know which of them can pay more before he hears it.
-2. **The lusos's witness.** Wilrik Brownwell has a witness who saw Mildrik's clerk take money for a ruling, and Mildrik wants the witness to leave Thornburi.
+2. **The lusos's witness.** Wilrik Braunwell has a witness who saw Mildrik's clerk take money for a ruling, and Mildrik wants the witness to leave Thornburi.

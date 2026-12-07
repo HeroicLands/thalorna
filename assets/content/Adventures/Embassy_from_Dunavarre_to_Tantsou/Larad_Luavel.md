@@ -3,7 +3,7 @@ shortcode: laradhluavel
 name: {full: Larad Lúavel}
 type: being
 subType: npc
-description: "Steward of Dúnavarre’s embassy to Tantsou, who keeps its chest and accounts and pays its way from Ravenmoor to the eastern court."
+description: "Steward of Dúnavarre’s embassy to Tantsou, who keeps its chest and accounts and pays its way from Reivònmuur to the eastern court."
 tags: [embassy-to-tantsou]
 data:
   icon: icon-person
@@ -63,7 +63,7 @@ He wants the embassy paid for to its last stage, and his daughter to see the eas
 
 ### Strengths
 
-He knows the coin of every country between [[place-ravenmoor|Ravenmoor]] and [[place-zhowen|Zhowen]] and what each is worth against the others this season, and no moneychanger shorts him on an exchange.
+He knows the coin of every country between [[place-ravenmoor|Reivònmuur]] and [[place-zhowen|Zhowen]] and what each is worth against the others this season, and no moneychanger shorts him on an exchange.
 
 ### Weaknesses
 
@@ -94,7 +94,7 @@ None he names.
 2. **The exchange.** At the Provénzian frontier the embassy's coin has to be changed, and the moneychanger offers a rate Larad calls robbery. He asks the party to find a better one by morning.
 
 :::secret {title="What the Game Master knows"}
-Larad is a gambler, deep in debt to [[affiliation-umbralcourt|the Umbral Court]], and he steals from the mission's funds to cover the debt. The Court threatens to expose the debt and the theft, and to harm Ilara, if he does not do as it asks. He brought her on the embassy because he dares not leave her in Ravenmoor. Whether the Court wants the mission steered or wrecked, he has not been told.
+Larad is a gambler, deep in debt to [[affiliation-umbralcourt|the Umbral Court]], and he steals from the mission's funds to cover the debt. The Court threatens to expose the debt and the theft, and to harm Ilara, if he does not do as it asks. He brought her on the embassy because he dares not leave her in Reivònmuur. Whether the Court wants the mission steered or wrecked, he has not been told.
 
 **Hook: the man at the dice house.** In Péravel a man who says he speaks for Larad's creditors finds him at a dice house and gives him a day to do what he is told.
 :::

@@ -3,7 +3,7 @@ shortcode: velisndorrvl
 name: {full: Velisande Orravel, en: [The Prime]}
 type: being
 subType: npc
-description: "The Prime Marendos of the Dúnavarre Synod, head of state of the Kingdom of Dúnavarre, who presides in the closed session at Ravenmoor while it divides over the cost of the war on the Seilvri."
+description: "The Prime Marendos of the Dúnavarre Synod, head of state of the Kingdom of Dúnavarre, who presides in the closed session at Reivònmuur while it divides over the cost of the war on the Seilvri."
 tags: []
 data:
   icon: icon-person
@@ -47,7 +47,7 @@ Velisande Orravel is a 57-year-old woman of 5'6" and light build, with fair, smo
 
 **Age 57. Prime Marendos of the Dúnavarre Synod. Wants the session to decide the war, and to know why it began.**
 
-Velisande Orravel presides over the closed session of the [[affiliation-dunavarsynod|Dúnavarre Synod]] at [[place-ravenmoor|Ravenmoor]], where the Elder Marendos govern the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]]. The Elder Marendos chose her from among themselves, and the Prime speaks last in every debate. No writ of the Synod carries her name, and every officer in Ravenmoor knows whose decision it is.
+Velisande Orravel presides over the closed session of the [[affiliation-dunavarsynod|Dúnavarre Synod]] at [[place-ravenmoor|Reivònmuur]], where the Elder Marendos govern the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]]. The Elder Marendos chose her from among themselves, and the Prime speaks last in every debate. No writ of the Synod carries her name, and every officer in Reivònmuur knows whose decision it is.
 
 She came to the session as a marendos of [[affiliation-ordoarcanis|the Order]] who kept the realm's harbors well, and she was raised to the Prime's chair for a quality the session values above any other: she does not lose her temper. She has held it through the embassy to Tantsou, which she carried against half the session, and through the Order's demand for a final campaign into [[place-teilvari|Teilvari]], which the session has not yet decided.
 

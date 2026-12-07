@@ -24,7 +24,7 @@ kingdom's principal market for what that country produces.
 
 Wool above all—Aldorath's estates run enormous flocks, and the clip is gathered, graded and sold at
 Ashford before it goes to the coast—and with it cattle, hides, tallow and horn. The autumn drove fair
-is the largest gathering of people in the realm outside [[place-dunmere|Dunmere]]'s court terms, and the
+is the largest gathering of people in the realm outside [[place-dunmere|Dùnmir]]'s court terms, and the
 one occasion on which a serf may lawfully be a considerable distance from his manor.
 
 ## The Ford and the Bridge
@@ -42,8 +42,8 @@ outsiders looking for a foothold.
 
 ## The Present {#present}
 
-The council of barons sits at Dunmere at midsummer, and the barons who come to it pass through Ashford with their retinues and their debts. The town's merchant families lend to both sides of the council's quarrel over the king's son, because a baron who owes them money is the nearest thing to a voice they have. The bridge tolls are in dispute again, and the drovers have taken to the ford in numbers ahead of the autumn fair.
+The council of barons sits at Dùnmir at midsummer, and the barons who come to it pass through Ashford with their retinues and their debts. The town's merchant families lend to both sides of the council's quarrel over the king's son, because a baron who owes them money is the nearest thing to a voice they have. The bridge tolls are in dispute again, and the drovers have taken to the ford in numbers ahead of the autumn fair.
 
 ## See Also {#see-also}
 
-- [[affiliation-kngdmldrth|Kingdom of Aldorath]] · [[place-dunmere|Dunmere]] · [[place-aldorvale|the Aldorvale]]
+- [[affiliation-kngdmldrth|Kingdom of Aldorath]] · [[place-dunmere|Dùnmir]] · [[place-aldorvale|the Aldorveil]]

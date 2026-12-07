@@ -27,7 +27,7 @@ The **Seilvri** are a forest people of [[place-dunavarre|Dúnavarre]]'s west, an
 
 ## The Clearings
 
-Perhaps two thousand Seilvri are left, in [[place-teilvari|Teilvari]], the deepest of their woods, high against Seirasto's edge. Before the war they held the wooded valleys between Dúnavarre's estates and Seirasto, each household in its own clearing a few miles from the next, and the oldest of their woods, [[place-hushwood|the Hushwood]], was the ground of their dead. The Order has taken the valleys, and the Hushwood is a [[lore-bloodfield|blood-field]] the Synod forbids them to enter. In Teilvari the households have moved their clearings higher and closer together than the forest can feed.
+Perhaps two thousand Seilvri are left, in [[place-teilvari|Teilvari]], the deepest of their woods, high against Seirasto's edge. Before the war they held the wooded valleys between Dúnavarre's estates and Seirasto, each household in its own clearing a few miles from the next, and the oldest of their woods, [[place-hushwood|the Hùshwùd]], was the ground of their dead. The Order has taken the valleys, and the Hùshwùd is a [[lore-bloodfield|blood-field]] the Synod forbids them to enter. In Teilvari the households have moved their clearings higher and closer together than the forest can feed.
 
 ## What the Wood Can Spare
 
@@ -71,7 +71,7 @@ The war made a second office. The fighters choose a **War-Leader** and follow fo
 
 The received dead live in the trees of their grove, and the wood of the dead is where the people's past is. The Seilvri visit their dead there, speak to them at the seasons and are known to them. The unreceived dead, who die without the rite, are lost: they wander, they do not know their people, and their people cannot reach them.
 
-This belief is a Seilvri's ordinary day. No one fells a living tree in a wood of the dead, and households near it take only deadfall. Every Seilvri knows which grove their grandparents are in and goes to them at the turns of the year. A dying person is carried, if there is any way to carry them, toward the wood of their dead, so that the rite can be kept without delay. And the war has broken it: the dead of the Hushwood, several thousand of them, went unreceived, and the dead of Teilvari lie in groves the households hope the Order's road never reaches. [[being-neilwa|Neilwa]] holds that the people's first duty is to the dead in the Hushwood; [[being-arvanir|Arvanir]] holds that the living come first. Both are speaking the culture's own law.
+This belief is a Seilvri's ordinary day. No one fells a living tree in a wood of the dead, and households near it take only deadfall. Every Seilvri knows which grove their grandparents are in and goes to them at the turns of the year. A dying person is carried, if there is any way to carry them, toward the wood of their dead, so that the rite can be kept without delay. And the war has broken it: the dead of the Hùshwùd, several thousand of them, went unreceived, and the dead of Teilvari lie in groves the households hope the Order's road never reaches. [[being-neilwa|Neilwa]] holds that the people's first duty is to the dead in the Hùshwùd; [[being-arvanir|Arvanir]] holds that the living come first. Both are speaking the culture's own law.
 
 ## Hospitality and the Gathering's Charge
 
@@ -85,7 +85,7 @@ A child learns the wood's paths before they can count, the names of the dead bef
 
 ## A Trust in the Wood
 
-The Seilvri hold that no one carries a blade into a wood of the dead, and when the Order drove them back valley by valley, several thousand of them went into the Hushwood, and the Order followed them in. Some households hold that the people's trust in the wood killed them as surely as the Order did, and that the Seilvri waited too long to fight because fighting broke their own law. The name-keepers do not answer them.
+The Seilvri hold that no one carries a blade into a wood of the dead, and when the Order drove them back valley by valley, several thousand of them went into the Hùshwùd, and the Order followed them in. Some households hold that the people's trust in the wood killed them as surely as the Order did, and that the Seilvri waited too long to fight because fighting broke their own law. The name-keepers do not answer them.
 
 They also turn away from their own. The few hundred Seilvri who came out of the woods and knelt at [[lore-ardavondty|Árdavon]]'s threshold, and live as unfree tenants on the estates, are spoken of in Teilvari as if they were among the unreceived dead. Their names are not said at the gathering, and messages they send into the wood are not always answered.
 
@@ -111,7 +111,7 @@ The Seilvri speak [[skill-peshtarilng|Peshtari]] in the softest of its ways, far
 [[place-teilvari|Teilvari]]
 : the woods they keep
 
-[[place-hushwood|The Hushwood]]
+[[place-hushwood|The Hùshwùd]]
 : the wood of their dead
 
 [[lore-saelvricrusade|The Seilvri Crusade]]

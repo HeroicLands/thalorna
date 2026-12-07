@@ -1,9 +1,9 @@
 ---
 shortcode: hangingdead
-name: {full: The Hanging Dead of the Ironfells}
+name: {full: The Hanging Dead of the Aiòrnfells}
 type: scenario
 subType: adventure
-description: A rockslide seals the gorge below an Ironfells watch-post, its garrison hangs in a dead pine above the trail and from the post's own beams, and the made thing that hung them moves through the post's stonework and never touches the ground.
+description: A rockslide seals the gorge below an Aiòrnfells watch-post, its garrison hangs in a dead pine above the trail and from the post's own beams, and the made thing that hung them moves through the post's stonework and never touches the ground.
 tags: [gm]
 data:
   parents: []
@@ -15,11 +15,11 @@ data:
   packFolder: adventures
 ---
 
-A rockslide shuts the gorge behind the party below [[place-sunderwynd|Sunderwiind]], a watch-post on the southern approach to a pass in [[place-ironfells|the Ironfells]]. The garrison hangs in a dead pine and from the post's own beams, and the one man left on the ground holds the door with a crossbow. The thing that took them is a [[lore-dreadspawncrtr|Dreadspawn]] that lives in the heights of the stonework and never sets foot on the ground, and at dusk the heights fill with the voices of the men it took. The garrison's daybook says the voices are its own. They are not: the hung are alive, and the captain has been calling his last man by name for three nights.
+A rockslide shuts the gorge behind the party below [[place-sunderwynd|Sùndòrwiind]], a watch-post on the southern approach to a pass in [[place-ironfells|the Aiòrnfells]]. The garrison hangs in a dead pine and from the post's own beams, and the one man left on the ground holds the door with a crossbow. The thing that took them is a [[lore-dreadspawncrtr|Dreadspawn]] that lives in the heights of the stonework and never sets foot on the ground, and at dusk the heights fill with the voices of the men it took. The garrison's daybook says the voices are its own. They are not: the hung are alive, and the captain has been calling his last man by name for three nights.
 
 ## Overview {#overview}
 
-Some weeks ago a made thing came down out of the high country and into Sunderwiind. The garrison called it the [[being-hangman|Hangman]]. It takes men from overhead, by reach or by rope, carries them up, and hangs them in high places: the dead pine above the gorge, the tower's beams, the vault of the cistern beneath the yard. It keeps to the heights, moves across walls, ceilings, beams and the hollow places in the masonry, and does not touch the ground. On open ground, with nothing above it to climb, it does not come.
+Some weeks ago a made thing came down out of the high country and into Sùndòrwiind. The garrison called it the [[being-hangman|Hangman]]. It takes men from overhead, by reach or by rope, carries them up, and hangs them in high places: the dead pine above the gorge, the tower's beams, the vault of the cistern beneath the yard. It keeps to the heights, moves across walls, ceilings, beams and the hollow places in the masonry, and does not touch the ground. On open ground, with nothing above it to climb, it does not come.
 
 The relief patrol from [[place-caerwynd|Kaerwiind]] passed the party on the gorge trail this morning, going up. The party reaches the post's crag in the afternoon. The garrison is gone except for [[being-kenrikbrandley|Kenrik Brandli]], a patrolman who has survived three nights by lying flat in the open yard after dark. He watched his captain taken, and since then he has heard his captain call him by name from the tower every night. He has not answered.
 
@@ -29,7 +29,7 @@ What the Hangman was made for, and by whom, stays unknown.
 
 ## What Is Really Happening {#what-is-really-happening}
 
-The full truth of the post—what the Hangman keeps, why the hung call, who is still alive and where, and where the pay vault's door is—is in [[place-sunderwynd#truth|the truth of Sunderwiind]]. In short: the Hangman has no voice. The voices in the heights are the taken, living, hung by ropes under the arms and watered in the cistern every dusk so that they last, and it lets them call because calling brings rescuers within reach. Captain [[being-aldmundhardwik|Aldmund Hardwik]] hangs in the tower's roof-room above his own table, and the voice Kenrik has refused for three nights is his.
+The full truth of the post—what the Hangman keeps, why the hung call, who is still alive and where, and where the pay vault's door is—is in [[place-sunderwynd#truth|the truth of Sùndòrwiind]]. In short: the Hangman has no voice. The voices in the heights are the taken, living, hung by ropes under the arms and watered in the cistern every dusk so that they last, and it lets them call because calling brings rescuers within reach. Captain [[being-aldmundhardwik|Aldmund Hardwik]] hangs in the tower's roof-room above his own table, and the voice Kenrik has refused for three nights is his.
 
 This section covers what that truth does at the table: where the party can find it, how it lands on each route, and what the party wants once it knows.
 
@@ -76,12 +76,12 @@ Once the reveal lands, rescue becomes a choice alongside escape. The rescue is i
 
 ## Hooks {#hooks}
 
-Pick the entry that suits the hero. Each puts the party on the gorge trail below Sunderwiind.
+Pick the entry that suits the hero. Each puts the party on the gorge trail below Sùndòrwiind.
 
 - **The thief.** Every smuggler who crosses the pass knows the post keeps the toll, and one of them has heard that a captain walled up the pay vault in a raid and died without telling anyone where. The thief goes up the gorge to look, behind the relief patrol.
 - **The mercenary or common soldier.** Kaerwiind sends the party up with dispatches and a mule of stores, a day behind the relief patrol, to be signaled back with the post's news.
 - **The leader.** The post's captain, Aldmund Hardwik, is the leader's kinsman or old comrade, and his signals have stopped. The leader goes to see why, and takes companions.
-- **The lone wanderer.** The wanderer is crossing the Ironfells by the eastern pass, alone, late in the season, when the slide comes down behind.
+- **The lone wanderer.** The wanderer is crossing the Aiòrnfells by the eastern pass, alone, late in the season, when the slide comes down behind.
 
 ## The Opening {#opening}
 
@@ -239,7 +239,7 @@ As the round goes on, the voices begin, one after another as each hung man is wa
 
 **Clues and rewards.** The newer stone in the far wall, by the mason's mark, is the pay vault's door. A companion taken in Scene Three hangs here, alive. Wilrik, if he is lowered alive, knows the relief patrol's names and which of them lives.
 
-**Consequences.** If the Hangman dies, the post is quiet. Its body is light for its size and smells of nothing. If it is driven off or escaped from, it stays in the heights of the post with whatever it still holds, and Sunderwiind cannot be held.
+**Consequences.** If the Hangman dies, the post is quiet. Its body is light for its size and smells of nothing. If it is driven off or escaped from, it stays in the heights of the post with whatever it still holds, and Sùndòrwiind cannot be held.
 
 **If bypassed, failed or cut short.** A party that comes down unprepared, without knowing the Hangman's rule, can still run for the tunnel, and its low ceiling and tight bends slow the thing behind them. A party that flees back up the stair has the open yard as refuge until the next night. The round is the other way in: while the Hangman works the pine at dusk, the cistern and the tower are both unwatched, and Kenrik, who has listened to three nights of it, says how long that lasts; without him, the order in which the voices wake gives it.
 
@@ -281,17 +281,17 @@ The snow closes the pass, the slide blocks the gorge and the hung weaken through
 
 ## Aftermath {#aftermath}
 
-- **If the Hangman is dead,** Kaerwiind regarrisons Sunderwiind, and the pass is open in the spring.
+- **If the Hangman is dead,** Kaerwiind regarrisons Sùndòrwiind, and the pass is open in the spring.
 - **If it lives,** the post is abandoned, and a dead pine above the gorge carries new men each season, and on still evenings the trail below hears them. Smugglers use the other pass.
 - **If the captain was brought down,** the first thing he asks for is Kenrik, and what he says to him nobody else hears. He names Kenrik in his report as the man who held the post.
 - **If the captain was left,** Kenrik goes back up the gorge with the first party Kaerwiind sends in the spring, whatever the orders.
 - **If living men were left in the cistern,** Kaerwiind hears it from the ones who came out, and asks the party why.
-- **If the band of metal is taken to a scholar,** the marks on it match nothing in any library on Eilwìth. The [[affiliation-dunavarsynod|Dúnavarre Synod]] at [[place-ravenmoor|Ravenmoor]] asks to see it.
+- **If the band of metal is taken to a scholar,** the marks on it match nothing in any library on Eilwìth. The [[affiliation-dunavarsynod|Dúnavarre Synod]] at [[place-ravenmoor|Reivònmuur]] asks to see it.
 - **If Kenrik lives,** he does not serve under a roof again.
 
 ## See Also {#see-also}
 
-- [[place-sunderwynd|Sunderwiind]]—the watch-post above the gorge
-- [[place-sunderwynd#truth|The truth of Sunderwiind]]—what the Hangman keeps, and who still lives
-- [[place-ironfells|The Ironfells]] · [[place-caerwynd|Kaerwiind]] · [[place-sunderfells|The Sunderfells]]
+- [[place-sunderwynd|Sùndòrwiind]]—the watch-post above the gorge
+- [[place-sunderwynd#truth|The truth of Sùndòrwiind]]—what the Hangman keeps, and who still lives
+- [[place-ironfells|The Aiòrnfells]] · [[place-caerwynd|Kaerwiind]] · [[place-sunderfells|The Sùndòrfells]]
 - [[lore-dreadspawncrtr|Dreadspawn]]—made things, of which the Hangman is one

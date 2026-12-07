@@ -399,7 +399,7 @@ Geldar Panivel the Younger feeds the embassy from [[place-dunavarre|Dúnavarre]]
 
 ## Background
 
-He is the son of a cook of the same name, he has cooked in great houses on both sides of [[place-eilwith|Eilwìth]], and his name for a feast made from a poor market went before him to [[place-ravenmoor|Ravenmoor]].
+He is the son of a cook of the same name, he has cooked in great houses on both sides of [[place-eilwith|Eilwìth]], and his name for a feast made from a poor market went before him to [[place-ravenmoor|Reivònmuur]].
 
 He runs the embassy's kitchen wagon and its two kitchen hands, buys in every market the embassy passes, and asks each town's cooks what they do that his do not.
 

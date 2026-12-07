@@ -1,6 +1,6 @@
 ---
 shortcode: hallowwood
-name: {full: Seirasto, en: [The Hallowwood]}
+name: {full: Seirasto, en: [The Hallowwùd]}
 type: place
 subType: region
 description: "The fae forest of southern Eilwìth, where the Senali reside—closed to outsiders, tolerating embassies from Dúnavarre and welcoming only those from Élavendre and the Áelendan."
@@ -26,7 +26,7 @@ data:
 
 ## Overview {#overview}
 
-**Seirasto**, "the hallowed place", which the Eilwìthans call the Hallowwood, covers the middle of [[place-eilwith|Eilwìth]]'s south coast, between the land of
+**Seirasto**, "the hallowed place", which the Eilwìthans call the Hallowwùd, covers the middle of [[place-eilwith|Eilwìth]]'s south coast, between the land of
 [[place-ondareth|Ondareth]] to the west and the lowlands of [[place-dunavarre|Dúnavarre]] to the
 east, with the Thornwold's hills to the north: old, deep, unbroken forest, part of the third of the island that no realm has ever plowed.
 
@@ -62,7 +62,7 @@ often than anywhere else on Eilwìth. The Senali live among them as neighbors.
   the farms beyond them, and they do not come under Seirasto's trees or deal with those who
   live there.
 - **The north-east.** [[place-crownroad|The Crown Road]] runs south from
-  [[place-dunmere|Dunmere]], at the lake's south-eastern tip, through the Thornwold's oak woods, held by [[lore-grukaraelwyth|Grukar]], past
+  [[place-dunmere|Dùnmir]], at the lake's south-eastern tip, through the Thornwold's oak woods, held by [[lore-grukaraelwyth|Grukar]], past
   the lit house of [[place-wenlornestage|Wenlorne Stage]], to Seirasto's edge. Travelers who
   reach the edge by it are turned, politely and without conversation, and sent back the way they came.
 - **The east.** The forest of [[place-teilvari|Teilvari]] comes up to the trees, with Dúnavarre's lowlands beyond it. This is the edge the
@@ -124,15 +124,15 @@ is not the word.
 
 At the eastern edge an envoy of the Synod has waited since midsummer to be fetched in, with a question
 the Synod has asked before about the Convoy of Six, and Kelkasivo Tellakinto has not sent for her.
-On the northern edge the wardens watch the raiders' country and the Crown Road from Dunmere,
-where the lamps of Wenlorne are lit every dusk and the king's foresters at Dunmere have
+On the northern edge the wardens watch the raiders' country and the Crown Road from Dùnmir,
+where the lamps of Wenlorne are lit every dusk and the king's foresters at Dùnmir have
 stopped sending patrols. [[being-selkitteilvnt|Selkitte Ilevanto]], who keeps the northern watch,
 turns back the carters who come down the road to see the lit house and reach the trees instead.
 
 The wood is at war, as it always is. The Senali are in perpetual war with
 [[lore-grukaraelwyth|the Grukar of Eilwìth]], as the Khazari are, and the nests in the forest and
 mountain country of the island send their bands against every edge of the wood. The wardens hunt them
-at the edges and beyond them, along the Dunmere road above all, where the forest is the Grukar's.
+at the edges and beyond them, along the Dùnmir road above all, where the forest is the Grukar's.
 No band has reached the heart of the wood, and the wardens do not let a summer pass without carrying
 the war to the nearest nest.
 
@@ -143,7 +143,7 @@ the war to the nearest nest.
   the island.
 - **The Grukar.** The Senali's war with the [[lore-grukaraelwyth|Grukar]] never stops, and a party
   near the edges is likely to meet a Grukar band, or the wardens hunting one. The oak woods along the
-  Dunmere road are held by Grukar, and a party that reaches the trees by that road has fought its way
+  Dùnmir road are held by Grukar, and a party that reaches the trees by that road has fought its way
   there.
 - **The edges.** The country beyond the northern edge is raided and raiding. The danger of
   Seirasto is mostly the danger of reaching it.

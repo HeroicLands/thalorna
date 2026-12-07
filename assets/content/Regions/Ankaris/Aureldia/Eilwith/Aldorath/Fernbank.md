@@ -3,7 +3,7 @@ shortcode: fernbank
 name: {full: Fernbank}
 type: place
 subType: site
-description: "Caves in a fern-grown bank beside the old Crown Road in the Thornwold's oak woods south of Dunmere, whose Grukar nest holds the woods on both sides of the road and is held off Seirasto by the Senali."
+description: "Caves in a fern-grown bank beside the old Crown Road in the Thornwold's oak woods south of Dùnmir, whose Grukar nest holds the woods on both sides of the road and is held off Seirasto by the Senali."
 tags: [lair, forest, road, frontier]
 data:
   demonym: null
@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-**Fernbank** is a high bank of earth and rock, grown over with fern, in the wet oak woods of [[place-thornwold|the Thornwold]] beside [[place-crownroad|the Crown Road]] that runs south from [[place-dunmere|Dunmere]], at the lake's south-eastern tip, toward [[place-hallowwood|Seirasto]]. A [[lore-grukaraelwyth|Grukar]] nest lives in caves under it, a few hours' walk south of the ford below the last foresters' lodge.
+**Fernbank** is a high bank of earth and rock, grown over with fern, in the wet oak woods of [[place-thornwold|the Thornwold]] beside [[place-crownroad|the Crown Road]] that runs south from [[place-dunmere|Dùnmir]], at the lake's south-eastern tip, toward [[place-hallowwood|Seirasto]]. A [[lore-grukaraelwyth|Grukar]] nest lives in caves under it, a few hours' walk south of the ford below the last foresters' lodge.
 
 ## Who Holds It {#who-holds-it}
 
@@ -27,7 +27,7 @@ The forest was the Joint Crown's, and the road ran through it to Seirasto. When 
 
 ## What Is There Now {#present}
 
-The king's foresters out of Dunmere send no patrols down the road, and the nest takes no patrols at the forest's edge. To the south the Senali kill every raider that crosses into Seirasto. So the nest raids north: up to the ford and the lodge, and into the stock of the last steadings, and it takes the carters who go down the road to see the lit house and step off the stone.
+The king's foresters out of Dùnmir send no patrols down the road, and the nest takes no patrols at the forest's edge. To the south the Senali kill every raider that crosses into Seirasto. So the nest raids north: up to the ford and the lodge, and into the stock of the last steadings, and it takes the carters who go down the road to see the lit house and step off the stone.
 
 ## Dangerous Neighbors {#dangerous-neighbors}
 
@@ -40,7 +40,7 @@ From the road, nothing but a fern-grown bank under oaks, and a smell on a still 
 ## Hooks {#hooks}
 
 - **The carters.** A steading below the ford has lost a son down the road, and does not know whether to blame the Grukar or the lit house.
-- **The roll.** The captain of the king's foresters at Dunmere would like to know how many of the nine lost patrols the Grukar took, and how many the road did.
+- **The roll.** The captain of the king's foresters at Dùnmir would like to know how many of the nine lost patrols the Grukar took, and how many the road did.
 
 ## See Also {#see-also}
 

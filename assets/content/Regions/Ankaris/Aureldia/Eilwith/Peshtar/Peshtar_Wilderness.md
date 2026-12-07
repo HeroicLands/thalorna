@@ -80,7 +80,7 @@ Peshtar warriors occasionally take service as mercenaries in the lowland kingdom
 
 ## Relations with Neighboring Regions
 
-To the **south** lies the [[affiliation-repblcndrth|Republic of Ondareth]], which has borne the brunt of Peshtar raiding for centuries and whose border is a long line of fortified farmsteads, watch-burgs, and burned-over no-man's-land. Relations are formally hostile, practically managed, and the Bradhar of the Highwood are at war with its legion now.
+To the **south** lies the [[affiliation-repblcndrth|Republic of Ondareth]], which has borne the brunt of Peshtar raiding for centuries and whose border is a long line of fortified farmsteads, watch-burgs, and burned-over no-man's-land. Relations are formally hostile, practically managed, and the Bradhar of the Haiwùd are at war with its legion now.
 
 To the **east** lies the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]]. The Peshtar and the Nordmen of Eilwìth share a martial temperament and a highland respect, and their dealings are more comprehensible to both than Peshtar dealings with the continental Aureldian polities. They are not more peaceful: the Kelgar and the Lonagar are both at war with the Jarldom now.
 
@@ -127,27 +127,27 @@ The lowland realms use the word _barbarian_ for all of them indiscriminately.
 ## The Three Tribes {#realms}
 
 [[affiliation-kelgar|The Kelgar]]
-: about twenty-two thousand mounted raiders and cattle people in [[place-stormwood|the Stormwood]], the eastern forest against Stormveld's plain.
+: about twenty-two thousand mounted raiders and cattle people in [[place-stormwood|the Stormwùd]], the eastern forest against Stormveld's plain.
 
 [[affiliation-bradhar|The Bradhar]]
-: about twenty-four thousand horse-breeders and hunters in [[place-highwood|the Highwood]], the pine highlands above Ondareth's frontier.
+: about twenty-four thousand horse-breeders and hunters in [[place-highwood|the Haiwùd]], the pine highlands above Ondareth's frontier.
 
 [[affiliation-lonagar|The Lonagar]]
-: about seventeen thousand forest people of the wooded folds of [[place-nordmoor|the Nordmoor]], herders and fishers of the cliff coast of the north and north-west.
+: about seventeen thousand forest people of the wooded folds of [[place-nordmoor|the Nordmuur]], herders and fishers of the cliff coast of the north and north-west.
 
 ## Places {#places}
 
 [[place-blackkilnpriory|Blackkiln Priory]]
-: the burned priory of a Black Flame cell in the Highwood's south-eastern pines, which the clans leave burning.
+: the burned priory of a Black Flame cell in the Haiwùd's south-eastern pines, which the clans leave burning.
 
 ## Current Situation {#present}
 
 All three tribes have a War-Leader, which the oldest shamans cannot remember happening before.
 
 - **The Kelgar and Stormveld.** Two jarls raided the Kelgar's eastern glens under a pact in 718, and in 719 the Kelgar burned four of the High Jarl's steadings in the Nordfells. Their War-Leader, [[being-bronnakh|Bronnakh]], means to strike Vuldstead next.
-- **The Bradhar and Ondareth.** The Bradhar burned two of the legion's watch-burgs north of [[place-kaermouth|Kaermouth]] in the autumn of 719, and the legion means to carry the war into the Highwood in the spring. Their War-Leader, [[being-taskain|Taskain]], needs the river clans that trade at Kaermouth, and they have not followed her.
+- **The Bradhar and Ondareth.** The Bradhar burned two of the legion's watch-burgs north of [[place-kaermouth|Kaermauth]] in the autumn of 719, and the legion means to carry the war into the Haiwùd in the spring. Their War-Leader, [[being-taskain|Taskain]], needs the river clans that trade at Kaermauth, and they have not followed her.
 - **The Lonagar and the northern water.** Stormveld's inlet pact has closed the coasters' water to the Lonagar's inlets and burned the boats of one of their clans. Their War-Leader, [[being-sennog|Sennog]], is short of ships and of salt.
-- **The Grukar.** The war nobody records goes on in every country of the three tribes. The nest at Mossglen takes the Bradhar hill clans' sheep while their fighters face the legion; Pinehollow and Hazelbrake fight each other and both tribes over the high pastures; Gullstone takes the Lonagar fowlers off the cliffs; and a young nest at [[place-kineglen|Kineglen]] holds the Kelgar glen the jarls emptied ([[lore-grukaraelwyth|the Grukar of Eilwìth]]).
+- **The Grukar.** The war nobody records goes on in every country of the three tribes. The nest at Mossglen takes the Bradhar hill clans' sheep while their fighters face the legion; Painhollow and Heizòlbreik fight each other and both tribes over the high pastures; Gùllston takes the Lonagar fowlers off the cliffs; and a young nest at [[place-kineglen|Kain-glen]] holds the Kelgar glen the jarls emptied ([[lore-grukaraelwyth|the Grukar of Eilwìth]]).
 - **The high pastures.** Kelgar clans driven west from the plain's edge graze the high pastures the Bradhar call theirs, and the two tribes have killed each other's herdsmen over them.
 
 ## See Also {#see-also}

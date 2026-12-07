@@ -43,9 +43,9 @@ Valdan Tanv-guráz (_VAHL-dahn tahnv-goo-RAHZ_) is a Khazár man of about three 
 
 **Speaker at the Gate of Vorgald. Wants the valleys fed, the hold fed, and the arrangement between them kept exact.**
 
-Valdan is an elder of the house of Tanv-guráz, the guarding of the gate, and sits for it at the council of [[affiliation-vrgldhld|Vorgald Hold]]. He is near the end of his third century, past the middle of a Khazár life. The council has sent him to the Gate as its Speaker, to hear what the [[lore-vardain|Vardain]] bring up from the Weighing Yard of [[place-vargate|Vargate]] and to give the hold's answer. The Vardain call him the lord of the hold. Inside the rock no one does, and he does not correct the valleys.
+Valdan is an elder of the house of Tanv-guráz, the guarding of the gate, and sits for it at the council of [[affiliation-vrgldhld|Vorgald Hold]]. He is near the end of his third century, past the middle of a Khazár life. The council has sent him to the Gate as its Speaker, to hear what the [[lore-vardain|Vardain]] bring up from the Weighing Yard of [[place-vargate|Vargeit]] and to give the hold's answer. The Vardain call him the lord of the hold. Inside the rock no one does, and he does not correct the valleys.
 
-At the autumn tally of 719 he asked the Reeve of the Valleys, [[being-davrimhssk|Davrim Hessek]], how many more mouths the granaries would carry through a snowbound winter, because people still come over [[place-sunderfells|the Sunderfells]] from the plain and the valleys still take them in. The Reeve gave him a number. Valdan has carried it to the council.
+At the autumn tally of 719 he asked the Reeve of the Valleys, [[being-davrimhssk|Davrim Hessek]], how many more mouths the granaries would carry through a snowbound winter, because people still come over [[place-sunderfells|the Sùndòrfells]] from the plain and the valleys still take them in. The Reeve gave him a number. Valdan has carried it to the council.
 
 ## Psyche
 

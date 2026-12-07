@@ -3,7 +3,7 @@ shortcode: lonagarclt
 name: {full: Lonagar, pesh: [lonagar]}
 type: lore
 subType: culture
-description: "The Lonagar of the Nordmoor: a forest people of the wooded folds above the northern inlets, who herd the moor, fish the sea, and strike every bargain in the fog before their dead."
+description: "The Lonagar of the Nordmuur: a forest people of the wooded folds above the northern inlets, who herd the moor, fish the sea, and strike every bargain in the fog before their dead."
 tags: []
 data:
   lang: pesh
@@ -23,7 +23,7 @@ data:
   english: {demonym: "Lonagar", reading: "LON-uh-gar", plural: "Lonagar"}
 ---
 
-The **Lonagar** are a forest people, the smallest of [[lore-peshtarclans|the Peshtar's three tribes]]. Their clans live in the wooded folds that run down through [[place-nordmoor|the Nordmoor]] to the sea, under oak, birch and alder that the wind cannot reach, and their life is the wood's: its timber builds their houses and their boats, its deer, nuts and honey carry them through the winter, and its paths lead their dead out into the fog. The moor above is pasture and the sea below a larder, but neither is home, and a Lonagar who must sleep on the open moor sleeps badly. Of the three tribes they deal most with strangers.
+The **Lonagar** are a forest people, the smallest of [[lore-peshtarclans|the Peshtar's three tribes]]. Their clans live in the wooded folds that run down through [[place-nordmoor|the Nordmuur]] to the sea, under oak, birch and alder that the wind cannot reach, and their life is the wood's: its timber builds their houses and their boats, its deer, nuts and honey carry them through the winter, and its paths lead their dead out into the fog. The moor above is pasture and the sea below a larder, but neither is home, and a Lonagar who must sleep on the open moor sleeps badly. Of the three tribes they deal most with strangers.
 
 ## The Folds
 
@@ -113,7 +113,7 @@ The Lonagar speak [[skill-peshtarilng|Peshtari]] with a slow, rounded sound, and
 [[lore-peshtarclans|The Peshtar Clans]]
 : the three tribes, their gods and their speech
 
-[[place-nordmoor|The Nordmoor]]
+[[place-nordmoor|The Nordmuur]]
 : the moor, the folds and the cliff coast
 
 [[lore-aelwythanclt|Eilwìthan]]

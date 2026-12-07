@@ -408,7 +408,7 @@ Kenstan Adwell is a 37-year-old man who stands 6'1" tall and is of moderate buil
 
 Kenstan Adwell herds sheep and goats on the hills above [[place-caerwynd|Kaerwiind]]. He carries cheese, a spare thong and very little conversation. He knows which paths a loaded mule can use and which only look passable from the fortress wall.
 
-Smugglers cross [[place-sunderfells|The Sunderfells]] while the garrison lacks men. Kenstan's grazing paths matter to both. He wants his flock left out of the quarrel, but soldiers ask him to guide patrols and traders offer payment for directions without explaining their loads.
+Smugglers cross [[place-sunderfells|The Sùndòrfells]] while the garrison lacks men. Kenstan's grazing paths matter to both. He wants his flock left out of the quarrel, but soldiers ask him to guide patrols and traders offer payment for directions without explaining their loads.
 
 ## Psyche
 

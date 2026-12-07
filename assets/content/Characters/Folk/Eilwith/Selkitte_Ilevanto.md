@@ -3,7 +3,7 @@ shortcode: selkitteilvnt
 name: {full: Selkitte Ilevanto}
 type: being
 subType: npc
-description: "A warden of Seirasto who keeps the northern watch, turns back whoever comes down the Crown Road from Dunmere at its southern end, and watches the lamps of Wenlorne lit every dusk."
+description: "A warden of Seirasto who keeps the northern watch, turns back whoever comes down the Crown Road from Dùnmir at its southern end, and watches the lamps of Wenlorne lit every dusk."
 tags: []
 data:
   icon: icon-person
@@ -51,7 +51,7 @@ Selkitte Ilevanto is a warden (_ortinno_) of the [[affiliation-nclvhllwwd|Enclav
 and she keeps the northern watch. Her ground is Seirasto's northern edge, from the raiders'
 country toward [[place-eilissa|Lake Eilìssa]] to the southern end of
 [[place-crownroad|the Crown Road]], which comes south from
-[[place-dunmere|Dunmere]] through the Thornwold. She sees a party coming long before it sees her, and turns it,
+[[place-dunmere|Dùnmir]] through the Thornwold. She sees a party coming long before it sees her, and turns it,
 politely and without conversation. She is of the hearth of Ilevanto, the hearth of the clear place,
 which lost [Porkila Ilevanto]{.name data-type="being/npc"} at [[place-haulonna|Haulonna]].
 
@@ -109,7 +109,7 @@ The Grukar of the forest along the road. She thinks the Issaltenno,
 1. **The lamps.** A party that has been inside Wenlorne Stage and come out reaches the trees at the
    road's end, and Selkitte, who has turned back everyone for centuries, comes out to ask what they
    saw.
-2. **The ninth patrol.** A forester of the last patrol the king's foresters at [[place-dunmere|Dunmere]] sent down the road
+2. **The ninth patrol.** A forester of the last patrol the king's foresters at [[place-dunmere|Dùnmir]] sent down the road
    has come out of the forest at Seirasto's edge, half-starved, and Selkitte wants him taken back
    north by humans before he wanders in.
 

@@ -28,7 +28,7 @@ grumble with precision: Koldbek's tolls are fixed, published, unaltered in eight
 about anyway.
 
 Its other trade is the valleys' cloth—coarse, dense, weatherproof stuff, fulled at Koldbek and worn
-by everyone in [[place-ironfells|the Ironfells]] including, it is said, those who do not need to worry about weather.
+by everyone in [[place-ironfells|the Aiòrnfells]] including, it is said, those who do not need to worry about weather.
 
 ## See Also {#see-also}
 

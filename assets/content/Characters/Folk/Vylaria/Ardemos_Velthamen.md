@@ -49,7 +49,7 @@ He is the loudest of the barons who blame the priors' cutting for [the Withering
 
 ## Background
 
-**The barons' house.** The Velthamen have held the upper valley for nine generations, and take their name from it. Their sons go into the host and the [[affiliation-sacredflame|Order of the Sacred Flame]]; his younger son, [Holvar Velthamen]{.name data-type="being/npc"}, is a Knight of the Flame at the chapel below [[place-ashenmere|Ashenmere]].
+**The barons' house.** The Velthamen have held the upper valley for nine generations, and take their name from it. Their sons go into the host and the [[affiliation-sacredflame|Order of the Sacred Flame]]; his younger son, [Holvar Velthamen]{.name data-type="being/npc"}, is a Knight of the Flame at the chapel below [[place-ashenmere|Ashenmir]].
 
 **The king's friend.** Ardemos and [[being-klvrsdrns|Kelvaras Daronis]] hunted together in the crown forest when the king was a boy, and the king still calls him to every hunt. Ardemos was among the barons who came up to the holy city in force the winter the Holy Mother refused the king's cousin.
 
@@ -100,7 +100,7 @@ He holds his land of a temple and cannot defy its prior for long. He speaks befo
 :::secret {title="The baron's rent"}
 Ardemos is two years behind with his rent to the temple of Sélmoros, and he has borrowed from its treasury besides, at the interest the temples call an offering, to keep his hall and his men through two bad winters of falling charcoal prices. The innkeeper of the Charcoal Wagon in the holy city knows, because Ardemos's steward drinks there. [[being-mlknssrvths|Melkanas Sarvothis]] holds the rent book and has offered to forgive the whole debt if Ardemos lets a contract crew into the upper valley, the last uncut valley on the estate. Ardemos has not answered. He cannot pay, and he cannot say yes without becoming the thing he has denounced in the king's hall.
 
-He does not know that his son Holvar rides across the border stream at night with the knights of the Ashenmere chapel, or what they bring back. He would be proud of the faith of it and furious at the danger, and he would tell the king.
+He does not know that his son Holvar rides across the border stream at night with the knights of the Ashenmir chapel, or what they bring back. He would be proud of the faith of it and furious at the danger, and he would tell the king.
 
 **Hook: the steward's tongue.** Ardemos's steward has been heard at the Charcoal Wagon telling a stranger exactly how far behind his master is. The baron wants to know who the stranger was and who sent him, before the debt is talked about in the temple quarter.
 :::

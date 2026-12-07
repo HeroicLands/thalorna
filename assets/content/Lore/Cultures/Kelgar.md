@@ -3,7 +3,7 @@ shortcode: kelgarclt
 name: {full: Kelgar, pesh: [kelgar]}
 type: lore
 subType: culture
-description: "The Kelgar of the Stormwood: mounted raiders of the Peshtar's eastern forest, who win their cattle from their enemies and measure a life by what it gave away."
+description: "The Kelgar of the Stormwùd: mounted raiders of the Peshtar's eastern forest, who win their cattle from their enemies and measure a life by what it gave away."
 tags: []
 data:
   lang: pesh
@@ -23,11 +23,11 @@ data:
   english: {demonym: "Kelgar", reading: "KEL-gar", plural: "Kelgar"}
 ---
 
-The **Kelgar** are the riders of [[place-stormwood|the Stormwood]], the easternmost of [[lore-peshtarclans|the Peshtar's three tribes]] and the fiercest. They are cattle people, but they win as many of their cattle as they breed. A Kelgar learns to ride before they learn to herd, to go two days without a fire, and to come out of the trees at night, take what they came for and be gone before the steadings are awake. The other two tribes share their speech, their gods and their stone circles; they do not share this way of living, and they keep their herds well away from it.
+The **Kelgar** are the riders of [[place-stormwood|the Stormwùd]], the easternmost of [[lore-peshtarclans|the Peshtar's three tribes]] and the fiercest. They are cattle people, but they win as many of their cattle as they breed. A Kelgar learns to ride before they learn to herd, to go two days without a fire, and to come out of the trees at night, take what they came for and be gone before the steadings are awake. The other two tribes share their speech, their gods and their stone circles; they do not share this way of living, and they keep their herds well away from it.
 
 ## Glens and Forest Edge
 
-About twenty-two thousand Kelgar live in some forty clans in the Stormwood, the oak and pine forest between [[place-stormplain|the Stormplain]] and the western [[place-nordfells|Nordfells]]. Each clan has a winter valley, a summer glen and a stretch of forest edge it rides out of. The open glens are where the herds summer and where the horses are kept: small, rough forest horses, sure on roots and stones, which a Kelgar can ride through trees a lowland horse refuses.
+About twenty-two thousand Kelgar live in some forty clans in the Stormwùd, the oak and pine forest between [[place-stormplain|the Stormplein]] and the western [[place-nordfells|Nordfells]]. Each clan has a winter valley, a summer glen and a stretch of forest edge it rides out of. The open glens are where the herds summer and where the horses are kept: small, rough forest horses, sure on roots and stones, which a Kelgar can ride through trees a lowland horse refuses.
 
 ## The Raid and the War
 
@@ -61,7 +61,7 @@ Endurance counts for more than strength among them, and silence for more than bo
 
 Each clan has its **cattle-mark**, burned into the hide of its beasts and into the back of the left hand of every Kelgar who holds cattle in its herd. The mark on the hand is how Kalmara knows whose herd a beast belongs to, and how the dead are known in her pasture.
 
-The tribe's stone ring stands in the largest of the Stormwood glens, and no blade goes inside it. The herds pass through it at the turn of each summer, on the drive up into the glens, and the shamans meet in it at the turns of the year and when there is war.
+The tribe's stone ring stands in the largest of the Stormwùd glens, and no blade goes inside it. The herds pass through it at the turn of each summer, on the drive up into the glens, and the shamans meet in it at the turns of the year and when there is war.
 
 **The drive up** is for Kalmara and the calves; it is the year's great feast, and marriages are made at it. **The going-out** in autumn, when the bands leave, is kept with silence: no rider is named aloud until they return. **The telling-over** at midwinter is when every band's autumn is told in full, and when a young rider's first winnings are counted out in front of the clan.
 
@@ -71,7 +71,7 @@ Rewards are given, never taken: a share of the giving-out, a horse from the War-
 
 ## Shaman and War-Chief
 
-A clan's **war-chief** leads its riders, chosen by their acclaim and kept while no better rider stands against him. Its **shaman** keeps the rites, the cattle-marks and the law of inheritance, and judges quarrels and cattle-prices. The war-chief decides when a band rides; the shaman decides what it owes when it comes back. When a war-chief and a shaman openly quarrel the clan splits, and the Stormwood has more glens named for old splits than for founders. Only the shamans, meeting at the ring, can make a raid into a war, by naming a War-Leader.
+A clan's **war-chief** leads its riders, chosen by their acclaim and kept while no better rider stands against him. Its **shaman** keeps the rites, the cattle-marks and the law of inheritance, and judges quarrels and cattle-prices. The war-chief decides when a band rides; the shaman decides what it owes when it comes back. When a war-chief and a shaman openly quarrel the clan splits, and the Stormwùd has more glens named for old splits than for founders. Only the shamans, meeting at the ring, can make a raid into a war, by naming a War-Leader.
 
 ## Kalmara's Pasture
 
@@ -119,7 +119,7 @@ The Kelgar speak their own way of [[skill-peshtarilng|Peshtari]], the tongue of 
 [[lore-peshtarclans|The Peshtar Clans]]
 : the three tribes, their gods and their speech
 
-[[place-stormwood|The Stormwood]]
+[[place-stormwood|The Stormwùd]]
 : the forest they ride out of
 
 [[lore-aelwythanclt|Eilwìthan]]

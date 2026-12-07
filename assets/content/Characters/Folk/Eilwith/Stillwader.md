@@ -3,13 +3,13 @@ shortcode: stillwader
 name: {full: Stillwader, en: [The Watcher in the Reeds]}
 type: being
 subType: npc
-description: "A Grukar-Sha of the Reedgill nest above Lake Eilìssa's northern shore, seen standing still in the shallows at dusk by the reed-cutters of Koldmere and Brinwold, who named it for the heron it stands like."
+description: "A Grukar-Sha of the Riidgill nest above Lake Eilìssa's northern shore, seen standing still in the shallows at dusk by the reed-cutters of Koldmir and Brinwold, who named it for the heron it stands like."
 tags: []
 data:
   icon: icon-orchead
   templatePriority: null
   archetypes: [infiltrator]
-  occupation: Sha of the Reedgill nest
+  occupation: Sha of the Riidgill nest
   lore: [grukarfolk]
   culture: grukarclt
   homes: [reedgill]
@@ -37,9 +37,9 @@ Stillwader is a [[being-grkrsh|Grukar-Sha]] about four years out of the egg, 5'2
 
 # Dossier {#dossier}
 
-**Sha of Reedgill. Watches the reed-beds of Lake Eilìssa's northern shore. Wants its nest fed and the reed-beds open to its raiders.**
+**Sha of Riidgill. Watches the reed-beds of Lake Eilìssa's northern shore. Wants its nest fed and the reed-beds open to its raiders.**
 
-Stillwader is a Sha of the [[lore-grukaraelwyth|Grukar]] nest at [[place-reedgill|Reedgill]], the wooded ravine above the reed-bays at the northern end of [[place-eilissa|Lake Eilìssa]]. The reed-cutters of [[place-koldmere|Koldmere]] and of [[place-brynwold|Brinwold]] have both seen it at dusk, standing in the shallows below the ravine, watching the beds, and they named it for the heron it stands like. When a boat comes near it steps back into the alders and is gone.
+Stillwader is a Sha of the [[lore-grukaraelwyth|Grukar]] nest at [[place-reedgill|Riidgill]], the wooded ravine above the reed-bays at the northern end of [[place-eilissa|Lake Eilìssa]]. The reed-cutters of [[place-koldmere|Koldmir]] and of [[place-brynwold|Brinwold]] have both seen it at dusk, standing in the shallows below the ravine, watching the beds, and they named it for the heron it stands like. When a boat comes near it steps back into the alders and is gone.
 
 It has watched the two shores for seasons. It has heard the cutters shout across the water at each other, and it understands more of what they shout than either shore suspects.
 
@@ -69,17 +69,17 @@ The raiders of its nest, whom it steers through the Hushk that lead them.
 
 ### Patrons
 
-The Reedgill spawner, which protects it from the Hushk.
+The Riidgill spawner, which protects it from the Hushk.
 
 ### Enemies
 
-The reed-cutters of both shores, and the reed-reeve of Koldmere, [[being-elfithwgdn|Elfith Wigden]], whose voice it knows best.
+The reed-cutters of both shores, and the reed-reeve of Koldmir, [[being-elfithwgdn|Elfith Wigden]], whose voice it knows best.
 
 ## Plot Hooks
 
-1. **The watcher.** The cutters of Koldmere want the thing in the shallows killed before the spring cutting, and pay in fish and reed.
+1. **The watcher.** The cutters of Koldmir want the thing in the shallows killed before the spring cutting, and pay in fish and reed.
 2. **The quarrel.** Elfith Wigden will listen to anyone who can tell her where her lost boat went.
 
 :::secret {title="The nets"}
-Stillwader keeps the reed-bed quarrel alive. On dark nights the nest's raiders cut the nets of both shores in the bays, and in the autumn they took Koldmere's boat and its two cutters, which Koldmere blames on Brinwold. Two villages watching each other do not watch the ravine. Stillwader has learned enough of the shore speech to know whose names to leave beside a cut net, and it has begun to fear that the spawner has noticed how much it knows.
+Stillwader keeps the reed-bed quarrel alive. On dark nights the nest's raiders cut the nets of both shores in the bays, and in the autumn they took Koldmir's boat and its two cutters, which Koldmir blames on Brinwold. Two villages watching each other do not watch the ravine. Stillwader has learned enough of the shore speech to know whose names to leave beside a cut net, and it has begun to fear that the spawner has noticed how much it knows.
 :::

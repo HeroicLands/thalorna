@@ -3,7 +3,7 @@ shortcode: vardain
 name: {full: The Vardain, en: [The Holdfolk]}
 type: lore
 subType: folk
-description: "The people of Vardanreach—the northern nation that kept the Khazari's friendship for millennia, conquered by Nordmen sixty years ago and now largely thralls, whose only free remnant lives in the mountain valleys."
+description: "The people of Vardanriich—the northern nation that kept the Khazari's friendship for millennia, conquered by Nordmen sixty years ago and now largely thralls, whose only free remnant lives in the mountain valleys."
 tags: []
 data: {packFolder: eilwith, english: {demonym: "Vardain", reading: "VAR-dane", plural: "Vardain"}}
 ---
@@ -13,7 +13,7 @@ they were and what they are.
 
 For most of the island's history they held the whole of the north—the great plain, the mountains
 above it and the valleys within them, something like **an eighth of Eilwìth's land area**—in a nation
-the Eilwìthans called [[place-vardanreach|Vardanreach]], and they were the one human people in the world with a standing,
+the Eilwìthans called [[place-vardanreach|Vardanriich]], and they were the one human people in the world with a standing,
 mutually valued relationship with the [[lore-flkkhazar|Khazari]] of [[place-vorgald|Vorgald]]. That
 lasted thousands of years, and the Khazari fixed its bounds at [[lore-endgreatwar|the Ending of the Great War]] and kept the north for the Vardain.
 
@@ -51,11 +51,11 @@ than they know.
 The valley Vardain are, in the plainest terms, **asylum seekers in the Khazari kingdom**, and they know
 it.
 
-Some are old residents whose families have farmed those terraces for millennia—the valleys were Vardanreach too. A great many are
+Some are old residents whose families have farmed those terraces for millennia—the valleys were Vardanriich too. A great many are
 not: when the plain fell, those who could get to the passes went up, and the Khazari **admitted them**.
 That decision was never explained, and it is the single largest thing the Deep Folk have ever done for
 humans—and it was not only generosity. The conquest had just destroyed the Khazari's food supply.
-A hold cannot import what it eats, Vorgald had fed off Vardanreach for thousands of years, and the
+A hold cannot import what it eats, Vorgald had fed off Vardanriich for thousands of years, and the
 people coming up the passes were the farmers who had been doing it. The valley population is markedly larger than it was sixty years ago, and people
 still come over the mountains, and are still taken in.
 
@@ -69,14 +69,14 @@ without spending a protection that is not theirs to spend.
 
 In lowland Eilwìthan speech "Vardain" now means the valley folk, because the rest are simply called
 thralls. The valley people are precise about this and correct it when they hear it. They are not a
-mountain tribe. They are what is left of a nation, and the thralls on [[place-stormplain|the Stormplain]] are their kin,
+mountain tribe. They are what is left of a nation, and the thralls on [[place-stormplain|the Stormplein]] are their kin,
 their cousins by name, and in a good many cases their actual cousins.
 
 Nothing in the valleys' relationship with Stormveld can be understood without that.
 
 ## The Khazari Arrangement
 
-The old arrangement was with **Vardanreach**, and the conquest destroyed most of it. What survives is
+The old arrangement was with **Vardanriich**, and the conquest destroyed most of it. What survives is
 the valley half:
 
 - **The Khazari protect them.** Not by garrison—the Deep Folk garrison nothing—but the valleys are
@@ -123,4 +123,4 @@ not know. The Khazari have not said. The [[lore-flksenali|Senali]] of [[place-ha
 ## See Also {#see-also}
 
 - [[lore-flkkhazar|Khazari]] · [[place-vorgald|Vorgald]] · [[place-vardainvalleys|the Vardain Valleys]]
-- [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] · [[place-stormplain|the Stormplain]]
+- [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] · [[place-stormplain|the Stormplein]]

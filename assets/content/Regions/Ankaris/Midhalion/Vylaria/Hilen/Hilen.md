@@ -67,7 +67,7 @@ Hilen is a country of estates and market-towns: great aristocratic domains, each
 [[place-messora|Messora]] (~4,000)
 : a harvest-market town of the southern estates.
 
-[[place-ashenmere|Ashenmere]] (~4,000)
+[[place-ashenmere|Ashenmir]] (~4,000)
 : a border town on the province's march.
 
 [[place-cervalia|Kervalara]] (~2,500)

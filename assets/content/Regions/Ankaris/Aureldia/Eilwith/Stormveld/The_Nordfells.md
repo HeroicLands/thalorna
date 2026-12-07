@@ -25,7 +25,7 @@ places and is not used.
 
 ## The Country
 
-Cold, wet, and higher than [[place-ironfells|the Ironfells]] to the south. Snow lies on the tops well
+Cold, wet, and higher than [[place-ironfells|the Aiòrnfells]] to the south. Snow lies on the tops well
 into what passes for summer on [[place-eilwith|Eilwìth]], the valleys are narrow and boggy, and the whole range drops
 sharply to the northern coast in cliffs and inlets.
 

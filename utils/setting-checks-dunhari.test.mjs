@@ -76,7 +76,7 @@ function contextFor(language, opening, closing) {
     };
 }
 const dunhari = (opening, closing) => contextFor(dunhariRecord, opening, closing);
-const eilwithi = () => contextFor(eilwithiRecord, "high", "ford");
+const eilwithi = () => contextFor(eilwithiRecord, "hai", "ford");
 
 const modelLists = (extra = [], emptied) => ({
     id: id("lists"),
@@ -136,7 +136,7 @@ test("a declared Dunhari composition is accepted by all five callbacks", () => {
 });
 
 test("Eilwìthi results are the same when Dunhari is also supplied", () => {
-    const both = run(build(), "highford", eilwithi());
+    const both = run(build(), "haiford", eilwithi());
     const alone = run(
         createSettingChecks(
             resources({
@@ -145,7 +145,7 @@ test("Eilwìthi results are the same when Dunhari is also supplied", () => {
             }),
             { selected: [] },
         ),
-        "highford",
+        "haiford",
         eilwithi(),
     );
     for (const check of CHECK_NAMES) {
@@ -199,7 +199,7 @@ test("missing Dunhari Earth-word resources make only Dunhari earthWords unavaila
     const absent = missing.validators.earthWords("qarvelavad", context);
     assert.equal(absent.available, false);
     assert.match(absent.reason, /model-language word lists/);
-    assert.equal(missing.validators.earthWords("highford", eilwithi()).valid, true);
+    assert.equal(missing.validators.earthWords("haiford", eilwithi()).valid, true);
     for (const check of CHECK_NAMES.filter((name) => name !== "earthWords"))
         assert.equal(missing.validators[check]("qarvelavad", context).available, true, check);
 
@@ -211,7 +211,7 @@ test("missing Dunhari Earth-word resources make only Dunhari earthWords unavaila
     ]) {
         const checks = build({ earthWordLists: { id: id("lists"), earth: lists } });
         assert.equal(checks.validators.earthWords("qarvelavad", context).available, false);
-        assert.equal(checks.validators.earthWords("highford", eilwithi()).available, true);
+        assert.equal(checks.validators.earthWords("haiford", eilwithi()).available, true);
     }
 });
 
@@ -224,11 +224,11 @@ test("a language record absent from the index leaves only that language unavaila
         assert.equal(result.available, false, check);
         assert.match(result.reason, /no dunharlng language record/, check);
     }
-    assert.equal(withoutDunhari.validators.language("highford", eilwithi()).valid, true);
+    assert.equal(withoutDunhari.validators.language("haiford", eilwithi()).valid, true);
     const withoutEilwithi = build({
         index: { id: id("index"), records: [dunhariRecord, record("place", "somewhere")] },
     });
-    assert.equal(withoutEilwithi.validators.language("highford", eilwithi()).available, false);
+    assert.equal(withoutEilwithi.validators.language("haiford", eilwithi()).available, false);
     assert.equal(
         withoutEilwithi.validators.language("qarvelavad", dunhari("qarvel", "avad")).valid,
         true,

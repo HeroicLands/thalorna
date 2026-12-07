@@ -22,7 +22,7 @@ data:
         - lore-nrgadhstry
         - place-eilwith
       summary: >-
-        King Vruthorv of Nordheim sends the fleets of Nordheim, Norgaad and Vithgard over open water to the north of Eilwìth, where Nordmen traders had kept landings for generations. The Vardain plain, Vardanreach, is taken in one season and its people enslaved; about 120,000 Vardain are thralls on it today under some 30,000 Nordmen. The jarls who took it hold it as the Jarldom of Stormveld, under a High Jarl they elect, and it is the only realm of the Nordmen that is not a kingdom.
+        King Vruthorv of Nordheim sends the fleets of Nordheim, Norgaad and Vithgard over open water to the north of Eilwìth, where Nordmen traders had kept landings for generations. The Vardain plain, Vardanriich, is taken in one season and its people enslaved; about 120,000 Vardain are thralls on it today under some 30,000 Nordmen. The jarls who took it hold it as the Jarldom of Stormveld, under a High Jarl they elect, and it is the only realm of the Nordmen that is not a kingdom.
       standing: attested
       names:
         - {name: the Taking of Stormveld, by: affiliation-kngdmnrdhm}
@@ -72,7 +72,7 @@ data:
           withholds: why a realm that counts the Jarldom its nemesis did nothing while it was founded
         - by: affiliation-kingdmdnvr
           says: >-
-            A coast that had just been invaded needed its eastern water watched, and the Synod instituted the compulsory call at Ravenmoor in the same year.
+            A coast that had just been invaded needed its eastern water watched, and the Synod instituted the compulsory call at Reivònmuur in the same year.
           agrees: partly
           withholds: that the call watches the channel to the mainland and ignores the northern water the Nordmen use
         - by: place-vardainvalleys
@@ -88,13 +88,13 @@ data:
 
 ## The Landings Before the Taking
 
-Nordmen had traded on [[place-eilwith|Eilwìth]]'s northern coast for generations before they took it. The fjord-cut shore of the plain the Eilwìthans called [[place-vardanreach|Vardanreach]] had landings where a Nordheim hull could put in with iron and timber and leave with grain, and the Vardain who farmed the plain had dealt with the northern crews for so long that there were Nordmen households on that coast with Vardain wives. The Vardain were a settled, literate, farming nation, and for thousands of years they had kept a friendship no other human people has kept, a standing bargain with the [[lore-khazariclt|Khazari]] of [[place-vorgald|Vorgald]], whose hold they fed. They had never needed a wall against the sea.
+Nordmen had traded on [[place-eilwith|Eilwìth]]'s northern coast for generations before they took it. The fjord-cut shore of the plain the Eilwìthans called [[place-vardanreach|Vardanriich]] had landings where a Nordheim hull could put in with iron and timber and leave with grain, and the Vardain who farmed the plain had dealt with the northern crews for so long that there were Nordmen households on that coast with Vardain wives. The Vardain were a settled, literate, farming nation, and for thousands of years they had kept a friendship no other human people has kept, a standing bargain with the [[lore-khazariclt|Khazari]] of [[place-vorgald|Vorgald]], whose hold they fed. They had never needed a wall against the sea.
 
 ## One Season
 
-King [Vruthorv]{.name data-type="being/npc"} of [[affiliation-kngdmnrdhm|Nordheim]], of the [Knalthidrok]{.name data-type="affiliation/lineage"}, had a reason every king of the north had always had: a land that could not feed its people, and a fleet. What he had that his forebears had not was the landings, and the knowledge the trading crews brought home of a plain with no host behind it. In the summer of 660 he sent the fleets of Nordheim, the [[affiliation-kingdmnrgd|Kingdom of Norgaad]] and the [[affiliation-kngdmvthgrd|Kingdom of Vithgard]] over open water, some three hundred miles of it, to the northern plain of Eilwìth. The plain was taken in one season. Its people were not driven out; they were enslaved where they stood, and the arrangement hardened within a generation into the ordinary structure of the country. About a hundred and twenty thousand Vardain work the [[place-stormplain|Stormplain]] today as the thralls of some thirty thousand Nordmen, and the jarls who took it hold it as the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]], under a High Jarl they elect among themselves, the only realm of the Nordmen that is not a kingdom.
+King [Vruthorv]{.name data-type="being/npc"} of [[affiliation-kngdmnrdhm|Nordheim]], of the [Knalthidrok]{.name data-type="affiliation/lineage"}, had a reason every king of the north had always had: a land that could not feed its people, and a fleet. What he had that his forebears had not was the landings, and the knowledge the trading crews brought home of a plain with no host behind it. In the summer of 660 he sent the fleets of Nordheim, the [[affiliation-kingdmnrgd|Kingdom of Norgaad]] and the [[affiliation-kngdmvthgrd|Kingdom of Vithgard]] over open water, some three hundred miles of it, to the northern plain of Eilwìth. The plain was taken in one season. Its people were not driven out; they were enslaved where they stood, and the arrangement hardened within a generation into the ordinary structure of the country. About a hundred and twenty thousand Vardain work the [[place-stormplain|Stormplein]] today as the thralls of some thirty thousand Nordmen, and the jarls who took it hold it as the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]], under a High Jarl they elect among themselves, the only realm of the Nordmen that is not a kingdom.
 
-The Khazari did not come down to the plain. What is free of Vardanreach lives in the high valleys of [[place-ironfells|the Ironfells]] under their protection, some nine thousand people, and the hold's friendship with the lowland Vardain, the only one of its kind, was destroyed with the people who had kept it. The Vardain keep the count of their own enslaved, and the thralls have risen twice.
+The Khazari did not come down to the plain. What is free of Vardanriich lives in the high valleys of [[place-ironfells|the Aiòrnfells]] under their protection, some nine thousand people, and the hold's friendship with the lowland Vardain, the only one of its kind, was destroyed with the people who had kept it. The Vardain keep the count of their own enslaved, and the thralls have risen twice.
 
 ## The Year at Home
 
@@ -104,7 +104,7 @@ In the forest south of the kingdoms the taking changed a trade. A jarldom that w
 
 ## What Eilwìth Did
 
-The island did little. [[affiliation-kngdmldrth|Aldorath]] mustered no host against the Nordmen, though it counts the Jarldom its nemesis. The Vardain who could reach the passes went up into [[place-vardainvalleys|the Vardain Valleys]] (the high valleys) and the Khazari took them in, and [[place-threndale|Threndale]] is still adding graves to the ground the Vardain call the new ground. The [[affiliation-dunavarsynod|Dúnavarre Synod]] answered in the way it answers everything: that year it instituted the compulsory call at [[place-ravenmoor|Ravenmoor]], so that every vessel crossing between the island and the mainland puts in there first, and left the northern water alone.
+The island did little. [[affiliation-kngdmldrth|Aldorath]] mustered no host against the Nordmen, though it counts the Jarldom its nemesis. The Vardain who could reach the passes went up into [[place-vardainvalleys|the Vardain Valleys]] (the high valleys) and the Khazari took them in, and [[place-threndale|Threndeil]] is still adding graves to the ground the Vardain call the new ground. The [[affiliation-dunavarsynod|Dúnavarre Synod]] answered in the way it answers everything: that year it instituted the compulsory call at [[place-ravenmoor|Reivònmuur]], so that every vessel crossing between the island and the mainland puts in there first, and left the northern water alone.
 
 ## What It Left {#what-it-left}
 
@@ -120,7 +120,7 @@ A party can come to Stormveld as Nordheim kin taking service in a hall, or from 
 [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] · [[place-stormveld|Stormveld]]
 : what the taking made
 
-[[place-vardanreach|Vardanreach]] · [[lore-vardain|the Vardain]]
+[[place-vardanreach|Vardanriich]] · [[lore-vardain|the Vardain]]
 : what it took
 
 [[place-vorgald|Vorgald]]

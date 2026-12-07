@@ -22,7 +22,7 @@ data:
 
 ## Overview {#overview}
 
-**Veldareth** is a free city on the southern coast of [[place-eilwith|Eilwìth]], at the south-eastern end of the [[affiliation-repblcndrth|Republic of Ondareth]]'s shore, where the coast road from the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] comes west along the edge of [[place-hallowwood|Seirasto]], and belonging to neither. About fifteen hundred people live inside its walls and on the farms of its small valley. It makes its living as the place where its two neighbors meet without either being at home, and it keeps one of the five [[affiliation-panepistmm|Epistémion]] chapterhouses on the island, with those at [[place-dunmere|Dunmere]], [[place-ravenmoor|Ravenmoor]], [[place-thornbury|Thornburi]] and [[place-stormveil|Stormveil]].
+**Veldareth** is a free city on the southern coast of [[place-eilwith|Eilwìth]], at the south-eastern end of the [[affiliation-repblcndrth|Republic of Ondareth]]'s shore, where the coast road from the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] comes west along the edge of [[place-hallowwood|Seirasto]], and belonging to neither. About fifteen hundred people live inside its walls and on the farms of its small valley. It makes its living as the place where its two neighbors meet without either being at home, and it keeps one of the five [[affiliation-panepistmm|Epistémion]] chapterhouses on the island, with those at [[place-dunmere|Dùnmir]], [[place-ravenmoor|Reivònmuur]], [[place-thornbury|Thornburi]] and [[place-stormveil|Stormveil]].
 
 ## Arriving {#arriving}
 
@@ -30,7 +30,7 @@ The town sits at the head of a narrow bay, walled on the landward side, with a s
 
 ## What the Town Lives By {#what-the-town-lives-by}
 
-Veldareth lives by hosting. Its inns lodge envoys, its notaries draw up the agreements its guests sign, and its market sells to both realms without the tolls either would charge. Coasters work its quay between Ondareth's ports and [[place-wraymouth|Wreimouth]]. The chapterhouse teaches the children of both realms' gentry, and its students fill a quarter of the town in term.
+Veldareth lives by hosting. Its inns lodge envoys, its notaries draw up the agreements its guests sign, and its market sells to both realms without the tolls either would charge. Coasters work its quay between Ondareth's ports and [[place-wraymouth|Reimauth]]. The chapterhouse teaches the children of both realms' gentry, and its students fill a quarter of the town in term.
 
 ## Who Rules and Keeps Order {#who-rules}
 
@@ -38,7 +38,7 @@ The town is governed by the **Table**, the council of its burgesses, under the c
 
 ## The Chapterhouse
 
-The **chapterhouse of Veldareth** is among the most respected on the island. It keeps a library of law and treaty that both realms consult, teaches letters, law, logic and natural philosophy, and hosts sages of every discipline. Its master answers, as every chapterhouse master does, to the hierarchy of the [[affiliation-ordoarcanis|Thordimalon]], and on Eilwìth that hierarchy is the [[affiliation-dunavarsynod|Synod]] at Ravenmoor.
+The **chapterhouse of Veldareth** is among the most respected on the island. It keeps a library of law and treaty that both realms consult, teaches letters, law, logic and natural philosophy, and hosts sages of every discipline. Its master answers, as every chapterhouse master does, to the hierarchy of the [[affiliation-ordoarcanis|Thordimalon]], and on Eilwìth that hierarchy is the [[affiliation-dunavarsynod|Synod]] at Reivònmuur.
 
 ## The Present {#present}
 
@@ -54,7 +54,7 @@ Veldareth's charter is older than the Synod's rule. The town bought its freedom 
 
 ## Hooks {#hooks}
 
-- **The Speaker's letters.** Ondareth wants copies of the Speaker's correspondence with Ravenmoor, and pays for them.
+- **The Speaker's letters.** Ondareth wants copies of the Speaker's correspondence with Reivònmuur, and pays for them.
 - **The library.** A treaty in the chapterhouse's library sets each realm's rights on the coast road along Seirasto's shore, and one of them wants the page.
 - **A Seilvri at the Table.** A Seilvri envoy has come to Veldareth to ask the Table to hear the people's case, and the [[affiliation-justbladeordr|Order of the Just Blade]] wants her before she is heard.
 

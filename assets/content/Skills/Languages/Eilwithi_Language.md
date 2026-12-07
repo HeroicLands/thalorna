@@ -7,7 +7,7 @@ description: "The speech of the island of Eilwìth, given in these pages in the 
 tags: []
 
 data:
-  roman: "abcdefghijklmnopqrstuvwyzABCDEFGHIJKLMNOPQRSTUVWYZáéíóúÁÉÍÓÚàìòùÀÌÒÙ́0123456789"
+  roman: "abcdefghijklmnopqrstuvwyzABCDEFGHIJKLMNOPQRSTUVWYZáéíóúÁÉÍÓÚàìòùÀÌÒÙ́0123456789-"
   core: true
   abbreviation: Aelw.
   fields:
@@ -3651,7 +3651,7 @@ data:
     - form: Drethar
       class: name
       field: Ordinary speech
-      gloss: the established given name of the king crowned at Kingshollow
+      gloss: the established given name of the king crowned at Kings-hollow
     - {form: born, class: adj, field: Ordinary speech, gloss: having come into life}
     - {form: eikìng, class: adj, field: Ordinary speech, gloss: feeling a persistent dull pain}
     - form: fàtòst
@@ -3791,7 +3791,7 @@ data:
     pattern: "{given} {byname}"
     given:
       female:
-        - "Dunith"
+        - "Dùnith"
         - "Eda"
         - "Edrun"
         - "Edrith"
@@ -3809,7 +3809,7 @@ data:
         - "Alfrith"
         - "Aldrun"
         - "Godrun"
-        - "Dunrun"
+        - "Dùnrun"
         - "Hildrun"
         - "Wilrun"
         - "Winirun"
@@ -3818,7 +3818,7 @@ data:
         - "Elfith"
         - "Hildith"
       male:
-        - "Dunred"
+        - "Dùnred"
         - "Aldwald"
         - "Wilred"
         - "Kuthmund"
@@ -3842,7 +3842,7 @@ data:
         - "Aldmund"
         - "Mildstan"
         - "Mildwin"
-        - "Dunwald"
+        - "Dùnwald"
         - "Harwin"
         - "Leofwald"
         - "Aldrik"
@@ -3852,10 +3852,10 @@ data:
         - "Winirik"
         - "Winiwald"
         - "Alfmund"
-        - "Dunmund"
+        - "Dùnmund"
         - "Kenwald"
         - "Kuthwald"
-        - "Dunrik"
+        - "Dùnrik"
         - "Mildrik"
         - "Kuthrik"
         - "Wilrik"
@@ -3865,44 +3865,44 @@ data:
       - "Ashbi"
       - "Barnwell"
       - "Brandon"
-      - "Browning"
+      - "Brauning"
       - "Chilton"
       - "Chilwell"
-      - "Dunwell"
+      - "Dùnwell"
       - "Garmon"
       - "Greiling"
       - "Harden"
       - "Harding"
       - "Helmsli"
-      - "Osgood"
+      - "Osgùd"
       - "Sherwin"
-      - "Somervell"
+      - "Sòmòrvell"
       - "Storton"
-      - "Wigmore"
+      - "Wigmor"
       - "Winwik"
       - "Wolford"
       - "Koldwik"
       - "Greiwik"
       - "Thornwell"
-      - "Ravenwell"
+      - "Reivònwell"
       - "Stormwell"
-      - "Hushwell"
+      - "Hùshwell"
       - "Brinli"
       - "Thornli"
-      - "Greimore"
-      - "Highmore"
-      - "Ravenmore"
-      - "Highden"
+      - "Greimor"
+      - "Haimor"
+      - "Reivònmor"
+      - "Haiden"
       - "Thornden"
-      - "Ravenden"
+      - "Reivònden"
       - "Kolddon"
-      - "Highdon"
+      - "Haidon"
       - "Wolfwik"
       - "Wolfli"
       - "Wolfden"
       - "Storwik"
       - "Storli"
-      - "Somerton"
+      - "Sòmòrton"
       - "Sherli"
       - "Hardwell"
       - "Wigwik"
@@ -3911,10 +3911,10 @@ data:
       - "Alverli"
       - "Brandwik"
       - "Brandli"
-      - "Brownli"
-      - "Chilmore"
-      - "Dunwik"
-      - "Dunmore"
+      - "Braunli"
+      - "Chilmor"
+      - "Dùnwik"
+      - "Dùnmor"
       - "Winli"
       - "Barnli"
       - "Adwik"
@@ -3935,40 +3935,40 @@ data:
     - {form: brin, position: opening, kind: place, sense: a hill, examples: [Brinwold]}
     - {form: grei, position: opening, kind: place, sense: "gray, weathered", examples: [Greiwater]}
     - {form: kold, position: opening, kind: place, sense: cold, examples: [Koldbek]}
-    - {form: high, position: opening, kind: place, sense: high, examples: [Highfold]}
-    - {form: stoni, position: opening, kind: place, sense: full of stones, examples: [Stonihaugh]}
+    - {form: hai, position: opening, kind: place, sense: high, examples: [Haifold]}
+    - {form: stoni, position: opening, kind: place, sense: full of stones, examples: [Stonihaa]}
     - {form: thorn, position: opening, kind: place, sense: the thorn bush, examples: [Thornburi]}
-    - {form: raven, position: opening, kind: place, sense: the raven, examples: [Ravenmoor]}
-    - {form: storm, position: opening, kind: place, sense: storm, examples: [Stormplain]}
-    - {form: hush, position: opening, kind: place, sense: silence, examples: [Hushwood]}
-    - {form: king, position: opening, kind: place, sense: the king, examples: [Kingshollow]}
+    - {form: reivòn, position: opening, kind: place, sense: the raven, examples: [Reivònmuur]}
+    - {form: storm, position: opening, kind: place, sense: storm, examples: [Stormplein]}
+    - {form: hùsh, position: opening, kind: place, sense: silence, examples: [Hùshwùd]}
+    - {form: king, position: opening, kind: place, sense: the king, examples: [Kings-hollow]}
     - form: s
       position: link
       kind: place
       sense: "belonging to, of the part before it"
-      examples: [Kingshollow]
-    - {form: dun, position: opening, kind: place, sense: "dark, dun-colored", examples: [Dunmere]}
+      examples: [Kings-hollow]
+    - {form: dùn, position: opening, kind: place, sense: "dark, dun-colored", examples: [Dùnmir]}
     - {form: kaer, position: opening, kind: place, sense: a fort, examples: [Kaerwiind]}
     - form: sunner
       position: opening
       kind: place
       sense: warmed by the sun
-      examples: [Sunnerslade]
-    - {form: sunder, position: opening, kind: place, sense: split apart, examples: [Sunderfells]}
-    - form: wrei
+      examples: [Sunnersleid]
+    - {form: sùndòr, position: opening, kind: place, sense: split apart, examples: [Sùndòrfells]}
+    - form: rei
       position: opening
       kind: place
       sense: "a nook, a hidden corner"
-      examples: [Wreimouth]
-    - {form: thren, position: opening, kind: place, sense: a lament, examples: [Threndale]}
-    - {form: var, position: opening, kind: place, sense: of the Vardain, examples: [Vargate]}
+      examples: [Reimauth]
+    - {form: thren, position: opening, kind: place, sense: a lament, examples: [Threndeil]}
+    - {form: var, position: opening, kind: place, sense: of the Vardain, examples: [Vargeit]}
     - {form: nord, position: opening, kind: place, sense: north, examples: [Nordfells]}
     - form: aldor
       position: opening
       kind: place
       sense: of the Aldorath kings
-      examples: [Aldorvale]
-    - {form: iron, position: opening, kind: place, sense: iron, examples: [Ironfells]}
+      examples: [Aldorveil]
+    - {form: aiòrn, position: opening, kind: place, sense: iron, examples: [Aiòrnfells]}
     - {form: ford, position: closing, kind: place, sense: a crossing, examples: [Ashford]}
     - {form: wold, position: closing, kind: place, sense: high open upland, examples: [Brinwold]}
     - form: march
@@ -3976,41 +3976,41 @@ data:
       kind: place
       sense: a border country
       examples: [Wiindmarch]
-    - form: haugh
+    - form: haa
       position: closing
       kind: place
       sense: low meadow by a river
-      examples: [Stonihaugh]
+      examples: [Stonihaa]
     - {form: bek, position: closing, kind: place, sense: a stream, examples: [Koldbek]}
-    - {form: dale, position: closing, kind: place, sense: a valley, examples: [Threndale]}
+    - {form: deil, position: closing, kind: place, sense: a valley, examples: [Threndeil]}
     - form: water
       position: closing
       kind: place
       sense: a river or a broad water
       examples: [Greiwater]
-    - {form: mere, position: closing, kind: place, sense: a lake, examples: [Dunmere]}
-    - form: vale
+    - {form: mir, position: closing, kind: place, sense: a lake, examples: [Dùnmir]}
+    - form: veil
       position: closing
       kind: place
       sense: "a broad, fertile valley"
-      examples: [Aldorvale]
+      examples: [Aldorveil]
     - form: hollow
       position: closing
       kind: place
       sense: "a hollow, a sheltered place"
-      examples: [Kingshollow]
-    - form: slade
+      examples: [Kings-hollow]
+    - form: sleid
       position: closing
       kind: place
       sense: a grassy valley floor
-      examples: [Sunnerslade]
+      examples: [Sunnersleid]
     - {form: buri, position: closing, kind: place, sense: a fortified town, examples: [Thornburi]}
-    - {form: moor, position: closing, kind: place, sense: open wet upland, examples: [Ravenmoor]}
-    - form: mouth
+    - {form: muur, position: closing, kind: place, sense: open wet upland, examples: [Reivònmuur]}
+    - form: mauth
       position: closing
       kind: place
       sense: where a river meets the sea
-      examples: [Wreimouth]
+      examples: [Reimauth]
     - form: fells
       position: closing
       kind: place
@@ -4021,22 +4021,22 @@ data:
       kind: place
       sense: "flat, low-lying ground"
       examples: [Greilevels]
-    - form: gate
+    - form: geit
       position: closing
       kind: place
       sense: a pass or an entrance
-      examples: [Vargate]
+      examples: [Vargeit]
     - form: fold
       position: closing
       kind: place
       sense: "a pen, a high pasture"
-      examples: [Highfold]
-    - {form: wood, position: closing, kind: place, sense: a wood, examples: [Hushwood]}
-    - form: plain
+      examples: [Haifold]
+    - {form: wùd, position: closing, kind: place, sense: a wood, examples: [Hùshwùd]}
+    - form: plein
       position: closing
       kind: place
       sense: open level country
-      examples: [Stormplain]
+      examples: [Stormplein]
     - form: veil
       position: closing
       kind: place
@@ -4062,7 +4062,7 @@ data:
     - {form: alf, position: opening, kind: given, sense: the elf-folk, examples: [Alfmund]}
     - {form: elf, position: opening, kind: given, sense: the elf-folk, examples: [Elfrun]}
     - {form: kuth, position: opening, kind: given, sense: known, examples: [Kuthmund]}
-    - {form: dun, position: opening, kind: given, sense: dark, examples: [Dunith]}
+    - {form: dùn, position: opening, kind: given, sense: dark, examples: [Dùnith]}
     - {form: ken, position: opening, kind: given, sense: bold, examples: [Kenmund]}
     - {form: har, position: opening, kind: given, sense: "a host, an army", examples: [Harwald]}
     - {form: mild, position: opening, kind: given, sense: gentle, examples: [Mildrun]}
@@ -4074,7 +4074,7 @@ data:
     - {form: wiin, position: closing, kind: given, sense: joy, examples: [Hildwiin]}
     - {form: stan, position: closing, kind: given, sense: stone, examples: [Harstan]}
     - {form: wald, position: closing, kind: given, sense: rule, examples: [Wilwald]}
-    - {form: ith, position: closing, kind: given, sense: strife, examples: [Dunith]}
+    - {form: ith, position: closing, kind: given, sense: strife, examples: [Dùnith]}
     - {form: rith, position: closing, kind: given, sense: strength, examples: [Edrith]}
     - {form: run, position: closing, kind: given, sense: "a secret, a rune", examples: [Edrun]}
     - form: a
@@ -4082,7 +4082,7 @@ data:
       kind: given
       sense: the ending of a woman's name
       examples: [Eda]
-    - {form: red, position: either, kind: given, sense: counsel, examples: [Dunred]}
+    - {form: red, position: either, kind: given, sense: counsel, examples: [Dùnred]}
     - {form: lind, position: either, kind: given, sense: "soft, gentle", examples: [Ethelinda]}
     - {form: ad, position: opening, kind: byname, sense: fortune, examples: [Adwell]}
     - form: alver
@@ -4092,17 +4092,17 @@ data:
       examples: [Alverton]
     - {form: barn, position: opening, kind: byname, sense: "a barn, a store", examples: [Barnwell]}
     - {form: brand, position: opening, kind: byname, sense: a burned clearing, examples: [Brandon]}
-    - {form: brown, position: opening, kind: byname, sense: brown, examples: [Browning]}
+    - {form: braun, position: opening, kind: byname, sense: brown, examples: [Brauning]}
     - {form: chil, position: opening, kind: byname, sense: "cold, chill", examples: [Chilton]}
     - {form: gar, position: opening, kind: byname, sense: a spear, examples: [Garmon]}
     - {form: grei, position: opening, kind: byname, sense: gray, examples: [Greiling]}
     - {form: hard, position: opening, kind: byname, sense: "hardy, stout", examples: [Harding]}
     - {form: helm, position: opening, kind: byname, sense: a helm, examples: [Helmsli]}
-    - {form: os, position: opening, kind: byname, sense: a god, examples: [Osgood]}
+    - {form: os, position: opening, kind: byname, sense: a god, examples: [Osgùd]}
     - {form: sher, position: opening, kind: byname, sense: bright, examples: [Sherwin]}
-    - {form: somer, position: opening, kind: byname, sense: summer, examples: [Somervell]}
+    - {form: sòmòr, position: opening, kind: byname, sense: summer, examples: [Sòmòrvell]}
     - {form: stor, position: opening, kind: byname, sense: great, examples: [Storton]}
-    - {form: wig, position: opening, kind: byname, sense: battle, examples: [Wigmore]}
+    - {form: wig, position: opening, kind: byname, sense: battle, examples: [Wigmor]}
     - {form: wolf, position: opening, kind: byname, sense: the wolf, examples: [Wolford]}
     - form: ton
       position: closing
@@ -4110,7 +4110,7 @@ data:
       sense: "a farm, a settlement"
       examples: [Chilton]
     - {form: well, position: closing, kind: byname, sense: a spring, examples: [Barnwell]}
-    - {form: vell, position: closing, kind: byname, sense: a spring, examples: [Somervell]}
+    - {form: vell, position: closing, kind: byname, sense: a spring, examples: [Sòmòrvell]}
     - form: wik
       position: closing
       kind: byname
@@ -4118,7 +4118,7 @@ data:
       examples: [Winwik]
     - {form: li, position: closing, kind: byname, sense: a clearing, examples: [Helmsli]}
     - {form: bi, position: closing, kind: byname, sense: a homestead, examples: [Ashbi]}
-    - {form: more, position: closing, kind: byname, sense: a moor, examples: [Wigmore]}
+    - {form: mor, position: closing, kind: byname, sense: a moor, examples: [Wigmor]}
     - {form: den, position: closing, kind: byname, sense: a wooded valley, examples: [Harden]}
     - {form: don, position: closing, kind: byname, sense: a hill, examples: [Brandon]}
     - {form: ing, position: closing, kind: byname, sense: the kin of, examples: [Harding]}
@@ -4127,7 +4127,7 @@ data:
       kind: byname
       sense: "the small one, the young"
       examples: [Greiling]
-    - {form: good, position: closing, kind: byname, sense: good, examples: [Osgood]}
+    - {form: gùd, position: closing, kind: byname, sense: good, examples: [Osgùd]}
     - {form: mon, position: closing, kind: byname, sense: a man, examples: [Garmon]}
     - {form: win, position: either, kind: byname, sense: a friend, examples: [Winwik]}
   naming:
@@ -4141,7 +4141,7 @@ data:
     - {name: Tamsen, kind: given, why: An Eilwìthan given name.}
     - {name: Orlik, kind: byname, why: An Eilwìthan family name.}
     - {name: Aldgar, kind: given, why: An Eilwìthan given name.}
-    - {name: Wreimon, kind: byname, why: An Eilwìthan family name.}
+    - {name: Reimon, kind: byname, why: An Eilwìthan family name.}
     - {name: Mildith, kind: given, why: An Eilwìthan given name.}
     - {name: Godrik, kind: given, why: An Eilwìthan given name.}
     - {name: Stonibi, kind: byname, why: An Eilwìthan family name.}
@@ -4150,18 +4150,19 @@ data:
     - {name: Aldmund, kind: given, why: An Eilwìthan given name.}
     - {name: Hardwik, kind: byname, why: An Eilwìthan family name.}
     - {name: Adwell, kind: byname, built: [ad, well]}
-    - {name: Dunith, kind: given, built: [dun, ith]}
-    - {name: Aldorvale, kind: place, built: [aldor, vale]}
-    - {name: Dunred, kind: given, built: [dun, red]}
+    - {name: Dùnith, kind: given, built: [dùn, ith]}
+    - {name: Aldorveil, kind: place, built: [aldor, veil]}
+    - {name: Dùnred, kind: given, built: [dùn, red]}
     - {name: Aldwald, kind: given, built: [ald, wald]}
     - {name: Wilred, kind: given, built: [wil, red]}
     - {name: Alverton, kind: byname, built: [alver, ton]}
     - {name: Ashbi, kind: byname, built: [ash, bi]}
     - {name: Ashford, kind: place, built: [ash, ford]}
+    - {name: Ashveil, kind: byname, built: [ash, veil]}
     - {name: Ashwold, kind: place, built: [ash, wold]}
     - {name: Barnwell, kind: byname, built: [barn, well]}
     - {name: Brandon, kind: byname, built: [brand, don]}
-    - {name: Browning, kind: byname, built: [brown, ing]}
+    - {name: Brauning, kind: byname, built: [braun, ing]}
     - {name: Brinhallow, kind: place, built: [brin, hallow]}
     - {name: Brinwold, kind: place, built: [brin, wold]}
     - {name: Kaerwiind, kind: place, built: [kaer, wiind]}
@@ -4171,9 +4172,9 @@ data:
     - {name: Koldford, kind: place, built: [kold, ford]}
     - {name: Kuthmund, kind: given, built: [kuth, mund]}
     - {name: Mildwald, kind: given, built: [mild, wald]}
-    - {name: Dunmere, kind: place, built: [dun, mere]}
+    - {name: Dùnmir, kind: place, built: [dùn, mir]}
     - {name: Harstan, kind: given, built: [har, stan]}
-    - {name: Dunwell, kind: byname, built: [dun, well]}
+    - {name: Dùnwell, kind: byname, built: [dùn, well]}
     - {name: Eda, kind: given, built: [ed, a]}
     - {name: Hildmund, kind: given, built: [hild, mund]}
     - {name: Edrun, kind: given, built: [ed, run]}
@@ -4187,64 +4188,70 @@ data:
     - {name: Garmon, kind: byname, built: [gar, mon]}
     - {name: Osrun, kind: given, built: [os, run]}
     - {name: Kenstan, kind: given, built: [ken, stan]}
+    - {name: Goldliif, kind: byname, why: An Eilwìthan family name.}
     - {name: Greiling, kind: byname, built: [grei, ling]}
     - {name: Greilevels, kind: place, built: [grei, levels]}
+    - {name: Greimuur, kind: byname, built: [grei, muur]}
     - {name: Greiwater, kind: place, built: [grei, water]}
-    - {name: Hallowwood, kind: place, built: [hallow, wood]}
+    - {name: Hallowwùd, kind: place, built: [hallow, wùd]}
     - {name: Harden, kind: byname, built: [hard, den]}
     - {name: Harding, kind: byname, built: [hard, ing]}
     - {name: Harmund, kind: given, built: [har, mund]}
     - {name: Harwald, kind: given, built: [har, wald]}
     - {name: Helmsli, kind: byname, built: [helm, s, li]}
-    - {name: Highfold, kind: place, built: [high, fold]}
+    - {name: Haifold, kind: place, built: [hai, fold]}
     - {name: Hildwiin, kind: given, built: [hild, wiin]}
     - {name: Hildrik, kind: given, built: [hild, rik]}
-    - {name: Hushwood, kind: place, built: [hush, wood]}
-    - {name: Ironfells, kind: place, built: [iron, fells]}
+    - {name: Hùshwùd, kind: place, built: [hùsh, wùd]}
+    - {name: Aiòrnfells, kind: place, built: [aiòrn, fells]}
+    - {name: Aiòrn-geit, kind: place, built: [aiòrn, geit]}
     - {name: Kenmund, kind: given, built: [ken, mund]}
-    - {name: Kingshollow, kind: place, built: [king, s, hollow]}
+    - {name: Kings-hollow, kind: place, built: [king, s, hollow]}
     - {name: Leofred, kind: given, built: [leof, red]}
     - {name: Leofith, kind: given, built: [leof, ith]}
     - {name: Mildrun, kind: given, built: [mild, run]}
     - {name: Nordfells, kind: place, built: [nord, fells]}
-    - {name: Osgood, kind: byname, built: [os, good]}
+    - {name: Osgùd, kind: byname, built: [os, gùd]}
     - {name: Hildstan, kind: given, built: [hild, stan]}
     - {name: Wilwald, kind: given, built: [wil, wald]}
     - {name: Kuthstan, kind: given, built: [kuth, stan]}
-    - {name: Ravenmoor, kind: place, built: [raven, moor]}
+    - {name: Reivònmuur, kind: place, built: [reivòn, muur]}
     - {name: Sherwin, kind: byname, built: [sher, win]}
-    - {name: Somervell, kind: byname, built: [somer, vell]}
-    - {name: Stonihaugh, kind: place, built: [stoni, haugh]}
-    - {name: Stormplain, kind: place, built: [storm, plain]}
+    - {name: Sòmòrvell, kind: byname, built: [sòmòr, vell]}
+    - {name: Stonihaa, kind: place, built: [stoni, haa]}
+    - {name: Stormplein, kind: place, built: [storm, plein]}
     - {name: Stormveil, kind: place, built: [storm, veil]}
     - {name: Storton, kind: byname, built: [stor, ton]}
-    - {name: Sunderfells, kind: place, built: [sunder, fells]}
-    - {name: Sunderwiind, kind: place, built: [sunder, wiind]}
-    - {name: Sunnerslade, kind: place, built: [sunner, slade]}
+    - {name: Sùndòrfells, kind: place, built: [sùndòr, fells]}
+    - {name: Sùndòrgeit, kind: place, built: [sùndòr, geit]}
+    - {name: Sùndòrwiind, kind: place, built: [sùndòr, wiind]}
+    - {name: Sunnersleid, kind: place, built: [sunner, sleid]}
     - {name: Thornburi, kind: place, built: [thorn, buri]}
-    - {name: Threndale, kind: place, built: [thren, dale]}
+    - {name: Threndeil, kind: place, built: [thren, deil]}
     - {name: Threnhallow, kind: place, built: [thren, hallow]}
-    - {name: Vargate, kind: place, built: [var, gate]}
-    - {name: Wigmore, kind: byname, built: [wig, more]}
+    - {name: Treidwind, kind: byname, why: An Eilwìthan family name.}
+    - {name: Vargeit, kind: place, built: [var, geit]}
+    - {name: Wigmor, kind: byname, built: [wig, mor]}
     - {name: Mildmund, kind: given, built: [mild, mund]}
     - {name: Winrith, kind: given, built: [win, rith]}
     - {name: Winwik, kind: byname, built: [win, wik]}
     - {name: Wolford, kind: byname, built: [wolf, ford]}
-    - {name: Wreimouth, kind: place, built: [wrei, mouth]}
+    - {name: Rei, kind: place, built: [rei]}
+    - {name: Reimauth, kind: place, built: [rei, mauth]}
     - {name: Wiindmarch, kind: place, built: [wiind, march]}
     - {name: Wilrith, kind: given, built: [wil, rith]}
     - {name: Wilstan, kind: given, built: [wil, stan]}
     - {name: Thornwell, kind: byname, built: [thorn, well]}
-    - {name: Dunwald, kind: given, built: [dun, wald]}
-    - {name: Ravenwell, kind: byname, built: [raven, well]}
+    - {name: Dùnwald, kind: given, built: [dùn, wald]}
+    - {name: Reivònwell, kind: byname, built: [reivòn, well]}
     - {name: Mildwin, kind: given, built: [mild, win]}
     - {name: Stormwell, kind: byname, built: [storm, well]}
     - {name: Mildstan, kind: given, built: [mild, stan]}
     - {name: Greiwik, kind: byname, built: [grei, wik]}
     - {name: Kenwin, kind: given, built: [ken, win]}
-    - {name: Highmore, kind: byname, built: [high, more]}
+    - {name: Haimor, kind: byname, built: [hai, mor]}
     - {name: Koldwik, kind: byname, built: [kold, wik]}
-    - {name: Dunmore, kind: byname, built: [dun, more]}
+    - {name: Dùnmor, kind: byname, built: [dùn, mor]}
     - {name: Godrun, kind: given, built: [god, run]}
     - {name: Winli, kind: byname, built: [win, li]}
     - {name: Eilwìth, kind: place, why: The island's name; no element builds it.}
@@ -4267,7 +4274,9 @@ data:
     - name: Audri
       kind: given
       why: A short or foreign-shaped name that no listed element builds.
-    - {name: Avis, kind: given, why: A short or foreign-shaped name that no listed element builds.}
+    - name: Eivis
+      kind: given
+      why: A short or foreign-shaped name that no listed element builds.
     - name: Baloth
       kind: given
       why: "An Élavendri-form name, borne by a member of the Dúnavarre embassy."
@@ -4332,11 +4341,11 @@ data:
     - name: Marrik
       kind: given
       why: "An Élavendri-form name, borne by a member of the Dúnavarre embassy."
-    - {name: Maud, kind: given, why: A short or foreign-shaped name that no listed element builds.}
+    - {name: Maad, kind: given, why: A short or foreign-shaped name that no listed element builds.}
     - name: Nemirina
       kind: byname
       why: "An Élavendri-form name, borne by a member of the Dúnavarre embassy."
-    - {name: Nethermoot Hollow, kind: place, why: A place name of two words; no element builds it.}
+    - {name: Nethermuut Hollow, kind: place, why: A place name of two words; no element builds it.}
     - name: Nelin
       kind: given
       why: "An Élavendri-form name, borne by a member of the Dúnavarre embassy."
@@ -4350,7 +4359,7 @@ data:
     - name: Rikar
       kind: given
       why: "An Élavendri-form name, borne by a member of the Dúnavarre embassy."
-    - name: Rowena
+    - name: Rowina
       kind: given
       why: A short or foreign-shaped name that no listed element builds.
     - name: Stormveld
@@ -4371,7 +4380,7 @@ data:
     - name: Torad
       kind: given
       why: "An Élavendri-form name, borne by a member of the Dúnavarre embassy."
-    - {name: Vardanreach, kind: place, why: The Vardain's name for their own country.}
+    - {name: Vardanriich, kind: place, why: The Vardain's name for their own country.}
     - {name: Veldareth, kind: place, why: "A city name in -eth, shaped like the mainland names."}
     - {name: Vellik, kind: place, why: A Vardain village name; no element builds it.}
     - {name: Vorgald, kind: place, why: "A Khazari hold, named in the Khazari manner."}
@@ -4388,11 +4397,11 @@ data:
     - {name: Aldrith, kind: given, built: [ald, rith]}
     - {name: Elfrun, kind: given, built: [elf, run]}
     - {name: Kenwald, kind: given, built: [ken, wald]}
-    - {name: Dunrik, kind: given, built: [dun, rik]}
+    - {name: Dùnrik, kind: given, built: [dùn, rik]}
     - {name: Storli, kind: byname, built: [stor, li]}
     - {name: Wolfli, kind: byname, built: [wolf, li]}
     - {name: Thornli, kind: byname, built: [thorn, li]}
-    - {name: Highden, kind: byname, built: [high, den]}
+    - {name: Haiden, kind: byname, built: [hai, den]}
     - {name: Brandwik, kind: byname, built: [brand, wik]}
     - name: Drething
       kind: byname
@@ -4472,60 +4481,60 @@ data:
     - name: Talvavel
       kind: byname
       why: "An Élavendri-form name, borne by a Dúnavarran of the Synod's court."
-    - {name: Kaermouth, kind: place, built: [kaer, mouth]}
+    - {name: Kaermauth, kind: place, built: [kaer, mauth]}
     - {name: Stoniford, kind: place, built: [stoni, ford]}
-    - {name: Koldmere, kind: place, built: [kold, mere]}
+    - {name: Koldmir, kind: place, built: [kold, mir]}
     - {name: Harwin, kind: given, built: [har, win]}
     - {name: Kuthwald, kind: given, built: [kuth, wald]}
     - {name: Alfmund, kind: given, built: [alf, mund]}
     - {name: Mildrik, kind: given, built: [mild, rik]}
     - {name: Winiwald, kind: given, built: [wini, wald]}
     - {name: Leofmund, kind: given, built: [leof, mund]}
-    - {name: Dunmund, kind: given, built: [dun, mund]}
+    - {name: Dùnmund, kind: given, built: [dùn, mund]}
     - {name: Wilrik, kind: given, built: [wil, rik]}
     - {name: Godstan, kind: given, built: [god, stan]}
     - {name: Edstan, kind: given, built: [ed, stan]}
     - {name: Aldrun, kind: given, built: [ald, run]}
     - {name: Osrith, kind: given, built: [os, rith]}
     - {name: Elfith, kind: given, built: [elf, ith]}
-    - {name: Greimore, kind: byname, built: [grei, more]}
+    - {name: Greimor, kind: byname, built: [grei, mor]}
     - {name: Ashden, kind: byname, built: [ash, den]}
     - {name: Kaerton, kind: byname, built: [kaer, ton]}
-    - {name: Hushwell, kind: byname, built: [hush, well]}
+    - {name: Hùshwell, kind: byname, built: [hùsh, well]}
     - {name: Barnli, kind: byname, built: [barn, li]}
     - {name: Stormden, kind: byname, built: [storm, den]}
     - {name: Adli, kind: byname, built: [ad, li]}
-    - {name: Brownwell, kind: byname, built: [brown, well]}
+    - {name: Braunwell, kind: byname, built: [braun, well]}
     - {name: Hardli, kind: byname, built: [hard, li]}
     - {name: Brinwik, kind: byname, built: [brin, wik]}
-    - {name: Somerli, kind: byname, built: [somer, li]}
+    - {name: Sòmòrli, kind: byname, built: [sòmòr, li]}
     - {name: Greiden, kind: byname, built: [grei, den]}
     - {name: Wigden, kind: byname, built: [wig, den]}
     - name: Drasknes
       kind: place
       why: "A Nordmal place name in Stormveld, the headland of the kept light."
     - {name: Vuldstead, kind: place, why: "A Nordmal place name in Stormveld, the grain-stead."}
-    - {name: Stormwood, kind: place, built: [storm, wood]}
-    - {name: Highwood, kind: place, built: [high, wood]}
-    - {name: Nordmoor, kind: place, built: [nord, moor]}
+    - {name: Stormwùd, kind: place, built: [storm, wùd]}
+    - {name: Haiwùd, kind: place, built: [hai, wùd]}
+    - {name: Nordmuur, kind: place, built: [nord, muur]}
     - {name: Thornwold, kind: place, built: [thorn, wold]}
     - {name: Kingsdelf, kind: place, built: [kings, delf]}
-    - {name: Reedgill, kind: place, built: [reed, gill]}
-    - {name: Ravenkeld, kind: place, built: [raven, keld]}
-    - {name: Stoneholt, kind: place, built: [stone, holt]}
+    - {name: Riidgill, kind: place, built: [riid, gill]}
+    - {name: Reivònkeld, kind: place, built: [reivòn, keld]}
+    - {name: Stonholt, kind: place, built: [ston, holt]}
     - {name: Mossglen, kind: place, built: [moss, glen]}
-    - {name: Pinehollow, kind: place, built: [pine, hollow]}
-    - {name: Hazelbrake, kind: place, built: [hazel, brake]}
-    - {name: Kineglen, kind: place, built: [kine, glen]}
-    - {name: Gullstone, kind: place, built: [gull, stone]}
+    - {name: Painhollow, kind: place, built: [pain, hollow]}
+    - {name: Heizòlbreik, kind: place, built: [heizòl, breik]}
+    - {name: Kain-glen, kind: place, built: [kain, glen]}
+    - {name: Gùllston, kind: place, built: [gùll, ston]}
     - {name: Hornhall, kind: place, built: [horn, hall]}
-    - {name: Staghall, kind: place, built: [stag, hall]}
-    - {name: Wolfgate, kind: place, built: [wolf, gate]}
+    - {name: Stag-hall, kind: place, built: [stag, hall]}
+    - {name: Wolfgeit, kind: place, built: [wolf, geit]}
     - {name: Hartfell, kind: place, built: [hart, fell]}
-    - {name: Aldermire, kind: place, built: [alder, mire]}
-    - {name: Gorsering, kind: place, built: [gorse, ring]}
+    - {name: Aldermair, kind: place, built: [alder, mair]}
+    - {name: Gorsring, kind: place, built: [gors, ring]}
     - {name: Fernbank, kind: place, built: [fern, bank]}
-    - {name: Brambledene, kind: place, built: [bramble, dene]}
+    - {name: Bramblediin, kind: place, built: [bramble, diin]}
     - {name: Grimfold, kind: place, built: [grim, fold]}
     - {name: Koldfell, kind: place, built: [kold, fell]}
     - {name: Gorlen, kind: given, why: A Peshtar name; no Eilwìthi element builds it.}
@@ -4548,33 +4557,33 @@ data:
     - {name: Kollek, kind: byname, why: A Vardain family name; no Eilwìthi element builds it.}
     - {name: Senek, kind: byname, why: A Vardain family name; no Eilwìthi element builds it.}
     - {name: Tessem, kind: byname, why: A Vardain family name; no Eilwìthi element builds it.}
-    - {name: Aldorhaugh, kind: place, built: [aldor, haugh]}
-    - {name: Ashslade, kind: place, built: [ash, slade]}
-    - {name: Sunnerdale, kind: place, built: [sunner, dale]}
-    - {name: Ravenhaugh, kind: place, built: [raven, haugh]}
+    - {name: Aldorhaa, kind: place, built: [aldor, haa]}
+    - {name: Ashsleid, kind: place, built: [ash, sleid]}
+    - {name: Sunnerdeil, kind: place, built: [sunner, deil]}
+    - {name: Reivònhaa, kind: place, built: [reivòn, haa]}
     - {name: Brinfold, kind: place, built: [brin, fold]}
-    - {name: Hallowdale, kind: place, built: [hallow, dale]}
-    - {name: Nordhaugh, kind: place, built: [nord, haugh]}
-    - {name: Ironhollow, kind: place, built: [iron, hollow]}
-    - {name: Stonislade, kind: place, built: [stoni, slade]}
-    - {name: Greihaugh, kind: place, built: [grei, haugh]}
-    - {name: Hushbek, kind: place, built: [hush, bek]}
-    - {name: Dunwater, kind: place, built: [dun, water]}
+    - {name: Hallowdeil, kind: place, built: [hallow, deil]}
+    - {name: Nord-haa, kind: place, built: [nord, haa]}
+    - {name: Aiòrnhollow, kind: place, built: [aiòrn, hollow]}
+    - {name: Stonisleid, kind: place, built: [stoni, sleid]}
+    - {name: Greihaa, kind: place, built: [grei, haa]}
+    - {name: Hùshbek, kind: place, built: [hùsh, bek]}
+    - {name: Dùnwater, kind: place, built: [dùn, water]}
     - {name: Kaerbek, kind: place, built: [kaer, bek]}
-    - {name: Sunderford, kind: place, built: [sunder, ford]}
-    - {name: Dunwood, kind: place, built: [dun, wood]}
-    - {name: Wreidale, kind: place, built: [wrei, dale]}
-    - {name: Brindale, kind: place, built: [brin, dale]}
-    - {name: Hushmouth, kind: place, built: [hush, mouth]}
+    - {name: Sùndòrford, kind: place, built: [sùndòr, ford]}
+    - {name: Dùnwùd, kind: place, built: [dùn, wùd]}
+    - {name: Reideil, kind: place, built: [rei, deil]}
+    - {name: Brindeil, kind: place, built: [brin, deil]}
+    - {name: Hùshmauth, kind: place, built: [hùsh, mauth]}
     - {name: Threnbek, kind: place, built: [thren, bek]}
     - {name: Thornhollow, kind: place, built: [thorn, hollow]}
     - {name: Kaerford, kind: place, built: [kaer, ford]}
-    - {name: Greimouth, kind: place, built: [grei, mouth]}
-    - {name: Koldhaugh, kind: place, built: [kold, haugh]}
-    - {name: Kaerhaugh, kind: place, built: [kaer, haugh]}
+    - {name: Greimauth, kind: place, built: [grei, mauth]}
+    - {name: Kold-haa, kind: place, built: [kold, haa]}
+    - {name: Kaerhaa, kind: place, built: [kaer, haa]}
     - {name: Greiford, kind: place, built: [grei, ford]}
-    - {name: Thornslade, kind: place, built: [thorn, slade]}
-    - {name: Ravenwold, kind: place, built: [raven, wold]}
+    - {name: Thornsleid, kind: place, built: [thorn, sleid]}
+    - {name: Reivònwold, kind: place, built: [reivòn, wold]}
     - {name: Sunnerfold, kind: place, built: [sunner, fold]}
     - {name: Stormfold, kind: place, built: [storm, fold]}
   retired:
@@ -4585,11 +4594,11 @@ data:
     - {form: Barnley, instead: Barnli, why: a surname ends in li}
     - {form: Brandley, instead: Brandli, why: a surname ends in li}
     - {form: Brinley, instead: Brinli, why: a surname ends in li}
-    - {form: Brownley, instead: Brownli, why: a surname ends in li}
+    - {form: Brownley, instead: Braunli, why: a surname ends in li}
     - {form: Hardley, instead: Hardli, why: a surname ends in li}
     - {form: Helmsley, instead: Helmsli, why: a surname ends in li}
     - {form: Sherley, instead: Sherli, why: a surname ends in li}
-    - {form: Somerley, instead: Somerli, why: a surname ends in li}
+    - {form: Somerley, instead: Sòmòrli, why: a surname ends in li}
     - {form: Storley, instead: Storli, why: a surname ends in li}
     - {form: Thornley, instead: Thornli, why: a surname ends in li}
     - {form: Winley, instead: Winli, why: a surname ends in li}
@@ -4601,7 +4610,7 @@ data:
     - {form: anything, instead: énithìng, why: y is never a vowel}
     - {form: kompany, instead: kò́mpòni, why: y is never a vowel}
     - {form: stony, instead: stoni, why: y is never a vowel}
-    - {form: Stonyhaugh, instead: Stonihaugh, why: y is never a vowel}
+    - {form: Stonyhaugh, instead: Stonihaa, why: y is never a vowel}
     - {form: Stonyford, instead: Stoniford, why: y is never a vowel}
     - form: Celivren
       instead: Kelivren
@@ -9191,6 +9200,285 @@ data:
     - form: oer
       instead: or
       why: "respelled to Pronouncing Thalorna: the same sound, spelled by the guide"
+    - form: Dunith
+      instead: Dùnith
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Dunrun
+      instead: Dùnrun
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Dunred
+      instead: Dùnred
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Dunwald
+      instead: Dùnwald
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Dunmund
+      instead: Dùnmund
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Dunrik
+      instead: Dùnrik
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Browning
+      instead: Brauning
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Dunwell
+      instead: Dùnwell
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Osgood
+      instead: Osgùd
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Somervell
+      instead: Sòmòrvell
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Wigmore
+      instead: Wigmor
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Ravenwell
+      instead: Reivònwell
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Hushwell
+      instead: Hùshwell
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Greimore
+      instead: Greimor
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Highmore
+      instead: Haimor
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Ravenmore
+      instead: Reivònmor
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Highden
+      instead: Haiden
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Ravenden
+      instead: Reivònden
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Highdon
+      instead: Haidon
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Somerton
+      instead: Sòmòrton
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Brownli
+      instead: Braunli
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Chilmore
+      instead: Chilmor
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Dunwik
+      instead: Dùnwik
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Dunmore
+      instead: Dùnmor
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Wreimon
+      instead: Reimon
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Aldorvale
+      instead: Aldorveil
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Dunmere
+      instead: Dùnmir
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Hallowwood
+      instead: Hallowwùd
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Highfold
+      instead: Haifold
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Hushwood
+      instead: Hùshwùd
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Ironfells
+      instead: Aiòrnfells
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Kingshollow
+      instead: Kings-hollow
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Ravenmoor
+      instead: Reivònmuur
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Stonihaugh
+      instead: Stonihaa
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Stormplain
+      instead: Stormplein
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Sunderfells
+      instead: Sùndòrfells
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Sunderwiind
+      instead: Sùndòrwiind
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Sunnerslade
+      instead: Sunnersleid
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Threndale
+      instead: Threndeil
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Vargate
+      instead: Vargeit
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Wreimouth
+      instead: Reimauth
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Avis
+      instead: Eivis
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Maud
+      instead: Maad
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Nethermoot Hollow
+      instead: Nethermuut Hollow
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Rowena
+      instead: Rowina
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Vardanreach
+      instead: Vardanriich
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Kaermouth
+      instead: Kaermauth
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Koldmere
+      instead: Koldmir
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Brownwell
+      instead: Braunwell
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Somerli
+      instead: Sòmòrli
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Stormwood
+      instead: Stormwùd
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Highwood
+      instead: Haiwùd
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Nordmoor
+      instead: Nordmuur
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Reedgill
+      instead: Riidgill
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Ravenkeld
+      instead: Reivònkeld
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Stoneholt
+      instead: Stonholt
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Pinehollow
+      instead: Painhollow
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Hazelbrake
+      instead: Heizòlbreik
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Kineglen
+      instead: Kain-glen
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Gullstone
+      instead: Gùllston
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Staghall
+      instead: Stag-hall
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Wolfgate
+      instead: Wolfgeit
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Aldermire
+      instead: Aldermair
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Gorsering
+      instead: Gorsring
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Brambledene
+      instead: Bramblediin
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Aldorhaugh
+      instead: Aldorhaa
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Ashslade
+      instead: Ashsleid
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Sunnerdale
+      instead: Sunnerdeil
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Ravenhaugh
+      instead: Reivònhaa
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Hallowdale
+      instead: Hallowdeil
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Nordhaugh
+      instead: Nord-haa
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Ironhollow
+      instead: Aiòrnhollow
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Stonislade
+      instead: Stonisleid
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Greihaugh
+      instead: Greihaa
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Hushbek
+      instead: Hùshbek
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Dunwater
+      instead: Dùnwater
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Sunderford
+      instead: Sùndòrford
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Dunwood
+      instead: Dùnwùd
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Wreidale
+      instead: Reideil
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Brindale
+      instead: Brindeil
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Hushmouth
+      instead: Hùshmauth
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Greimouth
+      instead: Greimauth
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Koldhaugh
+      instead: Kold-haa
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Kaerhaugh
+      instead: Kaerhaa
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Thornslade
+      instead: Thornsleid
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Ravenwold
+      instead: Reivònwold
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Ashvale
+      instead: Ashveil
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Goldleaf
+      instead: Goldliif
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Greimoor
+      instead: Greimuur
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Tradewind
+      instead: Treidwind
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Irongate
+      instead: Aiòrn-geit
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Sundergate
+      instead: Sùndòrgeit
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
+    - form: Wrei
+      instead: Rei
+      why: "respelled to Pronouncing Thalorna: the guide gives the name the sound it looks to have"
   writing:
     paradigms:
       - {verb: spiik, I: spiik, thou: spiikest, heSheIt: spiiketh, plural: spiiken}
@@ -9365,7 +9653,7 @@ guide, including stress across the complete name.
 
 **The vowels.** _a_, _e_ and _i_ carry most names, with _o_ in _God-_ and _Os-_.
 
-**Shape.** A coined word or name carries no apostrophe and no hyphen in its roman; its parts are written as one word.
+**Shape.** A coined word or name carries no apostrophe in its roman, and its parts are written as one word. A hyphen stands between two parts only where their meeting letters would otherwise read as one of the guide's letter groups, such as _sh_, _gh_, _dh_ or _ng_: _Kings-hollow_ has an _s_ and then an _h_, not the _sh_ of _ship_. The hyphen adds no sound and no second stress.
 
 **The consonants.** _w_, _th_, _d_, _l_, _r_, _f_ and _g_ are common. The hard
 sound is always written _k_, as in _Kuth-_ and _-rik_.
@@ -9411,7 +9699,9 @@ takes -es, as lò́vòrzes from lòvòrz.
 Other elisions omit the apostrophe and spell what is said: English o'er is
 Eilwìthi or. Apostrophes are not Eilwìthi characters.
 
-There are no hyphenated words. An established joined form is written as one
+A word carries no hyphen. A name carries one only between two parts whose
+meeting letters would otherwise read as one of the guide's letter groups, as
+Kings-hollow and Stag-hall do. An established joined form is written as one
 word, as kà́ndòllait; descriptive combinations remain separate words, as
 swiit smelìng, fùl fed and eil waif. The older register comes from sentence
 structure and familiar words. Avoid contracted negatives. Recorded vocabulary
@@ -9695,11 +9985,11 @@ The harvest song and the crossroads charm above are four-beat couplets.
 
 Names on Eilwìth use the authoritative spellings given in the register. Every name follows the guide. The island's people name by compounding, and the same small stock of elements serves places, people and families.
 
-**A place name is a compound of quality and ground.** The first part says what the place is like or whose it is; the last says what kind of ground it is. _[[place-ashford|Ashford]]_ is a crossing by the ash trees, _[[place-brynwold|Brinwold]]_ the upland of the hills, _[[place-wyndmarch|The Wiindmarch]]_ the border country of the narrow ways, _[[place-stonyhaugh|Stonihaugh]]_ the stony river meadow, _[[place-coldbeck|Koldbek]]_ the cold stream, _[[place-threndale|Threndale]]_ the valley of lament, and _[[place-greywater|Greiwater]]_ the gray river. A joining _s_ marks ownership, as in _[[place-kingsholow|Kingshollow]]_.
+**A place name is a compound of quality and ground.** The first part says what the place is like or whose it is; the last says what kind of ground it is. _[[place-ashford|Ashford]]_ is a crossing by the ash trees, _[[place-brynwold|Brinwold]]_ the upland of the hills, _[[place-wyndmarch|The Wiindmarch]]_ the border country of the narrow ways, _[[place-stonyhaugh|Stonihaa]]_ the stony river meadow, _[[place-coldbeck|Koldbek]]_ the cold stream, _[[place-threndale|Threndeil]]_ the valley of lament, and _[[place-greywater|Greiwater]]_ the gray river. A joining _s_ marks ownership, as in _[[place-kingsholow|Kings-hollow]]_.
 
 **A given name is two elements set together,** and a feminine name often closes on _-a_, _-ith_ or _-rith_: _Leofred_, _Harred_, _Aldwald_, _Hildwiin_, _Edrun_.
 
-**A byname is usually a place.** The family of a farm, a spring or a clearing takes its name: _Chilton_, _Barnwell_, _Helmsli_, _Ashbi_, _Winwik_. A byname closing on _-ing_ marks kin, as _Harding_ and _Browning_ do, and one closing on _-ling_ marks the small or the young, as _Greiling_ does.
+**A byname is usually a place.** The family of a farm, a spring or a clearing takes its name: _Chilton_, _Barnwell_, _Helmsli_, _Ashbi_, _Winwik_. A byname closing on _-ing_ marks kin, as _Harding_ and _Brauning_ do, and one closing on _-ling_ marks the small or the young, as _Greiling_ does.
 
 **Some names stand outside the element pattern.** The realm names in _-ath_ and _-eth_ (_Aldorath_, _Ondareth_, _[[place-veldareth|Veldareth]]_), _Eilwìth_ itself, and names associated with [[lore-vardain|the Vardain]], the [[lore-flkkhazar|Khazár Folk]], Élavendri or Nordmal need not be built from the island's naming elements. The register gives each Eilwìthi form and its origin or reason. Names outside the element pattern follow the guide too. A new name for the island is built from the listed elements, or it is entered there with its reason and a pronounceable Eilwìthi spelling.
 
@@ -9751,7 +10041,7 @@ counting.
 - **Stands** says where in a name the element may stand. `first` opens a name or stands inside it, `last` closes it, `either` does both, and `link` is a joining letter that stands between two parts and never begins or ends a name.
 - **Sense** is what the element means.
 - **Example** is a registered name built with it.
-- **Built from** joins the elements of a name with `+`. The parts, written one after another, spell the name. A letter that falls double where two parts meet is written once, so `hard` + `den` is Harden.
+- **Built from** joins the elements of a name with `+`. The parts, written one after another, spell the name, with a hyphen where the **Shape** rule calls for one: `king` + `s` + `hollow` is Kings-hollow. A letter that falls double where two parts meet is written once, so `hard` + `den` is Harden.
 
 ## Scope
 
@@ -9766,7 +10056,7 @@ GROUP BY kind ORDER BY CASE kind WHEN 'types' THEN 0 WHEN 'folders' THEN 1 WHEN 
 
 ## Making names
 
-**A place name is a compound of what the ground is and what stands on it.** One element says the quality or the owner, a second says the kind of ground: `ash` + `ford` is a crossing by the ash trees, `kold` + `bek` a cold stream, `stony` + `haugh` a stony river meadow. A joining `s` carries ownership, as in Kingshollow.
+**A place name is a compound of what the ground is and what stands on it.** One element says the quality or the owner, a second says the kind of ground: `ash` + `ford` is a crossing by the ash trees, `kold` + `bek` a cold stream, `stoni` + `haa` a stony river meadow. A joining `s` carries ownership, as in Kings-hollow.
 
 **A given name is two elements of the old stock set together,** one for the quality and one for the strength it promises: `leof` + `red`, `hild` + `mund`. A feminine name often closes on `a`, or on `ith` or `rith`.
 

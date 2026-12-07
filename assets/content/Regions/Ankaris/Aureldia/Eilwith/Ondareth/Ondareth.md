@@ -42,7 +42,7 @@ The republic holds the whole land directly, and no lord stands between its farms
 [[place-thornbury|Thornburi]]
 : the seat, a city of ten thousand, the chief harbor and the Senate's house.
 
-[[place-kaermouth|Kaermouth]]
+[[place-kaermouth|Kaermauth]]
 : the legion's town at the river mouth of the northern frontier, facing the Peshtar forest.
 
 [[place-stonyford|Stoniford]]
@@ -50,19 +50,19 @@ The republic holds the whole land directly, and no lord stands between its farms
 
 ## Current Situation {#present}
 
-- **The frontier.** Tribes of the Peshtar forest burned two of the watch-burgs north of [[place-kaermouth|Kaermouth]] in the autumn, and the legion's commander, [[being-godstanhrdl|Godstan Hardli]], wants another legion raised and sent north for the spring. The Senate has voted him the men and not the money.
+- **The frontier.** Tribes of the Peshtar forest burned two of the watch-burgs north of [[place-kaermouth|Kaermauth]] in the autumn, and the legion's commander, [[being-godstanhrdl|Godstan Hardli]], wants another legion raised and sent north for the spring. The Senate has voted him the men and not the money.
 - **The northern water.** Stormveld's jarls took an Ondarethan coaster off the Nordfells in the autumn, cargo and crew, and the shipping houses of Thornburi want the fleet sent north ([[affiliation-jrldmstrmvld|Jarldom of Stormveld]]).
-- **The call.** Every Ondarethan hull bound for the mainland still calls first at [[place-ravenmoor|Ravenmoor]], and the shipping houses still complain of it to the Senate, which still sends envoys to [[place-veldareth|Veldareth]] about it.
+- **The call.** Every Ondarethan hull bound for the mainland still calls first at [[place-ravenmoor|Reivònmuur]], and the shipping houses still complain of it to the Senate, which still sends envoys to [[place-veldareth|Veldareth]] about it.
 
 ## Roads and Trade {#roads-and-trade}
 
-The coast road runs the length of the shore from Kaermouth through Thornburi to the south coast, where it meets the road west from [[place-dunavarre|Dúnavarre]] at Veldareth. Short roads climb from each river mouth to the upland, and the busiest of them goes up from Thornburi across the republic to Stoniford and on along a stretch of the old Crown Road toward the lake.
+The coast road runs the length of the shore from Kaermauth through Thornburi to the south coast, where it meets the road west from [[place-dunavarre|Dúnavarre]] at Veldareth. Short roads climb from each river mouth to the upland, and the busiest of them goes up from Thornburi across the republic to Stoniford and on along a stretch of the old Crown Road toward the lake.
 
-The coast lives by carrying. Ondarethan coasters work the island's shores from the Nordfells to Wreimouth, and the larger hulls cross to the mainland by way of Ravenmoor. Fish, hides, highland horses and wool go out; iron, wine, cloth and coin come in. A few merchant houses hold old terms with Peshtar clans and trade salt and metal for cattle at the forest edge.
+The coast lives by carrying. Ondarethan coasters work the island's shores from the Nordfells to Reimauth, and the larger hulls cross to the mainland by way of Reivònmuur. Fish, hides, highland horses and wool go out; iron, wine, cloth and coin come in. A few merchant houses hold old terms with Peshtar clans and trade salt and metal for cattle at the forest edge.
 
 ## Dangers {#dangers}
 
-The fog is the coast's first danger. Ships miss the harbor mouths in it, and travelers on the coast road lose the road where it crosses the river flats. North of Kaermouth the danger is the forest: the burned country between the last watch-burg and the trees belongs to nobody, and raiding parties cross it in both directions.
+The fog is the coast's first danger. Ships miss the harbor mouths in it, and travelers on the coast road lose the road where it crosses the river flats. North of Kaermauth the danger is the forest: the burned country between the last watch-burg and the trees belongs to nobody, and raiding parties cross it in both directions.
 
 ## See Also {#see-also}
 

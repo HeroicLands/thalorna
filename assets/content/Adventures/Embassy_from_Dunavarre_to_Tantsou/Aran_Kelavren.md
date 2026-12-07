@@ -397,7 +397,7 @@ The return
 : An expedition comes back with a report instead of the promised artifact. Aran must account for his offer at court and asks the travelers to set out exactly what they agreed to do and what they learned.
 
 The Synod's courier
-: A courier from [[place-ravenmoor|Ravenmoor]] brings Aran letters from the Elder Marendos who opposed the embassy, asking for a full account of the offer made at [[place-beravel|Péravel]]. Aran asks the party to help him write one that tells the truth and gives them nothing to use.
+: A courier from [[place-ravenmoor|Reivònmuur]] brings Aran letters from the Elder Marendos who opposed the embassy, asking for a full account of the offer made at [[place-beravel|Péravel]]. Aran asks the party to help him write one that tells the truth and gives them nothing to use.
 
 :::secret {title="Further hooks"}
 [[being-marricharavrel|Marrik Háravrel]] deliberately confides his office as Spymaster only to Aran. [[being-loristaravel|Loris Taravel]] has discovered it independently; neither Aran nor Marrik knows of that discovery.

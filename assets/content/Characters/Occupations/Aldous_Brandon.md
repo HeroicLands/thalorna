@@ -415,7 +415,7 @@ The harbor smiths buy from him directly. The senator's steward who leases him th
 ## Plot Hooks
 
 A forge without fuel
-: An armorer supplying the legion at [[place-kaermouth|Kaermouth]] offers Aldous an unpaid treasury order for a kiln's whole yield. The fleet's smiths offer coin for the same sacks. Aldous needs someone to establish whether the treasury order can buy this month's cutting rights.
+: An armorer supplying the legion at [[place-kaermouth|Kaermauth]] offers Aldous an unpaid treasury order for a kiln's whole yield. The fleet's smiths offer coin for the same sacks. Aldous needs someone to establish whether the treasury order can buy this month's cutting rights.
 
 The marked coppice
 : A cutting crew is marking the young trees beside Aldous's kilns for ship timber. He asks for the lease to be read before the axes start; the ground's rent and the right to its standing wood are separate promises.

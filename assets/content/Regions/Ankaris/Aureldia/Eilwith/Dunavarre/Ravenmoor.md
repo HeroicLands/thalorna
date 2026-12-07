@@ -1,6 +1,6 @@
 ---
 shortcode: ravenmoor
-name: {full: Ravenmoor}
+name: {full: Reivònmuur}
 type: place
 subType: settlement
 description: "The seat of the Synod and the mandatory first port of call for every ship crossing between Eilwìth and the mainland—where the Arcane Order inspects the island's entire commerce, and takes particular interest in anything magical."
@@ -18,22 +18,22 @@ data:
   notes: "The seat of the Synod and the mandatory first port of call for every ship crossing between Eilwìth and the mainland—where the Arcane Order inspects the island's entire commerce, and takes particular interest in anything magical."
 ---
 
-Ravenmoor stands on [[place-eilwith|Eilwìth]]'s south-eastern coast where the open moor that gives it its name breaks
+Reivònmuur stands on [[place-eilwith|Eilwìth]]'s south-eastern coast where the open moor that gives it its name breaks
 off into a deep sheltered anchorage. Thirty-five hundred people, the seat of the
 [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]], and the seat of the [[affiliation-dunavarsynod|Synod]].
 
-It is not the kingdom's busiest harbor—[[place-wraymouth|Wreimouth]] handles far more tonnage—but
+It is not the kingdom's busiest harbor—[[place-wraymouth|Reimauth]] handles far more tonnage—but
 it is the one every ship must enter. In the hall of the Synod the last king's chair stands at the head of the room, kept and never filled ([[lore-dunavarresynod|the Mages Take Dúnavarre]]).
 
 ## Politics {#present}
 
-Ravenmoor is the Synod's town, and its politics are the Synod's. The closed session sits in the last king's hall under the Prime Marendos, [[being-velisndorrvl|Velisande Orravel]], and the realm's officers keep their offices around the harbor: the Warden of the Ports, [[being-taliravenvl|Talira Venavel]], at the inspection quay, the Justiciar, [[being-ardelvornvl|Ardel Voranvel]], in the temple court of [[affiliation-ardavon|Árdavon]], and the Bursar, [[being-halvrasenvl|Halvra Senavel]], in the counting-house beside the hall. This season the session is divided over the war on the [[affiliation-saelvri|Seilvri]]: the [[affiliation-justbladeordr|Order of the Just Blade]] asks for a final campaign into [[place-teilvari|Teilvari]], and the Bursar asks what it will cost ([[lore-saelvricrusade|The Seilvri Crusade]]). The Sekeros, [[being-torvinasmvrn|Torvin Asmavren]], spends his evenings in the harbor taverns, where the [[affiliation-umbralcourt|Umbral Court]] is said to keep its ears.
+Reivònmuur is the Synod's town, and its politics are the Synod's. The closed session sits in the last king's hall under the Prime Marendos, [[being-velisndorrvl|Velisande Orravel]], and the realm's officers keep their offices around the harbor: the Warden of the Ports, [[being-taliravenvl|Talira Venavel]], at the inspection quay, the Justiciar, [[being-ardelvornvl|Ardel Voranvel]], in the temple court of [[affiliation-ardavon|Árdavon]], and the Bursar, [[being-halvrasenvl|Halvra Senavel]], in the counting-house beside the hall. This season the session is divided over the war on the [[affiliation-saelvri|Seilvri]]: the [[affiliation-justbladeordr|Order of the Just Blade]] asks for a final campaign into [[place-teilvari|Teilvari]], and the Bursar asks what it will cost ([[lore-saelvricrusade|The Seilvri Crusade]]). The Sekeros, [[being-torvinasmvrn|Torvin Asmavren]], spends his evenings in the harbor taverns, where the [[affiliation-umbralcourt|Umbral Court]] is said to keep its ears.
 
-Ravenmoor keeps one of the island's five [[affiliation-panepistmm|Epistémion]] chapterhouses, in the same close as the Synod's hall, and the Synod's Kosthemoi are taught there.
+Reivònmuur keeps one of the island's five [[affiliation-panepistmm|Epistémion]] chapterhouses, in the same close as the Synod's hall, and the Synod's Kosthemoi are taught there.
 
 ## The Compulsory Call
 
-The Synod **requires every vessel crossing between the mainland and Eilwìth to put in at Ravenmoor
+The Synod **requires every vessel crossing between the mainland and Eilwìth to put in at Reivònmuur
 first**: inbound before it may proceed to any other port on the island, outbound before it may leave for
 the mainland. There are no exceptions worth the name, and the requirement applies to Ondarethan,
 Aldorathi and Stormveld shipping exactly as it applies to foreigners. The Synod instituted the call in 660 AF, the year the Nordmen took the north of the island ([[lore-stormveldtkn|the Taking of Stormveld]]), in the name of a coast that had just been invaded.
@@ -61,7 +61,7 @@ over it. It does not need to. Its instrument is the thing every ruler on Eilwìt
 inestimable and their rulers know it: a court mage's knowledge, judgment and power are advantages no
 neighbor without one can match, and every person of consequence wants one. They are not neutral
 scholars for hire. They are members of an order, and on Eilwìth that order answers to the **Synod at
-Ravenmoor**, which is its central chantry for the whole island.
+Reivònmuur**, which is its central chantry for the whole island.
 
 So the first sanction is simply **withdrawal**. Word goes out to the Arcane Order in the offending realm, and
 its advisors take their leave—courteously, with proper notice, giving reasons that are impeccable and
@@ -77,7 +77,7 @@ proposition from detaining a man, and that the Synod's courtesy has been a choic
 **If shunning does not produce compliance**, the misfortunes begin. A harvest fails where it had every
 reason not to. A sickness moves through the stock, or the children, that no local physician recognizes.
 A well goes bad; a season of weather arrives that the oldest farmers say they have never seen. None of
-it is ever claimed, connected or admitted, and enquiries are met at Ravenmoor with grave and
+it is ever claimed, connected or admitted, and enquiries are met at Reivònmuur with grave and
 genuine-seeming concern.
 
 **And all of it is reversible.** There is a path back, it is well understood, and it is deliberately
@@ -100,7 +100,7 @@ side of the island, obliged to send its shipping the long way round to be search
 **[[affiliation-jrldmstrmvld|Stormveld]] is outside the arrangement altogether**, and by the Synod's
 choice rather than in defiance of it. Its trade and its wars run north to the
 [[place-nrdlndsrgn|Nordlands]], not east to the Aureldian mainland, and Nordmen hulls come into the
-north coast without troubling Ravenmoor.
+north coast without troubling Reivònmuur.
 
 The Synod does not stop them because it **does not care**. The compulsory call was never really about
 customs; it is about the channel between Eilwìth and the Aureldian world—what knowledge crosses it,
@@ -115,8 +115,8 @@ what may cross. Of all the ways Eilwìth is kept insular, this is the only delib
 
 ## History {#history}
 
-Ravenmoor was the seat of the kings of Dúnavarre, and their mage advisors kept their chantry beside the hall. Over three reigns the advisors took the kings' offices one by one, and when the last king was set aside about 490 AF the Synod went on governing from the same hall, with his chair kept empty at the head of the room ([[lore-dunavarresynod|The Mages Take Dúnavarre]]). The Synod made Ravenmoor the island's compulsory port of call in 660, and the war on the Seilvri has been ordered from its hall since about 694.
+Reivònmuur was the seat of the kings of Dúnavarre, and their mage advisors kept their chantry beside the hall. Over three reigns the advisors took the kings' offices one by one, and when the last king was set aside about 490 AF the Synod went on governing from the same hall, with his chair kept empty at the head of the room ([[lore-dunavarresynod|The Mages Take Dúnavarre]]). The Synod made Reivònmuur the island's compulsory port of call in 660, and the war on the Seilvri has been ordered from its hall since about 694.
 
 ## See Also {#see-also}
 
-- [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] · [[place-wraymouth|Wreimouth]] · [[place-eilwith|Eilwìth]]
+- [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] · [[place-wraymouth|Reimauth]] · [[place-eilwith|Eilwìth]]

@@ -3,7 +3,7 @@ shortcode: nnfrdsshmn
 name: {full: Shaman of the Nine Fords}
 type: being
 subType: npc
-description: "A shaman of the forest clans around Nethermoot Hollow, who judges inheritance, bloodprice and ritual for her clan and keeps the seasonal gathering at the stone circle."
+description: "A shaman of the forest clans around Nethermuut Hollow, who judges inheritance, bloodprice and ritual for her clan and keeps the seasonal gathering at the stone circle."
 tags: []
 data:
   icon: icon-person
@@ -419,7 +419,7 @@ Each clan of the nine fords is ruled by its war-chief and its shaman together, a
 
 **The training.** She learns the clan's rites, the named spirits of its springs, groves and stones, and the paths between them, from the shaman before her.
 
-**The old moot.** The clans heard their disputes of inheritance and bloodprice under the oaks of [[place-nethermootholw|Nethermoot Hollow]], with the shamans and war-chiefs together, and buried their dead at the foot of the trees. No one moots there, and the shamans hold their judgments at the stone circle.
+**The old moot.** The clans heard their disputes of inheritance and bloodprice under the oaks of [[place-nethermootholw|Nethermuut Hollow]], with the shamans and war-chiefs together, and buried their dead at the foot of the trees. No one moots there, and the shamans hold their judgments at the stone circle.
 
 **Now.** The shamans of the stone circles say that [[being-nanwithkrake|Brodet]], once a shaman of the nine fords, broke the oldest rule of their order, that the dead are given to the earth and to no one else, and that her work draws something worse than a witch to the hollow.
 

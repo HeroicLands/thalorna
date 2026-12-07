@@ -3,7 +3,7 @@ shortcode: wilriksunder
 name: {full: Sergeant Wilrik}
 type: being
 subType: npc
-description: The sergeant leading Kaerwiind’s relief patrol to Sunderwiind, who counts his people at every turn.
+description: The sergeant leading Kaerwiind’s relief patrol to Sùndòrwiind, who counts his people at every turn.
 tags: []
 data:
   icon: icon-person
@@ -40,7 +40,7 @@ Sergeant Wilrik is a 38-year-old man of 5'10" and medium build, with weathered, 
 
 **Relief Patrol Sergeant.**
 
-Sergeant Wilrik leads the relief patrol from [[place-caerwynd|Kaerwiind]] to [[place-sunderwynd|Sunderwiind]]. He knows the patrol’s names and the load assigned to each soldier.
+Sergeant Wilrik leads the relief patrol from [[place-caerwynd|Kaerwiind]] to [[place-sunderwynd|Sùndòrwiind]]. He knows the patrol’s names and the load assigned to each soldier.
 
 ## Background
 
@@ -77,5 +77,5 @@ His patrol relieves Captain [[being-aldmundhardwik|Aldmund Hardwik]]’s post.
 3. The patrol needs a guide to bring its wounded back through the gorge.
 
 :::secret {title="The adventure’s truth"}
-The relief is taken shortly before the adventurers arrive. Wilrik hangs alive in the cistern with three of his men and two of the garrison. A patrolman in the pine calls for him, and his answer proves the voices belong to living people. Once lowered, he identifies the survivors. See [[scenario-hangingdead|The Hanging Dead of the Ironfells]]{.show}.
+The relief is taken shortly before the adventurers arrive. Wilrik hangs alive in the cistern with three of his men and two of the garrison. A patrolman in the pine calls for him, and his answer proves the voices belong to living people. Once lowered, he identifies the survivors. See [[scenario-hangingdead|The Hanging Dead of the Aiòrnfells]]{.show}.
 :::

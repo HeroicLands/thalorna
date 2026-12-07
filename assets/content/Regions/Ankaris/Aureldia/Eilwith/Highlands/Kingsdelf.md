@@ -35,7 +35,7 @@ A digger paid by the scholar of the [[affiliation-panepistmm|Epistémion]] who b
 
 ## Dangerous Neighbors {#dangerous-neighbors}
 
-The nest at Ravenkeld, in the gorges of the Highlands' northern edge, raids the same steadings from the other side, and the two nests fight each other where their raiders meet. The senators' stewards want the peaks quiet and their own houses safe, and they will not pay for a party to stir the quarry up.
+The nest at Reivònkeld, in the gorges of the Highlands' northern edge, raids the same steadings from the other side, and the two nests fight each other where their raiders meet. The senators' stewards want the peaks quiet and their own houses safe, and they will not pay for a party to stir the quarry up.
 
 ## What a Party Finds {#what-a-party-finds}
 

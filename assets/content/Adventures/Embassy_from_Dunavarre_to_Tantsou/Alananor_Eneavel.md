@@ -44,7 +44,7 @@ Alananor Enéavel prepares the medicines of the embassy from [[place-dunavarre|D
 
 ## Background
 
-The [[affiliation-dunavarsynod|Dúnavarre Synod]] licenses his art as it licenses physic and letters, and he kept a licensed shop near the harbor at [[place-ravenmoor|Ravenmoor]] until the Synod named him to the mission.
+The [[affiliation-dunavarsynod|Dúnavarre Synod]] licenses his art as it licenses physic and letters, and he kept a licensed shop near the harbor at [[place-ravenmoor|Reivònmuur]] until the Synod named him to the mission.
 
 He works with [[being-nhelynvelthravel|Nelin Vélthravel]], the embassy's physician: Nelin prescribes and Alananor prepares. His cases travel in a wagon of their own, and the stores in them have to last until the embassy reaches a market that sells what he needs.
 
@@ -56,7 +56,7 @@ Alananor is precise, proud of his craft and short with anyone who interrupts it.
 
 ### Motivation
 
-He wants the embassy to reach Tantsou and come home without losing anyone to a fever he could have treated. He wants to see the plants of the east and learn what the Tantsou apothecaries know that Ravenmoor does not.
+He wants the embassy to reach Tantsou and come home without losing anyone to a fever he could have treated. He wants to see the plants of the east and learn what the Tantsou apothecaries know that Reivònmuur does not.
 
 ### Strengths
 
@@ -90,7 +90,7 @@ None he names.
 2. **The light cask.** A cask of distilled spirit, which Alananor uses to draw his tinctures, comes up light at [[place-beravel|Péravel]]. He asks the party to find out who has been at his stores before he has to ask the steward for money to replace it.
 
 :::secret {title="What the Game Master knows"}
-Alananor feels that the embassy takes his work for granted, and he resents it. Nobody has thanked him for a cure since the embassy left Ravenmoor, and he keeps count. Someone who offers him the recognition he lacks can turn him against the mission.
+Alananor feels that the embassy takes his work for granted, and he resents it. Nobody has thanked him for a cure since the embassy left Reivònmuur, and he keeps count. Someone who offers him the recognition he lacks can turn him against the mission.
 
 The spirit goes to [[being-lheteklarnavel|Letek Larnavel]], who drinks it.
 

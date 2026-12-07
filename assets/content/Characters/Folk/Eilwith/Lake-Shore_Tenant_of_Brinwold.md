@@ -3,7 +3,7 @@ shortcode: brnwldtnnt
 name: {full: Lake-Shore Tenant of Brinwold}
 type: being
 subType: npc
-description: "A tenant of the Brinwold manors at the north end of Lake Eilìssa, who fishes and cuts reed off the shore under the manor's old terms and answers Koldmere's boats from the shingle."
+description: "A tenant of the Brinwold manors at the north end of Lake Eilìssa, who fishes and cuts reed off the shore under the manor's old terms and answers Koldmir's boats from the shingle."
 tags: []
 data:
   icon: icon-person
@@ -415,21 +415,21 @@ A Lake-Shore Tenant of Brinwold is a man of about forty-four, 5'8" and medium bu
 
 **Tenant of a [[place-brynwold|Brinwold]] manor on the north shore of [[place-eilissa|Lake Eilìssa]]. Fishes and cuts reed under the manor's old terms.**
 
-At the northern end of Lake Eilìssa, where Brinwold's hills come down to the water under [[place-sunderfells|the Sunderfells]], the Brinwold manors hold the shore and claim the reed-beds and the fishing off it. Their tenants fish the bays, cut the reed and pay their lords rents in kind under terms older than the [[affiliation-kngdmldrth|Kingdom of Aldorath]]. Across the beds the reed-cutters of the free village of [[place-koldmere|Koldmere]] claim the same water, and nets are cut on both shores every summer.
+At the northern end of Lake Eilìssa, where Brinwold's hills come down to the water under [[place-sunderfells|the Sùndòrfells]], the Brinwold manors hold the shore and claim the reed-beds and the fishing off it. Their tenants fish the bays, cut the reed and pay their lords rents in kind under terms older than the [[affiliation-kngdmldrth|Kingdom of Aldorath]]. Across the beds the reed-cutters of the free village of [[place-koldmere|Koldmir]] claim the same water, and nets are cut on both shores every summer.
 
 ## Background
 
 **The terms.** He holds his strip of shore on the uplands' lighter and older terms: little labor service, heavy rents in kind and customs nobody has rewritten. He owes reed and fish to his lord, not service in arms.
 
-**The beds.** He cuts reed and sets nets on beds Koldmere also claims, and he finds his own lines cut as often as he hears of Koldmere's.
+**The beds.** He cuts reed and sets nets on beds Koldmir also claims, and he finds his own lines cut as often as he hears of Koldmir's.
 
-**Now.** The manors have impounded two Koldmere boats taken on the disputed beds this winter and refuse to return them without the reed they claim. At the same time the vale's lords want men from the uplands for the levy of [[place-wyndmarch|the Wiindmarch]], and the hill parishes are waiting to see whether their lords press them.
+**Now.** The manors have impounded two Koldmir boats taken on the disputed beds this winter and refuse to return them without the reed they claim. At the same time the vale's lords want men from the uplands for the levy of [[place-wyndmarch|the Wiindmarch]], and the hill parishes are waiting to see whether their lords press them.
 
 ## Psyche
 
 ### Personality
 
-He is stubborn, close-mouthed and proud of his old terms, and he distrusts anything that comes across the beds under Koldmere's banner.
+He is stubborn, close-mouthed and proud of his old terms, and he distrusts anything that comes across the beds under Koldmir's banner.
 
 ### Motivation
 
@@ -441,7 +441,7 @@ He knows the bays, the beds and the weather on the water, and he handles a boat 
 
 ### Weaknesses
 
-He takes every cut line for Koldmere's work, and he does not believe a word a Koldmere reeve says.
+He takes every cut line for Koldmir's work, and he does not believe a word a Koldmir reeve says.
 
 ## Social
 
@@ -451,12 +451,12 @@ He takes every cut line for Koldmere's work, and he does not believe a word a Ko
 
 ## Plot Hooks
 
-1. **The impounded boats.** A tenant who helped take Koldmere's boats this winter wants a stranger to carry his manor's terms across the beds: the boats come back when the reed does.
+1. **The impounded boats.** A tenant who helped take Koldmir's boats this winter wants a stranger to carry his manor's terms across the beds: the boats come back when the reed does.
 2. **The night on the shingle.** A tenant whose moored boat had its line cut hires a party to sit a night watch over the shore and see who comes through the reeds.
 3. **The levy and the terms.** A tenant whose lord is pressed for men for the Wiindmarch's levy wants witnesses who can say before his lord what the old terms of the shore require of him.
 
 :::secret {title="The other cut lines"}
-Not every cut net on Koldmere's beach is the work of the nest. Brinwold's tenants cut Koldmere's lines on the disputed beds in summer, as Koldmere's cutters cut theirs, and about half the damage on both shores is human. A tenant who has cut lines keeps it from his own lord as well as from Koldmere, and the clean cuts left by [[lore-grukaraelwyth|the Grukar of Eilwìth]] at [[place-reedgill|Reedgill]] cover his. See [[scenario-reedgillnets|Nets from Both Shores]]{.show}.
+Not every cut net on Koldmir's beach is the work of the nest. Brinwold's tenants cut Koldmir's lines on the disputed beds in summer, as Koldmir's cutters cut theirs, and about half the damage on both shores is human. A tenant who has cut lines keeps it from his own lord as well as from Koldmir, and the clean cuts left by [[lore-grukaraelwyth|the Grukar of Eilwìth]] at [[place-reedgill|Riidgill]] cover his. See [[scenario-reedgillnets|Nets from Both Shores]]{.show}.
 
-**Hook: the marked net.** A tenant who cut Koldmere lines last summer wants the party's evidence from the nest to show only the nest's work, and offers the party a safe landing on his shingle in return for leaving his share out of the account.
+**Hook: the marked net.** A tenant who cut Koldmir lines last summer wants the party's evidence from the nest to show only the nest's work, and offers the party a safe landing on his shingle in return for leaving his share out of the account.
 :::

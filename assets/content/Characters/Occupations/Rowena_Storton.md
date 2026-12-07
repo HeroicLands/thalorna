@@ -1,9 +1,9 @@
 ---
 shortcode: rowenstrtn
-name: {full: Rowena Storton}
+name: {full: Rowina Storton}
 type: being
 subType: npc
-description: "Rowena Storton trains birds for a wealthy household in Ravenmoor."
+description: "Rowina Storton trains birds for a wealthy household in Reivònmuur."
 tags: [guilded, tradesfolk]
 data:
   icon: icon-person
@@ -395,19 +395,19 @@ sohl:
 
 # Appearance {#appearance}
 
-Rowena Storton is a 27-year-old woman who stands 5'7" tall and is slender. She has a heart-shaped face with wide-set cheekbones, a lined forehead, and an angular jaw that leads to a rounded chin. Her bright green eyes sit beneath expressive brows, lending her a lively gaze. A narrow nose and curved lips complete her features. She has light skin with a pale complexion. Her red hair is adorned with simple pins.
+Rowina Storton is a 27-year-old woman who stands 5'7" tall and is slender. She has a heart-shaped face with wide-set cheekbones, a lined forehead, and an angular jaw that leads to a rounded chin. Her bright green eyes sit beneath expressive brows, lending her a lively gaze. A narrow nose and curved lips complete her features. She has light skin with a pale complexion. Her red hair is adorned with simple pins.
 
 # Dossier {#dossier}
 
 **Age 27. Animal Trainer.**
 
-Rowena Storton trains birds for a wealthy household in [[place-ravenmoor|Ravenmoor]]. She teaches a call by repetition, rewards a bird for returning to her wrist and covers a cage before noise becomes distress. She carries birds to suppers as carefully as another servant carries glass.
+Rowina Storton trains birds for a wealthy household in [[place-ravenmoor|Reivònmuur]]. She teaches a call by repetition, rewards a bird for returning to her wrist and covers a cage before noise becomes distress. She carries birds to suppers as carefully as another servant carries glass.
 
-Imported birds pass through the compulsory harbor inspection. Their gift for repeating words can draw the wrong sort of attention in a town that reports every unexplained curiosity. Rowena wants the examiners to hear an ordinary lesson before they decide that a voice in a cage requires magical study.
+Imported birds pass through the compulsory harbor inspection. Their gift for repeating words can draw the wrong sort of attention in a town that reports every unexplained curiosity. Rowina wants the examiners to hear an ordinary lesson before they decide that a voice in a cage requires magical study.
 
 ## Psyche
 
-Patient with small creatures and nervous around large animals, Rowena becomes distracted when a bird attempts a new sound. She wants her charges healthy and her employers pleased. A threatened cage makes her speak more boldly than a threat to her own wages.
+Patient with small creatures and nervous around large animals, Rowina becomes distracted when a bird attempts a new sound. She wants her charges healthy and her employers pleased. A threatened cage makes her speak more boldly than a threat to her own wages.
 
 ## Social
 
@@ -416,7 +416,7 @@ The household pays her; sailors bring feed, cages and news of birds available fo
 ## Plot Hooks
 
 A lesson on the quay
-: An inspector detains a talking bird as a possible magical curiosity. Rowena asks for witnesses to a training session and for someone to carry its owner's papers while she stays to feed it.
+: An inspector detains a talking bird as a possible magical curiosity. Rowina asks for witnesses to a training session and for someone to carry its owner's papers while she stays to feed it.
 
 The household's new purchase
-: A supplier offers a rare bird from a hull whose inspection papers name only cloth. Rowena refuses delivery until the animal's passage is accounted for and asks the party to find the master before he sails.
+: A supplier offers a rare bird from a hull whose inspection papers name only cloth. Rowina refuses delivery until the animal's passage is accounted for and asks the party to find the master before he sails.

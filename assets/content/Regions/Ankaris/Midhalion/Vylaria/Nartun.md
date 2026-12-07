@@ -26,7 +26,7 @@ A priest-noble's secretary, meeting a newly arrived scholar at the gate, gives h
 
 ## Arriving {#arriving}
 
-The imperial road climbs to Nartun from the Hilen border at [[place-ashenmere|Ashenmere]], five days' carting through forest, and it is the only paved road in the kingdom. In its last miles it is lined with pilgrims' hostels, wayside shrines and the stalls of candle-sellers, and it comes out of the trees at the foot of a long wooded height with the city laid over it.
+The imperial road climbs to Nartun from the Hilen border at [[place-ashenmere|Ashenmir]], five days' carting through forest, and it is the only paved road in the kingdom. In its last miles it is lined with pilgrims' hostels, wayside shrines and the stalls of candle-sellers, and it comes out of the trees at the foot of a long wooded height with the city laid over it.
 
 The walls are gray stone, and the main gate is a deep arch under a tall block of the same stone: the chapter house of the [[affiliation-sacredflame|Order of the Sacred Flame]], with a lamp in the window over the arch that is never let go out. Knights in white surcoats with the lamp on the breast keep the gate, and they ask a stranger his business, his faith and how long he means to stay.
 
@@ -54,7 +54,7 @@ The holy city waits on a judgment. The lower city says the high priesthood will 
 
 ## Where a Party Lodges {#lodging}
 
-Pilgrims lodge in the temples' hostels along the holy road and inside the lower city, which are cheap, clean and strict: no weapons past the gate of the temple quarter, no meat on fast days, and the doors shut at the evening rite. Merchants and carters lodge at the inns on the market square, where the best is the [Charcoal Wagon]{.name data-type="place/structure"}, kept by a family of carters with kin in Ashenmere. Its innkeeper can say which temple's business is going badly, which baron is behind with his rent, and which knights drink in his back room.
+Pilgrims lodge in the temples' hostels along the holy road and inside the lower city, which are cheap, clean and strict: no weapons past the gate of the temple quarter, no meat on fast days, and the doors shut at the evening rite. Merchants and carters lodge at the inns on the market square, where the best is the [Charcoal Wagon]{.name data-type="place/structure"}, kept by a family of carters with kin in Ashenmir. Its innkeeper can say which temple's business is going badly, which baron is behind with his rent, and which knights drink in his back room.
 
 ## History {#history}
 
@@ -79,7 +79,7 @@ Every king since has been anointed and crowned in the Mother's Hall at the summi
 [[affiliation-sacredflame|Order of the Sacred Flame]]
 : the knights who hold its walls
 
-[[place-ashenmere|Ashenmere]]
+[[place-ashenmere|Ashenmir]]
 : the Hilen march-town at the foot of the holy road
 
 [[scenario-bxsldkngsrng|A Box Sealed with the King's Ring]]{.show}
@@ -87,6 +87,6 @@ Every king since has been anointed and crowned in the Mother's Hall at the summi
 
 # The Truth of Nartun {#truth .secret}
 
-The chapter house over the gate holds prisoners. Below its stables is an undercroft of cells, and in them are men and women of the Hilen march whom the knights of the Ashenmere chapel carried across the border stream by night as worshippers of the Black Flame. A temple examiner judges each one in closed session in the chapter house. Those who renounce the Black Flame are sent to work out a penance on a temple-estate in the uplands, under a new name, and their families in Hilen never hear of them again. Those who refuse stay in the undercroft.
+The chapter house over the gate holds prisoners. Below its stables is an undercroft of cells, and in them are men and women of the Hilen march whom the knights of the Ashenmir chapel carried across the border stream by night as worshippers of the Black Flame. A temple examiner judges each one in closed session in the chapter house. Those who renounce the Black Flame are sent to work out a penance on a temple-estate in the uplands, under a new name, and their families in Hilen never hear of them again. Those who refuse stay in the undercroft.
 
 The Holy Mother signs every warrant. The king has not been told, and the high priests who know keep it from him because he would stop it: a single imperial subject found in the undercroft would give the empire the quarrel with Nartun it has wanted for generations, and the king knows the legions turned back the first time only because winter came early. The rumor of the judgment in the lower city is half right. Several high priests want a king who would let the takings go on if he were told, and the king has a cousin who would.

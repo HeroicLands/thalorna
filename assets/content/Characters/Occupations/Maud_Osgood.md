@@ -1,9 +1,9 @@
 ---
 shortcode: maudosgood
-name: {full: Maud Osgood}
+name: {full: Maad Osgùd}
 type: being
 subType: npc
-description: "Maud Osgood begs near the landings of Greiwater."
+description: "Maad Osgùd begs near the landings of Greiwater."
 tags: [common-folk]
 data:
   icon: icon-person
@@ -395,28 +395,28 @@ sohl:
 
 # Appearance {#appearance}
 
-Maud Osgood is a 61-year-old woman who stands 5'5" tall and is slight of build. She has an angular face with sharp cheekbones, a broad forehead, and a narrow jaw that leads to a delicate chin. Her hooded green eyes sit beneath expressive brows, lending her a guarded gaze. A slightly upturned nose and narrow lips complete her features. She has light skin with a lightly freckled complexion. Her dark blonde hair is flowing past her shoulders.
+Maad Osgùd is a 61-year-old woman who stands 5'5" tall and is slight of build. She has an angular face with sharp cheekbones, a broad forehead, and a narrow jaw that leads to a delicate chin. Her hooded green eyes sit beneath expressive brows, lending her a guarded gaze. A slightly upturned nose and narrow lips complete her features. She has light skin with a lightly freckled complexion. Her dark blonde hair is flowing past her shoulders.
 
 # Dossier {#dossier}
 
 **Age 61. Beggar.**
 
-Maud Osgood begs near the landings of [[place-greywater|Greiwater]]. She sorts a little kindling, watches a basket or carries a message for bread when her strength permits. Her years of household service show in the way she folds a borrowed blanket and quietly puts a stranger's discarded cup out of the road.
+Maad Osgùd begs near the landings of [[place-greywater|Greiwater]]. She sorts a little kindling, watches a basket or carries a message for bread when her strength permits. Her years of household service show in the way she folds a borrowed blanket and quietly puts a stranger's discarded cup out of the road.
 
-The port's mainland hulls call at [[place-ravenmoor|Ravenmoor]] in both directions. Delays there mean fewer sailors' gifts and more families stretching their meals here. Maud shares what she can with people sleeping by the sheds and knows which doors still offer broth without a lecture.
+The port's mainland hulls call at [[place-ravenmoor|Reivònmuur]] in both directions. Delays there mean fewer sailors' gifts and more families stretching their meals here. Maad shares what she can with people sleeping by the sheds and knows which doors still offer broth without a lecture.
 
 ## Psyche
 
-Watchful and resourceful, Maud reads an impatient gesture quickly. She wants a dry night and enough food to keep working tomorrow. Weakness and cold limit what she can earn, and she resents being asked to prove that she is hungry.
+Watchful and resourceful, Maad reads an impatient gesture quickly. She wants a dry night and enough food to keep working tomorrow. Weakness and cold limit what she can earn, and she resents being asked to prove that she is hungry.
 
 ## Social
 
-Porters and other beggars exchange news and small favors with her. [[being-audryhrdng|Audri Harding]]'s clients pass the same landings; Maud can carry their messages but cannot wait unpaid all day for an answer.
+Porters and other beggars exchange news and small favors with her. [[being-audryhrdng|Audri Harding]]'s clients pass the same landings; Maad can carry their messages but cannot wait unpaid all day for an answer.
 
 ## Plot Hooks
 
 The locked shed
-: A shipowner clears a shed for goods expected from Ravenmoor, displacing the people sleeping there while the ship remains detained. Maud asks for another dry place and help negotiating access until the cargo actually arrives.
+: A shipowner clears a shed for goods expected from Reivònmuur, displacing the people sleeping there while the ship remains detained. Maad asks for another dry place and help negotiating access until the cargo actually arrives.
 
 A message before the tide
-: A sailor's household needs its bread money collected from a master leaving on the tide. Maud knows which berth and which creditor he is visiting, but cannot cross town quickly enough. She asks the party to carry the claim with her mark on it.
+: A sailor's household needs its bread money collected from a master leaving on the tide. Maad knows which berth and which creditor he is visiting, but cannot cross town quickly enough. She asks the party to carry the claim with her mark on it.

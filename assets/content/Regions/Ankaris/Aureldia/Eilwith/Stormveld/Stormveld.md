@@ -3,7 +3,7 @@ shortcode: stormveld
 name: {full: Stormveld}
 type: place
 subType: region
-description: "The land of the Jarldom of Stormveld—the fjord-cut, mountainous north of Eilwìth, an eighth of the island, held by the Vardain as Vardanreach before the Nordmen took it."
+description: "The land of the Jarldom of Stormveld—the fjord-cut, mountainous north of Eilwìth, an eighth of the island, held by the Vardain as Vardanriich before the Nordmen took it."
 tags: [region]
 data:
   demonym: Stormvelder
@@ -26,7 +26,7 @@ data:
 
 "The [[place-nrdlndsrgn|Nordlands Region]] is where my grandfather's boat came from," a [[place-stormveil|Stormveil]] harbor pilot says, bringing a Nordheim hull in past the headland, "and the plain is where I was born, and I have never been asked which one is home." He grins, and then does not. "Mind the channel. It shifts."
 
-Stormveld is the land of the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]], the north of [[place-eilwith|Eilwìth]], at the middle of its northern coast: [[place-stormplain|the Stormplain]] between [[place-nordfells|the Nordfells]] and [[place-sunderfells|the Sunderfells]]. It occupies about an eighth of the island's land area, much of it mountain, and about 150,000 people live in it.
+Stormveld is the land of the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]], the north of [[place-eilwith|Eilwìth]], at the middle of its northern coast: [[place-stormplain|the Stormplein]] between [[place-nordfells|the Nordfells]] and [[place-sunderfells|the Sùndòrfells]]. It occupies about an eighth of the island's land area, much of it mountain, and about 150,000 people live in it.
 
 The northern coast of Eilwìth, with its fjord-like inlets and rocky headlands, was taken by Nordmen about sixty years ago, seafarers from the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]], and they hold it still.
 
@@ -36,7 +36,7 @@ Fortified longhouses and harbors stand where the inlets give shelter, built to w
 
 ## The Conquest
 
-All of Stormveld was [[place-vardanreach|Vardanreach]] before the conquest: the plain, the Nordfells, the Sunderfells and the high valleys within them, held by [[lore-vardain|the Vardain]] for thousands of years. The Nordmen who took it call it Stormveld.
+All of Stormveld was [[place-vardanreach|Vardanriich]] before the conquest: the plain, the Nordfells, the Sùndòrfells and the high valleys within them, held by [[lore-vardain|the Vardain]] for thousands of years. The Nordmen who took it call it Stormveld.
 
 ## Facing North
 
@@ -70,5 +70,5 @@ Timber, thrall-worked produce and hides go north; iron, ships, men and quarrels 
 [[place-stormveil|Stormveil]]
 : the seat
 
-[[place-stormplain|The Stormplain]], [[place-nordfells|the Nordfells]], [[place-sunderfells|the Sunderfells]]
+[[place-stormplain|The Stormplein]], [[place-nordfells|the Nordfells]], [[place-sunderfells|the Sùndòrfells]]
 : its three countries

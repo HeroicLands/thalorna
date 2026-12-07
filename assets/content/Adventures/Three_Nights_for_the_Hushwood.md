@@ -1,6 +1,6 @@
 ---
 shortcode: seilvririte
-name: {full: Three Nights for the Hushwood}
+name: {full: Three Nights for the Hùshwùd}
 type: scenario
 subType: adventure
 description: An elder needs three nights among her people’s dead, while the knights who bar the wood offer strangers work on the road into the survivors’ last valleys.
@@ -17,9 +17,9 @@ data:
 
 ## Overview {#overview}
 
-[[being-neilwa|Neilwa]] needs three nights in [[place-hushwood|the Hushwood]] to keep the rite for the Seilvri killed there. [[being-arvanir|Arvanir]] cannot spare the fighters to hold it. Across the posts, [[being-merraddovvrn|Sir Merrad Dovavren]] hires scouts at [[place-kelivren|Kelivren]] for the coming road into [[place-teilvari|Teilvari]]. He also offers Arvanir a meeting under truce. The party can enter through either commission and learn what accepting it commits them to.
+[[being-neilwa|Neilwa]] needs three nights in [[place-hushwood|the Hùshwùd]] to keep the rite for the Seilvri killed there. [[being-arvanir|Arvanir]] cannot spare the fighters to hold it. Across the posts, [[being-merraddovvrn|Sir Merrad Dovavren]] hires scouts at [[place-kelivren|Kelivren]] for the coming road into [[place-teilvari|Teilvari]]. He also offers Arvanir a meeting under truce. The party can enter through either commission and learn what accepting it commits them to.
 
-The adventure runs during the preparation for the summer campaign of 720. The Hushwood lies east of the Seilvri’s remaining woods, in western Dúnavarre.
+The adventure runs during the preparation for the summer campaign of 720. The Hùshwùd lies east of the Seilvri’s remaining woods, in western Dúnavarre.
 
 ## What Is Really Happening {#what-is-really-happening}
 
@@ -63,7 +63,7 @@ Neilwa and Arvanir receive the message at the households’ gathering. Arvanir q
 
 ### A passage that can be kept
 
-The Hushwood’s paths are posted from the estate side. Merrad’s own patrol knows the time of the promised meeting. A party seeking lawful passage must obtain a specific promise: Neilwa and her escort enter without conversion, remain three nights and leave unmolested. Edrin objects to recognizing the rite; Merrad asks why a commander should let an enemy cross his line.
+The Hùshwùd’s paths are posted from the estate side. Merrad’s own patrol knows the time of the promised meeting. A party seeking lawful passage must obtain a specific promise: Neilwa and her escort enter without conversion, remain three nights and leave unmolested. Edrin objects to recognizing the rite; Merrad asks why a commander should let an enemy cross his line.
 
 **Three routes.** A witnessed truce is possible if the party persuades Merrad that keeping the dead and testing the wood’s danger serves the limited meeting he already offers. He can grant this brief passage without renouncing the campaign. Alternatively the party can guide Neilwa around the posts from Teilvari, leaving tracks and risking interception. A third choice is to disclose the attempt to the Order and keep Neilwa out. That preserves the party’s contract and leaves the field unsettled.
 
@@ -76,7 +76,7 @@ Neilwa names the dead and keeps her people’s observance. The first night tests
 **Choices and consequences.** Bring Edrin close enough to hear with Neilwa’s consent, keep him outside, or carry her account back afterward. He can witness an observance without admitting its theology. If the party fights the patrol, Neilwa must decide whether she can finish while the escort holds the approach. If she is driven out, she must return for a complete observance; no partial night creates a new shortcut.
 
 > [!WARNING]
-> Do not turn the field into an excuse to require the Seilvri’s conversion. Its dead are theirs. Their own rite settles it, as the Hushwood’s account establishes.
+> Do not turn the field into an excuse to require the Seilvri’s conversion. Its dead are theirs. Their own rite settles it, as the Hùshwùd’s account establishes.
 
 **If the party leaves.** Neilwa will not remain without protection against the posts. She withdraws with the surviving escort, and the field remains. A party that secures a promise and then abandons her has broken a particular trust, with witnesses.
 
@@ -90,7 +90,7 @@ After the third night the silence loses its hold: the field is settled, though i
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
-The muster gathers at Kelivren. The road advances in summer, the households retreat farther into Teilvari, and the Hushwood continues to draw danger. Neilwa looks for another escort while Arvanir spends the fighters he cannot replace.
+The muster gathers at Kelivren. The road advances in summer, the households retreat farther into Teilvari, and the Hùshwùd continues to draw danger. Neilwa looks for another escort while Arvanir spends the fighters he cannot replace.
 
 ## Aftermath {#aftermath}
 
@@ -102,4 +102,4 @@ The muster gathers at Kelivren. The road advances in summer, the households retr
 ## See Also {#see-also}
 
 - [[lore-saelvricrusade|The Seilvri Crusade]] · [[affiliation-saelvri|Seilvri]]
-- [[place-hushwood|The Hushwood]] · [[place-teilvari|Teilvari]] · [[place-kelivren|Kelivren]]
+- [[place-hushwood|The Hùshwùd]] · [[place-teilvari|Teilvari]] · [[place-kelivren|Kelivren]]

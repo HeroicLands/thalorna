@@ -1,6 +1,6 @@
 ---
 shortcode: koldmere
-name: {full: Koldmere}
+name: {full: Koldmir}
 type: place
 subType: settlement
 description: "A free reed-cutting and fishing village on the north-western shore of Lake Eilìssa, at the end of the lake where the village and Aldorath's Brinwold both claim the reed-beds."
@@ -15,12 +15,12 @@ data:
   packFolder: eilwith
   notes: "A free reed-cutting and fishing village on the north-western shore of Lake Eilìssa, at the end of the lake where the village and Aldorath's Brinwold both claim the reed-beds."
   government: koldmermoot
-  holder: "The villagers of Koldmere"
+  holder: "The villagers of Koldmir"
 ---
 
 ## Overview {#overview}
 
-**Koldmere** is a village of about three hundred and fifty people on the north-western shore of [[place-eilissa|Lake Eilìssa]], in [[place-cntrlhghlnds|the Central Highlands]], which no realm holds. Its name is the cold lake. It cuts reeds, fishes the bays below the moor, and stands at the end of the lake where nobody has drawn a line on the water.
+**Koldmir** is a village of about three hundred and fifty people on the north-western shore of [[place-eilissa|Lake Eilìssa]], in [[place-cntrlhghlnds|the Central Highlands]], which no realm holds. Its name is the cold lake. It cuts reeds, fishes the bays below the moor, and stands at the end of the lake where nobody has drawn a line on the water.
 
 ## The Village {#the-village}
 
@@ -32,19 +32,19 @@ The land is the villagers' own, held in small farms, with the moor above it graz
 
 ## Who Leads It {#who-leads}
 
-Koldmere governs itself by [[affiliation-koldmermoot|its own village moot]] and has no lord. The moot chooses a reed-reeve each spring to set the cutting and keep the boats, and the reeve speaks for the village to anyone who comes asking, and to the Ondarethan senators at [[place-stonyford|Stoniford]], who buy its fish and its reed. [[being-elfithwgdn|Elfith Wigden]] has been chosen four springs running.
+Koldmir governs itself by [[affiliation-koldmermoot|its own village moot]] and has no lord. The moot chooses a reed-reeve each spring to set the cutting and keep the boats, and the reeve speaks for the village to anyone who comes asking, and to the Ondarethan senators at [[place-stonyford|Stoniford]], who buy its fish and its reed. [[being-elfithwgdn|Elfith Wigden]] has been chosen four springs running.
 
 ## The Failing or the Quarrel {#present}
 
-The best reed-beds lie east of the village, across the lake's northern end under the Sunderfells, where the hill tenants of [[place-brynwold|Brinwold]] in [[affiliation-kngdmldrth|Aldorath]] claim them too. Each side cuts the other's nets and impounds the other's boats. This winter Brinwold's men took two Koldmere boats and the reed in them, and Elfith Wigden has asked the Stoniford senators to take the matter to [[place-thornbury|Thornburi]] and put the [[affiliation-repblcndrth|Republic of Ondareth]]'s weight behind the village. They have promised to, as they promise every year.
+The best reed-beds lie east of the village, across the lake's northern end under the Sùndòrfells, where the hill tenants of [[place-brynwold|Brinwold]] in [[affiliation-kngdmldrth|Aldorath]] claim them too. Each side cuts the other's nets and impounds the other's boats. This winter Brinwold's men took two Koldmir boats and the reed in them, and Elfith Wigden has asked the Stoniford senators to take the matter to [[place-thornbury|Thornburi]] and put the [[affiliation-repblcndrth|Republic of Ondareth]]'s weight behind the village. They have promised to, as they promise every year.
 
 ## What Is Seen from It {#what-is-seen}
 
-The lake runs away south-east from the beach, farther than the eye reaches; [[place-dunmere|Dunmere]], at its far tip, is a hundred miles off. On a clear day the mountains of the Sunderfells stand over the reed-beds to the north-east, and the wooded western shore runs away south. When the mist is on the water, nothing shows at all, and the boats stay drawn up.
+The lake runs away south-east from the beach, farther than the eye reaches; [[place-dunmere|Dùnmir]], at its far tip, is a hundred miles off. On a clear day the mountains of the Sùndòrfells stand over the reed-beds to the north-east, and the wooded western shore runs away south. When the mist is on the water, nothing shows at all, and the boats stay drawn up.
 
 ## The Cost of Reaching It {#cost-of-reaching-it}
 
-A track runs to Koldmere from Stoniford across the open grazing, a long day on foot and easy riding. By water a boat from Brinwold's shore makes it in an hour, and that is half the quarrel.
+A track runs to Koldmir from Stoniford across the open grazing, a long day on foot and easy riding. By water a boat from Brinwold's shore makes it in an hour, and that is half the quarrel.
 
 ## See Also {#see-also}
 

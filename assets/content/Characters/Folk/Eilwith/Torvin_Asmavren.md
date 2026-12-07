@@ -3,7 +3,7 @@ shortcode: torvinasmvrn
 name: {full: Torvin Asmavren, en: [The Sekeros]}
 type: being
 subType: npc
-description: "The Sekeros of the Dúnavarre Synod, its investigator, who hunts unlicensed magic and the Umbral Court from Ravenmoor and wants the Seilvri elder brought to the Synod alive."
+description: "The Sekeros of the Dúnavarre Synod, its investigator, who hunts unlicensed magic and the Umbral Court from Reivònmuur and wants the Seilvri elder brought to the Synod alive."
 tags: []
 data:
   icon: icon-person
@@ -42,11 +42,11 @@ Torvin Asmavren is a 48-year-old man of 5'10" and light build, with olive skin, 
 
 **Age 48. Sekeros of the Dúnavarre Synod. Wants proof of the Umbral Court, and the Seilvri elder alive.**
 
-Torvin Asmavren is the Sekeros of the [[affiliation-dunavarsynod|Dúnavarre Synod]], its investigator, charged with unlicensed magic in the realm and with the conduct of the Synod's own members. He keeps a small office off the hall at [[place-ravenmoor|Ravenmoor]] and spends his evenings in the harbor taverns.
+Torvin Asmavren is the Sekeros of the [[affiliation-dunavarsynod|Dúnavarre Synod]], its investigator, charged with unlicensed magic in the realm and with the conduct of the Synod's own members. He keeps a small office off the hall at [[place-ravenmoor|Reivònmuur]] and spends his evenings in the harbor taverns.
 
 His great work is [[affiliation-umbralcourt|the Umbral Court]], whose existence the Synod officially denies. He has spent six years building the proof the session would have to accept, and the session has not yet accepted it.
 
-He takes a different interest in the war on the [[affiliation-saelvri|Seilvri]]. He has asked the Order of the Just Blade to bring the Seilvri elder, [[being-neilwa|Neilwa]], to Ravenmoor alive, and he has not told the Order why.
+He takes a different interest in the war on the [[affiliation-saelvri|Seilvri]]. He has asked the Order of the Just Blade to bring the Seilvri elder, [[being-neilwa|Neilwa]], to Reivònmuur alive, and he has not told the Order why.
 
 ## Psyche
 

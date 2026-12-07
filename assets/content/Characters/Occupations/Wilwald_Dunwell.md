@@ -1,9 +1,9 @@
 ---
 shortcode: oswaldunwl
-name: {full: Wilwald Dunwell, aelw: [Sir Cedric Ashvale]}
+name: {full: Wilwald Dùnwell, aelw: [Sir Sedrìk Ashveil]}
 type: being
 subType: npc
-description: "Wilwald Dunwell holds a small manor beside the royal forest at Kingshollow in the Kingdom of Aldorath."
+description: "Wilwald Dùnwell holds a small manor beside the royal forest at Kings-hollow in the Kingdom of Aldorath."
 tags: [administration]
 data:
   icon: icon-person
@@ -398,13 +398,13 @@ sohl:
 
 # Appearance {#appearance}
 
-Wilwald Dunwell is a 28-year-old man who stands 6'0" tall and is of moderate build. He has a long face with sharp cheekbones, a high forehead, and a narrow jaw that leads to a rounded chin. His wide-set gray eyes sit beneath expressive brows and give him an open gaze. He has a straight nose and firm lips. He has pale skin. His blonde hair is short and swept back.
+Wilwald Dùnwell is a 28-year-old man who stands 6'0" tall and is of moderate build. He has a long face with sharp cheekbones, a high forehead, and a narrow jaw that leads to a rounded chin. His wide-set gray eyes sit beneath expressive brows and give him an open gaze. He has a straight nose and firm lips. He has pale skin. His blonde hair is short and swept back.
 
 # Dossier {#dossier}
 
 **Age 28. Nobility (Manor Lord).**
 
-Wilwald Dunwell holds a small manor beside the royal forest at [[place-kingsholow|Kingshollow]] in the [[affiliation-kngdmldrth|Kingdom of Aldorath]]. He walks his own furrows, drains the lower meadow and tests a crop rotation described in a Vilérian treatise in fields whose tenants know every wet corner. He considers a better-fed household a measure of good lordship.
+Wilwald Dùnwell holds a small manor beside the royal forest at [[place-kingsholow|Kings-hollow]] in the [[affiliation-kngdmldrth|Kingdom of Aldorath]]. He walks his own furrows, drains the lower meadow and tests a crop rotation described in a Vilérian treatise in fields whose tenants know every wet corner. He considers a better-fed household a measure of good lordship.
 
 His tenants may neither graze nor cut freely in the king's wood. Wilwald speaks for them at the forest court and owes hospitality to the royal household. The king's absence at midwinter and the unpaid forest fines put those obligations in daily tension. He wants the tenants heard without treating their grievance as permission to seize the forest.
 
@@ -414,7 +414,7 @@ Earnest and practical, Wilwald expects an argument about land to turn on what th
 
 ## Social
 
-The bailiff values his paid dues. [[being-dunrikbrndw|Dunrik Brandwik]] hears his forest claims, and [[being-aldrithwlfl|Aldrith Wolfli]] expects the manor's contribution to the household. The tenants trust him enough to complain to his face.
+The bailiff values his paid dues. [[being-dunrikbrndw|Dùnrik Brandwik]] hears his forest claims, and [[being-aldrithwlfl|Aldrith Wolfli]] expects the manor's contribution to the household. The tenants trust him enough to complain to his face.
 
 ## Plot Hooks
 

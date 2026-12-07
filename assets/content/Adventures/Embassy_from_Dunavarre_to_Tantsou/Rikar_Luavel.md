@@ -41,13 +41,13 @@ Rikar Lúavel is a 37-year-old man who stands 6'0" tall and is of heavy build. H
 
 # Dossier {#dossier}
 
-**Age 37. Stable master of the embassy to Tantsou. Wants every animal that leaves Ravenmoor to come home sound.**
+**Age 37. Stable master of the embassy to Tantsou. Wants every animal that leaves Reivònmuur to come home sound.**
 
 Rikar Lúavel cares for the horses and mules of the embassy from [[place-dunavarre|Dúnavarre]] and for the household's dogs: their shoeing, fodder, lines and lame days.
 
 ## Background
 
-He is a cousin of the steward, [[being-laradhluavel|Larad Lúavel]], from the branch of the family that kept horses rather than accounts, and he kept the stables of a household at [[place-ravenmoor|Ravenmoor]] until the mission.
+He is a cousin of the steward, [[being-laradhluavel|Larad Lúavel]], from the branch of the family that kept horses rather than accounts, and he kept the stables of a household at [[place-ravenmoor|Reivònmuur]] until the mission.
 
 ## Psyche
 
@@ -94,5 +94,5 @@ None.
 :::secret {title="What the Game Master knows"}
 Rikar sympathizes with the Elder Marendos of the [[affiliation-dunavarsynod|Dúnavarre Synod]] who opposed the embassy and wait for it to fail, and the household whose stables he kept belongs to one of them. His loyalties are divided, and he can be made a mole.
 
-**Hook: letters home.** Rikar sends a letter to Ravenmoor with every courier, addressed to a groom of his old household. The letters describe the embassy's quarrels in more detail than a groom needs.
+**Hook: letters home.** Rikar sends a letter to Reivònmuur with every courier, addressed to a groom of his old household. The letters describe the embassy's quarrels in more detail than a groom needs.
 :::

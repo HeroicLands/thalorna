@@ -15,7 +15,7 @@ data:
   packFolder: eilwith
 ---
 
-**Brinwold** is the [[place-aldorathrgn|Aldorath Region]]'s upland country, rising west and north of [[place-aldorvale|the Aldorvale]]
+**Brinwold** is the [[place-aldorathrgn|Aldorath Region]]'s upland country, rising west and north of [[place-aldorvale|the Aldorveil]]
 into hills too high and thin-soiled for grain. Twenty-six thousand people, and a great many more sheep.
 
 ## The Wool
@@ -40,7 +40,7 @@ there.
 
 ## Current Situation {#present}
 
-The vale's lords want men from the uplands for the Wiindmarch's levy, and the upland tenants owe rents in kind and not service in arms. [[place-brynhallow|Brinhallow]]'s tenants have refused under their old terms, and the other hill parishes are waiting to see whether their lords press them. At the northern end of [[place-eilissa|Lake Eilìssa]], where Brinwold's hills come down to the water under the Sunderfells, the Brinwold manors and the reed-cutters of the free village of [[place-koldmere|Koldmere]] dispute the reed-beds and the fishing off them, and nets are cut every summer.
+The vale's lords want men from the uplands for the Wiindmarch's levy, and the upland tenants owe rents in kind and not service in arms. [[place-brynhallow|Brinhallow]]'s tenants have refused under their old terms, and the other hill parishes are waiting to see whether their lords press them. At the northern end of [[place-eilissa|Lake Eilìssa]], where Brinwold's hills come down to the water under the Sùndòrfells, the Brinwold manors and the reed-cutters of the free village of [[place-koldmere|Koldmir]] dispute the reed-beds and the fishing off them, and nets are cut every summer.
 
 ## See Also {#see-also}
 

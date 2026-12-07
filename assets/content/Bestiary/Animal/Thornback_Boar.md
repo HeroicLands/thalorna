@@ -258,7 +258,7 @@ The ride turns down into a hollow of oak and holly, and the ground there has bee
 
 # Dossier {#dossier}
 
-The Thornback Boar is a big, black, savage wild boar, four to five feet at the shoulder, with long upcurved tusks and a crest of bony spines down its back that it raises when it is angry. The sows and young live in herds; the old males live alone and defend their ground against anything that comes into it, horse, hound or man, with a charge that guts a horse. On [[place-eilwith|Eilwìth]] it is the great beast of the royal forest above [[place-kingsholow|Kingshollow]] in [[place-wyndmarch|the Wiindmarch]], where the kings of [[affiliation-kngdmldrth|Aldorath]] hunt it, and it is the reason the forest's poachers prefer deer.
+The Thornback Boar is a big, black, savage wild boar, four to five feet at the shoulder, with long upcurved tusks and a crest of bony spines down its back that it raises when it is angry. The sows and young live in herds; the old males live alone and defend their ground against anything that comes into it, horse, hound or man, with a charge that guts a horse. On [[place-eilwith|Eilwìth]] it is the great beast of the royal forest above [[place-kingsholow|Kings-hollow]] in [[place-wyndmarch|the Wiindmarch]], where the kings of [[affiliation-kngdmldrth|Aldorath]] hunt it, and it is the reason the forest's poachers prefer deer.
 
 ## Presentation
 
@@ -266,7 +266,7 @@ A thornback is built heavy in front and light behind, with a deep chest, a short
 
 ## In the Land
 
-Thornbacks live in the oak, beech and holly forest of the Wiindmarch, the foothill woods that run from the approaches to the two passes east along the mountains, and they are thickest in the royal forest above Kingshollow, where forest law has kept men from clearing, grazing and cutting for six centuries. They want mast, roots and wallows: acorns and beechnuts in autumn, roots and bulbs dug out of the forest floor the rest of the year, and mud to roll in. A sow herd ranges widely; an old male keeps a few square miles of thicket, water and rooting ground and stays in it. They push out into the forest-edge steadings in a bad mast year and dig up the tenants' fields overnight.
+Thornbacks live in the oak, beech and holly forest of the Wiindmarch, the foothill woods that run from the approaches to the two passes east along the mountains, and they are thickest in the royal forest above Kings-hollow, where forest law has kept men from clearing, grazing and cutting for six centuries. They want mast, roots and wallows: acorns and beechnuts in autumn, roots and bulbs dug out of the forest floor the rest of the year, and mud to roll in. A sow herd ranges widely; an old male keeps a few square miles of thicket, water and rooting ground and stays in it. They push out into the forest-edge steadings in a bad mast year and dig up the tenants' fields overnight.
 
 ## Key Behaviors
 
@@ -274,7 +274,7 @@ Thornbacks feed at dawn, dusk and through the night and lie up by day in deep th
 
 ## What the Aldorathi Do
 
-The thornback is the king's beast. The royal forest above Kingshollow is under forest law, and taking a thornback in it is reserved to the king and those he names; the forest courts punish a poacher caught with a boar's carcass far harder than one caught with a deer. When the court comes down to Kingshollow for the midwinter feast, the boar hunt is the great event of the season, run with boar-hounds, mounted huntsmen and men on foot with heavy spears, and the head of the first boar is carried into the hall. Hunting a thornback on foot with the boar-spear, which has a crossbar to keep the boar from running up the shaft, is the test a young man of the court is expected to pass. The tenants on the forest edge have their own grievance: they may not cut the timber or graze the forest, and they may not kill the boars that dig up their fields, and every year the forest courts hear the complaint and every year nothing changes.
+The thornback is the king's beast. The royal forest above Kings-hollow is under forest law, and taking a thornback in it is reserved to the king and those he names; the forest courts punish a poacher caught with a boar's carcass far harder than one caught with a deer. When the court comes down to Kings-hollow for the midwinter feast, the boar hunt is the great event of the season, run with boar-hounds, mounted huntsmen and men on foot with heavy spears, and the head of the first boar is carried into the hall. Hunting a thornback on foot with the boar-spear, which has a crossbar to keep the boar from running up the shaft, is the test a young man of the court is expected to pass. The tenants on the forest edge have their own grievance: they may not cut the timber or graze the forest, and they may not kill the boars that dig up their fields, and every year the forest courts hear the complaint and every year nothing changes.
 
 ## Signs
 

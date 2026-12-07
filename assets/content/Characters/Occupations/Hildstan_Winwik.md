@@ -416,12 +416,12 @@ Cautious and patient, he bargains well face to face and dislikes copying the res
 
 ## Social
 
-Captains trust his judgment about stowage. Owners hire him for the same judgment and complain when he applies it to their accounts. [[being-avicewnwck|Avis Winwik]] is a colleague whose clean manifests he recommends when his own book needs a second reader.
+Captains trust his judgment about stowage. Owners hire him for the same judgment and complain when he applies it to their accounts. [[being-avicewnwck|Eivis Winwik]] is a colleague whose clean manifests he recommends when his own book needs a second reader.
 
 ## Plot Hooks
 
 Whose share of the crew
 : The captive coaster's cargo owners meet to divide the ransom. Hildstan asks the party to bring the separate loading accounts, including the small consignments absent from the largest house's copy.
 
-A condition at Ravenmoor
-: A mainland buyer accepts delivery only after the compulsory inspection at [[place-ravenmoor|Ravenmoor]]. The seller wants payment at Thornburi. Hildstan needs a neutral carrier for the sealed account and coin, with the point of transfer stated before sailing.
+A condition at Reivònmuur
+: A mainland buyer accepts delivery only after the compulsory inspection at [[place-ravenmoor|Reivònmuur]]. The seller wants payment at Thornburi. Hildstan needs a neutral carrier for the sealed account and coin, with the point of transfer stated before sailing.

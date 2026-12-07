@@ -3,7 +3,7 @@ shortcode: haldrekvane
 name: {full: Gorlen, en: [The War-Chief of the Nine Fords]}
 type: being
 subType: npc
-description: War-chief of the forest clans of the nine fords, who tells his warriors to leave Nethermoot Hollow alone.
+description: War-chief of the forest clans of the nine fords, who tells his warriors to leave Nethermuut Hollow alone.
 tags: []
 data:
   icon: icon-person
@@ -40,7 +40,7 @@ Gorlen is a 49-year-old man of 6'0" and heavy build, with weathered, ruddy skin,
 
 **War-Chief of the Nine Fords.**
 
-Gorlen speaks for the forest clans of the nine fords around [[place-nethermootholw|Nethermoot Hollow]]. His warriors pass the hollow on its north side and leave [[being-nanwithkrake|Brodet]] undisturbed. He asks the neighboring steadings to do the same.
+Gorlen speaks for the forest clans of the nine fords around [[place-nethermootholw|Nethermuut Hollow]]. His warriors pass the hollow on its north side and leave [[being-nanwithkrake|Brodet]] undisturbed. He asks the neighboring steadings to do the same.
 
 ## Background
 

@@ -161,7 +161,7 @@ data:
       stronghold: null
       population: {actual: 140}
       market: local
-      notes: "Frost-Flake Dale. A steading in a high, wet valley of the Sunderfells, whose men raid over the passes into Aldorath when the snow allows."
+      notes: "Frost-Flake Dale. A steading in a high, wet valley of the Sùndòrfells, whose men raid over the passes into Aldorath when the snow allows."
     - settlement: Anthmark
       polity: affiliation-jrldmstrmvld
       location: place-sunderfells
@@ -170,7 +170,7 @@ data:
       stronghold: fort
       population: {actual: 60}
       market: subsistence
-      notes: "Far-Side March. The garrison at the northern head of a Sunderfells pass, kept by whichever of its jarl's men is out of favor and shut in by snow for months."
+      notes: "Far-Side March. The garrison at the northern head of a Sùndòrfells pass, kept by whichever of its jarl's men is out of favor and shut in by snow for months."
   economy: [affiliation-danvar, affiliation-tevran, lore-vylrncrncy]
   lore: [humanflk]
   parents: []
@@ -194,11 +194,11 @@ The Jarldom of Stormveld holds the land of [[place-stormveld|Stormveld]], the no
 
 ## The Conquest
 
-Seen from the [[place-nrdlndsrgn|Nordlands]], Stormveld is arithmetic: a people whose land cannot feed them crossed the water and took the plain, the one large body of good arable on the island. Seen from the plain, it is a conquest. The country was [[place-vardanreach|Vardanreach]], and its people were [[lore-vardain|the Vardain]], a nation for thousands of years before the Nordmen came.
+Seen from the [[place-nrdlndsrgn|Nordlands]], Stormveld is arithmetic: a people whose land cannot feed them crossed the water and took the plain, the one large body of good arable on the island. Seen from the plain, it is a conquest. The country was [[place-vardanreach|Vardanriich]], and its people were [[lore-vardain|the Vardain]], a nation for thousands of years before the Nordmen came.
 
 The conquest was quick and thorough. The existing population was not driven out; it was enslaved, and the arrangement has hardened into the ordinary structure of the country. Around 30,000 of the Jarldom's people are Nordmen: the jarl, his housed men, their families and holdings. Around 120,000 are native Eilwìthan thralls, worked on the land and holding nothing. Four in five people in Stormveld are the property of the remaining fifth. The jarls do not describe it that way and see no reason to describe it any other.
 
-The thralls have risen twice, and neither rising reached its second year. About nine thousand free Vardain live in the high valleys of [[place-ironfells|the Ironfells]], under [[lore-flkkhazar|Khazari]] protection, and the thralls of the plain know they exist.
+The thralls have risen twice, and neither rising reached its second year. About nine thousand free Vardain live in the high valleys of [[place-ironfells|the Aiòrnfells]], under [[lore-flkkhazar|Khazari]] protection, and the thralls of the plain know they exist.
 
 ## How Stormveld Is Ruled {#how-it-is-ruled}
 
@@ -249,7 +249,7 @@ A jarl rules his own ground and makes his own war and peace, and two jarls may s
 - **The cattle pact.** In the spring of 718 Vrithorv Marvidrok of Vuldstead and Draskmil Glarvendik of Drasknes swore a pact against [[affiliation-kelgar|the Kelgar]], a tribe of the forest west of the plain. That summer their men raided the tribe's pastures together and divided some five hundred cattle and thirty captives, who are thralls at Vuldstead and Drasknes now. In the spring of 719 the tribe answered, not at Vuldstead but in the western Nordfells, and burned four steadings held by the High Jarl's sworn men. Ulthorv Hrindaruk brought it to the moot at Midsomar. The Lawspeaker declared that the pact bound only its two jarls and that the burned steadings were not on their ground, and the moot awarded nothing. Ulthorv paid his men's losses himself.
 - **The inlet pact.** In the autumn of 719 Ulthorv answered with a pact of his own, sworn with Vrithorv Marvidrok, to close the northern inlets to the coasters who put in along the Nordfells without calling at Stormveil, and to share what they take. Their ships took a Thornburi coaster off the Nordfells within the month, and its crew is held at Stormveil for ransom ([[affiliation-repblcndrth|Republic of Ondareth]]). The coasters are the trade Drasknes lives on, and the pact strikes at Draskmil Glarvendik as much as at them.
 - **The seat.** Draskmil has called for the High Jarl's seat to be put to the jarls at the coming Midsomar moot. He says Ulthorv has made the High Jarl's household his son's, since Althmil Hrindaruk is the marshal of it, and no law of the jarldoms ties the seat to a man's children. The Truce-Warden has said he will hold the moot's peace against any hall, and the Host-Caller keeps the war-arrow at Stormveil.
-- **The passes.** The southern jarls' men raid across [[place-sunderfells|the Sunderfells]] passes into [[affiliation-kngdmldrth|Aldorath]] when the snow allows, and Aldorath's Warden at [[place-caerwynd|Kaerwiind]] has fewer men each season to answer them.
+- **The passes.** The southern jarls' men raid across [[place-sunderfells|the Sùndòrfells]] passes into [[affiliation-kngdmldrth|Aldorath]] when the snow allows, and Aldorath's Warden at [[place-caerwynd|Kaerwiind]] has fewer men each season to answer them.
 
 ## Hall and Culture
 
@@ -265,7 +265,7 @@ A Nordmen foothold under four hundred sea-miles from the Élavendren coast is a 
 
 Stormveld is the only realm on Eilwìth that looks outward, and it does not look at the Aureldian mainland at all. Its commerce and its wars both run north to the Nordlands, where its ruling class came from and where its kin and rivals are. The Nordlands are not one power, and Stormveld's northern dealings are mixed: steady trade with some kingdoms, raiding and open fighting with others, and shifting alliance and grudge among jarls who regard the Eilwìthan holding as an outpost of their own world.
 
-This is also why the **[[affiliation-dunavarsynod|Synod]]**'s compulsory call at [[place-ravenmoor|Ravenmoor]] does not touch the Jarldom. Stormveld's shipping crosses north, into the water the Nordmen have always used, and has never presented itself for inspection. Dúnavarre permits it because the Synod's concern is the channel between Eilwìth and the Aureldian world, the knowledge, the relics and the visitors that come by it, and a Nordmen hull carrying iron south and timber north bears on none of it. The mages watch the eastern water and ignore the northern, and the distinction is deliberate. It makes the Jarldom the one realm on the island whose dealings with the outside are nobody's business but its own, and it explains why the Jarldom endures: the other realms are islands unto themselves, and Stormveld has a mainland of its own behind it.
+This is also why the **[[affiliation-dunavarsynod|Synod]]**'s compulsory call at [[place-ravenmoor|Reivònmuur]] does not touch the Jarldom. Stormveld's shipping crosses north, into the water the Nordmen have always used, and has never presented itself for inspection. Dúnavarre permits it because the Synod's concern is the channel between Eilwìth and the Aureldian world, the knowledge, the relics and the visitors that come by it, and a Nordmen hull carrying iron south and timber north bears on none of it. The mages watch the eastern water and ignore the northern, and the distinction is deliberate. It makes the Jarldom the one realm on the island whose dealings with the outside are nobody's business but its own, and it explains why the Jarldom endures: the other realms are islands unto themselves, and Stormveld has a mainland of its own behind it.
 
 ## Commerce and Currency
 
@@ -282,7 +282,7 @@ The Jarldom strikes no coin, and where a deal is made in money it is made in the
 [[place-drasknes|Drasknes]]
 : Draskmil Glarvendik's harbor in the Nordfells, on the northern coast.
 
-[[place-stormplain|The Stormplain]], [[place-nordfells|the Nordfells]] and [[place-sunderfells|the Sunderfells]]
+[[place-stormplain|The Stormplein]], [[place-nordfells|the Nordfells]] and [[place-sunderfells|the Sùndòrfells]]
 : the Jarldom's three countries.
 
 ## History {#history}
@@ -300,7 +300,7 @@ The fleets of Nordheim, Norgaad and Vithgard took the Vardain plain in one seaso
 [[place-stormveil|Stormveil]]
 : the seat
 
-[[place-stormplain|The Stormplain]]
+[[place-stormplain|The Stormplein]]
 : the thrall-worked plain
 
 [[affiliation-kngdmnrdhm|Kingdom of Nordheim]]

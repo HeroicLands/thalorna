@@ -28,9 +28,9 @@ data:
 
 **The Reeve's Threes** are the sayings a reeve of a manor in the [[affiliation-kngdmldrth|Kingdom of Aldorath]] learns before he takes office. The reeve is a tenant of the manor, chosen by the other tenants for a year to answer to the lord's steward for the manor's dues, and since most of the tenants cannot read, the custom of the manor lives in his mouth. A new reeve learns the threes from the old one in the weeks before the manor court, and says them back to him at the court before the steward and the tenants, and from then on, when a custom is in dispute at the court, the reeve's three on the matter is the first thing heard.
 
-Every manor has threes of its own, about its own bounds and dues, and those are not written here. These are the threes the manors of the eastern country share, as the reeves of the manors under [[place-dunmere|Dunmere]] say them. They are said plainly, one after another, with no verse to them; the plainness is held to be the point, and a reeve who dresses a three up is told to say it again.
+Every manor has threes of its own, about its own bounds and dues, and those are not written here. These are the threes the manors of the eastern country share, as the reeves of the manors under [[place-dunmere|Dùnmir]] say them. They are said plainly, one after another, with no verse to them; the plainness is held to be the point, and a reeve who dresses a three up is told to say it again.
 
-Some threes are followed by a saying of the reeves that goes with them; these stand after the three they belong to. The threes about the folk who were on the island before the Eilwìthans name the [[lore-flksenali|Senali]] of [[place-hallowwood|Seirasto]], the [[lore-flkkhazar|Khazari]] of [[place-ironfells|the Ironfells]] and [[lore-vardain|the Vardain]] who farm beneath them, in the order the island's history puts them, which the reeves do not know is an order.
+Some threes are followed by a saying of the reeves that goes with them; these stand after the three they belong to. The threes about the folk who were on the island before the Eilwìthans name the [[lore-flksenali|Senali]] of [[place-hallowwood|Seirasto]], the [[lore-flkkhazar|Khazari]] of [[place-ironfells|the Aiòrnfells]] and [[lore-vardain|the Vardain]] who farm beneath them, in the order the island's history puts them, which the reeves do not know is an order.
 
 : The Holding {#holding}
 
@@ -72,7 +72,7 @@ Three things older than the crown: the barons, the roads, and the wood.
 
 _The reeves say after it:_ The barons gave the crown; the roads were given to nobody; and the wood was never given at all.
 
-Three things a king of Aldorath is given and doth not get: his crown, his midwinter ale, and his grave at Kingshollow.
+Three things a king of Aldorath is given and doth not get: his crown, his midwinter ale, and his grave at Kings-hollow.
 
 : The Crossroads and the Dead {#crossroads}
 
@@ -94,17 +94,17 @@ _The reeves say after it:_ We came last, and we have the most of it, and no char
 
 Three works of the old time that no man of ours can make: the stone of the crown roads, the oaks beside them, and the footings under the towns.
 
-Three places a reeve sendeth no man: into the Hallowwood, up to the hold in the fells, and across the bog in the dark.
+Three places a reeve sendeth no man: into the Hallowwùd, up to the hold in the fells, and across the bog in the dark.
 
 : The Neighbours {#neighbours}
 
 Three things money buyeth not in Aldorath: land, a hearing, and a good name. In Ondareth it buyeth all three, and a seat besides.
 
-Three that see every ship: the gull, the fog, and Ravenmoor.
+Three that see every ship: the gull, the fog, and Reivònmuur.
 
-Three things no man asketh at Ravenmoor: what the Synod keepeth, what the Synod knoweth, and what was done in the Hushwood.
+Three things no man asketh at Reivònmuur: what the Synod keepeth, what the Synod knoweth, and what was done in the Hùshwùd.
 
-_The reeves say after it:_ Every realm weepeth for the Stormplain, and no realm goeth.
+_The reeves say after it:_ Every realm weepeth for the Stormplein, and no realm goeth.
 
 : The Reeve's Charge {#charge}
 

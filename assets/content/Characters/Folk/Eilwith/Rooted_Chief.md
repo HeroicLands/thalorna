@@ -3,7 +3,7 @@ shortcode: rootedchief
 name: {full: Rooted Chief}
 type: being
 subType: creature
-description: An antlered figure of gray wood and bone at the oldest oak in Nethermoot Hollow.
+description: An antlered figure of gray wood and bone at the oldest oak in Nethermuut Hollow.
 tags: []
 data:
   icon: icon-person
@@ -36,7 +36,7 @@ The Rooted Chief rises at the oldest oak, an antlered shape of gray wood and bon
 
 # Dossier {#dossier}
 
-The Rooted Chief is the ancestor figure at the oldest oak of [[place-nethermootholw|Nethermoot Hollow]]. Clan tokens and the burial ground associate that tree with the first chief of the nine fords.
+The Rooted Chief is the ancestor figure at the oldest oak of [[place-nethermootholw|Nethermuut Hollow]]. Clan tokens and the burial ground associate that tree with the first chief of the nine fords.
 
 ## Presentation
 

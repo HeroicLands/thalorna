@@ -184,11 +184,11 @@ They do not enforce:
   and shape constraints under `language`, and neither language declares them as
   data;
 - stress across the composed name;
-- readability where the two elements join: names such as `Highhaugh`,
-  `Ashhaugh` and `Kolddale` pass all five callbacks;
+- readability where the two elements join: names such as `Ashhollow`,
+  `Ashhaa` and `Kolddeil` pass all five callbacks;
 - the model language's syllable-count weighting across the tongue's names;
-- Earth place names below country and capital level, such as `Ashdale`,
-  `Irondale`, `Kingford` and `Highmoor`;
+- Earth place names below country and capital level, such as `Thornford`
+  and `Kingford`;
 - gaps in the English word list, such as `stormwater`;
 - the corpus-wide retired names that the utility tests sweep; only the
   language's own `data.retired` forms are consulted.

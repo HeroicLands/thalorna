@@ -22,11 +22,11 @@ the head of navigation. Twenty-four thousand people live on them, most within si
 ## The Outlet
 
 The Levels are Aldorath's connection to everywhere else. Everything the kingdom sells—grain from the
-[[place-aldorvale|Aldorvale]], wool off [[place-brynwold|Brinwold]], the wine of
-[[place-sunnerslade|Sunnerslade]]—comes down the river and out through Greiwater, and everything the
+[[place-aldorvale|Aldorveil]], wool off [[place-brynwold|Brinwold]], the wine of
+[[place-sunnerslade|Sunnersleid]]—comes down the river and out through Greiwater, and everything the
 kingdom buys comes back the same way.
 
-Which means, since the [[affiliation-dunavarsynod|Synod]]'s requirement, that all of it calls at [[place-ravenmoor|Ravenmoor]] first.
+Which means, since the [[affiliation-dunavarsynod|Synod]]'s requirement, that all of it calls at [[place-ravenmoor|Reivònmuur]] first.
 The Levels' shipmasters have views about this that they express freely at home and never in writing.
 
 ## The Ground
@@ -40,7 +40,7 @@ guarded, and the Levels' one genuinely irreplaceable trade.
 
 ## Current Situation {#present}
 
-Ships are being lost on the bar below [[place-greywater|Greiwater]] in weather that should not sink them, and the town's harbor guard suspects smuggling or worse. The commission of sewers is fighting another of its disputes, over the endowment it owes [[place-threnhallow|Threnhallow]] and the chest it left on the mound, and the fowlers of the Levels say the drowned house's bell has rung with no body brought in. Every hull the Levels send to the mainland still calls at [[place-ravenmoor|Ravenmoor]] first.
+Ships are being lost on the bar below [[place-greywater|Greiwater]] in weather that should not sink them, and the town's harbor guard suspects smuggling or worse. The commission of sewers is fighting another of its disputes, over the endowment it owes [[place-threnhallow|Threnhallow]] and the chest it left on the mound, and the fowlers of the Levels say the drowned house's bell has rung with no body brought in. Every hull the Levels send to the mainland still calls at [[place-ravenmoor|Reivònmuur]] first.
 
 ## See Also {#see-also}
 

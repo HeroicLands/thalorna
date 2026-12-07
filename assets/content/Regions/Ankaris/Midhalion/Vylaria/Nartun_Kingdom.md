@@ -23,9 +23,9 @@ A _kurthos_'s freedman secretary in Orzara, asked what [[affiliation-seldan|Seld
 
 ## The Land {#the-land}
 
-The kingdom lies north-east of the empire's provinces. To the south the wheat country of [[place-hylen|Hilen]] rises into wooded hills, and the border runs along a stream below the Hilen march-town of [[place-ashenmere|Ashenmere]], where the imperial road crosses into the kingdom by a bridge of three arches. To the west the mountains of [[place-moktur|Moktur]] stand above the treetops. To the north the forest thins, over many days' travel, to the foothills of [[place-krvgr|Karvogora]], the mountain line that closes the southern rim of [[place-velanthrgn|Velanthia]], and beyond the passes lies its grain country.
+The kingdom lies north-east of the empire's provinces. To the south the wheat country of [[place-hylen|Hilen]] rises into wooded hills, and the border runs along a stream below the Hilen march-town of [[place-ashenmere|Ashenmir]], where the imperial road crosses into the kingdom by a bridge of three arches. To the west the mountains of [[place-moktur|Moktur]] stand above the treetops. To the north the forest thins, over many days' travel, to the foothills of [[place-krvgr|Karvogora]], the mountain line that closes the southern rim of [[place-velanthrgn|Velanthia]], and beyond the passes lies its grain country.
 
-Most of the kingdom is upland forest: oak and beech on the lower slopes, pine and fir on the ridges, and clearings in the valleys for rye, oats, flax, orchards and summer pasture. Winters are colder than in the provinces, and snow lies on the ridges from midwinter into spring. Summers are wet, and the forest roads are mud for a week after every storm. They are earth tracks and, across the wet bottoms, log causeways. The one paved road is the imperial road from Ashenmere to the holy city, which the kingdom keeps in repair because the pilgrims use it.
+Most of the kingdom is upland forest: oak and beech on the lower slopes, pine and fir on the ridges, and clearings in the valleys for rye, oats, flax, orchards and summer pasture. Winters are colder than in the provinces, and snow lies on the ridges from midwinter into spring. Summers are wet, and the forest roads are mud for a week after every storm. They are earth tracks and, across the wet bottoms, log causeways. The one paved road is the imperial road from Ashenmir to the holy city, which the kingdom keeps in repair because the pilgrims use it.
 
 ## Temple Land and the People on It
 
@@ -41,15 +41,15 @@ In stands all over the kingdom, trees are dying from the crown down. The leaves 
 
 The temples call it a judgment. The high priesthood teaches that the forest dies where its people neglect the rites, and when the Withering appears on an estate, the prior orders penance: a procession around the dying stand with lamps, a fast, and the village's dues to its temple raised for the year. The woodsmen keep their own tellings. Some blame the cutting crews of the big contracts, who take a whole valley at once; some blame the smoke of the charcoal clamps; some say a stand dies where a tree was felled without the prayer for its spirit.
 
-The dead stands are cut for charcoal, because dead wood burns as well as any, and the price of charcoal at Ashenmere has fallen for it. The old charcoal-burners who cut only live, chosen timber are losing their customers to young crews who cut the dead stands cheaply.
+The dead stands are cut for charcoal, because dead wood burns as well as any, and the price of charcoal at Ashenmir has fallen for it. The old charcoal-burners who cut only live, chosen timber are losing their customers to young crews who cut the dead stands cheaply.
 
 ## What the Kingdom Lives By
 
-The forest feeds the kingdom by way of the empire. Charcoal is the greatest trade, and every smithy and furnace in Hilen buys it. Timber, pitch, potash, honey and wax, and the woodcrafters' carved and turned work go down the imperial road to Ashenmere, and grain, wine, oil, salt and cloth come up, because the uplands grow little wheat. Every price in the kingdom is a weight of silver, and every load is weighed at a temple scale. The coin is the empire's, taken by weight; paper notes are not taken at all.
+The forest feeds the kingdom by way of the empire. Charcoal is the greatest trade, and every smithy and furnace in Hilen buys it. Timber, pitch, potash, honey and wax, and the woodcrafters' carved and turned work go down the imperial road to Ashenmir, and grain, wine, oil, salt and cloth come up, because the uplands grow little wheat. Every price in the kingdom is a weight of silver, and every load is weighed at a temple scale. The coin is the empire's, taken by weight; paper notes are not taken at all.
 
 ## Current Situation {#present}
 
-The forest is dying, and the kingdom quarrels over why. The temples order penance where the Withering appears and raise the village's dues for the year. The lay barons, [[being-ardmsvlthmn|Ardemos Velthamen]] loudest, blame the priors who sell whole valleys to the contract crews, and the priors, [[being-mlknssrvths|Melkanas Sarvothis]] first among them, go on selling. The [[affiliation-blackflame|Black Flame]] calls the Withering a sign against the Order, and the woodsmen fear something older. Dead stands burn as well as live ones, so the price of charcoal at Ashenmere has fallen, and the old burners who cut only chosen timber are losing their buyers to young crews. In the holy city the high priesthood moves to judge the king ([[affiliation-hlykngdmnrtm|Holy Kingdom of Nartun]]).
+The forest is dying, and the kingdom quarrels over why. The temples order penance where the Withering appears and raise the village's dues for the year. The lay barons, [[being-ardmsvlthmn|Ardemos Velthamen]] loudest, blame the priors who sell whole valleys to the contract crews, and the priors, [[being-mlknssrvths|Melkanas Sarvothis]] first among them, go on selling. The [[affiliation-blackflame|Black Flame]] calls the Withering a sign against the Order, and the woodsmen fear something older. Dead stands burn as well as live ones, so the price of charcoal at Ashenmir has fallen, and the old burners who cut only chosen timber are losing their buyers to young crews. In the holy city the high priesthood moves to judge the king ([[affiliation-hlykngdmnrtm|Holy Kingdom of Nartun]]).
 
 ## Settlements {#settlements}
 
@@ -83,7 +83,7 @@ The holy city of Nartun is the kingdom's one city. Its other people live in temp
 [[place-vylariargn|Viléria Region]]
 : the enclosing region
 
-[[place-ashenmere|Ashenmere]]
+[[place-ashenmere|Ashenmir]]
 : the Hilen march-town at the border stream
 
 [[place-nartum|Nartun]]

@@ -1,9 +1,9 @@
 ---
 shortcode: telvamdrk
-name: {full: Telva Midrek, en: [The Herder of Highfold]}
+name: {full: Telva Midrek, en: [The Herder of Haifold]}
 type: being
 subType: npc
-description: "A young herder and cheesemaker of Highfold, the Vardain summer-pasture village above the tree line, who found strange tracks on the high grazing the week before the Grukar reached Vorgald's outer workings."
+description: "A young herder and cheesemaker of Haifold, the Vardain summer-pasture village above the tree line, who found strange tracks on the high grazing the week before the Grukar reached Vorgald's outer workings."
 tags: []
 data:
   icon: icon-person
@@ -38,9 +38,9 @@ Telva Midrek is a 20-year-old woman of 5'5" and light build, with fair, freckled
 
 # Dossier {#dossier}
 
-**Age 20. Herder of Highfold. Wants the high grazing safe, and to be believed about what she saw on it.**
+**Age 20. Herder of Haifold. Wants the high grazing safe, and to be believed about what she saw on it.**
 
-Telva herds sheep and black cattle on the summer pastures above [[place-highfold|Highfold]], the highest grazing in [[place-vardainvalleys|the Vardain Valleys]], and makes the cheese that goes up to the Gate on the tally's schedule. In the autumn, the week before a band of [[lore-grukaraelwyth|Grukar]] reached the outer workings above [[place-dorrin|Dorrin]], she found tracks on the high grazing that were not deer and not human, and three of her ewes gone. She told the Watch-Warden, [[being-vadrasnk|Vadra Senek]], who believed her.
+Telva herds sheep and black cattle on the summer pastures above [[place-highfold|Haifold]], the highest grazing in [[place-vardainvalleys|the Vardain Valleys]], and makes the cheese that goes up to the Gate on the tally's schedule. In the autumn, the week before a band of [[lore-grukaraelwyth|Grukar]] reached the outer workings above [[place-dorrin|Dorrin]], she found tracks on the high grazing that were not deer and not human, and three of her ewes gone. She told the Watch-Warden, [[being-vadrasnk|Vadra Senek]], who believed her.
 
 ## Psyche
 
@@ -58,13 +58,13 @@ She knows every fold of the high pasture and can follow a strayed ewe across bar
 
 ### Weaknesses
 
-She is young, and the elders of Highfold think she frightened herself.
+She is young, and the elders of Haifold think she frightened herself.
 
 ## Social
 
 ### Companions
 
-The herders of Highfold, and [[being-vadrasnk|Vadra Senek]] of the watch at Dorrin.
+The herders of Haifold, and [[being-vadrasnk|Vadra Senek]] of the watch at Dorrin.
 
 ### Patrons
 

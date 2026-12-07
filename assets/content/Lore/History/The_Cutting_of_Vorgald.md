@@ -3,7 +3,7 @@ shortcode: vorgaldcut
 name: {full: The Cutting of Vorgald, en: [The Khazari Reach Eilwìth]}
 type: lore
 subType: history
-description: "Around 3100 BF the Khazari cut Vorgald in the eastern Ironfells—the westernmost hold they ever placed—and make farmers beneath it of the island's shore people and of the humans they bring across open sea in the springs after, who become the Vardain; no other hold has farmers carried to it that way."
+description: "Around 3100 BF the Khazari cut Vorgald in the eastern Aiòrnfells—the westernmost hold they ever placed—and make farmers beneath it of the island's shore people and of the humans they bring across open sea in the springs after, who become the Vardain; no other hold has farmers carried to it that way."
 tags: [history, spine]
 data:
   packFolder: settinglore
@@ -13,7 +13,7 @@ data:
       depth: world
       sources: [place-ironfells, lore-flkkhazar, lore-grukaraelwyth]
       summary: >-
-        In the late centuries of Khazartúrn the Khazari carry a hold further west than they ever carry another, across open sea, and cut Vorgald in the eastern Ironfells of Eilwìth. Because a hold cannot import what it eats, the Khazari take people of the island's shore into the valley beneath it to farm, and bring more humans across from the mainland in the springs after, a much older people than the Pelwar. Their descendants become the Vardain, and Eilwìth becomes the one country where both Elder Races are living on the same ground.
+        In the late centuries of Khazartúrn the Khazari carry a hold further west than they ever carry another, across open sea, and cut Vorgald in the eastern Aiòrnfells of Eilwìth. Because a hold cannot import what it eats, the Khazari take people of the island's shore into the valley beneath it to farm, and bring more humans across from the mainland in the springs after, a much older people than the Pelwar. Their descendants become the Vardain, and Eilwìth becomes the one country where both Elder Races are living on the same ground.
       standing: single-source
       where:
         locus: [place-vorgald]
@@ -46,7 +46,7 @@ data:
       unresolved: [how a date held inside a hold reaches anybody outside it]
 ---
 
-The Cutting of Vorgald made a hold somewhere in the eastern heights of [[place-ironfells|the Ironfells]], where the range meets the
+The Cutting of Vorgald made a hold somewhere in the eastern heights of [[place-ironfells|the Aiòrnfells]], where the range meets the
 sea cliffs: [[place-vorgald|Vorgald]]. That it exists is known. Very little else is.
 
 The [[lore-flkkhazar|Khazár Folk]], the Deep Folk, came to this range about 3100 BF, while the city described in [[lore-khazarturn|the Valley of Seven Towers]] still stood and its people were

@@ -40,11 +40,11 @@ A stranger in Teilvari is taken for the Order's scout by the Seilvri and for a S
 [[place-dunavarre|Dúnavarre]]
 : the land around it
 
-[[place-hushwood|The Hushwood]]
+[[place-hushwood|The Hùshwùd]]
 : the wood of the Seilvri dead, to the east
 
-[[place-staghall|Staghall]]
+[[place-staghall|Stag-hall]]
 : the Grukar nest on the ridge above the valley heads
 
-[[scenario-seilvririte|Three Nights for the Hushwood]]{.show}
+[[scenario-seilvririte|Three Nights for the Hùshwùd]]{.show}
 : a scenario: three nights among a people's dead while knights bar the wood

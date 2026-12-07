@@ -1,9 +1,9 @@
 ---
 shortcode: hildbrwnng
-name: {full: Hildwiin Browning}
+name: {full: Hildwiin Brauning}
 type: being
 subType: npc
-description: "Hildwiin Browning works in a brothel at Ashford, entertaining merchants, drovers and members of the retinues passing toward the council at Dunmere."
+description: "Hildwiin Brauning works in a brothel at Ashford, entertaining merchants, drovers and members of the retinues passing toward the council at Dùnmir."
 tags: [underworld]
 data:
   icon: icon-person
@@ -393,13 +393,13 @@ sohl:
 
 # Appearance {#appearance}
 
-Hildwiin Browning is a 19-year-old woman who stands 5'6" tall and is of moderate build. She has a round face with soft cheekbones, a prominent forehead, and a strong jaw that leads to a delicate chin. Her narrow gray eyes sit beneath straight brows and give her a keen gaze. She has a rounded nose and thin lips. She has fair skin with a ruddy complexion. Her blonde hair is loose and wavy.
+Hildwiin Brauning is a 19-year-old woman who stands 5'6" tall and is of moderate build. She has a round face with soft cheekbones, a prominent forehead, and a strong jaw that leads to a delicate chin. Her narrow gray eyes sit beneath straight brows and give her a keen gaze. She has a rounded nose and thin lips. She has fair skin with a ruddy complexion. Her blonde hair is loose and wavy.
 
 # Dossier {#dossier}
 
 **Age 19. Prostitute.**
 
-Hildwiin Browning works in a brothel at [[place-ashford|Ashford]], entertaining merchants, drovers and members of the retinues passing toward the council at [[place-dunmere|Dunmere]]. She remembers a client's preferred wine and whether he pays promptly. She sets her own limits firmly and helps the younger workers end a visit that turns threatening.
+Hildwiin Brauning works in a brothel at [[place-ashford|Ashford]], entertaining merchants, drovers and members of the retinues passing toward the council at [[place-dunmere|Dùnmir]]. She remembers a client's preferred wine and whether he pays promptly. She sets her own limits firmly and helps the younger workers end a visit that turns threatening.
 
 She wants enough money for a room and a business of her own. The drove fair brings plenty of customers and unreliable promises. A baron's servant spending borrowed silver can be harder to collect from than a drover with a purse in his boot.
 

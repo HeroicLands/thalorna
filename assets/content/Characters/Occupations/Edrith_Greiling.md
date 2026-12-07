@@ -3,7 +3,7 @@ shortcode: edrthgrylng
 name: {full: Edrith Greiling}
 type: being
 subType: npc
-description: "Edrith Greiling works leather in Ravenmoor, making close-fitted garments, belt pouches and straps with a curling leaf pattern along the edge."
+description: "Edrith Greiling works leather in Reivònmuur, making close-fitted garments, belt pouches and straps with a curling leaf pattern along the edge."
 tags: [tradesfolk]
 data:
   icon: icon-person
@@ -403,7 +403,7 @@ Edrith Greiling is a 23-year-old woman who stands 5'8" tall and is slender. She 
 
 **Age 23. Hideworker.**
 
-Edrith Greiling works leather in [[place-ravenmoor|Ravenmoor]], making close-fitted garments, belt pouches and straps with a curling leaf pattern along the edge. She buys hides already cured when she can and shares the heavy lifting with neighboring workers. Her customers recognize a piece by its stitching before they look for her mark.
+Edrith Greiling works leather in [[place-ravenmoor|Reivònmuur]], making close-fitted garments, belt pouches and straps with a curling leaf pattern along the edge. She buys hides already cured when she can and shares the heavy lifting with neighboring workers. Her customers recognize a piece by its stitching before they look for her mark.
 
 The demand for equipment for the [[affiliation-justbladeordr|Order of the Just Blade]] draws leather away from ordinary buyers. Edrith has orders for harness repairs as well as clothing, and a small purse for materials. She insists on seeing the hide before agreeing a price; an impressive order is useless without sound leather to fill it.
 

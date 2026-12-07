@@ -44,7 +44,7 @@ Elowir Nimavren keeps the records and correspondence of the embassy from [[place
 
 ## Background
 
-He came to the embassy from the writing offices of the [[affiliation-dunavarsynod|Dúnavarre Synod]] at [[place-ravenmoor|Ravenmoor]], where his copies were trusted for their exactness.
+He came to the embassy from the writing offices of the [[affiliation-dunavarsynod|Dúnavarre Synod]] at [[place-ravenmoor|Reivònmuur]], where his copies were trusted for their exactness.
 
 He works most days beside [[being-loristaravel|Loris Taravel]], the translator, who reads the foreign papers Elowir enters and drafts the answers Elowir copies.
 

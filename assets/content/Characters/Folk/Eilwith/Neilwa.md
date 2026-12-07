@@ -3,7 +3,7 @@ shortcode: neilwa
 name: {full: Neilwa, en: [The Elder]}
 type: being
 subType: npc
-description: "The Elder of the Seilvri, chosen for life, who keeps the people's gathering and the rites of their dead in the forest of Teilvari, and means to reach the Hushwood to settle the dead the Order killed there."
+description: "The Elder of the Seilvri, chosen for life, who keeps the people's gathering and the rites of their dead in the forest of Teilvari, and means to reach the Hùshwùd to settle the dead the Order killed there."
 tags: []
 data:
   icon: icon-person
@@ -38,11 +38,11 @@ Neilwa is a 67-year-old woman of 5'3" and light build, with brown, deeply lined 
 
 # Dossier {#dossier}
 
-**Age 67. Elder of the Seilvri. Wants the people's dead in the Hushwood settled, and the people alive to keep them.**
+**Age 67. Elder of the Seilvri. Wants the people's dead in the Hùshwùd settled, and the people alive to keep them.**
 
 Neilwa is the Elder of the [[affiliation-saelvri|Seilvri]], chosen by the households for life. She speaks for the people at their gathering in the heart of [[place-teilvari|Teilvari]], keeps the names of the woods and settles quarrels between households. She also keeps the rite of the dead, which a Seilvri elder performs over three nights in the wood where the dead lie.
 
-She was at [[place-hushwood|the Hushwood]] about 703 and came out of it ([[lore-saelvricrusade|The Seilvri Crusade]]). The dead of that wood have lain unsettled since, because no Seilvri has been able to reach them past the Synod's posts and the Order's patrols. She holds that the people's first duty is to them. The war-leader, [[being-arvanir|Arvanir]], holds that the living must come first, and the gathering is divided between them.
+She was at [[place-hushwood|the Hùshwùd]] about 703 and came out of it ([[lore-saelvricrusade|The Seilvri Crusade]]). The dead of that wood have lain unsettled since, because no Seilvri has been able to reach them past the Synod's posts and the Order's patrols. She holds that the people's first duty is to them. The war-leader, [[being-arvanir|Arvanir]], holds that the living must come first, and the gathering is divided between them.
 
 ## Psyche
 
@@ -52,7 +52,7 @@ Neilwa is calm, dry and stubborn, and she speaks rarely and briefly at the gathe
 
 ### Motivation
 
-She wants the dead of the Hushwood settled before she dies, and the people kept together.
+She wants the dead of the Hùshwùd settled before she dies, and the people kept together.
 
 ### Strengths
 
@@ -82,7 +82,7 @@ The [[affiliation-justbladeordr|Order of the Just Blade]], and its Knight-Captai
 
 ## Plot Hooks
 
-1. **Three nights.** Neilwa needs to be taken into the Hushwood and kept there for three nights while she keeps the rite, past the Synod's posts and the Order's patrols.
+1. **Three nights.** Neilwa needs to be taken into the Hùshwùd and kept there for three nights while she keeps the rite, past the Synod's posts and the Order's patrols.
 2. **The ones who came out.** Neilwa wants word carried to the Seilvri settled on the estates, and to learn whether any of them would come home.
 
 :::secret {title="The envoy"}

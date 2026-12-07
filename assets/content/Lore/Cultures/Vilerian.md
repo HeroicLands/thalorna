@@ -26,7 +26,7 @@ data:
     - name: "Omelar"
       definition: "A legion's diviner and chaplain, licensed jointly by the army and the Arcane Order"
     - name: "compulsory call"
-      definition: "The Synod's rule that every ship crossing to or from the mainland puts in at Ravenmoor first"
+      definition: "The Synod's rule that every ship crossing to or from the mainland puts in at Reivònmuur first"
     - {name: "Hornan", definition: "A signal-horn player relaying orders within a century"}
     - {name: "Gelmar", definition: "The leader of a _Gelma_ of cavalry"}
     - name: "Gelmor"

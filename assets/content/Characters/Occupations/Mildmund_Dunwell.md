@@ -1,9 +1,9 @@
 ---
 shortcode: wilfrednwl
-name: {full: Mildmund Dunwell}
+name: {full: Mildmund Dùnwell}
 type: being
 subType: npc
-description: "Mildmund Dunwell tends cattle and sheep around Brinhallow."
+description: "Mildmund Dùnwell tends cattle and sheep around Brinhallow."
 tags: [common-folk]
 data:
   icon: icon-person
@@ -397,13 +397,13 @@ sohl:
 
 # Appearance {#appearance}
 
-Mildmund Dunwell is a 44-year-old man who stands 6'1" tall and is broad and solidly built. He has a long face with sharp cheekbones, a smooth forehead, and a strong jaw that leads to a firm chin. His green eyes sit beneath arched brows and count his animals without seeming to look at them. He has a rounded nose and curved lips. He has fair skin weathered by herding. His brown hair is short and swept back.
+Mildmund Dùnwell is a 44-year-old man who stands 6'1" tall and is broad and solidly built. He has a long face with sharp cheekbones, a smooth forehead, and a strong jaw that leads to a firm chin. His green eyes sit beneath arched brows and count his animals without seeming to look at them. He has a rounded nose and curved lips. He has fair skin weathered by herding. His brown hair is short and swept back.
 
 # Dossier {#dossier}
 
 **Age 44. Herder.**
 
-Mildmund Dunwell tends cattle and sheep around [[place-brynhallow|Brinhallow]]. He knows where snow lingers, which hollows take the first hard wind and how long a weak animal can manage the downhill drove. He speaks to the beasts by their markings and sleeps lightly when the weather changes.
+Mildmund Dùnwell tends cattle and sheep around [[place-brynhallow|Brinhallow]]. He knows where snow lingers, which hollows take the first hard wind and how long a weak animal can manage the downhill drove. He speaks to the beasts by their markings and sleeps lightly when the weather changes.
 
 The demand for men for [[place-wyndmarch|The Wiindmarch]] reaches households that owe rent in kind. Mildmund supports their refusal, but the animals still need tending when a shepherd chooses wages in the levy. He wants the town's argument kept out of the folds.
 

@@ -80,7 +80,7 @@ The holy road climbs through dying forest: gray stands among green, the leaves o
 
 **Situation.** [[place-dremenna|Dremenna]], under the last uncut valley on the estate. [[being-ardmsvlthmn|Ardemos Velthamen]] hunts with the king and denounces the priors' cutting in the king's hall.
 
-**NPCs and threats.** Ardemos, proud and two years behind with his rent; the prior's agent, who comes to ask again whether a crew may enter the upper valley; and Ardemos's son, who rides at night with the knights of the [[place-ashenmere|Ashenmere]] chapel without his father's knowledge.
+**NPCs and threats.** Ardemos, proud and two years behind with his rent; the prior's agent, who comes to ask again whether a crew may enter the upper valley; and Ardemos's son, who rides at night with the knights of the [[place-ashenmere|Ashenmir]] chapel without his father's knowledge.
 
 **Player choices.** Help the baron refuse, help him find the coin, or learn where his son rides.
 

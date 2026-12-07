@@ -3,7 +3,7 @@ shortcode: vorgald
 name: {full: Vorgald}
 type: place
 subType: settlement
-description: "A Khazari hold in the eastern heights of the Ironfells—known to exist, effectively impossible to reach, and holding no relationship with any realm on Eilwìth."
+description: "A Khazari hold in the eastern heights of the Aiòrnfells—known to exist, effectively impossible to reach, and holding no relationship with any realm on Eilwìth."
 tags: [sacred, mountain]
 data:
   demonym: null
@@ -15,11 +15,11 @@ data:
   government: vrgldhld
   holder: affiliation-vrgldhld
   packFolder: eilwith
-  notes: "A Khazari hold in the eastern heights of the Ironfells—known to exist, effectively impossible to reach, and holding no relationship with any realm on Eilwìth."
+  notes: "A Khazari hold in the eastern heights of the Aiòrnfells—known to exist, effectively impossible to reach, and holding no relationship with any realm on Eilwìth."
 ---
 
 **Vorgald** is a hold of the [[lore-flkkhazar|Khazari]] in the eastern heights of
-[[place-ironfells|the Ironfells]], where the range meets the sea cliffs. It is the only Khazari presence
+[[place-ironfells|the Aiòrnfells]], where the range meets the sea cliffs. It is the only Khazari presence
 anyone on [[place-eilwith|Eilwìth]] can name, and almost everything said about it is inference.
 
 ## What Is Known
@@ -86,7 +86,7 @@ the first, came after six centuries of being assured there would not be another.
 
 ## The Humans
 
-What the Khazari did instead was turn to the people of the plain below. [[place-vardanreach|Vardanreach]]—the
+What the Khazari did instead was turn to the people of the plain below. [[place-vardanreach|Vardanriich]]—the
 Vardain nation of the north—kept the Deep Folk's friendship for thousands of
 years afterward, and it was a real friendship, mutually useful and mutually respected, and the only one
 of its kind in the world.
@@ -157,4 +157,4 @@ The Nordmen took the plain below in 660 AF ([[lore-stormveldtkn|the Taking of St
 
 ## See Also {#see-also}
 
-- [[lore-flkkhazar|Khazari]] · [[place-ironfells|the Ironfells]]
+- [[lore-flkkhazar|Khazari]] · [[place-ironfells|the Aiòrnfells]]

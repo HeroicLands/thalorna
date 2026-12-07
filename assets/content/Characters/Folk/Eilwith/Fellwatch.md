@@ -3,7 +3,7 @@ shortcode: fellwatch
 name: {full: Fellwatch, en: [The Figure on the Crest]}
 type: being
 subType: npc
-description: "A Grukar-Sha of the Hornhall nest in the Ironfells heights, seen on the crest above Highfold's summer pastures by the Vardain herders, who is watching the valleys of Vorgald Hold for a way in the hold does not guard."
+description: "A Grukar-Sha of the Hornhall nest in the Aiòrnfells heights, seen on the crest above Haifold's summer pastures by the Vardain herders, who is watching the valleys of Vorgald Hold for a way in the hold does not guard."
 tags: []
 data:
   icon: icon-orchead
@@ -39,9 +39,9 @@ Fellwatch is a [[being-grkrsh|Grukar-Sha]] about six years out of the egg, 5'3" 
 
 **Sha of Hornhall. Watches the high grazing of the Vardain valleys. Wants a way into the valleys the Khazari do not guard.**
 
-Fellwatch is a Sha of the [[lore-grukaraelwyth|Grukar]] nest at [[place-hornhall|Hornhall]], the abandoned Khazari hunting hall in the heights of [[place-ironfells|the Ironfells]] north of [[place-vardainvalleys|the Vardain Valleys]]. The herders of [[place-highfold|Highfold]] have seen a thin figure on the crest above their summer pastures twice this winter, sitting still in the snow and watching, and they call it Fellwatch.
+Fellwatch is a Sha of the [[lore-grukaraelwyth|Grukar]] nest at [[place-hornhall|Hornhall]], the abandoned Khazari hunting hall in the heights of [[place-ironfells|the Aiòrnfells]] north of [[place-vardainvalleys|the Vardain Valleys]]. The herders of [[place-highfold|Haifold]] have seen a thin figure on the crest above their summer pastures twice this winter, sitting still in the snow and watching, and they call it Fellwatch.
 
-In the autumn a band from Hornhall crossed the high grazing above Highfold and [[place-dorrin|Dorrin]], took three of [[being-telvamdrk|Telva Midrek]]'s ewes, and reached the hold's outer workings above Dorrin, where the [[lore-flkkhazar|Khazari]] killed it. Fellwatch did not go with the band. It watched.
+In the autumn a band from Hornhall crossed the high grazing above Haifold and [[place-dorrin|Dorrin]], took three of [[being-telvamdrk|Telva Midrek]]'s ewes, and reached the hold's outer workings above Dorrin, where the [[lore-flkkhazar|Khazari]] killed it. Fellwatch did not go with the band. It watched.
 
 ## Psyche
 
@@ -77,7 +77,7 @@ The Hornhall spawner.
 
 ## Plot Hooks
 
-1. **The figure on the crest.** The Highfold herders pay in cheese and wool for whatever is watching them from the crest to be driven off or killed.
+1. **The figure on the crest.** The Haifold herders pay in cheese and wool for whatever is watching them from the crest to be driven off or killed.
 2. **The tracks.** Vadra Senek wants strangers who can climb to search the crest for the way the band came down.
 
 :::secret {title="What the band taught"}

@@ -3,7 +3,7 @@ shortcode: hangman
 name: {full: Hangman}
 type: being
 subType: creature
-description: The hooked, jointed made thing the Sunderwiind garrison names for the ropes in its heights.
+description: The hooked, jointed made thing the Sùndòrwiind garrison names for the ropes in its heights.
 tags: []
 data:
   icon: icon-person
@@ -36,7 +36,7 @@ The Hangman unfolds beneath stone ribs, a long shape with many joints. Its limbs
 
 # Dossier {#dossier}
 
-The Hangman is the garrison’s name for the hooked made thing in the heights of [[place-sunderwynd|Sunderwiind]]. Gouges cross the beams and ceilings; ropes run through gaps in the masonry.
+The Hangman is the garrison’s name for the hooked made thing in the heights of [[place-sunderwynd|Sùndòrwiind]]. Gouges cross the beams and ceilings; ropes run through gaps in the masonry.
 
 ## Presentation
 

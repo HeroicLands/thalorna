@@ -3,7 +3,7 @@ shortcode: ithrelildvl
 name: {full: Ithrel Ildavel, en: [The Chancellor]}
 type: being
 subType: npc
-description: "Chancellor of the Dúnavarre Synod and Archivist of the realm, keeper of the Synod's seal and of its records at Ravenmoor."
+description: "Chancellor of the Dúnavarre Synod and Archivist of the realm, keeper of the Synod's seal and of its records at Reivònmuur."
 tags: []
 data:
   icon: icon-person
@@ -43,7 +43,7 @@ Ithrel Ildavel is a 51-year-old man of 5'8" and medium build, with light, indoor
 
 **Age 51. Chancellor of the Synod and Archivist of the realm. Wants the archive whole.**
 
-Ithrel Ildavel keeps the seal of the [[affiliation-dunavarsynod|Dúnavarre Synod]] and every writ, charter and license issued under it, and as Archivist of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] he keeps the Synod's records in the vaults under the hall at [[place-ravenmoor|Ravenmoor]]. Every act of the Synod passes through his hands, and none of them carries a name.
+Ithrel Ildavel keeps the seal of the [[affiliation-dunavarsynod|Dúnavarre Synod]] and every writ, charter and license issued under it, and as Archivist of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] he keeps the Synod's records in the vaults under the hall at [[place-ravenmoor|Reivònmuur]]. Every act of the Synod passes through his hands, and none of them carries a name.
 
 He is a careful scholar of [[affiliation-ordoarcanis|the Order]] who prefers the archive to the session, and he is the Prime's oldest friend. The Prime has asked him to find the session's record of why the Synod declared the [[affiliation-saelvri|Seilvri]] a danger in about 694 ([[lore-saelvricrusade|The Seilvri Crusade]]).
 

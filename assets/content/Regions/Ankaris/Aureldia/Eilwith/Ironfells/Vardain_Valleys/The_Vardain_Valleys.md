@@ -14,15 +14,15 @@ data:
   packFolder: eilwith
 ---
 
-The Vardain Valleys are a system of high valleys running down toward the sea cliffs beneath [[place-vorgald|Vorgald]], in the eastern heights of [[place-ironfells|the Ironfells]].
+The Vardain Valleys are a system of high valleys running down toward the sea cliffs beneath [[place-vorgald|Vorgald]], in the eastern heights of [[place-ironfells|the Aiòrnfells]].
 They hold about **nine thousand [[lore-vardain|Vardain]]**—one town and eight villages—and they are not part of any Eilwìthan
 kingdom.
 
-No map made at [[place-dunmere|Dunmere]] or [[place-ravenmoor|Ravenmoor]] shows a border here, because
+No map made at [[place-dunmere|Dùnmir]] or [[place-ravenmoor|Reivònmuur]] shows a border here, because
 neither realm has ever been in a position to draw one. The valleys are the [[lore-flkkhazar|Khazár Folk]]'s, and everyone
 concerned has found it easier not to raise the question.
 
-They are also all that is left free of [[place-vardanreach|Vardanreach]]—and the valleys were part of it. The Vardain
+They are also all that is left free of [[place-vardanreach|Vardanriich]]—and the valleys were part of it. The Vardain
 nation held the whole of what is now [[place-stormveld|Stormveld]], something like an eighth of
 [[place-eilwith|Eilwìth]]'s land, and these mountains with it. When the Nordmen came in 660 AF ([[lore-stormveldtkn|the Taking of Stormveld]]) they devastated the lowlands and
 enslaved the people; a hundred and twenty thousand Vardain are thralls down there now, and what reached
@@ -40,12 +40,12 @@ people can live here at all.
 The proportion matters and the Vardain never forget it. This is **one basin**: perhaps twenty miles from
 end to end and a few across at its widest, with two or three side valleys hanging off it. Below and
 west lies Stormveld—an immense expanse, something like an eighth of
-Eilwìth, all of it Vardanreach once and all of it conquered. The free Vardain hold a pocket in the
+Eilwìth, all of it Vardanriich once and all of it conquered. The free Vardain hold a pocket in the
 mountains above a country they used to own.
 
 Within that pocket the ground is good. The floor is open and gently rolling: grass, scattered oak and
 thorn, becks running through it, with room for real fields and a great deal of grazing. It sits high, ringed on every side by the higher
-peaks of the Ironfells, and the ring is what makes it habitable—the bulk of the
+peaks of the Aiòrnfells, and the ring is what makes it habitable—the bulk of the
 range takes the worst of the western weather, and the basin lies in its lee, cooler and wetter than the
 plain below and drier than the coast, though the wind funnels through it in a way the Vardain build
 against as a matter of course.
@@ -55,7 +55,7 @@ up the valley sides in courses a mainland engineer would stop and stare at. The 
 
 ## Six Thousand Feet
 
-The basin floor lies at about **six thousand feet**. [[place-stormplain|The Stormplain]] below is a
+The basin floor lies at about **six thousand feet**. [[place-stormplain|The Stormplein]] below is a
 couple of hundred feet above the sea. Everything about the Vardain follows from those two numbers.
 
 It is high, cold country with a **short season**—perhaps four months in which anything grows—and
@@ -65,7 +65,7 @@ moved, wintered and eaten, and hay, which is cut with an urgency outsiders find 
 seen a season fail.
 
 The basin is **shut by snow for months**. The road down to the lowlands closes, the passes over
-[[place-sunderfells|the Sunderfells]] close, and the valleys spend a third of the year entirely alone. The
+[[place-sunderfells|the Sùndòrfells]] close, and the valleys spend a third of the year entirely alone. The
 Vardain build, store and reckon accordingly, and their famous exactness with tallies is not a
 temperament—it is what you become when a miscount in autumn is discovered in February.
 
@@ -99,7 +99,7 @@ take the day's sun and give it back after dark, and the difference across a wall
 carry a crop through frosts that would otherwise take it. On the highest and most exposed ground the
 Khazari went further, and there are fields whose ground is warmed from beneath by **air drawn off the
 deep workings** and carried under them in flues—which is why the upper terraces of
-[[place-highfold|Highfold]] and [[place-dorrin|Dorrin]] ripen anything at all.
+[[place-highfold|Haifold]] and [[place-dorrin|Dorrin]] ripen anything at all.
 
 ### The Granaries
 
@@ -170,24 +170,24 @@ economic purpose of the district.
 
 ## The Settlements
 
-- [[place-vargate|Vargate]]—the town at the foot of the road to the Gate; fifteen hundred people, and
+- [[place-vargate|Vargeit]]—the town at the foot of the road to the Gate; fifteen hundred people, and
   the only place where Khazari goods enter human hands.
 - [[place-barakth|Hudakal]], the oldest village and the tally-keepers.
 - [[place-vellick|Vellik]], where the smiths are.
-- [[place-stonyhaugh|Stonihaugh]], the quarry.
-- [[place-highfold|Highfold]], the summer pasture.
+- [[place-stonyhaugh|Stonihaa]], the quarry.
+- [[place-highfold|Haifold]], the summer pasture.
 - [[place-kalm|Kalm]], the grain valley.
 - [[place-coldbeck|Koldbek]], the mills.
 - [[place-dorrin|Dorrin]], the highest, which watches the eastern approaches.
-- [[place-threndale|Threndale]], where the dead go.
+- [[place-threndale|Threndeil]], where the dead go.
 
 ## Outside the Realms
 
 The Vardain pay no tax to [[affiliation-kngdmldrth|Aldorath]], send no levy to anyone, and appear in no realm's population. The
-[[affiliation-dunavarsynod|Synod]] at Ravenmoor knows exactly how many of them there are and has never published the figure.
+[[affiliation-dunavarsynod|Synod]] at Reivònmuur knows exactly how many of them there are and has never published the figure.
 
 The valleys choose their own officers under the hold: a Reeve who speaks for them at the Gate, a
-Tally-Keeper at Hudakal, a Watch-Warden at Dorrin and a Keeper of the Dead at Threndale
+Tally-Keeper at Hudakal, a Watch-Warden at Dorrin and a Keeper of the Dead at Threndeil
 ([[affiliation-vrgldhld|Vorgald Hold]]).
 
 On rare occasions—a handful of times in a century—the Khazari deal directly with
@@ -197,9 +197,9 @@ the history of the two realms with the Deep Folk has gone through Vardain hands.
 ## Current Situation {#present}
 
 - **The Reeve's number.** At the autumn tally the Speaker at the Gate asked the Reeve of the Valleys, [[being-davrimhssk|Davrim Hessek]], how many more mouths the granaries would carry through the winter, because runaways still come over the passes. The Reeve gave him a number, and the Tally-Keeper at Hudakal, [[being-kessatrrk|Kessa Torrek]], has not said whether her tallies agree.
-- **The frost.** A conduit above Kalm failed in the autumn frost and brought down two terraces below it. The engineers mended the conduit within the week and stayed to recut a stretch of the old channel above it, and the masons of Stonihaugh are rebuilding the terraces before the sowing.
-- **The tracks.** A band of [[lore-grukaraelwyth|Grukar]] crossed the high grazing above Highfold and Dorrin in the autumn and reached the hold's outer workings, where the Khazari killed it. The watch at Dorrin did not see it come, and the herders of Highfold have seen a thin figure on the crest above the summer pastures twice since ([[place-hornhall|Hornhall]]).
+- **The frost.** A conduit above Kalm failed in the autumn frost and brought down two terraces below it. The engineers mended the conduit within the week and stayed to recut a stretch of the old channel above it, and the masons of Stonihaa are rebuilding the terraces before the sowing.
+- **The tracks.** A band of [[lore-grukaraelwyth|Grukar]] crossed the high grazing above Haifold and Dorrin in the autumn and reached the hold's outer workings, where the Khazari killed it. The watch at Dorrin did not see it come, and the herders of Haifold have seen a thin figure on the crest above the summer pastures twice since ([[place-hornhall|Hornhall]]).
 
 ## See Also {#see-also}
 
-- [[lore-vardain|The Vardain]] · [[place-vorgald|Vorgald]] · [[place-ironfells|the Ironfells]]
+- [[lore-vardain|The Vardain]] · [[place-vorgald|Vorgald]] · [[place-ironfells|the Aiòrnfells]]

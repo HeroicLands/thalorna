@@ -1,9 +1,9 @@
 ---
 shortcode: sunnerslade
-name: {full: Sunnerslade}
+name: {full: Sunnersleid}
 type: place
 subType: region
-description: "The vine country of Aldorath—sheltered slopes in the rain-shadow of the Ironfells, producing a cool-climate wine that has no business existing and is famous as far as the mainland."
+description: "The vine country of Aldorath—sheltered slopes in the rain-shadow of the Aiòrnfells, producing a cool-climate wine that has no business existing and is famous as far as the mainland."
 tags: [region, hill, inland]
 data:
   demonym: null
@@ -15,16 +15,16 @@ data:
   packFolder: eilwith
 ---
 
-**Sunnerslade** is the strip of south- and west-facing slope where the
-[[place-ironfells|Ironfells foothills]] come down into [[place-aldorvale|the Aldorvale]], and it is the
+**Sunnersleid** is the strip of south- and west-facing slope where the
+[[place-ironfells|Aiòrnfells foothills]] come down into [[place-aldorvale|the Aldorveil]], and it is the
 warmest, driest and most improbable ground on [[place-eilwith|Eilwìth]].
 
 ## Why the Wine Exists
 
 Eilwìth is a **cool wet island**. Vines should not ripen here and very nearly do not.
 
-What makes Sunnerslade possible is the range behind it. Weather crossing the island from the western
-ocean has given up most of its rain by the time it reaches the Ironfells, so the country in their lee is
+What makes Sunnersleid possible is the range behind it. Weather crossing the island from the western
+ocean has given up most of its rain by the time it reaches the Aiòrnfells, so the country in their lee is
 dry; the slopes face the sun and hold its heat; and the fells break the wind that makes the western
 coast intolerable. The result is a narrow band, a few miles deep and some thirty long, that behaves like
 somewhere several hundred miles south.
@@ -33,7 +33,7 @@ The margin is thin. A cold summer costs the vintage outright, and does so about 
 
 ## The Wine
 
-That precariousness is exactly why the wine is worth what it is. Sunnerslade produces a pale, sharp,
+That precariousness is exactly why the wine is worth what it is. Sunnersleid produces a pale, sharp,
 long-lived white in small quantity, and it is **known on the mainland**—one of only two things
 Eilwìth exports that anyone abroad asks for by name, the other being Aldorathi wool.
 
@@ -44,7 +44,7 @@ so, and are not thanked.
 
 Twenty-one thousand people, on holdings much smaller than the vale's manors and worked under lighter
 tenures—vine-tending will not bear the ordinary labor service, and Aldorath's lords learned this
-early and adapted with unusual pragmatism. Sunnerslade tenants are the freest peasantry in the kingdom
+early and adapted with unusual pragmatism. Sunnersleid tenants are the freest peasantry in the kingdom
 and are resented for it.
 
 ## Current Situation {#present}
@@ -53,4 +53,4 @@ Last summer was cold and the vintage failed, the second failure in three years. 
 
 ## See Also {#see-also}
 
-- [[affiliation-kngdmldrth|Kingdom of Aldorath]] · [[place-ironfells|the Ironfells]]
+- [[affiliation-kngdmldrth|Kingdom of Aldorath]] · [[place-ironfells|the Aiòrnfells]]

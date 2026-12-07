@@ -1,6 +1,6 @@
 ---
 shortcode: audryhrdng
-name: {full: Audri Harding, aelw: [Shénasene Callista Tradewind]}
+name: {full: Audri Harding, aelw: [Shénasene Callista Treidwind]}
 type: being
 subType: npc
 description: "Audri Harding is a priest of Ólvenia in Greiwater, where she witnesses contracts and mediates cargo disputes."
@@ -405,7 +405,7 @@ Audri Harding is a 30-year-old woman of medium build, with amber eyes, weathered
 
 Audri Harding is a priest of [[affiliation-olvenia|Faith of Ólvenia]] in [[place-greywater|Greiwater]], where she witnesses contracts and mediates cargo disputes. She can turn a quarrel over a damaged bale into three exact questions: who owned it, who carried it and who agreed to bear the loss. Her fees buy fine linen and a well-kept room for consultations.
 
-Greiwater's mainland trade passes through [[place-ravenmoor|Ravenmoor]] in both directions. Audri's clients resent paying for a second harbor's delays. She collects their claims by vessel and date, refusing to treat a missing hull, detained cargo and spoiled wool as the same loss. She wants an account the [[affiliation-dunavarsynod|Dúnavarre Synod]] cannot dismiss as dockside complaint.
+Greiwater's mainland trade passes through [[place-ravenmoor|Reivònmuur]] in both directions. Audri's clients resent paying for a second harbor's delays. She collects their claims by vessel and date, refusing to treat a missing hull, detained cargo and spoiled wool as the same loss. She wants an account the [[affiliation-dunavarsynod|Dúnavarre Synod]] cannot dismiss as dockside complaint.
 
 ## Psyche
 
@@ -413,12 +413,12 @@ Audri enjoys an elegant agreement more than a grateful embrace. She listens clos
 
 ## Social
 
-Shipmasters and wool merchants retain her; smaller traders combine their claims to afford her. [[being-kenwinhighmo|Kenwin Highmore]] keeps the harbor guard and has practical reasons to want reliable sailing accounts. Audri asks him for records, not exemptions from inspection.
+Shipmasters and wool merchants retain her; smaller traders combine their claims to afford her. [[being-kenwinhighmo|Kenwin Haimor]] keeps the harbor guard and has practical reasons to want reliable sailing accounts. Audri asks him for records, not exemptions from inspection.
 
 ## Plot Hooks
 
 Who pays for the wait
-: A wool cargo loses its buyer while detained at Ravenmoor. Audri asks for the inspection dates and the buyer's original terms; the carrier and seller each claim the other accepted this risk.
+: A wool cargo loses its buyer while detained at Reivònmuur. Audri asks for the inspection dates and the buyer's original terms; the carrier and seller each claim the other accepted this risk.
 
 The empty berth
 : A creditor wants a missing ship's goods sold before its master returns. Audri asks the party to trace the vessel's last compulsory call before she witnesses an agreement that disposes of another person's livelihood.

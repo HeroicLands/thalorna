@@ -45,7 +45,7 @@ Sir Merrad Dovavren is a 42-year-old man of 5'11" and medium build, with tanned,
 
 Sir Merrad Dovavren commands the war on the [[affiliation-saelvri|Seilvri]] for the [[affiliation-justbladeordr|Order of the Just Blade]]. Each spring he rides in the tournament at [[place-kelivren|Kelivren]], and when the stands come down he leads the Order's knights and every guest knight who chooses to follow up the valley into [[place-teilvari|Teilvari]]. Each summer his companies cut the road a few miles deeper, burn the clearings it reaches and offer the Order's terms to any Seilvri they find ([[lore-saelvricrusade|The Seilvri Crusade]]).
 
-He was a young knight at [[place-hushwood|the Hushwood]] about 703, and he has fought in the west every summer since. He believes what the Order's chaplain preaches: that the Seilvri are a people outside every oath and law, and that bringing them to Árdavon's threshold is the god's work. He offers the terms honestly, and he kills those who refuse them.
+He was a young knight at [[place-hushwood|the Hùshwùd]] about 703, and he has fought in the west every summer since. He believes what the Order's chaplain preaches: that the Seilvri are a people outside every oath and law, and that bringing them to Árdavon's threshold is the god's work. He offers the terms honestly, and he kills those who refuse them.
 
 He is respected across Dúnavarre as a knight who keeps his oath, is gentle with the weak and is first into every fight.
 

@@ -3,7 +3,7 @@ shortcode: aldmundhardwik
 name: {full: Aldmund Hardwik}
 type: being
 subType: npc
-description: The captain of Sunderwiind, keeper of its daybook and commander of its upland garrison.
+description: The captain of Sùndòrwiind, keeper of its daybook and commander of its upland garrison.
 tags: []
 data:
   icon: icon-person
@@ -40,7 +40,7 @@ Aldmund Hardwik is a 46-year-old man of 6'1" and heavy build, with weathered, fa
 
 **Watch-Post Captain.**
 
-Aldmund Hardwik commands [[place-sunderwynd|Sunderwiind]], the watch-post supplied from [[place-caerwynd|Kaerwiind]]. He keeps its daybook and accounts for its patrols, stores and tolls.
+Aldmund Hardwik commands [[place-sunderwynd|Sùndòrwiind]], the watch-post supplied from [[place-caerwynd|Kaerwiind]]. He keeps its daybook and accounts for its patrols, stores and tolls.
 
 ## Background
 
@@ -77,5 +77,5 @@ He cannot make a remote post self-sufficient; relief and supplies must still com
 3. Kaerwiind needs the garrison’s accounts and daybook carried down before snow.
 
 :::secret {title="The adventure’s truth"}
-The Hangman takes Hardwik while he writes the daybook. He remains alive in the tower’s roof-room, roped under the arms above his own table. The drip through the ceiling comes from his watering. He knows that the pay-vault door is a dry-set slab beside the mason’s mark. A party reaching him early earns the revelation that the hung are alive. See [[scenario-hangingdead|The Hanging Dead of the Ironfells]]{.show}.
+The Hangman takes Hardwik while he writes the daybook. He remains alive in the tower’s roof-room, roped under the arms above his own table. The drip through the ceiling comes from his watering. He knows that the pay-vault door is a dry-set slab beside the mason’s mark. A party reaching him early earns the revelation that the hung are alive. See [[scenario-hangingdead|The Hanging Dead of the Aiòrnfells]]{.show}.
 :::

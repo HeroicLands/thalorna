@@ -44,7 +44,7 @@ Kadilem Kúdavel announces the arrival and standing of the ambassador, [[being-a
 
 ## Background
 
-He learned his office in the ceremonies of the [[affiliation-dunavarsynod|Dúnavarre Synod]] at [[place-ravenmoor|Ravenmoor]], where a writ goes out under the seal and never under a name, and he carries that exactness abroad.
+He learned his office in the ceremonies of the [[affiliation-dunavarsynod|Dúnavarre Synod]] at [[place-ravenmoor|Reivònmuur]], where a writ goes out under the seal and never under a name, and he carries that exactness abroad.
 
 He takes the forms of the courts beyond Élavendre from [[being-thaekliamaelvri|Lady Thaeklia Maelvri]], the aide who knows eastern customs.
 
@@ -82,7 +82,7 @@ None.
 
 ### Affiliations
 
-- **[[affiliation-kingdmdnvr|Kingdom of Dúnavarre]]**: Kadilem is a Freeman of a Chartered Town, enrolled at Ravenmoor.
+- **[[affiliation-kingdmdnvr|Kingdom of Dúnavarre]]**: Kadilem is a Freeman of a Chartered Town, enrolled at Reivònmuur.
 
 ## Plot Hooks
 

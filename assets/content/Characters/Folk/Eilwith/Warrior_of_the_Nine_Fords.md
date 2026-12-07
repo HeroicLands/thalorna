@@ -3,7 +3,7 @@ shortcode: nnfrdswrrr
 name: {full: Warrior of the Nine Fords}
 type: being
 subType: npc
-description: "A warrior of the forest clans of the nine fords who follows the war-chief Gorlen, rides in his company to the trackstones and passes Nethermoot Hollow on its north side."
+description: "A warrior of the forest clans of the nine fords who follows the war-chief Gorlen, rides in his company to the trackstones and passes Nethermuut Hollow on its north side."
 tags: []
 data:
   icon: icon-person
@@ -413,7 +413,7 @@ A Warrior of the Nine Fords is a lean, weathered forest clansman of about twenty
 
 **Warrior of the clans of the nine fords. Follows the war-chief [[being-haldrekvane|Gorlen]].**
 
-A warrior of the nine fords belongs to one of the forest clans whose old moot was [[place-nethermootholw|Nethermoot Hollow]]. He follows Gorlen because Gorlen takes up his household's quarrels, and he answers the war-chief's call to an escort or a feud as quickly as he can take up his spear.
+A warrior of the nine fords belongs to one of the forest clans whose old moot was [[place-nethermootholw|Nethermuut Hollow]]. He follows Gorlen because Gorlen takes up his household's quarrels, and he answers the war-chief's call to an escort or a feud as quickly as he can take up his spear.
 
 ## Background
 

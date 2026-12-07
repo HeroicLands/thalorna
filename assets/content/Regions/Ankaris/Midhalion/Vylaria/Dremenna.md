@@ -23,7 +23,7 @@ Dremenna is a woodcrafters' village of about three hundred, in a valley of the [
 
 ## What Dremenna Lives By
 
-Carvers, turners, coopers and joiners work the timber that the lumber settlements such as [[place-kalderenna|Kalderenna]] send down. Their best work goes to the temples of the holy city of [[place-nartum|Nartun]] as altar-panels and screens, and the rest goes down the imperial road to [[place-ashenmere|Ashenmere]] as boxes, bowls, barrels and furniture. The workshops pass from parent to child, and the oldest of them, the [Damates Family Workshop]{.name data-type="affiliation/venture"}, has stood on the same spot on the street for six generations. Its master, [[being-xadrosdmts|Zadros Damates]], is a carver of reliefs, and his panels are the village's finest.
+Carvers, turners, coopers and joiners work the timber that the lumber settlements such as [[place-kalderenna|Kalderenna]] send down. Their best work goes to the temples of the holy city of [[place-nartum|Nartun]] as altar-panels and screens, and the rest goes down the imperial road to [[place-ashenmere|Ashenmir]] as boxes, bowls, barrels and furniture. The workshops pass from parent to child, and the oldest of them, the [Damates Family Workshop]{.name data-type="affiliation/venture"}, has stood on the same spot on the street for six generations. Its master, [[being-xadrosdmts|Zadros Damates]], is a carver of reliefs, and his panels are the village's finest.
 
 ## Who Rules and Keeps Order
 

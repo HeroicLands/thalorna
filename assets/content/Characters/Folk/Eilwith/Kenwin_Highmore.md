@@ -1,6 +1,6 @@
 ---
 shortcode: kenwinhighmo
-name: {full: Kenwin Highmore, en: [Lord Captain Kenwin]}
+name: {full: Kenwin Haimor, en: [Lord Captain Kenwin]}
 type: being
 subType: npc
 description: The commander of Greiwater's harbor guard, named in Audri Harding.
@@ -32,17 +32,17 @@ data:
 
 # Appearance {#appearance}
 
-Kenwin Highmore is a 58-year-old man of medium build who stands 5'8" tall, with pale freckled skin, auburn hair gone thin and gray eyes. He wears the lord captain's plain dark coat on the quay, with a tally-slate at his belt, and he stands facing the bar while he talks, so that a visitor speaks to his shoulder.
+Kenwin Haimor is a 58-year-old man of medium build who stands 5'8" tall, with pale freckled skin, auburn hair gone thin and gray eyes. He wears the lord captain's plain dark coat on the quay, with a tally-slate at his belt, and he stands facing the bar while he talks, so that a visitor speaks to his shoulder.
 
 # Dossier {#dossier}
 
-Kenwin Highmore is the lord captain and commander of [[place-greywater|Greiwater]]'s harbor guard. He has grown suspicious of the lost ships, suspects smuggling or darker activities, and is beginning to believe that [[being-audryhrdng|Audri Harding]] may be involved.
+Kenwin Haimor is the lord captain and commander of [[place-greywater|Greiwater]]'s harbor guard. He has grown suspicious of the lost ships, suspects smuggling or darker activities, and is beginning to believe that [[being-audryhrdng|Audri Harding]] may be involved.
 
-Every hull bound for the mainland calls at [[place-ravenmoor|Ravenmoor]] to be inspected, and Kenwin's guards see each one out over the bar and in again. A ship that clears Greiwater and does not reach Ravenmoor is therefore his loss before it is anyone's claim, and he keeps its date, its master and its weather in his slate before the owners ask.
+Every hull bound for the mainland calls at [[place-ravenmoor|Reivònmuur]] to be inspected, and Kenwin's guards see each one out over the bar and in again. A ship that clears Greiwater and does not reach Reivònmuur is therefore his loss before it is anyone's claim, and he keeps its date, its master and its weather in his slate before the owners ask.
 
 ## Psyche
 
-Kenwin trusts what he can count: hulls out, hulls in, pilots paid. He is slow to name a suspect and slower to withdraw the name. He holds the town's resentment of the inspection at Ravenmoor and keeps his guards from voicing it where the Synod's officers can hear.
+Kenwin trusts what he can count: hulls out, hulls in, pilots paid. He is slow to name a suspect and slower to withdraw the name. He holds the town's resentment of the inspection at Reivònmuur and keeps his guards from voicing it where the Synod's officers can hear.
 
 ## Social
 

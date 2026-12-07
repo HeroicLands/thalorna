@@ -24,18 +24,18 @@ Eilwìth is a large, compact island, some three hundred and sixty miles from wes
 and sixty-five from north to south, of markedly unequal country, and its shape governs its politics.
 
 **The north** is Stormveld, a mountain country at the middle of the northern coast and about an eighth of
-the island: [[place-stormplain|the Stormplain]], walled by [[place-nordfells|the Nordfells]] to the
-north—perhaps half the Jarldom's ground—and [[place-sunderfells|the Sunderfells]] to the south, which come
+the island: [[place-stormplain|the Stormplein]], walled by [[place-nordfells|the Nordfells]] to the
+north—perhaps half the Jarldom's ground—and [[place-sunderfells|the Sùndòrfells]] to the south, which come
 down to the northern end of [[place-eilissa|Lake Eilìssa]].
 
-**The north-east** is mountain. [[place-ironfells|The Ironfells]] run east from Stormveld to the sea,
+**The north-east** is mountain. [[place-ironfells|The Aiòrnfells]] run east from Stormveld to the sea,
 unclaimed by any realm. Only **two passes** cross them, both through deep wilderness, and in their heights is
 [[place-vorgald|Vorgald]], a hold of the [[lore-flkkhazar|Khazari]].
 
 **The north-west and the northern coast west of Stormveld** are the forest of the
 [[place-pshtrwldrns|Peshtar Wilderness]], which runs east until it meets Stormveld's mountains.
 
-**The east**, south of the Ironfells, is Aldorath—the lush and fertile
+**The east**, south of the Aiòrnfells, is Aldorath—the lush and fertile
 country that is the **breadbasket of Eilwìth**, whose grain feeds the island and whose wool and wine are
 known as far as the mainland. It reaches west to the eastern shore of Lake Eilìssa, the great central
 lake, which lies at the island's middle on a line from north-west to south-east, some hundred and five miles
@@ -64,7 +64,7 @@ northern coast is little better and the mountains are worse.
 The exceptions are two and both are sheltered. The Central Highlands stand
 above the coastal fog, which is a low thing, and are clearer and warmer than anywhere else—relative to
 Eilwìth, which is to say still cool by any mainland measure. And the slopes of
-[[place-sunnerslade|Sunnerslade]], in the Ironfells' rain-shadow, are dry and warm enough to ripen
+[[place-sunnerslade|Sunnersleid]], in the Aiòrnfells' rain-shadow, are dry and warm enough to ripen
 vines, which is the single most improbable fact about the island's agriculture.
 
 ## Polities
@@ -105,7 +105,7 @@ The southern forest shelters ancient communities of Senali. The crown of [[affil
 
 ### Minor Polities
 
-Between and beyond the four realms lie smaller polities of other kinds. The [[affiliation-freeveldareth|Free City of Veldareth]], on the southern coast between Ondareth and Seirasto, is a neutral center of learning whose [[affiliation-panepistmm|Epistémion]] chapterhouse is among the most respected on the island. The [[affiliation-koldmermoot|Koldmere Moot]] governs the free village of reed-cutters on the lake's north-western shore. [[affiliation-vrgldhld|Vorgald Hold]] is the Khazari hold in the Ironfells, and the [[affiliation-nclvhllwwd|Enclave of Seirasto]] is the Senali's forest on the south coast. Outside every realm live the tribes: [[affiliation-bradhar|the Bradhar]], [[affiliation-kelgar|the Kelgar]] and [[affiliation-lonagar|the Lonagar]] of the Peshtar Wilderness, the Durrask of the Thornwold, and the [[affiliation-saelvri|Seilvri]] of western Dúnavarre.
+Between and beyond the four realms lie smaller polities of other kinds. The [[affiliation-freeveldareth|Free City of Veldareth]], on the southern coast between Ondareth and Seirasto, is a neutral center of learning whose [[affiliation-panepistmm|Epistémion]] chapterhouse is among the most respected on the island. The [[affiliation-koldmermoot|Koldmir Moot]] governs the free village of reed-cutters on the lake's north-western shore. [[affiliation-vrgldhld|Vorgald Hold]] is the Khazari hold in the Aiòrnfells, and the [[affiliation-nclvhllwwd|Enclave of Seirasto]] is the Senali's forest on the south coast. Outside every realm live the tribes: [[affiliation-bradhar|the Bradhar]], [[affiliation-kelgar|the Kelgar]] and [[affiliation-lonagar|the Lonagar]] of the Peshtar Wilderness, the Durrask of the Thornwold, and the [[affiliation-saelvri|Seilvri]] of western Dúnavarre.
 
 ## Religion
 
@@ -117,7 +117,7 @@ The [[affiliation-repblcndrth|Republic of Ondareth]] in the west is the exceptio
 
 Eilwìth is one of the most magically active regions in the known world. The great central lake, [[place-eilissa|Lake Eilìssa]], is believed to be a nexus of mystical energy, and the veil between the mortal world and other realms is thinner here than anywhere outside of [[place-elavendre|Élavendre]].
 
-The Epistémion maintains five chapterhouses on Eilwìth, at [[place-dunmere|Dunmere]], [[place-ravenmoor|Ravenmoor]], [[place-thornbury|Thornburi]], [[place-stormveil|Stormveil]] and [[place-veldareth|Veldareth]], functioning as they do everywhere—as houses of knowledge and learning, teaching all subjects and hosting sages of every philosophical discipline. As on the mainland, the [[affiliation-ordoarcanis|Thordimalon]] operates through these chapterhouses, using them to extend its influence over arcane practice. In [[affiliation-kingdmdnvr|Dúnavarre]], this influence has reached its logical extreme: the Arcane Order governs the kingdom outright through a [[affiliation-dunavarsynod|Synod]] of mages, the only polity anywhere on Ankaris where the Arcane Order holds direct political power.
+The Epistémion maintains five chapterhouses on Eilwìth, at [[place-dunmere|Dùnmir]], [[place-ravenmoor|Reivònmuur]], [[place-thornbury|Thornburi]], [[place-stormveil|Stormveil]] and [[place-veldareth|Veldareth]], functioning as they do everywhere—as houses of knowledge and learning, teaching all subjects and hosting sages of every philosophical discipline. As on the mainland, the [[affiliation-ordoarcanis|Thordimalon]] operates through these chapterhouses, using them to extend its influence over arcane practice. In [[affiliation-kingdmdnvr|Dúnavarre]], this influence has reached its logical extreme: the Arcane Order governs the kingdom outright through a [[affiliation-dunavarsynod|Synod]] of mages, the only polity anywhere on Ankaris where the Arcane Order holds direct political power.
 
 Elsewhere on the island, the relationship between the local rulers and their Epistémion (the Academy of Knowledge) chapterhouses varies—Aldorath's feudal lords defer to their own seers on matters of prophecy, Ondareth's senate insists on civic oversight, and the Nordmen of Stormveld are culturally indifferent to scholarly institutions. But even where the Epistémion (the Academy) is viewed with suspicion, the chapterhouses are respected and their presence tolerated. The Epistémion's power is intellectual: its scholars educate the gentry's children, its sages provide expertise no local tradition can match, and its libraries hold knowledge available nowhere else. A polity that earns the Epistémion's sanction—losing access to its teachers, its specialists, and its accumulated wisdom—finds life considerably harder for its ruling class. So the chapterhouse doors stay open across the island, whatever the local rulers think of the Arcane Order behind them.
 
@@ -162,7 +162,7 @@ asked.
 
 Two of the roads are known for what they do. One stretch runs straight from the highland grazing to the edge
 of Seirasto and stops there at a bank of oaks, with no gate, no marker and no road
-beyond. The other, [[place-crownroad|the Crown Road]], runs south from Dunmere through the oak woods of the
+beyond. The other, [[place-crownroad|the Crown Road]], runs south from Dùnmir through the oak woods of the
 Thornwold to Seirasto's north-eastern edge, past the lit house of [[place-wenlornestage|Wenlorne Stage]]. A cellar in Veldareth has a door cut into its footing that does not open, and the household that owns the
 house does not say whether it has been tried.
 
@@ -261,7 +261,7 @@ mainland away; and the tribes' disunity keeps the fae country open. Every one of
 benefits the Synod, and the Synod has never lifted a finger to change any of them.
 
 It has done one thing deliberately. **Every ship crossing between Eilwìth and the mainland must call
-first at [[place-ravenmoor|Ravenmoor]]** to be inspected—inbound before it may go on to any other
+first at [[place-ravenmoor|Reivònmuur]]** to be inspected—inbound before it may go on to any other
 port, outbound before it may leave. Prohibited goods are the stated purpose; magic and relics are the
 real interest, and are recorded and frequently detained. The other realms dislike it and acquiesce, for two reasons that reinforce each other. They are **afraid of Dúnavarre**, and the fear is specific. The Synod is the Arcane Order's central chantry for
 the island, and every court on Eilwìth keeps Arcane Order advisors it would be crippled without. A realm that
@@ -309,11 +309,11 @@ frontier rather than border. The Seilvri of western Dúnavarre are a peaceful pe
 their forest is the Synod's.
 
 The **Vardain** are something else entirely, and lumping them with the tribes is the commonest error
-outsiders make about Eilwìth. They are the free remnant of [[place-vardanreach|Vardanreach]], the nation that held the
+outsiders make about Eilwìth. They are the free remnant of [[place-vardanreach|Vardanriich]], the nation that held the
 whole north until the Nordmen took it sixty years ago—a settled, literate, farming people whose
 kin make up the hundred and twenty thousand thralls of Stormveld. Nine
 thousand of them live in [[place-vardainvalleys|the Vardain Valleys]] (the high valleys) of the
-Ironfells under the protection of the Khazari. That protection keeps them outside every Eilwìthan
+Aiòrnfells under the protection of the Khazari. That protection keeps them outside every Eilwìthan
 realm, and they are not barbarians in any sense whatever.
 
 The remaining **575,000** are divided between four settled realms, each holding a different part of the
@@ -354,12 +354,12 @@ than a king of seventy-five thousand who has all of his. Every ruler on the isla
 
 - **Aldorath.** King [[being-aldrikdrthng|Aldrik Drething]] asks the council of barons to accept his son as king-to-be, the barons hold their levies back, and [[place-wyndmarch|the Wiindmarch]] holds the Stormveld passes with fewer men each season.
 - **Dúnavarre.** The [[affiliation-justbladeordr|Order of the Just Blade]] cuts its road deeper into the Seilvri's last forest each summer, at the Synod's command.
-- **Ondareth.** The Senate's legion at [[place-kaermouth|Kaermouth]] prepares to carry its war with the [[affiliation-bradhar|Bradhar]] into [[place-highwood|the Highwood]] in the spring, and the First Senator wants a second term the Senate has never given.
+- **Ondareth.** The Senate's legion at [[place-kaermouth|Kaermauth]] prepares to carry its war with the [[affiliation-bradhar|Bradhar]] into [[place-highwood|the Haiwùd]] in the spring, and the First Senator wants a second term the Senate has never given.
 - **Stormveld.** The jarls' pacts have the Jarldom at war with the [[affiliation-kelgar|Kelgar]] and the [[affiliation-lonagar|Lonagar]], and the jarl of [[place-drasknes|Drasknes]] means to put the High Jarl's seat to the coming [[lore-midsumar|Midsomar]] moot.
 - **The Thornwold.** The [[affiliation-durrask|Durrask]] raid Aldorath, Dúnavarre and Ondareth at once under a War-Leader sworn for his third year.
 - **Vorgald.** The [[affiliation-vrgldhld|hold]] asks the Vardain valleys how many more runaways from the plain their granaries will carry.
-- **The Grukar.** The [[lore-grukaraelwyth|Grukar]] nests of the Central Highlands, the Peshtar Wilderness, the Ironfells and the woods south of the lake are at war with every realm and tribe within reach.
-- **Seirasto.** The wardens of [[place-hallowwood|Seirasto]] watch the Durrask country and the Crown Road on the forest's northern edge, and turn back the carters who come down the road from Dunmere.
+- **The Grukar.** The [[lore-grukaraelwyth|Grukar]] nests of the Central Highlands, the Peshtar Wilderness, the Aiòrnfells and the woods south of the lake are at war with every realm and tribe within reach.
+- **Seirasto.** The wardens of [[place-hallowwood|Seirasto]] watch the Durrask country and the Crown Road on the forest's northern edge, and turn back the carters who come down the road from Dùnmir.
 
 ## See Also {#see-also}
 
@@ -390,5 +390,5 @@ than a king of seventy-five thousand who has all of his. Every ruler on the isla
 [[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}
 : a scenario set here
 
-[[place-nethermootholw|Nethermoot Hollow]]
+[[place-nethermootholw|Nethermuut Hollow]]
 : the oak-ringed dell of the old moot of the nine fords

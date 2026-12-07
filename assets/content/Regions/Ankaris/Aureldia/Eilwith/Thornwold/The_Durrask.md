@@ -78,7 +78,7 @@ data:
       holder: "The stead"
       population: {actual: 40}
       market: subsistence
-      notes: "Pig stead. A stead near the old rampart of Gorsering, whose stead-head is burning the copses round the Grukar nest that takes its pigs."
+      notes: "Pig stead. A stead near the old rampart of Gorsring, whose stead-head is burning the copses round the Grukar nest that takes its pigs."
     - settlement: Dumrad
       polity: affiliation-durrask
       location: place-thornwold
@@ -118,7 +118,7 @@ data:
       holder: "The stead"
       population: {actual: 45}
       market: subsistence
-      notes: "Night stead. A stead on the north-western ridges above the bog, which keeps a fire-watch every night against the Grukar of Aldermire."
+      notes: "Night stead. A stead on the north-western ridges above the bog, which keeps a fire-watch every night against the Grukar of Aldermair."
     - settlement: Krosrad
       polity: affiliation-durrask
       location: place-thornwold
@@ -174,11 +174,11 @@ The Thornwold is gorse and thorn on the ridges, oak in the folds and bog in the 
 - **[[affiliation-kingdmdnvr|The Kingdom of Dúnavarre]].** The richest of the three to raid, and the hardest, since the [[affiliation-justbladeordr|Order of the Just Blade]] keeps its roads. The Order hangs every raider it takes.
 - **[[affiliation-repblcndrth|The Republic of Ondareth]].** The Durrask take horses from its eastern upland grazing, and its herdsmen ride after them.
 - **[[place-hallowwood|Seirasto]].** Left alone.
-- **[[lore-grukaraelwyth|The Grukar]].** Fought wherever met in the copses, as the forest peoples of the island all fight them. The nest in the old rampart of Gorsering lies among the steads, [[place-aldermire|Aldermire]]'s in the bog to the north-west, and Brambledene's on the raiders' road east. The count holds only deaths a realm owes, and the steads' dead to the Grukar go on no count.
+- **[[lore-grukaraelwyth|The Grukar]].** Fought wherever met in the copses, as the forest peoples of the island all fight them. The nest in the old rampart of Gorsring lies among the steads, [[place-aldermire|Aldermair]]'s in the bog to the north-west, and Bramblediin's on the raiders' road east. The count holds only deaths a realm owes, and the steads' dead to the Grukar go on no count.
 
 ## History {#history}
 
-The Durrask descend from Peshtar clans who went south into the Thornwold, and through them from the [[lore-pelwarpepl|Pelwar]], as nearly every human on the island does, and their steads have stood in the Thornwold since before the kings of Aldorath were crowned at [[place-kingsholow|Kingshollow]]. The kingdom's southern manors have pressed into the upland's edge ever since, field by field, and the Durrask have answered every field with a raid. The Gray Heads' count goes back further than any of them can recite at one fire, and they recite only the deaths of the last three generations.
+The Durrask descend from Peshtar clans who went south into the Thornwold, and through them from the [[lore-pelwarpepl|Pelwar]], as nearly every human on the island does, and their steads have stood in the Thornwold since before the kings of Aldorath were crowned at [[place-kingsholow|Kings-hollow]]. The kingdom's southern manors have pressed into the upland's edge ever since, field by field, and the Durrask have answered every field with a raid. The Gray Heads' count goes back further than any of them can recite at one fire, and they recite only the deaths of the last three generations.
 
 Kadrum was first sworn War-Leader at the autumn fire of 717.
 
@@ -186,7 +186,7 @@ Kadrum was first sworn War-Leader at the autumn fire of 717.
 
 Kadrum's spears are raiding all three realms at once.
 
-- **Aldorath: the shore mills.** In the autumn of 719 Kadrum's raiders burned a mill on Aldorath's shore of Lake Eilìssa, a morning's ride from [[place-dunmere|Dunmere]], and drove off the plow-oxen of three manors. The barons of the shore have asked the king for men, and the king's men are on the Wiindmarch, short already.
+- **Aldorath: the shore mills.** In the autumn of 719 Kadrum's raiders burned a mill on Aldorath's shore of Lake Eilìssa, a morning's ride from [[place-dunmere|Dùnmir]], and drove off the plow-oxen of three manors. The barons of the shore have asked the king for men, and the king's men are on the Wiindmarch, short already.
 - **Dúnavarre: the five hanged men.** Knights of the Order of the Just Blade took five Durrask raiders on a western estate in the summer and hanged them at the roadside. The Gray Heads have entered five deaths against Dúnavarre, and Kadrum's spears have raided the western estates twice this winter.
 - **Ondareth: the mares.** In the summer of 719 the Durrask drove forty brood mares off the southern grazing of [[place-cntrlhghlnds|the Central Highlands]], and the herdsmen who rode after them killed Kadrum's brother at a ford. The Senate's levy has taken the Highlands' young men north to the frontier, and the southern breeders say there is no one left to ride after the next raid.
 

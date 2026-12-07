@@ -278,7 +278,7 @@ The frostjaw is shaped like a huge wolf, heavy in the shoulder and long in the l
 
 ## In the Land
 
-The Nordfells run along the whole northern edge of Stormveld, higher and colder than [[place-ironfells|the Ironfells]] to the south, with narrow boggy valleys and cliffs and inlets on the northern coast. The frostjaw hunts the high folds and the snowfields above the valleys, and in hard winters it comes down into the valleys after the steadings' flocks and the warmth of their hearths. It is drawn to heat: warm-blooded animals, a lit steading, a fire on a hillside, a man. It does not go down to the coast, where the sea keeps the cold off, and in the brief summer it withdraws to the high snow or vanishes until the cold comes back.
+The Nordfells run along the whole northern edge of Stormveld, higher and colder than [[place-ironfells|the Aiòrnfells]] to the south, with narrow boggy valleys and cliffs and inlets on the northern coast. The frostjaw hunts the high folds and the snowfields above the valleys, and in hard winters it comes down into the valleys after the steadings' flocks and the warmth of their hearths. It is drawn to heat: warm-blooded animals, a lit steading, a fire on a hillside, a man. It does not go down to the coast, where the sea keeps the cold off, and in the brief summer it withdraws to the high snow or vanishes until the cold comes back.
 
 ## Key Behaviors
 

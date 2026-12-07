@@ -3,7 +3,7 @@ shortcode: kelgar
 name: {full: The Kelgar, en: [Kelgar]}
 type: affiliation
 subType: polity
-description: "The mounted raiding tribe of the Stormwood, the eastern forest of the Peshtar Wilderness, raided by two of Stormveld's jarls under their pact of 718 and at war with the Jarldom since they burned the High Jarl's steadings in 719."
+description: "The mounted raiding tribe of the Stormwùd, the eastern forest of the Peshtar Wilderness, raided by two of Stormveld's jarls under their pact of 718 and at war with the Jarldom since they burned the High Jarl's steadings in 719."
 tags: [tribe]
 data:
   culture: kelgarclt
@@ -14,7 +14,7 @@ data:
   governance:
     model: council
     summary: >-
-      Some forty clans of the Stormwood, each ruled by its war-chief and its shaman, who gather at one stone circle. In war the shamans name one war-chief the War-Leader, and the clans follow while the war goes well.
+      Some forty clans of the Stormwùd, each ruled by its war-chief and its shaman, who gather at one stone circle. In war the shamans name one war-chief the War-Leader, and the clans follow while the war goes well.
     ranks:
       - level: 0
         title: Clanless
@@ -58,7 +58,7 @@ data:
       holder: "Its clan"
       population: {actual: 420}
       market: local
-      notes: "Old glen. A clan's winter valley below the largest of the Stormwood glens, through whose ring of standing stones the herds pass on the drive up each summer."
+      notes: "Old glen. A clan's winter valley below the largest of the Stormwùd glens, through whose ring of standing stones the herds pass on the drive up each summer."
     - settlement: Rodgel
       polity: affiliation-kelgar
       location: place-stormwood
@@ -80,7 +80,7 @@ sohl: {system: {commonSkills: [peshtarilng]}}
 
 ## Overview {#overview}
 
-**The Kelgar** (_KEL-gar_) are the easternmost of [[lore-peshtarclans|the Peshtar's three tribes]], about twenty-two thousand people in some forty clans in [[place-stormwood|the Stormwood]], the forest between [[place-stormplain|the Stormplain]] and the western [[place-nordfells|Nordfells]]. They are riders and raiders before they are anything else. Their wealth is the herds they drive into the forest glens each summer and back to the sheltered valleys each winter, and they win as many of those cattle from their enemies as they breed. Their shamans hold [Kalmara]{.name data-type="lore/deity"}, the mother of herds, first of the gods.
+**The Kelgar** (_KEL-gar_) are the easternmost of [[lore-peshtarclans|the Peshtar's three tribes]], about twenty-two thousand people in some forty clans in [[place-stormwood|the Stormwùd]], the forest between [[place-stormplain|the Stormplein]] and the western [[place-nordfells|Nordfells]]. They are riders and raiders before they are anything else. Their wealth is the herds they drive into the forest glens each summer and back to the sheltered valleys each winter, and they win as many of those cattle from their enemies as they breed. Their shamans hold [Kalmara]{.name data-type="lore/deity"}, the mother of herds, first of the gods.
 
 They are at war with [[affiliation-jrldmstrmvld|the Jarldom of Stormveld]]. Two of its jarls raided their pastures in 718, and in 719 the Kelgar burned four of the High Jarl's steadings in the Nordfells.
 
@@ -92,18 +92,18 @@ The War-Leader is [[being-bronnakh|Bronnakh]], war-chief of the clan whose glen 
 
 ## Range, Wells and Grounds {#range}
 
-The Stormwood is oak and hazel in the low ground and pine on the ridges, with long open glens where the herds summer. Its eastern edge runs against the grain land of the Stormplain and the steadings of [[place-vuldstead|Vuldstead]], and its northern edge climbs into the western Nordfells. To the west lie the high pastures the Kelgar share, unwillingly, with [[affiliation-bradhar|the Bradhar]]. The glens nearest the plain have stood empty since the raid, and their clans have driven their herds west into the deeper forest.
+The Stormwùd is oak and hazel in the low ground and pine on the ridges, with long open glens where the herds summer. Its eastern edge runs against the grain land of the Stormplein and the steadings of [[place-vuldstead|Vuldstead]], and its northern edge climbs into the western Nordfells. To the west lie the high pastures the Kelgar share, unwillingly, with [[affiliation-bradhar|the Bradhar]]. The glens nearest the plain have stood empty since the raid, and their clans have driven their herds west into the deeper forest.
 
 ## Relations {#relations}
 
 - **[[affiliation-jrldmstrmvld|The Jarldom of Stormveld]].** The enemy. The forest-edge steadings and the Kelgar traded cattle and raided each other's stock from the taking of the plain until the jarls of Vuldstead and [[place-drasknes|Drasknes]] swore their pact against the tribe in 718. Thirty Kelgar taken in that raid are thralls at Vuldstead and Drasknes.
 - **[[affiliation-bradhar|The Bradhar]].** Rivals for the high pastures between their countries. The Kelgar clans driven west from the plain's edge now graze ground the Bradhar call theirs, and there has been blood over it twice since the raid.
-- **[[lore-grukaraelwyth|The Grukar]].** Fought without pause. The nest at Hazelbrake raids the herds driven west, and a young nest has taken the emptied glen nearest the plain, [[place-kineglen|Kineglen]], whose clan wants it back.
+- **[[lore-grukaraelwyth|The Grukar]].** Fought without pause. The nest at Heizòlbreik raids the herds driven west, and a young nest has taken the emptied glen nearest the plain, [[place-kineglen|Kain-glen]], whose clan wants it back.
 - **[[affiliation-lonagar|The Lonagar]].** Trading partners and nothing more. Kelgar hides and cattle go north to the Lonagar inlets, and Lonagar salt and fish come south.
 
 ## History {#history}
 
-The Kelgar have grazed the Stormwood glens since the [[lore-pelwarpepl|Pelwar]] came to the island. When the Nordmen took the plain in 660 AF the forest edge became Stormveld's frontier, and for two generations the steadings and the clans raided each other's stock, traded cattle at the forest edge and paid for killings in cattle by an understanding older than any jarl.
+The Kelgar have grazed the Stormwùd glens since the [[lore-pelwarpepl|Pelwar]] came to the island. When the Nordmen took the plain in 660 AF the forest edge became Stormveld's frontier, and for two generations the steadings and the clans raided each other's stock, traded cattle at the forest edge and paid for killings in cattle by an understanding older than any jarl.
 
 In the spring of 718 [[being-vrithorvmrvd|Vrithorv Marvidrok]] of Vuldstead and [[being-draskmilglrv|Draskmil Glarvendik]] of Drasknes swore a pact against the tribe, and that summer their men raided the pastures of the eastern glens together. They took some five hundred cattle and thirty captives. In the spring of 719 Bronnakh led the Kelgar's answer, not at Vuldstead but across the forest into the western Nordfells, and burned four steadings held by the High Jarl's sworn men. At the Midsomar moot the Lawspeaker ruled that the pact bound only its two jarls and that the burned steadings were not on their ground, and the moot awarded the High Jarl nothing.
 
@@ -115,7 +115,7 @@ The shamans are divided. Some hold that the Kelgar should strike Vuldstead itsel
 
 ## The Gathering Place {#gathering-place}
 
-The Kelgar gather at a ring of standing stones in the largest of the Stormwood glens, a day's walk west of the plain. The clans drive their herds through the ring at the turn of each summer for Kalmara's blessing, and the war-chiefs meet in it when there is war. No Kelgar carries a blade inside the ring.
+The Kelgar gather at a ring of standing stones in the largest of the Stormwùd glens, a day's walk west of the plain. The clans drive their herds through the ring at the turn of each summer for Kalmara's blessing, and the war-chiefs meet in it when there is war. No Kelgar carries a blade inside the ring.
 
 ## Hooks {#hooks}
 
@@ -125,7 +125,7 @@ The Kelgar gather at a ring of standing stones in the largest of the Stormwood g
 
 ## See Also {#see-also}
 
-[[place-stormwood|The Stormwood]]
+[[place-stormwood|The Stormwùd]]
 : the tribe's country
 
 [[lore-peshtarclans|The Peshtar Clans]]

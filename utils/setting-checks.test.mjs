@@ -73,7 +73,7 @@ const resources = (overrides = {}) => ({
 });
 const build = (overrides, options = { selected: [] }) =>
     createSettingChecks(resources(overrides), options);
-const run = (checks, name, context = contextFor("high", "ford")) =>
+const run = (checks, name, context = contextFor("hai", "ford")) =>
     Object.fromEntries(
         CHECK_NAMES.map((check) => [check, checks.validators[check](name, context)]),
     );
@@ -81,7 +81,7 @@ const run = (checks, name, context = contextFor("high", "ford")) =>
 test("a valid candidate is accepted by all five callbacks, each with evidence", () => {
     const checks = build();
     assert.deepEqual(checks.unavailable, {});
-    const results = run(checks, "highford");
+    const results = run(checks, "haiford");
     for (const check of CHECK_NAMES) {
         const result = results[check];
         assert.equal(result.available, true, check);
@@ -107,14 +107,14 @@ test("a valid candidate is accepted by all five callbacks, each with evidence", 
 
 test("every callback is deterministic over the declared pairs it is given", () => {
     const checks = build();
-    const again = run(checks, "highford");
-    assert.deepEqual(again, run(checks, "highford"));
+    const again = run(checks, "haiford");
+    assert.deepEqual(again, run(checks, "haiford"));
 });
 
 test("a spelling the guide forbids is rejected", () => {
     const checks = build();
-    const spelling = (name) => checks.validators.spelling(name, contextFor("high", "ford"));
-    for (const name of ["highf'rd", "highfyrd", "highfoy", "highfxrd"]) {
+    const spelling = (name) => checks.validators.spelling(name, contextFor("hai", "ford"));
+    for (const name of ["haif'rd", "haifyrd", "haifoy", "haifxrd"]) {
         const result = spelling(name);
         assert.equal(result.available, true, name);
         assert.equal(result.valid, false, name);
@@ -123,30 +123,30 @@ test("a spelling the guide forbids is rejected", () => {
             name,
         );
     }
-    assert.equal(spelling("highford").valid, true);
+    assert.equal(spelling("haiford").valid, true);
 });
 
 test("an unsupported kind, position or joining makes every callback unavailable", () => {
     const checks = build();
-    const swapped = contextFor("high", "ford");
+    const swapped = contextFor("hai", "ford");
     swapped.elements.reverse();
     const given = contextFor("kold", "bek");
     given.elements[1] = { index: at("rik", "closing"), form: "rik" };
     const byname = contextFor("kold", "bek");
     byname.elements[1] = { index: at("ton", "closing"), form: "ton" };
-    const link = contextFor("high", "ford");
+    const link = contextFor("hai", "ford");
     link.elements[0] = { index: at("s", "link"), form: "s" };
-    const closingFirst = contextFor("high", "ford");
+    const closingFirst = contextFor("hai", "ford");
     closingFirst.elements[0] = { index: at("ford", "closing"), form: "ford" };
-    const openingLast = contextFor("high", "ford");
-    openingLast.elements[1] = { index: at("high", "opening"), form: "high" };
+    const openingLast = contextFor("hai", "ford");
+    openingLast.elements[1] = { index: at("hai", "opening"), form: "hai" };
     const cases = [
-        ["fordhigh", swapped],
+        ["fordhai", swapped],
         ["koldrik", given],
         ["koldton", byname],
         ["sford", link],
         ["fordford", closingFirst],
-        ["highhigh", openingLast],
+        ["haihai", openingLast],
     ];
     for (const [name, context] of cases)
         for (const check of CHECK_NAMES) {
@@ -157,13 +157,10 @@ test("an unsupported kind, position or joining makes every callback unavailable"
         }
     // A joining form is outside the plain subset.
     const joined = structuredClone(languageRecord);
-    joined.data.elements[at("high", "opening")].joining = "hi";
+    joined.data.elements[at("hai", "opening")].joining = "hi";
     const withJoining = build({ index: { id: id("index"), records: [joined] } });
     for (const check of CHECK_NAMES) {
-        const result = withJoining.validators[check](
-            "highford",
-            contextFor("high", "ford", joined),
-        );
+        const result = withJoining.validators[check]("haiford", contextFor("hai", "ford", joined));
         assert.equal(result.available, false, check);
         assert.match(result.reason, /plain opening/);
         // The same record's other, plain pairs stay supported.
@@ -177,26 +174,26 @@ test("an unsupported kind, position or joining makes every callback unavailable"
 
 test("a mismatched candidate for a supported pair is available but invalid", () => {
     const checks = build();
-    const context = contextFor("high", "ford");
-    const result = checks.validators.language("highmoor", context);
+    const context = contextFor("hai", "ford");
+    const result = checks.validators.language("haimuur", context);
     assert.equal(result.available, true);
     assert.equal(result.valid, false);
     assert.equal(result.evidence.find((item) => item.rule === "composition").ok, false);
     for (const check of CHECK_NAMES)
-        assert.equal(checks.validators[check]("highmoor", context).available, true, check);
+        assert.equal(checks.validators[check]("haimuur", context).available, true, check);
 });
 
 test("an element the language does not declare is unavailable, not accepted", () => {
     const checks = build();
-    const context = contextFor("high", "ford");
-    context.elements[0] = { index: 9999, form: "high" };
-    assert.deepEqual(Object.keys(checks.validators.language("highford", context)).sort(), [
+    const context = contextFor("hai", "ford");
+    context.elements[0] = { index: 9999, form: "hai" };
+    assert.deepEqual(Object.keys(checks.validators.language("haiford", context)).sort(), [
         "available",
         "check",
         "reason",
     ]);
-    assert.equal(checks.validators.language("highford", context).available, false);
-    const wrongForm = contextFor("high", "ford");
+    assert.equal(checks.validators.language("haiford", context).available, false);
+    const wrongForm = contextFor("hai", "ford");
     wrongForm.elements[0] = { index: wrongForm.elements[0].index, form: "other" };
     assert.equal(checks.validators.language("otherford", wrongForm).available, false);
 });
@@ -204,24 +201,24 @@ test("an element the language does not declare is unavailable, not accepted", ()
 test("a form outside the declared roman inventory, a retired form and a recorded form are rejected", () => {
     const narrow = {
         ...languageRecord,
-        data: { ...languageRecord.data, roman: languageRecord.data.roman.replaceAll(/[gG]/g, "") },
+        data: { ...languageRecord.data, roman: languageRecord.data.roman.replaceAll(/[fF]/g, "") },
     };
     const outside = build({ index: { id: id("index"), records: [narrow] } });
-    const result = outside.validators.language("highford", contextFor("high", "ford", narrow));
+    const result = outside.validators.language("haiford", contextFor("hai", "ford", narrow));
     assert.equal(result.valid, false);
     assert.deepEqual(result.evidence.find((item) => item.rule === "roman-inventory").outside, [
-        "g",
+        "f",
     ]);
 
     const retired = {
         ...languageRecord,
         data: {
             ...languageRecord.data,
-            retired: [{ form: "Highford", instead: "Hiford", why: "a test reason" }],
+            retired: [{ form: "Haiford", instead: "Hiford", why: "a test reason" }],
         },
     };
     const held = build({ index: { id: id("index"), records: [retired] } });
-    const gone = held.validators.language("highford", contextFor("high", "ford", retired));
+    const gone = held.validators.language("haiford", contextFor("hai", "ford", retired));
     assert.equal(gone.valid, false);
     assert.equal(gone.evidence.find((item) => item.rule === "retired-form").why, "a test reason");
 
@@ -239,18 +236,18 @@ test("a place draw that does not permit place elements is rejected", () => {
         },
     };
     const checks = build({ index: { id: id("index"), records: [noPlace] } });
-    const result = checks.validators.language("highford", contextFor("high", "ford", noPlace));
+    const result = checks.validators.language("haiford", contextFor("hai", "ford", noPlace));
     assert.equal(result.valid, false);
     assert.equal(result.evidence.find((item) => item.rule === "place-draw").ok, false);
 });
 
 test("a whole English word is rejected, an unlisted compound is accepted", () => {
     const checks = build();
-    const rejected = checks.validators.earthWords("kingwood", contextFor("king", "wood"));
+    const rejected = checks.validators.earthWords("kingwood", contextFor("king", "wùd"));
     assert.equal(rejected.valid, false);
     assert.deepEqual(rejected.evidence[0].hits, ["a word of the English list"]);
-    assert.equal(checks.validators.earthWords("Hill", contextFor("high", "ford")).valid, false);
-    assert.equal(checks.validators.earthWords("highford", contextFor("high", "ford")).valid, true);
+    assert.equal(checks.validators.earthWords("Hill", contextFor("hai", "ford")).valid, false);
+    assert.equal(checks.validators.earthWords("haiford", contextFor("hai", "ford")).valid, true);
 });
 
 test("a model-language list the language declares is read, and its absence is unavailable", () => {
@@ -259,27 +256,27 @@ test("a model-language list the language declares is read, and its absence is un
     SOURCES[key] = ["testlist"];
     try {
         const earth = {
-            lists: new Map([["testlist", new Set(["highford"])]]),
+            lists: new Map([["testlist", new Set(["haiford"])]]),
             glosses: new Map(),
         };
         const present = build({ earthWordLists: { id: id("lists"), earth } });
-        const rejected = present.validators.earthWords("highford", contextFor("high", "ford"));
+        const rejected = present.validators.earthWords("haiford", contextFor("hai", "ford"));
         assert.equal(rejected.valid, false);
         assert.ok(rejected.evidence[0].hits.some((hit) => hit.includes("testlist")));
         assert.equal(
-            present.validators.earthWords("kingwood", contextFor("king", "wood")).valid,
+            present.validators.earthWords("kingwood", contextFor("king", "wùd")).valid,
             false,
         );
         const absent = build();
         assert.equal(
-            absent.validators.earthWords("highford", contextFor("high", "ford")).available,
+            absent.validators.earthWords("haiford", contextFor("hai", "ford")).available,
             false,
         );
         const empty = build({
             earthWordLists: { id: id("lists"), earth: { lists: new Map(), glosses: new Map() } },
         });
         assert.equal(
-            empty.validators.earthWords("highford", contextFor("high", "ford")).available,
+            empty.validators.earthWords("haiford", contextFor("hai", "ford")).available,
             false,
         );
     } finally {
@@ -291,31 +288,31 @@ test("a model-language list the language declares is read, and its absence is un
 test("an Earth proper name is rejected, written as the setting writes a name", () => {
     const checks = build();
     for (const name of ["japan", "france", "tolkien"]) {
-        const result = checks.validators.earthNames(name, contextFor("high", "ford"));
+        const result = checks.validators.earthNames(name, contextFor("hai", "ford"));
         assert.equal(result.valid, false, name);
         assert.ok(result.evidence[0].findings[0].includes("Earth"), name);
     }
-    assert.equal(checks.validators.earthNames("highford", contextFor("high", "ford")).valid, true);
+    assert.equal(checks.validators.earthNames("haiford", contextFor("hai", "ford")).valid, true);
 });
 
 test("indexed names, aliases, registers, name spans and accent-folded forms collide", () => {
     const records = [
         languageRecord,
-        record("place", "one", { name: { full: "Highford" } }),
+        record("place", "one", { name: { full: "Haiford" } }),
         record("place", "two", { name: { full: "Other", en: ["Brinwold"] } }),
-        record("lore", "three", { names: [{ name: "Kingwood", type: "place" }] }),
+        record("lore", "three", { names: [{ name: "Kingwùd", type: "place" }] }),
         record("skill", "otherlng", {
             subType: "language",
             data: {
                 register: [{ name: "Koldbek", kind: "place" }],
-                names: { pattern: "{given}", given: { female: ["Stonihaugh"] } },
+                names: { pattern: "{given}", given: { female: ["Stonihaa"] } },
             },
         }),
-        record("place", "four", { name: { full: "Ravenmóor" } }),
+        record("place", "four", { name: { full: "Reivònmúur" } }),
     ];
     const checks = build({ index: { id: id("index"), records } });
     const indexed = (name, context) => checks.validators.indexedNames(name, context);
-    const hit = indexed("highford", contextFor("high", "ford"));
+    const hit = indexed("haiford", contextFor("hai", "ford"));
     assert.equal(hit.valid, false);
     assert.equal(hit.evidence[0].matches[0].kind, "name");
     assert.equal(hit.evidence[0].matches[0].address, "thalorna-note-place-one");
@@ -325,31 +322,31 @@ test("indexed names, aliases, registers, name spans and accent-folded forms coll
         ),
     );
     assert.equal(
-        indexed("kingwood", contextFor("king", "wood")).evidence[0].matches[0].kind,
+        indexed("kingwùd", contextFor("king", "wùd")).evidence[0].matches[0].kind,
         "name-span",
     );
     assert.equal(
         indexed("koldbek", contextFor("kold", "bek")).evidence[0].matches[0].kind,
         "register",
     );
-    assert.equal(indexed("stonihaugh", contextFor("stoni", "haugh")).valid, false);
-    assert.equal(indexed("ravenmoor", contextFor("raven", "moor")).valid, false);
+    assert.equal(indexed("stonihaa", contextFor("stoni", "haa")).valid, false);
+    assert.equal(indexed("reivònmuur", contextFor("reivòn", "muur")).valid, false);
     assert.equal(indexed("stoniwold", contextFor("stoni", "wold")).valid, true);
 });
 
 test("names selected in the same operation collide, read at every call", () => {
     const selected = [];
     const checks = build(undefined, { selected });
-    const call = () => checks.validators.indexedNames("highford", contextFor("high", "ford"));
+    const call = () => checks.validators.indexedNames("haiford", contextFor("hai", "ford"));
     assert.equal(call().valid, true);
-    selected.push("Highford");
+    selected.push("Haiford");
     const result = call();
     assert.equal(result.valid, false);
-    assert.deepEqual(result.evidence[0].matches, [{ name: "Highford", kind: "selected" }]);
+    assert.deepEqual(result.evidence[0].matches, [{ name: "Haiford", kind: "selected" }]);
 
-    let names = ["Híghford"];
+    let names = ["Háiford"];
     const dynamic = build(undefined, { selected: () => names });
-    const via = () => dynamic.validators.indexedNames("highford", contextFor("high", "ford"));
+    const via = () => dynamic.validators.indexedNames("haiford", contextFor("hai", "ford"));
     assert.equal(via().valid, false);
     names = new Set();
     assert.equal(via().valid, true);
@@ -360,7 +357,7 @@ test("a missing resource makes only its callbacks unavailable, never accepted", 
         const supplied = resources();
         delete supplied[key];
         const checks = createSettingChecks(supplied, { selected: [] });
-        const results = run(checks, "highford");
+        const results = run(checks, "haiford");
         for (const check of CHECK_NAMES) {
             const needed = REQUIRED_RESOURCES[check].includes(key);
             assert.equal(results[check].available, !needed, `${key} ${check}`);
@@ -379,12 +376,12 @@ test("a missing resource makes only its callbacks unavailable, never accepted", 
 test("a resource without a full identity is unavailable", () => {
     for (const bad of [undefined, null, {}, { name: "n" }, { name: "n", version: "1" }, "id"]) {
         const checks = build({ guide: { id: bad, text: guideText } });
-        assert.equal(run(checks, "highford").spelling.available, false);
+        assert.equal(run(checks, "haiford").spelling.available, false);
     }
     const blank = build({
         guide: { id: { name: " ", version: "1", source: "s" }, text: guideText },
     });
-    assert.equal(run(blank, "highford").spelling.available, false);
+    assert.equal(run(blank, "haiford").spelling.available, false);
 });
 
 test("an empty, malformed or unloaded resource is unavailable", () => {
@@ -420,7 +417,7 @@ test("an empty, malformed or unloaded resource is unavailable", () => {
     };
     for (const [check, variants] of Object.entries(cases))
         for (const overrides of variants) {
-            const result = run(build(overrides), "highford")[check];
+            const result = run(build(overrides), "haiford")[check];
             assert.equal(
                 result.available,
                 false,
@@ -441,14 +438,14 @@ test("a language record without its declarations is unavailable", () => {
     ]) {
         const broken = { ...languageRecord, data };
         const checks = build({ index: { id: id("i"), records: [broken] } });
-        const result = checks.validators.language("highford", contextFor("high", "ford", broken));
+        const result = checks.validators.language("haiford", contextFor("hai", "ford", broken));
         assert.equal(result.available, false, JSON.stringify(data)?.slice(0, 40));
     }
 });
 
 test("an unsupported language, composition or candidate is unavailable", () => {
     const checks = build();
-    const good = contextFor("high", "ford");
+    const good = contextFor("hai", "ford");
     const foreign = { ...good, language: { ...languageRecord, shortcode: "elvndrlng" } };
     for (const context of [
         foreign,
@@ -460,17 +457,17 @@ test("an unsupported language, composition or candidate is unavailable", () => {
         "context",
     ])
         for (const check of CHECK_NAMES)
-            assert.equal(checks.validators[check]("highford", context).available, false, check);
+            assert.equal(checks.validators[check]("haiford", context).available, false, check);
     for (const candidate of [undefined, null, "", "  ", 7, {}])
         for (const check of CHECK_NAMES)
             assert.equal(checks.validators[check](candidate, good).available, false, check);
 });
 
 test("the selected names are required, and a throwing or asynchronous source is refused", () => {
-    const good = contextFor("high", "ford");
+    const good = contextFor("hai", "ford");
     const none = createSettingChecks(resources());
-    assert.equal(none.validators.indexedNames("highford", good).available, false);
-    assert.equal(none.validators.spelling("highford", good).available, true);
+    assert.equal(none.validators.indexedNames("haiford", good).available, false);
+    assert.equal(none.validators.spelling("haiford", good).available, true);
     const sources = [
         () => {
             throw new Error("boom");
@@ -485,7 +482,7 @@ test("the selected names are required, and a throwing or asynchronous source is 
     ];
     for (const selected of sources) {
         const result = createSettingChecks(resources(), { selected }).validators.indexedNames(
-            "highford",
+            "haiford",
             good,
         );
         assert.equal(result.available, false);
@@ -507,24 +504,21 @@ test("a resource that throws on access is unavailable and never escapes", () => 
     );
     for (const key of ["guide", "englishWords", "earthNames", "index"]) {
         const checks = createSettingChecks({ ...resources(), [key]: hostile }, { selected: [] });
-        const results = run(checks, "highford");
+        const results = run(checks, "haiford");
         for (const check of CHECK_NAMES)
             if (REQUIRED_RESOURCES[check].includes(key))
                 assert.equal(results[check].available, false, `${key} ${check}`);
     }
     const bad = createSettingChecks(undefined, { selected: [] });
     for (const check of CHECK_NAMES)
-        assert.equal(
-            bad.validators[check]("highford", contextFor("high", "ford")).available,
-            false,
-        );
+        assert.equal(bad.validators[check]("haiford", contextFor("hai", "ford")).available, false);
 });
 
 test("a candidate carrying a thenable context field never produces a promise", () => {
     const checks = build();
-    const context = contextFor("high", "ford");
+    const context = contextFor("hai", "ford");
     for (const check of CHECK_NAMES) {
-        const result = checks.validators[check]("highford", { ...context, then() {} });
+        const result = checks.validators[check]("haiford", { ...context, then() {} });
         assert.equal(typeof result.then, "undefined", check);
     }
 });
@@ -590,7 +584,7 @@ console.log(JSON.stringify({ reads, entry: typeof entry.createSettingChecks, loa
 });
 
 test("the loader reads explicit files, identifies each by the digest of its bytes, and is independent of the working directory", () => {
-    const records = [languageRecord, record("place", "one", { name: { full: "Highford" } })];
+    const records = [languageRecord, record("place", "one", { name: { full: "Haiford" } })];
     withIndex(records, (dir, file) => {
         assert.equal(readIndexRecords(file).length, 2);
         const loaded = loadSettingCheckResources(explicit(file));
@@ -611,10 +605,10 @@ test("the loader reads explicit files, identifies each by the digest of its byte
         assert.match(loaded.resources.earthNames.id.version, /^countries-list@\d/);
         const checks = createSettingChecks(loaded.resources, { selected: [] });
         assert.deepEqual(checks.unavailable, {});
-        const context = contextFor("high", "ford");
-        assert.equal(checks.validators.spelling("highford", context).valid, true);
-        assert.equal(checks.validators.earthNames("highford", context).valid, true);
-        assert.equal(checks.validators.indexedNames("highford", context).valid, false);
+        const context = contextFor("hai", "ford");
+        assert.equal(checks.validators.spelling("haiford", context).valid, true);
+        assert.equal(checks.validators.earthNames("haiford", context).valid, true);
+        assert.equal(checks.validators.indexedNames("haiford", context).valid, false);
         assert.equal(
             checks.validators.indexedNames("stoniwold", contextFor("stoni", "wold")).valid,
             true,
@@ -635,7 +629,7 @@ test("the loader reads explicit files, identifies each by the digest of its byte
 
 test("captured immutable data and the loader give the same results and identities", () => {
     withIndex(
-        [languageRecord, record("place", "one", { name: { full: "Highford" } })],
+        [languageRecord, record("place", "one", { name: { full: "Haiford" } })],
         (dir, file) => {
             const loaded = loadSettingCheckResources(explicit(file)).resources;
             const captured = {
@@ -653,9 +647,9 @@ test("captured immutable data and the loader give the same results and identitie
             const left = createSettingChecks(loaded, { selected: ["Wynford"] });
             const right = createSettingChecks(captured, { selected: ["Wynford"] });
             for (const [open, close] of [
-                ["high", "ford"],
+                ["hai", "ford"],
                 ["stoni", "wold"],
-                ["king", "wood"],
+                ["king", "wùd"],
                 ["ash", "ford"],
             ]) {
                 const context = contextFor(open, close);
@@ -698,11 +692,11 @@ test("the identity digest of captured data changes with the data", () => {
         stated,
     );
     const bad = build({ guide: { id: { ...id("guide"), digest: "md5" }, text: guideText } });
-    assert.equal(run(bad, "highford").spelling.available, false);
+    assert.equal(run(bad, "haiford").spelling.available, false);
 });
 
 test("resources are snapshotted: later changes to the data or the files do not change results", () => {
-    const records = [languageRecord, record("place", "one", { name: { full: "Highford" } })];
+    const records = [languageRecord, record("place", "one", { name: { full: "Haiford" } })];
     withIndex(records, (dir, file) => {
         const loaded = loadSettingCheckResources(explicit(file)).resources;
         const checks = createSettingChecks(loaded, { selected: [] });
@@ -725,7 +719,7 @@ test("a missing, unreadable or oversized explicit input is unavailable", () => {
         const none = loadSettingCheckResources({});
         assert.deepEqual(Object.keys(none.resources), ["earthNames"]);
         assert.equal(none.problems.length, 3);
-        const results = run(createSettingChecks(none.resources, { selected: [] }), "highford");
+        const results = run(createSettingChecks(none.resources, { selected: [] }), "haiford");
         for (const check of ["spelling", "language", "earthWords", "indexedNames"])
             assert.equal(results[check].available, false, check);
 
@@ -747,15 +741,15 @@ test("a missing, unreadable or oversized explicit input is unavailable", () => {
                     key === "index" ? "indexedNames"
                     : key === "guide" ? "spelling"
                     : "earthWords"
-                ]("highford", contextFor("high", "ford")).available,
+                ]("haiford", contextFor("hai", "ford")).available,
                 false,
             );
         }
 
-        fs.writeFileSync(path.join(dir, "model.txt"), "highford\n");
+        fs.writeFileSync(path.join(dir, "model.txt"), "haiford\n");
         const lists = loadSettingCheckResources(explicit(file, { wordlistDirs: [dir] }));
         assert.match(lists.resources.earthWordLists.id.digest, /^sha256:/);
-        assert.ok(lists.resources.earthWordLists.earth.lists.get("model").has("highford"));
+        assert.ok(lists.resources.earthWordLists.earth.lists.get("model").has("haiford"));
         const bigLists = loadSettingCheckResources(
             explicit(file, { wordlistDirs: [dir], limits: { wordlistDirs: 1 } }),
         );
@@ -819,7 +813,7 @@ test("a malformed model-language list resource is unavailable", () => {
             { lists: [["testlist", new Set(["x"])]] },
         ]) {
             const checks = build({ earthWordLists: { id: id("lists"), earth } });
-            const result = checks.validators.earthWords("highford", contextFor("high", "ford"));
+            const result = checks.validators.earthWords("haiford", contextFor("hai", "ford"));
             assert.equal(result.available, false);
         }
     } finally {
@@ -829,51 +823,51 @@ test("a malformed model-language list resource is unavailable", () => {
 });
 
 test("the selected names must be an array or a set, after calling a function", () => {
-    const good = contextFor("high", "ford");
+    const good = contextFor("hai", "ford");
     const call = (selected) =>
-        createSettingChecks(resources(), { selected }).validators.indexedNames("highford", good);
+        createSettingChecks(resources(), { selected }).validators.indexedNames("haiford", good);
     const refused = (selected, reason) => {
         const result = call(selected);
         assert.equal(result.available, false, String(reason));
         assert.match(result.reason, /array or a set|name/);
     };
-    refused("Highford", "string");
-    refused(() => "Highford", "function returning a string");
+    refused("Haiford", "string");
+    refused(() => "Haiford", "function returning a string");
     refused(
         (function* () {
-            yield "Highford";
+            yield "Haiford";
         })(),
         "generator",
     );
     refused(
         () =>
             (function* () {
-                yield "Highford";
+                yield "Haiford";
             })(),
         "function returning a generator",
     );
-    refused(["Highford"][Symbol.iterator](), "array iterator");
-    refused(() => new Map([["Highford", 1]]), "map");
+    refused(["Haiford"][Symbol.iterator](), "array iterator");
+    refused(() => new Map([["Haiford", 1]]), "map");
     refused(() => [1], "non-string member");
     refused(new Set([""]), "blank member");
     assert.equal(call(["Wynford"]).valid, true);
     assert.equal(call(new Set(["Wynford"])).valid, true);
-    assert.equal(call(["Highford"]).valid, false);
-    assert.equal(call(new Set(["Highford"])).valid, false);
+    assert.equal(call(["Haiford"]).valid, false);
+    assert.equal(call(new Set(["Haiford"])).valid, false);
 
     let calls = 0;
     const checks = createSettingChecks(resources(), {
-        selected: () => (++calls % 2 ? ["Wynford"] : ["Highford"]),
+        selected: () => (++calls % 2 ? ["Wynford"] : ["Haiford"]),
     });
-    const results = CHECK_NAMES.map((check) => checks.validators[check]("highford", good));
+    const results = CHECK_NAMES.map((check) => checks.validators[check]("haiford", good));
     assert.equal(results[4].valid, true);
-    assert.equal(checks.validators.indexedNames("highford", good).valid, false);
+    assert.equal(checks.validators.indexedNames("haiford", good).valid, false);
     const throwing = createSettingChecks(resources(), {
         selected: () => {
             throw new Error("boom");
         },
     });
-    assert.equal(throwing.validators.indexedNames("highford", good).available, false);
+    assert.equal(throwing.validators.indexedNames("haiford", good).available, false);
 });
 
 test("an explicit file is read through one descriptor within its limit", () => {
@@ -953,8 +947,8 @@ test("word lists come from one bounded pass over the directories", () => {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), "setting-checks-lists-"));
     try {
         const second = fs.mkdtempSync(path.join(dir, "more-"));
-        fs.writeFileSync(path.join(dir, "model.txt"), "highford\n");
-        fs.writeFileSync(path.join(dir, "model.tsv"), "highford\tnoun\ta ford\n");
+        fs.writeFileSync(path.join(dir, "model.txt"), "haiford\n");
+        fs.writeFileSync(path.join(dir, "model.tsv"), "haiford\tnoun\ta ford\n");
         fs.writeFileSync(path.join(dir, "ignored.md"), "x");
         fs.writeFileSync(path.join(second, "other.txt"), "stoniwold\n");
         withIndex([languageRecord], (scratch, file) => {
@@ -963,7 +957,7 @@ test("word lists come from one bounded pass over the directories", () => {
             const loaded = loadSettingCheckResources(options());
             assert.deepEqual(loaded.problems, []);
             const { lists } = loaded.resources.earthWordLists.earth;
-            assert.ok(lists.get("model").has("highford"));
+            assert.ok(lists.get("model").has("haiford"));
             assert.equal(lists.get("other").size, 1);
             const hash = createHash("sha256");
             const model = fs.readFileSync(path.join(dir, "model.txt"));
@@ -974,7 +968,7 @@ test("word lists come from one bounded pass over the directories", () => {
             hash.update(`1\0other.txt\0${other.length}\0`).update(other);
             assert.equal(loaded.resources.earthWordLists.id.digest, `sha256:${hash.digest("hex")}`);
             fs.writeFileSync(path.join(dir, "model.txt"), "changed\n");
-            assert.ok(lists.get("model").has("highford"));
+            assert.ok(lists.get("model").has("haiford"));
             assert.equal(
                 loadSettingCheckResources(options()).resources.earthWordLists.id.digest ===
                     loaded.resources.earthWordLists.id.digest,

@@ -3,7 +3,7 @@ shortcode: vuldstead
 name: {full: Vuldstead}
 type: place
 subType: settlement
-description: "A jarl's hall-town on the western edge of the Stormplain, where Stormveld's grain land runs up to the Peshtar forest and the jarldom's steadings stand armed against the tribes."
+description: "A jarl's hall-town on the western edge of the Stormplein, where Stormveld's grain land runs up to the Peshtar forest and the jarldom's steadings stand armed against the tribes."
 tags: [town, inland, frontier]
 data:
   demonym: null
@@ -18,12 +18,12 @@ data:
   packFolder: eilwith
   government: jrldmstrmvld
   holder: being-vrithorvmrvd
-  notes: "A jarl's hall-town on the western edge of the Stormplain, where Stormveld's grain land runs up to the Peshtar forest and the jarldom's steadings stand armed against the tribes."
+  notes: "A jarl's hall-town on the western edge of the Stormplein, where Stormveld's grain land runs up to the Peshtar forest and the jarldom's steadings stand armed against the tribes."
 ---
 
 ## Overview {#overview}
 
-**Vuldstead** is the hall-town of the western [[place-stormplain|Stormplain]], where the plain's grain land runs up to the edge of the [[place-pshtrwldrns|Peshtar forest]], and the seat of its jarl, [[being-vrithorvmrvd|Vrithorv Marvidrok]]. Its name is the grain-stead. About two and a half thousand people live there, and four in five of them are thralls.
+**Vuldstead** is the hall-town of the western [[place-stormplain|Stormplein]], where the plain's grain land runs up to the edge of the [[place-pshtrwldrns|Peshtar forest]], and the seat of its jarl, [[being-vrithorvmrvd|Vrithorv Marvidrok]]. Its name is the grain-stead. About two and a half thousand people live there, and four in five of them are thralls.
 
 ## Arriving {#arriving}
 
@@ -47,7 +47,7 @@ A stranger sleeps in the jarl's hall and is asked his business at the board. Dro
 
 ## See Also {#see-also}
 
-[[place-stormplain|The Stormplain]]
+[[place-stormplain|The Stormplein]]
 : the plain it stands on
 
 [[affiliation-jrldmstrmvld|Jarldom of Stormveld]]

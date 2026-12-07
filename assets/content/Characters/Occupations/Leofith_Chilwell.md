@@ -3,7 +3,7 @@ shortcode: lefrnchlwl
 name: {full: Leofith Chilwell}
 type: being
 subType: npc
-description: "Leofith Chilwell traps vermin on the tenants' land beside the royal wood at Kingshollow."
+description: "Leofith Chilwell traps vermin on the tenants' land beside the royal wood at Kings-hollow."
 tags: [common-folk]
 data:
   icon: icon-person
@@ -406,7 +406,7 @@ Leofith Chilwell is a 29-year-old woman who stands 5'11" tall and is slender. Sh
 
 **Age 29. Trapper.**
 
-Leofith Chilwell traps vermin on the tenants' land beside the royal wood at [[place-kingsholow|Kingshollow]]. She sets for the beast she is paid to take, releases what she is not and walks each line twice a day. Her license ends at the forest bound; she renews it before [[being-dunrikbrndw|Dunrik Brandwik]], the Forester.
+Leofith Chilwell traps vermin on the tenants' land beside the royal wood at [[place-kingsholow|Kings-hollow]]. She sets for the beast she is paid to take, releases what she is not and walks each line twice a day. Her license ends at the forest bound; she renews it before [[being-dunrikbrndw|Dùnrik Brandwik]], the Forester.
 
 Poaching grows while forest fines go unpaid. Leofith's lawful snares sit near paths the poachers use, and the tenants who pay her also resent the restrictions she observes. She wants a living from this narrow strip of land without becoming either side's informer.
 
@@ -416,7 +416,7 @@ Quiet and solitary, Leofith refuses needless suffering even when it costs a fee.
 
 ## Social
 
-The tenants pay by the season to protect hens and grain. A buyer from [[place-dunmere|Dunmere]] takes her pelts. Foresters ask where she walks; poachers ask which foresters she meets. She keeps the answer limited to the work on her license.
+The tenants pay by the season to protect hens and grain. A buyer from [[place-dunmere|Dùnmir]] takes her pelts. Foresters ask where she walks; poachers ask which foresters she meets. She keeps the answer limited to the work on her license.
 
 ## Plot Hooks
 
