@@ -53,7 +53,7 @@ The fish left the reef the season the stone went white and have not come back, a
 
 A custodian of a dark work may go to [[affiliation-keepershouse|the Keeper's House]] at Kuomethei, and Kuethani has not gone. She still walks out to the white stone every morning at the hour of the old tending, stands beside it, and walks back.
 
-:::secret {title="What Kuethani Did"}
+:::secret
 When the fishing-stone went white, Kuethani performed over it, dawn after dawn for a whole season, the procedure of a current-stone she had learned at Thal-ari, because it was the one procedure she knew for a work of the sea. Kaan-vaar forbids it: a procedure belongs to its work and is performed exactly, and nothing in the archive allows one to be taken from another. The stone did not change. The fish left the reef that season and have not come back, and the village holds that she drove them off. Nothing shows whether she did. The village keeps her secret because it is the lineage's shame as well as hers, and because a custodian sent to inquire could put the whole village outside the keeping of the Ithakan.
 :::
 
@@ -99,7 +99,7 @@ None.
 1. _Reithovani · Tending — The Rite Again._ A custodian of [[place-thalari|Thal-ari]] comes down the coast to speak the Rite of Last Tending over the fishing-stone of [[place-reithovani|Reithovani]] a second time, and Kuethani will not let him onto the reef. She wants the party to turn him back without telling him why.
 2. _Reithovani · Order — Shutters on the Black Sand._ The households of [[place-reithovani|Reithovani]] keep their shutters closed by day, and the village's children will not go near the reef. Kuethani wants a party with no place on the island to fish the reef for a season and show the village it gives nothing to anyone.
 
-:::secret {title="What Kuethani Did"}
+:::secret
 
 1. _Reithovani · Council — A Custodian to Inquire._ [[being-ithovalimarth|Ithovali Marithoa]], the Harbor-Warden of Ilovanu, has asked [[place-thalari|Thal-ari]] why Reithovani is silent, and Thal-ari is sending a custodian to inquire. Kuethani wants the village's story settled before the custodian arrives, and she asks the party, because the village talks to strangers and not to custodians.
 

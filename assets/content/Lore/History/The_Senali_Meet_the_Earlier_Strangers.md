@@ -38,4 +38,4 @@ Their name for the people they met is _Ennosulkas Vennas_, “the Earlier Strang
 
 Senali accounts also say they received works from these strangers. They give neither the circumstances of that receipt nor the works' purpose. The meeting account does not establish that a gift or exchange occurred on that afternoon.
 
-The record identifies neither the teachers remembered on Kalihara nor the makers of any other people's ruins. Those comparisons are outside what the Senali account establishes.
+The Earlier Strangers were the teachers remembered on [[place-klhrcntnnt|Kalihara]], the people the Kaliharans call Ithari, though the Senali account does not name them so. It does not identify the makers of any other people's ruins.

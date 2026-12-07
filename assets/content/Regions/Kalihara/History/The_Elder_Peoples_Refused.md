@@ -77,12 +77,12 @@ The Khazari came later, after [[lore-khazararrv|the Coming of the Khazari]], and
 - **The answer.** Kalihara has never admitted a settler it did not choose, and the answer it gave the elder peoples has not been revised since.
 - **The ports as the limit.** Both peoples met the rule every later visitor meets: the ports are as far as a foreigner goes.
 
-:::secret {title="What the custodians' record keeps"}
+:::secret
 The Kaliharans place the Senali visit after [[lore-itharidprt|the Departure of the Teachers]] and the Khazari visit later still. They hold the departure's year precisely and reckon the Senali visit loosely.
 
 The custodians' record keeps one thing more of the Senali visit: the Senali recognized something familiar in [[affiliation-tharivaan|Thári-vaan]]. No Kaliharan source says what it was, and it did not persuade the custodians to open the island any wider. [[lore-senalircgnzd|What the Senali Recognized]] holds that record and its limits.
 
-The Senali keep their own account of the visit and do not tell it to outsiders. It holds that the older people whose teaching the island keeps were still in the world when the wayfarers came. The island has shared its own account with neither elder people, and neither account settles the other.
+The Senali keep their own account of the visit and do not tell it to outsiders. The older people whose teaching the island keeps had left Kalihara but were still in the world when the wayfarers came. They were the people the Senali had met earlier and elsewhere and call the Earlier Strangers ([[lore-itharicntc|The Senali Meet the Earlier Strangers]]). The island has shared its own account with neither elder people.
 :::
 
 ## See Also {#see-also}

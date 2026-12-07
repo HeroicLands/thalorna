@@ -93,7 +93,7 @@ None.
 ### Enemies
 
 - [[being-kulaneiavolut|Kulanei Avoluthei]]: the Elder of the Avoluthei, who wants the Blindfolded Walk given to no outsider.
-- [[being-luathenvaeluk|Luathen Vaelukoa]]: the Warden of the Approaches, who guards the door a Seeker must leave by and a foreign reader must come in through.
+- [[being-luathenvaeluk|Luathen Vaelukoa]]: the Warden of the Approaches, who guards the door a Seeker must leave by.
 
 ### Affiliations
 
@@ -107,7 +107,7 @@ None.
 1. _Ilovanu · Abroad — The Magister's Buyer._ A foreign scholar in Ilovanu's quarter has a buyer for [[miscgear-thessansdiagrams|his drawings of a failing work]]. [[affiliation-silharicircle|The Sílhari Circle]] has a better offer, and the Wardens have a boat.
 2. _Vashurán · Abroad — Passage for a Seeker._ The circle needs passage abroad for a second custodian on a Taruzelian hull out of [[place-vashuran|Vashurán]], with no questions asked and no word to the harbor-warden of [[affiliation-wardensapproaches|the Wardens]]. Arovael wants the party to find the captain and keep the custodian's purpose from her.
 
-:::secret {title="One Outsider In"}
+:::secret
 
 1. _Veshvaan · Council — A Reader Through the Pass._ Arovael wants one foreign reader of old marks walked inland through the Cloud Pass and rowed to [[place-veshvaan|Veshvaan]], and he means to get the custodians' leave for the walk without the Council learning that the reader is for the archive, whose plaques leave it only as [[miscgear-archiverubbing|rubbings]].
 

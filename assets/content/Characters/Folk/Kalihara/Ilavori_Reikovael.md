@@ -95,7 +95,7 @@ None. Some of the lineage resent a bondservant being walked out to the sill at n
 1. _Kuethori · Tending — Lamps on the Piling Walk._ The Kuethori walk [[place-stillwatersill|the Still-Water Sill]] at an hour the procedure does not name, and a custodian of [[place-mirthaan|Mirthaan]] has noticed the lamps on the piling walk at night. Ilavori wants someone who is not of the lineage to say whether the night walk is a tending, before the custodian asks him.
 2. _Kuethori · Order — Whose Bondservant._ A household of [[place-koathevoi|Koathevoi]], whose drowned terraces depend on the lake, has asked the Kuethori to lend it Ilavori for a turning so that he can say what the sill does. The Elder has not refused. Ilavori wants to know what a lineage owes a bondservant it lends.
 
-:::secret {title="What Ilavori Feels"}
+:::secret
 
 1. _Kuethori · Tending — Steadier at Night._ On the nights the Kuethori walk the sill, Ilavori feels it steady for an hour after they leave it, and wrong again by dawn. He has told the Elder, and the Elder has told nobody, because a lineage that says its own walk steadies a work has changed the procedure. Ilavori does not know whether the walking does it or the hour, and he wants to stop being the only one who knows.
 

@@ -80,7 +80,7 @@ Kalihara is the only country in the world that has never had a war, and the only
 
 What the world knows of Kalihara is a land of jungle, a ring of cloud-wrapped mountains and creatures found nowhere else, from the [[being-cnpyglr|Canopy Glider]] of the high forest to the [[being-mbrydct|Ember-eyed Cat]] beneath it, beautiful, dangerous and closed to the curious. The Kaliharans say very little about their home to outsiders, and what they say is chosen with care. Scholars in [[place-helionis|Helionis]] and [[place-byzariargn|Bizaria]] have spent centuries assembling the fragments into competing theories of Kaliharan society, and most of those theories describe Ankarian assumptions better than they describe Kalihara. The factor's advice is the island's own: watch, and do not ask twice.
 
-## The Teachers in the Private Account
+## The Inherited Record
 
 :::secret
 
@@ -192,7 +192,7 @@ The ports grew from that trade. Centuries of Ankarian, Taruzelian and Vedyaran m
 
 The works began to fail within the record. Some stopped, some went white, and the custodians found that a work going wrong gives no sign of how long it has. From about 645 AF the Rite of Last Tending was spoken more often than in the three centuries before, three wind-stones of the Ring went white, and the Keeper of the Failing Works took up the count of the white works at Kuomethei ([[lore-lasttendings|The Quickening of the Last Tendings]]). From about 695 the current-stones ran intermittently, and foreign hulls began to land without a pilot ([[lore-klhrcurfalt|The Faltering of the Current-Stones]]). From about 670 the lake rose over the Kuethori's marks, and from about 710 the Ring trembled in two Tenth-Year Walks ([[lore-klhrlakerise|The Rising of the Lake]]). [[lore-hstrykalihara|The History of Kalihara]] tells the whole of it as one account.
 
-:::secret {title="The Dates in the Private Account"}
+:::secret
 
 The custodians' record places the teachers on the island before 10,000 BF and gives no bound earlier than that ([[lore-ithariarrv|The Coming of the Teachers]]). It sets the raising at about 9,280 BF, a round figure counted back from the present ([[lore-kaliharupl|The Raising of Kalihara]]). The departure is the one date it holds exactly, 7,300 BF, because custodianship is counted from it ([[lore-itharidprt|The Departure of the Teachers]]). The Kaliharans place the Senali and Khazari visits after the departure, and have shared none of this with either people.
 

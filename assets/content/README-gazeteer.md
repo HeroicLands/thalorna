@@ -634,9 +634,9 @@ notes tells the Game Master nothing.
 **Every note separates the player's view from the Game Master's by section.** A note's
 open text is what anyone in the world can see or hear, with belief, rumor and
 contested memory hedged in the sentence. The truth sits in `.secret` sections or
-`:::secret` blocks titled to match their source, which Foundry shows to the GM
-alone. On the website a secret is a spoiler, not a lock; anything that must never
-be published belongs in a YAML comment.
+`:::secret` blocks, which Foundry shows to the GM alone. On the website a secret
+is a spoiler, not a lock; anything that must never be published belongs in a
+YAML comment.
 
 **No public text discloses or plainly implies a secret.** That covers the
 `description`, the body, `{#present}`, `{#hooks}` and closing lines. A present
@@ -644,9 +644,25 @@ tension or a hook that turns on a secret goes inside the secret block, so each
 layer's hooks point only at that layer's tensions. Before a note goes to review,
 read its public text against the secret blocks of every note it draws on.
 
-Disclosure titles, See Also captions and the frontmatter that places a note
+Secret block titles, See Also captions and the frontmatter that places a note
 (`parents`, `location`, `homes`) are public text: they show on the page, in
 the derived lists and in site search whatever the secret blocks hide.
+
+**A `:::secret` block takes no title that names or hints at its fact.** A
+block without a title renders as "Secret", and that is the usual form. A
+generic title that reveals nothing, such as `Hooks`, may stay. A title such as
+"What the Warden Feels" tells the player there is a hidden feeling before the
+block is opened, so it is left off.
+
+```markdown
+:::secret
+The Warden keeps a tenth of the tolls for himself, and the headman knows it.
+:::
+
+:::secret {title="Hooks"}
+The headman wants the Warden's private tally found before the council sits.
+:::
+```
 
 **A scenario is the exception: it is wholly GM material**, and its truth is
 stated plainly.
@@ -971,7 +987,7 @@ The anchors are part of the content format: the build sends `Appearance` to the 
 
 **Appearance is outward facing.** Write what someone experiences on first encountering the person or creature: visible features, clothing or surface, movement, voice or other sounds, smell, bearing, and the immediate impression these details create. Describe only what an observer can perceive at that moment. Do not reveal private motives, history, hidden nature, or tactical intentions there. **Dossier is for the person running the being.** Put the deeper account there: background, personality, motives, relationships, behavior, capabilities, secrets, and ways to bring the being into play. It can explain what the first impression conceals or gets wrong. Treat this as an information boundary when writing, regardless of how much detail either section needs.
 
-**The Dossier is published with the note, so the [secrets rule](#secrets) holds inside it.** What a being knows that others do not, what it really wants where that differs from what it shows, and what its notes' sources keep secret go in a `:::secret` block titled to match its source. No open line, the `description` and the plot hooks included, discloses or plainly implies such a secret; a plot hook that turns on one goes inside the block. A being's plot hooks arise from the tensions of its home, as that place's present states them.
+**The Dossier is published with the note, so the [secrets rule](#secrets) holds inside it.** What a being knows that others do not, what it really wants where that differs from what it shows, and what its notes' sources keep secret go in a `:::secret` block, untitled or under a generic title that reveals nothing. No open line, the `description` and the plot hooks included, discloses or plainly implies such a secret; a plot hook that turns on one goes inside the block. A being's plot hooks arise from the tensions of its home, as that place's present states them.
 
 **`character`—a playable individual.** [Alikos Bridutis](../assets/content/Characters/Heroes_and_Knaves/Alikos_Bridutis.md) illustrates the depth. Let `Appearance` give a visitor's first impression; use `Dossier` for the life that brought this singular person to their present position and the information needed to play them. Within `Dossier`, use `Psyche` with `Personality`, `Motivation`, `Strengths`, and `Weaknesses`; use `Social` with `Patrons`, `Enemies`, and `Affiliations`; close with `Plot Hooks`. Include **1–3 patrons and 1–3 enemies**, each with a reason for the relationship, and **3–5 plot hooks** involving the character. Develop enough history, habits, relationships, and conflicting commitments to support decisions beyond one encounter. Describe strengths and weaknesses through choices and consequences, rather than adding another set of statistics in prose. Each hook should arise from the character's established aims and relationships.
 
@@ -1299,7 +1315,7 @@ Settlement
 Site, structure, and feature
 : Give a clear location and physical description, purpose or origin, present use, access, and relevant dangers or beliefs. A local custodian or traveler may supply a revealing account.
 
-**A place note is about appearance; its secrets carry the truth.** Players read the setting's places, so a place's open text is what anyone there can see—the tangible facts apparent to a visitor or a passer-by—and what the locals say of it: their tellings, rumors, local names and explanations, whether true or false. A telling is reported as said ("the pass guides say…") and the note never suggests whether it holds. The place exists before and after any particular person is there, so the open text does not depend on one adventure's cast. The truth goes in secret sections: what is really there, which tellings are false leads or half-truths and why, the dangers, the hidden passages and mechanisms, and the hidden meaning of what the open text describes. Put the main body of it in a top-level `.secret` section, which in Foundry is a page the GM alone sees, and a single truth in a titled `:::secret` block beside the appearance it explains. An alert inside a secret can tell the GM how to present the hidden fact. [Secrets](#secrets) gives the rule every note follows.
+**A place note is about appearance; its secrets carry the truth.** Players read the setting's places, so a place's open text is what anyone there can see—the tangible facts apparent to a visitor or a passer-by—and what the locals say of it: their tellings, rumors, local names and explanations, whether true or false. A telling is reported as said ("the pass guides say…") and the note never suggests whether it holds. The place exists before and after any particular person is there, so the open text does not depend on one adventure's cast. The truth goes in secret sections: what is really there, which tellings are false leads or half-truths and why, the dangers, the hidden passages and mechanisms, and the hidden meaning of what the open text describes. Put the main body of it in a top-level `.secret` section, which in Foundry is a page the GM alone sees, and a single truth in an untitled `:::secret` block beside the appearance it explains. An alert inside a secret can tell the GM how to present the hidden fact. [Secrets](#secrets) gives the rule every note follows.
 
 `data.government` names the governing affiliation by shortcode. Every settlement
 names one, as [Governance and holding](#governance-and-holding) sets out, and so

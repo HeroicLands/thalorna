@@ -38,7 +38,7 @@ The silkan of Veshvaan tend the floor, and the Marivoel keep the path to it from
 
 Ithari-sari looks as it does in every account of it, gray, giving and faintly warm. It is the one work on the island that the failing cannot show on, because nobody has ever seen it do anything, and so nobody can say whether it does less. [[being-luoritheiluak|Luorithei Luakovan]], the Convener of the Councils, has been asked, more than once, whether the morning given to it every day might be given to a work that is failing, and has not called the council that would decide it. The silkan say the procedure is the procedure. Those the floor answers say it is working, and cannot say at what.
 
-:::secret {title="What the Archive Holds of the Floor"}
+:::secret
 
 The oldest slabs of Veshvaan's archive give Ithari-sari more marks than any other work, and the recitation that the first of them calls up is the one the silkan hold most exactly. It says what to do on the floor and in what order, and nothing about why. A senior kaan-thari of [[affiliation-silharicircle|the Sílhari Circle]] holds that the floor is the one work the teachers tended themselves, which is why it carries their name, and that its procedure is the nearest thing the island keeps to their own hands. Nothing in the archive says so, and nothing says otherwise.
 

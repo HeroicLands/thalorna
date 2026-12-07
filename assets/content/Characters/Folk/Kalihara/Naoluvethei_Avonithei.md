@@ -94,7 +94,7 @@ None. [[being-kulaneiavolut|Kulanei Avoluthei]], the Elder of the Avoluthei, wou
 1. _Ithorinu · Order — Quiet in the Hall._ The household Naoluvethei serves means to send her to a hamlet on the far shore before the Meeting of Speakers, so that no Speaker hears a bondservant of the record hall contradict the Avoluthei. She wants to be heard once before she goes.
 2. _Ithorinu · Tending — The Rains She Counts._ Naoluvethei has begun keeping in her own account the days she feels the pass stone go wrong, and a delegate of the terraces wants to set her count beside the terraces' count of dry days. Neither will say so in the assembly until someone has carried the two counts side by side.
 
-:::secret {title="What the Speaker Would Learn"}
+:::secret
 
 1. _Ithorinu · Council — A Bondservant's Word._ [[being-ithavaokoath|Ithavao Koathevoi]], the Master of the Terraces, lays the drowned terraces on the wind-stones. If the Speaker for the Island hears Naoluvethei, the Council has a bondservant's word against an Elder's on the one work the Avoluthei keep.
 

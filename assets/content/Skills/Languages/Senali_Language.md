@@ -7681,7 +7681,7 @@ data:
     - name: ennosulkas vennas
       tongue: senali
       built: [ennos, ulkas, vennas]
-      gloss: "the Earlier Strangers; the Senali name for the people they met and from whom their account says they received works"
+      gloss: "the Earlier Strangers"
     - {name: senali, tongue: older}
     - {name: dulthan, tongue: exonym:aelendi}
     - {name: mogha, tongue: exonym:aelendi}

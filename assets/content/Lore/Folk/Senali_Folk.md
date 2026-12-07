@@ -60,7 +60,7 @@ The Senali hold themselves to be the first of the speaking peoples to walk Thalo
 
 The one exception to this reckoning, which the Senali acknowledge obliquely if at all, is [[affiliation-kalihara|Kalihara]]. When Senalian wayfarers first reached that island, they found a human civilization already established and built on the teachings of an older people—a people who were, at that time, still in the world. The Kaliharans received the Senali with courtesy and refused them settlement. The Senali have never ventured a public account of this encounter, and their own histories pass around it in silence.
 
-They are equally reticent about an earlier meeting elsewhere. Their name for the people they met is _Ennosulkas Vennas_, “the Earlier Strangers.” The account recalls a brief, courteous reception and gives no meeting place. They also speak of receiving works from those strangers, but say neither how the receipt occurred nor what the works were for. This is their own account, not an identification of the teachers on Kalihara or of the makers of any other people's ruins. [[lore-itharicntc|The meeting with the Earlier Strangers]] records its limits.
+They are equally reticent about an earlier meeting elsewhere. Their name for the people they met is _Ennosulkas Vennas_, “the Earlier Strangers.” The account recalls a brief, courteous reception and gives no meeting place. They also speak of receiving works from those strangers, but say neither how the receipt occurred nor what the works were for. The strangers were the same older people whose teaching the Kaliharans keep. The account does not identify the makers of any other people's ruins. [[lore-itharicntc|The meeting with the Earlier Strangers]] records its limits.
 
 :::
 

@@ -14,7 +14,7 @@ data: {culture: kaliharanclt, packFolder: kalihara}
 
 The Kaliharans say their civilization was given to them. Agriculture, medicine, governance, a vocabulary for all of it and the teaching of the Living Whole came together, as one body of teaching, from teachers who came before them. They do not tell outsiders who the teachers were, and they say nothing at the ports about where the teaching came from.
 
-:::secret {title="The Teachers in the Private Account"}
+:::secret
 
 The custodians' record places the teachers on the island before 10,000 BF, taking in the scattered human bands they found there without a conquest ([[lore-ithariarrv|The Coming of the Teachers]]). It sets the raising of the island's civilization at about 9,280 BF, a round figure counted back ([[lore-kaliharupl|The Raising of Kalihara]]). It fixes the departure exactly, at 7,300 BF: a disturbance among the teachers, further instructions given in haste to the caretakers of the works, and an abrupt absence, with no cause and no destination ([[lore-itharidprt|The Departure of the Teachers]]). The custodians call the teachers Ithari, those who came before.
 

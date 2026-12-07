@@ -8,13 +8,13 @@ tags: [gm, history, mystery]
 data: {packFolder: settinglore}
 ---
 
-> **GM-only document.** This note puts accounts and sites beside one another for the GM. Its conjectures are curiosities, not canon. None is the answer, every question stays open, and a campaign may use any of them or none.
+> **GM-only document.** This note puts accounts and sites beside one another for the GM. One point is settled: the people the Senali call the Earlier Strangers were the island's teachers. Everything else here is conjecture, not canon. None is the answer, every other question stays open, and a campaign may use any of them or none.
 
 ## What this note is
 
 A gray wall, an old account and a flooded terrace offer different kinds of evidence. This note gathers them without making them parts of a solved history. The people beside a work have their own concerns; the GM’s access to every note does not give those people the same access. Keep an observation, an explanation offered by someone in the world, and a possibility chosen for a campaign distinct.
 
-There is no concealed solution here for a party to recover. Similar structures need not disclose a common purpose. A procedure that produces a repeatable effect need not explain either the procedure or the effect. A tradition may preserve an encounter faithfully without preserving its meaning. Use the questions to decide what the campaign explores, and leave the rest unanswered.
+Apart from that one settled point, there is no concealed solution here for a party to recover. Similar structures need not disclose a common purpose. A procedure that produces a repeatable effect need not explain either the procedure or the effect. A tradition may preserve an encounter faithfully without preserving its meaning. Use the questions to decide what the campaign explores, and leave the rest unanswered.
 
 ## Names and knowledge
 
@@ -27,7 +27,7 @@ There is no concealed solution here for a party to recover. Similar structures n
 
 The Kaliharans never give outsiders their name or account. Their silence does not prevent independent research elsewhere. The scholarly conclusion is rare because comparison takes travel, records and patient work; it belongs to no birthright, initiation or exclusive faculty. Anyone with sufficient time and resources can reach it. It establishes neither the makers’ identity nor their purposes, arrival or departure.
 
-The names express different kinds of knowledge. Do not put the island’s name into a foreign guide’s speech, or the Senali name into an unattributed narrator’s explanation. A local name may outlast every story that once accompanied it. None of the three names supplies the people’s own name for themselves.
+The names express different kinds of knowledge. In play, do not put the island’s name into a foreign guide’s speech, or the Senali name into the speech of anyone who has not heard it from the Senali. A local name may outlast every story that once accompanied it. None of the three names supplies the people’s own name for themselves.
 
 ## How people meet the works
 
@@ -85,7 +85,7 @@ These are held pieces in Kalihara’s sanctuaries, not additional freestanding w
 
 ## Kalihara and its human civilization
 
-The private account kept in [[lore-itharisul|Precursor Stone]] belongs to the custodians of [[affiliation-kalihara|Kalihara]]. They call the teachers Ithari and describe knowledge received mind to mind, without spoken language. They place the arrival before 10,000 BF, the raising of their human civilization in the teachers’ time, and the departure at 7,300 BF. These dates and descriptions are the islanders’ testimony, not conclusions available from a gray wall.
+The private account kept in [[lore-itharisul|Precursor Stone]] belongs to the custodians of [[affiliation-kalihara|Kalihara]]. They call the teachers Ithari and describe knowledge received mind to mind, without spoken language. They place the arrival more than a hundred centuries ago, the raising of their human civilization in the teachers’ time, and the departure some eighty centuries ago. These dates and descriptions are the islanders’ testimony, not conclusions available from a gray wall.
 
 Their account gives agriculture, medicine, governance, a vocabulary and a whole understanding of life together. [[affiliation-tharivaan|The Living Whole]] preserves the practice and the conviction that the gift was benevolent. The teachers are remembered as people with impatience and humor, not as gods demanding worship; their appearance, number and lifespan are not recorded. Did a people visit, or does the island’s word cover a profession or a crew? How much of the description belongs to the encounter, and how much to its long transmission?
 
@@ -101,7 +101,7 @@ The growing count of failures is held privately, with the silkan and the custodi
 
 ## The Elder Races
 
-The [[lore-flksenali|Senali Folk]] call the people they met _Ennosulkas Vennas_, “the Earlier Strangers.” In the Senali account they met them and received works from them. The account does not establish how that receipt occurred, what the works were for, or what either party understood by it. No transaction, device or teaching explains the encounter here.
+The [[lore-flksenali|Senali Folk]] call the people they met _Ennosulkas Vennas_, “the Earlier Strangers.” These were the Ithari, the teachers of Kalihara. In the Senali account they met them and received works from them. The account does not establish how that receipt occurred, what the works were for, or what either party understood by it. No transaction, device or teaching explains the encounter here.
 
 [[lore-itharicntc|The Senali Meet the Earlier Strangers]] records a chance meeting, courtesy and no arranged second meeting. The separate claim of receipt does not establish a gift or exchange on that occasion. [[lore-senalircgnzd|What the Senali Recognized]] preserves the island’s report of recognition during the Senali visit to Kalihara, without explaining its source. Keep the limits of those accounts visible. The receipt does not identify the thing recognized, make the two occasions one event, or supply an unrecorded second encounter. What was received, and what did “received” mean to those involved? Does recognition concern the substance, a practice, or something else? How much is remembered but not said?
 

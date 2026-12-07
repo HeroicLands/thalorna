@@ -76,7 +76,7 @@ The Kaliharan record remembers receiving the [[lore-flksenali|Senali]] and later
 
 :::secret
 
-The islanders place the Senali visit after the teachers' departure and the Khazari visit later still. They keep their own inherited account; it does not identify the people in the Senali's separate meeting or establish a common origin for works elsewhere. The private records of [[lore-ithariarrv|The Coming of the Teachers]], [[lore-kaliharupl|The Raising of Kalihara]] and [[lore-itharidprt|The Departure of the Teachers]] give the account's dating limits.
+The islanders place the Senali visit after the teachers' departure and the Khazari visit later still. The teachers had left the island but were still in the world: they were the people the Senali met earlier and elsewhere and call the Earlier Strangers ([[lore-itharicntc|The Senali Meet the Earlier Strangers]]). The islanders' inherited account does not tell of that meeting, and it does not establish a common origin for works elsewhere. The private records of [[lore-ithariarrv|The Coming of the Teachers]], [[lore-kaliharupl|The Raising of Kalihara]] and [[lore-itharidprt|The Departure of the Teachers]] give the account's dating limits.
 
 :::
 

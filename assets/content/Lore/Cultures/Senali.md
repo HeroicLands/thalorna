@@ -155,19 +155,19 @@ In [[place-kiichchik|Kì'ìch'chik]] the Senali keep three conclaves: [[place-he
 
 In [[place-xerathia|Zerathia]] enclaves are rumored in the deepest rainforest, and no human there deals with them.
 
-:::secret {title="The Zerathian enclaves"}
+:::secret
 The Senali keep two enclaves in [[place-cntrlrnfrsts|the Central Rainforests]], with no arrangement with anyone. Solmeristo, about a hundred and eighty Senali, is the tract between the rivers that the forest peoples call [[place-benttrails|the Bent Trails]]. Talvesto, about a hundred and the more withdrawn, is the valley in the eastern forest they call [[place-foglake|the Fog Lake]]. A dry-season camp the Senali left to the Canopy Foragers, the Yesoma, [[place-greenhuts|the Green Huts]], stands empty west of the Dark River.
 :::
 
-## Two Meetings
+## Kalihara
 
-Two encounters sit at the edge of what the Senali will say, and both are passed over in silence.
+Senalian wayfarers once sought settlement on [[affiliation-kalihara|Kalihara]] and were refused it, as every people has been. The Senali give no public account of the visit.
 
-:::secret {title="What the Senali pass over"}
+:::secret
 
 On [[affiliation-kalihara|Kalihara]], Senalian wayfarers found a human civilization already established on the teachings of an older people who were still in the world. The Kaliharans received them with courtesy and refused them settlement. The Senali have never given a public account of it.
 
-Earlier and elsewhere, Senalian wayfarers came upon the people their own account calls _Ennosulkas Vennas_, “the Earlier Strangers.” They remember courtesy and the impression that they were found quaint; they have never said where the meeting happened. Senali accounts also say they received works from these strangers, without explaining the receipt or the works' purpose. Neither account identifies the strangers with the teachers remembered on Kalihara. See [[lore-itharicntc|the meeting with the Earlier Strangers]].
+Earlier and elsewhere, Senalian wayfarers came upon the people their own account calls _Ennosulkas Vennas_, “the Earlier Strangers.” They remember courtesy and the impression that they were found quaint; they have never said where the meeting happened. Senali accounts also say they received works from these strangers, without explaining the receipt or the works' purpose. The strangers were the same older people whose teaching the Kaliharans keep. See [[lore-itharicntc|the meeting with the Earlier Strangers]].
 
 :::
 

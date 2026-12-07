@@ -541,10 +541,10 @@ Doubt
 The Breaking Sky
 : Olivael's observations show planets straying from their predicted places and stars shifting in ways that should be impossible. Mahitua Theiluori wants the findings kept from the House of Factors for fear of what they do to the spice prices, while scholars across the water begin writing of the same anomalies. Olivael asks a party to carry her tables to the pilots at Telvari and bring back their own night's reckoning to set beside hers.
 
-The Withheld Prophecy
+The Foreign Captain
 : Olivael asks a party to find a foreign captain who sailed out of Ilovanu thirty years ago and learn what became of the passenger he carried. She will not say why.
 
-:::secret {title="The Withheld Prophecy"}
+:::secret
 Thirty years ago Olivael read the death of a great foreign ruler and the upheaval of a whole region, and kept it to herself in the belief that she could learn how to prevent it. It is about to come due, and she now sees that the very events she hoped would prevent it are the ones that cause it. The captain's passenger was the ruler's envoy, to whom she gave a false and comforting reading.
 :::
 

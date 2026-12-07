@@ -6068,6 +6068,7 @@ data:
       - affiliation-tharivaan
       - lore-itharisul
       - doc-kaliharaadvguide
+    skip: [lore-senalircgnzd]
   tongues:
     - {tag: kalihari, meaning: a Kalihari name, language: skill-kalihrlng}
     - {tag: translation, meaning: a name given in the language of these pages}
@@ -6258,7 +6259,6 @@ data:
     - {name: Warden of the Approaches, tongue: translation}
     - {name: Watcher, tongue: translation}
     - {name: Weaver of the Band, tongue: translation}
-    - {name: What the Senali Recognized, tongue: translation}
     - {name: Anorivei Thavoeli, tongue: kalihari, kind: given}
     - {name: Merchant-Prince Anorivei, tongue: translation}
     - {name: Maithori Naelithuri, tongue: kalihari, kind: given}
@@ -6620,31 +6620,29 @@ Kalihari is liquid island speech, among the oldest tongues of the setting.
 
 ### Consonants
 
-Kalihari consonantal inventory is notably small and gentle:
+Kalihari has eight consonants, each with the one sound [[doc-prnncthlrn|Pronouncing Thalorna]] gives it:
 
-- **Liquids**: L (flapped or trilled), sometimes R (borrowed or varied)—the most frequent consonants
-- **Nasals**: M, N, NG (velar nasal)
-- **Fricatives**: V (or sometimes W), TH (soft dental)
-- **Glides**: W, Y
-- **Hard stops** (rare): K (soft articulation), T (soft), P (soft)
+- **Liquids**: _l_ and _r_, the commonest consonants; _r_ may be rolled or not
+- **Nasals**: _m_ and _n_
+- **Soft consonants**: _v_, _s_ and _th_, the _th_ of _thin_
+- **The one stop**: _k_, as in _kit_
 
-The language **avoids consonant clusters** almost entirely. Consonants are always separated by vowels, creating the characteristic flowing, syllable-heavy quality. A word like "mantle" would not exist in Kalihari; instead, a Kaliharan would say something like "ma-ni-le" (three syllables).
+Inside a stem the consonants stand apart, with a vowel between each, and _th_ is one sound, not two. Two consonants meet only where one stem joins another, as in _kaan-sili_, and in a few old words. This gives the language its flowing, syllable-heavy quality. A word closes on a vowel or on _n_, _l_, _r_ or _th_.
 
 ### Vowels
 
-Five distinct vowels, each pronounced with clarity and sometimes elongated for emphasis:
+Four vowels, each said clearly:
 
-- **A** (open, father-like)—bright, warm
-- **E** (mid, front)—gentle, clear
-- **I** (high, front)—bright, close
-- **O** (mid, back)—rounded, warm
-- **U** (high, back)—rounded, distant
+- **_a_**, as in _father_: bright and warm
+- **_i_**, as in _machine_: bright and close
+- **_o_**, a steady _oh_: rounded and warm
+- **_u_**, as in _rule_: rounded and distant
 
-**Vowel pairs** are common and meaningful. _ai_, _ei_ and _ou_ are one syllable each, read from the left; any other two vowels side by side, _ao_, _ae_ and _oa_ among them, are said apart, each its own syllable. "Ithavao" is four syllables (i-tha-va-o), and "Ilavoani" five (i-la-vo-a-ni).
+**Vowel pairs** are common. _ai_ and _ei_ are one syllable each, read from the left. Any other two vowels side by side, _ao_ and _oa_ among them, are said apart, each its own syllable: _Ithavao_ is four syllables (i-tha-va-o), and _Ilavoani_ five (i-la-vo-a-ni). A doubled _aa_ is the one held vowel.
 
 ### Stress and Prosody
 
-Stress typically falls on the **penultimate (second-to-last) syllable**, creating a regular rhythmic pattern. The language employs **tonal variation** more subtly than [[skill-kiichek|Kì'ì'chek]]: rising tones at phrase endings signal questions or openness; falling tones close statements. Poetic and ceremonial speech employ exaggerated tonal variation that approaches singing.
+Stress follows the guide's rule: the second-to-last syllable of a word of three or more syllables, and the first of a word of two, which gives the speech a regular rhythm. The language employs **tonal variation** more subtly than [[skill-kiichek|Kì'ì'chek]]: rising tones at phrase endings signal questions or openness; falling tones close statements. Poetic and ceremonial speech employ exaggerated tonal variation that approaches singing.
 
 Kalihari is often described as "musical" because pitch and rhythm are fundamental to comprehension, not mere inflection.
 
@@ -6692,149 +6690,133 @@ Adverbs precede the verbs they modify:
 
 _Silanu ni vi_ means “I see you”; _silanu vi ni_ means “you see me”. The verb
 comes first, then its actor and object. _Laruei silanu ni vi_ adds “now” before
-the verb. The verbs retain the invariant forms the tongue already uses.
-_Vaei ni selavei_ means “I am healthy”; _varurei ni selavei_, “I become healthy”.
-The resulting quality follows the subject. _Vaei selua_ is the complete
-existential “a house exists”.
+the verb. _Vaei ni selavei_ means “I am healthy”; _varurei ni selavei_, “I
+become healthy”. The quality follows the subject. _Vaei selua_ is the complete
+statement “a house exists”.
 
 _Vaarei ni vanarel_ means “I have a cup”. _Vanarel ia ni_, _vanarel ia vi_ and
-_vanarel ia narei_ are “my cup”, “your cup” and “our cup”, using the existing
-possession particle. _Vaei vanarel ia ni_ means “the cup belongs to me”. The
-same explicit relation joins kin in _mava ia mava_, “a parent of a parent”, and
-_mavua ia mavalo_, “a sibling's child”. _Manei varai maruvei_ and _manei marai
-maruvei_ explicitly name an adult man and woman. _Mavua varai_ is son even when
-grown; _mavua varai nu maruvei_ is a boy who is not yet adult. The corresponding
-female phrases distinguish daughter and girl. The old household names, lineage
-rules and custodial ranks retain their own uses.
+_vanarel ia narei_ are “my cup”, “your cup” and “our cup”, with the possession
+particle _ia_. _Vaei vanarel ia ni_ means “the cup belongs to me”. The same
+particle joins kin in _mava ia mava_, “a parent of a parent”, and _mavua ia
+mavalo_, “a sibling's child”. _Manei varai maruvei_ and _manei marai maruvei_
+name an adult man and an adult woman. _Mavua varai_ is a son, grown or not;
+_mavua varai nu maruvei_ is a boy who is not yet adult. The matching female
+phrases name a daughter and a girl.
 
 _Vaarei ni nelua_ means “I feel joy”, literally holding joy. _Nelarei_,
-_melaroa_ and _nualei_ give happiness, pleasure and contentment in that feeling
-slot. _Morali puranei_ is the felt fulfillment of desire. _Vanirao_ is bodily
-sensation, distinct from emotion, and _virei_ is confidence in one's ability,
-while _varalo_ is subjective certainty and _varaelo_ truth. A certain belief
-can still be false. _Narelia_ has the contextual senses of compassion with a
-wish to relieve suffering, pity at misfortune, and sympathy sharing another's
-feeling, including joy. _Nularue_ is contempt, a judgment beneath regard.
+_melaroa_ and _nualei_ in the same place give happiness, pleasure and
+contentment. _Morali puranei_ is the felt fulfillment of desire. _Vanirao_ is
+bodily sensation, distinct from emotion, and _virei_ is confidence in one's
+ability, while _varalo_ is certainty and _varaelo_ truth. A certain belief can
+still be false. _Narelia_ is compassion with a wish to relieve suffering, pity
+at misfortune, or sympathy that shares another's feeling, joy included.
+_Nularue_ is contempt, a judgment that someone is beneath regard.
 
-_Nelari a maorei_, _nelari a tavarei_ and _nelari a mavarei_ distinguish
-romantic, friendship and kin love. _Nelari a manei lo sen savalo_ extends concern
-to all people without seeking a return, including outsiders; it does not simply
-rename tending one's assigned part of the Whole. _Navuroa_ is sexual desire.
-_Vaei ni ke tavarei_ means “I share company with a companion”, including company
-without close friendship. _Vaarei ni varelia sen siloari_ describes committed
-belief without proof; it does not redefine the observed balance as a new rite.
-_Rualei_ describes humility and _soranei_ reverence in their actual adjective
-uses, as in _vaei ni soranei a mi_, “I am reverent toward that person”.
+_Nelari a maorei_, _nelari a tavarei_ and _nelari a mavarei_ are romantic love,
+the love of friends and the love of kin. _Nelari a manei lo sen savalo_ is
+concern for all people, outsiders included, that seeks nothing in return.
+_Navuroa_ is sexual desire. _Vaei ni ke tavarei_ means “I share company with a
+companion”, close friend or not. _Vaarei ni varelia sen siloari_ is committed
+belief without proof. _Rualei_ is humble and _soranei_ reverent, as in _vaei ni
+soranei a mi_, “I am reverent toward that person”.
 
 _Vaarei mi mulanu larei_ says that the person or thing has a pleasant scent;
 _mulanu nurai_ gives an unpleasant scent. _Irei niruve ni_ means “I inhale”;
-_tharei niruve ni_, “I exhale”. The directional adverb precedes the breathing
-verb. _Vanore ni_ means “I sweat”, producing perspiration on the skin.
-_Nu tunarei ni niruve_ describes an inability to breathe when the airway
-is blocked or breathable air absent. _Vaei ni minurela_ describes being full
-after eating or drinking. _Sen silareli_ is physical blindness, and _sen nerueli_
-physical deafness, rather than merely not looking or listening. _Tavirua_
-describes impaired walking. _Siruei_ is conscious; _nu siruei_ unconscious,
-rather than merely asleep. _Kalarua ke sunaroa_ describes fever as heat with illness.
+_tharei niruve ni_, “I exhale”. The direction comes before the breathing verb.
+_Vanore ni_ means “I sweat”. _Nu tunarei ni niruve_ means “I cannot breathe”.
+_Vaei ni minurela_ means “I am sated”, full after eating or drinking. _Sen
+silareli_, without sight, is blind, and _sen nerueli_, without hearing, deaf.
+_Tavirua_ is lame. _Siruei_ is conscious and _nu siruei_ unconscious. _Kalarua
+ke sunaroa_ is feverish, literally hot with illness.
 
-_Merarei ni vanarel a vi_ means “I give a cup to you”. _Tarurei ni vanarel a
-vi_ means “I bring a cup to you”, carrying it toward you as the reference point.
-_Tararei ni vanarel ir selua_ means “I put a cup inside the house”. _Tharurei ni
-tha selua_ means “I leave the house”; _taruvei ni a selua_, “I arrive at the
-house”. _Valovei ni vanarel_ is “I drop a cup”. _Sorarei ni ke naruei narua_
-is “I shout”, speaking with a loud voice. _Sorarei ni ke naruei nirei niraloa_
-is “I whisper”, using a quiet breathy unvoiced voice. _Sararai_ signals an
-intention or agency to cause harm, rather than merely warning of danger.
-_Selurei_ heals a body or repairs an ordinary object; it does not claim an
-ability to mend the living precursor substance.
+_Merarei ni vanarel a vi_ means “I give a cup to you”. _Tarurei ni vanarel a vi_
+means “I bring a cup to you”. _Tararei ni vanarel ir selua_ means “I put a cup
+inside the house”. _Tharurei ni tha selua_ means “I leave the house”; _taruvei
+ni a selua_, “I arrive at the house”. _Valovei ni vanarel_ is “I drop a cup”.
+_Sorarei ni ke naruei narua_ is “I shout”, literally speaking with a loud voice.
+_Sorarei ni ke naruei nirei niraloa_ is “I whisper”, speaking with a quiet,
+breathy voice. _Sararai_ is to threaten: to show an intent to cause harm.
+_Selurei_ heals a body or repairs an ordinary object.
 
-_Vaarei ni vanarel unao_ means “I have two cups”, with no noun plural ending.
-_Vaarei ni vanarel raorei serei vanarel ia vi_ compares my count of cups to
-yours. _Vaarei ni vanuei raorei serei vanuei ia vi_ instead compares amounts
-of water. _Raorei serei seraroa nuruei lo_ is more than all other compared
-amounts, hence most; _rirei_ gives least. Replace _seraroa_ with _seraloa_ for
-compared counts. The explicit standard with _larelo_ or _nurelo_ gives best and
-worst. _Unai seruao unao_ selects one from the two; _nurei seruao unao_, none
-from the two. _Unaruei_ and _unaruo_ are equal halves and quarters.
+_Vaarei ni vanarel unao_ means “I have two cups”; the noun takes no plural
+ending. _Vaarei ni vanarel raorei serei vanarel ia vi_ compares my count of cups
+to yours, and _vaarei ni vanuei raorei serei vanuei ia vi_ compares amounts of
+water. _Raorei serei seraroa nuruei lo_ is more than every other amount, and so
+“most”; _rirei_ in its place gives “least”. With counted things, _seraloa_ takes
+the place of _seraroa_. _Larelo_ and _nurelo_ as the standard give “best” and
+“worst”. _Unai seruao unao_ is one of the two; _nurei seruao unao_, neither of
+the two. _Unaruei_ and _unaruo_ are equal halves and quarters.
 
 _Vaei ni ir serarei unarua_ means “I am in position seven”; _vaei ni ir serarei
-unarei_, “I am in position eight”. The actual number labels the position rather
-than counting several positions. _Serarei_ also names a body's spatial position.
-_Naruvei naruvoa unoro_ means “near but below ten”, the scalar “almost ten”.
-_Sarue unoro_ is about ten; _sorue unoro_, exactly ten. _Veirua nival_ is tiny
-and _veirua kaorei_ huge in absolute physical size. Spatial length _ralorei_
-differs from long duration _loravei_.
+unarei_, “I am in position eight”. The number names the position. _Serarei_ also
+names where a body stands. _Naruvei naruvoa unoro_ means “near but below ten”,
+almost ten. _Sarue unoro_ is about ten; _sorue unoro_, exactly ten. _Veirua
+nival_ is tiny and _veirua kaorei_ huge. _Ralorei_, long in space, differs from
+_loravei_, long in time.
 
-_Leruei vanurai turei ni_ means “I come before the rain”; _lerua vanurai_
-supplies after the rain. _Larue minaloa minu ni_ means “I eat during the meal”,
-with the actual meal occasion also expressing while eating. _Laruarei vanurai_
-continues until the rain; _laruaro vanurai_ begins at the rain and continues
-through the reference time. Replace the named event or time in these slots.
-_Ir loria unai_, _ir loria unao_ and _ir loria luei_ count one, two and many
-occasions. _Ir loria arai nu turei mi_ says that the person never comes in the
-relevant period: there is no relevant occasion on which they come. Its temporal phrase
-precedes the negated verb; the separate _sen loria_ only means “without an
-occasion”. _Lararei_ means again. _Laravei turei mi_ is “that person already
-comes”; _varao turei mi_, “that person still comes”. _Lararua nu turei mi_ is
-the current-context “that person has not come yet”. These time words precede
-the verb and do not create a tense ending.
+_Leruei vanurai turei ni_ means “I come before the rain”; _lerua vanurai_ gives
+after the rain. _Larue minaloa minu ni_ means “I eat during the meal”, and the
+same phrase serves for “while eating”. _Laruarei vanurai_ lasts until the rain;
+_laruaro vanurai_ begins at the rain and lasts to the time spoken of. Any event
+or time takes the place of the rain or the meal. _Ir loria unai_, _ir loria
+unao_ and _ir loria luei_ count one, two and many occasions. _Ir loria arai nu
+turei mi_ means “that person never comes”, literally that there is no occasion
+on which they come. The time phrase comes before the negated verb. _Sen loria_
+means “without an occasion”. _Lararei_ means again. _Laravei turei mi_ is “that
+person already comes”; _varao turei mi_, “that person still comes”. _Lararua nu
+turei mi_ is “that person has not come yet”. These time words come before the
+verb, which keeps its one form.
 
 _Silanu norai vi_ asks “who sees you?”; _silanu vi norai_ asks “whom do you
-see?” _Vaei norui larei_ selects “which is good?” from the stated set.
-_Nu vaei mi ir serana arai_ says that the person or thing is nowhere in the
-relevant domain: there is no relevant place where it is located. The literal
-phrase _sen serana_ only says “without a place”.
-_Vaei vi ir norava_ asks where you are; _ir noravo turei vi_ asks when you come.
-_Taarei vi mirei norue_ asks the reason for going; _taarei vi tore norue_ asks
-its intended purpose. _Noraru toravei vi_ asks how you do it. _Vaei seraloa ia
-vanarel norue_ asks how many cups; _vaei seraroa ia vanuei norue_ asks how much
-water. _Vaei vanarel sai ia norai_ asks whose cup this is. _Merarei vi vanarel
-a norai_ asks to whom you give a cup; _turei vi tha norava_ asks from where you
-come. _Turei vi_ with the documented rising phrase-final tone asks “do you
-come?”; the same words with statement intonation say that you come. _Sarei vi
-norue_ requests clarification. _Silanu ni nia_ means “I see myself”; _silanu
-mi nia_, “that person sees themself”. _Nia_ refers to its own clause's subject.
+see?” _Vaei norui larei_ asks “which is good?” of a set already named. _Nu vaei
+mi ir serana arai_ means that the person or thing is nowhere, literally that
+there is no place where it is. _Sen serana_ means “without a place”. _Vaei vi ir
+norava_ asks where you are; _ir noravo turei vi_ asks when you come. _Taarei vi
+mirei norue_ asks the reason for going; _taarei vi tore norue_ asks its purpose.
+_Noraru toravei vi_ asks how you do it. _Vaei seraloa ia vanarel norue_ asks how
+many cups; _vaei seraroa ia vanuei norue_ asks how much water. _Vaei vanarel sai
+ia norai_ asks whose cup this is. _Merarei vi vanarel a norai_ asks to whom you
+give a cup; _turei vi tha norava_ asks from where you come. _Turei vi_ with a
+rising tone at the end asks “do you come?”; the same words said as a statement
+say that you come. _Sarei vi norue_ asks for the point to be made clear. _Silanu
+ni nia_ means “I see myself”; _silanu mi nia_, “that person sees themself”.
+_Nia_ is the subject of its own clause.
 
-_Varae vaei mi selavei_ means “that person is truly healthy”, asserting reality.
-_Saravua turei mi_ means “supposedly that person comes”, a reported claim without
-endorsement. _Varaloa_ gives assurance, _virarei_ possibility, and _virarua_
-probability. _Sarunao_ specifically involves intent to deceive; _saruro_ also
-includes an honestly mistaken false assertion. _Sorarua_ is dishonesty, which
-differs from an incorrect answer given sincerely.
+_Varae vaei mi selavei_ means “that person is truly healthy”. _Saravua turei mi_
+means “supposedly that person comes”, a reported claim the speaker does not
+vouch for. _Varaloa_ gives assurance, _virarei_ possibility, and _virarua_
+probability. _Sarunao_ is a lie told to deceive; _saruro_ is any false
+statement, an honest mistake included. _Sorarua_ is dishonest, and an incorrect
+answer given sincerely is not _sorarua_.
 
 _Nire irenei vaei vi nirelo taarei ni_ means “if you are here, then I go”.
 _Nunire irenei vaei vi nirelo taarei ni_ means “unless you are here, then I go”:
 if you are not here, I go. _Turei vi nirela taarei ni_ means “you come,
-otherwise I go”, making my going conditional on your not coming. _Tarele vaei
-mi torovei, turei mi_ means “although that person is tired, they come”.
-_Noelo turei mi noei taarei mi_ offers either coming or going; _nunoelo turei
-mi nunoelo taarei mi_ excludes both. _Naelo turei mi naei sorarei mi_ affirms
-both coming and speaking. _Sirurei mi norei turei mi noei nu turei mi_ means
-“that person considers whether they come or do not come”. _Manei unao, varoli
-tavarei naei mavarei_ names two people, a friend and a kinsman. _Taarei ni tore
-selaroa_ means “I go for safety”, identifying purpose rather than cause.
+otherwise I go”. _Tarele vaei mi torovei, turei mi_ means “although that person
+is tired, they come”. _Noelo turei mi noei taarei mi_ offers either coming or
+going; _nunoelo turei mi nunoelo taarei mi_ is neither. _Naelo turei mi naei
+sorarei mi_ is both coming and speaking. _Sirurei mi norei turei mi noei nu
+turei mi_ means “that person considers whether they come or do not come”. _Manei
+unao, varoli tavarei naei mavarei_ names two people, a friend and a kinsman.
+_Taarei ni tore selaroa_ means “I go for safety”, naming a purpose.
 
 _Tunarei ni taarei_ means “I can go”; _nu tunarei ni taarei_, “I cannot go”.
-_Tuvarei ni taarei_ means “I may go”, giving permission rather than ability.
-_Virarei turei mi_ means “that person might come”. _Tuvorei ni taarei_ means
-“I must go”; _tuvorei ni nu taarei_, “I must not go”. _Nu tuvorei ni taarei_
-instead means “I am not obliged to go”. _Tuvalei ni taarei_ gives advice to go.
-_Tuvuroa_ is optional: permitted and not required. _Tuvare mi vi_ permits you
-to perform the action already under discussion; _tuvurei mi vi_ prohibits you
-from it. The action words stay invariant in these concrete citations.
+_Tuvarei ni taarei_ means “I may go”, with leave to go. _Virarei turei mi_ means
+“that person might come”. _Tuvorei ni taarei_ means “I must go”; _tuvorei ni nu
+taarei_, “I must not go”. _Nu tuvorei ni taarei_ means “I am not obliged to go”.
+_Tuvalei ni taarei_ advises going. _Tuvuroa_ is optional: permitted and not
+required. _Tuvare mi vi_ gives you leave for the thing already spoken of;
+_tuvurei mi vi_ forbids it.
 
-The established _theiluori koruvei avaelith_ is the whole welcoming blessing,
-used on arrival. Its poetic formula retains its old meaning; this is not a new
-ordinary verb meaning for _koruvei_ or a new definition of the name _Avaelith_.
-_Selaroa a vi_ wishes safety at parting. _Laru savarei vi ni_ is “help me,
-please”. The cited requests use a courtesy appeal or a conventional request
-context, without an imperative ending. _Larovei ni vi_ thanks you; _sen meralo_
-answers thanks with “no debt”, the conventional “you are welcome”. _Vaarei ni
-naloa ia toralo ia ni_ expresses regret; _laru sulurei vi ni_ asks forgiveness.
-_Siraloa ni mi_ acknowledges understanding, while _nu siraloa ni mi_ denies it.
-_Noraru sarei vi mi_ asks how to say the expression in question; _vaei saruero
-ia vonarei sai norue_ asks what this is called. _Vaei mi varaei_ with rising
-tone asks “really—is that true?”
+The old blessing _theiluori koruvei avaelith_ welcomes an arrival and is said
+whole. _Selaroa a vi_ wishes safety at parting. _Laru savarei vi ni_ is “help
+me, please”. A request has no imperative ending: _laru_ opens it as a courtesy.
+_Larovei ni vi_ thanks you; _sen meralo_ answers thanks with “no debt”, the
+usual “you are welcome”. _Vaarei ni naloa ia toralo ia ni_ expresses regret;
+_laru sulurei vi ni_ asks forgiveness. _Siraloa ni mi_ says that one
+understands, and _nu siraloa ni mi_ that one does not. _Noraru sarei vi mi_ asks
+how to say the thing in question; _vaei saruero ia vonarei sai norue_ asks what
+this is called. _Vaei mi varaei_ with a rising tone asks “really, is that true?”
 
 ## Script and Literacy
 
@@ -6861,10 +6843,10 @@ Port Kalihari retains perhaps 70% of Interior Kalihari vocabulary; the remaining
 Geographic and cultural separation has produced subtle but noticeable dialects:
 
 - **Interior High Speech** (the interior): Purest form, slowest pronunciation, most conservative grammar. Considered the prestige dialect by Kaliharans.
-- **Coastal variants**: Faster speech, incorporation of Valtari elements, slightly simplified verb forms. Regional ports ([[place-ilovanu|Ilovanu]], [[place-vashuran|Vashurán]]) have their own coastal flavors.
-- **Sacred register**: Employed in rituals and formal contexts. More archaic verb forms, elevated vocabulary, exaggerated tonal patterns.
+- **Coastal variants**: Faster speech and Valtari loanwords. Regional ports ([[place-ilovanu|Ilovanu]], [[place-vashuran|Vashurán]]) have their own coastal flavors.
+- **Sacred register**: Employed in rituals and formal contexts. Old words, elevated vocabulary, exaggerated tonal patterns.
 
-A trader from Ilovanu speaking Kalihari will sound notably different from an interior elder—one sounds practical and modern, the other ceremonial and ancient.
+A trader from Ilovanu sounds practical and modern beside an interior elder, whose Kalihari sounds ceremonial and ancient.
 
 ## Sample Phrases
 
@@ -6936,7 +6918,7 @@ Inside a Kaliharan house, a long given name is not said in full. A woman named _
 
 The household name is formed by rule:
 
-1. **Count the syllables of the given name.** Follow the vowel groups in [[doc-prnncthlrn|Pronouncing Thalorna]]: the Kalihari pairs _ai_, _ei_ and _ou_ count as one syllable each, read from the left. Other adjacent vowels, including _ao_, _ae_ and _oa_, are said apart. _Ilavoani_ is five syllables (i-la-vo-a-ni); _Theivoanei_ is four (thei-vo-a-nei).
+1. **Count the syllables of the given name.** Follow the vowel groups in [[doc-prnncthlrn|Pronouncing Thalorna]]: the Kalihari pairs _ai_ and _ei_ count as one syllable each, read from the left. Other adjacent vowels, including _ao_, _ae_ and _oa_, are said apart. _Ilavoani_ is five syllables (i-la-vo-a-ni); _Theivoanei_ is four (thei-vo-a-nei).
 2. **Only a name of four syllables or more can have a household name.** A name of three or fewer is already the length a household says, and everyone uses it whole: _Kulanei_ has no household name. _Avaelith_ (a-va-e-lith) gives _Vaelith_, and _Theivoanei_ gives _Voanei_.
 3. **Cut at the second-to-last syllable.** That syllable carries the stress, and the household name runs from its consonant to the end of the name: _Marivano_ (ma-ri-va-no) gives _Vano_.
 4. **Where that syllable is a bare vowel, reach back to the nearest syllable that opens on a consonant.** _Oruanei_ (o-ru-a-nei) gives _Ruanei_. If that is the first syllable, the name is used whole and has no separate household name: _Thaeori_ (tha-e-o-ri) stays _Thaeori_.
@@ -6965,11 +6947,11 @@ Nothing is added. A household name takes no ending, no doubled syllable and no e
 
 The household name belongs to the house. In the interior that is the mother's line; in the ports it is whichever house a person was raised in. Kin use it, and so do those raised under the same roof. It is spoken only: the full name opens every account a Kaliharan holds, is recited in the household's and the lineage's memory, and is the only name a council or a custodian uses. Household names repeat freely from one house to the next—there are a great many _Vori_ on the island—which troubles nobody, because the name is never used where two houses meet.
 
-An outsider who uses a household name is claiming a place in the house that he does not have. Between Kaliharans this is presumption of the same kind as unsolicited explanation, and it is answered the same way: with the full name, said back, and nothing more. A foreigner is not told the household name at all; a port Kaliharan who deals with foreigners gives a Valtari trade name and keeps both Kalihari names for his own people.
+An outsider who uses a household name is claiming a place in the house that he does not have. Between Kaliharans this is presumption of the same kind as unsolicited explanation, and it is answered the same way: with the full name, said back, and nothing more. A foreigner is not told the household name at all.
 
 ### Port Variants
 
-Coastal Kaliharans in port cities sometimes adopt Valtari trade names alongside their true Kalihari names, similar to the merchant tradition. However, true Kaliharans consider their Kalihari name sacred and reserve it for family and intimate contexts.
+A port Kaliharan who deals with foreigners gives them a Valtari trade name. The trade name serves on the quays and in foreign ledgers. The given and lineage names serve among Kaliharans, and the household name stays inside the house.
 
 ## Name Lists
 
@@ -6984,13 +6966,6 @@ Avaelith Kuethani Mahilua Reithova Thaelani Inovari Luavethei Koatheni Vaeluani 
 ### Lineage Names
 
 Ithavanu—"still water" Koamanei—"deep root" Theiluori—"bright canopy" Marivoel—"warm stone" Naothuri—"green wind" Reiluvao—"old vine" Avothani—"high ridge" Kuethori—"swift current" Thavoeli—"broad leaf" Luanithei—"dawn fire" Vaelukoa—"coral shore" Ithorinu—"rain song" Koathevoi—"dark soil" Theinuvael—"silver mist" Marithoa—"river bend" Naelithuri—"tall fern" Reikovael—"red earth" Avoluthei—"cloud pass" Kuomanei—"sleeping mountain" Thavurithei—"tide pool" Luakovan—"sun path" Ithevanoa—"mossy stone" Koaluthei—"thunder root" Narivothei—"clear spring" Maethukoa—"wild orchid" Theilavori—"wet season" Reithovani—"black sand" Avonithei—"star current" Kuathivel—"deep forest" Tavunithei—"bird call"
-
-## External References
-
-- Kalihari Names (lineage and personal naming conventions)
-- Thári-vaan cosmology and the island's inherited account
-- Interior records and oral traditions
-- Port city trade documents and mixed-language records
 
 ## Kalihari Lexicon {#lexicon}
 
@@ -7096,7 +7071,7 @@ The register below holds every name of every note on the island of Kalihara. A n
 ```sql
 SELECT CASE kind WHEN 'folders' THEN 'folder' WHEN 'cultures' THEN 'culture' WHEN 'parents' THEN 'parent' WHEN 'addresses' THEN 'address' END AS "Kind",
        string_agg('`' || CASE WHEN kind IN ('addresses', 'skip') THEN regexp_replace(value, '^thalorna-note-', '') WHEN kind IN ('paths', 'types') THEN value ELSE regexp_replace(value, '^thalorna-(?:note-[a-z]+-|none-folder-)', '') END || '`', ' ') AS "Value"
-FROM scope WHERE language = 'thalorna-note-skill-kalihrlng'
+FROM scope WHERE language = 'thalorna-note-skill-kalihrlng' AND kind <> 'skip'
 GROUP BY kind ORDER BY CASE kind WHEN 'folders' THEN 0 WHEN 'cultures' THEN 1 WHEN 'parents' THEN 2 WHEN 'addresses' THEN 3 END
 ```
 
