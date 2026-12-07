@@ -9308,21 +9308,21 @@ data:
     - {tag: other, meaning: a name in no tongue these pages name}
     - {tag: ancient, meaning: "a letter of ancient Vilari"}
   register:
-    - {name: Kalmethar Ronethen, tongue: vylari}
-    - {name: Tholmaros Kalmethis, tongue: vylari}
+    - {name: Kalmethar Ronethen, tongue: vylari, kind: given}
+    - {name: Tholmaros Kalmethis, tongue: vylari, kind: given}
     - {name: Varokh, tongue: vylari}
-    - {name: Yalzeme, tongue: vylari}
+    - {name: Yalzeme, tongue: vylari, kind: given}
     - {name: Yalzizon, tongue: vylari}
-    - {name: Nizelar, tongue: vylari}
+    - {name: Nizelar, tongue: vylari, kind: given}
     - {name: Taruzelia, tongue: vylari}
     - {name: Vilari, tongue: vylari}
     - {name: Karzen Ethlos Urzelthos, tongue: vylari}
     - {name: Felzen Hiltheren, tongue: vylari}
     - {name: Karsan Soldan Korvan, tongue: vylari}
     - {name: Pelsan Hilvan, tongue: vylari}
-    - {name: Kervaron, tongue: vylari}
+    - {name: Kervaron, tongue: vylari, kind: place}
     - {name: Thordimalon, tongue: vylari}
-    - {name: Revothar Baremzator, tongue: vylari}
+    - {name: Revothar Baremzator, tongue: vylari, kind: given}
     - {name: The Order, tongue: translation}
     - {name: The Arcane Order, tongue: translation}
     - {name: Kosthemos, tongue: vylari}
@@ -9444,96 +9444,96 @@ data:
     - {name: Officer of the Guard, tongue: translation}
     - {name: Watch-Captain, tongue: translation}
     - {name: Captain of the Palace Detail, tongue: translation}
-    - {name: Ailema, tongue: vylari}
-    - {name: Keramyes, tongue: vylari}
-    - {name: Branakis, tongue: vylari}
-    - {name: Kaseranis, tongue: vylari}
-    - {name: Branalenis, tongue: vylari}
-    - {name: Barkalas, tongue: vylari}
-    - {name: Kassa, tongue: vylari}
-    - {name: Verris, tongue: vylari}
+    - {name: Ailema, tongue: vylari, kind: given}
+    - {name: Keramyes, tongue: vylari, kind: byname}
+    - {name: Branakis, tongue: vylari, kind: given}
+    - {name: Kaseranis, tongue: vylari, kind: byname}
+    - {name: Branalenis, tongue: vylari, kind: given}
+    - {name: Barkalas, tongue: vylari, kind: byname}
+    - {name: Kassa, tongue: vylari, kind: given}
+    - {name: Verris, tongue: vylari, kind: byname}
     - {name: The Harbor Factor, tongue: translation}
     - {name: The Empire's Hand on the Southern Shore, tongue: translation}
-    - {name: Kivella, tongue: vylari}
-    - {name: Serenthis, tongue: vylari}
-    - {name: Domrithas, tongue: vylari}
-    - {name: Vishardas, tongue: vylari}
-    - {name: Erithon, tongue: vylari}
-    - {name: Uselindas, tongue: vylari}
-    - {name: Goremadanis, tongue: vylari}
-    - {name: Herendanis, tongue: vylari}
-    - {name: Harkis, tongue: vylari}
-    - {name: Baremides, tongue: vylari}
-    - {name: Kalestratos, tongue: vylari}
-    - {name: Zarkedis, tongue: vylari}
-    - {name: Koremdanis, tongue: vylari}
-    - {name: Barkratis, tongue: vylari}
-    - {name: Aimilon, tongue: vylari}
-    - {name: Visbari, tongue: vylari}
-    - {name: Lukeros, tongue: vylari}
-    - {name: Makithos, tongue: vylari}
-    - {name: Vanardis, tongue: vylari}
-    - {name: Mirene, tongue: vylari}
-    - {name: Kalethos, tongue: vylari}
+    - {name: Kivella, tongue: vylari, kind: given}
+    - {name: Serenthis, tongue: vylari, kind: byname}
+    - {name: Domrithas, tongue: vylari, kind: given}
+    - {name: Vishardas, tongue: vylari, kind: byname}
+    - {name: Erithon, tongue: vylari, kind: given}
+    - {name: Uselindas, tongue: vylari, kind: byname}
+    - {name: Goremadanis, tongue: vylari, kind: given}
+    - {name: Herendanis, tongue: vylari, kind: byname}
+    - {name: Harkis, tongue: vylari, kind: given}
+    - {name: Baremides, tongue: vylari, kind: byname}
+    - {name: Kalestratos, tongue: vylari, kind: given}
+    - {name: Zarkedis, tongue: vylari, kind: byname}
+    - {name: Koremdanis, tongue: vylari, kind: given}
+    - {name: Barkratis, tongue: vylari, kind: byname}
+    - {name: Aimilon, tongue: vylari, kind: given}
+    - {name: Visbari, tongue: vylari, kind: byname}
+    - {name: Lukeros, tongue: vylari, kind: given}
+    - {name: Makithos, tongue: vylari, kind: given}
+    - {name: Vanardis, tongue: vylari, kind: byname}
+    - {name: Mirene, tongue: vylari, kind: given}
+    - {name: Kalethos, tongue: vylari, kind: byname}
     - {name: The Mendicant Priestess of the Black Flame, tongue: translation}
-    - {name: Filezos, tongue: vylari}
-    - {name: Klethes, tongue: vylari}
+    - {name: Filezos, tongue: vylari, kind: given}
+    - {name: Klethes, tongue: vylari, kind: byname}
     - {name: The Fire-Sworn Strategist, tongue: translation}
-    - {name: Zadros, tongue: vylari}
-    - {name: Damates, tongue: vylari}
-    - {name: Zerofon, tongue: vylari}
-    - {name: Kalmakanes, tongue: vylari}
-    - {name: Arkalordas Kalmakanes, tongue: vylari}
-    - {name: Arzanalas Baredas, tongue: vylari}
-    - {name: Ashara Harordas, tongue: vylari}
-    - {name: Azato Damzanis, tongue: vylari}
-    - {name: Azendas Damator, tongue: vylari}
-    - {name: Brakos Harlanis, tongue: vylari}
-    - {name: Brazenlas Vanamyes, tongue: vylari}
-    - {name: Kegan Zerazendis, tongue: vylari}
-    - {name: Dekela Baremzates, tongue: vylari}
-    - {name: Garlindris Korazenis, tongue: vylari}
-    - {name: Gorazendis Bares, tongue: vylari}
-    - {name: Goremdanis Sonyardis, tongue: vylari}
-    - {name: Harekos Baremzator, tongue: vylari}
-    - {name: Harperos Varkratis, tongue: vylari}
-    - {name: Harfos Orkarenis, tongue: vylari}
-    - {name: Imarakis Zerazendis, tongue: vylari}
-    - {name: Kadmeros Harordis, tongue: vylari}
-    - {name: Kalendris Korkalenis, tongue: vylari}
-    - {name: Kesara Kaselmakis, tongue: vylari}
-    - {name: Lagora Kerazendis, tongue: vylari}
-    - {name: Lothona Harlanis, tongue: vylari}
-    - {name: Mentra Keramyes, tongue: vylari}
-    - {name: Mitharakis Gerazendis, tongue: vylari}
-    - {name: Piranes Zeralmakor, tongue: vylari}
-    - {name: Sifranos Varenlas, tongue: vylari}
-    - {name: Vanadis Kaseranis, tongue: vylari}
-    - {name: Zathron Kaseranis, tongue: vylari}
-    - {name: Zenokos Bardas, tongue: vylari}
+    - {name: Zadros, tongue: vylari, kind: given}
+    - {name: Damates, tongue: vylari, kind: byname}
+    - {name: Zerofon, tongue: vylari, kind: given}
+    - {name: Kalmakanes, tongue: vylari, kind: byname}
+    - {name: Arkalordas Kalmakanes, tongue: vylari, kind: given}
+    - {name: Arzanalas Baredas, tongue: vylari, kind: given}
+    - {name: Ashara Harordas, tongue: vylari, kind: given}
+    - {name: Azato Damzanis, tongue: vylari, kind: given}
+    - {name: Azendas Damator, tongue: vylari, kind: given}
+    - {name: Brakos Harlanis, tongue: vylari, kind: given}
+    - {name: Brazenlas Vanamyes, tongue: vylari, kind: given}
+    - {name: Kegan Zerazendis, tongue: vylari, kind: given}
+    - {name: Dekela Baremzates, tongue: vylari, kind: given}
+    - {name: Garlindris Korazenis, tongue: vylari, kind: given}
+    - {name: Gorazendis Bares, tongue: vylari, kind: given}
+    - {name: Goremdanis Sonyardis, tongue: vylari, kind: given}
+    - {name: Harekos Baremzator, tongue: vylari, kind: given}
+    - {name: Harperos Varkratis, tongue: vylari, kind: given}
+    - {name: Harfos Orkarenis, tongue: vylari, kind: given}
+    - {name: Imarakis Zerazendis, tongue: vylari, kind: given}
+    - {name: Kadmeros Harordis, tongue: vylari, kind: given}
+    - {name: Kalendris Korkalenis, tongue: vylari, kind: given}
+    - {name: Kesara Kaselmakis, tongue: vylari, kind: given}
+    - {name: Lagora Kerazendis, tongue: vylari, kind: given}
+    - {name: Lothona Harlanis, tongue: vylari, kind: given}
+    - {name: Mentra Keramyes, tongue: vylari, kind: given}
+    - {name: Mitharakis Gerazendis, tongue: vylari, kind: given}
+    - {name: Piranes Zeralmakor, tongue: vylari, kind: given}
+    - {name: Sifranos Varenlas, tongue: vylari, kind: given}
+    - {name: Vanadis Kaseranis, tongue: vylari, kind: given}
+    - {name: Zathron Kaseranis, tongue: vylari, kind: given}
+    - {name: Zenokos Bardas, tongue: vylari, kind: given}
     - {name: Vilérian, tongue: translation}
-    - {name: Elissara, tongue: vylari}
+    - {name: Elissara, tongue: vylari, kind: place}
     - {name: Tevran of Elissara, tongue: translation}
     - {name: Tevran Member, tongue: translation}
     - {name: Holkelros, tongue: vylari, built: ["hol-", kelros]}
     - {name: Keeper of the Light, tongue: translation}
     - {name: Kelros of the Watch, tongue: translation}
-    - {name: Zenothen Linthimis, tongue: vylari}
+    - {name: Zenothen Linthimis, tongue: vylari, kind: given}
     - {name: Seamen's Guild of Elissara, tongue: translation}
     - {name: The Seamen's Guild, tongue: translation}
     - {name: The Korvela, tongue: vylari, built: [korvela]}
     - {name: Hand, tongue: translation}
     - {name: Korvelos, tongue: vylari, built: ["korvel-", "-os"]}
     - {name: Marker, tongue: translation}
-    - {name: Volkema Satheris, tongue: vylari}
-    - {name: Iltheros Gurimandis, tongue: vylari}
-    - {name: Alessa, tongue: vylari}
-    - {name: Alessar, tongue: vylari}
-    - {name: Belekos, tongue: vylari}
-    - {name: Kalvaris, tongue: vylari}
-    - {name: Korvenara, tongue: vylari}
-    - {name: Lentora, tongue: vylari}
-    - {name: Ostenna, tongue: vylari}
+    - {name: Volkema Satheris, tongue: vylari, kind: given}
+    - {name: Iltheros Gurimandis, tongue: vylari, kind: given}
+    - {name: Alessa, tongue: vylari, kind: place}
+    - {name: Alessar, tongue: vylari, kind: place}
+    - {name: Belekos, tongue: vylari, kind: place}
+    - {name: Kalvaris, tongue: vylari, kind: place}
+    - {name: Korvenara, tongue: vylari, kind: place}
+    - {name: Lentora, tongue: vylari, kind: place}
+    - {name: Ostenna, tongue: vylari, kind: place}
     - {name: Province of Alessa, tongue: translation}
     - {name: Proscribed, tongue: translation}
     - {name: Slave, tongue: translation}
@@ -9551,9 +9551,9 @@ data:
     - {name: Pozerus, tongue: vylari}
     - {name: Tavemos, tongue: vylari}
     - {name: Zalvos, tongue: vylari}
-    - {name: Delara, tongue: vylari, built: [del-, -ara]}
-    - {name: Velisara, tongue: vylari}
-    - {name: Vennara, tongue: vylari}
+    - {name: Delara, tongue: vylari, kind: place, built: [del-, -ara]}
+    - {name: Velisara, tongue: vylari, kind: place}
+    - {name: Vennara, tongue: vylari, kind: place}
     - {name: The Vilérian Calendar, tongue: translation}
     - {name: Vilérian Reckoning, tongue: translation}
     - {name: Lizelandi, tongue: vylari, built: [lizel-, -andi]}
@@ -9632,95 +9632,95 @@ data:
     - {name: High Priest, tongue: translation}
     - {name: Royal Chaplain, tongue: translation}
     - {name: Inquisitor, tongue: translation}
-    - {name: Aravantara, tongue: vylari}
+    - {name: Aravantara, tongue: vylari, kind: place}
     - {name: Ashenmir, tongue: other}
-    - {name: Kervalara, tongue: vylari}
-    - {name: Kelborara, tongue: vylari}
-    - {name: Hilen, tongue: vylari}
-    - {name: Messora, tongue: vylari}
-    - {name: Olivenna, tongue: vylari}
+    - {name: Kervalara, tongue: vylari, kind: place}
+    - {name: Kelborara, tongue: vylari, kind: place}
+    - {name: Hilen, tongue: vylari, kind: place}
+    - {name: Messora, tongue: vylari, kind: place}
+    - {name: Olivenna, tongue: vylari, kind: place}
     - {name: Province of Hilen, tongue: translation}
-    - {name: Polthara, tongue: vylari, built: [polth-, -ara]}
-    - {name: Vindara, tongue: vylari}
-    - {name: Ombalon, tongue: vylari}
+    - {name: Polthara, tongue: vylari, kind: place, built: [polth-, -ara]}
+    - {name: Vindara, tongue: vylari, kind: place}
+    - {name: Ombalon, tongue: vylari, kind: place}
     - {name: Court of the Academy, tongue: translation}
-    - {name: Thaurzurgalis, tongue: vylari, built: [thaur-, zurgalis]}
+    - {name: Thaurzurgalis, tongue: vylari, kind: place, built: [thaur-, zurgalis]}
     - {name: The Guard Camp, tongue: translation}
-    - {name: Rathauna Melvar, tongue: vylari}
+    - {name: Rathauna Melvar, tongue: vylari, kind: place}
     - {name: The Racecourse, tongue: translation}
     - {name: Orzara City, tongue: translation}
-    - {name: Orzara, tongue: vylari, built: [orz-, -ara]}
+    - {name: Orzara, tongue: vylari, kind: place, built: [orz-, -ara]}
     - {name: The Great City, tongue: translation}
     - {name: Grand Orrery, tongue: translation}
     - {name: Mechanical Court, tongue: translation}
-    - {name: Palvar, tongue: vylari}
+    - {name: Palvar, tongue: vylari, kind: place}
     - {name: The Grand Palace, tongue: translation}
     - {name: Six Hills, tongue: translation}
     - {name: Theatre District, tongue: translation}
-    - {name: Arvel, tongue: vylari}
+    - {name: Arvel, tongue: vylari, kind: place}
     - {name: Eagle Hill, tongue: translation}
-    - {name: Selvin, tongue: vylari}
+    - {name: Selvin, tongue: vylari, kind: place}
     - {name: the Laurel, tongue: translation}
-    - {name: Antel, tongue: vylari}
+    - {name: Antel, tongue: vylari, kind: place}
     - {name: The Old Hill, tongue: translation}
     - {name: Necropolis of Orzara, tongue: translation}
     - {name: zemrolthauroi, tongue: vylari, built: ["zemrol-", thauros, "-oi"]}
     - {name: Keepers of the Vaults, tongue: translation}
-    - {name: Sarkena Dorekis, tongue: vylari, built: [sarkena, dorekis]}
+    - {name: Sarkena Dorekis, tongue: vylari, kind: place, built: [sarkena, dorekis]}
     - {name: Temple of the Twelve, tongue: translation}
-    - {name: Arvon, tongue: vylari}
+    - {name: Arvon, tongue: vylari, kind: place}
     - {name: Inner City, tongue: translation}
     - {name: Eagle City, tongue: translation}
-    - {name: Dolvar, tongue: vylari}
-    - {name: Zargonara, tongue: vylari}
-    - {name: Korras, tongue: vylari}
-    - {name: Moktur, tongue: vylari}
-    - {name: Milanthos, tongue: vylari}
+    - {name: Dolvar, tongue: vylari, kind: place}
+    - {name: Zargonara, tongue: vylari, kind: place}
+    - {name: Korras, tongue: vylari, kind: place}
+    - {name: Moktur, tongue: vylari, kind: place}
+    - {name: Milanthos, tongue: vylari, kind: place}
     - {name: Edrenburg, tongue: other}
     - {name: Pinnhald, tongue: other}
     - {name: Province of Moktur, tongue: translation}
-    - {name: Ulthora, tongue: vylari}
+    - {name: Ulthora, tongue: vylari, kind: place}
     - {name: Stennvold, tongue: other}
-    - {name: Tirellan, tongue: vylari}
-    - {name: Nartun, tongue: vylari}
+    - {name: Tirellan, tongue: vylari, kind: place}
+    - {name: Nartun, tongue: vylari, kind: place}
     - {name: Nartun Kingdom, tongue: translation}
     - {name: River Vilaris, tongue: translation}
-    - {name: Kozmai, tongue: vylari, built: [kozma, "-ai"]}
-    - {name: Sulkozma, tongue: vylari, built: ["sulk-", kozma]}
+    - {name: Kozmai, tongue: vylari, kind: place, built: [kozma, "-ai"]}
+    - {name: Sulkozma, tongue: vylari, kind: place, built: ["sulk-", kozma]}
     - {name: The Mouths, tongue: translation}
     - {name: The Reed Mouth, tongue: translation}
-    - {name: Soraks, tongue: vylari}
+    - {name: Soraks, tongue: vylari, kind: place}
     - {name: Bralvik, tongue: other:nordmal}
-    - {name: Ilthera Salken, tongue: vylari, built: [ilthera, salk-, -en]}
-    - {name: Sorima Salken, tongue: vylari, built: [sorima, salk-, -en]}
-    - {name: Holvethos Marendates, tongue: vylari, built: [holvethos, marend-, -ates]}
-    - {name: Zenothas Varelis, tongue: vylari, built: [zenoth-, -as, varel-, -is]}
+    - {name: Ilthera Salken, tongue: vylari, kind: given, built: [ilthera, salk-, -en]}
+    - {name: Sorima Salken, tongue: vylari, kind: given, built: [sorima, salk-, -en]}
+    - {name: Holvethos Marendates, tongue: vylari, kind: given, built: [holvethos, marend-, -ates]}
+    - {name: Zenothas Varelis, tongue: vylari, kind: given, built: [zenoth-, -as, varel-, -is]}
     - {name: The Winter of the Banked Fire, tongue: translation}
     - {name: The Burning of the Bay, tongue: translation}
     - {name: Hvirnmil's Door-Faring, tongue: translation}
-    - {name: Kastamar, tongue: vylari}
-    - {name: Tholkezora, tongue: vylari, built: [tholkez-, -ora]}
-    - {name: Delalara, tongue: vylari}
-    - {name: Volkemara, tongue: vylari, built: [volkem-, -ara]}
+    - {name: Kastamar, tongue: vylari, kind: place}
+    - {name: Tholkezora, tongue: vylari, kind: place, built: [tholkez-, -ora]}
+    - {name: Delalara, tongue: vylari, kind: place}
+    - {name: Volkemara, tongue: vylari, kind: place, built: [volkem-, -ara]}
     - {name: Province of Salkalon, tongue: translation}
-    - {name: Thremuzara, tongue: vylari, built: [thremuz-, -ara]}
-    - {name: Kurzalora, tongue: vylari, built: [kurzal-, -ora]}
-    - {name: Therkara, tongue: vylari}
-    - {name: Salkalon, tongue: vylari, built: [salk-, -alon]}
-    - {name: Nizelenna, tongue: vylari, built: [nizel-, -enna]}
-    - {name: Satherenna, tongue: vylari, built: [sater-, -enna]}
-    - {name: Zambelenna, tongue: vylari, built: [zambel-, -enna]}
-    - {name: Thersolenna, tongue: vylari, built: [thersol-, -enna]}
-    - {name: Tholmarenna, tongue: vylari, built: [tholmar-, -enna]}
-    - {name: Talothenna, tongue: vylari, built: [taloth-, -enna]}
-    - {name: Ornethenna, tongue: vylari, built: [orneth-, -enna]}
-    - {name: Palgezenna, tongue: vylari, built: [palgez-, -enna]}
-    - {name: Huradenna, tongue: vylari, built: [hurad-, -enna]}
-    - {name: Kedrilenna, tongue: vylari, built: [kedril-, -enna]}
-    - {name: Kalderenna, tongue: vylari, built: [kalder-, -enna]}
-    - {name: Dremenna, tongue: vylari, built: [drem-, -enna]}
-    - {name: Lenthizenna, tongue: vylari, built: [lenthiz-, -enna]}
-    - {name: Iltherenna, tongue: vylari, built: [ilther-, -enna]}
+    - {name: Thremuzara, tongue: vylari, kind: place, built: [thremuz-, -ara]}
+    - {name: Kurzalora, tongue: vylari, kind: place, built: [kurzal-, -ora]}
+    - {name: Therkara, tongue: vylari, kind: place}
+    - {name: Salkalon, tongue: vylari, kind: place, built: [salk-, -alon]}
+    - {name: Nizelenna, tongue: vylari, kind: place, built: [nizel-, -enna]}
+    - {name: Satherenna, tongue: vylari, kind: place, built: [sater-, -enna]}
+    - {name: Zambelenna, tongue: vylari, kind: place, built: [zambel-, -enna]}
+    - {name: Thersolenna, tongue: vylari, kind: place, built: [thersol-, -enna]}
+    - {name: Tholmarenna, tongue: vylari, kind: place, built: [tholmar-, -enna]}
+    - {name: Talothenna, tongue: vylari, kind: place, built: [taloth-, -enna]}
+    - {name: Ornethenna, tongue: vylari, kind: place, built: [orneth-, -enna]}
+    - {name: Palgezenna, tongue: vylari, kind: place, built: [palgez-, -enna]}
+    - {name: Huradenna, tongue: vylari, kind: place, built: [hurad-, -enna]}
+    - {name: Kedrilenna, tongue: vylari, kind: place, built: [kedril-, -enna]}
+    - {name: Kalderenna, tongue: vylari, kind: place, built: [kalder-, -enna]}
+    - {name: Dremenna, tongue: vylari, kind: place, built: [drem-, -enna]}
+    - {name: Lenthizenna, tongue: vylari, kind: place, built: [lenthiz-, -enna]}
+    - {name: Iltherenna, tongue: vylari, kind: place, built: [ilther-, -enna]}
     - {name: Viléria Region, tongue: translation}
     - {name: Vilérian Empire, tongue: translation}
     - {name: Orzas, tongue: vylari}
@@ -9889,9 +9889,9 @@ data:
     - {name: The Evening Songs, tongue: translation}
     - {name: The Songs from the Smoke Tower, tongue: translation}
     - {name: The Guardsmen, tongue: translation}
-    - {name: Torvel, tongue: vylari}
-    - {name: Mernel, tongue: vylari}
-    - {name: Nerval, tongue: vylari}
+    - {name: Torvel, tongue: vylari, kind: place}
+    - {name: Mernel, tongue: vylari, kind: place}
+    - {name: Nerval, tongue: vylari, kind: place}
     - {name: The Tevran, tongue: vylari}
     - {name: Banar, tongue: vylari}
     - {name: Devran, tongue: vylari}
@@ -9920,91 +9920,91 @@ data:
     - {name: Tramor, tongue: vylari}
     - {name: Kolsarnor, tongue: vylari}
     - {name: Limor, tongue: vylari}
-    - {name: Ankelos Satheris, tongue: vylari}
+    - {name: Ankelos Satheris, tongue: vylari, kind: given}
     - {name: Archimandrite Ankelos Satheris, tongue: translation}
-    - {name: Doros Melvarandis, tongue: vylari}
+    - {name: Doros Melvarandis, tongue: vylari, kind: given}
     - {name: Lord Doros, tongue: translation}
-    - {name: Eltheza Solterates, tongue: vylari}
+    - {name: Eltheza Solterates, tongue: vylari, kind: given}
     - {name: Captain Eltheza Solterates, tongue: translation}
-    - {name: Ganothis Dorandates, tongue: vylari}
+    - {name: Ganothis Dorandates, tongue: vylari, kind: given}
     - {name: Sergeant Ganothis Dorandates, tongue: translation}
     - {name: Sergeant Ganothis, tongue: translation}
-    - {name: Tharkos Tharozates, tongue: vylari}
+    - {name: Tharkos Tharozates, tongue: vylari, kind: given}
     - {name: Overseer Tharkos, tongue: translation}
-    - {name: Hiltheris Tholmaris, tongue: vylari}
+    - {name: Hiltheris Tholmaris, tongue: vylari, kind: given}
     - {name: Marendos Hiltheris Tholmaris, tongue: translation}
-    - {name: Ilthere Thalurates, tongue: vylari}
+    - {name: Ilthere Thalurates, tongue: vylari, kind: given}
     - {name: Lady Ilthere, tongue: translation}
-    - {name: Kaldrema Venthelis, tongue: vylari}
+    - {name: Kaldrema Venthelis, tongue: vylari, kind: given}
     - {name: High Priestess Kaldrema, tongue: translation}
-    - {name: Kalmethar Tharkis, tongue: vylari}
+    - {name: Kalmethar Tharkis, tongue: vylari, kind: given}
     - {name: Baron Kalmethar, tongue: translation}
-    - {name: Kauren Iltheris, tongue: vylari}
+    - {name: Kauren Iltheris, tongue: vylari, kind: given}
     - {name: Captain Kauren Iltheris, tongue: translation}
-    - {name: Kolsame Linthimis, tongue: vylari}
+    - {name: Kolsame Linthimis, tongue: vylari, kind: given}
     - {name: Commander Kolsame, tongue: translation}
-    - {name: Kiramos Talothates, tongue: vylari}
+    - {name: Kiramos Talothates, tongue: vylari, kind: given}
     - {name: Prince Kiramos, tongue: translation}
     - {name: Merchant Prince Kiramos, tongue: translation}
-    - {name: Korvathos Volkemates, tongue: vylari}
+    - {name: Korvathos Volkemates, tongue: vylari, kind: given}
     - {name: Lord Korvathos, tongue: translation}
-    - {name: Luvetha Holimandis, tongue: vylari}
-    - {name: Melvaris Tharkis, tongue: vylari}
+    - {name: Luvetha Holimandis, tongue: vylari, kind: given}
+    - {name: Melvaris Tharkis, tongue: vylari, kind: given}
     - {name: Marendos Melvaris, tongue: translation}
-    - {name: Nebralen Elthezis, tongue: vylari}
+    - {name: Nebralen Elthezis, tongue: vylari, kind: given}
     - {name: Captain Nebralen Elthezis, tongue: translation}
-    - {name: Nelama Pirkelis, tongue: vylari}
+    - {name: Nelama Pirkelis, tongue: vylari, kind: given}
     - {name: Merchant-Lady Nelama Pirkelis, tongue: translation}
     - {name: Merchant-Lady Nelama, tongue: translation}
-    - {name: Orthemis Korvathandis, tongue: vylari}
+    - {name: Orthemis Korvathandis, tongue: vylari, kind: given}
     - {name: Usa Orthemis Korvathandis, tongue: translation}
-    - {name: Pelerar Satheris, tongue: vylari}
+    - {name: Pelerar Satheris, tongue: vylari, kind: given}
     - {name: Swordmaster Pelerar, tongue: translation}
-    - {name: Pirkelar Revothandis, tongue: vylari}
+    - {name: Pirkelar Revothandis, tongue: vylari, kind: given}
     - {name: Village Elder Pirkelar, tongue: translation}
-    - {name: Pramiza Thelvaris, tongue: vylari}
+    - {name: Pramiza Thelvaris, tongue: vylari, kind: given}
     - {name: Lady Pramiza Thelvaris, tongue: translation}
-    - {name: Revotha Kalmethis, tongue: vylari}
+    - {name: Revotha Kalmethis, tongue: vylari, kind: given}
     - {name: Magistrate Revotha Kalmethis the Strict, tongue: translation}
     - {name: Magistrate Revotha, tongue: translation}
-    - {name: Ronethos Zurmelates, tongue: vylari}
+    - {name: Ronethos Zurmelates, tongue: vylari, kind: given}
     - {name: Field Investigator Ronethos Zurmelates, tongue: translation}
-    - {name: Sirema Linthimis, tongue: vylari}
+    - {name: Sirema Linthimis, tongue: vylari, kind: given}
     - {name: Mother Sirema, tongue: translation}
-    - {name: Solteros Brazemen, tongue: vylari}
+    - {name: Solteros Brazemen, tongue: vylari, kind: given}
     - {name: Captain Solteros Brazemen, tongue: translation}
-    - {name: Sorimar Ronethen, tongue: vylari}
+    - {name: Sorimar Ronethen, tongue: vylari, kind: given}
     - {name: Guild Master Sorimar Ronethen, tongue: translation}
-    - {name: Talothar Zenothenos, tongue: vylari}
+    - {name: Talothar Zenothenos, tongue: vylari, kind: given}
     - {name: Harbormaster Talothar, tongue: translation}
     - {name: Master Harbormaster Talothar, tongue: translation}
-    - {name: Thaluros Solterates, tongue: vylari}
+    - {name: Thaluros Solterates, tongue: vylari, kind: given}
     - {name: Master Scriptorium Director Thaluros Solterates, tongue: translation}
     - {name: Master Thaluros, tongue: translation}
-    - {name: Tharoza Talothates, tongue: vylari}
+    - {name: Tharoza Talothates, tongue: vylari, kind: given}
     - {name: Commander Tharoza, tongue: translation}
-    - {name: Thelvaros Barkratis, tongue: vylari}
+    - {name: Thelvaros Barkratis, tongue: vylari, kind: given}
     - {name: Lord Thelvaros Barkratis, tongue: translation}
-    - {name: Tholmarar Orthemandis, tongue: vylari}
+    - {name: Tholmarar Orthemandis, tongue: vylari, kind: given}
     - {name: Marendos Tholmarar Orthemandis, tongue: translation}
-    - {name: Varela Nebralandis, tongue: vylari}
+    - {name: Varela Nebralandis, tongue: vylari, kind: given}
     - {name: Sarnor Varela, tongue: translation}
-    - {name: Venthelen Kaldremis, tongue: vylari}
+    - {name: Venthelen Kaldremis, tongue: vylari, kind: given}
     - {name: Captain Kaldremis, tongue: translation}
-    - {name: Volkemar Zurmelates, tongue: vylari}
+    - {name: Volkemar Zurmelates, tongue: vylari, kind: given}
     - {name: Merchant Prince Volkemar Zurmelates, tongue: translation}
-    - {name: Zenothen Gurimandis, tongue: vylari}
+    - {name: Zenothen Gurimandis, tongue: vylari, kind: given}
     - {name: Brother Zenothen, tongue: translation}
-    - {name: Zetima Kolsamis, tongue: vylari}
+    - {name: Zetima Kolsamis, tongue: vylari, kind: given}
     - {name: Priestess Zetima, tongue: translation}
-    - {name: Zurmelos Orthemandis, tongue: vylari}
+    - {name: Zurmelos Orthemandis, tongue: vylari, kind: given}
     - {name: Captain Zurmelos, tongue: translation}
-    - {name: Teremos Zenothenos, tongue: vylari}
+    - {name: Teremos Zenothenos, tongue: vylari, kind: given}
     - {name: Marendos Teremos, tongue: translation}
-    - {name: Pirkelos Holimandis, tongue: vylari}
+    - {name: Pirkelos Holimandis, tongue: vylari, kind: given}
     - {name: Elder Pirkelos of Milanthos, tongue: translation}
     - {name: Elder Pirkelos, tongue: translation}
-    - {name: Sirethos Kolsamis, tongue: vylari}
+    - {name: Sirethos Kolsamis, tongue: vylari, kind: given}
     - {name: Blazewarden Sirethos, tongue: translation}
     - {name: Hamsarnor, tongue: vylari}
     - {name: Rozimoi, tongue: vylari}
@@ -10018,20 +10018,20 @@ data:
     - {name: Zulen Pirethos, tongue: vylari}
     - {name: Zulen Sideris, tongue: vylari}
     - {name: Zulen Zefaris, tongue: vylari}
-    - {name: Vilarpolthamis, tongue: vylari, built: ["vilar-", polthamis]}
-    - {name: Velmiros, tongue: vylari, built: [velmiros]}
-    - {name: Veldis, tongue: vylari, built: ["veld-", "-is"]}
+    - {name: Vilarpolthamis, tongue: vylari, kind: place, built: ["vilar-", polthamis]}
+    - {name: Velmiros, tongue: vylari, kind: place, built: [velmiros]}
+    - {name: Veldis, tongue: vylari, kind: byname, built: ["veld-", "-is"]}
     - {name: Melvaris Thradinis, tongue: vylari, built: [melvar, "-is", "thradin-", "-is"]}
     - {name: Peleris, tongue: vylari, built: ["peler-", "-is"]}
     - {name: Thauris, tongue: vylari, built: ["thaur-", "-is"]}
-    - {name: Ulmerkazthos, tongue: vylari, built: ["ulmer-", kazthos]}
-    - {name: Ankela Nebralandis, tongue: vylari}
+    - {name: Ulmerkazthos, tongue: vylari, kind: place, built: ["ulmer-", kazthos]}
+    - {name: Ankela Nebralandis, tongue: vylari, kind: given}
     - {name: High Hand Ankela, tongue: translation}
-    - {name: Solkimar Talothates, tongue: vylari}
+    - {name: Solkimar Talothates, tongue: vylari, kind: given}
     - {name: Tevraks Solkimar, tongue: translation}
     - {name: Platan District, tongue: translation}
     - {name: Grand Market, tongue: translation}
-    - {name: Delalon Melvar, tongue: vylari, built: ["del-", "-alon", melvar]}
+    - {name: Delalon Melvar, tongue: vylari, kind: place, built: ["del-", "-alon", melvar]}
     - {name: Wharves, tongue: translation}
     - {name: Scholars' District, tongue: translation}
     - {name: Gilded Quarter, tongue: translation}
@@ -10042,13 +10042,13 @@ data:
     - {name: The Smoke, tongue: translation}
     - {name: Karvuma, tongue: vylari, built: [karvuma]}
     - {name: The Steel Town, tongue: translation}
-    - {name: Thalbezara, tongue: vylari, built: ["thalbez-", "-ara"]}
+    - {name: Thalbezara, tongue: vylari, kind: place, built: ["thalbez-", "-ara"]}
     - {name: The Steel Guild, tongue: translation}
     - {name: Thalbezalon, tongue: vylari, built: ["thalbez-", "-alon"]}
-    - {name: Solkimos, tongue: vylari}
-    - {name: Lusar Solkimos, tongue: vylari}
+    - {name: Solkimos, tongue: vylari, kind: given}
+    - {name: Lusar Solkimos, tongue: vylari, kind: given}
     - {name: The Lusar, tongue: translation}
-    - {name: Thelvaran, tongue: vylari}
+    - {name: Thelvaran, tongue: vylari, kind: given}
     - {name: Sergeant Thelvaran, tongue: translation}
     - name: Thaurandon
       tongue: vylari
@@ -10073,54 +10073,118 @@ data:
     - {name: Sirethara, tongue: vylari, built: ["sireth-", "-ara"], gloss: river town}
     - {name: Kedrelara, tongue: vylari, built: ["kedrel-", "-ara"], gloss: wool town}
     - {name: Komrelenna, tongue: vylari, built: ["komrel-", "-enna"], gloss: villa estate}
-    - {name: Kalmethenna, tongue: vylari, built: ["kalmeth-", "-enna"], gloss: estate village}
+    - name: Kalmethenna
+      tongue: vylari
+      kind: place
+      built: ["kalmeth-", "-enna"]
+      gloss: estate village
     - {name: Nebralenna, tongue: vylari, built: ["nebral-", "-enna"], gloss: valley village}
     - {name: Gulmenna, tongue: vylari, built: ["gulm-", "-enna"], gloss: horse village}
     - {name: Thorgilenna, tongue: vylari, built: ["thorgil-", "-enna"], gloss: tower village}
     - {name: Delalenna, tongue: vylari, built: ["delal-", "-enna"], gloss: market village}
     - {name: Nekaimenna, tongue: vylari, built: ["nekaim-", "-enna"], gloss: shrine village}
     - {name: Karlenna, tongue: vylari, built: ["karl-", "-enna"], gloss: charcoal village}
-    - {name: Kalpezenna, tongue: vylari, built: ["kalpez-", "-enna"], gloss: gate village}
-    - {name: Kurzalenna, tongue: vylari, built: ["kurzal-", "-enna"], gloss: altar village}
-    - {name: Aistrenna, tongue: vylari, built: ["aistr-", "-enna"], gloss: north village}
-    - {name: Usralenna, tongue: vylari, built: ["usral-", "-enna"], gloss: oil village}
-    - {name: Lizelenna, tongue: vylari, built: ["lizel-", "-enna"], gloss: flower village}
-    - {name: Olthimenna, tongue: vylari, built: ["olthim-", "-enna"], gloss: garden village}
-    - {name: Zirenna, tongue: vylari, built: ["zir-", "-enna"], gloss: middle village}
-    - {name: Kolsamenna, tongue: vylari, built: ["kolsam-", "-enna"], gloss: harvest estate}
-    - {name: Elzenna, tongue: vylari, built: ["elz-", "-enna"], gloss: ash estate}
-    - {name: Grelthenna, tongue: vylari, built: ["grelth-", "-enna"], gloss: stag estate}
-    - {name: Talenna, tongue: vylari, built: ["tal-", "-enna"], gloss: stone estate}
-    - {name: Varthenna, tongue: vylari, built: ["varth-", "-enna"], gloss: ram stead}
-    - {name: Zurgalenna, tongue: vylari, built: ["zurgal-", "-enna"], gloss: camp village}
-    - {name: Ganothora, tongue: vylari, built: ["ganoth-", "-ora"], gloss: pass height}
-    - {name: Drekkarenna, tongue: vylari, gloss: "Drekkar's stead"}
-    - {name: Zedkarenna, tongue: vylari, built: ["zedkar-", "-enna"], gloss: "shepherd's stead"}
-    - {name: Nelvora, tongue: vylari, built: ["nelv-", "-ora"], gloss: cold height}
-    - {name: Selkorenna, tongue: vylari, built: ["selkor-", "-enna"], gloss: granary village}
-    - {name: Ulmerenna, tongue: vylari, built: ["ulmer-", "-enna"], gloss: water village}
-    - {name: Kormerenna, tongue: vylari, built: ["kormer-", "-enna"], gloss: wall village}
-    - {name: Yenthizenna, tongue: vylari, built: ["yenthiz-", "-enna"], gloss: wine estate}
-    - {name: Tibrenna, tongue: vylari}
-    - {name: Korennis, tongue: vylari}
-    - {name: Pradio, tongue: vylari}
-    - {name: Sennara, tongue: vylari}
-    - {name: Tarsenna, tongue: vylari}
-    - {name: Quirnis, tongue: vylari}
-    - {name: Ostrella, tongue: vylari}
-    - {name: Aravenna, tongue: vylari}
-    - {name: Kaldóvia, tongue: vylari}
-    - {name: Vellora, tongue: vylari}
-    - {name: Kalvenna, tongue: vylari}
-    - {name: Marenna, tongue: vylari}
-    - {name: Tallenza, tongue: vylari}
-    - {name: Oksenna, tongue: vylari}
-    - {name: Harvenna, tongue: vylari}
-    - {name: Winnara, tongue: vylari}
-    - {name: Yormalenna, tongue: vylari}
-    - {name: Ronalenna, tongue: vylari}
-    - {name: Klivenna, tongue: vylari}
-    - {name: Nelamenna, tongue: vylari}
+    - name: Kalpezenna
+      tongue: vylari
+      kind: place
+      built: ["kalpez-", "-enna"]
+      gloss: gate village
+    - name: Kurzalenna
+      tongue: vylari
+      kind: place
+      built: ["kurzal-", "-enna"]
+      gloss: altar village
+    - name: Aistrenna
+      tongue: vylari
+      kind: place
+      built: ["aistr-", "-enna"]
+      gloss: north village
+    - name: Usralenna
+      tongue: vylari
+      kind: place
+      built: ["usral-", "-enna"]
+      gloss: oil village
+    - name: Lizelenna
+      tongue: vylari
+      kind: place
+      built: ["lizel-", "-enna"]
+      gloss: flower village
+    - name: Olthimenna
+      tongue: vylari
+      kind: place
+      built: ["olthim-", "-enna"]
+      gloss: garden village
+    - {name: Zirenna, tongue: vylari, kind: place, built: ["zir-", "-enna"], gloss: middle village}
+    - name: Kolsamenna
+      tongue: vylari
+      kind: place
+      built: ["kolsam-", "-enna"]
+      gloss: harvest estate
+    - {name: Elzenna, tongue: vylari, kind: place, built: ["elz-", "-enna"], gloss: ash estate}
+    - name: Grelthenna
+      tongue: vylari
+      kind: place
+      built: ["grelth-", "-enna"]
+      gloss: stag estate
+    - {name: Talenna, tongue: vylari, kind: place, built: ["tal-", "-enna"], gloss: stone estate}
+    - {name: Varthenna, tongue: vylari, kind: place, built: ["varth-", "-enna"], gloss: ram stead}
+    - name: Zurgalenna
+      tongue: vylari
+      kind: place
+      built: ["zurgal-", "-enna"]
+      gloss: camp village
+    - name: Ganothora
+      tongue: vylari
+      kind: place
+      built: ["ganoth-", "-ora"]
+      gloss: pass height
+    - {name: Drekkarenna, tongue: vylari, kind: place, gloss: "Drekkar's stead"}
+    - name: Zedkarenna
+      tongue: vylari
+      kind: place
+      built: ["zedkar-", "-enna"]
+      gloss: "shepherd's stead"
+    - {name: Nelvora, tongue: vylari, kind: place, built: ["nelv-", "-ora"], gloss: cold height}
+    - name: Selkorenna
+      tongue: vylari
+      kind: place
+      built: ["selkor-", "-enna"]
+      gloss: granary village
+    - name: Ulmerenna
+      tongue: vylari
+      kind: place
+      built: ["ulmer-", "-enna"]
+      gloss: water village
+    - name: Kormerenna
+      tongue: vylari
+      kind: place
+      built: ["kormer-", "-enna"]
+      gloss: wall village
+    - name: Yenthizenna
+      tongue: vylari
+      kind: place
+      built: ["yenthiz-", "-enna"]
+      gloss: wine estate
+    - {name: Tibrenna, tongue: vylari, kind: place}
+    - {name: Korennis, tongue: vylari, kind: place}
+    - {name: Pradio, tongue: vylari, kind: place}
+    - {name: Sennara, tongue: vylari, kind: place}
+    - {name: Tarsenna, tongue: vylari, kind: place}
+    - {name: Quirnis, tongue: vylari, kind: place}
+    - {name: Ostrella, tongue: vylari, kind: place}
+    - {name: Aravenna, tongue: vylari, kind: place}
+    - {name: Kaldóvia, tongue: vylari, kind: place}
+    - {name: Vellora, tongue: vylari, kind: place}
+    - {name: Kalvenna, tongue: vylari, kind: place}
+    - {name: Marenna, tongue: vylari, kind: place}
+    - {name: Tallenza, tongue: vylari, kind: place}
+    - {name: Oksenna, tongue: vylari, kind: place}
+    - {name: Harvenna, tongue: vylari, kind: place}
+    - {name: Winnara, tongue: vylari, kind: place}
+    - {name: Yormalenna, tongue: vylari, kind: place}
+    - {name: Ronalenna, tongue: vylari, kind: place}
+    - {name: Klivenna, tongue: vylari, kind: place}
+    - {name: Nelamenna, tongue: vylari, kind: place}
     - {name: Skarrholt, tongue: other}
     - {name: Vargmoot, tongue: other}
     - {name: Stennvik, tongue: other}

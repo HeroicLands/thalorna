@@ -7691,29 +7691,32 @@ data:
     - {name: silor, tongue: exonym:aelendi}
     - {name: Senalian, tongue: translation}
     - {name: senalo, tongue: senali, built: [senalo]}
-    - {name: haulonna, tongue: older}
+    - {name: haulonna, tongue: older, kind: place}
     - {name: haulonnaho, tongue: senali, built: [haulonna, -ho], gloss: in Haulonna}
     - {name: thalmdal, tongue: exonym:nordmal}
-    - {name: ansorutti lonkunto, tongue: senali, built: [ansoru, -tti, lonku, -nto]}
-    - {name: ansorula masserinto, tongue: senali, built: [ansoru, -la, masseri, -nto]}
+    - {name: ansorutti lonkunto, tongue: senali, kind: given, built: [ansoru, -tti, lonku, -nto]}
+    - {name: ansorula masserinto, tongue: senali, kind: given, built: [ansoru, -la, masseri, -nto]}
     - {name: Ansorula of Ethalosse, tongue: translation}
-    - {name: rukkola elvìrinte, tongue: senali, built: [rukko, -la, elvìri, -nte]}
-    - {name: seittavo nwominto, tongue: senali, built: [seitta, -vo, nwomi, -nto]}
-    - {name: sìlkele hallesinto, tongue: senali, built: [sìlke, -le, hallesi, -nto]}
-    - {name: ilkaivetti kelkasinto, tongue: senali, built: [ilkaive, -tti, kelkasi, -nto]}
-    - {name: seltula lorraminto, tongue: senali, built: [seltu, -la, lorrami, -nto]}
-    - {name: ilsettivo unturonto, tongue: senali, built: [ilsetti, -vo, unturo, -nto]}
-    - {name: orvakkatti nìlkinte, tongue: senali, built: [orvakka, -tti, nìlki, -nte]}
-    - {name: lauppivo solmerinto, tongue: senali, built: [lauppi, -vo, solmeri, -nto]}
-    - {name: saikila mollunto, tongue: senali, built: [saiki, -la, mollu, -nto]}
-    - {name: lirnavo porkinto, tongue: senali, built: [lirna, -vo, porki, -nto]}
-    - {name: sìrnele kalpinto, tongue: senali, built: [sìrne, -le, kalpi, -nto]}
-    - {name: raltila oltessanto, tongue: senali, built: [ralti, -la, oltessa, -nto]}
-    - {name: aldessevo lapurinto, tongue: senali, built: [aldesse, -vo, lapuri, -nto]}
-    - {name: issaltela liserinto, tongue: senali, built: [issalte, -la, liseri, -nto]}
-    - {name: auldivo sulmento, tongue: senali, built: [auldi, -vo, sulme, -nto]}
-    - {name: valkele rellìnte, tongue: senali, built: [valki, -le, rellì, -nte]}
-    - {name: sirmenne, tongue: older}
+    - {name: rukkola elvìrinte, tongue: senali, kind: given, built: [rukko, -la, elvìri, -nte]}
+    - {name: seittavo nwominto, tongue: senali, kind: given, built: [seitta, -vo, nwomi, -nto]}
+    - {name: sìlkele hallesinto, tongue: senali, kind: given, built: [sìlke, -le, hallesi, -nto]}
+    - name: ilkaivetti kelkasinto
+      tongue: senali
+      kind: given
+      built: [ilkaive, -tti, kelkasi, -nto]
+    - {name: seltula lorraminto, tongue: senali, kind: given, built: [seltu, -la, lorrami, -nto]}
+    - {name: ilsettivo unturonto, tongue: senali, kind: given, built: [ilsetti, -vo, unturo, -nto]}
+    - {name: orvakkatti nìlkinte, tongue: senali, kind: given, built: [orvakka, -tti, nìlki, -nte]}
+    - {name: lauppivo solmerinto, tongue: senali, kind: given, built: [lauppi, -vo, solmeri, -nto]}
+    - {name: saikila mollunto, tongue: senali, kind: given, built: [saiki, -la, mollu, -nto]}
+    - {name: lirnavo porkinto, tongue: senali, kind: given, built: [lirna, -vo, porki, -nto]}
+    - {name: sìrnele kalpinto, tongue: senali, kind: given, built: [sìrne, -le, kalpi, -nto]}
+    - {name: raltila oltessanto, tongue: senali, kind: given, built: [ralti, -la, oltessa, -nto]}
+    - {name: aldessevo lapurinto, tongue: senali, kind: given, built: [aldesse, -vo, lapuri, -nto]}
+    - {name: issaltela liserinto, tongue: senali, kind: given, built: [issalte, -la, liseri, -nto]}
+    - {name: auldivo sulmento, tongue: senali, kind: given, built: [auldi, -vo, sulme, -nto]}
+    - {name: valkele rellìnte, tongue: senali, kind: given, built: [valki, -le, rellì, -nte]}
+    - {name: sirmenne, tongue: older, kind: place}
     - {name: veldikko, tongue: senali, built: [veldi, -kko]}
     - {name: The God of Dreams, tongue: translation}
     - {name: aulveira, tongue: senali, built: [aulveira]}
@@ -7744,7 +7747,7 @@ data:
     - {name: Green Interior, tongue: translation}
     - {name: Guest-Right, tongue: translation}
     - {name: ellevirsa, tongue: senali, built: [ellevi, -rsa]}
-    - {name: nìlkitti esselinto, tongue: senali, built: [nìlki, -tti, esseli, -nto]}
+    - {name: nìlkitti esselinto, tongue: senali, kind: given, built: [nìlki, -tti, esseli, -nto]}
     - {name: The Oak-Warden's Sayings, tongue: translation}
     - {name: sorvel ortinnoren saunari, tongue: senali, built: [torvel, ortinno, -ren, saunari]}
     - {name: sorvel ortinno, tongue: senali, built: [torvel, ortinno]}
@@ -7754,73 +7757,79 @@ data:
     - name: olmasitti ropelinto torvelsa
       tongue: senali
       built: [olmasi, -tti, ropeli, -nto, torvel, -sa]
-    - {name: ilevala hwomanto, tongue: senali, built: [ileva, -la, hwoma, -nto]}
+    - {name: ilevala hwomanto, tongue: senali, kind: given, built: [ileva, -la, hwoma, -nto]}
     - {name: ollevikko, tongue: senali, built: [ollevi, -kko]}
     - {name: The Lament of Haulonna, tongue: translation}
     - {name: haulonnaren neltava, tongue: senali}
     - {name: hlusmil svartrunar, tongue: exonym:nordmal}
-    - {name: pelvaila pelvainto, tongue: senali, built: [pelvai, -la, pelvai, -nto]}
-    - {name: pelvaila, tongue: senali, built: [pelvai, -la]}
-    - {name: kinsatti hallesinto, tongue: senali, built: [kinsa, -tti, hallesi, -nto]}
-    - {name: kinsatti, tongue: senali, built: [kinsa, -tti]}
-    - {name: kelkasitta nwominto, tongue: senali, built: [kelkasi, -tta, nwomi, -nto]}
-    - {name: kelkasitta, tongue: senali, built: [kelkasi, -tta]}
-    - {name: toimuvo sulmento, tongue: senali, built: [toimu, -vo, sulme, -nto]}
-    - {name: toimuvo, tongue: senali, built: [toimu, -vo]}
-    - {name: porkila ilevanto, tongue: senali, built: [porki, -la, ileva, -nto]}
-    - {name: porkila, tongue: senali, built: [porki, -la]}
-    - {name: ropelinto, tongue: senali, built: [ropeli, -nto]}
-    - {name: lorraminto, tongue: senali, built: [lorrami, -nto]}
-    - {name: lovanto, tongue: senali, built: [lova, -nto]}
-    - {name: hìssente, tongue: senali, built: [hìsse, -nte]}
-    - {name: tellakinto, tongue: senali, built: [tellaki, -nto]}
-    - {name: olmasinto, tongue: senali, built: [olmasi, -nto]}
-    - {name: eilavanto, tongue: senali, built: [eilava, -nto]}
-    - {name: nìlkinte, tongue: senali, built: [nìlki, -nte]}
-    - {name: mollunto, tongue: senali, built: [mollu, -nto]}
-    - {name: esselinto, tongue: senali, built: [esseli, -nto]}
-    - {name: kilpente, tongue: senali, built: [kilpe, -nte]}
+    - {name: pelvaila pelvainto, tongue: senali, kind: given, built: [pelvai, -la, pelvai, -nto]}
+    - {name: pelvaila, tongue: senali, kind: given, built: [pelvai, -la]}
+    - {name: kinsatti hallesinto, tongue: senali, kind: given, built: [kinsa, -tti, hallesi, -nto]}
+    - {name: kinsatti, tongue: senali, kind: given, built: [kinsa, -tti]}
+    - {name: kelkasitta nwominto, tongue: senali, kind: given, built: [kelkasi, -tta, nwomi, -nto]}
+    - {name: kelkasitta, tongue: senali, kind: given, built: [kelkasi, -tta]}
+    - {name: toimuvo sulmento, tongue: senali, kind: given, built: [toimu, -vo, sulme, -nto]}
+    - {name: toimuvo, tongue: senali, kind: given, built: [toimu, -vo]}
+    - {name: porkila ilevanto, tongue: senali, kind: given, built: [porki, -la, ileva, -nto]}
+    - {name: porkila, tongue: senali, kind: given, built: [porki, -la]}
+    - {name: ropelinto, tongue: senali, kind: given, built: [ropeli, -nto]}
+    - {name: lorraminto, tongue: senali, kind: byname, built: [lorrami, -nto]}
+    - {name: lovanto, tongue: senali, kind: byname, built: [lova, -nto]}
+    - {name: hìssente, tongue: senali, kind: byname, built: [hìsse, -nte]}
+    - {name: tellakinto, tongue: senali, kind: byname, built: [tellaki, -nto]}
+    - {name: olmasinto, tongue: senali, kind: byname, built: [olmasi, -nto]}
+    - {name: eilavanto, tongue: senali, kind: byname, built: [eilava, -nto]}
+    - {name: nìlkinte, tongue: senali, kind: byname, built: [nìlki, -nte]}
+    - {name: mollunto, tongue: senali, kind: byname, built: [mollu, -nto]}
+    - {name: esselinto, tongue: senali, kind: byname, built: [esseli, -nto]}
+    - {name: kilpente, tongue: senali, kind: byname, built: [kilpe, -nte]}
     - {name: lonkunto, tongue: senali, built: [lonku, -nto]}
     - {name: The Gathering on the End, tongue: translation}
     - {name: oltandiren aulirakko, tongue: senali, built: [oltandi, -ren, aulira, -kko]}
-    - {name: tellakitta eilavanto, tongue: senali, built: [tellaki, -tta, eilava, -nto]}
-    - {name: tellakitta, tongue: senali, built: [tellaki, -tta]}
-    - {name: rellìtti sìllente, tongue: senali, built: [rellì, -tti, sìlle, -nte]}
-    - {name: lentila talvento, tongue: senali, built: [lenti, -la, talve, -nto]}
-    - {name: hìssetti toimunto, tongue: senali, built: [hìsse, -tti, toimu, -nto]}
+    - name: tellakitta eilavanto
+      tongue: senali
+      kind: given
+      built: [tellaki, -tta, eilava, -nto]
+    - {name: tellakitta, tongue: senali, kind: given, built: [tellaki, -tta]}
+    - {name: rellìtti sìllente, tongue: senali, kind: given, built: [rellì, -tti, sìlle, -nte]}
+    - {name: lentila talvento, tongue: senali, kind: given, built: [lenti, -la, talve, -nto]}
+    - {name: hìssetti toimunto, tongue: senali, kind: given, built: [hìsse, -tti, toimu, -nto]}
     - {name: The Long Road, tongue: translation}
     - {name: tirvali, tongue: senali, built: [tirvali]}
-    - {name: tirvalitta solmerinto, tongue: senali, built: [tirvali, -tta, solmeri, -nto]}
-    - {name: tirvalitta, tongue: senali, built: [tirvali, -tta]}
-    - {name: tirvalitta tirvali, tongue: senali, built: [tirvali, -tta, tirvali]}
+    - name: tirvalitta solmerinto
+      tongue: senali
+      kind: given
+      built: [tirvali, -tta, solmeri, -nto]
+    - {name: tirvalitta, tongue: senali, kind: given, built: [tirvali, -tta]}
+    - {name: tirvalitta tirvali, tongue: senali, kind: given, built: [tirvali, -tta, tirvali]}
     - {name: The Praise of the One Who Stays, tongue: translation}
     - {name: sendeppinnoren tellame, tongue: senali, built: [sendeppinno, -ren, tellame]}
-    - {name: lapurinto, tongue: senali, built: [lapuri, -nto]}
-    - {name: kalpinto, tongue: senali, built: [kalpi, -nto]}
-    - {name: nuuvanto, tongue: senali, built: [nuuva, -nto]}
-    - {name: unturonto, tongue: senali, built: [unturo, -nto]}
+    - {name: lapurinto, tongue: senali, kind: byname, built: [lapuri, -nto]}
+    - {name: kalpinto, tongue: senali, kind: byname, built: [kalpi, -nto]}
+    - {name: nuuvanto, tongue: senali, kind: byname, built: [nuuva, -nto]}
+    - {name: unturonto, tongue: senali, kind: byname, built: [unturo, -nto]}
     - {name: The Asking, tongue: translation}
-    - {name: hauletta, tongue: senali, built: [haule, -tta]}
-    - {name: lauva, tongue: older}
+    - {name: hauletta, tongue: senali, kind: given, built: [haule, -tta]}
+    - {name: lauva, tongue: older, kind: given}
     - {name: pilme, tongue: senali, built: [pilme]}
     - {name: lonku, tongue: senali, built: [lonku]}
-    - {name: mallonna, tongue: older}
-    - {name: tehì, tongue: senali, built: [tehì]}
-    - {name: talve, tongue: senali, built: [talve]}
-    - {name: aelirosse, tongue: senali}
-    - {name: etalosse, tongue: senali}
+    - {name: mallonna, tongue: older, kind: place}
+    - {name: tehì, tongue: senali, kind: place, built: [tehì]}
+    - {name: talve, tongue: senali, kind: place, built: [talve]}
+    - {name: aelirosse, tongue: senali, kind: place}
+    - {name: etalosse, tongue: senali, kind: place}
     - {name: ethalosse, tongue: exonym:elavendri}
     - {name: serentale, tongue: senali}
     - {name: serenthale, tongue: exonym:elavendri}
-    - {name: seirasto, tongue: senali, built: [seira, -sto]}
+    - {name: seirasto, tongue: senali, kind: place, built: [seira, -sto]}
     - {name: vyerka, tongue: senali}
     - {name: dhargan, tongue: exonym:aelendi}
     - {name: nela, tongue: exonym:aelendi}
     - {name: nelgan, tongue: exonym:aelendi}
     - {name: tena, tongue: exonym:aelendi}
-    - {name: hersellonku, tongue: senali, built: [hersel, lonku]}
-    - {name: lirnasto, tongue: senali, built: [lirna, -sto]}
-    - {name: ilkaivesto, tongue: senali, built: [ilkaive, -sto]}
+    - {name: hersellonku, tongue: senali, kind: place, built: [hersel, lonku]}
+    - {name: lirnasto, tongue: senali, kind: place, built: [lirna, -sto]}
+    - {name: ilkaivesto, tongue: senali, kind: place, built: [ilkaive, -sto]}
     - {name: lonkunno, tongue: senali, built: [lonku, -nno]}
     - {name: The Keeper of the Wood, tongue: translation}
     - {name: issaltenno, tongue: senali, built: [issalte, -nno]}
@@ -7833,75 +7842,97 @@ data:
     - {name: hemmikanno, tongue: senali, built: [hemmika, -nno]}
     - {name: The Keeper of the Marsh, tongue: translation}
     - {name: lonkwolmarna, tongue: senali, built: [lonkwolmarna]}
-    - {name: oltessala esselinto, tongue: senali, built: [oltessa, -la, esseli, -nto]}
-    - {name: hallesitti eilavanto, tongue: senali, built: [hallesi, -tti, eilava, -nto]}
-    - {name: kelkasivo tellakinto, tongue: senali, built: [kelkasi, -vo, tellaki, -nto]}
-    - {name: selkitte ilevanto, tongue: senali, built: [selki, -tte, ileva, -nto]}
-    - {name: unturovo kilpente, tongue: senali, built: [unturo, -vo, kilpe, -nte]}
-    - {name: lovatta hìssente, tongue: senali, built: [lova, -tta, hìsse, -nte]}
-    - {name: solmerivo nuuvanto, tongue: senali, built: [solmeri, -vo, nuuva, -nto]}
-    - {name: sorvelitta kersonto, tongue: senali, built: [sorveli, -tta, kerso, -nto]}
-    - {name: hapirivo vessonto, tongue: senali, built: [hapiri, -vo, vesso, -nto]}
-    - {name: kolpavo haltunto, tongue: senali, built: [kolpa, -vo, haltu, -nto]}
-    - {name: lauhitta peskonto, tongue: senali, built: [lauhi, -tta, pesko, -nto]}
-    - {name: auverila halkorinto, tongue: senali, built: [auveri, -la, halkori, -nto]}
-    - {name: hellurivo tolkunto, tongue: senali, built: [helluri, -vo, tolku, -nto]}
-    - {name: nantorutta hummarinto, tongue: senali, built: [nantoru, -tta, hummari, -nto]}
-    - {name: kelsipavo kossanto, tongue: senali, built: [kelsipa, -vo, kossa, -nto]}
-    - {name: ruvalitta nurellanto, tongue: senali, built: [ruvali, -tta, nurella, -nto]}
-    - {name: pallevotta kossanto, tongue: senali, built: [pallevo, -tta, kossa, -nto]}
-    - {name: tessikala velliranto, tongue: senali, built: [tessika, -la, vellira, -nto]}
-    - {name: ennumivo sepullanto, tongue: senali, built: [ennumi, -vo, sepulla, -nto]}
-    - {name: aspelitti hirsunto, tongue: senali, built: [aspeli, -tti, hirsu, -nto]}
-    - {name: miskotta okkelanto, tongue: senali, built: [misko, -tta, okkela, -nto]}
-    - {name: ulpesavo velliranto, tongue: senali, built: [ulpesa, -vo, vellira, -nto]}
-    - {name: ossendatta haundento, tongue: senali, built: [ossenda, -tta, haunde, -nto]}
-    - {name: seltavo ommottinto, tongue: senali, built: [selta, -vo, ommotti, -nto]}
-    - {name: hìrretti nelminto, tongue: senali, built: [hìrre, -tti, nelmi, -nto]}
-    - {name: seippela lanteppinto, tongue: senali, built: [seippe, -la, lanteppi, -nto]}
-    - {name: eikkala vettisento, tongue: senali, built: [eikka, -la, vettise, -nto]}
-    - {name: rìssetti loussinto, tongue: senali, built: [rìsse, -tti, loussi, -nto]}
-    - {name: ellinela tunnevinto, tongue: senali, built: [elline, -la, tunnevi, -nto]}
-    - {name: huvettavo tìrkente, tongue: senali, built: [huvetta, -vo, tìrke, -nte]}
-    - {name: nelpela aunekkento, tongue: senali, built: [nelpe, -la, aunekke, -nto]}
-    - {name: lernuvo vaultinto, tongue: senali, built: [lernu, -vo, vaulti, -nto]}
+    - {name: oltessala esselinto, tongue: senali, kind: given, built: [oltessa, -la, esseli, -nto]}
+    - name: hallesitti eilavanto
+      tongue: senali
+      kind: given
+      built: [hallesi, -tti, eilava, -nto]
+    - name: kelkasivo tellakinto
+      tongue: senali
+      kind: given
+      built: [kelkasi, -vo, tellaki, -nto]
+    - {name: selkitte ilevanto, tongue: senali, kind: given, built: [selki, -tte, ileva, -nto]}
+    - {name: unturovo kilpente, tongue: senali, kind: given, built: [unturo, -vo, kilpe, -nte]}
+    - {name: lovatta hìssente, tongue: senali, kind: given, built: [lova, -tta, hìsse, -nte]}
+    - {name: solmerivo nuuvanto, tongue: senali, kind: given, built: [solmeri, -vo, nuuva, -nto]}
+    - {name: sorvelitta kersonto, tongue: senali, kind: given, built: [sorveli, -tta, kerso, -nto]}
+    - {name: hapirivo vessonto, tongue: senali, kind: given, built: [hapiri, -vo, vesso, -nto]}
+    - {name: kolpavo haltunto, tongue: senali, kind: given, built: [kolpa, -vo, haltu, -nto]}
+    - {name: lauhitta peskonto, tongue: senali, kind: given, built: [lauhi, -tta, pesko, -nto]}
+    - {name: auverila halkorinto, tongue: senali, kind: given, built: [auveri, -la, halkori, -nto]}
+    - {name: hellurivo tolkunto, tongue: senali, kind: given, built: [helluri, -vo, tolku, -nto]}
+    - name: nantorutta hummarinto
+      tongue: senali
+      kind: given
+      built: [nantoru, -tta, hummari, -nto]
+    - {name: kelsipavo kossanto, tongue: senali, kind: given, built: [kelsipa, -vo, kossa, -nto]}
+    - name: ruvalitta nurellanto
+      tongue: senali
+      kind: given
+      built: [ruvali, -tta, nurella, -nto]
+    - {name: pallevotta kossanto, tongue: senali, kind: given, built: [pallevo, -tta, kossa, -nto]}
+    - name: tessikala velliranto
+      tongue: senali
+      kind: given
+      built: [tessika, -la, vellira, -nto]
+    - {name: ennumivo sepullanto, tongue: senali, kind: given, built: [ennumi, -vo, sepulla, -nto]}
+    - {name: aspelitti hirsunto, tongue: senali, kind: given, built: [aspeli, -tti, hirsu, -nto]}
+    - {name: miskotta okkelanto, tongue: senali, kind: given, built: [misko, -tta, okkela, -nto]}
+    - {name: ulpesavo velliranto, tongue: senali, kind: given, built: [ulpesa, -vo, vellira, -nto]}
+    - name: ossendatta haundento
+      tongue: senali
+      kind: given
+      built: [ossenda, -tta, haunde, -nto]
+    - {name: seltavo ommottinto, tongue: senali, kind: given, built: [selta, -vo, ommotti, -nto]}
+    - {name: hìrretti nelminto, tongue: senali, kind: given, built: [hìrre, -tti, nelmi, -nto]}
+    - name: seippela lanteppinto
+      tongue: senali
+      kind: given
+      built: [seippe, -la, lanteppi, -nto]
+    - {name: eikkala vettisento, tongue: senali, kind: given, built: [eikka, -la, vettise, -nto]}
+    - {name: rìssetti loussinto, tongue: senali, kind: given, built: [rìsse, -tti, loussi, -nto]}
+    - {name: ellinela tunnevinto, tongue: senali, kind: given, built: [elline, -la, tunnevi, -nto]}
+    - {name: huvettavo tìrkente, tongue: senali, kind: given, built: [huvetta, -vo, tìrke, -nte]}
+    - {name: nelpela aunekkento, tongue: senali, kind: given, built: [nelpe, -la, aunekke, -nto]}
+    - {name: lernuvo vaultinto, tongue: senali, kind: given, built: [lernu, -vo, vaulti, -nto]}
     - name: lanteppivo ìlkenne
       tongue: senali
+      kind: given
       built: [lanteppi, -vo, ìlkenne]
       gloss: "a river, the one who crosses"
     - {name: tilvaisto, tongue: senali, built: [tilvai, -sto]}
     - {name: tilvainno, tongue: senali, built: [tilvai, -nno]}
     - {name: helsaisto, tongue: senali, built: [helsai, -sto]}
     - {name: helsainno, tongue: senali, built: [helsai, -nno]}
-    - {name: saikisto, tongue: senali, built: [saiki, -sto]}
+    - {name: saikisto, tongue: senali, kind: place, built: [saiki, -sto]}
     - {name: Enclave of Tilvaisto, tongue: translation}
     - {name: The Place of the Seam of Light, tongue: translation}
     - {name: The Keeper of the Seam of Light, tongue: translation}
     - {name: Enclave of Helsaisto, tongue: translation}
     - {name: The Place of Shade, tongue: translation}
     - {name: The Keeper of the Shade, tongue: translation}
-    - {name: nelpesto, tongue: senali, built: [nelpe, -sto]}
+    - {name: nelpesto, tongue: senali, kind: place, built: [nelpe, -sto]}
     - {name: nelpenno, tongue: senali, built: [nelpe, -nno]}
-    - {name: eikkasto, tongue: senali, built: [eikka, -sto]}
+    - {name: eikkasto, tongue: senali, kind: place, built: [eikka, -sto]}
     - {name: eikkanno, tongue: senali, built: [eikka, -nno]}
-    - {name: orvakkasto, tongue: senali, built: [orvakka, -sto]}
+    - {name: orvakkasto, tongue: senali, kind: place, built: [orvakka, -sto]}
     - {name: orvakkanno, tongue: senali, built: [orvakka, -nno]}
-    - {name: nuuvatta talvento, tongue: senali, built: [nuuva, -tta, talve, -nto]}
-    - {name: tirvalivo lapurinto, tongue: senali, built: [tirvali, -vo, lapuri, -nto]}
-    - {name: lorramila nwominto, tongue: senali, built: [lorrami, -la, nwomi, -nto]}
-    - {name: kelkasila pelvainto, tongue: senali, built: [kelkasi, -la, pelvai, -nto]}
-    - {name: toimuvo ressinto, tongue: senali, built: [toimu, -vo, ressi, -nto]}
-    - {name: esselitta toimunto, tongue: senali, built: [esseli, -tta, toimu, -nto]}
-    - {name: unturotti olmasinto, tongue: senali, built: [unturo, -tti, olmasi, -nto]}
-    - {name: lapurila nuuvanto, tongue: senali, built: [lapuri, -la, nuuva, -nto]}
-    - {name: hwomatta kalpinto, tongue: senali, built: [hwoma, -tta, kalpi, -nto]}
-    - {name: almaritti unturonto, tongue: senali, built: [almari, -tti, unturo, -nto]}
-    - {name: porkitta lorraminto, tongue: senali, built: [porki, -tta, lorrami, -nto]}
-    - {name: molluvo kelkasinto, tongue: senali, built: [mollu, -vo, kelkasi, -nto]}
-    - {name: nuuvala hwomanto, tongue: senali, built: [nuuva, -la, hwoma, -nto]}
-    - {name: kalpitti lovanto, tongue: senali, built: [kalpi, -tti, lova, -nto]}
-    - {name: lantavola almarinto, tongue: senali, built: [lantavo, -la, almari, -nto]}
-    - {name: kalpisto, tongue: senali, built: [kalpi, -sto]}
+    - {name: nuuvatta talvento, tongue: senali, kind: given, built: [nuuva, -tta, talve, -nto]}
+    - {name: tirvalivo lapurinto, tongue: senali, kind: given, built: [tirvali, -vo, lapuri, -nto]}
+    - {name: lorramila nwominto, tongue: senali, kind: given, built: [lorrami, -la, nwomi, -nto]}
+    - {name: kelkasila pelvainto, tongue: senali, kind: given, built: [kelkasi, -la, pelvai, -nto]}
+    - {name: toimuvo ressinto, tongue: senali, kind: given, built: [toimu, -vo, ressi, -nto]}
+    - {name: esselitta toimunto, tongue: senali, kind: given, built: [esseli, -tta, toimu, -nto]}
+    - {name: unturotti olmasinto, tongue: senali, kind: given, built: [unturo, -tti, olmasi, -nto]}
+    - {name: lapurila nuuvanto, tongue: senali, kind: given, built: [lapuri, -la, nuuva, -nto]}
+    - {name: hwomatta kalpinto, tongue: senali, kind: given, built: [hwoma, -tta, kalpi, -nto]}
+    - {name: almaritti unturonto, tongue: senali, kind: given, built: [almari, -tti, unturo, -nto]}
+    - {name: porkitta lorraminto, tongue: senali, kind: given, built: [porki, -tta, lorrami, -nto]}
+    - {name: molluvo kelkasinto, tongue: senali, kind: given, built: [mollu, -vo, kelkasi, -nto]}
+    - {name: nuuvala hwomanto, tongue: senali, kind: given, built: [nuuva, -la, hwoma, -nto]}
+    - {name: kalpitti lovanto, tongue: senali, kind: given, built: [kalpi, -tti, lova, -nto]}
+    - {name: lantavola almarinto, tongue: senali, kind: given, built: [lantavo, -la, almari, -nto]}
+    - {name: kalpisto, tongue: senali, kind: place, built: [kalpi, -sto]}
     - {name: Enclave of Nelpesto, tongue: translation}
     - {name: The Place of Herbs, tongue: translation}
     - {name: The Keeper of the Herbs, tongue: translation}
@@ -7914,27 +7945,30 @@ data:
     - {name: The Place of Pale Wood, tongue: translation}
     - {name: solmeristo, tongue: senali, built: [solmeri, -sto]}
     - {name: talvesto, tongue: senali, built: [talve, -sto]}
-    - {name: lauppisto, tongue: senali, built: [lauppi, -sto]}
+    - {name: lauppisto, tongue: senali, kind: place, built: [lauppi, -sto]}
     - {name: The Place of the Smell of Rain, tongue: translation}
     - {name: The Place of the Low Fog, tongue: translation}
     - {name: The Place of Leaves, tongue: translation}
     - {name: solmerinno, tongue: senali, built: [solmeri, -nno]}
     - {name: talvenno, tongue: senali, built: [talve, -nno]}
-    - {name: tellakila hummarinto, tongue: senali, built: [tellaki, -la, hummari, -nto]}
-    - {name: ilevatti solmerinto, tongue: senali, built: [ileva, -tti, solmeri, -nto]}
-    - {name: kinsavo tolkunto, tongue: senali, built: [kinsa, -vo, tolku, -nto]}
-    - {name: lonkula lapurinto, tongue: senali, built: [lonku, -la, lapuri, -nto]}
-    - {name: sulmetta kossanto, tongue: senali, built: [sulme, -tta, kossa, -nto]}
-    - {name: olmarnala talvento, tongue: senali, built: [olmarna, -la, talve, -nto]}
-    - {name: ressitti pelvainto, tongue: senali, built: [ressi, -tti, pelvai, -nto]}
-    - {name: lonkutti nurellanto, tongue: senali, built: [lonku, -tti, nurella, -nto]}
-    - {name: talvela sìllente, tongue: senali, built: [talve, -la, sìlle, -nte]}
-    - {name: hwomala liserinto, tongue: senali, built: [hwoma, -la, liseri, -nto]}
+    - name: tellakila hummarinto
+      tongue: senali
+      kind: given
+      built: [tellaki, -la, hummari, -nto]
+    - {name: ilevatti solmerinto, tongue: senali, kind: given, built: [ileva, -tti, solmeri, -nto]}
+    - {name: kinsavo tolkunto, tongue: senali, kind: given, built: [kinsa, -vo, tolku, -nto]}
+    - {name: lonkula lapurinto, tongue: senali, kind: given, built: [lonku, -la, lapuri, -nto]}
+    - {name: sulmetta kossanto, tongue: senali, kind: given, built: [sulme, -tta, kossa, -nto]}
+    - {name: olmarnala talvento, tongue: senali, kind: given, built: [olmarna, -la, talve, -nto]}
+    - {name: ressitti pelvainto, tongue: senali, kind: given, built: [ressi, -tti, pelvai, -nto]}
+    - {name: lonkutti nurellanto, tongue: senali, kind: given, built: [lonku, -tti, nurella, -nto]}
+    - {name: talvela sìllente, tongue: senali, kind: given, built: [talve, -la, sìlle, -nte]}
+    - {name: hwomala liserinto, tongue: senali, kind: given, built: [hwoma, -la, liseri, -nto]}
     - {name: Enclave of Solmeristo, tongue: translation}
     - {name: The Keeper of the Smell of Rain, tongue: translation}
     - {name: Enclave of Talvesto, tongue: translation}
     - {name: The Keeper of the Low Fog, tongue: translation}
-    - {name: ilevanto, tongue: senali, built: [ileva, -nto]}
+    - {name: ilevanto, tongue: senali, kind: byname, built: [ileva, -nto]}
   negation: {particle: ahi, mutation: wearing}
   naming: {shapes: [{of: given, syllables: {min: 2, max: 4}}]}
   retired:

@@ -5617,11 +5617,11 @@ data:
     - {tag: exonym:<tongue>, meaning: "a name another people gives, in the tongue named"}
     - {tag: kept, meaning: a name that stands outside the three tongues by the owner's ruling}
   register:
-    - {name: Aghris, tongue: helonic}
-    - {name: Arsos, tongue: helonic}
-    - {name: Frelos, tongue: helonic}
+    - {name: Aghris, tongue: helonic, kind: given}
+    - {name: Arsos, tongue: helonic, kind: given}
+    - {name: Frelos, tongue: helonic, kind: given}
     - {name: Academy of Knowledge, tongue: translation}
-    - {name: Adhélimis Ghotones, tongue: helonic}
+    - {name: Adhélimis Ghotones, tongue: helonic, kind: given}
     - {name: Admiral Dómirtha Habines, tongue: translation}
     - {name: Admiral Yulizehran Kalkakit, tongue: translation}
     - {name: Advocate Kezvunena Nomismakit, tongue: translation}
@@ -5631,9 +5631,9 @@ data:
     - {name: Ághrazur Pirgikot, tongue: byzarian, built: [ághr-, -azur, pirg-, -íkot]}
     - {name: Alikos, tongue: byzarian}
     - {name: Ambarena Linakit, tongue: byzarian}
-    - {name: Amithara Bisanis, tongue: helonic}
+    - {name: Amithara Bisanis, tongue: helonic, kind: given}
     - {name: Ammethea, tongue: helonic, built: [ammethin, -ea], gloss: sand place}
-    - {name: Ánevira Tabires, tongue: helonic, built: [ánev-, -ira, tabir-, -es]}
+    - {name: Ánevira Tabires, tongue: helonic, kind: given, built: [ánev-, -ira, tabir-, -es]}
     - {name: Anevlofos, tongue: helonic, built: [ánev-, lof-, -os], gloss: wind hill}
     - {name: Arsir Rabekara Neorikot, tongue: translation}
     - {name: Arsir Thérores Safithos, tongue: translation}
@@ -5644,8 +5644,8 @@ data:
     - {name: Arkhea, tongue: byzarian}
     - {name: Árshazur, tongue: byzarian, built: [ársh-, -azur]}
     - {name: Oshira, tongue: bethuan}
-    - {name: Athenikos, tongue: helonic}
-    - {name: Bákion Jamiros, tongue: helonic}
+    - {name: Athenikos, tongue: helonic, kind: place}
+    - {name: Bákion Jamiros, tongue: helonic, kind: given}
     - {name: Baron Lopebáz Halikot, tongue: translation}
     - {name: Bazebos, tongue: byzarian}
     - {name: Bazia, tongue: byzarian}
@@ -5666,7 +5666,7 @@ data:
     - {name: Bruzanaz Ghigidek, tongue: byzarian}
     - {name: Bufomazul Charzilzát, tongue: byzarian}
     - {name: Bugon Vodidek, tongue: byzarian}
-    - {name: Bulelon Hadrikes, tongue: helonic}
+    - {name: Bulelon Hadrikes, tongue: helonic, kind: given}
     - {name: Bulides, tongue: byzarian, built: [bul-, -ides]}
     - {name: Bizaria Adventurer's Guide, tongue: translation}
     - {name: Bizaria Region, tongue: translation}
@@ -5689,8 +5689,8 @@ data:
     - {name: Captain Zhambelikos Kitvarzát, tongue: translation}
     - {name: Captain-General Ruzhvelana Korikot, tongue: translation}
     - {name: Cartographer Fruzukáz Selvazhazát, tongue: translation}
-    - {name: Khankhor Gharithos, tongue: helonic}
-    - {name: Khánnaon Habiles, tongue: helonic}
+    - {name: Khankhor Gharithos, tongue: helonic, kind: given}
+    - {name: Khánnaon Habiles, tongue: helonic, kind: given}
     - {name: Krisamar, tongue: byzarian}
     - {name: City-State of Kostaros, tongue: translation}
     - {name: City-States of Helionis, tongue: translation}
@@ -5700,15 +5700,15 @@ data:
     - {name: Council of Twelve of Bizaris, tongue: translation}
     - {name: Dalveshikos Brirorash, tongue: byzarian}
     - {name: Damáklios, tongue: byzarian}
-    - {name: Dámasun, tongue: helonic}
-    - {name: Daminea, tongue: helonic}
+    - {name: Dámasun, tongue: helonic, kind: given}
+    - {name: Daminea, tongue: helonic, kind: place}
     - {name: Dekheghash Pilikot, tongue: byzarian}
     - {name: Desuvin Gharazur, tongue: byzarian}
     - {name: Dezhbalea Argirakit, tongue: byzarian}
-    - {name: Dókhares Fadiros, tongue: helonic}
+    - {name: Dókhares Fadiros, tongue: helonic, kind: given}
     - {name: Dókhehran, tongue: byzarian, built: [dókh-, -éhran]}
-    - {name: Dómirtha Habines, tongue: helonic}
-    - {name: Dorasia Rakhrides, tongue: helonic}
+    - {name: Dómirtha Habines, tongue: helonic, kind: given}
+    - {name: Dorasia Rakhrides, tongue: helonic, kind: given}
     - {name: Dorashkar, tongue: byzarian, built: [dorash-, -kar]}
     - {name: Dragorahre Eriakit, tongue: byzarian}
     - {name: Drazha, tongue: byzarian}
@@ -5716,7 +5716,7 @@ data:
     - {name: Drimikot, tongue: byzarian, built: [drym-, -íkot]}
     - {name: Duchess Ginehran Krizusidek, tongue: translation}
     - {name: Duke Dekheghash Pilikot, tongue: translation}
-    - {name: Dumares Rafiros, tongue: helonic}
+    - {name: Dumares Rafiros, tongue: helonic, kind: given}
     - {name: Eastern March, tongue: translation}
     - {name: Elaisfrelos, tongue: helonic, built: [elaís-, frél-, -os], gloss: olive shore}
     - {name: Elaiskrenos, tongue: helonic, built: [elaís-, kren-, -os], gloss: olive spring}
@@ -5726,7 +5726,10 @@ data:
     - {name: Elder Chelvazeon Pedinikot, tongue: translation}
     - {name: Elspeth Rowen, tongue: translation}
     - {name: Epistémion, tongue: helonic, built: [epistém-, -ion]}
-    - {name: Érkhiros Ghanides, tongue: helonic, built: [érkh-, -ir, -os, ghan-, -ides]}
+    - name: Érkhiros Ghanides
+      tongue: helonic
+      kind: given
+      built: [érkh-, -ir, -os, ghan-, -ides]
     - {name: Eutalash, tongue: byzarian, built: [euthál-, -ash]}
     - {name: Father Trokhazul Petrikot, tongue: translation}
     - {name: Fefes, tongue: byzarian}
@@ -5737,17 +5740,17 @@ data:
     - {name: Frolázira Fabidek, tongue: byzarian}
     - {name: Fruzukáz Selvazhazát, tongue: byzarian}
     - {name: Fileze, tongue: byzarian, built: [fil-, -éze]}
-    - {name: Gáberos Khaddaris, tongue: helonic}
+    - {name: Gáberos Khaddaris, tongue: helonic, kind: given}
     - {name: Gavios, tongue: byzarian}
-    - {name: Ghalirea, tongue: helonic}
-    - {name: Gharidos Murades, tongue: helonic}
-    - {name: Ghéranira Rafiros, tongue: helonic, built: [ghéran-, -ira, rafir-, -os]}
-    - {name: Ghérvanos Gharidís, tongue: helonic, built: [ghérvan-, -os, gharidís]}
+    - {name: Ghalirea, tongue: helonic, kind: place}
+    - {name: Gharidos Murades, tongue: helonic, kind: given}
+    - {name: Ghéranira Rafiros, tongue: helonic, kind: given, built: [ghéran-, -ira, rafir-, -os]}
+    - {name: Ghérvanos Gharidís, tongue: helonic, kind: given, built: [ghérvan-, -os, gharidís]}
     - {name: Ghesáz Vughash, tongue: byzarian}
-    - {name: Ghígnaros Makithon, tongue: helonic}
+    - {name: Ghígnaros Makithon, tongue: helonic, kind: given}
     - {name: Ghodia Elaiakit, tongue: byzarian}
     - {name: Ghofa, tongue: byzarian}
-    - {name: Gholaron, tongue: helonic}
+    - {name: Gholaron, tongue: helonic, kind: byname}
     - {name: Ghorigios Pedinikot, tongue: byzarian}
     - {name: Ghimaráhr, tongue: byzarian, built: [ghimar-, -áhr]}
     - {name: Ginehran Krizusidek, tongue: byzarian}
@@ -5758,12 +5761,12 @@ data:
     - {name: Guild Master Frolázira Fabidek, tongue: translation}
     - {name: Guild Master Vokhiásh Loridek, tongue: translation}
     - {name: Guild Master Zhambelina Keramakit, tongue: translation}
-    - {name: Habidon Ghanides, tongue: helonic}
-    - {name: Hadrithon, tongue: helonic}
-    - {name: Helionis, tongue: helonic}
+    - {name: Habidon Ghanides, tongue: helonic, kind: given}
+    - {name: Hadrithon, tongue: helonic, kind: place}
+    - {name: Helionis, tongue: helonic, kind: place}
     - {name: Helionis Adventurer's Guide, tongue: translation}
     - {name: Helionite, tongue: helonic}
-    - {name: Hellád, tongue: helonic}
+    - {name: Hellád, tongue: helonic, kind: place}
     - {name: Hellád Region, tongue: translation}
     - {name: Helládian, tongue: helonic}
     - {name: Helonik, tongue: translation}
@@ -5790,14 +5793,14 @@ data:
     - {name: Incantation Sideris, tongue: translation}
     - {name: Incantation Zefaris, tongue: translation}
     - {name: Ithrea, tongue: helonic, built: [ithr-, -ea], gloss: fire place}
-    - {name: Jadharos Basiron, tongue: helonic}
-    - {name: Jalimea, tongue: helonic}
+    - {name: Jadharos Basiron, tongue: helonic, kind: given}
+    - {name: Jalimea, tongue: helonic, kind: place}
     - {name: Jamithon, tongue: bethuan}
-    - {name: Júbenos Safithes, tongue: helonic}
+    - {name: Júbenos Safithes, tongue: helonic, kind: given}
     - {name: Júthara, tongue: bethuan}
     - {name: Kafelea, tongue: helonic, built: [kafel-, -ea], gloss: smoke place}
     - {name: Kalida, tongue: byzarian}
-    - {name: Kalidria, tongue: helonic}
+    - {name: Kalidria, tongue: helonic, kind: place}
     - {name: Karvashena Halikot, tongue: byzarian}
     - {name: Karvashikos Margarakit, tongue: byzarian}
     - {name: Karvashion, tongue: byzarian, built: [karvash, -ion]}
@@ -5806,9 +5809,9 @@ data:
     - {name: Kepikot, tongue: byzarian, built: [kep-, -íkot]}
     - {name: Kezhvalikos Bolalidek, tongue: byzarian}
     - {name: Kezvunena Nomismakit, tongue: byzarian}
-    - {name: Khaddaria, tongue: helonic}
-    - {name: Khalidra, tongue: helonic}
-    - {name: Khasidon, tongue: helonic}
+    - {name: Khaddaria, tongue: helonic, kind: place}
+    - {name: Khalidra, tongue: helonic, kind: byname}
+    - {name: Khasidon, tongue: helonic, kind: place}
     - {name: Khemlofos, tongue: helonic, built: [khem-, lof-, -os], gloss: storm hill}
     - {name: Kelilazul Frizipáhr, tongue: byzarian}
     - {name: Kezoton Trosuskar, tongue: byzarian}
@@ -5819,7 +5822,7 @@ data:
     - {name: Klorea, tongue: helonic, built: [klorir, -ea], gloss: green place}
     - {name: Knight of the Black Flame, tongue: translation}
     - {name: Konethea, tongue: helonic, built: [koneth-, -ea], gloss: dust place}
-    - {name: Korinthea, tongue: helonic}
+    - {name: Korinthea, tongue: helonic, kind: place}
     - {name: Kostaros, tongue: byzarian}
     - {name: Kostaros District, tongue: translation}
     - {name: Kourkásios, tongue: byzarian}
@@ -5851,7 +5854,7 @@ data:
     - {name: Lofáhr, tongue: byzarian, built: [lof-, -áhr]}
     - {name: Lofanthia, tongue: helonic, built: [lof-, ánth-, -ia], gloss: hill bloom}
     - {name: Lokios, tongue: byzarian}
-    - {name: Lomaris Umarides, tongue: helonic}
+    - {name: Lomaris Umarides, tongue: helonic, kind: given}
     - {name: Lopebáz Halikot, tongue: byzarian}
     - {name: Lord Arsir Krorighos Gharazur, tongue: translation}
     - {name: Lord Belzurion Vughash, tongue: translation}
@@ -5868,9 +5871,9 @@ data:
     - {name: Marendos Zevidin Zhevranzát, tongue: translation}
     - {name: Marendos Amithara Bisanis, tongue: translation}
     - {name: Magistracy of Thálassos, tongue: translation}
-    - {name: Mákrion Nafrines, tongue: helonic}
+    - {name: Mákrion Nafrines, tongue: helonic, kind: given}
     - {name: Manedes, tongue: byzarian}
-    - {name: Máravion Sarinos, tongue: helonic}
+    - {name: Máravion Sarinos, tongue: helonic, kind: given}
     - {name: Marshfeld, tongue: translation}
     - {name: Master Cartographer Kelilazul Frizipáhr, tongue: translation}
     - {name: Matriarchy of Bethua, tongue: translation}
@@ -5887,27 +5890,30 @@ data:
     - {name: Merchant-Lord Plasáhr Olkadakit, tongue: translation}
     - {name: Merchant-Master Sevrunai Sitakit, tongue: translation}
     - {name: Merchant-Prince Selvazhikon Zigakit, tongue: translation}
-    - {name: Métrantha Thamidon, tongue: helonic}
-    - {name: Métrimos Thálimides, tongue: helonic}
+    - {name: Métrantha Thamidon, tongue: helonic, kind: given}
+    - {name: Métrimos Thálimides, tongue: helonic, kind: given}
     - {name: Mivios, tongue: byzarian}
     - {name: Morzáhr, tongue: byzarian, built: [morz-, -áhr]}
     - {name: Mother Superior Hezogeze Sogipidek, tongue: translation}
-    - {name: Mirthana Kervanion, tongue: helonic, built: [mirthan-, -a, kervan-, -ion]}
-    - {name: Mirtelos, tongue: helonic}
-    - {name: Mubaria, tongue: helonic}
-    - {name: Nafrithos, tongue: helonic}
+    - name: Mirthana Kervanion
+      tongue: helonic
+      kind: given
+      built: [mirthan-, -a, kervan-, -ion]
+    - {name: Mirtelos, tongue: helonic, kind: place}
+    - {name: Mubaria, tongue: helonic, kind: place}
+    - {name: Nafrithos, tongue: helonic, kind: place}
     - {name: Naulakit, tongue: byzarian, built: [naul-, -ákit]}
     - {name: Navy of Bethua, tongue: translation}
     - {name: Nesharzát, tongue: byzarian, built: [neshar, -zát]}
     - {name: Nesthiros, tongue: byzarian, built: [nesthir, -os]}
     - {name: Neumenos, tongue: helonic, built: [neumenos]}
     - {name: Nevaria, tongue: helonic, built: [nevar-, -ia], gloss: new place}
-    - {name: Nevarina Habiles, tongue: helonic, built: [nevar-, -in, -a, habil-, -es]}
+    - {name: Nevarina Habiles, tongue: helonic, kind: given, built: [nevar-, -in, -a, habil-, -es]}
     - {name: Nevarlofos, tongue: helonic, built: [nevar-, lof-, -os], gloss: new hill}
-    - {name: Nimaris Tabinides, tongue: helonic}
+    - {name: Nimaris Tabinides, tongue: helonic, kind: given}
     - {name: Nomasáhr, tongue: byzarian, built: [nomas-, -áhr]}
     - {name: Northern March, tongue: translation}
-    - {name: Nubaris Jadiros, tongue: helonic}
+    - {name: Nubaris Jadiros, tongue: helonic, kind: given}
     - {name: Nikhtion, tongue: byzarian, built: [nikht-, -ion]}
     - {name: Órashion, tongue: byzarian, built: [órash-, -ion]}
     - {name: Órashkar, tongue: byzarian, built: [órash-, -kar]}
@@ -5922,7 +5928,7 @@ data:
     - {name: Pazhurena Gefirikot, tongue: byzarian}
     - {name: Pazhurikos Plekolidek, tongue: byzarian}
     - {name: Pédhinion, tongue: bethuan, built: [pédh-, -in, -ion]}
-    - {name: Pelagora, tongue: helonic}
+    - {name: Pelagora, tongue: helonic, kind: place}
     - {name: Pissakit, tongue: byzarian, built: [piss-, -ákit]}
     - {name: Plantash, tongue: byzarian, built: [plánth-, -ash]}
     - {name: Plasáhr Olkadakit, tongue: byzarian}
@@ -5935,8 +5941,8 @@ data:
     - {name: Rabekara Neorikot, tongue: byzarian}
     - {name: Raghumon Kregokhash, tongue: byzarian}
     - {name: Pirethos, tongue: helonic, built: [pirethos]}
-    - {name: Rakhimea Khalithon, tongue: helonic}
-    - {name: Rakiria, tongue: helonic}
+    - {name: Rakhimea Khalithon, tongue: helonic, kind: given}
+    - {name: Rakiria, tongue: helonic, kind: place}
     - {name: Rashira, tongue: bethuan}
     - {name: Ravenswood, tongue: translation}
     - {name: Rhezin Hidalis, tongue: helonic, built: [rhezin, hidalis]}
@@ -5945,11 +5951,11 @@ data:
     - {name: Rhezin Pirethos, tongue: helonic, built: [rhezin, pirethos]}
     - {name: Rhezin Sideris, tongue: helonic, built: [rhezin, sideris]}
     - {name: Rhezin Zefaris, tongue: helonic, built: [rhezin, zefaris]}
-    - {name: Rísakos Ibarithos, tongue: helonic}
+    - {name: Rísakos Ibarithos, tongue: helonic, kind: given}
     - {name: Rores, tongue: byzarian}
     - {name: Ruzhvelana Korikot, tongue: byzarian}
     - {name: Ruzhvelis Sapipidek, tongue: byzarian}
-    - {name: Sáferus Gholaris, tongue: helonic}
+    - {name: Sáferus Gholaris, tongue: helonic, kind: given}
     - {name: Safiron, tongue: bethuan}
     - {name: Sakozes, tongue: byzarian}
     - {name: Samarina, tongue: byzarian, built: [samar-, -ína]}
@@ -5963,11 +5969,11 @@ data:
     - {name: Siderakit, tongue: byzarian, built: [sider-, -ákit]}
     - {name: Sir Zekáz Trosuskar, tongue: translation}
     - {name: Sideris, tongue: helonic, built: [sideris]}
-    - {name: Sufanos, tongue: helonic}
+    - {name: Sufanos, tongue: helonic, kind: place}
     - {name: The Six Ways, tongue: translation}
-    - {name: Sotharion Khalithon, tongue: helonic}
+    - {name: Sotharion Khalithon, tongue: helonic, kind: given}
     - {name: Southern March, tongue: translation}
-    - {name: Sfradira Tabires, tongue: helonic, built: [sfrad-, -ira, tabir-, -es]}
+    - {name: Sfradira Tabires, tongue: helonic, kind: given, built: [sfrad-, -ira, tabir-, -es]}
     - {name: Sporpedhon, tongue: helonic, built: [spór-, pédh-, -on], gloss: sowing plain}
     - {name: Stemios, tongue: byzarian}
     - {name: Stenikot, tongue: byzarian, built: [sten-, -íkot]}
@@ -5976,11 +5982,11 @@ data:
     - {name: Superior Hezogeze Sogipidek, tongue: translation}
     - {name: Swordmaster Vesazáhr, tongue: translation}
     - {name: Swordmaster Vesazáhr Brirorash, tongue: translation}
-    - {name: Tabisa Marinades, tongue: helonic}
+    - {name: Tabisa Marinades, tongue: helonic, kind: given}
     - {name: Tálanira, tongue: bethuan, built: [tálan-, -ira]}
-    - {name: Talira Basiron, tongue: helonic}
-    - {name: Tamitha Jadurion, tongue: helonic}
-    - {name: Tázitha Ibarides, tongue: helonic}
+    - {name: Talira Basiron, tongue: helonic, kind: given}
+    - {name: Tamitha Jadurion, tongue: helonic, kind: given}
+    - {name: Tázitha Ibarides, tongue: helonic, kind: given}
     - {name: Charzilikon Drimikot, tongue: byzarian}
     - {name: Charzilina Zigakit, tongue: byzarian}
     - {name: Chelvazeon Pedinikot, tongue: byzarian}
@@ -6080,14 +6086,14 @@ data:
     - {name: The Warlords' Towers, tongue: translation}
     - {name: The Weighing at Krusteikhos, tongue: translation}
     - {name: The Wrestling at the Third Spring, tongue: translation}
-    - {name: Théldina, tongue: helonic, built: [théld-, -in, -a]}
-    - {name: Theradon, tongue: helonic}
-    - {name: Thérores Safithos, tongue: helonic}
+    - {name: Théldina, tongue: helonic, kind: given, built: [théld-, -in, -a]}
+    - {name: Theradon, tongue: helonic, kind: place}
+    - {name: Thérores Safithos, tongue: helonic, kind: given}
     - {name: Therislofos, tongue: helonic, built: [théris-, lof-, -os], gloss: reaping hill}
     - {name: Therispedhon, tongue: helonic, built: [théris-, pédh-, -on], gloss: reaping plain}
     - {name: Thessalon, tongue: byzarian}
     - {name: Timiakit, tongue: byzarian}
-    - {name: Thirenae, tongue: helonic}
+    - {name: Thirenae, tongue: helonic, kind: place}
     - {name: Tredis, tongue: byzarian}
     - {name: Trianthion, tongue: byzarian}
     - {name: Trokhazul Petrikot, tongue: byzarian}
@@ -6096,8 +6102,8 @@ data:
     - {name: Trupazios Dragidek, tongue: byzarian}
     - {name: Tulvazea Melitakit, tongue: byzarian}
     - {name: Tulvazikos Kezhvalzát, tongue: byzarian}
-    - {name: Tumaron, tongue: helonic}
-    - {name: Ussarea, tongue: helonic}
+    - {name: Tumaron, tongue: helonic, kind: place}
+    - {name: Ussarea, tongue: helonic, kind: place}
     - {name: Varzanes, tongue: byzarian}
     - {name: Veghekos, tongue: byzarian}
     - {name: Veridon, tongue: byzarian}
@@ -6110,9 +6116,9 @@ data:
     - {name: Zilakit, tongue: byzarian, built: [xyl-, -ákit]}
     - {name: Yevotash Nomismakit, tongue: byzarian}
     - {name: Yulizehran Kalkakit, tongue: byzarian}
-    - {name: Zádimeros Makithon, tongue: helonic}
+    - {name: Zádimeros Makithon, tongue: helonic, kind: given}
     - {name: Zapemes, tongue: byzarian}
-    - {name: Zarakia, tongue: helonic}
+    - {name: Zarakia, tongue: helonic, kind: place}
     - {name: Zekáz Trosuskar, tongue: byzarian}
     - {name: Zevidin Zhevranzát, tongue: byzarian}
     - {name: Zhambelikos Kitvarzát, tongue: byzarian}
@@ -6149,13 +6155,13 @@ data:
     - {name: Kofios Bolalidek, tongue: byzarian}
     - {name: Swordmaster Kofios the Undefeated, tongue: translation}
     - {name: Swordmaster Kofios, tongue: translation}
-    - {name: Lofiria Ghaliros, tongue: helonic}
+    - {name: Lofiria Ghaliros, tongue: helonic, kind: given}
     - {name: Arsir Lofiria, tongue: translation}
     - {name: Tabira Thamidon, tongue: bethuan}
     - {name: Tabira the Wise, tongue: translation}
-    - {name: Agelis, tongue: helonic}
-    - {name: Euthalos, tongue: helonic}
-    - {name: Ithros, tongue: helonic}
+    - {name: Agelis, tongue: helonic, kind: given}
+    - {name: Euthalos, tongue: helonic, kind: given}
+    - {name: Ithros, tongue: helonic, kind: given}
     - {name: Command of the Unpaid Fort, tongue: translation}
     - {name: The Fort's Commission, tongue: translation}
     - {name: Turned off the Pass, tongue: translation}
@@ -6173,13 +6179,13 @@ data:
     - {name: Thérisira, tongue: bethuan, built: [théris-, -ira]}
     - {name: Ághrira, tongue: bethuan, built: [ághr-, -ira]}
     - {name: Ghimarira, tongue: bethuan, built: [ghimar-, -ira]}
-    - {name: Ghánadis Basiros, tongue: helonic}
-    - {name: Thábilos Yássiros, tongue: helonic}
-    - {name: Ághranes Ramikos, tongue: helonic}
-    - {name: Namidrós Afiros, tongue: helonic}
-    - {name: Kumethis Agóranides, tongue: helonic}
-    - {name: Ghígnirion Tázines, tongue: helonic}
-    - {name: Órasima Khalivras, tongue: helonic}
+    - {name: Ghánadis Basiros, tongue: helonic, kind: given}
+    - {name: Thábilos Yássiros, tongue: helonic, kind: given}
+    - {name: Ághranes Ramikos, tongue: helonic, kind: given}
+    - {name: Namidrós Afiros, tongue: helonic, kind: given}
+    - {name: Kumethis Agóranides, tongue: helonic, kind: given}
+    - {name: Ghígnirion Tázines, tongue: helonic, kind: given}
+    - {name: Órasima Khalivras, tongue: helonic, kind: given}
   retired:
     - {form: Altinkale, instead: Krusteikhos, why: a town named with an Earth phrase}
     - {form: Altinkalan, instead: Krustéikhian, why: the demonym of a retired name}

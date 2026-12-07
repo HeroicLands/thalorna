@@ -777,6 +777,33 @@ register:
 - **A name is not a word in prose.** A proper name in the setting's prose is
   marked and linked as described in `CONTRIBUTING.md`, "Names in prose".
 
+**A row that is a proper name states its `kind`.** The allowed values are
+`given`, `byname` and `place`, and no others: any other value is an error at
+the row's `kind`.
+
+```yaml
+register:
+  - { name: Pramiza Thelvaris, tongue: vylari, kind: given }
+  - { name: Veldis, tongue: vylari, kind: byname, built: ["veld-", "-is"] }
+  - { name: Vindara, tongue: vylari, kind: place }
+```
+
+- **`given`** is a person's given name, a name a person goes by alone, or a
+  person's full name led by the given name.
+- **`byname`** is a family, house, clan or lineage name, and a tribe name its
+  members bear after their given names.
+- **`place`** is the name of a settlement, site, region, feature, structure or
+  world, and of a polity whose name is the name of its place note.
+- **Choose the kind from the name's use**, not its spelling: from the notes it
+  names and the prose that uses it. A place in a title such as _Heir of
+  Brevavesh_ is still a `place`, not a family name.
+- **A name that fits none of the three stays without a `kind`**: a body such as
+  a faith, an order, a guild or a polity named for no place, a deity or spirit,
+  a people, tongue or script, a birth sign or month, a work, an event.
+- **A word that is not a name never takes a `kind`**: a rank, an office, a
+  plant or a practice, even where it is capitalized.
+- **A row's `kind` declares what sort of name the row is**, and nothing more.
+
 ### 7.1 A note's names by language
 
 The register lists the names a language gives; a note lists its own names. A

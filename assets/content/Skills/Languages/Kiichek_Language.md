@@ -3449,9 +3449,9 @@ data:
   register:
     - {name: Builder of the Sacred Peak, tongue: translation}
     - {name: Central Kì'ìch'chik, tongue: translation}
-    - {name: Ch'akul Tsa'kul, tongue: kiichek}
+    - {name: Ch'akul Tsa'kul, tongue: kiichek, kind: place}
     - {name: Ch'akul Tsa'kul Region, tongue: translation}
-    - {name: Ch'al Ts'umaq, tongue: kiichek}
+    - {name: Ch'al Ts'umaq, tongue: kiichek, kind: place}
     - {name: Ch'alish P'ilam, tongue: kiichek}
     - {name: Ch'alish P'ilam Script, tongue: translation}
     - {name: Faith of Ish'ilan Ch'alish, tongue: translation}
@@ -3464,25 +3464,25 @@ data:
     - {name: Faith of Ts'uqil Ish'bal, tongue: translation}
     - {name: Faith of Shaq'ik Ha'nal, tongue: translation}
     - {name: Faith of Shilan Ish'lan, tongue: translation}
-    - {name: Ha'nal Ts'uma, tongue: kiichek}
-    - {name: Ha'nal Shi'lan, tongue: kiichek}
+    - {name: Ha'nal Ts'uma, tongue: kiichek, kind: place}
+    - {name: Ha'nal Shi'lan, tongue: kiichek, kind: place}
     - {name: Ha'nal Shi'lan Region, tongue: translation}
-    - {name: Ha'nal Shilik, tongue: kiichek}
+    - {name: Ha'nal Shilik, tongue: kiichek, kind: place}
     - {name: Itsani Pantheon, tongue: translation}
     - {name: Ish'bal Ki'ahk, tongue: kiichek}
-    - {name: Ish'bal Tsa'ku, tongue: kiichek}
+    - {name: Ish'bal Tsa'ku, tongue: kiichek, kind: place}
     - {name: Ish'bal Tsa'ku Region, tongue: translation}
     - {name: Ish'ilan Ch'alish, tongue: kiichek}
-    - {name: Ish'ilankul, tongue: kiichek}
+    - {name: Ish'ilankul, tongue: kiichek, kind: place}
     - {name: Ish'ilankul Region, tongue: translation}
-    - {name: "Ishkul Ch'alish", tongue: kiichek}
-    - {name: Ishtem Tsul, tongue: kiichek}
+    - {name: "Ishkul Ch'alish", tongue: kiichek, kind: place}
+    - {name: Ishtem Tsul, tongue: kiichek, kind: given}
     - {name: K'anish Ha'kan, tongue: kiichek}
-    - {name: K'ankul, tongue: kiichek}
+    - {name: K'ankul, tongue: kiichek, kind: place}
     - {name: K'ankul Region, tongue: translation}
     - {name: K'ayik Ch'akal, tongue: kiichek}
     - {name: K'ayik Ch'alish, tongue: kiichek}
-    - {name: Kì'ìch'chik, tongue: kiichek}
+    - {name: Kì'ìch'chik, tongue: kiichek, kind: place}
     - {name: Kì'ìch'chik Continent, tongue: translation}
     - {name: K'otsel, tongue: kiichek}
     - {name: Ha'kin, tongue: kiichek}
@@ -3491,18 +3491,18 @@ data:
     - {name: Ch'ishel, tongue: kiichek, built: [ch'ish-, -el]}
     - {name: Ha'nakel, tongue: kiichek, built: [ha'nak, -el]}
     - {name: K'otsel Cord Script, tongue: translation}
-    - {name: K'ushi Ish'bal, tongue: kiichek}
+    - {name: K'ushi Ish'bal, tongue: kiichek, kind: place}
     - {name: K'ushi Ish'bal Region, tongue: translation}
     - {name: Kì'ì'chek, tongue: kiichek}
     - {name: Kì'ì'chek Language, tongue: translation}
     - {name: Kì'ì'chek Lexicon, tongue: translation}
-    - {name: Kiichchik, tongue: kiichek}
-    - {name: Kul'qat Ts'umul, tongue: kiichek, built: [kul'qat, ts'umul]}
+    - {name: Kiichchik, tongue: kiichek, kind: place}
+    - {name: Kul'qat Ts'umul, tongue: kiichek, kind: place, built: [kul'qat, ts'umul]}
     - {name: Nal'ik Ts'uqal, tongue: kiichek}
-    - {name: Ne'ok Ba'ate, tongue: kiichek}
+    - {name: Ne'ok Ba'ate, tongue: kiichek, kind: place}
     - {name: Ne'ok Ba'ate Region, tongue: translation}
-    - {name: "Ne' Ki'ahkul", tongue: kiichek}
-    - {name: "Ne' P'ashel", tongue: kiichek}
+    - {name: "Ne' Ki'ahkul", tongue: kiichek, kind: place}
+    - {name: "Ne' P'ashel", tongue: kiichek, kind: place}
     - {name: Northern Kì'ìch'chik, tongue: translation}
     - {name: Owl Keepers, tongue: translation}
     - {name: P'enqal Ch'akal, tongue: kiichek}
@@ -3510,9 +3510,9 @@ data:
     - {name: P'uqil Ch'akun, tongue: kiichek}
     - {name: Pik'ob, tongue: kiichek}
     - {name: Pik'ul Ts'umaq, tongue: kiichek}
-    - {name: Q'aptel Tsa'kul, tongue: kiichek}
+    - {name: Q'aptel Tsa'kul, tongue: kiichek, kind: place}
     - {name: Q'aptel Tsa'kul Region, tongue: translation}
-    - {name: "Q'aptel'ul Ne'ok", tongue: kiichek}
+    - {name: "Q'aptel'ul Ne'ok", tongue: kiichek, kind: place}
     - {name: "Ritual: Ish'ilan Ch'alish", tongue: translation}
     - {name: "Ritual: K'anish Ha'kan", tongue: translation}
     - {name: "Ritual: K'ayik Ch'alish", tongue: translation}
@@ -3549,25 +3549,33 @@ data:
     # The strange works: the six sites a party can find
     - name: The Ninth Post
       tongue: translation
-    - {name: "Pek'ash Kulum", tongue: kiichek, built: ["pek'ash", kulum], gloss: the ninth stone}
+    - name: "Pek'ash Kulum"
+      tongue: kiichek
+      kind: place
+      built: ["pek'ash", kulum]
+      gloss: the ninth stone
     - {name: The Rain-Drum, tongue: translation}
     - name: "Ne'chan Ch'umel"
       tongue: kiichek
+      kind: place
       built: ["ne'chan", "ch'umel"]
       gloss: the voice of the rain
     - {name: The Smooth Step, tongue: translation}
     - name: "Pu'talal Ts'elun"
       tongue: kiichek
+      kind: place
       built: ["pu'talal", "ts'elun"]
       gloss: the smooth step
     - {name: The Quiet Sill, tongue: translation}
     - name: "Ish'lan Sh'anik"
       tongue: kiichek
+      kind: place
       built: ["ish'lan", "sh'anik"]
       gloss: the quiet road
     - {name: The Cold Spine, tongue: translation}
     - name: "Ch'upum Ha'kanal"
       tongue: kiichek
+      kind: place
       built: ["ch'upum", "ha'kanal"]
       gloss: the back of the cold
     # The register continues
@@ -3575,26 +3583,26 @@ data:
       tongue: translation
     - {name: Ts'ab, tongue: kiichek}
     - {name: Ts'en'ul Tq'an, tongue: kiichek}
-    - {name: Ts'ilil Ne'ts'ik, tongue: kiichek}
-    - {name: Ts'okilkul, tongue: kiichek}
-    - {name: Ts'omal Ch'alish, tongue: kiichek}
-    - {name: Ts'uma No'tun, tongue: kiichek}
+    - {name: Ts'ilil Ne'ts'ik, tongue: kiichek, kind: place}
+    - {name: Ts'okilkul, tongue: kiichek, kind: place}
+    - {name: Ts'omal Ch'alish, tongue: kiichek, kind: place}
+    - {name: Ts'uma No'tun, tongue: kiichek, kind: place}
     - {name: Ts'uma No'tun Region, tongue: translation}
     - {name: Ts'umaq K'alanil, tongue: kiichek}
     - {name: Ts'umaq'ob, tongue: kiichek}
     - {name: Ts'uqil Ish'bal, tongue: kiichek}
-    - {name: "Ts'alam Ne'", tongue: kiichek}
-    - {name: "Ts'alam Ts'ultel", tongue: kiichek}
+    - {name: "Ts'alam Ne'", tongue: kiichek, kind: place}
+    - {name: "Ts'alam Ts'ultel", tongue: kiichek, kind: place}
     - {name: Shaq'ik Ha'nal, tongue: kiichek}
-    - {name: Shelem, tongue: kiichek}
-    - {name: "Shelem Ch'alish", tongue: kiichek}
-    - {name: Shelem Ish'bal, tongue: kiichek}
+    - {name: Shelem, tongue: kiichek, kind: place}
+    - {name: "Shelem Ch'alish", tongue: kiichek, kind: place}
+    - {name: Shelem Ish'bal, tongue: kiichek, kind: place}
     - {name: Shelem Ish'bal Region, tongue: translation}
     - {name: Shelem Region, tongue: translation}
     - {name: Shik'ul Ch'akal, tongue: kiichek}
     - {name: Shilan Ish'lan, tongue: kiichek}
-    - {name: "Ishkul Puq'em Tsul", tongue: kiichek}
-    - {name: "Nelush Ts'alam K'ushi", tongue: kiichek}
+    - {name: "Ishkul Puq'em Tsul", tongue: kiichek, kind: given}
+    - {name: "Nelush Ts'alam K'ushi", tongue: kiichek, kind: given}
     - {name: The Itsani Hierarchy, tongue: translation}
     - {name: The One Priesthood, tongue: translation}
     - {name: "Q'emul Tq'an", tongue: kiichek, built: ["q'emul", "tq'an"], gloss: Supreme Boundary}
@@ -3610,78 +3618,133 @@ data:
     # The waste: its countries, features and sites
     - name: The Ash Country
       tongue: translation
-    - {name: "K'aipukal", tongue: kiichek, built: ["k'aipuk", "-al"], gloss: the ash-bed}
+    - name: "K'aipukal"
+      tongue: kiichek
+      kind: place
+      built: ["k'aipuk", "-al"]
+      gloss: the ash-bed
     - {name: The Thirst, tongue: translation}
-    - {name: "Ts'ikukal", tongue: kiichek, built: ["ts'ikuk", "-al"], gloss: the place of thirst}
+    - name: "Ts'ikukal"
+      tongue: kiichek
+      kind: place
+      built: ["ts'ikuk", "-al"]
+      gloss: the place of thirst
     - {name: The Sick Forest, tongue: translation}
     - name: "Shikesh Ts'ik'al"
       tongue: kiichek
+      kind: place
       built: [shikesh, "ts'ik'al"]
       gloss: the sick forest
     - {name: The Dead Water, tongue: translation}
-    - {name: "Ne' Ts'uqil", tongue: kiichek, built: ["ne'", "ts'uqil"], gloss: dead water}
+    - name: "Ne' Ts'uqil"
+      tongue: kiichek
+      kind: place
+      built: ["ne'", "ts'uqil"]
+      gloss: dead water
     - {name: The Long Winter, tongue: translation}
-    - {name: "Ne'kulal", tongue: kiichek, built: ["ne'kul", "-al"], gloss: the ice-bed}
+    - name: "Ne'kulal"
+      tongue: kiichek
+      kind: place
+      built: ["ne'kul", "-al"]
+      gloss: the ice-bed
     - {name: The Boiling Ground, tongue: translation}
-    - {name: "Ne' K'ayich", tongue: kiichek, built: ["ne'", "k'ayich"], gloss: hot water}
+    - name: "Ne' K'ayich"
+      tongue: kiichek
+      kind: place
+      built: ["ne'", "k'ayich"]
+      gloss: hot water
     - {name: The Dead Mountain, tongue: translation}
     - name: "Ts'ultel Ts'uqil"
       tongue: kiichek
+      kind: place
       built: ["ts'ultel", "ts'uqil"]
       gloss: the dead mountain
     - {name: The Far Flat, tongue: translation}
-    - {name: "Nalum Sh'aqal", tongue: kiichek, built: [nalum, "sh'aqal"], gloss: the far flat}
+    - name: "Nalum Sh'aqal"
+      tongue: kiichek
+      kind: place
+      built: [nalum, "sh'aqal"]
+      gloss: the far flat
     - {name: The Bruise, tongue: translation}
-    - {name: "H'ulal Ts'upal", tongue: kiichek, built: ["h'ulal", "ts'upal"], gloss: the ugly sky}
+    - name: "H'ulal Ts'upal"
+      tongue: kiichek
+      kind: place
+      built: ["h'ulal", "ts'upal"]
+      gloss: the ugly sky
     - {name: The Green Moonlight, tongue: translation}
     - name: "Ts'uqal Ha'nak"
       tongue: kiichek
+      kind: place
       built: ["ts'uqal", "ha'nak"]
       gloss: green moonlight
     - {name: The Sweet Water, tongue: translation}
-    - {name: "Ne' Nal'ishik", tongue: kiichek, built: ["ne'", "nal'ishik"], gloss: sweet water}
+    - name: "Ne' Nal'ishik"
+      tongue: kiichek
+      kind: place
+      built: ["ne'", "nal'ishik"]
+      gloss: sweet water
     - {name: The Ice Shore, tongue: translation}
-    - {name: "Ilkan Ne'kul", tongue: kiichek, built: [ilkan, "ne'kul"], gloss: the ice shore}
+    - name: "Ilkan Ne'kul"
+      tongue: kiichek
+      kind: place
+      built: [ilkan, "ne'kul"]
+      gloss: the ice shore
     - {name: The Ash Stair, tongue: translation}
     - name: "Pu'talal K'aipuk"
       tongue: kiichek
+      kind: place
       built: ["pu'talal", "k'aipuk"]
       gloss: the stair of ash
     - {name: The Seven Houses, tongue: translation}
     - name: "Nuq'el Ch'alish"
       tongue: kiichek
+      kind: place
       built: ["nuq'el", "ch'alish"]
       gloss: the seven holy houses
     - {name: The Playing House, tongue: translation}
     - name: "Ts'ulam Ch'alish"
       tongue: kiichek
+      kind: place
       built: ["ts'ulam", "ch'alish"]
       gloss: the holy playing house
     - {name: The Walking Groves, tongue: translation}
     - name: "Shik'tel Shilan"
       tongue: kiichek
+      kind: place
       built: ["shik'tel", shilan]
       gloss: the groves that walk
     - {name: Mirror Mountain, tongue: translation}
     - name: "Ha'kin Ts'ultel"
       tongue: kiichek
+      kind: place
       built: ["ha'kin", "ts'ultel"]
       gloss: Mirror Mountain
     - {name: The Dead Jaguar, tongue: translation}
     # The heartland seats: the people named in the seat notes
     - name: "Nelush Puq'em Ish'bal"
       tongue: kiichek
+      kind: given
       built: [nelush, "puq'em", "ish'bal"]
-    - {name: "Ts'ultel Ishkul K'ushi", tongue: kiichek, built: ["ts'ultel", ishkul, "k'ushi"]}
-    - {name: "Tsul Q'aptel Shelem", tongue: kiichek, built: [tsul, "q'aptel", shelem]}
-    - {name: "Ishkul Ne'ok Ts'ultel", tongue: kiichek, built: [ishkul, "ne'ok", "ts'ultel"]}
-    - {name: "Ish'bal Ne'ok K'ushi", tongue: kiichek, built: ["ish'bal", "ne'ok", "k'ushi"]}
-    - {name: "Ne' Puq'em Q'emul", tongue: kiichek, built: ["ne'", "puq'em", "q'emul"]}
+    - name: "Ts'ultel Ishkul K'ushi"
+      tongue: kiichek
+      kind: given
+      built: ["ts'ultel", ishkul, "k'ushi"]
+    - {name: "Tsul Q'aptel Shelem", tongue: kiichek, kind: given, built: [tsul, "q'aptel", shelem]}
+    - name: "Ishkul Ne'ok Ts'ultel"
+      tongue: kiichek
+      kind: given
+      built: [ishkul, "ne'ok", "ts'ultel"]
+    - name: "Ish'bal Ne'ok K'ushi"
+      tongue: kiichek
+      kind: given
+      built: ["ish'bal", "ne'ok", "k'ushi"]
+    - {name: "Ne' Puq'em Q'emul", tongue: kiichek, kind: given, built: ["ne'", "puq'em", "q'emul"]}
     # The painted pyramid of the Thirst
     - name: The Old Pyramid
       tongue: translation
     - name: "Kul'qat Sh'amik"
       tongue: kiichek
+      kind: place
       built: ["kul'qat", "sh'amik"]
       gloss: the old pyramid
     # The creatures of the waste
@@ -3740,74 +3803,113 @@ data:
       tongue: kiichek
       built: ["h'ulshok", "ne'kal"]
       gloss: the storm on the sea
-    - {name: "Nelush Puq'em", tongue: kiichek, built: [nelush, "puq'em"]}
-    - {name: "P'enqal Ne'ok", tongue: kiichek, built: ["p'enqal", "ne'ok"]}
-    - {name: "Shelem Ishtem Tsul", tongue: kiichek, built: [shelem, ishtem, tsul]}
-    - {name: "K'ushi Q'aptel", tongue: kiichek, built: ["k'ushi", "q'aptel"]}
+    - {name: "Nelush Puq'em", tongue: kiichek, kind: given, built: [nelush, "puq'em"]}
+    - {name: "P'enqal Ne'ok", tongue: kiichek, kind: given, built: ["p'enqal", "ne'ok"]}
+    - {name: "Shelem Ishtem Tsul", tongue: kiichek, kind: given, built: [shelem, ishtem, tsul]}
+    - {name: "K'ushi Q'aptel", tongue: kiichek, kind: given, built: ["k'ushi", "q'aptel"]}
     # The ruins of the desert and the waste
     - name: The Green Spring
       tongue: translation
     - name: "Ts'alam Ha'nak"
       tongue: kiichek
+      kind: place
       built: ["ts'alam", "ha'nak"]
       gloss: the green spring
     - {name: The Black Pyramid, tongue: translation}
     - name: "Kul'qat P'uqan"
       tongue: kiichek
+      kind: place
       built: ["kul'qat", "p'uqan"]
       gloss: the black pyramid
     - {name: The Written Wall, tongue: translation}
     - name: "Sh'ulak P'ilam"
       tongue: kiichek
+      kind: place
       built: ["sh'ulak", "p'ilam"]
       gloss: the wall of glyphs
     - {name: The Sleeping Pyramid, tongue: translation}
     - name: "Kul'qat Ishan"
       tongue: kiichek
+      kind: place
       built: ["kul'qat", ishan]
       gloss: the sleeping pyramid
     - {name: The Salt House, tongue: translation}
     - name: "Sh'ulum Ne'shik"
       tongue: kiichek
+      kind: place
       built: ["sh'ulum", "ne'shik"]
       gloss: the salt house
     - {name: The Drowned Pyramid, tongue: translation}
-    - {name: "Ch'al Ne'", tongue: kiichek, built: ["ch'al", "ne'"], gloss: beneath the water}
+    - name: "Ch'al Ne'"
+      tongue: kiichek
+      kind: place
+      built: ["ch'al", "ne'"]
+      gloss: beneath the water
     - {name: The Pale City, tongue: translation}
-    - {name: "Kulal Ch'upul", tongue: kiichek, built: [kulal, "ch'upul"], gloss: the white seat}
+    - name: "Kulal Ch'upul"
+      tongue: kiichek
+      kind: place
+      built: [kulal, "ch'upul"]
+      gloss: the white seat
     # The south as places: the people named in the southern settlements
     - name: "Ts'ultel Ne'"
       tongue: kiichek
+      kind: given
       built: ["ts'ultel", "ne'"]
-    - {name: "Tsul Ishkul", tongue: kiichek, built: [tsul, ishkul]}
-    - {name: "Nelush Ishtem", tongue: kiichek, built: [nelush, ishtem]}
-    - {name: "K'ushi Ts'alam", tongue: kiichek, built: ["k'ushi", "ts'alam"]}
-    - {name: "Toshel Ne'ok", tongue: kiichek, built: [toshel, "ne'ok"]}
-    - {name: "Ch'akul Ish", tongue: kiichek, built: ["ch'akul", ish]}
-    - {name: "P'enqal Q'aptel", tongue: kiichek, built: ["p'enqal", "q'aptel"]}
+    - {name: "Tsul Ishkul", tongue: kiichek, kind: given, built: [tsul, ishkul]}
+    - {name: "Nelush Ishtem", tongue: kiichek, kind: given, built: [nelush, ishtem]}
+    - {name: "K'ushi Ts'alam", tongue: kiichek, kind: given, built: ["k'ushi", "ts'alam"]}
+    - {name: "Toshel Ne'ok", tongue: kiichek, kind: given, built: [toshel, "ne'ok"]}
+    - {name: "Ch'akul Ish", tongue: kiichek, kind: given, built: ["ch'akul", ish]}
+    - {name: "P'enqal Q'aptel", tongue: kiichek, kind: given, built: ["p'enqal", "q'aptel"]}
     # The heartland cities and the Sacred Mountain
     - name: "Kul'taq'an"
       tongue: kiichek
+      kind: place
       gloss: the Seat of the Priests
-    - {name: "Ishtal'hun", tongue: kiichek, gloss: the Place of Obsidian Blood}
-    - {name: "Tsa'mash", tongue: kiichek, gloss: the Stone Heart}
+    - {name: "Ishtal'hun", tongue: kiichek, kind: place, gloss: the Place of Obsidian Blood}
+    - {name: "Tsa'mash", tongue: kiichek, kind: place, gloss: the Stone Heart}
     - name: "Ts'ultel Ch'alish"
       tongue: kiichek
+      kind: place
       built: ["ts'ultel", "ch'alish"]
       gloss: the Sacred Mountain
-    - {name: "Ne' Ts'umul", tongue: kiichek, built: ["ne'", "ts'umul"], gloss: Red Water}
-    - {name: "Q'o Kul'qat", tongue: kiichek, built: ["q'o", "kul'qat"], gloss: the Twin Pyramid}
+    - name: "Ne' Ts'umul"
+      tongue: kiichek
+      kind: place
+      built: ["ne'", "ts'umul"]
+      gloss: Red Water
+    - name: "Q'o Kul'qat"
+      tongue: kiichek
+      kind: place
+      built: ["q'o", "kul'qat"]
+      gloss: the Twin Pyramid
     - name: "Ne' Ch'akalkul"
       tongue: kiichek
+      kind: place
       built: ["ne'", "ch'akal", "kul-"]
       gloss: the Great Water Seat
-    - {name: "Lishep'ikum", tongue: kiichek, gloss: the Thrice-Built}
-    - {name: "Ts'alukul", tongue: kiichek, built: ["ts'alu", "kul-"], gloss: the City of Rivers}
-    - {name: "Ch'al Pu'uts", tongue: kiichek, built: ["ch'al", "pu'uts"], gloss: Beneath the Mesa}
-    - {name: "Toshel Ishtem Ts'ultel", tongue: kiichek, built: [toshel, ishtem, "ts'ultel"]}
-    - {name: "P'enqal Ts'alam K'ushi", tongue: kiichek, built: ["p'enqal", "ts'alam", "k'ushi"]}
-    - {name: "Ne' Ish Q'emul", tongue: kiichek, built: ["ne'", ish, "q'emul"]}
-    - {name: "Ch'akul Ne' Shelem", tongue: kiichek, built: ["ch'akul", "ne'", shelem]}
+    - {name: "Lishep'ikum", tongue: kiichek, kind: place, gloss: the Thrice-Built}
+    - name: "Ts'alukul"
+      tongue: kiichek
+      kind: place
+      built: ["ts'alu", "kul-"]
+      gloss: the City of Rivers
+    - name: "Ch'al Pu'uts"
+      tongue: kiichek
+      kind: place
+      built: ["ch'al", "pu'uts"]
+      gloss: Beneath the Mesa
+    - name: "Toshel Ishtem Ts'ultel"
+      tongue: kiichek
+      kind: given
+      built: [toshel, ishtem, "ts'ultel"]
+    - name: "P'enqal Ts'alam K'ushi"
+      tongue: kiichek
+      kind: given
+      built: ["p'enqal", "ts'alam", "k'ushi"]
+    - {name: "Ne' Ish Q'emul", tongue: kiichek, kind: given, built: ["ne'", ish, "q'emul"]}
+    - {name: "Ch'akul Ne' Shelem", tongue: kiichek, kind: given, built: ["ch'akul", "ne'", shelem]}
     # The villages of the polities' settlement tables
     - name: "Ch'imik Ul'om"
       tongue: kiichek

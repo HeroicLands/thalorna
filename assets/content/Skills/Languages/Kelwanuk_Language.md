@@ -5896,10 +5896,10 @@ data:
     - {tag: "exonym:<tongue>", meaning: "a name another people gives, in the tongue named"}
   register:
     - {name: kelwanuk, tongue: kelwanuk, built: [kelwa, -anuk]}
-    - {name: tsilkasis, tongue: kelwanuk, built: [tsilkas, -is]}
-    - {name: malkisis, tongue: kelwanuk, built: [malkis, -is]}
+    - {name: tsilkasis, tongue: kelwanuk, kind: place, built: [tsilkas, -is]}
+    - {name: malkisis, tongue: kelwanuk, kind: place, built: [malkis, -is]}
     - {name: Orca Beach, tongue: translation}
-    - {name: tsilkas, tongue: kelwanuk, built: [tsilkas]}
+    - {name: tsilkas, tongue: kelwanuk, kind: given, built: [tsilkas]}
     - {name: tsilkasanuk, tongue: kelwanuk, built: [tsilkas, -anuk]}
     - {name: malkisanuk, tongue: kelwanuk, built: [malkis, -anuk]}
     - {name: telukanuk, tongue: kelwanuk, built: [teluk, -anuk]}
@@ -5914,41 +5914,41 @@ data:
     - {name: Great Water, tongue: translation}
     - {name: Cedar Woman, tongue: translation}
     - {name: Welcoming, tongue: translation}
-    - {name: kalunukwas, tongue: kelwanuk, built: [kalu, nukwas]}
+    - {name: kalunukwas, tongue: kelwanuk, kind: given, built: [kalu, nukwas]}
     - {name: kelwakita, tongue: kelwanuk, built: [kelwa, kita]}
     - {name: melumkita, tongue: kelwanuk, built: [melum, kita]}
     - {name: tsawanukwas, tongue: kelwanuk, built: [tsawa, nukwas]}
     - {name: pelaskita, tongue: kelwanuk, built: [pelas, kita]}
     - {name: gelemtalwa, tongue: kelwanuk, built: [gelem, talwa]}
-    - {name: lukwahakwa, tongue: kelwanuk, built: [lukwa, hakwa]}
-    - {name: kwemulkita, tongue: kelwanuk, built: [kwemul, kita]}
-    - {name: kwemlatsuma, tongue: kelwanuk, built: [kwemla, tsuma]}
+    - {name: lukwahakwa, tongue: kelwanuk, kind: given, built: [lukwa, hakwa]}
+    - {name: kwemulkita, tongue: kelwanuk, kind: given, built: [kwemul, kita]}
+    - {name: kwemlatsuma, tongue: kelwanuk, kind: given, built: [kwemla, tsuma]}
     - {name: malkistalwa, tongue: kelwanuk, built: [malkis, talwa]}
     - {name: tumlahakwa, tongue: kelwanuk, built: [tumla, hakwa]}
     - {name: yakwiskita, tongue: kelwanuk, built: [yakwis, kita]}
-    - {name: dimasnilkwa, tongue: kelwanuk, built: [dimas, nilkwa]}
-    - {name: tsamalkalu, tongue: kelwanuk, built: [tsamal, kalu]}
-    - {name: melumniksala, tongue: kelwanuk, built: [melum, niksala]}
+    - {name: dimasnilkwa, tongue: kelwanuk, kind: given, built: [dimas, nilkwa]}
+    - {name: tsamalkalu, tongue: kelwanuk, kind: given, built: [tsamal, kalu]}
+    - {name: melumniksala, tongue: kelwanuk, kind: given, built: [melum, niksala]}
     - {name: tsuyesnilkwa, tongue: kelwanuk, built: [tsuyes, nilkwa]}
     - {name: lebiskita, tongue: kelwanuk, built: [lebis, kita]}
     - {name: hulisniksala, tongue: kelwanuk, built: [hulis, niksala]}
-    - {name: yaldukita, tongue: kelwanuk, built: [yaldu, kita]}
-    - {name: dusdoltalwa, tongue: kelwanuk, built: [dusdol, talwa]}
-    - {name: tuklaskapala, tongue: kelwanuk, built: [tuklas, kapala]}
-    - {name: gunistalwa, tongue: kelwanuk, built: [gunis, talwa]}
-    - {name: kelwatsuma, tongue: kelwanuk, built: [kelwa, tsuma]}
-    - {name: ulsemhakwa, tongue: kelwanuk, built: [ulsem, hakwa]}
+    - {name: yaldukita, tongue: kelwanuk, kind: given, built: [yaldu, kita]}
+    - {name: dusdoltalwa, tongue: kelwanuk, kind: given, built: [dusdol, talwa]}
+    - {name: tuklaskapala, tongue: kelwanuk, kind: given, built: [tuklas, kapala]}
+    - {name: gunistalwa, tongue: kelwanuk, kind: given, built: [gunis, talwa]}
+    - {name: kelwatsuma, tongue: kelwanuk, kind: given, built: [kelwa, tsuma]}
+    - {name: ulsemhakwa, tongue: kelwanuk, kind: given, built: [ulsem, hakwa]}
     - {name: tuyala hapas, tongue: kelwanuk, built: [tuyala, hapas]}
     - {name: Long Inlets, tongue: translation}
     - {name: tsawis yumis, tongue: kelwanuk, built: [tsawis, yumis]}
     - {name: Outer Beaches, tongue: translation}
     - {name: yatsala, tongue: kelwanuk, built: [yatsu, -ala]}
     - {name: Outer Islands, tongue: translation}
-    - {name: gwemlasis, tongue: kelwanuk, built: [gwemlas, -is]}
+    - {name: gwemlasis, tongue: kelwanuk, kind: place, built: [gwemlas, -is]}
     - {name: Thunderbird Beach, tongue: translation}
-    - {name: mukwasis, tongue: kelwanuk, built: [mukwas, -is]}
+    - {name: mukwasis, tongue: kelwanuk, kind: place, built: [mukwas, -is]}
     - {name: Wolf Beach, tongue: translation}
-    - {name: lamekis, tongue: kelwanuk, built: [lamek, -is]}
+    - {name: lamekis, tongue: kelwanuk, kind: place, built: [lamek, -is]}
     - {name: Bear Beach, tongue: translation}
     - {name: gonala gwelu, tongue: kelwanuk, built: [gonala, gwelu]}
     - {name: South River, tongue: translation}
@@ -5969,8 +5969,8 @@ data:
     - {name: Thunderbird House, tongue: translation}
     - {name: Wolf House, tongue: translation}
     - {name: Bear House, tongue: translation}
-    - {name: tsawahakwa, tongue: kelwanuk, built: [tsawa, hakwa]}
-    - {name: kwayukapala, tongue: kelwanuk, built: [kwayu, kapala]}
+    - {name: tsawahakwa, tongue: kelwanuk, kind: given, built: [tsawa, hakwa]}
+    - {name: kwayukapala, tongue: kelwanuk, kind: given, built: [kwayu, kapala]}
     - {name: telukis, tongue: kelwanuk, built: [teluk, -is], gloss: Raven Beach}
     - {name: telikis, tongue: kelwanuk, built: [telik, -is], gloss: Frog Beach}
 sohl:

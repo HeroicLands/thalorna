@@ -6776,7 +6776,7 @@ data:
     - {name: "Tena, the Hearth of Ésalosa", tongue: translation}
     - {name: The Hearth, tongue: translation}
     - {name: tena, tongue: aelendi}
-    - {name: the uron tekhi, tongue: aelendi}
+    - {name: the uron tekhi, tongue: aelendi, kind: place}
     - {name: Áelendan People, tongue: translation}
     - {name: People of the Pact, tongue: translation}
     - {name: Áelendan Tribal Lands, tongue: translation}
@@ -6798,7 +6798,7 @@ data:
     - {name: The Drenavar, tongue: translation}
     - {name: Drenavar Mountains, tongue: translation}
     - {name: Ésalosa Lodge, tongue: translation}
-    - {name: ésalosa, tongue: aelendi}
+    - {name: ésalosa, tongue: aelendi, kind: place}
     - {name: The Long Stair, tongue: translation}
     - {name: Sálenda's Stair, tongue: translation}
     - {name: The Owl Hollow, tongue: translation}
@@ -6807,21 +6807,21 @@ data:
     - {name: áelendi, tongue: aelendi}
     - {name: Thurarth Script, tongue: translation}
     - {name: thurarth, tongue: aelendi}
-    - {name: dhargan, tongue: aelendi}
-    - {name: nela, tongue: aelendi}
-    - {name: silor, tongue: aelendi}
-    - {name: ansel, tongue: aelendi}
-    - {name: dranketh, tongue: aelendi}
-    - {name: tala, tongue: aelendi}
-    - {name: ghalmir, tongue: aelendi}
-    - {name: mogha, tongue: aelendi}
-    - {name: dulthan, tongue: aelendi}
+    - {name: dhargan, tongue: aelendi, kind: given}
+    - {name: nela, tongue: aelendi, kind: given}
+    - {name: silor, tongue: aelendi, kind: given}
+    - {name: ansel, tongue: aelendi, kind: given}
+    - {name: dranketh, tongue: aelendi, kind: given}
+    - {name: tala, tongue: aelendi, kind: given}
+    - {name: ghalmir, tongue: aelendi, kind: given}
+    - {name: mogha, tongue: aelendi, kind: given}
+    - {name: dulthan, tongue: aelendi, kind: given}
     - {name: nelgan, tongue: aelendi}
-    - {name: kírtala, tongue: aelendi}
-    - {name: sírtala, tongue: aelendi}
-    - {name: ronken, tongue: aelendi}
-    - {name: tháurmira, tongue: aelendi}
-    - {name: kélpasi, tongue: aelendi}
+    - {name: kírtala, tongue: aelendi, kind: given}
+    - {name: sírtala, tongue: aelendi, kind: given}
+    - {name: ronken, tongue: aelendi, kind: given}
+    - {name: tháurmira, tongue: aelendi, kind: given}
+    - {name: kélpasi, tongue: aelendi, kind: place}
     - {name: khálpilonpu, tongue: aelendi}
     - {name: pálmirno, tongue: aelendi}
     - {name: dáimela, tongue: aelendi}
@@ -6836,45 +6836,45 @@ data:
     - {name: Death-Speaker Norgatha, tongue: translation}
     - {name: Keeper Lúmreda, tongue: translation}
     - {name: Warden-Captain Gólmaren, tongue: translation}
-    - {name: kéldira, tongue: aelendi}
-    - {name: norgatha, tongue: aelendi}
-    - {name: lúmreda, tongue: aelendi}
-    - {name: gólmaren, tongue: aelendi}
+    - {name: kéldira, tongue: aelendi, kind: given}
+    - {name: norgatha, tongue: aelendi, kind: given}
+    - {name: lúmreda, tongue: aelendi, kind: given}
+    - {name: gólmaren, tongue: aelendi, kind: given}
     - {name: Kéldira of the Dhárgandi, tongue: translation}
     - {name: Norgatha of the Thanandi, tongue: translation}
     - {name: Lúmreda of the Móghorendi, tongue: translation}
     - {name: Gólmaren of the Kárandi, tongue: translation}
-    - {name: tálmena, tongue: aelendi}
+    - {name: tálmena, tongue: aelendi, kind: given}
     - {name: Tálmena of the Tírindi, tongue: translation}
-    - {name: khoradel, tongue: aelendi}
+    - {name: khoradel, tongue: aelendi, kind: given}
     - {name: Khoradel of the Dhárgandi, tongue: translation}
-    - {name: aldreth, tongue: aelendi}
+    - {name: aldreth, tongue: aelendi, kind: given}
     - {name: Warden Aldreth, tongue: translation}
     - {name: Aldreth of the Tírindi, tongue: translation}
-    - {name: kélpane, tongue: aelendi}
+    - {name: kélpane, tongue: aelendi, kind: given}
     - {name: Warden Kélpane, tongue: translation}
     - {name: Kélpane of the Dhárgandi, tongue: translation}
-    - {name: thandrel, tongue: aelendi}
+    - {name: thandrel, tongue: aelendi, kind: given}
     - {name: Warden Thandrel, tongue: translation}
     - {name: Thandrel of the Tírindi, tongue: translation}
-    - {name: marenne, tongue: aelendi}
+    - {name: marenne, tongue: aelendi, kind: given}
     - {name: Warden Marenne, tongue: translation}
-    - {name: orpeth, tongue: aelendi}
+    - {name: orpeth, tongue: aelendi, kind: given}
     - {name: Warden Orpeth, tongue: translation}
-    - {name: rupena, tongue: aelendi}
+    - {name: rupena, tongue: aelendi, kind: given}
     - {name: Rupena the Herdwife, tongue: translation}
-    - {name: dolmir, tongue: aelendi}
-    - {name: thórnasa, tongue: aelendi}
-    - {name: sírgana, tongue: aelendi}
+    - {name: dolmir, tongue: aelendi, kind: given}
+    - {name: thórnasa, tongue: aelendi, kind: given}
+    - {name: sírgana, tongue: aelendi, kind: given}
     - {name: Warden Sírgana, tongue: translation}
     - {name: Sírgana of the Tírindi, tongue: translation}
-    - {name: ástheren, tongue: aelendi}
+    - {name: ástheren, tongue: aelendi, kind: given}
     - {name: Warden Ástheren, tongue: translation}
     - {name: Ástheren of the Tírindi, tongue: translation}
-    - {name: silmaren, tongue: aelendi}
+    - {name: silmaren, tongue: aelendi, kind: given}
     - {name: Warden Silmaren, tongue: translation}
     - {name: Silmaren of the Dhárgandi, tongue: translation}
-    - {name: mirgon, tongue: aelendi, gloss: the boundary cairn}
+    - {name: mirgon, tongue: aelendi, kind: place, gloss: the boundary cairn}
     - {name: Mirgon Lodge, tongue: translation}
     - {name: The Lodge under the Cairn, tongue: translation}
     - {name: Elder Rándira, tongue: translation}

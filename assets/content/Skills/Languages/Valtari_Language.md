@@ -5502,8 +5502,8 @@ data:
     - {name: Valtari Lexicon, tongue: translation}
     - {name: Váltongue, tongue: translation}
     - {name: Norodari, tongue: valtari}
-    - {name: Kubasor Norodari, tongue: valtari}
-    - {name: Telusor Bazunari, tongue: valtari}
+    - {name: Kubasor Norodari, tongue: valtari, kind: given}
+    - {name: Telusor Bazunari, tongue: valtari, kind: given}
   retired:
     - {form: Sinale, instead: Senali, why: "respelled to Pronouncing Thalorna"}
     - {form: Sinalean, instead: Senalian, why: "respelled to Pronouncing Thalorna"}

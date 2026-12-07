@@ -5929,7 +5929,7 @@ data:
     - {name: Bawou, tongue: tanvuri, built: [ba, wou], gloss: plum court}
     - {name: Black Lotus Society, tongue: translation}
     - {name: Bookkeeper, tongue: translation}
-    - {name: Bwidou, tongue: tanvuri, built: [bwi, dou]}
+    - {name: Bwidou, tongue: tanvuri, kind: place, built: [bwi, dou]}
     - {name: Bwidou Bridge, tongue: translation}
     - {name: Calendar and Astrology, tongue: translation}
     - {name: Candidate, tongue: translation}
@@ -5945,14 +5945,14 @@ data:
     - {name: Cell Member, tongue: translation}
     - {name: Cell Operator, tongue: translation}
     - {name: Censor of Purity, tongue: translation}
-    - {name: Chaiwong, tongue: tanvuri, built: [chai, wong]}
+    - {name: Chaiwong, tongue: tanvuri, kind: place, built: [chai, wong]}
     - {name: Chaizho, tongue: tanvuri, built: [chai, zho]}
     - {name: Charging Boat, tongue: translation}
     - {name: Chengsou, tongue: tanvuri, built: [cheng, sou], gloss: the rising serpent}
-    - {name: Chengzho, tongue: tanvuri, built: [cheng, zho]}
+    - {name: Chengzho, tongue: tanvuri, kind: given, built: [cheng, zho]}
     - {name: Chwensen, tongue: tanvuri, built: [chwen, sen], gloss: frost gate}
     - {name: Chwenwong, tongue: tanvuri, built: [chwen, wong], gloss: frost sea}
-    - {name: Chyau Chai Tui Sen, tongue: tanvuri, built: [chyau, chai, tui, sen]}
+    - {name: Chyau Chai Tui Sen, tongue: tanvuri, kind: given, built: [chyau, chai, tui, sen]}
     - {name: Champion, tongue: translation}
     - {name: Chief, tongue: translation}
     - {name: Chief Intendant, tongue: translation}
@@ -5981,7 +5981,7 @@ data:
     - {name: Dochai, tongue: tanvuri, built: [do, chai], gloss: pine peak}
     - {name: Dou Chou, tongue: tanvuri, built: [dou, chou]}
     - {name: Dou Sei, tongue: tanvuri, built: [dou, sei]}
-    - {name: Doulwen, tongue: tanvuri, built: [dou, lwen]}
+    - {name: Doulwen, tongue: tanvuri, kind: place, built: [dou, lwen]}
     - {name: Doulwen Province, tongue: translation}
     - {name: Douyo, tongue: tanvuri, built: [dou, yo]}
     - {name: Douzhi, tongue: tanvuri, built: [dou, zhi]}
@@ -6025,15 +6025,15 @@ data:
     - {name: Hounou, tongue: tanvuri, built: [hou, nou], gloss: plain field}
     - {name: Household, tongue: translation}
     - {name: Hozheng, tongue: tanvuri, built: [ho, zheng], gloss: beacon wall}
-    - {name: Hozho, tongue: tanvuri, built: [ho, zho]}
+    - {name: Hozho, tongue: tanvuri, kind: given, built: [ho, zho]}
     - {name: Hwenhatoutsou, tongue: tanvuri, built: [hwen, ha, tou, tsou]}
-    - {name: Hwenhatou, tongue: tanvuri, built: [hwen, ha, tou]}
+    - {name: Hwenhatou, tongue: tanvuri, kind: place, built: [hwen, ha, tou]}
     - {name: Hwenhatou Confederation, tongue: translation}
     - {name: Hwen Sei, tongue: tanvuri, built: [hwen, sei]}
     - {name: Hwenwo, tongue: tanvuri, built: [hwen, wo]}
     - {name: Hwenzhwo, tongue: tanvuri, built: [hwen, zhwo]}
     - {name: Ho Sei, tongue: tanvuri, built: [ho, sei]}
-    - {name: Houweng, tongue: tanvuri, built: [hou, weng]}
+    - {name: Houweng, tongue: tanvuri, kind: given, built: [hou, weng]}
     - {name: Illuminator, tongue: translation}
     - {name: Infernal Realms, tongue: translation}
     - {name: Informant, tongue: translation}
@@ -6046,9 +6046,9 @@ data:
     - {name: Iron Spear Piercing the Clouds, tongue: translation}
     - {name: Jade Fan Dance, tongue: translation}
     - {name: Jari, tongue: tanvuri, built: [ja, ri]}
-    - {name: Jaunou, tongue: tanvuri, built: [jau, nou]}
-    - {name: Jenshou, tongue: tanvuri, built: [jen, shou]}
-    - {name: Jingdou, tongue: tanvuri, built: [jing, dou]}
+    - {name: Jaunou, tongue: tanvuri, kind: place, built: [jau, nou]}
+    - {name: Jenshou, tongue: tanvuri, kind: place, built: [jen, shou]}
+    - {name: Jingdou, tongue: tanvuri, kind: place, built: [jing, dou]}
     - {name: Jingdou Bridge, tongue: translation}
     - {name: Jinwou, tongue: tanvuri, built: [jin, wou], gloss: warm court}
     - {name: Kandou, tongue: tanvuri, built: [kan, dou], gloss: wide road}
@@ -6063,8 +6063,8 @@ data:
     - {name: Kengnou, tongue: tanvuri, built: [keng, nou], gloss: thousand fields}
     - {name: Kin by Blood, tongue: translation}
     - {name: Kin by Marriage, tongue: translation}
-    - {name: Kwisen, tongue: tanvuri, built: [kwi, sen]}
-    - {name: Kwozheng, tongue: tanvuri, built: [kwo, zheng]}
+    - {name: Kwisen, tongue: tanvuri, kind: place, built: [kwi, sen]}
+    - {name: Kwozheng, tongue: tanvuri, kind: place, built: [kwo, zheng]}
     - {name: Kwozheng Province, tongue: translation}
     - {name: Lanei, tongue: tanvuri, built: [la, nei]}
     - {name: Lay, tongue: translation}
@@ -6085,7 +6085,7 @@ data:
     - {name: Meiwo, tongue: tanvuri, built: [mei, wo]}
     - {name: "Meiwo, The Minister of Dreams", tongue: translation}
     - {name: Mwochai, tongue: tanvuri, built: [mwo, chai], gloss: green peak}
-    - {name: Mwonou, tongue: tanvuri, built: [mwo, nou]}
+    - {name: Mwonou, tongue: tanvuri, kind: place, built: [mwo, nou]}
     - {name: Mwonou Province, tongue: translation}
     - {name: Mwoshou, tongue: tanvuri, built: [mwo, shou], gloss: green river}
     - {name: Neitsai, tongue: tanvuri, built: [nei, tsai]}
@@ -6120,8 +6120,8 @@ data:
     - {name: Registrar, tongue: translation}
     - {name: Registrar of Allocations, tongue: translation}
     - {name: Rinho Dauweng, tongue: tanvuri, built: [rin, ho, dau, weng]}
-    - {name: Rinnou, tongue: tanvuri, built: [rin, nou]}
-    - {name: Rinzho, tongue: tanvuri, built: [rin, zho]}
+    - {name: Rinnou, tongue: tanvuri, kind: place, built: [rin, nou]}
+    - {name: Rinzho, tongue: tanvuri, kind: given, built: [rin, zho]}
     - {name: Rider, tongue: translation}
     - {name: Rishou, tongue: tanvuri, built: [ri, shou], gloss: sail shore}
     - {name: Rising Dragon, tongue: translation}
@@ -6187,8 +6187,8 @@ data:
     - {name: Teng Chou, tongue: tanvuri, built: [teng, chou]}
     - {name: Teng Chou Script, tongue: translation}
     - {name: Teng Gwi, tongue: tanvuri, built: [teng, gwi]}
-    - {name: Tengmou, tongue: tanvuri, built: [teng, mou]}
-    - {name: Tengrau, tongue: tanvuri, built: [teng, rau]}
+    - {name: Tengmou, tongue: tanvuri, kind: place, built: [teng, mou]}
+    - {name: Tengrau, tongue: tanvuri, kind: given, built: [teng, rau]}
     - {name: Tengshou, tongue: tanvuri, built: [teng, shou]}
     - {name: Tengshou River, tongue: translation}
     - {name: Tengwou Rong Lei, tongue: tanvuri, built: [teng, wou, rong, lei]}
@@ -6277,8 +6277,8 @@ data:
     - {name: Tsaiken, tongue: tanvuri, built: [tsai, ken]}
     - {name: Tsai Sei, tongue: tanvuri, built: [tsai, sei]}
     - {name: Tseising, tongue: tanvuri, built: [tsei, sing]}
-    - {name: Tuija Wengyan, tongue: tanvuri, built: [tui, ja, weng, yan]}
-    - {name: Tuizho, tongue: tanvuri, built: [tui, zho]}
+    - {name: Tuija Wengyan, tongue: tanvuri, kind: given, built: [tui, ja, weng, yan]}
+    - {name: Tuizho, tongue: tanvuri, kind: given, built: [tui, zho]}
     - {name: Unsworn, tongue: translation}
     - {name: Wai Singzhwo, tongue: tanvuri, built: [wai, sing, zhwo]}
     - {name: Wandwo, tongue: tanvuri, built: [wan, dwo]}
@@ -6294,24 +6294,24 @@ data:
     - {name: Watcher, tongue: translation}
     - {name: Watsai, tongue: tanvuri, built: [wa, tsai]}
     - {name: Wei Zhai Rwi, tongue: tanvuri, built: [wei, zhai, rwi]}
-    - {name: Weichai, tongue: tanvuri, built: [wei, chai]}
+    - {name: Weichai, tongue: tanvuri, kind: place, built: [wei, chai]}
     - {name: Weizhwo, tongue: tanvuri, built: [wei, zhwo]}
     - {name: "Weizhwo Daunei, the Jade Sovereign", tongue: translation}
-    - {name: Weng Hen Rau Chai, tongue: tanvuri, built: [weng, hen, rau, chai]}
+    - {name: Weng Hen Rau Chai, tongue: tanvuri, kind: given, built: [weng, hen, rau, chai]}
     - {name: Wengdau Zhouwo, tongue: tanvuri, built: [weng, dau, zhou, wo]}
     - {name: Wenshou, tongue: tanvuri, built: [wen, shou], gloss: middle river}
     - {name: Wind Tiger Roars Across Thunder Mountain, tongue: translation}
     - {name: Wodou, tongue: tanvuri, built: [wo, dou]}
     - {name: "Wodou, The Minister of Roads", tongue: translation}
-    - {name: Wogen Henzhwo, tongue: tanvuri, built: [wo, gen, hen, zhwo]}
+    - {name: Wogen Henzhwo, tongue: tanvuri, kind: given, built: [wo, gen, hen, zhwo]}
     - {name: Wohou, tongue: tanvuri, built: [wo, hou]}
     - {name: Wojing Ja, tongue: tanvuri, built: [wo, jing, ja]}
-    - {name: Wongsen, tongue: tanvuri, built: [wong, sen]}
+    - {name: Wongsen, tongue: tanvuri, kind: place, built: [wong, sen]}
     - {name: Wongsen Province, tongue: translation}
     - {name: Wonou, tongue: tanvuri, built: [wo, nou], gloss: soldier field}
     - {name: Wouchei, tongue: tanvuri, built: [wou, chei]}
-    - {name: Yanchai Zhau, tongue: tanvuri, built: [yan, chai, zhau]}
-    - {name: Yanzho, tongue: tanvuri, built: [yan, zho]}
+    - {name: Yanchai Zhau, tongue: tanvuri, kind: byname, built: [yan, chai, zhau]}
+    - {name: Yanzho, tongue: tanvuri, kind: given, built: [yan, zho]}
     - {name: Yolei, tongue: tanvuri, built: [yo, lei]}
     - {name: Youbwi, tongue: tanvuri, built: [you, bwi]}
     - {name: Youweng, tongue: tanvuri, built: [you, weng]}
@@ -6321,12 +6321,12 @@ data:
     - {name: Zhausou, tongue: tanvuri, built: [zhau, sou]}
     - {name: Zhawo, tongue: tanvuri, built: [zha, wo]}
     - {name: Zhazho, tongue: tanvuri, built: [zha, zho]}
-    - {name: Zhengnou, tongue: tanvuri, built: [zheng, nou]}
+    - {name: Zhengnou, tongue: tanvuri, kind: place, built: [zheng, nou]}
     - {name: Zhinho, tongue: tanvuri, built: [zhin, ho]}
     - {name: "Zhinho, The Minister of Fire", tongue: translation}
     - {name: Zho Zhei, tongue: tanvuri, built: [zho, zhei]}
     - {name: Zhoushou Zho, tongue: tanvuri, built: [zhou, shou, zho]}
-    - {name: Zhowen, tongue: tanvuri, built: [zho, wen]}
+    - {name: Zhowen, tongue: tanvuri, kind: place, built: [zho, wen]}
     - {name: Zhowo, tongue: tanvuri, built: [zho, wo]}
     - {name: Zhozhwo, tongue: tanvuri, built: [zho, zhwo]}
   retired:

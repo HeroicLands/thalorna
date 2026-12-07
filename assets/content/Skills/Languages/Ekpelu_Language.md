@@ -5757,23 +5757,23 @@ data:
     - {name: Canopy Foragers, tongue: translation}
     - {name: Court-keepers, tongue: translation}
     - {name: Daboko Dalon, tongue: ekpelu, built: [daboko, dalon]}
-    - {name: Dagbe Kpalula, tongue: ekpelu, built: [dagbe, kpalu, -la]}
-    - {name: Dano Kirola, tongue: ekpelu, built: [dano, kiro, -la]}
+    - {name: Dagbe Kpalula, tongue: ekpelu, kind: given, built: [dagbe, kpalu, -la]}
+    - {name: Dano Kirola, tongue: ekpelu, kind: given, built: [dano, kiro, -la]}
     - {name: The Dark River, tongue: translation}
-    - {name: Dibo Sewila, tongue: ekpelu, built: [dibo, sewi, -la]}
-    - {name: Dipo Gbelela, tongue: ekpelu, built: [dipo, gbele, -la]}
+    - {name: Dibo Sewila, tongue: ekpelu, kind: given, built: [dibo, sewi, -la]}
+    - {name: Dipo Gbelela, tongue: ekpelu, kind: given, built: [dipo, gbele, -la]}
     - {name: Edge-people, tongue: translation}
     - {name: Ekpelu Language, tongue: translation}
     - {name: Ekpelu Lexicon, tongue: translation}
     - {name: The Forest Peoples, tongue: translation}
     - {name: Gbasa Salu, tongue: ekpelu, built: [gbasa, salu]}
     - {name: The Gbelela, tongue: translation}
-    - {name: Gbelela, tongue: ekpelu, built: [gbele, -la]}
+    - {name: Gbelela, tongue: ekpelu, kind: byname, built: [gbele, -la]}
     - {name: Gbelela Tribe, tongue: translation}
     - {name: Gbenindo, tongue: ekpelu, built: [gbenindo]}
-    - {name: Gbulu Lihola, tongue: ekpelu, built: [gbulu, liho, -la]}
+    - {name: Gbulu Lihola, tongue: ekpelu, kind: given, built: [gbulu, liho, -la]}
     - {name: Hanger of Offerings, tongue: translation}
-    - {name: Hira Wenela, tongue: ekpelu, built: [hira, wene, -la]}
+    - {name: Hira Wenela, tongue: ekpelu, kind: given, built: [hira, wene, -la]}
     - {name: Hoba Liho, tongue: ekpelu, built: [hoba, liho]}
     - {name: Keeper of the Hokpe, tongue: translation}
     - {name: Keeper of the Honey Trees, tongue: translation}
@@ -5782,60 +5782,60 @@ data:
     - {name: Keeper of the Lower Landing, tongue: translation}
     - {name: Keeper of the Trails, tongue: translation}
     - {name: Keeper of the Upper Landing, tongue: translation}
-    - {name: Kele Morola, tongue: ekpelu, built: [kele, moro, -la]}
+    - {name: Kele Morola, tongue: ekpelu, kind: given, built: [kele, moro, -la]}
     - {name: Kelendo, tongue: ekpelu, built: [kelendo]}
     - {name: Kiro Bolu, tongue: ekpelu, built: [kiro, bolu]}
     - {name: Kiro Ndolu, tongue: ekpelu, built: [kiro, ndolu]}
     - {name: The Kirola, tongue: translation}
-    - {name: Kirola, tongue: ekpelu, built: [kiro, -la]}
+    - {name: Kirola, tongue: ekpelu, kind: byname, built: [kiro, -la]}
     - {name: Kirola Camp, tongue: translation}
     - {name: Kirola Tribe, tongue: translation}
-    - {name: Kobolu Lihola, tongue: ekpelu, built: [kobolu, liho, -la]}
+    - {name: Kobolu Lihola, tongue: ekpelu, kind: given, built: [kobolu, liho, -la]}
     - {name: Kolu Dalon, tongue: ekpelu, built: [kolu, dalon]}
     - {name: Kolu Tolon, tongue: ekpelu, built: [kolu, tolon]}
     - {name: The Kpalula, tongue: translation}
-    - {name: Kpalula, tongue: ekpelu, built: [kpalu, -la]}
+    - {name: Kpalula, tongue: ekpelu, kind: byname, built: [kpalu, -la]}
     - {name: Kpalula Tribe, tongue: translation}
     - {name: Kpaso, tongue: ekpelu, built: [kpaso]}
-    - {name: Kubi Gbele, tongue: ekpelu, built: [kubi, gbele]}
-    - {name: Kubi Sewi, tongue: ekpelu, built: [kubi, sewi]}
+    - {name: Kubi Gbele, tongue: ekpelu, kind: place, built: [kubi, gbele]}
+    - {name: Kubi Sewi, tongue: ekpelu, kind: place, built: [kubi, sewi]}
     - {name: Kubindo, tongue: ekpelu, built: [kubi, -ndo]}
     - {name: Leader of the Spotted Guard, tongue: translation}
     - {name: The Leopard King, tongue: translation}
     - {name: Leopard King, tongue: translation}
     - {name: The Lihola, tongue: translation}
-    - {name: Lihola, tongue: ekpelu, built: [liho, -la]}
+    - {name: Lihola, tongue: ekpelu, kind: byname, built: [liho, -la]}
     - {name: Lihola Camp, tongue: translation}
     - {name: Lihola Tribe, tongue: translation}
-    - {name: Luwa Bolu, tongue: ekpelu, built: [luwa, bolu]}
-    - {name: Luwa Gbasa, tongue: ekpelu, built: [luwa, gbasa]}
+    - {name: Luwa Bolu, tongue: ekpelu, kind: place, built: [luwa, bolu]}
+    - {name: Luwa Gbasa, tongue: ekpelu, kind: place, built: [luwa, gbasa]}
     - {name: The Luwala, tongue: translation}
-    - {name: Luwala, tongue: ekpelu, built: [luwa, -la]}
+    - {name: Luwala, tongue: ekpelu, kind: byname, built: [luwa, -la]}
     - {name: Luwala Camp, tongue: translation}
     - {name: Luwala Tribe, tongue: translation}
     - {name: Luwando, tongue: ekpelu, built: [luwa, -ndo]}
     - {name: Maker of the Ewudi, tongue: translation}
-    - {name: Mbeko Sewila, tongue: ekpelu, built: [mbeko, sewi, -la]}
+    - {name: Mbeko Sewila, tongue: ekpelu, kind: given, built: [mbeko, sewi, -la]}
     - {name: Mbeli, tongue: ekpelu, built: [mbeli]}
     - {name: Meli Gbele, tongue: ekpelu, built: [meli, gbele]}
     - {name: Meli Yeso, tongue: ekpelu, built: [meli, yeso]}
     - {name: Moro Yeso, tongue: ekpelu, built: [moro, yeso]}
     - {name: The Morola, tongue: translation}
-    - {name: Morola, tongue: ekpelu, built: [moro, -la]}
+    - {name: Morola, tongue: ekpelu, kind: byname, built: [moro, -la]}
     - {name: Morola Landing, tongue: translation}
     - {name: Morola Tribe, tongue: translation}
-    - {name: Ndoko Kpalula, tongue: ekpelu, built: [ndoko, kpalu, -la]}
+    - {name: Ndoko Kpalula, tongue: ekpelu, kind: given, built: [ndoko, kpalu, -la]}
     - {name: Ngoto Kiro, tongue: ekpelu, built: [ngoto, kiro]}
     - {name: Ngoto Mbala, tongue: ekpelu, built: [ngoto, mbala]}
     - {name: The Ngotola, tongue: translation}
-    - {name: Ngotola, tongue: ekpelu, built: [ngoto, -la]}
+    - {name: Ngotola, tongue: ekpelu, kind: byname, built: [ngoto, -la]}
     - {name: Ngotola Camp, tongue: translation}
     - {name: Ngotola Tribe, tongue: translation}
     - {name: The Old River, tongue: translation}
     - {name: Pewa Gbasa, tongue: ekpelu, built: [pewa, gbasa]}
     - {name: Pewa Ngoto, tongue: ekpelu, built: [pewa, ngoto]}
     - {name: Pewaye, tongue: ekpelu, built: [pewa, -ye]}
-    - {name: Rano Ngotola, tongue: ekpelu, built: [rano, ngoto, -la]}
+    - {name: Rano Ngotola, tongue: ekpelu, kind: given, built: [rano, ngoto, -la]}
     - {name: Receiver of Gifts, tongue: translation}
     - {name: Red-Spear, tongue: translation}
     - {name: River-keepers, tongue: translation}
@@ -5843,14 +5843,14 @@ data:
     - {name: Salu Moro, tongue: ekpelu, built: [salu, moro]}
     - {name: Salu Selan, tongue: ekpelu, built: [salu, selan]}
     - {name: Salu Yesan, tongue: ekpelu, built: [salu, yesan]}
-    - {name: Sepo Balola, tongue: ekpelu}
+    - {name: Sepo Balola, tongue: ekpelu, kind: given}
     - {name: The Serpent Court, tongue: translation}
     - {name: Sewi Kiro, tongue: ekpelu, built: [sewi, kiro]}
     - {name: The Sewila, tongue: translation}
-    - {name: Sewila, tongue: ekpelu, built: [sewi, -la]}
+    - {name: Sewila, tongue: ekpelu, kind: byname, built: [sewi, -la]}
     - {name: Sewila Tribe, tongue: translation}
     - {name: Sini Gbele, tongue: ekpelu, built: [sini, gbele]}
-    - {name: Sini Luwala, tongue: ekpelu, built: [sini, luwa, -la]}
+    - {name: Sini Luwala, tongue: ekpelu, kind: given, built: [sini, luwa, -la]}
     - {name: Sogo Kolu, tongue: ekpelu, built: [sogo, kolu]}
     - {name: Speaker, tongue: translation}
     - {name: Tolu, tongue: ekpelu, built: [tolu]}
@@ -5860,7 +5860,7 @@ data:
     - {name: Wene Kolu, tongue: ekpelu, built: [wene, kolu]}
     - {name: Wene Tolon, tongue: ekpelu, built: [wene, tolon]}
     - {name: The Wenela, tongue: translation}
-    - {name: Wenela, tongue: ekpelu, built: [wene, -la]}
+    - {name: Wenela, tongue: ekpelu, kind: byname, built: [wene, -la]}
     - {name: Wenela Camp, tongue: translation}
     - {name: Wenela Tribe, tongue: translation}
     - {name: Wibo, tongue: ekpelu, built: [wibo]}

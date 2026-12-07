@@ -84,18 +84,18 @@ data:
     - {tag: kawiskak, meaning: a Kawiskak name, language: skill-kawiskaklng}
     - {tag: translation, meaning: a name given in the language of these pages}
   register:
-    - {name: kawiskak, tongue: kawiskak}
+    - {name: kawiskak, tongue: kawiskak, kind: place}
     - {name: Spruce People, tongue: translation}
     - {name: Kawiskak Region, tongue: translation}
     - {name: Kawiskak Language, tongue: translation}
-    - {name: okiskosipa, tongue: kawiskak}
+    - {name: okiskosipa, tongue: kawiskak, kind: place}
     - {name: Fish Lake, tongue: translation}
-    - {name: apowosipa, tongue: kawiskak}
+    - {name: apowosipa, tongue: kawiskak, kind: place}
     - {name: Loon Lake, tongue: translation}
     - {name: Loon Lake Killing, tongue: translation}
-    - {name: kopiskosipa, tongue: kawiskak}
+    - {name: kopiskosipa, tongue: kawiskak, kind: place}
     - {name: Beaver Lake, tongue: translation}
-    - {name: tapiskosipa, tongue: kawiskak}
+    - {name: tapiskosipa, tongue: kawiskak, kind: place}
     - {name: Copper Lake, tongue: translation}
     - {name: Beaver band, tongue: translation}
     - {name: Loon band, tongue: translation}
@@ -110,22 +110,22 @@ data:
     - {name: The Stone Rooms, tongue: translation}
     - {name: Barren-Ground People, tongue: translation}
     - {name: Ice-Edge People, tongue: translation}
-    - {name: osipisa, tongue: kawiskak}
+    - {name: osipisa, tongue: kawiskak, kind: given}
     - {name: wasonomin, tongue: kawiskak}
     - {name: apowisa, tongue: kawiskak}
-    - {name: wipikwomin, tongue: kawiskak}
+    - {name: wipikwomin, tongue: kawiskak, kind: given}
     - {name: okiskikwa, tongue: kawiskak}
-    - {name: yahkinisa, tongue: kawiskak}
-    - {name: ospinosi, tongue: kawiskak}
-    - {name: sinapitak, tongue: kawiskak}
-    - {name: kitoskapo, tongue: kawiskak}
-    - {name: ahpikapo, tongue: kawiskak}
-    - {name: tomaskasin, tongue: kawiskak}
-    - {name: pastokitak, tongue: kawiskak}
+    - {name: yahkinisa, tongue: kawiskak, kind: given}
+    - {name: ospinosi, tongue: kawiskak, kind: given}
+    - {name: sinapitak, tongue: kawiskak, kind: given}
+    - {name: kitoskapo, tongue: kawiskak, kind: given}
+    - {name: ahpikapo, tongue: kawiskak, kind: given}
+    - {name: tomaskasin, tongue: kawiskak, kind: given}
+    - {name: pastokitak, tongue: kawiskak, kind: given}
     - {name: yahkinapo, tongue: kawiskak}
-    - {name: kawiskasin, tongue: kawiskak}
-    - {name: tapiskostin, tongue: kawiskak}
-    - {name: wanoskomin, tongue: kawiskak}
+    - {name: kawiskasin, tongue: kawiskak, kind: given}
+    - {name: tapiskostin, tongue: kawiskak, kind: given}
+    - {name: wanoskomin, tongue: kawiskak, kind: given}
     - {name: kopiskak, tongue: kawiskak}
     - {name: okiskak, tongue: kawiskak}
     - {name: apowak, tongue: kawiskak}

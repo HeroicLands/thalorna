@@ -6600,14 +6600,14 @@ data:
     - {tag: other, meaning: a name in no tongue these pages name}
   register:
     - {name: Lusinia, tongue: elavendri}
-    - {name: Berav, tongue: elavendri}
-    - {name: Kírtala, tongue: elavendri}
-    - {name: Sírtala, tongue: elavendri}
+    - {name: Berav, tongue: elavendri, kind: place}
+    - {name: Kírtala, tongue: elavendri, kind: given}
+    - {name: Sírtala, tongue: elavendri, kind: given}
     - {name: Dhárgandi, tongue: elavendri}
-    - {name: Ronken, tongue: elavendri}
+    - {name: Ronken, tongue: elavendri, kind: given}
     - {name: Sélmoros, tongue: elavendri}
-    - {name: Áelithra, tongue: elavendri}
-    - {name: Énevin, tongue: elavendri}
+    - {name: Áelithra, tongue: elavendri, kind: given}
+    - {name: Énevin, tongue: elavendri, kind: byname}
     - {name: Áelendan Wardens, tongue: translation}
     - {name: The Wardens, tongue: translation}
     - {name: Guardians of the Pact, tongue: translation}
@@ -6621,57 +6621,57 @@ data:
     - {name: Initiate, tongue: translation}
     - {name: Grovekeeper, tongue: translation}
     - {name: Grove-Elder, tongue: translation}
-    - {name: Álira, tongue: elavendri}
-    - {name: Kálmereth, tongue: elavendri}
-    - {name: Árevin, tongue: elavendri}
-    - {name: Lidren, tongue: elavendri}
-    - {name: Élithe, tongue: elavendri}
-    - {name: Sarneth, tongue: elavendri}
-    - {name: Garlen, tongue: elavendri}
-    - {name: Darel, tongue: elavendri}
-    - {name: Ídrise, tongue: elavendri}
-    - {name: Kórisvar, tongue: elavendri}
-    - {name: Parthun, tongue: elavendri}
-    - {name: Pelthal, tongue: elavendri}
-    - {name: Ranthor, tongue: elavendri}
-    - {name: Párdalen, tongue: elavendri}
-    - {name: Sevren, tongue: elavendri}
-    - {name: Mírkelis, tongue: elavendri}
-    - {name: Tárella, tongue: elavendri}
-    - {name: Veldor, tongue: elavendri}
-    - {name: Áleren Párdalen, tongue: elavendri}
-    - {name: Melrik Salvin, tongue: elavendri}
-    - {name: Melrik Tárvenel, tongue: elavendri}
-    - {name: Drethar Salthar, tongue: elavendri}
-    - {name: Drinel Salvin, tongue: elavendri}
-    - {name: Darva Nareth, tongue: elavendri}
-    - {name: Deren Kálmereth, tongue: elavendri}
-    - {name: Daran Véldarin, tongue: elavendri}
-    - {name: Keilith, tongue: elavendri}
-    - {name: Émina Othral, tongue: elavendri}
-    - {name: Ermin Véldarin, tongue: elavendri}
-    - {name: Hethar Othral, tongue: elavendri}
-    - {name: Lyenna Kardeth, tongue: elavendri}
-    - {name: Hálira Nareth, tongue: elavendri}
-    - {name: Ívelin Salreth, tongue: elavendri}
-    - {name: Jethra Lidren, tongue: elavendri}
-    - {name: Kélvira Salthar, tongue: elavendri}
-    - {name: Horen Halren, tongue: elavendri}
-    - {name: Lenor Kardeth, tongue: elavendri}
-    - {name: Malsa Nareth, tongue: elavendri}
-    - {name: Methra Salreth, tongue: elavendri}
-    - {name: Óvelin Salthar, tongue: elavendri}
-    - {name: Palva Véldarin, tongue: elavendri}
-    - {name: Parthun Kardeth, tongue: elavendri}
-    - {name: Pórena Darel, tongue: elavendri}
-    - {name: Ralva Salreth, tongue: elavendri}
-    - {name: Sárena Párdalen, tongue: elavendri}
-    - {name: Sedrik Mórlineth, tongue: elavendri}
-    - {name: Taldor Kálmereth, tongue: elavendri}
-    - {name: Thalrik Halren, tongue: elavendri}
-    - {name: Thoren Pelthal, tongue: elavendri}
-    - {name: Velthra Othral, tongue: elavendri}
-    - {name: Jalith Kálmereth, tongue: elavendri}
+    - {name: Álira, tongue: elavendri, kind: given}
+    - {name: Kálmereth, tongue: elavendri, kind: byname}
+    - {name: Árevin, tongue: elavendri, kind: given}
+    - {name: Lidren, tongue: elavendri, kind: byname}
+    - {name: Élithe, tongue: elavendri, kind: given}
+    - {name: Sarneth, tongue: elavendri, kind: byname}
+    - {name: Garlen, tongue: elavendri, kind: given}
+    - {name: Darel, tongue: elavendri, kind: byname}
+    - {name: Ídrise, tongue: elavendri, kind: given}
+    - {name: Kórisvar, tongue: elavendri, kind: byname}
+    - {name: Parthun, tongue: elavendri, kind: given}
+    - {name: Pelthal, tongue: elavendri, kind: byname}
+    - {name: Ranthor, tongue: elavendri, kind: given}
+    - {name: Párdalen, tongue: elavendri, kind: byname}
+    - {name: Sevren, tongue: elavendri, kind: given}
+    - {name: Mírkelis, tongue: elavendri, kind: byname}
+    - {name: Tárella, tongue: elavendri, kind: given}
+    - {name: Veldor, tongue: elavendri, kind: given}
+    - {name: Áleren Párdalen, tongue: elavendri, kind: given}
+    - {name: Melrik Salvin, tongue: elavendri, kind: given}
+    - {name: Melrik Tárvenel, tongue: elavendri, kind: given}
+    - {name: Drethar Salthar, tongue: elavendri, kind: given}
+    - {name: Drinel Salvin, tongue: elavendri, kind: given}
+    - {name: Darva Nareth, tongue: elavendri, kind: given}
+    - {name: Deren Kálmereth, tongue: elavendri, kind: given}
+    - {name: Daran Véldarin, tongue: elavendri, kind: given}
+    - {name: Keilith, tongue: elavendri, kind: given}
+    - {name: Émina Othral, tongue: elavendri, kind: given}
+    - {name: Ermin Véldarin, tongue: elavendri, kind: given}
+    - {name: Hethar Othral, tongue: elavendri, kind: given}
+    - {name: Lyenna Kardeth, tongue: elavendri, kind: given}
+    - {name: Hálira Nareth, tongue: elavendri, kind: given}
+    - {name: Ívelin Salreth, tongue: elavendri, kind: given}
+    - {name: Jethra Lidren, tongue: elavendri, kind: given}
+    - {name: Kélvira Salthar, tongue: elavendri, kind: given}
+    - {name: Horen Halren, tongue: elavendri, kind: given}
+    - {name: Lenor Kardeth, tongue: elavendri, kind: given}
+    - {name: Malsa Nareth, tongue: elavendri, kind: given}
+    - {name: Methra Salreth, tongue: elavendri, kind: given}
+    - {name: Óvelin Salthar, tongue: elavendri, kind: given}
+    - {name: Palva Véldarin, tongue: elavendri, kind: given}
+    - {name: Parthun Kardeth, tongue: elavendri, kind: given}
+    - {name: Pórena Darel, tongue: elavendri, kind: given}
+    - {name: Ralva Salreth, tongue: elavendri, kind: given}
+    - {name: Sárena Párdalen, tongue: elavendri, kind: given}
+    - {name: Sedrik Mórlineth, tongue: elavendri, kind: given}
+    - {name: Taldor Kálmereth, tongue: elavendri, kind: given}
+    - {name: Thalrik Halren, tongue: elavendri, kind: given}
+    - {name: Thoren Pelthal, tongue: elavendri, kind: given}
+    - {name: Velthra Othral, tongue: elavendri, kind: given}
+    - {name: Jalith Kálmereth, tongue: elavendri, kind: given}
     - {name: Élavendri, tongue: elavendri}
     - {name: Áelendan People, tongue: translation}
     - {name: People of the Pact, tongue: translation}
@@ -6696,15 +6696,15 @@ data:
     - {name: Tribal Lands, tongue: translation}
     - {name: The Interior, tongue: translation}
     - {name: Aelirosse, tongue: other:senali}
-    - {name: Sórvanda, tongue: elavendri}
+    - {name: Sórvanda, tongue: elavendri, kind: place}
     - {name: The Drenavar Spine, tongue: translation}
     - {name: The Drenavar, tongue: translation}
     - {name: Drenavar Mountains, tongue: translation}
-    - {name: Elanmere, tongue: elavendri}
+    - {name: Elanmere, tongue: elavendri, kind: place}
     - {name: Ésalosa Lodge, tongue: translation}
     - {name: Ésalosa, tongue: other:aelendi}
-    - {name: Ethalosse, tongue: elavendri}
-    - {name: Sóurimel, tongue: elavendri}
+    - {name: Ethalosse, tongue: elavendri, kind: place}
+    - {name: Sóurimel, tongue: elavendri, kind: place}
     - {name: The Silver Forests, tongue: translation}
     - {name: The Uron Tekhi, tongue: translation}
     - {name: The Tekhi, tongue: translation}
@@ -6727,22 +6727,22 @@ data:
     - {name: Keeper of the Closed Songs, tongue: translation}
     - {name: Keeper of a Lesser Grove, tongue: translation}
     - {name: Circuit-Walker, tongue: translation}
-    - {name: Áuldalon, tongue: elavendri}
+    - {name: Áuldalon, tongue: elavendri, kind: place}
     - {name: Kélpasi, tongue: other:aelendi}
-    - {name: Valdun, tongue: elavendri}
-    - {name: Lísere, tongue: elavendri}
+    - {name: Valdun, tongue: elavendri, kind: place}
+    - {name: Lísere, tongue: elavendri, kind: place}
     - {name: Lísere Bay, tongue: translation}
-    - {name: Élavendre, tongue: elavendri}
+    - {name: Élavendre, tongue: elavendri, kind: place}
     - {name: Élavendre Region, tongue: translation}
     - {name: Élavendren People, tongue: translation}
     - {name: Élavendren, tongue: elavendri}
     - {name: The Fae Courts, tongue: translation}
-    - {name: Kardeth, tongue: elavendri}
-    - {name: Lirve, tongue: elavendri}
-    - {name: Hélithron, tongue: elavendri}
-    - {name: Liranel, tongue: elavendri}
+    - {name: Kardeth, tongue: elavendri, kind: byname}
+    - {name: Lirve, tongue: elavendri, kind: place}
+    - {name: Hélithron, tongue: elavendri, kind: place}
+    - {name: Liranel, tongue: elavendri, kind: place}
     - {name: Port Aelion, tongue: translation}
-    - {name: Serenthale, tongue: elavendri}
+    - {name: Serenthale, tongue: elavendri, kind: place}
     - {name: Heart of Dirikri, tongue: translation}
     - {name: Kingdom of Élavendre, tongue: translation}
     - {name: Outlaw, tongue: translation}
@@ -6799,21 +6799,21 @@ data:
     - {name: The First Crowning of Élavendre, tongue: translation}
     - {name: The First Crowning, tongue: translation}
     - {name: The Tree-Line Oath, tongue: translation}
-    - {name: Táldoren, tongue: elavendri}
-    - {name: Orethan, tongue: elavendri}
+    - {name: Táldoren, tongue: elavendri, kind: given}
+    - {name: Orethan, tongue: elavendri, kind: byname}
     - {name: The Tribute of Élavendre, tongue: translation}
     - {name: The Treaty of Valdun, tongue: translation}
-    - {name: Réidane, tongue: elavendri}
+    - {name: Réidane, tongue: elavendri, kind: given}
     - {name: The Sórvanda Closing, tongue: translation}
     - {name: The King's Cut, tongue: translation}
-    - {name: Kírethel, tongue: elavendri}
-    - {name: Hóuradel, tongue: elavendri}
-    - {name: Thélmoren, tongue: elavendri}
+    - {name: Kírethel, tongue: elavendri, kind: byname}
+    - {name: Hóuradel, tongue: elavendri, kind: given}
+    - {name: Thélmoren, tongue: elavendri, kind: given}
     - {name: Nelgan, tongue: other:aelendi}
     - {name: The Snow-Gate, tongue: translation}
-    - {name: Péravel, tongue: elavendri}
+    - {name: Péravel, tongue: elavendri, kind: place}
     - {name: The Berav, tongue: translation}
-    - {name: Éllive, tongue: elavendri}
+    - {name: Éllive, tongue: elavendri, kind: place}
     - {name: Élavendri Language, tongue: translation}
     - {name: Apprentice, tongue: translation}
     - {name: Sálenda of the Long Stair, tongue: translation}
@@ -6872,39 +6872,39 @@ data:
     - {name: Hálvireth's Line, tongue: translation}
     - {name: The Long Thread, tongue: translation}
     - {name: Áuvenna's Thread, tongue: translation}
-    - {name: Dalren, tongue: elavendri}
-    - {name: Moren, tongue: elavendri}
-    - {name: Naldor, tongue: elavendri}
-    - {name: Tenral, tongue: elavendri}
-    - {name: Orlen, tongue: elavendri}
-    - {name: Denrik, tongue: elavendri}
-    - {name: Salten, tongue: elavendri}
-    - {name: Halden, tongue: elavendri}
-    - {name: Kelda, tongue: elavendri}
-    - {name: Arvend, tongue: elavendri}
-    - {name: Jeldor, tongue: elavendri}
-    - {name: Derva, tongue: elavendri}
-    - {name: Sevrel, tongue: elavendri}
-    - {name: Hálvireth, tongue: elavendri}
-    - {name: Sílvera, tongue: elavendri}
-    - {name: Teiren, tongue: elavendri}
-    - {name: Méldoreth, tongue: elavendri}
-    - {name: Óuravel, tongue: elavendri}
-    - {name: Deneth, tongue: elavendri}
-    - {name: Kálvorin, tongue: elavendri}
-    - {name: Therseth, tongue: elavendri}
-    - {name: Reinor, tongue: elavendri}
-    - {name: Ílthera, tongue: elavendri}
-    - {name: Gálveren, tongue: elavendri}
-    - {name: Velthar, tongue: elavendri}
-    - {name: Sarhel, tongue: elavendri}
-    - {name: Nerrin, tongue: elavendri}
-    - {name: Árnolen, tongue: elavendri}
-    - {name: Lothel, tongue: elavendri}
-    - {name: Méreval, tongue: elavendri}
-    - {name: Áuvenna, tongue: elavendri}
-    - {name: Thélvara, tongue: elavendri}
-    - {name: Kelthar, tongue: elavendri}
+    - {name: Dalren, tongue: elavendri, kind: given}
+    - {name: Moren, tongue: elavendri, kind: given}
+    - {name: Naldor, tongue: elavendri, kind: given}
+    - {name: Tenral, tongue: elavendri, kind: given}
+    - {name: Orlen, tongue: elavendri, kind: given}
+    - {name: Denrik, tongue: elavendri, kind: given}
+    - {name: Salten, tongue: elavendri, kind: given}
+    - {name: Halden, tongue: elavendri, kind: given}
+    - {name: Kelda, tongue: elavendri, kind: given}
+    - {name: Arvend, tongue: elavendri, kind: given}
+    - {name: Jeldor, tongue: elavendri, kind: given}
+    - {name: Derva, tongue: elavendri, kind: given}
+    - {name: Sevrel, tongue: elavendri, kind: given}
+    - {name: Hálvireth, tongue: elavendri, kind: byname}
+    - {name: Sílvera, tongue: elavendri, kind: given}
+    - {name: Teiren, tongue: elavendri, kind: given}
+    - {name: Méldoreth, tongue: elavendri, kind: given}
+    - {name: Óuravel, tongue: elavendri, kind: given}
+    - {name: Deneth, tongue: elavendri, kind: given}
+    - {name: Kálvorin, tongue: elavendri, kind: given}
+    - {name: Therseth, tongue: elavendri, kind: given}
+    - {name: Reinor, tongue: elavendri, kind: given}
+    - {name: Ílthera, tongue: elavendri, kind: given}
+    - {name: Gálveren, tongue: elavendri, kind: given}
+    - {name: Velthar, tongue: elavendri, kind: given}
+    - {name: Sarhel, tongue: elavendri, kind: given}
+    - {name: Nerrin, tongue: elavendri, kind: given}
+    - {name: Árnolen, tongue: elavendri, kind: given}
+    - {name: Lothel, tongue: elavendri, kind: given}
+    - {name: Méreval, tongue: elavendri, kind: given}
+    - {name: Áuvenna, tongue: elavendri, kind: given}
+    - {name: Thélvara, tongue: elavendri, kind: given}
+    - {name: Kelthar, tongue: elavendri, kind: given}
     - {name: The Ring of Turned Paths, tongue: translation}
     - {name: Khálpilonpu, tongue: other:aelendi}
     - {name: The Kept Fire, tongue: translation}
@@ -6914,61 +6914,61 @@ data:
     - {name: Ólvarne, tongue: elavendri}
     - {name: The Hunter's Ring, tongue: translation}
     - {name: Pálmirno, tongue: other:aelendi}
-    - {name: Áimeline Úlmernde, tongue: elavendri}
+    - {name: Áimeline Úlmernde, tongue: elavendri, kind: given}
     - {name: Lady Áimeline Úlmernde, tongue: translation}
     - {name: Lady Áimeline, tongue: translation}
-    - {name: Lánthevile Halren, tongue: elavendri}
-    - {name: Mélvesa Elarven, tongue: elavendri}
+    - {name: Lánthevile Halren, tongue: elavendri, kind: given}
+    - {name: Mélvesa Elarven, tongue: elavendri, kind: given}
     - {name: Mother Mélvesa, tongue: translation}
-    - {name: Élenor Thaurnde, tongue: elavendri}
+    - {name: Élenor Thaurnde, tongue: elavendri, kind: given}
     - {name: Captain Élenor Thaurnde, tongue: translation}
     - {name: Captain Élenor, tongue: translation}
-    - {name: Úlmera Ósselnde, tongue: elavendri}
+    - {name: Úlmera Ósselnde, tongue: elavendri, kind: given}
     - {name: Chief Úlmera, tongue: translation}
-    - {name: Sérdale Lísernde, tongue: elavendri}
+    - {name: Sérdale Lísernde, tongue: elavendri, kind: given}
     - {name: Elder Healer Sérdale, tongue: translation}
-    - {name: Chénira Háresende, tongue: elavendri}
+    - {name: Chénira Háresende, tongue: elavendri, kind: given}
     - {name: Captain Chénira, tongue: translation}
-    - {name: Vargen Hálmesende, tongue: elavendri}
+    - {name: Vargen Hálmesende, tongue: elavendri, kind: given}
     - {name: Lord Vargen, tongue: translation}
-    - {name: Dalren Mórlineth, tongue: elavendri}
+    - {name: Dalren Mórlineth, tongue: elavendri, kind: given}
     - {name: Lord Dalren Mórlineth, tongue: translation}
     - {name: Lord Dalren, tongue: translation}
-    - {name: Urnath Dórkimnde, tongue: elavendri}
+    - {name: Urnath Dórkimnde, tongue: elavendri, kind: given}
     - {name: Lord Urnath the Cruel, tongue: translation}
     - {name: Lord Urnath, tongue: translation}
-    - {name: Tralkar Hérselnde, tongue: elavendri}
+    - {name: Tralkar Hérselnde, tongue: elavendri, kind: given}
     - {name: Captain Tralkar Hérselnde, tongue: translation}
     - {name: Captain Tralkar, tongue: translation}
-    - {name: Délitha Kélvasende, tongue: elavendri}
+    - {name: Délitha Kélvasende, tongue: elavendri, kind: given}
     - {name: Mother Délitha, tongue: translation}
-    - {name: Áulirane Kardeth, tongue: elavendri}
+    - {name: Áulirane Kardeth, tongue: elavendri, kind: given}
     - {name: Lady Áulirane of Kardeth, tongue: translation}
     - {name: Lady Áulirane, tongue: translation}
-    - {name: Ílsevile Tírvalnde, tongue: elavendri}
+    - {name: Ílsevile Tírvalnde, tongue: elavendri, kind: given}
     - {name: Magistrate Ílsevile Tírvalnde, tongue: translation}
     - {name: Magistrate Ílsevile, tongue: translation}
-    - {name: Sálvurne Áulirnde, tongue: elavendri}
+    - {name: Sálvurne Áulirnde, tongue: elavendri, kind: given}
     - {name: Foreman Sálvurne, tongue: translation}
-    - {name: Íthrola Sémrothende, tongue: elavendri}
+    - {name: Íthrola Sémrothende, tongue: elavendri, kind: given}
     - {name: Lady Íthrola, tongue: translation}
-    - {name: Lotren Ílthernde, tongue: elavendri}
+    - {name: Lotren Ílthernde, tongue: elavendri, kind: given}
     - {name: Sheriff Lotren Ílthernde, tongue: translation}
     - {name: Sheriff Lotren, tongue: translation}
-    - {name: Naldor Kardeth, tongue: elavendri}
+    - {name: Naldor Kardeth, tongue: elavendri, kind: given}
     - {name: Prince Naldor Kardeth, tongue: translation}
     - {name: Merchant Prince Naldor Kardeth, tongue: translation}
-    - {name: Kenrel Kardeth, tongue: elavendri}
+    - {name: Kenrel Kardeth, tongue: elavendri, kind: given}
     - {name: Lord Kenrel Kardeth, tongue: translation}
     - {name: Lord Kenrel, tongue: translation}
-    - {name: Heltan Kardeth, tongue: elavendri}
+    - {name: Heltan Kardeth, tongue: elavendri, kind: given}
     - {name: Lord Heltan Kardeth, tongue: translation}
     - {name: Lord Heltan, tongue: translation}
-    - {name: Nélamis Ólnarnde, tongue: elavendri}
+    - {name: Nélamis Ólnarnde, tongue: elavendri, kind: given}
     - {name: Lady Nélamis, tongue: translation}
-    - {name: Tenral Salthar, tongue: elavendri}
+    - {name: Tenral Salthar, tongue: elavendri, kind: given}
     - {name: Captain-Commander Tenral Salthar, tongue: translation}
-    - {name: Nyevasa Úrthavende, tongue: elavendri}
+    - {name: Nyevasa Úrthavende, tongue: elavendri, kind: given}
     - {name: Sorcerer Nyevasa, tongue: translation}
     - {name: Thárgalon of Kélpasi, tongue: translation}
     - {name: The Elders of Kélpasi, tongue: translation}
@@ -6990,31 +6990,31 @@ data:
     - {name: Of the Line, tongue: translation}
     - {name: Head of the House of Hálvireth, tongue: translation}
     - {name: Heir of Hálvireth, tongue: translation}
-    - {name: Áurenthe Kírethel, tongue: elavendri}
+    - {name: Áurenthe Kírethel, tongue: elavendri, kind: given}
     - {name: Queen Áurenthe Kírethel, tongue: translation}
     - {name: Queen Áurenthe, tongue: translation}
-    - {name: Yélaras Kírethel, tongue: elavendri}
+    - {name: Yélaras Kírethel, tongue: elavendri, kind: given}
     - {name: Prince Yélaras Kírethel, tongue: translation}
     - {name: Prince Yélaras, tongue: translation}
     - {name: Araelwen, tongue: elavendri}
-    - {name: Ruthelmar, tongue: elavendri}
-    - {name: Lámanis, tongue: elavendri}
-    - {name: Ósselen, tongue: elavendri}
-    - {name: Sirlathen, tongue: elavendri}
-    - {name: Gandelis, tongue: elavendri}
-    - {name: Kalvanel, tongue: elavendri}
+    - {name: Ruthelmar, tongue: elavendri, kind: place}
+    - {name: Lámanis, tongue: elavendri, kind: place}
+    - {name: Ósselen, tongue: elavendri, kind: place}
+    - {name: Sirlathen, tongue: elavendri, kind: place}
+    - {name: Gandelis, tongue: elavendri, kind: place}
+    - {name: Kalvanel, tongue: elavendri, kind: place}
     - {name: Zétmarendon, tongue: elavendri}
-    - {name: Ranthor Párdalen, tongue: elavendri}
-    - {name: Néthara Halren, tongue: elavendri}
-    - {name: Orlen Tárvenel, tongue: elavendri}
-    - {name: Sárena Salthar, tongue: elavendri}
-    - {name: Úkua-Araelwen, tongue: elavendri}
-    - {name: Siralonke, tongue: elavendri}
-    - {name: Olvalonke, tongue: elavendri}
-    - {name: Sarmelis, tongue: elavendri}
-    - {name: Durmelen, tongue: elavendri}
-    - {name: Hendrel, tongue: elavendri}
-    - {name: Harnasel, tongue: elavendri}
+    - {name: Ranthor Párdalen, tongue: elavendri, kind: given}
+    - {name: Néthara Halren, tongue: elavendri, kind: given}
+    - {name: Orlen Tárvenel, tongue: elavendri, kind: given}
+    - {name: Sárena Salthar, tongue: elavendri, kind: given}
+    - {name: Úkua-Araelwen, tongue: elavendri, kind: place}
+    - {name: Siralonke, tongue: elavendri, kind: place}
+    - {name: Olvalonke, tongue: elavendri, kind: place}
+    - {name: Sarmelis, tongue: elavendri, kind: place}
+    - {name: Durmelen, tongue: elavendri, kind: place}
+    - {name: Hendrel, tongue: elavendri, kind: place}
+    - {name: Harnasel, tongue: elavendri, kind: place}
     - {name: The Coast Road, tongue: translation}
     - {name: Quay Council of Sarmelis, tongue: translation}
     - {name: Garrison of Durmelen, tongue: translation}
@@ -7053,157 +7053,157 @@ data:
     - {name: Chain-Keeper, tongue: translation}
     - {name: Reckoner of Fuel, tongue: translation}
     - {name: Speaker to the Crown, tongue: translation}
-    - {name: Salten Elarven, tongue: elavendri}
-    - {name: Orlen Salthar, tongue: elavendri}
-    - {name: Moren Othral, tongue: elavendri}
-    - {name: Théironand Mórlineth, tongue: elavendri}
-    - {name: Kélvase Halren, tongue: elavendri}
-    - {name: Lámaine Ólnarnde, tongue: elavendri}
-    - {name: Ossel Hérselnde, tongue: elavendri}
-    - {name: Sáunarine Darel, tongue: elavendri}
-    - {name: Kálvirne Ílsevende, tongue: elavendri}
-    - {name: Sírrelure Thaurnde, tongue: elavendri}
-    - {name: Ryéthesand Sémrothende, tongue: elavendri}
-    - {name: Hálmesar Thólmarnde, tongue: elavendri}
-    - {name: Taldor Párdalen, tongue: elavendri}
-    - {name: Sólmere Kálmereth, tongue: elavendri}
-    - {name: Ílsevand Sérdalnde, tongue: elavendri}
+    - {name: Salten Elarven, tongue: elavendri, kind: given}
+    - {name: Orlen Salthar, tongue: elavendri, kind: given}
+    - {name: Moren Othral, tongue: elavendri, kind: given}
+    - {name: Théironand Mórlineth, tongue: elavendri, kind: given}
+    - {name: Kélvase Halren, tongue: elavendri, kind: given}
+    - {name: Lámaine Ólnarnde, tongue: elavendri, kind: given}
+    - {name: Ossel Hérselnde, tongue: elavendri, kind: given}
+    - {name: Sáunarine Darel, tongue: elavendri, kind: given}
+    - {name: Kálvirne Ílsevende, tongue: elavendri, kind: given}
+    - {name: Sírrelure Thaurnde, tongue: elavendri, kind: given}
+    - {name: Ryéthesand Sémrothende, tongue: elavendri, kind: given}
+    - {name: Hálmesar Thólmarnde, tongue: elavendri, kind: given}
+    - {name: Taldor Párdalen, tongue: elavendri, kind: given}
+    - {name: Sólmere Kálmereth, tongue: elavendri, kind: given}
+    - {name: Ílsevand Sérdalnde, tongue: elavendri, kind: given}
     - {name: Fellow Ílsevand, tongue: translation}
     - {name: Sheriff Salten, tongue: translation}
     - {name: Castellan Moren, tongue: translation}
     - {name: Reeve Orlen, tongue: translation}
     - {name: Keeper Sólmere, tongue: translation}
     - {name: Keeper Taldor, tongue: translation}
-    - {name: Lénira Sérdalnde, tongue: elavendri}
+    - {name: Lénira Sérdalnde, tongue: elavendri, kind: given}
     - {name: Crown Guide Lénira, tongue: translation}
     - {name: Master Néthara, tongue: translation}
     - {name: Keeper of the Collections, tongue: translation}
-    - {name: Kurthand Láuvinnde, tongue: elavendri}
+    - {name: Kurthand Láuvinnde, tongue: elavendri, kind: given}
     - {name: Master Kurthand, tongue: translation}
-    - {name: Shéimara Thólmarnde, tongue: elavendri}
+    - {name: Shéimara Thólmarnde, tongue: elavendri, kind: given}
     - {name: Goldsmith Shéimara, tongue: translation}
-    - {name: Gulmand Élvannde, tongue: elavendri}
+    - {name: Gulmand Élvannde, tongue: elavendri, kind: given}
     - {name: Grove-Elder Gulmand, tongue: translation}
     - {name: Charter-Reeve Orlen, tongue: translation}
     - {name: Keeper Sárena, tongue: translation}
-    - {name: Jeldor Mórlineth, tongue: elavendri}
+    - {name: Jeldor Mórlineth, tongue: elavendri, kind: given}
     - {name: Levy-Captain Jeldor, tongue: translation}
     - {name: Grovekeeper Lánthevile, tongue: translation}
     - {name: Admiral Tenral, tongue: translation}
-    - {name: Thoren Véldarin, tongue: elavendri}
+    - {name: Thoren Véldarin, tongue: elavendri, kind: given}
     - {name: Rector Thoren, tongue: translation}
-    - {name: Dorlen Kirsal, tongue: elavendri}
+    - {name: Dorlen Kirsal, tongue: elavendri, kind: given}
     - {name: Smuggler Dorlen, tongue: translation}
-    - {name: Ostren Maldeth, tongue: elavendri}
+    - {name: Ostren Maldeth, tongue: elavendri, kind: given}
     - {name: Inquirer Ostren, tongue: translation}
-    - {name: Palven Orsel, tongue: elavendri}
+    - {name: Palven Orsel, tongue: elavendri, kind: given}
     - {name: Fellow Palven, tongue: translation}
-    - {name: Lisra Venthal, tongue: elavendri}
+    - {name: Lisra Venthal, tongue: elavendri, kind: given}
     - {name: Clerk Lisra, tongue: translation}
-    - {name: Ivelin Nareth, tongue: elavendri}
+    - {name: Ivelin Nareth, tongue: elavendri, kind: given}
     - {name: Fellow Ivelin, tongue: translation}
-    - {name: Ormen Halren, tongue: elavendri}
+    - {name: Ormen Halren, tongue: elavendri, kind: given}
     - {name: Woodcutter Ormen, tongue: translation}
-    - {name: Berin Salthar, tongue: elavendri}
+    - {name: Berin Salthar, tongue: elavendri, kind: given}
     - {name: Guide Berin, tongue: translation}
-    - {name: Sedra Salthar, tongue: elavendri}
+    - {name: Sedra Salthar, tongue: elavendri, kind: given}
     - {name: Goodwife Sedra, tongue: translation}
-    - {name: Evrane Tolsel, tongue: elavendri}
+    - {name: Evrane Tolsel, tongue: elavendri, kind: given}
     - {name: Grove-Elder Evrane, tongue: translation}
-    - {name: Garrel Pelthal, tongue: elavendri}
+    - {name: Garrel Pelthal, tongue: elavendri, kind: given}
     - {name: Factor Garrel, tongue: translation}
-    - {name: Orlen Veldarin, tongue: elavendri}
+    - {name: Orlen Veldarin, tongue: elavendri, kind: given}
     - {name: Tally-Clerk Orlen, tongue: translation}
-    - {name: Ulwen Dareth, tongue: elavendri}
+    - {name: Ulwen Dareth, tongue: elavendri, kind: given}
     - {name: Copyist Ulwen, tongue: translation}
-    - {name: Merodan Salthar, tongue: elavendri}
+    - {name: Merodan Salthar, tongue: elavendri, kind: given}
     - {name: Proctor Merodan, tongue: translation}
-    - {name: Pelra Orsel, tongue: elavendri}
+    - {name: Pelra Orsel, tongue: elavendri, kind: given}
     - {name: Fitter Pelra, tongue: translation}
-    - {name: Ilvane Thorsel, tongue: elavendri}
+    - {name: Ilvane Thorsel, tongue: elavendri, kind: given}
     - {name: Fellow Ilvane, tongue: translation}
-    - {name: Pelra Dareth, tongue: elavendri}
+    - {name: Pelra Dareth, tongue: elavendri, kind: given}
     - {name: Fellow Pelra, tongue: translation}
-    - {name: Kelvan Orsel, tongue: elavendri}
-    - {name: Hethran Orsel, tongue: elavendri}
+    - {name: Kelvan Orsel, tongue: elavendri, kind: given}
+    - {name: Hethran Orsel, tongue: elavendri, kind: given}
     - {name: Fellow Kelvan, tongue: translation}
-    - {name: Hethar Pelthal, tongue: elavendri}
+    - {name: Hethar Pelthal, tongue: elavendri, kind: given}
     - {name: Fellow Hethar, tongue: translation}
-    - {name: Taldor Lidren, tongue: elavendri}
+    - {name: Taldor Lidren, tongue: elavendri, kind: given}
     - {name: Surveyor Taldor, tongue: translation}
-    - {name: Ermin Tarvenel, tongue: elavendri}
+    - {name: Ermin Tarvenel, tongue: elavendri, kind: given}
     - {name: Captain Ermin, tongue: translation}
-    - {name: Úrthaven Tárvenel, tongue: elavendri}
-    - {name: Selith Halren, tongue: elavendri}
-    - {name: Írvale Darel, tongue: elavendri}
-    - {name: Sérdalorne, tongue: elavendri}
-    - {name: Sálvurnand Sarneth, tongue: elavendri}
-    - {name: Hálvilon Nareth, tongue: elavendri}
-    - {name: Thaurand Mírkelis, tongue: elavendri}
-    - {name: Élkaris Thaurnde, tongue: elavendri}
-    - {name: Órhaima Halren, tongue: elavendri}
-    - {name: Moren Elarven, tongue: elavendri}
-    - {name: Semroth Pelthal, tongue: elavendri}
-    - {name: Olthe, tongue: elavendri}
-    - {name: Gáinessa Órhaimnde, tongue: elavendri}
-    - {name: Áulira Mírkelis, tongue: elavendri}
-    - {name: Thréimesand, tongue: elavendri}
-    - {name: Sóurimand Darel, tongue: elavendri}
-    - {name: Ryéthesand Salreth, tongue: elavendri}
-    - {name: Tírvale Darel, tongue: elavendri}
-    - {name: Pálsairsa, tongue: elavendri}
-    - {name: Aulde Othral, tongue: elavendri}
-    - {name: Áulirarne Thólmarnde, tongue: elavendri}
-    - {name: Tírvale, tongue: elavendri}
-    - {name: Thólmara Darel, tongue: elavendri}
-    - {name: Gúlmalon Lísernde, tongue: elavendri}
-    - {name: Hálmesar, tongue: elavendri}
-    - {name: Semroth Ílthernde, tongue: elavendri}
-    - {name: Ílthera Úlmernde, tongue: elavendri}
-    - {name: Aulde Hérselnde, tongue: elavendri}
-    - {name: Súldinne, tongue: elavendri}
-    - {name: Lóuresand, tongue: elavendri}
-    - {name: Háresand, tongue: elavendri}
-    - {name: Dórkima, tongue: elavendri}
-    - {name: Hálvilon Sérdalnde, tongue: elavendri}
+    - {name: Úrthaven Tárvenel, tongue: elavendri, kind: given}
+    - {name: Selith Halren, tongue: elavendri, kind: given}
+    - {name: Írvale Darel, tongue: elavendri, kind: given}
+    - {name: Sérdalorne, tongue: elavendri, kind: given}
+    - {name: Sálvurnand Sarneth, tongue: elavendri, kind: given}
+    - {name: Hálvilon Nareth, tongue: elavendri, kind: given}
+    - {name: Thaurand Mírkelis, tongue: elavendri, kind: given}
+    - {name: Élkaris Thaurnde, tongue: elavendri, kind: given}
+    - {name: Órhaima Halren, tongue: elavendri, kind: given}
+    - {name: Moren Elarven, tongue: elavendri, kind: given}
+    - {name: Semroth Pelthal, tongue: elavendri, kind: given}
+    - {name: Olthe, tongue: elavendri, kind: given}
+    - {name: Gáinessa Órhaimnde, tongue: elavendri, kind: given}
+    - {name: Áulira Mírkelis, tongue: elavendri, kind: given}
+    - {name: Thréimesand, tongue: elavendri, kind: given}
+    - {name: Sóurimand Darel, tongue: elavendri, kind: given}
+    - {name: Ryéthesand Salreth, tongue: elavendri, kind: given}
+    - {name: Tírvale Darel, tongue: elavendri, kind: given}
+    - {name: Pálsairsa, tongue: elavendri, kind: given}
+    - {name: Aulde Othral, tongue: elavendri, kind: given}
+    - {name: Áulirarne Thólmarnde, tongue: elavendri, kind: given}
+    - {name: Tírvale, tongue: elavendri, kind: given}
+    - {name: Thólmara Darel, tongue: elavendri, kind: given}
+    - {name: Gúlmalon Lísernde, tongue: elavendri, kind: given}
+    - {name: Hálmesar, tongue: elavendri, kind: given}
+    - {name: Semroth Ílthernde, tongue: elavendri, kind: given}
+    - {name: Ílthera Úlmernde, tongue: elavendri, kind: given}
+    - {name: Aulde Hérselnde, tongue: elavendri, kind: given}
+    - {name: Súldinne, tongue: elavendri, kind: given}
+    - {name: Lóuresand, tongue: elavendri, kind: given}
+    - {name: Háresand, tongue: elavendri, kind: given}
+    - {name: Dórkima, tongue: elavendri, kind: given}
+    - {name: Hálvilon Sérdalnde, tongue: elavendri, kind: given}
     - {name: Chancellor Hálvilon, tongue: translation}
     - {name: Lord Hálvilon, tongue: translation}
-    - {name: Ánsevirsa Kélvasende, tongue: elavendri}
+    - {name: Ánsevirsa Kélvasende, tongue: elavendri, kind: given}
     - {name: Treasurer Ánsevirsa, tongue: translation}
-    - {name: Nyevarne Sémrothende, tongue: elavendri}
+    - {name: Nyevarne Sémrothende, tongue: elavendri, kind: given}
     - {name: Justiciar Nyevarne, tongue: translation}
     - {name: Lady Nyevarne, tongue: translation}
-    - {name: Thaurand Lísernde, tongue: elavendri}
+    - {name: Thaurand Lísernde, tongue: elavendri, kind: given}
     - {name: Forester Thaurand, tongue: translation}
-    - {name: Úrthaven Ósselnde, tongue: elavendri}
+    - {name: Úrthaven Ósselnde, tongue: elavendri, kind: given}
     - {name: Butler Úrthaven, tongue: translation}
-    - {name: Írvale Háresende, tongue: elavendri}
+    - {name: Írvale Háresende, tongue: elavendri, kind: given}
     - {name: Sheriff Írvale, tongue: translation}
     - {name: Sheriff of Éllive, tongue: translation}
-    - {name: Tírvale Úlmernde, tongue: elavendri}
+    - {name: Tírvale Úlmernde, tongue: elavendri, kind: given}
     - {name: Sheriff Tírvale, tongue: translation}
     - {name: Sheriff of Lirve, tongue: translation}
-    - {name: Adrila Salreth, tongue: elavendri}
+    - {name: Adrila Salreth, tongue: elavendri, kind: given}
     - {name: Harbor-Clerk Adrila, tongue: translation}
-    - {name: Háresand Othral, tongue: elavendri}
+    - {name: Háresand Othral, tongue: elavendri, kind: given}
     - {name: Lieutenant Háresand, tongue: translation}
-    - {name: Olthe Mórlineth, tongue: elavendri}
+    - {name: Olthe Mórlineth, tongue: elavendri, kind: given}
     - {name: Coroner Olthe, tongue: translation}
     - {name: Mistress Áelithra, tongue: translation}
     - {name: Royal Loremaster, tongue: translation}
-    - {name: Denrik Rénkaris, tongue: elavendri}
+    - {name: Denrik Rénkaris, tongue: elavendri, kind: given}
     - {name: Master Denrik, tongue: translation}
-    - {name: Alena Alverin, tongue: elavendri}
-    - {name: Selith Alverin, tongue: elavendri}
-    - {name: Parkel Darel, tongue: elavendri}
+    - {name: Alena Alverin, tongue: elavendri, kind: given}
+    - {name: Selith Alverin, tongue: elavendri, kind: given}
+    - {name: Parkel Darel, tongue: elavendri, kind: given}
     - {name: Sergeant Parkel, tongue: translation}
-    - {name: Norven Halren, tongue: elavendri}
-    - {name: Devrik Véldarin, tongue: elavendri}
+    - {name: Norven Halren, tongue: elavendri, kind: given}
+    - {name: Devrik Véldarin, tongue: elavendri, kind: given}
     - {name: Envoy Devrik, tongue: translation}
-    - {name: Vendrik Othral, tongue: elavendri}
-    - {name: Torlan Salreth, tongue: elavendri}
-    - {name: Varlan Gárath, tongue: elavendri}
-    - {name: Válena Drindal, tongue: elavendri}
+    - {name: Vendrik Othral, tongue: elavendri, kind: given}
+    - {name: Torlan Salreth, tongue: elavendri, kind: given}
+    - {name: Varlan Gárath, tongue: elavendri, kind: given}
+    - {name: Válena Drindal, tongue: elavendri, kind: given}
     - {name: Heir, tongue: translation}
     - {name: House of Kardeth, tongue: translation}
     - {name: House Kardeth, tongue: translation}
@@ -7214,9 +7214,9 @@ data:
     - {name: House Véldarin, tongue: translation}
     - {name: Head of the House of Véldarin, tongue: translation}
     - {name: Heir of Véldarin, tongue: translation}
-    - {name: Hálmesar Véldarin, tongue: elavendri}
+    - {name: Hálmesar Véldarin, tongue: elavendri, kind: given}
     - {name: Lord Hálmesar, tongue: translation}
-    - {name: Kélvira Áulirnde, tongue: elavendri}
+    - {name: Kélvira Áulirnde, tongue: elavendri, kind: given}
     - {name: Bard Kélvira, tongue: translation}
     - {name: The Lip-Stone of Lámanis, tongue: translation}
     - {name: The Lip-Stone, tongue: translation}

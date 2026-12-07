@@ -209,15 +209,15 @@ data:
     - {name: lonagar, tongue: peshtari}
     - {name: durrask, tongue: peshtari}
     - {name: seilvri, tongue: peshtari}
-    - {name: teilvari, tongue: peshtari, gloss: "the deep wood the Seilvri keep"}
+    - {name: teilvari, tongue: peshtari, kind: place, gloss: "the deep wood the Seilvri keep"}
     - {name: The Peshtar Clans, tongue: translation}
     - {name: The Three Tribes, tongue: translation}
-    - {name: bronnakh, tongue: peshtari}
-    - {name: taskain, tongue: peshtari}
-    - {name: sennog, tongue: peshtari}
-    - {name: kadrum, tongue: peshtari}
-    - {name: neilwa, tongue: peshtari}
-    - {name: arvanir, tongue: peshtari}
+    - {name: bronnakh, tongue: peshtari, kind: given}
+    - {name: taskain, tongue: peshtari, kind: given}
+    - {name: sennog, tongue: peshtari, kind: given}
+    - {name: kadrum, tongue: peshtari, kind: given}
+    - {name: neilwa, tongue: peshtari, kind: given}
+    - {name: arvanir, tongue: peshtari, kind: given}
     - {name: keldet, tongue: peshtari}
     - {name: kelain, tongue: peshtari}
     - {name: galla, tongue: peshtari}
@@ -232,16 +232,32 @@ data:
     - {name: hossud, tongue: peshtari}
     - {name: dumrosk, tongue: peshtari}
     - {name: selvan, tongue: peshtari}
-    - {name: sedloban, tongue: peshtari, built: [sedal, loban], gloss: the river glen}
-    - {name: garloban, tongue: peshtari, built: [garbod, loban], gloss: the cattle glen}
-    - {name: skelros, tongue: peshtari, built: [skelan, roskal], gloss: the snow moor}
-    - {name: lourgel, tongue: peshtari, built: [loura, gelad], gloss: the mare pasture}
-    - {name: gronkel, tongue: peshtari, built: [gronel, keldor], gloss: the herd wood}
-    - {name: senlob, tongue: peshtari, built: [senak, loban], gloss: the old glen}
-    - {name: rodgel, tongue: peshtari, built: [rodak, gelad], gloss: the blood pasture}
-    - {name: laidhoban, tongue: peshtari, built: [laidhor, loban], gloss: the fog glen}
-    - {name: olban, tongue: peshtari, built: [olag, loban], gloss: the sun glen}
-    - {name: sorlek, tongue: peshtari, built: [sorok, oslek], gloss: the salt fish}
+    - {name: sedloban, tongue: peshtari, kind: place, built: [sedal, loban], gloss: the river glen}
+    - name: garloban
+      tongue: peshtari
+      kind: place
+      built: [garbod, loban]
+      gloss: the cattle glen
+    - {name: skelros, tongue: peshtari, kind: place, built: [skelan, roskal], gloss: the snow moor}
+    - name: lourgel
+      tongue: peshtari
+      kind: place
+      built: [loura, gelad]
+      gloss: the mare pasture
+    - {name: gronkel, tongue: peshtari, kind: place, built: [gronel, keldor], gloss: the herd wood}
+    - {name: senlob, tongue: peshtari, kind: place, built: [senak, loban], gloss: the old glen}
+    - name: rodgel
+      tongue: peshtari
+      kind: place
+      built: [rodak, gelad]
+      gloss: the blood pasture
+    - name: laidhoban
+      tongue: peshtari
+      kind: place
+      built: [laidhor, loban]
+      gloss: the fog glen
+    - {name: olban, tongue: peshtari, kind: place, built: [olag, loban], gloss: the sun glen}
+    - {name: sorlek, tongue: peshtari, kind: place, built: [sorok, oslek], gloss: the salt fish}
     - {name: rosgel, tongue: peshtari, built: [roskal, gelad], gloss: the moor pasture}
     - {name: grakrad, tongue: peshtari, built: [grak, humrad], gloss: the stone stead}
     - {name: garrad, tongue: peshtari, built: [garbod, humrad], gloss: the cattle stead}
@@ -251,7 +267,7 @@ data:
     - {name: lugrad, tongue: peshtari, built: [lugen, humrad], gloss: the small stead}
     - {name: slagrad, tongue: peshtari, built: [slagor, humrad], gloss: the spear stead}
     - {name: nokrad, tongue: peshtari, built: [nokel, humrad], gloss: the night stead}
-    - {name: krosrad, tongue: peshtari, built: [krosk, humrad], gloss: the raid stead}
+    - {name: krosrad, tongue: peshtari, kind: place, built: [krosk, humrad], gloss: the raid stead}
     - {name: ardelrad, tongue: peshtari, built: [ardel, humrad], gloss: the deer stead}
     - {name: vailenri, tongue: peshtari, built: [vailen], gloss: the still wood}
     - {name: ardelri, tongue: peshtari, built: [ardel], gloss: the deer wood}

@@ -6818,27 +6818,27 @@ data:
     - {name: Fee-reckoner, tongue: translation}
     - {name: Fosterling, tongue: translation}
     - {name: Ghelmun, tongue: osket}
-    - {name: Ghulmash, tongue: osket}
-    - {name: Ghomse, tongue: osket}
+    - {name: Ghulmash, tongue: osket, kind: given}
+    - {name: Ghomse, tongue: osket, kind: given}
     - {name: Guide-mother, tongue: translation}
     - {name: Hearth-kin, tongue: translation}
     - {name: Hearth-warden, tongue: translation}
     - {name: Herdholder, tongue: translation}
-    - {name: Nashken, tongue: osket}
+    - {name: Nashken, tongue: osket, kind: given}
     - {name: Osket, tongue: osket}
     - {name: Osket Adventurer's Guide, tongue: translation}
     - {name: Osket Guide-Cord, tongue: translation}
     - {name: Osket Language, tongue: translation}
     - {name: Osket Lexicon, tongue: translation}
-    - {name: Oskhelt, tongue: osket}
-    - {name: Qorshel, tongue: osket}
+    - {name: Oskhelt, tongue: osket, kind: place}
+    - {name: Qorshel, tongue: osket, kind: place}
     - {name: Road-holder, tongue: translation}
     - {name: Roadless, tongue: translation}
     - {name: Snow-watcher, tongue: translation}
     - {name: Speaker of the Cols, tongue: translation}
     - {name: The Green, tongue: translation}
     - {name: The Osket, tongue: translation}
-    - {name: Tsokhar, tongue: osket}
+    - {name: Tsokhar, tongue: osket, kind: place}
     - {name: Tsolang, tongue: osket}
   retired:
     - {form: Tsök, instead: Tsum, why: "an Earth word, in the name lists"}

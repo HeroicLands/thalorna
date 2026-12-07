@@ -6385,14 +6385,14 @@ data:
       examples: [qarvelakhend, tazhinakhend, venzelakhend, sorvadakhend]
   naming: {draws: [{kind: place, elements: [place]}]}
   register:
-    - {name: afrun, tongue: dunhari}
+    - {name: afrun, tongue: dunhari, kind: byname}
     - {name: amradad, tongue: dunhari}
     - {name: Amradad Region, tongue: translation}
     - {name: atazkharu, tongue: sovidur}
     - {name: oroqidur, tongue: sovidur}
-    - {name: azardan, tongue: dunhari}
+    - {name: azardan, tongue: dunhari, kind: byname}
     - {name: baharami-vadukesh, tongue: dunhari}
-    - {name: barmandan, tongue: dunhari}
+    - {name: barmandan, tongue: dunhari, kind: byname}
     - {name: belgogar, tongue: dunhari, built: [belg-, -ogar]}
     - {name: Bondservant, tongue: translation}
     - {name: Bondsman, tongue: translation}
@@ -6403,12 +6403,12 @@ data:
     - {name: chuyelqiimod, tongue: sovidur}
     - {name: Court Astrologer, tongue: translation}
     - {name: Court Physician, tongue: translation}
-    - {name: darzash, tongue: dunhari}
-    - {name: delanash ferudan, tongue: dunhari}
+    - {name: darzash, tongue: dunhari, kind: given}
+    - {name: delanash ferudan, tongue: dunhari, kind: given}
     - {name: Delegate, tongue: translation}
     - {name: Denounced, tongue: translation}
     - {name: Dependent, tongue: translation}
-    - {name: dunhara, tongue: dunhari}
+    - {name: dunhara, tongue: dunhari, kind: place}
     - {name: Dunhara Adventurer's Guide, tongue: translation}
     - {name: Dunhara Desert, tongue: translation}
     - {name: Dunhara Desert Region, tongue: translation}
@@ -6419,27 +6419,27 @@ data:
     - {name: Dunhari Lexicon, tongue: translation}
     - {name: Elder, tongue: translation}
     - {name: Envoy, tongue: translation}
-    - {name: fakhrad, tongue: dunhari}
-    - {name: farazun, tongue: dunhari}
-    - {name: farrud, tongue: dunhari}
-    - {name: firavad, tongue: dunhari}
-    - {name: gazvan, tongue: dunhari}
-    - {name: ghavulavad, tongue: dunhari, built: [ghavul-, -avad]}
+    - {name: fakhrad, tongue: dunhari, kind: given}
+    - {name: farazun, tongue: dunhari, kind: given}
+    - {name: farrud, tongue: dunhari, kind: byname}
+    - {name: firavad, tongue: dunhari, kind: given}
+    - {name: gazvan, tongue: dunhari, kind: byname}
+    - {name: ghavulavad, tongue: dunhari, kind: place, built: [ghavul-, -avad]}
     - {name: ghedvader, tongue: dunhari, built: [ghedv-, -ader]}
     - {name: Ghedvader of the Host, tongue: translation}
     - {name: gholvabun, tongue: dunhari, built: [gholv-, -abun]}
     - {name: ghuzmogar, tongue: dunhari, built: [ghuzm-, -ogar]}
     - {name: Grand Vashkader, tongue: translation}
     - {name: Guide, tongue: translation}
-    - {name: gulranah, tongue: dunhari}
+    - {name: gulranah, tongue: dunhari, kind: given}
     - {name: hamelogar, tongue: dunhari, built: [hamel-, -ogar]}
     - {name: Host-Caller, tongue: translation}
     - {name: Householder, tongue: translation}
-    - {name: kamruz, tongue: dunhari}
+    - {name: kamruz, tongue: dunhari, kind: byname}
     - {name: Keeper of the Feud, tongue: translation}
     - {name: Keeper of the Marked Stones, tongue: translation}
     - {name: Keeper of the Wells, tongue: translation}
-    - {name: kherzulakhem, tongue: dunhari, built: [kherzul-, -akhem]}
+    - {name: kherzulakhem, tongue: dunhari, kind: place, built: [kherzul-, -akhem]}
     - {name: Kherzulakhem Camp, tongue: translation}
     - {name: Barred from the Well, tongue: translation}
     - {name: Camper, tongue: translation}
@@ -6448,7 +6448,7 @@ data:
     - {name: Kinsman, tongue: translation}
     - {name: Lawkeeper, tongue: translation}
     - {name: Master of the Post, tongue: translation}
-    - {name: mazanid, tongue: dunhari}
+    - {name: mazanid, tongue: dunhari, kind: byname}
     - {name: mezhvabun, tongue: dunhari, built: [mezhv-, -abun]}
     - {name: Notable, tongue: translation}
     - {name: nuzgader, tongue: dunhari, built: [nuzg-, -ader]}
@@ -6457,43 +6457,43 @@ data:
     - {name: Tribesman, tongue: translation}
     - {name: Officer of the Court, tongue: translation}
     - {name: Outcast, tongue: translation}
-    - {name: paresak, tongue: dunhari}
-    - {name: paryan, tongue: dunhari}
+    - {name: paresak, tongue: dunhari, kind: byname}
+    - {name: paryan, tongue: dunhari, kind: given}
     - {name: pevrogar, tongue: dunhari, built: [pevr-, -ogar]}
-    - {name: qarvelakhend, tongue: dunhari, built: [qarvel-, -akhend]}
+    - {name: qarvelakhend, tongue: dunhari, kind: place, built: [qarvel-, -akhend]}
     - {name: qeshvi, tongue: dunhari, built: [qeshv-, -i]}
-    - {name: rosharan, tongue: dunhari}
-    - {name: rudavah, tongue: dunhari}
+    - {name: rosharan, tongue: dunhari, kind: given}
+    - {name: rudavah, tongue: dunhari, kind: given}
     - {name: ruzhogar, tongue: dunhari, built: [ruzh-, -ogar]}
     - {name: sehvogar, tongue: dunhari, built: [sehv-, -ogar]}
-    - {name: shadezan, tongue: dunhari}
-    - {name: shavan, tongue: dunhari}
-    - {name: shebarakhend, tongue: dunhari, built: [shebar-, -akhend]}
+    - {name: shadezan, tongue: dunhari, kind: given}
+    - {name: shavan, tongue: dunhari, kind: byname}
+    - {name: shebarakhend, tongue: dunhari, kind: place, built: [shebar-, -akhend]}
     - {name: shebarader, tongue: dunhari, built: [shebar-, -ader]}
-    - {name: shiradar, tongue: dunhari}
-    - {name: sorvadakhend, tongue: dunhari, built: [sorvad-, -akhend]}
+    - {name: shiradar, tongue: dunhari, kind: byname}
+    - {name: sorvadakhend, tongue: dunhari, kind: place, built: [sorvad-, -akhend]}
     - {name: Speaker of the Council, tongue: translation}
     - {name: Stone of Ranaz, tongue: translation}
     - {name: Storm Cults of Bazhrámish, tongue: translation}
     - {name: Subject, tongue: translation}
     - {name: tagemader, tongue: dunhari, built: [tagem-, -ader]}
-    - {name: tahrodan, tongue: dunhari}
-    - {name: tamaran, tongue: dunhari}
-    - {name: tazhinakhend, tongue: dunhari, built: [tazhin-, -akhend]}
+    - {name: tahrodan, tongue: dunhari, kind: place}
+    - {name: tamaran, tongue: dunhari, kind: byname}
+    - {name: tazhinakhend, tongue: dunhari, kind: place, built: [tazhin-, -akhend]}
     - {name: The Desert Wanderer, tongue: translation}
     - {name: The Followers of the Thundering Voice, tongue: translation}
     - {name: The Silent Jackal, tongue: translation}
     - {name: The Storm Cults, tongue: translation}
     - {name: tigh'bahvaran, tongue: dunhari}
     - {name: The Storm Cults of Bazhrámish, tongue: translation}
-    - {name: torvash, tongue: dunhari}
+    - {name: torvash, tongue: dunhari, kind: given}
     - {name: Truce-Warden, tongue: translation}
     - {name: vadukesh, tongue: dunhari, built: [vaduk-, -esh]}
-    - {name: valmakhend, tongue: dunhari}
+    - {name: valmakhend, tongue: dunhari, kind: place}
     - {name: vashkader, tongue: dunhari, built: [vashk-, -ader]}
     - {name: vazhmader, tongue: dunhari, built: [vazhm-, -ader]}
-    - {name: venrad, tongue: dunhari}
-    - {name: venzelakhend, tongue: dunhari, built: [venzel-, -akhend]}
+    - {name: venrad, tongue: dunhari, kind: given}
+    - {name: venzelakhend, tongue: dunhari, kind: place, built: [venzel-, -akhend]}
     - {name: Vessel, tongue: translation}
     - {name: Vessel of Bazhrámish, tongue: translation}
     - {name: Water-Warden, tongue: translation}
@@ -6502,10 +6502,10 @@ data:
     - {name: Tower of the Lightning-Marked, tongue: translation}
     - {name: qeshvadez, tongue: dunhari, built: [qeshv-, -adez]}
     - {name: The Glass Tower, tongue: translation}
-    - {name: mezhvadez, tongue: dunhari, built: [mezhv-, -adez]}
+    - {name: mezhvadez, tongue: dunhari, kind: place, built: [mezhv-, -adez]}
     - {name: The Dry Stair, tongue: translation}
     - {name: The Keeper's Vault, tongue: translation}
-    - {name: vazhmavad, tongue: dunhari, built: [vazhm-, -avad]}
+    - {name: vazhmavad, tongue: dunhari, kind: place, built: [vazhm-, -avad]}
     - {name: The Weighing-Place, tongue: translation}
     - {name: The Oasis of the Unrecited, tongue: translation}
     - {name: Associate, tongue: translation}
@@ -6543,46 +6543,46 @@ data:
     - {name: ashaian pantheon, tongue: ashaian}
     - {name: ataros, tongue: ashaian}
     - {name: sirvadar, tongue: ashaian}
-    - {name: bashvard darvani, tongue: dunhari}
+    - {name: bashvard darvani, tongue: dunhari, kind: given}
     - {name: Fortress Commander Bashvard Darvani, tongue: translation}
     - {name: Fortress Commander Bashvard, tongue: translation}
-    - {name: deyena shamayan, tongue: dunhari}
+    - {name: deyena shamayan, tongue: dunhari, kind: given}
     - {name: Captain Deyena Shamayan, tongue: translation}
     - {name: Captain Deyena, tongue: translation}
-    - {name: ahrash tamiran, tongue: dunhari}
+    - {name: ahrash tamiran, tongue: dunhari, kind: given}
     - {name: Merchant-Prince Ahrash, tongue: translation}
-    - {name: harumaz baravi, tongue: dunhari}
+    - {name: harumaz baravi, tongue: dunhari, kind: given}
     - {name: Master Harumaz, tongue: translation}
-    - {name: artavin kaviran, tongue: dunhari}
+    - {name: artavin kaviran, tongue: dunhari, kind: given}
     - {name: Father Artavin, tongue: translation}
-    - {name: razashar perudan, tongue: dunhari}
+    - {name: razashar perudan, tongue: dunhari, kind: given}
     - {name: Captain Razashar, tongue: translation}
-    - {name: shiran golshani, tongue: dunhari}
+    - {name: shiran golshani, tongue: dunhari, kind: given}
     - {name: Lady Shiran Golshani, tongue: translation}
     - {name: Lady Shiran, tongue: translation}
-    - {name: shuvar shavan, tongue: dunhari}
-    - {name: shuvar, tongue: dunhari}
-    - {name: yesera parivan, tongue: dunhari}
+    - {name: shuvar shavan, tongue: dunhari, kind: given}
+    - {name: shuvar, tongue: dunhari, kind: given}
+    - {name: yesera parivan, tongue: dunhari, kind: given}
     - {name: Lady Yesera Parivan, tongue: translation}
     - {name: Lady Yesera, tongue: translation}
-    - {name: zarvash kaveran, tongue: dunhari}
+    - {name: zarvash kaveran, tongue: dunhari, kind: given}
     - {name: Tribal Elder Zarvash Kaveran, tongue: translation}
     - {name: Tribal Elder Zarvash, tongue: translation}
-    - {name: zaranah sarani, tongue: dunhari}
+    - {name: zaranah sarani, tongue: dunhari, kind: given}
     - {name: Lady Zaranah Sarani, tongue: translation}
     - {name: Lady Zaranah, tongue: translation}
-    - {name: valhamin goravan, tongue: dunhari}
+    - {name: valhamin goravan, tongue: dunhari, kind: given}
     - {name: Merchant Lord Valhamin, tongue: translation}
-    - {name: khavari varakan, tongue: dunhari}
+    - {name: khavari varakan, tongue: dunhari, kind: given}
     - {name: Warlord Khavari the Sorcerer, tongue: translation}
     - {name: Warlord Khavari, tongue: translation}
-    - {name: mahvarad parvaran, tongue: dunhari}
+    - {name: mahvarad parvaran, tongue: dunhari, kind: given}
     - {name: Chieftain Mahvarad, tongue: translation}
-    - {name: tavura kamruz, tongue: dunhari}
+    - {name: tavura kamruz, tongue: dunhari, kind: given}
     - {name: Shaman Tavura, tongue: translation}
-    - {name: mazinan shirzari, tongue: dunhari}
+    - {name: mazinan shirzari, tongue: dunhari, kind: given}
     - {name: Inquisitor Mazinan, tongue: translation}
-    - {name: tahruz girani, tongue: dunhari}
+    - {name: tahruz girani, tongue: dunhari, kind: given}
     - {name: Captain Tahruz the Venerable, tongue: translation}
     - {name: Captain Tahruz, tongue: translation}
     - {name: bahvar, tongue: dunhari}
@@ -6594,35 +6594,35 @@ data:
     - {name: Judging Poet, tongue: translation}
     - {name: Holder of the Oasis, tongue: translation}
     - {name: Truce-Warden of the Weighing, tongue: translation}
-    - {name: tevrazavad, tongue: dunhari}
+    - {name: tevrazavad, tongue: dunhari, kind: place}
     - {name: Keeper of the Basin, tongue: translation}
-    - {name: samardan sivadar, tongue: dunhari}
+    - {name: samardan sivadar, tongue: dunhari, kind: given}
     - {name: The Shebarader, tongue: translation}
-    - {name: sharanaz khonash, tongue: dunhari}
+    - {name: sharanaz khonash, tongue: dunhari, kind: given}
     - {name: The Speaker, tongue: translation}
-    - {name: darmun parvandar, tongue: dunhari}
+    - {name: darmun parvandar, tongue: dunhari, kind: given}
     - {name: The Tagemader of Shebarakhend, tongue: translation}
-    - {name: ghezrun mazhen, tongue: dunhari}
+    - {name: ghezrun mazhen, tongue: dunhari, kind: given}
     - {name: The Tagemader of Tahrodan, tongue: translation}
-    - {name: melkhur, tongue: dunhari}
-    - {name: mehrava, tongue: dunhari}
-    - {name: razashar teshvaran, tongue: dunhari}
-    - {name: vahrun marzuvan, tongue: dunhari}
-    - {name: tevuran padvan, tongue: dunhari}
-    - {name: tizhas namirun, tongue: dunhari}
-    - {name: bazudar tahridan, tongue: dunhari}
+    - {name: melkhur, tongue: dunhari, kind: given}
+    - {name: mehrava, tongue: dunhari, kind: given}
+    - {name: razashar teshvaran, tongue: dunhari, kind: given}
+    - {name: vahrun marzuvan, tongue: dunhari, kind: given}
+    - {name: tevuran padvan, tongue: dunhari, kind: given}
+    - {name: tizhas namirun, tongue: dunhari, kind: given}
+    - {name: bazudar tahridan, tongue: dunhari, kind: given}
     - {name: The Self-Styled Master of the Tower, tongue: translation}
-    - {name: dorvakhend, tongue: dunhari}
-    - {name: rezhakhend, tongue: dunhari}
-    - {name: morvadez, tongue: dunhari}
-    - {name: lemazakhend, tongue: dunhari}
-    - {name: gharzadez, tongue: dunhari}
-    - {name: delmavad, tongue: dunhari}
-    - {name: parzavad, tongue: dunhari}
-    - {name: velgavad, tongue: dunhari}
-    - {name: nozhavad, tongue: dunhari}
-    - {name: shorvakhend, tongue: dunhari}
-    - {name: golmakhend, tongue: dunhari}
+    - {name: dorvakhend, tongue: dunhari, kind: place}
+    - {name: rezhakhend, tongue: dunhari, kind: place}
+    - {name: morvadez, tongue: dunhari, kind: place}
+    - {name: lemazakhend, tongue: dunhari, kind: place}
+    - {name: gharzadez, tongue: dunhari, kind: place}
+    - {name: delmavad, tongue: dunhari, kind: place}
+    - {name: parzavad, tongue: dunhari, kind: place}
+    - {name: velgavad, tongue: dunhari, kind: place}
+    - {name: nozhavad, tongue: dunhari, kind: place}
+    - {name: shorvakhend, tongue: dunhari, kind: place}
+    - {name: golmakhend, tongue: dunhari, kind: place}
     - {name: The Three Seas, tongue: translation}
     - {name: The Bitter Sea, tongue: translation}
     - {name: The Far Sea, tongue: translation}
@@ -6635,50 +6635,50 @@ data:
     - {name: sevnemakhem, tongue: dunhari, built: [sevnem, -akhem], gloss: the waiting camp}
     - {name: shamvarakhem, tongue: dunhari, built: [shamvar, -akhem], gloss: the wool camp}
     - {name: qazramavad, tongue: dunhari, built: [qazram, -avad], gloss: the black spring}
-    - {name: behfard, tongue: dunhari}
-    - {name: beluri, tongue: dunhari}
-    - {name: bergoz, tongue: dunhari}
-    - {name: damoz, tongue: dunhari}
-    - {name: davuran, tongue: dunhari}
-    - {name: eskiran, tongue: dunhari}
-    - {name: farumak, tongue: dunhari}
-    - {name: firanash, tongue: dunhari}
-    - {name: gholbara, tongue: dunhari}
-    - {name: gildash, tongue: dunhari}
+    - {name: behfard, tongue: dunhari, kind: given}
+    - {name: beluri, tongue: dunhari, kind: byname}
+    - {name: bergoz, tongue: dunhari, kind: given}
+    - {name: damoz, tongue: dunhari, kind: given}
+    - {name: davuran, tongue: dunhari, kind: given}
+    - {name: eskiran, tongue: dunhari, kind: given}
+    - {name: farumak, tongue: dunhari, kind: byname}
+    - {name: firanash, tongue: dunhari, kind: given}
+    - {name: gholbara, tongue: dunhari, kind: given}
+    - {name: gildash, tongue: dunhari, kind: byname}
     - {name: golbara, tongue: dunhari}
     - {name: hadushan, tongue: dunhari}
-    - {name: hurdan, tongue: dunhari}
-    - {name: kaminah, tongue: dunhari}
-    - {name: kemudan, tongue: dunhari}
-    - {name: khareman, tongue: dunhari}
-    - {name: khozrun, tongue: dunhari}
-    - {name: mushtan, tongue: dunhari}
-    - {name: nemver, tongue: dunhari}
-    - {name: nimrash, tongue: dunhari}
-    - {name: padeshun, tongue: dunhari}
-    - {name: parkad, tongue: dunhari}
-    - {name: parmor, tongue: dunhari}
-    - {name: pashman, tongue: dunhari}
-    - {name: pirvand, tongue: dunhari}
-    - {name: ramuz, tongue: dunhari}
-    - {name: rostash, tongue: dunhari}
-    - {name: rushak, tongue: dunhari}
-    - {name: sarnish, tongue: dunhari}
-    - {name: shandara, tongue: dunhari}
-    - {name: shivash, tongue: dunhari}
-    - {name: shurnav, tongue: dunhari}
-    - {name: siram, tongue: dunhari}
-    - {name: sobukan, tongue: dunhari}
+    - {name: hurdan, tongue: dunhari, kind: given}
+    - {name: kaminah, tongue: dunhari, kind: given}
+    - {name: kemudan, tongue: dunhari, kind: given}
+    - {name: khareman, tongue: dunhari, kind: byname}
+    - {name: khozrun, tongue: dunhari, kind: byname}
+    - {name: mushtan, tongue: dunhari, kind: byname}
+    - {name: nemver, tongue: dunhari, kind: given}
+    - {name: nimrash, tongue: dunhari, kind: given}
+    - {name: padeshun, tongue: dunhari, kind: byname}
+    - {name: parkad, tongue: dunhari, kind: byname}
+    - {name: parmor, tongue: dunhari, kind: given}
+    - {name: pashman, tongue: dunhari, kind: given}
+    - {name: pirvand, tongue: dunhari, kind: given}
+    - {name: ramuz, tongue: dunhari, kind: given}
+    - {name: rostash, tongue: dunhari, kind: given}
+    - {name: rushak, tongue: dunhari, kind: given}
+    - {name: sarnish, tongue: dunhari, kind: given}
+    - {name: shandara, tongue: dunhari, kind: given}
+    - {name: shivash, tongue: dunhari, kind: byname}
+    - {name: shurnav, tongue: dunhari, kind: given}
+    - {name: siram, tongue: dunhari, kind: given}
+    - {name: sobukan, tongue: dunhari, kind: byname}
     - {name: sovidur, tongue: sovidur}
-    - {name: tarnav, tongue: dunhari}
-    - {name: tirsad, tongue: dunhari}
-    - {name: tizhva, tongue: dunhari}
-    - {name: tohmar, tongue: dunhari}
-    - {name: vardun, tongue: dunhari}
-    - {name: varinash, tongue: dunhari}
-    - {name: zamirad, tongue: dunhari}
-    - {name: zandarud, tongue: dunhari}
-    - {name: zarmav, tongue: dunhari}
+    - {name: tarnav, tongue: dunhari, kind: given}
+    - {name: tirsad, tongue: dunhari, kind: given}
+    - {name: tizhva, tongue: dunhari, kind: given}
+    - {name: tohmar, tongue: dunhari, kind: given}
+    - {name: vardun, tongue: dunhari, kind: given}
+    - {name: varinash, tongue: dunhari, kind: given}
+    - {name: zamirad, tongue: dunhari, kind: given}
+    - {name: zandarud, tongue: dunhari, kind: given}
+    - {name: zarmav, tongue: dunhari, kind: given}
   retired:
     - {form: Qadi, instead: Vazhmader, why: "an Earth word, the judge of a city"}
     - {form: qadi, instead: vazhmader, why: "an Earth word, the judge of a city"}

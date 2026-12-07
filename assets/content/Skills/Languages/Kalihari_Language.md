@@ -6073,8 +6073,8 @@ data:
     - {tag: translation, meaning: a name given in the language of these pages}
   register:
     - {name: Agent of a House, tongue: translation}
-    - {name: Avoluthei, tongue: kalihari}
-    - {name: Avothani, tongue: kalihari}
+    - {name: Avoluthei, tongue: kalihari, kind: byname}
+    - {name: Avothani, tongue: kalihari, kind: byname}
     - {name: Barred from the Quay, tongue: translation}
     - {name: Bearer of the Crisis, tongue: translation}
     - {name: Bondservant, tongue: translation}
@@ -6106,14 +6106,14 @@ data:
     - {name: Harbor-Warden, tongue: translation}
     - {name: Head of a House, tongue: translation}
     - {name: Holder of the Count, tongue: translation}
-    - {name: Ilovanu, tongue: kalihari, built: [ilo-, vanu-]}
-    - {name: Ilumanei, tongue: kalihari, built: [ilu-, manei]}
+    - {name: Ilovanu, tongue: kalihari, kind: place, built: [ilo-, vanu-]}
+    - {name: Ilumanei, tongue: kalihari, kind: given, built: [ilu-, manei]}
     - {name: Interior Speech, tongue: translation}
     - {name: Island Turtle, tongue: translation}
     - {name: Islander, tongue: translation}
-    - {name: Ithaluor, tongue: kalihari, built: [itha-, luori-]}
+    - {name: Ithaluor, tongue: kalihari, kind: byname, built: [itha-, luori-]}
     - {name: Ithavanu-sul, tongue: kalihari, built: [ithavanu, sul-]}
-    - {name: Ithorinu, tongue: kalihari}
+    - {name: Ithorinu, tongue: kalihari, kind: place}
     - {name: Ithakan, tongue: kalihari, built: [ithari, kaan-]}
     - {name: Ithasul, tongue: kalihari, built: [ithari, sul-]}
     - {name: kaan-sili, tongue: kalihari, built: [kaan-, sili-]}
@@ -6128,7 +6128,7 @@ data:
     - {name: Kalihari, tongue: kalihari}
     - {name: Kalihari Language, tongue: translation}
     - {name: Kalihari Lexicon, tongue: translation}
-    - {name: Kalonei, tongue: kalihari, built: [kalo-, -nei]}
+    - {name: Kalonei, tongue: kalihari, kind: given, built: [kalo-, -nei]}
     - {name: Kalovael, tongue: kalihari, built: [kalo-, vael-]}
     - {name: Keeper of the Failing Works, tongue: translation}
     - {name: Keeper of the Gate, tongue: translation}
@@ -6137,32 +6137,32 @@ data:
     - {name: Keeper of the Marks, tongue: translation}
     - {name: Keeper of the Record, tongue: translation}
     - {name: Kin of the Lineage, tongue: translation}
-    - {name: Koathevoi, tongue: kalihari}
+    - {name: Koathevoi, tongue: kalihari, kind: place}
     - {name: Koavanu, tongue: kalihari, built: [koa-, vanu-]}
-    - {name: Kuathivel, tongue: kalihari}
-    - {name: Kuethori, tongue: kalihari}
-    - {name: Kuomethei, tongue: kalihari}
+    - {name: Kuathivel, tongue: kalihari, kind: byname}
+    - {name: Kuethori, tongue: kalihari, kind: place}
+    - {name: Kuomethei, tongue: kalihari, kind: place}
     - {name: Lay Kaliharan, tongue: translation}
     - {name: Leader of the Walk, tongue: translation}
     - {name: Ledge-Walker, tongue: translation}
     - {name: Licensed Trader, tongue: translation}
     - {name: Lirunei, tongue: kalihari, built: [liru-, -nei]}
     - {name: Listener, tongue: translation}
-    - {name: Luavanu, tongue: kalihari, built: [lua-, vanu-]}
-    - {name: Luorithur, tongue: kalihari, built: [luori-, thuri-]}
+    - {name: Luavanu, tongue: kalihari, kind: byname, built: [lua-, vanu-]}
+    - {name: Luorithur, tongue: kalihari, kind: given, built: [luori-, thuri-]}
     - {name: Mangrove Behemoth, tongue: translation}
     - {name: Manulua, tongue: kalihari, built: [manu-, lua-]}
     - {name: Manuluor, tongue: kalihari, built: [manu-, luori-]}
     - {name: Master of the Terraces, tongue: translation}
     - {name: Master Pilot, tongue: translation}
-    - {name: Mirthaan, tongue: kalihari}
-    - {name: Nalurithan, tongue: kalihari, built: [nalu-, rithan]}
+    - {name: Mirthaan, tongue: kalihari, kind: place}
+    - {name: Nalurithan, tongue: kalihari, kind: place, built: [nalu-, rithan]}
     - {name: Naokalo, tongue: kalihari, built: [nao-, kalo-]}
-    - {name: Naoliru, tongue: kalihari, built: [nao-, liru-]}
+    - {name: Naoliru, tongue: kalihari, kind: byname, built: [nao-, liru-]}
     - {name: Naothuri-sul, tongue: kalihari, built: [naothuri, sul-]}
-    - {name: Narivothei, tongue: kalihari}
+    - {name: Narivothei, tongue: kalihari, kind: place}
     - {name: Olithuri, tongue: kalihari, built: [oli-, thuri-]}
-    - {name: Olivael, tongue: kalihari, built: [oli-, vael-]}
+    - {name: Olivael, tongue: kalihari, kind: given, built: [oli-, vael-]}
     - {name: Pass-Walker, tongue: translation}
     - {name: Petitioner, tongue: translation}
     - {name: Pilot, tongue: translation}
@@ -6175,8 +6175,8 @@ data:
     - {name: Reed Heron, tongue: translation}
     - {name: Reef Lantern, tongue: translation}
     - {name: Reikula, tongue: kalihari, built: [rei-, kula-]}
-    - {name: Reithovani, tongue: kalihari}
-    - {name: Reithuri, tongue: kalihari, built: [rei-, thuri-]}
+    - {name: Reithovani, tongue: kalihari, kind: place}
+    - {name: Reithuri, tongue: kalihari, kind: byname, built: [rei-, thuri-]}
     - {name: sari-sul, tongue: kalihari, built: [sari-, sul-]}
     - {name: Scribe of the House, tongue: translation}
     - {name: Seeker Abroad, tongue: translation}
@@ -6187,12 +6187,12 @@ data:
     - {name: Sul-vaan, tongue: kalihari, built: [sul-, vaan-]}
     - {name: Sulkula, tongue: kalihari, built: [sul-, kula-]}
     - {name: silkan, tongue: kalihari, built: [sílhari, kaan-]}
-    - {name: Tavonei, tongue: kalihari, built: [tavo-, -nei]}
+    - {name: Tavonei, tongue: kalihari, kind: given, built: [tavo-, -nei]}
     - {name: Teacher of the kaan-sili, tongue: translation}
-    - {name: Telvari, tongue: kalihari}
+    - {name: Telvari, tongue: kalihari, kind: place}
     - {name: Tender of the Sill, tongue: translation}
     - {name: Terrace Mole, tongue: translation}
-    - {name: Thal-ari, tongue: kalihari}
+    - {name: Thal-ari, tongue: kalihari, kind: place}
     - {name: The Account of What Was Given, tongue: translation}
     - {name: The Avoluthei, tongue: translation}
     - {name: The Bowl, tongue: translation}
@@ -6241,7 +6241,7 @@ data:
     - {name: The Warm, tongue: translation}
     - {name: The Western Saddle, tongue: translation}
     - {name: The Wind-Stones, tongue: translation}
-    - {name: Theinuvael, tongue: kalihari}
+    - {name: Theinuvael, tongue: kalihari, kind: byname}
     - {name: Those Who Came Before, tongue: translation}
     - {name: Thári-vaan, tongue: kalihari, built: [thari-, vaan-]}
     - {name: Turned Out, tongue: translation}
@@ -6250,50 +6250,50 @@ data:
     - {name: Vaarthari, tongue: kalihari, built: [vaar-, thari-]}
     - {name: Vaarnei, tongue: kalihari, built: [vaar-, -nei]}
     - {name: Vaarvanu, tongue: kalihari, built: [vaar-, vanu-]}
-    - {name: Vaelukoa, tongue: kalihari}
+    - {name: Vaelukoa, tongue: kalihari, kind: place}
     - {name: Vaelvanu, tongue: kalihari, built: [vael-, vanu-]}
-    - {name: Vashurán, tongue: kalihari}
-    - {name: Veshvaan, tongue: kalihari}
+    - {name: Vashurán, tongue: kalihari, kind: place}
+    - {name: Veshvaan, tongue: kalihari, kind: place}
     - {name: Warden of a Sanctuary, tongue: translation}
     - {name: Warden of the Approaches, tongue: translation}
     - {name: Watcher, tongue: translation}
     - {name: Weaver of the Band, tongue: translation}
     - {name: What the Senali Recognized, tongue: translation}
-    - {name: Anorivei Thavoeli, tongue: kalihari}
+    - {name: Anorivei Thavoeli, tongue: kalihari, kind: given}
     - {name: Merchant-Prince Anorivei, tongue: translation}
-    - {name: Maithori Naelithuri, tongue: kalihari}
+    - {name: Maithori Naelithuri, tongue: kalihari, kind: given}
     - {name: Seer Maithori, tongue: translation}
-    - {name: Mahitua Theiluori, tongue: kalihari}
+    - {name: Mahitua Theiluori, tongue: kalihari, kind: given}
     - {name: Lord Mahitua, tongue: translation}
-    - {name: Navatei Koathevoi, tongue: kalihari}
+    - {name: Navatei Koathevoi, tongue: kalihari, kind: given}
     - {name: Guild Master Navatei, tongue: translation}
-    - {name: Veithari Kuethori, tongue: kalihari}
-    - {name: Marithoa, tongue: kalihari}
-    - {name: Luothivei Ithorinu, tongue: kalihari}
-    - {name: Kethivori Marithoa, tongue: kalihari}
-    - {name: Navokai Luanithei, tongue: kalihari}
-    - {name: Korevai Naothuri, tongue: kalihari}
-    - {name: Thulianei Marithoa, tongue: kalihari}
-    - {name: Avunethei Theilavori, tongue: kalihari}
-    - {name: Koatheni Ithevanoa, tongue: kalihari}
-    - {name: Thaekunei Reikovael, tongue: kalihari}
+    - {name: Veithari Kuethori, tongue: kalihari, kind: given}
+    - {name: Marithoa, tongue: kalihari, kind: byname}
+    - {name: Luothivei Ithorinu, tongue: kalihari, kind: given}
+    - {name: Kethivori Marithoa, tongue: kalihari, kind: given}
+    - {name: Navokai Luanithei, tongue: kalihari, kind: given}
+    - {name: Korevai Naothuri, tongue: kalihari, kind: given}
+    - {name: Thulianei Marithoa, tongue: kalihari, kind: given}
+    - {name: Avunethei Theilavori, tongue: kalihari, kind: given}
+    - {name: Koatheni Ithevanoa, tongue: kalihari, kind: given}
+    - {name: Thaekunei Reikovael, tongue: kalihari, kind: given}
     - {name: Tavunithei, tongue: kalihari}
-    - {name: Luakovan, tongue: kalihari}
-    - {name: Reikovael, tongue: kalihari}
-    - {name: Koaluthei, tongue: kalihari}
-    - {name: Kuaelithei Avonithei, tongue: kalihari}
-    - {name: Thovunei Naothuri, tongue: kalihari}
-    - {name: Ithavori Koamanei, tongue: kalihari}
-    - {name: Reithuano Thavurithei, tongue: kalihari}
-    - {name: Naethivari Luanithei, tongue: kalihari}
-    - {name: Kualorei Ithavanu, tongue: kalihari}
-    - {name: Tavaelith Reiluvao, tongue: kalihari}
-    - {name: Olathen Theiluori, tongue: kalihari}
-    - {name: Inovari Naelithuri, tongue: kalihari}
+    - {name: Luakovan, tongue: kalihari, kind: byname}
+    - {name: Reikovael, tongue: kalihari, kind: byname}
+    - {name: Koaluthei, tongue: kalihari, kind: byname}
+    - {name: Kuaelithei Avonithei, tongue: kalihari, kind: given}
+    - {name: Thovunei Naothuri, tongue: kalihari, kind: given}
+    - {name: Ithavori Koamanei, tongue: kalihari, kind: given}
+    - {name: Reithuano Thavurithei, tongue: kalihari, kind: given}
+    - {name: Naethivari Luanithei, tongue: kalihari, kind: given}
+    - {name: Kualorei Ithavanu, tongue: kalihari, kind: given}
+    - {name: Tavaelith Reiluvao, tongue: kalihari, kind: given}
+    - {name: Olathen Theiluori, tongue: kalihari, kind: given}
+    - {name: Inovari Naelithuri, tongue: kalihari, kind: given}
     - {name: Manotua Ithorinu, tongue: kalihari}
-    - {name: Kaluvao Koathevoi, tongue: kalihari}
-    - {name: Aneithovai Ithevanoa, tongue: kalihari}
-    - {name: Avolitha Reiluvao, tongue: kalihari}
+    - {name: Kaluvao Koathevoi, tongue: kalihari, kind: given}
+    - {name: Aneithovai Ithevanoa, tongue: kalihari, kind: given}
+    - {name: Avolitha Reiluvao, tongue: kalihari, kind: given}
     - {name: Merchant Prince Veithari, tongue: translation}
     - {name: Naomora, tongue: kalihari, gloss: green terrace}
     - {name: Reimora, tongue: kalihari, gloss: old terrace}
@@ -6419,7 +6419,11 @@ data:
     - {name: Naonalu, tongue: kalihari, built: [nao-, nalu-], gloss: green river mouth}
     - {name: Kalanalu, tongue: kalihari, gloss: warm river mouth}
     - {name: Naranalu, tongue: kalihari, gloss: red river mouth}
-    - {name: Thuanalu, tongue: kalihari, built: [thua-, nalu-], gloss: swift river mouth}
+    - name: Thuanalu
+      tongue: kalihari
+      kind: place
+      built: [thua-, nalu-]
+      gloss: swift river mouth
     - {name: Olinalu, tongue: kalihari, built: [oli-, nalu-], gloss: star river mouth}
     - {name: Vaelnalu, tongue: kalihari, built: [vael-, nalu-], gloss: gleaming river mouth}
     - {name: Naramorun, tongue: kalihari, gloss: red sand}
@@ -6437,7 +6441,7 @@ data:
     - {name: Koaritha, tongue: kalihari, gloss: deep river}
     - {name: Reiritha, tongue: kalihari, gloss: old river}
     - {name: Luaritha, tongue: kalihari, gloss: dawn river}
-    - {name: Kalaritha, tongue: kalihari, gloss: warm river}
+    - {name: Kalaritha, tongue: kalihari, kind: place, gloss: warm river}
     - {name: Nararitha, tongue: kalihari, gloss: red river}
     - {name: Vaelritha, tongue: kalihari, gloss: gleaming river}
     - {name: Oliritha, tongue: kalihari, gloss: star river}

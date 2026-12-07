@@ -8157,106 +8157,106 @@ data:
     - {name: khanigel, tongue: khelathi, built: [khanur, igelu], gloss: the river-hound}
     - {name: makhalar, tongue: khelathi, built: [makhal, -ar], gloss: the fighter}
     - {name: thazmakhalar, tongue: khelathi, built: [thaz, makhalar], gloss: the great fighter}
-    - {name: meqes, tongue: khelathi}
+    - {name: meqes, tongue: khelathi, kind: given}
     - {name: uqa'a, tongue: khelathi}
-    - {name: amqel'uzner, tongue: khelathi}
-    - {name: amruzi ez zel-qar, tongue: khelathi}
-    - {name: azlet'kutu, tongue: khelathi}
-    - {name: gahser ez iku, tongue: khelathi}
-    - {name: githira, tongue: khelathi}
-    - {name: gulur ez galezkara, tongue: khelathi}
-    - {name: imsithe reth'el'qetu, tongue: khelathi}
-    - {name: inhagi ez gau, tongue: khelathi}
-    - {name: kuz'uqa, tongue: khelathi}
-    - {name: lefta ez iqeru, tongue: khelathi}
-    - {name: legir'el'retha, tongue: khelathi}
-    - {name: legir'uzner, tongue: khelathi}
-    - {name: lehbet ez galezkara, tongue: khelathi}
-    - {name: lemjen ez galezkara, tongue: khelathi}
-    - {name: maqi reth'el'qetu, tongue: khelathi}
-    - {name: qedut ez gar-legulu, tongue: khelathi}
-    - {name: thakat ez gar-qethar, tongue: khelathi}
-    - {name: thethi ez gar-qethar, tongue: khelathi}
-    - {name: zabita ez gar-qethar, tongue: khelathi}
-    - {name: zapse ez chegu, tongue: khelathi}
-    - {name: zu'magetu, tongue: khelathi}
-    - {name: anlagh'el'qar, tongue: khelathi}
+    - {name: amqel'uzner, tongue: khelathi, kind: given}
+    - {name: amruzi ez zel-qar, tongue: khelathi, kind: given}
+    - {name: azlet'kutu, tongue: khelathi, kind: byname}
+    - {name: gahser ez iku, tongue: khelathi, kind: given}
+    - {name: githira, tongue: khelathi, kind: given}
+    - {name: gulur ez galezkara, tongue: khelathi, kind: given}
+    - {name: imsithe reth'el'qetu, tongue: khelathi, kind: given}
+    - {name: inhagi ez gau, tongue: khelathi, kind: given}
+    - {name: kuz'uqa, tongue: khelathi, kind: given}
+    - {name: lefta ez iqeru, tongue: khelathi, kind: given}
+    - {name: legir'el'retha, tongue: khelathi, kind: given}
+    - {name: legir'uzner, tongue: khelathi, kind: given}
+    - {name: lehbet ez galezkara, tongue: khelathi, kind: given}
+    - {name: lemjen ez galezkara, tongue: khelathi, kind: given}
+    - {name: maqi reth'el'qetu, tongue: khelathi, kind: given}
+    - {name: qedut ez gar-legulu, tongue: khelathi, kind: given}
+    - {name: thakat ez gar-qethar, tongue: khelathi, kind: given}
+    - {name: thethi ez gar-qethar, tongue: khelathi, kind: given}
+    - {name: zabita ez gar-qethar, tongue: khelathi, kind: given}
+    - {name: zapse ez chegu, tongue: khelathi, kind: given}
+    - {name: zu'magetu, tongue: khelathi, kind: byname}
+    - {name: anlagh'el'qar, tongue: khelathi, kind: given}
     - {name: gar-auu, tongue: khelathi}
-    - {name: gari, tongue: khelathi}
-    - {name: gez'el'qar, tongue: khelathi}
-    - {name: gez'el'retha, tongue: khelathi}
-    - {name: gezazabu, tongue: khelathi}
+    - {name: gari, tongue: khelathi, kind: given}
+    - {name: gez'el'qar, tongue: khelathi, kind: given}
+    - {name: gez'el'retha, tongue: khelathi, kind: given}
+    - {name: gezazabu, tongue: khelathi, kind: place}
     - {name: gezer, tongue: khelathi}
     - {name: gezerker, tongue: khelathi}
     - {name: hálzi, tongue: khelathi}
     - {name: halzi'a, tongue: khelathi}
-    - {name: izet-ge, tongue: khelathi}
-    - {name: khelaga, tongue: khelathi}
-    - {name: khelansi, tongue: khelathi}
-    - {name: khelaut-ithnet, tongue: khelathi}
+    - {name: izet-ge, tongue: khelathi, kind: place}
+    - {name: khelaga, tongue: khelathi, kind: place}
+    - {name: khelansi, tongue: khelathi, kind: given}
+    - {name: khelaut-ithnet, tongue: khelathi, kind: place}
     - {name: khelaut-iuthnet, tongue: khelathi}
     - {name: khelayu, tongue: khelathi}
-    - {name: khelunu, tongue: khelathi}
-    - {name: khelzuret, tongue: khelathi}
+    - {name: khelunu, tongue: khelathi, kind: place}
+    - {name: khelzuret, tongue: khelathi, kind: place}
     - {name: legha'lutu, tongue: khelathi}
     - {name: legiru, tongue: khelathi}
-    - {name: legirusi, tongue: khelathi}
+    - {name: legirusi, tongue: khelathi, kind: place}
     - {name: lem'nelgir, tongue: khelathi}
-    - {name: lenen-nezut, tongue: khelathi}
-    - {name: linmut, tongue: khelathi}
+    - {name: lenen-nezut, tongue: khelathi, kind: place}
+    - {name: linmut, tongue: khelathi, kind: place}
     - {name: medjatozo, tongue: khelathi}
     - {name: meglar, tongue: khelathi}
     - {name: qezmel, tongue: khelathi}
     - {name: tha'ulgau, tongue: khelathi}
     - {name: thaz'lekhau, tongue: khelathi}
-    - {name: wagaru, tongue: khelathi}
+    - {name: wagaru, tongue: khelathi, kind: place}
     - {name: yaleth, tongue: khelathi}
     - {name: zemelu, tongue: khelathi}
     - {name: zethel, tongue: khelathi}
     - {name: zetun, tongue: khelathi}
-    - {name: zileti, tongue: khelathi}
-    - {name: zinlegir, tongue: khelathi}
-    - {name: zinuri, tongue: khelathi}
-    - {name: zu'amqeletu, tongue: khelathi}
-    - {name: zu'meku, tongue: khelathi}
-    - {name: zu-ger, tongue: khelathi}
-    - {name: amqel-miglet, tongue: khelathi}
-    - {name: anlagh-zetun, tongue: khelathi}
-    - {name: anzet-qelt, tongue: khelathi}
+    - {name: zileti, tongue: khelathi, kind: place}
+    - {name: zinlegir, tongue: khelathi, kind: given}
+    - {name: zinuri, tongue: khelathi, kind: given}
+    - {name: zu'amqeletu, tongue: khelathi, kind: byname}
+    - {name: zu'meku, tongue: khelathi, kind: byname}
+    - {name: zu-ger, tongue: khelathi, kind: place}
+    - {name: amqel-miglet, tongue: khelathi, kind: place}
+    - {name: anlagh-zetun, tongue: khelathi, kind: place}
+    - {name: anzet-qelt, tongue: khelathi, kind: place}
     - {name: au'khelathu, tongue: khelathi}
-    - {name: belgen-zalu, tongue: khelathi}
-    - {name: chathu, tongue: khelathi}
-    - {name: gadju-mulu, tongue: khelathi}
-    - {name: galezkara, tongue: khelathi}
-    - {name: gar-anlaghet, tongue: khelathi}
-    - {name: gar-lut, tongue: khelathi}
-    - {name: gar-qeztu, tongue: khelathi}
-    - {name: gar-reth'sa'ar, tongue: khelathi}
-    - {name: gar-shebazet, tongue: khelathi}
-    - {name: gar-zanit, tongue: khelathi}
-    - {name: gau-legiru, tongue: khelathi}
-    - {name: gekhenu, tongue: khelathi}
-    - {name: iaqet-leqa, tongue: khelathi}
-    - {name: iqeru, tongue: khelathi}
-    - {name: iuthnet, tongue: khelathi}
+    - {name: belgen-zalu, tongue: khelathi, kind: place}
+    - {name: chathu, tongue: khelathi, kind: place}
+    - {name: gadju-mulu, tongue: khelathi, kind: place}
+    - {name: galezkara, tongue: khelathi, kind: place}
+    - {name: gar-anlaghet, tongue: khelathi, kind: place}
+    - {name: gar-lut, tongue: khelathi, kind: place}
+    - {name: gar-qeztu, tongue: khelathi, kind: place}
+    - {name: gar-reth'sa'ar, tongue: khelathi, kind: place}
+    - {name: gar-shebazet, tongue: khelathi, kind: place}
+    - {name: gar-zanit, tongue: khelathi, kind: place}
+    - {name: gau-legiru, tongue: khelathi, kind: place}
+    - {name: gekhenu, tongue: khelathi, kind: place}
+    - {name: iaqet-leqa, tongue: khelathi, kind: place}
+    - {name: iqeru, tongue: khelathi, kind: place}
+    - {name: iuthnet, tongue: khelathi, kind: place}
     - {name: khelathi, tongue: khelathi}
-    - {name: khelenet-zu, tongue: khelathi}
-    - {name: khuqet-imntiqa, tongue: khelathi}
-    - {name: khuqet-miglet, tongue: khelathi}
-    - {name: lareshu, tongue: khelathi}
-    - {name: lut-chelsur, tongue: khelathi}
-    - {name: lut-getha-zalu, tongue: khelathi}
-    - {name: magu-thelqen, tongue: khelathi}
-    - {name: qelt-len-legir, tongue: khelathi}
-    - {name: selat-leteru, tongue: khelathi}
-    - {name: selat-pelgun, tongue: khelathi}
-    - {name: yath-lemet, tongue: khelathi}
-    - {name: zebt-relepet, tongue: khelathi}
+    - {name: khelenet-zu, tongue: khelathi, kind: place}
+    - {name: khuqet-imntiqa, tongue: khelathi, kind: place}
+    - {name: khuqet-miglet, tongue: khelathi, kind: place}
+    - {name: lareshu, tongue: khelathi, kind: place}
+    - {name: lut-chelsur, tongue: khelathi, kind: place}
+    - {name: lut-getha-zalu, tongue: khelathi, kind: place}
+    - {name: magu-thelqen, tongue: khelathi, kind: place}
+    - {name: qelt-len-legir, tongue: khelathi, kind: place}
+    - {name: selat-leteru, tongue: khelathi, kind: place}
+    - {name: selat-pelgun, tongue: khelathi, kind: place}
+    - {name: yath-lemet, tongue: khelathi, kind: place}
+    - {name: zebt-relepet, tongue: khelathi, kind: place}
     - {name: zelgeru, tongue: khelathi}
-    - {name: zu-qeztu, tongue: khelathi}
-    - {name: zu-zalu-legulu, tongue: khelathi}
-    - {name: zu-zel-iaqtet, tongue: khelathi}
-    - {name: zulaten, tongue: khelathi}
+    - {name: zu-qeztu, tongue: khelathi, kind: place}
+    - {name: zu-zalu-legulu, tongue: khelathi, kind: place}
+    - {name: zu-zel-iaqtet, tongue: khelathi, kind: place}
+    - {name: zulaten, tongue: khelathi, kind: place}
     - {name: yath-qezun, tongue: khelathi, built: [yath-, qezun], gloss: the salt mound}
     - {name: zel-qalgen, tongue: khelathi, built: [zel-, qalgen], gloss: the shore place}
     - {name: zel-theqet, tongue: khelathi, built: [zel-, theqet], gloss: the wheat place}

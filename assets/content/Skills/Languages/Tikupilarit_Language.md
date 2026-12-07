@@ -5958,15 +5958,15 @@ data:
     - {name: Ice Coast, tongue: translation}
     - {name: taluq napiq, tongue: tikupilarit, built: [taluq, napiq]}
     - {name: Lake Tundra, tongue: translation}
-    - {name: kavrumiq, tongue: tikupilarit, built: [kavru, -miq]}
+    - {name: kavrumiq, tongue: tikupilarit, kind: place, built: [kavru, -miq]}
     - {name: Walrus Place, tongue: translation}
-    - {name: napamiq, tongue: tikupilarit, built: [napa, -miq]}
+    - {name: napamiq, tongue: tikupilarit, kind: place, built: [napa, -miq]}
     - {name: Cliff Place, tongue: translation}
-    - {name: taqvamiq, tongue: tikupilarit, built: [taqva, -miq]}
+    - {name: taqvamiq, tongue: tikupilarit, kind: place, built: [taqva, -miq]}
     - {name: Weir Place, tongue: translation}
-    - {name: imlak kagaq, tongue: tikupilarit, built: [imlak, kagaq]}
+    - {name: imlak kagaq, tongue: tikupilarit, kind: place, built: [imlak, kagaq]}
     - {name: Whale Point, tongue: translation}
-    - {name: simi manik, tongue: tikupilarit, built: [simi, manik]}
+    - {name: simi manik, tongue: tikupilarit, kind: place, built: [simi, manik]}
     - {name: Trading Shore, tongue: translation}
     - {name: malutiq tamak, tongue: tikupilarit, built: [malutiq, tamak]}
     - {name: Messenger Feast, tongue: translation}
@@ -5982,24 +5982,24 @@ data:
     - {name: Keeper in the Moon, tongue: translation}
     - {name: Raven, tongue: translation}
     - {name: Taking, tongue: translation}
-    - {name: taluqivi, tongue: tikupilarit, built: [taluq, ivi]}
-    - {name: kilnaqivi, tongue: tikupilarit, built: [kilnaq, ivi]}
-    - {name: pinaqaklu, tongue: tikupilarit, built: [pinaq, aklu]}
+    - {name: taluqivi, tongue: tikupilarit, kind: given, built: [taluq, ivi]}
+    - {name: kilnaqivi, tongue: tikupilarit, kind: given, built: [kilnaq, ivi]}
+    - {name: pinaqaklu, tongue: tikupilarit, kind: given, built: [pinaq, aklu]}
     - {name: nalaqkalvi, tongue: tikupilarit, built: [nalaq, kalvi]}
-    - {name: aliqkalvi, tongue: tikupilarit, built: [aliq, kalvi]}
+    - {name: aliqkalvi, tongue: tikupilarit, kind: given, built: [aliq, kalvi]}
     - {name: nalikmalu, tongue: tikupilarit, built: [nalik, malu]}
-    - {name: qalaktayu, tongue: tikupilarit, built: [qalak, tayu]}
-    - {name: nagaqkali, tongue: tikupilarit, built: [nagaq, kali]}
-    - {name: kavrukuvla, tongue: tikupilarit, built: [kavru, kuvla]}
-    - {name: piqanmalu, tongue: tikupilarit, built: [piqan, malu]}
-    - {name: imlakaklu, tongue: tikupilarit, built: [imlak, aklu]}
-    - {name: tikumalu, tongue: tikupilarit, built: [tiku, malu]}
-    - {name: nalaqmalu, tongue: tikupilarit, built: [nalaq, malu]}
-    - {name: kalgaqmalu, tongue: tikupilarit, built: [kalgaq, malu]}
-    - {name: kilnaqaklu, tongue: tikupilarit, built: [kilnaq, aklu]}
-    - {name: nalvaqkuvla, tongue: tikupilarit, built: [nalvaq, kuvla]}
-    - {name: kavrukali, tongue: tikupilarit, built: [kavru, kali]}
-    - {name: tikukuvla, tongue: tikupilarit, built: [tiku, kuvla]}
+    - {name: qalaktayu, tongue: tikupilarit, kind: given, built: [qalak, tayu]}
+    - {name: nagaqkali, tongue: tikupilarit, kind: given, built: [nagaq, kali]}
+    - {name: kavrukuvla, tongue: tikupilarit, kind: given, built: [kavru, kuvla]}
+    - {name: piqanmalu, tongue: tikupilarit, kind: given, built: [piqan, malu]}
+    - {name: imlakaklu, tongue: tikupilarit, kind: given, built: [imlak, aklu]}
+    - {name: tikumalu, tongue: tikupilarit, kind: given, built: [tiku, malu]}
+    - {name: nalaqmalu, tongue: tikupilarit, kind: given, built: [nalaq, malu]}
+    - {name: kalgaqmalu, tongue: tikupilarit, kind: given, built: [kalgaq, malu]}
+    - {name: kilnaqaklu, tongue: tikupilarit, kind: given, built: [kilnaq, aklu]}
+    - {name: nalvaqkuvla, tongue: tikupilarit, kind: given, built: [nalvaq, kuvla]}
+    - {name: kavrukali, tongue: tikupilarit, kind: given, built: [kavru, kali]}
+    - {name: tikukuvla, tongue: tikupilarit, kind: given, built: [tiku, kuvla]}
     - {name: pilukmiq, tongue: tikupilarit, built: [piluk, -miq], gloss: Seal Place}
     - {name: taluqmiq, tongue: tikupilarit, built: [taluq, -miq], gloss: Lake Place}
 sohl:

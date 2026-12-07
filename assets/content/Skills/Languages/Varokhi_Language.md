@@ -5192,141 +5192,141 @@ data:
     - {name: Vethreth, kind: place, built: [véth-, -reth], gloss: the set-apart clearing}
     - {name: Vristwald, kind: place, built: [vrist-, -wald], gloss: the free wood}
     - {name: Waldburg, kind: place, built: [wald-, -burg], gloss: the wood's stronghold}
-    - {name: Armund, tongue: varokhi}
-    - {name: Skathrik, tongue: varokhi}
-    - {name: Vristulf, tongue: varokhi}
-    - {name: Edrarún, tongue: varokhi}
-    - {name: Árhilda, tongue: varokhi}
-    - {name: Hildreth, tongue: varokhi}
+    - {name: Armund, tongue: varokhi, kind: given}
+    - {name: Skathrik, tongue: varokhi, kind: given}
+    - {name: Vristulf, tongue: varokhi, kind: given}
+    - {name: Edrarún, tongue: varokhi, kind: given}
+    - {name: Árhilda, tongue: varokhi, kind: given}
+    - {name: Hildreth, tongue: varokhi, kind: place}
     - {name: Weskskald, tongue: varokhi}
-    - {name: Eichwald, tongue: varokhi}
-    - {name: Thalrún, tongue: varokhi}
-    - {name: Vithskorn, tongue: varokhi}
-    - {name: Vandilda, tongue: varokhi}
+    - {name: Eichwald, tongue: varokhi, kind: place}
+    - {name: Thalrún, tongue: varokhi, kind: given}
+    - {name: Vithskorn, tongue: varokhi, kind: given}
+    - {name: Vandilda, tongue: varokhi, kind: given}
     - {name: Erthrik, tongue: varokhi}
-    - {name: Wulfbán, tongue: varokhi}
-    - {name: Harskald, tongue: varokhi}
-    - {name: Frithrád, tongue: varokhi}
-    - {name: Sundrik, tongue: varokhi}
-    - {name: Erthmund, tongue: varokhi}
-    - {name: Grimrik, tongue: varokhi}
-    - {name: Garstein, tongue: varokhi}
-    - {name: Domrún, tongue: varokhi}
-    - {name: Dorgulf, tongue: varokhi}
-    - {name: Edrigar, tongue: varokhi}
+    - {name: Wulfbán, tongue: varokhi, kind: given}
+    - {name: Harskald, tongue: varokhi, kind: given}
+    - {name: Frithrád, tongue: varokhi, kind: given}
+    - {name: Sundrik, tongue: varokhi, kind: given}
+    - {name: Erthmund, tongue: varokhi, kind: given}
+    - {name: Grimrik, tongue: varokhi, kind: given}
+    - {name: Garstein, tongue: varokhi, kind: given}
+    - {name: Domrún, tongue: varokhi, kind: given}
+    - {name: Dorgulf, tongue: varokhi, kind: given}
+    - {name: Edrigar, tongue: varokhi, kind: given}
     - {name: Arnmund, tongue: varokhi}
     - {name: Arnrád, tongue: varokhi}
-    - {name: Arnhilda, tongue: varokhi}
-    - {name: Thornwin, tongue: varokhi}
-    - {name: Frodwin, tongue: varokhi}
-    - {name: Theodmund, tongue: varokhi}
-    - {name: Wíthilda, tongue: varokhi}
-    - {name: Hildris, tongue: varokhi}
-    - {name: Sundwin, tongue: varokhi}
-    - {name: Garulf, tongue: varokhi}
-    - {name: Hildrún, tongue: varokhi}
-    - {name: Skaldár, tongue: varokhi}
+    - {name: Arnhilda, tongue: varokhi, kind: given}
+    - {name: Thornwin, tongue: varokhi, kind: given}
+    - {name: Frodwin, tongue: varokhi, kind: given}
+    - {name: Theodmund, tongue: varokhi, kind: given}
+    - {name: Wíthilda, tongue: varokhi, kind: given}
+    - {name: Hildris, tongue: varokhi, kind: given}
+    - {name: Sundwin, tongue: varokhi, kind: given}
+    - {name: Garulf, tongue: varokhi, kind: given}
+    - {name: Hildrún, tongue: varokhi, kind: given}
+    - {name: Skaldár, tongue: varokhi, kind: given}
     - {name: Grimbán, tongue: varokhi}
     - {name: Grimhilda, tongue: varokhi}
     - {name: Grimwin, tongue: varokhi}
     - {name: Thalwen, tongue: varokhi}
     - {name: Rikwin, tongue: varokhi}
-    - {name: Hródila, tongue: varokhi}
-    - {name: Eichwern, tongue: varokhi}
-    - {name: Falkwen, tongue: varokhi}
-    - {name: Waldulf, tongue: varokhi}
-    - {name: Ermina, tongue: varokhi}
-    - {name: Athalwin, tongue: varokhi}
-    - {name: Balthulf, tongue: varokhi}
-    - {name: Dagrith, tongue: varokhi}
-    - {name: Wulfrád, tongue: varokhi}
-    - {name: Athalrik, tongue: varokhi}
+    - {name: Hródila, tongue: varokhi, kind: given}
+    - {name: Eichwern, tongue: varokhi, kind: place}
+    - {name: Falkwen, tongue: varokhi, kind: given}
+    - {name: Waldulf, tongue: varokhi, kind: given}
+    - {name: Ermina, tongue: varokhi, kind: given}
+    - {name: Athalwin, tongue: varokhi, kind: given}
+    - {name: Balthulf, tongue: varokhi, kind: given}
+    - {name: Dagrith, tongue: varokhi, kind: given}
+    - {name: Wulfrád, tongue: varokhi, kind: given}
+    - {name: Athalrik, tongue: varokhi, kind: given}
     - {name: Athalrún, tongue: varokhi}
-    - {name: Dagwin, tongue: varokhi}
-    - {name: Vithmund, tongue: varokhi}
+    - {name: Dagwin, tongue: varokhi, kind: given}
+    - {name: Vithmund, tongue: varokhi, kind: given}
     - {name: Skaldrún, tongue: varokhi}
     - {name: Druthwin, tongue: varokhi}
     - {name: Vristmund, tongue: varokhi}
-    - {name: Theodbán, tongue: varokhi}
+    - {name: Theodbán, tongue: varokhi, kind: given}
     - {name: Ermawin, tongue: varokhi}
-    - {name: Vandhelm, tongue: varokhi}
-    - {name: Frithgár, tongue: varokhi}
-    - {name: Rikmund, tongue: varokhi}
-    - {name: Brunjara, tongue: varokhi}
-    - {name: Harwen, tongue: varokhi}
+    - {name: Vandhelm, tongue: varokhi, kind: given}
+    - {name: Frithgár, tongue: varokhi, kind: given}
+    - {name: Rikmund, tongue: varokhi, kind: given}
+    - {name: Brunjara, tongue: varokhi, kind: given}
+    - {name: Harwen, tongue: varokhi, kind: given}
     - {name: Druthulf, tongue: varokhi}
     - {name: Thrawin, tongue: varokhi}
     - {name: Frithwen, tongue: varokhi}
     - {name: Garwin, tongue: varokhi}
-    - {name: Gárhilda, tongue: varokhi}
+    - {name: Gárhilda, tongue: varokhi, kind: given}
     - {name: Erthwin, tongue: varokhi}
-    - {name: Rádhilda, tongue: varokhi}
+    - {name: Rádhilda, tongue: varokhi, kind: given}
     - {name: Balthrith, tongue: varokhi}
     - {name: Hildwin, tongue: varokhi}
-    - {name: Domrik, tongue: varokhi}
+    - {name: Domrik, tongue: varokhi, kind: given}
     - {name: Dómrika, tongue: varokhi}
-    - {name: Wíthgar, tongue: varokhi}
-    - {name: Vithilda, tongue: varokhi}
+    - {name: Wíthgar, tongue: varokhi, kind: given}
+    - {name: Vithilda, tongue: varokhi, kind: given}
     - {name: Waldrún, tongue: varokhi}
     - {name: Skathrún, tongue: varokhi}
-    - {name: Thrawald, tongue: varokhi}
+    - {name: Thrawald, tongue: varokhi, kind: given}
     - {name: Thrarún, tongue: varokhi}
-    - {name: Wulfstein, tongue: varokhi}
-    - {name: Thragrim, tongue: varokhi}
-    - {name: Arnwin, tongue: varokhi}
-    - {name: Skathulf, tongue: varokhi}
-    - {name: Frodrik, tongue: varokhi}
-    - {name: Dagrún, tongue: varokhi}
-    - {name: Othwen, tongue: varokhi}
-    - {name: Thornulf, tongue: varokhi}
-    - {name: Sundilda, tongue: varokhi}
-    - {name: Radwin, tongue: varokhi}
-    - {name: Othgar, tongue: varokhi}
-    - {name: Fródhilda, tongue: varokhi}
-    - {name: Brunjulf, tongue: varokhi}
-    - {name: Balthgar, tongue: varokhi}
-    - {name: Frodhelm, tongue: varokhi}
-    - {name: Erthulf, tongue: varokhi}
-    - {name: Domwin, tongue: varokhi}
-    - {name: Druthrik, tongue: varokhi}
-    - {name: Erthran, tongue: varokhi}
-    - {name: Falkwin, tongue: varokhi}
-    - {name: Garbán, tongue: varokhi}
-    - {name: Grimhár, tongue: varokhi}
+    - {name: Wulfstein, tongue: varokhi, kind: place}
+    - {name: Thragrim, tongue: varokhi, kind: given}
+    - {name: Arnwin, tongue: varokhi, kind: given}
+    - {name: Skathulf, tongue: varokhi, kind: given}
+    - {name: Frodrik, tongue: varokhi, kind: given}
+    - {name: Dagrún, tongue: varokhi, kind: given}
+    - {name: Othwen, tongue: varokhi, kind: given}
+    - {name: Thornulf, tongue: varokhi, kind: given}
+    - {name: Sundilda, tongue: varokhi, kind: given}
+    - {name: Radwin, tongue: varokhi, kind: given}
+    - {name: Othgar, tongue: varokhi, kind: given}
+    - {name: Fródhilda, tongue: varokhi, kind: given}
+    - {name: Brunjulf, tongue: varokhi, kind: given}
+    - {name: Balthgar, tongue: varokhi, kind: given}
+    - {name: Frodhelm, tongue: varokhi, kind: given}
+    - {name: Erthulf, tongue: varokhi, kind: given}
+    - {name: Domwin, tongue: varokhi, kind: given}
+    - {name: Druthrik, tongue: varokhi, kind: given}
+    - {name: Erthran, tongue: varokhi, kind: given}
+    - {name: Falkwin, tongue: varokhi, kind: given}
+    - {name: Garbán, tongue: varokhi, kind: given}
+    - {name: Grimhár, tongue: varokhi, kind: given}
     - {name: Hildrik, tongue: varokhi}
-    - {name: Mahnrád, tongue: varokhi}
-    - {name: Sundgar, tongue: varokhi}
-    - {name: Dorghár, tongue: varokhi}
-    - {name: Thalwin, tongue: varokhi}
-    - {name: Dorghreth, tongue: varokhi}
-    - {name: Dorghróm, tongue: varokhi}
-    - {name: Brunjár, tongue: varokhi}
-    - {name: Vethwin, tongue: varokhi}
-    - {name: Domholt, tongue: varokhi}
+    - {name: Mahnrád, tongue: varokhi, kind: given}
+    - {name: Sundgar, tongue: varokhi, kind: given}
+    - {name: Dorghár, tongue: varokhi, kind: given}
+    - {name: Thalwin, tongue: varokhi, kind: given}
+    - {name: Dorghreth, tongue: varokhi, kind: place}
+    - {name: Dorghróm, tongue: varokhi, kind: place}
+    - {name: Brunjár, tongue: varokhi, kind: given}
+    - {name: Vethwin, tongue: varokhi, kind: given}
+    - {name: Domholt, tongue: varokhi, kind: place}
     - {name: Druthmund, tongue: varokhi}
-    - {name: Grimskorn, tongue: varokhi}
-    - {name: Harvith, tongue: varokhi}
-    - {name: Othholt, tongue: varokhi}
+    - {name: Grimskorn, tongue: varokhi, kind: byname}
+    - {name: Harvith, tongue: varokhi, kind: byname}
+    - {name: Othholt, tongue: varokhi, kind: place}
     - {name: Othmund, tongue: varokhi}
     - {name: Skathár, tongue: varokhi}
-    - {name: Dorgbán, tongue: varokhi}
-    - {name: Vethwald, tongue: varokhi}
+    - {name: Dorgbán, tongue: varokhi, kind: byname}
+    - {name: Vethwald, tongue: varokhi, kind: place}
     - {name: Grukar, tongue: varokhi}
-    - {name: Mahnhrum, tongue: varokhi}
+    - {name: Mahnhrum, tongue: varokhi, kind: place}
     - {name: Theodár, tongue: varokhi}
     - {name: Weskár, tongue: varokhi}
-    - {name: Eichthúl, tongue: varokhi}
+    - {name: Eichthúl, tongue: varokhi, kind: byname}
     - {name: Hildskald, tongue: varokhi}
-    - {name: Mahnulf, tongue: varokhi}
+    - {name: Mahnulf, tongue: varokhi, kind: given}
     - {name: Nordmen, tongue: varokhi}
     - {name: Weskmund, tongue: varokhi}
-    - {name: Erthilda, tongue: varokhi}
+    - {name: Erthilda, tongue: varokhi, kind: given}
     - {name: Varokhi, tongue: varokhi}
-    - {name: Edriwald, tongue: varokhi}
-    - {name: Falkhaven, tongue: varokhi}
-    - {name: Skathwald, tongue: varokhi}
-    - {name: Thornwald, tongue: varokhi}
-    - {name: Vandstein, tongue: varokhi}
+    - {name: Edriwald, tongue: varokhi, kind: place}
+    - {name: Falkhaven, tongue: varokhi, kind: place}
+    - {name: Skathwald, tongue: varokhi, kind: place}
+    - {name: Thornwald, tongue: varokhi, kind: place}
+    - {name: Vandstein, tongue: varokhi, kind: place}
   retired:
     - {form: Wíthar, instead: Wíthgar, why: "an Earth word, a man's name"}
     - {form: Aelwyth, instead: Eilwìth, why: respelled to Pronouncing Thalorna}

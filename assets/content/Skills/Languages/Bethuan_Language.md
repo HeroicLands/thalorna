@@ -923,14 +923,14 @@ data:
   register:
     - {name: Thuressa Ghodunes, tongue: bethuan}
     - {name: Metrissa, tongue: bethuan}
-    - {name: Bethura, tongue: bethuan}
+    - {name: Bethura, tongue: bethuan, kind: place}
     - {name: Dorashos, tongue: bethuan}
     - {name: Ghérvanos Bashiros, tongue: bethuan}
     - {name: Udrisos Zakinos, tongue: bethuan}
     - {name: Lothion Wadines, tongue: bethuan}
     - {name: Mubaron Tamides, tongue: bethuan}
     - {name: Járudon Juminos, tongue: bethuan}
-    - {name: Sifanos, tongue: bethuan}
+    - {name: Sifanos, tongue: bethuan, kind: given}
     - {name: Rakira Ghotones, tongue: bethuan}
     - {name: Téikharos Farikos, tongue: bethuan}
     - {name: Azidás Makithon, tongue: bethuan}
@@ -938,11 +938,11 @@ data:
     - {name: Dókhares Yássines, tongue: bethuan}
     - {name: Wissaros Nimaros, tongue: bethuan}
     - {name: Khankhor Sufanon, tongue: bethuan}
-    - {name: Krenirtha, tongue: bethuan}
+    - {name: Krenirtha, tongue: bethuan, kind: given}
     - {name: Ghalisa Safirides, tongue: bethuan}
     - {name: Ghígnana, tongue: bethuan}
-    - {name: Oshira, tongue: bethuan}
-    - {name: Khalath-Mara, tongue: bethuan}
+    - {name: Oshira, tongue: bethuan, kind: place}
+    - {name: Khalath-Mara, tongue: bethuan, kind: byname}
     - {name: Vilérian, tongue: bethuan}
     - {name: Helionite, tongue: helonic}
     - {name: Pelagora, tongue: helonic}

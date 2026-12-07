@@ -4727,7 +4727,7 @@ data:
     - {tag: translation, meaning: a name given in the language of these pages}
   register:
     - {name: Ambelari Zheking, tongue: okharik, built: [ambel-, -ari, zheku, -ing]}
-    - {name: Ashenda, tongue: okharik, built: [ashénd-, -a]}
+    - {name: Ashenda, tongue: okharik, kind: given, built: [ashénd-, -a]}
     - {name: Blade-Singer, tongue: translation}
     - {name: Bondservant, tongue: translation}
     - {name: Bondsman, tongue: translation}
@@ -4741,7 +4741,7 @@ data:
     - {name: Delegate, tongue: translation}
     - {name: Dóngaru Tribe, tongue: translation}
     - {name: Dóngaru Village, tongue: translation}
-    - {name: Dorumbe, tongue: okharik}
+    - {name: Dorumbe, tongue: okharik, kind: byname}
     - {name: Elder, tongue: translation}
     - {name: Elder of the Spirit, tongue: translation}
     - {name: Envoy, tongue: translation}
@@ -4749,42 +4749,42 @@ data:
     - {name: Gorombe, tongue: okharik, built: [gorombe]}
     - {name: Gorombe Spirit Power, tongue: translation}
     - {name: Granary-Keeper, tongue: translation}
-    - {name: Hasembe, tongue: okharik}
+    - {name: Hasembe, tongue: okharik, kind: byname}
     - {name: High Priest, tongue: translation}
     - {name: Honored One, tongue: translation}
     - {name: Householder, tongue: translation}
     - {name: Imbilari, tongue: okharik, built: [imbil-, -ari]}
     - {name: Intercessor, tongue: translation}
     - {name: Interpreter of Signs, tongue: translation}
-    - {name: Kaljekor, tongue: okharik}
+    - {name: Kaljekor, tongue: okharik, kind: place}
     - {name: Keeper of a Cairn, tongue: translation}
     - {name: Keeper of the Ashmark, tongue: translation}
     - {name: Keeper of the Feud, tongue: translation}
     - {name: Keeper of the Three Flames, tongue: translation}
     - {name: Khamunda Tribe, tongue: translation}
     - {name: Khamunda Village, tongue: translation}
-    - {name: Khandoru, tongue: okharik}
+    - {name: Khandoru, tongue: okharik, kind: given}
     - {name: King, tongue: translation}
     - {name: Kinless, tongue: translation}
     - {name: Kinsman, tongue: translation}
-    - {name: Kiroba, tongue: okharik}
+    - {name: Kiroba, tongue: okharik, kind: given}
     - {name: Kirofa Tribe, tongue: translation}
     - {name: Kirofa Village, tongue: translation}
     - {name: Korthari Nkaring, tongue: okharik, built: [korth-, -ari, nkaru, -ing]}
     - {name: Korthari Zohiring, tongue: okharik, built: [korth-, -ari, zohira, -ing]}
     - {name: Kwendari Zohiring, tongue: okharik, built: [kwend-, -ari, zohira, -ing]}
     - {name: Kwendelo Nkaring, tongue: okharik, built: [kwend-, -elo, nkaru, -ing]}
-    - {name: Kwendo, tongue: okharik}
+    - {name: Kwendo, tongue: okharik, kind: place}
     - {name: Licensee, tongue: translation}
-    - {name: Magara, tongue: okharik}
+    - {name: Magara, tongue: okharik, kind: byname}
     - {name: Magara Tribe, tongue: translation}
     - {name: Magara Village, tongue: translation}
     - {name: Master of the Hunt, tongue: translation}
-    - {name: Mbarelo, tongue: okharik}
+    - {name: Mbarelo, tongue: okharik, kind: given}
     - {name: Ndawelari Thakwaring, tongue: okharik, built: [ndawel-, -ari, thakwari, -ing]}
     - {name: Ndumbari Zhabing, tongue: okharik, built: [ndumb-, -ari, zhab-, -ing]}
-    - {name: Ngarali, tongue: okharik}
-    - {name: Njeko, tongue: okharik}
+    - {name: Ngarali, tongue: okharik, kind: place}
+    - {name: Njeko, tongue: okharik, kind: place}
     - {name: Ngolu Nkaring, tongue: okharik, built: [ngolu, nkaru, -ing]}
     - {name: Ngorasha Tribe, tongue: translation}
     - {name: Ngorasha Village, tongue: translation}
@@ -4798,7 +4798,7 @@ data:
     - {name: Okharis Adventurer's Guide, tongue: translation}
     - {name: Okharis Region, tongue: translation}
     - {name: Okhatha-zethu Script, tongue: translation}
-    - {name: Okhelo, tongue: okharik}
+    - {name: Okhelo, tongue: okharik, kind: place}
     - {name: Oracle, tongue: translation}
     - {name: Outcast, tongue: translation}
     - {name: Pemburari Khutheling, tongue: okharik, built: [pembur-, -ari, khuthel, -ing]}
@@ -4809,11 +4809,11 @@ data:
     - {name: Revoked Charter, tongue: translation}
     - {name: "Ritual: Nkaru'thar", tongue: translation}
     - {name: Royal Trades of Okharis, tongue: translation}
-    - {name: Shókuma, tongue: okharik}
+    - {name: Shókuma, tongue: okharik, kind: byname}
     - {name: South Marches Adventurer's Guide, tongue: translation}
     - {name: Tálumeng, tongue: okharik}
-    - {name: Tarembe, tongue: okharik}
-    - {name: Thumbel, tongue: okharik}
+    - {name: Tarembe, tongue: okharik, kind: place}
+    - {name: Thumbel, tongue: okharik, kind: place}
     - {name: Wámbuchi, tongue: okharik}
     - {name: Yéshiro, tongue: okharik}
     - {name: Zhíkande, tongue: okharik}
@@ -4823,10 +4823,10 @@ data:
     - {name: Shókuma Tribe, tongue: translation}
     - {name: Shókuma Village, tongue: translation}
     - {name: Shurem, tongue: okharik, built: [shurem]}
-    - {name: Shuremis, tongue: okharik}
+    - {name: Shuremis, tongue: okharik, kind: place}
     - {name: Spirit-Deaf, tongue: translation}
     - {name: Steward of the Trades, tongue: translation}
-    - {name: Tákoro Zanethar, tongue: okharik}
+    - {name: Tákoro Zanethar, tongue: okharik, kind: given}
     - {name: Talithari Nkaring, tongue: okharik, built: [talith-, -ari, nkaru, -ing]}
     - {name: Tálumeng Tribe, tongue: translation}
     - {name: Tálumeng Village, tongue: translation}
@@ -4857,19 +4857,19 @@ data:
     - {name: The Way of the Zohira, tongue: translation}
     - {name: The Wild Flame, tongue: translation}
     - {name: Tribute-Warden, tongue: translation}
-    - {name: Ukhedo, tongue: okharik}
+    - {name: Ukhedo, tongue: okharik, kind: given}
     - {name: Villager/Townsman, tongue: translation}
-    - {name: Vuthraka, tongue: okharik}
+    - {name: Vuthraka, tongue: okharik, kind: place}
     - {name: Wámbuchi Tribe, tongue: translation}
     - {name: Wámbuchi Village, tongue: translation}
     - {name: Warden of the Frontier, tongue: translation}
-    - {name: Yanda Zohiring, tongue: okharik}
+    - {name: Yanda Zohiring, tongue: okharik, kind: place}
     - {name: Yenor Zohiring, tongue: okharik, built: [yenor, zohira, -ing]}
     - {name: Yéshiro Tribe, tongue: translation}
     - {name: Yéshiro Village, tongue: translation}
     - {name: Yombel Ngoriring, tongue: okharik, built: [yombel, ngorira, -ing]}
     - {name: Yombel Ngoriring Spirit Power, tongue: translation}
-    - {name: Zarhanis, tongue: okharik}
+    - {name: Zarhanis, tongue: okharik, kind: place}
     - {name: Zhíkande Tribe, tongue: translation}
     - {name: Zhíkande Village, tongue: translation}
     - {name: Zhimbalu Ombing, tongue: okharik, built: [zhimbalu, ombe, -ing]}
@@ -4878,16 +4878,16 @@ data:
     - {name: Zohira, tongue: okharik, built: [zoh-, -ira]}
     - {name: Zohu Shéngeling, tongue: okharik, built: [zoh-, -u, shengel, -ing]}
     - {name: Zohu Shéngeling Spirit Power, tongue: translation}
-    - {name: Ntemba Kásara, tongue: okharik}
+    - {name: Ntemba Kásara, tongue: okharik, kind: given}
     - {name: Chief Ntemba, tongue: translation}
-    - {name: Otham, tongue: okharik}
-    - {name: Mbato, tongue: okharik}
-    - {name: Rembol, tongue: okharik}
-    - {name: Ásira, tongue: okharik}
-    - {name: Jengu, tongue: okharik}
-    - {name: Tiru, tongue: okharik}
-    - {name: Lakhor, tongue: okharik}
-    - {name: Ngoro, tongue: okharik}
+    - {name: Otham, tongue: okharik, kind: given}
+    - {name: Mbato, tongue: okharik, kind: given}
+    - {name: Rembol, tongue: okharik, kind: given}
+    - {name: Ásira, tongue: okharik, kind: given}
+    - {name: Jengu, tongue: okharik, kind: given}
+    - {name: Tiru, tongue: okharik, kind: given}
+    - {name: Lakhor, tongue: okharik, kind: given}
+    - {name: Ngoro, tongue: okharik, kind: given}
     - {name: Khamunda, tongue: okharik}
     - {name: Thokili Zheking, tongue: okharik, built: [thokili, zheku, -ing]}
     - {name: Yenor Zhabing, tongue: okharik, built: [yenor, zhab-, -ing]}

@@ -6536,7 +6536,7 @@ data:
     - {name: Baobab Spirit Power, tongue: translation}
     - {name: Baobab Totem, tongue: translation}
     - {name: Bondservant, tongue: translation}
-    - {name: bonzimbe, tongue: nyaluban}
+    - {name: bonzimbe, tongue: nyaluban, kind: given}
     - {name: Chieftain, tongue: translation}
     - {name: Crocodile of the Kolembozi, tongue: translation}
     - {name: Crocodile Spirit, tongue: translation}
@@ -6551,13 +6551,13 @@ data:
     - {name: Eagle Spirit, tongue: translation}
     - {name: Eagle Spirit Power, tongue: translation}
     - {name: Eagle Totem, tongue: translation}
-    - {name: ékunda, tongue: nyaluban}
+    - {name: ékunda, tongue: nyaluban, kind: place}
     - {name: Ékunda Tribe, tongue: translation}
     - {name: Ékunda Village, tongue: translation}
     - {name: Elder, tongue: translation}
     - {name: Elder Shaman, tongue: translation}
     - {name: Envoy, tongue: translation}
-    - {name: fénjara, tongue: nyaluban}
+    - {name: fénjara, tongue: nyaluban, kind: byname}
     - {name: Fénjara Tribe, tongue: translation}
     - {name: Fénjara Village, tongue: translation}
     - {name: Griot, tongue: translation}
@@ -6573,7 +6573,7 @@ data:
     - {name: Guardian of an Old Heto, tongue: translation}
     - {name: Guardian of the Pact-Baobab, tongue: translation}
     - {name: Guide, tongue: translation}
-    - {name: heto lubemo, tongue: nyaluban, built: [heto, lubemo]}
+    - {name: heto lubemo, tongue: nyaluban, kind: place, built: [heto, lubemo]}
     - {name: Host-Caller, tongue: translation}
     - {name: Householder, tongue: translation}
     - {name: Initiate, tongue: translation}
@@ -6598,18 +6598,18 @@ data:
     - {name: Lion Totem, tongue: translation}
     - {name: Lobwezi Baobab, tongue: translation}
     - {name: Lobwezi Totem, tongue: translation}
-    - {name: lusheya, tongue: nyaluban, built: [lushei-, -a]}
+    - {name: lusheya, tongue: nyaluban, kind: given, built: [lushei-, -a]}
     - {name: Mask-Maker, tongue: translation}
     - {name: Master of the Hunt, tongue: translation}
-    - {name: mbadeko, tongue: nyaluban, built: [mbadek-, -o]}
-    - {name: mbudelo, tongue: nyaluban, built: [mbudel-, -o]}
-    - {name: ndameso, tongue: nyaluban, built: [ndames-, -o]}
+    - {name: mbadeko, tongue: nyaluban, kind: given, built: [mbadek-, -o]}
+    - {name: mbudelo, tongue: nyaluban, kind: given, built: [mbudel-, -o]}
+    - {name: ndameso, tongue: nyaluban, kind: given, built: [ndames-, -o]}
     - {name: ndawelari thakwaring, tongue: kept}
-    - {name: ndowela, tongue: nyaluban, built: [ndowel-, -a]}
+    - {name: ndowela, tongue: nyaluban, kind: given, built: [ndowel-, -a]}
     - {name: Ngonzi Eagle, tongue: translation}
     - {name: Ngonzi Totem, tongue: translation}
-    - {name: nkesheya, tongue: nyaluban, built: [nkeshei-, -a]}
-    - {name: nyabesa, tongue: nyaluban, built: [nyabes-, -a]}
+    - {name: nkesheya, tongue: nyaluban, kind: given, built: [nkeshei-, -a]}
+    - {name: nyabesa, tongue: nyaluban, kind: given, built: [nyabes-, -a]}
     - {name: nyáluba, tongue: nyaluban}
     - {name: Nyáluba Adventurer's Guide, tongue: translation}
     - {name: Nyáluba Faith, tongue: translation}
@@ -6620,7 +6620,7 @@ data:
     - {name: Nyáluban Drum-Speech, tongue: translation}
     - {name: Nyáluban Language, tongue: translation}
     - {name: Nyáluban Lexicon, tongue: translation}
-    - {name: nzobu, tongue: nyaluban}
+    - {name: nzobu, tongue: nyaluban, kind: given}
     - {name: Observant, tongue: translation}
     - {name: Ruwozi Lion, tongue: translation}
     - {name: Ruwozi Totem, tongue: translation}
@@ -6631,7 +6631,7 @@ data:
     - {name: Speaker of the Council, tongue: translation}
     - {name: Spirit-shunned, tongue: translation}
     - {name: Spirit-Speaker, tongue: translation}
-    - {name: tabeso, tongue: nyaluban, built: [tabes-, -o]}
+    - {name: tabeso, tongue: nyaluban, kind: given, built: [tabes-, -o]}
     - {name: The Baobab Guide, tongue: translation}
     - {name: The Crocodile Guide, tongue: translation}
     - {name: The Eagle Guide, tongue: translation}
@@ -6686,24 +6686,27 @@ data:
     - {name: The Leopard-Clan, tongue: translation}
     - {name: The Lion-Clan, tongue: translation}
     - {name: Trader, tongue: translation}
-    - {name: mbolewe, tongue: nyaluban}
-    - {name: nyangulo, tongue: nyaluban}
-    - {name: ndelushi, tongue: nyaluban}
-    - {name: nkabewi, tongue: nyaluban}
+    - {name: mbolewe, tongue: nyaluban, kind: place}
+    - {name: nyangulo, tongue: nyaluban, kind: place}
+    - {name: ndelushi, tongue: nyaluban, kind: place}
+    - {name: nkabewi, tongue: nyaluban, kind: place}
     - name: ngende ngabeli
       tongue: nyaluban
       gloss: "the Stone Tongue, the speech in Lusheya's recital"
     - name: bwelende
       tongue: nyaluban
+      kind: place
       gloss: "a Lobwezi village whose baobab died before the Pact"
     - name: shendala
       tongue: nyaluban
+      kind: place
       gloss: "a Lobwezi village whose baobab died in the Pact's time"
     - name: lombesa
       tongue: nyaluban
+      kind: place
       gloss: "the Lobwezi paramount's seat, a village that took in households of both dispersals"
-    - {name: ndawelo, tongue: nyaluban, gloss: "a Lobwezi village by a red pan"}
-    - {name: nyelambe, tongue: nyaluban, gloss: "a Lobwezi village in the far grass"}
+    - {name: ndawelo, tongue: nyaluban, kind: place, gloss: "a Lobwezi village by a red pan"}
+    - {name: nyelambe, tongue: nyaluban, kind: place, gloss: "a Lobwezi village in the far grass"}
     - {name: nyandaya, tongue: nyaluban, gloss: "a crocodile of the reach below the Two Figs"}
     - {name: mbeshoya, tongue: nyaluban, gloss: "a crocodile, the mother of Nyandaya"}
     - {name: Crossing of the Two Figs, tongue: translation}
@@ -6737,78 +6740,147 @@ data:
       gloss: "the forest edge of the leopard-clan"
     - name: kenzowa
       tongue: nyaluban
+      kind: given
       gloss: "a Ruwozi woman, the second holder of the title Nyoli Ruwozi"
     - name: sawemi
       tongue: nyaluban
+      kind: given
       gloss: "a Ruwozi woman, the third holder of the title Nyoli Ruwozi"
     - name: hayeba
       tongue: nyaluban
+      kind: given
       gloss: "a Ruwozi woman, the fourth holder of the title Nyoli Ruwozi"
     - name: temoyi
       tongue: nyaluban
+      kind: given
       gloss: "a Ruwozi woman, the fifth holder of the title Nyoli Ruwozi"
     - name: rabesi
       tongue: nyaluban
+      kind: given
       gloss: "the captain of the Sengala regiment called the Night Grass"
-    - {name: tobesho, tongue: nyaluban, gloss: "a warrior of the Night Grass regiment"}
+    - name: tobesho
+      tongue: nyaluban
+      kind: given
+      gloss: "a warrior of the Night Grass regiment"
     - name: pikesa
       tongue: nyaluban
+      kind: given
       gloss: "a girl taken by the slavers, the one of the taken who did not come home"
-    - {name: mbuka, tongue: nyaluban, gloss: "the father of Pikesa"}
+    - {name: mbuka, tongue: nyaluban, kind: given, gloss: "the father of Pikesa"}
     - name: nyolimbuka
       tongue: nyaluban
       gloss: "daughter of Mbuka, Pikesa's name by her father: nyoli joined to Mbuka"
-    - {name: fadewa, tongue: nyaluban, gloss: "a woman brought home from the slavers' rope"}
-    - {name: kasimo, tongue: nyaluban, gloss: "the father of Fadewa"}
+    - name: fadewa
+      tongue: nyaluban
+      kind: given
+      gloss: "a woman brought home from the slavers' rope"
+    - {name: kasimo, tongue: nyaluban, kind: given, gloss: "the father of Fadewa"}
     - name: nyolikasimo
       tongue: nyaluban
       gloss: "daughter of Kasimo, Fadewa's name by her father: nyoli joined to Kasimo"
-    - {name: bakeni, tongue: nyaluban, gloss: "a man brought home from the slavers' rope"}
-    - {name: jelo, tongue: nyaluban, gloss: "the father of Bakeni"}
+    - name: bakeni
+      tongue: nyaluban
+      kind: given
+      gloss: "a man brought home from the slavers' rope"
+    - {name: jelo, tongue: nyaluban, kind: given, gloss: "the father of Bakeni"}
     - name: nyebalijelo
       tongue: nyaluban
       gloss: "child of Jelo, Bakeni's name by his father: nyebali joined to Jelo"
-    - {name: habishe, tongue: nyaluban, gloss: "a woman brought home from the slavers' rope"}
+    - name: habishe
+      tongue: nyaluban
+      kind: given
+      gloss: "a woman brought home from the slavers' rope"
     - name: nyolilobezo
       tongue: nyaluban
       gloss: "daughter of Lobezo, Habishe's name by her father: nyoli joined to Lobezo"
-    - {name: salumo, tongue: nyaluban, gloss: "a man brought home from the slavers' rope"}
+    - name: salumo
+      tongue: nyaluban
+      kind: given
+      gloss: "a man brought home from the slavers' rope"
     - name: nyebalizakesho
       tongue: nyaluban
       gloss: "child of Zakesho, Salumo's name by his father: nyebali joined to Zakesho"
-    - {name: yameto, tongue: nyaluban, gloss: "a man brought home from the slavers' rope"}
+    - name: yameto
+      tongue: nyaluban
+      kind: given
+      gloss: "a man brought home from the slavers' rope"
     - name: nyebalikadewo
       tongue: nyaluban
       gloss: "child of Kadewo, Yameto's name by his father: nyebali joined to Kadewo"
-    - {name: wendasi, tongue: nyaluban, gloss: "a woman brought home from the slavers' rope"}
+    - name: wendasi
+      tongue: nyaluban
+      kind: given
+      gloss: "a woman brought home from the slavers' rope"
     - name: nyolipanza
       tongue: nyaluban
       gloss: "daughter of Panza, Wendasi's name by her father: nyoli joined to Panza"
     - name: gongwelo
       tongue: nyaluban
+      kind: given
       gloss: "a Kolembozi man who keeps a fish-camp above the Two Figs"
-    - {name: fodemi, tongue: nyaluban, gloss: "the father of Gongwelo"}
-    - {name: kobesa, tongue: nyaluban, gloss: "a forebear of Gongwelo through his mother"}
+    - {name: fodemi, tongue: nyaluban, kind: given, gloss: "the father of Gongwelo"}
+    - name: kobesa
+      tongue: nyaluban
+      kind: given
+      gloss: "a forebear of Gongwelo through his mother"
     - name: mashelo
       tongue: nyaluban
+      kind: given
       gloss: "the brother of Gongwelo's grandmother, taken at the Two Figs by the Old One of the Left Fig"
-    - {name: lolewa, tongue: nyaluban, gloss: "a Kolembozi girl, the daughter of Gongwelo"}
-    - {name: talemo, tongue: nyaluban, gloss: "the griot of Bwelende"}
+    - name: lolewa
+      tongue: nyaluban
+      kind: given
+      gloss: "a Kolembozi girl, the daughter of Gongwelo"
+    - {name: talemo, tongue: nyaluban, kind: given, gloss: "the griot of Bwelende"}
     - name: kishela
       tongue: nyaluban
+      kind: given
       gloss: "an old woman of the Kubola, who stayed at Bwelende"
-    - {name: kubola, tongue: nyaluban, gloss: "a household of Bwelende that went to Lombesa"}
-    - {name: lusiro, tongue: nyaluban, gloss: "a household of Bwelende that went to Lombesa"}
-    - {name: bandala, tongue: nyaluban, gloss: "a household of Bwelende that went to Ndawelo"}
-    - {name: opala, tongue: nyaluban, gloss: "a household of Bwelende that went to Ndawelo"}
-    - {name: mpalude, tongue: nyaluban, gloss: "a household of Bwelende that went to Nyelambe"}
-    - {name: nentoli, tongue: nyaluban, gloss: "the griot of Shendala"}
-    - {name: malazuli, tongue: nyaluban, gloss: "a household of Shendala that went to Lombesa"}
-    - {name: komaludi, tongue: nyaluban, gloss: "a household of Shendala that went to Lombesa"}
-    - {name: undala, tongue: nyaluban, gloss: "a household of Shendala that went to Ndawelo"}
-    - {name: pendala, tongue: nyaluban, gloss: "a household of Shendala that went to Nyelambe"}
-    - {name: orindi, tongue: nyaluban, gloss: "a household of Shendala that went to Nyelambe"}
-    - {name: talamba, tongue: nyaluban, gloss: "a household of Shendala that went to Ndawelo"}
+    - name: kubola
+      tongue: nyaluban
+      kind: byname
+      gloss: "a household of Bwelende that went to Lombesa"
+    - name: lusiro
+      tongue: nyaluban
+      kind: byname
+      gloss: "a household of Bwelende that went to Lombesa"
+    - name: bandala
+      tongue: nyaluban
+      kind: byname
+      gloss: "a household of Bwelende that went to Ndawelo"
+    - name: opala
+      tongue: nyaluban
+      kind: byname
+      gloss: "a household of Bwelende that went to Ndawelo"
+    - name: mpalude
+      tongue: nyaluban
+      kind: byname
+      gloss: "a household of Bwelende that went to Nyelambe"
+    - {name: nentoli, tongue: nyaluban, kind: given, gloss: "the griot of Shendala"}
+    - name: malazuli
+      tongue: nyaluban
+      kind: byname
+      gloss: "a household of Shendala that went to Lombesa"
+    - name: komaludi
+      tongue: nyaluban
+      kind: byname
+      gloss: "a household of Shendala that went to Lombesa"
+    - name: undala
+      tongue: nyaluban
+      kind: byname
+      gloss: "a household of Shendala that went to Ndawelo"
+    - name: pendala
+      tongue: nyaluban
+      kind: byname
+      gloss: "a household of Shendala that went to Nyelambe"
+    - name: orindi
+      tongue: nyaluban
+      kind: byname
+      gloss: "a household of Shendala that went to Nyelambe"
+    - name: talamba
+      tongue: nyaluban
+      kind: byname
+      gloss: "a household of Shendala that went to Ndawelo"
   retired:
     - {form: lushey, instead: lushei, why: closing y is not a spelling}
     - {form: Mvuzi, instead: Ruwozi, why: "built on an Earth word, the lion-clan"}

@@ -534,85 +534,85 @@ data:
     - {name: Khorad, tongue: velanthian}
     - {name: "Khorad Host", tongue: translation}
     - {name: Brelogor, tongue: velanthian}
-    - {name: Brelovod, tongue: velanthian}
+    - {name: Brelovod, tongue: velanthian, kind: given}
     - {name: Brelvan, tongue: velanthian}
     - {name: Brelodar, tongue: velanthian}
     - {name: Charvobor, tongue: velanthian}
     - {name: Charvodar, tongue: velanthian}
     - {name: Charvash, tongue: velanthian}
     - {name: Duvogor, tongue: velanthian}
-    - {name: Duvash, tongue: velanthian}
-    - {name: Duvek, tongue: velanthian}
+    - {name: Duvash, tongue: velanthian, kind: given}
+    - {name: Duvek, tongue: velanthian, kind: given}
     - {name: Duvik, tongue: velanthian}
     - {name: Boskvan, tongue: velanthian}
     - {name: Gorovod, tongue: velanthian}
-    - {name: Zhitovod, tongue: velanthian}
+    - {name: Zhitovod, tongue: velanthian, kind: given}
     - {name: Zhitek, tongue: velanthian}
     - {name: Zhitogor, tongue: velanthian}
-    - {name: Milogor, tongue: velanthian}
+    - {name: Milogor, tongue: velanthian, kind: given}
     - {name: Milvan, tongue: velanthian}
     - {name: Radovod, tongue: velanthian}
     - {name: Radodar, tongue: velanthian}
     - {name: Slevogor, tongue: velanthian}
     - {name: Slevovod, tongue: velanthian}
-    - {name: Tveskan, tongue: velanthian}
+    - {name: Tveskan, tongue: velanthian, kind: given}
     - {name: Tveskogor, tongue: velanthian}
-    - {name: Volkar, tongue: velanthian}
+    - {name: Volkar, tongue: velanthian, kind: given}
     - {name: Volkrad, tongue: velanthian}
     - {name: Yarogor, tongue: velanthian}
     - {name: Yarvan, tongue: velanthian}
     - {name: Teshogor, tongue: velanthian}
-    - {name: Teshvan, tongue: velanthian}
-    - {name: Teshodar, tongue: velanthian}
+    - {name: Teshvan, tongue: velanthian, kind: given}
+    - {name: Teshodar, tongue: velanthian, kind: given}
     - {name: Brevogor, tongue: velanthian}
     - {name: Brevek, tongue: velanthian}
     - {name: Brevash, tongue: velanthian}
-    - {name: Dobrogor, tongue: velanthian}
+    - {name: Dobrogor, tongue: velanthian, kind: given}
     - {name: Dobrovod, tongue: velanthian}
     - {name: Dobrash, tongue: velanthian}
     - {name: Vlidogor, tongue: velanthian}
     - {name: Vlidash, tongue: velanthian}
     - {name: Vlidvan, tongue: velanthian}
-    - {name: Ovrik, tongue: velanthian}
-    - {name: Ovran, tongue: velanthian}
+    - {name: Ovrik, tongue: velanthian, kind: given}
+    - {name: Ovran, tongue: velanthian, kind: given}
     - {name: Ovrodar, tongue: velanthian}
-    - {name: Krodogor, tongue: velanthian}
+    - {name: Krodogor, tongue: velanthian, kind: given}
     - {name: Krodash, tongue: velanthian}
     - {name: Krodan, tongue: velanthian}
-    - {name: Lervash, tongue: velanthian}
+    - {name: Lervash, tongue: velanthian, kind: given}
     - {name: Lervogor, tongue: velanthian}
     - {name: Lervik, tongue: velanthian}
-    - {name: Lervobor, tongue: velanthian}
+    - {name: Lervobor, tongue: velanthian, kind: place}
     - {name: Sulvogor, tongue: velanthian}
     - {name: Sulvik, tongue: velanthian}
-    - {name: Sulvan, tongue: velanthian}
+    - {name: Sulvan, tongue: velanthian, kind: given}
     - {name: Sedrogor, tongue: velanthian}
-    - {name: Sedrovod, tongue: velanthian}
-    - {name: Sedrash, tongue: velanthian}
+    - {name: Sedrovod, tongue: velanthian, kind: place}
+    - {name: Sedrash, tongue: velanthian, kind: given}
     - {name: Mevran, tongue: velanthian}
-    - {name: Mevrash, tongue: velanthian}
+    - {name: Mevrash, tongue: velanthian, kind: given}
     - {name: Mevrek, tongue: velanthian}
     - {name: Mevrodar, tongue: velanthian}
-    - {name: Torvogor, tongue: velanthian}
-    - {name: Torvik, tongue: velanthian}
+    - {name: Torvogor, tongue: velanthian, kind: place}
+    - {name: Torvik, tongue: velanthian, kind: given}
     - {name: Torvek, tongue: velanthian}
     - {name: Rezdogor, tongue: velanthian}
     - {name: Rezdovod, tongue: velanthian}
     - {name: Geshvan, tongue: velanthian}
     - {name: Svelovod, tongue: velanthian}
-    - {name: Karvogor, tongue: velanthian}
+    - {name: Karvogor, tongue: velanthian, kind: given}
     - {name: Zvekogor, tongue: velanthian}
-    - {name: Sokogor, tongue: velanthian}
-    - {name: Kodogor, tongue: velanthian, gloss: "horse-height"}
-    - {name: Kodvan, tongue: velanthian, gloss: "of the horse"}
-    - {name: Sovidan, tongue: velanthian, gloss: "of the rider"}
+    - {name: Sokogor, tongue: velanthian, kind: given}
+    - {name: Kodogor, tongue: velanthian, kind: given, gloss: "horse-height"}
+    - {name: Kodvan, tongue: velanthian, kind: given, gloss: "of the horse"}
+    - {name: Sovidan, tongue: velanthian, kind: given, gloss: "of the rider"}
     - {name: Sovidar, tongue: velanthian, gloss: "the rider"}
     - {name: Volketan, tongue: velanthian, gloss: "of the grass"}
     - {name: Kelodan, tongue: velanthian, gloss: "of the well"}
-    - {name: Belukan, tongue: velanthian, gloss: "of the banner"}
+    - {name: Belukan, tongue: velanthian, kind: given, gloss: "of the banner"}
     - {name: Semukar, tongue: velanthian, gloss: "the guest-keeper"}
-    - {name: Beyukan, tongue: velanthian, gloss: "of the gift"}
-    - {name: Brelana, tongue: velanthian}
+    - {name: Beyukan, tongue: velanthian, kind: given, gloss: "of the gift"}
+    - {name: Brelana, tongue: velanthian, kind: given}
     - {name: Brelora, tongue: velanthian}
     - {name: Brelina, tongue: velanthian}
     - {name: Charvana, tongue: velanthian}
@@ -622,30 +622,30 @@ data:
     - {name: Duvina, tongue: velanthian}
     - {name: Boskena, tongue: velanthian}
     - {name: Boskina, tongue: velanthian}
-    - {name: Gorvena, tongue: velanthian}
-    - {name: Gorena, tongue: velanthian}
+    - {name: Gorvena, tongue: velanthian, kind: given}
+    - {name: Gorena, tongue: velanthian, kind: given}
     - {name: Zhitana, tongue: velanthian}
     - {name: Zhitena, tongue: velanthian}
     - {name: Zhitora, tongue: velanthian}
     - {name: Milvena, tongue: velanthian}
     - {name: Milora, tongue: velanthian}
-    - {name: Radora, tongue: velanthian}
+    - {name: Radora, tongue: velanthian, kind: given}
     - {name: Radvena, tongue: velanthian}
     - {name: Slevana, tongue: velanthian}
     - {name: Slevora, tongue: velanthian}
     - {name: Tveskena, tongue: velanthian}
-    - {name: Tveskana, tongue: velanthian}
+    - {name: Tveskana, tongue: velanthian, kind: given}
     - {name: Volkena, tongue: velanthian}
     - {name: Volkana, tongue: velanthian}
     - {name: Yarvena, tongue: velanthian}
-    - {name: Yarana, tongue: velanthian}
-    - {name: Teshena, tongue: velanthian}
+    - {name: Yarana, tongue: velanthian, kind: given}
+    - {name: Teshena, tongue: velanthian, kind: given}
     - {name: Teshora, tongue: velanthian}
     - {name: Teshana, tongue: velanthian}
     - {name: Brevena, tongue: velanthian}
-    - {name: Brevana, tongue: velanthian}
+    - {name: Brevana, tongue: velanthian, kind: given}
     - {name: Brevora, tongue: velanthian}
-    - {name: Dobrena, tongue: velanthian}
+    - {name: Dobrena, tongue: velanthian, kind: given}
     - {name: Dobrora, tongue: velanthian}
     - {name: Vlidena, tongue: velanthian}
     - {name: Vlidora, tongue: velanthian}
@@ -662,7 +662,7 @@ data:
     - {name: Sulvora, tongue: velanthian}
     - {name: Sulvena, tongue: velanthian}
     - {name: Sedrana, tongue: velanthian}
-    - {name: Sedrena, tongue: velanthian}
+    - {name: Sedrena, tongue: velanthian, kind: given}
     - {name: Mevrena, tongue: velanthian}
     - {name: Torvena, tongue: velanthian}
     - {name: Torvora, tongue: velanthian}
@@ -681,73 +681,73 @@ data:
     - {name: Sovidora, tongue: velanthian, gloss: rider}
     - {name: Kelodena, tongue: velanthian, gloss: well}
     - {name: Belukana, tongue: velanthian, gloss: banner}
-    - {name: Sovidena, tongue: velanthian, gloss: rider}
+    - {name: Sovidena, tongue: velanthian, kind: given, gloss: rider}
     - {name: Beyuka, tongue: velanthian, gloss: gift}
     - {name: Semuka, tongue: velanthian, gloss: guest}
-    - {name: Brelovodich, tongue: velanthian}
-    - {name: Dobrovodich, tongue: velanthian}
-    - {name: Zhitogorich, tongue: velanthian}
-    - {name: Radovodich, tongue: velanthian}
-    - {name: Tveskogorich, tongue: velanthian}
-    - {name: Yarogorich, tongue: velanthian}
-    - {name: Teshogorich, tongue: velanthian}
-    - {name: Brevogorich, tongue: velanthian}
-    - {name: Vlidogorich, tongue: velanthian}
-    - {name: Krodogorich, tongue: velanthian}
-    - {name: Lervogorich, tongue: velanthian}
-    - {name: Sedrogorich, tongue: velanthian}
-    - {name: Torvogorich, tongue: velanthian}
-    - {name: Boskvanich, tongue: velanthian}
-    - {name: Milvanich, tongue: velanthian}
-    - {name: Sulvanich, tongue: velanthian}
-    - {name: Mevranich, tongue: velanthian}
-    - {name: Kodogorich, tongue: velanthian, gloss: "the line of Kodogor"}
-    - {name: Sovidich, tongue: velanthian, gloss: "the line of the rider"}
-    - {name: Volketich, tongue: velanthian, gloss: "the line of the grass"}
-    - {name: Duvavesh, tongue: velanthian}
+    - {name: Brelovodich, tongue: velanthian, kind: byname}
+    - {name: Dobrovodich, tongue: velanthian, kind: byname}
+    - {name: Zhitogorich, tongue: velanthian, kind: byname}
+    - {name: Radovodich, tongue: velanthian, kind: byname}
+    - {name: Tveskogorich, tongue: velanthian, kind: byname}
+    - {name: Yarogorich, tongue: velanthian, kind: byname}
+    - {name: Teshogorich, tongue: velanthian, kind: byname}
+    - {name: Brevogorich, tongue: velanthian, kind: byname}
+    - {name: Vlidogorich, tongue: velanthian, kind: byname}
+    - {name: Krodogorich, tongue: velanthian, kind: byname}
+    - {name: Lervogorich, tongue: velanthian, kind: byname}
+    - {name: Sedrogorich, tongue: velanthian, kind: byname}
+    - {name: Torvogorich, tongue: velanthian, kind: byname}
+    - {name: Boskvanich, tongue: velanthian, kind: byname}
+    - {name: Milvanich, tongue: velanthian, kind: byname}
+    - {name: Sulvanich, tongue: velanthian, kind: byname}
+    - {name: Mevranich, tongue: velanthian, kind: byname}
+    - {name: Kodogorich, tongue: velanthian, kind: byname, gloss: "the line of Kodogor"}
+    - {name: Sovidich, tongue: velanthian, kind: byname, gloss: "the line of the rider"}
+    - {name: Volketich, tongue: velanthian, kind: byname, gloss: "the line of the grass"}
+    - {name: Duvavesh, tongue: velanthian, kind: byname}
     - {name: Boskavesh, tongue: velanthian}
     - {name: Goravesh, tongue: velanthian}
-    - {name: Zhitavesh, tongue: velanthian}
-    - {name: Brelavesh, tongue: velanthian}
+    - {name: Zhitavesh, tongue: velanthian, kind: place}
+    - {name: Brelavesh, tongue: velanthian, kind: place}
     - {name: Charvavesh, tongue: velanthian}
-    - {name: Radavesh, tongue: velanthian}
+    - {name: Radavesh, tongue: velanthian, kind: place}
     - {name: Svelavesh, tongue: velanthian}
-    - {name: Tveskavesh, tongue: velanthian}
-    - {name: Volkavesh, tongue: velanthian}
-    - {name: Yaravesh, tongue: velanthian}
+    - {name: Tveskavesh, tongue: velanthian, kind: place}
+    - {name: Volkavesh, tongue: velanthian, kind: place}
+    - {name: Yaravesh, tongue: velanthian, kind: place}
     - {name: Teshavesh, tongue: velanthian}
-    - {name: Brevavesh, tongue: velanthian}
-    - {name: Dobravesh, tongue: velanthian}
+    - {name: Brevavesh, tongue: velanthian, kind: place}
+    - {name: Dobravesh, tongue: velanthian, kind: place}
     - {name: Vlidavesh, tongue: velanthian}
     - {name: Krodavesh, tongue: velanthian}
-    - {name: Sokavesh, tongue: velanthian}
-    - {name: Sedravesh, tongue: velanthian}
+    - {name: Sokavesh, tongue: velanthian, kind: place}
+    - {name: Sedravesh, tongue: velanthian, kind: place}
     - {name: Ovravesh, tongue: velanthian}
     - {name: Kodavesh, tongue: velanthian, gloss: "the horse seat"}
     - {name: Volkarov, tongue: velanthian}
-    - {name: Duvekov, tongue: velanthian}
+    - {name: Duvekov, tongue: velanthian, kind: byname}
     - {name: Zhitekov, tongue: velanthian}
-    - {name: Dobrashov, tongue: velanthian}
-    - {name: Tveskanov, tongue: velanthian}
+    - {name: Dobrashov, tongue: velanthian, kind: byname}
+    - {name: Tveskanov, tongue: velanthian, kind: place}
     - {name: Vlidashov, tongue: velanthian}
-    - {name: Brevekov, tongue: velanthian}
-    - {name: Lervikov, tongue: velanthian}
+    - {name: Brevekov, tongue: velanthian, kind: byname}
+    - {name: Lervikov, tongue: velanthian, kind: byname}
     - {name: Sulvikov, tongue: velanthian}
     - {name: Torvikov, tongue: velanthian}
-    - {name: Mevrekov, tongue: velanthian}
-    - {name: Duvashov, tongue: velanthian}
+    - {name: Mevrekov, tongue: velanthian, kind: byname}
+    - {name: Duvashov, tongue: velanthian, kind: byname}
     - {name: Ovranov, tongue: velanthian}
-    - {name: Krodashov, tongue: velanthian}
-    - {name: Sedrashov, tongue: velanthian}
-    - {name: Lervashov, tongue: velanthian}
-    - {name: Ovrikov, tongue: velanthian}
-    - {name: Charvashov, tongue: velanthian}
-    - {name: Kelodov, tongue: velanthian, gloss: "the house of the well"}
-    - {name: Semukarov, tongue: velanthian, gloss: "the house of Semukar"}
+    - {name: Krodashov, tongue: velanthian, kind: place}
+    - {name: Sedrashov, tongue: velanthian, kind: place}
+    - {name: Lervashov, tongue: velanthian, kind: place}
+    - {name: Ovrikov, tongue: velanthian, kind: byname}
+    - {name: Charvashov, tongue: velanthian, kind: byname}
+    - {name: Kelodov, tongue: velanthian, kind: byname, gloss: "the house of the well"}
+    - {name: Semukarov, tongue: velanthian, kind: place, gloss: "the house of Semukar"}
     - {name: "Torvogor Fort", tongue: translation}
-    - {name: Teshobor, tongue: velanthian}
+    - {name: Teshobor, tongue: velanthian, kind: place}
     - {name: "The Quiet Pine Wood", tongue: translation}
-    - {name: Volkobor, tongue: velanthian}
+    - {name: Volkobor, tongue: velanthian, kind: place}
     - {name: "The Wolf Pine Wood", tongue: translation}
     - {name: "Sedrovod Fort", tongue: translation}
 sohl:

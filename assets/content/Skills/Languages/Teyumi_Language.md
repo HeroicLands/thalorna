@@ -5883,28 +5883,28 @@ data:
     - {tag: exonym:<tongue>, meaning: "a name another people gives, in the tongue named"}
   register:
     - {name: teyumi, tongue: teyumi, built: [teyu, -mi]}
-    - {name: kwatuhosa, tongue: teyumi, built: [kwatu, hosa]}
-    - {name: hosa oyala, tongue: teyumi, built: [hosa, oyala]}
+    - {name: kwatuhosa, tongue: teyumi, kind: place, built: [kwatu, hosa]}
+    - {name: hosa oyala, tongue: teyumi, kind: place, built: [hosa, oyala]}
     - {name: Canyon of Houses, tongue: translation}
     - {name: Old Houses, tongue: translation}
     - {name: Year of Shut Doors, tongue: translation}
     - {name: Far Rising, tongue: translation}
-    - {name: tseyahesi, tongue: teyumi, built: [tseya, hesi]}
-    - {name: hepuluma, tongue: teyumi, built: [hepu, luma]}
+    - {name: tseyahesi, tongue: teyumi, kind: given, built: [tseya, hesi]}
+    - {name: hepuluma, tongue: teyumi, kind: given, built: [hepu, luma]}
     - {name: omalohesi, tongue: teyumi, built: [omalo, hesi]}
-    - {name: yalutseya, tongue: teyumi, built: [yalu, tseya]}
-    - {name: lumasana, tongue: teyumi, built: [luma, sana]}
+    - {name: yalutseya, tongue: teyumi, kind: given, built: [yalu, tseya]}
+    - {name: lumasana, tongue: teyumi, kind: given, built: [luma, sana]}
     - {name: sumihesi, tongue: teyumi, built: [sumi, hesi]}
     - {name: muvasana, tongue: teyumi, built: [muva, sana]}
-    - {name: teyuhesi, tongue: teyumi, built: [teyu, hesi]}
-    - {name: lumawesa, tongue: teyumi, built: [luma, wesa]}
-    - {name: teyuwesa, tongue: teyumi, built: [teyu, wesa]}
-    - {name: waimahalu, tongue: teyumi, built: [waima, halu]}
+    - {name: teyuhesi, tongue: teyumi, kind: given, built: [teyu, hesi]}
+    - {name: lumawesa, tongue: teyumi, kind: given, built: [luma, wesa]}
+    - {name: teyuwesa, tongue: teyumi, kind: given, built: [teyu, wesa]}
+    - {name: waimahalu, tongue: teyumi, kind: given, built: [waima, halu]}
     - {name: omalohalu, tongue: teyumi, built: [omalo, halu]}
-    - {name: huvowesa, tongue: teyumi, built: [huvo, wesa]}
-    - {name: kowahesi, tongue: teyumi, built: [kowa, hesi]}
+    - {name: huvowesa, tongue: teyumi, kind: given, built: [huvo, wesa]}
+    - {name: kowahesi, tongue: teyumi, kind: given, built: [kowa, hesi]}
     - {name: ponuwesa, tongue: teyumi, built: [ponu, wesa]}
-    - {name: kenuvawesa, tongue: teyumi, built: [kenuva, wesa]}
+    - {name: kenuvawesa, tongue: teyumi, kind: given, built: [kenuva, wesa]}
     - {name: omalomi, tongue: teyumi, built: [omalo, -mi]}
     - {name: tseyami, tongue: teyumi, built: [tseya, -mi]}
     - {name: lumami, tongue: teyumi, built: [luma, -mi]}
@@ -5919,8 +5919,8 @@ data:
     - {name: waimasana, tongue: teyumi, built: [waima, sana]}
     - {name: tseyasana, tongue: teyumi, built: [tseya, sana]}
     - {name: lumakwa, tongue: teyumi, built: [luma, kwa]}
-    - {name: teyukwa, tongue: teyumi, built: [teyu, kwa]}
-    - {name: yalusana, tongue: teyumi, built: [yalu, sana]}
+    - {name: teyukwa, tongue: teyumi, kind: given, built: [teyu, kwa]}
+    - {name: yalusana, tongue: teyumi, kind: given, built: [yalu, sana]}
     - {name: sumikwa, tongue: teyumi, built: [sumi, kwa]}
     - {name: yaluhesi, tongue: teyumi, built: [yalu, hesi]}
     - {name: yaluwesa, tongue: teyumi, built: [yalu, wesa]}
@@ -5929,15 +5929,15 @@ data:
     - {name: teyuhalu, tongue: teyumi, built: [teyu, halu]}
     - {name: kowahalu, tongue: teyumi, built: [kowa, halu]}
     - {name: matsauwesa, tongue: teyumi, built: [matsau, wesa]}
-    - {name: aalohalu, tongue: teyumi, built: [aalo, halu]}
+    - {name: aalohalu, tongue: teyumi, kind: given, built: [aalo, halu]}
     - {name: tilinhalu, tongue: teyumi, built: [tilin, halu]}
-    - {name: yaahosa, tongue: teyumi, built: [yaa, hosa]}
-    - {name: hepuhosa, tongue: teyumi, built: [hepu, hosa]}
-    - {name: kenuvahosa, tongue: teyumi, built: [kenuva, hosa]}
-    - {name: yaluhepu, tongue: teyumi, built: [yalu, hepu]}
-    - {name: teyu potama, tongue: teyumi, built: [teyu, potama]}
-    - {name: kenuva soko, tongue: teyumi, built: [kenuva, soko]}
-    - {name: wahaula huvo, tongue: teyumi, built: [wahaula, huvo]}
+    - {name: yaahosa, tongue: teyumi, kind: place, built: [yaa, hosa]}
+    - {name: hepuhosa, tongue: teyumi, kind: place, built: [hepu, hosa]}
+    - {name: kenuvahosa, tongue: teyumi, kind: place, built: [kenuva, hosa]}
+    - {name: yaluhepu, tongue: teyumi, kind: place, built: [yalu, hepu]}
+    - {name: teyu potama, tongue: teyumi, kind: place, built: [teyu, potama]}
+    - {name: kenuva soko, tongue: teyumi, kind: place, built: [kenuva, soko]}
+    - {name: wahaula huvo, tongue: teyumi, kind: place, built: [wahaula, huvo]}
     - {name: luma ponu, tongue: teyumi, built: [luma, ponu]}
     - {name: muva pohiwa, tongue: teyumi, built: [muva, pohiwa]}
     - {name: Grandmother House, tongue: translation}

@@ -13015,93 +13015,93 @@ data:
     - {root: k-r-f, sense: a falcon, field: other}
     - {root: s-d-v, sense: north, field: face}
   register:
-    - {name: malan, tongue: khazari, built: [m-l-n, "given name, woman"]}
-    - {name: rimkin, tongue: khazari, built: [r-m-k, "given name, man"]}
-    - {name: khardan, tongue: khazari, built: [kh-r-d, "given name, man"]}
-    - {name: fikir, tongue: khazari, built: [f-k-r, "given name, woman"]}
-    - {name: dolok, tongue: khazari, built: [d-l-k, "given name, woman"]}
-    - {name: thimrin, tongue: khazari, built: [th-m-r, "given name, man"]}
-    - {name: rumuk, tongue: khazari, built: [r-m-k, "given name, woman"]}
-    - {name: gisvin, tongue: khazari, built: [g-s-v, "given name, man"]}
-    - {name: dunuk, tongue: khazari, built: [d-n-k, "given name, woman"]}
-    - {name: varan, tongue: khazari, built: [v-r-n, "given name, woman"]}
-    - {name: dulkun, tongue: khazari, built: [d-l-k, "given name, man"]}
-    - {name: lukum, tongue: khazari, built: [l-k-m, "given name, woman"]}
-    - {name: runut, tongue: khazari, built: [r-n-t, "given name, woman"]}
-    - {name: rikid, tongue: khazari, built: [r-k-d, "given name, woman"]}
-    - {name: zadaban, tongue: khazari, built: [z-d-b, "given name, man"]}
-    - {name: tamban, tongue: khazari, built: [t-m-b, "given name, man"]}
-    - {name: salath, tongue: khazari, built: [s-l-th, "given name, woman"]}
-    - {name: zagharan, tongue: khazari, built: [z-gh-r, "given name, man"]}
-    - {name: dirkhin, tongue: khazari, built: [d-r-kh, "given name, man"]}
-    - {name: linrin, tongue: khazari, built: [l-n-r, "given name, man"]}
-    - {name: kivil, tongue: khazari, built: [k-v-l, "given name, woman"]}
-    - {name: ganav, tongue: khazari, built: [g-n-v, "given name, woman"]}
-    - {name: taspan, tongue: khazari, built: [t-s-p, "given name, man"]}
-    - {name: bintin, tongue: khazari, built: [b-n-t, "given name, man"]}
-    - {name: tubur, tongue: khazari, built: [t-b-r, "given name, woman"]}
-    - {name: fardan, tongue: khazari, built: [f-r-d, "given name, man"]}
-    - {name: pirin, tongue: khazari, built: [p-r-n, "given name, woman"]}
-    - {name: hulbun, tongue: khazari, built: [h-l-b, "given name, man"]}
-    - {name: butum, tongue: khazari, built: [b-t-m, "given name, woman"]}
-    - {name: nalpan, tongue: khazari, built: [n-l-p, "given name, man"]}
-    - {name: rumkun, tongue: khazari, built: [r-m-k, "given name, man"]}
-    - {name: thimir, tongue: khazari, built: [th-m-r, "given name, woman"]}
-    - {name: khalvan, tongue: khazari, built: [kh-l-v, "given name, man"]}
-    - {name: samad, tongue: khazari, built: [s-m-d, "given name, woman"]}
-    - {name: gurzun, tongue: khazari, built: [g-r-z, "given name, man"]}
-    - {name: "balgan", tongue: khazari}
-    - {name: "bamgan", tongue: khazari}
-    - {name: "bantan", tongue: khazari}
-    - {name: "barthan", tongue: khazari}
-    - {name: "bimig", tongue: khazari}
-    - {name: "bitim", tongue: khazari}
-    - {name: "bumgun", tongue: khazari}
-    - {name: "dalkan", tongue: khazari}
-    - {name: "darkhan", tongue: khazari}
-    - {name: "delek", tongue: khazari}
-    - {name: "dilkin", tongue: khazari}
-    - {name: "galdan", tongue: khazari}
-    - {name: "garpan", tongue: khazari}
-    - {name: "garzan", tongue: khazari}
-    - {name: "gasvan", tongue: khazari}
-    - {name: "girip", tongue: khazari}
-    - {name: "guldun", tongue: khazari}
-    - {name: "guruz", tongue: khazari}
-    - {name: "halban", tongue: khazari}
+    - {name: malan, tongue: khazari, kind: given, built: [m-l-n, "given name, woman"]}
+    - {name: rimkin, tongue: khazari, kind: given, built: [r-m-k, "given name, man"]}
+    - {name: khardan, tongue: khazari, kind: given, built: [kh-r-d, "given name, man"]}
+    - {name: fikir, tongue: khazari, kind: given, built: [f-k-r, "given name, woman"]}
+    - {name: dolok, tongue: khazari, kind: given, built: [d-l-k, "given name, woman"]}
+    - {name: thimrin, tongue: khazari, kind: given, built: [th-m-r, "given name, man"]}
+    - {name: rumuk, tongue: khazari, kind: given, built: [r-m-k, "given name, woman"]}
+    - {name: gisvin, tongue: khazari, kind: given, built: [g-s-v, "given name, man"]}
+    - {name: dunuk, tongue: khazari, kind: given, built: [d-n-k, "given name, woman"]}
+    - {name: varan, tongue: khazari, kind: given, built: [v-r-n, "given name, woman"]}
+    - {name: dulkun, tongue: khazari, kind: given, built: [d-l-k, "given name, man"]}
+    - {name: lukum, tongue: khazari, kind: given, built: [l-k-m, "given name, woman"]}
+    - {name: runut, tongue: khazari, kind: given, built: [r-n-t, "given name, woman"]}
+    - {name: rikid, tongue: khazari, kind: given, built: [r-k-d, "given name, woman"]}
+    - {name: zadaban, tongue: khazari, kind: given, built: [z-d-b, "given name, man"]}
+    - {name: tamban, tongue: khazari, kind: given, built: [t-m-b, "given name, man"]}
+    - {name: salath, tongue: khazari, kind: given, built: [s-l-th, "given name, woman"]}
+    - {name: zagharan, tongue: khazari, kind: given, built: [z-gh-r, "given name, man"]}
+    - {name: dirkhin, tongue: khazari, kind: given, built: [d-r-kh, "given name, man"]}
+    - {name: linrin, tongue: khazari, kind: given, built: [l-n-r, "given name, man"]}
+    - {name: kivil, tongue: khazari, kind: given, built: [k-v-l, "given name, woman"]}
+    - {name: ganav, tongue: khazari, kind: given, built: [g-n-v, "given name, woman"]}
+    - {name: taspan, tongue: khazari, kind: given, built: [t-s-p, "given name, man"]}
+    - {name: bintin, tongue: khazari, kind: given, built: [b-n-t, "given name, man"]}
+    - {name: tubur, tongue: khazari, kind: given, built: [t-b-r, "given name, woman"]}
+    - {name: fardan, tongue: khazari, kind: given, built: [f-r-d, "given name, man"]}
+    - {name: pirin, tongue: khazari, kind: given, built: [p-r-n, "given name, woman"]}
+    - {name: hulbun, tongue: khazari, kind: given, built: [h-l-b, "given name, man"]}
+    - {name: butum, tongue: khazari, kind: given, built: [b-t-m, "given name, woman"]}
+    - {name: nalpan, tongue: khazari, kind: given, built: [n-l-p, "given name, man"]}
+    - {name: rumkun, tongue: khazari, kind: given, built: [r-m-k, "given name, man"]}
+    - {name: thimir, tongue: khazari, kind: given, built: [th-m-r, "given name, woman"]}
+    - {name: khalvan, tongue: khazari, kind: given, built: [kh-l-v, "given name, man"]}
+    - {name: samad, tongue: khazari, kind: given, built: [s-m-d, "given name, woman"]}
+    - {name: gurzun, tongue: khazari, kind: given, built: [g-r-z, "given name, man"]}
+    - {name: "balgan", tongue: khazari, kind: given}
+    - {name: "bamgan", tongue: khazari, kind: given}
+    - {name: "bantan", tongue: khazari, kind: given}
+    - {name: "barthan", tongue: khazari, kind: given}
+    - {name: "bimig", tongue: khazari, kind: given}
+    - {name: "bitim", tongue: khazari, kind: given}
+    - {name: "bumgun", tongue: khazari, kind: given}
+    - {name: "dalkan", tongue: khazari, kind: given}
+    - {name: "darkhan", tongue: khazari, kind: given}
+    - {name: "delek", tongue: khazari, kind: given}
+    - {name: "dilkin", tongue: khazari, kind: given}
+    - {name: "galdan", tongue: khazari, kind: given}
+    - {name: "garpan", tongue: khazari, kind: given}
+    - {name: "garzan", tongue: khazari, kind: given}
+    - {name: "gasvan", tongue: khazari, kind: given}
+    - {name: "girip", tongue: khazari, kind: given}
+    - {name: "guldun", tongue: khazari, kind: given}
+    - {name: "guruz", tongue: khazari, kind: given}
+    - {name: "halban", tongue: khazari, kind: given}
     - {name: "hamkan", tongue: khazari}
-    - {name: "khard-vurán", tongue: khazari}
-    - {name: "khilvin", tongue: khazari}
-    - {name: "khirid", tongue: khazari}
-    - {name: "lakaman", tongue: khazari}
-    - {name: "lamav", tongue: khazari}
-    - {name: "malnan", tongue: khazari}
-    - {name: "malt-purán", tongue: khazari}
-    - {name: "multun", tongue: khazari}
-    - {name: "murgun", tongue: khazari}
-    - {name: "nilpin", tongue: khazari}
-    - {name: "nulup", tongue: khazari}
-    - {name: "palaz", tongue: khazari}
-    - {name: "piliz", tongue: khazari}
-    - {name: "ramkan", tongue: khazari}
-    - {name: "ribid", tongue: khazari}
-    - {name: "rimik", tongue: khazari}
-    - {name: "rinit", tongue: khazari}
-    - {name: "samag", tongue: khazari}
-    - {name: "sikir", tongue: khazari}
-    - {name: "suluth", tongue: khazari}
-    - {name: "tabar-suláth", tongue: khazari}
-    - {name: "tanv-guráz", tongue: khazari}
-    - {name: valdan, tongue: khazari, built: [v-l-d, "given name, man"]}
-    - {name: "tabaran", tongue: khazari}
-    - {name: "talgan", tongue: khazari}
-    - {name: "tanvan", tongue: khazari}
-    - {name: "thamran", tongue: khazari}
-    - {name: "tilig", tongue: khazari}
-    - {name: "timkin", tongue: khazari}
-    - {name: "tunuv", tongue: khazari}
-    - {name: "tunvun", tongue: khazari}
-    - {name: "vurun", tongue: khazari}
+    - {name: "khard-vurán", tongue: khazari, kind: byname}
+    - {name: "khilvin", tongue: khazari, kind: given}
+    - {name: "khirid", tongue: khazari, kind: given}
+    - {name: "lakaman", tongue: khazari, kind: given}
+    - {name: "lamav", tongue: khazari, kind: given}
+    - {name: "malnan", tongue: khazari, kind: given}
+    - {name: "malt-purán", tongue: khazari, kind: byname}
+    - {name: "multun", tongue: khazari, kind: given}
+    - {name: "murgun", tongue: khazari, kind: given}
+    - {name: "nilpin", tongue: khazari, kind: given}
+    - {name: "nulup", tongue: khazari, kind: given}
+    - {name: "palaz", tongue: khazari, kind: given}
+    - {name: "piliz", tongue: khazari, kind: given}
+    - {name: "ramkan", tongue: khazari, kind: given}
+    - {name: "ribid", tongue: khazari, kind: given}
+    - {name: "rimik", tongue: khazari, kind: given}
+    - {name: "rinit", tongue: khazari, kind: given}
+    - {name: "samag", tongue: khazari, kind: given}
+    - {name: "sikir", tongue: khazari, kind: given}
+    - {name: "suluth", tongue: khazari, kind: given}
+    - {name: "tabar-suláth", tongue: khazari, kind: byname}
+    - {name: "tanv-guráz", tongue: khazari, kind: byname}
+    - {name: valdan, tongue: khazari, kind: given, built: [v-l-d, "given name, man"]}
+    - {name: "tabaran", tongue: khazari, kind: given}
+    - {name: "talgan", tongue: khazari, kind: given}
+    - {name: "tanvan", tongue: khazari, kind: given}
+    - {name: "thamran", tongue: khazari, kind: given}
+    - {name: "tilig", tongue: khazari, kind: given}
+    - {name: "timkin", tongue: khazari, kind: given}
+    - {name: "tunuv", tongue: khazari, kind: given}
+    - {name: "tunvun", tongue: khazari, kind: given}
+    - {name: "vurun", tongue: khazari, kind: given}
     - {name: "zamad", tongue: khazari}
     - {name: Khazár Folk, tongue: translation, built: [khazár]}
     - {name: khazari, tongue: older}
@@ -13124,22 +13124,22 @@ data:
     - {name: The Cutting of the Seven Towers, tongue: translation}
     - {name: The Coming of the Khazari, tongue: translation}
     - {name: The Arrival of the Seven Clans, tongue: translation}
-    - {name: humadan, tongue: khazari, built: [m-d-n, place]}
+    - {name: humadan, tongue: khazari, kind: place, built: [m-d-n, place]}
     - {name: dagar-kurág, tongue: khazari, built: [d-g-r, k-r-g, compound]}
-    - {name: summág, tongue: khazari, built: [s-m-g, mastery]}
-    - {name: dullák, tongue: khazari, built: [d-l-k, mastery]}
-    - {name: rummák, tongue: khazari, built: [r-m-k, mastery]}
-    - {name: gullád, tongue: khazari, built: [g-l-d, mastery]}
-    - {name: vurrán, tongue: khazari, built: [v-r-n, mastery]}
-    - {name: gurráz, tongue: khazari, built: [g-r-z, mastery]}
-    - {name: lummáv, tongue: khazari, built: [l-m-v, mastery]}
-    - {name: puthakun, tongue: khazari, built: [p-th-k, "given name, man"]}
+    - {name: summág, tongue: khazari, kind: byname, built: [s-m-g, mastery]}
+    - {name: dullák, tongue: khazari, kind: byname, built: [d-l-k, mastery]}
+    - {name: rummák, tongue: khazari, kind: byname, built: [r-m-k, mastery]}
+    - {name: gullád, tongue: khazari, kind: byname, built: [g-l-d, mastery]}
+    - {name: vurrán, tongue: khazari, kind: byname, built: [v-r-n, mastery]}
+    - {name: gurráz, tongue: khazari, kind: byname, built: [g-r-z, mastery]}
+    - {name: lummáv, tongue: khazari, kind: byname, built: [l-m-v, mastery]}
+    - {name: puthakun, tongue: khazari, kind: given, built: [p-th-k, "given name, man"]}
     - {name: The Cutting of Vorgald, tongue: translation}
     - {name: The Khazari Reach Eilwìth, tongue: translation}
     - {name: vorgald, tongue: human}
     - {name: Vorgald Hold, tongue: translation}
     - {name: varíg, tongue: khazari, built: [v-r-g, adjective]}
-    - {name: hudakal, tongue: khazari, built: [d-k-l, place]}
+    - {name: hudakal, tongue: khazari, kind: place, built: [d-k-l, place]}
     - {name: hulabat, tongue: khazari, built: [l-b-t, place]}
     - {name: The Lost City of Hulabat, tongue: translation}
     - {name: lubát, tongue: khazari, built: [l-b-t, deed]}
@@ -13149,20 +13149,20 @@ data:
     - {name: Midhalión Region, tongue: translation}
     - {name: midhalión, tongue: human}
     - {name: zerathia, tongue: human}
-    - {name: magar-thubád, tongue: khazari, built: [m-g-r, th-b-d, compound]}
+    - {name: magar-thubád, tongue: khazari, kind: place, built: [m-g-r, th-b-d, compound]}
     - {name: Magar-thubád Hold, tongue: translation}
     - {name: The Following of the Grain, tongue: translation}
     - {name: The City of the Seven Towers, tongue: translation}
-    - {name: garn-guráz, tongue: khazari, built: [g-r-n, g-r-z, compound]}
+    - {name: garn-guráz, tongue: khazari, kind: place, built: [g-r-n, g-r-z, compound]}
     - {name: Garn-guráz Hold, tongue: translation}
     - {name: The Guarding of the Ridge, tongue: translation}
-    - {name: tanv-durákh, tongue: khazari, built: [t-n-v, d-r-kh, compound]}
+    - {name: tanv-durákh, tongue: khazari, kind: place, built: [t-n-v, d-r-kh, compound]}
     - {name: Tanv-durákh Hold, tongue: translation}
     - {name: The Holding of the Gate, tongue: translation}
-    - {name: nalp-nugár, tongue: khazari, built: [n-l-p, n-g-r, compound]}
+    - {name: nalp-nugár, tongue: khazari, kind: place, built: [n-l-p, n-g-r, compound]}
     - {name: Nalp-nugár Hold, tongue: translation}
     - {name: The Watching of the Cold, tongue: translation}
-    - {name: sarv-rumák, tongue: khazari, built: [s-r-v, r-m-k, compound]}
+    - {name: sarv-rumák, tongue: khazari, kind: place, built: [s-r-v, r-m-k, compound]}
     - {name: The Laying of the Slate, tongue: translation}
     - {name: hukhank, tongue: khazari, built: [kh-n-k, place]}
     - {name: hubadar, tongue: khazari, built: [b-d-r, place]}

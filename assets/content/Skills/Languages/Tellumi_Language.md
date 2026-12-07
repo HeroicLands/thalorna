@@ -6547,8 +6547,8 @@ data:
     - name: Khazrin
       tongue: kept
       why: "the region's name, which stands outside the three tongues"
-    - {name: Tellumel, tongue: tellumi, built: [te, lu, -mi, -el]}
-    - {name: Dranavár, tongue: khazryn}
+    - {name: Tellumel, tongue: tellumi, kind: place, built: [te, lu, -mi, -el]}
+    - {name: Dranavár, tongue: khazryn, kind: place}
     - {name: Tellumi Confederation, tongue: gloss, built: [tellumi]}
     - {name: Council of the Princes, tongue: gloss, built: [tselvun]}
     - name: tselvun
@@ -6562,17 +6562,17 @@ data:
     - {name: House of Mernagord, tongue: gloss, built: [Mernagord]}
     - {name: House of Ushtra-ber, tongue: gloss, built: [Ushtra-ber]}
     - {name: House of Vahurdash, tongue: gloss, built: [Vahurdash]}
-    - {name: Muresha, tongue: tellumi, built: [muresh, -a]}
+    - {name: Muresha, tongue: tellumi, kind: given, built: [muresh, -a]}
     - {name: Muresha of Shirvan, tongue: gloss, built: [Muresha]}
-    - {name: Nimeshai, tongue: tellumi, built: [nimesh, -ai]}
+    - {name: Nimeshai, tongue: tellumi, kind: given, built: [nimesh, -ai]}
     - {name: Nimeshai of Ashkarad, tongue: gloss, built: [Nimeshai]}
-    - {name: Gureshai, tongue: tellumi, built: [guresh, -ai]}
+    - {name: Gureshai, tongue: tellumi, kind: given, built: [guresh, -ai]}
     - {name: Gureshai of Zargandur, tongue: gloss, built: [Gureshai]}
-    - {name: Narvuna, tongue: tellumi, built: [narvun, -a]}
+    - {name: Narvuna, tongue: tellumi, kind: given, built: [narvun, -a]}
     - {name: Narvuna of Kethramír, tongue: gloss, built: [Narvuna]}
-    - {name: Hemvanai, tongue: tellumi, built: [hemvan, -ai]}
+    - {name: Hemvanai, tongue: tellumi, kind: given, built: [hemvan, -ai]}
     - {name: Hemvanai of Mernagord, tongue: gloss, built: [Hemvanai]}
-    - {name: Nartemai, tongue: tellumi, built: [nartem, -ai]}
+    - {name: Nartemai, tongue: tellumi, kind: given, built: [nartem, -ai]}
     - {name: Nartemai of Ushtra-ber, tongue: gloss, built: [Nartemai]}
     - {name: Princes of Tellumel, tongue: gloss, built: [tellumel]}
     - {name: The Tellumi Calendar, tongue: gloss, built: [tellumi]}
@@ -6598,10 +6598,11 @@ data:
     - {name: Razanash Mervaran, tongue: older}
     - {name: Sharminah Tahvan, tongue: older}
     - {name: Zevarad Dathvarun, tongue: older}
-    - {name: Henhutpedin, tongue: tellumi, built: [henhut, pedin]}
+    - {name: Henhutpedin, tongue: tellumi, kind: place, built: [henhut, pedin]}
     - {name: The Blood-field of the Breaking, tongue: gloss, built: [henhutpedin]}
     - name: Veshkun
       tongue: tellumi
+      kind: place
       built: [veshkun]
       gloss: "the lost one: the ruin of old Vahurdash"
     - name: The Lost Town
@@ -6610,6 +6611,7 @@ data:
       gloss: "the lost one: the ruin of old Vahurdash"
     - name: Vurdish
       tongue: tellumi
+      kind: place
       built: [vurdish]
       gloss: "the pass: the passages in the Grazian north face; `Gurdi` is retired"
     - name: The Way Down
@@ -6638,44 +6640,44 @@ data:
     - {name: Turemtsemhat, tongue: tellumi, built: [turem, tsemhat]}
     - {name: The Nights of the Road, tongue: gloss, built: [tarlimnurmesh]}
     - {name: Tarlimnurmesh, tongue: tellumi, built: [tarlim, nurmesh]}
-    - {name: Veshkunvartun, tongue: tellumi, built: [veshkun, vartun]}
+    - {name: Veshkunvartun, tongue: tellumi, kind: place, built: [veshkun, vartun]}
     - {name: The Gate of Veshkun, tongue: gloss, built: [veshkunvartun]}
     - {name: The Barred Gate, tongue: gloss, built: [veshkunvartun]}
-    - {name: Tashbemsirvesh, tongue: tellumi, built: [tashbem, sirvesh]}
+    - {name: Tashbemsirvesh, tongue: tellumi, kind: place, built: [tashbem, sirvesh]}
     - {name: The Empty Tower, tongue: gloss, built: [tashbemsirvesh]}
-    - {name: Relvanvesut, tongue: tellumi, built: [relvan, vesut]}
+    - {name: Relvanvesut, tongue: tellumi, kind: place, built: [relvan, vesut]}
     - {name: Zargandur's Trench, tongue: gloss, built: [relvanvesut]}
     - {name: The Princes' Bones, tongue: gloss, built: [relvanvesut]}
-    - {name: Relvanninesh, tongue: tellumi, built: [relvan, ninesh]}
+    - {name: Relvanninesh, tongue: tellumi, kind: place, built: [relvan, ninesh]}
     - {name: The Glass Princes' Palace, tongue: gloss, built: [relvanninesh]}
     - {name: The Palace of Glass, tongue: gloss, built: [relvanninesh]}
-    - {name: Peshdenderat, tongue: tellumi, built: [peshden, derat]}
+    - {name: Peshdenderat, tongue: tellumi, kind: place, built: [peshden, derat]}
     - {name: The Dry Well of Shirvan, tongue: gloss, built: [peshdenderat]}
     - {name: The Dry Well, tongue: gloss, built: [peshdenderat]}
-    - {name: Kenbeshai, tongue: tellumi, built: [kenbesh, -ai]}
+    - {name: Kenbeshai, tongue: tellumi, kind: given, built: [kenbesh, -ai]}
     - {name: Priest Kenbeshai, tongue: gloss, built: [Kenbeshai]}
-    - {name: Mavesha, tongue: tellumi, built: [mavesh, -a]}
+    - {name: Mavesha, tongue: tellumi, kind: given, built: [mavesh, -a]}
     - {name: Prophet Mavesha, tongue: gloss, built: [Mavesha]}
-    - {name: Valsuma, tongue: tellumi, built: [valsum, -a]}
+    - {name: Valsuma, tongue: tellumi, kind: given, built: [valsum, -a]}
     - {name: High Priestess Valsuma, tongue: gloss, built: [Valsuma]}
-    - {name: Pedunai, tongue: tellumi, built: [pedun, -ai]}
-    - {name: Bulamun, tongue: tellumi, built: [bulam, -un]}
+    - {name: Pedunai, tongue: tellumi, kind: given, built: [pedun, -ai]}
+    - {name: Bulamun, tongue: tellumi, kind: byname, built: [bulam, -un]}
     - {name: Pedunai Bulamun, tongue: gloss, built: [pedunai, Bulamun]}
-    - {name: Kireshai, tongue: tellumi, built: [kiresh, -ai]}
+    - {name: Kireshai, tongue: tellumi, kind: given, built: [kiresh, -ai]}
     - {name: Captain Kireshai, tongue: gloss, built: [kireshai]}
-    - {name: Vurinai, tongue: tellumi, built: [vurin, -ai]}
+    - {name: Vurinai, tongue: tellumi, kind: given, built: [vurin, -ai]}
     - {name: Saint Vurinai the Ascendant, tongue: gloss, built: [vurinai]}
     - {name: Saint Vurinai, tongue: gloss, built: [vurinai]}
-    - {name: Sunhema, tongue: tellumi, built: [sunhem, -a]}
-    - {name: Karvemun, tongue: tellumi, built: [karvem, -un]}
+    - {name: Sunhema, tongue: tellumi, kind: given, built: [sunhem, -a]}
+    - {name: Karvemun, tongue: tellumi, kind: byname, built: [karvem, -un]}
     - {name: Sunhema Karvemun, tongue: gloss, built: [Sunhema, Karvemun]}
     - {name: Merchant Princess Sunhema, tongue: gloss, built: [Sunhema]}
-    - {name: Revunai, tongue: tellumi, built: [revun, -ai]}
-    - {name: Kishneshun, tongue: tellumi, built: [kishnesh, -un]}
+    - {name: Revunai, tongue: tellumi, kind: given, built: [revun, -ai]}
+    - {name: Kishneshun, tongue: tellumi, kind: byname, built: [kishnesh, -un]}
     - {name: Revunai Kishneshun, tongue: gloss, built: [revunai, Kishneshun]}
     - {name: Duke Revunai, tongue: gloss, built: [revunai]}
-    - {name: Vemuna, tongue: tellumi, built: [vemun, -a]}
-    - {name: Tamkerun, tongue: tellumi, built: [tamker, -un]}
+    - {name: Vemuna, tongue: tellumi, kind: given, built: [vemun, -a]}
+    - {name: Tamkerun, tongue: tellumi, kind: byname, built: [tamker, -un]}
     - {name: Vemuna Tamkerun, tongue: gloss, built: [Vemuna, Tamkerun]}
     - {name: High Artisan Vemuna Tamkerun, tongue: gloss, built: [Vemuna, Tamkerun]}
     - {name: High Artisan Vemuna, tongue: gloss, built: [Vemuna]}
@@ -6686,7 +6688,7 @@ data:
     - {name: Kin of the House, tongue: translation}
     - {name: Prince, tongue: translation}
     - {name: Steward, tongue: translation}
-    - {name: Vurinkarvem, tongue: tellumi, built: [vurin, karvem]}
+    - {name: Vurinkarvem, tongue: tellumi, kind: place, built: [vurin, karvem]}
     - {name: Vurinkarvem Cliff, tongue: gloss, built: [vurinkarvem]}
     - name: Turem
       tongue: tellumi
@@ -6700,25 +6702,57 @@ data:
     - {name: Birvatyashgem, tongue: tellumi, built: [birvat, yashgem], gloss: "the date garden"}
     - {name: Tehiresh, tongue: tellumi, built: [te, hiresh], gloss: "the high stream"}
     - {name: Deratyelun, tongue: tellumi, built: [derat, yelun], gloss: "the dry canal"}
-    - {name: Gilsumtenhur, tongue: tellumi, built: [gilsum, tenhur], gloss: "the snow peak"}
+    - name: Gilsumtenhur
+      tongue: tellumi
+      kind: place
+      built: [gilsum, tenhur]
+      gloss: "the snow peak"
     - {name: The Snow Peak, tongue: gloss, built: [gilsumtenhur]}
-    - {name: Viluntenhur, tongue: tellumi, built: [vilun, tenhur], gloss: "the white peak"}
+    - name: Viluntenhur
+      tongue: tellumi
+      kind: place
+      built: [vilun, tenhur]
+      gloss: "the white peak"
     - {name: The White Peak, tongue: gloss, built: [viluntenhur]}
-    - {name: Kulsamtenhur, tongue: tellumi, built: [kulsam, tenhur], gloss: "the black peak"}
+    - name: Kulsamtenhur
+      tongue: tellumi
+      kind: place
+      built: [kulsam, tenhur]
+      gloss: "the black peak"
     - {name: The Black Peak, tongue: gloss, built: [kulsamtenhur]}
-    - {name: Talhishtenhur, tongue: tellumi, built: [talhish, tenhur], gloss: "the sun peak"}
+    - name: Talhishtenhur
+      tongue: tellumi
+      kind: place
+      built: [talhish, tenhur]
+      gloss: "the sun peak"
     - {name: The Sun Peak, tongue: gloss, built: [talhishtenhur]}
-    - {name: Darhertenhur, tongue: tellumi, built: [darher, tenhur], gloss: "the red peak"}
+    - name: Darhertenhur
+      tongue: tellumi
+      kind: place
+      built: [darher, tenhur]
+      gloss: "the red peak"
     - {name: The Red Peak, tongue: gloss, built: [darhertenhur]}
-    - {name: Vursettenhur, tongue: tellumi, built: [vurse, tenhur], gloss: "the wind peak"}
+    - name: Vursettenhur
+      tongue: tellumi
+      kind: place
+      built: [vurse, tenhur]
+      gloss: "the wind peak"
     - {name: The Wind Peak, tongue: gloss, built: [vursettenhur]}
-    - {name: Yermimtenhur, tongue: tellumi, built: [yermim, tenhur], gloss: "the green peak"}
+    - name: Yermimtenhur
+      tongue: tellumi
+      kind: place
+      built: [yermim, tenhur]
+      gloss: "the green peak"
     - {name: The Green Peak, tongue: gloss, built: [yermimtenhur]}
     - {name: The Tenhurmi, tongue: gloss, built: [tenhurmi]}
     - {name: Tenhurmi, tongue: tellumi, built: [tenhur, -mi], gloss: "the peak people"}
     - {name: The Peak People, tongue: gloss, built: [tenhurmi]}
-    - {name: Silumash, tongue: tellumi, built: [silum, -ash], gloss: "the cold town"}
-    - {name: Temmavesh, tongue: tellumi, built: [te, mavesh], gloss: "the high pasture"}
+    - {name: Silumash, tongue: tellumi, kind: place, built: [silum, -ash], gloss: "the cold town"}
+    - name: Temmavesh
+      tongue: tellumi
+      kind: place
+      built: [te, mavesh]
+      gloss: "the high pasture"
     - {name: The History of the Khazrin, tongue: gloss, built: [Khazrin]}
   older:
     - {form: Ashkarad}

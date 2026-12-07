@@ -6055,61 +6055,61 @@ data:
     - {form: -vík, position: closing, kind: place, sense: an inlet, joining: -víkar}
   tongues: [{tag: nordmal, meaning: "a Nordmal name", language: skill-nordmalng}]
   register:
-    - {name: mirvinda, tongue: nordmal}
-    - {name: gnirthmil, tongue: nordmal}
-    - {name: glirvthann, tongue: nordmal}
-    - {name: hvalgorv veturdomur, tongue: nordmal}
+    - {name: mirvinda, tongue: nordmal, kind: given}
+    - {name: gnirthmil, tongue: nordmal, kind: given}
+    - {name: glirvthann, tongue: nordmal, kind: given}
+    - {name: hvalgorv veturdomur, tongue: nordmal, kind: given}
     - {name: tingverdir, tongue: nordmal}
     - {name: tvarninda nalthendik, tongue: nordmal}
-    - {name: ralthvir, tongue: nordmal}
-    - {name: knulthrinna, tongue: nordmal}
-    - {name: hvarnmil skalfendik, tongue: nordmal}
-    - {name: skraldmil, tongue: nordmal}
-    - {name: dvalgidrok, tongue: nordmal}
-    - {name: althendik, tongue: nordmal}
-    - {name: dvarnumak, tongue: nordmal}
+    - {name: ralthvir, tongue: nordmal, kind: given}
+    - {name: knulthrinna, tongue: nordmal, kind: given}
+    - {name: hvarnmil skalfendik, tongue: nordmal, kind: given}
+    - {name: skraldmil, tongue: nordmal, kind: given}
+    - {name: dvalgidrok, tongue: nordmal, kind: byname}
+    - {name: althendik, tongue: nordmal, kind: byname}
+    - {name: dvarnumak, tongue: nordmal, kind: byname}
     - {name: skipvin, tongue: nordmal}
-    - {name: hvarnvir hvarnumak, tongue: nordmal}
-    - {name: hvilgthira askeldur, tongue: nordmal}
-    - {name: glarvselda, tongue: nordmal}
-    - {name: skrildvir tvalgumak, tongue: nordmal}
-    - {name: thraskinda, tongue: nordmal}
-    - {name: flarninda, tongue: nordmal}
-    - {name: snalthorv, tongue: nordmal}
-    - {name: snilthorv solvargur, tongue: nordmal}
-    - {name: hlurthorv knalthumak, tongue: nordmal}
-    - {name: dvalgorv, tongue: nordmal}
-    - {name: knirvorv, tongue: nordmal}
-    - {name: marvthira anthidrok, tongue: nordmal}
-    - {name: driskorv, tongue: nordmal}
+    - {name: hvarnvir hvarnumak, tongue: nordmal, kind: given}
+    - {name: hvilgthira askeldur, tongue: nordmal, kind: given}
+    - {name: glarvselda, tongue: nordmal, kind: given}
+    - {name: skrildvir tvalgumak, tongue: nordmal, kind: given}
+    - {name: thraskinda, tongue: nordmal, kind: given}
+    - {name: flarninda, tongue: nordmal, kind: given}
+    - {name: snalthorv, tongue: nordmal, kind: given}
+    - {name: snilthorv solvargur, tongue: nordmal, kind: given}
+    - {name: hlurthorv knalthumak, tongue: nordmal, kind: given}
+    - {name: dvalgorv, tongue: nordmal, kind: given}
+    - {name: knirvorv, tongue: nordmal, kind: given}
+    - {name: marvthira anthidrok, tongue: nordmal, kind: given}
+    - {name: driskorv, tongue: nordmal, kind: given}
     - {name: skruldorv, tongue: nordmal}
-    - {name: knalthvir, tongue: nordmal}
-    - {name: hnarvinda, tongue: nordmal}
-    - {name: hvurnthira, tongue: nordmal}
-    - {name: dvurnorv stormrót, tongue: nordmal}
-    - {name: rulthorv kraldumak, tongue: nordmal}
-    - {name: hrindumak, tongue: nordmal}
+    - {name: knalthvir, tongue: nordmal, kind: given}
+    - {name: hnarvinda, tongue: nordmal, kind: given}
+    - {name: hvurnthira, tongue: nordmal, kind: given}
+    - {name: dvurnorv stormrót, tongue: nordmal, kind: given}
+    - {name: rulthorv kraldumak, tongue: nordmal, kind: given}
+    - {name: hrindumak, tongue: nordmal, kind: byname}
     - {name: hlarthumak, tongue: nordmal}
-    - {name: jarnvald, tongue: nordmal}
-    - {name: ralthann rultharuk, tongue: nordmal}
-    - {name: marvinda naltharuk, tongue: nordmal}
-    - {name: ralthira naltharuk, tongue: nordmal}
-    - {name: ilthann braldaruk, tongue: nordmal}
-    - {name: nulthann mirvaruk, tongue: nordmal}
-    - {name: thalmil braldaruk, tongue: nordmal}
-    - {name: ilthira rultharuk, tongue: nordmal}
-    - {name: thalmdal, tongue: nordmal}
-    - {name: hlusmil svartrunar, tongue: nordmal}
+    - {name: jarnvald, tongue: nordmal, kind: given}
+    - {name: ralthann rultharuk, tongue: nordmal, kind: given}
+    - {name: marvinda naltharuk, tongue: nordmal, kind: given}
+    - {name: ralthira naltharuk, tongue: nordmal, kind: given}
+    - {name: ilthann braldaruk, tongue: nordmal, kind: given}
+    - {name: nulthann mirvaruk, tongue: nordmal, kind: given}
+    - {name: thalmil braldaruk, tongue: nordmal, kind: given}
+    - {name: ilthira rultharuk, tongue: nordmal, kind: given}
+    - {name: thalmdal, tongue: nordmal, kind: place}
+    - {name: hlusmil svartrunar, tongue: nordmal, kind: given}
     - {name: bjart, tongue: nordmal}
-    - {name: bralvik, tongue: nordmal}
-    - {name: hrandmil, tongue: nordmal}
-    - {name: dvarnrinna, tongue: nordmal}
+    - {name: bralvik, tongue: nordmal, kind: place}
+    - {name: hrandmil, tongue: nordmal, kind: given}
+    - {name: dvarnrinna, tongue: nordmal, kind: given}
     - {name: hamarberi, tongue: nordmal}
     - {name: aldvar, tongue: nordmal}
     - {name: thursaett, tongue: nordmal}
-    - {name: thursguard, tongue: nordmal}
+    - {name: thursguard, tongue: nordmal, kind: place}
     - {name: hrimthur, tongue: nordmal}
-    - {name: mannguard, tongue: nordmal}
+    - {name: mannguard, tongue: nordmal, kind: place}
     - {name: odvar, tongue: nordmal}
     - {name: thrunvald, tongue: nordmal}
     - {name: eidgar, tongue: nordmal}
@@ -6120,68 +6120,68 @@ data:
     - {name: nahild, tongue: nordmal}
     - {name: svartbrandur, tongue: nordmal}
     - {name: heimsask, tongue: nordmal}
-    - {name: asguard, tongue: nordmal}
-    - {name: valsal, tongue: nordmal}
-    - {name: solvangur, tongue: nordmal}
+    - {name: asguard, tongue: nordmal, kind: place}
+    - {name: valsal, tongue: nordmal, kind: place}
+    - {name: solvangur, tongue: nordmal, kind: place}
     - {name: eldheim, tongue: nordmal}
-    - {name: nulthei, tongue: nordmal}
-    - {name: sólrunsholl, tongue: nordmal}
+    - {name: nulthei, tongue: nordmal, kind: place}
+    - {name: sólrunsholl, tongue: nordmal, kind: place}
     - {name: valdrengir, tongue: nordmal}
     - {name: vetrulfur, tongue: nordmal}
-    - {name: vigvoll, tongue: nordmal}
+    - {name: vigvoll, tongue: nordmal, kind: place}
     - {name: heimsormur, tongue: nordmal}
     - {name: thrúnhamarr, tongue: nordmal}
     - {name: aldarlok, tongue: nordmal}
     - {name: hrafanvar, tongue: nordmal}
-    - {name: knirvinda, tongue: nordmal}
-    - {name: knarvthira, tongue: nordmal}
+    - {name: knirvinda, tongue: nordmal, kind: given}
+    - {name: knarvthira, tongue: nordmal, kind: given}
     - {name: somarmál, tongue: nordmal}
-    - {name: skalforv, tongue: nordmal}
+    - {name: skalforv, tongue: nordmal, kind: given}
     - {name: veturnetur, tongue: nordmal}
-    - {name: hnarvdal, tongue: nordmal}
+    - {name: hnarvdal, tongue: nordmal, kind: place}
     - {name: gronvin, tongue: nordmal}
-    - {name: knarvík, tongue: nordmal}
-    - {name: aldurhildur, tongue: nordmal}
-    - {name: dvarnvík, tongue: nordmal}
+    - {name: knarvík, tongue: nordmal, kind: place}
+    - {name: aldurhildur, tongue: nordmal, kind: given}
+    - {name: dvarnvík, tongue: nordmal, kind: place}
     - {name: minnir, tongue: nordmal}
-    - {name: odholm, tongue: nordmal}
+    - {name: odholm, tongue: nordmal, kind: place}
     - {name: kallma, tongue: nordmal}
-    - {name: skrilmil, tongue: nordmal}
-    - {name: thrumufjall, tongue: nordmal}
-    - {name: hnirmil, tongue: nordmal}
-    - {name: thraldfjord, tongue: nordmal}
-    - {name: raltholm, tongue: nordmal}
-    - {name: malagna, tongue: nordmal}
-    - {name: gnarthborg, tongue: nordmal}
+    - {name: skrilmil, tongue: nordmal, kind: given}
+    - {name: thrumufjall, tongue: nordmal, kind: place}
+    - {name: hnirmil, tongue: nordmal, kind: given}
+    - {name: thraldfjord, tongue: nordmal, kind: place}
+    - {name: raltholm, tongue: nordmal, kind: place}
+    - {name: malagna, tongue: nordmal, kind: place}
+    - {name: gnarthborg, tongue: nordmal, kind: place}
     - {name: skjalfgeir, tongue: nordmal}
     - {name: hugvin, tongue: nordmal}
     - {name: munvin, tongue: nordmal}
-    - {name: gnurthorv, tongue: nordmal}
-    - {name: gnurthendik, tongue: nordmal}
-    - {name: gnarthann, tongue: nordmal}
-    - {name: dvirnendik, tongue: nordmal}
-    - {name: dvirnorv, tongue: nordmal}
-    - {name: dvirnselda, tongue: nordmal}
-    - {name: dvurnthann, tongue: nordmal}
-    - {name: tvalgard, tongue: nordmal}
+    - {name: gnurthorv, tongue: nordmal, kind: given}
+    - {name: gnurthendik, tongue: nordmal, kind: byname}
+    - {name: gnarthann, tongue: nordmal, kind: given}
+    - {name: dvirnendik, tongue: nordmal, kind: byname}
+    - {name: dvirnorv, tongue: nordmal, kind: given}
+    - {name: dvirnselda, tongue: nordmal, kind: given}
+    - {name: dvurnthann, tongue: nordmal, kind: given}
+    - {name: tvalgard, tongue: nordmal, kind: place}
     - {name: gnúmborinn, tongue: nordmal}
-    - {name: targud, tongue: nordmal}
-    - {name: draskborg, tongue: nordmal}
-    - {name: nalthvir, tongue: nordmal}
+    - {name: targud, tongue: nordmal, kind: place}
+    - {name: draskborg, tongue: nordmal, kind: place}
+    - {name: nalthvir, tongue: nordmal, kind: given}
     - {name: grukar, tongue: nordmal}
     - {name: jelreid, tongue: nordmal}
     - {name: skaldahringur, tongue: nordmal}
     - {name: skaldating, tongue: nordmal}
     - {name: eidefnir, tongue: nordmal}
-    - {name: krildorv, tongue: nordmal}
-    - {name: kraldaruk, tongue: nordmal}
-    - {name: hliskvir, tongue: nordmal}
+    - {name: krildorv, tongue: nordmal, kind: given}
+    - {name: kraldaruk, tongue: nordmal, kind: given}
+    - {name: hliskvir, tongue: nordmal, kind: given}
     - {name: hirvskáld, tongue: nordmal}
-    - {name: domsei, tongue: nordmal}
-    - {name: gnaldurfjord, tongue: nordmal}
-    - {name: norgaad, tongue: nordmal}
+    - {name: domsei, tongue: nordmal, kind: place}
+    - {name: gnaldurfjord, tongue: nordmal, kind: place}
+    - {name: norgaad, tongue: nordmal, kind: place}
     - {name: logstevna, tongue: nordmal}
-    - {name: midhalión, tongue: nordmal}
+    - {name: midhalión, tongue: nordmal, kind: place}
     - {name: velva, tongue: nordmal}
     - {name: gudi, tongue: nordmal}
     - {name: gudja, tongue: nordmal}
@@ -6191,70 +6191,70 @@ data:
     - {name: niding, tongue: nordmal}
     - {name: jarl, tongue: nordmal}
     - {name: hersvald, tongue: nordmal}
-    - {name: ódvarsholl, tongue: nordmal}
-    - {name: hafthann, tongue: nordmal}
-    - {name: skeldvir hafthannsen, tongue: nordmal}
-    - {name: nordheim, tongue: nordmal}
-    - {name: vithgard, tongue: nordmal}
+    - {name: ódvarsholl, tongue: nordmal, kind: place}
+    - {name: hafthann, tongue: nordmal, kind: given}
+    - {name: skeldvir hafthannsen, tongue: nordmal, kind: given}
+    - {name: nordheim, tongue: nordmal, kind: place}
+    - {name: vithgard, tongue: nordmal, kind: place}
     - {name: nordheimn, tongue: nordmal}
     - {name: grimvar, tongue: nordmal}
-    - {name: drasknes, tongue: nordmal}
-    - {name: vuldstead, tongue: nordmal}
-    - {name: ulthorv hrindaruk, tongue: nordmal}
-    - {name: althmil hrindaruk, tongue: nordmal}
-    - {name: vrithorv marvidrok, tongue: nordmal}
-    - {name: draskmil glarvendik, tongue: nordmal}
-    - {name: anthorv rultharuk, tongue: nordmal}
-    - {name: knilthinda brildendik, tongue: nordmal}
-    - {name: skraldrinna nulthumak, tongue: nordmal}
-    - {name: thraskvir svalthendik, tongue: nordmal}
-    - {name: thalmthira vruldaruk, tongue: nordmal}
-    - {name: gnarthorv dvalgidrok, tongue: nordmal}
-    - {name: ralthann snarvidrok, tongue: nordmal}
-    - {name: hlomfell, tongue: nordmal}
-    - {name: dvonvík, tongue: nordmal}
-    - {name: vrellnes, tongue: nordmal}
-    - {name: hvelmnes, tongue: nordmal}
-    - {name: glervhavan, tongue: nordmal}
+    - {name: drasknes, tongue: nordmal, kind: place}
+    - {name: vuldstead, tongue: nordmal, kind: place}
+    - {name: ulthorv hrindaruk, tongue: nordmal, kind: given}
+    - {name: althmil hrindaruk, tongue: nordmal, kind: given}
+    - {name: vrithorv marvidrok, tongue: nordmal, kind: given}
+    - {name: draskmil glarvendik, tongue: nordmal, kind: given}
+    - {name: anthorv rultharuk, tongue: nordmal, kind: given}
+    - {name: knilthinda brildendik, tongue: nordmal, kind: given}
+    - {name: skraldrinna nulthumak, tongue: nordmal, kind: given}
+    - {name: thraskvir svalthendik, tongue: nordmal, kind: given}
+    - {name: thalmthira vruldaruk, tongue: nordmal, kind: given}
+    - {name: gnarthorv dvalgidrok, tongue: nordmal, kind: given}
+    - {name: ralthann snarvidrok, tongue: nordmal, kind: given}
+    - {name: hlomfell, tongue: nordmal, kind: place}
+    - {name: dvonvík, tongue: nordmal, kind: place}
+    - {name: vrellnes, tongue: nordmal, kind: place}
+    - {name: hvelmnes, tongue: nordmal, kind: place}
+    - {name: glervhavan, tongue: nordmal, kind: place}
     - {name: hlomvík, tongue: nordmal, built: [hlom-], gloss: the gray inlet}
     - {name: skromvík, tongue: nordmal, built: [skrom-], gloss: the crag inlet}
     - {name: snivlavík, tongue: nordmal, built: [snivla], gloss: the stream inlet}
-    - {name: flomvík, tongue: nordmal, built: [flom-], gloss: the blubber inlet}
-    - {name: thresknes, tongue: nordmal, built: [thresk-], gloss: the keel headland}
+    - {name: flomvík, tongue: nordmal, kind: place, built: [flom-], gloss: the blubber inlet}
+    - {name: thresknes, tongue: nordmal, kind: place, built: [thresk-], gloss: the keel headland}
     - {name: snirnes, tongue: nordmal, built: [snir-], gloss: the wind headland}
     - {name: vatanvík, tongue: nordmal, built: [vatan-], gloss: the water inlet}
     - {name: fosknes, tongue: nordmal, built: [fosk-], gloss: the ash headland}
     - {name: hrafanvík, tongue: nordmal, built: [hrafan-], gloss: the raven inlet}
     - {name: hrumvík, tongue: nordmal, built: [hrum-], gloss: the barrow inlet}
-    - {name: skipvík, tongue: nordmal, built: [skip-], gloss: the ship inlet}
+    - {name: skipvík, tongue: nordmal, kind: place, built: [skip-], gloss: the ship inlet}
     - {name: solvanes, tongue: nordmal, built: [solva], gloss: the sun headland}
-    - {name: hrimstead, tongue: nordmal, built: [hrim-], gloss: the rime farmstead}
+    - {name: hrimstead, tongue: nordmal, kind: place, built: [hrim-], gloss: the rime farmstead}
     - {name: hrendstead, tongue: nordmal, built: [hrend-], gloss: the boundary farmstead}
     - {name: steinstead, tongue: nordmal, built: [stein-], gloss: the stone farmstead}
     - {name: mosstead, tongue: nordmal, built: [mos], gloss: the moss farmstead}
-    - {name: frildstead, tongue: nordmal, built: [frild-], gloss: the free farmstead}
-    - {name: tvarnidrok, tongue: nordmal}
-    - {name: thraskumak, tongue: nordmal}
-    - {name: druskaruk, tongue: nordmal}
-    - {name: knilthorv tvarnidrok, tongue: nordmal}
-    - {name: hrundselda thraskumak, tongue: nordmal}
-    - {name: snurvinda druskaruk, tongue: nordmal}
-    - {name: glurvmil, tongue: nordmal}
-    - {name: glurvmil hvurnaruk, tongue: nordmal}
-    - {name: hvarnumak, tongue: nordmal}
-    - {name: skruldthann hvarnumak, tongue: nordmal}
-    - {name: thilminda ralthumak, tongue: nordmal}
-    - {name: knurvorv hnirvendik, tongue: nordmal}
-    - {name: vraldselda kruldidrok, tongue: nordmal}
-    - {name: flarnthann ulthidrok, tongue: nordmal}
-    - {name: hvulgorv murvendik, tongue: nordmal}
-    - {name: tvilgorv rultharuk, tongue: nordmal}
-    - {name: krildthira tvulgaruk, tongue: nordmal}
-    - {name: mirvir nulthumak, tongue: nordmal}
-    - {name: hvurnrinna vrathumak, tongue: nordmal}
-    - {name: thruldmil skulfendik, tongue: nordmal}
-    - {name: brildmil dvurnumak, tongue: nordmal}
-    - {name: gnaldrinna driskumak, tongue: nordmal}
+    - {name: frildstead, tongue: nordmal, kind: place, built: [frild-], gloss: the free farmstead}
+    - {name: tvarnidrok, tongue: nordmal, kind: byname}
+    - {name: thraskumak, tongue: nordmal, kind: byname}
+    - {name: druskaruk, tongue: nordmal, kind: byname}
+    - {name: knilthorv tvarnidrok, tongue: nordmal, kind: given}
+    - {name: hrundselda thraskumak, tongue: nordmal, kind: given}
+    - {name: snurvinda druskaruk, tongue: nordmal, kind: given}
+    - {name: glurvmil, tongue: nordmal, kind: given}
+    - {name: glurvmil hvurnaruk, tongue: nordmal, kind: given}
+    - {name: hvarnumak, tongue: nordmal, kind: byname}
+    - {name: skruldthann hvarnumak, tongue: nordmal, kind: given}
+    - {name: thilminda ralthumak, tongue: nordmal, kind: given}
+    - {name: knurvorv hnirvendik, tongue: nordmal, kind: given}
+    - {name: vraldselda kruldidrok, tongue: nordmal, kind: given}
+    - {name: flarnthann ulthidrok, tongue: nordmal, kind: given}
+    - {name: hvulgorv murvendik, tongue: nordmal, kind: given}
+    - {name: tvilgorv rultharuk, tongue: nordmal, kind: given}
+    - {name: krildthira tvulgaruk, tongue: nordmal, kind: given}
+    - {name: mirvir nulthumak, tongue: nordmal, kind: given}
+    - {name: hvurnrinna vrathumak, tongue: nordmal, kind: given}
+    - {name: thruldmil skulfendik, tongue: nordmal, kind: given}
+    - {name: brildmil dvurnumak, tongue: nordmal, kind: given}
+    - {name: gnaldrinna driskumak, tongue: nordmal, kind: given}
     - {name: varmathurs, tongue: nordmal, built: [varma, thurs-], gloss: the wall-giant}
     - {name: hafthresk, tongue: nordmal, built: [haf-, thresk], gloss: the open-sea keel}
     - {name: strandarv, tongue: nordmal, built: [strandva, arvi], gloss: the shore-oar}

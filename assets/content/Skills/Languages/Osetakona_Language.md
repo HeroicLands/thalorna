@@ -6438,7 +6438,7 @@ data:
     - {name: osetakona, tongue: osetakona, built: [oseta, -kona]}
     - {name: osetaten, tongue: osetakona, built: [oseta, -ten]}
     - {name: Grove, tongue: translation}
-    - {name: ostakaten, tongue: osetakona, built: [ostaka, -ten]}
+    - {name: ostakaten, tongue: osetakona, kind: place, built: [ostaka, -ten]}
     - {name: kahsiotakona, tongue: osetakona, built: [kahsiota, -kona]}
     - {name: Falls People, tongue: translation}
     - {name: tsikenhakona, tongue: osetakona, built: [tsikenha, -kona]}
@@ -6465,7 +6465,7 @@ data:
     - {name: Great River, tongue: translation}
     - {name: kahsiota kahten, tongue: osetakona, built: [kahsiota, kahten]}
     - {name: Great Falls, tongue: translation}
-    - {name: tsiorhenten, tongue: osetakona, built: [tsiorhen, -ten]}
+    - {name: tsiorhenten, tongue: osetakona, kind: place, built: [tsiorhen, -ten]}
     - {name: Dawn Place, tongue: translation}
     - {name: kiontsa ohnerakwa, tongue: osetakona, built: [kiontsa, ohnerakwa]}
     - {name: Sap Feast, tongue: translation}
@@ -6476,20 +6476,20 @@ data:
     - {name: Bitter Winters, tongue: translation}
     - {name: Grafting, tongue: translation}
     - {name: Breaking, tongue: translation}
-    - {name: kiontsarosta, tongue: osetakona, built: [kiontsa, rosta]}
-    - {name: kahnionsiwen, tongue: osetakona, built: [kahnion, siwen]}
-    - {name: tsiorhensiwen, tongue: osetakona, built: [tsiorhen, siwen]}
-    - {name: kwentsatsiotie, tongue: osetakona, built: [kwentsa, tsiotie]}
+    - {name: kiontsarosta, tongue: osetakona, kind: given, built: [kiontsa, rosta]}
+    - {name: kahnionsiwen, tongue: osetakona, kind: given, built: [kahnion, siwen]}
+    - {name: tsiorhensiwen, tongue: osetakona, kind: given, built: [tsiorhen, siwen]}
+    - {name: kwentsatsiotie, tongue: osetakona, kind: given, built: [kwentsa, tsiotie]}
     - {name: ehtsiratiaro, tongue: osetakona, built: [ehtsira, tiaro]}
     - {name: ohnakenrahion, tongue: osetakona, built: [ohnaken, rahion]}
     - {name: ohsientasterio, tongue: osetakona, built: [ohsienta, sterio]}
     - {name: kiontsatienha, tongue: osetakona, built: [kiontsa, tienha]}
-    - {name: siwenkatiro, tongue: osetakona, built: [siwen, katiro]}
-    - {name: skahniotiaro, tongue: osetakona, built: [skahnio, tiaro]}
+    - {name: siwenkatiro, tongue: osetakona, kind: given, built: [siwen, katiro]}
+    - {name: skahniotiaro, tongue: osetakona, kind: given, built: [skahnio, tiaro]}
     - {name: katsiowasterio, tongue: osetakona, built: [katsiowa, sterio]}
     - {name: tsikahserahion, tongue: osetakona, built: [tsikahse, rahion]}
     - {name: ohwariatahkon, tongue: osetakona, built: [ohwaria, tahkon]}
-    - {name: atoniatienha, tongue: osetakona, built: [atonia, tienha]}
+    - {name: atoniatienha, tongue: osetakona, kind: given, built: [atonia, tienha]}
     - {name: otsenrakahtiron, tongue: osetakona, built: [otsenra, kahtiron]}
     - {name: tsitaratiaro, tongue: osetakona, built: [tsitara, tiaro]}
     - {name: tiahwenkona, tongue: osetakona, built: [tiahwen, -kona]}
@@ -6498,18 +6498,18 @@ data:
     - {name: otsitsenkona, tongue: osetakona, built: [otsitsen, -kona]}
     - {name: tsianihakona, tongue: osetakona, built: [tsianiha, -kona]}
     - {name: taroskwakona, tongue: osetakona, built: [taroskwa, -kona]}
-    - {name: kwentsatiatoren, tongue: osetakona, built: [kwentsa, tiatoren]}
-    - {name: tsihkwakariote, tongue: osetakona, built: [tsihkwa, kariote]}
-    - {name: kenrisatsiotie, tongue: osetakona, built: [kenrisa, tsiotie]}
-    - {name: otsitsentiotenha, tongue: osetakona, built: [otsitsen, tiotenha]}
-    - {name: kaniestrakerens, tongue: osetakona, built: [kaniestra, kerens]}
-    - {name: osetarahion, tongue: osetakona, built: [oseta, rahion]}
-    - {name: tsikenhakahtiron, tongue: osetakona, built: [tsikenha, kahtiron]}
-    - {name: okwiahasterio, tongue: osetakona, built: [okwiaha, sterio]}
-    - {name: taroskwakerens, tongue: osetakona, built: [taroskwa, kerens]}
-    - {name: tiahwentahkon, tongue: osetakona, built: [tiahwen, tahkon]}
+    - {name: kwentsatiatoren, tongue: osetakona, kind: given, built: [kwentsa, tiatoren]}
+    - {name: tsihkwakariote, tongue: osetakona, kind: given, built: [tsihkwa, kariote]}
+    - {name: kenrisatsiotie, tongue: osetakona, kind: given, built: [kenrisa, tsiotie]}
+    - {name: otsitsentiotenha, tongue: osetakona, kind: given, built: [otsitsen, tiotenha]}
+    - {name: kaniestrakerens, tongue: osetakona, kind: given, built: [kaniestra, kerens]}
+    - {name: osetarahion, tongue: osetakona, kind: given, built: [oseta, rahion]}
+    - {name: tsikenhakahtiron, tongue: osetakona, kind: given, built: [tsikenha, kahtiron]}
+    - {name: okwiahasterio, tongue: osetakona, kind: given, built: [okwiaha, sterio]}
+    - {name: taroskwakerens, tongue: osetakona, kind: given, built: [taroskwa, kerens]}
+    - {name: tiahwentahkon, tongue: osetakona, kind: given, built: [tiahwen, tahkon]}
     - {name: kahsiotakariote, tongue: osetakona, built: [kahsiota, kariote]}
-    - {name: ohnakensakwenta, tongue: osetakona, built: [ohnaken, sakwenta]}
+    - {name: ohnakensakwenta, tongue: osetakona, kind: given, built: [ohnaken, sakwenta]}
     - {name: kahsiotaten, tongue: osetakona, built: [kahsiota, -ten]}
     - {name: Falls Country, tongue: translation}
     - {name: kahnionten, tongue: osetakona, built: [kahnion, -ten]}
@@ -6530,7 +6530,7 @@ data:
     - {name: New Clearing, tongue: translation}
     - {name: kaniestraten, tongue: osetakona, built: [kaniestra, -ten]}
     - {name: Birches, tongue: translation}
-    - {name: kenrisaten, tongue: osetakona, built: [kenrisa, -ten]}
+    - {name: kenrisaten, tongue: osetakona, kind: place, built: [kenrisa, -ten]}
     - {name: Snow Place, tongue: translation}
     # The strange works: the lodge at Ha'nal Shi'lan
     - name: tsiotarie kahnisa

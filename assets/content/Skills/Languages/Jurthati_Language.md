@@ -7200,7 +7200,7 @@ data:
     - {tag: translation, meaning: a name given in the language of these pages}
   register:
     - {name: Blue Hall, tongue: translation}
-    - {name: Buiwu, tongue: jurthati, built: [bui, wu]}
+    - {name: Buiwu, tongue: jurthati, kind: place, built: [bui, wu]}
     - {name: Caste-Registrar, tongue: translation}
     - {name: Celestial Minister, tongue: translation}
     - {name: Censor of Purity, tongue: translation}
@@ -7211,10 +7211,10 @@ data:
     - {name: Dragon's Mountain, tongue: translation}
     - {name: Emperor, tongue: translation}
     - {name: Fire Peak, tongue: translation}
-    - {name: Fuzo, tongue: jurthati, built: [fu, zo]}
-    - {name: Hawu, tongue: jurthati, built: [ha, wu]}
+    - {name: Fuzo, tongue: jurthati, kind: given, built: [fu, zo]}
+    - {name: Hawu, tongue: jurthati, kind: place, built: [ha, wu]}
     - {name: Heir, tongue: translation}
-    - {name: Hojai, tongue: jurthati, built: [ho, -jai]}
+    - {name: Hojai, tongue: jurthati, kind: place, built: [ho, -jai]}
     - {name: Hojujai Domain, tongue: translation}
     - {name: House Hojujai, tongue: translation}
     - {name: House Muwojai, tongue: translation}
@@ -7240,7 +7240,7 @@ data:
     - {name: Keeper of the Salt Records, tongue: translation}
     - {name: Keeper of the Stables, tongue: translation}
     - {name: Kingdom of Mountains and Seas, tongue: translation}
-    - {name: Kowu, tongue: jurthati, built: [ko, wu]}
+    - {name: Kowu, tongue: jurthati, kind: place, built: [ko, wu]}
     - {name: Lengwou, tongue: kept, built: [leng, wou]}
     - {name: Lord's Peak, tongue: translation}
     - {name: Moon Hall, tongue: translation}
@@ -7255,10 +7255,10 @@ data:
     - {name: Red Peak, tongue: translation}
     - {name: Retainer, tongue: translation}
     - {name: Rija, tongue: jurthati, built: [ri, ja]}
-    - {name: Rinjai, tongue: jurthati, built: [rin, -jai]}
+    - {name: Rinjai, tongue: jurthati, kind: place, built: [rin, -jai]}
     - {name: Rinjai Domain, tongue: translation}
-    - {name: Rinwu, tongue: jurthati, built: [rin, wu]}
-    - {name: Rojai, tongue: jurthati, built: [rou, -jai]}
+    - {name: Rinwu, tongue: jurthati, kind: place, built: [rin, wu]}
+    - {name: Rojai, tongue: jurthati, kind: place, built: [rou, -jai]}
     - {name: Shuiwojai Domain, tongue: translation}
     - {name: Shwizhwo, tongue: kept, built: [shwi, zhwo]}
     - {name: Shwonong, tongue: kept, built: [shwo, nong]}
@@ -7272,26 +7272,26 @@ data:
     - {name: The Secession of Jenchai, tongue: translation}
     - {name: Thunder Peak, tongue: translation}
     - {name: Tsaihwo, tongue: kept, built: [tsai, hwo]}
-    - {name: Tsuijai, tongue: jurthati, built: [tsui, -jai]}
+    - {name: Tsuijai, tongue: jurthati, kind: place, built: [tsui, -jai]}
     - {name: Tsuijai Domain, tongue: translation}
-    - {name: Tsuiwu, tongue: jurthati, built: [tsui, wu]}
-    - {name: Wejai, tongue: jurthati, built: [we, -jai]}
+    - {name: Tsuiwu, tongue: jurthati, kind: place, built: [tsui, wu]}
+    - {name: Wejai, tongue: jurthati, kind: place, built: [we, -jai]}
     - {name: Wejai Domain, tongue: translation}
     - {name: White Hall, tongue: translation}
     - {name: Wind Peak, tongue: translation}
     - {name: Wohou, tongue: kept, built: [wo, hou]}
     - {name: Wojai Domain, tongue: translation}
-    - {name: Yanwu, tongue: jurthati, built: [yan, wu]}
-    - {name: Yujai, tongue: jurthati, built: [yu, -jai]}
-    - {name: Yuwu, tongue: jurthati, built: [yu, wu]}
-    - {name: Zenjai, tongue: jurthati, built: [zen, -jai]}
+    - {name: Yanwu, tongue: jurthati, kind: place, built: [yan, wu]}
+    - {name: Yujai, tongue: jurthati, kind: place, built: [yu, -jai]}
+    - {name: Yuwu, tongue: jurthati, kind: place, built: [yu, wu]}
+    - {name: Zenjai, tongue: jurthati, kind: place, built: [zen, -jai]}
     - {name: Zenjai Domain, tongue: translation}
     - {name: Zhazho, tongue: kept, built: [zha, zho]}
-    - {name: Zijai, tongue: jurthati, built: [zi, -jai]}
-    - {name: Zojai, tongue: jurthati, built: [zo, -jai]}
-    - {name: Zuwu, tongue: jurthati, built: [zu, wu]}
-    - {name: Hojujai, tongue: jurthati}
-    - {name: Muwojai, tongue: jurthati}
+    - {name: Zijai, tongue: jurthati, kind: place, built: [zi, -jai]}
+    - {name: Zojai, tongue: jurthati, kind: place, built: [zo, -jai]}
+    - {name: Zuwu, tongue: jurthati, kind: place, built: [zu, wu]}
+    - {name: Hojujai, tongue: jurthati, kind: given}
+    - {name: Muwojai, tongue: jurthati, kind: byname}
     - {name: Shuiwojai, tongue: jurthati}
     - {name: Wojai, tongue: jurthati}
 sohl:

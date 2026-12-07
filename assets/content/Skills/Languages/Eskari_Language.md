@@ -83,11 +83,11 @@ data:
   register:
     - {name: Eskari, tongue: translation}
     - {name: Eskari Language, tongue: translation}
-    - {name: gaztorai, tongue: eskari, gloss: the high meadow}
+    - {name: gaztorai, tongue: eskari, kind: place, gloss: the high meadow}
     - {name: The Council Meadow, tongue: translation}
-    - {name: ibotsain, tongue: eskari, gloss: the place of the spring}
-    - {name: leparrun, tongue: eskari, gloss: the stone of the pass}
-    - {name: gerdoibun, tongue: eskari, gloss: the valley of the oaks}
+    - {name: ibotsain, tongue: eskari, kind: place, gloss: the place of the spring}
+    - {name: leparrun, tongue: eskari, kind: place, gloss: the stone of the pass}
+    - {name: gerdoibun, tongue: eskari, kind: place, gloss: the valley of the oaks}
     - {name: The Spirits of Eskarath, tongue: translation}
     - {name: The Eskárathi Spirit Tradition, tongue: translation}
     - {name: gerdoia, tongue: eskari}

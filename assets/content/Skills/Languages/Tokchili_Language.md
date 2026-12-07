@@ -5805,10 +5805,10 @@ data:
     - {tag: "exonym:<tongue>", meaning: "a name another people gives, in the tongue named"}
   register:
     - {name: amosi, tongue: tokchili, built: ["amosi"]}
-    - {name: apiyo, tongue: tokchili}
+    - {name: apiyo, tongue: tokchili, kind: given}
     - {name: Ash, tongue: translation}
     - {name: Calling of Thunder, tongue: translation}
-    - {name: chasise, tongue: tokchili}
+    - {name: chasise, tongue: tokchili, kind: given}
     - {name: Coal Bearer, tongue: translation}
     - {name: Dark Water, tongue: translation}
     - {name: Eastern Mothers, tongue: translation}
@@ -5824,42 +5824,42 @@ data:
     - {name: hayo, tongue: tokchili, built: ["hayo"]}
     - {name: hayo hanna, tongue: tokchili, built: ["hayo", "hanna"]}
     - {name: hayo hasko, tongue: tokchili, built: ["hayo", "hasko"]}
-    - {name: hayo pokta, tongue: tokchili, built: ["hayo", "pokta"]}
-    - {name: hokpa hosa, tongue: tokchili, built: ["hokpa", "hosa"]}
+    - {name: hayo pokta, tongue: tokchili, kind: place, built: ["hayo", "pokta"]}
+    - {name: hokpa hosa, tongue: tokchili, kind: place, built: ["hokpa", "hosa"]}
     - {name: hokpa sompiliha, tongue: tokchili, built: ["hokpa", "sompiliha"]}
-    - {name: hoyani, tongue: tokchili}
-    - {name: ichasa, tongue: tokchili}
-    - {name: ikinko, tongue: tokchili}
+    - {name: hoyani, tongue: tokchili, kind: given}
+    - {name: ichasa, tongue: tokchili, kind: given}
+    - {name: ikinko, tongue: tokchili, kind: given}
     - {name: iklilo, tongue: tokchili, built: ["ikla", "-ilo"]}
-    - {name: ikoho, tongue: tokchili}
+    - {name: ikoho, tongue: tokchili, kind: given}
     - {name: ilampo, tongue: tokchili, built: ["ilampo"]}
-    - {name: ipasho, tongue: tokchili}
-    - {name: ishochi, tongue: tokchili, built: ["ishochi"]}
-    - {name: kachima, tongue: tokchili}
+    - {name: ipasho, tongue: tokchili, kind: given}
+    - {name: ishochi, tongue: tokchili, kind: place, built: ["ishochi"]}
+    - {name: kachima, tongue: tokchili, kind: given}
     - {name: Keeper of the Fire, tongue: translation}
     - {name: Keeper of the Yard, tongue: translation}
-    - {name: kelkawa, tongue: tokchili}
+    - {name: kelkawa, tongue: tokchili, kind: given}
     - {name: kiyo imala, tongue: tokchili, built: ["kiyo", "imala"]}
-    - {name: kiyo pokta, tongue: tokchili, built: ["kiyo", "pokta"]}
+    - {name: kiyo pokta, tongue: tokchili, kind: place, built: ["kiyo", "pokta"]}
     - {name: koyalo koyoli, tongue: tokchili, built: ["koyalo", "koyoli"]}
-    - {name: koyalo lintako, tongue: tokchili, built: ["koyalo", "lintako"]}
-    - {name: koyo hasko, tongue: tokchili, built: ["koyo", "hasko"]}
+    - {name: koyalo lintako, tongue: tokchili, kind: place, built: ["koyalo", "lintako"]}
+    - {name: koyo hasko, tongue: tokchili, kind: place, built: ["koyo", "hasko"]}
     - {name: koyo imala, tongue: tokchili, built: ["koyo", "imala"]}
-    - {name: lapali, tongue: tokchili}
+    - {name: lapali, tongue: tokchili, kind: given}
     - {name: Last Shore, tongue: translation}
-    - {name: liyahi, tongue: tokchili}
-    - {name: lofamme, tongue: tokchili}
+    - {name: liyahi, tongue: tokchili, kind: given}
+    - {name: lofamme, tongue: tokchili, kind: given}
     - {name: Mound Chief, tongue: translation}
-    - {name: naksochi, tongue: tokchili}
+    - {name: naksochi, tongue: tokchili, kind: given}
     - {name: New Fire, tongue: translation}
     - {name: Old Mound, tongue: translation}
     - {name: Old Ranges, tongue: translation}
     - {name: omika, tongue: tokchili, built: ["omika"]}
-    - {name: opahiko, tongue: tokchili}
+    - {name: opahiko, tongue: tokchili, kind: given}
     - {name: Other Fire, tongue: translation}
-    - {name: otoki, tongue: tokchili}
-    - {name: pakalo, tongue: tokchili}
-    - {name: pokta hoshalo, tongue: tokchili, built: ["pokta", "hoshalo"]}
+    - {name: otoki, tongue: tokchili, kind: given}
+    - {name: pakalo, tongue: tokchili, kind: given}
+    - {name: pokta hoshalo, tongue: tokchili, kind: place, built: ["pokta", "hoshalo"]}
     - {name: poktasko hoshalo, tongue: tokchili, built: ["poktasko", "hoshalo"]}
     - {name: poktimala, tongue: tokchili, built: ["pokta", "imala"]}
     - {name: River Valley, tongue: translation}
@@ -5868,19 +5868,19 @@ data:
     - {name: Shell Coast, tongue: translation}
     - {name: Shell Fair, tongue: translation}
     - {name: Shell Promise, tongue: translation}
-    - {name: shimaya, tongue: tokchili}
-    - {name: sohiyo, tongue: tokchili}
+    - {name: shimaya, tongue: tokchili, kind: given}
+    - {name: sohiyo, tongue: tokchili, kind: given}
     - {name: Sun Mother, tongue: translation}
     - {name: tako wasilo, tongue: tokchili, built: ["tako", "wasilo"]}
     - {name: tamoli, tongue: tokchili, built: ["tamoli"]}
-    - {name: tamoska, tongue: tokchili}
-    - {name: tiloho, tongue: tokchili}
-    - {name: tinkapi, tongue: tokchili}
+    - {name: tamoska, tongue: tokchili, kind: given}
+    - {name: tiloho, tongue: tokchili, kind: given}
+    - {name: tinkapi, tongue: tokchili, kind: given}
     - {name: tokchi aska, tongue: tokchili, built: ["tokchi", "aska"]}
     - {name: tokchi falisi, tongue: tokchili, built: ["tokchi", "falisi"]}
     - {name: tokchi hapaka, tongue: tokchili, built: ["tokchi", "hapa", "-ka"]}
     - {name: tokchi hapilo, tongue: tokchili, built: ["tokchi", "hapilo"]}
-    - {name: tokchi hinchaka, tongue: tokchili, built: ["tokchi", "hinchaka"]}
+    - {name: tokchi hinchaka, tongue: tokchili, kind: place, built: ["tokchi", "hinchaka"]}
     - {name: tokchili, tongue: tokchili, built: ["tokchi", "-li"]}
     - {name: Two Rivers, tongue: translation}
     - {name: Water Panther, tongue: translation}

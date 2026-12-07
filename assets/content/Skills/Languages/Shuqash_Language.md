@@ -5855,25 +5855,25 @@ data:
     - {name: kulayash, tongue: shuqash, built: [kulai, -ash]}
     - {name: tulishash, tongue: shuqash, built: [tulish, -ash]}
     - {name: kowiqash, tongue: shuqash, built: [kowiq, -ash]}
-    - {name: kulaiwil, tongue: shuqash, built: [kulai, -wil]}
+    - {name: kulaiwil, tongue: shuqash, kind: place, built: [kulai, -wil]}
     - {name: Canoe Place, tongue: translation}
-    - {name: shuqwil, tongue: shuqash, built: [shuq, -wil]}
+    - {name: shuqwil, tongue: shuqash, kind: place, built: [shuq, -wil]}
     - {name: Bead Place, tongue: translation}
-    - {name: tulishwil, tongue: shuqash, built: [tulish, -wil]}
+    - {name: tulishwil, tongue: shuqash, kind: place, built: [tulish, -wil]}
     - {name: Oak Place, tongue: translation}
-    - {name: pitashwil, tongue: shuqash, built: [pitash, -wil]}
+    - {name: pitashwil, tongue: shuqash, kind: place, built: [pitash, -wil]}
     - {name: Tar Place, tongue: translation}
-    - {name: hipal halaq, tongue: shuqash, built: [hipal, halaq]}
+    - {name: hipal halaq, tongue: shuqash, kind: place, built: [hipal, halaq]}
     - {name: Crossing Shore, tongue: translation}
-    - {name: tikoq hipai, tongue: shuqash, built: [tikoq, hipai]}
+    - {name: tikoq hipai, tongue: shuqash, kind: place, built: [tikoq, hipai]}
     - {name: North Door, tongue: translation}
     - {name: shuq halaq, tongue: shuqash, built: [shuq, halaq]}
     - {name: Bead Coast, tongue: translation}
     - {name: tulish lumuq, tongue: shuqash, built: [tulish, lumuq]}
     - {name: Oak Valleys, tongue: translation}
-    - {name: shuq siwaq, tongue: shuqash, built: [shuq, siwaq]}
+    - {name: shuq siwaq, tongue: shuqash, kind: place, built: [shuq, siwaq]}
     - {name: Bead Island, tongue: translation}
-    - {name: tishal hapuq, tongue: shuqash, built: [tishal, hapuq]}
+    - {name: tishal hapuq, tongue: shuqash, kind: place, built: [tishal, hapuq]}
     - {name: Painted Cave, tongue: translation}
     - {name: hikiw siwaq, tongue: shuqash, built: [hikiw, siwaq]}
     - {name: Far Island, tongue: translation}
@@ -5890,22 +5890,22 @@ data:
     - {name: Feast of Strands, tongue: translation}
     - {name: Pointing, tongue: translation}
     - {name: Northern Strand, tongue: translation}
-    - {name: ayulchim, tongue: shuqash, built: [ayul, chim]}
-    - {name: sitiqyush, tongue: shuqash, built: [sitiq, yush]}
-    - {name: tiyupliq, tongue: shuqash, built: [tiyup, liq]}
-    - {name: shuqkanan, tongue: shuqash, built: [shuq, kanan]}
-    - {name: shiyawliq, tongue: shuqash, built: [shiyaw, liq]}
-    - {name: kowiqnaq, tongue: shuqash, built: [kowiq, naq]}
-    - {name: hiluqyush, tongue: shuqash, built: [hiluq, yush]}
-    - {name: ayulkal, tongue: shuqash, built: [ayul, kal]}
-    - {name: sitiqnush, tongue: shuqash, built: [sitiq, nush]}
-    - {name: hiluqchim, tongue: shuqash, built: [hiluq, chim]}
-    - {name: hiluqkanan, tongue: shuqash, built: [hiluq, kanan]}
+    - {name: ayulchim, tongue: shuqash, kind: given, built: [ayul, chim]}
+    - {name: sitiqyush, tongue: shuqash, kind: given, built: [sitiq, yush]}
+    - {name: tiyupliq, tongue: shuqash, kind: given, built: [tiyup, liq]}
+    - {name: shuqkanan, tongue: shuqash, kind: given, built: [shuq, kanan]}
+    - {name: shiyawliq, tongue: shuqash, kind: given, built: [shiyaw, liq]}
+    - {name: kowiqnaq, tongue: shuqash, kind: given, built: [kowiq, naq]}
+    - {name: hiluqyush, tongue: shuqash, kind: given, built: [hiluq, yush]}
+    - {name: ayulkal, tongue: shuqash, kind: given, built: [ayul, kal]}
+    - {name: sitiqnush, tongue: shuqash, kind: given, built: [sitiq, nush]}
+    - {name: hiluqchim, tongue: shuqash, kind: given, built: [hiluq, chim]}
+    - {name: hiluqkanan, tongue: shuqash, kind: given, built: [hiluq, kanan]}
     - {name: shiyawkal, tongue: shuqash, built: [shiyaw, kal]}
-    - {name: tiyuplesh, tongue: shuqash, built: [tiyup, lesh]}
-    - {name: ayullesh, tongue: shuqash, built: [ayul, lesh]}
-    - {name: kulainush, tongue: shuqash, built: [kulai, nush]}
-    - {name: shiyawlesh, tongue: shuqash, built: [shiyaw, lesh]}
+    - {name: tiyuplesh, tongue: shuqash, kind: given, built: [tiyup, lesh]}
+    - {name: ayullesh, tongue: shuqash, kind: given, built: [ayul, lesh]}
+    - {name: kulainush, tongue: shuqash, kind: given, built: [kulai, nush]}
+    - {name: shiyawlesh, tongue: shuqash, kind: given, built: [shiyaw, lesh]}
     - {name: moqawil, tongue: shuqash, built: [moqa, -wil], gloss: Fish Place}
     - {name: kowiqwil, tongue: shuqash, built: [kowiq, -wil], gloss: Acorn Place}
   retired:

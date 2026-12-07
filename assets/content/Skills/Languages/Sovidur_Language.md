@@ -6862,18 +6862,19 @@ data:
   register:
     - {name: Sovidur Language, tongue: gloss, built: [sovidur]}
     - {name: Sovidur, tongue: sowides, built: [sovid, -ur]}
-    - {name: Ghotaqor, tongue: sowides, built: [ghotaq, -or]}
+    - {name: Ghotaqor, tongue: sowides, kind: place, built: [ghotaq, -or]}
     - {name: The Northern Taiga, tongue: gloss, built: [ghotaqor]}
-    - {name: Volketor, tongue: sowides, built: [volket, -or]}
+    - {name: Volketor, tongue: sowides, kind: place, built: [volket, -or]}
     - {name: The Western Margin, tongue: gloss, built: [volketor]}
-    - {name: Ghoshiqor, tongue: sowides, built: [ghoshiq, -or]}
+    - {name: Ghoshiqor, tongue: sowides, kind: place, built: [ghoshiq, -or]}
     - {name: The Central Sands, tongue: gloss, built: [ghoshiqor]}
-    - {name: Diqraqor, tongue: sowides, built: [diqraq, -or]}
+    - {name: Diqraqor, tongue: sowides, kind: place, built: [diqraq, -or]}
     - {name: The Stone Uplands, tongue: gloss, built: [diqraqor]}
-    - {name: Idvaqor, tongue: sowides, built: [idvaq, -or]}
+    - {name: Idvaqor, tongue: sowides, kind: place, built: [idvaq, -or]}
     - {name: The Eastern Stone Desert, tongue: gloss, built: [idvaqor]}
     - name: Qiiso
       tongue: sowides
+      kind: place
       built: [qiiso]
       gloss: "price: the Central Road's seasonal market-camp"
     - name: The Central Market-Camp
@@ -6882,6 +6883,7 @@ data:
       gloss: "price: the Central Road's seasonal market-camp"
     - name: Yemok
       tongue: sowides
+      kind: place
       built: [yemok]
       gloss: "oath: the hand-off well at the west of the Central Sands"
     - name: The Oath Well
@@ -6890,6 +6892,7 @@ data:
       gloss: "oath: the hand-off well at the west of the Central Sands"
     - name: Sovid
       tongue: sowides
+      kind: place
       built: [sovid]
       gloss: "rider: the hand-off well at the east of the Central Sands"
     - name: The Riders' Well
@@ -6898,46 +6901,64 @@ data:
       gloss: "rider: the hand-off well at the east of the Central Sands"
     - {name: The Sovidur Reckoning, tongue: gloss, built: [sovidur]}
     - {name: Steppe Reckoning, tongue: gloss, built: [sovidur]}
-    - {name: Vulud, tongue: sowides, built: [vulud], gloss: "wonder: the half-buried tower city"}
+    - name: Vulud
+      tongue: sowides
+      kind: place
+      built: [vulud]
+      gloss: "wonder: the half-buried tower city"
     - name: The Half-Buried Towers
       tongue: gloss
       built: [vulud]
       gloss: "wonder: the half-buried tower city"
-    - {name: Kelodvotri, tongue: sowides, built: [kelod, votri]}
+    - {name: Kelodvotri, tongue: sowides, kind: place, built: [kelod, votri]}
     - {name: The Cold Well, tongue: gloss, built: [kelodvotri]}
-    - {name: Bolidqiiso, tongue: sowides, built: [bolid, qiiso]}
+    - {name: Bolidqiiso, tongue: sowides, kind: place, built: [bolid, qiiso]}
     - {name: The Counting-House Tower, tongue: gloss, built: [bolidqiiso]}
     - {name: The Price-Tower, tongue: gloss, built: [bolidqiiso]}
     - name: Jilaq
       tongue: sowides
+      kind: place
       built: [jilaq]
       gloss: "lantern: the tower league's chief city"
     - name: The Lantern City
       tongue: gloss
       built: [jilaq]
       gloss: "lantern: the tower league's chief city"
-    - {name: Vomek, tongue: sowides, built: [vomek], gloss: "the dead: the oasis nobody uses"}
+    - name: Vomek
+      tongue: sowides
+      kind: place
+      built: [vomek]
+      gloss: "the dead: the oasis nobody uses"
     - name: The Green Oasis
       tongue: gloss
       built: [vomek]
       gloss: "the dead: the oasis nobody uses"
     - name: Qiimod
       tongue: sowides
+      kind: place
       built: [qiimod]
       gloss: "silent: the sacked caravan town on the spur; the silent one"
     - name: The Silent Market
       tongue: gloss
       built: [qiimod]
       gloss: "silent: the sacked caravan town on the spur"
-    - {name: Evod, tongue: sowides, built: [evod], gloss: "lake: the dry salt lake"}
+    - {name: Evod, tongue: sowides, kind: place, built: [evod], gloss: "lake: the dry salt lake"}
     - {name: The Salt Basin, tongue: gloss, built: [evod], gloss: "lake: the dry salt lake"}
-    - {name: Kelod, tongue: sowides, built: [kelod], gloss: "well: the stepped well"}
+    - {name: Kelod, tongue: sowides, kind: place, built: [kelod], gloss: "well: the stepped well"}
     - {name: The Stepped Well, tongue: gloss, built: [kelod], gloss: "well: the stepped well"}
-    - {name: Oshiqor, tongue: sowides, built: [oshiq, -or]}
+    - {name: Oshiqor, tongue: sowides, kind: place, built: [oshiq, -or]}
     - {name: The Sunken Kings' Steps, tongue: gloss, built: [oshiqor]}
-    - {name: Uruvaq, tongue: sowides, built: [uruvaq], gloss: "wind: the hollow hills"}
+    - name: Uruvaq
+      tongue: sowides
+      kind: place
+      built: [uruvaq]
+      gloss: "wind: the hollow hills"
     - {name: The Hollow Hills, tongue: gloss, built: [uruvaq], gloss: "wind: the hollow hills"}
-    - {name: Oroqid, tongue: sowides, built: [oroqid], gloss: "camp: the Vilérian fort"}
+    - name: Oroqid
+      tongue: sowides
+      kind: place
+      built: [oroqid]
+      gloss: "camp: the Vilérian fort"
     - {name: The Legion Fort, tongue: gloss, built: [oroqid], gloss: "camp: the Vilérian fort"}
     - name: Bolid
       tongue: sowides
@@ -6949,49 +6970,49 @@ data:
       gloss: "tower: the buried tower city of the western margin"
     - {name: Old Holds of the Northern Taiga, tongue: gloss, built: [ghotaqor]}
     - {name: The Taiga Holds, tongue: gloss, built: [ghotaqor]}
-    - {name: Uruvolur, tongue: sowides, built: [uruvol, -ur]}
-    - {name: Jobizur, tongue: sowides, built: [jobiz, -ur]}
-    - {name: Qibudur, tongue: sowides, built: [qibud, -ur]}
-    - {name: Oroqidur, tongue: sowides, built: [oroqid, -ur]}
-    - {name: Kenodur, tongue: sowides, built: [kenod, -ur]}
-    - {name: Koserur, tongue: sowides, built: [koser, -ur]}
+    - {name: Uruvolur, tongue: sowides, kind: byname, built: [uruvol, -ur]}
+    - {name: Jobizur, tongue: sowides, kind: byname, built: [jobiz, -ur]}
+    - {name: Qibudur, tongue: sowides, kind: byname, built: [qibud, -ur]}
+    - {name: Oroqidur, tongue: sowides, kind: byname, built: [oroqid, -ur]}
+    - {name: Kenodur, tongue: sowides, kind: byname, built: [kenod, -ur]}
+    - {name: Koserur, tongue: sowides, kind: byname, built: [koser, -ur]}
     - {name: The Calling at Vomek, tongue: gloss, built: [vomekoqod]}
     - {name: Vomekoqod, tongue: sowides, built: [vomek, oqod]}
     - {name: The Buried Water, tongue: gloss, built: [uruvolkuyad]}
     - {name: Uruvolkuyad, tongue: sowides, built: [uruvol, kuyad]}
-    - {name: Bulachsovid, tongue: sowides, built: [bulach, sovid]}
-    - {name: Yovakur, tongue: sowides, built: [yovaq, -ur]}
+    - {name: Bulachsovid, tongue: sowides, kind: given, built: [bulach, sovid]}
+    - {name: Yovakur, tongue: sowides, kind: byname, built: [yovaq, -ur]}
     - {name: Bulachsovid Yovakur, tongue: gloss, built: [Bulachsovid, Yovakur]}
     - {name: Administrator Bulachsovid, tongue: gloss, built: [Bulachsovid]}
     - {name: Town Administrator Bulachsovid, tongue: gloss, built: [Bulachsovid]}
-    - {name: Tijodorghun, tongue: sowides, built: [tijod, orghun]}
-    - {name: Savaghur, tongue: sowides, built: [savagh, -ur]}
+    - {name: Tijodorghun, tongue: sowides, kind: given, built: [tijod, orghun]}
+    - {name: Savaghur, tongue: sowides, kind: byname, built: [savagh, -ur]}
     - {name: Tijodorghun Savaghur, tongue: gloss, built: [Tijodorghun, Savaghur]}
     - {name: Elder Shaman Tijodorghun, tongue: gloss, built: [Tijodorghun]}
-    - {name: Khilodlun, tongue: sowides, built: [khilod, -lun]}
-    - {name: Biilokur, tongue: sowides, built: [biiloq, -ur]}
+    - {name: Khilodlun, tongue: sowides, kind: given, built: [khilod, -lun]}
+    - {name: Biilokur, tongue: sowides, kind: byname, built: [biiloq, -ur]}
     - {name: Khilodlun Biilokur, tongue: gloss, built: [khilodlun, Biilokur]}
     - {name: Chief Khilodlun, tongue: gloss, built: [khilodlun]}
-    - {name: Ghotazkharu, tongue: sowides, built: [ghotaz, kharu]}
+    - {name: Ghotazkharu, tongue: sowides, kind: given, built: [ghotaz, kharu]}
     - {name: Ghotazkharu Koserur, tongue: gloss, built: [Ghotazkharu, koserur]}
-    - {name: Orqazkenod, tongue: sowides, built: [orqaz, kenod]}
+    - {name: Orqazkenod, tongue: sowides, kind: given, built: [orqaz, kenod]}
     - {name: Orqazkenod Koserur, tongue: gloss, built: [Orqazkenod, koserur]}
-    - {name: Koyozdovaq, tongue: sowides, built: [koyoz, dovaq]}
+    - {name: Koyozdovaq, tongue: sowides, kind: given, built: [koyoz, dovaq]}
     - {name: Koyozdovaq Koserur, tongue: gloss, built: [Koyozdovaq, koserur]}
-    - {name: Jilaqlun, tongue: sowides, built: [jilaq, -lun]}
-    - {name: Vuraqtoliz, tongue: sowides, built: [vuraq, toliz]}
+    - {name: Jilaqlun, tongue: sowides, kind: given, built: [jilaq, -lun]}
+    - {name: Vuraqtoliz, tongue: sowides, kind: given, built: [vuraq, toliz]}
     - {name: Vuraqtoliz Koserur, tongue: gloss, built: [Vuraqtoliz, koserur]}
-    - {name: Jiboqyemok, tongue: sowides, built: [jiboq, yemok]}
+    - {name: Jiboqyemok, tongue: sowides, kind: given, built: [jiboq, yemok]}
     - {name: Jiboqyemok Koserur, tongue: gloss, built: [Jiboqyemok, koserur]}
-    - {name: Iqodbiiloq, tongue: sowides, built: [iqod, biiloq]}
+    - {name: Iqodbiiloq, tongue: sowides, kind: given, built: [iqod, biiloq]}
     - {name: Iqodbiiloq Koserur, tongue: gloss, built: [Iqodbiiloq, koserur]}
-    - {name: Soqritjibun, tongue: sowides, built: [soqrit, jibun]}
+    - {name: Soqritjibun, tongue: sowides, kind: given, built: [soqrit, jibun]}
     - {name: Soqritjibun Koserur, tongue: gloss, built: [Soqritjibun, koserur]}
-    - {name: Koduyaqnar, tongue: sowides, built: [kodu, yaqnar]}
+    - {name: Koduyaqnar, tongue: sowides, kind: given, built: [kodu, yaqnar]}
     - {name: Koduyaqnar Koserur, tongue: gloss, built: [Koduyaqnar, koserur]}
-    - {name: Numaqyitboq, tongue: sowides, built: [numaq, yitboq]}
+    - {name: Numaqyitboq, tongue: sowides, kind: given, built: [numaq, yitboq]}
     - {name: Numaqyitboq Koserur, tongue: gloss, built: [Numaqyitboq, koserur]}
-    - {name: Atazghakhiq, tongue: sowides, built: [ataz, ghakhiq]}
+    - {name: Atazghakhiq, tongue: sowides, kind: given, built: [ataz, ghakhiq]}
     - {name: Atazghakhiq Koserur, tongue: gloss, built: [Atazghakhiq, koserur]}
     - {name: Savaghkenod, tongue: sowides, built: [savagh, kenod]}
     - {name: Savaghkenod Koserur, tongue: gloss, built: [Savaghkenod, koserur]}
@@ -6999,116 +7020,116 @@ data:
     - {name: Khuvanyemok Koserur, tongue: gloss, built: [Khuvanyemok, koserur]}
     - {name: Tijodbeyuk, tongue: sowides, built: [tijod, beyuk]}
     - {name: Tijodbeyuk Koserur, tongue: gloss, built: [Tijodbeyuk, koserur]}
-    - {name: Kodujibun, tongue: sowides, built: [kodu, jibun]}
+    - {name: Kodujibun, tongue: sowides, kind: given, built: [kodu, jibun]}
     - {name: Kodujibun Qibudur, tongue: gloss, built: [Kodujibun, qibudur]}
-    - {name: Yovaqbeyuk, tongue: sowides, built: [yovaq, beyuk]}
+    - {name: Yovaqbeyuk, tongue: sowides, kind: given, built: [yovaq, beyuk]}
     - {name: Yovaqbeyuk Qibudur, tongue: gloss, built: [Yovaqbeyuk, qibudur]}
     - {name: Budaqkenod, tongue: sowides, built: [budaq, kenod]}
-    - {name: Dujarlun, tongue: sowides, built: [dujar, -lun]}
+    - {name: Dujarlun, tongue: sowides, kind: given, built: [dujar, -lun]}
     - {name: Dujarlun Oroqidur, tongue: gloss, built: [Dujarlun, oroqidur]}
-    - {name: Dolqonkelod, tongue: sowides, built: [dolqon, kelod]}
-    - {name: Idvaqkelod, tongue: sowides, built: [idvaq, kelod]}
-    - {name: Gorenevod, tongue: sowides, built: [goren, evod]}
-    - {name: Voghalur, tongue: sowides, built: [voghal, -ur]}
-    - {name: Kesukur, tongue: sowides, built: [kesuk, -ur]}
-    - {name: Budakur, tongue: sowides, built: [budaq, -ur]}
-    - {name: Naqkhakur, tongue: sowides, built: [naqkhaq, -ur]}
-    - {name: Chuyelur, tongue: sowides, built: [chuyel, -ur]}
-    - {name: Guredur, tongue: sowides, built: [gured, -ur]}
-    - {name: Qodirur, tongue: sowides, built: [qodir, -ur]}
-    - {name: Diqrakur, tongue: sowides, built: [diqraq, -ur]}
-    - {name: Khilodur, tongue: sowides, built: [khilod, -ur]}
-    - {name: Voghalghakhiq, tongue: sowides, built: [voghal, ghakhiq]}
+    - {name: Dolqonkelod, tongue: sowides, kind: place, built: [dolqon, kelod]}
+    - {name: Idvaqkelod, tongue: sowides, kind: place, built: [idvaq, kelod]}
+    - {name: Gorenevod, tongue: sowides, kind: place, built: [goren, evod]}
+    - {name: Voghalur, tongue: sowides, kind: byname, built: [voghal, -ur]}
+    - {name: Kesukur, tongue: sowides, kind: byname, built: [kesuk, -ur]}
+    - {name: Budakur, tongue: sowides, kind: byname, built: [budaq, -ur]}
+    - {name: Naqkhakur, tongue: sowides, kind: byname, built: [naqkhaq, -ur]}
+    - {name: Chuyelur, tongue: sowides, kind: byname, built: [chuyel, -ur]}
+    - {name: Guredur, tongue: sowides, kind: byname, built: [gured, -ur]}
+    - {name: Qodirur, tongue: sowides, kind: byname, built: [qodir, -ur]}
+    - {name: Diqrakur, tongue: sowides, kind: byname, built: [diqraq, -ur]}
+    - {name: Khilodur, tongue: sowides, kind: byname, built: [khilod, -ur]}
+    - {name: Voghalghakhiq, tongue: sowides, kind: given, built: [voghal, ghakhiq]}
     - {name: Voghalghakhiq Voghalur, tongue: gloss, built: [Voghalghakhiq, Voghalur]}
-    - {name: Khuvankharu, tongue: sowides, built: [khuvan, kharu]}
+    - {name: Khuvankharu, tongue: sowides, kind: given, built: [khuvan, kharu]}
     - {name: Khuvankharu Kesukur, tongue: gloss, built: [Khuvankharu, kesukur]}
-    - {name: Budaqjilaq, tongue: sowides, built: [budaq, jilaq]}
+    - {name: Budaqjilaq, tongue: sowides, kind: given, built: [budaq, jilaq]}
     - {name: Budaqjilaq Budakur, tongue: gloss, built: [Budaqjilaq, Budakur]}
-    - {name: Vilaqlun, tongue: sowides, built: [vilaq, -lun]}
+    - {name: Vilaqlun, tongue: sowides, kind: given, built: [vilaq, -lun]}
     - {name: Vilaqlun Naqkhakur, tongue: gloss, built: [Vilaqlun, Naqkhakur]}
-    - {name: Atazdovaq, tongue: sowides, built: [ataz, dovaq]}
+    - {name: Atazdovaq, tongue: sowides, kind: given, built: [ataz, dovaq]}
     - {name: Atazdovaq Chuyelur, tongue: gloss, built: [Atazdovaq, Chuyelur]}
-    - {name: Koyozlun, tongue: sowides, built: [koyoz, -lun]}
+    - {name: Koyozlun, tongue: sowides, kind: given, built: [koyoz, -lun]}
     - {name: Koyozlun Chuyelur, tongue: gloss, built: [Koyozlun, Chuyelur]}
-    - {name: Guredkenod, tongue: sowides, built: [gured, kenod]}
+    - {name: Guredkenod, tongue: sowides, kind: given, built: [gured, kenod]}
     - {name: Guredkenod Guredur, tongue: gloss, built: [Guredkenod, Guredur]}
-    - {name: Diqkhunlun, tongue: sowides, built: [diqkhun, -lun]}
+    - {name: Diqkhunlun, tongue: sowides, kind: given, built: [diqkhun, -lun]}
     - {name: Diqkhunlun Qodirur, tongue: gloss, built: [Diqkhunlun, Qodirur]}
-    - {name: Atazyaqnar, tongue: sowides, built: [ataz, yaqnar]}
+    - {name: Atazyaqnar, tongue: sowides, kind: given, built: [ataz, yaqnar]}
     - {name: Atazyaqnar Diqrakur, tongue: gloss, built: [Atazyaqnar, Diqrakur]}
-    - {name: Iqodlun, tongue: sowides, built: [iqod, -lun]}
+    - {name: Iqodlun, tongue: sowides, kind: given, built: [iqod, -lun]}
     - {name: Iqodlun Khilodur, tongue: gloss, built: [Iqodlun, Khilodur]}
-    - {name: Savaghbiiloq, tongue: sowides, built: [savagh, biiloq]}
+    - {name: Savaghbiiloq, tongue: sowides, kind: given, built: [savagh, biiloq]}
     - {name: Savaghbiiloq Savaghur, tongue: gloss, built: [Savaghbiiloq, Savaghur]}
-    - {name: Kholqon, tongue: sowides, built: [kholqon]}
+    - {name: Kholqon, tongue: sowides, kind: place, built: [kholqon]}
     - {name: Todva, tongue: sowides, built: [todva]}
-    - {name: Dichul, tongue: sowides, built: [dichul]}
-    - {name: Jonkhiq, tongue: sowides, built: [jonkhiq]}
-    - {name: Diqkhun, tongue: sowides, built: [diqkhun]}
-    - {name: Uruchaq, tongue: sowides, built: [uruchaq]}
-    - {name: Beyuk, tongue: sowides, built: [beyuk]}
-    - {name: Khamaq, tongue: sowides, built: [khamaq]}
-    - {name: Iqod, tongue: sowides, built: [iqod]}
-    - {name: Bovi, tongue: sowides, built: [bovi]}
-    - {name: Bujalur, tongue: sowides, built: [bujal, -ur]}
-    - {name: Gorenur, tongue: sowides, built: [goren, -ur]}
-    - {name: Soqritur, tongue: sowides, built: [soqrit, -ur]}
-    - {name: Ghotakur, tongue: sowides, built: [ghotaq, -ur]}
-    - {name: Mirjolur, tongue: sowides, built: [mirjol, -ur]}
-    - {name: Bodekur, tongue: sowides, built: [bodek, -ur]}
-    - {name: Khaaqidur, tongue: sowides, built: [khaaqid, -ur]}
-    - {name: Tijodur, tongue: sowides, built: [tijod, -ur]}
-    - {name: Vurakur, tongue: sowides, built: [vuraq, -ur]}
-    - {name: Ghotaqtoliz, tongue: sowides, built: [ghotaq, toliz]}
+    - {name: Dichul, tongue: sowides, kind: place, built: [dichul]}
+    - {name: Jonkhiq, tongue: sowides, kind: place, built: [jonkhiq]}
+    - {name: Diqkhun, tongue: sowides, kind: place, built: [diqkhun]}
+    - {name: Uruchaq, tongue: sowides, kind: place, built: [uruchaq]}
+    - {name: Beyuk, tongue: sowides, kind: place, built: [beyuk]}
+    - {name: Khamaq, tongue: sowides, kind: place, built: [khamaq]}
+    - {name: Iqod, tongue: sowides, kind: place, built: [iqod]}
+    - {name: Bovi, tongue: sowides, kind: place, built: [bovi]}
+    - {name: Bujalur, tongue: sowides, kind: byname, built: [bujal, -ur]}
+    - {name: Gorenur, tongue: sowides, kind: byname, built: [goren, -ur]}
+    - {name: Soqritur, tongue: sowides, kind: byname, built: [soqrit, -ur]}
+    - {name: Ghotakur, tongue: sowides, kind: byname, built: [ghotaq, -ur]}
+    - {name: Mirjolur, tongue: sowides, kind: byname, built: [mirjol, -ur]}
+    - {name: Bodekur, tongue: sowides, kind: byname, built: [bodek, -ur]}
+    - {name: Khaaqidur, tongue: sowides, kind: byname, built: [khaaqid, -ur]}
+    - {name: Tijodur, tongue: sowides, kind: byname, built: [tijod, -ur]}
+    - {name: Vurakur, tongue: sowides, kind: byname, built: [vuraq, -ur]}
+    - {name: Ghotaqtoliz, tongue: sowides, kind: given, built: [ghotaq, toliz]}
     - {name: Ghotaqtoliz Ghotakur, tongue: gloss, built: [Ghotaqtoliz, Ghotakur]}
-    - {name: Khaaqidlun, tongue: sowides, built: [khaaqid, -lun]}
+    - {name: Khaaqidlun, tongue: sowides, kind: given, built: [khaaqid, -lun]}
     - {name: Khaaqidlun Khaaqidur, tongue: gloss, built: [Khaaqidlun, Khaaqidur]}
-    - {name: Tijodkharu, tongue: sowides, built: [tijod, kharu]}
+    - {name: Tijodkharu, tongue: sowides, kind: given, built: [tijod, kharu]}
     - {name: Tijodkharu Tijodur, tongue: gloss, built: [Tijodkharu, Tijodur]}
-    - {name: Bodeklun, tongue: sowides, built: [bodek, -lun]}
+    - {name: Bodeklun, tongue: sowides, kind: given, built: [bodek, -lun]}
     - {name: Bodeklun Bodekur, tongue: gloss, built: [Bodeklun, Bodekur]}
-    - {name: Mirjoltoliz, tongue: sowides, built: [mirjol, toliz]}
+    - {name: Mirjoltoliz, tongue: sowides, kind: given, built: [mirjol, toliz]}
     - {name: Mirjoltoliz Mirjolur, tongue: gloss, built: [Mirjoltoliz, Mirjolur]}
-    - {name: Orqazjilaq, tongue: sowides, built: [orqaz, jilaq]}
+    - {name: Orqazjilaq, tongue: sowides, kind: given, built: [orqaz, jilaq]}
     - {name: Orqazjilaq Mirjolur, tongue: gloss, built: [Orqazjilaq, Mirjolur]}
-    - {name: Yovaqtoliz, tongue: sowides, built: [yovaq, toliz]}
+    - {name: Yovaqtoliz, tongue: sowides, kind: given, built: [yovaq, toliz]}
     - {name: Yovaqtoliz Mirjolur, tongue: gloss, built: [Yovaqtoliz, Mirjolur]}
-    - {name: Orqazdovaq, tongue: sowides, built: [orqaz, dovaq]}
+    - {name: Orqazdovaq, tongue: sowides, kind: given, built: [orqaz, dovaq]}
     - {name: Orqazdovaq Mirjolur, tongue: gloss, built: [Orqazdovaq, Mirjolur]}
-    - {name: Kodubeyuk, tongue: sowides, built: [kodu, beyuk]}
+    - {name: Kodubeyuk, tongue: sowides, kind: given, built: [kodu, beyuk]}
     - {name: Kodubeyuk Mirjolur, tongue: gloss, built: [Kodubeyuk, Mirjolur]}
-    - {name: Bujalqiimod, tongue: sowides, built: [bujal, qiimod]}
+    - {name: Bujalqiimod, tongue: sowides, kind: given, built: [bujal, qiimod]}
     - {name: Bujalqiimod Bujalur, tongue: gloss, built: [Bujalqiimod, Bujalur]}
-    - {name: Bujalyitboq, tongue: sowides, built: [bujal, yitboq]}
+    - {name: Bujalyitboq, tongue: sowides, kind: given, built: [bujal, yitboq]}
     - {name: Bujalyitboq Bujalur, tongue: gloss, built: [Bujalyitboq, Bujalur]}
-    - {name: Gorenyemok, tongue: sowides, built: [goren, yemok]}
+    - {name: Gorenyemok, tongue: sowides, kind: given, built: [goren, yemok]}
     - {name: Gorenyemok Gorenur, tongue: gloss, built: [Gorenyemok, Gorenur]}
-    - {name: Evodlun, tongue: sowides, built: [evod, -lun]}
+    - {name: Evodlun, tongue: sowides, kind: given, built: [evod, -lun]}
     - {name: Evodlun Bujalur, tongue: gloss, built: [Evodlun, Bujalur]}
-    - {name: Khuvanghakhiq, tongue: sowides, built: [khuvan, ghakhiq]}
+    - {name: Khuvanghakhiq, tongue: sowides, kind: given, built: [khuvan, ghakhiq]}
     - {name: Khuvanghakhiq Gorenur, tongue: gloss, built: [Khuvanghakhiq, Gorenur]}
-    - {name: Vuraqlun, tongue: sowides, built: [vuraq, -lun]}
+    - {name: Vuraqlun, tongue: sowides, kind: given, built: [vuraq, -lun]}
     - {name: Vuraqlun Vurakur, tongue: gloss, built: [Vuraqlun, Vurakur]}
-    - {name: Soqritlun, tongue: sowides, built: [soqrit, -lun]}
+    - {name: Soqritlun, tongue: sowides, kind: given, built: [soqrit, -lun]}
     - {name: Soqritlun Soqritur, tongue: gloss, built: [Soqritlun, Soqritur]}
-    - {name: Jiboqlun, tongue: sowides, built: [jiboq, -lun]}
+    - {name: Jiboqlun, tongue: sowides, kind: given, built: [jiboq, -lun]}
     - {name: Jiboqlun Ghotakur, tongue: gloss, built: [Jiboqlun, Ghotakur]}
-    - {name: Voghaltoliz, tongue: sowides, built: [voghal, toliz]}
+    - {name: Voghaltoliz, tongue: sowides, kind: given, built: [voghal, toliz]}
     - {name: Voghaltoliz Ghotakur, tongue: gloss, built: [voghaltoliz, Ghotakur]}
-    - {name: Bujaltoliz, tongue: sowides, built: [bujal, toliz]}
-    - {name: Savaghjilaq, tongue: sowides, built: [savagh, jilaq]}
+    - {name: Bujaltoliz, tongue: sowides, kind: given, built: [bujal, toliz]}
+    - {name: Savaghjilaq, tongue: sowides, kind: given, built: [savagh, jilaq]}
     - {name: Savaghjilaq Savaghur, tongue: gloss, built: [Savaghjilaq, Savaghur]}
-    - {name: Jiboq, tongue: sowides, built: [jiboq]}
-    - {name: Dujar, tongue: sowides, built: [dujar]}
-    - {name: Votri, tongue: sowides, built: [votri]}
-    - {name: Kuyad, tongue: sowides, built: [kuyad]}
-    - {name: Akhaq, tongue: sowides, built: [akhaq]}
-    - {name: Jibun, tongue: sowides, built: [jibun]}
-    - {name: Voyer, tongue: sowides, built: [voyer]}
-    - {name: Tuvaq, tongue: sowides, built: [tuvaq]}
-    - {name: Khelid, tongue: sowides, built: [khelid]}
-    - {name: Jonat, tongue: sowides, built: [jonat]}
-    - {name: Jozul, tongue: sowides, built: [jozul]}
+    - {name: Jiboq, tongue: sowides, kind: place, built: [jiboq]}
+    - {name: Dujar, tongue: sowides, kind: place, built: [dujar]}
+    - {name: Votri, tongue: sowides, kind: place, built: [votri]}
+    - {name: Kuyad, tongue: sowides, kind: place, built: [kuyad]}
+    - {name: Akhaq, tongue: sowides, kind: place, built: [akhaq]}
+    - {name: Jibun, tongue: sowides, kind: place, built: [jibun]}
+    - {name: Voyer, tongue: sowides, kind: place, built: [voyer]}
+    - {name: Tuvaq, tongue: sowides, kind: place, built: [tuvaq]}
+    - {name: Khelid, tongue: sowides, kind: place, built: [khelid]}
+    - {name: Jonat, tongue: sowides, kind: place, built: [jonat]}
+    - {name: Jozul, tongue: sowides, kind: place, built: [jozul]}
     - name: Evurakhaq
       tongue: sowides
       built: [evur, akhaq]

@@ -5954,8 +5954,8 @@ data:
     - {tag: translation, meaning: a name given in the language of these pages}
     - {tag: exonym:<tongue>, meaning: "a name another people gives, in the tongue named"}
   register:
-    - {name: tenlaya, tongue: tenlaya, built: [tenla, -ya]}
-    - {name: tanshe yawa, tongue: tenlaya, built: [tanshe, yawa]}
+    - {name: tenlaya, tongue: tenlaya, kind: place, built: [tenla, -ya]}
+    - {name: tanshe yawa, tongue: tenlaya, kind: place, built: [tanshe, yawa]}
     - {name: chiti hesun, tongue: tenlaya, built: [chiti, hesun]}
     - {name: Burned Village, tongue: translation}
     - {name: loshi opoya, tongue: tenlaya, built: [loshi, opoya]}
@@ -5964,18 +5964,18 @@ data:
     - {name: Breathing Hole, tongue: translation}
     - {name: Spirit Road, tongue: translation}
     - {name: Red Quarry, tongue: translation}
-    - {name: moshentiyu, tongue: tenlaya, built: [moshen, tiyu]}
-    - {name: loshitayu, tongue: tenlaya, built: [loshi, tayu]}
+    - {name: moshentiyu, tongue: tenlaya, kind: given, built: [moshen, tiyu]}
+    - {name: loshitayu, tongue: tenlaya, kind: given, built: [loshi, tayu]}
     - {name: shiwetuta, tongue: tenlaya, built: [shiwe, tuta]}
     - {name: yashkiwoya, tongue: tenlaya, built: [yashki, woya]}
     - {name: skumawinte, tongue: tenlaya, built: [skuma, winte]}
     - {name: tenlatuta, tongue: tenlaya, built: [tenla, tuta]}
     - {name: hetantayu, tongue: tenlaya, built: [hetan, tayu]}
     - {name: wonatuta, tongue: tenlaya, built: [wona, tuta]}
-    - {name: kuntonwiwan, tongue: tenlaya, built: [kunton, wiwan]}
-    - {name: keshunwinte, tongue: tenlaya, built: [keshun, winte]}
+    - {name: kuntonwiwan, tongue: tenlaya, kind: given, built: [kunton, wiwan]}
+    - {name: keshunwinte, tongue: tenlaya, kind: given, built: [keshun, winte]}
     - {name: hetansawi, tongue: tenlaya, built: [hetan, sawi]}
-    - {name: kanwesawi, tongue: tenlaya, built: [kanwe, sawi]}
+    - {name: kanwesawi, tongue: tenlaya, kind: given, built: [kanwe, sawi]}
     - {name: moshawiwe, tongue: tenlaya, built: [mosha, wiwe]}
     - {name: tashunipo, tongue: tenlaya, built: [tashu, nipo]}
     - {name: tansheyawo, tongue: tenlaya, built: [tanshe, yawo]}
@@ -5986,21 +5986,21 @@ data:
     - {name: hetanya, tongue: tenlaya, built: [hetan, -ya]}
     - {name: wehiya, tongue: tenlaya, built: [wehi, -ya]}
     - {name: tosheya, tongue: tenlaya, built: [toshe, -ya]}
-    - {name: hesun shewan, tongue: tenlaya, built: [hesun, shewan]}
+    - {name: hesun shewan, tongue: tenlaya, kind: place, built: [hesun, shewan]}
     - {name: Village River, tongue: translation}
-    - {name: wehi oshte, tongue: tenlaya, built: [wehi, oshte]}
+    - {name: wehi oshte, tongue: tenlaya, kind: place, built: [wehi, oshte]}
     - {name: Cairn Plain, tongue: translation}
-    - {name: wato tenla, tongue: tenlaya, built: [wato, tenla]}
+    - {name: wato tenla, tongue: tenlaya, kind: place, built: [wato, tenla]}
     - {name: Long Grass, tongue: translation}
-    - {name: potonta yunto, tongue: tenlaya, built: [potonta, yunto]}
+    - {name: potonta yunto, tongue: tenlaya, kind: place, built: [potonta, yunto]}
     - {name: Root Fields, tongue: translation}
-    - {name: kopen mokin, tongue: tenlaya, built: [kopen, mokin]}
+    - {name: kopen mokin, tongue: tenlaya, kind: place, built: [kopen, mokin]}
     - {name: Flint Hill, tongue: translation}
-    - {name: henu shewan, tongue: tenlaya, built: [henu, shewan]}
+    - {name: henu shewan, tongue: tenlaya, kind: place, built: [henu, shewan]}
     - {name: The Forks, tongue: translation}
-    - {name: kunton toshe, tongue: tenlaya, built: [kunton, toshe]}
+    - {name: kunton toshe, tongue: tenlaya, kind: place, built: [kunton, toshe]}
     - {name: Thunder Cliff, tongue: translation}
-    - {name: hiye spito, tongue: tenlaya, built: [hiye, spito]}
+    - {name: hiye spito, tongue: tenlaya, kind: place, built: [hiye, spito]}
     - {name: Falling Water, tongue: translation}
     - {name: nipan heshehin, tongue: tenlaya, built: [nipan, heshehin]}
     - {name: "Earth's Breath", tongue: translation}
@@ -6012,20 +6012,20 @@ data:
     - {name: Winter the Meat Spoiled, tongue: translation}
     - {name: wenpuntayu, tongue: tenlaya, built: [wenpun, tayu]}
     - {name: ukanatuta, tongue: tenlaya, built: [ukana, tuta]}
-    - {name: shewantiyu, tongue: tenlaya, built: [shewan, tiyu]}
-    - {name: loshiwinte, tongue: tenlaya, built: [loshi, winte]}
-    - {name: mahintayu, tongue: tenlaya, built: [mahin, tayu]}
+    - {name: shewantiyu, tongue: tenlaya, kind: given, built: [shewan, tiyu]}
+    - {name: loshiwinte, tongue: tenlaya, kind: given, built: [loshi, winte]}
+    - {name: mahintayu, tongue: tenlaya, kind: given, built: [mahin, tayu]}
     - {name: yashkituta, tongue: tenlaya, built: [yashki, tuta]}
     - {name: kiyawatayu, tongue: tenlaya, built: [kiyawa, tayu]}
     - {name: skumatiyu, tongue: tenlaya, built: [skuma, tiyu]}
     - {name: kiyawasawi, tongue: tenlaya, built: [kiyawa, sawi]}
-    - {name: kanwewiwe, tongue: tenlaya, built: [kanwe, wiwe]}
+    - {name: kanwewiwe, tongue: tenlaya, kind: given, built: [kanwe, wiwe]}
     - {name: mitenwiwan, tongue: tenlaya, built: [miten, wiwan]}
-    - {name: tashusawi, tongue: tenlaya, built: [tashu, sawi]}
-    - {name: kohanipo, tongue: tenlaya, built: [koha, nipo]}
-    - {name: toshewiwan, tongue: tenlaya, built: [toshe, wiwan]}
-    - {name: kuntonsawi, tongue: tenlaya, built: [kunton, sawi]}
-    - {name: hetanwinte, tongue: tenlaya, built: [hetan, winte]}
+    - {name: tashusawi, tongue: tenlaya, kind: given, built: [tashu, sawi]}
+    - {name: kohanipo, tongue: tenlaya, kind: given, built: [koha, nipo]}
+    - {name: toshewiwan, tongue: tenlaya, kind: given, built: [toshe, wiwan]}
+    - {name: kuntonsawi, tongue: tenlaya, kind: given, built: [kunton, sawi]}
+    - {name: hetanwinte, tongue: tenlaya, kind: given, built: [hetan, winte]}
     - {name: kopenya, tongue: tenlaya, built: [kopen, -ya]}
     - {name: kiyawaya, tongue: tenlaya, built: [kiyawa, -ya]}
     - {name: wonaya, tongue: tenlaya, built: [wona, -ya]}

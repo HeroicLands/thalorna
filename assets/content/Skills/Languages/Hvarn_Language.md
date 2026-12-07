@@ -4520,33 +4520,33 @@ data:
     - {tag: hvarn, meaning: a Hvarn name, language: skill-hvarnlng}
     - {tag: translation, meaning: a name given in the language of these pages}
   register:
-    - {name: Hevrel, tongue: hvarn}
-    - {name: Tsevrel, tongue: hvarn}
-    - {name: Rhanvi, tongue: hvarn}
-    - {name: Delzh, tongue: hvarn}
-    - {name: Vurn, tongue: hvarn}
-    - {name: Shemli, tongue: hvarn}
-    - {name: Berdnu, tongue: hvarn}
-    - {name: Zhavel, tongue: hvarn}
-    - {name: Ourn, tongue: hvarn}
-    - {name: Klemsi, tongue: hvarn}
+    - {name: Hevrel, tongue: hvarn, kind: given}
+    - {name: Tsevrel, tongue: hvarn, kind: given}
+    - {name: Rhanvi, tongue: hvarn, kind: given}
+    - {name: Delzh, tongue: hvarn, kind: given}
+    - {name: Vurn, tongue: hvarn, kind: given}
+    - {name: Shemli, tongue: hvarn, kind: given}
+    - {name: Berdnu, tongue: hvarn, kind: given}
+    - {name: Zhavel, tongue: hvarn, kind: given}
+    - {name: Ourn, tongue: hvarn, kind: given}
+    - {name: Klemsi, tongue: hvarn, kind: given}
     - {name: Rhevzhen, tongue: hvarn}
     - {name: Tudzelv, tongue: hvarn}
-    - {name: Venesh, tongue: hvarn}
-    - {name: Melerhu, tongue: hvarn}
-    - {name: Dzorin, tongue: hvarn}
-    - {name: Habvern, tongue: hvarn}
-    - {name: Sulzhe, tongue: hvarn}
-    - {name: Termen, tongue: hvarn}
-    - {name: Ovru, tongue: hvarn}
-    - {name: Rhistne, tongue: hvarn}
+    - {name: Venesh, tongue: hvarn, kind: given}
+    - {name: Melerhu, tongue: hvarn, kind: given}
+    - {name: Dzorin, tongue: hvarn, kind: given}
+    - {name: Habvern, tongue: hvarn, kind: given}
+    - {name: Sulzhe, tongue: hvarn, kind: given}
+    - {name: Termen, tongue: hvarn, kind: given}
+    - {name: Ovru, tongue: hvarn, kind: given}
+    - {name: Rhistne, tongue: hvarn, kind: given}
     - {name: Tsedvern, tongue: hvarn}
     - {name: Rhonzhel, tongue: hvarn}
-    - {name: Klemverd, tongue: hvarn}
+    - {name: Klemverd, tongue: hvarn, kind: byname}
     - {name: Hvurnash, tongue: hvarn}
-    - {name: Dzelbern, tongue: hvarn}
-    - {name: Vrestun, tongue: hvarn}
-    - {name: Shulner, tongue: hvarn}
+    - {name: Dzelbern, tongue: hvarn, kind: byname}
+    - {name: Vrestun, tongue: hvarn, kind: byname}
+    - {name: Shulner, tongue: hvarn, kind: given}
     - {name: Wet Step, tongue: translation}
     - {name: Butter Stone, tongue: translation}
     - {name: Knee, tongue: translation}
@@ -4573,7 +4573,7 @@ data:
     - {name: Hvarn Adventurer's Guide, tongue: translation}
     - {name: Hvarn Language, tongue: translation}
     - {name: Hvarn Lexicon, tongue: translation}
-    - {name: Nurvharn, tongue: hvarn}
+    - {name: Nurvharn, tongue: hvarn, kind: place}
     - {name: Reach-guide, tongue: translation}
     - {name: Roadwalker, tongue: translation}
     - {name: Storm-Reader, tongue: translation}
@@ -4582,12 +4582,12 @@ data:
     - {name: Turn-keeper, tongue: translation}
     - {name: Unhoused, tongue: translation}
     - {name: Winter-speaker, tongue: translation}
-    - {name: Hvolvern, tongue: hvarn, built: [hvol, vern]}
+    - {name: Hvolvern, tongue: hvarn, kind: place, built: [hvol, vern]}
     - {name: Lunvharn, tongue: hvarn, built: [lun, vharn]}
     - {name: The Cave Houses, tongue: translation}
-    - {name: Vrundelv, tongue: hvarn, built: [vrun, delv]}
+    - {name: Vrundelv, tongue: hvarn, kind: place, built: [vrun, delv]}
     - {name: The Old Door, tongue: translation}
-    - {name: Mulvern, tongue: hvarn, built: [mulv, vern]}
+    - {name: Mulvern, tongue: hvarn, kind: place, built: [mulv, vern]}
     - {name: The Empty House, tongue: translation}
   retired:
     - {form: Tudra, instead: Tudzelv, why: "an Earth word, in the name lists"}
