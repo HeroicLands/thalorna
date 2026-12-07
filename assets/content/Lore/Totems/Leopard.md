@@ -32,4 +32,4 @@ Minor Trait ([[thalorna-note-trauma-indpndnt|Independent]])
 : Follows their own path with quiet confidence, comfortable walking alone and unbothered by the opinions of others.
 
 Major Disorder ([[thalorna-note-trauma-avoidant|Avoidant]])
-: Increasingly eccentric and strange in their habits and thinking, drifting further from others into a world of peculiar beliefs and behaviors.
+: Hides ever further from the eyes of others for fear of judgment, slipping away from every gathering and new venture until they live out of sight, alone and doubting their own worth.

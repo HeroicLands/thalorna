@@ -32,4 +32,4 @@ Minor Trait ([[thalorna-note-trauma-calm|Calm]])
 : Unhurried and composed, keeping their feelings well hidden beneath a still surface and rarely letting others see what lies beneath.
 
 Major Disorder ([[thalorna-note-trauma-avoidant|Avoidant]])
-: Withdraws from others behind a wall of silence, harboring quiet resentment that surfaces as subtle sabotage and passive hostility.
+: Withdraws from others behind a wall of silence, so afraid of rejection and reproach that they lie still and unseen, shunning company and every new venture while loneliness and self-doubt deepen.

@@ -32,4 +32,4 @@ Minor Trait ([[thalorna-note-trauma-reticent|Reticent]])
 : Keeps their own counsel, revealing little and preferring to watch and wait rather than show their hand too soon.
 
 Major Disorder ([[thalorna-note-trauma-obsssv|Obsessive]])
-: A patient and calculating predator who stalks opportunities to manipulate and exploit others, devoid of empathy and driven solely by a hunger for control and gain.
+: Fixed on the perfect moment and the perfect strike, lying in wait without end, reworking every plan and detail and unable to act or rest until everything is exactly right.
