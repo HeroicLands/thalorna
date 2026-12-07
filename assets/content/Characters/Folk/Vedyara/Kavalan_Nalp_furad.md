@@ -12,7 +12,7 @@ data:
   occupation: Speaker at the Gate
   lore: []
   culture: khazariclt
-  homes: [hvolvern]
+  homes: [{ref: hvolvern, secret: true}]
   affiliations: {talgnugarhld: {rank: 3, office: [Elder of a House, Speaker at the Gate]}}
   socialTies: {being-hamaktlghnth: friend, being-darakhtnvgrz: rival}
   gender: male
@@ -61,7 +61,7 @@ sohl:
     - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 20}}
     - {model: skill-khazarlng, system: {masteryLevelBase: 82}}
     - {model: skill-drthrkscrpt, system: {masteryLevelBase: 58}}
-    - {model: skill-hvarnlng, system: {masteryLevelBase: 62}}
+    - {model: {ref: skill-hvarnlng, secret: true}, system: {masteryLevelBase: 62}}
   system:
     body:
       structure:

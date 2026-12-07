@@ -12,7 +12,7 @@ data:
   occupation: Warden of the Watch
   lore: []
   culture: khazariclt
-  homes: [hvolvern]
+  homes: [{ref: hvolvern, secret: true}]
   affiliations: {talgnugarhld: {rank: 3, office: [Elder of a House, Warden of the Watch]}}
   socialTies: {being-kavalannlpfrd: rival, being-hamaktlghnth: rival}
   gender: female

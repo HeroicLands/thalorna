@@ -12,7 +12,7 @@ data:
   occupation: Master of Works
   lore: []
   culture: khazariclt
-  homes: [hvolvern]
+  homes: [{ref: hvolvern, secret: true}]
   affiliations: {talgnugarhld: {rank: 3, office: [Elder of a House, Master of Works]}}
   socialTies: {being-kavalannlpfrd: friend, being-darakhtnvgrz: rival}
   gender: female

@@ -48,7 +48,7 @@ data:
   settlements:
     - settlement: The Valley Hearths
       polity: affiliation-talgnugarhld
-      location: place-hvolvern
+      location: {ref: place-hvolvern, secret: true}
       type: village
       fortification: null
       stronghold: null
@@ -61,7 +61,7 @@ data:
   parents: []
   relations: {}
   packFolder: vedyara
-sohl: {system: {commonSkills: [khazarlng, hvarnlng]}}
+sohl: {system: {commonSkills: [khazarlng, {ref: hvarnlng, secret: true}]}}
 ---
 
 ## Overview {#overview}
