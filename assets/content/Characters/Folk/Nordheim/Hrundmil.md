@@ -3,7 +3,7 @@ shortcode: hrundmyl
 name: {full: Hrundmil, en: [Elder Hrundmil]}
 type: being
 subType: npc
-description: The elder and leader of the village Tvilgorv the Reforged saved.
+description: The elder of the songs of the Heroes of Asguard who leads the village Tvilgorv the Reforged saves.
 tags: [generated, draft]
 data:
   icon: icon-person
@@ -16,8 +16,8 @@ data:
   affiliations: {}
   gender: male
   species: humanflk
-  born: "667.167"
-  died: null
+  born: unknown
+  died: unknown
   height: 5' 9"
   weight: 182 lbs
   frame: heavy
@@ -38,8 +38,10 @@ data:
 
 # Appearance {#appearance}
 
-Hrundmil is a 52-year-old man who stands 5'9" tall with a heavy build. He has pale skin, weathered complexion, red hair, and brown eyes.
+Hrundmil is a man who stands 5'9" tall with a heavy build. He has pale skin, weathered complexion, red hair, and brown eyes.
 
 # Dossier {#dossier}
 
 Hrundmil is the elder and leader of the village [[being-tvlgrvrfrgd|Tvilgorv the Reforged]] saved. He has declared Tvilgorv a friend of his people despite the warrior's monstrous appearance, and provides shelter and supplies when needed.
+
+Hrundmil is a figure of the songs of the [[doc-heroessgrd|Heroes of Asguard]].

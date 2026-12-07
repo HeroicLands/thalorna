@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 3}, eidgar: {rank: 1}}
+  affiliations: {}
   gender: male
   species: humanflk
   born: unknown
+  died: unknown
   height: 6'
   weight: 210 lbs
   frame: heavy
@@ -403,6 +404,8 @@ Krildthann's defense is very hard to break: he reads an opponent's attacks early
 **Jarl [[being-vruldorvthec|Vruldorv the Cruel]]**—A tyrant who views Krildthann's protection of the weak as an implicit challenge to his authority and has declared him an outlaw in his territory.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}. In the present, the gate-wardens of [[place-driskborg|Draskborg]] open the gate in his name.
 
 The Unbreakable Shield
 : Krildthann's blessed shield has developed a crack for the first time. The priests of [[affiliation-eidgar|Eidgar]] believe it is a sign that the god is testing Krildthann's faith, or that a great evil is approaching that even divine protection cannot fully withstand.

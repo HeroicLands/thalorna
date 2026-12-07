@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 3}, velgrimur: {rank: 1}}
+  affiliations: {}
   gender: male
   species: humanflk
   born: unknown
+  died: unknown
   height: 5' 9"
   weight: 170 lbs
   frame: medium
@@ -401,6 +402,8 @@ Dvirnmil is a master of disguise, forgery, and social engineering. He can talk h
 **Captain [[being-dvalgmyl|Dvalgmil]] of the [City Watch]{.name data-type="affiliation"}**—A dogged lawman who has been pursuing Dvirnmil for years and has come closer to catching him than anyone else.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}. In the present, the Underworld Guild of [[place-gnaldurholm|Gnaldurholm]] boasts that the songs make Dvirnmil one of its own.
 
 The Impossible Heist
 : Dvirnmil has been hired to steal an artifact from a vault considered impenetrable. The job is a setup—but for whom?

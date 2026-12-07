@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 3}, svartbrandur: {rank: 1}}
+  affiliations: {}
   gender: male
   species: humanflk
   born: unknown
+  died: unknown
   height: 6' 1"
   weight: 240 lbs
   frame: massive
@@ -404,6 +405,8 @@ Vruthvir's smithing skill is famous; weapons and armor from his forge are prized
 [Knirvmil the Envious]{.name data-type="being/npc"}—A rival blacksmith who has spread rumors that Vruthvir's work is enchanted through forbidden rituals rather than skill, hoping to discredit him and steal his clients.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}.
 
 The Masterwork
 : Vruthvir has located a vein of star-metal deep in giant territory that could allow him to forge his ultimate creation. He needs an escort to reach the deposit and protect him while he works.

@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 3}, thrunvald: {rank: 1}}
+  affiliations: {}
   gender: male
   species: humanflk
   born: unknown
+  died: unknown
   height: 6' 3"
   weight: 230 lbs
   frame: heavy
@@ -404,6 +405,8 @@ Skalforv's strength is prodigious, and he is a master of the warhammer. Storms s
 **Jarl [[being-skraldvirsna|Skraldvir Snarvumak]]**—A prideful lord who once challenged Skalforv to a holmgang and was humiliated. He now works to undermine Skalforv's reputation and deny him shelter in his lands.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}. In the present, the households of [[place-ralthvik|Ralthvík]] keep the widow's keel fitted for a just quarrel against sea raiders, and its keeper is [[being-hvrnmndklwrght|Hvarnmund Keelwright]].
 
 The Serpent's Return
 : The sea serpent did not truly die. Fishermen report seeing its shadow beneath the waves, larger than before. Skalforv must prepare for a rematch he may not survive.

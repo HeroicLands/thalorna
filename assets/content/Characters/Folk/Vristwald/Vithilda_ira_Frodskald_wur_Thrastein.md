@@ -13,7 +13,7 @@ data:
   lore: []
   culture: varokhiclt
   homes: [thrastein]
-  affiliations: {vrystwldtrbs: {rank: 4, office: Weskár}}
+  affiliations: {vrystwldtrbs: {rank: 4}, vrystwldvlgcncl: {rank: 1, office: Weskár}}
   gender: female
   species: humanflk
   born: "674.20"

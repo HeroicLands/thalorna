@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 3}, odvar: {rank: 1}}
+  affiliations: {}
   gender: female
   species: humanflk
   born: unknown
+  died: unknown
   height: 5' 7"
   weight: 160 lbs
   frame: medium
@@ -404,6 +405,8 @@ Hvilgthira is a formidable warrior whose runic shield provides both physical and
 **Hersvald [Gnurthmil Gnirthvirsen]{.name data-type="being/npc"}**—A powerful northern lord who believes women should not bear arms or practice the runes. He has publicly declared Hvilgthira an abomination and has forbidden her from entering his lands.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}.
 
 The Warlock's Return
 : Strange signs suggest that Svulthorv's banishment may not have been permanent. Villagers near the site of his defeat report hearing whispers in the dark and seeing shadows that move against the wind. Hvilgthira needs allies to investigate before the warlock can rebuild his power.

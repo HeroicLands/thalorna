@@ -16,6 +16,7 @@ data:
   gender: female
   species: humanflk
   born: unknown
+  died: unknown
   height: 5' 5"
   weight: 130 lbs
   frame: light
@@ -406,6 +407,8 @@ Since absorbing the Heart of the Firstborn, Gnuldurthira possesses strength and 
 [Mótefnir's Warden]{.name data-type="being/creature"}—A powerful entity left behind to guard Mótefnir's laboratories. It views Gnuldurthira's theft of the Heart of the Firstborn as an unforgivable transgression and relentlessly pursues her.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}.
 
 The Forsaken Children
 : Gnuldurthira's visions have led her to a settlement where Mótefnir's abandoned creations are being enslaved and used as forced labor. She must liberate them while confronting her own feelings about belonging and identity.

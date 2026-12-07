@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 3}, frodvin: {rank: 3}}
+  affiliations: {}
   gender: female
   species: humanflk
   born: unknown
+  died: unknown
   height: 5' 7"
   weight: 165 lbs
   frame: heavy
@@ -405,6 +406,8 @@ Mirvrinna knows farming thoroughly and believes that Frodvin blesses her work; c
 **Jarl [[being-glirvir|Glirvir]]'s Tax Collectors**—A lord who imposes crushing taxes on the villages Mirvrinna serves, deliberately keeping them dependent and hungry. He views Mirvrinna's efforts to improve their harvests as a threat to his control.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}. In the present, the keepers of the stones at [[place-vyldvangur|Vuldvangur]] count her among their own and keep the rites where she prayed in a dry year.
 
 The Poisoned Harvest
 : A village's entire harvest has been tainted with a magical poison that causes madness in those who eat it. Mirvrinna must find the source and a cure before the stored grain runs out and starvation sets in.

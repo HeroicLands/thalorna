@@ -27,13 +27,13 @@ The one quarrel Braldheim takes to the ting more than any other settlement its s
 
 ## The Howe
 
-The [[affiliation-grimvar|Grimvar]] keep [[miscgear-crwnwyrm|the Crown of the Wyrm]] in a howe at Braldheim, and a priest of [[affiliation-frodvin|Frodvin]] walked between Braldheim and [[place-malstead|Málstead]] to seek peace between the Grimvar and the [[affiliation-hrafanvar|Hrafanvar]]. [[lore-mlgnahstry|Histories and Legends of Malagna]] tells the story of the howe and the wergild.
+The [[affiliation-grimvar|Grimvar]] keep [[miscgear-crwnwyrm|the Crown of the Wyrm]] in a howe at Braldheim, and the clan's jarl, [[being-mrvthnglrvndk|Marvthann Glurvendik]], lives beside it. A priest of [[affiliation-frodvin|Frodvin]] walked between Braldheim and [[place-malstead|Málstead]] to seek peace between the Grimvar and the [[affiliation-hrafanvar|Hrafanvar]]. [[lore-mlgnahstry|Histories and Legends of Malagna]] tells the story of the howe and the wergild.
 
 ## The Present {#present}
 
 Braldheim works charcoal through the autumn cutting. Households cut, bank and burn wood down slow, and the carts take it to the shipyards and to the forges at [[place-gnarthborg|Gnarthborg]], while [[being-glrvrnstrmrt|Glirvrinna Snarvumak]] sews the tents and hide-coverings that keep a charcoal-burner's camp dry. A neighbor who finds a cold hearth asks the house why before asking anything else.
 
-No hersvald or landvordur keeps a seat here, and the district's officers stop on their circuit from Gnarthborg. The boundary dispute over cutting rights in the forest is what the ting hears most from the settlement. The [[affiliation-grimvar|Grimvar]] keep [[miscgear-crwnwyrm|the Crown of the Wyrm]] in the howe, and [[lore-mlgnahstry|Histories and Legends of Malagna]] tells the story of the howe and the wergild.
+No hersvald or landvordur keeps a seat here, and the district's officers stop on their circuit from Gnarthborg. The boundary dispute over cutting rights in the forest is what the ting hears most from the settlement. The [[affiliation-grimvar|Grimvar]] keep [[miscgear-crwnwyrm|the Crown of the Wyrm]] in the howe, their jarl [[being-mrvthnglrvndk|Marvthann Glurvendik]] lives at Braldheim and speaks for the clan at the ting, and [[lore-mlgnahstry|Histories and Legends of Malagna]] tells the story of the howe and the wergild.
 
 ## See Also {#see-also}
 

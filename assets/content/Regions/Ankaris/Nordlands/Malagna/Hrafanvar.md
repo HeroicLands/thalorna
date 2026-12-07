@@ -43,7 +43,7 @@ The Hrafanvar keep their half of a split oath-stave, and they say the stave stil
 
 ## How It Is Ruled {#how-it-is-ruled}
 
-The Hrafanvar are one of the two great clans of [[place-malagna|Malagna]] and stand under the crown at [[place-gnarthborg|Gnarthborg]] like every other. A jarl speaks for the clan. When a priest of [[affiliation-frodvin|Frodvin]] walked between [[place-braldheim|Braldheim]] and [[place-malstead|Málstead]] to seek peace, both jarls marked the stave, one half for each clan.
+The Hrafanvar are one of the two great clans of [[place-malagna|Malagna]] and stand under the crown at [[place-gnarthborg|Gnarthborg]] like every other. A jarl speaks for the clan, and the Hrafanvar jarl is [[being-sklthrvvrthdrk|Skalthorv Vruthidrok]], who holds the Málstead province by the king's grant. When a priest of [[affiliation-frodvin|Frodvin]] walked between [[place-braldheim|Braldheim]] and [[place-malstead|Málstead]] to seek peace in the quarrel's first generation, both jarls of that day marked the stave, one half for each clan.
 
 ## The Present Quarrel {#present}
 
@@ -86,6 +86,9 @@ Holds
 
 [[affiliation-grimvar|Grimvar]]
 : the other great clan of Malagna
+
+[[being-sklthrvvrthdrk|Skalthorv Vruthidrok]]
+: the jarl who speaks for the clan
 
 [[lore-mlgnahstry|Histories and Legends of Malagna]]
 : both accounts of the wergild and the Crown

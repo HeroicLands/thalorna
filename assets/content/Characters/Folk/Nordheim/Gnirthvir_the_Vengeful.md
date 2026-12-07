@@ -3,7 +3,7 @@ shortcode: gnirthvirthe
 name: {full: Gnirthvir the Vengeful, en: [Jarl Gnirthvir the Vengeful, Jarl Gnirthvir]}
 type: being
 subType: npc
-description: The jarl from whom Dvulginda Shadow-Walker stole the Crown of Ages.
+description: The jarl of the songs of the Heroes of Asguard from whom Dvulginda Shadow-Walker steals the Crown of Ages.
 tags: [generated, draft]
 data:
   icon: icon-person
@@ -16,8 +16,8 @@ data:
   affiliations: {}
   gender: male
   species: humanflk
-  born: "681.184"
-  died: null
+  born: unknown
+  died: unknown
   height: 6' 0"
   weight: 194 lbs
   frame: heavy
@@ -38,8 +38,10 @@ data:
 
 # Appearance {#appearance}
 
-Gnirthvir the Vengeful is a 38-year-old man who stands 6'0" tall with a heavy build. He has light skin, weathered complexion, red hair, and gray eyes.
+Gnirthvir the Vengeful is a man who stands 6'0" tall with a heavy build. He has light skin, weathered complexion, red hair, and gray eyes.
 
 # Dossier {#dossier}
 
 Gnirthvir the Vengeful is the jarl from whom [[being-dvlgyndshdwwlkr|Dvulginda Shadow-Walker]] stole the [Crown of Ages]{.name data-type="miscgear"}. He has dedicated considerable resources to finding and punishing Dvulginda.
+
+Gnirthvir the Vengeful is a figure of the songs of the [[doc-heroessgrd|Heroes of Asguard]].

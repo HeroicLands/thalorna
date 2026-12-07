@@ -3,7 +3,7 @@ shortcode: vrathannskal
 name: {full: Vrathann Skalfidrok, en: [Jarl Vrathann Skalfidrok]}
 type: being
 subType: npc
-description: A rival clan leader who views Skrilmil Stormborn's unification efforts as a threat to his own power.
+description: A rival clan leader of the songs of the Heroes of Asguard who views Skrilmil Stormborn's unification efforts as a threat to his own power.
 tags: [generated, draft]
 data:
   icon: icon-person
@@ -16,8 +16,8 @@ data:
   affiliations: {}
   gender: male
   species: humanflk
-  born: "693.240"
-  died: null
+  born: unknown
+  died: unknown
   height: 6' 3"
   weight: 170 lbs
   frame: light
@@ -38,8 +38,10 @@ data:
 
 # Appearance {#appearance}
 
-Vrathann Skalfidrok is a 26-year-old man who stands 6'3" tall with a light build. He has pale skin, smooth complexion, dark brown hair, and gray eyes.
+Vrathann Skalfidrok is a man who stands 6'3" tall with a light build. He has pale skin, smooth complexion, dark brown hair, and gray eyes.
 
 # Dossier {#dossier}
 
 Vrathann Skalfidrok is a rival clan leader who views [[being-skrldmylstrmbrn|Skrilmil Stormborn]]'s unification efforts as a threat to his own power. He has been building alliances with other jarls to oppose Skrilmil.
+
+Vrathann Skalfidrok is a figure of the songs of the [[doc-heroessgrd|Heroes of Asguard]].

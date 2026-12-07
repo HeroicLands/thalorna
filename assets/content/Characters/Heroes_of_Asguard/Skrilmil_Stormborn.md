@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 4, office: Hersvald}, thrunvald: {rank: 1}}
+  affiliations: {}
   gender: male
   species: humanflk
   born: unknown
+  died: unknown
   height: 6' 1"
   weight: 220 lbs
   frame: heavy
@@ -404,6 +405,8 @@ Skrilmil is a natural leader whose presence on the battlefield can turn the tide
 [The Winter Witch]{.name data-type="being/npc"}—A mysterious sorceress who claims the storms that beset Skrilmil's village were her doing, not Thrunvald's test. She hints at darker plans for the northern lands.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}.
 
 The Great Moot
 : Skrilmil has called a gathering of all the northern jarls to discuss unification. Political intrigue, assassination attempts, and old grudges threaten to derail the proceedings. The party must help Skrilmil through the moot and keep him alive.

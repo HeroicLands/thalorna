@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 3}, frodvin: {rank: 3}}
+  affiliations: {}
   gender: female
   species: humanflk
   born: unknown
+  died: unknown
   height: 5' 6"
   weight: 140 lbs
   frame: medium
@@ -395,7 +396,7 @@ Brildselda heals with a deep knowledge of herblore and medicine and with a divin
 
 ### Patrons
 
-[The Temple of Frodvin at Frodfjall]{.name data-type="place/structure"}—The temple at the sacred mountain of [[place-frodfjall|Frodfjall]] considers Brildselda their most gifted healer and provides her with supplies, training, and access to their most closely guarded healing knowledge.
+[The Temple of Frodvin at Frodfjall]{.name data-type="place/structure"}—The temple at the sacred mountain of [[place-frodfjall|Frodfjall]] considers Brildselda its most gifted healer and provides her with supplies, training, and access to its most closely guarded healing knowledge.
 
 [The Widows' Circle]{.name data-type="affiliation"}—An informal network of women across the northern settlements who have lost family to war. They shelter and supply Brildselda during her travels in exchange for her healing services.
 
@@ -406,6 +407,8 @@ Brildselda heals with a deep knowledge of herblore and medicine and with a divin
 [The Blood Cult of Svartbrandur]{.name data-type="affiliation/faithtradition"}—An extremist faction within [[affiliation-svartbrandur|Svartbrandur's faith]] that believes healing the land prevents the necessary purification by fire. They consider Brildselda a heretic against the natural order.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}. In the present, the healers of the Temple of Frodvin at [[place-frodfjall|Frodfjall]] keep the mountain's knowledge of healing and count Brildselda the most gifted of their line.
 
 The Plague Bearer
 : A mysterious illness is spreading through the northern settlements, and Brildselda's healing powers are the only thing slowing its advance. The disease has an unnatural origin, and tracking it to its source will require venturing into dangerous territory.

@@ -16,6 +16,7 @@ data:
   gender: male
   species: humanflk
   born: unknown
+  died: unknown
   height: 6' 2"
   weight: 260 lbs
   frame: massive
@@ -403,6 +404,8 @@ Tvilgorv's reforged body is extraordinarily powerful, combining human martial sk
 [The Collector]{.name data-type="being/npc"}—A mysterious figure who captures and studies Mótefnir's transformed creations. The Collector has been tracking Tvilgorv and intends to add him to their collection, dead or alive.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}.
 
 The Man Within
 : Tvilgorv has discovered a ritual that might separate his human essence from the Dreadspawn parts of his nature, but the process could kill him or create two separate beings. He needs help gathering the components and protecting him during the ritual.

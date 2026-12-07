@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 3}, frodvin: {rank: 1}}
+  affiliations: {}
   gender: male
   species: humanflk
   born: unknown
+  died: unknown
   height: 6'
   weight: 210 lbs
   frame: heavy
@@ -395,7 +396,7 @@ Bruldorv's connection to the earth gives him an intuitive understanding of agric
 
 [The Grove-Keepers of Frodvin]{.name data-type="affiliation"}—A network of priests and druids who tend sacred groves throughout the northern lands. They recognize Bruldorv's special connection to Frodvin and provide him with knowledge, supplies, and ritual support.
 
-**The jarl of [[place-hvulgdal|Hvulgdal]]**—In the songs, a wise ruler who values Bruldorv's counsel on agricultural matters and gives him authority over the management of the dale's harvests.
+**The jarl of [[place-hvulgdal|Hvulgdal]]**—A wise ruler who values Bruldorv's counsel on agricultural matters and gives him authority over the management of the dale's harvests.
 
 ### Enemies
 
@@ -404,6 +405,8 @@ Bruldorv's connection to the earth gives him an intuitive understanding of agric
 [[being-svlthsldashnmdn|Svilthselda Ashenmaiden]]—Though Svilthselda serves [[affiliation-svartbrandur|Svartbrandur]] with nobler intentions than most, her belief in purifying fire sets her against Bruldorv, who works for growth and nurture. Their philosophical conflict has led to tense confrontations.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}. In the present, the steward of the dale's harvests at [[place-hvulgdal|Hvulgdal]] is [[being-flrnrvsdkpr|Flirnorv Seedkeeper]].
 
 The Dying Grove
 : One of Frodvin's sacred groves is withering for no apparent reason. Bruldorv must discover the source of the corruption before it spreads to the surrounding farmland.

@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 3}, velgrimur: {rank: 1}}
+  affiliations: {}
   gender: male
   species: humanflk
   born: unknown
+  died: unknown
   height: 5' 10"
   weight: 175 lbs
   frame: medium
@@ -396,13 +397,15 @@ Skulfmil's oratory is supernaturally persuasive; his words can stir emotions, ch
 
 ### Enemies
 
-**The Rulers of [[place-tvurnholm|Tvurnholm]]**—The city's governing council has placed the largest bounty in northern history on Skulfmil's head, dead or alive.
+**The Rulers of [[place-tvurnholm|Tvurnholm]]**—The city's governing council places the largest bounty in northern history on Skulfmil's head, dead or alive.
 
 [The Order of Stability]{.name data-type="affiliation"}—A secretive organization dedicated to maintaining the existing social order. They view Skulfmil as one of the most dangerous individuals in the north and employ agents specifically tasked with silencing him.
 
 [[being-knlthnlwgvr|Knalthann Lawgiver]]—The champion of law sees Skulfmil's work as destructive anarchy that leaves ordinary people worse off than before. Their philosophical opposition is deeply personal for both men.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}. In the present, the council of [[place-tvurnholm|Tvurnholm]] reads his bounty into its rolls at every new year, and its registrar [[being-hvlgthrdvrnmk|Hvalgthira Dvurnumak]] keeps those rolls.
 
 The City That Burned
 : A city that Skulfmil destabilized years ago has descended into warlord rule that is far worse than the government he helped overthrow. He must face the consequences of his actions and decide whether to help—or move on as he always does.

@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 3}, eidgar: {rank: 1}}
+  affiliations: {}
   gender: male
   species: humanflk
   born: unknown
+  died: unknown
   height: 5' 11"
   weight: 185 lbs
   frame: medium
@@ -393,7 +394,7 @@ Vraldorv's left-handed fighting style is unorthodox and catches many opponents o
 
 ### Patrons
 
-The [[affiliation-crtfjstctlgt|Court of Justice at Logthul]]—The oldest seat of law in the northern territories, in [[place-logthul|Logthul]], where Vraldorv has been granted permanent standing as an itinerant judge with authority across clan boundaries.
+The [[affiliation-crtfjstctlgt|Court of Justice at Logthul]]—The oldest seat of law in the northern territories, in [[place-logthul|Logthul]], where Vraldorv is granted permanent standing as an itinerant judge with authority across clan boundaries.
 
 [[being-knlthnlwgvr|Knalthann Lawgiver]]—A fellow devotee of Eidgar who works alongside Vraldorv; Knalthann brings the learning in law, and Vraldorv the martial authority.
 
@@ -406,6 +407,8 @@ The [[affiliation-crtfjstctlgt|Court of Justice at Logthul]]—The oldest seat o
 [The Blood Eagle Clan]{.name data-type="affiliation/lineage"}—A raider clan that follows the old ways of blood-vengeance and views Vraldorv's legal reforms as an attack on their traditions and honor.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}. In the present, judges who hold the standing the songs give him ride out from [[place-logthul|Logthul]], and the rulings they give carry the Court's weight.
 
 The Unjust Execution
 : A man condemned to death under Vraldorv's judgment has been found innocent after new evidence emerged. The execution has already been carried out. Vraldorv must face the consequences of his own fallibility and track down who planted the false evidence.

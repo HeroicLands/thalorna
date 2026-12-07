@@ -13,7 +13,7 @@ data:
   lore: []
   culture: varokhiclt
   homes: [thornhaven]
-  affiliations: {vrystwldtrbs: {rank: 4, office: Harthúl}}
+  affiliations: {vrystwldtrbs: {rank: 4}, vrystwldvlgcncl: {rank: 1, office: Harthúl}}
   socialTies: {}
   gender: male
   species: humanflk
@@ -431,7 +431,8 @@ A bargain he makes is not a bargain until the Other Chief witnesses it.
 
 ### Affiliations
 
-- **[[affiliation-vrystwldtrbs|Vristwald Tribes]]**: one of the three seats of Thornhaven.
+- **[[affiliation-vrystwldvlgcncl|Vristwald Village Council]]**: one of the three seats of Thornhaven.
+- **[[affiliation-vrystwldtrbs|Vristwald Tribes]]**: a Hrodthúl of the villages.
 
 ## Plot Hooks
 

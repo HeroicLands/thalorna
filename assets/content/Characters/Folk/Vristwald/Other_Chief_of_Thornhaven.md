@@ -13,7 +13,7 @@ data:
   lore: []
   culture: varokhiclt
   homes: [thornhaven]
-  affiliations: {vrystwldtrbs: {rank: 4, office: Theodár}}
+  affiliations: {vrystwldtrbs: {rank: 4}, vrystwldvlgcncl: {rank: 1, office: Theodár}}
   socialTies: {}
   gender: female
   species: humanflk
@@ -426,7 +426,8 @@ Her seat has been passed over for a century, and the War Chief has less reason t
 
 ### Affiliations
 
-- **[[affiliation-vrystwldtrbs|Vristwald Tribes]]**: one of the three seats of Thornhaven.
+- **[[affiliation-vrystwldvlgcncl|Vristwald Village Council]]**: one of the three seats of Thornhaven.
+- **[[affiliation-vrystwldtrbs|Vristwald Tribes]]**: a Hrodthúl of the villages.
 
 ## Plot Hooks
 

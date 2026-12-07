@@ -12,7 +12,7 @@ data:
   symbol: null
   governance:
     model: council
-    summary: Weskár (Shaman), War Chief and Other Chief, equal in the vote, govern each village; a common command exists only for an imminent danger that several villages must face together.
+    summary: Each village is governed by its own Vristwald Village Council, whose three seats, the Weskár (Shaman), War Chief and Other Chief, are equal in the vote; a common command exists only for an imminent danger that several villages must face together.
     ranks:
       - level: 0
         title: Vristrith
@@ -40,21 +40,9 @@ data:
         description: >-
           Bears a charge on the renown a deed has already won, assisting the village's three elders in everyday duties; the apprentice who will succeed a Shaman, the hunting-band leader who may yet be raised to War Chief, and the other help a seat's work requires. The three seats that govern a village are filled from this standing.
     offices:
-      Weskár:
-        description: >-
-          Shaman of a village, keeper of its one totem and every rite and spiritual need of its people; one of the three elders, the [[lore-frodradrnk|Frodrád]]. Held by a Hrodthúl.
-        heldBy: 4
       Rikár:
         description: >-
           Chairs a gathering of several villages' elders called to answer imminent danger, keeping its peace and the order of its speaking; the elders choose one of their number, and the charge ends when they disperse. Held by a Hrodthúl.
-        heldBy: 4
-      Harthúl:
-        description: >-
-          War Chief of a village; one may command several villages only when their elders agree to face an imminent danger together, and that wider command ends with the response; see [[lore-frodradrnk|Frodrád]]. Held by a Hrodthúl.
-        heldBy: 4
-      Theodár:
-        description: >-
-          Answers for the village in everything that is neither war nor the spirit's business—its trade and custom, a particular dispute it accepts for arbitration, and blood owed and paid between kindreds; see [[lore-frodradrnk|Frodrád]]. Held by a Hrodthúl.
         heldBy: 4
       Domrád:
         description: >-
@@ -100,7 +88,7 @@ The Vristwald Tribes are the [[lore-varokhiclt|Varokh]] clans and villages of th
 
 ## Government {#how-it-is-ruled}
 
-Each village is governed by three [[lore-frodradrnk|Frodrád]] elders: the **Weskár** (Shaman), the War Chief and the Other Chief. The Weskár keeps the village's one wesk, its totem, and handles its rites and spiritual needs. His authority reaches even to banishing a War Chief who acts against the spirits, but whether the other elders and the village accept that judgment is a political question. The War Chief directs the war-band and internal security; his authority ends there. The Other Chief handles trade, custom, debts and the village's dealings with outsiders. Each has one vote, so a decision of the three cannot tie, and in the vote the three are equal. Which seat is the strongest differs from village to village. None is a chieftain over the other two.
+Each village is governed by its own [[affiliation-vrystwldvlgcncl|Vristwald Village Council]], three [[lore-frodradrnk|Frodrád]] elders: the **Weskár** (Shaman), the War Chief and the Other Chief. The Weskár keeps the village's one wesk, its totem, and handles its rites and spiritual needs. His authority reaches even to banishing a War Chief who acts against the spirits, but whether the other elders and the village accept that judgment is a political question. The War Chief directs the war-band and internal security; his authority ends there. The Other Chief handles trade, custom, debts and the village's dealings with outsiders. Each has one vote, so a decision of the three cannot tie, and in the vote the three are equal. Which seat is the strongest differs from village to village. None is a chieftain over the other two.
 
 The seats pass in different ways. The Shaman trains and designates one apprentice to succeed him. The War Chief's band leaders earn their claim by what they have done, and succession among them is contested. The people acclaim an Other Chief from the [[lore-hrodthulrnk|Hrodthúl]] Respected who have proved themselves in the village's work. These assistants also serve the other two elders, but their standing gives them no seat until they take one of the three offices.
 
@@ -108,7 +96,7 @@ Nothing solidly organized sits above a village. Varokh generally distrust other 
 
 ## The Present {#present}
 
-The villages govern themselves, each by its three elders, and no village answers to another. A joint response happens only when danger presses several villages at once: their elders agree, acclaim a common War Chief and call a muster, and the muster ends with the danger. Between those times the market at [[place-waldburg|Waldburg]] runs on custom and mutual interest, goods move by barter and clan credit, and coin changes hands only in Vilérian money.
+The villages govern themselves, each by its own council of three elders, and no village answers to another. A joint response happens only when danger presses several villages at once: their elders agree, acclaim a common War Chief and call a muster, and the muster ends with the danger. Between those times the market at [[place-waldburg|Waldburg]] runs on custom and mutual interest, goods move by barter and clan credit, and coin changes hands only in Vilérian money.
 
 ## Character
 
@@ -135,6 +123,9 @@ The tribes keep no written history; their reciters count winters from the last t
 
 [[place-vrystwald|Vristwald]]
 : Regional overview
+
+[[affiliation-vrystwldvlgcncl|Vristwald Village Council]]
+: the three seats that govern each village
 
 [[affiliation-vylarinmpr|Vilérian Empire]]
 : Southern enemy

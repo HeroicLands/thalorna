@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 3}, solrun: {rank: 1}}
+  affiliations: {}
   gender: female
   species: humanflk
   born: unknown
+  died: unknown
   height: 5' 7"
   weight: 130 lbs
   frame: light
@@ -403,6 +404,8 @@ Murvselda's charisma is her most powerful weapon; her voice carries a subtle enc
 [[being-brldrvmbrstl|Jarl Braldorv Embersteel]]—A warlike lord who distrusts Murvselda's influence over the king and views her as a manipulative sorceress rather than a wise counselor.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}.
 
 The Poisoned Court
 : Someone is systematically turning the king's advisors against each other using enchanted drinks. Murvselda suspects a rival enchantress and must unmask them before the court descends into chaos.

@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 3}, velgrimur: {rank: 1}}
+  affiliations: {}
   gender: female
   species: humanflk
   born: unknown
+  died: unknown
   height: 5' 4"
   weight: 115 lbs
   frame: light
@@ -404,6 +405,8 @@ Dvulginda's stealth abilities border on the supernatural; she can move through g
 **The Crown of Ages itself**—The artifact is rumored to be semi-sentient and to bear a grudge against those who steal it. Strange misfortunes have plagued Dvulginda since the heist.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}.
 
 The Redemption Heist
 : Dvulginda has learned of an artifact that could end the war she inadvertently started. Stealing it would be the most dangerous job of her career, requiring her to infiltrate a fortress in the middle of an active battlefield.

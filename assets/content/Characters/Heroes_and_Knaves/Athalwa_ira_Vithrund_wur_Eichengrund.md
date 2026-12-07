@@ -13,7 +13,7 @@ data:
   lore: []
   culture: varokhiclt
   homes: [eichengrnd]
-  affiliations: {vrystwldtrbs: {rank: 4, office: Harthúl}}
+  affiliations: {vrystwldtrbs: {rank: 4}, vrystwldvlgcncl: {rank: 1, office: Harthúl}}
   gender: female
   species: humanflk
   born: 678.152
@@ -545,8 +545,8 @@ Elder Council Speaker [Vorthrim]{.name data-type="being/npc"}
 
 ### Affiliations
 
-[Eichengrund’s Three Elders]{.name data-type="affiliation/governmental"}
-: Athalwa is the village’s War Chief alongside its Weskár and Other Chief, with one vote among the three. Her seat remains contested within Eichengrund. A council of several villages can give her wider command only for an agreed response to imminent danger; it disperses and that command ends with the response.
+[[affiliation-vrystwldvlgcncl|Vristwald Village Council]]
+: Athalwa holds the War Chief's seat on Eichengrund's council, alongside its Weskár and Other Chief, with one vote among the three. Her seat remains contested within Eichengrund. A council of several villages can give her wider command only for an agreed response to imminent danger; it disperses and that command ends with the response.
 
 ## Plot Hooks
 

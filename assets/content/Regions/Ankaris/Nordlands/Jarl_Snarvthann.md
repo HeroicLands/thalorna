@@ -3,7 +3,7 @@ shortcode: snrvthn
 name: {full: Jarl Snarvthann, en: [Snarvthann]}
 type: being
 subType: npc
-description: "A wealthy and corrupt jarl whom Dvirnmil the Deceiver lured into the mountains and robbed."
+description: "A wealthy and corrupt jarl of the songs of the Heroes of Asguard whom Dvirnmil the Deceiver lures into the mountains and robs."
 tags: [nordlands]
 data:
   templatePriority: null
@@ -13,6 +13,8 @@ data:
   homes: [nrdlndsrgn]
   gender: male
   species: humanflk
+  born: unknown
+  died: unknown
   height: 5' 10"
   weight: 230 lbs
   frame: heavy
@@ -43,3 +45,5 @@ Jarl Snarvthann is a wealthy and corrupt [[lore-jarlrnk|jarl]] of the [[place-nr
 [[being-dvrnmyldcvr|Dvirnmil the Deceiver]] posed before him as a disgraced nobleman fallen on hard times, with forged documents and a crafted history, and took a place in his court. He convinced the jarl that he knew where treasure lay hidden, and led him to a remote mountain place where bandits he had hired were waiting. With the jarl stranded there, Dvirnmil raided the estate and turned its assets into a private fortune.
 
 The jarl's heirs, humiliated, have hired a relentless bounty hunter to track Dvirnmil down. They want their wealth returned and Dvirnmil's head. The robbery shames a family whose standing rested on the wealth that was taken.
+
+Snarvthann, his heirs and their bounty hunter are figures of the songs of the [[doc-heroessgrd|Heroes of Asguard]].

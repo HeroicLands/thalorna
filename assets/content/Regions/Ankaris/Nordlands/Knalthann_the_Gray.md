@@ -3,7 +3,7 @@ shortcode: knlthngry
 name: {full: Knalthann the Gray, en: [the Gray]}
 type: being
 subType: npc
-description: "The retired warrior who fathered Hvilgthira Knalthannsdottir, still influential among the northern clans."
+description: "The retired warrior of the songs of the Heroes of Asguard who fathered Hvilgthira Knalthannsdottir, influential among the northern clans."
 tags: [nordlands, soldiery]
 data:
   templatePriority: null
@@ -13,6 +13,8 @@ data:
   homes: [nrdlndsrgn]
   gender: male
   species: humanflk
+  born: unknown
+  died: unknown
   height: 6' 2"
   weight: 230 lbs
   frame: heavy
@@ -43,3 +45,5 @@ Knalthann the Gray is a mighty warrior of the [[place-nrdlndsrgn|Nordlands]], no
 He gives her counsel and connections. The clans listen to him because of what he did while he fought, and a word from him opens doors for her. Their relationship is complicated by his disappointment that she chose the path of the runes over pure warriorship.
 
 He is not [[being-knlthnlwgvr|Knalthann Lawgiver]], the judge of the trial at [[place-logthul|Logthul]]; the byname tells them apart. The byname names the color of his hair and beard, and his weight among the northern clans rests on his deeds and not on a post.
+
+Knalthann the Gray is a figure of the songs of the [[doc-heroessgrd|Heroes of Asguard]], as his daughter is.

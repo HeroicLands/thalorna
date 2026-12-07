@@ -16,6 +16,7 @@ data:
   gender: male
   species: humanflk
   born: unknown
+  died: unknown
   height: 6' 5"
   weight: 260 lbs
   frame: massive
@@ -403,6 +404,8 @@ Since his transformation, Hlarthvir can communicate with trees and forest creatu
 [The Curse-Maker]{.name data-type="being/npc"}—The unknown creator of the artifact that spawned the fire-worms. Hlarthvir senses that this entity is aware of him and planning something new.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}.
 
 The Forest's Edge
 : The Iron Consortium has brought in powerful sorcerers to counter Hlarthvir's influence, and the forest is being pushed back. Hlarthvir needs mortal allies who can act beyond the forest's boundaries.

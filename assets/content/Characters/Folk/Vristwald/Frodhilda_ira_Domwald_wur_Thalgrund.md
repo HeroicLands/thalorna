@@ -13,7 +13,7 @@ data:
   lore: []
   culture: varokhiclt
   homes: [thalgrund]
-  affiliations: {vrystwldtrbs: {rank: 4, office: Theodár}}
+  affiliations: {vrystwldtrbs: {rank: 4}, vrystwldvlgcncl: {rank: 1, office: Theodár}}
   gender: female
   species: humanflk
   born: "677.180"

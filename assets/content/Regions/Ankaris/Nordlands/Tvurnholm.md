@@ -3,7 +3,7 @@ shortcode: tvurnholm
 name: {full: Tvurnholm}
 type: place
 subType: settlement
-description: "A Nordlands city of strict laws and rigid order, brought to riot by Skulfmil Fire-Tongue, whose ruling council has put the largest bounty in northern history on his head."
+description: "A Nordlands city of strict laws and rigid order, which Skulfmil Fire-Tongue brings to riot in the songs and whose ruling council still reads the largest bounty in northern history on his head into its rolls."
 tags: []
 data:
   demonym: null
@@ -14,7 +14,7 @@ data:
   market: local
   government: rlrsftvrnhlm
   packFolder: nordlands
-  notes: "A Nordlands city of strict laws and rigid order, brought to riot by Skulfmil Fire-Tongue, whose ruling council has put the largest bounty in northern history on his head."
+  notes: "A Nordlands city of strict laws and rigid order, which Skulfmil Fire-Tongue brings to riot in the songs and whose ruling council still reads the largest bounty in northern history on his head into its rolls."
 ---
 
 ## Overview {#overview}
@@ -37,7 +37,7 @@ Tvurnholm keeps to strict laws and a rigid order, and everyone in the city knows
 
 ## Hooks {#hooks}
 
-- **The bounty.** The Rulers of Tvurnholm read the bounty on Skulfmil Fire-Tongue into their rolls at every new year. A party that carries news of him, or brings a bard of his stamp, finds the roll waiting.
+- **The bounty.** The Rulers of Tvurnholm read the bounty on Skulfmil Fire-Tongue into their rolls at every new year. A party that carries his tales, or brings a bard of his stamp, finds the roll waiting.
 - **A bard at the gate.** A bard through the gates is looked at twice. A party with a skald among it needs a patron in the city before it needs a lodging.
 
 ## See Also {#see-also}

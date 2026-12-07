@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 3}, odvar: {rank: 1}}
+  affiliations: {}
   gender: male
   species: humanflk
   born: unknown
+  died: unknown
   height: 5' 10"
   weight: 165 lbs
   frame: light
@@ -393,7 +394,7 @@ Rilthorv's voice carries supernatural resonance when he sings the old sagas, cap
 
 ### Patrons
 
-The [[affiliation-skldshllfrlt|Skalds' Hall of Rilthheim]]—In the songs, this prestigious gathering of northern bards and loremasters in [[place-rilthheim|Rilthheim]] counts Rilthorv one of its finest, granting him the right to speak with its authority and to read in its archives of ancient sagas. In the present, the Hall's keeper of the archive is [[being-thrlvyrlngbnch|Thrulvira Longbench]].
+The [[affiliation-skldshllfrlt|Skalds' Hall of Rilthheim]]—This prestigious gathering of northern bards and loremasters in [[place-rilthheim|Rilthheim]] counts Rilthorv one of its finest, granting him the right to speak with its authority and to read in its archives of ancient sagas. In the present, the Hall's keeper of the archive is [[being-thrlvyrlngbnch|Thrulvira Longbench]].
 
 [Flurninda Flirnvirsdottir]{.name data-type="being/npc"}—A wealthy merchant's widow who funds Rilthorv's travels in exchange for first hearing of any new sagas he discovers. She harbors a quiet affection for the skald that he pretends not to notice.
 

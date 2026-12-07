@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 3}, eidgar: {rank: 1}}
+  affiliations: {}
   gender: male
   species: humanflk
   born: unknown
+  died: unknown
   height: 5' 8"
   weight: 155 lbs
   frame: light
@@ -394,7 +395,7 @@ Knalthann knows the legal traditions of dozens of clans and settlements. His run
 
 [[being-vrldrvonhnd|Vraldorv One-Hand]]—His closest ally and the martial arm of their shared mission to bring lasting justice to the north.
 
-[The Ting of Nordheim]{.name data-type="affiliation/governmental"}—The great assembly of northern leaders in [[place-nordheim|Nordheim]] has appointed Knalthann as Lawspeaker, the highest legal authority recognized across clan boundaries.
+[The Ting of Nordheim]{.name data-type="affiliation/governmental"}—The great assembly of northern leaders in [[place-nordheim|Nordheim]] appoints Knalthann as Lawspeaker, the highest legal authority recognized across clan boundaries.
 
 ### Enemies
 
@@ -403,6 +404,8 @@ Knalthann knows the legal traditions of dozens of clans and settlements. His run
 [The Rune Forgers]{.name data-type="affiliation/criminal"}—A criminal network that creates false runic evidence to manipulate trials. Knalthann has been dismantling their operation, and they have responded with threats against his family.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}. In the present, his trial is the case the [[affiliation-crtfjstctlgt|Court of Justice at Logthul]] cites first, and its law-reciter [[being-vlgthrnlwrctr|Vilgthrun Lawreciter]] tells suitors which parts of it bear on their matters.
 
 The Impossible Case
 : Two clans each claim the same tract of land, and both have seemingly legitimate runic deeds. The losing side will almost certainly declare war. Knalthann must determine which deed is genuine before violence erupts.

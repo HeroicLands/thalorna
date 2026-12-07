@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {motefnir: {rank: 1}}
+  affiliations: {}
   gender: male
   species: humanflk
   born: unknown
+  died: unknown
   height: 5' 7"
   weight: 140 lbs
   frame: light
@@ -394,15 +395,17 @@ Dvurnvir's understanding of the Dreadspawn is unparalleled; he can predict their
 
 [The Wanderers of Mótefnir]{.name data-type="affiliation"}—The scattered followers of the Maker who abandons his work, who see Dvurnvir as the most promising practitioner of Mótefnir's creative arts and supply him with rare materials and forbidden texts.
 
-**[Arkalís]{.name data-type="being/npc"} of the [[affiliation-panepistmm|Epistémion]]**—A Epistémion (the Academy of Knowledge) scholar who secretly funds Dvurnvir's research, fascinated by the practical applications of his work with the Dreadspawn despite the ethical concerns.
+**[Arkalís]{.name data-type="being/npc"} of the [[affiliation-panepistmm|Epistémion]]**—An Epistémion (the Academy of Knowledge) scholar who secretly funds Dvurnvir's research, fascinated by the practical applications of his work with the Dreadspawn despite the ethical concerns.
 
 ### Enemies
 
-The [[affiliation-ordoarcanis|Thordimalon]]—The Arcane Order views Dvurnvir's unsanctioned manipulation of magical creatures as a serious threat and has dispatched sekeroi (inquirers) to investigate his activities.
+The [[affiliation-ordoarcanis|Thordimalon]]—The Arcane Order views Dvurnvir's unsanctioned manipulation of magical creatures as a serious threat and dispatches sekeroi (inquirers) to investigate his activities.
 
 [The Dreadspawn Hunters]{.name data-type="affiliation"}—A vigilante group dedicated to destroying all Dreadspawn, who view Dvurnvir as a dangerous madman whose work creates more monsters for the world to suffer.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}.
 
 The Unfinished Creation
 : Dvurnvir has discovered the remains of one of Mótefnir's original laboratories and believes he can reactivate it. The knowledge within could revolutionize his work—or unleash something terrible.

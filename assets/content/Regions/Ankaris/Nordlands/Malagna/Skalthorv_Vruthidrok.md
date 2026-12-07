@@ -3,7 +3,7 @@ shortcode: sklthrvvrthdrk
 name: {full: Skalthorv Vruthidrok, en: [Jarl Skalthorv]}
 type: being
 subType: npc
-description: A Hrafanvar jarl of Malagna who holds the Málstead province by the king's grant and keeps the marked stone where the kingdom's disputes are heard.
+description: The Hrafanvar's jarl, who speaks for the clan at the ting, holds the Málstead province of Malagna by the king's grant and keeps the marked stone where the kingdom's disputes are heard.
 tags: [nordlands]
 data:
   icon: icon-person
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [malstead]
-  affiliations: {kingdomlgn: {rank: 4, office: Jarl}, hrafanvar: {rank: 1}}
+  affiliations: {kingdomlgn: {rank: 4, office: Jarl}, hrafanvar: {rank: 1, office: Jarl}}
   gender: male
   species: humanflk
   height: 6' 1"
@@ -35,7 +35,7 @@ Jarl Skalthorv is a broad, ruddy man with black hair knotted at the nape and a s
 
 # Dossier {#dossier}
 
-Skalthorv Vruthidrok is jarl of the Málstead province in the [[affiliation-kingdomlgn|Kingdom of Malagna]], by the king's grant. He belongs to the [[affiliation-hrafanvar|Hrafanvar]]. The marked stone at [[place-malstead|Málstead]], where the farms bring their disputes, lies in his province.
+Skalthorv Vruthidrok is jarl of the Málstead province in the [[affiliation-kingdomlgn|Kingdom of Malagna]], by the king's grant. He is the jarl who speaks for the [[affiliation-hrafanvar|Hrafanvar]] at the ting. The marked stone at [[place-malstead|Málstead]], where the farms bring their disputes, lies in his province.
 
 ## Background
 
@@ -63,11 +63,12 @@ His pride makes him quick to read a slight into a peace offering. A Grimvar who 
 
 ### Enemies
 
-The Grimvar's most vocal speaker at the ting. Any priest who proposes to walk the road between Braldheim and Málstead again is also unwelcome.
+[[being-mrvthnglrvndk|Marvthann Glurvendik]], the Grimvar's jarl and the clan's voice at the ting. Any priest who proposes to walk the road between Braldheim and Málstead again is also unwelcome.
 
 ### Affiliations
 
 - [[affiliation-kingdomlgn|Kingdom of Malagna]]: Skalthorv holds the Málstead province as Jarl, by the king's grant.
+- [[affiliation-hrafanvar|Hrafanvar]]: Skalthorv speaks for the clan as its Jarl.
 
 ## Plot Hooks
 

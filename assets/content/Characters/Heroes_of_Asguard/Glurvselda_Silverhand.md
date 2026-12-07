@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 3}, solrun: {rank: 1}}
+  affiliations: {}
   gender: female
   species: humanflk
   born: unknown
+  died: unknown
   height: 5' 6"
   weight: 145 lbs
   frame: medium
@@ -404,6 +405,8 @@ Glurvselda is one of the wealthiest individuals in the northern lands, and her t
 **Jarl [[being-kraldmylthem|Kralmil the Miser]]**—A lord who has built his power on controlling trade through his territory and views the routes Glurvselda has opened around his lands as a threat to the tolls his wealth rests on.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}.
 
 The Golden Market
 : Glurvselda has finally found evidence of the mythical Golden Market's next appearance. She needs an escort to reach its location, which lies in dangerous territory.

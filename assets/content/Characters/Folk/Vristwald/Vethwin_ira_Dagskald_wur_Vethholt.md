@@ -13,7 +13,7 @@ data:
   lore: []
   culture: varokhiclt
   homes: [vethholt]
-  affiliations: {vrystwldtrbs: {rank: 4, office: Weskár}}
+  affiliations: {vrystwldtrbs: {rank: 4}, vrystwldvlgcncl: {rank: 1, office: Weskár}}
   gender: female
   species: humanflk
   born: "681.120"

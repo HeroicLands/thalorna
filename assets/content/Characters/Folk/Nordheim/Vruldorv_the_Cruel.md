@@ -3,7 +3,7 @@ shortcode: vruldorvthec
 name: {full: Vruldorv the Cruel, en: [Jarl Vruldorv the Cruel, Jarl Vruldorv]}
 type: being
 subType: npc
-description: A tyrant who views Krildthann Shieldbearer's protection of the weak as an implicit challenge to his authority.
+description: A tyrant of the songs of the Heroes of Asguard who views Krildthann Shieldbearer's protection of the weak as an implicit challenge to his authority.
 tags: [generated, draft]
 data:
   icon: icon-person
@@ -16,8 +16,8 @@ data:
   affiliations: {}
   gender: male
   species: humanflk
-  born: "659.156"
-  died: null
+  born: unknown
+  died: unknown
   height: 5' 6"
   weight: 136 lbs
   frame: medium
@@ -38,8 +38,10 @@ data:
 
 # Appearance {#appearance}
 
-Vruldorv the Cruel is a 60-year-old man who stands 5'6" tall with a medium build. He has pale skin, ruddy complexion, dark blonde hair, and brown eyes.
+Vruldorv the Cruel is a man who stands 5'6" tall with a medium build. He has pale skin, ruddy complexion, dark blonde hair, and brown eyes.
 
 # Dossier {#dossier}
 
 Vruldorv the Cruel is a tyrant who views [[being-krldthnshldbr|Krildthann Shieldbearer]]'s protection of the weak as an implicit challenge to his authority. He has declared Krildthann an outlaw in his territory.
+
+Vruldorv the Cruel is a figure of the songs of the [[doc-heroessgrd|Heroes of Asguard]].

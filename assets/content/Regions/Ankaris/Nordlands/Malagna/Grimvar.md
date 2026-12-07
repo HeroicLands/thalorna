@@ -43,7 +43,7 @@ Ask a Grimvar who owes whom in [[place-malagna|Malagna]] and the answer starts t
 
 ## How It Is Ruled {#how-it-is-ruled}
 
-The Grimvar are one of the two great clans of [[place-malagna|Malagna]] and stand under the crown at [[place-gnarthborg|Gnarthborg]] like every other. A jarl speaks for the clan, and it was the Grimvar jarl's brother who burned the clan's half of the oath-stave before the priest of [[affiliation-frodvin|Frodvin]].
+The Grimvar are one of the two great clans of [[place-malagna|Malagna]] and stand under the crown at [[place-gnarthborg|Gnarthborg]] like every other. A jarl speaks for the clan, and the Grimvar jarl is [[being-mrvthnglrvndk|Marvthann Glurvendik]], who lives at [[place-braldheim|Braldheim]] beside the howe. In the quarrel's first generation it was the Grimvar jarl's brother who burned the clan's half of the oath-stave before the priest of [[affiliation-frodvin|Frodvin]].
 
 ## The Present Quarrel {#present}
 
@@ -86,6 +86,9 @@ Keeps
 
 [[affiliation-hrafanvar|Hrafanvar]]
 : the other great clan of Malagna
+
+[[being-mrvthnglrvndk|Marvthann Glurvendik]]
+: the jarl who speaks for the clan
 
 [[lore-mlgnahstry|Histories and Legends of Malagna]]
 : both accounts of the wergild and the Crown

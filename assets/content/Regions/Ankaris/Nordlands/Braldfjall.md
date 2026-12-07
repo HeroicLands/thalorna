@@ -29,13 +29,13 @@ The name suits the god's fire: _brald-_ is a fire banked to keep overnight, and 
 
 ## The High Priests {#who-uses-it}
 
-The temple's high priests decide whom the god has blessed, and they back that judgment with arms, provisions and spiritual guidance. They recognize [[being-vrthrvflmhrt|Vrithorv Flameheart]] as blessed by Svartbrandur and supply him accordingly, so the champion who carries the god's name into a fight is one the temple has chosen to arm.
+The temple's high priests decide whom the god has blessed, and they back that judgment with arms, provisions and spiritual guidance. The songs of the [[doc-heroessgrd|Heroes of Asguard]] give that blessing to [[being-vrthrvflmhrt|Vrithorv Flameheart]] in [The Age of Halls]{.name data-type="lore/calendar"}, and the champion who carries the god's name into a fight is still one the temple has chosen to arm.
 
-The ranking priest, **Hofgudi [[being-brildmyl|Brildmil]] of Braldfjall**, regards [[being-svlthsldashnmdn|Svilthselda Ashenmaiden]] as a potential successor and protects her from political enemies within the faith. That protection is the clearest sign that the faith at Braldfjall has politics of its own.
+The ranking priest is **Hofgudi [[being-brildmyl|Brildmil]] of Braldfjall**. In the songs, the ranking priest of that time regards [[being-svlthsldashnmdn|Svilthselda Ashenmaiden]] as a potential successor and protects her from political enemies within the faith, and the faith at Braldfjall has politics of its own.
 
 ## Dangers {#dangers}
 
-The path is the first danger, since a pilgrim who loses the fires on the climb has nothing else to steer by. The second is the faith's own politics. [[being-brildmyl|Brildmil]] shields [[being-svlthsldashnmdn|Svilthselda Ashenmaiden]] from enemies within the faith, and a party that takes the side of one priest at the temple takes a side against another.
+The path is the first danger, since a pilgrim who loses the fires on the climb has nothing else to steer by. The second is the faith's own politics. The seat [[being-brildmyl|Brildmil]] holds decides what the faith arms and whom it shields, and a party that takes the side of one priest at the temple takes a side against another.
 
 ## What Is Told {#what-is-told}
 
@@ -43,12 +43,12 @@ Pilgrims tell that the high priests decide whom the god has blessed, and that th
 
 ## The Present {#present}
 
-Pilgrims of Svartbrandur climb toward the fires, and the Flame Temple receives them as the seat of the faith. The high priests decide whom the god has blessed. They arm and supply Vrithorv Flameheart for the fights he takes the god's name into, and Brildmil keeps Svilthselda Ashenmaiden close and shields her from rivals within the faith.
+Pilgrims of Svartbrandur climb toward the fires, and the Flame Temple receives them as the seat of the faith. The high priests decide whom the god has blessed. They arm and supply the champions who take the god's name into a fight, and Brildmil, who holds the ranking priest's seat, decides what the faith arms and whom it shields.
 
 ## Hooks {#hooks}
 
-- **The blessed.** The high priests recognize Vrithorv Flameheart as blessed by Svartbrandur and supply him. A party that wants the temple's arms or provisions for a champion of its own has to argue that its candidate is one the god has chosen.
-- **The successor.** Brildmil regards Svilthselda Ashenmaiden as a potential successor and protects her. A party hired by her enemies in the faith finds the Hofgudi between it and her.
+- **The blessed.** The high priests decide whom Svartbrandur has blessed and supply him, as the songs have them supply Vrithorv Flameheart. A party that wants the temple's arms or provisions for a champion of its own has to argue that its candidate is one the god has chosen.
+- **The rivals.** The ranking priest's seat decides what the faith arms and whom it shields, and priests within the faith contest Brildmil's choices. A party hired by one of them finds the Hofgudi on the other side.
 
 ## See Also {#see-also}
 
@@ -56,4 +56,4 @@ Pilgrims of Svartbrandur climb toward the fires, and the Flame Temple receives t
 : the faith whose most sacred temple stands here
 
 [[being-vrthrvflmhrt|Vrithorv Flameheart]] and [[being-svlthsldashnmdn|Svilthselda Ashenmaiden]]
-: two of the god's chosen
+: two of the god's chosen in the songs

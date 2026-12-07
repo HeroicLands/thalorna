@@ -13,7 +13,7 @@ data:
   lore: [sturgeonttm, owlttm, sturgeonroad]
   culture: varokhiclt
   homes: [grimholt]
-  affiliations: {vrystwldtrbs: {rank: 4, office: Weskár}}
+  affiliations: {vrystwldtrbs: {rank: 4}, vrystwldvlgcncl: {rank: 1, office: Weskár}}
   gender: male
   species: humanflk
   born: null

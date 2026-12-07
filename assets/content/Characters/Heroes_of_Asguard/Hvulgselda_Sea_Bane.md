@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 3}, thrunvald: {rank: 1}}
+  affiliations: {}
   gender: female
   species: humanflk
   born: unknown
+  died: unknown
   height: 5' 8"
   weight: 155 lbs
   frame: medium
@@ -404,6 +405,8 @@ Hvulgselda is a skilled sailor and navigator who can read the weather, currents,
 [The Deep Ones]{.name data-type="being/creature"}—Mysterious creatures from beneath the waves who have taken a personal interest in Hvulgselda since she reclaimed the Ship of Thunder. They send storms and sea monsters to test and torment her.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}.
 
 Beyond the Edge
 : Hvulgselda has discovered an ancient map that shows lands beyond the known seas. She needs a crew bold enough to sail into uncharted waters where the Ship of Thunder's protections may not hold.

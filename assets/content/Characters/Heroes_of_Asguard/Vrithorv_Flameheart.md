@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 3}, svartbrandur: {rank: 1}}
+  affiliations: {}
   gender: male
   species: humanflk
   born: unknown
+  died: unknown
   height: 6'
   weight: 210 lbs
   frame: heavy
@@ -404,6 +405,8 @@ Vrithorv's resistance to heat and fire borders on the supernatural, allowing him
 [[being-svlthsldashnmdn|Svilthselda Ashenmaiden]]—Though both serve Svartbrandur, their interpretations of the god's will differ sharply. Svilthselda sees Vrithorv's reckless aggression as a perversion of Svartbrandur's purifying flame, and the tension between them has nearly erupted into open conflict.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}. In the present, the high priests of the Flame Temple under Hofgudi [[being-brildmyl|Brildmil]] decide whom Svartbrandur has blessed.
 
 The Frozen Heart
 : A new Frost Giant warlord has emerged, bearing an artifact that can extinguish any flame. Vrithorv must find and destroy this weapon before it can be used against Svartbrandur's sacred fires.

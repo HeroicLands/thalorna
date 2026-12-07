@@ -14,7 +14,7 @@ data:
   culture: nordheimnclt
   homes: [vrathavan]
   affiliations: {kingdmnrgd: {rank: 3}, svartbrandur: {rank: 1}}
-  socialTies: {being-skrldmylstrmbrn: patron}
+  socialTies: {}
   gender: male
   species: humanflk
   born: 675.83
@@ -495,8 +495,8 @@ Rulthvir is motivated by a desire that extends beyond human ambition—he wants 
 
 ### Patrons
 
-[[being-skrldmylstrmbrn|Skrilmil Stormborn]]
-: A powerful regional noble who depends on Rulthvir's knowledge to maintain the livestock that supplies his household and feeds his warriors. Skrilmil has significant respect for Rulthvir's judgment and occasionally seeks his counsel on matters beyond herding.
+The Garrison of [[place-vrathavan|Vrathavan]]
+: The town's garrison depends on Rulthvir's knowledge to keep the livestock that feeds its warriors and the raider crews. Its officers respect his judgment and occasionally seek his counsel on matters beyond herding.
 
 The Pastoral Families of Norgaad
 : Rulthvir has no single patron; he is a trusted advisor to dozens of herding families who regularly seek his counsel and purchase young stock from his herds.
@@ -525,7 +525,7 @@ The Shrinking Streams
 : Over several seasons the mountains that give his pastures water give less runoff, and plant growth shifts. The understanding of the land that has guided him for decades becomes unreliable. He can move the herds to new ground and abandon the family's valleys, or hold his holding through ever harder years.
 
 The Plowman's Plan
-: Regional lords discuss converting traditional pastoral land to formal farmland. The project would enrich the region and end the pastoral way of life Rulthvir has spent his life preserving. His standing among herders makes him their natural leader against it, though he has never opposed powerful men. He can organize the herders at the ting, accept the plan and sell, or rely on Skrilmil Stormborn to protect his holding.
+: Regional lords discuss converting traditional pastoral land to formal farmland. The project would enrich the region and end the pastoral way of life Rulthvir has spent his life preserving. His standing among herders makes him their natural leader against it, though he has never opposed powerful men. He can organize the herders at the ting, accept the plan and sell, or rely on the garrison his herds feed to protect his holding.
 
 :::secret {title="What the Game Master knows"}
 A wealthy stranger demands a particular, ordinary-looking sheep or goat from Rulthvir's herd and offers far more than it is worth. When he refuses she becomes insistent. Something about the animal is unusual, and he must find out what while the stranger presses him.

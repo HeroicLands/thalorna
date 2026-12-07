@@ -3,7 +3,7 @@ shortcode: vrildthann
 name: {full: Vrildthann, en: [King Vrildthann]}
 type: being
 subType: npc
-description: The king of the Northern Court, whom Murvselda the Enchantress saved from his corrupt advisor.
+description: The king of the Northern Court in the songs of the Heroes of Asguard, whom Murvselda the Enchantress saves from his corrupt advisor.
 tags: [generated, draft]
 data:
   icon: icon-person
@@ -16,8 +16,8 @@ data:
   affiliations: {}
   gender: male
   species: humanflk
-  born: "687.291"
-  died: null
+  born: unknown
+  died: unknown
   height: 5' 9"
   weight: 151 lbs
   frame: medium
@@ -38,8 +38,10 @@ data:
 
 # Appearance {#appearance}
 
-Vrildthann is a 32-year-old man who stands 5'9" tall with a medium build. He has pale skin, weathered complexion, brown hair, and gray eyes.
+Vrildthann is a man who stands 5'9" tall with a medium build. He has pale skin, weathered complexion, brown hair, and gray eyes.
 
 # Dossier {#dossier}
 
 Vrildthann is the king of the [Northern Court]{.name data-type="affiliation/governmental"}, whom [[being-mrvsldenchntrs|Murvselda the Enchantress]] saved from his corrupt advisor. He relies heavily on Murvselda's counsel and has granted her considerable political authority.
+
+Vrildthann is a figure of the songs of the [[doc-heroessgrd|Heroes of Asguard]].

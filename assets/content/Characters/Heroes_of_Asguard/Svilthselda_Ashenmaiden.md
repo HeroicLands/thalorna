@@ -13,10 +13,11 @@ data:
   lore: []
   culture: nordheimnclt
   homes: [nrdlndsrgn]
-  affiliations: {kngdmnrdhm: {rank: 3}, svartbrandur: {rank: 3}}
+  affiliations: {}
   gender: female
   species: humanflk
   born: unknown
+  died: unknown
   height: 5' 6"
   weight: 140 lbs
   frame: light
@@ -395,7 +396,7 @@ Svilthselda's ability to absorb and redirect fire is extraordinary, making her n
 
 [The Ember Sisterhood]{.name data-type="affiliation"}—A secretive order of Svartbrandur's priestesses who recognized Svilthselda's gifts and trained her in the deeper mysteries of fire magic. They provide her with sacred knowledge and ritual support.
 
-**Hofgudi [[being-brildmyl|Brildmil]] of [[place-braldfjall|Braldfjall]]**—The ranking priest at Svartbrandur's primary temple, who views Svilthselda as a potential successor and protects her from political enemies within the faith.
+**The Hofgudi of [[place-braldfjall|Braldfjall]]**—The ranking priest at Svartbrandur's primary temple, who views Svilthselda as a potential successor and protects her from political enemies within the faith.
 
 ### Enemies
 
@@ -404,6 +405,8 @@ Svilthselda's ability to absorb and redirect fire is extraordinary, making her n
 [The Verdant Order]{.name data-type="affiliation"}—A druidic circle that views all fire worship as an existential threat to the natural world. They have attempted to assassinate Svilthselda twice, seeing her growing power as particularly dangerous.
 
 ## Plot Hooks
+
+These hooks are episodes of the songs, for a tale told at the table or a game set in [The Age of Halls]{.name data-type="lore/calendar"}. In the present, the ranking priest at [[place-braldfjall|Braldfjall]] is Hofgudi [[being-brildmyl|Brildmil]].
 
 The Ember's Burden
 : Since absorbing the fire serpent's flames, Svilthselda has felt a growing heat within her that she cannot control. The Ember Sisterhood believes she is becoming a living vessel of Svartbrandur's power, but the transformation may consume her entirely if she cannot master it.
