@@ -96,6 +96,7 @@ data:
     - {name: "Kurthalos"}
     - name: "Rozimos"
       definition: "An auditor and discipline officer; the Tarmeks, the Tevran, the Tolvan and the Danvar each keep their own; pl. rozimoi"
+    - {name: "rozimoi", definition: "The plural of rozimos: auditors and discipline officers"}
     - {name: "Holrozimos"}
     - {name: "Kelros"}
     - {name: "holkelros"}
