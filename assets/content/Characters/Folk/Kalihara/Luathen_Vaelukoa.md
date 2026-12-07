@@ -50,7 +50,7 @@ Luathen Vaelukoa is a 58-year-old man who stands 5'11" tall with a heavy build. 
 
 # Dossier {#dossier}
 
-**Age 58. Warden of the Approaches. Wants no stranger to land on the island uninvited, and wants his pilots to go on believing the channels can be learned.**
+**Age 58. Warden of the Approaches. Wants no stranger to land on the island uninvited, and wants the corps kept whole.**
 
 Luathen Vaelukoa is the Warden of the Approaches, head of [[affiliation-wardensapproaches|the Wardens of the Approaches]]: the pilots who take foreign hulls in, the watchers who report every sail and the harbor-wardens who keep the four anchorages of [[affiliation-kalihara|Kalihara]]. He keeps the watch from [[place-telvari|Telvari]], the islet at the head of the eastern approaches, where a ship bound for the island heaves to and waits for a pilot. He answers to [[affiliation-councilisland|the Council of the Island]] and to no merchant.
 
@@ -60,7 +60,7 @@ He was born at [[place-vaelukoa|Vaelukoa]], the reef village whose households ha
 
 The current-stones have run intermittently for a generation, and a channel that held for a year sets differently in the next. His pilots recut their tally-cords more often than they did, a pilot of his own village lost a ship in a channel she had taken a hundred times, and foreign masters have begun to make landfall on the eastern coast without a pilot. Luathen tells the Council that the approaches hold.
 
-:::secret {title="What the Warden Feels"}
+:::secret
 [[place-telvaristone|The Telvari Stone]] answers Luathen, and he feels it working badly: steady for days together, then wrong, then steady again. He has told nobody, his own pilots least of all. He holds that a pilot who believes the channels can no longer be learned stops learning them, and that the corps is the one thing on the water still under his hand.
 :::
 
@@ -80,7 +80,11 @@ He knows the eastern approaches better than any living pilot, he can read anothe
 
 ### Weaknesses
 
+He trusts no one outside the corps, and he hears a question about the approaches as a charge against his pilots.
+
+:::secret
 He keeps the stone's flicker from the people whose lives depend on it, and he has begun to blame his pilots for what he will not blame on the stone.
+:::
 
 ## Social
 
@@ -107,7 +111,7 @@ He keeps the stone's flicker from the people whose lives depend on it, and he ha
 1. _Telvari · Approaches — The Captain's Coin._ A foreign captain lying off [[place-telvari|Telvari]] has offered a pilot of [[affiliation-wardensapproaches|the Wardens]] coin for an earlier channel. Luathen wants the captain watched rather than turned away, to learn who told him a pilot could be bought.
 2. _Reithovani · Order — The Fisher's Child._ [[place-telvaristone|The Telvari Stone]] answers a fisher's child of [[place-reithovani|Reithovani]], and Luathen wants her brought to Telvari as a pilot's apprentice before the custodians of [[place-thalari|Thal-ari]] take her as a kaan-sili.
 
-:::secret {title="What the Warden Feels"}
+:::secret
 
 1. _Telvari · Tending — Steady, Then Wrong._ Luathen wants someone with no place in the corps to sit with [[place-telvaristone|the Telvari Stone]] through a run of days and nights and keep a tally of the water beside it, so that he can learn whether the flicker he feels keeps any pattern.
 

@@ -15,13 +15,7 @@ data:
       summary: >-
         The Khazari reach Thalorna from Humadan, a realm they seldom speak of, two thousand years after the Senali and as seven clans fleeing with their god Lubát. They take to the mountains and begin cutting holds. A hold grows nothing and will not be supplied by strangers, and the humans they find are hunter-gatherers who cannot provision anybody.
       standing: single-source
-      where:
-        locus: [place-worldthlrn]
-        reach:
-          - place: place-kaliharargn
-            how: >-
-              the island is asked for settlement a second time, by a second people, and gives the same answer it gave the first
-            knowledge: named
+      where: {locus: [place-worldthlrn]}
       who: [{ref: lore-flkkhazar, role: actor}]
       accounts:
         - by: lore-flkkhazar

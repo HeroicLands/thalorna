@@ -3,7 +3,7 @@ shortcode: irivaelluakov
 name: {full: Irivael Luakovan, en: [Irivael of the Dry Room]}
 type: being
 subType: npc
-description: "A kaan-vaar of Thal-ari who comes down to Ilovanu's foreign quarter at dawn to tend the Dry Room, which the House of Factors lets by the day, and who feels it working badly."
+description: "A kaan-vaar of Thal-ari who comes down to Ilovanu's foreign quarter at dawn to tend the Dry Room, which the House of Factors lets by the day."
 tags: []
 data:
   icon: icon-person
@@ -39,7 +39,7 @@ data:
 
 # Appearance {#appearance}
 
-Irivael Luakovan is a 58-year-old man who stands 5'7" tall with a medium build. He has dark brown, weathered and lined skin, grey hair cropped close, and dark brown eyes under bushy brows in a square face. His nose has been broken once. He goes barefoot in every weather, on the ridge path and on the quay's stones alike. His soles are as hard as boot leather.
+Irivael Luakovan is a 58-year-old man who stands 5'7" tall with a medium build. He has dark brown, weathered and lined skin, gray hair cropped close, and dark brown eyes under bushy brows in a square face. His nose has been broken once. He goes barefoot in every weather, on the ridge path and on the quay's stones alike. His soles are as hard as boot leather.
 
 # Dossier {#dossier}
 
@@ -51,8 +51,6 @@ Irivael Luakovan is a kaan-vaar of the [Ithakan]{.name data-type="affiliation/or
 
 He took the charge from his teacher thirty years ago, and with it the custodians' rule for the place: the tending is theirs, and the door is not. A procedure belongs to its work and is performed exactly, and nothing in the Dry Room's procedure bids a custodian keep anyone out. So the [Zazurari]{.name data-type="affiliation/lineage"} let the room by the day, the factors who can get in lay their spice in it, and Irivael tends it at dawn as if they were not there.
 
-The Dry Room answers him. For a generation he has felt it work badly, steady for a turning and then wrong, and the count of factors it refuses has risen with every Walk. He asked the yard-keeper for the count once and has not asked again.
-
 ## Psyche
 
 ### Personality
@@ -61,7 +59,7 @@ Irivael is gruff, plain-spoken and kind to porters. He has spent his life betwee
 
 ### Motivation
 
-He wants the Dry Room tended until it dies, if it is dying, and he wants the custodians' silence about it to hold, because breaking it now would cost the port more than keeping it.
+He wants the Dry Room tended exactly, every dawn, and he wants the tending kept apart from the door, as the custodians' rule for the place has it.
 
 ### Strengths
 
@@ -69,7 +67,13 @@ He knows the foreign quarter as well as any harbor-warden and its factors better
 
 ### Weaknesses
 
-He has kept the custodians' secret so long that he cannot tell any longer whether he keeps it for the work or for the quarter. He drinks with the porters, and a porter remembers what a custodian says.
+He drinks with the porters, and a porter remembers what a custodian says.
+
+:::secret
+The Dry Room answers him. For a generation he has felt it work badly, steady for a turning and then wrong, and the count of factors it refuses has risen with every Walk. He asked the yard-keeper for the count once and has not asked again.
+
+He has kept the custodians' secret so long that he cannot tell any longer whether he keeps it for the work or for the quarter.
+:::
 
 ## Social
 
@@ -96,7 +100,7 @@ None.
 1. _Ilovanu · Approaches — Every Day of Deepwater._ A house of [[place-nalurithan|Nalurithan]] has offered the Zazurari a price for every day of the next Deepwater in the Dry Room, and the factors of Ilovanu want the offer to fail without anyone being seen to break it. Irivael wants nothing to do with it and has been asked by both sides to say whether the room will open for the Nalurithan house.
 2. _Ilovanu · Order — A Hand That Is Never Refused._ A Vedyaran factor the Dry Room has never refused is being courted by every merchant in the quarter, and one of them has hired a party to learn what it is about him. Irivael would like the factor left alone, and says the room opens to whom it opens.
 
-:::secret {title="What the Custodians Have Kept"}
+:::secret
 
 1. _Ilovanu · Council — The Room the Council Was Never Told Of._ [[affiliation-councilisland|The Council of the Island]] holds that no foreigner enters a work, and the custodians of Thal-ari have kept the Dry Room from it for three centuries. Irivael feels the room working badly. If it goes white with a Deepwater's cargo inside it, the whole quarter learns at once, and the Council learns from the quay what its custodians never told it. He wants the custodians to tell the Council first, and has not dared to say so to anyone above him.
 

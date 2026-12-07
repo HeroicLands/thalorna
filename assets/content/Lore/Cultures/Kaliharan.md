@@ -82,7 +82,7 @@ There are two kinds of Kaliharan and they are not much alike. The Kaliharan of t
 
 Kaliharan spirituality is not a religion in any sense an Ankarian theologian would recognize. There are no gods, no deities who answer prayers or grant blessings or require sacrifice, no afterlife, and no reward or punishment beyond death. There is [[affiliation-tharivaan|Thári-vaan]]—the Living Whole.
 
-All things are connected: the canopy and the reef, the volcanic soil and the monsoon, the village and the birds that nest in its gardens, and the health of any part affects every other part. To a Kaliharan this is neither metaphor nor doctrine but observed fact, confirmed by several thousand years of very careful attention to a single island ecosystem; the suggestion that it is a matter of faith does not translate.
+All things are connected: the canopy and the reef, the volcanic soil and the monsoon, the village and the birds that nest in its gardens, and the health of any part affects every other part. To a Kaliharan this is neither metaphor nor doctrine but observed fact, confirmed by ten thousand years of very careful attention to a single island ecosystem; the suggestion that it is a matter of faith does not translate.
 
 What follows from it is a posture and not a creed. Kaliharans do not pray; they observe. They do not make offerings; they tend. The nearest thing to reverence is an abiding respect for the world as it is, with an obligation attached—to leave the balance no worse than it was found.
 
@@ -108,7 +108,7 @@ The Kaliharans admire in her the discipline of looking and the honesty of saying
 
 ## What the Island Keeps
 
-A Kaliharan can point to the things that hold the practice in place. **The sílhari account** is the record of its own corner that every Kaliharan begins to hold at six or seven and adds to for life, kept by memory and recited to the household. **The keepers' threads** (_kaan-sari-val_), the plaited palm-fiber cords a custodian receives at elevation, encode the line of teachers back to a founding custodian, and they are buried with their wearer. **The first records**, the carved slabs and inscribed plaques of the deepest sanctuary archives, bear a few of the island's first stone marks, each a sign that calls up, for a keeper who knows it, what the people were taught and the keepers hold in memory. **The held stones**, the bone-white pieces taken from works that have died, are kept at every sanctuary as samples of what becomes of the substance after a work ends.
+A Kaliharan can point to the things that hold the practice in place. **The sílhari account** is the record of its own corner that every Kaliharan begins to hold at six or seven and adds to for life, kept by memory and recited to the household. **The keepers' threads** (_kaan-sari-val_), the plaited palm-fiber cords a custodian receives at elevation, encode the line of teachers back to a founding custodian, and they are buried with their wearer. **The first records**, the carved slabs and inscribed plaques of the deepest sanctuary archives, bear a few of the island's first stone marks, each a sign that calls up, for a keeper who knows it, what the people were taught and the keepers hold in memory. **The dead held stones**, the bone-white pieces taken from cracked works or given up by a lineage when its work died, are kept at every sanctuary as samples of what becomes of the substance after a work ends.
 
 Beyond all of these stand the works themselves. They range from the great installations of the highlands to the small tending-stones a village keeps, and they are not sacred in the sense of being set apart. They are tended like an orchard.
 
@@ -133,7 +133,7 @@ An ordinary Kaliharan keeps the three observances. _[Sílhari]{.name data-type="
 
 The [[affiliation-tharivaan#the-ithakan|Ithakan]] carry the same observances to the works. A custodian, trained from childhood in ecology, seasonal cycles, agriculture and the care of the ancient structures, performs [The Dawn Tending]{.name data-type="lore/custom"} in every weather: the hour before sunrise, a walk around a structure's perimeter, a sequence of words of which half the meaning is lost, a hand laid on its surface in a fixed order.
 
-Maintenance here means tending and procedure and nothing else, because the fabric of the works cannot be worked on. In eight thousand years there has never been anything for a custodian to mend, replace or shore up—only a sequence of actions performed at appointed times. Over that span the procedures have acquired layers of ritual meaning. The Ithakan perform them as liturgy and to the letter, in the settled conviction that the health of the island depends on it; that conviction does not establish what the teachers intended.
+Maintenance here means tending and procedure and nothing else, because the fabric of the works cannot be worked on. In eight thousand years there has never been anything for a custodian to mend, replace or shore up—only a sequence of actions performed at appointed times. Over that span the procedures have acquired layers of ritual meaning. The Ithakan perform them as liturgy and to the letter, in the settled conviction that the health of the island depends on it.
 
 ## The Answering
 
@@ -159,7 +159,7 @@ Kaliharan governance is among the oldest continuous political traditions in the 
 
 The Ithakan carry great influence and do not rule; their authority is custodial. The silkan convene the councils that decide when an inherited procedure may be adjusted against a failing structure. Temporal decisions rest with secular councils seated by lineage and by charge over the works: an Elder of a Lineage holds an old kindred's lands, memory and share of what the island knows, a Master of the Terraces wardens the agriculture and the weather-works it depends on, and a Warden of the Approaches keeps the sea-lanes, the pilots and the reception of anyone who arrives. The Speaker for the Island presides over the Council, which sits at Ilovanu, and is the only Kaliharan who may answer a foreign power.
 
-Records are the household's and the lineage's, and they are recited and not written: the full name opens every account a Kaliharan holds and is spoken in the household's and the lineage's recitations. The ports run on a separate and frankly pragmatic structure, with a High Registry at the wardens' hall in Ilovanu for contracts between the foreign quarters and the port households, kept in the foreign scripts of the quays. Everyone involved treats this as a sensible division of labor and not a compromise. Where the two conflict, the custodians hold the procedure and the secular councils hold the decision, and the silkan convene the council that settles when a procedure may be adjusted.
+Records are the household's and the lineage's, and they are recited and not written: the full name opens every account a Kaliharan holds and is spoken in the household's and the lineage's recitations. The ports run on a separate and frankly pragmatic structure, with a High Registry at the wardens' hall in Ilovanu for contracts between the foreign quarters and the port households, kept in the foreign scripts of the quays. Everyone involved treats this as a sensible division of labor and not a compromise. Where the two conflict, the custodians hold the procedure and the secular councils hold the decision.
 
 ## Patience as a Manner
 
@@ -217,9 +217,9 @@ The unit is the household, a line that runs through the mother. Membership is th
 
 Kaliharans are divided over when the old way has demonstrably failed, and over whether that question is answered by the custodians who convene the councils or by the people who live beside the works that no longer answer. They hold that the balance has lasted ten thousand years because the practice was never altered, and now the practice is failing and they have only the practice to answer with.
 
-The works are failing, and the Keeper of the Failing Works keeps the count of the white ones at Kuomethei. A household that is not answered on its terrace learns of it from its own account and not from its custodian. The habit of not explaining, which keeps the interior closed to the world, has reached the people it was meant to protect.
+The works are failing, and the Keeper of the Failing Works keeps the count of the white ones at Kuomethei. A household that is not answered on its terrace learns of it from its own account.
 
-:::secret {title="The silence"}
+:::secret
 The silkan who carry the count of failures speak of it to no one outside their rank. A people whose first duty is to hand the world on in the condition they found it keep from their own households how far the world they were handed has gone. The Keeper of the Failing Works holds an office of recent creation, and the Council has never admitted to it.
 :::
 

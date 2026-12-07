@@ -95,7 +95,7 @@ None. She resents the Council's silence and the lineages who reckon her village 
 1. _Narivothei · Tending — Mud._ The spring-stone of [[place-narivothei|Narivothei]] is dark and the spring still runs. A kaan-thari arrives from a sanctuary to take the village's held stone into the sanctuary's keeping, and the village will not give it up. Naomethei wants the party to hear both sides before anyone leaves the valley with it.
 2. _Narivothei · Order — The Poorer Village._ The traders of [[place-klhrdpfrst|the Deep Forest]] no longer take Narivothei's dyes, and the households of the next valley have stopped sending their sick to Naomethei. She wants the party to carry the village's goods to [[place-ithorianu|Ithorinu]] and learn what is said of the village on the way.
 
-:::secret {title="What Naomethei Felt"}
+:::secret
 
 1. _Narivothei · Order — The First to Know._ The spring-stone of [[place-narivothei|Narivothei]] answered Naomethei, and she felt it stop a full season before it went white, while the village still tended it and the kaan-vaar still called it well. She told nobody then. The village's held stone, gone white with its work, is hidden in her house, and she refuses to let any sanctuary take it while the Council leaves the petition unanswered.
 

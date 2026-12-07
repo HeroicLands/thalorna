@@ -37,10 +37,6 @@ data:
           - place: place-vrystwald
             how: paths into the deep woods have a way of leading somewhere else
             knowledge: unlinked
-          - place: place-kaliharargn
-            how: >-
-              wayfarers ask the island for settlement, are received with courtesy and refused on the grounds that Kalihara is complete, and the answer has not been revised since
-            knowledge: named
           - place: place-nrdlndsrgn
             how: >-
               an enclave stood hidden in the deep interior until a necromancer destroyed it and imprisoned the spirits of everyone in it, which is an open wound among the Firstborn

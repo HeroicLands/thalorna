@@ -95,7 +95,7 @@ None. The House of Factors wants someone to answer for the cargo.
 1. _Vaelukoa · Tending — The Recut Cord._ Korevani's new [[miscgear-tallycord|tally-cord]] for the channel where she lost the ship reads it as it runs now, and her old cord reads it as it ran. She wants a party aboard when she takes a boat out of [[place-vaelukoa|Vaelukoa]] through the channel at the same tide, to witness which cord the water keeps to.
 2. _Vaelukoa · Approaches — The Channel They Took._ Foreign captains have begun to make landfall on the coast north of [[place-vaelukoa|Vaelukoa]] without a pilot of [[affiliation-wardensapproaches|the Wardens]], and Korevani wants to know which channel they found, and whether it is one the cords have never held.
 
-:::secret {title="Struck Off"}
+:::secret
 
 1. _Telvari · Order — The Pilot to Blame._ [[being-luathenvaeluk|Luathen Vaelukoa]] means to strike Korevani off the roll at the end of the season, so that the corps and the Council hear that a pilot lost the ship and not that a current-stone ran wrong. Korevani has heard a rumor of it and wants proof before she goes to face him beside [[place-telvaristone|the Telvari Stone]] at Telvari.
 

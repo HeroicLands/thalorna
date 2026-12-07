@@ -128,7 +128,7 @@ Koathei Koathevoi, a terrace-wall mender and the lineage's delegate to the lake-
 
 ## Endings {#endings}
 
-- **The walk carried first.** The Convener hears of the night walk from the lineage, through the party, before the custodian's report. He still does not call the council on the sill, and he does not put the Kuethori to answer for the walk.
+- **The walk carried first.** The Convener hears of the night walk from the lineage, through the party, before the custodian's report. She still does not call the council on the sill, and she does not put the Kuethori to answer for the walk.
 - **The custodian first.** The Convener hears from Mirthaan. The Kuethori are asked to stop walking the sill at night and to answer for having walked it, and the Elder's request in the Council is heard in silence.
 - **Silence.** Nobody tells anyone until the Council sits, and the Elder's request falls on a Council that knows nothing of the walk. Ilavori goes on walking.
 

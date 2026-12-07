@@ -31,7 +31,7 @@ data:
         heldBy: 1
       Deputy Keeper:
         description: >-
-          Held by a Custodian of a Dark Work. Keeps the House when the Keeper is away and carries its count to the sanctuaries that ask for it.
+          Held by a Custodian of a Dark Work. Keeps the House when the Keeper is away and carries word from the count to the sanctuaries that ask for it.
         heldBy: 1
       Holder of the Count:
         description: >-
@@ -57,7 +57,7 @@ The Keeper's House is the household of the Keeper of the Failing Works, an offic
 
 ## Character
 
-A custodian whose work dies is not discharged. The senior custodians of the region perform the [Rite of Last Tending]{.name data-type="lore/custom"} over it, a single held stone goes to a sanctuary, the failure is entered in the master archive, and the custodian is left with an office that has no object. Some go to the House. They live at Kuomethei as guests of the lineage [Kuomanei]{.name data-type="affiliation/lineage"}, which holds the village and the crest paths, and they keep the count: each work that is dead, where it stands, and the season the Rite was spoken over it.
+A custodian whose work dies is not discharged. The senior custodians of the region perform the [Rite of Last Tending]{.name data-type="lore/custom"} over it, a single held stone goes to a sanctuary if the work has cracked, the failure is entered in the master archive, and the custodian is left with an office that has no object. Some go to the House. They live at Kuomethei as guests of the lineage [Kuomanei]{.name data-type="affiliation/lineage"}, which holds the village and the crest paths, and they keep the count: each work that is dead, where it stands, and the season the Rite was spoken over it.
 
 The House has nothing to tend, and its members are the one body of custodians that cannot perform its tending-acts for lack of a work. They do what the work of a custodian leaves when the work is gone: they look. A Counter of the White walks out to see a work that is reported dead before the House enters it in the count, and returns with what the walk showed. The count is not given out. The lineages know their own stones and the stones within sight of them, and the island's whole tally rests at Kuomethei.
 
@@ -65,7 +65,7 @@ The House has nothing to tend, and its members are the one body of custodians th
 
 The House wants something to tend.
 
-:::secret {title="The Keeper's Office"}
+:::secret
 
 The office of the Keeper of the Failing Works is of recent and unadmitted creation. [[affiliation-councilisland|The Council of the Island]] has never admitted to it or named the House, does not admit the House among its bodies, and gives it no seat. The House does not ask to be named, and it wants the office that holds the count recognized as an office.
 

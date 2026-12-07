@@ -28,11 +28,11 @@ The summit is the custodians' ground, and the silkan alone tend the Warm. The li
 
 ## Its Appearance
 
-The Warm looks as it does in every account of it: gray, giving under the hand, warm, and faintly lit at night. The Ring has trembled in each of the last two [Tenth-Year Walk]{.name data-type="lore/custom"}s, and everyone on the walk has felt it; the archive records no tremor in all its length.
+The Warm looks as it does in every account of it: gray, giving under the hand, warm, and faintly lit at night.
 
-:::secret {title="The Bearer of the Crisis's Reading"}
+:::secret
 
-The Warm is cooler to the hand than the oldest account of it in Veshvaan's archive. The Bearer of the Crisis holds this and has told nobody, [[affiliation-councilisland|the Council]] included.
+[[miscgear-warmsrod|The Warm's Rod]] reads cooler than the oldest account of the Warm in Veshvaan's archive. The Bearer of the Crisis holds this and has told nobody, [[affiliation-councilisland|the Council]] included.
 
 Every lineage on the island has seen a tending-stone go white, and every one knows that works fail. That the Warm has begun to cool is known to the Bearer alone. There is nothing on the summit to show anybody else: the substance has not changed, and a work going wrong gives no sign of how long it has.
 
@@ -50,7 +50,7 @@ The summit lies above Veshvaan, and Veshvaan is reached only by water, half a da
 
 ## The Present {#present}
 
-The Ring has trembled in each of the last two Tenth-Year Walks, and the custodians hold that the Warm keeps the Ring asleep, so the Warm is the work the island watches. It looks as it does in every account of it. The silkan tend it every morning by the procedure as it was handed down, and the Marivoel carry them across the lake and keep the landings below.
+The Ring has trembled in each of the last two [Tenth-Year Walk]{.name data-type="lore/custom"}s, and everyone on the walk has felt it; the archive records no tremor in all its length. The custodians hold that the Warm keeps the Ring asleep, so the Warm is the work the island watches. The silkan tend it every morning by the procedure as it was handed down, and the Marivoel carry them across the lake and keep the landings below.
 
 The work answers whom it answers, and not by rank. A bondservant may be answered by the Warm while the Elder of a lineage is answered by nothing, and the island's order of standing gives that bondservant nothing for it. Whoever the Warm answers feels whether it is working, working badly, stopped or dead, near it or a long way from it.
 
@@ -60,7 +60,7 @@ The work answers whom it answers, and not by rank. A bondservant may be answered
 : the mount the Warm stands on
 
 [[place-veshvaan|Veshvaan]]
-: the sanctuary on the Massif's shoulder, whose archive holds the oldest account of the Warm
+: the sanctuary on the Massif's shoulder
 
 [[place-klhrring|The Ring]]
 : the mountains the custodians hold the Warm keeps asleep

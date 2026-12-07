@@ -23,15 +23,11 @@ The Warm's Rod is a living held stone (_kaan-sul_) of [[place-sulvaan|the Warm]]
 
 The Bearer of the Crisis carries it for the lineage Marivoel, and it lies at [[place-veshvaan|Veshvaan]] between one Bearer and the next. No other hand holds it.
 
-## Its Story {#its-story}
-
-The silkan keep the rod as the one reading of the Warm that can be held in the palm and carried down from the summit. It passes from Bearer to Bearer within the lineage Marivoel.
-
 ## What It Does {#what-it-does}
 
-In the hand the rod is warm while the Warm is tended. The silkan keep it as the one reading of the Warm that can be held in the palm and carried down from the summit. The rod does nothing to the Warm, and no tending given to the rod is tending given to the Warm.
+In the hand the rod is warm while the Warm is tended. The rod does nothing to the Warm, and no tending given to the rod is tending given to the Warm.
 
-:::secret {title="The Bearer of the Crisis's Reading"}
+:::secret
 
 Set against the oldest account of the Warm in the archive at Veshvaan, the rod reads cooler than that account records. The Bearer of the Crisis holds this and has told nobody.
 
@@ -56,7 +52,7 @@ If the Warm stops, the rod goes cold in the hand and stays cold, looking and giv
 : the custodians, and the office of the Bearer of the Crisis
 
 [[place-veshvaan|Veshvaan]]
-: the sanctuary where the rod is kept and the archive holds the oldest account of the Warm
+: the sanctuary where the rod is kept
 
 [[lore-itharisul|Ithasul]]
 : the substance of the works, and the living and dead held stones

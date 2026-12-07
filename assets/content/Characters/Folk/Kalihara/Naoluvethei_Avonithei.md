@@ -96,6 +96,6 @@ None. [[being-kulaneiavolut|Kulanei Avoluthei]], the Elder of the Avoluthei, wou
 
 :::secret {title="What the Speaker Would Learn"}
 
-1. _Ithorinu · Council — A Bondservant's Word._ [[being-ithavaokoath|Ithavao Koathevoi]], the Master of the Terraces, lays the drowned terraces on the wind-stones, and Naoluvethei is the first person answered by the pass stone who says it works badly. If the Speaker for the Island hears her, the Council has a bondservant's word against an Elder's on the one work the Avoluthei keep, and the Speaker's own lineage is the one that hushed her.
+1. _Ithorinu · Council — A Bondservant's Word._ [[being-ithavaokoath|Ithavao Koathevoi]], the Master of the Terraces, lays the drowned terraces on the wind-stones. If the Speaker for the Island hears Naoluvethei, the Council has a bondservant's word against an Elder's on the one work the Avoluthei keep.
 
 :::

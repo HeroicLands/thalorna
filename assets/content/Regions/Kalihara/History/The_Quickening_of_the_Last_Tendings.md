@@ -15,7 +15,7 @@ data:
       depth: region
       sources: [affiliation-tharivaan, lore-sarisul, affiliation-kalihara]
       summary: >-
-        The Rite of Last Tending begins to be spoken more often across Kalihara, nearly always over a lineage village's tending-stone gone bone-white and hard. In the three generations that follow it is spoken more often than in the three centuries before them together, and the silkan who carry the count of the white works keep it within their rank.
+        The Rite of Last Tending begins to be spoken more often across Kalihara, nearly always over a lineage village's tending-stone gone bone-white and hard. In the three generations that follow it is spoken more often than in the three centuries before them together.
       standing: single-source
       where: {locus: [place-kaliharargn]}
       who: [{ref: affiliation-tharivaan, role: witness}]
@@ -82,8 +82,8 @@ data:
         - by: affiliation-keepershouse
           says: The House made him its Keeper, and the count rests with him.
           agrees: full
-          withholds: who first gave the office its charge
-      unresolved: [who first gave the Keeper's office its charge]
+          withholds: the count itself
+      unresolved: []
     - id: narivothei
       when: ~700
       kind: loss
@@ -102,7 +102,13 @@ The failing of the works has no beginning that anyone on [[affiliation-kalihara|
 
 ## The Tending-Stones
 
-Nearly every Rite in the count is spoken over a village's [[lore-sarisul|tending-stone]]. The stones go white one at a time across the island, a valley here and a shore there, and each lineage sees its own and the ones within sight of it. The silkan who carry the count of failures keep it within their rank. Only the custodians see the whole of it, and they do not say what the whole of it is.
+Nearly every Rite in the count is spoken over a village's [[lore-sarisul|tending-stone]]. The stones go white one at a time across the island, a valley here and a shore there, and each lineage sees its own and the ones within sight of it.
+
+:::secret
+
+The silkan who carry the count of failures keep it within their rank. Only the custodians see the whole of it, and they do not say what the whole of it is.
+
+:::
 
 ## The Wind-Stones
 
@@ -112,7 +118,7 @@ Three of [[place-windstones|the twelve wind-stones]] on the crest of [[place-klh
 
 A custodian whose work dies keeps a charge with no object, and some go to Kuomethei, where the custodians of dark works live as guests of the [Kuomanei]{.name data-type="affiliation/lineage"} and keep the count of the white works. In about 694 AF they make Theimanu their Keeper, and the island's whole tally comes to rest with [[affiliation-keepershouse|the Keeper's House]].
 
-:::secret {title="The Office Nobody Made"}
+:::secret
 
 The Keeper of the Failing Works holds an office of recent and unadmitted creation. [[affiliation-councilisland|The Council of the Island]] has never admitted to it, and the record at Ithorinu holds no decision that made it. Who first gave the office its charge is not recorded anywhere.
 
@@ -125,7 +131,7 @@ In about 700 AF the spring-stone of [[place-narivothei|Narivothei]], in its vall
 ## What It Left {#what-it-left}
 
 - **Three pale marks on the crest.** Three white wind-stones, each visible a day's walk off along the Ring.
-- **The count at Kuomethei.** Every white work on the island, where it stands and the season the Rite was spoken over it, kept by the Keeper and given out to nobody.
+- **The count at Kuomethei.** Every white work on the island, where it stands and the season the Rite was spoken over it, kept by the Keeper and not given out.
 - **The unanswered petition.** A village whose stone is white and whose neighbors have begun to treat it as though it had done something wrong.
 
 ## See Also {#see-also}

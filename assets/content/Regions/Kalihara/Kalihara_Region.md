@@ -36,7 +36,7 @@ Beyond its mountains, its bowl and its lake, the named places of the interior ar
 
 ## Peoples and Culture
 
-The Kaliharans are one people and two kinds. The Kaliharan of the interior keeps the [Three Observances]{.name data-type="lore/custom"} of [[affiliation-tharivaan|Thári-vaan]], tends a terrace, grove or stretch of shore that is his, and has probably never met a foreigner. The Kaliharan of the ports speaks three trade tongues, lives beside Vedyaran and Taruzelian families, and is almost never admitted inland either. Both hold that the arrangement is the cost of touching the world without letting it in. The culture note [[lore-kaliharanclt|Kaliharan]] sets out what they believe and what a person owes; the language is [[skill-kalihrlng|Kalihari]], with the harbor pidgin [[skill-valtarlng|Valtari]] in the ports.
+The Kaliharans are one people and two kinds. The Kaliharan of the interior keeps the [Three Observances]{.name data-type="lore/custom"} of [[affiliation-tharivaan|Thári-vaan]], tends a terrace, grove or stretch of shore that is his, and has probably never met a foreigner. The Kaliharan of the ports speaks three trade tongues, lives beside Vedyaran and Taruzelian families, and is almost never admitted inland either. Both hold that the arrangement is the cost of touching the world without letting it in. What they believe and what a person owes are set out under [[lore-kaliharanclt|Kaliharan]]; the language is [[skill-kalihrlng|Kalihari]], with the harbor pidgin [[skill-valtarlng|Valtari]] in the ports.
 
 ## Politics and Power
 
@@ -44,7 +44,7 @@ The region is held by Kalihara, one polity of lineages and ports under [[affilia
 
 ## Current Situation {#present}
 
-The region is quiet on its face, and the quarrels in it are all about the works. Each place's own note tells its part in full.
+The region is quiet on its face, and the quarrels in it are all about the works.
 
 - **The coast and the ports.** The current-stones have run intermittently for a generation, and foreign masters have begun to make landfall on the eastern coast without a pilot. The pilots of [[place-vaelukoa|Vaelukoa]] recut their tally-cords more often than they did, and the Warden of the Approaches tells the Council that the approaches hold. At [[place-ilovanu|Ilovanu]] the House of Factors wants more hulls, and [[place-nalurithan|Nalurithan]]'s merchant houses still hold that the gem trade is theirs.
 - **The Ring.** Three of the wind-stones on the crest are dead and two more work badly. Storms come over the southern crest whole, the terraces under [[place-klhrcldpss|the Cloud Pass]] have had a dry Wet-Turn, and the Avoluthei, who hold the pass, blame the ports and keep their gate shut a little longer each year.
@@ -77,8 +77,10 @@ The region's people have lived on the island for as long as their record runs, a
 : the people, their observances and their names
 
 [[place-reithovani|Reithovani]]
+: the fishing village whose fishing-stone has gone white
 
 [[place-vaelukoa|Vaelukoa]]
+: the reef village where the island's pilots are raised
 
 [[scenario-apprchshold|The Approaches Hold]]{.show}
 : the campaign frame that reaches here

@@ -33,13 +33,13 @@ data:
     nose: straight
     brow: straight
     mouth: full
-    extra_features: [a fine grey dust in the creases of his hands]
+    extra_features: [a fine gray dust in the creases of his hands]
   packFolder: kalihara
 ---
 
 # Appearance {#appearance}
 
-Marivano Luanithei is a 38-year-old man who stands 5'8" tall with a medium build. He has brown, smooth skin, dark brown hair cut short, and brown eyes in an oval face. A fine grey dust stays in the creases of his hands however often he washes.
+Marivano Luanithei is a 38-year-old man who stands 5'8" tall with a medium build. He has brown, smooth skin, dark brown hair cut short, and brown eyes in an oval face. A fine gray dust stays in the creases of his hands however often he washes.
 
 # Dossier {#dossier}
 

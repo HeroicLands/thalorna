@@ -36,7 +36,7 @@ The Zazurari's yard-keeper sits at the gate of the yard from dawn to dark. A cus
 
 The room opens for fewer factors than it did. The Zazurari say so only among themselves, since it raises nothing to say it on the quay, and they have raised the price of a day. A Nalurithan house has offered to buy every day of the next Deepwater outright, and a Vedyaran factor whom the room has never refused is being courted by every merchant in the quarter. The custodian who walks it at dawn has asked the yard-keeper, once, how many tenants the oval refused in the last turning, and gone away with the number without a word.
 
-:::secret {title="What the Custodians Have Not Told the Council"}
+:::secret
 
 [[affiliation-councilisland|The Council of the Island]] holds that no foreigner enters a work, and no Council has been told that the House lets one by the day in the foreign quarter. The custodians of Thal-ari have known for three centuries. They tend the Dry Room as every work is tended, exactly and every morning, and they hold that the tending is theirs and the door is not: a procedure belongs to its work, and nothing in it bids a custodian keep anyone out. So they have never carried the matter to the Council, and the Zazurari have never asked them to.
 

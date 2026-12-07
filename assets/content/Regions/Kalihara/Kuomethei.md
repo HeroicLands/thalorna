@@ -28,7 +28,7 @@ Kuomethei stands high on the southern crest of [[place-klhrring|the Ring]], belo
 
 The custodians who tend the wind-stones along the crest, and the pass lineages who walk them, winter at Kuomethei, since the high paths are closed in [[lore-walksreckon|Deepwater]] and the village sits in reach of the whole southern crest. The custodians of the dark works live here too and keep the count of the white works, with no work left to tend. The village is the lineage's, and the custodians are its guests.
 
-:::secret {title="The Office Without a Name"}
+:::secret
 
 The custodians of the dark works hold an office that [[affiliation-councilisland|the Council]] does not name.
 

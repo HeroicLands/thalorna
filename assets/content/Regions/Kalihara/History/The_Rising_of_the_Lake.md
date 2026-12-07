@@ -68,7 +68,7 @@ data:
         - by: affiliation-tharivaan
           says: The Ring trembled, and the Warm is tended as it has always been tended.
           agrees: full
-          withholds: what the Bearer of the Crisis reads of the Warm
+          withholds: the procedures of the Warm
       unresolved:
         - whether the tremor has anything to do with the Warm, which the custodians hold keeps the Ring asleep
     - id: secondtremor
@@ -101,7 +101,7 @@ In about 710 AF, during the [Tenth-Year Walk]{.name data-type="lore/custom"} of 
 
 In about 719 AF the Ring trembles again, during the Tenth-Year Walk of [[place-mirthaan|Mirthaan]]'s senior custodians, which ends on Ithari-sari like the rest. Everyone on the Walk feels it, and nothing falls. The archive now holds two tremors, in the last two Walks to end on the Massif, and none before them.
 
-:::secret {title="What the Bearer Reads"}
+:::secret
 
 The Bearer of the Crisis reads the Warm's Rod cooler than the oldest account of the Warm in Veshvaan's archive, and has told nobody. A kaan-sili's drawing of the Warm's warm patches, made last year, shows them smaller than the archive's oldest drawing. The Warm answers a boatman of the Marivoel, who feels it working as it always has. Nothing on the summit decides between them, and nothing shows that the tremors follow from the Warm at all.
 

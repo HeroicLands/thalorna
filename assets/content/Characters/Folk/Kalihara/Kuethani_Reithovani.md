@@ -49,7 +49,7 @@ Kuethani Reithovani is a kaan-vaar of the [Ithakan]{.name data-type="affiliation
 
 ## Background
 
-The reef gives less each season, and the spring behind the village runs salt in the dry months. The village has stopped sending its catch to the coasters of Ilovanu, the coasters have stopped calling, and Ilovanu has had no word from it for months. After the stone went dark Kuethani did something the custodians' procedures do not cover, and the village will not say what. The people who remain are quiet, and the boats do not go out at dawn.
+The fish left the reef the season the stone went white and have not come back, and the spring behind the village runs salt in the dry months. The village has stopped sending its catch to the coasters of Ilovanu, the coasters have stopped calling, and Ilovanu has had no word from it for months. After the stone went dark Kuethani did something the custodians' procedures do not cover, and the village will not say what. The people who remain are quiet, and the boats do not go out at dawn.
 
 A custodian of a dark work may go to [[affiliation-keepershouse|the Keeper's House]] at Kuomethei, and Kuethani has not gone. She still walks out to the white stone every morning at the hour of the old tending, stands beside it, and walks back.
 

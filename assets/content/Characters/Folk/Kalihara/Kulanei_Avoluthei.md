@@ -101,7 +101,7 @@ None.
 1. _Avoluthei · Approaches — The Band Asked For._ The custodians have given leave for an outsider to be walked inland over [[place-klhrcldpss|the Cloud Pass]], and the Elder who blames the ports must choose who leads the walk and have [[miscgear-cloudpassblindfold|the band]] woven. He wants the outsider's reasons from someone the outsider trusts.
 2. _Avoluthei · Tending — Dry Below the Pass._ [[place-klhrestrrc|The terraces]] below the inner face have been dry in the Wet-Turn, and Kulanei wants proof that the foreign hulls brought it, to lay before the Council. Whatever the party finds on the crest above [[place-avoluthei|Avoluthei]], he means to hear only half of it.
 
-:::secret {title="What the Elder Feels"}
+:::secret
 
 1. _Avoluthei · Order — The Stone Above the House._ The wind-stone of [[place-klhrcldpss|the pass]] answers Kulanei, and he has felt it working badly for several seasons. He has told nobody, and he wants the one bondservant of [[affiliation-lineageavoluthei|the lineage]] who has begun to feel it too sent down to the coast on any errand that keeps him there.
 

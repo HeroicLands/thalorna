@@ -103,7 +103,7 @@ He reads every change on the water as a change in prices, and he does not ask wh
 1. _Ilovanu · Council — The House's View._ Mahitua wants the Councilor of the ports to carry to [[affiliation-councilisland|the Council]] a proposal that the pilots' fees be lowered while the approaches open of themselves. He wants a party to learn what [[being-luathenvaeluk|Luathen Vaelukoa]], the Warden of the Approaches, means to say against it before the Council sits.
 2. _Ilovanu · Abroad — Cardamom Sold Forward._ The tables of [[being-olvlthlr|Olivael Ithaluor]] show the sky straying from its reckoning, and Mahitua wants her findings kept from the House until he has sold the season's [[miscgear-kalicardamom|cardamom]] forward to the Vedyaran houses across the water.
 
-:::secret {title="The Captain Paid to Come Back"}
+:::secret
 
 1. _Ilovanu · Approaches — Landfall Again._ Mahitua pays a foreign captain who made landfall on the eastern coast without a pilot of [[affiliation-wardensapproaches|the Wardens]] to do it again with a full hold, so that [[affiliation-housefactors|the House]] can lay the voyage before the Council as proof that the approaches are open. The captain wants a party aboard who can swear to the passage.
 

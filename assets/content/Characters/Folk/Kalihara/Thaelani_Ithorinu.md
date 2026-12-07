@@ -100,7 +100,7 @@ None. The Speaker answers to the Council.
 1. _Ithorinu · Council — What the Speaker Asks._ The Speaker must send an Envoy abroad with a question and no admission. The party carries the [[miscgear-speakerstoken|Speaker's token]] and the question, and works out on the road what is really being asked.
 2. _Ilovanu · Council — The Second Asking._ A foreign master at the quay puts to [[being-ithovalimarth|Ithovali Marithoa]], the harbor-warden, a question the Council has never been asked, in words a Kaliharan might choose. Thaelani wants to know who taught him to ask it, and she wants the party to find out before the Council sits.
 
-:::secret {title="The Unrecorded Office"}
+:::secret
 
 1. _Ithorinu · Council — The Silence in the Record._ The record at Ithorinu holds no decision that made the Keeper of the Failing Works, and Thaelani has noticed the silence. She wants someone with no lineage on the island to walk to [[place-kuomethei|Kuomethei]] and learn who gave the office its charge.
 

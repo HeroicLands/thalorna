@@ -65,7 +65,7 @@ sohl: {system: {commonSkills: [kalihrlng]}}
 
 ## Overview {#overview}
 
-The Avoluthei (_avoluthei_, cloud pass) holds [[place-klhrcldpss|the Cloud Pass]], the high notch by which the road from the eastern coast crosses [[place-klhrring|the Ring]] into [[place-klhrbowl|the Bowl]]. The lineage keeps the road: its cut steps, its rope bridges over the ravines, the shelters below the crest and the gate at the village of [[place-avoluthei|Avoluthei]], which carries the lineage's name and stands in cloud for most of the year. Their country lies on both sides of the crest.
+The Avoluthei (_avoluthei_, cloud pass) hold [[place-klhrcldpss|the Cloud Pass]], the high notch by which the road from the eastern coast crosses [[place-klhrring|the Ring]] into [[place-klhrbowl|the Bowl]]. The lineage keeps the road: its cut steps, its rope bridges over the ravines, the shelters below the crest and the gate at the village of [[place-avoluthei|Avoluthei]], which carries the lineage's name and stands in cloud for most of the year. Their country lies on both sides of the crest.
 
 ## Character
 

@@ -16,7 +16,7 @@ The Kaliharans say their civilization was given to them. Agriculture, medicine, 
 
 :::secret {title="The Teachers in the Private Account"}
 
-The custodians' record places the teachers on the island before 10,000 BF, taking in the scattered human bands they found there without a conquest ([[lore-ithariarrv|The Coming of the Teachers]]). It sets the raising of the island's civilization at about 9,280 BF, a round figure counted back ([[lore-kaliharupl|The Raising of Kalihara]]). It fixes the departure exactly, at 7,300 BF: a disturbance among the teachers, further instructions given in haste to the caretakers of the works, and an abrupt absence, with no cause and no destination ([[lore-itharidprt|The Departure of the Teachers]]). The custodians call the teachers Ithari, those who came before. The record describes the island's own works and its own keeping, and it identifies no maker of anything elsewhere in the world.
+The custodians' record places the teachers on the island before 10,000 BF, taking in the scattered human bands they found there without a conquest ([[lore-ithariarrv|The Coming of the Teachers]]). It sets the raising of the island's civilization at about 9,280 BF, a round figure counted back ([[lore-kaliharupl|The Raising of Kalihara]]). It fixes the departure exactly, at 7,300 BF: a disturbance among the teachers, further instructions given in haste to the caretakers of the works, and an abrupt absence, with no cause and no destination ([[lore-itharidprt|The Departure of the Teachers]]). The custodians call the teachers Ithari, those who came before.
 
 :::
 
@@ -44,7 +44,7 @@ In the Bowl the lake rises above the marks the Kuethori read at the head of the 
 
 None of it is wear or damage. The substance of the works takes no harm from anything, and the custodians know the procedures and not the principles. A work going wrong gives no sign of how long it has, and the island that has kept its gift for eighty centuries cannot repair it.
 
-:::secret {title="What the Senior Custodians Hold"}
+:::secret
 
 The silkan carry the count of failures and keep it within their rank. The Bearer of the Crisis reads the Warm's Rod cooler than the oldest account of the Warm in Veshvaan's archive and has told nobody. The Keeper's office is of recent and unadmitted creation, and the Council's record holds no decision that made it.
 

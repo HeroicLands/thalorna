@@ -546,7 +546,7 @@ No fighter
 The Forged Inheritance
 : A young widow of a foreign family long settled in Vashurán brings Ilumanei her marriage contract, which he drew up and witnessed twelve years ago at the register. Her husband's brother now calls it a forgery, to take the house, the boat and the warehouse share that should be hers. Ilumanei asks a party to help him prove the document real and find who tampered with the register's copy.
 
-:::secret {title="The Forged Inheritance"}
+:::secret
 Navatei Koathevoi sells altered copies to clients who want an inconvenient contract undone, through a clerk at the wardens' hall in Ilovanu who can reach the register's copies. The brother-in-law is one of his clients.
 :::
 
@@ -556,7 +556,7 @@ The Clipped Contract
 The Orphan Pupil
 : A gifted street orphan, [Ruvaneli]{.name data-type="being/npc"}, begs Ilumanei to teach him, and Ilumanei takes him on with delight. Soon afterward Ilumanei's best clients begin taking their work to the guild, and he asks a party to learn how the guild knows who his clients are.
 
-:::secret {title="The Orphan Pupil"}
+:::secret
 Navatei planted the boy to learn Ilumanei's methods and name his clients. Ruvaneli has come to love his master and is torn by his task, and the party that finds him out decides whether Ilumanei learns it from them or from the boy.
 :::
 

@@ -4,4 +4,4 @@
 
 **Places**
 
-- The Warm's GM notes clarify what only its Bearer perceives.
+- The Warm's page keeps its spoilers behind spoiler blocks.

@@ -40,7 +40,7 @@ The rest of the islet lives from the reef. Its fishermen net round the lantern s
 
 Telvari is the seat of [[affiliation-wardensapproaches|the Wardens of the Approaches]]. The Warden of the Approaches keeps the watch over the eastern approaches from here and answers to [[affiliation-councilisland|the Council of the Island]], and the pilots and watchers answer to the Warden and to no merchant house. A Harbor-Warden keeps the town's own anchorage. The pilots' households keep a living held stone of [[place-telvaristone|the Telvari Stone]], which stands on the far side of the islet from the town and is tended by custodians formed at [[place-thalari|Thal-ari]]. No foreigner is taken across the islet, and none has seen the stone.
 
-:::secret {title="What the Warden Feels"}
+:::secret
 
 The Warden of the Approaches, [[being-luathenvaeluk|Luathen Vaelukoa]], is answered by the Telvari Stone, and he feels it flicker. He hides it from his own pilots, and he tells the Council that the approaches hold.
 

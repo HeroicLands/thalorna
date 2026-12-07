@@ -106,7 +106,7 @@ None.
 1. _Kuethori · Order — The Elder Sends._ [[place-stillwatersill|The sill]] drifts and only a bondservant of [[affiliation-lineagekuethori|the lineage]] feels it. Avaelith must ask him, in front of the whole lineage, what he feels, and the party is asked to stand with her when she does.
 2. _Kuethori · Abroad — The Elder's Offer Answered._ A foreign scholar in the quarter at [[place-ilovanu|Ilovanu]] has sent word to Kuethori that [[miscgear-thessansdiagrams|his drawings of a failing work]] can say what the lake will do. Avaelith wants him tested before she risks the lineage's name on him.
 
-:::secret {title="The Elder's Decision"}
+:::secret
 
 1. _Kuethori · Tending — Giving Up a Live Work._ Avaelith has decided that the Kuethori will ask [[place-mirthaan|Mirthaan]] for the Rite of Last Tending over the sill while it is still gray, and she means to say so in the Council when it next sits. She wants [[miscgear-gapstone|the Gap Stone]] carried to Mirthaan first, so that the custodians cannot say the lineage held anything back.
 

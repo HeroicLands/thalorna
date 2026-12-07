@@ -3,7 +3,7 @@ shortcode: ithovalimarth
 name: {full: Ithovali Marithoa, en: [Harbor-Warden Ithovali]}
 type: being
 subType: npc
-description: "The Harbor-Warden of Ilovanu, a master pilot who keeps the principal anchorage open to foreign hulls, decides what a foreigner may see from it, and counts the ships that reach the coast without a pilot."
+description: "The Harbor-Warden of Ilovanu, a master pilot who keeps the principal anchorage open to foreign hulls, and decides what a foreigner may see from it."
 tags: []
 data:
   icon: icon-person
@@ -59,7 +59,7 @@ He was born to a household of the lineage [Marithoa]{.name data-type="affiliatio
 
 Foreign masters have begun to make landfall on the eastern coast without a pilot. The harbor-wardens of the four ports report every sail to the Warden, and the Warden reports to the Council that the approaches hold.
 
-:::secret {title="The Unpiloted Count"}
+:::secret
 Ithovali keeps a tally of every foreign hull that reaches the coast without a pilot aboard, and he reports fewer than he counts. Some he enters as piloted; some he does not enter at all. He tells himself that a number in the Council's hearing does more harm than the hulls themselves, and he has not told the Warden what he leaves out.
 :::
 
@@ -79,7 +79,7 @@ He knows every foreign master who has used the anchorage in his time, what each 
 
 ### Weaknesses
 
-He has started to keep the truth from the people he answers to, and every season he leaves a little more out.
+He trusts his own judgment of a foreign master over any report, and acts on it before he says so.
 
 ## Social
 
@@ -106,7 +106,7 @@ He has started to keep the truth from the people he answers to, and every season
 2. _Ilovanu · Order — The Dock-Hand._ A dock-hand at [[place-ilovanu|Ilovanu]] is answered by a current-stone he has never seen, and he has asked to be put on the pilots' roll of [[affiliation-wardensapproaches|the Wardens]]. Ithovali must judge whether the man feels what he says he feels before the Warden hears of it.
 3. _Reithovani · Approaches — No Word from the Coast._ Ilovanu has had no word from [[place-reithovani|Reithovani]] for months, and the coasters no longer call there. Ithovali wants a party to walk the coast path south and learn why the boats do not go out.
 
-:::secret {title="The Unpiloted Count"}
+:::secret
 
 1. _Telvari · Approaches — Unpiloted._ A hull from the [[place-midhalnrgn|Midhalión Region]] makes landfall at [[place-reithovani|Reithovani]] with no pilot aboard and a captain who says the currents past [[place-telvaristone|the Telvari Stone]] were ordinary. Ithovali reports it as piloted, and the captain is telling the story in the quarter.
 

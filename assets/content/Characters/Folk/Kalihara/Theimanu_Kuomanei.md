@@ -60,8 +60,8 @@ He was a kaan-vaar of the wind-stones of the southern crest, formed at [[place-m
 
 He went to the House, as some custodians of dead works do, and the House made him its Keeper. He walks out himself to see a work reported dead before the House enters it in the count, and he has walked farther than any Counter of the White. The count is not given out. The lineages know their own stones and the stones within sight of them, and the island's whole tally rests at Kuomethei with him.
 
-:::secret {title="The Office Nobody Made"}
-The Keeper of the Failing Works holds an office of recent and unadmitted creation. [[affiliation-councilisland|The Council of the Island]] has never admitted to it, its record holds no decision that made it, and the House holds no seat in the Council. Theimanu keeps a count that the Council does not ask for and that the silkan already hold, and he knows the number the count has reached.
+:::secret
+The Keeper of the Failing Works holds an office of recent and unadmitted creation. [[affiliation-councilisland|The Council of the Island]] has never admitted to it, its record holds no decision that made it, and the House holds no seat in the Council. Theimanu keeps a count that the Council does not ask for and that the silkan already hold, and he knows the number the count has reached. He wants the office that holds the count recognized as an office.
 :::
 
 ## Psyche
@@ -72,7 +72,7 @@ Theimanu is blunt, tireless and quietly grieving. He talks to the custodians of 
 
 ### Motivation
 
-He wants something to tend, for himself and for every custodian in the House, and he wants the office that holds the count recognized as an office.
+He wants something to tend, for himself and for every custodian in the House.
 
 ### Strengths
 
@@ -99,7 +99,7 @@ None.
 ### Affiliations
 
 - **[[affiliation-keepershouse|The Keeper's House]]**: Theimanu is a Custodian of a Dark Work and holds the House as Keeper of the Failing Works.
-- **[[affiliation-thuari|Thuari]]**: he sits with the assembly as its Voice of the Works, and when it hears the crest walls he is heard first, with his count of the white stones, which the delegates asking for labor would rather leave out.
+- **[[affiliation-thuari|Thuari]]**: he sits with the assembly as its Voice of the Works, and when it hears the crest walls he is heard first, with the count of the crest's white stones, which the delegates asking for labor would rather leave out.
 - **[[affiliation-kalihara|Kalihara]]**: he stands as an Ithakan and holds the office of Keeper of the Failing Works.
 - **[[affiliation-tharivaan|Thári-vaan]]**: he is a kaan-vaar.
 
@@ -108,7 +108,7 @@ None.
 1. _Kuomethei · Tending — Why the Slope Holds._ The Master of the Terraces at [[place-koathevoi|Koathevoi]] wants to know what keeps [[place-kuomethei|Kuomethei]]'s hillside up when every slope around it has come down, and the village answers that the grove-stone tends the grove. The party is sent to watch a work do something nobody has asked it to do.
 2. _Avoluthei · Order — The Counter Turned Back._ A Counter of the White has walked to see the wind-stone of the Cloud Pass after someone reported it dark to [[affiliation-keepershouse|the House]], and the Avoluthei, who say the stone is well, have turned him back at the gate of [[place-avoluthei|Avoluthei]]. Theimanu wants a party that the gate does not know to reach the crest.
 
-:::secret {title="The Office Nobody Made"}
+:::secret
 
 1. _Kuomethei · Council — The Count Carried Down._ Theimanu wants the count carried by hand to [[being-thaelaniithr|Thaelani Ithorinu]], the Speaker for the Island, so that the Council cannot say it was never told. He cannot carry it himself, because the Keeper of [[affiliation-keepershouse|the Keeper's House]] holds an office the Council does not admit and has no way into the Council's house.
 

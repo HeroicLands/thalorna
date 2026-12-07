@@ -22,7 +22,6 @@ data:
     being-luoritheiluak: friend
     being-arovaelthein: acquaintance
     being-luarivaomaeth: acquaintance
-    being-tharivoaithev: dependent
   gender: male
   species: humanflk
   born: "648.212"
@@ -59,9 +58,13 @@ Reivano Koamanei is a silkan of the [Ithakan]{.name data-type="affiliation/order
 
 He was born of the lineage [Koamanei]{.name data-type="affiliation/lineage"}, the Deep Root, and taken to Veshvaan as a kaan-sili because a work answered him. He has spent his life in the archive and on the summit, and he has never been to the coast. He knows the procedures of the Warm by heart and the archive's accounts of it by the line, and the other silkan defer to him on what the oldest slabs record.
 
-His office is held in strict confidence, and the knowledge it holds does not descend below the silkan. In the Council he answers what is asked about the Warm with what the procedure is, and the Speaker has stopped asking.
+In the Council he answers what is asked about the Warm with what the procedure is, and the Speaker has learned to expect it.
 
-:::secret {title="The Bearer's Reading"}
+:::secret
+His office is held in strict confidence, and the knowledge it holds does not descend below the silkan.
+:::
+
+:::secret
 Set against the oldest account of the Warm in Veshvaan's archive, the Warm's Rod reads cooler than that account records. Reivano holds this and has told nobody, the Council and the other silkan included. The Warm also answers him, and he feels it working as it always has, so the cooling reads to him only from the archive comparison. He does not know which of the two to believe, and kaan-vaar gives him no procedure for deciding.
 :::
 
@@ -81,7 +84,7 @@ He knows the archive of Veshvaan better than any living custodian, and no one ha
 
 ### Weaknesses
 
-He keeps a secret by keeping silence, and silence is the one thing the Council has learned to notice.
+He answers every question with the procedure, and the Council has learned that the procedure is all it will hear from him.
 
 ## Social
 
@@ -95,7 +98,7 @@ None. The silkan answer to no one but one another.
 
 ### Enemies
 
-- [[being-thaelaniithr|Thaelani Ithorinu]]: the Speaker for the Island, who has learned that the Bearer knows something and that she will not hear it from him.
+- [[being-thaelaniithr|Thaelani Ithorinu]]: the Speaker for the Island, who puts her questions about the Warm to him and is answered with the procedure.
 - [[being-arovaelthein|Arovael Theinuvael]]: the Elder of the Sílhari Circle, whose argument he regards as kaan-vaar abandoned.
 
 ### Affiliations
@@ -107,10 +110,10 @@ None. The silkan answer to no one but one another.
 ## Plot Hooks
 
 1. _Veshvaan · Order — The Boatman on the Summit._ A bondservant of the Marivoel who rows the silkan across the lake says [[place-sulvaan|the Warm]] answers him, and he has begun to stand at the foot of the summit path at dawn. Reivano wants him kept off the summit and wants to know what the man feels.
-2. _Veshvaan · Tending — The Patches Moved._ A kaan-sili's fresh drawing of a work's warm patches does not lie over the oldest drawing of them in the archive at [[place-veshvaan|Veshvaan]]. Reivano must decide whether the work changed or a copyist did, and no procedure covers either.
 
-:::secret {title="The Bearer's Reading"}
+:::secret
 
 1. _Veshvaan · Tending — A Degree._ [[miscgear-warmsrod|The Bearer's rod]] is cooler in the hand than the archive's oldest account of [[place-sulvaan|the Warm]], and the account is the archive's oldest object and may itself be wrong. Reivano wants a second reading of the Warm from someone who owes the silkan nothing.
+2. _Veshvaan · Tending — The Patches Differ._ A kaan-sili's fresh drawing of a work's warm patches does not lie over the oldest drawing of them in the archive at [[place-veshvaan|Veshvaan]]. Reivano must decide whether the work changed or a copyist did, and no procedure covers either.
 
 :::

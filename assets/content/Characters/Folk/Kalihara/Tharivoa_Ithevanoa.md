@@ -14,7 +14,7 @@ data:
   culture: kaliharanclt
   homes: [veshvaan]
   affiliations: {kalihara: {rank: 3}, tharivaan: {rank: 2}}
-  socialTies: {being-reivanokoamn: patron}
+  socialTies: {}
   gender: female
   species: humanflk
   born: "702.140"
@@ -51,7 +51,7 @@ Tharivoa Ithevanoa is a kaan-sili of the [Ithakan]{.name data-type="affiliation/
 
 The silkan set her to draw. A kaan-sili with a steady hand is given charcoal and bark-cloth and taken to a work, and she draws the places where its gray is warm to the hand, so that the drawing can be laid beside the archive's drawings of the same work. Last year, at sixteen, she was taken up the summit path, under a silkan's eye, to draw the warm patches of [[place-sulvaan|the Warm]].
 
-Her drawing does not lie over the archive's oldest one. The patches are where they should be, and smaller. She drew the Warm again the next morning and the next, and the patches did not move back. She gave the drawings to the silkan who took her up, and nobody has spoken to her of them since.
+Her drawing does not lie over the archive's oldest one. She drew the Warm again the next morning and the next, and her drawings did not change. She gave the drawings to the silkan of Veshvaan.
 
 She is to carry the elders' tools on Veshvaan's next [Tenth-Year Walk]{.name data-type="lore/custom"}, which is how a kaan-sili is shown every work she may one day tend, and the Walk ends at Ithari-sari.
 
@@ -71,7 +71,7 @@ She has the best eye and hand of her year at Veshvaan, she holds an account word
 
 ### Weaknesses
 
-She asks questions a kaan-sili does not ask, and she cannot tell which ones they are. The silence that followed her drawing frightens her more than the drawing did.
+She asks questions a kaan-sili does not ask, and she cannot tell which ones they are.
 
 ## Social
 
@@ -81,7 +81,7 @@ She asks questions a kaan-sili does not ask, and she cannot tell which ones they
 
 ### Patrons
 
-- [[being-reivanokoamn|Reivano Koamanei]], the Bearer of the Crisis, the silkan who took her up the summit path.
+- The silkan of Veshvaan, who set her to draw.
 
 ### Enemies
 
@@ -94,11 +94,11 @@ None.
 
 ## Plot Hooks
 
-1. _Veshvaan · Tending — Two Drawings._ A kaan-sili's fresh drawing of the Warm's warm patches does not lie over the archive's oldest drawing, and the drawing has gone into a silkan's keeping and not come out. Tharivoa wants someone who is not a custodian to look at the two drawings side by side and tell her whether her hand is at fault.
+1. _Veshvaan · Tending — Two Drawings._ A kaan-sili's fresh drawing of the Warm's warm patches does not lie over the archive's oldest drawing. Tharivoa wants someone who is not a custodian to look at the Warm beside the archive's drawing and tell her whether her hand is at fault.
 2. _Veshvaan · Tending — The Tools on the Walk._ Tharivoa is to carry the elders' tools on the next Tenth-Year Walk, and the kaan-sili who carried them on the last one, now a kaan-vaar of the terraces, says the Ring shook the tools out of his hands on the shoulder of the Massif. She wants to hear it from him before she goes.
 
-:::secret {title="Whose Drawing It Is"}
+:::secret
 
-1. _Veshvaan · Tending — The Second Witness._ The silkan who took Tharivoa up the summit was [[being-reivanokoamn|Reivano Koamanei]], who already reads the Warm's Rod cooler than the archive's oldest account. Her drawings are the first thing besides the Rod that agrees with him, and the first that someone else made. He has kept them and told nobody, and he has asked for her on the next Walk so that she stays where he can see her.
+1. _Veshvaan · Tending — The Second Witness._ In Tharivoa's drawings the warm patches of the Warm are where the archive's oldest drawing has them, and smaller. The silkan who took her up the summit path was [[being-reivanokoamn|Reivano Koamanei]], the Bearer of the Crisis. She gave him the drawings, and nobody has spoken to her of them since; that silence frightens her more than the drawing did. Reivano already reads the Warm's Rod cooler than the archive's oldest account. Her drawings are the first thing besides the Rod that agrees with him, and the first that someone else made. He has kept them and told nobody, and he has asked for her on the next Walk so that she stays where he can see her.
 
 :::

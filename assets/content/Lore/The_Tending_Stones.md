@@ -20,7 +20,7 @@ A village and its stone are one holding. The lineage's water, catch or harvest i
 
 A tending-stone fails as every work fails. It may work badly, giving less water or fewer fish in some seasons than others; it may stop, and look as it always has until the season it is needed; or it may go white, bone-white and hard, entire and at once. A white stone is seen by every lineage within sight of the village.
 
-The whitening is the poverty everyone can see. A village whose stone has gone white keeps its people and loses its certainty, and the lineages round it reckon it poorer from that season on. What the stone kept goes on without it, and worse: the spring of [[place-narivothei|Narivothei]] still runs, muddier than it did and brown after rain, and the reef of [[place-reithovani|Reithovani]] gives less each season while the village spring runs salt in the dry months.
+The whitening is the poverty everyone can see. A village whose stone has gone white keeps its people and loses its certainty, and the lineages round it reckon it poorer from that season on. What the stone kept goes on without it, and worse: the spring of [[place-narivothei|Narivothei]] still runs, muddier than it did and brown after rain, and the fish have left the reef of [[place-reithovani|Reithovani]] and not come back while the village spring runs salt in the dry months.
 
 The custodians perform the [Rite of Last Tending]{.name data-type="lore/custom"} over a white stone, as the procedures prescribe, and record the failure; the stone does not change. It stays where it stands, white, beside the spring or the shore it kept, and the village goes on living beside it.
 

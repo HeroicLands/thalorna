@@ -103,7 +103,7 @@ None.
 1. _Koathevoi · Council — Two Counts._ [[being-ithavaokoath|Ithavao Koathevoi]], the Master of the Terraces, and the Elder of the lineage Koathevoi each bring the Convener a count of the drowned terraces of [[place-koathevoi|Koathevoi]], and the two counts give different causes. Luorithei wants someone outside both households to walk the shore and tell her which count is right.
 2. _Kuethori · Tending — The Adjustment Refused._ [[affiliation-lineagekuethori|The Kuethori]] have begun to tend [[place-stillwatersill|the sill]] at an hour the procedure does not name, and Luorithei wants to know whether they have changed anything else before she hears it in council.
 
-:::secret {title="The Petition from Narivothei"}
+:::secret
 
 1. _Narivothei · Council — The Petition Not Carried._ The petition the Elder of [[place-narivothei|Narivothei]] sent in the second year after the spring-stone went white reached Mirthaan, and Luorithei kept it from the Council, because a custodian sent to answer it could only confirm what the village already knows. The village, and its herb-woman [[being-naometheinariv|Naomethei Narivothei]] loudest of all, still waits for an answer. In Morakaan's assembly she is heard first on any matter touching a work, and when a delegate raises Narivothei there she answers on procedure alone, while her household knows the petition lies with her.
 

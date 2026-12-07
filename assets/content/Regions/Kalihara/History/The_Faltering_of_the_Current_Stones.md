@@ -26,11 +26,7 @@ data:
       who:
         - {ref: affiliation-wardensapproaches, role: witness}
         - {ref: affiliation-tharivaan, role: witness}
-      accounts:
-        - by: affiliation-wardensapproaches
-          says: The approaches hold.
-          agrees: partly
-          withholds: what the pilots the stones answer feel of them
+      accounts: [{by: affiliation-wardensapproaches, says: The approaches hold., agrees: partly}]
       unresolved: [whether the stones run badly or the water itself has changed]
     - id: unpiloted
       when: ~712
@@ -74,7 +70,7 @@ From about 695 AF the current-stones that the custodians of [[place-thalari|Thal
 
 From about 712 AF foreign masters begin to make landfall on the eastern coast without a pilot, some at the ports and some on the beaches of the lineages, where no foreign hull has come in unpiloted in the whole of the record. [[affiliation-housefactors|The House of Factors]] reckons every such hull good news for the quay and argues that the approaches open of themselves; the Wardens argue that they hold. The quarrel reaches the Council through the Councilor of the ports and through the Elders whose beaches the hulls come to.
 
-:::secret {title="The Register at Ilovanu"}
+:::secret
 
 The Harbor-Warden of Ilovanu counts the ships that reach the coast without a pilot, and enters some of them in the register as piloted. The Warden of the Approaches is answered by the Telvari Stone and feels it working badly, and has told nobody.
 

@@ -99,7 +99,7 @@ None. The Master of the Terraces answers to the Council for the terraces.
 1. _Koathevoi · Tending — The Low Granary._ The oldest granary of [[place-koathevoi|Koathevoi]] is damp at the base, and Ithavao wants its stores carried up to the higher halls before [Deepwater]{.name data-type="lore/calendar"}. The households will not empty a hall their grandmothers filled without a reason they can repeat.
 2. _Koathevoi · Order — The Terrace Child._ The child of a bondservant household of the terraces is answered by [[place-stillwatersill|the work at the head of the Gap]], and Ithavao wants her taken to [[place-mirthaan|Mirthaan]] before the Elder of Koathevoi claims her as proof that the lake is to blame.
 
-:::secret {title="What the Master Feels"}
+:::secret
 
 1. _Kuomethei · Tending — The Stone That Comes and Goes._ The intermittent wind-stone of the southern crest above [[place-kuomethei|Kuomethei]], within sight of [[affiliation-keepershouse|the Keeper's House]], answers Ithavao, and he feels it fail and recover through every storm season. He wants someone to stand beside it through a storm and tell him whether the rain still breaks on the crest when he feels it go.
 

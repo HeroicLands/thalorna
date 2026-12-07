@@ -53,7 +53,7 @@ He was born in Vashurán to a port household. In the ports a lineage name follow
 
 He learned the scripts and the contract forms of the quay as an apprentice in the guild, and he rose in it by drawing up the documents that the Taruzelian houses and the settled foreign families trust. He keeps the guild's fees high and its members few, and a scribe who works for a porter or a boatman for less than the guild's fee does not work for the guild's clients again.
 
-:::secret {title="The Altered Copies"}
+:::secret
 Navatei sells altered copies to clients who want an inconvenient contract undone, through a clerk at the wardens' hall in [[place-ilovanu|Ilovanu]] who can reach the copies in the register there. He has planted an apprentice in Ilumanei's school to learn his methods and name his clients.
 :::
 
@@ -98,7 +98,7 @@ He cannot leave a rival alone, and his schemes against Ilumanei have put the gui
 1. _Vashurán · Approaches — The Charge Before the Guild._ Navatei calls [[being-ilmnnlr|Ilumanei Naoliru]] before the guild of [[place-vashuran|Vashurán]] to answer a charge that his documents are unreliable, brought by a foreign merchant. Navatei wants a party to find witnesses to Ilumanei's errors before the hearing sits, and pays well for any that can be found.
 2. _Vashurán · Approaches — The Foreign Clients._ Ilumanei's school in [[place-vashuran|Vashurán]] takes in the children of settled foreign families as well as porters' children, and Navatei wants to learn which foreign houses are paying for it.
 
-:::secret {title="The Register's Copy"}
+:::secret
 
 1. _Ilovanu · Approaches — The Register's Copy._ The clerk at the hall of [[affiliation-wardensapproaches|the Wardens]] in Ilovanu who reaches the register's copies for Navatei has been seen by the Keeper of the High Registry, and Navatei wants the clerk out of the island before [[being-ithovalimarth|Ithovali Marithoa]], the Harbor-Warden, asks him anything.
 

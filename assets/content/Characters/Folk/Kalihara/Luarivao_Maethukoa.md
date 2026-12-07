@@ -39,7 +39,7 @@ data:
 
 # Appearance {#appearance}
 
-Luarivao Maethukoa is a 52-year-old man who stands 5'9" tall with a heavy build. He has dark brown, weathered and sun-darkened skin, greying black hair tied back, and brown eyes under a heavy brow in a broad face. Both palms are callused like horn from the oar, and his shoulders are a rower's.
+Luarivao Maethukoa is a 52-year-old man who stands 5'9" tall with a heavy build. He has dark brown, weathered and sun-darkened skin, graying black hair tied back, and brown eyes under a heavy brow in a broad face. Both palms are callused like horn from the oar, and his shoulders are a rower's.
 
 # Dossier {#dossier}
 
@@ -96,7 +96,7 @@ None.
 1. _Veshvaan · Order — The Foot of the Path._ Luarivao has asked, through the Marivoel, to be taken up the summit path once at dawn, and the silkan have neither refused nor answered. The household he serves wants someone to carry the question to [[being-reivanokoamn|Reivano Koamanei]], the Bearer of the Crisis, who sat in Luarivao's boat on the morning the Ring trembled.
 2. _Veshvaan · Tending — Rowing in Deepwater._ A council of the custodians has been called at [[place-veshvaan|Veshvaan]] in the middle of Deepwater, when no Marivoel boat crosses, and a kaan-thari from [[place-mirthaan|Mirthaan]] must be on the Massif in three days. Luarivao will row her if someone sits in the bow and bails.
 
-:::secret {title="What the Warm Tells Him"}
+:::secret
 
 1. _Veshvaan · Order — Working as It Always Has._ The Warm answers Luarivao, and he feels it working as it always has. The Bearer of the Crisis reads it cooler than the oldest account in Veshvaan's archive and has told nobody. A party that brings the two men's words together has two true accounts of one work that do not agree, and nothing on the summit to decide between them.
 

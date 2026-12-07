@@ -39,7 +39,7 @@ data:
 
 # Appearance {#appearance}
 
-Avothari Koaluthei is a 45-year-old man who stands 5'8" tall with a medium build. He has smooth tawny skin, greying black hair to his shoulders and grey eyes in a long face with an aquiline nose and a thin mouth. His keeper's thread at the throat carries more knots than most, and there is charcoal on his cuffs from the rubbings.
+Avothari Koaluthei is a 45-year-old man who stands 5'8" tall with a medium build. He has smooth tawny skin, graying black hair to his shoulders and gray eyes in a long face with an aquiline nose and a thin mouth. His keeper's thread at the throat carries more knots than most, and there is charcoal on his cuffs from the rubbings.
 
 # Dossier {#dossier}
 
@@ -96,7 +96,7 @@ None. Several silkan wish he would stop counting aloud.
 1. _Veshvaan · Tending — The Unread Count._ Avothari's count of the marks no keeper can call up has reached a number he will say only to the silkan, and he has asked for a council to hear it. He wants witnesses who are not custodians to the asking, so that the council cannot say afterward that it was never asked.
 2. _Veshvaan · Abroad — The Rubbing That Left._ One of Avothari's rubbings is missing from the bundle he carried down to the landing, and the Marivoel boat that took the bundle across also took a factor's letter to [[place-ilovanu|Ilovanu]]. He wants it found before the silkan learn it is gone.
 
-:::secret {title="The Circle's Purpose for the Count"}
+:::secret
 
 1. _Veshvaan · Council — Unread, Not Lost._ Arovael means to lay Avothari's count before [[affiliation-councilisland|the Council of the Island]] as the circle's proof that kaan-vaar has failed: the custodianship cannot keep its own record, so it cannot be trusted to keep the works by procedure alone. Avothari counted to have the marks entered as unread and has not been told what the count is for. When he learns, he must choose between his patron and the silkan who still open the deepest rooms to him.
 

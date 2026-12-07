@@ -47,7 +47,7 @@ This is an adventure of the campaign frame [[scenario-apprchshold|The Approaches
 
 ### The Floor
 
-Ithari-sari does what it has always done, which is nothing anyone has seen. Its procedure is the longest in the archive, and the senior custodians walk it together at the end of the Walk. [[being-luoritheiluak|Luorithei Luakovan]], the Convener of the Councils, comes across from Mirthaan for the last tending and has been asked more than once whether the morning given to the floor every day could be given to a failing work. He has never called the council that would decide it.
+Ithari-sari does what it has always done, which is nothing anyone has seen. Its procedure is the longest in the archive, and the senior custodians walk it together at the end of the Walk. [[being-luoritheiluak|Luorithei Luakovan]], the Convener of the Councils, comes across from Mirthaan for the last tending and has been asked more than once whether the morning given to the floor every day could be given to a failing work. She has never called the council that would decide it.
 
 ## What the Party Can Learn {#what-the-party-can-learn}
 
@@ -62,7 +62,7 @@ Ithari-sari does what it has always done, which is nothing anyone has seen. Its 
 
 - Whether the Ring trembles at the last tending. If it does, everyone on the floor feels it, nothing falls, and the archive gains its third tremor in three Walks.
 - Whether Reivano tells anyone what the Rod reads, and whom.
-- Whether the Convener answers the question put to him on the floor, or carries it back to Mirthaan unanswered.
+- Whether the Convener answers the question put to her on the floor, or carries it back to Mirthaan unanswered.
 
 ## Hooks {#hooks}
 
@@ -114,7 +114,7 @@ The Walk comes home across the lake in the late afternoon of a Stillwater day, a
 
 **Player choices.** A party with standing to speak, or that has persuaded someone who has it, can put a question to the Convener: whether the morning given to the floor might be given to a failing work, whether Avothari's count will be heard, or whether the Warm is what the Bearer reads it to be.
 
-**Consequences.** Whatever is said on the floor is said before every senior custodian of the region, and the Walk carries it home to every sanctuary they serve. The Convener answers by the procedure, if he answers at all.
+**Consequences.** Whatever is said on the floor is said before every senior custodian of the region, and the Walk carries it home to every sanctuary they serve. The Convener answers by the procedure, if she answers at all.
 
 ## Endings {#endings}
 

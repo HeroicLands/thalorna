@@ -15,7 +15,7 @@ data:
   governance:
     model: council
     summary: >-
-      The Ithakan—"Keepers of What Was Left"—are the custodial priesthood at the spiritual and institutional heart of Kaliharan society, organized into four ranks "each defined less by hierarchy than by the kind of responsibility held." Their charge is to preserve the precursors' knowledge, maintain the ancient structures, and keep the balance from being disrupted; over eighty centuries the engineering has become liturgy, and they perform it with meticulous precision whether or not the original purpose survives.
+      The Ithakan—"Keepers of What Was Left"—are the custodial priesthood at the spiritual and institutional heart of Kaliharan society, organized into four ranks, each defined less by hierarchy than by the kind of responsibility held. Their charge is to preserve inherited knowledge, maintain the ancient structures, and keep the balance from being disrupted; over eighty centuries the tending has become liturgy, and they perform it with meticulous precision whether or not the original purpose survives.
     ranks:
       - level: 0
         title: Unkept
@@ -40,7 +40,7 @@ data:
       - level: 5
         title: silkan
         description: >-
-          "Clear-seer of the keepers"—the rarest rank, perhaps a dozen at any time. Coordinates custodial practice across the whole island, convenes the councils that decide when an ancient procedure must be adjusted against structural failure, and carries in strict confidence how deep the crisis of the failing structures has become.
+          "Clear-seer of the keepers"—the rarest rank, perhaps a dozen at any time. Coordinates custodial practice across the whole island, convenes the councils that decide when an ancient procedure must be adjusted against structural failure.
     offices:
       Convener of the Councils:
         description: >-
@@ -48,7 +48,7 @@ data:
         heldBy: 5
       Bearer of the Crisis:
         description: >-
-          Holds, in strict confidence, the true extent of the structural failure. The knowledge does not descend below the silkan. Held by a silkan.
+          Carries the Warm's Rod and sits in the Council for the Warm. Held by a silkan.
         heldBy: 5
       Warden of a Sanctuary:
         description: >-
@@ -77,7 +77,7 @@ sohl: {system: {commonSkills: []}}
 
 In the hour before sunrise, at every sanctuary in the interior of [[place-klhrcntnnt|Kalihara]] and at hundreds of lesser sites, a custodian walks the perimeter of a gray structure older than any kingdom, speaks a sequence of words whose meaning is half lost, and lays a hand on its surface in an order fixed eighty centuries ago. It is done in every weather, every day, and it is the nearest thing to a rite that the island has. Thári-vaan, the Living Whole, is the tradition of the Kaliharan people, and it is not a religion: it has no gods, no deities who answer prayers, grant blessings or demand sacrifice, no doctrine of an afterlife, and no reward or punishment beyond death. It has instead an understanding of the world, three habits every adult keeps, and a custodianship, the [Ithakan]{.name data-type="affiliation/order"} ("Keepers of What Was Left"), that keeps the inherited works, which the island holds were left behind by those who came before.
 
-The understanding is that the world is one living whole, and the Kaliharans hold it as observed fact. The canopy and the reef, the volcanic soil and the monsoon, the household and the birds that nest in its gardens are parts of one thing, and the health of each answers to the health of all; several thousand years of close attention to a single island have confirmed it to their satisfaction, and the evidence a custodian offers is the rainfall records. What follows is a reverence without worship: a deep respect for the world as it is, with an obligation attached to keep its balance. Kaliharans do not pray; they observe. They do not make offerings; they tend.
+The understanding is that the world is one living whole, and the Kaliharans hold it as observed fact. The canopy and the reef, the volcanic soil and the monsoon, the household and the birds that nest in its gardens are parts of one thing, and the health of each answers to the health of all; ten thousand years of close attention to a single island have confirmed it to their satisfaction, and the evidence a custodian offers is the rainfall records. What follows is a reverence without worship: a deep respect for the world as it is, with an obligation attached to keep its balance. Kaliharans do not pray; they observe. They do not make offerings; they tend.
 
 ### The Three Observances
 
@@ -93,7 +93,7 @@ The third is [kaan-vaar]{.name data-type="lore/custom"}—"holding what was left
 
 The custodial priesthood, the **Ithakan** ("Keepers of What Was Left"), forms the spiritual and institutional heart of Kaliharan society. Their role is to preserve the knowledge and practices the island inherited, to maintain the ancient structures, and to keep the balance of Thári-vaan from being disrupted.
 
-Over eighty centuries the custodians' understanding of what they maintain has shifted. The tending of specific structures and the performance of sequences at specific times have acquired layers of ritual meaning. The custodians cannot establish what the teachers understood those procedures to accomplish. The Ithakan perform these maintenance liturgies to the letter, believing them essential to the health of the island, even as the original technical purpose has been forgotten or transformed into something closer to ceremony.
+Over eighty centuries the custodians' understanding of what they maintain has shifted. The tending of specific structures and the performance of sequences at specific times have acquired layers of ritual meaning. The Ithakan perform these maintenance liturgies to the letter, believing them essential to the health of the island, even as the original purpose has been forgotten or transformed into something closer to ceremony.
 
 #### Ranks and Formation
 
@@ -105,7 +105,11 @@ A **kaan-vaar**—"one who holds"—is the working rank, and the one that most K
 
 A **kaan-thari**—"one who keeps what came before"—is the senior rank, reached after forty or fifty years of service. Kaan-thari are the memory of the tradition: the Kaliharans to whom other Kaliharans turn when a practice has drifted, when a procedure has been half-forgotten, when a structure has begun to fail in a way that no living kaan-vaar has seen before. There are perhaps two hundred kaan-thari in Kalihara at any time, scattered across the major sanctuaries, and their counsel is sought on matters well beyond the strictly custodial.
 
-A **silkan**—"clear-seer of the keepers"—is the rarest rank, held by perhaps a dozen individuals at any time. They are the most discerning and most widely learned of the custodians. They coordinate custodial practice across the whole island, they convene the councils that decide when an ancient procedure must be adjusted in the face of structural failure, and they carry, in strict confidence, the knowledge of how deep the crisis of the failing structures has become.
+A **silkan**—"clear-seer of the keepers"—is the rarest rank, held by perhaps a dozen individuals at any time. They are the most discerning and most widely learned of the custodians. They coordinate custodial practice across the whole island, and they convene the councils that decide when an ancient procedure must be adjusted in the face of structural failure.
+
+:::secret
+The silkan carry the knowledge of how deep the failing goes, and they speak of it to no one outside their rank.
+:::
 
 #### The Sanctuaries
 
@@ -133,7 +137,7 @@ The failing scrambles who is answered. A dead work answers nobody, and those it 
 
 Thári-vaan has no idols, devotional images or reliquaries. It has a small, carefully kept set of objects through which the practice of custodianship is organized and handed on.
 
-**Ithasul**—"precursor stone"—is the most important of these, and every piece of it in a sanctuary's keeping comes from a structure that has died: a living work cannot be cut, broken or taken from at all, and only a failed one gives. A piece taken from a dead work is a dead **held stone**, and every sanctuary keeps at least one; the living held stones, each belonging to a working work, stay with the lineages that hold their works until the work dies, and then the lineage gives its stone, dead from that day, up to a sanctuary. Custodians call a held stone a fragment as often as not, though nothing is ever broken from anything living; the two words mean the same thing. A dead held stone is bone-white and hard, never the uniform gray of a living work and with none of its give—the difference is plain in the hand, which is how a custodian knows one at once. Held stones are kept as reference samples for the study of what becomes of the substance after a work dies. Nothing touches living ithasul—no tool, no fire, no working of any tradition, and not time either, which leaves no mark of age on it at all—so everything a sanctuary records is a dead work's and no other: the whitening, the hardening, and the cracks that come to some whitened works and not to others. They serve also as meditative focuses for new kaan-sili, who learn by feel to tell dead stone from living, a held stone in the hand against the structures they will spend their lives tending. Intact ithasul structures belong to daily life, tended like an orchard or a field and never set apart as sacred. A held stone, carried from the place where its parent structure failed, is a testament: a reminder that what was given is finite.
+**Ithasul**—"precursor stone"—is the most important of these, and every piece of it in a sanctuary's keeping comes from a structure that has died: a living work cannot be cut, broken or taken from at all, and only a white work that has cracked gives. A piece taken from a dead work is a dead **held stone**, and every sanctuary keeps at least one; the living held stones, each belonging to a working work, stay with the lineages that hold their works until the work dies, and then the lineage gives its stone, dead from that day, up to a sanctuary. Custodians call a held stone a fragment as often as not, though nothing is ever broken from anything living; the two words mean the same thing. A dead held stone is bone-white and hard, never the uniform gray of a living work and with none of its give—the difference is plain in the hand, which is how a custodian knows one at once. Held stones are kept as reference samples for the study of what becomes of the substance after a work dies. Nothing touches living ithasul—no tool, no fire, no working of any tradition, and not time either, which leaves no mark of age on it at all—so everything a sanctuary records is a dead work's and no other: the whitening, the hardening, and the cracks that come to some whitened works and not to others. They serve also as meditative focuses for new kaan-sili, who learn by feel to tell dead stone from living, a held stone in the hand against the structures they will spend their lives tending. Intact ithasul structures belong to daily life, tended like an orchard or a field and never set apart as sacred. A held stone, carried from the place where its parent structure failed, is a testament: a reminder that what was given is finite.
 
 **The Kaan-sari-val**—"the keepers' threads"—are cords of plaited palm fiber, dyed with specific pigments and knotted according to specific patterns, that each Ithakan receives at their elevation to kaan-vaar. The pattern encodes the custodian's formation lineage: the name of the teacher, and the teacher's teacher, back through the generations to one of the founding custodians whose name is preserved in the original oral record. A kaan-vaar wears their thread at all times, and it is buried with them.
 
@@ -151,7 +155,7 @@ Kaliharans keep no festive, communal ceremonies of the kind Ankarian faiths keep
 
 [The Tenth-Year Walk]{.name data-type="lore/custom"} is performed at each sanctuary once every decade. Senior custodians walk the full circuit of the region's ithasul structures, in a sequence established in the oldest records, performing an extended tending at each. The walk takes between three weeks and three months depending on the region, and serves both as an inspection—occasions for the silkan to survey the actual state of the installations—and as a reaffirmation of the custodial lineage: the kaan-sili who carry the elders' tools along the route are thereby introduced to every structure they may, in time, come to tend. Every Walk ends in the same place: the senior custodians cross the lake to the Massif and tend [[place-itharisari|Ithari-sari]] together before they disperse, and the custodians call that the last tending of the Walk.
 
-[The Rite of Last Tending]{.name data-type="lore/custom"} is the most quietly weighted ceremony the Ithakan perform. It is the last office for a work that is already dead, and it cannot be performed on any other. When a structure is judged to have failed beyond recovery—when the procedures produce no observable effect, when the gray has gone bone-white and hard, when cracks have opened in it—the senior custodians of the region assemble to perform one final tending, take a single held stone from the installation to carry back to the sanctuary, and record the failure in the master archive. The taking is possible only because the work has died: no custodian has ever removed so much as a chip from a living structure, and none has ever tried. No mourning is permitted; the Ithakan hold that grief for a structure is grief misdirected, and that the proper response to loss is renewed attention to what remains. In the last three generations, the Rite of Last Tending has been performed more often than in the previous three centuries combined, and the silkan who carry the count of failures speak of this to no one outside their rank.
+[The Rite of Last Tending]{.name data-type="lore/custom"} is the most quietly weighted ceremony the Ithakan perform. It is the last office for a work that is already dead, and it cannot be performed on any other. When a structure is judged to have failed beyond recovery—when the procedures produce no observable effect, when the gray has gone bone-white and hard, when cracks have opened in it—the senior custodians of the region assemble to perform one final tending, take a single held stone from the installation to carry back to the sanctuary if the work has cracked, and record the failure in the master archive. The taking is possible only because the work has died and cracked: no custodian has ever removed so much as a chip from a living structure, and none has ever tried. No mourning is permitted; the Ithakan hold that grief for a structure is grief misdirected, and that the proper response to loss is renewed attention to what remains. In the last three generations, the Rite of Last Tending has been performed more often than in the previous three centuries combined.
 
 ### The Reckoning by Walks
 
@@ -175,7 +179,9 @@ Thári-vaan has no counterpart in any other tradition of Thalorna. It keeps no p
 
 The port cities of Kalihara (notably Ilovanu, [[place-vashuran|Vashurán]], [[place-nalurithan|Nalurithan]], and [[place-telvari|Telvari]]) host [[affiliation-arldnpnthn|Aureldian]] temples serving foreign merchants and the ports' mixed populations, but the interior follows Thári-vaan exclusively. Kaliharan merchants who have spent their adult lives in the ports occasionally take up Aureldian devotion in some form, and this is tolerated without comment by the interior; such people are regarded as already living in a different world, and the Ithakan see no profit in chastening them.
 
+:::secret
 The [[lore-flksenali|Senali]] who first sought settlement on Kalihara, and were refused it, reportedly recognized something familiar in Thári-vaan, though the nature of that recognition has never been recorded in any Kaliharan source. Whatever the Senali saw, it did not persuade the Ithakan to open their door any wider.
+:::
 
 ## Politics {#present}
 
