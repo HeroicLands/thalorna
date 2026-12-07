@@ -13199,7 +13199,7 @@ What makes the language strange to a human ear is not its sound but its build. A
 
 Khazari is short and hard, a stone-cutter's tongue. Most of its words have two syllables, many have one, and few have three; nearly every word ends on a consonant.
 
-**The vowels.** _a_ most often, then _u_ and _i_. _e_ and _o_ are rare: they stand in a few short grammar words (_ves_, _vog_, _tob_, _bep_), in the gender and plural endings _-ev_, _-od_ and _-ez_, and in the two rarer given-name charges, and never in a frame. An acute marks a stressed last syllable, as in _dulák_.
+**The vowels.** _a_ most often, then _u_ and _i_. _e_ and _o_ are rare: they stand in a few short grammar words (_ves_, _vog_, tob, _bep_), in the gender and plural endings _-ev_, _-od_ and _-ez_, and in the two rarer given-name charges, and never in a frame. An acute marks a stressed last syllable, as in _dulák_.
 
 **The consonants.** The plain stops lead: _b_, _d_, _g_ and _k_ most, then _t_ and _p_. _l_, _r_, _m_, _n_, _z_ and _s_ are common. _th_, _dh_, _gh_ and _kh_ give the color and are used less, _th_ most often of them; _v_ and _f_ are rarer still. There is no _sh_.
 
@@ -13448,7 +13448,7 @@ A question that asks who, what, where, which, when, why or how opens on _thiz_, 
 
 ### Numbers
 
-Khazari counts in sixteens. Sixteen halves cleanly to eight, four, two and one, so ore, stores, gate-shares and lengths of course divide among houses by halving with no fraction left over, and a share is always a whole number of parts. Every number up to fifteen has a word of its own, and sixteen is _girm_. A larger number is said sixteens first and units after, the count of sixteens as a unit before _girm_, joined to the units by _bep_: thirty-seven is _zik girm bep zop_, "two sixteen and five", and a hundred is _nefk girm bep bozd_, "six sixteen and four". Sixteen sixteens is a great count, two hundred fifty-six, with a noun of its own in the [[skill-khazarlng#lexicon|Khazari Lexicon]], and a count of great counts is said the same way. A noun after a number above one takes the plural.
+Khazari counts in sixteens. Sixteen halves cleanly to eight, four, two and one, so ore, stores, gate-shares and lengths of course divide among houses by halving with no fraction left over, and a share is always a whole number of parts. Every number up to fifteen has a word of its own, and sixteen is girm. A larger number is said sixteens first and units after, the count of sixteens as a unit before girm, joined to the units by _bep_: thirty-seven is _zik girm bep zop_, "two sixteen and five", and a hundred is _nefk girm bep bozd_, "six sixteen and four". Sixteen sixteens is a great count, two hundred fifty-six, with a noun of its own in the [[skill-khazarlng#lexicon|Khazari Lexicon]], and a count of great counts is said the same way. A noun after a number above one takes the plural.
 
 | Word     | Value |
 | -------- | ----: |

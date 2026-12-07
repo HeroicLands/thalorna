@@ -67,7 +67,7 @@ A sergeant of the watch at [[place-dolvar|Dolvar]], teaching a recruit to count 
 
 ## The Eagle in the Forest
 
-In 518 a Varokh war-band burned the camp of the [Pelsan Hilvan]{.name data-type="affiliation"} in a Mokturan valley and carried the legion's eagle north over the passes ([[lore-hungerraids|The Hunger Raids]]). No legion had lost its _orkaima_ to barbarians before, and the army's manual disbands a legion that loses one. The chancery held the Fourth's name on the roll for two years, because the eagle was known to hang in the forest and the legion meant to have it back.
+In 518 a Varokh war-band burned the camp of the [Pelsan Hilvan]{.name data-type="affiliation"} in a Mokturan valley and carried the legion's eagle north over the passes ([[lore-hungerraids|The Hunger Raids]]). No legion had lost its orkaima to barbarians before, and the army's manual disbands a legion that loses one. The chancery held the Fourth's name on the roll for two years, because the eagle was known to hang in the forest and the legion meant to have it back.
 
 In the spring of 520 the eagle came south again. The hunger that followed [[lore-threewinters|the Three Winters]] had gathered war-bands from a dozen villages into one host, the largest the passes had seen, and it carried the eagle at its head.
 

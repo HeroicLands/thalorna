@@ -506,7 +506,7 @@ The **Vristwald Village Council** is the form of government every Varokh village
 
 ## The Council Now {#present}
 
-In each village the three [[lore-frodradrnk|Frodrád]] seats each hold one vote, so a decision cannot tie. The Shaman keeps the village's _wesk_ and its rites, the War Chief keeps the war-band and the village's security, and the Other Chief keeps trade, debts and dealings with outsiders. A village sends no order to the next one along the forest tracks.
+In each village the three [[lore-frodradrnk|Frodrád]] seats each hold one vote, so a decision cannot tie. The Shaman keeps the village's wesk and its rites, the War Chief keeps the war-band and the village's security, and the Other Chief keeps trade, debts and dealings with outsiders. A village sends no order to the next one along the forest tracks.
 
 ## History {#history}
 

@@ -7019,7 +7019,7 @@ The three tongues sound nothing alike, which is the first thing a traveler notic
 
 - **Helonik** is musical and long-voweled. Every vowel comes short or long, and the rasp _kh_ and its voiced partner _gh_ are the sounds the rest of the west cannot make. Stress falls on the second-last syllable unless an acute says otherwise. _Sothira_, _kosamir_, _Kalidrás_.
 - **Bizarian** is clipped and percussive. The stops at the ends of its words are let go with a crack, which is why every house name closes on one, and _th_ and _dh_ have flattened to _t_ and _d_. It has a buzzing _z_ and _zh_ the others lack, and in the bazaar it swallows the end of a verb whole: _esh_ for _ésharin_. _Krisandáhr_, _Siderakit_, _Ghaleniza_.
-- **Bethuan** is slow and gliding. Vowels are held and run into one another, and a word that closes on _-os_ in Helonik closes on a long _-os_ here. The feminine register pronounces every _th_ and every ending; the masculine register drops the article to a breath, _'s_. _Sotira_, _fótamir_, _Hiérissa_.
+- **Bethuan** is slow and gliding. Vowels are held and run into one another, and a word that closes on _-os_ in Helonik closes on a long _-os_ here. The feminine register pronounces every _th_ and every ending; the masculine register drops the article to a breath, _'s_. _Sotira_, _fótamir_, Hiérissa.
 
 ## How to read the dictionary {#how-to-read-the-dictionary}
 
@@ -7170,7 +7170,7 @@ ORDER BY position
 
 ### Kin, the person and the body
 
-The household is the one thing all three peoples name alike and rule differently. In Helionis the house is the father's and the clan name says whose line a man is of; in Bizaria the house is a firm, and the house name says what it trades; in Bethua the house is the mother's, and the woman who rules it is the _Dómissa_ in the register's own ending.
+The household is the one thing all three peoples name alike and rule differently. In Helionis the house is the father's and the clan name says whose line a man is of; in Bizaria the house is a firm, and the house name says what it trades; in Bethua the house is the mother's, and the woman who rules it is the Dómissa in the register's own ending.
 
 ```sql
 SELECT CASE language WHEN 'thalorna-note-skill-helonclng' THEN 'Helonik' WHEN 'thalorna-note-skill-byzarnlng' THEN 'Bizarian' ELSE 'Bethuan' END AS "Tongue", form AS "Form", class AS "Class", gloss AS "Gloss", built_text AS "Built from", coalesce(array_to_string(list_transform(attested, a -> '[[' || a || '|]]'), ', '), '—') AS "Attested"
@@ -7215,7 +7215,7 @@ The article is the family's badge: the schools say _as_, _as_ and _ath_ for the 
 
 **A place** of the old stock is a root with _-on_, _-ea_, _-ia_ or _-os_: _Thirenae_, _Pelagora_, _Kalidria_. A Bizarian town takes the schools' spelling and is most often a compound whose first word describes the second, or a root with _-ion_, the place of it: _Krusteikhos_ is the gold wall, _Argirteikhos_ the silver one, _Karvashion_ the caravan-place. A Bethuan town is named in the feminine register, in _-a_: _Bethura_, _Oshira_, _Sehela_.
 
-**An office** is the stem of what the officer does with _-ir_ or _-or_: _arsir_, the one who presides; _strátimor_, the one who commands; _agóranir_, the one who wardens the market. Bethua makes the same offices with _-issa_: a woman who commands is a _Stratégissa_, a woman who keeps the writ a _Grammatissa_.
+**An office** is the stem of what the officer does with _-ir_ or _-or_: arsir, the one who presides; strátimor, the one who commands; agóranir, the one who wardens the market. Bethua makes the same offices with _-issa_: a woman who commands is a Stratégissa, a woman who keeps the writ a Grammatissa.
 
 ## Scope {#scope}
 

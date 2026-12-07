@@ -1128,7 +1128,7 @@ The loans are overwhelmingly **concrete nouns**, and they pile up exactly where 
 | Water & engineering    | _katelun_                   | underground tunnel-well           | Khelathi _qatlun_, "hidden channel"; the irrigation form the Khelathi taught                             |
 |                        | _et-tareb_                  | aqueduct                          | fossilized article _et-_                                                                                 |
 |                        | _en-muna_                   | cistern, reservoir                | fossilized article _en-_                                                                                 |
-| Money & administration | _gezan_, _qelu_             | the weight-currency units         | the realm has no native coinage                                                                          |
+| Money & administration | gezan, qelu                 | the weight-currency units         | the realm has no native coinage                                                                          |
 |                        | _et-degan_                  | customs-toll, the impost          | Khelathi _degan_, "tax," with its article                                                                |
 |                        | _kathur_                    | seal; a sealed warrant            | Khelathi _qathur_, "seal"                                                                                |
 |                        | _zethu_                     | an official document, the writ    | Khelathi _zethu_, "writing"                                                                              |
@@ -1191,7 +1191,7 @@ Border Dialects
 
 Bethuan shares the Helonik stock and its SVO order. The Bethuan entries give island citations where its open vowels and simplified clusters make a different ordinary form: _heom_ this, _meos_ one, _kesenir_ guest and _okesarin_ sour. These are inherited core words. The administrative and technical loans keep their own domains; _selkur_ is a year of the calendar count from Khelathi _selqur_, while kin, numbers, body words and grammatical words belong to the Helonik inheritance.
 
-The full article distinguishes the formal register: _ashe dómissa_ names the House-Mother. A household's authority is its _dómissa_; _kiris_ is the courtesy for a valued man and grants no property, rights or voice. _Plios er edhin_ means sated, full after food or drink. The native word _heom_ also appears inside shared expressions: _féranin heom prou thu_, bring this to you; _in arithmas meos_, first. Each dictionary expression gives its own meaning and usage.
+The full article distinguishes the formal register: _ashe dómissa_ names the House-Mother. A household's authority is its dómissa; _kiris_ is the courtesy for a valued man and grants no property, rights or voice. _Plios er edhin_ means sated, full after food or drink. The native word _heom_ also appears inside shared expressions: _féranin heom prou thu_, bring this to you; _in arithmas meos_, first. Each dictionary expression gives its own meaning and usage.
 
 ## Sample Phrases
 

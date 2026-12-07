@@ -17,11 +17,11 @@ sohl: {system: {weightBase: 10, valueBase: 0, qualityBase: 0, durabilityBase: 20
 
 ## Overview {#overview}
 
-Every legion of the [[affiliation-vylrnmltry|Vilérian Military]] marches behind its _orkaima_, its eagle, and the eagle of the [Doran Hilvan]{.name data-type="affiliation"}, the Twelfth, is the one the army does not have. The legion went up into the [[place-kervaron|Kervaron Spine]] about 680 to read the boundary-stones to the clans, ran out of road when the snow came, and was struck from the rolls as destroyed. Its eagle was never returned. It may lie in [[place-twelfthcamp|The Twelfth's Last Camp]], the ruined fort below the passes where the legion's rear cohorts wintered, and nobody who says so can show it.
+Every legion of the [[affiliation-vylrnmltry|Vilérian Military]] marches behind its orkaima, its eagle, and the eagle of the [Doran Hilvan]{.name data-type="affiliation"}, the Twelfth, is the one the army does not have. The legion went up into the [[place-kervaron|Kervaron Spine]] about 680 to read the boundary-stones to the clans, ran out of road when the snow came, and was struck from the rolls as destroyed. Its eagle was never returned. It may lie in [[place-twelfthcamp|The Twelfth's Last Camp]], the ruined fort below the passes where the legion's rear cohorts wintered, and nobody who says so can show it.
 
 ## Who Holds It {#who-holds-it}
 
-Nobody is known to. The army's record says the eagle is lost with the legion. The shrine of the _orkaima_ in the Last Camp stands intact with its niche empty, and the border patrol that cleared the fort of the undead reported finding no eagle. The [[affiliation-alndnwrdns|Áelendan Wardens]] watch the fort from the slope and say nothing to outsiders, and the clans' own account of the year says only that the mountain took back what climbed it.
+Nobody is known to. The army's record says the eagle is lost with the legion. The shrine of the orkaima in the Last Camp stands intact with its niche empty, and the border patrol that cleared the fort of the undead reported finding no eagle. The [[affiliation-alndnwrdns|Áelendan Wardens]] watch the fort from the slope and say nothing to outsiders, and the clans' own account of the year says only that the mountain took back what climbed it.
 
 ## Its Story {#its-story}
 

@@ -38,7 +38,7 @@ Evenings belong to the residence halls. The porters lock the gates at the second
 
 About twelve thousand people live on Mernel. The students are the sons, and a smaller number of daughters, of the senatorial and propertied houses, and they hold the right of residence as their fathers' dependents or as the noble-born. The readers and masters of the colleges live in houses on the hill's southern slope, and the keepers of the colleges' endowments, the _frenkoi_, see to the halls, the rents of the colleges' properties across the city and the payment of the porters, cooks, copyists and gardeners, who are citizens or registered servants of the colleges.
 
-The district neither admits nor lodges the poor, and it keeps no trade school of its own: the practical trades learn their crafts in the guild-halls of [[affiliation-tevran|Great College of Guilds]]. The Thordimalon's _marendoi_ (masters) and their students live inside the chapter house wall, and the other colleges see them at the disputations and almost nowhere else.
+The district neither admits nor lodges the poor, and it keeps no trade school of its own: the practical trades learn their crafts in the guild-halls of [[affiliation-tevran|Great College of Guilds]]. The Thordimalon's marendoi (masters) and their students live inside the chapter house wall, and the other colleges see them at the disputations and almost nowhere else.
 
 ## Who Keeps Order
 

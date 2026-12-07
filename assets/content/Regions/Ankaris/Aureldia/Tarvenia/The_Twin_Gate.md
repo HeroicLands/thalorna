@@ -22,7 +22,7 @@ The city's gate-guards keep the passage. A Twinblade on station keeps the thresh
 
 ## Who Is There {#who-is-there}
 
-- **The Marendos of the Gate** presides over the mother-house. The present Voice of the Twin Gate held this post before the assembled _marendoi_ (masters) of the order elevated her.
+- **The Marendos of the Gate** presides over the mother-house. The present Voice of the Twin Gate held this post before the assembled marendoi (masters) of the order elevated her.
 - **The Twinblades on station**, each in the pale gray surcoat with the two-faced head and crossed gold-and-silver blades at the breast, a longsword in the right scabbard and a shorter, more ornate blade in the left.
 - **The ceremonial cadre**, the Twinblades the order sends to the coronations, treaty-signings and embassies of Aureldia that require a Twinblade of the right rank.
 - **Brothers of [[affiliation-ordrsldwrd|the Order of the Sealed Word]]**, whose own mother-house is in the city. The two orders coordinate constantly: the Sealed Word convenes oath-hearings, and the Twinblades provide the threshold-presence at formal proceedings.

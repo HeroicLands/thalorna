@@ -6450,7 +6450,7 @@ Nordmal employs a consonant-heavy inventory with particular emphasis on stops an
 
 ### Openings and closings
 
-Two inventories decide whether a name can be Nordmal at all, and both are closed. A name that opens or closes outside them belongs to some other tongue however well its middle behaves, and the closing is the stronger cue of the two, because the last sound by itself places a name in its class. Ordinary words keep the same openings and take a wider range of closings, so _skip_ and _hov_ are Nordmal and no name is.
+Two inventories decide whether a name can be Nordmal at all, and both are closed. A name that opens or closes outside them belongs to some other tongue however well its middle behaves, and the closing is the stronger cue of the two, because the last sound by itself places a name in its class. Ordinary words keep the same openings and take a wider range of closings, so _skip_ and hov are Nordmal and no name is.
 
 **What may open a name.** A single consonant, one of the clusters below, or a vowel with nothing in front of it.
 
@@ -6737,7 +6737,7 @@ An office is an element and one of the office suffixes, and the suffix says what
 
 **An office suffix answers for something—a hov, a kin, a station, an authority, a thing kept or wielded—rather than naming what a member has become.** A closing element that marks a stage climbed in a ladder of trust, a trial survived, or a deed done is not an office suffix, however senior the standing it carries: `-hofding` names a chieftain's seniority among peers and stays in the general lexicon, while `-stjori` names the one office of a muster's or a household's master and stands in the table above. `-mál` makes the chair an order elects to speak for it, so the chair of [[affiliation-thursborn|the Giant's Children]] is the **Sarmál**, that of [[affiliation-gronverdir|the Green Wardens]] the **Gronmál** and that of [[affiliation-ordrstrmspkrs|the Storm-Speakers]] the **Hamarsmál**, and [[affiliation-malldbndlg|the Compact]] names its Speaker the **Bandalagstalsmadur**, a man of the league's speech. The ten suffixes are closing elements like any other, so a compound that takes one is judged the same way every compound is; what sets an office apart from a rank is never the element alone but what it is asked to answer for.
 
-**The rank is Skald.** The [[affiliation-skaldscrcl|Skalds' Circle]] writes its sworn rank, [[lore-skaldrnk|Skald]], with the acute, and so are the offices built on it: the **Hirvskáld** and the **Logskáld**, and in the plural the Hirvskaldar and the Logskaldar. Every other use carries no accent—the kept word _skald_, the `-skald` element, and a skald spoken of as the ordinary noun—so the mark tells a reader when the Circle's standing is meant.
+**The rank is Skald.** The [[affiliation-skaldscrcl|Skalds' Circle]] writes its sworn rank, [[lore-skaldrnk|Skald]], with the acute, and so are the offices built on it: the **Hirvskáld** and the **Logskáld**, and in the plural the Hirvskaldar and the Logskaldar. Every other use carries no accent—the kept word skald, the `-skald` element, and a skald spoken of as the ordinary noun—so the mark tells a reader when the Circle's standing is meant.
 
 **The words the tongue keeps.** These are words and not names, given whole rather than formed, and a reader meets them as the north's own vocabulary.
 

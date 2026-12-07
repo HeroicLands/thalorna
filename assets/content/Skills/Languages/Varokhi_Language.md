@@ -5507,7 +5507,7 @@ The relationship to southern [[lore-pelwarpepl|Pelwar People]] languages ([[skil
 
 Varokhi naming practices emphasize the meaning and power of names. A name is considered a binding force in a person's life—a naming ceremony is a major ritual event, and the choice of name is made with great care and deliberation. Names often incorporate Varokhi language roots that evoke the qualities parents wish to cultivate: strength, wisdom, connection to nature, or martial prowess.
 
-The practice of _eth-kethrun_ (taking a true name) marks the transition to adulthood. A young person earns their true name through a deed of significance, and thereafter this becomes their primary identifier. Some individuals hold multiple names from different periods of their life, each encoding a chapter of their biography.
+The practice of eth-kethrun (taking a true name) marks the transition to adulthood. A young person earns their true name through a deed of significance, and thereafter this becomes their primary identifier. Some individuals hold multiple names from different periods of their life, each encoding a chapter of their biography.
 
 Compound names are common, combining elemental roots (valor, battle, counsel, the forest) with closings that carry a sense of their own. The structure is transparent to speakers: _Wíthgar_ combines _vith-_ (valor) and `-ar` (the one who bears it), naming a man by what he withstands. Similarly, _Radrún_ combines _rád-_ (counsel) and `-rún` (a secret kept), naming a woman who holds what the kindred has decided.
 

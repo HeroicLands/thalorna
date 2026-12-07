@@ -6966,7 +6966,7 @@ Every Dunhari stem closes on a consonant, so each ending opens on a vowel. The v
 | **-akhem**  | a camp, lived in for a season                   | _Kherzulakhem_, the hunters' camp                   |
 | **-adez**   | a fort, a tower or a vault                      | _Qeshvadez_, the lightning tower                    |
 
-The offices of the Amradi court take _-ader_ and _-abun_: the sovereign is the _Shebarader_, and his ministers are _vashkader_. The storm cults take _-ogar_ for their lineages and their ranks, from the apprentice (_hamelogar_) to the senior elder (_ruzhogar_). The [[skill-dunharlng#lexicon|Dunhari Lexicon]] gives the stems and every built form.
+The offices of the Amradi court take _-ader_ and _-abun_: the sovereign is the _Shebarader_, and his ministers are _vashkader_. The storm cults take _-ogar_ for their lineages and their ranks, from the apprentice (_hamelogar_) to the senior elder (ruzhogar). The [[skill-dunharlng#lexicon|Dunhari Lexicon]] gives the stems and every built form.
 
 ## Everyday speech
 
@@ -7389,7 +7389,7 @@ ORDER BY position
 
 **A place** is a stem with an ending that marks its kind of ground, named for the work its first settlers did there: [[place-ghavulavad|Ghavulavad]], the oasis where the tribes draw water at the great well, [[place-qarvelakhend|Qarvelakhend]], the walled city, [[place-kherzulakhem|Kherzulakhem]], the hunters' camp, and [[place-twrlghtnmrkd|Tower of the Lightning-Marked]] (Qeshvadez), the lightning tower.
 
-**An office** is a stem with _-ader_, _-abun_ or _-ogar_, written alone: the Shebarader's _vazhmader_ and _gholvabun_, the storm cults' _zevrogar_ and _ruzhogar_. The great offices of the court and the realm itself are named in the language of these pages.
+**An office** is a stem with _-ader_, _-abun_ or _-ogar_, written alone: the Shebarader's _vazhmader_ and _gholvabun_, the storm cults' _zevrogar_ and ruzhogar. The great offices of the court and the realm itself are named in the language of these pages.
 
 ## Scope {#scope}
 

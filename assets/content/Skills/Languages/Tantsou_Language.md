@@ -7061,10 +7061,10 @@ Sample phrases and sentences:
 
 - _Rin zho_ = red (_rin_) + dragon (_zho_) > "a red dragon"
 - _Jen chai_ = nine (_jen_) + mountain (_chai_) > "nine mountains"
-- _Rong lei_ = myriad (_rong_) + spirit (_lei_) > "countless spirits"
+- _Rong lei_ = myriad (_rong_) + spirit (lei) > "countless spirits"
 - _You cheng._ = moon (_you_) + rises (_cheng_) > "The moon rises."
 - _Zho teng cheng._ = dragon (_zho_) + sky (_teng_) + ascends (_cheng_) > "The dragon ascends the sky."
-- _Lei wa._ = spirit (_lei_) + answers (_wa_) > "The spirit answers."
+- _Lei wa._ = spirit (lei) + answers (_wa_) > "The spirit answers."
 - _Shou jong._ = water (_shou_) + falls (_jong_) > "The water falls."
 - _Dau chen tsou wa._ = great (_dau_) + emperor (_chen_) + people (_tsou_) + answers (_wa_) > "The people answer the great emperor."
 
@@ -7082,19 +7082,19 @@ A compound that is a personal or place name, a god or a caste is written as a si
 
 A small number of words close compounds so often that they act as suffixes:
 
-| Suffix | Meaning               | Example                                                |
-| ------ | --------------------- | ------------------------------------------------------ |
-| -tsou  | tribe, group, people  | _Nwitsou_ (slaves), _Ha Tsou_ > _Hatsou_ (shadow folk) |
-| -wo    | sacred, divine        | _Meiwo_ (Dream Spirit), _Nwowo_ (Spirit of Decay)      |
-| -gwi   | official, minister    | _Raugwi_ (Thunder Lord), _Yaigwi_ (Practitioner)       |
-| -gen   | master, teacher       | _Leigen_ (Spirit Master), _Chougen_ (Lore Master)      |
-| -zhwo  | lord, sovereign       | _Yozhwo_ (Demon Lord), _Wozhwo_ (War Lord)             |
-| -lei   | spirit                | _Nwolei_ (Decay Spirit), _Falei_ (Fortune Spirit)      |
-| -you   | month                 | _Hoyou_ (Fire Month), _Touyou_ (Earth Month)           |
-| -jwi   | festival              | _Hou Lei Jwi_ (Harmony Festival)                       |
-| -chai  | mountain, peak, place | _Jenchai_ (Nine Mountains), _Weichai_ (Jade Peak)      |
-| -wou   | court, palace, hall   | _Tengwou_ (Celestial Court), _Sing Wou_ (Death Court)  |
-| -sei   | bureau, ministry      | _Ho Sei_ (Fire Bureau), _Dou Sei_ (Journey Bureau)     |
+| Suffix | Meaning               | Example                                               |
+| ------ | --------------------- | ----------------------------------------------------- |
+| -tsou  | tribe, group, people  | Nwitsou (slaves), _Ha Tsou_ > _Hatsou_ (shadow folk)  |
+| -wo    | sacred, divine        | _Meiwo_ (Dream Spirit), _Nwowo_ (Spirit of Decay)     |
+| -gwi   | official, minister    | _Raugwi_ (Thunder Lord), _Yaigwi_ (Practitioner)      |
+| -gen   | master, teacher       | Leigen (Spirit Master), _Chougen_ (Lore Master)       |
+| -zhwo  | lord, sovereign       | _Yozhwo_ (Demon Lord), _Wozhwo_ (War Lord)            |
+| -lei   | spirit                | _Nwolei_ (Decay Spirit), _Falei_ (Fortune Spirit)     |
+| -you   | month                 | _Hoyou_ (Fire Month), _Touyou_ (Earth Month)          |
+| -jwi   | festival              | _Hou Lei Jwi_ (Harmony Festival)                      |
+| -chai  | mountain, peak, place | _Jenchai_ (Nine Mountains), _Weichai_ (Jade Peak)     |
+| -wou   | court, palace, hall   | _Tengwou_ (Celestial Court), _Sing Wou_ (Death Court) |
+| -sei   | bureau, ministry      | _Ho Sei_ (Fire Bureau), _Dou Sei_ (Journey Bureau)    |
 
 ### Plurals
 
@@ -7370,9 +7370,9 @@ Names follow a **family-name-first pattern**. The family name (_zhau_) precedes 
 
 ## Tantsou Lexicon {#lexicon}
 
-In local tradition, the Celestial Order of [[affiliation-tantsouempr|Tantsou]] calls itself the _Tengwou Rong Lei_, the celestial court of a myriad spirits, and every piece of that name is a word a farmer uses: _teng_ is the sky over his field, _wou_ the magistrate's hall, _rong_ the count past counting, _lei_ the breath in his chest. Tantsou builds its names by setting such words side by side, and the empire's castes, gods, bureaus, months and generals are all made this way. This page is the word-hoard of the tongue: the words, the rules a new word is built by, and the register of every name the setting gives in Tantsou, and in the Celestial Order.
+In local tradition, the Celestial Order of [[affiliation-tantsouempr|Tantsou]] calls itself the _Tengwou Rong Lei_, the celestial court of a myriad spirits, and every piece of that name is a word a farmer uses: _teng_ is the sky over his field, _wou_ the magistrate's hall, _rong_ the count past counting, lei the breath in his chest. Tantsou builds its names by setting such words side by side, and the empire's castes, gods, bureaus, months and generals are all made this way. This page is the word-hoard of the tongue: the words, the rules a new word is built by, and the register of every name the setting gives in Tantsou, and in the Celestial Order.
 
-A Tantsou root is a single syllable, and a compound reads modifier first: _zha_ is life and _zho_ is the dragon, so _Zhazho_, life-dragon, is the dragon-born caste of the Emperor's family. A name or a caste is written as one word; a title, an office or an institution is written as separate words, as in _Teng Gwi_, the celestial minister.
+A Tantsou root is a single syllable, and a compound reads modifier first: _zha_ is life and _zho_ is the dragon, so Zhazho, life-dragon, is the dragon-born caste of the Emperor's family. A name or a caste is written as one word; a title, an office or an institution is written as separate words, as in _Teng Gwi_, the celestial minister.
 
 The sound of Tantsou is sung. Every syllable opens on a consonant, rests on an open vowel, a vowel pair or a vowel after a gliding _w_ or _y_, and may close on a soft _-n_ or _-ng_; no hard stop ends a word. The roman writes no tone, and a level voice is correct.
 
@@ -7428,7 +7428,7 @@ Nothing joins or alters the two words, and the tongue marks no plural: _rong_, t
 
 **A person** of Tantsou carries the house name first and the given name after it. The house name is a single word, older than any record: this note lists _Tan_, _Wei_, _Jing_, _Shou_ and their like. Most people never hold a personal name; one granted for service is a compound of two to four words, a man's drawn from strength and the sky, a woman's from flowers, the moon and the stars. [[lore-personlnms|Personal Names]] gives the grant.
 
-**A god, a caste or a place** is a compound written as one word: _Tanzho_, the celestial dragon; _Wohou_, the warrior-nobles; _Jenchai_, the nine mountains. **A title, an office or an institution** keeps its words apart: _Ho Sei_, the fire bureau; _Teng Gwi_, the celestial minister.
+**A god, a caste or a place** is a compound written as one word: _Tanzho_, the celestial dragon; Wohou, the warrior-nobles; _Jenchai_, the nine mountains. **A title, an office or an institution** keeps its words apart: _Ho Sei_, the fire bureau; _Teng Gwi_, the celestial minister.
 
 ## Scope {#scope}
 

@@ -7435,7 +7435,7 @@ sohl:
   flags: {"thalorna": {lang_family: Sovidur (isolate)}}
 ---
 
-Sovidur is the tongue of the herding tribes of the [[place-khzryndsrtrgn|Khazrin Desert Region]], who call themselves _[[lore-sowidesclt|Sovidur]]_, "the riders", from _sovid_ "rider" and _-ur_ "a people". Each tribe speaks it with its own turns of phrase, and a rider of one tribe is understood in all the others. It is the tongue in which caravan passage is bargained for, so a caravan-master who crosses the Khazrin learns its numbers and its courtesies first. Fluency measures the sophistication of expression in the language, from the halting phrases of a traveler to the nuanced discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
+Sovidur is the tongue of the herding tribes of the [[place-khzryndsrtrgn|Khazrin Desert Region]], who call themselves _[[lore-sowidesclt|Sovidur]]_, "the riders", from sovid "rider" and _-ur_ "a people". Each tribe speaks it with its own turns of phrase, and a rider of one tribe is understood in all the others. It is the tongue in which caravan passage is bargained for, so a caravan-master who crosses the Khazrin learns its numbers and its courtesies first. Fluency measures the sophistication of expression in the language, from the halting phrases of a traveler to the nuanced discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
 ## How Sovidur sounds
 
@@ -7481,7 +7481,7 @@ SELECT 8 AS o, 'Signature' AS "Rule", array_to_string(list_transform(signature, 
 ) ORDER BY o
 ```
 
-A syllable opens on one consonant or on nothing and closes on nothing or on one consonant. A word may begin with a vowel (_orghun_, _otviil_) but never with _r_, never sets two different vowels side by side, never doubles a consonant, and ends on a vowel or on one of the finals above.
+A syllable opens on one consonant or on nothing and closes on nothing or on one consonant. A word may begin with a vowel (orghun, _otviil_) but never with _r_, never sets two different vowels side by side, never doubles a consonant, and ends on a vowel or on one of the finals above.
 
 **Every stem takes its vowels from one group.** _kodu_ "horse", _jedor_ "road" and _kelod_ "well" are front stems; _ghoshiq_ "sand", _qodir_ "mountain" and _bolid_ "tower" are back stems. A stem of _i_ alone counts as front. A compound keeps each stem's own group, so _Kelodvotri_ holds a front half and a back half, and a suffix takes the group of the stem before it.
 
@@ -7505,7 +7505,7 @@ FROM joins WHERE language = 'thalorna-note-skill-sowideslng' ORDER BY position
 ```
 
 - **Two vowels are held apart by _y_.** _kodu_ and _-ur_ make _Koduyur_, "the horse people".
-- **Two of the same consonant become one.** _sovid_ "rider" and _diqraq_ "stone" make _sovidiqraq_, "stone escort".
+- **Two of the same consonant become one.** sovid "rider" and _diqraq_ "stone" make _sovidiqraq_, "stone escort".
 
 Every other meeting leaves both parts as they are.
 
@@ -7520,15 +7520,15 @@ FROM affixes WHERE language = 'thalorna-note-skill-sowideslng' ORDER BY position
 
 ### The paramount chief
 
-Each tribe has its chief, the _dovaq_. The tribes stand alone. Now and then a dictator, the _orghun_, forces several of them together by the sword, and the binding he holds over them is his _orghunoq_. It lasts only as long as he lives: when the _orghun_ dies, the union dies with him and every tribe goes its own way again.
+Each tribe has its chief, the dovaq. The tribes stand alone. Now and then a dictator, the orghun, forces several of them together by the sword, and the binding he holds over them is his orghunoq. It lasts only as long as he lives: when the orghun dies, the union dies with him and every tribe goes its own way again.
 
 ### Names
 
 | Name        | Built from         | Meaning                    |
 | ----------- | ------------------ | -------------------------- |
-| Sovidur     | _sovid_ + _-ur_    | the riders                 |
+| Sovidur     | sovid + _-ur_      | the riders                 |
 | Koduyur     | _kodu_ + _-ur_     | the horse people           |
-| Orghunoq    | _orghun_ + _-oq_   | the union an orghun forces |
+| Orghunoq    | orghun + _-oq_     | the union an orghun forces |
 | Diqraqor    | _diqraq_ + _-or_   | the stone range            |
 | Jadakud     | _jadaq_ + _-ud_    | a raider                   |
 | Voghaltoliz | _voghal_ + _toliz_ | a man's name: wolf-spear   |
@@ -7551,7 +7551,7 @@ The Sovidur write nothing but signs. Each tribe has a mark, cut into the stone o
 
 ### Ordinary words and pronunciation
 
-The older stem list also supplies ordinary free words. The new ordinary citations state their class and keep the old senses: _kodu_ is a horse, _uruvol_ water, _akhaq_ a father and _semok_ a guest. A personal or place name remains a name; its ordinary stem is cited separately where needed. No older word, name or register entry is respelled here.
+The older stem list also supplies ordinary free words. The new ordinary citations state their class and keep the old senses: _kodu_ is a horse, _uruvol_ water, _akhaq_ a father and semok a guest. A personal or place name remains a name; its ordinary stem is cited separately where needed. No older word, name or register entry is respelled here.
 
 Keep the established sound group of an existing stem, including a legacy spelling that does not look regular beside a new coin. New stems use one front or back group, with _i_ neutral. Every vowel is said as written, _o_ as _o_ and _u_ as _u_. These letters identify vowels, not pitch or stress. Hold a doubled vowel. Stress follows the rule of [[doc-prnncthlrn|Pronouncing Thalorna]]. No extra accent is required.
 

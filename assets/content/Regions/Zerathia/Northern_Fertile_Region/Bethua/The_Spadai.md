@@ -36,7 +36,7 @@ sohl: {system: {commonSkills: []}}
 
 ## Overview {#overview}
 
-The **Spadai** (singular _Spados_, "the gelded swords") are the sworn cadre of eunuch-warriors of the [[affiliation-mtrrchybth|Matriarchy of Bethua]]. They are the single great exception to the prohibition on armed men, and they are trusted with steel because they have been set outside the male threat the matriarchy fears. A Spados has no House to raise, no sons to set up as patriarchs and no stake in any male revolt.
+The **Spadai** (singular Spados, "the gelded swords") are the sworn cadre of eunuch-warriors of the [[affiliation-mtrrchybth|Matriarchy of Bethua]]. They are the single great exception to the prohibition on armed men, and they are trusted with steel because they have been set outside the male threat the matriarchy fears. A Spados has no House to raise, no sons to set up as patriarchs and no stake in any male revolt.
 
 ## Membership {#membership}
 

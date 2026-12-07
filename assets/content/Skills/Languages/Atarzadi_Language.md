@@ -4714,7 +4714,7 @@ FROM elements WHERE language = 'thalorna-note-skill-atarzadilng' ORDER BY positi
 
 ### Derived words
 
-Worked names and words, each built from the stems above. The derived-word titles _toqel_, _zhudek_, _rezhul_ and _shekhul_ stand with their meanings and derivations in the name register.
+Worked names and words, each built from the stems above. The derived-word titles _toqel_, zhudek, rezhul and _shekhul_ stand with their meanings and derivations in the name register.
 
 ```sql
 SELECT form AS "Word", '`' || 'atarzadi' || '`' AS "Tongue", gloss AS "Gloss", array_to_string(list_transform(built, x -> '`' || x || '`'), ' + ') AS "Derivation"

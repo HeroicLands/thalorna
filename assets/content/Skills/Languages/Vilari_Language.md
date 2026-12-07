@@ -10986,10 +10986,10 @@ Vilari is crisp and clipped, the speech of law and the court. Most words have tw
 
 A noun is masculine, feminine or neuter. Gender is mostly formal: nouns in _-a_ are mostly feminine and nouns in _-os_ mostly masculine, but _daimela_ (a patron) ends in _-a_ and is masculine because of what a patron is, and the names of trees are feminine though they end in _-os_. The neuter takes things, beasts of burden, children not yet of age and slaves. A noun has no cases: one form serves as subject and as object, and the order and the sense of the sentence tell them apart. The gods, the sovereign, the founders of houses, the great river and the gold coin are hallowed: their names end in _-as_ and have no sex.
 
-**The plural.** The plural ending is _-oi_. It takes the place of a final _-os_, _-on_, _-is_, _-as_ or vowel, and it is added after any other final consonant. So _talothos_ (a standing stone) becomes _talothoi_, _zemrolon_ (a tomb) _zemroloi_, _Orzas_ _Orzoi_ and _dekazu_ (a hand) _dekazoi_, while _harlen_ (a name) becomes _harlenoi_ and _kalmethar_ (an ancestor) _kalmetharoi_. Three kinds of noun take another plural:
+**The plural.** The plural ending is _-oi_. It takes the place of a final _-os_, _-on_, _-is_, _-as_ or vowel, and it is added after any other final consonant. So _talothos_ (a standing stone) becomes _talothoi_, _zemrolon_ (a tomb) _zemroloi_, Orzas Orzoi and _dekazu_ (a hand) _dekazoi_, while _harlen_ (a name) becomes _harlenoi_ and _kalmethar_ (an ancestor) _kalmetharoi_. Three kinds of noun take another plural:
 
 - **A noun in _-alon_ takes _-alar_:** _thelvaralon_ (a noble house) becomes _thelvaralar_.
-- **A noun in _-a_ takes _-ai_,** which keeps a woman's word apart from a man's: _kambetha_ (a wife) becomes _kambethai_ and _kambethos_ (a husband) _kambethoi_, and _orkaima_ (an eagle) becomes _orkaimai_.
+- **A noun in _-a_ takes _-ai_,** which keeps a woman's word apart from a man's: _kambetha_ (a wife) becomes _kambethai_ and _kambethos_ (a husband) _kambethoi_, and orkaima (an eagle) becomes orkaimai.
 - **Where a thing and a person share a stem, the thing takes _-ar_** and the person keeps the rule: _vornon_ (a law) becomes _vornar_ and _vornos_ (a magistrate of the courts) _vornoi_; _zaron_ (an oath) becomes _zarar_ and _zaros_ _zaroi_. The lexicon gives each such plural with its word.
 
 A hallowed noun is one of its kind, and its plural is seldom said. Where one is, a hallowed noun that shares a stem with a person takes _-asoi_, so _kurthas_ (the Senator, hallowed) becomes _kurthasoi_ and stays apart from _kurthoi_, the senators. _aistroi_ (the summer northerlies) and _karalzis_ (the household gods) are plural already.
@@ -11073,7 +11073,7 @@ A verb is cited by its infinitive, in _-athen_, _-ethen_ or _-ithen_, and it has
 | you all     | _-zar_ | _lokazar_            | _yarezar_          | _urzizar_            |
 | they        | _-zoi_ | _lokazoi_            | _yarezoi_          | _urzizoi_            |
 
-A verb cited in _-atora_, as _zenothatora_ (to ponder) and _solkatora_ (to follow), takes the _-athen_ forms on the stem before _-atora_: _zenothazor_, he ponders; _solkazoi_, they follow. _vethor_ (says) has its one form. A verb takes the same forms whatever its subject, and a hallowed subject, _Orzas_ or a god, changes nothing in it.
+A verb cited in _-atora_, as _zenothatora_ (to ponder) and _solkatora_ (to follow), takes the _-athen_ forms on the stem before _-atora_: _zenothazor_, he ponders; _solkazoi_, they follow. _vethor_ (says) has its one form. A verb takes the same forms whatever its subject, and a hallowed subject, Orzas or a god, changes nothing in it.
 
 _ar_ (not) stands directly before the verb it negates, an infinitive included: _harlen ar daimamen_, I give no name. In a clause with no verb, it stands before the word it negates: _ar ol en, ar urkis_, not mine, not one.
 
@@ -11181,7 +11181,7 @@ Kalmethis, Thelvaris, Tharkis, Dorandates, Revothandis, Zenothenos, Melvarandis,
 
 ## Vilari Lexicon {#lexicon}
 
-A grammar master in [[place-orzara|Orzara]] begins every new class the same way. On the board he writes three words—_thrakon_, _verosa_ and _orzas_, a slave, a citizen and the sovereign—and the boys copy them. The slave is spoken of as a pot or a plow is, in the neuter. The citizen is spoken of as a man or a woman is. The sovereign is spoken of as a god is, in endings no other living person may take. By noon the class has learned the ranks of the old tongue, and the master has taught them the empire.
+A grammar master in [[place-orzara|Orzara]] begins every new class the same way. On the board he writes three words—_thrakon_, _verosa_ and orzas, a slave, a citizen and the sovereign—and the boys copy them. The slave is spoken of as a pot or a plow is, in the neuter. The citizen is spoken of as a man or a woman is. The sovereign is spoken of as a god is, in endings no other living person may take. By noon the class has learned the ranks of the old tongue, and the master has taught them the empire.
 
 This is the word-hoard of Vilari in its two stages. **Ancient Vilari** is the formal tongue of the [[lore-pelwarpepl|Pelwar]] who settled the western coast in the [[lore-pelwarmigr|Migration]], reconstructed by the empire's scholars from the oldest inscriptions and from the tongues descended from it. Imperial Vilari is the empire's living speech, looser in its grammar and lighter in its sounds, and its high register keeps the ancient endings in law, liturgy and oratory. This page gives both forms of every word, the rules that turn the one into the other, the suffixes that make new words, and the way a Vilérian builds a name. A word made from these by those rules is a Vilari word.
 
@@ -11315,7 +11315,7 @@ The words for searching out a matter—_sekera_ (an inquiry), the inquirer and t
 
 ### The state and its offices
 
-The sovereign is _Orzas_, a hallowed word like a god's, and it has no sex: an empress is _Orzas_ too. Most of the empire's offices are a stem with _-os_ after it, so the title says what the holder does. The _usos_ is set over a thing (_usathen_), and a compound names the thing: the _thaurusos_ commands the guard, the _zoralus_ a province's watch. The _lusos_ stands before the commons, the _karezos_ sees to the sovereign's property in a province, and the _felzos_ goes where the sovereign sends him. The office itself takes _-alon_: the charge of an _usos_ is an _usalon_, and the empire is _orzalon_, the whole of what is commanded.
+The sovereign is Orzas, a hallowed word like a god's, and it has no sex: an empress is Orzas too. Most of the empire's offices are a stem with _-os_ after it, so the title says what the holder does. The _usos_ is set over a thing (_usathen_), and a compound names the thing: the _thaurusos_ commands the guard, the _zoralus_ a province's watch. The _lusos_ stands before the commons, the _karezos_ sees to the sovereign's property in a province, and the _felzos_ goes where the sovereign sends him. The office itself takes _-alon_: the charge of an _usos_ is an _usalon_, and the empire is _orzalon_, the whole of what is commanded.
 
 A body that sits and votes is a _kurthema_, a senate, and each of its members is a _kurthos_; the empire's own is the _Seldan_. A lesser council is a _kurthalon_, and each of its members a _kurthalos_. Two _tavoi_ give the year its name, from the root of _tavemer_ (two), and a chartered town elects its own pair, the _tavemoi_. A man who has held the _tavalon_ is _tavalen_, and only such a man governs a province of the _kurthema_, as its _tavtherkos_; the sovereign's own provinces have a _therkos_. The _nazdos_ judges the civil courts, the _vornos_ declares the law for his year, the _theronos_ takes the count of persons and property, the _tarkelos_ keeps the public chest, and in the capital each ward answers to its _peltros_.
 
@@ -11323,7 +11323,7 @@ The nobility stands in four estates, each named with _-en_ for what marks its ho
 
 ### The legions and the frontier
 
-The army's words are hard, short and numerous, and every one of them names a thing a soldier can point at. A legion is _thramezos_, and its soldiers are _thramezan_, the sworn: a recruit, _yunakos_, is not one until he has taken the soldier's oath, the _thramezon_, and the oath, not the pay, is what makes desertion a crime against the gods. The eagle, _orkaima_, is consecrated, and a legion that loses it is disbanded.
+The army's words are hard, short and numerous, and every one of them names a thing a soldier can point at. A legion is _thramezos_, and its soldiers are _thramezan_, the sworn: a recruit, _yunakos_, is not one until he has taken the soldier's oath, the _thramezon_, and the oath, not the pay, is what makes desertion a crime against the gods. The eagle, orkaima, is consecrated, and a legion that loses it is disbanded.
 
 The frontier, _uthrima_, shares its root with _thrima_, the hallowed boundary of a city, and the two words are the empire's whole theory of itself: a line inside which the law runs, held by men sworn to hold it. Outside it lives the _altheros_, the outsider, a word that means "one who lives without the law" and is never quite polite.
 
@@ -11365,9 +11365,9 @@ The Vilérian year is counted from the founding, _zerthazis_, the same root as t
 
 ### Learning, speech and the letters
 
-The words of learning were made for the Senate and the courts first and the schools second. An oration, _dokemon_, is a speech made in public to persuade, and the orator who makes one is the highest kind of educated man the language names. The school, _marendalon_, and the University, _zetmarendalon_ (the school of every learning), train him; the master licensed to teach is a _marendos_, and a lecturer is a reader, _lorezos_, because the lecture is a reading aloud from a book with a commentary.
+The words of learning were made for the Senate and the courts first and the schools second. An oration, _dokemon_, is a speech made in public to persuade, and the orator who makes one is the highest kind of educated man the language names. The school, _marendalon_, and the University, _zetmarendalon_ (the school of every learning), train him; the master licensed to teach is a marendos, and a lecturer is a reader, _lorezos_, because the lecture is a reading aloud from a book with a commentary.
 
-The arcane order is the _thordimalon_, the body of the art, and it borrows the vocabulary of the guilds and the schools. Its grades read as a career: an initiate, _kosthemos_; an adept licensed to work alone, _therman_; a master, _marendos_; and a prelate with a seat on the order's council, _holmarendos_. The master over every master is the _zetmarendos_. Each of its six schools is a _zulen_, a fellowship, and its written code is the _[thordimthilandon]{.name data-type="lore/law"}_. Magic itself is _thordima_, the art, and a mage is one who practices it.
+The arcane order is the _thordimalon_, the body of the art, and it borrows the vocabulary of the guilds and the schools. Its grades read as a career: an initiate, _kosthemos_; an adept licensed to work alone, _therman_; a master, marendos; and a prelate with a seat on the order's council, _holmarendos_. The master over every master is the _zetmarendos_. Each of its six schools is a _zulen_, a fellowship, and its written code is the _[thordimthilandon]{.name data-type="lore/law"}_. Magic itself is _thordima_, the art, and a mage is one who practices it.
 
 ### Qualities
 

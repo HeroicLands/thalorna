@@ -7337,7 +7337,7 @@ Jurthati is open-syllabled and even: a consonant and a vowel, again and again.
 
 **Vowels:** Five, **a e i o u**, and the pairs _ai_, _ei_ and _ou_. Most of the mainland's glides have settled into plain vowels on the islands. In _ui_ both vowels are said, _u_ and then _i_.
 
-**The level voice:** The islands say every word on a level voice: _lei_, spirit, is _rei_; _shou_, water, is _shu_; _yan_, cloud, is _yan_; _wei_, jade, is _wei_. Many mainland words have fallen together outright—_tsu_ is both earth and a tribe—and the shared script keeps them apart in writing. The level voice is the plainest difference between island and mainland speech.
+**The level voice:** The islands say every word on a level voice: lei, spirit, is _rei_; _shou_, water, is _shu_; _yan_, cloud, is _yan_; _wei_, jade, is _wei_. Many mainland words have fallen together outright—_tsu_ is both earth and a tribe—and the shared script keeps them apart in writing. The level voice is the plainest difference between island and mainland speech.
 
 **The lost _-ng_:** A closing _-ng_ has gone: _teng_, heaven, is _te_; _jing_, metal, is _ji_; _wong_, the sea, is _wo_. A closing _-n_ stays, as a beat of its own.
 
@@ -7561,14 +7561,14 @@ The notes write these names in the learned reading, so they keep the mainland's 
 | _Dauzhwo_           | [[affiliation-jenchaiempr\|Jenchai Empire]], [[place-jenchairgn\|Jenchai Region]] | _dozo_         | a rank in the learned reading                                                     |
 | _Shwizhwo_          | [[affiliation-jenchaiempr\|Jenchai Empire]], [[place-jenchairgn\|Jenchai Region]] | _shuizo_       | a rank in the learned reading                                                     |
 | _Rwising_           | [[affiliation-jenchaiempr\|Jenchai Empire]], [[place-jenchairgn\|Jenchai Region]] | _ruizi_        | a rite in the learned reading                                                     |
-| _Nwitsou_           | [[affiliation-jenchaiempr\|Jenchai Empire]]                                       | _nuzu_         | a caste in the learned reading                                                    |
-| _Shwonong_          | [[affiliation-jenchaiempr\|Jenchai Empire]]                                       | _shono_        | a caste in the learned reading                                                    |
-| _Nouwen_            | [[affiliation-jenchaiempr\|Jenchai Empire]]                                       | _nuwen_        | a caste in the learned reading                                                    |
-| _Tanchei_           | [[affiliation-jenchaiempr\|Jenchai Empire]]                                       | _tanjei_       | a caste in the learned reading                                                    |
-| _Wohou_             | [[affiliation-jenchaiempr\|Jenchai Empire]]                                       | _wobu_         | a caste in the learned reading                                                    |
-| _Zhazho_            | [[affiliation-jenchaiempr\|Jenchai Empire]]                                       | _zazo_         | a caste in the learned reading                                                    |
-| _Tsaihwo_           | [[affiliation-jenchaiempr\|Jenchai Empire]]                                       | _tsaiho_       | a caste in the learned reading                                                    |
-| _Wandwo_            | [[affiliation-jenchaiempr\|Jenchai Empire]]                                       | _wando_        | the mainland's sorcerer caste; on the islands sorcerers rank among the Wohou      |
+| Nwitsou             | [[affiliation-jenchaiempr\|Jenchai Empire]]                                       | _nuzu_         | a caste in the learned reading                                                    |
+| Shwonong            | [[affiliation-jenchaiempr\|Jenchai Empire]]                                       | _shono_        | a caste in the learned reading                                                    |
+| Nouwen              | [[affiliation-jenchaiempr\|Jenchai Empire]]                                       | _nuwen_        | a caste in the learned reading                                                    |
+| Tanchei             | [[affiliation-jenchaiempr\|Jenchai Empire]]                                       | _tanjei_       | a caste in the learned reading                                                    |
+| Wohou               | [[affiliation-jenchaiempr\|Jenchai Empire]]                                       | _wobu_         | a caste in the learned reading                                                    |
+| Zhazho              | [[affiliation-jenchaiempr\|Jenchai Empire]]                                       | _zazo_         | a caste in the learned reading                                                    |
+| Tsaihwo             | [[affiliation-jenchaiempr\|Jenchai Empire]]                                       | _tsaiho_       | a caste in the learned reading                                                    |
+| Wandwo              | [[affiliation-jenchaiempr\|Jenchai Empire]]                                       | _wando_        | the mainland's sorcerer caste; on the islands sorcerers rank among the Wohou      |
 | _Chai Kowen_        | [[skill-jurthatlng\|Jurthati]]                                                    | _Chai Kowen_   | the name of court speech, whose first word keeps the learned _chai_ of the court  |
 | _Lengwou_           | [[affiliation-jenchaiempr\|Jenchai Empire]]                                       | _Rewu_         | the capital's name in the learned reading                                         |
 | _Weileng_           | [[affiliation-jenchaiempr\|Jenchai Empire]]                                       | _Weire_        | the reigning Emperor's name in the learned reading                                |

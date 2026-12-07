@@ -118,7 +118,7 @@ The Kingdom of Targud holds the land of [[place-targud|Targud]], on the eastern 
 
 Targud is a monarchy with a ting, as its sister kingdoms are, and its king holds the realm on the assembly's consent. He keeps his hall at Tvalgard, on the last defensible ridge before the burned ground, because the frontier is where a king of Targud has to be seen. Three jarls' seats stand behind the king's on [[place-domsey|Domsei]].
 
-Under the king, a _jarl_ holds a province by his grant, a _hersvald_ answers for a district by its consent, and a _bundi_ holds his odel land by inheritance. A bundi of Targud owes something the other kingdoms' farmers do not: the rotating fort-duty the frontier lays on every free farmer in his turn.
+Under the king, a jarl holds a province by his grant, a hersvald answers for a district by its consent, and a bundi holds his odel land by inheritance. A bundi of Targud owes something the other kingdoms' farmers do not: the rotating fort-duty the frontier lays on every free farmer in his turn.
 
 The forts are the kingdom's whole system of defense, and they have been since 613, when the Grukar horde reached the old royal hall at [[place-nulthgard|Nulthgard]] and the king who fell back to Tvalgard ordered every bundi onto the wall in turn ([[lore-burningeast|The Burning of the East]]). A network of frontier forts is manned by warriors who serve rotating duty, and the rotation is mustered through Tvalgard. Every able-bodied person in the kingdom therefore has combat experience, and nobody in Targud reaches middle age without having stood the wall at least once. A farmer walks in, stands his weeks, and goes home to land his neighbors have minded.
 

@@ -7551,7 +7551,7 @@ _Note: These examples are creations derived from phonetic patterns observed in N
 
 The five clans of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]] keep no books, and this page is the nearest thing to one: the word-hoard of Nyáluban and of its [[skill-nyalbdrm|Drum-Speech]], the stems the griots and the drum-speakers use, what each ending and prefix makes of them, the rules a new word is built by, and the register of every name the setting gives among the five clans.
 
-A Nyáluban noun stands in a class its prefix marks, and an ending says what a word has become: _ruwo_ is the lion, and _[[affiliation-ruwozi|Ruwozi]]_ is the clan of the lion, the people who are _of_ it. A name of rank is two words, the head first and the thing it stands for after: _Nyoli Ruwozi_ is the Daughter of the Lion, and _[[lore-shorinyadty|Shorinya Ndafo]]_ is the Great Brightness.
+A Nyáluban noun stands in a class its prefix marks, and an ending says what a word has become: _ruwo_ is the lion, and _[[affiliation-ruwozi|Ruwozi]]_ is the clan of the lion, the people who are _of_ it. A name of rank is two words, the head first and the thing it stands for after: Nyoli Ruwozi is the Daughter of the Lion, and _[[lore-shorinyadty|Shorinya Ndafo]]_ is the Great Brightness.
 
 The sound of Nyáluban is open and sung. Every syllable is a consonant and a vowel or a vowel alone, every word closes on a vowel, and a nasal before a stop opens many words and stands inside many more: _mb_, _nd_, _nk_, _nj_. No word has a fricative and a stop together, so none opens on _sp_, _st_ or _sk_. Pitch carries meaning within the spoken language, which is what lets a drum speak it. The common spelling writes that pitch only where a word needs it, with the guide's caron or circumflex, and uses an acute only to mark stress away from where the guide places it. The transcription remains usable without a tonal performance.
 
@@ -7649,7 +7649,7 @@ ORDER BY position
 
 ## Making names {#making-names}
 
-**A person** carries a given name and a clan or tribe, joined by _nu_: [[being-tabesnfnjr|Tabeso nu Fénjara]] is Tabeso, of the [[affiliation-fenjara|Fénjara]]. A man's given name commonly closes on _-o_, and a woman's on _-a_; the name lists above hold the names in use, and a name of standing such as _Nyoli Ruwozi_ passes from one holder to the next.
+**A person** carries a given name and a clan or tribe, joined by _nu_: [[being-tabesnfnjr|Tabeso nu Fénjara]] is Tabeso, of the [[affiliation-fenjara|Fénjara]]. A man's given name commonly closes on _-o_, and a woman's on _-a_; the name lists above hold the names in use, and a name of standing such as Nyoli Ruwozi passes from one holder to the next.
 
 **A clan** of the Pact is named for its totem with _-zi_, the Sengala apart. **A place** is named by a head word and what it stands for: _Heto Lubemo_, the enclosure of the council.
 

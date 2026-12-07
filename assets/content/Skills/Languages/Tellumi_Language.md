@@ -6972,7 +6972,7 @@ The three tongues sound nothing alike, and every stem carries sounds that only i
 
 - Tellumi, the tongue of the old oasis cities at the foot of the Grazian Mountains, is soft and hushed: _sh_ and _ts_, syllables closing on a sonorant or a quick stop, any single consonant doubled where two stems meet, no _o_ and no marks. _Tellumi_, _Tennelimash_, _Tashbemun_.
 
-- [[skill-sowideslng|Sovidur]], the tongue of the steppe tribes, keeps two voices: every stem takes its vowels from a back group (_a_, _o_, _u_) or a front group (_e_), with a throaty _q_ and _gh_ in the back stems and a lighter _k_ and _g_ in the front, long vowels written double, and no word opening on _r_. _Orghunoq_, _Koduyur_, _Diqraqor_.
+- [[skill-sowideslng|Sovidur]], the tongue of the steppe tribes, keeps two voices: every stem takes its vowels from a back group (_a_, _o_, _u_) or a front group (_e_), with a throaty _q_ and _gh_ in the back stems and a lighter _k_ and _g_ in the front, long vowels written double, and no word opening on _r_. Orghunoq, _Koduyur_, _Diqraqor_.
 
 - [[skill-atarzadilng|Atárzadi]], the tongue of the twelve tribes who took four of the Tellumi cities, is harsh: _kh_, _gh_, _sh_ and _zh_, and every word closed by a consonant. _Zhoqarod_, _Shekhulez_, _Gherosor_.
 
@@ -6986,7 +6986,7 @@ They are the words a traveler in the Khazrin needs first, and the words most nam
 
 ### How a name is made
 
-A name is a stem, two stems set together, or a stem with a suffix after it, joined by its tongue's rules. In Tellumi, _te_ "high" and _lu_ "spring" make _tellu_, because a stem ending in a vowel doubles the sonorant that opens the next stem, and the people suffix _-mi_ makes _Tellumi_. In Sovidur, _orghun_ "paramount chief" and the union suffix _-oq_ make _Orghunoq_; a front stem such as _kodu_ "horse" takes the front form of a suffix, so _kodu_ and the people suffix _-ur_ make _Koduyur_. In Atárzadi, _zhoqar_ "war" and the tribe suffix _-od_ make _Zhoqarod_, "the sons of war".
+A name is a stem, two stems set together, or a stem with a suffix after it, joined by its tongue's rules. In Tellumi, _te_ "high" and _lu_ "spring" make _tellu_, because a stem ending in a vowel doubles the sonorant that opens the next stem, and the people suffix _-mi_ makes _Tellumi_. In Sovidur, orghun "paramount chief" and the union suffix _-oq_ make Orghunoq; a front stem such as _kodu_ "horse" takes the front form of a suffix, so _kodu_ and the people suffix _-ur_ make _Koduyur_. In Atárzadi, _zhoqar_ "war" and the tribe suffix _-od_ make _Zhoqarod_, "the sons of war".
 
 A word no table lists is still good in its tongue if it is a listed stem through that tongue's joins and suffixes. A meaning no stem covers needs a new stem, and a new stem is added here, with its sense, before any name uses it. No stem is a word of any language outside the setting.
 

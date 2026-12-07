@@ -44,7 +44,7 @@ sohl: {system: {commonSkills: []}}
 
 ## Overview {#overview}
 
-"Do not make the Spear-Sisters decide whether the law is written for you," a factor says to a foreign man who arrives wearing a sword. The **Spear-Sisterhood** (the _Lorkhai_) is the professional warrior class of the [[affiliation-mtrrchybth|Matriarchy of Bethua]] and the backbone of its army, trained from youth in arms and tactics and in the [[skill-charissa|Kharessa]], the Grace, an unarmed open-hand and kicking style that turns the agility of Bethuan women into a weapon.
+"Do not make the Spear-Sisters decide whether the law is written for you," a factor says to a foreign man who arrives wearing a sword. The **Spear-Sisterhood** (the Lorkhai) is the professional warrior class of the [[affiliation-mtrrchybth|Matriarchy of Bethua]] and the backbone of its army, trained from youth in arms and tactics and in the [[skill-charissa|Kharessa]], the Grace, an unarmed open-hand and kicking style that turns the agility of Bethuan women into a weapon.
 
 ## Membership {#membership}
 

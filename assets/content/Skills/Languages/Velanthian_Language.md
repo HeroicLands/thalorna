@@ -773,13 +773,13 @@ The people who speak it are the [[lore-velanthclt|Velanthians]]. The culture not
 
 ## How Velanthian sounds
 
-Velanthian is a speech of soft stops, crowded consonants and open endings. Its words and given names run to two and three syllables and its house names to three and four: _zhuvar_ is a river-prince, _zhitnad_ a granary, and _Brelovodich_ the line of a founder named Brelovod.
+Velanthian is a speech of soft stops, crowded consonants and open endings. Its words and given names run to two and three syllables and its house names to three and four: zhuvar is a river-prince, zhitnad a granary, and _Brelovodich_ the line of a founder named Brelovod.
 
 **The vowels.** _o_ and _a_ lead, then _e_ and _i_, with _u_ the rarest. Each has its plain value from the spelling guide, and no two vowels stand side by side: where a vowel would follow a vowel, a _y_ comes between, as in _beyuk_, a gift.
 
-**The consonants.** _v_, _r_, _l_, _d_, _k_ and _n_ are the commonest, with _g_, _b_, _t_, _s_, _z_, _m_ and _p_ behind them. Three digraphs give the tongue its edge, _zh_, _sh_ and _ch_, and _kh_ stands only in the Host name _Khorad_. A _y_ opens a syllable before a vowel, as in _Yarogor_ and _yadak_.
+**The consonants.** _v_, _r_, _l_, _d_, _k_ and _n_ are the commonest, with _g_, _b_, _t_, _s_, _z_, _m_ and _p_ behind them. Three digraphs give the tongue its edge, _zh_, _sh_ and _ch_, and _kh_ stands only in the Host name _Khorad_. A _y_ opens a syllable before a vowel, as in _Yarogor_ and yadak.
 
-**Clusters.** A word opens on a single consonant or on _br_, _dv_, _gr_, _kr_, _pr_, _sk_, _sl_, _st_, _sv_, _tv_, _vl_ or _zv_, and up to three consonants meet inside it: _starbrat_, _Volkrad_, _Boskvan_. A few open on _o_: the names built on _ovr_, sharp, such as _Ovrena_, _Ovrik_ and _Ovravesh_, and the loan _orgun_.
+**Clusters.** A word opens on a single consonant or on _br_, _dv_, _gr_, _kr_, _pr_, _sk_, _sl_, _st_, _sv_, _tv_, _vl_ or _zv_, and up to three consonants meet inside it: starbrat, _Volkrad_, _Boskvan_. A few open on _o_: the names built on _ovr_, sharp, such as _Ovrena_, _Ovrik_ and _Ovravesh_, and the loan _orgun_.
 
 **Endings.** A woman's name closes on _-a_, usually as _-ena_, _-ora_ or _-ana_ and less often as _-ina_ or _-vena_. A man's name closes on _-an_, _-van_, _-ik_, _-ek_, _-ash_, _-ar_, _-rad_, _-ogor_, _-ovod_, _-obor_ or _-odar_. A house closes on _-ich_, _-avesh_ or _-ov_. An ordinary word ends on a vowel or on _d_, _k_, _l_, _n_, _r_, _sh_, _t_, _z_, _ch_ or _v_.
 
@@ -787,7 +787,7 @@ Velanthian is a speech of soft stops, crowded consonants and open endings. Its w
 
 ## Stress
 
-Stress follows the rule of [[doc-prnncthlrn|Pronouncing Thalorna]]: a word of two syllables is stressed on the first, a longer word on the second-to-last. _Zhuvar_ is ZHOO-var, _zhitnad_ is ZHIT-nad, _Dobrogor_ is do-BRO-gor and _Brelovodich_ is bre-lo-VO-dich. A mark stands only where the stress falls elsewhere: _Tarvál_ is tar-VAL.
+Stress follows the rule of [[doc-prnncthlrn|Pronouncing Thalorna]]: a word of two syllables is stressed on the first, a longer word on the second-to-last. Zhuvar is ZHOO-var, zhitnad is ZHIT-nad, _Dobrogor_ is do-BRO-gor and _Brelovodich_ is bre-lo-VO-dich. A mark stands only where the stress falls elsewhere: _Tarvál_ is tar-VAL.
 
 ## Writing
 
@@ -795,7 +795,7 @@ Velanthian is written in a variety of [[skill-helnkscrpt|the Helónika]], with i
 
 ## The eastern reach {#eastern-reach}
 
-In the oasis-and-river country along the steppe frontier the tongue takes its words from [[skill-sowideslng|Sovidur]], and the words say what the frontier is: the raid, the ransom, the safe-conduct, the guest, the banner and the horse. A Sovidur word is fitted to the tongue's sounds: _jadaq_, a raid, is _yadak_; _lushiq_, a ransom, is _lushik_; _biiloq_, a banner, is _beluk_; _qonar_, a mare, is _konor_; and _ghotaz_, a tent, is _gotaz_. Six already fit and keep their Sovidur form unchanged: _koser_, _beyuk_, _kodu_, _zudol_, _kelod_ and _volket_.
+In the oasis-and-river country along the steppe frontier the tongue takes its words from [[skill-sowideslng|Sovidur]], and the words say what the frontier is: the raid, the ransom, the safe-conduct, the guest, the banner and the horse. A Sovidur word is fitted to the tongue's sounds: _jadaq_, a raid, is yadak; _lushiq_, a ransom, is lushik; _biiloq_, a banner, is _beluk_; _qonar_, a mare, is _konor_; and _ghotaz_, a tent, is _gotaz_. Six already fit and keep their Sovidur form unchanged: koser, _beyuk_, _kodu_, _zudol_, _kelod_ and _volket_.
 
 The eastern given names carry the same words. _Kodogor_ is the horse on the height, _Kelodena_ the well, and _Sovidena_ the rider. They are listed with the rest of the names below and marked in the register by their gloss.
 
@@ -823,7 +823,7 @@ ORDER BY position
 
 ### Princes, courts and retinues
 
-A river-prince is a _zhuvar_, and what he holds is a river with its landings and its grain. His hall is a _dvorad_, the riders and household sworn to him, and the judge who sits in it, the _pravad_, rules by the customary law every princely house recognizes. A walled town is held for the prince by a _gradar_.
+A river-prince is a zhuvar, and what he holds is a river with its landings and its grain. His hall is a dvorad, the riders and household sworn to him, and the judge who sits in it, the pravad, rules by the customary law every princely house recognizes. A walled town is held for the prince by a _gradar_.
 
 ```sql
 SELECT form AS "Form", class AS "Class", gloss AS "Gloss"
@@ -834,7 +834,7 @@ ORDER BY position
 
 ### The Hosts and the frontier
 
-The head of a Host is a _polvod_. These pages call him an ataman, a word that stands beside _prince_ and _Host_ as the plain name of an office; the Velanthian word is the one a Host's own riders say. A _polvod_ commands the riders, sits at the Host's council and serves a prince for pay. A prince's paid fort on the frontier is a _tverad_.
+The head of a Host is a polvod. These pages call him an ataman, a word that stands beside _prince_ and _Host_ as the plain name of an office; the Velanthian word is the one a Host's own riders say. A polvod commands the riders, sits at the Host's council and serves a prince for pay. A prince's paid fort on the frontier is a tverad.
 
 ```sql
 SELECT form AS "Form", class AS "Class", gloss AS "Gloss"
@@ -845,7 +845,7 @@ ORDER BY position
 
 ### Grain and monastery
 
-A granary is a _zhitnad_, and so is the monastery that keeps it, because in the grain belt the two are one house. Its keeper is a _zhitnar_, a monk is a _bratar_ and the head of the house is the _starbrat_.
+A granary is a zhitnad, and so is the monastery that keeps it, because in the grain belt the two are one house. Its keeper is a zhitnar, a monk is a bratar and the head of the house is the starbrat.
 
 ```sql
 SELECT form AS "Form", class AS "Class", gloss AS "Gloss"
@@ -856,7 +856,7 @@ ORDER BY position
 
 ### River and trade
 
-The river is worked by the _lodar_, the boatman, and its cargoes are sold by the _torgel_, a merchant, who belongs to a _torgad_, a merchant house. A crossing with its ferry is a _perevad_ and the shore settlement where boats load is a _bregad_.
+The river is worked by the _lodar_, the boatman, and its cargoes are sold by the _torgel_, a merchant, who belongs to a torgad, a merchant house. A crossing with its ferry is a _perevad_ and the shore settlement where boats load is a _bregad_.
 
 ```sql
 SELECT form AS "Form", class AS "Class", gloss AS "Gloss"
@@ -867,7 +867,7 @@ ORDER BY position
 
 ### Greeting
 
-The word of greeting is _dobrogesh_, "good guest". The one who holds the place says it first, whether a warden on a quay, a keeper at a barn door or a householder at his gate, and the one who arrives says it back; a guest who answers has taken the welcome. It is _dobr_, good, and _gesh_, a guest, joined with an _o_ like the roots of a given name. The [[lore-velanthclt#greetings|culture note]] gives the gestures that go with it.
+The word of greeting is dobrogesh, "good guest". The one who holds the place says it first, whether a warden on a quay, a keeper at a barn door or a householder at his gate, and the one who arrives says it back; a guest who answers has taken the welcome. It is _dobr_, good, and _gesh_, a guest, joined with an _o_ like the roots of a given name. The [[lore-velanthclt#greetings|culture note]] gives the gestures that go with it.
 
 ```sql
 SELECT form AS "Form", class AS "Class", gloss AS "Gloss"
@@ -884,13 +884,13 @@ A given name is made of two roots from the river country, joined with an _o_ whe
 
 A house name names a founder, a seat or a lineage. _-ich_ closes the line of a founder: _Brelovodich_ is the line of Brelovod. _-avesh_ closes the house of a seat: _Duvavesh_ is the house of the oak seat. _-ov_ closes the house of a named man: _Volkarov_ is the house of Volkar. In the eastern reach a house may close a Sovidur word in place of a founder: _Sovidich_ is the line of the rider, _Volketich_ the line of the grass and _Kelodov_ the house of the well.
 
-The eastern reach gives some of its names a Sovidur root, such as _kod_, a horse, _kelod_, a well, _sovid_, a rider, or _beluk_, a banner: _Kodogor_, _Kelodena_, _Sovidena_. A name of this kind places its bearer on the frontier.
+The eastern reach gives some of its names a Sovidur root, such as _kod_, a horse, _kelod_, a well, sovid, a rider, or _beluk_, a banner: _Kodogor_, _Kelodena_, _Sovidena_. A name of this kind places its bearer on the frontier.
 
-A Host takes its name from its first _polvod_ or from its river, and the name stands by itself and not in the pattern: _Tarvál_, _Sevret_ and _Khorad_ are Hosts. These pages call each a Host: the Tarvál Host, the Sevret Host, the Khorad Host.
+A Host takes its name from its first polvod or from its river, and the name stands by itself and not in the pattern: _Tarvál_, _Sevret_ and _Khorad_ are Hosts. These pages call each a Host: the Tarvál Host, the Sevret Host, the Khorad Host.
 
 ### Name elements
 
-**Openings:** _brel_ (pale), _charv_ (black earth), _duv_ (an oak), _bosk_ (a pine wood), _gor_ (a hill), _zhit_ (grain), _mil_ (dear), _rad_ (glad), _slev_ (fame), _tvesk_ (hard), _volk_ (a wolf), _yar_ (bright), _tesh_ (quiet), _brev_ (a defense), _dobr_ (good), _vlid_ (a holding), _ovr_ (sharp), _krod_ (strong), _lerv_ (a meadow), _sulv_ (salt), _sedr_ (gray), _mevr_ (honey), _torv_ (an aurochs), _rezd_ (growth), _gesh_ (a guest), _svel_ (light), _zvek_ (a bell), _karv_ (a stone), _sok_ (a falcon). From Sovidur: _kod_ (a horse), _volket_ (steppe grass), _kelod_ (a well), _sovid_ (a rider), _beluk_ (a banner), _beyuk_ (a gift), _semuk_ (a guest under protection).
+**Openings:** _brel_ (pale), _charv_ (black earth), _duv_ (an oak), _bosk_ (a pine wood), _gor_ (a hill), _zhit_ (grain), _mil_ (dear), _rad_ (glad), _slev_ (fame), _tvesk_ (hard), _volk_ (a wolf), _yar_ (bright), _tesh_ (quiet), _brev_ (a defense), _dobr_ (good), _vlid_ (a holding), _ovr_ (sharp), _krod_ (strong), _lerv_ (a meadow), _sulv_ (salt), _sedr_ (gray), _mevr_ (honey), _torv_ (an aurochs), _rezd_ (growth), _gesh_ (a guest), _svel_ (light), _zvek_ (a bell), _karv_ (a stone), _sok_ (a falcon). From Sovidur: _kod_ (a horse), _volket_ (steppe grass), _kelod_ (a well), sovid (a rider), _beluk_ (a banner), _beyuk_ (a gift), semuk (a guest under protection).
 
 **Closings:** _-ogor_, _-obor_, _-ovod_ and _-odar_ for a man, with the joining vowel; _-rad_, _-an_, _-van_, _-ik_, _-ek_, _-ash_ and _-ar_ for a man; _-a_, _-ena_, _-ora_, _-ina_, _-ana_ and _-vena_ for a woman; _-ich_, _-avesh_ and _-ov_ for a house.
 

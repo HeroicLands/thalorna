@@ -23,7 +23,7 @@ Nobody does. The elders of the Lightning-Marked lineage say Vahrun climbed to th
 
 ## Its Story {#its-story}
 
-Vahrun was a storm-walker of the _ghuzmogar_ and a _ruzhogar_ in his own lineage. He gathered the cults' youngest and boldest on the Pale Floor, taught them to call the lightning down to a spike and a place, and took the title Master of the Tower, which the Council of Elders never conferred. When he claimed to be a vessel of [[lore-bazhramisdty|Bazhrámish]] without the gathered elders' assent, the Council at the [[place-stoneofranaz|Stone of Ranaz]] denounced him. The crown was his own work, and the one mark of rank he gave himself.
+Vahrun was a storm-walker of the _ghuzmogar_ and a ruzhogar in his own lineage. He gathered the cults' youngest and boldest on the Pale Floor, taught them to call the lightning down to a spike and a place, and took the title Master of the Tower, which the Council of Elders never conferred. When he claimed to be a vessel of [[lore-bazhramisdty|Bazhrámish]] without the gathered elders' assent, the Council at the [[place-stoneofranaz|Stone of Ranaz]] denounced him. The crown was his own work, and the one mark of rank he gave himself.
 
 ## What It Does {#what-it-does}
 

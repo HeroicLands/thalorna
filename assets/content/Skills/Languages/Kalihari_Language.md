@@ -6990,9 +6990,9 @@ Ithavanu—"still water" Koamanei—"deep root" Theiluori—"bright canopy" Mari
 
 ## Kalihari Lexicon {#lexicon}
 
-A ship bound for [[place-klhrcntnnt|Kalihara]] hears two registers of one tongue. On the quays of [[place-ilovanu|Ilovanu]] and the smaller ports the islanders speak Kalihari quickly, threaded with the harbor pidgin; in the interior the custodians speak it slowly, and name their ranks and their tending in it: the _kaan-sili_ who watches, the _kaan-vaar_ who holds. This page is the word-hoard of both: the stems, what each ending makes of them, the rules a new word is built by, and the register of every name the setting gives on the island.
+A ship bound for [[place-klhrcntnnt|Kalihara]] hears two registers of one tongue. On the quays of [[place-ilovanu|Ilovanu]] and the smaller ports the islanders speak Kalihari quickly, threaded with the harbor pidgin; in the interior the custodians speak it slowly, and name their ranks and their tending in it: the kaan-sili who watches, the kaan-vaar who holds. This page is the word-hoard of both: the stems, what each ending makes of them, the rules a new word is built by, and the register of every name the setting gives on the island.
 
-A Kalihari word is built of stems set side by side. _Itha-_ is still and _vanu-_ is water, and _ithavanu_ is still water, a lineage name. In a custodial word a hyphen joins the two stems and adds no sound, as [[doc-prnncthlrn|Pronouncing Thalorna]] reads a hyphen: _kaan-_ is to keep and _sili-_ is to watch, and _kaan-sili_ is the one who keeps by watching, a custodian in training. A handful of endings make a person of a stem: _kula-_ is to flow, and _kulanei_ is one who flows.
+A Kalihari word is built of stems set side by side. _Itha-_ is still and _vanu-_ is water, and _ithavanu_ is still water, a lineage name. In a custodial word a hyphen joins the two stems and adds no sound, as [[doc-prnncthlrn|Pronouncing Thalorna]] reads a hyphen: _kaan-_ is to keep and _sili-_ is to watch, and kaan-sili is the one who keeps by watching, a custodian in training. A handful of endings make a person of a stem: _kula-_ is to flow, and _kulanei_ is one who flows.
 
 The sound of Kalihari is open and liquid. Consonants are few and soft, nearly every syllable ends on its vowel, and vowels stand together freely, each its own syllable unless it makes one of the diphthongs the language note names. Stress falls on the second-last syllable.
 
@@ -7024,7 +7024,7 @@ FROM edges WHERE language = 'thalorna-note-skill-kalihrlng' ORDER BY position
 
 ### Clusters
 
-Consonants stand apart, a vowel between each, inside a stem. Two meet where a stem closing on a consonant takes another stem, as in _kaan-sili_, and in a few old words such as _sílhari_.
+Consonants stand apart, a vowel between each, inside a stem. Two meet where a stem closing on a consonant takes another stem, as in kaan-sili, and in a few old words such as sílhari.
 
 ```sql
 SELECT 'Most consonants together inside a word' AS "Rule", max AS "Count"
@@ -7048,7 +7048,7 @@ ORDER BY position
 
 ### The keeping
 
-The custodians' words are compounds of a few old stems, and every rank of the Ithakan is a kind of keeping: by watching, by holding, by remembering what came before. The precursors themselves are _ithari_, those who came before, and the substance of their works is _ithasul_. The work of a lineage village is _sari-sul_, a tending-stone, and a piece of the substance small enough to carry is _kaan-sul_, a held stone.
+The custodians' words are compounds of a few old stems, and every rank of the Ithakan is a kind of keeping: by watching, by holding, by remembering what came before. The precursors themselves are _ithari_, those who came before, and the substance of their works is ithasul. The work of a lineage village is _sari-sul_, a tending-stone, and a piece of the substance small enough to carry is _kaan-sul_, a held stone.
 
 ```sql
 SELECT form AS "Form", class AS "Class", gloss AS "Gloss", built_text AS "Built from", coalesce(array_to_string(list_transform(attested, a -> '[[' || a || '|]]'), ', '), '—') AS "Attested"

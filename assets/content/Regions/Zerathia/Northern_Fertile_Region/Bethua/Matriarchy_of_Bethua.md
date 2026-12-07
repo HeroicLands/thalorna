@@ -195,7 +195,7 @@ Bethuan society is structured around clans led by matriarchs. Property, titles, 
 
 The [[skill-bethunlng|Bethuan language]] is related to [[skill-helonclng|Helonik]] through ancient migration, and Bethuan scholars maintain ties with [[place-helionis|Helionite intellectuals]]. The culture venerates the [[affiliation-arldnpnthn|Aureldian Pantheon]], worshipped across much of the world, and Bethuans venerate gods of both sexes as freely as anyone—a warrior prays to [[lore-ardavondty|Árdavon]], a smith to the [[affiliation-sacredforge|Sacred Forge]], a sailor to [[lore-brazemasdty|Brazemas]]. What is distinctively Bethuan is the state cult: the sacred authority of the matriarchy is held to descend through goddesses—[[lore-lusiniadty|Lusinia]] (creation and beauty, the sovereign's own patron), [[lore-zunelasdty|Zunelas]] (dreams and the unseen), and [[lore-olveniadty|Ólvenia]] (prosperity and pleasure)—and it is these three goddess-orders that anchor the realm's sacred pillar of government. The Metrissa rules as high priestess of a goddess; the gods men favor simply have no place on that bench.
 
-Bethua keeps a large and highly regarded military. Its army is a professional warrior class, overwhelmingly female—the [[affiliation-spearsisterhood|Spear-Sisterhood]] (the _Lorkhai_)—trained from youth in arms, tactics, and a unique lethal unarmed art, the [[skill-charissa|Kharessa]] ("the Grace"), an open-hand and kicking style that turns the women's prized agility into a weapon and lets a trained woman best a larger, stronger man. Fighting beside them is the realm's one cadre of armed men: the [[affiliation-spadai|Spadai]], sworn eunuch-warriors trusted with steel precisely because, gelded and without House or heirs, they stand outside the male threat the matriarchy fears—the most honored men in Bethua and the sole exception to the prohibition on armed men. Above all, Bethua is a naval power: its fleet is renowned the length of Midhalión, guarding the coast, escorting the trade convoys, and waging a deniable privateer war on Vilérian shipping as the maritime proxy of its Khelathi patron (see [[affiliation-bethuanflt|the Bethuan Fleet]]). Together—army, cavalry, and fleet—they defend the kingdom's borders against the nomadic peoples to the south and maintain Bethua's independence among its more powerful neighbors. See [[affiliation-mtrrchybth#the-martial-bridge-the-spear-sisterhood-and-the-fleet|the martial sphere]] for detail.
+Bethua keeps a large and highly regarded military. Its army is a professional warrior class, overwhelmingly female—the [[affiliation-spearsisterhood|Spear-Sisterhood]] (the Lorkhai)—trained from youth in arms, tactics, and a unique lethal unarmed art, the [[skill-charissa|Kharessa]] ("the Grace"), an open-hand and kicking style that turns the women's prized agility into a weapon and lets a trained woman best a larger, stronger man. Fighting beside them is the realm's one cadre of armed men: the [[affiliation-spadai|Spadai]], sworn eunuch-warriors trusted with steel precisely because, gelded and without House or heirs, they stand outside the male threat the matriarchy fears—the most honored men in Bethua and the sole exception to the prohibition on armed men. Above all, Bethua is a naval power: its fleet is renowned the length of Midhalión, guarding the coast, escorting the trade convoys, and waging a deniable privateer war on Vilérian shipping as the maritime proxy of its Khelathi patron (see [[affiliation-bethuanflt|the Bethuan Fleet]]). Together—army, cavalry, and fleet—they defend the kingdom's borders against the nomadic peoples to the south and maintain Bethua's independence among its more powerful neighbors. See [[affiliation-mtrrchybth#the-martial-bridge-the-spear-sisterhood-and-the-fleet|the martial sphere]] for detail.
 
 ## Current Situation {#present}
 
@@ -249,7 +249,7 @@ The governing body of the pillar is the Sacred College (Bethuan: _the Hierossa_)
 
 - **Metrissa**—the sovereign, supreme priestess of Lusinia (see above).
 - **Prohiérissa** ("First Sacred One")—deputy head of the Lúsinian state-cult and the Metrissa's right hand. Because she runs the crown's own order and stands nearest the throne, the Prohiérissa is almost always the strongest candidate at the next election; the role is the closest thing Bethua has to a crown-princess, though it confers no guaranteed succession.
-- **Hiérissa** (pl. _Hiérissai_; "Sacred One")—a high priestess: the head of one of the three goddess-orders, or of one of the great temples. The Hiérissai are the members of the Sacred College and among the most powerful individuals in the realm.
+- **Hiérissa** (pl. Hiérissai; "Sacred One")—a high priestess: the head of one of the three goddess-orders, or of one of the great temples. The Hiérissai are the members of the Sacred College and among the most powerful individuals in the realm.
 - **Hiora** (pl. _Hiorai_; "sacred woman")—an ordained priestess, the working clergy of a temple: she conducts the rites, keeps the sanctuary, teaches, and tends the temple's lands and charities.
 - **Parthena** (pl. _Parthenai_; "consecrated maiden")—a novice or initiate, a girl or young woman in the long temple education that precedes ordination.
 
@@ -261,7 +261,7 @@ The order's expertise—and its institutional vocabulary—is the most visibly [
 
 ## The Secular Pillar: the Council of Houses
 
-The secular pillar is the clans. Bethuan society is organized into matriarchal **Houses**—extended kin-networks holding land, title, and political standing, inherited from mother to daughter. The head of a House is a **Dómissa** (pl. _Dómissai_; "House-Mother," from Helonik _domin_, "house"). The Dómissai are the secular aristocracy of Bethua: they hold the coastal villa-estates and the interior grain-lands, they sit in judgment over their clansfolk, and they fill the offices of civil government.
+The secular pillar is the clans. Bethuan society is organized into matriarchal **Houses**—extended kin-networks holding land, title, and political standing, inherited from mother to daughter. The head of a House is a **Dómissa** (pl. Dómissai; "House-Mother," from Helonik _domin_, "house"). The Dómissai are the secular aristocracy of Bethua: they hold the coastal villa-estates and the interior grain-lands, they sit in judgment over their clansfolk, and they fill the offices of civil government.
 
 The governing body of the pillar is the Council of Houses (Bethuan: _the Sunedra_)—the assembled Dómissai of the recognized clans, sitting at Bethura. The Sunedra is the secular legislature and high court of the realm: it ratifies law, votes the levies and taxes, adjudicates disputes between Houses, and speaks for the temporal interests of the aristocracy against the temple.
 
@@ -269,16 +269,16 @@ The governing body of the pillar is the Council of Houses (Bethuan: _the Sunedra
 
 ### Title-ladder of the secular pillar
 
-- **Dómissa** (pl. _Dómissai_; "House-Mother")—the matriarch of a clan or House; a member of the Council of Houses.
+- **Dómissa** (pl. Dómissai; "House-Mother")—the matriarch of a clan or House; a member of the Council of Houses.
 - **Hégissa** (pl. _Hégissai_; "she who leads")—a provincial governess, a Dómissa appointed by the Metrissa to administer one of Bethua's cantons (the coastal city-districts, the interior watershed-districts, and the southern marches). She holds the local courts, the levy, and the waterworks-quotas in the sovereign's name.
 - **Izet-Halzi** ("Overseer of the Account")—the state treasurer, head of the royal fisc. The title is a direct Khelathi loan, and not by accident: Bethua keeps no native coinage, runs on Au'Khelathu Currency, and built its entire fiscal apparatus on the Khelathi model during the liberation. The treasury of Bethua speaks Khelathi to this day. (See [[affiliation-bthntrdhss|the Bethuan Trade-Houses]] for the correspondent-banking arrangements that connect the realm's commerce to the Gar-Hálzi.)
-- **Grammatissa** (pl. _Grammatissai_; "scribe-woman")—the literate civil administrators and clerks who keep the rolls, draft the law, and run the offices beneath the Hégissai and the Izet-Halzi.
+- **Grammatissa** (pl. Grammatissai; "scribe-woman")—the literate civil administrators and clerks who keep the rolls, draft the law, and run the offices beneath the Hégissai and the Izet-Halzi.
 
 ## The Martial Bridge: the Spear-Sisterhood and the Fleet {#the-martial-bridge-the-spear-sisterhood-and-the-fleet}
 
 For all that it is a modest realm in size, Bethua keeps a large and famously capable military—a professional standing army, the fine Bethuan horse for which the realm's cavalry is renowned, and, above all, a navy whose reputation runs the length of Midhalión. The fleet is the instrument of Bethua's outsized role on the Vilérian Sea: it guards the coast and the orchard-ports, escorts the Trade-Houses' convoys, and—to the lasting irritation of [[affiliation-vylarinmpr|Viléria]]—contests Vilérian dominance of the southern sea on behalf of Bethua and its Khelathi patron. A Bethuan war-galley is a respected and unwelcome sight in waters Vilérian captains would prefer to call their own.
 
-The army's backbone is the **Spear-Sisterhood** (the _Lorkhai_), the female warrior class, trained from youth in arms and tactics. Bethuan women train not only in weapons but in a unique and lethal unarmed combat art—the Kharessa ("the Grace"), an austere open-hand and kicking style that turns the agility and grace for which Bethuan women are prized into a weapon. A Kharessa adept can kill unarmed, disable a stronger opponent before he can close, and fights with a quickness that heavier, more powerful foes struggle to answer; the art is built precisely around the advantage in speed and agility a trained woman holds over a larger man, and it is one reason an unarmed Bethuan woman is never to be mistaken for a defenseless one. The Kharessa is taught to every woman of the Lorkhai and widely among free Bethuan women besides, and its masters (_Kharessai_) are figures of real prestige.
+The army's backbone is the **Spear-Sisterhood** (the Lorkhai), the female warrior class, trained from youth in arms and tactics. Bethuan women train not only in weapons but in a unique and lethal unarmed combat art—the Kharessa ("the Grace"), an austere open-hand and kicking style that turns the agility and grace for which Bethuan women are prized into a weapon. A Kharessa adept can kill unarmed, disable a stronger opponent before he can close, and fights with a quickness that heavier, more powerful foes struggle to answer; the art is built precisely around the advantage in speed and agility a trained woman holds over a larger man, and it is one reason an unarmed Bethuan woman is never to be mistaken for a defenseless one. The Kharessa is taught to every woman of the Lorkhai and widely among free Bethuan women besides, and its masters (_Kharessai_) are figures of real prestige.
 
 Alongside the women fights one cadre of men: the **Spadai**, the sworn eunuch-warriors (see [The Place of Men](#the-place-of-men) below), the only males in Bethua permitted arms and the most honored men in the realm.
 
@@ -287,7 +287,7 @@ Command of the whole host is a bridging office that belongs neither wholly to th
 - **Stratégissa** ("she-general")—the supreme war-leader of Bethua, appointed by the Metrissa and answerable to her. She commands the army—Lorkhai and Spadai alike—and, through the Naukrátissa, the fleet besides. She attends both the Sacred College and the Council of Houses when matters of war are in question, but votes in neither; her authority is the sovereign's, lent.
 - **Naukrátissa** ("sea-mistress")—the admiral of the Bethuan fleet and the realm's chief naval commander, answering to the Stratégissa and the Metrissa. In a maritime power whose navy is its proudest arm, hers is among the most prestigious military commands in Bethua. (For the fleet and the privateer war it wages, see [[affiliation-bethuanflt|the Bethuan Fleet]].)
 - **Lorkhissa** (pl. _Lorkhissai_)—an officer of the Spear-Sisterhood, commanding a company of the Lorkhai.
-- **Spados** (pl. _Spadai_)—a eunuch-warrior of the sworn cadre; serves under the Stratégissa and her officers like any other arm of the host.
+- **Spados** (pl. Spadai)—a eunuch-warrior of the sworn cadre; serves under the Stratégissa and her officers like any other arm of the host.
 
 ## The Place of Men {#the-place-of-men}
 
@@ -299,7 +299,7 @@ The regard comes with a constant, sober fear. The matriarchy never forgets that 
 
 ### The Spadai—the eunuch-warriors
 
-The single great exception to the prohibition on armed men is the **Spadai** (sing. _Spados_; "the gelded swords"), the sworn cadre of eunuch-warriors who fight alongside the women of the Spear-Sisterhood. They are the most honored men in Bethua—and they are trusted with steel precisely _because_ they have been set outside the male threat the matriarchy fears. A Spados has no House to raise, no sons to set up as patriarchs, no stake in any male revolt; taken and gelded young and bound by oath into the service of the realm, he is wholly the matriarchy's creature, his loyalty engineered to be total and his ambition surgically foreclosed. The Bethuans repay this with reverence: the Spadai are praised in song and ceremony, quartered and equipped at the Houses' and the crown's expense, and held up as the ideal of what a man may become once he has surrendered the things that make men dangerous. They are a small, elite, and ferocious corps under the command of the Stratégissa—the one place in all of Bethuan life where a man may carry arms and be celebrated for it.
+The single great exception to the prohibition on armed men is the **Spadai** (sing. Spados; "the gelded swords"), the sworn cadre of eunuch-warriors who fight alongside the women of the Spear-Sisterhood. They are the most honored men in Bethua—and they are trusted with steel precisely _because_ they have been set outside the male threat the matriarchy fears. A Spados has no House to raise, no sons to set up as patriarchs, no stake in any male revolt; taken and gelded young and bound by oath into the service of the realm, he is wholly the matriarchy's creature, his loyalty engineered to be total and his ambition surgically foreclosed. The Bethuans repay this with reverence: the Spadai are praised in song and ceremony, quartered and equipped at the Houses' and the crown's expense, and held up as the ideal of what a man may become once he has surrendered the things that make men dangerous. They are a small, elite, and ferocious corps under the command of the Stratégissa—the one place in all of Bethuan life where a man may carry arms and be celebrated for it.
 
 ### Foreigners in the ports
 
@@ -319,23 +319,23 @@ The genius and the fragility of the Bethuan constitution is that neither pillar 
 
 ## Quick Reference: Titles of Bethua
 
-| Title                     | Sphere                  | Meaning / Role                                                                    |
-| ------------------------- | ----------------------- | --------------------------------------------------------------------------------- |
-| **Metrissa**              | Sovereign               | Queen & High Priestess of Lusinia; head of both pillars                           |
-| **Prohiérissa**           | Sacred                  | "First Sacred One"; deputy of the state-cult; foremost successor-candidate        |
-| **Hiérissa**              | Sacred                  | High priestess of a goddess-order or great temple; member of the Sacred College   |
-| **Hiora**                 | Sacred                  | Ordained priestess; working clergy                                                |
-| **Parthena**              | Sacred                  | Consecrated maiden; novice/initiate                                               |
-| **Izet-Mu**               | Sacred (Khelathi loan)  | "Overseer of the Waters"; chief engineer-priestess of the Order of the Waters     |
-| **Dómissa**               | Secular                 | "House-Mother"; clan-matriarch; member of the Council of Houses                   |
-| **Hégissa**               | Secular                 | Provincial governess over a canton                                                |
-| **Izet-Halzi**            | Secular (Khelathi loan) | "Overseer of the Account"; state treasurer                                        |
-| **Grammatissa**           | Secular                 | Scribe; civil administrator/clerk                                                 |
-| **Stratégissa**           | Martial bridge          | Supreme war-leader; commands army and fleet                                       |
-| **Naukrátissa**           | Martial bridge          | "Sea-mistress"; admiral of the Bethuan fleet                                      |
-| **Lorkhissa**             | Martial bridge          | Officer of the Lorkhai (Spear-Sisterhood)                                         |
-| **Spados** (pl. _Spadai_) | Martial (Men)           | Sworn eunuch-warrior; the only men permitted arms; highly honored                 |
-| **Kiris**                 | (Men)                   | Courtesy "master" for a valued/skilled man; confers no property, rights, or voice |
+| Title                   | Sphere                  | Meaning / Role                                                                    |
+| ----------------------- | ----------------------- | --------------------------------------------------------------------------------- |
+| **Metrissa**            | Sovereign               | Queen & High Priestess of Lusinia; head of both pillars                           |
+| **Prohiérissa**         | Sacred                  | "First Sacred One"; deputy of the state-cult; foremost successor-candidate        |
+| **Hiérissa**            | Sacred                  | High priestess of a goddess-order or great temple; member of the Sacred College   |
+| **Hiora**               | Sacred                  | Ordained priestess; working clergy                                                |
+| **Parthena**            | Sacred                  | Consecrated maiden; novice/initiate                                               |
+| **Izet-Mu**             | Sacred (Khelathi loan)  | "Overseer of the Waters"; chief engineer-priestess of the Order of the Waters     |
+| **Dómissa**             | Secular                 | "House-Mother"; clan-matriarch; member of the Council of Houses                   |
+| **Hégissa**             | Secular                 | Provincial governess over a canton                                                |
+| **Izet-Halzi**          | Secular (Khelathi loan) | "Overseer of the Account"; state treasurer                                        |
+| **Grammatissa**         | Secular                 | Scribe; civil administrator/clerk                                                 |
+| **Stratégissa**         | Martial bridge          | Supreme war-leader; commands army and fleet                                       |
+| **Naukrátissa**         | Martial bridge          | "Sea-mistress"; admiral of the Bethuan fleet                                      |
+| **Lorkhissa**           | Martial bridge          | Officer of the Lorkhai (Spear-Sisterhood)                                         |
+| **Spados** (pl. Spadai) | Martial (Men)           | Sworn eunuch-warrior; the only men permitted arms; highly honored                 |
+| **Kiris**               | (Men)                   | Courtesy "master" for a valued/skilled man; confers no property, rights, or voice |
 
 ## Collective Bodies
 
@@ -345,8 +345,8 @@ The genius and the fragility of the Bethuan constitution is that neither pillar 
 | **The Council of Houses**   | _Sunedra_    | The Dómissai of the recognized clans              | Secular legislature & high court; law, tax, levy                                             |
 | **Council of Matriarchs**   | —            | The _An'Bet_ (Great Trade-House matriarchs)       | Commercial federation (de facto power; see [[affiliation-bthntrdhss\|Bethuan Trade Houses]]) |
 | **The Order of the Waters** | _Qanatissai_ | Engineer-priestesses, under the Izet-Mu           | Aqueducts, qanats, cisterns, canals                                                          |
-| **The Spear-Sisterhood**    | _Lorkhai_    | The female warrior class, under the Stratégissa   | The army's backbone; trained in arms and the _Kharessa_                                      |
-| **The Eunuch-Warriors**     | _Spadai_     | Sworn gelded men under the Stratégissa            | Elite corps; the only armed men in Bethua                                                    |
+| **The Spear-Sisterhood**    | Lorkhai      | The female warrior class, under the Stratégissa   | The army's backbone; trained in arms and the _Kharessa_                                      |
+| **The Eunuch-Warriors**     | Spadai       | Sworn gelded men under the Stratégissa            | Elite corps; the only armed men in Bethua                                                    |
 | **The Fleet**               | —            | War-galleys under the Naukrátissa                 | The realm's renowned navy; contests Viléria on the Vilérian Sea                              |
 
 ## See Also

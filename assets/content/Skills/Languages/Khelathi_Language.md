@@ -8553,7 +8553,7 @@ Khelathi follows a **Verb-Subject-Object (VSO)** order in narrative clauses, tho
 
 ### Nominal System
 
-The rank morphemes _nelgir_ ("god"), _lekhau_ ("sacred power") and _halzi_ ("heart, and the account a heart answers for") are stems of the corresponding nouns.
+The rank morphemes _nelgir_ ("god"), lekhau ("sacred power") and _halzi_ ("heart, and the account a heart answers for") are stems of the corresponding nouns.
 
 - **Nouns** have number (singular/plural) and gender (masculine/feminine)
 - **Definiteness:** The definite article (_en_, _et_) and demonstratives clearly mark specificity
@@ -8827,7 +8827,7 @@ Zab melet agu khelath
 Shelmu zeten
 : _Sacred command; "Let the followers hear" (used to introduce proclamations)_
 
-The particles are _elu_ (of, upon), _ezu_ (in), _ez_ (to, toward) and _agu_
+The particles are elu (of, upon), _ezu_ (in), _ez_ (to, toward) and _agu_
 (shall, marking what is undertaken rather than what is done).
 
 ## Learned Vocabulary
@@ -8969,7 +8969,7 @@ FROM words WHERE language = 'thalorna-note-skill-khelathlng' AND field = 'The re
 
 What a scribe calls a work when he enters it in a catalog, and what a reader
 announces before he begins. A title is a construct like a body's name: the kind of
-work, _elu_, and the god, the ruler or the author it belongs to, as in _Zamlet elu
+work, elu, and the god, the ruler or the author it belongs to, as in _Zamlet elu
 Uqa'a_, a hymn of the sun-lord. The collective _-u_ makes a gathering of works, so
 a roll of hymns is _zamletu_.
 
@@ -8995,7 +8995,7 @@ FROM words WHERE language = 'thalorna-note-skill-khelathlng' AND field = 'Doing'
 
 The sacred hunt of _Zeghet'Nelgu_ has its own words. The beasts are _zagul_ the crocodile, _igelzut_ the hippopotamus and _igelqat_ the river cat; the gear is _zugel_ a harpoon, _shenulet_ a net, _tulaz_ a bow and _shebigel_ a reed boat. _Nelgat_ is an offering and _nelgu_ a mighty one; _zeghetar_ is a hunter.
 
-An office is an agent in _-ar_ and, where it holds something, _elu_ and what it holds, as every construct does. The harpooner is _zugelar_ and the bearer is _tuqal_. The butcher of the offering is _tegular elu nelgat_, the one who divides the take. The keeper of the charter is _lagathar elu qathur_, and the scout of the marshes is _mazelar elu shebazet_, the same _mazelar_ that is a surveyor. The boat-steerer is the _igelar_, the boatman.
+An office is an agent in _-ar_ and, where it holds something, elu and what it holds, as every construct does. The harpooner is _zugelar_ and the bearer is _tuqal_. The butcher of the offering is _tegular elu nelgat_, the one who divides the take. The keeper of the charter is _lagathar elu qathur_, and the scout of the marshes is _mazelar elu shebazet_, the same _mazelar_ that is a surveyor. The boat-steerer is the _igelar_, the boatman.
 
 Two more words belong to the counting-house and the tomb: _qemul_, a cubit, and _zelzin_, a coffin, the place of the soul.
 
@@ -9155,9 +9155,9 @@ whether the body is a trade, a household, a priesthood or a court.
 | _Zab'_    | the lords of a thing                    | _Zab elu Au'Khelathu_           |
 | _Zeghet'_ | a company that goes out                 | _Zeghet'Nelgu_, the sacred hunt |
 
-**The linking word is _elu_.** It is the same element that links the halves of a
+**The linking word is elu.** It is the same element that links the halves of a
 clan name—_Uqa'el'Leru_, the Uqa of Leru—standing free between a body and
-whatever holds it. What follows _elu_ is a realm, a city, a god or a house:
+whatever holds it. What follows elu is a realm, a city, a god or a house:
 _elu Au'Khelathu_ for a body chartered across the Empire, _elu Galezkara_ for
 one that answers to a single city, _elu Reth'Sa'ar_ for one attached to a
 temple.
@@ -9182,7 +9182,7 @@ for it, which is what the head-word asserts.
 
 #### The Work-Words
 
-These name what a body does, and stand between the head-word and _elu_.
+These name what a body does, and stand between the head-word and elu.
 
 | Word      | Trade                     | Word      | Trade                        |
 | --------- | ------------------------- | --------- | ---------------------------- |
@@ -9194,12 +9194,12 @@ These name what a body does, and stand between the head-word and _elu_.
 | _shelun_  | performance, players      | _legharu_ | the herb, apothecaries       |
 | _zeghet_  | the hunt                  | _qeztu_   | war, mercenaries             |
 | _igelu_   | the river, mariners       | _zegaru_  | the field, farmers           |
-| _lutgar_  | the inn, innkeepers       | _genzet_  | the court, litigants         |
-| _gezan_   | a weight of metal, debt   | _mazgaru_ | bulk, volume                 |
+| _lutgar_  | the inn, innkeepers       | genzet    | the court, litigants         |
+| gezan     | a weight of metal, debt   | _mazgaru_ | bulk, volume                 |
 | _rethu_   | lore, scholars            | _lemu_    | service, servants            |
 | _lemzabu_ | a great house's steward   | _qethar_  | the old way, traditionalists |
 
-Several are the ordinary word doing double duty: _gezan_ is a weight of metal
+Several are the ordinary word doing double duty: gezan is a weight of metal
 before it is a debt, so _Lin'Gezan_ is heard as "the guild of the weighing" and
 only then as the collectors; _mazgar_ is a measure of grain, so the merchants who
 deal only in volume are _Mazgaru_ whatever they think of the name. _zaglu_ is the
@@ -9207,7 +9207,7 @@ funerary figure, which is why the toymakers carry it and why the trade is
 thought slightly unlucky.
 
 **The temple keeps an older word for some things the market also names.** A
-tenth of a _gezan_ is a _qelu_ in the street and a _qezelet_ on an attestation,
+tenth of a gezan is a qelu in the street and a _qezelet_ on an attestation,
 and the two are the same weight of metal; which one a document uses says who
 drew it up. The formal register is not a separate vocabulary but a handful of
 such doublets, kept because the temples attest the weights and write their

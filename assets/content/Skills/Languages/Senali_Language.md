@@ -8220,7 +8220,7 @@ What a human listener never notices is where the grammar sits. The work of sayin
 
 Senali is the eldest tongue, sung as often as spoken. Its words are long and open, full of vowels, and its consonants are clean: the stops _t_, _k_ and _p_ beside _s_, _n_, _l_ and _r_, and nothing harsh.
 
-**The vowels.** _a_ most often, then _i_, _e_, _u_ and _o_. A long vowel is _aa_, _ii_ or _uu_ (_nuuva_, _aamas_, _ehii_), and _ee_ is two _e_ sounds said in turn (_leesì_), and _ai_, _ei_, _oi_, _au_ and _ou_ are frequent (_toimu_, _eilava_), as are _ye_ and _wo_ (_vyerka_, _hwoma_). _ì_ is a front vowel, the short _i_ of _sit_ (_ìlpi_, _nelìve_).
+**The vowels.** _a_ most often, then _i_, _e_, _u_ and _o_. A long vowel is _aa_, _ii_ or _uu_ (nuuva, _aamas_, _ehii_), and _ee_ is two _e_ sounds said in turn (_leesì_), and _ai_, _ei_, _oi_, _au_ and _ou_ are frequent (_toimu_, _eilava_), as are _ye_ and _wo_ (_vyerka_, _hwoma_). _ì_ is a front vowel, the short _i_ of _sit_ (_ìlpi_, _nelìve_).
 
 **The consonants.** _t_, _s_, _k_ and _n_ lead, then _l_, _r_, _p_, _m_, _v_ and _h_. A consonant is often long and written doubled: _tt_, _kk_, _ll_, _nn_, _ss_, _mm_ (_mollu_, _hekkì_, _Kalpitti_).
 
@@ -8361,7 +8361,7 @@ In _Toimunu ilte onsa sirne sennave_, "his name's time is one year", _onsa sirne
 
 ### Number
 
-Senali counts the world the way it meets it. A noun for something met in quantity—leaves, stars, rain, grass, birds—is **collective** in its plain form, and a suffix picks out one of them: _nuuva_ is starlight and _nuuvanu_ a single star. A noun for a thing met singly—a person, a particular tree, a stone—is singular in its plain form, and the word _vennas_ "many" standing after it gives the plural: _mollu vennas_ "many deep pools". No suffix makes a plural: _leesì vennas_ means "many paths".
+Senali counts the world the way it meets it. A noun for something met in quantity—leaves, stars, rain, grass, birds—is **collective** in its plain form, and a suffix picks out one of them: nuuva is starlight and _nuuvanu_ a single star. A noun for a thing met singly—a person, a particular tree, a stone—is singular in its plain form, and the word _vennas_ "many" standing after it gives the plural: _mollu vennas_ "many deep pools". No suffix makes a plural: _leesì vennas_ means "many paths".
 
 ### Derivational suffixes
 
@@ -8524,7 +8524,7 @@ SELECT '_' || form || '_' AS "Form", coalesce(gloss, '—') AS "Gloss", coalesce
 FROM older WHERE language = 'thalorna-note-skill-senalilng' ORDER BY position
 ```
 
-The singular, _Senalo_ "one of the Senali", is not among them. It holds back and neutral vowels only and is a regular word of the language.
+The singular, Senalo "one of the Senali", is not among them. It holds back and neutral vowels only and is a regular word of the language.
 
 ## Regional Dialects
 
@@ -8602,7 +8602,7 @@ FROM affixes WHERE language = 'thalorna-note-skill-senalilng' AND kind IN ('line
 
 ### Given Names
 
-A stem is drawn from the world rather than from virtue: light, water, wood, weather, stone, the hours and the seasons. _Nuuva_ is starlight, _liseri_ still water, _rellì_ the turning leaf, _hìsse_ the held breath, _tilvai_ the seam of light where a cloud parts. The name is that thing, with an ending that says who carries it:
+A stem is drawn from the world rather than from virtue: light, water, wood, weather, stone, the hours and the seasons. Nuuva is starlight, _liseri_ still water, _rellì_ the turning leaf, _hìsse_ the held breath, _tilvai_ the seam of light where a cloud parts. The name is that thing, with an ending that says who carries it:
 
 - _Nuuvatti_ "starlight" (a man), _Nuuvala_ and _Nuuvatta_ (women)
 - _Rellìtti_, _Rellìle_, _Rellìtte_—"the turning leaf"
@@ -8682,7 +8682,7 @@ Three moves make regular built words in this lexicon. Fixed lexical forms are le
 
 **A suffix.** A word takes one of the derivational suffixes the language page lists, in the form its vowels call for. _Lorrami_ "woven cloth" holds back and neutral vowels and takes _-nno_ to give _lorraminno_ "a weaver"; _sìmme_ "the art" holds front vowels and takes _-nne_ to give _sìmmenne_ "one who works the art".
 
-**A compound.** Two words make one: the first describes the second and wears, the second keeps its own shape. _Kalpi_ "pale wood" and _lonku_ "the deep wood" give _halpilonku_ "a birch stand within the forest", the _k_ of the first worn to _h_. _Nuuva_ "starlight" and _talkaro_ "an age" give _nuuvatalkaro_ "the Age of Stars"; _nuuva_ opens on _n_, which is worn already, and does not change. Where the two words meet on two consonants the cluster table does not pair, they take the joining _e_ the language page sets out, as _patten_ and _leesì_ give _vatteneleesì_ "a way back".
+**A compound.** Two words make one: the first describes the second and wears, the second keeps its own shape. _Kalpi_ "pale wood" and _lonku_ "the deep wood" give _halpilonku_ "a birch stand within the forest", the _k_ of the first worn to _h_. Nuuva "starlight" and _talkaro_ "an age" give _nuuvatalkaro_ "the Age of Stars"; nuuva opens on _n_, which is worn already, and does not change. Where the two words meet on two consonants the cluster table does not pair, they take the joining _e_ the language page sets out, as _patten_ and _leesì_ give _vatteneleesì_ "a way back".
 
 **A name.** A given name is a word in its plain form with a naming ending; a lineage name is the same word with the hearth ending. _Tirvali_ "the long road" gives the given names _Tirvalitti_ and _Tirvalitta_ and the lineage name _Tirvalinto_, "the hearth of the long road". The ending _-la_ is not used on _tirvali_, which already ends on _l_.
 
