@@ -16,7 +16,7 @@ data:
 
 ## Overview {#overview}
 
-**Khazartúrn**, the city of the seven towers, is the greatest work of the [[lore-flkkhazar|Khazár Folk]], the Khazari, and the greatest grave in the world. The seven clans raised it in 5123 BF around seven spurs of rock that stood out from the cliff of a mountain valley, finished each spur as a tower, one to each clan, and held the city beneath them together ([[lore-khazturnrsd|The Raising of Khazartúrn]]). It stood close to twenty-seven centuries as the seat of the whole people's craft-records. In 2427 BF a [[lore-flksenali|Senali Folk]] outlaw wielding [[miscgear-secondvoice|the Second Voice]] drove tens of thousands of [[lore-grukarfolk|Grukar Folk]] into it and killed all thirty thousand who lived there ([[lore-khazarturn|The Fall of Khazartúrn]]).
+**Khazartúrn**, the city of the seven towers, is the greatest work of the [[lore-flkkhazar|Khazár Folk]], the Khazari, and the greatest grave in the world. The seven clans raised it in 5123 BF around seven spurs of rock that stood out from the cliff of a mountain valley, finished each spur as a tower, one to each clan, and held the city beneath them together ([[lore-khazturnrsd|The Raising of Khazartúrn]]). It stood close to twenty-seven centuries as the seat of the whole people's craft-records. In 2427 BF a [[lore-flksenali|Senali Folk]] outlaw wielding [[miscgear-secondvoice|the Second Voice]] drove tens of thousands of [[lore-grukarfolk|Grukar Folk]] into it and killed all thirty thousand who lived there ([[lore-khazarturn|The Valley of Seven Towers]]).
 
 The Khazari laid their dead in their own chambers, cleaned the city to the condition they had kept it in, unmade the skylights and set granite flush in their place, shut the fountains at their source, and sealed the gate for all generations ([[lore-sealingcity|The Sealing of the City]]). The city is not a ruin. It is intact, in good order, dark, silent and full of its people.
 
@@ -52,7 +52,7 @@ The Fall in 2427 BF killed everyone in the city. The relic was never recovered, 
 
 ## See Also {#see-also}
 
-[[lore-khazarturn|The Fall of Khazartúrn]]
+[[lore-khazarturn|The Valley of Seven Towers]]
 : what the songs and the holds say of the city
 
 [[lore-sealingcity|The Sealing of the City]]

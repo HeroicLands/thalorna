@@ -92,7 +92,7 @@ The hold's defense is its cliff, its watch and its refuge, and its people kill G
 
 ## History {#history}
 
-The houses of the hold found its caves and count the hold's years from that finding. The Senali and the Khazari were among the first builders of the wall, before the empire's dated record opens, and the hold stands behind its oldest stretch. The account of [[lore-khazarturn|the Fall of Khazartúrn]] is kept in the hold's archive and read at intervals.
+The houses of the hold found its caves and count the hold's years from that finding. The Senali and the Khazari were among the first builders of the wall, before the empire's dated record opens, and the hold stands behind its oldest stretch. The account of [[lore-khazarturn|the Valley of Seven Towers]] is kept in the hold's archive and read at intervals.
 
 ## Relations {#relations}
 

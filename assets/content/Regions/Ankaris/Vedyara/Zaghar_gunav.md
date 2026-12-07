@@ -48,7 +48,7 @@ The nearest human account of the country is the pilgrim's entry in the register 
 :::
 
 :::secret {title="Why the ridge is shut"}
-The holds' records give the year each ridge hold was sealed and the reason. Choose one of two readings. In the first, the remnant sealed the ridge holds with the city after [[lore-khazarturn|the Fall of Khazartúrn]], as part of its closing, so that nothing within two days of the valley marks it. In the second, the ridge holds were sealed earlier, when their counts fell too low to keep them, as holds were being closed across the world while the Khazari dwindled, and their houses went back to the city or on to other holds. Choose one and keep [[place-farzsumad|Farz-sumád]] to the same reading.
+The holds' records give the year each ridge hold was sealed and the reason. Choose one of two readings. In the first, the remnant sealed the ridge holds with the city after [[lore-fallkhazturn|the Fall of Khazartúrn]], as part of its closing, so that nothing within two days of the valley marks it. In the second, the ridge holds were sealed earlier, when their counts fell too low to keep them, as holds were being closed across the world while the Khazari dwindled, and their houses went back to the city or on to other holds. Choose one and keep [[place-farzsumad|Farz-sumád]] to the same reading.
 :::
 
 :::secret {title="Handling a party that finds the ridge"}

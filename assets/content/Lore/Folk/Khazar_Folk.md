@@ -61,7 +61,7 @@ master craft it holds, and the tale of their flight from Humadan is told in
 [[lore-khazararrv|The Coming of the Khazari]]. Clan names are patrilineal, the genealogies are kept as carefully as the craft-records, and a
 Khazár can recite a line back to one of the seven without hesitation or notes.
 
-[[place-khazarturn|Khazartúrn]]{.show} (see [[lore-khazarturn|the Fall of Khazartúrn]]) was built for all seven together—seven spurs the cliff of a mountain
+[[place-khazarturn|Khazartúrn]]{.show} (see [[lore-khazarturn|the Valley of Seven Towers]]) was built for all seven together—seven spurs the cliff of a mountain
 valley already held, finished as great towers, one to each clan, and the city held jointly beneath them. It is the only
 thing they are known to have made as a single people, and its loss took some part of every line on
 Thalorna at once.

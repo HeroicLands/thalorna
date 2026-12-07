@@ -265,7 +265,7 @@ of Haulonna leaves that line unsung. The rite is in the keeping of the seer
 
 ## History {#history}
 
-The Senali of the southern forest have kept hearths on Eilwìth since before [[lore-khazarturn|the fall of Khazartúrn]] in 2427 BF. With the Khazari of the Ironfells they accepted the trust of
+The Senali of the southern forest have kept hearths on Eilwìth since before [[lore-fallkhazturn|the fall of Khazartúrn]] in 2427 BF. With the Khazari of the Ironfells they accepted the trust of
 [[miscgear-secondvoice|the Second Voice]] in 1919 BF, which never arrived
 ([[lore-thecrossing|the Crossing]]), and about 1585 BF they raised with them one crown over the whole
 island, held by a Senali king ([[lore-jointcrown|the Joint Crown]]).

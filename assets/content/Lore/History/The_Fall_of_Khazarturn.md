@@ -83,7 +83,7 @@ data:
 ---
 
 The Fall of Khazartúrn destroyed the greatest city the [[lore-flkkhazar|Khazari]] ever built, with every soul in it,
-in 2427 BF (see [[lore-khazarturn|the Fall of Khazartúrn]]). Nothing before or since has come near it in the
+in 2427 BF (see [[lore-khazarturn|the Valley of Seven Towers]]). Nothing before or since has come near it in the
 reckoning of the Deep Folk.
 
 It was not a war and it was not a siege. It was a single act against a city built against every threat

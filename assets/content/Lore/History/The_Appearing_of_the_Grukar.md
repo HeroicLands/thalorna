@@ -40,7 +40,7 @@ data:
         - where the Grukar came from, which the only contemporary record declines to speculate about
 ---
 
-The [[lore-grukarfolk|Grukar]] have not always been on [[place-worldthlrn|Thalorna]]. **The Appearing of the Grukar** is their first entry in the archive of the [[lore-flkkhazar|Khazár Folk]] at Khazartúrn (see [[lore-khazarturn|the Fall of Khazartúrn]]), around 3000 BF. The Deep Folk had both the habit of writing things down and, at that date, the finest archive in the world. Nothing written there in its first twenty-one centuries mentions the Grukar. Then, within a generation, a great deal does.
+The [[lore-grukarfolk|Grukar]] have not always been on [[place-worldthlrn|Thalorna]]. **The Appearing of the Grukar** is their first entry in the archive of the [[lore-flkkhazar|Khazár Folk]] at Khazartúrn (see [[lore-khazarturn|the Valley of Seven Towers]]), around 3000 BF. The Deep Folk had both the habit of writing things down and, at that date, the finest archive in the world. Nothing written there in its first twenty-one centuries mentions the Grukar. Then, within a generation, a great deal does.
 
 Where they came from is not known. The Khazari account, which is the only contemporary one, does not speculate; it describes what arrived, in the manner of a people setting down evidence, and leaves the question open. No human record of the period exists.
 
@@ -53,7 +53,7 @@ What is beyond dispute is the speed of their spread. Within three thousand years
 [[lore-grukarfolk|Grukar]]
 : the people who appeared
 
-[[lore-khazarturn|The Fall of Khazartúrn]]
+[[lore-khazarturn|The Valley of Seven Towers]]
 : the archive and the account the assessment is kept in
 
 [[lore-fallkhazturn|The Fall of Khazartúrn]]

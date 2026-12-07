@@ -83,7 +83,7 @@ for the master craft it holds, in the mastery frame of the [[skill-khazarlng|lan
 : the record: the archive and the account.
 
 The houses of a clan hold crafts within its own, and each clan later held one of the seven towers of the city described in
-[[lore-khazarturn|The Fall of Khazartúrn]]. Clan and house names are patrilineal, the genealogies are kept as
+[[lore-khazarturn|The Valley of Seven Towers]]. Clan and house names are patrilineal, the genealogies are kept as
 carefully as the craft-records, and every line on Thalorna traces to one of the seven.
 
 The clans took to the mountains and began cutting holds. A hold grows nothing and will not be supplied by strangers, and the humans the Khazari found were hunter-gatherers who could provision nobody; [[lore-firstfarmr|the Making of the First Farmers]] followed from that.

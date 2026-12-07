@@ -33,7 +33,7 @@ have had nothing whatever to do with one another since.
 
 More than a king and more than a war.
 
-The joint kingdom had been **a deliberate attempt at reconciliation**. [[lore-khazarturn|The Fall of Khazartúrn]] had occurred in 2427 BF
+The joint kingdom had been **a deliberate attempt at reconciliation**. [[lore-fallkhazturn|The Fall of Khazartúrn]] had occurred in 2427 BF
 and the sundering with it, and the two peoples on this island—alone among their kind—had decided
 that would not be the end of it. In time they united under a single crown, governed Eilwìth together, and kept
 it up for six centuries; [[lore-jointcrown|the Joint Crown]] was founded about 1585 BF. It is the only such attempt either race has ever made.
@@ -133,4 +133,4 @@ The herders of [[place-stonyford|Stoniford]] run their horses on the saddle betw
 ## See Also {#see-also}
 
 - [[place-hallowwood|Seirasto]] · [[place-vorgald|Vorgald]] · [[place-eilwith|Eilwìth]]
-- [[lore-khazarturn|The Fall of Khazartúrn]]
+- [[lore-fallkhazturn|The Fall of Khazartúrn]]

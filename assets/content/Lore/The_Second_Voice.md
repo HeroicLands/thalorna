@@ -129,5 +129,5 @@ Grukar were the Second Voice's first victims and chose none of it.
 
 ## See Also {#see-also}
 
-- [[lore-khazarturn|The Fall of Khazartúrn]] · [[lore-flkkhazar|Khazari]] · [[lore-flksenali|Senali]]
+- [[lore-khazarturn|The Valley of Seven Towers]] · [[lore-flkkhazar|Khazari]] · [[lore-flksenali|Senali]]
 - [[lore-grukarfolk|Grukar Folk]]

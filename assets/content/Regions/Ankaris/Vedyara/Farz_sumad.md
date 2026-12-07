@@ -50,7 +50,7 @@ The pilgrim's entry in the register of a glacier-spring temple of the Wall, whic
 :::
 
 :::secret {title="Why the ridge is shut"}
-Farz-sumád keeps the same reading as [[place-zghrgunav|Zaghar-gunáv]]: sealed with the city after [[lore-khazarturn|the Fall of Khazartúrn]] by the remnant, or sealed earlier when its count fell too low to keep it. The holds' records hold the year and the reason, and the GM chooses one reading for both ridge holds.
+Farz-sumád keeps the same reading as [[place-zghrgunav|Zaghar-gunáv]]: sealed with the city after [[lore-fallkhazturn|the Fall of Khazartúrn]] by the remnant, or sealed earlier when its count fell too low to keep it. The holds' records hold the year and the reason, and the GM chooses one reading for both ridge holds.
 :::
 
 :::secret {title="Handling a party that finds the ridge"}

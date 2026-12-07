@@ -36,7 +36,7 @@ data:
         - where the valley stands, which appears on no map the Khazari have let out of their hands
 ---
 
-The Raising of Khazartúrn made a city that was not a buried hold (see [[lore-khazarturn|the Fall of Khazartúrn]]). It was cut into the cliff face of a mountain
+The Raising of Khazartúrn made a city that was not a buried hold (see [[lore-khazarturn|the Valley of Seven Towers]]). It was cut into the cliff face of a mountain
 valley—a city in a wall of rock with the valley open in front of it, which is why its halls could
 take daylight at all and why anyone thought to try. Standing out from that cliff were seven great
 towers, because there were **seven clans**, and each tower was that clan's. They were spurs the cliff

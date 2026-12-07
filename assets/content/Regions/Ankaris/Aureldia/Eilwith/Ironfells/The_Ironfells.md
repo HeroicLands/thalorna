@@ -56,7 +56,7 @@ Somewhere in the eastern heights, where the range meets the sea cliffs, is
 [[place-vorgald|Vorgald]]—a hold of the [[lore-flkkhazar|Khazari]], the Deep Folk. That it exists
 is known. Very little else is.
 
-They came to this range **around 3100 BF**, before [[lore-khazarturn|the Fall of Khazartúrn]], when the city's
+They came to this range **around 3100 BF**, before [[lore-fallkhazturn|the Fall of Khazartúrn]], when the city's
 people were still carrying holds outward from it. Vorgald is the far western end of that reach: a hold
 on an island, across open water, at the edge of the country its founders knew. A hold cannot import
 what it eats, so making one here meant first making farmers beneath it, and [[lore-vardain|the Vardain]]

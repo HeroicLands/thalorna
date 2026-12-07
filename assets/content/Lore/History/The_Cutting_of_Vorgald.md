@@ -49,7 +49,7 @@ data:
 The Cutting of Vorgald made a hold somewhere in the eastern heights of [[place-ironfells|the Ironfells]], where the range meets the
 sea cliffs: [[place-vorgald|Vorgald]]. That it exists is known. Very little else is.
 
-The [[lore-flkkhazar|Khazár Folk]], the Deep Folk, came to this range about 3100 BF, while the city described in [[lore-khazarturn|the Fall of Khazartúrn]] still stood and its people were
+The [[lore-flkkhazar|Khazár Folk]], the Deep Folk, came to this range about 3100 BF, while the city described in [[lore-khazarturn|the Valley of Seven Towers]] still stood and its people were
 still carrying holds outward from it. Vorgald is the far western end of that reach: a hold on an
 island, across open water, at the edge of the country its founders knew. Because a hold cannot import
 what it eats, making one here meant farmers: the founders took people of the island's shore into the
@@ -68,5 +68,5 @@ world—except here, where they were already neighbors, and where instead they t
 [[lore-vardain|The Vardain]]
 : the farmers of the valleys below it
 
-[[lore-khazarturn|The Fall of Khazartúrn]]
+[[lore-khazarturn|The Valley of Seven Towers]]
 : the city whose people carried holds outward

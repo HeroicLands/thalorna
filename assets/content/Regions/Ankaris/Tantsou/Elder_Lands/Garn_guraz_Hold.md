@@ -97,7 +97,7 @@ The stronghold's own defense is the cliff, its watch and its refuge, and its war
 
 ## History {#history}
 
-The houses of the stronghold found its caves and count the hold's years from that finding. The Senali and the Khazari were among the first builders of [[place-tantsouwall|the Palewall]], before the empire's dated record opens. The account of [[lore-khazarturn|the Fall of Khazartúrn]] is kept in the stronghold's archive and read at intervals, as it is in every hold. The Earthshatter brought down holds near Garn-guráz and spared it.
+The houses of the stronghold found its caves and count the hold's years from that finding. The Senali and the Khazari were among the first builders of [[place-tantsouwall|the Palewall]], before the empire's dated record opens. The account of [[lore-khazarturn|the Valley of Seven Towers]] is kept in the stronghold's archive and read at intervals, as it is in every hold. The Earthshatter brought down holds near Garn-guráz and spared it.
 
 ## Relations {#relations}
 
