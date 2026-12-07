@@ -8,30 +8,30 @@ data: {kind: disorder, icon: battlegear, templatePriority: 0, packFolder: disord
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Perfectionist refers to an individual who strives for flawlessness and sets exceedingly high standards for themselves or their work. A perfectionist is often meticulous, detail-oriented, and highly critical of their own performance, seeking to avoid any mistakes or imperfections. While striving for excellence can lead to impressive achievements, perfectionism can become unhealthy when it leads to stress, anxiety, procrastination, or an inability to accept anything less than perfect, resulting in emotional and practical difficulties.
+A perfectionist strives to be flawless and sets very high standards for themselves or their work. They are exacting, careful of detail, and hard on their own efforts, trying to avoid every mistake or blemish. Reaching for excellence can bring fine achievements, but perfectionism turns unhealthy when it brings strain, anxiety and delay, or leaves a person unable to accept anything less than perfect, and trouble of heart and of daily life follows.
 
 ### Quirk
 
-The individual sets high standards for themselves and works diligently to meet them. They take pride in doing things well and are attentive to detail, but they are still able to accept minor imperfections when necessary and can complete tasks without overburdening themselves. Their work is good, and it costs them no great stress or delay. **Example:** Sir Cedric always sees that his armor and weapons are in top condition before every battle. He checks his equipment carefully, but he knows that a scratch on his shield will not decide a fight, and he is ready on time. His care earns him the respect of his fellow knights.
+The perfectionist sets high standards and works hard to meet them. They take pride in doing things well and mind the details, but they can still accept small flaws when they must and finish their work without overburdening themselves. Their work is good, and it costs them no great strain or delay. **Example:** Sir Vrithorv always sees that his armor and weapons are in the best order before every battle. He checks his gear carefully, but he knows that a scratch on his shield will not decide a fight, and he is ready on time. His care earns him the respect of his fellow knights.
 
 ### Impulse
 
-The individual becomes more focused on achieving perfection, spending excessive time on tasks until every detail is flawless. While their results are impressive, this heightened attention to perfection can lead to delays, stress, or frustration. They may find it difficult to delegate tasks or feel dissatisfied with their work, even when it is objectively excellent. **Example:** Sir Cedric now spends hours perfecting his equipment, refusing to leave for training until everything is perfectly polished and aligned. His fellow knights begin to notice that Cedric often shows up late because he’s obsessing over minor details, and while his work is always flawless, his drive for perfection is slowing him down.
+The perfectionist grows more set on perfection and spends too long on tasks until every detail is flawless. Their results are impressive, but this sharpened care brings delays, strain and frustration. They find it hard to hand work to others, or feel dissatisfied with their work even when it is plainly excellent. **Example:** Sir Vrithorv now spends hours perfecting his gear and will not leave for practice until everything is perfectly polished and set. His fellow knights begin to notice that he often comes late because he is fretting over small details, and though his gear is always flawless, his drive for perfection is slowing him down.
 
 ### Disorder
 
-As perfectionism intensifies, the individual becomes consumed by their need for everything to be flawless. They may struggle to complete tasks, constantly revising or reworking them in an effort to reach unattainable standards. This excessive focus on perfection can lead to procrastination, emotional distress, and a sense of failure, even when their work is objectively good. Relationships may suffer as they become critical of others or overly self-critical, and their mental and physical health may deteriorate due to stress.
+As perfectionism deepens, the need for everything to be flawless consumes the sufferer. They struggle to finish anything, revising and reworking it again and again to reach standards that cannot be reached. Their fixation on perfection brings delay, distress and a sense of failure, even when their work is plainly good. Their friendships suffer as they turn their criticism on others or on themselves, and their health of mind and body fails under the strain.
 
 ### Physical Symptoms
 
-The individual may experience stress, fatigue, or tension from overworking themselves in an attempt to meet impossible standards. They may suffer from headaches, insomnia, or other physical ailments due to the pressure they place on themselves.
+The sufferer is strained, weary or tense from overworking to meet impossible standards. The pressure they put on themselves brings headaches, sleepless nights or other ailments.
 
 ### Intrusive Thoughts
 
-Persistent thoughts about achieving absolute perfection, with a constant fear of failure or inadequacy. The individual may worry obsessively about small details, fearing that any mistake will lead to catastrophe, and may struggle to let go of tasks or accept good enough.
+Persistent thoughts of reaching absolute perfection, with a constant fear of failure or of falling short. The sufferer worries obsessively over small details, afraid that any mistake will lead to disaster, and struggles to let a task go or accept "good enough."
 
 ### Emotional Distress
 
-The individual may feel overwhelmed, anxious, or frustrated due to their inability to meet their own high standards. They may experience feelings of inadequacy or failure, even when they succeed, and become highly self-critical. Relationships may be strained as the individual becomes demanding or overly critical of others.
+The sufferer feels overwhelmed, anxious or frustrated at failing to meet their own high standards. They feel inadequate or a failure even when they succeed, and grow harshly self-critical. Their friendships strain as they grow demanding of others or too critical of them.
 
-**Example:** Sir Cedric’s perfectionism has become debilitating. He spends entire days polishing his armor and reworking battle plans, unable to accept anything less than perfection. He often misses important training sessions, and his fellow knights grow frustrated as Cedric constantly criticizes himself and others for not meeting his impossible standards. Cedric feels anxious and exhausted, but he cannot stop obsessing over every detail, convinced that even the smallest flaw could lead to disaster. His stress is taking a toll on his health, but he remains trapped in his pursuit of perfection.
+**Example:** Sir Vrithorv's perfectionism has crippled him. He spends whole days polishing his armor and reworking his plans of battle, unable to accept anything less than perfect. He often misses important practices, and his fellow knights grow frustrated as he constantly finds fault with himself and with them for falling short of his impossible standards. He is anxious and exhausted, but he cannot stop fretting over every detail, sure that the smallest flaw could bring disaster. The strain is taking a toll on his health, but he stays trapped in his chase after perfection.

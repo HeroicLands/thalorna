@@ -8,19 +8,19 @@ data: {kind: physcond, icon: battlegear, templatePriority: 0, packFolder: trauma
 sohl: {kbcat: physdisability, system: {category: impediment}}
 ---
 
-Impaired Hearing is a condition where one’s ability to hear sounds is diminished, making it difficult to perceive conversations and environmental noises. Without access to modern hearing aids or treatments, those afflicted must rely on alternative communication methods and heightened awareness to manage their condition.
+Impaired Hearing is a dulling of the ears that makes talk and the sounds of the world hard to follow. No healer can restore it, so the hard of hearing get by with other ways of talking and with a sharpened watchfulness.
 
 ### Impediment
 
-Difficulty hearing soft or distant sounds, leading to frequent misunderstandings and the need to ask others to repeat themselves. This can cause frustration and strain in communication. **Example:** Farmer Eadric often misses the sounds of approaching footsteps or distant calls while working in the fields. He frequently asks his family to speak louder, struggling to catch every word in conversation.
+Difficulty hearing soft or distant sounds, so the sufferer often mishears and must ask people to say things again. Talking with them becomes a strain on both sides. **Example:** The farmer Torvik often misses the sound of footsteps coming up behind him or a call from across the fields. He keeps asking his family to speak up, and still he cannot catch every word.
 
 ### Debility
 
-In addition to impulse intensity behaviors: Significant hearing loss that makes it challenging to engage in conversations, even in quiet settings. The individual may struggle to hear anything below a loud volume, leading to social isolation and difficulty performing daily tasks.
+In addition to impulse intensity behaviors: Much of the hearing is gone, and following a conversation is hard even in a quiet room. The sufferer hears little that is not loud, which cuts them off from company and makes everyday work difficult.
 
 ### Physical Symptoms
 
-Inability to hear normal conversations, difficulty distinguishing between sounds, and the need to rely on lip-reading or other visual cues to understand speech.
+Inability to hear ordinary speech, trouble telling sounds apart, and a need to read lips or other signs to follow what is said.
 
 ### Intrusive Thoughts
 
@@ -28,6 +28,6 @@ Constant anxiety about missing important information or failing to respond appro
 
 ### Emotional Distress
 
-Deep frustration, sadness, and a sense of isolation due to the inability to participate fully in social interactions. The individual may withdraw from social situations, feeling disconnected from others and fearful of becoming a burden.
+Deep frustration, sadness, and loneliness at being unable to take full part in company. The sufferer may withdraw, feeling cut off from others and afraid of becoming a burden.
 
-**Example:** Elderly Seraphina can no longer hear the chatter of her grandchildren or the sounds of daily life in the village. She feels increasingly isolated, unable to join in conversations without misunderstanding or missing key points. The silence around her deepens her sense of loneliness and fear of being cut off from the world she once enjoyed.
+**Example:** Old Yarana can no longer hear her grandchildren's chatter or the everyday sounds of the village. She feels ever more alone, unable to join a conversation without mishearing or missing what matters. The silence around her deepens her loneliness and her fear of being cut off from a world she once enjoyed.

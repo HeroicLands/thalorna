@@ -8,30 +8,30 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Vanity refers to an excessive pride in one’s appearance, achievements, or qualities, often coupled with a preoccupation with how others perceive them. A vain individual tends to focus on superficial attributes and may seek constant validation or praise. While self-confidence and self-care are healthy traits, vanity can lead to shallow behavior, a lack of empathy, and strained relationships due to an overemphasis on external appearance and approval.
+Vanity is too great a pride in one's looks, achievements or qualities, usually with a preoccupation with how others see one. The vain person dwells on surface things and seeks constant approval or praise. Self-confidence and care for oneself are healthy, but vanity leads to shallowness, a want of feeling for others, and strained friendships, from setting too much store by looks and approval.
 
 ### Quirk
 
-The individual takes pride in their appearance and accomplishments, enjoying the positive attention they receive. They care about how they present themselves and put effort into maintaining a good image, but they still engage in meaningful relationships and are capable of empathy. Their self-esteem is boosted by their appearance, but it does not dominate their life. **Example:** Lady Marissa enjoys dressing in the finest clothes and takes pride in her beauty. She enjoys compliments and social recognition but remains kind and considerate to others. Her vanity is seen as confidence, and it enhances her social life without overshadowing her other qualities.
+The vain person takes pride in their looks and achievements and enjoys the admiration they win. They care how they present themselves and take pains to keep a good appearance, but they still keep true friendships and feel for others. Their looks lift their spirits, but they do not rule their life. **Example:** Lady Solkime loves to dress in the finest clothes and takes pride in her beauty. She enjoys compliments and the notice of society but stays kind and considerate toward others. Others see her vanity as confidence, and it brightens her life among people without overshadowing her other qualities.
 
 ### Impulse
 
-The individual becomes more focused on their appearance or external validation, spending an increasing amount of time and energy maintaining or improving their image. They may begin to neglect other aspects of their life, such as personal relationships or responsibilities, in favor of keeping up their looks or reputation. Although still functioning in daily life, their preoccupation with vanity starts to cause friction with those around them. **Example:** Lady Marissa starts to spend excessive time in front of the mirror, constantly seeking out new clothes and beauty treatments. She avoids social gatherings unless she feels she looks perfect and becomes irritated when others do not acknowledge her appearance. Her friends begin to notice that her conversations revolve mostly around her looks, causing some tension.
+The vain person grows more fixed on their looks or on others' approval and spends more and more time and effort keeping up or improving their image. They begin to neglect other parts of their life, such as their friendships or their duties, to keep up their looks or their name. They still manage their daily life, but their vanity begins to cause friction with those around them. **Example:** Lady Solkime begins to spend too long before the mirror, always seeking new clothes and new beautifying remedies. She avoids gatherings unless she feels she looks perfect and grows irritated when others fail to notice her looks. Her friends begin to notice that her talk turns mostly on her own appearance, and tension follows.
 
 ### Disorder
 
-As vanity intensifies, the individual becomes excessively preoccupied with their appearance, status, or achievements, to the point where it consumes their life. They may obsess over their image, constantly seeking praise or attention, while neglecting relationships, responsibilities, or deeper aspects of their personality. This extreme focus on external validation can lead to superficial relationships, emotional distress, and insecurity when their vanity is not satisfied.
+As vanity deepens, the sufferer becomes so taken up with their looks, standing or achievements that it consumes their life. They are obsessed with their image and always seek praise or notice, neglecting their friendships, their duties and every deeper part of themselves. Their hunger for others' approval leaves them with shallow friendships, distress, and a gnawing unease whenever their vanity goes unfed.
 
 ### Physical Symptoms
 
-The individual may experience anxiety or distress when their appearance is not up to their own high standards. They may spend excessive time and money on beauty treatments, clothing, or fitness routines, often neglecting other needs. Their sense of self-worth may fluctuate based on external validation.
+The sufferer grows anxious or distressed when their looks fall short of their own high standards. They spend too much time and money on beautifying remedies, clothes or exercises, often neglecting other needs. Their sense of their own worth rises and falls with others' approval.
 
 ### Intrusive Thoughts
 
-Persistent thoughts about their appearance or how they are perceived by others. They may constantly compare themselves to others, feel dissatisfied with their looks or achievements, and worry excessively about maintaining their image.
+Persistent thoughts about their looks or how others see them. They constantly compare themselves to others, feel dissatisfied with their looks or achievements, and worry endlessly about keeping up their image.
 
 ### Emotional Distress
 
-The individual may feel deep frustration, insecurity, or sadness when they believe they do not look their best or when others do not praise them. Their self-esteem becomes tied to external validation, leading to emotional volatility, shallow relationships, and a sense of emptiness.
+The sufferer feels deep frustration, unease or sadness when they believe they do not look their best or when others fail to praise them. Their pride in themselves comes to rest on others' approval, and wild moods, shallow friendships and a sense of emptiness follow.
 
-**Example:** Lady Marissa becomes completely consumed by her vanity, spending hours each day perfecting her appearance. She avoids social situations where she fears she won’t receive enough attention and becomes angry or despondent when others fail to compliment her. Her obsession with beauty drives her to neglect her duties, family, and friends, leaving her isolated and constantly anxious about her looks. Marissa’s once-glowing self-confidence turns into an unhealthy fixation, and she finds herself deeply unhappy despite her outward appearance.
+**Example:** Vanity consumes Lady Solkime completely; she spends hours each day perfecting her appearance. She avoids gatherings where she fears she will not be noticed enough and grows angry or despondent when others fail to compliment her. Her obsession with beauty leads her to neglect her duties, her family and her friends, leaving her alone and always anxious about her looks. Her once-glowing self-confidence turns into an unhealthy fixation, and she finds herself deeply unhappy for all her outward beauty.

@@ -8,26 +8,26 @@ data: {kind: physcond, icon: battlegear, templatePriority: 0, packFolder: trauma
 sohl: {kbcat: physfeature, system: {category: impediment}}
 ---
 
-Hyperacusis is a condition characterized by an increased sensitivity to normal environmental sounds, where everyday noises become unbearably loud or painful. Those afflicted with hyperacusis must seek quiet environments and avoid noisy situations to manage their symptoms.
+Hyperacusis is a sharpened hearing that turns everyday sounds unbearably loud or painful. A person with it seeks out quiet places and keeps away from noise to ease their suffering.
 
 ### Impediment
 
-Discomfort or irritation from sounds that others find normal or mild, such as clinking dishes, rustling leaves, or casual conversation. The individual may need to cover their ears or distance themselves from the source of the noise to find relief. **Example:** Scholar Aldwyn finds the clatter of quills on parchment and the murmur of voices in the scriptorium unbearably loud. He frequently steps outside to escape the overwhelming noise, needing silence to maintain his focus.
+Sounds others find ordinary or soft, such as clinking dishes, rustling leaves or easy talk, grate on the sufferer or hurt them. They cover their ears or move away from the noise to find relief. **Example:** The scholar Halmesar finds the scratch of pens on parchment and the murmur of voices in the copying room unbearably loud. He often steps outside to escape the din, needing silence to keep his mind on his work.
 
 ### Debility
 
-In addition to impulse intensity behaviors: Severe and persistent discomfort or pain in response to everyday sounds, which can lead to significant distress and an inability to tolerate normal environments. The individual may become increasingly isolated as they avoid situations where sound is unavoidable.
+In addition to impulse intensity behaviors: Everyday sounds now bring constant, severe discomfort or pain, and the sufferer can no longer bear ordinary surroundings. They grow ever more cut off from others as they shun every place where sound cannot be escaped.
 
 ### Physical Symptoms
 
-Sharp pain, discomfort, or a sense of pressure in the ears when exposed to sounds, even those at low volumes. This may be accompanied by headaches, ear pain, or a ringing sensation in the ears (tinnitus).
+Sharp pain, discomfort, or pressure in the ears at any sound, even a quiet one. Headaches, earache or a ringing in the ears (tinnitus) may come with it.
 
 ### Intrusive Thoughts
 
-Constant anxiety about encountering loud noises, fear of sudden sounds causing pain, and a preoccupation with finding and maintaining quiet spaces. The individual may become hyper-aware of potential noise sources and feel trapped in a world that is overwhelmingly loud.
+Constant anxiety about encountering loud noises, fear of sudden sounds causing pain, and a preoccupation with finding and keeping quiet places. The sufferer is always listening for the next noise and feels trapped in a world that is far too loud.
 
 ### Emotional Distress
 
-Intense frustration, helplessness, and fear of social situations due to the inability to tolerate normal sounds. The individual may withdraw from social interactions, work, or public spaces, leading to feelings of isolation, loneliness, and despair.
+Being unable to bear ordinary sounds brings fierce frustration, helplessness and a fear of company. The sufferer withdraws from company, work and public places, and grows lonely and full of despair.
 
-**Example:** Lady Cecily finds that even the cheerful chatter of her household staff and the creaking of wooden floors cause her ears to throb with pain. She retreats to her chambers, shuttering the windows and stuffing fabric under the door to block out any sound. The once vibrant home now feels like a prison, and Lady Cecily's fear of noise leaves her isolated and despondent, dreading the everyday sounds that others take for granted.
+**Example:** Lady Velire finds that even the cheerful chatter of her servants and the creak of the wooden floors set her ears throbbing with pain. She shuts herself in her chambers, closes the shutters and stuffs cloth under the door against every sound. The home that was once so lively now feels like a prison, and her fear of noise leaves her alone and despondent, dreading the everyday sounds others never notice.

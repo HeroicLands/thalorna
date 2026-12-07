@@ -8,30 +8,30 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Cunning refers to an individual's ability to achieve their goals through cleverness, strategy, and subtle manipulation. A cunning person is skilled at outmaneuvering others, often using intelligence, charm, or deceit to their advantage. While cunning can be a valuable trait in negotiation, diplomacy, or survival, it can also be seen as deceitful or untrustworthy when used excessively or without regard for ethics.
+A cunning person gets what they want through cleverness, scheming and quiet manipulation. They are skilled at outmaneuvering others, using wit, charm or deceit to their advantage. Cunning serves well in bargaining, statecraft or simply staying alive, but used too freely or without scruple it marks a person as deceitful and not to be trusted.
 
 ### Quirk
 
-The individual is shrewd and intelligent, and uses a sharp mind to find a way through tangled situations. They are resourceful, able to find solutions that others may overlook. While their actions may involve subtle manipulation, they typically work toward beneficial outcomes without harming others. **Example:** Alistair, a trusted court advisor, is known for his clever diplomacy. When tensions rise between the king and a rival lord, Alistair carefully crafts a plan to resolve the conflict through negotiation. He subtly influences both parties until each believes the compromise serves him best. Alistair’s cunning keeps the peace in the kingdom without giving offense or telling lies, and the king values him for it.
+The cunning person is shrewd and clever, and uses a sharp mind to find a way through tangled situations. They are resourceful and find answers that others miss. Their methods may involve quiet manipulation, but they usually work toward good ends without harming anyone. **Example:** Maravion, a trusted counselor at court, is known for his clever diplomacy. When tension rises between the king and a rival lord, he carefully lays a plan to settle the quarrel by negotiation. He quietly steers both sides until each believes the compromise serves him best. His cunning keeps the peace of the kingdom without giving offense or telling lies, and the king values him for it.
 
 ### Impulse
 
-The individual begins to rely more heavily on manipulation and clever tactics, seeing situations as opportunities to outwit others. They may start using their cunning to serve personal interests, sometimes at the expense of others. While their actions remain mostly effective, they can lead to growing suspicion among peers, as their strategies may seem self-serving or overly calculated. **Example:** Alistair, noticing a chance to advance his own influence, begins to manipulate court politics more actively. He orchestrates events that subtly discredit rivals, and so gains favor with the king. Though his plans succeed, some nobles start to grow wary of Alistair, sensing that his advice is not entirely selfless. His cunning, once purely beneficial to the kingdom, is now tinged with personal ambition.
+The cunning person leans more and more on manipulation and clever tricks, and sees every situation as a chance to outwit someone. They begin to use their cunning for their own ends, sometimes at others' expense. Their schemes still mostly work, but their fellows grow suspicious, since the schemes look self-serving or too calculated. **Example:** Seeing a chance to raise his own standing, Maravion begins to work the intrigues of the court more boldly. He arranges events that quietly discredit his rivals and so wins the king's favor. His plans succeed, but some nobles begin to grow wary of him, sensing that his advice is not wholly selfless. His cunning, once wholly in the kingdom's service, is now tinged with his own ambition.
 
 ### Disorder
 
-As cunning intensifies, the individual becomes increasingly manipulative, using deceit and trickery to achieve their goals without regard for the harm it may cause others. They may engage in complex schemes, hiding their true intentions behind layers of manipulation. This excessive cunning often results in broken trust, as those around them realize they have been used as pawns in the individual’s game. Their reputation becomes tarnished, and relationships deteriorate due to the underhanded nature of their actions.
+As cunning deepens, the sufferer grows ever more manipulative and uses deceit and trickery to reach their ends with no thought for the harm they do. They spin elaborate schemes and hide their true aims behind layer on layer of manipulation. Trust breaks down as those around them realize they have been pawns in the sufferer's game. Their good name is spoiled, and their friendships fail under the weight of their underhanded dealings.
 
 ### Physical Symptoms
 
-The stress of constantly managing complex schemes and keeping them hidden may lead to paranoia, anxiety, or restlessness. The individual may always be on edge, fearing exposure.
+The strain of always managing elaborate schemes and keeping them hidden brings suspicion, anxiety or restlessness. The sufferer is always on edge, afraid of being found out.
 
 ### Intrusive Thoughts
 
-Persistent thoughts of control, manipulation, and outmaneuvering others. The individual constantly strategizes, looking for ways to gain the upper hand, often viewing others as tools rather than allies.
+Persistent thoughts of control, manipulation, and outmaneuvering others. The sufferer is always scheming for the upper hand and sees others as tools rather than allies.
 
 ### Emotional Distress
 
-The individual may feel isolated, as their manipulative tactics create distance between themselves and those who no longer trust them. They may take pride in their schemes, but with no one close to them they come to feel empty or frustrated.
+The sufferer grows lonely, since their manipulation sets a distance between them and those who no longer trust them. They may take pride in their schemes, but with no one close to them they come to feel empty or frustrated.
 
-**Example:** Alistair’s cunning has turned to deceit. In his pursuit of power, he begins spreading false rumors and manipulating alliances within the court. He plays nobles against each other, using half-truths and hidden motives to consolidate his influence. Though Alistair’s schemes initially bring him success, his deceptions are eventually uncovered. The king and the court lose trust in him, and he finds himself increasingly isolated. While he still believes in his own cleverness, his manipulations have left a trail of damaged relationships and eroded his reputation as a trusted advisor.
+**Example:** Maravion's cunning has turned to deceit. Hungry for power, he begins spreading false rumors and twisting the alliances of the court. He sets nobles against one another with half-truths and hidden motives to strengthen his own hold. His schemes bring him success at first, but in the end his deceptions come to light. The king and the court lose all trust in him, and he finds himself more and more alone. He still believes in his own cleverness, but his manipulations have left a trail of broken friendships and worn away his name as a trusted counselor.

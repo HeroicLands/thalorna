@@ -8,30 +8,30 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Introverted refers to an individual's tendency to focus inward and find comfort in solitude or small, intimate social settings. Introverted people draw more energy from quiet reflection or the company of a few close friends than from large social gatherings. Introversion is no fault in itself, and it gives time for thought and rest, but excessive introversion can sometimes lead to social withdrawal, isolation, or difficulty forming relationships.
+An introverted person turns inward and finds comfort in solitude or in small, close company. Quiet thought or a few close friends restore them more than any large gathering. Introversion is no fault in itself, and it gives time for thought and rest, but too much of it leads a person to withdraw from company, live alone, and struggle to make friends.
 
 ### Quirk
 
-The individual enjoys spending time alone or in small groups, using this time for reflection, creativity, or relaxation. They may not seek out large social events, but they keep their friendships and take their part in company. Solitude gives them time to think without cutting them off from the world. **Example:** Lady Eleanor prefers quiet afternoons in her garden, where she can read and reflect in peace. She attends social events sparingly, choosing intimate gatherings over grand parties. Her friends appreciate her thoughtful nature and enjoy her company in smaller, more personal settings.
+The introverted person enjoys time alone or in small groups and uses it for thought, invention or rest. They do not seek out large gatherings, but they keep their friendships and take their part in company. Solitude gives them time to think without cutting them off from the world. **Example:** Lady Sharanaz prefers quiet afternoons in her garden, where she can read and think in peace. She goes to gatherings sparingly, choosing small, close company over grand parties. Her friends value her thoughtful nature and enjoy her company in smaller, more personal settings.
 
 ### Impulse
 
-The individual increasingly withdraws from social settings, preferring solitude more often than before. They may decline invitations to social events or avoid long hours in large company. Although they still maintain relationships, their growing desire for alone time can sometimes cause frustration for those who wish to spend more time with them. **Example:** Lady Eleanor starts turning down invitations to even smaller gatherings, preferring to stay in her chambers with her books. Though she still meets with a few close friends, she increasingly avoids social events, leaving some of her acquaintances feeling neglected or concerned about her growing distance.
+The introverted person withdraws from company more and more and seeks solitude more often than before. They turn down invitations to gatherings or avoid long hours in large company. They still keep their friendships, but their growing wish to be alone sometimes frustrates those who want more of their time. **Example:** Lady Sharanaz begins to turn down even small gatherings, preferring to stay in her chambers with her books. She still meets a few close friends, but she avoids company more and more, and some of her acquaintances feel neglected or worry at how distant she has grown.
 
 ### Disorder
 
-As introversion intensifies, the individual may become excessively withdrawn, avoiding most company and isolating themselves from others. They may find it difficult to engage in conversations or feel overwhelmed by even small social gatherings. This extreme introversion can lead to loneliness, social anxiety, or emotional distress, as they struggle to maintain relationships or participate in everyday social activities.
+As introversion deepens, the sufferer grows far too withdrawn, avoiding most company and cutting themselves off from others. They find conversation hard and are overwhelmed by even small gatherings. At this extreme they grow lonely, afraid of company, or distressed as they struggle to keep their friendships or take part in everyday life among others.
 
 ### Physical Symptoms
 
-The individual may feel drained or fatigued after time in company, even in small groups, and may experience physical discomfort, such as tension or restlessness, when forced into social situations. They may prefer to remain in quiet, solitary environments for extended periods.
+The sufferer feels drained or weary after time in company, even in small groups, and grows tense or restless when forced into it. They prefer to stay in quiet, solitary places for long stretches.
 
 ### Intrusive Thoughts
 
-Persistent thoughts about avoiding company, or fear of it. The individual may worry about being overwhelmed or judged in social settings, leading to further withdrawal from social life.
+Persistent thoughts about avoiding company, or fear of it. The sufferer worries about being overwhelmed or judged among others, and withdraws further from company.
 
 ### Emotional Distress
 
-The individual may feel anxious, uncomfortable, or distressed in social situations, even among close friends or family. They may experience loneliness or frustration from their inability to connect with others, but their extreme introversion prevents them from reaching out.
+The sufferer feels anxious, uneasy or distressed in company, even among close friends or family. They feel lonely or frustrated at being unable to reach others, but their introversion keeps them from reaching out.
 
-**Example:** Lady Eleanor’s introversion becomes extreme, leading her to avoid nearly all social contact. She rarely leaves her quarters, refusing to attend even the smallest family gatherings. Her friends and family express concern, but Eleanor feels overwhelmed at the thought of interacting with others and chooses to retreat further into isolation. Though she values her peace and quiet, her increasing withdrawal leaves her feeling lonely and disconnected from the world around her.
+**Example:** Lady Sharanaz's introversion becomes extreme, and she avoids nearly all company. She rarely leaves her rooms and will not come even to the smallest family gathering. Her friends and family voice their worry, but the thought of dealing with others overwhelms her, and she withdraws further. She values her peace and quiet, but her growing withdrawal leaves her lonely and cut off from the world around her.

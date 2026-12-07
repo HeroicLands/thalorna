@@ -8,26 +8,26 @@ data: {kind: physcond, icon: battlegear, templatePriority: 0, packFolder: trauma
 sohl: {kbcat: physdisability, system: {category: impediment}}
 ---
 
-Tremors are involuntary, rhythmic shaking movements of the limbs or extremities, often occurring without the person's control. These tremors can make it difficult to perform tasks requiring steady hands or precise movements. Those suffering from tremors must adapt to their condition through alternative strategies and rely on others for support.
+Tremors are a rhythmic shaking of the hands, arms or legs that the person cannot stop. They make any task that needs a steady hand or a precise movement hard. A person with tremors finds other ways to do their work and leans on others for help.
 
 ### Impediment
 
-Mild, occasional shaking of the hands, arms, or other extremities, particularly during times of stress or fatigue. The tremors may be noticeable but do not significantly interfere with daily tasks. **Example:** Apothecary Roland notices his hands shaking slightly when he is tired or anxious, making it difficult to measure out precise doses of herbs. Though he can still perform his work, he must take extra care to steady his hands.
+Mild, occasional shaking of the hands, arms, or legs, mostly in times of worry or weariness. Others may notice the shaking, but it does little to hinder daily work. **Example:** The apothecary Nethoren finds his hands shaking slightly when he is tired or anxious, which makes it hard to measure out exact doses of herbs. He can still do his work, but he has to take care to steady his hands.
 
 ### Debility
 
-In addition to impulse intensity behaviors: Persistent and more pronounced shaking that significantly interferes with daily activities. The individual may struggle with basic tasks such as eating, writing, or holding objects, leading to frustration and a reliance on others for assistance.
+In addition to impulse intensity behaviors: The shaking is now constant and stronger and gets in the way of daily life. Eating, writing or holding things becomes a struggle, and the sufferer grows frustrated and reliant on others for help.
 
 ### Physical Symptoms
 
-Continuous or frequent rhythmic shaking of the limbs, particularly the hands, arms, or legs. The tremors may worsen with stress, fatigue, or intentional movement, making it difficult to perform precise tasks.
+Continuous or frequent rhythmic shaking of the limbs, especially the hands, arms, or legs. Worry, weariness or a deliberate movement make it worse, and precise work becomes hard.
 
 ### Intrusive Thoughts
 
-Fear of losing the ability to control the tremors, anxiety about performing tasks in public, and concerns about being perceived as weak or incapable. The individual may constantly worry about their condition worsening and the impact it will have on their independence.
+Fear of losing the ability to control the tremors, anxiety about performing tasks in public, and concerns about being perceived as weak or incapable. The sufferer worries constantly that the shaking will worsen and cost them their independence.
 
 ### Emotional Distress
 
-Deep frustration, embarrassment, and sadness due to the inability to control the shaking. The individual may avoid social situations or activities that highlight their tremors, leading to feelings of isolation and helplessness.
+Deep frustration, embarrassment, and sadness at being unable to stop the shaking. The sufferer avoids company and work that show up the tremors, and grows lonely and helpless.
 
-**Example:** Scholar Beatrice’s hands tremble uncontrollably, making it nearly impossible for her to write or handle delicate objects. The constant shaking fills her with despair, as she struggles to maintain the precision required for her work. The fear of dropping something valuable or being unable to perform her duties weighs heavily on her mind, causing her to withdraw from her studies and seek solace in solitude.
+**Example:** The scholar Lofiria's hands shake so badly that she can hardly write or handle anything delicate. The constant shaking fills her with despair as she struggles to keep the precision her work demands. The fear of dropping something precious, or of failing in her duties, weighs on her, and she gives up her studies and keeps to herself.

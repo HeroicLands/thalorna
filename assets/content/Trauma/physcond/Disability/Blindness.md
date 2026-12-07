@@ -8,15 +8,15 @@ data: {kind: physcond, icon: battlegear, templatePriority: 0, packFolder: trauma
 sohl: {kbcat: physdisability, system: {category: debility}}
 ---
 
-Total Blindness is the complete loss of sight, leaving an individual unable to perceive light, shapes, or any visual stimuli. Without vision, those afflicted must rely entirely on their other senses and the assistance of others to find their way and perform daily tasks.
+Total Blindness is the complete loss of sight: the blind person cannot see light, shapes or anything else. They depend wholly on their other senses, and on the help of others, to find their way and do their daily work.
 
 ### Debility
 
-The absence of sight, making independent movement and task completion nearly impossible without assistance. The individual must adapt to a life without visual cues, relying on touch, hearing, and smell to interact with their environment.
+Without sight, the sufferer can hardly move about or finish a task without help. They must learn to live without seeing, working through touch, hearing and smell.
 
 ### Physical Symptoms
 
-Inability to see, leading to complete reliance on other senses. Increased risk of injury due to the inability to detect obstacles, hazards, or changes in the environment.
+Inability to see, leading to complete reliance on other senses. The blind person is easily hurt, unable to see obstacles, dangers or changes around them.
 
 ### Intrusive Thoughts
 
@@ -24,4 +24,4 @@ Persistent fears of vulnerability, anxiety about finding their way without sight
 
 ### Emotional Distress
 
-Profound feelings of isolation, helplessness, and frustration due to the loss of independence. The individual may experience deep sadness or depression as they mourn the loss of their sight and the life they once knew, often withdrawing from company and becoming reliant on close companions for support and guidance.
+The loss of independence brings loneliness, helplessness and frustration. The blind person may fall into deep sadness as they mourn their sight and the life they knew, keeping away from company and leaning on a few close companions for support and guidance.

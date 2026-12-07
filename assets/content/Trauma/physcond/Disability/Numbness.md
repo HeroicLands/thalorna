@@ -8,19 +8,19 @@ data: {kind: physcond, icon: battlegear, templatePriority: 0, packFolder: trauma
 sohl: {kbcat: physdisability, system: {category: impediment}}
 ---
 
-Numbness is a condition where the sense of touch is partially or completely diminished. It can range from reduced sensitivity to a total loss of tactile sensation. As numbness progresses, it can interfere with daily activities, lead to injury due to the lack of sensory feedback, and cause significant emotional and physical distress.
+Numbness is the dulling or loss of the sense of touch, from a faint deadening to no feeling at all. As it spreads, it gets in the way of daily work, leaves the person open to injuries they do not feel, and wears on body and mind alike.
 
 ### Impediment
 
-Noticeable reduction in the ability to feel pressure, temperature, or texture, with increased difficulty performing tasks that require fine motor skills. The individual may misjudge the force or sensitivity needed to handle objects, leading to occasional accidents or clumsiness. Though touch is not fully lost, the impairment is significant and begins to interfere with daily life. **Example:** Farmer Lydia struggles to feel the tools in her hands as she works, often misjudging her grip or applying too much pressure. Her hands feel distant and dull, and she has accidentally dropped her tools multiple times. Though she can still feel large objects, the fine sensation she once relied on is almost gone.
+The sufferer feels pressure, heat and texture far less than they should, and fine work grows harder. They misjudge how hard to grip or how gently to handle things, and now and then they drop or break something. Touch is not wholly gone, but the loss is real and starts to get in the way of daily life. **Example:** The farmer Zetima can barely feel the tools in her hands; she misjudges her grip or bears down too hard. Her hands feel far away and dull, and she has dropped her tools again and again. She can still feel something large, but the fine feeling she once relied on is almost gone.
 
 ### Debility
 
-The complete loss of the sense of touch, where the individual can no longer feel pressure, temperature, or texture in the affected areas. This condition makes even the simplest tasks nearly impossible, as the individual cannot detect tactile feedback and is at high risk of injury.
+Touch is lost entirely: the sufferer feels no pressure, heat or texture in the numb parts. The simplest task becomes nearly impossible, since nothing tells them what their hands are doing, and they are always at risk of hurting themselves.
 
 ### Physical Symptoms
 
-Total loss of tactile sensation in the affected areas, making it impossible to feel any form of touch, including pain, heat, or cold. This can lead to accidental injuries like burns or cuts, as the individual is unable to detect harmful stimuli.
+Total loss of touch in the numb parts, so the sufferer feels nothing at all, pain, heat and cold included. Burns and cuts go unnoticed, since nothing warns them of harm.
 
 ### Intrusive Thoughts
 
@@ -28,6 +28,6 @@ Fear of the inability to sense danger or react to physical threats, anxiety over
 
 ### Emotional Distress
 
-Intense feelings of helplessness, frustration, and isolation due to the inability to perform even the most basic tasks without assistance. The individual may withdraw from social activities, fearing accidents or appearing incapable.
+Helplessness, frustration and loneliness at being unable to manage the plainest tasks without help. The sufferer keeps away from company, afraid of accidents or of looking useless.
 
-**Example:** Blacksmith Willem can no longer feel the heat of the forge or the tools in his hands. His complete loss of touch makes his work impossible, as he is unable to judge the pressure needed to shape metal or detect if something is too hot to handle. The constant risk of injury leaves him anxious, and he relies heavily on others for assistance, feeling frustrated and isolated.
+**Example:** The blacksmith Vendrik can no longer feel the heat of the forge or the tools in his hands. With touch gone he cannot work: he cannot judge how hard to strike the metal or tell when something is too hot to hold. The constant danger of injury keeps him anxious, and he leans heavily on others for help, frustrated and alone.

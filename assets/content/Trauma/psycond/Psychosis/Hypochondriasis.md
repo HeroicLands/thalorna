@@ -8,26 +8,26 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psypsychosis, system: {category: impulse}}
 ---
 
-Hypochondriasis, also known as health anxiety or illness anxiety disorder, is a condition characterized by an excessive preoccupation with the belief that one is seriously ill, despite having little or no medical evidence to support this belief. Individuals with hypochondriasis often misinterpret normal bodily sensations as symptoms of a severe illness. This constant worry can interfere with daily life, relationships, and overall well-being, as the individual becomes consumed with fear of illness.
+Hypochondriasis, also called health anxiety, is a fixed belief that one is gravely ill when a healer finds little or nothing wrong. A person with it takes the ordinary feelings of the body for signs of a terrible sickness. The constant worry eats into their daily life, their friendships and their peace of mind, until fear of illness consumes them.
 
 ### Impulse
 
-The individual frequently worries about their health, often interpreting mild or common physical sensations (such as headaches, muscle twitches, or stomach aches) as signs of a serious condition. They may seek reassurance from doctors or loved ones but still experience persistent doubt about their health, though their anxiety remains manageable and they can continue functioning in daily life. **Example:** Sir Edmund has begun to worry about every ache and pain, convinced that each one signals the onset of a serious illness. He visits his physician frequently for reassurance, but even after receiving a clean bill of health, he continues to fixate on the possibility that something might be wrong. Despite his concerns, he continues his duties as lord of his estate, though with lingering anxiety.
+The sufferer worries often about their health and takes mild, common aches (a headache, a twitching muscle, a sore stomach) for signs of something serious. They go to healers or to those close to them for reassurance, yet the doubt never leaves them, though the worry stays manageable and they go about their life. **Example:** Sir Winiwald has begun to worry about every ache and pain, sure that each is the start of a grave sickness. He calls on his physician often for reassurance, and even when told he is in good health, he keeps fretting that something may be wrong. He still carries out his duties as lord of his estate, though the worry never quite leaves him.
 
 ### Disorder
 
-As hypochondriasis worsens, the individual becomes obsessed with the idea that they are seriously ill. They may repeatedly seek medical opinions, undergo unnecessary tests, or avoid activities out of fear that they will exacerbate their supposed illness. Their constant focus on their health can cause significant disruptions to their personal and professional life, leading to social isolation, emotional distress, and strained relationships.
+As hypochondriasis worsens, the sufferer becomes fixed on the idea that they are gravely ill. They seek out healer after healer, take remedies they do not need, or give up whatever they fear will worsen their supposed sickness. Their constant fixation on their health upsets their household and their work, and leaves them lonely, distressed and at odds with those close to them.
 
 ### Physical Symptoms
 
-The individual may experience real physical symptoms such as tension headaches, stomach discomfort, or fatigue, often as a result of the stress and anxiety they feel. These symptoms, in turn, reinforce their belief that they are ill.
+The worry and strain bring real symptoms, such as tension headaches, an uneasy stomach or weariness. These in turn convince the sufferer that they are ill.
 
 ### Intrusive Thoughts
 
-Persistent, irrational fears of having or developing a serious illness. The individual may fixate on specific symptoms or diseases, despite medical evidence to the contrary. They constantly worry about their health and may believe that doctors are missing a serious diagnosis.
+Persistent, unreasoning fears of having or catching a grave sickness. The sufferer fixes on particular symptoms or illnesses whatever the healers find. They worry about their health without end and believe the healers have missed something serious.
 
 ### Emotional Distress
 
-The individual may experience deep anxiety, frustration, and sadness due to their overwhelming fear of illness. Their constant worry can cause emotional strain, as they struggle to trust medical professionals or the reassurance of loved ones. This often leads to feelings of helplessness or despair.
+The overwhelming fear of illness brings deep anxiety, frustration and sadness. The constant worry wears on the sufferer, who cannot bring themselves to trust healers or the comfort of those close to them. Helplessness or despair often follows.
 
-**Example:** Sir Edmund’s hypochondriasis has become so severe that he refuses to leave his manor, fearing that exposure to the outside world will worsen his imagined condition. He spends hours researching diseases and symptoms, convinced that his physicians have missed something. His family grows frustrated with his refusal to believe he is healthy, and his constant need for reassurance strains his relationships. Despite undergoing numerous tests and treatments, Edmund remains convinced that he is gravely ill, his life consumed by fear and anxiety.
+**Example:** Sir Winiwald's hypochondriasis has grown so severe that he will not leave his manor, afraid the world outside will worsen his imagined sickness. He spends hours poring over herbals and physicians' books, sure that his physicians have missed something. His family grows weary of his refusal to believe he is well, and his constant need for reassurance strains every tie he has. Though he has tried remedy after remedy and been examined again and again, he remains sure he is gravely ill, and fear and worry fill his life.

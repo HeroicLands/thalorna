@@ -8,26 +8,26 @@ data: {kind: disorder, icon: battlegear, templatePriority: 0, packFolder: disord
 sohl: {kbcat: psybehavior, system: {category: impulse}}
 ---
 
-Machiavellian refers to an individual’s tendency to manipulate, deceive, or exploit others for personal gain, often disregarding morality or ethics. Machiavellian individuals are strategic and cunning, using others as tools to achieve their goals. This behavior becomes more harmful as it intensifies, leading to broken relationships, mistrust, and isolation.
+A Machiavellian person manipulates, deceives and uses others for their own gain, with little regard for right and wrong. They are calculating and cunning, and treat others as tools for reaching their ends. The deeper the trait runs, the more harm it does, and broken friendships, distrust and loneliness follow.
 
 ### Impulse
 
-The individual begins to increasingly manipulate situations or people to gain an advantage. They may use subtle deception, half-truths, or exploit others' weaknesses to achieve their objectives. While still maintaining a semblance of fairness or ethical boundaries, they put self-interest before honesty, resulting in strained relationships as those around them begin to sense their manipulative behavior. **Example:** Lord Marcus starts to use covert manipulation to keep his rivals in check. He subtly undermines them by withholding information or spreading rumors, carefully maintaining plausible deniability. While his tactics give him an edge in politics, his allies begin to distrust him, sensing that his loyalty is conditional and his methods are underhanded.
+The Machiavellian person begins to steer situations and people more and more to their own advantage. They use quiet deceit and half-truths, or play on others' weaknesses, to get what they want. They keep up a show of fairness and some scruples, but they put their own interest before honesty, and their friendships strain as those around them begin to sense the manipulation. **Example:** Lord Kalmethar begins to work in secret to keep his rivals in check. He quietly undermines them by holding back news or spreading rumors, always careful that nothing can be traced to him. His methods give him an edge at court, but his allies begin to distrust him, sensing that his loyalty has a price and his methods are underhanded.
 
 ### Disorder
 
-As Machiavellianism intensifies, the individual becomes deeply manipulative, deceitful, and morally unscrupulous. They put power and personal gain above all else, using manipulation, coercion, and outright lies to maintain control. Others are viewed purely as pawns to be exploited or discarded. This extreme form of manipulation leads to widespread mistrust, alienation, and eventual isolation, as their constant scheming damages relationships and invites retaliation.
+As the trait deepens, the sufferer becomes deeply manipulative, deceitful and without scruple. They put power and their own gain above everything and use manipulation, threats and outright lies to keep control. They see others only as pawns to be used or thrown away. Distrust spreads around them, they are estranged and in the end left alone, as their constant scheming ruins their friendships and invites revenge.
 
 ### Physical Symptoms
 
-The individual may experience paranoia, stress, or exhaustion from constantly plotting and fearing retaliation. The pressure to maintain control and stay ahead of others can take a physical and emotional toll.
+The sufferer is suspicious, strained or worn out from constant plotting and fear of revenge. The pressure to keep control and stay ahead of others takes its toll on body and spirit.
 
 ### Intrusive Thoughts
 
-Persistent, obsessive thoughts about power, control, and manipulation. The individual continuously schemes, always looking for opportunities to exploit or deceive others to maintain their advantage.
+Persistent, obsessive thoughts about power, control and manipulation. The sufferer schemes without pause, always looking for a chance to use or deceive others to keep the upper hand.
 
 ### Emotional Distress
 
-Although they may feel little empathy, the individual may feel stress or anxiety from maintaining their web of manipulation. Their relationships deteriorate as those around them grow wary or hostile, leaving them emotionally isolated.
+The sufferer feels little for others, but keeping up their web of manipulation leaves them strained or anxious. Their friendships fail as those around them grow wary or hostile, and they are left alone.
 
-**Example:** Lord Marcus fully embraces ruthless tactics to eliminate his rivals and consolidate power. He blackmails, spreads damaging lies, and betrays those who once trusted him. His actions alienate everyone around him, and his paranoia grows as he fears retaliation from those he’s wronged. Though he continues to succeed politically, his manipulative behavior has left him without allies, and his once-loyal supporters now plot his downfall. Marcus, consumed by his need for control, lives in constant fear and isolation.
+**Example:** Lord Kalmethar now uses every ruthless means to destroy his rivals and tighten his hold on power. He blackmails, spreads ruinous lies, and betrays those who once trusted him. His deeds drive away everyone around him, and his suspicion grows as he fears the revenge of those he has wronged. He still wins at court, but his manipulation has left him without allies, and those who were once loyal now plot his downfall. Consumed by his need for control, he lives in constant fear and alone.

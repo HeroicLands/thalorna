@@ -8,17 +8,17 @@ data: {kind: fear, icon: dread, templatePriority: 0, packFolder: phobias}
 sohl: {kbcat: phobias, system: {category: none, levelBase: 0}}
 ---
 
-Alfarphobia is an intense, irrational fear of elves, particularly those depicted in folklore and mythology. These beings, known for their ethereal beauty, longevity, and magical abilities, can evoke awe in many, but individuals with Alfarphobia experience overwhelming anxiety at the thought or presence of these creatures. Whether or not elves truly exist, the fear manifests when these beings are mentioned in stories, seen in depictions, or imagined in forests or mystical places associated with folklore.
+Alfarphobia is a deep, unreasoning fear of elves, above all the elves of tale and legend. Many people are awed by the elves' beauty, long lives and magic; a person with alfarphobia is gripped by dread at the thought of them, let alone their presence. Whether or not elves truly walk nearby, the fear rises whenever they are named in a story, shown in a carving or painting, or imagined in the deep woods and old places that folk tales give them.
 
 ### Impulse
 
-The individual avoids environments or situations where they might encounter stories or representations of elves, such as forested areas or tales involving magical beings. Their anxiety increases when discussing or seeing places linked to elves, but they can still manage by avoiding direct confrontation with their fears. When encountering elves, **Abberance (ABE)** increases by 1 from the source of fear.
+The sufferer keeps away from places and company where elves might come up: the deep forest, the hearth where tales of magical folk are told. Talk of elves, or the sight of a place linked to them, sets their nerves on edge, but they manage by steering clear of what they fear. When encountering elves, **Abberance (ABE)** increases by 1 from the source of fear.
 
-**Example:** A scholar with Alfarphobia refuses to venture into dense forests or read books about mythical beings. The mere mention of elves in folklore makes them uncomfortable, and they go out of their way to avoid areas rumored to be home to such creatures, even skipping gatherings where elven tales are told.
+**Example:** A temple scholar with alfarphobia will not enter thick woods or open a book about the elder peoples. A passing mention of elves in an old tale unsettles her, and she goes out of her way to avoid country said to harbor them, even leaving a feast early when the elf-stories begin.
 
 ### Disorder
 
-The individual experiences severe anxiety or panic when encountering any mention or representation of elves. This fear is all consuming, causing them to avoid social gatherings, storytelling, or activities in forested regions that might be associated with these beings. The individual becomes the subject of ridicule, as their fear is considered irrational by others who see elves as unthreatening or fictional. When encountering elves, **Abberance (ABE)** increases by 3 (instead of 1) from the source of fear.
+Any mention or picture of elves now brings severe anxiety or outright panic. The fear rules the sufferer's days: they shun gatherings, storytelling and any work in wooded country that might bring elves to mind. Neighbors who count elves harmless or a fireside fancy laugh at them. When encountering elves, **Abberance (ABE)** increases by 3 (instead of 1) from the source of fear.
 
 ### Physical Symptoms
 
@@ -26,10 +26,10 @@ Rapid heartbeat, sweating, trembling, shortness of breath, nausea, or dizziness 
 
 ### Intrusive Thoughts
 
-Persistent, distressing thoughts of being in danger from elves or their magic, even in situations where these beings are only mentioned in passing.
+Persistent, distressing thoughts of being in danger from elves or their magic, even when elves come up only in passing.
 
 ### Emotional Distress
 
-Profound feelings of helplessness, dread, and isolation as the individual is unable to participate in discussions or activities involving folklore or nature. They are often ridiculed by others for their intense fear of creatures that may not even exist.
+The sufferer feels helpless, full of dread and cut off, unable to join in talk or pastimes that touch on old tales or the wild. Others often mock them for fearing creatures that may not even exist.
 
-**Example:** A merchant with Alfarphobia is ridiculed by peers for refusing to travel near ancient forests, fearing that elves dwell within. The mere mention of elves in a conversation makes them anxious, and they flee any social gathering where elven myths are discussed. Despite believing that elves are mythical, they cannot shake the overwhelming terror that consumes them. Others mock them for their irrational fear of these folklore creatures, leaving the merchant socially isolated.
+**Example:** A spice merchant with alfarphobia will not take the road past the old forests, sure that elves dwell inside them, and his fellow traders laugh at him for it. If elves come up at table he grows anxious, and he leaves any gathering where elf-tales are being told. He half believes elves are only a story, yet the terror will not let go of him. The mockery of his peers leaves him more and more alone.

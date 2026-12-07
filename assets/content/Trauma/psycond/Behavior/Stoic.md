@@ -8,30 +8,30 @@ data: {kind: disorder, icon: battlegear, templatePriority: 0, packFolder: disord
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Stoic refers to an individual’s ability to endure pain, hardship, or emotional turbulence without outwardly showing their feelings or being overtly affected by them. A stoic person is calm, composed, and resilient in the face of adversity. While stoicism can be a strength, promoting self-control and emotional stability, it can also become unhealthy if the individual suppresses their emotions to the point of emotional detachment or neglecting their personal needs and relationships.
+A stoic person bears pain, hardship and inner turmoil without showing what they feel or seeming moved by it. They are calm, composed and steady in the face of misfortune. Stoicism can be a strength that builds self-mastery and an even temper, but it turns unhealthy when the person buries their feelings until they grow cold and distant, or neglects their own needs and the people around them.
 
 ### Quirk
 
-The individual is calm and composed, able to handle challenges and adversity with resilience and grace. They rarely overreact to emotional or stressful situations and are able to maintain a steady demeanor, offering a source of stability for those around them. While they may not always show their emotions openly, they remain empathetic and connected to others, using their stoicism as a tool for personal strength and composure. **Example:** Lord Theon remains composed during a tense political negotiation, offering rational solutions while others let their emotions guide them. His calm demeanor helps to de-escalate the situation, and though he keeps his feelings private, he remains compassionate toward his peers.
+The stoic person is calm and composed and meets challenges and misfortune with steadiness and grace. They seldom overreact to strain or to strong feeling and keep an even manner that steadies those around them. They do not always show their feelings openly, but they stay warm and close to others, using their stoicism as a source of strength and composure. **Example:** Lord Therores stays composed through a tense negotiation between rival houses, offering sensible answers while others let their feelings rule them. His calm helps cool the dispute, and though he keeps his feelings to himself, he stays kind toward his peers.
 
 ### Impulse
 
-The individual becomes more emotionally reserved, suppressing their feelings and reactions in favor of appearing calm and unbothered. While they are still functional, their increasing emotional detachment may cause others to see them as distant or unfeeling. They may begin to struggle with expressing their emotions, fearing vulnerability or weakness, and often avoid discussing their personal struggles or needs. **Example:** Lord Theon begins to suppress his emotions more frequently, choosing to avoid sharing his feelings with even close family members. While he remains reliable and strong in public, his friends notice his growing emotional distance. He dismisses their concerns, believing that showing emotions would make him seem weak.
+The stoic person grows more reserved, burying their feelings and reactions to seem calm and untroubled. They still manage well, but their growing distance makes others find them remote or unfeeling. They begin to struggle to show what they feel, afraid of seeming exposed or weak, and avoid speaking of their own troubles or needs. **Example:** Lord Therores begins to bury his feelings more often and shares them with no one, not even his close family. He stays dependable and strong in public, but his friends notice how distant he is growing. He waves away their worry, believing that showing feeling would make him seem weak.
 
 ### Disorder
 
-As stoicism intensifies, the individual may become emotionally detached, refusing to acknowledge or express any emotions, even in situations that require empathy or vulnerability. This level of emotional suppression can lead to an inability to connect with others on a meaningful level, causing isolation, emotional numbness, or internalized stress. The individual may neglect their mental and emotional health, believing that expressing emotions is a sign of weakness, which can lead to deep emotional or psychological harm.
+As stoicism deepens, the sufferer grows cold and distant and refuses to own or show any feeling, even when a moment calls for warmth or openness. They can no longer draw close to anyone, and loneliness, numbness and buried strain follow. They neglect the health of their mind and heart, believing that showing feeling is weakness, and they come to deep harm of spirit.
 
 ### Physical Symptoms
 
-The individual may experience tension, stress, or even physical health issues due to suppressing emotions for extended periods. Bottling up emotions may lead to fatigue, headaches, or other stress-related ailments.
+Burying their feelings for so long leaves the sufferer tense, strained, or even unwell in body. Bottled-up feeling brings weariness, headaches and other ailments of strain.
 
 ### Intrusive Thoughts
 
-Persistent thoughts of needing to stay strong and unemotional, even in situations where expressing emotions is appropriate or necessary. The individual may believe that showing vulnerability is a weakness and feel compelled to maintain an emotionless front at all times.
+Persistent thoughts of needing to stay strong and unmoved, even when showing feeling is fitting or needed. The sufferer believes that being open is weakness and feels driven to keep up an unfeeling front at all times.
 
 ### Emotional Distress
 
-Although outwardly calm, the individual may experience significant internal distress from suppressing their emotions. They may struggle with feelings of isolation, frustration, or numbness, as their inability to express emotions erodes their mental well-being and relationships.
+The sufferer seems calm, but burying their feelings causes them great inner distress. They struggle with loneliness, frustration or numbness, as their inability to show what they feel wears away their peace of mind and their ties with others.
 
-**Example:** Lord Theon no longer expresses any emotion, even during the most difficult or personal moments. He refuses to grieve the death of a close family member, seeing any display of sorrow as weakness. His friends and family find it increasingly difficult to connect with him, and Theon’s internalized stress leads to health problems. Though he outwardly appears calm and in control, Theon feels increasingly detached from those around him, suffering in silence as he isolates himself emotionally.
+**Example:** Lord Therores no longer shows any feeling at all, even in the hardest or most private moments. He refuses to mourn the death of someone close to him, seeing any show of sorrow as weakness. His friends and family find it harder and harder to reach him, and the strain he buries begins to harm his health. He seems calm and in command, but he feels ever more cut off from those around him and suffers in silence as he shuts himself away.

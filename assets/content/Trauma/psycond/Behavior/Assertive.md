@@ -8,34 +8,34 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Assertive refers to an individual's ability to express their thoughts, needs, and desires confidently and directly, without being aggressive or submissive. An assertive person is clear in communicating their boundaries and expectations, while also respecting the rights and opinions of others. This balance earns them respect and good working relations, at home and in trade. However, excessive assertiveness can come across as domineering or overbearing unless it is tempered with tact and consideration for others.
+An assertive person says what they think, need and want plainly and with confidence, neither bullying nor yielding. They make clear where their limits lie and what they expect, while respecting the rights and opinions of others. This balance earns them respect and good working relations, at home and in trade. Too much assertiveness, though, comes across as domineering or overbearing unless tact and regard for others temper it.
 
 ### Quirk
 
-The individual communicates their needs clearly and confidently, standing up for themselves while maintaining respect for others. They bargain well and settle disagreements without bullying or giving way, and they get what they want while keeping others' goodwill.
+The assertive person says what they need clearly and with confidence, standing up for themselves while respecting others. They bargain well and settle disagreements without bullying or giving way, and they get what they want while keeping others' goodwill.
 
-**Example:** Baldwin, a traveling merchant, confidently negotiates fair prices with other traders and townspeople. When a buyer tries to undercut his goods, Baldwin calmly and firmly explains the value of his wares, standing his ground without becoming hostile. His assertiveness ensures that he gets a fair deal while maintaining a good relationship with his customers.
+**Example:** Tarlas, a traveling merchant, bargains fair prices with other traders and townsfolk with easy confidence. When a buyer tries to beat down his price, he calmly and firmly explains what his wares are worth and stands his ground without turning hostile. His assertiveness gets him a fair deal and keeps him on good terms with his customers.
 
 ### Impulse
 
-The individual becomes more focused on asserting their position, occasionally coming across as overly forceful or insistent in their communication. While they are still respectful, their assertiveness begins to border on dominance, as they put their own needs or opinions ahead of others'. This behavior may cause tension in negotiations or relationships, as others feel pressured or overshadowed by their assertive nature.
+The assertive person grows more intent on pressing their case and now and then comes across as too forceful or insistent. They are still respectful, but their assertiveness begins to edge into dominance as they put their own needs or opinions ahead of others'. Their bargaining and their friendships grow tense, since others feel pressed or overshadowed.
 
-**Example:** Baldwin’s assertiveness starts to escalate as he becomes more insistent on getting the best deal. He pushes harder in negotiations, occasionally interrupting or talking over his trading partners to make sure his point is heard. While he still conducts business fairly, some customers start to feel intimidated by his forcefulness, and a few traders begin avoiding deals with him, sensing that Baldwin’s assertiveness is becoming too aggressive.
+**Example:** Tarlas's assertiveness grows as he becomes more set on getting the best deal. He pushes harder when he bargains, now and then cutting in on or talking over his trading partners to make sure he is heard. He still deals fairly, but some customers begin to feel cowed by his forcefulness, and a few traders start to avoid dealing with him, sensing that his assertiveness is turning aggressive.
 
 ### Disorder
 
-As assertiveness intensifies, the individual becomes overly dominant, often dismissing others' opinions or needs in favor of their own. They may come across as controlling or domineering, leaving little room for collaboration or compromise. This extreme assertiveness can damage relationships, as others may feel steamrolled or disrespected. The individual’s excessive focus on getting their way leads to conflict, isolation, and strained negotiations, as their assertiveness crosses into aggression.
+As assertiveness deepens, the sufferer grows overbearing and brushes aside others' opinions and needs in favor of their own. They come across as controlling or domineering and leave little room for working together or giving ground. Their friendships suffer as others feel trampled or slighted. Their fixation on getting their way brings quarrels, loneliness and soured bargaining, as their assertiveness crosses into aggression.
 
 ### Physical Symptoms
 
-The individual may experience heightened stress or tension from constantly trying to keep control or the upper hand in every dealing. The pressure to assert themselves may lead to irritability, headaches, or exhaustion.
+The sufferer is strained and tense from always trying to keep control or the upper hand in every dealing. The pressure to assert themselves leaves them irritable, aching in the head, or exhausted.
 
 ### Intrusive Thoughts
 
-Persistent thoughts of needing to control situations, be heard, or get their way. The individual may struggle to listen to others, constantly pressing their own case, believing that if they don’t assert themselves, they will be taken advantage of.
+Persistent thoughts of needing to control situations, be heard, or get their way. The sufferer struggles to listen to others and keeps pressing their own case, sure that if they do not assert themselves they will be taken advantage of.
 
 ### Emotional Distress
 
-The individual may feel frustration or anger when others challenge their position or do not comply with their demands. They may become impatient, quick to argue, and dismissive of differing opinions, leading to conflicts and damaged relationships.
+The sufferer grows frustrated or angry when others challenge them or do not do as they demand. They become impatient, quick to argue and dismissive of other views, and quarrels and broken friendships follow.
 
-**Example:** Baldwin’s assertiveness has become overwhelming. In every negotiation, he interrupts and dismisses his trading partners, insisting that his terms are non-negotiable. He no longer listens to his customers or other merchants, frequently forcing his deals through without compromise. His overbearing behavior drives away long-time partners, and he begins losing business as people avoid dealing with him. Though Baldwin believes he is being assertive, his aggressive nature has left him isolated, with fewer opportunities for trade and profit.
+**Example:** Tarlas's assertiveness has become overwhelming. In every bargain he cuts in on and dismisses his trading partners, insisting that his terms are not open to discussion. He no longer listens to his customers or to other merchants, and he forces his deals through without giving ground. His overbearing ways drive off partners of many years, and he begins to lose trade as people avoid dealing with him. He believes he is merely being assertive, but his aggression has left him alone, with fewer chances to trade and profit.

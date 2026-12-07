@@ -8,28 +8,28 @@ data: {kind: disorder, icon: battlegear, templatePriority: 0, packFolder: disord
 sohl: {kbcat: psypsychosis, system: {category: impulse}}
 ---
 
-Anxiety is a condition characterized by excessive worry, fear, or nervousness that can significantly impact an individual's daily life. This heightened state of alertness and apprehension often arises in response to perceived threats or stressful situations, even when there is little or no actual danger. Anxiety can manifest both mentally and physically, leading to a range of symptoms that vary in intensity from mild discomfort to overwhelming panic.
+Anxiety is worry, fear or nervousness out of all measure, enough to shape a person's days. The anxious person is always on edge, braced for a threat or a strain even when there is little or no real danger. Anxiety shows in mind and body alike, from a mild unease to overwhelming panic.
 
 ### Impulse
 
-The individual experiences persistent worry or nervousness that is difficult to control. This may lead to restlessness, difficulty concentrating, and a constant sense of unease. Though they can still function in daily life, these feelings of anxiety often interfere with their ability to relax or enjoy activities.
+The sufferer worries and frets constantly and cannot stop. They grow restless, struggle to keep their mind on a task, and never quite feel at ease. They still manage their daily life, but the anxiety keeps them from resting or enjoying what they do.
 
-**Example:** Clara finds herself worrying constantly about everyday tasks—whether she locked the door, if she said the right thing in a conversation, or how she will manage upcoming events. Even when everything is fine, she struggles to shake the feeling that something might go wrong, making it hard for her to focus on the present.
+**Example:** Nimaris worries constantly about the smallest things: whether she barred the door, whether she said the right thing to a neighbor, how she will manage the feast day coming. Even when all is well, she cannot shake the feeling that something is about to go wrong, and she finds it hard to keep her mind on the day in front of her.
 
 ### Disorder
 
-As anxiety intensifies, it can become all-consuming, leading to severe physical symptoms and avoidance behaviors. The individual may experience frequent panic attacks, overwhelming fear, and an inability to cope with daily stressors. This can result in significant disruptions to their personal and professional life, as they avoid situations that trigger their anxiety or become unable to perform routine activities.
+As anxiety deepens, it swallows the sufferer whole, with severe symptoms in the body and a habit of shunning whatever frightens them. Fits of panic come often, fear overwhelms them, and the ordinary strains of the day are more than they can bear. Their household and their work suffer as they avoid whatever sets off the anxiety, or find they can no longer manage their daily round at all.
 
 ### Physical Symptoms
 
-Rapid heartbeat, shortness of breath, sweating, trembling, dizziness, and gastrointestinal issues. The individual may also experience muscle tension, fatigue, and difficulty sleeping due to persistent anxiety.
+Rapid heartbeat, shortness of breath, sweating, trembling, dizziness, and an upset stomach. Constant anxiety also brings tight muscles, weariness and poor sleep.
 
 ### Intrusive Thoughts
 
-Constant fears about the future, health, safety, or social acceptance. The individual may fixate on worst-case scenarios, worrying excessively about things that are unlikely to happen or are beyond their control.
+Constant fears about the future, health, safety, or acceptance by others. The sufferer fixes on the worst that could happen and worries endlessly over things that are unlikely or beyond their power.
 
 ### Emotional Distress
 
-Overwhelming feelings of dread, helplessness, and frustration. The individual may feel trapped by their anxiety, unable to escape the cycle of worry and fear. This can lead to social isolation, as they avoid situations that trigger their anxiety, further exacerbating their sense of loneliness and distress.
+Overwhelming feelings of dread, helplessness, and frustration. The sufferer feels trapped by their anxiety, caught in a round of worry and fear they cannot escape. They avoid whatever sets it off, and the isolation only deepens their loneliness and distress.
 
-**Example:** Over time, Clara's anxiety has grown so severe that she avoids leaving her home, fearing that something terrible will happen if she does. Her constant state of panic has made it impossible for her to work or maintain relationships, and she feels increasingly isolated and hopeless. Every small task becomes an insurmountable challenge, as her mind races with fears of all the things that could go wrong.
+**Example:** In time, Nimaris's anxiety has grown so severe that she will not leave her house, sure that something terrible will happen if she does. Her constant panic has made it impossible to work or keep up her friendships, and she feels more and more alone and without hope. Every small task becomes a mountain, as her mind races with all the things that could go wrong.

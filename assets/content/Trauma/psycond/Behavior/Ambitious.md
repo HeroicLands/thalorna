@@ -8,34 +8,34 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Ambition refers to an individual's strong desire to achieve success, power, or recognition. An ambitious person is driven by goals and aspirations, often setting high standards for themselves and working diligently to achieve them. Ambition can be a positive force, inspiring individuals to push beyond their limits and attain personal and professional growth. However, unchecked or **blind ambition** can lead to overreaching, ethical compromises, or strained relationships, especially when the desire for success outweighs other considerations.
+Ambition is a strong desire for success, power or renown. The ambitious person is driven by their aims, sets themselves high standards, and works hard to meet them. Ambition can be a force for good, spurring a person past their limits to grow in skill and standing. Unchecked, though, **blind ambition** leads to overreaching, to bending one's principles, and to strained friendships, above all when the hunger for success outweighs everything else.
 
 ### Quirk
 
-The individual sets clear goals and works hard to achieve them, balancing their drive for success with respect for others and an ethical approach. They are motivated and take initiative but do not let their ambition cloud their judgment or harm relationships. Their ambition is admired, as they seek to better themselves without compromising their values.
+The ambitious person sets clear aims and works hard toward them, balancing their drive with respect for others and an honest way of going about things. They are eager and take the lead, but they do not let ambition cloud their judgment or harm their friendships. Others admire their ambition, since they seek to better themselves without giving up their principles.
 
-**Example:** Eadric, a young scribe, dreams of one day becoming a scholar in the royal court. He diligently studies ancient texts in his spare time and volunteers to assist senior scribes. His ambition pushes him to improve his skills, but he remains humble and respectful toward his peers, helping others when needed without stepping over them to advance his career.
+**Example:** Zarmelas, a young scribe, dreams of one day becoming a scholar at the royal court. He studies old texts in his spare hours and offers to help the senior scribes. His ambition drives him to sharpen his skills, but he stays humble and respectful toward his fellows, helping them when they need it and never climbing over them to get ahead.
 
 ### Impulse
 
-The individual becomes increasingly focused on their goals, often believing that **the ends justify the means**. They may disregard rules, ethics, or the feelings of others, rationalizing that achieving their desired outcome is worth any compromises along the way. While they are still functional and productive, their ambition begins to overshadow their principles, and they are more willing to bend the rules or exploit situations to get ahead. Their actions may cause tension with others, as their willingness to cut ethical corners becomes more apparent.
+The ambitious person grows more and more fixed on their aims and often comes to believe that **the ends justify the means**. They brush aside rules, principles or the feelings of others, telling themselves that reaching their goal is worth whatever it costs along the way. They still work well and get things done, but their ambition begins to outweigh their principles, and they grow readier to bend the rules or take unfair advantage to get ahead. Others begin to notice how willing they are to cut corners, and tension grows.
 
-**Example:** Eadric’s ambition grows stronger, and he begins to adopt a "whatever it takes" mindset. He manipulates situations in his favor, bending the truth to gain favor with his superiors and taking credit for work that wasn’t entirely his own. He believes that these small transgressions are justified if they help him achieve his larger goal of becoming head scribe. Although his peers start to notice his questionable tactics, Eadric convinces himself that success is worth any minor ethical compromises.
+**Example:** Zarmelas's ambition grows stronger, and he takes up a "whatever it takes" frame of mind. He turns situations to his advantage, shading the truth to win favor with his masters and taking credit for work that was not wholly his. He believes these small wrongs are justified if they bring him nearer his great aim of becoming head scribe. His fellows begin to notice his doubtful dealings, but he convinces himself that success is worth a few small compromises.
 
 ### Disorder
 
-As ambition intensifies into **blind ambition**, the individual becomes consumed by the desire for success, ignoring the consequences of their actions and the needs of others. Their pursuit of goals becomes reckless and obsessive, often leading to unethical behavior or the manipulation of others. They may sacrifice personal relationships, integrity, and even their well-being in order to climb higher, blind to the damage they cause along the way. Their single-minded focus can lead to self-destruction, alienation, and moral compromise, as they are willing to do anything to achieve their goals.
+As ambition hardens into **blind ambition**, the craving for success consumes the sufferer, and they ignore what their acts cost them and others. They chase their aims recklessly and obsessively, and dishonest dealing and the manipulation of others follow. They will give up friendships, honor and even their own health to climb higher, blind to the harm they do along the way. Their single-minded drive ends in self-destruction, loneliness and a ruined conscience, since there is nothing they will not do to reach their goals.
 
 ### Physical Symptoms
 
-The individual may experience extreme stress, exhaustion, or physical strain from overworking and neglecting self-care in the pursuit of their goals. Their drive can lead to burnout or illness due to the relentless pressure they place on themselves.
+The sufferer is strained, exhausted and worn from overwork and from neglecting themselves in pursuit of their aims. The relentless pressure they put on themselves ends in collapse or sickness.
 
 ### Intrusive Thoughts
 
-Persistent and obsessive thoughts of success, power, or recognition. The individual becomes fixated on achieving their goals, constantly strategizing how to advance, even if it means resorting to unethical means or betraying others.
+Persistent, obsessive thoughts of success, power or renown. The sufferer is fixed on their aims and always scheming how to advance, even by dishonest means or by betraying others.
 
 ### Emotional Distress
 
-The individual may feel frustration, anger, or resentment toward anyone they perceive as an obstacle to their success. Their relationships deteriorate as they prioritize personal ambition over loyalty, ethics, or collaboration, often leading to isolation or guilt as they struggle to reconcile their actions with their original values.
+The sufferer feels frustration, anger or resentment toward anyone who seems to stand in their way. Their friendships wither as they put ambition before loyalty, honesty or working together, and they end up alone, or wracked with guilt as they try to square what they have done with the principles they began with.
 
-**Example:** Eadric’s ambition has turned into **blind ambition**. Desperate to become head scribe, he begins to sabotage his fellow scribes, taking credit for their work and spreading false rumors to discredit them. His hunger for power becomes all-consuming, and he no longer cares about the friendships he is destroying. Eadric is constantly anxious, feeling that every interaction is a test of his ability to rise higher. His obsession with success blinds him to the damage he is causing, both to others and to himself, and despite achieving his goal, he is left isolated and unfulfilled, having sacrificed everything for power.
+**Example:** Zarmelas's ambition has turned to **blind ambition**. Desperate to become head scribe, he begins to undermine his fellow scribes, claiming their work as his own and spreading false rumors to discredit them. His hunger for power consumes him, and he no longer cares about the friendships he is destroying. He is always anxious, feeling that every meeting is a test of whether he can rise higher. His obsession with success blinds him to the harm he does to others and to himself, and when at last he reaches his goal he is left alone and empty, having given up everything for power.

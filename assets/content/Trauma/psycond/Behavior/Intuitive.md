@@ -8,30 +8,30 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Intuitive refers to an individual's ability to understand or grasp ideas, situations, or people instinctively, without relying on explicit reasoning or conscious thought. Intuitive individuals often have a strong sense of awareness and can make decisions on a "gut feeling" rather than through analysis or detailed information. While intuition can lead to quick, insightful judgments, excessive reliance on it may cause a person to overlook important details or fail to verify their assumptions.
+An intuitive person understands ideas, situations and people by instinct, without reasoning it out step by step. They have a keen awareness and decide on a "gut feeling" rather than by weighing facts and details. Intuition gives quick, sharp judgments, but leaning on it too heavily makes a person overlook important details or fail to test what they assume.
 
 ### Quirk
 
-The individual often makes insightful decisions or observations based on their instinctual understanding of people, situations, or concepts. Their intuition helps them read people, solve problems, or sense changes around them on little information. They check their instincts with reflection when it matters, and their judgments are usually sound. **Example:** Lady Catrin often has a natural sense of the mood in the room during court meetings, instinctively knowing when to speak up and when to hold back. She reads people’s motives well, and she settles quarrels at court before they turn into feuds.
+The intuitive person often decides or notices things shrewdly from an instinctive grasp of people, situations or ideas. Their intuition helps them read people, solve problems, or sense changes around them on little information. They check their instincts with thought when it matters, and their judgments are usually sound. **Example:** Lady Tavura often senses the mood of the room in council, knowing by instinct when to speak and when to hold her tongue. She reads people's motives well, and she settles quarrels at court before they turn into feuds.
 
 ### Impulse
 
-The individual increasingly relies on their intuition to make decisions, sometimes dismissing more concrete data or the advice of others. While their instincts are often correct, they may occasionally overlook important facts or logic in favor of their gut feeling. This can lead to conflict with others who prefer to weigh the facts, though the individual still manages their affairs well overall. **Example:** Lady Catrin begins to trust her instincts so much that she starts making decisions for the estate without consulting her advisors or considering all the available information. While her intuition is often right, her advisors grow frustrated when she dismisses their concerns or detailed reports in favor of her "gut feeling."
+The intuitive person leans more and more on intuition to decide, sometimes brushing aside plain facts or others' advice. Their instincts are often right, but now and then they overlook an important fact or a sound argument in favor of their gut feeling. This sets them at odds with those who prefer to weigh the facts, though they still manage their affairs well on the whole. **Example:** Lady Tavura begins to trust her instincts so much that she decides matters of the estate without asking her stewards or weighing all she knows. Her intuition is often right, but her stewards grow frustrated when she brushes aside their worries and careful accounts in favor of her "gut feeling."
 
 ### Disorder
 
-As reliance on intuition intensifies, the individual may become overly dependent on their instincts, often ignoring facts, logic, or the advice of others. They may reject concrete evidence or rational thinking, believing their intuition to be infallible. This extreme reliance on intuition can lead to poor decision-making, as the individual becomes blind to key information or fails to verify their assumptions, resulting in costly mistakes or strained relationships.
+As the reliance on intuition deepens, the sufferer leans wholly on their instincts and ignores facts, reason and others' advice. They reject plain evidence and sound thinking, believing their intuition cannot fail. At this extreme they decide badly, blind to what matters or failing to test what they assume, and costly mistakes and strained friendships follow.
 
 ### Physical Symptoms
 
-The individual may experience stress or anxiety when their intuitive feelings clash with logical reasoning or outside advice. This tension may lead to restlessness or difficulty focusing on practical matters.
+The sufferer grows strained or anxious when their instinct clashes with reason or with others' advice. The conflict leaves them restless and unable to keep their mind on practical matters.
 
 ### Intrusive Thoughts
 
-Persistent thoughts about trusting their intuition above all else, even when presented with conflicting information. The individual may feel compelled to act based on their gut feeling, even when it goes against common sense or available facts.
+Persistent thoughts of trusting their intuition above all else, even against what they are told. The sufferer feels driven to act on their gut feeling, even when it goes against common sense or the known facts.
 
 ### Emotional Distress
 
-The individual may experience frustration or defensiveness when their intuition is questioned or when their decisions, made based on instinct, result in negative outcomes. They may feel isolated as others become frustrated with their refusal to consider facts or advice.
+The sufferer grows frustrated or defensive when their intuition is questioned, or when decisions made by instinct turn out badly. They grow lonely as others tire of their refusal to heed facts or advice.
 
-**Example:** Lady Catrin becomes so convinced of her intuitive abilities that she completely ignores the advice of her advisors, even when managing important estate affairs. When a poor harvest looms, her intuition tells her that the crops will recover, and she refuses to make preparations for potential shortages. When the crops fail, the estate suffers, but Catrin remains convinced that her intuition was correct, blaming external factors rather than recognizing her failure to act on practical information. Her advisors and workers grow increasingly disillusioned, leaving Catrin isolated and defensive about her decisions.
+**Example:** Lady Tavura becomes so sure of her intuition that she ignores her stewards' advice entirely, even in the weightiest affairs of the estate. When a poor harvest looms, her intuition tells her the crops will recover, and she refuses to prepare for any shortage. When the crops fail, the estate suffers, but she stays sure her intuition was right and blames ill chance rather than her own failure to heed practical facts. Her stewards and workers lose faith in her, and she is left alone and defensive about her decisions.

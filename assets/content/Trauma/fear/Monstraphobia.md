@@ -8,26 +8,26 @@ data: {kind: fear, icon: dread, templatePriority: 0, packFolder: phobias}
 sohl: {kbcat: phobias, system: {category: none, levelBase: 0}}
 ---
 
-Monstraphobia is an intense, irrational fear of unknown or fantastical creatures, often perceived as monstrous or otherworldly. While most people experience a natural sense of caution or fear when encountering unfamiliar creatures, Monstraphobia is an extreme and overwhelming manifestation of this fear. Individuals with this phobia experience profound anxiety at the thought, sight, or even mention of creatures they deem unnatural, whether they are real but unknown animals, or mythical beasts from legends and folklore.
+Monstraphobia is a deep, unreasoning fear of strange creatures, the beasts that seem monstrous or not of this world. Most people grow wary when they meet an animal they do not know; in monstraphobia that wariness swells into overwhelming dread. The sufferer is seized by it at the thought, sight or mere mention of any creature they count unnatural, whether a real animal from far away or a beast out of legend.
 
 ### Impulse
 
-The individual avoids environments or situations where they might encounter unfamiliar or monstrous creatures. Their anxiety intensifies in unfamiliar regions, during travel, or when hearing tales of unknown beasts. The fear becomes disruptive to their life, causing them to avoid certain places, people, or conversations. When encountering such creatures, **Abberance (ABE)** increases by 1 from the source of fear. **Example:** A merchant who used to travel widely now refuses to enter regions known for strange fauna or rumored mythical creatures. Even the sight of exotic animals in a distant marketplace unnerves him, and he avoids caravans that might carry unknown beasts. His fear causes him to abandon potentially profitable routes, and he becomes overly cautious of every journey, even avoiding maps depicting regions with dangerous creatures.
+The sufferer keeps away from any place where strange or monstrous creatures might be met. Their anxiety grows in unfamiliar country, on the road, and when tales of unknown beasts are told, and the fear begins to shape their life, keeping them from certain places, people and talk. When encountering such creatures, **Abberance (ABE)** increases by 1 from the source of fear. **Example:** A merchant who once traveled widely now refuses to enter lands known for strange beasts or rumored monsters. Even the sight of foreign animals in a distant market unnerves him, and he avoids caravans that might carry them. He gives up profitable routes, frets over every journey, and will not even look at maps of country where dangerous creatures are said to live.
 
 ### Disorder
 
-The individual experiences severe anxiety or panic even when merely thinking about or hearing mention of unknown creatures. Their life becomes dominated by this fear, leading to withdrawal from travel, exploration, and social activities where such creatures could be discussed. When encountering such creatures, **Abberance (ABE)** increases by 3 (instead of 1) from the source of fear. The irrational nature of their fear leads others to ridicule or mock them for being terrified of creatures that likely don’t exist, further deepening their isolation and distress.
+Merely thinking of strange creatures, or hearing them named, now brings severe anxiety or panic. The fear rules the sufferer's life, and they give up travel, exploring and any company where such creatures might come up. When encountering such creatures, **Abberance (ABE)** increases by 3 (instead of 1) from the source of fear. Others ridicule them for being terrified of creatures that most likely do not exist, and the mockery drives them further into isolation and distress.
 
 ### Physical Symptoms
 
-Rapid heartbeat, sweating, trembling, shortness of breath, nausea, or dizziness when confronted with thoughts or visuals of unfamiliar or monstrous creatures.
+Rapid heartbeat, sweating, trembling, shortness of breath, nausea, or dizziness when confronted with thoughts or pictures of unfamiliar or monstrous creatures.
 
 ### Intrusive Thoughts
 
-Persistent, distressing thoughts of being attacked or harmed by strange or mythical creatures, often triggered by any mention or reminder of such beings.
+Persistent, distressing thoughts of being attacked or harmed by strange or legendary creatures, often set off by any mention or reminder of them.
 
 ### Emotional Distress
 
-Intense dread and helplessness in any situation where unknown creatures might be present or even mentioned. Social mockery and ridicule heighten the individual’s sense of isolation, and they become increasingly withdrawn, as they cannot shake the belief that these creatures are lurking nearby.
+The sufferer feels dread and helplessness wherever unknown creatures might be present or even mentioned. Mockery deepens their loneliness, and they withdraw further, unable to shake the belief that such creatures lurk close by.
 
-**Example:** The merchant has completely abandoned his trade, refusing to leave his home out of fear of encountering strange creatures. He becomes the subject of mockery among his peers, who laugh at his irrational belief in monsters that no one else has seen. The merchant’s once-respected reputation fades as others ridicule his growing paranoia. Despite the ridicule, the merchant remains convinced that the world is filled with terrifying beasts, and his constant state of fear isolates him further. Even within his own home, he feels no escape from the terrifying creatures he believes are waiting just outside.
+**Example:** The merchant has given up his trade entirely and will not leave his house for fear of meeting strange creatures. His peers laugh at him for believing in monsters no one else has seen, and the good name he once had fades as his fear grows. He remains convinced that the world teems with terrible beasts, and the fear cuts him off from everyone. Even at home he finds no refuge, sure that the creatures wait just outside his door.

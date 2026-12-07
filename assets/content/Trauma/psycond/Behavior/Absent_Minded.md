@@ -8,34 +8,34 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Absent-minded refers to an individual who is often forgetful, distracted, or lost in thought. An absent-minded person may have difficulty focusing on tasks at hand, forget appointments, or appear detached from their surroundings due to daydreaming or preoccupation with their thoughts. While this trait can sometimes be harmless or even charming, excessive absent-mindedness can lead to neglect of responsibilities, misunderstandings, or frustration in social and professional contexts.
+An absent-minded person is forgetful, easily distracted, and often lost in thought. They struggle to keep their mind on the task in hand, forget what they promised to be at, and seem far away from what goes on around them, caught up in daydreams or their own concerns. The trait can be harmless or even charming, but too much of it leads to neglected duties, misunderstandings, and friction at home and at work.
 
 ### Quirk
 
-The individual occasionally forgets minor details or becomes distracted, often due to being absorbed in their own thoughts. Their absent-mindedness is not disruptive, and they are usually able to catch up quickly when reminded of their duties. This trait may be seen as endearing or a sign of deep thinking, rather than neglect.
+Now and then the absent-minded person forgets a small thing or drifts off, wrapped up in their own thoughts. It does no real harm, and a reminder is usually enough to set them straight. Others are more likely to find it endearing, or a mark of a deep thinker, than to take it for neglect.
 
-**Example:** Geoffrey, a local painter, often loses track of time while working on frescoes for the church or portraits for noble patrons, forgetting to eat or attend evening prayer. While the village priest teases him about his forgetfulness, everyone knows it’s because Geoffrey is immersed in his artistic work, and he quickly makes up for any missed duties.
+**Example:** Tharozo, a local painter, often loses track of time over the temple frescoes or a noble patron's portrait, forgetting to eat or to come to the evening rite. The village priest teases him for it, but everyone knows it is because he is lost in his work, and he soon makes up for whatever he missed.
 
 ### Impulse
 
-The individual becomes more frequently distracted or forgetful, missing appointments or neglecting tasks due to their preoccupation with unrelated thoughts or daydreams. While they still manage to function, their increasing absent-mindedness causes minor frustration for those around them, as they may need to be reminded more frequently or have trouble keeping up with daily responsibilities.
+The absent-minded person drifts off and forgets more often, missing meetings and leaving tasks undone while their mind wanders elsewhere. They still manage, but the people around them begin to grow impatient, since they need reminding more and more and fall behind on their daily duties.
 
-**Example:** Geoffrey now frequently forgets meetings with his patrons, leaving noblemen waiting for hours while he works on his paintings. He misplaces his brushes and tools, often searching for them while deep in thought about a new piece. Though his work is still admired, his patrons and apprentices grow frustrated by his lack of focus, and Geoffrey has to be reminded of his commitments more often.
+**Example:** Tharozo now often forgets meetings with his patrons, leaving noblemen waiting for hours while he paints. He mislays his brushes and tools and hunts for them with his mind on a new piece. His work is still admired, but his patrons and apprentices grow frustrated with his wandering attention, and he has to be reminded of his promises more often.
 
 ### Disorder
 
-As absent-mindedness intensifies, the individual becomes chronically distracted, struggling to keep track of time, commitments, or basic responsibilities. They may forget important events, miss deadlines, or neglect personal obligations entirely, leading to significant consequences in both their personal and professional life. Their preoccupation with their own thoughts becomes overwhelming, preventing them from functioning effectively in daily tasks, and others may lose patience with their constant forgetfulness and distraction.
+As the absent-mindedness deepens, the sufferer is always distracted and cannot keep track of time, promises or the plainest duties. They forget important occasions, miss the day a thing was due, or neglect what they owe others altogether, and their household and their trade both pay for it. Their own thoughts swallow them, so they can no longer manage the day's work, and others lose patience with their endless forgetting and distraction.
 
 ### Physical Symptoms
 
-The individual may experience fatigue or stress as they struggle to manage their distractions. Their mind may feel scattered, and they may have difficulty organizing tasks or following through with plans.
+The sufferer is tired and strained from the struggle to keep their wandering mind in hand. Their thoughts feel scattered, and they find it hard to put tasks in order or carry a plan through.
 
 ### Intrusive Thoughts
 
-Persistent daydreaming or wandering thoughts that pull them away from the task at hand. The individual may be unable to focus on important tasks, as their mind constantly drifts toward unrelated topics.
+Constant daydreams and wandering thoughts pull the sufferer away from the task in hand. They cannot keep their mind on what matters, since it keeps drifting to other things.
 
 ### Emotional Distress
 
-The individual may feel frustrated, embarrassed, or anxious about their inability to focus or remember things. Their absent-mindedness may lead to feelings of inadequacy as they struggle to meet expectations and obligations, both socially and professionally.
+The sufferer feels frustrated, embarrassed or anxious that they cannot keep their mind on things or remember them. They begin to feel they are not good enough, failing what family, friends and patrons expect of them.
 
-**Example:** Geoffrey’s absent-mindedness has worsened to the point where he forgets important meetings with patrons, neglects to complete promised paintings, and even misses significant religious festivals. His patrons grow weary of waiting for their commissions, and his apprentices struggle to work under his increasingly erratic guidance. Geoffrey feels overwhelmed by his forgetfulness and the growing frustration of those around him, but his wandering thoughts prevent him from organizing his life. His once-brilliant reputation begins to suffer as his absent-mindedness consumes him.
+**Example:** Tharozo's absent-mindedness has grown so bad that he forgets important meetings with patrons, leaves promised paintings unfinished, and even misses the great temple festivals. His patrons tire of waiting for their commissions, and his apprentices struggle under his ever more erratic direction. He is overwhelmed by his own forgetfulness and by the growing frustration around him, but his wandering mind keeps him from putting his life in order. His once-brilliant name begins to suffer as his absent-mindedness consumes him.

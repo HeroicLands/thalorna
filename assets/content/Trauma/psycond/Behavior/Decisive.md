@@ -8,32 +8,32 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Decisive refers to an individual's ability to make clear, quick, and confident decisions without hesitation. A decisive person trusts their judgment and is able to take action swiftly, often leading others with certainty in moments of uncertainty or pressure. Decisiveness allows for efficient problem-solving and strong leadership, though it can become problematic if the individual becomes overly rigid or fails to consider the input of others.
+A decisive person makes clear, quick, confident decisions without hesitating. They trust their judgment and act swiftly, and often lead others with certainty when things are uncertain or the pressure is on. Decisiveness solves problems quickly and makes for strong leadership, but it turns into a fault if the person grows rigid or stops heeding what others say.
 
 ### Quirk
 
-The individual is able to make timely, confident decisions, weighing options thoughtfully but not dwelling too long on uncertainty. Their decisiveness allows them to take action when needed, often leading to efficient solutions. They balance clarity and confidence with openness to feedback, ensuring their decisions are both effective and considerate of others. **Example:** Conrad, a seasoned mercenary, is known for his quick, confident decisions in the heat of battle. When ambushed by a rival band of mercenaries, Conrad swiftly assesses the situation and orders his men to retreat to higher ground, turning the tide of the fight. His calm, assured leadership in dangerous situations earns him the loyalty of his comrades and the respect of his employers.
+The decisive person makes timely, confident decisions, weighing the choices with thought but not dwelling long on doubt. They act when action is needed, and their answers are often quick and sound. They balance clarity and confidence with a readiness to hear others, so their decisions both work and take others into account. **Example:** Ugarrek, a seasoned sellsword, is known for his quick, sure decisions in the heat of battle. When a rival company ambushes his band, he sizes up the ground at once and orders his men back to higher ground, turning the fight. His calm, sure leadership in danger earns him the loyalty of his comrades and the respect of those who hire him.
 
 ### Impulse
 
-The individual becomes more focused on quick decision-making, sometimes making choices too hastily or without full consideration of all factors. Their confidence in their judgment may lead them to overlook important details or dismiss the advice of others. While they remain capable, their decisiveness may cause minor conflicts, as others may feel ignored or rushed.
+The decisive person grows more set on deciding quickly, and sometimes chooses too hastily or without weighing everything. Trusting their judgment, they overlook important details or brush aside others' advice. They are still capable, but their decisiveness causes small quarrels, since others feel ignored or hurried.
 
-**Example:** Conrad starts making decisions more rapidly, trusting his instincts above all else. In one skirmish, he orders his men to charge into battle without scouting the terrain, believing his experience is enough to handle any challenge. Though they win the fight, some of his fellow mercenaries begin to worry that Conrad is becoming too quick to act, taking risks that could be avoided with more careful planning.
+**Example:** Ugarrek begins to decide ever faster, trusting his instincts above all else. In one skirmish he orders his men to charge without scouting the ground, sure his experience is enough for any challenge. They win the fight, but some of his fellow sellswords begin to worry that he is growing too quick to act, taking risks that more careful planning would avoid.
 
 ### Disorder
 
-As decisiveness intensifies, the individual may become rigid, making decisions too quickly or refusing to reconsider their choices even in the face of new information. They may dismiss others' advice entirely, believing their judgment to be superior, or become impulsive, acting without proper consideration of the consequences. This excessive decisiveness can lead to poor outcomes, strained relationships, and a reputation for being stubborn or reckless.
+As decisiveness deepens, the sufferer grows rigid: they decide too quickly, or refuse to think again even when new facts come to light. They brush aside others' advice entirely, believing their own judgment better, or turn rash and act without weighing what may follow. Their excessive decisiveness brings bad results, strained friendships, and a name for being stubborn or reckless.
 
 ### Physical Symptoms
 
-The individual may experience stress or restlessness due to the pressure to always act quickly. Their insistence on rapid decision-making may leave them fatigued or frustrated when things do not go as planned.
+The pressure to always act quickly leaves the sufferer strained or restless. Their insistence on swift decisions leaves them weary or frustrated when things go wrong.
 
 ### Intrusive Thoughts
 
-Persistent thoughts of needing to act immediately, even when there may be time for more consideration. The individual may feel anxious about delays and pressure themselves to make quick choices in every situation.
+Persistent thoughts of needing to act at once, even when there is time to think. The sufferer grows anxious at any delay and pushes themselves to choose quickly every time.
 
 ### Emotional Distress
 
-The individual may feel frustration or impatience when others do not act quickly enough, or when their decisions are questioned. Their inability to slow down or reconsider decisions may lead to feelings of isolation or tension with peers.
+The sufferer grows frustrated or impatient when others do not act quickly enough, or when their decisions are questioned. Unable to slow down or think again, they grow estranged from their peers or at odds with them.
 
-**Example:** Conrad’s decisiveness becomes reckless, as he begins to act impulsively without thinking through the consequences. In a crucial battle, he orders an attack on a fortified enemy camp without waiting for reinforcements, believing speed is more important than caution. His mercenary band suffers heavy losses as a result of his hasty decision. When his men question his judgment, Conrad stubbornly refuses to admit any fault, blaming them for the failure. His once-respected leadership now alienates his comrades, who start to see him as a liability rather than a trusted leader.
+**Example:** Ugarrek's decisiveness turns reckless, as he begins to act on impulse without thinking through what may follow. In a crucial battle he orders an attack on a fortified enemy camp without waiting for more men, sure that speed matters more than caution. His band suffers heavy losses because of his haste. When his men question his judgment, he stubbornly refuses to admit any fault and blames them for the failure. His leadership, once respected, now drives his comrades away, and they begin to see him as a danger rather than a trusted leader.

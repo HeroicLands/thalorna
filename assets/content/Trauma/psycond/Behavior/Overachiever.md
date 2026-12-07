@@ -8,30 +8,30 @@ data: {kind: disorder, icon: battlegear, templatePriority: 0, packFolder: disord
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Overachiever refers to an individual who consistently strives to perform at a level beyond what is expected or required. Overachievers often push themselves to excel in their work, studies, or personal goals, frequently setting high standards for success. While this ambition can lead to significant accomplishments, it may also result in stress, burnout, and an imbalance between personal and professional life as the individual struggles to maintain their heightened expectations.
+An overachiever always strives to do more and better than is expected or required. They drive themselves to excel in their work, their studies or their own aims, and set themselves high standards of success. This ambition can bring great achievements, but it also brings strain, exhaustion, and a life out of balance between home and work as they struggle to live up to their own demands.
 
 ### Quirk
 
-The individual is highly motivated and driven, consistently aiming to achieve beyond the standard expectations. They set ambitious goals and work diligently to meet them, balancing their drive for success with personal well-being. Their efforts result in meaningful accomplishments, but they also know when to step back and avoid overextending themselves. **Example:** Emily, a talented baker, enjoys experimenting with new recipes and perfecting her craft. She often spends extra time refining her pastries to ensure they meet her high standards, but she still makes time for her family and friends. Her ambition to improve her skills is balanced with a healthy social life and self-care.
+The overachiever is eager and driven and always aims beyond what is expected. They set ambitious goals and work hard to meet them, balancing their drive with care for themselves. Their efforts bring real achievements, and they also know when to step back and not stretch themselves too far. **Example:** Qazima, a gifted baker, loves trying new recipes and perfecting her craft. She often spends extra time refining her pastries to meet her own high standards, but she still makes time for her family and friends. Her wish to better her skill is balanced by a healthy life among others and care for herself.
 
 ### Impulse
 
-The individual becomes more focused on achieving success, constantly pushing themselves to meet increasingly high goals. They often take on more responsibilities than necessary, fearing failure or inadequacy if they don’t continue to excel. While they still function well, their ambition starts to cause mild stress or fatigue, and they may struggle to relax or enjoy activities outside of their work or goals. **Example:** Emily begins to accept more orders than she can comfortably handle, staying up late to complete elaborate cakes and pastries for her clients. She rarely takes time off, fearing that turning down orders will hurt her reputation. Although her business is thriving, Emily starts to feel fatigued and finds it harder to relax, even during her downtime.
+The overachiever grows more set on success and keeps pushing themselves toward ever higher goals. They often take on more than they need to, afraid of failing or falling short if they stop excelling. They still manage well, but their ambition begins to bring mild strain or weariness, and they struggle to rest or enjoy anything outside their work and their aims. **Example:** Qazima begins to take more orders than she can comfortably manage and stays up late finishing elaborate cakes and pastries for her customers. She seldom takes a day off, afraid that turning down orders will hurt her name. Her trade is thriving, but she begins to feel worn out and finds it harder to rest, even when she is free.
 
 ### Disorder
 
-As overachievement intensifies, the individual becomes consumed by their need to excel, often sacrificing their well-being, relationships, and mental health to meet their goals. They may struggle with perfectionism, constantly feeling that their efforts are never good enough. This extreme drive can lead to burnout, exhaustion, and a lack of balance between personal and professional life, as the individual becomes trapped in a cycle of overworking and chasing success at any cost.
+As the drive deepens, the need to excel consumes the sufferer, and they give up their health, their friendships and their peace of mind to meet their goals. They struggle with perfectionism and always feel their efforts are not good enough. At this extreme they collapse, worn out, with no balance left between home and work, caught in a round of overwork and the chase for success at any cost.
 
 ### Physical Symptoms
 
-The individual may experience fatigue, stress-related illnesses, or insomnia due to their constant drive to overachieve. Their physical health often deteriorates as they neglect rest and self-care in pursuit of their goals.
+The constant drive to do more leaves the sufferer weary, sickly from strain, or sleepless. Their health declines as they neglect rest and care for themselves in pursuit of their goals.
 
 ### Intrusive Thoughts
 
-Persistent thoughts of needing to achieve more, fearing that anything less than perfection will result in failure. The individual may feel anxious when not working or pushing toward a new goal, unable to relax or enjoy downtime.
+Persistent thoughts of needing to do more, with a fear that anything short of perfection means failure. The sufferer grows anxious whenever they are not working or reaching for a new goal, and cannot rest or enjoy their free time.
 
 ### Emotional Distress
 
-The individual may feel constantly stressed, anxious, or frustrated by their inability to reach increasingly unattainable goals. They may experience feelings of inadequacy or guilt when they are not excelling, even when they are performing well by normal standards.
+The sufferer is always strained, anxious or frustrated at failing to reach goals that grow ever harder to reach. They feel inadequate or guilty whenever they are not excelling, even when by any ordinary measure they are doing well.
 
-**Example:** Emily’s drive to succeed has taken over her life. She works tirelessly in her bakery, never turning down an order, even if it means working through the night. Her friends and family no longer see her, and she hasn’t taken a day off in months. Emily’s constant pursuit of perfection leaves her physically and emotionally exhausted, and despite her success, she feels like she’s never doing enough. Her health begins to suffer, but she can’t bring herself to slow down, fearing that doing so will damage her business.
+**Example:** Qazima's drive to succeed has taken over her life. She works without rest in her bakery and never turns down an order, even if it means working through the night. Her friends and family no longer see her, and she has not taken a day off in months. Her constant chase after perfection leaves her worn out in body and spirit, and for all her success she feels she is never doing enough. Her health begins to suffer, but she cannot bring herself to slow down, afraid it will harm her trade.

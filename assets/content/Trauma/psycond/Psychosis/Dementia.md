@@ -8,28 +8,28 @@ data: {kind: disorder, icon: battlegear, templatePriority: 0, packFolder: disord
 sohl: {kbcat: psypsychosis, system: {category: impulse}}
 ---
 
-Dementia is a condition characterized by a decline in cognitive function, affecting memory, thinking, and behavior. Individuals with dementia may experience difficulties with everyday tasks, struggle to recall recent events, or have trouble recognizing familiar people or places. The condition progressively impairs their ability to live independently and can lead to significant emotional distress. Dementia is often associated with aging and can manifest in various forms, such as Alzheimer’s disease or vascular dementia.
+Dementia is the failing of the mind: memory, thought and behavior all slip away. A person with dementia struggles with everyday tasks, cannot recall what happened lately, and may not know familiar people or places. It slowly takes away their power to live on their own and brings great distress. It most often comes with old age, sometimes as a slow forgetting and sometimes after a stroke of the blood.
 
 ### Impulse
 
-In the early stages, the individual may begin to experience occasional memory lapses or confusion. They may forget recent conversations, misplace items, or have difficulty planning or organizing tasks. Despite these symptoms, they are often still able to function independently, though they may become frustrated or embarrassed by their forgetfulness.
+In the early stages, the sufferer has lapses of memory and spells of confusion now and then. They forget recent conversations, mislay things, or find it hard to plan or order their work. They can still manage on their own, but their forgetfulness frustrates or shames them.
 
-**Example:** Sir Robert, an aging lord, has started to forget the names of his vassals and occasionally misplaces important documents. He becomes irritated when he cannot recall the details of recent meetings and increasingly relies on his advisors to manage day-to-day affairs. Although still capable of overseeing his estate, his forgetfulness worries his family.
+**Example:** Sir Valdan, an aging lord, has begun forgetting the names of his vassals and now and then mislays important letters. It angers him when he cannot recall what was said at a recent council, and he leaves more and more of the daily business to his stewards. He can still run his estate, but his forgetfulness worries his family.
 
 ### Disorder
 
-As dementia progresses, the individual’s memory loss and cognitive decline become more pronounced. They may struggle to recognize familiar faces, get lost in familiar places, or become easily disoriented. Their ability to make decisions, solve problems, or communicate effectively deteriorates, leading to confusion, frustration, and anxiety. The individual may also experience mood swings, paranoia, or hallucinations, further straining their dealings with others.
+As dementia advances, the loss of memory and wits grows plain. The sufferer may not know familiar faces, gets lost in familiar places, or is easily bewildered. Their power to decide, to solve a problem or to make themselves understood fails, bringing confusion, frustration and anxiety. Their moods may swing, and they may grow suspicious or see things that are not there, straining their dealings with others further.
 
 ### Physical Symptoms
 
-Disorientation, difficulty with coordination, and challenges performing basic tasks, such as dressing or eating. The individual may appear agitated or restless due to their confusion and inability to find their way about.
+Disorientation, poor coordination, and trouble with plain tasks such as dressing or eating. The sufferer may seem agitated or restless, confused and unable to find their way.
 
 ### Intrusive Thoughts
 
-The individual may experience persistent confusion about time, place, or identity. They may struggle to recall important details from their life and feel frightened or lost in familiar surroundings. In some cases, paranoia or delusions may develop, causing them to believe others are trying to harm or deceive them.
+The sufferer is constantly confused about when and where they are, or who they are. They struggle to recall the great events of their own life and feel frightened or lost in familiar surroundings. Some grow suspicious or deluded and believe that others mean to harm or deceive them.
 
 ### Emotional Distress
 
-The individual may feel deep frustration, fear, and sadness as they become increasingly aware of their failing mind. They may withdraw from company, fearing embarrassment or judgment, and suffer from depression or anxiety as their condition worsens.
+The sufferer feels deep frustration, fear and sadness as they grow aware that their mind is failing. They withdraw from company for fear of shame or judgment, and sink into gloom or anxiety as the condition worsens.
 
-**Example:** Sir Robert’s dementia has advanced to the point where he no longer recognizes his own children. He becomes easily confused, wandering around his keep and asking for people who have long since passed. His once sharp mind has deteriorated, leaving him unable to make decisions or participate in conversations. When his servants try to assist him, he grows paranoid, accusing them of plotting against him. His family is heartbroken as they watch him slip further into confusion, yet Robert remains unaware of his declining mental state.
+**Example:** Sir Valdan's dementia has advanced until he no longer knows his own children. He is easily confused, wandering the halls of his keep and asking for people long dead. His once sharp mind has failed, and he can no longer decide anything or follow a conversation. When his servants try to help him, he grows suspicious and accuses them of plotting against him. His family is heartbroken as they watch him slip further into confusion, while he himself has no idea how far his mind has failed.

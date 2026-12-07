@@ -8,30 +8,30 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Seducer refers to an individual who uses charm, flirtation, and seduction as a means to manipulate, control, or gain power over others. This person is driven by a desire to be desired and admired, often thriving on the attention and affection of others. They view seduction as a game or tool to boost their ego and reinforce their sense of superiority. While they may appear charismatic and alluring, their interest in others is often shallow, focusing primarily on the power dynamic rather than genuine emotional connection.
+A seducer uses charm, flirtation and seduction to manipulate others, control them, or win power over them. They long to be desired and admired and thrive on others' attention and affection. They treat seduction as a game, or a tool to feed their pride and confirm their sense of superiority. They may seem magnetic and alluring, but their interest in others is shallow; what draws them is the power, not any true closeness.
 
 ### Quirk
 
-The individual is naturally charming and charismatic, often able to easily attract others' attention. They enjoy being admired and may flirt playfully, but they do not intentionally harm others or manipulate emotions. Their seductiveness is seen more as a social skill or talent that makes them popular in their circles. **Example:** Isabella, a local merchant, has a magnetic personality and enjoys the attention she receives from her customers. She flirts lightheartedly across the counter of her stall, but her intentions are not harmful. Her charm sells her goods, and she enjoys being admired, but she does not try to manipulate anyone.
+The seducer is charming and magnetic by nature and easily draws others' notice. They enjoy being admired and flirt in play, but they do not mean to harm anyone or toy with their feelings. Others see their allure more as a social gift that makes them well liked. **Example:** Vaeluani, a market trader, has a magnetic way about her and enjoys the notice her customers give her. She flirts lightly across the counter of her stall, but she means no harm. Her charm sells her goods, and she enjoys being admired, but she does not try to manipulate anyone.
 
 ### Impulse
 
-The individual begins to focus more on the thrill of seduction, seeking admiration and validation through romantic or sexual conquest. They may use their allure to gain favors or influence, enjoying the sense of power that comes from being desired. At this stage, their actions may lead to hurt feelings or misunderstandings, as they put their need for attention before the feelings of others. **Example:** Isabella starts to enjoy the power she feels when others are drawn to her. She flirts more intensely, knowing she can influence people's decisions, and begins to seduce clients to secure better deals. Though she doesn’t intend to cause harm, her growing need for admiration starts to affect her relationships, as some people feel used when they realize her attention is more about manipulation than genuine interest.
+The seducer begins to care more for the thrill of seduction and seeks admiration and approval through conquest in love or in bed. They use their allure to win favors or sway, enjoying the power of being desired. At this stage their acts cause hurt feelings and misunderstandings, since they put their need for attention before others' feelings. **Example:** Vaeluani begins to enjoy the power she feels when others are drawn to her. She flirts more boldly, knowing she can sway people's decisions, and begins to seduce customers to win better bargains. She means no harm, but her growing need for admiration begins to sour her ties with people, some of whom feel used when they see that her attention is manipulation rather than true interest.
 
 ### Disorder
 
-As seduction becomes an obsessive tool for validation and power, the individual becomes a **seductive narcissist.** They thrive on the act of seduction, not out of desire for emotional connection, but for the control and dominance it gives them over others. They may repeatedly engage in romantic or sexual conquests without regard for the emotional consequences, leaving a trail of manipulated, hurt, or discarded individuals. Their behavior becomes emotionally harmful, as they use others solely for ego gratification, often showing little remorse or empathy for the impact of their actions.
+As seduction becomes an obsessive means of winning approval and power, the sufferer becomes a **seductive narcissist.** They thrive on seduction itself, not for any closeness but for the control and mastery it gives them over others. They go from conquest to conquest in love and in bed with no regard for the hearts they break, leaving a trail of people manipulated, hurt or cast aside. Their conduct does real harm, since they use others only to feed their pride, and they show little remorse or feeling for what they do.
 
 ### Physical Symptoms
 
-The individual may experience tension or restlessness when they are not the center of attention or when their seduction attempts fail. The constant need for admiration can lead to emotional highs and lows, depending on their level of control over others.
+The sufferer grows tense or restless when they are not the center of attention or when their attempts at seduction fail. Their constant need for admiration sends their spirits soaring and plunging with the measure of their control over others.
 
 ### Intrusive Thoughts
 
-Persistent thoughts about maintaining control, being admired, and gaining the upper hand through seduction. The individual may constantly strategize how to keep others under their influence or seek new targets for their seductive power.
+Persistent thoughts of keeping control, being admired, and gaining the upper hand through seduction. The sufferer is always scheming how to keep others under their sway or seeking new targets for their power.
 
 ### Emotional Distress
 
-The individual may feel frustration or emptiness when they are not able to seduce or manipulate others. Their self-worth becomes tied to their ability to control and dominate through attraction, leading to dissatisfaction when relationships don’t offer the level of control they desire.
+The sufferer feels frustrated or empty when they cannot seduce or manipulate others. Their sense of their own worth becomes bound to their power to control and master others through attraction, and they are discontented whenever a bond does not give them the control they want.
 
-**Example:** Isabella’s need for power through seduction has taken over her life. She constantly flirts with and seduces noblemen and wealthy clients, not because she wants a relationship but because she craves the power it gives her. She discards her lovers as soon as she no longer finds them useful, leaving them confused and hurt. Isabella enjoys the game of manipulation, seeing others' affection as proof of her superiority. However, her reputation begins to suffer as word spreads of her manipulative behavior, isolating her as she continues to seek out new conquests.
+**Example:** Vaeluani's need for power through seduction has taken over her life. She flirts with and seduces noblemen and wealthy customers without end, not because she wants a bond but because she craves the power it gives her. She casts her lovers aside as soon as they are no longer useful, leaving them bewildered and hurt. She enjoys the game of manipulation and takes others' affection as proof of her superiority. But her name begins to suffer as word of her manipulation spreads, and she is left alone as she goes on seeking new conquests.

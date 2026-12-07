@@ -8,19 +8,19 @@ data: {kind: physcond, icon: battlegear, templatePriority: 0, packFolder: trauma
 sohl: {kbcat: physdisability, system: {category: impediment}}
 ---
 
-Chronic Fatigue Syndrome (CFS) is a debilitating condition characterized by persistent and overwhelming fatigue that is not relieved by rest. Those afflicted find even simple tasks exhausting, and their energy levels are constantly depleted.
+Chronic Fatigue Syndrome (CFS) is a crushing weariness that rest does not lift. A person with it finds even simple tasks exhausting, and their strength is always spent.
 
 ### Impediment
 
-Constant feelings of tiredness and lack of energy, even after a full night’s rest. Individuals may struggle to complete daily tasks and often require frequent breaks to manage their fatigue. **Example:** Merchant Alaric finds himself increasingly fatigued after a day in the marketplace. Once lively and energetic, he now struggles to keep up with the demands of his trade, often needing to sit and rest, despite the relatively simple nature of his work.
+Constant tiredness and lack of energy, even after a full night's sleep. The sufferer struggles to finish the day's work and needs frequent rests to get through it. **Example:** The merchant Tharkas tires more and more after a day in the market. Once lively and quick, he now struggles to keep up with his trade and often has to sit and rest, though the work itself is light.
 
 ### Debility
 
-In addition to impulse intensity behaviors: Severe and debilitating exhaustion that makes even basic activities, such as walking or carrying out routine tasks, feel insurmountable. The individual may be bedridden or require significant assistance in daily life, with the condition severely impacting their ability to function.
+In addition to impulse intensity behaviors: Exhaustion so severe that walking or the plainest daily chore seems beyond the sufferer. They may be confined to bed or need a great deal of help to live day to day.
 
 ### Physical Symptoms
 
-Persistent and profound fatigue, muscle and joint pain, headaches, sleep disturbances, and difficulty concentrating (often referred to as "brain fog"). Even minimal physical or mental exertion can lead to a significant worsening of symptoms.
+Persistent and profound fatigue, muscle and joint pain, headaches, poor sleep, and trouble thinking clearly, a fog that settles over the mind. The least effort of body or mind can make every symptom much worse.
 
 ### Intrusive Thoughts
 
@@ -28,6 +28,6 @@ Constant worries about never feeling well again, fear of being seen as weak or l
 
 ### Emotional Distress
 
-Overwhelming feelings of frustration, hopelessness, and sadness due to the chronic and unrelenting nature of the condition. The individual may experience social withdrawal and isolation, feeling disconnected from others who cannot fully understand the severity of their fatigue.
+The weariness never lets up, and it brings frustration, hopelessness and sadness. The sufferer withdraws from company and feels cut off from people who cannot grasp how tired they are.
 
-**Example:** Lady Isolde, once active and engaged in her household and community, now spends most of her days in bed, her body too weary to move. Even small tasks, like dressing or eating, leave her exhausted. The constant fatigue weighs heavily on her spirit, leading her to withdraw from the company of others, plagued by fears of never regaining her strength and losing her place in the world.
+**Example:** Lady Valena once ran her household and took her part in the life of her town; now she spends most of her days in bed, too weary to move. Dressing or eating exhausts her. The endless fatigue weighs on her spirit, and she keeps away from company, afraid she will never regain her strength and will lose her place in the world.

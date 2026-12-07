@@ -8,30 +8,30 @@ data: {kind: disorder, icon: battlegear, templatePriority: 0, packFolder: disord
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Optimism is a positive outlook on life, characterized by the expectation that good things will happen and that challenges can be overcome. While generally seen as a healthy and beneficial trait, optimism can vary in intensity and, in extreme cases, can lead to unrealistic expectations and poor decision-making.
+Optimism is a hopeful view of life: the optimist expects good things to happen and trusts that hardships can be overcome. It is usually a healthy, helpful trait, but it varies in strength, and at its extreme it breeds false hopes and bad decisions.
 
 ### Quirk
 
-The individual maintains a positive and hopeful attitude, believing that things will generally turn out well. They tend to focus on the bright side of situations, which helps them cope with stress and setbacks. This trait typically enhances well-being and social relationships. **Example:** Emma tends to see the silver lining in every situation. Even when things don't go as planned, she remains confident that everything will work out in the end. Her positive attitude lifts the spirits of those around her, making her a source of encouragement for her friends and family.
+The optimist keeps a cheerful, hopeful spirit and believes things will mostly turn out well. They look on the bright side, which helps them bear strain and setbacks. The trait usually does them good and makes them pleasant company. **Example:** Yesera sees the good side of everything. Even when things do not go to plan, she stays sure that all will come right in the end. Her cheer lifts the spirits of those around her, and her friends and family turn to her for encouragement.
 
 ### Impulse
 
-The individual’s optimism becomes more pronounced, leading them to consistently overlook potential risks or downsides. They may dismiss warnings or concerns from others, believing that everything will work out regardless of the circumstances. This level of optimism can lead to impulsive decisions and unpreparedness for challenges. **Example:** Emma decides to invest her savings into a new business venture, convinced that it will be an instant success despite the obvious risks. When her friends express concern, she brushes them off, insisting that her positive outlook will ensure everything goes smoothly. She moves forward with the plan, without fully considering the potential pitfalls.
+The optimism grows stronger, and the optimist begins to overlook risks and drawbacks as a matter of course. They brush off others' warnings and worries, sure that everything will work out whatever happens. At this level their optimism leads them into rash decisions and leaves them unready for hardship. **Example:** Yesera decides to stake her savings on a new trading venture, sure it will succeed at once despite the plain risks. When her friends voice their worry, she waves them off, insisting that her hopeful outlook will see it through. She goes ahead with the plan without weighing what could go wrong.
 
 ### Disorder
 
-At this extreme level, the individual’s optimism becomes detached from reality, leading to delusional or reckless behavior. They may engage in risky activities without considering the consequences, assuming that everything will turn out fine no matter the odds. This excessive optimism can result in significant harm to themselves and others, as they fail to acknowledge or prepare for potential negative outcomes.
+At this extreme level, the sufferer's optimism loses touch with the world as it is, and they act on delusions or recklessly. They plunge into risky ventures without weighing what may follow, sure that all will turn out well whatever the odds. Their optimism does real harm to themselves and others, since they will not see or prepare for anything going wrong.
 
 ### Physical Symptoms
 
-The physical manifestations might include a heightened state of excitement or energy during risky endeavors, a lack of stress response even in dangerous situations, and potential exhaustion or burnout from consistently overcommitting to optimistic goals.
+The sufferer is keyed up and excited in risky ventures, shows no alarm even in danger, and may wear themselves out by always promising more than hope can deliver.
 
 ### Intrusive Thoughts
 
-Persistent thoughts that everything will work out perfectly, regardless of evidence to the contrary. The individual may believe they are immune to failure or misfortune, leading them to ignore important warnings or advice.
+Persistent thoughts that everything will work out perfectly, whatever the evidence. The sufferer believes they cannot fail or meet misfortune, and so ignores important warnings or advice.
 
 ### Emotional Distress
 
-While the individual may initially feel euphoric or invincible, repeated failures or setbacks may eventually lead to deep disappointment, frustration, and confusion. The gap between their optimistic expectations and reality can cause significant emotional turmoil when their unrealistic beliefs are challenged.
+At first the sufferer may feel elated or unbeatable, but failure after failure brings in the end deep disappointment, frustration and bewilderment. The gap between their hopes and the world as it is throws them into turmoil whenever their false beliefs are tested.
 
-**Example:** Emma’s optimism has spiraled out of control. She embarks on a series of increasingly risky ventures, each time ignoring the advice and warnings of those around her. When faced with the mounting consequences of her actions—financial loss, damaged relationships, and physical exhaustion—she remains convinced that everything will miraculously resolve itself. Her inability to recognize the severity of her situation leads to a downward spiral, as her overconfidence and reckless behavior begin to take a serious toll on her life.
+**Example:** Yesera's optimism has spiraled out of control. She throws herself into one ever riskier venture after another, ignoring the advice and warnings of those around her each time. Faced with what her acts have cost her (lost money, broken friendships and utter weariness), she stays sure everything will right itself as if by a miracle. She cannot see how grave her plight is, and she falls further and further, as her overconfidence and recklessness take a heavy toll on her life.

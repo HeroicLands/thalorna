@@ -8,30 +8,30 @@ data: {kind: disorder, icon: battlegear, templatePriority: 0, packFolder: disord
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Irresponsible refers to an individual’s tendency to neglect duties, obligations, or consequences in favor of immediate gratification, avoidance, or lack of care. Irresponsible people often fail to fulfill their commitments or make decisions that negatively impact themselves and others due to their lack of consideration. While occasional lapses in responsibility can be harmless, chronic irresponsibility can lead to personal, social, or financial challenges.
+An irresponsible person neglects duties, promises and consequences for the pleasure of the moment, to dodge a chore, or simply from not caring. They fail to keep their word, or decide in ways that harm themselves and others, because they do not think things through. An occasional lapse does little harm, but lasting irresponsibility brings trouble at home, with others and with money.
 
 ### Quirk
 
-The individual may occasionally overlook minor responsibilities or take a more laid-back approach to obligations. Their tendency to be less detail-oriented may cause small mistakes, but these lapses do not significantly harm their relationships or tasks. They are generally able to course-correct and fulfill important duties. **Example:** Lord Henry is known to be relaxed when it comes to managing minor household tasks, sometimes forgetting to attend to less urgent matters. However, when it comes to significant decisions or issues, he steps up and ensures everything is properly handled. His mild irresponsibility is seen as a casual attitude rather than neglect.
+The irresponsible person now and then lets a small duty slide or takes an easygoing view of what they owe. Being less careful of detail, they make small mistakes, but these lapses do little harm to their friendships or their work. They can usually set things right and see to what matters. **Example:** Lord Taldor is known to be easygoing about the small affairs of his household and sometimes forgets less urgent matters. When it comes to great decisions or real trouble, though, he steps up and sees that everything is properly handled. His mild irresponsibility is taken for an easy manner rather than neglect.
 
 ### Impulse
 
-The individual begins to consistently neglect responsibilities or make decisions that impact others negatively due to a lack of planning or accountability. They may prioritize short-term pleasures over long-term obligations and often leave important tasks unfinished. Their behavior causes frustration for those who rely on them, though they still function and occasionally manage to meet their duties. **Example:** Lord Henry increasingly forgets important meetings or estate matters, choosing instead to focus on hunting or social events. His advisors begin to notice a pattern of neglect when it comes to his responsibilities, and while Henry still completes some of his duties, his inconsistent focus causes confusion and delays in estate management.
+The irresponsible person begins to neglect their duties as a habit, or decides in ways that harm others for want of planning or of answering for what they do. They put short-lived pleasures before lasting duties and often leave important tasks unfinished. Those who rely on them grow frustrated, though they still manage and now and then meet their duties. **Example:** Lord Taldor more and more often forgets important meetings or matters of the estate and goes hunting or feasting instead. His stewards begin to see a habit of neglect, and though he still does some of his duties, his fitful attention brings confusion and delay to the running of the estate.
 
 ### Disorder
 
-As irresponsibility intensifies, the individual frequently abandons their duties, makes reckless decisions without regard for the consequences, and neglects the needs of others. Their actions lead to ongoing personal or financial crises, as they fail to manage their commitments. This level of irresponsibility causes severe harm to relationships, finances, or personal well-being, as the individual repeatedly ignores the repercussions of their behavior.
+As irresponsibility deepens, the sufferer often abandons their duties, decides recklessly without a thought for what follows, and neglects the needs of others. Their acts bring crisis after crisis on themselves and their household, since they never keep their promises. At this level the harm to their friendships, their purse and their welfare is grave, as they ignore again and again what their conduct costs.
 
 ### Physical Symptoms
 
-The individual may experience stress or anxiety when their irresponsibility leads to serious consequences, such as financial hardship or strained relationships. They may become overwhelmed by the fallout of their actions but remain unable to take responsibility.
+The sufferer grows strained or anxious when their irresponsibility brings grave results, such as want or broken friendships. They are overwhelmed by what their acts have brought down on them, yet still cannot take responsibility.
 
 ### Intrusive Thoughts
 
-Persistent thoughts of avoiding duties or ignoring obligations. The individual may rationalize their behavior, believing that consequences will not be severe, or they may prioritize their own desires over long-term commitments.
+Persistent thoughts of avoiding duties or ignoring obligations. The sufferer explains away their conduct, telling themselves the results will not be grave, or puts their own wishes before lasting commitments.
 
 ### Emotional Distress
 
-The individual may experience guilt or regret when their irresponsibility causes harm, but they struggle to change their behavior. Over time, they may become apathetic or detached, accepting their pattern of neglect as normal, even as it damages their life and the lives of those around them.
+The sufferer feels guilt or regret when their irresponsibility does harm, but they struggle to change. In time they grow indifferent or distant and accept their neglect as ordinary, even as it damages their life and the lives of those around them.
 
-**Example:** Lord Henry has become completely irresponsible, neglecting his estate’s finances, ignoring urgent matters, and spending lavishly on parties and personal indulgences. His advisors struggle to maintain the estate in his absence, and his reckless spending leads to growing debts. When confronted, Henry dismisses the problems, choosing to continue his carefree lifestyle rather than face the consequences of his actions. His irresponsibility begins to alienate his family and damage the estate’s future, but he remains indifferent, leaving others to deal with the fallout.
+**Example:** Lord Taldor has become wholly irresponsible, neglecting his estate's accounts, ignoring urgent matters, and spending lavishly on parties and his own pleasures. His stewards struggle to keep the estate going without him, and his reckless spending piles up debt. When confronted, he waves the troubles away and goes on with his carefree life rather than face what his acts have brought. His irresponsibility begins to drive away his family and endanger the estate's future, but he stays indifferent and leaves others to clean up after him.

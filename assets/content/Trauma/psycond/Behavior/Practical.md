@@ -8,30 +8,30 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Practical refers to an individual's focus on realistic, economical, and workable ways of solving problems or doing daily tasks. A practical person chooses what works best in a given situation, often favoring simplicity and utility over abstract thinking or emotional considerations. They are grounded, action-oriented, and focused on tangible results. While practicality can lead to effective solutions, it may sometimes come across as too rigid or dismissive of creative or emotional aspects.
+A practical person looks for the realistic, thrifty, workable way to solve a problem or do the day's work. They choose whatever works best in the moment, preferring the simple and the useful to airy notions or the pull of feeling. They are grounded, ready to act, and intent on plain results. Practicality yields answers that work, but it can come across as rigid, or as scornful of invention and of feeling.
 
 ### Quirk
 
-The individual takes a grounded, no-nonsense approach to tasks, focusing on the most effective and straightforward solutions. They are quick and reliable, and they solve problems with minimal fuss. They are the ones people call on when something simply needs doing. **Example:** Rowan, a carpenter in the village, is known for his practical approach to building. He focuses on using durable materials and straightforward designs that are easy to construct and maintain. When a house in the village needs repair, Rowan quickly sees what needs to be done and makes the simplest fix that will hold, and he does it well.
+The practical person takes a grounded, no-nonsense approach to their work and goes for the plainest answer that works. They are quick and reliable and solve problems with little fuss. They are the ones people call on when something simply needs doing. **Example:** Vethwin, a village carpenter, is known for his practical way of building. He uses lasting timber and plain designs that are easy to build and keep up. When a house in the village needs mending, he sees at once what must be done and makes the simplest repair that will hold, and he does it well.
 
 ### Impulse
 
-The individual becomes more focused on practicality, occasionally overlooking more creative or nuanced solutions in favor of what's easiest or quickest. While their practical mindset continues to produce results, it may lead them to dismiss emotional or aesthetic considerations that others might find important. Their strong preference for the plain and quick can make them seem inflexible or overly pragmatic, causing tension with those who value more creative or emotional approaches. **Example:** Rowan's practicality becomes more pronounced as he starts to disregard anything he considers unnecessary. When a villager asks for decorative touches on a piece of furniture, Rowan refuses, insisting that only the functional aspects matter. While his work remains sturdy and dependable, some villagers feel that Rowan’s focus on function comes at the expense of artistry, and they wish he would put more care into making things aesthetically pleasing as well.
+The practical person grows more set on the practical and now and then passes over a more inventive or subtle answer for whatever is easiest or quickest. Their practical bent still gets results, but it leads them to brush aside matters of feeling or beauty that others care about. Their strong liking for the plain and the quick makes them seem stiff or too hard-headed, and they fall out with those who value invention or feeling. **Example:** Vethwin's practicality grows plainer as he begins to scorn anything he thinks needless. When a villager asks for carved touches on a piece of furniture, he refuses, insisting that only the use of a thing matters. His work stays sturdy and dependable, but some villagers feel that his care for use comes at the cost of craft, and they wish he would take more pains to make things handsome as well.
 
 ### Disorder
 
-As practicality intensifies, the individual may become rigid in their approach, focusing solely on what is functional and dismissing any considerations beyond pure use. They may refuse to entertain creative ideas or emotional factors, viewing them as distractions from the "real" task at hand. Their excessive focus on practicality can cause them to come across as cold, unimaginative, or unfeeling, as they put results before people or imagination. This rigid practicality can lead to conflicts, especially when others feel their ideas or feelings are being ignored or undervalued.
+As practicality deepens, the sufferer grows rigid, caring only for what is useful and brushing aside everything beyond plain use. They refuse to hear inventive ideas or matters of feeling, seeing them as distractions from the "real" task. Their single-minded practicality makes them seem cold, unimaginative or unfeeling, since they put results before people or imagination. Quarrels follow, especially when others feel their ideas or feelings are ignored or undervalued.
 
 ### Physical Symptoms
 
-The individual may feel tension or stress from their constant focus on getting things done, especially if they encounter tasks that require creativity or emotional sensitivity, which they may find difficult to handle.
+The sufferer is tense or strained from always pressing to get things done, above all when a task calls for invention or a feel for others, which they find hard to manage.
 
 ### Intrusive Thoughts
 
-Persistent thoughts of needing to put function first, dismissing anything that doesn’t serve an immediate, practical purpose. They may view creative or emotional aspects as wasteful or irrelevant.
+Persistent thoughts of needing to put use first and scorn anything that serves no plain, immediate purpose. The sufferer sees invention and feeling as waste or beside the point.
 
 ### Emotional Distress
 
-The individual may struggle to connect with others on an emotional level, as their focus on practicality leads them to overlook or undervalue feelings and relationships. This can lead to feelings of isolation or frustration, as others may view them as too rigid or unfeeling.
+The sufferer struggles to draw close to others, since their practicality leads them to overlook or undervalue feelings and friendships. They grow lonely or frustrated, as others see them as too rigid or unfeeling.
 
-**Example:** Rowan’s practicality has now hardened into rigidity. He refuses to take on any projects that involve creative designs, insisting that decoration is a waste of time and materials. When a villager asks for a special piece of furniture for a wedding, Rowan dismisses the request, saying that a simple table will do the job just as well. His cold, no-nonsense attitude starts to alienate his clients, who feel that he cares only about functionality and nothing about personal significance or beauty. Rowan’s rigid practicality has made him an excellent craftsman, but his refusal to consider anything beyond utility begins to hurt his relationships in the village.
+**Example:** Vethwin's practicality has hardened into rigidity. He refuses any work that involves ornament, insisting that decoration is a waste of time and timber. When a villager asks for a special piece of furniture for a wedding, he waves the request away, saying a plain table will serve just as well. His cold, no-nonsense manner begins to drive away his customers, who feel he cares only for use and not at all for what a thing means to them or for its beauty. His rigid practicality has made him an excellent craftsman, but his refusal to think of anything beyond use begins to cost him his standing in the village.

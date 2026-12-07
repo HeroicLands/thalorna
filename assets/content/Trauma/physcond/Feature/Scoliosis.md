@@ -8,19 +8,19 @@ data: {kind: physcond, icon: battlegear, templatePriority: 0, packFolder: trauma
 sohl: {kbcat: physfeature, system: {category: debility}}
 ---
 
-Scoliosis is a condition where the spine curves abnormally to the side, often forming an "S" or "C" shape. This spinal curvature can cause physical discomfort, visible deformity, and, in severe cases, complications with movement, posture, and even breathing. Individuals with scoliosis must manage the condition through physical adaptation and assistance from others.
+Scoliosis is a sideways bend of the spine, often into an "S" or "C" shape. The bent spine brings discomfort and a visible crookedness, and in severe cases it hampers movement, posture and even breathing. A person with scoliosis manages by changing how they move and work, and with the help of others.
 
 ### Impediment
 
-Mild to moderate curvature of the spine, resulting in a visible asymmetry of the shoulders, hips, or back. The individual may experience occasional discomfort, muscle strain, or stiffness, but can still perform most tasks with minimal difficulty. **Example:** Apprentice mason Aldred notices his back aching after long hours of work. His shoulders appear slightly uneven, but the discomfort is manageable with rest and stretching. Though his posture is not perfect, he continues to work efficiently, compensating for the mild curve in his spine.
+Mild to moderate curvature of the spine, so the shoulders, hips or back sit visibly uneven. The sufferer has some discomfort, strained muscles or stiffness now and then, but can still do most tasks with little trouble. **Example:** The apprentice mason Urnath finds his back aching after long hours of work. His shoulders sit a little uneven, but rest and stretching keep the ache in check. His posture is not perfect, but he still works well, making up for the mild bend in his spine.
 
 ### Debility
 
-The spinal curvature becomes more pronounced, leading to significant physical limitations and visible deformity. The individual may struggle with mobility, posture, and balance, experiencing chronic pain and stiffness. Severe cases can affect lung function and overall movement.
+The bend in the spine grows sharper, plainly misshaping the body and limiting what it can do. The sufferer struggles to move, stand straight and keep their balance, and lives with constant pain and stiffness. In severe cases it hampers the lungs and every movement.
 
 ### Physical Symptoms
 
-A visibly curved spine, uneven shoulders and hips, chronic back pain, stiffness, difficulty standing for long periods, and restricted movement. In severe cases, the rib cage may press against the lungs, making breathing difficult.
+A visibly curved spine, uneven shoulders and hips, chronic back pain, stiffness, difficulty standing for long periods, and restricted movement. In severe cases, the ribs press on the lungs and make breathing hard.
 
 ### Intrusive Thoughts
 
@@ -28,6 +28,6 @@ Anxiety about worsening deformity, fear of losing the ability to move freely, an
 
 ### Emotional Distress
 
-Frustration, embarrassment, and sadness over the visible changes to their body and the physical limitations scoliosis imposes. The individual may withdraw from social activities due to the discomfort and self-consciousness about their appearance.
+Frustration, embarrassment and sadness at how their body has changed and at the limits scoliosis sets. The sufferer withdraws from company, sore and ashamed of how they look.
 
-**Example:** Lady Eleanor’s once graceful posture is now severely altered by scoliosis. Her spine curves sharply, causing her constant pain and making it difficult to walk or stand for long periods. The visible deformity draws unwanted attention, and she retreats from social gatherings, fearing judgment and struggling to cope with her limited mobility.
+**Example:** Lady Solmere once carried herself with grace; now scoliosis has bent her badly. Her spine curves sharply, giving her constant pain and making it hard to walk or stand for long. Her crooked back draws unwanted stares, and she keeps away from gatherings, fearing judgment and struggling with how little she can now move.

@@ -8,30 +8,30 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Calm refers to an individual's ability to remain composed, steady, and peaceful in the face of stress, conflict, or adversity. A calm person is able to handle difficult situations with poise and patience, rarely reacting impulsively or emotionally. This trait allows them to think clearly and make rational decisions, even under pressure. However, extreme calmness can sometimes lead to emotional detachment or a lack of urgency when action is needed.
+A calm person stays composed, steady and at peace through strain, conflict and hardship. They meet a hard moment with poise and patience and seldom act on impulse or in a rush of feeling. This lets them think clearly and decide sensibly, even under pressure. Calm taken to the extreme, though, can turn into coldness, or a want of haste when haste is needed.
 
 ### Quirk
 
-The individual remains composed in stressful or challenging situations, providing stability and reassurance to those around them. They can handle conflicts and difficulties without becoming overwhelmed or reactive, making thoughtful and measured decisions. Their calm steadies the people around them and helps them feel more secure. **Example:** Miriam, a village healer, maintains a steady composure even when treating seriously injured patients. During a sudden outbreak of illness, she calmly assesses each case, deciding whom to treat first and administering remedies without rushing or panicking. Her calmness reassures the sick and their families, allowing them to trust her judgment even in a crisis.
+The calm person keeps their composure when things are hard or frightening, and steadies and reassures the people around them. They handle quarrels and troubles without being overwhelmed or flying off, and decide with thought and measure. Their calm steadies the people around them and helps them feel more secure. **Example:** Ulwen, a village healer, keeps her composure even with the gravely wounded. When a sickness sweeps through the village, she calmly looks at each case, decides whom to treat first, and gives her remedies without hurry or panic. Her calm reassures the sick and their families, and they trust her judgment even in the worst of it.
 
 ### Impulse
 
-The individual becomes more focused on staying calm, sometimes to the point where they may seem indifferent or lacking concern for urgent situations. Their calmness keeps them composed, but others may read it as an unfitting lack of urgency or sympathy. This frustrates the people who depend on them, who may feel that the individual does not see how serious the situation is or does not care enough. **Example:** Miriam’s calm demeanor persists even in moments that require swift action. When a young boy with a high fever is brought to her, Miriam remains steady but shows no change in pace or tone. The child’s parents grow anxious, perceiving Miriam’s calm as a lack of concern for their son’s condition. Although she administers the treatment effectively, her measured response causes the family to worry that she isn’t taking the situation seriously enough.
+The calm person becomes more intent on staying calm, sometimes so much that they seem indifferent or unconcerned when a matter is urgent. Their calm keeps them composed, but others may read it as an unfitting lack of urgency or sympathy. This frustrates the people who depend on them, who feel that the calm person does not see how serious things are or does not care enough. **Example:** Ulwen stays calm even when swift action is called for. When a young boy with a high fever is brought to her, she stays steady and changes neither her pace nor her tone. The child's parents grow anxious and take her calm for a lack of concern for their son. She treats him well, but her measured manner leaves the family afraid that she is not taking his sickness seriously enough.
 
 ### Disorder
 
-As calmness intensifies, the individual may become emotionally detached, showing neither sympathy nor warmth. Those who depend on them feel unsupported, even though the individual means only to stay composed, and they come to feel they are being treated like tasks rather than people. In a crisis this coldness breeds distrust and frustration, as those around them feel alienated or uncared for.
+As calm deepens, the sufferer grows cold and distant, showing neither sympathy nor warmth. Those who depend on them feel unsupported, though the sufferer means only to stay composed, and they come to feel they are being treated like tasks rather than people. In a crisis this coldness breeds distrust and frustration, as those around them feel shut out or uncared for.
 
 ### Physical Symptoms
 
-The individual may appear emotionally distant, attending purely to the task in hand while neglecting the comfort that others need from them. Their emotional detachment may lead to complaints of coldness or indifference.
+The sufferer seems remote, intent only on the task in hand and neglecting the comfort others need from them. Others complain of their coldness or indifference.
 
 ### Intrusive Thoughts
 
-Persistent thoughts of keeping their composure and their dignity, even at the cost of comfort or sympathy for others. The individual may feel that showing emotion would be improper or a sign of weakness.
+Persistent thoughts of keeping their composure and their dignity, even at the cost of comfort or sympathy for others. The sufferer feels that showing feeling would be improper or a sign of weakness.
 
 ### Emotional Distress
 
-The individual may feel emotionally disconnected from their work, believing they are doing their duty but unable to reach the people they serve. They may not notice the growing distance between themselves and others, which in time leaves them isolated or guilty.
+The sufferer feels cut off in spirit from their work, believing they are doing their duty but unable to reach the people they serve. They may not notice the growing distance between themselves and others, which in time leaves them isolated or guilty.
 
-**Example:** Miriam’s calmness has developed into a clinical detachment, and her patients now see her as cold and distant. When a family brings in their injured father, she treats his wounds efficiently but speaks curtly and without sympathy, instructing them to wait outside while she works. Her matter-of-fact tone and lack of reassurance make the family feel anxious and uncared for, as though their father’s life is just another task to be completed. Although Miriam believes she is being professional, her poor bedside manner alienates the villagers, and many start to avoid seeking her help unless absolutely necessary.
+**Example:** Ulwen's calm has hardened into a healer's cold detachment, and those she treats now find her cold and distant. When a family brings in their injured father, she dresses his wounds well but speaks curtly and without sympathy, telling them to wait outside while she works. Her flat tone and want of comfort leave the family anxious and uncared for, as though their father's life were just another task to finish. She believes she is simply doing her work properly, but her coldness drives the villagers away, and many stop seeking her help unless they truly must.

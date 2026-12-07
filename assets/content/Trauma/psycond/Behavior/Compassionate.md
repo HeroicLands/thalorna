@@ -8,30 +8,30 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Compassionate refers to an individual's deep sympathy and concern for the well-being of others. A compassionate person goes out of their way to help those in need, offering emotional support, care, and kindness. They are attuned to the suffering of others and are often motivated to alleviate that suffering, even at a personal cost. Compassion wins close friends, but extreme compassion can lead to self-neglect or burnout as the individual puts others' needs before their own.
+A compassionate person feels deep sympathy for others and cares about their welfare. They go out of their way to help those in need with comfort, care and kindness. They feel others' suffering keenly and are moved to ease it, even at a cost to themselves. Compassion wins close friends, but too much of it leads a person to neglect themselves or wear themselves out, putting everyone's needs before their own.
 
 ### Quirk
 
-The individual is kind-hearted and quick to offer help or comfort to those in need. They listen carefully, show sympathy, and act thoughtfully to support others. Their compassion is balanced, allowing them to care for others without overwhelming themselves. **Example:** Sister Margaret, a nun in the village convent, is known for her gentle, caring nature. When villagers come to her seeking counsel or support, she listens patiently and offers heartfelt advice. She visits the sick regularly, providing both spiritual and physical comfort. Her compassion makes her well-loved by the community, as she is always there to lend a hand or a kind word when needed.
+The compassionate person is kind-hearted and quick to offer help or comfort to anyone in need. They listen closely, show sympathy, and act with thought to support others. Their compassion is balanced, so they can care for others without overwhelming themselves. **Example:** Sister Tarlema, of the temple house in the village, is known for her gentle, caring nature. When villagers come to her for counsel or help, she listens patiently and gives heartfelt advice. She visits the sick often, bringing comfort to both body and spirit. Her compassion makes her loved by everyone, since she is always there with a helping hand or a kind word.
 
 ### Impulse
 
-The individual becomes more focused on helping others, sometimes putting others' well-being before their own needs. They may become emotionally involved in the suffering of others, feeling compelled to offer help even in situations where it is not their responsibility. Their selflessness, while admirable, may start to cause emotional strain as they take on more than they can handle. **Example:** Sister Margaret begins spending most of her time caring for the sick and troubled, often skipping meals and rest to attend to the needs of the villagers. She feels deeply for the suffering of others and cannot turn anyone away. While her devotion is appreciated, some of her fellow sisters worry that she is wearing herself thin, as she takes on more and more responsibility, leaving little time for her own spiritual and physical well-being.
+The compassionate person grows more intent on helping others and sometimes puts others' welfare before their own needs. They become caught up in others' suffering and feel driven to help even where it is not their place. Their selflessness is admirable, but it begins to strain them as they take on more than they can carry. **Example:** Sister Tarlema begins to spend most of her time caring for the sick and the troubled, often going without meals or rest to see to the villagers' needs. She feels for every sufferer and cannot turn anyone away. Her devotion is welcomed, but some of her fellow sisters worry that she is wearing herself thin, as she takes on more and more and leaves herself little time for her own prayers and her own health.
 
 ### Disorder
 
-As compassion intensifies, the individual may become completely absorbed in the suffering of others, neglecting their own needs and health in the process. They feel responsible for solving every problem they encounter, leading to physical and emotional burnout. This extreme level of compassion can also cause them to be easily manipulated by those who take advantage of their kindness. Their inability to refuse anyone can result in exhaustion, as they are constantly giving without receiving support in return.
+As compassion deepens, the sufferings of others swallow the sufferer whole, and they neglect their own needs and health. They feel bound to solve every trouble they meet, and wear out body and spirit. At this extreme they are easily used by those who take advantage of their kindness. Unable to refuse anyone, they are always giving and never receiving support in return, until they are exhausted.
 
 ### Physical Symptoms
 
-The individual may experience fatigue, headaches, or other stress-related symptoms due to overextending themselves in caring for others. Their health may begin to deteriorate as they neglect their own needs.
+The sufferer is weary, has headaches, or shows other signs of strain from stretching themselves too far in caring for others. Their health begins to fail as they neglect their own needs.
 
 ### Intrusive Thoughts
 
-Persistent thoughts of guilt or responsibility for the well-being of others, even when they are not in a position to help. They may feel as though they are failing if they cannot ease the suffering around them.
+Persistent thoughts of guilt or responsibility for the welfare of others, even when they cannot help. They feel they are failing if they cannot ease the suffering around them.
 
 ### Emotional Distress
 
-The individual may feel overwhelmed, anxious, or frustrated, as they take on the burdens of others without giving themselves time to rest. Their constant emotional involvement in others' problems leaves them emotionally drained, and they may struggle with feelings of helplessness when they cannot provide immediate relief.
+The sufferer feels overwhelmed, anxious or frustrated as they take on others' burdens without giving themselves time to rest. Their constant share in others' troubles drains them, and they feel helpless when they cannot bring relief at once.
 
-**Example:** Sister Margaret becomes consumed by her compassion for others, taking on the care of several sick villagers at once, often working through the night without rest. She refuses to leave anyone in need, even when her health begins to suffer. Her fellow sisters try to intervene, but Margaret feels guilty if she isn’t helping others constantly. Over time, her physical and emotional exhaustion grows, and she becomes overwhelmed by the weight of her responsibilities. Despite her best efforts, Sister Margaret can no longer sustain the level of care she provides, leaving her emotionally drained and physically unwell.
+**Example:** Compassion consumes Sister Tarlema; she takes on the care of several sick villagers at once and often works through the night without rest. She will not leave anyone in need, even as her own health begins to suffer. Her fellow sisters try to step in, but she feels guilty unless she is always helping someone. In time her weariness of body and spirit grows, and the weight of her duties overwhelms her. For all her efforts, she can no longer keep up the care she gives, and she is left drained and unwell.

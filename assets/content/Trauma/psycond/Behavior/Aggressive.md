@@ -8,34 +8,34 @@ data: {kind: disorder, icon: battlegear, templatePriority: 0, packFolder: disord
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Aggressive refers to a person’s tendency to respond to challenges, conflicts, or frustrations with hostility, dominance, or intimidation. Aggressive individuals often seek to assert control or power over others, sometimes through intimidation or force. This trait can sometimes carry them through a hard situation, but it risks alienating others and starting fights. In its most severe form, aggression can result in harmful actions and broken relationships.
+An aggressive person meets challenge, conflict and frustration with hostility, a show of dominance, or threats. They want to hold sway over others and will use fear or force to get it. The trait can carry them through a hard moment, but it drives people off and starts fights. At its worst, aggression ends in real harm and broken ties.
 
 ### Quirk
 
-Even at this stage, the individual is quick to resort to intimidation when confronted with difficulties or perceived threats. They are assertive, standing up for themselves and those around them, but often in a forceful or intimidating manner. While they generally manage to avoid physical confrontation, they rely on their strong presence and directness to overcome challenges, sometimes using fear or pressure to get their way. Despite their intimidating demeanor, they do not seek to harm others intentionally, though their approach may strain relationships.
+Even at this stage, the aggressive person is quick to intimidate when trouble or a seeming threat arises. They stand up for themselves and those around them, but forcefully and with an edge of menace. They usually stop short of blows, relying on a strong presence and blunt words to overcome a difficulty, and now and then on fear or pressure to get their way. For all their menace they do not mean to hurt anyone, though their manner may strain their friendships.
 
-**Example:** Alaric, a blacksmith, responds to difficulties with a stern and forceful attitude. When a customer attempts to haggle over a price, Alaric steps forward and looms over the man, his voice low and commanding. The customer, intimidated, agrees to pay the full amount. Alaric is not violent, but his looming usually gets him what he demands.
+**Example:** Zurgade, a blacksmith, meets every difficulty sternly and forcefully. When a customer tries to haggle over a price, he steps forward and looms over the man, his voice low and commanding. Cowed, the customer pays the full amount. Zurgade is not violent, but his looming usually gets him what he demands.
 
 ### Impulse
 
-The individual’s aggression becomes more pronounced, with frequent confrontations and a tendency to escalate minor issues into major conflicts. They now use aggression to dominate others as well as to settle disputes. Their quick temper and impatience lead to confrontations where they may verbally lash out or physically intimidate people around them. This increasingly hostile behavior causes tension and alienation as others start avoiding them, unsure of when they will overreact.
+The aggression grows plainer: the sufferer quarrels often and turns small matters into great ones. They now use aggression to master others as well as to settle disputes. Their quick temper and impatience lead to clashes in which they lash out with words or threaten with their body. People begin to avoid them, never sure when they will overreact, and tension follows them everywhere.
 
-**Example:** Alaric’s aggressive behavior intensifies, and he now reacts to small inconveniences with anger. When a fellow blacksmith suggests he might need help on a large order, Alaric snaps, slamming his tools onto the workbench and yelling about how he doesn’t need anyone’s advice. His reputation for forceful behavior makes others wary of interacting with him, and even his apprentices start to avoid asking questions for fear of triggering his temper.
+**Example:** Zurgade's aggression grows, and now small annoyances make him angry. When another smith suggests he might need help with a large order, he snaps, slams his tools onto the bench, and shouts that he needs no one's advice. His name for forcefulness makes others wary of dealing with him, and even his apprentices stop asking questions for fear of setting off his temper.
 
 ### Disorder
 
-At its extreme, aggression becomes violent and uncontrolled, with the individual showing little concern for the harm they cause. They may lash out both physically and emotionally, disregarding the feelings or safety of others. Their aggressive outbursts become more frequent and severe, leading to serious consequences for their relationships, reputation, and possibly their legal standing. This level of aggression often results in deep social isolation, as their violent behavior alienates everyone around them.
+At its extreme, the aggression turns violent and beyond control, and the sufferer cares little for the harm they do. They lash out with fists and with cruel words, careless of the feelings or safety of others. Their outbursts come more often and more fiercely, with grave results for their friendships, their good name, and perhaps their standing before the law. Their violence drives everyone away, and they end up deeply alone.
 
 ### Physical Symptoms
 
-The individual may experience intense physical reactions to anger, such as elevated heart rate, muscle tension, or shaking. They may clench their fists, raise their voice, or feel an uncontrollable urge to lash out physically.
+Anger grips the sufferer's body hard: a racing heart, tight muscles, shaking. They clench their fists, raise their voice, or feel an urge to strike out that they cannot master.
 
 ### Intrusive Thoughts
 
-Persistent thoughts of domination, revenge, or violence. The individual may become obsessed with perceived slights, replaying conflicts in their mind and fantasizing about overpowering or punishing those who wronged them.
+Persistent thoughts of domination, revenge, or violence. The sufferer broods over slights, real or imagined, replaying quarrels in their mind and dreaming of overpowering or punishing those who wronged them.
 
 ### Emotional Distress
 
-The individual may experience constant frustration, anger, or dissatisfaction, struggling to maintain emotional control. They may feel regret or shame after outbursts, though they are unable to stop the cycle of hostility and violence.
+The sufferer is always frustrated, angry or discontented and struggles to keep hold of their temper. They may feel regret or shame after an outburst, yet cannot break the round of hostility and violence.
 
-**Example:** Alaric’s aggression spirals into violent outbursts. During an argument over a faulty delivery, he strikes the delivery man in a fit of rage, knocking him to the ground. The villagers, once wary of his intimidating demeanor, now fear for their safety around him. His blacksmith shop, once thriving, becomes empty as customers refuse to deal with his unpredictable temper. Alaric no longer feels guilty for his actions and blames others for provoking him, growing more isolated as his violent behavior destroys his relationships and reputation.
+**Example:** Zurgade's aggression spirals into violence. In an argument over a bad delivery, he strikes the carter in a rage and knocks him to the ground. The villagers, once merely wary of his menace, now fear for their safety around him. His smithy, once busy, stands empty as customers refuse to deal with his unpredictable temper. He no longer feels any guilt and blames others for provoking him, growing more alone as his violence destroys his friendships and his good name.

@@ -8,26 +8,26 @@ data: {kind: disorder, icon: battlegear, templatePriority: 0, packFolder: disord
 sohl: {kbcat: psypsychosis, system: {category: impulse}}
 ---
 
-Megalomania is a condition characterized by an obsession with power, wealth, or superiority. Individuals with megalomania often believe they possess extraordinary abilities, influence, or a unique destiny, which leads them to act recklessly or make unreasonable decisions. This exaggerated self-perception can result in damaging consequences, particularly when their grandiosity overrides rational thought. Megalomania may manifest as a symptom in mental health conditions such as narcissistic personality disorder or delusional disorder.
+Megalomania is an obsession with power, wealth or superiority. The megalomaniac believes they have extraordinary gifts, great sway over others, or a destiny all their own, and so acts rashly and decides unwisely. Their swollen sense of themselves does real harm, above all when their grandeur drowns out reason. Megalomania often comes with other disorders of the mind, such as narcissism or a fixed delusion.
 
 ### Impulse
 
-The individual exhibits strong feelings of self-importance and entitlement, often believing they are destined for greatness or superior to others. They may make boastful claims and seek admiration and validation for their perceived brilliance. Though their actions may be viewed as arrogant or unreasonable by others, they still function in society and maintain some degree of control over their behavior. **Example:** Lord Marcus, the ruler of a small keep, believes he is destined to lead great military campaigns, even though his territory is modest. He often speaks of expanding his lands and expects other lords to seek his counsel, even though his experience in warfare is minimal. While his peers respect his title, they quietly dismiss his grandiose claims.
+The sufferer has a strong sense of their own importance and of what they are owed, and believes they are destined for greatness or stand above others. They boast and seek admiration and praise for their supposed brilliance. Others find them arrogant or unreasonable, but they still get along among people and keep some hold on how they act. **Example:** Lord Vargen, master of a small keep, believes he is destined to lead great campaigns, though his lands are modest. He talks often of widening his holdings and expects other lords to seek his counsel, though he has seen little of war. His peers respect his title but quietly dismiss his grand claims.
 
 ### Disorder
 
-As megalomania worsens, the individual becomes consumed by delusions of grandeur, which can lead to dangerous and reckless behavior. They may send others on ill-conceived missions, convinced of their infallibility, and when their plans fail, they refuse to take responsibility, blaming those around them. Their inability to accept mistakes damages their reputation and relationships, yet they remain blind to their shortcomings, still believing in their superiority.
+As megalomania worsens, delusions of grandeur consume the sufferer and drive them to dangerous, reckless acts. Sure that they cannot be wrong, they send others on ill-judged ventures, and when their plans fail they take no blame and turn it on those around them. Unable to admit a mistake, they damage their good name and their friendships, yet stay blind to their failings and sure of their own superiority.
 
 ### Physical Symptoms
 
-The individual may experience restlessness, excitement, or agitation when pursuing their grandiose plans. Lack of sleep or a hyperfocus on their ambitions may lead to exhaustion or irritability when they are questioned or challenged.
+Chasing their grand plans leaves the sufferer restless, excited or agitated. Lost sleep, or a mind fixed wholly on their ambitions, brings exhaustion, and they turn irritable when questioned or challenged.
 
 ### Intrusive Thoughts
 
-Persistent fantasies of greatness, such as winning decisive battles, outwitting rivals, or amassing influence far beyond their current standing. They may believe they are destined to become a dominant figure, even when reality contradicts these beliefs.
+Persistent fantasies of greatness, such as winning decisive battles, outwitting rivals, or gaining influence far beyond their present standing. They believe they are destined to rise above all others, even when the plain facts say otherwise.
 
 ### Emotional Distress
 
-Though they present as highly confident, the individual may experience anger or frustration when others do not recognize their greatness. Criticism or failure may result in emotional outbursts, and the individual may refuse to accept responsibility for their actions.
+The sufferer shows the world great confidence, but anger and frustration rise when others fail to see their greatness. Criticism or failure brings outbursts, and they will not take responsibility for what they have done.
 
-**Example:** Lord Marcus becomes convinced that he alone has the insight to capture a rival lord on the battlefield. Ignoring the advice of his seasoned commanders, he sends out a small force of veteran fighters, expecting them to execute his bold plan and capture the rival. However, the poorly conceived strategy results in a humiliating defeat, with many of his men either captured or killed. Rather than acknowledge his own tactical blunders, Marcus blames the warriors for their "lack of skill" and refuses to accept that his plan was flawed. His reputation as a leader begins to unravel, but he remains delusional, convinced that his brilliance will eventually be recognized despite the mounting evidence against him.
+**Example:** Lord Vargen becomes convinced that he alone sees how to take a rival lord captive in the field. Ignoring the advice of his seasoned captains, he sends out a small band of veterans and expects them to carry out his bold plan. The ill-made plan ends in a humiliating defeat, and many of his men are taken or killed. Rather than own his blunders, he blames the warriors for their "lack of skill" and refuses to admit his plan was flawed. His name as a leader begins to unravel, but he clings to his delusion, sure that his brilliance will one day be recognized however much the facts say otherwise.

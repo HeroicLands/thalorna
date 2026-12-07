@@ -8,34 +8,34 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Enthusiasm refers to an individual's lively, eager, and energetic attitude toward tasks, ideas, or experiences. An enthusiastic person approaches life with excitement and passion, often motivating and inspiring others around them. Their energy can carry a task forward and lift the spirits of those working beside them, though unchecked enthusiasm may sometimes lead to impulsive decisions or a lack of focus on important details.
+Enthusiasm is a lively, eager, energetic spirit toward tasks, ideas and new experiences. The enthusiastic person meets life with excitement and passion and often stirs and inspires those around them. Their energy carries a task forward and lifts the spirits of those working beside them, though unchecked enthusiasm can lead to rash decisions or a careless eye for important details.
 
 ### Quirk
 
-The individual takes up tasks eagerly and with evident passion. Their enthusiasm is contagious, and others take up the work with the same excitement. They temper their energy with thought, so that their passion goes into the task at hand.
+The enthusiastic person takes up tasks eagerly and with plain passion. Their enthusiasm is catching, and others take up the work with the same excitement. They temper their energy with thought, so that their passion goes into the task at hand.
 
-**Example:** Hugh, a young squire, eagerly follows his knight master to every battle and training session, excited to learn the ways of knighthood. He works diligently, always offering to help with tasks, whether it’s polishing armor or tending to the horses. Hugh’s enthusiasm is infectious, lifting the spirits of the knights around him, as his eagerness to serve reminds them of their own beginnings. His energy drives him to excel, but he remains focused on learning the discipline required to be a knight.
+**Example:** Thalmil, a young squire, eagerly follows his knight to every battle and every practice, excited to learn the ways of knighthood. He works hard and always offers to help, whether polishing armor or tending the horses. His enthusiasm lifts the spirits of the knights around him, since his eagerness to serve reminds them of their own beginnings. His energy drives him to excel, but he keeps his mind on learning the discipline a knight needs.
 
 ### Impulse
 
-The individual’s enthusiasm begins to intensify, sometimes leading them to act too quickly or dive into tasks without fully considering the details. While their energy remains positive, they may rush into decisions or take on too much at once. Others may appreciate their passion but occasionally feel that they should slow down and think things through more carefully before acting.
+The enthusiasm grows stronger and sometimes leads the enthusiastic person to act too quickly or plunge into tasks without weighing the details. Their energy still does good, but they rush into decisions or take on too much at once. Others value their passion but now and then wish they would slow down and think things through before acting.
 
-**Example:** Hugh’s enthusiasm grows as he becomes more confident in his role. He starts volunteering for every task and mission, eager to prove himself. However, his eagerness sometimes causes him to overlook key details or rush through his work, like hastily packing supplies for a journey or forgetting to secure his master’s armor properly. While his knight master admires Hugh’s drive, he gently reminds him to slow down and focus on doing things thoroughly rather than just quickly.
+**Example:** Thalmil's enthusiasm grows as he gains confidence in his place. He offers himself for every task and errand, eager to prove himself. But in his eagerness he sometimes misses important details or rushes his work, packing supplies for a journey in haste or failing to fasten his master's armor properly. His knight admires his drive but gently reminds him to slow down and do things thoroughly rather than just quickly.
 
 ### Disorder
 
-As enthusiasm intensifies, the individual may become overly eager, acting impulsively or recklessly in their desire to engage with tasks or ideas. They may jump into situations without proper preparation, driven by excitement rather than careful thought. Their unchecked enthusiasm can lead to mistakes, burnout, or frustration from those around them, as their energy becomes overwhelming or misdirected. Others may see them as rash or overly eager, and their impulsiveness may cause more harm than good.
+As enthusiasm deepens, the sufferer grows too eager and acts rashly or recklessly in their hunger to throw themselves into tasks or ideas. They plunge into situations without proper preparation, driven by excitement rather than careful thought. Their unchecked enthusiasm brings mistakes, exhaustion, and frustration in those around them, as their energy overwhelms or goes astray. Others see them as rash or overeager, and their impulsiveness does more harm than good.
 
 ### Physical Symptoms
 
-The individual may experience exhaustion from overextending themselves, constantly taking on tasks or challenges without pacing their energy. Their boundless enthusiasm may lead to stress or fatigue as they struggle to keep up with everything they’ve committed to.
+The sufferer wears themselves out from stretching too far, always taking on tasks or challenges without pacing themselves. Their boundless enthusiasm brings strain or weariness as they struggle to keep up with everything they have promised.
 
 ### Intrusive Thoughts
 
-Persistent thoughts of needing to be involved or take action in every situation, driven by excitement and a fear of missing out. They may feel restless or anxious when not actively engaging in something exciting or new.
+Persistent thoughts of needing to be part of everything and act in every situation, driven by excitement and a fear of missing something. The sufferer grows restless or anxious when not caught up in something new or exciting.
 
 ### Emotional Distress
 
-The individual may feel frustrated when their enthusiasm leads to mistakes or when others suggest they slow down. Their impulsiveness may lead to feelings of inadequacy or disappointment when things don’t go as planned.
+The sufferer grows frustrated when their enthusiasm leads to mistakes or when others tell them to slow down. Their rashness leaves them feeling inadequate or disappointed when things go wrong.
 
-**Example:** Hugh’s enthusiasm now borders on recklessness. In his eagerness to prove himself, he volunteers for a dangerous scouting mission without properly preparing or consulting his knight master. He rushes ahead of the group, excited to be the first to spot the enemy, but his lack of caution leads him into an ambush. He means well, but his knight master has to intervene to save him. Hugh’s impulsiveness puts him in danger and strains the trust between him and his fellow squires, who begin to see him as too reckless.
+**Example:** Thalmil's enthusiasm now borders on recklessness. Eager to prove himself, he offers himself for a dangerous scouting errand without preparing properly or asking his knight. He rushes ahead of the group, excited to be the first to sight the enemy, but his want of caution leads him into an ambush. He means well, but his knight has to step in to save him. His rashness puts him in danger and strains the trust between him and his fellow squires, who begin to see him as too reckless.

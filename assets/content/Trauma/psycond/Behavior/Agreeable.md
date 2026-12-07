@@ -8,34 +8,34 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Agreeable refers to an individual's tendency to cooperate with others, feel for them, and support them. Agreeable people put peace and good relations first and are often willing to compromise to avoid conflict. They are kind, polite, and considerate of others' feelings, making them well-liked in their communities. However, extreme agreeableness can sometimes lead to the individual suppressing their own needs or opinions in order to maintain peace.
+An agreeable person works with others, feels for them, and stands by them. They put peace and good will first and will often give ground to avoid a quarrel. They are kind, courteous and mindful of others' feelings, and their neighbors like them well. Taken too far, though, agreeableness leads a person to bury their own needs and opinions to keep the peace.
 
 ### Quirk
 
-The individual is naturally warm, helpful, and sympathetic. They strive to keep the peace and make others feel valued, but they are still able to assert their opinions when necessary. Their kindness wins them close and loyal friends, and others value their willingness to listen and to work together.
+The agreeable person is warm, helpful and sympathetic by nature. They try to keep the peace and make others feel valued, but they can still speak their mind when it matters. Their kindness wins them close and loyal friends, and others value their willingness to listen and to work together.
 
-**Example:** Agnes, a village healer, is known for her gentle nature and willingness to help others in need. She listens carefully to villagers’ concerns and offers advice without judgment. Though she prefers to avoid arguments, Agnes doesn’t hesitate to speak up if she believes someone is being treated unfairly, always with kindness and tact.
+**Example:** Yelaras, a village healer, is known for her gentleness and her readiness to help anyone in need. She listens closely to her neighbors' worries and gives advice without judging. She would rather avoid an argument, but she does not hesitate to speak up when she thinks someone is being treated unfairly, always with kindness and tact.
 
 ### Impulse
 
-The individual becomes more focused on maintaining harmony, often going out of their way to avoid conflict. While they are still helpful and compassionate, they may begin to compromise too easily, sometimes holding back their true feelings or opinions to prevent disagreements. This behavior can cause minor frustrations, as others may feel they are being overly accommodating or passive.
+The agreeable person grows more intent on keeping the peace and goes out of their way to avoid conflict. They are still helpful and compassionate, but they begin to give way too easily, sometimes keeping their true feelings or opinions to themselves to head off a disagreement. It causes small frustrations, as others begin to find them too obliging or passive.
 
-**Example:** Agnes starts to avoid sharing her own opinions when village disputes arise, choosing instead to agree with whichever side seems most upset, hoping to calm tensions. Though the village still values her, her fellow villagers sometimes notice that Agnes rarely speaks her mind anymore, preferring to go along with others for the sake of peace.
+**Example:** Yelaras begins to keep her own opinions to herself when the village quarrels, agreeing instead with whichever side seems most upset in the hope of calming things down. The village still values her, but her neighbors sometimes notice that she rarely speaks her mind now, preferring to go along with others for the sake of peace.
 
 ### Disorder
 
-As agreeableness intensifies, the individual becomes overly focused on avoiding conflict at all costs. They may suppress their own needs and opinions entirely, becoming passive and unable to assert themselves. This extreme agreeableness can lead to personal frustration and resentment, as they always put others' well-being before their own. Others may take advantage of their accommodating nature, and the individual may struggle with feelings of powerlessness or a lack of self-worth.
+As agreeableness deepens, the sufferer becomes set on avoiding conflict at any cost. They bury their own needs and opinions entirely, grow passive, and can no longer stand up for themselves. Always putting others first leaves them frustrated and resentful. Others take advantage of how obliging they are, and the sufferer struggles with a sense of powerlessness and of being worth little.
 
 ### Physical Symptoms
 
-The stress of constantly putting others first and avoiding conflict can lead to fatigue, headaches, or emotional exhaustion. The individual may feel mentally drained from always trying to maintain peace.
+The strain of always putting others first and avoiding conflict brings weariness, headaches, and a deep tiredness of spirit. The sufferer feels drained from always trying to keep the peace.
 
 ### Intrusive Thoughts
 
-Persistent thoughts of needing to please others and avoid conflict, even when it would be in their best interest to assert their own needs. They may fear rejection or disapproval if they disagree.
+Persistent thoughts of needing to please others and avoid conflict, even when speaking up for their own needs would serve them better. They fear rejection or disapproval if they disagree.
 
 ### Emotional Distress
 
-The individual may feel resentment or frustration from constantly suppressing their true feelings. Their inability to express themselves can leave them feeling undervalued or unseen by others, contributing to feelings of helplessness.
+The sufferer grows resentful or frustrated from always burying their true feelings. Unable to speak their mind, they feel undervalued or unseen, and helplessness creeps in.
 
-**Example:** Agnes has become so focused on keeping the peace that she never speaks up, even when she feels strongly about something. Villagers come to her for advice, knowing she will always agree with them, but Agnes privately feels frustrated that no one truly listens to her thoughts. Her own needs go unaddressed, and she begins to feel invisible, losing confidence in her ability to make decisions or assert her opinions. Despite her kindness, Agnes is left feeling emotionally drained and unheard.
+**Example:** Yelaras has become so set on keeping the peace that she never speaks up, even when she feels strongly. Her neighbors come to her for advice knowing she will always agree with them, but privately she is frustrated that no one truly listens to what she thinks. Her own needs go unmet, and she begins to feel invisible, losing faith in her power to make decisions or say what she believes. For all her kindness, she is left drained and unheard.

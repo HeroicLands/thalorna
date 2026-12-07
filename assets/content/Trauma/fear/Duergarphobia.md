@@ -8,17 +8,17 @@ data: {kind: fear, icon: dread, templatePriority: 0, packFolder: phobias}
 sohl: {kbcat: phobias, system: {category: none, levelBase: 0}}
 ---
 
-Duergarphobia is an intense, irrational fear of dwarves, particularly those depicted in folklore as stout, strong, and skilled in mining, blacksmithing, and underground living. While many cultures view dwarves as industrious and noble beings, individuals with Duergarphobia experience overwhelming anxiety when encountering or thinking about these beings. The fear is often rooted in their physical appearance, underground lifestyle, or perceived mysterious powers, leading to avoidance of any stories, settings, or depictions involving dwarves.
+Duergarphobia is a deep, unreasoning fear of dwarves, above all the dwarves of the tales: stout, strong, and skilled at mining, smithing and life beneath the ground. Many peoples think of dwarves as hardworking and honorable; a person with duergarphobia is gripped by dread on meeting one or even thinking of one. The fear usually fixes on their looks, their life underground or the hidden powers credited to them, and the sufferer avoids every story, place or picture that involves dwarves.
 
 ### Impulse
 
-The individual avoids environments or situations where they might encounter representations or depictions of dwarves, such as underground settings, blacksmiths, or even stories featuring such creatures. They may experience anxiety when faced with these situations but can still function by distancing themselves. When encountering Dwarves, Abberance (ABE) increases by 1 from the source of fear.
+The sufferer keeps away from places and things that call dwarves to mind: caves and mines, smithies, even tales about them. Such places make them anxious, but they still get by when they can keep their distance. When encountering Dwarves, Abberance (ABE) increases by 1 from the source of fear.
 
-**Example:** A traveler with Duergarphobia refuses to enter any cave systems, fearing they might encounter dwarves living beneath the surface. Even hearing stories of dwarves in taverns makes them uneasy, causing them to leave the conversation or avoid adventuring parties that seek to explore mountains or mines.
+**Example:** A carter with duergarphobia will not set foot in any cave, afraid that dwarves live beneath the surface. Tavern stories about dwarves make him uneasy enough to leave the table, and he turns down any company bound for the mountains or the mines.
 
 ### Disorder
 
-The individual experiences severe anxiety or panic when exposed to any representation of dwarves, whether in conversation, literature, or visual depictions. Their fear of dwarves dominates their life, causing them to withdraw from social interactions that might involve folklore or even professions such as blacksmithing. They may become ridiculed for their irrational fear of dwarves, with peers finding the phobia baseless. When encountering such creatures, Abberance (ABE) increases by 3 (instead of 1) from the source of fear.
+Any mention or picture of dwarves, in talk, in writing or in carving, now brings severe anxiety or panic. The fear rules the sufferer's life: they withdraw from company where old tales might be told and from whole trades, such as smithing. Their peers think the fear groundless and mock them for it. When encountering such creatures, Abberance (ABE) increases by 3 (instead of 1) from the source of fear.
 
 ### Physical Symptoms
 
@@ -26,10 +26,10 @@ Rapid heartbeat, sweating, trembling, shortness of breath, nausea, or dizziness 
 
 ### Intrusive Thoughts
 
-Persistent, distressing thoughts of being harmed or overwhelmed by dwarves, often triggered by stories or reminders of such beings.
+Persistent, distressing thoughts of being harmed or overwhelmed by dwarves, often set off by stories or reminders of them.
 
 ### Emotional Distress
 
-Intense feelings of helplessness and dread, particularly in any environment where dwarves could be imagined. The individual often becomes the subject of ridicule due to the irrational nature of the fear, as others mock them for being afraid of mythical creatures.
+The sufferer feels helpless and full of dread wherever dwarves could be imagined. Because the fear makes no sense to others, they mock the sufferer for being afraid of creatures out of legend.
 
-**Example:** A merchant with Duergarphobia is mocked by peers for refusing to conduct any business near mountain ranges or mining towns, fearing that dwarves might reside there. They suffer from panic attacks at the mere mention of dwarves, causing them to leave meetings or social events abruptly. The fear dominates their life, and the ridicule they face only deepens their isolation and distress.
+**Example:** A wool trader with duergarphobia will do no business near the mountains or the mining towns, sure that dwarves live there, and his fellow traders mock him for it. The mere mention of dwarves brings on a fit of panic, and he leaves meetings and feasts without a word. The fear rules his life, and the mockery only drives him further into himself.

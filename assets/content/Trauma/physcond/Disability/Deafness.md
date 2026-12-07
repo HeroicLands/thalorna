@@ -8,15 +8,15 @@ data: {kind: physcond, icon: battlegear, templatePriority: 0, packFolder: trauma
 sohl: {kbcat: physdisability, system: {category: debility}}
 ---
 
-Deafness is the complete loss of the ability to hear, leaving an individual unable to perceive any sounds. Without the ability to hear, the afflicted person must rely entirely on visual cues, gestures, and written communication to interact with the world.
+Deafness is the complete loss of hearing: the deaf person hears no sound at all. They deal with the world through what they see, through gestures, and through writing.
 
 ### Debility
 
-The absence of hearing, making verbal communication impossible without alternative methods such as sign language or written notes. The individual must adapt to a life without auditory cues, relying on sight and touch to understand their environment and communicate with others.
+Without hearing, the sufferer cannot hold a spoken conversation unless others sign to them or write. They must learn to live without sound, using sight and touch to follow what goes on around them and to make themselves understood.
 
 ### Physical Symptoms
 
-Complete inability to detect any sound, including voices, environmental noises, or alarms. This can lead to increased vulnerability, as the individual cannot hear warnings or calls for attention.
+Complete inability to hear any sound: voices, the noise of the street, a shouted alarm. The deaf person is easily caught out, unable to hear a warning or a call.
 
 ### Intrusive Thoughts
 
@@ -24,4 +24,4 @@ Persistent fears of missing critical information or danger, anxiety about being 
 
 ### Emotional Distress
 
-Profound feelings of isolation, frustration, and helplessness stemming from the loss of a primary sense. The individual may experience deep sadness or depression, particularly as they adjust to the challenges of living in a silent world, often feeling disconnected from those around them and from the sounds of life they once knew.
+Losing so great a sense brings loneliness, frustration and helplessness. The deaf person may fall into deep sadness while they learn to live in silence, feeling cut off from the people around them and from the sounds of the life they knew.

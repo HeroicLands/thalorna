@@ -8,34 +8,34 @@ data: {kind: disorder, icon: battlegear, templatePriority: 0, packFolder: disord
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Energetic refers to an individual's naturally high level of physical and mental vitality. Energetic people are often active, enthusiastic, and driven, and they bring that drive to their work and their dealings with others. Their high energy levels allow them to engage with multiple activities without tiring easily. However, excessive energy can sometimes lead to impulsiveness, difficulty focusing, or overcommitment to tasks, leaving the individual feeling overwhelmed or burned out.
+An energetic person has a great natural store of vigor of body and mind. They are active, eager and driven, and bring that drive to their work and their dealings with others. Their energy lets them keep many things going at once without tiring easily. Too much energy, though, leads to rashness, a wandering mind, or taking on more than they can manage, until they are overwhelmed or burned out.
 
 ### Quirk
 
-The individual has a lively, active demeanor and is able to tackle multiple tasks with enthusiasm. Their energy motivates those around them and allows them to remain productive without becoming overextended. They balance their high energy with moments of rest, so they stay efficient and focused.
+The energetic person is lively and active and takes on many tasks with eagerness. Their energy spurs on those around them and keeps them busy and useful without stretching them too thin. They balance their energy with rest, so they stay effective and keep their mind on the work.
 
-**Example:** Lady Eleanor is constantly on the move, organizing events, overseeing her household, and finding time for her hobbies. Her energy is contagious, encouraging her staff and friends to keep up with her pace. She manages her duties without losing focus or overworking herself, making her both efficient and inspiring to those around her.
+**Example:** Lady Satere is always on the move: arranging feasts, running her household, and still finding time for her own pastimes. Her energy is catching, and her servants and friends hurry to keep pace with her. She manages her duties without losing her way or overworking herself, and those around her find her both capable and inspiring.
 
 ### Impulse
 
-The individual becomes more driven by their energy, often taking on too many tasks at once or moving quickly from one activity to another. While still effective, they may find it difficult to slow down or take breaks, causing minor stress or disorganization. Others may struggle to keep up with their pace, and they may occasionally overcommit themselves.
+The energetic person is driven harder by their energy, taking on too many tasks at once or darting from one thing to the next. They still get things done, but they find it hard to slow down or rest, and small strains and muddles follow. Others struggle to keep up, and now and then they promise more than they can do.
 
-**Example:** Lady Eleanor now takes on so many projects that her advisors struggle to keep up. She moves from one task to another, eager to keep everything running smoothly, but she often forgets to take a break or to decide which of her commitments come first. Although her energy remains a positive influence, some of her plans begin to overlap, causing mild confusion among her staff.
+**Example:** Lady Satere now takes on so many undertakings that her stewards can hardly keep up. She darts from one task to the next, eager to keep everything running smoothly, but she often forgets to rest or to decide which of her promises come first. Her energy still does good, but some of her plans begin to tangle, and her household grows a little confused.
 
 ### Disorder
 
-As energy intensifies, the individual may become hyperactive, unable to control their drive to stay constantly active, leading to burnout, disorganization, or stress. They may overcommit, leaving tasks unfinished or jumping impulsively from one activity to another without proper planning. Their inability to rest or slow down can lead to exhaustion, strained relationships, or decreased productivity as their energy becomes overwhelming rather than constructive.
+As the energy deepens, the sufferer becomes unable to master their drive to be always busy, and collapse, disorder and strain follow. They take on too much, leave tasks half done, or leap from one thing to the next without proper planning. Unable to rest or slow down, they wear themselves out, strain their friendships, and get less done as their energy overwhelms rather than builds.
 
 ### Physical Symptoms
 
-The individual may experience fatigue, muscle tension, or stress from constant motion. They may struggle to sleep or relax due to their hyperactive energy levels, leading to physical exhaustion despite their desire to stay active.
+The constant motion leaves the sufferer weary, tight in the muscles, or strained. They cannot sleep or relax for all their restless energy, and their body wears out however much they want to keep going.
 
 ### Intrusive Thoughts
 
-Persistent thoughts about needing to stay active or productive, feeling restless or anxious when not engaged in tasks. The individual may struggle with slowing down or delegating responsibilities, fearing that inactivity means falling behind.
+Persistent thoughts about needing to stay busy or useful, with restlessness or anxiety whenever they are idle. The sufferer struggles to slow down or hand work to others, afraid that stillness means falling behind.
 
 ### Emotional Distress
 
-The individual may feel overwhelmed by their own energy, frustrated by their inability to rest or manage their workload effectively. Their constant activity can lead to feelings of being overburdened, leaving them emotionally drained or dissatisfied with their accomplishments.
+The sufferer feels overwhelmed by their own energy and frustrated at being unable to rest or manage their work well. Their constant activity leaves them overburdened, drained, or discontented with what they have done.
 
-**Example:** Lady Eleanor’s energy has become so intense that she exhibits hyperactive behavior, constantly adding new tasks to her agenda and leaving many unfinished as she moves rapidly from one project to the next. Her staff feels overwhelmed by her pace, and Eleanor herself feels frustrated, as her relentless drive leaves her physically and mentally drained. Despite her exhaustion, she cannot bring herself to stop, fearing that if she slows down, she’ll lose her edge or fall behind on her duties.
+**Example:** Lady Satere's energy has grown so fierce that she can no longer be still, forever adding new tasks to her day and leaving many unfinished as she rushes from one undertaking to the next. Her household is overwhelmed by her pace, and she herself is frustrated, since her endless drive leaves her drained in body and mind. Worn out as she is, she cannot make herself stop, afraid that if she slows down she will lose her edge or fall behind in her duties.

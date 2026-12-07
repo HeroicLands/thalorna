@@ -8,28 +8,28 @@ data: {kind: quirk, icon: battlegear, templatePriority: 0, packFolder: quirks}
 sohl: {kbcat: psypsychosis, system: {category: impulse}}
 ---
 
-Dysphoria is a state of profound unease or dissatisfaction, often characterized by feelings of anxiety, restlessness, or emotional discomfort. Unlike depression, which is marked by persistent sadness, dysphoria encompasses a broader sense of emotional turmoil, where the individual feels unsettled, irritable, or disconnected from themselves and their surroundings. Dysphoria can manifest as a symptom of various mental health conditions, including anxiety disorders and depression.
+Dysphoria is a deep unease or discontent, a restless, anxious discomfort of the spirit. Depression is a lasting sadness; dysphoria is a wider turmoil, in which the person feels unsettled, irritable, or at odds with themselves and the world around them. It often comes with other troubles of the mind, such as anxiety or depression.
 
 ### Impulse
 
-The individual experiences periods of restlessness or emotional discomfort, feeling generally dissatisfied or unsettled. While they may not be able to pinpoint the exact cause of their unease, these feelings often leave them irritable or anxious. Despite these emotions, the individual can still function in their daily life, though they may seem preoccupied or distracted.
+The sufferer has spells of restlessness or discomfort and feels discontented and unsettled. They cannot say what causes it, but it leaves them irritable or anxious. They still manage their daily life, though they often seem distracted or lost in thought.
 
-**Example:** Sir Edwin, a once confident and composed knight, has recently felt a persistent sense of discomfort he can’t quite explain. He grows irritable over minor inconveniences and finds himself pacing aimlessly around his keep, unable to focus on his duties. Though he continues to fulfill his responsibilities, his lingering feelings of unease make him more withdrawn and on edge.
+**Example:** Sir Torvin, once a confident and steady knight, has lately felt a lasting discomfort he cannot explain. Small annoyances anger him, and he paces his keep without purpose, unable to keep his mind on his duties. He still does what is required of him, but the unease that clings to him makes him more withdrawn and on edge.
 
 ### Disorder
 
-As dysphoria intensifies, the individual becomes increasingly unable to shake their sense of emotional unrest or dissatisfaction. They may feel disconnected from themselves, as if something is inherently wrong, and struggle with frequent irritability or anxiety. This ongoing state of discomfort can lead to social isolation, difficulty in maintaining relationships, and an inability to find pleasure or contentment in daily activities.
+As dysphoria deepens, the sufferer can no longer shake their unrest and discontent. They feel at odds with themselves, as if something in them were wrong, and are often irritable or anxious. The constant discomfort drives them out of company, strains their friendships, and robs them of any pleasure or contentment in their days.
 
 ### Physical Symptoms
 
-Physical symptoms of dysphoria can include restlessness, agitation, muscle tension, or fidgeting. The individual may experience changes in appetite, difficulty sleeping, or persistent fatigue as a result of their emotional discomfort.
+Restlessness, agitation, tight muscles and fidgeting. The sufferer's appetite may change, they sleep badly, and they are always weary from the strain.
 
 ### Intrusive Thoughts
 
-The individual may have persistent thoughts that something is wrong with them or that they are out of sync with the world around them. They might dwell on feelings of inadequacy, frustration, or existential unease, struggling to find purpose or meaning in their life.
+The sufferer keeps thinking that something is wrong with them, or that they are out of step with the world around them. They dwell on feeling inadequate or frustrated, or on a vague dread about their place in the world, and struggle to find purpose or meaning in their life.
 
 ### Emotional Distress
 
-Intense emotional discomfort, irritability, or dissatisfaction with oneself or one’s circumstances. The individual may feel emotionally detached from others and struggle to find any sense of stability or peace, leading to further frustration and restlessness.
+Intense discomfort of spirit, irritability, or discontent with oneself or one's lot. The sufferer feels cut off from others and can find no steadiness or peace, which only frustrates and unsettles them further.
 
-**Example:** Sir Edwin’s dysphoria worsens to the point where he no longer feels like himself. He is constantly agitated, snapping at his servants and withdrawing from social gatherings. No matter what he does, he cannot shake the sense that something is fundamentally wrong, leaving him in a perpetual state of emotional discomfort. His duties become a burden, and his relationships begin to fray as he pushes others away, unable to explain or alleviate the deep unease that consumes him.
+**Example:** Sir Torvin's dysphoria worsens until he no longer feels like himself. He is always agitated, snapping at his servants and keeping away from company. Whatever he does, he cannot shake the sense that something is deeply wrong, and he lives in constant discomfort. His duties become a burden, and his friendships fray as he pushes others away, unable to explain or ease the deep unease that consumes him.

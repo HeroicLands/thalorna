@@ -8,28 +8,28 @@ data: {kind: physcond, icon: battlegear, templatePriority: 0, packFolder: trauma
 sohl: {kbcat: physdisability, system: {category: impediment}}
 ---
 
-Dysphonia is a condition characterized by difficulty or abnormality in vocal production, often manifesting as hoarseness, a weak voice, or trouble speaking. If left untreated, it can progressively worsen, leading to complete voice loss (aphonia). Dysphonia can be caused by vocal cord strain, injury, or underlying conditions that affect the vocal cords or nervous system.
+Dysphonia is a failing of the voice: it turns hoarse or weak, or the person struggles to speak at all. Left alone, it slowly worsens until the voice is lost entirely (aphonia). Strain, injury, or a sickness that reaches the throat or the nerves can bring it on.
 
 ### Impediment
 
-Initial symptoms include a hoarse or weakened voice, difficulty speaking loudly, or temporary loss of voice after extended use. These symptoms may fluctuate, and with rest, the voice might return to normal temporarily.
+At first the voice is hoarse or weak, the sufferer cannot speak loudly, and the voice may give out for a while after long use. The trouble comes and goes, and rest may bring the voice back for a time.
 
-**Example:** Bard Eirik begins to notice his voice growing weaker during long performances. After singing for just a short time, his voice cracks and fades, forcing him to pause frequently, though he can still carry on conversations once rested.
+**Example:** The bard Wilrik notices his voice weakening over long performances. After a short while singing, it cracks and fades and he has to stop often, though he can still talk well enough once he has rested.
 
 ### Debility
 
-In addition to impulse intensity behaviors: The condition worsens over time, with the individual experiencing frequent or persistent voice loss, making communication increasingly difficult. Attempts to speak may result in strained or inaudible sounds, causing frustration and leading to social withdrawal.
+In addition to impulse intensity behaviors: As the condition worsens, the sufferer loses their voice often or for good, and making themselves understood grows ever harder. Trying to speak brings out only a strained croak or nothing at all, and the frustration drives them out of company.
 
 ### Physical Symptoms
 
-Persistent hoarseness, vocal fatigue, weak or breathy voice, and episodes of complete voice loss. Speaking becomes physically taxing, and the person may feel tightness or discomfort in the throat.
+Persistent hoarseness, vocal fatigue, weak or breathy voice, and episodes of complete voice loss. Speaking becomes hard work, and the throat feels tight or sore.
 
 ### Intrusive Thoughts
 
-Anxiety about the voice deteriorating further, constant worry about how to communicate effectively, and fear of becoming completely mute. The individual may feel obsessed with trying to prevent the worsening of the condition.
+Anxiety about the voice deteriorating further, constant worry about how to communicate effectively, and fear of becoming completely mute. The sufferer may become fixed on keeping the condition from getting worse.
 
 ### Emotional Distress
 
-Frustration, sadness, and isolation due to the inability to speak clearly. The individual may avoid social situations, feeling self-conscious about their voice and fearing judgment or misunderstanding from others.
+Frustration, sadness, and loneliness at being unable to speak clearly. Ashamed of their voice and afraid of being judged or misunderstood, the sufferer avoids company.
 
-**Example:** Town elder Margot’s voice has weakened to the point where she can barely be heard. Her speech is strained and breaks often, causing her to retreat from public meetings and avoid giving advice. The constant worry that she may never regain her voice has left her feeling helpless, fearing she may soon lose the ability to communicate entirely.
+**Example:** The town elder Velisande's voice has grown so weak that she can barely be heard. Her speech is strained and keeps breaking, so she has stopped attending the town meetings and no longer gives counsel. The fear that her voice will never return leaves her helpless, afraid she will soon be unable to make herself understood at all.

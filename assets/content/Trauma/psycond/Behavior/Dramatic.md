@@ -8,32 +8,32 @@ data: {kind: disorder, icon: battlegear, templatePriority: 0, packFolder: disord
 sohl: {kbcat: psybehavior, system: {category: quirk}}
 ---
 
-Dramatic refers to an individual’s tendency to express emotions or react to situations in an exaggerated or theatrical manner. A dramatic person often amplifies emotions, gestures, and responses, seeking attention or making situations appear more intense or significant than they actually are. While being expressive and passionate can bring energy to social interactions, excessive dramatization can lead to conflicts, misunderstandings, or emotional exhaustion for both the individual and those around them.
+A dramatic person shows their feelings and meets events in an exaggerated, theatrical way. They heighten every feeling, gesture and response, seeking attention or making matters seem graver or grander than they are. A lively, passionate manner brings energy to company, but too much drama brings quarrels, misunderstandings, and weariness for the dramatic person and everyone around them.
 
 ### Quirk
 
-The individual is expressive and passionate, adding energy and excitement to their interactions. Their reactions may be a bit more heightened than others, but they do so in a way that enhances social dynamics without overwhelming those around them. They are able to temper their reactions when necessary, and their dramatic flair is seen as charming or engaging.
+The dramatic person is expressive and passionate and brings energy and excitement to company. Their reactions run a little higher than most people's, but in a way that livens a gathering without overwhelming anyone. They can rein themselves in when they must, and others find their flair charming or engaging.
 
-**Example:** Lady Isabella has a flair for the dramatic, often using vivid language and sweeping gestures when telling stories at court. Her expressive nature makes her the center of attention during social gatherings, but she is also mindful not to dominate conversations, allowing others to contribute.
+**Example:** Lady Zhambelina has a flair for the dramatic, telling her stories at court with vivid words and sweeping gestures. Her lively manner makes her the center of attention at any gathering, but she takes care not to take over the talk and leaves others room to speak.
 
 ### Impulse
 
-The individual’s reactions become more exaggerated, often turning small matters into major events. They may seek attention or validation through their emotional responses and tend to blow situations out of proportion. While their dramatic behavior may be entertaining at times, it can also lead to frustration for those around them, especially if they feel that the individual is overreacting. **Example:** Lady Isabella now responds to minor setbacks with great displays of emotion, such as loudly lamenting a misplaced item or expressing extreme excitement over trivial news. While her friends enjoy her passion, some find it exhausting when Isabella turns every minor event into a spectacle.
+The dramatic person's reactions grow more exaggerated, turning small matters into great events. They seek attention or approval through their outbursts of feeling and blow things out of proportion. Their drama is sometimes entertaining, but it also frustrates those around them, who feel they are overreacting. **Example:** Lady Zhambelina now meets small setbacks with great displays of feeling, loudly lamenting a mislaid trinket or going into raptures over trifling news. Her friends enjoy her passion, but some find it wearing when she turns every small event into a spectacle.
 
 ### Disorder
 
-As dramatization intensifies, the individual may become consumed by their need to make everything more significant, often creating unnecessary conflict or stress. Their constant overreaction to situations can alienate others, as their emotional outbursts and exaggerated responses make it difficult to engage in calm, rational conversations. This level of dramatization can lead to strained relationships, emotional instability, and difficulty managing real-life challenges, as the individual’s focus shifts to maintaining heightened emotions rather than resolving issues.
+As the drama deepens, the need to make everything matter more consumes the sufferer, and they stir up needless quarrels and strain. Their constant overreactions drive others off, since their outbursts and exaggerations make calm, sensible talk impossible. Their friendships fray, their moods swing wildly, and they struggle with the real troubles of life, since they care more for keeping their feelings high than for setting things right.
 
 ### Physical Symptoms
 
-The individual may experience stress, fatigue, or emotional exhaustion due to their constant emotional highs and lows. Their dramatic responses may leave them feeling drained, both mentally and physically.
+The sufferer is strained, weary or worn out by the constant highs and lows of their feelings. Their dramatic outbursts leave them drained in mind and body.
 
 ### Intrusive Thoughts
 
-Persistent thoughts about how situations should be more intense or significant. The individual may feel compelled to turn minor events into major episodes, focusing on how to dramatize or amplify their emotional responses.
+Persistent thoughts that things ought to be grander or more stirring. The sufferer feels driven to turn small events into great scenes and dwells on how to heighten their own reactions.
 
 ### Emotional Distress
 
-The individual may feel constantly overwhelmed or anxious, as their emotional dramatization leads to a chaotic mental state. They may struggle to keep relationships intact, as others find it difficult to cope with their intense and often exaggerated reactions.
+The sufferer feels constantly overwhelmed or anxious, their mind in turmoil from their own drama. They struggle to keep their friendships whole, since others find it hard to bear their fierce and often exaggerated reactions.
 
-**Example:** Lady Isabella’s dramatic tendencies have grown extreme. She now reacts to even the smallest inconveniences with tears, anger, or grand proclamations of despair. Her friends and family find it hard to speak to her, as any conversation quickly becomes an emotional outburst. Isabella thrives on the attention her dramatic reactions bring, but she is becoming increasingly isolated as those around her tire of her constant need for emotional spectacle. Even simple situations become overwhelming for Isabella, leaving her emotionally exhausted yet unable to tone down her reactions.
+**Example:** Lady Zhambelina's drama has grown extreme. She now meets the smallest annoyance with tears, anger or grand declarations of despair. Her friends and family find it hard to talk with her, since any conversation soon turns into an outburst. She thrives on the attention her scenes bring, but she grows more and more alone as those around her tire of her constant need for spectacle. Even simple matters overwhelm her, leaving her worn out yet unable to calm her reactions.
