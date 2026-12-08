@@ -7756,9 +7756,10 @@ data:
     - {name: Oak-Pupil, tongue: translation}
     - name: olmasitti ropelinto torvelsa
       tongue: senali
+      kind: given
       built: [olmasi, -tti, ropeli, -nto, torvel, -sa]
     - {name: ilevala hwomanto, tongue: senali, kind: given, built: [ileva, -la, hwoma, -nto]}
-    - {name: ollevikko, tongue: senali, built: [ollevi, -kko]}
+    - {name: ollevikko, tongue: senali, kind: place, built: [ollevi, -kko]}
     - {name: The Lament of Haulonna, tongue: translation}
     - {name: haulonnaren neltava, tongue: senali}
     - {name: hlusmil svartrunar, tongue: exonym:nordmal}
@@ -7783,7 +7784,7 @@ data:
     - {name: mollunto, tongue: senali, kind: byname, built: [mollu, -nto]}
     - {name: esselinto, tongue: senali, kind: byname, built: [esseli, -nto]}
     - {name: kilpente, tongue: senali, kind: byname, built: [kilpe, -nte]}
-    - {name: lonkunto, tongue: senali, built: [lonku, -nto]}
+    - {name: lonkunto, tongue: senali, kind: byname, built: [lonku, -nto]}
     - {name: The Gathering on the End, tongue: translation}
     - {name: oltandiren aulirakko, tongue: senali, built: [oltandi, -ren, aulira, -kko]}
     - name: tellakitta eilavanto
@@ -7811,7 +7812,7 @@ data:
     - {name: The Asking, tongue: translation}
     - {name: hauletta, tongue: senali, kind: given, built: [haule, -tta]}
     - {name: lauva, tongue: older, kind: given}
-    - {name: pilme, tongue: senali, built: [pilme]}
+    - {name: pilme, tongue: senali, kind: byname, built: [pilme]}
     - {name: lonku, tongue: senali, built: [lonku]}
     - {name: mallonna, tongue: older, kind: place}
     - {name: tehì, tongue: senali, kind: place, built: [tehì]}
@@ -7819,7 +7820,7 @@ data:
     - {name: aelirosse, tongue: senali, kind: place}
     - {name: etalosse, tongue: senali, kind: place}
     - {name: ethalosse, tongue: exonym:elavendri}
-    - {name: serentale, tongue: senali}
+    - {name: serentale, tongue: senali, kind: place}
     - {name: serenthale, tongue: exonym:elavendri}
     - {name: seirasto, tongue: senali, kind: place, built: [seira, -sto]}
     - {name: vyerka, tongue: senali}
@@ -7900,9 +7901,9 @@ data:
       kind: given
       built: [lanteppi, -vo, ìlkenne]
       gloss: "a river, the one who crosses"
-    - {name: tilvaisto, tongue: senali, built: [tilvai, -sto]}
+    - {name: tilvaisto, tongue: senali, kind: place, built: [tilvai, -sto]}
     - {name: tilvainno, tongue: senali, built: [tilvai, -nno]}
-    - {name: helsaisto, tongue: senali, built: [helsai, -sto]}
+    - {name: helsaisto, tongue: senali, kind: place, built: [helsai, -sto]}
     - {name: helsainno, tongue: senali, built: [helsai, -nno]}
     - {name: saikisto, tongue: senali, kind: place, built: [saiki, -sto]}
     - {name: Enclave of Tilvaisto, tongue: translation}
@@ -7943,8 +7944,8 @@ data:
     - {name: The Place of the Living Wood, tongue: translation}
     - {name: The Keeper of the Living Wood, tongue: translation}
     - {name: The Place of Pale Wood, tongue: translation}
-    - {name: solmeristo, tongue: senali, built: [solmeri, -sto]}
-    - {name: talvesto, tongue: senali, built: [talve, -sto]}
+    - {name: solmeristo, tongue: senali, kind: place, built: [solmeri, -sto]}
+    - {name: talvesto, tongue: senali, kind: place, built: [talve, -sto]}
     - {name: lauppisto, tongue: senali, kind: place, built: [lauppi, -sto]}
     - {name: The Place of the Smell of Rain, tongue: translation}
     - {name: The Place of the Low Fog, tongue: translation}

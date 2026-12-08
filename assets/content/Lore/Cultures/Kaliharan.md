@@ -37,12 +37,18 @@ data:
       definition: '"Precursor stone": the substance of the Ithari works, which takes no mark while the work lives'
       common: true
     - {name: "kaan-sul"}
+    - name: "Kalihari"
+      definition: "The language of the Kaliharans, an isolate with no known kin; the harbor pidgin Valtari is spoken in the ports"
+    - name: "Kalovail"
+      definition: '"Ember gleam": the Ember Bloom, a waist-high shrub of the terrace margins whose deep red flowers open at dawn and whose root gives a red dye that does not fade'
     - name: "koavanu"
       definition: 'The Deepwater Fish, "deep water": a pale, long-bodied bottom fish of twelve to fifteen feet, with barbels, a toothless sucking mouth and almost no eyes'
     - name: "lirunei"
       definition: 'The Reed Heron, "the one marked by the reed": a tall wading bird, pale gray with a rust stripe down the neck'
     - name: "manulua"
       definition: 'The Terrace Mole, "root dawn": a dog-sized burrower whose runs drain the terrace banks, tended by terrace households and left alone'
+    - name: "Manuluor"
+      definition: '"Root canopy": the Stilt Tree of the mangrove edge and the wet forest behind the eastern shore, whose crown stands on a cage of arching prop roots'
     - name: "naokalo"
       definition: 'The Ember-eyed Cat, "green ember": a heavy, dark-coated forest cat the size of a leopard that hunts by dropping from low branches'
     - name: "olithuri"
@@ -52,6 +58,8 @@ data:
     - {name: "sari-sul"}
     - name: "sulkula"
       definition: 'The Cloud Goat, "the one that goes round the stone": a white-coated goat of the cliffs of the Ring, which nobody hunts'
+    - name: "Thari-vaan"
+      definition: '"The Living Whole": the world held as one living whole in which every part''s health affects every other''s, and the tradition of the Kaliharan people built on it, which has no gods'
     - name: "Vaarnei"
       definition: '"Holders of record": the high masters of Vaarthari, before whom parties speak the terms of an agreement and who hold and attest to them, much as notaries do elsewhere'
     - name: "vaarvanu"

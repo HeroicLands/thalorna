@@ -27,6 +27,8 @@ data:
       definition: "The elder of a lineage, who keeps its genealogy back to Ebozor"
     - name: "toqel"
       definition: "The Keeper of the Unconsuming Flame, always a Burqalod elder, raised only when the last Keeper dies"
+    - name: "shekhul"
+      definition: '"Master of Fire": the senior priest of a major fire-temple, a title of the Ashaian faith shared with Dunhara and Amradad; also the ordinary word for flame'
     - name: "ghizolukhem"
       definition: "The Council of the Twelve, which meets for six weeks each year at Beit-Shofár"
     - name: "zhoqarekh"

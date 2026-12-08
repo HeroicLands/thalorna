@@ -61,32 +61,133 @@ data:
       definition: '"Mountain dragon": reptilian pack-hunters, taller than a man and nearly proof against ordinary steel, loosed from the deep earth by the great earthquake in the empire''s northwest'
     - name: "chengsou"
       definition: 'The Flood-Drake, "the rising serpent": a dreadspawn river drake that comes down a great river with a high spring flood and breaks its dikes'
+    - name: "Chou Sei"
+      definition: '"Record Bureau": the Archive of All Records, the bureau of the Celestial Order that keeps the master copy of every classification, overseen by Wantou; a thing whose record is lost becomes unclassified'
     - name: "Chougen"
       definition: "Archival Scribes, the spirits who copy and preserve records in the Archive of All Records"
     - name: "Choulei"
       definition: "Indexing Spirits, who maintain the classification system of the Archive of All Records"
     - name: "Dauho Wo"
       definition: "Wildfire Spirits, the enforcement arm of the Bureau of Transformation for fire sent as punishment"
+    - name: "Dautou Wochai"
+      definition: "The Lord of Metal, an Elemental Lord of the Celestial Order who answers to Weizhwo directly and enters every seal the celestial bureaucracy stamps in his registry; smiths, miners and temple officials petition him"
     - name: "Dou Chou"
       definition: '"The Record of the Road": the simplified running hand of Teng Chou, used for administration, commerce and every ledger; the Shwonong Dou Chou, "merchant transit document", is the classification the commercial administration issues a foreign merchant, with a tablet to carry, giving him merchant standing for the length of his business'
+    - name: "Dou Sei"
+      definition: '"Road Bureau": the Bureau of Passage, overseen by Wodou, which governs all movement between classified spaces: travel, the passage of petitions between bureaus and the transit of souls'
+    - name: "Douyo"
+      definition: "The Lost Road, a demon lord of the Youweng who holds misdirection, said to have been a waymark spirit of the Bureau of Passage that began leading travelers astray"
+    - name: "Douzhi"
+      definition: "Waymark Spirits of the Bureau of Passage, who maintain the boundaries between classified regions"
+    - name: "Falei"
+      definition: '"Fortune spirits": the Coin Spirits of the Bureau of Allocation, who influence the flow of trade and commercial fortune'
+    - name: "Falou Sei"
+      definition: "The Bureau of Allocation, overseen by Fawo, which distributes material prosperity according to each household's moral ledger"
+    - name: "Fawo"
+      definition: "The Minister of Material Fortune, overseer of Falou Sei, the Bureau of Allocation, which allots wealth by accumulated spiritual credit and not by effort alone"
+    - name: "Genhwen"
+      definition: '"Master of chaos": the Minister of Entropy, overseer of Hwen Sei, who manages controlled dissolution under tight restriction and is the most closely watched official of the celestial hierarchy'
+    - name: "Ha Lwo Zhau"
+      definition: '"Black Lotus house": the Black Lotus Society, the preeminent criminal organization of the Empire of Tantsou, whose trade includes forged tablets, bought omens and the starving of rivals'' ancestors'
+    - name: "Ha Zhau"
+      definition: '"Shadow house": the Shadow Sect, a network of Wandwo who have escaped their owners, sell forbidden magic and work toward magic freed from the classification'
     - {name: "haimou"}
     - name: "Halei"
       definition: "Transit Spirits of the Ministry of Final Account, who escort souls from death to processing"
+    - {name: "Hatsou", definition: '"Shadow folk": another name of Ha Zhau, the Shadow Sect'}
     - name: "Hayo"
       definition: "Clerks of Warning Dreams, spirits of the Bureau of Night Counsel who deliver cautionary visions"
+    - name: "Ho Sei"
+      definition: '"Fire Bureau": the Bureau of Transformation, overseen by Zhinho, which governs fire in every classification and transmits burned documents to the celestial filing system'
+    - name: "Hwen Sei"
+      definition: '"Chaos Bureau": the Bureau of Unraveling, overseen by Genhwen, which manages the controlled dissolution that keeps the cosmos from stagnating'
+    - name: "Hwenwo"
+      definition: "Controlled Dissolution Spirits of the Bureau of Unraveling, who carry out authorized unraveling"
+    - name: "Hwenzhwo"
+      definition: '"Chaos lord": the Lord of the Unclassified, eldest of the demon lords of the Youweng, formed at the Great Sorting from the part of the Hwenlei that refused classification'
     - {name: "jari"}
     - {name: "kantong"}
+    - name: "Lanei"
+      definition: "The Lightning Clerk of the Bureau of Thunder and Rain, who processes punitive strike orders"
+    - name: "Lengwo"
+      definition: "Clerks of Auspicious Dreams, spirits of the Bureau of Night Counsel who deliver favorable omens"
+    - name: "Mei Sei"
+      definition: '"Dream Bureau": the Bureau of Night Counsel, overseen by Meiwo, which processes dream-petitions and delivers omens, and is most active in late autumn'
+    - name: "Meiwo"
+      definition: "The Minister of Dreams, overseer of Mei Sei, the Bureau of Night Counsel, which the Celestial Order holds to be its form of the God of Dreams"
+    - name: "Neitsai"
+      definition: "The Minister of Continuity, overseer of Tsai Sei, the Bureau of Creation, who sees that classified things persist: that like produces like and a broken bone heals straight"
+    - name: "Nouwo"
+      definition: "Field Allocation Spirits of the Bureau of Allocation, who distribute harvest quality to farming communities"
+    - name: "Nwo Sei"
+      definition: '"Decay Bureau": the Bureau of Returns, overseen by Nwowo, which returns dissolved things to their elemental categories for reuse'
+    - name: "Nwoho"
+      definition: "The Burning Dissolution, a demon lord of the Youweng who holds destruction, whose fire sends what it takes back into the Hwenlei unclassified; the Cult of the Forsaken takes it as its principal patron"
+    - name: "Nwolei"
+      definition: '"Decay spirits": the Dissolution Spirits of the Bureau of Returns, who break down expired classifications'
+    - name: "Nwotsou Rwi"
+      definition: "The Cult of the Forsaken, a nihilist movement of the lower castes that holds the order of the world rotten past repair and wants it destroyed, with nothing in its place"
+    - name: "Nwowo"
+      definition: "The Minister of Dissolution, overseer of Nwo Sei, the Bureau of Returns, which recycles dissolved things back into the classification"
+    - name: "Raugwi"
+      definition: '"Thunder Minister": the Minister of Storms, overseer of the Bureau of Thunder and Rain, who allocates rainfall by schedule and approved petition and carries out punitive weather'
+    - name: "Rinho Dauweng"
+      definition: "The Lord of Wood, an Elemental Lord of the Celestial Order who answers to Weizhwo directly and accepts a petition in a region's or a craft's own form; loggers, carpenters and shipbuilders petition him"
     - {name: "shouwou"}
+    - name: "Singwou"
+      definition: '"Death court": the Ministry of Final Account, overseen by Wansou Zhwo, which arrests each soul at death, reviews its moral ledger and sentences it'
+    - name: "Tanzho"
+      definition: '"Celestial Dragon": the First Classifier, the principle of classification itself, who drew the First Distinction and performed the Great Sorting; he hears no petitions and is not prayed to'
+    - name: "Teng Chou"
+      definition: '"The Celestial Record": the logographic writing of the east, one character to a morpheme, in which petitions to the celestial bureaus are written'
     - name: "Teng Gwi"
       definition: '"Celestial Minister": the overseer of one of the Spirit Bureaus, whose power is the authority of the office and not of the person'
+    - name: "Tengwou Rong Lei"
+      definition: '"The Celestial Court of Ten Thousand Spirits": the formal name of the Celestial Order, the religious and cosmological framework of the Empire of Tantsou, whose gods are officials of an impersonal bureaucracy'
     - {name: "tinmou"}
+    - name: "Tsai Sei"
+      definition: '"Creation Bureau": the Bureau of Creation, overseen by Neitsai, which governs birth, growth, reproduction and repair, the perpetuation of classified things'
+    - name: "Tsaiken"
+      definition: "The Hearth Monitor, a household spirit of the Bureau of Transformation assigned to every family, who observes its daily conduct and reports on it each year; families make offerings to it to ensure a favorable report"
     - {name: "tseising"}
     - {name: "twenmou"}
     - name: "Wai Singzhwo"
       definition: "The Ten Magistrates of the Dead in the Ministry of Final Account, each presiding over a different category of moral failing"
+    - name: "Wansou Zhwo"
+      definition: "The Chief Auditor of Souls, overseer of Singwou, the Ministry of Final Account, who reviews each soul's moral ledger after death and sentences it by its balance"
+    - name: "Wantou"
+      definition: "The Keeper of the Celestial Archive, overseer of Chou Sei, the Archive of All Records, which scholars and the Tanchei petition for insight"
+    - name: "Watsai"
+      definition: "The Forger of False Records, a demon lord of the Youweng whose lies enter the celestial archive as though true, said to have been a Chougen of the Archive of All Records"
     - name: "Wei Zhai Rwi"
       definition: "The Jade Fan Dance, the court's game of intrigue, in which a rumor, a shaming or a misfiled petition does as much harm as an army"
+    - name: "Weizhwo"
+      definition: '"Jade lord": the Jade Sovereign, Weizhwo Daunei, chief administrator of the celestial bureaucracy under Tanzho, whose authority is procedural; her Supreme Administrative Court settles jurisdiction between bureaus'
+    - name: "Wengdau Zhouwo"
+      definition: "The Lord of Earth, the strictest of the Elemental Lords, who answers to Weizhwo directly; farmers, quarry operators and builders petition him, farming communities through the territorial Touwo"
+    - name: "Wodou"
+      definition: "The Minister of Roads, overseer of Dou Sei, the Bureau of Passage; every road, river and trade route is under his jurisdiction, and an offering at a roadside shrine is a transit petition"
+    - name: "Wojing Ja"
+      definition: "The Lord of Fire, an Elemental Lord of the Celestial Order who answers to Weizhwo directly and holds fire as the principle of transformation; smiths, alchemists and mortuary workers petition him"
     - {name: "wongri"}
+    - name: "Wouchei"
+      definition: "The Instructor, a spirit of the Bureau of Creation who preserves cultural continuity, the passing of knowledge and technique across generations"
+    - name: "Yolei"
+      definition: "Trickster Spirits who inhabit the boundary between classified order and the Hwenlei, under Genhwen's authority and notoriously hard to administer"
+    - name: "Youbwi"
+      definition: '"Silver moon": the Keeper of the Jade Seal, whose seal authenticates the directives passed between the bureaus; she holds no bureau, cannot be replaced and is not petitioned'
+    - name: "Yozhwo"
+      definition: "The Custodian of Lost Seals, a power of the Youweng that is neither a demon lord nor a lesser demon, keeper of the Infernal Archive of stolen records and counterfeit seals"
+    - name: "Zhausou"
+      definition: "The Unsorted, a demon lord of the Youweng that fits no category and confuses rather than destroys: crops grow in the wrong season, rivers change direction and hierarchies invert"
+    - name: "Zhawo"
+      definition: "Spirits of continuity and renewal: in the Bureau of Creation they see that living things reproduce by their classification, and in the Bureau of Returns they feed recycled materials back into creation"
+    - name: "Zhinho"
+      definition: "The Minister of Fire, overseer of Ho Sei, the Bureau of Transformation, which governs every fire from the hearth to the wildfire and the burning that carries documents to the celestial filing system"
+    - name: "Zhoushou Zho"
+      definition: "The Lord of Water, an Elemental Lord of the Celestial Order whose element refuses stable categories; his petitions are less rigid in form, and fishers, farmers, millers and sailors make them"
+    - name: "Zhowo"
+      definition: "River Passage Spirits of the Bureau of Passage, who govern safe transit on waterways"
     - name: "Zhozhwo"
       definition: "River Administrators, spirits of the Bureau of Thunder and Rain who manage waterways and coastal weather and carry out water-borne punishments locally"
   appearanceProfile:

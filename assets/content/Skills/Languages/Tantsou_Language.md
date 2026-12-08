@@ -6189,7 +6189,7 @@ data:
     - {name: Teng Gwi, tongue: tanvuri, built: [teng, gwi]}
     - {name: Tengmou, tongue: tanvuri, kind: place, built: [teng, mou]}
     - {name: Tengrau, tongue: tanvuri, kind: given, built: [teng, rau]}
-    - {name: Tengshou, tongue: tanvuri, built: [teng, shou]}
+    - {name: Tengshou, tongue: tanvuri, kind: place, built: [teng, shou]}
     - {name: Tengshou River, tongue: translation}
     - {name: Tengwou Rong Lei, tongue: tanvuri, built: [teng, wou, rong, lei]}
     - {name: The Archive of All Records, tongue: translation}

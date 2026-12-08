@@ -6113,7 +6113,7 @@ data:
     - {name: Island Turtle, tongue: translation}
     - {name: Islander, tongue: translation}
     - {name: Ithaluor, tongue: kalihari, kind: byname, built: [itha-, luori-]}
-    - {name: Ithavanu-sul, tongue: kalihari, built: [ithavanu, sul-]}
+    - {name: Ithavanu-sul, tongue: kalihari, kind: place, built: [ithavanu, sul-]}
     - {name: Ithorinu, tongue: kalihari, kind: place}
     - {name: Ithakan, tongue: kalihari, built: [ithari, kaan-]}
     - {name: Ithasul, tongue: kalihari, built: [ithari, sul-]}
@@ -6160,7 +6160,7 @@ data:
     - {name: Nalurithan, tongue: kalihari, kind: place, built: [nalu-, rithan]}
     - {name: Naokalo, tongue: kalihari, built: [nao-, kalo-]}
     - {name: Naoliru, tongue: kalihari, kind: byname, built: [nao-, liru-]}
-    - {name: Naothuri-sul, tongue: kalihari, built: [naothuri, sul-]}
+    - {name: Naothuri-sul, tongue: kalihari, kind: place, built: [naothuri, sul-]}
     - {name: Narivothei, tongue: kalihari, kind: place}
     - {name: Olithuri, tongue: kalihari, built: [oli-, thuri-]}
     - {name: Olivail, tongue: kalihari, kind: given, built: [oli-, vail-]}
@@ -6185,7 +6185,7 @@ data:
     - {name: Speaker for the Island, tongue: translation}
     - {name: Stilt Tree, tongue: translation}
     - {name: Struck Off, tongue: translation}
-    - {name: Sul-vaan, tongue: kalihari, built: [sul-, vaan-]}
+    - {name: Sul-vaan, tongue: kalihari, kind: place, built: [sul-, vaan-]}
     - {name: Sulkula, tongue: kalihari, built: [sul-, kula-]}
     - {name: silkan, tongue: kalihari, built: [silkari, kaan-]}
     - {name: Thavonei, tongue: kalihari, kind: given, built: [thavo-, -nei]}
@@ -6277,7 +6277,7 @@ data:
     - {name: Avunithei Theilavori, tongue: kalihari, kind: given}
     - {name: Koathini Ithivanoa, tongue: kalihari, kind: given}
     - {name: Thaikunei Reikovail, tongue: kalihari, kind: given}
-    - {name: Thavunithei, tongue: kalihari}
+    - {name: Thavunithei, tongue: kalihari, kind: place}
     - {name: Luakovan, tongue: kalihari, kind: byname}
     - {name: Reikovail, tongue: kalihari, kind: byname}
     - {name: Koaluthei, tongue: kalihari, kind: byname}
@@ -6290,7 +6290,7 @@ data:
     - {name: Thavailith Reiluvao, tongue: kalihari, kind: given}
     - {name: Olathin Theiluori, tongue: kalihari, kind: given}
     - {name: Inovari Nailithuri, tongue: kalihari, kind: given}
-    - {name: Manothua Ithorinu, tongue: kalihari}
+    - {name: Manothua Ithorinu, tongue: kalihari, kind: given}
     - {name: Kaluvao Koathivai, tongue: kalihari, kind: given}
     - {name: Aneithovai Ithivanoa, tongue: kalihari, kind: given}
     - {name: Avolitha Reiluvao, tongue: kalihari, kind: given}
