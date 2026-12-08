@@ -3421,7 +3421,6 @@ data:
     - {name: Vezhrelion, tongue: byzarian, kind: place}
     - {name: Zalvarion, tongue: byzarian, kind: place}
     - {name: Zalzhelena, tongue: byzarian, built: [zalzhel, -ena], gloss: mine place}
-    - {name: Zavan, tongue: byzarian}
     - {name: Zhevranion, tongue: byzarian, built: [zhevran, -ion], gloss: gem place}
     - {name: Zighahr, tongue: byzarian, kind: given}
     - {name: Ánevazur, tongue: byzarian, kind: given}
