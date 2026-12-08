@@ -5867,15 +5867,15 @@ data:
     - {name: Crossing Shore, tongue: translation}
     - {name: tikoq hipai, tongue: shuqash, kind: place, built: [tikoq, hipai]}
     - {name: North Door, tongue: translation}
-    - {name: shuq halaq, tongue: shuqash, built: [shuq, halaq]}
+    - {name: shuq halaq, tongue: shuqash, kind: place, built: [shuq, halaq]}
     - {name: Bead Coast, tongue: translation}
-    - {name: tulish lumuq, tongue: shuqash, built: [tulish, lumuq]}
+    - {name: tulish lumuq, tongue: shuqash, kind: place, built: [tulish, lumuq]}
     - {name: Oak Valleys, tongue: translation}
     - {name: shuq siwaq, tongue: shuqash, kind: place, built: [shuq, siwaq]}
     - {name: Bead Island, tongue: translation}
     - {name: tishal hapuq, tongue: shuqash, kind: place, built: [tishal, hapuq]}
     - {name: Painted Cave, tongue: translation}
-    - {name: hikiw siwaq, tongue: shuqash, built: [hikiw, siwaq]}
+    - {name: hikiw siwaq, tongue: shuqash, kind: place, built: [hikiw, siwaq]}
     - {name: Far Island, tongue: translation}
     - {name: tiyup tahai, tongue: shuqash, built: [tiyup, tahai]}
     - {name: Sky Elder, tongue: translation}
@@ -5901,7 +5901,7 @@ data:
     - {name: sitiqnush, tongue: shuqash, kind: given, built: [sitiq, nush]}
     - {name: hiluqchim, tongue: shuqash, kind: given, built: [hiluq, chim]}
     - {name: hiluqkanan, tongue: shuqash, kind: given, built: [hiluq, kanan]}
-    - {name: shiyawkal, tongue: shuqash, built: [shiyaw, kal]}
+    - {name: shiyawkal, tongue: shuqash, kind: given, built: [shiyaw, kal]}
     - {name: tiyuplesh, tongue: shuqash, kind: given, built: [tiyup, lesh]}
     - {name: ayullesh, tongue: shuqash, kind: given, built: [ayul, lesh]}
     - {name: kulainush, tongue: shuqash, kind: given, built: [kulai, nush]}

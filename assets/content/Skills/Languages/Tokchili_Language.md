@@ -5826,7 +5826,7 @@ data:
     - {name: hayo hasko, tongue: tokchili, built: ["hayo", "hasko"]}
     - {name: hayo pokta, tongue: tokchili, kind: place, built: ["hayo", "pokta"]}
     - {name: hokpa hosa, tongue: tokchili, kind: place, built: ["hokpa", "hosa"]}
-    - {name: hokpa sompiliha, tongue: tokchili, built: ["hokpa", "sompiliha"]}
+    - {name: hokpa sompiliha, tongue: tokchili, kind: place, built: ["hokpa", "sompiliha"]}
     - {name: hoyani, tongue: tokchili, kind: given}
     - {name: ichasa, tongue: tokchili, kind: given}
     - {name: ikinko, tongue: tokchili, kind: given}
@@ -5841,7 +5841,7 @@ data:
     - {name: kelkawa, tongue: tokchili, kind: given}
     - {name: kiyo imala, tongue: tokchili, built: ["kiyo", "imala"]}
     - {name: kiyo pokta, tongue: tokchili, kind: place, built: ["kiyo", "pokta"]}
-    - {name: koyalo koyoli, tongue: tokchili, built: ["koyalo", "koyoli"]}
+    - {name: koyalo koyoli, tongue: tokchili, kind: place, built: ["koyalo", "koyoli"]}
     - {name: koyalo lintako, tongue: tokchili, kind: place, built: ["koyalo", "lintako"]}
     - {name: koyo hasko, tongue: tokchili, kind: place, built: ["koyo", "hasko"]}
     - {name: koyo imala, tongue: tokchili, built: ["koyo", "imala"]}
@@ -5860,7 +5860,7 @@ data:
     - {name: otoki, tongue: tokchili, kind: given}
     - {name: pakalo, tongue: tokchili, kind: given}
     - {name: pokta hoshalo, tongue: tokchili, kind: place, built: ["pokta", "hoshalo"]}
-    - {name: poktasko hoshalo, tongue: tokchili, built: ["poktasko", "hoshalo"]}
+    - {name: poktasko hoshalo, tongue: tokchili, kind: place, built: ["poktasko", "hoshalo"]}
     - {name: poktimala, tongue: tokchili, built: ["pokta", "imala"]}
     - {name: River Valley, tongue: translation}
     - {name: sakko hapilo, tongue: tokchili, built: ["sakko", "hapilo"]}
@@ -5884,7 +5884,7 @@ data:
     - {name: tokchili, tongue: tokchili, built: ["tokchi", "-li"]}
     - {name: Two Rivers, tongue: translation}
     - {name: Water Panther, tongue: translation}
-    - {name: wiko pihipo, tongue: tokchili, built: ["wiko", "pihipo"]}
+    - {name: wiko pihipo, tongue: tokchili, kind: place, built: ["wiko", "pihipo"]}
     - {name: wiko yohaka, tongue: tokchili, built: ["wiko", "yohaka"]}
     - {name: osaki pokta, tongue: tokchili, built: ["osaki", "pokta"], gloss: Maize Hill}
     - {name: talko falisi, tongue: tokchili, built: ["talko", "falisi"], gloss: New Town}

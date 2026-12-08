@@ -13069,7 +13069,7 @@ data:
     - {name: "guldun", tongue: khazari, kind: given}
     - {name: "guruz", tongue: khazari, kind: given}
     - {name: "halban", tongue: khazari, kind: given}
-    - {name: "hamkan", tongue: khazari}
+    - {name: "hamkan", tongue: khazari, kind: given}
     - {name: "khard-vurán", tongue: khazari, kind: byname}
     - {name: "khilvin", tongue: khazari, kind: given}
     - {name: "khirid", tongue: khazari, kind: given}
@@ -13102,7 +13102,7 @@ data:
     - {name: "tunuv", tongue: khazari, kind: given}
     - {name: "tunvun", tongue: khazari, kind: given}
     - {name: "vurun", tongue: khazari, kind: given}
-    - {name: "zamad", tongue: khazari}
+    - {name: "zamad", tongue: khazari, kind: given}
     - {name: Khazár Folk, tongue: translation, built: [khazár]}
     - {name: khazari, tongue: older}
     - {name: khazar, tongue: gloss, built: [khazár]}
@@ -13140,7 +13140,7 @@ data:
     - {name: Vorgald Hold, tongue: translation}
     - {name: varíg, tongue: khazari, built: [v-r-g, adjective]}
     - {name: hudakal, tongue: khazari, kind: place, built: [d-k-l, place]}
-    - {name: hulabat, tongue: khazari, built: [l-b-t, place]}
+    - {name: hulabat, tongue: khazari, kind: place, built: [l-b-t, place]}
     - {name: The Lost City of Hulabat, tongue: translation}
     - {name: lubát, tongue: khazari, built: [l-b-t, deed]}
     - {name: zugán, tongue: khazari, built: [z-g-n, deed]}

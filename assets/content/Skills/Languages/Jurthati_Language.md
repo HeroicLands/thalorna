@@ -7290,10 +7290,10 @@ data:
     - {name: Zijai, tongue: jurthati, kind: place, built: [zi, -jai]}
     - {name: Zojai, tongue: jurthati, kind: place, built: [zo, -jai]}
     - {name: Zuwu, tongue: jurthati, kind: place, built: [zu, wu]}
-    - {name: Hojujai, tongue: jurthati, kind: given}
+    - {name: Hojujai, tongue: jurthati, kind: byname}
     - {name: Muwojai, tongue: jurthati, kind: byname}
-    - {name: Shuiwojai, tongue: jurthati}
-    - {name: Wojai, tongue: jurthati}
+    - {name: Shuiwojai, tongue: jurthati, kind: byname}
+    - {name: Wojai, tongue: jurthati, kind: byname}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

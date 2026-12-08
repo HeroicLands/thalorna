@@ -5938,9 +5938,9 @@ data:
     - {name: gunistalwa, tongue: kelwanuk, kind: given, built: [gunis, talwa]}
     - {name: kelwatsuma, tongue: kelwanuk, kind: given, built: [kelwa, tsuma]}
     - {name: ulsemhakwa, tongue: kelwanuk, kind: given, built: [ulsem, hakwa]}
-    - {name: tuyala hapas, tongue: kelwanuk, built: [tuyala, hapas]}
+    - {name: tuyala hapas, tongue: kelwanuk, kind: place, built: [tuyala, hapas]}
     - {name: Long Inlets, tongue: translation}
-    - {name: tsawis yumis, tongue: kelwanuk, built: [tsawis, yumis]}
+    - {name: tsawis yumis, tongue: kelwanuk, kind: place, built: [tsawis, yumis]}
     - {name: Outer Beaches, tongue: translation}
     - {name: yatsala, tongue: kelwanuk, built: [yatsu, -ala]}
     - {name: Outer Islands, tongue: translation}

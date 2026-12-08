@@ -527,11 +527,11 @@ data:
     - {name: "Velanthia Region", tongue: translation}
     - {name: Velanthian, tongue: translation}
     - {name: "Velanthian Language", tongue: translation}
-    - {name: Tarvál, tongue: velanthian}
+    - {name: Tarvál, tongue: velanthian, kind: given}
     - {name: "Tarvál Host", tongue: translation}
-    - {name: Sevret, tongue: velanthian}
+    - {name: Sevret, tongue: velanthian, kind: place}
     - {name: "Sevret Host", tongue: translation}
-    - {name: Khorad, tongue: velanthian}
+    - {name: Khorad, tongue: velanthian, kind: given}
     - {name: "Khorad Host", tongue: translation}
     - {name: Brelogor, tongue: velanthian}
     - {name: Brelovod, tongue: velanthian, kind: given}
@@ -625,7 +625,7 @@ data:
     - {name: Gorvena, tongue: velanthian, kind: given}
     - {name: Gorena, tongue: velanthian, kind: given}
     - {name: Zhitana, tongue: velanthian}
-    - {name: Zhitena, tongue: velanthian}
+    - {name: Zhitena, tongue: velanthian, kind: given}
     - {name: Zhitora, tongue: velanthian}
     - {name: Milvena, tongue: velanthian}
     - {name: Milora, tongue: velanthian}
@@ -724,7 +724,7 @@ data:
     - {name: Sedravesh, tongue: velanthian, kind: place}
     - {name: Ovravesh, tongue: velanthian}
     - {name: Kodavesh, tongue: velanthian, gloss: "the horse seat"}
-    - {name: Volkarov, tongue: velanthian}
+    - {name: Volkarov, tongue: velanthian, kind: byname}
     - {name: Duvekov, tongue: velanthian, kind: byname}
     - {name: Zhitekov, tongue: velanthian}
     - {name: Dobrashov, tongue: velanthian, kind: byname}

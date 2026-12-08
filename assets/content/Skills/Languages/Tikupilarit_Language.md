@@ -5954,9 +5954,9 @@ data:
     - {name: East People, tongue: translation}
     - {name: kipirit, tongue: tikupilarit, built: [kipi, -rit]}
     - {name: Those Who Give Way, tongue: translation}
-    - {name: tiku manik, tongue: tikupilarit, built: [tiku, manik]}
+    - {name: tiku manik, tongue: tikupilarit, kind: place, built: [tiku, manik]}
     - {name: Ice Coast, tongue: translation}
-    - {name: taluq napiq, tongue: tikupilarit, built: [taluq, napiq]}
+    - {name: taluq napiq, tongue: tikupilarit, kind: place, built: [taluq, napiq]}
     - {name: Lake Tundra, tongue: translation}
     - {name: kavrumiq, tongue: tikupilarit, kind: place, built: [kavru, -miq]}
     - {name: Walrus Place, tongue: translation}

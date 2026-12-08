@@ -6386,7 +6386,7 @@ data:
   naming: {draws: [{kind: place, elements: [place]}]}
   register:
     - {name: afrun, tongue: dunhari, kind: byname}
-    - {name: amradad, tongue: dunhari}
+    - {name: amradad, tongue: dunhari, kind: place}
     - {name: Amradad Region, tongue: translation}
     - {name: atazkharu, tongue: sovidur}
     - {name: oroqidur, tongue: sovidur}
@@ -6500,7 +6500,7 @@ data:
     - {name: yorvabun, tongue: dunhari, built: [yorv-, -abun]}
     - {name: zevrogar, tongue: dunhari, built: [zevr-, -ogar]}
     - {name: Tower of the Lightning-Marked, tongue: translation}
-    - {name: qeshvadez, tongue: dunhari, built: [qeshv-, -adez]}
+    - {name: qeshvadez, tongue: dunhari, kind: place, built: [qeshv-, -adez]}
     - {name: The Glass Tower, tongue: translation}
     - {name: mezhvadez, tongue: dunhari, kind: place, built: [mezhv-, -adez]}
     - {name: The Dry Stair, tongue: translation}
@@ -6634,7 +6634,7 @@ data:
     - {name: revnarakhem, tongue: dunhari, built: [revnar, -akhem], gloss: the meeting camp}
     - {name: sevnemakhem, tongue: dunhari, built: [sevnem, -akhem], gloss: the waiting camp}
     - {name: shamvarakhem, tongue: dunhari, built: [shamvar, -akhem], gloss: the wool camp}
-    - {name: qazramavad, tongue: dunhari, built: [qazram, -avad], gloss: the black spring}
+    - {name: qazramavad, tongue: dunhari, kind: place, built: [qazram, -avad], gloss: the black spring}
     - {name: behfard, tongue: dunhari, kind: given}
     - {name: beluri, tongue: dunhari, kind: byname}
     - {name: bergoz, tongue: dunhari, kind: given}
@@ -6645,8 +6645,8 @@ data:
     - {name: firanash, tongue: dunhari, kind: given}
     - {name: gholbara, tongue: dunhari, kind: given}
     - {name: gildash, tongue: dunhari, kind: byname}
-    - {name: golbara, tongue: dunhari}
-    - {name: hadushan, tongue: dunhari}
+    - {name: golbara, tongue: dunhari, kind: given}
+    - {name: hadushan, tongue: dunhari, kind: given}
     - {name: hurdan, tongue: dunhari, kind: given}
     - {name: kaminah, tongue: dunhari, kind: given}
     - {name: kemudan, tongue: dunhari, kind: given}

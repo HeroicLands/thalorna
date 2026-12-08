@@ -4850,15 +4850,15 @@ data:
     - {name: Royal Trades of Okharis, tongue: translation}
     - {name: Shókuma, tongue: okharik, kind: byname}
     - {name: South Marches Adventurer's Guide, tongue: translation}
-    - {name: Tálumeng, tongue: okharik}
+    - {name: Tálumeng, tongue: okharik, kind: byname}
     - {name: Tarembe, tongue: okharik, kind: place}
     - {name: Thumbel, tongue: okharik, kind: place}
-    - {name: Wámbuchi, tongue: okharik}
-    - {name: Yéshiro, tongue: okharik}
-    - {name: Zhíkande, tongue: okharik}
-    - {name: Dóngaru, tongue: okharik}
-    - {name: Kirofa, tongue: okharik}
-    - {name: Ngorasha, tongue: okharik}
+    - {name: Wámbuchi, tongue: okharik, kind: byname}
+    - {name: Yéshiro, tongue: okharik, kind: byname}
+    - {name: Zhíkande, tongue: okharik, kind: byname}
+    - {name: Dóngaru, tongue: okharik, kind: byname}
+    - {name: Kirofa, tongue: okharik, kind: byname}
+    - {name: Ngorasha, tongue: okharik, kind: byname}
     - {name: Shókuma Tribe, tongue: translation}
     - {name: Shókuma Village, tongue: translation}
     - {name: Shurem, tongue: okharik, built: [shurem]}
@@ -4927,7 +4927,7 @@ data:
     - {name: Tiru, tongue: okharik, kind: given}
     - {name: Lakhor, tongue: okharik, kind: given}
     - {name: Ngoro, tongue: okharik, kind: given}
-    - {name: Khamunda, tongue: okharik}
+    - {name: Khamunda, tongue: okharik, kind: byname}
     - {name: Thokili Zheking, tongue: okharik, built: [thokili, zheku, -ing]}
     - {name: Yenor Zhabing, tongue: okharik, built: [yenor, zhab-, -ing]}
     - {name: Ngorelku Ngweloring, tongue: okharik, built: [ngorelku, ngweloru, -ing]}

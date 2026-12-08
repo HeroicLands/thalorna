@@ -6908,7 +6908,7 @@ data:
     - {name: The Ring of Turned Paths, tongue: translation}
     - {name: Khálpilonpu, tongue: other:aelendi}
     - {name: The Kept Fire, tongue: translation}
-    - {name: Káralson, tongue: elavendri}
+    - {name: Káralson, tongue: elavendri, kind: place}
     - {name: The Hall Under the Hill, tongue: translation}
     - {name: The Dusk Ford, tongue: translation}
     - {name: Ólvarne, tongue: elavendri}
@@ -7018,7 +7018,7 @@ data:
     - {name: The Coast Road, tongue: translation}
     - {name: Quay Council of Sarmelis, tongue: translation}
     - {name: Garrison of Durmelen, tongue: translation}
-    - {name: Morthal, tongue: elavendri}
+    - {name: Morthal, tongue: elavendri, kind: place}
     - {name: The Morthal March, tongue: translation}
     - {name: The Morthal Watch, tongue: translation}
     - {name: Warden of Morthal, tongue: translation}

@@ -8187,7 +8187,7 @@ data:
     - {name: gez'el'retha, tongue: khelathi, kind: given}
     - {name: gezazabu, tongue: khelathi, kind: place}
     - {name: gezer, tongue: khelathi}
-    - {name: gezerker, tongue: khelathi}
+    - {name: gezerker, tongue: khelathi, kind: given}
     - {name: hálzi, tongue: khelathi}
     - {name: halzi'a, tongue: khelathi}
     - {name: izet-ge, tongue: khelathi, kind: place}
@@ -8195,7 +8195,7 @@ data:
     - {name: khelansi, tongue: khelathi, kind: given}
     - {name: khelaut-ithnet, tongue: khelathi, kind: place}
     - {name: khelaut-iuthnet, tongue: khelathi}
-    - {name: khelayu, tongue: khelathi}
+    - {name: khelayu, tongue: khelathi, kind: given}
     - {name: khelunu, tongue: khelathi, kind: place}
     - {name: khelzuret, tongue: khelathi, kind: place}
     - {name: legha'lutu, tongue: khelathi}
@@ -8207,13 +8207,13 @@ data:
     - {name: medjatozo, tongue: khelathi}
     - {name: meglar, tongue: khelathi}
     - {name: qezmel, tongue: khelathi}
-    - {name: tha'ulgau, tongue: khelathi}
+    - {name: tha'ulgau, tongue: khelathi, kind: byname}
     - {name: thaz'lekhau, tongue: khelathi}
     - {name: wagaru, tongue: khelathi, kind: place}
     - {name: yaleth, tongue: khelathi}
     - {name: zemelu, tongue: khelathi}
     - {name: zethel, tongue: khelathi}
-    - {name: zetun, tongue: khelathi}
+    - {name: zetun, tongue: khelathi, kind: place}
     - {name: zileti, tongue: khelathi, kind: place}
     - {name: zinlegir, tongue: khelathi, kind: given}
     - {name: zinuri, tongue: khelathi, kind: given}
@@ -8223,7 +8223,7 @@ data:
     - {name: amqel-miglet, tongue: khelathi, kind: place}
     - {name: anlagh-zetun, tongue: khelathi, kind: place}
     - {name: anzet-qelt, tongue: khelathi, kind: place}
-    - {name: au'khelathu, tongue: khelathi}
+    - {name: au'khelathu, tongue: khelathi, kind: place}
     - {name: belgen-zalu, tongue: khelathi, kind: place}
     - {name: chathu, tongue: khelathi, kind: place}
     - {name: gadju-mulu, tongue: khelathi, kind: place}

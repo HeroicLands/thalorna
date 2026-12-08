@@ -924,7 +924,7 @@ data:
     - {name: Thuressa Ghodunes, tongue: bethuan}
     - {name: Metrissa, tongue: bethuan}
     - {name: Bethura, tongue: bethuan, kind: place}
-    - {name: Dorashos, tongue: bethuan}
+    - {name: Dorashos, tongue: bethuan, kind: given}
     - {name: Ghérvanos Bashiros, tongue: bethuan}
     - {name: Udrisos Zakinos, tongue: bethuan}
     - {name: Lothion Wadines, tongue: bethuan}
@@ -940,7 +940,7 @@ data:
     - {name: Khankhor Sufanon, tongue: bethuan}
     - {name: Krenirtha, tongue: bethuan, kind: given}
     - {name: Ghalisa Safirides, tongue: bethuan}
-    - {name: Ghígnana, tongue: bethuan}
+    - {name: Ghígnana, tongue: bethuan, kind: given}
     - {name: Oshira, tongue: bethuan, kind: place}
     - {name: Khalath-Mara, tongue: bethuan, kind: byname}
     - {name: Vilérian, tongue: bethuan}

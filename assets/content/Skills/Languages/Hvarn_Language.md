@@ -4530,8 +4530,8 @@ data:
     - {name: Zhavel, tongue: hvarn, kind: given}
     - {name: Ourn, tongue: hvarn, kind: given}
     - {name: Klemsi, tongue: hvarn, kind: given}
-    - {name: Rhevzhen, tongue: hvarn}
-    - {name: Tudzelv, tongue: hvarn}
+    - {name: Rhevzhen, tongue: hvarn, kind: given}
+    - {name: Tudzelv, tongue: hvarn, kind: given}
     - {name: Venesh, tongue: hvarn, kind: given}
     - {name: Melerhu, tongue: hvarn, kind: given}
     - {name: Dzorin, tongue: hvarn, kind: given}
@@ -4540,10 +4540,10 @@ data:
     - {name: Termen, tongue: hvarn, kind: given}
     - {name: Ovru, tongue: hvarn, kind: given}
     - {name: Rhistne, tongue: hvarn, kind: given}
-    - {name: Tsedvern, tongue: hvarn}
-    - {name: Rhonzhel, tongue: hvarn}
+    - {name: Tsedvern, tongue: hvarn, kind: byname}
+    - {name: Rhonzhel, tongue: hvarn, kind: byname}
     - {name: Klemverd, tongue: hvarn, kind: byname}
-    - {name: Hvurnash, tongue: hvarn}
+    - {name: Hvurnash, tongue: hvarn, kind: byname}
     - {name: Dzelbern, tongue: hvarn, kind: byname}
     - {name: Vrestun, tongue: hvarn, kind: byname}
     - {name: Shulner, tongue: hvarn, kind: given}
