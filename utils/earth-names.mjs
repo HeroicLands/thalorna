@@ -832,6 +832,8 @@ const CONTEXTUAL_HOMOGRAPHS = [
 const READER_LANGUAGES = /\b(?:english|french|latin)\b/gi;
 // The declared `data.english` key, a people's English demonym block.
 const ENGLISH_KEY = /^( {2})english(?=:)/;
+// The same key inside a flow-style `data` map, after only plain top-level entries.
+const FLOW_ENGLISH_KEY = /(?<=^data: \{(?:[^{}]*, )?)english(?=: )/u;
 // Capitalized only: "common speech" in lower case is an in-setting lingua franca.
 const COMMON = /\bCommon[- ](?:tongue|Tongue|Speech)\b/g;
 // Any case: no people in the setting calls its year-count common.
@@ -890,6 +892,7 @@ export function findEarthNames(file, text, names = earthMatcher(), files = pronu
         } else {
             inEnglish = false;
         }
+        line = line.replace(FLOW_ENGLISH_KEY, (word) => " ".repeat(word.length));
         // Blank a retired entry's form, keeping every column.
         if (inRetired)
             line = line.replace(RETIRED_FORM, (_all, key, value) => key + " ".repeat(value.length));

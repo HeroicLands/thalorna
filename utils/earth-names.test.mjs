@@ -86,6 +86,17 @@ test("the data.english key passes and the word elsewhere is still refused", () =
     assert.equal(findEarthNames("a.md", "data:\n    english: x").length, 1);
 });
 
+test("the data.english key passes in a flow-style data map", () => {
+    assert.deepEqual(findEarthNames("a.md", 'data: {english: {demonym: "Goblin"}}'), []);
+    assert.deepEqual(
+        findEarthNames("a.md", 'data: {packFolder: ankaris, english: {demonym: "Pelwar"}}'),
+        [],
+    );
+    assert.equal(findEarthNames("a.md", "data: {english: {demonym: English}}").length, 1);
+    assert.equal(findEarthNames("a.md", "data: {names: {english: x}}").length, 1);
+    assert.equal(findEarthNames("a.md", "info: {english: x}").length, 1);
+});
+
 test("the gazetteer template's english block may describe its own fields", () => {
     const block = [
         "data:",

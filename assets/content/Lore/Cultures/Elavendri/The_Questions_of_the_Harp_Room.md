@@ -26,7 +26,7 @@ The fixed answers are the same in every College. The sayings are not: every Coll
 
 The last question is not answered. Its fixed answer is the oldest utterance in the College's record of prophecies, and after the candidate has recited it the Master asks how it is to be read. It reads two ways. The white at the foot of the crown's page ([[lore-treelinelay|The Lay of the Tree Line]]) may be filled because the crown has taken the mountains, and then the line of kings is ended; or because the crown and the Lodge have nothing left between them to say, and then the line is complete, as a ring is closed. A candidate who chooses either reading is sent back a year. A candidate who says that the question is not closed is admitted.
 
-The English rendering is in iambic tetrameter, rhymed in couplets.
+The translation is in iambic tetrameter, rhymed in couplets.
 
 : The Door {#door}
 

@@ -6,6 +6,7 @@ import test from "node:test";
 import YAML from "yaml";
 import { splitFrontmatter } from "@heroiclands/package-build/engine/diagnostics";
 import { WORD_CLASS_BASES, parseWordClass } from "@heroiclands/package-build/engine/word-classes";
+import { REGISTER_KINDS } from "@heroiclands/package-build/engine/language-terms";
 const read = (file) => {
     const raw = fs.readFileSync(file, "utf8");
     return { file, raw, fm: YAML.parse(splitFrontmatter(raw).yaml) };
@@ -211,7 +212,14 @@ test("Okharik preserves original words, meanings, names, metadata and prose", ()
     assert.equal(splitFrontmatter(note.raw).body.split(romanNote).length, 2);
     assert.equal(
         hash(
-            beforeRespelling(approvedEnglishForms(splitFrontmatter(note.raw).body))
+            beforeRespelling(
+                approvedEnglishForms(
+                    splitFrontmatter(note.raw).body.replace(
+                        "Sacred liturgical texts were fixed at this time, and oral tradition and written inscription have kept them with little change.",
+                        "Sacred liturgical texts were fixed at this time and have been preserved with remarkable fidelity through oral tradition and written inscription.",
+                    ),
+                ),
+            )
                 .replace(romanNote + "\n\n", "")
                 .replace(/\*\*Coining\.\*\*[^\n]*\n\n/u, "")
                 .replace(/\n## Everyday speech\n[\s\S]*$/u, ""),
@@ -377,18 +385,18 @@ test("configured Okharik stays Roman and enforces its real wordbook and language
 const ORIGINAL_DIGEST = "8a44d9caa84bc3ac5c0ecbee72e6bc85f713931682bb433dd6af5655337021fe";
 /** Register rows the language note accepts beyond its original register, each exactly once. */
 const approvedRegisterRows = () => [
-    { name: "Dorumbe", tongue: "okharik" },
-    { name: "Hasembe", tongue: "okharik" },
-    { name: "Khandoru", tongue: "okharik" },
-    { name: "Kwendo", tongue: "okharik" },
-    { name: "Mbarelo", tongue: "okharik" },
-    { name: "Ngarali", tongue: "okharik" },
-    { name: "Njeko", tongue: "okharik" },
-    { name: "Okhelo", tongue: "okharik" },
+    { name: "Dorumbe", tongue: "okharik", kind: "byname" },
+    { name: "Hasembe", tongue: "okharik", kind: "byname" },
+    { name: "Khandoru", tongue: "okharik", kind: "given" },
+    { name: "Kwendo", tongue: "okharik", kind: "place" },
+    { name: "Mbarelo", tongue: "okharik", kind: "given" },
+    { name: "Ngarali", tongue: "okharik", kind: "place" },
+    { name: "Njeko", tongue: "okharik", kind: "place" },
+    { name: "Okhelo", tongue: "okharik", kind: "place" },
     { name: "South Marches Adventurer's Guide", tongue: "translation" },
-    { name: "Tarembe", tongue: "okharik" },
-    { name: "Thumbel", tongue: "okharik" },
-    { name: "Ukhedo", tongue: "okharik" },
+    { name: "Tarembe", tongue: "okharik", kind: "place" },
+    { name: "Thumbel", tongue: "okharik", kind: "place" },
+    { name: "Ukhedo", tongue: "okharik", kind: "given" },
     ...settlementRegisterRows(),
 ];
 /** Settlement names coined for the Okharis tables, each a head word and a word of belonging. */
@@ -449,7 +457,9 @@ function originalDigest(fm) {
     const { words: _words, fields: _fields, roman: _roman, ...authored } = fm.data;
     const data = JSON.parse(beforeRespelling(JSON.stringify(authored)));
     data.retired = data.retired.filter((row) => !respelled.some(([, was]) => row.form === was));
-    data.register = historicalRegister(data.register);
+    data.register = historicalRegister(data.register).map(({ kind, ...row }) =>
+        REGISTER_KINDS.includes(kind) ? row : { ...row, kind },
+    );
     const description = swapOnce(fm.description, "Okharik city-states", "Okhari city-states");
     return hash({ ...fm, description, data });
 }

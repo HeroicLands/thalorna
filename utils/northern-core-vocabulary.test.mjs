@@ -135,8 +135,8 @@ test("Nordmal geography corrections preserve unrelated baseline prose", () => {
     const altered = {
         ...language,
         raw: language.raw.replace(
-            "A language of harsh beauty, Nordmal",
-            "A language of soft beauty, Nordmal",
+            "Nordmal speakers are known for direct, forceful speech",
+            "Nordmal speakers are known for direct, gentle speech",
         ),
     };
     assert.notEqual(altered.raw, language.raw);

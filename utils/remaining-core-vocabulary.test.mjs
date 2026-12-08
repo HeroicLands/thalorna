@@ -250,11 +250,24 @@ const replacedProse = new Map([
                 "array_to_string(list_transform(notes, n -> '[[' || n || '|]]'), ', ')",
                 "array_to_string(list_distinct(list_transform(notes, n -> '[[' || split_part(n, '#', 1) || '|]]')), ', ')",
             ],
+            ["on _r_. _Orghunoq_, _Koduyur_", "on _r_. Orghunoq, _Koduyur_"],
+            [
+                'In Sovidur, _orghun_ "paramount chief" and the union suffix _-oq_ make _Orghunoq_;',
+                'In Sovidur, orghun "paramount chief" and the union suffix _-oq_ make Orghunoq;',
+            ],
         ],
     ],
     [
         notePath("skill-sowideslng"),
         [
+            ['from _sovid_ "rider" and', 'from sovid "rider" and'],
+            ["(_orghun_, _otviil_)", "(orghun, _otviil_)"],
+            ['.** _sovid_ "rider" and _diqraq_', '.** sovid "rider" and _diqraq_'],
+            [
+                "the _dovaq_. The tribes stand alone. Now and then a dictator, the _orghun_, forces several of them together by the sword, and the binding he holds over them is his _orghunoq_. It lasts only as long as he lives: when the _orghun_ dies,",
+                "the dovaq. The tribes stand alone. Now and then a dictator, the orghun, forces several of them together by the sword, and the binding he holds over them is his orghunoq. It lasts only as long as he lives: when the orghun dies,",
+            ],
+            ["| Sovidur | _sovid_ + _-ur_ |", "| Sovidur | sovid + _-ur_ |"],
             [
                 "a front stem is made of _e_, _o_ and _u_ and the lighter _k_ and _g_; and _i_ sits with either.",
                 "a front stem is made of _e_ and the lighter _k_ and _g_; and _i_ sits with either. A stem written with _o_ or _u_ keeps the group it was coined in, and its endings stay as written.",

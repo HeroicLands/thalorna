@@ -11,6 +11,7 @@ import YAML from "yaml";
 import { splitFrontmatter } from "@heroiclands/package-build/engine/diagnostics";
 import { pieceGlosses } from "@heroiclands/package-build/engine/word-rows";
 import { dictionaryAndTermRows } from "@heroiclands/package-build/engine/dictionary-rows";
+import { REGISTER_KINDS } from "@heroiclands/package-build/engine/language-terms";
 import { CONTENT_DIR, addressOf, notePath } from "./note-index.mjs";
 import { respellVileria } from "../contrib/vileria-sweep.mjs";
 import { withGuidePairSpellings, withGuidePairProse } from "./guide-pair-preservation.mjs";
@@ -673,6 +674,30 @@ function withRegisterRemovals(fm, file) {
     return copy;
 }
 
+/**
+ * The baseline with each register row carrying the name kind the current note
+ * states for the row of the same name and tongue. A baseline row that states a
+ * kind keeps it, and a current kind outside the register kinds is not copied.
+ */
+function withRegisterKinds(fm, current) {
+    const rows = current?.data?.register;
+    if (!Array.isArray(fm.data?.register) || !Array.isArray(rows)) return fm;
+    const kinds = new Map();
+    for (const row of rows) {
+        if (typeof row?.name !== "string" || !REGISTER_KINDS.includes(row.kind)) continue;
+        const key = `${lower(row.name)}\u0000${row.tongue}`;
+        kinds.set(key, kinds.has(key) && kinds.get(key) !== row.kind ? undefined : row.kind);
+    }
+    const copy = structuredClone(fm);
+    copy.data.register = copy.data.register.map((row) => {
+        if (typeof row?.name !== "string" || row.tongue === undefined || Object.hasOwn(row, "kind"))
+            return row;
+        const kind = kinds.get(`${lower(row.name)}\u0000${row.tongue}`);
+        return kind ? { ...row, kind } : row;
+    });
+    return copy;
+}
+
 /** Baseline words replaced by a ruling, by file: each baseline form and the entry written in its place. */
 const wordRenames = new Map([
     [
@@ -1275,6 +1300,137 @@ export function baselineProse(before, file) {
     );
 }
 
+/**
+ * Baseline lines that later approved prose revisions rewrite, by address: each
+ * pair is a whole line of the compared baseline and the line that stands for it.
+ */
+const REVISED_PROSE = new Map([
+    [
+        "skill-dunharlng",
+        [
+            [
+                "The offices of the Amradi court take _-ader_ and _-abun_: the sovereign is the _Shebarader_, and his ministers are _vashkader_. The storm cults take _-ogar_ for their lineages and their ranks, from the apprentice (_hamelogar_) to the senior elder (_ruzhogar_). The [[skill-dunharlng#lexicon|Dunhari Lexicon]] gives the stems and every built form.",
+                "The offices of the Amradi court take _-ader_ and _-abun_: the sovereign is the _Shebarader_, and his ministers are _vashkader_. The storm cults take _-ogar_ for their lineages and their ranks, from the apprentice (_hamelogar_) to the senior elder (ruzhogar). The [[skill-dunharlng#lexicon|Dunhari Lexicon]] gives the stems and every built form.",
+            ],
+            [
+                "**An office** is a stem with _-ader_, _-abun_ or _-ogar_, written alone: the Shebarader's _vazhmader_ and _gholvabun_, the storm cults' _zevrogar_ and _ruzhogar_. The great offices of the court and the realm itself are named in the language of these pages.",
+                "**An office** is a stem with _-ader_, _-abun_ or _-ogar_, written alone: the Shebarader's _vazhmader_ and _gholvabun_, the storm cults' _zevrogar_ and ruzhogar. The great offices of the court and the realm itself are named in the language of these pages.",
+            ],
+        ],
+    ],
+    [
+        "skill-khelathlng",
+        [
+            [
+                "The particles are _elu_ (of, upon), _ezu_ (in), _ez_ (to, toward) and _agu_",
+                "The particles are elu (of, upon), _ezu_ (in), _ez_ (to, toward) and _agu_",
+            ],
+            [
+                "work, _elu_, and the god, the ruler or the author it belongs to, as in _Zamlet elu",
+                "work, elu, and the god, the ruler or the author it belongs to, as in _Zamlet elu",
+            ],
+            [
+                "An office is an agent in _-ar_ and, where it holds something, _elu_ and what it holds, as every construct does. The harpooner is _zugelar_ and the bearer is _tuqal_. The butcher of the offering is _tegular elu nelgat_, the one who divides the take. The keeper of the charter is _lagathar elu qathur_, and the scout of the marshes is _mazelar elu shebazet_, the same _mazelar_ that is a surveyor. The boat-steerer is the _igelar_, the boatman.",
+                "An office is an agent in _-ar_ and, where it holds something, elu and what it holds, as every construct does. The harpooner is _zugelar_ and the bearer is _tuqal_. The butcher of the offering is _tegular elu nelgat_, the one who divides the take. The keeper of the charter is _lagathar elu qathur_, and the scout of the marshes is _mazelar elu shebazet_, the same _mazelar_ that is a surveyor. The boat-steerer is the _igelar_, the boatman.",
+            ],
+            [
+                "**The linking word is _elu_.** It is the same element that links the halves of a",
+                "**The linking word is elu.** It is the same element that links the halves of a",
+            ],
+            [
+                "whatever holds it. What follows _elu_ is a realm, a city, a god or a house:",
+                "whatever holds it. What follows elu is a realm, a city, a god or a house:",
+            ],
+            [
+                "These name what a body does, and stand between the head-word and _elu_.",
+                "These name what a body does, and stand between the head-word and elu.",
+            ],
+            [
+                "| _lutgar_  | the inn, innkeepers       | _genzet_  | the court, litigants         |",
+                "| _lutgar_  | the inn, innkeepers       | genzet    | the court, litigants         |",
+            ],
+            [
+                "| _gezan_   | a weight of metal, debt   | _mazgaru_ | bulk, volume                 |",
+                "| gezan     | a weight of metal, debt   | _mazgaru_ | bulk, volume                 |",
+            ],
+            [
+                "Several are the ordinary word doing double duty: _gezan_ is a weight of metal",
+                "Several are the ordinary word doing double duty: gezan is a weight of metal",
+            ],
+            [
+                "tenth of a _gezan_ is a _qelu_ in the street and a _qezelet_ on an attestation,",
+                "tenth of a gezan is a qelu in the street and a _qezelet_ on an attestation,",
+            ],
+        ],
+    ],
+    [
+        "skill-nordmalng",
+        [
+            [
+                "Nordmal is the tongue of the frozen north, spoken across the five [[lore-nordheimnclt|Nordmen]] kingdoms of [[affiliation-kngdmnrdhm|Kingdom of Nordheim]], [[affiliation-kingdomlgn|Kingdom of Malagna]], [[affiliation-kingdmnrgd|Kingdom of Norgaad]], [[affiliation-kingdmtrgd|Kingdom of Targud]], and [[affiliation-kngdmvthgrd|Kingdom of Vithgard]], as well as in [[place-stormveld|Stormveld]], in north-central [[place-eilwith|Eilwìth]], where Nordman settlers rule Eilwìthan communities. A language of harsh beauty, Nordmal reflects the strength, resilience, and warrior culture of its speakers.",
+                "Nordmal is the tongue of the frozen north, spoken across the five [[lore-nordheimnclt|Nordmen]] kingdoms of [[affiliation-kngdmnrdhm|Kingdom of Nordheim]], [[affiliation-kingdomlgn|Kingdom of Malagna]], [[affiliation-kingdmnrgd|Kingdom of Norgaad]], [[affiliation-kingdmtrgd|Kingdom of Targud]], and [[affiliation-kngdmvthgrd|Kingdom of Vithgard]], as well as in [[place-stormveld|Stormveld]], in north-central [[place-eilwith|Eilwìth]], where Nordman settlers rule Eilwìthan communities.",
+            ],
+            [
+                "Nordmal speakers are known for direct, forceful speech. The language employs strong stress patterns, guttural consonants, and harsh consonant clusters that give it a martial character. Yet beneath this severity lies a poetic tradition of considerable depth—the skalds (bards and poets) of the north compose intricate verse in Nordmal, using complex alliterative patterns and kennings (metaphorical names) that require years of training to master.",
+                "Nordmal speakers are known for direct, forceful speech. The language employs strong stress patterns, guttural consonants, and harsh consonant clusters that give it a martial character. The skalds (bards and poets) of the north compose verse in Nordmal bound by alliteration and kennings (metaphorical names), a craft that takes years of training to master.",
+            ],
+            [
+                "Two inventories decide whether a name can be Nordmal at all, and both are closed. A name that opens or closes outside them belongs to some other tongue however well its middle behaves, and the closing is the stronger cue of the two, because the last sound by itself places a name in its class. Ordinary words keep the same openings and take a wider range of closings, so _skip_ and _hov_ are Nordmal and no name is.",
+                "Two inventories decide whether a name can be Nordmal at all, and both are closed. A name that opens or closes outside them belongs to some other tongue however well its middle behaves, and the closing is the stronger cue of the two, because the last sound by itself places a name in its class. Ordinary words keep the same openings and take a wider range of closings, so _skip_ and hov are Nordmal and no name is.",
+            ],
+            [
+                "**The rank is Skald.** The [[affiliation-skaldscrcl|Skalds' Circle]] writes its sworn rank, [[lore-skaldrnk|Skald]], with the acute, and so are the offices built on it: the **Hirvskáld** and the **Logskáld**, and in the plural the Hirvskaldar and the Logskaldar. Every other use carries no accent—the kept word _skald_, the `-skald` element, and a skald spoken of as the ordinary noun—so the mark tells a reader when the Circle's standing is meant.",
+                "**The rank is Skald.** The [[affiliation-skaldscrcl|Skalds' Circle]] writes its sworn rank, [[lore-skaldrnk|Skald]], with the acute, and so are the offices built on it: the **Hirvskáld** and the **Logskáld**, and in the plural the Hirvskaldar and the Logskaldar. Every other use carries no accent—the kept word skald, the `-skald` element, and a skald spoken of as the ordinary noun—so the mark tells a reader when the Circle's standing is meant.",
+            ],
+        ],
+    ],
+    [
+        "skill-varokhlng",
+        [
+            [
+                "Varokhi is the tongue of the tribal peoples of the [[place-vrystwald|Vristwald]] forests and portions of western [[place-eilwith|Eilwìth]], spoken by the fierce and fiercely independent [[lore-varokhiclt|Varokhi]] clans. A language with no written form, preserved entirely through oral tradition, Varokhi stands as a testament to the power of spoken word and memory among peoples who reject the written traditions of settled kingdoms.",
+                "Varokhi is the tongue of the tribal peoples of the [[place-vrystwald|Vristwald]] forests and portions of western [[place-eilwith|Eilwìth]], spoken by the fierce and fiercely independent [[lore-varokhiclt|Varokhi]] clans. Varokhi has no written form; it lives entirely in oral tradition, among peoples who reject the written traditions of settled kingdoms.",
+            ],
+            [
+                "The practice of _eth-kethrun_ (taking a true name) marks the transition to adulthood. A young person earns their true name through a deed of significance, and thereafter this becomes their primary identifier. Some individuals hold multiple names from different periods of their life, each encoding a chapter of their biography.",
+                "The practice of eth-kethrun (taking a true name) marks the transition to adulthood. A young person earns their true name through a deed of significance, and thereafter this becomes their primary identifier. Some individuals hold multiple names from different periods of their life, each encoding a chapter of their biography.",
+            ],
+        ],
+    ],
+    [
+        "skill-nyalbnlng",
+        [
+            [
+                "The language is remarkable for its sophisticated system of drum and tone communication, which permits long-distance transmission of complex messages across the savanna and through forested regions. This feature, combined with its tonal phonology and rich metaphorical vocabulary, gives Nyáluban a distinctive character among the world's languages.",
+                "Nyáluban can be drummed as well as spoken: its drum and tone signals carry complex messages over long distances across the savanna and through forested regions. The drum speech, the tonal phonology and a rich metaphorical vocabulary together set Nyáluban apart among the world's languages.",
+            ],
+            [
+                "Contemporary Nyáluban shows some dialectal variation, though the oral tradition and cultural emphasis on standardized forms has maintained remarkable coherence across dispersed communities:",
+                "Contemporary Nyáluban shows some dialectal variation, though the oral tradition and the weight its speakers give to standard forms keep it coherent across dispersed communities:",
+            ],
+            [
+                "A Nyáluban noun stands in a class its prefix marks, and an ending says what a word has become: _ruwo_ is the lion, and _[[affiliation-ruwozi|Ruwozi]]_ is the clan of the lion, the people who are _of_ it. A name of rank is two words, the head first and the thing it stands for after: _Nyoli Ruwozi_ is the Daughter of the Lion, and _[[lore-shorinyadty|Shorinya Ndafo]]_ is the Great Brightness.",
+                "A Nyáluban noun stands in a class its prefix marks, and an ending says what a word has become: _ruwo_ is the lion, and _[[affiliation-ruwozi|Ruwozi]]_ is the clan of the lion, the people who are _of_ it. A name of rank is two words, the head first and the thing it stands for after: Nyoli Ruwozi is the Daughter of the Lion, and _[[lore-shorinyadty|Shorinya Ndafo]]_ is the Great Brightness.",
+            ],
+            [
+                "**A person** carries a given name and a clan or tribe, joined by _nu_: [[being-tabesnfnjr|Tabeso nu Fénjara]] is Tabeso, of the [[affiliation-fenjara|Fénjara]]. A man's given name commonly closes on _-o_, and a woman's on _-a_; the name lists above hold the names in use, and a name of standing such as _Nyoli Ruwozi_ passes from one holder to the next.",
+                "**A person** carries a given name and a clan or tribe, joined by _nu_: [[being-tabesnfnjr|Tabeso nu Fénjara]] is Tabeso, of the [[affiliation-fenjara|Fénjara]]. A man's given name commonly closes on _-o_, and a woman's on _-a_; the name lists above hold the names in use, and a name of standing such as Nyoli Ruwozi passes from one holder to the next.",
+            ],
+        ],
+    ],
+]);
+
+/** `text` with every line {@link REVISED_PROSE} names for the note rewritten. */
+function withRevisedProse(text, file) {
+    const pairs = [...REVISED_PROSE].find(([address]) => notePath(address) === file)?.[1];
+    if (!pairs) return text;
+    const revised = new Map(pairs);
+    return text
+        .split("\n")
+        .map((line) => revised.get(line) ?? line)
+        .join("\n");
+}
+
 export function assertEncodingMigrationPreserved(
     current,
     baseline = beforeEncodingMigration(current.file),
@@ -1284,21 +1440,24 @@ export function assertEncodingMigrationPreserved(
     const file = current.file;
     const actual = canonical(current.fm, file),
         expected = canonical(
-            withRegisterRemovals(
-                withRegisterRenames(
-                    withRegisterSplits(
-                        withEnglishNameLists(
-                            withDroppedExamples(
-                                withRespellings(
-                                    withTranslationRetags(
-                                        withNameForms(
-                                            withoutRetiredSounds(
-                                                withGuideSounds(
-                                                    withWordRenames(before.fm, file),
-                                                    file,
+            withRegisterKinds(
+                withRegisterRemovals(
+                    withRegisterRenames(
+                        withRegisterSplits(
+                            withEnglishNameLists(
+                                withDroppedExamples(
+                                    withRespellings(
+                                        withTranslationRetags(
+                                            withNameForms(
+                                                withoutRetiredSounds(
+                                                    withGuideSounds(
+                                                        withWordRenames(before.fm, file),
+                                                        file,
+                                                    ),
                                                 ),
+                                                current.fm,
                                             ),
-                                            current.fm,
+                                            file,
                                         ),
                                         file,
                                     ),
@@ -1312,7 +1471,7 @@ export function assertEncodingMigrationPreserved(
                     ),
                     file,
                 ),
-                file,
+                current.fm,
             ),
             file,
         );
@@ -1351,7 +1510,7 @@ export function assertEncodingMigrationPreserved(
         );
     if (roles.length && isNote(file, "skill-atarzadilng")) {
         const addition =
-            " The derived-word titles _toqel_, _zhudek_, _rezhul_ and _shekhul_ stand with their meanings and derivations in the name register.";
+            " The derived-word titles _toqel_, zhudek, rezhul and _shekhul_ stand with their meanings and derivations in the name register.";
         assert(body.includes(addition), "the title/name role remains in the reading guidance");
         body = body.replace(addition, "");
         const column = 'SELECT name AS "Name", coalesce(gloss, \'—\') AS "Meaning", ';
@@ -1360,7 +1519,7 @@ export function assertEncodingMigrationPreserved(
     }
     if (roles.length && isNote(file, "skill-khelathlng")) {
         const addition =
-            'The rank morphemes _nelgir_ ("god"), _lekhau_ ("sacred power") and _halzi_ ("heart, and the account a heart answers for") are stems of the corresponding nouns.';
+            'The rank morphemes _nelgir_ ("god"), lekhau ("sacred power") and _halzi_ ("heart, and the account a heart answers for") are stems of the corresponding nouns.';
         assert(body.includes(addition), "the rank-stem roles remain explicit");
         body = body.replace(addition + "\n\n", "");
     }
@@ -1375,6 +1534,7 @@ export function assertEncodingMigrationPreserved(
     if (isNote(file, "skill-nyalbnlng"))
         for (const [span, link] of nyalubanLinkPromotions)
             originalBody = originalBody.replace(span, link);
+    originalBody = withRevisedProse(originalBody, file);
     // Existing English and sample lines retain their bytes and order. New
     // explanatory prose may be added; an old reading cannot disappear.
     const lines = body.split("\n");

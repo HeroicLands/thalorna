@@ -8,6 +8,7 @@ import YAML from "yaml";
 import { splitFrontmatter } from "@heroiclands/package-build/engine/diagnostics";
 import { dictionaryAndTermRows } from "@heroiclands/package-build/engine/dictionary-rows";
 import { parseWordClass, WORD_CLASS_BASES } from "@heroiclands/package-build/engine/word-classes";
+import { REGISTER_KINDS } from "@heroiclands/package-build/engine/language-terms";
 import { notePath } from "./note-index.mjs";
 const read = (file) => {
     const raw = fs.readFileSync(file, "utf8");
@@ -77,6 +78,7 @@ test("Osket preserves all original meanings, optional writings and name interpre
     delete fm.data.words;
     // The new repertoire is checked independently by roman-inventories.test.mjs.
     delete fm.data.roman;
+    for (const row of fm.data.register) if (REGISTER_KINDS.includes(row.kind)) delete row.kind;
     assert.equal(fm.data.fields.pop().name, "Everyday speech");
     assert.equal(hash(fm), "d38fd6324c8ae2b297638ab7709f5ed3cf48a5da5c7b34e73c5eb0971a1defb1");
     const body = splitFrontmatter(language.raw).body.replace(

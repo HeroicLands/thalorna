@@ -22,6 +22,7 @@ import {
     BEING_LOOK_VOCABULARY,
 } from "@heroiclands/package-build/engine/note-vocabulary";
 import { createHash } from "node:crypto";
+import { REGISTER_KINDS } from "@heroiclands/package-build/engine/language-terms";
 import { beforeEncodingMigration } from "./encoding-preservation.mjs";
 import { notePath } from "./note-index.mjs";
 function note(file) {
@@ -677,6 +678,10 @@ test("Jurthati name-preservation repair retains old rows and native provenance",
     const withoutWords = (fm) => {
         const { words: _words, roman: _roman, ...data } = fm.data;
         if (data.affixes) data.affixes = data.affixes.map(({ native: _native, ...affix }) => affix);
+        if (data.register)
+            data.register = data.register.map(({ kind, ...row }) =>
+                REGISTER_KINDS.includes(kind) ? row : { ...row, kind },
+            );
         return { ...fm, data };
     };
     const baseline = withoutWords(beforeEncodingMigration(daughter.file, "acf0fbf7d").fm);
@@ -743,10 +748,13 @@ test("Jurthati name-preservation repair retains old rows and native provenance",
     assert.equal(currentNames.pattern, baseNames.pattern);
     assert.equal(
         digest(
-            splitFrontmatter(daughter.raw).body.replace(
-                /## Ordinary expressions\n[\s\S]*?(?=## Sample Phrases)/u,
-                "",
-            ),
+            splitFrontmatter(daughter.raw)
+                .body.replace("level voice: lei, spirit", "level voice: _lei_, spirit")
+                .replace(
+                    /^\| (Nwitsou|Shwonong|Nouwen|Tanchei|Wohou|Zhazho|Tsaihwo|Wandwo) {2}( *)\|/gmu,
+                    "| _$1_$2|",
+                )
+                .replace(/## Ordinary expressions\n[\s\S]*?(?=## Sample Phrases)/u, ""),
         ),
         "de047ceac8fe60575840fe777c12d12cba9ed4600dbabc9382df2ac91d3fa996",
     );
