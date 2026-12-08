@@ -27,7 +27,7 @@ Three powers pull at the city, and a newcomer should know all three before choos
 
 - [The Gilded Cage]{.name data-type="place/structure"} is the most exclusive gathering place in the city, a luxurious salon where Gnaldurholm's most influential figures come for both pleasure and guidance, and an invitation to it is worth more than gold. Its mistress, [[being-krldsldslvrltch|Kraldselda Silverlatch]], decides who is invited, and her network of informants and clients reaches the highest levels of Gnaldurholm society. The salon began as a brothel, and the songs of the [[doc-heroessgrd|Heroes of Asguard]] tell how [[being-knrvthyrgldnhr|Knirvthira Goldenhair]] was sold into it in [The Age of Halls]{.name data-type="lore/calendar"}, rose within it, took control of it and made it what it is.
 - [The Underworld Guild of Gnaldurholm]{.name data-type="affiliation"} is the city's organized crime network. It hires its hands for high-profile heists and cons, paying each a share of the profits and protection from the law, and it boasts that the songs make [[being-dvrnmyldcvr|Dvirnmil the Deceiver]] one of its own.
-- [The Morality Council of Gnaldurholm]{.name data-type="affiliation"} is a group of religious conservatives who regard the Gilded Cage as a den of sin and its mistress's influence as a corruption of the city's values. They want the salon shut and its mistress exiled.
+- The [[affiliation-mrltycncl|Morality Council of Gnaldurholm]] is a group of religious conservatives who regard the Gilded Cage as a den of sin and its mistress's influence as a corruption of the city's values. They want the salon shut and its mistress exiled.
 
 ## The Name
 
@@ -56,3 +56,6 @@ Gnaldurholm lives by the contest among its three powers. The Gilded Cage trades 
 
 [[being-grlnyrwhrfhnd|Grelnira Wharfhand]]
 : the ferrywoman
+
+[[affiliation-mrltycncl|Morality Council of Gnaldurholm]]
+: the religious conservatives who want the salon shut

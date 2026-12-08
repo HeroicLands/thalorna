@@ -61,7 +61,7 @@ The salon's standing rests on its exclusiveness, and every refusal makes her a n
 
 ### Enemies
 
-- The [Morality Council of Gnaldurholm]{.name data-type="affiliation"}: it wants the salon shut and its mistress exiled, and presses for both.
+- The [[affiliation-mrltycncl|Morality Council of Gnaldurholm]]: it wants the salon shut and its mistress exiled, and presses for both.
 
 ### Affiliations
 

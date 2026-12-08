@@ -403,7 +403,7 @@ In the songs, Knirvthira's network of informants and clients spans the highest l
 
 **Vruldmil's Surviving Allies**—The slave trader's former associates who fear Knirvthira's growing power and the exposure of their own crimes.
 
-[The Morality Council of Gnaldurholm]{.name data-type="affiliation"}—A group of religious conservatives in [[place-gnaldurholm|Gnaldurholm]] who view Knirvthira's establishment as a den of sin and her influence as a corruption of the city's values. In the songs, they seek to shut down the Gilded Cage and exile Knirvthira. The Council still presses for the same against the salon's present mistress, [[being-krldsldslvrltch|Kraldselda Silverlatch]].
+The [[affiliation-mrltycncl|Morality Council of Gnaldurholm]]—A group of religious conservatives in [[place-gnaldurholm|Gnaldurholm]] who view Knirvthira's establishment as a den of sin and her influence as a corruption of the city's values. In the songs, they seek to shut down the Gilded Cage and exile Knirvthira. The Council still presses for the same against the salon's present mistress, [[being-krldsldslvrltch|Kraldselda Silverlatch]].
 
 ## Plot Hooks
 

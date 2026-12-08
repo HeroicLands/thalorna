@@ -27,7 +27,7 @@ Grelnira is lean and weathered, with salt-stiff braids and a coin purse she wear
 
 Grelnira Wharfhand works the ferry between the [[place-nrdlndsrgn|Nordlands]] coast and [[place-gnaldurholm|Gnaldurholm]]. Her fare is paid before the boat leaves the strand, and she is polite about it and does not bargain.
 
-She carries guests of the [Gilded Cage]{.name data-type="place/structure"}, agents of the [Underworld Guild of Gnaldurholm]{.name data-type="affiliation"} and members of the [Morality Council of Gnaldurholm]{.name data-type="affiliation"}, and she says to each of them the same thing about the crossing. What she hears on the water she keeps, because on the islet the ferrywoman who talks stops being asked to carry anyone.
+She carries guests of the [Gilded Cage]{.name data-type="place/structure"}, agents of the [Underworld Guild of Gnaldurholm]{.name data-type="affiliation"} and members of the [[affiliation-mrltycncl|Morality Council of Gnaldurholm]], and she says to each of them the same thing about the crossing. What she hears on the water she keeps, because on the islet the ferrywoman who talks stops being asked to carry anyone.
 
 ## Background
 

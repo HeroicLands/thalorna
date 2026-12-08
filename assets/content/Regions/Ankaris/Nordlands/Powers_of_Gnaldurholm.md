@@ -39,7 +39,7 @@ sohl: {system: {commonSkills: []}}
 
 ## Overview {#overview}
 
-The Powers of [[place-gnaldurholm|Gnaldurholm]] are the three bodies that pull at the port city: the [Gilded Cage]{.name data-type="place/structure"}, the [Underworld Guild of Gnaldurholm]{.name data-type="affiliation"} and the [Morality Council of Gnaldurholm]{.name data-type="affiliation"}.
+The Powers of [[place-gnaldurholm|Gnaldurholm]] are the three bodies that pull at the port city: the [Gilded Cage]{.name data-type="place/structure"}, the [Underworld Guild of Gnaldurholm]{.name data-type="affiliation"} and the [[affiliation-mrltycncl|Morality Council of Gnaldurholm]].
 
 ## How It Governs {#how-it-governs}
 
@@ -60,3 +60,6 @@ The Gilded Cage began as a brothel. The songs of the [[doc-heroessgrd|Heroes of 
 
 [[being-krldsldslvrltch|Kraldselda Silverlatch]]
 : mistress of the Gilded Cage
+
+[[affiliation-mrltycncl|Morality Council of Gnaldurholm]]
+: the power that wants the salon shut
