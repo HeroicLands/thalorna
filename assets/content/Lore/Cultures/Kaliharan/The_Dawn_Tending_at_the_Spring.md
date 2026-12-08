@@ -133,11 +133,11 @@ Tomorrow, at the hour.
 :::
 
 ::: {.verse form=tending lang=kali work=dawn-tending}
-[uruei turei kaan-vaar ur tavoanu ir nurolua, sen vonarei ir valua, naei tarovei mi naruvoa sari-sul, norarei mi, vanuei ir lanorei.]{.direction}/
+[uruei thurei kaan-vaar ur tavoanu ir nurolua, san vonarei ir valua, naei tarovei mi naruvoa sari-sul, norarei mi, vanuei ir lanorei.]{.direction}/
 [kaan-vaar]{.speaker}/
-turei ni a sari-sul ir luarei./
-turei ni sen vonarei ir valua./
-turei ni sere turei manei relarei.
+thurei ni a sari-sul ir luarei./
+thurei ni san vonarei ir valua./
+thurei ni sere thurei manei relarei.
 
 [saruvao unao. nu siraloa manei mi. nirei sarei kaan-vaar mi, naei sarei mi saruvao thinarei ir loria unao.]{.direction}
 
@@ -145,21 +145,21 @@ vaei vanuei ir minurel./
 vaei minurel koruvei./
 vaei lithuri ir minurel naorao.
 
-[tavunei kaan-vaar a navorei, sari-sul ir lanorei, tavuli unoro naei unai, a varanu ia sari-sul, naei tararei mi valora puravei ia valua ia navorei ur mi, valinu a vanuei.]{.direction}/
+[tavunei kaan-vaar a navorei, sari-sul ir lanorei, tavuli unoro naei unai, a varanu ia sari-sul, naei thararei mi valora puravei ia valua ia navorei ur mi, valinu a vanuei.]{.direction}/
 vaei sai varanu./
 vaei mi nurarua./
 kularei mi urarei valua./
-vaei mi kalavei sere valua, naei nu kalavei raorei serei valua.
+vaei mi kalavei sere valua, naei nu kalavei raorei sorei valua.
 
 [saruvao unua. nu siraloa manei mi. sarei kaan-vaar mi ir nirarei unai.]{.direction}
 
-varovei valua ur mi larue telarei ni vanuei./
+varovei valua ur mi larui telarei ni vanuei./
 [telarei kaan-vaar loria, tavarai vanuei tha minurel, narua, laruarei unora, naei valarua mi valua ir unora.]{.direction}/
 unora, naei valarua ni valua./
 unora, naei nu unarei./
 unora, naei nu unoro.
 
-[tavunei kaan-vaar, sari-sul ir lanorei, a roranu ia sari-sul, ir serana, tavurie karun koruloa, tavoroa sari-sul tha karun sao, naei tararei mi valua unao lo ur mi, unai uravei nuruei, valua ia lanorei uravei.]{.direction}/
+[tavunei kaan-vaar, sari-sul ir lanorei, a roranu ia sari-sul, ir sirana, tavurie karun koruloa, tavoroa sari-sul tha karun sao, naei thararei mi valua unao lo ur mi, unai uravei nuruei, valua ia lanorei uravei.]{.direction}/
 vaei sai roranu./
 vaei mi nurarua./
 kularei mi urarei valua unao./
@@ -173,15 +173,15 @@ vaarei manei vonarei rorarei narei./
 vaarei manei vonarei rorarei narei./
 vaarei manei vonarei rorarei narei.
 
-[tavunei kaan-vaar, sari-sul ir lanorei, a serana urarei lithuri, uraroa sari-sul tha tavoanu, naei taviri mi, naei tararei mi valua ia lanorei ur sari-sul naei valua ia navorei ur morua.]{.direction}/
-vaei sai serana urarei lithuri./
-vaei sari-sul nurarua ir serana, tavurie mi morua./
+[tavunei kaan-vaar, sari-sul ir lanorei, a sirana urarei lithuri, uraroa sari-sul tha tavoanu, naei taviri mi, naei thararei mi valua ia lanorei ur sari-sul naei valua ia navorei ur morua.]{.direction}/
+vaei sai sirana urarei lithuri./
+vaei sari-sul nurarua ir sirana, tavurie mi morua./
 vaei morua morua./
 seruai mi vaei vonarei nurei.
 
-[saruvao unurei. nu siraloa manei mi. sarei kaan-vaar mi, taviri mi, naei naruaro vaei koranu ia mi, naei narua sarei mi saruvao ir serarei unua.]{.direction}
+[saruvao unurei. nu siraloa manei mi. sarei kaan-vaar mi, taviri mi, naei naruaro vaei koranu ia mi, naei narua sarei mi saruvao ir surarei unua.]{.direction}
 
-[tavoroa kaan-vaar, naei tavunei mi, sari-sul ir lanorei, a tavua ia sari-sul, ilarua vanuei urarei mi ironao, naei tararei mi valua puravei ia navorei ir vanuei, naei nu valanu, naei valua ia lanorei ur sari-sul uravei.]{.direction}/
+[tavoroa kaan-vaar, naei tavunei mi, sari-sul ir lanorei, a tavua ia sari-sul, ilarua vanuei urarei mi ironao, naei thararei mi valua puravei ia navorei ir vanuei, naei nu valanu, naei valua ia lanorei ur sari-sul uravei.]{.direction}/
 vaei sai tavua./
 ilarua vanuei urarei mi./
 ilarua mi ir tavua, naei nu serue mi./
@@ -195,32 +195,32 @@ naei vaei mi vanuei ia mavaloa ia selanuo lo, rithan mi a mi.
 [meravei kaan-vaar valua tha vanuei, naei nu noralei mi mi.]{.direction}
 
 valua vanurei a sari-sul./
-[tararei mi valua vanurei ia navorei ur sari-sul ir tavua, serue valua ia lanorei.]{.direction}/
+[thararei mi valua vanurei ia navorei ur sari-sul ir tavua, serue valua ia lanorei.]{.direction}/
 vaei mi nurarua urarei vanuei./
 kularei mi urarei vanuei./
 nu meravei mi silunao ia vanuei./
 nu meravei mi silunao arai.
 
-[saruvao revao. siraloa ithakan mi sere sai, manei naroa. sirurei ithakan, sarei kaan-vaar mi a kaan-vaar naroa, lararua nu sulorei mi, naei sarei manei mi a kaan-vaar lo ia sari-sul sai leruei mavarua ia mi.]{.direction}
+[saruvao revao. siraloa ithakan mi sere sai, manei naroa. sirurei ithakan, sarei kaan-vaar mi a kaan-vaar naroa, lararua nu sulorei mi, naei sarei manei mi a kaan-vaar lo ia sari-sul sai lirui mavarua ia mi.]{.direction}
 
 manei naroa./
-turei manei naroa ir luarei./
-turei manei naroa sen vonarei ir valua.
+thurei manei naroa ir luarei./
+thurei manei naroa san vonarei ir valua.
 
-[tavunei kaan-vaar, sari-sul ir lanorei, a minurel, tavarai vanuei ironao, naei tararei mi korarei ur sari-sul, naei nu valua.]{.direction}/
+[tavunei kaan-vaar, sari-sul ir lanorei, a minurel, tavarai vanuei ironao, naei thararei mi korarei ur sari-sul, naei nu valua.]{.direction}/
 vaei sai minurel./
 vaei mi nurarua./
 kularei mi urarei korarei./
 tavarai vanuei tha mi./
-tavarai mi ir loria unora larue varovei korarei ur mi./
-[nerao nurei larue loria unora. nu telarei manei vonarei arai narua.]{.direction}
+tavarai mi ir loria unora larui varovei korarei ur mi./
+[nerao nurei larui loria unora. nu telarei manei vonarei arai narua.]{.direction}
 
-[saruvao unei. nu siraloa manei mi. sarei kaan-vaar mi, vaei korarei ur sari-sul, naei sarei mi mi irei a sari-sul, naei vaei mi saruvao nirele ia torario, nu tunarei mavuroa neruei mi.]{.direction}
+[saruvao unei. nu siraloa manei mi. sarei kaan-vaar mi, vaei korarei ur sari-sul, naei sarei mi mi irei a sari-sul, naei vaei mi saruvao nirele ia torario, nu thunarei mavuroa neruei mi.]{.direction}
 
-[tavunei kaan-vaar, sari-sul ir lanorei, a silao ia sari-sul, tavoroa tavoanu ironao, naei tavurei mi naruvoa mi sere ir torevaro, vanuei ir lanorei. torurei mi tavunei serorei sari-sul ir serana ir serarei unarua.]{.direction}/
+[tavunei kaan-vaar, sari-sul ir lanorei, a silao ia sari-sul, tavoroa tavoanu ironao, naei tavurei mi naruvoa mi sere ir torevaro, vanuei ir lanorei. torurei mi tavunei serorei sari-sul ir sirana ir surarei unarua.]{.direction}/
 vaei sai silao./
 tavunei ni serorei sari-sul./
-varanu, roranu, serana urarei lithuri, tavua, valua vanurei, minurel, silao./
+varanu, roranu, sirana urarei lithuri, tavua, valua vanurei, minurel, silao./
 vaei mi nurarua./
 kularei mi./
 rithan vanuei koruvei.
@@ -231,7 +231,7 @@ vaarei narei mi./
 vaarei narei mi sere vaarei manei mi./
 nalanu, ir luarei.
 
-[naruaro taarei kaan-vaar ur tavoanu. loravei torario sere varurei nurolua nurarua urarua korua. nire turei luarei leruei taruvei kaan-vaar a silao, nirelo nu thuanei sarei mi torario.]{.direction}
+[naruaro thaarei kaan-vaar ur tavoanu. loravei torario sere varurei nurolua nurarua urarua korua. niri thurei luarei lirui tharuvei kaan-vaar a silao, nirilo nu thuanei sarei mi torario.]{.direction}
 :::
 
 : The close of the Last Tending {#last-tending}
@@ -270,11 +270,11 @@ Tomorrow, at the hour, the spring.
 :::
 
 ::: {.verse form=tending lang=kali work=last-tending}
-[ir toruroa ia sari-kaan norurei, lerua sarei ithakan sari-kaan loravei, naei meravei mi kaan-sul nire karithao sari-sul naei merarei mi kaan-sul, turei reinoa ia ithakan a silao ia sari-sul nerurei, naei tavurei mi naruvoa mi, norarei mi, vanuei ir lanorei, sere ir torevaro ia tavunei serorei ir theialo lo.]{.direction}/
+[ir toruroa ia sari-kaan norurei, lirua sarei ithakan sari-kaan loravei, naei meravei mi kaan-sul niri karithao sari-sul naei mirarei mi kaan-sul, thurei reinoa ia ithakan a silao ia sari-sul nerurei, naei tavurei mi naruvoa mi, norarei mi, vanuei ir lanorei, sere ir torevaro ia tavunei serorei ir theialo lo.]{.direction}/
 [reinoa]{.speaker}/
 vaei sai silao./
 tavunei ni serorei sari-sul./
-varanu, roranu, serana urarei lithuri, tavua, valua vanurei, minurel, silao./
+varanu, roranu, sirana urarei lithuri, tavua, valua vanurei, minurel, silao./
 vaei mi nerurei./
 nu kularei mi./
 rithan vanuei.
@@ -296,10 +296,10 @@ varovei thararoa vanuei. vaei mi ia mavaloa./
 varovei moraselo. vaei mi ia mavaloa./
 varovei selanuo. toralua mavaloa lo selanuo ia nia lararei./
 varovei sílhari. vaei mi ia manei lo, naei nu moruvei mi sari-sul./
-tarorei vi a vonarei, varovei mi, naei silanu vi mi ke sílhari‼/
+tarorei vi a vonarei, varovei mi, naei silanu vi mi ki sílhari‼/
 nalanu, ir luarei, thararoa vanuei.
 
-[nu vaarei manei arai silavanu ir sari-kaan norurei. naruaro taarei ithakan ur tavoanu, naei taarei kaan-vaar ia sari-sul ke mi, naei ir nurolua nu lararei uruei turei mi ur tavoanu.]{.direction}
+[nu vaarei manei arai silavanu ir sari-kaan norurei. naruaro thaarei ithakan ur tavoanu, naei thaarei kaan-vaar ia sari-sul ki mi, naei ir nurolua nu lararei uruei thurei mi ur tavoanu.]{.direction}
 :::
 
 ## See Also

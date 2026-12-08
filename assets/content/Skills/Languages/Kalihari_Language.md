@@ -473,12 +473,12 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: [to, toward]
-    - form: ke
+    - form: ki
       class: part
       gloss: with, followed by a companion, accompanying thing or the instrument used in the cited action
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: sen
+    - form: san
       class: part
       gloss: without, followed by what is absent
       source: {kind: coined}
@@ -642,19 +642,19 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: lust
-    - form: nelua
+    - form: nilua
       class: n
       gloss: joy; a glad emotion
       source: {kind: coined}
       field: Senses and feelings
       concept: joy
-    - form: nelarei
+    - form: nalarei
       class: n
       gloss: happiness; sustained gladness in one’s life
       source: {kind: coined}
       field: Senses and feelings
       concept: happiness
-    - form: melaroa
+    - form: milaroa
       class: n
       gloss: pleasure; an agreeable experience
       source: {kind: coined}
@@ -726,7 +726,7 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: guilt
-    - form: narelia
+    - form: narilia
       class: n
       gloss:
         - compassion; concern for another’s suffering and a wish to relieve it
@@ -771,7 +771,7 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: confidence
-    - form: varelia
+    - form: varilia
       class: n
       gloss: a belief; something held to be true
       source: {kind: coined}
@@ -795,7 +795,7 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: anticipation
-    - form: nelari
+    - form: nilari
       class: n
       gloss: affection; warm regard for someone
       source: {kind: coined}
@@ -866,7 +866,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: enemy
-    - form: tavarei
+    - form: thavarei
       class: n
       gloss: a friend; also a companion sharing company or an activity, including company without close friendship
       source: {kind: coined}
@@ -883,25 +883,25 @@ data:
       gloss: a beloved romantic partner
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: nelari a maorei
+    - form: nilari a maorei
       class: n
       gloss: romantic love directed toward a beloved partner; distinct from sexual lust alone
       source: {kind: coined}
       field: Senses and feelings
       concept: love-eros
-    - form: nelari a tavarei
+    - form: nilari a thavarei
       class: n
       gloss: friendship love; affection directed toward a friend
       source: {kind: coined}
       field: Senses and feelings
       concept: love-philia
-    - form: nelari a mavarei
+    - form: nilari a mavarei
       class: n
       gloss: family love; affection directed toward one’s kin
       source: {kind: coined}
       field: Senses and feelings
       concept: love-storge
-    - form: nelari a manei lo sen savalo
+    - form: nilari a manei lo san savalo
       class: n
       gloss: selfless love toward all people, without seeking a return or reward
       source: {kind: coined}
@@ -912,7 +912,7 @@ data:
       gloss: a return benefit; a reward received for something done
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: vaei ni ke tavarei
+    - form: vaei ni ki thavarei
       class: v
       gloss: I share company with a companion; ni may be replaced by the actual person after vaei, and companionship does not require close friendship
       source: {kind: coined}
@@ -929,7 +929,7 @@ data:
       gloss: a loss; the loss of someone or something valued
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: toralo
+    - form: thoralo
       class: n
       gloss: an act; something someone does
       source: {kind: coined}
@@ -940,7 +940,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: barrier
-    - form: puranei
+    - form: vuranei
       class: adj
       gloss: complete; fulfilled, with nothing required left undone
       source: {kind: coined}
@@ -964,19 +964,19 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: grief
-    - form: naloa ia toralo ia ni
+    - form: naloa ia thoralo ia ni
       class: n
       gloss: regret; sorrow about an act of one’s own
       source: {kind: coined}
       field: Senses and feelings
       concept: regret
-    - form: morali puranei
+    - form: morali vuranei
       class: n
       gloss: the feeling of satisfaction when one’s desire is fulfilled
       source: {kind: coined}
       field: Senses and feelings
       concept: satisfaction
-    - form: naloa ia morali ke navarei
+    - form: naloa ia morali ki navarei
       class: n
       gloss: frustration; distressed desire encountering an obstruction
       source: {kind: coined}
@@ -988,7 +988,7 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: disappointment
-    - form: vaarei ni varelia sen siloari
+    - form: vaarei ni varilia san siloari
       class: v
       gloss: I hold to a belief without proof; ni may be replaced by the actual believer after vaarei; a description of committed belief rather than a claim about the island’s observed balance
       source: {kind: coined}
@@ -1006,13 +1006,13 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: resentment
-    - form: nularue
+    - form: nularui
       class: n
       gloss: contempt; aversion joined to a judgment that its object is beneath regard
       source: {kind: coined}
       field: Senses and feelings
       concept: contempt
-    - form: thalorei ke nurela
+    - form: thalorei ki nurela
       class: n
       gloss: awe; admiration mingled with fear or overwhelming wonder
       source: {kind: coined}
@@ -1438,7 +1438,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: breath
-    - form: niruve
+    - form: niruvi
       class: v
       gloss: to breathe
       source: {kind: coined}
@@ -1540,7 +1540,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: rest
-    - form: torovei
+    - form: thorovei
       class: adj
       gloss: tired; needing rest
       source: {kind: coined}
@@ -1582,13 +1582,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: burn
-    - form: selavei
+    - form: silavei
       class: adj
       gloss: healthy; hale
       source: {kind: coined}
       field: Ordinary life and speech
       concept: healthy
-    - form: selaroa
+    - form: silaroa
       class: n
       gloss: safety; freedom from immediate danger
       source: {kind: coined}
@@ -1720,7 +1720,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: bleed
-    - form: selurei
+    - form: salurei
       class: v
       gloss:
         - to heal; to recover health after illness or injury
@@ -1758,21 +1758,21 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: old
-    - form: irei niruve
+    - form: irei niruvi
       class: v
-      gloss: "to inhale; to breathe inward, with the directional adverb before the breathing verb: irei niruve ni, I inhale"
+      gloss: "to inhale; to breathe inward, with the directional adverb before the breathing verb: irei niruvi ni, I inhale"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: inhale
-    - form: tharei niruve
+    - form: tharei niruvi
       class: v
-      gloss: "to exhale; to breathe outward, with the directional adverb before the breathing verb: tharei niruve ni, I exhale"
+      gloss: "to exhale; to breathe outward, with the directional adverb before the breathing verb: tharei niruvi ni, I exhale"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: exhale
-    - form: nu tunarei ni niruve
+    - form: nu thunarei ni niruvi
       class: v
-      gloss: I cannot breathe because the airway is blocked or breathable air is absent; replace ni with the affected person after tunarei
+      gloss: I cannot breathe because the airway is blocked or breathable air is absent; replace ni with the affected person after thunarei
       source: {kind: coined}
       field: Ordinary life and speech
       concept: suffocate
@@ -1781,37 +1781,37 @@ data:
       gloss: to feel sweat on the body; vanirei ni vanorei means I experience the bodily sensation of sweat. This describes sensation, not production of perspiration
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: vei torovei
+    - form: vei thorovei
       class: adj
       gloss: exhausted; tired to a very high degree
       source: {kind: coined}
       field: Ordinary life and speech
       concept: exhausted
-    - form: minurela
+    - form: minurila
       class: adj
       gloss: sated; physically full and satisfied after eating or drinking
       source: {kind: coined}
       field: Ordinary life and speech
       concept: sated
-    - form: kalarua ke sunaroa
+    - form: kalarua ki sunaroa
       class: adj
       gloss: feverish; affected by abnormally raised body temperature due to illness, conventionally hot with illness
       source: {kind: coined}
       field: Ordinary life and speech
       concept: feverish
-    - form: sen silareli
+    - form: san silarili
       class: part
       gloss: blind; without the physical faculty of sight, rather than merely not looking
       source: {kind: coined}
       field: Ordinary life and speech
       concept: blind
-    - form: sen nerueli
+    - form: san niruili
       class: part
       gloss: deaf; without the physical faculty of hearing, rather than merely not listening
       source: {kind: coined}
       field: Ordinary life and speech
       concept: deaf
-    - form: tavirua
+    - form: thavirua
       class: adj
       gloss: lame; having a physical impairment of walking
       source: {kind: coined}
@@ -1982,7 +1982,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: wife
-    - form: mavua sen mava sulavei
+    - form: mavua san mava sulavei
       class: n
       gloss: a child bereaved of living parents; not a child merely away from them
       source: {kind: coined}
@@ -2114,7 +2114,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: roof
-    - form: selua
+    - form: silua
       class: n
       gloss: an abode; a house; a home
       source: {kind: coined}
@@ -2162,7 +2162,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: shutters
-    - form: vanarel
+    - form: vanaril
       class: n
       gloss: a cup
       source: {kind: coined}
@@ -2758,12 +2758,12 @@ data:
       gloss: outward; from inside toward the outside, before the verb in the cited use
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: silareli
+    - form: silarili
       class: n
       gloss: sight; the faculty of seeing, not a particular sight or appearance
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: nerueli
+    - form: niruili
       class: n
       gloss: hearing; the faculty of perceiving sound, not a particular sound
       source: {kind: coined}
@@ -2862,7 +2862,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: thousand
-    - form: serarei
+    - form: surarei
       class: n
       gloss: a position; the spatial place occupied by a body or thing, also a numbered place in an ordered sequence
       source: {kind: coined}
@@ -2880,7 +2880,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: other
-    - form: serei
+    - form: sorei
       class: part
       gloss: than; introduces the explicit standard in a comparison
       source: {kind: coined}
@@ -2888,13 +2888,13 @@ data:
       concept: than
     - form: raorei
       class: num
-      gloss: more; a greater count or amount than the explicit standard introduced by serei
+      gloss: more; a greater count or amount than the explicit standard introduced by sorei
       source: {kind: coined}
       field: Ordinary life and speech
       concept: more
     - form: rirei
       class: num
-      gloss: less; a smaller count or amount than the explicit standard introduced by serei
+      gloss: less; a smaller count or amount than the explicit standard introduced by sorei
       source: {kind: coined}
       field: Ordinary life and speech
       concept: less
@@ -2904,17 +2904,17 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: each
-    - form: seruao
+    - form: siruao
       class: part
       gloss: from among; followed by the set from which a member is selected
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: sarue
+    - form: sarui
       class: part
       gloss: approximately; about, before the stated quantity
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: sorue
+    - form: sorui
       class: part
       gloss: exactly; with no approximation, before the stated quantity
       source: {kind: coined}
@@ -2931,13 +2931,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: below
-    - form: seraloa
+    - form: soraloa
       class: n
       gloss: a number; a value stating a count or position
       source: {kind: coined}
       field: Ordinary life and speech
       concept: number
-    - form: seraroa
+    - form: siraroa
       class: n
       gloss: an amount; a quantity, whether counted or measured
       source: {kind: coined}
@@ -2967,9 +2967,9 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: half
-    - form: ir serarei unarua
+    - form: ir surarei unarua
       class: part
-      gloss: "seventh; in position seven, with unarua replaced by the actual position number: ir serarei unarei means in position eight"
+      gloss: "seventh; in position seven, with unarua replaced by the actual position number: ir surarei unarei means in position eight"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: ordinal-construction
@@ -2985,15 +2985,15 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: whole
-    - form: raorei serei seraroa nuruei lo
+    - form: raorei sorei siraroa nuruei lo
       class: num
-      gloss: most; more than all other compared amounts; replace seraroa with seraloa for compared counts
+      gloss: most; more than all other compared amounts; replace siraroa with soraloa for compared counts
       source: {kind: coined}
       field: Ordinary life and speech
       concept: most
-    - form: rirei serei seraroa nuruei lo
+    - form: rirei sorei siraroa nuruei lo
       class: num
-      gloss: least; less than all other compared amounts; replace seraroa with seraloa for compared counts
+      gloss: least; less than all other compared amounts; replace siraroa with soraloa for compared counts
       source: {kind: coined}
       field: Ordinary life and speech
       concept: least
@@ -3009,19 +3009,19 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: both
-    - form: unai seruao unao
+    - form: unai siruao unao
       class: num
       gloss: either; one from the two already identified
       source: {kind: coined}
       field: Ordinary life and speech
       concept: either
-    - form: nurei seruao unao
+    - form: nurei siruao unao
       class: num
       gloss: neither; none from the two already identified
       source: {kind: coined}
       field: Ordinary life and speech
       concept: neither
-    - form: sarue unoro
+    - form: sarui unoro
       class: part
       gloss: about ten; approximately ten, with unoro replaceable by the actual quantity
       source: {kind: coined}
@@ -3033,7 +3033,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: almost
-    - form: sorue unoro
+    - form: sorui unoro
       class: part
       gloss: exactly ten; ten without approximation, with unoro replaceable by the actual precise quantity
       source: {kind: coined}
@@ -3129,7 +3129,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: dull-appearance
-    - form: sen nararo
+    - form: san nararo
       class: part
       gloss: plain; without a decorative pattern, used of a surface or garment
       source: {kind: coined}
@@ -3152,19 +3152,19 @@ data:
       gloss: a pattern; a repeated or decorative arrangement of marks
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: taarei
+    - form: thaarei
       class: v
       gloss: to go; to move away from here or toward the named destination
       source: {kind: coined}
       field: Ordinary life and speech
       concept: go
-    - form: turei
+    - form: thurei
       class: v
       gloss: to come; to move toward the speaker or the stated reference point
       source: {kind: coined}
       field: Ordinary life and speech
       concept: come
-    - form: merarei
+    - form: mirarei
       class: v
       gloss: to give; to transfer the named thing to the recipient introduced by a
       source: {kind: coined}
@@ -3182,7 +3182,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: make
-    - form: toravei
+    - form: thoravei
       class: v
       gloss: to do; to perform the named action or task, rather than necessarily make an object
       source: {kind: coined}
@@ -3260,13 +3260,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: lie-down
-    - form: tarurei ni vanarel a vi
+    - form: thorurei ni vanaril a vi
       class: v
-      gloss: I bring a cup to you; I carry the cup toward you as the reference destination, with vanarel and the recipient replaced as context requires
+      gloss: I bring a cup to you; I carry the cup toward you as the reference destination, with vanaril and the recipient replaced as context requires
       source: {kind: coined}
       field: Ordinary life and speech
       concept: bring
-    - form: tararei
+    - form: thararei
       class: v
       gloss: to put; to place the named thing at a location introduced by ir
       source: {kind: coined}
@@ -3308,21 +3308,21 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: end
-    - form: vaei selua
+    - form: vaei silua
       class: v
-      gloss: a house exists; there is a house, a complete existential use of the copula with selua replaced by the thing whose existence is asserted
+      gloss: a house exists; there is a house, a complete existential use of the copula with silua replaced by the thing whose existence is asserted
       source: {kind: coined}
       field: Ordinary life and speech
       concept: exist
-    - form: vaei vanarel ia ni
+    - form: vaei vanaril ia ni
       class: v
-      gloss: the cup belongs to me; the subject vanarel follows vaei and the owner follows ia; replace the cup and owner as context requires
+      gloss: the cup belongs to me; the subject vanaril follows vaei and the owner follows ia; replace the cup and owner as context requires
       source: {kind: coined}
       field: Ordinary life and speech
       concept: belong
     - form: varurei
       class: v
-      gloss: "to become; to enter the resulting condition stated after the subject: varurei mi selavei, that person becomes healthy"
+      gloss: "to become; to enter the resulting condition stated after the subject: varurei mi silavei, that person becomes healthy"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: become
@@ -3338,7 +3338,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: leave
-    - form: taruvei
+    - form: tharuvei
       class: v
       gloss: to arrive; to reach the destination introduced by a
       source: {kind: coined}
@@ -3404,7 +3404,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: lead
-    - form: tarurei
+    - form: thorurei
       class: v
       gloss: to carry; to support and transport the named thing
       source: {kind: coined}
@@ -3506,13 +3506,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: call
-    - form: sorarei ni ke naruei narua
+    - form: sorarei ni ki naruei narua
       class: v
       gloss: I shout; I speak with a loud voice, with the voice noun naruei qualified by narua after it
       source: {kind: coined}
       field: Ordinary life and speech
       concept: shout
-    - form: sorarei ni ke naruei nirei niraloa
+    - form: sorarei ni ki naruei nirei niraloa
       class: v
       gloss: I whisper; I speak with a quiet breathy unvoiced voice, with the voice noun followed by both qualities
       source: {kind: coined}
@@ -3604,7 +3604,7 @@ data:
       concept: choose
     - form: morave
       class: v
-      gloss: to prefer; to want the named option more than the alternative introduced by serei
+      gloss: to prefer; to want the named option more than the alternative introduced by sorei
       source: {kind: coined}
       field: Ordinary life and speech
       concept: prefer
@@ -3634,13 +3634,13 @@ data:
       concept: help
     - form: merurei
       class: v
-      gloss: to share; to make the named resource available with the person introduced by ke
+      gloss: to share; to make the named resource available with the person introduced by ki
       source: {kind: coined}
       field: Ordinary life and speech
       concept: share
     - form: merorei
       class: v
-      gloss: to trade; to exchange the named thing for another introduced by ke
+      gloss: to trade; to exchange the named thing for another introduced by ki
       source: {kind: coined}
       field: Ordinary life and speech
       concept: trade
@@ -3811,7 +3811,7 @@ data:
       gloss: breathy and unvoiced; carried on breath without vocal-fold voicing in the cited whispering expression
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: irenei
+    - form: irinei
       class: adv
       gloss: here; at the speaker’s place
       source: {kind: coined}
@@ -3823,7 +3823,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: there
-    - form: serana
+    - form: sirana
       class: n
       gloss: a place; a location, whether occupied or empty
       source: {kind: coined}
@@ -3972,30 +3972,30 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: around
-    - form: ir serana lanu
+    - form: ir sirana lanu
       class: part
       gloss: somewhere; at some unspecified place
       source: {kind: coined}
       field: Ordinary life and speech
       concept: somewhere
-    - form: sen serana
+    - form: san sirana
       class: part
       gloss: without a place; a literal privative phrase
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: ir serana lo
+    - form: ir sirana lo
       class: part
       gloss: everywhere; at all places in the relevant area
       source: {kind: coined}
       field: Ordinary life and speech
       concept: everywhere
-    - form: ir selua
+    - form: ir silua
       class: part
-      gloss: inside a house; in its interior, with selua replaceable by the named enclosure
+      gloss: inside a house; in its interior, with silua replaceable by the named enclosure
       source: {kind: coined}
       field: Ordinary life and speech
       concept: inside
-    - form: tharue tha irenei
+    - form: tharue tha irinei
       class: adv
       gloss: away from here; moving to greater separation from the speaker's place
       source: {kind: coined}
@@ -4073,17 +4073,17 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: tomorrow
-    - form: leruei
+    - form: lirui
       class: part
       gloss: before; followed by the event or time earlier than which the main event occurs
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: lerua
+    - form: lirua
       class: part
       gloss: after; followed by the event or time later than which the main event occurs
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: larue
+    - form: larui
       class: part
       gloss: during; followed by the event or time within whose duration the main event occurs
       source: {kind: coined}
@@ -4239,19 +4239,19 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: future
-    - form: leruei vanurai
+    - form: lirui vanurai
       class: part
       gloss: before the rain; earlier than the named rain event, with vanurai replaceable by the actual event or time
       source: {kind: coined}
       field: Ordinary life and speech
       concept: before-time
-    - form: lerua vanurai
+    - form: lirua vanurai
       class: part
       gloss: after the rain; later than the named rain event, with vanurai replaceable by the actual event or time
       source: {kind: coined}
       field: Ordinary life and speech
       concept: after
-    - form: larue minaloa
+    - form: larui minaloa
       class: part
       gloss: during the meal; within the meal's duration, with minaloa replaceable by the actual event or time
       source: {kind: coined}
@@ -4293,7 +4293,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: rarely
-    - form: sen loria
+    - form: san loria
       class: part
       gloss: without an occasion; a literal privative phrase
       source: {kind: coined}
@@ -4338,7 +4338,7 @@ data:
       gloss: who; the person whose identity is requested in the subject or object slot
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: norue
+    - form: norua
       class: pron
       gloss: what; the thing or matter whose identity is requested
       source: {kind: coined}
@@ -4369,7 +4369,7 @@ data:
       gloss: because of; introduces the named reason, not merely an intended goal
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: tore
+    - form: thori
       class: part
       gloss: for the purpose of; introduces the named intended outcome
       source: {kind: coined}
@@ -4377,19 +4377,19 @@ data:
       concept: for-purpose
     - form: ia ni
       class: part
-      gloss: "my; mine; of me, after the possessed thing: vanarel ia ni, my cup"
+      gloss: "my; mine; of me, after the possessed thing: vanaril ia ni, my cup"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: my
     - form: ia vi
       class: part
-      gloss: "your; yours; of you, after the possessed thing: vanarel ia vi, your cup"
+      gloss: "your; yours; of you, after the possessed thing: vanaril ia vi, your cup"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: your
     - form: ia narei
       class: part
-      gloss: "our; ours; of us, after the possessed thing: vanarel ia narei, our cup"
+      gloss: "our; ours; of us, after the possessed thing: vanaril ia narei, our cup"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: our
@@ -4459,9 +4459,9 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: question-who
-    - form: irenei vaei norue
+    - form: irinei vaei norua
       class: v
-      gloss: what is here? the location adverb precedes vaei, with norue the unknown subject
+      gloss: what is here? the location adverb precedes vaei, with norua the unknown subject
       source: {kind: coined}
       field: Ordinary life and speech
       concept: question-what
@@ -4477,67 +4477,67 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: question-where
-    - form: ir noravo turei vi
+    - form: ir noravo thurei vi
       class: v
       gloss: when do you come? the requested time phrase precedes the coming verb
       source: {kind: coined}
       field: Ordinary life and speech
       concept: question-when
-    - form: taarei vi mirei norue
+    - form: thaarei vi mirei norua
       class: v
       gloss: why do you go? what is the reason for going? the requested reason follows mirei
       source: {kind: coined}
       field: Ordinary life and speech
       concept: question-why
-    - form: noraru toravei vi
+    - form: noraru thoravei vi
       class: v
       gloss: how do you do it? noraru requests manner before the doing verb
       source: {kind: coined}
       field: Ordinary life and speech
       concept: question-how
-    - form: vaei seraloa ia vanarel norue
+    - form: vaei soraloa ia vanaril norua
       class: v
-      gloss: how many cups? what is the number of cups? replace vanarel with the counted kind
+      gloss: how many cups? what is the number of cups? replace vanaril with the counted kind
       source: {kind: coined}
       field: Ordinary life and speech
       concept: question-how-many
-    - form: vaei seraroa ia vanuei norue
+    - form: vaei siraroa ia vanuei norua
       class: v
       gloss: how much water? what is the amount of water? replace vanuei with the measured substance
       source: {kind: coined}
       field: Ordinary life and speech
       concept: question-how-much
-    - form: vaei vanarel sai ia norai
+    - form: vaei vanaril sai ia norai
       class: v
       gloss: whose cup is this? the owner requested follows ia, with sai identifying this cup
       source: {kind: coined}
       field: Ordinary life and speech
       concept: question-whose
-    - form: merarei vi vanarel a norai
+    - form: mirarei vi vanaril a norai
       class: v
       gloss: to whom do you give a cup? the recipient requested follows a
       source: {kind: coined}
       field: Ordinary life and speech
       concept: question-to-whom
-    - form: turei vi tha norava
+    - form: thurei vi tha norava
       class: v
       gloss: from where do you come? the source requested follows tha
       source: {kind: coined}
       field: Ordinary life and speech
       concept: question-from-where
-    - form: taarei vi tore norue
+    - form: thaarei vi thori norua
       class: v
-      gloss: for what purpose do you go? the intended outcome requested follows tore
+      gloss: for what purpose do you go? the intended outcome requested follows thori
       source: {kind: coined}
       field: Ordinary life and speech
       concept: question-for-what-purpose
-    - form: turei vi
+    - form: thurei vi
       class: v
       gloss: you come; with the already documented rising phrase-final question tone, do you come? word order and verb form stay the same
       source: {kind: coined}
       field: Ordinary life and speech
       concept: question-polar
-    - form: sarei vi norue
+    - form: sarei vi norua
       class: v
       gloss: what do you mean? what do you say? the whole question requests clarification of the matter just stated
       source: {kind: coined}
@@ -4555,7 +4555,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: "false"
-    - form: varaelo
+    - form: varailo
       class: n
       gloss: truth; what is actually the case, distinct from subjective assurance
       source: {kind: coined}
@@ -4573,7 +4573,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: falsehood
-    - form: varae
+    - form: varoa
       class: adv
       gloss: really; truly; genuinely; asserts the reality or sincerity of the following predicate
       source: {kind: coined}
@@ -4633,7 +4633,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: in-fact
-    - form: lei varae
+    - form: lei varoa
       class: call
       gloss: indeed; an emphatic affirmation of what was just asserted
       source: {kind: coined}
@@ -4701,13 +4701,13 @@ data:
       concept: but
     - form: nure
       class: conj
-      gloss: "nor; after a negated clause introduces a second negated alternative: nu turei mi nure nu sorarei mi, that person neither comes nor speaks"
+      gloss: "nor; after a negated clause introduces a second negated alternative: nu thurei mi nure nu sorarei mi, that person neither comes nor speaks"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: nor
     - form: mire
       class: conj
-      gloss: "because; introduces the complete reason clause: turei mi mire morei mi melua, that person comes because they want food"
+      gloss: "because; introduces the complete reason clause: thurei mi mire morei mi melua, that person comes because they want food"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: because
@@ -4717,31 +4717,31 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: therefore
-    - form: nire
+    - form: niri
       class: conj
-      gloss: if; introduces a complete condition followed by nirelo and its consequence
+      gloss: if; introduces a complete condition followed by nirilo and its consequence
       source: {kind: coined}
       field: Ordinary life and speech
       concept: if
-    - form: nirelo
+    - form: nirilo
       class: conj
-      gloss: then; introduces the consequence of the preceding nire condition
+      gloss: then; introduces the consequence of the preceding niri condition
       source: {kind: coined}
       field: Ordinary life and speech
       concept: then-conditional
-    - form: nunire
+    - form: nuniri
       class: conj
-      gloss: "unless; introduces a condition whose absence makes the following consequence hold: nunire irenei vaei vi nirelo taarei ni, unless you are here, then I go; equivalent to nire irenei nu vaei vi nirelo taarei ni"
+      gloss: "unless; introduces a condition whose absence makes the following consequence hold: nuniri irinei vaei vi nirilo thaarei ni, unless you are here, then I go; equivalent to niri irinei nu vaei vi nirilo thaarei ni"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: unless
-    - form: nirela
+    - form: nirila
       class: conj
-      gloss: "otherwise; introduces what holds if the preceding condition or course does not: turei vi nirela taarei ni, you come, otherwise I go"
+      gloss: "otherwise; introduces what holds if the preceding condition or course does not: thurei vi nirila thaarei ni, you come, otherwise I go"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: otherwise
-    - form: tarele
+    - form: tharili
       class: conj
       gloss: although; introduces a complete conceded clause before the contrasting main clause
       source: {kind: coined}
@@ -4767,7 +4767,7 @@ data:
       concept: despite
     - form: torelo
       class: part
-      gloss: "instead of; introduces the option replaced: merarei vi vanarel torelo kalanu, you give a cup instead of a pot"
+      gloss: "instead of; introduces the option replaced: mirarei vi vanaril torelo kalanu, you give a cup instead of a pot"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: instead
@@ -4783,27 +4783,27 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: as
-    - form: noelo
+    - form: noalo
       class: conj
-      gloss: "either; introduces the first alternative, with noei before the second complete clause: noelo turei mi noei taarei mi, either that person comes or goes"
+      gloss: "either; introduces the first alternative, with noei before the second complete clause: noalo thurei mi noei thaarei mi, either that person comes or goes"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: either-alternative
-    - form: nunoelo
+    - form: nunoalo
       class: conj
-      gloss: "neither; introduces each of two excluded alternatives: nunoelo turei mi nunoelo taarei mi, that person neither comes nor goes"
+      gloss: "neither; introduces each of two excluded alternatives: nunoalo thurei mi nunoalo thaarei mi, that person neither comes nor goes"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: neither-alternative
-    - form: naelo
+    - form: nailo
       class: conj
-      gloss: "both; introduces the first affirmed clause, with naei before the second: naelo turei mi naei sorarei mi, that person both comes and speaks"
+      gloss: "both; introduces the first affirmed clause, with naei before the second: nailo thurei mi naei sorarei mi, that person both comes and speaks"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: both-conjunction
     - form: norei
       class: conj
-      gloss: whether; introduces the uncertain alternatives considered in the cited complete use sirurei mi norei turei mi noei nu turei mi, that person considers whether they come or do not come
+      gloss: whether; introduces the uncertain alternatives considered in the cited complete use sirurei mi norei thurei mi noei nu thurei mi, that person considers whether they come or do not come
       source: {kind: coined}
       field: Ordinary life and speech
       concept: whether
@@ -4815,7 +4815,7 @@ data:
       concept: that-is
     - form: varoli
       class: conj
-      gloss: "namely; introduces the explicit identity or members of the preceding description: manei unao, varoli tavarei naei mavarei, two people, namely a friend and a kinsman"
+      gloss: "namely; introduces the explicit identity or members of the preceding description: manei unao, varoli thavarei naei mavarei, two people, namely a friend and a kinsman"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: namely
@@ -4939,13 +4939,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: difficult
-    - form: larelo
+    - form: larilo
       class: adj
       gloss: better; more good than the explicit comparison standard
       source: {kind: coined}
       field: Ordinary life and speech
       concept: better
-    - form: nurelo
+    - form: nurilo
       class: adj
       gloss: worse; more bad than the explicit comparison standard
       source: {kind: coined}
@@ -5052,19 +5052,19 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: huge
-    - form: larelo serei vonarei nuruei lo
+    - form: larilo sorei vonarei nuruei lo
       class: adj
       gloss: best; better than all other compared things, with vonarei replaced by the actual compared kind
       source: {kind: coined}
       field: Ordinary life and speech
       concept: best
-    - form: nurelo serei vonarei nuruei lo
+    - form: nurilo sorei vonarei nuruei lo
       class: adj
       gloss: worst; worse than all other compared things, with vonarei replaced by the actual compared kind
       source: {kind: coined}
       field: Ordinary life and speech
       concept: worst
-    - form: sen savuroa
+    - form: san savuroa
       class: part
       gloss: worthless; without any worth in the stated context, not merely of little value
       source: {kind: coined}
@@ -5076,7 +5076,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: useless
-    - form: nu puranei
+    - form: nu vuranei
       class: adj
       gloss: incomplete; not whole or complete
       source: {kind: coined}
@@ -5094,9 +5094,9 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: too-little
-    - form: tunarei
+    - form: thunarei
       class: v
-      gloss: "can; to be able to perform the following named action: tunarei ni taarei, I can go"
+      gloss: "can; to be able to perform the following named action: thunarei ni thaarei, I can go"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: can
@@ -5106,21 +5106,21 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: possible
-    - form: tuvarei
+    - form: thuvarei
       class: v
-      gloss: "may; to have permission to perform the following named action: tuvarei ni taarei, I may go"
+      gloss: "may; to have permission to perform the following named action: thuvarei ni thaarei, I may go"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: may-permission
-    - form: tuvorei
+    - form: thuvorei
       class: v
-      gloss: "must; to be obliged to perform the following named action: tuvorei ni taarei, I must go"
+      gloss: "must; to be obliged to perform the following named action: thuvorei ni thaarei, I must go"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: must
-    - form: tuvalei
+    - form: thuvalei
       class: v
-      gloss: "ought; to be well advised to perform the following named action: tuvalei ni taarei, I should go"
+      gloss: "ought; to be well advised to perform the following named action: thuvalei ni thaarei, I should go"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: ought
@@ -5130,7 +5130,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: required
-    - form: tuvuroa
+    - form: thuvuroa
       class: adj
       gloss: optional; permitted and not required
       source: {kind: coined}
@@ -5148,13 +5148,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: forbidden
-    - form: tuvare
+    - form: thuvari
       class: v
       gloss: to permit; to grant the named person permission for the action already under discussion
       source: {kind: coined}
       field: Ordinary life and speech
       concept: permit
-    - form: tuvurei
+    - form: thuvurei
       class: v
       gloss: to prohibit; to forbid the named person from the action already under discussion
       source: {kind: coined}
@@ -5190,9 +5190,9 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: accidental
-    - form: nu tunarei
+    - form: nu thunarei
       class: v
-      gloss: "cannot; not able to perform the following action: nu tunarei ni taarei, I cannot go, negating ability rather than permission"
+      gloss: "cannot; not able to perform the following action: nu thunarei ni thaarei, I cannot go, negating ability rather than permission"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: cannot
@@ -5202,15 +5202,15 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: impossible
-    - form: virarei turei mi
+    - form: virarei thurei mi
       class: v
       gloss: that person might come; perhaps that person comes, asserting possibility rather than permission, with virarei before the verb
       source: {kind: coined}
       field: Ordinary life and speech
       concept: might-possibility
-    - form: tuvorei ni nu taarei
+    - form: thuvorei ni nu thaarei
       class: v
-      gloss: I must not go; I am obliged not to go, with nu negating the following action after the subject; unlike nu tuvorei ni taarei, I am not obliged to go
+      gloss: I must not go; I am obliged not to go, with nu negating the following action after the subject; unlike nu thuvorei ni thaarei, I am not obliged to go
       source: {kind: coined}
       field: Ordinary life and speech
       concept: must-not
@@ -5291,7 +5291,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: merchant
-    - form: saruero
+    - form: saruiro
       class: n
       gloss: a name; the identifying word or expression of a person or thing
       source: {kind: coined}
@@ -5411,7 +5411,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: exchange-noun
-    - form: meralo
+    - form: miralo
       class: n
       gloss: a debt; an outstanding obligation to return a thing, value or service
       source: {kind: coined}
@@ -5555,7 +5555,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: [hello, expression-welcome]
-    - form: selaroa a vi
+    - form: silaroa a vi
       class: call
       gloss: goodbye; a parting wish of safety to you
       source: {kind: coined}
@@ -5567,13 +5567,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: expression-thank-you
-    - form: sen meralo
+    - form: san miralo
       class: call
       gloss: you are welcome; the conventional no-debt reply to thanks, not a cancellation of unrelated obligations
       source: {kind: coined}
       field: Ordinary life and speech
       concept: expression-youre-welcome
-    - form: vaarei ni naloa ia toralo ia ni
+    - form: vaarei ni naloa ia thoralo ia ni
       class: call
       gloss: sorry; I feel regret for my own conduct, an expression of remorse rather than a particular legal admission
       source: {kind: coined}
@@ -5609,13 +5609,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: expression-wait
-    - form: laru irenei turei vi
+    - form: laru irinei thurei vi
       class: call
       gloss: come here, please; the location adverb precedes the coming verb, followed by its subject
       source: {kind: coined}
       field: Ordinary life and speech
       concept: expression-come-here
-    - form: tharue taarei vi
+    - form: tharue thaarei vi
       class: call
       gloss: go away; a conventional request to move away, with tharue before the going verb
       source: {kind: coined}
@@ -5657,9 +5657,9 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: expression-how-do-you-say
-    - form: vaei saruero ia vonarei sai norue
+    - form: vaei saruiro ia vonarei sai norua
       class: v
-      gloss: what is this called? what is the name of this thing? the subject is the name of this thing, with its identifying value requested by norue
+      gloss: what is this called? what is the name of this thing? the subject is the name of this thing, with its identifying value requested by norua
       source: {kind: coined}
       field: Ordinary life and speech
       concept: expression-what-is-this-called
@@ -5669,7 +5669,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: expression-really
-    - form: nu sen seraroa
+    - form: nu san siraroa
       class: call
       gloss: not at all; an emphatic negative response to a proposition or question of extent, conventionally no to any degree
       source: {kind: coined}
@@ -5723,21 +5723,21 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: unnatural
-    - form: nu vaei mi ir serana arai
+    - form: nu vaei mi ir sirana arai
       class: v
       gloss: that person or thing is nowhere in the relevant domain; there is no relevant place at which it is located. The negation covers the entire any-place relation, not merely a single location; replace mi with the named subject after vaei
       source: {kind: coined}
       field: Ordinary life and speech
       concept: nowhere
-    - form: ir loria arai nu turei mi
+    - form: ir loria arai nu thurei mi
       class: v
-      gloss: that person never comes in the relevant period; there is no relevant occasion on which that person comes. The temporal phrase ir loria arai precedes the negated verb nu turei; replace mi with the named actor after turei
+      gloss: that person never comes in the relevant period; there is no relevant occasion on which that person comes. The temporal phrase ir loria arai precedes the negated verb nu thurei; replace mi with the named actor after thurei
       source: {kind: coined}
       field: Ordinary life and speech
       concept: never
-    - form: vanore
+    - form: vanori
       class: v
-      gloss: to sweat; to produce perspiration on the skin; vanore ni means I sweat, with the actor after the invariant verb
+      gloss: to sweat; to produce perspiration on the skin; vanori ni means I sweat, with the actor after the invariant verb
       source: {kind: coined}
       field: Ordinary life and speech
       concept: sweat-verb
@@ -6690,132 +6690,132 @@ Adverbs precede the verbs they modify:
 
 _Silanu ni vi_ means “I see you”; _silanu vi ni_ means “you see me”. The verb
 comes first, then its actor and object. _Laruei silanu ni vi_ adds “now” before
-the verb. _Vaei ni selavei_ means “I am healthy”; _varurei ni selavei_, “I
-become healthy”. The quality follows the subject. _Vaei selua_ is the complete
+the verb. _Vaei ni silavei_ means “I am healthy”; _varurei ni silavei_, “I
+become healthy”. The quality follows the subject. _Vaei silua_ is the complete
 statement “a house exists”.
 
-_Vaarei ni vanarel_ means “I have a cup”. _Vanarel ia ni_, _vanarel ia vi_ and
-_vanarel ia narei_ are “my cup”, “your cup” and “our cup”, with the possession
-particle _ia_. _Vaei vanarel ia ni_ means “the cup belongs to me”. The same
+_Vaarei ni vanaril_ means “I have a cup”. _Vanaril ia ni_, _vanaril ia vi_ and
+_vanaril ia narei_ are “my cup”, “your cup” and “our cup”, with the possession
+particle _ia_. _Vaei vanaril ia ni_ means “the cup belongs to me”. The same
 particle joins kin in _mava ia mava_, “a parent of a parent”, and _mavua ia
 mavalo_, “a sibling's child”. _Manei varai maruvei_ and _manei marai maruvei_
 name an adult man and an adult woman. _Mavua varai_ is a son, grown or not;
 _mavua varai nu maruvei_ is a boy who is not yet adult. The matching female
 phrases name a daughter and a girl.
 
-_Vaarei ni nelua_ means “I feel joy”, literally holding joy. _Nelarei_,
-_melaroa_ and _nualei_ in the same place give happiness, pleasure and
-contentment. _Morali puranei_ is the felt fulfillment of desire. _Vanirao_ is
+_Vaarei ni nilua_ means “I feel joy”, literally holding joy. _Nalarei_,
+_milaroa_ and _nualei_ in the same place give happiness, pleasure and
+contentment. _Morali vuranei_ is the felt fulfillment of desire. _Vanirao_ is
 bodily sensation, distinct from emotion, and _virei_ is confidence in one's
-ability, while _varalo_ is certainty and _varaelo_ truth. A certain belief can
-still be false. _Narelia_ is compassion with a wish to relieve suffering, pity
+ability, while _varalo_ is certainty and _varailo_ truth. A certain belief can
+still be false. _Narilia_ is compassion with a wish to relieve suffering, pity
 at misfortune, or sympathy that shares another's feeling, joy included.
-_Nularue_ is contempt, a judgment that someone is beneath regard.
+_Nularui_ is contempt, a judgment that someone is beneath regard.
 
-_Nelari a maorei_, _nelari a tavarei_ and _nelari a mavarei_ are romantic love,
-the love of friends and the love of kin. _Nelari a manei lo sen savalo_ is
+_Nilari a maorei_, _nilari a thavarei_ and _nilari a mavarei_ are romantic love,
+the love of friends and the love of kin. _Nilari a manei lo san savalo_ is
 concern for all people, outsiders included, that seeks nothing in return.
-_Navuroa_ is sexual desire. _Vaei ni ke tavarei_ means “I share company with a
-companion”, close friend or not. _Vaarei ni varelia sen siloari_ is committed
+_Navuroa_ is sexual desire. _Vaei ni ki thavarei_ means “I share company with a
+companion”, close friend or not. _Vaarei ni varilia san siloari_ is committed
 belief without proof. _Rualei_ is humble and _soranei_ reverent, as in _vaei ni
 soranei a mi_, “I am reverent toward that person”.
 
 _Vaarei mi mulanu larei_ says that the person or thing has a pleasant scent;
-_mulanu nurai_ gives an unpleasant scent. _Irei niruve ni_ means “I inhale”;
-_tharei niruve ni_, “I exhale”. The direction comes before the breathing verb.
-_Vanore ni_ means “I sweat”. _Nu tunarei ni niruve_ means “I cannot breathe”.
-_Vaei ni minurela_ means “I am sated”, full after eating or drinking. _Sen
-silareli_, without sight, is blind, and _sen nerueli_, without hearing, deaf.
-_Tavirua_ is lame. _Siruei_ is conscious and _nu siruei_ unconscious. _Kalarua
-ke sunaroa_ is feverish, literally hot with illness.
+_mulanu nurai_ gives an unpleasant scent. _Irei niruvi ni_ means “I inhale”;
+_tharei niruvi ni_, “I exhale”. The direction comes before the breathing verb.
+_Vanori ni_ means “I sweat”. _Nu thunarei ni niruvi_ means “I cannot breathe”.
+_Vaei ni minurila_ means “I am sated”, full after eating or drinking. _San
+silarili_, without sight, is blind, and _san niruili_, without hearing, deaf.
+_Thavirua_ is lame. _Siruei_ is conscious and _nu siruei_ unconscious. _Kalarua
+ki sunaroa_ is feverish, literally hot with illness.
 
-_Merarei ni vanarel a vi_ means “I give a cup to you”. _Tarurei ni vanarel a vi_
-means “I bring a cup to you”. _Tararei ni vanarel ir selua_ means “I put a cup
-inside the house”. _Tharurei ni tha selua_ means “I leave the house”; _taruvei
-ni a selua_, “I arrive at the house”. _Valovei ni vanarel_ is “I drop a cup”.
-_Sorarei ni ke naruei narua_ is “I shout”, literally speaking with a loud voice.
-_Sorarei ni ke naruei nirei niraloa_ is “I whisper”, speaking with a quiet,
+_Mirarei ni vanaril a vi_ means “I give a cup to you”. _Thorurei ni vanaril a vi_
+means “I bring a cup to you”. _Thararei ni vanaril ir silua_ means “I put a cup
+inside the house”. _Tharurei ni tha silua_ means “I leave the house”; _tharuvei
+ni a silua_, “I arrive at the house”. _Valovei ni vanaril_ is “I drop a cup”.
+_Sorarei ni ki naruei narua_ is “I shout”, literally speaking with a loud voice.
+_Sorarei ni ki naruei nirei niraloa_ is “I whisper”, speaking with a quiet,
 breathy voice. _Sararai_ is to threaten: to show an intent to cause harm.
-_Selurei_ heals a body or repairs an ordinary object.
+_Salurei_ heals a body or repairs an ordinary object.
 
-_Vaarei ni vanarel unao_ means “I have two cups”; the noun takes no plural
-ending. _Vaarei ni vanarel raorei serei vanarel ia vi_ compares my count of cups
-to yours, and _vaarei ni vanuei raorei serei vanuei ia vi_ compares amounts of
-water. _Raorei serei seraroa nuruei lo_ is more than every other amount, and so
-“most”; _rirei_ in its place gives “least”. With counted things, _seraloa_ takes
-the place of _seraroa_. _Larelo_ and _nurelo_ as the standard give “best” and
-“worst”. _Unai seruao unao_ is one of the two; _nurei seruao unao_, neither of
+_Vaarei ni vanaril unao_ means “I have two cups”; the noun takes no plural
+ending. _Vaarei ni vanaril raorei sorei vanaril ia vi_ compares my count of cups
+to yours, and _vaarei ni vanuei raorei sorei vanuei ia vi_ compares amounts of
+water. _Raorei sorei siraroa nuruei lo_ is more than every other amount, and so
+“most”; _rirei_ in its place gives “least”. With counted things, _soraloa_ takes
+the place of _siraroa_. _Larilo_ and _nurilo_ as the standard give “best” and
+“worst”. _Unai siruao unao_ is one of the two; _nurei siruao unao_, neither of
 the two. _Unaruei_ and _unaruo_ are equal halves and quarters.
 
-_Vaei ni ir serarei unarua_ means “I am in position seven”; _vaei ni ir serarei
-unarei_, “I am in position eight”. The number names the position. _Serarei_ also
+_Vaei ni ir surarei unarua_ means “I am in position seven”; _vaei ni ir surarei
+unarei_, “I am in position eight”. The number names the position. _Surarei_ also
 names where a body stands. _Naruvei naruvoa unoro_ means “near but below ten”,
-almost ten. _Sarue unoro_ is about ten; _sorue unoro_, exactly ten. _Veirua
+almost ten. _Sarui unoro_ is about ten; _sorui unoro_, exactly ten. _Veirua
 nival_ is tiny and _veirua kaorei_ huge. _Ralorei_, long in space, differs from
 _loravei_, long in time.
 
-_Leruei vanurai turei ni_ means “I come before the rain”; _lerua vanurai_ gives
-after the rain. _Larue minaloa minu ni_ means “I eat during the meal”, and the
+_Lirui vanurai thurei ni_ means “I come before the rain”; _lirua vanurai_ gives
+after the rain. _Larui minaloa minu ni_ means “I eat during the meal”, and the
 same phrase serves for “while eating”. _Laruarei vanurai_ lasts until the rain;
 _laruaro vanurai_ begins at the rain and lasts to the time spoken of. Any event
 or time takes the place of the rain or the meal. _Ir loria unai_, _ir loria
 unao_ and _ir loria luei_ count one, two and many occasions. _Ir loria arai nu
-turei mi_ means “that person never comes”, literally that there is no occasion
-on which they come. The time phrase comes before the negated verb. _Sen loria_
-means “without an occasion”. _Lararei_ means again. _Laravei turei mi_ is “that
-person already comes”; _varao turei mi_, “that person still comes”. _Lararua nu
-turei mi_ is “that person has not come yet”. These time words come before the
+thurei mi_ means “that person never comes”, literally that there is no occasion
+on which they come. The time phrase comes before the negated verb. _San loria_
+means “without an occasion”. _Lararei_ means again. _Laravei thurei mi_ is “that
+person already comes”; _varao thurei mi_, “that person still comes”. _Lararua nu
+thurei mi_ is “that person has not come yet”. These time words come before the
 verb, which keeps its one form.
 
 _Silanu norai vi_ asks “who sees you?”; _silanu vi norai_ asks “whom do you
 see?” _Vaei norui larei_ asks “which is good?” of a set already named. _Nu vaei
-mi ir serana arai_ means that the person or thing is nowhere, literally that
-there is no place where it is. _Sen serana_ means “without a place”. _Vaei vi ir
-norava_ asks where you are; _ir noravo turei vi_ asks when you come. _Taarei vi
-mirei norue_ asks the reason for going; _taarei vi tore norue_ asks its purpose.
-_Noraru toravei vi_ asks how you do it. _Vaei seraloa ia vanarel norue_ asks how
-many cups; _vaei seraroa ia vanuei norue_ asks how much water. _Vaei vanarel sai
-ia norai_ asks whose cup this is. _Merarei vi vanarel a norai_ asks to whom you
-give a cup; _turei vi tha norava_ asks from where you come. _Turei vi_ with a
+mi ir sirana arai_ means that the person or thing is nowhere, literally that
+there is no place where it is. _San sirana_ means “without a place”. _Vaei vi ir
+norava_ asks where you are; _ir noravo thurei vi_ asks when you come. _Thaarei vi
+mirei norua_ asks the reason for going; _thaarei vi thori norua_ asks its purpose.
+_Noraru thoravei vi_ asks how you do it. _Vaei soraloa ia vanaril norua_ asks how
+many cups; _vaei siraroa ia vanuei norua_ asks how much water. _Vaei vanaril sai
+ia norai_ asks whose cup this is. _Mirarei vi vanaril a norai_ asks to whom you
+give a cup; _thurei vi tha norava_ asks from where you come. _Thurei vi_ with a
 rising tone at the end asks “do you come?”; the same words said as a statement
-say that you come. _Sarei vi norue_ asks for the point to be made clear. _Silanu
+say that you come. _Sarei vi norua_ asks for the point to be made clear. _Silanu
 ni nia_ means “I see myself”; _silanu mi nia_, “that person sees themself”.
 _Nia_ is the subject of its own clause.
 
-_Varae vaei mi selavei_ means “that person is truly healthy”. _Saravua turei mi_
+_Varoa vaei mi silavei_ means “that person is truly healthy”. _Saravua thurei mi_
 means “supposedly that person comes”, a reported claim the speaker does not
 vouch for. _Varaloa_ gives assurance, _virarei_ possibility, and _virarua_
 probability. _Sarunao_ is a lie told to deceive; _saruro_ is any false
 statement, an honest mistake included. _Sorarua_ is dishonest, and an incorrect
 answer given sincerely is not _sorarua_.
 
-_Nire irenei vaei vi nirelo taarei ni_ means “if you are here, then I go”.
-_Nunire irenei vaei vi nirelo taarei ni_ means “unless you are here, then I go”:
-if you are not here, I go. _Turei vi nirela taarei ni_ means “you come,
-otherwise I go”. _Tarele vaei mi torovei, turei mi_ means “although that person
-is tired, they come”. _Noelo turei mi noei taarei mi_ offers either coming or
-going; _nunoelo turei mi nunoelo taarei mi_ is neither. _Naelo turei mi naei
-sorarei mi_ is both coming and speaking. _Sirurei mi norei turei mi noei nu
-turei mi_ means “that person considers whether they come or do not come”. _Manei
-unao, varoli tavarei naei mavarei_ names two people, a friend and a kinsman.
-_Taarei ni tore selaroa_ means “I go for safety”, naming a purpose.
+_Niri irinei vaei vi nirilo thaarei ni_ means “if you are here, then I go”.
+_Nuniri irinei vaei vi nirilo thaarei ni_ means “unless you are here, then I go”:
+if you are not here, I go. _Thurei vi nirila thaarei ni_ means “you come,
+otherwise I go”. _Tharili vaei mi thorovei, thurei mi_ means “although that person
+is tired, they come”. _Noalo thurei mi noei thaarei mi_ offers either coming or
+going; _nunoalo thurei mi nunoalo thaarei mi_ is neither. _Nailo thurei mi naei
+sorarei mi_ is both coming and speaking. _Sirurei mi norei thurei mi noei nu
+thurei mi_ means “that person considers whether they come or do not come”. _Manei
+unao, varoli thavarei naei mavarei_ names two people, a friend and a kinsman.
+_Thaarei ni thori silaroa_ means “I go for safety”, naming a purpose.
 
-_Tunarei ni taarei_ means “I can go”; _nu tunarei ni taarei_, “I cannot go”.
-_Tuvarei ni taarei_ means “I may go”, with leave to go. _Virarei turei mi_ means
-“that person might come”. _Tuvorei ni taarei_ means “I must go”; _tuvorei ni nu
-taarei_, “I must not go”. _Nu tuvorei ni taarei_ means “I am not obliged to go”.
-_Tuvalei ni taarei_ advises going. _Tuvuroa_ is optional: permitted and not
-required. _Tuvare mi vi_ gives you leave for the thing already spoken of;
-_tuvurei mi vi_ forbids it.
+_Thunarei ni thaarei_ means “I can go”; _nu thunarei ni thaarei_, “I cannot go”.
+_Thuvarei ni thaarei_ means “I may go”, with leave to go. _Virarei thurei mi_ means
+“that person might come”. _Thuvorei ni thaarei_ means “I must go”; _thuvorei ni nu
+thaarei_, “I must not go”. _Nu thuvorei ni thaarei_ means “I am not obliged to go”.
+_Thuvalei ni thaarei_ advises going. _Thuvuroa_ is optional: permitted and not
+required. _Thuvari mi vi_ gives you leave for the thing already spoken of;
+_thuvurei mi vi_ forbids it.
 
 The old blessing _theiluori koruvei avaelith_ welcomes an arrival and is said
-whole. _Selaroa a vi_ wishes safety at parting. _Laru savarei vi ni_ is “help
+whole. _Silaroa a vi_ wishes safety at parting. _Laru savarei vi ni_ is “help
 me, please”. A request has no imperative ending: _laru_ opens it as a courtesy.
-_Larovei ni vi_ thanks you; _sen meralo_ answers thanks with “no debt”, the
-usual “you are welcome”. _Vaarei ni naloa ia toralo ia ni_ expresses regret;
+_Larovei ni vi_ thanks you; _san miralo_ answers thanks with “no debt”, the
+usual “you are welcome”. _Vaarei ni naloa ia thoralo ia ni_ expresses regret;
 _laru sulurei vi ni_ asks forgiveness. _Siraloa ni mi_ says that one
 understands, and _nu siraloa ni mi_ that one does not. _Noraru sarei vi mi_ asks
-how to say the thing in question; _vaei saruero ia vonarei sai norue_ asks what
+how to say the thing in question; _vaei saruiro ia vonarei sai norua_ asks what
 this is called. _Vaei mi varaei_ with a rising tone asks “really, is that true?”
 
 ## Script and Literacy

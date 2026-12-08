@@ -250,57 +250,57 @@ Tomorrow, at the same hour, the same eaves.
 
 ::: {.verse form=account lang=kali work=account}
 [reinoa]{.speaker}/
-sarei ni saruero ia ni, naei saruero ia manei relarei, vaarei mi sai./
-[sarei mi saruero puravei ia mi, naei saruero ia mava marai ia mi.]{.direction}/
+sarei ni saruiro ia ni, naei saruiro ia manei relarei, vaarei mi sai./
+[sarei mi saruiro puravei ia mi, naei saruiro ia mava marai ia mi.]{.direction}/
 nu vaei sai silivaar ia ni./
 vaei sai silivaar thinal. vaei mi ia kalihara./
 vaarei manei silivaar lo ir kalihara mire vaarei manei silivaar sai./
-seruvei vi ir serana, tunarei vi neruei ir mi‼ nu tarorei vi valua ia vi‼/
-lerua toruroa ia mi merarei ni silivaar ia vi a vi.
+seruvei vi ir sirana, thunarei vi neruei ir mi‼ nu tarorei vi valua ia vi‼/
+lirua toruroa ia mi mirarei ni silivaar ia vi a vi.
 
-toreva silivaar ir loria, turei ithari a kalihara./
-nu vaarei manei vonarei, vaei mi leruei loria sao./
+toreva silivaar ir loria, thurei ithari a kalihara./
+nu vaarei manei vonarei, vaei mi lirui loria sao./
 vaarei manei nurei mi, naei ir loranei lo vaarei manei nurei mi./
-nu sararua vi norue vaei leruei‼ nu vaei vonarei arai tore merarei a vi.
+nu sararua vi norua vaei lirui‼ nu vaei vonarei arai thori mirarei a vi.
 
 vaarei silivaar sai ia narei ir loria sao./
 vaei narei ir kalihara./
-vaei narei nivei, ir manorei, naei nu sirarei manorei saruero ia manorei naroa./
-minu narei minara, tavarai mi, naei sular, nurave narei mi, naei manuari, morurei narei mi ke luoranu./
-luranei narei ir serana, siruve nurolua narei./
+vaei narei nivei, ir manorei, naei nu sirarei manorei saruiro ia manorei naroa./
+minu narei minara, tavarai mi, naei sular, nurave narei mi, naei manuari, morurei narei mi ki luoranu./
+luranei narei ir sirana, siruve nurolua narei./
 vaarei narei kalao, naei nu vaarei narei mi, naei torarei narei mi lararei, naei nu vaarei narei mi./
 nu telarei narei vanurai./
 nu sirarei narei, retarei olithuri./
-nire karorei manei unai tavaru ia nia, nirelo varovei mi ir serana sao./
-vaarei silivaar sao ia narei. nu vaei mi luei. sorue vaarei silivaar mi.
+niri karorei manei unai tavaru ia nia, nirilo varovei mi ir sirana sao./
+vaarei silivaar sao ia narei. nu vaei mi luei. sorui vaarei silivaar mi.
 
-turei ithari a kalihara./
-nu sarei silivaar tha norava. sarei mi, turei ithari./
-nu meravei mi kalihara. nu vaei vonarei arai ir mi tore meravei./
-siruve mi narei ir luorua, manorei irenei naei manorei ironao,/
-naei merarei mi selarei a narei.
+thurei ithari a kalihara./
+nu sarei silivaar tha norava. sarei mi, thurei ithari./
+nu meravei mi kalihara. nu vaei vonarei arai ir mi thori meravei./
+siruve mi narei ir luorua, manorei irinei naei manorei ironao,/
+naei mirarei mi selarei a narei.
 
 vaei mi manei./
-vaarei vi sao leruei vonarei nuruei ia mi‼ vaei mi manei./
+vaarei vi sao lirui vonarei nuruei ia mi‼ vaei mi manei./
 nu vaei mi vanurai. nu vaei mi korua./
 nu vaei mi vaanoa, naei nu sarei mi, vaei mi vaanoa./
 nu morei mi varurea, naei vaarei silivaar mi./
 nelurei mi ir loria luei, naei vaarei silivaar sao./
-nire lururei manei unai ia narei ur morua norarei mi,/
-nirelo valarua mi mi uruei, naei tararei mi luoranu tore morurei ir valua ia mi./
-nu vaarei silivaar silao ia mi. nu merarei vi silao a mi‼/
-nu vaarei silivaar saruero ia mi. nu merarei mi saruero arai./
+niri lururei manei unai ia narei ur morua norarei mi,/
+nirilo valarua mi mi uruei, naei thararei mi luoranu thori morurei ir valua ia mi./
+nu vaarei silivaar silao ia mi. nu mirarei vi silao a mi‼/
+nu vaarei silivaar saruiro ia mi. nu mirarei mi saruiro arai./
 nu vaarei silivaar naruei ia mi./
-neravei vi sai, mire morei vi merarei naruei a mi,/
+neravei vi sai, mire morei vi mirarei naruei a mi,/
 nu sorarei mi.
 
 nu sirarei manei vonarei, naei larua sirarei manei mi,/
 naei seruai sao nu sarei manei vonarei arai./
-sere sao turei vonarei lo./
-sere sao turei pural lo, merarei narei mi a vi.
+sere sao thurei vonarei lo./
+sere sao thurei pural lo, mirarei narei mi a vi.
 
-nu sirarei narei, vaarei koruloa vanuei nire toralua manei moraselo ur mi./
-larua sirarei narei serana ia moraselo,/
+nu sirarei narei, vaarei koruloa vanuei niri toralua manei moraselo ur mi./
+larua sirarei narei sirana ia moraselo,/
 naei noraru vaei selanuo uralei, naei vaei karun norui ir tavua ia mi,/
 naei vaei selanuo ia mavaloa, naei toralua mavaloa mi lararei./
 
@@ -319,15 +319,15 @@ sarei manei nurei mi. sirarei narei mi.
 [reinoa]{.speaker}/
 minu narei vonarei lo, siruve narei mi, laruarei norurei ia mi./
 larua sirarei narei, vaarei narei pural,/
-naei tararei narei mi ir morua ir loraroa vanurei, naei varurea narei, naei nu minu narei mi larue varurea narei.
+naei thararei narei mi ir morua ir loraroa vanurei, naei varurea narei, naei nu minu narei mi larui varurea narei.
 
 [mavaloa]{.speaker}/
 sarei manei nurei mi. sirarei narei mi.
 
 [reinoa]{.speaker}/
-nu sirarei narei, tunarei manei selurei tavaru karorua./
-larua sirarei narei serana, valurua manei ir mi, naei serarau ia mi,/
-naei noraru tararei manei luorun tavaru ur tavaru, naei loranei ia itharoa ia tavaru,/
+nu sirarei narei, thunarei manei salurei tavaru karorua./
+larua sirarei narei sirana, valurua manei ir mi, naei serarau ia mi,/
+naei noraru thararei manei luorun tavaru ur tavaru, naei loranei ia itharoa ia tavaru,/
 naei lararei tavunei manei sao ir loraroa naroa.
 
 [mavaloa]{.speaker}/
@@ -336,16 +336,16 @@ sarei manei nurei mi. sirarei narei mi.
 [reinoa]{.speaker}/
 nu telarei narei vanurai./
 larua sirarei narei, telarei narei mi, loria lo ia mi, tha loraroa vanurei a loraroa noravei,/
-naei sarei seraloa ir loraroa noravei, mavaloa lo, sere sarei mavaloa sai mi ir nurolua sai/
-leruei sarurei narei vi.
+naei sarei soraloa ir loraroa noravei, mavaloa lo, sere sarei mavaloa sai mi ir nurolua sai/
+lirui sarurei narei vi.
 
 [mavaloa]{.speaker}/
 sarei manei nurei mi. sirarei narei mi.
 
 [reinoa]{.speaker}/
-silanu narei vonarei, vaei mi norarei narei, naei nu lerua./
+silanu narei vonarei, vaei mi norarei narei, naei nu lirua./
 larua sirarei narei, silanu narei vonarei unai ir theianu lo, ir lori unai,/
-sulino naravae, liruei naravae, olithuri naravae, retarei mi a selua ia nia,/
+sulino naravae, liruei naravae, olithuri naravae, retarei mi a silua ia nia,/
 naei vaarei narei vonarei, silanu narei mi, naei sarei narei mi ir luarua./
 vaei sao sílhari. nalanu toreva vi mi.
 
@@ -354,32 +354,32 @@ sarei manei nurei mi. sirarei narei mi.
 
 [reinoa]{.speaker}/
 meravei narei vonarei naruvei narei laruarei nu vaei mi, naei larua tarorei narei./
-larua sirarei narei, toravei manei vaan-ari ia pural,/
-nunoelo tharurei manei mi, nunoelo meravei manei vonarei lo tha mi,/
-naei nire toravei manorei vaan-ari ia pural ia nia, nirelo nu moruvei mi tarorei,/
-naei nire nu tarorei manorei, nirelo varurei mi mavaloa./
-vaei sao vaan-ari. merarei narei pural nival ia morarei ia mavaloa a vi.
+larua sirarei narei, thoravei manei vaan-ari ia pural,/
+nunoalo tharurei manei mi, nunoalo meravei manei vonarei lo tha mi,/
+naei niri thoravei manorei vaan-ari ia pural ia nia, nirilo nu moruvei mi tarorei,/
+naei niri nu tarorei manorei, nirilo varurei mi mavaloa./
+vaei sao vaan-ari. mirarei narei pural nival ia morarei ia mavaloa a vi.
 
 [mavaloa]{.speaker}/
 sarei manei nurei mi. sirarei narei mi.
 
 [reinoa]{.speaker}/
-toravei narei vonarei sere sai, naei ir theianu naroa sere sao, naei nuvorei narei unao lo./
-larua sirarei narei, toravei narei mi sere toravei manei mi ir loranei relarei,/
+thoravei narei vonarei sere sai, naei ir theianu naroa sere sao, naei nuvorei narei unao lo./
+larua sirarei narei, thoravei narei mi sere thoravei manei mi ir loranei relarei,/
 naei tharelo narei mi sere tharelo manei mi,/
-naei nu tararei narei vonarei larelo ir mi, nire vaei mi saruari./
+naei nu thararei narei vonarei larilo ir mi, niri vaei mi saruari./
 vaei sao vaarari. mirei sao neruei vi saruvao sai, naei nu saruvao nuruei.
 
 [mavaloa]{.speaker}/
 sarei manei nurei mi. sirarei narei mi.
 
 [reinoa]{.speaker}/
-nire morei manorei unao thararoa vanuei unai, nirelo vaarei manorei karuel mi./
+niri morei manorei unao thararoa vanuei unai, nirilo vaarei manorei karuel mi./
 larua sirarei narei, seruvei manorei unao lo, unai ir lanorei ia vanuei, unai ir navorei ia vanuei,/
 naei neruei narei manorei unai, naei neruei narei manorei nuruei,/
 naei neruei narei manei thinaroa, nu vaarei mi pural ia thararoa vanuei,/
-naei seruvei narei laruarei sirario narei vonarei sao, nirelu larue loraroa puravei./
-vaei sao serumanei. larue loranei loravei nu seruvei vi ir mi.
+naei seruvei narei laruarei sirario narei vonarei sao, nirelu larui loraroa puravei./
+vaei sao serumanei. larui loranei loravei nu seruvei vi ir mi.
 
 [mavaloa]{.speaker}/
 sarei manei nurei mi. sirarei narei mi.
@@ -391,65 +391,65 @@ sirarei narei nia, naei olithuri, naei vaei mi vonarei unao./
 larua sirarei narei, vaei mi vonarei unai./
 karun vanuara naei theiluori, vanurai naei moraselo, olithuri naei narei ir mi,/
 vonarei unai, sulavei, naei saruvei pural lo ia mi pural nuruei lo./
-vaei sao vaanoa. turei mi norurei, naei vaei mi urarei vonarei nuruei lo.
+vaei sao vaanoa. thurei mi norurei, naei vaei mi urarei vonarei nuruei lo.
 
 [mavaloa]{.speaker}/
 sarei manei nurei mi. sirarei narei mi.
 
 [reinoa]{.speaker}/
-nu sarei manei pural arai larue turei mi./
-sirarei narei saruvao ia vonarei seraei ke vonarei,/
+nu sarei manei pural arai larui thurei mi./
+sirarei narei saruvao ia vonarei seraei ki vonarei,/
 naei sarei manei nurei mi./
 moraselo, selanuo, luorin, luorun tavaru, sílhari, vaan-ari, vaarari,/
-serumanei, vaanoa. sere sao turei saruvao lo./
-merarei ithari saruvao sere vonarei nuruei lo./
+serumanei, vaanoa. sere sao thurei saruvao lo./
+mirarei ithari saruvao sere vonarei nuruei lo./
 vaarei narei mi sere vonarei nuruei lo, naei nu toruvei narei mi.
 
-vaei mi ke narei larue loranei loravei./
-revaru reinoa ia narei larue vaei mi ir kalihara,/
-naei revaru manei marel lerua mi,/
-naei manei marel lerua sao, ir loria luei, nu tunarei mavaloa telarei mi./
-nu vaarei silivaar seraloa ia mi. vaarei mi, vaei mi loravei.
+vaei mi ki narei larui loranei loravei./
+revaru reinoa ia narei larui vaei mi ir kalihara,/
+naei revaru manei marel lirua mi,/
+naei manei marel lirua sao, ir loria luei, nu thunarei mavaloa telarei mi./
+nu vaarei silivaar soraloa ia mi. vaarei mi, vaei mi loravei.
 
 varovei vonarei ia mi ir kalihara./
-sirarei vi sari-sul ir thararoa vanuei ia narei. tararei vi valua ia vi ur mi/
-larue nu silanu kaan-vaar, naei kularei mi urarei valua ia vi./
+sirarei vi sari-sul ir thararoa vanuei ia narei. thararei vi valua ia vi ur mi/
+larui nu silanu kaan-vaar, naei kularei mi urarei valua ia vi./
 varovei sao, naei vonarei kaorei, nu silanu vi mi,/
 ir vanuaro naei ur korua naei ur karun vanuara./
-silurea ithari serana ia valua ur vonarei seraei, naei torario, naei saruvao./
+silurea ithari sirana ia valua ur vonarei seraei, naei torario, naei saruvao./
 nu silurea mi sireloa./
-vaarei kaan-vaar noraru toravei mi. vaarei manei nurei sireloa./
-nu sararua vi sireloa a sari-sul‼ nu sararei mi mi a vi, naei nu tunarei kaan-vaar.
+vaarei kaan-vaar noraru thoravei mi. vaarei manei nurei sireloa./
+nu sararua vi sireloa a sari-sul‼ nu sararei mi mi a vi, naei nu thunarei kaan-vaar.
 
-larua taarei vonarei lanu iravei mi./
-nu vaarei silivaar raorei serei sao. taarei vonarei lanu iravei mi./
-nu sarei mi norue. nu sarei mi tha norava./
+larua thaarei vonarei lanu iravei mi./
+nu vaarei silivaar raorei sorei sao. thaarei vonarei lanu iravei mi./
+nu sarei mi norua. nu sarei mi tha norava./
 nu sarei mi norei karurei mi mi./
-ir nurolua turei mi a manei, vaarei mi ithasul,/
-naei thuanei merarei mi vonarei raorei a mi tore vaarei,/
-raorei serei vonarei, merarei mi ir loranei relarei lo,/
+ir nurolua thurei mi a manei, vaarei mi ithasul,/
+naei thuanei mirarei mi vonarei raorei a mi thori vaarei,/
+raorei sorei vonarei, mirarei mi ir loranei relarei lo,/
 naei vaarei ithakan mi./
 varao vaarei ithakan mi./
-vaarei manei nurei pural norui, merarei mi ir nurolua sao.
+vaarei manei nurei pural norui, mirarei mi ir nurolua sao.
 
 ir theialo luravei kalihara, naei nu vaei mi ir mi./
 nu vaei manei unai ia mi. nu vaei mi ur korua, ir vanuaro, ur karun vanuara./
-nu sarei silivaar, taarei mi a norava./
+nu sarei silivaar, thaarei mi a norava./
 nu sararua vi norava‼ vaarei manei nurei mi, naei manei, sararua mi mi, tarurea mi sararua./
 vaei sao theialo./
 telarei manei tavunao tha mi, tavunao lo,/
-naei vaarei manei seraloa ur korua ir vanuaro, naei nu vaei mi nu sirave.
+naei vaarei manei soraloa ur korua ir vanuaro, naei nu vaei mi nu sirave.
 
 nu retarei narei a luorua./
 vaarei narei kalao ir loranei lo./
 vaarei narei selanuo, naei nu tavarai mi ir loraroa vanuei koarei thinal, noei naroa./
 telarei narei vanurai ir loraroa noravei naroa, mavaloa lo,/
-naei nu vaei ir kalihara manei arai, merarei mi seraloa a narei./
-vaarei narei vonarei, merarei mi mi a narei, pural lo ia mi./
+naei nu vaei ir kalihara manei arai, mirarei mi soraloa a narei./
+vaarei narei vonarei, mirarei mi mi a narei, pural lo ia mi./
 vaarei narei mi./
 vaei sao kalihara.
 
-vaei sao vonarei, merarei mi mi./
+vaei sao vonarei, mirarei mi mi./
 vaarei narei mi sere vaarei manei mi, naei mirelo vaarei ni mi.
 
 [mavaloa]{.speaker}/
@@ -457,17 +457,17 @@ sere sao vaarei narei mi.
 
 [reinoa]{.speaker}/
 laruei vi./
-sarei vi saruero ia vi, naei saruero ia mava marai ia vi‼/
-[sarei mavua saruero puravei ia mi, naei saruero ia mava marai ia mi.]{.direction}/
+sarei vi saruiro ia vi, naei saruiro ia mava marai ia vi‼/
+[sarei mavua saruiro puravei ia mi, naei saruiro ia mava marai ia mi.]{.direction}/
 laruei sarei vi vonarei, silanu vi mi ir theialo sai‼ sarei vi mi sere silanu vi mi‼
 
 [mavua]{.speaker}/
 vaei sai pural thinal ia silivaar ia ni./
-loraroa noravei, theialo leruei nurolao sai./
+loraroa noravei, theialo lirui nurolao sai./
 retarei olithuri a selaro toruroa./
 telarei ni unora./
-ilarei unai urarei selaro luorun uralei, naei nu ilarua mi larue silorei ni./
-turei theirao urarua selanuo ia moraselo thinaroa larue telarei ni./
+ilarei unai urarei selaro luorun uralei, naei nu ilarua mi larui silorei ni./
+thurei theirao urarua selanuo ia moraselo thinaroa larui telarei ni./
 vaei sao vonarei, silanu ni mi.
 
 [reinoa]{.speaker}/
