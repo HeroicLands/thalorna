@@ -99,6 +99,9 @@ data:
       sense: running water
       word: ts'alu
       examples: [ts'alu, ts'alam]
+    - {form: k'an-, position: opening, sense: golden, word: k'anul, examples: [k'ankul]}
+    - {form: ish-, position: opening, sense: silver, word: ishchek, examples: [ishkul]}
+    - {form: ch'ak-, position: opening, sense: serpent, word: ch'akun, examples: [ch'akul]}
   words:
     - form: ts'en
       class: n

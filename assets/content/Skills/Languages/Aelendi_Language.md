@@ -49,7 +49,7 @@ data:
     - form: "-and"
       gloss: "one who does it, or keeps it"
       attaches: "added"
-      examples: ["sálpurn- > sálpurnand"]
+      examples: ["sálpurno > sálpurnand"]
     - form: "-alon"
       gloss: "the whole of it: a body, a duty, a herd"
       attaches: "added"
@@ -71,6 +71,18 @@ data:
     - {form: "-ndi", gloss: "those of, after a vowel", attaches: "added"}
     - {form: "-di", gloss: "those of, after _n_", attaches: "added", examples: ["dhan > dhandi"]}
     - {form: "an-", gloss: "not; un-", attaches: "added", examples: ["írthathen > ánirthathen"]}
+    - form: "-ar"
+      gloss: "marked by it: an adjective, or a man known by the deed"
+      attaches: "added"
+      examples: ["úldathen > uldar"]
+    - form: "-athen"
+      gloss: "to do it: a verb, named by its infinitive"
+      attaches: "added"
+      examples: ["gheth > ghéthathen"]
+    - form: "-a"
+      gloss: "a woman: the feminine of a man's word"
+      attaches: "added"
+      examples: ["lonthand > lónthanda"]
   words:
     - form: ghélathen
       class: v
@@ -81,12 +93,12 @@ data:
       class: n m
       field: "The Pact, the oath and the keeping"
       gloss: "a keeper; a Warden; one who holds a sacred site for the kin"
-      built: ["ghel-", "-and"]
+      built: [ghélathen, "-and"]
     - form: ghélalon
       class: n n
       field: "The Pact, the oath and the keeping"
       gloss: "the keeping; the whole duty of the Wardens, from the tree line up"
-      built: ["ghel-", "-alon"]
+      built: [ghélathen, "-alon"]
     - form: théndathen
       class: v
       field: "The Pact, the oath and the keeping"
@@ -137,7 +149,7 @@ data:
       class: n n
       field: "The Pact, the oath and the keeping"
       gloss: "the council of elders sitting in judgment"
-      built: ["tharg-", "-alon"]
+      built: [thargis, "-alon"]
     - form: úrdalon
       class: n n
       field: "The Pact, the oath and the keeping"
@@ -218,7 +230,7 @@ data:
       class: n n
       field: "The Pact, the oath and the keeping"
       gloss: "a council; any gathering that sits and decides"
-      built: ["mend-", "-alon"]
+      built: [mendis, "-alon"]
     - form: mendra
       class: n f
       field: "The Pact, the oath and the keeping"
@@ -238,7 +250,7 @@ data:
       class: n m
       field: "The Pact, the oath and the keeping"
       gloss: "a keeper of the boundary marks"
-      built: ["kern-", "-and"]
+      built: [kernon, "-and"]
     - form: dharthon
       class: n n
       field: "The Pact, the oath and the keeping"
@@ -248,7 +260,7 @@ data:
       class: n m
       field: "The Pact, the oath and the keeping"
       gloss: "a sworn Warden"
-      built: ["dharth-", "-and"]
+      built: [dharthon, "-and"]
     - form: sorethendi
       class: n m
       field: "Kin, the clan and the name"
@@ -349,12 +361,12 @@ data:
       class: n n
       field: "The lodge, the fire and the guest"
       gloss: "the order of the seats; worked out again at every gathering"
-      built: ["mald-", "-alon"]
+      built: [máldathen, "-alon"]
     - form: laghand
       class: n m
       field: "The lodge, the fire and the guest"
       gloss: "a giver; the one who sets a feast and sits at its head"
-      built: ["lagh-", "-and"]
+      built: [lághathen, "-and"]
     - form: lághathen
       class: v
       field: "The lodge, the fire and the guest"
@@ -380,12 +392,12 @@ data:
       class: adj
       field: "The lodge, the fire and the guest"
       gloss: "unseated; of a guest whose place at the fire nobody has settled"
-      built: ["an-", "mald-", "-ar"]
+      built: ["an-", máldathen, "-ar"]
     - form: lághalon
       class: n n
       field: "The lodge, the fire and the guest"
       gloss: "the giving of a feast"
-      built: ["lagh-", "-alon"]
+      built: [lághathen, "-alon"]
     - form: súnalon
       class: n n
       field: "The lodge, the fire and the guest"
@@ -499,7 +511,7 @@ data:
       class: n n
       field: "Herds, pasture and the high grass"
       gloss: "the summer move; the going up to the high pastures with the herds"
-      built: ["tirn-", "-alon"]
+      built: [tirna, "-alon"]
     - form: dhelnis
       class: n f
       field: "Herds, pasture and the high grass"
@@ -509,17 +521,17 @@ data:
       class: n m
       field: "Herds, pasture and the high grass"
       gloss: "the counter of the herds"
-      built: ["dheln-", "-and"]
+      built: [dhelnathen, "-and"]
     - form: dhólgalon
       class: n n
       field: "Herds, pasture and the high grass"
       gloss: "the common store; the grain a clan holds against the winter"
-      built: ["dholg-", "-alon"]
+      built: [dholga, "-alon"]
     - form: gherkand
       class: n m
       field: "Herds, pasture and the high grass"
       gloss: "the keeper of the common store"
-      built: ["gherk-", "-and"]
+      built: [ghérkathen, "-and"]
     - form: dholga
       class: n f
       field: "Herds, pasture and the high grass"
@@ -629,7 +641,7 @@ data:
       class: n n
       field: "Mountain, snow and stone"
       gloss: "the hill country; the whole of the hills"
-      built: ["áuld-", "-alon"]
+      built: [auldi, "-alon"]
     - form: sórpanda
       class: n f
       field: "Mountain, snow and stone"
@@ -656,7 +668,7 @@ data:
       class: n m
       field: "The body, life and death"
       gloss: "a healer; one who closes wounds"
-      built: ["rusk-", "-and"]
+      built: [ruskon, "-and"]
     - form: élthethen
       class: v
       field: "The body, life and death"
@@ -678,7 +690,7 @@ data:
       class: n n
       field: "The body, life and death"
       gloss: "a field of cairns at the edge of a valley"
-      built: ["ghrom-", "-alon"]
+      built: [ghromon, "-alon"]
     - form: khirkel
       class: n m
       field: "Light, sky and the turning year"
@@ -713,7 +725,7 @@ data:
       class: n n
       field: "Light, sky and the turning year"
       gloss: "an age; as long back as a living Keeper remembers"
-      built: [mogh, "-alon"]
+      built: [moghathen, "-alon"]
     - form: ganthis
       class: n f
       field: "Light, sky and the turning year"
@@ -723,7 +735,7 @@ data:
       class: n n
       field: "Light, sky and the turning year"
       gloss: "the neuter; the gender of what lasts, which was once the gender of the hallowed"
-      built: ["irth-", "-alon"]
+      built: [írthathen, "-alon"]
     - form: nuparno
       class: n n
       field: "Light, sky and the turning year"
@@ -1088,7 +1100,7 @@ data:
       class: n m
       field: Trees and the living wood
       gloss: "a deer stalker; one who hunts the deer of the wood for the lodge"
-      built: ["ílsep-", "-and"]
+      built: [ílsepi, "-and"]
     - form: tírpali
       class: n n
       field: Trees and the living wood
@@ -1113,7 +1125,7 @@ data:
       class: n m
       field: "The fae, the thin places and the wards"
       gloss: "a grove keeper; the Warden who answers for one grove"
-      built: ["sálpurn-", "-and"]
+      built: [sálpurno, "-and"]
     - form: áldepan
       class: n m
       field: "The fae, the thin places and the wards"
@@ -1215,12 +1227,12 @@ data:
       class: n m
       field: "The fae, the thin places and the wards"
       gloss: "a grovekeeper; one who keeps the rites of a grove"
-      built: ["lónthe-", "-and"]
+      built: [lónthesto, "-and"]
     - form: lónthanda
       class: n f
       field: "The fae, the thin places and the wards"
       gloss: "a grovekeeper, a woman"
-      built: ["lónthe-", "-and", "-a"]
+      built: [lónthesto, "-and", "-a"]
     - form: kithe
       class: n f
       field: "The fae, the thin places and the wards"
@@ -1339,7 +1351,7 @@ data:
       class: n m
       field: "Song, speech and the letters"
       gloss: "a Tradition Keeper; a reciter of the Pact and the genealogies"
-      built: ["lorn-", "-and"]
+      built: [lórnethen, "-and"]
     - form: moghon
       class: n n
       field: "Song, speech and the letters"
@@ -1470,7 +1482,7 @@ data:
       class: n m
       field: The Wardens and the border
       gloss: "a war leader; the one who leads a valley's Wardens"
-      built: ["uld-", "-ar"]
+      built: [úldathen, "-ar"]
     - form: ghenta
       class: n f
       field: The Wardens and the border
@@ -1546,7 +1558,7 @@ data:
       class: n n
       field: Craft and the metals
       gloss: "a work; a thing made by hand"
-      built: ["ghárs-", "-alon"]
+      built: [ghársathen, "-alon"]
     - form: múghathen
       class: v
       field: Craft and the metals
@@ -1562,7 +1574,7 @@ data:
       class: n m
       field: Craft and the metals
       gloss: "a master of a craft"
-      built: ["thelg-", "-and"]
+      built: [thelgis, "-and"]
     - form: ghrelon
       class: n n
       field: Craft and the metals
