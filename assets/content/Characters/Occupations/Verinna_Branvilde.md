@@ -458,4 +458,4 @@ The Sleeper Who Would Not Wake
 : A student of the academies slept in the dream-chamber for a sending and has not woken in three days. He is breathing, and he is speaking in a tongue nobody in the temple knows.
 
 The Omen for Sale
-: A family in an inheritance suit has asked Verinna for an omen in their favor, and offered the temple a new roof. She has read their dream, and it says the opposite.
+: A family in an inheritance suit has asked Verinna for an omen in their favor, and offered the temple a new roof. She has read their dream, and it says the opposite ([[scenario-wrdsspknhll|The Words Spoken in Hall]]{.show}).

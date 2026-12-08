@@ -447,7 +447,7 @@ A rival kennelman who sells the new families dogs that look fine and do not hunt
 ## Plot Hooks
 
 The Dead Lord's Pack
-: Both houses in the inheritance suit want the dead lord's pack, and one of them has offered Arlake a year's keep to swear that the old lord gave it to their side. The other has sent men to take it.
+: Both houses in the inheritance suit want the dead lord's pack, and one of them has offered Arlake a year's keep to swear that the old lord gave it to their side. The other has sent men to take it ([[scenario-wrdsspknhll|The Words Spoken in Hall]]{.show}).
 
 The Hound That Found Something
 : On a hunt in the hills south of Aurelane, Arlake's best hound went to ground in a ruin nobody knew was there and came out with a bone that is not an animal's. He wants a party to go back with him before the hunt's master tells anyone.

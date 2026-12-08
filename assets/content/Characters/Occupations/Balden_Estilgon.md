@@ -445,7 +445,7 @@ His own former apprentices, who compose the flattering verse he will not and hav
 ## Plot Hooks
 
 The Recital as Witness
-: The inheritance suit has reached the high courts at Aurelane, and one party has asked that Balden recite the family's record in evidence, as a Nordland court would take it. The other party knows what the record says, and Balden has begun to be followed home.
+: The inheritance suit has reached the high courts at Aurelane, and one party has asked that Balden recite the family's record in evidence, as a Nordland court would take it. The other party knows what the record says, and Balden has begun to be followed home ([[scenario-wrdsspknhll|The Words Spoken in Hall]]{.show}).
 
 A Line Amended
 : An old family has asked Balden to leave out a verse of their lineage at a wedding, and offered a year's keep for it. The verse is accurate, and the bride's family has heard it before.

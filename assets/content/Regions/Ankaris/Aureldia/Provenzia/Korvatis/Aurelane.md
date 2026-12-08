@@ -54,7 +54,7 @@ west, and Aurelane makes it at every opportunity.
 
 The high courts are the city's power, and they are full. The crown's loan against the salt revenue has raised the Charter's oldest question, whether a levy the Council of Peers never voted can be called something else, and both the crown's lawyers and the Peers' have brought it before the high courts. The justices are Aurelane men, and the city is enjoying being needed by Jalnasdal. The academies are divided on the question as they are on everything: the masters of law have given the Justiciar three opinions, the masters of rhetoric are writing orations for whichever side pays, and the scriptorium copies them all.
 
-At the same time an inheritance suit between two old houses has reached the court, and one party has asked that the Nordland skald [[being-bldnstylgn|Balden Estilgon]], who keeps the family's recited record, be heard in evidence. No Provénzian court has taken a recitation as evidence, and the other party knows what the record says.
+At the same time an inheritance suit between two old houses has reached the court, and one party has asked that the Nordland skald [[being-bldnstylgn|Balden Estilgon]], who keeps the family's recited record, be heard in evidence. No Provénzian court has taken a recitation as evidence, and the other party knows what the record says ([[scenario-wrdsspknhll|The Words Spoken in Hall]]{.show}).
 
 ## History {#history}
 
@@ -66,3 +66,4 @@ In [[lore-charterwar|the War of the Charter]] the _therkos_'s legion held the gr
 
 - [[affiliation-vylarinmpr|Vilérian Empire]] · [[place-jalnazdal|Jalnasdal]]
 - [[affiliation-acadrhetrc|Academy of Philosophy and Rhetoric]] · [[affiliation-acadlaw|Academy of Law]] · [[affiliation-acadmedcn|Academy of Medicine and Manuscripts]]
+- [[scenario-wrdsspknhll|The Words Spoken in Hall]]{.show}—an adventure: a skald's recitation before the high courts

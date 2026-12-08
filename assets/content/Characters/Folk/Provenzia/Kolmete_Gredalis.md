@@ -84,4 +84,4 @@ The masters who drew the other two opinions, and the advocates of both parties w
 ## Plot Hooks
 
 1. **The missing draft.** A master's draft opinion on the salt loan has gone from his rooms before it reached Kolmete, and a copy is said to be at [[place-jalnazdal|Jalnasdal]]. Kolmete wants it found before the Justiciar hears of it.
-2. **The skald's hearing.** Kolmete wants Balden Estilgon heard, because he wants to hear him, and he asks a party to see the skald reaches the court on the day.
+2. **The skald's hearing.** Kolmete wants Balden Estilgon heard, because he wants to hear him, and he asks a party to see the skald reaches the court on the day ([[scenario-wrdsspknhll|The Words Spoken in Hall]]{.show}).

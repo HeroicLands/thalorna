@@ -50,7 +50,7 @@ The king who rules by bargaining, the peers who hold him to it and the officers 
 
 ## Ways In
 
-A patron sends you north with a letter for an Élavendren house in [[place-batarencity|Bataren]], and two other patrons pay to know what it says ([[scenario-slntwrbtrn|The Silent War in Bataren]]{.show}). A merchant house in [[place-valarencity|Válaren]] hires you to break a blockade's grip on its credit before its partners desert it ([[scenario-siegevalrn|The Siege of Válaren]]{.show}). In [[place-kyvarel|Kivarel]], a barony of the western valleys held with Zuravlen by the same baron, the tenants of a quickened field want it farmed through one more harvest without anyone asking why the fruit is so large ([[scenario-kvrlfld|The Field at Kivarel]]{.show}). A frontier family in the [[place-talothe|Talote]] needs hands for the raiding season, and the far side of the pass belongs to another family that has fought this one for longer than anyone remembers ([[scenario-hndsrdngssn|Hands for the Raiding Season]]{.show}).
+A patron sends you north with a letter for an Élavendren house in [[place-batarencity|Bataren]], and two other patrons pay to know what it says ([[scenario-slntwrbtrn|The Silent War in Bataren]]{.show}). A merchant house in [[place-valarencity|Válaren]] hires you to break a blockade's grip on its credit before its partners desert it ([[scenario-siegevalrn|The Siege of Válaren]]{.show}). In [[place-kyvarel|Kivarel]], a barony of the western valleys held with Zuravlen by the same baron, the tenants of a quickened field want it farmed through one more harvest without anyone asking why the fruit is so large ([[scenario-kvrlfld|The Field at Kivarel]]{.show}). A frontier family in the [[place-talothe|Talote]] needs hands for the raiding season, and the far side of the pass belongs to another family that has fought this one for longer than anyone remembers ([[scenario-hndsrdngssn|Hands for the Raiding Season]]{.show}). In [[place-aureliane|Aurelane]] a sworn skald is to recite an old house's record before the high courts, and someone is paying men to follow him home ([[scenario-wrdsspknhll|The Words Spoken in Hall]]{.show}).
 
 For a whole season of it, [[scenario-bldshscrvlvl|Blood and Ashes in Keravel Vale]]{.show} runs from the first caravan of the spring to the battle-night vigil in the Blood Hills, when the new lord of Belsaren hires strangers to break the outlaws on his roads.
 
@@ -73,7 +73,7 @@ Provénzia's songs are sung at patrons' tables, in the temple squares and on the
 - [[lore-bloodfields|The blood-fields]] for the torn ground and its kinds
 - [[place-talothe|The Talote]] for the frontier and its season
 - [[skill-provnzlng|Provenzal]] for the speech of the cities and their names
-- The four adventures under Ways In, for a campaign that begins in the north, the harbor, the west or the march, and the Keravel Vale campaign for a whole season
+- The adventures under Ways In, for a campaign that begins in the north, the harbor, the west, the march or the courts of Aurelane, and the Keravel Vale campaign for a whole season
 
 ## Glossary
 
