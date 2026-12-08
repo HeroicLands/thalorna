@@ -305,7 +305,12 @@ test("configured Hvarn stays Roman and enforces its real wordbook and language t
     // Roman presentation preserves spelling and enforces the same wordbook.
     const roman = renderRuns("[hvroudzen]{lang=" + key + "}", ctx);
     assert.deepEqual(roman.errors, [
-        { line: 1, column: 2, message: unknownWordMessage("hvroudzen", key) },
+        {
+            line: 1,
+            column: 2,
+            message: unknownWordMessage("hvroudzen", key),
+            rule: "content.run-word-unknown",
+        },
     ]);
     assert(roman.markdown.includes("hvroudzen"));
 });

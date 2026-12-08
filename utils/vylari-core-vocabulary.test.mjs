@@ -150,7 +150,7 @@ test("four loves, bodily sensation, emotion and epistemic claims stay distinct",
 
 test("Semaron mapping and its actual face draw every core expression", () => {
     const spelling = note(notePath("doc-elavsemaronenc"));
-    const map = encodingReference("vyl").encoding;
+    const map = encodingReference("vyl", { font: "semaron-kuriale" }).encoding;
     const face = resolveScriptFonts(process.cwd()).faces.get(map.font);
     const outlines = fontOutlines(face.file);
     const box = outlines.glyph("c".codePointAt(0)).index;

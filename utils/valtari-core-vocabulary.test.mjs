@@ -164,7 +164,7 @@ test("Valtari uses the actual configured wordbook and drawable Helonika", async 
     const [[key, definition]] = selected;
     assert(context.wordBooks.has(key));
     assert(context.lexicons.has(key));
-    const map = encodingReference("valt").encoding,
+    const map = encodingReference("valt", { font: "helonika-book" }).encoding,
         face = resolveScriptFonts(process.cwd()).faces.get(map.font),
         outlines = fontOutlines(face.file),
         box = outlines.glyph("c".codePointAt(0)).index,

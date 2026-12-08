@@ -340,7 +340,7 @@ test("a scenario that spans two lands adds its cast to both", () => {
 test("casting leaves an exception alone, and a lacking archetype is an error in each land", () => {
     const result = check({
         root: castTree(scenario(["town"], ["guest"])),
-        registry: { ...castRegistry, archetypes: [...castRegistry.archetypes, "scout"] },
+        registry: { ...castRegistry, archetypes: [...castRegistry.archetypes, "scholar"] },
         guard: guardWith([
             {
                 rule: "coverage.archetype-healer",
@@ -353,15 +353,17 @@ test("casting leaves an exception alone, and a lacking archetype is an error in 
         result.findings.filter((f) => f.land === "the-reach" && /healer/.test(f.message)),
         [],
     );
-    const scout = (land) =>
+    const scholar = (land) =>
         result.findings.filter(
             (f) =>
-                f.rule === "coverage.archetype-scout" && f.land === land && /scout/.test(f.message),
+                f.rule === "coverage.archetype-scholar" &&
+                f.land === land &&
+                /scholar/.test(f.message),
         );
-    assert.equal(scout("the-reach").length, 1);
-    assert.equal(scout("the-reach")[0].severity, "error");
-    assert.equal(scout("the-fen").length, 1);
-    assert.equal(scout("the-fen")[0].severity, "error");
+    assert.equal(scholar("the-reach").length, 1);
+    assert.equal(scholar("the-reach")[0].severity, "error");
+    assert.equal(scholar("the-fen").length, 1);
+    assert.equal(scholar("the-fen")[0].severity, "error");
 });
 
 /** The bare, typed and complete addresses of one species note. */

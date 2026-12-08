@@ -30,7 +30,11 @@ function exactFixture() {
 
 test("exact reference uses the context's language inventory and compiled encoding", () => {
     const { config, encoding, language } = exactFixture();
-    const reference = encodingReference("vyl", { config, records: [encoding, language] });
+    const reference = encodingReference("vyl", {
+        font: "semaron-kuriale",
+        config,
+        records: [encoding, language],
+    });
     assert.equal(reference.encoding.roundTrip, "exact");
     assert.equal(reference.encoding, reference.selection.encoding);
     assert.equal(reference.encoding, reference.ctx.encodings.get(reference.encoding.name));
@@ -48,7 +52,12 @@ test("missing exact inventory preserves the compiler findings without a compatib
     delete language.fm.data.sounds;
     language.raw = `---\n${YAML.stringify(language.fm)}---\n`;
     assert.throws(
-        () => encodingReference("vyl", { config, records: [encoding, language] }),
+        () =>
+            encodingReference("vyl", {
+                font: "semaron-kuriale",
+                config,
+                records: [encoding, language],
+            }),
         (error) =>
             error.findings?.some((finding) =>
                 finding.message.includes("needs data.sounds.letters"),

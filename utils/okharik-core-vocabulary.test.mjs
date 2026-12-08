@@ -380,7 +380,12 @@ test("configured Okharik stays Roman and enforces its real wordbook and language
     // Roman presentation preserves spelling and enforces the same wordbook.
     const roman = renderRuns("[mbokhazu]{lang=" + key + "}", ctx);
     assert.deepEqual(roman.errors, [
-        { line: 1, column: 2, message: unknownWordMessage("mbokhazu", key) },
+        {
+            line: 1,
+            column: 2,
+            message: unknownWordMessage("mbokhazu", key),
+            rule: "content.run-word-unknown",
+        },
     ]);
     assert(roman.markdown.includes("mbokhazu"));
 });

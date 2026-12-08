@@ -7,7 +7,7 @@ import { admits } from "./decoded-readings.mjs";
 import { encodingReference } from "./encoding-reference.mjs";
 
 for (const language of ["helo", "valt"]) {
-    const { encoding, codes } = encodingReference(language);
+    const { encoding, codes } = encodingReference(language, { font: "helonika-book" });
     const write = (...names) => names.map((name) => codes[name]).join("");
 
     test(`${language}: an acute on the second letter of ei or ou keeps its boundary`, () => {

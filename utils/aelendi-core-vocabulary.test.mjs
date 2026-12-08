@@ -165,7 +165,7 @@ test("every borrowed word names a real Senali source", () => {
 
 test("Veldikko mapping and its actual face draw every core expression", () => {
     const spelling = note(notePath("doc-aeleveldikkoenc"));
-    const map = encodingReference("aele").encoding;
+    const map = encodingReference("aele", { font: "veldikko" }).encoding;
     const face = resolveScriptFonts(process.cwd()).faces.get(map.font);
     const outlines = fontOutlines(face.file);
     assert.equal(map.language, "aele");
@@ -215,7 +215,7 @@ test("the coined affirmative keeps its native shape and actual configured render
     const phrase = bindings("of-course")[0];
     assert.deepEqual(phrase.built, [word.form, "tenri"]);
     const spelling = note(notePath("doc-aeleveldikkoenc"));
-    const map = encodingReference("aele").encoding;
+    const map = encodingReference("aele", { font: "veldikko" }).encoding;
     const face = resolveScriptFonts(process.cwd()).faces.get(map.font);
     const outlines = fontOutlines(face.file);
     const config = YAML.parse(fs.readFileSync("package-build.config.yaml", "utf8"));
