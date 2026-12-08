@@ -3,7 +3,7 @@ shortcode: theimanukuom
 name: {full: Theimanu Kuomanei, en: [Keeper Theimanu]}
 type: being
 subType: npc
-description: "The Keeper of the Failing Works at Kuomethei, a custodian whose wind-stone went white, who keeps the count of the island's white works and wants something left to tend."
+description: "The Keeper of the Failing Works at Kuomithei, a custodian whose wind-stone went white, who keeps the count of the island's white works and wants something left to tend."
 tags: []
 data:
   icon: icon-person
@@ -52,13 +52,13 @@ Theimanu Kuomanei is a 66-year-old man who stands 5'9" tall with a medium build.
 
 **Age 66. Keeper of the Failing Works. Wants something to tend, and the count he keeps taken for what it is.**
 
-Theimanu Kuomanei is the Keeper of the Failing Works, the office of [[affiliation-kalihara|Kalihara]] charged with the works that falter and the ones that have ended. He heads [[affiliation-keepershouse|the Keeper's House]] at [[place-kuomethei|Kuomethei]], high on the southern crest of [[place-klhrring|the Ring]], where the custodians of dark works live as guests of his own lineage, the [Kuomanei]{.name data-type="affiliation/lineage"}, and keep the count of the white works: each work that is dead, where it stands, and the season the [Rite of Last Tending]{.name data-type="lore/custom"} was spoken over it.
+Theimanu Kuomanei is the Keeper of the Failing Works, the office of [[affiliation-kalihara|Kalihara]] charged with the works that falter and the ones that have ended. He heads [[affiliation-keepershouse|the Keeper's House]] at [[place-kuomethei|Kuomithei]], high on the southern crest of [[place-klhrring|the Ring]], where the custodians of dark works live as guests of his own lineage, the [Kuomanei]{.name data-type="affiliation/lineage"}, and keep the count of the white works: each work that is dead, where it stands, and the season the [Rite of Last Tending]{.name data-type="lore/custom"} was spoken over it.
 
 ## Background
 
-He was a kaan-vaar of the wind-stones of the southern crest, formed at [[place-mirthaan|Mirthaan]] and sent home to tend the stones above his lineage's village. One of those stones answered him from boyhood, and he felt it go. It stands on the crest west of Kuomethei, bone-white and hard, a pale mark on the skyline that he sees every morning from his door. The senior custodians of the region said the Rite over it, its held stone went to a sanctuary, and he was left with an office that has no object.
+He was a kaan-vaar of the wind-stones of the southern crest, formed at [[place-mirthaan|Mirthaan]] and sent home to tend the stones above his lineage's village. One of those stones answered him from boyhood, and he felt it go. It stands on the crest west of Kuomithei, bone-white and hard, a pale mark on the skyline that he sees every morning from his door. The senior custodians of the region said the Rite over it, its held stone went to a sanctuary, and he was left with an office that has no object.
 
-He went to the House, as some custodians of dead works do, and the House made him its Keeper. He walks out himself to see a work reported dead before the House enters it in the count, and he has walked farther than any Counter of the White. The count is not given out. The lineages know their own stones and the stones within sight of them, and the island's whole tally rests at Kuomethei with him.
+He went to the House, as some custodians of dead works do, and the House made him its Keeper. He walks out himself to see a work reported dead before the House enters it in the count, and he has walked farther than any Counter of the White. The count is not given out. The lineages know their own stones and the stones within sight of them, and the island's whole tally rests at Kuomithei with him.
 
 :::secret
 The Keeper of the Failing Works holds an office of recent and unadmitted creation. [[affiliation-councilisland|The Council of the Island]] has never admitted to it, its record holds no decision that made it, and the House holds no seat in the Council. Theimanu keeps a count that the Council does not ask for and that the silkan already hold, and he knows the number the count has reached. He wants the office that holds the count recognized as an office.
@@ -86,7 +86,7 @@ He reads every drifting stone as the next white one, and he has been wrong in bo
 
 ### Companions
 
-- [[being-arovaelthein|Arovael Theinuvael]]: the Elder of the Sílhari Circle, the one custodian of rank who walks up to Kuomethei to ask what the count says.
+- [[being-arovaelthein|Arovael Theinuvael]]: the Elder of the Sílhari Circle, the one custodian of rank who walks up to Kuomithei to ask what the count says.
 
 ### Patrons
 
@@ -105,11 +105,11 @@ None.
 
 ## Plot Hooks
 
-1. _Kuomethei · Tending — Why the Slope Holds._ The Master of the Terraces at [[place-koathevoi|Koathevoi]] wants to know what keeps [[place-kuomethei|Kuomethei]]'s hillside up when every slope around it has come down, and the village answers that the grove-stone tends the grove. The party is sent to watch a work do something nobody has asked it to do.
+1. _Kuomithei · Tending — Why the Slope Holds._ The Master of the Terraces at [[place-koathevoi|Koathevoi]] wants to know what keeps [[place-kuomethei|Kuomithei]]'s hillside up when every slope around it has come down, and the village answers that the grove-stone tends the grove. The party is sent to watch a work do something nobody has asked it to do.
 2. _Avoluthei · Order — The Counter Turned Back._ A Counter of the White has walked to see the wind-stone of the Cloud Pass after someone reported it dark to [[affiliation-keepershouse|the House]], and the Avoluthei, who say the stone is well, have turned him back at the gate of [[place-avoluthei|Avoluthei]]. Theimanu wants a party that the gate does not know to reach the crest.
 
 :::secret
 
-1. _Kuomethei · Council — The Count Carried Down._ Theimanu wants the count carried by hand to [[being-thaelaniithr|Thaelani Ithorinu]], the Speaker for the Island, so that the Council cannot say it was never told. He cannot carry it himself, because the Keeper of [[affiliation-keepershouse|the Keeper's House]] holds an office the Council does not admit and has no way into the Council's house.
+1. _Kuomithei · Council — The Count Carried Down._ Theimanu wants the count carried by hand to [[being-thaelaniithr|Thaelani Ithorinu]], the Speaker for the Island, so that the Council cannot say it was never told. He cannot carry it himself, because the Keeper of [[affiliation-keepershouse|the Keeper's House]] holds an office the Council does not admit and has no way into the Council's house.
 
 :::

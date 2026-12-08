@@ -101,6 +101,6 @@ None. The Master of the Terraces answers to the Council for the terraces.
 
 :::secret
 
-1. _Kuomethei · Tending — The Stone That Comes and Goes._ The intermittent wind-stone of the southern crest above [[place-kuomethei|Kuomethei]], within sight of [[affiliation-keepershouse|the Keeper's House]], answers Ithavao, and he feels it fail and recover through every storm season. He wants someone to stand beside it through a storm and tell him whether the rain still breaks on the crest when he feels it go.
+1. _Kuomithei · Tending — The Stone That Comes and Goes._ The intermittent wind-stone of the southern crest above [[place-kuomethei|Kuomithei]], within sight of [[affiliation-keepershouse|the Keeper's House]], answers Ithavao, and he feels it fail and recover through every storm season. He wants someone to stand beside it through a storm and tell him whether the rain still breaks on the crest when he feels it go.
 
 :::

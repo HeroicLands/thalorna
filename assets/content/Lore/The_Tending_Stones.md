@@ -31,7 +31,7 @@ A lineage knows its own stone and the stones within sight of it. The count of th
 :::secret {title="What the Game Master knows"}
 The Rite of Last Tending has been performed more often in the last three generations than in the three centuries before them together, and nearly every Rite in that count was spoken over a tending-stone.
 
-The custodians of dark works keep the count. They live at [[place-kuomethei|Kuomethei]], high on the southern crest of [[place-klhrring|the Ring]], under the Keeper of the Failing Works, an office of [[affiliation-kalihara|Kalihara]], with no work left to tend. The Council has never admitted to the office of the Keeper of the Failing Works. The silkan carry the count and speak of it to nobody outside their rank, and the Bearer of the Crisis holds its full extent.
+The custodians of dark works keep the count. They live at [[place-kuomethei|Kuomithei]], high on the southern crest of [[place-klhrring|the Ring]], under the Keeper of the Failing Works, an office of [[affiliation-kalihara|Kalihara]], with no work left to tend. The Council has never admitted to the office of the Keeper of the Failing Works. The silkan carry the count and speak of it to nobody outside their rank, and the Bearer of the Crisis holds its full extent.
 :::
 
 Narivothei's Elder petitioned the Council in the second year after the village's stone went white, and the Council has sent no custodian to answer it.
@@ -44,7 +44,7 @@ Narivothei's Elder petitioned the Council in the second year after the village's
 [[place-narivothei|Narivothei]] and [[place-reithovani|Reithovani]]
 : two villages whose stones have gone white
 
-[[place-kuomethei|Kuomethei]]
+[[place-kuomethei|Kuomithei]]
 : the crest village where the custodians of the wind-stones winter
 
 [[lore-klhrsnctrs|The Sanctuaries of Kalihara]]

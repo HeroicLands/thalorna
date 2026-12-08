@@ -50,7 +50,7 @@ The region is quiet on its face, and the quarrels in it are all about the works.
 - **The Ring.** Three of the wind-stones on the crest are dead and two more work badly. Storms come over the southern crest whole, the terraces under [[place-klhrcldpss|the Cloud Pass]] have had a dry Wet-Turn, and the Avoluthei, who hold the pass, blame the ports and keep their gate shut a little longer each year.
 - **The Bowl.** The lake stands three hands above the Kuethori's marks and has drowned the lowest terraces of [[place-koathevoi|Koathevoi]]. The work at the head of [[place-klhrkthrgap|the Kuethori Gap]] is gray and gives under the hand, and the Kuethori argue whether a live work can be given up.
 - **The lineage villages.** At [[place-narivothei|Narivothei]] and [[place-reithovani|Reithovani]] the stones have gone white. Narivothei has lost its standing and waits on a petition the Council has not answered, and Reithovani has gone silent.
-- **The custodians.** The [[affiliation-silharicircle|Sílhari Circle]] holds that the procedures do not keep the works and that their principles must be sought abroad. The rest of the custodianship holds to the procedures as they were handed down, and the count of the white works rests with the Keeper of the Failing Works at [[place-kuomethei|Kuomethei]].
+- **The custodians.** The [[affiliation-silharicircle|Sílhari Circle]] holds that the procedures do not keep the works and that their principles must be sought abroad. The rest of the custodianship holds to the procedures as they were handed down, and the count of the white works rests with the Keeper of the Failing Works at [[place-kuomethei|Kuomithei]].
 
 ## History {#history}
 

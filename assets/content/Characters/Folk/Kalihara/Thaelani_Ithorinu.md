@@ -102,6 +102,6 @@ None. The Speaker answers to the Council.
 
 :::secret
 
-1. _Ithorinu · Council — The Silence in the Record._ The record at Ithorinu holds no decision that made the Keeper of the Failing Works, and Thaelani has noticed the silence. She wants someone with no lineage on the island to walk to [[place-kuomethei|Kuomethei]] and learn who gave the office its charge.
+1. _Ithorinu · Council — The Silence in the Record._ The record at Ithorinu holds no decision that made the Keeper of the Failing Works, and Thaelani has noticed the silence. She wants someone with no lineage on the island to walk to [[place-kuomethei|Kuomithei]] and learn who gave the office its charge.
 
 :::

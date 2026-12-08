@@ -169,7 +169,7 @@ A Kaliharan of the interior is courteous, watchful and extremely difficult to hu
 
 ## The Name the House Uses
 
-You will hear a Kaliharan woman called _Koaluethei_ in the market and _Luethei_ in her own doorway, and the second name is not yours to use. A long Kalihari given name has a short **household name**, the end of the name from its stressed syllable on, formed by the same rule in every house on the island. Kin say it, and so does anyone raised under that roof. Nobody else does: the full name is the one her household and lineage recite, and the one every council and custodian uses. Use one you overheard and she does not correct you: she gives you her full name back, evenly, and from then on the conversation is very formal. A name of three syllables or fewer has no household name, and you may say it as freely as anyone. The [[skill-kalihrlng|Kalihari language]] note sets out how the short name is formed.
+You will hear a Kaliharan woman called _Koaluithei_ in the market and _Luithei_ in her own doorway, and the second name is not yours to use. A long Kalihari given name has a short **household name**, the end of the name from its stressed syllable on, formed by the same rule in every house on the island. Kin say it, and so does anyone raised under that roof. Nobody else does: the full name is the one her household and lineage recite, and the one every council and custodian uses. Use one you overheard and she does not correct you: she gives you her full name back, evenly, and from then on the conversation is very formal. A name of three syllables or fewer has no household name, and you may say it as freely as anyone. The [[skill-kalihrlng|Kalihari language]] note sets out how the short name is formed.
 
 ## The Ports
 
@@ -217,7 +217,7 @@ The unit is the household, a line that runs through the mother. Membership is th
 
 Kaliharans are divided over when the old way has demonstrably failed, and over whether that question is answered by the custodians who convene the councils or by the people who live beside the works that no longer answer. They hold that the balance has lasted nearly a hundred centuries because the practice was never altered, and now the practice is failing and they have only the practice to answer with.
 
-The works are failing, and the Keeper of the Failing Works keeps the count of the white ones at Kuomethei. A household that is not answered on its terrace learns of it from its own account.
+The works are failing, and the Keeper of the Failing Works keeps the count of the white ones at Kuomithei. A household that is not answered on its terrace learns of it from its own account.
 
 :::secret
 The silkan who carry the count of failures speak of it to no one outside their rank. A people whose first duty is to hand the world on in the condition they found it keep from their own households how far the world they were handed has gone. The Keeper of the Failing Works holds an office of recent creation, and the Council has never admitted to it.

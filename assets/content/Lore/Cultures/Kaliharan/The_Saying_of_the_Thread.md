@@ -65,7 +65,7 @@ The knot is held.
 Avunethei Theilavori./
 Formed at Mirthaan. Raised to kaan-vaar at Dry-Turn, in the seven hundred and ninety-fifth Walk./
 He walked the crest with the custodians of the wind-stones, six Walks running,/
-and wintered at Kuomethei, and was never late to it before the paths closed./
+and wintered at Kuomithei, and was never late to it before the paths closed./
 He is held for this: he held the count of the storms that broke on the crest,/
 storm by storm, for six Walks, and gave it to Mirthaan at every Wet-Turn./
 He said the Last Tending at the red terraces of the Reikovael./
@@ -117,13 +117,13 @@ He held the terrace stones of the middle valley./
 He is held for this:/
 he held the Seasonal Recitation of the middle valley for fifty years,/
 and in fifty years the fresh leaves were laid against the old and no word of his had drifted./
-He received the holding from Naethivari Luanithei.
+He received the holding from Naithivari Luanithei.
 
 [The custodians:]{.speaker}/
 The knot is held.
 
 [The one who formed her:]{.speaker}/
-Naethivari Luanithei./
+Naithivari Luanithei./
 Formed at Mirthaan. Raised to kaan-vaar at Deepwater, in the seven hundred and eightieth Walk./
 She held the stones of the terraces below the Cloud Pass./
 She is held for this: in her old age a fever took the sight of her eyes,/
@@ -186,7 +186,7 @@ She received the holding from the next knot, and the next knot from the one abov
 Here are the old knots./
 Hold them as you hold the new. They are not older for being far.
 
-Manotua Ithorinu./
+Manothua Ithorinu./
 Formed at Mirthaan. Raised to kaan-vaar at Dry-Turn, in the sixth Walk./
 He held the terrace stones of the lower valley./
 He is held for this: he is the first of this line who was not on the island on the morning./
@@ -284,7 +284,7 @@ vaarei narei valithoa.
 avunethei theilavori./
 sirulei mi ir mirthaan. saruelei manei mi a kaan-vaar ir loraroa noravei, ir tavunao ir surarei unoroa unarua naei unoro unora naei unioa./
 tavunei mi ur korua toruroa ki ithakan ia karun ia thuriao, larui tavunao unurei,/
-naei varovei mi ir kuomethei larui loraroa nuravei, naei ir loria arai nu larirua tharuvei mi a kuomethei lirui nu thunarei manei tavunei ur tavoanu./
+naei varovei mi ir kuomithei larui loraroa nuravei, naei ir loria arai nu larirua tharuvei mi a kuomithei lirui nu thunarei manei tavunei ur tavoanu./
 vaarei narei mi mirei sai. vaarei mi soraloa ia thural ur korua toruroa,/
 thural seraei, larui tavunao unurei, naei mirarei mi mi a mirthaan ir loraroa vanurei lo./
 sarei mi sari-kaan norurei ir moraselo naravei ia reikovael./
@@ -336,13 +336,13 @@ vaarei mi sari-sul ia moraselo ia seruve ia korarua./
 vaarei narei mi mirei sai./
 vaarei mi silivaar ia loraroa ia seruve ia korarua larui lorianu unoro unioa,/
 naei larui lorianu unoro unioa thararei ithakan luore narovei serue luore revao, naei nu toruvei saruvao arai ia mi./
-mirarei naethivari luanithei vaarari a mi.
+mirarei naithivari luanithei vaarari a mi.
 
 [ithakan]{.speaker}/
 vaarei narei valithoa.
 
 [tharelonei ia mi]{.speaker}/
-naethivari luanithei./
+naithivari luanithei./
 sirulei mi ir mirthaan. saruelei manei mi a kaan-vaar ir loraroa vanuei koarei, ir tavunao ir surarei unoroa unarua naei unoro unarei./
 vaarei mi sari-sul ia moraselo naruvoa avoluthei./
 vaarei narei mi mirei sai. vaei mi revaroa, naei meravei kalarei ki sunaroa silarili ia mi,/
@@ -405,7 +405,7 @@ mirarei valithoa naroa vaarari a mi, naei mirarei valithoa uravei mi vaarari a v
 irinei vaei valithoa revao./
 vaarei vi mi sere valithoa narovei‼ nu vaei mi revao raorei mire vaei mi naruvar.
 
-manotua ithorinu./
+manothua ithorinu./
 sirulei mi ir mirthaan. saruelei manei mi a kaan-vaar ir loraroa noravei, ir tavunao ir surarei unurei./
 vaarei mi sari-sul ia moraselo ia korarua naruari./
 vaarei narei mi mirei sai. vaei mi thinal ia kaan-sari-val sai, nu vaei mi ir kalihara ir theialo sao./
@@ -482,5 +482,5 @@ nalanu, ir luarei, vaei korarua naruari ia vi.
 [[place-koathevoi|Koathevoi]]
 : the terrace town whose lowest walls stand in the risen lake
 
-[[place-kuomethei|Kuomethei]]
+[[place-kuomethei|Kuomithei]]
 : where the custodians of the crest winter

@@ -53,7 +53,7 @@ data:
   packFolder: adventureskalihara
 ---
 
-[[affiliation-kalihara|Kalihara]] has never had a war and has faced inward, by its own count, for nearly a hundred centuries, and the works it inherited are failing in front of it. Every lineage whose stone has gone white sees it go, and every pilot who recuts a tally-cord feels the water change under the boat. This frame runs from the day a foreign hull lies off [[place-telvari|Telvari]] and no pilot comes, through the quay at [[place-ilovanu|Ilovanu]], the gate of [[place-klhrcldpss|The Cloud Pass]], the lake at [[place-klhrkthrgap|The Kuethori Gap]], the crest at [[place-kuomethei|Kuomethei]] and the sanctuary on [[place-klhrmassif|The Massif]], to the season the Council must decide what it tells the island and the world. Nothing in it mends a work, and every body on the island wants something different from the failing.
+[[affiliation-kalihara|Kalihara]] has never had a war and has faced inward, by its own count, for nearly a hundred centuries, and the works it inherited are failing in front of it. Every lineage whose stone has gone white sees it go, and every pilot who recuts a tally-cord feels the water change under the boat. This frame runs from the day a foreign hull lies off [[place-telvari|Telvari]] and no pilot comes, through the quay at [[place-ilovanu|Ilovanu]], the gate of [[place-klhrcldpss|The Cloud Pass]], the lake at [[place-klhrkthrgap|The Kuethori Gap]], the crest at [[place-kuomethei|Kuomithei]] and the sanctuary on [[place-klhrmassif|The Massif]], to the season the Council must decide what it tells the island and the world. Nothing in it mends a work, and every body on the island wants something different from the failing.
 
 ## The Situation and the Stakes {#the-situation}
 
@@ -63,7 +63,7 @@ data:
 
 **The interior.** Inside [[place-klhrring|The Ring]], the lake has risen over the lowest terraces of [[place-koathevoi|Koathevoi]], and the work at the head of the Gap, which the custodians hold keeps the lake to its level, is gray and gives under the hand as it always has. The [Wet-Turn]{.name data-type="lore/calendar"} falls less evenly than the oldest accounts describe. Village works have gone white across the island, and a village whose stone is white keeps its people and is reckoned poorer by the lineages round it.
 
-**The custodians.** The [Ithakan]{.name data-type="affiliation/order"} keep the procedures to the letter and know the procedures and not the principles. [[affiliation-silharicircle|The Sílhari Circle]] holds that kaan-vaar has failed and that the principles must be sought, abroad if need be, and its Elders say so in the Council, where they are heard with courtesy and answered with silence. The Keeper of the Failing Works keeps the count of the island's white works at Kuomethei.
+**The custodians.** The [Ithakan]{.name data-type="affiliation/order"} keep the procedures to the letter and know the procedures and not the principles. [[affiliation-silharicircle|The Sílhari Circle]] holds that kaan-vaar has failed and that the principles must be sought, abroad if need be, and its Elders say so in the Council, where they are heard with courtesy and answered with silence. The Keeper of the Failing Works keeps the count of the island's white works at Kuomithei.
 
 **The Council.** [[affiliation-councilisland|The Council of the Island]] sits at Ilovanu and decides, above everything else, what outsiders may be told. The Speaker for the Island alone treats with a foreign power, and she has a question to put abroad that she cannot ask without saying why.
 
@@ -105,7 +105,7 @@ The stakes are what the Council tells the island and the quay, whether the door 
 : He answers for the terraces and the granaries of the interior, and his count of the drowned terraces lays the loss on the wind-stones and not on the lake.
 
 [[being-theimanukuom|Theimanu Kuomanei]], the Keeper of the Failing Works
-: A custodian whose wind-stone went white, who keeps the count of the island's white works at Kuomethei and wants something left to tend.
+: A custodian whose wind-stone went white, who keeps the count of the island's white works at Kuomithei and wants something left to tend.
 
 [[being-reivanokoamn|Reivano Koamanei]], the Bearer of the Crisis
 : A silkan of [[place-veshvaan|The Sanctuary of Veshvaan]] who carries [[miscgear-warmsrod|The Warm's Rod]], tends [[place-sulvaan|The Warm]] with the other silkan, sits in the Council for it, and answers every question about it with the procedure.
@@ -117,7 +117,7 @@ The stakes are what the Council tells the island and the quay, whether the door 
 : The spring-stone of her village, [[place-narivothei|Narivothei]], has gone white and its spring runs muddy, and she wants the Council to answer the petition her Elder sent.
 
 The bodies
-: The Wardens, whose pilots are chosen from those the current-stones answer; the House of Factors and its three families; [[affiliation-lineagekuethori|The Lineage Kuethori]], who hold the Gap; [[affiliation-lineageavoluthei|The Lineage Avoluthei]], who hold the gate; [[affiliation-keepershouse|The Keeper's House]], the custodians of dark works at Kuomethei; and Marendos (master) [Velaro Thessan]{.name data-type="being/npc"}, a scholar in Ilovanu's quarter whose [[miscgear-thessansdiagrams|Thessan's Diagrams]] record a failing work from nearer than any outsider has stood.
+: The Wardens, whose pilots are chosen from those the current-stones answer; the House of Factors and its three families; [[affiliation-lineagekuethori|The Lineage Kuethori]], who hold the Gap; [[affiliation-lineageavoluthei|The Lineage Avoluthei]], who hold the gate; [[affiliation-keepershouse|The Keeper's House]], the custodians of dark works at Kuomithei; and Marendos (master) [Velaro Thessan]{.name data-type="being/npc"}, a scholar in Ilovanu's quarter whose [[miscgear-thessansdiagrams|Thessan's Diagrams]] record a failing work from nearer than any outsider has stood.
 
 ## The Arcs
 
@@ -127,7 +127,7 @@ The frame follows the failing from the door inward, and each arc turns one stran
 2. **The quay.** At Ilovanu the House wants the pilots' fees lowered and the Warden wants them kept, and both want the party to learn what the other will say before the Council sits. The Harbor-Warden holds cargo for inquiry, a dock-hand answered by a current-stone he has never seen asks to be put on the pilots' roll, and a foreign master asks a question the Council has never been asked. In the quarter Thessan has a buyer for his diagrams, the Sílhari Circle has a better offer, and the Wardens have a boat. At the back of the quarter [[place-klhrdryroom|the Dry Room]], a work the House lets by the day, opens for fewer factors every Walk, and its custodian has begun to count them.
 3. **The gate.** An outsider is almost never admitted inland, and the rare one who is goes through the Cloud Pass under [[miscgear-cloudpassblindfold|A Blindfold of the Cloud Pass]]. The custodians have given leave for one outsider to be walked in, and Kulanei, who blames the ports for the failing, chooses who leads the walk. A Counter of the White has been turned back at the same gate.
 4. **The Gap.** At [[place-kuethori|Kuethori]] the work the lineage holds drifts, and only a bondservant of the lineage feels it. The Kuethori have begun to tend it at an hour the procedure does not name, the Convener wants to know whether they have changed anything, and the Master of the Terraces and the Elder of Koathevoi bring the Convener two counts of the drowned terraces that give different reasons. [[scenario-hourunnamed|The Hour Not Named]]{.show} plays this arc.
-5. **The crest.** At Kuomethei every hillside round the village has come down at least once in the rains and the slope under its grove-stone has not, and the Master of the Terraces wants to know why. The Keeper's House keeps its count there.
+5. **The crest.** At Kuomithei every hillside round the village has come down at least once in the rains and the slope under its grove-stone has not, and the Master of the Terraces wants to know why. The Keeper's House keeps its count there.
 6. **The Massif.** On the Massif a bondservant who rows the silkan across the lake says the Warm answers him and stands at the foot of the summit path at dawn, and a kaan-sili's fresh drawing of a work's warm patches does not lie over the archive's oldest drawing of them. [[scenario-walksend|The Walk's End]]{.show} plays this arc at the close of Veshvaan's Tenth-Year Walk, on the floor of [[place-itharisari|Ithari-sari]].
 
 The stone lifted comes first, because the frame begins at the door. The quay runs whenever the party is in Ilovanu. The gate comes before any arc inside the Ring for a party of outsiders, and an islander party walks in on its lineage's business without it. The Massif is for islanders, and no foreigner stands on it. A foreign crew plays [[scenario-walksend|The Walk's End]]{.show} in one of two ways: for one session the players take the parts of Kaliharans the crew has come to know, a Marivoel boat household for choice, or the crew stays at the port, hears a returning custodian's account of the last tending, and deals with what that account sets moving on the quay. Each arc moves the island whether or not the party finishes it.
@@ -149,17 +149,17 @@ The stone lifted comes first, because the frame begins at the door. The quay run
 
 ### Without the Party
 
-The Warden goes on telling the Council that the approaches hold, and the Harbor-Warden enters unpiloted landfalls as piloted. The Keeper's count stays at Kuomethei, and nobody carries it to the Speaker. The Bearer answers every question about the Warm with the procedure. The Council decides what outsiders may be told without hearing what the custodians know.
+The Warden goes on telling the Council that the approaches hold, and the Harbor-Warden enters unpiloted landfalls as piloted. The Keeper's count stays at Kuomithei, and nobody carries it to the Speaker. The Bearer answers every question about the Warm with the procedure. The Council decides what outsiders may be told without hearing what the custodians know.
 
 ## The Secret {#the-secret}
 
 ### How Far the Failing Has Gone
 
-Every lineage knows its own stone and the stones within sight of it. The island's whole tally rests at Kuomethei, kept by the custodians of dark works under the Keeper of the Failing Works, and the silkan carry the count. The senior custodians know how far the failing has gone and keep it secret: from the lineages, from the quay, and from the Council in its sittings. The count is not given out, and a Counter of the White who walks out to see a work reported dead carries what the walk showed back to the House.
+Every lineage knows its own stone and the stones within sight of it. The island's whole tally rests at Kuomithei, kept by the custodians of dark works under the Keeper of the Failing Works, and the silkan carry the count. The senior custodians know how far the failing has gone and keep it secret: from the lineages, from the quay, and from the Council in its sittings. The count is not given out, and a Counter of the White who walks out to see a work reported dead carries what the walk showed back to the House.
 
 ### The Office Nobody Made
 
-The Keeper of the Failing Works is an office the Council has never admitted to. The record at Ithorinu holds no decision that made it, the Keeper's House holds no seat in the Council, and the Council does not name the House among its bodies. Theimanu wants the count carried to the Speaker by hand, so that the Council cannot say it was never told, and he cannot carry it himself, because the Keeper of an office the Council does not admit has no way into the Council's house. Thaelani has noticed the silence in the record, and she wants someone with no lineage on the island to walk to Kuomethei and learn who gave the office its charge.
+The Keeper of the Failing Works is an office the Council has never admitted to. The record at Ithorinu holds no decision that made it, the Keeper's House holds no seat in the Council, and the Council does not name the House among its bodies. Theimanu wants the count carried to the Speaker by hand, so that the Council cannot say it was never told, and he cannot carry it himself, because the Keeper of an office the Council does not admit has no way into the Council's house. Thaelani has noticed the silence in the record, and she wants someone with no lineage on the island to walk to Kuomithei and learn who gave the office its charge.
 
 ### What the Warden and the Bearer Feel
 

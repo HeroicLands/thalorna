@@ -45,7 +45,7 @@ Reithavao Kuomanei is a 42-year-old man who stands 5'7" tall with a heavy build.
 
 **Age 42. Delegate of the Kuomanei. Wants the fallen walls rebuilt before the lineage is asked to say why they fell.**
 
-Reithavao Kuomanei sits in the assembly of [[affiliation-thuari|Thuari]] for the lineage that holds [[place-kuomethei|Kuomethei]] and keeps the crest paths of the south. His Elder named him, and the households assent to him for as long as they choose. He speaks for the walls and the paths, and he agrees to a labor-gang or holds out against one for the households who bear it.
+Reithavao Kuomanei sits in the assembly of [[affiliation-thuari|Thuari]] for the lineage that holds [[place-kuomethei|Kuomithei]] and keeps the crest paths of the south. His Elder named him, and the households assent to him for as long as they choose. He speaks for the walls and the paths, and he agrees to a labor-gang or holds out against one for the households who bear it.
 
 ## Background
 
@@ -91,4 +91,4 @@ None.
 
 ## Plot Hooks
 
-1. _Kuomethei · Tending — The Wall Under the Stone._ A wall beneath the white stone fell again after it was mended. Reithavao wants someone with no stake in the stone to dig behind it and learn what is pushing the wall out. [The stone has no part in it. The storms that come over the crest whole run off the slope above in one channel, and the water has opened a spring behind the wall; the wall stands on running water, and it holds only if a drain is cut above it, across ground of a household that has not agreed to give it.]{.secret}
+1. _Kuomithei · Tending — The Wall Under the Stone._ A wall beneath the white stone fell again after it was mended. Reithavao wants someone with no stake in the stone to dig behind it and learn what is pushing the wall out. [The stone has no part in it. The storms that come over the crest whole run off the slope above in one channel, and the water has opened a spring behind the wall; the wall stands on running water, and it holds only if a drain is cut above it, across ground of a household that has not agreed to give it.]{.secret}

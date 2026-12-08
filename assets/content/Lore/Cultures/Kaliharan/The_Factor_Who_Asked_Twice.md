@@ -75,7 +75,7 @@ He came back to Ilovanu and he was not pleased with himself any more. And he did
 
 There was a clerk in the warden's hall, a young woman, very quick, who counted his cargo every time it moved and spoke four tongues to his one. He'd heard her called by a short name across the yard, by a man who was her cousin. You know about this. They told you on the ship, I hope. And one morning, to be friendly, because he wanted a friend in the warden's hall, he said: Good morning, Votha.
 
-And she looked at him, and said: Marivotha Thavoeli.
+And she looked at him, and said: Marivotha Thavoali.
 
 Just that. Evenly. Her whole name, back to him, the way you'd hand a man back a coin he'd dropped.
 

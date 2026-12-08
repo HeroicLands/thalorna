@@ -39,7 +39,7 @@ The stair is the longest climb of the three passes, steps the whole way, and it 
 
 The southern crest is where the failing of the wind-stones shows plainest. West of the head of the stair one stone stands white and dead, another on the southern crest works badly, and storms come over the crest whole. The [Kuomanei]{.name data-type="affiliation/lineage"}, who keep the crest paths of the south, have lost terrace walls in Deepwater that stood a hundred years. The Avothani rebuild what the rains bring down, as their households always have, under the same storms.
 
-The count of the dead works is kept close by. At [[place-kuomethei|Kuomethei]], high on the southern crest a day east of the head of the stair, between the stair and the Gap, the custodians of dark works keep the count of the white ones, and the custodians of the wind-stones winter there while Deepwater closes the high paths.
+The count of the dead works is kept close by. At [[place-kuomethei|Kuomithei]], high on the southern crest a day east of the head of the stair, between the stair and the Gap, the custodians of dark works keep the count of the white ones, and the custodians of the wind-stones winter there while Deepwater closes the high paths.
 
 ## See Also {#see-also}
 
@@ -52,7 +52,7 @@ The count of the dead works is kept close by. At [[place-kuomethei|Kuomethei]], 
 [[place-vashuran|Vashurán]]
 : the port below the foot of the stair
 
-[[place-kuomethei|Kuomethei]]
+[[place-kuomethei|Kuomithei]]
 : the village along the crest to the east
 
 [[place-klhrcldpss|The Cloud Pass]], [[place-klhrwstsddl|the Western Saddle]] and [[place-klhrkthrgap|the Kuethori Gap]]

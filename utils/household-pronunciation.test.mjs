@@ -60,8 +60,8 @@ test("Kalihari's declared given names have household names by the guide and cons
     }
     assert(cut > 0, "some declared given name has a household name");
     // Keep the consecutive-vowel exception visible, not only ordinary cuts.
-    assert(names.includes("Thaeori"));
-    assert.equal(household("Thaeori", syllables("Thaeori")), null);
+    assert(names.includes("Thaoari"));
+    assert.equal(household("Thaoari", syllables("Thaoari")), null);
     assert.equal(household("Oruanei", syllables("Oruanei")), "Ruanei");
 });
 

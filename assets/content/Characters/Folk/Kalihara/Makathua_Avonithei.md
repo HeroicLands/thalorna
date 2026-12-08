@@ -1,6 +1,6 @@
 ---
 shortcode: mahetuaavonit
-name: {full: Mahetua Avonithei, en: [Market-Warden Mahetua]}
+name: {full: Makathua Avonithei, en: [Market-Warden Makathua]}
 type: being
 subType: npc
 description: "The Market-Warden of Silumanu, a measure-keeper of the Avonithei who keeps the market where the pass lineages hand their loads to the terrace villages and settles disputes on its ground."
@@ -38,13 +38,13 @@ data:
 
 # Appearance {#appearance}
 
-Mahetua Avonithei is a 53-year-old man who stands 5'7" tall with a medium build. He has brown, smooth skin, black hair tied back, and brown eyes in an oval face. A belt of brass measures hangs at his waist and clinks as he crosses the market ground.
+Makathua Avonithei is a 53-year-old man who stands 5'7" tall with a medium build. He has brown, smooth skin, black hair tied back, and brown eyes in an oval face. A belt of brass measures hangs at his waist and clinks as he crosses the market ground.
 
 # Dossier {#dossier}
 
 **Age 53. Market-Warden of Silumanu. Wants every load handed over by its true measure and no pass lineage short-changed.**
 
-Mahetua Avonithei is the Market-Warden of [Silumanu]{.name data-type="place/settlement"}, where the Cloud Pass road comes down into the terraces, in the district of [[affiliation-morakaan|Morakaan]]. He keeps the measures and the market days, and he settles disputes on the market ground. The town's delegates named him at Dry-Turn for one year.
+Makathua Avonithei is the Market-Warden of [Silumanu]{.name data-type="place/settlement"}, where the Cloud Pass road comes down into the terraces, in the district of [[affiliation-morakaan|Morakaan]]. He keeps the measures and the market days, and he settles disputes on the market ground. The town's delegates named him at Dry-Turn for one year.
 
 ## Background
 
@@ -54,7 +54,7 @@ He was born to the [Avonithei]{.name data-type="affiliation/lineage"}, a terrace
 
 ### Personality
 
-Mahetua is exact, courteous and unforgiving of a false measure.
+Makathua is exact, courteous and unforgiving of a false measure.
 
 ### Motivation
 
@@ -84,9 +84,9 @@ None.
 
 ### Affiliations
 
-- **[[affiliation-morakaan|Morakaan]]**: Mahetua is a Household and holds the office of Market-Warden of Silumanu.
+- **[[affiliation-morakaan|Morakaan]]**: Makathua is a Household and holds the office of Market-Warden of Silumanu.
 - **[[affiliation-kalihara|Kalihara]]**: he is an Islander of the lineage [Avonithei]{.name data-type="affiliation/lineage"}.
 
 ## Plot Hooks
 
-1. _Silumanu · Order — The Short Loads._ The loads from the pass have grown lighter than the agreed weight. Mahetua wants someone to walk the pass road with a load and weigh it at each village, to find where the weight is lost. [The weight is lost at the Avoluthei's gate. The lineage takes a share of each load as the price of the road and calls it the road's keeping, and no agreement of the assembly allows it. Mahetua can rule the levy unlawful on the market floor, and the gate shuts on the next day's loads, or carry it to the assembly, which hears it at the next turning.]{.secret}
+1. _Silumanu · Order — The Short Loads._ The loads from the pass have grown lighter than the agreed weight. Makathua wants someone to walk the pass road with a load and weigh it at each village, to find where the weight is lost. [The weight is lost at the Avoluthei's gate. The lineage takes a share of each load as the price of the road and calls it the road's keeping, and no agreement of the assembly allows it. Makathua can rule the levy unlawful on the market floor, and the gate shuts on the next day's loads, or carry it to the assembly, which hears it at the next turning.]{.secret}

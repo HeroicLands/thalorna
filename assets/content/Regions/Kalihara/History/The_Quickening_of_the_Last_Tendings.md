@@ -3,7 +3,7 @@ shortcode: lasttendings
 name: {full: The Quickening of the Last Tendings, en: [The Whitening on the Crest]}
 type: lore
 subType: history
-description: "From about 645 AF the custodians of Kalihara speak the Rite of Last Tending more often than in the three centuries before; three wind-stones of the Ring go white, the custodians of dark works at Kuomethei take a Keeper, and the spring-stone of Narivothei dies."
+description: "From about 645 AF the custodians of Kalihara speak the Rite of Last Tending more often than in the three centuries before; three wind-stones of the Ring go white, the custodians of dark works at Kuomithei take a Keeper, and the spring-stone of Narivothei dies."
 tags: [history, kalihara]
 data:
   culture: kaliharanclt
@@ -57,7 +57,7 @@ data:
       depth: region
       sources: [place-windstones, being-theimanukuom, place-kuomethei]
       summary: >-
-        The wind-stone on the southern crest west of Kuomethei, west of the head of the Southern Stair, goes white. Its kaan-vaar, Theimanu Kuomanei, is answered by it and feels it go. The senior custodians of the region speak the Rite over it, its held stone goes to a sanctuary, and storms begin to come over the southern crest whole.
+        The wind-stone on the southern crest west of Kuomithei, west of the head of the Southern Stair, goes white. Its kaan-vaar, Theimanu Kuomanei, is answered by it and feels it go. The senior custodians of the region speak the Rite over it, its held stone goes to a sanctuary, and storms begin to come over the southern crest whole.
       standing: attested
       where:
         locus: [place-windstones]
@@ -74,7 +74,7 @@ data:
       depth: region
       sources: [affiliation-keepershouse, being-theimanukuom, place-kuomethei]
       summary: >-
-        The custodians of dark works who live at Kuomethei as guests of the Kuomanei make Theimanu Kuomanei the Keeper of the Failing Works, and the island's whole count of white works comes to rest with him.
+        The custodians of dark works who live at Kuomithei as guests of the Kuomanei make Theimanu Kuomanei the Keeper of the Failing Works, and the island's whole count of white works comes to rest with him.
       standing: single-source
       where: {locus: [place-kuomethei]}
       who: [{ref: affiliation-keepershouse, role: actor}, {ref: being-theimanukuom, role: ruler}]
@@ -112,11 +112,11 @@ The silkan who carry the count of failures keep it within their rank. Only the c
 
 ## The Wind-Stones
 
-Three of [[place-windstones|the twelve wind-stones]] on the crest of [[place-klhrring|the Ring]] go white in the same generations. The first, on the open crest, goes in about 658 AF and the second, on the open crest as well, in about 677. The third, on the southern crest west of [[place-kuomethei|Kuomethei]], goes in about 691. Its kaan-vaar, [[being-theimanukuom|Theimanu Kuomanei]], is answered by it and feels it go. Each went white entire and at once, and each shows as a pale mark on the skyline that a walker sees from a day off. Since the third, storms come over the southern crest whole, and the Kuomanei lose terrace walls in Deepwater that stood a hundred years.
+Three of [[place-windstones|the twelve wind-stones]] on the crest of [[place-klhrring|the Ring]] go white in the same generations. The first, on the open crest, goes in about 658 AF and the second, on the open crest as well, in about 677. The third, on the southern crest west of [[place-kuomethei|Kuomithei]], goes in about 691. Its kaan-vaar, [[being-theimanukuom|Theimanu Kuomanei]], is answered by it and feels it go. Each went white entire and at once, and each shows as a pale mark on the skyline that a walker sees from a day off. Since the third, storms come over the southern crest whole, and the Kuomanei lose terrace walls in Deepwater that stood a hundred years.
 
 ## The Keeper
 
-A custodian whose work dies keeps a charge with no object, and some go to Kuomethei, where the custodians of dark works live as guests of the [Kuomanei]{.name data-type="affiliation/lineage"} and keep the count of the white works. In about 694 AF they make Theimanu their Keeper, and the island's whole tally comes to rest with [[affiliation-keepershouse|the Keeper's House]].
+A custodian whose work dies keeps a charge with no object, and some go to Kuomithei, where the custodians of dark works live as guests of the [Kuomanei]{.name data-type="affiliation/lineage"} and keep the count of the white works. In about 694 AF they make Theimanu their Keeper, and the island's whole tally comes to rest with [[affiliation-keepershouse|the Keeper's House]].
 
 :::secret
 
@@ -131,7 +131,7 @@ In about 700 AF the spring-stone of [[place-narivothei|Narivothei]], in its vall
 ## What It Left {#what-it-left}
 
 - **Three pale marks on the crest.** Three white wind-stones, each visible a day's walk off along the Ring.
-- **The count at Kuomethei.** Every white work on the island, where it stands and the season the Rite was spoken over it, kept by the Keeper and not given out.
+- **The count at Kuomithei.** Every white work on the island, where it stands and the season the Rite was spoken over it, kept by the Keeper and not given out.
 - **The unanswered petition.** A village whose stone is white and whose neighbors have begun to treat it as though it had done something wrong.
 
 ## See Also {#see-also}
@@ -140,7 +140,7 @@ In about 700 AF the spring-stone of [[place-narivothei|Narivothei]], in its vall
 : the twelve works on the crest, and the three that are white
 
 [[affiliation-keepershouse|The Keeper's House]]
-: the custodians of dark works at Kuomethei
+: the custodians of dark works at Kuomithei
 
 [[lore-sarisul|The Tending-Stones]]
 : the village works, and the Rite of Last Tending

@@ -5925,7 +5925,7 @@ data:
       female:
         - "Avaelith"
         - "Kuethani"
-        - "Mahilua"
+        - "Makilua"
         - "Reithova"
         - "Thaelani"
         - "Inovari"
@@ -5946,26 +5946,26 @@ data:
         - "Korevani"
         - "Maelithoa"
         - "Veithunai"
-        - "Arovethei"
+        - "Arovithei"
         - "Thulianei"
         - "Ilavoani"
         - "Reithunoa"
-        - "Naethivari"
-        - "Kuomethei"
+        - "Naithivari"
+        - "Kuomithei"
         - "Tavaelith"
         - "Luorithei"
         - "Ithaelani"
         - "Marivotha"
         - "Theivoanei"
-        - "Koaluethei"
+        - "Koaluithei"
         - "Avunithoa"
         - "Reithovani"
         - "Naoluvethei"
         - "Olathivei"
-        - "Tavikunei"
+        - "Thavikunei"
         - "Thunovali"
         - "Kuaelithei"
-        - "Maethivoa"
+        - "Maithivoa"
         - "Thovuanei"
         - "Aneithovai"
         - "Vaokithei"
@@ -5984,8 +5984,8 @@ data:
         - "Veithari"
         - "Koamanu"
         - "Irivael"
-        - "Mahetua"
-        - "Thaeori"
+        - "Makathua"
+        - "Thaoari"
         - "Navatei"
         - "Oruanei"
         - "Kaluvao"
@@ -5996,28 +5996,28 @@ data:
         - "Tavuanei"
         - "Luarivao"
         - "Koathei"
-        - "Manotua"
+        - "Manothua"
         - "Veithanu"
         - "Arovael"
         - "Thuanei"
         - "Ilavori"
         - "Reikao"
         - "Naothei"
-        - "Kurivael"
-        - "Tavaori"
-        - "Luanethei"
+        - "Kurivail"
+        - "Thavaori"
+        - "Luanathei"
         - "Ithakoa"
         - "Marivano"
         - "Theiluao"
         - "Korevai"
         - "Avunethei"
         - "Reithuano"
-        - "Narivael"
+        - "Narivail"
         - "Olathen"
-        - "Tavikoa"
+        - "Thavikoa"
         - "Ithunei"
         - "Kualorei"
-        - "Maethivao"
+        - "Maithivao"
         - "Thovunei"
         - "Aneithari"
         - "Vaokunei"
@@ -6033,7 +6033,7 @@ data:
       - "Reiluvao"
       - "Avothani"
       - "Kuethori"
-      - "Thavoeli"
+      - "Thavoali"
       - "Luanithei"
       - "Vaelukoa"
       - "Ithorinu"
@@ -6142,7 +6142,7 @@ data:
     - {name: Koavanu, tongue: kalihari, built: [koa-, vanu-]}
     - {name: Kuathivel, tongue: kalihari, kind: byname}
     - {name: Kuethori, tongue: kalihari, kind: place}
-    - {name: Kuomethei, tongue: kalihari, kind: place}
+    - {name: Kuomithei, tongue: kalihari, kind: place}
     - {name: Lay Kaliharan, tongue: translation}
     - {name: Leader of the Walk, tongue: translation}
     - {name: Ledge-Walker, tongue: translation}
@@ -6259,7 +6259,7 @@ data:
     - {name: Warden of the Approaches, tongue: translation}
     - {name: Watcher, tongue: translation}
     - {name: Weaver of the Band, tongue: translation}
-    - {name: Anorivei Thavoeli, tongue: kalihari, kind: given}
+    - {name: Anorivei Thavoali, tongue: kalihari, kind: given}
     - {name: Merchant-Prince Anorivei, tongue: translation}
     - {name: Maithori Naelithuri, tongue: kalihari, kind: given}
     - {name: Seer Maithori, tongue: translation}
@@ -6285,12 +6285,12 @@ data:
     - {name: Thovunei Naothuri, tongue: kalihari, kind: given}
     - {name: Ithavori Koamanei, tongue: kalihari, kind: given}
     - {name: Reithuano Thavurithei, tongue: kalihari, kind: given}
-    - {name: Naethivari Luanithei, tongue: kalihari, kind: given}
+    - {name: Naithivari Luanithei, tongue: kalihari, kind: given}
     - {name: Kualorei Ithavanu, tongue: kalihari, kind: given}
     - {name: Tavaelith Reiluvao, tongue: kalihari, kind: given}
     - {name: Olathen Theiluori, tongue: kalihari, kind: given}
     - {name: Inovari Naelithuri, tongue: kalihari, kind: given}
-    - {name: Manotua Ithorinu, tongue: kalihari}
+    - {name: Manothua Ithorinu, tongue: kalihari}
     - {name: Kaluvao Koathevoi, tongue: kalihari, kind: given}
     - {name: Aneithovai Ithevanoa, tongue: kalihari, kind: given}
     - {name: Avolitha Reiluvao, tongue: kalihari, kind: given}
@@ -6514,7 +6514,7 @@ data:
       instead: Ithaelani
       why: "five syllables, over the tongue's four; a female given name"
     - form: Tavikuanei
-      instead: Tavikunei
+      instead: Thavikunei
       why: "five syllables, over the tongue's four; a female given name"
     - form: Ithunovali
       instead: Thunovali
@@ -6914,14 +6914,14 @@ Understanding a Kaliharan's lineage name requires knowledge of [[affiliation-tha
 
 ### Household Names
 
-Inside a Kaliharan house, a long given name is not said in full. A woman named _Koaluethei_ is _Luethei_ to her mother, her sisters and her children, and _Koaluethei_ to everyone else. This short form is her **household name**, and nobody chose it: it is the end of her given name, cut where the language's own stress falls, so it was settled the day she was named.
+Inside a Kaliharan house, a long given name is not said in full. A woman named _Koaluithei_ is _Luithei_ to her mother, her sisters and her children, and _Koaluithei_ to everyone else. This short form is her **household name**, and nobody chose it: it is the end of her given name, cut where the language's own stress falls, so it was settled the day she was named.
 
 The household name is formed by rule:
 
 1. **Count the syllables of the given name.** Follow the vowel groups in [[doc-prnncthlrn|Pronouncing Thalorna]]: the Kalihari pairs _ai_ and _ei_ count as one syllable each, read from the left. Other adjacent vowels, including _ao_, _ae_ and _oa_, are said apart. _Ilavoani_ is five syllables (i-la-vo-a-ni); _Theivoanei_ is four (thei-vo-a-nei).
 2. **Only a name of four syllables or more can have a household name.** A name of three or fewer is already the length a household says, and everyone uses it whole: _Kulanei_ has no household name. _Avaelith_ (a-va-e-lith) gives _Vaelith_, and _Theivoanei_ gives _Voanei_.
 3. **Cut at the second-to-last syllable.** That syllable carries the stress, and the household name runs from its consonant to the end of the name: _Marivano_ (ma-ri-va-no) gives _Vano_.
-4. **Where that syllable is a bare vowel, reach back to the nearest syllable that opens on a consonant.** _Oruanei_ (o-ru-a-nei) gives _Ruanei_. If that is the first syllable, the name is used whole and has no separate household name: _Thaeori_ (tha-e-o-ri) stays _Thaeori_.
+4. **Where that syllable is a bare vowel, reach back to the nearest syllable that opens on a consonant.** _Oruanei_ (o-ru-a-nei) gives _Ruanei_. If that is the first syllable, the name is used whole and has no separate household name: _Thaoari_ (tha-o-a-ri) stays _Thaoari_.
 
 Nothing is added. A household name takes no ending, no doubled syllable and no endearment, so it obeys the tongue's sound rules because the given name does. It is the part of the name a household hears loudest when the name is called across a garden.
 
@@ -6933,17 +6933,17 @@ Nothing is added. A household name takes no ending, no doubled syllable and no e
 | `Ruanei`       | Oruanei    | o-ru-a-nei     |
 | `Vuanei`       | Tavuanei   | ta-vu-a-nei    |
 | `Thari`        | Avothari   | a-vo-tha-ri    |
-| `Lua`          | Mahilua    | ma-hi-lu-a     |
+| `Lua`          | Makilua    | ma-ki-lu-a     |
 | `Theia`        | Oritheia   | o-ri-thei-a    |
 | `Vani`         | Korevani   | ko-re-va-ni    |
 | `Voani`        | Ilavoani   | i-la-vo-a-ni   |
 | `Votha`        | Marivotha  | ma-ri-vo-tha   |
-| `Luethei`      | Koaluethei | ko-a-lu-e-thei |
-| `Kunei`        | Tavikunei  | ta-vi-ku-nei   |
+| `Luithei`      | Koaluithei | ko-a-lu-i-thei |
+| `Kunei`        | Thavikunei | tha-vi-ku-nei  |
 | `Voni`         | Reithavoni | rei-tha-vo-ni  |
 | `Vaelith`      | Avaelith   | a-va-e-lith    |
 | `Voanei`       | Theivoanei | thei-vo-a-nei  |
-| —              | Thaeori    | tha-e-o-ri     |
+| —              | Thaoari    | tha-o-a-ri     |
 
 The household name belongs to the house. In the interior that is the mother's line; in the ports it is whichever house a person was raised in. Kin use it, and so do those raised under the same roof. It is spoken only: the full name opens every account a Kaliharan holds, is recited in the household's and the lineage's memory, and is the only name a council or a custodian uses. Household names repeat freely from one house to the next—there are a great many _Vori_ on the island—which troubles nobody, because the name is never used where two houses meet.
 
@@ -6957,15 +6957,15 @@ A port Kaliharan who deals with foreigners gives them a Valtari trade name. The 
 
 ### Male Given Names
 
-Ithavao Kulanei Mahitua Reivano Thavokai Anorivei Luathen Veithari Koamanu Irivael Mahetua Thaeori Navatei Oruanei Kaluvao Theimanu Avothari Renukai Ithovali Tavuanei Luarivao Koathei Manotua Veithanu Arovael Thuanei Ilavori Reikao Naothei Kurivael Tavaori Luanethei Ithakoa Marivano Theiluao Korevai Avunethei Reithuano Narivael Olathen Tavikoa Ithunei Kualorei Maethivao Thovunei Aneithari Vaokunei Reithavao Luothei Navokai
+Ithavao Kulanei Mahitua Reivano Thavokai Anorivei Luathen Veithari Koamanu Irivael Makathua Thaoari Navatei Oruanei Kaluvao Theimanu Avothari Renukai Ithovali Tavuanei Luarivao Koathei Manothua Veithanu Arovael Thuanei Ilavori Reikao Naothei Kurivail Thavaori Luanathei Ithakoa Marivano Theiluao Korevai Avunethei Reithuano Narivail Olathen Thavikoa Ithunei Kualorei Maithivao Thovunei Aneithari Vaokunei Reithavao Luothei Navokai
 
 ### Female Given Names
 
-Avaelith Kuethani Mahilua Reithova Thaelani Inovari Luavethei Koatheni Vaeluani Oritheia Naeluvao Maithori Thaekunei Avolitha Reithani Kuivalei Ithavori Naomethei Tharivoa Luanithei Korevani Maelithoa Veithunai Arovethei Thulianei Ilavoani Reithunoa Naethivari Kuomethei Tavaelith Luorithei Ithaelani Marivotha Theivoanei Koaluethei Avunithoa Reithovani Naoluvethei Olathivei Tavikunei Thunovali Kuaelithei Maethivoa Thovuanei Aneithovai Vaokithei Reithavoni Luothivei Navothani Kethivori
+Avaelith Kuethani Makilua Reithova Thaelani Inovari Luavethei Koatheni Vaeluani Oritheia Naeluvao Maithori Thaekunei Avolitha Reithani Kuivalei Ithavori Naomethei Tharivoa Luanithei Korevani Maelithoa Veithunai Arovithei Thulianei Ilavoani Reithunoa Naithivari Kuomithei Tavaelith Luorithei Ithaelani Marivotha Theivoanei Koaluithei Avunithoa Reithovani Naoluvethei Olathivei Thavikunei Thunovali Kuaelithei Maithivoa Thovuanei Aneithovai Vaokithei Reithavoni Luothivei Navothani Kethivori
 
 ### Lineage Names
 
-Ithavanu—"still water" Koamanei—"deep root" Theiluori—"bright canopy" Marivoel—"warm stone" Naothuri—"green wind" Reiluvao—"old vine" Avothani—"high ridge" Kuethori—"swift current" Thavoeli—"broad leaf" Luanithei—"dawn fire" Vaelukoa—"coral shore" Ithorinu—"rain song" Koathevoi—"dark soil" Theinuvael—"silver mist" Marithoa—"river bend" Naelithuri—"tall fern" Reikovael—"red earth" Avoluthei—"cloud pass" Kuomanei—"sleeping mountain" Thavurithei—"tide pool" Luakovan—"sun path" Ithevanoa—"mossy stone" Koaluthei—"thunder root" Narivothei—"clear spring" Maethukoa—"wild orchid" Theilavori—"wet season" Reithovani—"black sand" Avonithei—"star current" Kuathivel—"deep forest" Tavunithei—"bird call"
+Ithavanu—"still water" Koamanei—"deep root" Theiluori—"bright canopy" Marivoel—"warm stone" Naothuri—"green wind" Reiluvao—"old vine" Avothani—"high ridge" Kuethori—"swift current" Thavoali—"broad leaf" Luanithei—"dawn fire" Vaelukoa—"coral shore" Ithorinu—"rain song" Koathevoi—"dark soil" Theinuvael—"silver mist" Marithoa—"river bend" Naelithuri—"tall fern" Reikovael—"red earth" Avoluthei—"cloud pass" Kuomanei—"sleeping mountain" Thavurithei—"tide pool" Luakovan—"sun path" Ithevanoa—"mossy stone" Koaluthei—"thunder root" Narivothei—"clear spring" Maethukoa—"wild orchid" Theilavori—"wet season" Reithovani—"black sand" Avonithei—"star current" Kuathivel—"deep forest" Tavunithei—"bird call"
 
 ## Kalihari Lexicon {#lexicon}
 

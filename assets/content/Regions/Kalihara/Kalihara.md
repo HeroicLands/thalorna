@@ -49,7 +49,7 @@ data:
         heldBy: 2
       Keeper of the Failing Works:
         description: >-
-          Held by an Ithakan. Charged with the structures that falter and the ones that have ended, held at Kuomethei on the southern crest, where the custodians of dark works serve under it and keep the count of the white ones.
+          Held by an Ithakan. Charged with the structures that falter and the ones that have ended, held at Kuomithei on the southern crest, where the custodians of dark works serve under it and keep the count of the white ones.
         heldBy: 3
       Master of the Terraces:
         description: >-
@@ -168,7 +168,7 @@ The districts cooperate the way their assemblies decide. Once a year, at Stillwa
 
 ## Current Situation {#present}
 
-Kalihara is at peace, as it has always been, and its works are failing. Tending-stones have gone white in lineage villages across the island, three of the wind-stones on the crest of [[place-klhrring|the Ring]] are dead, and the count of the white works rests with the Keeper of the Failing Works at [[place-kuomethei|Kuomethei]]. The failing reaches the Council from every side, and each matter comes down to one question: whether a procedure kept exactly for eighty centuries may be changed, or given up, while the work it keeps still does something.
+Kalihara is at peace, as it has always been, and its works are failing. Tending-stones have gone white in lineage villages across the island, three of the wind-stones on the crest of [[place-klhrring|the Ring]] are dead, and the count of the white works rests with the Keeper of the Failing Works at [[place-kuomethei|Kuomithei]]. The failing reaches the Council from every side, and each matter comes down to one question: whether a procedure kept exactly for eighty centuries may be changed, or given up, while the work it keeps still does something.
 
 - **The lake.** [[affiliation-lineagekuethori|The Kuethori]] hold [[place-stillwatersill|the Still-Water Sill]], and the lake stands three hands above their marks, with the lowest terraces of [[place-koathevoi|Koathevoi]] under water. The sill is gray and gives under the hand, so the custodians do not speak the Rite of Last Tending over it. The Master of the Terraces and the Elder of the Koathevoi have each counted the loss and do not agree on its cause, and the Elder of the Kuethori will treat with anyone who can say what the lake will do.
 - **The approaches.** The current-stones have run intermittently for a generation. The Warden of the Approaches tells the Council that the approaches hold, while foreign masters begin to make landfall on the eastern coast without a pilot. [[affiliation-housefactors|The House of Factors]] wants more hulls and lower pilot fees, and profits from the trade whichever way the approaches go.
@@ -190,7 +190,7 @@ The [[lore-flksenali|Senali]] came to the island seeking settlement and were rec
 
 The ports grew from that trade. Centuries of Ankarian, Taruzelian and Vedyaran merchants gave Ilovanu and the smaller ports their foreign quarters, their mixed households and their temples, and the Council came to sit at Ilovanu, the one place where the world touches the island.
 
-The works began to fail within the record. Some stopped, some went white, and the custodians found that a work going wrong gives no sign of how long it has. From about 645 AF the Rite of Last Tending was spoken more often than in the three centuries before, three wind-stones of the Ring went white, and the Keeper of the Failing Works took up the count of the white works at Kuomethei ([[lore-lasttendings|The Quickening of the Last Tendings]]). From about 695 the current-stones ran intermittently, and foreign hulls began to land without a pilot ([[lore-klhrcurfalt|The Faltering of the Current-Stones]]). From about 670 the lake rose over the Kuethori's marks, and from about 710 the Ring trembled in two Tenth-Year Walks ([[lore-klhrlakerise|The Rising of the Lake]]). [[lore-hstrykalihara|The History of Kalihara]] tells the whole of it as one account.
+The works began to fail within the record. Some stopped, some went white, and the custodians found that a work going wrong gives no sign of how long it has. From about 645 AF the Rite of Last Tending was spoken more often than in the three centuries before, three wind-stones of the Ring went white, and the Keeper of the Failing Works took up the count of the white works at Kuomithei ([[lore-lasttendings|The Quickening of the Last Tendings]]). From about 695 the current-stones ran intermittently, and foreign hulls began to land without a pilot ([[lore-klhrcurfalt|The Faltering of the Current-Stones]]). From about 670 the lake rose over the Kuethori's marks, and from about 710 the Ring trembled in two Tenth-Year Walks ([[lore-klhrlakerise|The Rising of the Lake]]). [[lore-hstrykalihara|The History of Kalihara]] tells the whole of it as one account.
 
 :::secret
 
@@ -231,7 +231,7 @@ The custodians' tradition places the teachers on the island more than a hundred 
 : the port council of Ilovanu
 
 [[affiliation-keepershouse|The Keeper's House]]
-: the custodians of dark works at [[place-kuomethei|Kuomethei]]
+: the custodians of dark works at [[place-kuomethei|Kuomithei]]
 
 [[affiliation-silharicircle|The Sílhari Circle]]
 : the custodians who hold that kaan-vaar has failed

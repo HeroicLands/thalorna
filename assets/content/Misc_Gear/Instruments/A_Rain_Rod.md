@@ -28,7 +28,7 @@ A rod whose wind-stone works badly warms for some storms and not for others, and
 [[place-mirthaan|Mirthaan]]
 : the sanctuary that forms the wind-stones' custodians
 
-[[place-kuomethei|Kuomethei]]
+[[place-kuomethei|Kuomithei]]
 : where the wind-stones' custodians winter
 
 [[lore-itharisul|Ithasul]]

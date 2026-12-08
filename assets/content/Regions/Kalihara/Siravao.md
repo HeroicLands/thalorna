@@ -49,7 +49,7 @@ The stair feeds the town. Spice and baskets come down from the crest lineages, a
 
 ## Faith and Observance {#faith-and-festivals}
 
-Custodians pass through Siravao on the way to the crest, and those who tend the wind-stones winter at [[place-kuomethei|Kuomethei]], a day east of the head of the stair, while Deepwater closes the high paths. The town keeps the Seasonal Recitations at its households' thresholds, and at Dry-Turn the Avothani recite on the court, before the assembly sits, the stretches of the stair that the rains brought down and the households that will rebuild them.
+Custodians pass through Siravao on the way to the crest, and those who tend the wind-stones winter at [[place-kuomethei|Kuomithei]], a day east of the head of the stair, while Deepwater closes the high paths. The town keeps the Seasonal Recitations at its households' thresholds, and at Dry-Turn the Avothani recite on the court, before the assembly sits, the stretches of the stair that the rains brought down and the households that will rebuild them.
 
 ## History {#history}
 
@@ -66,7 +66,7 @@ The Keeper's recitation holds that the court was a porters' terrace before it wa
 [[place-vashuran|Vashurán]]
 : the port half a day down the valley
 
-[[place-kuomethei|Kuomethei]]
+[[place-kuomethei|Kuomithei]]
 : where the custodians of the dark works keep their count
 
 [[being-thavokaiavoth|Thavokai Avothani]]

@@ -500,8 +500,8 @@ Age
 
 ### Patrons
 
-[House Thavoeli]{.name data-type="affiliation/venture"}
-: an Ilovanu merchant house in rare spice and cut stones, which has hired Tavonei for its three richest trains each year for over a decade, and keeps a factor in Kudumel for the purpose. **Merchant-Prince [[being-anoriveithav|Anorivei Thavoeli]]** asks for him by name for any cargo bound to a foreign hull, and trusts no one else with goods worth a fortune.
+[House Thavoali]{.name data-type="affiliation/venture"}
+: an Ilovanu merchant house in rare spice and cut stones, which has hired Tavonei for its three richest trains each year for over a decade, and keeps a factor in Kudumel for the purpose. **Merchant-Prince [[being-anoriveithav|Anorivei Thavoali]]** asks for him by name for any cargo bound to a foreign hull, and trusts no one else with goods worth a fortune.
 
 [The Silk Caravans Consortium]{.name data-type="affiliation/venture"}
 : an association of independent factors in Kudumel's Caravansary Quarter who pool their goods for the desert trails. Tavonei is their first choice for the mainland trail beyond the ferry landing, where it runs longest between wells.
@@ -528,7 +528,7 @@ The Lady of [House Duravin]{.name data-type="affiliation/lineage"}
 ## Plot Hooks
 
 Regalia in the Bales
-: House Thavoeli hires Tavonei to take what he believes is an ordinary train from the Caravan Gate to a foreign hull waiting at the Kudumel quay. Halfway there he learns the bales hold the regalia of a deposed royal line from across the water, and that several parties are following the train with killing in mind. He can push on and watch his record break, or try the new methods he has always scorned.
+: House Thavoali hires Tavonei to take what he believes is an ordinary train from the Caravan Gate to a foreign hull waiting at the Kudumel quay. Halfway there he learns the bales hold the regalia of a deposed royal line from across the water, and that several parties are following the train with killing in mind. He can push on and watch his record break, or try the new methods he has always scorned.
 
 Vaoleni the Veiled Riders' Spy
 : Tavonei takes on a young orphan, [Vaoleni]{.name data-type="being/npc"}, as an apprentice guard, seeing in him the raw talent he once had, and over a season on the road he grows almost fatherly toward the boy. Then Vaoleni is revealed as a Veiled Riders spy, sent to learn Tavonei's routes and habits. Tavonei must hunt him down while asking himself whether his own need to control everything made the opening his enemy used.

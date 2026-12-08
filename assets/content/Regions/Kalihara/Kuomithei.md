@@ -1,6 +1,6 @@
 ---
 shortcode: kuomethei
-name: {full: Kuomethei}
+name: {full: Kuomithei}
 type: place
 subType: settlement
 description: "A village high on the southern crest of Kalihara's Ring, where the custodians of the wind-stones winter and the custodians of dark works are kept, above a grove-stone that holds its hillside."
@@ -22,11 +22,11 @@ data:
 
 ## Overview {#overview}
 
-Kuomethei stands high on the southern crest of [[place-klhrring|the Ring]], below the crest line and above the cloud, on a bench of forested hillside facing north into [[place-klhrbowl|the Bowl]]. The Kaliharans call the mountains _kuomanei_ (sleeping mountain), and _kuomethei_ is the name of the place on them where the custodians of the crest go to ground. The lineage [Kuomanei]{.name data-type="affiliation/lineage"} that holds this stretch of the Ring keeps the village and the paths along the crest to the passes either side of it.
+Kuomithei stands high on the southern crest of [[place-klhrring|the Ring]], below the crest line and above the cloud, on a bench of forested hillside facing north into [[place-klhrbowl|the Bowl]]. The Kaliharans call the mountains _kuomanei_ (sleeping mountain), and _kuomithei_ is the name of the place on them where the custodians of the crest go to ground. The lineage [Kuomanei]{.name data-type="affiliation/lineage"} that holds this stretch of the Ring keeps the village and the paths along the crest to the passes either side of it.
 
 ## The Holding {#the-holding}
 
-The custodians who tend the wind-stones along the crest, and the pass lineages who walk them, winter at Kuomethei, since the high paths are closed in [[lore-walksreckon|Deepwater]] and the village sits in reach of the whole southern crest. The custodians of the dark works live here too and keep the count of the white works, with no work left to tend. The village is the lineage's, and the custodians are its guests.
+The custodians who tend the wind-stones along the crest, and the pass lineages who walk them, winter at Kuomithei, since the high paths are closed in [[lore-walksreckon|Deepwater]] and the village sits in reach of the whole southern crest. The custodians of the dark works live here too and keep the count of the white works, with no work left to tend. The village is the lineage's, and the custodians are its guests.
 
 :::secret
 
@@ -34,7 +34,7 @@ The custodians of the dark works hold an office that [[affiliation-councilisland
 
 :::
 
-Above the houses a grove stands over a smooth swelling out of the hillside, an inherited work about the height of a kneeling woman, cold in the hottest month. The lineage tends it as a grove-stone for as long as it has held the slope. The grove fruits no better than any other, and in the Deepwater rains of four centuries every hillside round Kuomethei has come down at least once, and this one has stayed.
+Above the houses a grove stands over a smooth swelling out of the hillside, an inherited work about the height of a kneeling woman, cold in the hottest month. The lineage tends it as a grove-stone for as long as it has held the slope. The grove fruits no better than any other, and in the Deepwater rains of four centuries every hillside round Kuomithei has come down at least once, and this one has stayed.
 
 ## The Failing {#present}
 

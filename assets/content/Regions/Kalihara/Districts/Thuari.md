@@ -96,7 +96,7 @@ data:
       holder: its households
       population: {actual: 8000}
       market: regional
-      notes: "High on the stair's outer face below the crest, the basket and spice-bark market that supplies the crest lineages and Kuomethei."
+      notes: "High on the stair's outer face below the crest, the basket and spice-bark market that supplies the crest lineages and Kuomithei."
     - settlement: Ovanari
       polity: affiliation-thuari
       location: place-kaliharargn
@@ -369,7 +369,7 @@ sohl: {system: {commonSkills: [kalihrlng, valtarlng]}}
 
 Thuari (_thuari_, "the swift country", for its river) is one of the six districts of [[affiliation-kalihara|Kalihara]]. It holds the south-east and south coasts outside [[place-klhrring|the Ring]], [[place-klhrkthrgap|the Kuethori Gap]] and its river below [[place-stillwatersill|the Still-Water Sill]], [[place-klhrsthstr|the Southern Stair]] from the valley behind [[place-vashuran|Vashurán]] up to the crest, and the outer face of the southern Ring. It is steep country, river gorge and lagoon coast and terrace walls stepped up a ridge, and its people carry more on their backs than any other district's.
 
-The district is its villages: the lineage villages of the gorge, the stair, the crest paths and the lagoons, six market towns, and the hamlets and farms around every town. Its assembly meets on the terraced court of [[place-siravao|Siravao]]. Vashurán stands inside its country and outside the district, as the ports do, and so does the custodial seat at [[place-kuomethei|Kuomethei]] on the southern crest, where the custodians of the dark works keep their count. The [Kuomanei]{.name data-type="affiliation/lineage"}, who hold that village and keep the crest paths, send their delegate to the assembly as every lineage of the district does.
+The district is its villages: the lineage villages of the gorge, the stair, the crest paths and the lagoons, six market towns, and the hamlets and farms around every town. Its assembly meets on the terraced court of [[place-siravao|Siravao]]. Vashurán stands inside its country and outside the district, as the ports do, and so does the custodial seat at [[place-kuomethei|Kuomithei]] on the southern crest, where the custodians of the dark works keep their count. The [Kuomanei]{.name data-type="affiliation/lineage"}, who hold that village and keep the crest paths, send their delegate to the assembly as every lineage of the district does.
 
 ## The Assembly {#how-it-is-ruled}
 
@@ -402,7 +402,7 @@ Each market town is larger than any village and belongs to no lineage; its house
 : the salt and fish market of the south-coast lagoons
 
 [Lorumari]{.name data-type="place/settlement"}
-: high on the stair's outer face below the crest, the basket and spice-bark market that supplies the crest lineages and Kuomethei; the market of [Avothani]{.name data-type="place/settlement"}
+: high on the stair's outer face below the crest, the basket and spice-bark market that supplies the crest lineages and Kuomithei; the market of [Avothani]{.name data-type="place/settlement"}
 
 [Ovanari]{.name data-type="place/settlement"}
 : at the western end of the south coast, the herb market and the south's house of healers
@@ -415,7 +415,7 @@ Thuari's history is what its Keeper of the Agreements recites: every agreement t
 
 ## Relations {#relations}
 
-Thuari is [[affiliation-kalihara|Kalihara]]'s and answers to the Council through the Elders of its lineages, who sit there for the land they hold; a matter of the district reaches the Council in their voices and never as the district's demand. Once a year, at Stillwater, its Speaker sits with the other five at [[place-ithorianu|Ithorinu]] in the Meeting of Speakers. The Southern Stair joins it to [[affiliation-kulanoa|Kulanoa]], whose market at the Bowl head of the stair takes the loads its porters carry over, and the lake behind the Gap ties the two districts' business together. The east coast joins it to [[affiliation-luanoa|Luanoa]]. Vashurán and Kuomethei are neighbors that keep their own counsel.
+Thuari is [[affiliation-kalihara|Kalihara]]'s and answers to the Council through the Elders of its lineages, who sit there for the land they hold; a matter of the district reaches the Council in their voices and never as the district's demand. Once a year, at Stillwater, its Speaker sits with the other five at [[place-ithorianu|Ithorinu]] in the Meeting of Speakers. The Southern Stair joins it to [[affiliation-kulanoa|Kulanoa]], whose market at the Bowl head of the stair takes the loads its porters carry over, and the lake behind the Gap ties the two districts' business together. The east coast joins it to [[affiliation-luanoa|Luanoa]]. Vashurán and Kuomithei are neighbors that keep their own counsel.
 
 ## See Also {#see-also}
 
@@ -431,7 +431,7 @@ Thuari is [[affiliation-kalihara|Kalihara]]'s and answers to the Council through
 [[affiliation-lineagekuethori|The Lineage Kuethori]] and [[place-kuethori|Kuethori]]
 : the holders of the Gap and their village
 
-[[place-vashuran|Vashurán]] and [[place-kuomethei|Kuomethei]]
+[[place-vashuran|Vashurán]] and [[place-kuomethei|Kuomithei]]
 : the port and the custodial seat inside its country
 
 [[place-windstones|The Wind Stones]]
