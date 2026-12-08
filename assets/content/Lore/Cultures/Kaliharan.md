@@ -82,7 +82,7 @@ There are two kinds of Kaliharan and they are not much alike. The Kaliharan of t
 
 Kaliharan spirituality is not a religion in any sense an Ankarian theologian would recognize. There are no gods, no deities who answer prayers or grant blessings or require sacrifice, no afterlife, and no reward or punishment beyond death. There is [[affiliation-tharivaan|Thári-vaan]]—the Living Whole.
 
-All things are connected: the canopy and the reef, the volcanic soil and the monsoon, the village and the birds that nest in its gardens, and the health of any part affects every other part. To a Kaliharan this is neither metaphor nor doctrine but observed fact, confirmed, as Kaliharans count it, by more than a hundred centuries of very careful attention to a single island ecosystem; the suggestion that it is a matter of faith does not translate.
+All things are connected: the canopy and the reef, the volcanic soil and the monsoon, the village and the birds that nest in its gardens, and the health of any part affects every other part. To a Kaliharan this is neither metaphor nor doctrine but observed fact, confirmed, as Kaliharans count it, by nearly a hundred centuries of very careful attention to a single island ecosystem; the suggestion that it is a matter of faith does not translate.
 
 What follows from it is a posture and not a creed. Kaliharans do not pray; they observe. They do not make offerings; they tend. The nearest thing to reverence is an abiding respect for the world as it is, with an obligation attached—to leave the balance no worse than it was found.
 
@@ -215,7 +215,7 @@ The unit is the household, a line that runs through the mother. Membership is th
 
 ## What the Tending Hides
 
-Kaliharans are divided over when the old way has demonstrably failed, and over whether that question is answered by the custodians who convene the councils or by the people who live beside the works that no longer answer. They hold that the balance has lasted more than a hundred centuries because the practice was never altered, and now the practice is failing and they have only the practice to answer with.
+Kaliharans are divided over when the old way has demonstrably failed, and over whether that question is answered by the custodians who convene the councils or by the people who live beside the works that no longer answer. They hold that the balance has lasted nearly a hundred centuries because the practice was never altered, and now the practice is failing and they have only the practice to answer with.
 
 The works are failing, and the Keeper of the Failing Works keeps the count of the white ones at Kuomethei. A household that is not answered on its terrace learns of it from its own account.
 

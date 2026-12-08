@@ -16,7 +16,7 @@ The Kaliharans say their civilization was given to them. Agriculture, medicine, 
 
 :::secret
 
-The custodians' tradition places the teachers on the island more than a hundred centuries back, taking in the scattered human bands they found there without a conquest ([[lore-ithariarrv|The Coming of the Teachers]]). It counts the raising of the island's civilization in centuries too, more than a hundred of them, and fixes no year for it ([[lore-kaliharupl|The Raising of Kalihara]]). It puts the departure some eighty centuries back: a disturbance among the teachers, further instructions given in haste to the caretakers of the works, and an abrupt absence, with no cause and no destination ([[lore-itharidprt|The Departure of the Teachers]]). The custodians call the teachers Ithari, those who came before.
+The custodians' tradition places the teachers on the island more than a hundred centuries back, taking in the scattered human bands they found there without a conquest ([[lore-ithariarrv|The Coming of the Teachers]]). It counts the raising of the island's civilization in centuries too, nearly a hundred of them, and fixes no year for it ([[lore-kaliharupl|The Raising of Kalihara]]). It puts the departure some eighty centuries back: a disturbance among the teachers, further instructions given in haste to the caretakers of the works, and an abrupt absence, with no cause and no destination ([[lore-itharidprt|The Departure of the Teachers]]). The custodians call the teachers Ithari, those who came before.
 
 :::
 
