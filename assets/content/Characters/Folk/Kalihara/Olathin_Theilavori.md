@@ -1,6 +1,6 @@
 ---
 shortcode: olathentheila
-name: {full: Olathen Theilavori, en: [Delegate Olathen]}
+name: {full: Olathin Theilavori, en: [Delegate Olathin]}
 type: being
 subType: npc
 description: "A delegate of Kovaloa in the west-coast assembly, a stone-dresser who speaks for the headland town and the watch on the open western sea."
@@ -39,13 +39,13 @@ data:
 
 # Appearance {#appearance}
 
-Olathen Theilavori is a 39-year-old man who stands 5'11" tall with a heavy build. He has dark brown, weathered skin, black hair cropped short, and brown eyes in a square face. One finger of his right hand sits crooked where a dressing-hammer slipped.
+Olathin Theilavori is a 39-year-old man who stands 5'11" tall with a heavy build. He has dark brown, weathered skin, black hair cropped short, and brown eyes in a square face. One finger of his right hand sits crooked where a dressing-hammer slipped.
 
 # Dossier {#dossier}
 
 **Age 39. Delegate of Kovaloa. Wants the watch on the open sea reported whole and not trimmed to please anyone.**
 
-Olathen Theilavori is one of the two delegates of [Kovaloa]{.name data-type="place/settlement"} in the assembly of [[affiliation-theivao|Theivao]]. The town's households named him at Dry-Turn for one year. He speaks for the town and its stone-dressers, and he brings the report of the watch on the open western sea to the hall each turning.
+Olathin Theilavori is one of the two delegates of [Kovaloa]{.name data-type="place/settlement"} in the assembly of [[affiliation-theivao|Theivao]]. The town's households named him at Dry-Turn for one year. He speaks for the town and its stone-dressers, and he brings the report of the watch on the open western sea to the hall each turning.
 
 ## Background
 
@@ -55,7 +55,7 @@ He dresses stone for the harbor walls and keeps the watch's tally of sails. He t
 
 ### Personality
 
-Olathen is gruff, honest and bad at small talk.
+Olathin is gruff, honest and bad at small talk.
 
 ### Motivation
 
@@ -73,7 +73,7 @@ He believes every sail is a danger, and the hall hears his fear along with his r
 
 ### Companions
 
-- [[being-naeluvaothein|Naeluvao Theinuvael]]: the Speaker, who gives the watch's report its place in the hall.
+- [[being-naeluvaothein|Nailuvao Theinuvail]]: the Speaker, who gives the watch's report its place in the hall.
 
 ### Patrons
 
@@ -85,9 +85,9 @@ None.
 
 ### Affiliations
 
-- **[[affiliation-theivao|Theivao]]**: Olathen is a Household and holds the office of Delegate of a Town for Kovaloa.
+- **[[affiliation-theivao|Theivao]]**: Olathin is a Household and holds the office of Delegate of a Town for Kovaloa.
 - **[[affiliation-kalihara|Kalihara]]**: he is an Islander of the lineage [Theilavori]{.name data-type="affiliation/lineage"}.
 
 ## Plot Hooks
 
-1. _Kovaloa · Order — The Unnamed Sail._ The watch has seen a foreign hull rounding the western headlands, where no pilot goes. Olathen wants a boat-wise witness to read its rigging and report whose it is, before the assembly hears the count and takes it for an invasion. [It is the same sail the Speaker of Theivao wants named: a trader of the [[place-midhalnrgn|Midhalión Region]] blown west of its course and short of water, looking for a landing on the reefs off Kovaloa. Its master asks the witness for water and a safe channel, and the witness chooses whether to help the crew land, carry its request to the Council, which alone treats with foreigners, or name the ship to the watch.]{.secret}
+1. _Kovaloa · Order — The Unnamed Sail._ The watch has seen a foreign hull rounding the western headlands, where no pilot goes. Olathin wants a boat-wise witness to read its rigging and report whose it is, before the assembly hears the count and takes it for an invasion. [It is the same sail the Speaker of Theivao wants named: a trader of the [[place-midhalnrgn|Midhalión Region]] blown west of its course and short of water, looking for a landing on the reefs off Kovaloa. Its master asks the witness for water and a safe channel, and the witness chooses whether to help the crew land, carry its request to the Council, which alone treats with foreigners, or name the ship to the watch.]{.secret}

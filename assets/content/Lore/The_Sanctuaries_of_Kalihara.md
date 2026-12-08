@@ -26,7 +26,7 @@ The lesser sanctuaries stand in their own country of the interior, each beside t
 
 | Work                                           | Tended by                     | With                                                                                       |
 | ---------------------------------------------- | ----------------------------- | ------------------------------------------------------------------------------------------ |
-| [[place-sulvaan\|The Warm]]                    | The silkan, alone             | The lineage Marivoel, which holds the Massif and keeps the boats                           |
+| [[place-sulvaan\|The Warm]]                    | The silkan, alone             | The lineage Marivoal, which holds the Massif and keeps the boats                           |
 | [[place-windstones\|The Wind-Stones]]          | Custodians formed at Mirthaan | The lineages of the passes and the crest, who walk the stones with them                    |
 | [[place-telvaristone\|The Telvari Stone]]      | Custodians formed at Thal-ari | The Warden of the Approaches and the pilots of Telvari                                     |
 | [[place-stillwatersill\|The Still-Water Sill]] | Custodians of Mirthaan        | The lineage Kuethori, which holds the sill                                                 |

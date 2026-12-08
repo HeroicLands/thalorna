@@ -49,7 +49,7 @@ Avothari Koaluthei is a kaan-thari of the [Ithakan]{.name data-type="affiliation
 
 ## Background
 
-He was formed at Veshvaan from the age of ten and has spent his life in the archive and at the rim of [[place-itharisari|Ithari-sari]], whose procedure he holds whole. He is a Companion of [[affiliation-silharicircle|the Sílhari Circle]], which holds that kaan-vaar has failed and that the principles behind the works must be sought. [[being-arovaelthein|Arovael Theinuvael]], the Elder of the circle, sent him to take [[miscgear-archiverubbing|rubbings]] of the first records, so that a slab can be set before a reader without leaving the archive.
+He was formed at Veshvaan from the age of ten and has spent his life in the archive and at the rim of [[place-itharisari|Ithari-sari]], whose procedure he holds whole. He is a Companion of [[affiliation-silharicircle|the Sílhari Circle]], which holds that kaan-vaar has failed and that the principles behind the works must be sought. [[being-arovaelthein|Arovail Theinuvail]], the Elder of the circle, sent him to take [[miscgear-archiverubbing|rubbings]] of the first records, so that a slab can be set before a reader without leaving the archive.
 
 Taking the rubbings has made him count. Each slab carries a few marks, and for each mark he asks the keepers of Veshvaan, one by one, whether it calls anything up for them. He keeps the answers in his own account. The silkan know he is counting and have not forbidden it.
 
@@ -79,7 +79,7 @@ He belongs to a circle the rest of the custodianship answers with silence, and e
 
 ### Patrons
 
-- [[being-arovaelthein|Arovael Theinuvael]], the Elder of the Sílhari Circle.
+- [[being-arovaelthein|Arovail Theinuvail]], the Elder of the Sílhari Circle.
 
 ### Enemies
 
@@ -94,10 +94,10 @@ None. Several silkan wish he would stop counting aloud.
 ## Plot Hooks
 
 1. _Veshvaan · Tending — The Unread Count._ Avothari's count of the marks no keeper can call up has reached a number he will say only to the silkan, and he has asked for a council to hear it. He wants witnesses who are not custodians to the asking, so that the council cannot say afterward that it was never asked.
-2. _Veshvaan · Abroad — The Rubbing That Left._ One of Avothari's rubbings is missing from the bundle he carried down to the landing, and the Marivoel boat that took the bundle across also took a factor's letter to [[place-ilovanu|Ilovanu]]. He wants it found before the silkan learn it is gone.
+2. _Veshvaan · Abroad — The Rubbing That Left._ One of Avothari's rubbings is missing from the bundle he carried down to the landing, and the Marivoal boat that took the bundle across also took a factor's letter to [[place-ilovanu|Ilovanu]]. He wants it found before the silkan learn it is gone.
 
 :::secret
 
-1. _Veshvaan · Council — Unread, Not Lost._ Arovael means to lay Avothari's count before [[affiliation-councilisland|the Council of the Island]] as the circle's proof that kaan-vaar has failed: the custodianship cannot keep its own record, so it cannot be trusted to keep the works by procedure alone. Avothari counted to have the marks entered as unread and has not been told what the count is for. When he learns, he must choose between his patron and the silkan who still open the deepest rooms to him.
+1. _Veshvaan · Council — Unread, Not Lost._ Arovail means to lay Avothari's count before [[affiliation-councilisland|the Council of the Island]] as the circle's proof that kaan-vaar has failed: the custodianship cannot keep its own record, so it cannot be trusted to keep the works by procedure alone. Avothari counted to have the marks entered as unread and has not been told what the count is for. When he learns, he must choose between his patron and the silkan who still open the deepest rooms to him.
 
 :::

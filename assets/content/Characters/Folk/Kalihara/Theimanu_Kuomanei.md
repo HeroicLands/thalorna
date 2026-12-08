@@ -86,7 +86,7 @@ He reads every drifting stone as the next white one, and he has been wrong in bo
 
 ### Companions
 
-- [[being-arovaelthein|Arovael Theinuvael]]: the Elder of the Sílhari Circle, the one custodian of rank who walks up to Kuomithei to ask what the count says.
+- [[being-arovaelthein|Arovail Theinuvail]]: the Elder of the Sílhari Circle, the one custodian of rank who walks up to Kuomithei to ask what the count says.
 
 ### Patrons
 

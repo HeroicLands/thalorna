@@ -73,7 +73,7 @@ She does not speak until she is sure, and the matter is sometimes settled before
 
 ### Companions
 
-- [[being-naeluvaothein|Naeluvao Theinuvael]]: the Speaker, who gives the hamlets' matters their turn.
+- [[being-naeluvaothein|Nailuvao Theinuvail]]: the Speaker, who gives the hamlets' matters their turn.
 
 ### Patrons
 

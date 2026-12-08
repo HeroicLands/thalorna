@@ -75,8 +75,8 @@ He will not use the office to help his village, and so he cannot say a word on i
 
 ### Companions
 
-- [[being-naometheinariv|Naomethei Narivothei]]: the herb-woman of his village, who sends him word of the spring.
-- [[being-veithunaimaet|Veithunai Maethukoa]]: the Speaker, to whom he recites before each turning.
+- [[being-naometheinariv|Naomithei Narivothei]]: the herb-woman of his village, who sends him word of the spring.
+- [[being-veithunaimaet|Veithunai Maithukoa]]: the Speaker, to whom he recites before each turning.
 
 ### Patrons
 
@@ -93,4 +93,4 @@ None.
 
 ## Plot Hooks
 
-1. _Narukaan · Order — The Village's Share._ Reithuano wants someone of no Luorei lineage to carry the record's exact words to the Elder of [[place-narivothei|Narivothei]]: the road agreement stands, and the village's ordinary measure from the granary at Valoranu is owed as it always was; the sharing its delegate asked for is not agreed, and nobody may promise it. The carriers may promise the ordinary measure and nothing beyond it. He wants them to bring back, counted, what the village needs beyond that measure, so the record can name it at the next turning. [The ordinary measure is a village's share of a normal year and falls short while the spring runs brown. If [[being-oruaneikuath|Oruanei Kuathivel]]'s sacks have reached the village first, the Elder takes them as a gift between households and asks the carriers to say so before the assembly, so that nobody recites them as the district's sharing and closes the matter.]{.secret}
+1. _Narukaan · Order — The Village's Share._ Reithuano wants someone of no Luorei lineage to carry the record's exact words to the Elder of [[place-narivothei|Narivothei]]: the road agreement stands, and the village's ordinary measure from the granary at Valoranu is owed as it always was; the sharing its delegate asked for is not agreed, and nobody may promise it. The carriers may promise the ordinary measure and nothing beyond it. He wants them to bring back, counted, what the village needs beyond that measure, so the record can name it at the next turning. [The ordinary measure is a village's share of a normal year and falls short while the spring runs brown. If [[being-oruaneikuath|Oruanei Kuathivil]]'s sacks have reached the village first, the Elder takes them as a gift between households and asks the carriers to say so before the assembly, so that nobody recites them as the district's sharing and closes the matter.]{.secret}

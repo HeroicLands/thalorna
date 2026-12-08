@@ -159,7 +159,7 @@ at Dry-Turn, the first year after the seven hundred and ninety-ninth Walk,/
 in the morning./
 The stone had gone white in Deepwater./
 The Last Tending had been said over it by the custodians of Mirthaan,/
-Avunethei Theilavori the eldest of them./
+Avunithei Theilavori the eldest of them./
 It was witnessed by Korivai Naothuri, kaan-vaar of the stone, who no longer had the stone,/
 and by Thulianei Marithoa, sister of the Elder.
 
@@ -253,7 +253,7 @@ ir loraroa noravei, ir lorianu thinal lirua tavunao ir surarei unoroa unarua nae
 ir theialo./
 varurei sari-sul nerurei ir loraroa vanuei koarei./
 sarei ithakan ia mirthaan sari-kaan norurei urarua mi,/
-naei vaei avunethei theilavori reinoa ia mi./
+naei vaei avunithei theilavori reinoa ia mi./
 vaei korivai naothuri silinei, kaan-vaar ia sari-sul, laruei nu vaarei mi sari-sul,/
 naei thulianei marithoa, mavalo marai ia reinei.
 

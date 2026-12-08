@@ -1,6 +1,6 @@
 ---
 shortcode: tharivoaithev
-name: {full: Tharivoa Ithevanoa, en: [Tharivoa the Drawer]}
+name: {full: Tharivoa Ithivanoa, en: [Tharivoa the Drawer]}
 type: being
 subType: npc
 description: "A kaan-sili of Veshvaan, seventeen, set to draw the warm patches of the Warm for the archive, whose fresh drawing does not lie over the archive's oldest one, and who will carry the elders' tools on the next Tenth-Year Walk."
@@ -39,13 +39,13 @@ data:
 
 # Appearance {#appearance}
 
-Tharivoa Ithevanoa is a 17-year-old woman who stands 5'2" tall with a light build. She has tawny skin, short curly black hair and amber eyes in a heart-shaped face with a narrow nose. There is charcoal under her fingernails, and a fold of bark-cloth rides at her belt for whatever she is next set to draw.
+Tharivoa Ithivanoa is a 17-year-old woman who stands 5'2" tall with a light build. She has tawny skin, short curly black hair and amber eyes in a heart-shaped face with a narrow nose. There is charcoal under her fingernails, and a fold of bark-cloth rides at her belt for whatever she is next set to draw.
 
 # Dossier {#dossier}
 
 **Age 17. Kaan-sili of Veshvaan. Wants her drawing to be wrong, and cannot make it so.**
 
-Tharivoa Ithevanoa is a kaan-sili of the [Ithakan]{.name data-type="affiliation/order"}, the custodians of [[affiliation-tharivaan|Thári-vaan]], in training at [[place-veshvaan|Veshvaan]] on the shoulder of [[place-klhrmassif|the Massif]]. She was born of the lineage [Ithevanoa]{.name data-type="affiliation/lineage"} on the terraces of the northern shore and crossed the lake to the sanctuary at nine. Like every kaan-sili of Veshvaan she spent her first afternoons at the rim of [[place-itharisari|Ithari-sari]], watching a floor that does nothing, and she held the account of those afternoons better than anyone of her year.
+Tharivoa Ithivanoa is a kaan-sili of the [Ithakan]{.name data-type="affiliation/order"}, the custodians of [[affiliation-tharivaan|Thári-vaan]], in training at [[place-veshvaan|Veshvaan]] on the shoulder of [[place-klhrmassif|the Massif]]. She was born of the lineage [Ithivanoa]{.name data-type="affiliation/lineage"} on the terraces of the northern shore and crossed the lake to the sanctuary at nine. Like every kaan-sili of Veshvaan she spent her first afternoons at the rim of [[place-itharisari|Ithari-sari]], watching a floor that does nothing, and she held the account of those afternoons better than anyone of her year.
 
 ## Background
 
@@ -77,7 +77,7 @@ She asks questions a kaan-sili does not ask, and she cannot tell which ones they
 
 ### Companions
 
-- The kaan-sili of her year at Veshvaan, and the Marivoel boat households who row the novices across.
+- The kaan-sili of her year at Veshvaan, and the Marivoal boat households who row the novices across.
 
 ### Patrons
 

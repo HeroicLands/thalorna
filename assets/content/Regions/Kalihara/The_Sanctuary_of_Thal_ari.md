@@ -26,7 +26,7 @@ Thal-ari is the sanctuary of the [[affiliation-tharivaan#the-ithakan|Ithakan]] o
 
 ## The Holding
 
-The slope is held by the lineage [Theinuvael]{.name data-type="affiliation/lineage"}, which keeps the saddle road above and below the sanctuary; the sanctuary itself is the custodians'. Its kaan-sili are drawn from every lineage of the island, and many of them from the reef villages of the coasts.
+The slope is held by the lineage [Theinuvail]{.name data-type="affiliation/lineage"}, which keeps the saddle road above and below the sanctuary; the sanctuary itself is the custodians'. Its kaan-sili are drawn from every lineage of the island, and many of them from the reef villages of the coasts.
 
 ## What Is Seen from It
 

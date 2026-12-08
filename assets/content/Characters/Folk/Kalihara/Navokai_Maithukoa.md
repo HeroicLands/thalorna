@@ -1,6 +1,6 @@
 ---
 shortcode: navokaimaethu
-name: {full: Navokai Maethukoa, en: [Delegate Navokai]}
+name: {full: Navokai Maithukoa, en: [Delegate Navokai]}
 type: being
 subType: npc
 description: "A delegate of Ilorei in the west-shore assembly, a guide of the forest's edge who speaks for the town where the Western Saddle road ends and no traveler goes on without a guide."
@@ -38,13 +38,13 @@ data:
 
 # Appearance {#appearance}
 
-Navokai Maethukoa is a 36-year-old man who stands 5'10" tall with a medium build. He has dark brown, weathered skin, black hair cut short, and brown eyes in a square face. He wears a hat of woven leaf in the hall and has never been asked to remove it.
+Navokai Maithukoa is a 36-year-old man who stands 5'10" tall with a medium build. He has dark brown, weathered skin, black hair cut short, and brown eyes in a square face. He wears a hat of woven leaf in the hall and has never been asked to remove it.
 
 # Dossier {#dossier}
 
 **Age 36. Delegate of Ilorei. Wants the guides to decide who is led and the assembly to keep its hands from the choice.**
 
-Navokai Maethukoa is one of the two delegates of [Ilorei]{.name data-type="place/settlement"} in the assembly of [[affiliation-luorei|Luorei]]. The town's households named him at Dry-Turn for one year. He speaks for the town at the forest's edge, the door into the Deep Forest.
+Navokai Maithukoa is one of the two delegates of [Ilorei]{.name data-type="place/settlement"} in the assembly of [[affiliation-luorei|Luorei]]. The town's households named him at Dry-Turn for one year. He speaks for the town at the forest's edge, the door into the Deep Forest.
 
 ## Background
 
@@ -72,7 +72,7 @@ He treats every question about the forest as a question about the guides' trade,
 
 ### Companions
 
-- [[being-oruaneikuath|Oruanei Kuathivel]]: the Market-Warden, a guide of a neighboring lineage.
+- [[being-oruaneikuath|Oruanei Kuathivil]]: the Market-Warden, a guide of a neighboring lineage.
 
 ### Patrons
 
@@ -85,7 +85,7 @@ None.
 ### Affiliations
 
 - **[[affiliation-luorei|Luorei]]**: Navokai is a Household and holds the office of Delegate of a Town for Ilorei.
-- **[[affiliation-kalihara|Kalihara]]**: he is an Islander of the lineage [Maethukoa]{.name data-type="affiliation/lineage"}.
+- **[[affiliation-kalihara|Kalihara]]**: he is an Islander of the lineage [Maithukoa]{.name data-type="affiliation/lineage"}.
 
 ## Plot Hooks
 

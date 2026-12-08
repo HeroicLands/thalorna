@@ -1,9 +1,9 @@
 ---
 shortcode: maithorinael
-name: {full: Maithori Naelithuri, en: [Seer Maithori]}
+name: {full: Maithori Nailithuri, en: [Seer Maithori]}
 type: being
 subType: npc
-description: "A wandering seer of Vashurán, of the fern-gully lineage Naelithuri, who reads fortunes for the Taruzelian captains and their guards and told Tavonei Reithuri that his last journey is near."
+description: "A wandering seer of Vashurán, of the fern-gully lineage Nailithuri, who reads fortunes for the Taruzelian captains and their guards and told Tavonei Reithuri that his last journey is near."
 tags: []
 data:
   icon: icon-person
@@ -33,17 +33,17 @@ data:
 
 # Appearance {#appearance}
 
-Maithori Naelithuri is a 67-year-old woman who stands 5'6" tall with a medium build. She has tawny skin, smooth complexion, black hair, and brown eyes.
+Maithori Nailithuri is a 67-year-old woman who stands 5'6" tall with a medium build. She has tawny skin, smooth complexion, black hair, and brown eyes.
 
 # Dossier {#dossier}
 
 **Age 67. Wandering seer. Wants her readings heard to the end, and wants to know what she felt when her lineage's stone went white.**
 
-Maithori Naelithuri is a wandering seer of [[place-vashuran|Vashurán]], the Taruzelian captains' port on the eastern coast of [[affiliation-kalihara|Kalihara]]. She reads fortunes on the quay and along the coast road for captains, guards and porters, and she crosses the water with the Taruzelian hulls when a reading pays her passage. She reads the fortune of [[being-tvnrthr|Tavonei Reithuri]] and tells him that his last journey is near and that it will break everything he believes about himself and his craft. He calls her a fraud and cannot forget her.
+Maithori Nailithuri is a wandering seer of [[place-vashuran|Vashurán]], the Taruzelian captains' port on the eastern coast of [[affiliation-kalihara|Kalihara]]. She reads fortunes on the quay and along the coast road for captains, guards and porters, and she crosses the water with the Taruzelian hulls when a reading pays her passage. She reads the fortune of [[being-tvnrthr|Tavonei Reithuri]] and tells him that his last journey is near and that it will break everything he believes about himself and his craft. He calls her a fraud and cannot forget her.
 
 ## Background
 
-She was born in the interior, of the lineage [Naelithuri]{.name data-type="affiliation/lineage"}, which holds and tends the fern gully of the eastern terraces it is named for. The stone of the gully answered her. When it went white she felt it go, and a custodian of [[place-mirthaan|Mirthaan]] said the [Rite of Last Tending]{.name data-type="lore/custom"} over it. She came down to the coast soon after, and she has not gone back up the road.
+She was born in the interior, of the lineage [Nailithuri]{.name data-type="affiliation/lineage"}, which holds and tends the fern gully of the eastern terraces it is named for. The stone of the gully answered her. When it went white she felt it go, and a custodian of [[place-mirthaan|Mirthaan]] said the [Rite of Last Tending]{.name data-type="lore/custom"} over it. She came down to the coast soon after, and she has not gone back up the road.
 
 On the quay nobody asks what a work answered her or what it stopped answering. She reads the hands and the faces of foreigners, she takes their coin, and she tells them what she sees whether they want it or not.
 
@@ -83,7 +83,7 @@ None. Some of those she reads for call her a fraud.
 
 ### Affiliations
 
-- **[[affiliation-kalihara|Kalihara]]**: Maithori is an Islander of the lineage Naelithuri.
+- **[[affiliation-kalihara|Kalihara]]**: Maithori is an Islander of the lineage Nailithuri.
 
 ## Plot Hooks
 

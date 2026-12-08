@@ -1,9 +1,9 @@
 ---
 shortcode: veithunaimaet
-name: {full: Veithunai Maethukoa, en: [Speaker Veithunai]}
+name: {full: Veithunai Maithukoa, en: [Speaker Veithunai]}
 type: being
 subType: npc
-description: "The Speaker of Luorei, a forest guide of the Maethukoa who presides over the assembly of the lake's western shore and the Deep Forest in her town's year, and who knows a guide's agreement is the guide's own."
+description: "The Speaker of Luorei, a forest guide of the Maithukoa who presides over the assembly of the lake's western shore and the Deep Forest in her town's year, and who knows a guide's agreement is the guide's own."
 tags: []
 data:
   icon: icon-person
@@ -38,17 +38,17 @@ data:
 
 # Appearance {#appearance}
 
-Veithunai Maethukoa is a 57-year-old woman who stands 5'6" tall with a medium build. She has tawny, weathered skin, graying black hair braided, and brown eyes in an angular face. A green-dyed cord of knots hangs at her wrist, one for each reach of forest she has led through.
+Veithunai Maithukoa is a 57-year-old woman who stands 5'6" tall with a medium build. She has tawny, weathered skin, graying black hair braided, and brown eyes in an angular face. A green-dyed cord of knots hangs at her wrist, one for each reach of forest she has led through.
 
 # Dossier {#dossier}
 
 **Age 57. Speaker of Luorei. Wants the guides' lineages and the lake villages to agree on what only the assembly can decide.**
 
-Veithunai Maethukoa presides over the assembly of [[affiliation-luorei|Luorei]] at [[place-narukaan|Narukaan]]. The delegates of the town whose year it is named her at Dry-Turn for one year, and the office passes on at the next. She carries the district's agreements to the other districts and speaks for the west shore, the northern inner Ring and the Deep Forest at the Meeting of Speakers.
+Veithunai Maithukoa presides over the assembly of [[affiliation-luorei|Luorei]] at [[place-narukaan|Narukaan]]. The delegates of the town whose year it is named her at Dry-Turn for one year, and the office passes on at the next. She carries the district's agreements to the other districts and speaks for the west shore, the northern inner Ring and the Deep Forest at the Meeting of Speakers.
 
 ## Background
 
-She is of the [Maethukoa]{.name data-type="affiliation/lineage"}, a forest lineage that holds a reach of the Deep Forest between the Kuathivel's stand and the Ring, and she led travelers through it from the age of fifteen. She came to the assembly as her lineage's delegate and has been named Speaker when her town's year came round.
+She is of the [Maithukoa]{.name data-type="affiliation/lineage"}, a forest lineage that holds a reach of the Deep Forest between the Kuathivil's stand and the Ring, and she led travelers through it from the age of fifteen. She came to the assembly as her lineage's delegate and has been named Speaker when her town's year came round.
 
 The failing has reached the forest's edge. At [[place-narivothei|Narivothei]] the spring-stone has gone bone-white and the spring runs brown after rain, and the lineages round the village reckon it poorer. Its delegate has asked the assembly for grain and labor, and two forest lineages speak against it, so no agreement has formed. The assembly cannot send a custodian in any case, which is what the Elder's petition asked, and the Council has sent none.
 
@@ -74,8 +74,8 @@ She keeps from the hall what the forest lineages agree among themselves, and the
 
 ### Companions
 
-- [[being-oruaneikuath|Oruanei Kuathivel]]: the Market-Warden of Narukaan and a guide of the forest, who keeps the market's measures.
-- [[being-luavetheikuat|Luavethei Kuathivel]]: the delegate of the hamlets of Nalusari, who asks each turning for the clearings to be named in the agreement on taking by count.
+- [[being-oruaneikuath|Oruanei Kuathivil]]: the Market-Warden of Narukaan and a guide of the forest, who keeps the market's measures.
+- [[being-luavetheikuat|Luavithei Kuathivil]]: the delegate of the hamlets of Nalusari, who asks each turning for the clearings to be named in the agreement on taking by count.
 
 ### Patrons
 
@@ -88,7 +88,7 @@ None.
 ### Affiliations
 
 - **[[affiliation-luorei|Luorei]]**: Veithunai is a Delegate and holds the office of Speaker of the District.
-- **[[affiliation-kalihara|Kalihara]]**: she is an Islander of the lineage [Maethukoa]{.name data-type="affiliation/lineage"}.
+- **[[affiliation-kalihara|Kalihara]]**: she is an Islander of the lineage [Maithukoa]{.name data-type="affiliation/lineage"}.
 
 ## Plot Hooks
 

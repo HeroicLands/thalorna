@@ -72,7 +72,7 @@ She cannot take the assembly's help as given, and she hears each offer as a refu
 
 ### Companions
 
-- [[being-naometheinariv|Naomethei Narivothei]]: the herb-woman of her village, who tests the spring's water.
+- [[being-naometheinariv|Naomithei Narivothei]]: the herb-woman of her village, who tests the spring's water.
 
 ### Patrons
 

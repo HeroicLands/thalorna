@@ -73,7 +73,7 @@ He jokes away a hunger that he should tell the assembly plainly.
 
 ### Companions
 
-- [[being-maelithoaithe|Maelithoa Ithevanoa]]: the Speaker, who listens to his counts.
+- [[being-maelithoaithe|Mailithoa Ithivanoa]]: the Speaker, who listens to his counts.
 
 ### Patrons
 

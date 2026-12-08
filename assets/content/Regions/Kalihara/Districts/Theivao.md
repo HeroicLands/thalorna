@@ -107,13 +107,13 @@ data:
       population: {actual: 8000}
       market: regional
       notes: "Below Thal-ari on the western slopes, the market of the saddle lineages and the town of the sanctuary's lay households."
-    - settlement: Theinuvael
+    - settlement: Theinuvail
       polity: affiliation-theivao
       location: place-klhrwstsddl
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Theinuvael
+      holder: the lineage Theinuvail
       population: {actual: 530}
       market: local
       notes: "Silver Mist. The households of the Western Saddle and its outer slope, named for the mist that pours through the saddle. They keep the road from the western coast to the crest past Thal-ari, and walk the saddle's wind-stone with its custodians. Its market is Kalorakaan."
@@ -381,7 +381,7 @@ The Speaker of the District presides, carries the assembly's agreements to the o
 
 ## Current Situation {#present}
 
-The wind-stone of the saddle still works, one of the stones the failing has not reached, and the [Theinuvael]{.name data-type="affiliation/lineage"} walk it with its custodians as they always have. The trouble on this coast comes from the sea. The current-stones that the custodians of Thal-ari tend have run intermittently for a generation, and a channel that held for a year sets differently in the next. The reef divers of [Liruvao]{.name data-type="place/settlement"} and the fishers of [Ruvakaan]{.name data-type="place/settlement"} bring the shifting water to the assembly as a matter of fishing grounds, and the assembly settles the grounds by agreement each turning, because the water does not hold them for a year.
+The wind-stone of the saddle still works, one of the stones the failing has not reached, and the [Theinuvail]{.name data-type="affiliation/lineage"} walk it with its custodians as they always have. The trouble on this coast comes from the sea. The current-stones that the custodians of Thal-ari tend have run intermittently for a generation, and a channel that held for a year sets differently in the next. The reef divers of [Liruvao]{.name data-type="place/settlement"} and the fishers of [Ruvakaan]{.name data-type="place/settlement"} bring the shifting water to the assembly as a matter of fishing grounds, and the assembly settles the grounds by agreement each turning, because the water does not hold them for a year.
 
 The watch on the open western sea is kept from the headlands at [Kovaloa]{.name data-type="place/settlement"}. The watch reports to the assembly at every turning what it has seen on the water.
 
@@ -390,7 +390,7 @@ The watch on the open western sea is kept from the headlands at [Kovaloa]{.name 
 Each market town is larger than any village and belongs to no lineage; its households hold it, and the district names it among its own. Each is the market of the lineage villages around it and of the hamlets that bring their goods to it.
 
 [[place-kalorakaan|Kalorakaan]]
-: on the west coast where the Western Saddle road comes down to the sea, with the great hearth at which the assembly meets; the market of [Theinuvael]{.name data-type="place/settlement"} and the saddle villages
+: on the west coast where the Western Saddle road comes down to the sea, with the great hearth at which the assembly meets; the market of [Theinuvail]{.name data-type="place/settlement"} and the saddle villages
 
 [Ruvakaan]{.name data-type="place/settlement"}
 : the fishing and reef market of the north coast
@@ -415,7 +415,7 @@ Theivao's history is what its Keeper of the Agreements recites: every agreement 
 
 ## Relations {#relations}
 
-Theivao is [[affiliation-kalihara|Kalihara]]'s and answers to the Council through the Elders of its lineages, who sit there for the land they hold; a matter of the district reaches the Council in their voices and never as the district's demand. Once a year, at Stillwater, its Speaker sits with the other five at [[place-ithorianu|Ithorinu]] in the Meeting of Speakers. The Western Saddle joins it to [[affiliation-luorei|Luorei]]: the Theinuvael bring a traveler to the crest, and a forest lineage of Luorei takes him on from the forest's edge. The custodians of Thal-ari are its nearest neighbors, and their lay households trade at Simarei.
+Theivao is [[affiliation-kalihara|Kalihara]]'s and answers to the Council through the Elders of its lineages, who sit there for the land they hold; a matter of the district reaches the Council in their voices and never as the district's demand. Once a year, at Stillwater, its Speaker sits with the other five at [[place-ithorianu|Ithorinu]] in the Meeting of Speakers. The Western Saddle joins it to [[affiliation-luorei|Luorei]]: the Theinuvail bring a traveler to the crest, and a forest lineage of Luorei takes him on from the forest's edge. The custodians of Thal-ari are its nearest neighbors, and their lay households trade at Simarei.
 
 ## See Also {#see-also}
 

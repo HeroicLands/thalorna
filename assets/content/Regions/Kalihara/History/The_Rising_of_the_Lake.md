@@ -103,7 +103,7 @@ In about 719 AF the Ring trembles again, during the Tenth-Year Walk of [[place-m
 
 :::secret
 
-The Bearer of the Crisis reads the Warm's Rod cooler than the oldest account of the Warm in Veshvaan's archive, and has told nobody. A kaan-sili's drawing of the Warm's warm patches, made last year, shows them smaller than the archive's oldest drawing. The Warm answers a boatman of the Marivoel, who feels it working as it always has. Nothing on the summit decides between them, and nothing shows that the tremors follow from the Warm at all.
+The Bearer of the Crisis reads the Warm's Rod cooler than the oldest account of the Warm in Veshvaan's archive, and has told nobody. A kaan-sili's drawing of the Warm's warm patches, made last year, shows them smaller than the archive's oldest drawing. The Warm answers a boatman of the Marivoal, who feels it working as it always has. Nothing on the summit decides between them, and nothing shows that the tremors follow from the Warm at all.
 
 :::
 

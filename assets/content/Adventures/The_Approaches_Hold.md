@@ -89,7 +89,7 @@ The stakes are what the Council tells the island and the quay, whether the door 
 [[being-mahituatheil|Makithua Theiluori]], the Eldest Factor
 : The Eldest Factor of the House of Factors, who reckons every foreign hull that reaches the coast without a pilot good news for the quay.
 
-[[being-arovaelthein|Arovael Theinuvael]], Elder of the Sílhari Circle
+[[being-arovaelthein|Arovail Theinuvail]], Elder of the Sílhari Circle
 : A kaan-thari of [[place-thalari|The Sanctuary of Thal-ari]] who convenes the circle in small company and decides who reads which slab and who goes abroad.
 
 [[being-kulaneiavolut|Kulanei Avoluthei]], Elder of the Avoluthei
@@ -113,7 +113,7 @@ The stakes are what the Council tells the island and the quay, whether the door 
 [[being-kuethanireith|Kuethani Reithovani]], the kaan-vaar of a white stone
 : The custodian of [[place-reithovani|Reithovani]], whose fishing-stone has gone white and whose village will not say what she did over it.
 
-[[being-naometheinariv|Naomethei Narivothei]], the herb-woman
+[[being-naometheinariv|Naomithei Narivothei]], the herb-woman
 : The spring-stone of her village, [[place-narivothei|Narivothei]], has gone white and its spring runs muddy, and she wants the Council to answer the petition her Elder sent.
 
 The bodies
@@ -130,14 +130,14 @@ The frame follows the failing from the door inward, and each arc turns one stran
 5. **The crest.** At Kuomithei every hillside round the village has come down at least once in the rains and the slope under its grove-stone has not, and the Master of the Terraces wants to know why. The Keeper's House keeps its count there.
 6. **The Massif.** On the Massif a bondservant who rows the silkan across the lake says the Warm answers him and stands at the foot of the summit path at dawn, and a kaan-sili's fresh drawing of a work's warm patches does not lie over the archive's oldest drawing of them. [[scenario-walksend|The Walk's End]]{.show} plays this arc at the close of Veshvaan's Tenth-Year Walk, on the floor of [[place-itharisari|Ithari-sari]].
 
-The stone lifted comes first, because the frame begins at the door. The quay runs whenever the party is in Ilovanu. The gate comes before any arc inside the Ring for a party of outsiders, and an islander party walks in on its lineage's business without it. The Massif is for islanders, and no foreigner stands on it. A foreign crew plays [[scenario-walksend|The Walk's End]]{.show} in one of two ways: for one session the players take the parts of Kaliharans the crew has come to know, a Marivoel boat household for choice, or the crew stays at the port, hears a returning custodian's account of the last tending, and deals with what that account sets moving on the quay. Each arc moves the island whether or not the party finishes it.
+The stone lifted comes first, because the frame begins at the door. The quay runs whenever the party is in Ilovanu. The gate comes before any arc inside the Ring for a party of outsiders, and an islander party walks in on its lineage's business without it. The Massif is for islanders, and no foreigner stands on it. A foreign crew plays [[scenario-walksend|The Walk's End]]{.show} in one of two ways: for one session the players take the parts of Kaliharans the crew has come to know, a Marivoal boat household for choice, or the crew stays at the port, hears a returning custodian's account of the last tending, and deals with what that account sets moving on the quay. Each arc moves the island whether or not the party finishes it.
 
 ## Ways In {#ways-in}
 
 1. **Aboard a foreign hull.** The party arrives as crew, guards or factors on a spice ship, as in Kalihara Adventures, and its work is at the boundary.
 2. **For the House.** Makithua wants the voyages that come in without a pilot sworn to and the Warden's arguments learned before the Council sits.
 3. **For the Wardens.** Luathin wants outsiders who have no place in the corps: to watch a captain who offered a pilot coin, to bring an apprentice to Telvari before the custodians take her, or to bring a lost thing home quietly.
-4. **For the Sílhari Circle.** Arovael wants a foreign reader walked inland, passage abroad for a custodian, and the island's failing laid before the Council.
+4. **For the Sílhari Circle.** Arovail wants a foreign reader walked inland, passage abroad for a custodian, and the island's failing laid before the Council.
 5. **As islanders.** A party of Kaliharans meets the frame from inside: a household of a village whose stone has gone white, a child a work answers that the lineage does not hold, a pilot's apprentice, or a kaan-sili sent across the lake.
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
@@ -190,7 +190,7 @@ This frame says nothing of what any work is for or who made the works. [[doc-ith
 [[being-mahituatheil|Makithua Theiluori]]
 : _The House's View_ and _Cardamom Sold Forward_.
 
-[[being-arovaelthein|Arovael Theinuvael]]
+[[being-arovaelthein|Arovail Theinuvail]]
 : _The Magister's Buyer_ and _Passage for a Seeker_.
 
 [[being-kulaneiavolut|Kulanei Avoluthei]]
@@ -214,16 +214,16 @@ This frame says nothing of what any work is for or who made the works. [[doc-ith
 [[being-kuethanireith|Kuethani Reithovani]]
 : _The Rite Again_ and _Shutters on the Black Sand_.
 
-[[being-naometheinariv|Naomethei Narivothei]]
+[[being-naometheinariv|Naomithei Narivothei]]
 : _Mud_ and _The Poorer Village_.
 
 [[being-ilavorireikov|Ilavori Reikovael]]
 : _Lamps on the Piling Walk_ and _Whose Bondservant_.
 
-[[being-luarivaomaeth|Luarivao Maethukoa]]
+[[being-luarivaomaeth|Luarivao Maithukoa]]
 : _The Foot of the Path_ and _Rowing in Deepwater_.
 
-[[being-tharivoaithev|Tharivoa Ithevanoa]]
+[[being-tharivoaithev|Tharivoa Ithivanoa]]
 : _Two Drawings_ and _The Tools on the Walk_.
 
 [[being-avotharikoalu|Avothari Koaluthei]]
@@ -252,7 +252,7 @@ Korivani Vailukoa
 Makithua Theiluori
 : _Landfall Again_.
 
-Arovael Theinuvael
+Arovail Theinuvail
 : _A Reader Through the Pass_.
 
 Kulanei Avoluthei
@@ -276,16 +276,16 @@ Reivano Koamanei
 Kuethani Reithovani
 : _A Custodian to Inquire_.
 
-Naomethei Narivothei
+Naomithei Narivothei
 : _The First to Know_.
 
 Ilavori Reikovael
 : _Steadier at Night_.
 
-Luarivao Maethukoa
+Luarivao Maithukoa
 : _Working as It Always Has_.
 
-Tharivoa Ithevanoa
+Tharivoa Ithivanoa
 : _The Second Witness_.
 
 Avothari Koaluthei
@@ -300,7 +300,7 @@ Irivail Luakovan
 ### The Frame's Own Seeds
 
 1. _Veshvaan · Tending — The Slab Nobody Recites._ A kaan-thari sent to take [[miscgear-archiverubbing|rubbings]] of the first records at [[place-veshvaan|Veshvaan]] finds a slab whose marks call up no recitation in any keeper living. The silkan want it entered as lost, and the kaan-thari wants it entered as unread.
-2. _Veshvaan · Council — The Boats at the Landing._ [[being-luoritheiluak|Luorithei Luakovan]], the Convener, has called a council of the custodians at [[place-veshvaan|Veshvaan]] on a procedure of [[place-klhrestrrc|The Eastern Terraces]], and the lineage [Marivoel]{.name data-type="affiliation/lineage"} holds the boats at the eastern landing until every custodian named has crossed. [[being-avaelithkueth|Avaelith Kuethori]], the Elder of the Kuethori, whose work the council will not hear, has come down to the landing and wants a boat.
+2. _Veshvaan · Council — The Boats at the Landing._ [[being-luoritheiluak|Luorithei Luakovan]], the Convener, has called a council of the custodians at [[place-veshvaan|Veshvaan]] on a procedure of [[place-klhrestrrc|The Eastern Terraces]], and the lineage [Marivoal]{.name data-type="affiliation/lineage"} holds the boats at the eastern landing until every custodian named has crossed. [[being-avaelithkueth|Avaelith Kuethori]], the Elder of the Kuethori, whose work the council will not hear, has come down to the landing and wants a boat.
 3. _Veshvaan · Abroad — A Rubbing for Sale._ [[miscgear-archiverubbing|A rubbing of an archive plaque]] has been offered to a foreign scholar in the quarter at Ilovanu, and a rubbing is the only form in which a slab leaves the archive at [[place-veshvaan|Veshvaan]]. The silkan want to know whose hand made it before it leaves the island.
 4. _Ithorinu · Tending — Rain on the Hills._ The Wet-Turn falls harder on the hills above [[place-ithorianu|Ithorinu]] than on its shore, and the town's gardens are the first on the lake to dry. The lineage wants a walker to mark through one Wet-Turn where the rain falls, so that it can ask the custodians of [[place-mirthaan|Mirthaan]] a question they cannot answer with the procedure.
 5. _Ithorinu · Order — The Water-Carrier Answered._ A bondservant who carries water to the record hall at [[place-ithorianu|Ithorinu]] is answered by [[place-windstones|a wind-stone]] of the Ring and feels it working badly. The lineage wants her quiet, and [[being-ithavaokoath|Ithavao Koathevoi]], the Master of the Terraces, wants to hear what she feels.

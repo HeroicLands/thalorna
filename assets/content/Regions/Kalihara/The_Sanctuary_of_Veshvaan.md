@@ -27,7 +27,7 @@ Veshvaan also keeps the island's count of years. Each sanctuary counts in [Tenth
 
 ## The Holding
 
-The Massif and its shores are held by the lineage [Marivoel]{.name data-type="affiliation/lineage"} (warm stone), named for the mount, whose households keep the landings, the boats and the gardens below the sanctuary. The sanctuary itself is the custodians'. The kaan-sili in training at Veshvaan come from every lineage of the island, and a child chosen for it crosses the lake and lives on the Massif for years.
+The Massif and its shores are held by the lineage [Marivoal]{.name data-type="affiliation/lineage"} (warm stone), named for the mount, whose households keep the landings, the boats and the gardens below the sanctuary. The sanctuary itself is the custodians'. The kaan-sili in training at Veshvaan come from every lineage of the island, and a child chosen for it crosses the lake and lives on the Massif for years.
 
 ## What Is Seen from It
 
@@ -35,7 +35,7 @@ From the sanctuary's terraces the whole of [[place-klhrbowl|the Bowl]] lies roun
 
 ## The Cost of Reaching It
 
-Veshvaan is reached only by water, half a day by boat from the eastern shore, and the boats are the Marivoel's. Nobody lands without the custodians' leave, and the custodians give it for teaching, for the councils they convene and for little else. No foreigner has visited Veshvaan, and most Kaliharans see it only across the water.
+Veshvaan is reached only by water, half a day by boat from the eastern shore, and the boats are the Marivoal's. Nobody lands without the custodians' leave, and the custodians give it for teaching, for the councils they convene and for little else. No foreigner has visited Veshvaan, and most Kaliharans see it only across the water.
 
 ## The Present {#present}
 

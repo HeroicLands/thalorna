@@ -1,6 +1,6 @@
 ---
 shortcode: avunetheithei
-name: {full: Avunethei Theilavori, en: [Keeper Avunethei]}
+name: {full: Avunithei Theilavori, en: [Keeper Avunithei]}
 type: being
 subType: npc
 description: "The Keeper of the Agreements of Theivao, a man of the Theilavori who holds the west-coast assembly's record word for word, including each turning's grounds, which are the first thing it forgets."
@@ -38,13 +38,13 @@ data:
 
 # Appearance {#appearance}
 
-Avunethei Theilavori is a 62-year-old man who stands 5'8" tall with a light build. He has tawny, smooth and wrinkled skin, gray hair cut short, and dark brown eyes in an oval face. He closes his eyes before he begins to recite and opens them at the last word.
+Avunithei Theilavori is a 62-year-old man who stands 5'8" tall with a light build. He has tawny, smooth and wrinkled skin, gray hair cut short, and dark brown eyes in an oval face. He closes his eyes before he begins to recite and opens them at the last word.
 
 # Dossier {#dossier}
 
 **Age 62. Keeper of the Agreements of Theivao. Wants the grounds settled each turning kept as exactly as the permanent agreements.**
 
-Avunethei Theilavori is the Keeper of the Agreements of [[affiliation-theivao|Theivao]]. The assembly named him by agreement and keeps him until it names another. He holds every agreement word for word, and because the district settles its fishing grounds anew each turning, the greater part of what he holds is an agreement that lasted half a year.
+Avunithei Theilavori is the Keeper of the Agreements of [[affiliation-theivao|Theivao]]. The assembly named him by agreement and keeps him until it names another. He holds every agreement word for word, and because the district settles its fishing grounds anew each turning, the greater part of what he holds is an agreement that lasted half a year.
 
 ## Background
 
@@ -56,7 +56,7 @@ Each turning he recites the grounds as they stood and the grounds as they were s
 
 ### Personality
 
-Avunethei is courteous, absent-minded in everything but the record and shy with strangers.
+Avunithei is courteous, absent-minded in everything but the record and shy with strangers.
 
 ### Motivation
 
@@ -74,7 +74,7 @@ He is uneasy speaking outside the hall, and a stranger who stops him in the stre
 
 ### Companions
 
-- [[being-naeluvaothein|Naeluvao Theinuvael]]: the Speaker, to whom he recites before each turning.
+- [[being-naeluvaothein|Nailuvao Theinuvail]]: the Speaker, to whom he recites before each turning.
 
 ### Patrons
 
@@ -86,9 +86,9 @@ None.
 
 ### Affiliations
 
-- **[[affiliation-theivao|Theivao]]**: Avunethei is a Delegate and holds the office of Keeper of the Agreements.
+- **[[affiliation-theivao|Theivao]]**: Avunithei is a Delegate and holds the office of Keeper of the Agreements.
 - **[[affiliation-kalihara|Kalihara]]**: he is an Islander of the lineage [Theilavori]{.name data-type="affiliation/lineage"}.
 
 ## Plot Hooks
 
-1. _Kalorakaan · Order — The Line of the Water._ Avunethei has noticed that the grounds move in one direction year on year. He wants someone to plot them against the current-stones of [[place-thalari|Thal-ari]], to learn whether the water follows the stones. [Plotted against the tending records of Thal-ari, the grounds move away from the current-stones that run intermittently and hold beside those that run true. The plot shows where the water goes and not why, and the custodians of Thal-ari will not hear it recited in their hall. Avunethei must decide whether to recite it in the assembly, where [[being-arovaelthein|Arovael Theinuvael]] is heard first on any matter touching a work.]{.secret}
+1. _Kalorakaan · Order — The Line of the Water._ Avunithei has noticed that the grounds move in one direction year on year. He wants someone to plot them against the current-stones of [[place-thalari|Thal-ari]], to learn whether the water follows the stones. [Plotted against the tending records of Thal-ari, the grounds move away from the current-stones that run intermittently and hold beside those that run true. The plot shows where the water goes and not why, and the custodians of Thal-ari will not hear it recited in their hall. Avunithei must decide whether to recite it in the assembly, where [[being-arovaelthein|Arovail Theinuvail]] is heard first on any matter touching a work.]{.secret}

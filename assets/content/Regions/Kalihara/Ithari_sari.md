@@ -28,11 +28,11 @@ There is no inside. A person stands on the floor as on a threshing floor, and it
 
 The procedure of Ithari-sari is the longest in the archive. A silkan of Veshvaan walks the floor at dawn every day of the year, in a figure that crosses it from rim to rim many times and lays a hand on it at set places, and the walk takes the whole of the morning. No kaan-sili tends it alone, and no custodian below the rank of kaan-thari walks it at all.
 
-Every [Tenth-Year Walk]{.name data-type="lore/custom"} ends here. When the senior custodians of a sanctuary have walked to every work of their region, they cross the lake in the boats of the lineage [Marivoel]{.name data-type="affiliation/lineage"}, climb to the shoulder, and tend Ithari-sari together before they disperse. The custodians call that tending the last tending of the Walk. It is a different thing from the [Rite of Last Tending]{.name data-type="lore/custom"}, which is spoken only over a dead work. Confusing the two is an error the custodians correct at once.
+Every [Tenth-Year Walk]{.name data-type="lore/custom"} ends here. When the senior custodians of a sanctuary have walked to every work of their region, they cross the lake in the boats of the lineage [Marivoal]{.name data-type="affiliation/lineage"}, climb to the shoulder, and tend Ithari-sari together before they disperse. The custodians call that tending the last tending of the Walk. It is a different thing from the [Rite of Last Tending]{.name data-type="lore/custom"}, which is spoken only over a dead work. Confusing the two is an error the custodians correct at once.
 
 ## Who Is There {#who-is-there}
 
-The silkan of Veshvaan tend the floor, and the Marivoel keep the path to it from the landings. Between dawn and the end of the morning nobody else sets foot on it. In the afternoons the kaan-sili in training at Veshvaan are brought to stand at the rim and watch the floor, which is the first watching most of them are set: a whole afternoon of looking at a work that does nothing, with an account of it to hold afterward.
+The silkan of Veshvaan tend the floor, and the Marivoal keep the path to it from the landings. Between dawn and the end of the morning nobody else sets foot on it. In the afternoons the kaan-sili in training at Veshvaan are brought to stand at the rim and watch the floor, which is the first watching most of them are set: a whole afternoon of looking at a work that does nothing, with an account of it to hold afterward.
 
 ## The Present {#present}
 
@@ -50,7 +50,7 @@ The shoulder looks west. Below it the lake runs out to [[place-klhrdpfrst|the De
 
 ## The Cost of Reaching It
 
-Ithari-sari is reached the way Veshvaan is: by water, half a day in the Marivoel's boats from the eastern shore, and only with the custodians' leave, then an hour's climb along the shoulder from the landing below the sanctuary. No foreigner has stood on it.
+Ithari-sari is reached the way Veshvaan is: by water, half a day in the Marivoal's boats from the eastern shore, and only with the custodians' leave, then an hour's climb along the shoulder from the landing below the sanctuary. No foreigner has stood on it.
 
 ## See Also {#see-also}
 

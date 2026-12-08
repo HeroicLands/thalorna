@@ -267,13 +267,13 @@ data:
       population: {actual: 810}
       market: local
       notes: "Red Earth. A terrace village holding and working the red terraces it is named for, counted with its households. The stone of the red terraces has gone white, and a custodian of Mirthaan has said the Last Tending over it. Its market is Mavuranu."
-    - settlement: Naelithuri
+    - settlement: Nailithuri
       polity: affiliation-morakaan
       location: place-klhrestrrc
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Naelithuri
+      holder: the lineage Nailithuri
       population: {actual: 690}
       market: local
       notes: "Tall Fern. A village holding and tending the fern gully it is named for, counted with its households. The stone of the gully has gone white, and a custodian of Mirthaan has said the Last Tending over it. Its market is Mavuranu."
@@ -287,13 +287,13 @@ data:
       population: {actual: 730}
       market: local
       notes: "Bright Canopy. A village holding and tending the grove it is named for, counted with its households. The stone of the grove has gone white, and a custodian of Mirthaan has said the Last Tending over it. Its market is Mavuranu."
-    - settlement: Tavunithei
+    - settlement: Thavunithei
       polity: affiliation-morakaan
       location: place-klhrestrrc
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Tavunithei
+      holder: the lineage Thavunithei
       population: {actual: 610}
       market: local
       notes: "Bird Call. A village holding and tending the nesting reeds it is named for, counted with its households. The stone of the reeds has gone white, and a custodian of Mirthaan has said the Last Tending over it. Its market is Mavuranu."
@@ -387,13 +387,13 @@ data:
       population: {actual: 810}
       market: local
       notes: "Green Root. A village of the Eastern Terraces holding the green root beds it is named for, where it grows its root crops in the wet soil below the stone. Its market is Korunei."
-    - settlement: Marivoel
+    - settlement: Marivoal
       polity: affiliation-morakaan
       location: place-klhrmassif
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Marivoel
+      holder: the lineage Marivoal
       population: {actual: 420}
       market: local
       notes: "Warm Stone. The households of the Massif and its shores below the sanctuary of Veshvaan, named for the mount. They keep the landings, the boats and the gardens, and carry the custodians across the lake. Its market is Murilao."
@@ -477,16 +477,16 @@ data:
       population: {actual: 750}
       market: local
       notes: "Old Vine. The lineage village of the old vine it is named for, counted with its households; the lineage of the Mirthaan custodian Tavaelith Reiluvao. Its market is Sarinoa."
-    - settlement: Ithevanoa
+    - settlement: Ithivanoa
       polity: affiliation-morakaan
       location: place-klhrestrrc
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Ithevanoa
+      holder: the lineage Ithivanoa
       population: {actual: 750}
       market: local
-      notes: "Mossy Stone. The lineage village of the mossy stone it is named for, counted with its households; the lineage of the Mirthaan custodian Koatheni Ithevanoa. Its market is Sarinoa."
+      notes: "Mossy Stone. The lineage village of the mossy stone it is named for, counted with its households; the lineage of the Mirthaan custodian Koathini Ithivanoa. Its market is Sarinoa."
     - settlement: Avonithei
       polity: affiliation-morakaan
       location: place-klhrestrrc

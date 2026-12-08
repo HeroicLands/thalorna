@@ -83,7 +83,7 @@ None. The Voice answers to the custodians who sent her.
 
 ### Enemies
 
-- [[being-arovaelthein|Arovael Theinuvael]]: the Elder of the Sílhari Circle, who holds that kaan-vaar has failed.
+- [[being-arovaelthein|Arovail Theinuvail]]: the Elder of the Sílhari Circle, who holds that kaan-vaar has failed.
 
 ### Affiliations
 

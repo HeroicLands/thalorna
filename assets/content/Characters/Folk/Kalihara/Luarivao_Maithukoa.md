@@ -1,9 +1,9 @@
 ---
 shortcode: luarivaomaeth
-name: {full: Luarivao Maethukoa, en: [Luarivao the Boatman]}
+name: {full: Luarivao Maithukoa, en: [Luarivao the Boatman]}
 type: being
 subType: npc
-description: "A bondservant boatman of the Marivoel who rows the silkan across the Bowl Lake to Veshvaan, whom the Warm answers, and who stands at the foot of the summit path at dawn asking to climb it."
+description: "A bondservant boatman of the Marivoal who rows the silkan across the Bowl Lake to Veshvaan, whom the Warm answers, and who stands at the foot of the summit path at dawn asking to climb it."
 tags: []
 data:
   icon: icon-person
@@ -39,13 +39,13 @@ data:
 
 # Appearance {#appearance}
 
-Luarivao Maethukoa is a 52-year-old man who stands 5'9" tall with a heavy build. He has dark brown, weathered and sun-darkened skin, graying black hair tied back, and brown eyes under a heavy brow in a broad face. Both palms are callused like horn from the oar, and his shoulders are a rower's.
+Luarivao Maithukoa is a 52-year-old man who stands 5'9" tall with a heavy build. He has dark brown, weathered and sun-darkened skin, graying black hair tied back, and brown eyes under a heavy brow in a broad face. Both palms are callused like horn from the oar, and his shoulders are a rower's.
 
 # Dossier {#dossier}
 
-**Age 52. Bondservant boatman of the Marivoel. Wants to stand by the Warm once, and wants to know why it answers him.**
+**Age 52. Bondservant boatman of the Marivoal. Wants to stand by the Warm once, and wants to know why it answers him.**
 
-Luarivao Maethukoa is a bondservant held in service to the lineage [Marivoel]{.name data-type="affiliation/lineage"}, which holds [[place-klhrmassif|the Massif]] and keeps the landings and the boats of [[place-veshvaan|Veshvaan]]. He has rowed the custodians across [[place-klhrlake|the Bowl Lake]] for thirty years, half a day each way from the eastern shore, and he sleeps at the Marivoel's landing below the sanctuary. He was born of the [Maethukoa]{.name data-type="affiliation/lineage"} on the forest shore and came into the Marivoel's service as a boy.
+Luarivao Maithukoa is a bondservant held in service to the lineage [Marivoal]{.name data-type="affiliation/lineage"}, which holds [[place-klhrmassif|the Massif]] and keeps the landings and the boats of [[place-veshvaan|Veshvaan]]. He has rowed the custodians across [[place-klhrlake|the Bowl Lake]] for thirty years, half a day each way from the eastern shore, and he sleeps at the Marivoal's landing below the sanctuary. He was born of the [Maithukoa]{.name data-type="affiliation/lineage"} on the forest shore and came into the Marivoal's service as a boy.
 
 ## Background
 
@@ -65,22 +65,22 @@ He wants to stand beside the Warm once, with his hand on it, and say aloud that 
 
 ### Strengths
 
-He knows the lake's weather, its landings and the deep water round the Massif better than any custodian, and he can take a boat across in a storm the Marivoel's own households turn back from. Every silkan of Veshvaan has sat in his boat.
+He knows the lake's weather, its landings and the deep water round the Massif better than any custodian, and he can take a boat across in a storm the Marivoal's own households turn back from. Every silkan of Veshvaan has sat in his boat.
 
 ### Weaknesses
 
-He is a bondservant asking for a thing the order of standing does not give, and he will not stop asking. His stubbornness is beginning to cost the Marivoel household he serves.
+He is a bondservant asking for a thing the order of standing does not give, and he will not stop asking. His stubbornness is beginning to cost the Marivoal household he serves.
 
 ## Social
 
 ### Companions
 
-- The Marivoel boat households of the landing, and the kaan-sili he ferries.
+- The Marivoal boat households of the landing, and the kaan-sili he ferries.
 - [[being-reivanokoamn|Reivano Koamanei]], the Bearer of the Crisis, whom he has rowed across the lake more times than either can count.
 
 ### Patrons
 
-None. The Marivoel household he serves tolerates his dawn vigil and does not support it.
+None. The Marivoal household he serves tolerates his dawn vigil and does not support it.
 
 ### Enemies
 
@@ -88,13 +88,13 @@ None.
 
 ### Affiliations
 
-- **[[affiliation-kalihara|Kalihara]]**: Luarivao is a Bondservant, held in service to the Marivoel.
+- **[[affiliation-kalihara|Kalihara]]**: Luarivao is a Bondservant, held in service to the Marivoal.
 - **[[affiliation-tharivaan|Thári-vaan]]**: he keeps the Three Observances as a Lay Kaliharan.
 
 ## Plot Hooks
 
-1. _Veshvaan · Order — The Foot of the Path._ Luarivao has asked, through the Marivoel, to be taken up the summit path once at dawn, and the silkan have neither refused nor answered. The household he serves wants someone to carry the question to [[being-reivanokoamn|Reivano Koamanei]], the Bearer of the Crisis, who sat in Luarivao's boat on the morning the Ring trembled.
-2. _Veshvaan · Tending — Rowing in Deepwater._ A council of the custodians has been called at [[place-veshvaan|Veshvaan]] in the middle of Deepwater, when no Marivoel boat crosses, and a kaan-thari from [[place-mirthaan|Mirthaan]] must be on the Massif in three days. Luarivao will row her if someone sits in the bow and bails.
+1. _Veshvaan · Order — The Foot of the Path._ Luarivao has asked, through the Marivoal, to be taken up the summit path once at dawn, and the silkan have neither refused nor answered. The household he serves wants someone to carry the question to [[being-reivanokoamn|Reivano Koamanei]], the Bearer of the Crisis, who sat in Luarivao's boat on the morning the Ring trembled.
+2. _Veshvaan · Tending — Rowing in Deepwater._ A council of the custodians has been called at [[place-veshvaan|Veshvaan]] in the middle of Deepwater, when no Marivoal boat crosses, and a kaan-thari from [[place-mirthaan|Mirthaan]] must be on the Massif in three days. Luarivao will row her if someone sits in the bow and bails.
 
 :::secret
 

@@ -75,7 +75,7 @@ He avoids saying where an agreement does not reach, because a Keeper who names a
 
 ### Companions
 
-- [[being-maelithoaithe|Maelithoa Ithevanoa]]: the Speaker, for whom he recites before a ration is set.
+- [[being-maelithoaithe|Mailithoa Ithivanoa]]: the Speaker, for whom he recites before a ration is set.
 - [[being-thaelaniithr|Thaelani Ithorinu]]: the Speaker for the Island, who keeps the Council's record at the same village.
 
 ### Patrons

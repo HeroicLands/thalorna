@@ -17,11 +17,11 @@ sohl:
 
 ## Overview {#overview}
 
-The Warm's Rod is a living held stone (_kaan-sul_) of [[place-sulvaan|the Warm]]: a rod of [[lore-itharisul|ithasul]] a forearm long and a thumb thick, gray and giving like the work it belongs to. The Bearer of the Crisis carries it, and the [lineage Marivoel]{.name data-type="affiliation/lineage"}, which holds [[place-klhrmassif|the Massif]], keeps it at [[place-veshvaan|Veshvaan]] from one Bearer to the next.
+The Warm's Rod is a living held stone (_kaan-sul_) of [[place-sulvaan|the Warm]]: a rod of [[lore-itharisul|ithasul]] a forearm long and a thumb thick, gray and giving like the work it belongs to. The Bearer of the Crisis carries it, and the [lineage Marivoal]{.name data-type="affiliation/lineage"}, which holds [[place-klhrmassif|the Massif]], keeps it at [[place-veshvaan|Veshvaan]] from one Bearer to the next.
 
 ## Who Holds It {#who-holds-it}
 
-The Bearer of the Crisis carries it for the lineage Marivoel, and it lies at [[place-veshvaan|Veshvaan]] between one Bearer and the next. No other hand holds it.
+The Bearer of the Crisis carries it for the lineage Marivoal, and it lies at [[place-veshvaan|Veshvaan]] between one Bearer and the next. No other hand holds it.
 
 ## What It Does {#what-it-does}
 
@@ -35,12 +35,12 @@ Set against the oldest account of the Warm in the archive at Veshvaan, the rod r
 
 ### When Its Work Goes Dark
 
-If the Warm stops, the rod goes cold in the hand and stays cold, looking and giving as it always has. If the Warm goes white, the rod is a dead held stone from that day: bone-white and hard, with none of its give. The lineage Marivoel gives it up to the sanctuary at Veshvaan, where it is kept with the other dead held stones.
+If the Warm stops, the rod goes cold in the hand and stays cold, looking and giving as it always has. If the Warm goes white, the rod is a dead held stone from that day: bone-white and hard, with none of its give. The lineage Marivoal gives it up to the sanctuary at Veshvaan, where it is kept with the other dead held stones.
 
 ## Who Wants It {#who-wants-it}
 
 - **The Bearer of the Crisis** wants it kept in the lineage's hands.
-- **The lineage Marivoel** wants it kept at Veshvaan from one Bearer to the next.
+- **The lineage Marivoal** wants it kept at Veshvaan from one Bearer to the next.
 - **The custodians of [[affiliation-tharivaan|Thári-vaan]]** keep the office of the Bearer and the sanctuary where the rod is kept.
 
 ## See Also {#see-also}

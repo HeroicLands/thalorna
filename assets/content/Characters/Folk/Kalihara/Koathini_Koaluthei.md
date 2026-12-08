@@ -1,6 +1,6 @@
 ---
 shortcode: koathenikoalu
-name: {full: Koatheni Koaluthei, en: [Delegate Koatheni]}
+name: {full: Koathini Koaluthei, en: [Delegate Koathini]}
 type: being
 subType: npc
 description: "A delegate of Mavuranu in the terrace assembly, a tending-song teacher of the Koaluthei who speaks for the town where the return of the rains is kept at Wet-Turn."
@@ -38,13 +38,13 @@ data:
 
 # Appearance {#appearance}
 
-Koatheni Koaluthei is a 41-year-old woman who stands 5'5" tall with a light build. She has brown, clear skin, black hair worn long, and brown eyes in a heart face. She has a clear, low singing voice that she uses to quiet a hall, and she hums under her breath while others speak.
+Koathini Koaluthei is a 41-year-old woman who stands 5'5" tall with a light build. She has brown, clear skin, black hair worn long, and brown eyes in a heart face. She has a clear, low singing voice that she uses to quiet a hall, and she hums under her breath while others speak.
 
 # Dossier {#dossier}
 
 **Age 41. Delegate of Mavuranu. Wants the return of the rains kept on its day as always, in a dry year as in a wet.**
 
-Koatheni Koaluthei is one of the two delegates of [Mavuranu]{.name data-type="place/settlement"} in the assembly of [[affiliation-morakaan|Morakaan]]. The town's households named her at Dry-Turn for one year. She speaks for the town in Mirthaan's valley, where the households keep the return of the rains at Wet-Turn.
+Koathini Koaluthei is one of the two delegates of [Mavuranu]{.name data-type="place/settlement"} in the assembly of [[affiliation-morakaan|Morakaan]]. The town's households named her at Dry-Turn for one year. She speaks for the town in Mirthaan's valley, where the households keep the return of the rains at Wet-Turn.
 
 ## Background
 
@@ -54,7 +54,7 @@ She teaches the town's children the tending songs of their lineages' stones, as 
 
 ### Personality
 
-Koatheni is warm, firm and not easily moved.
+Koathini is warm, firm and not easily moved.
 
 ### Motivation
 
@@ -84,9 +84,9 @@ None.
 
 ### Affiliations
 
-- **[[affiliation-morakaan|Morakaan]]**: Koatheni is a Household and holds the office of Delegate of a Town for Mavuranu.
+- **[[affiliation-morakaan|Morakaan]]**: Koathini is a Household and holds the office of Delegate of a Town for Mavuranu.
 - **[[affiliation-kalihara|Kalihara]]**: she is an Islander of the lineage [Koaluthei]{.name data-type="affiliation/lineage"}.
 
 ## Plot Hooks
 
-1. _Mavuranu · Tending — The Song Unanswered._ A song of the valley that always brought an answer has stopped bringing one. Koatheni wants a listener who knows no lineage's songs to sit through it with her and say what changed. [Nothing in the song has changed. The stone it is sung to has begun to work badly and answers at some dawns and not at others; a listener who stays three dawns hears it answered once. The town keeps the rains on one dawn only, and singing on three is a change Koatheni has always refused.]{.secret}
+1. _Mavuranu · Tending — The Song Unanswered._ A song of the valley that always brought an answer has stopped bringing one. Koathini wants a listener who knows no lineage's songs to sit through it with her and say what changed. [Nothing in the song has changed. The stone it is sung to has begun to work badly and answers at some dawns and not at others; a listener who stays three dawns hears it answered once. The town keeps the rains on one dawn only, and singing on three is a change Koathini has always refused.]{.secret}

@@ -3,7 +3,7 @@ shortcode: narukaan
 name: {full: Narukaan}
 type: place
 subType: settlement
-description: "On the northern lake shore beside the Kuathivel's oldest stand."
+description: "On the northern lake shore beside the Kuathivil's oldest stand."
 tags: [city, market]
 data:
   demonym: null
@@ -18,12 +18,12 @@ data:
   packFolder: kalihara
   government: luorei
   culture: kaliharanclt
-  notes: "On the northern lake shore beside the Kuathivel's oldest stand."
+  notes: "On the northern lake shore beside the Kuathivil's oldest stand."
 ---
 
 ## Overview {#overview}
 
-Narukaan is the great town of the forest. It stands on the northern shore of [[place-klhrlake|the Bowl Lake]], where the canopy of [[place-klhrdpfrst|the Deep Forest]] comes down to the reed-beds beside the oldest stand of the [Kuathivel]{.name data-type="affiliation/lineage"}, and fourteen thousand people live in it, under the trees and on the water. The Kaliharans call it _narukaan_ (the keeping of the voice), because the forest lineages, who keep no road through their reaches, come here to be heard: it is the hunters' market of the Bowl and the seat of the district of [[affiliation-luorei|Luorei]] in [[affiliation-kalihara|Kalihara]], and Luorei's assembly meets on its landing.
+Narukaan is the great town of the forest. It stands on the northern shore of [[place-klhrlake|the Bowl Lake]], where the canopy of [[place-klhrdpfrst|the Deep Forest]] comes down to the reed-beds beside the oldest stand of the [Kuathivil]{.name data-type="affiliation/lineage"}, and fourteen thousand people live in it, under the trees and on the water. The Kaliharans call it _narukaan_ (the keeping of the voice), because the forest lineages, who keep no road through their reaches, come here to be heard: it is the hunters' market of the Bowl and the seat of the district of [[affiliation-luorei|Luorei]] in [[affiliation-kalihara|Kalihara]], and Luorei's assembly meets on its landing.
 
 ## Arriving {#arriving}
 
@@ -33,9 +33,9 @@ The town is half on stilts. Its houses stand on posts among the reeds and on pla
 
 ## The Rising Water {#present}
 
-The lake stands higher than it did, and Narukaan is built on its margin. The landing deck has been raised twice in living memory and floods again in the rains; the reed-beds below the town have gone under, and the [[being-rdhrn|Reed Heron]] colonies that nested there have moved up the shore. The reed-cutters of [Ulinoa]{.name data-type="place/settlement"} to the west bring less to market each year, and the households on the lowest posts have begun to build again higher in the trees, in forest the Kuathivel hold and must agree to give.
+The lake stands higher than it did, and Narukaan is built on its margin. The landing deck has been raised twice in living memory and floods again in the rains; the reed-beds below the town have gone under, and the [[being-rdhrn|Reed Heron]] colonies that nested there have moved up the shore. The reed-cutters of [Ulinoa]{.name data-type="place/settlement"} to the west bring less to market each year, and the households on the lowest posts have begun to build again higher in the trees, in forest the Kuathivil hold and must agree to give.
 
-The harder matter before Luorei's assembly is [[place-narivothei|Narivothei]]. The village's spring-stone has gone bone-white and hard, its spring runs brown after rain, and the lineages round it reckon it poorer; the Council has sent no custodian in answer to its Elder's petition. The village still draws its ordinary measure from the common granary under the agreement on the valley road. Narivothei's delegate has asked the assembly to share grain and labor beyond that measure, as it would after a storm, and two forest lineages speak against sharing with a village whose work has died and whose standing has gone with it. No agreement has formed, and the Speaker of Luorei must decide whether to carry the matter to the Meeting of Speakers at [[place-ithorianu|Ithorinu]] without one. The Market-Warden of Narukaan, [[being-oruaneikuath|Oruanei Kuathivel]], trades with Narivothei's households on the landing as with anyone, and the forest lineages have noticed.
+The harder matter before Luorei's assembly is [[place-narivothei|Narivothei]]. The village's spring-stone has gone bone-white and hard, its spring runs brown after rain, and the lineages round it reckon it poorer; the Council has sent no custodian in answer to its Elder's petition. The village still draws its ordinary measure from the common granary under the agreement on the valley road. Narivothei's delegate has asked the assembly to share grain and labor beyond that measure, as it would after a storm, and two forest lineages speak against sharing with a village whose work has died and whose standing has gone with it. No agreement has formed, and the Speaker of Luorei must decide whether to carry the matter to the Meeting of Speakers at [[place-ithorianu|Ithorinu]] without one. The Market-Warden of Narukaan, [[being-oruaneikuath|Oruanei Kuathivil]], trades with Narivothei's households on the landing as with anyone, and the forest lineages have noticed.
 
 ## Order and Law {#order-and-law}
 
@@ -53,7 +53,7 @@ The forest lineages keep the Three Observances by their reaches: each household 
 
 ## History {#history}
 
-The Keeper's recitation holds that the Kuathivel, eldest of the forest lineages, kept their oldest stand on this shore before there was a town, and that the other forest lineages came to its edge to trade with the boats of the eastern shore, which could come no farther than the reeds. The landing was built for those boats. The town grew on posts round it, the assembly of Luorei came to meet on it, and the Kuathivel hold the forest round the town as they hold their stand, while the town's households hold the town.
+The Keeper's recitation holds that the Kuathivil, eldest of the forest lineages, kept their oldest stand on this shore before there was a town, and that the other forest lineages came to its edge to trade with the boats of the eastern shore, which could come no farther than the reeds. The landing was built for those boats. The town grew on posts round it, the assembly of Luorei came to meet on it, and the Kuathivil hold the forest round the town as they hold their stand, while the town's households hold the town.
 
 ## See Also {#see-also}
 
@@ -69,5 +69,5 @@ The Keeper's recitation holds that the Kuathivel, eldest of the forest lineages,
 [[place-narivothei|Narivothei]]
 : the spring village whose matter is before the assembly
 
-[[being-oruaneikuath|Oruanei Kuathivel]]
+[[being-oruaneikuath|Oruanei Kuathivil]]
 : the Market-Warden of Narukaan

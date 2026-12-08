@@ -107,26 +107,26 @@ data:
       population: {actual: 8000}
       market: regional
       notes: "The reed-cutters' market of the north-western lake shore."
-    - settlement: Kuathivel
+    - settlement: Kuathivil
       polity: affiliation-luorei
       location: place-klhrdpfrst
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Kuathivel
+      holder: the lineage Kuathivil
       population: {actual: 500}
       market: local
       notes: "Deep Forest. The eldest of the forest lineages, holding the oldest stand of the Deep Forest on the northern shore of the lake. It lives by hunting and gathering, keeps an account of what it takes, and leads a traveler along its own paths to the next reach. Its market is Narukaan."
-    - settlement: Maethukoa
+    - settlement: Maithukoa
       polity: affiliation-luorei
       location: place-klhrdpfrst
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Maethukoa
+      holder: the lineage Maithukoa
       population: {actual: 460}
       market: local
-      notes: "Wild Orchid. A forest lineage holding a reach of the Deep Forest between the Kuathivel's stand and the Ring. It lives by hunting and gathering, and leads a traveler through its reach to the next. Its market is Narukaan."
+      notes: "Wild Orchid. A forest lineage holding a reach of the Deep Forest between the Kuathivil's stand and the Ring. It lives by hunting and gathering, and leads a traveler through its reach to the next. Its market is Narukaan."
     - settlement: Ithavael
       polity: affiliation-luorei
       location: place-klhrlake
@@ -459,7 +459,7 @@ sohl: {system: {commonSkills: [kalihrlng, valtarlng]}}
 
 Luorei (_luorei_, "the canopy") is one of the six districts of [[affiliation-kalihara|Kalihara]]. It holds the western and northern Bowl: [[place-klhrdpfrst|the Deep Forest]], unbroken from the shore to the Ring, the northern and western shores of [[place-klhrlake|the Bowl Lake]], and the inner face of the northern and western Ring with its spring valleys. It is forest country, where the lineages take what the Whole can spare and keep what they take in their accounts, and where the paths from one reach to the next belong to the lineages that hold them.
 
-The district is its villages: the lineage villages of the forest, the lake shores and the spring valleys, six market towns, and the hamlets and farms around every town. Its assembly meets at [[place-narukaan|Narukaan]], on the northern lake shore beside the oldest stand of the [Kuathivel]{.name data-type="affiliation/lineage"}.
+The district is its villages: the lineage villages of the forest, the lake shores and the spring valleys, six market towns, and the hamlets and farms around every town. Its assembly meets at [[place-narukaan|Narukaan]], on the northern lake shore beside the oldest stand of the [Kuathivil]{.name data-type="affiliation/lineage"}.
 
 ## The Assembly {#how-it-is-ruled}
 
@@ -480,7 +480,7 @@ The road from [[place-klhrwstsddl|the Western Saddle]] ends at the forest's edge
 Each market town is larger than any village and belongs to no lineage; its households hold it, and the district names it among its own. Each is the market of the lineage villages around it and of the hamlets that bring their goods to it.
 
 [[place-narukaan|Narukaan]]
-: on the northern lake shore beside the Kuathivel's oldest stand, the hunters' market; the seat of the assembly, and the market of [Kuathivel]{.name data-type="place/settlement"} and [Maethukoa]{.name data-type="place/settlement"}
+: on the northern lake shore beside the Kuathivil's oldest stand, the hunters' market; the seat of the assembly, and the market of [Kuathivil]{.name data-type="place/settlement"} and [Maithukoa]{.name data-type="place/settlement"}
 
 [Nalusari]{.name data-type="place/settlement"}
 : on the western lake shore where the forest paths from the Saddle come down to the water; the guides' town
@@ -505,7 +505,7 @@ Luorei's history is what its Keeper of the Agreements recites: every agreement t
 
 ## Relations {#relations}
 
-Luorei is [[affiliation-kalihara|Kalihara]]'s and answers to the Council through the Elders of its lineages, who sit there for the land they hold; a matter of the district reaches the Council in their voices and never as the district's demand. Once a year, at Stillwater, its Speaker sits with the other five at [[place-ithorianu|Ithorinu]] in the Meeting of Speakers. The Western Saddle joins it to [[affiliation-theivao|Theivao]]: the [Theinuvael]{.name data-type="affiliation/lineage"} of that district bring a traveler to the crest, and a forest lineage of Luorei takes him on. Across the lake lie the terraces of [[affiliation-morakaan|Morakaan]] and [[affiliation-kulanoa|Kulanoa]], reached by boat.
+Luorei is [[affiliation-kalihara|Kalihara]]'s and answers to the Council through the Elders of its lineages, who sit there for the land they hold; a matter of the district reaches the Council in their voices and never as the district's demand. Once a year, at Stillwater, its Speaker sits with the other five at [[place-ithorianu|Ithorinu]] in the Meeting of Speakers. The Western Saddle joins it to [[affiliation-theivao|Theivao]]: the [Theinuvail]{.name data-type="affiliation/lineage"} of that district bring a traveler to the crest, and a forest lineage of Luorei takes him on. Across the lake lie the terraces of [[affiliation-morakaan|Morakaan]] and [[affiliation-kulanoa|Kulanoa]], reached by boat.
 
 ## See Also {#see-also}
 

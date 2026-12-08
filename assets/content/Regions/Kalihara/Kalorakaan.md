@@ -27,7 +27,7 @@ Kalorakaan is the town of the harder coast. It stands on the west of [[affiliati
 
 ## Arriving {#arriving}
 
-No foreign hull comes to the west coast: it has no port, the reefs run the whole length of it, and the island lets the world touch it only at its ports. You reach Kalorakaan on foot, along the coast paths from the fishing villages of the north or down the saddle road from the crest, and the [Theinuvael]{.name data-type="affiliation/lineage"} who keep the road ask your lineage before you are off the slopes.
+No foreign hull comes to the west coast: it has no port, the reefs run the whole length of it, and the island lets the world touch it only at its ports. You reach Kalorakaan on foot, along the coast paths from the fishing villages of the north or down the saddle road from the crest, and the [Theinuvail]{.name data-type="affiliation/lineage"} who keep the road ask your lineage before you are off the slopes.
 
 The town climbs from the cove in tiers of black stone houses roofed with slab and turf against the western weather, every one with its door set away from the sea. The mist comes up off the ocean most mornings and lies on the town until noon. The hearth stands on the widest tier, open on all four sides, and its smoke is the first sign of the town from the slopes. The first thing a local tells a newcomer is to bring wood: every household that comes to the hearth brings a load, a stranger included, and a stranger who warms himself at it with empty hands has taken a share of every household's wood.
 
@@ -35,7 +35,7 @@ The town climbs from the cove in tiers of black stone houses roofed with slab an
 
 The trouble on the west coast comes up from the sea. The current-stones of the coasts have run intermittently for a generation, and a channel through the reefs that held for a year sets differently in the next. The fishing lineages of the north coast and the cove have lost boats on reefs they have crossed all their lives, and the households of [Ruvakaan]{.name data-type="place/settlement"} on the north coast have lost three in a single Dry-Turn.
 
-The fishing lineages have brought the matter to Theivao's assembly, and the assembly cannot settle it. The Voice of the Works, a custodian of [[place-thalari|Thal-ari]] who sits for the district's works, is heard first on any matter touching a work, and the custodians tend the current-stones by the procedures as they were handed down; the Voice can say that the stones are tended and cannot say what the channels will do. The fishing delegates ask the district to share boats and nets with the households that have lost theirs; the delegates of the stone and timber towns, who lose no boats, will agree to share but speak against any agreement that asks the custodians to change a procedure, which no district may ask in any case. The Market-Warden of Kalorakaan, [[being-vaeluanithein|Vaeluani Theinuvael]], keeps the count of the lost boats for the assembly, because nobody else will.
+The fishing lineages have brought the matter to Theivao's assembly, and the assembly cannot settle it. The Voice of the Works, a custodian of [[place-thalari|Thal-ari]] who sits for the district's works, is heard first on any matter touching a work, and the custodians tend the current-stones by the procedures as they were handed down; the Voice can say that the stones are tended and cannot say what the channels will do. The fishing delegates ask the district to share boats and nets with the households that have lost theirs; the delegates of the stone and timber towns, who lose no boats, will agree to share but speak against any agreement that asks the custodians to change a procedure, which no district may ask in any case. The Market-Warden of Kalorakaan, [[being-vaeluanithein|Vailuani Theinuvail]], keeps the count of the lost boats for the assembly, because nobody else will.
 
 ## Order and Law {#order-and-law}
 
@@ -68,5 +68,5 @@ The Keeper's recitation holds that the hearth was lit for the porters of the sad
 [[place-thalari|The Sanctuary of Thal-ari]]
 : the custodians on the slopes above
 
-[[being-vaeluanithein|Vaeluani Theinuvael]]
+[[being-vaeluanithein|Vailuani Theinuvail]]
 : the Market-Warden of Kalorakaan

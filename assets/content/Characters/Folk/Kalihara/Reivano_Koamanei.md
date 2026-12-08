@@ -52,7 +52,7 @@ Reivano Koamanei is a 71-year-old man who stands 5'7" tall with a light build. H
 
 **Age 71. Bearer of the Crisis. Wants the Warm tended exactly as it has always been tended, and wants nobody to ask him why.**
 
-Reivano Koamanei is a silkan of the [Ithakan]{.name data-type="affiliation/order"}, the custodians of [[affiliation-tharivaan|Thári-vaan]], and holds the office of Bearer of the Crisis. He lives at [[place-veshvaan|Veshvaan]], the oldest sanctuary, on a shoulder of [[place-klhrmassif|the Massif]] in the middle of [[place-klhrlake|the Bowl Lake]], and he is one of the silkan who climb to the summit each dawn to tend [[place-sulvaan|the Warm]]. He carries [[miscgear-warmsrod|the Warm's Rod]], the living held stone of the Warm, which the lineage [Marivoel]{.name data-type="affiliation/lineage"} keeps at Veshvaan from one Bearer to the next. In [[affiliation-councilisland|the Council of the Island]] he sits for the Warm, and he holds the procedure while the Council holds the decision.
+Reivano Koamanei is a silkan of the [Ithakan]{.name data-type="affiliation/order"}, the custodians of [[affiliation-tharivaan|Thári-vaan]], and holds the office of Bearer of the Crisis. He lives at [[place-veshvaan|Veshvaan]], the oldest sanctuary, on a shoulder of [[place-klhrmassif|the Massif]] in the middle of [[place-klhrlake|the Bowl Lake]], and he is one of the silkan who climb to the summit each dawn to tend [[place-sulvaan|the Warm]]. He carries [[miscgear-warmsrod|the Warm's Rod]], the living held stone of the Warm, which the lineage [Marivoal]{.name data-type="affiliation/lineage"} keeps at Veshvaan from one Bearer to the next. In [[affiliation-councilisland|the Council of the Island]] he sits for the Warm, and he holds the procedure while the Council holds the decision.
 
 ## Background
 
@@ -99,7 +99,7 @@ None. The silkan answer to no one but one another.
 ### Enemies
 
 - [[being-thaelaniithr|Thaelani Ithorinu]]: the Speaker for the Island, who puts her questions about the Warm to him and is answered with the procedure.
-- [[being-arovaelthein|Arovael Theinuvael]]: the Elder of the Sílhari Circle, whose argument he regards as kaan-vaar abandoned.
+- [[being-arovaelthein|Arovail Theinuvail]]: the Elder of the Sílhari Circle, whose argument he regards as kaan-vaar abandoned.
 
 ### Affiliations
 
@@ -109,7 +109,7 @@ None. The silkan answer to no one but one another.
 
 ## Plot Hooks
 
-1. _Veshvaan · Order — The Boatman on the Summit._ A bondservant of the Marivoel who rows the silkan across the lake says [[place-sulvaan|the Warm]] answers him, and he has begun to stand at the foot of the summit path at dawn. Reivano wants him kept off the summit and wants to know what the man feels.
+1. _Veshvaan · Order — The Boatman on the Summit._ A bondservant of the Marivoal who rows the silkan across the lake says [[place-sulvaan|the Warm]] answers him, and he has begun to stand at the foot of the summit path at dawn. Reivano wants him kept off the summit and wants to know what the man feels.
 
 :::secret
 
