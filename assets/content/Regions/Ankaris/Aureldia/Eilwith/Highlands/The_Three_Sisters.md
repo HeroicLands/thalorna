@@ -49,7 +49,7 @@ The Pelwar were not invaders, and Eilwìth already knew them.
 There had been humans on Eilwìth for a very long time, and it was the
 Khazari who put them there.
 
-A hold grows nothing and cannot be supplied from outside, so the Deep Folk have always needed farmers
+A hold grows nothing and will not be supplied by strangers, so the Deep Folk have always needed farmers
 within reach of the gate—and when they settled this island they did what they had done everywhere
 else: they **made farmers of the island's shore people and brought more humans across after them to work the land**, an older
 people than the Pelwar, whose descendants are [[lore-vardain|the Vardain]]. Peaceful, patient,

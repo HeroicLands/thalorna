@@ -58,7 +58,7 @@ The lords of the enclave include [[being-ilevattislmrnt|Ilevatti Solmerinto]]. A
 
 ## Current Situation {#present}
 
-The hunting has failed across the range of the tribe of [[lore-yesomaclt|Canopy Foragers]], the Yesoma, nearest the tract's eastern edge, and the men of its bands have sung the forest awake every night for more than a month. The hearths hear the singing, and they have not agreed on an answer.
+The hunting has failed across the range of the tribe of Canopy Foragers, the Yesoma, nearest the tract's eastern edge, and the men of its bands have sung the forest awake every night for more than a month. The hearths hear the singing, and they have not agreed on an answer.
 
 The hearths are divided three ways. Ilevatti Solmerinto would have the tract's game drift out past the edge, which the forest does when the hearths ask it, and feed the tribe without its ever knowing why. Kinsavo Tolkunto would let the bands in to hunt and walk them out again before they reach the springs. Lonkula Lapurinto holds the old restraint: what was not done to the Senali, the Senali do not do, and the tribe is left to its own forest. The Solmerinno says nothing at the edge until the hearths agree, and nothing changes there.
 
