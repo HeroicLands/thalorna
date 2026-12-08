@@ -52,6 +52,8 @@ data:
     - {name: "kopen", definition: "Flint, dug from the pits in the bluffs above the upper river."}
     - name: "tunse"
       definition: "Holy: full of the earth's breath, as a bundle, a pipe or a herd is."
+    - name: "nipan heshehin"
+      definition: "Earth's Breath: the breath of the earth, the same that moves the grass, comes out of a bison's nostrils in a cloud and rises from a pipe as smoke, by which everything alive lives; also the name of the Grass People's faith, which has no priests and is what everyone does; built from nipan (the earth) and heshehin (breath)."
   appearanceProfile:
     frame: {scant: 1, light: 4, medium: 5}
     eye_color: {dark_brown: 7, brown: 3}

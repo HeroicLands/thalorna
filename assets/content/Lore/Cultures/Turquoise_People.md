@@ -52,6 +52,8 @@ data:
     - {name: "ponuyo", definition: "A runner, who carries word along the straight roads."}
     - name: "pohiwa"
       definition: "A snake; the Water Serpent who lives under the springs and rivers."
+    - name: "luma ponu"
+      definition: "The Rain Road: the whole of what a town must do and be for the rain to find it, kept in the chambers, the fields, the kitchens and the hearts of the people, and the Turquoise People's name for their faith; built from luma (rain) and ponu (a road)."
   appearanceProfile:
     frame: {scant: 1, light: 5, medium: 4}
     eye_color: {dark_brown: 9, brown: 1}
