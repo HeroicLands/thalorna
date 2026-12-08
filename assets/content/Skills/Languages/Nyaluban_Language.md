@@ -6707,8 +6707,11 @@ data:
       gloss: "the Lobwezi paramount's seat, a village that took in households of both dispersals"
     - {name: ndawelo, tongue: nyaluban, kind: place, gloss: "a Lobwezi village by a red pan"}
     - {name: nyelambe, tongue: nyaluban, kind: place, gloss: "a Lobwezi village in the far grass"}
-    - {name: nyandaya, tongue: nyaluban, gloss: "a crocodile of the reach below the Two Figs"}
-    - {name: mbeshoya, tongue: nyaluban, gloss: "a crocodile, the mother of Nyandaya"}
+    - name: nyandaya
+      tongue: nyaluban
+      kind: given
+      gloss: "a crocodile of the reach below the Two Figs"
+    - {name: mbeshoya, tongue: nyaluban, kind: given, gloss: "a crocodile, the mother of Nyandaya"}
     - {name: Crossing of the Two Figs, tongue: translation}
     - {name: Night Grass, tongue: translation}
     - {name: The Braid of the Daughters, tongue: translation}
@@ -6769,6 +6772,7 @@ data:
     - {name: mbuka, tongue: nyaluban, kind: given, gloss: "the father of Pikesa"}
     - name: nyolimbuka
       tongue: nyaluban
+      kind: byname
       gloss: "daughter of Mbuka, Pikesa's name by her father: nyoli joined to Mbuka"
     - name: fadewa
       tongue: nyaluban
@@ -6777,6 +6781,7 @@ data:
     - {name: kasimo, tongue: nyaluban, kind: given, gloss: "the father of Fadewa"}
     - name: nyolikasimo
       tongue: nyaluban
+      kind: byname
       gloss: "daughter of Kasimo, Fadewa's name by her father: nyoli joined to Kasimo"
     - name: bakeni
       tongue: nyaluban
@@ -6785,6 +6790,7 @@ data:
     - {name: jelo, tongue: nyaluban, kind: given, gloss: "the father of Bakeni"}
     - name: nyebalijelo
       tongue: nyaluban
+      kind: byname
       gloss: "child of Jelo, Bakeni's name by his father: nyebali joined to Jelo"
     - name: habishe
       tongue: nyaluban
@@ -6792,6 +6798,7 @@ data:
       gloss: "a woman brought home from the slavers' rope"
     - name: nyolilobezo
       tongue: nyaluban
+      kind: byname
       gloss: "daughter of Lobezo, Habishe's name by her father: nyoli joined to Lobezo"
     - name: salumo
       tongue: nyaluban
@@ -6799,6 +6806,7 @@ data:
       gloss: "a man brought home from the slavers' rope"
     - name: nyebalizakesho
       tongue: nyaluban
+      kind: byname
       gloss: "child of Zakesho, Salumo's name by his father: nyebali joined to Zakesho"
     - name: yameto
       tongue: nyaluban
@@ -6806,6 +6814,7 @@ data:
       gloss: "a man brought home from the slavers' rope"
     - name: nyebalikadewo
       tongue: nyaluban
+      kind: byname
       gloss: "child of Kadewo, Yameto's name by his father: nyebali joined to Kadewo"
     - name: wendasi
       tongue: nyaluban
@@ -6813,6 +6822,7 @@ data:
       gloss: "a woman brought home from the slavers' rope"
     - name: nyolipanza
       tongue: nyaluban
+      kind: byname
       gloss: "daughter of Panza, Wendasi's name by her father: nyoli joined to Panza"
     - name: gongwelo
       tongue: nyaluban

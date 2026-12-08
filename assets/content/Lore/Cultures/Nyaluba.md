@@ -28,6 +28,10 @@ data:
       definition: "The Great Brightness, the source of all spirits, which receives no offering"
     - name: "zherami nyende"
       definition: "A spirit-speaker: one taken through the ordeal and trained to perceive, address and negotiate with the guides, each by its own discipline; those of the Kolembozi are sought across the savannahs for judgment, healing and the negotiation of difficult spirits; built from zherami (the spirits, the guides) and nyende (to speak): speakers with the spirits"
+    - name: "Nyáluba"
+      definition: "The name the five clans share: five nations of one language, one faith and the Long Pact, which differ in dress, dialect, ritual and marriage custom and hold the Pact in common; the greeting _Nyalu mi-bóo_ says that the Nyáluba greet the one addressed"
+    - name: "ngende ngabeli"
+      definition: "The Stone Tongue: the speech the Ngonzi elders say belonged to the stone-builders and no living Nyáluban understands, which Lusheya of the Kolembozi walked out of an Old Heto speaking at her initiation; built from ngende (a language, a manner of speech) and ngabeli (stone)"
   appearanceProfile:
     frame: {light: 1, medium: 5, heavy: 4}
     eye_color: {dark_brown: 7, brown: 2, black: 1}

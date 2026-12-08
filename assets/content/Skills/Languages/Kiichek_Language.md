@@ -3581,7 +3581,7 @@ data:
     # The register continues
     - name: The Walled City
       tongue: translation
-    - {name: Ts'ab, tongue: kiichek}
+    - {name: Ts'ab, tongue: kiichek, kind: given}
     - {name: Ts'en'ul Tq'an, tongue: kiichek}
     - {name: Ts'ilil Ne'ts'ik, tongue: kiichek, kind: place}
     - {name: Ts'okilkul, tongue: kiichek, kind: place}
