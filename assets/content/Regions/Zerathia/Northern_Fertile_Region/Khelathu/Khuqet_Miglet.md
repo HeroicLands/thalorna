@@ -183,3 +183,6 @@ The march matters to the factions at court mostly as a posting: a commander who 
 
 [[lore-eastroad|The Storm on the Eastern Road]]
 : the year the fort line began
+
+[[scenario-ringnrthrd|The Ring North of the Road]]{.show}
+: a scenario: the Burned Wells are cleared beside the first fort before the renewal at Zulet'Qar

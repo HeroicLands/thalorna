@@ -52,3 +52,4 @@ She wants to hand the march on quiet and return to a command in the valley befor
 
 1. **The short gifts.** The gifts that renew the peace at [[place-zuletqar|Zulet'Qar]] are due, and the wagon carrying them is late from the eastern selatu. The Overseer asks a party to meet the wagon and bring it in on time.
 2. **The hostages.** A Dunhari sheikh asks after kinsmen taken after a raid and never returned. The Overseer asks a party to find which fort holds them before she answers him.
+3. [[scenario-ringnrthrd|The Ring North of the Road]]{.show}: she hires a party that is neither garrison nor clan to clear the Burned Wells before the renewal at Zulet'Qar.

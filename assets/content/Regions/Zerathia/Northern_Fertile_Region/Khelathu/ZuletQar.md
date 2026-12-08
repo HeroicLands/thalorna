@@ -20,7 +20,14 @@ data:
 
 Water is the one resource neither side can afford to let the other poison, and the truce around Zulet'Qar has outlasted every quarrel that has tried to break it.
 
+## Converging Interests {#present}
+
+The renewal at Zulet'Qar is due, and the gifts are smaller this year. Two low floods leave the forts of the march short, the wells that the garrison closes to clan herds stay closed a season longer, and the tolls on Dunhari caravans stay high. The sheikhs of the [Shiradar]{.name data-type="affiliation/lineage"} and the [Valdun]{.name data-type="affiliation/lineage"} read each of those as clearly as the Overseer's scribes do, and they come to the wells to hear what the Overseer of the March, [[being-chuqirithgt|Chuqir Ithu'Gataku]], offers in their place.
+
 ## See Also {#see-also}
 
 [[place-khuqetmiglet|Khuqet-Miglet]]
 : The desert-march it lies in
+
+[[scenario-ringnrthrd|The Ring North of the Road]]{.show}
+: a scenario: the peace is renewed here while the Burned Wells are being cleared
