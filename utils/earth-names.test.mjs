@@ -77,6 +77,28 @@ test("the reader's languages are refused even where Earth names are exempt", () 
     assert.deepEqual(findEarthNames(guide, "English, Roman and Scottish"), []);
 });
 
+test("the data.english key passes and the word elsewhere is still refused", () => {
+    const note = 'data:\n  english: {demonym: "Aelendan", reading: "ay-LEN-dun"}\n';
+    assert.deepEqual(findEarthNames("a.md", note), []);
+    assert.deepEqual(findEarthNames("a.md", "data:\n  english:\n    demonym: Aelendan\n"), []);
+    assert.equal(findEarthNames("a.md", note + "The English rendering is rhymed.").length, 1);
+    assert.equal(findEarthNames("a.md", "data:\n  english: {demonym: English}").length, 1);
+    assert.equal(findEarthNames("a.md", "data:\n    english: x").length, 1);
+});
+
+test("the gazetteer template's english block may describe its own fields", () => {
+    const block = [
+        "data:",
+        "  english: # the English name of its people",
+        '    demonym: "" # English word for one of the people',
+        "  epithet: null",
+        "",
+    ].join("\n");
+    assert.deepEqual(findEarthNames("README-gazeteer.md", block), []);
+    assert.equal(findEarthNames("a.md", block).length, 2);
+    assert.equal(findEarthNames("README-gazeteer.md", block + "an English word").length, 1);
+});
+
 test("Earth-Greek given and place names are found, accented or not", () => {
     assert.deepEqual(findEarthNames("a.md", "ok\nLord Commander Vasilis holds it"), [
         'a.md:2:16: error: "Vasilis" is an Earth-Greek name',

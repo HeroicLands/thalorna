@@ -830,6 +830,8 @@ const CONTEXTUAL_HOMOGRAPHS = [
 
 // The reader's own languages: refused on every line, exempt or not.
 const READER_LANGUAGES = /\b(?:english|french|latin)\b/gi;
+// The declared `data.english` key, a people's English demonym block.
+const ENGLISH_KEY = /^( {2})english(?=:)/;
 // Capitalized only: "common speech" in lower case is an in-setting lingua franca.
 const COMMON = /\bCommon[- ](?:tongue|Tongue|Speech)\b/g;
 // Any case: no people in the setting calls its year-count common.
@@ -868,12 +870,26 @@ export function findEarthNames(file, text, names = earthMatcher(), files = pronu
     }
     let inRetired = false;
     let inMap = false;
+    let inEnglish = false;
+    const gazetteer = path.basename(file) === "README-gazeteer.md";
     return text.split("\n").flatMap((line, i) => {
         if (/^ {0,2}\S/.test(line)) {
             inRetired = RETIRED_KEY.test(line);
             inMap = MAP_KEY.test(line);
         }
         if (inMap) return [];
+        // The `data.english` key is a declared field name, not the reader's language.
+        // The gazetteer template's own block documents it, so its comments pass too.
+        const key = ENGLISH_KEY.exec(line);
+        if (key) {
+            inEnglish = gazetteer;
+            // The template's trailing comment documents the key; elsewhere only the key is blanked.
+            line = " ".repeat(key[0].length) + (gazetteer ? "" : line.slice(key[0].length));
+        } else if (inEnglish && /^ {4}/.test(line)) {
+            return [];
+        } else {
+            inEnglish = false;
+        }
         // Blank a retired entry's form, keeping every column.
         if (inRetired)
             line = line.replace(RETIRED_FORM, (_all, key, value) => key + " ".repeat(value.length));
