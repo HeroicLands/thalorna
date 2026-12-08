@@ -17,7 +17,6 @@ const base = loadRegistry();
 const registry = {
     ...base,
     lands: { east: ["east"], west: ["west"] },
-    finished: ["east"],
     archetypes: [],
 };
 const body = (shortcode, data = {}, type = "affiliation") => ({
@@ -103,16 +102,15 @@ test("missing and empty ranges are findings even when parents supply a land", (t
         body("null", { range: null }),
         body("scalar", { range: "east" }),
         body("child", { parents: ["place-east"] }),
-        body("unfinished", { parents: ["place-west"] }),
+        body("western", { parents: ["place-west"] }),
     ];
     const found = fixture(t, notes).findings();
+    const inLand = ["affiliation-child.md", "affiliation-western.md"];
+    const landed = (f) => inLand.some((file) => f.file.endsWith(file));
     assert.equal(found.length, notes.length);
-    assert.equal(found.find((f) => f.file.endsWith("affiliation-child.md")).severity, "error");
-    assert.ok(
-        found
-            .filter((f) => !f.file.endsWith("affiliation-child.md"))
-            .every((f) => f.severity === "warning"),
-    );
+    assert.ok(found.filter(landed).every((f) => f.severity === "error"));
+    assert.equal(found.filter(landed).length, inLand.length);
+    assert.ok(found.filter((f) => !landed(f)).every((f) => f.severity === "warning"));
     assert.ok(found.every((f) => /nonempty.*range/.test(f.message)));
     assert.ok(found.every((f) => f.rule === "coverage.affiliation-location-required"));
 });
@@ -140,10 +138,8 @@ test("every source affiliation without a seat or range has a coverage finding", 
             (f) => f.file === file && f.rule === "coverage.affiliation-location-required",
         );
         assert.ok(finding, `${fm.type}-${fm.shortcode}: missing geographic activity is unreported`);
-        const finished = landsOf(sourceIndex, fm, base.lands).some((land) =>
-            base.finished.includes(land),
-        );
-        assert.equal(finding.severity, finished ? "error" : "warning", file);
+        const inLand = landsOf(sourceIndex, fm, base.lands).length > 0;
+        assert.equal(finding.severity, inLand ? "error" : "warning", file);
     }
 });
 

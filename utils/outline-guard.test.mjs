@@ -37,30 +37,33 @@ function tree() {
 
 const base = loadRegistry();
 const LANDS = { "the-reach": ["reach"] };
-const registry = { ...base, lands: LANDS, finished: [] };
-const finishedRegistry = { ...registry, finished: ["the-reach"] };
+const registry = { ...base, lands: LANDS };
 const forFile = (findings, file, rule) =>
     findings.filter((f) => f.file.endsWith(file) && f.rule === rule);
 const errorsIn = (file) =>
-    forFile(
-        check({ root: tree(), registry: finishedRegistry }).findings,
-        file,
-        "outline.missing-required",
-    ).filter((f) => f.severity === "error");
+    forFile(check({ root: tree(), registry }).findings, file, "outline.missing-required").filter(
+        (f) => f.severity === "error",
+    );
 
-test("a place missing a required present reports a warning", () => {
-    const { findings } = check({ root: tree(), registry });
+test("a place in a land missing a required present is an error", () => {
+    const { findings, errors } = check({ root: tree(), registry });
     const found = forFile(findings, "Missing.md", "outline.missing-required");
     assert.equal(found.length, 1);
     assert.match(found[0].message, /present/);
-    assert.equal(found[0].severity, "warning");
+    assert.equal(found[0].severity, "error");
+    assert.equal(found[0].land, "the-reach");
+    assert.ok(errors > 0);
 });
 
-test("the same note in a finished land is an error", () => {
-    const { findings, errors } = check({ root: tree(), registry: finishedRegistry });
-    const found = forFile(findings, "Missing.md", "outline.missing-required");
-    assert.equal(found[0].severity, "error");
-    assert.ok(errors > 0);
+test("a note in no land reports a warning, and a heading after See Also stays an error", () => {
+    const { findings } = check({ root: tree(), registry: { ...registry, lands: {} } });
+    const missing = forFile(findings, "Missing.md", "outline.missing-required");
+    assert.equal(missing.length, 1);
+    assert.equal(missing[0].severity, "warning");
+    assert.equal(missing[0].land, undefined);
+    const after = forFile(findings, "Unanchored.md", "outline.see-also-not-last");
+    assert.equal(after.length, 1);
+    assert.equal(after[0].severity, "error");
 });
 
 test("a note under a sub-region resolves to its land's id", () => {
@@ -79,7 +82,7 @@ test("a fully qualified parent reaches the land", () => {
 });
 
 test("a fully qualified home reaches the land", () => {
-    const { findings } = check({ root: tree(), registry: finishedRegistry });
+    const { findings } = check({ root: tree(), registry });
     const found = findings.filter((f) => f.file.endsWith("QualifiedResidence.md"));
     assert.equal(found.length, 2);
     assert.ok(found.every((f) => f.severity === "error"));
@@ -103,7 +106,7 @@ test("a second parent reaches the land", () => {
 });
 
 test("a being's land comes from its homes", () => {
-    const { findings } = check({ root: tree(), registry: finishedRegistry });
+    const { findings } = check({ root: tree(), registry });
     const found = findings.filter((f) => f.file.endsWith("Home.md"));
     assert.equal(found.length, 2);
     assert.ok(found.every((f) => f.severity === "error" && f.land === "the-reach"));

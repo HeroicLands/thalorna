@@ -5,8 +5,7 @@
 
 /**
  * The coverage guard: each rule catches the fault it names on a content tree
- * built to carry exactly that fault, and a finding in a finished land is an
- * error.
+ * built to carry exactly that fault, and a finding in a land is an error.
  */
 
 import assert from "node:assert/strict";
@@ -43,7 +42,6 @@ function registryFor(name, over = {}) {
     return {
         ...base,
         lands: { "the-reach": ["reach"] },
-        finished: [],
         archetypes: rule.archetypes ?? [],
         archetypeAbsences: {},
         homedBeingExceptions: {},
@@ -75,7 +73,7 @@ test("present-coverage counts summary-depth notes with a present slot", () => {
 test("homed-being names a summary-depth settlement nobody calls home", () => {
     const { found } = run("homed-being");
     assert.deepEqual(files(found), ["Empty.md"]);
-    assert.equal(found[0].severity, "warning");
+    assert.equal(found[0].severity, "error");
 });
 
 test("homed-being accepts a recorded owner exception", () => {
@@ -141,12 +139,15 @@ test("district-parent reports a district without a settlement or region parent",
     assert.deepEqual(files(found), ["Orphan.md", "Wrong.md"]);
 });
 
-test("a finding in a finished land is an error, and others stay warnings", () => {
-    const warn = run("homed-being");
-    assert.equal(warn.errors, 0);
-    const done = run("homed-being", { finished: ["the-reach"] });
-    assert.equal(done.found[0].severity, "error");
-    assert.ok(done.errors > 0);
+test("a finding in a land is an error, and a finding in no land is a warning", () => {
+    const inLand = run("homed-being");
+    assert.equal(inLand.found[0].severity, "error");
+    assert.equal(inLand.found[0].land, "the-reach");
+    assert.ok(inLand.errors > 0);
+    const noLand = run("homed-being", { lands: {} });
+    assert.equal(noLand.found[0].severity, "warning");
+    assert.equal(noLand.found[0].land, undefined);
+    assert.equal(noLand.errors, 0);
 });
 
 test("a bare parent resolves by the field's type when the shortcode is also another type", () => {
@@ -192,7 +193,7 @@ test("a unique item's links inside code do not count", () => {
 });
 
 test("a scenario takes its land from its locations, so a missing cast entry is an error", () => {
-    const { found } = run("cast-resolves", { finished: ["the-reach"] });
+    const { found } = run("cast-resolves");
     assert.equal(found.length, 3);
     assert.ok(found.every((f) => f.severity === "error" && f.land === "the-reach"));
 });
@@ -243,7 +244,6 @@ const scenario = (locations, cast) => ({
 const castRegistry = {
     ...base,
     lands: { "the-reach": ["reach"], "the-fen": ["fen"] },
-    finished: [],
     archetypes: ["warrior", "mage", "healer"],
     archetypeAbsences: {},
     homedBeingExceptions: {},
@@ -294,12 +294,11 @@ test("a scenario that spans two lands adds its cast to both", () => {
     }
 });
 
-test("casting leaves an absence and a finished land's severity alone", () => {
+test("casting leaves an absence alone, and a lacking archetype is an error in each land", () => {
     const result = check({
         root: castTree(scenario(["town"], ["guest"])),
         registry: {
             ...castRegistry,
-            finished: ["the-reach"],
             archetypes: [...castRegistry.archetypes, "scout"],
             archetypeAbsences: { "the-reach": { healer: "No healer lives there." } },
         },
@@ -316,7 +315,7 @@ test("casting leaves an absence and a finished land's severity alone", () => {
     assert.equal(scout("the-reach").length, 1);
     assert.equal(scout("the-reach")[0].severity, "error");
     assert.equal(scout("the-fen").length, 1);
-    assert.equal(scout("the-fen")[0].severity, "warning");
+    assert.equal(scout("the-fen")[0].severity, "error");
 });
 
 /** The bare, typed and complete addresses of one species note. */

@@ -149,32 +149,6 @@ homedBeingExceptions:
     place-khazarturn: The city is sealed and holds no living people.
     place-arnwern: The village is a burned clearing; the Sons of Eldheim killed or took its people.
 
-# Ids of the lands held to this registry. A finding in a finished land is an
-# error; in every other land it is a warning, except `outline.see-also-not-last`,
-# which is an error in every land.
-finished:
-    [
-        tarvenia,
-        elavendre,
-        provenzia,
-        tantsou,
-        jenchai,
-        midhalion,
-        dunhara,
-        zerathia,
-        aureldia,
-        kalipsa-aelwyth,
-        hellad,
-        nordlands,
-        khazryn,
-        kiichchik,
-        vedyara,
-        velanthia,
-        vristwald,
-        kalihara,
-        grukarholm,
-    ]
-
 # Each entry selects notes by `type`, `subType` and tags (`anyTag`: at least one;
 # `noTag`: none) and gives its slots in the order they must appear. The first
 # entry that matches a note applies. `profile` is the number of the kind's

@@ -14,10 +14,9 @@
 /**
  * The coverage guard: each land held to its definition of done.
  *
- * Land resolution, the `lands` map, the `finished` list and the note index come
- * from the outline guard and its registry (`utils/outline-registry.yaml`). A
- * finding is a warning, and an error when the note is in a land the registry's
- * `finished` list names. A reference resolves by its field's declared type
+ * Land resolution, the `lands` map and the note index come from the outline
+ * guard and its registry (`utils/outline-registry.yaml`). A finding is an error
+ * when the note is in a land, and a warning when it is in none. A reference resolves by its field's declared type
  * (`parentTypes`), through the address parser. A scenario's lands are those of
  * its `data.locations`. Every set is derived from frontmatter, heading
  * anchors and wikilink addresses, never from prose. The rules:
@@ -218,7 +217,6 @@ const asList = (v) => (Array.isArray(v) ? v : []);
  */
 export function check({ root = ".", registry = loadRegistry() } = {}) {
     const index = treeIndex(root);
-    const finished = new Set(registry.finished ?? []);
     const lands = registry.lands ?? {};
     const exemptGovernance = new Set(registry.sharedGovernance ?? []);
     const findings = [];
@@ -313,13 +311,12 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
         );
 
     const report = (note, rule, message, at = {}, landIds = note.lands) => {
-        const land = landIds.find((l) => finished.has(l)) ?? landIds[0];
         findings.push({
             file: path.join(root, note.file),
             ...at,
-            severity: landIds.some((l) => finished.has(l)) ? "error" : "warning",
+            severity: landIds.length > 0 ? "error" : "warning",
             rule,
-            land,
+            land: landIds[0],
             message,
         });
     };

@@ -35,12 +35,12 @@
  *
  * 6. **`outline.scenario-backlink`** — a scenario's declared `data.locations`
  *    names a place whose See Also does not link the scenario by address. The
- *    rule's finding is an error in
- *    every land and sits on the place's See Also heading.
+ *    rule's finding is always an error and sits on the place's See Also
+ *    heading.
  *
- * A note whose kind has no entry is not read. A finding is a warning, and an
- * error when the note is in a land the registry's `finished` list names; a
- * `outline.see-also-not-last` finding is an error in every land. The
+ * A note whose kind has no entry is not read. A finding is an error when the
+ * note is in a land, and a warning when it is in none; a
+ * `outline.see-also-not-last` finding is an error in every case. The
  * registry's `lands` map names each land's regions, and a note is in a land
  * when any branch of its `data.parents`, a being's `data.homes`, or an
  * affiliation's `data.seat` (or its seatless `data.range`) reaches one. A lore
@@ -69,7 +69,7 @@ export const REGISTRY = new URL("./outline-registry.yaml", import.meta.url);
  * The outline registry.
  *
  * @param {URL | string} [file] The registry file.
- * @returns {{rowMaxWords: number, finished: string[], closing: string[], kinds: Array<Record<string, any>>}}
+ * @returns {{rowMaxWords: number, closing: string[], kinds: Array<Record<string, any>>}}
  */
 export function loadRegistry(file = REGISTRY) {
     return YAML.parse(fs.readFileSync(file, "utf8"));
@@ -344,7 +344,6 @@ export function treeIndex(root = ".") {
  */
 export function check({ root = ".", registry = loadRegistry() } = {}) {
     const index = treeIndex(root);
-    const finished = new Set(registry.finished ?? []);
     const closing = new Set(registry.closing ?? []);
     const findings = [];
     let checked = 0;
@@ -358,8 +357,8 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
         if (!split) continue;
         const firstLine = raw.slice(0, raw.length - split.body.length).split("\n").length;
         const lands = landsOf(index, fm, registry.lands);
-        const land = lands.find((l) => finished.has(l)) ?? lands[0];
-        const severity = lands.some((l) => finished.has(l)) ? "error" : "warning";
+        const land = lands[0];
+        const severity = lands.length > 0 ? "error" : "warning";
         const report = (rule, message, at = {}) =>
             findings.push({
                 file: path.join(root, file),
@@ -466,7 +465,7 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
             severity: "error",
             rule: "outline.scenario-backlink",
             kind: "place",
-            land: lands.find((l) => finished.has(l)) ?? lands[0],
+            land: lands[0],
             message: `See Also does not link scenario-${pair.scenario}, which lists this place in its locations`,
         });
     }

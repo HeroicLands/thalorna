@@ -258,7 +258,7 @@ jobs:
               if: ${{ !cancelled() }}
               run: npm run lint:outline
 
-            # Land coverage rules; a finding in a finished land is an error.
+            # Land coverage rules; a finding in a land is an error.
             - name: Check content coverage
               if: ${{ !cancelled() }}
               run: npm run lint:coverage

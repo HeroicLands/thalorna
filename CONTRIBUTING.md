@@ -115,8 +115,8 @@ period.
 
 Coverage follows the seat first, or the range when the seat is empty, as well
 as the existing parent branches. Political `data.parents` retain their meaning.
-Missing locations and places outside the land registry are reported; findings
-in finished lands are errors and other findings are warnings.
+Missing locations and places outside the land registry are reported; a finding
+in a land is an error, and a finding in no land is a warning.
 
 ## Rank levels
 
