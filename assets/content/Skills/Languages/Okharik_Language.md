@@ -4815,7 +4815,7 @@ data:
     - {name: Kwendelo Nkaring, tongue: okharik, built: [kwend-, -elo, nkaru, -ing]}
     - {name: Kwendo, tongue: okharik, kind: place}
     - {name: Licensee, tongue: translation}
-    - {name: Magara, tongue: okharik, kind: body}
+    - {name: Magara, tongue: okharik, kind: byname}
     - {name: Magara Tribe, tongue: translation}
     - {name: Magara Village, tongue: translation}
     - {name: Master of the Hunt, tongue: translation}
