@@ -47,11 +47,11 @@ data:
     offices:
       High Jarl:
         description: >-
-          Elected by the jarls from among their number, holding only the authority they lend him, to coordinate the confederation's defense and settle disputes between the jarldoms; see [[lore-highjarlrnk|High Jarl]]. Held by a Jarl.
+          Elected by the jarls from among their number, holding only the authority they lend him, to coordinate the confederation's defense and settle disputes between the jarldoms. Held by a Jarl.
         heldBy: 5
       Hersvald:
         description: >-
-          Chieftain of a district, leading its men to the muster; see [[lore-hersvaldrnk|Hersvald]]. Held by a Bundi or a Hringberi.
+          Chieftain of a district, leading its men to the muster. Held by a Bundi or a Hringberi.
         heldBy: 3
       Lawspeaker:
         description: >-

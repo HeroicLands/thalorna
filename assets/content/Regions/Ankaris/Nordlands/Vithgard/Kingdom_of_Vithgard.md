@@ -46,11 +46,11 @@ data:
     offices:
       Jarl:
         description: >-
-          Holding a named province of the king, commanding its levies and answering for its dues; see [[lore-jarlrnk|Jarl]]. Held by a Hringberi.
+          Holding a named province of the king, commanding its levies and answering for its dues. Held by a Hringberi.
         heldBy: 4
       Hersvald:
         description: >-
-          Answers for a named district, leading its men to the muster and speaking for them at the ting; see [[lore-hersvaldrnk|Hersvald]]. Held by a Bundi or a Hringberi.
+          Answers for a named district, leading its men to the muster and speaking for them at the ting. Held by a Bundi or a Hringberi.
         heldBy: 3
       Lawspeaker:
         description: >-
@@ -110,7 +110,7 @@ sohl: {system: {commonSkills: [nordmalng]}}
 
 ## Overview
 
-"Come back when the sun is gone," a seer's steward tells the messenger a jarl of [[affiliation-kingdmnrgd|Norgaad]] has sent to ask her a question. "She sees clearest then. Bring your patience and a warm cloak."
+"Come back when the sun is gone," a seer's steward tells the messenger a [[lore-jarlrnk|jarl]] of [[affiliation-kingdmnrgd|Norgaad]] has sent to ask her a question. "She sees clearest then. Bring your patience and a warm cloak."
 
 The Kingdom of Vithgard holds the land of [[place-vithgard|Vithgard]], a small coastal realm on the western edge of the [[place-nrdlndsrgn|Nordlands]], and about 300,000 people live under its crown, scattered along the coast and linked by sea routes. An outsider knows it for its whaling and sealing and for its seers, whom all five kingdoms seek out. Its whale-oil lamps light halls across the north, and Vithgard holds that it feeds half of them.
 

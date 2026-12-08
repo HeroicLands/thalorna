@@ -46,11 +46,11 @@ data:
     offices:
       Jarl:
         description: >-
-          Holding a named province of the king, commanding its levies and answering for its dues; see [[lore-jarlrnk|Jarl]]. Held by a Hringberi.
+          Holding a named province of the king, commanding its levies and answering for its dues. Held by a Hringberi.
         heldBy: 4
       Hersvald:
         description: >-
-          Answers for a named district, leading its men to the muster and speaking for them at the ting; see [[lore-hersvaldrnk|Hersvald]]. Held by a Bundi or a Hringberi.
+          Answers for a named district, leading its men to the muster and speaking for them at the ting. Held by a Bundi or a Hringberi.
         heldBy: 3
       Lawspeaker:
         description: >-

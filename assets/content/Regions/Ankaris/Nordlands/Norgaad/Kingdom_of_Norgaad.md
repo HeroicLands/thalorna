@@ -46,11 +46,11 @@ data:
     offices:
       Jarl:
         description: >-
-          Holding a named province of the king, commanding its levies and answering for its dues; see [[lore-jarlrnk|Jarl]]. Held by a Hringberi.
+          Holding a named province of the king, commanding its levies and answering for its dues. Held by a Hringberi.
         heldBy: 4
       Hersvald:
         description: >-
-          Answers for a named district, leading its men to the muster and speaking for them at the ting; see [[lore-hersvaldrnk|Hersvald]]. Held by a Bundi or a Hringberi.
+          Answers for a named district, leading its men to the muster and speaking for them at the ting. Held by a Bundi or a Hringberi.
         heldBy: 3
       Lawspeaker:
         description: >-
@@ -116,7 +116,7 @@ The Kingdom of Norgaad holds the land of [[place-norgaad|Norgaad]], at the cente
 
 ## How Norgaad Is Ruled
 
-Norgaad is a hereditary monarchy with a ting tradition, and its ting is the strongest in the north. Its kings are the most constrained by customary law and assembly consensus of any in the Nordlands: the king is chosen from the royal clans and acclaimed at the ting, holds the realm on the assembly's continuing consent, and can be refused his arm-ring when the ting will not hand it back. The same layers of standing that hold the other kingdoms hold this one. A jarl holds a province by the king's grant, a hersvald answers for a district by its consent, and a bundi holds his odel land by inheritance and speaks at the ting in his own name.
+Norgaad is a hereditary monarchy with a ting tradition, and its ting is the strongest in the north. Its kings are the most constrained by customary law and assembly consensus of any in the Nordlands: the king is chosen from the royal clans and acclaimed at the ting, holds the realm on the assembly's continuing consent, and can be refused his arm-ring when the ting will not hand it back. The same layers of standing that hold the other kingdoms hold this one. A [[lore-jarlrnk|jarl]] holds a province by the king's grant, a [[lore-hersvaldrnk|hersvald]] answers for a district by its consent, and a bundi holds his odel land by inheritance and speaks at the ting in his own name.
 
 Of the king's household, the Lawspeaker matters most here. He keeps the law in memory and recites it at the assembly, and in Norgaad his is the voice that can call the Great Moot at Asgarthul when a kingdom wants a meeting between the septennial sittings of the [King of All Clans]{.name data-type="affiliation/governmental"} on [[place-domsey|Domsei]]. On Domsei, Norgaad's king takes one seat and its jarls five, and the kingdom holds that five seats undercount a realm of four hundred thousand.
 
