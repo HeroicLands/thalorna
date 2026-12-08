@@ -245,13 +245,13 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: [see-noun, appearance]
-    - form: neruei
+    - form: niruei
       class: v
       gloss: to hear an audible sound
       source: {kind: coined}
       field: Senses and feelings
       concept: hear-verb
-    - form: nerao
+    - form: narao
       class: n
       gloss: an audible sound
       source: {kind: coined}
@@ -305,7 +305,7 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: visible
-    - form: neravei
+    - form: niravei
       class: v
       gloss: to listen; to attend to a sound
       source: {kind: coined}
@@ -383,7 +383,7 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: rough
-    - form: meluei
+    - form: miluei
       class: adj
       gloss: soft to the touch
       source: {kind: coined}
@@ -584,7 +584,7 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: invisible
-    - form: nerao nurei
+    - form: narao nurei
       class: n
       gloss: silence; no audible sound in the place being discussed
       source: {kind: coined}
@@ -624,7 +624,7 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: envy
-    - form: luevao
+    - form: luivao
       class: n
       gloss: hope; desire joined to an expectation of a possible good outcome
       source: {kind: coined}
@@ -684,7 +684,7 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: trust
-    - form: karevao
+    - form: karivao
       class: n
       gloss: courage; acting despite fear
       source: {kind: coined}
@@ -702,7 +702,7 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: jealousy
-    - form: nurela
+    - form: nurila
       class: n
       gloss: fear
       source: {kind: coined}
@@ -813,7 +813,7 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: intimacy
-    - form: tareloa
+    - form: thariloa
       class: n
       gloss: loyal devotion to a person or undertaking
       source: {kind: coined}
@@ -836,7 +836,7 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: wrath
-    - form: nurela kaorei
+    - form: nurila kaorei
       class: n
       gloss: terror; fear of great intensity
       source: {kind: coined}
@@ -854,7 +854,7 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: boasting
-    - form: luevao nurei
+    - form: luivao nurei
       class: n
       gloss: despair; the felt absence of any hope
       source: {kind: coined}
@@ -924,7 +924,7 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: enmity
-    - form: neralo
+    - form: naralo
       class: n
       gloss: a loss; the loss of someone or something valued
       source: {kind: coined}
@@ -958,7 +958,7 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: reverence
-    - form: naloa ia neralo
+    - form: naloa ia naralo
       class: n
       gloss: grief; sorrow over a valued loss, especially a death
       source: {kind: coined}
@@ -982,7 +982,7 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: frustration
-    - form: naloa ia luevao
+    - form: naloa ia luivao
       class: n
       gloss: disappointment; sadness when a hoped-for outcome fails
       source: {kind: coined}
@@ -1000,7 +1000,7 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: curiosity
-    - form: kurari ia neralo
+    - form: kurari ia naralo
       class: n
       gloss: resentment; anger held over a perceived loss or injury
       source: {kind: coined}
@@ -1012,7 +1012,7 @@ data:
       source: {kind: coined}
       field: Senses and feelings
       concept: contempt
-    - form: thalorei ki nurela
+    - form: thalorei ki nurila
       class: n
       gloss: awe; admiration mingled with fear or overwhelming wonder
       source: {kind: coined}
@@ -1042,7 +1042,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: eye
-    - form: neralu
+    - form: niralu
       class: n
       gloss: the ear
       source: {kind: coined}
@@ -1060,7 +1060,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: mouth
-    - form: minurel
+    - form: minuril
       class: n
       gloss: the lip
       source: {kind: coined}
@@ -1096,7 +1096,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: arm
-    - form: valure
+    - form: valuri
       class: n
       gloss: the elbow
       source: {kind: coined}
@@ -1126,7 +1126,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: chest
-    - form: melanu
+    - form: milanu
       class: n
       gloss: the breast
       source: {kind: coined}
@@ -1156,31 +1156,31 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: hip
-    - form: tavaru
+    - form: thavaru
       class: n
       gloss: the leg
       source: {kind: coined}
       field: Ordinary life and speech
       concept: leg
-    - form: tavirei
+    - form: thavirei
       class: n
       gloss: the knee
       source: {kind: coined}
       field: Ordinary life and speech
       concept: knee
-    - form: tavua
+    - form: thavua
       class: n
       gloss: the foot
       source: {kind: coined}
       field: Ordinary life and speech
       concept: foot
-    - form: tavinu
+    - form: thavinu
       class: n
       gloss: the toe
       source: {kind: coined}
       field: Ordinary life and speech
       concept: toe
-    - form: selanu
+    - form: salanu
       class: n
       gloss: the skin
       source: {kind: coined}
@@ -1198,7 +1198,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: blood
-    - form: meranu
+    - form: miranu
       class: n
       gloss: flesh
       source: {kind: coined}
@@ -1276,43 +1276,43 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: thumb
-    - form: tavarua
+    - form: thavarua
       class: n
       gloss: thigh
       source: {kind: coined}
       field: Ordinary life and speech
       concept: thigh
-    - form: tavun
+    - form: thavun
       class: n
       gloss: ankle
       source: {kind: coined}
       field: Ordinary life and speech
       concept: ankle
-    - form: tavuroa
+    - form: thavuroa
       class: n
       gloss: heel
       source: {kind: coined}
       field: Ordinary life and speech
       concept: heel
-    - form: tavora
+    - form: thavora
       class: n
       gloss: sole
       source: {kind: coined}
       field: Ordinary life and speech
       concept: sole
-    - form: tavanurei
+    - form: thavanurei
       class: n
       gloss: toenail
       source: {kind: coined}
       field: Ordinary life and speech
       concept: toenail
-    - form: meruei
+    - form: miruei
       class: n
       gloss: muscle
       source: {kind: coined}
       field: Ordinary life and speech
       concept: muscle
-    - form: meruloa
+    - form: miruloa
       class: n
       gloss: fat
       source: {kind: coined}
@@ -1396,7 +1396,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: testicle
-    - form: melua
+    - form: milua
       class: n
       gloss: food; something to eat
       source: {kind: coined}
@@ -1408,7 +1408,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: eat
-    - form: vanuel
+    - form: vanuil
       class: n
       gloss: a drink; a liquid intended for drinking
       source: {kind: coined}
@@ -1486,7 +1486,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: [warmth, heat]
-    - form: selarei
+    - form: salarei
       class: n
       gloss: shelter from exposure or danger
       source: {kind: coined}
@@ -1600,7 +1600,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: danger
-    - form: seluari
+    - form: siluari
       class: n
       gloss: protection; keeping someone or something from harm
       source: {kind: coined}
@@ -1624,7 +1624,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: pregnancy
-    - form: marove
+    - form: marovi
       class: adj
       gloss: pregnant
       source: {kind: coined}
@@ -1642,7 +1642,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: give-birth
-    - form: melurei
+    - form: milurei
       class: v
       gloss: to nurse a child at the breast
       source: {kind: coined}
@@ -1654,7 +1654,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: grow
-    - form: revaru
+    - form: rivaru
       class: v
       gloss: to grow older
       source: {kind: coined}
@@ -1684,7 +1684,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: injured
-    - form: karuel
+    - form: karuil
       class: adj
       gloss: strong; possessing bodily strength
       source: {kind: coined}
@@ -1696,7 +1696,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: weak
-    - form: narelo
+    - form: narolo
       class: v
       gloss: to suffer distress; to experience pain when the suffering is bodily
       source: {kind: coined}
@@ -1740,7 +1740,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: conscious
-    - form: marel
+    - form: maril
       class: adj
       gloss: young in age
       source: {kind: coined}
@@ -1752,7 +1752,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: elder
-    - form: revaroa
+    - form: rivaroa
       class: adj
       gloss: old in age, of a living being
       source: {kind: coined}
@@ -1864,7 +1864,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: ancestor
-    - form: mavure
+    - form: mavuri
       class: n
       gloss: a descendant
       source: {kind: coined}
@@ -2018,31 +2018,31 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: stranger
-    - form: selunei
+    - form: silunei
       class: n
       gloss: a neighbor; someone living nearby
       source: {kind: coined}
       field: Ordinary life and speech
       concept: neighbor
-    - form: selure
+    - form: siluri
       class: n
       gloss: a guest received at someone’s dwelling
       source: {kind: coined}
       field: Ordinary life and speech
       concept: guest
-    - form: seluron
+    - form: siluron
       class: n
       gloss: a host receiving a guest
       source: {kind: coined}
       field: Ordinary life and speech
       concept: host
-    - form: varel
+    - form: varil
       class: n
       gloss: a leader; someone guiding a group
       source: {kind: coined}
       field: Ordinary life and speech
       concept: leader
-    - form: tavorei
+    - form: thavorei
       class: n
       gloss: a follower; someone following a leader
       source: {kind: coined}
@@ -2060,13 +2060,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: master
-    - form: tharelo
+    - form: tharilo
       class: v
       gloss: to teach someone knowledge or a skill
       source: {kind: coined}
       field: Ordinary life and speech
       concept: teach
-    - form: tharelonei
+    - form: tharilonei
       class: n
       gloss: a teacher
       source: {kind: coined}
@@ -2078,13 +2078,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: student
-    - form: seralo
+    - form: soralo
       class: n
       gloss: a chair
       source: {kind: coined}
       field: Ordinary life and speech
       concept: chair
-    - form: taruei
+    - form: tharuei
       class: n
       gloss: a table
       source: {kind: coined}
@@ -2096,19 +2096,19 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: bed
-    - form: selora
+    - form: salora
       class: n
       gloss: a floor
       source: {kind: coined}
       field: Ordinary life and speech
       concept: floor
-    - form: selanuo
+    - form: silanuo
       class: n
       gloss: a wall
       source: {kind: coined}
       field: Ordinary life and speech
       concept: wall
-    - form: selaro
+    - form: silaro
       class: n
       gloss: a roof
       source: {kind: coined}
@@ -2210,25 +2210,25 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: clothes
-    - form: seluru
+    - form: siluru
       class: n
       gloss: room
       source: {kind: coined}
       field: Ordinary life and speech
       concept: room
-    - form: seluroa
+    - form: siluroa
       class: n
       gloss: ceiling
       source: {kind: coined}
       field: Ordinary life and speech
       concept: ceiling
-    - form: serua
+    - form: sirua
       class: n
       gloss: seat
       source: {kind: coined}
       field: Ordinary life and speech
       concept: seat
-    - form: seruloa
+    - form: siruloa
       class: n
       gloss: bench
       source: {kind: coined}
@@ -2276,7 +2276,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: cord
-    - form: malure
+    - form: maluri
       class: n
       gloss: needle
       source: {kind: coined}
@@ -2342,13 +2342,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: belt
-    - form: taval
+    - form: thaval
       class: n
       gloss: shoe
       source: {kind: coined}
       field: Ordinary life and speech
       concept: shoe
-    - form: tavaloa
+    - form: thavaloa
       class: n
       gloss: boot
       source: {kind: coined}
@@ -2384,7 +2384,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: clay
-    - form: selun
+    - form: silun
       class: n
       gloss: leather
       source: {kind: coined}
@@ -2588,7 +2588,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: tree
-    - form: luore
+    - form: luora
       class: n
       gloss: leaf
       source: {kind: coined}
@@ -2690,7 +2690,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: green
-    - form: revao
+    - form: ravao
       class: adj
       gloss: old; not new, of an object
       source: {kind: coined}
@@ -2898,7 +2898,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: less
-    - form: seraei
+    - form: siraei
       class: num
       gloss: each; every member considered individually
       source: {kind: coined}
@@ -2979,7 +2979,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: quarter
-    - form: puravei
+    - form: vuravei
       class: adj
       gloss: whole; complete, with no part missing
       source: {kind: coined}
@@ -3039,13 +3039,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: exactly
-    - form: terarei
+    - form: thirarei
       class: v
       gloss: to measure; to determine an amount by a standard unit
       source: {kind: coined}
       field: Ordinary life and speech
       concept: measure-verb
-    - form: telarei
+    - form: thilarei
       class: v
       gloss: to count; to determine how many individual things there are
       source: {kind: coined}
@@ -3057,7 +3057,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: black
-    - form: nerurei
+    - form: nirurei
       class: adj
       gloss: white; of the lightest color
       source: {kind: coined}
@@ -3075,7 +3075,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: yellow
-    - form: nerarua
+    - form: nirarua
       class: adj
       gloss: blue; the color of a clear deep sky
       source: {kind: coined}
@@ -3093,13 +3093,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: brown
-    - form: nerovei
+    - form: nirovei
       class: adj
       gloss: light in color; having a high light value, distinct from emitting light
       source: {kind: coined}
       field: Ordinary life and speech
       concept: light-colour
-    - form: neraroa
+    - form: niraroa
       class: adj
       gloss: pale; weak or washed out in color
       source: {kind: coined}
@@ -3170,13 +3170,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: give
-    - form: meravei
+    - form: miravei
       class: v
       gloss: to take; to gain hold or possession of the named thing
       source: {kind: coined}
       field: Ordinary life and speech
       concept: take
-    - form: torarei
+    - form: thorarei
       class: v
       gloss: to make; to fashion the named thing
       source: {kind: coined}
@@ -3224,31 +3224,31 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: live
-    - form: nurevai
+    - form: nurivai
       class: v
       gloss: to die; to cease living
       source: {kind: coined}
       field: Ordinary life and speech
       concept: die
-    - form: tavunei
+    - form: thavunei
       class: v
       gloss: to walk; to travel on foot at a walking pace
       source: {kind: coined}
       field: Ordinary life and speech
       concept: walk
-    - form: tavovei
+    - form: thavovei
       class: v
       gloss: to run; to travel on foot with running strides
       source: {kind: coined}
       field: Ordinary life and speech
       concept: run
-    - form: seruvei
+    - form: soruvei
       class: v
       gloss: to sit; to take or maintain a sitting posture
       source: {kind: coined}
       field: Ordinary life and speech
       concept: sit
-    - form: tavurei
+    - form: thavurei
       class: v
       gloss: to stand; to take or maintain an upright posture on the feet
       source: {kind: coined}
@@ -3272,7 +3272,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: put
-    - form: siruve
+    - form: siruvi
       class: v
       gloss: to find; to discover the location or presence of the named thing
       source: {kind: coined}
@@ -3296,13 +3296,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: close
-    - form: toreva
+    - form: thoriva
       class: v
       gloss: to begin; to start the named action or event
       source: {kind: coined}
       field: Ordinary life and speech
       concept: begin
-    - form: torurei
+    - form: thururei
       class: v
       gloss: to end; to bring the named action or event to its conclusion
       source: {kind: coined}
@@ -3344,31 +3344,31 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: arrive
-    - form: tavurua
+    - form: thavurua
       class: v
       gloss: to crawl; to move close to the ground using hands and knees or the body
       source: {kind: coined}
       field: Ordinary life and speech
       concept: crawl
-    - form: tavorai
+    - form: thavorai
       class: v
       gloss: to climb; to move up the named rise or support
       source: {kind: coined}
       field: Ordinary life and speech
       concept: climb
-    - form: tavurai
+    - form: thavurai
       class: v
       gloss: to jump; to leave the ground by pushing with the feet
       source: {kind: coined}
       field: Ordinary life and speech
       concept: jump
-    - form: tavarai
+    - form: thavarai
       class: v
       gloss: to fall; to move downward without support
       source: {kind: coined}
       field: Ordinary life and speech
       concept: fall
-    - form: tavoroa
+    - form: thavoroa
       class: v
       gloss: to rise; to move upward from a lower position
       source: {kind: coined}
@@ -3386,19 +3386,19 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: exit
-    - form: retarei
+    - form: ratharei
       class: v
       gloss: to return; to go or come back to a previous place or condition
       source: {kind: coined}
       field: Ordinary life and speech
       concept: return
-    - form: tavare
+    - form: thavari
       class: v
       gloss: to follow; to go after the named person or thing or adhere to the stated course
       source: {kind: coined}
       field: Ordinary life and speech
       concept: follow
-    - form: tavaroa
+    - form: thavaroa
       class: v
       gloss: to lead; to guide the named person or group
       source: {kind: coined}
@@ -3410,7 +3410,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: carry
-    - form: tarorei
+    - form: tharorei
       class: v
       gloss: to move; to change position or cause the named thing to change position
       source: {kind: coined}
@@ -3452,13 +3452,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: catch
-    - form: toralua
+    - form: thoralua
       class: v
       gloss: to build; to assemble the named structure
       source: {kind: coined}
       field: Ordinary life and speech
       concept: build
-    - form: toralei
+    - form: thoralei
       class: v
       gloss: to create; to bring the named thing into being, physical or imagined
       source: {kind: coined}
@@ -3476,7 +3476,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: destroy
-    - form: toruvei
+    - form: thoruvei
       class: v
       gloss: to change; to make or undergo a difference in form, condition or conduct
       source: {kind: coined}
@@ -3542,7 +3542,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: understand
-    - form: varevei
+    - form: varivei
       class: v
       gloss: to remember; to retain or recall the named matter, not limited to trained deep memorization
       source: {kind: coined}
@@ -3584,13 +3584,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: wish-verb
-    - form: luevarei
+    - form: luivarei
       class: v
       gloss: to hope; to desire a possible outcome while allowing its uncertainty
       source: {kind: coined}
       field: Senses and feelings
       concept: hope-verb
-    - form: torirua
+    - form: thorirua
       class: v
       gloss: to intend; to have the named action or outcome as one's purpose
       source: {kind: coined}
@@ -3602,13 +3602,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: choose
-    - form: morave
+    - form: moravi
       class: v
       gloss: to prefer; to want the named option more than the alternative introduced by sorei
       source: {kind: coined}
       field: Ordinary life and speech
       concept: prefer
-    - form: tiruarei
+    - form: thiruarei
       class: v
       gloss: to try; to make an effort to perform the named action, whether or not it succeeds
       source: {kind: coined}
@@ -3620,7 +3620,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: search
-    - form: tavurie
+    - form: thavurio
       class: v
       gloss: to meet; to encounter or join the named person
       source: {kind: coined}
@@ -3632,31 +3632,31 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: help
-    - form: merurei
+    - form: mirurei
       class: v
       gloss: to share; to make the named resource available with the person introduced by ki
       source: {kind: coined}
       field: Ordinary life and speech
       concept: share
-    - form: merorei
+    - form: mirorei
       class: v
       gloss: to trade; to exchange the named thing for another introduced by ki
       source: {kind: coined}
       field: Ordinary life and speech
       concept: trade
-    - form: merurai
+    - form: mirurai
       class: v
       gloss: to buy; to acquire the named thing for an agreed payment
       source: {kind: coined}
       field: Ordinary life and speech
       concept: buy
-    - form: merorua
+    - form: mirorua
       class: v
       gloss: to sell; to transfer the named thing for an agreed payment
       source: {kind: coined}
       field: Ordinary life and speech
       concept: sell
-    - form: varove
+    - form: varovi
       class: v
       gloss: to promise; to commit oneself to the named future action or undertaking
       source: {kind: coined}
@@ -3674,7 +3674,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: forgive-verb
-    - form: nuvorea
+    - form: nuvoria
       class: v
       gloss: to refuse; to decline the named offer, request or action
       source: {kind: coined}
@@ -3686,25 +3686,25 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: agree-verb
-    - form: karave
+    - form: karavi
       class: v
       gloss: to fight; to engage in a struggle against the named opponent
       source: {kind: coined}
       field: Ordinary life and speech
       concept: fight
-    - form: karove
+    - form: karovi
       class: v
       gloss: to hit; to strike the named person or thing
       source: {kind: coined}
       field: Ordinary life and speech
       concept: hit
-    - form: nurave
+    - form: nuravi
       class: v
       gloss: to kill; to cause the named living being to die
       source: {kind: coined}
       field: Ordinary life and speech
       concept: kill
-    - form: selarue
+    - form: silarui
       class: v
       gloss: to defend; to protect the named person, thing or position against harm or attack
       source: {kind: coined}
@@ -3716,7 +3716,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: attack
-    - form: tavurea
+    - form: thavuria
       class: v
       gloss: to flee; to run or withdraw from danger introduced by tha
       source: {kind: coined}
@@ -3728,31 +3728,31 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: threaten
-    - form: tarovei
+    - form: tharovei
       class: v
       gloss: to stop; to cease the named action or halt the named movement
       source: {kind: coined}
       field: Ordinary life and speech
       concept: stop
-    - form: tarurea
+    - form: tharuria
       class: v
       gloss: to continue; to keep performing the named action or maintain its course
       source: {kind: coined}
       field: Ordinary life and speech
       concept: continue
-    - form: varurea
+    - form: varuria
       class: v
       gloss: to wait; to remain pending the stated arrival, event or opportunity
       source: {kind: coined}
       field: Ordinary life and speech
       concept: wait
-    - form: toruei
+    - form: thoruei
       class: v
       gloss: to happen; to occur, with the event or matter as subject
       source: {kind: coined}
       field: Ordinary life and speech
       concept: happen
-    - form: taviri
+    - form: thaviri
       class: v
       gloss: to kneel; to lower oneself onto one or both knees
       source: {kind: coined}
@@ -3776,7 +3776,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: cover-verb
-    - form: malavue
+    - form: malavui
       class: v
       gloss: to uncover; to remove a covering from the named thing
       source: {kind: coined}
@@ -3788,7 +3788,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: hide
-    - form: silurea
+    - form: siluria
       class: v
       gloss: to reveal; to bring the named thing into sight or knowledge
       source: {kind: coined}
@@ -3800,7 +3800,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: lock-verb
-    - form: karalue
+    - form: karalui
       class: v
       gloss: to unlock; to release the lock securing the named closure
       source: {kind: coined}
@@ -3829,13 +3829,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: place-noun
-    - form: seraro
+    - form: siraro
       class: n
       gloss: a direction; the course toward which something points or moves
       source: {kind: coined}
       field: Ordinary life and speech
       concept: direction
-    - form: serarau
+    - form: sirarai
       class: n
       gloss: distance; the extent of separation between places
       source: {kind: coined}
@@ -3847,19 +3847,19 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: far
-    - form: serue
+    - form: sirui
       class: part
       gloss: beside; followed by the person or thing whose side is the reference
       source: {kind: coined}
       field: Ordinary life and speech
       concept: beside
-    - form: seruai
+    - form: siruai
       class: part
       gloss: between; followed by the named things whose interval is the reference
       source: {kind: coined}
       field: Ordinary life and speech
       concept: between
-    - form: serurai
+    - form: sirurai
       class: part
       gloss: among; followed by the group surrounding or including the referent
       source: {kind: coined}
@@ -3919,7 +3919,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: right-direction
-    - form: seruve
+    - form: saruvi
       class: n
       gloss: the center; the middle point or region
       source: {kind: coined}
@@ -3937,19 +3937,19 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: down
-    - form: norave
+    - form: noravi
       class: adv
       gloss: forward; toward the front or ongoing course
       source: {kind: coined}
       field: Ordinary life and speech
       concept: forward
-    - form: rorave
+    - form: roravi
       class: adv
       gloss: backward; toward the rear
       source: {kind: coined}
       field: Ordinary life and speech
       concept: backward
-    - form: tharue
+    - form: tharui
       class: adv
       gloss: away; to greater separation from the reference point
       source: {kind: coined}
@@ -3966,7 +3966,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: across
-    - form: serorei
+    - form: sirorei
       class: part
       gloss: around; followed by the thing surrounded or passed along its outside
       source: {kind: coined}
@@ -3995,7 +3995,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: inside
-    - form: tharue tha irinei
+    - form: tharui tha irinei
       class: adv
       gloss: away from here; moving to greater separation from the speaker's place
       source: {kind: coined}
@@ -4061,7 +4061,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: then
-    - form: relanu
+    - form: rilanu
       class: adv
       gloss: yesterday; on the day immediately before today
       source: {kind: coined}
@@ -4108,7 +4108,7 @@ data:
       gloss: a meal; an occasion of eating
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: toruroa
+    - form: thoruroa
       class: n
       gloss: an end; the final boundary or stage of a thing or event
       source: {kind: coined}
@@ -4120,7 +4120,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: long-duration
-    - form: loravue
+    - form: loravui
       class: adj
       gloss: short in duration; brief rather than long-lasting
       source: {kind: coined}
@@ -4156,7 +4156,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: soon
-    - form: lararue
+    - form: lararui
       class: adv
       gloss: later; after the current or previously stated time
       source: {kind: coined}
@@ -4221,7 +4221,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: today
-    - form: loranei relarei
+    - form: loranei rilarei
       class: n
       gloss: the past; time before now
       source: {kind: coined}
@@ -4322,13 +4322,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: next
-    - form: ir toruroa
+    - form: ir thoruroa
       class: part
       gloss: finally; at the ending of the sequence
       source: {kind: coined}
       field: Ordinary life and speech
       concept: finally
-    - form: relarei
+    - form: rilarei
       class: adj
       gloss: previous; immediately preceding the stated reference in an ordered sequence
       source: {kind: coined}
@@ -4441,13 +4441,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: another
-    - form: naravae
+    - form: naravai
       class: adj
       gloss: same; identical in the relevant identity or property
       source: {kind: coined}
       field: Ordinary life and speech
       concept: same
-    - form: nuravae
+    - form: nuravai
       class: adj
       gloss: different; not identical in the relevant identity or property
       source: {kind: coined}
@@ -4627,7 +4627,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: supposedly
-    - form: varaloe
+    - form: voraloa
       class: adv
       gloss: in fact; actually; introduces what the speaker asserts to be the real case
       source: {kind: coined}
@@ -4657,25 +4657,25 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: guess-verb
-    - form: varelua
+    - form: varilua
       class: v
       gloss: to assume; to take a claim as a working premise without first establishing it
       source: {kind: coined}
       field: Ordinary life and speech
       concept: assume-verb
-    - form: sirave
+    - form: siravi
       class: adj
       gloss: correct; fitting the relevant fact, answer or standard
       source: {kind: coined}
       field: Ordinary life and speech
       concept: correct
-    - form: nu sirave
+    - form: nu siravi
       class: adj
       gloss: incorrect; failing to fit the relevant fact, answer or standard
       source: {kind: coined}
       field: Ordinary life and speech
       concept: incorrect
-    - form: nuvare
+    - form: nuvari
       class: v
       gloss: to disagree; to hold a different opinion on the named matter
       source: {kind: coined}
@@ -4699,19 +4699,19 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: but
-    - form: nure
+    - form: nuri
       class: conj
-      gloss: "nor; after a negated clause introduces a second negated alternative: nu thurei mi nure nu sorarei mi, that person neither comes nor speaks"
+      gloss: "nor; after a negated clause introduces a second negated alternative: nu thurei mi nuri nu sorarei mi, that person neither comes nor speaks"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: nor
-    - form: mire
+    - form: miri
       class: conj
-      gloss: "because; introduces the complete reason clause: thurei mi mire morei mi melua, that person comes because they want food"
+      gloss: "because; introduces the complete reason clause: thurei mi miri morei mi milua, that person comes because they want food"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: because
-    - form: mirelo
+    - form: mirilo
       class: conj
       gloss: therefore; introduces the asserted consequence of the preceding complete clause
       source: {kind: coined}
@@ -4747,37 +4747,37 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: although
-    - form: tarelu
+    - form: tharilu
       class: conj
       gloss: however; introduces a contrasting complete clause after a previous assertion
       source: {kind: coined}
       field: Ordinary life and speech
       concept: however
-    - form: tarelua
+    - form: tharilua
       class: conj
       gloss: nevertheless; introduces what remains true despite the previous conceded fact
       source: {kind: coined}
       field: Ordinary life and speech
       concept: nevertheless
-    - form: tarale
+    - form: tharali
       class: part
       gloss: despite; introduces the named adverse circumstance that does not prevent the main assertion
       source: {kind: coined}
       field: Ordinary life and speech
       concept: despite
-    - form: torelo
+    - form: thorilo
       class: part
-      gloss: "instead of; introduces the option replaced: mirarei vi vanaril torelo kalanu, you give a cup instead of a pot"
+      gloss: "instead of; introduces the option replaced: mirarei vi vanaril thorilo kalanu, you give a cup instead of a pot"
       source: {kind: coined}
       field: Ordinary life and speech
       concept: instead
-    - form: sere
+    - form: siri
       class: part
       gloss: like; introduces the person or thing resembled in the stated respect
       source: {kind: coined}
       field: Ordinary life and speech
       concept: like
-    - form: serelo
+    - form: sirilo
       class: part
       gloss: as; introduces the role or capacity in which a person acts, not merely a resemblance
       source: {kind: coined}
@@ -4807,7 +4807,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: whether
-    - form: varole
+    - form: varola
       class: conj
       gloss: that is; introduces a restatement of the preceding phrase or clause
       source: {kind: coined}
@@ -4825,37 +4825,37 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: for-example
-    - form: senuei
+    - form: sinuei
       class: part
       gloss: except; introduces the member excluded from the relevant set
       source: {kind: coined}
       field: Ordinary life and speech
       concept: except
-    - form: nirele
+    - form: nirili
       class: adv
       gloss: only; restricts the following named member or condition
       source: {kind: coined}
       field: Ordinary life and speech
       concept: only
-    - form: nirelu
+    - form: nirilu
       class: adv
       gloss: even; includes the following member or condition despite expected exclusion
       source: {kind: coined}
       field: Ordinary life and speech
       concept: even
-    - form: nireloa
+    - form: niriloa
       class: adv
       gloss: also; adds the following member or predicate to one already asserted
       source: {kind: coined}
       field: Ordinary life and speech
       concept: also
-    - form: nirelua
+    - form: nirilua
       class: adv
       gloss: especially; singles out the following member or condition as particularly relevant
       source: {kind: coined}
       field: Ordinary life and speech
       concept: especially
-    - form: nu sere
+    - form: nu siri
       class: part
       gloss: unlike; not like the following person or thing in the stated respect
       source: {kind: coined}
@@ -4921,7 +4921,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: new
-    - form: narurea
+    - form: naruria
       class: adj
       gloss: slow; moving or occurring at low speed
       source: {kind: coined}
@@ -4980,7 +4980,7 @@ data:
       gloss: worth; the value attributed to something, whether material or otherwise
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: sarurea
+    - form: saruria
       class: adj
       gloss: useful; serving the stated practical purpose
       source: {kind: coined}
@@ -5028,13 +5028,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: barely
-    - form: sarevei
+    - form: sarovei
       class: adj
       gloss: similar; alike in the relevant respect
       source: {kind: coined}
       field: Ordinary life and speech
       concept: similar
-    - form: sararue
+    - form: sararui
       class: adj
       gloss: opposite; directly opposed in direction, placement or the stated relation
       source: {kind: coined}
@@ -5070,7 +5070,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: worthless
-    - form: nu sarurea
+    - form: nu saruria
       class: adj
       gloss: useless; serving no useful purpose in the stated context
       source: {kind: coined}
@@ -5100,7 +5100,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: can
-    - form: tunavei
+    - form: thunavei
       class: adj
       gloss: possible; capable of occurring or being realized, whether or not permitted
       source: {kind: coined}
@@ -5124,7 +5124,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: ought
-    - form: tuvoroa
+    - form: thuvoroa
       class: adj
       gloss: required; obligatory under the stated rule or circumstances
       source: {kind: coined}
@@ -5136,13 +5136,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: optional
-    - form: tuvavei
+    - form: thuvavei
       class: adj
       gloss: allowed; permitted under the relevant authority or rule
       source: {kind: coined}
       field: Ordinary life and speech
       concept: allowed
-    - form: tuvuvei
+    - form: thuvuvei
       class: adj
       gloss: forbidden; prohibited under the relevant authority or rule
       source: {kind: coined}
@@ -5160,13 +5160,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: prohibit
-    - form: tunurei
+    - form: thunurei
       class: adj
       gloss: free to act; unconstrained in the action under discussion
       source: {kind: coined}
       field: Ordinary life and speech
       concept: free
-    - form: tunuvei
+    - form: thunuvei
       class: adj
       gloss: constrained; restricted in the action under discussion
       source: {kind: coined}
@@ -5178,13 +5178,13 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: willing
-    - form: torivei
+    - form: thorivei
       class: adj
       gloss: intended; planned as the agent’s purpose
       source: {kind: coined}
       field: Ordinary life and speech
       concept: intended
-    - form: torivea
+    - form: thorivia
       class: adj
       gloss: accidental; occurring without being the agent’s purpose
       source: {kind: coined}
@@ -5196,7 +5196,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: cannot
-    - form: nu tunavei
+    - form: nu thunavei
       class: adj
       gloss: impossible; not capable of occurring or being realized
       source: {kind: coined}
@@ -5273,19 +5273,19 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: ruler
-    - form: toranei
+    - form: thoranei
       class: n
       gloss: a worker; a person doing work
       source: {kind: coined}
       field: Ordinary life and speech
       concept: worker
-    - form: torarunei
+    - form: thorarunei
       class: n
       gloss: an artisan; a worker skilled in making or repairing things
       source: {kind: coined}
       field: Ordinary life and speech
       concept: artisan
-    - form: meronei
+    - form: mironei
       class: n
       gloss: a merchant; a person engaged in buying and selling
       source: {kind: coined}
@@ -5297,25 +5297,25 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: name-noun
-    - form: sarueri
+    - form: saruiri
       class: n
       gloss: a title; an appellation expressing an office, rank or honor
       source: {kind: coined}
       field: Ordinary life and speech
       concept: title
-    - form: saruel
+    - form: saruil
       class: n
       gloss: a rank; a position in an order of status or responsibility
       source: {kind: coined}
       field: Ordinary life and speech
       concept: rank
-    - form: toraloa
+    - form: thoraloa
       class: n
       gloss: a custom; an established shared way of acting
       source: {kind: coined}
       field: Ordinary life and speech
       concept: custom
-    - form: vareloa
+    - form: variloa
       class: n
       gloss: a tradition; a practice or account handed down across generations
       source: {kind: coined}
@@ -5327,31 +5327,31 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: law
-    - form: vararue
+    - form: vararui
       class: n
       gloss: a rule; a stated requirement governing a particular activity
       source: {kind: coined}
       field: Ordinary life and speech
       concept: rule
-    - form: torario
+    - form: thorario
       class: n
       gloss: an order; a coherent arrangement or organization of things in a sequence or system, distinct from a command
       source: {kind: coined}
       field: Ordinary life and speech
       concept: order-noun
-    - form: taraloa
+    - form: tharaloa
       class: n
       gloss: a command; a directive given by someone claiming authority
       source: {kind: coined}
       field: Ordinary life and speech
       concept: command-noun
-    - form: taravei
+    - form: tharavei
       class: n
       gloss: obedience; acting in accordance with a command or binding rule
       source: {kind: coined}
       field: Ordinary life and speech
       concept: obedience
-    - form: larelia
+    - form: larilia
       class: n
       gloss: justice; fair treatment and due regard for persons and claims
       source: {kind: coined}
@@ -5363,19 +5363,19 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: injustice
-    - form: larove
+    - form: larovi
       class: adj
       gloss: right; morally acceptable under the ethical judgment being stated, not merely factually correct
       source: {kind: coined}
       field: Ordinary life and speech
       concept: right-ethical
-    - form: nurove
+    - form: nurovi
       class: adj
       gloss: wrong; morally unacceptable under the ethical judgment being stated, not merely factually incorrect
       source: {kind: coined}
       field: Ordinary life and speech
       concept: wrong-ethical
-    - form: seloria
+    - form: siloria
       class: n
       gloss: peace; freedom from active hostility or violence
       source: {kind: coined}
@@ -5387,25 +5387,25 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: war
-    - form: tunuroa
+    - form: thunuroa
       class: n
       gloss: freedom; the condition of being free to act
       source: {kind: coined}
       field: Ordinary life and speech
       concept: freedom
-    - form: tunuaro
+    - form: thunuaro
       class: n
       gloss: captivity; confinement under another’s control
       source: {kind: coined}
       field: Ordinary life and speech
       concept: captivity
-    - form: merarua
+    - form: mirarua
       class: n
       gloss: a gift; something transferred without requiring an agreed return, distinct from an exchange or debt
       source: {kind: coined}
       field: Ordinary life and speech
       concept: gift
-    - form: meraroa
+    - form: miraroa
       class: n
       gloss: an exchange; a transfer of things or services between parties in return for one another
       source: {kind: coined}
@@ -5417,37 +5417,37 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: debt
-    - form: meruvei
+    - form: miruvei
       class: n
       gloss: wealth; an abundance of resources or recognized value, including the accounts and memory held by a household
       source: {kind: coined}
       field: Ordinary life and speech
       concept: wealth
-    - form: meruaro
+    - form: miruaro
       class: n
       gloss: poverty; a shortage of resources for one’s needs or standing
       source: {kind: coined}
       field: Ordinary life and speech
       concept: poverty
-    - form: meruari
+    - form: miruari
       class: n
       gloss: property; things over which a person or group has recognized possession or rights
       source: {kind: coined}
       field: Ordinary life and speech
       concept: property
-    - form: meruroa
+    - form: miruroa
       class: n
       gloss: ownership; the recognized relation of belonging to an owner, distinct from the tending of the Whole
       source: {kind: coined}
       field: Ordinary life and speech
       concept: ownership
-    - form: marurea
+    - form: maruria
       class: n
       gloss: honor; respected standing or esteem
       source: {kind: coined}
       field: Ordinary life and speech
       concept: honor
-    - form: silurue
+    - form: silurui
       class: n
       gloss: a secret; a matter kept from general knowledge, not restricted to the interior’s custodial knowledge
       source: {kind: coined}
@@ -5459,7 +5459,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: knowledge
-    - form: mavurea
+    - form: mavuria
       class: n
       gloss: a being; something that exists, including a living being or a spirit where asserted
       source: {kind: coined}
@@ -5477,55 +5477,55 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: origin
-    - form: torevaro
+    - form: thorivaro
       class: n
       gloss: a beginning; the first stage or start of a thing or event
       source: {kind: coined}
       field: Ordinary life and speech
       concept: beginning
-    - form: puraroa
+    - form: vuraroa
       class: n
       gloss: completion; the condition or event of finishing what was undertaken
       source: {kind: coined}
       field: Ordinary life and speech
       concept: completion
-    - form: toruro
+    - form: thoruro
       class: n
       gloss: a change; a difference arising in a thing’s form, condition or conduct
       source: {kind: coined}
       field: Ordinary life and speech
       concept: change-noun
-    - form: torurio
+    - form: thorurio
       class: n
       gloss: a transformation; a substantial change of form or nature
       source: {kind: coined}
       field: Ordinary life and speech
       concept: transformation
-    - form: pural
+    - form: vural
       class: n
       gloss: a part; a constituent portion of a whole
       source: {kind: coined}
       field: Ordinary life and speech
       concept: part
-    - form: toralia
+    - form: thoralia
       class: n
       gloss: a cause; something that brings an event or condition about
       source: {kind: coined}
       field: Ordinary life and speech
       concept: cause
-    - form: torulia
+    - form: thorulia
       class: n
       gloss: an effect; the event or condition brought about by a cause
       source: {kind: coined}
       field: Ordinary life and speech
       concept: effect
-    - form: sireloa
+    - form: siriloa
       class: n
       gloss: a reason; the fact or consideration explaining why an event occurs
       source: {kind: coined}
       field: Ordinary life and speech
       concept: reason
-    - form: torelia
+    - form: thorilia
       class: n
       gloss: a purpose; the intended outcome for which an action is undertaken
       source: {kind: coined}
@@ -5537,7 +5537,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: kind
-    - form: vararoi
+    - form: vararai
       class: adj
       gloss: real; actually existing or occurring, not merely imagined
       source: {kind: coined}
@@ -5591,7 +5591,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: of-course
-    - form: laru neravei vi
+    - form: laru niravei vi
       class: call
       gloss: listen, please; a conventional request that the addressee attend to sound or words
       source: {kind: coined}
@@ -5603,7 +5603,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: expression-look
-    - form: laru varurea vi
+    - form: laru varuria vi
       class: call
       gloss: wait, please; a conventional request to remain pending the stated event
       source: {kind: coined}
@@ -5615,9 +5615,9 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: expression-come-here
-    - form: tharue thaarei vi
+    - form: tharui thaarei vi
       class: call
-      gloss: go away; a conventional request to move away, with tharue before the going verb
+      gloss: go away; a conventional request to move away, with tharui before the going verb
       source: {kind: coined}
       field: Ordinary life and speech
       concept: expression-go-away
@@ -5627,7 +5627,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: expression-help
-    - form: tarovei vi
+    - form: tharovei vi
       class: call
       gloss: stop; a conventional urgent request to cease the action or movement
       source: {kind: coined}
@@ -5711,7 +5711,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: individual
-    - form: nu vararoi
+    - form: nu vararai
       class: adj
       gloss: unreal; imagined or not actually existing or occurring
       source: {kind: coined}
@@ -5763,7 +5763,7 @@ data:
       gloss: a knot of a keepers' thread; the knot that holds one custodian of the line
       source: {kind: coined}
       field: The keeping
-    - form: tavunao
+    - form: thavunao
       class: n
       gloss:
         - "a Walk; the custodians' circuit of a region's works in every tenth year"
@@ -5795,7 +5795,7 @@ data:
       gloss: Deepwater; the turning at the heart of the wet season
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: moraselo
+    - form: morasilo
       class: n
       gloss: a terrace; a step of earth held by its wall on a hillside
       source: {kind: coined}
@@ -5805,7 +5805,7 @@ data:
       gloss: to give under the hand; to yield to pressure and come back, as the substance of the works does
       source: {kind: coined}
       field: The keeping
-    - form: serumanei
+    - form: sirumanei
       class: n
       gloss: a council; people who sit to hear each side of a matter and settle it
       source: {kind: coined}
@@ -5825,7 +5825,7 @@ data:
       gloss: a reed
       source: {kind: coined}
       field: "Water, stone and growing things"
-    - form: tavoanu
+    - form: thavoanu
       class: n
       gloss: a path; a way walked on foot
       source: {kind: coined}
@@ -5850,7 +5850,7 @@ data:
       gloss: a reef; stone lying in the sea
       source: {kind: coined}
       field: "Water, stone and growing things"
-    - form: luorun tavaru
+    - form: luorun thavaru
       class: n
       gloss: a splint; wood bound along a broken leg
       source: {kind: coined}
@@ -5860,7 +5860,7 @@ data:
       gloss: to dig; to open the ground
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: nelurei
+    - form: nilurei
       class: v
       gloss: to laugh
       source: {kind: coined}
@@ -5871,7 +5871,7 @@ data:
       built: ["sili-", "-nei"]
       source: {kind: coined}
       field: The keeping
-    - form: tavuli
+    - form: thavuli
       class: n
       gloss: a pace; one step in walking
       source: {kind: coined}
@@ -5881,7 +5881,7 @@ data:
       gloss: a mark; a trace left on a surface where the eye can find it
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: saruelei
+    - form: saruilei
       class: v
       gloss: to raise; to confer a rank on the named person, with the rank introduced by a
       source: {kind: coined}
@@ -5901,17 +5901,17 @@ data:
       gloss: to crack; to split open without coming apart, as a white work cracks
       source: {kind: coined}
       field: The keeping
-    - form: selaro toruroa
+    - form: silaro thoruroa
       class: n
       gloss: the eaves; the lower edge of a roof, standing out past the wall
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: selaro luorun uralei
+    - form: silaro luorun uralei
       class: n
       gloss: a ridge-pole; the high timber along the top of a roof
       source: {kind: coined}
       field: Ordinary life and speech
-    - form: korua toruroa
+    - form: korua thoruroa
       class: n
       gloss: the crest; the high line along the top of a mountain ridge
       source: {kind: coined}
