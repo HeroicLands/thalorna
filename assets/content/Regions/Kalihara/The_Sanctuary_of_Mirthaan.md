@@ -26,7 +26,7 @@ Mirthaan is the sanctuary of the [[affiliation-tharivaan#the-ithakan|Ithakan]] i
 
 ## The Holding
 
-The valley is held by the terrace lineages, the [[place-koathevoi|Koathevoi]] chief among them, whose walls run up to the sanctuary's own; the sanctuary itself is the custodians'. Its kaan-sili come from every lineage of the island, and the terrace households see more of its custodians than any other Kaliharans of the interior do.
+The valley is held by the terrace lineages, the [[place-koathevoi|Koathivai]] chief among them, whose walls run up to the sanctuary's own; the sanctuary itself is the custodians'. Its kaan-sili come from every lineage of the island, and the terrace households see more of its custodians than any other Kaliharans of the interior do.
 
 ## What Is Seen from It
 
@@ -40,7 +40,7 @@ Mirthaan is a day's walk down from the crest of the Cloud Pass, and a day along 
 
 Every work Mirthaan's custodians tend is in dispute. Three of [[place-windstones|the wind-stones]] on the crest are dead and two more work badly, among them the stone of the Cloud Pass, which the Avoluthei who walk it with the custodians say is well, and say often; the terraces beneath it have had a dry [Wet-Turn]{.name data-type="lore/calendar"}. At the head of the Kuethori Gap the custodians tend [[place-stillwatersill|the Still-Water Sill]] every morning with the lake three hands above the Kuethori's marks, and they do not speak the Rite of Last Tending over a work that is still gray and giving.
 
-The quarrels come to the sanctuary from both sides. The Kuethori argue whether a live work can be given up, and the Master of the Terraces, whom Mirthaan's custodians serve, has counted the drowned terraces of [[place-koathevoi|Koathevoi]] and does not agree with the Elder of the Koathevoi on the cause. The custodians hold the procedure and the Council holds the decision, so Mirthaan keeps the tending exactly while the lineages argue over what it is still worth.
+The quarrels come to the sanctuary from both sides. The Kuethori argue whether a live work can be given up, and the Master of the Terraces, whom Mirthaan's custodians serve, has counted the drowned terraces of [[place-koathevoi|Koathivai]] and does not agree with the Elder of the Koathivai on the cause. The custodians hold the procedure and the Council holds the decision, so Mirthaan keeps the tending exactly while the lineages argue over what it is still worth.
 
 ## See Also {#see-also}
 

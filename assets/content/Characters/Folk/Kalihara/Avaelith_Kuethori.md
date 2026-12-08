@@ -83,7 +83,7 @@ She has said in public that she will treat with anyone, and some of those who co
 
 ### Companions
 
-- [[being-thaelaniithr|Thaelani Ithorinu]]: the Speaker for the Island, a friend since both were young Councilors.
+- [[being-thaelaniithr|Thailani Ithorinu]]: the Speaker for the Island, a friend since both were young Councilors.
 - [[being-veitharikuet|Veithari Kuethori]]: a merchant-prince of Nalurithan, born to a woman of the lineage, who trades abroad and carries her questions with him.
 
 ### Patrons
@@ -93,7 +93,7 @@ None.
 ### Enemies
 
 - [[being-luoritheiluak|Luorithei Luakovan]]: the Convener of the Councils, who will not call the council over the sill.
-- The Elder of the lineage [Koathevoi]{.name data-type="affiliation/lineage"}, whose count of the drowned terraces lays the loss on the lake and the sill.
+- The Elder of the lineage [Koathivai]{.name data-type="affiliation/lineage"}, whose count of the drowned terraces lays the loss on the lake and the sill.
 
 ### Affiliations
 

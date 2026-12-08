@@ -67,13 +67,13 @@ The Kuethori (_kuethori_, swift current) hold [[place-klhrkthrgap|the Kuethori G
 
 The lineage's business is the lake. The Kuethori hold that the sill keeps the lake to its level, have held the sill since the lineage's memory begins, and every household keeps the lineage's marks and consults the sill's work before it plans a season's planting. The households tend the work jointly with the custodians out of [[place-mirthaan|Mirthaan]], who perform the procedures while the Kuethori walk the work with them.
 
-Of the great lineages of the island, the Kuethori stand to lose the most by the failing. The lake has risen three hands above the lineage's marks, and the lowest terraces of [[place-koathevoi|Koathevoi]] are under water. The sill is as gray, and gives as much under the hand, as in the oldest account anyone has of it, and the custodians do not hold the [Rite of Last Tending]{.name data-type="lore/custom"} for a work that is not dark. The village argues, openly and often, whether a live work can be given up, and whether the lineage should be the first to say that it has.
+Of the great lineages of the island, the Kuethori stand to lose the most by the failing. The lake has risen three hands above the lineage's marks, and the lowest terraces of [[place-koathevoi|Koathivai]] are under water. The sill is as gray, and gives as much under the hand, as in the oldest account anyone has of it, and the custodians do not hold the [Rite of Last Tending]{.name data-type="lore/custom"} for a work that is not dark. The village argues, openly and often, whether a live work can be given up, and whether the lineage should be the first to say that it has.
 
 The ledge road is the lineage's second charge. Nobody goes down the gorge without a Kuethori on the ledge, and in [[lore-walksreckon|Deepwater]] the lower ledge goes under and the gap is closed.
 
 ## Relations
 
-The Kuethori sit in [[affiliation-councilisland|the Council of the Island]] through their Elder, and they stand with the custodianship of [[affiliation-tharivaan|Thári-vaan]] in the tending of the sill. The Master of the Terraces and the Elder of the lineage [Koathevoi]{.name data-type="affiliation/lineage"}, whose lowest terraces the lake has taken, have each counted the loss, and the two counts do not agree on its cause.
+The Kuethori sit in [[affiliation-councilisland|the Council of the Island]] through their Elder, and they stand with the custodianship of [[affiliation-tharivaan|Thári-vaan]] in the tending of the sill. The Master of the Terraces and the Elder of the lineage [Koathivai]{.name data-type="affiliation/lineage"}, whose lowest terraces the lake has taken, have each counted the loss, and the two counts do not agree on its cause.
 
 ## The Lineage Now {#present}
 
@@ -90,7 +90,7 @@ The Kin of the Lineage live in the households at [[place-kuethori|Kuethori]] on 
 [[place-stillwatersill|The Still-Water Sill]]
 : the work across the river
 
-[[place-koathevoi|Koathevoi]]
+[[place-koathevoi|Koathivai]]
 : the terrace town the risen lake has reached
 
 [[affiliation-councilisland|The Council of the Island]]

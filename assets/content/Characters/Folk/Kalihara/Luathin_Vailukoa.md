@@ -95,7 +95,7 @@ He keeps the stone's flicker from the people whose lives depend on it, and he ha
 
 ### Patrons
 
-- [[being-thaelaniithr|Thaelani Ithorinu]]: the Speaker for the Island, to whom he reports for the Council.
+- [[being-thaelaniithr|Thailani Ithorinu]]: the Speaker for the Island, to whom he reports for the Council.
 
 ### Enemies
 

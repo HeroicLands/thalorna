@@ -38,17 +38,17 @@ This is the first knot, and it is new./
 Koathini Ithivanoa./
 Formed at Mirthaan. Raised to kaan-vaar this Dry-Turn, in the eight hundred and first Walk./
 She held the terrace stones of the lower valley under the custodians, from her tenth year./
-She is held for this: every morning of her formation she counted the drowned walls of Koathevoi/
+She is held for this: every morning of her formation she counted the drowned walls of Koathivai/
 from the sanctuary's terrace, and she holds the count, morning by morning, and the count is right./
 She carried the tools at four Last Tendings. She has said none./
 What answers her is hers, and it is not said at a giving./
-She received the holding from Thaekunei Reikovael.
+She received the holding from Thaikunei Reikovail.
 
 [The custodians:]{.speaker}/
 The knot is held.
 
 [The one who formed her:]{.speaker}/
-Thaekunei Reikovael./
+Thaikunei Reikovail./
 That is my knot. I say it as it was said over me, and nothing is added to it for being mine./
 Formed at Mirthaan. Raised to kaan-vaar at Wet-Turn, in the seven hundred and ninety-eighth Walk./
 She held the terrace stones under the Cloud Pass, and the rain of those terraces for four Walks./
@@ -68,16 +68,16 @@ He walked the crest with the custodians of the wind-stones, six Walks running,/
 and wintered at Kuomithei, and was never late to it before the paths closed./
 He is held for this: he held the count of the storms that broke on the crest,/
 storm by storm, for six Walks, and gave it to Mirthaan at every Wet-Turn./
-He said the Last Tending at the red terraces of the Reikovael./
+He said the Last Tending at the red terraces of the Reikovail./
 He said the Last Tending at the terrace stone of the Koaluthei./
 He said the Last Tending at the stone of the river bend of the Marithoa./
-He received the holding from Kuaelithei Avonithei.
+He received the holding from Kuailithei Avonithei.
 
 [The custodians:]{.speaker}/
 The knot is held.
 
 [The one who formed her:]{.speaker}/
-Kuaelithei Avonithei./
+Kuailithei Avonithei./
 Formed at Mirthaan. Raised to kaan-vaar at Stillwater, in the seven hundred and ninety-second Walk./
 She held the terrace stones of the upper valley, and taught at Mirthaan forty years./
 She is held for this: she formed nine kaan-sili, and seven are knots on threads of Mirthaan./
@@ -142,13 +142,13 @@ Formed at Mirthaan. Raised to kaan-vaar at Dry-Turn, in the seven hundred and se
 He held the stones of the lake shore./
 He is held for this: he counted the reed herons of the shore below the sanctuary every Stillwater of his watch,/
 and the count is said at Mirthaan still, at every Stillwater, after his name./
-He received the holding from Tavaelith Reiluvao.
+He received the holding from Thavailith Reiluvao.
 
 [The custodians:]{.speaker}/
 The knot is held.
 
 [The one who formed her:]{.speaker}/
-Tavaelith Reiluvao./
+Thavailith Reiluvao./
 Formed at Mirthaan. Raised to kaan-vaar at Wet-Turn, in the seven hundred and seventy-fourth Walk./
 She held the terrace stones of the upper valley./
 She is held for this: she walked the Tenth-Year Walk of the terraces eleven times,/
@@ -190,13 +190,13 @@ Manothua Ithorinu./
 Formed at Mirthaan. Raised to kaan-vaar at Dry-Turn, in the sixth Walk./
 He held the terrace stones of the lower valley./
 He is held for this: he is the first of this line who was not on the island on the morning./
-He received the holding from Kaluvao Koathevoi.
+He received the holding from Kaluvao Koathivai.
 
 [The custodians:]{.speaker}/
 The knot is held.
 
 [The one who formed her:]{.speaker}/
-Kaluvao Koathevoi./
+Kaluvao Koathivai./
 Formed at Mirthaan. Raised to kaan-vaar at Wet-Turn, in the second Walk./
 He was a child on the morning./
 He is held for this: he held what he saw on the morning, and his account of it is kept in this knot./
@@ -257,17 +257,17 @@ vaei sai valithoa thinal, naei vaei mi narovei./
 koathini ithivanoa./
 sirulei mi ir mirthaan. saruelei manei mi a kaan-vaar ir loraroa noravei sai, ir tavunao ir surarei unoroa unarei naei unai./
 vaarei mi sari-sul ia moraselo ia korarua naruari urarei ithakan, laruaro lorianu ir surarei unoro ia mi./
-vaarei narei mi mirei sai. ir theialo lo, laruarei saruelei manei mi a kaan-vaar, telarei mi selanuo ia koathevoi ir vanuaro/
+vaarei narei mi mirei sai. ir theialo lo, laruarei saruelei manei mi a kaan-vaar, telarei mi selanuo ia koathivai ir vanuaro/
 tha moraselo ia mirthaan, naei vaarei mi soraloa, ir theialo seraei, naei vaei soraloa sirave./
 thorurei mi vonarei ia ithakan ir sari-kaan norurei unua. nu sarei mi sari-kaan norurei arai./
 saruvei vonarei lanu mi, naei vaei vonarei sao ia mi. ir loria lo, mirarei manei kaan-sari-val, nu sarei manei sao./
-mirarei thaekunei reikovael vaarari a mi.
+mirarei thaikunei reikovail vaarari a mi.
 
 [ithakan]{.speaker}/
 vaarei narei valithoa.
 
 [tharelonei ia mi]{.speaker}/
-thaekunei reikovael./
+thaikunei reikovail./
 vaei sao valithoa ia ni. sarei ni mi sere sarei ithakan mi urarua ni, naei nu thararei ni vonarei arai ir mi mire vaei mi ia ni./
 sirulei mi ir mirthaan. saruelei manei mi a kaan-vaar ir loraroa vanurei, ir tavunao ir surarei unoroa unarua naei unoro unora naei unarei./
 vaarei mi sari-sul ia moraselo urarei avoluthei, naei vanurai ia moraselo sao larui tavunao unua./
@@ -287,16 +287,16 @@ tavunei mi ur korua toruroa ki ithakan ia karun ia thuriao, larui tavunao unurei
 naei varovei mi ir kuomithei larui loraroa nuravei, naei ir loria arai nu larirua tharuvei mi a kuomithei lirui nu thunarei manei tavunei ur tavoanu./
 vaarei narei mi mirei sai. vaarei mi soraloa ia thural ur korua toruroa,/
 thural seraei, larui tavunao unurei, naei mirarei mi mi a mirthaan ir loraroa vanurei lo./
-sarei mi sari-kaan norurei ir moraselo naravei ia reikovael./
+sarei mi sari-kaan norurei ir moraselo naravei ia reikovail./
 sarei mi sari-kaan norurei ir sari-sul ia moraselo ia koaluthei./
 sarei mi sari-kaan norurei ir sari-sul ia marithoa./
-mirarei kuaelithei avonithei vaarari a mi.
+mirarei kuailithei avonithei vaarari a mi.
 
 [ithakan]{.speaker}/
 vaarei narei valithoa.
 
 [tharelonei ia mi]{.speaker}/
-kuaelithei avonithei./
+kuailithei avonithei./
 sirulei mi ir mirthaan. saruelei manei mi a kaan-vaar ir loraroa ithavanu, ir tavunao ir surarei unoroa unarua naei unoro unora naei unao./
 vaarei mi sari-sul ia moraselo ia korarua uralei, naei tharelo mi ir mirthaan larui lorianu unoro unua./
 vaarei narei mi mirei sai. tharelo mi kaan-sili unora, naei vaei kaan-sili unarua valithoa ur kaan-sari-val ia mirthaan./
@@ -361,13 +361,13 @@ sirulei mi ir mirthaan. saruelei manei mi a kaan-vaar ir loraroa noravei, ir tav
 vaarei mi sari-sul ia vanuroa ia vanuaro./
 vaarei narei mi mirei sai. telarei mi lirunei ia vanuroa naruvoa mirthaan ir loraroa ithavanu lo larui vaarari ia mi,/
 naei varao sarei ithakan soraloa ir mirthaan, ir loraroa ithavanu lo, lirua saruiro ia mi./
-mirarei tavaelith reiluvao vaarari a mi.
+mirarei thavailith reiluvao vaarari a mi.
 
 [ithakan]{.speaker}/
 vaarei narei valithoa.
 
 [tharelonei ia mi]{.speaker}/
-tavaelith reiluvao./
+thavailith reiluvao./
 sirulei mi ir mirthaan. saruelei manei mi a kaan-vaar ir loraroa vanurei, ir tavunao ir surarei unoroa unarua naei unoro unarua naei unua./
 vaarei mi sari-sul ia moraselo ia korarua uralei./
 vaarei narei mi mirei sai. tavunei mi tavunao ia moraselo ir loria unoro naei unai,/
@@ -409,13 +409,13 @@ manothua ithorinu./
 sirulei mi ir mirthaan. saruelei manei mi a kaan-vaar ir loraroa noravei, ir tavunao ir surarei unurei./
 vaarei mi sari-sul ia moraselo ia korarua naruari./
 vaarei narei mi mirei sai. vaei mi thinal ia kaan-sari-val sai, nu vaei mi ir kalihara ir theialo sao./
-mirarei kaluvao koathevoi vaarari a mi.
+mirarei kaluvao koathivai vaarari a mi.
 
 [ithakan]{.speaker}/
 vaarei narei valithoa.
 
 [tharelonei ia mi]{.speaker}/
-kaluvao koathevoi./
+kaluvao koathivai./
 sirulei mi ir mirthaan. saruelei manei mi a kaan-vaar ir loraroa vanurei, ir tavunao thinarei./
 vaei mi mavua ir theialo sao./
 vaarei narei mi mirei sai. vaarei mi vonarei, silanu mi mi ir theialo sao, naei vaarei valithoa sai silivaar ia mi./
@@ -479,7 +479,7 @@ nalanu, ir luarei, vaei korarua naruari ia vi.
 [[lore-itharidprt|The Departure of the Teachers]]
 : the further instructions given in haste, which every line of custodians carries
 
-[[place-koathevoi|Koathevoi]]
+[[place-koathevoi|Koathivai]]
 : the terrace town whose lowest walls stand in the risen lake
 
 [[place-kuomethei|Kuomithei]]

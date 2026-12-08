@@ -1,6 +1,6 @@
 ---
 shortcode: aneithovaikoa
-name: {full: Aneithovai Koathevoi, en: [Custodian Aneithovai]}
+name: {full: Aneithovai Koathivai, en: [Custodian Aneithovai]}
 type: being
 subType: npc
 description: "A kaan-vaar of the lake shore and the Voice of the Works for Kulanoa, who is heard first on any matter touching a work in the lake-shore assembly and takes no part in its agreement."
@@ -41,17 +41,17 @@ data:
 
 # Appearance {#appearance}
 
-Aneithovai Koathevoi is a 66-year-old woman who stands 5'3" tall with a light build. She has brown, wrinkled skin, gray hair pinned up, and dark brown eyes in a heart face. A custodian's cord at her waist is knotted at the count of the works she has tended.
+Aneithovai Koathivai is a 66-year-old woman who stands 5'3" tall with a light build. She has brown, wrinkled skin, gray hair pinned up, and dark brown eyes in a heart face. A custodian's cord at her waist is knotted at the count of the works she has tended.
 
 # Dossier {#dossier}
 
 **Age 66. Voice of the Works of Kulanoa. Wants the procedure kept to the letter, and the water given no say over it.**
 
-Aneithovai Koathevoi is the Voice of the Works for [[affiliation-kulanoa|Kulanoa]], sent by the custodians who tend the district's works. She is a kaan-vaar and sits with the assembly, heard first on any matter that touches a work, and she takes no part in the agreement. The works themselves stay the faith's, and no district decides a procedure.
+Aneithovai Koathivai is the Voice of the Works for [[affiliation-kulanoa|Kulanoa]], sent by the custodians who tend the district's works. She is a kaan-vaar and sits with the assembly, heard first on any matter that touches a work, and she takes no part in the agreement. The works themselves stay the faith's, and no district decides a procedure.
 
 ## Background
 
-She tends the works of the terraces at [[place-koathevoi|Koathevoi]], the tending-stones of the shore walls, by the procedures handed down, and she knows the drains the lineage has cut beside them. The water now stands three hands above the Kuethori's marks, and the lowest terraces of her own lineage lie in it. She has performed the tending-acts to the letter every season and has been asked whether they still serve.
+She tends the works of the terraces at [[place-koathevoi|Koathivai]], the tending-stones of the shore walls, by the procedures handed down, and she knows the drains the lineage has cut beside them. The water now stands three hands above the Kuethori's marks, and the lowest terraces of her own lineage lie in it. She has performed the tending-acts to the letter every season and has been asked whether they still serve.
 
 ## Psyche
 
@@ -89,8 +89,8 @@ None. The Voice answers to the custodians who sent her.
 
 - **[[affiliation-kulanoa|Kulanoa]]**: Aneithovai is an Ithakan and holds the office of Voice of the Works.
 - **[[affiliation-tharivaan|Thári-vaan]]**: she is a kaan-vaar.
-- **[[affiliation-kalihara|Kalihara]]**: she stands as an Ithakan of the lineage [Koathevoi]{.name data-type="affiliation/lineage"}.
+- **[[affiliation-kalihara|Kalihara]]**: she stands as an Ithakan of the lineage [Koathivai]{.name data-type="affiliation/lineage"}.
 
 ## Plot Hooks
 
-1. _Koathevoi · Tending — The Choked Drain._ The drain the lineage cut beside the lowest tending-stone of the shore chokes after each rise, and the water stands against the stone. Aneithovai puts no hand to anything at a work beyond its procedure, and she wants the drain cleared by hands that are not a custodian's and told what chokes it. [Weed of the lake, the same weed that grows thicker each year off Ithorinu, roots in the mouth of the drain after each rise. Clearing it holds for a turning; a drain cut higher up the wall holds longer, on ground the household above has not agreed to give.]{.secret}
+1. _Koathivai · Tending — The Choked Drain._ The drain the lineage cut beside the lowest tending-stone of the shore chokes after each rise, and the water stands against the stone. Aneithovai puts no hand to anything at a work beyond its procedure, and she wants the drain cleared by hands that are not a custodian's and told what chokes it. [Weed of the lake, the same weed that grows thicker each year off Ithorinu, roots in the mouth of the drain after each rise. Clearing it holds for a turning; a drain cut higher up the wall holds longer, on ground the household above has not agreed to give.]{.secret}

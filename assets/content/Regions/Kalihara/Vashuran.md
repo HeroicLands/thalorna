@@ -39,7 +39,7 @@ Spice is the port's trade: the island's spice comes down to foreign hulls here, 
 
 ## Who Rules and Keeps Order {#who-rules}
 
-Vashurán is a port of [[affiliation-kalihara|Kalihara]] and runs under the ports' own structure. Its Harbor-Warden, an officer of [[affiliation-wardensapproaches|the Wardens of the Approaches]], keeps the anchorage from the warden's hall, decides what a foreigner may see and holds a cargo for inquiry until satisfied, and the hall is known along the coast for missing nothing. Contracts between the foreign quarter and the port households go into the register at the wardens' hall in [[place-ilovanu|Ilovanu]], which keeps them for all four ports. The port's Scribes' Guild, under its master [[being-navateikoath|Navatei Koathevoi]], sets the fees for drawing up a document, and they are high.
+Vashurán is a port of [[affiliation-kalihara|Kalihara]] and runs under the ports' own structure. Its Harbor-Warden, an officer of [[affiliation-wardensapproaches|the Wardens of the Approaches]], keeps the anchorage from the warden's hall, decides what a foreigner may see and holds a cargo for inquiry until satisfied, and the hall is known along the coast for missing nothing. Contracts between the foreign quarter and the port households go into the register at the wardens' hall in [[place-ilovanu|Ilovanu]], which keeps them for all four ports. The port's Scribes' Guild, under its master [[being-navateikoath|Navathei Koathivai]], sets the fees for drawing up a document, and they are high.
 
 ## The Present {#present}
 

@@ -1,6 +1,6 @@
 ---
 shortcode: ilavorireikov
-name: {full: Ilavori Reikovael, en: [Ilavori of the Sill]}
+name: {full: Ilavori Reikovail, en: [Ilavori of the Sill]}
 type: being
 subType: npc
 description: "A bondservant of the Kuethori at the head of the Gap, a net-mender whom the Still-Water Sill answers, who feels it working badly at night and has been made to walk it at an hour the procedure does not name."
@@ -39,13 +39,13 @@ data:
 
 # Appearance {#appearance}
 
-Ilavori Reikovael is a 29-year-old man who stands 5'6" tall with a medium build. He has brown, weathered skin, black hair cropped close, and dark brown eyes in a round face with a snub nose and a small mouth. The backs of both hands are crossed with fine cuts from net-twine, and he keeps them still when he is spoken to.
+Ilavori Reikovail is a 29-year-old man who stands 5'6" tall with a medium build. He has brown, weathered skin, black hair cropped close, and dark brown eyes in a round face with a snub nose and a small mouth. The backs of both hands are crossed with fine cuts from net-twine, and he keeps them still when he is spoken to.
 
 # Dossier {#dossier}
 
 **Age 29. Bondservant of the Kuethori. Wants to be believed about the sill, and wants to go on being nobody in particular.**
 
-Ilavori Reikovael is a bondservant held in service to the lineage [[affiliation-lineagekuethori|Kuethori]] at [[place-kuethori|Kuethori]], the village on pilings at the head of [[place-klhrkthrgap|the Kuethori Gap]]. He mends the lineage's nets and carries for its households, and he answers to the lineage through its Elder, [[being-avaelithkueth|Avaelith Kuethori]]. He was born of the [Reikovael]{.name data-type="affiliation/lineage"} and has served the Kuethori since he was a boy. In the village he is _Vori_ to the household he serves and to nobody else.
+Ilavori Reikovail is a bondservant held in service to the lineage [[affiliation-lineagekuethori|Kuethori]] at [[place-kuethori|Kuethori]], the village on pilings at the head of [[place-klhrkthrgap|the Kuethori Gap]]. He mends the lineage's nets and carries for its households, and he answers to the lineage through its Elder, [[being-avaelithkueth|Avaelith Kuethori]]. He was born of the [Reikovail]{.name data-type="affiliation/lineage"} and has served the Kuethori since he was a boy. In the village he is _Vori_ to the household he serves and to nobody else.
 
 ## Background
 
@@ -93,7 +93,7 @@ None. Some of the lineage resent a bondservant being walked out to the sill at n
 ## Plot Hooks
 
 1. _Kuethori · Tending — Lamps on the Piling Walk._ The Kuethori walk [[place-stillwatersill|the Still-Water Sill]] at an hour the procedure does not name, and a custodian of [[place-mirthaan|Mirthaan]] has noticed the lamps on the piling walk at night. Ilavori wants someone who is not of the lineage to say whether the night walk is a tending, before the custodian asks him.
-2. _Kuethori · Order — Whose Bondservant._ A household of [[place-koathevoi|Koathevoi]], whose drowned terraces depend on the lake, has asked the Kuethori to lend it Ilavori for a turning so that he can say what the sill does. The Elder has not refused. Ilavori wants to know what a lineage owes a bondservant it lends.
+2. _Kuethori · Order — Whose Bondservant._ A household of [[place-koathevoi|Koathivai]], whose drowned terraces depend on the lake, has asked the Kuethori to lend it Ilavori for a turning so that he can say what the sill does. The Elder has not refused. Ilavori wants to know what a lineage owes a bondservant it lends.
 
 :::secret
 

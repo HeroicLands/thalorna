@@ -1,6 +1,6 @@
 ---
 shortcode: naoluvetheiav
-name: {full: Naoluvethei Avonithei, en: [Naoluvethei the Water-Carrier]}
+name: {full: Naoluvithei Avonithei, en: [Naoluvithei the Water-Carrier]}
 type: being
 subType: npc
 description: "A bondservant of the Ithorinu who carries water to the record hall of Ithorinu, whom a wind-stone of the Ring answers, and who feels the stone above the Cloud Pass working badly while its lineage says it is well."
@@ -38,25 +38,25 @@ data:
 
 # Appearance {#appearance}
 
-Naoluvethei Avonithei is a 22-year-old woman who stands 5'3" tall with a light build. She has clear brown skin, coily black hair pinned up out of the way and brown eyes in an oval face. The yoke she carries the water on has worn a smooth patch across one shoulder of every shift she owns.
+Naoluvithei Avonithei is a 22-year-old woman who stands 5'3" tall with a light build. She has clear brown skin, coily black hair pinned up out of the way and brown eyes in an oval face. The yoke she carries the water on has worn a smooth patch across one shoulder of every shift she owns.
 
 # Dossier {#dossier}
 
 **Age 22. Bondservant of the Ithorinu. Wants to say what she feels without being made to stop carrying water for it.**
 
-Naoluvethei Avonithei is a bondservant held in service to the lineage [Ithorinu]{.name data-type="affiliation/lineage"} at [[place-ithorianu|Ithorinu]], the lakeside town where the island's record of Council decisions is kept and recited. She carries water from the lake to the record hall, where the lineage's holders of record recite the decisions in turn, and she is in and out of the hall twenty times a day. She was born of the [Avonithei]{.name data-type="affiliation/lineage"} of the terraces and came into the Ithorinu's service as a girl. Her household calls her _Vethei_.
+Naoluvithei Avonithei is a bondservant held in service to the lineage [Ithorinu]{.name data-type="affiliation/lineage"} at [[place-ithorianu|Ithorinu]], the lakeside town where the island's record of Council decisions is kept and recited. She carries water from the lake to the record hall, where the lineage's holders of record recite the decisions in turn, and she is in and out of the hall twenty times a day. She was born of the [Avonithei]{.name data-type="affiliation/lineage"} of the terraces and came into the Ithorinu's service as a girl. Her household calls her _Vethei_.
 
 ## Background
 
 A wind-stone of [[place-klhrring|the Ring]] answers her: [[place-windstones|the wind-stone]] at the head of [[place-klhrcldpss|the Cloud Pass]], a long way off across the Bowl. She has felt it all her life. For two Wet-Turns she has felt it work badly, steady for days and then wrong, and in the last of them [[place-klhrestrrc|the Eastern Terraces]] under the pass had a dry Wet-Turn.
 
-[[affiliation-lineageavoluthei|The Avoluthei]], who hold the pass and walk the stone with its custodians, say the stone is well, and say it often. Naoluvethei said what she felt to the household she serves. The household told her to be quiet, because the lineage it serves keeps the Council's record and does not quarrel with a pass lineage over a bondservant's word.
+[[affiliation-lineageavoluthei|The Avoluthei]], who hold the pass and walk the stone with its custodians, say the stone is well, and say it often. Naoluvithei said what she felt to the household she serves. The household told her to be quiet, because the lineage it serves keeps the Council's record and does not quarrel with a pass lineage over a bondservant's word.
 
 ## Psyche
 
 ### Personality
 
-Naoluvethei is cheerful, quick and frank. She hears every recitation in the hall while she fills the jars, and she has a better memory for the island's decisions than she is supposed to have.
+Naoluvithei is cheerful, quick and frank. She hears every recitation in the hall while she fills the jars, and she has a better memory for the island's decisions than she is supposed to have.
 
 ### Motivation
 
@@ -78,7 +78,7 @@ She is a bondservant, and the lineage she serves can send her to a hamlet on the
 
 ### Patrons
 
-None. The lineage she serves answers for her through its Elder, [[being-thaelaniithr|Thaelani Ithorinu]], the Speaker for the Island, who has not heard of her.
+None. The lineage she serves answers for her through its Elder, [[being-thaelaniithr|Thailani Ithorinu]], the Speaker for the Island, who has not heard of her.
 
 ### Enemies
 
@@ -86,16 +86,16 @@ None. [[being-kulaneiavolut|Kulanei Avoluthei]], the Elder of the Avoluthei, wou
 
 ### Affiliations
 
-- **[[affiliation-kalihara|Kalihara]]**: Naoluvethei is a Bondservant, held in service to the Ithorinu.
+- **[[affiliation-kalihara|Kalihara]]**: Naoluvithei is a Bondservant, held in service to the Ithorinu.
 - **[[affiliation-tharivaan|Thári-vaan]]**: she keeps the Three Observances as a Lay Kaliharan.
 
 ## Plot Hooks
 
-1. _Ithorinu · Order — Quiet in the Hall._ The household Naoluvethei serves means to send her to a hamlet on the far shore before the Meeting of Speakers, so that no Speaker hears a bondservant of the record hall contradict the Avoluthei. She wants to be heard once before she goes.
-2. _Ithorinu · Tending — The Rains She Counts._ Naoluvethei has begun keeping in her own account the days she feels the pass stone go wrong, and a delegate of the terraces wants to set her count beside the terraces' count of dry days. Neither will say so in the assembly until someone has carried the two counts side by side.
+1. _Ithorinu · Order — Quiet in the Hall._ The household Naoluvithei serves means to send her to a hamlet on the far shore before the Meeting of Speakers, so that no Speaker hears a bondservant of the record hall contradict the Avoluthei. She wants to be heard once before she goes.
+2. _Ithorinu · Tending — The Rains She Counts._ Naoluvithei has begun keeping in her own account the days she feels the pass stone go wrong, and a delegate of the terraces wants to set her count beside the terraces' count of dry days. Neither will say so in the assembly until someone has carried the two counts side by side.
 
 :::secret
 
-1. _Ithorinu · Council — A Bondservant's Word._ [[being-ithavaokoath|Ithavao Koathevoi]], the Master of the Terraces, lays the drowned terraces on the wind-stones. If the Speaker for the Island hears Naoluvethei, the Council has a bondservant's word against an Elder's on the one work the Avoluthei keep.
+1. _Ithorinu · Council — A Bondservant's Word._ [[being-ithavaokoath|Ithavao Koathivai]], the Master of the Terraces, lays the drowned terraces on the wind-stones. If the Speaker for the Island hears Naoluvithei, the Council has a bondservant's word against an Elder's on the one work the Avoluthei keep.
 
 :::

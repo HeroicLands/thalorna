@@ -62,7 +62,7 @@ A traveler comes to Ithorinu along the terrace walls from the Cloud Pass or by b
 [[place-klhrlake|The Bowl Lake]]
 : the water it looks across
 
-[[place-koathevoi|Koathevoi]]
+[[place-koathevoi|Koathivai]]
 : the terrace town to the south
 
 [[place-mirthaan|Mirthaan]]

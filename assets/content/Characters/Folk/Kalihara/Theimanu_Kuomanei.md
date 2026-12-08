@@ -105,11 +105,11 @@ None.
 
 ## Plot Hooks
 
-1. _Kuomithei · Tending — Why the Slope Holds._ The Master of the Terraces at [[place-koathevoi|Koathevoi]] wants to know what keeps [[place-kuomethei|Kuomithei]]'s hillside up when every slope around it has come down, and the village answers that the grove-stone tends the grove. The party is sent to watch a work do something nobody has asked it to do.
+1. _Kuomithei · Tending — Why the Slope Holds._ The Master of the Terraces at [[place-koathevoi|Koathivai]] wants to know what keeps [[place-kuomethei|Kuomithei]]'s hillside up when every slope around it has come down, and the village answers that the grove-stone tends the grove. The party is sent to watch a work do something nobody has asked it to do.
 2. _Avoluthei · Order — The Counter Turned Back._ A Counter of the White has walked to see the wind-stone of the Cloud Pass after someone reported it dark to [[affiliation-keepershouse|the House]], and the Avoluthei, who say the stone is well, have turned him back at the gate of [[place-avoluthei|Avoluthei]]. Theimanu wants a party that the gate does not know to reach the crest.
 
 :::secret
 
-1. _Kuomithei · Council — The Count Carried Down._ Theimanu wants the count carried by hand to [[being-thaelaniithr|Thaelani Ithorinu]], the Speaker for the Island, so that the Council cannot say it was never told. He cannot carry it himself, because the Keeper of [[affiliation-keepershouse|the Keeper's House]] holds an office the Council does not admit and has no way into the Council's house.
+1. _Kuomithei · Council — The Count Carried Down._ Theimanu wants the count carried by hand to [[being-thaelaniithr|Thailani Ithorinu]], the Speaker for the Island, so that the Council cannot say it was never told. He cannot carry it himself, because the Keeper of [[affiliation-keepershouse|the Keeper's House]] holds an office the Council does not admit and has no way into the Council's house.
 
 :::

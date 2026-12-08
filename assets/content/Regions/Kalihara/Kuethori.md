@@ -32,7 +32,7 @@ The Kuethori hold the gorge from the outlet to the foot of [[place-klhrring|the 
 
 ## The Failing {#present}
 
-Of the great lineages of the island, the Kuethori stand to lose the most by the failing. The lake has risen three hands above the lineage's marks, and the lowest terraces of [[place-koathevoi|Koathevoi]] are under water. The work across the river is as gray, and gives as much under the hand, as in the oldest account anyone has of it, and the custodians do not hold the [Rite of Last Tending]{.name data-type="lore/custom"} for a work that is not dark. The village argues, openly and often, whether a live work can be given up, and whether the lineage should be the first to say that it has. The Elder has said she will treat with anyone who can say what the lake will do.
+Of the great lineages of the island, the Kuethori stand to lose the most by the failing. The lake has risen three hands above the lineage's marks, and the lowest terraces of [[place-koathevoi|Koathivai]] are under water. The work across the river is as gray, and gives as much under the hand, as in the oldest account anyone has of it, and the custodians do not hold the [Rite of Last Tending]{.name data-type="lore/custom"} for a work that is not dark. The village argues, openly and often, whether a live work can be given up, and whether the lineage should be the first to say that it has. The Elder has said she will treat with anyone who can say what the lake will do.
 
 ## What Is Seen from It {#what-is-seen}
 
@@ -50,7 +50,7 @@ The village is a day along the southern shore from the terrace country, and no r
 [[place-klhrlake|The Bowl Lake]]
 : the water that runs out through it
 
-[[place-koathevoi|Koathevoi]]
+[[place-koathevoi|Koathivai]]
 : the terrace town the risen water has reached
 
 [[place-mirthaan|Mirthaan]]

@@ -1,6 +1,6 @@
 ---
 shortcode: kuaelitheinao
-name: {full: Kuaelithei Naothuri, en: [Delegate Kuaelithei]}
+name: {full: Kuailithei Naothuri, en: [Delegate Kuailithei]}
 type: being
 subType: npc
 description: "The Delegate of the Hamlets around Siravao, a herb-grower who speaks in the south-coast assembly for the farms of the stair's foot and has never been heard without a hamlet's name in her first sentence."
@@ -39,13 +39,13 @@ data:
 
 # Appearance {#appearance}
 
-Kuaelithei Naothuri is a 33-year-old woman who stands 5'3" tall with a light build. She has tawny, sun-kissed skin, black hair tied back, and brown eyes in an oval face. Her fingers are stained green from the herb beds, and she carries a pinch of dried leaf to chew in the long debates.
+Kuailithei Naothuri is a 33-year-old woman who stands 5'3" tall with a light build. She has tawny, sun-kissed skin, black hair tied back, and brown eyes in an oval face. Her fingers are stained green from the herb beds, and she carries a pinch of dried leaf to chew in the long debates.
 
 # Dossier {#dossier}
 
 **Age 33. Delegate of the Hamlets of Siravao. Wants the foot of the stair to hold more than its hamlets can carry.**
 
-Kuaelithei Naothuri speaks in the assembly of [[affiliation-thuari|Thuari]] for the hamlets and farms that bring their goods to [[place-siravao|Siravao]]. The hamlets named her in turn for one year. She carries what the unnamed farms agree among themselves into a hall that lists only villages.
+Kuailithei Naothuri speaks in the assembly of [[affiliation-thuari|Thuari]] for the hamlets and farms that bring their goods to [[place-siravao|Siravao]]. The hamlets named her in turn for one year. She carries what the unnamed farms agree among themselves into a hall that lists only villages.
 
 ## Background
 
@@ -55,7 +55,7 @@ Her household of the [Naothuri]{.name data-type="affiliation/lineage"} grows her
 
 ### Personality
 
-Kuaelithei is warm, shrewd and impatient with grand speeches.
+Kuailithei is warm, shrewd and impatient with grand speeches.
 
 ### Motivation
 
@@ -86,10 +86,10 @@ None.
 
 ### Affiliations
 
-- **[[affiliation-thuari|Thuari]]**: Kuaelithei is a Household and holds the office of Delegate of the Hamlets for Siravao.
+- **[[affiliation-thuari|Thuari]]**: Kuailithei is a Household and holds the office of Delegate of the Hamlets for Siravao.
 - **[[affiliation-kalihara|Kalihara]]**: she is an Islander of the lineage [Naothuri]{.name data-type="affiliation/lineage"}.
 
 ## Plot Hooks
 
-1. _Siravao · Order — The Hamlets' Hands._ The hamlets have promised the Speaker more labor than their households hold. Kuaelithei wants someone to count who can actually go up the crest, so she can tell the hall the truth before it counts on them. [Counted house by house, the hamlets round Siravao can send about half the hands they promised without leaving their own walls unmended.]{.secret}
-2. _Siravao · Order — Which Roof Waits._ When the hamlets' count reaches the hall, [[being-reithavaokuom|Reithavao Kuomanei]], who mends the Kuomanei walls the gangs are promised to, asks Kuaelithei, in front of the Speaker, [[being-avolithaavoth|Avolitha Avothani]], which of the hamlets' roofs is to go unmended so that his wall can rise. Kuaelithei wants someone to stand with her while she offers him a smaller gang now or the full gang at a later turn, and to bring the hamlets' households to agree to whichever he takes. [Reithavao takes the smaller gang if it comes before the first storm, because his wall falls again without a drain cut above it; the full gang later is worth nothing to him unless the drain is cut first.]{.secret}
+1. _Siravao · Order — The Hamlets' Hands._ The hamlets have promised the Speaker more labor than their households hold. Kuailithei wants someone to count who can actually go up the crest, so she can tell the hall the truth before it counts on them. [Counted house by house, the hamlets round Siravao can send about half the hands they promised without leaving their own walls unmended.]{.secret}
+2. _Siravao · Order — Which Roof Waits._ When the hamlets' count reaches the hall, [[being-reithavaokuom|Reithavao Kuomanei]], who mends the Kuomanei walls the gangs are promised to, asks Kuailithei, in front of the Speaker, [[being-avolithaavoth|Avolitha Avothani]], which of the hamlets' roofs is to go unmended so that his wall can rise. Kuailithei wants someone to stand with her while she offers him a smaller gang now or the full gang at a later turn, and to bring the hamlets' households to agree to whichever he takes. [Reithavao takes the smaller gang if it comes before the first storm, because his wall falls again without a drain cut above it; the full gang later is worth nothing to him unless the drain is cut first.]{.secret}

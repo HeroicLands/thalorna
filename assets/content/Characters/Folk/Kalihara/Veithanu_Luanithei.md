@@ -73,8 +73,8 @@ He is slow to ask for what he needs, and the hall passes his matter by.
 
 ### Companions
 
-- [[being-thulianeikoat|Thulianei Koathevoi]]: the Speaker, who gives the hamlets their turn.
-- [[being-koatheikoathe|Koathei Koathevoi]]: the delegate of the Koathevoi, whose household holds ground above the lake's reach.
+- [[being-thulianeikoat|Thulianei Koathivai]]: the Speaker, who gives the hamlets their turn.
+- [[being-koatheikoathe|Koathei Koathivai]]: the delegate of the Koathivai, whose household holds ground above the lake's reach.
 
 ### Patrons
 
@@ -91,4 +91,4 @@ None.
 
 ## Plot Hooks
 
-1. _Noloa · Order — Ground to Plant._ Veithanu wants a map of the unclaimed ground above the lake's reach, made by someone the lineages will not suspect of wanting it. [No ground above the lake's reach is unclaimed: every terrace and slope is held by a household of some lineage. The map shows which holdings lie idle, and that is a matter for the households that hold them and for the assembly. One is a terrace of [[being-koatheikoathe|Koathei Koathevoi]]'s household on the slope above Koathevoi, idle since its hands went down to mend the lower walls. Koathei will lend it for a season if the drowned households send hands to those walls in the dry months; Veithanu wants it for longer and with fewer hands owed, and the two set the terms between them in front of whoever made the map.]{.secret}
+1. _Noloa · Order — Ground to Plant._ Veithanu wants a map of the unclaimed ground above the lake's reach, made by someone the lineages will not suspect of wanting it. [No ground above the lake's reach is unclaimed: every terrace and slope is held by a household of some lineage. The map shows which holdings lie idle, and that is a matter for the households that hold them and for the assembly. One is a terrace of [[being-koatheikoathe|Koathei Koathivai]]'s household on the slope above Koathivai, idle since its hands went down to mend the lower walls. Koathei will lend it for a season if the drowned households send hands to those walls in the dry months; Veithanu wants it for longer and with fewer hands owed, and the two set the terms between them in front of whoever made the map.]{.secret}

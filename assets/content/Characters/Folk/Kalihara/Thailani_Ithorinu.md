@@ -1,6 +1,6 @@
 ---
 shortcode: thaelaniithr
-name: {full: Thaelani Ithorinu, en: [Speaker Thaelani]}
+name: {full: Thailani Ithorinu, en: [Speaker Thailani]}
 type: being
 subType: npc
 description: "The Speaker for the Island and Elder of the lineage that keeps the Council's record at Ithorinu, the one Kaliharan who may answer a foreign power, with a question to put abroad that she cannot ask without saying why."
@@ -44,25 +44,25 @@ data:
 
 # Appearance {#appearance}
 
-Thaelani Ithorinu is a 63-year-old woman who stands 5'5" tall with a light build. She has brown skin, clear and finely lined, graying black hair pinned up with a carved comb of her lineage, and dark brown eyes in a long face. She speaks slowly and finishes every sentence she begins.
+Thailani Ithorinu is a 63-year-old woman who stands 5'5" tall with a light build. She has brown skin, clear and finely lined, graying black hair pinned up with a carved comb of her lineage, and dark brown eyes in a long face. She speaks slowly and finishes every sentence she begins.
 
 # Dossier {#dossier}
 
 **Age 63. Speaker for the Island. Wants an answer from abroad to a question she cannot be heard to ask.**
 
-Thaelani Ithorinu is the Speaker for the Island, the presiding officer of [[affiliation-councilisland|the Council of the Island]] and the only Kaliharan of [[affiliation-kalihara|Kalihara]] authorized to treat with a foreign power. She sits in the Council as Elder of the [Ithorinu]{.name data-type="affiliation/lineage"}, the lineage that holds the lake-shore town of [[place-ithorianu|Ithorinu]] and keeps the record of what the Council decides. Between sessions she lives among the Elders' houses at Ithorinu; while the Council sits she keeps the Speaker's house at [[place-ilovanu|Ilovanu]], above the quay where the world is allowed to touch the island.
+Thailani Ithorinu is the Speaker for the Island, the presiding officer of [[affiliation-councilisland|the Council of the Island]] and the only Kaliharan of [[affiliation-kalihara|Kalihara]] authorized to treat with a foreign power. She sits in the Council as Elder of the [Ithorinu]{.name data-type="affiliation/lineage"}, the lineage that holds the lake-shore town of [[place-ithorianu|Ithorinu]] and keeps the record of what the Council decides. Between sessions she lives among the Elders' houses at Ithorinu; while the Council sits she keeps the Speaker's house at [[place-ilovanu|Ilovanu]], above the quay where the world is allowed to touch the island.
 
 ## Background
 
 She learned the record as every child of her lineage learns it, by recitation in the long hall above the landing, and as a young woman she was a Recorder, carrying the Council's decisions from Ilovanu to Ithorinu and speaking them into the record. She knows more of what the Council has decided than anyone outside her lineage, and she knows where the record is silent. No work answers her, and she has never pretended otherwise.
 
-The Council hears the failing from every side. The Warden of the Approaches tells it that the approaches hold, [[affiliation-housefactors|the House of Factors]] wants them open, and the Elders of [[affiliation-silharicircle|the Sílhari Circle]] say in the Council that the procedures no longer keep the works. Thaelani presides over all of it, and when a foreign power asks what is happening on the island, she is the one who answers. She has begun to want to ask a question of her own abroad, and every way of asking it tells the listener that Kalihara has something to ask about.
+The Council hears the failing from every side. The Warden of the Approaches tells it that the approaches hold, [[affiliation-housefactors|the House of Factors]] wants them open, and the Elders of [[affiliation-silharicircle|the Sílhari Circle]] say in the Council that the procedures no longer keep the works. Thailani presides over all of it, and when a foreign power asks what is happening on the island, she is the one who answers. She has begun to want to ask a question of her own abroad, and every way of asking it tells the listener that Kalihara has something to ask about.
 
 ## Psyche
 
 ### Personality
 
-Thaelani is patient, exact and dry. She hears a matter to its end before she speaks, and she remembers what each Councilor said in every session she has sat through.
+Thailani is patient, exact and dry. She hears a matter to its end before she speaks, and she remembers what each Councilor said in every session she has sat through.
 
 ### Motivation
 
@@ -92,16 +92,16 @@ None. The Speaker answers to the Council.
 
 ### Affiliations
 
-- **[[affiliation-councilisland|The Council of the Island]]**: Thaelani is a Councilor for her lineage and holds the office of Speaker for the Island.
+- **[[affiliation-councilisland|The Council of the Island]]**: Thailani is a Councilor for her lineage and holds the office of Speaker for the Island.
 - **[[affiliation-kalihara|Kalihara]]**: she is an Islander of the lineage Ithorinu, and the Speaker for the Island.
 
 ## Plot Hooks
 
 1. _Ithorinu · Council — What the Speaker Asks._ The Speaker must send an Envoy abroad with a question and no admission. The party carries the [[miscgear-speakerstoken|Speaker's token]] and the question, and works out on the road what is really being asked.
-2. _Ilovanu · Council — The Second Asking._ A foreign master at the quay puts to [[being-ithovalimarth|Ithovali Marithoa]], the harbor-warden, a question the Council has never been asked, in words a Kaliharan might choose. Thaelani wants to know who taught him to ask it, and she wants the party to find out before the Council sits.
+2. _Ilovanu · Council — The Second Asking._ A foreign master at the quay puts to [[being-ithovalimarth|Ithovali Marithoa]], the harbor-warden, a question the Council has never been asked, in words a Kaliharan might choose. Thailani wants to know who taught him to ask it, and she wants the party to find out before the Council sits.
 
 :::secret
 
-1. _Ithorinu · Council — The Silence in the Record._ The record at Ithorinu holds no decision that made the Keeper of the Failing Works, and Thaelani has noticed the silence. She wants someone with no lineage on the island to walk to [[place-kuomethei|Kuomithei]] and learn who gave the office its charge.
+1. _Ithorinu · Council — The Silence in the Record._ The record at Ithorinu holds no decision that made the Keeper of the Failing Works, and Thailani has noticed the silence. She wants someone with no lineage on the island to walk to [[place-kuomethei|Kuomithei]] and learn who gave the office its charge.
 
 :::

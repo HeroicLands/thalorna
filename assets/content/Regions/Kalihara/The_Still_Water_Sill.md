@@ -28,7 +28,7 @@ The Kuethori, who hold the sill, and the custodians who tend it believe that it 
 
 ## The Failing {#present}
 
-The lake stands three hands above the Kuethori's marks, and the lowest terraces of [[place-koathevoi|Koathevoi]], on the eastern shore, are under water. The sill is as gray, and gives as much under the hand, as in the oldest account anyone has of it, and the river still slides over it smooth.
+The lake stands three hands above the Kuethori's marks, and the lowest terraces of [[place-koathevoi|Koathivai]], on the eastern shore, are under water. The sill is as gray, and gives as much under the hand, as in the oldest account anyone has of it, and the river still slides over it smooth.
 
 The [Rite of Last Tending]{.name data-type="lore/custom"} is the office for a dead work, and the custodians do not perform it over a work that still does something. So the sill is tended every morning as it always has been, with the lake three hands above the marks. The Kuethori argue, openly and often, whether a live work can be given up, and whether the lineage should be the first to say that it has. Their Elder has said she will treat with anyone who can say what the lake will do.
 
@@ -51,7 +51,7 @@ The sill is a day along the southern shore of the lake from the terrace country,
 [[place-klhrlake|The Bowl Lake]]
 : the water the Kuethori hold the sill keeps to its level
 
-[[place-koathevoi|Koathevoi]]
+[[place-koathevoi|Koathivai]]
 : the terrace town whose lowest walls are under water
 
 [[place-mirthaan|Mirthaan]]

@@ -34,7 +34,7 @@ No boat passes the gorge; the river runs too fast over too much rock. The road i
 
 ## Converging Interests {#present}
 
-Everyone with a stake in the lake has one in the gap. The Kuethori hold the work at its head and stand to lose the most by the failing, and they argue whether a live work can be given up and whether the lineage should be the first to say so. Their Elder will treat with anyone who can say what the lake will do. The custodians of Mirthaan tend [[place-stillwatersill|the Still-Water Sill]] every morning and do not speak the Rite of Last Tending over a work that is not dark. The Master of the Terraces and the Elder of the Koathevoi, whose lowest terraces the lake has taken, have each counted the loss and do not agree on its cause.
+Everyone with a stake in the lake has one in the gap. The Kuethori hold the work at its head and stand to lose the most by the failing, and they argue whether a live work can be given up and whether the lineage should be the first to say so. Their Elder will treat with anyone who can say what the lake will do. The custodians of Mirthaan tend [[place-stillwatersill|the Still-Water Sill]] every morning and do not speak the Rite of Last Tending over a work that is not dark. The Master of the Terraces and the Elder of the Koathivai, whose lowest terraces the lake has taken, have each counted the loss and do not agree on its cause.
 
 ## See Also {#see-also}
 

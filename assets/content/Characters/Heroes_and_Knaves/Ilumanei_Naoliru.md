@@ -534,7 +534,7 @@ No fighter
 
 ### Enemies
 
-- [[being-navateikoath|Navatei Koathevoi]]: the master of the port's Scribes' Guild, who grows rich on high fees from wealthy clients and means to end Ilumanei's work outside his control.
+- [[being-navateikoath|Navathei Koathivai]]: the master of the port's Scribes' Guild, who grows rich on high fees from wealthy clients and means to end Ilumanei's work outside his control.
 
 ### Affiliations
 
@@ -547,7 +547,7 @@ The Forged Inheritance
 : A young widow of a foreign family long settled in Vashurán brings Ilumanei her marriage contract, which he drew up and witnessed twelve years ago at the register. Her husband's brother now calls it a forgery, to take the house, the boat and the warehouse share that should be hers. Ilumanei asks a party to help him prove the document real and find who tampered with the register's copy.
 
 :::secret
-Navatei Koathevoi sells altered copies to clients who want an inconvenient contract undone, through a clerk at the wardens' hall in Ilovanu who can reach the register's copies. The brother-in-law is one of his clients.
+Navathei Koathivai sells altered copies to clients who want an inconvenient contract undone, through a clerk at the wardens' hall in Ilovanu who can reach the register's copies. The brother-in-law is one of his clients.
 :::
 
 The Clipped Contract
@@ -557,8 +557,8 @@ The Orphan Pupil
 : A gifted street orphan, [Ruvaneli]{.name data-type="being/npc"}, begs Ilumanei to teach him, and Ilumanei takes him on with delight. Soon afterward Ilumanei's best clients begin taking their work to the guild, and he asks a party to learn how the guild knows who his clients are.
 
 :::secret
-Navatei planted the boy to learn Ilumanei's methods and name his clients. Ruvaneli has come to love his master and is torn by his task, and the party that finds him out decides whether Ilumanei learns it from them or from the boy.
+Navathei planted the boy to learn Ilumanei's methods and name his clients. Ruvaneli has come to love his master and is torn by his task, and the party that finds him out decides whether Ilumanei learns it from them or from the boy.
 :::
 
 The Guild's Hearing
-: Navatei Koathevoi calls Ilumanei before the port's Scribes' Guild to answer a charge that his documents are unreliable, brought by a foreign merchant whose business Ilumanei refused after finding him defrauding partners who could not read. Ilumanei asks a party to find the merchant's defrauded partners before the hearing sits.
+: Navathei Koathivai calls Ilumanei before the port's Scribes' Guild to answer a charge that his documents are unreliable, brought by a foreign merchant whose business Ilumanei refused after finding him defrauding partners who could not read. Ilumanei asks a party to find the merchant's defrauded partners before the hearing sits.

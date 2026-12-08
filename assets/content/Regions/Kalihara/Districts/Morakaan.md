@@ -257,13 +257,13 @@ data:
       population: {actual: 810}
       market: local
       notes: "Sun Path. A terrace village holding and working the sun terraces it is named for, counted with its households. The stone of the sun terraces has gone white, and a custodian of Mirthaan has said the Last Tending over it. Its market is Mavuranu."
-    - settlement: Reikovael
+    - settlement: Reikovail
       polity: affiliation-morakaan
       location: place-klhrestrrc
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Reikovael
+      holder: the lineage Reikovail
       population: {actual: 810}
       market: local
       notes: "Red Earth. A terrace village holding and working the red terraces it is named for, counted with its households. The stone of the red terraces has gone white, and a custodian of Mirthaan has said the Last Tending over it. Its market is Mavuranu."
@@ -476,7 +476,7 @@ data:
       holder: the lineage Reiluvao
       population: {actual: 750}
       market: local
-      notes: "Old Vine. The lineage village of the old vine it is named for, counted with its households; the lineage of the Mirthaan custodian Tavaelith Reiluvao. Its market is Sarinoa."
+      notes: "Old Vine. The lineage village of the old vine it is named for, counted with its households; the lineage of the Mirthaan custodian Thavailith Reiluvao. Its market is Sarinoa."
     - settlement: Ithivanoa
       polity: affiliation-morakaan
       location: place-klhrestrrc
@@ -496,7 +496,7 @@ data:
       holder: the lineage Avonithei
       population: {actual: 750}
       market: local
-      notes: "Star Current. The lineage village of the star current it is named for, counted with its households; the lineage of the Mirthaan custodian Kuaelithei Avonithei. Its market is Sarinoa."
+      notes: "Star Current. The lineage village of the star current it is named for, counted with its households; the lineage of the Mirthaan custodian Kuailithei Avonithei. Its market is Sarinoa."
     - settlement: Luamora
       polity: affiliation-morakaan
       location: place-klhrestrrc
@@ -585,7 +585,7 @@ Morakaan's history is what its Keeper of the Agreements recites: every agreement
 
 ## Relations {#relations}
 
-Morakaan is [[affiliation-kalihara|Kalihara]]'s and answers to the Council through the Elders of its lineages, who sit there for the land they hold; a matter of the district reaches the Council in their voices and never as the district's demand. Many of those Elders keep their inland houses at Ithorinu, so the Council's business and the district's pass through the same town. Once a year, at Stillwater, the Meeting of Speakers sits there. The Cloud Pass road joins the district to [[affiliation-luanoa|Luanoa]] on the coast, and the terraces run on south into [[affiliation-kulanoa|Kulanoa]], whose granaries at [[place-koathevoi|Koathevoi]] are a day along the shore.
+Morakaan is [[affiliation-kalihara|Kalihara]]'s and answers to the Council through the Elders of its lineages, who sit there for the land they hold; a matter of the district reaches the Council in their voices and never as the district's demand. Many of those Elders keep their inland houses at Ithorinu, so the Council's business and the district's pass through the same town. Once a year, at Stillwater, the Meeting of Speakers sits there. The Cloud Pass road joins the district to [[affiliation-luanoa|Luanoa]] on the coast, and the terraces run on south into [[affiliation-kulanoa|Kulanoa]], whose granaries at [[place-koathevoi|Koathivai]] are a day along the shore.
 
 ## See Also {#see-also}
 

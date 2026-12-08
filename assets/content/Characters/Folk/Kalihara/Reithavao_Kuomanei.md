@@ -74,7 +74,7 @@ He will not hear that a wall might be left to fall, and he keeps mending where t
 ### Companions
 
 - [[being-theimanukuom|Theimanu Kuomanei]]: the Keeper of the Failing Works of his own village, who counts the white stones.
-- [[being-kuaelitheinao|Kuaelithei Naothuri]]: the delegate of the hamlets of Siravao, who promised his wall hands her hamlets have not agreed to send.
+- [[being-kuaelitheinao|Kuailithei Naothuri]]: the delegate of the hamlets of Siravao, who promised his wall hands her hamlets have not agreed to send.
 
 ### Patrons
 

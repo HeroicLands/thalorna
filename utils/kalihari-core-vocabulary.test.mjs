@@ -198,12 +198,12 @@ test("Kalihari keeps the complete original stock, body and reserved interpretati
     // The new repertoire is checked independently by roman-inventories.test.mjs.
     delete meta.data.roman;
     meta.data.fields = meta.data.fields.slice(0, 3);
-    assert.equal(hash(meta), "77b9a2b6639ed3dca28d5a1153a5ff01a577d857b82fe94221f5a117873690d9");
+    assert.equal(hash(meta), "c9d4911593e7bd8410349096fad7f50a2893c9d991ed99c2082bdca8f4745171");
     const body = splitFrontmatter(language.raw).body.replace(
         /## Everyday speech\n[\s\S]*?(?=## Script and Literacy\n)/u,
         "",
     );
-    assert.equal(hash(body), "33cdcd0fbe8d1da08727b91e4263402f6b9749efb38d46afd637daf68ef1c36d");
+    assert.equal(hash(body), "26783f32191c7eb0f1e099249e22a2ee75fe5988cd5faa3558fde7c753836a27");
     const oldData = {
         ...language.fm.data,
         words: originalWords,
@@ -268,7 +268,7 @@ test("Kalihari keeps the complete original stock, body and reserved interpretati
         if (/^[aeiou]/u.test(syllables[cut].text)) cut--;
         add(name.slice(syllables[cut].start));
     }
-    assert.equal(probes.size, 1269);
+    assert.equal(probes.size, 1267);
     for (const form of probes) assert.equal(after(form), before(form), form);
     const oldRecord = { ...records[0], data: oldData },
         oldRows = dictionaryAndTermRows([oldRecord]).dictionary,

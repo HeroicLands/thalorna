@@ -1,6 +1,6 @@
 ---
 shortcode: thaekuneiluan
-name: {full: Thaekunei Luanithei, en: [Delegate Thaekunei]}
+name: {full: Thaikunei Luanithei, en: [Delegate Thaikunei]}
 type: being
 subType: npc
 description: "The Delegate of the Hamlets around Manoroa, a farmer who speaks in the east-coast assembly for the farms no list names and carries their goods to market on her own back."
@@ -38,13 +38,13 @@ data:
 
 # Appearance {#appearance}
 
-Thaekunei Luanithei is a 29-year-old woman who stands 5'5" tall with a medium build. She has tawny, sun-kissed skin, black hair braided, and brown eyes in a heart face. She comes to the hall with her carrying-frame still on her back, and leaves it by the door.
+Thaikunei Luanithei is a 29-year-old woman who stands 5'5" tall with a medium build. She has tawny, sun-kissed skin, black hair braided, and brown eyes in a heart face. She comes to the hall with her carrying-frame still on her back, and leaves it by the door.
 
 # Dossier {#dossier}
 
 **Age 29. Delegate of the Hamlets of Manoroa. Wants the unnamed farms heard in a hall that counts only named villages.**
 
-Thaekunei Luanithei is the delegate of the hamlets and farms that bring their goods to [[place-manoroa|Manoroa]], in the assembly of [[affiliation-luanoa|Luanoa]]. The hamlets name one of their own in turn each year, and her year is this one. She speaks for farms nobody lists, and the hall hears her for as long as it takes her to cross the floor.
+Thaikunei Luanithei is the delegate of the hamlets and farms that bring their goods to [[place-manoroa|Manoroa]], in the assembly of [[affiliation-luanoa|Luanoa]]. The hamlets name one of their own in turn each year, and her year is this one. She speaks for farms nobody lists, and the hall hears her for as long as it takes her to cross the floor.
 
 ## Background
 
@@ -54,7 +54,7 @@ She farms a terrace above the town with her brother's household and carries the 
 
 ### Personality
 
-Thaekunei is blunt, tired and funny at the wrong moments.
+Thaikunei is blunt, tired and funny at the wrong moments.
 
 ### Motivation
 
@@ -72,7 +72,7 @@ She takes any slight to a hamlet as meant, and she answers it in the hall before
 
 ### Companions
 
-- [[being-tavaeliththav|Tavaelith Thavurithei]]: the Speaker, who gives her the floor when the hamlets' business comes.
+- [[being-tavaeliththav|Thavailith Thavurithei]]: the Speaker, who gives her the floor when the hamlets' business comes.
 
 ### Patrons
 
@@ -84,9 +84,9 @@ None.
 
 ### Affiliations
 
-- **[[affiliation-luanoa|Luanoa]]**: Thaekunei is a Household and holds the office of Delegate of the Hamlets for Manoroa.
+- **[[affiliation-luanoa|Luanoa]]**: Thaikunei is a Household and holds the office of Delegate of the Hamlets for Manoroa.
 - **[[affiliation-kalihara|Kalihara]]**: she is an Islander of the lineage [Luanithei]{.name data-type="affiliation/lineage"}.
 
 ## Plot Hooks
 
-1. _Manoroa · Order — The Hamlets' Granary._ The hamlets above the town have no granary of their own and are not counted in the common one. Thaekunei wants a tally of what the hamlets hold, made by someone the hall will believe. [The hamlets above Manoroa hold grain for about a month of the dry season beyond their own harvest, and in a lean year they draw on kin in the town, which the common granary never counts. Counting that grain names the town households who give it, and they would then have it reckoned against their own share; her brother's household is among those the town kin feed.]{.secret}
+1. _Manoroa · Order — The Hamlets' Granary._ The hamlets above the town have no granary of their own and are not counted in the common one. Thaikunei wants a tally of what the hamlets hold, made by someone the hall will believe. [The hamlets above Manoroa hold grain for about a month of the dry season beyond their own harvest, and in a lean year they draw on kin in the town, which the common granary never counts. Counting that grain names the town households who give it, and they would then have it reckoned against their own share; her brother's household is among those the town kin feed.]{.secret}

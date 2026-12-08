@@ -1,6 +1,6 @@
 ---
 shortcode: ilavoanikoath
-name: {full: Ilavoani Koathevoi, en: [Market-Warden Ilavoani]}
+name: {full: Ilavoani Koathivai, en: [Market-Warden Ilavoani]}
 type: being
 subType: npc
 description: "The Market-Warden of Vaanari, who holds the round of the Recitation as she holds the market, and whom both sides ask to decide whose count of the drowned terraces the southern shore will recite."
@@ -38,19 +38,19 @@ data:
 
 # Appearance {#appearance}
 
-Ilavoani Koathevoi is a 59-year-old woman who stands 5'2" tall with a light build. She has brown, deeply lined skin, gray hair pinned up, and dark brown eyes in a heart-shaped face. Her voice carries to the top of the round at Vaanari without being raised.
+Ilavoani Koathivai is a 59-year-old woman who stands 5'2" tall with a light build. She has brown, deeply lined skin, gray hair pinned up, and dark brown eyes in a heart-shaped face. Her voice carries to the top of the round at Vaanari without being raised.
 
 # Dossier {#dossier}
 
 **Age 59. Market-Warden of Vaanari. Wants the Recitation of the southern shore to be one account that every household can sit through.**
 
-Ilavoani Koathevoi is the Market-Warden of [[place-vaanari|Vaanari]], the gathering town of the southern shore of [[place-klhrlake|the Bowl Lake]], in the district of [[affiliation-kulanoa|Kulanoa]]. She keeps the measures and market days of the market terraces, and on Recitation days she keeps the order of the round: who recites, in what order, and that nobody speaks over a household's account. The town's delegates have named her to the office at Dry-Turn many years running.
+Ilavoani Koathivai is the Market-Warden of [[place-vaanari|Vaanari]], the gathering town of the southern shore of [[place-klhrlake|the Bowl Lake]], in the district of [[affiliation-kulanoa|Kulanoa]]. She keeps the measures and market days of the market terraces, and on Recitation days she keeps the order of the round: who recites, in what order, and that nobody speaks over a household's account. The town's delegates have named her to the office at Dry-Turn many years running.
 
 ## Background
 
-She was born to the [Koathevoi]{.name data-type="affiliation/lineage"}, the lineage that holds the largest share of [[place-klhrestrrc|the Eastern Terraces]], in a household of the southern valleys, and received her first account to hold in the round at Vaanari at six. She has sat in the round at every Recitation since, first as a child of her household, then as its reciter, then as the warden who keeps the order of the whole. She can recite the closing count of every year the round has heard in her lifetime.
+She was born to the [Koathivai]{.name data-type="affiliation/lineage"}, the lineage that holds the largest share of [[place-klhrestrrc|the Eastern Terraces]], in a household of the southern valleys, and received her first account to hold in the round at Vaanari at six. She has sat in the round at every Recitation since, first as a child of her household, then as its reciter, then as the warden who keeps the order of the whole. She can recite the closing count of every year the round has heard in her lifetime.
 
-The lake has risen over the lowest terraces of the shore, and this year the closing count must say so. There are two counts of the loss: the Master of the Terraces, [[being-ithavaokoath|Ithavao Koathevoi]], lays it on the wind-stones of the crest, and the Elder of the Koathevoi on the lake and the work at the head of [[place-klhrkthrgap|the Kuethori Gap]]. The households who keep the closing count have always spoken the Master's, and the households whose walls are under water want the Elder's. Both have asked Ilavoani to decide who speaks, and the office gives her no part in what is spoken.
+The lake has risen over the lowest terraces of the shore, and this year the closing count must say so. There are two counts of the loss: the Master of the Terraces, [[being-ithavaokoath|Ithavao Koathivai]], lays it on the wind-stones of the crest, and the Elder of the Koathivai on the lake and the work at the head of [[place-klhrkthrgap|the Kuethori Gap]]. The households who keep the closing count have always spoken the Master's, and the households whose walls are under water want the Elder's. Both have asked Ilavoani to decide who speaks, and the office gives her no part in what is spoken.
 
 ## Psyche
 
@@ -82,12 +82,12 @@ None. The Market-Warden answers to the town's delegates.
 
 ### Enemies
 
-None. [[being-ithavaokoath|Ithavao Koathevoi]], the Master of the Terraces, has known her all his life, and he expects his count to be spoken as it always has been.
+None. [[being-ithavaokoath|Ithavao Koathivai]], the Master of the Terraces, has known her all his life, and he expects his count to be spoken as it always has been.
 
 ### Affiliations
 
 - **[[affiliation-kulanoa|Kulanoa]]**: Ilavoani holds the office of Market-Warden of Vaanari.
-- **[[affiliation-kalihara|Kalihara]]**: she is an Islander of the lineage Koathevoi.
+- **[[affiliation-kalihara|Kalihara]]**: she is an Islander of the lineage Koathivai.
 
 ## Plot Hooks
 

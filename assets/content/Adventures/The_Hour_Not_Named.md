@@ -3,7 +3,7 @@ shortcode: hourunnamed
 name: {full: The Hour Not Named}
 type: scenario
 subType: adventure
-description: "The party carries two counts of the drowned terraces from Koathevoi to the Kuethori at the head of the Gap, and finds lamps moving on the sill at night, a bondservant who feels the work steady after them, and an Elder about to give a live work up."
+description: "The party carries two counts of the drowned terraces from Koathivai to the Kuethori at the head of the Gap, and finds lamps moving on the sill at night, a bondservant who feels the work steady after them, and an Elder about to give a live work up."
 tags: [gm]
 data:
   parents: [apprchshold]
@@ -17,7 +17,7 @@ data:
 
 ## Overview {#overview}
 
-[[place-klhrlake|The Bowl Lake]] stands three hands above the marks of [[affiliation-lineagekuethori|the Kuethori]], and the lowest terraces of [[place-koathevoi|Koathevoi]] are under it. Two people of standing have counted the loss and give it two different causes. [[being-ithavaokoath|Ithavao Koathevoi]], the Master of the Terraces, lays it on the wind-stones of the crest; the Elder of the Koathevoi lays it on the lake and on [[place-stillwatersill|the Still-Water Sill]], the work across the river at the head of [[place-klhrkthrgap|the Kuethori Gap]]. Each wants the other's count tested against the Kuethori's own marks before the custodians' council hears either.
+[[place-klhrlake|The Bowl Lake]] stands three hands above the marks of [[affiliation-lineagekuethori|the Kuethori]], and the lowest terraces of [[place-koathevoi|Koathivai]] are under it. Two people of standing have counted the loss and give it two different causes. [[being-ithavaokoath|Ithavao Koathivai]], the Master of the Terraces, lays it on the wind-stones of the crest; the Elder of the Koathivai lays it on the lake and on [[place-stillwatersill|the Still-Water Sill]], the work across the river at the head of [[place-klhrkthrgap|the Kuethori Gap]]. Each wants the other's count tested against the Kuethori's own marks before the custodians' council hears either.
 
 The party carries the two counts along the southern shore to [[place-kuethori|Kuethori]], the village on pilings at the lip of the gorge, to set them against the marks. It arrives to find a lineage arguing whether a live work can be given up, and lamps moving on the sill at night.
 
@@ -25,7 +25,7 @@ This is an adventure of the campaign frame [[scenario-apprchshold|The Approaches
 
 | Stage            | Where             | What happens                                                                    | What escalates                                                    |
 | ---------------- | ----------------- | ------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| The landing step | Koathevoi         | Two counts of the drowned terraces are handed to the party (Scene One).         | Each count-keeper wants the other's tested.                       |
+| The landing step | Koathivai         | Two counts of the drowned terraces are handed to the party (Scene One).         | Each count-keeper wants the other's tested.                       |
 | The marks        | Kuethori          | The lineage reads its marks for the party, and argues (Scene Two).              | The Elder asks what the party has come to learn.                  |
 | The night        | The sill          | Lamps on the piling walk, and a bondservant walked out with them (Scene Three). | The party has seen something nobody outside the lineage has seen. |
 | The dawn         | The sill          | The custodian of Mirthaan asks the party what it saw (Scene Four).              | A custodian who is told must carry it to the Convener.            |
@@ -35,7 +35,7 @@ This is an adventure of the campaign frame [[scenario-apprchshold|The Approaches
 
 ### The Night Walk
 
-[[being-ilavorireikov|Ilavori Reikovael]], a bondservant of the Kuethori who mends the lineage's nets, is answered by the sill. Some turnings ago he began to feel it work badly, steady through the day and wrong in the small hours, and the household he serves carried his word to [[being-avaelithkueth|Avaelith Kuethori]], the Elder. Since then the lineage's Tender of the Sill and two of the old ledge-walkers have walked the sill every night in the hour Ilavori names, with lamps, laying their hands on it at the places the custodians lay theirs at dawn. Ilavori walks with them so that he can say whether the walk changes anything.
+[[being-ilavorireikov|Ilavori Reikovail]], a bondservant of the Kuethori who mends the lineage's nets, is answered by the sill. Some turnings ago he began to feel it work badly, steady through the day and wrong in the small hours, and the household he serves carried his word to [[being-avaelithkueth|Avaelith Kuethori]], the Elder. Since then the lineage's Tender of the Sill and two of the old ledge-walkers have walked the sill every night in the hour Ilavori names, with lamps, laying their hands on it at the places the custodians lay theirs at dawn. Ilavori walks with them so that he can say whether the walk changes anything.
 
 It is not the procedure. The procedure belongs to the custodians of [[place-mirthaan|Mirthaan]], who tend the sill with the lineage at dawn, and kaan-vaar forbids taking a procedure out of its hour as firmly as it forbids taking one from another work. The custodians have not been told.
 
@@ -49,14 +49,14 @@ Avaelith has decided that the Kuethori will ask Mirthaan for the [Rite of Last T
 
 ### The Two Counts
 
-Both counts are honest, and they rest on different evidence. The Elder of the Koathevoi counts the landing steps and the walls under water, and they rise with the lake. The Kuethori's marks measure the height of the lake and nothing else, and set against them the Elder's count agrees to the finger. The Master of the Terraces counts the terraces lost under the crest, where the rain has come less evenly since the wind-stones began to fail, and lays the drowned terraces on the same cause. The marks say nothing about rain. The uneven rain shows on the dry terraces under the crest and in the terrace households' recitations of each Wet-Turn's rain. A party that gathers both kinds of evidence brings back two true observations, the lake risen and the rain uneven, and neither says why the lake rose.
+Both counts are honest, and they rest on different evidence. The Elder of the Koathivai counts the landing steps and the walls under water, and they rise with the lake. The Kuethori's marks measure the height of the lake and nothing else, and set against them the Elder's count agrees to the finger. The Master of the Terraces counts the terraces lost under the crest, where the rain has come less evenly since the wind-stones began to fail, and lays the drowned terraces on the same cause. The marks say nothing about rain. The uneven rain shows on the dry terraces under the crest and in the terrace households' recitations of each Wet-Turn's rain. A party that gathers both kinds of evidence brings back two true observations, the lake risen and the rain uneven, and neither says why the lake rose.
 
 ## What the Party Can Learn {#what-the-party-can-learn}
 
-- **From the landing steps at Koathevoi:** that the lake has drowned the lowest terraces and the oldest granary is damp at the base.
+- **From the landing steps at Koathivai:** that the lake has drowned the lowest terraces and the oldest granary is damp at the base.
 - **From the Master of the Terraces:** that the rain under the Cloud Pass came short in the last Wet-Turn, and that he holds the wind-stones to blame for everything the terraces have lost.
 - **From the terraces under the crest, or from a terrace household's recitation of the Wet-Turns:** that the rain under the Cloud Pass has come less evenly than the oldest recitations give it.
-- **From the Kuethori's marks:** that the lake stands three hands above them, that the rise agrees with the Elder of the Koathevoi's count, and that the marks measure the lake and say nothing about rain.
+- **From the Kuethori's marks:** that the lake stands three hands above them, that the rise agrees with the Elder of the Koathivai's count, and that the marks measure the lake and say nothing about rain.
 - **From the village:** that the lineage argues, openly and often, whether a live work can be given up.
 - **From watching the sill at night:** that lamps move on it in the small hours, and that a bondservant walks with them.
 - **From Ilavori, if he is asked kindly and by someone of standing:** that the sill is steadier for an hour after the walk, and that he does not know why.
@@ -70,21 +70,21 @@ Both counts are honest, and they rest on different evidence. The Elder of the Ko
 
 ## Hooks {#hooks}
 
-1. _Koathevoi · Tending — Two Counts._ [[being-koatheikoathe|Koathei Koathevoi]], the Delegate of the Koathevoi, asks the party to carry the lineage's count of the drowned terraces to Kuethori and set it against the marks, before the Master of the Terraces sends his own.
-2. _Koathevoi · Order — The Master's Witness._ [[being-ithavaokoath|Ithavao Koathevoi]], the Master of the Terraces, wants witnesses who are not of the Koathevoi to read the Kuethori's marks with him, and the party is at hand.
+1. _Koathivai · Tending — Two Counts._ [[being-koatheikoathe|Koathei Koathivai]], the Delegate of the Koathivai, asks the party to carry the lineage's count of the drowned terraces to Kuethori and set it against the marks, before the Master of the Terraces sends his own.
+2. _Koathivai · Order — The Master's Witness._ [[being-ithavaokoath|Ithavao Koathivai]], the Master of the Terraces, wants witnesses who are not of the Koathivai to read the Kuethori's marks with him, and the party is at hand.
 3. _Kuethori · Tending — Lamps on the Piling Walk._ A custodian of Mirthaan has noticed lamps on the Kuethori's piling walk in the small hours and asks the party, who are going there anyway, to say what they see.
 
 ## The Opening {#opening}
 
-The water is the first thing. At Koathevoi the lake has come up over the lowest terrace walls, and a line of walls stands in it like the edge of a drowned garden, with reeds already in the old furrows. The landing steps go down into brown water three steps sooner than the boat households remember, and the oldest granary, the lowest of the halls, smells of damp.
+The water is the first thing. At Koathivai the lake has come up over the lowest terrace walls, and a line of walls stands in it like the edge of a drowned garden, with reeds already in the old furrows. The landing steps go down into brown water three steps sooner than the boat households remember, and the oldest granary, the lowest of the halls, smells of damp.
 
-Koathei Koathevoi, a terrace-wall mender and the lineage's delegate to the lake-shore assembly, meets the party on the steps with the lineage's count: so many walls, so many steps, so many terraces gone under since the water began to rise, recited word for word for the party to hold. The Master of the Terraces arrives before Koathei has finished, with his own count, and asks the party to hold that one too.
+Koathei Koathivai, a terrace-wall mender and the lineage's delegate to the lake-shore assembly, meets the party on the steps with the lineage's count: so many walls, so many steps, so many terraces gone under since the water began to rise, recited word for word for the party to hold. The Master of the Terraces arrives before Koathei has finished, with his own count, and asks the party to hold that one too.
 
 ## Scenes {#scenes}
 
 ### Scene One: The Landing Step
 
-**Situation.** Two count-keepers of standing, one count each, and a party asked to hold both. Ithavao lays the loss on the wind-stones; Koathei, for the Elder of the Koathevoi, lays it on the lake and the sill. Each is courteous to the other and certain.
+**Situation.** Two count-keepers of standing, one count each, and a party asked to hold both. Ithavao lays the loss on the wind-stones; Koathei, for the Elder of the Koathivai, lays it on the lake and the sill. Each is courteous to the other and certain.
 
 **Player choices.** The party can hold both counts and promise neither, take one side, or ask to see the terraces under the crest before going on. Walking the terraces costs a day and shows the Master's case: walls fallen under the crest, dry ground where the rain came short. A party short of a day can ask a terrace household on the steps for its recitation of each Wet-Turn's rain, which costs an evening and tells the same thing.
 
@@ -96,7 +96,7 @@ Koathei Koathevoi, a terrace-wall mender and the lineage's delegate to the lake-
 
 **Player choices.** Set the counts against the marks aloud before the lineage, quietly with the Keeper, or not at all. Ask about the sill. Ask why the village argues.
 
-**Consequences.** The Elder of the Koathevoi's count agrees with the marks to the finger. The Master's count does not touch them, because the marks measure the lake and not the rain, and only a party that has walked the dry terraces or heard a household's recitation holds anything that bears on his case. Saying either aloud pleases nobody. The argument about giving up a live work starts again around the party's supper, and it is the plainest look an outsider ever gets at a lineage deciding something. Avaelith listens and asks the party, at the end of the evening, what it has come to learn.
+**Consequences.** The Elder of the Koathivai's count agrees with the marks to the finger. The Master's count does not touch them, because the marks measure the lake and not the rain, and only a party that has walked the dry terraces or heard a household's recitation holds anything that bears on his case. Saying either aloud pleases nobody. The argument about giving up a live work starts again around the party's supper, and it is the plainest look an outsider ever gets at a lineage deciding something. Avaelith listens and asks the party, at the end of the evening, what it has come to learn.
 
 ### Scene Three: Lamps on the Sill
 
@@ -122,7 +122,7 @@ Koathei Koathevoi, a terrace-wall mender and the lineage's delegate to the lake-
 - Say nothing of the night walk to anyone until the Council has sat.
 - Stand with her in the Council, if the party has standing to stand anywhere, when she asks to give up a live work.
 
-**Player choices.** Any of the three, none, or a bargain of the party's own. A party that brought the counts can tell her that the marks agree with the Elder of the Koathevoi's count. A party that also brings the rain under the crest can tell her that the lake has risen and the rain has come unevenly, that both are true, and that neither says why the lake rose.
+**Player choices.** Any of the three, none, or a bargain of the party's own. A party that brought the counts can tell her that the marks agree with the Elder of the Koathivai's count. A party that also brings the rain under the crest can tell her that the lake has risen and the rain has come unevenly, that both are true, and that neither says why the lake rose.
 
 **Consequences.** Whichever the party does, the Elder speaks in the Council at the end of the turning. What the Convener has heard by then decides whether her request is heard as a lineage's grief or as a lineage covering its own fault.
 
@@ -151,7 +151,7 @@ Whatever the party carried, the sill is still gray and the river still slides ov
 [[place-kuethori|Kuethori]]
 : the village on pilings at the lip of the gorge
 
-[[place-koathevoi|Koathevoi]]
+[[place-koathevoi|Koathivai]]
 : the terrace town under the risen water
 
 [[affiliation-lineagekuethori|The Lineage Kuethori]]

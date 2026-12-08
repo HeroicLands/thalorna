@@ -3,7 +3,7 @@ shortcode: kulanoa
 name: {full: Kulanoa}
 type: affiliation
 subType: polity
-description: "A district of Kalihara, an assembly of delegates from its lineage villages and market towns, seated at Koathevoi."
+description: "A district of Kalihara, an assembly of delegates from its lineage villages and market towns, seated at Koathivai."
 data:
   templatePriority: null
   demonym: null
@@ -12,7 +12,7 @@ data:
   governance:
     model: consensus
     summary: >-
-      The district of the southern terraces and the lake's southern shore, governed from Koathevoi by an assembly of delegates from its lineage villages, market towns and hamlets, which settles a matter by agreement and commands no one; its Speaker presides for a year in the round of its towns and meets the other five Speakers at Stillwater.
+      The district of the southern terraces and the lake's southern shore, governed from Koathivai by an assembly of delegates from its lineage villages, market towns and hamlets, which settles a matter by agreement and commands no one; its Speaker presides for a year in the round of its towns and meets the other five Speakers at Stillwater.
     ranks:
       - level: 0
         title: Severed
@@ -106,7 +106,7 @@ data:
       holder: the lineage Luarithal
       population: {actual: 880}
       market: local
-      notes: "Dawn Stream. A village of the Eastern Terraces holding the dawn stream it is named for and the terraces it waters. Its stone keeps the water running clear through the dry turnings. Its market is Koathevoi."
+      notes: "Dawn Stream. A village of the Eastern Terraces holding the dawn stream it is named for and the terraces it waters. Its stone keeps the water running clear through the dry turnings. Its market is Koathivai."
     - settlement: Naorithal
       polity: affiliation-kulanoa
       location: place-klhrestrrc
@@ -116,7 +116,7 @@ data:
       holder: the lineage Naorithal
       population: {actual: 790}
       market: local
-      notes: "Green Stream. A village of the Eastern Terraces holding the green stream it is named for and the terraces it waters. Its stone keeps the water running clear through the dry turnings. Its stone has gone white, and the custodians have said the Last Tending over it. Its market is Koathevoi."
+      notes: "Green Stream. A village of the Eastern Terraces holding the green stream it is named for and the terraces it waters. Its stone keeps the water running clear through the dry turnings. Its stone has gone white, and the custodians have said the Last Tending over it. Its market is Koathivai."
     - settlement: Nararithal
       polity: affiliation-kulanoa
       location: place-klhrestrrc
@@ -126,7 +126,7 @@ data:
       holder: the lineage Nararithal
       population: {actual: 750}
       market: local
-      notes: "Red Stream. A village of the Eastern Terraces holding the red stream it is named for and the terraces it waters. Its stone keeps the water running clear through the dry turnings. Its market is Koathevoi."
+      notes: "Red Stream. A village of the Eastern Terraces holding the red stream it is named for and the terraces it waters. Its stone keeps the water running clear through the dry turnings. Its market is Koathivai."
     - settlement: Reirithal
       polity: affiliation-kulanoa
       location: place-klhrestrrc
@@ -136,7 +136,7 @@ data:
       holder: the lineage Reirithal
       population: {actual: 970}
       market: local
-      notes: "Old Stream. A village of the Eastern Terraces holding the old stream it is named for and the terraces it waters. Its stone keeps the water running clear through the dry turnings. Its market is Koathevoi."
+      notes: "Old Stream. A village of the Eastern Terraces holding the old stream it is named for and the terraces it waters. Its stone keeps the water running clear through the dry turnings. Its market is Koathivai."
     - settlement: Theirithal
       polity: affiliation-kulanoa
       location: place-klhrestrrc
@@ -146,7 +146,7 @@ data:
       holder: the lineage Theirithal
       population: {actual: 980}
       market: local
-      notes: "Bright Stream. A village of the Eastern Terraces holding the bright stream it is named for and the terraces it waters. Its stone keeps the water running clear through the dry turnings. Its market is Koathevoi."
+      notes: "Bright Stream. A village of the Eastern Terraces holding the bright stream it is named for and the terraces it waters. Its stone keeps the water running clear through the dry turnings. Its market is Koathivai."
     - settlement: Olimina
       polity: affiliation-kulanoa
       location: place-klhrestrrc
@@ -156,7 +156,7 @@ data:
       holder: the lineage Olimina
       population: {actual: 870}
       market: local
-      notes: "Star Fruit. A village of the Eastern Terraces holding the star fruit grove it is named for. Its stone stands among the trees, and the grove fruits in every season. Its market is Koathevoi."
+      notes: "Star Fruit. A village of the Eastern Terraces holding the star fruit grove it is named for. Its stone stands among the trees, and the grove fruits in every season. Its market is Koathivai."
     - settlement: Luamina
       polity: affiliation-kulanoa
       location: place-klhrestrrc
@@ -166,7 +166,7 @@ data:
       holder: the lineage Luamina
       population: {actual: 960}
       market: local
-      notes: "Dawn Fruit. A village of the Eastern Terraces holding the dawn fruit grove it is named for. Its stone stands among the trees, and the grove fruits in every season. Its market is Koathevoi."
+      notes: "Dawn Fruit. A village of the Eastern Terraces holding the dawn fruit grove it is named for. Its stone stands among the trees, and the grove fruits in every season. Its market is Koathivai."
     - settlement: Theiluorin
       polity: affiliation-kulanoa
       location: place-klhrestrrc
@@ -519,11 +519,11 @@ sohl: {system: {commonSkills: [kalihrlng, valtarlng]}}
 
 Kulanoa (_kulanoa_, "the shore where the water turns") is one of the six districts of [[affiliation-kalihara|Kalihara]]. It holds the southern reach of [[place-klhrestrrc|the Eastern Terraces]] and the southern shore of [[place-klhrlake|the Bowl Lake]], where the lake's water turns toward [[place-klhrkthrgap|the Kuethori Gap]]; the inner face of the southern Ring, where the storms come over the crest whole; and the Bowl head of [[place-klhrsthstr|the Southern Stair]]. Much of the food the interior eats is grown on its terraces, and the granaries that feed the interior stand in its seat.
 
-The district is its villages: the lineage villages of the terraces, the southern shore and the Ring's inner face, six market towns, and the hamlets and farms around every town. Its assembly meets in the granary court of [[place-koathevoi|Koathevoi]]. The Master of the Terraces keeps house in the same town as an officer of the Council, answering for all the terraces of the island, and holds no seat in the assembly; the assembly hears the Master's count as it hears anyone's.
+The district is its villages: the lineage villages of the terraces, the southern shore and the Ring's inner face, six market towns, and the hamlets and farms around every town. Its assembly meets in the granary court of [[place-koathevoi|Koathivai]]. The Master of the Terraces keeps house in the same town as an officer of the Council, answering for all the terraces of the island, and holds no seat in the assembly; the assembly hears the Master's count as it hears anyone's.
 
 ## The Assembly {#how-it-is-ruled}
 
-Every lineage village of Kulanoa sends one delegate to the assembly, every market town sends two, and the hamlets around each town send one between them. A custodian sits for the district's works as the Voice of the Works, heard first on any matter that touches a work and without a part in the agreement; the works and their procedures are the faith's, and no district decides one. The assembly meets at [[lore-walksreckon|Dry-Turn]] and at Wet-Turn in Koathevoi. A matter that touches the villages of one town only is heard in that town, and the boat lineages of the southern shore bring theirs to [Noloa]{.name data-type="place/settlement"}.
+Every lineage village of Kulanoa sends one delegate to the assembly, every market town sends two, and the hamlets around each town send one between them. A custodian sits for the district's works as the Voice of the Works, heard first on any matter that touches a work and without a part in the agreement; the works and their procedures are the faith's, and no district decides one. The assembly meets at [[lore-walksreckon|Dry-Turn]] and at Wet-Turn in Koathivai. A matter that touches the villages of one town only is heard in that town, and the boat lineages of the southern shore bring theirs to [Noloa]{.name data-type="place/settlement"}.
 
 The assembly decides by agreement and not by count. A matter is settled when no delegate still speaks against it; otherwise it goes back to the villages and returns at the next turning, and nothing is decided over a lineage's standing objection. It decides what the lineages share: the roads and steps between villages, the market days and measures of its towns, the common granaries, the sharing of labor after a storm or a failed Wet-Turn, and disputes between lineages over boundaries and water. It commands no one. An agreement binds the lineages whose delegates agreed to it, and the Keeper of the Agreements holds every one word for word and recites it when it is questioned.
 
@@ -531,7 +531,7 @@ The Speaker of the District presides, carries the assembly's agreements to the o
 
 ## Current Situation {#present}
 
-The lake is taking Kulanoa's terraces from below and the storms are taking its walls from above. The water stands three hands above the Kuethori's marks, the lowest terraces of Koathevoi stand in it, and the oldest granary, lowest of the halls, is damp at the base. The lineages of Noloa read the rise on their landing steps, and each turning the assembly hears where it has reached. The Master of the Terraces and the Elder of the [Koathevoi]{.name data-type="affiliation/lineage"} have each counted the loss and do not agree on its cause, and the assembly has heard both counts and settled neither.
+The lake is taking Kulanoa's terraces from below and the storms are taking its walls from above. The water stands three hands above the Kuethori's marks, the lowest terraces of Koathivai stand in it, and the oldest granary, lowest of the halls, is damp at the base. The lineages of Noloa read the rise on their landing steps, and each turning the assembly hears where it has reached. The Master of the Terraces and the Elder of the [Koathivai]{.name data-type="affiliation/lineage"} have each counted the loss and do not agree on its cause, and the assembly has heard both counts and settled neither.
 
 Under the southern crest the storms come over whole, and [Soravari]{.name data-type="place/settlement"} sends labor up the walls after each one. The assembly has agreed that the shore towns, whose own walls stand, send labor to Soravari's villages when Deepwater ends and the paths open; and it has agreed that the households of the drowned terraces take a share of the common granaries until they have ground again.
 
@@ -539,9 +539,9 @@ The work that the Kuethori hold keeps the lake to its level stands at the head o
 
 ## The Market Towns {#holdings}
 
-Each market town is larger than any village, and the district names it among its own. Its households hold it, except Koathevoi, which the lineage it is named for holds. Each is the market of the lineage villages around it and of the hamlets that bring their goods to it.
+Each market town is larger than any village, and the district names it among its own. Its households hold it, except Koathivai, which the lineage it is named for holds. Each is the market of the lineage villages around it and of the hamlets that bring their goods to it.
 
-[[place-koathevoi|Koathevoi]]
+[[place-koathevoi|Koathivai]]
 : on the southern reach of the eastern lake shore, with the granaries and the house of the Master of the Terraces; the seat of the assembly
 
 [[place-vaanari|Vaanari]]
@@ -574,7 +574,7 @@ Kulanoa is [[affiliation-kalihara|Kalihara]]'s and answers to the Council throug
 [[affiliation-kalihara|Kalihara]]
 : the polity, the districts and how they cooperate
 
-[[place-koathevoi|Koathevoi]] and [[place-vaanari|Vaanari]]
+[[place-koathevoi|Koathivai]] and [[place-vaanari|Vaanari]]
 : the district's seat and its gathering town
 
 [[place-klhrestrrc|The Eastern Terraces]] and [[place-klhrlake|the Bowl Lake]]

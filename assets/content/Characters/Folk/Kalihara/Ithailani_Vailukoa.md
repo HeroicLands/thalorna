@@ -82,7 +82,7 @@ She will not say aloud what she thinks the stone is doing, so the delegates take
 ### Companions
 
 - [[being-korevanivaeluk|Korivani Vailukoa]]: a pilot of her own village and the friend of her girlhood, who lost a ship in a channel she had taken a hundred times.
-- [[being-tavaeliththav|Tavaelith Thavurithei]]: the Speaker of Luanoa, who calls her first whenever a matter touches the sea.
+- [[being-tavaeliththav|Thavailith Thavurithei]]: the Speaker of Luanoa, who calls her first whenever a matter touches the sea.
 
 ### Patrons
 
@@ -100,5 +100,5 @@ None.
 
 ## Plot Hooks
 
-1. _Reithovani · Tending — The Dawn Hour._ [[place-reithovani|Reithovani]] sent no delegate to the last Wet-Turn, and a village whose stone has gone white is a matter touching a work, on which the Voice is heard first. Ithailani wants someone who is not a custodian to walk to Reithovani and tell her whether its kaan-vaar still keeps the dawn hour at the stone. [The kaan-vaar, [[being-kuethanireith|Kuethani Reithovani]], walks out to the white stone at the hour of the old tending every morning, stands beside it and walks back. The village answers a stranger's questions about the catch and none about her. Whatever Ithailani says of it as the Voice is heard first in the hall and reaches Thal-ari, and an inquiry from Thal-ari is what the village fears.]{.secret}
+1. _Reithovani · Tending — The Dawn Hour._ [[place-reithovani|Reithovani]] sent no delegate to the last Wet-Turn, and a village whose stone has gone white is a matter touching a work, on which the Voice is heard first. Ithailani wants someone who is not a custodian to walk to Reithovani and tell her whether its kaan-vaar still keeps the dawn hour at the stone. [The kaan-vaar, [[being-kuethanireith|Kuithani Reithovani]], walks out to the white stone at the hour of the old tending every morning, stands beside it and walks back. The village answers a stranger's questions about the catch and none about her. Whatever Ithailani says of it as the Voice is heard first in the hall and reaches Thal-ari, and an inquiry from Thal-ari is what the village fears.]{.secret}
 2. _Vailukoa · Approaches — The Hour It Runs Wrong._ Ithailani wants a boat held in the channel off the stone through a full turn of the tide, with someone in it who owes Thal-ari nothing, to mark the hour the set of the water changes. [The water changes within the hour after the dawn tending on the days the stone runs wrong, and at no fixed hour on the days it runs true; the tally gives her a pattern and no cause.]{.secret}

@@ -12,11 +12,11 @@ A humble person is modest, unassuming and respectful of others. They know their 
 
 ### Quirk
 
-The humble person has a healthy modesty and owns what they have done without fishing for praise. They are willing to learn from others, admit their mistakes, and give credit where it is due. Their humility wins them good friendships, since they treat others with respect and value what they contribute. **Example:** Lady Thaelani has done much to make her estate prosper, yet she always gives the credit to her workers. When praised, she accepts the compliment graciously but never boasts. She is known for treating everyone with kindness and respect, from her servants to visiting nobles.
+The humble person has a healthy modesty and owns what they have done without fishing for praise. They are willing to learn from others, admit their mistakes, and give credit where it is due. Their humility wins them good friendships, since they treat others with respect and value what they contribute. **Example:** Lady Thailani has done much to make her estate prosper, yet she always gives the credit to her workers. When praised, she accepts the compliment graciously but never boasts. She is known for treating everyone with kindness and respect, from her servants to visiting nobles.
 
 ### Impulse
 
-The humble person's humility begins to edge into self-effacement: they make light of what they have done and struggle to accept praise. They hesitate to take credit for their work and let others overshadow them. Their humility is still counted a virtue, but it sometimes costs them chances, since they shy away from notice. **Example:** Lady Thaelani always makes light of her part in her estate's success, giving all the credit to others and squirming at any praise. She begins to defer to others in decisions, even when her view is vital, and lets chances to show her gift for leading slip by.
+The humble person's humility begins to edge into self-effacement: they make light of what they have done and struggle to accept praise. They hesitate to take credit for their work and let others overshadow them. Their humility is still counted a virtue, but it sometimes costs them chances, since they shy away from notice. **Example:** Lady Thailani always makes light of her part in her estate's success, giving all the credit to others and squirming at any praise. She begins to defer to others in decisions, even when her view is vital, and lets chances to show her gift for leading slip by.
 
 ### Disorder
 
@@ -34,4 +34,4 @@ Persistent thoughts of inadequacy: the sufferer constantly questions their worth
 
 The sufferer feels frustration or sadness at being unable to accept their own worth. They grow passive and let others overshadow them or take advantage of their humility, until resentment, a sense of inadequacy or weariness of spirit sets in.
 
-**Example:** Lady Thaelani's humility has reached the point where she accepts no praise or responsibility at all. When she is offered a chance to rise or to put forward her ideas, she declines, sure that others are more deserving. She avoids deciding anything and lets others take control, even as her estate begins to suffer for it. She feels ever more inadequate and passive, unable to see her own worth and believing herself unworthy of any recognition or success.
+**Example:** Lady Thailani's humility has reached the point where she accepts no praise or responsibility at all. When she is offered a chance to rise or to put forward her ideas, she declines, sure that others are more deserving. She avoids deciding anything and lets others take control, even as her estate begins to suffer for it. She feels ever more inadequate and passive, unable to see her own worth and believing herself unworthy of any recognition or success.

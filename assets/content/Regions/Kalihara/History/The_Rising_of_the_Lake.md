@@ -3,7 +3,7 @@ shortcode: klhrlakerise
 name: {full: The Rising of the Lake, en: [The Trembling Ring]}
 type: lore
 subType: history
-description: "From about 670 AF the Bowl Lake rises above the marks the Kuethori read at the head of the Gap, and by about 692 it covers the lowest terraces of Koathevoi; the Ring trembles during Veshvaan's Tenth-Year Walk of about 710, the first tremor in all the archive's length, and again during the Walk of about 719."
+description: "From about 670 AF the Bowl Lake rises above the marks the Kuethori read at the head of the Gap, and by about 692 it covers the lowest terraces of Koathivai; the Ring trembles during Veshvaan's Tenth-Year Walk of about 710, the first tremor in all the archive's length, and again during the Walk of about 719."
 tags: [history, kalihara]
 data:
   culture: kaliharanclt
@@ -36,7 +36,7 @@ data:
           says: The lake has risen three hands above our marks, and the sill is as it always was.
           agrees: full
         - by: affiliation-kalihara
-          says: The Master of the Terraces lays the loss of the terraces on the wind-stones of the crest; the Elder of the Koathevoi lays it on the lake and the sill.
+          says: The Master of the Terraces lays the loss of the terraces on the wind-stones of the crest; the Elder of the Koathivai lays it on the lake and the sill.
           agrees: partly
       unresolved: ["whether the sill works badly, keeps the lake at all, or neither"]
     - id: drowned
@@ -45,7 +45,7 @@ data:
       depth: region
       sources: [place-koathevoi, being-ithavaokoath, place-klhrestrrc]
       summary: >-
-        The risen lake covers the lowest terraces of Koathevoi on the eastern shore, and their walls stand in the water. The oldest granary of the interior, the lowest of Koathevoi's halls, stands damp at the base.
+        The risen lake covers the lowest terraces of Koathivai on the eastern shore, and their walls stand in the water. The oldest granary of the interior, the lowest of Koathivai's halls, stands damp at the base.
       standing: attested
       where: {locus: [place-koathevoi]}
       who: [{ref: being-ithavaokoath, role: witness}]
@@ -91,7 +91,7 @@ The Bowl is the quiet country of [[affiliation-kalihara|Kalihara]]: a lake that 
 
 Through every Dry-Turn of the custodians' watch the lake stood at the marks that [[affiliation-lineagekuethori|the Kuethori]] read on the gorge wall at the head of [[place-klhrkthrgap|the Kuethori Gap]], and every terrace wall on its shores was built to that level. From about 670 AF it stands above them, a finger's width at first, then two, and higher at every Dry-Turn after. [[place-stillwatersill|The Still-Water Sill]], the work across the riverbed, stays as gray and giving as in the oldest account of it, and the river still slides over it smooth. The custodians do not speak the [Rite of Last Tending]{.name data-type="lore/custom"} over a work that still does something, so the sill is tended every morning as it always was.
 
-By about 692 the lake covers the lowest terraces of [[place-koathevoi|Koathevoi]] on the eastern shore, and their walls stand in the water with reeds in the old furrows. The oldest granary of the interior stands damp at the base. The households of the drowned terraces hold the lake stone by stone up their walls, and [[lore-handingaccount|The Handing of the Account]] is one of those counts as a dead woman kept it. The Master of the Terraces counts the loss and lays it on the wind-stones of the crest; the Elder of the Koathevoi counts it and lays it on the lake and the sill. The marks measure the lake, and the Elder's count rises with them to the finger. The marks say nothing about rain: the Master's case rests on the rain under the crest, which the terrace households' recitations give as falling less evenly than it did.
+By about 692 the lake covers the lowest terraces of [[place-koathevoi|Koathivai]] on the eastern shore, and their walls stand in the water with reeds in the old furrows. The oldest granary of the interior stands damp at the base. The households of the drowned terraces hold the lake stone by stone up their walls, and [[lore-handingaccount|The Handing of the Account]] is one of those counts as a dead woman kept it. The Master of the Terraces counts the loss and lays it on the wind-stones of the crest; the Elder of the Koathivai counts it and lays it on the lake and the sill. The marks measure the lake, and the Elder's count rises with them to the finger. The marks say nothing about rain: the Master's case rests on the rain under the crest, which the terrace households' recitations give as falling less evenly than it did.
 
 ## The First Tremor
 
@@ -110,7 +110,7 @@ The Bearer of the Crisis reads the Warm's Rod cooler than the oldest account of 
 ## What It Left {#what-it-left}
 
 - **Three hands of water.** The lake three hands above the Kuethori's marks, and a lineage arguing whether a live work can be given up.
-- **Walls in the water.** The drowned terraces of Koathevoi, and two counts of the loss that give two causes.
+- **Walls in the water.** The drowned terraces of Koathivai, and two counts of the loss that give two causes.
 - **Two tremors in the record.** The first the archive holds, each during a Walk, and the Warm watched more closely than any other work on the island.
 
 ## See Also {#see-also}

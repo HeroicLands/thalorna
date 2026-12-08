@@ -54,7 +54,7 @@ The party's master, a captain from the [[place-midhalnrgn|Midhalión Region]], h
 
 ### Reithovani
 
-The fishing-stone of Reithovani has gone bone-white and hard. When it went, [[being-kuethanireith|Kuethani Reithovani]], the village's kaan-vaar, performed over it, dawn after dawn for a season, the procedure of a current-stone she learned as a custodian of the coast. Kaan-vaar forbids it: a procedure belongs to its work. The stone did not change, the fish left the reef, and the village holds that she drove them off. Kuethani shelters Korivani because a pilot hiding from the Wardens keeps the village's silence as well as the village does. She has asked to hold the living held stone at dawn beside her white one, and Korivani has not yet refused her.
+The fishing-stone of Reithovani has gone bone-white and hard. When it went, [[being-kuethanireith|Kuithani Reithovani]], the village's kaan-vaar, performed over it, dawn after dawn for a season, the procedure of a current-stone she learned as a custodian of the coast. Kaan-vaar forbids it: a procedure belongs to its work. The stone did not change, the fish left the reef, and the village holds that she drove them off. Kuithani shelters Korivani because a pilot hiding from the Wardens keeps the village's silence as well as the village does. She has asked to hold the living held stone at dawn beside her white one, and Korivani has not yet refused her.
 
 ### What the Stone Shows
 
@@ -74,7 +74,7 @@ The held stone is cooler in the hand than it should be. The pilots' households k
 | The master holds a letter from the House and means to go in             | the master                                       | One         | The House wants this ship in without a pilot                      |
 | The water off the coast runs ordinary, or it runs wrong                 | the passage                                      | Two         | The approaches cannot be counted on either way                    |
 | The village keeps its shutters closed and its boats ashore              | Reithovani                                       | Three       | The village is hiding something of its own                        |
-| A pilot of Vailukoa is in the village with something wrapped in a cloth | Kuethani, the children, the pilot                | Three       | The held stone is half a day from the Council                     |
+| A pilot of Vailukoa is in the village with something wrapped in a cloth | Kuithani, the children, the pilot                | Three       | The held stone is half a day from the Council                     |
 | Only the pilots' households know how warm the held stone should be      | Korivani, any pilot of Telvari                   | Three, Five | A stranger's hand on the stone proves nothing without one of them |
 | The Harbor-Warden asks whether the ship came in piloted                 | Ithovali                                         | Four        | The register's entry is a decision, not a record                  |
 | Pilots, factors, a custodian and a stranger walk the coast path         | the coast path                                   | Five        | Everyone who wants the stone wants something different from it    |
@@ -84,7 +84,7 @@ The held stone is cooler in the hand than it should be. The pilots' households k
 - **The water.** Whether the currents run ordinary or wrong on the day the ship goes in unpiloted. The Telvari Stone runs intermittently, and a channel that held for a year sets differently in the next. A ship that goes onto a reef keeps its crew and loses what the Game Master decides.
 - **The pilot.** Whether a pilot comes out late, and who. The Wardens are short of boats while they search, and a pilot sent out late takes the ship to Ilovanu and nowhere else.
 - **The Council's day.** When the Council sits. The Recorder carries its decisions inland to [[place-ithorianu|Ithorinu]], and the party never sees that.
-- **Kuethani's dawn.** Whether Korivani lets Kuethani hold the held stone at the white stone. It changes nothing in the stone or the reef, and the village watches it.
+- **Kuithani's dawn.** Whether Korivani lets Kuithani hold the held stone at the white stone. It changes nothing in the stone or the reef, and the village watches it.
 - **The Telvari Stone.** It works badly through the whole adventure. Whether it stops, or goes white, later in the campaign is for the frame and the Game Master, and nothing in this adventure decides it.
 
 ## Hooks {#hooks}
@@ -142,11 +142,11 @@ Read or paraphrase:
 
 **Situation.** Reithovani lies in a belt of palms behind a beach of black volcanic sand between two headlands, its boats drawn up and not going out. On the reef side of the beach stands the village's fishing-stone, bone-white and bright against the dark sand. The shutters of the houses are closed by day, and the children will not go near the reef.
 
-**NPCs and threats.** [[being-kuethanireith|Kuethani Reithovani]], the kaan-vaar of the village, who answers a question about the stone with the procedure for the stone; the households of the lineage [Reithovani]{.name data-type="affiliation/lineage"}, who talk to strangers and not to custodians; [[being-korevanivaeluk|Korivani Vailukoa]], a pilot in the village who is not of it.
+**NPCs and threats.** [[being-kuethanireith|Kuithani Reithovani]], the kaan-vaar of the village, who answers a question about the stone with the procedure for the stone; the households of the lineage [Reithovani]{.name data-type="affiliation/lineage"}, who talk to strangers and not to custodians; [[being-korevanivaeluk|Korivani Vailukoa]], a pilot in the village who is not of it.
 
-**Player choices.** Ask the village what happened to the reef, watch Kuethani walk out to the white stone at dawn, find the pilot, or ask her what she carries.
+**Player choices.** Ask the village what happened to the reef, watch Kuithani walk out to the white stone at dawn, find the pilot, or ask her what she carries.
 
-**Clues and rewards.** The village does not say what Kuethani did, and the households say the reef gives nothing to anyone. Kuethani walks out every morning at the hour of the old tending, stands beside the white stone and walks back. A party that finds Korivani finds a pilot who keeps a cloth bundle against her ribs and wants passage north to Ilovanu before the Council sits.
+**Clues and rewards.** The village does not say what Kuithani did, and the households say the reef gives nothing to anyone. Kuithani walks out every morning at the hour of the old tending, stands beside the white stone and walks back. A party that finds Korivani finds a pilot who keeps a cloth bundle against her ribs and wants passage north to Ilovanu before the Council sits.
 
 **Consequences.** A party that helps Korivani has the held stone in its company and every pursuer of Scene Five on its trail. A party that turns her over to the Wardens takes the held stone back to Telvari and Korivani to the Warden. A party that tells the village's story to anyone outside it has told the custodians.
 
@@ -203,9 +203,9 @@ A stranger of the Sílhari Circle
 
 **Purpose.** Put the held stone in front of the Council, or keep it away.
 
-**Situation.** The Council sits at Ilovanu. [[being-thaelaniithr|Thaelani Ithorinu]], the Speaker for the Island, presides; the Elders sit for their lineages and the custodians for the works in their charge; the Councilor of the ports sits beside them, and the Warden of the Approaches comes to say that the approaches hold. A party of outsiders reaches the Council only through a Kaliharan who carries the bundle in for it.
+**Situation.** The Council sits at Ilovanu. [[being-thaelaniithr|Thailani Ithorinu]], the Speaker for the Island, presides; the Elders sit for their lineages and the custodians for the works in their charge; the Councilor of the ports sits beside them, and the Warden of the Approaches comes to say that the approaches hold. A party of outsiders reaches the Council only through a Kaliharan who carries the bundle in for it.
 
-**NPCs and threats.** Thaelani; [[being-luathenvaeluk|Luathin Vailukoa]]; Korivani, if she is free; the Councilor of the ports, who carries the House's views; the custodian of Thal-ari.
+**NPCs and threats.** Thailani; [[being-luathenvaeluk|Luathin Vailukoa]]; Korivani, if she is free; the Councilor of the ports, who carries the House's views; the custodian of Thal-ari.
 
 **Player choices.** Give the held stone to Korivani to carry in, give it to the custodian, to the House or to the Warden, or keep it.
 

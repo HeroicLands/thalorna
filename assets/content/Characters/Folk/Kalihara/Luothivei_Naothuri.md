@@ -73,7 +73,7 @@ She trusts no promise of labor until she has seen it, and she says so in the hal
 
 ### Companions
 
-- [[being-ilavoanikoath|Ilavoani Koathevoi]]: the Market-Warden who keeps the measures of the grain sent up the walls.
+- [[being-ilavoanikoath|Ilavoani Koathivai]]: the Market-Warden who keeps the measures of the grain sent up the walls.
 
 ### Patrons
 

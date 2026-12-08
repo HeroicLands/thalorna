@@ -98,7 +98,7 @@ None. The silkan answer to no one but one another.
 
 ### Enemies
 
-- [[being-thaelaniithr|Thaelani Ithorinu]]: the Speaker for the Island, who puts her questions about the Warm to him and is answered with the procedure.
+- [[being-thaelaniithr|Thailani Ithorinu]]: the Speaker for the Island, who puts her questions about the Warm to him and is answered with the procedure.
 - [[being-arovaelthein|Arovail Theinuvail]]: the Elder of the Sílhari Circle, whose argument he regards as kaan-vaar abandoned.
 
 ### Affiliations

@@ -22,11 +22,11 @@ The Bowl Lake fills the middle of [[place-klhrbowl|the Great Bowl]]. Its water i
 
 The lake is reached from the west only through [[place-klhrdpfrst|the Deep Forest]]: from [[place-klhrwstsddl|the Western Saddle]] the forest lineages' paths come down to the lakeshore in three or four days on foot. The river out of the lake leaves the Bowl through [[place-klhrkthrgap|the Kuethori Gap]].
 
-The greatest market towns of the lake stand on its shores: [[place-ithorianu|Ithorinu]] and [[place-koathevoi|Koathevoi]] on the eastern shore, where the terraces come down to the water, and [[place-narukaan|Narukaan]] on the northern shore beside the Kuathivil's oldest stand, the hunters' market of the forest lineages.
+The greatest market towns of the lake stand on its shores: [[place-ithorianu|Ithorinu]] and [[place-koathevoi|Koathivai]] on the eastern shore, where the terraces come down to the water, and [[place-narukaan|Narukaan]] on the northern shore beside the Kuathivil's oldest stand, the hunters' market of the forest lineages.
 
 ## Converging Interests {#present}
 
-The lake is rising. It stands three hands above the marks of [[affiliation-lineagekuethori|the Kuethori]], who hold the work at the head of the Gap, and it has drowned the lowest terraces of Koathevoi. The boat lineages of the southern shore read the rise on their landing steps, and off Ithorinu the weed of the lake grows thicker at the shore each year. The shore lies in three districts, [[affiliation-morakaan|Morakaan]], [[affiliation-kulanoa|Kulanoa]] and [[affiliation-luorei|Luorei]], and the lake's level is among the matters their Speakers bring to the yearly Meeting of Speakers at Ithorinu.
+The lake is rising. It stands three hands above the marks of [[affiliation-lineagekuethori|the Kuethori]], who hold the work at the head of the Gap, and it has drowned the lowest terraces of Koathivai. The boat lineages of the southern shore read the rise on their landing steps, and off Ithorinu the weed of the lake grows thicker at the shore each year. The shore lies in three districts, [[affiliation-morakaan|Morakaan]], [[affiliation-kulanoa|Kulanoa]] and [[affiliation-luorei|Luorei]], and the lake's level is among the matters their Speakers bring to the yearly Meeting of Speakers at Ithorinu.
 
 ## See Also {#see-also}
 
