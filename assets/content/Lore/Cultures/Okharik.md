@@ -52,6 +52,8 @@ data:
       definition: '"Scholar of the Fire": the ordained priest of Zarhanis'
     - name: "Zhonkari Nkaring"
       definition: '"Commander of Fire": the temple master at Vuthraka who holds the Warden''s Brand and conducts the Trial of Flames'
+    - name: "gorombe"
+      definition: "Thunder, the storm; as a name, Gorombe, the zohira of storms, who is told before the season what the tribe means to build, plant and travel, and does not answer during a storm"
   appearanceProfile:
     frame: {scant: 1, light: 5, medium: 3}
     eye_color: {dark_brown: 6, brown: 3, black: 1}

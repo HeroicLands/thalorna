@@ -37,6 +37,18 @@ data:
       definition: "The reduced row of Pirzath a hold taught its tribe for tally, mark, measure and oath."
     - name: "oath-day"
       definition: "A day on which an undertaking is sworn below and cut where it was spoken."
+    - name: "hubadar"
+      definition: "A farm; built from the root b-d-r, as in badar (tillage) and budár (to till), in the place frame (where it is done)."
+    - name: "hukhank"
+      definition: "A channel-head, where channels meet; built from the root kh-n-k (a channel that follows a watercourse; to lead water) in the place frame (where it is done)."
+    - name: "pirzath"
+      definition: "An engraving, an inscription; as a name, Pirzath, the cut letters, the writing of the Khazari, carved for what must last, with an everyday hand form; built from the root p-r-z (to engrave, to cut letters) in the done-thing frame (what has been made)."
+    - name: "varíg"
+      definition: "Farthest, and Varíg, the Khazari name of Vorgald Hold in the eastern heights of the Aiòrnfells; built from the root v-r-g, as in varg (the far edge), in the adjective frame (of the kind that it is)."
+    - name: "zugán"
+      definition: "To call, to voice; as a name, Zugán, the Khazari name of the Second Voice, the relic that severs the Grukar from their Ahks; built from the root z-g-n, as in zagan (a voice), in the deed frame (the doing of it)."
+    - name: "lubát"
+      definition: "To glow, the glowing; as a name, Lubát, the Khazari name of the God of Dreams, whose light endures in deep places; built from the root l-b-t, as in labat (a glow, the light kept below), in the deed frame (the doing of it)."
   appearanceProfile:
     frame: {medium: 3, heavy: 5, massive: 2}
     eye_color: {grey: 3, dark_brown: 3, brown: 2, black: 1}

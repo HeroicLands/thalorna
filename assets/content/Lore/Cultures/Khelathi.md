@@ -64,6 +64,7 @@ data:
       definition: "The great temple-estates of Au'Khelathu, each with its granaries, workshops and tenant villages, rivaling the Gar-Au's palace in power"
     - name: "Zemelu"
       definition: "A court office held by a Zabu: the companion of the Gar-Au; as a title it comes before its holder's name"
+    - {name: "yaleth", definition: "To turn, to change direction or facing"}
   appearanceProfile:
     frame: {scant: 1, light: 4, medium: 5, heavy: 2}
     eye_color: {brown: 5, dark_brown: 4, hazel: 2, amber: 1}

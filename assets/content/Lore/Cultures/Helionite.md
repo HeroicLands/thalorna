@@ -38,6 +38,30 @@ data:
       definition: "Elected commander of a city-state's forces by land and sea, re-electable without limit"
       common: true
     - {name: "kléandir"}
+    - name: "Hidalis"
+      definition: "Water as a principle: the current of flow and healing, one of the six currents of the Zemor Hodhis; as a name, the Fellowship of Water, the Thordimalon's healers, diviners and mediators"
+    - name: "Neumenos"
+      definition: "Spirit as a principle: the current of mind and the immaterial, one of the six currents of the Zemor Hodhis; as a name, the Fellowship of Spirit, the most closely watched of the Thordimalon's six fellowships"
+    - name: "Fisera"
+      definition: "Earth as a principle: the current of stone, growth and the body, one of the six currents of the Zemor Hodhis; as a name, the Fellowship of Earth, the largest and most conservative of the Thordimalon's six fellowships"
+    - name: "Pirethos"
+      definition: "Fire as a principle: the current of heat, light and change, one of the six currents of the Zemor Hodhis; as a name, the Fellowship of Fire, the Thordimalon's warrior school and the backbone of the Sekran"
+    - name: "Sideris"
+      definition: "Metal as a principle: the current of craft and binding, one of the six currents of the Zemor Hodhis; as a name, the Fellowship of Metal, which holds the College of Enchantment"
+    - name: "Zefaris"
+      definition: "Air as a principle: the current of wind, sound and the unseen, one of the six currents of the Zemor Hodhis; as a name, the Fellowship of Air, the smallest of the Thordimalon's six fellowships and the Sekran's source of intelligence"
+    - name: "Rhezin Hidalis"
+      definition: "The current Hidalis by its formal Order name, the current of flow and healing; built from rhezin, a current, and hidalis, water as a principle"
+    - name: "Rhezin Neumenos"
+      definition: "The current Neumenos by its formal Order name, the current of mind and the immaterial; built from rhezin, a current, and neumenos, spirit as a principle"
+    - name: "Rhezin Fisera"
+      definition: "The current Fisera by its formal Order name, the current of stone, growth and the body; built from rhezin, a current, and fisera, earth as a principle"
+    - name: "Rhezin Pirethos"
+      definition: "The current Pirethos by its formal Order name, the current of heat, light and change; built from rhezin, a current, and pirethos, fire as a principle"
+    - name: "Rhezin Sideris"
+      definition: "The current Sideris by its formal Order name, the current of craft and binding; built from rhezin, a current, and sideris, metal as a principle"
+    - name: "Rhezin Zefaris"
+      definition: "The current Zefaris by its formal Order name, the current of wind, sound and the unseen; built from rhezin, a current, and zefaris, air as a principle"
   appearanceProfile:
     frame: {light: 3, medium: 6, heavy: 2}
     eye_color: {hazel: 4, brown: 4, dark_brown: 2, blue: 2, grey: 1, amber: 1, green: 1}

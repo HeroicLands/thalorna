@@ -27,6 +27,8 @@ data:
     - {name: "tselvun"}
     - name: "varmesh hagmen"
       definition: 'The Maze-Keeper, "the keeper of the branchings": a bull-headed dreadspawn hunter of the cut passages under the Grazian Mountains'
+    - name: "Turem"
+      definition: "The Breaking: the Tellumi name for the war in which the Atarzád, taken in as guests, took four of the seven Tellumi cities, the war the Atarzád call the War of the Twelve Years; the Tellumi recite it at every festival, every formal court ceremonial and every funeral of a senior member of a princely house"
   appearanceProfile:
     frame: {light: 3, medium: 5, heavy: 1}
     eye_color: {brown: 3, amber: 3, green: 2, dark_brown: 2}

@@ -40,6 +40,10 @@ data:
       definition: "The Keeping: the unwritten code the Shoals Brotherhood's founders swore on the sand of the Shoals, held by heart by the Reader of the Keeping and read at the spring muster and at every swearing; built from qatil- (to keep faith) and -ush (the thing that the act leaves behind)."
     - name: "Qaturum"
       definition: "The Hull-Gripper, a made thing of the Taruzelian channels that takes hold of a vessel from below in calm, shallow water, holds her where she lies and strips her of her metal; built from qatur- (to stop) and -um (the one who does it): the one that stops."
+    - name: "Merazan"
+      definition: "Of the ledger, entered; as a name, the Merazan, the ledger-hand, the script Taruzeli is written in; built from meraz- (to enter in a book) and -an (bearing it, full of it: the adjective)."
+    - name: "Visizan"
+      definition: "Tidal, running with the tide; the name of the captain Azara Visizuni's ship in the tale of the honey owed under the water; built from visiz- (to rise and fall) and -an (bearing it, full of it: the adjective)."
   appearanceProfile:
     frame: {light: 2, medium: 7, heavy: 2}
     eye_color: {brown: 4, dark_brown: 3, hazel: 3, green: 1, amber: 1}
