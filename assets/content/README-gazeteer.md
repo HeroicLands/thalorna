@@ -468,9 +468,11 @@ the territorial population, which is ten percent unless
 `packageBuild.settlementPopulation` in `package-build.config.yaml` says
 otherwise. The territorial population may include people in unlisted rural
 settlements. A polity may name at most one superior in `parents`, and the chain of
-superiors has no cycles. A polity whose totals cannot yet meet these checks is
-named in `packageBuild.settlementExemptions` with a reason; the entry is removed
-when the polity's land pass is complete.
+superiors has no cycles. A polity whose totals cannot meet these checks is named
+in the `exceptions` list of `package-build.config.yaml`, under the rule of the
+check it fails (`settlement.territorial-required`, `settlement.territorial-ceiling`
+or `settlement.urban-share`), with a reason; the entry is removed when the
+polity's land pass is complete.
 
 A worked polity, with three listed settlements of different sizes and one
 settlement that has a note (and so no row):
