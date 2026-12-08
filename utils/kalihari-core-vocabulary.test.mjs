@@ -175,6 +175,33 @@ test("Kalihari uses its configured Roman wordbook without an invented native map
     assert(message.includes(`\`${key}\` lexicon`));
 });
 
+/**
+ * Register rows whose name kind is an approved addition to the original metadata. Each row must
+ * appear exactly once with exactly this kind; every other register kind stays pinned by the hash.
+ */
+const APPROVED_KINDS = [
+    { name: "Ithavanu-sul", tongue: "kalihari", kind: "place" },
+    { name: "Naothuri-sul", tongue: "kalihari", kind: "place" },
+    { name: "Sul-vaan", tongue: "kalihari", kind: "place" },
+    { name: "Thavunithei", tongue: "kalihari", kind: "place" },
+    { name: "Manothua Ithorinu", tongue: "kalihari", kind: "given" },
+];
+/** The register with the approved kinds removed; throws when an approved row is missing or differs. */
+function withoutApprovedKinds(register) {
+    const rows = [...register];
+    for (const approved of APPROVED_KINDS) {
+        const at = rows.flatMap((r, i) =>
+            r?.name === approved.name && r?.tongue === approved.tongue ? [i] : [],
+        );
+        if (at.length !== 1)
+            throw new Error(`expected one register row ${approved.name}, found ${at.length}`);
+        const { kind, ...row } = rows[at[0]];
+        if (kind !== approved.kind)
+            throw new Error(`register row ${approved.name} has kind ${kind}, not ${approved.kind}`);
+        rows[at[0]] = row;
+    }
+    return rows;
+}
 test("Kalihari keeps the complete original stock, body and reserved interpretations", async () => {
     const hash = (x) =>
         crypto
@@ -199,6 +226,7 @@ test("Kalihari keeps the complete original stock, body and reserved interpretati
     // The new repertoire is checked independently by roman-inventories.test.mjs.
     delete meta.data.roman;
     meta.data.fields = meta.data.fields.slice(0, 3);
+    meta.data.register = withoutApprovedKinds(meta.data.register);
     assert.equal(hash(meta), "13226b7d8adecd3827e5b15ef4ef7a3ee32e4d8dd323938ace13646664b56dd2");
     const body = splitFrontmatter(language.raw).body.replace(
         /## Everyday speech\n[\s\S]*?(?=## Script and Literacy\n)/u,

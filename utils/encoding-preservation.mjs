@@ -698,6 +698,38 @@ function withRegisterKinds(fm, current) {
     return copy;
 }
 
+/**
+ * The baseline with each register row that states no construction carrying the
+ * `built` pieces the current note states for the row of the same name and
+ * tongue. A baseline row that states its pieces keeps them, and a name whose
+ * current rows disagree on their pieces gains none.
+ */
+function withRegisterConstructions(fm, current) {
+    const rows = current?.data?.register;
+    if (!Array.isArray(fm.data?.register) || !Array.isArray(rows)) return fm;
+    const built = new Map();
+    for (const row of rows) {
+        if (typeof row?.name !== "string" || !Array.isArray(row.built)) continue;
+        const key = `${lower(row.name)}\u0000${row.tongue}`;
+        built.set(
+            key,
+            built.has(key) && stable(built.get(key)) !== stable(row.built) ? undefined : row.built,
+        );
+    }
+    const copy = structuredClone(fm);
+    copy.data.register = copy.data.register.map((row) => {
+        if (
+            typeof row?.name !== "string" ||
+            row.tongue === undefined ||
+            Object.hasOwn(row, "built")
+        )
+            return row;
+        const pieces = built.get(`${lower(row.name)}\u0000${row.tongue}`);
+        return pieces ? { ...row, built: structuredClone(pieces) } : row;
+    });
+    return copy;
+}
+
 /** Baseline words replaced by a ruling, by file: each baseline form and the entry written in its place. */
 const wordRenames = new Map([
     [
@@ -1440,22 +1472,25 @@ export function assertEncodingMigrationPreserved(
     const file = current.file;
     const actual = canonical(current.fm, file),
         expected = canonical(
-            withRegisterKinds(
-                withRegisterRemovals(
-                    withRegisterRenames(
-                        withRegisterSplits(
-                            withEnglishNameLists(
-                                withDroppedExamples(
-                                    withRespellings(
-                                        withTranslationRetags(
-                                            withNameForms(
-                                                withoutRetiredSounds(
-                                                    withGuideSounds(
-                                                        withWordRenames(before.fm, file),
-                                                        file,
+            withRegisterConstructions(
+                withRegisterKinds(
+                    withRegisterRemovals(
+                        withRegisterRenames(
+                            withRegisterSplits(
+                                withEnglishNameLists(
+                                    withDroppedExamples(
+                                        withRespellings(
+                                            withTranslationRetags(
+                                                withNameForms(
+                                                    withoutRetiredSounds(
+                                                        withGuideSounds(
+                                                            withWordRenames(before.fm, file),
+                                                            file,
+                                                        ),
                                                     ),
+                                                    current.fm,
                                                 ),
-                                                current.fm,
+                                                file,
                                             ),
                                             file,
                                         ),
@@ -1469,7 +1504,7 @@ export function assertEncodingMigrationPreserved(
                         ),
                         file,
                     ),
-                    file,
+                    current.fm,
                 ),
                 current.fm,
             ),

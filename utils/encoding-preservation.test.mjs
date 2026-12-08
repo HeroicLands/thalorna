@@ -81,6 +81,46 @@ test("migration comparison rejects lost records, changed concepts, senses, names
         assert.throws(() => assertEncodingMigrationPreserved(current, before));
     }
 });
+test("a register row gains its current construction and nothing else", () => {
+    const { before, current } = fixture();
+    current.fm.data.register[0].built = ["qar-", "vel"];
+    assert.doesNotThrow(() => assertEncodingMigrationPreserved(current, before));
+
+    for (const edit of [
+        (note) => {
+            note.fm.data.register.push({
+                name: "qarvel",
+                tongue: "own",
+                gloss: "a garden",
+                built: ["qa-", "rvel"],
+            });
+        },
+        (note) => {
+            note.fm.data.register[0].gloss = "a pond";
+        },
+    ]) {
+        const { before, current } = fixture();
+        before.fm.data.register[0].gloss = "a garden";
+        current.fm.data.register[0].gloss = "a garden";
+        current.fm.data.register[0].built = ["qar-", "vel"];
+        edit(current);
+        assert.throws(
+            () => assertEncodingMigrationPreserved(current, before),
+            /data\.register: lost or changed/,
+        );
+    }
+});
+test("a register row that states its construction keeps it pinned", () => {
+    const { before, current } = fixture();
+    before.fm.data.register[0].built = ["qar-", "vel"];
+    current.fm.data.register[0].built = ["qar-", "vel"];
+    assert.doesNotThrow(() => assertEncodingMigrationPreserved(current, before));
+    current.fm.data.register[0].built = ["qa-", "rvel"];
+    assert.throws(
+        () => assertEncodingMigrationPreserved(current, before),
+        /data\.register: lost or changed/,
+    );
+});
 
 test("the indexed council reference preserves the English reading", () => {
     const { before, current } = fixture();

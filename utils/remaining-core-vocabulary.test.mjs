@@ -268,6 +268,7 @@ const replacedProse = new Map([
                 "the dovaq. The tribes stand alone. Now and then a dictator, the orghun, forces several of them together by the sword, and the binding he holds over them is his orghunoq. It lasts only as long as he lives: when the orghun dies,",
             ],
             ["| Sovidur | _sovid_ + _-ur_ |", "| Sovidur | sovid + _-ur_ |"],
+            ["| Orghunoq | _orghun_ + _-oq_ |", "| Orghunoq | orghun + _-oq_ |"],
             [
                 "a front stem is made of _e_, _o_ and _u_ and the lighter _k_ and _g_; and _i_ sits with either.",
                 "a front stem is made of _e_ and the lighter _k_ and _g_; and _i_ sits with either. A stem written with _o_ or _u_ keeps the group it was coined in, and its endings stay as written.",

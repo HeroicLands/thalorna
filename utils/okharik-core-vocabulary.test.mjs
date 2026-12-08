@@ -207,6 +207,9 @@ test("Okharik preserves original words, meanings, names, metadata and prose", ()
         name: "Everyday speech",
         holds: "Ordinary words and expressions for perception, bodily life, relationships, things, actions and conversation.",
     });
+    // The sentence that names the script's encoding is not part of the original note.
+    const encodingSentence =
+        " The [[doc-okhaokhathazethuenc|Okharik Okhatha-zethu Encoding]] writes Okharik in this consonantal form.";
     const romanNote =
         "The roman repertoire includes the established name spellings `j` and `J` (Jákora, Nánjeri) and the straight catch apostrophe (Nkaru'thar, N'aleya).";
     assert.equal(splitFrontmatter(note.raw).body.split(romanNote).length, 2);
@@ -214,7 +217,7 @@ test("Okharik preserves original words, meanings, names, metadata and prose", ()
         hash(
             beforeRespelling(
                 approvedEnglishForms(
-                    splitFrontmatter(note.raw).body.replace(
+                    swapOnce(splitFrontmatter(note.raw).body, encodingSentence, "").replace(
                         "Sacred liturgical texts were fixed at this time, and oral tradition and written inscription have kept them with little change.",
                         "Sacred liturgical texts were fixed at this time and have been preserved with remarkable fidelity through oral tradition and written inscription.",
                     ),
@@ -451,11 +454,13 @@ function historicalRegister(register, additions = approvedRegisterRows()) {
 }
 /**
  * Digest of the language note's original metadata: respelled names and the description's English
- * name mapped back, and the approved register additions excluded.
+ * name mapped back, and the approved register additions and the sound letter inventory excluded.
+ * The letter inventory is the alphabet the sound-script encoding writes from.
  */
 function originalDigest(fm) {
     const { words: _words, fields: _fields, roman: _roman, ...authored } = fm.data;
     const data = JSON.parse(beforeRespelling(JSON.stringify(authored)));
+    delete data.sounds.letters;
     data.retired = data.retired.filter((row) => !respelled.some(([, was]) => row.form === was));
     data.register = historicalRegister(data.register).map(({ kind, ...row }) =>
         REGISTER_KINDS.includes(kind) ? row : { ...row, kind },
