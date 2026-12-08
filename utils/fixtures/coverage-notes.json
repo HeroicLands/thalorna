@@ -1,5 +1,5 @@
 {
-    "_comment": "Content trees the coverage guard test writes, one per rule. `words` pads a body with filler words. `archetypes` and `absences` are the registry's archetype list and the land's recorded absences for that tree.",
+    "_comment": "Content trees the coverage guard test writes, one per rule. `words` pads a body with filler words. `archetypes` is the registry's archetype list for that tree.",
     "rules": {
         "present-coverage": {
             "notes": {
@@ -200,10 +200,7 @@
                     "words": 0
                 }
             },
-            "archetypes": ["warrior", "mage"],
-            "absences": {
-                "mage": "No magic in the reach."
-            }
+            "archetypes": ["warrior", "mage"]
         },
         "unpointed-child": {
             "notes": {

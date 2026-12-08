@@ -25,13 +25,12 @@
  *    summary-depth place and affiliation notes carry `{#present}` where the
  *    outline registry requires it. The per-note finding is the outline guard's.
  * 2. **`coverage.homed-being`** — a settlement longer than `rowMaxWords` that no
- *    being's `data.homes` resolves to, unless the registry's
- *    `homedBeingExceptions` records an owner exception for its address.
+ *    being's `data.homes` resolves to.
  * 3. **`coverage.archetype-<archetype>`** — an archetype of the registry's
- *    `archetypes` list that no being of the land holds in `data.archetypes`,
- *    unless `archetypeAbsences` records the absence for that land. The finding
- *    sits on the land's anchor, the place note of the first region the land's
- *    `lands` entry names, and its code names the archetype
+ *    `archetypes` list that no being of the land holds in `data.archetypes`.
+ *    The finding sits on the land's anchor, the place note of the first region
+ *    the land's `lands` entry names, so an exception addresses a land by that
+ *    note (`place-aureldirgn`), and its code names the archetype
  *    (`coverage.archetype-mage`). A being is of the
  *    land its home reaches and of every land of a scenario whose `data.cast`
  *    names it; casting only adds a being to a land's count and moves no
@@ -72,12 +71,20 @@
  *
  * Each finding's `rule` is its stable `coverage.*` code, and each printed
  * finding ends with that code in square brackets.
+ *
+ * An entry of the `exceptions` section of `package-build.config.yaml` waives a
+ * finding: the guard is package-build's `coverage` exception guard, and drops a
+ * finding whose rule and note's canonical address an entry covers. Run on its
+ * own, it reports an entry for a `coverage.*` rule that matches no note
+ * (`config.exception-unmatched`) or suppresses no finding
+ * (`config.exception-unused`), and either fails the run.
  */
 
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { splitFrontmatter } from "@heroiclands/package-build/engine/diagnostics";
+import { createExceptionGuard } from "@heroiclands/package-build/engine/exception-run";
 import { matchAllOutsideCode } from "@heroiclands/package-build/engine/code-fences";
 import { parseWikilink, WIKILINK } from "@heroiclands/package-build/engine/wikilink-syntax";
 import {
@@ -90,6 +97,7 @@ import {
     treeIndex,
     wordCount,
 } from "./outline-guard.mjs";
+import { canonicalAddress } from "./note-index.mjs";
 
 /** The top-level columns of the notes table a children query may name. */
 const NOTE_COLUMNS = new Set([
@@ -213,9 +221,16 @@ const asList = (v) => (Array.isArray(v) ? v : []);
  * @param {object} [options]
  * @param {string} [options.root] The directory holding `assets/content`.
  * @param {ReturnType<typeof loadRegistry>} [options.registry]
+ * @param {ReturnType<typeof createExceptionGuard>} [options.guard] The exception
+ *   guard that decides which findings an `exceptions` entry waives; by default
+ *   the `coverage` guard of the package configuration.
  * @returns {{findings: Array<Record<string, any>>, errors: number, byLand: Map<string, number>, byRule: Map<string, number>, summaries: Map<string, {present: {total: number, with: number}, beings: number, archetypes: Map<string, number>, occupations: Map<string, number>, offices: Map<string, number>}>}}
  */
-export function check({ root = ".", registry = loadRegistry() } = {}) {
+export function check({
+    root = ".",
+    registry = loadRegistry(),
+    guard = createExceptionGuard({ name: "coverage" }),
+} = {}) {
     const index = treeIndex(root);
     const lands = registry.lands ?? {};
     const exemptGovernance = new Set(registry.sharedGovernance ?? []);
@@ -243,9 +258,11 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
             raw,
             body: split?.body ?? "",
             address: `${fm.type}-${fm.shortcode}`,
+            canonical: canonicalAddress(fm, index.contentPackage),
             lands: landsOf(index, fm, lands),
         };
     });
+    guard.registerNotes(notes.map((n) => n.canonical).filter(Boolean));
     const byNote = new Map(notes.map((n) => [n.fm, n]));
     const ref = (value, types) => {
         const found = resolveRef(index, value, types);
@@ -311,6 +328,7 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
         );
 
     const report = (note, rule, message, at = {}, landIds = note.lands) => {
+        if (note.canonical && guard.suppress({ rule, address: note.canonical })) return;
         findings.push({
             file: path.join(root, note.file),
             ...at,
@@ -353,7 +371,6 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
     for (const n of notes) {
         if (n.fm.type !== "place" || n.fm.subType !== "settlement") continue;
         if (wordCount(n.body) <= registry.rowMaxWords || homed.has(n.address)) continue;
-        if (registry.homedBeingExceptions?.[n.address]) continue;
         report(
             n,
             "coverage.homed-being",
@@ -392,9 +409,8 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
             notes.find((n) => n.fm.shortcode === codes[0] && n.fm.type === "place") ??
             notes.find((n) => n.fm.shortcode === codes[0]);
         if (!anchor) continue;
-        const absent = registry.archetypeAbsences?.[land] ?? {};
         for (const archetype of registry.archetypes ?? []) {
-            if (summary(land).archetypes.has(archetype) || absent[archetype]) continue;
+            if (summary(land).archetypes.has(archetype)) continue;
             report(
                 anchor,
                 `coverage.archetype-${archetype}`,
@@ -552,12 +568,24 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
     };
 }
 
-/** Run the guard over a content tree and print what it finds. */
-export function main(root = ".") {
-    const result = check({ root });
+/**
+ * Run the guard over a content tree and print what it finds, then the audit of
+ * its `exceptions` entries.
+ *
+ * @param {string} [root] The directory holding `assets/content`.
+ * @returns {Promise<number>} The exit code: 1 when a finding is an error or an
+ *   entry is unmatched or unused.
+ */
+export async function main(root = ".") {
+    const guard = createExceptionGuard({ name: "coverage" });
+    const result = check({ root, guard });
+    const { findings: audit } = await guard.finish();
     const here = (file) => path.relative(process.cwd(), file);
-    for (const f of result.findings) {
-        const at = f.line ? `${here(f.file)}:${f.line}:${f.column}` : here(f.file);
+    for (const f of [...result.findings, ...audit]) {
+        const at =
+            f.line ? `${here(f.file)}:${f.line}:${f.column}`
+            : f.file ? here(f.file)
+            : "package-build config";
         console.error(`${at}: ${f.severity}: ${f.message} [${f.rule}]`);
     }
     const line = (counts) =>
@@ -566,6 +594,7 @@ export function main(root = ".") {
             .map(([k, n]) => `${k} ${n}`)
             .join(", ") || "none";
     console.log(`coverage: ${result.findings.length} findings (${result.errors} errors)`);
+    console.log(`coverage: ${audit.length} exception audit findings`);
     console.log(`coverage: by rule: ${line(result.byRule)}`);
     console.log(`coverage: by land: ${line(result.byLand)}`);
     for (const [land, s] of result.summaries) {
@@ -574,9 +603,9 @@ export function main(root = ".") {
             `coverage: ${land}: {#present} ${s.present.with}/${s.present.total} (${pct}%), ${s.beings} beings, ${s.archetypes.size} archetypes, ${s.occupations.size} occupations, ${s.offices.size} offices`,
         );
     }
-    return result.errors === 0 ? 0 : 1;
+    return result.errors === 0 && audit.length === 0 ? 0 : 1;
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
-    process.exitCode = main(process.argv[2] ?? ".");
+    process.exitCode = await main(process.argv[2] ?? ".");
 }

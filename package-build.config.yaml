@@ -1000,6 +1000,111 @@ exceptions:
     - rule: settlement.territorial-required
       address: affiliation-brdrmltia
       reason: a garrison force attached to the kingdom's town of Valdun, with no territory of its own and so no territorial population or settlement table
+    - rule: coverage.homed-being
+      address: place-khazarturn
+      reason: The city is sealed and holds no living people.
+    - rule: coverage.homed-being
+      address: place-arnwern
+      reason: The village is a burned clearing; the Sons of Eldheim killed or took its people.
+    - rule: coverage.archetype-warrior
+      address: place-aureldirgn
+      reason: The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them.
+    - rule: coverage.archetype-skirmisher
+      address: place-aureldirgn
+      reason: The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them.
+    - rule: coverage.archetype-infiltrator
+      address: place-aureldirgn
+      reason: The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them.
+    - rule: coverage.archetype-mage
+      address: place-aureldirgn
+      reason: The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them.
+    - rule: coverage.archetype-cleric
+      address: place-aureldirgn
+      reason: The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them.
+    - rule: coverage.archetype-healer
+      address: place-aureldirgn
+      reason: The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them.
+    - rule: coverage.archetype-scholar
+      address: place-aureldirgn
+      reason: The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them.
+    - rule: coverage.archetype-courtier
+      address: place-aureldirgn
+      reason: The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them.
+    - rule: coverage.archetype-woodsman
+      address: place-aureldirgn
+      reason: The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them.
+    - rule: coverage.archetype-mariner
+      address: place-aureldirgn
+      reason: The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them.
+    - rule: coverage.archetype-artisan
+      address: place-aureldirgn
+      reason: The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them.
+    - rule: coverage.archetype-trader
+      address: place-aureldirgn
+      reason: The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them.
+    - rule: coverage.archetype-commoner
+      address: place-aureldirgn
+      reason: The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them.
+    - rule: coverage.archetype-entertainer
+      address: place-aureldirgn
+      reason: The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them.
+    - rule: coverage.archetype-guildsperson
+      address: place-aureldirgn
+      reason: The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them.
+    - rule: coverage.archetype-infiltrator
+      address: place-grkrhlmrgn
+      reason: The Grukar cannot be infiltrated, since no one bargains with a nest, and the human side has no court or house to spy on.
+    - rule: coverage.archetype-mage
+      address: place-grkrhlmrgn
+      reason: No practitioner is cast in a Grukarholm scenario; the only magic of the region itself is the dreadspawn's, and the Skathwald shamans belong to Vristwald's villages and are counted there.
+    - rule: coverage.archetype-cleric
+      address: place-grkrhlmrgn
+      reason: No shrine or priest stands in the country; the forts' garrisons bury their dead at the small house of the Faith at Brevavesh.
+    - rule: coverage.archetype-scholar
+      address: place-grkrhlmrgn
+      reason: The country has no school, archive or letters; the Grukar keep no records and the human side is forts and villages.
+    - rule: coverage.archetype-courtier
+      address: place-grkrhlmrgn
+      reason: No court holds the country; the princes' courts are in Velanthia's river towns.
+    - rule: coverage.archetype-artisan
+      address: place-grkrhlmrgn
+      reason: No artisan is cast in a Grukarholm scenario; the Grukar make no goods for exchange, and the smiths and tanners of the forts and villages within the region belong to Velanthia and Vristwald and are counted there.
+    - rule: coverage.archetype-commoner
+      address: place-grkrhlmrgn
+      reason: No commoner is cast in a Grukarholm scenario; the villages inside the region belong to Velanthia and Vristwald and are counted there.
+    - rule: coverage.archetype-entertainer
+      address: place-grkrhlmrgn
+      reason: The frontier has no audience; a singer or storyteller would be a guest in a Velanthian or Skathwald village.
+    - rule: coverage.archetype-guildsperson
+      address: place-grkrhlmrgn
+      reason: No house or guild keeps an agent inside the country, where only pelts and the river-trader's salt and iron change hands.
+    - rule: coverage.archetype-skirmisher
+      address: place-jenchairgn
+      reason: No skirmisher is cast in a Jenchai scenario; the domains fight with retainers, common soldiers and raiding crews, whom the land's warriors and mariners cover.
+    - rule: coverage.archetype-mage
+      address: place-jenchairgn
+      reason: No sorcerer is cast in a Jenchai scenario; on the islands a sorcerer is a retainer in a lord's service, ranked among the Wohou, and none has a part of his own.
+    - rule: coverage.archetype-healer
+      address: place-jenchairgn
+      reason: No note names a healer or physician in Jenchai, and no scenario casts one.
+    - rule: coverage.archetype-commoner
+      address: place-jenchairgn
+      reason: No commoner is cast in a Jenchai scenario; the Nouwen villages stand in the domains' tables and prose, and every cast is drawn from a lord's household or the court.
+    - rule: coverage.archetype-entertainer
+      address: place-jenchairgn
+      reason: No note names a performer in Jenchai, and no scenario casts one.
+    - rule: coverage.archetype-guildsperson
+      address: place-jenchairgn
+      reason: No note names a guild in Jenchai; trade runs through merchant lineages and trading-house alliances under each Dauzhwo, and none is cast in a scenario.
+    - rule: coverage.archetype-skirmisher
+      address: place-kaliharargn
+      reason: Kalihara has never fought a war and keeps no fighting force; its only armed people are the pilots and harbor watch of the Wardens of the Approaches, whom the land's warrior and mariners cover.
+    - rule: coverage.archetype-guildsperson
+      address: place-tantsouregin
+      reason: No guild is cast in a Tantsou scenario; the Tsaihwo district guilds register their members' craft, and no note or scenario gives a guild's agent a part.
+    - rule: coverage.archetype-guildsperson
+      address: place-vrystwald
+      reason: Vristwald has no guild; nothing above the village holds any standing, a village's trade is its Other Chief's and the women who keep its landing's reckonings, and the market peace at Waldburg is a custom of those present.
 
 sql:
     memoryLimit: 6 GB

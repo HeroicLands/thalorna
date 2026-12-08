@@ -5,7 +5,8 @@
 
 /**
  * The coverage guard: each rule catches the fault it names on a content tree
- * built to carry exactly that fault, and a finding in a land is an error.
+ * built to carry exactly that fault, a finding in a land is an error, and an
+ * entry of the `exceptions` section waives the finding it covers.
  */
 
 import assert from "node:assert/strict";
@@ -14,6 +15,7 @@ import os from "node:os";
 import path from "node:path";
 import test from "node:test";
 import YAML from "yaml";
+import { createExceptionGuard } from "@heroiclands/package-build/engine/exception-run";
 import { check } from "./coverage-guard.mjs";
 import { loadRegistry } from "./outline-guard.mjs";
 
@@ -36,6 +38,10 @@ function tree(name) {
     return root;
 }
 
+/** The `coverage` exception guard of a configuration declaring `exceptions`. */
+const guardWith = (exceptions = []) =>
+    createExceptionGuard({ name: "coverage", config: { contentPackage: "thalorna", exceptions } });
+
 const base = loadRegistry();
 function registryFor(name, over = {}) {
     const rule = RULES[name];
@@ -43,8 +49,6 @@ function registryFor(name, over = {}) {
         ...base,
         lands: { "the-reach": ["reach"] },
         archetypes: rule.archetypes ?? [],
-        archetypeAbsences: {},
-        homedBeingExceptions: {},
         sharedGovernance: [],
         ...over,
     };
@@ -58,8 +62,8 @@ const belongs = (code, rule) =>
     rule === "archetype-coverage" ?
         code.startsWith("coverage.archetype-")
     :   code === `coverage.${rule}`;
-function run(name, over, rule = name) {
-    const result = check({ root: tree(name), registry: registryFor(name, over) });
+function run(name, over, rule = name, guard = guardWith()) {
+    const result = check({ root: tree(name), registry: registryFor(name, over), guard });
     return { ...result, found: result.findings.filter((f) => belongs(f.rule, rule)) };
 }
 const files = (found) => found.map((f) => path.basename(f.file)).sort();
@@ -76,11 +80,23 @@ test("homed-being names a summary-depth settlement nobody calls home", () => {
     assert.equal(found[0].severity, "error");
 });
 
-test("homed-being accepts a recorded owner exception", () => {
-    const { found } = run("homed-being", {
-        homedBeingExceptions: { "place-empty": "No record names its people." },
-    });
+test("homed-being accepts an exception for the settlement", () => {
+    const guard = guardWith([
+        {
+            rule: "coverage.homed-being",
+            address: "place-empty",
+            reason: "No record names its people.",
+        },
+    ]);
+    const { found } = run("homed-being", {}, "homed-being", guard);
     assert.deepEqual(found, []);
+});
+
+test("an exception for another rule leaves a homed-being finding", () => {
+    const guard = guardWith([
+        { rule: "coverage.unique-linked", address: "place-empty", reason: "Not this rule." },
+    ]);
+    assert.deepEqual(files(run("homed-being", {}, "homed-being", guard).found), ["Empty.md"]);
 });
 
 test("archetype-coverage reports an archetype the land lacks", () => {
@@ -91,11 +107,32 @@ test("archetype-coverage reports an archetype the land lacks", () => {
     assert.equal(summaries.get("the-reach").archetypes.get("warrior"), 1);
 });
 
-test("archetype-coverage accepts a recorded absence", () => {
-    const { found } = run("archetype-coverage", {
-        archetypeAbsences: { "the-reach": { mage: "No magic in the reach." } },
-    });
+test("archetype-coverage accepts an exception for the land's anchor note", () => {
+    const guard = guardWith([
+        {
+            rule: "coverage.archetype-mage",
+            address: "place-reach",
+            reason: "No magic in the reach.",
+        },
+    ]);
+    const { found } = run("archetype-coverage", {}, "archetype-coverage", guard);
     assert.deepEqual(found, []);
+});
+
+test("the guard audits an exception that suppresses nothing and one that matches no note", async () => {
+    const guard = guardWith([
+        { rule: "coverage.homed-being", address: "place-empty", reason: "Used." },
+        { rule: "coverage.homed-being", address: "place-homed", reason: "Homed already." },
+        { rule: "coverage.homed-being", address: "place-nowhere", reason: "No such note." },
+    ]);
+    assert.deepEqual(run("homed-being", {}, "homed-being", guard).found, []);
+    const { findings } = await guard.finish();
+    assert.deepEqual(findings.map((f) => f.rule).sort(), [
+        "config.exception-unmatched",
+        "config.exception-unused",
+    ]);
+    assert.ok(findings.some((f) => /place-homed/.test(f.message)));
+    assert.ok(findings.some((f) => /place-nowhere/.test(f.message)));
 });
 
 test("unpointed-child reports a child its parent does not link", () => {
@@ -245,8 +282,6 @@ const castRegistry = {
     ...base,
     lands: { "the-reach": ["reach"], "the-fen": ["fen"] },
     archetypes: ["warrior", "mage", "healer"],
-    archetypeAbsences: {},
-    homedBeingExceptions: {},
     sharedGovernance: [],
 };
 const countIn = (result, land, archetype) =>
@@ -256,6 +291,7 @@ test("a being a scenario casts counts in the scenario's land though it lives els
     const result = check({
         root: castTree(scenario(["town"], ["guest"])),
         registry: castRegistry,
+        guard: guardWith(),
     });
     assert.equal(countIn(result, "the-reach", "mage"), 1);
     assert.equal(result.summaries.get("the-reach").beings, 2);
@@ -265,6 +301,7 @@ test("a being no scenario casts does not count in the scenario's land", () => {
     const result = check({
         root: castTree(scenario(["town"], ["guest"])),
         registry: castRegistry,
+        guard: guardWith(),
     });
     assert.equal(countIn(result, "the-reach", "healer"), 0);
     assert.ok(
@@ -278,6 +315,7 @@ test("a cast being still counts in the land its home reaches", () => {
     const result = check({
         root: castTree(scenario(["town"], ["guest"])),
         registry: castRegistry,
+        guard: guardWith(),
     });
     assert.equal(countIn(result, "the-fen", "mage"), 1);
     assert.equal(countIn(result, "the-fen", "warrior"), 0);
@@ -287,6 +325,7 @@ test("a scenario that spans two lands adds its cast to both", () => {
     const result = check({
         root: castTree(scenario(["town", "moor"], ["smith", "guest"])),
         registry: castRegistry,
+        guard: guardWith(),
     });
     for (const land of ["the-reach", "the-fen"]) {
         assert.equal(countIn(result, land, "warrior"), 1);
@@ -294,14 +333,17 @@ test("a scenario that spans two lands adds its cast to both", () => {
     }
 });
 
-test("casting leaves an absence alone, and a lacking archetype is an error in each land", () => {
+test("casting leaves an exception alone, and a lacking archetype is an error in each land", () => {
     const result = check({
         root: castTree(scenario(["town"], ["guest"])),
-        registry: {
-            ...castRegistry,
-            archetypes: [...castRegistry.archetypes, "scout"],
-            archetypeAbsences: { "the-reach": { healer: "No healer lives there." } },
-        },
+        registry: { ...castRegistry, archetypes: [...castRegistry.archetypes, "scout"] },
+        guard: guardWith([
+            {
+                rule: "coverage.archetype-healer",
+                address: "place-reach",
+                reason: "No healer lives there.",
+            },
+        ]),
     });
     assert.deepEqual(
         result.findings.filter((f) => f.land === "the-reach" && /healer/.test(f.message)),
@@ -342,7 +384,11 @@ function speciesTree(form) {
 }
 
 test("a being of an unlisted species holds its archetypes", () => {
-    const result = check({ root: speciesTree("nestfolk"), registry: castRegistry });
+    const result = check({
+        root: speciesTree("nestfolk"),
+        registry: castRegistry,
+        guard: guardWith(),
+    });
     assert.equal(countIn(result, "the-reach", "healer"), 1);
 });
 
@@ -355,6 +401,7 @@ for (const form of NESTFOLK)
                     ...castRegistry,
                     archetypeUncountedSpecies: { [entry]: "Never cast." },
                 },
+                guard: guardWith(),
             });
             const reach = result.summaries.get("the-reach");
             assert.equal(countIn(result, "the-reach", "healer"), 0);
@@ -375,6 +422,7 @@ test("an uncounted entry that resolves to no note leaves every being counted", (
     const result = check({
         root: speciesTree("nestfolk"),
         registry: { ...castRegistry, archetypeUncountedSpecies: { ghostfolk: "No such note." } },
+        guard: guardWith(),
     });
     assert.equal(countIn(result, "the-reach", "healer"), 1);
 });

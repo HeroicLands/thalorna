@@ -291,6 +291,17 @@ only `format` and `lint:markdown:fix` write.
 | `npm run lint:roman`                                                                | Checks that every configured language names a language note with an explicit roman inventory.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          | After adding a language.                                                                       |
 | `npm run check:sound-roundtrip`                                                     | Reports reversibility diagnostics for the sound scripts: each script's text must decode back to the form it encodes.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | After editing a sound script or the words it encodes.                                          |
 
+A `lint:coverage` finding is waived by an entry of the `exceptions` section of
+`package-build.config.yaml`, which gives its `rule`, `address` and `reason`. A
+land's archetype finding sits on the place note of the first region the land's
+`lands` entry in `utils/outline-registry.yaml` names, so the entry waiving it is
+addressed to that place note: `coverage.archetype-mage` at `place-jenchairgn`
+waives the missing mage of the land `jenchai`. An entry that waives no finding,
+or whose address matches no note, fails `lint:coverage`; when a new being covers
+an archetype that an entry waives, delete the entry. The affiliations exempt
+from `coverage.shared-governance` are listed in the registry's
+`sharedGovernance` key.
+
 ### Build
 
 `build` is a composite. Its steps, in order, are:

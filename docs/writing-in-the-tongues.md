@@ -1594,6 +1594,16 @@ Notes on the table:
   (a built piece that prints with no gloss). Neither fails the build, and
   neither is a reason to change a passage.
 
+- **An `exceptions` entry waives a `lint:coverage` finding.** The entry, in
+  the `exceptions` section of `package-build.config.yaml`, gives the finding's
+  `rule`, the `address` of the note it sits on and a `reason`. A land's
+  archetype finding sits on the place note of the first region the land's
+  `lands` entry in `utils/outline-registry.yaml` names: `coverage.archetype-mage`
+  at `place-jenchairgn` waives the missing mage of the land `jenchai`. An entry
+  that waives no finding, or whose address matches no note, fails
+  `lint:coverage`, so when a new being covers an archetype that an entry waives,
+  delete the entry.
+
 - **Veldikko reads a freshly generated metadata index.** After changing Senali,
   Áelendi or their encoding documents, run:
 
