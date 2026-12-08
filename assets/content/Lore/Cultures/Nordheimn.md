@@ -104,7 +104,7 @@ data:
       definition: "The Winter Nights at the turn toward winter in late autumn, when a household slaughters what it cannot feed through winter, seats its honored old by the door and honors its dead"
     - {name: "vredgnum"}
     - name: "Nordheimn"
-      definition: "The people of the Nordlands, called the Nordmen in English, who live along the coast and the inland rivers of a homeland of thin fields and long winters"
+      definition: "The people of the Nordlands, also called the Nordmen, who live along the coast and the inland rivers of a homeland of thin fields and long winters"
     - name: "Odvar"
       definition: "The All-Father of the Asguardian gods, keeper of knowledge and hard-won wisdom, whose signs are the raven feather and the runestone"
     - name: "Thrunvald"
