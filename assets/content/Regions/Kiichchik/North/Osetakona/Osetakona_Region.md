@@ -23,7 +23,7 @@ Osetakona Region is the land of the [[affiliation-osetakona|Osetakona]], the Map
 
 ## Geography
 
-Water is everywhere: lakes from small forest pools to inland seas hundreds of miles across, rivers broken by rapids that can swallow a canoe, and the portage trails that join one water to the next. A canoeist who knows the portages can travel from any lake to any other, and the Maple People know them all. The largest lakes lie along the western reach, so vast that they seem almost oceanic. On the shores of the westernmost, the [Copper Lake]{.name ref="#copper-lake"}, the copper lies in the ground pure enough to hammer.
+Water is everywhere: lakes from small forest pools to inland seas hundreds of miles across, rivers broken by rapids that can swallow a canoe, and the portage trails that join one water to the next. A canoeist who knows the portages can travel from any lake to any other, and the Maple People know them all. The largest lakes lie along the western reach, so vast that they seem almost oceanic. On the shores of the westernmost, the [[place-tsknhkhnion|Copper Lake]], the copper lies in the ground pure enough to hammer.
 
 The lakes drain east through the [Great Falls]{.name data-type="place/feature"}, where a river the width of a lake drops over a cliff with a roar that carries for a day's walk, and then down the [Great River]{.name data-type="place/feature"} to the eastern ocean. Every canoe that passes the falls is carried around them on the longest portage in the Grove. The Falls People hold the country around them, and the great council most often sits there.
 

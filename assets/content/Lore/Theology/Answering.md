@@ -26,7 +26,7 @@ The Maple People do not call either brother good. Their proof is the maple. Sap 
 
 ## The Great Sturgeon
 
-The Great Sturgeon (_otsitsen kahten_) still carries the earth, and when it rolls in its sleep the ground shakes. It lives in the deepest of the great lakes and owns everything under the water: the fish, the drowned, and the copper. The Copper People of [[place-kahnekwaroten|Hammerstone]] hold that the pure copper of the [Copper Lake]{.name ref="#copper-lake"} is the Sturgeon's shed scales, which is why it shines, and why a digger leaves tobacco at the pit before he takes any. A canoe that crosses the Copper Lake without tobacco on the water is a canoe the Sturgeon may tip over. The Sturgeon clan claims the Great Sturgeon as its own, and its clan mothers say so at every Feast of Bones.
+The Great Sturgeon (_otsitsen kahten_) still carries the earth, and when it rolls in its sleep the ground shakes. It lives in the deepest of the great lakes and owns everything under the water: the fish, the drowned, and the copper. The Copper People of [[place-kahnekwaroten|Hammerstone]] hold that the pure copper of the [[place-tsknhkhnion|Copper Lake]] is the Sturgeon's shed scales, which is why it shines, and why a digger leaves tobacco at the pit before he takes any. A canoe that crosses the Copper Lake without tobacco on the water is a canoe the Sturgeon may tip over. The Sturgeon clan claims the Great Sturgeon as its own, and its clan mothers say so at every Feast of Bones.
 
 ## The Faces
 

@@ -53,7 +53,7 @@ What she wants is a council answer that costs Hammerstone neither its copper nor
 
 ## Background
 
-Kenrisatsiotie grew up at the hearths of Hammerstone, the Copper People's chief village on the Copper Lake, where she tended the hearths as a girl and learned what the beaten metal is worth. She became a clan mother of the village and named its smith Tsikenhakahtiron her clan's speaker, with grandchildren married into River People longhouses.
+Kenrisatsiotie grew up at the hearths of Hammerstone, the Copper People's chief village on the [[place-tsknhkhnion|Copper Lake]], where she tended the hearths as a girl and learned what the beaten metal is worth. She became a clan mother of the village and named its smith Tsikenhakahtiron her clan's speaker, with grandchildren married into River People longhouses.
 
 She came to the council as a woman who had learned the metal at the hearth, and she knows what Hammerstone's copper is worth because she has watched it hammered since she was a girl.
 
