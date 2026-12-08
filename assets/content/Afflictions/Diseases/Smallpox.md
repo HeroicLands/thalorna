@@ -7,7 +7,7 @@ description: "Viral infection; high fever followed by characteristic pustular ra
 tags: []
 data:
   kind: disease
-  icon: virus
+  icon: sohl-none-icon-virus
   templatePriority: 0
   packFolder: diseases
   onsetDurationFormula: 1123200

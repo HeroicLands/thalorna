@@ -7,7 +7,7 @@ description: "Chlamydia eye infection; scarring eyelids turn inward, scratching 
 tags: []
 data:
   kind: disease
-  icon: virus
+  icon: sohl-none-icon-virus
   templatePriority: 0
   packFolder: diseases
   onsetDurationFormula: 691200

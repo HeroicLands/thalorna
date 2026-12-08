@@ -7,7 +7,7 @@ description: "Viral infection; fever, cough, characteristic red rash; highly con
 tags: []
 data:
   kind: disease
-  icon: virus
+  icon: sohl-none-icon-virus
   templatePriority: 0
   packFolder: diseases
   onsetDurationFormula: 1036800

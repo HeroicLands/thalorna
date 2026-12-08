@@ -7,7 +7,7 @@ description: "Leishmania parasite via sandfly bite; skin sores or organ damage."
 tags: []
 data:
   kind: disease
-  icon: virus
+  icon: sohl-none-icon-virus
   templatePriority: 0
   packFolder: diseases
   onsetDurationFormula: 2678400

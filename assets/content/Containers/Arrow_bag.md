@@ -4,7 +4,7 @@ name: {full: "Arrow bag"}
 type: containergear
 description: "Stiffened canvas bag holding arrows loose for bulk transport."
 tags: []
-data: {kind: container, icon: swapbag, templatePriority: 0, packFolder: containers}
+data: {kind: container, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: containers}
 sohl:
   craft: {skill: txtl, secondary: []}
   system:

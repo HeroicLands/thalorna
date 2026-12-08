@@ -7,7 +7,7 @@ description: "Pestilential fever with black buboes; highly contagious, usually f
 tags: []
 data:
   kind: disease
-  icon: virus
+  icon: sohl-none-icon-virus
   templatePriority: 0
   packFolder: diseases
   onsetDurationFormula: 345600

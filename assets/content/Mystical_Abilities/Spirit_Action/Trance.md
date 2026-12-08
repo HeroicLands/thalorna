@@ -5,7 +5,7 @@ type: mysticalability
 subType: spiritaction
 description: "Loosening soul from body in deep meditation to perceive and cross into the spirit world."
 tags: []
-data: {kind: psychicgift, icon: meditation, templatePriority: 0, packFolder: mysticalabilities}
+data: {kind: psychicgift, icon: sohl-none-icon-meditation, templatePriority: 0, packFolder: mysticalabilities}
 sohl: {system: {assocSkillCode: "", masteryLevelBase: 0, levelBase: 0}}
 ---
 

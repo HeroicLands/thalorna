@@ -6,7 +6,7 @@ description: "A crystalline artifact holding the essence of the elemental spirit
 tags: []
 data:
   kind: miscgear
-  icon: crystalgrowth
+  icon: sohl-none-icon-crystalgrowth
   templatePriority: null
   unique: true
   packFolder: elavendre

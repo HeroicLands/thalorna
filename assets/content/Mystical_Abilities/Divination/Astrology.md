@@ -5,7 +5,7 @@ type: mysticalability
 subType: divination
 description: "Charting the heavens to read the influences bearing on a life or a venture."
 tags: []
-data: {kind: divination, icon: starswirl, templatePriority: 0, packFolder: mysticalabilities}
+data: {kind: divination, icon: sohl-none-icon-starswirl, templatePriority: 0, packFolder: mysticalabilities}
 sohl: {system: {assocSkillCode: "", masteryLevelBase: 0, levelBase: 0}}
 ---
 

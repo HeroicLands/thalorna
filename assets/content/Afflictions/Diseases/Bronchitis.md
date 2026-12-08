@@ -7,7 +7,7 @@ description: "Wet cough, fever, chest pain; inflames airways for weeks."
 tags: []
 data:
   kind: disease
-  icon: virus
+  icon: sohl-none-icon-virus
   templatePriority: 0
   packFolder: diseases
   onsetDurationFormula: 172800

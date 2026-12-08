@@ -4,7 +4,7 @@ name: {full: Worsted Coat}
 type: armorgear
 description: "Tightly-spun wool coat; warm, durable garment for protection."
 tags: []
-data: {kind: clothing, icon: shirt, templatePriority: 0, packFolder: clothing}
+data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
 sohl:
   craft: {skill: txtl, secondary: []}
   kbcat: cloth

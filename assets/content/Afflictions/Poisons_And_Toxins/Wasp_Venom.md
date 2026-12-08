@@ -7,7 +7,7 @@ description: "Peptide and enzyme toxins from sting; intense pain and swelling."
 tags: []
 data:
   kind: poisontoxin
-  icon: poisonbottle
+  icon: sohl-none-icon-poisonbottle
   templatePriority: 0
   packFolder: poisonsandtoxins
   onsetDurationFormula: 300

@@ -4,7 +4,7 @@ name: {full: Beaver Tunic}
 type: armorgear
 description: "Beaver fur tunic blending function and status for cold weather."
 tags: []
-data: {kind: clothing, icon: shirt, templatePriority: 0, packFolder: clothing}
+data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
 sohl:
   craft: {skill: hide, secondary: []}
   kbcat: leather

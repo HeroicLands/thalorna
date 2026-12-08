@@ -5,7 +5,7 @@ type: mysticalability
 subType: divination
 description: "Casting inscribed lots and reading a terse answer from how they fall."
 tags: []
-data: {kind: divination, icon: runestone, templatePriority: 0, packFolder: mysticalabilities}
+data: {kind: divination, icon: sohl-none-icon-runestone, templatePriority: 0, packFolder: mysticalabilities}
 sohl: {system: {assocSkillCode: "", masteryLevelBase: 0, levelBase: 0}}
 ---
 

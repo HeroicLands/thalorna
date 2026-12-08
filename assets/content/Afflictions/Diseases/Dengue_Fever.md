@@ -7,7 +7,7 @@ description: "Mosquito-borne virus; high fever, joint pain, mild bleeding."
 tags: []
 data:
   kind: disease
-  icon: virus
+  icon: sohl-none-icon-virus
   templatePriority: 0
   packFolder: diseases
   onsetDurationFormula: 518400

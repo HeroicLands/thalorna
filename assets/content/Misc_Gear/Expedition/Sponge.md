@@ -4,7 +4,7 @@ name: {full: Sponge}
 type: miscgear
 description: "Dried sea sponge; light, absorbent, for bathing, cooking, and healing."
 tags: [expedition]
-data: {kind: miscgear, icon: swapbag, templatePriority: 0, packFolder: expedition}
+data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: expedition}
 sohl:
   craft: {skill: srvl, secondary: []}
   kbcat: expedition

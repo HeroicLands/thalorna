@@ -7,7 +7,7 @@ description: "Contagious lung infection; persistent bloody cough, fever, wasting
 tags: []
 data:
   kind: disease
-  icon: virus
+  icon: sohl-none-icon-virus
   templatePriority: 0
   packFolder: diseases
   onsetDurationFormula: 3024000

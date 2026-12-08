@@ -7,7 +7,7 @@ description: "Marine spine venom; intense pain and tissue necrosis; cardiovascul
 tags: []
 data:
   kind: poisontoxin
-  icon: poisonbottle
+  icon: sohl-none-icon-poisonbottle
   templatePriority: 0
   packFolder: poisonsandtoxins
   onsetDurationFormula: 300

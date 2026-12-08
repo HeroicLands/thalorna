@@ -7,7 +7,7 @@ description: "Plasmodium parasite via mosquito; cyclical fever and chills; often
 tags: []
 data:
   kind: disease
-  icon: virus
+  icon: sohl-none-icon-virus
   templatePriority: 0
   packFolder: diseases
   onsetDurationFormula: 1209600

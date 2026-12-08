@@ -7,7 +7,7 @@ description: "Neurotoxin; blocks nerve signals; progressive paralysis including 
 tags: []
 data:
   kind: poisontoxin
-  icon: poisonbottle
+  icon: sohl-none-icon-poisonbottle
   templatePriority: 0
   packFolder: poisonsandtoxins
   onsetDurationFormula: 1800

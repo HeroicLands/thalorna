@@ -7,7 +7,7 @@ description: "Chronic bacterial infection; skin patches and nerve damage causing
 tags: []
 data:
   kind: disease
-  icon: virus
+  icon: sohl-none-icon-virus
   templatePriority: 0
   packFolder: diseases
   onsetDurationFormula: 90720000

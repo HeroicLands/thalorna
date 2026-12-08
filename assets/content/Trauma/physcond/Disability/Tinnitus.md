@@ -4,7 +4,7 @@ name: {full: Tinnitus}
 type: trauma
 subType: physcond
 tags: []
-data: {kind: physcond, icon: battlegear, templatePriority: 0, packFolder: traumaphysical}
+data: {kind: physcond, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: traumaphysical}
 sohl: {kbcat: physdisability, system: {category: trait}}
 ---
 

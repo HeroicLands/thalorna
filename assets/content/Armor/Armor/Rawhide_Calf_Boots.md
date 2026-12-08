@@ -4,7 +4,7 @@ name: {full: Rawhide Calf Boots}
 type: armorgear
 description: "Stout hide boots; heavy protection for rough travel."
 tags: []
-data: {kind: armor, icon: leatherboot, templatePriority: 0, packFolder: armorarmor}
+data: {kind: armor, icon: sohl-none-icon-leatherboot, templatePriority: 0, packFolder: armorarmor}
 sohl:
   craft: {skill: hide, secondary: []}
   kbcat: leather

@@ -7,7 +7,7 @@ description: "Varicella virus; red spots progress to fluid-filled blisters; high
 tags: []
 data:
   kind: disease
-  icon: virus
+  icon: sohl-none-icon-virus
   templatePriority: 0
   packFolder: diseases
   onsetDurationFormula: 1296000

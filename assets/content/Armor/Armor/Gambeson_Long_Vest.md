@@ -4,7 +4,7 @@ name: {full: Gambeson Long Vest}
 type: armorgear
 description: "Padded vest worn under armor or alone, offering protection."
 tags: []
-data: {kind: armor, icon: leathervest, templatePriority: 0, packFolder: armorarmor}
+data: {kind: armor, icon: sohl-none-icon-leathervest, templatePriority: 0, packFolder: armorarmor}
 sohl:
   craft: {skill: txtl, secondary: []}
   kbcat: gambeson

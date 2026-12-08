@@ -7,7 +7,7 @@ description: "Filarial worm parasite; intense itching and skin rashes; eventual 
 tags: []
 data:
   kind: disease
-  icon: virus
+  icon: sohl-none-icon-virus
   templatePriority: 0
   packFolder: diseases
   onsetDurationFormula: 2678400

@@ -6,7 +6,7 @@ description: "The relic that severs Grukar from their Ahks and commands them dir
 tags: [artifact]
 data:
   kind: miscgear
-  icon: soundwaves
+  icon: sohl-none-icon-soundwaves
   templatePriority: null
   packFolder: settinglore
   unique: true

@@ -7,7 +7,7 @@ description: "Vibrio bacterium; sudden profuse watery diarrhea; rapid dehydratio
 tags: []
 data:
   kind: disease
-  icon: virus
+  icon: sohl-none-icon-virus
   templatePriority: 0
   packFolder: diseases
   onsetDurationFormula: 172800

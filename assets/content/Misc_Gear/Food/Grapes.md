@@ -4,7 +4,7 @@ name: {full: Grapes}
 type: miscgear
 description: "Fresh plump in season; dried into raisins for merchant wagons and packs."
 tags: [food]
-data: {kind: miscgear, icon: swapbag, templatePriority: 0, packFolder: food}
+data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: food}
 sohl:
   craft: {skill: agri, secondary: []}
   kbcat: food

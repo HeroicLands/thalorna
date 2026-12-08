@@ -4,7 +4,7 @@ name: {full: Longbow 50}
 type: weapongear
 description: "Fifty-pound short bow for small-game and practice."
 tags: []
-data: {kind: weapon, icon: pocketbow, templatePriority: 0, packFolder: weapons}
+data: {kind: weapon, icon: sohl-none-icon-pocketbow, templatePriority: 0, packFolder: weapons}
 sohl:
   craft: {skill: fltch, secondary: [wood, timb]}
   kbcat: bow

@@ -4,7 +4,7 @@ name: {full: Serge Sleeved Tunic}
 type: armorgear
 description: "Twilled serge sleeved tunic; practical, versatile everyday garment."
 tags: []
-data: {kind: clothing, icon: shirt, templatePriority: 0, packFolder: clothing}
+data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
 sohl:
   craft: {skill: txtl, secondary: []}
   kbcat: cloth

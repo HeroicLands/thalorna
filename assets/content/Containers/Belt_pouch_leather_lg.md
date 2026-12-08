@@ -4,7 +4,7 @@ name: {full: "Belt pouch, leather, lg"}
 type: containergear
 description: "Large leather pouch for coins, rations, or daily essentials."
 tags: []
-data: {kind: container, icon: knapsack, templatePriority: 0, packFolder: containers}
+data: {kind: container, icon: sohl-none-icon-knapsack, templatePriority: 0, packFolder: containers}
 sohl:
   craft: {skill: hide, secondary: []}
   system:

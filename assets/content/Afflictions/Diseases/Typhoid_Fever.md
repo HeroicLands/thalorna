@@ -7,7 +7,7 @@ description: "Salmonella via contaminated water; prolonged fever and abdominal p
 tags: []
 data:
   kind: disease
-  icon: virus
+  icon: sohl-none-icon-virus
   templatePriority: 0
   packFolder: diseases
   onsetDurationFormula: 950400

@@ -7,7 +7,7 @@ description: "Lung infection; fever, productive cough, chest pain, shortness of 
 tags: []
 data:
   kind: disease
-  icon: virus
+  icon: sohl-none-icon-virus
   templatePriority: 0
   packFolder: diseases
   onsetDurationFormula: 172800

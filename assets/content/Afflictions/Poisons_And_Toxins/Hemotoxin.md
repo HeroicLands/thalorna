@@ -7,7 +7,7 @@ description: "Venom that destroys red blood cells; severe tissue damage and blee
 tags: []
 data:
   kind: poisontoxin
-  icon: poisonbottle
+  icon: sohl-none-icon-poisonbottle
   templatePriority: 0
   packFolder: poisonsandtoxins
   onsetDurationFormula: 1800

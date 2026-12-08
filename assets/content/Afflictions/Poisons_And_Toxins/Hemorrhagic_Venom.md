@@ -7,7 +7,7 @@ description: "Snake venom disrupts blood clotting; extensive internal and extern
 tags: []
 data:
   kind: poisontoxin
-  icon: poisonbottle
+  icon: sohl-none-icon-poisonbottle
   templatePriority: 0
   packFolder: poisonsandtoxins
   onsetDurationFormula: 1800
