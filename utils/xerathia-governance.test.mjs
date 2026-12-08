@@ -5,56 +5,31 @@
 
 import assert from "node:assert/strict";
 import test from "node:test";
-import { landsOf, loadRegistry, treeIndex } from "./outline-guard.mjs";
+import {
+    ZERATHIA,
+    borrowedRanks,
+    checkZerathia,
+    headMissing,
+    noOffices,
+    noThrone,
+    sharedOffices,
+} from "./governance-guard.mjs";
+import { treeIndex } from "./outline-guard.mjs";
 
 /*
- * Governance guard for the land of Zerathia: Au'Khelathu, Okharis, Bethua,
- * the Southern Savannahs, the Central Rainforests and the South Marches.
- *
- * Every polity there carries offices of its own, none borrows another land's
- * rank ladder, the Empire's first office is the Gar-Au, and every polity
- * whose offices are declared has a living named holder of its first office.
+ * The governance guard over the land of Zerathia: Au'Khelathu, Okharis,
+ * Bethua, the Southern Savannahs, the Central Rainforests and the South
+ * Marches, run against the content tree with a baseline of tolerated findings.
  *
  * The selatu keep one governance block by owner ruling, recorded in the
  * outline registry's `sharedGovernance` list; two polities that are both on
- * that list may share offices. Notes are named by shortcode. A polity belongs
- * to the guard when it is listed in COVERED or when its seat or parents reach
- * the land, so a new polity is checked without editing the guard.
+ * that list may share offices.
  *
  * The ALLOWED lists hold the violations the guard tolerates until each
- * polity is rewritten. A listed polity that no longer violates fails the
- * test, so an entry is removed in the same change that fixes its polity, and
- * a violation not listed fails at once.
+ * polity is rewritten, by the kind of finding. A listed polity that no longer
+ * violates fails the test, so an entry is removed in the same change that
+ * fixes its polity, and a violation not listed fails at once.
  */
-
-const LAND_ID = "zerathia";
-
-const COVERED = [
-    "empireakhlth",
-    "capitalselat",
-    "borderselatu",
-    "deltaselatu",
-    "upperrivrslt",
-    "okharis",
-    "dongarutrb",
-    "khamundatrb",
-    "kirofatrb",
-    "magaratrb",
-    "ngorashatrb",
-    "shokumatrb",
-    "talumengtrb",
-    "wambuchitrb",
-    "yeshirotrb",
-    "zhikandetrb",
-    "mtrrchybth",
-    "nylbtrblntn",
-    "ekunda",
-    "fenjara",
-];
-
-/** The Empire, whose first office is the throne. */
-const EMPIRE = "empireakhlth";
-const THRONE = "Gar-Au";
 
 const ALLOWED = {
     sharedOffices: [],
@@ -64,126 +39,44 @@ const ALLOWED = {
     noThrone: [],
 };
 
-const nonemptyMap = (value) =>
-    value && typeof value === "object" && !Array.isArray(value) && Object.keys(value).length > 0;
-const shortcodeOf = (value, type) =>
-    String(value).replace(new RegExp(`^(?:thalorna-note-)?(?:${type}-)?`), "");
+/** The rule code of each kind of finding. */
+const CODES = {
+    sharedOffices: "governance.shared-offices",
+    foreignRanks: "governance.borrowed-ranks",
+    noOffices: "governance.no-offices",
+    noHead: "governance.head-missing",
+    noThrone: "governance.no-throne",
+};
 
-/** Object member order is not part of an authored governance map. */
-function canonical(value) {
-    if (Array.isArray(value)) return value.map(canonical);
-    if (value && typeof value === "object")
-        return Object.fromEntries(
-            Object.entries(value)
-                .sort(([a], [b]) => a.localeCompare(b))
-                .map(([key, item]) => [key, canonical(item)]),
-        );
-    return value;
-}
-
-const signature = (value) => JSON.stringify(canonical(value));
-const officesOf = (note) => note.data?.governance?.offices;
-const ranksOf = (note) => note.data?.governance?.ranks ?? [];
+const shortcodes = (findings) => findings.map((f) => f.shortcode);
 
 /**
- * The guard's findings, each a sorted list of shortcodes.
+ * The guard's findings, each kind a sorted list of shortcodes.
  *
  * @param {object[]} notes Frontmatter of every note.
  * @param {Set<string>} covered Shortcodes of the polities the guard covers.
  * @param {Set<string>} ruled Shortcodes whose shared block an owner ruling keeps.
  * @param {string} empire Shortcode of the polity whose first office is the throne.
  */
-export function inspect(notes, covered, ruled = new Set(), empire = EMPIRE) {
-    const polities = notes.filter((n) => n.type === "affiliation" && n.subType === "polity");
-    const targets = polities.filter((n) => covered.has(n.shortcode));
-    const sorted = (list) => [...new Set(list)].sort();
-
-    const sharedOffices = targets.flatMap((note) => {
-        if (!nonemptyMap(officesOf(note))) return [];
-        const mine = signature(officesOf(note));
-        return (
-                polities.some(
-                    (other) =>
-                        other !== note &&
-                        !(ruled.has(note.shortcode) && ruled.has(other.shortcode)) &&
-                        nonemptyMap(officesOf(other)) &&
-                        signature(officesOf(other)) === mine,
-                )
-            ) ?
-                [note.shortcode]
-            :   [];
-    });
-
-    // A ladder copied from a polity outside the land describes another people.
-    const foreignRanks = targets.flatMap((note) => {
-        if (ranksOf(note).length === 0) return [];
-        const mine = signature(ranksOf(note));
-        return (
-                polities.some(
-                    (other) =>
-                        !covered.has(other.shortcode) &&
-                        ranksOf(other).length > 0 &&
-                        signature(ranksOf(other)) === mine,
-                )
-            ) ?
-                [note.shortcode]
-            :   [];
-    });
-
-    const noOffices = targets.filter((n) => !nonemptyMap(officesOf(n))).map((n) => n.shortcode);
-
-    const noThrone = targets
-        .filter((n) => n.shortcode === empire)
-        .filter((n) => Object.keys(officesOf(n) ?? {})[0] !== THRONE)
-        .map((n) => n.shortcode);
-
-    // The first declared office is the head; a person's title alone is not a holder.
-    const noHead = targets
-        .filter((n) => nonemptyMap(officesOf(n)))
-        .filter((body) => {
-            const office = Object.keys(officesOf(body))[0];
-            return !notes.some(
-                (n) =>
-                    n.type === "being" &&
-                    !n.data?.died &&
-                    Object.entries(n.data?.affiliations ?? {}).some(
-                        ([key, standing]) =>
-                            shortcodeOf(key, "affiliation") === body.shortcode &&
-                            [standing?.office].flat().includes(office) &&
-                            ranksOf(body).some((rank) => rank.level === standing.rank),
-                    ),
-            );
-        })
-        .map((n) => n.shortcode);
-
+function inspect(notes, covered, ruled = new Set(), empire = ZERATHIA.empire) {
     return {
-        sharedOffices: sorted(sharedOffices),
-        foreignRanks: sorted(foreignRanks),
-        noOffices: sorted(noOffices),
-        noHead: sorted(noHead),
-        noThrone: sorted(noThrone),
+        sharedOffices: shortcodes(sharedOffices(notes, covered, ruled)),
+        foreignRanks: shortcodes(borrowedRanks(notes, covered)),
+        noOffices: shortcodes(noOffices(notes, covered)),
+        noHead: shortcodes(headMissing(notes, covered)),
+        noThrone: shortcodes(noThrone(notes, covered, empire)),
     };
 }
 
-const registry = loadRegistry();
 const index = treeIndex(".");
 const notes = [...index.frontmatter.values()];
-const land = { [LAND_ID]: registry.lands?.[LAND_ID] ?? [] };
-const covered = new Set([
-    ...COVERED,
-    ...notes
-        .filter(
-            (n) =>
-                n.type === "affiliation" &&
-                n.subType === "polity" &&
-                landsOf(index, n, land).includes(LAND_ID),
-        )
-        .map((n) => n.shortcode),
-]);
-const ruled = new Set(
-    (registry.sharedGovernance ?? []).map((address) => shortcodeOf(address, "affiliation")),
+const { regions, covered, findings } = checkZerathia(index);
+const found = Object.fromEntries(
+    Object.entries(CODES).map(([kind, code]) => [
+        kind,
+        shortcodes(findings.filter((f) => f.rule === code)),
+    ]),
 );
-const found = inspect(notes, covered, ruled);
 
 const unlisted = (kind) => found[kind].filter((code) => !ALLOWED[kind].includes(code));
 const cleared = (kind) => ALLOWED[kind].filter((code) => !found[kind].includes(code));
@@ -191,11 +84,11 @@ const cleared = (kind) => ALLOWED[kind].filter((code) => !found[kind].includes(c
 test("every covered Zerathian polity exists and the land is registered", () => {
     const present = new Set(notes.map((n) => n.shortcode));
     assert.deepEqual(
-        COVERED.filter((code) => !present.has(code)),
+        ZERATHIA.covered.filter((code) => !present.has(code)),
         [],
     );
-    assert.ok(land[LAND_ID].length > 0);
-    assert.ok(covered.size >= COVERED.length);
+    assert.ok(regions.length > 0);
+    assert.ok(covered.size >= ZERATHIA.covered.length);
 });
 
 test("no Zerathian polity shares another polity's offices beyond the ruling and the allowed list", () => {
@@ -297,4 +190,43 @@ test("only a living holder of the first office at a declared rank is a head", ()
         head("a", "body", standing, "719.100"),
     ])
         assert.deepEqual(inspect([body, wrong], covers).noHead, ["body"]);
+});
+
+test("each check reports its rule code, the polity and its canonical address", () => {
+    const body = polity("body", { Speaker: "Leads." }, ladder);
+    const twin = polity("twin", { Speaker: "Leads." }, structuredClone(ladder));
+    const bare = polity("bare", {});
+    const covers = new Set(["body", "bare"]);
+    const all = [body, twin, bare];
+    const first = (list) => ({ rule: list[0].rule, shortcode: list[0].shortcode });
+    assert.deepEqual(first(sharedOffices(all, covers)), {
+        rule: "governance.shared-offices",
+        shortcode: "body",
+    });
+    assert.deepEqual(first(borrowedRanks(all, covers)), {
+        rule: "governance.borrowed-ranks",
+        shortcode: "body",
+    });
+    assert.deepEqual(first(noOffices(all, covers)), {
+        rule: "governance.no-offices",
+        shortcode: "bare",
+    });
+    assert.deepEqual(first(headMissing(all, covers)), {
+        rule: "governance.head-missing",
+        shortcode: "body",
+    });
+    assert.deepEqual(first(noThrone(all, covers, "body")), {
+        rule: "governance.no-throne",
+        shortcode: "body",
+    });
+    const finding = headMissing(all, covers)[0];
+    assert.equal(finding.address, "thalorna-sohl-affiliation-body");
+    assert.match(finding.message, /first office/);
+});
+
+test("every finding carries its kind's rule code", () => {
+    assert.deepEqual(
+        findings.filter((f) => !Object.values(CODES).includes(f.rule)),
+        [],
+    );
 });

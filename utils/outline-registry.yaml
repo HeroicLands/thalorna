@@ -150,8 +150,8 @@ homedBeingExceptions:
     place-arnwern: The village is a burned clearing; the Sons of Eldheim killed or took its people.
 
 # Ids of the lands held to this registry. A finding in a finished land is an
-# error; in every other land it is a warning, except `see-also-not-last`, which
-# is an error in every land.
+# error; in every other land it is a warning, except `outline.see-also-not-last`,
+# which is an error in every land.
 finished:
     [
         tarvenia,

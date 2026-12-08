@@ -25,9 +25,12 @@
  * as a whole word in any case everywhere under `assets/content`, the Terran
  * analogs note and `# terran_analog:` lines included.
  *
- * Findings are written `file:line:column: error: message`, the path first and
- * relative to the working directory, to stderr; the summary goes to stdout and the
- * exit status is 1 when there is a finding.
+ * Findings are written `file:line:column: error: message [code]`, the path first
+ * and relative to the working directory, to stderr; the summary goes to stdout
+ * and the exit status is 1 when there is a finding. The code names the rule the
+ * finding breaks: `earth-names.proper-name`, `earth-names.greek-name`,
+ * `earth-names.common-tongue`, `earth-names.common-calendar` or
+ * `earth-names.reader-language`.
  *
  * Country, capital, continent and language names come from `countries-list`.
  * Peoples, religions, mythologies, persons and works of fiction have no package
@@ -836,7 +839,7 @@ const COMMON_CALENDAR = /\bcommon calendar\b/gi;
  * @param {string} text
  * @param {RegExp} [names] the Earth-name matcher
  * @param {{references: Set<string>, exempt: Set<string>}} [files] the files that may name Earth; the content tree's own when omitted
- * @returns {string[]} one `file:line:column: error: message` finding per hit
+ * @returns {string[]} one `file:line:column: error: message [code]` finding per hit
  */
 export function findEarthNames(file, text, names = earthMatcher(), files = pronunciationFiles()) {
     const exemptFile = files.exempt.has(file);
@@ -895,28 +898,34 @@ export function findEarthNames(file, text, names = earthMatcher(), files = pronu
             );
         const exempt = exemptFile || ANALOG_LINE.test(line);
         const hits = [];
-        for (const [re, what, subject] of [
-            ...(files.references.has(file) ? [] : [[READER_LANGUAGES, "the reader's language"]]),
+        for (const [re, code, what, subject] of [
+            ...(files.references.has(file) ?
+                []
+            :   [[READER_LANGUAGES, "reader-language", "the reader's language"]]),
             ...(exempt ?
                 []
             :   [
-                    [COMMON, "a Common tongue"],
+                    [COMMON, "common-tongue", "a Common tongue"],
                     [
                         COMMON_CALENDAR,
+                        "common-calendar",
                         'the Vilérian Calendar\'s name in the tooling; write "the Vilérian Calendar"',
                     ],
-                    [names, "an Earth proper name"],
-                    [greekMatcher(), "an Earth-Greek name", foldAccents(line)],
+                    [names, "proper-name", "an Earth proper name"],
+                    [greekMatcher(), "greek-name", "an Earth-Greek name", foldAccents(line)],
                 ]),
         ]) {
             for (const m of (subject ?? line).matchAll(re)) {
-                hits.push({ col: m.index + 1, text: m[0], what });
+                hits.push({ col: m.index + 1, text: m[0], code, what });
             }
         }
         return hits
             .sort((a, b) => a.col - b.col)
             .filter((h, j, all) => j === 0 || h.col !== all[j - 1].col)
-            .map((h) => `${file}:${i + 1}:${h.col}: error: "${h.text}" is ${h.what}`);
+            .map(
+                (h) =>
+                    `${file}:${i + 1}:${h.col}: error: "${h.text}" is ${h.what} [earth-names.${h.code}]`,
+            );
     });
 }
 

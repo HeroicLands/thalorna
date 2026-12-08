@@ -4,8 +4,11 @@
  */
 
 import assert from "node:assert/strict";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
 import test from "node:test";
-import { findDeterminedObservers, findObservers, scan } from "./observer-shape.mjs";
+import { findDeterminedObservers, findObservers, scan, scanWarnings } from "./observer-shape.mjs";
 
 const found = (text) => findObservers("a.md", text);
 
@@ -135,14 +138,37 @@ test("frontmatter, code fences and verse divs are not read", () => {
     );
 });
 
-test("the style guide that names the shape is exempt", () => {
-    assert.deepEqual(
-        findObservers(
-            "guide.md",
-            "# Writing Thalorna's gazetteer notes\n\nIt is filler, and a Nordman will tell you so.",
-        ),
-        [],
-    );
+test("only notes are scanned, so a file without a note's frontmatter is not read", () => {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), "observer-shape-"));
+    try {
+        const dir = path.join(root, "assets", "content");
+        fs.mkdirSync(dir, { recursive: true });
+        const shape = "It is filler, and a Nordman will tell you so.";
+        fs.writeFileSync(
+            path.join(dir, "README-guide.md"),
+            `# Writing Thalorna's gazetteer notes\n\n${shape}\n`,
+        );
+        fs.writeFileSync(path.join(dir, "Untyped.md"), `---\ntitle: x\n---\n\n${shape}\n`);
+        fs.writeFileSync(
+            path.join(dir, "Wall.md"),
+            `---\ntype: place\nshortcode: wall\n---\n\n${shape}\n`,
+        );
+        fs.writeFileSync(
+            path.join(dir, "Gate.md"),
+            "---\ntype: place\nshortcode: gate\n---\n\nThe gate is shut, and every warden can say why.\n",
+        );
+        const wall = path.join(root, "assets/content/Wall.md");
+        assert.deepEqual(
+            scan(root).map((f) => f.split(": ")[0]),
+            [`${wall}:6:13`],
+        );
+        assert.deepEqual(
+            scanWarnings(root).map((f) => f.split(": ")[0]),
+            [`${path.join(root, "assets/content/Gate.md")}:6:17`],
+        );
+    } finally {
+        fs.rmSync(root, { recursive: true, force: true });
+    }
 });
 
 test("no note appends an invented observer", () => {

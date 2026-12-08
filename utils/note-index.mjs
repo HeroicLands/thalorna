@@ -10,13 +10,21 @@
  * frontmatter, so nothing here depends on where a file sits or what it is
  * called. Guards name notes by address and resolve them through this index at
  * run time. An index is built once per content root and cached for the process.
+ *
+ * `canonicalAddress` gives a note's canonical address,
+ * `<package>-<system>-<type>-<name>`.
  */
 import fs from "node:fs";
 import path from "node:path";
 import { splitFrontmatter } from "@heroiclands/package-build/engine/diagnostics";
+import { canonicalKey, ownDocumentSystem } from "@heroiclands/package-build/engine/address";
+import { isAddressSegment } from "@heroiclands/package-build/engine/address-charset";
 import YAML from "yaml";
 
 export const CONTENT_DIR = "assets/content";
+
+/** The content package the notes compile as, the first segment of a canonical address. */
+export const CONTENT_PACKAGE = "thalorna";
 
 const indexes = new Map();
 
@@ -154,6 +162,26 @@ export function noteFilesWhere(test, root = ".") {
  */
 export function addressOfText(raw) {
     return identity(parseFrontmatter(raw));
+}
+
+/**
+ * A note's canonical address, `<package>-<system>-<type>-<name>`: the form the
+ * content index records for the note. The system segment is package-build's own: `note` for a journal type
+ * (`doc`, `place`, `lore`, `scenario`) and for the homepage, the system whose
+ * document map claims the type for an item or actor type (`affiliation`,
+ * `being` and `skill` are `sohl`), and `none` for any other type, such as
+ * `folder`.
+ *
+ * @param {Record<string, any> | undefined} frontmatter A note's parsed frontmatter.
+ * @param {string} [contentPackage] The package the note compiles as.
+ * @returns {string | undefined} The address, or undefined when the note's type
+ *   or shortcode is missing or is not an address segment (lowercase letters
+ *   and digits).
+ */
+export function canonicalAddress(frontmatter, contentPackage = CONTENT_PACKAGE) {
+    const { type, shortcode } = frontmatter ?? {};
+    if (!isAddressSegment(type) || !isAddressSegment(shortcode)) return undefined;
+    return canonicalKey(contentPackage, ownDocumentSystem(type), type, shortcode);
 }
 
 /**

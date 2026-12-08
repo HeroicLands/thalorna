@@ -56,8 +56,9 @@
  * ordinary case: when no directory holds a list, the check says so once on
  * stderr and exits 0.
  *
- * Findings are `file:line:column: severity: message`, to stderr; the summary
- * goes to stdout. The exit status is 1 when there is an error.
+ * Findings are `file:line:column: severity: message [earth-words.collision]`,
+ * to stderr, the code naming the rule every finding breaks; the summary goes to
+ * stdout. The exit status is 1 when there is an error.
  *
  * @module
  */
@@ -443,6 +444,9 @@ export function formsOf(text) {
     return out;
 }
 
+/** The code of the rule an Earth collision breaks. */
+export const COLLISION = "earth-words.collision";
+
 /**
  * What one word collides with in its model languages' lists.
  *
@@ -450,7 +454,7 @@ export function formsOf(text) {
  * @param {ReturnType<typeof loadEarth>} earth
  * @param {string[]} sources - The list names of the word's model languages.
  * @param {boolean} [meaningRequired] - Whether the meaning must agree too.
- * @returns {{severity: "error", message: string}[]}
+ * @returns {{severity: "error", rule: "earth-words.collision", message: string}[]}
  */
 export function earthHits({ form, gloss }, earth, sources, meaningRequired = false) {
     const out = [];
@@ -462,7 +466,11 @@ export function earthHits({ form, gloss }, earth, sources, meaningRequired = fal
         // form collides only where its meaning is checked too.
         if (n.length <= 2 && !meaningRequired) continue;
         if (!meaningRequired) {
-            out.push({ severity: "error", message: `is a word of the ${list} list` });
+            out.push({
+                severity: "error",
+                rule: COLLISION,
+                message: `is a word of the ${list} list`,
+            });
             continue;
         }
         const sense = earth.glosses
@@ -472,6 +480,7 @@ export function earthHits({ form, gloss }, earth, sources, meaningRequired = fal
         if (sense)
             out.push({
                 severity: "error",
+                rule: COLLISION,
                 message: `copies its word for "${sense}" in the ${list} list`,
             });
     }
@@ -519,7 +528,7 @@ export function main(
             for (const hit of earthHits(word, earth, sources, MEANING_REQUIRED.has(address))) {
                 errors += 1;
                 io.err(
-                    `${rel}:${word.line}:${word.column}: ${hit.severity}: "${word.form}" ${hit.message}`,
+                    `${rel}:${word.line}:${word.column}: ${hit.severity}: "${word.form}" ${hit.message} [${hit.rule}]`,
                 );
             }
         }

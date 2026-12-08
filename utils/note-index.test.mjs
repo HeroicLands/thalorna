@@ -6,14 +6,21 @@
 /**
  * The note index reads frontmatter as the content engine does: YAML comments,
  * quoting, indentation, flow style and CRLF line ends change neither a note's
- * address nor whether a property selection finds it.
+ * address nor whether a property selection finds it. A note's canonical
+ * address has the package and system segments package-build writes.
  */
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { test } from "node:test";
-import { addressOfText, frontmatterOf, noteFilesWhere, notePath } from "./note-index.mjs";
+import {
+    addressOfText,
+    canonicalAddress,
+    frontmatterOf,
+    noteFilesWhere,
+    notePath,
+} from "./note-index.mjs";
 
 /** A path under the planted content root. */
 const at = (rel) => ["assets", "content", rel].join("/");
@@ -78,3 +85,40 @@ test("unparseable frontmatter is not indexed", () =>
         assert.equal(addressOfText(NOTES["f/Broken.md"]), undefined);
         assert.equal(addressOfText(NOTES["a/Commented.md"]), "skill-cmntlng");
     }));
+
+test("a canonical address carries the package and the system package-build gives the type", () => {
+    const address = (type, shortcode) => canonicalAddress({ type, shortcode });
+    assert.equal(address("place", "khazarturn"), "thalorna-note-place-khazarturn");
+    assert.equal(address("doc", "trnnlgsrfrnc"), "thalorna-note-doc-trnnlgsrfrnc");
+    assert.equal(address("lore", "nestfolk"), "thalorna-note-lore-nestfolk");
+    assert.equal(address("scenario", "tale"), "thalorna-note-scenario-tale");
+    assert.equal(address("homepage", "root"), "thalorna-note-homepage-root");
+    assert.equal(address("affiliation", "kalihara"), "thalorna-sohl-affiliation-kalihara");
+    assert.equal(address("being", "smith"), "thalorna-sohl-being-smith");
+    assert.equal(address("skill", "nordmalng"), "thalorna-sohl-skill-nordmalng");
+    assert.equal(address("folder", "kalihara"), "thalorna-none-folder-kalihara");
+    assert.equal(
+        canonicalAddress({ type: "place", shortcode: "reach" }, "sohl"),
+        "sohl-note-place-reach",
+    );
+});
+
+test("a note with no type or shortcode, or one outside the address charset, has no canonical address", () => {
+    assert.equal(canonicalAddress(undefined), undefined);
+    assert.equal(canonicalAddress({ type: "place" }), undefined);
+    assert.equal(canonicalAddress({ shortcode: "reach" }), undefined);
+    assert.equal(canonicalAddress({ type: "place", shortcode: "Reach" }), undefined);
+    assert.equal(canonicalAddress({ type: "place", shortcode: "the-reach" }), undefined);
+    assert.equal(canonicalAddress({ type: "place", shortcode: 7 }), undefined);
+});
+
+test("the canonical address of a note in the tree is read from its own frontmatter", () => {
+    assert.equal(
+        canonicalAddress(frontmatterOf(notePath("place-khazarturn"))),
+        "thalorna-note-place-khazarturn",
+    );
+    assert.equal(
+        canonicalAddress(frontmatterOf(notePath("affiliation-kalihara"))),
+        "thalorna-sohl-affiliation-kalihara",
+    );
+});

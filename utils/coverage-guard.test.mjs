@@ -51,9 +51,18 @@ function registryFor(name, over = {}) {
         ...over,
     };
 }
+/**
+ * Whether a finding's code belongs to the rule a fixture is named after: the
+ * archetype rule's codes name the archetype, and every other code is the
+ * rule's name in the `coverage.` family.
+ */
+const belongs = (code, rule) =>
+    rule === "archetype-coverage" ?
+        code.startsWith("coverage.archetype-")
+    :   code === `coverage.${rule}`;
 function run(name, over, rule = name) {
     const result = check({ root: tree(name), registry: registryFor(name, over) });
-    return { ...result, found: result.findings.filter((f) => f.rule === rule) };
+    return { ...result, found: result.findings.filter((f) => belongs(f.rule, rule)) };
 }
 const files = (found) => found.map((f) => path.basename(f.file)).sort();
 
@@ -79,6 +88,7 @@ test("homed-being accepts a recorded owner exception", () => {
 test("archetype-coverage reports an archetype the land lacks", () => {
     const { found, summaries } = run("archetype-coverage");
     assert.equal(found.length, 1);
+    assert.equal(found[0].rule, "coverage.archetype-mage");
     assert.match(found[0].message, /mage/);
     assert.equal(summaries.get("the-reach").archetypes.get("warrior"), 1);
 });
@@ -258,7 +268,9 @@ test("a being no scenario casts does not count in the scenario's land", () => {
     });
     assert.equal(countIn(result, "the-reach", "healer"), 0);
     assert.ok(
-        result.findings.some((f) => f.rule === "archetype-coverage" && /healer/.test(f.message)),
+        result.findings.some(
+            (f) => f.rule === "coverage.archetype-healer" && /healer/.test(f.message),
+        ),
     );
 });
 
@@ -298,7 +310,8 @@ test("casting leaves an absence and a finished land's severity alone", () => {
     );
     const scout = (land) =>
         result.findings.filter(
-            (f) => f.rule === "archetype-coverage" && f.land === land && /scout/.test(f.message),
+            (f) =>
+                f.rule === "coverage.archetype-scout" && f.land === land && /scout/.test(f.message),
         );
     assert.equal(scout("the-reach").length, 1);
     assert.equal(scout("the-reach")[0].severity, "error");
@@ -352,7 +365,7 @@ for (const form of NESTFOLK)
             assert.ok(
                 result.findings.some(
                     (f) =>
-                        f.rule === "archetype-coverage" &&
+                        f.rule === "coverage.archetype-healer" &&
                         f.land === "the-reach" &&
                         /healer/.test(f.message),
                 ),

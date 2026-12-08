@@ -45,12 +45,12 @@ const errorsIn = (file) =>
     forFile(
         check({ root: tree(), registry: finishedRegistry }).findings,
         file,
-        "missing-required",
+        "outline.missing-required",
     ).filter((f) => f.severity === "error");
 
 test("a place missing a required present reports a warning", () => {
     const { findings } = check({ root: tree(), registry });
-    const found = forFile(findings, "Missing.md", "missing-required");
+    const found = forFile(findings, "Missing.md", "outline.missing-required");
     assert.equal(found.length, 1);
     assert.match(found[0].message, /present/);
     assert.equal(found[0].severity, "warning");
@@ -58,14 +58,14 @@ test("a place missing a required present reports a warning", () => {
 
 test("the same note in a finished land is an error", () => {
     const { findings, errors } = check({ root: tree(), registry: finishedRegistry });
-    const found = forFile(findings, "Missing.md", "missing-required");
+    const found = forFile(findings, "Missing.md", "outline.missing-required");
     assert.equal(found[0].severity, "error");
     assert.ok(errors > 0);
 });
 
 test("a note under a sub-region resolves to its land's id", () => {
     const { findings } = check({ root: tree(), registry });
-    const found = forFile(findings, "Under.md", "missing-required");
+    const found = forFile(findings, "Under.md", "outline.missing-required");
     assert.equal(found[0].land, "the-reach");
     assert.equal(errorsIn("Under.md").length, 1);
 });
@@ -88,7 +88,7 @@ test("a fully qualified home reaches the land", () => {
 test("a tribal polity and a temple site each need a history", () => {
     const { findings } = check({ root: tree(), registry });
     for (const file of ["Tribe.md", "TempleSite.md"]) {
-        const found = forFile(findings, file, "missing-required");
+        const found = forFile(findings, file, "outline.missing-required");
         assert.equal(found.length, 1, file);
         assert.match(found[0].message, /history/);
     }
@@ -119,15 +119,15 @@ test("a row-depth stub with no present passes", () => {
 
 test("a slot out of registry order is reported at its heading", () => {
     const { findings } = check({ root: tree(), registry });
-    const found = forFile(findings, "Order.md", "out-of-order");
+    const found = forFile(findings, "Order.md", "outline.out-of-order");
     assert.ok(found.length >= 1);
     assert.ok(found.every((f) => f.line > 1 && f.column >= 1));
 });
 
 test("a heading after See Also is reported, except the truth section", () => {
     const { findings } = check({ root: tree(), registry });
-    assert.equal(forFile(findings, "Last.md", "see-also-not-last").length, 1);
-    assert.equal(forFile(findings, "Secret.md", "see-also-not-last").length, 0);
+    assert.equal(forFile(findings, "Last.md", "outline.see-also-not-last").length, 1);
+    assert.equal(forFile(findings, "Secret.md", "outline.see-also-not-last").length, 0);
     assert.deepEqual(
         findings.filter((f) => f.file.endsWith("Secret.md")),
         [],
@@ -136,10 +136,10 @@ test("a heading after See Also is reported, except the truth section", () => {
 
 test("an unanchored See Also heading the registry declares is checked", () => {
     const { findings } = check({ root: tree(), registry });
-    const found = forFile(findings, "Unanchored.md", "see-also-not-last");
+    const found = forFile(findings, "Unanchored.md", "outline.see-also-not-last");
     assert.equal(found.length, 1);
     assert.equal(found[0].severity, "error");
-    assert.equal(forFile(findings, "UnanchoredLast.md", "see-also-not-last").length, 0);
+    assert.equal(forFile(findings, "UnanchoredLast.md", "outline.see-also-not-last").length, 0);
 });
 
 test("headings nested in a closing section follow See Also, and a stray one after it is reported", () => {
@@ -148,7 +148,7 @@ test("headings nested in a closing section follow See Also, and a stray one afte
         findings.filter((f) => f.file.endsWith("ClosingNested.md")),
         [],
     );
-    const stray = forFile(findings, "ClosingStray.md", "see-also-not-last");
+    const stray = forFile(findings, "ClosingStray.md", "outline.see-also-not-last");
     assert.equal(stray.length, 1);
     assert.equal(stray[0].severity, "error");
 });
@@ -156,7 +156,7 @@ test("headings nested in a closing section follow See Also, and a stray one afte
 test("a level-three heading after See Also is reported with or without the anchor", () => {
     const { findings } = check({ root: tree(), registry });
     for (const file of ["DeepWithAnchor.md", "DeepNoAnchor.md", "DeepPlain.md"]) {
-        const found = forFile(findings, file, "see-also-not-last");
+        const found = forFile(findings, file, "outline.see-also-not-last");
         assert.equal(found.length, 1, file);
         assert.equal(found[0].severity, "error", file);
     }
@@ -164,19 +164,19 @@ test("a level-three heading after See Also is reported with or without the ancho
 
 test("a slot nested under See Also is out of place and does not fill the slot", () => {
     const { findings } = check({ root: tree(), registry });
-    assert.equal(forFile(findings, "Nested.md", "see-also-not-last").length, 1);
-    assert.equal(forFile(findings, "Nested.md", "missing-required").length, 1);
+    assert.equal(forFile(findings, "Nested.md", "outline.see-also-not-last").length, 1);
+    assert.equal(forFile(findings, "Nested.md", "outline.missing-required").length, 1);
 });
 
 test("a heading inside a longer fence holding a shorter fence is not a heading", () => {
     const { findings } = check({ root: tree(), registry });
-    assert.equal(forFile(findings, "Fence.md", "missing-required").length, 1);
+    assert.equal(forFile(findings, "Fence.md", "outline.missing-required").length, 1);
 });
 
 test("an appearance and dossier below level one are misplaced and do not count", () => {
     const { findings } = check({ root: tree(), registry });
-    assert.equal(forFile(findings, "Level.md", "misplaced-level").length, 2);
-    assert.equal(forFile(findings, "Level.md", "missing-required").length, 2);
+    assert.equal(forFile(findings, "Level.md", "outline.misplaced-level").length, 2);
+    assert.equal(forFile(findings, "Level.md", "outline.missing-required").length, 2);
 });
 
 test("a kind with no registry entry is ignored", () => {
@@ -189,7 +189,7 @@ test("a kind with no registry entry is ignored", () => {
 
 test("a lore note carrying hooks is reported and history is allowed", () => {
     const { findings } = check({ root: tree(), registry });
-    const found = forFile(findings, "Lore.md", "forbidden-slot");
+    const found = forFile(findings, "Lore.md", "outline.forbidden-slot");
     assert.equal(found.length, 1);
     assert.match(found[0].message, /hooks/);
 });
@@ -353,7 +353,7 @@ function backlinkTree(seeAlso, locations = ["spot"]) {
 
 const backlinks = (root, extra = {}) =>
     check({ root, registry: { ...registry, kinds: [], ...extra } }).findings.filter(
-        (f) => f.rule === "scenario-backlink",
+        (f) => f.rule === "outline.scenario-backlink",
     );
 
 test("a scenario's listed place that does not link back is an error at its See Also", () => {

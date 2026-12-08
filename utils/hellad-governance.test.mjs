@@ -5,51 +5,26 @@
 
 import assert from "node:assert/strict";
 import test from "node:test";
-import { landsOf, treeIndex } from "./outline-guard.mjs";
+import {
+    HELLAD,
+    checkHellad,
+    headMissing,
+    leagueRanks,
+    noOffices,
+    sharedOffices,
+} from "./governance-guard.mjs";
+import { treeIndex } from "./outline-guard.mjs";
 
 /*
- * Governance guard for the Hellád land: Helionis, Bizaria and the Unpaid Fort.
+ * The governance guard over the land of Hellád: Helionis, Bizaria and the
+ * Unpaid Fort, run against the content tree with a baseline of tolerated
+ * findings.
  *
- * Every polity there carries offices of its own, the federation's and the
- * League's ranks describe a league rather than one city, and every polity
- * whose offices are declared has a living named holder of its first office.
- *
- * Notes are named by shortcode. A polity belongs to the guard when it is
- * listed in COVERED or when its seat lies in the land of Hellád, so a new
- * polity is checked without editing the guard.
- *
- * The ALLOWED lists name the polities that may still violate. A listed
- * polity that passes fails the test, so an entry is removed in the change
- * that fixes its polity, and a violation not listed fails at once.
+ * The ALLOWED lists name the polities that may still violate, by the kind of
+ * finding. A listed polity that passes fails the test, so an entry is removed
+ * in the change that fixes its polity, and a violation not listed fails at
+ * once.
  */
-
-const LAND = { hellad: ["heladrgn"] };
-
-const COVERED = [
-    "ctysttshlns",
-    "thyrenae",
-    "theradon",
-    "pelagora",
-    "kalydria",
-    "korinthea",
-    "athenikos",
-    "kostaros2",
-    "byzarianlg",
-    "khryshteikhos",
-    "nesthiros",
-    "argyrteikhos",
-    "karvashion",
-    "orashion",
-    "cncltwlvbzrs",
-    "mrchntcnsrtchr",
-    "mgstrcythls",
-    "cnclkstrsh",
-    "cnclslmr",
-    "cmmndnpdfrt",
-];
-
-/** The federation and the League, whose ranks describe a league. */
-const LEAGUES = ["ctysttshlns", "byzarianlg"];
 
 const ALLOWED = {
     sharedOffices: [],
@@ -67,120 +42,41 @@ const ALLOWED = {
     ],
 };
 
-const nonemptyMap = (value) =>
-    value && typeof value === "object" && !Array.isArray(value) && Object.keys(value).length > 0;
-const shortcodeOf = (value, type) =>
-    String(value).replace(new RegExp(`^(?:thalorna-note-)?(?:${type}-)?`), "");
+/** The rule code of each kind of finding. */
+const CODES = {
+    sharedOffices: "governance.shared-offices",
+    cityRanks: "governance.league-ranks",
+    noOffices: "governance.no-offices",
+    noHead: "governance.head-missing",
+};
 
-/** Object member order is not part of an authored governance map. */
-function canonical(value) {
-    if (Array.isArray(value)) return value.map(canonical);
-    if (value && typeof value === "object")
-        return Object.fromEntries(
-            Object.entries(value)
-                .sort(([a], [b]) => a.localeCompare(b))
-                .map(([key, item]) => [key, canonical(item)]),
-        );
-    return value;
-}
-
-const signature = (value) => JSON.stringify(canonical(value));
-const officesOf = (note) => note.data?.governance?.offices;
-const ranksOf = (note) => note.data?.governance?.ranks ?? [];
-
-// Member cities belong in confederal descriptions. Singular-city register,
-// citizenship and governing language describes a city's own standing.
-const cityStanding = /\b(?:city['’]s|(?:the|this)\s+city)\b/iu;
+const shortcodes = (findings) => findings.map((f) => f.shortcode);
 
 /**
- * The guard's findings, each a sorted list of shortcodes.
+ * The guard's findings, each kind a sorted list of shortcodes.
  *
  * @param {object[]} notes Frontmatter of every note.
  * @param {Set<string>} covered Shortcodes of the polities the guard covers.
  * @param {string[]} leagues Shortcodes of the federation and the League.
  */
-export function inspect(notes, covered, leagues = LEAGUES) {
-    const polities = notes.filter((n) => n.type === "affiliation" && n.subType === "polity");
-    const targets = polities.filter((n) => covered.has(n.shortcode));
-    const sorted = (list) => [...new Set(list)].sort();
-
-    const sharedOffices = targets.flatMap((note) => {
-        if (!nonemptyMap(officesOf(note))) return [];
-        const mine = signature(officesOf(note));
-        return (
-                polities.some(
-                    (other) =>
-                        other !== note &&
-                        nonemptyMap(officesOf(other)) &&
-                        signature(officesOf(other)) === mine,
-                )
-            ) ?
-                [note.shortcode]
-            :   [];
-    });
-
-    const noOffices = targets.filter((n) => !nonemptyMap(officesOf(n))).map((n) => n.shortcode);
-
-    const cityRanks = targets
-        .filter((n) => leagues.includes(n.shortcode))
-        .filter(
-            (n) =>
-                ranksOf(n).some((rank) =>
-                    [rank.title, rank.description].some((text) =>
-                        cityStanding.test(String(text ?? "")),
-                    ),
-                ) ||
-                (ranksOf(n).length > 0 &&
-                    polities.some(
-                        (other) =>
-                            other !== n &&
-                            !leagues.includes(other.shortcode) &&
-                            signature(ranksOf(other)) === signature(ranksOf(n)),
-                    )),
-        )
-        .map((n) => n.shortcode);
-
-    // The first declared office is the head; a person's title alone is not a holder.
-    const noHead = targets
-        .filter((n) => nonemptyMap(officesOf(n)))
-        .filter((body) => {
-            const office = Object.keys(officesOf(body))[0];
-            return !notes.some(
-                (n) =>
-                    n.type === "being" &&
-                    !n.data?.died &&
-                    Object.entries(n.data?.affiliations ?? {}).some(
-                        ([key, standing]) =>
-                            shortcodeOf(key, "affiliation") === body.shortcode &&
-                            [standing?.office].flat().includes(office) &&
-                            ranksOf(body).some((rank) => rank.level === standing.rank),
-                    ),
-            );
-        })
-        .map((n) => n.shortcode);
-
+function inspect(notes, covered, leagues = HELLAD.leagues) {
     return {
-        sharedOffices: sorted(sharedOffices),
-        cityRanks: sorted(cityRanks),
-        noOffices: sorted(noOffices),
-        noHead: sorted(noHead),
+        sharedOffices: shortcodes(sharedOffices(notes, covered)),
+        cityRanks: shortcodes(leagueRanks(notes, covered, leagues)),
+        noOffices: shortcodes(noOffices(notes, covered)),
+        noHead: shortcodes(headMissing(notes, covered)),
     };
 }
 
 const index = treeIndex(".");
 const notes = [...index.frontmatter.values()];
-const covered = new Set([
-    ...COVERED,
-    ...notes
-        .filter(
-            (n) =>
-                n.type === "affiliation" &&
-                n.subType === "polity" &&
-                landsOf(index, n, LAND).includes("hellad"),
-        )
-        .map((n) => n.shortcode),
-]);
-const found = inspect(notes, covered);
+const { covered, findings } = checkHellad(index);
+const found = Object.fromEntries(
+    Object.entries(CODES).map(([kind, code]) => [
+        kind,
+        shortcodes(findings.filter((f) => f.rule === code)),
+    ]),
+);
 
 const unlisted = (kind) => found[kind].filter((code) => !ALLOWED[kind].includes(code));
 const cleared = (kind) => ALLOWED[kind].filter((code) => !found[kind].includes(code));
@@ -188,10 +84,10 @@ const cleared = (kind) => ALLOWED[kind].filter((code) => !found[kind].includes(c
 test("every covered Hellád polity exists", () => {
     const present = new Set(notes.map((n) => n.shortcode));
     assert.deepEqual(
-        COVERED.filter((code) => !present.has(code)),
+        HELLAD.covered.filter((code) => !present.has(code)),
         [],
     );
-    assert.ok(covered.size >= COVERED.length);
+    assert.ok(covered.size >= HELLAD.covered.length);
 });
 
 test("no Hellád polity shares another polity's offices beyond the allowed list", () => {
@@ -205,6 +101,15 @@ test("every Hellád polity declares offices beyond the allowed list", () => {
 });
 test("every Hellád polity with offices has a living named head beyond the allowed list", () => {
     assert.deepEqual(unlisted("noHead"), []);
+});
+
+test("every finding carries its kind's rule code and the polity's canonical address", () => {
+    assert.deepEqual(
+        findings.filter((f) => !Object.values(CODES).includes(f.rule)),
+        [],
+    );
+    for (const f of findings)
+        assert.equal(f.address, `thalorna-sohl-affiliation-${f.shortcode}`, f.shortcode);
 });
 
 test("an allowed entry whose polity no longer violates is removed from the list", () => {

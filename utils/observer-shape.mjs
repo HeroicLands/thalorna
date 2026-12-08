@@ -28,8 +28,13 @@
  * The verb list is narrow on purpose: "and a windstorm can bury a camp" and
  * "and a craftsperson can tell when a repair conceals damage" state a capacity
  * or a hazard and pass. A speaker's words inside quotation marks pass, because
- * the note attributes them. Frontmatter, code fences, `.verse` divs (verse is
- * not house prose) and the style guide that names the shape are not read.
+ * the note attributes them.
+ *
+ * Only notes are read: the files under `assets/content` whose frontmatter gives
+ * a type and a shortcode, as the note index finds them. A file without such
+ * frontmatter, such as a README or the style guide that quotes the shape in
+ * order to forbid it, is not a note. Within a note, frontmatter, code fences and
+ * `.verse` divs (verse is not house prose) are not read.
  *
  * Findings are written `file:line:column: error: message`, the path first and
  * relative to the working directory, to stderr; the summary goes to stdout and the
@@ -39,14 +44,10 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-
-const CONTENT_DIR = "assets/content";
+import { noteFiles } from "./note-index.mjs";
 
 /** The opener of a verse div: `::: {.verse …}` or `:::verse {…}`. */
 const VERSE_DIV = /^\s*:::\s*(?:\{\.verse(?:\s[^}]*)?\}|verse\s*\{[^}]*\})\s*$/;
-
-/** The style guide, identified by its title, quotes the shape in order to forbid it. */
-const EXEMPT_TITLE = "# Writing Thalorna's gazetteer notes";
 
 const MODAL =
     "(?:will|would|can|could)(?:\\s+(?:also|always|usually|soon|quickly|never|not|easily|still|generally|readily|immediately|simply|at\\s+once))?";
@@ -100,7 +101,6 @@ function inQuotation(line, index) {
  */
 export function findObservers(file, text, pattern = OBSERVER, severity = "error") {
     const lines = text.split("\n");
-    if (lines[0] === EXEMPT_TITLE) return [];
     let i = 0;
     if (lines[0]?.trim() === "---") {
         i = lines.findIndex((l, j) => j > 0 && l.trim() === "---") + 1;
@@ -145,17 +145,6 @@ export function findObservers(file, text, pattern = OBSERVER, severity = "error"
 }
 
 /**
- * @param {string} dir
- * @returns {string[]} every file beneath `dir`
- */
-function walk(dir) {
-    return fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => {
-        const p = path.join(dir, e.name);
-        return e.isDirectory() ? walk(p) : [p];
-    });
-}
-
-/**
  * @param {string} file path shown in the finding
  * @param {string} text the note
  * @returns {string[]} one warning per report-only observer clause in the note's prose
@@ -164,19 +153,28 @@ export function findDeterminedObservers(file, text) {
     return findObservers(file, text, DETERMINED_OBSERVER, "warning");
 }
 
-/** @returns {string[]} every note path beneath the content directory */
-function notes() {
-    return walk(CONTENT_DIR).filter((f) => f.endsWith(".md"));
+/**
+ * @param {string} root The directory holding `assets/content`.
+ * @returns {string[]} every note's path, relative to the working directory
+ */
+function notes(root) {
+    return noteFiles(root).map((file) => path.join(root, file));
 }
 
-/** @returns {string[]} every error across the notes */
-export function scan() {
-    return notes().flatMap((f) => findObservers(f, fs.readFileSync(f, "utf8")));
+/**
+ * @param {string} [root] The directory holding `assets/content`.
+ * @returns {string[]} every error across the notes
+ */
+export function scan(root = ".") {
+    return notes(root).flatMap((f) => findObservers(f, fs.readFileSync(f, "utf8")));
 }
 
-/** @returns {string[]} every warning across the notes */
-export function scanWarnings() {
-    return notes().flatMap((f) => findDeterminedObservers(f, fs.readFileSync(f, "utf8")));
+/**
+ * @param {string} [root] The directory holding `assets/content`.
+ * @returns {string[]} every warning across the notes
+ */
+export function scanWarnings(root = ".") {
+    return notes(root).flatMap((f) => findDeterminedObservers(f, fs.readFileSync(f, "utf8")));
 }
 
 /** Prints the findings and the summary; returns the exit status. */

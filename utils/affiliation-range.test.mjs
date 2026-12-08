@@ -41,7 +41,9 @@ function fixture(t, notes) {
     return {
         lands: (note) => landsOf(index, note, registry.lands),
         findings: () =>
-            check({ root, registry }).findings.filter((f) => f.rule === "affiliation-location"),
+            check({ root, registry }).findings.filter((f) =>
+                f.rule.startsWith("coverage.affiliation-location-"),
+            ),
     };
 }
 
@@ -69,6 +71,7 @@ test("a nonempty wrong-type seat never falls back to range", (t) => {
     const f = fixture(t, [body("east", { seat: "east" }), note]);
     assert.deepEqual(f.lands(note), []);
     assert.match(f.findings()[0].message, /seat.*place/);
+    assert.equal(f.findings()[0].rule, "coverage.affiliation-location-unresolved");
 });
 
 test("range does not follow wrong-type addresses or change another type's range", (t) => {
@@ -111,6 +114,7 @@ test("missing and empty ranges are findings even when parents supply a land", (t
             .every((f) => f.severity === "warning"),
     );
     assert.ok(found.every((f) => /nonempty.*range/.test(f.message)));
+    assert.ok(found.every((f) => f.rule === "coverage.affiliation-location-required"));
 });
 
 test("valid ranges without a registered land remain visible as warnings", (t) => {
@@ -120,6 +124,7 @@ test("valid ranges without a registered land remain visible as warnings", (t) =>
     assert.equal(f.findings().length, 1);
     assert.equal(f.findings()[0].severity, "warning");
     assert.match(f.findings()[0].message, /registered land/);
+    assert.equal(f.findings()[0].rule, "coverage.affiliation-location-land");
 });
 
 const sourceIndex = treeIndex();
@@ -132,7 +137,7 @@ test("every source affiliation without a seat or range has a coverage finding", 
     assert.ok(missing.length, "the source has seatless affiliations to exercise the guard");
     for (const [file, fm] of missing) {
         const finding = sourceCoverage.findings.find(
-            (f) => f.file === file && f.rule === "affiliation-location",
+            (f) => f.file === file && f.rule === "coverage.affiliation-location-required",
         );
         assert.ok(finding, `${fm.type}-${fm.shortcode}: missing geographic activity is unreported`);
         const finished = landsOf(sourceIndex, fm, base.lands).some((land) =>
@@ -156,7 +161,7 @@ test("source ranges are nonempty place references and every unresolved land is r
             assert.ok(!isGmNote(place), `${file}: private range`);
         }
         const findings = sourceCoverage.findings.filter(
-            (f) => f.file === file && f.rule === "affiliation-location",
+            (f) => f.file === file && f.rule.startsWith("coverage.affiliation-location-"),
         );
         assert.equal(findings.length, landsOf(sourceIndex, fm, base.lands).length ? 0 : 1, file);
     }

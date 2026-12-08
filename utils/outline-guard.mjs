@@ -18,34 +18,38 @@
  * marks a slot on a heading with an anchor (`## Any Wording {#present}`), and
  * the guard reads those anchors, never the heading's wording. The rules:
  *
- * 1. **`missing-required`** — a required slot has no heading. A slot that
+ * 1. **`outline.missing-required`** — a required slot has no heading. A slot that
  *    `needs: summary` is required only of a note longer than the registry's
  *    `rowMaxWords`.
- * 2. **`out-of-order`** — a slot's heading comes after the heading of a slot
+ * 2. **`outline.out-of-order`** — a slot's heading comes after the heading of a slot
  *    the registry places later.
- * 3. **`see-also-not-last`** — a heading of any level follows See Also, other
+ * 3. **`outline.see-also-not-last`** — a heading of any level follows See Also, other
  *    than a section the registry lists as `closing` and the headings nested
  *    under it. A See Also heading is the one anchored `{#see-also}`, or an
  *    unanchored heading whose text is the `heading` the kind's registry entry
  *    declares for that slot.
- * 4. **`forbidden-slot`** — a note carries a slot its kind lists as `absent`.
- * 5. **`misplaced-level`** — a slot's anchor is on a heading of another level
+ * 4. **`outline.forbidden-slot`** — a note carries a slot its kind lists as `absent`.
+ * 5. **`outline.misplaced-level`** — a slot's anchor is on a heading of another level
  *    than the slot takes, so it fills nothing; a being's `{#appearance}` and
  *    `{#dossier}` are level one, as the content engine reads them.
  *
- * 6. **`scenario-backlink`** — a scenario's declared `data.locations` names a
- *    place whose See Also does not link the scenario by address. The rule's finding is an error in
+ * 6. **`outline.scenario-backlink`** — a scenario's declared `data.locations`
+ *    names a place whose See Also does not link the scenario by address. The
+ *    rule's finding is an error in
  *    every land and sits on the place's See Also heading.
  *
  * A note whose kind has no entry is not read. A finding is a warning, and an
  * error when the note is in a land the registry's `finished` list names; a
- * `see-also-not-last` finding is an error in every land. The
+ * `outline.see-also-not-last` finding is an error in every land. The
  * registry's `lands` map names each land's regions, and a note is in a land
  * when any branch of its `data.parents`, a being's `data.homes`, or an
  * affiliation's `data.seat` (or its seatless `data.range`) reaches one. A lore
  * note also reaches every place whose `data.lore` lists it, since a lore note's
  * own `data.parents` name only lore. A reference is a bare shortcode or a full
  * address.
+ *
+ * Each finding's `rule` is its stable `outline.*` code, and each printed
+ * finding ends with that code in square brackets.
  */
 
 import fs from "node:fs";
@@ -360,7 +364,7 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
             findings.push({
                 file: path.join(root, file),
                 ...at,
-                severity: rule === "see-also-not-last" ? "error" : severity,
+                severity: rule === "outline.see-also-not-last" ? "error" : severity,
                 rule,
                 kind: kind.id,
                 land,
@@ -384,7 +388,7 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
             if (slot.status !== "required" || present.has(slot.id)) continue;
             if (slot.needs === "summary" && !long) continue;
             report(
-                "missing-required",
+                "outline.missing-required",
                 `${kind.id} note is missing the required slot {#${slot.id}}`,
             );
         }
@@ -393,7 +397,7 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
             const h = anyAnchor.get(id);
             if (h)
                 report(
-                    "forbidden-slot",
+                    "outline.forbidden-slot",
                     `${kind.id} note carries {#${id}}, which its kind never has`,
                     h,
                 );
@@ -421,7 +425,11 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
                 if (closing.has(h.id)) {
                     closingLevel = h.level;
                 } else {
-                    report("see-also-not-last", "a section follows See Also, which comes last", h);
+                    report(
+                        "outline.see-also-not-last",
+                        "a section follows See Also, which comes last",
+                        h,
+                    );
                 }
                 continue;
             }
@@ -429,7 +437,7 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
             if (at === undefined) continue;
             if (h.level !== levelOf(slotById.get(h.id))) {
                 report(
-                    "misplaced-level",
+                    "outline.misplaced-level",
                     `{#${h.id}} is on a level ${h.level} heading; this slot takes level ${levelOf(slotById.get(h.id))}`,
                     h,
                 );
@@ -437,7 +445,7 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
             }
             if (at < highest) {
                 report(
-                    "out-of-order",
+                    "outline.out-of-order",
                     `{#${h.id}} comes after {#${highestId}}, which the registry places later`,
                     h,
                 );
@@ -456,7 +464,7 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
             line: pair.line,
             column: pair.line === undefined ? undefined : pair.column,
             severity: "error",
-            rule: "scenario-backlink",
+            rule: "outline.scenario-backlink",
             kind: "place",
             land: lands.find((l) => finished.has(l)) ?? lands[0],
             message: `See Also does not link scenario-${pair.scenario}, which lists this place in its locations`,

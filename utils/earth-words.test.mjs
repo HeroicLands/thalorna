@@ -167,7 +167,7 @@ test("a name-list entry that is a whole Earth word is an error at its position",
     const { status, err } = run(["--wordlists", lists(), file]);
     assert.equal(status, 1);
     assert.deepEqual(err, [
-        'notes/skill-vylarilng.md:9:11: error: "Aqua" is a word of the latin list',
+        'notes/skill-vylarilng.md:9:11: error: "Aqua" is a word of the latin list [earth-words.collision]',
     ]);
 });
 
@@ -181,7 +181,7 @@ test("a native register name is an error and a translation is not", () => {
     const { status, err } = run(["--wordlists", lists(), file]);
     assert.equal(status, 1);
     assert.deepEqual(err, [
-        'notes/skill-vylarilng.md:6:14: error: "aqua" is a word of the latin list',
+        'notes/skill-vylarilng.md:6:14: error: "aqua" is a word of the latin list [earth-words.collision]',
     ]);
 });
 
@@ -272,6 +272,7 @@ test("a whole word of the language's own model is an error", () => {
         hits.map((h) => h.severity),
         ["error"],
     );
+    assert.equal(hits[0].rule, "earth-words.collision");
     assert.match(hits[0].message, /latin list/);
 });
 
@@ -382,6 +383,7 @@ test("where meaning is required a different meaning is not reported and the same
     const hits = earthHits({ form: "aqua", gloss: "water" }, earth, ["latin"], true);
     assert.equal(hits.length, 1);
     assert.match(hits[0].message, /copies its word for "water"/);
+    assert.equal(hits[0].rule, "earth-words.collision");
 });
 
 test("a whole-word collision is reported at its position and fails the run", () => {
@@ -419,7 +421,7 @@ test("Khazari reports whole Khuzdul words regardless of gloss and ignores stems 
     const { status, err, out } = run(["--wordlists", root, file]);
     assert.equal(status, 1);
     assert.deepEqual(err, [
-        'notes/skill-khazarlng.md:6:13: error: "kibíl" is a word of the khuzdul list',
+        'notes/skill-khazarlng.md:6:13: error: "kibíl" is a word of the khuzdul list [earth-words.collision]',
     ]);
     assert.deepEqual(out, ["5 words compared: 1 error(s)"]);
 });

@@ -10,7 +10,7 @@ import { GREEK_NAMES, IN_WORLD, findEarthNames, scan } from "./earth-names.mjs";
 
 test("an Earth name is found, with its column", () => {
     assert.deepEqual(findEarthNames("a.md", "ok\nas in Scottish loch"), [
-        'a.md:2:7: error: "Scottish" is an Earth proper name',
+        'a.md:2:7: error: "Scottish" is an Earth proper name [earth-names.proper-name]',
     ]);
     assert.equal(findEarthNames("a.md", "as in English").length, 1);
     assert.equal(findEarthNames("a.md", "the Common tongue calls it").length, 1);
@@ -22,6 +22,16 @@ test("an Earth name is found, with its column", () => {
     assert.equal(findEarthNames("a.md", "speaking Norwegian").length, 1);
 });
 
+test("each finding ends with the code of the rule it breaks", () => {
+    const codeOf = (text) =>
+        findEarthNames("a.md", text).map((f) => /\[(earth-names\.[a-z-]+)\]$/.exec(f)?.[1]);
+    assert.deepEqual(codeOf("as in Scottish"), ["earth-names.proper-name"]);
+    assert.deepEqual(codeOf("Lord Vasilis"), ["earth-names.greek-name"]);
+    assert.deepEqual(codeOf("the Common tongue"), ["earth-names.common-tongue"]);
+    assert.deepEqual(codeOf("the common calendar"), ["earth-names.common-calendar"]);
+    assert.deepEqual(codeOf("# terran_analog: latin"), ["earth-names.reader-language"]);
+});
+
 test("a language or country name in running text names Earth", () => {
     for (const text of ["speaking Polish", "the Ewe language", "from Poland"])
         assert.equal(findEarthNames("a.md", text).length, 1, text);
@@ -29,14 +39,14 @@ test("a language or country name in running text names Earth", () => {
 
 test("the founder of an Earth faith is found under each of his names", () => {
     assert.deepEqual(findEarthNames("a.md", "the month of Zarathustra"), [
-        'a.md:1:14: error: "Zarathustra" is an Earth proper name',
+        'a.md:1:14: error: "Zarathustra" is an Earth proper name [earth-names.proper-name]',
     ]);
     assert.equal(findEarthNames("a.md", "Zoroaster and Zarathushtra").length, 2);
 });
 
 test("the Earth weekday names are found", () => {
     assert.deepEqual(findEarthNames("a.md", "on an ordinary Tuesday"), [
-        'a.md:1:16: error: "Tuesday" is an Earth proper name',
+        'a.md:1:16: error: "Tuesday" is an Earth proper name [earth-names.proper-name]',
     ]);
     for (const day of ["Monday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]) {
         assert.equal(findEarthNames("a.md", `the ${day} market`).length, 1, day);
@@ -104,7 +114,7 @@ test("the gazetteer template's english block may describe its own fields", () =>
 
 test("Earth-Greek given and place names are found, accented or not", () => {
     assert.deepEqual(findEarthNames("a.md", "ok\nLord Commander Vasilis holds it"), [
-        'a.md:2:16: error: "Vasilis" is an Earth-Greek name',
+        'a.md:2:16: error: "Vasilis" is an Earth-Greek name [earth-names.greek-name]',
     ]);
     assert.equal(findEarthNames("a.md", "the scribe-houses of Temnos and Kephala").length, 2);
     assert.equal(findEarthNames("a.md", "Stávros and Anastásios").length, 2);

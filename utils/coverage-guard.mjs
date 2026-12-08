@@ -25,12 +25,15 @@
  * 1. **`present-coverage`** — a summary per land, not a finding: how many
  *    summary-depth place and affiliation notes carry `{#present}` where the
  *    outline registry requires it. The per-note finding is the outline guard's.
- * 2. **`homed-being`** — a settlement longer than `rowMaxWords` that no
+ * 2. **`coverage.homed-being`** — a settlement longer than `rowMaxWords` that no
  *    being's `data.homes` resolves to, unless the registry's
  *    `homedBeingExceptions` records an owner exception for its address.
- * 3. **`archetype-coverage`** — an archetype of the registry's `archetypes`
- *    list that no being of the land holds in `data.archetypes`, unless
- *    `archetypeAbsences` records the absence for that land. A being is of the
+ * 3. **`coverage.archetype-<archetype>`** — an archetype of the registry's
+ *    `archetypes` list that no being of the land holds in `data.archetypes`,
+ *    unless `archetypeAbsences` records the absence for that land. The finding
+ *    sits on the land's anchor, the place note of the first region the land's
+ *    `lands` entry names, and its code names the archetype
+ *    (`coverage.archetype-mage`). A being is of the
  *    land its home reaches and of every land of a scenario whose `data.cast`
  *    names it; casting only adds a being to a land's count and moves no
  *    finding's severity. A being whose `data.species` resolves to a note the
@@ -39,7 +42,7 @@
  *    complete address of one species is the same species. The
  *    summary also counts the land's beings by `data.occupation` and by office
  *    (`data.affiliations.<id>.office`).
- * 4. **`unpointed-child`** — a note whose `data.parents` names a parent that
+ * 4. **`coverage.unpointed-child`** — a note whose `data.parents` names a parent that
  *    does not point back. A parent points to a child when its body holds a
  *    wikilink outside code to the child's address (`[[place-x|Name]]`, written bare or
  *    fully qualified), or a string of its
@@ -49,20 +52,27 @@
  *    the parent, narrowed by any `type = '…'` or `subType = '…'` it states.
  *    Only that complete form counts; any other clause or predicate makes the
  *    query point to nothing.
- * 5. **`shared-governance`** — two or more affiliations whose `governance`
+ * 5. **`coverage.shared-governance`** — two or more affiliations whose `governance`
  *    objects are identical, unless the registry's `sharedGovernance` lists the
  *    affiliation's address.
- * 6. **`reciprocal-links`** — an entry of `data.borders` or `data.routes` whose
+ * 6. **`coverage.reciprocal-links`** — an entry of `data.borders` or `data.routes` whose
  *    target does not list the note in the same key.
- * 7. **`cast-resolves`** — a scenario's `data.cast` (beings), `data.locations`
+ * 7. **`coverage.cast-resolves`** — a scenario's `data.cast` (beings), `data.locations`
  *    (places) or `data.factions` (affiliations) entry that resolves to no note.
- * 8. **`unique-linked`** — a note with `data.unique: true` whose body links no
+ * 8. **`coverage.unique-linked`** — a note with `data.unique: true` whose body links no
  *    place or being outside code.
- * 9. **`district-parent`** — a `place/district` note none of whose
+ * 9. **`coverage.district-parent`** — a `place/district` note none of whose
  *    `data.parents` is a settlement or a region.
- * 10. **`affiliation-location`** — an affiliation needs a place seat or a
- *    nonempty place-valued range. Invalid references and places that reach no
- *    registered land are reported; political parents still contribute lands.
+ * 10. **`coverage.affiliation-location-*`** — an affiliation needs a place
+ *    seat or a nonempty place-valued range. A missing one is
+ *    `coverage.affiliation-location-required`, a seat or range entry that
+ *    resolves to no place is `coverage.affiliation-location-unresolved`, and
+ *    valid places that reach no registered land are
+ *    `coverage.affiliation-location-land`; political parents still contribute
+ *    lands.
+ *
+ * Each finding's `rule` is its stable `coverage.*` code, and each printed
+ * finding ends with that code in square brackets.
  */
 
 import fs from "node:fs";
@@ -335,7 +345,7 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
         }
     }
 
-    // 2. homed-being
+    // 2. coverage.homed-being
     const homed = new Set();
     for (const n of notes)
         if (n.fm.type === "being")
@@ -347,10 +357,14 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
         if (n.fm.type !== "place" || n.fm.subType !== "settlement") continue;
         if (wordCount(n.body) <= registry.rowMaxWords || homed.has(n.address)) continue;
         if (registry.homedBeingExceptions?.[n.address]) continue;
-        report(n, "homed-being", "settlement of summary depth has no being whose home it is");
+        report(
+            n,
+            "coverage.homed-being",
+            "settlement of summary depth has no being whose home it is",
+        );
     }
 
-    // 3. archetype-coverage
+    // 3. coverage.archetype-<archetype>
     const cast = new Map();
     for (const n of notes) {
         if (n.fm.type !== "scenario") continue;
@@ -386,7 +400,7 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
             if (summary(land).archetypes.has(archetype) || absent[archetype]) continue;
             report(
                 anchor,
-                "archetype-coverage",
+                `coverage.archetype-${archetype}`,
                 `land ${land} has no being of archetype ${archetype}`,
                 {},
                 [land],
@@ -394,7 +408,7 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
         }
     }
 
-    // 4. unpointed-child
+    // 4. coverage.unpointed-child
     for (const n of notes) {
         for (const parentRef of asList(n.fm.data?.parents)) {
             const parent = ref(parentRef, parentTypes(n.fm.type));
@@ -405,14 +419,14 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
             if (linked || named) continue;
             report(
                 n,
-                "unpointed-child",
+                "coverage.unpointed-child",
                 `parent ${parent.address} does not point to this note`,
                 where(n, "parents"),
             );
         }
     }
 
-    // 5. shared-governance
+    // 5. coverage.shared-governance
     const byGovernance = new Map();
     for (const n of notes) {
         const g = n.fm.data?.governance;
@@ -428,14 +442,14 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
             const others = group.filter((o) => o !== n).map((o) => o.address);
             report(
                 n,
-                "shared-governance",
+                "coverage.shared-governance",
                 `governance is identical to ${others.join(", ")}`,
                 where(n, "governance"),
             );
         }
     }
 
-    // 6. reciprocal-links
+    // 6. coverage.reciprocal-links
     for (const n of notes) {
         for (const key of ["borders", "routes"]) {
             for (const entry of asList(n.fm.data?.[key])) {
@@ -445,7 +459,7 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
                 if (back) continue;
                 report(
                     n,
-                    "reciprocal-links",
+                    "coverage.reciprocal-links",
                     `${key} lists ${target.address}, which does not list ${n.address} in ${key}`,
                     where(n, key, String(entry.to)),
                 );
@@ -453,7 +467,7 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
         }
     }
 
-    // 7. cast-resolves
+    // 7. coverage.cast-resolves
     const castKeys = { cast: ["being"], locations: ["place"], factions: ["affiliation"] };
     for (const n of notes) {
         if (n.fm.type !== "scenario") continue;
@@ -462,21 +476,21 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
                 if (ref(entry, types)) continue;
                 report(
                     n,
-                    "cast-resolves",
+                    "coverage.cast-resolves",
                     `${key} entry ${JSON.stringify(entry)} resolves to no ${types[0]} note`,
                     where(n, key, String(entry)),
                 );
             }
     }
 
-    // 8. unique-linked
+    // 8. coverage.unique-linked
     for (const n of notes) {
         if (n.fm.data?.unique !== true) continue;
         const links = linksOf(n).some((t) => t.fm.type === "place" || t.fm.type === "being");
-        if (!links) report(n, "unique-linked", "unique item links no place or being");
+        if (!links) report(n, "coverage.unique-linked", "unique item links no place or being");
     }
 
-    // 9. district-parent
+    // 9. coverage.district-parent
     for (const n of notes) {
         if (n.fm.type !== "place" || n.fm.subType !== "district") continue;
         const ok = asList(n.fm.data?.parents).some((p) => {
@@ -486,13 +500,13 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
         if (!ok)
             report(
                 n,
-                "district-parent",
+                "coverage.district-parent",
                 "district has no settlement or region among its parents",
                 where(n, "parents"),
             );
     }
 
-    // 10. affiliation-location
+    // 10. coverage.affiliation-location-*
     for (const n of notes) {
         if (n.fm.type !== "affiliation") continue;
         const key = n.fm.data?.seat ? "seat" : "range";
@@ -500,7 +514,7 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
         if (!places.length) {
             report(
                 n,
-                "affiliation-location",
+                "coverage.affiliation-location-required",
                 "seatless affiliation needs a nonempty data.range of places",
                 where(n, "seat"),
             );
@@ -512,7 +526,7 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
             valid = false;
             report(
                 n,
-                "affiliation-location",
+                "coverage.affiliation-location-unresolved",
                 `${key} entry ${JSON.stringify(place)} resolves to no place note`,
                 where(n, key, String(place)),
             );
@@ -520,7 +534,7 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
         if (valid && !n.lands.length)
             report(
                 n,
-                "affiliation-location",
+                "coverage.affiliation-location-land",
                 "affiliation's places reach no registered land",
                 where(n, key),
             );
