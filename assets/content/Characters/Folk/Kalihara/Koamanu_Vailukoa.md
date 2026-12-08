@@ -83,7 +83,7 @@ None. The Market-Warden answers to the town's delegates.
 
 ### Enemies
 
-- [[being-veitharikuet|Veithari Kuethori]]: a merchant-prince of Nalurithan, whose house Koamanu believes sends the buyers up the rivers.
+- [[being-veitharikuet|Veithari Kuithori]]: a merchant-prince of Nalurithan, whose house Koamanu believes sends the buyers up the rivers.
 
 ### Affiliations
 
@@ -92,5 +92,5 @@ None. The Market-Warden answers to the town's delegates.
 
 ## Plot Hooks
 
-1. _Sorinei · Order — The Buyers at the Bar._ The port Kaliharans who buy at the gravel bars carry household errands as their reason for walking the river paths. Koamanu wants to learn which houses of [[place-nalurithan|Nalurithan]] send them, and he wants it from someone the port does not know. [They are sent by the house of [[being-veitharikuet|Veithari Kuethori]], which pays them in foreign cloth that they trade on at Sorinei as their own.]{.secret}
+1. _Sorinei · Order — The Buyers at the Bar._ The port Kaliharans who buy at the gravel bars carry household errands as their reason for walking the river paths. Koamanu wants to learn which houses of [[place-nalurithan|Nalurithan]] send them, and he wants it from someone the port does not know. [They are sent by the house of [[being-veitharikuet|Veithari Kuithori]], which pays them in foreign cloth that they trade on at Sorinei as their own.]{.secret}
 2. _Sorinei · Tending — The White Stone of Kalaritha._ The tending-stone of [Kalaritha]{.name data-type="place/settlement"} has gone white, and the other lineages take its goods last. Koamanu wants to know whether any custodian has walked to the village since, and he wants someone to walk there and bring back what its households will say. [A custodian of Thal-ari said the Rite of Last Tending over the stone and none has come since. The households want no custodian; they want to be taken in their turn again on the gravel.]{.secret}

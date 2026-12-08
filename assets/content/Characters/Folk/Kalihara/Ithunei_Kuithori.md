@@ -1,9 +1,9 @@
 ---
 shortcode: ithuneikuetho
-name: {full: Ithunei Kuethori, en: [Keeper Ithunei]}
+name: {full: Ithunei Kuithori, en: [Keeper Ithunei]}
 type: being
 subType: npc
-description: "The Keeper of the Agreements of Thuari, a man of the Kuethori who holds the south-coast assembly's record word for word and recites its oldest agreement on the lake before each Dry-Turn."
+description: "The Keeper of the Agreements of Thuari, a man of the Kuithori who holds the south-coast assembly's record word for word and recites its oldest agreement on the lake before each Dry-Turn."
 tags: []
 data:
   icon: icon-person
@@ -38,19 +38,19 @@ data:
 
 # Appearance {#appearance}
 
-Ithunei Kuethori is a 63-year-old man who stands 5'10" tall with a light build. He has brown, wrinkled skin, gray hair worn long, and brown eyes in a long face. His fingers tap against his thumb as he recites, one agreement to a finger.
+Ithunei Kuithori is a 63-year-old man who stands 5'10" tall with a light build. He has brown, wrinkled skin, gray hair worn long, and brown eyes in a long face. His fingers tap against his thumb as he recites, one agreement to a finger.
 
 # Dossier {#dossier}
 
 **Age 63. Keeper of the Agreements of Thuari. Wants the record true, and the oldest agreement on the river heard whole.**
 
-Ithunei Kuethori is the Keeper of the Agreements of [[affiliation-thuari|Thuari]]. The assembly named him by agreement and keeps him until it names another. He holds every agreement word for word and recites it when it is questioned, and he is the one person in the hall the Kuethori and the Avothani both accept as exact.
+Ithunei Kuithori is the Keeper of the Agreements of [[affiliation-thuari|Thuari]]. The assembly named him by agreement and keeps him until it names another. He holds every agreement word for word and recites it when it is questioned, and he is the one person in the hall the Kuithori and the Avothani both accept as exact.
 
 ## Background
 
-He grew up beside the Kuethori river and was taught the agreements of the assembly by an old Keeper who had no children of her own. He is of the same lineage as the Elder who holds the sill, and the lineage's delegates have never asked him to take a side.
+He grew up beside the Kuithori river and was taught the agreements of the assembly by an old Keeper who had no children of her own. He is of the same lineage as the Elder who holds the sill, and the lineage's delegates have never asked him to take a side.
 
-The assembly's oldest agreement concerns the ferry at Runavao and the shares of the river's water between the Gap lineages and the south coast. He recites it at every Dry-Turn. Since the lake began to stand three hands above the Kuethori's marks, he has noticed the water-shares in it sound different, and he has not said so.
+The assembly's oldest agreement concerns the ferry at Runavao and the shares of the river's water between the Gap lineages and the south coast. He recites it at every Dry-Turn. Since the lake began to stand three hands above the Kuithori's marks, he has noticed the water-shares in it sound different, and he has not said so.
 
 ## Psyche
 
@@ -87,7 +87,7 @@ None.
 ### Affiliations
 
 - **[[affiliation-thuari|Thuari]]**: Ithunei is a Delegate and holds the office of Keeper of the Agreements.
-- **[[affiliation-kalihara|Kalihara]]**: he is an Islander of the lineage [[affiliation-lineagekuethori|Kuethori]].
+- **[[affiliation-kalihara|Kalihara]]**: he is an Islander of the lineage [[affiliation-lineagekuethori|Kuithori]].
 
 ## Plot Hooks
 

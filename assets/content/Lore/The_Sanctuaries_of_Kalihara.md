@@ -29,7 +29,7 @@ The lesser sanctuaries stand in their own country of the interior, each beside t
 | [[place-sulvaan\|The Warm]]                    | The silkan, alone             | The lineage Marivoal, which holds the Massif and keeps the boats                           |
 | [[place-windstones\|The Wind-Stones]]          | Custodians formed at Mirthaan | The lineages of the passes and the crest, who walk the stones with them                    |
 | [[place-telvaristone\|The Telvari Stone]]      | Custodians formed at Thal-ari | The Warden of the Approaches and the pilots of Telvari                                     |
-| [[place-stillwatersill\|The Still-Water Sill]] | Custodians of Mirthaan        | The lineage Kuethori, which holds the sill                                                 |
+| [[place-stillwatersill\|The Still-Water Sill]] | Custodians of Mirthaan        | The lineage Kuithori, which holds the sill                                                 |
 | [[lore-sarisul\|The tending-stones]]           | The lineage of each village   | The village's _kaan-vaar_ (working keeper), and on the terraces the custodians of Mirthaan |
 
 The custodians of [[place-windstones|the wind-stones]] winter at [[place-kuomethei|Kuomithei]], high on the southern crest, while [[lore-walksreckon|Deepwater]] closes the high paths. The custodians of dark works live there too, under the Keeper of the Failing Works, with no work left to tend and the count of the white ones to keep.

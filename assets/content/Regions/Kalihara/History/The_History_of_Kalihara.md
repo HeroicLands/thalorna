@@ -40,7 +40,7 @@ Works have ended of themselves for as long as the custodians have counted them. 
 
 On the coasts the current-stones begin to run intermittently in about 695, and the channels through the reefs shift from one year to the next. From about 712 foreign hulls make landfall without a pilot. In about 719 the fishing-stone of [[place-reithovani|Reithovani]] dies, the fish leave its reef, and the village stops speaking to Ilovanu ([[lore-klhrcurfalt|The Faltering of the Current-Stones]]).
 
-In the Bowl the lake rises above the marks the Kuethori read at the head of the Gap from about 670, and by about 692 it covers the lowest terraces of [[place-koathevoi|Koathivai]]. The Ring trembles during Veshvaan's Tenth-Year Walk in about 710, the first tremor in all the archive's length, and again during Mirthaan's Walk in about 719 ([[lore-klhrlakerise|The Rising of the Lake]]).
+In the Bowl the lake rises above the marks the Kuithori read at the head of the Gap from about 670, and by about 692 it covers the lowest terraces of [[place-koathevoi|Koathivai]]. The Ring trembles during Veshvaan's Tenth-Year Walk in about 710, the first tremor in all the archive's length, and again during Mirthaan's Walk in about 719 ([[lore-klhrlakerise|The Rising of the Lake]]).
 
 None of it is wear or damage. The substance of the works takes no harm from anything, and the custodians know the procedures and not the principles. A work going wrong gives no sign of how long it has, and the island that counts eighty centuries of keeping its gift cannot repair it.
 

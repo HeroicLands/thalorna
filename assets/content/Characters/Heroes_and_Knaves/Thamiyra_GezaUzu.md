@@ -508,7 +508,7 @@ No fighter
 
 - [[being-uqerakugz2|Uqeraku Gazemu]]: a wealthy master of works who values her as companion and equal and shields her from those who would use the old scandal.
 - [[being-themeritshl2|Themerit Shaluku]]: an aging widow and patron of the port who has taken Thamiyra as her protégée.
-- [[being-veitharikuet|Veithari Kuethori]]: a foreign merchant prince who visits on business and pays her for her company and for news of imperial politics.
+- [[being-veitharikuet|Veithari Kuithori]]: a foreign merchant prince who visits on business and pays her for her company and for news of imperial politics.
 - [[being-zentikhlmgth|Zenti Khelemu'Gathau]]: a High Scribe who drafts treaties and trade agreements and hires her to copy rare texts and talk philosophy.
 
 ### Enemies
@@ -537,7 +537,7 @@ The Informer in the Channel
 : One of the informants Zahura Anlaghet'Zaru pays to watch Thamiyra's house is pulled dead from a channel below the quays, and the Halzi'a of Anlagh-Zetun's men say she had him killed. She hires a party to find who did before the Harbor-Master's men come to her door.
 
 The Merchant Prince's Questions
-: Veithari Kuethori has begun asking Thamiyra what the Halzi'a of Gar-Anlaghet means to pay for the Bethuan grain, and Uqeraku Gazemu, who has heard of it, wants a party to learn what she is telling the foreigner.
+: Veithari Kuithori has begun asking Thamiyra what the Halzi'a of Gar-Anlaghet means to pay for the Bethuan grain, and Uqeraku Gazemu, who has heard of it, wants a party to learn what she is telling the foreigner.
 
 :::secret {title="The Merchant Prince's Questions"}
 Veithari sells what Thamiyra tells him to the factors of the Taruzelian houses who hold grain in the port and set their prices by what the Halzi'a can pay. She has guessed it, and has not stopped, because Veithari pays more than any patron in the city.

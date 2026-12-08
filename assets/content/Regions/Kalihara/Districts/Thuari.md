@@ -12,7 +12,7 @@ data:
   governance:
     model: consensus
     summary: >-
-      The southern district of the island, from the Kuethori Gap to the Southern Stair, governed from Siravao by an assembly of delegates from its lineage villages, market towns and hamlets, which settles a matter by agreement and commands no one; its Speaker presides for a year in the round of its towns and meets the other five Speakers at Stillwater.
+      The southern district of the island, from the Kuithori Gap to the Southern Stair, governed from Siravao by an assembly of delegates from its lineage villages, market towns and hamlets, which settles a matter by agreement and commands no one; its Speaker presides for a year in the round of its towns and meets the other five Speakers at Stillwater.
     ranks:
       - level: 0
         title: Severed
@@ -66,7 +66,7 @@ data:
       holder: its households
       population: {actual: 10000}
       market: regional
-      notes: "The ford and ferry town on the Kuethori river below the gorge, market of the Gap lineages and the ledge path."
+      notes: "The ford and ferry town on the Kuithori river below the gorge, market of the Gap lineages and the ledge path."
     - settlement: Thurinoa
       polity: affiliation-thuari
       location: place-kaliharargn
@@ -166,7 +166,7 @@ data:
       holder: the lineage Thuavanu
       population: {actual: 540}
       market: local
-      notes: "Swift Water. A village in the Kuethori Gap holding the swift water it is named for, the rapids of the gorge below the Kuethori. It fishes the pools and keeps the ledge path in repair. Its market is Runavao."
+      notes: "Swift Water. A village in the Kuithori Gap holding the swift water it is named for, the rapids of the gorge below the Kuithori. It fishes the pools and keeps the ledge path in repair. Its market is Runavao."
     - settlement: Thuarithal
       polity: affiliation-thuari
       location: place-klhrkthrgap
@@ -176,7 +176,7 @@ data:
       holder: the lineage Thuarithal
       population: {actual: 530}
       market: local
-      notes: "Swift Stream. A village in the Kuethori Gap holding the swift stream that comes down the gorge wall it is named for, and the few terraces it waters on the ledges. Its market is Runavao."
+      notes: "Swift Stream. A village in the Kuithori Gap holding the swift stream that comes down the gorge wall it is named for, and the few terraces it waters on the ledges. Its market is Runavao."
     - settlement: Thuaritha
       polity: affiliation-thuari
       location: place-klhrkthrgap
@@ -186,7 +186,7 @@ data:
       holder: the lineage Thuaritha
       population: {actual: 590}
       market: local
-      notes: "Swift River. A village in the Kuethori Gap holding a reach of the swift river where it leaves the gorge for the sea. It fishes the river and keeps the road down to the coast. Its market is Runavao."
+      notes: "Swift River. A village in the Kuithori Gap holding a reach of the swift river where it leaves the gorge for the sea. It fishes the river and keeps the road down to the coast. Its market is Runavao."
     - settlement: Thuakarun
       polity: affiliation-thuari
       location: place-klhrkthrgap
@@ -196,7 +196,7 @@ data:
       holder: the lineage Thuakarun
       population: {actual: 630}
       market: local
-      notes: "Swift Stone. A village in the Kuethori Gap holding the swift stone it is named for. Its households cut and dress stone for the terrace walls of the lineages round it. Its market is Runavao."
+      notes: "Swift Stone. A village in the Kuithori Gap holding the swift stone it is named for. Its households cut and dress stone for the terrace walls of the lineages round it. Its market is Runavao."
     - settlement: Naorithan
       polity: affiliation-thuari
       location: place-kaliharargn
@@ -367,7 +367,7 @@ sohl: {system: {commonSkills: [kalihrlng, valtarlng]}}
 
 ## Overview {#overview}
 
-Thuari (_thuari_, "the swift country", for its river) is one of the six districts of [[affiliation-kalihara|Kalihara]]. It holds the south-east and south coasts outside [[place-klhrring|the Ring]], [[place-klhrkthrgap|the Kuethori Gap]] and its river below [[place-stillwatersill|the Still-Water Sill]], [[place-klhrsthstr|the Southern Stair]] from the valley behind [[place-vashuran|Vashurán]] up to the crest, and the outer face of the southern Ring. It is steep country, river gorge and lagoon coast and terrace walls stepped up a ridge, and its people carry more on their backs than any other district's.
+Thuari (_thuari_, "the swift country", for its river) is one of the six districts of [[affiliation-kalihara|Kalihara]]. It holds the south-east and south coasts outside [[place-klhrring|the Ring]], [[place-klhrkthrgap|the Kuithori Gap]] and its river below [[place-stillwatersill|the Still-Water Sill]], [[place-klhrsthstr|the Southern Stair]] from the valley behind [[place-vashuran|Vashurán]] up to the crest, and the outer face of the southern Ring. It is steep country, river gorge and lagoon coast and terrace walls stepped up a ridge, and its people carry more on their backs than any other district's.
 
 The district is its villages: the lineage villages of the gorge, the stair, the crest paths and the lagoons, six market towns, and the hamlets and farms around every town. Its assembly meets on the terraced court of [[place-siravao|Siravao]]. Vashurán stands inside its country and outside the district, as the ports do, and so does the custodial seat at [[place-kuomethei|Kuomithei]] on the southern crest, where the custodians of the dark works keep their count. The [Kuomanei]{.name data-type="affiliation/lineage"}, who hold that village and keep the crest paths, send their delegate to the assembly as every lineage of the district does.
 
@@ -383,7 +383,7 @@ The Speaker of the District presides, carries the assembly's agreements to the o
 
 The failing of the wind-stones shows plainest over Thuari. West of the head of the stair one stone on the southern crest stands bone-white and dead, another works badly, and storms come over the crest whole and come ashore harder on the south coast. The storm-watchers of [Thurinoa]{.name data-type="place/settlement"} keep a tally of them, and the tally grows. The [Kuomanei]{.name data-type="affiliation/lineage"}, who keep the crest paths of the south, have lost terrace walls in Deepwater that stood a hundred years. The assembly has agreed that every town of the district sends labor up the crest after Deepwater until the walls stand again, and the [Avothani]{.name data-type="affiliation/lineage"} rebuild the stair in the same weeks, as their households always have.
 
-[[affiliation-lineagekuethori|The Kuethori]] hold the sill at the head of the Gap, and the lake behind it stands three hands above their marks. The assembly can share labor and grain; it has no say over a work, and the Kuethori argue among themselves whether a live work can be given up. The lake's rise is a matter of two districts, because the drowned terraces lie in [[affiliation-kulanoa|Kulanoa]], and Thuari's Speaker carries it to the Meeting of Speakers.
+[[affiliation-lineagekuethori|The Kuithori]] hold the sill at the head of the Gap, and the lake behind it stands three hands above their marks. The assembly can share labor and grain; it has no say over a work, and the Kuithori argue among themselves whether a live work can be given up. The lake's rise is a matter of two districts, because the drowned terraces lie in [[affiliation-kulanoa|Kulanoa]], and Thuari's Speaker carries it to the Meeting of Speakers.
 
 ## The Market Towns {#holdings}
 
@@ -393,7 +393,7 @@ Each market town is larger than any village and belongs to no lineage; its house
 : in the valley behind Vashurán at the foot of the Southern Stair, where the stair lineages bring their loads down to market; the seat of the assembly
 
 [Runavao]{.name data-type="place/settlement"}
-: the ford and ferry town on the Kuethori river below the gorge, market of the Gap lineages and the ledge path; the market of [[place-kuethori|Kuethori]]
+: the ford and ferry town on the Kuithori river below the gorge, market of the Gap lineages and the ledge path; the market of [[place-kuethori|Kuithori]]
 
 [Thurinoa]{.name data-type="place/settlement"}
 : on the south coast west of Vashurán, where storms come ashore hardest and the storm-watchers keep their tally
@@ -411,7 +411,7 @@ Most of Thuari's people live in hamlets and farms no list names. The district co
 
 ## History {#history}
 
-Thuari's history is what its Keeper of the Agreements recites: every agreement the assembly has made, word for word, each with the town whose year it was. Many of the oldest concern the stair. The Keeper recites the shares of labor the towns have sent up the walls after Deepwater since before the oldest Speaker anyone can name, and the ferry tolls of the Kuethori river that the assembly fixed at Runavao. The storm-watchers' tally at Thurinoa begins with the death of the wind-stone west of the stair.
+Thuari's history is what its Keeper of the Agreements recites: every agreement the assembly has made, word for word, each with the town whose year it was. Many of the oldest concern the stair. The Keeper recites the shares of labor the towns have sent up the walls after Deepwater since before the oldest Speaker anyone can name, and the ferry tolls of the Kuithori river that the assembly fixed at Runavao. The storm-watchers' tally at Thurinoa begins with the death of the wind-stone west of the stair.
 
 ## Relations {#relations}
 
@@ -425,10 +425,10 @@ Thuari is [[affiliation-kalihara|Kalihara]]'s and answers to the Council through
 [[place-siravao|Siravao]]
 : the district's seat
 
-[[place-klhrsthstr|The Southern Stair]] and [[place-klhrkthrgap|the Kuethori Gap]]
+[[place-klhrsthstr|The Southern Stair]] and [[place-klhrkthrgap|the Kuithori Gap]]
 : the road and the gorge the district holds
 
-[[affiliation-lineagekuethori|The Lineage Kuethori]] and [[place-kuethori|Kuethori]]
+[[affiliation-lineagekuethori|The Lineage Kuithori]] and [[place-kuethori|Kuithori]]
 : the holders of the Gap and their village
 
 [[place-vashuran|Vashurán]] and [[place-kuomethei|Kuomithei]]

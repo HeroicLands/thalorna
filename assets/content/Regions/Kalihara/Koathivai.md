@@ -39,7 +39,7 @@ The assembly decides what the lineages share: the paths on the walls, the market
 
 ## The Failing {#present}
 
-The lake has risen over the lowest terraces of Koathivai, and their walls stand in the water. The oldest granary stands lowest of the halls and is damp at the base. The [[lore-walksreckon|Wet-Turn]] also falls less evenly than it did, and the terraces that depended on it for a steady flow carry less than they did. The Master has made the count of the loss, and the Elder of the lineage has made another, and the two do not agree on the reason. The work at the head of [[place-klhrkthrgap|the Kuethori Gap]], which the Kuethori hold keeps the lake to its level, is gray and gives under the hand as it always has, and the [Rite of Last Tending]{.name data-type="lore/custom"}, which the custodians keep for dark works, has not been performed on it.
+The lake has risen over the lowest terraces of Koathivai, and their walls stand in the water. The oldest granary stands lowest of the halls and is damp at the base. The [[lore-walksreckon|Wet-Turn]] also falls less evenly than it did, and the terraces that depended on it for a steady flow carry less than they did. The Master has made the count of the loss, and the Elder of the lineage has made another, and the two do not agree on the reason. The work at the head of [[place-klhrkthrgap|the Kuithori Gap]], which the Kuithori hold keeps the lake to its level, is gray and gives under the hand as it always has, and the [Rite of Last Tending]{.name data-type="lore/custom"}, which the custodians keep for dark works, has not been performed on it.
 
 The drowned households bring the loss to the granary court. Their walls are under water and their terraces are their part of the Whole, and they have asked Kulanoa's assembly for labor to cut new walls higher up the valleys, on ground that other households of the lineage already hold. The households above speak against giving up ground they work, and the assembly cannot agree over a standing objection. The same households want the Elder's count of the loss spoken at the Recitation at Vaanari and not the Master's, and the Speaker of Kulanoa means to ask the Meeting of Speakers at [[place-ithorianu|Ithorinu]] for grain from the districts whose terraces held.
 
@@ -59,7 +59,7 @@ The town is a day along the shore from [[place-ithorianu|Ithorinu]] by the paths
 [[place-klhrestrrc|The Eastern Terraces]]
 : the country the town holds
 
-[[place-klhrkthrgap|The Kuethori Gap]]
+[[place-klhrkthrgap|The Kuithori Gap]]
 : where the lake runs out
 
 [[place-mirthaan|Mirthaan]]

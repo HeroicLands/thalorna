@@ -45,7 +45,7 @@ The mountains themselves have stirred. The Ring has trembled in each of the last
 [[place-klhrcldpss|The Cloud Pass]], [[place-klhrwstsddl|the Western Saddle]] and [[place-klhrsthstr|the Southern Stair]]
 : the three passes over the Ring
 
-[[place-klhrkthrgap|The Kuethori Gap]]
+[[place-klhrkthrgap|The Kuithori Gap]]
 : the one break in the Ring
 
 [[place-thalari|Thal-ari]]

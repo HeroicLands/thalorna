@@ -53,7 +53,7 @@ Thulianei Koathivai presides over the assembly of [[affiliation-kulanoa|Kulanoa]
 
 She grew up in the [Koathivai]{.name data-type="affiliation/lineage"} granaries, where the lake reaches the foot of the lowest hall. She learned the oldest granary's count from the keeper before her and has kept it herself in four turnings of rising water.
 
-The lake is taking Kulanoa's terraces from below and the storms are taking its walls from above. The water stands three hands above the Kuethori's marks, and the lowest terraces of Koathivai stand in it. The Master of the Terraces and the Elder of her own lineage have each counted the loss and do not agree on its cause, and she has heard both counts and settled neither.
+The lake is taking Kulanoa's terraces from below and the storms are taking its walls from above. The water stands three hands above the Kuithori's marks, and the lowest terraces of Koathivai stand in it. The Master of the Terraces and the Elder of her own lineage have each counted the loss and do not agree on its cause, and she has heard both counts and settled neither.
 
 ## Psyche
 

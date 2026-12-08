@@ -517,7 +517,7 @@ sohl: {system: {commonSkills: [kalihrlng, valtarlng]}}
 
 ## Overview {#overview}
 
-Kulanoa (_kulanoa_, "the shore where the water turns") is one of the six districts of [[affiliation-kalihara|Kalihara]]. It holds the southern reach of [[place-klhrestrrc|the Eastern Terraces]] and the southern shore of [[place-klhrlake|the Bowl Lake]], where the lake's water turns toward [[place-klhrkthrgap|the Kuethori Gap]]; the inner face of the southern Ring, where the storms come over the crest whole; and the Bowl head of [[place-klhrsthstr|the Southern Stair]]. Much of the food the interior eats is grown on its terraces, and the granaries that feed the interior stand in its seat.
+Kulanoa (_kulanoa_, "the shore where the water turns") is one of the six districts of [[affiliation-kalihara|Kalihara]]. It holds the southern reach of [[place-klhrestrrc|the Eastern Terraces]] and the southern shore of [[place-klhrlake|the Bowl Lake]], where the lake's water turns toward [[place-klhrkthrgap|the Kuithori Gap]]; the inner face of the southern Ring, where the storms come over the crest whole; and the Bowl head of [[place-klhrsthstr|the Southern Stair]]. Much of the food the interior eats is grown on its terraces, and the granaries that feed the interior stand in its seat.
 
 The district is its villages: the lineage villages of the terraces, the southern shore and the Ring's inner face, six market towns, and the hamlets and farms around every town. Its assembly meets in the granary court of [[place-koathevoi|Koathivai]]. The Master of the Terraces keeps house in the same town as an officer of the Council, answering for all the terraces of the island, and holds no seat in the assembly; the assembly hears the Master's count as it hears anyone's.
 
@@ -531,11 +531,11 @@ The Speaker of the District presides, carries the assembly's agreements to the o
 
 ## Current Situation {#present}
 
-The lake is taking Kulanoa's terraces from below and the storms are taking its walls from above. The water stands three hands above the Kuethori's marks, the lowest terraces of Koathivai stand in it, and the oldest granary, lowest of the halls, is damp at the base. The lineages of Noloa read the rise on their landing steps, and each turning the assembly hears where it has reached. The Master of the Terraces and the Elder of the [Koathivai]{.name data-type="affiliation/lineage"} have each counted the loss and do not agree on its cause, and the assembly has heard both counts and settled neither.
+The lake is taking Kulanoa's terraces from below and the storms are taking its walls from above. The water stands three hands above the Kuithori's marks, the lowest terraces of Koathivai stand in it, and the oldest granary, lowest of the halls, is damp at the base. The lineages of Noloa read the rise on their landing steps, and each turning the assembly hears where it has reached. The Master of the Terraces and the Elder of the [Koathivai]{.name data-type="affiliation/lineage"} have each counted the loss and do not agree on its cause, and the assembly has heard both counts and settled neither.
 
 Under the southern crest the storms come over whole, and [Soravari]{.name data-type="place/settlement"} sends labor up the walls after each one. The assembly has agreed that the shore towns, whose own walls stand, send labor to Soravari's villages when Deepwater ends and the paths open; and it has agreed that the households of the drowned terraces take a share of the common granaries until they have ground again.
 
-The work that the Kuethori hold keeps the lake to its level stands at the head of the Gap, and the lineage that holds it is in [[affiliation-thuari|Thuari]]. Kulanoa's Speaker brings the lake to the Meeting of Speakers each Stillwater, and the assembly has no say over the work itself.
+The work that the Kuithori hold keeps the lake to its level stands at the head of the Gap, and the lineage that holds it is in [[affiliation-thuari|Thuari]]. Kulanoa's Speaker brings the lake to the Meeting of Speakers each Stillwater, and the assembly has no say over the work itself.
 
 ## The Market Towns {#holdings}
 
@@ -563,7 +563,7 @@ Most of Kulanoa's people live in hamlets and farms no list names. The district c
 
 ## History {#history}
 
-Kulanoa's history is what its Keeper of the Agreements recites: every agreement the assembly has made, word for word, each with the town whose year it was. The oldest divide the terraces' water between lineages and set the shares each village puts into the common granaries. In every agreement the Keeper recites, the lake stands at the Kuethori's marks until the last Walks, and the first agreement that speaks of drowned terraces is one the oldest delegates remember being made.
+Kulanoa's history is what its Keeper of the Agreements recites: every agreement the assembly has made, word for word, each with the town whose year it was. The oldest divide the terraces' water between lineages and set the shares each village puts into the common granaries. In every agreement the Keeper recites, the lake stands at the Kuithori's marks until the last Walks, and the first agreement that speaks of drowned terraces is one the oldest delegates remember being made.
 
 ## Relations {#relations}
 
@@ -580,5 +580,5 @@ Kulanoa is [[affiliation-kalihara|Kalihara]]'s and answers to the Council throug
 [[place-klhrestrrc|The Eastern Terraces]] and [[place-klhrlake|the Bowl Lake]]
 : the terraces and the shore it holds
 
-[[place-klhrkthrgap|The Kuethori Gap]] and [[place-stillwatersill|the Still-Water Sill]]
+[[place-klhrkthrgap|The Kuithori Gap]] and [[place-stillwatersill|the Still-Water Sill]]
 : where the lake runs out, and the work at its head

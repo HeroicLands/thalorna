@@ -53,7 +53,7 @@ data:
   packFolder: adventureskalihara
 ---
 
-[[affiliation-kalihara|Kalihara]] has never had a war and has faced inward, by its own count, for nearly a hundred centuries, and the works it inherited are failing in front of it. Every lineage whose stone has gone white sees it go, and every pilot who recuts a tally-cord feels the water change under the boat. This frame runs from the day a foreign hull lies off [[place-telvari|Telvari]] and no pilot comes, through the quay at [[place-ilovanu|Ilovanu]], the gate of [[place-klhrcldpss|The Cloud Pass]], the lake at [[place-klhrkthrgap|The Kuethori Gap]], the crest at [[place-kuomethei|Kuomithei]] and the sanctuary on [[place-klhrmassif|The Massif]], to the season the Council must decide what it tells the island and the world. Nothing in it mends a work, and every body on the island wants something different from the failing.
+[[affiliation-kalihara|Kalihara]] has never had a war and has faced inward, by its own count, for nearly a hundred centuries, and the works it inherited are failing in front of it. Every lineage whose stone has gone white sees it go, and every pilot who recuts a tally-cord feels the water change under the boat. This frame runs from the day a foreign hull lies off [[place-telvari|Telvari]] and no pilot comes, through the quay at [[place-ilovanu|Ilovanu]], the gate of [[place-klhrcldpss|The Cloud Pass]], the lake at [[place-klhrkthrgap|The Kuithori Gap]], the crest at [[place-kuomethei|Kuomithei]] and the sanctuary on [[place-klhrmassif|The Massif]], to the season the Council must decide what it tells the island and the world. Nothing in it mends a work, and every body on the island wants something different from the failing.
 
 ## The Situation and the Stakes {#the-situation}
 
@@ -95,11 +95,11 @@ The stakes are what the Council tells the island and the quay, whether the door 
 [[being-kulaneiavolut|Kulanei Avoluthei]], Elder of the Avoluthei
 : He holds the gate at [[place-avoluthei|Avoluthei]], keeps it shut a little longer each year, and lays the failing at the door of the ports.
 
-[[being-avaelithkueth|Avaelith Kuethori]], Elder of the Kuethori
+[[being-avaelithkueth|Availith Kuithori]], Elder of the Kuithori
 : She holds the Gap and the work across its river, and she has said she will treat with anyone who can say what the lake will do.
 
 [[being-luoritheiluak|Luorithei Luakovan]], the Convener of the Councils
-: A silkan of [[place-mirthaan|The Sanctuary of Mirthaan]] who calls the custodians' council that decides whether an inherited procedure may be adjusted, and refuses to call it for the work the Kuethori hold.
+: A silkan of [[place-mirthaan|The Sanctuary of Mirthaan]] who calls the custodians' council that decides whether an inherited procedure may be adjusted, and refuses to call it for the work the Kuithori hold.
 
 [[being-ithavaokoath|Ithavao Koathivai]], the Master of the Terraces
 : He answers for the terraces and the granaries of the interior, and his count of the drowned terraces lays the loss on the wind-stones and not on the lake.
@@ -117,7 +117,7 @@ The stakes are what the Council tells the island and the quay, whether the door 
 : The spring-stone of her village, [[place-narivothei|Narivothei]], has gone white and its spring runs muddy, and she wants the Council to answer the petition her Elder sent.
 
 The bodies
-: The Wardens, whose pilots are chosen from those the current-stones answer; the House of Factors and its three families; [[affiliation-lineagekuethori|The Lineage Kuethori]], who hold the Gap; [[affiliation-lineageavoluthei|The Lineage Avoluthei]], who hold the gate; [[affiliation-keepershouse|The Keeper's House]], the custodians of dark works at Kuomithei; and Marendos (master) [Velaro Thessan]{.name data-type="being/npc"}, a scholar in Ilovanu's quarter whose [[miscgear-thessansdiagrams|Thessan's Diagrams]] record a failing work from nearer than any outsider has stood.
+: The Wardens, whose pilots are chosen from those the current-stones answer; the House of Factors and its three families; [[affiliation-lineagekuethori|The Lineage Kuithori]], who hold the Gap; [[affiliation-lineageavoluthei|The Lineage Avoluthei]], who hold the gate; [[affiliation-keepershouse|The Keeper's House]], the custodians of dark works at Kuomithei; and Marendos (master) [Velaro Thessan]{.name data-type="being/npc"}, a scholar in Ilovanu's quarter whose [[miscgear-thessansdiagrams|Thessan's Diagrams]] record a failing work from nearer than any outsider has stood.
 
 ## The Arcs
 
@@ -126,7 +126,7 @@ The frame follows the failing from the door inward, and each arc turns one stran
 1. **The stone lifted.** [[scenario-klhrdvntrs|Kalihara Adventures]]{.show} opens the frame off Telvari. The pilots' households have lost [[miscgear-telvaristoneheld|The Telvari Stone's Held Stone]], no pilot comes out to the anchored hulls, and the party's master means to go in without one.
 2. **The quay.** At Ilovanu the House wants the pilots' fees lowered and the Warden wants them kept, and both want the party to learn what the other will say before the Council sits. The Harbor-Warden holds cargo for inquiry, a dock-hand answered by a current-stone he has never seen asks to be put on the pilots' roll, and a foreign master asks a question the Council has never been asked. In the quarter Thessan has a buyer for his diagrams, the Sílhari Circle has a better offer, and the Wardens have a boat. At the back of the quarter [[place-klhrdryroom|the Dry Room]], a work the House lets by the day, opens for fewer factors every Walk, and its custodian has begun to count them.
 3. **The gate.** An outsider is almost never admitted inland, and the rare one who is goes through the Cloud Pass under [[miscgear-cloudpassblindfold|A Blindfold of the Cloud Pass]]. The custodians have given leave for one outsider to be walked in, and Kulanei, who blames the ports for the failing, chooses who leads the walk. A Counter of the White has been turned back at the same gate.
-4. **The Gap.** At [[place-kuethori|Kuethori]] the work the lineage holds drifts, and only a bondservant of the lineage feels it. The Kuethori have begun to tend it at an hour the procedure does not name, the Convener wants to know whether they have changed anything, and the Master of the Terraces and the Elder of Koathivai bring the Convener two counts of the drowned terraces that give different reasons. [[scenario-hourunnamed|The Hour Not Named]]{.show} plays this arc.
+4. **The Gap.** At [[place-kuethori|Kuithori]] the work the lineage holds drifts, and only a bondservant of the lineage feels it. The Kuithori have begun to tend it at an hour the procedure does not name, the Convener wants to know whether they have changed anything, and the Master of the Terraces and the Elder of Koathivai bring the Convener two counts of the drowned terraces that give different reasons. [[scenario-hourunnamed|The Hour Not Named]]{.show} plays this arc.
 5. **The crest.** At Kuomithei every hillside round the village has come down at least once in the rains and the slope under its grove-stone has not, and the Master of the Terraces wants to know why. The Keeper's House keeps its count there.
 6. **The Massif.** On the Massif a bondservant who rows the silkan across the lake says the Warm answers him and stands at the foot of the summit path at dawn, and a kaan-sili's fresh drawing of a work's warm patches does not lie over the archive's oldest drawing of them. [[scenario-walksend|The Walk's End]]{.show} plays this arc at the close of Veshvaan's Tenth-Year Walk, on the floor of [[place-itharisari|Ithari-sari]].
 
@@ -143,7 +143,7 @@ The stone lifted comes first, because the frame begins at the door. The quay run
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
 - The House pays foreign captains to come in without a pilot, and the hulls keep landing on the eastern coast.
-- The lake stays high over the drowned terraces of Koathivai, and the Kuethori go on tending their work at an hour the procedure does not name.
+- The lake stays high over the drowned terraces of Koathivai, and the Kuithori go on tending their work at an hour the procedure does not name.
 - The Convener does not call the council for the work at the Gap, and the petition from Narivothei stays unanswered.
 - The Avoluthei keep the gate shut a little longer each year, and no outsider is walked inland.
 
@@ -196,7 +196,7 @@ This frame says nothing of what any work is for or who made the works. [[doc-ith
 [[being-kulaneiavolut|Kulanei Avoluthei]]
 : _The Band Asked For_ and _Dry Below the Pass_.
 
-[[being-avaelithkueth|Avaelith Kuethori]]
+[[being-avaelithkueth|Availith Kuithori]]
 : _The Elder Sends_ and _The Elder's Offer Answered_.
 
 [[being-luoritheiluak|Luorithei Luakovan]]
@@ -258,7 +258,7 @@ Arovail Theinuvail
 Kulanei Avoluthei
 : _The Stone Above the House_.
 
-Avaelith Kuethori
+Availith Kuithori
 : _Giving Up a Live Work_.
 
 Luorithei Luakovan
@@ -300,7 +300,7 @@ Irivail Luakovan
 ### The Frame's Own Seeds
 
 1. _Veshvaan · Tending — The Slab Nobody Recites._ A kaan-thari sent to take [[miscgear-archiverubbing|rubbings]] of the first records at [[place-veshvaan|Veshvaan]] finds a slab whose marks call up no recitation in any keeper living. The silkan want it entered as lost, and the kaan-thari wants it entered as unread.
-2. _Veshvaan · Council — The Boats at the Landing._ [[being-luoritheiluak|Luorithei Luakovan]], the Convener, has called a council of the custodians at [[place-veshvaan|Veshvaan]] on a procedure of [[place-klhrestrrc|The Eastern Terraces]], and the lineage [Marivoal]{.name data-type="affiliation/lineage"} holds the boats at the eastern landing until every custodian named has crossed. [[being-avaelithkueth|Avaelith Kuethori]], the Elder of the Kuethori, whose work the council will not hear, has come down to the landing and wants a boat.
+2. _Veshvaan · Council — The Boats at the Landing._ [[being-luoritheiluak|Luorithei Luakovan]], the Convener, has called a council of the custodians at [[place-veshvaan|Veshvaan]] on a procedure of [[place-klhrestrrc|The Eastern Terraces]], and the lineage [Marivoal]{.name data-type="affiliation/lineage"} holds the boats at the eastern landing until every custodian named has crossed. [[being-avaelithkueth|Availith Kuithori]], the Elder of the Kuithori, whose work the council will not hear, has come down to the landing and wants a boat.
 3. _Veshvaan · Abroad — A Rubbing for Sale._ [[miscgear-archiverubbing|A rubbing of an archive plaque]] has been offered to a foreign scholar in the quarter at Ilovanu, and a rubbing is the only form in which a slab leaves the archive at [[place-veshvaan|Veshvaan]]. The silkan want to know whose hand made it before it leaves the island.
 4. _Ithorinu · Tending — Rain on the Hills._ The Wet-Turn falls harder on the hills above [[place-ithorianu|Ithorinu]] than on its shore, and the town's gardens are the first on the lake to dry. The lineage wants a walker to mark through one Wet-Turn where the rain falls, so that it can ask the custodians of [[place-mirthaan|Mirthaan]] a question they cannot answer with the procedure.
 5. _Ithorinu · Order — The Water-Carrier Answered._ A bondservant who carries water to the record hall at [[place-ithorianu|Ithorinu]] is answered by [[place-windstones|a wind-stone]] of the Ring and feels it working badly. The lineage wants her quiet, and [[being-ithavaokoath|Ithavao Koathivai]], the Master of the Terraces, wants to hear what she feels.

@@ -50,5 +50,5 @@ The saddle joins two holdings that do not overlap. The Theinuvail bring a travel
 [[place-klhrdpfrst|The Deep Forest]]
 : the country at the foot of the inner face
 
-[[place-klhrcldpss|The Cloud Pass]], [[place-klhrsthstr|the Southern Stair]] and [[place-klhrkthrgap|the Kuethori Gap]]
+[[place-klhrcldpss|The Cloud Pass]], [[place-klhrsthstr|the Southern Stair]] and [[place-klhrkthrgap|the Kuithori Gap]]
 : the other ways through the Ring

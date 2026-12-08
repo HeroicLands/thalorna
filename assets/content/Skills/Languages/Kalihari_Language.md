@@ -5549,7 +5549,7 @@ data:
       source: {kind: coined}
       field: Ordinary life and speech
       concept: natural
-    - form: theiluori koruvei avaelith
+    - form: theiluori koruvei availith
       class: call
       gloss: hello; the established welcoming blessing bright canopy shelters the graceful one, cited as a whole greeting on arrival
       source: {kind: coined}
@@ -5923,7 +5923,7 @@ data:
     pattern: "{given} {lineage}"
     given:
       female:
-        - "Avaelith"
+        - "Availith"
         - "Kuithani"
         - "Makilua"
         - "Reithova"
@@ -6032,7 +6032,7 @@ data:
       - "Naothuri"
       - "Reiluvao"
       - "Avothani"
-      - "Kuethori"
+      - "Kuithori"
       - "Thavoali"
       - "Luanithei"
       - "Vailukoa"
@@ -6095,7 +6095,7 @@ data:
     - {name: Dusk Swift, tongue: translation}
     - {name: Elder of a Lineage, tongue: translation}
     - {name: Elder of Avoluthei, tongue: translation}
-    - {name: Elder of Kuethori, tongue: translation}
+    - {name: Elder of Kuithori, tongue: translation}
     - {name: Elder of the Circle, tongue: translation}
     - {name: Eldest Factor, tongue: translation}
     - {name: Ember Bloom, tongue: translation}
@@ -6141,7 +6141,7 @@ data:
     - {name: Koathivai, tongue: kalihari, kind: place}
     - {name: Koavanu, tongue: kalihari, built: [koa-, vanu-]}
     - {name: Kuathivil, tongue: kalihari, kind: byname}
-    - {name: Kuethori, tongue: kalihari, kind: place}
+    - {name: Kuithori, tongue: kalihari, kind: place}
     - {name: Kuomithei, tongue: kalihari, kind: place}
     - {name: Lay Kaliharan, tongue: translation}
     - {name: Leader of the Walk, tongue: translation}
@@ -6215,11 +6215,11 @@ data:
     - {name: The House of the Failing Works, tongue: translation}
     - {name: The Ithari, tongue: translation}
     - {name: The Keeper's House, tongue: translation}
-    - {name: The Kuethori, tongue: translation}
-    - {name: The Kuethori Gap, tongue: translation}
+    - {name: The Kuithori, tongue: translation}
+    - {name: The Kuithori Gap, tongue: translation}
     - {name: The Lake, tongue: translation}
     - {name: The Lineage Avoluthei, tongue: translation}
-    - {name: The Lineage Kuethori, tongue: translation}
+    - {name: The Lineage Kuithori, tongue: translation}
     - {name: The Living Whole, tongue: translation}
     - {name: The Massif, tongue: translation}
     - {name: The Merchant Councils of Ilovanu, tongue: translation}
@@ -6267,7 +6267,7 @@ data:
     - {name: Lord Makithua, tongue: translation}
     - {name: Navathei Koathivai, tongue: kalihari, kind: given}
     - {name: Guild Master Navathei, tongue: translation}
-    - {name: Veithari Kuethori, tongue: kalihari, kind: given}
+    - {name: Veithari Kuithori, tongue: kalihari, kind: given}
     - {name: Marithoa, tongue: kalihari, kind: byname}
     - {name: Luothivei Ithorinu, tongue: kalihari, kind: given}
     - {name: Kithivori Marithoa, tongue: kalihari, kind: given}
@@ -6661,7 +6661,7 @@ This word order allows the verbal action to establish context before introducing
 
 Verbs do not change. Temporal reference comes from context or optional adverbs.
 
-Example: _Kuethori rithan_ = "The swift current flows"
+Example: _Kuithori rithan_ = "The swift current flows"
 
 ### Nouns and Possession
 
@@ -6808,7 +6808,7 @@ _Thuvalei ni thaarei_ advises going. _Thuvuroa_ is optional: permitted and not
 required. _Thuvari mi vi_ gives you leave for the thing already spoken of;
 _thuvurei mi vi_ forbids it.
 
-The old blessing _theiluori koruvei avaelith_ welcomes an arrival and is said
+The old blessing _theiluori koruvei availith_ welcomes an arrival and is said
 whole. _Silaroa a vi_ wishes safety at parting. _Laru savarei vi ni_ is “help
 me, please”. A request has no imperative ending: _laru_ opens it as a courtesy.
 _Larovei ni vi_ thanks you; _san miralo_ answers thanks with “no debt”, the
@@ -6850,16 +6850,16 @@ A trader from Ilovanu sounds practical and modern beside an interior elder, whos
 
 ## Sample Phrases
 
-_Kuethori rithan ithavanu-ia_
+_Kuithori rithan ithavanu-ia_
 : "The swift current flows from still water" (poetic observation about origins)
 
 _Marivoal koathei nailithuri_
 : "Warm stone speaks to tall ferns" (metaphorical communication)
 
-_Theiluori koruvei avaelith_
+_Theiluori koruvei availith_
 : "Bright canopy shelters the graceful one" (blessing or welcome)
 
-_Ithavanu rithan avaelith koamanu_
+_Ithavanu rithan availith koamanu_
 : "Still water flows to shelter the deep root" (wisdom or philosophical statement)
 
 _Naoluvithei korivani_
@@ -6892,7 +6892,7 @@ _Kulanei_
 _Makithua_
 : "Great stone" (stability, strength)
 
-_Avaelith_
+_Availith_
 : "High shelter" (protection, grace)
 
 Parents often name children to reflect circumstances of birth:
@@ -6961,11 +6961,11 @@ Ithavao Kulanei Makithua Reivano Thavokai Anorivei Luathin Veithari Koamanu Iriv
 
 ### Female Given Names
 
-Avaelith Kuithani Makilua Reithova Thailani Inovari Luavithei Koathini Vailuani Oritheia Nailuvao Maithori Thaikunei Avolitha Reithani Kuivalei Ithavori Naomithei Tharivoa Luanithei Korivani Mailithoa Veithunai Arovithei Thulianei Ilavoani Reithunoa Naithivari Kuomithei Thavailith Luorithei Ithailani Marivotha Theivoanei Koaluithei Avunithoa Reithovani Naoluvithei Olathivei Thavikunei Thunovali Kuailithei Maithivoa Thovuanei Aneithovai Vaokithei Reithavoni Luothivei Navothani Kithivori
+Availith Kuithani Makilua Reithova Thailani Inovari Luavithei Koathini Vailuani Oritheia Nailuvao Maithori Thaikunei Avolitha Reithani Kuivalei Ithavori Naomithei Tharivoa Luanithei Korivani Mailithoa Veithunai Arovithei Thulianei Ilavoani Reithunoa Naithivari Kuomithei Thavailith Luorithei Ithailani Marivotha Theivoanei Koaluithei Avunithoa Reithovani Naoluvithei Olathivei Thavikunei Thunovali Kuailithei Maithivoa Thovuanei Aneithovai Vaokithei Reithavoni Luothivei Navothani Kithivori
 
 ### Lineage Names
 
-Ithavanu—"still water" Koamanei—"deep root" Theiluori—"bright canopy" Marivoal—"warm stone" Naothuri—"green wind" Reiluvao—"old vine" Avothani—"high ridge" Kuethori—"swift current" Thavoali—"broad leaf" Luanithei—"dawn fire" Vailukoa—"coral shore" Ithorinu—"rain song" Koathivai—"dark soil" Theinuvail—"silver mist" Marithoa—"river bend" Nailithuri—"tall fern" Reikovail—"red earth" Avoluthei—"cloud pass" Kuomanei—"sleeping mountain" Thavurithei—"tide pool" Luakovan—"sun path" Ithivanoa—"mossy stone" Koaluthei—"thunder root" Narivothei—"clear spring" Maithukoa—"wild orchid" Theilavori—"wet season" Reithovani—"black sand" Avonithei—"star current" Kuathivil—"deep forest" Thavunithei—"bird call"
+Ithavanu—"still water" Koamanei—"deep root" Theiluori—"bright canopy" Marivoal—"warm stone" Naothuri—"green wind" Reiluvao—"old vine" Avothani—"high ridge" Kuithori—"swift current" Thavoali—"broad leaf" Luanithei—"dawn fire" Vailukoa—"coral shore" Ithorinu—"rain song" Koathivai—"dark soil" Theinuvail—"silver mist" Marithoa—"river bend" Nailithuri—"tall fern" Reikovail—"red earth" Avoluthei—"cloud pass" Kuomanei—"sleeping mountain" Thavurithei—"tide pool" Luakovan—"sun path" Ithivanoa—"mossy stone" Koaluthei—"thunder root" Narivothei—"clear spring" Maithukoa—"wild orchid" Theilavori—"wet season" Reithovani—"black sand" Avonithei—"star current" Kuathivil—"deep forest" Thavunithei—"bird call"
 
 ## Kalihari Lexicon {#lexicon}
 

@@ -91,7 +91,7 @@ The knot is held.
 Thovunei Naothuri./
 Formed at Mirthaan. Raised to kaan-vaar at Wet-Turn, in the seven hundred and eighty-ninth Walk./
 He held the stones of the lake shore below the sanctuary./
-He is held for this: in every Dry-Turn of his watch the lake stood at the Kuethori's marks,/
+He is held for this: in every Dry-Turn of his watch the lake stood at the Kuithori's marks,/
 and he held the count of it, Dry-Turn by Dry-Turn, and the count did not move./
 He received the holding from Ithavori Koamanei.
 
@@ -310,7 +310,7 @@ vaarei narei valithoa.
 thovunei naothuri./
 sirulei mi ir mirthaan. saruelei manei mi a kaan-vaar ir loraroa vanurei, ir tavunao ir surarei unoroa unarua naei unoro unarei naei unora./
 vaarei mi sari-sul ia vanuroa ia vanuaro naruvoa mirthaan./
-vaarei narei mi mirei sai. ir loraroa noravei lo larui vaarari ia mi, vaei vanuaro ir silunao ia kuethori,/
+vaarei narei mi mirei sai. ir loraroa noravei lo larui vaarari ia mi, vaei vanuaro ir silunao ia kuithori,/
 naei vaarei mi soraloa ia mi, ir loraroa noravei seraei, naei nu tarorei soraloa./
 mirarei ithavori koamanei vaarari a mi.
 

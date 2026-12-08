@@ -51,7 +51,7 @@ Aneithovai Koathivai is the Voice of the Works for [[affiliation-kulanoa|Kulanoa
 
 ## Background
 
-She tends the works of the terraces at [[place-koathevoi|Koathivai]], the tending-stones of the shore walls, by the procedures handed down, and she knows the drains the lineage has cut beside them. The water now stands three hands above the Kuethori's marks, and the lowest terraces of her own lineage lie in it. She has performed the tending-acts to the letter every season and has been asked whether they still serve.
+She tends the works of the terraces at [[place-koathevoi|Koathivai]], the tending-stones of the shore walls, by the procedures handed down, and she knows the drains the lineage has cut beside them. The water now stands three hands above the Kuithori's marks, and the lowest terraces of her own lineage lie in it. She has performed the tending-acts to the letter every season and has been asked whether they still serve.
 
 ## Psyche
 

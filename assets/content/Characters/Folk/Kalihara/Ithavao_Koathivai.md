@@ -56,7 +56,7 @@ Ithavao Koathivai is the Master of the Terraces, the office of [[affiliation-kal
 
 He was born into the lineage [Koathivai]{.name data-type="affiliation/lineage"} that holds the largest share of [[place-klhrestrrc|the Eastern Terraces]], and he kept his household's walls before he kept anyone else's. He became Master because he could say, valley by valley, what each granary held and what each terrace would bear, and he has never lost the habit of walking the walls himself.
 
-The lake has risen over the lowest terraces of Koathivai, and the oldest granary, which stands lowest of the halls, is damp at the base. The [Wet-Turn]{.name data-type="lore/calendar"} falls less evenly than it did. Ithavao has made his count of the loss and the Elder of the lineage has made another, and the two do not agree on the reason: his puts it on the wind-stones of the crest, which he holds let the rain fall in the forest instead of on the terraces, and the Elder's puts it on the lake and the work at the head of [[place-klhrkthrgap|the Kuethori Gap]].
+The lake has risen over the lowest terraces of Koathivai, and the oldest granary, which stands lowest of the halls, is damp at the base. The [Wet-Turn]{.name data-type="lore/calendar"} falls less evenly than it did. Ithavao has made his count of the loss and the Elder of the lineage has made another, and the two do not agree on the reason: his puts it on the wind-stones of the crest, which he holds let the rain fall in the forest instead of on the terraces, and the Elder's puts it on the lake and the work at the head of [[place-klhrkthrgap|the Kuithori Gap]].
 
 ## Psyche
 

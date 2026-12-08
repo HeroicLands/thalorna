@@ -53,7 +53,7 @@ The road joins the two parties to that quarrel. Ilovanu and [[affiliation-housef
 [[place-ilovanu|Ilovanu]]
 : the port below the outer face
 
-[[place-klhrwstsddl|The Western Saddle]], [[place-klhrsthstr|the Southern Stair]] and [[place-klhrkthrgap|the Kuethori Gap]]
+[[place-klhrwstsddl|The Western Saddle]], [[place-klhrsthstr|the Southern Stair]] and [[place-klhrkthrgap|the Kuithori Gap]]
 : the other ways through the Ring
 
 [[place-avoluthei|Avoluthei]]

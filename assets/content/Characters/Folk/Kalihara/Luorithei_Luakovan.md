@@ -3,7 +3,7 @@ shortcode: luoritheiluak
 name: {full: Luorithei Luakovan, en: [Convener Luorithei]}
 type: being
 subType: npc
-description: "A silkan of Mirthaan and the Convener of the Councils, who calls the custodians' council that decides whether an inherited procedure may be adjusted, and refuses to call it for the work the Kuethori hold keeps the lake."
+description: "A silkan of Mirthaan and the Convener of the Councils, who calls the custodians' council that decides whether an inherited procedure may be adjusted, and refuses to call it for the work the Kuithori hold keeps the lake."
 tags: []
 data:
   icon: icon-person
@@ -52,13 +52,13 @@ Luorithei Luakovan is a 74-year-old woman who stands 5'3" tall with a light buil
 
 **Age 74. Convener of the Councils. Wants no inherited procedure changed until she is certain the old one has failed.**
 
-Luorithei Luakovan is a silkan of the [Ithakan]{.name data-type="affiliation/order"} and holds the office of Convener of the Councils: she calls the council of custodians that decides whether an inherited procedure of [[affiliation-tharivaan|Thári-vaan]] may be adjusted in the face of a failing work. She lives at [[place-mirthaan|Mirthaan]], the sanctuary of the eastern river valleys that trains the custodians of the terraces, the wind-stones and the work at the head of [[place-klhrkthrgap|the Kuethori Gap]]. When the council sits, it sits where she calls it, and it decides nothing until she calls it.
+Luorithei Luakovan is a silkan of the [Ithakan]{.name data-type="affiliation/order"} and holds the office of Convener of the Councils: she calls the council of custodians that decides whether an inherited procedure of [[affiliation-tharivaan|Thári-vaan]] may be adjusted in the face of a failing work. She lives at [[place-mirthaan|Mirthaan]], the sanctuary of the eastern river valleys that trains the custodians of the terraces, the wind-stones and the work at the head of [[place-klhrkthrgap|the Kuithori Gap]]. When the council sits, it sits where she calls it, and it decides nothing until she calls it.
 
 ## Background
 
 She was born of the lineage [Luakovan]{.name data-type="affiliation/lineage"}, which holds the sun terraces of [[place-klhrestrrc|the Eastern Terraces]], and taken to Mirthaan as a kaan-sili. She was a kaan-vaar of the terrace works for most of her life. The stone of the sun terraces has since gone white, and a custodian of Mirthaan said the [Rite of Last Tending]{.name data-type="lore/custom"} over it; she did not say it herself, and she did not go to watch.
 
-The Kuethori and the Master of the Terraces both ask her to call the council over [[place-stillwatersill|the Still-Water Sill]]. The sill is gray and gives under the hand, the lake stands above the Kuethori's marks, and the custodians hold the procedure of the sill exactly as it was handed down. A council that adjusts the procedure says that the procedure has failed, and she will not call one to say so of a live work.
+The Kuithori and the Master of the Terraces both ask her to call the council over [[place-stillwatersill|the Still-Water Sill]]. The sill is gray and gives under the hand, the lake stands above the Kuithori's marks, and the custodians hold the procedure of the sill exactly as it was handed down. A council that adjusts the procedure says that the procedure has failed, and she will not call one to say so of a live work.
 
 ## Psyche
 
@@ -90,7 +90,7 @@ None.
 
 ### Enemies
 
-- [[being-avaelithkueth|Avaelith Kuethori]]: the Elder of the Kuethori, who asks her every season for the council over the sill and is refused every season.
+- [[being-avaelithkueth|Availith Kuithori]]: the Elder of the Kuithori, who asks her every season for the council over the sill and is refused every season.
 
 ### Affiliations
 
@@ -101,7 +101,7 @@ None.
 ## Plot Hooks
 
 1. _Koathivai · Council — Two Counts._ [[being-ithavaokoath|Ithavao Koathivai]], the Master of the Terraces, and the Elder of the lineage Koathivai each bring the Convener a count of the drowned terraces of [[place-koathevoi|Koathivai]], and the two counts give different causes. Luorithei wants someone outside both households to walk the shore and tell her which count is right.
-2. _Kuethori · Tending — The Adjustment Refused._ [[affiliation-lineagekuethori|The Kuethori]] have begun to tend [[place-stillwatersill|the sill]] at an hour the procedure does not name, and Luorithei wants to know whether they have changed anything else before she hears it in council.
+2. _Kuithori · Tending — The Adjustment Refused._ [[affiliation-lineagekuethori|The Kuithori]] have begun to tend [[place-stillwatersill|the sill]] at an hour the procedure does not name, and Luorithei wants to know whether they have changed anything else before she hears it in council.
 
 :::secret
 

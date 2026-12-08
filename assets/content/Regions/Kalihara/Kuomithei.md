@@ -46,7 +46,7 @@ North, down the inner face, the southern shore of [[place-klhrlake|the Bowl Lake
 
 ## The Cost of Reaching It {#cost-of-reaching-it}
 
-The village lies a day's climb east of the head of [[place-klhrsthstr|the Southern Stair]] along the crest paths, between the stair and [[place-klhrkthrgap|the Kuethori Gap]], which belong to the lineage Kuomanei and are walked with one of its households. In Deepwater the paths are closed and the village is cut off until the rains end.
+The village lies a day's climb east of the head of [[place-klhrsthstr|the Southern Stair]] along the crest paths, between the stair and [[place-klhrkthrgap|the Kuithori Gap]], which belong to the lineage Kuomanei and are walked with one of its households. In Deepwater the paths are closed and the village is cut off until the rains end.
 
 ## See Also {#see-also}
 

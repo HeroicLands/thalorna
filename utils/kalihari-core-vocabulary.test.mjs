@@ -198,12 +198,12 @@ test("Kalihari keeps the complete original stock, body and reserved interpretati
     // The new repertoire is checked independently by roman-inventories.test.mjs.
     delete meta.data.roman;
     meta.data.fields = meta.data.fields.slice(0, 3);
-    assert.equal(hash(meta), "c9d4911593e7bd8410349096fad7f50a2893c9d991ed99c2082bdca8f4745171");
+    assert.equal(hash(meta), "6000719e8f6a98e70ad8aa31bcd3b56565225daee167ea7ec445be31fef361a3");
     const body = splitFrontmatter(language.raw).body.replace(
         /## Everyday speech\n[\s\S]*?(?=## Script and Literacy\n)/u,
         "",
     );
-    assert.equal(hash(body), "26783f32191c7eb0f1e099249e22a2ee75fe5988cd5faa3558fde7c753836a27");
+    assert.equal(hash(body), "eab9d79a94d35be6be1922424fb65268a30cd81d76038c99a62256aa60f4cc47");
     const oldData = {
         ...language.fm.data,
         words: originalWords,
@@ -285,7 +285,7 @@ test("Kalihari keeps the complete original stock, body and reserved interpretati
 
 test("new ordinary Kalihari words keep the documented sounds and published usage", async () => {
     const free = new Set(ordinary.map((w) => w.form)),
-        formula = "theiluori koruvei avaelith";
+        formula = "theiluori koruvei availith";
     for (const w of language.fm.data.words.slice(59))
         for (const p of w.form.split(" ")) {
             if (w.form !== formula)
@@ -301,7 +301,7 @@ test("new ordinary Kalihari words keep the documented sounds and published usage
                 assert(cluster.length <= 1, p + ": unlicensed cluster");
             assert(/[aeiounlr]$|th$/u.test(token), p + ": ending");
         }
-    assert(splitFrontmatter(language.raw).body.includes("_Theiluori koruvei avaelith_"));
+    assert(splitFrontmatter(language.raw).body.includes("_Theiluori koruvei availith_"));
     const { lexicalSectionsFor, insertLexicalSections } =
         await import("@heroiclands/package-build/engine/lexical-sections");
     const printed = insertLexicalSections(

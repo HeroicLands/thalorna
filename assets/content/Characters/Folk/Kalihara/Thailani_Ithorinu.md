@@ -80,7 +80,7 @@ She trusts the record above any person, and a thing the record does not hold she
 
 ### Companions
 
-- [[being-avaelithkueth|Avaelith Kuethori]]: Elder of the Kuethori, a friend since both sat as young Councilors, who tells her more of the lake than she tells the Council.
+- [[being-avaelithkueth|Availith Kuithori]]: Elder of the Kuithori, a friend since both sat as young Councilors, who tells her more of the lake than she tells the Council.
 
 ### Patrons
 

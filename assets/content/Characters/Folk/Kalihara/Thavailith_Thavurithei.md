@@ -90,7 +90,7 @@ None. The Speaker answers to the delegates who named her, and to no Council.
 
 ### Enemies
 
-- [[being-veitharikuet|Veithari Kuethori]]: a merchant-prince of [[place-nalurithan|Nalurithan]], whose house sends buyers to the villages and not to the town markets.
+- [[being-veitharikuet|Veithari Kuithori]]: a merchant-prince of [[place-nalurithan|Nalurithan]], whose house sends buyers to the villages and not to the town markets.
 
 ### Affiliations
 

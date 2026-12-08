@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-The Southern Stair is the road over the southern side of [[place-klhrring|the Ring]] of [[place-klhrcntnnt|Kalihara]]. It leaves the valley behind [[place-vashuran|Vashurán]], at the foot of [[place-klhrkthrgap|the Kuethori Gap]] on the south-eastern coast, and climbs a long ridge west of the gorge to the crest, terrace above terrace, with the steps of the road and the walls of the terraces built as one work of stone. The Kaliharans call the ridge _avothani_ (high ridge), and the lineage [Avothani]{.name data-type="affiliation/lineage"} that holds the ridge and the stair cut into it is named for it. From the crest the road goes down the inner face to the southern shore of [[place-klhrlake|the Bowl Lake]] in [[place-klhrbowl|the Great Bowl]].
+The Southern Stair is the road over the southern side of [[place-klhrring|the Ring]] of [[place-klhrcntnnt|Kalihara]]. It leaves the valley behind [[place-vashuran|Vashurán]], at the foot of [[place-klhrkthrgap|the Kuithori Gap]] on the south-eastern coast, and climbs a long ridge west of the gorge to the crest, terrace above terrace, with the steps of the road and the walls of the terraces built as one work of stone. The Kaliharans call the ridge _avothani_ (high ridge), and the lineage [Avothani]{.name data-type="affiliation/lineage"} that holds the ridge and the stair cut into it is named for it. From the crest the road goes down the inner face to the southern shore of [[place-klhrlake|the Bowl Lake]] in [[place-klhrbowl|the Great Bowl]].
 
 ## The Lineage and the Road
 
@@ -55,7 +55,7 @@ The count of the dead works is kept close by. At [[place-kuomethei|Kuomithei]], 
 [[place-kuomethei|Kuomithei]]
 : the village along the crest to the east
 
-[[place-klhrcldpss|The Cloud Pass]], [[place-klhrwstsddl|the Western Saddle]] and [[place-klhrkthrgap|the Kuethori Gap]]
+[[place-klhrcldpss|The Cloud Pass]], [[place-klhrwstsddl|the Western Saddle]] and [[place-klhrkthrgap|the Kuithori Gap]]
 : the other ways through the Ring
 
 [[place-siravao|Siravao]]
