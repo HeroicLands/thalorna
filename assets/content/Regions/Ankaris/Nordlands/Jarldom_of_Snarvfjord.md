@@ -47,9 +47,13 @@ The Jarldom of Snarvfjord is the court of the jarls of [[place-snarvfjord|Snarvf
 
 The jarls keep a counselor's seat beside their own. The jarl makes no major decision without first hearing the counselor, to whom the court gives shelter, resources and access in exchange for guidance on war and diplomacy, so a petitioner puts the case to whoever sits in that seat first.
 
+## Current Situation {#present}
+
+The court at the head of the fjord decides slowly and on counsel. [[being-glrvthnskyrdr|Glarvthann Skyreader]] is the jarl and takes no major step on war or diplomacy before [[being-nlthrvfrstwrd|Nalthorv Firstword]], the counselor in the seat of [[being-hnirvmylwise|Hnirmil the Wise]], has been heard. A petitioner or envoy is sent to that seat first, and the hall moves only after.
+
 ## History {#history}
 
-The songs of the [[doc-heroessgrd|Heroes of Asguard]] set Jarl [[being-hvurnvir|Hvurnvir]] at Snarvfjord in [The Age of Halls]{.name data-type="lore/calendar"}: a cautious ruler who made no major decision without first hearing [[being-hnirvmylwise|Hnirmil the Wise]], to whom he gave shelter, resources and access to his court in exchange for guidance on war and diplomacy. Hvurnvir belongs to the song. The jarls of Snarvfjord who came after him kept a counselor's seat beside their own, and the court still runs at the pace of that caution.
+The songs of the [[doc-heroessgrd|Heroes of Asguard]] set Jarl [[being-hvurnvir|Hvurnvir]] at Snarvfjord in [The Age of Halls]{.name data-type="lore/calendar"}: a cautious ruler who made no major decision without first hearing Hnirmil the Wise, to whom he gave shelter, resources and access to his court in exchange for guidance on war and diplomacy. Hvurnvir belongs to the song. The jarls of Snarvfjord who came after him kept a counselor's seat beside their own, and the court still runs at the pace of that caution.
 
 ## See Also {#see-also}
 

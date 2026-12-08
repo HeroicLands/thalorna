@@ -42,6 +42,6 @@ Vrildthann is a man who stands 5'9" tall with a medium build. He has pale skin, 
 
 # Dossier {#dossier}
 
-Vrildthann is the king of the [Northern Court]{.name data-type="affiliation/governmental"}, whom [[being-mrvsldenchntrs|Murvselda the Enchantress]] saved from his corrupt advisor. He relies heavily on Murvselda's counsel and has granted her considerable political authority.
+Vrildthann is the king of the [Northern Court]{.name data-type="affiliation/governmental"}, whom [[being-mrvsldenchntrs|Murvselda the Enchantress]] saved from his corrupt advisor. He relies heavily on Murvselda's counsel and has granted her considerable political authority. The songs call him king, though the histories of the north know hall-lords and no kings in that age.
 
 Vrildthann is a figure of the songs of the [[doc-heroessgrd|Heroes of Asguard]].

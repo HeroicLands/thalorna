@@ -47,6 +47,10 @@ The farmers of [[place-flurnheim|Flurnheim]] are the body that holds the country
 
 The farmers keep the harvest feasts together, and at them the verses attributed to [[lore-odvardty|Odvar]] are sung. A farmer leads the singing.
 
+## Current Situation {#present}
+
+The farmers keep the harvest feasts together, and at each one [[being-thrndvlfrrwhnd|Thrandvil Furrowhand]] leads the singing of the verses of Odvar. Their year turns on the harvest, and the country remembers its failed crop better than any good one, so a thin season is spoken of here with more weight than elsewhere.
+
 ## History {#history}
 
 In [The Age of Halls]{.name data-type="lore/calendar"}, the songs say, a blight no healer could cure beset Flurnheim, and its people turned to [[being-rlthrvrnskld|Rilthorv Runaskald]]. Guided by Odvar, he spent three days and nights in a trance seeking the root of the curse, and came out of it on the third night with a single rune cut into a piece of bark. He sang the old verses of Odvar at the heart of Flurnheim and pressed the rune into the earth, and the blight lifted. His song entered the farmers' harvest rituals and is sung at the harvest feasts still, and the country remembers the year its crops failed better than any year they succeeded.
