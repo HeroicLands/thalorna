@@ -350,7 +350,7 @@ The quarrel is about land, local government and whose kingdom this is. Rural Tan
 
 ## Law {#law}
 
-Provénzian law is Vilérian law as received, amended and argued over at Aurelane, where the high courts sit under the Justiciar and the Academy of Law licenses the advocates who plead before them. A city's own court tries what happens inside its walls under its charter, a lord's court tries his manors, and the high courts hear appeals and every claim that the crown has broken the Charter. The march has its own court, the Winter Assize, which sits at Durvalis while the passes are closed. A contract is an act when a notary has sealed it.
+Provénzian law is Vilérian law as received, amended and argued over at Aurelane, where the high courts sit under the Justiciar and the Academy of Law licenses the advocates who plead before them. A city's own court tries what happens inside its walls under its charter, a lord's court tries his manors, and the high courts hear appeals and every claim that the crown has broken the Charter. The march has its own court, the Winter Assize, which sits at Durvalis while the passes are closed. A contract is an act when a notary has sealed it. An adoption is not a contract: spoken before witnesses, it is done when it is spoken and the seal only records it, and in the high courts an adoption done stands before a will made before it.
 
 The penalties run from a fine and a lost patron up to banishment from a city and the unnaming, which takes a name from the roll. Treason against the crown is tried before the king's justices and forfeits land and life. Mages answer to the crown's oversight as well as to the Arcane Order, and a working the crown has not licensed is tried as a crime.
 
