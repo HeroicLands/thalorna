@@ -38,10 +38,14 @@ data:
         description: >-
           Of proven service across several undertakings, drawing a larger share and consulted before the company commits.
     offices:
-      Captain: >-
-        Commander of the ship, choosing its cargoes and negotiating its contracts. Held by a Veteran.
-      First Mate: >-
-        Second in command aboard, keeping the crew at its work in the captain's absence. Held by a Veteran.
+      Captain:
+        description: >-
+          Commander of the ship, choosing its cargoes and negotiating its contracts. Held by a Veteran.
+        heldBy: 4
+      First Mate:
+        description: >-
+          Second in command aboard, keeping the crew at its work in the captain's absence. Held by a Veteran.
+        heldBy: 4
       Pilot: >-
         Keeper of the ship's course through the straits, channels and shoals. Held by a Sworn Member or a Veteran.
       Shipwright: >-
@@ -50,8 +54,10 @@ data:
         Keeper of the crew's sick and wounded. Held by a Sworn Member or a Veteran.
       "Officer": >-
         Holding a charge in the company—its stores, its scouts, its accounts, its discipline. Held by a Sworn Member or a Veteran.
-      Lieutenant: >-
-        Second in the company, commanding in the captain's absence and detached with a part of it. Held by a Veteran.
+      Lieutenant:
+        description: >-
+          Second in the company, commanding in the captain's absence and detached with a part of it. Held by a Veteran.
+        heldBy: 4
   seat: null
   range: [vylarianse]
   population: {actual: null}

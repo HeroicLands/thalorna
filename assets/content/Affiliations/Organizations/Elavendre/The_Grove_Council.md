@@ -33,10 +33,14 @@ data:
         description: >-
           Holder of one of the nineteen seats, one to each recognized great grove. Chosen by the grove through long apprenticeship and confirmed by the Council gathered, with the grovekeepers below.
     offices:
-      Keeper of a Lesser Grove: >-
-        Held by one Grovekeeper attached to a lesser grove. Tends the grove and its ritual, and answers for it to the elder of the nearest great grove.
-      Circuit-Walker: >-
-        Held by one Grovekeeper who walks a circuit of groves that keep no permanent staff, serving each in turn and carrying word between them.
+      Keeper of a Lesser Grove:
+        description: >-
+          Held by one Grovekeeper attached to a lesser grove. Tends the grove and its ritual, and answers for it to the elder of the nearest great grove.
+        heldBy: 2
+      Circuit-Walker:
+        description: >-
+          Held by one Grovekeeper who walks a circuit of groves that keep no permanent staff, serving each in turn and carrying word between them.
+        heldBy: 2
   seat: null
   population: {actual: null}
   economy: []

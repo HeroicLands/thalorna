@@ -28,7 +28,9 @@ data:
         description: >-
           Among the most experienced Wardens of a territory, on whom its leadership falls by the recognition of their peers rather than by appointment.
     offices:
-      Runner: Held by one Warden. Carrier of messages between territories, through whom coordination across tribal boundaries passes.
+      Runner:
+        description: Held by one Warden. Carrier of messages between territories, through whom coordination across tribal boundaries passes.
+        heldBy: 1
   seat: null
   population: {actual: null}
   economy: []

@@ -33,28 +33,42 @@ data:
         description: >-
           Sworn in and under the organization's protection, owing it obedience and a cut of everything.
     offices:
-      Boss: >-
-        Head of the organization, whose word is its law for as long as it is feared. Held by a Made Member.
-      Second: >-
-        Second, running the organization day to day and standing between the boss and everyone else. Held by a Made Member.
-      Counselor: >-
-        Adviser to the boss, holding no crew and no territory and more influence than either. Held by a Made Member.
-      Crew Boss: >-
-        Holder of a crew and a territory, answerable for what both produce. Held by a Made Member.
-      Enforcer: >-
-        Collector by fear, and executor of what follows when fear fails. Held by a Made Member.
+      Boss:
+        description: >-
+          Head of the organization, whose word is its law for as long as it is feared. Held by a Made Member.
+        heldBy: 3
+      Second:
+        description: >-
+          Second, running the organization day to day and standing between the boss and everyone else. Held by a Made Member.
+        heldBy: 3
+      Counselor:
+        description: >-
+          Adviser to the boss, holding no crew and no territory and more influence than either. Held by a Made Member.
+        heldBy: 3
+      Crew Boss:
+        description: >-
+          Holder of a crew and a territory, answerable for what both produce. Held by a Made Member.
+        heldBy: 3
+      Enforcer:
+        description: >-
+          Collector by fear, and executor of what follows when fear fails. Held by a Made Member.
+        heldBy: 3
       Fence: >-
         Buyer and mover of what the organization takes, and its most closely held connection. Held by an Associate or a Made Member.
       Fixer: >-
         Buyer of officials, judges and watchmen, and keeper of what each of them costs. Held by an Associate or a Made Member.
-      Treasurer: >-
-        Keeper of the organization's money—its cuts, its bribes, its reserve, and where all three are. Held by a Made Member.
+      Treasurer:
+        description: >-
+          Keeper of the organization's money—its cuts, its bribes, its reserve, and where all three are. Held by a Made Member.
+        heldBy: 3
       Master of Lookouts: >-
         Runner of the network of eyes on which every operation depends. Held by an Associate or a Made Member.
       Courier: >-
         Carrier of what may not be written, between people who may not meet. Held by an Associate or a Made Member.
-      Earner: >-
-        Running a business of the organization's—a racket, a route, a house—and paying up from it. Held by a Made Member.
+      Earner:
+        description: >-
+          Running a business of the organization's—a racket, a route, a house—and paying up from it. Held by a Made Member.
+        heldBy: 3
   seat: null
   population: {actual: null}
   economy: []
