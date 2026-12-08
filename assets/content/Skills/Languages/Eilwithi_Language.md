@@ -3288,6 +3288,7 @@ data:
       field: Ordinary speech
       gloss: a fencing exchange or movement
       variants: [pàsòz]
+    - {form: pàsòj, class: n, field: Ordinary speech, gloss: a way through or across}
     - form: pàth
       class: n
       field: Ordinary speech
