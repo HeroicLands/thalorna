@@ -49,7 +49,6 @@ function registryFor(name, over = {}) {
         ...base,
         lands: { "the-reach": ["reach"] },
         archetypes: rule.archetypes ?? [],
-        sharedGovernance: [],
         ...over,
     };
 }
@@ -146,11 +145,17 @@ test("shared-governance reports identical governance blocks", () => {
     assert.ok(found.every((f) => f.line > 1));
 });
 
-test("shared-governance exempts an owner-ruled address", () => {
-    const { found } = run("shared-governance", {
-        sharedGovernance: ["affiliation-twina", "affiliation-twinb"],
-    });
-    assert.deepEqual(found, []);
+test("shared-governance accepts an exception for each affiliation it addresses", () => {
+    const entry = (address) => ({ rule: "coverage.shared-governance", address, reason: "x" });
+    const { found } = run(
+        "shared-governance",
+        {},
+        "shared-governance",
+        guardWith([entry("affiliation-twina")]),
+    );
+    assert.deepEqual(files(found), ["TwinB.md"]);
+    const both = guardWith([entry("affiliation-twina"), entry("affiliation-twinb")]);
+    assert.deepEqual(run("shared-governance", {}, "shared-governance", both).found, []);
 });
 
 test("reciprocal-links reports a border or route stated from one end", () => {
@@ -282,7 +287,6 @@ const castRegistry = {
     ...base,
     lands: { "the-reach": ["reach"], "the-fen": ["fen"] },
     archetypes: ["warrior", "mage", "healer"],
-    sharedGovernance: [],
 };
 const countIn = (result, land, archetype) =>
     result.summaries.get(land).archetypes.get(archetype) ?? 0;

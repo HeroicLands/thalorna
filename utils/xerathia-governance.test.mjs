@@ -5,39 +5,29 @@
 
 import assert from "node:assert/strict";
 import test from "node:test";
+import { createExceptionGuard } from "@heroiclands/package-build/engine/exception-run";
 import {
     ZERATHIA,
     borrowedRanks,
+    checkHellad,
     checkZerathia,
     headMissing,
     noOffices,
     noThrone,
     sharedOffices,
+    unwaived,
 } from "./governance-guard.mjs";
-import { treeIndex } from "./outline-guard.mjs";
+import { loadRegistry, treeIndex } from "./outline-guard.mjs";
 
 /*
  * The governance guard over the land of Zerathia: Au'Khelathu, Okharis,
  * Bethua, the Southern Savannahs, the Central Rainforests and the South
- * Marches, run against the content tree with a baseline of tolerated findings.
+ * Marches, run against the content tree.
  *
- * The selatu keep one governance block by owner ruling, recorded in the
- * outline registry's `sharedGovernance` list; two polities that are both on
- * that list may share offices.
- *
- * The ALLOWED lists hold the violations the guard tolerates until each
- * polity is rewritten, by the kind of finding. A listed polity that no longer
- * violates fails the test, so an entry is removed in the same change that
- * fixes its polity, and a violation not listed fails at once.
+ * A finding fails at once unless an entry of the `exceptions` section of
+ * package-build.config.yaml waives it; the selatu keep one governance block
+ * through `governance.shared-offices` entries there.
  */
-
-const ALLOWED = {
-    sharedOffices: [],
-    foreignRanks: [],
-    noOffices: [],
-    noHead: [],
-    noThrone: [],
-};
 
 /** The rule code of each kind of finding. */
 const CODES = {
@@ -48,6 +38,14 @@ const CODES = {
     noThrone: "governance.no-throne",
 };
 
+/** The rules the `governance` guard owns, declared for a guard built from an inline configuration. */
+const GUARDS = {
+    governance: [...Object.values(CODES), "governance.league-ranks"].map((code) => ({
+        code,
+        description: code,
+    })),
+};
+
 const shortcodes = (findings) => findings.map((f) => f.shortcode);
 
 /**
@@ -55,12 +53,11 @@ const shortcodes = (findings) => findings.map((f) => f.shortcode);
  *
  * @param {object[]} notes Frontmatter of every note.
  * @param {Set<string>} covered Shortcodes of the polities the guard covers.
- * @param {Set<string>} ruled Shortcodes whose shared block an owner ruling keeps.
  * @param {string} empire Shortcode of the polity whose first office is the throne.
  */
-function inspect(notes, covered, ruled = new Set(), empire = ZERATHIA.empire) {
+function inspect(notes, covered, empire = ZERATHIA.empire) {
     return {
-        sharedOffices: shortcodes(sharedOffices(notes, covered, ruled)),
+        sharedOffices: shortcodes(sharedOffices(notes, covered)),
         foreignRanks: shortcodes(borrowedRanks(notes, covered)),
         noOffices: shortcodes(noOffices(notes, covered)),
         noHead: shortcodes(headMissing(notes, covered)),
@@ -70,16 +67,14 @@ function inspect(notes, covered, ruled = new Set(), empire = ZERATHIA.empire) {
 
 const index = treeIndex(".");
 const notes = [...index.frontmatter.values()];
-const { regions, covered, findings } = checkZerathia(index);
+const guard = createExceptionGuard({ name: "governance" });
+const { regions, covered, findings } = checkZerathia(index, loadRegistry(), guard);
 const found = Object.fromEntries(
     Object.entries(CODES).map(([kind, code]) => [
         kind,
         shortcodes(findings.filter((f) => f.rule === code)),
     ]),
 );
-
-const unlisted = (kind) => found[kind].filter((code) => !ALLOWED[kind].includes(code));
-const cleared = (kind) => ALLOWED[kind].filter((code) => !found[kind].includes(code));
 
 test("every covered Zerathian polity exists and the land is registered", () => {
     const present = new Set(notes.map((n) => n.shortcode));
@@ -91,27 +86,25 @@ test("every covered Zerathian polity exists and the land is registered", () => {
     assert.ok(covered.size >= ZERATHIA.covered.length);
 });
 
-test("no Zerathian polity shares another polity's offices beyond the ruling and the allowed list", () => {
-    assert.deepEqual(unlisted("sharedOffices"), []);
+test("no Zerathian polity shares another polity's offices beyond the exceptions", () => {
+    assert.deepEqual(found.sharedOffices, []);
 });
-test("no Zerathian polity copies another land's rank ladder beyond the allowed list", () => {
-    assert.deepEqual(unlisted("foreignRanks"), []);
+test("no Zerathian polity copies another land's rank ladder", () => {
+    assert.deepEqual(found.foreignRanks, []);
 });
-test("every Zerathian polity declares offices beyond the allowed list", () => {
-    assert.deepEqual(unlisted("noOffices"), []);
+test("every Zerathian polity declares offices", () => {
+    assert.deepEqual(found.noOffices, []);
 });
 test("the Empire's first office is the Gar-Au", () => {
-    assert.deepEqual(unlisted("noThrone"), []);
+    assert.deepEqual(found.noThrone, []);
 });
-test("every Zerathian polity with offices has a living named head beyond the allowed list", () => {
-    assert.deepEqual(unlisted("noHead"), []);
+test("every Zerathian polity with offices has a living named head", () => {
+    assert.deepEqual(found.noHead, []);
 });
 
-test("an allowed entry whose polity no longer violates is removed from the list", () => {
-    assert.deepEqual(
-        Object.fromEntries(Object.keys(ALLOWED).map((kind) => [kind, cleared(kind)])),
-        { sharedOffices: [], foreignRanks: [], noOffices: [], noHead: [], noThrone: [] },
-    );
+test("every governance exception waives a finding of a covered polity", async () => {
+    checkHellad(index, guard);
+    assert.deepEqual((await guard.finish()).findings, []);
 });
 
 const polity = (shortcode, offices, ranks = [], extra = {}) => ({
@@ -130,7 +123,7 @@ const ladder = [
     { level: 1, title: "Speaker", description: "Leads." },
 ];
 
-test("a new covered polity is checked without being named in an allowed list", () => {
+test("a new covered polity is checked without being named anywhere", () => {
     const notesA = [polity("one", { Speaker: "Leads." }), polity("new", { Speaker: "Leads." })];
     assert.deepEqual(inspect(notesA, new Set(["new"])).sharedOffices, ["new"]);
 });
@@ -145,18 +138,35 @@ test("reordered office maps still count as one block, and empty maps do not", ()
     assert.deepEqual(found2.sharedOffices, []);
     assert.deepEqual(found2.noOffices, ["one", "two"]);
 });
-test("ruled polities may share with each other but not with an unruled polity", () => {
+test("a shared-offices exception holds only while every polity sharing the block is excepted", () => {
     const three = [
         polity("a", { Governor: "Governs." }),
         polity("b", { Governor: "Governs." }),
         polity("group", { Governor: "Governs." }),
     ];
-    const found2 = inspect(three, new Set(["a", "b", "group"]), new Set(["a", "b"]));
-    assert.deepEqual(found2.sharedOffices, ["a", "b", "group"]);
-    assert.deepEqual(
-        inspect(three.slice(0, 2), new Set(["a", "b"]), new Set(["a", "b"])).sharedOffices,
-        [],
-    );
+    const entry = (shortcode) => ({
+        rule: "governance.shared-offices",
+        address: `affiliation-${shortcode}`,
+        reason: "x",
+    });
+    const guardWith = (exceptions) =>
+        createExceptionGuard({
+            name: "governance",
+            config: { contentPackage: "thalorna", guards: GUARDS, exceptions },
+        });
+    const run = (list, covers) =>
+        unwaived(guardWith([entry("a"), entry("b")]), list, covers, sharedOffices(list, covers));
+
+    const pair = three.slice(0, 2);
+    assert.deepEqual(run(pair, new Set(["a", "b"])), []);
+
+    const covered = run(three, new Set(["a", "b", "group"]));
+    assert.deepEqual(shortcodes(covered), ["a", "b", "group"]);
+    assert.match(covered[0].message, /group carries no entry/);
+
+    const outside = run(three, new Set(["a", "b"]));
+    assert.deepEqual(shortcodes(outside), ["a", "b"]);
+    assert.match(outside[1].message, /group carries no entry/);
 });
 test("a ladder copied from outside the covered set fails, and one shared inside it does not", () => {
     const pair = [
@@ -169,8 +179,8 @@ test("a ladder copied from outside the covered set fails, and one shared inside 
 test("the Empire fails until its first office is the throne", () => {
     const wrong = polity("realm", { Governor: "Governs.", "Gar-Au": "Rules." });
     const right = polity("realm", { "Gar-Au": "Rules.", Governor: "Governs." });
-    assert.deepEqual(inspect([wrong], new Set(["realm"]), new Set(), "realm").noThrone, ["realm"]);
-    assert.deepEqual(inspect([right], new Set(["realm"]), new Set(), "realm").noThrone, []);
+    assert.deepEqual(inspect([wrong], new Set(["realm"]), "realm").noThrone, ["realm"]);
+    assert.deepEqual(inspect([right], new Set(["realm"]), "realm").noThrone, []);
 });
 test("only a living holder of the first office at a declared rank is a head", () => {
     const body = polity("body", { Speaker: "Leads.", Clerk: "Records." }, ladder);

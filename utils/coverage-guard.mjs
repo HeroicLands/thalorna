@@ -51,8 +51,7 @@
  *    Only that complete form counts; any other clause or predicate makes the
  *    query point to nothing.
  * 5. **`coverage.shared-governance`** — two or more affiliations whose `governance`
- *    objects are identical, unless the registry's `sharedGovernance` lists the
- *    affiliation's address.
+ *    objects are identical, reported on each of them.
  * 6. **`coverage.reciprocal-links`** — an entry of `data.borders` or `data.routes` whose
  *    target does not list the note in the same key.
  * 7. **`coverage.cast-resolves`** — a scenario's `data.cast` (beings), `data.locations`
@@ -233,7 +232,6 @@ export function check({
 } = {}) {
     const index = treeIndex(root);
     const lands = registry.lands ?? {};
-    const exemptGovernance = new Set(registry.sharedGovernance ?? []);
     const findings = [];
     const summaries = new Map();
     const summary = (land) => {
@@ -451,7 +449,6 @@ export function check({
     for (const group of byGovernance.values()) {
         if (group.length < 2) continue;
         for (const n of group) {
-            if (exemptGovernance.has(n.address)) continue;
             const others = group.filter((o) => o !== n).map((o) => o.address);
             report(
                 n,

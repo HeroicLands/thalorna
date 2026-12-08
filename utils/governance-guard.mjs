@@ -23,8 +23,7 @@
  *   living being whose standing in it holds the first declared office at one of
  *   its declared ranks. A person's title alone is not a holder.
  * - `governance.shared-offices`: a polity's offices are identical, member order
- *   aside, to another polity's, unless both are in the `ruled` set, the polities
- *   an owner ruling lets keep one governance block.
+ *   aside, to another polity's.
  * - `governance.no-offices`: a polity declares no offices.
  * - `governance.league-ranks`: a league's ranks speak of a single city's
  *   standing (`the city`, `this city`, `city's`), or copy the ladder of a polity
@@ -33,8 +32,19 @@
  *   a polity outside the covered set.
  * - `governance.no-throne`: the Empire's first declared office is not its
  *   throne.
+ *
+ * An entry of the `exceptions` section of `package-build.config.yaml` waives a
+ * finding: a land's check takes the `governance` exception guard, registers
+ * the canonical address of each covered polity, and drops a finding whose rule
+ * and polity an entry covers. An entry waives the finding of the polity it
+ * addresses and no other. A `governance.shared-offices` entry holds only while
+ * every polity sharing the block is waived for that rule in the same land: a
+ * covered polity sharing offices with an excepted one is reported unless an
+ * entry covers it too, and when a polity outside the covered set shares the
+ * block, every polity sharing it is reported, the excepted ones included.
  */
 
+import { createExceptionGuard } from "@heroiclands/package-build/engine/exception-run";
 import { canonicalAddress } from "./note-index.mjs";
 import { landsOf, loadRegistry, treeIndex } from "./outline-guard.mjs";
 
@@ -142,6 +152,8 @@ const cityStanding = /\b(?:city['’]s|(?:the|this)\s+city)\b/iu;
  * @property {string} shortcode The polity's shortcode.
  * @property {string | undefined} address The polity's canonical address.
  * @property {string} message What the polity breaks.
+ * @property {string[]} [partners] For `governance.shared-offices`, the
+ *   shortcodes of the other polities whose offices are identical, sorted.
  */
 
 /** Every polity among the notes. */
@@ -181,27 +193,25 @@ function findings(rule, polities, message) {
  *
  * @param {object[]} notes Frontmatter of every note.
  * @param {Set<string>} covered Shortcodes of the covered polities.
- * @param {Set<string>} [ruled] Shortcodes whose shared block an owner ruling keeps.
  * @returns {GovernanceFinding[]}
  */
-export function sharedOffices(notes, covered, ruled = new Set()) {
-    const polities = politiesOf(notes);
-    const sharing = targetsOf(notes, covered).filter((note) => {
-        if (!nonemptyMap(officesOf(note))) return false;
+export function sharedOffices(notes, covered) {
+    const polities = politiesOf(notes).filter((note) => nonemptyMap(officesOf(note)));
+    /** @type {Map<string, string[]>} */
+    const partners = new Map();
+    for (const note of targetsOf(notes, covered)) {
+        if (!nonemptyMap(officesOf(note))) continue;
         const mine = signature(officesOf(note));
-        return polities.some(
-            (other) =>
-                other !== note &&
-                !(ruled.has(note.shortcode) && ruled.has(other.shortcode)) &&
-                nonemptyMap(officesOf(other)) &&
-                signature(officesOf(other)) === mine,
-        );
-    });
+        const others = polities
+            .filter((other) => other !== note && signature(officesOf(other)) === mine)
+            .map((other) => other.shortcode);
+        if (others.length > 0) partners.set(note.shortcode, [...new Set(others)].sort());
+    }
     return findings(
         "governance.shared-offices",
-        sharing,
+        targetsOf(notes, covered).filter((note) => partners.has(note.shortcode)),
         "the polity's offices are identical to another polity's",
-    );
+    ).map((finding) => ({ ...finding, partners: partners.get(finding.shortcode) }));
 }
 
 /**
@@ -358,58 +368,89 @@ export function coveredPolities(index, land, regions, listed) {
 }
 
 /**
- * Every Hellád finding of a content tree.
+ * The findings an `exceptions` entry does not waive. The canonical address of
+ * every covered polity is registered with the guard first, so an entry that
+ * names one is matched. A waived finding that names partners stands again when
+ * a partner's finding for the same rule is not waived, and its message names
+ * those partners.
+ *
+ * @param {ReturnType<typeof createExceptionGuard>} guard The `governance` exception guard.
+ * @param {object[]} notes Frontmatter of every note.
+ * @param {Set<string>} covered Shortcodes of the covered polities.
+ * @param {GovernanceFinding[]} found The land's findings.
+ * @returns {GovernanceFinding[]}
+ */
+export function unwaived(guard, notes, covered, found) {
+    guard.registerNotes(
+        targetsOf(notes, covered)
+            .map((note) => canonicalAddress(note))
+            .filter(Boolean),
+    );
+    const key = (rule, shortcode) => `${rule} ${shortcode}`;
+    const waived = new Set(
+        found
+            .filter((f) => f.address && guard.suppress({ rule: f.rule, address: f.address }))
+            .map((f) => key(f.rule, f.shortcode)),
+    );
+    return found.flatMap((f) => {
+        if (!waived.has(key(f.rule, f.shortcode))) return [f];
+        const open = (f.partners ?? []).filter((p) => !waived.has(key(f.rule, p)));
+        if (open.length === 0) return [];
+        return [{ ...f, message: `${f.message}, and ${open.join(", ")} carries no entry for it` }];
+    });
+}
+
+/**
+ * Every Hellád finding of a content tree that no `exceptions` entry waives.
  *
  * @param {ReturnType<typeof treeIndex>} [index] The content tree's index.
+ * @param {ReturnType<typeof createExceptionGuard>} [guard] The exception guard;
+ *   by default the `governance` guard of the package configuration.
  * @returns {{covered: Set<string>, findings: GovernanceFinding[]}}
  */
-export function checkHellad(index = treeIndex(".")) {
+export function checkHellad(
+    index = treeIndex("."),
+    guard = createExceptionGuard({ name: "governance" }),
+) {
     const notes = [...index.frontmatter.values()];
     const covered = coveredPolities(index, HELLAD.land, HELLAD.regions, HELLAD.covered);
     return {
         covered,
-        findings: [
+        findings: unwaived(guard, notes, covered, [
             ...sharedOffices(notes, covered),
             ...leagueRanks(notes, covered, HELLAD.leagues),
             ...noOffices(notes, covered),
             ...headMissing(notes, covered),
-        ],
+        ]),
     };
 }
 
 /**
- * The polities whose shared governance block an owner ruling keeps: the
- * outline registry's `sharedGovernance` list, by shortcode.
- *
- * @param {ReturnType<typeof loadRegistry>} registry The outline registry.
- * @returns {Set<string>}
- */
-export function ruledPolities(registry) {
-    return new Set(
-        (registry.sharedGovernance ?? []).map((address) => shortcodeOf(address, "affiliation")),
-    );
-}
-
-/**
- * Every Zerathian finding of a content tree.
+ * Every Zerathian finding of a content tree that no `exceptions` entry waives.
  *
  * @param {ReturnType<typeof treeIndex>} [index] The content tree's index.
  * @param {ReturnType<typeof loadRegistry>} [registry] The outline registry.
+ * @param {ReturnType<typeof createExceptionGuard>} [guard] The exception guard;
+ *   by default the `governance` guard of the package configuration.
  * @returns {{regions: string[], covered: Set<string>, findings: GovernanceFinding[]}}
  */
-export function checkZerathia(index = treeIndex("."), registry = loadRegistry()) {
+export function checkZerathia(
+    index = treeIndex("."),
+    registry = loadRegistry(),
+    guard = createExceptionGuard({ name: "governance" }),
+) {
     const notes = [...index.frontmatter.values()];
     const regions = registry.lands?.[ZERATHIA.land] ?? [];
     const covered = coveredPolities(index, ZERATHIA.land, regions, ZERATHIA.covered);
     return {
         regions,
         covered,
-        findings: [
-            ...sharedOffices(notes, covered, ruledPolities(registry)),
+        findings: unwaived(guard, notes, covered, [
+            ...sharedOffices(notes, covered),
             ...borrowedRanks(notes, covered),
             ...noOffices(notes, covered),
             ...headMissing(notes, covered),
             ...noThrone(notes, covered, ZERATHIA.empire, ZERATHIA.throne),
-        ],
+        ]),
     };
 }

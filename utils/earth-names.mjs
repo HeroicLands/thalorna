@@ -18,12 +18,16 @@
  * guide or a comment. A name is recast as a gloss or a rendering, and a sound is
  * described without naming a language.
  *
- * Two places may name other Earth names: the Terran analogs note, and a
- * `# terran_analog:` comment line.
+ * A `# terran_analog:` comment line may name other Earth names.
+ *
+ * The `data.english` key is a declared field name, not the reader's language.
+ * A guide, a Markdown file beside the notes that does not open on frontmatter,
+ * is not a note: where it shows the key in a template, the key's block and its
+ * comments document the field and pass.
  *
  * Names of the reader's own languages are refused
- * as a whole word in any case everywhere under `assets/content`, the Terran
- * analogs note and `# terran_analog:` lines included.
+ * as a whole word in any case everywhere under `assets/content`,
+ * `# terran_analog:` lines included.
  *
  * Findings are written `file:line:column: error: message [code]`, the path first
  * and relative to the working directory, to stderr; the summary goes to stdout
@@ -35,6 +39,15 @@
  * Country, capital, continent and language names come from `countries-list`.
  * Peoples, religions, mythologies, persons and works of fiction have no package
  * and are listed in `CURATED`.
+ *
+ * An entry of the `exceptions` section of `package-build.config.yaml` waives a
+ * finding in a note: the guard is the `earth-names` exception guard, and drops
+ * a finding whose rule and note's canonical address an entry covers. A file
+ * that is not a note, such as a README or a lexicon data file, has no address,
+ * so no entry waives its findings. Run on its own, the guard reports an entry
+ * for an `earth-names.*` rule that matches no note
+ * (`config.exception-unmatched`) or suppresses no finding
+ * (`config.exception-unused`), and either fails the run.
  */
 
 import fs from "node:fs";
@@ -42,31 +55,22 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { continents, countries, languages } from "countries-list";
 import YAML from "yaml";
-import { notePath } from "./note-index.mjs";
+import { createExceptionGuard } from "@heroiclands/package-build/engine/exception-run";
+import { canonicalAddress, parseFrontmatter } from "./note-index.mjs";
 
 const CONTENT_DIR = "assets/content";
 
-let pronunciationCache;
-
 /**
- * The note files that may name the reader's languages and Earth, read from the
- * working directory's content tree on first use.
+ * The function that asks whether an `exceptions` entry waives a rule for the
+ * note at a canonical address, recording each finding it waives. A file with
+ * no address waives nothing.
  *
- * @returns {{references: Set<string>, exempt: Set<string>}}
+ * @param {ReturnType<typeof createExceptionGuard>} guard The `earth-names` exception guard.
+ * @param {string | undefined} address The note's canonical address.
+ * @returns {(rule: string) => boolean}
  */
-export function pronunciationFiles() {
-    if (!pronunciationCache) {
-        // These technical references explain the reader's spelling and pronunciation conventions.
-        const references = new Set([
-            notePath("doc-prnncthlrn"),
-            notePath("skill-aelwthlng"),
-            notePath("doc-aelwsemaronenc"),
-        ]);
-        // Files that may name Earth: the Terran analogs note and the references.
-        const exempt = new Set([notePath("doc-trnnlgsrfrnc"), ...references]);
-        pronunciationCache = { references, exempt };
-    }
-    return pronunciationCache;
+export function waiverFor(guard, address) {
+    return address ? (rule) => guard.suppress({ rule, address }) : () => false;
 }
 
 /**
@@ -823,7 +827,7 @@ function matcher(names) {
     );
 }
 
-// The reader's own languages: refused on every line, exempt or not.
+// The reader's own languages: refused on every line, `# terran_analog:` lines included.
 const READER_LANGUAGES = /\b(?:english|french|latin)\b/gi;
 // The declared `data.english` key, a people's English demonym block.
 const ENGLISH_KEY = /^( {2})english(?=:)/;
@@ -838,11 +842,10 @@ const COMMON_CALENDAR = /\bcommon calendar\b/gi;
  * @param {string} file path relative to the working directory
  * @param {string} text
  * @param {RegExp} [names] the Earth-name matcher
- * @param {{references: Set<string>, exempt: Set<string>}} [files] the files that may name Earth; the content tree's own when omitted
+ * @param {(rule: string) => boolean} [waived] whether an `exceptions` entry waives a rule for this file, asked once per hit (see {@link waiverFor}); nothing is waived when omitted
  * @returns {string[]} one `file:line:column: error: message [code]` finding per hit
  */
-export function findEarthNames(file, text, names = earthMatcher(), files = pronunciationFiles()) {
-    const exemptFile = files.exempt.has(file);
+export function findEarthNames(file, text, names = earthMatcher(), waived = () => false) {
     // Only an executable encoding document can use Roman as an orthographic
     // label. Names of peoples and places in its ordinary prose still count.
     let encodingDocument = false;
@@ -868,7 +871,11 @@ export function findEarthNames(file, text, names = earthMatcher(), files = pronu
     let inRetired = false;
     let inMap = false;
     let inEnglish = false;
-    const gazetteer = path.basename(file) === "README-gazeteer.md";
+    // A Markdown file that does not open on frontmatter is not a note but a
+    // guide beside the notes; where it shows the `data.english` key in a
+    // template, the key's block and its comments document the field, so they
+    // pass.
+    const guide = file.endsWith(".md") && !/^---\r?\n/.test(text);
     return text.split("\n").flatMap((line, i) => {
         if (/^ {0,2}\S/.test(line)) {
             inRetired = RETIRED_KEY.test(line);
@@ -876,12 +883,11 @@ export function findEarthNames(file, text, names = earthMatcher(), files = pronu
         }
         if (inMap) return [];
         // The `data.english` key is a declared field name, not the reader's language.
-        // The gazetteer template's own block documents it, so its comments pass too.
         const key = ENGLISH_KEY.exec(line);
         if (key) {
-            inEnglish = gazetteer;
-            // The template's trailing comment documents the key; elsewhere only the key is blanked.
-            line = " ".repeat(key[0].length) + (gazetteer ? "" : line.slice(key[0].length));
+            inEnglish = guide;
+            // A guide's trailing comment documents the key; in a note only the key is blanked.
+            line = " ".repeat(key[0].length) + (guide ? "" : line.slice(key[0].length));
         } else if (inEnglish && /^ {4}/.test(line)) {
             return [];
         } else {
@@ -896,13 +902,11 @@ export function findEarthNames(file, text, names = earthMatcher(), files = pronu
                 /\bRoman(?=\s+(?:word|inventory|spelling|standard|punctuation|letter|text|input|repertoire)\b)/gu,
                 (word) => " ".repeat(word.length),
             );
-        const exempt = exemptFile || ANALOG_LINE.test(line);
+        const analog = ANALOG_LINE.test(line);
         const hits = [];
         for (const [re, code, what, subject] of [
-            ...(files.references.has(file) ?
-                []
-            :   [[READER_LANGUAGES, "reader-language", "the reader's language"]]),
-            ...(exempt ?
+            [READER_LANGUAGES, "reader-language", "the reader's language"],
+            ...(analog ?
                 []
             :   [
                     [COMMON, "common-tongue", "a Common tongue"],
@@ -920,6 +924,7 @@ export function findEarthNames(file, text, names = earthMatcher(), files = pronu
             }
         }
         return hits
+            .filter((h) => !waived(`earth-names.${h.code}`))
             .sort((a, b) => a.col - b.col)
             .filter((h, j, all) => j === 0 || h.col !== all[j - 1].col)
             .map(
@@ -940,20 +945,55 @@ function walk(dir) {
     });
 }
 
-/** @returns {string[]} every finding across the scanned corpus */
-export function scan() {
-    const files = [...walk(CONTENT_DIR).filter((f) => /\.(md|json|ya?ml)$/.test(f))];
-    return files.flatMap((f) => findEarthNames(f, fs.readFileSync(f, "utf8")));
+/**
+ * Every finding across the scanned corpus. Each note's canonical address is
+ * registered with the guard, and the guard decides which findings an
+ * `exceptions` entry waives.
+ *
+ * @param {ReturnType<typeof createExceptionGuard>} [guard] The exception guard;
+ *   by default the `earth-names` guard of the package configuration.
+ * @returns {string[]}
+ */
+export function scan(guard = createExceptionGuard({ name: "earth-names" })) {
+    const files = walk(CONTENT_DIR)
+        .filter((f) => /\.(md|json|ya?ml)$/.test(f))
+        .map((file) => {
+            const text = fs.readFileSync(file, "utf8");
+            const address =
+                file.endsWith(".md") ? canonicalAddress(parseFrontmatter(text)) : undefined;
+            return { file, text, address };
+        });
+    guard.registerNotes(files.map((f) => f.address).filter(Boolean));
+    return files.flatMap(({ file, text, address }) =>
+        findEarthNames(file, text, undefined, waiverFor(guard, address)),
+    );
 }
 
-/** Prints the findings and the summary; returns the exit status. */
-export function main() {
-    const findings = scan();
+/**
+ * Prints the findings, the audit of the guard's `exceptions` entries and the
+ * summary.
+ *
+ * @returns {Promise<number>} The exit status: 1 when there is a finding or an
+ *   entry is unmatched or unused.
+ */
+export async function main() {
+    const guard = createExceptionGuard({ name: "earth-names" });
+    const findings = scan(guard);
+    const { findings: audit } = await guard.finish();
     for (const f of findings) console.error(f);
+    const here = (file) => path.relative(process.cwd(), file);
+    for (const f of audit) {
+        const at =
+            f.line ? `${here(f.file)}:${f.line}:${f.column}`
+            : f.file ? here(f.file)
+            : "package-build config";
+        console.error(`${at}: ${f.severity}: ${f.message} [${f.rule}]`);
+    }
     console.log(`earth-names: ${findings.length} finding${findings.length === 1 ? "" : "s"}`);
-    return findings.length ? 1 : 0;
+    console.log(`earth-names: ${audit.length} exception audit findings`);
+    return findings.length || audit.length ? 1 : 0;
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
-    process.exitCode = main();
+    process.exitCode = await main();
 }

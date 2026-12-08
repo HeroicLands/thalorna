@@ -5,8 +5,30 @@
 
 import assert from "node:assert/strict";
 import test from "node:test";
-import { notePath } from "./note-index.mjs";
-import { GREEK_NAMES, IN_WORLD, findEarthNames, scan } from "./earth-names.mjs";
+import { createExceptionGuard } from "@heroiclands/package-build/engine/exception-run";
+import { GREEK_NAMES, IN_WORLD, findEarthNames, scan, waiverFor } from "./earth-names.mjs";
+
+/** The rules the `earth-names` guard owns. */
+const RULES = ["proper-name", "greek-name", "common-tongue", "common-calendar", "reader-language"];
+
+/** The `earth-names` exception guard of a configuration declaring `exceptions`. */
+const guardWith = (exceptions = []) =>
+    createExceptionGuard({
+        name: "earth-names",
+        config: {
+            contentPackage: "thalorna",
+            guards: {
+                "earth-names": RULES.map((rule) => ({
+                    code: `earth-names.${rule}`,
+                    description: rule,
+                })),
+            },
+            exceptions,
+        },
+    });
+
+const ANALOGS = "thalorna-note-doc-analogs";
+const GUIDE = "thalorna-note-doc-guide";
 
 test("an Earth name is found, with its column", () => {
     assert.deepEqual(findEarthNames("a.md", "ok\nas in Scottish loch"), [
@@ -61,22 +83,52 @@ test("whole words and in-world vocabulary pass", () => {
     assert.equal(findEarthNames("a.md", "Romanization of the Frankish").length, 0);
 });
 
-test("the Terran analogs note and terran_analog comments are exempt", () => {
-    assert.deepEqual(findEarthNames(notePath("doc-trnnlgsrfrnc"), "Rome"), []);
+test("a terran_analog comment line may name Earth", () => {
     assert.deepEqual(findEarthNames("a.md", "# terran_analog: Rome, Norse"), []);
     assert.equal(findEarthNames("a.md", "Rome").length, 1);
 });
 
-test("the reader's languages are refused even where Earth names are exempt", () => {
-    const analogs = notePath("doc-trnnlgsrfrnc");
+test("an exceptions entry waives its own rule in the note it addresses", () => {
+    const guard = guardWith([
+        { rule: "earth-names.proper-name", address: "doc-analogs", reason: "x" },
+    ]);
+    guard.registerNotes([ANALOGS, GUIDE]);
+    const analogs = waiverFor(guard, ANALOGS);
+    assert.deepEqual(findEarthNames("a.md", "Rome", undefined, analogs), []);
+    assert.equal(findEarthNames("a.md", "French", undefined, analogs).length, 1);
+    assert.equal(findEarthNames("a.md", "Lord Vasilis", undefined, analogs).length, 1);
+    assert.equal(findEarthNames("a.md", "Rome", undefined, waiverFor(guard, GUIDE)).length, 1);
+    assert.equal(findEarthNames("a.md", "Rome", undefined, waiverFor(guard, undefined)).length, 1);
+});
+
+test("the reader's languages are refused on a terran_analog line and where no entry waives them", () => {
     assert.equal(findEarthNames("a.md", "# terran_analog: the Latin of Rome").length, 1);
     assert.equal(findEarthNames("a.md", "# terran_analog: latin").length, 1);
-    assert.equal(findEarthNames(analogs, "French").length, 1);
-    assert.equal(findEarthNames(analogs, "English").length, 1);
     assert.deepEqual(findEarthNames("a.md", "# terran_analog: Japan"), []);
-    assert.deepEqual(findEarthNames(analogs, "Rome"), []);
-    const guide = notePath("doc-prnncthlrn");
-    assert.deepEqual(findEarthNames(guide, "English, Roman and Scottish"), []);
+    const guard = guardWith([
+        { rule: "earth-names.proper-name", address: "doc-guide", reason: "x" },
+        { rule: "earth-names.reader-language", address: "doc-guide", reason: "x" },
+    ]);
+    guard.registerNotes([GUIDE]);
+    assert.deepEqual(
+        findEarthNames("a.md", "English, Roman and Scottish", undefined, waiverFor(guard, GUIDE)),
+        [],
+    );
+    assert.equal(findEarthNames("a.md", "English").length, 1);
+});
+
+test("the guard audits an entry that suppresses nothing and one that matches no note", async () => {
+    const guard = guardWith([
+        { rule: "earth-names.greek-name", address: "doc-analogs", reason: "x" },
+        { rule: "earth-names.proper-name", address: "doc-nowhere", reason: "x" },
+    ]);
+    guard.registerNotes([ANALOGS]);
+    assert.equal(findEarthNames("a.md", "Rome", undefined, waiverFor(guard, ANALOGS)).length, 1);
+    const { findings } = await guard.finish();
+    assert.deepEqual(findings.map((f) => f.rule).sort(), [
+        "config.exception-unmatched",
+        "config.exception-unused",
+    ]);
 });
 
 test("the data.english key passes and the word elsewhere is still refused", () => {
@@ -99,7 +151,7 @@ test("the data.english key passes in a flow-style data map", () => {
     assert.equal(findEarthNames("a.md", "info: {english: x}").length, 1);
 });
 
-test("the gazetteer template's english block may describe its own fields", () => {
+test("a guide's english block may describe its own fields, and a note's may not", () => {
     const block = [
         "data:",
         "  english: # the English name of its people",
@@ -107,9 +159,10 @@ test("the gazetteer template's english block may describe its own fields", () =>
         "  epithet: null",
         "",
     ].join("\n");
-    assert.deepEqual(findEarthNames("README-gazeteer.md", block), []);
-    assert.equal(findEarthNames("a.md", block).length, 2);
-    assert.equal(findEarthNames("README-gazeteer.md", block + "an English word").length, 1);
+    assert.deepEqual(findEarthNames("README-guide.md", block), []);
+    assert.equal(findEarthNames("a.md", `---\n${block}---\n`).length, 2);
+    assert.equal(findEarthNames("a.yaml", block).length, 2);
+    assert.equal(findEarthNames("README-guide.md", block + "an English word").length, 1);
 });
 
 test("Earth-Greek given and place names are found, accented or not", () => {
@@ -138,14 +191,16 @@ test("the Earth-Greek list is plain, unaccented and free of duplicates", () => {
     }
 });
 
-test("every exemption carries a reason", () => {
+test("every in-world name carries a reason", () => {
     for (const [name, why] of Object.entries(IN_WORLD)) {
         assert.ok(why.trim().length > 0, `${name} needs a one-line reason`);
     }
 });
 
-test("no note, README or lexicon data file names Earth", () => {
-    assert.deepEqual(scan(), []);
+test("no note, README or lexicon data file names Earth, and every entry waives a finding", async () => {
+    const guard = createExceptionGuard({ name: "earth-names" });
+    assert.deepEqual(scan(guard), []);
+    assert.deepEqual((await guard.finish()).findings, []);
 });
 
 test("a retired entry's form is read past and its replacement is checked", () => {
@@ -180,12 +235,6 @@ test("an encoding note's glyph mappings and rules are read past", () => {
     const found = findEarthNames("X.md", text);
     assert.equal(found.length, 1);
     assert.match(found[0], /:8:1: error: "Babylon"/);
-});
-
-test("Aelwythi technical pronunciation and encoding references may name reference languages", () => {
-    for (const file of [notePath("skill-aelwthlng"), notePath("doc-aelwsemaronenc")])
-        assert.deepEqual(findEarthNames(file, "English, Roman and Scottish"), []);
-    assert.ok(findEarthNames("Story.md", "English").length);
 });
 
 test("encoding prose admits the Roman writing label without exempting Earth references", () => {

@@ -6,9 +6,7 @@
 # counts as that See Also.
 #
 # An exception to an outline or coverage finding is an entry of the
-# `exceptions` section of package-build.config.yaml. The one exception list
-# this file holds is `sharedGovernance`, which the coverage guard and the
-# governance guard (utils/governance-guard.mjs) read.
+# `exceptions` section of package-build.config.yaml, never a key of this file.
 
 # A note of at most this many words is a row-depth stub. A slot with
 # `needs: summary` is required only of a note longer than this.
@@ -64,50 +62,10 @@ archetypes:
     - guildsperson
 
 # A species whose beings hold no archetype for any land's count: species
-# shortcode, then the reason.
+# shortcode, then why. It defines what the archetype count counts and waives
+# no finding.
 archetypeUncountedSpecies:
     grukarfolk: "The Grukar are never cast; a scenario meets them only as the danger, so a Sha or Hushk note covers no archetype of the land it threatens."
-
-# Addresses of affiliations whose shared governance block an owner ruling keeps.
-sharedGovernance:
-    - affiliation-selatanztqlt
-    - affiliation-selatbelgnzl
-    - affiliation-selatchathu
-    - affiliation-selatgadjuml
-    - affiliation-selatgarlut
-    - affiliation-selatgarqezt
-    - affiliation-selatgarzant
-    - affiliation-selatgaulegr
-    - affiliation-selatgekhenu
-    - affiliation-selatgezazab
-    - affiliation-selatgrnlght
-    - affiliation-selatgrrthsr
-    - affiliation-selatgrshbzt
-    - affiliation-selatiaqetlq
-    - affiliation-selatiqeru
-    - affiliation-selatiuthnet
-    - affiliation-selatizetge
-    - affiliation-selatkhelaga
-    - affiliation-selatkhelntz
-    - affiliation-selatkhelzrt
-    - affiliation-selatlegirus
-    - affiliation-selatlennnzt
-    - affiliation-selatlinmut
-    - affiliation-selatltchlsr
-    - affiliation-selatltgthzl
-    - affiliation-selatmaguthn
-    - affiliation-selatnlghztn
-    - affiliation-selatseltltr
-    - affiliation-selatsltplgn
-    - affiliation-selatwagaru
-    - affiliation-selatyathlmt
-    - affiliation-selatzbtrlpt
-    - affiliation-selatzuger
-    - affiliation-selatzuqeztu
-    - affiliation-selatzuzllgl
-    - affiliation-selatzuzlqtt
-    - affiliation-seltkhqtmntq
-    - affiliation-seltqltlnlgr
 
 # Each entry selects notes by `type`, `subType` and tags (`anyTag`: at least one;
 # `noTag`: none) and gives its slots in the order they must appear. The first

@@ -17,21 +17,10 @@ import { treeIndex } from "./outline-guard.mjs";
 
 /*
  * The governance guard over the land of Hellád: Helionis, Bizaria and the
- * Unpaid Fort, run against the content tree with a baseline of tolerated
- * findings.
- *
- * The ALLOWED lists name the polities that may still violate, by the kind of
- * finding. A listed polity that passes fails the test, so an entry is removed
- * in the change that fixes its polity, and a violation not listed fails at
- * once.
+ * Unpaid Fort, run against the content tree. Every kind of finding fails; an
+ * entry of the `exceptions` section of `package-build.config.yaml` is the only
+ * waiver, and `utils/xerathia-governance.test.mjs` audits those entries.
  */
-
-const ALLOWED = {
-    sharedOffices: [],
-    cityRanks: [],
-    noOffices: [],
-    noHead: [],
-};
 
 /** The rule code of each kind of finding. */
 const CODES = {
@@ -69,9 +58,6 @@ const found = Object.fromEntries(
     ]),
 );
 
-const unlisted = (kind) => found[kind].filter((code) => !ALLOWED[kind].includes(code));
-const cleared = (kind) => ALLOWED[kind].filter((code) => !found[kind].includes(code));
-
 test("every covered Hellád polity exists", () => {
     const present = new Set(notes.map((n) => n.shortcode));
     assert.deepEqual(
@@ -81,17 +67,17 @@ test("every covered Hellád polity exists", () => {
     assert.ok(covered.size >= HELLAD.covered.length);
 });
 
-test("no Hellád polity shares another polity's offices beyond the allowed list", () => {
-    assert.deepEqual(unlisted("sharedOffices"), []);
+test("no Hellád polity shares another polity's offices", () => {
+    assert.deepEqual(found.sharedOffices, []);
 });
-test("the federation's and the League's ranks describe a league beyond the allowed list", () => {
-    assert.deepEqual(unlisted("cityRanks"), []);
+test("the federation's and the League's ranks describe a league", () => {
+    assert.deepEqual(found.cityRanks, []);
 });
-test("every Hellád polity declares offices beyond the allowed list", () => {
-    assert.deepEqual(unlisted("noOffices"), []);
+test("every Hellád polity declares offices", () => {
+    assert.deepEqual(found.noOffices, []);
 });
-test("every Hellád polity with offices has a living named head beyond the allowed list", () => {
-    assert.deepEqual(unlisted("noHead"), []);
+test("every Hellád polity with offices has a living named head", () => {
+    assert.deepEqual(found.noHead, []);
 });
 
 test("every finding carries its kind's rule code and the polity's canonical address", () => {
@@ -101,13 +87,6 @@ test("every finding carries its kind's rule code and the polity's canonical addr
     );
     for (const f of findings)
         assert.equal(f.address, `thalorna-sohl-affiliation-${f.shortcode}`, f.shortcode);
-});
-
-test("an allowed entry whose polity no longer violates is removed from the list", () => {
-    assert.deepEqual(
-        Object.fromEntries(Object.keys(ALLOWED).map((kind) => [kind, cleared(kind)])),
-        { sharedOffices: [], cityRanks: [], noOffices: [], noHead: [] },
-    );
 });
 
 const polity = (shortcode, offices, ranks = [], extra = {}) => ({
@@ -126,7 +105,7 @@ const ladder = [
     { level: 1, title: "Speaker", description: "Leads." },
 ];
 
-test("a new covered polity is checked without being named in an allowed list", () => {
+test("a new covered polity is checked without being named anywhere", () => {
     const notesA = [polity("one", { Speaker: "Leads." }), polity("new", { Speaker: "Leads." })];
     assert.deepEqual(inspect(notesA, new Set(["new"])).sharedOffices, ["new"]);
 });

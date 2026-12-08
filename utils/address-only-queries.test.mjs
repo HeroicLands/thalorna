@@ -10,7 +10,7 @@
  * A query that reads `file.folder`, `file.path` or `file.name` and a language
  * scope that states `paths` both tie a note's output to where other notes sit
  * on disk, so renaming or moving a file would change what renders. Every note
- * under `assets/content/` is read.
+ * in the content tree is read.
  */
 
 import assert from "node:assert/strict";
@@ -25,8 +25,12 @@ import {
     sqlQueriesInMarkdown,
 } from "@heroiclands/package-build/engine/markdown-expressions";
 import { parse } from "yaml";
+import { CONTENT_DIR } from "./note-index.mjs";
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+
+/** The content tree of a synthetic repository, as a path prefix. */
+const NOTES = `${CONTENT_DIR}/`;
 
 /**
  * A query reading a note's place on disk, in any spelling SQL accepts: quoted or
@@ -139,14 +143,14 @@ function walk(dir) {
 }
 
 /**
- * Every place a note under `<root>/assets/content` selects by file or folder,
+ * Every place a note in the content tree under `root` selects by file or folder,
  * as `path:line: message`.
  *
  * @param {string} root - The repository root.
  * @returns {string[]}
  */
 function fileSelectors(root) {
-    const content = path.join(root, "assets", "content");
+    const content = path.join(root, CONTENT_DIR);
     const findings = [];
     for (const file of walk(content).filter((f) => f.endsWith(".md"))) {
         const rel = path.relative(root, file);
@@ -193,26 +197,26 @@ test("the guard fails on a planted file selector and a planted path scope", () =
             fs.writeFileSync(path.join(root, rel), text);
         };
         write(
-            "assets/content/Guides/Guide.md",
+            NOTES + "Guides/Guide.md",
             "---\nshortcode: guide\ntype: doc\n---\n\n```sql\nSELECT name.full FROM notes\n" +
                 "WHERE file.folder = 'Regions/Hilen'\n  AND file.path <> 'x'\n" +
                 "  AND file.name <> 'y'\n```\n",
         );
         write(
-            "assets/content/Skills/Tongue.md",
+            NOTES + "Skills/Tongue.md",
             "---\nshortcode: tongue\ntype: skill\ndata:\n  scope:\n    paths:\n" +
                 "      - Regions/Hilen/\n---\n\nBody.\n",
         );
         write(
-            "assets/content/Skills/Clean.md",
+            NOTES + "Skills/Clean.md",
             "---\nshortcode: clean\ntype: skill\ndata:\n  scope:\n    folders: [hilen]\n---\n\n" +
                 "The file name and the folder do not matter.\n",
         );
         assert.deepEqual(fileSelectors(root), [
-            "assets/content/Guides/Guide.md:8: selects by `file.folder`",
-            "assets/content/Guides/Guide.md:9: selects by `file.path`",
-            "assets/content/Guides/Guide.md:10: selects by `file.name`",
-            "assets/content/Skills/Tongue.md:6: scopes by `scope.paths`",
+            NOTES + "Guides/Guide.md:8: selects by `file.folder`",
+            NOTES + "Guides/Guide.md:9: selects by `file.path`",
+            NOTES + "Guides/Guide.md:10: selects by `file.name`",
+            NOTES + "Skills/Tongue.md:6: scopes by `scope.paths`",
         ]);
     } finally {
         fs.rmSync(root, { recursive: true, force: true });
@@ -240,13 +244,13 @@ function plant(notes) {
 
 test("the guard reads a CRLF note's queries and path scope", () => {
     const findings = plant({
-        "assets/content/Guides/Crlf.md":
+        [NOTES + "Guides/Crlf.md"]:
             "---\r\nshortcode: crlf\r\ntype: skill\r\ndata:\r\n  scope:\r\n    paths:\r\n" +
             "      - Regions/Hilen/\r\n---\r\n\r\n```sql\r\nSELECT file.folder FROM notes\r\n```\r\n",
     });
     assert.deepEqual(findings, [
-        "assets/content/Guides/Crlf.md:11: selects by `file.folder`",
-        "assets/content/Guides/Crlf.md:6: scopes by `scope.paths`",
+        NOTES + "Guides/Crlf.md:11: selects by `file.folder`",
+        NOTES + "Guides/Crlf.md:6: scopes by `scope.paths`",
     ]);
 });
 
@@ -262,22 +266,18 @@ test("the guard catches every spelling of a file identifier in executable SQL", 
         'SELECT "FILE"."Path" FROM notes',
     ];
     for (const spelling of spellings)
-        assert.equal(
-            plant({ "assets/content/A/X.md": sql(spelling) }).length,
-            1,
-            `missed: ${spelling}`,
-        );
+        assert.equal(plant({ [NOTES + "A/X.md"]: sql(spelling) }).length, 1, `missed: ${spelling}`);
     const expression = plant({
-        "assets/content/A/E.md":
+        [NOTES + "A/E.md"]:
             "---\nshortcode: e\ntype: doc\n---\n\nSee {{sql \"SELECT count(*) FROM notes WHERE file.folder = 'a'\"}}.\n",
     });
-    assert.deepEqual(expression, ["assets/content/A/E.md:6: selects by `file.folder`"]);
+    assert.deepEqual(expression, [NOTES + "A/E.md:6: selects by `file.folder`"]);
 });
 
 test("the guard ignores prose, other fences, comments, strings and other tables", () => {
     assert.deepEqual(
         plant({
-            "assets/content/A/Clean.md":
+            [NOTES + "A/Clean.md"]:
                 "---\nshortcode: c\ntype: doc\n---\n\nThe file.folder column is not used.\n\n" +
                 "```text\nSELECT file.folder\n```\n\n" +
                 "```sql\nSELECT profile.folder, myfile.path, file.folders\n" +
@@ -289,26 +289,26 @@ test("the guard ignores prose, other fences, comments, strings and other tables"
 
 test("the guard reads each inline query as the engine extracts it", () => {
     const findings = plant({
-        "assets/content/A/Single.md":
+        [NOTES + "A/Single.md"]:
             "---\nshortcode: single\ntype: doc\n---\n\nSee {{sql 'SELECT file.folder FROM notes'}}.\n",
-        "assets/content/A/Front.md":
+        [NOTES + "A/Front.md"]:
             "---\nshortcode: front\ntype: doc\ndata:\n  query: SELECT file.path FROM notes\n---\n\n" +
             "Counted {{sql data.query}} times.\n",
-        "assets/content/A/Nested.md":
+        [NOTES + "A/Nested.md"]:
             "---\nshortcode: nested\ntype: doc\n---\n\n" +
             "Any: {{or (sql \"SELECT count(*) FROM notes WHERE file.name = 'x'\") 0}}.\n",
     });
     assert.deepEqual(findings, [
-        "assets/content/A/Front.md:8: selects by `file.path`",
-        "assets/content/A/Nested.md:6: selects by `file.name`",
-        "assets/content/A/Single.md:6: selects by `file.folder`",
+        NOTES + "A/Front.md:8: selects by `file.path`",
+        NOTES + "A/Nested.md:6: selects by `file.name`",
+        NOTES + "A/Single.md:6: selects by `file.folder`",
     ]);
 });
 
 test("the guard ignores an inline query's literals and comments and inline code", () => {
     assert.deepEqual(
         plant({
-            "assets/content/A/Clean.md":
+            [NOTES + "A/Clean.md"]:
                 "---\nshortcode: c\ntype: doc\n---\n\n" +
                 "Literal {{sql \"SELECT 'file.folder' AS label\"}}.\n\n" +
                 'Comment {{sql "SELECT 1 /* file.path */"}}.\n\n' +

@@ -103,9 +103,6 @@ export const DEFAULT_LIMITS = Object.freeze({
     wordlistEntries: 10000,
 });
 
-/** The Earth-name guard's file sets, empty: a candidate is not a note file. */
-const NO_FILES = Object.freeze({ references: new Set(), exempt: new Set() });
-
 const isObject = (value) => value !== null && typeof value === "object" && !Array.isArray(value);
 const isText = (value) => typeof value === "string" && value.trim().length > 0;
 const isThenable = (value) => {
@@ -902,7 +899,8 @@ export function createSettingChecks(resources, { selected } = {}) {
 
     const earthNames = guarded("earthNames", (candidate) => {
         const shown = [...candidate].map((ch, i) => (i === 0 ? ch.toUpperCase() : ch)).join("");
-        const findings = findEarthNames("candidate", shown, matcher, NO_FILES);
+        // A candidate is not a note, so no exception waives its findings.
+        const findings = findEarthNames("candidate", shown, matcher);
         return verdict("earthNames", [
             {
                 rule: "proper-name",

@@ -298,9 +298,20 @@ land's archetype finding sits on the place note of the first region the land's
 addressed to that place note: `coverage.archetype-mage` at `place-jenchairgn`
 waives the missing mage of the land `jenchai`. An entry that waives no finding,
 or whose address matches no note, fails `lint:coverage`; when a new being covers
-an archetype that an entry waives, delete the entry. The affiliations exempt
-from `coverage.shared-governance` are listed in the registry's
-`sharedGovernance` key.
+an archetype that an entry waives, delete the entry. A `lint:earth-names`
+finding in a note and a finding of the governance guard over Hellád and
+Zerathia are waived the same way; the `guards` section of the same file
+declares the `earth-names.*` and `governance.*` rules those entries name. An
+`earth-names.*` entry that waives no finding, or whose address matches no note,
+fails `lint:earth-names`. The governance guard has no command of its own: it
+runs in `node --test utils/xerathia-governance.test.mjs`, which also audits
+every `governance.*` entry, the Hellád ones included, and fails on an unused or
+unmatched entry.
+
+`lint:earth-names` reads note content. A README beside the notes that does not
+open on frontmatter is a guide, not a note, so no entry addresses it; where a
+guide shows the `data.english` key in a template, the key's block and its
+comments document the field and pass by the rule itself.
 
 ### Build
 

@@ -11,6 +11,10 @@ import os from "node:os";
 import path from "node:path";
 import { test } from "node:test";
 import { expectedNames, sanitizeName } from "./note-filename.mjs";
+import { CONTENT_DIR } from "./note-index.mjs";
+
+/** The content tree of a synthetic repository, as a path prefix. */
+const NOTES = `${CONTENT_DIR}/`;
 
 test("the sanitizer transliterates, elides apostrophes and keeps the case", () => {
     assert.equal(sanitizeName("Ki'ich'chik"), "Kiichchik");
@@ -39,27 +43,24 @@ test("the helper suggests names and suffixes collisions and folders", () => {
             fs.mkdirSync(path.dirname(path.join(root, rel)), { recursive: true });
             fs.writeFileSync(path.join(root, rel), `---\n${fm}\n---\n\nBody.\n`);
         };
-        write("assets/content/Places/Old_Name.md", "shortcode: hilen\nname:\n  full: Hilen");
-        write("assets/content/Places/Hilen_Hall.md", "shortcode: hall\nname:\n  full: Hilen Hall");
-        write("assets/content/Twins/Calypsa.md", "shortcode: calypsa\nname:\n  full: Kalipsa");
-        write("assets/content/Twins/x.md", "shortcode: city\nname:\n  full: Kalipsa");
-        write(
-            "assets/content/Folders/F.md",
-            "shortcode: f1\ntype: folder\nname:\n  full: Ki'ich'chik",
-        );
-        fs.writeFileSync(path.join(root, "assets/content/README.md"), "# Read me\n");
+        write(NOTES + "Places/Old_Name.md", "shortcode: hilen\nname:\n  full: Hilen");
+        write(NOTES + "Places/Hilen_Hall.md", "shortcode: hall\nname:\n  full: Hilen Hall");
+        write(NOTES + "Twins/Calypsa.md", "shortcode: calypsa\nname:\n  full: Kalipsa");
+        write(NOTES + "Twins/x.md", "shortcode: city\nname:\n  full: Kalipsa");
+        write(NOTES + "Folders/F.md", "shortcode: f1\ntype: folder\nname:\n  full: Ki'ich'chik");
+        fs.writeFileSync(path.join(root, NOTES + "README.md"), "# Read me\n");
 
         assert.deepEqual(mismatches(root), [
-            "assets/content/Folders/F.md: expected assets/content/Folders/Kiichchik_f1.md (from \"Ki'ich'chik\")",
-            'assets/content/Places/Old_Name.md: expected assets/content/Places/Hilen.md (from "Hilen")',
-            'assets/content/Twins/Calypsa.md: expected assets/content/Twins/Kalipsa_calypsa.md (from "Kalipsa")',
-            'assets/content/Twins/x.md: expected assets/content/Twins/Kalipsa_city.md (from "Kalipsa")',
+            `${NOTES}Folders/F.md: expected ${NOTES}Folders/Kiichchik_f1.md (from "Ki'ich'chik")`,
+            `${NOTES}Places/Old_Name.md: expected ${NOTES}Places/Hilen.md (from "Hilen")`,
+            `${NOTES}Twins/Calypsa.md: expected ${NOTES}Twins/Kalipsa_calypsa.md (from "Kalipsa")`,
+            `${NOTES}Twins/x.md: expected ${NOTES}Twins/Kalipsa_city.md (from "Kalipsa")`,
         ]);
         assert.deepEqual(
             expectedNames(root)
                 .filter((row) => row.exempt)
                 .map((row) => row.path),
-            ["assets/content/README.md"],
+            [NOTES + "README.md"],
         );
     } finally {
         fs.rmSync(root, { recursive: true, force: true });

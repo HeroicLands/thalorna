@@ -759,6 +759,31 @@ packageBuild:
             - type: banner
               url: modules/thalorna/assets/images/media/thalornabanner.webp
         socket: true
+guards:
+    earth-names:
+        - code: earth-names.proper-name
+          description: A note names no Earth proper name.
+        - code: earth-names.greek-name
+          description: A note names no Earth-Greek given or place name.
+        - code: earth-names.common-tongue
+          description: A note calls no language a Common tongue.
+        - code: earth-names.common-calendar
+          description: A note calls the Vilérian Calendar by no common name.
+        - code: earth-names.reader-language
+          description: A note names none of the reader's own languages.
+    governance:
+        - code: governance.head-missing
+          description: A covered polity has a living named holder of its first office.
+        - code: governance.shared-offices
+          description: A covered polity's offices are its own.
+        - code: governance.no-offices
+          description: A covered polity declares offices.
+        - code: governance.league-ranks
+          description: A league's ranks describe a league, not one city.
+        - code: governance.borrowed-ranks
+          description: A covered polity's rank ladder is not another land's.
+        - code: governance.no-throne
+          description: The Empire's first office is its throne.
 exceptions:
     - rule: settlement.territorial-required
       address: affiliation-bdkrtrb
@@ -1105,6 +1130,231 @@ exceptions:
     - rule: coverage.archetype-guildsperson
       address: place-vrystwald
       reason: Vristwald has no guild; nothing above the village holds any standing, a village's trade is its Other Chief's and the women who keep its landing's reckonings, and the market peace at Waldburg is a custom of those present.
+    - rule: coverage.shared-governance
+      address: affiliation-selatanztqlt
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatbelgnzl
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatchathu
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatgadjuml
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatgarlut
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatgarqezt
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatgarzant
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatgekhenu
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatgezazab
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatgrshbzt
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatiaqetlq
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatiqeru
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatiuthnet
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatizetge
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatkhelaga
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatkhelntz
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatlegirus
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatlennnzt
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatlinmut
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatltchlsr
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatltgthzl
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatmaguthn
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatseltltr
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatsltplgn
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatwagaru
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatyathlmt
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatzbtrlpt
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatzuger
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-selatzuqeztu
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-seltkhqtmntq
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: coverage.shared-governance
+      address: affiliation-seltqltlnlgr
+      reason: The selatu of Au'Khelathu share one governance block, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatanztqlt
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatbelgnzl
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatchathu
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatgadjuml
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatgarlut
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatgarqezt
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatgarzant
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatgaulegr
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatgekhenu
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatgezazab
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatgrnlght
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatgrrthsr
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatgrshbzt
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatiaqetlq
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatiqeru
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatiuthnet
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatizetge
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatkhelaga
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatkhelntz
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatkhelzrt
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatlegirus
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatlennnzt
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatlinmut
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatltchlsr
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatltgthzl
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatmaguthn
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatnlghztn
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatseltltr
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatsltplgn
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatwagaru
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatyathlmt
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatzbtrlpt
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatzuger
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatzuqeztu
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatzuzllgl
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-selatzuzlqtt
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-seltkhqtmntq
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: governance.shared-offices
+      address: affiliation-seltqltlnlgr
+      reason: The selatu of Au'Khelathu share one set of offices, by owner ruling.
+    - rule: earth-names.proper-name
+      address: doc-trnnlgsrfrnc
+      reason: The Terran analogs reference names the Earth cultures that the setting's peoples are modeled on.
+    - rule: earth-names.proper-name
+      address: doc-prnncthlrn
+      reason: The guide explains the reader's spelling and pronunciation conventions by the reader's languages and other Earth names.
+    - rule: earth-names.reader-language
+      address: doc-prnncthlrn
+      reason: The guide explains the reader's spelling and pronunciation conventions by the reader's languages and other Earth names.
+    - rule: earth-names.proper-name
+      address: skill-aelwthlng
+      reason: The language note explains its spelling and pronunciation conventions by the reader's languages and other Earth names.
+    - rule: earth-names.reader-language
+      address: skill-aelwthlng
+      reason: The language note explains its spelling and pronunciation conventions by the reader's languages and other Earth names.
+    - rule: earth-names.reader-language
+      address: doc-aelwsemaronenc
+      reason: The encoding explains its spelling conventions by the reader's languages.
 
 sql:
     memoryLimit: 6 GB
