@@ -6529,12 +6529,15 @@ data:
     - {name: Atarzád, tongue: faith}
     - name: Shukarud
       tongue: rendered
+      kind: body
       why: "the Tellumi rendering of the Atárzadi tribe name Zhoqarod"
     - name: Tegumud
       tongue: rendered
+      kind: body
       why: "the Tellumi rendering of the Atárzadi tribe name Teghumod"
     - name: Tushirud
       tongue: rendered
+      kind: body
       why: "the Tellumi rendering of the Atárzadi tribe name Tozhirod"
     - {name: Ahurdaen, tongue: faith}
     - {name: Tellumi Language, tongue: gloss, built: [tellumi]}
@@ -6633,13 +6636,13 @@ data:
     - {name: The Twelve Years, tongue: gloss}
     - {name: Hidden-Water Bands, tongue: gloss}
     - {name: The Song of the Lost Town, tongue: gloss, built: [veshkunrelum]}
-    - {name: Veshkunrelum, tongue: tellumi, built: [veshkun, relum]}
+    - {name: Veshkunrelum, tongue: tellumi, kind: work, built: [veshkun, relum]}
     - {name: The Coming Down, tongue: gloss, built: [genbuntsemhat]}
-    - {name: Genbuntsemhat, tongue: tellumi, built: [genbun, tsemhat]}
+    - {name: Genbuntsemhat, tongue: tellumi, kind: work, built: [genbun, tsemhat]}
     - {name: The Recitation of the Breaking, tongue: gloss, built: [turemtsemhat]}
-    - {name: Turemtsemhat, tongue: tellumi, built: [turem, tsemhat]}
+    - {name: Turemtsemhat, tongue: tellumi, kind: work, built: [turem, tsemhat]}
     - {name: The Nights of the Road, tongue: gloss, built: [tarlimnurmesh]}
-    - {name: Tarlimnurmesh, tongue: tellumi, built: [tarlim, nurmesh]}
+    - {name: Tarlimnurmesh, tongue: tellumi, kind: work, built: [tarlim, nurmesh]}
     - {name: Veshkunvartun, tongue: tellumi, kind: place, built: [veshkun, vartun]}
     - {name: The Gate of Veshkun, tongue: gloss, built: [veshkunvartun]}
     - {name: The Barred Gate, tongue: gloss, built: [veshkunvartun]}
@@ -6745,7 +6748,11 @@ data:
       gloss: "the green peak"
     - {name: The Green Peak, tongue: gloss, built: [yermimtenhur]}
     - {name: The Tenhurmi, tongue: gloss, built: [tenhurmi]}
-    - {name: Tenhurmi, tongue: tellumi, built: [tenhur, -mi], gloss: "the peak people"}
+    - name: Tenhurmi
+      tongue: tellumi
+      kind: people
+      built: [tenhur, -mi]
+      gloss: "the peak people"
     - {name: The Peak People, tongue: gloss, built: [tenhurmi]}
     - {name: Silumash, tongue: tellumi, kind: place, built: [silum, -ash], gloss: "the cold town"}
     - name: Temmavesh

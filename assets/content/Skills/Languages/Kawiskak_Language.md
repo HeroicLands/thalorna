@@ -122,7 +122,7 @@ data:
     - {name: ahpikapo, tongue: kawiskak, kind: given}
     - {name: tomaskasin, tongue: kawiskak, kind: given}
     - {name: pastokitak, tongue: kawiskak, kind: given}
-    - {name: yahkinapo, tongue: kawiskak}
+    - {name: yahkinapo, tongue: kawiskak, kind: given}
     - {name: kawiskasin, tongue: kawiskak, kind: given}
     - {name: tapiskostin, tongue: kawiskak, kind: given}
     - {name: wanoskomin, tongue: kawiskak, kind: given}

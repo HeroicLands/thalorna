@@ -6391,7 +6391,7 @@ data:
     - {name: atazkharu, tongue: sovidur}
     - {name: oroqidur, tongue: sovidur}
     - {name: azardan, tongue: dunhari, kind: byname}
-    - {name: baharami-vadukesh, tongue: dunhari}
+    - {name: baharami-vadukesh, tongue: dunhari, kind: body}
     - {name: barmandan, tongue: dunhari, kind: byname}
     - {name: belgogar, tongue: dunhari, built: [belg-, -ogar]}
     - {name: Bondservant, tongue: translation}
@@ -6484,7 +6484,7 @@ data:
     - {name: The Followers of the Thundering Voice, tongue: translation}
     - {name: The Silent Jackal, tongue: translation}
     - {name: The Storm Cults, tongue: translation}
-    - {name: tigh'bahvaran, tongue: dunhari}
+    - {name: tigh'bahvaran, tongue: dunhari, kind: body}
     - {name: The Storm Cults of Bazhrámish, tongue: translation}
     - {name: torvash, tongue: dunhari, kind: given}
     - {name: Truce-Warden, tongue: translation}

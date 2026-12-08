@@ -5876,16 +5876,16 @@ data:
     - {name: tamoska, tongue: tokchili, kind: given}
     - {name: tiloho, tongue: tokchili, kind: given}
     - {name: tinkapi, tongue: tokchili, kind: given}
-    - {name: tokchi aska, tongue: tokchili, built: ["tokchi", "aska"]}
+    - {name: tokchi aska, tongue: tokchili, kind: body, built: ["tokchi", "aska"]}
     - {name: tokchi falisi, tongue: tokchili, built: ["tokchi", "falisi"]}
     - {name: tokchi hapaka, tongue: tokchili, built: ["tokchi", "hapa", "-ka"]}
     - {name: tokchi hapilo, tongue: tokchili, built: ["tokchi", "hapilo"]}
     - {name: tokchi hinchaka, tongue: tokchili, kind: place, built: ["tokchi", "hinchaka"]}
-    - {name: tokchili, tongue: tokchili, built: ["tokchi", "-li"]}
+    - {name: tokchili, tongue: tokchili, kind: people, built: ["tokchi", "-li"]}
     - {name: Two Rivers, tongue: translation}
     - {name: Water Panther, tongue: translation}
     - {name: wiko pihipo, tongue: tokchili, kind: place, built: ["wiko", "pihipo"]}
-    - {name: wiko yohaka, tongue: tokchili, built: ["wiko", "yohaka"]}
+    - {name: wiko yohaka, tongue: tokchili, kind: deity, built: ["wiko", "yohaka"]}
     - {name: osaki pokta, tongue: tokchili, built: ["osaki", "pokta"], gloss: Maize Hill}
     - {name: talko falisi, tongue: tokchili, built: ["talko", "falisi"], gloss: New Town}
     - {name: tasoki wikali, tongue: tokchili, built: ["tasoki", "wikali"], gloss: Bird Lake}

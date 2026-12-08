@@ -7171,19 +7171,19 @@ data:
     - {name: Teshuda Funatum, tongue: taruzeli, kind: given, built: [teshud-, -a, funat-, -um]}
     - {name: The Alz, tongue: translation}
     - {name: Vezakar, tongue: taruzeli, kind: place, built: [vezak-, -ar]}
-    - {name: Vezakuni, tongue: taruzeli, built: [vezak-, -uni]}
+    - {name: Vezakuni, tongue: taruzeli, kind: body, built: [vezak-, -uni]}
     - {name: Visiza Zupumi, tongue: taruzeli, kind: given, built: [visiz-, -a, zupum-, -i]}
     - {name: Yamuzel, tongue: taruzeli, kind: place, built: [yamuz-, -el]}
     - {name: Yutalush Pushutum, tongue: taruzeli, kind: given, built: [yutal-, -ush, pushut-, -um]}
     - {name: Zabuzum, tongue: taruzeli, kind: given, built: [zabuz-, -um]}
     - {name: Zattuya Balinuni, tongue: taruzeli, kind: given, built: [zatt-, -uya, balin-, -uni]}
     - {name: Zazuran Kusaduni, tongue: taruzeli, kind: given, built: [zazur-, -an, kusad-, -uni]}
-    - {name: Merazuni, tongue: taruzeli, built: [meraz-, -uni]}
+    - {name: Merazuni, tongue: taruzeli, kind: body, built: [meraz-, -uni]}
     - {name: Taruzel Adventurer's Guide, tongue: translation}
     - {name: Taruzelian Currency, tongue: translation}
     - {name: Taruzelian Currency System, tongue: translation}
     - {name: The Crimson Ledger, tongue: translation}
-    - {name: The Tamzir, tongue: taruzeli}
+    - {name: The Tamzir, tongue: taruzeli, kind: body}
     - {name: Ashuraz Hitusuni, tongue: taruzeli, kind: given}
     - {name: Prince Ashuraz Hitusuni, tongue: translation}
     - {name: Merchant Prince Ashuraz Hitusuni, tongue: translation}

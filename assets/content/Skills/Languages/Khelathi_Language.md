@@ -8158,7 +8158,7 @@ data:
     - {name: makhalar, tongue: khelathi, built: [makhal, -ar], gloss: the fighter}
     - {name: thazmakhalar, tongue: khelathi, built: [thaz, makhalar], gloss: the great fighter}
     - {name: meqes, tongue: khelathi, kind: given}
-    - {name: uqa'a, tongue: khelathi}
+    - {name: uqa'a, tongue: khelathi, kind: deity}
     - {name: amqel'uzner, tongue: khelathi, kind: given}
     - {name: amruzi ez zel-qar, tongue: khelathi, kind: given}
     - {name: azlet'kutu, tongue: khelathi, kind: byname}

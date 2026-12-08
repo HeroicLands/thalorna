@@ -4583,7 +4583,7 @@ data:
     - {name: Unhoused, tongue: translation}
     - {name: Winter-speaker, tongue: translation}
     - {name: Hvolvern, tongue: hvarn, kind: place, built: [hvol, vern]}
-    - {name: Lunvharn, tongue: hvarn, built: [lun, vharn]}
+    - {name: Lunvharn, tongue: hvarn, kind: people, built: [lun, vharn]}
     - {name: The Cave Houses, tongue: translation}
     - {name: Vrundelv, tongue: hvarn, kind: place, built: [vrun, delv]}
     - {name: The Old Door, tongue: translation}

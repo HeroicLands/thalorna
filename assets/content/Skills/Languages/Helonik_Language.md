@@ -5725,7 +5725,7 @@ data:
     - {name: Elaisthornos, tongue: helonic, built: [elaís-, thorn-, -os], gloss: olive ridge}
     - {name: Elder Chelvazeon Pedinikot, tongue: translation}
     - {name: Elspeth Rowen, tongue: translation}
-    - {name: Epistémion, tongue: helonic, built: [epistém-, -ion]}
+    - {name: Epistémion, tongue: helonic, kind: body, built: [epistém-, -ion]}
     - name: Érkhiros Ghanides
       tongue: helonic
       kind: given
@@ -5768,11 +5768,11 @@ data:
     - {name: Helionite, tongue: helonic}
     - {name: Hellád, tongue: helonic, kind: place}
     - {name: Hellád Region, tongue: translation}
-    - {name: Helládian, tongue: helonic}
+    - {name: Helládian, tongue: helonic, kind: people}
     - {name: Helonik, tongue: translation}
     - {name: Helonik Language, tongue: translation}
     - {name: Helonik Lexicon, tongue: translation}
-    - {name: Helónika, tongue: helonic}
+    - {name: Helónika, tongue: helonic, kind: people}
     - {name: Helónika Script, tongue: translation}
     - {name: Herald Zhevranikos Nesharzát, tongue: translation}
     - {name: Hezogeze Sogipidek, tongue: byzarian}
@@ -5832,7 +5832,7 @@ data:
     - {name: Krorighos Gharazur, tongue: byzarian}
     - {name: Krozerazur Pazhurzát, tongue: byzarian}
     - {name: Krusidade Plavidek, tongue: byzarian}
-    - {name: Zemor Hodhis, tongue: helonic, built: [zemor, hodhis]}
+    - {name: Zemor Hodhis, tongue: helonic, kind: body, built: [zemor, hodhis]}
     - {name: Zemor Hodhis Incantations, tongue: translation}
     - {name: Kumetara, tongue: byzarian, built: [kumeth-, -ara]}
     - {name: Kumetin Arkhidin, tongue: byzarian, built: [kumet-, -in, arkhidin]}
@@ -5921,7 +5921,7 @@ data:
     - {name: Oreinikot, tongue: byzarian, built: [orein-, -íkot]}
     - {name: Overseer Karvashena Halikot, tongue: translation}
     - {name: Fisera, tongue: helonic, built: [fisera]}
-    - {name: Epistémion, tongue: helonic, built: [plum, epistémion]}
+    - {name: Epistémion, tongue: helonic, kind: body, built: [plum, epistémion]}
     - {name: Paraklavos, tongue: byzarian}
     - {name: Parzhelion Trividek, tongue: byzarian}
     - {name: Patriarch Adhélimis Ghotones, tongue: translation}

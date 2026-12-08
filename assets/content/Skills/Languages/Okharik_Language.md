@@ -4820,14 +4820,17 @@ data:
     - {name: Magara Village, tongue: translation}
     - {name: Master of the Hunt, tongue: translation}
     - {name: Mbarelo, tongue: okharik, kind: given}
-    - {name: Ndawelari Thakwaring, tongue: okharik, built: [ndawel-, -ari, thakwari, -ing]}
+    - name: Ndawelari Thakwaring
+      tongue: okharik
+      kind: deity
+      built: [ndawel-, -ari, thakwari, -ing]
     - {name: Ndumbari Zhabing, tongue: okharik, built: [ndumb-, -ari, zhab-, -ing]}
     - {name: Ngarali, tongue: okharik, kind: place}
     - {name: Njeko, tongue: okharik, kind: place}
     - {name: Ngolu Nkaring, tongue: okharik, built: [ngolu, nkaru, -ing]}
     - {name: Ngorasha Tribe, tongue: translation}
     - {name: Ngorasha Village, tongue: translation}
-    - {name: Nkaru'thar, tongue: okharik, built: [nkaru, thar-]}
+    - {name: Nkaru'thar, tongue: okharik, kind: deity, built: [nkaru, thar-]}
     - {name: Of the People, tongue: translation}
     - {name: Okharik, tongue: translation}
     - {name: Okharik Language, tongue: translation}
@@ -4840,7 +4843,10 @@ data:
     - {name: Okhelo, tongue: okharik, kind: place}
     - {name: Oracle, tongue: translation}
     - {name: Outcast, tongue: translation}
-    - {name: Pemburari Khutheling, tongue: okharik, built: [pembur-, -ari, khuthel, -ing]}
+    - name: Pemburari Khutheling
+      tongue: okharik
+      kind: deity
+      built: [pembur-, -ari, khuthel, -ing]
     - {name: Pemburari Khutheling Spirit Power, tongue: translation}
     - {name: Priest, tongue: translation}
     - {name: Pyremant Thokorin, tongue: translation}
@@ -4903,19 +4909,19 @@ data:
     - {name: Wámbuchi Village, tongue: translation}
     - {name: Warden of the Frontier, tongue: translation}
     - {name: Yanda Zohiring, tongue: okharik, kind: place}
-    - {name: Yenor Zohiring, tongue: okharik, built: [yenor, zohira, -ing]}
+    - {name: Yenor Zohiring, tongue: okharik, kind: body, built: [yenor, zohira, -ing]}
     - {name: Yéshiro Tribe, tongue: translation}
     - {name: Yéshiro Village, tongue: translation}
-    - {name: Yombel Ngoriring, tongue: okharik, built: [yombel, ngorira, -ing]}
+    - {name: Yombel Ngoriring, tongue: okharik, kind: deity, built: [yombel, ngorira, -ing]}
     - {name: Yombel Ngoriring Spirit Power, tongue: translation}
     - {name: Zarhanis, tongue: okharik, kind: place}
     - {name: Zhíkande Tribe, tongue: translation}
     - {name: Zhíkande Village, tongue: translation}
-    - {name: Zhimbalu Ombing, tongue: okharik, built: [zhimbalu, ombe, -ing]}
+    - {name: Zhimbalu Ombing, tongue: okharik, kind: deity, built: [zhimbalu, ombe, -ing]}
     - {name: Zhimbalu Ombing Spirit Power, tongue: translation}
     - {name: Zhonkari Nkaring, tongue: okharik, built: [zhonk-, -ari, nkaru, -ing]}
     - {name: Zohira, tongue: okharik, built: [zoh-, -ira]}
-    - {name: Zohu Shéngeling, tongue: okharik, built: [zoh-, -u, shengel, -ing]}
+    - {name: Zohu Shéngeling, tongue: okharik, kind: deity, built: [zoh-, -u, shengel, -ing]}
     - {name: Zohu Shéngeling Spirit Power, tongue: translation}
     - {name: Ntemba Kásara, tongue: okharik, kind: given}
     - {name: Chief Ntemba, tongue: translation}

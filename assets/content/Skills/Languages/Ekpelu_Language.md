@@ -5751,7 +5751,7 @@ data:
     - {name: The Balola, tongue: translation}
     - {name: Balola Camp, tongue: translation}
     - {name: Balola Tribe, tongue: translation}
-    - {name: Biko, tongue: ekpelu, built: [biko]}
+    - {name: Biko, tongue: ekpelu, kind: people, built: [biko]}
     - {name: Caller of the New Moon, tongue: translation}
     - {name: Caller of the Sogola, tongue: translation}
     - {name: Canopy Foragers, tongue: translation}
@@ -5799,7 +5799,7 @@ data:
     - {name: Kpaso, tongue: ekpelu, built: [kpaso]}
     - {name: Kubi Gbele, tongue: ekpelu, kind: place, built: [kubi, gbele]}
     - {name: Kubi Sewi, tongue: ekpelu, kind: place, built: [kubi, sewi]}
-    - {name: Kubindo, tongue: ekpelu, built: [kubi, -ndo]}
+    - {name: Kubindo, tongue: ekpelu, kind: people, built: [kubi, -ndo]}
     - {name: Leader of the Spotted Guard, tongue: translation}
     - {name: The Leopard King, tongue: translation}
     - {name: Leopard King, tongue: translation}
@@ -5813,7 +5813,7 @@ data:
     - {name: Luwala, tongue: ekpelu, kind: byname, built: [luwa, -la]}
     - {name: Luwala Camp, tongue: translation}
     - {name: Luwala Tribe, tongue: translation}
-    - {name: Luwando, tongue: ekpelu, built: [luwa, -ndo]}
+    - {name: Luwando, tongue: ekpelu, kind: people, built: [luwa, -ndo]}
     - {name: Maker of the Ewudi, tongue: translation}
     - {name: Mbeko Sewila, tongue: ekpelu, kind: given, built: [mbeko, sewi, -la]}
     - {name: Mbeli, tongue: ekpelu, built: [mbeli]}
@@ -5834,7 +5834,7 @@ data:
     - {name: The Old River, tongue: translation}
     - {name: Pewa Gbasa, tongue: ekpelu, built: [pewa, gbasa]}
     - {name: Pewa Ngoto, tongue: ekpelu, built: [pewa, ngoto]}
-    - {name: Pewaye, tongue: ekpelu, built: [pewa, -ye]}
+    - {name: Pewaye, tongue: ekpelu, kind: people, built: [pewa, -ye]}
     - {name: Rano Ngotola, tongue: ekpelu, kind: given, built: [rano, ngoto, -la]}
     - {name: Receiver of Gifts, tongue: translation}
     - {name: Red-Spear, tongue: translation}
@@ -5864,7 +5864,7 @@ data:
     - {name: Wenela Camp, tongue: translation}
     - {name: Wenela Tribe, tongue: translation}
     - {name: Wibo, tongue: ekpelu, built: [wibo]}
-    - {name: Yesoma, tongue: ekpelu, built: [yeso, -ma]}
+    - {name: Yesoma, tongue: ekpelu, kind: people, built: [yeso, -ma]}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

@@ -6599,13 +6599,13 @@ data:
       meaning: "a name in another tongue of the setting, as its speakers give it"
     - {tag: other, meaning: a name in no tongue these pages name}
   register:
-    - {name: Lusinia, tongue: elavendri}
+    - {name: Lusinia, tongue: elavendri, kind: deity}
     - {name: Berav, tongue: elavendri, kind: place}
     - {name: Kírtala, tongue: elavendri, kind: given}
     - {name: Sírtala, tongue: elavendri, kind: given}
-    - {name: Dhárgandi, tongue: elavendri}
+    - {name: Dhárgandi, tongue: elavendri, kind: body}
     - {name: Ronken, tongue: elavendri, kind: given}
-    - {name: Sélmoros, tongue: elavendri}
+    - {name: Sélmoros, tongue: elavendri, kind: deity}
     - {name: Áelithra, tongue: elavendri, kind: given}
     - {name: Énevin, tongue: elavendri, kind: byname}
     - {name: Áelendan Wardens, tongue: translation}
@@ -6672,7 +6672,7 @@ data:
     - {name: Thoren Pelthal, tongue: elavendri, kind: given}
     - {name: Velthra Othral, tongue: elavendri, kind: given}
     - {name: Jalith Kálmereth, tongue: elavendri, kind: given}
-    - {name: Élavendri, tongue: elavendri}
+    - {name: Élavendri, tongue: elavendri, kind: people}
     - {name: Áelendan People, tongue: translation}
     - {name: People of the Pact, tongue: translation}
     - {name: Áelendan Tribes, tongue: translation}
@@ -6735,7 +6735,7 @@ data:
     - {name: Élavendre, tongue: elavendri, kind: place}
     - {name: Élavendre Region, tongue: translation}
     - {name: Élavendren People, tongue: translation}
-    - {name: Élavendren, tongue: elavendri}
+    - {name: Élavendren, tongue: elavendri, kind: people}
     - {name: The Fae Courts, tongue: translation}
     - {name: Kardeth, tongue: elavendri, kind: byname}
     - {name: Lirve, tongue: elavendri, kind: place}
@@ -7003,7 +7003,7 @@ data:
     - {name: Sirlathen, tongue: elavendri, kind: place}
     - {name: Gandelis, tongue: elavendri, kind: place}
     - {name: Kalvanel, tongue: elavendri, kind: place}
-    - {name: Zétmarendon, tongue: elavendri}
+    - {name: Zétmarendon, tongue: elavendri, kind: body}
     - {name: Ranthor Párdalen, tongue: elavendri, kind: given}
     - {name: Néthara Halren, tongue: elavendri, kind: given}
     - {name: Orlen Tárvenel, tongue: elavendri, kind: given}
