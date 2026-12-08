@@ -413,7 +413,7 @@ The Dark Resurrection
 : Hvirnorv's servants are gathering ritual components scattered across the northern lands, and agents of Eidgar race to destroy them before Hvirnorv can collect them all.
 
 The Heart of Judgment
-: The corrupted relic still contains a spark of its original divine power, and it hangs at Hvirnorv's chest.
+: The corrupted relic still contains a spark of its original divine power, and it hangs at Hvirnorv's chest. The faith of Eidgar wants it back in its ruined temple, and Vraldorv One-Hand seeks companions bold enough to take it from the Deathmage. Winning it means facing Hvirnorv at close quarters, and whoever carries it off draws the full weight of his hunt.
 
 Nightwight Civil War
 : Hvirnorv's ambition has drawn the suspicion of other Nightwight lords, who fear he plans to usurp Nahild's authority. A power struggle among the Helspawn could be exploited, but if Hvirnorv wins it, the Council is wholly his.

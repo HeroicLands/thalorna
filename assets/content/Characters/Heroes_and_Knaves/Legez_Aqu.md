@@ -560,7 +560,7 @@ Lem'Nelgir [[being-iqenakht2|Iqenakht]]
 : Legez travels with the astrologer Amqelet-Zelemu Legulu’akun, the scholar [[being-legiretilmyz|Legiret Ilmy-Za]], and the ranger [[being-atenhershr|Atazkharu]]. The company is small, self-sufficient, and bound together by the shared purpose of the Convergence quest. Legez functions as the group's spiritual guide, legal advisor, and—when necessary—its most capable fighter.
 
 [The Faithful Remnant]{.name data-type="affiliation"}
-: A handful of scattered priests and former Wazu throughout the empire who either knew Legez personally or who have heard enough about the circumstances of his exile to doubt the official story. They do not constitute an organized network—most do not know each other—but they represent a potential source of shelter, information, and moral support should Legez ever attempt to rebuild his case. Gulme in Anlagh-Zetun is the most active, but there are others: a retired Lem'Nelgir in the delta who trained alongside Legez, a Wazu scholar who independently noticed discrepancies in the Khelunu augury records before being transferred to a remote provincial temple.
+: A handful of scattered priests and former Wazu throughout the empire who either knew Legez personally or who have heard enough about the circumstances of his exile to doubt the official story. They do not constitute an organized network—most do not know each other—but they represent a potential source of shelter, information, and moral support should Legez ever attempt to rebuild his case. Gulme in Anlagh-Zetun is the most active, but there are others, among them a retired Lem'Nelgir in the delta who trained alongside Legez.
 
 ## Plot Hooks
 
@@ -582,7 +582,7 @@ The Scales of Judgment
 :::secret {title="What the Game Master knows"}
 Gulmenwati holds the original astronomical cross-references, copied out before the archive was sealed and hidden among the granary-tally rolls of the Qe'aret temple of Anlagh-Zetun, the one place Anlaghafu's agents do not read. He will give them to Legez in person and to no courier, and his messages stop short of saying where they are.
 
-The woman of the Second Witness is what she claims to be. Her partial evidence, gathered independently, corroborates Legez's claims, and Anlaghafu's agents are watching for exactly this kind of contact.
+The woman of the Second Witness is what she claims to be. Her partial evidence, gathered independently, corroborates Legez's claims, and Anlaghafu's agents are watching for exactly this kind of contact. She belongs to the Faithful Remnant: a Wazu scholar who noticed discrepancies in the Khelunu augury records on her own before her transfer to a remote provincial temple.
 
 Iqenakht's network does not hunt Legez at random. It follows the astrologer's company, because the Halzi'a Zabqarre has learned that the Convergence quest crosses the selat's border and wants the prophecy before it reaches the court.
 :::
