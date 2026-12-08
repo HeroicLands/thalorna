@@ -40,7 +40,7 @@ Eagle catching belongs to Flint Hill, and the men of the village teach it to no 
 
 ## The North Trade
 
-Flint Hill is the last village up the river. Above it the valley narrows, the grass thins into aspen parkland, and the northern bands go on toward the forest to trade with the [Spruce People]{.name data-type="lore/culture"}. When they come back down the river in autumn, they bring furs, birch-bark canoes, and copper from beyond the forest, and Flint Hill trades for them first. A birch-bark canoe from the north is the finest thing on the river, and the village keeps three of them for ferrying the lodge owners across.
+Flint Hill is the last village up the river. Above it the valley narrows, the grass thins into aspen parkland, and the northern bands go on toward the forest to trade with the [[lore-kawiskakclt|Spruce People]]{.name}. When they come back down the river in autumn, they bring furs, birch-bark canoes, and copper from beyond the forest, and Flint Hill trades for them first. A birch-bark canoe from the north is the finest thing on the river, and the village keeps three of them for ferrying the lodge owners across.
 
 ## The Failing or the Quarrel {#present}
 

@@ -23,7 +23,7 @@ data:
 
 ## Overview {#overview}
 
-Hammerstone is heard before it is seen. From the lake a canoe catches the sound of stone on copper from a mile out, a steady knocking from a dozen hearths at once, and then the village comes into sight on a rocky point of the [Copper Lake]{.name data-type="place/feature"}'s northern shore: a palisade of pine stakes, the smoke of forty fires and a beach lined with big lake canoes. The name (_kahnekwaroten_) means the place of hammers. About 1,500 people of the Copper People live here, and it is the largest village of the [[place-kahnionrgn|Western Lakes]] and the place where most of the north's copper is made into something.
+Hammerstone is heard before it is seen. From the lake a canoe catches the sound of stone on copper from a mile out, a steady knocking from a dozen hearths at once, and then the village comes into sight on a rocky point of the [Copper Lake]{.name ref="#copper-lake"}'s northern shore: a palisade of pine stakes, the smoke of forty fires and a beach lined with big lake canoes. The name (_kahnekwaroten_) means the place of hammers. About 1,500 people of the Copper People live here, and it is the largest village of the [[place-kahnionrgn|Western Lakes]] and the place where most of the north's copper is made into something.
 
 ## The Smiths
 

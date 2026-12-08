@@ -49,7 +49,7 @@ Gureshai of Zargandur is a 27-year-old man who stands 6'0" tall and is of medium
 
 Gureshai of Zargandur is the heir-in-exile of the [[affiliation-hsezargandur|House of Zargandur]], the war-house of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]], and he is the one Tellumi prince who talks about taking his city back by force. He holds a commission in the cavalry of the [[affiliation-kngdmmrdd|Kingdom of Amradad]], because Kingdom law forbids the exile retinues any military activity and the Kingdom's own ranks are the one place a Tellumi prince can learn war in the open. His court is a small house in [[place-shebarakhend|Shebarakhend]] with a stable bigger than the house.
 
-His house was the first to fall in [The Breaking]{.name data-type="lore/history"}. On the last morning of [[place-zargandur|Zargandur]] its cavalry rode out of the north gate to meet the [Zhoqarod]{.name data-type="affiliation/polity"} host and was killed on the [[place-henhulpedin|Henhutpedin]], the blood-field, to the last rider, the princes of the house among them. The house keeps the riders' names on a tablet that has never been read over them, and Gureshai has known every name since he was five.
+His house was the first to fall in [[lore-turembrkng|The Breaking]]{.name}. On the last morning of [[place-zargandur|Zargandur]] its cavalry rode out of the north gate to meet the [Zhoqarod]{.name data-type="affiliation/polity"} host and was killed on the [[place-henhulpedin|Henhutpedin]], the blood-field, to the last rider, the princes of the house among them. The house keeps the riders' names on a tablet that has never been read over them, and Gureshai has known every name since he was five.
 
 ## Background
 

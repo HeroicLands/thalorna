@@ -335,7 +335,7 @@ When a shaman seeks contact with an ancestor, the shaman _transfers their own so
 
 In neither case is the ancestor _pulled back_ against will or _bound_ to a corporeal medium. The shaman goes to them. The ancestor is consulted on their own terms. Both parties consent. The interaction respects the ancestor's continued residence in the spirit realm.
 
-This is not necromancy. It is sacred practice, and animistic and shamanic traditions are entirely correct to defend it as something different in kind from what necromancers do. The [Sekran]{.name data-type="affiliation"} and other authorities sometimes lump the two together for political reasons (it is convenient to call all soul-related folk magic "necromancy" so as to suppress it uniformly), but the cosmological distinction is real and matters.
+This is not necromancy. It is sacred practice, and animistic and shamanic traditions are entirely correct to defend it as something different in kind from what necromancers do. [[affiliation-sekran|The Arcane Inquisition]]{.name} and other authorities sometimes lump the two together for political reasons (it is convenient to call all soul-related folk magic "necromancy" so as to suppress it uniformly), but the cosmological distinction is real and matters.
 
 ### Forms of Necromantic Work
 

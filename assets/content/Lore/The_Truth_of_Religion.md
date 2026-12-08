@@ -328,7 +328,7 @@ A high-Aura priest, witch, or hedge-mage trained in a curse-framework can perfor
 
 Framework curses are more dangerous and more durable than inspirational ones. They typically last longer than blessings—often months or years rather than a single month—because they are not structured around regular renewal. They can sometimes be lifted by another framework-practitioner, but doing so requires identifying the specific curse-framework that was used and applying a counter-framework, which is non-trivial.
 
-The [Sekran]{.name data-type="affiliation"} hunts framework-cursing practitioners aggressively. A framework curse is unsanctioned magic with identifiable victims, which is exactly the kind of thing the [[affiliation-ordoarcanis|Order's]] enforcement arm exists to suppress. Folk practitioners who work with curses operate at considerable personal risk.
+[[affiliation-sekran|The Arcane Inquisition]]{.name} hunts framework-cursing practitioners aggressively. A framework curse is unsanctioned magic with identifiable victims, which is exactly the kind of thing the [[affiliation-ordoarcanis|Order's]] enforcement arm exists to suppress. Folk practitioners who work with curses operate at considerable personal risk.
 
 ### Mixed Curses
 

@@ -54,7 +54,7 @@ She is the most rigorous of the exile theologians, and her best-known work, _[On
 
 ## Background
 
-**The priest-house.** Narvuna was born in Shebarakhend into the house's senior line, the daughter of a Delkoshekh and a copyist. Her house took the worst of the killing of the clergy in [The Breaking]{.name data-type="lore/history"}, and the house's children learn its losses by rote, recited without a change of voice. She entered the Shekhulukhem's schooling at nine and was ordained at twenty-eight.
+**The priest-house.** Narvuna was born in Shebarakhend into the house's senior line, the daughter of a Delkoshekh and a copyist. Her house took the worst of the killing of the clergy in [[lore-turembrkng|The Breaking]]{.name}, and the house's children learn its losses by rote, recited without a change of voice. She entered the Shekhulukhem's schooling at nine and was ordained at twenty-eight.
 
 **The book.** She wrote _On the Ungrantable Land_ in her thirties, after a [Tozhirod]{.name data-type="affiliation/polity"} scholar's defense of the Promise reached the school in a merchant's luggage. She wrote it for Atarzád readers as much as Tellumi ones, in the plainest Tellumi she could write, and she has rewritten its third chapter twice in answer to Tozhirod replies.
 

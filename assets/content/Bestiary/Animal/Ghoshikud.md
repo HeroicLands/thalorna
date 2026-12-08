@@ -215,7 +215,7 @@ An adult spends nearly its entire life below the surface. Dug up and set on open
 
 ## In the Land
 
-The Ghoshikud lives in the dune fields of the Ghoshiqor, in the sand seas the road crosses between the [Long Dry]{.name data-type="place/feature"} and the wells beyond [[place-qisomrktcmp|Qiiso]]. It needs a dune with a steep, sheltered lee face of loose sand, a wind that blows from one direction for most of a season, and a steady supply of animals that want shade. The sand seas around [[place-wilud|Vulud]] hold more of them than any other country, since the drowned city's walls and tower tops throw long shadows across the lee faces of the dunes, and every animal in a day's march comes to them.
+The Ghoshikud lives in the dune fields of the Ghoshiqor, in the sand seas the road crosses between the [[place-longdry|Long Dry]]{.name} and the wells beyond [[place-qisomrktcmp|Qiiso]]. It needs a dune with a steep, sheltered lee face of loose sand, a wind that blows from one direction for most of a season, and a steady supply of animals that want shade. The sand seas around [[place-wilud|Vulud]] hold more of them than any other country, since the drowned city's walls and tower tops throw long shadows across the lee faces of the dunes, and every animal in a day's march comes to them.
 
 A pit is not permanent. A shifting dune buries its own trap in a season, and a Ghoshikud that feeds well digs a new one a few hundred paces off. The animal moves at night, under the sand, and a dune field with a dozen Ghoshikud holds a dozen pits in various stages of use.
 

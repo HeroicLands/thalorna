@@ -16,7 +16,7 @@ data:
 
 ## Overview {#overview}
 
-The fell stands over the last stretch of the pass road that climbs from the farms below [[place-horgsvangur|Horgsvangur]] to the far side of the range. Its bald crown is turf over stone, and under the turf lies a ship. The herders of the upper steads call the hill by the name of the man buried in it: **Unthmilsfell**, the fell of [Unthmil]{.name data-type="being/npc"}. His own name is the far side of a pass, _unth-_, with a man's ending, and the hill is named for what he held.
+The fell stands over the last stretch of the pass road that climbs from the farms below [[place-horgsvangur|Horgsvangur]] to the far side of the range. Its bald crown is turf over stone, and under the turf lies a ship. The herders of the upper steads call the hill by the name of the man buried in it: **Unthmilsfell**, the fell of [Unthmil]{.name ref="#unthmil"}. His own name is the far side of a pass, _unth-_, with a man's ending, and the hill is named for what he held.
 
 Unthmil was a hall-lord in [The Age of Halls]{.name data-type="lore/calendar"}, before there were kings. He held the pass against whatever came up the far road, and he fell holding it. His heir fell at his side. The dead were carried up the fell, the ship was dragged to the crown and the turf was raised over it with the war-band laid around the keel. Nobody was left to drink the grave-ale. The hall that held the pass broke up, the line of its jarls ended, and the cup the heir was owed went undrunk. In the north's reckoning that leaves an empty high seat and a dead man still in it.
 
@@ -32,7 +32,7 @@ The [[affiliation-nalok|Nalok]] work in secret to widen the reach of [[lore-ginn
 
 ## Layers {#history}
 
-The howe is older than the kingdoms. [Unthmil]{.name data-type="being/npc"} held the pass in [The Age of Halls]{.name data-type="lore/calendar"}, before there were kings, and fell holding it with his heir at his side. The dead were carried up the fell, the ship was dragged to the crown and the turf was raised over it with the war-band laid around the keel, and no one was left to drink the grave-ale. The cairns along the pass road mark the hall-lord's drott who fell in the pass, and the herders' share at [[lore-veturnetur|Veturnetur]] is the courtesy the people of the upper steads have kept to him since.
+The howe is older than the kingdoms. Unthmil held the pass in [The Age of Halls]{.name data-type="lore/calendar"}, before there were kings, and fell holding it with his heir at his side. The dead were carried up the fell, the ship was dragged to the crown and the turf was raised over it with the war-band laid around the keel, and no one was left to drink the grave-ale. The cairns along the pass road mark the hall-lord's drott who fell in the pass, and the herders' share at [[lore-veturnetur|Veturnetur]] is the courtesy the people of the upper steads have kept to him since.
 
 ## What Is There Now {#present}
 

@@ -37,7 +37,7 @@ Revunai Kishneshun is a 57-year-old man who stands 5'10" tall and is of medium b
 
 # Dossier {#dossier}
 
-Revunai Kishneshun is a landholder of the [[affiliation-kngdmmrdd|Kingdom of Amradad]], a Tellumi of the exile community whose grandfather bought orchards on the Kingdom's coast after [The Breaking]{.name data-type="lore/history"} and whose family has grown rich on them since. The merchants of the western ports, who buy his dates and sell him curiosities, call him the Duke, and he lets them. His house in [[place-shebarakhend|Shebarakhend]] is a museum of other people's treasures: Tellumi tablets, Khelathi seals, Vilérian glass and a room of perfume bottles nobody else may open.
+Revunai Kishneshun is a landholder of the [[affiliation-kngdmmrdd|Kingdom of Amradad]], a Tellumi of the exile community whose grandfather bought orchards on the Kingdom's coast after [[lore-turembrkng|The Breaking]]{.name} and whose family has grown rich on them since. The merchants of the western ports, who buy his dates and sell him curiosities, call him the Duke, and he lets them. His house in [[place-shebarakhend|Shebarakhend]] is a museum of other people's treasures: Tellumi tablets, Khelathi seals, Vilérian glass and a room of perfume bottles nobody else may open.
 
 He is assembling an expedition to a crumbling monastery high in the [Kuran Mountains]{.name data-type="place/feature"}, where fragments of the formula of [[being-vurinay|Vurinai]] the Ascendant, a perfumer of the ancient age, are said to have surfaced. He wants the formula for the collection, and he does not much care who else wanted it first.
 

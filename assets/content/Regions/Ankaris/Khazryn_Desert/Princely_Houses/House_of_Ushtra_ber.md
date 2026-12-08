@@ -70,7 +70,7 @@ The **House of Ushtra-ber** rules [[place-ushtraber|Ushtra-ber]], the last found
 
 ## The Prince and the Forms
 
-The prince is [Nartemai of Ushtra-ber]{.name data-type="being/npc"}, fifty, hard-faced and exact. His court keeps ceremonial forms that have been forgotten everywhere else in the belt. A petitioner kneels at a marked place on the floor and says nothing until the Keeper of the Tablets has read the petition aloud, and every decision is pressed on a clay tablet before the petitioner leaves the room. A stranger who presents himself the way he would at an exile court in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] is made to go back and do the whole ceremony again. A visitor who learns the forms before arriving finds the court helpful, because the forms are the only hospitality the house offers.
+The prince is [[being-nartemayusht|Nartemai of Ushtra-ber]]{.name}, fifty, hard-faced and exact. His court keeps ceremonial forms that have been forgotten everywhere else in the belt. A petitioner kneels at a marked place on the floor and says nothing until the Keeper of the Tablets has read the petition aloud, and every decision is pressed on a clay tablet before the petitioner leaves the room. A stranger who presents himself the way he would at an exile court in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] is made to go back and do the whole ceremony again. A visitor who learns the forms before arriving finds the court helpful, because the forms are the only hospitality the house offers.
 
 The city is built the same way: dressed stone, shuttered windows against the wind, streets swept every dawn, and a shrine to [[affiliation-zurathra|Zúrathra]] at the head of the valley that is a spring in a stone ring with a single lamp.
 

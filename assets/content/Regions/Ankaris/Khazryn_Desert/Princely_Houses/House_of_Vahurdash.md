@@ -65,7 +65,7 @@ The **House of Vahurdash** is the house of the red peak, [[place-darhertnhr|Darh
 
 ## The Head
 
-The head of the house is [Khorsád-Vahur]{.name data-type="being/npc"}, who holds the title by the recent acclamation of the settlers and not by ancient right, and who sits at the [[affiliation-cnclprinces|Council of the Princes]] as a kind of seventh among equals. He receives an outsider only with his steward beside him, and he is courteous in the way of a man who has learned that anything he says is carried to the [[affiliation-kngdmmrdd|Kingdom of Amradad]]. The house keeps a token guard and no more, and it hires hard men for the dusk watch when it needs one.
+The head of the house is [[being-khorsadvahur|Khorsád-Vahur]]{.name}, who holds the title by the recent acclamation of the settlers and not by ancient right, and who sits at the [[affiliation-cnclprinces|Council of the Princes]] as a kind of seventh among equals. He receives an outsider only with his steward beside him, and he is courteous in the way of a man who has learned that anything he says is carried to the [[affiliation-kngdmmrdd|Kingdom of Amradad]]. The house keeps a token guard and no more, and it hires hard men for the dusk watch when it needs one.
 
 The house's strength is its claim. Vahurdash is a city given back to the desert and taken back from it, the one Tellumi city ever recovered, and every exile court in Amradad tells its children so. The [[affiliation-tribestrzd|Atarzád]] of the central belt tolerate the settlement because it costs them nothing, pays a quiet tribute in dates, and holds the poorest ground on the rim.
 

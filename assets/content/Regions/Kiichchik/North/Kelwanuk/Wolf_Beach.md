@@ -30,7 +30,7 @@ The eulachon (_hulis_) come into the river at the end of winter in such numbers 
 
 ## The Grease Trail
 
-In early summer, once the snow is off the pass, the carriers of Mukwasis go over the mountains with boxes of grease on their backs: twenty days' walk to the dry country of the [[affiliation-tenlaya|Grass People]] beyond, and the great salmon falls of the western bands at [Falling Water]{.name data-type="place/settlement"}. They come back before the snow with robes, dried roots and, now and then, copper. The trail is the Wolf House's: other houses' traders may walk it, but they pay the Wolf House a box in ten.
+In early summer, once the snow is off the pass, the carriers of Mukwasis go over the mountains with boxes of grease on their backs: twenty days' walk to the dry country of the [[affiliation-tenlaya|Grass People]] beyond, and the great salmon falls of the western bands at [[place-hiyespito|Falling Water]]{.name}. They come back before the snow with robes, dried roots and, now and then, copper. The trail is the Wolf House's: other houses' traders may walk it, but they pay the Wolf House a box in ten.
 
 The carriers are led by [[being-melumniksala|Melumniksala]], Carries the Grease, a noble of the Wolf House who has walked the trail twenty-two times and speaks enough of the Grass People's tongue to bargain without signs. The noble of the Eagle House who holds the coast's seat at the [[affiliation-redstncmpct|Red Stone Compact]] goes over the mountains with her each summer, because hers is the only road from the coast toward the Red Quarry.
 

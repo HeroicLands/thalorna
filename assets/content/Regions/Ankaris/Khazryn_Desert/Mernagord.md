@@ -33,7 +33,7 @@ The city is plain and old. Its walls stand on the foundations of the original ci
 
 ## The House and the Atarzád {#present}
 
-The ruling prince, [Hemvanai of Mernagord]{.name data-type="being/npc"}, is in his sixties, cautious, and inclined to accommodation with the Kingdom of Amradad and, warily, with the [[affiliation-tribestrzd|Atarzád]] who hold the four lost cities. His household guard of about a hundred men is the largest of the three free houses', and it is no army. The [Ozhmarod]{.name data-type="affiliation"}, the Atarzád tribe of the western belt, sit at the gates of [[place-oasishirvn|Shirvan]] a few days east and could take the city in a season. They do not, because they find a free Tellumi city more useful than a conquered one: its prince is a channel to the Kingdom, and its salt reaches markets the Atarzád cannot.
+The ruling prince, [[being-hemvanaymern|Hemvanai of Mernagord]]{.name}, is in his sixties, cautious, and inclined to accommodation with the Kingdom of Amradad and, warily, with the [[affiliation-tribestrzd|Atarzád]] who hold the four lost cities. His household guard of about a hundred men is the largest of the three free houses', and it is no army. The [Ozhmarod]{.name data-type="affiliation"}, the Atarzád tribe of the western belt, sit at the gates of [[place-oasishirvn|Shirvan]] a few days east and could take the city in a season. They do not, because they find a free Tellumi city more useful than a conquered one: its prince is a channel to the Kingdom, and its salt reaches markets the Atarzád cannot.
 
 Atarzád merchants have sounded Hemvanai out about a trade compact. The exile houses regard the idea as treason, and the oasis is full of people who say so loudly, and as many who do not.
 

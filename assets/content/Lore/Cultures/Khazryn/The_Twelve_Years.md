@@ -46,7 +46,7 @@ In the eleventh year the tribes took [[place-oasishirvn|Shirvan]], the first cit
 
 The war's name holds twelve years. We say that the Promise brought the tribes through them, and that the four cities taken in that war are the four cities we hold. The Tellumi keep the dead, the lost temples and the burned tablets in their telling. They say the war is not over while their claim remains open. We do not grant that claim, and they do not grant ours. Do not take a silence in either telling for peace.
 
-At Mount Shofar we renew the Covenant before the [Unconsuming Flame]{.name data-type="place/site"}. The Toqel keeps the flame, the tribes hear the Promise again, and each child learns the names of the twelve tribes. The Tellumi recite their case in their courts and in the cities we took. We know the lamps they light for the war-house's dead. We know the ground where their riders lie. Still we say the land was promised, and we will not cast the Promise out of our mouths.
+At Mount Shofar we renew the Covenant before the [[place-unconsflame|Unconsuming Flame]]{.name}. The Toqel keeps the flame, the tribes hear the Promise again, and each child learns the names of the twelve tribes. The Tellumi recite their case in their courts and in the cities we took. We know the lamps they light for the war-house's dead. We know the ground where their riders lie. Still we say the land was promised, and we will not cast the Promise out of our mouths.
 
 ## See Also
 

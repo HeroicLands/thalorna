@@ -32,7 +32,7 @@ The captives come back to Lamekis. The Bear House sells them on its beach to any
 
 ## Politics {#present}
 
-The chief of the Bear House is [[being-yaldukita|Yaldukita]], Gives Wealth, the third of his house to hold its highest name and the first to make it matter. He has given two feasts in four years greater than anything the Eagle House of [[place-tsilkasis|Tsilkasis]] has answered, and this winter he gives a third. If the Eagle House cannot answer it, the coast seats the Bear House first.
+The chief of the Bear House is [[being-yaldukita|Yaldukita]]{.name}, Gives Wealth, the third of his house to hold its highest name and the first to make it matter. He has given two feasts in four years greater than anything the Eagle House of [[place-tsilkasis|Tsilkasis]] has answered, and this winter he gives a third. If the Eagle House cannot answer it, the coast seats the Bear House first.
 
 The coast is divided about it. The northern houses say that beads paid to keep raiders away are a price, not wealth, and that a gift made of another people's fear is no gift. The Bear House answers that every copper on the coast was paid for by someone. The Keeper of the Count of the Orca House, [[being-kalunukwas|Kalunukwas]], has been asked whether she will count the Strand as the Bear House's gift, and has said she will count what is given at the feast, and nothing about where it came from.
 
@@ -52,7 +52,7 @@ The houses stand in a double row on the sandspit, the only village on the coast 
 
 Twenty years ago Lamekis was a minor village of a minor house. The Strand began as beads sent by the chiefs of the northern Shell-Bead People so that the Cedar war canoes would leave their towns alone, and the Bear House became the house that receives it. Yaldukita is the third of his house to hold its highest name, and the first to turn the Strand and the captive market into feasts the whole coast must answer.
 
-Twenty years ago Bear Beach was a minor village of a minor house. [Yaldukita]{.name data-type="being/npc"}, Gives Wealth, is the third of his house to hold its highest name and the first to make it matter. He has given two feasts in four years greater than anything the Eagle House has answered, and his Keeper of the Count, Tsamalkalu, has kept the Bear House's count for thirty years. The house receives the Northern Strand of beads each spring for the whole coast.
+Twenty years ago Bear Beach was a minor village of a minor house. Yaldukita, Gives Wealth, is the third of his house to hold its highest name and the first to make it matter. He has given two feasts in four years greater than anything the Eagle House has answered, and his Keeper of the Count, Tsamalkalu, has kept the Bear House's count for thirty years. The house receives the Northern Strand of beads each spring for the whole coast.
 
 ## See Also {#see-also}
 

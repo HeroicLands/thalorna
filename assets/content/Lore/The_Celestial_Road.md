@@ -117,7 +117,7 @@ The sea passage costs as many months as the camels and loses a larger share of w
 - A tribe has closed its wells to every caravan because its dovaq was killed by a rider of a neighboring tribe, and the rider's tribe has sworn that its range was never at fault.
 - A great leader is gathering tribes along the road into an orghunoq, and his first act has been to double every price.
 - A caravan master has died on the march and the heir cannot read his father's list.
-- A string has come out of the [Long Dry]{.name data-type="place/feature"} with half its camels dead and its water gone, and a guide of the hidden-water bands at the edge of the sand is offering to sell it more than water.
+- A string has come out of the [[place-longdry|Long Dry]]{.name} with half its camels dead and its water gone, and a guide of the hidden-water bands at the edge of the sand is offering to sell it more than water.
 
 ## See Also {#see-also}
 

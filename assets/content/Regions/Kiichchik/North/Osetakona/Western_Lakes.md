@@ -25,7 +25,7 @@ The Western Lakes are the Grove's wealth and its frontier at once. Every sheet o
 
 ## Geography
 
-The westernmost lake is the [Copper Lake]{.name data-type="place/feature"}, cold, deep and clear enough to see a stone at the depth of four men. Its northern shore is bare rock, worn smooth by ice and cut by long ridges running into the water, and in the ridges the copper lies pure, in lumps and threads and sheets that a smith can beat into shape without fire. A long island in the lake holds the richest of it. The Copper People dig there each summer in shallow pits ringed with hammerstones, and leave the island before the autumn storms.
+The westernmost lake is the [Copper Lake]{.name ref="#copper-lake"}, cold, deep and clear enough to see a stone at the depth of four men. Its northern shore is bare rock, worn smooth by ice and cut by long ridges running into the water, and in the ridges the copper lies pure, in lumps and threads and sheets that a smith can beat into shape without fire. A long island in the lake holds the richest of it. The Copper People dig there each summer in shallow pits ringed with hammerstones, and leave the island before the autumn storms.
 
 The lake is dangerous. Its storms come up in an hour, its water kills a swimmer with cold before he can drown, and its fogs hide the shore from a canoe a stone's throw out. The Copper People paddle it in big canoes with high ends, and they do not cross open water after the leaves turn.
 

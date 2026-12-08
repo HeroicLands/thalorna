@@ -21,7 +21,7 @@ Past the last irrigated plot north of [[place-zargandur|Zargandur]], the green s
 
 ## How It Was Made {#history}
 
-In the second year of [The Breaking]{.name data-type="lore/history"}, the [[affiliation-tribestrzd|Atarzád]] took Zargandur. The war-house's cavalry, the strongest in the belt, rode out of the north gate on the last morning to meet the Zhoqarod host on the pasture, and it was killed there to the last rider, the house's princes among them. The city fell by noon.
+In the second year of [[lore-turembrkng|The Breaking]]{.name}, the [[affiliation-tribestrzd|Atarzád]] took Zargandur. The war-house's cavalry, the strongest in the belt, rode out of the north gate on the last morning to meet the Zhoqarod host on the pasture, and it was killed there to the last rider, the house's princes among them. The city fell by noon.
 
 The Atarzád gave their own dead to the flame that night. The Tellumi dead were left. No Delkoshekh was allowed beyond the wall, because worship in the [[affiliation-ahurdaen|Faith of Ahurdaen]] was already forbidden in the city, and the names of the riders were not read from the tablets, nor the lamps lit that the Tellumi light for their dead. Three days later the Zhoqarod drove the bodies into a trench and filled it, and the grass on the trench has grown shorter than the grass either side of it ever since.
 
@@ -44,7 +44,7 @@ Nothing comes out of the field. No shape takes hold of a man. A Zhoqarod picket 
 
 ## What Is Still There
 
-Under the filled trench lie the war-house's weapons and its horse-furniture, unstripped, because the Zhoqarod who filled the trench would not touch them. A [[miscgear-zargbanner|banner-staff of the house]] stands in the trench with its cloth rotted off. The [House of Zargandur]{.name data-type="affiliation/lineage"}, in exile in the [[affiliation-kngdmmrdd|Kingdom of Amradad]], keeps the riders' names on its tablet. The princes' signets are not here: they lie with the household in the trench at [[place-relvanvesul|Relvanvesut]].
+Under the filled trench lie the war-house's weapons and its horse-furniture, unstripped, because the Zhoqarod who filled the trench would not touch them. A [[miscgear-zargbanner|banner-staff of the house]] stands in the trench with its cloth rotted off. The [[affiliation-hsezargandur|House of Zargandur]]{.name}, in exile in the [[affiliation-kngdmmrdd|Kingdom of Amradad]], keeps the riders' names on its tablet. The princes' signets are not here: they lie with the household in the trench at [[place-relvanvesul|Relvanvesut]].
 
 ## Hooks {#hooks}
 

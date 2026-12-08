@@ -540,13 +540,13 @@ Emotional Fragility Regarding Her Brother
 
 ### Patrons
 
-Master Herbalist [Zareshu]{.name data-type="being/npc"}
+Master Herbalist [[being-zareshu2|Zareshu]]{.name}
 : An elderly herbalist who has become something of a mentor figure to Zanut. Zareshu has quietly helped her acquire rare plant specimens and occasionally provides financial support when Zanut's circumstances become desperate, though without Zanut's explicit knowledge.
 
 The Village Healer [[being-letheshu|Letheshu]]
 : A local healer who refers complex cases to Zanut and defends her against criticism, seeing in her work a worthy extension of her own practice.
 
-Noblewoman [Qiya]{.name data-type="being/npc"} of [[affiliation-gartheqeru|Gar-Theqeru]]
+Noblewoman [Qiya]{.name ref="#qiya"} of [[affiliation-gartheqeru|Gar-Theqeru]]
 : A wealthy patron who employs Zanut to create custom remedies. Though Qiya pays well, her actual motivation may be less pure than it appears—she may be cultivating Zanut for purposes Zanut does not yet understand.
 
 ### Enemies

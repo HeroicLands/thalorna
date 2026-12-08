@@ -28,7 +28,7 @@ The tale is about [[lore-twelfthloss|the Loss of the Twelfth]], and its Ozethos 
 
 ## The Signs of the Year
 
-In the year the council of the regency sent the Doran Hilvan into the [Kervaron Spine]{.name data-type="place/feature"}, these signs were reported to the chaplains of the western legions and entered in their books.
+In the year the council of the regency sent the Doran Hilvan into the [[place-kervaron|Kervaron Spine]]{.name}, these signs were reported to the chaplains of the western legions and entered in their books.
 
 At the Twelfth's winter quarters, the kept fire of the legion's shrine was found out in the morning, though the watch swore it had been fed in the night. It was relit from the fire of the Vallar's house, as the rite requires, and the Ozethos entered it.
 

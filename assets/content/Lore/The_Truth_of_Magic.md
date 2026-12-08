@@ -43,7 +43,7 @@ Some of these untrained high-Aura individuals find local frameworks. A village t
 
 The Order dismisses folk magic as superstition. This dismissal is partly motivated reasoning—the Order has a monopoly to protect and cannot afford to acknowledge that competent practitioners are working outside its institutional structure—and partly a failure of recognition. Folk magic does not look like Order magic. It does not produce the spectacular [[affiliation-pirethos|Pirethos]] pyrotechnics or the precise [[affiliation-sideris|Sideris]] bindings the Order's training cultivates. It produces healings, charms, blessings, curses, and minor influences on weather, fertility, and luck. To Order-trained eyes, this is suspicious old-wives' nonsense. To eyes that understand the metaphysics, it is exactly what one would expect: real Aura plus an inherited informal framework producing real but modest effects.
 
-The [Sekran]{.name data-type="affiliation"} understands this better than the rest of the Order. Their hunting of cunning folk is not theatrical—it is the targeted suppression of unsanctioned practitioners, undertaken because the Order's monopoly depends on every Aura-trained channeler being identified, registered, and brought under institutional control.
+[[affiliation-sekran|The Arcane Inquisition]]{.name} understands this better than the rest of the Order. Their hunting of cunning folk is not theatrical—it is the targeted suppression of unsanctioned practitioners, undertaken because the Order's monopoly depends on every Aura-trained channeler being identified, registered, and brought under institutional control.
 
 ## Channeling: The Conversion of Potential to Effect
 

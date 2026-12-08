@@ -19,7 +19,7 @@ The stair from Beit-Shofár ends on a shelf of black stone high on the southern 
 
 The **Unconsuming Flame** is the first holy site of the [[affiliation-tribestrzd|Atarzád]]. In their teaching it is the flame in which [[lore-atarosdty|Ataros]] revealed himself to the prophet [Yotekhor]{.name data-type="being/npc"} and gave him the [Promise of the Tellumel]{.name data-type="lore"}, burning in the open air on bare stone for three days and nights without fuel and without diminishing, and it still burns. Below it on the slope stands the tomb of Yotekhor, the second holy site, and at the mountain's foot lies the priestly seat of [[place-beitshofar|Beit-Shofár]].
 
-The Flame is kept by the Toqel, the Keeper of the Unconsuming Flame and the senior religious authority of the tribes, who is always a [Burqalod]{.name data-type="affiliation"}, always elderly, and raised only when the previous Toqel dies. The present Toqel is [Sighotor son of Nozhikor]{.name data-type="being/npc"}, about eighty winters old.
+The Flame is kept by the Toqel, the Keeper of the Unconsuming Flame and the senior religious authority of the tribes, who is always a [Burqalod]{.name data-type="affiliation"}, always elderly, and raised only when the previous Toqel dies. The present Toqel is [[being-sighotornozh|Sighotor son of Nozhikor]]{.name}, about eighty winters old.
 
 ## Layers {#history}
 
@@ -41,7 +41,7 @@ The keepers light lamps from the Flame for the tribes. At each festival every pi
 
 Three times a year, at the spring equinox, at midsummer and at the autumn equinox, the tribes gather at the Flame for [The Festival of the Promise]{.name data-type="lore/gathering"} and hear the [Covenant]{.name data-type="lore/law"} recited in full before it. At midsummer upward of fifty thousand pilgrims come, and the keepers bring them up the stair tribe by tribe, in an order they set, so that the shelf is never more than full.
 
-The Flame also has a part in government. When the [Council of the Twelve]{.name data-type="affiliation/governmental"} considers acclaiming a Zhudek, a judge with broad authority for the length of a crisis, it consults the Toqel first, and the Toqel reads the will of Ataros in the Flame. A Toqel who comes down from the shelf and says nothing has given an answer too.
+The Flame also has a part in government. When the [[affiliation-cncltwelve|Council of the Twelve]]{.name} considers acclaiming a Zhudek, a judge with broad authority for the length of a crisis, it consults the Toqel first, and the Toqel reads the will of Ataros in the Flame. A Toqel who comes down from the shelf and says nothing has given an answer too.
 
 ## What People Say
 

@@ -26,7 +26,7 @@ Pilgrims climbing to the source stop on the top terrace for the view, which runs
 ## Who Comes
 
 - **Pilgrims** on the road to Mahaprabhava.
-- **Correspondents of [Shemapal Rajapali]{.name data-type="being/npc"}** and other scholars of the kingdom, who want the stone the first kings were hallowed on and have not found it.
+- **Correspondents of [[being-shemarajap|Shemapal Rajapali]]{.name}** and other scholars of the kingdom, who want the stone the first kings were hallowed on and have not found it.
 - **The upper-river villages**, whose goats graze it and whose elders tell the legend.
 
 ## Layers {#history}

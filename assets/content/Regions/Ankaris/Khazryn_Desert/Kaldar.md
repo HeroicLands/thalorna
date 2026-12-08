@@ -35,7 +35,7 @@ The renowned Master [Aldrin Kovoss]{.name data-type="being/npc"} trained [[being
 
 ## Under the Atarzád {#present}
 
-The Atarzád hold the city, and the University belongs to nobody. Its faculty includes Tellumi, Atarzád and foreign scholars, and the [Council of the Twelve]{.name data-type="affiliation/governmental"} has left it alone because it earns money and because Atarzád sons study there. Tellumi professors may teach, and Tellumi students may attend, but they may not hold land in the city, and the water-tax falls on their households as it does elsewhere. The practical rule among the faculty is that a quarrel in the lecture-hall is an academic quarrel, and a quarrel in the street is a matter for the Tozhirod magistrate.
+The Atarzád hold the city, and the University belongs to nobody. Its faculty includes Tellumi, Atarzád and foreign scholars, and the [[affiliation-cncltwelve|Council of the Twelve]]{.name} has left it alone because it earns money and because Atarzád sons study there. Tellumi professors may teach, and Tellumi students may attend, but they may not hold land in the city, and the water-tax falls on their households as it does elsewhere. The practical rule among the faculty is that a quarrel in the lecture-hall is an academic quarrel, and a quarrel in the street is a matter for the Tozhirod magistrate.
 
 ## History {#history}
 

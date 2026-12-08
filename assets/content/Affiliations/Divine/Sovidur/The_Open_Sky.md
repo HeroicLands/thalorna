@@ -99,7 +99,7 @@ The dead are carried to the tribe's laying-out ground (_yeloz_), a stretch of st
 
 A body goes into the ground for one reason only, and the reason is blood. A grave is dug for the one who was killed unavenged, so that he stays where his kin can find him. An Elder Shaman digs it, and the dead man's spear is set upright in the mound. When the feud is ended, in horses or with a marriage, the kin open the grave, carry the bones to the laying-out ground and call the name at last. A spear standing alone in open steppe is an unpaid feud, and the tribe whose dead it marks watches the ground around it.
 
-Where a great many died at once and nobody laid them out or named them, the ground is a kedok (blood-field), and the steppe holds that its dead are still waiting to be called. The steppe's own is [[place-wemaq|Vomek]], where the second orghun killed the tribe that refused his banner and forbade its laying-out. The [Kesukur]{.name data-type="affiliation/polity"} elders speak the names of the killed in their own camp, a day from the water and in the cold season, in [[lore-wemaqcalling|the Calling at Vomek]].
+Where a great many died at once and nobody laid them out or named them, the ground is a kedok (blood-field), and the steppe holds that its dead are still waiting to be called. The steppe's own is [[place-wemaq|Vomek]], where the second orghun killed the tribe that refused his banner and forbade its laying-out. The [[affiliation-kskrtrb|Kesukur]]{.name} elders speak the names of the killed in their own camp, a day from the water and in the cold season, in [[lore-wemaqcalling|the Calling at Vomek]].
 
 ## Under Open Sky
 

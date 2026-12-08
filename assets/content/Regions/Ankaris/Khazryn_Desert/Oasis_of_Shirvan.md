@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-The **Oasis of Shirvan** is the first of the seven Tellumi cities and the holiest, in the western half of [[place-swoasisbelt|Tellumel]], where the Grazian foothills close in on the belt and the [Vurinkarvem cliff]{.name data-type="place/feature"} stands over the town as a wall of pale rock. About sixty thousand people live inside its rebuilt walls, the largest city of the belt, and perhaps as many again work the gardens and canal villages that fan out below it. Tellumi tradition holds that [[lore-ahurdaendty|Ahurdaen]] revealed the order of the world to the desert peoples here, in the first age, and the [[affiliation-khzrncnfdrtn|Tellumi Confederation]] still names Shirvan as its seat though its princes have not entered the city in ninety years.
+The **Oasis of Shirvan** is the first of the seven Tellumi cities and the holiest, in the western half of [[place-swoasisbelt|Tellumel]], where the Grazian foothills close in on the belt and the [[place-vurinkarvem|Vurinkarvem cliff]]{.name} stands over the town as a wall of pale rock. About sixty thousand people live inside its rebuilt walls, the largest city of the belt, and perhaps as many again work the gardens and canal villages that fan out below it. Tellumi tradition holds that [[lore-ahurdaendty|Ahurdaen]] revealed the order of the world to the desert peoples here, in the first age, and the [[affiliation-khzrncnfdrtn|Tellumi Confederation]] still names Shirvan as its seat though its princes have not entered the city in ninety years.
 
 ## The Spring
 

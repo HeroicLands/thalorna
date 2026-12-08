@@ -11447,7 +11447,7 @@ The moneylender, _fezumos_, lends at interest, _fezumalon_, and issues paper not
 
 ### Land, the vine and the river
 
-The great river is _[Vilaras]{.name data-type="place/feature"}_, and it is hallowed: the only river in the language named with a god's ending, because the empire was born beside it, and the land and the people take their name from it. A field is worked by a tenant farmer, _polthos_, for a share of what it bears, and the vine, the olive and the grain are the three crops whose words appear in the old oaths. The words for weather are few and plain, and the words for land, its boundaries and its standing stones are many, because land is what a family of standing lives on and what its suits are about.
+The great river is _[[place-vylarisrvr|Vilaras]]{.name}_, and it is hallowed: the only river in the language named with a god's ending, because the empire was born beside it, and the land and the people take their name from it. A field is worked by a tenant farmer, _polthos_, for a share of what it bears, and the vine, the olive and the grain are the three crops whose words appear in the old oaths. The words for weather are few and plain, and the words for land, its boundaries and its standing stones are many, because land is what a family of standing lives on and what its suits are about.
 
 ### The sea and the sailing year
 

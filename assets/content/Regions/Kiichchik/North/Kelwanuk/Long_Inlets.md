@@ -27,7 +27,7 @@ The inlets run east from the open sea into the mountains, some of them for a hun
 
 At the head of each inlet a river comes down from the mountains, and every river carries salmon. The greatest rivers also carry the eulachon (_hulis_), the small oil fish that comes in at the end of winter, and a river with a eulachon run makes its village rich, because every feast on the coast must give grease (_melum_). The villages of the eulachon rivers render it in pits and sell it in boxes to every house on the coast.
 
-North of the last inlets the mountains come down to the sea as glaciers, and beyond them lies the low, treeless shore of the [Ice-Edge People]{.name data-type="affiliation/polity"}.
+North of the last inlets the mountains come down to the sea as glaciers, and beyond them lies the low, treeless shore of the [[affiliation-tikupilarit|Ice-Edge People]]{.name}.
 
 ## Villages
 
@@ -40,7 +40,7 @@ Each inlet holds three or four villages, one at its head and the rest on beaches
 
 Grease moves first. The eulachon villages send it down the inlets in boxes to the outer coast, and up the [Grease Trail]{.name data-type="place/feature"} from Wolf Beach over the passes to the [[affiliation-tenlaya|Grass People]], who pay in robes and roots. Copper comes back the same way, a little at a time, from traders who had it from the east.
 
-Every midsummer the Eagle House sends a few big canoes north past the glaciers to [Trading Shore]{.name data-type="place/settlement"}, the southernmost village of the Ice-Edge People, with cedar boxes, grease and now and then a sheet of copper, and they come home with ivory, furs and gut parkas. The war canoes that go north for slaves every few years leave from the same beaches.
+Every midsummer the Eagle House sends a few big canoes north past the glaciers to [[place-simimanik|Trading Shore]]{.name}, the southernmost village of the Ice-Edge People, with cedar boxes, grease and now and then a sheet of copper, and they come home with ivory, furs and gut parkas. The war canoes that go north for slaves every few years leave from the same beaches.
 
 ## The Country's Quarrel
 

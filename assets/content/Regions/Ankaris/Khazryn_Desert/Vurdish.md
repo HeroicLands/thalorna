@@ -22,7 +22,7 @@ Vurdish, which the Tellumi call by the word for a pass, is a labyrinth. No one h
 
 ## Layers {#history}
 
-The passage was cut before the Tellumi kept any record, and nobody names who cut it. The old houses hold that their first lineages came down through it to the springs of the belt in the first age, about 2300 BF, and the houses of [[place-wstrndscnt|the Western Descent]] deny it. Since [The Breaking]{.name data-type="lore/history"} the exiled houses have sent climbers in after the signs on its lintels, and the [[affiliation-hseshirvan|House of Shirvan]] has hired them for ninety years.
+The passage was cut before the Tellumi kept any record, and nobody names who cut it. The old houses hold that their first lineages came down through it to the springs of the belt in the first age, about 2300 BF, and the houses of [[place-wstrndscnt|the Western Descent]] deny it. Since [[lore-turembrkng|The Breaking]]{.name} the exiled houses have sent climbers in after the signs on its lintels, and the [[affiliation-hseshirvan|House of Shirvan]] has hired them for ninety years.
 
 ## What the Tellumi Believe
 
@@ -34,11 +34,11 @@ The cold is the first danger: a party that goes in at noon in light clothing is 
 
 ## Treasure
 
-What a party can carry out is not silver. In the upper passages are signs cut into the lintels, and a house that can show a sign from the passage that leads to its ancestral peak can prove a claim the exiled houses in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] have been unable to prove since [The Breaking]{.name data-type="lore/history"}. Beyond that, nothing is certain. Cold air preserves things, and no one has gone far enough to see what.
+What a party can carry out is not silver. In the upper passages are signs cut into the lintels, and a house that can show a sign from the passage that leads to its ancestral peak can prove a claim the exiled houses in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] have been unable to prove since The Breaking. Beyond that, nothing is certain. Cold air preserves things, and no one has gone far enough to see what.
 
 ## Two Houses at the Doorway {#present}
 
-An exile house at Amradad has hired an expedition to find the passage to its ancestral peak, and a rival house on the [Council of the Princes]{.name data-type="affiliation/governmental"} of the Tellumi has hired another to stop it. Neither has been told what the other was told. A sign cut on a lintel of the right passage would prove a claim the exiles have been unable to prove since the Breaking, and the Tellumi hold that the owner of a peak owns the water that comes down from it. The houses of the Western Descent watch both, because a sign from Vurdish would weigh in the oldest quarrel the Council keeps unruled.
+An exile house at Amradad has hired an expedition to find the passage to its ancestral peak, and a rival house on the [[affiliation-cnclprinces|Council of the Princes]]{.name} of the Tellumi has hired another to stop it. Neither has been told what the other was told. A sign cut on a lintel of the right passage would prove a claim the exiles have been unable to prove since the Breaking, and the Tellumi hold that the owner of a peak owns the water that comes down from it. The houses of the Western Descent watch both, because a sign from Vurdish would weigh in the oldest quarrel the Council keeps unruled.
 
 ## Hooks {#hooks}
 

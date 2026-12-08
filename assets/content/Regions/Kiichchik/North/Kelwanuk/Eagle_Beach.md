@@ -34,7 +34,7 @@ The chief of the Eagle House is the ninth [[being-lukwahakwa|Lukwahakwa]], who h
 
 This winter the Eagle House must answer the Bear House of [[place-lamekis|Lamekis]], which has given two feasts in four years that the Eagle House has not matched, and gives a third this winter. Lukwahakwa has broken one copper already to answer the second, and his commoners have worked two summers at the weir and the rendering pits for the feast he has not yet given. His nephew [[being-tuklaskapala|Tuklaskapala]], who holds the coast's seat at the compact's council, has told him that the Bear House's wealth is beads paid by frightened towns, and that the Eagle House should say so at its feast. Lukwahakwa has answered that the first chiefs of the Eagle House grew rich on captives too, and that a house that asks where its rival's wealth came from invites the same question about its own.
 
-Every midsummer the Eagle House sends a few big canoes north past the glaciers to [Trading Shore]{.name data-type="place/settlement"}, the southernmost village of the [Ice-Edge People]{.name data-type="affiliation/polity"}, with cedar boxes, grease and now and then a sheet of copper, and the ivory and furs they bring home go into the Eagle House's feasts.
+Every midsummer the Eagle House sends a few big canoes north past the glaciers to [[place-simimanik|Trading Shore]]{.name}, the southernmost village of the [[affiliation-tikupilarit|Ice-Edge People]]{.name}, with cedar boxes, grease and now and then a sheet of copper, and the ivory and furs they bring home go into the Eagle House's feasts.
 
 ## The Year
 

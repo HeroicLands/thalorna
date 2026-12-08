@@ -33,13 +33,13 @@ Ushtra-ber is austere. The houses are of dressed stone, not adobe, with shuttere
 
 ## The Court
 
-The ruler, [Nartemai of Ushtra-ber]{.name data-type="being/npc"}, is fifty, hard-faced and exact, and his court preserves ceremonial forms that have been forgotten elsewhere in the belt. A petitioner kneels at a marked place on the floor and speaks only after the Keeper of the Tablets has read the petition aloud, and every decision is recorded on a clay tablet before the petitioner leaves. A stranger who presents himself as he would at an exile court in [[affiliation-kngdmmrdd|Amradad]] is made to repeat the whole ceremony. A visitor who learns the forms before going finds the court helpful, because the house has no other form of hospitality.
+The ruler, [[being-nartemayusht|Nartemai of Ushtra-ber]]{.name}, is fifty, hard-faced and exact, and his court preserves ceremonial forms that have been forgotten elsewhere in the belt. A petitioner kneels at a marked place on the floor and speaks only after the Keeper of the Tablets has read the petition aloud, and every decision is recorded on a clay tablet before the petitioner leaves. A stranger who presents himself as he would at an exile court in [[affiliation-kngdmmrdd|Amradad]] is made to repeat the whole ceremony. A visitor who learns the forms before going finds the court helpful, because the house has no other form of hospitality.
 
 The house keeps a household guard of about fifty men, enough for ordinary security and ceremony. Like every Tellumi house, it maintains no army. The Atarzád tribe that holds the eastern oases, the [Tozhirod]{.name data-type="affiliation"}, have never pressed it. The road to Ushtra-ber is long, the valley is easy to hold, and the Tozhirod scholars find the court's archive more interesting than its land.
 
 ## The Present {#present}
 
-Ushtra-ber is left alone and means to stay so. The Tozhirod have never pressed it, and its business is the valley, the [[affiliation-hvarnguides|Hvarn]] who come down from the Reach each autumn to buy grain, and the few caravans that rest a week here before the long crossing to the Tantsou frontier. At the [Council of the Princes]{.name data-type="affiliation/governmental"} Nartemai is the most exacting of those who hold that an acclamation cannot make a prince, which sets him against the head of the revived house at [[place-vahurdash|Vahurdash]], and the tablets that would settle the question are the kind his archive keeps.
+Ushtra-ber is left alone and means to stay so. The Tozhirod have never pressed it, and its business is the valley, the [[affiliation-hvarnguides|Hvarn]] who come down from the Reach each autumn to buy grain, and the few caravans that rest a week here before the long crossing to the Tantsou frontier. At the [[affiliation-cnclprinces|Council of the Princes]]{.name} Nartemai is the most exacting of those who hold that an acclamation cannot make a prince, which sets him against the head of the revived house at [[place-vahurdash|Vahurdash]], and the tablets that would settle the question are the kind his archive keeps.
 
 ## Hooks and Dangers
 

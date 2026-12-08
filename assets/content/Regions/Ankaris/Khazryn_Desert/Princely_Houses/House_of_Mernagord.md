@@ -72,7 +72,7 @@ The **House of Mernagord** rules [[place-mehrnagord|Mernagord]], the largest of 
 
 ## The Prince
 
-The ruling prince is [Hemvanai of Mernagord]{.name data-type="being/npc"}, in his sixties, cautious, and inclined to accommodation with the [[affiliation-kngdmmrdd|Kingdom of Amradad]] and, warily, with the [[affiliation-tribestrzd|Atarzád]]. His household guard of about a hundred men is the largest of the three free houses' guards, and it could not hold the city for a season. The [Ozhmarod]{.name data-type="affiliation/polity"}, the Atarzád tribe of the western belt, sit at [[place-oasishirvn|Shirvan]] a few days east. They leave Mernagord free because a free Tellumi city is more use to them than a conquered one: its prince is a channel to the Kingdom, and its salt reaches markets the Atarzád cannot.
+The ruling prince is [[being-hemvanaymern|Hemvanai of Mernagord]]{.name}, in his sixties, cautious, and inclined to accommodation with the [[affiliation-kngdmmrdd|Kingdom of Amradad]] and, warily, with the [[affiliation-tribestrzd|Atarzád]]. His household guard of about a hundred men is the largest of the three free houses' guards, and it could not hold the city for a season. The [Ozhmarod]{.name data-type="affiliation/polity"}, the Atarzád tribe of the western belt, sit at [[place-oasishirvn|Shirvan]] a few days east. They leave Mernagord free because a free Tellumi city is more use to them than a conquered one: its prince is a channel to the Kingdom, and its salt reaches markets the Atarzád cannot.
 
 Atarzád merchants have sounded Hemvanai out about a limited normalization, a trade compact between his city and theirs. He has answered neither yes nor no.
 

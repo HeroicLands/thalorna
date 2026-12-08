@@ -86,4 +86,4 @@ Councilors of the other four city-states who resent a soldier at the League's ta
 ## Plot Hooks
 
 1. **The seized load.** The Toll Warden of Tolzur and the officer of the March who keeps the League's post outside the town's wall both claim a load that dodged a toll. Borazur wants a party to find out whose smugglers it belonged to before the quarrel reaches the League council.
-2. **The drill.** The garrison drills on the [Vilérian Steps]{.name data-type="place/feature"}, the old siege ramp below the walls. A drill has turned up a buried strongbox, and the governor wants it opened before witnesses he chooses.
+2. **The drill.** The garrison drills on the [[place-vilerianstps|Vilérian Steps]]{.name}, the old siege ramp below the walls. A drill has turned up a buried strongbox, and the governor wants it opened before witnesses he chooses.

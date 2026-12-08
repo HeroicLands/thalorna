@@ -86,4 +86,4 @@ Buyers in the other city-states who want arms faster than the guilds allow, and 
 ## Plot Hooks
 
 1. **The order.** A buyer has paid a merchant-prince for twice the blades the guilds have allowed this season. Branara wants the forge that is filling the order found, and the seal on its loads.
-2. **The holds.** The merchant-diplomat house of Órashion that brokers between the League council and the [Vezhnur holds]{.name data-type="place/region"} asks the council for arms to carry up the passes as gifts. Branara wants to know what the clans asked for before she lets the guilds make it.
+2. **The holds.** The merchant-diplomat house of Órashion that brokers between the League council and the [[place-vezhnrholds|Vezhnur Holds]]{.name} asks the council for arms to carry up the passes as gifts. Branara wants to know what the clans asked for before she lets the guilds make it.

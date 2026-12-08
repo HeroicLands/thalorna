@@ -450,7 +450,7 @@ The Open Confrontation
 
 ### Companions
 
-Her son [Anandabira]{.name data-type="being/npc"}
+Her son [[being-anandabira|Anandabira]]{.name}
 : Whom she keeps close and away from the water.
 
 ### Patrons

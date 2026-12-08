@@ -19,7 +19,7 @@ Coming along the belt road from the west, you see the cliff a day before you see
 
 **Vurinkarvem**, "the holy stone" in the [[skill-tellumilng|Tellumi Language]], is the cliff over the [[place-oasishirvn|Oasis of Shirvan]], the first and holiest of the seven Tellumi cities. It is a face of pale sandstone some four hundred feet high and more than a mile long, and the great spring of Shirvan breaks from its foot into a basin the size of a market square. Everything in the city is arranged by its distance from that water, and the cliff stands over all of it.
 
-The face is cut with chambers and pilgrim stairs, and some of the chambers are older than the city. Since [The Breaking]{.name data-type="lore/history"} the cliff has belonged to the [[affiliation-tribestrzd|Tribes of Atarzád]] with the rest of Shirvan, and the great fire-temple of the [[affiliation-ataros|Faith of Ataros]] on the basin's edge keeps its offering flame burning at the cliff's foot.
+The face is cut with chambers and pilgrim stairs, and some of the chambers are older than the city. Since [[lore-turembrkng|The Breaking]]{.name} the cliff has belonged to the [[affiliation-tribestrzd|Tribes of Atarzád]] with the rest of Shirvan, and the great fire-temple of the [[affiliation-ataros|Faith of Ataros]] on the basin's edge keeps its offering flame burning at the cliff's foot.
 
 ## The Face
 

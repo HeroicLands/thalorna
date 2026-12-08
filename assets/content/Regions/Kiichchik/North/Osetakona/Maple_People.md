@@ -177,7 +177,7 @@ The Grove contests [[place-hanalxilanrgn|Ha'nal Shi'lan]], the river frontier to
 
 ## Trade
 
-The Grove's lake country is where the north's copper comes from. It lies in the ground pure on the shores of the [Copper Lake]{.name data-type="place/feature"}, and the Copper People's smiths hammer it cold into blades, awls and sheets that the other nations want. Canoes carry it with furs, maple sugar and dried fish along the waterways to Ha'nal Shi'lan and beyond. Southern goods reach the Grove last and fewest, by way of the Turquoise People and the One Fire.
+The Grove's lake country is where the north's copper comes from. It lies in the ground pure on the shores of the [Copper Lake]{.name ref="#copper-lake"}, and the Copper People's smiths hammer it cold into blades, awls and sheets that the other nations want. Canoes carry it with furs, maple sugar and dried fish along the waterways to Ha'nal Shi'lan and beyond. Southern goods reach the Grove last and fewest, by way of the Turquoise People and the One Fire.
 
 ## Current Situation {#present}
 

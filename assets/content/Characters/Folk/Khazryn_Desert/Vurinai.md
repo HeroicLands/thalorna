@@ -38,7 +38,7 @@ Vurinai was a man who stood 6'0" tall and was of light build. The tablets that d
 
 # Dossier {#dossier}
 
-Vurinai the Ascendant is a perfumer of the ancient age of [[place-swoasisbelt|Tellumel]], long before [The Breaking]{.name data-type="lore/history"}, whom the Tellumi perfumers style Saint. He is said to have made a fragrance so perfectly balanced that merely smelling it brought a state of spiritual clarity, and to have taken the formula with him when he went up into the mountains in his old age and did not come back. His name means _holy_, and the perfumers' guilds of the belt count their lineages from his pupils.
+Vurinai the Ascendant is a perfumer of the ancient age of [[place-swoasisbelt|Tellumel]], long before [[lore-turembrkng|The Breaking]]{.name}, whom the Tellumi perfumers style Saint. He is said to have made a fragrance so perfectly balanced that merely smelling it brought a state of spiritual clarity, and to have taken the formula with him when he went up into the mountains in his old age and did not come back. His name means _holy_, and the perfumers' guilds of the belt count their lineages from his pupils.
 
 [[being-kharnhkhfr|Kharanah Khafur]], a perfumer of [[place-ashkarad|Ashkarad]], hears that fragments of his formula have surfaced in a crumbling monastery high in the [Kuran Mountains]{.name data-type="place/feature"}, and that the collector [[being-revunaykishn|Revunai Kishneshun]] is assembling an expedition to find them first.
 

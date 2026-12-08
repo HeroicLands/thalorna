@@ -166,7 +166,7 @@ His cost is the song's reason for being. At the gate that night his own son, kee
 
 A Delkoshekh read Bernirai's name at his death from the clay she saved, and the same reed pressed the names of the dead he owed. Bernirai keeps the oath that holds a house together, and Minesha keeps the record that makes it a house. The song's last turn is on her side of it: the keepers who would not leave are unread, because the tablets that hold their names are the tablets they kept.
 
-The living Tellumi have a second woman of the same kind. [Narvuna of Kethramír]{.name data-type="being/npc"}, a Delkoshekh and the head of the exile house of Kethramír, is the most rigorous of the exile theologians and the author of the formal refutation of the Atarzád Promise, _[On the Ungrantable Land]{.name data-type="lore/literature"}_. It is required reading in Tellumi religious education, and a copy moves through Kethramír in every caravan from the west, hidden in a bale of cloth.
+The living Tellumi have a second woman of the same kind. [[being-narvunakethr|Narvuna of Kethramír]]{.name}, a Delkoshekh and the head of the exile house of Kethramír, is the most rigorous of the exile theologians and the author of the formal refutation of the Atarzád Promise, _[On the Ungrantable Land]{.name data-type="lore/literature"}_. It is required reading in Tellumi religious education, and a copy moves through Kethramír in every caravan from the west, hidden in a bale of cloth.
 
 ## Water, and the Mother of the Oasis
 
@@ -186,7 +186,7 @@ The five-day intercalary festival closes the old year before the spring equinox 
 
 The shrine marks the source; daily life depends on the channels and the rights recorded for them. In [[place-oasishirvn|Shirvan]], a household's deed gives it particular hours in a named channel, and the right passes with the deed. In [[place-ashkarad|Ashkarad]], families maintain the deep shafts their ancestors opened, and craft councils pay one another when a workshop wastes water. In [[place-mehrnagord|Mernagord]], every household takes a turn clearing channels before the spring melt, and the work is entered on tablets. At [[place-vahurdash|Vahurdash]], families are known by the stretch of the single irrigation channel they keep; in a dry year, the harvest is reckoned by how many days it ran.
 
-These arrangements make waterkeeping practical law. A well or channel is shared life, but its hours, upkeep and claims are particular and written. [[lore-velkunsong|The Song of the Lost Town]] puts the measure of a ruler in one line: [A fair prince counts the water. A bad prince counts the gold.]{.verse} The revived [House of Vahurdash]{.name data-type="affiliation/lineage"} hears the drought in the same song as a trial and the return as the answer.
+These arrangements make waterkeeping practical law. A well or channel is shared life, but its hours, upkeep and claims are particular and written. [[lore-velkunsong|The Song of the Lost Town]] puts the measure of a ruler in one line: [A fair prince counts the water. A bad prince counts the gold.]{.verse} The revived [[affiliation-hsevahurdash|House of Vahurdash]]{.name} hears the drought in the same song as a trial and the return as the answer.
 
 ## Where the Year Is Kept
 
@@ -206,7 +206,7 @@ Even with these other paths available, a family sends its ablest child to the Sh
 
 ## Where the Prince Ends and the Delkoshekh Begins
 
-Authority is two things that cooperate and do not merge. The free oases are governed by their own heads, a prince (_relvan_) at Mernagord and [[place-ushtraber|Ushtra-ber]] and a head the settlers acclaimed at Vahurdash, each with a small household guard, and the princes of the four held cities live in exile in the [[place-amradadrgn|Amradad Region]] and rule nothing but their courts. The [Council of the Princes]{.name data-type="affiliation/governmental"} meets once a year at Amradad under the High Shekhul of Ahurdaen, who convenes it as a neutral party and does not rule. It coordinates a single position toward the Atarzád, the codes of the subject communities and the funding of shrines and schools. It does not legislate for an oasis.
+Authority is two things that cooperate and do not merge. The free oases are governed by their own heads, a prince (_relvan_) at Mernagord and [[place-ushtraber|Ushtra-ber]] and a head the settlers acclaimed at Vahurdash, each with a small household guard, and the princes of the four held cities live in exile in the [[place-amradadrgn|Amradad Region]] and rule nothing but their courts. The [[affiliation-cnclprinces|Council of the Princes]]{.name} meets once a year at Amradad under the High Shekhul of Ahurdaen, who convenes it as a neutral party and does not rule. It coordinates a single position toward the Atarzád, the codes of the subject communities and the funding of shrines and schools. It does not legislate for an oasis.
 
 The Shekhulukhem is the other institution. It keeps the calendar, the law and the records, funds itself by a tithe the people pay by ancient compact, and supplies the judge, the registrar and the priest to every community. In the free oases the princes govern and the Shekhulukhem keeps the law beside them. At Ushtra-ber a petitioner kneels at a marked place on the floor while the Keeper of the Tablets reads the petition aloud, and the decision is pressed in clay. In the held cities the magistrate collects the water-tax and the assessed taxes and nothing else, and the Delkoshekh hears the community's cases in back rooms.
 
@@ -241,7 +241,7 @@ Four works carry the lines a Tellumi has by heart:
 
 A Tellumi can point to a handful of things that hold a people together without a state. **The house tablets** are each household's genealogy, deeds, water-rights and temple registers, and they are the one thing the Breaking could not burn by force, because clay does not burn well. **The roll of the seven peaks**, a _tsemhat_ or recitation, names the peak each house roots its genealogy in. [[lore-turemrecital|The Recitation of the Breaking]] is a case in the form of a case, each claim followed by the tablet that proves it. **The Council's codes** are the legal rules by which Tellumi communities inside the held cities govern their own affairs. **The water-deeds** give a household particular hours in a named channel, and the ledgers of them are the most valuable documents in Shirvan. **The Calendar** of twelve thirty-day months and a five-day festival is the Shekhulukhem's.
 
-The heir-in-exile of Shirvan, [Muresha of Shirvan]{.name data-type="being/npc"}, a scholar and theologian of about forty, keeps the legal and historical case for the recovery of her city. And there is **the shrine at every water**, the nearest thing the people have to a standard kept in a temple.
+The heir-in-exile of Shirvan, [[being-mureshashirv|Muresha of Shirvan]]{.name}, a scholar and theologian of about forty, keeps the legal and historical case for the recovery of her city. And there is **the shrine at every water**, the nearest thing the people have to a standard kept in a temple.
 
 ## Houses, and What a Name Carries
 

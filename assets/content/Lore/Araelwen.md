@@ -72,7 +72,7 @@ The Thordimalon regards the Araelwen as the most interesting arcane phenomena in
 
 It goes about it by every road the kingdom leaves open and several it does not:
 
-- **Licensed expeditions** leave from the [University of Péravel]{.name data-type="affiliation"} and the chapterhouses, and the crown gives them excellent guides out of [[place-liranel|Liranel]], who lead them through real country to nothing of consequence. The Order knows it, and keeps the arrangement because it keeps a foot in the door.
+- **Licensed expeditions** leave from the [[affiliation-univperavel|University of Péravel]]{.name} and the chapterhouses, and the crown gives them excellent guides out of [[place-liranel|Liranel]], who lead them through real country to nothing of consequence. The Order knows it, and keeps the arrangement because it keeps a foot in the door.
 - **Agents on their own account** work the countryside beyond the guides' routes, buying maps, paying local guides who go past the margins, and camping where they should not.
 - **Instruments.** The Order prizes instruments that work in the thin places, such as the [[miscgear-temprlcmpss|Temporal Compass]], which steadies time around its bearer in a slow place. The Wardens count such a device inside an Araelwen as a working, and a working there as desecration.
 - **Collections.** Objects that belonged to a grove, a spring or a thin place turn up in chapterhouse collections at [[place-beravel|Péravel]], cataloged and with no provenance recorded. The Order calls this recovery and study. The Áelendan call it theft.

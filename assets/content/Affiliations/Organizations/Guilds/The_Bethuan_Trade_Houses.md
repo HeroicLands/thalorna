@@ -96,7 +96,7 @@ Day-to-day federation administration is handled by a small staff of clerks and t
 Matriarch [[being-aseliakhlthmr|Aselia of House Khalath-Mara]]
 : current senior matriarch by age and clan-precedence; thirty-five years in her position; widely regarded as the most politically capable Bethuan trade-house figure of her generation; presumed to be the dominant voice on the Council when she chooses to speak.
 
-Matriarch [Bera]{.name data-type="being/npc"} of House Bera-Sehel
+Matriarch [[being-beraofbrsehl|Bera of House Bera-Sehel]]{.name}
 : eponymous matriarch of her clan; rising figure; substantial military-supply contracts with the Khelathi selat administrations; politically aligned with the reformist priestesses of the [[affiliation-courtveil|Court of the Veil]].
 
 Matriarch [Othris]{.name data-type="being/npc"} of House Othris-Khanu

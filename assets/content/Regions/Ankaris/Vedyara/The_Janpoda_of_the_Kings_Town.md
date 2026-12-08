@@ -89,7 +89,7 @@ Visiting scholars are met at the gate of [[place-rajavalilib|the Rajavali Librar
 
 ## Current Situation {#present}
 
-The sabhra's standing is its argument that a government can end. Karunamoya Podma-Hasta, who holds the offices of **Sabhapavi** and senior priest of the Vyalendra temple, convenes it, and the **Memory-Keeper** opens every formal session with the recitation of the Kings of Mahanodi. The argument now travels. The scholar Shemapal Rajapali, resident in Chendrapur, writes to several kingdoms urging further dissolutions on the Rajapuri model; the kingdoms call him a dangerous radical and have asked Chendrapur to expel him, and Chendrapur has declined.
+The sabhra's standing is its argument that a government can end. Karunamoya Podma-Hasta, who holds the offices of **Sabhapavi** and senior priest of the Vyalendra temple, convenes it, and the **Memory-Keeper** opens every formal session with the recitation of the Kings of Mahanodi. The argument now travels. The scholar [[being-shemarajap|Shemapal Rajapali]]{.name}, resident in Chendrapur, writes to several kingdoms urging further dissolutions on the Rajapuri model; the kingdoms call him a dangerous radical and have asked Chendrapur to expel him, and Chendrapur has declined.
 
 An envoy of one kingdom has asked for the dry room of the Rajavali Library, the Cold Chamber, whose correspondence shelf holds Shemapal's letters, and the Memory-Keeper cannot refuse him. The upper-river villages send no delegate to any assembly that sits on the anniversary of the Unburned Ford, and a session the whole janpoda must attend falls on that day this year.
 
@@ -205,7 +205,7 @@ Karunamoya Podma-Hasta
 Ramavahan Smiritibhara
 : the Memory-Keeper, in his late fifties, author of the standard modern commentary on the dissolution.
 
-[Shemapal Rajapali]{.name data-type="being/npc"}
+[[being-shemarajap|Shemapal Rajapali]]
 : a Rajapuri-born scholar resident in [[place-chendrapur2|Chendrapur]], who corresponds with several of the major Vedyari kingdoms on the merits of further dissolutions on the Rajapuri model. He is controversial and well received in some janpodas. The kingdoms call him a dangerous radical and have asked Chendrapur to expel him; Chendrapur has declined.
 
 ## Commerce and Currency
@@ -218,7 +218,7 @@ A person placed outside the tarona, by transgression or by birth, is excluded fr
 
 ## Hooks {#hooks}
 
-- **The dry room.** A kingdom's envoy has heard that one room of [[place-rajavalilib|the Rajavali Library]] keeps palm-leaf dry, and has asked for the use of it for his own archive. The room is [[place-shitakoshta|the Cold Chamber]], and its correspondence shelf holds [Shemapal Rajapali]{.name data-type="being/npc"}'s letters on further dissolutions. The Memory-Keeper cannot refuse the envoy, and asks the party to learn what he means to read.
+- **The dry room.** A kingdom's envoy has heard that one room of [[place-rajavalilib|the Rajavali Library]] keeps palm-leaf dry, and has asked for the use of it for his own archive. The room is [[place-shitakoshta|the Cold Chamber]], and its correspondence shelf holds Shemapal Rajapali's letters on further dissolutions. The Memory-Keeper cannot refuse the envoy, and asks the party to learn what he means to read.
 - **The Ford's anniversary.** The upper-river villages send no delegate to any sabhra that sits on the anniversary of [[lore-unburnford|the Unburned Ford]], and this year a session the whole janpoda must attend falls on that day. Karunamoya Podma-Hasta asks the party to carry the sabhra's proposal upriver and bring back the villages' answer before the session opens.
 - **From the chamber's dish.** [[being-mandulikulan|Manduli Kulanaya]] wants the temple's priests to eat [[being-danvikartns|Danvika Ratnisen]]'s feast-meal from the fire chamber's own dish. A Jvelita of the [[affiliation-agmipantra|Agmi-pantra]] has come to Rajepur for the feast, and Manduli asks the party to keep him from the chamber door until it is over, because his praise of the meal would settle the question against her.
 
