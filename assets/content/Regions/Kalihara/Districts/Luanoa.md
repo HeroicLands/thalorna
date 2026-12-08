@@ -97,23 +97,23 @@ data:
       population: {actual: 9000}
       market: regional
       notes: "The cloth town of the eastern shore, where bark cloth is beaten and the vine-and-coral dye from the reef villages is worked."
-    - settlement: Olitavo
+    - settlement: Olithavo
       polity: affiliation-luanoa
       location: place-klhrcldpss
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Olitavo
+      holder: the lineage Olithavo
       population: {actual: 570}
       market: local
       notes: "Star Path. A village on the road of the Cloud Pass keeping the star path it is named for. Its households keep the steps and the walls, and carry loads for the lineages above and below. Its market is Manoroa."
-    - settlement: Vaeltavo
+    - settlement: Vailthavo
       polity: affiliation-luanoa
       location: place-klhrcldpss
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Vaeltavo
+      holder: the lineage Vailthavo
       population: {actual: 490}
       market: local
       notes: "Gleaming Path. A village on the road of the Cloud Pass keeping the gleaming path it is named for. Its households keep the steps and the walls, and carry loads for the lineages above and below. Its market is Manoroa."
@@ -277,23 +277,23 @@ data:
       population: {actual: 810}
       market: local
       notes: "Star River Mouth. A village of the coast outside the Ring at the star river mouth it is named for, among the mangroves. It fishes the channels, takes crabs from the roots, and runs a coaster to the ports. Its market is Nalivei."
-    - settlement: Vaelnalu
+    - settlement: Vailnalu
       polity: affiliation-luanoa
       location: place-kaliharargn
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Vaelnalu
+      holder: the lineage Vailnalu
       population: {actual: 770}
       market: local
       notes: "Gleaming River Mouth. A village of the coast outside the Ring at the gleaming river mouth it is named for, among the mangroves. It fishes the channels, takes crabs from the roots, and runs a coaster to the ports. Its market is Nalivei."
-    - settlement: Naravael
+    - settlement: Naravail
       polity: affiliation-luanoa
       location: place-kaliharargn
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Naravael
+      holder: the lineage Naravail
       population: {actual: 890}
       market: local
       notes: "Red Gleam. A village of the coast outside the Ring holding the red gleam of the reef it is named for. It dives the reef for shell and coral for the vine-and-coral dye, and fishes the lagoon inside it. Its market is Malokaan."

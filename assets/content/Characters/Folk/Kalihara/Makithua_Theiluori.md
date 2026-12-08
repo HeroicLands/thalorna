@@ -51,7 +51,7 @@ Makithua Theiluori is a 59-year-old man who stands 5'10" tall with a medium buil
 
 **Age 59. Eldest Factor of the House of Factors. Wants more hulls at the quay, lower pilot fees and the approaches open.**
 
-Makithua Theiluori is the present head of the [Kubasari]{.name data-type="affiliation/lineage"}, the eldest of the three merchant families of [[affiliation-housefactors|the House of Factors]], and presides at the House as Eldest Factor. The Kubasari are the reckoners of [[place-ilovanu|Ilovanu]]: they hold the credit and keep the ledgers the other two houses settle against, and Makithua answers for the House's trade to the harbor-wardens and to the Councilor of the ports. His family has consulted [[being-olvlthlr|Olivael Ithaluor]] before every great venture for thirty years and paid her well. He counts her essential to his plans, and she thinks most of his plans foolish.
+Makithua Theiluori is the present head of the [Kubasari]{.name data-type="affiliation/lineage"}, the eldest of the three merchant families of [[affiliation-housefactors|the House of Factors]], and presides at the House as Eldest Factor. The Kubasari are the reckoners of [[place-ilovanu|Ilovanu]]: they hold the credit and keep the ledgers the other two houses settle against, and Makithua answers for the House's trade to the harbor-wardens and to the Councilor of the ports. His family has consulted [[being-olvlthlr|Olivail Ithaluor]] before every great venture for thirty years and paid her well. He counts her essential to his plans, and she thinks most of his plans foolish.
 
 ## Background
 
@@ -85,7 +85,7 @@ He reads every change on the water as a change in prices, and he does not ask wh
 
 ### Patrons
 
-- [[being-olvlthlr|Olivael Ithaluor]]: the astrologer his family consults before every great venture.
+- [[being-olvlthlr|Olivail Ithaluor]]: the astrologer his family consults before every great venture.
 
 ### Enemies
 
@@ -101,7 +101,7 @@ He reads every change on the water as a change in prices, and he does not ask wh
 ## Plot Hooks
 
 1. _Ilovanu · Council — The House's View._ Makithua wants the Councilor of the ports to carry to [[affiliation-councilisland|the Council]] a proposal that the pilots' fees be lowered while the approaches open of themselves. He wants a party to learn what [[being-luathenvaeluk|Luathin Vailukoa]], the Warden of the Approaches, means to say against it before the Council sits.
-2. _Ilovanu · Abroad — Cardamom Sold Forward._ The tables of [[being-olvlthlr|Olivael Ithaluor]] show the sky straying from its reckoning, and Makithua wants her findings kept from the House until he has sold the season's [[miscgear-kalicardamom|cardamom]] forward to the Vedyaran houses across the water.
+2. _Ilovanu · Abroad — Cardamom Sold Forward._ The tables of [[being-olvlthlr|Olivail Ithaluor]] show the sky straying from its reckoning, and Makithua wants her findings kept from the House until he has sold the season's [[miscgear-kalicardamom|cardamom]] forward to the Vedyaran houses across the water.
 
 :::secret
 

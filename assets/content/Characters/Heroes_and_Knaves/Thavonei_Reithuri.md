@@ -1,6 +1,6 @@
 ---
 shortcode: tvnrthr
-name: {full: Tavonei Reithuri, given: Tavonei, clan: Reithuri}
+name: {full: Thavonei Reithuri, given: Thavonei, clan: Reithuri}
 type: being
 subType: character
 description: "A caravan guard captain of Kudumel, born in the Kaliharan port of Vashurán, known for slow, safe routes and a clean record on the road."
@@ -430,9 +430,9 @@ sohl:
 
 # Appearance {#appearance}
 
-![[tvnrthr|Tavonei Reithuri]]{float=top-left}
+![[tvnrthr|Thavonei Reithuri]]{float=top-left}
 
-Tavonei stands 6'2" tall with a heavy build. He has dark skin, black hair, and dark brown eyes. His features include an angular face, a sharp jawline, full lips, dark brows, and angular cheeks. He has a scar across the bridge of his nose.
+Thavonei stands 6'2" tall with a heavy build. He has dark skin, black hair, and dark brown eyes. His features include an angular face, a sharp jawline, full lips, dark brows, and angular cheeks. He has a scar across the bridge of his nose.
 
 # Dossier {#dossier}
 
@@ -440,27 +440,27 @@ Tavonei stands 6'2" tall with a heavy build. He has dark skin, black hair, and d
 
 ### Early Years and Training
 
-Tavonei was born the seventh son of a cloth merchant of modest means in [[place-vashuran|Vashurán]], the port on the eastern coast of [[place-kaliharargn|Kalihara]] where the island's spice comes down to foreign hulls, and where a cargo is only as safe as the men walking beside it. His father saw early that the youngest would inherit nothing, and at twelve Tavonei was apprenticed to [Tuamanei Navoreli]{.name data-type="being/npc"}, the hardest pack-train guard on the coast. Tuamanei taught him sword and shield, and the rest of the trade with them: how to read weather off the sea and the stars, how to tell when a ridge path has been walked by strangers, how to keep mules, porters and stores in order over a week on the coast road, and how to make a decision on which twenty lives depend.
+Thavonei was born the seventh son of a cloth merchant of modest means in [[place-vashuran|Vashurán]], the port on the eastern coast of [[place-kaliharargn|Kalihara]] where the island's spice comes down to foreign hulls, and where a cargo is only as safe as the men walking beside it. His father saw early that the youngest would inherit nothing, and at twelve Thavonei was apprenticed to [Tuamanei Navoreli]{.name data-type="being/npc"}, the hardest pack-train guard on the coast. Tuamanei taught him sword and shield, and the rest of the trade with them: how to read weather off the sea and the stars, how to tell when a ridge path has been walked by strangers, how to keep mules, porters and stores in order over a week on the coast road, and how to make a decision on which twenty lives depend.
 
 ### Service and Ascendance
 
-For twenty years Tavonei walked the coast road of Kalihara as a common guard and rose through the ranks. The road runs between the ports along the foot of the ridges, the only overland way the island allows a cargo to travel, and the trains on it carry what is too precious for a coaster's open deck: cut stones, pressed spice, the letters of credit the houses of [[place-ilovanu|Ilovanu]] honor among themselves. His method and his knack for smelling trouble before it came brought him to the great merchant houses, and by his thirties he was the guard the wealthiest factors asked for by name, at a price that matched his record. In fifteen years no train in his charge has lost a single bale. On the quays and in the factors' halls the record is a legend, and nobody is quite sure whether it is foresight or simple ruthlessness.
+For twenty years Thavonei walked the coast road of Kalihara as a common guard and rose through the ranks. The road runs between the ports along the foot of the ridges, the only overland way the island allows a cargo to travel, and the trains on it carry what is too precious for a coaster's open deck: cut stones, pressed spice, the letters of credit the houses of [[place-ilovanu|Ilovanu]] honor among themselves. His method and his knack for smelling trouble before it came brought him to the great merchant houses, and by his thirties he was the guard the wealthiest factors asked for by name, at a price that matched his record. In fifteen years no train in his charge has lost a single bale. On the quays and in the factors' halls the record is a legend, and nobody is quite sure whether it is foresight or simple ruthlessness.
 
 ### Present Circumstances
 
-Now thirty-nine, Tavonei lives in [[place-qudumel2|Kudumel]], the Taruzelian city across the sea from his island, where he took his trade when the coast road began to empty. At home more cargo went by sea every season, on the fast coasters that ran between the ports, and less by the road where he made his name. In Kudumel the caravans still come, up from the desert trails of the [[place-dunharargn|Dunhara Region]] and over the strait on the ferries to the Caravan Gate, and a guard who knows how to keep a train whole is worth his fee. Younger guards who ride light and strike fast undercut him here as they did at home and take contracts he once had for the asking. The merchants still call him for the richest trains and the worst stretches of trail, because he is the safest choice for a cargo that cannot be lost. He can change his ways, retire with the legend whole, or stake everything on the old method, certain it is right while the trade moves out from under him.
+Now thirty-nine, Thavonei lives in [[place-qudumel2|Kudumel]], the Taruzelian city across the sea from his island, where he took his trade when the coast road began to empty. At home more cargo went by sea every season, on the fast coasters that ran between the ports, and less by the road where he made his name. In Kudumel the caravans still come, up from the desert trails of the [[place-dunharargn|Dunhara Region]] and over the strait on the ferries to the Caravan Gate, and a guard who knows how to keep a train whole is worth his fee. Younger guards who ride light and strike fast undercut him here as they did at home and take contracts he once had for the asking. The merchants still call him for the richest trains and the worst stretches of trail, because he is the safest choice for a cargo that cannot be lost. He can change his ways, retire with the legend whole, or stake everything on the old method, certain it is right while the trade moves out from under him.
 
 ## Psyche
 
 ### Personality
 
-Tavonei talks little; years on the road taught him that loose talk draws notice. When he speaks, he speaks with the certainty of a man who has made a thousand decisions and got them right, and he has no patience for pleasantries or politics. He sets out exactly what he expects and then does exactly what he said. The men who have walked a week beside him know a dry humor that appears on the fourth night or so, and a protectiveness toward the people in his charge that borders on obsession.
+Thavonei talks little; years on the road taught him that loose talk draws notice. When he speaks, he speaks with the certainty of a man who has made a thousand decisions and got them right, and he has no patience for pleasantries or politics. He sets out exactly what he expects and then does exactly what he said. The men who have walked a week beside him know a dry humor that appears on the fourth night or so, and a protectiveness toward the people in his charge that borders on obsession.
 
 His perfectionism is his strength and his flaw. He cannot accept a failure or a change of plan, and he resents a merchant who suggests another route even when the suggestion is better, because changing a plan admits the plan was wrong. His regular employers have begun to worry about that rigidity in a man his age, and none of them has said so to his face.
 
 ### Motivation
 
-Tavonei wants to be perfect at his work. A safe arrival is a sacred trust to him, and the thought that one failure could stain his name drives him harder every year. Under that runs a fear of becoming the old man clinging to old methods while younger guards inherit his road. He has not decided whether to prove he still belongs on it, or to stop before anyone can say he does not.
+Thavonei wants to be perfect at his work. A safe arrival is a sacred trust to him, and the thought that one failure could stain his name drives him harder every year. Under that runs a fear of becoming the old man clinging to old methods while younger guards inherit his road. He has not decided whether to prove he still belongs on it, or to stop before anyone can say he does not.
 
 ### Strengths
 
@@ -501,43 +501,43 @@ Age
 ### Patrons
 
 [House Thavoali]{.name data-type="affiliation/venture"}
-: an Ilovanu merchant house in rare spice and cut stones, which has hired Tavonei for its three richest trains each year for over a decade, and keeps a factor in Kudumel for the purpose. **Merchant-Prince [[being-anoriveithav|Anorivei Thavoali]]** asks for him by name for any cargo bound to a foreign hull, and trusts no one else with goods worth a fortune.
+: an Ilovanu merchant house in rare spice and cut stones, which has hired Thavonei for its three richest trains each year for over a decade, and keeps a factor in Kudumel for the purpose. **Merchant-Prince [[being-anoriveithav|Anorivei Thavoali]]** asks for him by name for any cargo bound to a foreign hull, and trusts no one else with goods worth a fortune.
 
 [The Silk Caravans Consortium]{.name data-type="affiliation/venture"}
-: an association of independent factors in Kudumel's Caravansary Quarter who pool their goods for the desert trails. Tavonei is their first choice for the mainland trail beyond the ferry landing, where it runs longest between wells.
+: an association of independent factors in Kudumel's Caravansary Quarter who pool their goods for the desert trails. Thavonei is their first choice for the mainland trail beyond the ferry landing, where it runs longest between wells.
 
 The Lady of [House Duravin]{.name data-type="affiliation/lineage"}
-: the widow of a foreign trading family long settled in the Ilovanu quarter, who hires Tavonei whenever she travels between Kalihara and Kudumel and values his discretion as much as his sword.
+: the widow of a foreign trading family long settled in the Ilovanu quarter, who hires Thavonei whenever she travels between Kalihara and Kudumel and values his discretion as much as his sword.
 
 ### Enemies
 
 [The Veiled Riders]{.name data-type="affiliation/criminal"}
-: a smuggling ring that ran goods off the coast road and up the ridge tracks toward the closed interior of Kalihara, past [[affiliation-wardensapproaches|the Wardens]], for buyers inland who want foreign things the island does not admit. Its agents now work the Caravansary Quarter, where the foreign goods are bought. They never took a train of Tavonei's, and every failure made them hate him more. They have put a price on his head and are waiting for their chance.
+: a smuggling ring that ran goods off the coast road and up the ridge tracks toward the closed interior of Kalihara, past [[affiliation-wardensapproaches|the Wardens]], for buyers inland who want foreign things the island does not admit. Its agents now work the Caravansary Quarter, where the foreign goods are bought. They never took a train of Thavonei's, and every failure made them hate him more. They have put a price on his head and are waiting for their chance.
 
 [Revi the Scarlet]{.name data-type="being/npc"}
-: a younger, more charming guard captain who has been undercutting Tavonei's fees and taking contracts from merchants who want speed. The rivalry has turned personal, and each man sees the other as the end of his living.
+: a younger, more charming guard captain who has been undercutting Thavonei's fees and taking contracts from merchants who want speed. The rivalry has turned personal, and each man sees the other as the end of his living.
 
 ### Affiliations
 
 [[affiliation-kalihara|Kalihara]]
-: Tavonei holds an islander's standing among the [[lore-kaliharanclt|Kaliharan]] factors and sailors who work out of Kudumel, as a master of a trade they depend on.
+: Thavonei holds an islander's standing among the [[lore-kaliharanclt|Kaliharan]] factors and sailors who work out of Kudumel, as a master of a trade they depend on.
 
 [[affiliation-lusinia|Faith of Lusinia]]
-: like many port Kaliharans, Tavonei keeps the foreigners' faith he grew up beside, and he lights a lamp to [[lore-lusiniadty|Lusinia]], the World-Weaver, in Kudumel's Temple of Two Fires before every long road.
+: like many port Kaliharans, Thavonei keeps the foreigners' faith he grew up beside, and he lights a lamp to [[lore-lusiniadty|Lusinia]], the World-Weaver, in Kudumel's Temple of Two Fires before every long road.
 
 ## Plot Hooks
 
 Regalia in the Bales
-: House Thavoali hires Tavonei to take what he believes is an ordinary train from the Caravan Gate to a foreign hull waiting at the Kudumel quay. Halfway there he learns the bales hold the regalia of a deposed royal line from across the water, and that several parties are following the train with killing in mind. He can push on and watch his record break, or try the new methods he has always scorned.
+: House Thavoali hires Thavonei to take what he believes is an ordinary train from the Caravan Gate to a foreign hull waiting at the Kudumel quay. Halfway there he learns the bales hold the regalia of a deposed royal line from across the water, and that several parties are following the train with killing in mind. He can push on and watch his record break, or try the new methods he has always scorned.
 
 Vaoleni the Veiled Riders' Spy
-: Tavonei takes on a young orphan, [Vaoleni]{.name data-type="being/npc"}, as an apprentice guard, seeing in him the raw talent he once had, and over a season on the road he grows almost fatherly toward the boy. Then Vaoleni is revealed as a Veiled Riders spy, sent to learn Tavonei's routes and habits. Tavonei must hunt him down while asking himself whether his own need to control everything made the opening his enemy used.
+: Thavonei takes on a young orphan, [Vaoleni]{.name data-type="being/npc"}, as an apprentice guard, seeing in him the raw talent he once had, and over a season on the road he grows almost fatherly toward the boy. Then Vaoleni is revealed as a Veiled Riders spy, sent to learn Thavonei's routes and habits. Thavonei must hunt him down while asking himself whether his own need to control everything made the opening his enemy used.
 
 The Seer's Warning
-: A wandering seer, **Seer [[being-maithorinael|Maithori]]**, reads Tavonei's fortune and tells him his last journey is near and that it will break everything he believes about himself and his craft. He calls her a fraud and cannot forget her. When his next contract takes him somewhere his foresight fails, he begins to wonder whether fate, and not chance, is walking beside him.
+: A wandering seer, **Seer [[being-maithorinael|Maithori]]**, reads Thavonei's fortune and tells him his last journey is near and that it will break everything he believes about himself and his craft. He calls her a fraud and cannot forget her. When his next contract takes him somewhere his foresight fails, he begins to wonder whether fate, and not chance, is walking beside him.
 
 The Road Inland
-: A merchant consortium offers Tavonei a fortune to find a way across the interior of his home island, a crossing no port cargo has ever been allowed to make, through country the custodians have never opened. It would make his name forever, or end his record and perhaps his life; and the Wardens would treat it as the Veiled Riders' crime with better paperwork. The offer forces him to decide whether he wants excellence or proof that he still matters.
+: A merchant consortium offers Thavonei a fortune to find a way across the interior of his home island, a crossing no port cargo has ever been allowed to make, through country the custodians have never opened. It would make his name forever, or end his record and perhaps his life; and the Wardens would treat it as the Veiled Riders' crime with better paperwork. The offer forces him to decide whether he wants excellence or proof that he still matters.
 
 Contraband in the Guarded Trains
-: Tavonei notices discrepancies in the bills of lading, cargo swapped between stops and late-night meetings among his employers. Slowly he finds that someone high in the Consortium has been hiding contraband inside his guarded trains, bound for the same inland buyers the Veiled Riders serve. He must accuse powerful men without proof, protect his charges, and decide whether he owes more to Kudumel's magistrates or to the merchants who made his legend.
+: Thavonei notices discrepancies in the bills of lading, cargo swapped between stops and late-night meetings among his employers. Slowly he finds that someone high in the Consortium has been hiding contraband inside his guarded trains, bound for the same inland buyers the Veiled Riders serve. He must accuse powerful men without proof, protect his charges, and decide whether he owes more to Kudumel's magistrates or to the merchants who made his legend.

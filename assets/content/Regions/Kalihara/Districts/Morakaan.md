@@ -227,13 +227,13 @@ data:
       population: {actual: 960}
       market: local
       notes: "Old Clay. A village of the Eastern Terraces holding the old clay beds it is named for. Its households dig and fire the clay, and its pots are carried to the lineages round it. Its market is Silumanu."
-    - settlement: Naratavo
+    - settlement: Narathavo
       polity: affiliation-morakaan
       location: place-klhrestrrc
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Naratavo
+      holder: the lineage Narathavo
       population: {actual: 860}
       market: local
       notes: "Red Path. A village of the Eastern Terraces keeping the red path it is named for. Its households keep the steps and the walls, and carry loads for the lineages above and below. Its market is Silumanu."
@@ -407,13 +407,13 @@ data:
       population: {actual: 870}
       market: local
       notes: "Dawn Sand. A village on the shore of the Bowl Lake holding the dawn sand shore it is named for. It fishes the shallows, dries its catch on the sand, and carries the custodians' boats down to the water. Its market is Murilao."
-    - settlement: Luavael
+    - settlement: Luavail
       polity: affiliation-morakaan
       location: place-klhrlake
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Luavael
+      holder: the lineage Luavail
       population: {actual: 760}
       market: local
       notes: "Dawn Gleam. A village on the shore of the Bowl Lake holding the shallows it is named for, the dawn gleam of the lake over pale sand. It fishes the shallows and dries its catch on the shore. Its market is Murilao."

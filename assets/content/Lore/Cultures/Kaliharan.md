@@ -56,7 +56,7 @@ data:
       definition: '"Holders of record": the high masters of Vaarthari, before whom parties speak the terms of an agreement and who hold and attest to them, much as notaries do elsewhere'
     - name: "vaarvanu"
       definition: 'The Mangrove Behemoth, "the one that holds the water": the great monitor lizard of the mangrove edge, which lies still at the water''s edge for a day'
-    - name: "vaelvanu"
+    - name: "vailvanu"
       definition: 'The Reef Lantern, "gleam on the water": a drifting, bell-shaped sea animal that gives back a pale glow when disturbed'
   appearanceProfile:
     frame: {light: 3, medium: 5, heavy: 2}
@@ -102,9 +102,9 @@ The Kaliharans admire in him the habit their whole practice rests on: a thing ob
 
 ## The Woman Admired
 
-[[being-olvlthlr|Olivael Ithaluor]], the astrologer of [[place-telvari|Telvari]], is the Kaliharan who watches the longest. She was born to a merchant family in Ilovanu and wept at a conjunction over the harbor when she was ten. At fifteen she ran away to the pilots' islet of Telvari, where she learned the practical astronomy of tides and navigation from the old keeper of its observatory. Foreign factors now have their voyages charted by her, and her name has crossed the water. She is close to finishing an atlas of the heavens for the two centuries to come, and she has seen the sky depart from the patterns she has trusted all her life.
+[[being-olvlthlr|Olivail Ithaluor]], the astrologer of [[place-telvari|Telvari]], is the Kaliharan who watches the longest. She was born to a merchant family in Ilovanu and wept at a conjunction over the harbor when she was ten. At fifteen she ran away to the pilots' islet of Telvari, where she learned the practical astronomy of tides and navigation from the old keeper of its observatory. Foreign factors now have their voyages charted by her, and her name has crossed the water. She is close to finishing an atlas of the heavens for the two centuries to come, and she has seen the sky depart from the patterns she has trusted all her life.
 
-The Kaliharans admire in her the discipline of looking and the honesty of saying so. She will not shade a reading to suit a patron. She is hard to know, seldom speaks first and answers a question with startling literalness, which is the Kaliharan manner taken to its limit. Ilumanei keeps the record that others can use, and Olivael keeps the watch that finds out what the record must say. Her cost is what the looking shows. The sky is departing from its pattern, and a woman who will not shade a reading has no way to soften this one.
+The Kaliharans admire in her the discipline of looking and the honesty of saying so. She will not shade a reading to suit a patron. She is hard to know, seldom speaks first and answers a question with startling literalness, which is the Kaliharan manner taken to its limit. Ilumanei keeps the record that others can use, and Olivail keeps the watch that finds out what the record must say. Her cost is what the looking shows. The sky is departing from its pattern, and a woman who will not shade a reading has no way to soften this one.
 
 ## What the Island Keeps
 

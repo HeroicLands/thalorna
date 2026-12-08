@@ -1,6 +1,6 @@
 ---
 shortcode: olvlthlr
-name: {full: Olivael Ithaluor, given: Olivael, clan: Ithaluor}
+name: {full: Olivail Ithaluor, given: Olivail, clan: Ithaluor}
 type: being
 subType: character
 description: "The white-haired astrologer of Ilovanu, trained at the pilots' observatory on Telvari, whose readings the Kubasari have consulted before every great venture for thirty years and who is finishing an atlas of the heavens she has begun to fear."
@@ -458,9 +458,9 @@ sohl:
 
 # Appearance {#appearance}
 
-![[olvlthlr|Olivael Ithaluor]]{float=top-left}
+![[olvlthlr|Olivail Ithaluor]]{float=top-left}
 
-Olivael is a small woman of fifty-seven, 5'4", with brown skin, white hair cropped short, dark brown eyes under heavy brows, high cheekbones, an aquiline nose and a full mouth. She squints by day from a lifetime of night work, and her fingertips are callused from the brass of her instruments.
+Olivail is a small woman of fifty-seven, 5'4", with brown skin, white hair cropped short, dark brown eyes under heavy brows, high cheekbones, an aquiline nose and a full mouth. She squints by day from a lifetime of night work, and her fingertips are callused from the brass of her instruments.
 
 # Dossier {#dossier}
 
@@ -468,13 +468,13 @@ Olivael is a small woman of fifty-seven, 5'4", with brown skin, white hair cropp
 
 ### The Conjunction
 
-Olivael was born in [[place-ilovanu|Ilovanu]], the principal port of [[affiliation-kalihara|Kalihara]], to a merchant family in spice and cut stones. Her childhood was comfortable and ordinary until the night of her tenth birthday, when she watched a conjunction of planets over the harbor and wept without knowing why. Her family called it a child's fancy. Olivael never stopped looking up.
+Olivail was born in [[place-ilovanu|Ilovanu]], the principal port of [[affiliation-kalihara|Kalihara]], to a merchant family in spice and cut stones. Her childhood was comfortable and ordinary until the night of her tenth birthday, when she watched a conjunction of planets over the harbor and wept without knowing why. Her family called it a child's fancy. Olivail never stopped looking up.
 
 ### The Pilots' Observatory
 
-At fifteen she ran away to [[place-telvari|Telvari]], the pilots' islet off the eastern approaches, where the pilots keep an observatory to watch the tides, the currents and the night sky. Its keeper was an old scholar the port called [Olitenei]{.name data-type="being/npc"}, the star-reckoner, who had come out from the west half a lifetime before and never gone home. He took her in, and for twelve years she lived on the islet, learning the practical astronomy of navigation and timekeeping by day and, by night, the art he valued more: astrology, the conviction that the heavens move the affairs of people as surely as the moon moves the tide.
+At fifteen she ran away to [[place-telvari|Telvari]], the pilots' islet off the eastern approaches, where the pilots keep an observatory to watch the tides, the currents and the night sky. Its keeper was an old scholar the port called [Olithinei]{.name data-type="being/npc"}, the star-reckoner, who had come out from the west half a lifetime before and never gone home. He took her in, and for twelve years she lived on the islet, learning the practical astronomy of navigation and timekeeping by day and, by night, the art he valued more: astrology, the conviction that the heavens move the affairs of people as surely as the moon moves the tide.
 
-Where other astrologers memorized the traditional correspondences, Olivael understood the mechanics of the heavens by instinct and reasoned from them to their meanings. When Olitenei died she was twenty-seven, and her name had already crossed the water. Foreign factors had their voyages charted by her, merchant houses timed their contracts by her, and the [[affiliation-panepistmm|Epistémion]], the scholarly federation of the western part of the [[place-ankrscntnnt|Ankaris Continent]], offered her membership by letter.
+Where other astrologers memorized the traditional correspondences, Olivail understood the mechanics of the heavens by instinct and reasoned from them to their meanings. When Olithinei died she was twenty-seven, and her name had already crossed the water. Foreign factors had their voyages charted by her, merchant houses timed their contracts by her, and the [[affiliation-panepistmm|Epistémion]], the scholarly federation of the western part of the [[place-ankrscntnnt|Ankaris Continent]], offered her membership by letter.
 
 ### Present Circumstances
 
@@ -486,11 +486,11 @@ At fifty-seven she is close to finishing her life's work, an atlas of the heaven
 
 ### Personality
 
-Olivael is hard to know and harder to talk to. She seldom speaks first, answers questions with startling literalness, and barely hides her contempt for anyone who doubts astrology in the face of her record. She carries the weight of futures she can sometimes warn against and rarely prevent, and it has made her a recluse. She can be warm to the few who care for truth more than comfort, she is honest to the point of cruelty, and she does not shade a reading to suit a patron's politics.
+Olivail is hard to know and harder to talk to. She seldom speaks first, answers questions with startling literalness, and barely hides her contempt for anyone who doubts astrology in the face of her record. She carries the weight of futures she can sometimes warn against and rarely prevent, and it has made her a recluse. She can be warm to the few who care for truth more than comfort, she is honest to the point of cruelty, and she does not shade a reading to suit a patron's politics.
 
 ### Motivation
 
-Olivael wants the truth of how the heavens shape human affairs, and she wants her atlas to be the definitive work. Beside that has grown a fear that the patterns of the sky are breaking, and that the breaking foretells a catastrophe she is bound to find out and warn of.
+Olivail wants the truth of how the heavens shape human affairs, and she wants her atlas to be the definitive work. Beside that has grown a fear that the patterns of the sky are breaking, and that the breaking foretells a catastrophe she is bound to find out and warn of.
 
 ### Strengths
 
@@ -527,7 +527,7 @@ Doubt
 
 ### Enemies
 
-- [Yalonei]{.name data-type="being/npc"}: a rival astrologer of the foreign quarter, called the gainsayer, who has spent twenty years trying to prove her predictions luck and works to have her expelled from the Epistémion.
+- [Ialonei]{.name data-type="being/npc"}: a rival astrologer of the foreign quarter, called the gainsayer, who has spent twenty years trying to prove her predictions luck and works to have her expelled from the Epistémion.
 - [[affiliation-zunelas|Faith of Zunelas]]: the priests of the foreign quarter's Aureldian temple, who hold that what is to come is shown only in the goddess's dreams and campaign to have her work suppressed.
 
 ### Affiliations
@@ -539,21 +539,21 @@ Doubt
 ## Plot Hooks
 
 The Breaking Sky
-: Olivael's observations show planets straying from their predicted places and stars shifting in ways that should be impossible. Makithua Theiluori wants the findings kept from the House of Factors for fear of what they do to the spice prices, while scholars across the water begin writing of the same anomalies. Olivael asks a party to carry her tables to the pilots at Telvari and bring back their own night's reckoning to set beside hers.
+: Olivail's observations show planets straying from their predicted places and stars shifting in ways that should be impossible. Makithua Theiluori wants the findings kept from the House of Factors for fear of what they do to the spice prices, while scholars across the water begin writing of the same anomalies. Olivail asks a party to carry her tables to the pilots at Telvari and bring back their own night's reckoning to set beside hers.
 
 The Foreign Captain
-: Olivael asks a party to find a foreign captain who sailed out of Ilovanu thirty years ago and learn what became of the passenger he carried. She will not say why.
+: Olivail asks a party to find a foreign captain who sailed out of Ilovanu thirty years ago and learn what became of the passenger he carried. She will not say why.
 
 :::secret
-Thirty years ago Olivael read the death of a great foreign ruler and the upheaval of a whole region, and kept it to herself in the belief that she could learn how to prevent it. It is about to come due, and she now sees that the very events she hoped would prevent it are the ones that cause it. The captain's passenger was the ruler's envoy, to whom she gave a false and comforting reading.
+Thirty years ago Olivail read the death of a great foreign ruler and the upheaval of a whole region, and kept it to herself in the belief that she could learn how to prevent it. It is about to come due, and she now sees that the very events she hoped would prevent it are the ones that cause it. The captain's passenger was the ruler's envoy, to whom she gave a false and comforting reading.
 :::
 
 The Gainsayer's Tables
-: A clerk of the foreign quarter brings Olivael proof that Yalonei has falsified his figures for years. Exposing him ends their feud, and Olivael asks a party to learn who the clerk works for before she uses it.
+: A clerk of the foreign quarter brings Olivail proof that Ialonei has falsified his figures for years. Exposing him ends their feud, and Olivail asks a party to learn who the clerk works for before she uses it.
 
 :::secret {title="The Gainsayer's Tables"}
-Some of Yalonei's false predictions kept clients from ventures that Olivael's own stars marked as ruinous, and his lies have done good that exposing him undoes. The clerk is paid by the Zunelan priests, who mean to discredit both astrologers at once.
+Some of Ialonei's false predictions kept clients from ventures that Olivail's own stars marked as ruinous, and his lies have done good that exposing him undoes. The clerk is paid by the Zunelan priests, who mean to discredit both astrologers at once.
 :::
 
 The Stolen Atlas
-: Someone steals the nearly finished atlas from her chamber at the Telvari observatory, and with it months of final calculations. Olivael asks a party to find it before a ship leaves the harbor with it, and the harbor-warden's inquiry is the only thing that can hold a ship.
+: Someone steals the nearly finished atlas from her chamber at the Telvari observatory, and with it months of final calculations. Olivail asks a party to find it before a ship leaves the harbor with it, and the harbor-warden's inquiry is the only thing that can hold a ship.

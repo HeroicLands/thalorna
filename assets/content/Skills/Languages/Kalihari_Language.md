@@ -132,7 +132,7 @@ data:
       field: "Water, stone and growing things"
       gloss: "dawn, the first light"
     - {form: "oli-", class: stem, field: "Water, stone and growing things", gloss: "star"}
-    - form: "vael-"
+    - form: "vail-"
       class: stem
       field: "Water, stone and growing things"
       gloss: "a gleam, light given back"
@@ -205,7 +205,7 @@ data:
       class: part
       field: People and the house
       gloss: "of, marking the one a thing belongs to"
-    - form: "tavo-"
+    - form: "thavo-"
       class: stem
       field: People and the house
       gloss: "to walk beside, to guard on the road"
@@ -213,8 +213,8 @@ data:
       class: stem
       field: People and the house
       gloss: "to set down exactly, to write"
-    - {form: "teli-", class: stem, field: People and the house, gloss: "to count, to reckon"}
-    - form: "yalo-"
+    - {form: "thili-", class: stem, field: People and the house, gloss: "to count, to reckon"}
+    - form: "ialo-"
       class: stem
       field: People and the house
       gloss: "to gainsay, to say a thing is not so"
@@ -223,16 +223,16 @@ data:
       field: People and the house
       gloss: "one who flows, a given name"
       built: ["kula-", "-nei"]
-    - form: olitenei
+    - form: olithinei
       class: "n"
       field: People and the house
       gloss: "a star-reckoner, one who counts the stars"
-      built: ["oli-", "teli-", "-nei"]
-    - form: yalonei
+      built: ["oli-", "thili-", "-nei"]
+    - form: ialonei
       class: "n"
       field: People and the house
       gloss: "a gainsayer, one who says a thing is not so"
-      built: ["yalo-", "-nei"]
+      built: ["ialo-", "-nei"]
     - form: silanu
       class: v
       gloss: to see; to look at; to notice something entering one’s sight
@@ -6130,7 +6130,7 @@ data:
     - {name: Kalihari Language, tongue: translation}
     - {name: Kalihari Lexicon, tongue: translation}
     - {name: Kalonei, tongue: kalihari, kind: given, built: [kalo-, -nei]}
-    - {name: Kalovael, tongue: kalihari, built: [kalo-, vael-]}
+    - {name: Kalovail, tongue: kalihari, built: [kalo-, vail-]}
     - {name: Keeper of the Failing Works, tongue: translation}
     - {name: Keeper of the Gate, tongue: translation}
     - {name: Keeper of the High Registry, tongue: translation}
@@ -6163,7 +6163,7 @@ data:
     - {name: Naothuri-sul, tongue: kalihari, built: [naothuri, sul-]}
     - {name: Narivothei, tongue: kalihari, kind: place}
     - {name: Olithuri, tongue: kalihari, built: [oli-, thuri-]}
-    - {name: Olivael, tongue: kalihari, kind: given, built: [oli-, vael-]}
+    - {name: Olivail, tongue: kalihari, kind: given, built: [oli-, vail-]}
     - {name: Pass-Walker, tongue: translation}
     - {name: Petitioner, tongue: translation}
     - {name: Pilot, tongue: translation}
@@ -6188,7 +6188,7 @@ data:
     - {name: Sul-vaan, tongue: kalihari, built: [sul-, vaan-]}
     - {name: Sulkula, tongue: kalihari, built: [sul-, kula-]}
     - {name: silkan, tongue: kalihari, built: [sílhari, kaan-]}
-    - {name: Tavonei, tongue: kalihari, kind: given, built: [tavo-, -nei]}
+    - {name: Thavonei, tongue: kalihari, kind: given, built: [thavo-, -nei]}
     - {name: Teacher of the kaan-sili, tongue: translation}
     - {name: Telvari, tongue: kalihari, kind: place}
     - {name: Tender of the Sill, tongue: translation}
@@ -6252,7 +6252,7 @@ data:
     - {name: Vaarnei, tongue: kalihari, built: [vaar-, -nei]}
     - {name: Vaarvanu, tongue: kalihari, built: [vaar-, vanu-]}
     - {name: Vailukoa, tongue: kalihari, kind: place}
-    - {name: Vaelvanu, tongue: kalihari, built: [vael-, vanu-]}
+    - {name: Vailvanu, tongue: kalihari, built: [vail-, vanu-]}
     - {name: Vashurán, tongue: kalihari, kind: place}
     - {name: Veshvaan, tongue: kalihari, kind: place}
     - {name: Warden of a Sanctuary, tongue: translation}
@@ -6304,7 +6304,7 @@ data:
     - {name: Kalomural, tongue: kalihari, gloss: ember clay}
     - {name: Reimural, tongue: kalihari, gloss: old clay}
     - {name: Naomina, tongue: kalihari, gloss: green fruit}
-    - {name: Naratavo, tongue: kalihari, gloss: red path}
+    - {name: Narathavo, tongue: kalihari, gloss: red path}
     - {name: Reimina, tongue: kalihari, gloss: old fruit}
     - {name: Theimina, tongue: kalihari, gloss: bright fruit}
     - {name: Uramina, tongue: kalihari, gloss: high fruit}
@@ -6327,11 +6327,11 @@ data:
     - {name: Theivanu, tongue: kalihari, built: [thei-, vanu-], gloss: bright water}
     - {name: Uravanu, tongue: kalihari, gloss: high water}
     - {name: Naovanu, tongue: kalihari, built: [nao-, vanu-], gloss: green water}
-    - {name: Naotavo, tongue: kalihari, gloss: green path}
+    - {name: Naothavo, tongue: kalihari, gloss: green path}
     - {name: Kalathuri, tongue: kalihari, gloss: warm wind}
     - {name: Luathuri, tongue: kalihari, built: [lua-, thuri-], gloss: dawn wind}
-    - {name: Reiluore, tongue: kalihari, gloss: old leaf}
-    - {name: Theiluore, tongue: kalihari, gloss: bright leaf}
+    - {name: Reiluori, tongue: kalihari, gloss: old leaf}
+    - {name: Theiluora, tongue: kalihari, gloss: bright leaf}
     - {name: Naraluor, tongue: kalihari, gloss: red canopy}
     - {name: Kalaluor, tongue: kalihari, gloss: warm canopy}
     - {name: Kalokarun, tongue: kalihari, gloss: ember stone}
@@ -6359,9 +6359,9 @@ data:
     - {name: Koakarun, tongue: kalihari, gloss: deep stone}
     - {name: Ithakarun, tongue: kalihari, gloss: still stone}
     - {name: Ithamanu, tongue: kalihari, built: [itha-, manu-], gloss: still root}
-    - {name: Luavael, tongue: kalihari, built: [lua-, vael-], gloss: dawn gleam}
-    - {name: Ithavael, tongue: kalihari, built: [itha-, vael-], gloss: still gleam}
-    - {name: Koavael, tongue: kalihari, built: [koa-, vael-], gloss: deep gleam}
+    - {name: Luavail, tongue: kalihari, built: [lua-, vail-], gloss: dawn gleam}
+    - {name: Ithavail, tongue: kalihari, built: [itha-, vail-], gloss: still gleam}
+    - {name: Koavail, tongue: kalihari, built: [koa-, vail-], gloss: deep gleam}
     - {name: Ithanalu, tongue: kalihari, built: [itha-, nalu-], gloss: still river mouth}
     - {name: Luanalu, tongue: kalihari, built: [lua-, nalu-], gloss: dawn river mouth}
     - {name: Naraliru, tongue: kalihari, gloss: red reed}
@@ -6374,7 +6374,7 @@ data:
     - {name: Reisulavo, tongue: kalihari, gloss: old bird}
     - {name: Theikaruar, tongue: kalihari, gloss: bright cave}
     - {name: Reikaruar, tongue: kalihari, gloss: old cave}
-    - {name: Ithatavo, tongue: kalihari, gloss: still path}
+    - {name: Ithathavo, tongue: kalihari, gloss: still path}
     - {name: Olivanu, tongue: kalihari, built: [oli-, vanu-], gloss: star water}
     - {name: Theiluor, tongue: kalihari, built: [thei-, luori-], gloss: bright canopy}
     - {name: Urathuri, tongue: kalihari, gloss: high wind}
@@ -6388,26 +6388,26 @@ data:
     - {name: Kalothuri, tongue: kalihari, built: [kalo-, thuri-], gloss: ember wind}
     - {name: Reinuroa, tongue: kalihari, gloss: old cloud}
     - {name: Olikarun, tongue: kalihari, gloss: star stone}
-    - {name: Vaelkarun, tongue: kalihari, gloss: gleaming stone}
+    - {name: Vailkarun, tongue: kalihari, gloss: gleaming stone}
     - {name: Olimora, tongue: kalihari, gloss: star terrace}
     - {name: Theikorua, tongue: kalihari, gloss: bright mountain}
     - {name: Reikorua, tongue: kalihari, gloss: old mountain}
     - {name: Uramora, tongue: kalihari, gloss: high terrace}
     - {name: Olithural, tongue: kalihari, gloss: star storm}
     - {name: Kalothural, tongue: kalihari, gloss: ember storm}
-    - {name: Uratavo, tongue: kalihari, gloss: high path}
-    - {name: Reitavo, tongue: kalihari, gloss: old path}
+    - {name: Urathavo, tongue: kalihari, gloss: high path}
+    - {name: Reithavo, tongue: kalihari, gloss: old path}
     - {name: Thuarithan, tongue: kalihari, built: [thua-, rith-], gloss: swift flow}
-    - {name: Vaelrithan, tongue: kalihari, built: [vael-, rith-], gloss: gleaming flow}
+    - {name: Vailrithan, tongue: kalihari, built: [vail-, rith-], gloss: gleaming flow}
     - {name: Uraritha, tongue: kalihari, gloss: high river}
-    - {name: Luatavo, tongue: kalihari, gloss: dawn path}
-    - {name: Vaelthuri, tongue: kalihari, built: [vael-, thuri-], gloss: gleaming wind}
+    - {name: Luathavo, tongue: kalihari, gloss: dawn path}
+    - {name: Vailthuri, tongue: kalihari, built: [vail-, thuri-], gloss: gleaming wind}
     - {name: Theithuri, tongue: kalihari, built: [thei-, thuri-], gloss: bright wind}
-    - {name: Theitavo, tongue: kalihari, gloss: bright path}
-    - {name: Kalatavo, tongue: kalihari, gloss: warm path}
+    - {name: Theithavo, tongue: kalihari, gloss: bright path}
+    - {name: Kalathavo, tongue: kalihari, gloss: warm path}
     - {name: Theinuroa, tongue: kalihari, gloss: bright cloud}
-    - {name: Olitavo, tongue: kalihari, gloss: star path}
-    - {name: Vaeltavo, tongue: kalihari, gloss: gleaming path}
+    - {name: Olithavo, tongue: kalihari, gloss: star path}
+    - {name: Vailthavo, tongue: kalihari, gloss: gleaming path}
     - {name: Uraluor, tongue: kalihari, gloss: high canopy}
     - {name: Thuavanu, tongue: kalihari, built: [thua-, vanu-], gloss: swift water}
     - {name: Thuarithal, tongue: kalihari, gloss: swift stream}
@@ -6425,32 +6425,32 @@ data:
       built: [thua-, nalu-]
       gloss: swift river mouth
     - {name: Olinalu, tongue: kalihari, built: [oli-, nalu-], gloss: star river mouth}
-    - {name: Vaelnalu, tongue: kalihari, built: [vael-, nalu-], gloss: gleaming river mouth}
+    - {name: Vailnalu, tongue: kalihari, built: [vail-, nalu-], gloss: gleaming river mouth}
     - {name: Naramorun, tongue: kalihari, gloss: red sand}
     - {name: Kalamorun, tongue: kalihari, gloss: warm sand}
     - {name: Reimorun, tongue: kalihari, gloss: old sand}
     - {name: Olimorun, tongue: kalihari, gloss: star sand}
-    - {name: Vaelmorun, tongue: kalihari, gloss: gleaming sand}
+    - {name: Vailmorun, tongue: kalihari, gloss: gleaming sand}
     - {name: Kalorithan, tongue: kalihari, built: [kalo-, rith-], gloss: ember flow}
     - {name: Reivanu, tongue: kalihari, built: [rei-, vanu-], gloss: old water}
     - {name: Naravanu, tongue: kalihari, gloss: red water}
     - {name: Olivanul, tongue: kalihari, gloss: star fish}
     - {name: Theivanul, tongue: kalihari, gloss: bright fish}
     - {name: Naravanul, tongue: kalihari, gloss: red fish}
-    - {name: Vaelvanul, tongue: kalihari, gloss: gleaming fish}
+    - {name: Vailvanul, tongue: kalihari, gloss: gleaming fish}
     - {name: Koaritha, tongue: kalihari, gloss: deep river}
     - {name: Reiritha, tongue: kalihari, gloss: old river}
     - {name: Luaritha, tongue: kalihari, gloss: dawn river}
     - {name: Kalaritha, tongue: kalihari, kind: place, gloss: warm river}
     - {name: Nararitha, tongue: kalihari, gloss: red river}
-    - {name: Vaelritha, tongue: kalihari, gloss: gleaming river}
+    - {name: Vailritha, tongue: kalihari, gloss: gleaming river}
     - {name: Oliritha, tongue: kalihari, gloss: star river}
     - {name: Kalarithan, tongue: kalihari, gloss: warm flow}
     - {name: Naorithan, tongue: kalihari, built: [nao-, rith-], gloss: green flow}
     - {name: Reirithan, tongue: kalihari, built: [rei-, rith-], gloss: old flow}
     - {name: Luarithan, tongue: kalihari, built: [lua-, rith-], gloss: dawn flow}
     - {name: Theirithan, tongue: kalihari, built: [thei-, rith-], gloss: bright flow}
-    - {name: Vaelmanu, tongue: kalihari, built: [vael-, manu-], gloss: gleaming root}
+    - {name: Vailmanu, tongue: kalihari, built: [vail-, manu-], gloss: gleaming root}
     - {name: Kalakarun, tongue: kalihari, gloss: warm stone}
     - {name: Theikarun, tongue: kalihari, gloss: bright stone}
     - {name: Naokarun, tongue: kalihari, gloss: green stone}
@@ -6458,17 +6458,17 @@ data:
     - {name: Theikalo, tongue: kalihari, built: [thei-, kalo-], gloss: bright ember}
     - {name: Reikalo, tongue: kalihari, built: [rei-, kalo-], gloss: old ember}
     - {name: Luakalo, tongue: kalihari, built: [lua-, kalo-], gloss: dawn ember}
-    - {name: Vaelkalo, tongue: kalihari, built: [vael-, kalo-], gloss: gleaming ember}
+    - {name: Vailkalo, tongue: kalihari, built: [vail-, kalo-], gloss: gleaming ember}
     - {name: Olimanu, tongue: kalihari, built: [oli-, manu-], gloss: star root}
     - {name: Narakalo, tongue: kalihari, gloss: red ember}
     - {name: Kalamural, tongue: kalihari, gloss: warm clay}
     - {name: Naramora, tongue: kalihari, gloss: red terrace}
-    - {name: Naravael, tongue: kalihari, gloss: red gleam}
+    - {name: Naravail, tongue: kalihari, gloss: red gleam}
     - {name: Koarithan, tongue: kalihari, built: [koa-, rith-], gloss: deep flow}
-    - {name: Uravael, tongue: kalihari, gloss: high gleam}
-    - {name: Thuavael, tongue: kalihari, built: [thua-, vael-], gloss: swift gleam}
-    - {name: Reivael, tongue: kalihari, built: [rei-, vael-], gloss: old gleam}
-    - {name: Theivael, tongue: kalihari, built: [thei-, vael-], gloss: bright gleam}
+    - {name: Uravail, tongue: kalihari, gloss: high gleam}
+    - {name: Thuavail, tongue: kalihari, built: [thua-, vail-], gloss: swift gleam}
+    - {name: Reivail, tongue: kalihari, built: [rei-, vail-], gloss: old gleam}
+    - {name: Theivail, tongue: kalihari, built: [thei-, vail-], gloss: bright gleam}
   retired:
     - {form: Sinale, instead: Senali, why: "respelled to Pronouncing Thalorna"}
     - {form: Sinalean, instead: Senalian, why: "respelled to Pronouncing Thalorna"}
@@ -6491,7 +6491,7 @@ data:
       why: "an Earth word and name, the caravan guard's apprentice"
     - {form: Lord Devendra, instead: Lord Makithua, why: "an Earth name, the head of the Kubasari"}
     - form: Astronomus
-      instead: Olitenei
+      instead: Olithinei
       why: "an Earth word, the byname of the pilots' astronomer"
     - {form: Morwenna, why: an Earth name; the Lady of House Duravin goes by her house}
     - {form: Lysander Cross, why: Earth names; the foreign merchant goes unnamed}
@@ -6524,7 +6524,7 @@ data:
       why: "five syllables, over the tongue's four; a female given name"
     - form: Ithaluori
       instead: Ithaluor
-      why: "five syllables, over the tongue's four; the lineage of Olivael, still canopy"
+      why: "five syllables, over the tongue's four; the lineage of Olivail, still canopy"
     - form: Luorithuri
       instead: Luorithur
       why: "five syllables, over the tongue's four; the canopy glider"
@@ -6532,8 +6532,8 @@ data:
       instead: Manuluor
       why: "five syllables, over the tongue's four; the root-canopy tree"
     - form: olitelinei
-      instead: olitenei
-      why: "five syllables, over the tongue's four; the star-reckoner, Olivael's byname"
+      instead: olithinei
+      why: "five syllables, over the tongue's four; the star-reckoner, Olivail's byname"
     - form: "kaan'sili"
       instead: kaan-sili
       why: "the apostrophe is the catch, so two joined words take a hyphen"
@@ -7058,11 +7058,11 @@ ORDER BY position
 
 ## Making names {#making-names}
 
-**A Kaliharan person** carries a given name and a lineage name, the given name first. A given name is often a stem with _-nei_, the one who does a thing: [[being-tvnrthr|Tavonei Reithuri]] is _tavo-_ with _-nei_, one who walks beside, a fitting name for a caravan guard. A lineage name is a compound of two stems of the island's ground and weather: _Reithuri_ is _rei-_ old and _thuri-_ wind. A given name of four syllables or more also has the short household name the language note describes, which is said and never written.
+**A Kaliharan person** carries a given name and a lineage name, the given name first. A given name is often a stem with _-nei_, the one who does a thing: [[being-tvnrthr|Thavonei Reithuri]] is _thavo-_ with _-nei_, one who walks beside, a fitting name for a caravan guard. A lineage name is a compound of two stems of the island's ground and weather: _Reithuri_ is _rei-_ old and _thuri-_ wind. A given name of four syllables or more also has the short household name the language note describes, which is said and never written.
 
 **A port** is a compound naming what the place is to the island: [[place-ilovanu|Ilovanu]] is _ilo-_ door and _vanu-_ water, the water-door through which the world is admitted, and [[place-nalurithan|Nalurithan]] is _nalu-_ a river mouth with _rithan_ to flow, the running mouth on which the town stands.
 
-**A byname** is a word of this page given to a stranger the port has no other name for. The old scholar of the pilots' observatory on [[place-telvari|Telvari]] is _[Olitenei]{.name data-type="being/npc"}_, the star-reckoner.
+**A byname** is a word of this page given to a stranger the port has no other name for. The old scholar of the pilots' observatory on [[place-telvari|Telvari]] is _[Olithinei]{.name data-type="being/npc"}_, the star-reckoner.
 
 ## Scope {#scope}
 

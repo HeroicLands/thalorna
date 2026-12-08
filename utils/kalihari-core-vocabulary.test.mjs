@@ -182,9 +182,10 @@ test("Kalihari keeps the complete original stock, body and reserved interpretati
             .update(typeof x === "string" ? x : JSON.stringify(x))
             .digest("hex");
     const originalWords = language.fm.data.words.slice(0, 59);
+    // The original stock changes only by owner ruling.
     assert.equal(
         hash(originalWords.map(({ concept, ...w }) => w)),
-        "f3d295c24ad484284df053b1e7ed936607e90b7c1161287350e40e156c2df438",
+        "015bd5921f62e7795646dc70444b0d0cca3a2a484b556ac180bdc866880f0590",
     );
     for (const [form, id] of [
         ["vaar-", "hold"],
@@ -198,12 +199,12 @@ test("Kalihari keeps the complete original stock, body and reserved interpretati
     // The new repertoire is checked independently by roman-inventories.test.mjs.
     delete meta.data.roman;
     meta.data.fields = meta.data.fields.slice(0, 3);
-    assert.equal(hash(meta), "6000719e8f6a98e70ad8aa31bcd3b56565225daee167ea7ec445be31fef361a3");
+    assert.equal(hash(meta), "93a7d4bc3738aa22f33214a1e364049b830a61aa29e4e9034cc0d3b4384c20b0");
     const body = splitFrontmatter(language.raw).body.replace(
         /## Everyday speech\n[\s\S]*?(?=## Script and Literacy\n)/u,
         "",
     );
-    assert.equal(hash(body), "eab9d79a94d35be6be1922424fb65268a30cd81d76038c99a62256aa60f4cc47");
+    assert.equal(hash(body), "f8d27a2b95968b16213387f1fe9065d7176d95ac199ea4834a6cbc73a3ed43e2");
     const oldData = {
         ...language.fm.data,
         words: originalWords,

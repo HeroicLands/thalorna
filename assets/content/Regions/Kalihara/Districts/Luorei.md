@@ -127,23 +127,23 @@ data:
       population: {actual: 460}
       market: local
       notes: "Wild Orchid. A forest lineage holding a reach of the Deep Forest between the Kuathivil's stand and the Ring. It lives by hunting and gathering, and leads a traveler through its reach to the next. Its market is Narukaan."
-    - settlement: Ithavael
+    - settlement: Ithavail
       polity: affiliation-luorei
       location: place-klhrlake
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Ithavael
+      holder: the lineage Ithavail
       population: {actual: 850}
       market: local
       notes: "Still Gleam. A village on the shore of the Bowl Lake holding the shallows it is named for, the still gleam of the lake over pale sand. It fishes the shallows and dries its catch on the shore. Its market is Narukaan."
-    - settlement: Koavael
+    - settlement: Koavail
       polity: affiliation-luorei
       location: place-klhrlake
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Koavael
+      holder: the lineage Koavail
       population: {actual: 760}
       market: local
       notes: "Deep Gleam. A village on the shore of the Bowl Lake holding the shallows it is named for, the deep gleam of the lake over pale sand. It fishes the shallows and dries its catch on the shore. Its market is Narukaan."
@@ -207,13 +207,13 @@ data:
       population: {actual: 370}
       market: local
       notes: "Bright Canopy. A village of the Deep Forest holding the stand of trees it is named for, the bright canopy. It gathers fruit and spice bark under it, and takes timber only by count. Its market is Nalusari."
-    - settlement: Ithatavo
+    - settlement: Ithathavo
       polity: affiliation-luorei
       location: place-klhrdpfrst
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Ithatavo
+      holder: the lineage Ithathavo
       population: {actual: 480}
       market: local
       notes: "Still Path. A forest lineage of the Deep Forest keeping the still path it is named for. It lives by hunting and gathering, and leads a traveler along its path to the next reach. Its market is Nalusari."
@@ -377,13 +377,13 @@ data:
       population: {actual: 640}
       market: local
       notes: "Star Stone. A village high on the inner face of the Ring holding the star stone it is named for. Its households cut and dress stone for the terrace walls of the lineages round it. Its market is Suvanei."
-    - settlement: Vaelkarun
+    - settlement: Vailkarun
       polity: affiliation-luorei
       location: place-klhrring
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Vaelkarun
+      holder: the lineage Vailkarun
       population: {actual: 600}
       market: local
       notes: "Gleaming Stone. A village high on the inner face of the Ring holding the gleaming stone it is named for. Its households cut and dress stone for the terrace walls of the lineages round it. Its market is Suvanei."

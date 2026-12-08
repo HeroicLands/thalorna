@@ -427,33 +427,33 @@ data:
       population: {actual: 840}
       market: local
       notes: "Red Stone. A village of the Eastern Terraces holding the red stone it is named for. Its households cut and dress stone for the terrace walls of the lineages round it. Its market is Liranoa."
-    - settlement: Naotavo
+    - settlement: Naothavo
       polity: affiliation-kulanoa
       location: place-klhrestrrc
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Naotavo
+      holder: the lineage Naothavo
       population: {actual: 790}
       market: local
       notes: "Green Path. A village of the Eastern Terraces keeping the green path it is named for. Its households keep the steps and the walls, and carry loads for the lineages above and below. Its market is Liranoa."
-    - settlement: Reiluore
+    - settlement: Reiluori
       polity: affiliation-kulanoa
       location: place-klhrestrrc
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Reiluore
+      holder: the lineage Reiluori
       population: {actual: 810}
       market: local
       notes: "Old Leaf. A village of the Eastern Terraces holding the old leaf trees it is named for. It picks and dries the leaf, and the ports buy it as spice. Its market is Manavao."
-    - settlement: Theiluore
+    - settlement: Theiluora
       polity: affiliation-kulanoa
       location: place-klhrestrrc
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Theiluore
+      holder: the lineage Theiluora
       population: {actual: 890}
       market: local
       notes: "Bright Leaf. A village of the Eastern Terraces holding the bright leaf trees it is named for. It picks and dries the leaf, and the ports buy it as spice. Its market is Manavao."

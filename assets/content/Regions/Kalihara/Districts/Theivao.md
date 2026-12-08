@@ -117,23 +117,23 @@ data:
       population: {actual: 530}
       market: local
       notes: "Silver Mist. The households of the Western Saddle and its outer slope, named for the mist that pours through the saddle. They keep the road from the western coast to the crest past Thal-ari, and walk the saddle's wind-stone with its custodians. Its market is Kalorakaan."
-    - settlement: Theitavo
+    - settlement: Theithavo
       polity: affiliation-theivao
       location: place-klhrwstsddl
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Theitavo
+      holder: the lineage Theithavo
       population: {actual: 580}
       market: local
       notes: "Bright Path. A village on the Western Saddle keeping the bright path it is named for. Its households keep the steps and the walls, and carry loads for the lineages above and below. Its market is Kalorakaan."
-    - settlement: Kalatavo
+    - settlement: Kalathavo
       polity: affiliation-theivao
       location: place-klhrwstsddl
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Kalatavo
+      holder: the lineage Kalathavo
       population: {actual: 600}
       market: local
       notes: "Warm Path. A village on the Western Saddle keeping the warm path it is named for. Its households keep the steps and the walls, and carry loads for the lineages above and below. Its market is Kalorakaan."
@@ -187,13 +187,13 @@ data:
       population: {actual: 820}
       market: local
       notes: "Red Fish. A fishing village of the coast outside the Ring named for the red fish of its grounds. Its stone stands on the shore above the grounds, and the catch does not fail. Its market is Ruvakaan."
-    - settlement: Vaelvanul
+    - settlement: Vailvanul
       polity: affiliation-theivao
       location: place-kaliharargn
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Vaelvanul
+      holder: the lineage Vailvanul
       population: {actual: 690}
       market: local
       notes: "Gleaming Fish. A fishing village of the coast outside the Ring named for the gleaming fish of its grounds. Its stone stands on the shore above the grounds, and the catch does not fail. Its market is Ruvakaan."
@@ -207,43 +207,43 @@ data:
       population: {actual: 850}
       market: local
       notes: "Deep Flow. A village of the coast outside the Ring holding the deep flow it is named for, a stream that runs in every season. Its stone stands at the head of the channel. Its market is Liruvao."
-    - settlement: Uravael
+    - settlement: Uravail
       polity: affiliation-theivao
       location: place-kaliharargn
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Uravael
+      holder: the lineage Uravail
       population: {actual: 950}
       market: local
       notes: "High Gleam. A village of the coast outside the Ring holding the high gleam of the reef it is named for. It dives the reef for shell and coral for the vine-and-coral dye, and fishes the lagoon inside it. Its market is Liruvao."
-    - settlement: Thuavael
+    - settlement: Thuavail
       polity: affiliation-theivao
       location: place-kaliharargn
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Thuavael
+      holder: the lineage Thuavail
       population: {actual: 890}
       market: local
       notes: "Swift Gleam. A village of the coast outside the Ring holding the swift gleam of the reef it is named for. It dives the reef for shell and coral for the vine-and-coral dye, and fishes the lagoon inside it. Its market is Liruvao."
-    - settlement: Reivael
+    - settlement: Reivail
       polity: affiliation-theivao
       location: place-kaliharargn
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Reivael
+      holder: the lineage Reivail
       population: {actual: 830}
       market: local
       notes: "Old Gleam. A village of the coast outside the Ring holding the old gleam of the reef it is named for. It dives the reef for shell and coral for the vine-and-coral dye, and fishes the lagoon inside it. Its market is Liruvao."
-    - settlement: Theivael
+    - settlement: Theivail
       polity: affiliation-theivao
       location: place-kaliharargn
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Theivael
+      holder: the lineage Theivail
       population: {actual: 950}
       market: local
       notes: "Bright Gleam. A village of the coast outside the Ring holding the bright gleam of the reef it is named for. It dives the reef for shell and coral for the vine-and-coral dye, and fishes the lagoon inside it. Its market is Liruvao."
@@ -297,13 +297,13 @@ data:
       population: {actual: 860}
       market: local
       notes: "Dawn Ember. A village of the coast outside the Ring named for the dawn ember of its charcoal pits. It burns charcoal in the jungle behind the coast and sends it to the ports' smiths. Its market is Oravei."
-    - settlement: Vaelkalo
+    - settlement: Vailkalo
       polity: affiliation-theivao
       location: place-kaliharargn
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Vaelkalo
+      holder: the lineage Vailkalo
       population: {actual: 930}
       market: local
       notes: "Gleaming Ember. A village of the coast outside the Ring named for the gleaming ember of its charcoal pits. It burns charcoal in the jungle behind the coast and sends it to the ports' smiths. Its market is Oravei."
@@ -317,13 +317,13 @@ data:
       population: {actual: 820}
       market: local
       notes: "Red Ember. A village of the coast outside the Ring named for the red ember of its charcoal pits. It burns charcoal in the jungle behind the coast and sends it to the ports' smiths. Its market is Oravei."
-    - settlement: Vaelthuri
+    - settlement: Vailthuri
       polity: affiliation-theivao
       location: place-klhrwstsddl
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Vaelthuri
+      holder: the lineage Vailthuri
       population: {actual: 590}
       market: local
       notes: "Gleaming Wind. A village on the Western Saddle named for the gleaming wind that comes over its terraces. It dries spice and grain on the windward walls. Its market is Simarei."
@@ -337,13 +337,13 @@ data:
       population: {actual: 590}
       market: local
       notes: "Bright Wind. A village on the Western Saddle named for the bright wind that comes over its terraces. It dries spice and grain on the windward walls. Its market is Simarei."
-    - settlement: Vaelmanu
+    - settlement: Vailmanu
       polity: affiliation-theivao
       location: place-kaliharargn
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Vaelmanu
+      holder: the lineage Vailmanu
       population: {actual: 710}
       market: local
       notes: "Gleaming Root. A village of the coast outside the Ring holding the gleaming root beds it is named for, where it grows its root crops in the wet soil below the stone. Its market is Simarei."

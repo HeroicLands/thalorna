@@ -107,23 +107,23 @@ data:
       population: {actual: 8000}
       market: regional
       notes: "At the western end of the south coast, the herb market and the south's house of healers."
-    - settlement: Reitavo
+    - settlement: Reithavo
       polity: affiliation-thuari
       location: place-klhrsthstr
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Reitavo
+      holder: the lineage Reithavo
       population: {actual: 710}
       market: local
       notes: "Old Path. A village on the Southern Stair keeping the old path it is named for. Its households keep the steps and the walls, and carry loads for the lineages above and below. Its market is Siravao."
-    - settlement: Luatavo
+    - settlement: Luathavo
       polity: affiliation-thuari
       location: place-klhrsthstr
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Luatavo
+      holder: the lineage Luathavo
       population: {actual: 610}
       market: local
       notes: "Dawn Path. A village on the Southern Stair keeping the dawn path it is named for. Its households keep the steps and the walls, and carry loads for the lineages above and below. Its market is Siravao."
@@ -137,13 +137,13 @@ data:
       population: {actual: 720}
       market: local
       notes: "Swift Flow. A village on the Southern Stair holding the swift flow it is named for, a stream that runs in every season. Its stone stands at the head of the channel. Its market is Siravao."
-    - settlement: Vaelrithan
+    - settlement: Vailrithan
       polity: affiliation-thuari
       location: place-klhrsthstr
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Vaelrithan
+      holder: the lineage Vailrithan
       population: {actual: 630}
       market: local
       notes: "Gleaming Flow. A village on the Southern Stair holding the gleaming flow it is named for, a stream that runs in every season. Its stone stands at the head of the channel. Its market is Siravao."
@@ -287,13 +287,13 @@ data:
       population: {actual: 610}
       market: local
       notes: "High Ridge. The households of the ridge the Southern Stair climbs, holding the upper terraces, the steps and the crest above the valley lineages. Each household keeps a stretch of the stair and its walls and rebuilds what the rains bring down, and the lineage walks the wind-stone at the head of the stair with its custodians. Its market is Lorumari."
-    - settlement: Uratavo
+    - settlement: Urathavo
       polity: affiliation-thuari
       location: place-klhrsthstr
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Uratavo
+      holder: the lineage Urathavo
       population: {actual: 610}
       market: local
       notes: "High Path. A village on the Southern Stair keeping the high path it is named for. Its households keep the steps and the walls, and carry loads for the lineages above and below. Its market is Lorumari."
@@ -327,23 +327,23 @@ data:
       population: {actual: 750}
       market: local
       notes: "Star Sand. A village of the coast outside the Ring holding the star sand beach it is named for. It fishes the shallows and keeps the beach for the Island Turtles that come ashore to lay. Its market is Ovanari."
-    - settlement: Vaelmorun
+    - settlement: Vailmorun
       polity: affiliation-thuari
       location: place-kaliharargn
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Vaelmorun
+      holder: the lineage Vailmorun
       population: {actual: 690}
       market: local
       notes: "Gleaming Sand. A village of the coast outside the Ring holding the gleaming sand beach it is named for. It fishes the shallows and keeps the beach for the Island Turtles that come ashore to lay. Its market is Ovanari."
-    - settlement: Vaelritha
+    - settlement: Vailritha
       polity: affiliation-thuari
       location: place-kaliharargn
       type: village
       fortification: null
       stronghold: null
-      holder: the lineage Vaelritha
+      holder: the lineage Vailritha
       population: {actual: 900}
       market: local
       notes: "Gleaming River. A village of the coast outside the Ring holding a reach of the gleaming river it is named for. It keeps the banks and the weirs, and lives by the fields the river floods. Its market is Ovanari."

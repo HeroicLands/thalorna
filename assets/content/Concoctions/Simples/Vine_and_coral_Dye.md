@@ -16,7 +16,7 @@ sohl:
     strength: 0
 ---
 
-Vine-and-coral dye is sold as a pair of cakes. The green is steeped from vine leaf, and the red is the root of the ember bloom (_kalovael_), lifted from each shrub only every few years. Together they are the two colors of the ring [[affiliation-tharivaan|Thári-vaan]] takes for its sign, woven of green vine and coral branch.
+Vine-and-coral dye is sold as a pair of cakes. The green is steeped from vine leaf, and the red is the root of the ember bloom (_kalovail_), lifted from each shrub only every few years. Together they are the two colors of the ring [[affiliation-tharivaan|Thári-vaan]] takes for its sign, woven of green vine and coral branch.
 
 ## What It Does
 

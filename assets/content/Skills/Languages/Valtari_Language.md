@@ -5615,7 +5615,7 @@ data:
     - {form: Murâd, why: "an Earth name, in the name lists"}
     - {form: Mûrad, why: "an Earth name, in the name lists"}
     - form: Muri
-      instead: Tavonei
+      instead: Thavonei
       why: "an Earth name, in the name lists; a caravan guard of Vashurán"
     - {form: Musid, why: "an Earth name, in the name lists"}
     - {form: Mutar, why: "an Earth name, in the name lists"}
@@ -5638,7 +5638,7 @@ data:
     - {form: Qâdari, why: "an Earth name, in the name lists"}
     - {form: Qâdira, why: "an Earth name, in the name lists"}
     - form: Qâmira
-      instead: Olivael
+      instead: Olivail
       why: "an Earth name, in the name lists; the astrologer of Ilovanu"
     - {form: Qâsid, why: "an Earth name, in the name lists"}
     - {form: Râfiq, why: "an Earth name, in the name lists"}

@@ -3,7 +3,7 @@ shortcode: maithorinael
 name: {full: Maithori Nailithuri, en: [Seer Maithori]}
 type: being
 subType: npc
-description: "A wandering seer of Vashurán, of the fern-gully lineage Nailithuri, who reads fortunes for the Taruzelian captains and their guards and told Tavonei Reithuri that his last journey is near."
+description: "A wandering seer of Vashurán, of the fern-gully lineage Nailithuri, who reads fortunes for the Taruzelian captains and their guards and told Thavonei Reithuri that his last journey is near."
 tags: []
 data:
   icon: icon-person
@@ -39,7 +39,7 @@ Maithori Nailithuri is a 67-year-old woman who stands 5'6" tall with a medium bu
 
 **Age 67. Wandering seer. Wants her readings heard to the end, and wants to know what she felt when her lineage's stone went white.**
 
-Maithori Nailithuri is a wandering seer of [[place-vashuran|Vashurán]], the Taruzelian captains' port on the eastern coast of [[affiliation-kalihara|Kalihara]]. She reads fortunes on the quay and along the coast road for captains, guards and porters, and she crosses the water with the Taruzelian hulls when a reading pays her passage. She reads the fortune of [[being-tvnrthr|Tavonei Reithuri]] and tells him that his last journey is near and that it will break everything he believes about himself and his craft. He calls her a fraud and cannot forget her.
+Maithori Nailithuri is a wandering seer of [[place-vashuran|Vashurán]], the Taruzelian captains' port on the eastern coast of [[affiliation-kalihara|Kalihara]]. She reads fortunes on the quay and along the coast road for captains, guards and porters, and she crosses the water with the Taruzelian hulls when a reading pays her passage. She reads the fortune of [[being-tvnrthr|Thavonei Reithuri]] and tells him that his last journey is near and that it will break everything he believes about himself and his craft. He calls her a fraud and cannot forget her.
 
 ## Background
 
@@ -47,7 +47,7 @@ She was born in the interior, of the lineage [Nailithuri]{.name data-type="affil
 
 On the quay nobody asks what a work answered her or what it stopped answering. She reads the hands and the faces of foreigners, she takes their coin, and she tells them what she sees whether they want it or not.
 
-Her encounter with Tavonei leaves the guard questioning the confidence on which his reputation rests. The warning follows him into his next contract even when the seer is elsewhere, and his dismissal does not settle what her reading means or whether it is right.
+Her encounter with Thavonei leaves the guard questioning the confidence on which his reputation rests. The warning follows him into his next contract even when the seer is elsewhere, and his dismissal does not settle what her reading means or whether it is right.
 
 ## Psyche
 
@@ -87,6 +87,6 @@ None. Some of those she reads for call her a fraud.
 
 ## Plot Hooks
 
-1. **The seer's warning.** Tavonei wants to hear Maithori's reading again before accepting a difficult journey. Finding the wandering seer costs time that his employer may not grant; traveling without an answer leaves him weighing her words against his own judgment.
-2. _Vashurán · Abroad — The Seer's Passage._ Maithori wants passage across the water to [[place-qudumel2|Kudumel]] on a Taruzelian hull, to find [[being-tvnrthr|Tavonei Reithuri]] and finish the reading he walked away from. She wants a party who can make the captain take a passenger who pays in readings.
+1. **The seer's warning.** Thavonei wants to hear Maithori's reading again before accepting a difficult journey. Finding the wandering seer costs time that his employer may not grant; traveling without an answer leaves him weighing her words against his own judgment.
+2. _Vashurán · Abroad — The Seer's Passage._ Maithori wants passage across the water to [[place-qudumel2|Kudumel]] on a Taruzelian hull, to find [[being-tvnrthr|Thavonei Reithuri]] and finish the reading he walked away from. She wants a party who can make the captain take a passenger who pays in readings.
 3. _Vashurán · Tending — The Gully Stone._ Maithori wants someone to go up to [[place-klhrestrrc|the eastern terraces]], where the custodians of [[place-mirthaan|Mirthaan]] tend the works, and see whether the fern gully of her lineage still grows as it did before its stone went white. She will not go herself.
