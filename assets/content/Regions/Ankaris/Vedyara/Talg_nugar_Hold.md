@@ -58,6 +58,7 @@ data:
       notes: "The farming hearths on the terraces of the valley below the hold, counted together; each keeps its own hearth-head, the eldest of whom speaks for the valley at the gate, and the Master of Works keeps their channels, terraces and granaries."
   economy: []
   lore: [flkkhazar]
+  culture: khazariclt
   parents: []
   relations: {}
   packFolder: vedyara

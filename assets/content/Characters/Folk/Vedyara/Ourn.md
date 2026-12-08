@@ -3,17 +3,17 @@ shortcode: ourn
 name: {full: Ourn}
 type: being
 subType: npc
-description: "Hearth-head of the Valley at Hvolvern, the eldest of the Lunvharn hearth-heads, who wants the valley's hearths kept together and no outsider's rope sold to a man who climbs the cliff."
+description: "The eldest of the Lunvharn hearth-heads, who speaks for the valley below Hvolvern and wants its hearths kept together and no outsider's rope sold to a man who climbs the cliff."
 tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [woodsman]
-  occupation: Hearth-head of the Valley
+  occupation: Hearth-head
   lore: []
   culture: hvarnclt
   homes: [hvolvern]
-  affiliations: {talgnugarhld: {rank: 2, office: Hearth-head of the Valley}}
+  affiliations: {talgnugarhld: {rank: 2, office: Hearth-head of the Valley, secret: true}}
   gender: male
   species: humanflk
   born: "654.68"
@@ -441,17 +441,17 @@ sohl:
 
 # Appearance {#appearance}
 
-Ourn is a middle-sized man of 66, 5' 8", with tanned skin, gray hair and hazel eyes. He wears a farmer's heavy wool and speaks at the gate to anyone who climbs the valley.
+Ourn is a middle-sized man of 66, 5' 8", with tanned skin, gray hair and hazel eyes. He wears a farmer's heavy wool and speaks for the valley to anyone who climbs it.
 
 # Dossier {#dossier}
 
-## The Hearth-head of the Valley
-
-Ourn holds the office of **Hearth-head of the Valley** in [[affiliation-talgnugarhld|Talg-nugár Hold]]. Its own account of the office: Chosen by the valley's hearths. Speaks for the valley at the gate, and answers to the Speaker at the Gate.
+:::secret {title="What the Game Master knows"}
+Ourn holds the office of **Hearth-head of the Valley** in [[affiliation-talgnugarhld|Talg-nugár Hold]]. Its own account of the office: Chosen by the valley's hearths. Speaks for the valley at the gate, and answers to the Speaker at the Gate. He has stood at the hold's gate for the valley since the hearths chose him, and has outlasted two Speakers at the Gate.
+:::
 
 ## Background
 
-Ourn was born in the valley and has farmed its terraces all his life. The hearths chose him Hearth-head when his predecessor's voice failed, and he has stood at the gate of [[place-hvolvern|Hvolvern]] to speak for them to every stranger since. He is the eldest of the Lunvharn hearth-heads and has outlasted two Speakers at the Gate.
+Ourn was born in the valley below [[place-hvolvern|Hvolvern]] and has farmed its terraces all his life. The hearths chose him to speak for them when his predecessor's voice failed, and he has spoken for them to every stranger since. He is the eldest of the Lunvharn hearth-heads.
 
 ## Psyche
 
@@ -466,7 +466,7 @@ Ourn wants the valley's hearths kept together and no outsider's rope sold to a m
 ### Strengths
 
 The Valley's Voice
-: He speaks for every hearth of the valley at the gate.
+: He speaks for every hearth of the valley.
 
 ### Weaknesses
 
@@ -477,8 +477,10 @@ The Closed Door
 
 ### Affiliations
 
+:::secret {title="What the Game Master knows"}
 [[affiliation-talgnugarhld|Talg-nugár Hold]]
 : Hearth-head of the Valley.
+:::
 
 ## Plot Hooks
 
@@ -489,4 +491,4 @@ The Cave Houses
 : Ourn asks a party to settle a quarrel between two hearths over a cave house that the winter rains have left standing empty.
 
 The Rope Seller
-: A trader in the valley offers cheap rope to anyone who will carry it up the cliff. Ourn wants the party to learn who sent him, and to say so at the gate.
+: A trader in the valley offers cheap rope to anyone who will carry it up the cliff. Ourn wants the party to learn who sent him.

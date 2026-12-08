@@ -75,7 +75,7 @@ She waits for agreement as the forest waits for rain, and she does not see that 
 ### Companions
 
 - [[being-lonkulalprnt|Lonkula Lapurinto]]: the keeper of the springs, with whom she kept them for a thousand years.
-- [[being-sulmettakssnt|Sulmetta Kossanto]]: a friend, who walks the tract's rare guests in and out.
+- [[being-sulmettakssnt|Sulmetta Kossanto]]: a friend, who keeps the tract's guest-right.
 
 ### Patrons
 

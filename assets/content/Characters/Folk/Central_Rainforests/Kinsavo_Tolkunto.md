@@ -38,15 +38,23 @@ Kinsavo Tolkunto is a man of 420 years who stands 6' 1" tall and is of medium bu
 
 # Dossier {#dossier}
 
-**Age 420. Keeper of the Eastern Edge. Wants the hungry bands let in to hunt and walked out again before they reach the springs.**
+**Age 420. Keeper of the Eastern Edge. Wants the hungry bands let in to hunt.**
 
-Kinsavo Tolkunto is a member of the [[affiliation-nclvslmrst|Enclave of Solmeristo]] who keeps the eastern edge of the tract. A band that walks in over that edge and comes out at dusk where it went in has been walked there by the tract's keeping, and Kinsavo watches it happen. His hearth is Tolkunto, the hearth of the buttress root.
+Kinsavo Tolkunto is a member of the [[affiliation-nclvslmrst|Enclave of Solmeristo]] who keeps the eastern edge of the tract. His hearth is Tolkunto, the hearth of the buttress root.
+
+:::secret
+A band that walks in over the eastern edge and comes out at dusk where it went in has been walked there by the tract's keeping, and Kinsavo watches it happen.
+:::
 
 ## Background
 
 Kinsavo is among the youngest of Solmeristo's hearths. He learned the edge from the keeper before him and has kept it for a century. Every night for a month he has lain in the trees above the nearest camp of the [[lore-yesomaclt|Canopy Foragers]], the Yesoma, and listened to the men of its bands sing the forest awake until near dawn.
 
-He argues at the hearths that the bands should be let in to hunt the tract's plentiful game, and walked out again before they reach the springs. A band that hunts and goes home fed, he says, has lost nothing and learned nothing, and the restraint is kept in every way that counts.
+He argues at the hearths that the bands should be let in to hunt the tract's plentiful game.
+
+:::secret
+He would have the bands walked out again before they reach the springs. A band that hunts and goes home fed, he says, has lost nothing and learned nothing, and the restraint is kept in every way that counts.
+:::
 
 ## Psyche
 
@@ -86,10 +94,12 @@ None.
 
 ## Plot Hooks
 
-1. **The elders' quarrel.** The hungry tribe's elders want a stranger with no stake in the forest to walk into the tract first. Kinsavo walks that stranger out again, and watches how the stranger takes it.
+1. **The elders' quarrel.** The hungry tribe's elders want a stranger with no stake in the forest to walk into the tract first.
 2. **The constrictor on the trail.** A constrictor has taken to lying up on the elephant trail at the eastern edge, and has already struck at a Yesoma boy. Kinsavo wants it moved before a band comes in along that trail.
 3. **A party in the camp.** A party camped with the hungry tribe is the first stranger at the edge in his keeping. Kinsavo wants to know what it came for.
 
 :::secret
+Kinsavo walks the elders' stranger out again, and watches how the stranger takes it.
+
 Kinsavo has decided that if the hearths hold to the old restraint, he will let the bands in over the eastern edge himself on the first night they try it, and walk them out fed before dawn. The keeping of that edge is his work, and he does not believe the hearths would know the difference until it was done. He has told nobody, not even Ilevatti, who has told him of his own plan.
 :::

@@ -54,21 +54,25 @@ The hearths of Solmeristo are grown into the old trees at the heart of the tract
 
 A Senalo of Solmeristo belongs to a hearth the enclave keeps. The hearths raise a lord for things done, by every voice, and a lord's standing is a rank and not a holding. The enclave's head office is the **Solmerinno**, the Keeper of the Smell of Rain, raised by every voice of the hearths and held for as long as they do not raise another. The Solmerinno is [[being-tellakilahmmrnt|Tellakila Hummarinto]]. She keeps the tract and its springs, says aloud what the hearths agree and nothing they have not, and drives out an outlaw, a _vyerka_, when the hearths ask it.
 
-The lords of the enclave include [[being-ilevattislmrnt|Ilevatti Solmerinto]]. Among its members are [[being-kinsavotlknt|Kinsavo Tolkunto]], who keeps the eastern edge, [[being-lonkulalprnt|Lonkula Lapurinto]], who keeps the springs, and [[being-sulmettakssnt|Sulmetta Kossanto]], who walks the tract's rare guests in and out.
+The lords of the enclave include [[being-ilevattislmrnt|Ilevatti Solmerinto]]. Among its members are [[being-kinsavotlknt|Kinsavo Tolkunto]], who keeps the eastern edge, [[being-lonkulalprnt|Lonkula Lapurinto]], who keeps the springs, and [[being-sulmettakssnt|Sulmetta Kossanto]], who keeps the tract's guest-right.
 
 ## Current Situation {#present}
 
 The hunting has failed across the range of the tribe of Canopy Foragers, the Yesoma, nearest the tract's eastern edge, and the men of its bands have sung the forest awake every night for more than a month. The hearths hear the singing, and they have not agreed on an answer.
 
+:::secret
 The hearths are divided three ways. Ilevatti Solmerinto would have the tract's game drift out past the edge, which the forest does when the hearths ask it, and feed the tribe without its ever knowing why. Kinsavo Tolkunto would let the bands in to hunt and walk them out again before they reach the springs. Lonkula Lapurinto holds the old restraint: what was not done to the Senali, the Senali do not do, and the tribe is left to its own forest. The Solmerinno says nothing at the edge until the hearths agree, and nothing changes there.
 
-:::secret
 The game left the tribe's range because the elephants left it, and the elephants left for no reason of the enclave's. Nothing at Solmeristo caused the hunger.
 :::
 
 ## Defense {#arms}
 
-Walls and armies do not protect the enclave. The tract does. The old elephant trails bend away before they cross it, and a band that walks in walks all day under the tall trees and comes out at dusk where it went in. The keeping harms nobody. Kinsavo Tolkunto keeps the eastern edge, and nothing comes over it that he has not heard first.
+The old elephant trails bend away before they cross the tract, and a band that walks in walks all day under the tall trees and comes out at dusk where it went in.
+
+:::secret
+Walls and armies do not protect the enclave. The tract does: the bending trails and the walk that ends where it began are the land's keeping, and they harm nobody. Kinsavo Tolkunto keeps the eastern edge, and nothing comes over it that he has not heard first.
+:::
 
 ## The Tract {#holdings}
 
@@ -82,14 +86,21 @@ No record of the river peoples says when the Senali came to the forest between t
 ## Relations {#relations}
 
 - **The Yesoma tribes** whose ranges touch the tract hunt to its edge and no farther, and leave it alone as the house of the forest that never sleeps. The enclave does not speak to them.
-- **Old visitors.** Now and then, over long years, an old Kubindo of [[lore-kubindoclt|the Court-keepers]], or an old Yesoma, who comes alone, asks for nothing and carries no weapon is let in for a night and walked out again in the morning.
 - **[[affiliation-nclvtalvst|Talvesto]]**, the other enclave of the forest, keeps its own counsel in the eastern valley, and the two take no part in each other's affairs.
+
+:::secret
+Now and then, over long years, an old Kubindo of [[lore-kubindoclt|the Court-keepers]], or an old Yesoma, who comes alone, asks for nothing and carries no weapon is let in for a night and walked out again in the morning.
+:::
 
 ## Hooks {#hooks}
 
 - **The singing at the edge.** The hungry tribe's elders are close to sending their bands in. [[being-kinsavotlknt|Kinsavo Tolkunto]] wants to know which band will come first, and watches the camps from the trees.
 - **The honey that stopped.** A River-keeper trader is walking a party inland to learn why the tribe's honey has stopped. [[being-ilevattislmrnt|Ilevatti Solmerinto]] wants the tribe fed before strangers come asking.
-- **The shaman's tale.** A northern scholar at a river-post is looking for a shaman who walked into the tract and came back. [[being-sulmettakssnt|Sulmetta Kossanto]] walks the tract's rare guests.
+- **The shaman's tale.** A northern scholar at a river-post is looking for a shaman who walked into the tract and came back.
+
+:::secret
+The shaman was one of the old visitors let in for a night and walked out again in the morning, and Sulmetta Kossanto met him at the edge.
+:::
 
 ## See Also {#see-also}
 

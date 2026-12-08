@@ -3,7 +3,7 @@ shortcode: hwomalalsrnt
 name: {full: Hwomala Liserinto}
 type: being
 subType: npc
-description: "The healer of the Senali enclave of Talvesto, who keeps the springs of the valley floor and their herbs, and who agrees with the lord on the ridge side that a child should not be left on the ridge path at dusk."
+description: "The healer of the Senali enclave of Talvesto, who keeps the springs of the valley floor and their herbs, and who wants nobody hurt at the edge of the fog."
 tags: []
 data:
   icon: icon-person
@@ -46,7 +46,9 @@ Hwomala Liserinto is a member of the [[affiliation-nclvtalvst|Enclave of Talvest
 
 Hwomala learned healing and the springs from the healer before her and has kept both for two centuries. She tends the hearths' fevers, sets their bones and knows every herb of the valley floor, and the hearths go to her before they go to anyone.
 
+:::secret
 She agrees with [[being-ressittiplvnt|Ressitti Pelvainto]] that the lost girl of the salt path should be walked to her band's camp rather than turned up onto the ridge at dusk, and she says so at the hearths.
+:::
 
 ## Psyche
 
@@ -88,8 +90,10 @@ None.
 
 1. **A fall from the ridge.** A walker of another band left the path in the dark and lies hurt below the ridge at the edge of the fog. Hwomala would tend him and cannot without being seen, and wants someone to carry him back to his band.
 2. **Fever in the camp.** A fever has gone through the band camped short of the ridge, and its children are sick. Hwomala knows the herb that would cure it grows on the valley floor.
-3. **The girl at dusk.** The girl's band wants someone who is not of the band to follow her the next time she walks toward the fog. Hwomala wants whoever follows her to walk her back to her band's camp afterward, and not leave her on the ridge path in the dark.
+3. **The girl at dusk.** The girl's band wants someone who is not of the band to follow her the next time she walks toward the fog.
 
 :::secret
+Hwomala wants whoever follows the girl to walk her back to her band's camp afterward, and not leave her on the ridge path in the dark.
+
 Hwomala gave the girl a drink of leaves on her last night in the valley, a sleeping draft that also dims the memory of where the sleeper lay. It is why the girl remembers the warmth and the singing and nothing of the place. Hwomala did it so that the girl could not lead her band back, and she has told nobody. Now she wonders whether the draft dimmed the place and left the song, and whether that is what draws the girl back.
 :::

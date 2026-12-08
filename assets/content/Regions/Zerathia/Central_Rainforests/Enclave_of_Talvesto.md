@@ -3,7 +3,7 @@ shortcode: nclvtalvst
 name: {full: Enclave of Talvesto, sina: [talvesto], en: [The Place of the Low Fog]}
 type: affiliation
 subType: polity
-description: "The more withdrawn of the two Senali enclaves of Zerathia, in a fog-filled valley of the eastern forest, whose people turn a lost girl gently back each time she walks toward the valley at dusk."
+description: "The more withdrawn of the two Senali enclaves of Zerathia, in a fog-filled valley of the eastern forest above which the salt-walking bands pass in the dry season."
 tags: []
 data:
   templatePriority: null
@@ -58,15 +58,21 @@ The lords of the enclave include [[being-ressittiplvnt|Ressitti Pelvainto]]. Amo
 
 ## Current Situation {#present}
 
-Last dry season a girl of one of the salt-walking bands strayed from the ridge at dusk and walked out onto the salt path three days later, clean, fed and unafraid, humming a song nobody in her band knows. This dry season her band is camped two days short of the ridge, and she has twice walked away from the camp at dusk toward the valley. The enclave has agreed that nobody speaks to her band, and she is turned gently up onto the ridge each time, as every stray is turned. Ressitti Pelvainto holds that the ridge path is no place to leave a child at dusk, and wants her walked back to her band's camp instead.
+Last dry season a girl of one of the salt-walking bands strayed from the ridge at dusk and walked out onto the salt path three days later, clean, fed and unafraid, humming a song nobody in her band knows. This dry season her band is camped two days short of the ridge, and she has twice walked away from the camp at dusk toward the valley.
 
 :::secret
+The enclave has agreed that nobody speaks to her band, and she is turned gently up onto the ridge each time, as every stray is turned. Ressitti Pelvainto holds that the ridge path is no place to leave a child at dusk, and wants her walked back to her band's camp instead.
+
 A Senalo of the valley found the girl lost in the fog, kept her by a hearth for three nights because she was cold and frightened, and walked her out to the salt path where her band would pass. She remembers the warmth and the singing and nothing of where she was, and she hums what she heard of the hearths' song.
 :::
 
 ## Defense {#arms}
 
-Walls and armies do not protect the enclave. The fog does. A walker who goes down into it from the ridge walks in fog for an hour or more, hears running water close by and never reaches it, and comes up onto the ridge path a few hundred paces from where he went down. The keeping harms nobody. Ressitti Pelvainto tends the turning of strays on the ridge side.
+A walker who goes down into the fog from the ridge walks in fog for an hour or more, hears running water close by and never reaches it, and comes up onto the ridge path a few hundred paces from where he went down.
+
+:::secret
+Walls and armies do not protect the enclave. The fog does: the walk that brings a walker back up onto the ridge is the valley's keeping, and it harms nobody. Ressitti Pelvainto tends the turning of strays on the ridge side.
+:::
 
 ## The Valley {#holdings}
 
@@ -84,11 +90,13 @@ The bands have walked the ridge path to the shore for salt for as long as anyone
 
 ## Hooks {#hooks}
 
-- **The girl at dusk.** The girl's band wants someone who is not of the band to follow her the next time she walks toward the fog. [[being-ressittiplvnt|Ressitti Pelvainto]] turns her on the ridge side, and he turns anyone who walks beside her.
+- **The girl at dusk.** The girl's band wants someone who is not of the band to follow her the next time she walks toward the fog.
 - **The song on the coast.** A northern scholar who collects forest songs has heard the girl's tune from a trader on the coast, and pays for a party to find the band and write it down.
 - **The salt.** The band camped short of the ridge needs its salt before the rains, and every day it waits is a day nearer them. [[being-olmarnalatlvnt|Olmarnala Talvento]] wants the band past the ridge and on to the shore.
 
 :::secret
+[[being-ressittiplvnt|Ressitti Pelvainto]] turns the girl on the ridge side, and he turns anyone who walks beside her.
+
 [[being-talvelasllnt|Talvela Sìllente]], who leads the hearths' singing, knows the girl's tune.
 :::
 

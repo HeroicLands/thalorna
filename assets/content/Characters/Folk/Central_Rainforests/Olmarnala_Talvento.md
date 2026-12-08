@@ -50,7 +50,11 @@ Olmarnala Talvento is the Talvenno, the Keeper of the Low Fog, of the [[affiliat
 
 Olmarnala was born in the valley and has lived nowhere else. She has been Talvenno for longer than all but two of the enclave have been alive, and the valley under her keeping is the most withdrawn of the Senali places of Zerathia. The bands of [[lore-bikoclt|the Forest Peoples]] walk the salt path along the ridge above it every dry season, and they walk that stretch quickly and without singing.
 
-The hearths have agreed that the lost girl of the salt path is turned like every stray and that nobody speaks to her band, and Olmarnala has said so aloud. She wants the band camped short of the ridge to go on to the shore for its salt, and the valley left as it was.
+She wants the band camped short of the ridge to go on to the shore for its salt, and the valley left as it was.
+
+:::secret
+The hearths have agreed that the lost girl of the salt path is turned like every stray and that nobody speaks to her band, and Olmarnala has said so aloud.
+:::
 
 ## Psyche
 
@@ -82,7 +86,7 @@ None. The hearths raised her.
 
 ### Enemies
 
-- [[being-ressittiplvnt|Ressitti Pelvainto]]: the lord who disputes at the hearths how the girl is turned.
+- [[being-ressittiplvnt|Ressitti Pelvainto]]: the lord who disputes with her at the hearths.
 
 ### Affiliations
 
@@ -91,9 +95,13 @@ None. The hearths raised her.
 ## Plot Hooks
 
 1. **The salt.** The band camped short of the ridge needs its salt before the rains, and its elders take any offer that brings salt to the camp without walking the ridge. Olmarnala wants the band gone on, and a party that brings it salt keeps it where it is.
-2. **The song on the coast.** A northern scholar who collects forest songs has heard the girl's tune from a trader on the coast, and pays for a party to write it down. Olmarnala wants the tune to go no farther.
+2. **The song on the coast.** A northern scholar who collects forest songs has heard the girl's tune from a trader on the coast, and pays for a party to write it down.
 3. **Pythons on the ridge.** A rock python lies up on the warm rock of the ridge where the salt path runs above the valley. Olmarnala wants it gone before the next band passes in the dark.
 
 :::secret
+Olmarnala wants the girl's tune to go no farther.
+
+Ressitti Pelvainto disputes at the hearths how the girl is turned.
+
 The girl was kept three nights by a hearth of the valley with Olmarnala's leave. [[being-lonkuttinrllnt|Lonkutti Nurellanto]] found her cold and frightened in the fog at dusk and brought her to Olmarnala, and Olmarnala let him keep her until her band would pass. The hearths believe Lonkutti acted alone, and Olmarnala has let them believe it, because a Talvenno who acts without the hearths' agreement has done what she is raised never to do.
 :::

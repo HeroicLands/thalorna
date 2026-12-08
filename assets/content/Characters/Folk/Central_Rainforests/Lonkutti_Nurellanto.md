@@ -3,7 +3,7 @@ shortcode: lonkuttinrllnt
 name: {full: Lonkutti Nurellanto}
 type: being
 subType: npc
-description: "A young gatherer of the Senali enclave of Talvesto, who works the valley floor below the ridge and goes up to the edge of the fog at dusk more often this dry season than his gathering needs."
+description: "A young gatherer of the Senali enclave of Talvesto, who works the valley floor below the ridge and wants to be trusted with more than gathering."
 tags: []
 data:
   icon: icon-person
@@ -44,9 +44,13 @@ Lonkutti Nurellanto is a member of the [[affiliation-nclvtalvst|Enclave of Talve
 
 ## Background
 
-Lonkutti has gathered on the valley floor since he was a child, and he knows its lower slopes better than anyone. This dry season he goes up to the edge of the fog below the ridge at dusk on most evenings, though there is little to gather there, and comes down after dark.
+Lonkutti has gathered on the valley floor since he was a child, and he knows its lower slopes better than anyone.
+
+:::secret
+This dry season he goes up to the edge of the fog below the ridge at dusk on most evenings, though there is little to gather there, and comes down after dark.
 
 He listens to the hearths' argument about the lost girl of the salt path and says nothing at it.
+:::
 
 ## Psyche
 
@@ -86,10 +90,13 @@ None.
 
 ## Plot Hooks
 
-1. **The girl at dusk.** The girl's band wants someone who is not of the band to follow her the next time she walks toward the fog. Lonkutti is at the edge of the fog on most evenings, and a party that follows her may meet him there.
+1. **The girl at dusk.** The girl's band wants someone who is not of the band to follow her the next time she walks toward the fog.
 2. **The leopard below the ridge.** A leopard hunts the thinner forest between the valley and the coast and has taken to lying up near the salt path. Lonkutti wants it gone before the band camped short of the ridge moves on.
-3. **The fruit on the path.** A band walking the ridge has found ripe fruit set out on a stone beside the path, of a kind that grows only on the valley floor. Its elders want to know who left it.
 
 :::secret
+Lonkutti is at the edge of the fog on most evenings, and a party that follows the girl may meet him there.
+
+**The fruit on the path.** A band walking the ridge has found ripe fruit set out on a stone beside the path, of a kind that grows only on the valley floor. Its elders want to know who left it.
+
 Lonkutti found the girl cold and frightened in the fog at dusk last dry season, brought her to his hearth with [[being-olmarnalatlvnt|Olmarnala Talvento]]'s leave, and kept her three nights until he could walk her out to the salt path where her band would pass. He goes up to the edge of the fog now to watch her band's camp. He wants to speak to her once, to tell her not to come back, and the hearths have agreed that nobody speaks to her band. He left the fruit on the stone for her, and he has told nobody.
 :::
