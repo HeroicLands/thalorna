@@ -30,16 +30,7 @@ const ALLOWED = {
     sharedOffices: [],
     cityRanks: [],
     noOffices: [],
-    noHead: [
-        "cnclkstrsh",
-        "cnclslmr",
-        "cncltwlvbzrs",
-        "ctysttshlns",
-        "hrbrbrdthsln",
-        "mgstrcythls",
-        "mrchntcnsrtchr",
-        "vllgcnclvrdn",
-    ],
+    noHead: [],
 };
 
 /** The rule code of each kind of finding. */

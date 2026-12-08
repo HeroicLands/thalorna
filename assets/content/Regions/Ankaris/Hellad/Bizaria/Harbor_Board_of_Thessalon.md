@@ -41,7 +41,7 @@ data:
 sohl: {system: {commonSkills: [byzarnlng]}}
 ---
 
-The **Harbor Board of Thessalon** governs [[place-thessalon|Thessalon]], a harbor of [[place-byzariargn|Bizaria]] that its harbormaster runs day to day.
+The **Harbor Board of Thessalon** governs [[place-thessalon|Thessalon]], a harbor of [[place-byzariargn|Bizaria]] that its harbormaster, [[being-sironazurkol|Sironazur Kolpikot]], runs day to day.
 
 ## History {#history}
 

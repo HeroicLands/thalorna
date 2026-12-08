@@ -22,6 +22,9 @@ data:
         description: >-
           A citizen of one of the seven member city-states, covered by the Truce of the Games and eligible to be sent to the Sanctuary for his city-state. Each city-state keeps its own ladder.
     offices:
+      "Keeper of the Tablets":
+        description: "Held by a Citizen of a Member City-State who is a Priest of the Sanctuary, elected for life by the priests from among themselves. Keeps the oath-tablets of the member city-states and the record of each season's truce, names each season the herald who speaks the truce words at the heralds' altar, and opens each meeting of the assembly of envoys and the bench of arbiters; speaks for the Sanctuary and never for a city-state, has no seat or vote on the bench, and can order no member city-state."
+        heldBy: 1
       Arbiter:
         description: "Held by a Citizen of a Member City-State who sits on the bench. Member of the bench of arbiters that meets at the Sanctuary of the Games and keeps the Truce of the Games. The bench acts as a council, finding together with no presiding arbiter, and it has no army, no revenue and no power to order a member city-state."
         heldBy: 1
@@ -72,7 +75,7 @@ Each city-state decides for itself. Three of them lead the region, and each is a
 
 The other four are [[affiliation-theradon|Theradon]], [[affiliation-athenikos|Athenikos]], [[affiliation-korinthea|Korinthea]] and [[affiliation-kostaros2|Kostaros]], the last a small coastal city-state that governs the district around it. Their constitutions run to oligarchy, government by the wealthy patron families or by the wealthiest and most educated citizens. Kostaros joined the Games late. The older six let it compete but not sit on the bench of arbiters, and it resents the exclusion.
 
-The federation has no single head. The bench of arbiters that keeps [[lore-heladtruce|the Truce of the Games]] at [[place-gamessanct|the Sanctuary of the Games]] is a council: it sits together and gives its findings together, and no arbiter speaks for it alone. The assembly of envoys meets there beside it, each city-state sending its own, and neither body can order a city-state to do anything.
+The federation has no ruler. The bench of arbiters that keeps [[lore-heladtruce|the Truce of the Games]] at [[place-gamessanct|the Sanctuary of the Games]] is a council: it sits together and gives its findings together, and no arbiter speaks for it alone. The assembly of envoys meets there beside it, each city-state sending its own, and neither body can order a city-state to do anything. The nearest thing the federation has to a head is the Keeper of the Tablets, the priest of the sanctuary whom the priests elect for life to keep the oath-tablets, name each season the herald who speaks the truce words, and open the meetings of both bodies. [[being-thrmnlmrths|Thérimion Lamarithos]] is the keeper, and he speaks for the sanctuary and orders nothing.
 
 Whatever a city-state calls its constitution, it works through broadly the same forms, and each city-state names and apportions its own offices. The citizen body, citizens by descent, meets in the assembly, which stays sovereign. A council chosen by lot prepares the assembly's business for a single year, and no one sits on it twice. Magistrates are elected or allotted to the city-state's markets, walls, treasury and courts, and an auditor examines every magistrate's accounts at the end of his year; until he clears them, the magistrate may not leave the city or town where he served. The strátimor commands the city-state's forces by land and sea and is the one officer the citizens elect, without term limit. The arsir presides for a year, gives the year his name and hands the office back.
 

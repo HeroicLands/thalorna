@@ -13,7 +13,7 @@ data:
   governance:
     model: council
     summary: >-
-      The governing council of the village of Veridon, which depends on the Iron Wolves Company camped outside its walls.
+      The governing council of the village of Veridon, which depends on the Iron Wolves Company camped outside its walls and sits under its longest-serving councilor.
     ranks:
       - level: 0
         title: Struck from the Roll
@@ -24,8 +24,11 @@ data:
         description: >-
           Lives in Veridon under its council.
     offices:
+      "Eldest of the Council":
+        description: "Held by the Village Councilor who has sat on the council longest. Presides over the council in its house off the village square and speaks for the village to the company's quartermaster; has one vote among the councilors."
+        heldBy: 1
       "Village Councilor":
-        description: "Member of the village council, held by a Resident; the councilors govern the village together, with no single head."
+        description: "Member of the village council, held by a Resident; the councilors govern the village together under the one among them who has sat longest."
         heldBy: 1
   seat: veridon
   population: {actual: null}
@@ -38,7 +41,7 @@ data:
 sohl: {system: {commonSkills: [byzarnlng]}}
 ---
 
-The **Village Council of Veridon** governs the village of [[place-veridon|Veridon]] in the hinterland of [[place-byzariargn|Bizaria]], which lives off the fortified compound of [[affiliation-irnwlvscmpny|the Iron Wolves Company]] outside its walls. Its councilors govern the village together, with no single head.
+The **Village Council of Veridon** governs the village of [[place-veridon|Veridon]] in the hinterland of [[place-byzariargn|Bizaria]], which lives off the fortified compound of [[affiliation-irnwlvscmpny|the Iron Wolves Company]] outside its walls. Its councilors govern the village together under the one who has sat among them longest, the Eldest of the Council, and [[being-kenazursamid|Kenazur Samidek]] holds that place.
 
 ## History {#history}
 

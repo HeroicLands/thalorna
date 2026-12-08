@@ -13,7 +13,9 @@ data:
   lore: []
   culture: byzarianclt
   homes: [byzaris]
-  affiliations: {}
+  affiliations:
+    cncltwlvbzrs: {rank: 2, office: [Councilor of the Twelve, Chair of the Council of Twelve]}
+    byzarianlg: {rank: 3}
   gender: female
   species: humanflk
   born: "667.145"
@@ -43,3 +45,12 @@ Belzurela Krisakit is a 52-year-old woman who stands 5'5" tall with a heavy buil
 # Dossier {#dossier}
 
 Belzurela Krisakit is the chair of the [[affiliation-cncltwlvbzrs|Council of Twelve]] of [[place-byzaris|Bizaris]]. The chair values the knowledge of ceremonial matters held by [[being-flndrsbldds|Sakozes Bulides]] and relies on his judgment about proper form and precedent in official functions.
+
+She heads the jewelers' guild of Bizaris and holds the chair for the year in the guilds' turn of precedence. She presides over the twelve, sets the order of their business and speaks for the town in League politics, and she has one vote among the twelve.
+
+## Social
+
+### Affiliations
+
+- **[[affiliation-cncltwlvbzrs|Council of Twelve of Bizaris]]**: Belzurela is the head of a guild who sits as a Councilor of the Twelve and holds the office of Chair of the Council of Twelve.
+- **[[affiliation-byzarianlg|Bizarian League]]**: She is enrolled in the register of a town that answers to the League.

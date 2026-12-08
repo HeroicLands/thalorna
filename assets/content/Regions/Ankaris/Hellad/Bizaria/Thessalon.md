@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-In Thessalon the harbormaster decides which ships sail. Thessalon is a harbor of [[place-byzariargn|Bizaria]], and like the other harbors of that coast it is governed by the [[affiliation-hrbrbrdthsln|Harbor Board of Thessalon]] and run day to day by its harbormaster, a bureaucrat whose office decides which ships are fit to sail, which need repair and who gets the work of repairing them.
+In Thessalon the harbormaster decides which ships sail. Thessalon is a harbor of [[place-byzariargn|Bizaria]], and like the other harbors of that coast it is governed by the [[affiliation-hrbrbrdthsln|Harbor Board of Thessalon]] and run day to day by its harbormaster, [[being-sironazurkol|Sironazur Kolpikot]], a bureaucrat whose office decides which ships are fit to sail, which need repair and who gets the work of repairing them.
 
 The harbor has almost no land of its own, so Thessalon buys its bread from the farms along the coast behind it and pays with the ship repair that the harbormaster hands out.
 
@@ -31,6 +31,9 @@ A seaman who judges a hull honestly is worth a great deal to a man in that offic
 
 [[affiliation-hrbrbrdthsln|Harbor Board of Thessalon]]
 : the governing body of the harbor
+
+[[being-sironazurkol|Sironazur Kolpikot]]
+: the harbormaster
 
 [[being-plnthshplytms|Plantash Tredis]]
 : a seaman the harbormaster trusts

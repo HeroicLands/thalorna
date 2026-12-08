@@ -41,7 +41,7 @@ data:
 sohl: {system: {commonSkills: [byzarnlng]}}
 ---
 
-The **Magistracy of Thálassos** is the office of the town's magistrate, who keeps minimal customs authority at [[place-thalassos|Thálassos]] and leaves the harbor dues to a handful of bonded merchants. The arrangement suits independent traders and small-scale smugglers.
+The **Magistracy of Thálassos** is the office of the town's magistrate, [[being-grativahrhom|Grativáhr Homidek]], who keeps minimal customs authority at [[place-thalassos|Thálassos]] and leaves the harbor dues to a handful of bonded merchants. The arrangement suits independent traders and small-scale smugglers.
 
 ## History {#history}
 

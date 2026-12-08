@@ -519,7 +519,7 @@ Captain Krozerazur
 Merchant House Tredis
 : A trading concern that occasionally employs him for high-value cargo transport, respecting the family name connection and the competence he represents.
 
-The Harbor Master of [[place-thessalon|Thessalon]]
+[[being-sironazurkol|Sironazur Kolpikot]], Harbormaster of [[place-thessalon|Thessalon]]
 : A bureaucrat who values Plantash's honest assessments of vessel condition and occasionally redirects ship repair contracts his way.
 
 ### Enemies

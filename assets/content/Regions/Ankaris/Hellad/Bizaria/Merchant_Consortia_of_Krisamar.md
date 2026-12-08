@@ -12,7 +12,7 @@ data:
   governance:
     model: oligarchy
     summary: >-
-      Merchant consortia own the harborfront warehouses and run the port's affairs more informally than the League's city-states.
+      Merchant consortia own the harborfront warehouses and run the port's affairs more informally than the League's city-states, with the head of the greatest consortium in the chair by custom.
     ranks:
       - level: 0
         title: Struck from the Roll
@@ -23,8 +23,11 @@ data:
         description: >-
           Lives and trades in Krisamar among its consortia.
     offices:
+      "Chair of the Consortia":
+        description: "Held by the Head of a Consortium whose consortium holds the most warehouse frontage on the harbor, by custom and for as long as it does. Calls the heads together, keeps the harbor's peace among their warehouses and speaks for the port to the League; cannot bind a consortium that refuses."
+        heldBy: 1
       "Head of a Consortium":
-        description: "Head of one of the merchant consortia whose warehouses line the harborfront, held by a Resident; the heads run the port's affairs together and informally, with no single head over them."
+        description: "Head of one of the merchant consortia whose warehouses line the harborfront, held by a Resident; the heads run the port's affairs together and informally, under the chair that custom gives the greatest consortium."
         heldBy: 1
   seat: chrysamar
   population: {actual: null}
@@ -37,7 +40,7 @@ data:
 sohl: {system: {commonSkills: [byzarnlng]}}
 ---
 
-The **Merchant Consortia of Krisamar** hold the warehouses of the harborfront at [[place-chrysamar|Krisamar]], a secondary port town of the [[affiliation-byzarianlg|Bizarian League]]. They operate independently of the strict governance of the League's larger seats, which gives the port a looser, more entrepreneurial character. The heads of the consortia run the port's affairs together and informally, with no single head over them.
+The **Merchant Consortia of Krisamar** hold the warehouses of the harborfront at [[place-chrysamar|Krisamar]], a secondary port town of the [[affiliation-byzarianlg|Bizarian League]]. They operate independently of the strict governance of the League's larger seats, which gives the port a looser, more entrepreneurial character. The heads of the consortia run the port's affairs together and informally. By custom the head of the consortium that holds the most warehouse frontage takes the chair and speaks for the port, and [[being-selvazhenaam|Selvazhena Amforakit]] holds it.
 
 ## History {#history}
 

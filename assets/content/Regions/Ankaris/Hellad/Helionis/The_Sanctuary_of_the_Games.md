@@ -35,7 +35,7 @@ The sanctuary is the seat of the [[affiliation-ctysttshlns|City-States of Helion
 
 - **Athletes and heralds** of every city-state, at the Games.
 - **Pilgrims**, who come for the sanctuary's gods in the season of the Games and out of it.
-- **Priests of the sanctuary**, who keep the altar and the tablets for no city-state in particular.
+- **Priests of the sanctuary**, who keep the altar and the tablets for no city-state in particular, under the Keeper of the Tablets, [[being-thrmnlmrths|Thérimion Lamarithos]].
 
 ## Hooks {#hooks}
 
