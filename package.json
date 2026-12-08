@@ -94,7 +94,7 @@
     "devDependencies": {
         "@changesets/cli": "^3.0.3",
         "@heroiclands/fonts": "^2.1.2",
-        "@heroiclands/package-build": "^25.13.5",
+        "@heroiclands/package-build": "^25.13.6",
         "countries-list": "^3.4.1",
         "cypress": "^16.2.1",
         "esbuild": "^0.28.2",
