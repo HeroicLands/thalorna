@@ -106,6 +106,12 @@ Their wealth is cattle, grazed across the open grassland in the rains and brough
 
 The Tálumeng are the largest of the village tribes. Their chieftain holds by descent and consent and governs with the lineage elders, and when the herds come in from the rains the Herd-Reckoner counts each household's cattle, shares out the next season's grazing and sets aside the beasts owed in tribute. The chieftain and elders carry the tribe's voice to the moots in the temple-cities, and every Tálumeng belongs to Okharis as well as to the tribe.
 
+## Current Situation {#present}
+
+The Tálumeng keep their herds on the open grass in the rains and bring them close to the streams and folds when the heat is hardest. When the herds come in, the Herd-Reckoner counts each household's cattle, shares out the next season's grazing and sets aside the beasts owed in tribute, which go on the hoof to Gwandoro. Householders speak for their tents and halls at the moot, and the elders settle disputes from their memory of custom and precedent.
+
+The chieftain and elders carry the tribe's voice to the moots in the temple-cities, where the Delegate sits for the tribe, and an Envoy goes out to the other tribes and settled powers when there is word to carry. The Keeper of the Feud reckons blood owed and blood paid between kindreds, so that a settlement between households can be made and held.
+
 ## History {#history}
 
 The open grazing of the Tálumeng was the ground of the Stand on the Burnt Ground, where an Ashborn company under Otham of the Brand held a burn against raiders from the eastern grass; in the Tálumeng telling, the herdsman Kenthor lit the break ([[lore-ashbornsong|The Song of the Burnt Ground]]). The Mbárazi lineage tells how it fed the army of the Gar-Au on the city's business and was thanked for a gift and not paid for a debt ([[lore-guestprice|The Guest-Price]], [[lore-templetrib|The Tribute of the Temple-Cities]]). The tribe's cattle are the herds the clans bring under the [[lore-okharishist|Three-Flame Settlement]], and they reach Zarhanis on the hoof by way of [[place-gwandoro|Gwandoro]].
