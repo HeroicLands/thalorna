@@ -267,6 +267,31 @@ export function nativeWords(records, contentPackage) {
 }
 
 /**
+ * The English words each culture note declares in its `data.english` table:
+ * the demonym, adjective, plural and land. These are English words for the
+ * people, not words of the culture's own tongue, so no glossary entry explains
+ * them.
+ *
+ * @param {Array<Record<string, any>>} records From {@link readIndex}.
+ * @returns {Map<string, Set<string>>} Compared forms (NFC, without case), by culture note address.
+ */
+export function englishWords(records) {
+    const result = new Map();
+    for (const record of records) {
+        if (record.type !== "lore" || record.subType !== "culture") continue;
+        const table = record.data?.english;
+        if (!table || typeof table !== "object") continue;
+        const keys = new Set();
+        for (const field of ["demonym", "adjective", "plural", "land"]) {
+            if (typeof table[field] === "string" && table[field].trim())
+                keys.add(nameKey(table[field].trim()));
+        }
+        result.set(addressOf(record), keys);
+    }
+    return result;
+}
+
+/**
  * The cultures of each language: the notes of `lore/culture` whose `data.lang`
  * maps to the language's address.
  *

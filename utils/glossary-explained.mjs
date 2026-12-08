@@ -19,7 +19,10 @@
  *
  * 1. **`unexplained-word`** — a native word used in a note's prose with no
  *    entry of that name (compared without case) in the glossary of any culture
- *    of its language. One finding per word, on its first use in note order.
+ *    of its language. A word a culture of its language declares in its
+ *    `data.english` table (demonym, adjective, plural or land) is an English
+ *    word, not one of the tongue, and needs no entry. One finding per word, on
+ *    its first use in note order.
  * 2. **`empty-explanation`** — a glossary entry that explains nothing: it has
  *    no `definition` text, and the term a reader sees under its name carries
  *    no sense of a dictionary word (its language's own or inherited through
@@ -48,6 +51,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
     culturesByLanguage,
+    englishWords,
     glossaries,
     guardConfig,
     nativeWords,
@@ -145,21 +149,23 @@ export function check({ root = ".", records }) {
         }
     }
 
+    const english = englishWords(records);
     const wanted = [];
     const natives = nativeWords(records, config.contentPackage);
     for (const [language, cultures] of culturesByLanguage(records, config)) {
         const native = natives.get(language);
         if (!native) continue;
         const explained = new Set(
-            cultures.flatMap((c) =>
-                (glossaryOf.get(c)?.entries ?? [])
+            cultures.flatMap((c) => [
+                ...(glossaryOf.get(c)?.entries ?? [])
                     .filter((e) => e.explained)
-                    .map((e) => e.name.toLowerCase()),
-            ),
+                    .map((e) => e.name.normalize("NFC").toLowerCase()),
+                ...(english.get(c) ?? []),
+            ]),
         );
         const seen = new Set();
         for (const word of native.words) {
-            const key = word.toLowerCase();
+            const key = word.normalize("NFC").toLowerCase();
             if (seen.has(key) || explained.has(key) || [...key].length < MIN_LENGTH) continue;
             seen.add(key);
             wanted.push({ word, language, cultures });

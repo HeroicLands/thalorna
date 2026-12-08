@@ -161,3 +161,46 @@ test("an entry with neither a definition nor a matching sense explains nothing",
     );
     assert.deepEqual(findings.map((f) => f.rule).sort(), ["empty-explanation", "unexplained-word"]);
 });
+
+test("a word a culture of the language declares in its data.english table needs no entry", () => {
+    const withEnglish = (english) => {
+        const c = culture([]);
+        c.fm.data.english = english;
+        c.record.data.english = english;
+        return check(
+            indexed(
+                tree({
+                    "lang.md": language(["Wulfrith", "Teyan Jenjai", "lurbek"]),
+                    "culture.md": c,
+                    "n.md": note("prose", "The Wulfrith crossed the lurbek into Teyan Jenjai."),
+                }),
+            ),
+        ).findings.map((f) => f.message.match(/"([^"]+)"/)[1]);
+    };
+    assert.deepEqual(withEnglish({ demonym: "wulfrith", land: "Teyan Jenjai" }), ["lurbek"]);
+    assert.deepEqual(withEnglish({ demonym: "Wulfrith", reading: "lurbek" }), [
+        "lurbek",
+        "Teyan Jenjai",
+    ]);
+});
+
+test("a word declared in the table of a culture of another language is still reported", () => {
+    const other = culture([]);
+    other.fm.shortcode = "otherclt";
+    other.fm.data.lang = "other";
+    other.record.shortcode = "otherclt";
+    other.record.lang = "other";
+    other.record.data.lang = "other";
+    other.fm.data.english = other.record.data.english = { demonym: "Wulfrith" };
+    const { findings } = check(
+        indexed(
+            tree({
+                "lang.md": language(["Wulfrith"]),
+                "culture.md": culture([]),
+                "other.md": other,
+                "n.md": note("prose", "The Wulfrith came."),
+            }),
+        ),
+    );
+    assert.equal(findings.length, 1);
+});
