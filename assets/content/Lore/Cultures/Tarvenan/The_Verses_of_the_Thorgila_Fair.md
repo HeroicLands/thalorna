@@ -73,7 +73,10 @@ Verezos lendad en dun Lírkeza./
 Lirka, talor ek hunela,/
 ek dekazu ol ular nuron./
 En ared nuron ir herthe./
-En kezdad hir kethis lirka./
+En kezdad hir kethis lirka.
+:::
+
+::: {.verse form=gortsada lang=tarv enc=tarvsemaronenc}
 Kraveldo.
 :::
 
