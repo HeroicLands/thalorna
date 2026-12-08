@@ -10,6 +10,7 @@ data:
   lore: [humanflk]
   parents: [byzariargn]
   population: {actual: 1250}
+  government: byzarianlg
   packFolder: byzaria
 
 # terran_analog: "The Pontic uplands of northern Anatolia, facing the steppe grain country beyond."
