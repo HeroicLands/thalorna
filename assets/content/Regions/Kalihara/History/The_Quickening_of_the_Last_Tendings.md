@@ -98,7 +98,7 @@ data:
       unresolved: [whether the spring runs muddy because the stone died]
 ---
 
-The failing of the works has no beginning that anyone on [[affiliation-kalihara|Kalihara]] can point to, since works have ended of themselves for as long as the custodians have counted them. **The Quickening of the Last Tendings** is the stretch of the record in which the ending speeds up: three generations, from about 645 AF, in which the custodians of [[affiliation-tharivaan|Thári-vaan]] speak the [Rite of Last Tending]{.name data-type="lore/custom"} more often than in the three centuries before them together.
+The failing of the works has no beginning that anyone on [[affiliation-kalihara|Kalihara]] can point to, since works have ended of themselves for as long as the custodians have counted them. **The Quickening of the Last Tendings** is the stretch of the record in which the ending speeds up: three generations, from about 645 AF, in which the custodians of [[affiliation-tharivaan|Thari-vaan]] speak the [Rite of Last Tending]{.name data-type="lore/custom"} more often than in the three centuries before them together.
 
 ## The Tending-Stones
 

@@ -92,7 +92,7 @@ The record puts the departure some eighty centuries back: a disturbance, hurried
 
 ## Cosmology and Faith
 
-Ask the factor what the Kaliharans worship and he answers, correctly, that they do not. There are no gods on Kalihara, no deities who answer prayers, grant blessings or demand sacrifice, no doctrine of an afterlife and no reward or punishment beyond death. What there is instead is Thári-vaan, the Living Whole, and the three habits by which every Kaliharan takes part in it: the daily watching of some corner of the world, the tending of the garden, grove or shore that is one's own, and the exact keeping of inherited practice. The tradition note [[affiliation-tharivaan|Thári-vaan]] sets out the observances, the custodians' ranks and the liturgies in full.
+Ask the factor what the Kaliharans worship and he answers, correctly, that they do not. There are no gods on Kalihara, no deities who answer prayers, grant blessings or demand sacrifice, no doctrine of an afterlife and no reward or punishment beyond death. What there is instead is Thari-vaan, the Living Whole, and the three habits by which every Kaliharan takes part in it: the daily watching of some corner of the world, the tending of the garden, grove or shore that is one's own, and the exact keeping of inherited practice. The tradition note [[affiliation-tharivaan|Thari-vaan]] sets out the observances, the custodians' ranks and the liturgies in full.
 
 The Kaliharans hold the connectedness of things to be observed fact and not doctrine, confirmed, as they count it, by nearly a hundred centuries of attention to one island: the canopy and the reef, the volcanic soil and the monsoon, the household and the birds in its gardens, the [[being-dsksft|Dusk Swift]] flocks among them, each part's health answering to every other's. The posture that follows is a reverence without worship, a respect for the world as it is with an obligation attached. Kaliharans do not pray; they observe. They do not make offerings; they tend.
 
@@ -134,7 +134,7 @@ The land, the climate, the seas around the island and the long way home are set 
 
 ## The Port Cities
 
-The interior of Kalihara is closed, and the Kaliharans have never been disconnected from the world; they decided where it may touch them. Four port settlements on the eastern coast and its islets are the interface between Kaliharan civilization and the rest of Thalorna. The greatest is Ilovanu, a trading port of eighteen thousand open to every flag, where [[affiliation-councilisland|the Council]] sits. [[place-nalurithan|Nalurithan]], [[place-vashuran|Vashurán]] and [[place-telvari|Telvari]] are smaller and more tightly held, each serving particular goods or particular partners: Nalurithan the island's own coasting trade and the gem rivers behind it, Vashurán the Taruzelian captains, Telvari the pilots who bring every foreign hull in. A port's Harbor-Warden keeps its anchorage and decides what a foreigner may see from it; Ilovanu's is the principal anchorage open to foreign hulls, and the only one most foreign masters ever use.
+The interior of Kalihara is closed, and the Kaliharans have never been disconnected from the world; they decided where it may touch them. Four port settlements on the eastern coast and its islets are the interface between Kaliharan civilization and the rest of Thalorna. The greatest is Ilovanu, a trading port of eighteen thousand open to every flag, where [[affiliation-councilisland|the Council]] sits. [[place-nalurithan|Nalurithan]], [[place-vashuran|Vasuran]] and [[place-telvari|Thilvari]] are smaller and more tightly held, each serving particular goods or particular partners: Nalurithan the island's own coasting trade and the gem rivers behind it, Vasuran the Taruzelian captains, Thilvari the pilots who bring every foreign hull in. A port's Harbor-Warden keeps its anchorage and decides what a foreigner may see from it; Ilovanu's is the principal anchorage open to foreign hulls, and the only one most foreign masters ever use.
 
 The ports are in many ways a world apart from the interior. Centuries of contact with Ankarian, Taruzelian and Vedyaran merchants have left them with mixed populations, mixed marriages and, in Ilovanu, well-kept temples of the [[affiliation-arldnpnthn|Aureldian pantheon]] serving the foreign merchants, the long-settled immigrant families, and the Kaliharans who have chosen the port over the interior and in some cases taken up one of the foreigners' faiths. The Ithakan regard the ports with pragmatic acceptance and philosophical distance. The ports are necessary, they bring goods and information that even Kalihara sometimes requires, and they are not part of the Kaliharan world in the way the interior is.
 
@@ -152,11 +152,11 @@ The office of the Keeper of the Failing Works is of recent and unadmitted creati
 
 :::
 
-Beside the order of standing runs another, and it does not match. The works answer people unevenly and not by rank: a person a work answers feels whether that work is working, working badly, stopped or dead, and gains nothing else by it. Neither blood nor office decides who is answered. A bondservant may be answered by [[place-sulvaan|the Warm]] and an Elder by nothing, and the failing of the works scrambles who is answered without moving anybody's standing. [[affiliation-tharivaan#the-answering|The answering]] is set out in full under Thári-vaan.
+Beside the order of standing runs another, and it does not match. The works answer people unevenly and not by rank: a person a work answers feels whether that work is working, working badly, stopped or dead, and gains nothing else by it. Neither blood nor office decides who is answered. A bondservant may be answered by [[place-sulvaan|the Warm]] and an Elder by nothing, and the failing of the works scrambles who is answered without moving anybody's standing. [[affiliation-tharivaan#the-answering|The answering]] is set out in full under Thari-vaan.
 
 The Ithakan carry great influence and are not rulers in any conventional sense. Their authority is custodial: they keep the ancient knowledge and the ancient structures, and temporal decisions rest with secular councils whose composition and selection are, to outsiders, essentially unknown. The ports run under a separate structure with the flexibility foreign trade requires, while the interior follows older forms refined over millennia.
 
-The result is a society that has avoided the cycles of expansion, civil war and collapse that mark most civilizations on Thalorna. Kalihara has never had an empire, never fought a war of conquest, and never suffered the dynastic upheavals that reshape continental nations every few centuries. Whether the stability comes from the councils, from the commitment to Thári-vaan, from the island's isolation, or from all three together is a question Kaliharan scholars presumably debate among themselves, and not with outsiders.
+The result is a society that has avoided the cycles of expansion, civil war and collapse that mark most civilizations on Thalorna. Kalihara has never had an empire, never fought a war of conquest, and never suffered the dynastic upheavals that reshape continental nations every few centuries. Whether the stability comes from the councils, from the commitment to Thari-vaan, from the island's isolation, or from all three together is a question Kaliharan scholars presumably debate among themselves, and not with outsiders.
 
 ## The Districts {#districts}
 
@@ -173,7 +173,7 @@ Kalihara is at peace, as it has always been, and its works are failing. Tending-
 - **The lake.** [[affiliation-lineagekuethori|The Kuithori]] hold [[place-stillwatersill|the Still-Water Sill]], and the lake stands three hands above their marks, with the lowest terraces of [[place-koathevoi|Koathivai]] under water. The sill is gray and gives under the hand, so the custodians do not speak the Rite of Last Tending over it. The Master of the Terraces and the Elder of the Koathivai have each counted the loss and do not agree on its cause, and the Elder of the Kuithori will treat with anyone who can say what the lake will do.
 - **The approaches.** The current-stones have run intermittently for a generation. The Warden of the Approaches tells the Council that the approaches hold, while foreign masters begin to make landfall on the eastern coast without a pilot. [[affiliation-housefactors|The House of Factors]] wants more hulls and lower pilot fees, and profits from the trade whichever way the approaches go.
 - **The pass.** [[affiliation-lineageavoluthei|The Avoluthei]] say that the wind-stone of [[place-klhrcldpss|the Cloud Pass]] is well, while the terraces beneath it have had a dry Wet-Turn. They lay the failing at the door of the ports and their foreign hulls, and keep the gate shut a little longer each year.
-- **The procedures.** [[affiliation-silharicircle|The Sílhari Circle]] holds that kaan-vaar has failed and that the principles behind the works must be sought, abroad if the island cannot supply them. Its Elders say so in the Council and are heard with courtesy and answered with silence, and the circle has already sent one of its custodians abroad. The rest of the custodianship holds to the procedures as they were handed down.
+- **The procedures.** [[affiliation-silharicircle|The Silkari Circle]] holds that kaan-vaar has failed and that the principles behind the works must be sought, abroad if the island cannot supply them. Its Elders say so in the Council and are heard with courtesy and answered with silence, and the circle has already sent one of its custodians abroad. The rest of the custodianship holds to the procedures as they were handed down.
 - **The unanswered.** The failing scrambles whom a work answers and moves nobody's standing, and a village whose stone has gone white can become a village nobody speaks to. [[place-narivothei|Narivothei]] has had no custodian in answer to the petition its Elder sent, and [[place-reithovani|Reithovani]] has sent no word to Ilovanu for months.
 
 ## Commerce and Currency {#commerce}
@@ -182,7 +182,7 @@ Kalihara stands outside the continental monetary systems. Internal commerce runs
 
 ## History {#history}
 
-Kalihara's history is what its people recite, and none of it is written. It opens with a people who say they were given their civilization and the teaching of [[affiliation-tharivaan|Thári-vaan]], and it continues as one civilization on one island for some eighty centuries by the custodians' count. The custodianship counts its years in Walks from the year its tradition gives for the morning the island woke to find its teachers gone, and the count is kept at [[place-veshvaan|Veshvaan]]. The record holds no war, no conquest and no change of dynasty, because there was never a dynasty to change.
+Kalihara's history is what its people recite, and none of it is written. It opens with a people who say they were given their civilization and the teaching of [[affiliation-tharivaan|Thari-vaan]], and it continues as one civilization on one island for some eighty centuries by the custodians' count. The custodianship counts its years in Walks from the year its tradition gives for the morning the island woke to find its teachers gone, and the count is kept at [[place-veshvaan|Visvaan]]. The record holds no war, no conquest and no change of dynasty, because there was never a dynasty to change.
 
 The archive holds that in the first generations after the departure the offices went to the people the works answered. The offices passed into the lineages and became hereditary, and the answering did not follow the blood. The order of standing and the map of who is answered have disagreed ever since.
 
@@ -206,7 +206,7 @@ The custodians' tradition places the teachers on the island more than a hundred 
 [[place-kaliharargn|Kalihara Region]]
 : the inhabited country this polity holds
 
-[[affiliation-tharivaan|Thári-vaan]]
+[[affiliation-tharivaan|Thari-vaan]]
 : the Living Whole, its observances and its custodians
 
 [[lore-kaliharanclt|Kaliharan]]
@@ -233,7 +233,7 @@ The custodians' tradition places the teachers on the island more than a hundred 
 [[affiliation-keepershouse|The Keeper's House]]
 : the custodians of dark works at [[place-kuomethei|Kuomithei]]
 
-[[affiliation-silharicircle|The Sílhari Circle]]
+[[affiliation-silharicircle|The Silkari Circle]]
 : the custodians who hold that kaan-vaar has failed
 
 [[affiliation-lineagekuethori|The Lineage Kuithori]] and [[affiliation-lineageavoluthei|the Lineage Avoluthei]]

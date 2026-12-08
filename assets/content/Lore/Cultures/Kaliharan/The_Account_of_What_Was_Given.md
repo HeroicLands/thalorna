@@ -15,7 +15,7 @@ data:
 # terran_analog: "The priest of Saïs in Plato's Timaeus, who tells a visitor that his people keep in their temples a record older than anyone else's; the Hawaiian Kumulipo and Māori whakapapa as a recited opening of the world that a child is placed at the end of. Departs: nothing before the coming is told, no god appears, and the givers are people who did not speak."
 ---
 
-**The Account of What Was Given** is the first account a [[lore-kaliharanclt|Kaliharan]] of the interior hears said through. Every household of [[place-klhrbowl|the Bowl]] and [[place-klhrring|the Ring]] recites it at [[lore-walksreckon|Dry-Turn]], on the evening a child of six or seven is given her first sílhari account to hold. The eldest woman of the household says it, the household answers its one refrain with her, and the child says the last lines alone, which are the first entry of her own account. It is the opening of the island's record as the households hold it: the people the island's record says its teachers found, what they gave, and the morning the island woke to their absence. It holds nothing from before the coming, because the record holds nothing.
+**The Account of What Was Given** is the first account a [[lore-kaliharanclt|Kaliharan]] of the interior hears said through. Every household of [[place-klhrbowl|the Bowl]] and [[place-klhrring|the Ring]] recites it at [[lore-walksreckon|Dry-Turn]], on the evening a child of six or seven is given her first silkari account to hold. The eldest woman of the household says it, the household answers its one refrain with her, and the child says the last lines alone, which are the first entry of her own account. It is the opening of the island's record as the households hold it: the people the island's record says its teachers found, what they gave, and the morning the island woke to their absence. It holds nothing from before the coming, because the record holds nothing.
 
 Every household says it in the same words, and the custodians who visit in the week after the first rain hear it said and tell a household where its words have drifted. A household corrected goes back to the beginning of the passage, never to the slip. The households of the terraces and those of the Ring hold one line of the catalog differently, and each holds its own exactly; the rendering gives both. The recitation transcribed here is a household's of [[place-klhrestrrc|the Eastern Terraces]], and the household asked that its names be left out, so the rendering marks where they are said.
 
@@ -347,7 +347,7 @@ silanu narei vonarei, vaei mi norarei narei, naei nu lirua./
 larua sirarei narei, silanu narei vonarei unai ir theianu lo, ir lori unai,/
 sulino naravai, liruei naravai, olithuri naravai, ratharei mi a silua ia nia,/
 naei vaarei narei vonarei, silanu narei mi, naei sarei narei mi ir luarua./
-vaei sao sílhari. nalanu thoriva vi mi.
+vaei sao silkari. nalanu thoriva vi mi.
 
 [mavaloa]{.speaker}/
 sarei manei nurei mi. sirarei narei mi.
@@ -400,7 +400,7 @@ sarei manei nurei mi. sirarei narei mi.
 nu sarei manei vural arai larui thurei mi./
 sirarei narei saruvao ia vonarei siraei ki vonarei,/
 naei sarei manei nurei mi./
-morasilo, silanuo, luorin, luorun thavaru, sílhari, vaan-ari, vaarari,/
+morasilo, silanuo, luorin, luorun thavaru, silkari, vaan-ari, vaarari,/
 sirumanei, vaanoa. siri sao thurei saruvao lo./
 mirarei ithari saruvao siri vonarei nuruei lo./
 vaarei narei mi siri vonarei nuruei lo, naei nu thoruvei narei mi.
@@ -486,8 +486,8 @@ nalanu, ir lori naravai, silaro thoruroa naravai.
 [[lore-itharidprt|The Departure of the Teachers]]
 : the night of the further instructions, and the morning of the absence
 
-[[affiliation-tharivaan|Thári-vaan]]
+[[affiliation-tharivaan|Thari-vaan]]
 : the Whole, the looking, the tending and the holding
 
 [[lore-kaliharanclt|Kaliharan]]
-: the sílhari account, Dry-Turn, and the full name that opens every account
+: the silkari account, Dry-Turn, and the full name that opens every account

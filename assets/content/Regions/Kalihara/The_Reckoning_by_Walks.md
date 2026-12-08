@@ -3,7 +3,7 @@ shortcode: walksreckon
 name: {full: The Reckoning by Walks, en: [The Walks, The Count of Walks]}
 type: lore
 subType: calendar
-description: "How Kalihara counts time: years in Walks of ten, kept at Veshvaan from the year island tradition holds the teachers left the works, and a year of four turnings opened by Dry-Turn at the end of the rains."
+description: "How Kalihara counts time: years in Walks of ten, kept at Visvaan from the year island tradition holds the teachers left the works, and a year of four turnings opened by Dry-Turn at the end of the rains."
 tags: [reference, calendar, kalihara]
 data:
   culture: kaliharanclt
@@ -27,13 +27,13 @@ The Reckoning by Walks is how [[place-klhrcntnnt|Kalihara]] counts its years. It
 
 ## The Count
 
-The count belongs to the custodians of [[affiliation-tharivaan|Thári-vaan]]. Each sanctuary keeps the count of its own Tenth-Year Walks, the rounds its senior custodians make of their region's works once in every ten years. The count of the whole island is kept at [[place-veshvaan|Veshvaan]], whose archive numbers the Walks from the year the islanders hold that the teachers left them the works. That reckoning has run past its eight-hundredth Walk without a break, and the island keeps no other: no count from a founding, a reign or a council.
+The count belongs to the custodians of [[affiliation-tharivaan|Thari-vaan]]. Each sanctuary keeps the count of its own Tenth-Year Walks, the rounds its senior custodians make of their region's works once in every ten years. The count of the whole island is kept at [[place-veshvaan|Visvaan]], whose archive numbers the Walks from the year the islanders hold that the teachers left them the works. That reckoning has run past its eight-hundredth Walk without a break, and the island keeps no other: no count from a founding, a reign or a council.
 
-A year before the count is written as so many years before the Walks, and the custodians use the form only for the accounts of the teachers' time. A date in a sanctuary's own count serves its region; a date that the Council or the archive records is set against Veshvaan's.
+A year before the count is written as so many years before the Walks, and the custodians use the form only for the accounts of the teachers' time. A date in a sanctuary's own count serves its region; a date that the Council or the archive records is set against Visvaan's.
 
 ## The Turnings
 
-The year runs from the end of one rainy season to the end of the next, in four turnings of unequal length. A household marks each turn by the weather, the first dry week or the first rain, and Veshvaan's archive fixes each to a count of days so that records kept across the island agree.
+The year runs from the end of one rainy season to the end of the next, in four turnings of unequal length. A household marks each turn by the weather, the first dry week or the first rain, and Visvaan's archive fixes each to a count of days so that records kept across the island agree.
 
 1. **Dry-Turn** (46 days) opens the year at the end of the rains. Households clean their thresholds and recite the rainfall records of the year just ended at the first Seasonal Recitation, and children of six or seven receive their first account to hold.
 2. **Stillwater** (46 days) is the height of the dry, when the sun is strongest. A Tenth-Year Walk falls in Stillwater in the year a sanctuary's cycle comes around; in other years the turning is given to long days of watching particular places while the light is good.
@@ -44,11 +44,11 @@ The dry runs from Dry-Turn to the end of Stillwater and the rains from Wet-Turn 
 
 ## See Also {#see-also}
 
-[[affiliation-tharivaan|Thári-vaan]]
+[[affiliation-tharivaan|Thari-vaan]]
 : the custodians, the Tenth-Year Walk and the Seasonal Recitations
 
-[[place-veshvaan|The Sanctuary of Veshvaan]]
+[[place-veshvaan|The Sanctuary of Visvaan]]
 : where the count of the whole island is kept
 
-[[skill-tharivaan|Ritual: Thári-vaan]]
+[[skill-tharivaan|Ritual: Thari-vaan]]
 : the tending-acts the Walks are made of

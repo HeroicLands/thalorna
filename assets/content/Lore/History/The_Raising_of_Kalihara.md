@@ -15,7 +15,7 @@ data:
       summary: Kaliharan tradition places the raising nearly a hundred centuries back. The islanders remember receiving agriculture, medicine, governance, a vocabulary for all of it and the philosophical tradition of The Living Whole as a complete body of teaching.
       standing: reconstructed
       names:
-        - name: Thári-vaan
+        - name: Thari-vaan
           by: affiliation-tharivaan
           gloss: the philosophy given at the raising, and the tradition that keeps it
       where: {locus: [place-kaliharargn]}
@@ -25,7 +25,7 @@ data:
           note: the people who did this were already on the island and had been for centuries
       accounts:
         - by: affiliation-kalihara
-          says: We were taught because teaching was the right way to treat what they found, and Thári-vaan is true independently of who first said it.
+          says: We were taught because teaching was the right way to treat what they found, and Thari-vaan is true independently of who first said it.
           agrees: full
       unresolved:
         - the tradition counts the raising in centuries back from the present, and no record fixes its year
@@ -34,7 +34,7 @@ data:
 
 > **GM-only historical account.** This inherited record is not knowledge available to ordinary travelers.
 
-In **The Raising of Kalihara**, the islanders describe a civilization taught to them entire: agriculture, medicine, governance, a vocabulary for all of it, and [[affiliation-tharivaan|The Living Whole]] (Thári-vaan), a disciplined account of the world as a single living whole to be observed and tended rather than mastered or appeased.
+In **The Raising of Kalihara**, the islanders describe a civilization taught to them entire: agriculture, medicine, governance, a vocabulary for all of it, and [[affiliation-tharivaan|The Living Whole]] (Thari-vaan), a disciplined account of the world as a single living whole to be observed and tended rather than mastered or appeased.
 
 The Kaliharans call their teachers Ithari and hold that they were taught because teaching was the right way to treat the people the teachers found. That is the islanders' understanding of the gift; the account does not explain the teachers' purposes beyond it.
 

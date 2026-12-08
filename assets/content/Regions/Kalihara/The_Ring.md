@@ -32,7 +32,7 @@ The custodians hold that [[place-sulvaan|the Warm]] keeps the Ring's mountains a
 
 The crest carries the island's weather and its quarrels. Three of [[place-windstones|the wind-stones]] along it have gone bone-white and hard, and two more work badly. Storms now come over the southern crest whole, the [Kuomanei]{.name data-type="affiliation/lineage"}, who keep the crest paths of the south, have lost terrace walls in [Deepwater]{.name data-type="lore/calendar"} that stood a hundred years, and the terraces under the Cloud Pass have had a dry [Wet-Turn]{.name data-type="lore/calendar"}. The pass lineages argue whether the two stones that work badly are failing at all, and the Avoluthei say the stone of their pass is well. The count of the dead works is kept at [[place-kuomethei|Kuomithei]], high on the southern crest.
 
-The mountains themselves have stirred. The Ring has trembled in each of the last two Tenth-Year Walks, and everyone on the walk has felt it; Veshvaan's archive records no tremor in all its length.
+The mountains themselves have stirred. The Ring has trembled in each of the last two Tenth-Year Walks, and everyone on the walk has felt it; Visvaan's archive records no tremor in all its length.
 
 ## See Also {#see-also}
 

@@ -45,7 +45,7 @@ Korivani Vailukoa is a 35-year-old woman who stands 5'7" tall with a medium buil
 
 **Age 35. Pilot of the Wardens. Wants to know whether the stone or she lost the ship.**
 
-Korivani Vailukoa is a pilot of [[affiliation-wardensapproaches|the Wardens of the Approaches]], born and living at [[place-vaelukoa|Vailukoa]], the reef village on the eastern coast where the island's pilots are raised. She learned the channels with the first boat, as every child of the lineage [Vailukoa]{.name data-type="affiliation/lineage"} does, and the current-stone off the village answered her as a girl, so she was taken into a pilot's boat at [[place-telvari|Telvari]] under Luathin Vailukoa, then the master pilot of the station and now the Warden. She has brought foreign hulls in past the reefs for most of her life.
+Korivani Vailukoa is a pilot of [[affiliation-wardensapproaches|the Wardens of the Approaches]], born and living at [[place-vaelukoa|Vailukoa]], the reef village on the eastern coast where the island's pilots are raised. She learned the channels with the first boat, as every child of the lineage [Vailukoa]{.name data-type="affiliation/lineage"} does, and the current-stone off the village answered her as a girl, so she was taken into a pilot's boat at [[place-telvari|Thilvari]] under Luathin Vailukoa, then the master pilot of the station and now the Warden. She has brought foreign hulls in past the reefs for most of her life.
 
 ## Background
 
@@ -79,7 +79,7 @@ She cannot let the ship go, and she will take a risk with someone else's hull to
 
 ### Patrons
 
-- [[being-luathenvaeluk|Luathin Vailukoa]]: the Warden of the Approaches, of her own lineage, who taught her the Telvari channels and now keeps her ashore.
+- [[being-luathenvaeluk|Luathin Vailukoa]]: the Warden of the Approaches, of her own lineage, who taught her the Thilvari channels and now keeps her ashore.
 
 ### Enemies
 
@@ -97,6 +97,6 @@ None. The House of Factors wants someone to answer for the cargo.
 
 :::secret
 
-1. _Telvari · Order — The Pilot to Blame._ [[being-luathenvaeluk|Luathin Vailukoa]] means to strike Korivani off the roll at the end of the season, so that the corps and the Council hear that a pilot lost the ship and not that a current-stone ran wrong. Korivani has heard a rumor of it and wants proof before she goes to face him beside [[place-telvaristone|the Telvari Stone]] at Telvari.
+1. _Thilvari · Order — The Pilot to Blame._ [[being-luathenvaeluk|Luathin Vailukoa]] means to strike Korivani off the roll at the end of the season, so that the corps and the Council hear that a pilot lost the ship and not that a current-stone ran wrong. Korivani has heard a rumor of it and wants proof before she goes to face him beside [[place-telvaristone|the Thilvari Stone]] at Thilvari.
 
 :::

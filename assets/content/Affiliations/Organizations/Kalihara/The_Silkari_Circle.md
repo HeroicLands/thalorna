@@ -1,6 +1,6 @@
 ---
 shortcode: silharicircle
-name: {full: The Sílhari Circle, en: [The Circle of Clear Looking]}
+name: {full: The Silkari Circle, en: [The Circle of Clear Looking]}
 type: affiliation
 subType: fellowship
 description: "A fellowship of Ithakan custodians and a few Elders who hold that kaan-vaar has failed, and that the principles behind the procedures must be sought abroad if the island cannot supply them."
@@ -54,7 +54,7 @@ sohl: {system: {commonSkills: []}}
 
 ## Overview
 
-The Sílhari circle takes its name from the first observance of [[affiliation-tharivaan|Thári-vaan]], sílhari (clear looking). Its members are Ithakan custodians, with a few Elders of the lineages among them, and they hold one position the rest of the custodianship does not: that kaan-vaar has failed. The procedures, kept exactly for eighty centuries, will not keep the works any longer, and the principles behind them must be sought, abroad if the island cannot supply them. What follows from that is the circle's whole business: read the slabs whose procedures have been lost, find the person who can read them, and, if it comes to that, let one outsider in.
+The Silkari circle takes its name from the first observance of [[affiliation-tharivaan|Thari-vaan]], silkari (clear looking). Its members are Ithakan custodians, with a few Elders of the lineages among them, and they hold one position the rest of the custodianship does not: that kaan-vaar has failed. The procedures, kept exactly for eighty centuries, will not keep the works any longer, and the principles behind them must be sought, abroad if the island cannot supply them. What follows from that is the circle's whole business: read the slabs whose procedures have been lost, find the person who can read them, and, if it comes to that, let one outsider in.
 
 ## Character
 
@@ -72,7 +72,7 @@ The circle is a company inside the [[affiliation-tharivaan|Ithakan]] and a rival
 
 ## See Also {#see-also}
 
-[[affiliation-tharivaan|Thári-vaan]]
+[[affiliation-tharivaan|Thari-vaan]]
 : the faith the circle belongs to, its ranks and its first records
 
 [[affiliation-councilisland|The Council of the Island]]

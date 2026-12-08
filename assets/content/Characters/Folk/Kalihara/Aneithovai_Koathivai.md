@@ -83,12 +83,12 @@ None. The Voice answers to the custodians who sent her.
 
 ### Enemies
 
-- [[being-arovaelthein|Arovail Theinuvail]]: the Elder of the Sílhari Circle, who holds that kaan-vaar has failed.
+- [[being-arovaelthein|Arovail Theinuvail]]: the Elder of the Silkari Circle, who holds that kaan-vaar has failed.
 
 ### Affiliations
 
 - **[[affiliation-kulanoa|Kulanoa]]**: Aneithovai is an Ithakan and holds the office of Voice of the Works.
-- **[[affiliation-tharivaan|Thári-vaan]]**: she is a kaan-vaar.
+- **[[affiliation-tharivaan|Thari-vaan]]**: she is a kaan-vaar.
 - **[[affiliation-kalihara|Kalihara]]**: she stands as an Ithakan of the lineage [Koathivai]{.name data-type="affiliation/lineage"}.
 
 ## Plot Hooks

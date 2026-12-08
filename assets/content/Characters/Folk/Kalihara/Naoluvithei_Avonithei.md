@@ -87,7 +87,7 @@ None. [[being-kulaneiavolut|Kulanei Avoluthei]], the Elder of the Avoluthei, wou
 ### Affiliations
 
 - **[[affiliation-kalihara|Kalihara]]**: Naoluvithei is a Bondservant, held in service to the Ithorinu.
-- **[[affiliation-tharivaan|Thári-vaan]]**: she keeps the Three Observances as a Lay Kaliharan.
+- **[[affiliation-tharivaan|Thari-vaan]]**: she keeps the Three Observances as a Lay Kaliharan.
 
 ## Plot Hooks
 

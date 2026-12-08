@@ -12,18 +12,18 @@ A rubbing is charcoal drawn over bark-cloth laid on a carved slab or an inscribe
 
 ## What It Does
 
-A rubbing gives a reader the marks without the slab. Most of what the marks stand for is no longer recited, and no custodian can call it up. [[affiliation-silharicircle|The Sílhari circle]] holds that a reader must be found, abroad if the island cannot supply one, and a rubbing is the form in which a slab can be put before that reader.
+A rubbing gives a reader the marks without the slab. Most of what the marks stand for is no longer recited, and no custodian can call it up. [[affiliation-silharicircle|The Silkari circle]] holds that a reader must be found, abroad if the island cannot supply one, and a rubbing is the form in which a slab can be put before that reader.
 
 ## See Also
 
 [[lore-klhrsnctrs|The Sanctuaries of Kalihara]]
 : the archives the slabs are kept in
 
-[[affiliation-silharicircle|The Sílhari circle]]
+[[affiliation-silharicircle|The Silkari circle]]
 : the custodians who want the slabs read
 
 [[being-ilmnnlr|Ilumanei Naoliru]]
-: the scribe of [[place-vashuran|Vashurán]], to whom a bundle of rubbings bearing marks older than any the ports use comes
+: the scribe of [[place-vashuran|Vasuran]], to whom a bundle of rubbings bearing marks older than any the ports use comes
 
 [[lore-itharisul|Precursor Stone]]
 : the custodians’ account of the unmarked material

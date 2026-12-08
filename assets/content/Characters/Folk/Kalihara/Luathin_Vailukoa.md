@@ -3,7 +3,7 @@ shortcode: luathenvaeluk
 name: {full: Luathin Vailukoa, en: [Warden Luathin]}
 type: being
 subType: npc
-description: "The Warden of the Approaches, a master pilot of Vailukoa who keeps the watch from Telvari and tells the Council that the approaches hold."
+description: "The Warden of the Approaches, a master pilot of Vailukoa who keeps the watch from Thilvari and tells the Council that the approaches hold."
 tags: []
 data:
   icon: icon-person
@@ -52,16 +52,16 @@ Luathin Vailukoa is a 58-year-old man who stands 5'11" tall with a heavy build. 
 
 **Age 58. Warden of the Approaches. Wants no stranger to land on the island uninvited, and wants the corps kept whole.**
 
-Luathin Vailukoa is the Warden of the Approaches, head of [[affiliation-wardensapproaches|the Wardens of the Approaches]]: the pilots who take foreign hulls in, the watchers who report every sail and the harbor-wardens who keep the four anchorages of [[affiliation-kalihara|Kalihara]]. He keeps the watch from [[place-telvari|Telvari]], the islet at the head of the eastern approaches, where a ship bound for the island heaves to and waits for a pilot. He answers to [[affiliation-councilisland|the Council of the Island]] and to no merchant.
+Luathin Vailukoa is the Warden of the Approaches, head of [[affiliation-wardensapproaches|the Wardens of the Approaches]]: the pilots who take foreign hulls in, the watchers who report every sail and the harbor-wardens who keep the four anchorages of [[affiliation-kalihara|Kalihara]]. He keeps the watch from [[place-telvari|Thilvari]], the islet at the head of the eastern approaches, where a ship bound for the island heaves to and waits for a pilot. He answers to [[affiliation-councilisland|the Council of the Island]] and to no merchant.
 
 ## Background
 
-He was born at [[place-vaelukoa|Vailukoa]], the reef village whose households have raised the island's pilots for as long as the approaches have had a Warden, and he learned the channels with the first boat. A current-stone answered him as a boy, and the Warden of that day took him into a pilot's boat for it. He held the Telvari station's channels for years as a master pilot before the Council gave him the corps.
+He was born at [[place-vaelukoa|Vailukoa]], the reef village whose households have raised the island's pilots for as long as the approaches have had a Warden, and he learned the channels with the first boat. A current-stone answered him as a boy, and the Warden of that day took him into a pilot's boat for it. He held the Thilvari station's channels for years as a master pilot before the Council gave him the corps.
 
 The current-stones have run intermittently for a generation, and a channel that held for a year sets differently in the next. His pilots recut their tally-cords more often than they did, a pilot of his own village lost a ship in a channel she had taken a hundred times, and foreign masters have begun to make landfall on the eastern coast without a pilot. Luathin tells the Council that the approaches hold.
 
 :::secret
-[[place-telvaristone|The Telvari Stone]] answers Luathin, and he feels it working badly: steady for days together, then wrong, then steady again. He has told nobody, his own pilots least of all. He holds that a pilot who believes the channels can no longer be learned stops learning them, and that the corps is the one thing on the water still under his hand.
+[[place-telvaristone|The Thilvari Stone]] answers Luathin, and he feels it working badly: steady for days together, then wrong, then steady again. He has told nobody, his own pilots least of all. He holds that a pilot who believes the channels can no longer be learned stops learning them, and that the corps is the one thing on the water still under his hand.
 :::
 
 ## Psyche
@@ -108,11 +108,11 @@ He keeps the stone's flicker from the people whose lives depend on it, and he ha
 
 ## Plot Hooks
 
-1. _Telvari · Approaches — The Captain's Coin._ A foreign captain lying off [[place-telvari|Telvari]] has offered a pilot of [[affiliation-wardensapproaches|the Wardens]] coin for an earlier channel. Luathin wants the captain watched rather than turned away, to learn who told him a pilot could be bought.
-2. _Reithovani · Order — The Fisher's Child._ [[place-telvaristone|The Telvari Stone]] answers a fisher's child of [[place-reithovani|Reithovani]], and Luathin wants her brought to Telvari as a pilot's apprentice before the custodians of [[place-thalari|Thal-ari]] take her as a kaan-sili.
+1. _Thilvari · Approaches — The Captain's Coin._ A foreign captain lying off [[place-telvari|Thilvari]] has offered a pilot of [[affiliation-wardensapproaches|the Wardens]] coin for an earlier channel. Luathin wants the captain watched rather than turned away, to learn who told him a pilot could be bought.
+2. _Reithovani · Order — The Fisher's Child._ [[place-telvaristone|The Thilvari Stone]] answers a fisher's child of [[place-reithovani|Reithovani]], and Luathin wants her brought to Thilvari as a pilot's apprentice before the custodians of [[place-thalari|Thal-ari]] take her as a kaan-sili.
 
 :::secret
 
-1. _Telvari · Tending — Steady, Then Wrong._ Luathin wants someone with no place in the corps to sit with [[place-telvaristone|the Telvari Stone]] through a run of days and nights and keep a tally of the water beside it, so that he can learn whether the flicker he feels keeps any pattern.
+1. _Thilvari · Tending — Steady, Then Wrong._ Luathin wants someone with no place in the corps to sit with [[place-telvaristone|the Thilvari Stone]] through a run of days and nights and keep a tally of the water beside it, so that he can learn whether the flicker he feels keeps any pattern.
 
 :::

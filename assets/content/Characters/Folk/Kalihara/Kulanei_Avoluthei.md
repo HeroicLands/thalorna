@@ -88,7 +88,7 @@ None.
 
 - [[being-mahituatheil|Makithua Theiluori]]: the Eldest Factor of the House of Factors, whose trade brings the hulls Kulanei blames.
 - [[being-theimanukuom|Theimanu Kuomanei]]: the Keeper of the Failing Works, whose counters he will not let onto the crest.
-- [[being-arovaelthein|Arovail Theinuvail]]: the Elder of the Sílhari Circle, who wants one outsider let in.
+- [[being-arovaelthein|Arovail Theinuvail]]: the Elder of the Silkari Circle, who wants one outsider let in.
 
 ### Affiliations
 

@@ -18,7 +18,7 @@ data:
 
 The Bowl is the island's heart: a great bowl at its center, enclosed on every side by [[place-klhrring|the Ring]]. [[place-klhrlake|The Bowl Lake]] lies in it, and [[place-klhrmassif|the Massif]] stands in the lake as a mount.
 
-The oldest of the custodians' sanctuaries, [[place-veshvaan|Veshvaan]], stands on the Massif. Almost no foreigner has seen the Bowl.
+The oldest of the custodians' sanctuaries, [[place-veshvaan|Visvaan]], stands on the Massif. Almost no foreigner has seen the Bowl.
 
 ## See Also {#see-also}
 
@@ -37,10 +37,10 @@ The oldest of the custodians' sanctuaries, [[place-veshvaan|Veshvaan]], stands o
 [[place-klhrdpfrst|The Deep Forest]]
 : the forest of the western and northern Bowl
 
-[[place-veshvaan|Veshvaan]]
+[[place-veshvaan|Visvaan]]
 : the oldest sanctuary, on the Massif
 
-[[affiliation-tharivaan|Thári-vaan]]
+[[affiliation-tharivaan|Thari-vaan]]
 : the custodians and their sanctuaries
 
 [[place-mirthaan|The Sanctuary of Mirthaan]]

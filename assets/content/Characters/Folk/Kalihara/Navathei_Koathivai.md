@@ -3,7 +3,7 @@ shortcode: navateikoath
 name: {full: Navathei Koathivai, en: [Guild Master Navathei]}
 type: being
 subType: npc
-description: "The master of the Scribes' Guild of Vashurán, who grows rich on high fees from wealthy clients, discourages scribes from working for the poor, and means to end Ilumanei Naoliru's work outside his control."
+description: "The master of the Scribes' Guild of Vasuran, who grows rich on high fees from wealthy clients, discourages scribes from working for the poor, and means to end Ilumanei Naoliru's work outside his control."
 tags: [generated]
 data:
   icon: icon-person
@@ -43,13 +43,13 @@ Navathei Koathivai is a 56-year-old man who stands 5'9" tall with a heavy build.
 
 # Dossier {#dossier}
 
-**Age 56. Master of the Scribes' Guild. Wants every document sealed in Vashurán to pass through the guild, and Ilumanei Naoliru's work ended.**
+**Age 56. Master of the Scribes' Guild. Wants every document sealed in Vasuran to pass through the guild, and Ilumanei Naoliru's work ended.**
 
-Navathei Koathivai is the master of the [Scribes' Guild]{.name data-type="affiliation/guild"} of [[place-vashuran|Vashurán]], the Taruzelian captains' port on the eastern coast of [[affiliation-kalihara|Kalihara]]. He grows rich on high fees from wealthy clients and discourages scribes from working for the poor. The success of [[being-ilmnnlr|Ilumanei Naoliru]] outside his control is a standing rebuke to him, and he means to end it.
+Navathei Koathivai is the master of the [Scribes' Guild]{.name data-type="affiliation/guild"} of [[place-vashuran|Vasuran]], the Taruzelian captains' port on the eastern coast of [[affiliation-kalihara|Kalihara]]. He grows rich on high fees from wealthy clients and discourages scribes from working for the poor. The success of [[being-ilmnnlr|Ilumanei Naoliru]] outside his control is a standing rebuke to him, and he means to end it.
 
 ## Background
 
-He was born in Vashurán to a port household. In the ports a lineage name follows either parent's line, and Navathei carries his mother's: she came down to the coast from the [Koathivai]{.name data-type="affiliation/lineage"}, the lineage of the terrace town, and the spice of the terraces still comes down to Vashurán's quay. He has never been inland, and he speaks of the terraces as a merchant speaks of a supplier.
+He was born in Vasuran to a port household. In the ports a lineage name follows either parent's line, and Navathei carries his mother's: she came down to the coast from the [Koathivai]{.name data-type="affiliation/lineage"}, the lineage of the terrace town, and the spice of the terraces still comes down to Vasuran's quay. He has never been inland, and he speaks of the terraces as a merchant speaks of a supplier.
 
 He learned the scripts and the contract forms of the quay as an apprentice in the guild, and he rose in it by drawing up the documents that the Taruzelian houses and the settled foreign families trust. He keeps the guild's fees high and its members few, and a scribe who works for a porter or a boatman for less than the guild's fee does not work for the guild's clients again.
 
@@ -65,7 +65,7 @@ Navathei is smooth, vain and patient. He flatters a rich client and lectures a p
 
 ### Motivation
 
-He wants the guild's hold on Vashurán's documents complete, its fees paid, and Ilumanei's free school closed.
+He wants the guild's hold on Vasuran's documents complete, its fees paid, and Ilumanei's free school closed.
 
 ### Strengths
 
@@ -95,8 +95,8 @@ He cannot leave a rival alone, and his schemes against Ilumanei have put the gui
 
 ## Plot Hooks
 
-1. _Vashurán · Approaches — The Charge Before the Guild._ Navathei calls [[being-ilmnnlr|Ilumanei Naoliru]] before the guild of [[place-vashuran|Vashurán]] to answer a charge that his documents are unreliable, brought by a foreign merchant. Navathei wants a party to find witnesses to Ilumanei's errors before the hearing sits, and pays well for any that can be found.
-2. _Vashurán · Approaches — The Foreign Clients._ Ilumanei's school in [[place-vashuran|Vashurán]] takes in the children of settled foreign families as well as porters' children, and Navathei wants to learn which foreign houses are paying for it.
+1. _Vasuran · Approaches — The Charge Before the Guild._ Navathei calls [[being-ilmnnlr|Ilumanei Naoliru]] before the guild of [[place-vashuran|Vasuran]] to answer a charge that his documents are unreliable, brought by a foreign merchant. Navathei wants a party to find witnesses to Ilumanei's errors before the hearing sits, and pays well for any that can be found.
+2. _Vasuran · Approaches — The Foreign Clients._ Ilumanei's school in [[place-vashuran|Vasuran]] takes in the children of settled foreign families as well as porters' children, and Navathei wants to learn which foreign houses are paying for it.
 
 :::secret
 

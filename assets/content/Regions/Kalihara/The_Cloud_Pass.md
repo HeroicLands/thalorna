@@ -30,7 +30,7 @@ The Cloud Pass is the one way an outsider is ever brought inland. The custodians
 
 ## What Is Seen from It
 
-Most days the crest shows nothing but cloud. On a clear morning in the dry months, the ridges fall away eastward under unbroken canopy to the coast, the harbor of Ilovanu and the sea as far as the reefs off [[place-telvari|Telvari]]. Westward the whole Bowl opens below: the terraces stepping down to [[place-klhrlake|the lake]], and [[place-klhrmassif|the Massif]] standing in the water. Herds of [[being-cldgt|Cloud Goats]] keep to the cliffs on either side of the notch.
+Most days the crest shows nothing but cloud. On a clear morning in the dry months, the ridges fall away eastward under unbroken canopy to the coast, the harbor of Ilovanu and the sea as far as the reefs off [[place-telvari|Thilvari]]. Westward the whole Bowl opens below: the terraces stepping down to [[place-klhrlake|the lake]], and [[place-klhrmassif|the Massif]] standing in the water. Herds of [[being-cldgt|Cloud Goats]] keep to the cliffs on either side of the notch.
 
 ## The Cost of Crossing
 
@@ -40,7 +40,7 @@ The last coastal valley lies directly behind Ilovanu. From it the climb to the c
 
 The wind-stone at the crest is one of the two on the Ring that work badly. It looks as it always has, and the Avoluthei say it is well, and say it often, while the terraces beneath the inner face have had a dry [Wet-Turn]{.name data-type="lore/calendar"}. The custodians of Mirthaan tend it by the procedure as it was handed down. The lineage lays the failing at the door of the port below, whose foreign hulls, it holds, have drawn it in, and keeps the gate shut a little longer each year.
 
-The road joins the two parties to that quarrel. Ilovanu and [[affiliation-housefactors|the House of Factors]] want more hulls, and the Avoluthei want fewer. [[affiliation-silharicircle|The Sílhari Circle]] holds that the principles behind the works must be sought abroad and, if it comes to that, one outsider let in. An outsider comes inland only blindfolded over this pass, on the custodians' leave, and the lineage that would walk him is the one closing its gate.
+The road joins the two parties to that quarrel. Ilovanu and [[affiliation-housefactors|the House of Factors]] want more hulls, and the Avoluthei want fewer. [[affiliation-silharicircle|The Silkari Circle]] holds that the principles behind the works must be sought abroad and, if it comes to that, one outsider let in. An outsider comes inland only blindfolded over this pass, on the custodians' leave, and the lineage that would walk him is the one closing its gate.
 
 ## See Also {#see-also}
 

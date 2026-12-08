@@ -86,7 +86,7 @@ He reads every drifting stone as the next white one, and he has been wrong in bo
 
 ### Companions
 
-- [[being-arovaelthein|Arovail Theinuvail]]: the Elder of the Sílhari Circle, the one custodian of rank who walks up to Kuomithei to ask what the count says.
+- [[being-arovaelthein|Arovail Theinuvail]]: the Elder of the Silkari Circle, the one custodian of rank who walks up to Kuomithei to ask what the count says.
 
 ### Patrons
 
@@ -101,7 +101,7 @@ None.
 - **[[affiliation-keepershouse|The Keeper's House]]**: Theimanu is a Custodian of a Dark Work and holds the House as Keeper of the Failing Works.
 - **[[affiliation-thuari|Thuari]]**: he sits with the assembly as its Voice of the Works, and when it hears the crest walls he is heard first, with the count of the crest's white stones, which the delegates asking for labor would rather leave out.
 - **[[affiliation-kalihara|Kalihara]]**: he stands as an Ithakan and holds the office of Keeper of the Failing Works.
-- **[[affiliation-tharivaan|Thári-vaan]]**: he is a kaan-vaar.
+- **[[affiliation-tharivaan|Thari-vaan]]**: he is a kaan-vaar.
 
 ## Plot Hooks
 

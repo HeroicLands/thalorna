@@ -3,7 +3,7 @@ shortcode: klhrlakerise
 name: {full: The Rising of the Lake, en: [The Trembling Ring]}
 type: lore
 subType: history
-description: "From about 670 AF the Bowl Lake rises above the marks the Kuithori read at the head of the Gap, and by about 692 it covers the lowest terraces of Koathivai; the Ring trembles during Veshvaan's Tenth-Year Walk of about 710, the first tremor in all the archive's length, and again during the Walk of about 719."
+description: "From about 670 AF the Bowl Lake rises above the marks the Kuithori read at the head of the Gap, and by about 692 it covers the lowest terraces of Koathivai; the Ring trembles during Visvaan's Tenth-Year Walk of about 710, the first tremor in all the archive's length, and again during the Walk of about 719."
 tags: [history, kalihara]
 data:
   culture: kaliharanclt
@@ -57,7 +57,7 @@ data:
       depth: region
       sources: [place-klhrring, place-veshvaan, place-itharisari, place-sulvaan]
       summary: >-
-        During Veshvaan's Tenth-Year Walk the Ring trembles, and everyone on the Walk feels it. Nothing falls, and Ithari-sari, where the Walk ends, does not change. Veshvaan's archive, which keeps the whole count of years, records no tremor in all its length before it.
+        During Visvaan's Tenth-Year Walk the Ring trembles, and everyone on the Walk feels it. Nothing falls, and Ithari-sari, where the Walk ends, does not change. Visvaan's archive, which keeps the whole count of years, records no tremor in all its length before it.
       standing: attested
       where:
         locus: [place-klhrring]
@@ -85,7 +85,7 @@ data:
       unresolved: [whether a third Walk will feel it]
 ---
 
-The Bowl is the quiet country of [[affiliation-kalihara|Kalihara]]: a lake that keeps its level, a mount in the middle of it, and a ring of mountains that the custodians hold [[place-sulvaan|the Warm]] keeps asleep. **The Rising of the Lake** is the half-century in which both are shaken. The lake climbs over the marks the Kuithori read on the gorge wall, and then the Ring trembles for the first time in Veshvaan's record.
+The Bowl is the quiet country of [[affiliation-kalihara|Kalihara]]: a lake that keeps its level, a mount in the middle of it, and a ring of mountains that the custodians hold [[place-sulvaan|the Warm]] keeps asleep. **The Rising of the Lake** is the half-century in which both are shaken. The lake climbs over the marks the Kuithori read on the gorge wall, and then the Ring trembles for the first time in Visvaan's record.
 
 ## The Lake Over the Marks
 
@@ -95,7 +95,7 @@ By about 692 the lake covers the lowest terraces of [[place-koathevoi|Koathivai]
 
 ## The First Tremor
 
-In about 710 AF, during the [Tenth-Year Walk]{.name data-type="lore/custom"} of [[place-veshvaan|Veshvaan]]'s senior custodians, [[place-klhrring|the Ring]] trembles. Everyone on the Walk feels it, and nothing falls. The Walk ends as every Walk does, with the last tending on [[place-itharisari|Ithari-sari]], and the floor is as it always was. Veshvaan's archive, which keeps the whole count of years from the teachers' departure, enters its first tremor.
+In about 710 AF, during the [Tenth-Year Walk]{.name data-type="lore/custom"} of [[place-veshvaan|Visvaan]]'s senior custodians, [[place-klhrring|the Ring]] trembles. Everyone on the Walk feels it, and nothing falls. The Walk ends as every Walk does, with the last tending on [[place-itharisari|Ithari-sari]], and the floor is as it always was. Visvaan's archive, which keeps the whole count of years from the teachers' departure, enters its first tremor.
 
 ## The Second Tremor
 
@@ -103,7 +103,7 @@ In about 719 AF the Ring trembles again, during the Tenth-Year Walk of [[place-m
 
 :::secret
 
-The Bearer of the Crisis reads the Warm's Rod cooler than the oldest account of the Warm in Veshvaan's archive, and has told nobody. A kaan-sili's drawing of the Warm's warm patches, made last year, shows them smaller than the archive's oldest drawing. The Warm answers a boatman of the Marivoal, who feels it working as it always has. Nothing on the summit decides between them, and nothing shows that the tremors follow from the Warm at all.
+The Bearer of the Crisis reads the Warm's Rod cooler than the oldest account of the Warm in Visvaan's archive, and has told nobody. A kaan-sili's drawing of the Warm's warm patches, made last year, shows them smaller than the archive's oldest drawing. The Warm answers a boatman of the Marivoal, who feels it working as it always has. Nothing on the summit decides between them, and nothing shows that the tremors follow from the Warm at all.
 
 :::
 

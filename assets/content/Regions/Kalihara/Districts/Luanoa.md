@@ -86,7 +86,7 @@ data:
       holder: its households
       population: {actual: 9500}
       market: regional
-      notes: "The market of the mangrove coast and the reefs toward Telvari's approaches; the turtle-beach lineages keep their count of the nesting turtles here."
+      notes: "The market of the mangrove coast and the reefs toward Thilvari's approaches; the turtle-beach lineages keep their count of the nesting turtles here."
     - settlement: Malokaan
       polity: affiliation-luanoa
       location: place-kaliharargn
@@ -327,9 +327,9 @@ sohl: {system: {commonSkills: [kalihrlng, valtarlng]}}
 
 ## Overview {#overview}
 
-Luanoa (_luanoa_, "the dawn shore") is one of the six districts of [[affiliation-kalihara|Kalihara]], and the most thickly settled country of the coast. It is the east coast outside [[place-klhrring|the Ring]]: the hills behind [[place-ilovanu|Ilovanu]] and the outer foot of [[place-klhrcldpss|the Cloud Pass]], the river valleys north past [[place-nalurithan|Nalurithan]], and the mangrove coast south toward the approaches of [[place-telvari|Telvari]]. Its valleys are the broadest on the island, terraced on volcanic soil up to the ridgelines, and its shore is reef, river mouth, mangrove and turtle beach.
+Luanoa (_luanoa_, "the dawn shore") is one of the six districts of [[affiliation-kalihara|Kalihara]], and the most thickly settled country of the coast. It is the east coast outside [[place-klhrring|the Ring]]: the hills behind [[place-ilovanu|Ilovanu]] and the outer foot of [[place-klhrcldpss|the Cloud Pass]], the river valleys north past [[place-nalurithan|Nalurithan]], and the mangrove coast south toward the approaches of [[place-telvari|Thilvari]]. Its valleys are the broadest on the island, terraced on volcanic soil up to the ridgelines, and its shore is reef, river mouth, mangrove and turtle beach.
 
-The district is its villages. Lineage villages hold its rivers, reefs and terraces, six market towns serve them, and hamlets and farms lie around every town. Its assembly meets in the market hall of [[place-manoroa|Manoroa]]. The ports stand inside its country and outside the district: Ilovanu, Nalurithan and Telvari run under the structure of their own that the ports keep, send no delegates, and deal with the district's towns as neighbors.
+The district is its villages. Lineage villages hold its rivers, reefs and terraces, six market towns serve them, and hamlets and farms lie around every town. Its assembly meets in the market hall of [[place-manoroa|Manoroa]]. The ports stand inside its country and outside the district: Ilovanu, Nalurithan and Thilvari run under the structure of their own that the ports keep, send no delegates, and deal with the district's towns as neighbors.
 
 ## The Assembly {#how-it-is-ruled}
 
@@ -362,7 +362,7 @@ Each market town is larger than any village and belongs to no lineage; its house
 : south of Ilovanu, the coasters' town, where the island's own coasting boats are laid down and the boat lineages trade their catch; the market of Reithovani and of [Thavurithei]{.name data-type="place/settlement"}
 
 [Nalivei]{.name data-type="place/settlement"}
-: the market of the mangrove coast and the reefs toward Telvari's approaches, where the turtle-beach lineages keep their count of the nesting turtles; the market of Vailukoa
+: the market of the mangrove coast and the reefs toward Thilvari's approaches, where the turtle-beach lineages keep their count of the nesting turtles; the market of Vailukoa
 
 [Malokaan]{.name data-type="place/settlement"}
 : the cloth town of the eastern shore, where bark cloth is beaten and the vine-and-coral dye of the reef villages is worked
@@ -388,7 +388,7 @@ Luanoa is [[affiliation-kalihara|Kalihara]]'s and answers to the Council through
 [[place-manoroa|Manoroa]] and [[place-sorinei|Sorinei]]
 : the district's seat and its gem market
 
-[[place-ilovanu|Ilovanu]], [[place-nalurithan|Nalurithan]] and [[place-telvari|Telvari]]
+[[place-ilovanu|Ilovanu]], [[place-nalurithan|Nalurithan]] and [[place-telvari|Thilvari]]
 : the ports inside its country
 
 [[place-reithovani|Reithovani]] and [[place-vaelukoa|Vailukoa]]

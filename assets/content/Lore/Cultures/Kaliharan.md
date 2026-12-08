@@ -10,7 +10,7 @@ data:
   lang: kali
   glossary:
     - name: "Ithakan"
-      definition: '"Keepers of What Was Left": the custodians of the Ithari works and of Thári-vaan'
+      definition: '"Keepers of What Was Left": the custodians of the Ithari works and of Thari-vaan'
       common: true
     - name: "kaan-sili"
       definition: '"One who watches": a custodian in training, apprenticed at a sanctuary from childhood'
@@ -24,7 +24,7 @@ data:
     - name: "silkan"
       definition: '"Clear-seer of the keepers": one of the dozen custodians who coordinate custodial practice across the island'
       common: true
-    - name: "sílhari"
+    - name: "silkari"
       definition: '"Clear looking": the daily habit of attentive watching every Kaliharan keeps'
       common: true
     - name: "vaan-ari"
@@ -80,7 +80,7 @@ There are two kinds of Kaliharan and they are not much alike. The Kaliharan of t
 
 ## The Living Whole
 
-Kaliharan spirituality is not a religion in any sense an Ankarian theologian would recognize. There are no gods, no deities who answer prayers or grant blessings or require sacrifice, no afterlife, and no reward or punishment beyond death. There is [[affiliation-tharivaan|Thári-vaan]]—the Living Whole.
+Kaliharan spirituality is not a religion in any sense an Ankarian theologian would recognize. There are no gods, no deities who answer prayers or grant blessings or require sacrifice, no afterlife, and no reward or punishment beyond death. There is [[affiliation-tharivaan|Thari-vaan]]—the Living Whole.
 
 All things are connected: the canopy and the reef, the volcanic soil and the monsoon, the village and the birds that nest in its gardens, and the health of any part affects every other part. To a Kaliharan this is neither metaphor nor doctrine but observed fact, confirmed, as Kaliharans count it, by nearly a hundred centuries of very careful attention to a single island ecosystem; the suggestion that it is a matter of faith does not translate.
 
@@ -96,19 +96,19 @@ The Kaliharan value most attention, exactness and patience. They value least has
 
 ## The Man Admired
 
-[[being-ilmnnlr|Ilumanei Naoliru]], the scribe of [[place-vashuran|Vashurán]], is the Kaliharan who keeps the record and keeps it for everyone. He was born in a poor street behind the quay, the son of a dock worker and a laundress, and his parents spent what they could to put him through a temple school, where he mastered five scripts. He was apprenticed at twelve to a master scribe, who tore up whole pages for a single faulty letter, and he rose to the [[affiliation-wardensapproaches|High Registry of Kalihara]] at the wardens' hall in [[place-ilovanu|Ilovanu]], where he recorded the contracts, marriages and debts of the four ports. He left the Registry to work for himself, in a disused temple archive in Vashurán, where porters, boatmen and settled foreign families alike have their documents drawn up, witnessed and sealed. He teaches young people the craft in the evenings and refuses any post that would oblige him to favor the rich.
+[[being-ilmnnlr|Ilumanei Naoliru]], the scribe of [[place-vashuran|Vasuran]], is the Kaliharan who keeps the record and keeps it for everyone. He was born in a poor street behind the quay, the son of a dock worker and a laundress, and his parents spent what they could to put him through a temple school, where he mastered five scripts. He was apprenticed at twelve to a master scribe, who tore up whole pages for a single faulty letter, and he rose to the [[affiliation-wardensapproaches|High Registry of Kalihara]] at the wardens' hall in [[place-ilovanu|Ilovanu]], where he recorded the contracts, marriages and debts of the four ports. He left the Registry to work for himself, in a disused temple archive in Vasuran, where porters, boatmen and settled foreign families alike have their documents drawn up, witnessed and sealed. He teaches young people the craft in the evenings and refuses any post that would oblige him to favor the rich.
 
 The Kaliharans admire in him the habit their whole practice rests on: a thing observed and set down exactly, for whoever needs it, in a hand that does not change. He does for a port what a household's memory does for a household. His cost is a stubbornness that others read as softness. Once he has decided what is fair, he will not move, and the great merchants think him presumptuous for treating a porter's contract with the care they claim for their own.
 
 ## The Woman Admired
 
-[[being-olvlthlr|Olivail Ithaluor]], the astrologer of [[place-telvari|Telvari]], is the Kaliharan who watches the longest. She was born to a merchant family in Ilovanu and wept at a conjunction over the harbor when she was ten. At fifteen she ran away to the pilots' islet of Telvari, where she learned the practical astronomy of tides and navigation from the old keeper of its observatory. Foreign factors now have their voyages charted by her, and her name has crossed the water. She is close to finishing an atlas of the heavens for the two centuries to come, and she has seen the sky depart from the patterns she has trusted all her life.
+[[being-olvlthlr|Olivail Ithaluor]], the astrologer of [[place-telvari|Thilvari]], is the Kaliharan who watches the longest. She was born to a merchant family in Ilovanu and wept at a conjunction over the harbor when she was ten. At fifteen she ran away to the pilots' islet of Thilvari, where she learned the practical astronomy of tides and navigation from the old keeper of its observatory. Foreign factors now have their voyages charted by her, and her name has crossed the water. She is close to finishing an atlas of the heavens for the two centuries to come, and she has seen the sky depart from the patterns she has trusted all her life.
 
 The Kaliharans admire in her the discipline of looking and the honesty of saying so. She will not shade a reading to suit a patron. She is hard to know, seldom speaks first and answers a question with startling literalness, which is the Kaliharan manner taken to its limit. Ilumanei keeps the record that others can use, and Olivail keeps the watch that finds out what the record must say. Her cost is what the looking shows. The sky is departing from its pattern, and a woman who will not shade a reading has no way to soften this one.
 
 ## What the Island Keeps
 
-A Kaliharan can point to the things that hold the practice in place. **The sílhari account** is the record of its own corner that every Kaliharan begins to hold at six or seven and adds to for life, kept by memory and recited to the household. **The keepers' threads** (_kaan-sari-val_), the plaited palm-fiber cords a custodian receives at elevation, encode the line of teachers back to a founding custodian, and they are buried with their wearer. **The first records**, the carved slabs and inscribed plaques of the deepest sanctuary archives, bear a few of the island's first stone marks, each a sign that calls up, for a keeper who knows it, what the people were taught and the keepers hold in memory. **The dead held stones**, the bone-white pieces taken from cracked works or given up by a lineage when its work died, are kept at every sanctuary as samples of what becomes of the substance after a work ends.
+A Kaliharan can point to the things that hold the practice in place. **The silkari account** is the record of its own corner that every Kaliharan begins to hold at six or seven and adds to for life, kept by memory and recited to the household. **The keepers' threads** (_kaan-sari-val_), the plaited palm-fiber cords a custodian receives at elevation, encode the line of teachers back to a founding custodian, and they are buried with their wearer. **The first records**, the carved slabs and inscribed plaques of the deepest sanctuary archives, bear a few of the island's first stone marks, each a sign that calls up, for a keeper who knows it, what the people were taught and the keepers hold in memory. **The dead held stones**, the bone-white pieces taken from cracked works or given up by a lineage when its work died, are kept at every sanctuary as samples of what becomes of the substance after a work ends.
 
 Beyond all of these stand the works themselves. They range from the great installations of the highlands to the small tending-stones a village keeps, and they are not sacred in the sense of being set apart. They are tended like an orchard.
 
@@ -122,14 +122,14 @@ Kalihara has no singers and no tellers by trade. Every Kaliharan recites, and th
 
 - [[lore-whatwasgiven|The Account of What Was Given]] is the first account a child of the interior hears, said by the eldest woman of the house at Dry-Turn before the child is given an account of her own: the people the island's record says its teachers found, what they gave without a word, and the morning the island woke to their absence. Its refrain is the line every Kaliharan of the interior knows: "It was not said. It was known."
 - [[lore-kalithread|The Saying of the Thread]] is a custodian's line said knot by knot as her keepers' thread is tied at her wrist, back to the keeper who received more in the night and in the morning had nobody to give it back to.
-- [[lore-handingaccount|The Handing of the Account]] is a dead woman's sílhari account said through by her daughter at the first Deepwater after the death, sixty years of one terrace that the lake has risen over.
+- [[lore-handingaccount|The Handing of the Account]] is a dead woman's silkari account said through by her daughter at the first Deepwater after the death, sixty years of one terrace that the lake has risen over.
 - [[lore-springtending|The Dawn Tending at the Spring]] is the sequence a kaan-vaar says over a spring-stone in the hour before sunrise, with its old words, the lines said of the water whatever the water is doing, and the close the village hears once, at a Last Tending.
 - [[lore-holdingbend|The Holding at the River Bend]] is an agreement held by a Vaarnei, between an Elder whom nothing answers and the bondservant her lineage's stone answers, and the dispute over the one word she chose.
 - [[lore-factortwice|The Factor Who Asked Twice]] is the quay tale Ilovanu tells a newcomer on the first evening, of the factor from Helionis who asked one question twice and then sat down and watched.
 
 ## Tending, Looking and Holding
 
-An ordinary Kaliharan keeps the three observances. _[Sílhari]{.name data-type="lore/custom"}_ is the daily looking: a few minutes at dawn at the insects in a garden, an hour at dusk at a flock returning, one full day a season at a stretch of forest or shore. _[Vaan-ari]{.name data-type="lore/custom"}_ is the tending of the part that is one's own, whether it is a household garden, a grove, a reef or a terrace a lineage has worked for thirty generations. _[Kaan-vaar]{.name data-type="lore/custom"}_ is the holding of inherited practice by exact repetition, careful teaching and refusal of improvisation where it matters. Nobody prays and nobody makes an offering.
+An ordinary Kaliharan keeps the three observances. _[Silkari]{.name data-type="lore/custom"}_ is the daily looking: a few minutes at dawn at the insects in a garden, an hour at dusk at a flock returning, one full day a season at a stretch of forest or shore. _[Vaan-ari]{.name data-type="lore/custom"}_ is the tending of the part that is one's own, whether it is a household garden, a grove, a reef or a terrace a lineage has worked for thirty generations. _[Kaan-vaar]{.name data-type="lore/custom"}_ is the holding of inherited practice by exact repetition, careful teaching and refusal of improvisation where it matters. Nobody prays and nobody makes an offering.
 
 The [[affiliation-tharivaan#the-ithakan|Ithakan]] carry the same observances to the works. A custodian, trained from childhood in ecology, seasonal cycles, agriculture and the care of the ancient structures, performs [The Dawn Tending]{.name data-type="lore/custom"} in every weather: the hour before sunrise, a walk around a structure's perimeter, a sequence of words of which half the meaning is lost, a hand laid on its surface in a fixed order.
 
@@ -143,7 +143,7 @@ The works are failing, and what the failing has begun to do is scramble the answ
 
 ## The Turnings of the Year
 
-The island's year has four turnings of the monsoon, and each is a quiet, widely observed rhythm and not a festival. [[lore-walksreckon|Dry-Turn]] ends the wet season. Households clean their thresholds and recite the year's rainfall in the evenings, and children are given their first account to hold at six or seven. [Stillwater]{.name data-type="lore/calendar"} is the mid-dry month, the occasion of [The Tenth-Year Walk]{.name data-type="lore/custom"} and the long survey days: custodians walk the full circuit of a region's works, and every Kaliharan spends the daylight in silent observation of a particular place, looking properly while the light is good. [Wet-Turn]{.name data-type="lore/calendar"} is the return of the rains, and each Kaliharan spends the week after the first rain visiting the households whose tending borders their own, to compare observations and coordinate the season's work. The custodians visit households in rotation in the same week. [Deepwater]{.name data-type="lore/calendar"} is the heart of the wet season and the most inward. Households keep to their own thresholds and spend the time reciting the household's accounts so that none drifts, teaching children the names of plants and reviewing the lineage's records. Years are counted in Tenth-Year Walks at each sanctuary, with the count since the departure kept at [[place-veshvaan|Veshvaan]].
+The island's year has four turnings of the monsoon, and each is a quiet, widely observed rhythm and not a festival. [[lore-walksreckon|Dry-Turn]] ends the wet season. Households clean their thresholds and recite the year's rainfall in the evenings, and children are given their first account to hold at six or seven. [Stillwater]{.name data-type="lore/calendar"} is the mid-dry month, the occasion of [The Tenth-Year Walk]{.name data-type="lore/custom"} and the long survey days: custodians walk the full circuit of a region's works, and every Kaliharan spends the daylight in silent observation of a particular place, looking properly while the light is good. [Wet-Turn]{.name data-type="lore/calendar"} is the return of the rains, and each Kaliharan spends the week after the first rain visiting the households whose tending borders their own, to compare observations and coordinate the season's work. The custodians visit households in rotation in the same week. [Deepwater]{.name data-type="lore/calendar"} is the heart of the wet season and the most inward. Households keep to their own thresholds and spend the time reciting the household's accounts so that none drifts, teaching children the names of plants and reviewing the lineage's records. Years are counted in Tenth-Year Walks at each sanctuary, with the count since the departure kept at [[place-veshvaan|Visvaan]].
 
 Each is for something concrete. Dry-Turn is for beginnings, Stillwater for the looking, Wet-Turn for the neighbors and Deepwater for the record. Long spans are counted in Walks, a Walk being the decade between Tenth-Year Walks, so a Kaliharan dates a childhood or a long tending by the Walk it began in.
 
@@ -173,7 +173,7 @@ You will hear a Kaliharan woman called _Koaluithei_ in the market and _Luithei_ 
 
 ## The Ports
 
-[[place-ilovanu|Ilovanu]] and the smaller settlements at [[place-vashuran|Vashurán]], [[place-nalurithan|Nalurithan]] and [[place-telvari|Telvari]] are where the two worlds touch. Centuries of contact with Ankarian, [[lore-taruzelianclt|Taruzelian]] and [[lore-vedyariclt|Vedyaran]] merchants have left them cosmopolitan: mixed populations, mixed marriages, and well-kept temples of the faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] serving foreign traders, long-settled immigrant families, and Kaliharans who have chosen the cosmopolitan zone over the interior.
+[[place-ilovanu|Ilovanu]] and the smaller settlements at [[place-vashuran|Vasuran]], [[place-nalurithan|Nalurithan]] and [[place-telvari|Thilvari]] are where the two worlds touch. Centuries of contact with Ankarian, [[lore-taruzelianclt|Taruzelian]] and [[lore-vedyariclt|Vedyaran]] merchants have left them cosmopolitan: mixed populations, mixed marriages, and well-kept temples of the faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] serving foreign traders, long-settled immigrant families, and Kaliharans who have chosen the cosmopolitan zone over the interior.
 
 A port Kaliharan is not a lesser Kaliharan and is not treated as one. He is understood to be doing necessary work at the boundary, and the interior's distance from him is philosophical and not contemptuous. He is also almost never admitted inland, and both he and the custodians know it, and it is not discussed.
 
@@ -185,7 +185,7 @@ The belief reaches ethics, property and burial. A Kaliharan hands the tended par
 
 ## Reaching the Dead
 
-The living cannot affect the dead, and the dead do not reach the living. There is nothing to ask for. The dead are in the Whole, as the living are, and the part they tended is tended by someone else. What a Kaliharan can do for a person who has died is keep their account in the household's recitation and keep their part in order, and the cost is the tending itself. At the first Deepwater after a death the one who holds the dead person's part says the account through in the dead person's words, adding nothing, and closes it on an entry of her own, which ends, as every day's looking ends, "Tomorrow, at the same hour." Thári-vaan is not ancestor veneration and does not become one. In the ports a Kaliharan who follows one of the Aureldian faiths may have priests of the [[affiliation-selmoros|Faith of Sélmoros]] attend his dying, and the interior neither forbids nor shares it.
+The living cannot affect the dead, and the dead do not reach the living. There is nothing to ask for. The dead are in the Whole, as the living are, and the part they tended is tended by someone else. What a Kaliharan can do for a person who has died is keep their account in the household's recitation and keep their part in order, and the cost is the tending itself. At the first Deepwater after a death the one who holds the dead person's part says the account through in the dead person's words, adding nothing, and closes it on an entry of her own, which ends, as every day's looking ends, "Tomorrow, at the same hour." Thari-vaan is not ancestor veneration and does not become one. In the ports a Kaliharan who follows one of the Aureldian faiths may have priests of the [[affiliation-selmoros|Faith of Sélmoros]] attend his dying, and the interior neither forbids nor shares it.
 
 ## What a Person Owes
 
@@ -231,7 +231,7 @@ The silkan who carry the count of failures speak of it to no one outside their r
 [[affiliation-kalihara|Kalihara]]
 : the polity, its councils and its wardens
 
-[[affiliation-tharivaan|Thári-vaan]]
+[[affiliation-tharivaan|Thari-vaan]]
 : the Living Whole and what it asks
 
 [[place-ilovanu|Ilovanu]]

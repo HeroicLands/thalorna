@@ -3,7 +3,7 @@ shortcode: apprchshold
 name: {full: The Approaches Hold}
 type: scenario
 subType: campaign
-description: "The campaign frame for Kalihara, from the pilots' islet of Telvari to the Gap, the crest and the Massif, while the Telvari Stone runs badly, foreign hulls begin to land without a pilot, and every body on the island wants something different from a failing it cannot mend."
+description: "The campaign frame for Kalihara, from the pilots' islet of Thilvari to the Gap, the crest and the Massif, while the Thilvari Stone runs badly, foreign hulls begin to land without a pilot, and every body on the island wants something different from a failing it cannot mend."
 tags: [gm]
 data:
   parents: []
@@ -53,17 +53,17 @@ data:
   packFolder: adventureskalihara
 ---
 
-[[affiliation-kalihara|Kalihara]] has never had a war and has faced inward, by its own count, for nearly a hundred centuries, and the works it inherited are failing in front of it. Every lineage whose stone has gone white sees it go, and every pilot who recuts a tally-cord feels the water change under the boat. This frame runs from the day a foreign hull lies off [[place-telvari|Telvari]] and no pilot comes, through the quay at [[place-ilovanu|Ilovanu]], the gate of [[place-klhrcldpss|The Cloud Pass]], the lake at [[place-klhrkthrgap|The Kuithori Gap]], the crest at [[place-kuomethei|Kuomithei]] and the sanctuary on [[place-klhrmassif|The Massif]], to the season the Council must decide what it tells the island and the world. Nothing in it mends a work, and every body on the island wants something different from the failing.
+[[affiliation-kalihara|Kalihara]] has never had a war and has faced inward, by its own count, for nearly a hundred centuries, and the works it inherited are failing in front of it. Every lineage whose stone has gone white sees it go, and every pilot who recuts a tally-cord feels the water change under the boat. This frame runs from the day a foreign hull lies off [[place-telvari|Thilvari]] and no pilot comes, through the quay at [[place-ilovanu|Ilovanu]], the gate of [[place-klhrcldpss|The Cloud Pass]], the lake at [[place-klhrkthrgap|The Kuithori Gap]], the crest at [[place-kuomethei|Kuomithei]] and the sanctuary on [[place-klhrmassif|The Massif]], to the season the Council must decide what it tells the island and the world. Nothing in it mends a work, and every body on the island wants something different from the failing.
 
 ## The Situation and the Stakes {#the-situation}
 
-**The door.** Every foreign ship heaves to off Telvari and waits for a pilot of [[affiliation-wardensapproaches|The Wardens of the Approaches]], because near the current-stones the currents set across the wind and run wrong for anyone who does not know them. [[place-telvaristone|The Telvari Stone]], the greatest of them, stands on the far side of the pilots' islet, and no foreigner has seen it. The current-stones have run intermittently for a generation. A channel that held for a year sets differently in the next, a pilot lost a ship in a channel she had taken a hundred times, and foreign masters have begun to make landfall on the eastern coast without a pilot.
+**The door.** Every foreign ship heaves to off Thilvari and waits for a pilot of [[affiliation-wardensapproaches|The Wardens of the Approaches]], because near the current-stones the currents set across the wind and run wrong for anyone who does not know them. [[place-telvaristone|The Thilvari Stone]], the greatest of them, stands on the far side of the pilots' islet, and no foreigner has seen it. The current-stones have run intermittently for a generation. A channel that held for a year sets differently in the next, a pilot lost a ship in a channel she had taken a hundred times, and foreign masters have begun to make landfall on the eastern coast without a pilot.
 
 **The quay.** [[affiliation-housefactors|The House of Factors]] wants more hulls and lower pilot fees, and every hull that comes in unpiloted is its argument that the approaches open of themselves. The Wardens give the House neither, and the quarrel runs through letters, prices and the Harbor-Warden's register.
 
 **The interior.** Inside [[place-klhrring|The Ring]], the lake has risen over the lowest terraces of [[place-koathevoi|Koathivai]], and the work at the head of the Gap, which the custodians hold keeps the lake to its level, is gray and gives under the hand as it always has. The [Wet-Turn]{.name data-type="lore/calendar"} falls less evenly than the oldest accounts describe. Village works have gone white across the island, and a village whose stone is white keeps its people and is reckoned poorer by the lineages round it.
 
-**The custodians.** The [Ithakan]{.name data-type="affiliation/order"} keep the procedures to the letter and know the procedures and not the principles. [[affiliation-silharicircle|The Sílhari Circle]] holds that kaan-vaar has failed and that the principles must be sought, abroad if need be, and its Elders say so in the Council, where they are heard with courtesy and answered with silence. The Keeper of the Failing Works keeps the count of the island's white works at Kuomithei.
+**The custodians.** The [Ithakan]{.name data-type="affiliation/order"} keep the procedures to the letter and know the procedures and not the principles. [[affiliation-silharicircle|The Silkari Circle]] holds that kaan-vaar has failed and that the principles must be sought, abroad if need be, and its Elders say so in the Council, where they are heard with courtesy and answered with silence. The Keeper of the Failing Works keeps the count of the island's white works at Kuomithei.
 
 **The Council.** [[affiliation-councilisland|The Council of the Island]] sits at Ilovanu and decides, above everything else, what outsiders may be told. The Speaker for the Island alone treats with a foreign power, and she has a question to put abroad that she cannot ask without saying why.
 
@@ -78,7 +78,7 @@ The stakes are what the Council tells the island and the quay, whether the door 
 : Elder of the lineage that keeps the Council's record at [[place-ithorianu|Ithorinu]], the one Kaliharan who may answer a foreign power. She wants to send an Envoy abroad with a question and no admission.
 
 [[being-luathenvaeluk|Luathin Vailukoa]], the Warden of the Approaches
-: A master pilot of [[place-vaelukoa|Vailukoa]] who keeps the watch from Telvari, loyal to his pilots past reason. He tells the Council that the approaches hold.
+: A master pilot of [[place-vaelukoa|Vailukoa]] who keeps the watch from Thilvari, loyal to his pilots past reason. He tells the Council that the approaches hold.
 
 [[being-ithovalimarth|Ithovali Marithoa]], the Harbor-Warden of Ilovanu
 : A master pilot who keeps the principal anchorage open to foreign hulls, decides what a foreigner may see from it, and counts the ships that reach the coast without a pilot.
@@ -89,7 +89,7 @@ The stakes are what the Council tells the island and the quay, whether the door 
 [[being-mahituatheil|Makithua Theiluori]], the Eldest Factor
 : The Eldest Factor of the House of Factors, who reckons every foreign hull that reaches the coast without a pilot good news for the quay.
 
-[[being-arovaelthein|Arovail Theinuvail]], Elder of the Sílhari Circle
+[[being-arovaelthein|Arovail Theinuvail]], Elder of the Silkari Circle
 : A kaan-thari of [[place-thalari|The Sanctuary of Thal-ari]] who convenes the circle in small company and decides who reads which slab and who goes abroad.
 
 [[being-kulaneiavolut|Kulanei Avoluthei]], Elder of the Avoluthei
@@ -108,7 +108,7 @@ The stakes are what the Council tells the island and the quay, whether the door 
 : A custodian whose wind-stone went white, who keeps the count of the island's white works at Kuomithei and wants something left to tend.
 
 [[being-reivanokoamn|Reivano Koamanei]], the Bearer of the Crisis
-: A silkan of [[place-veshvaan|The Sanctuary of Veshvaan]] who carries [[miscgear-warmsrod|The Warm's Rod]], tends [[place-sulvaan|The Warm]] with the other silkan, sits in the Council for it, and answers every question about it with the procedure.
+: A silkan of [[place-veshvaan|The Sanctuary of Visvaan]] who carries [[miscgear-warmsrod|The Warm's Rod]], tends [[place-sulvaan|The Warm]] with the other silkan, sits in the Council for it, and answers every question about it with the procedure.
 
 [[being-kuethanireith|Kuithani Reithovani]], the kaan-vaar of a white stone
 : The custodian of [[place-reithovani|Reithovani]], whose fishing-stone has gone white and whose village will not say what she did over it.
@@ -123,12 +123,12 @@ The bodies
 
 The frame follows the failing from the door inward, and each arc turns one strand of it.
 
-1. **The stone lifted.** [[scenario-klhrdvntrs|Kalihara Adventures]]{.show} opens the frame off Telvari. The pilots' households have lost [[miscgear-telvaristoneheld|The Telvari Stone's Held Stone]], no pilot comes out to the anchored hulls, and the party's master means to go in without one.
-2. **The quay.** At Ilovanu the House wants the pilots' fees lowered and the Warden wants them kept, and both want the party to learn what the other will say before the Council sits. The Harbor-Warden holds cargo for inquiry, a dock-hand answered by a current-stone he has never seen asks to be put on the pilots' roll, and a foreign master asks a question the Council has never been asked. In the quarter Thessan has a buyer for his diagrams, the Sílhari Circle has a better offer, and the Wardens have a boat. At the back of the quarter [[place-klhrdryroom|the Dry Room]], a work the House lets by the day, opens for fewer factors every Walk, and its custodian has begun to count them.
+1. **The stone lifted.** [[scenario-klhrdvntrs|Kalihara Adventures]]{.show} opens the frame off Thilvari. The pilots' households have lost [[miscgear-telvaristoneheld|The Thilvari Stone's Held Stone]], no pilot comes out to the anchored hulls, and the party's master means to go in without one.
+2. **The quay.** At Ilovanu the House wants the pilots' fees lowered and the Warden wants them kept, and both want the party to learn what the other will say before the Council sits. The Harbor-Warden holds cargo for inquiry, a dock-hand answered by a current-stone he has never seen asks to be put on the pilots' roll, and a foreign master asks a question the Council has never been asked. In the quarter Thessan has a buyer for his diagrams, the Silkari Circle has a better offer, and the Wardens have a boat. At the back of the quarter [[place-klhrdryroom|the Dry Room]], a work the House lets by the day, opens for fewer factors every Walk, and its custodian has begun to count them.
 3. **The gate.** An outsider is almost never admitted inland, and the rare one who is goes through the Cloud Pass under [[miscgear-cloudpassblindfold|A Blindfold of the Cloud Pass]]. The custodians have given leave for one outsider to be walked in, and Kulanei, who blames the ports for the failing, chooses who leads the walk. A Counter of the White has been turned back at the same gate.
 4. **The Gap.** At [[place-kuethori|Kuithori]] the work the lineage holds drifts, and only a bondservant of the lineage feels it. The Kuithori have begun to tend it at an hour the procedure does not name, the Convener wants to know whether they have changed anything, and the Master of the Terraces and the Elder of Koathivai bring the Convener two counts of the drowned terraces that give different reasons. [[scenario-hourunnamed|The Hour Not Named]]{.show} plays this arc.
 5. **The crest.** At Kuomithei every hillside round the village has come down at least once in the rains and the slope under its grove-stone has not, and the Master of the Terraces wants to know why. The Keeper's House keeps its count there.
-6. **The Massif.** On the Massif a bondservant who rows the silkan across the lake says the Warm answers him and stands at the foot of the summit path at dawn, and a kaan-sili's fresh drawing of a work's warm patches does not lie over the archive's oldest drawing of them. [[scenario-walksend|The Walk's End]]{.show} plays this arc at the close of Veshvaan's Tenth-Year Walk, on the floor of [[place-itharisari|Ithari-sari]].
+6. **The Massif.** On the Massif a bondservant who rows the silkan across the lake says the Warm answers him and stands at the foot of the summit path at dawn, and a kaan-sili's fresh drawing of a work's warm patches does not lie over the archive's oldest drawing of them. [[scenario-walksend|The Walk's End]]{.show} plays this arc at the close of Visvaan's Tenth-Year Walk, on the floor of [[place-itharisari|Ithari-sari]].
 
 The stone lifted comes first, because the frame begins at the door. The quay runs whenever the party is in Ilovanu. The gate comes before any arc inside the Ring for a party of outsiders, and an islander party walks in on its lineage's business without it. The Massif is for islanders, and no foreigner stands on it. A foreign crew plays [[scenario-walksend|The Walk's End]]{.show} in one of two ways: for one session the players take the parts of Kaliharans the crew has come to know, a Marivoal boat household for choice, or the crew stays at the port, hears a returning custodian's account of the last tending, and deals with what that account sets moving on the quay. Each arc moves the island whether or not the party finishes it.
 
@@ -136,8 +136,8 @@ The stone lifted comes first, because the frame begins at the door. The quay run
 
 1. **Aboard a foreign hull.** The party arrives as crew, guards or factors on a spice ship, as in Kalihara Adventures, and its work is at the boundary.
 2. **For the House.** Makithua wants the voyages that come in without a pilot sworn to and the Warden's arguments learned before the Council sits.
-3. **For the Wardens.** Luathin wants outsiders who have no place in the corps: to watch a captain who offered a pilot coin, to bring an apprentice to Telvari before the custodians take her, or to bring a lost thing home quietly.
-4. **For the Sílhari Circle.** Arovail wants a foreign reader walked inland, passage abroad for a custodian, and the island's failing laid before the Council.
+3. **For the Wardens.** Luathin wants outsiders who have no place in the corps: to watch a captain who offered a pilot coin, to bring an apprentice to Thilvari before the custodians take her, or to bring a lost thing home quietly.
+4. **For the Silkari Circle.** Arovail wants a foreign reader walked inland, passage abroad for a custodian, and the island's failing laid before the Council.
 5. **As islanders.** A party of Kaliharans meets the frame from inside: a household of a village whose stone has gone white, a child a work answers that the lineage does not hold, a pilot's apprentice, or a kaan-sili sent across the lake.
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
@@ -163,13 +163,13 @@ The Keeper of the Failing Works is an office the Council has never admitted to. 
 
 ### What the Warden and the Bearer Feel
 
-The Telvari Stone answers Luathin, and he feels it working badly: steady for days together, then wrong, then steady again. He has told nobody, his own pilots least of all, and he has begun to blame his pilots for what he will not blame on the stone. Ithovali, who counts the ships that reach the coast without a pilot, enters some of them in the register as piloted.
+The Thilvari Stone answers Luathin, and he feels it working badly: steady for days together, then wrong, then steady again. He has told nobody, his own pilots least of all, and he has begun to blame his pilots for what he will not blame on the stone. Ithovali, who counts the ships that reach the coast without a pilot, enters some of them in the register as piloted.
 
 The Bearer's rod is cooler in Reivano's hand than the archive's oldest account of the Warm, and the account is the archive's oldest object and may itself be wrong. Reivano has told nobody, and the Council decides what outsiders may be told while the Councilor who sits for the Warm keeps this from it.
 
 ### The Keystone
 
-The Sílhari Circle calls the Telvari Stone the keystone. The circle fears that once it goes, the approaches go with it and the island's door stands open to every hull. That is the circle's fear, and nothing shows what follows a work's failing. The Game Master decides whether the Telvari Stone stops or goes white within the campaign, and when, and nothing the party or anyone else does decides it. A stopped work cannot be told from a living one until somebody needs it; a white one can be told at a glance by the first pilot who rounds the islet.
+The Silkari Circle calls the Thilvari Stone the keystone. The circle fears that once it goes, the approaches go with it and the island's door stands open to every hull. That is the circle's fear, and nothing shows what follows a work's failing. The Game Master decides whether the Thilvari Stone stops or goes white within the campaign, and when, and nothing the party or anyone else does decides it. A stopped work cannot be told from a living one until somebody needs it; a white one can be told at a glance by the first pilot who rounds the islet.
 
 This frame says nothing of what any work is for or who made the works. [[doc-itharigm|The Ithari (GM)]] keeps those questions open, and a campaign answers none of them.
 
@@ -299,9 +299,9 @@ Irivail Luakovan
 
 ### The Frame's Own Seeds
 
-1. _Veshvaan · Tending — The Slab Nobody Recites._ A kaan-thari sent to take [[miscgear-archiverubbing|rubbings]] of the first records at [[place-veshvaan|Veshvaan]] finds a slab whose marks call up no recitation in any keeper living. The silkan want it entered as lost, and the kaan-thari wants it entered as unread.
-2. _Veshvaan · Council — The Boats at the Landing._ [[being-luoritheiluak|Luorithei Luakovan]], the Convener, has called a council of the custodians at [[place-veshvaan|Veshvaan]] on a procedure of [[place-klhrestrrc|The Eastern Terraces]], and the lineage [Marivoal]{.name data-type="affiliation/lineage"} holds the boats at the eastern landing until every custodian named has crossed. [[being-avaelithkueth|Availith Kuithori]], the Elder of the Kuithori, whose work the council will not hear, has come down to the landing and wants a boat.
-3. _Veshvaan · Abroad — A Rubbing for Sale._ [[miscgear-archiverubbing|A rubbing of an archive plaque]] has been offered to a foreign scholar in the quarter at Ilovanu, and a rubbing is the only form in which a slab leaves the archive at [[place-veshvaan|Veshvaan]]. The silkan want to know whose hand made it before it leaves the island.
+1. _Visvaan · Tending — The Slab Nobody Recites._ A kaan-thari sent to take [[miscgear-archiverubbing|rubbings]] of the first records at [[place-veshvaan|Visvaan]] finds a slab whose marks call up no recitation in any keeper living. The silkan want it entered as lost, and the kaan-thari wants it entered as unread.
+2. _Visvaan · Council — The Boats at the Landing._ [[being-luoritheiluak|Luorithei Luakovan]], the Convener, has called a council of the custodians at [[place-veshvaan|Visvaan]] on a procedure of [[place-klhrestrrc|The Eastern Terraces]], and the lineage [Marivoal]{.name data-type="affiliation/lineage"} holds the boats at the eastern landing until every custodian named has crossed. [[being-avaelithkueth|Availith Kuithori]], the Elder of the Kuithori, whose work the council will not hear, has come down to the landing and wants a boat.
+3. _Visvaan · Abroad — A Rubbing for Sale._ [[miscgear-archiverubbing|A rubbing of an archive plaque]] has been offered to a foreign scholar in the quarter at Ilovanu, and a rubbing is the only form in which a slab leaves the archive at [[place-veshvaan|Visvaan]]. The silkan want to know whose hand made it before it leaves the island.
 4. _Ithorinu · Tending — Rain on the Hills._ The Wet-Turn falls harder on the hills above [[place-ithorianu|Ithorinu]] than on its shore, and the town's gardens are the first on the lake to dry. The lineage wants a walker to mark through one Wet-Turn where the rain falls, so that it can ask the custodians of [[place-mirthaan|Mirthaan]] a question they cannot answer with the procedure.
 5. _Ithorinu · Order — The Water-Carrier Answered._ A bondservant who carries water to the record hall at [[place-ithorianu|Ithorinu]] is answered by [[place-windstones|a wind-stone]] of the Ring and feels it working badly. The lineage wants her quiet, and [[being-ithavaokoath|Ithavao Koathivai]], the Master of the Terraces, wants to hear what she feels.
 6. _Ithorinu · Council — The Recorder's Words._ The Recorder carries a decision from Ilovanu to [[place-ithorianu|Ithorinu]], and the lineage recites it back in words an Elder who sat in [[affiliation-councilisland|the Council]] says were never spoken. Which wording stands is a question no decision of the Council covers.
@@ -311,7 +311,7 @@ Irivail Luakovan
 ## See Also {#see-also}
 
 [[scenario-klhrdvntrs|Kalihara Adventures]]{.show}
-: the stone lifted, and a foreign hull off Telvari with no pilot coming
+: the stone lifted, and a foreign hull off Thilvari with no pilot coming
 
 [[scenario-hourunnamed|The Hour Not Named]]{.show}
 : the Gap, the two counts and the lamps on the sill
@@ -325,7 +325,7 @@ Irivail Luakovan
 [[affiliation-councilisland|The Council of the Island]]
 : which decides what outsiders may be told
 
-[[place-telvaristone|The Telvari Stone]]
+[[place-telvaristone|The Thilvari Stone]]
 : the greatest of the current-stones, and the door's keeper in the islanders' account
 
 [[lore-sarisul|The Tending-Stones]]

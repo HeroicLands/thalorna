@@ -68,7 +68,7 @@ data:
 
 ## The Four Ports
 
-[[place-ilovanu|Ilovanu]] is the greatest of the ports, open to every flag, and the anchorage most foreign masters ever use. [[place-nalurithan|Nalurithan]] serves the island's own coasting trade and admits a foreign hull on a factor's letter from Ilovanu. [[place-vashuran|Vashurán]] is the Taruzelian captains' port. [[place-telvari|Telvari]], on its islet off the approaches, keeps the pilots who take every foreign hull in, for no foreign ship enters without one, and the pilots answer to [[affiliation-wardensapproaches|the Wardens of the Approaches]] and not to any merchant.
+[[place-ilovanu|Ilovanu]] is the greatest of the ports, open to every flag, and the anchorage most foreign masters ever use. [[place-nalurithan|Nalurithan]] serves the island's own coasting trade and admits a foreign hull on a factor's letter from Ilovanu. [[place-vashuran|Vasuran]] is the Taruzelian captains' port. [[place-telvari|Thilvari]], on its islet off the approaches, keeps the pilots who take every foreign hull in, for no foreign ship enters without one, and the pilots answer to [[affiliation-wardensapproaches|the Wardens of the Approaches]] and not to any merchant.
 
 Ankarian, Taruzelian and Vedyaran merchants have traded at these ports for centuries. Through them pass the island's cardamom, cloves and colored stones, which command high prices in the [[place-vedyarargn|Vedyara Region]], in the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]] and in the western kingdoms. Foreign merchants keep to designated quarters under the eyes of the harbor-wardens, goods move in and out, and information passes both ways through a careful filter.
 
@@ -76,7 +76,7 @@ Ankarian, Taruzelian and Vedyaran merchants have traded at these ports for centu
 
 The trade has made the ports a world apart from the interior. They have mixed populations and mixed marriages, Vedyaran traders settled for generations, Taruzelian captains, and well-kept temples of the [[affiliation-arldnpnthn|Aureldian Pantheon]] serving the foreign merchants, the long-settled immigrant families and the Kaliharans who have chosen the port over the interior, some of whom have taken up a foreign faith. The interior tolerates it without comment.
 
-[[skill-valtarlng|Valtari]], the harbor pidgin, is the language of the quays. Ilovanu's dialect is the one the other ports measure themselves against, and Vashurán's is fast and heavy with [[skill-taruzelilng|Taruzeli]]. At Ilovanu three merchant families, each carrying the Valtari name of its trade on the quay and a Kalihari name for its own people, hold the warehouses and meet in [[affiliation-housefactors|the House of Factors]] above the quay.
+[[skill-valtarlng|Valtari]], the harbor pidgin, is the language of the quays. Ilovanu's dialect is the one the other ports measure themselves against, and Vasuran's is fast and heavy with [[skill-taruzelilng|Taruzeli]]. At Ilovanu three merchant families, each carrying the Valtari name of its trade on the quay and a Kalihari name for its own people, hold the warehouses and meet in [[affiliation-housefactors|the House of Factors]] above the quay.
 
 The trade runs both ways. Kaliharan factors and sailors work out of the harbor of [[place-qudumel2|Kudumel]], and some have made that city home.
 
@@ -88,7 +88,7 @@ The trade runs both ways. Kaliharan factors and sailors work out of the harbor o
 
 ## See Also {#see-also}
 
-[[place-ilovanu|Ilovanu]], [[place-nalurithan|Nalurithan]], [[place-vashuran|Vashurán]], [[place-telvari|Telvari]]
+[[place-ilovanu|Ilovanu]], [[place-nalurithan|Nalurithan]], [[place-vashuran|Vasuran]], [[place-telvari|Thilvari]]
 : the four ports
 
 [[affiliation-housefactors|The House of Factors]]

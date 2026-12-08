@@ -8,7 +8,7 @@ tags: [history, kalihara]
 data: {culture: kaliharanclt, packFolder: kalihara}
 ---
 
-[[affiliation-kalihara|Kalihara]] keeps the longest unbroken record of any people on [[place-worldthlrn|Thalorna]], and none of it is written. It is what the island recites: each lineage its own, each household its own, and the custodians of [[affiliation-tharivaan|Thári-vaan]] the whole, counted in Walks at [[place-veshvaan|Veshvaan]]. The record holds no war, no conquest and no change of dynasty, because there was never a dynasty to change. What it holds is a gift, a long keeping of the gift, a door kept to the width the island chose, and, within the last three generations, the gift beginning to give out.
+[[affiliation-kalihara|Kalihara]] keeps the longest unbroken record of any people on [[place-worldthlrn|Thalorna]], and none of it is written. It is what the island recites: each lineage its own, each household its own, and the custodians of [[affiliation-tharivaan|Thari-vaan]] the whole, counted in Walks at [[place-veshvaan|Visvaan]]. The record holds no war, no conquest and no change of dynasty, because there was never a dynasty to change. What it holds is a gift, a long keeping of the gift, a door kept to the width the island chose, and, within the last three generations, the gift beginning to give out.
 
 ## The Gift
 
@@ -22,7 +22,7 @@ The custodians' tradition places the teachers on the island more than a hundred 
 
 ## The Count of Walks
 
-The island counts its years from the year its tradition gives for the morning it woke to find its teachers gone. The count is kept in Walks, the ten years between one [Tenth-Year Walk]{.name data-type="lore/custom"} and the next, and Veshvaan's archive counts more than eight hundred of them ([[lore-walksreckon|The Reckoning by Walks]]). Everything after the departure is the keeping: the custodians tending the works by procedure, exactly, every morning, and the lineages holding the land, each named for the feature it tends.
+The island counts its years from the year its tradition gives for the morning it woke to find its teachers gone. The count is kept in Walks, the ten years between one [Tenth-Year Walk]{.name data-type="lore/custom"} and the next, and Visvaan's archive counts more than eight hundred of them ([[lore-walksreckon|The Reckoning by Walks]]). Everything after the departure is the keeping: the custodians tending the works by procedure, exactly, every morning, and the lineages holding the land, each named for the feature it tends.
 
 In the first generations after the departure the offices went to the people the works answered. The offices passed into the lineages and became hereditary, and the answering did not follow the blood. The order of standing and the map of who is answered have disagreed ever since, and the island has lived with the disagreement for the eighty centuries it counts without a quarrel it could not settle by agreement.
 
@@ -40,13 +40,13 @@ Works have ended of themselves for as long as the custodians have counted them. 
 
 On the coasts the current-stones begin to run intermittently in about 695, and the channels through the reefs shift from one year to the next. From about 712 foreign hulls make landfall without a pilot. In about 719 the fishing-stone of [[place-reithovani|Reithovani]] dies, the fish leave its reef, and the village stops speaking to Ilovanu ([[lore-klhrcurfalt|The Faltering of the Current-Stones]]).
 
-In the Bowl the lake rises above the marks the Kuithori read at the head of the Gap from about 670, and by about 692 it covers the lowest terraces of [[place-koathevoi|Koathivai]]. The Ring trembles during Veshvaan's Tenth-Year Walk in about 710, the first tremor in all the archive's length, and again during Mirthaan's Walk in about 719 ([[lore-klhrlakerise|The Rising of the Lake]]).
+In the Bowl the lake rises above the marks the Kuithori read at the head of the Gap from about 670, and by about 692 it covers the lowest terraces of [[place-koathevoi|Koathivai]]. The Ring trembles during Visvaan's Tenth-Year Walk in about 710, the first tremor in all the archive's length, and again during Mirthaan's Walk in about 719 ([[lore-klhrlakerise|The Rising of the Lake]]).
 
 None of it is wear or damage. The substance of the works takes no harm from anything, and the custodians know the procedures and not the principles. A work going wrong gives no sign of how long it has, and the island that counts eighty centuries of keeping its gift cannot repair it.
 
 :::secret
 
-The silkan carry the count of failures and keep it within their rank. The Bearer of the Crisis reads the Warm's Rod cooler than the oldest account of the Warm in Veshvaan's archive and has told nobody. The Keeper's office is of recent and unadmitted creation, and the Council's record holds no decision that made it.
+The silkan carry the count of failures and keep it within their rank. The Bearer of the Crisis reads the Warm's Rod cooler than the oldest account of the Warm in Visvaan's archive and has told nobody. The Keeper's office is of recent and unadmitted creation, and the Council's record holds no decision that made it.
 
 :::
 

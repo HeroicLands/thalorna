@@ -88,7 +88,7 @@ None. She resents the Council's silence and the lineages who reckon her village 
 ### Affiliations
 
 - **[[affiliation-kalihara|Kalihara]]**: Naomithei is an Islander of the lineage Narivothei.
-- **[[affiliation-tharivaan|Thári-vaan]]**: she keeps the Three Observances as a Lay Kaliharan.
+- **[[affiliation-tharivaan|Thari-vaan]]**: she keeps the Three Observances as a Lay Kaliharan.
 
 ## Plot Hooks
 

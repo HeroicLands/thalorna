@@ -151,6 +151,6 @@ The [[affiliation-vrnkpnthn|Varnuka Pantheon]] is a complex spiritual system cen
 
 The [[affiliation-okharis|Okharis]] worships **[[affiliation-nkaruthar|Nkaru'thar]]** (The Eternal Flame) through three aspects tied to its three city-states—a unique local faith distinct from the major pantheons.
 
-## [[affiliation-tharivaan|Thári-vaan]]
+## [[affiliation-tharivaan|Thari-vaan]]
 
-The Kaliharan interior follows its own ancient tradition centered on **[[affiliation-tharivaan|Thári-vaan]]** ("The Living Whole").
+The Kaliharan interior follows its own ancient tradition centered on **[[affiliation-tharivaan|Thari-vaan]]** ("The Living Whole").

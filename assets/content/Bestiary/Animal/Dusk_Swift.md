@@ -251,7 +251,7 @@ Through the day the birds scatter to feed on the insects of the forest. In the l
 
 ## What the Islanders Do
 
-The evening return is the standard subject of the sílhari of a household: an hour at dusk is spent watching the flock come in, and the day's count is written in the manual. A weak or old person's small part is often the household's olithuri count, which needs no strength and is kept for life. A flock that comes late, comes in smaller or does not come at all is recorded, and the sanctuaries collect the households' counts. No cause is named and none is needed.
+The evening return is the standard subject of the silkari of a household: an hour at dusk is spent watching the flock come in, and the day's count is written in the manual. A weak or old person's small part is often the household's olithuri count, which needs no strength and is kept for life. A flock that comes late, comes in smaller or does not come at all is recorded, and the sanctuaries collect the households' counts. No cause is named and none is needed.
 
 ## Signs
 

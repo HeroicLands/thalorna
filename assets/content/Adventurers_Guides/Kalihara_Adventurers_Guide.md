@@ -18,14 +18,14 @@ data: {packFolder: adventurersguides, culture: kaliharanclt}
 
 ## The Living Whole and Its Keepers
 
-Kaliharans call the world one living whole, [[affiliation-tharivaan|Thári-vaan]], in which every part's health affects every other's. Every Kaliharan keeps three observances: [sílhari]{.name data-type="lore/custom"}, the daily habit of watching some corner of the world; [vaan-ari]{.name data-type="lore/custom"}, the tending of a garden, grove or stretch of shore that is his to tend; and the exact keeping of inherited practice. A child is given a first sílhari account to hold at six or seven and adds to it for life, by memory: ordinary Kaliharans do not write.
+Kaliharans call the world one living whole, [[affiliation-tharivaan|Thari-vaan]], in which every part's health affects every other's. Every Kaliharan keeps three observances: [silkari]{.name data-type="lore/custom"}, the daily habit of watching some corner of the world; [vaan-ari]{.name data-type="lore/custom"}, the tending of a garden, grove or stretch of shore that is his to tend; and the exact keeping of inherited practice. A child is given a first silkari account to hold at six or seven and adds to it for life, by memory: ordinary Kaliharans do not write.
 
 The [[affiliation-tharivaan#the-ithakan|Ithakan]] are the custodians, trained from childhood in interior sanctuaries. Their inherited observances are not explained to outsiders. The custodians carry great influence and do not rule; secular councils govern, and how they are chosen is unknown to outsiders.
 
 ## Places and Dangers
 
 - Ilovanu, on the eastern coast, is a city of spice and gem merchants with an Aureldian temple for the foreigners; its merchant councils meet in the [[affiliation-housefactors|House of Factors]].
-- [[place-vashuran|Vashurán]], [[place-nalurithan|Nalurithan]] and [[place-telvari|Telvari]] are smaller ports, more tightly controlled.
+- [[place-vashuran|Vasuran]], [[place-nalurithan|Nalurithan]] and [[place-telvari|Thilvari]] are smaller ports, more tightly controlled.
 - The approaches need a Kaliharan pilot; the currents around the island behave in ways foreign sailors call uncanny.
 - The crossing runs out of sight of land, and the weather on it is never certain. The trade winds carry a ship to Kalihara in about a week when they hold, masters wait in port for settled weather before sailing, and a ship a little off her line misses the island altogether.
 - The voyage home is the dangerous half. The same winds block the direct return, and the long northern detour crosses the [[place-dldrmsea|Doldrum Sea]], where even good captains lose one voyage in eight.
@@ -47,7 +47,7 @@ A party arrives as crew, guards or factors on a spice ship, and the work is at t
 [[affiliation-kalihara|Kalihara]]
 : the ports, the councils and the private custodial account
 
-[[affiliation-tharivaan|Thári-vaan]]
+[[affiliation-tharivaan|Thari-vaan]]
 : the observances, the custodians' ranks and the liturgies
 
 [[place-klhrcntnnt|The Kalihara Continent]]

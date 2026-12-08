@@ -10,7 +10,7 @@ data: {packFolder: settinglore, culture: kaliharanclt}
 
 > **GM-only historical account.** This is a private custodial record of the visit, not a Senali explanation of it.
 
-When the [[lore-flksenali|Senali]] first reached [[place-klhrcntnnt|Kalihara]] and sought to settle there, the [[lore-kaliharanclt|Kaliharan]] people received them with courtesy and refused them. The custodians' record keeps one thing more of that visit: the Senali recognized something familiar in [[affiliation-tharivaan|Thári-vaan]]. No Kaliharan source says what it was, and whatever it was, it did not persuade the custodians to open their door any wider.
+When the [[lore-flksenali|Senali]] first reached [[place-klhrcntnnt|Kalihara]] and sought to settle there, the [[lore-kaliharanclt|Kaliharan]] people received them with courtesy and refused them. The custodians' record keeps one thing more of that visit: the Senali recognized something familiar in [[affiliation-tharivaan|Thari-vaan]]. No Kaliharan source says what it was, and whatever it was, it did not persuade the custodians to open their door any wider.
 
 ## What the Record Establishes
 

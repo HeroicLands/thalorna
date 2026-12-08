@@ -16,11 +16,11 @@ data:
 
 ## Overview {#overview}
 
-The Warm stands on the summit of [[place-klhrmassif|the Massif]], the mount in the middle of [[place-klhrlake|the Bowl Lake]], above the sanctuary of [[place-veshvaan|Veshvaan]] on its shoulder. It is the greatest of the inherited works on [[place-klhrcntnnt|Kalihara]]: one body of [[lore-itharisul|ithasul]], gray and seamless like every work, warm to the hand in every season and faintly lit after dark. The custodians call it _Sul-vaan_ (stone of the whole).
+The Warm stands on the summit of [[place-klhrmassif|the Massif]], the mount in the middle of [[place-klhrlake|the Bowl Lake]], above the sanctuary of [[place-veshvaan|Visvaan]] on its shoulder. It is the greatest of the inherited works on [[place-klhrcntnnt|Kalihara]]: one body of [[lore-itharisul|ithasul]], gray and seamless like every work, warm to the hand in every season and faintly lit after dark. The custodians call it _Sul-vaan_ (stone of the whole).
 
 ## What It Does
 
-The custodians hold that the Warm keeps the mountains of [[place-klhrring|the Ring]] asleep, and none of the Ring's volcanic peaks has erupted in the whole of the record Veshvaan keeps. Nothing confirms that the one follows from the other.
+The custodians hold that the Warm keeps the mountains of [[place-klhrring|the Ring]] asleep, and none of the Ring's volcanic peaks has erupted in the whole of the record Visvaan keeps. Nothing confirms that the one follows from the other.
 
 ## The Holding
 
@@ -32,7 +32,7 @@ The Warm looks as it does in every account of it: gray, giving under the hand, w
 
 :::secret
 
-[[miscgear-warmsrod|The Warm's Rod]] reads cooler than the oldest account of the Warm in Veshvaan's archive. The Bearer of the Crisis holds this and has told nobody, [[affiliation-councilisland|the Council]] included.
+[[miscgear-warmsrod|The Warm's Rod]] reads cooler than the oldest account of the Warm in Visvaan's archive. The Bearer of the Crisis holds this and has told nobody, [[affiliation-councilisland|the Council]] included.
 
 Every lineage on the island has seen a tending-stone go white, and every one knows that works fail. That the Warm has begun to cool is known to the Bearer alone. There is nothing on the summit to show anybody else: the substance has not changed, and a work going wrong gives no sign of how long it has.
 
@@ -46,7 +46,7 @@ From the summit the whole of [[place-klhrbowl|the Bowl]] lies below: the lake on
 
 ## The Cost of Reaching It
 
-The summit lies above Veshvaan, and Veshvaan is reached only by water, half a day in the Marivoal's boats, and only by the custodians' leave. The climb from the sanctuary to the summit is the silkan's, and no foreigner has seen the Warm.
+The summit lies above Visvaan, and Visvaan is reached only by water, half a day in the Marivoal's boats, and only by the custodians' leave. The climb from the sanctuary to the summit is the silkan's, and no foreigner has seen the Warm.
 
 ## The Present {#present}
 
@@ -59,7 +59,7 @@ The work answers whom it answers, and not by rank. A bondservant may be answered
 [[place-klhrmassif|The Massif]]
 : the mount the Warm stands on
 
-[[place-veshvaan|Veshvaan]]
+[[place-veshvaan|Visvaan]]
 : the sanctuary on the Massif's shoulder
 
 [[place-klhrring|The Ring]]
@@ -71,7 +71,7 @@ The work answers whom it answers, and not by rank. A bondservant may be answered
 [[lore-klhrsnctrs|The Sanctuaries of Kalihara]]
 : which sanctuary tends which work
 
-[[affiliation-tharivaan|Thári-vaan]]
+[[affiliation-tharivaan|Thari-vaan]]
 : the custodians, their ranks and the Bearer of the Crisis
 
 [[scenario-walksend|The Walk's End]]{.show}

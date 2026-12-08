@@ -5619,13 +5619,13 @@ data:
     - {form: Mûrad, why: "an Earth name, in the name lists"}
     - form: Muri
       instead: Thavonei
-      why: "an Earth name, in the name lists; a caravan guard of Vashurán"
+      why: "an Earth name, in the name lists; a caravan guard of Vasuran"
     - {form: Musid, why: "an Earth name, in the name lists"}
     - {form: Mutar, why: "an Earth name, in the name lists"}
     - {form: Mûzima, why: "an Earth name, in the name lists"}
     - form: Nadina
       instead: Naoliru
-      why: "an Earth name, in the name lists; the scribe of Vashurán"
+      why: "an Earth name, in the name lists; the scribe of Vasuran"
     - {form: Nâdir, why: "an Earth name, in the name lists"}
     - {form: Nâdira, why: "an Earth name, in the name lists"}
     - {form: Nasir, why: "an Earth name, in the name lists"}
@@ -5682,7 +5682,7 @@ data:
     - {form: Tâlida, why: "an Earth name, in the name lists"}
     - form: Târikh
       instead: Reithuri
-      why: "an Earth name, in the name lists; a caravan guard of Vashurán"
+      why: "an Earth name, in the name lists; a caravan guard of Vasuran"
     - {form: Târima, why: "an Earth name, in the name lists"}
     - {form: Tâsif, why: "an Earth name, in the name lists"}
     - {form: Thâbit, why: "an Earth name, in the name lists"}
@@ -5705,7 +5705,7 @@ data:
     - {form: Zumâr, why: "an Earth name, in the name lists"}
     - form: Shadal
       instead: Ilumanei
-      why: "an Earth name, in the name lists; the scribe of Vashurán"
+      why: "an Earth name, in the name lists; the scribe of Vasuran"
     - {form: Aelwythi, instead: Eilwìthi, why: respelled to Pronouncing Thalorna}
     - form: Eilwith
       instead: Eilwìth
@@ -5948,11 +5948,11 @@ The language is **constantly evolving**, with new words entering and exiting use
 Valtari varies noticeably by port:
 
 - **[[place-ilovanu|Ilovanu]] dialect**: The prestige form; favors clarity and slower speech. Influenced by the mixed Taruzeli-Kaliharan population. Closest to a "standard."
-- **[[place-vashuran|Vashurán]] dialect**: Fast, clipped, heavily Taruzeli. Difficult for non-native Taruzeli speakers to follow; prized for its efficiency.
+- **[[place-vashuran|Vasuran]] dialect**: Fast, clipped, heavily Taruzeli. Difficult for non-native Taruzeli speakers to follow; prized for its efficiency.
 - **Northern port dialects** (the ports of [[place-helionis|Helionis]]): Softer, more Helonik-influenced. Slower, more vowel-heavy.
 - **Other Kaliharan ports** (the island's eastern coast): Mix of [[skill-kalihrlng|Kalihari]] cadence with Valtari vocabulary; unique tonal patterns.
 
-A trader from Ilovanu moving to Vashurán must re-learn the rapid-fire delivery and emphatic stress patterns. Similarly, a Nordmal merchant's Valtari will carry Nordmal phonemes and word order habits.
+A trader from Ilovanu moving to Vasuran must re-learn the rapid-fire delivery and emphatic stress patterns. Similarly, a Nordmal merchant's Valtari will carry Nordmal phonemes and word order habits.
 
 ## Sample Phrases
 
@@ -6021,7 +6021,7 @@ Valtari names are not birth names but rather **trade names**—professional iden
 1. **Birth name** (in native language): Used at home, among family, in religious contexts
 2. **Valtari trade name**: Used on the docks, in business records, among colleagues
 
-In cosmopolitan ports like Ilovanu and Vashurán, the trade name often becomes the name a person is known by to the outside world. Family and intimate community preserve the birth name; everyone else knows the trader by their Valtari name.
+In cosmopolitan ports like Ilovanu and Vasuran, the trade name often becomes the name a person is known by to the outside world. Family and intimate community preserve the birth name; everyone else knows the trader by their Valtari name.
 
 ### Structure and Conventions
 

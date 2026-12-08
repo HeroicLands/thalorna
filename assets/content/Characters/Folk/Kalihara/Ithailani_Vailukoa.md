@@ -95,7 +95,7 @@ None.
 ### Affiliations
 
 - **[[affiliation-luanoa|Luanoa]]**: Ithailani is an Ithakan and holds the office of Voice of the Works.
-- **[[affiliation-tharivaan|Thári-vaan]]**: she is a kaan-vaar.
+- **[[affiliation-tharivaan|Thari-vaan]]**: she is a kaan-vaar.
 - **[[affiliation-kalihara|Kalihara]]**: she stands as an Ithakan of the lineage [Vailukoa]{.name data-type="affiliation/lineage"}.
 
 ## Plot Hooks

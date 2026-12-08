@@ -3,7 +3,7 @@ shortcode: walksend
 name: {full: "The Walk's End"}
 type: scenario
 subType: adventure
-description: "Veshvaan's Tenth-Year Walk closes on the floor of Ithari-sari, and in the days before the last tending a kaan-sili's drawing of the Warm, a boatman's vigil at the foot of the summit path and a keeper's count of the unread marks all reach the senior custodians at once."
+description: "Visvaan's Tenth-Year Walk closes on the floor of Ithari-sari, and in the days before the last tending a kaan-sili's drawing of the Warm, a boatman's vigil at the foot of the summit path and a keeper's count of the unread marks all reach the senior custodians at once."
 tags: [gm]
 data:
   parents: [apprchshold]
@@ -17,16 +17,16 @@ data:
 
 ## Overview {#overview}
 
-Once in ten years the senior custodians of [[place-veshvaan|Veshvaan]] walk the whole circuit of their region's works, and the Walk ends where every Tenth-Year Walk ends, on [[place-itharisari|Ithari-sari]], the floor on the western shoulder of [[place-klhrmassif|the Massif]] that does nothing anyone has seen. This Stillwater the Walk comes round. For the few days between the custodians' return across the lake and the last tending of the Walk, the Massif is fuller than at any other time: silkan and kaan-thari back from the circuit, kaan-sili who carried their tools, and the boat households of the lineage [Marivoal]{.name data-type="affiliation/lineage"} rowing them all.
+Once in ten years the senior custodians of [[place-veshvaan|Visvaan]] walk the whole circuit of their region's works, and the Walk ends where every Tenth-Year Walk ends, on [[place-itharisari|Ithari-sari]], the floor on the western shoulder of [[place-klhrmassif|the Massif]] that does nothing anyone has seen. This Stillwater the Walk comes round. For the few days between the custodians' return across the lake and the last tending of the Walk, the Massif is fuller than at any other time: silkan and kaan-thari back from the circuit, kaan-sili who carried their tools, and the boat households of the lineage [Marivoal]{.name data-type="affiliation/lineage"} rowing them all.
 
 Three things reach the senior custodians in those days. A kaan-sili's drawing of [[place-sulvaan|the Warm]] does not lie over the archive's oldest drawing. A bondservant boatman stands at the foot of the summit path every dawn, asking without words to climb it. A kaan-thari of the archive has counted the marks of the first records that no living keeper can call up, and wants the count heard.
 
-This is an adventure of the campaign frame [[scenario-apprchshold|The Approaches Hold]], the frame's arc on the Massif. It is for a party of Kaliharans: kaan-sili of Veshvaan, a Marivoal boat household, or islanders who came across with the Walk on a lineage's business. No foreigner has stood on the Massif, and this adventure does not change that. Nothing in it mends a work.
+This is an adventure of the campaign frame [[scenario-apprchshold|The Approaches Hold]], the frame's arc on the Massif. It is for a party of Kaliharans: kaan-sili of Visvaan, a Marivoal boat household, or islanders who came across with the Walk on a lineage's business. No foreigner has stood on the Massif, and this adventure does not change that. Nothing in it mends a work.
 
 | Stage                | Where                | What happens                                                                             | What escalates                                                   |
 | -------------------- | -------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
 | The crossing         | The lake and landing | The Walk comes home in the Marivoal's boats (Scene One).                                 | The boatman asks the party to carry a question.                  |
-| The drawings         | Veshvaan             | A kaan-sili asks the party to look at two drawings (Scene Two).                          | A silkan holds the drawing and will not say why.                 |
+| The drawings         | Visvaan              | A kaan-sili asks the party to look at two drawings (Scene Two).                          | A silkan holds the drawing and will not say why.                 |
 | The count            | The archive's door   | A kaan-thari wants witnesses to an asking (Scene Three).                                 | The circle has its own use for the count.                        |
 | The foot of the path | Below the summit     | The boatman's vigil, and the Bearer coming down (Scene Four).                            | The two men's accounts of the Warm do not agree.                 |
 | The last tending     | Ithari-sari          | The senior custodians walk the floor, and the Convener is asked a question (Scene Five). | What is said on the floor is said before every senior custodian. |
@@ -35,7 +35,7 @@ This is an adventure of the campaign frame [[scenario-apprchshold|The Approaches
 
 ### The Warm
 
-[[being-reivanokoamn|Reivano Koamanei]], the Bearer of the Crisis, reads [[miscgear-warmsrod|the Warm's Rod]] cooler than the oldest account of the Warm in Veshvaan's archive, and has told nobody. Last year he took a kaan-sili of steady hand, [[being-tharivoaithev|Tharivoa Ithivanoa]], up the summit path to draw the Warm's warm patches for the archive. Her drawing shows the patches where they should be, and smaller, and she drew them the same three mornings running. Her drawings are the first thing besides the Rod that agrees with him, and the first that someone else made. He has kept them, told nobody, and asked for her on this Walk to keep her where he can see her.
+[[being-reivanokoamn|Reivano Koamanei]], the Bearer of the Crisis, reads [[miscgear-warmsrod|the Warm's Rod]] cooler than the oldest account of the Warm in Visvaan's archive, and has told nobody. Last year he took a kaan-sili of steady hand, [[being-tharivoaithev|Tharivoa Ithivanoa]], up the summit path to draw the Warm's warm patches for the archive. Her drawing shows the patches where they should be, and smaller, and she drew them the same three mornings running. Her drawings are the first thing besides the Rod that agrees with him, and the first that someone else made. He has kept them, told nobody, and asked for her on this Walk to keep her where he can see her.
 
 ### The Boatman
 
@@ -43,7 +43,7 @@ This is an adventure of the campaign frame [[scenario-apprchshold|The Approaches
 
 ### The Count
 
-[[being-avotharikoalu|Avothari Koaluthei]], a kaan-thari of Veshvaan's archive and a Companion of [[affiliation-silharicircle|the Sílhari Circle]], has asked every keeper of Veshvaan, mark by mark, whether each mark of the first records calls anything up for them, and has counted the marks that call up nothing in anyone living. He wants the count heard at the last tending, when every senior custodian of the region stands on one floor, and the marks entered in the archive as unread rather than lost. The Elder of the circle means to lay the same count before the Council as proof that the procedures have failed. Avothari has not been told.
+[[being-avotharikoalu|Avothari Koaluthei]], a kaan-thari of Visvaan's archive and a Companion of [[affiliation-silharicircle|the Silkari Circle]], has asked every keeper of Visvaan, mark by mark, whether each mark of the first records calls anything up for them, and has counted the marks that call up nothing in anyone living. He wants the count heard at the last tending, when every senior custodian of the region stands on one floor, and the marks entered in the archive as unread rather than lost. The Elder of the circle means to lay the same count before the Council as proof that the procedures have failed. Avothari has not been told.
 
 ### The Floor
 
@@ -54,7 +54,7 @@ Ithari-sari does what it has always done, which is nothing anyone has seen. Its 
 - **From the Marivoal's boats:** that the Ring trembled during the last Walk to end at the floor, with the Bearer in the boat, and that the boatman has stood at the foot of the path every dawn since.
 - **From Tharivoa:** that her drawing of the Warm does not lie over the archive's oldest one, that she drew it three mornings running, and that the silkan who took her up has the drawings.
 - **From the archive's door:** that Avothari has a count he will say only to senior custodians, and wants witnesses.
-- **From a Companion of the Sílhari Circle, once the party has stood witness at the archive's door:** that the Elder of the circle means to lay the same count before the Council of the Island as proof that kaan-vaar has failed, and an invitation to stand witness there too.
+- **From a Companion of the Silkari Circle, once the party has stood witness at the archive's door:** that the Elder of the circle means to lay the same count before the Council of the Island as proof that kaan-vaar has failed, and an invitation to stand witness there too.
 - **From the kaan-sili at the rim of the floor:** that Ithari-sari has the longest procedure in the archive and has never been seen to do anything.
 - **From Reivano, only if the party has shown Tharivoa's hand exact and brings the boatman's word to him:** her drawings, unfolded by his own hand beside the archive's oldest one, and that the Warm's Rod reads cooler than the archive's oldest account.
 
@@ -66,13 +66,13 @@ Ithari-sari does what it has always done, which is nothing anyone has seen. Its 
 
 ## Hooks {#hooks}
 
-1. _Veshvaan · Tending — Carry the Tools._ A kaan-sili of the party's household is chosen to carry the elders' tools on the last days of the Walk and must cross to the Massif with the custodians.
-2. _Veshvaan · Order — The Boat Household._ The Marivoal household that owns Luarivao's service wants him to stop standing at the foot of the summit path before the senior custodians come home, and asks the party to persuade him.
-3. _Veshvaan · Council — Witnesses to an Asking._ Avothari Koaluthei asks the party to stand at the archive's door while he asks for a council, so that nobody can say afterward that he was never heard.
+1. _Visvaan · Tending — Carry the Tools._ A kaan-sili of the party's household is chosen to carry the elders' tools on the last days of the Walk and must cross to the Massif with the custodians.
+2. _Visvaan · Order — The Boat Household._ The Marivoal household that owns Luarivao's service wants him to stop standing at the foot of the summit path before the senior custodians come home, and asks the party to persuade him.
+3. _Visvaan · Council — Witnesses to an Asking._ Avothari Koaluthei asks the party to stand at the archive's door while he asks for a council, so that nobody can say afterward that he was never heard.
 
 ## The Opening {#opening}
 
-The Walk comes home across the lake in the late afternoon of a Stillwater day, a line of the Marivoal's boats low in the flat water, with the senior custodians in the sterns and kaan-sili crouched among the tool-bundles. The party is at the landing below Veshvaan, as boatmen, as kaan-sili who stayed behind, or as islanders who crossed with the Walk on a lineage's business. Luarivao brings the first boat in. As he hands the Bearer of the Crisis up onto the landing he says one sentence to the party, in a low voice, that nobody else hears: "Ask him if it is cooler."
+The Walk comes home across the lake in the late afternoon of a Stillwater day, a line of the Marivoal's boats low in the flat water, with the senior custodians in the sterns and kaan-sili crouched among the tool-bundles. The party is at the landing below Visvaan, as boatmen, as kaan-sili who stayed behind, or as islanders who crossed with the Walk on a lineage's business. Luarivao brings the first boat in. As he hands the Bearer of the Crisis up onto the landing he says one sentence to the party, in a low voice, that nobody else hears: "Ask him if it is cooler."
 
 ## Scenes {#scenes}
 
@@ -98,7 +98,7 @@ The Walk comes home across the lake in the late afternoon of a Stillwater day, a
 
 **Player choices.** Stand witness, refuse, or warn him what the circle means to do with the count, if the party has learned it.
 
-**Consequences.** The silkan defer the asking to the last tending. Afterward a kaan-thari of Veshvaan who stood near the door, a Companion of the Sílhari Circle like Avothari, thanks the party for witnessing and asks it to stand witness again when the Elder of the circle lays the count before the Council of the Island, as the proof that kaan-vaar has failed. A party that tells Avothari the circle's purpose has given him a choice between his patron and the silkan who open the deepest rooms to him, and he makes it before the last tending.
+**Consequences.** The silkan defer the asking to the last tending. Afterward a kaan-thari of Visvaan who stood near the door, a Companion of the Silkari Circle like Avothari, thanks the party for witnessing and asks it to stand witness again when the Elder of the circle lays the count before the Council of the Island, as the proof that kaan-vaar has failed. A party that tells Avothari the circle's purpose has given him a choice between his patron and the silkan who open the deepest rooms to him, and he makes it before the last tending.
 
 ### Scene Four: The Foot of the Path
 
@@ -119,7 +119,7 @@ The Walk comes home across the lake in the late afternoon of a Stillwater day, a
 ## Endings {#endings}
 
 - **The Warm in the open.** Reivano tells the senior custodians on the floor what the Rod reads, with Tharivoa's drawings and Luarivao's word beside it. The silkan close round it and keep it on the Massif, and every senior custodian of the region knows.
-- **The count heard.** Avothari's count is entered in the archive as unread, and the Sílhari Circle carries the same number to the Council. The custodianship is divided before the Walk has dispersed.
+- **The count heard.** Avothari's count is entered in the archive as unread, and the Silkari Circle carries the same number to the Council. The custodianship is divided before the Walk has dispersed.
 - **Nothing said.** The last tending ends in silence, the custodians go home, and Tharivoa goes on drawing.
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
@@ -138,7 +138,7 @@ The floor is as it was, gray, giving and faintly warm, and nobody has seen it do
 [[place-itharisari|Ithari-sari]]
 : the floor where every Tenth-Year Walk ends
 
-[[place-veshvaan|The Sanctuary of Veshvaan]]
+[[place-veshvaan|The Sanctuary of Visvaan]]
 : the sanctuary on the Massif and its archive
 
 [[place-sulvaan|The Warm]]

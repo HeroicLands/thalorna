@@ -65,7 +65,7 @@ The island's quarrels reach the city from inland. The Avoluthei, who hold the ro
 [[place-kaliharargn|Kalihara Region]]
 : the island's country, of which this is the door
 
-[[place-nalurithan|Nalurithan]], [[place-vashuran|Vashurán]], [[place-telvari|Telvari]]
+[[place-nalurithan|Nalurithan]], [[place-vashuran|Vasuran]], [[place-telvari|Thilvari]]
 : the three smaller ports
 
 [[affiliation-arldnpnthn|Aureldian Pantheon]]

@@ -21,7 +21,7 @@ Pilots are drawn from the young a current-stone answers, and a cord is cut by it
 [[affiliation-wardensapproaches|The Wardens of the Approaches]]
 : the pilots who carry the cords
 
-[[place-telvaristone|The Telvari Stone]]
+[[place-telvaristone|The Thilvari Stone]]
 : the current-stone the approaches are taken by
 
 [[place-vaelukoa|Vailukoa]]

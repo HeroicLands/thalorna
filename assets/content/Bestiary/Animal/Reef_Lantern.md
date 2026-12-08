@@ -176,7 +176,7 @@ By day a lantern sinks to the reef and hangs in the shade. At night it rises and
 
 ## What the Islanders Do
 
-The pilots of [[place-telvari|Telvari]] read the lanterns as a reef marker: the reefs that show nothing on the surface are shown by a glow on dark nights, and a pilot who knows the shoals brings a hull through on that and the current. Fishermen net round a shoal and leave it. A lantern the sea throws up on the beach is left for the tide.
+The pilots of [[place-telvari|Thilvari]] read the lanterns as a reef marker: the reefs that show nothing on the surface are shown by a glow on dark nights, and a pilot who knows the shoals brings a hull through on that and the current. Fishermen net round a shoal and leave it. A lantern the sea throws up on the beach is left for the tide.
 
 ## Signs
 

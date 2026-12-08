@@ -28,7 +28,7 @@ The town's merchant houses are the rivals of Ilovanu's three great families, and
 
 ## Arriving {#arriving}
 
-A foreign ship comes to Nalurithan as she comes to every port of the island: she heaves to off [[place-telvari|Telvari]], takes a pilot aboard, and goes where the pilot takes her. Without a letter that is Ilovanu. A master bound for Nalurithan carries a factor's letter from [[affiliation-housefactors|the House of Factors]], bought at Ilovanu on an earlier landing, or he lands at Ilovanu first to buy one and goes on with it a day's sail along the coast.
+A foreign ship comes to Nalurithan as she comes to every port of the island: she heaves to off [[place-telvari|Thilvari]], takes a pilot aboard, and goes where the pilot takes her. Without a letter that is Ilovanu. A master bound for Nalurithan carries a factor's letter from [[affiliation-housefactors|the House of Factors]], bought at Ilovanu on an earlier landing, or he lands at Ilovanu first to buy one and goes on with it a day's sail along the coast.
 
 The harbor lies in the river mouth below the ridges. The island's coasters fill the quays nearest the town, and a foreign hull is berthed apart, below the foreign quarter. The quarter is the whole of the town a foreigner sees: a party lodges there, trades there and goes no farther than the quay, as at every port on the island. Overland, the coast path runs a day north through mangrove to the reef village of [[place-vaelukoa|Vailukoa]], and it is a path for Kaliharans.
 
@@ -40,7 +40,7 @@ The gem trade is the town's pride and its quarrel. The colored stones come down 
 
 ## Who Rules and Keeps Order {#who-rules}
 
-Nalurithan is a port of [[affiliation-kalihara|Kalihara]], and like the other three it runs under the ports' own structure and not under a lineage. The town's merchant houses run its trade. The Harbor-Warden of Nalurithan, an officer of [[affiliation-wardensapproaches|the Wardens of the Approaches]], keeps the anchorage, decides what a foreigner may see from it, and holds a cargo for inquiry until satisfied; the office answers to the Warden of the Approaches at Telvari and not to any merchant.
+Nalurithan is a port of [[affiliation-kalihara|Kalihara]], and like the other three it runs under the ports' own structure and not under a lineage. The town's merchant houses run its trade. The Harbor-Warden of Nalurithan, an officer of [[affiliation-wardensapproaches|the Wardens of the Approaches]], keeps the anchorage, decides what a foreigner may see from it, and holds a cargo for inquiry until satisfied; the office answers to the Warden of the Approaches at Thilvari and not to any merchant.
 
 The letter that admits a foreign hull is written at Ilovanu, in the hall of Ilovanu's three families, and so every foreign cargo Nalurithan takes has passed through its rivals' hands first. Contracts between the foreign quarter and the port households are entered in the register at the wardens' hall in Ilovanu, as they are for all four ports.
 

@@ -56,7 +56,7 @@ Thailani Ithorinu is the Speaker for the Island, the presiding officer of [[affi
 
 She learned the record as every child of her lineage learns it, by recitation in the long hall above the landing, and as a young woman she was a Recorder, carrying the Council's decisions from Ilovanu to Ithorinu and speaking them into the record. She knows more of what the Council has decided than anyone outside her lineage, and she knows where the record is silent. No work answers her, and she has never pretended otherwise.
 
-The Council hears the failing from every side. The Warden of the Approaches tells it that the approaches hold, [[affiliation-housefactors|the House of Factors]] wants them open, and the Elders of [[affiliation-silharicircle|the Sílhari Circle]] say in the Council that the procedures no longer keep the works. Thailani presides over all of it, and when a foreign power asks what is happening on the island, she is the one who answers. She has begun to want to ask a question of her own abroad, and every way of asking it tells the listener that Kalihara has something to ask about.
+The Council hears the failing from every side. The Warden of the Approaches tells it that the approaches hold, [[affiliation-housefactors|the House of Factors]] wants them open, and the Elders of [[affiliation-silharicircle|the Silkari Circle]] say in the Council that the procedures no longer keep the works. Thailani presides over all of it, and when a foreign power asks what is happening on the island, she is the one who answers. She has begun to want to ask a question of her own abroad, and every way of asking it tells the listener that Kalihara has something to ask about.
 
 ## Psyche
 

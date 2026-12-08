@@ -50,5 +50,5 @@ Narivothei's Elder petitioned the Council in the second year after the village's
 [[lore-klhrsnctrs|The Sanctuaries of Kalihara]]
 : which sanctuary tends which work
 
-[[affiliation-tharivaan|Thári-vaan]]
+[[affiliation-tharivaan|Thari-vaan]]
 : the custodians, the Dawn Tending and the Rite of Last Tending

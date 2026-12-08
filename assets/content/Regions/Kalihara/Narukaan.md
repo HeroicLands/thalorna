@@ -45,7 +45,7 @@ The forest is held in reaches, each by its own lineage, and the town keeps no or
 
 ## What the City Lives By {#what-the-city-lives-by}
 
-More of the forest's goods come to Narukaan than to any other town. The forest lineages bring skins, feathers, dried meat, fruit, resin, spice bark and timber taken by count, each lineage keeping in its [sílhari]{.name data-type="lore/custom"} accounts what it took from its reach, and trade them on the landing for grain, cloth and fish from the terraces across the water. The boats of the eastern shore carry the town's trade, and boat households of the town carry it back. Lineage credit carries the forest through Deepwater, when the streams flood the lower forest and the hunters keep to their camps.
+More of the forest's goods come to Narukaan than to any other town. The forest lineages bring skins, feathers, dried meat, fruit, resin, spice bark and timber taken by count, each lineage keeping in its [silkari]{.name data-type="lore/custom"} accounts what it took from its reach, and trade them on the landing for grain, cloth and fish from the terraces across the water. The boats of the eastern shore carry the town's trade, and boat households of the town carry it back. Lineage credit carries the forest through Deepwater, when the streams flood the lower forest and the hunters keep to their camps.
 
 ## Faith and Observance {#faith-and-festivals}
 

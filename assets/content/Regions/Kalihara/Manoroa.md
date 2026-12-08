@@ -51,7 +51,7 @@ What goes down to the ports goes from here. Porters of the valley lineages carry
 
 ## Faith and Observance {#faith-and-festivals}
 
-The town keeps the [Three Observances]{.name data-type="lore/custom"} of [[affiliation-tharivaan|Thári-vaan]] like any household of the island, and its households hold the Seasonal Recitations at their own thresholds. The market hall holds the largest recitation on the eastern shore at Dry-Turn, when the lineages who have come in for the assembly stay to recite the rainfall of the year just ended together. Custodians come down the road from [[place-mirthaan|Mirthaan]] to tend the wind-stone of the pass with the Avoluthei, and they rest at Manoroa on the way.
+The town keeps the [Three Observances]{.name data-type="lore/custom"} of [[affiliation-tharivaan|Thari-vaan]] like any household of the island, and its households hold the Seasonal Recitations at their own thresholds. The market hall holds the largest recitation on the eastern shore at Dry-Turn, when the lineages who have come in for the assembly stay to recite the rainfall of the year just ended together. Custodians come down the road from [[place-mirthaan|Mirthaan]] to tend the wind-stone of the pass with the Avoluthei, and they rest at Manoroa on the way.
 
 ## Where a Party Lodges {#lodging}
 

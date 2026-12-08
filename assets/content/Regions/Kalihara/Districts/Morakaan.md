@@ -396,7 +396,7 @@ data:
       holder: the lineage Marivoal
       population: {actual: 420}
       market: local
-      notes: "Warm Stone. The households of the Massif and its shores below the sanctuary of Veshvaan, named for the mount. They keep the landings, the boats and the gardens, and carry the custodians across the lake. Its market is Murilao."
+      notes: "Warm Stone. The households of the Massif and its shores below the sanctuary of Visvaan, named for the mount. They keep the landings, the boats and the gardens, and carry the custodians across the lake. Its market is Murilao."
     - settlement: Luamorun
       polity: affiliation-morakaan
       location: place-klhrlake
@@ -539,7 +539,7 @@ sohl: {system: {commonSkills: [kalihrlng, valtarlng]}}
 
 Morakaan (_morakaan_, "the keeping of the terraces") is one of the six districts of [[affiliation-kalihara|Kalihara]]. It holds the northern reach of [[place-klhrestrrc|the Eastern Terraces]] along the eastern shore of [[place-klhrlake|the Bowl Lake]], the upper valleys under [[place-klhrcldpss|the Cloud Pass]], the valleys of [[place-mirthaan|Mirthaan]], the inner face of the eastern Ring, and the households of [[place-klhrmassif|the Massif]] out in the lake. It is terrace country, wall above wall from the shore to the crest, worked by the same lineages for thirty generations or more.
 
-The district is its villages: the lineage villages of the terraces, the pass, the Ring's inner face and the eastern shore, six market towns, and the hamlets and farms around every town. Its assembly meets at [[place-ithorianu|Ithorinu]], where the Elders keep their inland houses and the island's record of Council decisions is kept, and once a year the six Speakers of the island meet there as well. The sanctuaries of Mirthaan and [[place-veshvaan|Veshvaan]] stand inside its country and outside the district; their custodians serve the faith.
+The district is its villages: the lineage villages of the terraces, the pass, the Ring's inner face and the eastern shore, six market towns, and the hamlets and farms around every town. Its assembly meets at [[place-ithorianu|Ithorinu]], where the Elders keep their inland houses and the island's record of Council decisions is kept, and once a year the six Speakers of the island meet there as well. The sanctuaries of Mirthaan and [[place-veshvaan|Visvaan]] stand inside its country and outside the district; their custodians serve the faith.
 
 ## The Assembly {#how-it-is-ruled}
 
@@ -601,5 +601,5 @@ Morakaan is [[affiliation-kalihara|Kalihara]]'s and answers to the Council throu
 [[affiliation-lineageavoluthei|The Lineage Avoluthei]] and [[place-avoluthei|Avoluthei]]
 : the holders of the pass and their village
 
-[[place-mirthaan|Mirthaan]] and [[place-veshvaan|Veshvaan]]
+[[place-mirthaan|Mirthaan]] and [[place-veshvaan|Visvaan]]
 : the sanctuaries inside its country

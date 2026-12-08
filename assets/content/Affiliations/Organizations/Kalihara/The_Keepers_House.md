@@ -73,7 +73,7 @@ The office of the Keeper of the Failing Works is of recent and unadmitted creati
 
 ## Relations
 
-The House belongs to the custodianship and keeps its ranks. Its custodians have lost the most to the failing, and [[affiliation-silharicircle|the Sílhari circle]] argues that the principles behind the works must be found.
+The House belongs to the custodianship and keeps its ranks. Its custodians have lost the most to the failing, and [[affiliation-silharicircle|the Silkari circle]] argues that the principles behind the works must be found.
 
 ## See Also {#see-also}
 
@@ -86,5 +86,5 @@ The House belongs to the custodianship and keeps its ranks. Its custodians have 
 [[lore-klhrsnctrs|The Sanctuaries of Kalihara]]
 : where the held stones go
 
-[[affiliation-tharivaan|Thári-vaan]]
+[[affiliation-tharivaan|Thari-vaan]]
 : the custodians and the Rite of Last Tending

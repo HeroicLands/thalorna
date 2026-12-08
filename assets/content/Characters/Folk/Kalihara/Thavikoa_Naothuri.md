@@ -88,7 +88,7 @@ None.
 ### Affiliations
 
 - **[[affiliation-luorei|Luorei]]**: Thavikoa is an Ithakan and holds the office of Voice of the Works.
-- **[[affiliation-tharivaan|Thári-vaan]]**: he is a kaan-vaar.
+- **[[affiliation-tharivaan|Thari-vaan]]**: he is a kaan-vaar.
 - **[[affiliation-kalihara|Kalihara]]**: he stands as an Ithakan of the lineage [Naothuri]{.name data-type="affiliation/lineage"}.
 
 ## Plot Hooks

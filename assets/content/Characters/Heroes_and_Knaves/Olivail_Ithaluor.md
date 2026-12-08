@@ -3,7 +3,7 @@ shortcode: olvlthlr
 name: {full: Olivail Ithaluor, given: Olivail, clan: Ithaluor}
 type: being
 subType: character
-description: "The white-haired astrologer of Ilovanu, trained at the pilots' observatory on Telvari, whose readings the Kubasari have consulted before every great venture for thirty years and who is finishing an atlas of the heavens she has begun to fear."
+description: "The white-haired astrologer of Ilovanu, trained at the pilots' observatory on Thilvari, whose readings the Kubasari have consulted before every great venture for thirty years and who is finishing an atlas of the heavens she has begun to fear."
 tags: [heroes-and-knaves, guilded, mages]
 data:
   icon: icon-person
@@ -472,7 +472,7 @@ Olivail was born in [[place-ilovanu|Ilovanu]], the principal port of [[affiliati
 
 ### The Pilots' Observatory
 
-At fifteen she ran away to [[place-telvari|Telvari]], the pilots' islet off the eastern approaches, where the pilots keep an observatory to watch the tides, the currents and the night sky. Its keeper was an old scholar the port called [Olithinei]{.name data-type="being/npc"}, the star-reckoner, who had come out from the west half a lifetime before and never gone home. He took her in, and for twelve years she lived on the islet, learning the practical astronomy of navigation and timekeeping by day and, by night, the art he valued more: astrology, the conviction that the heavens move the affairs of people as surely as the moon moves the tide.
+At fifteen she ran away to [[place-telvari|Thilvari]], the pilots' islet off the eastern approaches, where the pilots keep an observatory to watch the tides, the currents and the night sky. Its keeper was an old scholar the port called [Olithinei]{.name data-type="being/npc"}, the star-reckoner, who had come out from the west half a lifetime before and never gone home. He took her in, and for twelve years she lived on the islet, learning the practical astronomy of navigation and timekeeping by day and, by night, the art he valued more: astrology, the conviction that the heavens move the affairs of people as surely as the moon moves the tide.
 
 Where other astrologers memorized the traditional correspondences, Olivail understood the mechanics of the heavens by instinct and reasoned from them to their meanings. When Olithinei died she was twenty-seven, and her name had already crossed the water. Foreign factors had their voyages charted by her, merchant houses timed their contracts by her, and the [[affiliation-panepistmm|Epistémion]], the scholarly federation of the western part of the [[place-ankrscntnnt|Ankaris Continent]], offered her membership by letter.
 
@@ -539,7 +539,7 @@ Doubt
 ## Plot Hooks
 
 The Breaking Sky
-: Olivail's observations show planets straying from their predicted places and stars shifting in ways that should be impossible. Makithua Theiluori wants the findings kept from the House of Factors for fear of what they do to the spice prices, while scholars across the water begin writing of the same anomalies. Olivail asks a party to carry her tables to the pilots at Telvari and bring back their own night's reckoning to set beside hers.
+: Olivail's observations show planets straying from their predicted places and stars shifting in ways that should be impossible. Makithua Theiluori wants the findings kept from the House of Factors for fear of what they do to the spice prices, while scholars across the water begin writing of the same anomalies. Olivail asks a party to carry her tables to the pilots at Thilvari and bring back their own night's reckoning to set beside hers.
 
 The Foreign Captain
 : Olivail asks a party to find a foreign captain who sailed out of Ilovanu thirty years ago and learn what became of the passenger he carried. She will not say why.
@@ -556,4 +556,4 @@ Some of Ialonei's false predictions kept clients from ventures that Olivail's ow
 :::
 
 The Stolen Atlas
-: Someone steals the nearly finished atlas from her chamber at the Telvari observatory, and with it months of final calculations. Olivail asks a party to find it before a ship leaves the harbor with it, and the harbor-warden's inquiry is the only thing that can hold a ship.
+: Someone steals the nearly finished atlas from her chamber at the Thilvari observatory, and with it months of final calculations. Olivail asks a party to find it before a ship leaves the harbor with it, and the harbor-warden's inquiry is the only thing that can hold a ship.

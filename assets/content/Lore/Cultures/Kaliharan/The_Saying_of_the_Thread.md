@@ -467,7 +467,7 @@ nalanu, ir luarei, vaei korarua naruari ia vi.
 
 ## See Also
 
-[[affiliation-tharivaan|Thári-vaan]]
+[[affiliation-tharivaan|Thari-vaan]]
 : the ranks, the keepers' threads and the Rite of Last Tending
 
 [[place-mirthaan|Mirthaan]]

@@ -3,13 +3,13 @@ shortcode: arovaelthein
 name: {full: Arovail Theinuvail, en: [Elder Arovail]}
 type: being
 subType: npc
-description: "A kaan-thari of Thal-ari and the Elder of the Sílhari Circle, who holds that kaan-vaar has failed, convenes the circle in small company and decides who reads which slab and who goes abroad."
+description: "A kaan-thari of Thal-ari and the Elder of the Silkari Circle, who holds that kaan-vaar has failed, convenes the circle in small company and decides who reads which slab and who goes abroad."
 tags: []
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [cleric, scholar]
-  occupation: Elder of the Sílhari Circle
+  occupation: Elder of the Silkari Circle
   lore: []
   culture: kaliharanclt
   homes: [thalari]
@@ -52,9 +52,9 @@ Arovail Theinuvail is a 69-year-old man who stands 5'10" tall with a light build
 
 # Dossier {#dossier}
 
-**Age 69. Elder of the Sílhari Circle. Wants the slabs whose procedures have been lost read, and someone found who can read them, if that someone must come from abroad.**
+**Age 69. Elder of the Silkari Circle. Wants the slabs whose procedures have been lost read, and someone found who can read them, if that someone must come from abroad.**
 
-Arovail Theinuvail is a kaan-thari of the [Ithakan]{.name data-type="affiliation/order"}, formed at and living at [[place-thalari|Thal-ari]], the sanctuary on the western slopes of [[place-klhrring|the Ring]] that trains the custodians of the coast and the sea. He is the Elder of [[affiliation-silharicircle|the Sílhari Circle]]: he convenes the circle, calls its meetings, and settles who reads which slab and who goes abroad. The circle holds that kaan-vaar has failed, that the procedures kept exactly for eighty centuries will not keep the works any longer, and that the principles behind them must be sought abroad if the island cannot supply them.
+Arovail Theinuvail is a kaan-thari of the [Ithakan]{.name data-type="affiliation/order"}, formed at and living at [[place-thalari|Thal-ari]], the sanctuary on the western slopes of [[place-klhrring|the Ring]] that trains the custodians of the coast and the sea. He is the Elder of [[affiliation-silharicircle|the Silkari Circle]]: he convenes the circle, calls its meetings, and settles who reads which slab and who goes abroad. The circle holds that kaan-vaar has failed, that the procedures kept exactly for eighty centuries will not keep the works any longer, and that the principles behind them must be sought abroad if the island cannot supply them.
 
 ## Background
 
@@ -74,7 +74,7 @@ He wants the lost procedures read and the principles behind the works found, and
 
 ### Strengths
 
-He can read some of the oldest form of the marks, which few custodians outside Veshvaan attempt, and the circle trusts him to keep its counsel.
+He can read some of the oldest form of the marks, which few custodians outside Visvaan attempt, and the circle trusts him to keep its counsel.
 
 ### Weaknesses
 
@@ -97,18 +97,18 @@ None.
 
 ### Affiliations
 
-- **[[affiliation-silharicircle|The Sílhari Circle]]**: Arovail is a Companion and holds the office of Elder of the Circle.
-- **[[affiliation-tharivaan|Thári-vaan]]**: he is a kaan-thari.
+- **[[affiliation-silharicircle|The Silkari Circle]]**: Arovail is a Companion and holds the office of Elder of the Circle.
+- **[[affiliation-tharivaan|Thari-vaan]]**: he is a kaan-thari.
 - **[[affiliation-theivao|Theivao]]**: he sits with the assembly as its Voice of the Works, heard first whenever the shifting grounds come before it, and he asks the delegates to bring him every pattern they find in them.
 - **[[affiliation-kalihara|Kalihara]]**: he stands as an Ithakan.
 
 ## Plot Hooks
 
-1. _Ilovanu · Abroad — The Magister's Buyer._ A foreign scholar in Ilovanu's quarter has a buyer for [[miscgear-thessansdiagrams|his drawings of a failing work]]. [[affiliation-silharicircle|The Sílhari Circle]] has a better offer, and the Wardens have a boat.
-2. _Vashurán · Abroad — Passage for a Seeker._ The circle needs passage abroad for a second custodian on a Taruzelian hull out of [[place-vashuran|Vashurán]], with no questions asked and no word to the harbor-warden of [[affiliation-wardensapproaches|the Wardens]]. Arovail wants the party to find the captain and keep the custodian's purpose from her.
+1. _Ilovanu · Abroad — The Magister's Buyer._ A foreign scholar in Ilovanu's quarter has a buyer for [[miscgear-thessansdiagrams|his drawings of a failing work]]. [[affiliation-silharicircle|The Silkari Circle]] has a better offer, and the Wardens have a boat.
+2. _Vasuran · Abroad — Passage for a Seeker._ The circle needs passage abroad for a second custodian on a Taruzelian hull out of [[place-vashuran|Vasuran]], with no questions asked and no word to the harbor-warden of [[affiliation-wardensapproaches|the Wardens]]. Arovail wants the party to find the captain and keep the custodian's purpose from her.
 
 :::secret
 
-1. _Veshvaan · Council — A Reader Through the Pass._ Arovail wants one foreign reader of old marks walked inland through the Cloud Pass and rowed to [[place-veshvaan|Veshvaan]], and he means to get the custodians' leave for the walk without the Council learning that the reader is for the archive, whose plaques leave it only as [[miscgear-archiverubbing|rubbings]].
+1. _Visvaan · Council — A Reader Through the Pass._ Arovail wants one foreign reader of old marks walked inland through the Cloud Pass and rowed to [[place-veshvaan|Visvaan]], and he means to get the custodians' leave for the walk without the Council learning that the reader is for the archive, whose plaques leave it only as [[miscgear-archiverubbing|rubbings]].
 
 :::

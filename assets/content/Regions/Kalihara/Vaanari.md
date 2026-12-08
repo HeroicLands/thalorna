@@ -3,7 +3,7 @@ shortcode: vaanari
 name: {full: Vaanari}
 type: place
 subType: settlement
-description: "The terraces' gathering town of Thári-vaan, where the lineages of the southern shore recite the year aloud together at Dry-Turn and Wet-Turn."
+description: "The terraces' gathering town of Thari-vaan, where the lineages of the southern shore recite the year aloud together at Dry-Turn and Wet-Turn."
 tags: [city, market]
 data:
   demonym: null
@@ -18,12 +18,12 @@ data:
   packFolder: kalihara
   government: kulanoa
   culture: kaliharanclt
-  notes: "The terraces' gathering town of Thári-vaan, where the lineages of the southern shore recite the year aloud together at Dry-Turn and Wet-Turn."
+  notes: "The terraces' gathering town of Thari-vaan, where the lineages of the southern shore recite the year aloud together at Dry-Turn and Wet-Turn."
 ---
 
 ## Overview {#overview}
 
-Vaanari is where the terraces of the southern shore say their year aloud. It stands in a broad valley of [[place-klhrestrrc|the Eastern Terraces]] on the southern reach of the shore of [[place-klhrlake|the Bowl Lake]], half a day south of [[place-koathevoi|Koathivai]], and thirteen thousand people live in it. The Kaliharans call it _vaanari_ (right tending of the Whole), because it is the terraces' gathering town of [[affiliation-tharivaan|Thári-vaan]]: at Dry-Turn and Wet-Turn the lineages of the southern shore come in from their walls and recite the year together, household after household, in the round amphitheater of terraces at the valley's head. It is a market town of the district of [[affiliation-kulanoa|Kulanoa]] in [[affiliation-kalihara|Kalihara]].
+Vaanari is where the terraces of the southern shore say their year aloud. It stands in a broad valley of [[place-klhrestrrc|the Eastern Terraces]] on the southern reach of the shore of [[place-klhrlake|the Bowl Lake]], half a day south of [[place-koathevoi|Koathivai]], and thirteen thousand people live in it. The Kaliharans call it _vaanari_ (right tending of the Whole), because it is the terraces' gathering town of [[affiliation-tharivaan|Thari-vaan]]: at Dry-Turn and Wet-Turn the lineages of the southern shore come in from their walls and recite the year together, household after household, in the round amphitheater of terraces at the valley's head. It is a market town of the district of [[affiliation-kulanoa|Kulanoa]] in [[affiliation-kalihara|Kalihara]].
 
 ## Arriving {#arriving}
 

@@ -82,7 +82,7 @@ The Khazari came later, after [[lore-khazararrv|the Coming of the Khazari]], and
 :::secret
 The Kaliharans place the Senali visit after [[lore-itharidprt|the Departure of the Teachers]] and the Khazari visit later still. They reckon the departure itself as tradition, in centuries, and the visits more loosely still.
 
-The custodians' record keeps one thing more of the Senali visit: the Senali recognized something familiar in [[affiliation-tharivaan|Thári-vaan]]. No Kaliharan source says what it was, and it did not persuade the custodians to open the island any wider. [[lore-senalircgnzd|What the Senali Recognized]] holds that record and its limits.
+The custodians' record keeps one thing more of the Senali visit: the Senali recognized something familiar in [[affiliation-tharivaan|Thari-vaan]]. No Kaliharan source says what it was, and it did not persuade the custodians to open the island any wider. [[lore-senalircgnzd|What the Senali Recognized]] holds that record and its limits.
 
 The Senali keep their own account of the visit and do not tell it to outsiders. The older people whose teaching the island keeps had left Kalihara but were still in the world when the wayfarers came ([[lore-itharicntc|The Senali Meet the Earlier Strangers]]). The island has shared its own account with neither elder people.
 :::

@@ -82,7 +82,7 @@ data:
       field: The keeping
       gloss: "the keepers' threads, the cord recording a line of teachers"
       built: ["kaan-", "sari-", "val-"]
-    - form: sílhari
+    - form: silkari
       class: "n"
       field: The keeping
       gloss: "clear looking, the daily habit of attentive watching"
@@ -90,7 +90,7 @@ data:
       class: "n"
       field: The keeping
       gloss: "a clear-seer of the keepers, who coordinates custodial practice"
-      built: [sílhari, "kaan-"]
+      built: [silkari, "kaan-"]
     - form: "vaan-ari"
       class: "n"
       field: The keeping
@@ -6187,10 +6187,10 @@ data:
     - {name: Struck Off, tongue: translation}
     - {name: Sul-vaan, tongue: kalihari, built: [sul-, vaan-]}
     - {name: Sulkula, tongue: kalihari, built: [sul-, kula-]}
-    - {name: silkan, tongue: kalihari, built: [sílhari, kaan-]}
+    - {name: silkan, tongue: kalihari, built: [silkari, kaan-]}
     - {name: Thavonei, tongue: kalihari, kind: given, built: [thavo-, -nei]}
     - {name: Teacher of the kaan-sili, tongue: translation}
-    - {name: Telvari, tongue: kalihari, kind: place}
+    - {name: Thilvari, tongue: kalihari, kind: place}
     - {name: Tender of the Sill, tongue: translation}
     - {name: Terrace Mole, tongue: translation}
     - {name: Thal-ari, tongue: kalihari, kind: place}
@@ -6230,12 +6230,12 @@ data:
     - {name: The Sanctuaries of Kalihara, tongue: translation}
     - {name: The Sanctuary of Mirthaan, tongue: translation}
     - {name: The Sanctuary of Thal-ari, tongue: translation}
-    - {name: The Sanctuary of Veshvaan, tongue: translation}
+    - {name: The Sanctuary of Visvaan, tongue: translation}
     - {name: The Saying of the Thread, tongue: translation}
     - {name: The Southern Stair, tongue: translation}
     - {name: The Still-Water Sill, tongue: translation}
-    - {name: The Sílhari Circle, tongue: translation}
-    - {name: The Telvari Stone, tongue: translation}
+    - {name: The Silkari Circle, tongue: translation}
+    - {name: The Thilvari Stone, tongue: translation}
     - {name: The Tending-Stones, tongue: translation}
     - {name: The Wardens, tongue: translation}
     - {name: The Wardens of the Approaches, tongue: translation}
@@ -6244,7 +6244,7 @@ data:
     - {name: The Wind-Stones, tongue: translation}
     - {name: Theinuvail, tongue: kalihari, kind: byname}
     - {name: Those Who Came Before, tongue: translation}
-    - {name: Thári-vaan, tongue: kalihari, built: [thari-, vaan-]}
+    - {name: Thari-vaan, tongue: kalihari, built: [thari-, vaan-]}
     - {name: Turned Out, tongue: translation}
     - {name: Unheard, tongue: translation}
     - {name: Unkept, tongue: translation}
@@ -6253,8 +6253,8 @@ data:
     - {name: Vaarvanu, tongue: kalihari, built: [vaar-, vanu-]}
     - {name: Vailukoa, tongue: kalihari, kind: place}
     - {name: Vailvanu, tongue: kalihari, built: [vail-, vanu-]}
-    - {name: Vashurán, tongue: kalihari, kind: place}
-    - {name: Veshvaan, tongue: kalihari, kind: place}
+    - {name: Vasuran, tongue: kalihari, kind: place}
+    - {name: Visvaan, tongue: kalihari, kind: place}
     - {name: Warden of a Sanctuary, tongue: translation}
     - {name: Warden of the Approaches, tongue: translation}
     - {name: Watcher, tongue: translation}
@@ -6571,7 +6571,7 @@ data:
       instead: Thal-ari
       why: "the apostrophe is the catch, so two joined words take a hyphen"
     - form: "Thári'vaan"
-      instead: Thári-vaan
+      instead: Thari-vaan
       why: "the apostrophe is the catch, so two joined words take a hyphen"
 sohl:
   system:
@@ -6843,7 +6843,7 @@ Port Kalihari retains perhaps 70% of Interior Kalihari vocabulary; the remaining
 Geographic and cultural separation has produced subtle but noticeable dialects:
 
 - **Interior High Speech** (the interior): Purest form, slowest pronunciation, most conservative grammar. Considered the prestige dialect by Kaliharans.
-- **Coastal variants**: Faster speech and Valtari loanwords. Regional ports ([[place-ilovanu|Ilovanu]], [[place-vashuran|Vashurán]]) have their own coastal flavors.
+- **Coastal variants**: Faster speech and Valtari loanwords. Regional ports ([[place-ilovanu|Ilovanu]], [[place-vashuran|Vasuran]]) have their own coastal flavors.
 - **Sacred register**: Employed in rituals and formal contexts. Old words, elevated vocabulary, exaggerated tonal patterns.
 
 A trader from Ilovanu sounds practical and modern beside an interior elder, whose Kalihari sounds ceremonial and ancient.
@@ -6910,7 +6910,7 @@ Lineage names are **compound descriptors of natural phenomena**, encoding both l
 - _Marivoal_ = "warm stone" (strength, heat, steadfastness)
 - _Naothuri_ = "green wind" (renewal, change, life force)
 
-Understanding a Kaliharan's lineage name requires knowledge of [[affiliation-tharivaan|Thári-vaan]] cosmology—the Kaliharan spiritual system that sees all natural forces as expressions of sacred interconnection. To be born of "bright canopy" lineage is to carry the spiritual weight of growth and protection.
+Understanding a Kaliharan's lineage name requires knowledge of [[affiliation-tharivaan|Thari-vaan]] cosmology—the Kaliharan spiritual system that sees all natural forces as expressions of sacred interconnection. To be born of "bright canopy" lineage is to carry the spiritual weight of growth and protection.
 
 ### Household Names
 
@@ -7003,7 +7003,7 @@ FROM edges WHERE language = 'thalorna-note-skill-kalihrlng' ORDER BY position
 
 ### Clusters
 
-Consonants stand apart, a vowel between each, inside a stem. Two meet where a stem closing on a consonant takes another stem, as in kaan-sili, and in a few old words such as sílhari.
+Consonants stand apart, a vowel between each, inside a stem. Two meet where a stem closing on a consonant takes another stem, as in kaan-sili, and in a few old words such as silkari.
 
 ```sql
 SELECT 'Most consonants together inside a word' AS "Rule", max AS "Count"
@@ -7062,7 +7062,7 @@ ORDER BY position
 
 **A port** is a compound naming what the place is to the island: [[place-ilovanu|Ilovanu]] is _ilo-_ door and _vanu-_ water, the water-door through which the world is admitted, and [[place-nalurithan|Nalurithan]] is _nalu-_ a river mouth with _rithan_ to flow, the running mouth on which the town stands.
 
-**A byname** is a word of this page given to a stranger the port has no other name for. The old scholar of the pilots' observatory on [[place-telvari|Telvari]] is _[Olithinei]{.name data-type="being/npc"}_, the star-reckoner.
+**A byname** is a word of this page given to a stranger the port has no other name for. The old scholar of the pilots' observatory on [[place-telvari|Thilvari]] is _[Olithinei]{.name data-type="being/npc"}_, the star-reckoner.
 
 ## Scope {#scope}
 

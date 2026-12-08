@@ -3,7 +3,7 @@ shortcode: maithorinael
 name: {full: Maithori Nailithuri, en: [Seer Maithori]}
 type: being
 subType: npc
-description: "A wandering seer of Vashurán, of the fern-gully lineage Nailithuri, who reads fortunes for the Taruzelian captains and their guards and told Thavonei Reithuri that his last journey is near."
+description: "A wandering seer of Vasuran, of the fern-gully lineage Nailithuri, who reads fortunes for the Taruzelian captains and their guards and told Thavonei Reithuri that his last journey is near."
 tags: []
 data:
   icon: icon-person
@@ -39,7 +39,7 @@ Maithori Nailithuri is a 67-year-old woman who stands 5'6" tall with a medium bu
 
 **Age 67. Wandering seer. Wants her readings heard to the end, and wants to know what she felt when her lineage's stone went white.**
 
-Maithori Nailithuri is a wandering seer of [[place-vashuran|Vashurán]], the Taruzelian captains' port on the eastern coast of [[affiliation-kalihara|Kalihara]]. She reads fortunes on the quay and along the coast road for captains, guards and porters, and she crosses the water with the Taruzelian hulls when a reading pays her passage. She reads the fortune of [[being-tvnrthr|Thavonei Reithuri]] and tells him that his last journey is near and that it will break everything he believes about himself and his craft. He calls her a fraud and cannot forget her.
+Maithori Nailithuri is a wandering seer of [[place-vashuran|Vasuran]], the Taruzelian captains' port on the eastern coast of [[affiliation-kalihara|Kalihara]]. She reads fortunes on the quay and along the coast road for captains, guards and porters, and she crosses the water with the Taruzelian hulls when a reading pays her passage. She reads the fortune of [[being-tvnrthr|Thavonei Reithuri]] and tells him that his last journey is near and that it will break everything he believes about himself and his craft. He calls her a fraud and cannot forget her.
 
 ## Background
 
@@ -71,7 +71,7 @@ She speaks a warning that nobody can fit into their plans, and she does not soft
 
 ### Companions
 
-- The Taruzelian captains and guards of Vashurán who pay for her readings.
+- The Taruzelian captains and guards of Vasuran who pay for her readings.
 
 ### Patrons
 
@@ -88,5 +88,5 @@ None. Some of those she reads for call her a fraud.
 ## Plot Hooks
 
 1. **The seer's warning.** Thavonei wants to hear Maithori's reading again before accepting a difficult journey. Finding the wandering seer costs time that his employer may not grant; traveling without an answer leaves him weighing her words against his own judgment.
-2. _Vashurán · Abroad — The Seer's Passage._ Maithori wants passage across the water to [[place-qudumel2|Kudumel]] on a Taruzelian hull, to find [[being-tvnrthr|Thavonei Reithuri]] and finish the reading he walked away from. She wants a party who can make the captain take a passenger who pays in readings.
-3. _Vashurán · Tending — The Gully Stone._ Maithori wants someone to go up to [[place-klhrestrrc|the eastern terraces]], where the custodians of [[place-mirthaan|Mirthaan]] tend the works, and see whether the fern gully of her lineage still grows as it did before its stone went white. She will not go herself.
+2. _Vasuran · Abroad — The Seer's Passage._ Maithori wants passage across the water to [[place-qudumel2|Kudumel]] on a Taruzelian hull, to find [[being-tvnrthr|Thavonei Reithuri]] and finish the reading he walked away from. She wants a party who can make the captain take a passenger who pays in readings.
+3. _Vasuran · Tending — The Gully Stone._ Maithori wants someone to go up to [[place-klhrestrrc|the eastern terraces]], where the custodians of [[place-mirthaan|Mirthaan]] tend the works, and see whether the fern gully of her lineage still grows as it did before its stone went white. She will not go herself.

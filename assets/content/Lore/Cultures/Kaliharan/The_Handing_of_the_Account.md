@@ -3,7 +3,7 @@ shortcode: handingaccount
 name: {full: The Handing of the Account}
 type: lore
 subType: literature
-description: "A Koathivai woman's sílhari account, said through by her daughter at the first Deepwater after her death: sixty years of one terrace, its frogs, its swifts and its wall, the lake climbing the wall course by course until the terrace lies under the water, the custodian who said the count back and nothing else, and the morning the daughter looked in her place."
+description: "A Koathivai woman's silkari account, said through by her daughter at the first Deepwater after her death: sixty years of one terrace, its frogs, its swifts and its wall, the lake climbing the wall course by course until the terrace lies under the water, the custodian who said the count back and nothing else, and the morning the daughter looked in her place."
 tags: [kalihara]
 data:
   culture: kaliharanclt
@@ -21,7 +21,7 @@ data:
 # terran_analog: "The farmer's day-book and the weather diary kept for a lifetime, and the oral household histories of island peoples recited at a death. Departs: nothing in it mourns, nothing in it explains, and the dead woman's words are said unchanged by the one who now holds them."
 ---
 
-A [[lore-kaliharanclt|Kaliharan]] keeps a sílhari account from the evening she is given it at six or seven, adds to it every day of her life, and recites it to her household; at her death it passes into the household's recitation and is said in her words by whoever now holds her part. **The Handing of the Account** is the first saying of a dead woman's account by the one who holds it after her, at the first [[lore-walksreckon|Deepwater]] after the death, when the household keeps to its threshold and says its accounts over so that none drifts. The holder says the account through in the dead woman's words, adding nothing and leaving nothing out, and then says one entry of her own, which is the last entry of the account and the first of the holding.
+A [[lore-kaliharanclt|Kaliharan]] keeps a silkari account from the evening she is given it at six or seven, adds to it every day of her life, and recites it to her household; at her death it passes into the household's recitation and is said in her words by whoever now holds her part. **The Handing of the Account** is the first saying of a dead woman's account by the one who holds it after her, at the first [[lore-walksreckon|Deepwater]] after the death, when the household keeps to its threshold and says its accounts over so that none drifts. The holder says the account through in the dead woman's words, adding nothing and leaving nothing out, and then says one entry of her own, which is the last entry of the account and the first of the holding.
 
 The account rendered here is that of [Nailuvao Koathivai]{.name data-type="being/npc"}, who held the lowest terrace of a household of [[place-koathevoi|Koathivai]] on the eastern shore of [[place-klhrlake|the Bowl Lake]], as her daughter [Reithani Koathivai]{.name data-type="being/npc"} said it at the Deepwater after she died. A full account holds an entry for every day of a life, and the saying of one takes the whole of a Deepwater. The household chose the entries rendered here as the ones it says when it says Nailuvao's account short, as households do for a guest. Where the daughter says her mother's household name, the rendering gives the full name, as the house would give it to anyone outside it.
 
@@ -127,8 +127,8 @@ _Deepwater, the eight hundred and first Walk, the year of it, the eleventh day._
 [[place-klhrlake|The Bowl Lake]]
 : the lake, its reed-beds and its herons
 
-[[affiliation-tharivaan|Thári-vaan]]
-: the sílhari account, the Wet-Turn visits and the custodians who make them
+[[affiliation-tharivaan|Thari-vaan]]
+: the silkari account, the Wet-Turn visits and the custodians who make them
 
 [[lore-kaliharanclt|Kaliharan]]
 : the household, the line of the mother, and what is owed the dead

@@ -91,7 +91,7 @@ None.
 
 ### Affiliations
 
-- **[[affiliation-tharivaan|Thári-vaan]]**: Kuithani is a kaan-vaar.
+- **[[affiliation-tharivaan|Thari-vaan]]**: Kuithani is a kaan-vaar.
 - **[[affiliation-kalihara|Kalihara]]**: she stands as an Ithakan.
 
 ## Plot Hooks

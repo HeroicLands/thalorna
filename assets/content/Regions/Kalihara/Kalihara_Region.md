@@ -32,15 +32,15 @@ Every stretch of the interior is held by a lineage, and a lineage takes its name
 
 The climate is hot and humid year-round, cooler on the heights, and the monsoon's four turnings order every calendar on the island. The jungle holds plants and animals found nowhere else on Thalorna, among them the [[being-mbrydct|Ember-eyed Cat]], the [[being-cnpyglr|Canopy Glider]], the [[being-slndtrtl|Island Turtle]] and the [[being-mngbhmth|Mangrove Behemoth]] of the eastern shore, with the trees and blooms of its [[lore-klhrflora|flora]], and the terraces, worked by the same lineages for thirty generations, feed the whole population without any trade in staple goods. The surrounding waters run with currents that experienced sailors call uncanny, and the Kaliharans hold that the works of the interior have something to do with them.
 
-Beyond its mountains, its bowl and its lake, the named places of the interior are the custodians' sanctuaries, of which there are about two dozen. [[place-veshvaan|Veshvaan]], on the Massif in the middle of the lake, is the oldest; [[place-thalari|Thal-ari]] stands on the western slopes of the Ring, facing the sea, and [[place-mirthaan|Mirthaan]] in the eastern river valleys of the Bowl. No foreigner has visited any of them.
+Beyond its mountains, its bowl and its lake, the named places of the interior are the custodians' sanctuaries, of which there are about two dozen. [[place-veshvaan|Visvaan]], on the Massif in the middle of the lake, is the oldest; [[place-thalari|Thal-ari]] stands on the western slopes of the Ring, facing the sea, and [[place-mirthaan|Mirthaan]] in the eastern river valleys of the Bowl. No foreigner has visited any of them.
 
 ## Peoples and Culture
 
-The Kaliharans are one people and two kinds. The Kaliharan of the interior keeps the [Three Observances]{.name data-type="lore/custom"} of [[affiliation-tharivaan|Thári-vaan]], tends a terrace, grove or stretch of shore that is his, and has probably never met a foreigner. The Kaliharan of the ports speaks three trade tongues, lives beside Vedyaran and Taruzelian families, and is almost never admitted inland either. Both hold that the arrangement is the cost of touching the world without letting it in. What they believe and what a person owes are set out under [[lore-kaliharanclt|Kaliharan]]; the language is [[skill-kalihrlng|Kalihari]], with the harbor pidgin [[skill-valtarlng|Valtari]] in the ports.
+The Kaliharans are one people and two kinds. The Kaliharan of the interior keeps the [Three Observances]{.name data-type="lore/custom"} of [[affiliation-tharivaan|Thari-vaan]], tends a terrace, grove or stretch of shore that is his, and has probably never met a foreigner. The Kaliharan of the ports speaks three trade tongues, lives beside Vedyaran and Taruzelian families, and is almost never admitted inland either. Both hold that the arrangement is the cost of touching the world without letting it in. What they believe and what a person owes are set out under [[lore-kaliharanclt|Kaliharan]]; the language is [[skill-kalihrlng|Kalihari]], with the harbor pidgin [[skill-valtarlng|Valtari]] in the ports.
 
 ## Politics and Power
 
-The region is held by Kalihara, one polity of lineages and ports under [[affiliation-councilisland|the Council of the Island]], a single Council seated at Ilovanu and governed by layered councils whose composition no foreigner has been told. The custodians of Thári-vaan carry great influence and do not rule. Below the Council the interior is organized around its villages, in six districts governed by assemblies of delegates, each with six market towns where its lineages trade and meet: among them [[place-manoroa|Manoroa]] and [[place-sorinei|Sorinei]] in the valleys behind the eastern ports, [[place-siravao|Siravao]] at the foot of the Southern Stair, [[place-kalorakaan|Kalorakaan]] on the west coast, [[place-ithorianu|Ithorinu]], [[place-koathevoi|Koathivai]] and [[place-vaanari|Vaanari]] on the terraces, and [[place-narukaan|Narukaan]] on the northern lake shore. There is no rival power on the island and never has been: Kalihara has never had an empire, never fought a war of conquest, and never admitted a settler it did not choose.
+The region is held by Kalihara, one polity of lineages and ports under [[affiliation-councilisland|the Council of the Island]], a single Council seated at Ilovanu and governed by layered councils whose composition no foreigner has been told. The custodians of Thari-vaan carry great influence and do not rule. Below the Council the interior is organized around its villages, in six districts governed by assemblies of delegates, each with six market towns where its lineages trade and meet: among them [[place-manoroa|Manoroa]] and [[place-sorinei|Sorinei]] in the valleys behind the eastern ports, [[place-siravao|Siravao]] at the foot of the Southern Stair, [[place-kalorakaan|Kalorakaan]] on the west coast, [[place-ithorianu|Ithorinu]], [[place-koathevoi|Koathivai]] and [[place-vaanari|Vaanari]] on the terraces, and [[place-narukaan|Narukaan]] on the northern lake shore. There is no rival power on the island and never has been: Kalihara has never had an empire, never fought a war of conquest, and never admitted a settler it did not choose.
 
 ## Current Situation {#present}
 
@@ -50,7 +50,7 @@ The region is quiet on its face, and the quarrels in it are all about the works.
 - **The Ring.** Three of the wind-stones on the crest are dead and two more work badly. Storms come over the southern crest whole, the terraces under [[place-klhrcldpss|the Cloud Pass]] have had a dry Wet-Turn, and the Avoluthei, who hold the pass, blame the ports and keep their gate shut a little longer each year.
 - **The Bowl.** The lake stands three hands above the Kuithori's marks and has drowned the lowest terraces of [[place-koathevoi|Koathivai]]. The work at the head of [[place-klhrkthrgap|the Kuithori Gap]] is gray and gives under the hand, and the Kuithori argue whether a live work can be given up.
 - **The lineage villages.** At [[place-narivothei|Narivothei]] and [[place-reithovani|Reithovani]] the stones have gone white. Narivothei has lost its standing and waits on a petition the Council has not answered, and Reithovani has gone silent.
-- **The custodians.** The [[affiliation-silharicircle|Sílhari Circle]] holds that the procedures do not keep the works and that their principles must be sought abroad. The rest of the custodianship holds to the procedures as they were handed down, and the count of the white works rests with the Keeper of the Failing Works at [[place-kuomethei|Kuomithei]].
+- **The custodians.** The [[affiliation-silharicircle|Silkari Circle]] holds that the procedures do not keep the works and that their principles must be sought abroad. The rest of the custodianship holds to the procedures as they were handed down, and the count of the white works rests with the Keeper of the Failing Works at [[place-kuomethei|Kuomithei]].
 
 ## History {#history}
 
@@ -67,10 +67,10 @@ The region's people have lived on the island for as long as their record runs, a
 [[affiliation-kalihara|Kalihara]]
 : the polity that holds this region
 
-[[affiliation-tharivaan|Thári-vaan]]
+[[affiliation-tharivaan|Thari-vaan]]
 : the Living Whole, its custodians and its sanctuaries
 
-[[place-ilovanu|Ilovanu]], [[place-nalurithan|Nalurithan]], [[place-vashuran|Vashurán]], [[place-telvari|Telvari]]
+[[place-ilovanu|Ilovanu]], [[place-nalurithan|Nalurithan]], [[place-vashuran|Vasuran]], [[place-telvari|Thilvari]]
 : the four ports
 
 [[lore-kaliharanclt|Kaliharan]]

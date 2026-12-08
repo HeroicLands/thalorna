@@ -349,7 +349,7 @@ nu sararua manei arai a ni thori vaarei ni theialo lirua sao.
 [[skill-vaarthari|Vaarthari]]
 : the discipline of deep memory, and the holders of record who keep agreements
 
-[[affiliation-tharivaan|Thári-vaan]]
+[[affiliation-tharivaan|Thari-vaan]]
 : the Rite of Last Tending, and the answering set beside the order of standing
 
 [[affiliation-kalihara|Kalihara]]

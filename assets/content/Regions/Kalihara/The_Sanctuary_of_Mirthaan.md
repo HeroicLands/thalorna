@@ -47,8 +47,8 @@ The quarrels come to the sanctuary from both sides. The Kuithori argue whether a
 [[place-klhrestrrc|The Eastern Terraces]]
 : the country the sanctuary stands in
 
-[[affiliation-tharivaan|Thári-vaan]]
+[[affiliation-tharivaan|Thari-vaan]]
 : the custodians, their ranks and their sanctuaries
 
-[[place-veshvaan|Veshvaan]] and [[place-thalari|Thal-ari]]
+[[place-veshvaan|Visvaan]] and [[place-thalari|Thal-ari]]
 : two other sanctuaries of the island

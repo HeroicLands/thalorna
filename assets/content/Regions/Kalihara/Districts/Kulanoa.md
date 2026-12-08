@@ -545,7 +545,7 @@ Each market town is larger than any village, and the district names it among its
 : on the southern reach of the eastern lake shore, with the granaries and the house of the Master of the Terraces; the seat of the assembly
 
 [[place-vaanari|Vaanari]]
-: the terraces' gathering town of Thári-vaan, where the lineages of the southern shore recite the year aloud together at Dry-Turn and Wet-Turn
+: the terraces' gathering town of Thari-vaan, where the lineages of the southern shore recite the year aloud together at Dry-Turn and Wet-Turn
 
 [Noloa]{.name data-type="place/settlement"}
 : on the southern lake shore where the water turns toward the Gap, the boat market whose lineages read the lake's rise on their landing steps

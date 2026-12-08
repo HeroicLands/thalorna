@@ -55,7 +55,7 @@ Ithovali Marithoa is the Harbor-Warden of [[place-ilovanu|Ilovanu]], the officer
 
 ## Background
 
-He was born to a household of the lineage [Marithoa]{.name data-type="affiliation/lineage"} that had come down from the terraces of the River Bend to the port, and a current-stone answered him as a boy on the quay. The Warden of the Approaches of that day took him into a pilot's boat at Telvari, and he brought foreign hulls in past the reefs for years before he was given the anchorage. He speaks [[skill-valtarlng|Valtari]] like a quay-hand and [[skill-kalihrlng|Kalihari]] like an Elder.
+He was born to a household of the lineage [Marithoa]{.name data-type="affiliation/lineage"} that had come down from the terraces of the River Bend to the port, and a current-stone answered him as a boy on the quay. The Warden of the Approaches of that day took him into a pilot's boat at Thilvari, and he brought foreign hulls in past the reefs for years before he was given the anchorage. He speaks [[skill-valtarlng|Valtari]] like a quay-hand and [[skill-kalihrlng|Kalihari]] like an Elder.
 
 Foreign masters have begun to make landfall on the eastern coast without a pilot. The harbor-wardens of the four ports report every sail to the Warden, and the Warden reports to the Council that the approaches hold.
 
@@ -108,6 +108,6 @@ He trusts his own judgment of a foreign master over any report, and acts on it b
 
 :::secret
 
-1. _Telvari · Approaches — Unpiloted._ A hull from the [[place-midhalnrgn|Midhalión Region]] makes landfall at [[place-reithovani|Reithovani]] with no pilot aboard and a captain who says the currents past [[place-telvaristone|the Telvari Stone]] were ordinary. Ithovali reports it as piloted, and the captain is telling the story in the quarter.
+1. _Thilvari · Approaches — Unpiloted._ A hull from the [[place-midhalnrgn|Midhalión Region]] makes landfall at [[place-reithovani|Reithovani]] with no pilot aboard and a captain who says the currents past [[place-telvaristone|the Thilvari Stone]] were ordinary. Ithovali reports it as piloted, and the captain is telling the story in the quarter.
 
 :::

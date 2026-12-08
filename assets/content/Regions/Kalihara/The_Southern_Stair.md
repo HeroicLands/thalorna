@@ -3,7 +3,7 @@ shortcode: klhrsthstr
 name: {full: The Southern Stair, kali: [Avothani]}
 type: place
 subType: feature
-description: "The terraced climb up the southern Ring of Kalihara, a road of cut steps from the valley behind the port of Vashurán to the crest above the Bowl, held by the lineage Avothani."
+description: "The terraced climb up the southern Ring of Kalihara, a road of cut steps from the valley behind the port of Vasuran to the crest above the Bowl, held by the lineage Avothani."
 tags: [pass, mountain, inland]
 data:
   demonym: null
@@ -19,13 +19,13 @@ data:
 
 ## Overview {#overview}
 
-The Southern Stair is the road over the southern side of [[place-klhrring|the Ring]] of [[place-klhrcntnnt|Kalihara]]. It leaves the valley behind [[place-vashuran|Vashurán]], at the foot of [[place-klhrkthrgap|the Kuithori Gap]] on the south-eastern coast, and climbs a long ridge west of the gorge to the crest, terrace above terrace, with the steps of the road and the walls of the terraces built as one work of stone. The Kaliharans call the ridge _avothani_ (high ridge), and the lineage [Avothani]{.name data-type="affiliation/lineage"} that holds the ridge and the stair cut into it is named for it. From the crest the road goes down the inner face to the southern shore of [[place-klhrlake|the Bowl Lake]] in [[place-klhrbowl|the Great Bowl]].
+The Southern Stair is the road over the southern side of [[place-klhrring|the Ring]] of [[place-klhrcntnnt|Kalihara]]. It leaves the valley behind [[place-vashuran|Vasuran]], at the foot of [[place-klhrkthrgap|the Kuithori Gap]] on the south-eastern coast, and climbs a long ridge west of the gorge to the crest, terrace above terrace, with the steps of the road and the walls of the terraces built as one work of stone. The Kaliharans call the ridge _avothani_ (high ridge), and the lineage [Avothani]{.name data-type="affiliation/lineage"} that holds the ridge and the stair cut into it is named for it. From the crest the road goes down the inner face to the southern shore of [[place-klhrlake|the Bowl Lake]] in [[place-klhrbowl|the Great Bowl]].
 
 ## The Lineage and the Road
 
 The lineages of the valley work the lower terraces, and the Avothani hold everything above them: the upper terraces, the steps and the crest. Each household of the Avothani keeps a stretch of the stair and its walls as its own part of the [[affiliation-tharivaan|Whole]], and rebuilds what the rains bring down. A wind-stone stands on the crest at the head of the stair.
 
-The market at the foot of the stair is [[place-siravao|Siravao]], in the valley behind Vashurán, where the stair lineages bring their loads down and the assembly of the district of [[affiliation-thuari|Thuari]] meets on a terraced court.
+The market at the foot of the stair is [[place-siravao|Siravao]], in the valley behind Vasuran, where the stair lineages bring their loads down and the assembly of the district of [[affiliation-thuari|Thuari]] meets on a terraced court.
 
 ## What Is Seen from It
 
@@ -49,7 +49,7 @@ The count of the dead works is kept close by. At [[place-kuomethei|Kuomithei]], 
 [[place-klhrlake|The Bowl Lake]]
 : the shore at the foot of the inner face
 
-[[place-vashuran|Vashurán]]
+[[place-vashuran|Vasuran]]
 : the port below the foot of the stair
 
 [[place-kuomethei|Kuomithei]]

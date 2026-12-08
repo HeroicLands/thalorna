@@ -3,7 +3,7 @@ shortcode: vaelukoa
 name: {full: Vailukoa}
 type: place
 subType: settlement
-description: "A reef village on Kalihara's eastern coast, between Nalurithan and the approaches off Telvari, beside a current-stone that has run intermittently for a generation, where the island's pilots are raised."
+description: "A reef village on Kalihara's eastern coast, between Nalurithan and the approaches off Thilvari, beside a current-stone that has run intermittently for a generation, where the island's pilots are raised."
 tags: [village, coastal, reef, fishing]
 data:
   demonym: null
@@ -17,16 +17,16 @@ data:
   packFolder: kalihara
   government: luanoa
   culture: kaliharanclt
-  notes: "A reef village on Kalihara's eastern coast, between Nalurithan and the approaches off Telvari, beside a current-stone that has run intermittently for a generation, where the island's pilots are raised."
+  notes: "A reef village on Kalihara's eastern coast, between Nalurithan and the approaches off Thilvari, beside a current-stone that has run intermittently for a generation, where the island's pilots are raised."
 ---
 
 ## Overview {#overview}
 
-Vailukoa is the reef village of the eastern coast of [[place-klhrcntnnt|Kalihara]]. It stands on a shore of broken coral between [[place-nalurithan|Nalurithan]] and the approaches off [[place-telvari|Telvari]], behind a reef that shows as a line of white water a mile out, and the Kaliharans call the shore _vailukoa_ (coral shore). The lineage [Vailukoa]{.name data-type="affiliation/lineage"} that holds it takes the name from the shore. Its houses are raised on coral blocks above the tide, and its boats are the long narrow ones that can cross a reef at the top of the water. The village belongs to the district of [[affiliation-luanoa|Luanoa]], and its market is [Nalivei]{.name data-type="place/settlement"}, the market of the mangrove coast.
+Vailukoa is the reef village of the eastern coast of [[place-klhrcntnnt|Kalihara]]. It stands on a shore of broken coral between [[place-nalurithan|Nalurithan]] and the approaches off [[place-telvari|Thilvari]], behind a reef that shows as a line of white water a mile out, and the Kaliharans call the shore _vailukoa_ (coral shore). The lineage [Vailukoa]{.name data-type="affiliation/lineage"} that holds it takes the name from the shore. Its houses are raised on coral blocks above the tide, and its boats are the long narrow ones that can cross a reef at the top of the water. The village belongs to the district of [[affiliation-luanoa|Luanoa]], and its market is [Nalivei]{.name data-type="place/settlement"}, the market of the mangrove coast.
 
 ## The Holding {#the-holding}
 
-The lineage Vailukoa holds the shore, the reef and the channels through it. An inherited work, one of the current-stones that stand on reefs and islets around the island, rises from the reef a short way offshore, and near it the currents run wrong for anyone who does not know them. The lineage knows them, and the village has been the cradle of pilots for as long as the approaches have had a Warden: a child of Vailukoa learns the channels with the first boat, and the pilots who bring foreign hulls in past Telvari are drawn from its households more than from any other. The custodians out of [[place-thalari|Thal-ari]] tend the stone and live in the village in the dry months.
+The lineage Vailukoa holds the shore, the reef and the channels through it. An inherited work, one of the current-stones that stand on reefs and islets around the island, rises from the reef a short way offshore, and near it the currents run wrong for anyone who does not know them. The lineage knows them, and the village has been the cradle of pilots for as long as the approaches have had a Warden: a child of Vailukoa learns the channels with the first boat, and the pilots who bring foreign hulls in past Thilvari are drawn from its households more than from any other. The custodians out of [[place-thalari|Thal-ari]] tend the stone and live in the village in the dry months.
 
 ## The Failing {#present}
 
@@ -34,7 +34,7 @@ The current-stone has run intermittently for a generation. It is gray and gives 
 
 ## What Is Seen from It {#what-is-seen}
 
-The reef and the stone beyond it, a gray swelling just awash at the half tide. East of it, open sea; to the north on a clear day the islet of Telvari stands on the horizon.
+The reef and the stone beyond it, a gray swelling just awash at the half tide. East of it, open sea; to the north on a clear day the islet of Thilvari stands on the horizon.
 
 ## The Cost of Reaching It {#cost-of-reaching-it}
 
@@ -42,7 +42,7 @@ The village lies a day along the coast path from Nalurithan, through mangrove an
 
 ## See Also {#see-also}
 
-[[place-telvari|Telvari]]
+[[place-telvari|Thilvari]]
 : the pilots' islet to the north
 
 [[place-nalurithan|Nalurithan]]

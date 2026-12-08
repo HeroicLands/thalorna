@@ -26,7 +26,7 @@ data:
 
 The words are in the old form of the tongue, and the custodians hold the sense of most of them and not all. Where they hold the sense, the rendering gives it. Where nobody holds it, the rendering keeps the place in the sequence and says what is known of the words: how many, how they are said, and what the custodians hold about saying them. The village hears the sequence through its walls every morning and its children know it by heart before they are given their first account; nobody but the kaan-vaar says it aloud, and nobody joins in. The second part is the close of the [Rite of Last Tending]{.name data-type="lore/custom"}, said once over a stone that has gone white, at the end of the extended tending the senior custodians perform. A village hears it once, if it hears it at all.
 
-The lines on the water divide the custodians. They are said as they are held, whatever the water is doing, so a kaan-vaar says that the water runs clear on a morning it runs brown. Most custodians hold that the lines are the sequence and are said as the sequence is said. [[affiliation-silharicircle|The Sílhari Circle]] holds that they were once said of the water as it was, and that a line said of the water was once a line looked at. The sanctuaries say the lines as they are held.
+The lines on the water divide the custodians. They are said as they are held, whatever the water is doing, so a kaan-vaar says that the water runs clear on a morning it runs brown. Most custodians hold that the lines are the sequence and are said as the sequence is said. [[affiliation-silharicircle|The Silkari Circle]] holds that they were once said of the water as it was, and that a line said of the water was once a line looked at. The sanctuaries say the lines as they are held.
 
 : The Dawn Tending at the Spring {#dawn-tending}
 
@@ -295,8 +295,8 @@ tharorei vi a vonarei, varovei mi‼/
 varovei thararoa vanuei. vaei mi ia mavaloa./
 varovei morasilo. vaei mi ia mavaloa./
 varovei silanuo. thoralua mavaloa lo silanuo ia nia lararei./
-varovei sílhari. vaei mi ia manei lo, naei nu moruvei mi sari-sul./
-tharorei vi a vonarei, varovei mi, naei silanu vi mi ki sílhari‼/
+varovei silkari. vaei mi ia manei lo, naei nu moruvei mi sari-sul./
+tharorei vi a vonarei, varovei mi, naei silanu vi mi ki silkari‼/
 nalanu, ir luarei, thararoa vanuei.
 
 [nu vaarei manei arai silavanu ir sari-kaan norurei. naruaro thaarei ithakan ur thavoanu, naei thaarei kaan-vaar ia sari-sul ki mi, naei ir nurolua nu lararei uruei thurei mi ur thavoanu.]{.direction}
@@ -310,11 +310,11 @@ nalanu, ir luarei, thararoa vanuei.
 [[lore-itharisul|Ithasul]]
 : the gray substance that gives under the hand, and the states of a work
 
-[[affiliation-tharivaan|Thári-vaan]]
+[[affiliation-tharivaan|Thari-vaan]]
 : the Dawn Tending, the Seasonal Recitations and the Rite of Last Tending
 
 [[place-mirthaan|Mirthaan]]
 : the sanctuary whose custodians tend the stones of the terraces
 
-[[affiliation-silharicircle|The Sílhari Circle]]
+[[affiliation-silharicircle|The Silkari Circle]]
 : the custodians who hold that the procedures alone will not keep the works

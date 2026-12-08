@@ -88,7 +88,7 @@ None. Some of the lineage resent a bondservant being walked out to the sill at n
 ### Affiliations
 
 - **[[affiliation-kalihara|Kalihara]]**: Ilavori is a Bondservant, held in service to the Kuithori.
-- **[[affiliation-tharivaan|Thári-vaan]]**: he keeps the Three Observances as a Lay Kaliharan.
+- **[[affiliation-tharivaan|Thari-vaan]]**: he keeps the Three Observances as a Lay Kaliharan.
 
 ## Plot Hooks
 

@@ -3,7 +3,7 @@ shortcode: ilmnnlr
 name: {full: Ilumanei Naoliru, given: Ilumanei, clan: Naoliru}
 type: being
 subType: character
-description: "A scribe of Vashurán who draws up, witnesses and seals documents for porters, boatmen and merchants alike in a disused temple archive, trained at the wardens' register in Ilovanu and resented by the port's Scribes' Guild for working for clients who cannot pay its fees."
+description: "A scribe of Vasuran who draws up, witnesses and seals documents for porters, boatmen and merchants alike in a disused temple archive, trained at the wardens' register in Ilovanu and resented by the port's Scribes' Guild for working for clients who cannot pay its fees."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
   icon: icon-person
@@ -479,7 +479,7 @@ Ilumanei is a tall man of thirty-three, 6'0", with deep brown skin, close-croppe
 
 ### Early Life
 
-Ilumanei was born in a poor street behind the quay of [[place-vashuran|Vashurán]], the port of [[affiliation-kalihara|Kalihara]] where the [[lore-taruzelianclt|Taruzelian]] captains trade, the son of a dock worker and a laundress. His parents saw that he was clever and scraped together every coin they could spare to send him to a temple school in the foreign quarter, where he learned his letters and his numbers. The other pupils came from merchant families; Ilumanei outworked all of them, and mastered five scripts in use on the quays. At twelve his teachers sent him to a master scribe, [Vaelumo the Precise]{.name data-type="being/npc"}, who took him as an apprentice.
+Ilumanei was born in a poor street behind the quay of [[place-vashuran|Vasuran]], the port of [[affiliation-kalihara|Kalihara]] where the [[lore-taruzelianclt|Taruzelian]] captains trade, the son of a dock worker and a laundress. His parents saw that he was clever and scraped together every coin they could spare to send him to a temple school in the foreign quarter, where he learned his letters and his numbers. The other pupils came from merchant families; Ilumanei outworked all of them, and mastered five scripts in use on the quays. At twelve his teachers sent him to a master scribe, [Vaelumo the Precise]{.name data-type="being/npc"}, who took him as an apprentice.
 
 ### Training Under Vaelumo
 
@@ -491,7 +491,7 @@ For fourteen years Ilumanei recorded everything that passed between the foreign 
 
 ### Present Circumstances
 
-At thirty-three Ilumanei left the register to work for himself, which surprised everyone who thought him settled. He keeps a small office in a disused temple archive in Vashurán, where porters, boatmen, craftsmen, settled foreign families and merchants come to have their documents drawn up, witnessed and sealed, and several evenings a week he teaches young people the craft. He keeps his membership in the port's Scribes' Guild, which resents his work for clients who cannot pay its fees, and the registrars at Ilovanu still consult him in private.
+At thirty-three Ilumanei left the register to work for himself, which surprised everyone who thought him settled. He keeps a small office in a disused temple archive in Vasuran, where porters, boatmen, craftsmen, settled foreign families and merchants come to have their documents drawn up, witnessed and sealed, and several evenings a week he teaches young people the craft. He keeps his membership in the port's Scribes' Guild, which resents his work for clients who cannot pay its fees, and the registrars at Ilovanu still consult him in private.
 
 ## Psyche
 
@@ -544,14 +544,14 @@ No fighter
 ## Plot Hooks
 
 The Forged Inheritance
-: A young widow of a foreign family long settled in Vashurán brings Ilumanei her marriage contract, which he drew up and witnessed twelve years ago at the register. Her husband's brother now calls it a forgery, to take the house, the boat and the warehouse share that should be hers. Ilumanei asks a party to help him prove the document real and find who tampered with the register's copy.
+: A young widow of a foreign family long settled in Vasuran brings Ilumanei her marriage contract, which he drew up and witnessed twelve years ago at the register. Her husband's brother now calls it a forgery, to take the house, the boat and the warehouse share that should be hers. Ilumanei asks a party to help him prove the document real and find who tampered with the register's copy.
 
 :::secret
 Navathei Koathivai sells altered copies to clients who want an inconvenient contract undone, through a clerk at the wardens' hall in Ilovanu who can reach the register's copies. The brother-in-law is one of his clients.
 :::
 
 The Clipped Contract
-: A Taruzelian captain and a spice factor of the port each swear that a contract Ilumanei witnessed says what they remember, and the difference turns on a single word of Vashurán's clipped Valtari. The warden holds the cargo for inquiry, and nothing moves it until he is satisfied. Ilumanei asks a party to find the porter who heard the bargain struck on the quay.
+: A Taruzelian captain and a spice factor of the port each swear that a contract Ilumanei witnessed says what they remember, and the difference turns on a single word of Vasuran's clipped Valtari. The warden holds the cargo for inquiry, and nothing moves it until he is satisfied. Ilumanei asks a party to find the porter who heard the bargain struck on the quay.
 
 The Orphan Pupil
 : A gifted street orphan, [Ruvaneli]{.name data-type="being/npc"}, begs Ilumanei to teach him, and Ilumanei takes him on with delight. Soon afterward Ilumanei's best clients begin taking their work to the guild, and he asks a party to learn how the guild knows who his clients are.

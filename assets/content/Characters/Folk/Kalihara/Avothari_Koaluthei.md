@@ -3,7 +3,7 @@ shortcode: avotharikoalu
 name: {full: Avothari Koaluthei, en: [Avothari of the Archive]}
 type: being
 subType: npc
-description: "A senior kaan-thari of Veshvaan who holds the recitations of the first records, a Companion of the Sílhari Circle sent to take rubbings of the slabs, and the one keeper who counts how many marks no living keeper can call up."
+description: "A senior kaan-thari of Visvaan who holds the recitations of the first records, a Companion of the Silkari Circle sent to take rubbings of the slabs, and the one keeper who counts how many marks no living keeper can call up."
 tags: []
 data:
   icon: icon-person
@@ -43,15 +43,15 @@ Avothari Koaluthei is a 45-year-old man who stands 5'8" tall with a medium build
 
 # Dossier {#dossier}
 
-**Age 45. Kaan-thari of Veshvaan and Companion of the Sílhari Circle. Wants the marks nobody can call up entered as unread rather than lost.**
+**Age 45. Kaan-thari of Visvaan and Companion of the Silkari Circle. Wants the marks nobody can call up entered as unread rather than lost.**
 
-Avothari Koaluthei is a kaan-thari of the [Ithakan]{.name data-type="affiliation/order"}, the custodians of [[affiliation-tharivaan|Thári-vaan]], at [[place-veshvaan|Veshvaan]], the oldest sanctuary, on the shoulder of [[place-klhrmassif|the Massif]]. He is one of the senior kaan-thari permitted the deepest rooms of the archive, where the first records are kept: the carved slabs and inscribed plaques whose few marks call up, for a keeper who knows them, what the keepers recite. He holds more of those recitations than anyone at Veshvaan below the silkan. He was born of the lineage [Koaluthei]{.name data-type="affiliation/lineage"} on [[place-klhrestrrc|the Eastern Terraces]], whose households teach the tending-songs.
+Avothari Koaluthei is a kaan-thari of the [Ithakan]{.name data-type="affiliation/order"}, the custodians of [[affiliation-tharivaan|Thari-vaan]], at [[place-veshvaan|Visvaan]], the oldest sanctuary, on the shoulder of [[place-klhrmassif|the Massif]]. He is one of the senior kaan-thari permitted the deepest rooms of the archive, where the first records are kept: the carved slabs and inscribed plaques whose few marks call up, for a keeper who knows them, what the keepers recite. He holds more of those recitations than anyone at Visvaan below the silkan. He was born of the lineage [Koaluthei]{.name data-type="affiliation/lineage"} on [[place-klhrestrrc|the Eastern Terraces]], whose households teach the tending-songs.
 
 ## Background
 
-He was formed at Veshvaan from the age of ten and has spent his life in the archive and at the rim of [[place-itharisari|Ithari-sari]], whose procedure he holds whole. He is a Companion of [[affiliation-silharicircle|the Sílhari Circle]], which holds that kaan-vaar has failed and that the principles behind the works must be sought. [[being-arovaelthein|Arovail Theinuvail]], the Elder of the circle, sent him to take [[miscgear-archiverubbing|rubbings]] of the first records, so that a slab can be set before a reader without leaving the archive.
+He was formed at Visvaan from the age of ten and has spent his life in the archive and at the rim of [[place-itharisari|Ithari-sari]], whose procedure he holds whole. He is a Companion of [[affiliation-silharicircle|the Silkari Circle]], which holds that kaan-vaar has failed and that the principles behind the works must be sought. [[being-arovaelthein|Arovail Theinuvail]], the Elder of the circle, sent him to take [[miscgear-archiverubbing|rubbings]] of the first records, so that a slab can be set before a reader without leaving the archive.
 
-Taking the rubbings has made him count. Each slab carries a few marks, and for each mark he asks the keepers of Veshvaan, one by one, whether it calls anything up for them. He keeps the answers in his own account. The silkan know he is counting and have not forbidden it.
+Taking the rubbings has made him count. Each slab carries a few marks, and for each mark he asks the keepers of Visvaan, one by one, whether it calls anything up for them. He keeps the answers in his own account. The silkan know he is counting and have not forbidden it.
 
 ## Psyche
 
@@ -65,7 +65,7 @@ He wants the island to know how much of its own record it has lost. He does not 
 
 ### Strengths
 
-He holds the recitations of the oldest marks at Veshvaan, he can take a rubbing that shows every cut of a slab, and the silkan still trust him with the deepest rooms.
+He holds the recitations of the oldest marks at Visvaan, he can take a rubbing that shows every cut of a slab, and the silkan still trust him with the deepest rooms.
 
 ### Weaknesses
 
@@ -75,11 +75,11 @@ He belongs to a circle the rest of the custodianship answers with silence, and e
 
 ### Companions
 
-- The keepers of Veshvaan's archive, whom he asks about each mark in turn.
+- The keepers of Visvaan's archive, whom he asks about each mark in turn.
 
 ### Patrons
 
-- [[being-arovaelthein|Arovail Theinuvail]], the Elder of the Sílhari Circle.
+- [[being-arovaelthein|Arovail Theinuvail]], the Elder of the Silkari Circle.
 
 ### Enemies
 
@@ -88,16 +88,16 @@ None. Several silkan wish he would stop counting aloud.
 ### Affiliations
 
 - **[[affiliation-kalihara|Kalihara]]**: Avothari stands with the Ithakan.
-- **[[affiliation-tharivaan|Thári-vaan]]**: he is a kaan-thari of Veshvaan.
-- **[[affiliation-silharicircle|The Sílhari Circle]]**: he is a Companion of the circle.
+- **[[affiliation-tharivaan|Thari-vaan]]**: he is a kaan-thari of Visvaan.
+- **[[affiliation-silharicircle|The Silkari Circle]]**: he is a Companion of the circle.
 
 ## Plot Hooks
 
-1. _Veshvaan · Tending — The Unread Count._ Avothari's count of the marks no keeper can call up has reached a number he will say only to the silkan, and he has asked for a council to hear it. He wants witnesses who are not custodians to the asking, so that the council cannot say afterward that it was never asked.
-2. _Veshvaan · Abroad — The Rubbing That Left._ One of Avothari's rubbings is missing from the bundle he carried down to the landing, and the Marivoal boat that took the bundle across also took a factor's letter to [[place-ilovanu|Ilovanu]]. He wants it found before the silkan learn it is gone.
+1. _Visvaan · Tending — The Unread Count._ Avothari's count of the marks no keeper can call up has reached a number he will say only to the silkan, and he has asked for a council to hear it. He wants witnesses who are not custodians to the asking, so that the council cannot say afterward that it was never asked.
+2. _Visvaan · Abroad — The Rubbing That Left._ One of Avothari's rubbings is missing from the bundle he carried down to the landing, and the Marivoal boat that took the bundle across also took a factor's letter to [[place-ilovanu|Ilovanu]]. He wants it found before the silkan learn it is gone.
 
 :::secret
 
-1. _Veshvaan · Council — Unread, Not Lost._ Arovail means to lay Avothari's count before [[affiliation-councilisland|the Council of the Island]] as the circle's proof that kaan-vaar has failed: the custodianship cannot keep its own record, so it cannot be trusted to keep the works by procedure alone. Avothari counted to have the marks entered as unread and has not been told what the count is for. When he learns, he must choose between his patron and the silkan who still open the deepest rooms to him.
+1. _Visvaan · Council — Unread, Not Lost._ Arovail means to lay Avothari's count before [[affiliation-councilisland|the Council of the Island]] as the circle's proof that kaan-vaar has failed: the custodianship cannot keep its own record, so it cannot be trusted to keep the works by procedure alone. Avothari counted to have the marks entered as unread and has not been told what the count is for. When he learns, he must choose between his patron and the silkan who still open the deepest rooms to him.
 
 :::

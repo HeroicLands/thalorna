@@ -16,7 +16,7 @@ The God of Dreams
 The First Gods and the Twelve
 : The Áelendan hold that the Aureldian Twelve and the Asguardian gods are later refractions of the Bright and the Dark, Sélmoros of the Dark and Lusinia of the Bright among them. The Aureldian clergy rejects the claim as primitive, and the Thordimalon treats it as folk-memory that conflates unrelated traditions ([[affiliation-firstgods|The First Gods]]).
 
-Thári-vaan
+Thari-vaan
 : Ankarian scholars have labeled the Kaliharan tradition a philosophy, a nature cult or a form of ancestor veneration, and none of the labels fits: it has no gods and keeps no ancestor worship ([[affiliation-tharivaan|The Living Whole]]).
 
 The faiths of Zerathia

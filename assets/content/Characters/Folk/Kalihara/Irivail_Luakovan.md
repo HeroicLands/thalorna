@@ -45,7 +45,7 @@ Irivail Luakovan is a 58-year-old man who stands 5'7" tall with a medium build. 
 
 **Age 58. Kaan-vaar of the Dry Room. Wants to tend the work and not the door, and is running out of ways to keep the two apart.**
 
-Irivail Luakovan is a kaan-vaar of the [Ithakan]{.name data-type="affiliation/order"}, the custodians of [[affiliation-tharivaan|Thári-vaan]], formed at [[place-thalari|Thal-ari]], which trains the custodians of the coast. His charge is [[place-klhrdryroom|the Dry Room]], the work at the back of the foreign quarter of [[place-ilovanu|Ilovanu]]. He lives in a custodian's house on the ridge above the city, comes down the path before the quay wakes, walks the outside of the work by its procedure, and goes back up without looking at the bales. He was born of the lineage [Luakovan]{.name data-type="affiliation/lineage"} inside the Ring and has not lived there since he was a boy.
+Irivail Luakovan is a kaan-vaar of the [Ithakan]{.name data-type="affiliation/order"}, the custodians of [[affiliation-tharivaan|Thari-vaan]], formed at [[place-thalari|Thal-ari]], which trains the custodians of the coast. His charge is [[place-klhrdryroom|the Dry Room]], the work at the back of the foreign quarter of [[place-ilovanu|Ilovanu]]. He lives in a custodian's house on the ridge above the city, comes down the path before the quay wakes, walks the outside of the work by its procedure, and goes back up without looking at the bales. He was born of the lineage [Luakovan]{.name data-type="affiliation/lineage"} inside the Ring and has not lived there since he was a boy.
 
 ## Background
 
@@ -93,7 +93,7 @@ None.
 ### Affiliations
 
 - **[[affiliation-kalihara|Kalihara]]**: Irivail stands with the Ithakan.
-- **[[affiliation-tharivaan|Thári-vaan]]**: he is a kaan-vaar of Thal-ari.
+- **[[affiliation-tharivaan|Thari-vaan]]**: he is a kaan-vaar of Thal-ari.
 
 ## Plot Hooks
 

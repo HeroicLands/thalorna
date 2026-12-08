@@ -39,7 +39,7 @@ And the factor thought: well, then. If they don't lie, I only have to ask the ri
 
 He was very pleased with this. He told the captain about it at supper, the night before they raised the Ring. The captain had been to Ilovanu eleven times, and he said, ask once, and the factor laughed and said he would ask as many times as it took.
 
-So he lands. The pilot brings him in off [[place-telvari|Telvari]], the warden's clerk comes aboard and counts the cargo, and he's put in the foreign quarter like you've been, and on the second morning he goes to the warden's hall. You'll go there tomorrow. You'll see the bench. He sat on the bench all morning, and in the afternoon the Harbor-Warden saw him, and he asked his question.
+So he lands. The pilot brings him in off [[place-telvari|Thilvari]], the warden's clerk comes aboard and counts the cargo, and he's put in the foreign quarter like you've been, and on the second morning he goes to the warden's hall. You'll go there tomorrow. You'll see the bench. He sat on the bench all morning, and in the afternoon the Harbor-Warden saw him, and he asked his question.
 
 He said: Warden, where do the colored stones come from?
 

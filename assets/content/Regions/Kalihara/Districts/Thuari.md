@@ -76,7 +76,7 @@ data:
       holder: its households
       population: {actual: 8500}
       market: regional
-      notes: "On the south coast west of Vashurán, where storms now come ashore harder; the storm-watchers who count them since the wind-stones died keep their tally here."
+      notes: "On the south coast west of Vasuran, where storms now come ashore harder; the storm-watchers who count them since the wind-stones died keep their tally here."
     - settlement: Rimavao
       polity: affiliation-thuari
       location: place-kaliharargn
@@ -367,9 +367,9 @@ sohl: {system: {commonSkills: [kalihrlng, valtarlng]}}
 
 ## Overview {#overview}
 
-Thuari (_thuari_, "the swift country", for its river) is one of the six districts of [[affiliation-kalihara|Kalihara]]. It holds the south-east and south coasts outside [[place-klhrring|the Ring]], [[place-klhrkthrgap|the Kuithori Gap]] and its river below [[place-stillwatersill|the Still-Water Sill]], [[place-klhrsthstr|the Southern Stair]] from the valley behind [[place-vashuran|Vashurán]] up to the crest, and the outer face of the southern Ring. It is steep country, river gorge and lagoon coast and terrace walls stepped up a ridge, and its people carry more on their backs than any other district's.
+Thuari (_thuari_, "the swift country", for its river) is one of the six districts of [[affiliation-kalihara|Kalihara]]. It holds the south-east and south coasts outside [[place-klhrring|the Ring]], [[place-klhrkthrgap|the Kuithori Gap]] and its river below [[place-stillwatersill|the Still-Water Sill]], [[place-klhrsthstr|the Southern Stair]] from the valley behind [[place-vashuran|Vasuran]] up to the crest, and the outer face of the southern Ring. It is steep country, river gorge and lagoon coast and terrace walls stepped up a ridge, and its people carry more on their backs than any other district's.
 
-The district is its villages: the lineage villages of the gorge, the stair, the crest paths and the lagoons, six market towns, and the hamlets and farms around every town. Its assembly meets on the terraced court of [[place-siravao|Siravao]]. Vashurán stands inside its country and outside the district, as the ports do, and so does the custodial seat at [[place-kuomethei|Kuomithei]] on the southern crest, where the custodians of the dark works keep their count. The [Kuomanei]{.name data-type="affiliation/lineage"}, who hold that village and keep the crest paths, send their delegate to the assembly as every lineage of the district does.
+The district is its villages: the lineage villages of the gorge, the stair, the crest paths and the lagoons, six market towns, and the hamlets and farms around every town. Its assembly meets on the terraced court of [[place-siravao|Siravao]]. Vasuran stands inside its country and outside the district, as the ports do, and so does the custodial seat at [[place-kuomethei|Kuomithei]] on the southern crest, where the custodians of the dark works keep their count. The [Kuomanei]{.name data-type="affiliation/lineage"}, who hold that village and keep the crest paths, send their delegate to the assembly as every lineage of the district does.
 
 ## The Assembly {#how-it-is-ruled}
 
@@ -390,13 +390,13 @@ The failing of the wind-stones shows plainest over Thuari. West of the head of t
 Each market town is larger than any village and belongs to no lineage; its households hold it, and the district names it among its own. Each is the market of the lineage villages around it and of the hamlets that bring their goods to it.
 
 [[place-siravao|Siravao]]
-: in the valley behind Vashurán at the foot of the Southern Stair, where the stair lineages bring their loads down to market; the seat of the assembly
+: in the valley behind Vasuran at the foot of the Southern Stair, where the stair lineages bring their loads down to market; the seat of the assembly
 
 [Runavao]{.name data-type="place/settlement"}
 : the ford and ferry town on the Kuithori river below the gorge, market of the Gap lineages and the ledge path; the market of [[place-kuethori|Kuithori]]
 
 [Thurinoa]{.name data-type="place/settlement"}
-: on the south coast west of Vashurán, where storms come ashore hardest and the storm-watchers keep their tally
+: on the south coast west of Vasuran, where storms come ashore hardest and the storm-watchers keep their tally
 
 [Rimavao]{.name data-type="place/settlement"}
 : the salt and fish market of the south-coast lagoons
@@ -415,7 +415,7 @@ Thuari's history is what its Keeper of the Agreements recites: every agreement t
 
 ## Relations {#relations}
 
-Thuari is [[affiliation-kalihara|Kalihara]]'s and answers to the Council through the Elders of its lineages, who sit there for the land they hold; a matter of the district reaches the Council in their voices and never as the district's demand. Once a year, at Stillwater, its Speaker sits with the other five at [[place-ithorianu|Ithorinu]] in the Meeting of Speakers. The Southern Stair joins it to [[affiliation-kulanoa|Kulanoa]], whose market at the Bowl head of the stair takes the loads its porters carry over, and the lake behind the Gap ties the two districts' business together. The east coast joins it to [[affiliation-luanoa|Luanoa]]. Vashurán and Kuomithei are neighbors that keep their own counsel.
+Thuari is [[affiliation-kalihara|Kalihara]]'s and answers to the Council through the Elders of its lineages, who sit there for the land they hold; a matter of the district reaches the Council in their voices and never as the district's demand. Once a year, at Stillwater, its Speaker sits with the other five at [[place-ithorianu|Ithorinu]] in the Meeting of Speakers. The Southern Stair joins it to [[affiliation-kulanoa|Kulanoa]], whose market at the Bowl head of the stair takes the loads its porters carry over, and the lake behind the Gap ties the two districts' business together. The east coast joins it to [[affiliation-luanoa|Luanoa]]. Vasuran and Kuomithei are neighbors that keep their own counsel.
 
 ## See Also {#see-also}
 
@@ -431,7 +431,7 @@ Thuari is [[affiliation-kalihara|Kalihara]]'s and answers to the Council through
 [[affiliation-lineagekuethori|The Lineage Kuithori]] and [[place-kuethori|Kuithori]]
 : the holders of the Gap and their village
 
-[[place-vashuran|Vashurán]] and [[place-kuomethei|Kuomithei]]
+[[place-vashuran|Vasuran]] and [[place-kuomethei|Kuomithei]]
 : the port and the custodial seat inside its country
 
 [[place-windstones|The Wind Stones]]

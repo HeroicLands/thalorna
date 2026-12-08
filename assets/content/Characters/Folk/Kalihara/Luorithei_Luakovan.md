@@ -52,7 +52,7 @@ Luorithei Luakovan is a 74-year-old woman who stands 5'3" tall with a light buil
 
 **Age 74. Convener of the Councils. Wants no inherited procedure changed until she is certain the old one has failed.**
 
-Luorithei Luakovan is a silkan of the [Ithakan]{.name data-type="affiliation/order"} and holds the office of Convener of the Councils: she calls the council of custodians that decides whether an inherited procedure of [[affiliation-tharivaan|Thári-vaan]] may be adjusted in the face of a failing work. She lives at [[place-mirthaan|Mirthaan]], the sanctuary of the eastern river valleys that trains the custodians of the terraces, the wind-stones and the work at the head of [[place-klhrkthrgap|the Kuithori Gap]]. When the council sits, it sits where she calls it, and it decides nothing until she calls it.
+Luorithei Luakovan is a silkan of the [Ithakan]{.name data-type="affiliation/order"} and holds the office of Convener of the Councils: she calls the council of custodians that decides whether an inherited procedure of [[affiliation-tharivaan|Thari-vaan]] may be adjusted in the face of a failing work. She lives at [[place-mirthaan|Mirthaan]], the sanctuary of the eastern river valleys that trains the custodians of the terraces, the wind-stones and the work at the head of [[place-klhrkthrgap|the Kuithori Gap]]. When the council sits, it sits where she calls it, and it decides nothing until she calls it.
 
 ## Background
 
@@ -82,7 +82,7 @@ Her own lineage's stone died under a procedure performed to the letter, and she 
 
 ### Companions
 
-- [[being-reivanokoamn|Reivano Koamanei]]: the Bearer of the Crisis, who formed beside her at Veshvaan.
+- [[being-reivanokoamn|Reivano Koamanei]]: the Bearer of the Crisis, who formed beside her at Visvaan.
 
 ### Patrons
 
@@ -94,7 +94,7 @@ None.
 
 ### Affiliations
 
-- **[[affiliation-tharivaan|Thári-vaan]]**: Luorithei is a silkan and holds the office of Convener of the Councils.
+- **[[affiliation-tharivaan|Thari-vaan]]**: Luorithei is a silkan and holds the office of Convener of the Councils.
 - **[[affiliation-morakaan|Morakaan]]**: she sits with the assembly as its Voice of the Works.
 - **[[affiliation-kalihara|Kalihara]]**: she stands as an Ithakan.
 

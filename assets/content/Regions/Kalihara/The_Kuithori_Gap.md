@@ -26,11 +26,11 @@ The lake stands three hands above the Kuithori's marks, and the lowest terraces 
 
 ## What Is Seen from It
 
-From the head of the gap the lake lies behind, open and still, with [[place-klhrmassif|the Massif]] standing in it. Ahead the gorge walls close in, wet and hung with fern, and through the far end of the gap a slot of sea and sky shows. From the coast the gap is the one notch in the Ring where the crest comes down to the water, with Vashurán at the river's mouth below it.
+From the head of the gap the lake lies behind, open and still, with [[place-klhrmassif|the Massif]] standing in it. Ahead the gorge walls close in, wet and hung with fern, and through the far end of the gap a slot of sea and sky shows. From the coast the gap is the one notch in the Ring where the crest comes down to the water, with Vasuran at the river's mouth below it.
 
 ## The Cost of Crossing
 
-No boat passes the gorge; the river runs too fast over too much rock. The road is a ledge cut along the gorge wall above the water, a day's walk from end to end, from [[place-kuethori|Kuithori]] at the head to the port of [[place-vashuran|Vashurán]] at the foot, and nobody uses it without a Kuithori on it. In Deepwater the river fills the gorge and the lower ledge goes under, and the gap is closed until the water drops.
+No boat passes the gorge; the river runs too fast over too much rock. The road is a ledge cut along the gorge wall above the water, a day's walk from end to end, from [[place-kuethori|Kuithori]] at the head to the port of [[place-vashuran|Vasuran]] at the foot, and nobody uses it without a Kuithori on it. In Deepwater the river fills the gorge and the lower ledge goes under, and the gap is closed until the water drops.
 
 ## Converging Interests {#present}
 
@@ -53,7 +53,7 @@ Everyone with a stake in the lake has one in the gap. The Kuithori hold the work
 [[place-kuethori|Kuithori]]
 : the village at the head of the gap
 
-[[place-vashuran|Vashurán]]
+[[place-vashuran|Vasuran]]
 : the port at its foot
 
 [[place-stillwatersill|The Still-Water Sill]]

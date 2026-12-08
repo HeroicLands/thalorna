@@ -254,7 +254,7 @@ A huge sea turtle with a high-domed green-black shell, a heavy head with a hooke
 
 ## In the Land
 
-The Island Turtle circles the island in the sea on a route that the fishermen of [[place-telvari|Telvari]] and the pilots know, and comes ashore to lay on the shore beaches, mainly on the eastern islets. Each animal returns to the same beach in the Wet-Turn. A beach where a turtle has laid for generations stays bare of growth at its upper edge and shows the worn tracks of past years.
+The Island Turtle circles the island in the sea on a route that the fishermen of [[place-telvari|Thilvari]] and the pilots know, and comes ashore to lay on the shore beaches, mainly on the eastern islets. Each animal returns to the same beach in the Wet-Turn. A beach where a turtle has laid for generations stays bare of growth at its upper edge and shows the worn tracks of past years.
 
 ## Key Behaviors
 
@@ -262,7 +262,7 @@ The turtle feeds as it travels, on weed, sponge and soft-bodied sea life, and fo
 
 ## What the Islanders Do
 
-The Telvari fishermen and the pilots know individual turtles by their shells and by the beach each returns to, and some names are passed down the households as the turtle outlives its watchers. The beach is a part with a household that tends it, and a beach whose turtle is late is written in the manual. Eggs are never taken.
+The Thilvari fishermen and the pilots know individual turtles by their shells and by the beach each returns to, and some names are passed down the households as the turtle outlives its watchers. The beach is a part with a household that tends it, and a beach whose turtle is late is written in the manual. Eggs are never taken.
 
 ## Signs
 

@@ -16,7 +16,7 @@ Set beside the archived slab, a sheet whose marks fall in the same order shows t
 
 ## See Also
 
-[[affiliation-tharivaan|Thári-vaan]]
+[[affiliation-tharivaan|Thari-vaan]]
 : the custodians, and the Seasonal Recitations
 
 [[lore-klhrsnctrs|The Sanctuaries of Kalihara]]

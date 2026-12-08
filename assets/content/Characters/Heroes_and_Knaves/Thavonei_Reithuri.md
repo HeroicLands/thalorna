@@ -3,7 +3,7 @@ shortcode: tvnrthr
 name: {full: Thavonei Reithuri, given: Thavonei, clan: Reithuri}
 type: being
 subType: character
-description: "A caravan guard captain of Kudumel, born in the Kaliharan port of Vashurán, known for slow, safe routes and a clean record on the road."
+description: "A caravan guard captain of Kudumel, born in the Kaliharan port of Vasuran, known for slow, safe routes and a clean record on the road."
 tags: [heroes-and-knaves, soldiery]
 data:
   icon: icon-person
@@ -440,7 +440,7 @@ Thavonei stands 6'2" tall with a heavy build. He has dark skin, black hair, and 
 
 ### Early Years and Training
 
-Thavonei was born the seventh son of a cloth merchant of modest means in [[place-vashuran|Vashurán]], the port on the eastern coast of [[place-kaliharargn|Kalihara]] where the island's spice comes down to foreign hulls, and where a cargo is only as safe as the men walking beside it. His father saw early that the youngest would inherit nothing, and at twelve Thavonei was apprenticed to [Tuamanei Navoreli]{.name data-type="being/npc"}, the hardest pack-train guard on the coast. Tuamanei taught him sword and shield, and the rest of the trade with them: how to read weather off the sea and the stars, how to tell when a ridge path has been walked by strangers, how to keep mules, porters and stores in order over a week on the coast road, and how to make a decision on which twenty lives depend.
+Thavonei was born the seventh son of a cloth merchant of modest means in [[place-vashuran|Vasuran]], the port on the eastern coast of [[place-kaliharargn|Kalihara]] where the island's spice comes down to foreign hulls, and where a cargo is only as safe as the men walking beside it. His father saw early that the youngest would inherit nothing, and at twelve Thavonei was apprenticed to [Tuamanei Navoreli]{.name data-type="being/npc"}, the hardest pack-train guard on the coast. Tuamanei taught him sword and shield, and the rest of the trade with them: how to read weather off the sea and the stars, how to tell when a ridge path has been walked by strangers, how to keep mules, porters and stores in order over a week on the coast road, and how to make a decision on which twenty lives depend.
 
 ### Service and Ascendance
 

@@ -15,7 +15,7 @@ data:
       depth: region
       sources: [place-telvaristone, place-thalari, affiliation-wardensapproaches, place-vaelukoa]
       summary: >-
-        The current-stones that the custodians of Thal-ari tend along Kalihara's coasts begin to run intermittently, the Telvari Stone among them. A channel through the reefs that holds for a year sets differently in the next, and the pilots of the Wardens of the Approaches recut their tally-cords more often than they did.
+        The current-stones that the custodians of Thal-ari tend along Kalihara's coasts begin to run intermittently, the Thilvari Stone among them. A channel through the reefs that holds for a year sets differently in the next, and the pilots of the Wardens of the Approaches recut their tally-cords more often than they did.
       standing: attested
       where:
         locus: [place-telvaristone, place-vaelukoa]
@@ -64,7 +64,7 @@ The approaches to [[affiliation-kalihara|Kalihara]]'s eastern coast have always 
 
 ## The Stones Run Unsteadily
 
-From about 695 AF the current-stones that the custodians of [[place-thalari|Thal-ari]] tend along the coasts run intermittently, [[place-telvaristone|the Telvari Stone]] among them. They do not stop. A stone runs steady for days together, then wrong, then steady again, and a channel through the reefs that held for a year sets differently in the next. The pilots of [[affiliation-wardensapproaches|the Wardens of the Approaches]], raised at [[place-vaelukoa|Vailukoa]] and kept at [[place-telvari|Telvari]], recut their tally-cords more often than their teachers did. The Warden tells the Council that the approaches hold.
+From about 695 AF the current-stones that the custodians of [[place-thalari|Thal-ari]] tend along the coasts run intermittently, [[place-telvaristone|the Thilvari Stone]] among them. They do not stop. A stone runs steady for days together, then wrong, then steady again, and a channel through the reefs that held for a year sets differently in the next. The pilots of [[affiliation-wardensapproaches|the Wardens of the Approaches]], raised at [[place-vaelukoa|Vailukoa]] and kept at [[place-telvari|Thilvari]], recut their tally-cords more often than their teachers did. The Warden tells the Council that the approaches hold.
 
 ## Landfall Without a Pilot
 
@@ -72,7 +72,7 @@ From about 712 AF foreign masters begin to make landfall on the eastern coast wi
 
 :::secret
 
-The Harbor-Warden of Ilovanu counts the ships that reach the coast without a pilot, and enters some of them in the register as piloted. The Warden of the Approaches is answered by the Telvari Stone and feels it working badly, and has told nobody.
+The Harbor-Warden of Ilovanu counts the ships that reach the coast without a pilot, and enters some of them in the register as piloted. The Warden of the Approaches is answered by the Thilvari Stone and feels it working badly, and has told nobody.
 
 :::
 
@@ -88,7 +88,7 @@ In about 719 AF the fishing-stone of [[place-reithovani|Reithovani]], on the ree
 
 ## See Also {#see-also}
 
-[[place-telvaristone|The Telvari Stone]]
+[[place-telvaristone|The Thilvari Stone]]
 : the greatest of the current-stones
 
 [[affiliation-wardensapproaches|The Wardens of the Approaches]]

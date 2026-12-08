@@ -85,7 +85,7 @@ What the Council tells outsiders is settled in the same room. A harbor-warden at
 
 ## The Council Now {#present}
 
-The Council hears the island's failing from every side. The current-stones the pilots rely on have run intermittently for a generation, and the Warden of the Approaches tells it that the approaches hold while foreign masters begin to make landfall on the eastern coast without a pilot. [[affiliation-silharicircle|The Sílhari Circle]] holds that the procedures no longer keep the works, and its Elders say so in the Council, where they are heard with courtesy and answered with silence.
+The Council hears the island's failing from every side. The current-stones the pilots rely on have run intermittently for a generation, and the Warden of the Approaches tells it that the approaches hold while foreign masters begin to make landfall on the eastern coast without a pilot. [[affiliation-silharicircle|The Silkari Circle]] holds that the procedures no longer keep the works, and its Elders say so in the Council, where they are heard with courtesy and answered with silence.
 
 :::secret
 
@@ -95,7 +95,7 @@ The Council does not name the [[affiliation-keepershouse|Keeper's House]] among 
 
 ## Relations
 
-The Ithakan sit in the Council and keep its works; [[affiliation-wardensapproaches|the Wardens of the Approaches]] answer to its councils and carry its decisions to the sea-lanes and the quays. [[affiliation-housefactors|The House of Factors]] runs the port's trade under its leave and sends its views through the Councilor of the ports; the Council and the House want different things from the approaches, and the quay's trade goes on regardless. The lineages whose Elders sit in the Council also send delegates to the assemblies of the six districts, which settle what the lineages share and never what outsiders are told; a district's matter reaches the Council through the Elders and never as the district's demand, and the six Speakers meet once a year at Ithorinu, not at Ilovanu. A few Elders and custodians belong to the Sílhari Circle, which argues in the Council's corridors and has no seat of its own.
+The Ithakan sit in the Council and keep its works; [[affiliation-wardensapproaches|the Wardens of the Approaches]] answer to its councils and carry its decisions to the sea-lanes and the quays. [[affiliation-housefactors|The House of Factors]] runs the port's trade under its leave and sends its views through the Councilor of the ports; the Council and the House want different things from the approaches, and the quay's trade goes on regardless. The lineages whose Elders sit in the Council also send delegates to the assemblies of the six districts, which settle what the lineages share and never what outsiders are told; a district's matter reaches the Council through the Elders and never as the district's demand, and the six Speakers meet once a year at Ithorinu, not at Ilovanu. A few Elders and custodians belong to the Silkari Circle, which argues in the Council's corridors and has no seat of its own.
 
 ## See Also {#see-also}
 
@@ -108,5 +108,5 @@ The Ithakan sit in the Council and keep its works; [[affiliation-wardensapproach
 [[place-ithorianu|Ithorinu]]
 : the town that keeps the record of its decisions
 
-[[affiliation-tharivaan|Thári-vaan]]
+[[affiliation-tharivaan|Thari-vaan]]
 : the custodians who sit for the works

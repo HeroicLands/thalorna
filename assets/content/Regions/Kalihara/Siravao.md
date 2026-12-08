@@ -3,7 +3,7 @@ shortcode: siravao
 name: {full: Siravao}
 type: place
 subType: settlement
-description: "In the valley behind Vashurán at the foot of the Southern Stair."
+description: "In the valley behind Vasuran at the foot of the Southern Stair."
 tags: [city, market]
 data:
   demonym: null
@@ -18,16 +18,16 @@ data:
   packFolder: kalihara
   government: thuari
   culture: kaliharanclt
-  notes: "In the valley behind Vashurán at the foot of the Southern Stair."
+  notes: "In the valley behind Vasuran at the foot of the Southern Stair."
 ---
 
 ## Overview {#overview}
 
-Siravao is the town at the bottom of the longest climb on the island. It stands in the valley behind [[place-vashuran|Vashurán]], where [[place-klhrsthstr|the Southern Stair]] leaves the valley floor and begins its three days of steps to the crest of [[place-klhrring|the Ring]], and sixteen thousand people live in it. The Kaliharans call it _siravao_ (the choosing), for the assembly that meets there: it is the seat of the district of [[affiliation-thuari|Thuari]] in [[affiliation-kalihara|Kalihara]], and Thuari's delegates meet on its terraced court. Everything the stair carries comes down to its market on porters' backs, and everything the crest lineages need goes up from it the same way.
+Siravao is the town at the bottom of the longest climb on the island. It stands in the valley behind [[place-vashuran|Vasuran]], where [[place-klhrsthstr|the Southern Stair]] leaves the valley floor and begins its three days of steps to the crest of [[place-klhrring|the Ring]], and sixteen thousand people live in it. The Kaliharans call it _siravao_ (the choosing), for the assembly that meets there: it is the seat of the district of [[affiliation-thuari|Thuari]] in [[affiliation-kalihara|Kalihara]], and Thuari's delegates meet on its terraced court. Everything the stair carries comes down to its market on porters' backs, and everything the crest lineages need goes up from it the same way.
 
 ## Arriving {#arriving}
 
-You come to Siravao up the valley from the coast, half a day from Vashurán on a path that a foreigner does not walk, since Vashurán's quay is as far as he goes. The valley lineages ask your lineage at the first terrace, and the porters on the path tell you before they are asked how the stair is, because the state of the stair is the first fact of the town.
+You come to Siravao up the valley from the coast, half a day from Vasuran on a path that a foreigner does not walk, since Vasuran's quay is as far as he goes. The valley lineages ask your lineage at the first terrace, and the porters on the path tell you before they are asked how the stair is, because the state of the stair is the first fact of the town.
 
 The town is built in steps up the valley's end, terrace on terrace, the lower terraces given to the market and the upper to the households. At the top, where the first flight of the stair begins, a wide paved terrace stands open to the sky with a low wall round it and stone benches stepped into its upper side: the court where the assembly sits. Below it the porters' terrace is lined with resting-stones at the height of a loaded back, where a porter coming down sets his load against the stone without taking it off. The first thing a local tells a newcomer is to give way on the stair, always, to a loaded porter, whichever way either of you is going.
 
@@ -45,7 +45,7 @@ The stair itself is the Avothani's. Each household of the lineage keeps a stretc
 
 ## What the City Lives By {#what-the-city-lives-by}
 
-The stair feeds the town. Spice and baskets come down from the crest lineages, and grain, salt, fish and cloth go up to them, and every load passes over Siravao's market terraces in one direction or the other. The porters are the town's largest calling: households of the valley lineages who carry for the stair, paid in the goods they carry and in lineage credit, and who know every flight by the household that keeps it. The valley's own terraces grow grain on the lower slopes and spice on the upper, and the town sends both down to Vashurán's quay by the coast path, where the port's traders buy them for the Taruzelian captains.
+The stair feeds the town. Spice and baskets come down from the crest lineages, and grain, salt, fish and cloth go up to them, and every load passes over Siravao's market terraces in one direction or the other. The porters are the town's largest calling: households of the valley lineages who carry for the stair, paid in the goods they carry and in lineage credit, and who know every flight by the household that keeps it. The valley's own terraces grow grain on the lower slopes and spice on the upper, and the town sends both down to Vasuran's quay by the coast path, where the port's traders buy them for the Taruzelian captains.
 
 ## Faith and Observance {#faith-and-festivals}
 
@@ -63,7 +63,7 @@ The Keeper's recitation holds that the court was a porters' terrace before it wa
 [[place-klhrsthstr|The Southern Stair]]
 : the road that begins at the town
 
-[[place-vashuran|Vashurán]]
+[[place-vashuran|Vasuran]]
 : the port half a day down the valley
 
 [[place-kuomethei|Kuomithei]]

@@ -28,7 +28,7 @@ Kuithori is the village at the head of [[place-klhrkthrgap|the Kuithori Gap]], w
 
 ## The Holding {#the-holding}
 
-The Kuithori hold the gorge from the outlet to the foot of [[place-klhrring|the Ring]], with the ledge road along its wall. At the head of the gap an inherited work lies across the riverbed, a long low swell of gray stone over which the water slides smooth, and the Kuithori tend it jointly with the custodians of [[place-mirthaan|Mirthaan]]. The Kuithori hold that the work keeps the lake to its level, and the lineage has held the work since its memory begins. At the foot of the gorge the river reaches the sea at [[place-vashuran|Vashurán]], the port at its mouth, and the ledge road ends on the slope above the town.
+The Kuithori hold the gorge from the outlet to the foot of [[place-klhrring|the Ring]], with the ledge road along its wall. At the head of the gap an inherited work lies across the riverbed, a long low swell of gray stone over which the water slides smooth, and the Kuithori tend it jointly with the custodians of [[place-mirthaan|Mirthaan]]. The Kuithori hold that the work keeps the lake to its level, and the lineage has held the work since its memory begins. At the foot of the gorge the river reaches the sea at [[place-vashuran|Vasuran]], the port at its mouth, and the ledge road ends on the slope above the town.
 
 ## The Failing {#present}
 
@@ -40,7 +40,7 @@ The lake lies behind the village, open and still, with [[place-klhrmassif|the Ma
 
 ## The Cost of Reaching It {#cost-of-reaching-it}
 
-The village is a day along the southern shore from the terrace country, and no road goes down the gorge but the ledge, a day's walk to Vashurán at the foot, which nobody uses without a Kuithori on it. In [[lore-walksreckon|Deepwater]] the lower ledge goes under and the gap is closed.
+The village is a day along the southern shore from the terrace country, and no road goes down the gorge but the ledge, a day's walk to Vasuran at the foot, which nobody uses without a Kuithori on it. In [[lore-walksreckon|Deepwater]] the lower ledge goes under and the gap is closed.
 
 ## See Also {#see-also}
 
@@ -56,7 +56,7 @@ The village is a day along the southern shore from the terrace country, and no r
 [[place-mirthaan|Mirthaan]]
 : the sanctuary whose custodians tend the work
 
-[[place-vashuran|Vashurán]]
+[[place-vashuran|Vasuran]]
 : the port at the foot of the gorge
 
 [[scenario-apprchshold|The Approaches Hold]]{.show}

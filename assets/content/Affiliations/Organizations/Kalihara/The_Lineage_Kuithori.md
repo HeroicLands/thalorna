@@ -61,7 +61,7 @@ sohl: {system: {commonSkills: [kalihrlng]}}
 
 ## Overview {#overview}
 
-The Kuithori (_kuithori_, swift current) hold [[place-klhrkthrgap|the Kuithori Gap]], the gorge by which the water of [[place-klhrlake|the Bowl Lake]] leaves the interior. The lineage holds it from the outlet to the foot of [[place-klhrring|the Ring]], with the ledge road along its wall, and it holds the work that lies across the riverbed at the head of the gap, [[place-stillwatersill|the Still-Water Sill]]. The village of [[place-kuethori|Kuithori]] on the southern lakeshore is its seat and carries its name. At the foot of the gorge the river reaches the sea at [[place-vashuran|Vashurán]], the port at its mouth, and the ledge road ends on the slope above the town. The lineage's holding ends at the foot of the Ring: the harbor and the quay are the port's, kept by its Harbor-Warden, and a Kuithori walks the ledge beside every load of spice that goes down it and comes back up.
+The Kuithori (_kuithori_, swift current) hold [[place-klhrkthrgap|the Kuithori Gap]], the gorge by which the water of [[place-klhrlake|the Bowl Lake]] leaves the interior. The lineage holds it from the outlet to the foot of [[place-klhrring|the Ring]], with the ledge road along its wall, and it holds the work that lies across the riverbed at the head of the gap, [[place-stillwatersill|the Still-Water Sill]]. The village of [[place-kuethori|Kuithori]] on the southern lakeshore is its seat and carries its name. At the foot of the gorge the river reaches the sea at [[place-vashuran|Vasuran]], the port at its mouth, and the ledge road ends on the slope above the town. The lineage's holding ends at the foot of the Ring: the harbor and the quay are the port's, kept by its Harbor-Warden, and a Kuithori walks the ledge beside every load of spice that goes down it and comes back up.
 
 ## Character
 
@@ -73,7 +73,7 @@ The ledge road is the lineage's second charge. Nobody goes down the gorge withou
 
 ## Relations
 
-The Kuithori sit in [[affiliation-councilisland|the Council of the Island]] through their Elder, and they stand with the custodianship of [[affiliation-tharivaan|Thári-vaan]] in the tending of the sill. The Master of the Terraces and the Elder of the lineage [Koathivai]{.name data-type="affiliation/lineage"}, whose lowest terraces the lake has taken, have each counted the loss, and the two counts do not agree on its cause.
+The Kuithori sit in [[affiliation-councilisland|the Council of the Island]] through their Elder, and they stand with the custodianship of [[affiliation-tharivaan|Thari-vaan]] in the tending of the sill. The Master of the Terraces and the Elder of the lineage [Koathivai]{.name data-type="affiliation/lineage"}, whose lowest terraces the lake has taken, have each counted the loss, and the two counts do not agree on its cause.
 
 ## The Lineage Now {#present}
 

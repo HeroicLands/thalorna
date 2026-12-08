@@ -3,7 +3,7 @@ shortcode: tharivoaithev
 name: {full: Tharivoa Ithivanoa, en: [Tharivoa the Drawer]}
 type: being
 subType: npc
-description: "A kaan-sili of Veshvaan, seventeen, set to draw the warm patches of the Warm for the archive, whose fresh drawing does not lie over the archive's oldest one, and who will carry the elders' tools on the next Tenth-Year Walk."
+description: "A kaan-sili of Visvaan, seventeen, set to draw the warm patches of the Warm for the archive, whose fresh drawing does not lie over the archive's oldest one, and who will carry the elders' tools on the next Tenth-Year Walk."
 tags: []
 data:
   icon: icon-person
@@ -43,17 +43,17 @@ Tharivoa Ithivanoa is a 17-year-old woman who stands 5'2" tall with a light buil
 
 # Dossier {#dossier}
 
-**Age 17. Kaan-sili of Veshvaan. Wants her drawing to be wrong, and cannot make it so.**
+**Age 17. Kaan-sili of Visvaan. Wants her drawing to be wrong, and cannot make it so.**
 
-Tharivoa Ithivanoa is a kaan-sili of the [Ithakan]{.name data-type="affiliation/order"}, the custodians of [[affiliation-tharivaan|Thári-vaan]], in training at [[place-veshvaan|Veshvaan]] on the shoulder of [[place-klhrmassif|the Massif]]. She was born of the lineage [Ithivanoa]{.name data-type="affiliation/lineage"} on the terraces of the northern shore and crossed the lake to the sanctuary at nine. Like every kaan-sili of Veshvaan she spent her first afternoons at the rim of [[place-itharisari|Ithari-sari]], watching a floor that does nothing, and she held the account of those afternoons better than anyone of her year.
+Tharivoa Ithivanoa is a kaan-sili of the [Ithakan]{.name data-type="affiliation/order"}, the custodians of [[affiliation-tharivaan|Thari-vaan]], in training at [[place-veshvaan|Visvaan]] on the shoulder of [[place-klhrmassif|the Massif]]. She was born of the lineage [Ithivanoa]{.name data-type="affiliation/lineage"} on the terraces of the northern shore and crossed the lake to the sanctuary at nine. Like every kaan-sili of Visvaan she spent her first afternoons at the rim of [[place-itharisari|Ithari-sari]], watching a floor that does nothing, and she held the account of those afternoons better than anyone of her year.
 
 ## Background
 
 The silkan set her to draw. A kaan-sili with a steady hand is given charcoal and bark-cloth and taken to a work, and she draws the places where its gray is warm to the hand, so that the drawing can be laid beside the archive's drawings of the same work. Last year, at sixteen, she was taken up the summit path, under a silkan's eye, to draw the warm patches of [[place-sulvaan|the Warm]].
 
-Her drawing does not lie over the archive's oldest one. She drew the Warm again the next morning and the next, and her drawings did not change. She gave the drawings to the silkan of Veshvaan.
+Her drawing does not lie over the archive's oldest one. She drew the Warm again the next morning and the next, and her drawings did not change. She gave the drawings to the silkan of Visvaan.
 
-She is to carry the elders' tools on Veshvaan's next [Tenth-Year Walk]{.name data-type="lore/custom"}, which is how a kaan-sili is shown every work she may one day tend, and the Walk ends at Ithari-sari.
+She is to carry the elders' tools on Visvaan's next [Tenth-Year Walk]{.name data-type="lore/custom"}, which is how a kaan-sili is shown every work she may one day tend, and the Walk ends at Ithari-sari.
 
 ## Psyche
 
@@ -67,7 +67,7 @@ She wants her drawing to be a mistake, and she wants someone senior to tell her 
 
 ### Strengths
 
-She has the best eye and hand of her year at Veshvaan, she holds an account word for word after one hearing, and she has stood on the summit, which few custodians of any rank below silkan ever do.
+She has the best eye and hand of her year at Visvaan, she holds an account word for word after one hearing, and she has stood on the summit, which few custodians of any rank below silkan ever do.
 
 ### Weaknesses
 
@@ -77,11 +77,11 @@ She asks questions a kaan-sili does not ask, and she cannot tell which ones they
 
 ### Companions
 
-- The kaan-sili of her year at Veshvaan, and the Marivoal boat households who row the novices across.
+- The kaan-sili of her year at Visvaan, and the Marivoal boat households who row the novices across.
 
 ### Patrons
 
-- The silkan of Veshvaan, who set her to draw.
+- The silkan of Visvaan, who set her to draw.
 
 ### Enemies
 
@@ -90,15 +90,15 @@ None.
 ### Affiliations
 
 - **[[affiliation-kalihara|Kalihara]]**: Tharivoa stands with the Ithakan.
-- **[[affiliation-tharivaan|Thári-vaan]]**: she is a kaan-sili in training at Veshvaan.
+- **[[affiliation-tharivaan|Thari-vaan]]**: she is a kaan-sili in training at Visvaan.
 
 ## Plot Hooks
 
-1. _Veshvaan · Tending — Two Drawings._ A kaan-sili's fresh drawing of the Warm's warm patches does not lie over the archive's oldest drawing. Tharivoa wants someone who is not a custodian to look at the Warm beside the archive's drawing and tell her whether her hand is at fault.
-2. _Veshvaan · Tending — The Tools on the Walk._ Tharivoa is to carry the elders' tools on the next Tenth-Year Walk, and the kaan-sili who carried them on the last one, now a kaan-vaar of the terraces, says the Ring shook the tools out of his hands on the shoulder of the Massif. She wants to hear it from him before she goes.
+1. _Visvaan · Tending — Two Drawings._ A kaan-sili's fresh drawing of the Warm's warm patches does not lie over the archive's oldest drawing. Tharivoa wants someone who is not a custodian to look at the Warm beside the archive's drawing and tell her whether her hand is at fault.
+2. _Visvaan · Tending — The Tools on the Walk._ Tharivoa is to carry the elders' tools on the next Tenth-Year Walk, and the kaan-sili who carried them on the last one, now a kaan-vaar of the terraces, says the Ring shook the tools out of his hands on the shoulder of the Massif. She wants to hear it from him before she goes.
 
 :::secret
 
-1. _Veshvaan · Tending — The Second Witness._ In Tharivoa's drawings the warm patches of the Warm are where the archive's oldest drawing has them, and smaller. The silkan who took her up the summit path was [[being-reivanokoamn|Reivano Koamanei]], the Bearer of the Crisis. She gave him the drawings, and nobody has spoken to her of them since; that silence frightens her more than the drawing did. Reivano already reads the Warm's Rod cooler than the archive's oldest account. Her drawings are the first thing besides the Rod that agrees with him, and the first that someone else made. He has kept them and told nobody, and he has asked for her on the next Walk so that she stays where he can see her.
+1. _Visvaan · Tending — The Second Witness._ In Tharivoa's drawings the warm patches of the Warm are where the archive's oldest drawing has them, and smaller. The silkan who took her up the summit path was [[being-reivanokoamn|Reivano Koamanei]], the Bearer of the Crisis. She gave him the drawings, and nobody has spoken to her of them since; that silence frightens her more than the drawing did. Reivano already reads the Warm's Rod cooler than the archive's oldest account. Her drawings are the first thing besides the Rod that agrees with him, and the first that someone else made. He has kept them and told nobody, and he has asked for her on the next Walk so that she stays where he can see her.
 
 :::

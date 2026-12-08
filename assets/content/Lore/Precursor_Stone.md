@@ -28,7 +28,7 @@ The custodians distinguish these states in the works they tend and describe the 
 | White             | Bone-white and hard, with no give | Nothing; the work is dead                                               |
 | White and cracked | Bone-white, hard and cracked      | Nothing; the only kind that has ever let a piece go                     |
 
-Nothing goes part white: the whitening takes a whole work at once, and a white work can be told across a valley. The signs of a work going wrong are all in what it does and none in what it is, so a work working badly gives no warning of how long it has, and a stopped work cannot be told from a living one until somebody needs it. Nothing anyone does moves a work from one state to another. No rite, procedure or working has ever caused, hastened, halted or reversed a stopping, a whitening or a cracking, and no dark work has ever been woken; the archive at [[place-veshvaan|Veshvaan]] says so.
+Nothing goes part white: the whitening takes a whole work at once, and a white work can be told across a valley. The signs of a work going wrong are all in what it does and none in what it is, so a work working badly gives no warning of how long it has, and a stopped work cannot be told from a living one until somebody needs it. Nothing anyone does moves a work from one state to another. No rite, procedure or working has ever caused, hastened, halted or reversed a stopping, a whitening or a cracking, and no dark work has ever been woken; the archive at [[place-veshvaan|Visvaan]] says so.
 
 ## What a Custodian Can Do
 
@@ -85,7 +85,7 @@ The island’s refusal of Senali and later Khazari settlement belongs to its bel
 
 ## See Also {#see-also}
 
-[[affiliation-tharivaan|Thári-vaan]]
+[[affiliation-tharivaan|Thari-vaan]]
 : the custodians, their liturgies and the Rite of Last Tending
 
 [[lore-sarisul|The Tending-Stones]]
@@ -94,5 +94,5 @@ The island’s refusal of Senali and later Khazari settlement belongs to its bel
 [[lore-klhrsnctrs|The Sanctuaries of Kalihara]]
 : which sanctuary tends which work
 
-[[place-sulvaan|The Warm]], [[place-windstones|the Wind-Stones]], [[place-telvaristone|the Telvari Stone]] and [[place-stillwatersill|the Still-Water Sill]]
+[[place-sulvaan|The Warm]], [[place-windstones|the Wind-Stones]], [[place-telvaristone|the Thilvari Stone]] and [[place-stillwatersill|the Still-Water Sill]]
 : the four great works
