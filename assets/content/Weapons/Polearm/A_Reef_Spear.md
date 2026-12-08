@@ -88,7 +88,7 @@ sohl:
         defense: {blockMod: 0, counterstrikeMod: 0}
 ---
 
-A reef spear is a shaft of dark hardwood a little taller than the person who carries it, with a head of hardwood barbs set in a socket of worked shell. It is the one weapon found in nearly every household on the island, and it is a fishing tool first: the villages of [[place-reithovani|Reithovani]] and [[place-vaelukoa|Vaelukoa]] spear their catch from the edge of the reef at low water, and the barbs hold a fish against a struggle.
+A reef spear is a shaft of dark hardwood a little taller than the person who carries it, with a head of hardwood barbs set in a socket of worked shell. It is the one weapon found in nearly every household on the island, and it is a fishing tool first: the villages of [[place-reithovani|Reithovani]] and [[place-vaelukoa|Vailukoa]] spear their catch from the edge of the reef at low water, and the barbs hold a fish against a struggle.
 
 Where a villager needs a weapon, the reef spear is what comes down from the wall. It reaches a long way and wounds deep, and the barbs make it slow to draw out of anything it has struck.
 
@@ -97,5 +97,5 @@ Where a villager needs a weapon, the reef spear is what comes down from the wall
 [[place-reithovani|Reithovani]]
 : a reef village whose fishing ground the spear works
 
-[[place-vaelukoa|Vaelukoa]]
+[[place-vaelukoa|Vailukoa]]
 : the reef village behind the coral shore

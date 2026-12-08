@@ -24,7 +24,7 @@ Pilots are drawn from the young a current-stone answers, and a cord is cut by it
 [[place-telvaristone|The Telvari Stone]]
 : the current-stone the approaches are taken by
 
-[[place-vaelukoa|Vaelukoa]]
+[[place-vaelukoa|Vailukoa]]
 : the reef village where the pilots learn the channels
 
 [[mysticalability-hearingstone|Hearing the Stone]]

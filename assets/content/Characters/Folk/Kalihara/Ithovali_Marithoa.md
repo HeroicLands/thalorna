@@ -89,11 +89,11 @@ He trusts his own judgment of a foreign master over any report, and acts on it b
 
 ### Patrons
 
-- [[being-luathenvaeluk|Luathen Vaelukoa]]: the Warden of the Approaches, who trained him and gave him the anchorage.
+- [[being-luathenvaeluk|Luathin Vailukoa]]: the Warden of the Approaches, who trained him and gave him the anchorage.
 
 ### Enemies
 
-- [[being-mahituatheil|Mahitua Theiluori]]: the Eldest Factor of the House of Factors, whose cargoes he holds for inquiry more often than any other house's.
+- [[being-mahituatheil|Makithua Theiluori]]: the Eldest Factor of the House of Factors, whose cargoes he holds for inquiry more often than any other house's.
 
 ### Affiliations
 
@@ -102,7 +102,7 @@ He trusts his own judgment of a foreign master over any report, and acts on it b
 
 ## Plot Hooks
 
-1. _Ilovanu · Approaches — Held for Inquiry._ A cargo held for inquiry on the quay belongs to a house the Eldest Factor, [[being-mahituatheil|Mahitua Theiluori]], favors, and Ithovali wants to know what is in the bales before [[affiliation-housefactors|the House]] asks him to release them.
+1. _Ilovanu · Approaches — Held for Inquiry._ A cargo held for inquiry on the quay belongs to a house the Eldest Factor, [[being-mahituatheil|Makithua Theiluori]], favors, and Ithovali wants to know what is in the bales before [[affiliation-housefactors|the House]] asks him to release them.
 2. _Ilovanu · Order — The Dock-Hand._ A dock-hand at [[place-ilovanu|Ilovanu]] is answered by a current-stone he has never seen, and he has asked to be put on the pilots' roll of [[affiliation-wardensapproaches|the Wardens]]. Ithovali must judge whether the man feels what he says he feels before the Warden hears of it.
 3. _Reithovani · Approaches — No Word from the Coast._ Ilovanu has had no word from [[place-reithovani|Reithovani]] for months, and the coasters no longer call there. Ithovali wants a party to walk the coast path south and learn why the boats do not go out.
 

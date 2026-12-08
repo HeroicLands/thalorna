@@ -28,7 +28,7 @@ Custodians formed at [[place-thalari|Thal-ari]] tend the stone, as they tend the
 
 ## The Failing {#present}
 
-The current-stones have run intermittently for a generation, the Telvari Stone with them, and foreign captains have begun to make landfall on the eastern coast without a pilot. At [[place-vaelukoa|Vaelukoa]] a channel that held for a year sets differently in the next, and a pilot of the village lost a ship in a channel she had taken a hundred times.
+The current-stones have run intermittently for a generation, the Telvari Stone with them, and foreign captains have begun to make landfall on the eastern coast without a pilot. At [[place-vaelukoa|Vailukoa]] a channel that held for a year sets differently in the next, and a pilot of the village lost a ship in a channel she had taken a hundred times.
 
 Nothing in the stone shows it. It is as gray, and gives as much under the hand, as in the oldest account of it, and the Warden of the Approaches tells [[affiliation-councilisland|the Council]] that the approaches hold.
 
@@ -48,7 +48,7 @@ Telvari is reached by sea, and the stone is a walk across the islet from the tow
 [[place-thalari|Thal-ari]]
 : the sanctuary that forms the custodians of the coast
 
-[[place-vaelukoa|Vaelukoa]]
+[[place-vaelukoa|Vailukoa]]
 : the reef village of the pilots, beside a current-stone of its own
 
 [[affiliation-kalihara|Kalihara]]

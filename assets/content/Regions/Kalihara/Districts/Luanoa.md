@@ -341,7 +341,7 @@ The Speaker of the District presides, carries the assembly's agreements to the o
 
 ## Current Situation {#present}
 
-The failing reaches Luanoa from the sea. The current-stones of the eastern approaches have run intermittently for a generation, and foreign masters have begun to make landfall on this coast without a pilot. The lineages whose beaches they come to bring it to the assembly, and the assembly can do nothing with it: what outsiders are told and where they may land is the Council's business, and the matter goes to Ilovanu through the Elders. The pilots of [[place-vaelukoa|Vaelukoa]] recut their tally-cords more often than they did, and the village argues whether the ship one of them lost was lost to the stone or to the pilot.
+The failing reaches Luanoa from the sea. The current-stones of the eastern approaches have run intermittently for a generation, and foreign masters have begun to make landfall on this coast without a pilot. The lineages whose beaches they come to bring it to the assembly, and the assembly can do nothing with it: what outsiders are told and where they may land is the Council's business, and the matter goes to Ilovanu through the Elders. The pilots of [[place-vaelukoa|Vailukoa]] recut their tally-cords more often than they did, and the village argues whether the ship one of them lost was lost to the stone or to the pilot.
 
 [[place-reithovani|Reithovani]], whose fishing-stone has gone bone-white and hard, sent no delegate to the last Wet-Turn, and its seat in the market hall stood empty while the assembly heard the rest. The coasters have stopped calling there, and the lineages of [Ilunoa]{.name data-type="place/settlement"}, whose market Reithovani shares, have agreed to carry its share of the road work until it sends word. Up the valleys, [[place-sorinei|Sorinei]] keeps its market closed to the agents of Nalurithan's merchant houses, who still hold that the gem trade is theirs.
 
@@ -362,7 +362,7 @@ Each market town is larger than any village and belongs to no lineage; its house
 : south of Ilovanu, the coasters' town, where the island's own coasting boats are laid down and the boat lineages trade their catch; the market of Reithovani and of [Thavurithei]{.name data-type="place/settlement"}
 
 [Nalivei]{.name data-type="place/settlement"}
-: the market of the mangrove coast and the reefs toward Telvari's approaches, where the turtle-beach lineages keep their count of the nesting turtles; the market of Vaelukoa
+: the market of the mangrove coast and the reefs toward Telvari's approaches, where the turtle-beach lineages keep their count of the nesting turtles; the market of Vailukoa
 
 [Malokaan]{.name data-type="place/settlement"}
 : the cloth town of the eastern shore, where bark cloth is beaten and the vine-and-coral dye of the reef villages is worked
@@ -391,5 +391,5 @@ Luanoa is [[affiliation-kalihara|Kalihara]]'s and answers to the Council through
 [[place-ilovanu|Ilovanu]], [[place-nalurithan|Nalurithan]] and [[place-telvari|Telvari]]
 : the ports inside its country
 
-[[place-reithovani|Reithovani]] and [[place-vaelukoa|Vaelukoa]]
+[[place-reithovani|Reithovani]] and [[place-vaelukoa|Vailukoa]]
 : two of its lineage villages

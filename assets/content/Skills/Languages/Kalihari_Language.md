@@ -5943,7 +5943,7 @@ data:
         - "Naomethei"
         - "Tharivoa"
         - "Luanithei"
-        - "Korevani"
+        - "Korivani"
         - "Maelithoa"
         - "Veithunai"
         - "Arovithei"
@@ -5954,7 +5954,7 @@ data:
         - "Kuomithei"
         - "Tavaelith"
         - "Luorithei"
-        - "Ithaelani"
+        - "Ithailani"
         - "Marivotha"
         - "Theivoanei"
         - "Koaluithei"
@@ -5972,18 +5972,18 @@ data:
         - "Reithavoni"
         - "Luothivei"
         - "Navothani"
-        - "Kethivori"
+        - "Kithivori"
       male:
         - "Ithavao"
         - "Kulanei"
-        - "Mahitua"
+        - "Makithua"
         - "Reivano"
         - "Thavokai"
         - "Anorivei"
-        - "Luathen"
+        - "Luathin"
         - "Veithari"
         - "Koamanu"
-        - "Irivael"
+        - "Irivail"
         - "Makathua"
         - "Thaoari"
         - "Navatei"
@@ -5991,7 +5991,7 @@ data:
         - "Kaluvao"
         - "Theimanu"
         - "Avothari"
-        - "Renukai"
+        - "Rinukai"
         - "Ithovali"
         - "Tavuanei"
         - "Luarivao"
@@ -6009,7 +6009,7 @@ data:
         - "Ithakoa"
         - "Marivano"
         - "Theiluao"
-        - "Korevai"
+        - "Korivai"
         - "Avunethei"
         - "Reithuano"
         - "Narivail"
@@ -6035,7 +6035,7 @@ data:
       - "Kuethori"
       - "Thavoali"
       - "Luanithei"
-      - "Vaelukoa"
+      - "Vailukoa"
       - "Ithorinu"
       - "Koathevoi"
       - "Theinuvael"
@@ -6251,7 +6251,7 @@ data:
     - {name: Vaarthari, tongue: kalihari, built: [vaar-, thari-]}
     - {name: Vaarnei, tongue: kalihari, built: [vaar-, -nei]}
     - {name: Vaarvanu, tongue: kalihari, built: [vaar-, vanu-]}
-    - {name: Vaelukoa, tongue: kalihari, kind: place}
+    - {name: Vailukoa, tongue: kalihari, kind: place}
     - {name: Vaelvanu, tongue: kalihari, built: [vael-, vanu-]}
     - {name: Vashurán, tongue: kalihari, kind: place}
     - {name: Veshvaan, tongue: kalihari, kind: place}
@@ -6263,16 +6263,16 @@ data:
     - {name: Merchant-Prince Anorivei, tongue: translation}
     - {name: Maithori Naelithuri, tongue: kalihari, kind: given}
     - {name: Seer Maithori, tongue: translation}
-    - {name: Mahitua Theiluori, tongue: kalihari, kind: given}
-    - {name: Lord Mahitua, tongue: translation}
+    - {name: Makithua Theiluori, tongue: kalihari, kind: given}
+    - {name: Lord Makithua, tongue: translation}
     - {name: Navatei Koathevoi, tongue: kalihari, kind: given}
     - {name: Guild Master Navatei, tongue: translation}
     - {name: Veithari Kuethori, tongue: kalihari, kind: given}
     - {name: Marithoa, tongue: kalihari, kind: byname}
     - {name: Luothivei Ithorinu, tongue: kalihari, kind: given}
-    - {name: Kethivori Marithoa, tongue: kalihari, kind: given}
+    - {name: Kithivori Marithoa, tongue: kalihari, kind: given}
     - {name: Navokai Luanithei, tongue: kalihari, kind: given}
-    - {name: Korevai Naothuri, tongue: kalihari, kind: given}
+    - {name: Korivai Naothuri, tongue: kalihari, kind: given}
     - {name: Thulianei Marithoa, tongue: kalihari, kind: given}
     - {name: Avunethei Theilavori, tongue: kalihari, kind: given}
     - {name: Koatheni Ithevanoa, tongue: kalihari, kind: given}
@@ -6489,7 +6489,7 @@ data:
     - form: Dalen
       instead: Vaoleni
       why: "an Earth word and name, the caravan guard's apprentice"
-    - {form: Lord Devendra, instead: Lord Mahitua, why: "an Earth name, the head of the Kubasari"}
+    - {form: Lord Devendra, instead: Lord Makithua, why: "an Earth name, the head of the Kubasari"}
     - form: Astronomus
       instead: Olitenei
       why: "an Earth word, the byname of the pilots' astronomer"
@@ -6508,10 +6508,10 @@ data:
       instead: Kuathivel
       why: "five syllables, over the tongue's four; the lineage of the deep forest"
     - form: Kuethivori
-      instead: Kethivori
+      instead: Kithivori
       why: "five syllables, over the tongue's four; a female given name, the Elder of the Marithoa"
     - form: Ithaeluani
-      instead: Ithaelani
+      instead: Ithailani
       why: "five syllables, over the tongue's four; a female given name"
     - form: Tavikuanei
       instead: Thavikunei
@@ -6862,7 +6862,7 @@ _Theiluori koruvei avaelith_
 _Ithavanu rithan avaelith koamanu_
 : "Still water flows to shelter the deep root" (wisdom or philosophical statement)
 
-_Naoluvethei korevani_
+_Naoluvethei korivani_
 : "Green wind dances with flowing water" (celebration or joy)
 
 ## Related Languages
@@ -6889,7 +6889,7 @@ Personal names are chosen for their resonance and meaning:
 _Kulanei_
 : "One who flows" (adaptability, fluidity)
 
-_Mahitua_
+_Makithua_
 : "Great stone" (stability, strength)
 
 _Avaelith_
@@ -6935,7 +6935,7 @@ Nothing is added. A household name takes no ending, no doubled syllable and no e
 | `Thari`        | Avothari   | a-vo-tha-ri    |
 | `Lua`          | Makilua    | ma-ki-lu-a     |
 | `Theia`        | Oritheia   | o-ri-thei-a    |
-| `Vani`         | Korevani   | ko-re-va-ni    |
+| `Vani`         | Korivani   | ko-ri-va-ni    |
 | `Voani`        | Ilavoani   | i-la-vo-a-ni   |
 | `Votha`        | Marivotha  | ma-ri-vo-tha   |
 | `Luithei`      | Koaluithei | ko-a-lu-i-thei |
@@ -6957,15 +6957,15 @@ A port Kaliharan who deals with foreigners gives them a Valtari trade name. The 
 
 ### Male Given Names
 
-Ithavao Kulanei Mahitua Reivano Thavokai Anorivei Luathen Veithari Koamanu Irivael Makathua Thaoari Navatei Oruanei Kaluvao Theimanu Avothari Renukai Ithovali Tavuanei Luarivao Koathei Manothua Veithanu Arovael Thuanei Ilavori Reikao Naothei Kurivail Thavaori Luanathei Ithakoa Marivano Theiluao Korevai Avunethei Reithuano Narivail Olathen Thavikoa Ithunei Kualorei Maithivao Thovunei Aneithari Vaokunei Reithavao Luothei Navokai
+Ithavao Kulanei Makithua Reivano Thavokai Anorivei Luathin Veithari Koamanu Irivail Makathua Thaoari Navatei Oruanei Kaluvao Theimanu Avothari Rinukai Ithovali Tavuanei Luarivao Koathei Manothua Veithanu Arovael Thuanei Ilavori Reikao Naothei Kurivail Thavaori Luanathei Ithakoa Marivano Theiluao Korivai Avunethei Reithuano Narivail Olathen Thavikoa Ithunei Kualorei Maithivao Thovunei Aneithari Vaokunei Reithavao Luothei Navokai
 
 ### Female Given Names
 
-Avaelith Kuethani Makilua Reithova Thaelani Inovari Luavethei Koatheni Vaeluani Oritheia Naeluvao Maithori Thaekunei Avolitha Reithani Kuivalei Ithavori Naomethei Tharivoa Luanithei Korevani Maelithoa Veithunai Arovithei Thulianei Ilavoani Reithunoa Naithivari Kuomithei Tavaelith Luorithei Ithaelani Marivotha Theivoanei Koaluithei Avunithoa Reithovani Naoluvethei Olathivei Thavikunei Thunovali Kuaelithei Maithivoa Thovuanei Aneithovai Vaokithei Reithavoni Luothivei Navothani Kethivori
+Avaelith Kuethani Makilua Reithova Thaelani Inovari Luavethei Koatheni Vaeluani Oritheia Naeluvao Maithori Thaekunei Avolitha Reithani Kuivalei Ithavori Naomethei Tharivoa Luanithei Korivani Maelithoa Veithunai Arovithei Thulianei Ilavoani Reithunoa Naithivari Kuomithei Tavaelith Luorithei Ithailani Marivotha Theivoanei Koaluithei Avunithoa Reithovani Naoluvethei Olathivei Thavikunei Thunovali Kuaelithei Maithivoa Thovuanei Aneithovai Vaokithei Reithavoni Luothivei Navothani Kithivori
 
 ### Lineage Names
 
-Ithavanu—"still water" Koamanei—"deep root" Theiluori—"bright canopy" Marivoel—"warm stone" Naothuri—"green wind" Reiluvao—"old vine" Avothani—"high ridge" Kuethori—"swift current" Thavoali—"broad leaf" Luanithei—"dawn fire" Vaelukoa—"coral shore" Ithorinu—"rain song" Koathevoi—"dark soil" Theinuvael—"silver mist" Marithoa—"river bend" Naelithuri—"tall fern" Reikovael—"red earth" Avoluthei—"cloud pass" Kuomanei—"sleeping mountain" Thavurithei—"tide pool" Luakovan—"sun path" Ithevanoa—"mossy stone" Koaluthei—"thunder root" Narivothei—"clear spring" Maethukoa—"wild orchid" Theilavori—"wet season" Reithovani—"black sand" Avonithei—"star current" Kuathivel—"deep forest" Tavunithei—"bird call"
+Ithavanu—"still water" Koamanei—"deep root" Theiluori—"bright canopy" Marivoel—"warm stone" Naothuri—"green wind" Reiluvao—"old vine" Avothani—"high ridge" Kuethori—"swift current" Thavoali—"broad leaf" Luanithei—"dawn fire" Vailukoa—"coral shore" Ithorinu—"rain song" Koathevoi—"dark soil" Theinuvael—"silver mist" Marithoa—"river bend" Naelithuri—"tall fern" Reikovael—"red earth" Avoluthei—"cloud pass" Kuomanei—"sleeping mountain" Thavurithei—"tide pool" Luakovan—"sun path" Ithevanoa—"mossy stone" Koaluthei—"thunder root" Narivothei—"clear spring" Maethukoa—"wild orchid" Theilavori—"wet season" Reithovani—"black sand" Avonithei—"star current" Kuathivel—"deep forest" Tavunithei—"bird call"
 
 ## Kalihari Lexicon {#lexicon}
 

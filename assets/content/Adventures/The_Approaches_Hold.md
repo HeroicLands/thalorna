@@ -77,16 +77,16 @@ The stakes are what the Council tells the island and the quay, whether the door 
 [[being-thaelaniithr|Thaelani Ithorinu]], the Speaker for the Island
 : Elder of the lineage that keeps the Council's record at [[place-ithorianu|Ithorinu]], the one Kaliharan who may answer a foreign power. She wants to send an Envoy abroad with a question and no admission.
 
-[[being-luathenvaeluk|Luathen Vaelukoa]], the Warden of the Approaches
-: A master pilot of [[place-vaelukoa|Vaelukoa]] who keeps the watch from Telvari, loyal to his pilots past reason. He tells the Council that the approaches hold.
+[[being-luathenvaeluk|Luathin Vailukoa]], the Warden of the Approaches
+: A master pilot of [[place-vaelukoa|Vailukoa]] who keeps the watch from Telvari, loyal to his pilots past reason. He tells the Council that the approaches hold.
 
 [[being-ithovalimarth|Ithovali Marithoa]], the Harbor-Warden of Ilovanu
 : A master pilot who keeps the principal anchorage open to foreign hulls, decides what a foreigner may see from it, and counts the ships that reach the coast without a pilot.
 
-[[being-korevanivaeluk|Korevani Vaelukoa]], a pilot
+[[being-korevanivaeluk|Korivani Vailukoa]], a pilot
 : Proud, plain and stubborn, she lost a ship in a channel she knew and wants to learn whether the stone or she lost it.
 
-[[being-mahituatheil|Mahitua Theiluori]], the Eldest Factor
+[[being-mahituatheil|Makithua Theiluori]], the Eldest Factor
 : The Eldest Factor of the House of Factors, who reckons every foreign hull that reaches the coast without a pilot good news for the quay.
 
 [[being-arovaelthein|Arovael Theinuvael]], Elder of the Sílhari Circle
@@ -135,8 +135,8 @@ The stone lifted comes first, because the frame begins at the door. The quay run
 ## Ways In {#ways-in}
 
 1. **Aboard a foreign hull.** The party arrives as crew, guards or factors on a spice ship, as in Kalihara Adventures, and its work is at the boundary.
-2. **For the House.** Mahitua wants the voyages that come in without a pilot sworn to and the Warden's arguments learned before the Council sits.
-3. **For the Wardens.** Luathen wants outsiders who have no place in the corps: to watch a captain who offered a pilot coin, to bring an apprentice to Telvari before the custodians take her, or to bring a lost thing home quietly.
+2. **For the House.** Makithua wants the voyages that come in without a pilot sworn to and the Warden's arguments learned before the Council sits.
+3. **For the Wardens.** Luathin wants outsiders who have no place in the corps: to watch a captain who offered a pilot coin, to bring an apprentice to Telvari before the custodians take her, or to bring a lost thing home quietly.
 4. **For the Sílhari Circle.** Arovael wants a foreign reader walked inland, passage abroad for a custodian, and the island's failing laid before the Council.
 5. **As islanders.** A party of Kaliharans meets the frame from inside: a household of a village whose stone has gone white, a child a work answers that the lineage does not hold, a pilot's apprentice, or a kaan-sili sent across the lake.
 
@@ -163,7 +163,7 @@ The Keeper of the Failing Works is an office the Council has never admitted to. 
 
 ### What the Warden and the Bearer Feel
 
-The Telvari Stone answers Luathen, and he feels it working badly: steady for days together, then wrong, then steady again. He has told nobody, his own pilots least of all, and he has begun to blame his pilots for what he will not blame on the stone. Ithovali, who counts the ships that reach the coast without a pilot, enters some of them in the register as piloted.
+The Telvari Stone answers Luathin, and he feels it working badly: steady for days together, then wrong, then steady again. He has told nobody, his own pilots least of all, and he has begun to blame his pilots for what he will not blame on the stone. Ithovali, who counts the ships that reach the coast without a pilot, enters some of them in the register as piloted.
 
 The Bearer's rod is cooler in Reivano's hand than the archive's oldest account of the Warm, and the account is the archive's oldest object and may itself be wrong. Reivano has told nobody, and the Council decides what outsiders may be told while the Councilor who sits for the Warm keeps this from it.
 
@@ -178,16 +178,16 @@ This frame says nothing of what any work is for or who made the works. [[doc-ith
 [[being-thaelaniithr|Thaelani Ithorinu]]
 : _What the Speaker Asks_ and _The Second Asking_.
 
-[[being-luathenvaeluk|Luathen Vaelukoa]]
+[[being-luathenvaeluk|Luathin Vailukoa]]
 : _The Captain's Coin_ and _The Fisher's Child_.
 
 [[being-ithovalimarth|Ithovali Marithoa]]
 : _Held for Inquiry_, _The Dock-Hand_ and _No Word from the Coast_.
 
-[[being-korevanivaeluk|Korevani Vaelukoa]]
+[[being-korevanivaeluk|Korivani Vailukoa]]
 : _The Recut Cord_ and _The Channel They Took_.
 
-[[being-mahituatheil|Mahitua Theiluori]]
+[[being-mahituatheil|Makithua Theiluori]]
 : _The House's View_ and _Cardamom Sold Forward_.
 
 [[being-arovaelthein|Arovael Theinuvael]]
@@ -232,7 +232,7 @@ This frame says nothing of what any work is for or who made the works. [[doc-ith
 [[being-naoluvetheiav|Naoluvethei Avonithei]]
 : _Quiet in the Hall_ and _The Rains She Counts_.
 
-[[being-irivaelluakov|Irivael Luakovan]]
+[[being-irivaelluakov|Irivail Luakovan]]
 : _Every Day of Deepwater_ and _A Hand That Is Never Refused_.
 
 ### The Hooks Behind the Secrets
@@ -240,16 +240,16 @@ This frame says nothing of what any work is for or who made the works. [[doc-ith
 Thaelani Ithorinu
 : _The Silence in the Record_.
 
-Luathen Vaelukoa
+Luathin Vailukoa
 : _Steady, Then Wrong_.
 
 Ithovali Marithoa
 : _Unpiloted_.
 
-Korevani Vaelukoa
+Korivani Vailukoa
 : _The Pilot to Blame_.
 
-Mahitua Theiluori
+Makithua Theiluori
 : _Landfall Again_.
 
 Arovael Theinuvael
@@ -294,7 +294,7 @@ Avothari Koaluthei
 Naoluvethei Avonithei
 : _A Bondservant's Word_.
 
-Irivael Luakovan
+Irivail Luakovan
 : _The Room the Council Was Never Told Of_.
 
 ### The Frame's Own Seeds

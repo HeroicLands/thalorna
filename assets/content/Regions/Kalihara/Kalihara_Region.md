@@ -46,7 +46,7 @@ The region is held by Kalihara, one polity of lineages and ports under [[affilia
 
 The region is quiet on its face, and the quarrels in it are all about the works.
 
-- **The coast and the ports.** The current-stones have run intermittently for a generation, and foreign masters have begun to make landfall on the eastern coast without a pilot. The pilots of [[place-vaelukoa|Vaelukoa]] recut their tally-cords more often than they did, and the Warden of the Approaches tells the Council that the approaches hold. At [[place-ilovanu|Ilovanu]] the House of Factors wants more hulls, and [[place-nalurithan|Nalurithan]]'s merchant houses still hold that the gem trade is theirs.
+- **The coast and the ports.** The current-stones have run intermittently for a generation, and foreign masters have begun to make landfall on the eastern coast without a pilot. The pilots of [[place-vaelukoa|Vailukoa]] recut their tally-cords more often than they did, and the Warden of the Approaches tells the Council that the approaches hold. At [[place-ilovanu|Ilovanu]] the House of Factors wants more hulls, and [[place-nalurithan|Nalurithan]]'s merchant houses still hold that the gem trade is theirs.
 - **The Ring.** Three of the wind-stones on the crest are dead and two more work badly. Storms come over the southern crest whole, the terraces under [[place-klhrcldpss|the Cloud Pass]] have had a dry Wet-Turn, and the Avoluthei, who hold the pass, blame the ports and keep their gate shut a little longer each year.
 - **The Bowl.** The lake stands three hands above the Kuethori's marks and has drowned the lowest terraces of [[place-koathevoi|Koathevoi]]. The work at the head of [[place-klhrkthrgap|the Kuethori Gap]] is gray and gives under the hand, and the Kuethori argue whether a live work can be given up.
 - **The lineage villages.** At [[place-narivothei|Narivothei]] and [[place-reithovani|Reithovani]] the stones have gone white. Narivothei has lost its standing and waits on a petition the Council has not answered, and Reithovani has gone silent.
@@ -79,7 +79,7 @@ The region's people have lived on the island for as long as their record runs, a
 [[place-reithovani|Reithovani]]
 : the fishing village whose fishing-stone has gone white
 
-[[place-vaelukoa|Vaelukoa]]
+[[place-vaelukoa|Vailukoa]]
 : the reef village where the island's pilots are raised
 
 [[scenario-apprchshold|The Approaches Hold]]{.show}

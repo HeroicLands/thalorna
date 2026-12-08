@@ -32,7 +32,7 @@ Telvari keeps no foreign quarter and no lodging for strangers, and a party waiti
 
 ## What the Town Lives By {#what-the-town-lives-by}
 
-The pilots are the town's reason. Each is chosen as a child because a current-stone answers that child, and most come out of the reef village of [[place-vaelukoa|Vaelukoa]], which has taught the channels with the first boat as long as the approaches have had a Warden. A pilot carries a knotted [[miscgear-tallycord|tally-cord]] for each approach and recuts it when the currents set differently. The pilots keep an observatory on the islet to watch the tides, the currents and the night sky, and [[being-olvlthlr|Olivael Ithaluor]], the astrologer of Ilovanu, learned her craft there.
+The pilots are the town's reason. Each is chosen as a child because a current-stone answers that child, and most come out of the reef village of [[place-vaelukoa|Vailukoa]], which has taught the channels with the first boat as long as the approaches have had a Warden. A pilot carries a knotted [[miscgear-tallycord|tally-cord]] for each approach and recuts it when the currents set differently. The pilots keep an observatory on the islet to watch the tides, the currents and the night sky, and [[being-olvlthlr|Olivael Ithaluor]], the astrologer of Ilovanu, learned her craft there.
 
 The rest of the islet lives from the reef. Its fishermen net round the lantern shoals, and its households know the Island Turtles by their shells and tend the beaches on the eastern islets where the turtles come ashore to lay in the [Wet-Turn]{.name data-type="lore/calendar"}.
 
@@ -42,7 +42,7 @@ Telvari is the seat of [[affiliation-wardensapproaches|the Wardens of the Approa
 
 :::secret
 
-The Warden of the Approaches, [[being-luathenvaeluk|Luathen Vaelukoa]], is answered by the Telvari Stone, and he feels it flicker. He hides it from his own pilots, and he tells the Council that the approaches hold.
+The Warden of the Approaches, [[being-luathenvaeluk|Luathin Vailukoa]], is answered by the Telvari Stone, and he feels it flicker. He hides it from his own pilots, and he tells the Council that the approaches hold.
 
 :::
 

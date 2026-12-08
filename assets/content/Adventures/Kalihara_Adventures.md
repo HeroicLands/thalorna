@@ -40,25 +40,25 @@ The held stone of the Telvari Stone is warm in the hand while the Telvari Stone 
 
 ### Who Lifted the Stone
 
-[[being-korevanivaeluk|Korevani Vaelukoa]], a pilot of [[place-vaelukoa|Vaelukoa]], took the held stone from the pilots' households of Telvari. She lost a ship in a channel she had taken a hundred times, and she has heard that the Warden means to strike her off the roll at the end of the season so that the corps and the Council hear that a pilot lost the ship and not that a current-stone ran wrong. She means to put the held stone in the hand of the Speaker for the Island when the Council sits, and to ask the Council to send for a woman of the pilots' households to say how warm it should be.
+[[being-korevanivaeluk|Korivani Vailukoa]], a pilot of [[place-vaelukoa|Vailukoa]], took the held stone from the pilots' households of Telvari. She lost a ship in a channel she had taken a hundred times, and she has heard that the Warden means to strike her off the roll at the end of the season so that the corps and the Council hear that a pilot lost the ship and not that a current-stone ran wrong. She means to put the held stone in the hand of the Speaker for the Island when the Council sits, and to ask the Council to send for a woman of the pilots' households to say how warm it should be.
 
 She crossed to the coast by night and went south of Ilovanu to Reithovani, where the coasters do not call and the village talks to nobody. She is proud, plain and stubborn, she does not frighten, and she takes the blame for the ship in front of anyone who asks without believing it. She does not think of the held stone as stolen, and the pilots' households do.
 
 ### What the Warden Feels
 
-The Telvari Stone answers [[being-luathenvaeluk|Luathen Vaelukoa]], the Warden of the Approaches, and he feels it working badly: steady for days together, then wrong, then steady again. He has told nobody, and he tells the Council that the approaches hold. A held stone in the Speaker's hand, with a woman of the pilots' households beside it to say that it should be warmer, says otherwise in front of every Councilor. Luathen wants it back in the households' keeping before the Council sits, without a word said about where it went, and he wants Korevani to answer for the ship.
+The Telvari Stone answers [[being-luathenvaeluk|Luathin Vailukoa]], the Warden of the Approaches, and he feels it working badly: steady for days together, then wrong, then steady again. He has told nobody, and he tells the Council that the approaches hold. A held stone in the Speaker's hand, with a woman of the pilots' households beside it to say that it should be warmer, says otherwise in front of every Councilor. Luathin wants it back in the households' keeping before the Council sits, without a word said about where it went, and he wants Korivani to answer for the ship.
 
 ### The Captain Paid to Come Back
 
-The party's master, a captain from the [[place-midhalnrgn|Midhalión Region]], has made landfall on this coast once before, at Reithovani, with no pilot aboard, and he tells anyone in the quarter at Ilovanu that the currents were ordinary. [[being-ithovalimarth|Ithovali Marithoa]], the Harbor-Warden of Ilovanu, entered that landfall as piloted. [[being-mahituatheil|Mahitua Theiluori]], the Eldest Factor of the House of Factors, now pays the captain to do it again with a full hold, so that the House can lay the voyage before the Council as proof that the approaches are open and the pilots' fees can come down. The captain wants witnesses aboard who can swear to the passage, and that is why he hired the party.
+The party's master, a captain from the [[place-midhalnrgn|Midhalión Region]], has made landfall on this coast once before, at Reithovani, with no pilot aboard, and he tells anyone in the quarter at Ilovanu that the currents were ordinary. [[being-ithovalimarth|Ithovali Marithoa]], the Harbor-Warden of Ilovanu, entered that landfall as piloted. [[being-mahituatheil|Makithua Theiluori]], the Eldest Factor of the House of Factors, now pays the captain to do it again with a full hold, so that the House can lay the voyage before the Council as proof that the approaches are open and the pilots' fees can come down. The captain wants witnesses aboard who can swear to the passage, and that is why he hired the party.
 
 ### Reithovani
 
-The fishing-stone of Reithovani has gone bone-white and hard. When it went, [[being-kuethanireith|Kuethani Reithovani]], the village's kaan-vaar, performed over it, dawn after dawn for a season, the procedure of a current-stone she learned as a custodian of the coast. Kaan-vaar forbids it: a procedure belongs to its work. The stone did not change, the fish left the reef, and the village holds that she drove them off. Kuethani shelters Korevani because a pilot hiding from the Wardens keeps the village's silence as well as the village does. She has asked to hold the living held stone at dawn beside her white one, and Korevani has not yet refused her.
+The fishing-stone of Reithovani has gone bone-white and hard. When it went, [[being-kuethanireith|Kuethani Reithovani]], the village's kaan-vaar, performed over it, dawn after dawn for a season, the procedure of a current-stone she learned as a custodian of the coast. Kaan-vaar forbids it: a procedure belongs to its work. The stone did not change, the fish left the reef, and the village holds that she drove them off. Kuethani shelters Korivani because a pilot hiding from the Wardens keeps the village's silence as well as the village does. She has asked to hold the living held stone at dawn beside her white one, and Korivani has not yet refused her.
 
 ### What the Stone Shows
 
-The held stone is cooler in the hand than it should be. The pilots' households know how warm it should be, and nobody else does: to the Speaker's hand, or any hand outside those households, it is a gray disc that is a little cool, and a little cool proves nothing. Only a woman or man of the pilots' households who has held it daily can say before the Council that it is cooler than it has ever been, and a member of the households asked that question by the Council answers it truthfully. Luathen could say the same and does not. Nothing about it shows how long the Telvari Stone has, and nothing done with it changes the Telvari Stone in any way. Carried, hidden, laid on a white stone or put in the Speaker's hand, it stays in step with the work it belongs to, and the Telvari Stone goes on working badly whoever holds it.
+The held stone is cooler in the hand than it should be. The pilots' households know how warm it should be, and nobody else does: to the Speaker's hand, or any hand outside those households, it is a gray disc that is a little cool, and a little cool proves nothing. Only a woman or man of the pilots' households who has held it daily can say before the Council that it is cooler than it has ever been, and a member of the households asked that question by the Council answers it truthfully. Luathin could say the same and does not. Nothing about it shows how long the Telvari Stone has, and nothing done with it changes the Telvari Stone in any way. Carried, hidden, laid on a white stone or put in the Speaker's hand, it stays in step with the work it belongs to, and the Telvari Stone goes on working badly whoever holds it.
 
 > [!IMPORTANT]
 > The scene the party must reach is the held stone in somebody's hand when the Council sits. Who holds it, and whether anyone of the pilots' households is there to say how warm it should be, decides what the Council tells the island and the quay.
@@ -74,8 +74,8 @@ The held stone is cooler in the hand than it should be. The pilots' households k
 | The master holds a letter from the House and means to go in             | the master                                       | One         | The House wants this ship in without a pilot                      |
 | The water off the coast runs ordinary, or it runs wrong                 | the passage                                      | Two         | The approaches cannot be counted on either way                    |
 | The village keeps its shutters closed and its boats ashore              | Reithovani                                       | Three       | The village is hiding something of its own                        |
-| A pilot of Vaelukoa is in the village with something wrapped in a cloth | Kuethani, the children, the pilot                | Three       | The held stone is half a day from the Council                     |
-| Only the pilots' households know how warm the held stone should be      | Korevani, any pilot of Telvari                   | Three, Five | A stranger's hand on the stone proves nothing without one of them |
+| A pilot of Vailukoa is in the village with something wrapped in a cloth | Kuethani, the children, the pilot                | Three       | The held stone is half a day from the Council                     |
+| Only the pilots' households know how warm the held stone should be      | Korivani, any pilot of Telvari                   | Three, Five | A stranger's hand on the stone proves nothing without one of them |
 | The Harbor-Warden asks whether the ship came in piloted                 | Ithovali                                         | Four        | The register's entry is a decision, not a record                  |
 | Pilots, factors, a custodian and a stranger walk the coast path         | the coast path                                   | Five        | Everyone who wants the stone wants something different from it    |
 
@@ -84,7 +84,7 @@ The held stone is cooler in the hand than it should be. The pilots' households k
 - **The water.** Whether the currents run ordinary or wrong on the day the ship goes in unpiloted. The Telvari Stone runs intermittently, and a channel that held for a year sets differently in the next. A ship that goes onto a reef keeps its crew and loses what the Game Master decides.
 - **The pilot.** Whether a pilot comes out late, and who. The Wardens are short of boats while they search, and a pilot sent out late takes the ship to Ilovanu and nowhere else.
 - **The Council's day.** When the Council sits. The Recorder carries its decisions inland to [[place-ithorianu|Ithorinu]], and the party never sees that.
-- **Kuethani's dawn.** Whether Korevani lets Kuethani hold the held stone at the white stone. It changes nothing in the stone or the reef, and the village watches it.
+- **Kuethani's dawn.** Whether Korivani lets Kuethani hold the held stone at the white stone. It changes nothing in the stone or the reef, and the village watches it.
 - **The Telvari Stone.** It works badly through the whole adventure. Whether it stops, or goes white, later in the campaign is for the frame and the Game Master, and nothing in this adventure decides it.
 
 ## Hooks {#hooks}
@@ -142,15 +142,15 @@ Read or paraphrase:
 
 **Situation.** Reithovani lies in a belt of palms behind a beach of black volcanic sand between two headlands, its boats drawn up and not going out. On the reef side of the beach stands the village's fishing-stone, bone-white and bright against the dark sand. The shutters of the houses are closed by day, and the children will not go near the reef.
 
-**NPCs and threats.** [[being-kuethanireith|Kuethani Reithovani]], the kaan-vaar of the village, who answers a question about the stone with the procedure for the stone; the households of the lineage [Reithovani]{.name data-type="affiliation/lineage"}, who talk to strangers and not to custodians; [[being-korevanivaeluk|Korevani Vaelukoa]], a pilot in the village who is not of it.
+**NPCs and threats.** [[being-kuethanireith|Kuethani Reithovani]], the kaan-vaar of the village, who answers a question about the stone with the procedure for the stone; the households of the lineage [Reithovani]{.name data-type="affiliation/lineage"}, who talk to strangers and not to custodians; [[being-korevanivaeluk|Korivani Vailukoa]], a pilot in the village who is not of it.
 
 **Player choices.** Ask the village what happened to the reef, watch Kuethani walk out to the white stone at dawn, find the pilot, or ask her what she carries.
 
-**Clues and rewards.** The village does not say what Kuethani did, and the households say the reef gives nothing to anyone. Kuethani walks out every morning at the hour of the old tending, stands beside the white stone and walks back. A party that finds Korevani finds a pilot who keeps a cloth bundle against her ribs and wants passage north to Ilovanu before the Council sits.
+**Clues and rewards.** The village does not say what Kuethani did, and the households say the reef gives nothing to anyone. Kuethani walks out every morning at the hour of the old tending, stands beside the white stone and walks back. A party that finds Korivani finds a pilot who keeps a cloth bundle against her ribs and wants passage north to Ilovanu before the Council sits.
 
-**Consequences.** A party that helps Korevani has the held stone in its company and every pursuer of Scene Five on its trail. A party that turns her over to the Wardens takes the held stone back to Telvari and Korevani to the Warden. A party that tells the village's story to anyone outside it has told the custodians.
+**Consequences.** A party that helps Korivani has the held stone in its company and every pursuer of Scene Five on its trail. A party that turns her over to the Wardens takes the held stone back to Telvari and Korivani to the Warden. A party that tells the village's story to anyone outside it has told the custodians.
 
-**If bypassed.** Korevani walks north alone the morning after the party's landfall, and the pursuers of Scene Five meet her on the path.
+**If bypassed.** Korivani walks north alone the morning after the party's landfall, and the pursuers of Scene Five meet her on the path.
 
 > [!TIP]
 > Play Reithovani quiet, not menacing. Nothing in the village is dangerous: a reef that gives nothing, a white stone and people ashamed of something.
@@ -180,10 +180,10 @@ Read or paraphrase:
 **NPCs and threats.**
 
 Pilots of Telvari
-: Luathen's, sent quietly. They want the held stone back in the households' keeping and the pilot who took it brought to the Warden, with nothing said on the quay.
+: Luathin's, sent quietly. They want the held stone back in the households' keeping and the pilot who took it brought to the Warden, with nothing said on the quay.
 
 Factors of the House
-: Mahitua's. They want the held stone in the Council's sight, because a cool stone is the House's argument that the approaches open of themselves.
+: Makithua's. They want the held stone in the Council's sight, because a cool stone is the House's argument that the approaches open of themselves.
 
 A custodian of Thal-ari
 : A kaan-thari of [[place-thalari|The Sanctuary of Thal-ari]] coming down the coast to inquire why Reithovani is silent. A living held stone belongs in the keeping of the households of its work, and he wants it there.
@@ -197,7 +197,7 @@ A stranger of the Sílhari Circle
 
 **Consequences.** Whoever has the held stone at Ilovanu decides what the Council hears. The party that gave it up has a friend in whoever took it and an enemy in the rest.
 
-**If bypassed.** The pilots reach Korevani first, and the held stone goes back to Telvari.
+**If bypassed.** The pilots reach Korivani first, and the held stone goes back to Telvari.
 
 ### Scene Six: The Council Sits
 
@@ -205,11 +205,11 @@ A stranger of the Sílhari Circle
 
 **Situation.** The Council sits at Ilovanu. [[being-thaelaniithr|Thaelani Ithorinu]], the Speaker for the Island, presides; the Elders sit for their lineages and the custodians for the works in their charge; the Councilor of the ports sits beside them, and the Warden of the Approaches comes to say that the approaches hold. A party of outsiders reaches the Council only through a Kaliharan who carries the bundle in for it.
 
-**NPCs and threats.** Thaelani; [[being-luathenvaeluk|Luathen Vaelukoa]]; Korevani, if she is free; the Councilor of the ports, who carries the House's views; the custodian of Thal-ari.
+**NPCs and threats.** Thaelani; [[being-luathenvaeluk|Luathin Vailukoa]]; Korivani, if she is free; the Councilor of the ports, who carries the House's views; the custodian of Thal-ari.
 
-**Player choices.** Give the held stone to Korevani to carry in, give it to the custodian, to the House or to the Warden, or keep it.
+**Player choices.** Give the held stone to Korivani to carry in, give it to the custodian, to the House or to the Warden, or keep it.
 
-**Clues and rewards.** The Speaker holds the disc in her hand and says it is a little cool. Luathen says a held stone is cool on a cool morning, and the Council does not set the Speaker's hand against the Warden's word. Korevani, or whoever carried the bundle in if the party has told them to, asks the Council to send for a woman of the pilots' households who has held it every day of her life. The Council sends a boat to Telvari and sits again the next morning, and the woman it brings says before the Councilors that the held stone is cooler than she has ever known it. If nobody asks, the Council does not send. A party that hears what the Council decides learns it at second hand, from whoever carried the bundle in.
+**Clues and rewards.** The Speaker holds the disc in her hand and says it is a little cool. Luathin says a held stone is cool on a cool morning, and the Council does not set the Speaker's hand against the Warden's word. Korivani, or whoever carried the bundle in if the party has told them to, asks the Council to send for a woman of the pilots' households who has held it every day of her life. The Council sends a boat to Telvari and sits again the next morning, and the woman it brings says before the Councilors that the held stone is cooler than she has ever known it. If nobody asks, the Council does not send. A party that hears what the Council decides learns it at second hand, from whoever carried the bundle in.
 
 **Consequences.** The Council decides what it tells the island and the quay. What it decides is the frame's starting point.
 
@@ -217,20 +217,20 @@ A stranger of the Sílhari Circle
 
 ## Endings {#endings}
 
-- **Felt.** The held stone reaches the Speaker's hand, and a woman of the pilots' households says before the Council that it is cooler than she has ever known it. The Council has heard what the pilots' households know, and every Councilor in the room carries it home. Korevani is heard before she is struck off, and Luathen has a reason to remember the party.
-- **Doubted.** The held stone reaches the Speaker's hand and nobody asks for a witness of the pilots' households. The Council takes the Warden's word over the Speaker's impression, hears that the approaches hold, and sends the held stone back to Telvari. The Speaker remembers that it was cool, Korevani answers for the ship, and Luathen knows who carried the stone in.
-- **Returned.** The held stone goes back to the pilots' households of Telvari with nothing said. The Council hears that the approaches hold, Korevani answers for the ship, and the Wardens owe the party a quiet favor.
+- **Felt.** The held stone reaches the Speaker's hand, and a woman of the pilots' households says before the Council that it is cooler than she has ever known it. The Council has heard what the pilots' households know, and every Councilor in the room carries it home. Korivani is heard before she is struck off, and Luathin has a reason to remember the party.
+- **Doubted.** The held stone reaches the Speaker's hand and nobody asks for a witness of the pilots' households. The Council takes the Warden's word over the Speaker's impression, hears that the approaches hold, and sends the held stone back to Telvari. The Speaker remembers that it was cool, Korivani answers for the ship, and Luathin knows who carried the stone in.
+- **Returned.** The held stone goes back to the pilots' households of Telvari with nothing said. The Council hears that the approaches hold, Korivani answers for the ship, and the Wardens owe the party a quiet favor.
 - **Sold.** The held stone leaves the island in a foreign hold or in the quarter's trade. The pilots' households have lost it, the Wardens are looking for whoever sold it, and the party has made enemies on Telvari for the rest of its time on this coast.
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
 The ship waits off Telvari until a pilot comes out late and takes it to Ilovanu, where the Harbor-Warden holds its cargo for inquiry and releases it after the Council sits.
 
-Luathen's pilots find Korevani on the coast path north of Reithovani and take the held stone back to Telvari. The Council sits without it and hears from the Warden that the approaches hold. Korevani is struck off the roll at the end of the season, and the corps and the Council hear that a pilot lost the ship. The House pays the master again, and the second unpiloted landfall goes into the register as piloted.
+Luathin's pilots find Korivani on the coast path north of Reithovani and take the held stone back to Telvari. The Council sits without it and hears from the Warden that the approaches hold. Korivani is struck off the roll at the end of the season, and the corps and the Council hear that a pilot lost the ship. The House pays the master again, and the second unpiloted landfall goes into the register as piloted.
 
 ## Aftermath {#aftermath}
 
-Whatever the ending, carry four things forward: where the held stone is, whether a witness of the pilots' households confirmed it before the Council, what the Harbor-Warden entered in the register for the party's landfall, and whether Korevani is still on the roll. A party that landed unpiloted is a party the Wardens know by sight. A party that helped Korevani has a pilot who owes it a passage. The frame [[scenario-apprchshold|The Approaches Hold]] runs on from here.
+Whatever the ending, carry four things forward: where the held stone is, whether a witness of the pilots' households confirmed it before the Council, what the Harbor-Warden entered in the register for the party's landfall, and whether Korivani is still on the roll. A party that landed unpiloted is a party the Wardens know by sight. A party that helped Korivani has a pilot who owes it a passage. The frame [[scenario-apprchshold|The Approaches Hold]] runs on from here.
 
 ## See Also {#see-also}
 

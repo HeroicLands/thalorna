@@ -522,7 +522,7 @@ Doubt
 ### Patrons
 
 - [Kubasari]{.name data-type="affiliation/lineage"}: the eldest of the three merchant families of the House of Factors, which has consulted her before every great venture for thirty years.
-- [[being-mahituatheil|Mahitua Theiluori]]: head of the Kubasari and Eldest Factor of the House, who counts her essential to his plans; she thinks most of them foolish.
+- [[being-mahituatheil|Makithua Theiluori]]: head of the Kubasari and Eldest Factor of the House, who counts her essential to his plans; she thinks most of them foolish.
 - [[affiliation-brazemas|Faith of Brazemas]]: the priests of the storm god's temple in the foreign quarter, who count her readings a help to their own and support her.
 
 ### Enemies
@@ -539,7 +539,7 @@ Doubt
 ## Plot Hooks
 
 The Breaking Sky
-: Olivael's observations show planets straying from their predicted places and stars shifting in ways that should be impossible. Mahitua Theiluori wants the findings kept from the House of Factors for fear of what they do to the spice prices, while scholars across the water begin writing of the same anomalies. Olivael asks a party to carry her tables to the pilots at Telvari and bring back their own night's reckoning to set beside hers.
+: Olivael's observations show planets straying from their predicted places and stars shifting in ways that should be impossible. Makithua Theiluori wants the findings kept from the House of Factors for fear of what they do to the spice prices, while scholars across the water begin writing of the same anomalies. Olivael asks a party to carry her tables to the pilots at Telvari and bring back their own night's reckoning to set beside hers.
 
 The Foreign Captain
 : Olivael asks a party to find a foreign captain who sailed out of Ilovanu thirty years ago and learn what became of the passenger he carried. She will not say why.

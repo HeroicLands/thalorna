@@ -93,7 +93,7 @@ None.
 ### Enemies
 
 - [[being-kulaneiavolut|Kulanei Avoluthei]]: the Elder of the Avoluthei, who wants the Blindfolded Walk given to no outsider.
-- [[being-luathenvaeluk|Luathen Vaelukoa]]: the Warden of the Approaches, who guards the door a Seeker must leave by.
+- [[being-luathenvaeluk|Luathin Vailukoa]]: the Warden of the Approaches, who guards the door a Seeker must leave by.
 
 ### Affiliations
 

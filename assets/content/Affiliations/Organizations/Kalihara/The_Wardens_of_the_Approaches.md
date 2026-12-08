@@ -67,7 +67,7 @@ The Wardens answer to the Council and to no merchant. A captain who offers a pil
 
 ## Character
 
-A pilot is made from a child a current-stone answers. The island's [[mysticalability-hearingstone|answering]] picks the young the same way it picks the custodians' kaan-sili: by the works a child feels and not by lineage, so a bondservant's child and an Elder's child sit in the same boat. Most of the apprentices come out of [[place-vaelukoa|Vaelukoa]], the reef village whose households have taught the channels with the first boat for as long as the approaches have had a Warden. The pilots keep their boats at Telvari, where a ship bound for the island heaves to and waits for one to come out to her.
+A pilot is made from a child a current-stone answers. The island's [[mysticalability-hearingstone|answering]] picks the young the same way it picks the custodians' kaan-sili: by the works a child feels and not by lineage, so a bondservant's child and an Elder's child sit in the same boat. Most of the apprentices come out of [[place-vaelukoa|Vailukoa]], the reef village whose households have taught the channels with the first boat for as long as the approaches have had a Warden. The pilots keep their boats at Telvari, where a ship bound for the island heaves to and waits for one to come out to her.
 
 The ports are the Wardens' second ground. A Harbor-Warden keeps each anchorage, and a foreigner is shown what the Harbor-Warden allows, held where the Harbor-Warden holds, and released when the Harbor-Warden is satisfied. The wardens' hall at [[place-ilovanu|Ilovanu]] also keeps the High Registry, in which the contracts between the foreign quarters and the port households are entered. The Wardens' armory forges the blades and boat-fittings of the pilots and the harbor watch.
 
@@ -90,7 +90,7 @@ The Wardens answer to the Council and carry its decisions to the water. The [[af
 [[place-telvaristone|The Telvari Stone]]
 : the current-stone the approaches are taken by
 
-[[place-vaelukoa|Vaelukoa]]
+[[place-vaelukoa|Vailukoa]]
 : the reef village where the pilots are taught
 
 [[place-ilovanu|Ilovanu]]

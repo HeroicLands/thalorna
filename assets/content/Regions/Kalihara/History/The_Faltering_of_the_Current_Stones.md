@@ -64,7 +64,7 @@ The approaches to [[affiliation-kalihara|Kalihara]]'s eastern coast have always 
 
 ## The Stones Run Unsteadily
 
-From about 695 AF the current-stones that the custodians of [[place-thalari|Thal-ari]] tend along the coasts run intermittently, [[place-telvaristone|the Telvari Stone]] among them. They do not stop. A stone runs steady for days together, then wrong, then steady again, and a channel through the reefs that held for a year sets differently in the next. The pilots of [[affiliation-wardensapproaches|the Wardens of the Approaches]], raised at [[place-vaelukoa|Vaelukoa]] and kept at [[place-telvari|Telvari]], recut their tally-cords more often than their teachers did. The Warden tells the Council that the approaches hold.
+From about 695 AF the current-stones that the custodians of [[place-thalari|Thal-ari]] tend along the coasts run intermittently, [[place-telvaristone|the Telvari Stone]] among them. They do not stop. A stone runs steady for days together, then wrong, then steady again, and a channel through the reefs that held for a year sets differently in the next. The pilots of [[affiliation-wardensapproaches|the Wardens of the Approaches]], raised at [[place-vaelukoa|Vailukoa]] and kept at [[place-telvari|Telvari]], recut their tally-cords more often than their teachers did. The Warden tells the Council that the approaches hold.
 
 ## Landfall Without a Pilot
 

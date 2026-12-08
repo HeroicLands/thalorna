@@ -73,7 +73,7 @@ He thinks of the hungry lineages as cheats, and he does not hear what is behind 
 
 ### Companions
 
-- [[being-koamanuvaeluk|Koamanu Vaelukoa]]: the Market-Warden of the town, who names the stones he dresses.
+- [[being-koamanuvaeluk|Koamanu Vailukoa]]: the Market-Warden of the town, who names the stones he dresses.
 
 ### Patrons
 

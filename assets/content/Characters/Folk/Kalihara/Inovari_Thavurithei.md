@@ -83,7 +83,7 @@ None. The Market-Warden answers to the town's delegates.
 ### Enemies
 
 - [[being-kulaneiavolut|Kulanei Avoluthei]]: the Elder of the Avoluthei, who keeps the gate of the pass shut and will not tell the market how many loads are waiting behind it.
-- [[being-mahituatheil|Mahitua Theiluori]]: the Eldest Factor of [[affiliation-housefactors|the House of Factors]], whose buyers press her households for spice at the port's quays.
+- [[being-mahituatheil|Makithua Theiluori]]: the Eldest Factor of [[affiliation-housefactors|the House of Factors]], whose buyers press her households for spice at the port's quays.
 
 ### Affiliations
 

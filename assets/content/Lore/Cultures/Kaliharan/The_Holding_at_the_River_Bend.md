@@ -22,7 +22,7 @@ data:
 # terran_analog: "The oral contract and the witnessed oath of non-literate law, recited word for word by a remembrancer when it is disputed, as the law-speaker of an assembly recites the law; the legal tale that turns on the letter of a term. Departs: nobody is cheated by the letter, the holder of record never says what anyone meant, and the injustice the holding answers is one the island does not name."
 ---
 
-A [[lore-kaliharanclt|Kaliharan]] agreement is not written. It is held by a Vaarnei, a holder of record trained in [[skill-vaarthari|Vaarthari]] to keep the words of the parties exactly, with the names of the witnesses, the place and the Walk, and a holding is said aloud again when it is disputed or when one of its parties asks. **The Holding at the River Bend** is one such holding, between [Kethivori Marithoa]{.name data-type="being/npc"}, Elder of the lineage [Marithoa]{.name data-type="affiliation/lineage"}, and [Navokai Luanithei]{.name data-type="being/npc"}, a bondservant held in service to it. The Marithoa hold [Marithoa]{.name data-type="place/settlement"}, a terrace village of [[place-klhrestrrc|the Eastern Terraces]] at a bend of a river coming down to the lake, and the village's [[lore-sarisul|tending-stone]] keeps its terraces draining in the rains.
+A [[lore-kaliharanclt|Kaliharan]] agreement is not written. It is held by a Vaarnei, a holder of record trained in [[skill-vaarthari|Vaarthari]] to keep the words of the parties exactly, with the names of the witnesses, the place and the Walk, and a holding is said aloud again when it is disputed or when one of its parties asks. **The Holding at the River Bend** is one such holding, between [Kithivori Marithoa]{.name data-type="being/npc"}, Elder of the lineage [Marithoa]{.name data-type="affiliation/lineage"}, and [Navokai Luanithei]{.name data-type="being/npc"}, a bondservant held in service to it. The Marithoa hold [Marithoa]{.name data-type="place/settlement"}, a terrace village of [[place-klhrestrrc|the Eastern Terraces]] at a bend of a river coming down to the lake, and the village's [[lore-sarisul|tending-stone]] keeps its terraces draining in the rains.
 
 The works answer people unevenly and not by rank ([[mysticalability-hearingstone|Hearing the Stone]]), and the bend's stone answered Navokai and did not answer his Elder. The holding is what the two of them agreed when the stone began to drift. It is said here as [Luothivei Ithorinu]{.name data-type="being/npc"}, the Vaarnei who held it, said it at the dispute forty years on, after the stone had gone white, and the second part is the holding of the dispute itself, which she held as well. The terraces tell it to one another as a holding, word for word, and not as a tale. The holding does not say why Navokai was held in service; that is a holding of its own, and it is not said.
 
@@ -35,15 +35,15 @@ I say it in the words it was made in, and I say nothing that is not in it./
 If a word I say is not the word that was said, the witnesses are here to say so,/
 and I go back to the beginning.
 
-This is the holding of Kethivori Marithoa, Elder of the Marithoa,/
+This is the holding of Kithivori Marithoa, Elder of the Marithoa,/
 and Navokai Luanithei, held in service to the Marithoa./
 It was made at the river bend, at the stone,/
 at Wet-Turn, the third year after the seven hundred and ninety-fifth Walk,/
 in the morning, after the rain had stood on the third terrace for two days./
-It was witnessed by Korevai Naothuri, kaan-vaar of the stone,/
+It was witnessed by Korivai Naothuri, kaan-vaar of the stone,/
 and by Thulianei Marithoa, sister of the Elder.
 
-Kethivori Marithoa said:/
+Kithivori Marithoa said:/
 The water stood on the third terrace two days after the rain./
 It has not stood there in the memory of this lineage./
 The stone at the bend is drifting./
@@ -68,7 +68,7 @@ as a daughter of the lineage is given a part./
 And this holding is held by a Vaarnei,/
 so that it is held as it is said.
 
-Kethivori Marithoa said:/
+Kithivori Marithoa said:/
 These are your terms, and I take them./
 For as long as the stone stands at the bend,/
 I will come to your door myself, every morning and at any hour of the rains,/
@@ -78,7 +78,7 @@ Your daughter will have the bank from the bend to the second stone,/
 and tend it as a daughter of the lineage tends./
 Let it be held.
 
-Korevai Naothuri said:/
+Korivai Naothuri said:/
 It is witnessed.
 
 Thulianei Marithoa said:/
@@ -95,15 +95,15 @@ sarei ni mi ki saruvao, sarei manei mi ir loria ia mi, naei nu sarei ni vonarei 
 niri nu vaei saruvao ia ni naravae ki saruvao relarei, nirilo vaei silinei irinei thori sarei sao,/
 naei retarei ni a torevaro.
 
-vaei sai vaarari ia kethivori marithoa, reinei ia marithoa,/
+vaei sai vaarari ia kithivori marithoa, reinei ia marithoa,/
 naei navokai luanithei, vaarei marithoa mi serelo saruei./
 torarei mi mi ir marithoa, ir sari-sul,/
 ir loraroa vanurei, ir lorianu thinaroa lirua tavunao ir surarei unoroa unarua naei unoro unora naei unioa,/
 ir theialo, lirua varovei vanurai ur moraselo thinaroa larui theianu unao./
-vaei korevai naothuri silinei, kaan-vaar ia sari-sul,/
+vaei korivai naothuri silinei, kaan-vaar ia sari-sul,/
 naei thulianei marithoa, mavalo marai ia reinei.
 
-sarei kethivori marithoa./
+sarei kithivori marithoa./
 varovei vanuei ur moraselo thinaroa theianu unao lirua vanurai./
 nu varevei maarei sai, varovei mi ironao./
 nurai thoravei sari-sul ia marithoa./
@@ -128,7 +128,7 @@ sere mirarei maarei pural a mavua marai ia maarei./
 naei vaarei vaarnei vaarari sai,/
 thori vaarei manei mi sere sarei narei mi.
 
-sarei kethivori marithoa./
+sarei kithivori marithoa./
 vaei sai vararue ia vi, naei meravei ni mi./
 larui varovei sari-sul ir marithoa,/
 thurei ni a ilorei ia vi, naei nu manei nuruei torelo ni, ir theialo lo naei ir lori arai larui vanurai,/
@@ -138,7 +138,7 @@ vaarei mavua marai ia vi vanuroa tha marithoa a karun thinarei,/
 naei thoravei mi vaan-ari ia mi sere mavua marai ia maarei./
 laru vaarei vaarnei mi‼
 
-sarei korevai naothuri./
+sarei korivai naothuri./
 vaei ni silinei.
 
 sarei thulianei marithoa./
@@ -160,7 +160,7 @@ in the morning./
 The stone had gone white in Deepwater./
 The Last Tending had been said over it by the custodians of Mirthaan,/
 Avunethei Theilavori the eldest of them./
-It was witnessed by Korevai Naothuri, kaan-vaar of the stone, who no longer had the stone,/
+It was witnessed by Korivai Naothuri, kaan-vaar of the stone, who no longer had the stone,/
 and by Thulianei Marithoa, sister of the Elder.
 
 The heads of the households of the bend said:/
@@ -212,7 +212,7 @@ I hold what I said.
 Navokai Luanithei said:/
 I hold what I said.
 
-Korevai Naothuri said:/
+Korivai Naothuri said:/
 It is witnessed.
 
 Thulianei Marithoa said:/
@@ -227,7 +227,7 @@ It is held as it was said, and so I hold it.
 I hold one more thing, because the Elder asked me to hold it, and it is not a holding./
 It is what I saw, the next morning, and the Elder asked that it be said after the holdings, wherever they are said.
 
-At the hour before sunrise, Kethivori Marithoa went down the bank to the door of Navokai Luanithei./
+At the hour before sunrise, Kithivori Marithoa went down the bank to the door of Navokai Luanithei./
 She went herself. She did not send a child, or her sister./
 He came out, and they walked to the stone together.
 
@@ -235,7 +235,7 @@ Navokai Luanithei said:/
 It is white./
 It does not give.
 
-Kethivori Marithoa said:/
+Kithivori Marithoa said:/
 It is white./
 It does not give.
 
@@ -254,7 +254,7 @@ ir theialo./
 varurei sari-sul nerurei ir loraroa vanuei koarei./
 sarei ithakan ia mirthaan sari-kaan norurei urarua mi,/
 naei vaei avunethei theilavori reinoa ia mi./
-vaei korevai naothuri silinei, kaan-vaar ia sari-sul, laruei nu vaarei mi sari-sul,/
+vaei korivai naothuri silinei, kaan-vaar ia sari-sul, laruei nu vaarei mi sari-sul,/
 naei thulianei marithoa, mavalo marai ia reinei.
 
 sarei varel ia mavaloa ia marithoa./
@@ -306,7 +306,7 @@ vaarei ni vonarei, sarei ni mi.
 sarei navokai luanithei./
 vaarei ni vonarei, sarei ni mi.
 
-sarei korevai naothuri./
+sarei korivai naothuri./
 vaei ni silinei.
 
 sarei thulianei marithoa./
@@ -321,7 +321,7 @@ vaarei manei mi sere sarei manei mi, naei mirelo vaarei ni mi.
 vaarei ni vonarei nuruei unai, mire sararua reinei a ni thori vaarei ni mi, naei nu vaei mi vaarari./
 vaei mi vonarei, silanu ni mi ir theialo naroa, naei sararua reinei thori sarei manei mi lirua vaarari unao, ir sirana lo, sarei manei mi.
 
-ir luarei naruaro thaarei kethivori marithoa ur vanuroa a ilorei ia navokai luanithei./
+ir luarei naruaro thaarei kithivori marithoa ur vanuroa a ilorei ia navokai luanithei./
 thaarei mi, naei nu manei nuruei torelo mi. nu thaarei mavua noei mavalo marai ia mi torelo mi./
 ilarua mi, naei tavunei mi unao lo a sari-sul.
 
@@ -329,7 +329,7 @@ sarei navokai luanithei./
 vaei mi nerurei./
 nu kularei mi.
 
-sarei kethivori marithoa./
+sarei kithivori marithoa./
 vaei mi nerurei./
 nu kularei mi.
 

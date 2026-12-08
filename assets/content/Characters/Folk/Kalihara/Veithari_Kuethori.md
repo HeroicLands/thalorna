@@ -86,7 +86,7 @@ He trusts what he has paid for, and the people who sell him news know it.
 
 ### Enemies
 
-- [[being-mahituatheil|Mahitua Theiluori]]: the Eldest Factor of the House of Factors at Ilovanu, whose families Veithari means to outsell.
+- [[being-mahituatheil|Makithua Theiluori]]: the Eldest Factor of the House of Factors at Ilovanu, whose families Veithari means to outsell.
 
 ### Affiliations
 

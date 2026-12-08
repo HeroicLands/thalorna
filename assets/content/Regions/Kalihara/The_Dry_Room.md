@@ -62,5 +62,5 @@ The Dry Room stands inside the quarter, and any foreigner may walk up the lane a
 [[lore-itharisul|Ithasul]]
 : the substance of the works, and the states a work passes through
 
-[[being-irivaelluakov|Irivael Luakovan]]
+[[being-irivaelluakov|Irivail Luakovan]]
 : the custodian who walks it at dawn
