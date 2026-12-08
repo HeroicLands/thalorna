@@ -199,12 +199,12 @@ test("Kalihari keeps the complete original stock, body and reserved interpretati
     // The new repertoire is checked independently by roman-inventories.test.mjs.
     delete meta.data.roman;
     meta.data.fields = meta.data.fields.slice(0, 3);
-    assert.equal(hash(meta), "94447c94fa7b07bd52a6bf0abdbe79263df22ee20b7994a4273cd3725f275e4d");
+    assert.equal(hash(meta), "13226b7d8adecd3827e5b15ef4ef7a3ee32e4d8dd323938ace13646664b56dd2");
     const body = splitFrontmatter(language.raw).body.replace(
         /## Everyday speech\n[\s\S]*?(?=## Script and Literacy\n)/u,
         "",
     );
-    assert.equal(hash(body), "c15e0900fe36a23ac494a02115c6cb24a5f4fb1fa0f2aa3c2d7bb2a6546deffa");
+    assert.equal(hash(body), "eeeec1da50afaf1345addf150b5977ed5e99e7a820f218f9c046bfb14dee3069");
     const oldData = {
         ...language.fm.data,
         words: originalWords,

@@ -479,11 +479,11 @@ Ilumanei is a tall man of thirty-three, 6'0", with deep brown skin, close-croppe
 
 ### Early Life
 
-Ilumanei was born in a poor street behind the quay of [[place-vashuran|Vasuran]], the port of [[affiliation-kalihara|Kalihara]] where the [[lore-taruzelianclt|Taruzelian]] captains trade, the son of a dock worker and a laundress. His parents saw that he was clever and scraped together every coin they could spare to send him to a temple school in the foreign quarter, where he learned his letters and his numbers. The other pupils came from merchant families; Ilumanei outworked all of them, and mastered five scripts in use on the quays. At twelve his teachers sent him to a master scribe, [Vaelumo the Precise]{.name data-type="being/npc"}, who took him as an apprentice.
+Ilumanei was born in a poor street behind the quay of [[place-vashuran|Vasuran]], the port of [[affiliation-kalihara|Kalihara]] where the [[lore-taruzelianclt|Taruzelian]] captains trade, the son of a dock worker and a laundress. His parents saw that he was clever and scraped together every coin they could spare to send him to a temple school in the foreign quarter, where he learned his letters and his numbers. The other pupils came from merchant families; Ilumanei outworked all of them, and mastered five scripts in use on the quays. At twelve his teachers sent him to a master scribe, [Vailumo the Precise]{.name data-type="being/npc"}, who took him as an apprentice.
 
-### Training Under Vaelumo
+### Training Under Vailumo
 
-Vaelumo was hard. For seven years Ilumanei copied texts, mixed inks, prepared parchment and learned the forms of contract and record, and Vaelumo tore up whole pages for a single faulty letter. The old man was preparing his pupil for a trade in which a document binds, and one mistake can ruin a family or lose it a claim. When Ilumanei became a journeyman at nineteen, Vaelumo recommended him to the register of contracts kept at the wardens' hall in [[place-ilovanu|Ilovanu]] for the dealings of all four ports.
+Vailumo was hard. For seven years Ilumanei copied texts, mixed inks, prepared parchment and learned the forms of contract and record, and Vailumo tore up whole pages for a single faulty letter. The old man was preparing his pupil for a trade in which a document binds, and one mistake can ruin a family or lose it a claim. When Ilumanei became a journeyman at nineteen, Vailumo recommended him to the register of contracts kept at the wardens' hall in [[place-ilovanu|Ilovanu]] for the dealings of all four ports.
 
 ### The Register Years
 
@@ -554,10 +554,10 @@ The Clipped Contract
 : A Taruzelian captain and a spice factor of the port each swear that a contract Ilumanei witnessed says what they remember, and the difference turns on a single word of Vasuran's clipped Valtari. The warden holds the cargo for inquiry, and nothing moves it until he is satisfied. Ilumanei asks a party to find the porter who heard the bargain struck on the quay.
 
 The Orphan Pupil
-: A gifted street orphan, [Ruvaneli]{.name data-type="being/npc"}, begs Ilumanei to teach him, and Ilumanei takes him on with delight. Soon afterward Ilumanei's best clients begin taking their work to the guild, and he asks a party to learn how the guild knows who his clients are.
+: A gifted street orphan, [Ruvanili]{.name data-type="being/npc"}, begs Ilumanei to teach him, and Ilumanei takes him on with delight. Soon afterward Ilumanei's best clients begin taking their work to the guild, and he asks a party to learn how the guild knows who his clients are.
 
 :::secret
-Navathei planted the boy to learn Ilumanei's methods and name his clients. Ruvaneli has come to love his master and is torn by his task, and the party that finds him out decides whether Ilumanei learns it from them or from the boy.
+Navathei planted the boy to learn Ilumanei's methods and name his clients. Ruvanili has come to love his master and is torn by his task, and the party that finds him out decides whether Ilumanei learns it from them or from the boy.
 :::
 
 The Guild's Hearing

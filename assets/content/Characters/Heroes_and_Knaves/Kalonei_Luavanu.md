@@ -517,7 +517,7 @@ Pride
 
 ### Patrons
 
-- [Melovai]{.name data-type="being/npc"}: a famous smith of the Smoke whose forges burn nothing but Kalonei's charcoal, and whose praise sent other smiths looking for the same edge.
+- [Milovai]{.name data-type="being/npc"}: a famous smith of the Smoke whose forges burn nothing but Kalonei's charcoal, and whose praise sent other smiths looking for the same edge.
 
 ### Enemies
 

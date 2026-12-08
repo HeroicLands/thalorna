@@ -6,7 +6,7 @@ subType: language
 description: "One of Thalorna's oldest living tongues, threaded at the ports with Valtari loanwords and barely known in its interior form."
 tags: []
 data:
-  roman: "aeghiklmnoprstuvwyáéíóúë0123456789()–-"
+  roman: "aehiklmnorstuv0123456789()–-"
   core: true
   abbreviation: Kal.
   fields:
@@ -6478,16 +6478,16 @@ data:
     - {form: Korinthel, instead: Nalurithan, why: "built on an Earth city's name, the second port"}
     - {form: Âjira, instead: Luavanu, why: "an Earth word, the charcoaler's lineage"}
     - form: Rashîm al-Jahîm
-      instead: Tuamanei Navoreli
+      instead: Thuamanei Navorili
       why: "Earth words, the caravan guard's master"
-    - {form: Rashîm, instead: Tuamanei, why: "an Earth word, the caravan guard's master"}
-    - {form: Khûn, instead: Revi, why: "an Earth word, a rival guard captain"}
-    - {form: Khardun, instead: Melovai, why: "built on an Earth morpheme, a smith of Ilovanu"}
-    - {form: Korven, instead: Vaelumo, why: "an Earth word, the scribe's master"}
+    - {form: Rashîm, instead: Thuamanei, why: "an Earth word, the caravan guard's master"}
+    - {form: Khûn, instead: Rivi, why: "an Earth word, a rival guard captain"}
+    - {form: Khardun, instead: Milovai, why: "built on an Earth morpheme, a smith of Ilovanu"}
+    - {form: Korven, instead: Vailumo, why: "an Earth word, the scribe's master"}
     - {form: Parvesh, instead: Navathei, why: "an Earth name, the master of the Scribes' Guild"}
-    - {form: Tavis, instead: Ruvaneli, why: "an Earth word and name, the scribe's apprentice"}
+    - {form: Tavis, instead: Ruvanili, why: "an Earth word and name, the scribe's apprentice"}
     - form: Dalen
-      instead: Vaoleni
+      instead: Vaolini
       why: "an Earth word and name, the caravan guard's apprentice"
     - {form: Lord Devendra, instead: Lord Makithua, why: "an Earth name, the head of the Kubasari"}
     - form: Astronomus
@@ -6610,7 +6610,7 @@ Kalihari is liquid island speech, among the oldest tongues of the setting.
 
 **The consonants.** _th_, _r_, _n_, _l_, _v_, _k_, _s_ and _m_. A hyphen joins two words, as in _sari-kaan_.
 
-**Clusters.** None but _th_.
+**Clusters.** At most two consonants together, and only where a stem closing on a consonant takes another stem or an ending, or in a few old words; _th_ is one sound.
 
 **Endings.** Kalihari words end in _-ei_, _-anu_, _-ao_, _-ari_, _-oa_ or _-kaan_.
 
@@ -6620,14 +6620,14 @@ Kalihari is liquid island speech, among the oldest tongues of the setting.
 
 ### Consonants
 
-Kalihari has eight consonants, each with the one sound [[doc-prnncthlrn|Pronouncing Thalorna]] gives it:
+Kalihari has eight consonants, each with the one sound [[doc-prnncthlrn|Pronouncing Thalorna]] gives it, and no others save the _h_ of the island's own name:
 
 - **Liquids**: _l_ and _r_, the commonest consonants; _r_ may be rolled or not
 - **Nasals**: _m_ and _n_
 - **Soft consonants**: _v_, _s_ and _th_, the _th_ of _thin_
 - **The one stop**: _k_, as in _kit_
 
-Inside a stem the consonants stand apart, with a vowel between each, and _th_ is one sound, not two. Two consonants meet only where one stem joins another, as in _kaan-sili_, and in a few old words. This gives the language its flowing, syllable-heavy quality. A word closes on a vowel or on _n_, _l_, _r_ or _th_.
+_th_ is one sound written with two letters, and Kalihari writes _t_ and _h_ nowhere else, save in the island's own name and the names of its people and its tongue: _Kalihara_, _Kaliharan_ and _Kalihari_ are written as the world writes them, and their _h_ is the guide's breath. Inside a stem the consonants stand apart, with a vowel between each. Two consonants meet only where a stem closing on a consonant takes another stem or an ending, as in _kaan-sili_, _Vailkarun_ and _Vaarnei_ (_vaar-_ and _-nei_), and in a few old words such as _silkari_; three never meet. This gives the language its flowing, syllable-heavy quality. A word opens on a vowel or a single consonant, and closes on a vowel or on _n_, _l_, _r_ or _th_.
 
 ### Vowels
 
@@ -6638,11 +6638,13 @@ Four vowels, each said clearly:
 - **_o_**, a steady _oh_: rounded and warm
 - **_u_**, as in _rule_: rounded and distant
 
-**Vowel pairs** are common. _ai_ and _ei_ are one syllable each, read from the left. Any other two vowels side by side, _ao_ and _oa_ among them, are said apart, each its own syllable: _Ithavao_ is four syllables (i-tha-va-o), and _Ilavoani_ five (i-la-vo-a-ni). A doubled _aa_ is the one held vowel.
+Kalihari has no _e_ of its own: an _e_ is written only in the pair _ei_.
+
+**Vowel pairs** are common. _ai_ and _ei_ are one syllable each, read from the left; the guide's other vowel pairs are not Kalihari. Any other two vowels side by side, _ao_ and _oa_ among them, are said apart, each its own syllable: _Ithavao_ is four syllables (i-tha-va-o), and _Ilavoani_ five (i-la-vo-a-ni). A doubled _aa_ is the one held vowel.
 
 ### Stress and Prosody
 
-Stress follows the guide's rule: the second-to-last syllable of a word of three or more syllables, and the first of a word of two, which gives the speech a regular rhythm. The language employs **tonal variation** more subtly than [[skill-kiichek|Kì'ì'chek]]: rising tones at phrase endings signal questions or openness; falling tones close statements. Poetic and ceremonial speech employ exaggerated tonal variation that approaches singing.
+Stress follows the guide's rule: the second-to-last syllable of a word of three or more syllables, and the first of a word of two, which gives the speech a regular rhythm. Kalihari writes no stress mark. The language employs **tonal variation** more subtly than [[skill-kiichek|Kì'ì'chek]]: rising tones at phrase endings signal questions or openness; falling tones close statements. Poetic and ceremonial speech employ exaggerated tonal variation that approaches singing.
 
 Kalihari is often described as "musical" because pitch and rhythm are fundamental to comprehension, not mere inflection.
 
@@ -6918,7 +6920,7 @@ Inside a Kaliharan house, a long given name is not said in full. A woman named _
 
 The household name is formed by rule:
 
-1. **Count the syllables of the given name.** Follow the vowel groups in [[doc-prnncthlrn|Pronouncing Thalorna]]: the Kalihari pairs _ai_ and _ei_ count as one syllable each, read from the left. Other adjacent vowels, including _ao_, _ae_ and _oa_, are said apart. _Ilavoani_ is five syllables (i-la-vo-a-ni); _Theivoanei_ is four (thei-vo-a-nei).
+1. **Count the syllables of the given name.** Follow the vowel groups in [[doc-prnncthlrn|Pronouncing Thalorna]]: the Kalihari pairs _ai_ and _ei_ count as one syllable each, read from the left. Other adjacent vowels, including _ao_ and _oa_, are said apart. _Ilavoani_ is five syllables (i-la-vo-a-ni); _Theivoanei_ is four (thei-vo-a-nei).
 2. **Only a name of four syllables or more can have a household name.** A name of three or fewer is already the length a household says, and everyone uses it whole: _Kulanei_ has no household name. _Kuithani_ (ku-i-tha-ni) gives _Thani_, and _Theivoanei_ gives _Voanei_.
 3. **Cut at the second-to-last syllable.** That syllable carries the stress, and the household name runs from its consonant to the end of the name: _Marivano_ (ma-ri-va-no) gives _Vano_.
 4. **Where that syllable is a bare vowel, reach back to the nearest syllable that opens on a consonant.** _Oruanei_ (o-ru-a-nei) gives _Ruanei_. If that is the first syllable, the name is used whole and has no separate household name: _Thaoari_ (tha-o-a-ri) stays _Thaoari_.
@@ -7003,7 +7005,7 @@ FROM edges WHERE language = 'thalorna-note-skill-kalihrlng' ORDER BY position
 
 ### Clusters
 
-Consonants stand apart, a vowel between each, inside a stem. Two meet where a stem closing on a consonant takes another stem, as in kaan-sili, and in a few old words such as silkari.
+Consonants stand apart, a vowel between each, inside a stem. Two meet where a stem closing on a consonant takes another stem or an ending, as in kaan-sili and Vaarnei, and in a few old words such as silkari.
 
 ```sql
 SELECT 'Most consonants together inside a word' AS "Rule", max AS "Count"

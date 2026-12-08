@@ -440,7 +440,7 @@ Thavonei stands 6'2" tall with a heavy build. He has dark skin, black hair, and 
 
 ### Early Years and Training
 
-Thavonei was born the seventh son of a cloth merchant of modest means in [[place-vashuran|Vasuran]], the port on the eastern coast of [[place-kaliharargn|Kalihara]] where the island's spice comes down to foreign hulls, and where a cargo is only as safe as the men walking beside it. His father saw early that the youngest would inherit nothing, and at twelve Thavonei was apprenticed to [Tuamanei Navoreli]{.name data-type="being/npc"}, the hardest pack-train guard on the coast. Tuamanei taught him sword and shield, and the rest of the trade with them: how to read weather off the sea and the stars, how to tell when a ridge path has been walked by strangers, how to keep mules, porters and stores in order over a week on the coast road, and how to make a decision on which twenty lives depend.
+Thavonei was born the seventh son of a cloth merchant of modest means in [[place-vashuran|Vasuran]], the port on the eastern coast of [[place-kaliharargn|Kalihara]] where the island's spice comes down to foreign hulls, and where a cargo is only as safe as the men walking beside it. His father saw early that the youngest would inherit nothing, and at twelve Thavonei was apprenticed to [Thuamanei Navorili]{.name data-type="being/npc"}, the hardest pack-train guard on the coast. Thuamanei taught him sword and shield, and the rest of the trade with them: how to read weather off the sea and the stars, how to tell when a ridge path has been walked by strangers, how to keep mules, porters and stores in order over a week on the coast road, and how to make a decision on which twenty lives depend.
 
 ### Service and Ascendance
 
@@ -514,7 +514,7 @@ The Lady of [House Duravin]{.name data-type="affiliation/lineage"}
 [The Veiled Riders]{.name data-type="affiliation/criminal"}
 : a smuggling ring that ran goods off the coast road and up the ridge tracks toward the closed interior of Kalihara, past [[affiliation-wardensapproaches|the Wardens]], for buyers inland who want foreign things the island does not admit. Its agents now work the Caravansary Quarter, where the foreign goods are bought. They never took a train of Thavonei's, and every failure made them hate him more. They have put a price on his head and are waiting for their chance.
 
-[Revi the Scarlet]{.name data-type="being/npc"}
+[Rivi the Scarlet]{.name data-type="being/npc"}
 : a younger, more charming guard captain who has been undercutting Thavonei's fees and taking contracts from merchants who want speed. The rivalry has turned personal, and each man sees the other as the end of his living.
 
 ### Affiliations
@@ -530,8 +530,8 @@ The Lady of [House Duravin]{.name data-type="affiliation/lineage"}
 Regalia in the Bales
 : House Thavoali hires Thavonei to take what he believes is an ordinary train from the Caravan Gate to a foreign hull waiting at the Kudumel quay. Halfway there he learns the bales hold the regalia of a deposed royal line from across the water, and that several parties are following the train with killing in mind. He can push on and watch his record break, or try the new methods he has always scorned.
 
-Vaoleni the Veiled Riders' Spy
-: Thavonei takes on a young orphan, [Vaoleni]{.name data-type="being/npc"}, as an apprentice guard, seeing in him the raw talent he once had, and over a season on the road he grows almost fatherly toward the boy. Then Vaoleni is revealed as a Veiled Riders spy, sent to learn Thavonei's routes and habits. Thavonei must hunt him down while asking himself whether his own need to control everything made the opening his enemy used.
+Vaolini the Veiled Riders' Spy
+: Thavonei takes on a young orphan, [Vaolini]{.name data-type="being/npc"}, as an apprentice guard, seeing in him the raw talent he once had, and over a season on the road he grows almost fatherly toward the boy. Then Vaolini is revealed as a Veiled Riders spy, sent to learn Thavonei's routes and habits. Thavonei must hunt him down while asking himself whether his own need to control everything made the opening his enemy used.
 
 The Seer's Warning
 : A wandering seer, **Seer [[being-maithorinael|Maithori]]**, reads Thavonei's fortune and tells him his last journey is near and that it will break everything he believes about himself and his craft. He calls her a fraud and cannot forget her. When his next contract takes him somewhere his foresight fails, he begins to wonder whether fate, and not chance, is walking beside him.
