@@ -91,6 +91,6 @@ None. The commanders who call the hearths' archers unreliable are not enemies, o
 2. **The captain who came out.** A Wohou captain who asked the lord for scouts has been recalled to the capital. The lord wants to know whether the captain is to be questioned about the forest.
 3. **The strayed pack.** A single Chaizho has been seen at the edge of the wood. The lord wants it killed without the court learning that it came this far south.
 
-:::secret {title="The captain's way in"}
+:::secret
 The Nelpenno knows that the lord has walked a human captain through the wood and allows it without saying so. The hearths have not agreed to it, and if the elders learn that the paths now turn for a human who was taught them, the lord loses his standing and the captain is the one the paths forget.
 :::

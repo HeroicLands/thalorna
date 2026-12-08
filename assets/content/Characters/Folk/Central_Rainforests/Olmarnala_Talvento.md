@@ -94,6 +94,6 @@ None. The hearths raised her.
 2. **The song on the coast.** A northern scholar who collects forest songs has heard the girl's tune from a trader on the coast, and pays for a party to write it down. Olmarnala wants the tune to go no farther.
 3. **Pythons on the ridge.** A rock python lies up on the warm rock of the ridge where the salt path runs above the valley. Olmarnala wants it gone before the next band passes in the dark.
 
-:::secret {title="The three nights"}
+:::secret
 The girl was kept three nights by a hearth of the valley with Olmarnala's leave. [[being-lonkuttinrllnt|Lonkutti Nurellanto]] found her cold and frightened in the fog at dusk and brought her to Olmarnala, and Olmarnala let him keep her until her band would pass. The hearths believe Lonkutti acted alone, and Olmarnala has let them believe it, because a Talvenno who acts without the hearths' agreement has done what she is raised never to do.
 :::

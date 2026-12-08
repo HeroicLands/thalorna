@@ -446,6 +446,6 @@ None. The council sends him.
 2. **The oath-stone.** One of the stones that marks the stronghold's bound has been moved a stride into a terrace village's field. Khardan wants to know who moved it before the council hears that a village did.
 3. **The ask.** A terrace village has asked, for the first time in his tenure, to send a man up to the council. Khardan wants a party that knows the village to learn what the village means by it.
 
-:::secret {title="The word he has not carried"}
+:::secret
 The council has not told Khardan that it is considering a refusal to forge the heaviest weapons for the northern companies, and he has not asked. If it decides, he is the one who says it at the gate, and he has begun cutting the stone that records it.
 :::

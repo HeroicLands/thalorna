@@ -74,7 +74,7 @@ sohl: {system: {commonSkills: [khazarlng, ekpelulng]}}
 
 **Magar-thubád Hold** is the hold of the [[lore-flkkhazar|Khazár Folk]] at [[place-magarthubad|Magar-thubád]] and the farming community at its gate.
 
-:::secret {title="Where it lies"}
+:::secret
 The community at the gate is an [[lore-pewayeclt|Edge-people]] community of the Pewaye.
 
 The hold lies in a limestone range above [[place-cntrlrnfrsts|the Central Rainforests]] of [[place-xerathia|Zerathia]].
@@ -104,7 +104,7 @@ Master of Works
 
 ## Current Situation {#present}
 
-:::secret {title="The iron downriver"}
+:::secret
 
 - **The iron downriver.** A Pewaye trader of the gate sold a machete of the hold's iron at an [[affiliation-empireakhlth|Au'Khelathu]] trading post last season, and the post's factor is asking every river trader where the Pewaye of that river buy their iron. The community has not told the hold, and the council does not know.
 

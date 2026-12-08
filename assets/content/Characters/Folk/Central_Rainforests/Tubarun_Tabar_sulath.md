@@ -442,7 +442,7 @@ None. [[being-valadrmksmd|Valad Ramk-sumád]], the Speaker at the Gate, presses 
 
 :::
 
-:::secret {title="The seam above the bend"}
+:::secret
 Since the rains, the cistern has filled faster than the spring-head runs. Tubarun has sounded the water-line and found the bedding seam above the bend taking water from the rains, where the account of the cutting records it dry. The seam the line follows is opening. He has told no one, because he has not yet proved it, and because the line is the house of Khalv-gunáv's work and the hold's pride. A seam that opens under the roof of a line brings the roof down, and the line above the bend carries the whole of the hold's water.
 
 The count stands higher this season than the spring's rate allows, and Tubarun has not yet entered the difference. He has brought [[being-likimlkmmln|Likim Lakam-mulán]] fewer entries of the water-record since the rains than in any season she remembers, and she has asked him why.

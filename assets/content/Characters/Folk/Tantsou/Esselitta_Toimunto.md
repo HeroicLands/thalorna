@@ -93,6 +93,6 @@ None she would name.
 2. **The question at court.** A young Tanchei has repeated the chroniclers' claim in front of a sage of the enclave. The Eikkanno wants to know who taught him.
 3. **The yew that did not leaf.** The oldest yew of the wood has not leafed this spring. She wants someone from the basins who knows what the court's astrologers have said about the season.
 
-:::secret {title="The morning under the yew"}
+:::secret
 Esselitta knows why the keeper before her did not wake. She had asked the oldest yew what it remembered of the wall's first raising, and the answer was more than a mind could carry. She has never asked, and she will not allow any sage to.
 :::

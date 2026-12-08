@@ -442,6 +442,6 @@ None.
 
 :::
 
-:::secret {title="The failing lamp"}
+:::secret
 Likim's sight is going in the lamplight. She reads the oldest hands of the record from memory now, and she has taken no apprentice who reads them. She has told no one, because a keeper who cannot read the record has no standing to read it to the council. When a case turns on an entry she has not learned by heart, the council hears what she remembers, and nobody at the table can check it.
 :::

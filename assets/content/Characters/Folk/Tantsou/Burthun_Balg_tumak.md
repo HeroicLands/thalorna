@@ -444,6 +444,6 @@ None.
 2. **The old officer.** A retired Wohou officer has climbed to the gate to ask for Burthun by his first name. Burthun wants to know what the man wants before he lets him in.
 3. **The archive and the Wandwo.** A Wandwo serving his year below the hold has asked, in a clerk's hand, to see the hold's archive. Burthun wants the request answered by someone the hold is not.
 
-:::secret {title="What the old man keeps"}
+:::secret
 Burthun alone of the living remembers how the sigils were carved, and he has told the council less than he knows. The sigils must be renewed in his lifetime or not at all, and he has not decided to whom he can trust the knowledge.
 :::

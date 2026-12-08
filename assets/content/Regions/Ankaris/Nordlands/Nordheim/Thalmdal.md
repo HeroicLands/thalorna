@@ -48,7 +48,7 @@ What was a sanctuary of starlight and living wood is a necropolis. The valley ho
 
 The blight is not contained. It has crept outward since the Age of Halls, slowly and unevenly, and spreads a little further in each bad year. The highland clans meet the edge of it in failing hunts, poisoned streams and livestock born wrong, though they do not know the cause, and a hunter whose birdsong stops turns back. Travelers who stumble into the valley's edges flee from the wrongness they feel there. The older velvur of the highlands hold that the songs tell the truth about what happened to whatever the valley once sheltered. Several who went to look have not returned.
 
-:::secret {title="The long watch"}
+:::secret
 **The Senali.** Among the [[lore-flksenali|Senali]] the fall of Haulonna is a wound that has not closed. An enclave was a place of ancient power and home to hundreds of the dwindling Firstborn, and that a human sorcerer broke it, even one said to be empowered by a goddess, adds humiliation to grief. The Senali measure time in centuries and their grudges run longer still, and the name Hlusmil Svartrunar is spoken in their remaining enclaves with a cold fury. The destruction showed that a Senalian enclave can be found and broken, and that has unsettled the Firstborn across [[place-worldthlrn|Thalorna]] in ways human scholars can barely perceive. In the [[affiliation-nclvhllwwd|Enclave of Seirasto]] the hearths sing [[lore-lamenthaulonna|the Lament of Haulonna]] each time word comes down from the valley, and leave its closing line unsung while the dead are held.
 
 **The search.** Senalian agents, solitary, patient and implacable, search for a way to destroy Hlusmil and free the trapped spirits. The search is hard because his runes have so thoroughly perverted the enclave's own magic that a direct assault risks destroying the spirits it means to free. The Senali do not act in haste, and they do not forget.
@@ -71,7 +71,7 @@ A mountain valley of dead trees that will not fall, gray and bare in every seaso
 - **The poisoned stream.** A highland clan's herds are sickening below a stream that comes down out of the interior, and its chief pays whoever finds where the water turns bad and whether it can be stopped.
 - **The lost searchers.** An old velvur's apprentices went up to learn whether the songs are true and have not come back, and the velvur wants them found, or their fate known.
 
-:::secret {title="Hooks behind the boundary"}
+:::secret
 
 - **The patient stranger.** A Senali agent who has watched the valley for years wants someone who can reach the spirit of Ansorutti Lonkunto at the heart of the necropolis and bring back what the guardian knows of unmaking the runes.
 - **The Thordimalon's commission.** A faction of the Thordimalon pays well for a true copy of the runes by which Hlusmil pierced the wards, and does not say what it means to do with them.

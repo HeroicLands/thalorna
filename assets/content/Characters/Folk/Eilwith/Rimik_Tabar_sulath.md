@@ -89,6 +89,6 @@ None in the valleys. The frost, the damp and the slow failing of old stone.
 1. **The recut channel.** The Vardain of Kalm want to know what the engineers found in the old channel above their fields, and Rimik will not tell them.
 2. **A watcher.** Rimik has seen a lowlander on the slopes above the conduits, sketching, and wants the Reeve to learn who he is.
 
-:::secret {title="The old channel"}
+:::secret
 The stretch of channel above Kalm is not Khazari work. It was cut under the Joint Crown, by Senali and Khazari together, and the Senali part of it is failing. Rimik's house is mending the work of the people Vorgald has never forgiven, and the council has told her to keep that inside the rock.
 :::

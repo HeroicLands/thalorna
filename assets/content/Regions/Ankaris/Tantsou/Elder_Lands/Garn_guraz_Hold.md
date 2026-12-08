@@ -82,7 +82,7 @@ The council's Speaker is [[being-khardanbntkhbn|Khardan Bant-khubán]]. [[being-
 - **The companies from the south.** The Emperor's small companies of imperial soldiers, armed with Khazárian-forged weapons, are marching north to fight beside the Elders. The council has to decide where they camp, who feeds them and whose orders they take in the broken country, and the terrace villages are the only larder within reach.
 - **The turns on the wall.** Every turn the council sends to the wall is a turn not at home against the Chaizho, and the north the stronghold's people keep faces the riders of [[being-wogenhenzhuo|Wogen Henzhwo]] and the undead hordes at once.
 
-:::secret {title="What the turns keep"}
+:::secret
 The Khazari of Garn-guráz who serve their turn in the north keep the sigils carved in the wall's northern stretch, which the Elder peoples carved when they first raised the wall. The council cannot send fewer to the north without the sigils going unkept, whatever the Chaizho cost it at home.
 :::
 

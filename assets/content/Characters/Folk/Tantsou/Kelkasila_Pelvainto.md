@@ -92,6 +92,6 @@ She is soft with the villages and slow to say no to a child's mother.
 2. **The sick village.** A Nouwen village beside the wood has a fever that does not answer to the herbs she has given. She wants a physician from the capital brought to see it.
 3. **The new factor.** A new factor has come to the edge with a seal she does not recognize. She wants to know who gave it to him.
 
-:::secret {title="The extra bundle"}
+:::secret
 Kelkasila has given the villages a bundle of herbs beyond the calendar each season for forty years. The hearths do not know, and Lorramila suspects.
 :::

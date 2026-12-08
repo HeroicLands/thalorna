@@ -20,7 +20,7 @@ data:
 
 The Khazari laid their dead in their own chambers, cleaned the city to the condition they had kept it in, unmade the skylights and set granite flush in their place, shut the fountains at their source, and sealed the gate for all generations ([[lore-sealingcity|The Sealing of the City]]). The city is not a ruin. It is intact, in good order, dark, silent and full of its people.
 
-:::secret {title="Where it stands"}
+:::secret
 Khazartúrn stands in a high valley of [[place-sthrnwall|the Southern Wall]] of [[place-graznmntns|the Grazian Mountains]], behind the summit line, where the ice fields feed the valley from three sides and no road comes near. The valley lies well away from the Wall's four crossings, the Guides' Road among them, and no village of [[affiliation-osketguides|the Osket]] stands within its watershed. Its floor holds a still lake, and the cliff above the lake carries seven ribs of rock standing out from the face. The Wall is the highest ground in the world, and the glacier valleys behind its summit line are shut by ice and weather for all but a few weeks of the year, which close the city off from every road more completely than any wall the Khazari could have cut.
 
 The two first holds outside the city, [[place-zghrgunav|Zaghar-gunáv]] and [[place-farzsumad|Farz-sumád]], stand on the ridge north of the valley, two days' walk from the city and a day from each other. Both are sealed.
@@ -32,7 +32,7 @@ From the valley floor the city is a cliff. The seven towers read as seven ribs o
 
 ## Who Knows
 
-:::secret {title="What the holds do about finders"}
+:::secret
 Every Khazari hold knows where the city stands and keeps it from everyone outside the rock. Each keeps the account of the fall in its working archive and reads it in the deep at intervals, and none speaks of the city to an outsider: pressed, a Khazár declines to answer, and none has ever said it did not happen. The holds' doctrine is that the city is not to be disturbed, ever, and that anyone who finds it, speaks credibly of having found it, or gathers the means to open it is a problem the Deep Folk solve quietly and completely.
 :::
 
@@ -40,7 +40,7 @@ The Senali saw the city while it lived, and their songs carry pieces of it at th
 
 ## The Present {#present}
 
-:::secret {title="The pilgrim's account"}
+:::secret
 A pilgrim who went higher than the glacier-springs of the Wall in the open weeks of the last season came down nine days late and half frozen, and the ushtaka of the spring-temple who took him in wrote his account into the temple's register: a still lake under a cliff with seven ribs of rock standing out of it, and no track to it or from it. The ushtaka has copied the entry for the register of the Pass-Shrines, as an unusual ascent is copied. No Khazari hold has heard of it.
 :::
 

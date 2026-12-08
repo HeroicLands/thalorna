@@ -93,10 +93,10 @@ None. The hearths raised him.
 2. **The empty range.** The game has left the tribe's range, and the herds that once crossed it are gone. Ilevatti wants to know why, and a party that follows the old trails out of the range can tell him.
 3. **Leopards at the edge.** A leopard has taken to hunting the margin of the tract, where the game is thickest. Ilevatti wants it gone before it takes a Yesoma child from a camp near the edge.
 
-:::secret {title="The next new moon"}
+:::secret
 Ilevatti has decided that if the hearths have not agreed by the next new moon, he will ask the forest himself, alone and without their leave, to let the game drift out past the eastern edge. He has told only [[being-kinsavotlknt|Kinsavo Tolkunto]], who keeps that edge and has not said whether he will stand aside. Some of the hearths would call such an act the act of a vyerka, and Ilevatti knows it.
 :::
 
-:::secret {title="Where the herds went"}
+:::secret
 The game left the tribe's range because the elephants left it, and the elephants left for no reason of the enclave's. Nothing at Solmeristo caused the hunger. A party that tracks the elephants can tell Ilevatti where they went.
 :::

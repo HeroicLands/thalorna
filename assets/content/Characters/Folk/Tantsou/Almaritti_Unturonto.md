@@ -92,6 +92,6 @@ None.
 2. **The missing telling.** A telling the enclave has kept for two thousand years has a line that one of the young tellers says differently. Almaritti wants to know who taught her.
 3. **The scribe.** A scribe at the forest's edge has been writing down what the village children repeat of the hearths' tellings. Almaritti wants the pages.
 
-:::secret {title="The line the tellings omit"}
+:::secret
 One telling, which he gives only to the Eikkanno, tells how the Senali and the Khazari worked together on the wall's first raising, before the two peoples ceased to speak. He does not give it to the young, who would ask why the silence began.
 :::

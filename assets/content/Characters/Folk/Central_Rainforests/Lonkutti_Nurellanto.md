@@ -90,6 +90,6 @@ None.
 2. **The leopard below the ridge.** A leopard hunts the thinner forest between the valley and the coast and has taken to lying up near the salt path. Lonkutti wants it gone before the band camped short of the ridge moves on.
 3. **The fruit on the path.** A band walking the ridge has found ripe fruit set out on a stone beside the path, of a kind that grows only on the valley floor. Its elders want to know who left it.
 
-:::secret {title="The lost girl"}
+:::secret
 Lonkutti found the girl cold and frightened in the fog at dusk last dry season, brought her to his hearth with [[being-olmarnalatlvnt|Olmarnala Talvento]]'s leave, and kept her three nights until he could walk her out to the salt path where her band would pass. He goes up to the edge of the fog now to watch her band's camp. He wants to speak to her once, to tell her not to come back, and the hearths have agreed that nobody speaks to her band. He left the fruit on the stone for her, and he has told nobody.
 :::

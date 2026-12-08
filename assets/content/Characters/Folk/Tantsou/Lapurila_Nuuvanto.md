@@ -91,6 +91,6 @@ None she would name.
 2. **The omen.** The Ministry of Rites has declared a coming conjunction an omen of the Mandate's strength. Lapurila wants someone to carry a single line to the ministry and bring back what it does.
 3. **The apprentice.** A young astrologer has climbed to the ridge and asked to be taught. Lapurila wants to know who sent him.
 
-:::secret {title="The comet she keeps"}
+:::secret
 Lapurila has seen a comet that no human astrologer has recorded, and it crosses the sky within a human lifetime. She has told no one, because the Ministry of Rites would read it as an omen against the Mandate, and she does not know what it portends.
 :::

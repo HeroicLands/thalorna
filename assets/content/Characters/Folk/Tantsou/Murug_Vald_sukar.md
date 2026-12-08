@@ -446,6 +446,6 @@ None.
 2. **The thin turn.** The turn due at the gate is short of its numbers. Murug wants a party to carry word to the council that the gate cannot be held at that strength.
 3. **The tolls.** An oasis-holder's riders have been seen testing the garrison's watch at night. Murug wants to know who paid them.
 
-:::secret {title="The two she let go"}
+:::secret
 Murug let two sorcerers through the gate and has told no one. She holds that the compounds the Wandwo keep are a worse thing than the wall is meant to guard against, and she is certain that one of the Wandwo posted at the garrison suspects.
 :::

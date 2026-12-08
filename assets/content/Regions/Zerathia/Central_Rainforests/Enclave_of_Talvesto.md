@@ -46,7 +46,7 @@ sohl: {system: {commonSkills: [senalilng]}}
 
 The **Enclave of Talvesto** is the community of about a hundred of the [[lore-flksenali|Senali Folk]] in the eastern reach of [[place-cntrlrnfrsts|the Central Rainforests]], in the valley under fog that the bands of [[lore-bikoclt|the Forest Peoples]] call [[place-foglake|the Fog Lake]]. _Talvesto_ is "the place of the low fog", from _talve_, "the low fog", and _-sto_, "the place of it". It is the more withdrawn of the two enclaves in Zerathia. The bands of the eastern forest who walk the salt path know nothing of who lives there.
 
-:::secret {title="The valley floor"}
+:::secret
 The hearths of Talvesto are grown into the great trees on the valley floor, whose crowns stand out of the fog, and the fog is the valley's own, kept by the springs and the trees and the hearths together. The voices that come up out of the fog on a still evening are the hearths singing, led by [[being-talvelasllnt|Talvela Sìllente]].
 :::
 
@@ -60,7 +60,7 @@ The lords of the enclave include [[being-ressittiplvnt|Ressitti Pelvainto]]. Amo
 
 Last dry season a girl of one of the salt-walking bands strayed from the ridge at dusk and walked out onto the salt path three days later, clean, fed and unafraid, humming a song nobody in her band knows. This dry season her band is camped two days short of the ridge, and she has twice walked away from the camp at dusk toward the valley. The enclave has agreed that nobody speaks to her band, and she is turned gently up onto the ridge each time, as every stray is turned. Ressitti Pelvainto holds that the ridge path is no place to leave a child at dusk, and wants her walked back to her band's camp instead.
 
-:::secret {title="Where the girl was"}
+:::secret
 A Senalo of the valley found the girl lost in the fog, kept her by a hearth for three nights because she was cold and frightened, and walked her out to the salt path where her band would pass. She remembers the warmth and the singing and nothing of where she was, and she hums what she heard of the hearths' song.
 :::
 
@@ -88,7 +88,7 @@ The bands have walked the ridge path to the shore for salt for as long as anyone
 - **The song on the coast.** A northern scholar who collects forest songs has heard the girl's tune from a trader on the coast, and pays for a party to find the band and write it down.
 - **The salt.** The band camped short of the ridge needs its salt before the rains, and every day it waits is a day nearer them. [[being-olmarnalatlvnt|Olmarnala Talvento]] wants the band past the ridge and on to the shore.
 
-:::secret {title="Behind the song"}
+:::secret
 [[being-talvelasllnt|Talvela Sìllente]], who leads the hearths' singing, knows the girl's tune.
 :::
 

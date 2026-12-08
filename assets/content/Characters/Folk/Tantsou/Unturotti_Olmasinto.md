@@ -91,6 +91,6 @@ None. The hall he advised thinks he has abandoned it.
 2. **The young Tanchei.** The young Tanchei who raised the claim wants to apologize. Unturotti wants him to come to the wood's edge and say it once.
 3. **The rival hall.** A second hall has offered him a seat if he leaves the first. He wants to know what it is hoping to learn.
 
-:::secret {title="What he saw in the hall"}
+:::secret
 In the hall's archive, Unturotti found a report, older than the dated record, that names the Senali and the Khazari as the wall's first raisers. He has told the Eikkanno and no one else, and the hall has not noticed that the report is gone.
 :::

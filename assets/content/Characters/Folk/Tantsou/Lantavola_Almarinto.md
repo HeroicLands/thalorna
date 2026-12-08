@@ -92,6 +92,6 @@ She is bitter about the court and says so to its officers.
 2. **The new pack.** Two of her watchers have asked to be relieved. She wants a party to carry the request to the Orvakkanno and to stand a night's watch in their place.
 3. **The cord.** A clerk from the court wants her cord of knots as proof of her count. She wants someone to advise her whether to give it.
 
-:::secret {title="The day she did not count"}
+:::secret
 On one dawn she saw a pack she did not count, because it was larger than the count would allow her to believe. She has said nothing, and she has begun to wonder whether that was the day the line broke.
 :::

@@ -91,7 +91,7 @@ None.
 2. **Voices in the fog.** A party that goes down into the fog at dusk hears many voices singing far below, and loses them when anyone speaks.
 3. **The trader on the coast.** The trader who carried the tune to the scholar means to sell it again in the river-ports. Talvela wants to know how far it has gone.
 
-:::secret {title="The evening song"}
+:::secret
 On still evenings the hearths sing together in the great trees of the valley floor, and the sound carries up out of the fog to the ridge, where the walkers of the salt path hear what might be voices. Talvela leads that singing, and she hears a party that goes down into the fog as well.
 
 She wants the tune written down nowhere. The tune the girl hums is the sleep-song of Talvesto, sung over the valley's children and never outside it. Talvela sang it over the girl on each of her three nights by [[being-lonkuttinrllnt|Lonkutti Nurellanto]]'s hearth, because the girl was frightened and could not sleep. She has told only Lonkutti, and she fears that every time the evening song carries up out of the fog, it calls the girl back toward the valley.

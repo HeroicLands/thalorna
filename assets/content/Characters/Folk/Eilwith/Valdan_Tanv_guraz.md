@@ -88,6 +88,6 @@ The [[lore-grukaraelwyth|Grukar]], whom his house's guards kill wherever they ar
 1. **The letter.** Valdan has a letter of the Dúnavarre Synod on the council's table, unanswered, and wants to know from someone who has met the Synod what it would do with an answer.
 2. **The tracks.** Valdan wants to know how the Grukar band that reached the outer workings above Dorrin crossed the valleys unseen.
 
-:::secret {title="The number"}
+:::secret
 The council has already agreed to open the hold's refuge caches to the valleys if a winter fails, and the caches hold more than any Vardain knows. Valdan did not need the Reeve's number. He asked for it to learn whether the Reeve would give him a true one.
 :::

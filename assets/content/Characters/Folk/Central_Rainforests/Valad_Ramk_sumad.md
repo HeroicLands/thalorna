@@ -443,7 +443,7 @@ None. She finds [[being-tubaruntbrslth|Tubarun Tabar-suláth]] too sparing of ha
 
 :::
 
-:::secret {title="The iron sent down"}
+:::secret
 For years Valad has sent down to the gate more iron than the council apportions to it, from her own house's share, because the gardens at the gate have grown and the council's count has not. The record shows the share of Ramk-sumád smaller each year, and no elder has asked why. The machete that the Pewaye trader sold downriver is one of the blades she sent down. Any reckoning of the gate's iron leads the council to her gifts and to the trader together.
 
 She decides some things at the gate that the council should hear first, and this is the largest of them. If word reaches the gate that an [[affiliation-empireakhlth|Au'Khelathu]] factor is asking where the river's iron comes from, Valad is the first in the hold to hear it, and she decides what the council hears. If the council does hear of the iron downriver, [[being-likimlkmmln|Likim Lakam-mulán]] brings up every entry of iron sent to the gate, and the entries do not agree with the count.

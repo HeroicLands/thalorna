@@ -92,6 +92,6 @@ None he would name. The Wandwo at the edge are the nearest thing.
 2. **The pattern.** A band from the forest has turned up in a capital market with its pattern woven wrong. Toimuvo wants to know who copied it.
 3. **The sick traveler.** A traveler has collapsed at the forest's edge with a fever the healers of the villages cannot name. Toimuvo will see him, if the party carries him as far as the trees.
 
-:::secret {title="What the bands carry"}
+:::secret
 The patterns of the bands carry the hearths' word to each other across the forest, and a few carry a warning when a Wandwo has come to the edge. Toimuvo has woven each such band himself, and the Wandwo have not learned to read them.
 :::

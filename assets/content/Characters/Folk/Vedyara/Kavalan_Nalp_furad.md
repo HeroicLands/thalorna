@@ -445,6 +445,6 @@ None he would name. On the council, [[being-darakhtnvgrz|Darakh Tanv-guráz]] op
 
 :::
 
-:::secret {title="The officer in the gate-court"}
+:::secret
 Thirty years ago a frontier officer of [[affiliation-tantsouempr|Tantsou]], caught on the col by a storm, reached the gate half dead, and Kavalan took him into the gate-court and kept him there three days. It is the only time in his life he has brought an outsider within, and he sent the man down blindfolded. The record holds it beside his name as a trust extended. The officer lives, and keeps the register at the Tantsou way-station beyond Jnanadvar. Kavalan fears that a lowland prospector shouting about a cliff full of lights is exactly what makes an old man's register worth reading again.
 :::

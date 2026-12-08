@@ -396,7 +396,7 @@ Darakh is an elder of the house of [Tanv-guráz]{.name data-type="affiliation/li
 
 Darakh is near the end of her second century, the youngest elder the council of the hold has seated, raised to it when her mother died on the col in a storm she had gone out into after a lost yak-train. She has spent more of her life above the snow line than in the rock, and the watchers of the cols are hers by choice as well as by office.
 
-:::secret {title="The watchers' season"}
+:::secret
 It was her watchers who saw the silver prospector on the valley track last summer before the [Lunvharn]{.name data-type="affiliation"} did. She holds that a stranger who has been turned back once and is coming again with rope and porters is a stranger the old way has already failed, and on the council she wants the slope above the terraces brought down before the thaw so that the way he means to climb is gone.
 :::
 
@@ -448,6 +448,6 @@ The [[lore-grukarfolk|Grukar]], whom her house kills on sight wherever they are 
 
 :::
 
-:::secret {title="The marked slope"}
+:::secret
 Darakh has walked the slope above the terraces and marked the stones where a fall would come down with the least cut. If the prospector's party climbs before the council decides, she will bring it down herself, without the council's leave, and stand at the council afterward to take whatever the record enters against her name, exile included.
 :::

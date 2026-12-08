@@ -446,6 +446,6 @@ None.
 2. **The imperial patching.** A garrison captain has had the gate patched with imperial brick over Khazári stone. Zamdan wants the brick out before the thaw and cannot say so to the captain without being heard as a refusal to cooperate.
 3. **Iron for the gate.** The new bars for the gate need iron from the basins, and the road is not safe. Zamdan wants a party to bring it up.
 
-:::secret {title="The note under the stair"}
+:::secret
 Zamdan has found a cut in the gate's lowest course, set before the tower was raised, that carries the same sigil the wall's northern stretch bears. He has told no one, because the gate was not supposed to have a sigil, and a council that learns of one will want to know who set it.
 :::

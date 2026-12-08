@@ -446,6 +446,6 @@ None.
 2. **The master who stopped coming.** A caravan master who has climbed to the gate every spring for fifty years has not come. Bimig wants someone to learn at the oases what became of him.
 3. **The toll.** An oasis-holder has offered the stronghold a share of the tolls in return for the garrison keeping the pass open at night. Bimig wants an honest broker to carry the stronghold's answer.
 
-:::secret {title="The share she has not refused"}
+:::secret
 Bimig has not refused the oasis-holder's offer. She has let the offer stand for a season, because the share would pay for the second turn the stronghold's people need to send north, and she has not told the council that she is counting on it.
 :::

@@ -90,6 +90,6 @@ None.
 2. **The constrictor on the trail.** A constrictor has taken to lying up on the elephant trail at the eastern edge, and has already struck at a Yesoma boy. Kinsavo wants it moved before a band comes in along that trail.
 3. **A party in the camp.** A party camped with the hungry tribe is the first stranger at the edge in his keeping. Kinsavo wants to know what it came for.
 
-:::secret {title="If the hearths say no"}
+:::secret
 Kinsavo has decided that if the hearths hold to the old restraint, he will let the bands in over the eastern edge himself on the first night they try it, and walk them out fed before dawn. The keeping of that edge is his work, and he does not believe the hearths would know the difference until it was done. He has told nobody, not even Ilevatti, who has told him of his own plan.
 :::

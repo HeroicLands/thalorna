@@ -392,7 +392,7 @@ Hamak is an elder of the house of [Talg-hunáth]{.name data-type="affiliation/li
 
 Hamak is in her fourth century, with most of a Khazár life behind her. She learned the hammer late, after six years of listening, because her teachers would not let her strike while she still mistook a dull note for a seam. She spent her first working years on the spans of her house across the gullies of the col and came down to the valley's channels when the Master of Works before her lost his hands. In the autumn she sent the engineers down to raise the walls of the highest terraces after the late thaw split them, and walked the work herself.
 
-:::secret {title="The quarrel over the slope"}
+:::secret
 On the council she stands with [[being-kavalannlpfrd|Kavalan Nalp-furád]] against bringing down the slope above the terraces. A fall brought down on sound rock is a forced cut, and she will not have the hold entered in the record for it.
 :::
 
@@ -444,6 +444,6 @@ None she would name. On the council, [[being-darakhtnvgrz|Darakh Tanv-guráz]] o
 
 :::
 
-:::secret {title="The forced cut in the lowest working"}
+:::secret
 The hold's lowest working follows the silver of the Gorges north under the slope above the terraces, and Hamak has sounded it from below: two seasons of the prospector's digging open into it. She has not told the council, because the working's last stretch was cut by her own grandmother across the grain, a forced cut that was entered and never mended. If the prospector breaks in, the first thing in the hold any outsider sees is her house's fault, and she means to mend it before the thaw without saying why.
 :::

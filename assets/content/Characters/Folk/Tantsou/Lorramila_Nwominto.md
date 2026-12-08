@@ -93,6 +93,6 @@ None she would name. A physician who gathers without leave from the forest's edg
 2. **The thief at the edge.** A band of gatherers has been taking a plant from a clearing she has rested. She wants to know who bought it.
 3. **The wrong season.** The factor at the forest's edge has asked for a plant out of its season. Lorramila wants to know what he means to do with it.
 
-:::secret {title="The clearing at the heart"}
+:::secret
 Lorramila keeps the one clearing the calendar does not name, where the plant that stops the wasting of the lungs grows. She has refused three Nelpennos' requests to put it on the calendar, and she would give up the calendar before she would give up the clearing.
 :::

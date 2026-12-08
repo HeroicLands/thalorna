@@ -95,6 +95,6 @@ None. The hearths raised her.
 2. **The trader's party.** A trader of the [[lore-luwandoclt|River-keepers]] and the party he hired are walking inland toward the hungry tribe. Tellakila wants to know what the strangers ask the tribe about the tract.
 3. **Rain on the wind.** The wind out of the tract smells of rain in the dry season, and a northern scholar has come to the river landing to learn why. Tellakila wants him to go home with an answer that satisfies him.
 
-:::secret {title="What the Solmerinno thinks"}
+:::secret
 Tellakila has not called the hearths to a voice because she believes the old restraint would carry it, and she does not want it to. Privately she agrees with Ilevatti Solmerinto that the tract's game should drift out past the edge and feed the tribe without its knowing. She has told nobody, because the Solmerinno says aloud what the hearths agree and not what she thinks, and she waits in the hope that the hearths come round without her.
 :::

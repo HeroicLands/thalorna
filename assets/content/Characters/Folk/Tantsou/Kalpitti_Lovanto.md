@@ -92,6 +92,6 @@ None he would name.
 2. **The ore.** Kalpitti wants a party that can carry a bow to escort a load of grey stone from the edge of the torn half to his forge.
 3. **The buyer.** A merchant in the capital is selling arrows that carry his mark. Kalpitti wants them found.
 
-:::secret {title="The metal"}
+:::secret
 The grey metal comes from a seam the fissures opened inside the torn half, and the seam is running out. When it does, the enclave has no arrow that pierces a Chaizho's hide.
 :::

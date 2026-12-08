@@ -90,6 +90,6 @@ None.
 2. **The giant bees.** A swarm of giant bees has hung a comb in the honey trees at the tract's margin. The hungry tribe's men mean to climb for it, and Lonkula wants it taken before they come that close.
 3. **The stream out of the tract.** A stream runs out of the tract into the hungry tribe's range, and its women have begun to draw water there. Lonkula wants to know whether the bands mean to follow it in.
 
-:::secret {title="The low springs"}
+:::secret
 The springs are lower this dry season than Lonkula has known them in eighteen centuries. The dry season that moved the elephants out of the tribe's range reaches the tract too, and the tract's game is plentiful only because the springs still hold. She believes the tract cannot feed the tribe and its own hearths both through a long dry season, and that is her true reason for the restraint. She has told only Tellakila, and has asked her to keep it from the hearths, because a reason of need would make the custom look like an excuse.
 :::

@@ -90,6 +90,6 @@ None. The hearths raised him.
 2. **A fall from the ridge.** A walker of another band left the path in the dark and lies hurt below the ridge at the edge of the fog. Ressitti cannot reach him without being seen, and wants someone to find him first.
 3. **The guide who cannot be turned.** A trader on the coast boasts that he can walk down into the fog and come back with whatever lies at the bottom. Ressitti wants him kept off the ridge path.
 
-:::secret {title="The girl who looked back"}
+:::secret
 The second time the girl walked into the fog, Ressitti turned her himself, and as she came up onto the ridge she looked straight at him through the fog and smiled, as if she knew him. No stray has ever seen him. He believes the hearths' song has stayed in her deeper than they know, and that the turning will not hold her much longer. He has told only [[being-hwomalalsrnt|Hwomala Liserinto]].
 :::

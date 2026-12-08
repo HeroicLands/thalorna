@@ -92,6 +92,6 @@ None she would name.
 2. **The forged bow.** A bow in the capital carries a mark like hers and is bad work. She wants the maker found.
 3. **The fallen yew.** A great yew has fallen at the edge of the wood and a village claims the timber. She wants a party to settle it before the hearths hear.
 
-:::secret {title="The seed she gave"}
+:::secret
 Hwomatta once gave a village child a yew seed and told him to plant it in the south. The sapling is now a tree, and the hearths would call it a breach of the wood's keeping.
 :::

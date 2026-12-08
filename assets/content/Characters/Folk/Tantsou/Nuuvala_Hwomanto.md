@@ -93,6 +93,6 @@ None she would name.
 2. **The sapling.** She wants a plant from the capital's botanical garden that grows in broken ground.
 3. **The tree that will fall.** A great tree at the edge of the standing half will fall this winter and cross the line. She wants help felling it where it will not.
 
-:::secret {title="What the wounds say"}
+:::secret
 The wounds the Chaizho make fester in a way no herb of the standing half eases. One herb of Nelpesto does ease it, and Nuuvala has not asked for it, because asking tells the Nelpenno that the hearths of the Half Wood cannot keep their own wounded.
 :::

@@ -18,7 +18,7 @@ data:
 
 **The Fog Lake** is a deep valley in the eastern reach of [[place-cntrlrnfrsts|the Central Rainforests]], about four days' walk inland from the eastern shore, where the forest thins toward the coast. Fog lies in it from rim to rim, so that a band on the ridge above looks down on a lake of white with the crowns of the tallest trees standing out of it like islands. Morning fog lifts everywhere else in the forest by midday. The fog in the valley does not lift, in the rains or in the dry season.
 
-The name is a translation of what the bands of the eastern forest call it, and it is the only name the valley has.
+The name is a translation of what the [[lore-bikoclt|bands of the eastern forest]] call it, and it is the only name the valley has.
 
 ## What the Margin Sees
 

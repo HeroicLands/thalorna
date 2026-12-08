@@ -53,7 +53,7 @@ Scholars in Vedyara and in the Khazrin country name three sub-ranges:
 [[place-wstrndscnt|The Western Descent]]
 : the last three hundred miles, where the wall comes apart. The ridges drop, the glaciers give out, and the range breaks into a belt of dry brown foothills between the oasis-belt to the north and the Vedyari marches to the south, before running out altogether in the Dunhari desert-margin. It is the one stretch of the range a caravan crosses without a guide, and the way [[lore-hndrdbnnrs|a steppe host]] came down into Vedyara four centuries ago. The Tellumi houses of the west hold that the first Tellumi came down here into the great springs of the desert in the deep first age, and every Tellumi genealogy traces its lineage to one of the seven named peaks of the north face, [[place-vursettnhr|Vursettenhur]] above the Descent the westernmost of them.
 
-:::secret {title="The sealed city"}
+:::secret
 [[place-khazarturn|Khazartúrn]] stands in a high valley of [[place-sthrnwall|the Southern Wall]].
 :::
 
@@ -99,7 +99,7 @@ The western wall keeps its quarrels to itself. [[place-tsokhar|Tsokhar]], the po
 
 On the north face above the Khazrin, two Tellumi houses have expeditions at the doorway of [[place-vurdil|Vurdish]], one hired to find the passage to an ancestral peak and the other hired to stop it. A sign cut on the right lintel would weigh in the oldest quarrel the Tellumi princes keep unruled, and the houses of the Western Descent watch both parties.
 
-:::secret {title="The makers of the ruins"}
+:::secret
 The cut passages, leveled caverns and sealed halls under the glaciers, [[place-grazruins|the Ruins and Labyrinths of the Grazian Mountains]] and Vurdish among them, are the work of a lost high civilization of the range. No people now living on the range descends from it or keeps its name. Any tie between its makers and the strange places of the range is conjecture, and nothing on the range settles it.
 :::
 

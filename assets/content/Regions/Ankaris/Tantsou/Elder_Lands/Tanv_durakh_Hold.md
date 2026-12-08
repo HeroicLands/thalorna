@@ -82,7 +82,7 @@ The council's Speaker is [[being-bimigrbdrnt|Bimig Rabad-runát]]. [[being-zamda
 - **The north.** The stronghold sends turns north as well, to the stretch of the wall that faces [[place-blackwilds|the Black Wilds]], and every turn sent north leaves the gates thinner.
 - **The Chaizho.** The Chaizho are confined to the broken country at the far end of the line, and the court's party that holds the northwest to be the Elders' own affair counts Tanv-durákh as one of the Elders who ought to be fighting there.
 
-:::secret {title="What the turns keep"}
+:::secret
 The Khazari of Tanv-durákh who serve their turn in the north keep the sigils carved in the wall's northern stretch with those of Garn-guráz. The sigils hold.
 :::
 

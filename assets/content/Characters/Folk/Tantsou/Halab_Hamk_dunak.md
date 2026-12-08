@@ -446,6 +446,6 @@ None.
 2. **The raid.** Riders have been seen at the edge of the marches in numbers the garrisons below the hold cannot meet. Halab wants a party to carry her warning to the nearest Wohou lord who will believe it.
 3. **The turn.** Halab has asked the council to send more of the hold's people to the wall and been told to wait. She wants a party to carry the same request to the elders of Garn-guráz.
 
-:::secret {title="The turn she sent"}
+:::secret
 Halab has already sent a turn to the wall without the council's leave, in the names of the hold's youngest watchers. If the Speaker learns of it before the turn comes home, the council names her for it, and she has decided to bear that.
 :::

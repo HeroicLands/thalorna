@@ -446,6 +446,6 @@ None. The council raised her and the empire named her.
 2. **The turn that did not come.** A turn of the stronghold's people due at the northern stretch has not arrived, and the garrison there asks Khirid why. She wants to find out before she answers.
 3. **The officer.** A young Wohou officer has asked to serve under her. Khirid does not know whether he is a student, a spy for the court party that wants the Elders fighting, or both.
 
-:::secret {title="What the count leaves out"}
+:::secret
 Khirid's count of the packs is the figure for the ridges she can see. She has told the council that the packs have also begun to move along the foot of the cliff by night, within a long bowshot of the terraces, and that the council has not decided to tell the Nouwen.
 :::

@@ -90,6 +90,6 @@ None.
 2. **Fever in the camp.** A fever has gone through the band camped short of the ridge, and its children are sick. Hwomala knows the herb that would cure it grows on the valley floor.
 3. **The girl at dusk.** The girl's band wants someone who is not of the band to follow her the next time she walks toward the fog. Hwomala wants whoever follows her to walk her back to her band's camp afterward, and not leave her on the ridge path in the dark.
 
-:::secret {title="What the girl forgets"}
-Hwomala gave the girl a drink of leaves on her last night in the valley, a sleeping draught that also dims the memory of where the sleeper lay. It is why the girl remembers the warmth and the singing and nothing of the place. Hwomala did it so that the girl could not lead her band back, and she has told nobody. Now she wonders whether the draught dimmed the place and left the song, and whether that is what draws the girl back.
+:::secret
+Hwomala gave the girl a drink of leaves on her last night in the valley, a sleeping draft that also dims the memory of where the sleeper lay. It is why the girl remembers the warmth and the singing and nothing of the place. Hwomala did it so that the girl could not lead her band back, and she has told nobody. Now she wonders whether the draft dimmed the place and left the song, and whether that is what draws the girl back.
 :::

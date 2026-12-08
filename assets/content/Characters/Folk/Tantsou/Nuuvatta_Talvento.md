@@ -93,6 +93,6 @@ None. The hearths raised her.
 2. **The imperial company.** An imperial company at the forest's edge has asked to be received. The Nelpenno wants a go-between who can tell the commander that a refusal is not an insult.
 3. **The silk.** The court has sent a robe of silk with a letter naming her a Zhazho of the first degree. She wants to know who in the capital arranged it, and what it is meant to buy.
 
-:::secret {title="The clearing she has not named"}
+:::secret
 In a clearing at the heart of the wood grows a plant that stops the wasting of the lungs. The hearths have never sent it to the court and the court has never asked for it by name. The physician's request is close enough to it that she suspects he knows, and she has decided that her answer is no.
 :::

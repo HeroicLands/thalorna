@@ -92,6 +92,6 @@ He does not teach quickly, and a company that asks him to hurry does not like wh
 2. **The map.** A map of the torn half has turned up in the capital. Molluvo wants to know who drew it from his scouts' routes.
 3. **The scout who did not return.** One of his scouts is missing in the torn half. He wants a party that can carry a bow to look.
 
-:::secret {title="The route he does not teach"}
+:::secret
 There is one route through the torn half that Molluvo has never taught, because it runs past the line of the fissures to a place the Orvakkanno has asked him not to go. He has been three times.
 :::

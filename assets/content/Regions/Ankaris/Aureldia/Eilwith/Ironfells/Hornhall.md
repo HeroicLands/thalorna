@@ -33,7 +33,7 @@ In the autumn the nest sent a band into the valleys. It crossed the high grazing
 
 The nest lost its best raiders with that band. Its spawner is laying to replace them, and its Sha, [[being-fellwatch|Fellwatch]], is watching the high grazing for a way into the valleys that the hold does not guard. The Haifold herders have seen a thin figure on the crest above the summer pastures twice this winter.
 
-:::secret {title="The hunters' road"}
+:::secret
 The band came down a hunters' road the Khazari cut along the crest from Hornhall to the high grazing, a ledge path on the north side of the ridge, out of sight of Dorrin, which watches east and toward the sea. The hold's archive records the hall and the road. The council knows where the band came from and means to send a company to clear the hall when the snow goes off the crest. It has told the valleys nothing, and the Speaker at the Gate, [[being-valdantnvgrz|Valdan Tanv-guráz]], has not answered the Watch-Warden's question.
 :::
 

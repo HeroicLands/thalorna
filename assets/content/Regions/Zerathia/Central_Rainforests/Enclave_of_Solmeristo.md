@@ -44,9 +44,9 @@ sohl: {system: {commonSkills: [senalilng]}}
 
 ## Overview {#overview}
 
-The **Enclave of Solmeristo** is the community of about a hundred and eighty of the [[lore-flksenali|Senali Folk]] in the deep interior of [[place-cntrlrnfrsts|the Central Rainforests]], in the tract between the great rivers that the [[lore-luwandoclt|River-keepers]] call [[place-benttrails|the Bent Trails]]. _Solmeristo_ is "the place of the smell of rain", from _solmeri_, "the smell of rain", and _-sto_, "the place of it". It is the largest Senali enclave in Zerathia. The River-keepers at the landings and the Yesoma whose ranges touch the tract know nothing of who lives there.
+The **Enclave of Solmeristo** is the community of about a hundred and eighty of the [[lore-flksenali|Senali Folk]] in the deep interior of [[place-cntrlrnfrsts|the Central Rainforests]], in the tract between the great rivers that the [[lore-luwandoclt|River-keepers]] call [[place-benttrails|the Bent Trails]]. _Solmeristo_ is "the place of the smell of rain", from _solmeri_, "the smell of rain", and _-sto_, "the place of it". It is the largest Senali enclave in Zerathia. The River-keepers at the landings and the [[lore-yesomaclt|Yesoma]] whose ranges touch the tract know nothing of who lives there.
 
-:::secret {title="The hearths at the springs"}
+:::secret
 The hearths of Solmeristo are grown into the old trees at the heart of the tract, around the springs that keep the ground wet through the dry season. The plentiful game past the edge is the tract's own, and the hearths hunt it sparingly.
 :::
 
@@ -62,7 +62,7 @@ The hunting has failed across the range of the tribe of [[lore-yesomaclt|Canopy 
 
 The hearths are divided three ways. Ilevatti Solmerinto would have the tract's game drift out past the edge, which the forest does when the hearths ask it, and feed the tribe without its ever knowing why. Kinsavo Tolkunto would let the bands in to hunt and walk them out again before they reach the springs. Lonkula Lapurinto holds the old restraint: what was not done to the Senali, the Senali do not do, and the tribe is left to its own forest. The Solmerinno says nothing at the edge until the hearths agree, and nothing changes there.
 
-:::secret {title="The tribe's range"}
+:::secret
 The game left the tribe's range because the elephants left it, and the elephants left for no reason of the enclave's. Nothing at Solmeristo caused the hunger.
 :::
 

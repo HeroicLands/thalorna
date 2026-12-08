@@ -90,6 +90,6 @@ None.
 2. **A visitor at the edge.** An old man has walked to the eastern edge alone, unarmed, and sat down to wait. Sulmetta wants to know whether he is a guest or a scout for the hungry bands.
 3. **Strangers with a guide.** A party walks in with a guide of the [[lore-luwandoclt|River-keepers]]. Sulmetta wants to know whether any of it is the kind of visitor the hearths have let in before.
 
-:::secret {title="The elder who was called"}
+:::secret
 The last visitor Sulmetta walked in, twelve years ago, was an old woman of the [[lore-yesomaclt|Canopy Foragers]], of the tribe nearest the eastern edge, who came alone with nothing and sat down at the edge to wait. She is now the eldest of the hungry tribe's elders, and she is the one who holds that a child who goes uncalled into the parent's house has stopped being a child. She was called once, and she has never spoken of it. Sulmetta knows her voice from the edge, and she has not told the hearths who is holding the bands back.
 :::

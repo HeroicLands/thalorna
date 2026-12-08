@@ -445,6 +445,6 @@ None he would name. The Ministry of Works in the capital sends commissions he re
 2. **The commission.** The Ministry of Works has sent plans for a fortress in the broken country. Gisvin has marked each footing he will not build on, and the ministry's clerk wants a go-between who can carry the marks to the capital without the answer sounding like a refusal.
 3. **The old courses.** Gisvin has found cut stone in a fissure that no Khazár of the stronghold laid. He wants a party to take a rubbing of the marks to a Tanchei of the capital who reads old Khazárian cuts.
 
-:::secret {title="The courses in the fissure"}
+:::secret
 The cut stone in the fissure belongs to the sigil-wall's first raising, brought south by the Elder builders and never used. Gisvin has not told the council, because the archive says the stones were all accounted for and he would have to say which account is wrong.
 :::

@@ -70,7 +70,7 @@ sohl: {system: {commonSkills: [khazarlng, {ref: hvarnlng, secret: true}]}}
 
 Outside the valley the hold is a rumor of Khazari halls above the tree line. The farmers of the valley tell no outsider anything about it.
 
-:::secret {title="Where it lies"}
+:::secret
 The cliff is [[place-hvolvern|Hvolvern]], as its farmers call it in the tongue of the [[affiliation-hvarnguides|Hvarn]], on the side of [[place-estrnreach|the Eastern Reach]] that faces [[place-tantsouregin|Tantsou]]. The farmers are the [Lunvharn]{.name data-type="affiliation"}, a Hvarn-speaking people, and the eldest of their hearth-heads is [[being-ourn|Ourn]]. "The cave houses are full" is all the Lunvharn tell an outsider.
 :::
 
@@ -107,7 +107,7 @@ Hearth-head of the Valley
 
 - **The winter.** The thaw came late last year, the barley on the highest terraces did not ripen, and the council has set the hold's draw on its stores below the count so that the valley's share comes up whole.
 
-:::secret {title="The seam under the slope"}
+:::secret
 The silver the prospector is following runs north under the Reach, and the hold's lowest working follows the same seam. The slopes above the terraces where he means to dig lie over that working, and two seasons of digging there break into it. Hamak Talg-hunáth knows it, the council does not, and the prospector's piece of dressed silver fell from a load the hold sent down to the valley.
 :::
 
@@ -115,7 +115,7 @@ The silver the prospector is following runs north under the Reach, and the hold'
 
 The cliff, where the Khazari live and the council sits, and the valley beneath it, where its farmers work the terraces.
 
-:::secret {title="The hold's ground"}
+:::secret
 [[place-hvolvern|Hvolvern]]
 : the cliff, where the Khazari live and the council sits, and the valley beneath it, where the Lunvharn farm.
 :::
@@ -124,7 +124,7 @@ The cliff, where the Khazari live and the council sits, and the valley beneath i
 
 The houses that found the cave behind the cliff came from the country of [[lore-khazarturn|Khazartúrn]] in the centuries the city stood, and the hold's archive counts its years from that finding. They taught the people of the valley to lay terraces, lead the water and keep a granary, and the valley has fed the hold since.
 
-:::secret {title="The valley's tongue"}
+:::secret
 The Lunvharn took the Hvarn tongue from the long house of their neighbors long after, and they have never wintered under its roof.
 :::
 
@@ -134,7 +134,7 @@ Khazartúrn fell in 2427 BF to [[lore-grukarfolk|Grukar]] driven by a Senali out
 
 The hold has no treaty, embassy or correspondence with any realm, and no realm knows it is there.
 
-:::secret {title="The neighbors who do not ask"}
+:::secret
 The Hvarn of [[place-nurvhrn|Nurvharn]] know the Lunvharn as kin who keep another roof, and do not ask what the yak-trains carry up the valley head. [[affiliation-tantsouempr|Tantsou]]'s frontier officers register the caravans on the Jnanadvar road and have never registered the valley.
 :::
 
