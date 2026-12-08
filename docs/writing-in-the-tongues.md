@@ -778,8 +778,10 @@ register:
   marked and linked as described in `CONTRIBUTING.md`, "Names in prose".
 
 **A row that is a proper name states its `kind`.** The allowed values are
-`given`, `byname` and `place`, and no others: any other value is an error at
-the row's `kind`.
+`given`, `byname`, `place`, `body`, `deity`, `people` and `work`, and no
+others: any other value is an error at the row's `kind`. The first three are a
+person's names and a place's name; the other four sort the names that are
+neither a person nor a place.
 
 ```yaml
 register:
@@ -788,21 +790,43 @@ register:
   - { name: Vindara, tongue: vylari, kind: place }
 ```
 
+```yaml
+register:
+  - { name: kelwanuk, tongue: kelwanuk, kind: people, built: [kelwa, -anuk] }
+  - { name: tsilkasanuk, tongue: kelwanuk, kind: body, built: [tsilkas, -anuk] }
+  - { name: tsawa hemkis, tongue: kelwanuk, kind: deity, built: [tsawa, hemkis] }
+```
+
 - **`given`** is a person's given name, a name a person goes by alone, or a
   person's full name led by the given name.
-- **`byname`** is a family, house, clan or lineage name, and a tribe name its
-  members bear after their given names.
+- **`byname`** is a name a person bears after the given name: a family, house,
+  clan, lineage or tribe name in its place in a person's name.
 - **`place`** is the name of a settlement, site, region, feature, structure or
   world, and of a polity whose name is the name of its place note.
+- **`body`** is the name of a body of people: a faith, an order, a guild, a
+  polity named for no place, and a band, house, hearth or lineage named as a
+  group.
+- **`deity`** is the name of a deity or a spirit.
+- **`people`** is the name of a people, a tongue or a script. A people's own
+  name that is also the name of its tongue is one `people` row.
+- **`work`** is the name of a work: a book, a song or a code of law.
+- **A group's name is `body` or `byname` by how the notes use it.** Where the
+  notes name the group itself, as in "the hearth of Ghelmun", "the Tsolang say"
+  or "the _Tsilkasanuk_ are the Eagle House", the row is `body`. Where a person
+  carries the name after a given name, as a house, tribe or family name in the
+  person's full name, the row is `byname`. A group's name in a language note's
+  name list, such as its list of bands or houses, is `body` unless the notes
+  write it after a person's given name.
 - **Choose the kind from the name's use**, not its spelling: from the notes it
   names and the prose that uses it. A place in a title such as _Heir of
   Brevavesh_ is still a `place`, not a family name.
-- **A name that fits none of the three stays without a `kind`**: a body such as
-  a faith, an order, a guild or a polity named for no place, a deity or spirit,
-  a people, tongue or script, a birth sign or month, a work, an event.
+- **A birth sign, a month or an event takes no `kind`**, though it is a
+  proper name.
 - **A word that is not a name never takes a `kind`**: a rank, an office, a
   plant or a practice, even where it is capitalized.
-- **A row's `kind` declares what sort of name the row is**, and nothing more.
+- **A row's `kind` declares what sort of name the row is.** A native row that
+  states one is a name, not a word of the tongue, and needs no glossary entry
+  to explain it.
 
 ### 7.1 A note's names by language
 

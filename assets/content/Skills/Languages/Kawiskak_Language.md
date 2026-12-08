@@ -126,13 +126,13 @@ data:
     - {name: kawiskasin, tongue: kawiskak, kind: given}
     - {name: tapiskostin, tongue: kawiskak, kind: given}
     - {name: wanoskomin, tongue: kawiskak, kind: given}
-    - {name: kopiskak, tongue: kawiskak}
-    - {name: okiskak, tongue: kawiskak}
-    - {name: apowak, tongue: kawiskak}
-    - {name: wipikwak, tongue: kawiskak}
-    - {name: ahpikak, tongue: kawiskak}
-    - {name: kitoskak, tongue: kawiskak}
-    - {name: tapiskak, tongue: kawiskak}
+    - {name: kopiskak, tongue: kawiskak, kind: body}
+    - {name: okiskak, tongue: kawiskak, kind: body}
+    - {name: apowak, tongue: kawiskak, kind: body}
+    - {name: wipikwak, tongue: kawiskak, kind: body}
+    - {name: ahpikak, tongue: kawiskak, kind: body}
+    - {name: kitoskak, tongue: kawiskak, kind: body}
+    - {name: tapiskak, tongue: kawiskak, kind: body}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

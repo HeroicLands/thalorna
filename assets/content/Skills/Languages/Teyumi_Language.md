@@ -5882,7 +5882,7 @@ data:
     - {tag: translation, meaning: a name given in the language of these pages}
     - {tag: exonym:<tongue>, meaning: "a name another people gives, in the tongue named"}
   register:
-    - {name: teyumi, tongue: teyumi, built: [teyu, -mi]}
+    - {name: teyumi, tongue: teyumi, kind: people, built: [teyu, -mi]}
     - {name: kwatuhosa, tongue: teyumi, kind: place, built: [kwatu, hosa]}
     - {name: hosa oyala, tongue: teyumi, kind: place, built: [hosa, oyala]}
     - {name: Canyon of Houses, tongue: translation}
@@ -5939,7 +5939,7 @@ data:
     - {name: kenuva soko, tongue: teyumi, kind: place, built: [kenuva, soko]}
     - {name: wahaula huvo, tongue: teyumi, kind: place, built: [wahaula, huvo]}
     - {name: luma ponu, tongue: teyumi, built: [luma, ponu]}
-    - {name: muva pohiwa, tongue: teyumi, built: [muva, pohiwa]}
+    - {name: muva pohiwa, tongue: teyumi, kind: deity, built: [muva, pohiwa]}
     - {name: Grandmother House, tongue: translation}
     - {name: Door House, tongue: translation}
     - {name: Canal House, tongue: translation}

@@ -5980,7 +5980,7 @@ data:
     - {name: tashunipo, tongue: tenlaya, built: [tashu, nipo]}
     - {name: tansheyawo, tongue: tenlaya, built: [tanshe, yawo]}
     - {name: skumawiwan, tongue: tenlaya, built: [skuma, wiwan]}
-    - {name: kanweya, tongue: tenlaya, built: [kanwe, -ya]}
+    - {name: kanweya, tongue: tenlaya, kind: body, built: [kanwe, -ya]}
     - {name: kohaya, tongue: tenlaya, built: [koha, -ya]}
     - {name: shewanya, tongue: tenlaya, built: [shewan, -ya]}
     - {name: hetanya, tongue: tenlaya, built: [hetan, -ya]}
@@ -6004,9 +6004,9 @@ data:
     - {name: Falling Water, tongue: translation}
     - {name: nipan heshehin, tongue: tenlaya, built: [nipan, heshehin]}
     - {name: "Earth's Breath", tongue: translation}
-    - {name: loshi sheki, tongue: tenlaya, built: [loshi, sheki]}
+    - {name: loshi sheki, tongue: tenlaya, kind: deity, built: [loshi, sheki]}
     - {name: Corn Grandmother, tongue: translation}
-    - {name: tanshe kuhashi, tongue: tenlaya, built: [tanshe, kuhashi]}
+    - {name: tanshe kuhashi, tongue: tenlaya, kind: deity, built: [tanshe, kuhashi]}
     - {name: Herd Mother, tongue: translation}
     - {name: Cottonwood Bend, tongue: translation}
     - {name: Winter the Meat Spoiled, tongue: translation}

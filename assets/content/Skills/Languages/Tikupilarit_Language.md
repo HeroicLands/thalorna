@@ -5948,7 +5948,7 @@ data:
     - {tag: translation, meaning: a name given in the language of these pages}
     - {tag: "exonym:<tongue>", meaning: "a name another people gives, in the tongue named"}
   register:
-    - {name: tikupilarit, tongue: tikupilarit, built: [tikupila, -rit]}
+    - {name: tikupilarit, tongue: tikupilarit, kind: people, built: [tikupila, -rit]}
     - {name: Ice-Edge People, tongue: translation}
     - {name: mapirit, tongue: tikupilarit, built: [mapi, -rit]}
     - {name: East People, tongue: translation}

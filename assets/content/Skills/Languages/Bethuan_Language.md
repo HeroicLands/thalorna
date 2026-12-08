@@ -943,7 +943,7 @@ data:
     - {name: Ghígnana, tongue: bethuan, kind: given}
     - {name: Oshira, tongue: bethuan, kind: place}
     - {name: Khalath-Mara, tongue: bethuan, kind: byname}
-    - {name: Vilérian, tongue: bethuan}
+    - {name: Vilérian, tongue: bethuan, kind: people}
     - {name: Helionite, tongue: helonic}
     - {name: Pelagora, tongue: helonic}
     - {name: Féranos Rhéshides, tongue: helonic}

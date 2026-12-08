@@ -91,6 +91,25 @@ test("a register name that states a kind is not an unexplained word", () => {
     assert.match(findings[0].message, /lurbek/);
 });
 
+test("a register name of each kind that is neither a person nor a place is not an unexplained word", () => {
+    for (const kind of ["body", "deity", "people", "work"]) {
+        const { findings } = check(
+            indexed(
+                tree({
+                    "lang.md": language([{ name: "Wulfrith", kind }, "lurbek"]),
+                    "culture.md": culture([]),
+                    "n.md": note("prose", "The Wulfrith crossed the lurbek."),
+                }),
+            ),
+        );
+        assert.deepEqual(
+            findings.map((f) => f.message.match(/"([^"]+)"/)[1]),
+            ["lurbek"],
+            kind,
+        );
+    }
+});
+
 test("a word no note uses is not reported", () => {
     assert.equal(run([], "Nothing at all.").findings.length, 0);
 });

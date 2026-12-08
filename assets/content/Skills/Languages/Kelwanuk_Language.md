@@ -5895,18 +5895,18 @@ data:
     - {tag: translation, meaning: a name given in the language of these pages}
     - {tag: "exonym:<tongue>", meaning: "a name another people gives, in the tongue named"}
   register:
-    - {name: kelwanuk, tongue: kelwanuk, built: [kelwa, -anuk]}
+    - {name: kelwanuk, tongue: kelwanuk, kind: people, built: [kelwa, -anuk]}
     - {name: tsilkasis, tongue: kelwanuk, kind: place, built: [tsilkas, -is]}
     - {name: malkisis, tongue: kelwanuk, kind: place, built: [malkis, -is]}
     - {name: Orca Beach, tongue: translation}
     - {name: tsilkas, tongue: kelwanuk, kind: given, built: [tsilkas]}
-    - {name: tsilkasanuk, tongue: kelwanuk, built: [tsilkas, -anuk]}
-    - {name: malkisanuk, tongue: kelwanuk, built: [malkis, -anuk]}
-    - {name: telukanuk, tongue: kelwanuk, built: [teluk, -anuk]}
-    - {name: mukwasanuk, tongue: kelwanuk, built: [mukwas, -anuk]}
-    - {name: lamekanuk, tongue: kelwanuk, built: [lamek, -anuk]}
-    - {name: telikanuk, tongue: kelwanuk, built: [telik, -anuk]}
-    - {name: gwemlasanuk, tongue: kelwanuk, built: [gwemlas, -anuk]}
+    - {name: tsilkasanuk, tongue: kelwanuk, kind: body, built: [tsilkas, -anuk]}
+    - {name: malkisanuk, tongue: kelwanuk, kind: body, built: [malkis, -anuk]}
+    - {name: telukanuk, tongue: kelwanuk, kind: body, built: [teluk, -anuk]}
+    - {name: mukwasanuk, tongue: kelwanuk, kind: body, built: [mukwas, -anuk]}
+    - {name: lamekanuk, tongue: kelwanuk, kind: body, built: [lamek, -anuk]}
+    - {name: telikanuk, tongue: kelwanuk, kind: body, built: [telik, -anuk]}
+    - {name: gwemlasanuk, tongue: kelwanuk, kind: body, built: [gwemlas, -anuk]}
     - {name: Eagle House, tongue: translation}
     - {name: Orca House, tongue: translation}
     - {name: Raven House, tongue: translation}
@@ -5954,9 +5954,9 @@ data:
     - {name: South River, tongue: translation}
     - {name: nakpulalas, tongue: kelwanuk, built: [nakpula, -las]}
     - {name: Meeting, tongue: translation}
-    - {name: tsawa hemkis, tongue: kelwanuk, built: [tsawa, hemkis]}
+    - {name: tsawa hemkis, tongue: kelwanuk, kind: deity, built: [tsawa, hemkis]}
     - {name: Sea Chief, tongue: translation}
-    - {name: lak temkwas, tongue: kelwanuk, built: [lak, temkwas]}
+    - {name: lak temkwas, tongue: kelwanuk, kind: deity, built: [lak, temkwas]}
     - {name: Hungry Power, tongue: translation}
     - {name: gunismis, tongue: kelwanuk, built: [gunis, -mis]}
     - {name: Keeper of the Masks, tongue: translation}

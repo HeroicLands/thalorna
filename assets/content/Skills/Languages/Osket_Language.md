@@ -6817,7 +6817,7 @@ data:
     - {name: Cord-keeper, tongue: translation}
     - {name: Fee-reckoner, tongue: translation}
     - {name: Fosterling, tongue: translation}
-    - {name: Ghelmun, tongue: osket}
+    - {name: Ghelmun, tongue: osket, kind: body}
     - {name: Ghulmash, tongue: osket, kind: given}
     - {name: Ghomse, tongue: osket, kind: given}
     - {name: Guide-mother, tongue: translation}
@@ -6825,7 +6825,7 @@ data:
     - {name: Hearth-warden, tongue: translation}
     - {name: Herdholder, tongue: translation}
     - {name: Nashken, tongue: osket, kind: given}
-    - {name: Osket, tongue: osket}
+    - {name: Osket, tongue: osket, kind: people}
     - {name: Osket Adventurer's Guide, tongue: translation}
     - {name: Osket Guide-Cord, tongue: translation}
     - {name: Osket Language, tongue: translation}
@@ -6839,7 +6839,7 @@ data:
     - {name: The Green, tongue: translation}
     - {name: The Osket, tongue: translation}
     - {name: Tsokhar, tongue: osket, kind: place}
-    - {name: Tsolang, tongue: osket}
+    - {name: Tsolang, tongue: osket, kind: body}
   retired:
     - {form: Tsök, instead: Tsum, why: "an Earth word, in the name lists"}
     - {form: Kelbü, instead: Nushang, why: "an Earth word, in the name lists"}

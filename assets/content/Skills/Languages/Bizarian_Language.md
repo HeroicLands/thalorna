@@ -3397,7 +3397,7 @@ data:
     - {name: Krusteikhos, tongue: byzarian, kind: place}
     - {name: Limenteikhos, tongue: byzarian, built: [limen-, téikh-, -os], gloss: harbor wall}
     - {name: Litorion, tongue: byzarian, built: [litor-, -ion], gloss: stone place}
-    - {name: Marendas, tongue: byzarian}
+    - {name: Marendas, tongue: byzarian, kind: deity}
     - {name: Melvarion, tongue: byzarian, built: [melvar, -ion], gloss: watch place}
     - {name: Mulvarion, tongue: byzarian, built: [mulvar, -ion], gloss: mule place}
     - {name: Nesthiros, tongue: byzarian, kind: place}

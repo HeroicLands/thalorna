@@ -5851,7 +5851,7 @@ data:
     - {tag: translation, meaning: a name given in the language of these pages}
     - {tag: exonym:<tongue>, meaning: "a name another people gives, in the tongue named"}
   register:
-    - {name: shuqash, tongue: shuqash, built: [shuq, -ash]}
+    - {name: shuqash, tongue: shuqash, kind: people, built: [shuq, -ash]}
     - {name: kulayash, tongue: shuqash, built: [kulai, -ash]}
     - {name: tulishash, tongue: shuqash, built: [tulish, -ash]}
     - {name: kowiqash, tongue: shuqash, built: [kowiq, -ash]}
