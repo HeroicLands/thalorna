@@ -99,8 +99,6 @@ archetypeAbsences:
     kalihara:
         skirmisher: "Kalihara has never fought a war and keeps no fighting force; its only armed people are the pilots and harbor watch of the Wardens of the Approaches, whom the land's warrior and mariners cover."
     tantsou:
-        artisan: "No artisan is cast in a Tantsou scenario; the Tsaihwo are the caste of artisans, and the notes describe their craft and workshops without casting a craftsman."
-        entertainer: "No note names a performer in Tantsou, and no scenario casts one."
         guildsperson: "No guild is cast in a Tantsou scenario; the Tsaihwo district guilds register their members' craft, and no note or scenario gives a guild's agent a part."
     vristwald:
         guildsperson: "Vristwald has no guild; nothing above the village holds any standing, a village's trade is its Other Chief's and the women who keep its landing's reckonings, and the market peace at Waldburg is a custom of those present."
@@ -190,10 +188,6 @@ finished:
 # `profile` is a number, or a list of numbers, from the plan's adopted profiles.
 closing: [truth, glossary]
 
-# Scenario and place pairs, written `<scenario shortcode> <place shortcode>`,
-# whose place's See Also does not link the scenario. The `scenario-backlink`
-# rule skips exactly these pairs; the list is empty when every pair links.
-deferredBacklinks: []
 slotLevel: 2
 
 kinds:

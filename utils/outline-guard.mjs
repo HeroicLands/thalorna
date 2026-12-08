@@ -34,9 +34,7 @@
  *    `{#dossier}` are level one, as the content engine reads them.
  *
  * 6. **`scenario-backlink`** — a scenario's declared `data.locations` names a
- *    place whose See Also does not link the scenario by address. The registry's
- *    `deferredBacklinks` lists pairs (`<scenario shortcode> <place shortcode>`)
- *    not yet linked; the guard skips them. The rule's finding is an error in
+ *    place whose See Also does not link the scenario by address. The rule's finding is an error in
  *    every land and sits on the place's See Also heading.
  *
  * A note whose kind has no entry is not read. A finding is a warning, and an
@@ -450,9 +448,7 @@ export function check({ root = ".", registry = loadRegistry() } = {}) {
         }
     }
 
-    const deferred = new Set(registry.deferredBacklinks ?? []);
     for (const pair of missingBacklinks(index, root)) {
-        if (deferred.has(`${pair.scenario} ${pair.place}`)) continue;
         const fm = index.frontmatter.get(pair.file);
         const lands = landsOf(index, fm, registry.lands);
         findings.push({

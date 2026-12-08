@@ -386,20 +386,6 @@ test("a link outside the See Also section does not count", () => {
     assert.equal(backlinks(backlinkTree(body)).length, 1);
 });
 
-test("a pair on the deferred list is skipped", () => {
-    const root = backlinkTree("A spot.");
-    assert.equal(backlinks(root, { deferredBacklinks: ["tale spot"] }).length, 0);
-});
-
-test("the registry's deferred pairs name scenarios and places in the tree", () => {
-    const index = treeIndex(".");
-    for (const pair of loadRegistry().deferredBacklinks ?? []) {
-        const [scenario, place] = pair.split(" ");
-        assert.ok(index.byAddress.has(`scenario-${scenario}`), pair);
-        assert.ok(index.byAddress.has(`place-${place}`), pair);
-    }
-});
-
 test("a scenario link in inline code or a fenced block does not count", () => {
     const inline = "A spot.\n\n## See Also {#see-also}\n\n- `[[scenario-tale|The Tale]]`";
     assert.equal(backlinks(backlinkTree(inline)).length, 1);

@@ -820,14 +820,6 @@ function matcher(names) {
     );
 }
 
-/** English homographs whose surrounding words identify a setting meaning. */
-const CONTEXTUAL_HOMOGRAPHS = [
-    // The English rendering describes polish worn off a coat of mail.
-    /\bPolish(?= leaves in hand\b)/gu,
-    // A soldier's translated sheep nickname, distinguished from the Earth tongue.
-    /\bEwe(?= as the company says\b)/gu,
-];
-
 // The reader's own languages: refused on every line, exempt or not.
 const READER_LANGUAGES = /\b(?:english|french|latin)\b/gi;
 // The declared `data.english` key, a people's English demonym block.
@@ -901,9 +893,6 @@ export function findEarthNames(file, text, names = earthMatcher(), files = pronu
                 /\bRoman(?=\s+(?:word|inventory|spelling|standard|punctuation|letter|text|input|repertoire)\b)/gu,
                 (word) => " ".repeat(word.length),
             );
-        // Blank only the homograph; other Earth references retain their columns.
-        for (const pattern of CONTEXTUAL_HOMOGRAPHS)
-            line = line.replace(pattern, (word) => " ".repeat(word.length));
         const exempt = exemptFile || ANALOG_LINE.test(line);
         const hits = [];
         for (const [re, what, subject] of [

@@ -786,11 +786,11 @@ packageBuild:
         - address: affiliation-grdrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-grimvar
-          reason: The polity states no total population and no land pass has supplied one; the land pass records it.
+          reason: A kin group spread through the kingdom; its people are stated as data.population and it lists no settlements of its own, by the owner's ruling.
         - address: affiliation-grnrtrb
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-hrafanvar
-          reason: The polity states no total population and no land pass has supplied one; the land pass records it.
+          reason: A kin group spread through the kingdom; its people are stated as data.population and it lists no settlements of its own, by the owner's ruling.
         - address: affiliation-hshldrlvnnsh
           reason: The polity states no total population and no land pass has supplied one; the land pass records it.
         - address: affiliation-hwenhatoucnf
