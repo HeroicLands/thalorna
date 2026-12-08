@@ -70,6 +70,27 @@ test("a translation of a name is not a native word", () => {
     assert.equal(run([], "The Council met.").findings.length, 0);
 });
 
+test("a register name that states a kind is not an unexplained word", () => {
+    const { findings } = check(
+        indexed(
+            tree({
+                "lang.md": language([
+                    { name: "Wulfrith", kind: "given" },
+                    { name: "Teyan Jenjai", kind: "place" },
+                    "lurbek",
+                ]),
+                "culture.md": culture([]),
+                "n.md": note("prose", "The Wulfrith crossed the lurbek into Teyan Jenjai."),
+            }),
+        ),
+    );
+    assert.deepEqual(
+        findings.map((f) => f.rule),
+        ["unexplained-word"],
+    );
+    assert.match(findings[0].message, /lurbek/);
+});
+
 test("a word no note uses is not reported", () => {
     assert.equal(run([], "Nothing at all.").findings.length, 0);
 });

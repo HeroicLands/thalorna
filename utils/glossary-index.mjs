@@ -234,7 +234,8 @@ const ownerOf = (record) => canonicalKey(record.package, "note", record.type, re
 
 /**
  * Each language note's native words: the `data.register` names whose `tongue`
- * is a tag the note owns.
+ * is a tag the note owns. An entry that states a `kind` is a proper name, not a
+ * term, and is left out.
  *
  * @param {Array<Record<string, any>>} records From {@link readIndex}.
  * @param {string} [contentPackage]
@@ -256,7 +257,9 @@ export function nativeWords(records, contentPackage) {
         );
         const words = [];
         for (const entry of Array.isArray(record.data?.register) ? record.data.register : []) {
-            if (typeof entry?.name === "string" && own.has(entry.tongue)) words.push(entry.name);
+            if (typeof entry?.name !== "string" || !own.has(entry.tongue)) continue;
+            if (typeof entry.kind === "string" && entry.kind !== "") continue;
+            words.push(entry.name);
         }
         result.set(address, { file: sourceOf(record), words });
     }

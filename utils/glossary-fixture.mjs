@@ -68,7 +68,8 @@ export const indexed = (root) => ({
  * The language note of the fixture tree, the note of the code `demo`,
  * registering the given native words.
  *
- * @param {string[]} words The native words of its register.
+ * @param {Array<string | {name: string, kind?: string}>} words The native words of
+ *   its register, each a name or an entry.
  * @param {{words?: object[], grammar?: object, family?: string}} [dictionary]
  *   Its `data.words`, its `data.grammar`, and the shortcode of its parent
  *   language.
@@ -82,7 +83,11 @@ export function language(words, { words: dictionary, grammar, family } = {}) {
         data: {
             tongues: [{ tag: "demo", meaning: "a Demo name", language: "skill-demolng" }],
             register: [
-                ...words.map((name) => ({ name, tongue: "demo" })),
+                ...words.map((word) =>
+                    typeof word === "string" ?
+                        { name: word, tongue: "demo" }
+                    :   { tongue: "demo", ...word },
+                ),
                 { name: "Council", tongue: "translation" },
             ],
             ...(dictionary ? { words: dictionary } : {}),
