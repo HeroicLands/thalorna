@@ -6962,6 +6962,7 @@ data:
     - {name: The Legion Fort, tongue: gloss, built: [oroqid], gloss: "camp: the Vilérian fort"}
     - name: Bolid
       tongue: sowides
+      kind: place
       built: [bolid]
       gloss: "tower: the buried tower city of the western margin"
     - name: The Buried Tower City
@@ -6977,9 +6978,9 @@ data:
     - {name: Kenodur, tongue: sowides, kind: byname, built: [kenod, -ur]}
     - {name: Koserur, tongue: sowides, kind: byname, built: [koser, -ur]}
     - {name: The Calling at Vomek, tongue: gloss, built: [vomekoqod]}
-    - {name: Vomekoqod, tongue: sowides, built: [vomek, oqod]}
+    - {name: Vomekoqod, tongue: sowides, kind: work, built: [vomek, oqod]}
     - {name: The Buried Water, tongue: gloss, built: [uruvolkuyad]}
-    - {name: Uruvolkuyad, tongue: sowides, built: [uruvol, kuyad]}
+    - {name: Uruvolkuyad, tongue: sowides, kind: work, built: [uruvol, kuyad]}
     - {name: Bulachsovid, tongue: sowides, kind: given, built: [bulach, sovid]}
     - {name: Yovakur, tongue: sowides, kind: byname, built: [yovaq, -ur]}
     - {name: Bulachsovid Yovakur, tongue: gloss, built: [Bulachsovid, Yovakur]}
@@ -7014,11 +7015,11 @@ data:
     - {name: Numaqyitboq Koserur, tongue: gloss, built: [Numaqyitboq, koserur]}
     - {name: Atazghakhiq, tongue: sowides, kind: given, built: [ataz, ghakhiq]}
     - {name: Atazghakhiq Koserur, tongue: gloss, built: [Atazghakhiq, koserur]}
-    - {name: Savaghkenod, tongue: sowides, built: [savagh, kenod]}
+    - {name: Savaghkenod, tongue: sowides, kind: given, built: [savagh, kenod]}
     - {name: Savaghkenod Koserur, tongue: gloss, built: [Savaghkenod, koserur]}
-    - {name: Khuvanyemok, tongue: sowides, built: [khuvan, yemok]}
+    - {name: Khuvanyemok, tongue: sowides, kind: given, built: [khuvan, yemok]}
     - {name: Khuvanyemok Koserur, tongue: gloss, built: [Khuvanyemok, koserur]}
-    - {name: Tijodbeyuk, tongue: sowides, built: [tijod, beyuk]}
+    - {name: Tijodbeyuk, tongue: sowides, kind: given, built: [tijod, beyuk]}
     - {name: Tijodbeyuk Koserur, tongue: gloss, built: [Tijodbeyuk, koserur]}
     - {name: Kodujibun, tongue: sowides, kind: given, built: [kodu, jibun]}
     - {name: Kodujibun Qibudur, tongue: gloss, built: [Kodujibun, qibudur]}
@@ -7132,10 +7133,12 @@ data:
     - {name: Jozul, tongue: sowides, kind: place, built: [jozul]}
     - name: Evurakhaq
       tongue: sowides
+      kind: deity
       built: [evur, akhaq]
       gloss: "the sky-father of the Open Sky"
     - name: Jonkhiqekon
       tongue: sowides
+      kind: deity
       built: [jonkhiq, ekon]
       gloss: "the earth-mother of the Open Sky"
     - {name: Budaq, tongue: sowides, built: [budaq], gloss: "vulture: the road-vulture"}

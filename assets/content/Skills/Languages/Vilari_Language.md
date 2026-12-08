@@ -9344,16 +9344,16 @@ data:
     - {name: Tholmaros Kalmethis, tongue: vylari, kind: given}
     - {name: Varokh, tongue: vylari}
     - {name: Yalzeme, tongue: vylari, kind: given}
-    - {name: Yalzizon, tongue: vylari}
+    - {name: Yalzizon, tongue: vylari, kind: given}
     - {name: Nizelar, tongue: vylari, kind: given}
-    - {name: Taruzelia, tongue: vylari}
-    - {name: Vilari, tongue: vylari}
-    - {name: Karzen Ethlos Urzelthos, tongue: vylari}
-    - {name: Felzen Hiltheren, tongue: vylari}
-    - {name: Karsan Soldan Korvan, tongue: vylari}
-    - {name: Pelsan Hilvan, tongue: vylari}
+    - {name: Taruzelia, tongue: vylari, kind: place}
+    - {name: Vilari, tongue: vylari, kind: people}
+    - {name: Karzen Ethlos Urzelthos, tongue: vylari, kind: body}
+    - {name: Felzen Hiltheren, tongue: vylari, kind: body}
+    - {name: Karsan Soldan Korvan, tongue: vylari, kind: body}
+    - {name: Pelsan Hilvan, tongue: vylari, kind: body}
     - {name: Kervaron, tongue: vylari, kind: place}
-    - {name: Thordimalon, tongue: vylari}
+    - {name: Thordimalon, tongue: vylari, kind: body}
     - {name: Revothar Baremzator, tongue: vylari, kind: given}
     - {name: The Order, tongue: translation}
     - {name: The Arcane Order, tongue: translation}
@@ -9371,7 +9371,7 @@ data:
     - {name: Student, tongue: translation}
     - {name: Scholar, tongue: translation}
     - {name: Senior Scholar, tongue: translation}
-    - {name: Pelthralon, tongue: vylari}
+    - {name: Pelthralon, tongue: vylari, kind: body}
     - {name: Magistrates of the Wards, tongue: translation}
     - {name: Struck from the Roll, tongue: translation}
     - {name: Ward Clerk, tongue: translation}
@@ -9379,9 +9379,9 @@ data:
     - {name: Peltros, tongue: vylari}
     - {name: Keeper of the Weights, tongue: translation}
     - {name: Clerk of the Roll, tongue: translation}
-    - {name: The Tarmeks Orzan, tongue: vylari}
+    - {name: The Tarmeks Orzan, tongue: vylari, kind: body}
     - {name: The Imperial Treasury, tongue: translation}
-    - {name: The Tarmeks, tongue: vylari}
+    - {name: The Tarmeks, tongue: vylari, kind: body}
     - {name: Dismissed, tongue: translation}
     - {name: Rozimos, tongue: vylari}
     - {name: Theronos, tongue: vylari}
@@ -9392,7 +9392,7 @@ data:
     - {name: Orsan of Treasury Operations, tongue: translation}
     - {name: Orsan of the Scrip, tongue: translation}
     - {name: Orsan of the Strongroom, tongue: translation}
-    - {name: The Danvar, tongue: vylari}
+    - {name: The Danvar, tongue: vylari, kind: body}
     - {name: The Bankers' Guild, tongue: translation}
     - {name: The Moneylenders' Guild, tongue: translation}
     - {name: Expelled, tongue: translation}
@@ -9401,14 +9401,14 @@ data:
     - {name: Great House, tongue: translation}
     - {name: Danvor Maldor, tongue: vylari}
     - {name: Danvel, tongue: vylari}
-    - {name: The Tolvan, tongue: vylari}
+    - {name: The Tolvan, tongue: vylari, kind: body}
     - {name: The Fiscal Court, tongue: translation}
     - {name: The Imperial Tax Court, tongue: translation}
     - {name: Karvan, tongue: vylari}
     - {name: Kurthalos, tongue: vylari}
     - {name: Talkor, tongue: vylari}
     - {name: Holrozimos of the Tolvan, tongue: translation}
-    - {name: Verdan Orzara, tongue: vylari}
+    - {name: Verdan Orzara, tongue: vylari, kind: body}
     - {name: Orzara Courts, tongue: translation}
     - {name: Sentor, tongue: vylari}
     - {name: Veramus, tongue: vylari}
@@ -9417,7 +9417,7 @@ data:
     - {name: Veramus of the Grain, tongue: translation}
     - {name: Veramus of Works and Waters, tongue: translation}
     - {name: Veramus of the Rolls, tongue: translation}
-    - {name: Seldan, tongue: vylari}
+    - {name: Seldan, tongue: vylari, kind: body}
     - {name: The Vilérian Senate, tongue: translation}
     - {name: The Senate, tongue: translation}
     - {name: Ankren, tongue: vylari}
@@ -9432,7 +9432,7 @@ data:
     - {name: Bahvar, tongue: other:dunhari}
     - {name: Vazder, tongue: other:dunhari}
     - {name: Voice of the Quarter, tongue: translation}
-    - {name: The Tevran Maldor, tongue: vylari}
+    - {name: The Tevran Maldor, tongue: vylari, kind: body}
     - {name: Great College of Guilds, tongue: translation}
     - {name: Revoked, tongue: translation}
     - {name: Apprentice, tongue: translation}
@@ -9440,7 +9440,7 @@ data:
     - {name: Kelros, tongue: vylari}
     - {name: Tevraks, tongue: vylari}
     - {name: Tarkelos of the Tevran, tongue: translation}
-    - {name: The Sorvan, tongue: vylari}
+    - {name: The Sorvan, tongue: vylari, kind: body}
     - {name: The Imperial Guard, tongue: translation}
     - {name: Lieutenant, tongue: translation}
     - {name: Captain, tongue: translation}
@@ -9553,7 +9553,7 @@ data:
     - {name: Zenothen Linthimis, tongue: vylari, kind: given}
     - {name: Seamen's Guild of Elissara, tongue: translation}
     - {name: The Seamen's Guild, tongue: translation}
-    - {name: The Korvela, tongue: vylari, built: [korvela]}
+    - {name: The Korvela, tongue: vylari, kind: body, built: [korvela]}
     - {name: Hand, tongue: translation}
     - {name: Korvelos, tongue: vylari, built: ["korvel-", "-os"]}
     - {name: Marker, tongue: translation}
@@ -9600,11 +9600,11 @@ data:
     - {name: Kalmethandi, tongue: vylari, built: [kalmeth-, -andi]}
     - {name: Zunelandi, tongue: vylari, built: [zunel-, -andi]}
     - {name: Kalpezandi, tongue: vylari, built: [kalpez-, -andi]}
-    - {name: Zunelas, tongue: vylari, built: [zunel-, -as]}
-    - {name: Pozeras, tongue: vylari, built: [pozer-, -as]}
-    - {name: Marendas, tongue: vylari, built: [marend-, -as]}
-    - {name: Brazemas, tongue: vylari, built: [brazem-, -as]}
-    - {name: Lizelas, tongue: vylari, built: [lizel-, -as]}
+    - {name: Zunelas, tongue: vylari, kind: deity, built: [zunel-, -as]}
+    - {name: Pozeras, tongue: vylari, kind: deity, built: [pozer-, -as]}
+    - {name: Marendas, tongue: vylari, kind: deity, built: [marend-, -as]}
+    - {name: Brazemas, tongue: vylari, kind: deity, built: [brazem-, -as]}
+    - {name: Lizelas, tongue: vylari, kind: deity, built: [lizel-, -as]}
     - {name: Newday, tongue: translation}
     - {name: Tillday, tongue: translation}
     - {name: Growday, tongue: translation}
@@ -9765,9 +9765,9 @@ data:
     - {name: Vilari Language, tongue: translation}
     - {name: Vilari, tongue: translation}
     - {name: Semaron Script, tongue: translation}
-    - {name: Semaron, tongue: vylari}
+    - {name: Semaron, tongue: vylari, kind: people}
     - {name: Tharavarkon Script, tongue: translation}
-    - {name: Tharavarkon, tongue: vylari}
+    - {name: Tharavarkon, tongue: vylari, kind: people}
     - {name: The Fenced Ground, tongue: translation}
     - {name: The Therona Ground, tongue: translation}
     - {name: The Bare Field, tongue: translation}
@@ -9804,7 +9804,7 @@ data:
     - {name: The Broken Succession, tongue: translation}
     - {name: The Three Orzoi, tongue: translation}
     - {name: The Battle of Olkassa, tongue: translation}
-    - {name: Olkassa, tongue: vylari}
+    - {name: Olkassa, tongue: vylari, kind: place}
     - {name: The Field of Both Eagles, tongue: translation}
     - {name: The Blood-field of Olkassa, tongue: translation}
     - {name: The Great Burning, tongue: translation}
@@ -9821,7 +9821,7 @@ data:
     - {name: Adherent, tongue: translation}
     - {name: Anathema, tongue: translation}
     - {name: Ardin, tongue: vylari}
-    - {name: Iltheron, tongue: vylari}
+    - {name: Iltheron, tongue: vylari, kind: body}
     - {name: Varthas, tongue: vylari, built: [varth-, -as]}
     - {name: Dolveras, tongue: vylari, built: [dolver-, -as]}
     - {name: Tavemas, tongue: vylari, built: [tavem-, -as]}
@@ -9846,7 +9846,7 @@ data:
     - {name: Initiate, tongue: translation}
     - {name: Keeper of the Grimoires, tongue: translation}
     - {name: Keeper of the Tradition, tongue: translation}
-    - {name: Kentra, tongue: vylari}
+    - {name: Kentra, tongue: vylari, kind: body}
     - {name: Marendos, tongue: vylari}
     - {name: Master Scribe, tongue: translation}
     - {name: Master of the Art, tongue: translation}
@@ -9854,7 +9854,7 @@ data:
     - {name: Lorezos, tongue: vylari}
     - {name: Probationer, tongue: translation}
     - {name: Sekeros, tongue: vylari}
-    - {name: Sekran, tongue: vylari}
+    - {name: Sekran, tongue: vylari, kind: body}
     - {name: The Arcane Inquisition, tongue: translation}
     - {name: Holsekeros, tongue: vylari, built: [hol-, sekeros]}
     - {name: Notary, tongue: translation}
@@ -9862,7 +9862,7 @@ data:
     - {name: Keeper of the Office, tongue: translation}
     - {name: Warden of the Inner Keep, tongue: translation}
     - {name: Kelthalon, tongue: vylari, built: [kelth-, -alon]}
-    - {name: Kandral, tongue: vylari}
+    - {name: Kandral, tongue: vylari, kind: body}
     - {name: The Arcane Magistracy, tongue: translation}
     - {name: Struck Off, tongue: translation}
     - {name: Registered, tongue: translation}
@@ -9879,7 +9879,7 @@ data:
     - {name: The Centred, tongue: translation}
     - {name: The Guild of Imperial Letters, tongue: translation}
     - {name: The Imperial Scribal Guild, tongue: translation}
-    - {name: The Thizaron, tongue: vylari}
+    - {name: The Thizaron, tongue: vylari, kind: body}
     - {name: The Six Ways, tongue: translation}
     - {name: The Vilérian Scribal Guild, tongue: translation}
     - {name: Viléria Adventurer's Guide, tongue: translation}
@@ -9924,7 +9924,7 @@ data:
     - {name: Torvel, tongue: vylari, kind: place}
     - {name: Mernel, tongue: vylari, kind: place}
     - {name: Nerval, tongue: vylari, kind: place}
-    - {name: The Tevran, tongue: vylari}
+    - {name: The Tevran, tongue: vylari, kind: body}
     - {name: Banar, tongue: vylari}
     - {name: Devran, tongue: vylari}
     - {name: Sarnor, tongue: vylari}
@@ -9946,7 +9946,7 @@ data:
     - {name: Volsarnor, tongue: vylari}
     - {name: Volsar, tongue: vylari}
     - {name: Sentan, tongue: vylari}
-    - {name: Sarnal, tongue: vylari}
+    - {name: Sarnal, tongue: vylari, kind: body}
     - {name: Volgel, tongue: vylari}
     - {name: Tramar, tongue: vylari}
     - {name: Tramor, tongue: vylari}
@@ -10040,22 +10040,25 @@ data:
     - {name: Blazewarden Sirethos, tongue: translation}
     - {name: Hamsarnor, tongue: vylari}
     - {name: Rozimoi, tongue: vylari}
-    - {name: Thizarlambizon, tongue: vylari}
-    - {name: Tavemyenthamis, tongue: vylari}
-    - {name: Elztholmeza, tongue: vylari}
-    - {name: Zargelza, tongue: vylari}
-    - {name: Zulen Hidalis, tongue: vylari}
-    - {name: Zulen Neumenos, tongue: vylari}
-    - {name: Zulen Fisera, tongue: vylari}
-    - {name: Zulen Pirethos, tongue: vylari}
-    - {name: Zulen Sideris, tongue: vylari}
-    - {name: Zulen Zefaris, tongue: vylari}
+    - {name: Thizarlambizon, tongue: vylari, kind: body}
+    - {name: Tavemyenthamis, tongue: vylari, kind: body}
+    - {name: Elztholmeza, tongue: vylari, kind: body}
+    - {name: Zargelza, tongue: vylari, kind: body}
+    - {name: Zulen Hidalis, tongue: vylari, kind: body}
+    - {name: Zulen Neumenos, tongue: vylari, kind: body}
+    - {name: Zulen Fisera, tongue: vylari, kind: body}
+    - {name: Zulen Pirethos, tongue: vylari, kind: body}
+    - {name: Zulen Sideris, tongue: vylari, kind: body}
+    - {name: Zulen Zefaris, tongue: vylari, kind: body}
     - {name: Vilarpolthamis, tongue: vylari, kind: place, built: ["vilar-", polthamis]}
     - {name: Velmiros, tongue: vylari, kind: place, built: [velmiros]}
     - {name: Veldis, tongue: vylari, kind: byname, built: ["veld-", "-is"]}
-    - {name: Melvaris Thradinis, tongue: vylari, built: [melvar, "-is", "thradin-", "-is"]}
-    - {name: Peleris, tongue: vylari, built: ["peler-", "-is"]}
-    - {name: Thauris, tongue: vylari, built: ["thaur-", "-is"]}
+    - name: Melvaris Thradinis
+      tongue: vylari
+      kind: byname
+      built: [melvar, "-is", "thradin-", "-is"]
+    - {name: Peleris, tongue: vylari, kind: byname, built: ["peler-", "-is"]}
+    - {name: Thauris, tongue: vylari, kind: byname, built: ["thaur-", "-is"]}
     - {name: Ulmerkazthos, tongue: vylari, kind: place, built: ["ulmer-", kazthos]}
     - {name: Ankela Nebralandis, tongue: vylari, kind: given}
     - {name: High Hand Ankela, tongue: translation}
@@ -10070,13 +10073,13 @@ data:
     - {name: Heights, tongue: translation}
     - {name: Warrens, tongue: translation}
     - {name: Outskirts, tongue: translation}
-    - {name: Anthrima, tongue: vylari, built: ["an-", thrima]}
+    - {name: Anthrima, tongue: vylari, kind: place, built: ["an-", thrima]}
     - {name: The Smoke, tongue: translation}
-    - {name: Karvuma, tongue: vylari, built: [karvuma]}
+    - {name: Karvuma, tongue: vylari, kind: place, built: [karvuma]}
     - {name: The Steel Town, tongue: translation}
     - {name: Thalbezara, tongue: vylari, kind: place, built: ["thalbez-", "-ara"]}
     - {name: The Steel Guild, tongue: translation}
-    - {name: Thalbezalon, tongue: vylari, built: ["thalbez-", "-alon"]}
+    - {name: Thalbezalon, tongue: vylari, kind: body, built: ["thalbez-", "-alon"]}
     - {name: Solkimos, tongue: vylari, kind: given}
     - {name: Lusar Solkimos, tongue: vylari, kind: given}
     - {name: The Lusar, tongue: translation}
@@ -10093,7 +10096,7 @@ data:
     - {name: Silkara, tongue: vylari, built: [silkar-, -a]}
     - {name: Kermandar, tongue: vylari, built: [kerm-, -andar]}
     - {name: Holthorgila, tongue: vylari, built: [hol-, thorgila]}
-    - {name: Ólvenia, tongue: vylari}
+    - {name: Ólvenia, tongue: vylari, kind: deity}
     - {name: Bruthekara, tongue: vylari, built: ["bruthek-", "-ara"], gloss: bridge town}
     - {name: Venthelara, tongue: vylari, built: ["venthel-", "-ara"], gloss: laurel town}
     - {name: Linthimara, tongue: vylari, built: ["linthim-", "-ara"], gloss: spring town}

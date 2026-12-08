@@ -58,6 +58,16 @@ data:
       definition: "The Master of Wayfaring, nominal head of the faith of Pozeras, who keeps its maps and route lore rather than commanding its priests"
     - name: "Tramor"
       definition: "A Keeper of Roads: an ordained priest of the faith of Pozeras, stationed at a way-shrine or crossing; pl. Tramori"
+    - name: "Sarnaks"
+      definition: "The head of a single faith, whose authority ends at that faith's bounds; a faith names its own by setting the stem of its domain before the word, as in Volsarnor and Bravsarnor, and the reigning Orzas is Sarnaks Maldor of the Imperial Cult"
+    - name: "Thizarlambizon"
+      definition: "The Order of the Sealed Word, the sworn knights of Árdavon who enforce binding oaths and contracts where civil law fails; the word means the sealed word, a word held under oath"
+    - name: "Tavemyenthamis"
+      definition: "Two faces, a face turned both ways; and the Twinblade Order, the knightly guardians of thresholds whose paired blades stand for Árdavon's two faces"
+    - name: "Elztholmeza"
+      definition: "The Order of the Ashen Vow, the sworn purifier-knights of the faith of the Black Flame; the word means an ashen vow, a vow sworn in ash"
+    - name: "Zargelza"
+      definition: "The Iron Cinder, a small strike order of the faith of the Black Flame; the word means an iron cinder, a brand of iron and ash"
   appearanceProfile:
     frame: {medium: 50, light: 26, heavy: 22, massive: 2}
     eye_color: {brown: 22, green: 20, hazel: 16, blue: 12, grey: 12, dark_brown: 10, amber: 7}
