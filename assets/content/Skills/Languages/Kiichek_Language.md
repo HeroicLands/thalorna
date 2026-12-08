@@ -4120,7 +4120,7 @@ Vowels rarely diphthongize; each vowel sound stands alone. This clarity aids com
 
 ### Stress and Prosody
 
-Stress typically falls on the second-to-last syllable unless marked otherwise. Ceremonial speech may rise at phrase boundaries, while everyday speech is flatter. This is performance and context, not a lexical tone system: a pitch change does not create another word, and ordinary transcription needs no pitch marks. The canonical names write their short vowels with a grave, as [[doc-prnncthlrn|Pronouncing Thalorna]] does: **Kì'ì'chek** /kɪʔˈɪʔtʃɛk/ is kih–'IH–'chek, and **Kì'ìch'chik** /kɪʔˈɪtʃʔtʃik/ is kih–'ICH–'cheek. Both have three syllables, second-syllable stress and two separately sounded catches. K and CH remain ordinary consonants.
+Stress typically falls on the second-to-last syllable unless marked otherwise. Ceremonial speech may rise at phrase boundaries, while everyday speech is flatter. This is performance and context, not a lexical tone system: a pitch change does not create another word, and ordinary transcription needs no pitch marks. The canonical names write their short vowels with a grave, as [[doc-prnncthlrn|Pronouncing Thalorna]] does: **Kì'ì'chek** [/kɪʔˈɪʔtʃɛk/]{.ipa} is kih–'IH–'chek, and **Kì'ìch'chik** [/kɪʔˈɪtʃʔtʃik/]{.ipa} is kih–'ICH–'cheek. Both have three syllables, second-syllable stress and two separately sounded catches. K and CH remain ordinary consonants.
 
 ### Distinctive Phonetic Patterns
 
