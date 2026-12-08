@@ -60,7 +60,7 @@ The lords of the enclave include [[being-ilevattislmrnt|Ilevatti Solmerinto]]. A
 
 The hunting has failed across the range of the tribe of Canopy Foragers, the Yesoma, nearest the tract's eastern edge, and the men of its bands have sung the forest awake every night for more than a month. The hearths hear the singing, and they have not agreed on an answer.
 
-The hearths are divided three ways. Ilevatti Solmerinto would have the tract's game drift out past the edge, which the forest does when the hearths ask it, and feed the tribe without its ever knowing why. Kinsavo Tolkunto would let the bands in to hunt. Lonkula Lapurinto holds the old restraint: what was not done to the Senali, the Senali do not do, and the tribe is left to its own forest. The Solmerinno says nothing at the edge until the hearths agree, and nothing changes there.
+The hearths are divided three ways. Ilevatti Solmerinto would have the game drift out past the edge, which the forest does when the hearths ask it, and feed the tribe without its ever knowing why. Kinsavo Tolkunto would let the bands in to hunt. Lonkula Lapurinto holds the old restraint: what was not done to the Senali, the Senali do not do, and the tribe is left to its own forest. The Solmerinno says nothing at the edge until the hearths agree, and nothing changes there.
 
 :::secret
 Kinsavo would walk the bands out again before they reach the springs.
@@ -79,7 +79,7 @@ Walls and armies do not protect the enclave. The tract does: the bending trails 
 ## The Tract {#holdings}
 
 [[place-benttrails|The Bent Trails]]
-: the tract of old forest between the great rivers, about two days across, where the smell of rain rises on the wind out of its heart.
+: the tract of old forest between the great rivers, about two days across, where the smell of rain rises on the wind out of it.
 
 ## History {#history}
 

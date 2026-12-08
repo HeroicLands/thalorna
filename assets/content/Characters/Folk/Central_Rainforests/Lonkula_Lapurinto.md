@@ -40,11 +40,19 @@ Lonkula Lapurinto is a woman of 1,800 years who stands 6' tall and is of light b
 
 **Age 1,800. Keeper of the Springs. Wants the old restraint kept and the tribe left to its own forest.**
 
-Lonkula Lapurinto is a member of the [[affiliation-nclvslmrst|Enclave of Solmeristo]] who keeps the springs at the heart of the tract, which keep the ground wet through the dry season and give the wind out of the tract its smell of rain. Her hearth is Lapurinto, the hearth of running water.
+Lonkula Lapurinto is a member of the [[affiliation-nclvslmrst|Enclave of Solmeristo]] who keeps the springs of the tract. Her hearth is Lapurinto, the hearth of running water.
+
+:::secret
+The springs lie at the heart of the tract. They keep the ground wet through the dry season and give the wind out of the tract its smell of rain.
+:::
 
 ## Background
 
-Lonkula has kept the springs for most of her life, for a thousand years of it beside [[being-tellakilahmmrnt|Tellakila Hummarinto]], who is now the Solmerinno. She knows every seep and pool of the heart of the tract, and the old trees of the tract draw on water she has kept.
+Lonkula has kept the springs for most of her life, for a thousand years of it beside [[being-tellakilahmmrnt|Tellakila Hummarinto]], who is now the Solmerinno. She knows every seep and pool of them.
+
+:::secret
+The old trees at the heart of the tract, where the hearths are grown, draw on water she has kept.
+:::
 
 She holds the oldest custom of restraint, which [[lore-ellevirsa|Guest-Right]] gives as the saying of the first council: what was not done to the Senali, the Senali do not do. The tribe's hunger is the forest's own, and she argues at every hearth that the tract that never fed the tribe before has no business feeding it now.
 

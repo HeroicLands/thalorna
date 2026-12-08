@@ -3,7 +3,7 @@ shortcode: ilevattislmrnt
 name: {full: Ilevatti Solmerinto}
 type: being
 subType: npc
-description: "A lord of the Senali enclave of Solmeristo, quick to act and slow to forgive delay, who argues at every hearth that the tract's game should drift out and feed the hungry tribe at the eastern edge."
+description: "A lord of the Senali enclave of Solmeristo, quick to act and slow to forgive delay, who argues at every hearth that the game should drift out and feed the hungry tribe at the eastern edge."
 tags: []
 data:
   icon: icon-person
@@ -47,7 +47,11 @@ Ilevatti Solmerinto is a lord of the [[affiliation-nclvslmrst|Enclave of Solmeri
 
 ## Background
 
-Ilevatti was born in the tract. He hunted its game for most of his life and learned how the forest answers when the hearths ask it, so that a herd of duikers drifts toward the hearths in a lean month and away again when it has fed them. The hearths raised him a lord for the hunting, which kept every hearth fed through a run of dry years without thinning the tract.
+Ilevatti was born in the tract. He learned how the forest answers when the hearths ask it, so that a herd of duikers drifts toward the hearths in a lean month and away again when it has fed them. The hearths raised him a lord for that skill.
+
+:::secret
+He hunted the tract's own game for most of his life, and hunted it sparingly. His hunting kept every hearth fed through a run of dry years without thinning the tract.
+:::
 
 He argues at every hearth that the game should drift out past the eastern edge into the range of the hungry tribe of [[lore-yesomaclt|Canopy Foragers]], the Yesoma, that sings there. The forest does it when the hearths ask, the tribe never needs to know why, and he holds that leaving a people hungry beside plenty is a harm done, whatever the custom calls it.
 
@@ -63,7 +67,7 @@ He wants the tribe at the eastern edge fed, quietly and soon.
 
 ### Strengths
 
-He knows the tract's game better than any hearth of Solmeristo, and he can move a herd through the trees without being seen by it.
+He knows the game between the rivers better than any hearth of Solmeristo, and he can move a herd through the trees without being seen by it.
 
 ### Weaknesses
 

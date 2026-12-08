@@ -50,7 +50,7 @@ A band that walks in over the eastern edge and comes out at dusk where it went i
 
 Kinsavo is among the youngest of Solmeristo's hearths. He learned the edge from the keeper before him and has kept it for a century. Every night for a month he has lain in the trees above the nearest camp of the [[lore-yesomaclt|Canopy Foragers]], the Yesoma, and listened to the men of its bands sing the forest awake until near dawn.
 
-He argues at the hearths that the bands should be let in to hunt the tract's plentiful game.
+He argues at the hearths that the bands should be let in to hunt.
 
 :::secret
 He would have the bands walked out again before they reach the springs. A band that hunts and goes home fed, he says, has lost nothing and learned nothing, and the restraint is kept in every way that counts.
