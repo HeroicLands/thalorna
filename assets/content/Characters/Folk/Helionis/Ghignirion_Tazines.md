@@ -84,6 +84,7 @@ The older six of the [[affiliation-ctysttshlns|City-States of Helionis]], who ke
 1. **A seat on the bench.** Ghígnirion wants an envoy's case for a Kostaran seat among the arbiters, and he wants it carried to the Sanctuary by someone the older six listen to. He needs the party to learn which of the six would vote for it, and at what price.
 2. **The year's bread.** The patron families charter the grain ships and the assembly lets the year's grain contract. A late ship puts the price of a loaf in his year's name, and Ghígnirion wants word of every grain ship on the sea lanes before the quays hear it.
 3. **Athletes for the Games.** Kostaros competes at the Games without a voice on the bench, and Ghígnirion wants a victory that the older six cannot ignore. He pays well for an athlete or a trainer who can win one.
+4. **A pass for the seven.** Ghígnirion sends an envoy to the Unpaid Fort to bring its pass to the seven under Kostaros's name, a gift the older six cannot ignore: [[scenario-rprtcrctbshl|A Report Correct to the Last Bushel]]{.show}.
 
 :::secret {title="The arsir's seal"}
 In [[scenario-mptyhldkstrs|The Empty Hold]]{.show}, the arsir is the magistrate who can seal an undertaking that no officer of the city touches the late grain ship before the assembly rules. Ghígnirion is that arsir, and he seals it for any citizen who asks in time, because a bread riot in his year is worse for his seat on the bench than any patron family's anger.

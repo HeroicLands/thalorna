@@ -48,8 +48,10 @@ The commander, [[being-klmthrnrthn|Kalmethar Ronethen]], is old, and his heir wi
 - **The answer.** A reply to the yearly report has arrived, and the commander has not opened it.
 - **The offer.** Each bidder is unwilling to see the other hold the fort, and the commander must answer both before the reply he has not opened tells him what the chancery wants.
 - **The paychest.** The fort's founders left a strongroom, and the commander says that it holds the pay of the years before 619 and that he will not open it until the Empire pays what it owes.
+- **The succession.** The commander falls at the morning parade, the spring report goes missing from the rider's satchel, and both envoys wait for an answer: [[scenario-rprtcrctbshl|A Report Correct to the Last Bushel]]{.show}.
 
 ## See Also {#see-also}
 
 - [[lore-crownssettle|The Settlement of the Crowns]]—the settlement that left the commissions unpaid
 - [[place-heladrgn|Hellád Region]]
+- [[scenario-rprtcrctbshl|A Report Correct to the Last Bushel]]{.show}—the commander falls at the spring report, and the one reply the chancery sent lies unopened by his bed

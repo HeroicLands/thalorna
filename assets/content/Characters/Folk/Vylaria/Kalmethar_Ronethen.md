@@ -39,3 +39,4 @@ A traveler seeking shelter, a guide or a hearing comes before him at the morning
 ## Hook
 
 - **The report.** Kalmethar hires a party to accompany the spring report to Orzara and bring back a chancery answer. The commission's unpaid age makes it easy to misfile and hard to refuse outright.
+- **The fall.** Kalmethar falls at the morning parade on the day the spring report is read, with two envoys at his table and his heir's condition unmet: [[scenario-rprtcrctbshl|A Report Correct to the Last Bushel]]{.show}.
