@@ -5921,7 +5921,6 @@ data:
     - {name: Oreinikot, tongue: byzarian, built: [orein-, -íkot]}
     - {name: Overseer Karvashena Halikot, tongue: translation}
     - {name: Fisera, tongue: helonic, built: [fisera]}
-    - {name: Epistémion, tongue: helonic, kind: body, built: [plum, epistémion]}
     - {name: Paraklavos, tongue: byzarian}
     - {name: Parzhelion Trividek, tongue: byzarian}
     - {name: Patriarch Adhélimis Ghotones, tongue: translation}

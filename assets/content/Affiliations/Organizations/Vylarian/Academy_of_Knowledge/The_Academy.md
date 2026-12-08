@@ -47,7 +47,7 @@ sohl: {system: {commonSkills: []}}
 
 ## Overview
 
-_**Epistémion** is the Helonik word for a university, "the place of all knowledge"; in plain words it is the Academy of Knowledge._
+_**Epistémion** is the Helonik word for a university, "the place of knowledge"; in plain words it is the Academy of Knowledge._
 
 A lecturer of the [[affiliation-cllgofethcs|College of Ethics]], asked what the Epistémion is, goes to the gate of a chapterhouse and points at the sign. "That is the seal of the oldest scholarly body in the west. It teaches law, logic, language and natural philosophy, and a farmer's son can learn his letters under it. Now ask me who pays for the roof, who appoints the head of the house, and whose students are quietly counted for a talent the Order wants. My college refused its seal to the charter that made the Order, and the seal is on the door anyway."
 

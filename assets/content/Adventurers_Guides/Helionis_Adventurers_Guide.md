@@ -92,7 +92,7 @@ The [[affiliation-mystrshlns|Mysteries of Helionis]] are a distinctly Helionite 
 
 ## The Academies and the Order
 
-Every city-state has its academies, gymnasia and theaters, and the great academies draw students from across Ankaris. Mathematics, natural philosophy, rhetoric, medicine, ethics, law and the theory of magic are all taught and argued over in public. Around 400 BF the schools of the city-states joined in the Epistémion—the Epistémion, the place of all knowledge—a federation in which every domain of inquiry stood level with every other. Its College of Arcane Philosophy was one college among many.
+Every city-state has its academies, gymnasia and theaters, and the great academies draw students from across Ankaris. Mathematics, natural philosophy, rhetoric, medicine, ethics, law and the theory of magic are all taught and argued over in public. Around 400 BF the schools of the city-states joined in the Epistémion—the place of knowledge—a federation in which every domain of inquiry stood level with every other. Its College of Arcane Philosophy was one college among many.
 
 When the Republic conquered the cities, the Senate took that college out of the federation in 312 BF and, in 73 BF, chartered it as the Thordimalon (the Arcane Order). The other colleges stayed, diminished but intact, and they are strongest here. Helionites regard the Order as their intellectual offspring: they are proud of the parentage and uneasy about the child.
 
