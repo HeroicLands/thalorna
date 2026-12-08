@@ -7,7 +7,7 @@ data:
   packFolder: languages
   language: aelw
   font: semaron-kuriale
-  accepts: [a-w, y-z, A-W, Y-Z, 0-9, á, é, í, ó, ú, Á, É, Í, Ó, Ú, à, ì, ò, ù, À, Ì, Ò, Ù, ́]
+  accepts: [a-w, y-z, A-W, Y-Z, 0-9, á, é, í, ó, ú, Á, É, Í, Ó, Ú, à, ì, ò, ù, À, Ì, Ò, Ù, ́, "-"]
   vowels: aeiouAEIOUáéíóúÁÉÍÓÚàìòùÀÌÒÙ
   mappings:
     "0": DIGIT_ZERO
@@ -87,6 +87,7 @@ data:
     ng: ENGARIS_MIN
     Ng: ENGARIS_MAJ
     .: POINT
+    "-": COMPOUND_BOUNDARY
     á: [ANKRON_MIN, STRESS]
     é: [ELZA_MIN, STRESS]
     í: [ILTHERA_MIN, STRESS]
@@ -185,7 +186,15 @@ SHORT and then STRESS, in that order. No other grave is accepted.
 
 Possessives are written with -es and no apostrophe, as kìnges. Other elisions
 omit the apostrophe, as or. Compounds are either joined, as kà́ndòllait, or
-separate words, as swiit smelìng. There are no apostrophe or hyphen mappings.
+separate words, as swiit smelìng. There is no apostrophe mapping.
+
+A hyphen in a name, as in Kings-hollow, writes the font's non-printing
+COMPOUND_BOUNDARY mark. Semaron draws no hyphen, so the two parts sit together
+on the page. The mark keeps the letters that meet at the hyphen apart, so they
+never read as one consonant group: Kings-hollow writes s and h rather than
+SHELMORA, Stag-hall g and h rather than GHORMAS, Kold-haa and Nord-haa d and h
+rather than DHANETHE, and Kain-glen and Aiòrn-geit n and g rather than ENGARIS.
+Decoding writes the hyphen again.
 
 ## Punctuation and literal characters
 

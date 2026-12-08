@@ -25,7 +25,6 @@ import { notePath } from "./note-index.mjs";
 const {
     language,
     spelling: own,
-    config,
     ctx,
     encoding,
     codes,
@@ -54,6 +53,7 @@ test("the actual encoding document reads its selected font's glyph codes", () =>
     assert.equal(codes.CATCH, "\u{F0270}");
     assert.equal(codes.STRESS, "\u{E0114}");
     assert.equal(codes.SHORT, "\u{E0116}");
+    assert.equal(codes.COMPOUND_BOUNDARY, "\u{E0117}");
     for (const key of ["map", "name", "codes", "codage"])
         assert(!Object.hasOwn(own.fm.data, key), `${key} is not copied into the encoding note`);
     assert(!Object.hasOwn(language.fm.data, "writtenIn"));
@@ -173,6 +173,33 @@ test("fixed letter groups, case, contextual ny and stress have exact usable glyp
     const short = outlines.glyph(0xe0116);
     assert.equal(short.d, "");
     assert.equal(short.advance, 0);
+});
+
+test("a name's hyphen writes the compound boundary between separate meeting letters", () => {
+    for (const [name, before, after, group] of [
+        ["Kings-hollow", "SIRETHA_MIN", "HARLEN_MIN", "SHELMORA_MIN"],
+        ["Stag-hall", "GULMOS_MIN", "HARLEN_MIN", "GHORMAS_MIN"],
+        ["Kold-haa", "DEKAZU_MIN", "HARLEN_MIN", "DHANETHE_MIN"],
+        ["Nord-haa", "DEKAZU_MIN", "HARLEN_MIN", "DHANETHE_MIN"],
+        ["Kain-glen", "NELAMIS_MIN", "GULMOS_MIN", "ENGARIS_MIN"],
+        ["Aiòrn-geit", "NELAMIS_MIN", "GULMOS_MIN", "ENGARIS_MIN"],
+    ]) {
+        const written = encode(name);
+        assert.deepEqual(written.findings, [], name);
+        const [left, right] = name.split("-");
+        assert.equal(
+            written.text,
+            encodeText(encoding, left) + "\u{E0117}" + encodeText(encoding, right),
+            name,
+        );
+        assert(
+            written.text.includes(codes[before] + "\u{E0117}" + codes[after]),
+            `${name} keeps its meeting letters as separate signs`,
+        );
+        assert(!written.text.includes(codes[group]), `${name} writes no ${group}`);
+        assert.deepEqual(glyphProblems(written.text), [], name);
+        assert.equal(decodeText(encoding, written.text), name);
+    }
 });
 
 test("literal codage uses the selected font's code names", () => {
