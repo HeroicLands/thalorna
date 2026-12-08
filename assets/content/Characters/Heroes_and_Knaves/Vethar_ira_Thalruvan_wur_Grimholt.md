@@ -448,7 +448,7 @@ He is a skilled keeper of oral memory, herbal care and sacred rites, with the re
 
 ## Social
 
-The War Chief and Other Chief are his coequal colleagues. Households support their Shaman as part of the clan's duty; he sells no rite for a fee. He values the grandmother who forced him to speak and the companions whose judgment brought him home. The predatory spirits remain a danger, while careless work on the riverbank is a harm living people can still repair.
+The War Chief and Other Chief are his colleagues on the council, equal to him in the vote. Households support their Shaman as part of the clan's duty; he sells no rite for a fee. He values the grandmother who forced him to speak and the companions whose judgment brought him home. The predatory spirits remain a danger, while careless work on the riverbank is a harm living people can still repair.
 
 ## Plot Hooks
 

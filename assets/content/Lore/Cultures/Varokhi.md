@@ -153,7 +153,7 @@ These consequences remain distinct. Losing an office does not itself erase kinsh
 
 ## Three Seats, No Throne
 
-Each village has three coequal elders: the Shaman, the War Chief and the Other Chief. Each has one vote. The Shaman rules on sacred breaches and spirit taboo. The War Chief directs the war-band and maintains peace and physical safety. The Other Chief hears custom, debts, inheritance and blood payment before witnesses. The Skathár keeps the reckoning where blood or ransom is owed and paid. An agreed settlement names what must be paid; the Other Chief handles its reckoning and the War Chief its enforcement where safety is at issue.
+Each village has three elders: the Shaman, the War Chief and the Other Chief. Each has one vote, and in the vote the three are equal; which seat is the strongest differs from village to village. The Shaman rules on sacred breaches and spirit taboo. The War Chief directs the war-band and maintains peace and physical safety. The Other Chief hears custom, debts, inheritance and blood payment before witnesses. The Skathár keeps the reckoning where blood or ransom is owed and paid. An agreed settlement names what must be paid; the Other Chief handles its reckoning and the War Chief its enforcement where safety is at issue.
 
 A matter crossing those duties goes to the three together. The Shaman may banish a War Chief who acts against the spirits, but acceptance by the other elders and village is a political question. Kindreds can refuse a judgment; the elders' votes alone cannot make a kindred abandon its own. Authority depends on support as well as an office's proper charge.
 
