@@ -6310,7 +6310,7 @@ data:
     - {name: Wongsen Province, tongue: translation}
     - {name: Wonou, tongue: tanvuri, built: [wo, nou], gloss: soldier field}
     - {name: Wouchei, tongue: tanvuri, built: [wou, chei]}
-    - {name: Yanchai Zhau, tongue: tanvuri, kind: byname, built: [yan, chai, zhau]}
+    - {name: Yanchai Zhau, tongue: tanvuri, kind: body, built: [yan, chai, zhau]}
     - {name: Yanzho, tongue: tanvuri, kind: given, built: [yan, zho]}
     - {name: Yolei, tongue: tanvuri, built: [yo, lei]}
     - {name: Youbwi, tongue: tanvuri, built: [you, bwi]}

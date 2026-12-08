@@ -942,7 +942,7 @@ data:
     - {name: Ghalisa Safirides, tongue: bethuan}
     - {name: Ghígnana, tongue: bethuan, kind: given}
     - {name: Oshira, tongue: bethuan, kind: place}
-    - {name: Khalath-Mara, tongue: bethuan, kind: byname}
+    - {name: Khalath-Mara, tongue: bethuan, kind: body}
     - {name: Vilérian, tongue: bethuan, kind: people}
     - {name: Helionite, tongue: helonic}
     - {name: Pelagora, tongue: helonic}

@@ -13126,13 +13126,13 @@ data:
     - {name: The Arrival of the Seven Clans, tongue: translation}
     - {name: humadan, tongue: khazari, kind: place, built: [m-d-n, place]}
     - {name: dagar-kurág, tongue: khazari, built: [d-g-r, k-r-g, compound]}
-    - {name: summág, tongue: khazari, kind: byname, built: [s-m-g, mastery]}
-    - {name: dullák, tongue: khazari, kind: byname, built: [d-l-k, mastery]}
-    - {name: rummák, tongue: khazari, kind: byname, built: [r-m-k, mastery]}
-    - {name: gullád, tongue: khazari, kind: byname, built: [g-l-d, mastery]}
-    - {name: vurrán, tongue: khazari, kind: byname, built: [v-r-n, mastery]}
-    - {name: gurráz, tongue: khazari, kind: byname, built: [g-r-z, mastery]}
-    - {name: lummáv, tongue: khazari, kind: byname, built: [l-m-v, mastery]}
+    - {name: summág, tongue: khazari, kind: body, built: [s-m-g, mastery]}
+    - {name: dullák, tongue: khazari, kind: body, built: [d-l-k, mastery]}
+    - {name: rummák, tongue: khazari, kind: body, built: [r-m-k, mastery]}
+    - {name: gullád, tongue: khazari, kind: body, built: [g-l-d, mastery]}
+    - {name: vurrán, tongue: khazari, kind: body, built: [v-r-n, mastery]}
+    - {name: gurráz, tongue: khazari, kind: body, built: [g-r-z, mastery]}
+    - {name: lummáv, tongue: khazari, kind: body, built: [l-m-v, mastery]}
     - {name: puthakun, tongue: khazari, kind: given, built: [p-th-k, "given name, man"]}
     - {name: The Cutting of Vorgald, tongue: translation}
     - {name: The Khazari Reach Eilwìth, tongue: translation}

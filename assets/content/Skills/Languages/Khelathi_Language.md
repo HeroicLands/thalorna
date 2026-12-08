@@ -8179,7 +8179,7 @@ data:
     - {name: thethi ez gar-qethar, tongue: khelathi, kind: given}
     - {name: zabita ez gar-qethar, tongue: khelathi, kind: given}
     - {name: zapse ez chegu, tongue: khelathi, kind: given}
-    - {name: zu'magetu, tongue: khelathi, kind: byname}
+    - {name: zu'magetu, tongue: khelathi, kind: body}
     - {name: anlagh'el'qar, tongue: khelathi, kind: given}
     - {name: gar-auu, tongue: khelathi}
     - {name: gari, tongue: khelathi, kind: given}
@@ -8218,7 +8218,7 @@ data:
     - {name: zinlegir, tongue: khelathi, kind: given}
     - {name: zinuri, tongue: khelathi, kind: given}
     - {name: zu'amqeletu, tongue: khelathi, kind: byname}
-    - {name: zu'meku, tongue: khelathi, kind: byname}
+    - {name: zu'meku, tongue: khelathi, kind: body}
     - {name: zu-ger, tongue: khelathi, kind: place}
     - {name: amqel-miglet, tongue: khelathi, kind: place}
     - {name: anlagh-zetun, tongue: khelathi, kind: place}

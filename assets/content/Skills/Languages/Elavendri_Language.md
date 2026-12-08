@@ -6885,7 +6885,7 @@ data:
     - {name: Jeldor, tongue: elavendri, kind: given}
     - {name: Derva, tongue: elavendri, kind: given}
     - {name: Sevrel, tongue: elavendri, kind: given}
-    - {name: Hálvireth, tongue: elavendri, kind: byname}
+    - {name: Hálvireth, tongue: elavendri, kind: body}
     - {name: Sílvera, tongue: elavendri, kind: given}
     - {name: Teiren, tongue: elavendri, kind: given}
     - {name: Méldoreth, tongue: elavendri, kind: given}

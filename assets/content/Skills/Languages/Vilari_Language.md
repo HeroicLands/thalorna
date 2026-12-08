@@ -10058,7 +10058,7 @@ data:
       kind: byname
       built: [melvar, "-is", "thradin-", "-is"]
     - {name: Peleris, tongue: vylari, kind: byname, built: ["peler-", "-is"]}
-    - {name: Thauris, tongue: vylari, kind: byname, built: ["thaur-", "-is"]}
+    - {name: Thauris, tongue: vylari, kind: body, built: ["thaur-", "-is"]}
     - {name: Ulmerkazthos, tongue: vylari, kind: place, built: ["ulmer-", kazthos]}
     - {name: Ankela Nebralandis, tongue: vylari, kind: given}
     - {name: High Hand Ankela, tongue: translation}

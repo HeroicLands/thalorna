@@ -6067,7 +6067,7 @@ data:
     - {name: skraldmil, tongue: nordmal, kind: given}
     - {name: dvalgidrok, tongue: nordmal, kind: byname}
     - {name: althendik, tongue: nordmal, kind: byname}
-    - {name: dvarnumak, tongue: nordmal, kind: byname}
+    - {name: dvarnumak, tongue: nordmal, kind: body}
     - {name: skipvin, tongue: nordmal}
     - {name: hvarnvir hvarnumak, tongue: nordmal, kind: given}
     - {name: hvilgthira askeldur, tongue: nordmal, kind: given}
@@ -6088,7 +6088,7 @@ data:
     - {name: hvurnthira, tongue: nordmal, kind: given}
     - {name: dvurnorv stormrót, tongue: nordmal, kind: given}
     - {name: rulthorv kraldumak, tongue: nordmal, kind: given}
-    - {name: hrindumak, tongue: nordmal, kind: byname}
+    - {name: hrindumak, tongue: nordmal, kind: body}
     - {name: hlarthumak, tongue: nordmal}
     - {name: jarnvald, tongue: nordmal, kind: given}
     - {name: ralthann rultharuk, tongue: nordmal, kind: given}
@@ -6157,9 +6157,9 @@ data:
     - {name: hugvin, tongue: nordmal}
     - {name: munvin, tongue: nordmal}
     - {name: gnurthorv, tongue: nordmal, kind: given}
-    - {name: gnurthendik, tongue: nordmal, kind: byname}
+    - {name: gnurthendik, tongue: nordmal, kind: body}
     - {name: gnarthann, tongue: nordmal, kind: given}
-    - {name: dvirnendik, tongue: nordmal, kind: byname}
+    - {name: dvirnendik, tongue: nordmal, kind: body}
     - {name: dvirnorv, tongue: nordmal, kind: given}
     - {name: dvirnselda, tongue: nordmal, kind: given}
     - {name: dvurnthann, tongue: nordmal, kind: given}

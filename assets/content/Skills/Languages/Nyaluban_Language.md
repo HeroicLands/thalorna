@@ -6852,44 +6852,44 @@ data:
       gloss: "a household of Bwelende that went to Lombesa"
     - name: lusiro
       tongue: nyaluban
-      kind: byname
+      kind: body
       gloss: "a household of Bwelende that went to Lombesa"
     - name: bandala
       tongue: nyaluban
-      kind: byname
+      kind: body
       gloss: "a household of Bwelende that went to Ndawelo"
     - name: opala
       tongue: nyaluban
-      kind: byname
+      kind: body
       gloss: "a household of Bwelende that went to Ndawelo"
     - name: mpalude
       tongue: nyaluban
-      kind: byname
+      kind: body
       gloss: "a household of Bwelende that went to Nyelambe"
     - {name: nentoli, tongue: nyaluban, kind: given, gloss: "the griot of Shendala"}
     - name: malazuli
       tongue: nyaluban
-      kind: byname
+      kind: body
       gloss: "a household of Shendala that went to Lombesa"
     - name: komaludi
       tongue: nyaluban
-      kind: byname
+      kind: body
       gloss: "a household of Shendala that went to Lombesa"
     - name: undala
       tongue: nyaluban
-      kind: byname
+      kind: body
       gloss: "a household of Shendala that went to Ndawelo"
     - name: pendala
       tongue: nyaluban
-      kind: byname
+      kind: body
       gloss: "a household of Shendala that went to Nyelambe"
     - name: orindi
       tongue: nyaluban
-      kind: byname
+      kind: body
       gloss: "a household of Shendala that went to Nyelambe"
     - name: talamba
       tongue: nyaluban
-      kind: byname
+      kind: body
       gloss: "a household of Shendala that went to Ndawelo"
   retired:
     - {form: lushey, instead: lushei, why: closing y is not a spelling}

@@ -393,8 +393,8 @@ test("configured Okharik stays Roman and enforces its real wordbook and language
 const ORIGINAL_DIGEST = "8a44d9caa84bc3ac5c0ecbee72e6bc85f713931682bb433dd6af5655337021fe";
 /** Register rows the language note accepts beyond its original register, each exactly once. */
 const approvedRegisterRows = () => [
-    { name: "Dorumbe", tongue: "okharik", kind: "byname" },
-    { name: "Hasembe", tongue: "okharik", kind: "byname" },
+    { name: "Dorumbe", tongue: "okharik", kind: "body" },
+    { name: "Hasembe", tongue: "okharik", kind: "body" },
     { name: "Khandoru", tongue: "okharik", kind: "given" },
     { name: "Kwendo", tongue: "okharik", kind: "place" },
     { name: "Mbarelo", tongue: "okharik", kind: "given" },

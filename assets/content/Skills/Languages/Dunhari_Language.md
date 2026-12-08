@@ -6640,7 +6640,7 @@ data:
       built: [qazram, -avad]
       gloss: the black spring
     - {name: behfard, tongue: dunhari, kind: given}
-    - {name: beluri, tongue: dunhari, kind: byname}
+    - {name: beluri, tongue: dunhari, kind: body}
     - {name: bergoz, tongue: dunhari, kind: given}
     - {name: damoz, tongue: dunhari, kind: given}
     - {name: davuran, tongue: dunhari, kind: given}
@@ -6648,19 +6648,19 @@ data:
     - {name: farumak, tongue: dunhari, kind: byname}
     - {name: firanash, tongue: dunhari, kind: given}
     - {name: gholbara, tongue: dunhari, kind: given}
-    - {name: gildash, tongue: dunhari, kind: byname}
+    - {name: gildash, tongue: dunhari, kind: body}
     - {name: golbara, tongue: dunhari, kind: given}
     - {name: hadushan, tongue: dunhari, kind: given}
     - {name: hurdan, tongue: dunhari, kind: given}
     - {name: kaminah, tongue: dunhari, kind: given}
     - {name: kemudan, tongue: dunhari, kind: given}
-    - {name: khareman, tongue: dunhari, kind: byname}
+    - {name: khareman, tongue: dunhari, kind: body}
     - {name: khozrun, tongue: dunhari, kind: byname}
-    - {name: mushtan, tongue: dunhari, kind: byname}
+    - {name: mushtan, tongue: dunhari, kind: body}
     - {name: nemver, tongue: dunhari, kind: given}
     - {name: nimrash, tongue: dunhari, kind: given}
-    - {name: padeshun, tongue: dunhari, kind: byname}
-    - {name: parkad, tongue: dunhari, kind: byname}
+    - {name: padeshun, tongue: dunhari, kind: body}
+    - {name: parkad, tongue: dunhari, kind: body}
     - {name: parmor, tongue: dunhari, kind: given}
     - {name: pashman, tongue: dunhari, kind: given}
     - {name: pirvand, tongue: dunhari, kind: given}
@@ -6669,10 +6669,10 @@ data:
     - {name: rushak, tongue: dunhari, kind: given}
     - {name: sarnish, tongue: dunhari, kind: given}
     - {name: shandara, tongue: dunhari, kind: given}
-    - {name: shivash, tongue: dunhari, kind: byname}
+    - {name: shivash, tongue: dunhari, kind: body}
     - {name: shurnav, tongue: dunhari, kind: given}
     - {name: siram, tongue: dunhari, kind: given}
-    - {name: sobukan, tongue: dunhari, kind: byname}
+    - {name: sobukan, tongue: dunhari, kind: body}
     - {name: sovidur, tongue: sovidur}
     - {name: tarnav, tongue: dunhari, kind: given}
     - {name: tirsad, tongue: dunhari, kind: given}

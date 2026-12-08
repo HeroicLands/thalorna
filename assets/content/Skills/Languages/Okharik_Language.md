@@ -4780,7 +4780,7 @@ data:
     - {name: Delegate, tongue: translation}
     - {name: Dóngaru Tribe, tongue: translation}
     - {name: Dóngaru Village, tongue: translation}
-    - {name: Dorumbe, tongue: okharik, kind: byname}
+    - {name: Dorumbe, tongue: okharik, kind: body}
     - {name: Elder, tongue: translation}
     - {name: Elder of the Spirit, tongue: translation}
     - {name: Envoy, tongue: translation}
@@ -4788,7 +4788,7 @@ data:
     - {name: Gorombe, tongue: okharik, built: [gorombe]}
     - {name: Gorombe Spirit Power, tongue: translation}
     - {name: Granary-Keeper, tongue: translation}
-    - {name: Hasembe, tongue: okharik, kind: byname}
+    - {name: Hasembe, tongue: okharik, kind: body}
     - {name: High Priest, tongue: translation}
     - {name: Honored One, tongue: translation}
     - {name: Householder, tongue: translation}
@@ -4815,7 +4815,7 @@ data:
     - {name: Kwendelo Nkaring, tongue: okharik, built: [kwend-, -elo, nkaru, -ing]}
     - {name: Kwendo, tongue: okharik, kind: place}
     - {name: Licensee, tongue: translation}
-    - {name: Magara, tongue: okharik, kind: byname}
+    - {name: Magara, tongue: okharik, kind: body}
     - {name: Magara Tribe, tongue: translation}
     - {name: Magara Village, tongue: translation}
     - {name: Master of the Hunt, tongue: translation}
@@ -4854,17 +4854,17 @@ data:
     - {name: Revoked Charter, tongue: translation}
     - {name: "Ritual: Nkaru'thar", tongue: translation}
     - {name: Royal Trades of Okharis, tongue: translation}
-    - {name: Shókuma, tongue: okharik, kind: byname}
+    - {name: Shókuma, tongue: okharik, kind: body}
     - {name: South Marches Adventurer's Guide, tongue: translation}
-    - {name: Tálumeng, tongue: okharik, kind: byname}
+    - {name: Tálumeng, tongue: okharik, kind: body}
     - {name: Tarembe, tongue: okharik, kind: place}
     - {name: Thumbel, tongue: okharik, kind: place}
-    - {name: Wámbuchi, tongue: okharik, kind: byname}
-    - {name: Yéshiro, tongue: okharik, kind: byname}
-    - {name: Zhíkande, tongue: okharik, kind: byname}
-    - {name: Dóngaru, tongue: okharik, kind: byname}
-    - {name: Kirofa, tongue: okharik, kind: byname}
-    - {name: Ngorasha, tongue: okharik, kind: byname}
+    - {name: Wámbuchi, tongue: okharik, kind: body}
+    - {name: Yéshiro, tongue: okharik, kind: body}
+    - {name: Zhíkande, tongue: okharik, kind: body}
+    - {name: Dóngaru, tongue: okharik, kind: body}
+    - {name: Kirofa, tongue: okharik, kind: body}
+    - {name: Ngorasha, tongue: okharik, kind: body}
     - {name: Shókuma Tribe, tongue: translation}
     - {name: Shókuma Village, tongue: translation}
     - {name: Shurem, tongue: okharik, built: [shurem]}
@@ -4933,7 +4933,7 @@ data:
     - {name: Tiru, tongue: okharik, kind: given}
     - {name: Lakhor, tongue: okharik, kind: given}
     - {name: Ngoro, tongue: okharik, kind: given}
-    - {name: Khamunda, tongue: okharik, kind: byname}
+    - {name: Khamunda, tongue: okharik, kind: body}
     - {name: Thokili Zheking, tongue: okharik, built: [thokili, zheku, -ing]}
     - {name: Yenor Zhabing, tongue: okharik, built: [yenor, zhab-, -ing]}
     - {name: Ngorelku Ngweloring, tongue: okharik, built: [ngorelku, ngweloru, -ing]}
@@ -5737,7 +5737,7 @@ ORDER BY position
 
 ## Making names {#making-names}
 
-**An Okharik person** carries a given name and a tribe: [[being-kirobashkm|Kiroba of the Shókuma]] is Kiroba, of the [[affiliation-shokumatrb|Shókuma tribe]], and the tribe is named in the reader's tongue as _of the_. A man's given name commonly closes on _-o_ or _-u_, and a woman's on _-a_ or _-i_; the name lists above hold the names in use.
+**An Okharik person** is named by a given name and described as of a tribe: [[being-kirobashkm|Kiroba of the Shókuma]] is Kiroba, of the [[affiliation-shokumatrb|Shókuma tribe]], and the tribe is named in the reader's tongue as _of the_. A man's given name commonly closes on _-o_ or _-u_, and a woman's on _-a_ or _-i_; the name lists above hold the names in use.
 
 **A tribe** is named for its founder or its ground, with no ending of its own: _Shókuma_, _Magara_, _Tálumeng_. **A city or a land** takes _-is_ when it is a seat: _Okharis_, _Zarhanis_.
 

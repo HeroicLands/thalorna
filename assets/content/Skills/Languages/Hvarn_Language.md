@@ -4540,10 +4540,10 @@ data:
     - {name: Termen, tongue: hvarn, kind: given}
     - {name: Ovru, tongue: hvarn, kind: given}
     - {name: Rhistne, tongue: hvarn, kind: given}
-    - {name: Tsedvern, tongue: hvarn, kind: byname}
-    - {name: Rhonzhel, tongue: hvarn, kind: byname}
-    - {name: Klemverd, tongue: hvarn, kind: byname}
-    - {name: Hvurnash, tongue: hvarn, kind: byname}
+    - {name: Tsedvern, tongue: hvarn, kind: body}
+    - {name: Rhonzhel, tongue: hvarn, kind: body}
+    - {name: Klemverd, tongue: hvarn, kind: body}
+    - {name: Hvurnash, tongue: hvarn, kind: body}
     - {name: Dzelbern, tongue: hvarn, kind: byname}
     - {name: Vrestun, tongue: hvarn, kind: byname}
     - {name: Shulner, tongue: hvarn, kind: given}
@@ -4730,7 +4730,7 @@ The long house at [[place-nurvhrn|Nurvharn]] is _vharn_, the roof that holds the
 
 ## Making names {#making-names}
 
-**A person** carries a given name and a hearth name, the given name first: _Hevrel, of the Klemverd hearth_. A given name comes off the roll, so it is as old as the person it remembers and is not built from the words on this page. A hearth name is the winter house's, and changes when a person is taken into another hearth.
+**A person** is named by a given name and described as of a hearth, the given name first: _Hevrel, of the Klemverd hearth_. A given name comes off the roll, so it is as old as the person it remembers and is not built from the words on this page. A hearth name is the winter house's, and changes when a person is taken into another hearth.
 
 **An office** of the winter council is a compound of what the holder handles and what he does with it, as _dzevdpoudz_, the bone-bringer, is. The notes give the offices in the reader's tongue, and the register tags them so.
 

@@ -5309,7 +5309,7 @@ data:
     - {name: Othholt, tongue: varokhi, kind: place}
     - {name: Othmund, tongue: varokhi}
     - {name: Skathár, tongue: varokhi}
-    - {name: Dorgbán, tongue: varokhi, kind: byname}
+    - {name: Dorgbán, tongue: varokhi, kind: body}
     - {name: Vethwald, tongue: varokhi, kind: place}
     - {name: Grukar, tongue: varokhi}
     - {name: Mahnhrum, tongue: varokhi, kind: place}

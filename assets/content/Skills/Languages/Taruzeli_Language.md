@@ -7068,8 +7068,8 @@ data:
     - {name: The Hill Country, tongue: translation}
     - {name: Council of the Hills, tongue: translation}
     - {name: Qazishuni, tongue: taruzeli, kind: byname, built: [qazish-, -uni]}
-    - {name: Saliruni, tongue: taruzeli, kind: byname, built: [salir-, -uni]}
-    - {name: Haduruni, tongue: taruzeli, kind: byname, built: [hadur-, -uni]}
+    - {name: Saliruni, tongue: taruzeli, kind: body, built: [salir-, -uni]}
+    - {name: Haduruni, tongue: taruzeli, kind: body, built: [hadur-, -uni]}
     - {name: Ralumar, tongue: taruzeli, kind: place, built: [ralum-, -ar]}
     - {name: The Doors, tongue: translation}
     - {name: Qatush Qazishuni, tongue: taruzeli, kind: given, built: [qat-, -ush, qazish-, -uni]}

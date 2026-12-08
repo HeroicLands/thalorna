@@ -799,8 +799,10 @@ register:
 
 - **`given`** is a person's given name, a name a person goes by alone, or a
   person's full name led by the given name.
-- **`byname`** is a name a person bears after the given name: a family, house,
-  clan, lineage or tribe name in its place in a person's name.
+- **`byname`** is a name a person bears with the given name: a family, house,
+  clan, lineage or tribe name in its place in the person's full name, whether
+  it follows the given name or, as a Jurthati or Tantsou house does, comes
+  before it.
 - **`place`** is the name of a settlement, site, region, feature, structure or
   world, and of a polity whose name is the name of its place note.
 - **`body`** is the name of a body of people: a faith, an order, a guild, a
@@ -812,11 +814,18 @@ register:
 - **`work`** is the name of a work: a book, a song or a code of law.
 - **A group's name is `body` or `byname` by how the notes use it.** Where the
   notes name the group itself, as in "the hearth of Ghelmun", "the Tsolang say"
-  or "the _Tsilkasanuk_ are the Eagle House", the row is `body`. Where a person
-  carries the name after a given name, as a house, tribe or family name in the
-  person's full name, the row is `byname`. A group's name in a language note's
-  name list, such as its list of bands or houses, is `body` unless the notes
-  write it after a person's given name.
+  or "the _Tsilkasanuk_ are the Eagle House", the row is `body`. A person
+  written as of a group, "Given of the Group" with English "of the" or the
+  tongue's own word for "of", is named as a member of the group, and the group
+  is still named as a group, so the row is `body`: _Hevrel, of the Klemverd
+  hearth_ and _Kiroba of the Shókuma_ make Klemverd and Shókuma `body`. Where a
+  person carries the name with a given name, as a house, tribe or family name
+  in its place in the person's full name, the row is `byname`. A carried name
+  is placed directly with the given name, after it or before it, or is joined
+  to it by the tongue's linking word, such as Varokhi _ira_ or Nyáluban _nu_:
+  _Vristulf ira Harvith_ makes Harvith `byname`. A group's name in a language
+  note's name list, such as its list of bands or houses, is `body` unless the
+  notes write it as a name a person carries in this way.
 - **Choose the kind from the name's use**, not its spelling: from the notes it
   names and the prose that uses it. A place in a title such as _Heir of
   Brevavesh_ is still a `place`, not a family name.
