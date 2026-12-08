@@ -7030,6 +7030,7 @@ data:
       - "Kassumi"
       - "Parimu"
   sounds:
+    letters: [a, e, i, o, u, b, d, f, h, l, m, n, p, s, t, v, z, g, k, sh, kh, j, y, q, r]
     edges: [{edge: closeConsonant, sounds: [n, r, m, l, sh, k, z, t, b]}]
     clusters: {max: 3}
   scope:
@@ -7513,7 +7514,7 @@ _Lumiru_ greets a person, _lumiru so kudumam_ welcomes an arrival and _lumiru so
 
 ## Script and Literacy
 
-Taruzeli employs the [[skill-merazanscrpt|Merazan script]], a consonantal alphabet derived from ancient proto-Ankarian writing systems. The script consists of 24 letters representing consonantal phonemes; vowels are optionally marked through diacritical marks (circumflex, macron, acute accent). In formal mercantile documents, vowels are always marked to avoid ambiguity in contracts and agreements.
+Taruzeli employs the [[skill-merazanscrpt|Merazan script]], a consonantal alphabet derived from ancient proto-Ankarian writing systems. The script consists of 24 letters representing consonantal phonemes; vowels are optionally marked through diacritical marks (circumflex, macron, acute accent). In formal mercantile documents, vowels are always marked to avoid ambiguity in contracts and agreements. The [[doc-tarumerazanenc|Taruzeli Merazan Encoding]] writes Taruzeli in these letters, unpointed.
 
 True Taruzeli literacy is confined to the nobility, the clergy, and the professional scribe class. Merchant guildsmen often possess functional literacy—enough to recognize trade marks, numerals, and common abbreviations—but rely on hired scribes for contracts, ledgers, and legal documents. The language is written left-to-right.
 

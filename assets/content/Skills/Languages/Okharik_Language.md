@@ -4697,6 +4697,45 @@ data:
       - "Yumbaro"
       - "Zékara"
   sounds:
+    letters:
+      - a
+      - e
+      - i
+      - o
+      - u
+      - ai
+      - au
+      - ei
+      - oi
+      - ou
+      - b
+      - d
+      - f
+      - h
+      - l
+      - m
+      - n
+      - p
+      - s
+      - t
+      - v
+      - w
+      - z
+      - g
+      - k
+      - ch
+      - sh
+      - th
+      - dh
+      - kh
+      - gh
+      - zh
+      - j
+      - y
+      - ny
+      - ng
+      - r
+      - "'"
     edges:
       - {edge: openCluster, sounds: [mb, nd, nj, nk, nt, kw, ngw, n']}
       - {edge: closeConsonant, sounds: [n, ng, m, l, r, t, s]}
@@ -5168,7 +5207,7 @@ Okharik predominantly follows a **Subject-Verb-Object (SVO)** order in declarati
 
 ## Script & Literacy
 
-**Traditional Script:** Okharik employs an abjadic consonantal script, [[skill-okhthztscrpt|Okhatha-zethu Script]], consisting of 23 basic characters, with diacritical marks indicating vowels. This system is ancient and is preserved in sacred texts and formal inscriptions. The consonantal base renders the script somewhat ambiguous, requiring context for correct interpretation.
+**Traditional Script:** Okharik employs an abjadic consonantal script, [[skill-okhthztscrpt|Okhatha-zethu Script]], consisting of 23 basic characters, with diacritical marks indicating vowels. This system is ancient and is preserved in sacred texts and formal inscriptions. The consonantal base renders the script somewhat ambiguous, requiring context for correct interpretation. The [[doc-okhaokhathazethuenc|Okharik Okhatha-zethu Encoding]] writes Okharik in this consonantal form.
 
 **Hybrid Script ([[skill-okhthztscrpt|Okhatha-zethu Script]]):** A modified version adds explicit vowel markers, making it less ambiguous and more suitable for trade and administration. This system is now standard for mercantile use.
 

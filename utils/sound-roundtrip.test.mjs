@@ -4,7 +4,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import YAML from "yaml";
-import { CONTENT_DIR, notePath, forgetNoteIndex } from "./note-index.mjs";
+import { CONTENT_DIR, notePath, forgetNoteIndex, frontmatterOf } from "./note-index.mjs";
 import { compileEncoding, decodeText } from "@heroiclands/package-build/engine/encoding";
 import {
     encodeWithLanguage,
@@ -400,6 +400,22 @@ test("a declared script that names no classified script note is a finding", () =
         assert.ok(finding, message);
         assert.equal(finding.file, "tarumerazanenc.md");
         assert.ok(finding.line, "the finding is located on data.script");
+    }
+});
+
+test("each encoding declares the script it writes", () => {
+    for (const [document, expected] of [
+        ["doc-tarumerazanenc", "skill-merazanscrpt"],
+        ["doc-okhaokhathazethuenc", "skill-okhthztscrpt"],
+        ["doc-aelethurarthenc", "skill-thrvrdhscrpt"],
+    ]) {
+        const declared = frontmatterOf(notePath(document))?.data?.script;
+        assert.equal(typeof declared, "string", `${document} states data.script`);
+        const key = declared.startsWith("skill-") ? declared : `skill-${declared}`;
+        assert.equal(key, expected, `${document} writes ${expected}`);
+        const scriptNote = frontmatterOf(notePath(key));
+        assert.equal(scriptNote?.type, "skill", `${key} is a skill`);
+        assert.equal(scriptNote?.subType, "script", `${key} is a script note`);
     }
 });
 
