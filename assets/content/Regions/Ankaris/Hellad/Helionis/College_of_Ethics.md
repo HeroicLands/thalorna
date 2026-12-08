@@ -40,7 +40,7 @@ data:
   parents: [panepistmm]
   relations: {}
   packFolder: helionis
-sohl: {}
+sohl: {system: {commonSkills: []}}
 ---
 
 ## Overview

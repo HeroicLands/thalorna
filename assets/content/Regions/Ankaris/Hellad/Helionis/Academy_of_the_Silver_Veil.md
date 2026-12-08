@@ -40,7 +40,7 @@ data:
   parents: [kalydria]
   relations: {}
   packFolder: helionis
-sohl: {}
+sohl: {system: {commonSkills: []}}
 ---
 
 ## Overview

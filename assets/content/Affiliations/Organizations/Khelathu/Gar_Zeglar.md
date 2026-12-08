@@ -34,6 +34,7 @@ data:
   parents: [empireakhlth]
   relations: {}
   packFolder: regkhaff
+sohl: {system: {commonSkills: []}}
 ---
 
 ## Overview {#overview}

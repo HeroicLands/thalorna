@@ -36,6 +36,7 @@ data:
   parents: [linzethkhlth]
   relations: {}
   packFolder: regkhaff
+sohl: {system: {commonSkills: []}}
 ---
 
 ## Overview {#overview}
