@@ -6863,7 +6863,7 @@ data:
     - {name: kélpasi, tongue: aelendi, kind: place}
     - {name: khálpilonpu, tongue: aelendi, kind: place}
     - {name: pálmirno, tongue: aelendi, kind: place}
-    - {name: laghand, tongue: aelendi}
+    - {name: laghand, tongue: aelendi, kind: deity}
     - {name: áelendan, tongue: aelendi}
     - {name: The Held Hour, tongue: translation}
     - {name: The Singing Tarn, tongue: translation}

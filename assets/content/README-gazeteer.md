@@ -472,7 +472,11 @@ superiors has no cycles. A polity whose totals cannot meet these checks is named
 in the `exceptions` list of `package-build.config.yaml`, under the rule of the
 check it fails (`settlement.territorial-required`, `settlement.territorial-ceiling`
 or `settlement.urban-share`), with a reason; the entry is removed when the
-polity's land pass is complete.
+polity's land pass is complete. A polity with `seat: null` that lists no
+settlements, has no settlement note naming it as its government and has no
+subordinate polity needs no territorial total, so an exception for it
+suppresses nothing; an exception that suppresses nothing is an error, so delete
+it.
 
 A worked polity, with three listed settlements of different sizes and one
 settlement that has a note (and so no row):

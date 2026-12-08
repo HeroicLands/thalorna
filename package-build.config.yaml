@@ -785,18 +785,9 @@ guards:
         - code: governance.no-throne
           description: The Empire's first office is its throne.
 exceptions:
-    - rule: settlement.territorial-required
-      address: affiliation-bdkrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
     - rule: settlement.urban-share
       address: affiliation-besikar
       reason: The territorial total is the polity's stated population and the listed settlements are a small part of its people; the villages are unlisted. Besikar is a capital with the Grand Harbor and an international port, so its urban share exceeds the ceiling.
-    - rule: settlement.territorial-required
-      address: affiliation-bjlrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-    - rule: settlement.territorial-required
-      address: affiliation-bodekrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
     - rule: settlement.urban-share
       address: affiliation-brnyzrvln
       reason: The territorial total is the polity's stated population and the listed settlements are a small part of its people; the villages are unlisted. Eltrembis is the market, fair and drying yards for both Zuravlen and the neighboring Kivarel, and counting them together the urban share is about 7 percent.
@@ -804,62 +795,20 @@ exceptions:
       address: affiliation-capitalselat
       reason: The selat's seat is the metropolis Galezkara, fed by the flood's surplus and the tribute grain of the whole valley, so the listed towns exceed the urban ceiling.
     - rule: settlement.territorial-required
-      address: affiliation-chylrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-    - rule: settlement.territorial-required
       address: affiliation-cmmndnpdfrt
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-    - rule: settlement.territorial-required
-      address: affiliation-dqrkrtrb
       reason: The polity states no total population and no land pass has supplied one; the land pass records it.
     - rule: settlement.urban-share
       address: affiliation-frctyvlthr
       reason: The territorial total is the polity's stated population and the listed settlements are a small part of its people; the villages are unlisted. Valthari is a great port fed by grain it buys from Lyenrik, so its urban share exceeds the ceiling.
     - rule: settlement.territorial-required
-      address: affiliation-ghtkrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-    - rule: settlement.territorial-required
-      address: affiliation-grdrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-    - rule: settlement.territorial-required
-      address: affiliation-grimvar
-      reason: A kin group spread through the kingdom; its people are stated as data.population and it lists no settlements of its own, by the owner's ruling.
-    - rule: settlement.territorial-required
-      address: affiliation-grnrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-    - rule: settlement.territorial-required
-      address: affiliation-hrafanvar
-      reason: A kin group spread through the kingdom; its people are stated as data.population and it lists no settlements of its own, by the owner's ruling.
-    - rule: settlement.territorial-required
       address: affiliation-hshldrlvnnsh
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-    - rule: settlement.territorial-required
-      address: affiliation-hwenhatoucnf
-      reason: The population is unknown because no register covers the Black Wilds.
-    - rule: settlement.territorial-required
-      address: affiliation-jbzrtrb
       reason: The polity states no total population and no land pass has supplied one; the land pass records it.
     - rule: settlement.urban-share
       address: affiliation-kalihara
       reason: The island's market towns and ports hold the urban share, and the unnamed hamlets and farms of its districts stand in their territorial totals.
-    - rule: settlement.territorial-required
-      address: affiliation-khldrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-    - rule: settlement.territorial-required
-      address: affiliation-khqdrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-    - rule: settlement.territorial-required
-      address: affiliation-kndrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
     - rule: settlement.urban-share
       address: affiliation-kostaros2
       reason: The two cities hold the urban share of a polity whose grain arrives by sea trade, and the countryside between them has no settlement rows.
-    - rule: settlement.territorial-required
-      address: affiliation-kskrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-    - rule: settlement.territorial-required
-      address: affiliation-ksrrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
     - rule: settlement.urban-share
       address: affiliation-kulanoa
       reason: By the owner's grant for Kalihara alone, the district's unnamed hamlets and farms stand in its territorial total, about 440,000 people beyond its named towns and villages; its market towns put its urban share above the ceiling.
@@ -872,27 +821,6 @@ exceptions:
     - rule: settlement.urban-share
       address: affiliation-morakaan
       reason: By the owner's grant for Kalihara alone, the district's unnamed hamlets and farms stand in its territorial total, about 460,000 people beyond its named towns and villages; its market towns put its urban share above the ceiling.
-    - rule: settlement.territorial-required
-      address: affiliation-morthalwtch
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-    - rule: settlement.territorial-required
-      address: affiliation-mrjlrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-    - rule: settlement.territorial-required
-      address: affiliation-nqkhkrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-    - rule: settlement.territorial-required
-      address: affiliation-qbdrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-    - rule: settlement.territorial-required
-      address: affiliation-qdrrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-    - rule: settlement.territorial-required
-      address: affiliation-rqdrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-    - rule: settlement.territorial-required
-      address: affiliation-rwlstrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
     - rule: settlement.urban-share
       address: affiliation-selatgrnlght
       reason: Gar-Anlaghet is the empire's first port and imports its bread-grain, so the listed towns exceed the urban ceiling.
@@ -908,30 +836,18 @@ exceptions:
     - rule: settlement.territorial-required
       address: affiliation-sqrtrtrb
       reason: The polity states no total population and no land pass has supplied one; the land pass records it.
-    - rule: settlement.territorial-required
-      address: affiliation-svghrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
     - rule: settlement.urban-share
       address: affiliation-theivao
       reason: By the owner's grant for Kalihara alone, the district's unnamed hamlets and farms stand in its territorial total, about 310,000 people beyond its named towns and villages; its market towns put its urban share above the ceiling.
     - rule: settlement.urban-share
       address: affiliation-thuari
       reason: By the owner's grant for Kalihara alone, the district's unnamed hamlets and farms stand in its territorial total, about 370,000 people beyond its named towns and villages; its market towns put its urban share above the ceiling.
-    - rule: settlement.territorial-required
-      address: affiliation-tjdrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
     - rule: settlement.urban-share
       address: affiliation-tribestrzd
       reason: The territorial total is the polity's stated population and the listed settlements are a small part of its people; the villages are unlisted.
-    - rule: settlement.territorial-required
-      address: affiliation-vghlrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
     - rule: settlement.urban-share
       address: affiliation-vrgldhld
       reason: The Khazari who live in the rock are not farmers, so the urban share is high by design; the hold is fed from the valley granaries and water-works its engineers keep, and Vargeit lives by the hold's trade at the Weighing Yard.
-    - rule: settlement.territorial-required
-      address: affiliation-vrkrtrb
-      reason: The polity states no total population and no land pass has supplied one; the land pass records it.
     - rule: settlement.urban-share
       address: affiliation-wojaidmn
       reason: The seat Yuwu is a trading port that buys its food with harbor tolls and trade, so its share of the domain exceeds the urban ceiling.

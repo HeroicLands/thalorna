@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [trader, commoner]
+  archetypes: [trader]
   occupation: Eldest of the Council
   lore: []
   culture: byzarianclt

@@ -54,7 +54,6 @@ data:
       definition: "The tribe of the valley across the Wandering Ridge from the Dulundi, whose people cross the ridge in summer by leave of the Wardens and the ridge's song"
     - name: "Sáthandi"
       definition: "The tribe of the eastern passes where the Kervaron faces Viléria, which takes the passage-gifts of Vilérian merchants and grants them safe conduct"
-    - {name: "Laghand"}
   appearanceProfile:
     frame: {light: 3, medium: 5, heavy: 3}
     eye_color: {green: 3, blue: 3, brown: 4, grey: 3, hazel: 2}
