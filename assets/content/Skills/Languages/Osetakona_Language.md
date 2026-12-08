@@ -6510,31 +6510,32 @@ data:
     - {name: tiahwentahkon, tongue: osetakona, kind: given, built: [tiahwen, tahkon]}
     - {name: kahsiotakariote, tongue: osetakona, built: [kahsiota, kariote]}
     - {name: ohnakensakwenta, tongue: osetakona, kind: given, built: [ohnaken, sakwenta]}
-    - {name: kahsiotaten, tongue: osetakona, built: [kahsiota, -ten]}
+    - {name: kahsiotaten, tongue: osetakona, kind: place, built: [kahsiota, -ten]}
     - {name: Falls Country, tongue: translation}
-    - {name: kahnionten, tongue: osetakona, built: [kahnion, -ten]}
+    - {name: kahnionten, tongue: osetakona, kind: place, built: [kahnion, -ten]}
     - {name: Western Lakes, tongue: translation}
-    - {name: tsiorhen, tongue: osetakona, built: [tsiorhen]}
+    - {name: tsiorhen, tongue: osetakona, kind: place, built: [tsiorhen]}
     - {name: Dawn Shore, tongue: translation}
-    - {name: tsitaraten, tongue: osetakona, built: [tsitara, -ten]}
+    - {name: tsitaraten, tongue: osetakona, kind: place, built: [tsitara, -ten]}
     - {name: Pine Country, tongue: translation}
-    - {name: tionhseka ohiatse, tongue: osetakona, built: [tionhseka, ohiatse]}
+    - {name: tionhseka ohiatse, tongue: osetakona, kind: place, built: [tionhseka, ohiatse]}
     - {name: Southern Rivers, tongue: translation}
-    - {name: kahnekwaroten, tongue: osetakona, built: [kahnekwaro, -ten]}
+    - {name: kahnekwaroten, tongue: osetakona, kind: place, built: [kahnekwaro, -ten]}
     - {name: Hammerstone, tongue: translation}
-    - {name: tsinikwen kasiwa, tongue: osetakona, built: [tsinikwen, kasiwa]}
+    - {name: tsinikwen kasiwa, tongue: osetakona, kind: place, built: [tsinikwen, kasiwa]}
     - {name: First Sugar, tongue: translation}
-    - {name: tsinikwen osetaten, tongue: osetakona, built: [tsinikwen, osetaten]}
+    - {name: tsinikwen osetaten, tongue: osetakona, kind: place, built: [tsinikwen, osetaten]}
     - {name: First Grove, tongue: translation}
-    - {name: tsiontaha tahsiren, tongue: osetakona, built: [tsiontaha, tahsiren]}
+    - {name: tsiontaha tahsiren, tongue: osetakona, kind: place, built: [tsiontaha, tahsiren]}
     - {name: New Clearing, tongue: translation}
-    - {name: kaniestraten, tongue: osetakona, built: [kaniestra, -ten]}
+    - {name: kaniestraten, tongue: osetakona, kind: place, built: [kaniestra, -ten]}
     - {name: Birches, tongue: translation}
     - {name: kenrisaten, tongue: osetakona, kind: place, built: [kenrisa, -ten]}
     - {name: Snow Place, tongue: translation}
     # The strange works: the lodge at Ha'nal Shi'lan
     - name: tsiotarie kahnisa
       tongue: osetakona
+      kind: place
       built: [tsiotarie, kahnisa]
     - {name: The Warm Lodge, tongue: translation}
     # The register continues

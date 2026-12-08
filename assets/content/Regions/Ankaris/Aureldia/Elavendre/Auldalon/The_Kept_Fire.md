@@ -23,7 +23,7 @@ When the Vilérian legions came north-west into the hills and the war at Valdun 
 :::secret {title="The truth of the Kept Fire"}
 The cohort's _Lusar_, [[being-solkimoslsr|Solkimos]], led it on a winter night into the fold, and found a hall with a lit door.
 
-He did not ask. A Vilérian _Lusar_ with frostbitten men at his back and a legion's name behind him demanded shelter for the Sovereign's soldiers. The one within, whom the [[lore-aelendnppl|Áelendan]] name _[Dáimela]{.name data-type="lore/spirit"}_, the Giver, answered in the manner of its kind: exactly. It gave a hall, a fire and bread. The _Lusar_ swore that his cohort would hold the place against all comers for as long as the Sovereign's name stood, and the Giver took him at his word.
+He did not ask. A Vilérian _Lusar_ with frostbitten men at his back and a legion's name behind him demanded shelter for the Sovereign's soldiers. The one within, whom the [[lore-aelendnppl|Áelendan]] name _[Laghand]{.name data-type="lore/spirit"}_, the Giver, answered in the manner of its kind: exactly. It gave a hall, a fire and bread. The _Lusar_ swore that his cohort would hold the place against all comers for as long as the Sovereign's name stood, and the Giver took him at his word.
 
 The cohort holds it still. Its men are not dead and not of [[lore-theshadow|the Shadow]]. They are kept: they do not age, they do not sleep, they eat the hall's bread and drink its wine, and they cannot leave. The legion's name still stands.
 :::
@@ -45,7 +45,7 @@ The door is kept, and the hills are uneasy about it this year. A hunter has brou
 - **The drovers** of the southern hills say the hall is full of old soldiers and that you do not accept bread from them. The older ones add that they are the ones who stayed.
 - **[[affiliation-bardicolgs|The Colleges]]** keep a bard's lament of a cohort lost in the forest margin, and the last verse is sung only to a bardic student who has asked to hear it.
 - **The felzos's house at [[place-beravel|Péravel]]** keeps a muster-roll showing the cohort as deserted, its banner unaccounted for and its pay-chest lost with it. A clerk there keeps the file open for reasons nobody cares to explain.
-- **The Áelendan** call it _Dáimela's door_. They do not enter, and they do not forbid anyone else to.
+- **The Áelendan** call it _Laghand's door_. They do not enter, and they do not forbid anyone else to.
 
 ## Reaching It
 

@@ -7,6 +7,9 @@ description: "The Bradhar of the Haiwùd: horse-people of the high moor above th
 tags: []
 data:
   lang: pesh
+  glossary:
+    - name: "Peshtar"
+      definition: "The people of the clans: the clans of the Peshtar Wilderness in the three tribes of the Kelgar, the Bradhar and the Lonagar, who share a speech, three gods and the stone circles, and nothing else"
   appearanceProfile:
     frame: {light: 3, medium: 5, heavy: 2}
     eye_color: {green: 4, grey: 3, hazel: 3, brown: 2, blue: 1}

@@ -6119,11 +6119,11 @@ data:
     - {name: velgrimur, tongue: nordmal}
     - {name: nahild, tongue: nordmal}
     - {name: svartbrandur, tongue: nordmal}
-    - {name: heimsask, tongue: nordmal}
+    - {name: heimsask, tongue: nordmal, built: [heims-, "-ask"]}
     - {name: asguard, tongue: nordmal, kind: place}
     - {name: valsal, tongue: nordmal, kind: place}
     - {name: solvangur, tongue: nordmal, kind: place}
-    - {name: eldheim, tongue: nordmal}
+    - {name: eldheim, tongue: nordmal, kind: place}
     - {name: nulthei, tongue: nordmal, kind: place}
     - {name: sólrunsholl, tongue: nordmal, kind: place}
     - {name: valdrengir, tongue: nordmal}
@@ -6143,7 +6143,7 @@ data:
     - {name: knarvík, tongue: nordmal, kind: place}
     - {name: aldurhildur, tongue: nordmal, kind: given}
     - {name: dvarnvík, tongue: nordmal, kind: place}
-    - {name: minnir, tongue: nordmal}
+    - {name: minnir, tongue: nordmal, built: [minni-]}
     - {name: odholm, tongue: nordmal, kind: place}
     - {name: kallma, tongue: nordmal}
     - {name: skrilmil, tongue: nordmal, kind: given}
@@ -6164,13 +6164,13 @@ data:
     - {name: dvirnselda, tongue: nordmal, kind: given}
     - {name: dvurnthann, tongue: nordmal, kind: given}
     - {name: tvalgard, tongue: nordmal, kind: place}
-    - {name: gnúmborinn, tongue: nordmal}
+    - {name: gnúmborinn, tongue: nordmal, built: [gnum-, "-borinn"]}
     - {name: targud, tongue: nordmal, kind: place}
     - {name: draskborg, tongue: nordmal, kind: place}
     - {name: nalthvir, tongue: nordmal, kind: given}
     - {name: grukar, tongue: nordmal}
     - {name: jelreid, tongue: nordmal}
-    - {name: skaldahringur, tongue: nordmal}
+    - {name: skaldahringur, tongue: nordmal, built: [skald-, "-hringur"]}
     - {name: skaldating, tongue: nordmal}
     - {name: eidefnir, tongue: nordmal}
     - {name: krildorv, tongue: nordmal, kind: given}

@@ -6843,15 +6843,15 @@ data:
     - {name: ghalmir, tongue: aelendi, kind: given}
     - {name: mogha, tongue: aelendi, kind: given}
     - {name: dulthan, tongue: aelendi, kind: given}
-    - {name: nelgan, tongue: aelendi}
+    - {name: nelgan, tongue: aelendi, kind: place}
     - {name: kírtala, tongue: aelendi, kind: given}
     - {name: sírtala, tongue: aelendi, kind: given}
     - {name: ronken, tongue: aelendi, kind: given}
     - {name: tháurmira, tongue: aelendi, kind: given}
     - {name: kélpasi, tongue: aelendi, kind: place}
-    - {name: khálpilonpu, tongue: aelendi}
-    - {name: pálmirno, tongue: aelendi}
-    - {name: dáimela, tongue: aelendi}
+    - {name: khálpilonpu, tongue: aelendi, kind: place}
+    - {name: pálmirno, tongue: aelendi, kind: place}
+    - {name: laghand, tongue: aelendi}
     - {name: áelendan, tongue: aelendi}
     - {name: The Held Hour, tongue: translation}
     - {name: The Singing Tarn, tongue: translation}

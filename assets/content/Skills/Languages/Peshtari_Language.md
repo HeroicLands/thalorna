@@ -223,7 +223,7 @@ data:
     - {name: galla, tongue: peshtari}
     - {name: morget, tongue: peshtari}
     - {name: hudka, tongue: peshtari}
-    - {name: sumra, tongue: peshtari}
+    - {name: sumra, tongue: peshtari, kind: given}
     - {name: sailva, tongue: peshtari}
     - {name: verla, tongue: peshtari}
     - {name: lorgen, tongue: peshtari}

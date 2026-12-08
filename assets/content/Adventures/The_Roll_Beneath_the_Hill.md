@@ -21,7 +21,7 @@ A cohort of the old [[affiliation-vylarinmpr|Vilérian legion]] went into a hill
 
 ## What Is Really Happening {#what-is-really-happening}
 
-The cohort's _Lusar_, [[being-solkimoslsr|Solkimos]], led it into the fold on a winter night, starving and harried, and demanded shelter in the Sovereign's name. The Giver, [Dáimela]{.name data-type="lore/spirit"}, the thing that keeps the hall, gave a fire, bread and a roof. The _Lusar_ swore to hold the place against all comers while the Sovereign's name stood. The Giver took the oath exactly.
+The cohort's _Lusar_, [[being-solkimoslsr|Solkimos]], led it into the fold on a winter night, starving and harried, and demanded shelter in the Sovereign's name. The Giver, [Laghand]{.name data-type="lore/spirit"}, the thing that keeps the hall, gave a fire, bread and a roof. The _Lusar_ swore to hold the place against all comers while the Sovereign's name stood. The Giver took the oath exactly.
 
 The Kept do not age, do not sleep, and do not leave. They are not dead, and nothing of [[lore-theshadow|the Shadow]] is in them. They eat the hall's bread and answer the roll. A stranger who eats at the fire is entered on the roll and owes the hall its watch.
 

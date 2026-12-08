@@ -56,6 +56,10 @@ data:
       definition: "The Totem Protection, a late-summer day spent tending sacred ground and renewing the clan's duty to the forest."
     - name: "Weskskald"
       definition: "The Totem Reciter, a deep-winter evening when each household recites its eldskorn, the tally of its dead, name by name."
+    - name: "Grukar"
+      definition: "The tusked, thick-skinned folk of the wastes and ravines, who have no words of their own; a tribe is one spawner and everything it has laid."
+    - name: "Nordmen"
+      definition: "The people of Nordheim, in the Varokh's own speech; the Eichthúl tally names them as the settlers whose hall-posts stand at Hrindstead and the farmers across the ice from whom Hildris brought back grain."
   appearanceProfile:
     frame: {light: 2, medium: 4, heavy: 4, massive: 1}
     eye_color: {blue: 3, grey: 3, green: 3, brown: 3, hazel: 2}
