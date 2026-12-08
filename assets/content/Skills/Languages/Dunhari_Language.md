@@ -6634,7 +6634,11 @@ data:
     - {name: revnarakhem, tongue: dunhari, built: [revnar, -akhem], gloss: the meeting camp}
     - {name: sevnemakhem, tongue: dunhari, built: [sevnem, -akhem], gloss: the waiting camp}
     - {name: shamvarakhem, tongue: dunhari, built: [shamvar, -akhem], gloss: the wool camp}
-    - {name: qazramavad, tongue: dunhari, kind: place, built: [qazram, -avad], gloss: the black spring}
+    - name: qazramavad
+      tongue: dunhari
+      kind: place
+      built: [qazram, -avad]
+      gloss: the black spring
     - {name: behfard, tongue: dunhari, kind: given}
     - {name: beluri, tongue: dunhari, kind: byname}
     - {name: bergoz, tongue: dunhari, kind: given}
