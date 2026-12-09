@@ -40,7 +40,7 @@ Sharbiiloq Kenodur holds the office of Shaman among the [[affiliation-kndrtrb|Ke
 
 ## Background
 
-He reads the sky before every raid and tells the war captain whether the weather is with him. He keeps the storm rites and the laying-out ground. He treats the captives who fall sick, and the tribe says none has died under his hand.
+He keeps the storm rites and the laying-out ground.
 
 ## Psyche
 

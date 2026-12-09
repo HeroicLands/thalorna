@@ -58,8 +58,6 @@ He has not decided whether to betray the Falcon Chief or his landing.
 
 He is tall, cheerful and sharp, and he makes strangers welcome on his landing because strangers pay. A party going north into Ha'nal Shi'lan or to the Red Quarry starts from his landing, and a party that can tell him which way the Maple People's councils are leaning has something he will buy.
 
-What he wants is his landing kept open.
-
 ## Background
 
 He is a Noble of Two Rivers who spent his youth as a pipe-bearer and interpreter on the landing, where the Maple People's canoes put in. He learned their speech there, was made Mound Chief when the one before him died, and has kept the landing open since.

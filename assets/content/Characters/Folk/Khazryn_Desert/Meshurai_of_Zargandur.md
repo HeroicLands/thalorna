@@ -40,7 +40,7 @@ Meshurai of Zargandur holds the office of Captain of the Retinue of the [[affili
 
 ## Background
 
-Meshurai is the Captain of the Retinue of the [[affiliation-hsezargandur|House of Zargandur]], who commands the small protective retinue the Kingdom allows the court and answers for its discretion. He lives at the exile court in [[place-shebarakhend|Shebarakhend]]. Kingdom law forbids the exile retinues any military activity, so the retinue is small by order, and he keeps it drilled and quiet. He serves the heir who trains in the Kingdom's forces.
+Meshurai is the Captain of the Retinue of the [[affiliation-hsezargandur|House of Zargandur]], who commands the small protective retinue the Kingdom allows the court and answers for its discretion. Kingdom law forbids the exile retinues any military activity, so the retinue is small by order, and he keeps it drilled and quiet. He serves the heir who trains in the Kingdom's forces.
 
 ## Psyche
 

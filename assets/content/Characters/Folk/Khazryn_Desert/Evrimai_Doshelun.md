@@ -42,7 +42,7 @@ Evrimai Doshelun holds the office of Keeper of the Tablets of the [[affiliation-
 
 ## Background
 
-Evrimai is a Delkoshekh and the Keeper of the Tablets of the [[affiliation-hseushtraber|House of Ushtra-ber]] and of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]]. He lives in [[place-ushtraber|Ushtra-ber]] and reads every petition aloud before the petitioner may speak, then presses the prince's decision in clay. The baked tablets of the court are his, and the house's claim to its city rests on them.
+Evrimai is a Delkoshekh and the Keeper of the Tablets of the [[affiliation-hseushtraber|House of Ushtra-ber]] and of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]]. He lives in [[place-ushtraber|Ushtra-ber]] and reads every petition aloud before the petitioner may speak, then presses the prince's decision in clay.
 
 ## Psyche
 

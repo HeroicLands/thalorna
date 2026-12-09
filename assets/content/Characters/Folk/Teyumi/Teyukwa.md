@@ -58,8 +58,6 @@ What she wants is the eastern pits left quiet, and no work party sent down them 
 
 She is thirty-eight, strong-armed and calm. A party that wants turquoise can dig for it at the camp if it works, and a party that wants to go down the eastern pits is told, firmly, that they are not safe.
 
-What she wants is every work party up out of the pits with as many hands as it took down.
-
 ## Background
 
 She grew up in a dry town of the canyons and learned corn and the loom there, not the pits. She came to Turquoise Hill with her husband and child, took up a maul the first season, and in the years since has learned the hills well enough that the work parties ask her which pits are safe.

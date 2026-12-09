@@ -48,8 +48,6 @@ When the [[affiliation-bearhouse|Bear House]] asked him to send a captive girl o
 
 He is fifty-six, careful and affable, and he keeps on good terms with every house that might sit above him. His house's healer, [[being-dimasnilkwa|Dimasnilkwa]], charges him what she charges everyone, and he pays it without remark. A party that wants to walk the Grease Trail pays him his box in ten or its value, and a party that wants a favor from the Bear House finds him eager to carry the message.
 
-What he wants is a seat near the Bear House's fire when its feasts are given, whatever it asks of him for one.
-
 ## Background
 
 Ulsemhakwa was born to the Wolf House at Wolf Beach, at the head of the longest of the Long Inlets, and grew up among the rendering pits and the carriers. He took the chief's name when his house already held the Grease Trail, and he has kept it by staying on good terms with every house that might sit above his.

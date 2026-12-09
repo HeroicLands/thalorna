@@ -51,8 +51,6 @@ The [[affiliation-eaglehouse|Eagle House]] says that a power meets a person, tha
 
 A party wintering at Malkisis lives under his order whether it likes it or not. He can teach a stranger which dances may be watched, and he wants to know what the powers of other countries do with the people nobody counts.
 
-What he wants is the winter's order kept, so that what a power gives in the dance house no summer name can take back.
-
 ## Background
 
 Gunistalwa was born a commoner of Orca Beach and was taken into the winter dance house as a boy, where the older keepers taught him the order of the dances and which of them may be watched. He took the title of Keeper of the Masks (gunismis) when his teacher died, and he has held it since, a man with no summer name who is obeyed all winter.

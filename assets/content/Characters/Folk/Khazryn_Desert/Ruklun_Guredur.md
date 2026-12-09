@@ -40,7 +40,7 @@ Ruklun Guredur holds the office of Camp Head among the [[affiliation-grdrtrb|Gur
 
 ## Background
 
-She heads a Guredur camel-camp, one of the camps the dovaq is only the first among. Her camp keeps the second-largest herd on the sand. She sits at the moot, and she resents that the dovaq's tent is larger than her own. She argues at the moot that a tribe that sells to everyone is bound by no one.
+She heads a Guredur camel-camp, one of the camps the dovaq is only the first among. Her camp keeps the second-largest herd on the sand. She sits at the moot, and she resents that the dovaq's tent is larger than her own.
 
 ## Psyche
 

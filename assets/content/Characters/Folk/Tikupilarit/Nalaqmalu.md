@@ -48,8 +48,6 @@ The one is [[place-imlakkagaq|Whale Point]]. Since the speaker of his men's hous
 
 A party traveling the coast can travel with a messenger, who is welcome everywhere he goes and fed in every men's house, and a party that carries a message between Walrus Place and Whale Point that neither speaker can be seen to send is doing something Nalaqmalu would like to do himself.
 
-What he wants is to carry Walrus Place's invitation into Whale Point's men's house and bring back a list of what it wants.
-
 ## Background
 
 He was born at Walrus Place and chosen as a messenger as a boy because he was the fastest runner on the beach and could repeat a speech exactly. The older messengers taught him each village's way of receiving an invitation, and he has carried them ever since.

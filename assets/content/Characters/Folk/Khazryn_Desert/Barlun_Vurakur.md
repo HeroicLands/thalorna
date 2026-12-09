@@ -40,7 +40,7 @@ Barlun Vurakur holds the office of Bride-Speaker among the [[affiliation-vrkrtrb
 
 ## Background
 
-Barlun is the Bride-Speaker of the [[affiliation-vrkrtrb|Vurakur]], who take a yearly silver from the Velanthian frontier communities. She knows the descent of every headman's house across the frontier and what each owes the tribe. She arranged the marriages of the dovaq's four children into the four largest paying communities and keeps the count of those the next generation will make. A headman with a Vurakur son-in-law pays without being asked twice.
+Barlun is the Bride-Speaker of the [[affiliation-vrkrtrb|Vurakur]], who take a yearly silver from the Velanthian frontier communities. She arranged the marriages of the dovaq's four children into the four largest paying communities and keeps the count of those the next generation will make. A headman with a Vurakur son-in-law pays without being asked twice.
 
 ## Psyche
 

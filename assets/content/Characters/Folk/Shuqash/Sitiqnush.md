@@ -46,8 +46,6 @@ Sitiqnush, Star Walking, is a canoe master (_alkulai_) of the [[affiliation-cano
 
 He crosses rough water in a sewn canoe, bargains hard and pays exactly, so that no Cedar chief can say the Shell-Bead People cheat. He is also poor. His canoe is the oldest on the beach, its seams tarred over many times, his crew are mostly young men of the town who paddle for nothing, his own crossing strand is short, and his wife's family complains of it in public. The chief of Tikoq Hipai, [[being-hiluqkanan|Hiluqkanan]], praises him at every feast and has never paid toward a voyage. A party that wants to reach the Cedar People's beaches by sea needs a canoe master willing to take it, and Sitiqnush is the one who goes.
 
-What he wants is every captive of the coast brought home, whoever's kin they are.
-
 ## Background
 
 He is a canoe master of North Door who learned to cross rough water in a sewn canoe from the masters of the town. He has sailed north to the Cedar People's waters to buy back captives for twelve years, with a crew of young men who paddle without pay.

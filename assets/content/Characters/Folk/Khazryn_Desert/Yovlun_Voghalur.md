@@ -40,7 +40,7 @@ Yovlun Voghalur holds the office of Guide among the [[affiliation-vghlrtrb|Vogha
 
 ## Background
 
-She knows the stone desert of Idvaqor from edge to edge, and she takes no string that carries a Tantsou seal. Few caravans cross the Voghalur ground, and those that do pay her price. She guides the string that has bought the tribe's stretch of road east of Sovid.
+She knows the stone desert of Idvaqor from edge to edge, and she takes no string that carries a Tantsou seal. She guides the string that has bought the tribe's stretch of road east of Sovid.
 
 ## Psyche
 

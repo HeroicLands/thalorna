@@ -52,8 +52,6 @@ He is forty-five, sleek, courteous and quick, and he wears more southern copper 
 
 He can fight the western route, and every trader who hears of the quarrel learns that the Canal House feeds strangers; or he can ask the Canal House to send its southern guests on to him, and admit in front of the canyons that the South House is no longer the only door.
 
-What he wants is every trader out of the desert brought to the South House, and to no other door.
-
 ## Background
 
 He was born into the great-house kin of the South House and spent his youth as a runner on the straight roads south, where he picked up the southern tongue. He was given the Keeper's office when his predecessor stepped down, and has received every caravan out of the desert since.

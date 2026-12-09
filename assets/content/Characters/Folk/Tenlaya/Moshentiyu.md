@@ -48,8 +48,6 @@ Four winters ago, when the herds went west and three bands came to Tanshe Yawa s
 
 She is forty-five, heavy-handed and warm, with a laugh that carries across the village. A party that comes to Bison Ford hungry is fed at her lodge before anyone asks what it wants. A party that wants robes quilled for a gift that must impress a chief brings them to her, and waits a winter.
 
-What she wants is a winter in which no band comes to Bison Ford starving.
-
 ## Background
 
 She is the daughter of a lodge of Bison Ford and raised her own earth lodge with her sisters, cutting and setting its four great posts, and she has quilled robes there through many winters. When the herds went west and three bands came starving, she opened her cache pits to them and planted the next spring from borrowed seed.

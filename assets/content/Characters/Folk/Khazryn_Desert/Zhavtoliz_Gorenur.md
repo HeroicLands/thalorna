@@ -40,7 +40,7 @@ Zhavtoliz Gorenur holds the office of Line-Teller among the [[affiliation-grnrtr
 
 ## Background
 
-He can say the line back to the one man all five lines descend from, and he says it at every wedding and every funeral. At the white-beards' moot at Khelid he is the one who says whether a claimant is of the line. A man's place in the tribe is the line he can name.
+He can say the line back to the one man all five lines descend from, and he says it at every wedding and every funeral. A man's place in the tribe is the line he can name.
 
 ## Psyche
 

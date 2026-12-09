@@ -42,7 +42,7 @@ Numaqtoliz Uruvolur is the dovaq of the [[affiliation-rwlstrb|Uruvolur]], a [[lo
 
 **The band.** He is the dovaq of the band whose guides work the [[place-longdry|Long Dry]]. The band has kept the five waterless days for longer than the road's oldest masters remember, and its water is its whole wealth. He learned the way to it on foot as a child, with an elder, in stages over years.
 
-**The name.** His name means night-spear, and few masters have seen him. He sends a guide with a string and never goes himself.
+**The name.** His name means night-spear, and few masters have seen him.
 
 **Now.** A street of [[place-wilud|Vulud]] stands open this season, and the bands are the first to know when the dunes open one. A guide of his band is selling a Bizarian master the way to the band's own water. He knows a sale is being made and does not know which guide is making it.
 

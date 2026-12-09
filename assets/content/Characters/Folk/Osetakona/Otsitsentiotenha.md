@@ -58,8 +58,6 @@ What she wants is no mourning war sent against the town where her sister's daugh
 
 She is fifty-eight, tall and grave, and she speaks less in council than any clan mother of the River People.
 
-What she wants is no mourning war, and New Clearing left standing on its own ground.
-
 ## Background
 
 She was a clan mother of the Sturgeon clan when the clan mothers of the River People walked the bottomlands and chose the bend of the river for its black soil, and she was one of those who chose it. She buried the Sturgeon clan's dead in the rebuilt village after the raid, and she has held her tongue in council since.

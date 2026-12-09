@@ -42,7 +42,7 @@ Kelvuma of Ashkarad holds the office of Steward of the Exile Court of the [[affi
 
 ## Background
 
-Kelvuma is the Steward of the Exile Court of the [[affiliation-hseashkarad|House of Ashkarad]] and of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]]. She lives at the exile court in [[place-shebarakhend|Shebarakhend]] and runs the household in Amradad: its servants, its revenues and the clients who come for the house's protection. She is the one who knows how many people the house is still keeping.
+Kelvuma is the Steward of the Exile Court of the [[affiliation-hseashkarad|House of Ashkarad]] and of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]]. She lives at the exile court in [[place-shebarakhend|Shebarakhend]] and runs the household in Amradad: its servants, its revenues and the clients who come for the house's protection.
 
 ## Psyche
 

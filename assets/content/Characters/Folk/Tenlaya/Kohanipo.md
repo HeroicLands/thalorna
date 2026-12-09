@@ -50,8 +50,6 @@ He is seventy and will not be rushed. A party at Bison Ford before the trading m
 
 Either answer costs the pipe something. If he tells the Forks to open its pits, he tells a burned village to feed the band whose raid brought the burning; if he lets it shut them, a pipe that bends once binds nobody the next hungry winter.
 
-What he wants is an answer for the Forks after which the Corn Pipe still binds both sides of the quarrel.
-
 ## Background
 
 He is a man of Bison Ford who learned the songs of the oldest bundle on the river from the bundle keeper before him, in the bundle lodge at the center of the village. He learned the rules of the Corn Pipe, made after the Winter of the Ditch, and took the keeping of both thirty winters ago.

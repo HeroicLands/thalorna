@@ -48,8 +48,6 @@ The lodge owners of the Forks, led by [[being-shewantiyu|Shewantiyu]], have agre
 
 He is fifty, soft-spoken, with a trader's memory for every debt on the river. He lost a sister's son in the raid. A party at the Forks this autumn is asked to witness the trading, and a party that can carry a word to the Coyote band's camp on the winter grass, and bring one back, is doing what he cannot be seen to do.
 
-What he wants is the Forks' cache pits open to every band under the Corn Pipe this autumn, the Coyote band among them.
-
 ## Background
 
 He grew up in the earth-lodge village at the Forks, among the lodges that trade corn for meat and robes each autumn, and he learned the debt of every band on the river from the speakers before him. He has kin in three of the bands through his family's marriages. The village chose him its speaker to bargain with the bands.

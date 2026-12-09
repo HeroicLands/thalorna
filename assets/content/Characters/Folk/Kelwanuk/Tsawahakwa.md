@@ -54,8 +54,6 @@ Yaldukita has told his war canoe captains that after this winter's feast they ma
 
 A party can meet him on the beach at Lamekis, buy a captive from him, sign on as paddlers, or meet his canoe coming up a river in the oak valleys. He fights well and keeps his word to anyone who has paid him.
 
-What he wants is a name high enough to seat him beside his chief, and the captives to buy it.
-
 ## Background
 
 Tsawahakwa was born a young noble of the Bear House at Bear Beach and was set in a canoe as a boy, learning the river bar and the oak valleys behind the Shell-Bead coast from older captains. He took command of a black-and-red Gwemlasis hull and its forty paddlers once he had proved himself in several raiding seasons, and his chief has given him a small name of the house.

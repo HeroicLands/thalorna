@@ -40,7 +40,7 @@ Rukkenod Kenodur holds the office of War Captain among the [[affiliation-kndrtrb
 
 ## Background
 
-He leads the riding parties that strike a distant graze and drive off its herds and the people who tend them. He takes the people before the herds, because the people are the price. A rider he sent with the price in the spring came home with it counted twice.
+He leads the riding parties that strike a distant graze and drive off its herds and the people who tend them.
 
 ## Psyche
 

@@ -48,8 +48,6 @@ He is among the Cairn band's lodges in the valley below [[place-kuntontoshe|Thun
 
 He is twenty, wiry and very serious, and he finds being a contrary harder than any fight. A party that meets him is asked the opposite of what he means, and a party that answers him the right way round is the first company in months that has not watched him for omens.
 
-What he wants is to learn what the Thunders dreamed him for, and to be freed once he has done it.
-
 ## Background
 
 He grew up in the Cairn band among the cairn lanes, restacking stones with the other boys each autumn. He dreamed of the Thunders in the spring and took up the contrary's reversals as the dream required. The band has watched him for omens since.

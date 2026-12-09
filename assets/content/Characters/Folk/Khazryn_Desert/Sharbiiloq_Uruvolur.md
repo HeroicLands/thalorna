@@ -36,11 +36,11 @@ Sharbiiloq Uruvolur is a 56-year-old man who stands 5'11" tall and is of medium 
 
 # Dossier {#dossier}
 
-Sharbiiloq Uruvolur holds the office of Shaman among the [[affiliation-rwlstrb|Uruvolur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-hskrrgn|Ghoshiqor]]. He says the dunes open a street of Vulud at the wrong moment for the bands, because everyone wants to guide there at once. He tells the guides which days the wind will take their tracks.
+Sharbiiloq Uruvolur holds the office of Shaman among the [[affiliation-rwlstrb|Uruvolur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-hskrrgn|Ghoshiqor]]. He says the dunes open a street of [[place-wilud|Vulud]] at the wrong moment for the bands, because everyone wants to guide there at once. He tells the guides which days the wind will take their tracks.
 
 ## Background
 
-He reads the sand and the stars for the days a well will hold. He says the dunes open a street of [[place-wilud|Vulud]] at the wrong moment for the bands, because everyone wants to guide there at once. He tells the guides which days the wind will take their tracks.
+He reads the sand and the stars for the days a well will hold.
 
 ## Psyche
 

@@ -48,8 +48,6 @@ Her younger brother, [[being-waimahalu|Waimahalu]], is the rain chief. At the ca
 
 A party at the Grandmother House for the feast is fed from her storerooms, and a party that can tell her truly who is coming down the roads, and why, gives her something to say when she decides to speak.
 
-What she wants is the canyon feast ended without a Dry Search, and with every town fed.
-
 ## Background
 
 She was born in the Grandmother House of the Cloud clan and learned the storerooms from the house head before her, counting jars as a girl. She became house head twenty years ago and swore her oath in the doorway of the Door House across the canyon.

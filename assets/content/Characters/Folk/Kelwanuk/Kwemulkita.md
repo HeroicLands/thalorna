@@ -59,8 +59,6 @@ What he wants is to see the Eagle House shamed out of the first seat by gifts it
 
 Last winter the Hungry Power took a slave boy of his house into the forest, and the Keeper of the Masks, [[being-gunistalwa|Gunistalwa]], sang him back and gave him a winter name. The boy is a slave again in summer. Kwemulkita has not freed him and has not said why. A party that comes to Malkisis at feast time can be seated as witnesses, and a chief who means to free a slave before the Eagle House wants witnesses who will remember it on every beach.
 
-What he wants is the Orca House's feasts remembered on every beach, and the fifth Kwemulkita's name remembered apart from the first's.
-
 ## Background
 
 Kwemulkita was raised in the Orca House at Orca Beach as heir to the name of a chief whose feast is still remembered on the coast. He took the name as the fifth to hold it, with the Keeper of the Count at his shoulder, and he gives his feasts in the house of the first Kwemulkita, under the mortuary pole where the first lies in his box.

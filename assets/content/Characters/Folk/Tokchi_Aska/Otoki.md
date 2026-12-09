@@ -64,8 +64,6 @@ The Last Shore's captain [[being-chasise|Chasise]] followed the coast south for 
 
 A party at the Shell Fair deals with his people, and a party that wants anything carried up the river to the great mound can send it with his tribute canoes.
 
-What he wants is the Shell Promise kept to the letter at the Great Sun's funeral.
-
 ## Background
 
 He was born in the summit house of Great Shell, where his family has held the chiefship for as long as the coast remembers, and he learned the Shell Promise by heart as a boy. He took his father's place when his father died, and he has recited it at each New Fire since.

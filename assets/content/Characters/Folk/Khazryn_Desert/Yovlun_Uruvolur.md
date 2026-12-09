@@ -40,7 +40,7 @@ Yovlun Uruvolur holds the office of Water-Warden among the [[affiliation-rwlstrb
 
 ## Background
 
-She is the only one of the band who knows all of its waters, and she keeps the order in which they are drawn. A band that loses the secret of its water loses its standing, and she has not lost a well in thirty years. The band's guides work for her word.
+She is the only one of the band who knows all of its waters, and she keeps the order in which they are drawn. The band's guides work for her word.
 
 ## Psyche
 

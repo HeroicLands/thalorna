@@ -49,8 +49,6 @@ He is sixty-six and has not paddled to the islands in ten years. His hands still
 
 The chief of Kulaiwil, [[being-shuqkanan|Shuqkanan]], would like the store's beads in her storehouse at a good rate of keeping, and he has refused her three times. A party can meet him at the brotherhood's house, where he hears requests for crossings and for canoes, and a party that brings home the body of a drowned brother, or news of one, is owed by the store and paid.
 
-What he wants is no brother's widow left to her kin while the store holds a strand.
-
 ## Background
 
 He took the oath of the Canoe Kin as a boy in the long reed house at Canoe Place and learned the bow plank behind the reed-mat screen, where nobody outside the brotherhood walks. He became a master sewer and, in time, the Keeper of the Store, paying from the common store the brothers the voyages leave drowned, crippled or too old.

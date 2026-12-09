@@ -40,7 +40,7 @@ Mollun Qodirur holds the office of Escort among the [[affiliation-qdrrtrb|Qodiru
 
 ## Background
 
-She takes strings down the southern spur and waters them at the ring on the way to the [[place-swoasisbelt|Tellumel]]. An escorted string waters at [Beyuk]{.name data-type="place/site"} once, and she is the rider who brings it to the gate. She has been twice to the Tellumel and says the oasis gardens are not as green as the caravans claim.
+She takes strings down the southern spur and waters them at the ring on the way to the [[place-swoasisbelt|Tellumel]]. An escorted string waters at [Beyuk]{.name data-type="place/site"} once, and she is the rider who brings it to the gate.
 
 ## Psyche
 

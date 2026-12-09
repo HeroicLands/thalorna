@@ -40,7 +40,7 @@ Sharbiiloq Qibudur holds the office of Shaman among the [[affiliation-qbdrtrb|Qi
 
 ## Background
 
-He blesses each year's foals at the laying-out ground each spring and reads the weather for the grass. He keeps the storm rites. He told the dovaq the wells would hold in the year of the drought, and the dovaq has since asked him for little else.
+He blesses each year's foals at the laying-out ground each spring and reads the weather for the grass. He keeps the storm rites.
 
 ## Psyche
 

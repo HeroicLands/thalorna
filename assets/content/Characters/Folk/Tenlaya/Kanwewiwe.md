@@ -48,8 +48,6 @@ The autumn before last he raided two of the One Fire's western towns and brought
 
 He is thirty-eight, tall, scarred, generous and proud, and he laughs at the Forks' demand in public and has not laughed at it in private. A party that wants to go east to the One Fire's towns, or wants the Coyote band's help in a fight, finds him delighted. A party that asks him to go and fetch the thirty-one is asking him to raid the One Fire again, which he has been waiting to be asked.
 
-What he wants is his mother's brother's death at the Red Quarry paid for by the One Fire.
-
 ## Background
 
 He was raised in the lodges of the Coyote band on the Long Grass, the sister's son of its war leader Kanwesawi. He made his first coup young on the raid trails east to the One Fire, and he took the band's war leadership after Kanwesawi was killed at the Red Quarry. His band keeps the robe Kanwesawi wore, with the hole in it.

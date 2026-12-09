@@ -48,8 +48,6 @@ At the Bladder Feast four winters ago, Kavrukali said that the [Taking]{.name da
 
 He is seventy-eight, bald, with a voice that fills the men's house without effort. A party that comes to Walrus Place as guests at a Messenger Feast sits where he tells it to sit. He listens to strangers' accounts of other peoples' customs with real hunger, because he is looking for one that answers a gift to the dead.
 
-What he wants is the Taking answered before he dies, by Whale Point or by the coast for it.
-
 ## Background
 
 He grew up on the benches of the men's house at Walrus Place, learning names, gifts and feuds from the speaker before him, who chose him for his memory. He became speaker when the old man died.

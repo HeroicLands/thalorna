@@ -40,7 +40,7 @@ Rukyaqnar Naqkhakur holds the office of War Captain among the [[affiliation-nqkh
 
 ## Background
 
-He leads the few riders a half-settled tribe keeps, and the hard tribes mock him for it. He keeps the warband small because the moot counts what each ride costs the grain trade. He has told the herders that the tribe that sows barley can be starved by a single burned field.
+He leads the few riders a half-settled tribe keeps, and the hard tribes mock him for it.
 
 ## Psyche
 

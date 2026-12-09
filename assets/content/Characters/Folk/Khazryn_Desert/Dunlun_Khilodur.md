@@ -40,7 +40,7 @@ Dunlun Khilodur holds the office of Salt-Guide among the [[affiliation-khldrtrb|
 
 ## Background
 
-Dunlun is the Salt-Guide of the [[affiliation-khldrtrb|Khilodur]], who takes the salt-strings from the rim of the dead lake [[place-ewod|Evod]] to the Qiiso market-camp. She knows the crust of the dead lake from edge to edge and says where it will bear a laden camel and where it will not. She has heard the sound the crust makes before it gives, and she tells each new rider to listen for it.
+Dunlun is the Salt-Guide of the [[affiliation-khldrtrb|Khilodur]], who takes the salt-strings from the rim of the dead lake [[place-ewod|Evod]] to the Qiiso market-camp.
 
 ## Psyche
 

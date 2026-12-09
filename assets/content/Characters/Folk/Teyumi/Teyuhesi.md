@@ -48,8 +48,6 @@ Three short summers have sent families down the roads from the [[place-wahaulahu
 
 She is tall, tired and stubborn, and she does not ask the people at her door where they came from. A party that arrives hungry is fed. A party that brings corn is welcome beyond anything it expects, and a party that stands with the Door House at the canyon feast, when the two houses meet over this, is remembered.
 
-What she wants is to keep the Door House's door open through another short summer without the canyon turning on the people inside it.
-
 ## Background
 
 She was raised in the Door House among the kin of Hepuluma, who tell the story of the Year of Shut Doors from the women who heard it first. She became house head when the head before her died, and swore the oath of the house heads in the doorway her kin cut in the outer wall.

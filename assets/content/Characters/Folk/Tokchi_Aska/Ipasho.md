@@ -48,8 +48,6 @@ He holds that the Third Gathering has lasted because its Suns kept the rites, an
 
 He is seventy, thin, and courteous in a way that makes most people uneasy. He distrusts the knowers of the swamp towns and has twice tried to have [[being-kachima|Kachima]] of Ash put out. A party that needs the Keepers' leave for anything on the great mound needs his, and a party that can tell him something true about a knower is very welcome.
 
-What he wants is Opahiko sent up to the sky with the full following the rites require.
-
 ## Background
 
 He was born into the hereditary priesthood of the great mound and learned the line of the Suns as a boy from the Eldest Keeper before him. He fed the fire as a junior Keeper for decades, and became Eldest Keeper when his master died.

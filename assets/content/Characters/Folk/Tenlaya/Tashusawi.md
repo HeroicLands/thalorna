@@ -48,8 +48,6 @@ The falls are the great market of the west, and every summer the [[affiliation-k
 
 Tashusawi is seventy-two, white-haired and slow, and he has not decided. The traders are packing to go back before the snow. A party at the falls is asked what its own people do with a bought child, and its answer is weighed.
 
-What he wants is an answer about the girl that the whole camp at the falls can live with after the traders have gone.
-
 ## Background
 
 He was born at Falling Water in the falls band and learned to take salmon from the platform where the first fish of the year is caught, which came to him from his father. He settled quarrels over platforms for the band's elders until he became the oldest man of the band, and he now keeps the peace of the trading.

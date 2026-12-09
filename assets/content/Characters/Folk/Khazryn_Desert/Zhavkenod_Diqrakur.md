@@ -40,7 +40,7 @@ Zhavkenod Diqrakur holds the office of Elder among the [[affiliation-dqrkrtrb|Di
 
 ## Background
 
-His lineage has set more stones in a generation than any other, and the row is the longest of any but the dovaq's. He reckons the feud with the Atarzád by the length of its rows. He argues at the moot that a stone raised is a debt closed and a stone owed is a debt open.
+His lineage has set more stones in a generation than any other, and the row is the longest of any but the dovaq's. He reckons the feud with the Atarzád by the length of its rows.
 
 ## Psyche
 

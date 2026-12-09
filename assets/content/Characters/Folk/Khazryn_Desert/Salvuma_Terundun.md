@@ -42,7 +42,7 @@ Salvuma Terundun holds the office of Warden of the Pans of the [[affiliation-hse
 
 ## Background
 
-She keeps the salt pans on the dry lake-bed west of the walls of [[place-mehrnagord|Mernagord]], and she says when the crust will bear a camel. She keeps the oasis's water, walls and gates in her care as well as the pans, and she knows the lake-bed's crust by the sound it makes underfoot. She says the Atarzád merchants ask more about the pans than about the water.
+She keeps the salt pans on the dry lake-bed west of the walls of [[place-mehrnagord|Mernagord]], and she says when the crust will bear a camel.
 
 ## Psyche
 

@@ -54,11 +54,9 @@ She knows what he has not admitted. Each strand buys less every year, the debts 
 
 :::
 
-What he wants is the first seat on the coast, and his house remembered as the one that took it.
-
 ## Background
 
-Yaldukita is the third of the Bear House of Bear Beach to hold its highest name, raised at the mouth of the South River where the Northern Strand arrives each spring. He took the name when the house was small among the coast's houses and has made it matter by giving feasts the Eagle House has not matched, and by selling captives to any house that can pay.
+Yaldukita was raised at the mouth of the South River, where the Northern Strand arrives each spring. He took the name when the Bear House was small among the coast's houses and has made it matter by giving feasts the Eagle House has not matched, and by selling captives to any house that can pay.
 
 His house has been rising since he took its name, and he has found that the surest way to rise is to give more than the house above him can answer.
 
@@ -86,7 +84,7 @@ Welcome
 ### Weaknesses
 
 Every feast raises the next
-: He has given two feasts the Eagle House has not matched and gives a third this winter, and a feast that fails would cost him the seat.
+: He gives a third feast this winter, and a feast that fails would cost him the seat.
 
 Dependent on his captains
 : His wealth comes from raids that his captains lead, and a captain with ambitions of his own is a danger.

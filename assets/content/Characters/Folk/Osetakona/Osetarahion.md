@@ -51,8 +51,6 @@ She is sixty-two, warm, patient and relentless. Her village's rememberer, [[bein
 
 She is pressing the old rememberer to take a Rapids child as his third apprentice, because a Rapids rememberer would keep the Founding at First Sugar for another lifetime. He has buried two apprentices and would choose the third himself, and she knows that the man who is her best argument counts her pressure against her.
 
-What she wants is the great council's Kettle at First Sugar, beside the trees where the Grove began.
-
 ## Background
 
 She was raised in a First Sugar longhouse and tapped the First Grove each thaw beside the clan mothers of the Falls People, so she knows them by name and by their sugar. The women of her line gave her the title of clan mother. She has spent her years in it bringing the Rapids People's case for the Kettle to the clan mothers who could grant it.

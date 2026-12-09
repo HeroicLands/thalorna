@@ -40,7 +40,7 @@ Dunyemok Bodekur holds the office of Clan Head among the [[affiliation-bodekrtrb
 
 ## Background
 
-Dunyemok is the head of a [[affiliation-bodekrtrb|Bodekur]] clan, who holds its deep wells at the foot of a black mesa and answers to the Word for every rider of it. His clan swore the Word at [Akhaq]{.name data-type="place/site"} on the tribe's return to the sands and has kept its wells since. A wide scar runs across the back of one hand from a rope that ran out.
+Dunyemok is the head of a [[affiliation-bodekrtrb|Bodekur]] clan, who holds its deep wells at the foot of a black mesa and answers to the Word for every rider of it. A wide scar runs across the back of one hand from a rope that ran out.
 
 ## Psyche
 

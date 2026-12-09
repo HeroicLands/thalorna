@@ -48,8 +48,6 @@ Every few years the canoes come north with warriors instead of goods and land at
 
 He is fifty, gray at the temples, patient, and he trusts the Cedar leader who comes every year, [[being-kwayukapala|Kwayukapala]] of the [[affiliation-eaglehouse|Eagle House]], as far as he trusts anyone who comes by sea. A party that comes north with the Cedar canoes is met on the beach by him and watched until it leaves.
 
-What he wants is a midsummer trade that never turns into a raid, and seven names he can give to children again.
-
 ## Background
 
 He was born at Trading Shore and first stood on the beach at the midsummer trade as a boy carrying boxes for his father. He learned the Cedar speech a word at a time at each trade and from the ransoming, and the village has put him forward at the trade since the last raid.

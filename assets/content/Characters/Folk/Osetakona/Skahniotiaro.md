@@ -48,11 +48,9 @@ He keeps nothing. Every hide he brings home goes to the longhouse, and he is the
 
 The last raid on Birches, two springs ago, came from his birth band, and two of the village's young men died. He carried the pipe to the band that summer and brought home a truce and two of their sons as hostages, raised in the village as Elk kin. Half the village calls it the best answer anyone could have given. The other half asks why the raid came from his band, and why the truce was so easy to get. No one, Skahniotiaro included, can say which people he would stand with if a truce failed, and some in his village still watch him after thirty years.
 
-What he wants is a peace that never makes him choose between the people who bore him and the people who raised him.
-
 ## Background
 
-He was born among the Grass People and taken in a mourning war at nine. An Elk clan mother of Birches whose son had drowned adopted him in the son's place, and he grew up in her longhouse speaking both tongues, hunting for it and clearing her daughters' fields. She named him her clan's speaker six years ago, and the great council has sent him to the Red Quarry since.
+An Elk clan mother of Birches whose son had drowned adopted him in the son's place, and he grew up in her longhouse speaking both tongues, hunting for it and clearing her daughters' fields. She named him her clan's speaker six years ago, and the great council has sent him to the Red Quarry since.
 
 ## Psyche
 

@@ -50,8 +50,6 @@ He is thirty-eight, handsome, generous with his catch and well liked by his crew
 
 In his second winter in the east a family of the older people shared a breathing hole with his crew when the ice failed them. He does not say so in the men's house, because a man who owes Those Who Give Way cannot also call their point a gift.
 
-What he wants is a point of his own in the east, whoever hunts from it now.
-
 ## Background
 
 He was born into the first men's house of Whale Point and paddled in a boat-holder's crew from boyhood. Tikumalu chose him to command one of the two boats sent east because he brought a full catch home from every season, and he has wintered twice in the east since.

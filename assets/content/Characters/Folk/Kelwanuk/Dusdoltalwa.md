@@ -48,8 +48,6 @@ He sells canoes to every house that pays. In five years he has sold six to the [
 
 He is fifty-two, heavy and genial, a generous host and a slow payer. His master builder, [[being-kelwatsuma|Kelwatsuma]], has never sat at his feasts. A party that wants a canoe, or wants to know who is buying them, talks to Dusdoltalwa. He tells the truth about a buyer when the truth weakens a rival, and the party that carries it does his work for him.
 
-What he wants is the Thunderbird House first on the coast again, whichever house has to fall to put it there.
-
 ## Background
 
 Dusdoltalwa was raised as heir of the Thunderbird House at Thunderbird Beach, whose poles are the oldest on the coast, and grew up among its cedars and canoe sheds on the island. He succeeded to the chief's name when his house was already second to the Eagle House, and he has spent his chieftainship selling the hulls his master builder makes and trading canoes for grease in the lean years.

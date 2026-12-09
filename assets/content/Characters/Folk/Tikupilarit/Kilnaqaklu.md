@@ -48,8 +48,6 @@ He is a great-grandson of one of the two children of the eastern camp whom [Kiln
 
 He is forty-five, deliberate, broad in the shoulder from twenty springs at the paddle. He has never said in the men's house what he thinks of the Taking. A party that has traveled east along the northern ice, or met the people the coast calls Those Who Give Way, is someone he will feed and question for a week.
 
-What he wants is a gift sent east from Whale Point's own boats to whatever is left of the people his great-grandfather came from.
-
 ## Background
 
 He was raised in the second men's house of Whale Point among the descendants of the eastern camp's children, and he learned the silence of that house at the Asking before he learned to paddle. He built his boat's crew from his own house, and has outfitted it for twenty springs.

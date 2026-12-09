@@ -40,7 +40,7 @@ Atazlun Oroqidur holds the office of Keeper of the Feud among the [[affiliation-
 
 ## Background
 
-Atazlun is the Keeper of the Feud of the [[affiliation-rqdrtrb|Oroqidur]], a small tribe with few feuds. She knows each of them to the year and keeps the debts of blood the tribe owes and is owed on a counting-cord of red wool wound twice round her wrist. She says the best feud is the one never opened, and she has kept three closed.
+Atazlun is the Keeper of the Feud of the [[affiliation-rqdrtrb|Oroqidur]], a small tribe with few feuds. She knows each of them to the year and keeps the debts of blood the tribe owes and is owed on a counting-cord of red wool wound twice round her wrist.
 
 ## Psyche
 

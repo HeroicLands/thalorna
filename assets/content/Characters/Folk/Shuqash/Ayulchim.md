@@ -46,8 +46,6 @@ Ayulchim, Moon Rising, is the counter (_alpilik_) of [[place-shuqwil|Bead Place]
 
 When the chief of Shuqwil died in a coughing sickness, leaving a daughter of nine, Ayulchim held the town's beads for three winters, paid its debts, gave its feasts in the child's name, and at the child's first feast as chief counted every bead back to her in front of the town. The count came out to the bead. That chief, [[being-shiyawliq|Shiyawliq]], is fifteen now, and the island's canoe masters, who would like a larger share of the cargoes, test her every spring. Ayulchim has never been anything but a keeper, and she has no beads to speak of herself.
 
-What she wants is to see Shiyawliq hold the town on her own count.
-
 ## Background
 
 She was born in Shuqwil and drilled beads from the age of seven, and she taught the drill to more than a hundred girls before she took the counter's doorway through which every strand of the island passes. She has held the town's beads in trust once, for a child chief, and has never had beads of her own.

@@ -40,7 +40,7 @@ Tavaqkharu Diqrakur holds the office of Stone-Setter among the [[affiliation-dqr
 
 ## Background
 
-He knows every stone in the tribe's field, the man it stands for and the man who killed him. He raises no stone for a kill the moot has not heard witnessed, and the dovaq's own row is counted by his word. The tribe reads a man by his row, and the stone-setter is the one who sets its length.
+The tribe reads a man by his row, and the stone-setter is the one who sets its length.
 
 ## Psyche
 

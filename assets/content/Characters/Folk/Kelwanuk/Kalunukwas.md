@@ -54,8 +54,6 @@ The seventh Kalunukwas holds that the first was right, and that the ruling reach
 
 Three winters ago Kwemulkita wanted to give a feast to shame a rival, and she told him before his whole house that the count could not pay it and the house would be in debt for ten years. He did not give it. The [[affiliation-bearhouse|Bear House]] has asked her whether she will count the [Northern Strand]{.name data-type="lore/custom"} as its gift, and she has said that she will count what is given at the feast and nothing about where it came from.
 
-What she wants is a freed slave counted as a person on every beach of the coast.
-
 ## Background
 
 Kalunukwas is the seventh woman of the Orca House to take the name, trained from girlhood by the sixth in the memory of every gift the house gives and receives. She sat behind her predecessor at the feasts for years, saying the counts under her breath, and the house gave her the name when she could say forty years of feasts without a mistake.

@@ -48,8 +48,6 @@ He is a Crane man of the Falls People with Island blood. The Crane clan of the F
 
 He is forty-five, lean from walking, and the best talker on the grass the Grove has. He speaks for nobody's line, so he says what he thinks, which no titled speaker may. A party at the great council finds him the easiest man there to approach and the hardest to bargain with, because nobody can order him to agree.
 
-What he wants is a seat the Crane clan can pass on to someone after him.
-
 ## Background
 
 He was raised a Crane man of the Falls People at the Kettle, among kin who recite the Breaking at every Feast of Bones and keep the Island songs. He carried a pipe through the Grass People's country in a war year, and the great council gave him a sapling's seat for it. He has walked the grass many times since.

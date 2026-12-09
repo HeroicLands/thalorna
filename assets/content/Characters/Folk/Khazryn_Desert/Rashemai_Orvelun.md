@@ -36,13 +36,13 @@ Rashemai Orvelun is a 58-year-old man who stands 5'10" tall and is of light buil
 
 # Dossier {#dossier}
 
-Rashemai Orvelun holds the office of Keeper of the Codes of the [[affiliation-cnclprinces|Council of the Princes]]. He lives at the exile court in [[place-shebarakhend|Shebarakhend]]. A Delkoshekh of a quarter in a held city writes to him to ask what a point of law is, and he answers on the Council's authority and in the Council's own terms. He keeps the codes as they were written and says so.
+Rashemai Orvelun holds the office of Keeper of the Codes of the [[affiliation-cnclprinces|Council of the Princes]]. He lives at the exile court in [[place-shebarakhend|Shebarakhend]]. He keeps the codes as they were written and says so.
 
 ## Background
 
-**The post.** He is the Delkoshekh the Council of the Princes charges with the codes by which the Tellumi quarters of the four held cities govern themselves: [[place-oasishirvn|Shirvan]], [[place-ashkarad|Ashkarad]], [[place-zargandur|Zargandur]] and [[place-kethramir|Kethramír]]. He lives at the exile court in [[place-shebarakhend|Shebarakhend]].
+**The post.** He is the Delkoshekh the Council of the Princes charges with the codes by which the Tellumi quarters of the four held cities govern themselves: [[place-oasishirvn|Shirvan]], [[place-ashkarad|Ashkarad]], [[place-zargandur|Zargandur]] and [[place-kethramir|Kethramír]].
 
-**The letters.** A Delkoshekh of a quarter in a held city writes to him to ask what a point of law is, and he answers on the Council's authority and in the Council's own terms. He keeps the codes as they were written and says so.
+**The letters.** A Delkoshekh of a quarter in a held city writes to him to ask what a point of law is, and he answers on the Council's authority and in the Council's own terms.
 
 **Now.** The Council has one position toward the Atarzád and funds a quiet network that tells the exile houses how matters stand in the held cities. The quarters live by his codes inside cities the Atarzád hold, and a Delkoshekh who finds a case the codes do not cover writes to him.
 

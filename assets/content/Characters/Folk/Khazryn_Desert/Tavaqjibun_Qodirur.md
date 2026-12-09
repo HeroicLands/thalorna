@@ -40,7 +40,7 @@ Tavaqjibun Qodirur holds the office of Ring-Warden among the [[affiliation-qdrrt
 
 ## Background
 
-He opens the ring's one gate at dawn and shuts it at dusk, and he counts each person in and out. He has built or rebuilt every course of stone in the wall that stands higher than his head. A Qodirur enters freely, a client family enters to water its flocks and leaves when they have drunk, and a stranger enters as the dovaq's guest or not at all. Since the dovaq closed the gate to the gathering man's riders, he has counted the clients' flocks at the gate more closely than before.
+A Qodirur enters the ring freely, a client family enters to water its flocks and leaves when they have drunk, and a stranger enters as the dovaq's guest or not at all. Since the dovaq closed the gate to the gathering man's riders, he has counted the clients' flocks at the gate more closely than before.
 
 ## Psyche
 

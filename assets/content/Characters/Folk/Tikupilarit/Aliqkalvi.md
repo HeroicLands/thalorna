@@ -48,8 +48,6 @@ Villages send men across the ice in late winter to see the Asking danced in Napa
 
 She is forty, small, with ivory dust in the creases of her hands. Napamiq's carvers also make the toggling harpoon heads the whole coast prefers, and she makes those too, between masks. A party that wants a harpoon head, a needle case or a carved figure can trade with her for it, and a party that has seen the masks of other peoples, and can describe them, is the only kind of visitor she seeks out.
 
-What she wants is to carve one mask so true to what the shaman saw that the wind does not take it.
-
 ## Background
 
 She was born at Cliff Place and learned carving from the island's old mask maker, first cutting needle cases and harpoon heads and then masks. She took the old carver's place when his hands failed, and carves to whatever the shaman Pinaqaklu describes.

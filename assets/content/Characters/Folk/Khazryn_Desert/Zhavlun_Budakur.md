@@ -40,7 +40,7 @@ Zhavlun Budakur holds the office of Guide among the [[affiliation-bdkrtrb|Budaku
 
 ## Background
 
-She knows each well on the tribe's stretch of the road and the order in which a string must water at it. A caravan that has bought her passage reaches the Tantsou patrols on the day she names. The tribe is paid by the Empire to keep the pass clear, and she guides the strings that cross it.
+She knows each well on the tribe's stretch of the road and the order in which a string must water at it. The tribe is paid by the Empire to keep the pass clear, and she guides the strings that cross it.
 
 ## Psyche
 

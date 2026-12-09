@@ -40,7 +40,7 @@ Zhavtoliz Jobizur holds the offices of Elder and Keeper of the Feud among the [[
 
 ## Background
 
-He is an Elder and Keeper of the Feud, and he records the blood owed and blood paid between the kindreds of the tribe. His recollection of custom settles what the young dispute, and no settlement between kindreds is reckoned without his count. He knows which taken-in family owes what to whom, and he reads the cord aloud when asked.
+He is an Elder and Keeper of the Feud, and he records the blood owed and blood paid between the kindreds of the tribe.
 
 ## Psyche
 

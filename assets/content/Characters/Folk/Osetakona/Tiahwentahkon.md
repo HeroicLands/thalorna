@@ -49,8 +49,6 @@ He is thirty, scarred along one arm, and the best fighter in the [[place-tionhse
 
 He posts the young men on the ridges while the women work the black bottomland. A party passing through the Southern Rivers meets his scouts first. A party willing to go south and bring back word of the One Fire's northern towns, their walls and their war parties, can name its price to him.
 
-What he wants is a mourning war raised from every River People village for the fourteen dead of New Clearing.
-
 ## Background
 
 He grew up in the River People's villages of the Southern Rivers and learned the bow on the ridges above the fields, where the young men stand watch while the women work. He was twenty-five when the village moved to the bend of the river. After the raid he led the party that followed the raiders south, and the village has looked to him for its defense since.

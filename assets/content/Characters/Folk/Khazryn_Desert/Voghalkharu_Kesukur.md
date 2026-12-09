@@ -40,7 +40,7 @@ Voghalkharu Kesukur holds the office of War Captain among the [[affiliation-kskr
 
 ## Background
 
-He leads the riders of the tribe, whose range lies a day's ride from the oasis of Vomek, and he takes them out only to defend what they hold. He rides out with his wife's herds and comes home to his mother's line. He holds that the dead of Vomek are the tribe's to keep and not to avenge.
+He rides out with his wife's herds and comes home to his mother's line.
 
 ## Psyche
 

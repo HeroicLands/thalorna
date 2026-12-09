@@ -48,8 +48,6 @@ The price of every canoe goes into the boxes of his chief, [[being-dusdoltalwa|D
 
 He knows every war canoe on the coast by the set of its bow, and he knows which house owns it now. A party hunting a raiding canoe, or the captive it carried, can ask him whose it is, and he can answer if he chooses. A party that wants a canoe of its own must get it from his chief.
 
-What he wants is a seat at a feast for the man who built the coast's canoes, before his hands give out.
-
 ## Background
 
 Kelwatsuma was born a commoner of Thunderbird Beach and apprenticed as a boy to the master builder of the Thunderbird House, learning to read a standing cedar for the hull it holds. He took over the shed when his master's hands failed, and he has built the house's war canoes since, with burn scars from the steaming stones to show for it.

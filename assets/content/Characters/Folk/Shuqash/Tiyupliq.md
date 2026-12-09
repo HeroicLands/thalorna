@@ -48,8 +48,6 @@ The dream drink belongs to the priests by the society's oath, and in the [[place
 
 She knows that the priests' price is what keeps the valley children away from the priests' cup. Lowering it would cut the astronomer-priests' own living, and the society would not forgive the Sky Elder who did it.
 
-What she wants is the dream drink back in the priests' keeping, in the valleys as on the coast.
-
 ## Background
 
 She is a woman of the chief's kin of Canoe Place whose family paid the society's entry, and she learned the sky in the astronomer-priests' house on the rise behind the town. The priests chose her Sky Elder from among themselves, and she has kept the Measure of Kulaiwil in the house since.

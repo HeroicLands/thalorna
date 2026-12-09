@@ -56,8 +56,6 @@ His chief means to sell the route, and he would not sail it for what it carries;
 
 A party that wants to go south by sea needs a captain who can find the way, and he is the best on the coast. He takes passengers who can paddle and keep quiet, and he sets his own course once the shore is out of sight.
 
-What he wants is a quiet crew, a sound hull and a sea that keeps its weather.
-
 ## Background
 
 He was born at Last Shore into a family of canoe builders and went out as a boy on a captain's southern run, bailing and watching the sky. He earned his own double canoe by being the one hand the old captains trusted to find the coast again, and has made the run nine times.

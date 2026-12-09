@@ -40,7 +40,7 @@ Sharlun Tijodur holds the office of Marker among the [[affiliation-tjdrtrb|Tijod
 
 ## Background
 
-She marks every Tijodur from childhood with the beasts of the child's line, in blue, and she decides which beasts belong to which line. She says the marks are how the tribe knows who is owed for whom. The mound-keeper holds the count of the dead in the mounds, and she holds the count of the living who carry their lines.
+She marks every Tijodur from childhood with the beasts of the child's line, in blue, and she decides which beasts belong to which line. The mound-keeper holds the count of the dead in the mounds, and she holds the count of the living who carry their lines.
 
 ## Psyche
 

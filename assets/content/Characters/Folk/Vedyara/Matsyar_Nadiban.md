@@ -39,8 +39,6 @@ Matsyar lives at [[place-nadipada|Nadipada]], in the [[place-rajepurjnpd|Rajepur
 
 Matsyar fishes from the boat his father left him and has twice helped move [[place-nadipada|Nadipada]]. The village is the one Rajapuri settlement the river has taken twice, so its head is a man who has done the work of moving.
 
-He reads the river like a ledger and says the channel will move again within his life.
-
 ## Psyche
 
 ### Personality

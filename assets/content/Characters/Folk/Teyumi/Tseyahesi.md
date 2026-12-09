@@ -48,8 +48,6 @@ In the last dry run her own grandchildren went hungry while the jars stood full,
 
 She is sixty-two, small and straight-backed, and she knows the corn of every clan in the canyons: which seed comes up in a dry spring, which in a wet one, which the south sends and which the north grows. A party that brings seed from another country is the most interesting thing she has seen in years. A party that asks her to open the jars to anyone outside her clan is refused, politely, every time.
 
-What she wants is the Corn clan planting from its own seed in the first wet spring, whatever the dry years cost before it.
-
 ## Background
 
 She learned the seed from her mother's mother, who kept the Corn clan's jars before her, and she has traded and tested seed from every clan of the canyons since she was a girl. She took the jars when her grandmother died, and no one else has held them open since.

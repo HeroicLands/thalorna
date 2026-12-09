@@ -48,8 +48,6 @@ The war party came because the Coyote band of the [[place-watotenlargn|Long Gras
 
 She is a thin, hard woman of fifty-five, living in a lodge her sisters' husbands are still roofing. The village's speaker, [[being-hetanwinte|Hetanwinte]], says the Forks is doing what the [Burned Village]{.name data-type="place/site"} did; she says the Burned Village shut its pits against the hungry, and the Coyote band is not hungry. A party willing to go east into the One Fire's country after the captives has her blessing, her best robes, and the whole village's.
 
-What she wants is her youngest daughter brought home from the One Fire, by the band whose raid let her be taken.
-
 ## Background
 
 She grew up at the Forks behind the deepest ditches on the river, among the lodge owners who have said at every autumn trading that the bands make the names and the villages pay. She became its eldest lodge owner, and when the war party burned her lodge with seventeen others she was the one who called the lodge owners together in the bundle lodge.

@@ -48,8 +48,6 @@ The first to hold his name gave the [Killing Feast]{.name data-type="lore/histor
 
 The [[affiliation-bearhouse|Bear House]] of [[place-lamekis|Bear Beach]] has given two feasts in four years that the Eagle House has not matched, and gives a third this winter. Lukwahakwa has broken one copper already to answer the second, and his commoners have worked two summers at the weir and the rendering pits for the feast he has not given. If he cannot answer, the next feast of the coast seats the Bear House first. Tuklaskapala has told him that the Bear House's wealth is beads paid by frightened towns, and that the Eagle House should say so at its feast. Lukwahakwa has answered that the first chiefs of the Eagle House grew rich on captives too, and that a house that asks where its rival's wealth came from invites the same question about its own.
 
-What he wants is a feast great enough to answer the Bear House, so that the first seat stays with the Eagle House.
-
 ## Background
 
 Lukwahakwa was born into the Eagle House at Eagle Beach and was raised as a chief's heir among the posts of the largest of the twelve houses on the beach. He took the highest name of the house as the ninth to hold it, and with it the first seat on the coast of the Cedar People, which the house has held for four generations of chiefs.

@@ -40,7 +40,7 @@ Orvlun Kesukur holds the office of Guide among the [[affiliation-kskrtrb|Kesukur
 
 ## Background
 
-She holds the tribe's routes through the central sands and takes strings across them, from [[place-wemaq|Vomek]] to [[lore-celestialroad|the Celestial Road]]. She will not take a caravan past the oasis at night. She says a caravan that passes Vomek in the dark has not been told what it passes.
+She holds the tribe's routes through the central sands and takes strings across them, from [[place-wemaq|Vomek]] to [[lore-celestialroad|the Celestial Road]]. She will not take a caravan past the oasis at night.
 
 ## Psyche
 

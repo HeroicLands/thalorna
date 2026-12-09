@@ -50,8 +50,6 @@ He is exact, unsmiling and fair, and the plain trusts him more than it likes him
 
 His answer to the Keeper has made the Canal House a door the south now knows, and he does not want what follows. Every southern trader brings mouths and animals to canals he rations by turns, and the farmers who lose a turn to a guest's mules will blame the canal chief who fed him.
 
-What he wants is every turn of water on the plain kept, and no house in the canyons telling the Canal House whom it may feed.
-
 ## Background
 
 He was raised among the ditch tenders of the Canal Plain and learned each head gate by walking the canals with the sun watcher at planting and at flood. He became canal chief when the chief before him could no longer walk the main canal, and has named the turns of water since.

@@ -40,7 +40,7 @@ Tavaqlun Oroqidur holds the offices of Shaman and Elder among the [[affiliation-
 
 ## Background
 
-She is the eldest singer of the Oroqidur and holds the tribe's star-prophecies, which she sings to the young rangers before they ride. She says the sky of the deep sands has been read wrongly by every other tribe. The tribe weighs a stranger's vision of the sky against her songs, and a vision that matches them is treated as a summons.
+She is the eldest singer of the Oroqidur and holds the tribe's star-prophecies, which she sings to the young rangers before they ride. The tribe weighs a stranger's vision of the sky against her songs, and a vision that matches them is treated as a summons.
 
 ## Psyche
 

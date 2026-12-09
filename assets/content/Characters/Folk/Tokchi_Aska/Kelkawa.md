@@ -58,8 +58,6 @@ What she wants is Pakalo's bones left where they lie, and the Keepers never told
 
 She is sixty-nine, deaf in one ear and impossible to hurry. A party fleeing the heartland can ask her for a place in the swamp, and she asks hard questions before she gives one. A party sent by the Keepers is shown round Ash courteously and slowly.
 
-What she wants is Ash kept a refuge, and the Keepers' men kept out of it.
-
 ## Background
 
 She was born in the oldest family of Ash and learned the story of the town's founding from her grandmother, whose place she took at the New Fire. Her clan, then the largest, came to her for its quarrels, and the town found it easier to bring the rest.

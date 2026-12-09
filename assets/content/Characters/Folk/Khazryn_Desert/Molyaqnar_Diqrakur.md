@@ -40,7 +40,7 @@ Molyaqnar Diqrakur holds the office of Escort among the [[affiliation-dqrkrtrb|D
 
 ## Background
 
-He rides with a string from the southern spur down to the [[place-swoasisbelt|Tellumel]] and back, hired out to caravans bound for the Tellumel or [[affiliation-kngdmmrdd|Amradad]]. He has never lost a camel. A tribe that guards a string does not raid it, and he is the proof. He knows the gardens of the outer oasis from the outside, and he keeps that knowledge to himself.
+He rides with a string from the southern spur down to the [[place-swoasisbelt|Tellumel]] and back, hired out to caravans bound for the Tellumel or [[affiliation-kngdmmrdd|Amradad]]. He has never lost a camel. A tribe that guards a string does not raid it, and he is the proof.
 
 ## Psyche
 

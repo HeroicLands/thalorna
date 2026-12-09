@@ -44,7 +44,7 @@ Vilaqlun Naqkhakur is the dovaq of the [[affiliation-nqkhkrtrb|Naqkhakur]], a [[
 
 **The dovaq.** The moot chose her, and the heads of the winter houses sit in it beside the heads of the herding tents. The housemasters outnumber the herders, and grain and sown ground decide more at the moot than grazing does.
 
-**Now.** The tribes of the steppe say that a union comes to the soft first. She has made up her mind to pay rather than fight, with a tithe of barley and a road open to the gathering man's riders. The herders say a tribe that pays first is the tribe the union eats first, and the housemasters want a guarantee against the Chuyelur that the man has not been asked for.
+**Now.** The tribes of the steppe say that a union comes to the soft first. The herders say a tribe that pays first is the tribe the union eats first, and the housemasters want a guarantee against the Chuyelur that the gathering man has not been asked for.
 
 ## Psyche
 

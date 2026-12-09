@@ -40,7 +40,7 @@ Tavaqkharu Koserur holds the offices of Elder and Keeper of the Feud among the [
 
 ## Background
 
-He is an Elder and keeps the count of the Koserur's debts to the Kenodur and the Qibudur. He knows the eight Koserur held by the Kenodur by name and by line, and he knows the price asked for them to the horse. He sits at the dovaq's left and tells him what the old feuds cost if the tribe buys the Jobizur's protection.
+He is an Elder and keeps the count of the Koserur's debts to the Kenodur and the Qibudur. He sits at the dovaq's left and tells him what the old feuds cost if the tribe buys the Jobizur's protection.
 
 ## Psyche
 

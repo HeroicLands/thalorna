@@ -60,8 +60,6 @@ The war parties of Two Rivers go up the Maple People's valleys on Naksochi's ord
 
 :::
 
-What he wants is to be named the Great Sun's heir.
-
 ## Background
 
 He was born on Sun Mound as the Sun Mother's son and went west to Falcon Mound as a young man to train with the falcon dancers. Three wars against the plains have made him the war leader the western towns love, and the Falcon Chief the Keepers favor.

@@ -48,8 +48,6 @@ He is thirty-five, lean, quiet, and owns almost nothing; what he takes he gives,
 
 A party on the eastern grass that needs a guide, a hunter or a fighter who keeps his word can do no better. A party that offers him wealth finds he has nowhere to keep it.
 
-What he wants is to die with nothing left in his lodge to give.
-
 ## Background
 
 He was born Kuntonwiwan, Stands in Thunder, in the Cairn band, which keeps the drive lanes at Thunder Cliff, and he grew up restacking the cairns each autumn and learning the drive. In his twentieth winter he came home from his first raid on a town of the One Fire with four robes and gave all four away before he reached his mother's lodge. The band gave him his new name for it.

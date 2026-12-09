@@ -56,8 +56,6 @@ A party that travels with the plains bands, or speaks their tongue, is the kind 
 
 A party crossing between the One Fire and the grass passes his walls, and he can find it a band that will receive it.
 
-What he wants is the autumn trade with the plains bands kept, and no war west while he holds the mound.
-
 ## Background
 
 He was born on the western bank and went on the spring raids against the plains bands as a young man until an arrow lamed him. He turned his long memory of the band leaders to trade, and the town made him Mound Chief of Falcon Mound for it.
@@ -100,7 +98,7 @@ The Great Sun, whose fire the mound serves.
 
 ## Plot Hooks
 
-1. **A band that will receive you.** A party crossing between the One Fire and the grass passes Ikinko's walls, and he can find it a band that will receive it.
+1. **A band that will receive the party.** A party crossing between the One Fire and the grass passes Ikinko's walls, and he can find it a band that will receive it.
 2. **The autumn trade.** Ikinko asks the party to witness the autumn trading under the red pipe below the outer wall, and to tell him if anyone breaks the peace of the ground.
 3. **Captives across the grass.** A captive of the plains bands held at Falcon Mound has kin who want to buy him back. Ikinko asks the party to carry the offer west.
 4. **The muster.** Naksochi's warriors muster at the mound Ikinko keeps, and Ikinko asks the party what it has heard of the war the Falcon Chief wants.

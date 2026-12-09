@@ -40,7 +40,7 @@ Moljilaq Vurakur holds the office of Silver-Rider among the [[affiliation-vrkrtr
 
 ## Background
 
-He rides the circuit of the four paying communities each autumn with a column of riders behind him and counts the silver in front of each headman. The communities pay without being asked twice, and he is the face of the asking. He hears what is said in the headmen's houses, and he tells the dovaq all of it.
+He rides the circuit of the four paying communities each autumn with a column of riders behind him and counts the silver in front of each headman. The communities pay without being asked twice, and he is the face of the asking.
 
 ## Psyche
 

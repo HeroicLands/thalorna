@@ -48,8 +48,6 @@ Last autumn the drive went too well: well over a thousand animals went over the 
 
 He is honest, stubborn and not cruel, and he has the warrior societies behind him, whose members police the drive. A party in the valley below Thunder Cliff this autumn is asked which of the two it believes, and a party that can find where the herd has gone has found what both of them need.
 
-What he wants is the drive at Thunder Cliff run this autumn, with the bundle opened or without it.
-
 ## Background
 
 He grew up in the Cliff band, ran the cairn lanes at Thunder Cliff as a boy for the older drivers, and rose through the warrior societies that police the drive. The bands named him hunt chief for each of the two drives he has led there, and named him again at this summer's gathering.

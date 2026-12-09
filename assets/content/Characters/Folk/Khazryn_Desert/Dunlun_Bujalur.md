@@ -40,7 +40,7 @@ Dunlun Bujalur holds the office of Horse-Seller among the [[affiliation-bjlrtrb|
 
 ## Background
 
-Dunlun is the Horse-Seller of a [[affiliation-bjlrtrb|Bujalur]] camp, who sells the [[place-eastrnmrch|March]]'s garrison remounts at the horse fairs of the outer caravanserais. She knows every horse a Bujalur camp has sold the March and what the quartermaster paid for it. She has begun to wonder who sold the boys the horses with the March's brand on them.
+Dunlun is the Horse-Seller of a [[affiliation-bjlrtrb|Bujalur]] camp, who sells the [[place-eastrnmrch|March]]'s garrison remounts at the horse fairs of the outer caravanserais.
 
 ## Psyche
 

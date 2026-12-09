@@ -40,7 +40,7 @@ Zhavkharu Uruvolur holds the offices of Elder and Keeper of the Feud among the [
 
 ## Background
 
-He is an Elder and Keeper of the Feud of the band, and he records the few blood-debts the bands carry. The bands sell guiding and news and stay out of the grass tribes' quarrels, and he keeps it so. He says a band that enters a feud has told another tribe where its water is.
+He is an Elder and Keeper of the Feud of the band, and he records the few blood-debts the bands carry.
 
 ## Psyche
 

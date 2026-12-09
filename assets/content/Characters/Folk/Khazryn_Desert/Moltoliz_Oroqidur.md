@@ -40,7 +40,7 @@ Moltoliz Oroqidur holds the offices of Guide and Water-Warden among the [[affili
 
 ## Background
 
-A rider who finds an Oroqidur camp has been led to it, and he is the one who led him. He keeps the order of the watering at the hidden oasis, which holds the tribe of perhaps forty families for part of the year. He learned the way to the water on foot as a child, with an elder, in stages over years, and he has led the few who were brought to it since.
+He keeps the order of the watering at the hidden oasis, which holds the tribe of perhaps forty families for part of the year. He learned the way to the water on foot as a child, with an elder, in stages over years, and he has led the few who were brought to it since.
 
 ## Psyche
 

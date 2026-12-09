@@ -36,11 +36,11 @@ Rukkharu Savaghur is a 35-year-old man who stands 5'5" tall and is of light buil
 
 # Dossier {#dossier}
 
-Rukkharu Savaghur holds the office of War Captain among the [[affiliation-svghrtrb|Savaghur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-hskrrgn|Ghoshiqor]]. He leads the raids south into the Jobizur and Koserur grass in spring, and his riders follow because the herds need to be replaced. He wants the gathering man's war so that the tribe may raid at someone else's cost.
+Rukkharu Savaghur holds the office of War Captain among the [[affiliation-svghrtrb|Savaghur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-hskrrgn|Ghoshiqor]]. He leads the raids south into the [[affiliation-jbzrtrb|Jobizur]] and [[affiliation-ksrrtrb|Koserur]] grass in spring, and his riders follow because the herds need to be replaced. He wants the gathering man's war so that the tribe may raid at someone else's cost.
 
 ## Background
 
-He leads the raids south into the [[affiliation-jbzrtrb|Jobizur]] and [[affiliation-ksrrtrb|Koserur]] grass in spring, and his riders follow because the herds need to be replaced. Last winter's ice killed most of the tribe's herds, and a raid is how a poor tribe lives through a bad year.
+Last winter's ice killed most of the tribe's herds, and a raid is how a poor tribe lives through a bad year.
 
 ## Psyche
 

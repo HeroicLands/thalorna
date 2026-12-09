@@ -40,7 +40,7 @@ Yovjibun Qibudur holds the offices of Guide and Water-Warden among the [[affilia
 
 ## Background
 
-He is the Guide and Water-Warden of the tribe. The eastern grass is wide and its wells are far apart, and he knows each of them by the colour of its water. He guides the horse-strings to the central steppe and says what each string is worth at each camp.
+He is the Guide and Water-Warden of the tribe.
 
 ## Psyche
 

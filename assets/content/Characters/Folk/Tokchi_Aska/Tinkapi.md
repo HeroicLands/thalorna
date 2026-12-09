@@ -56,8 +56,6 @@ What she wants is a coal of the Eastern Sun's fire kept alive, and never needed.
 
 A party in the hill towns hears her name in every quarrel, and a party that needs the hills' help, salt, mica, skins or a safe road east, gets it through her or not at all.
 
-What she wants is the hill towns' quarrels settled in the hills, and the river's men kept out of them.
-
 ## Background
 
 She was born in Other Fire among the descendants of Apiyo's sister and ate at the Eastern Mothers' table as a girl. She became the eldest of the house when the older women died, and the clan mothers have brought their quarrels to her since.

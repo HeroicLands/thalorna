@@ -54,8 +54,6 @@ The Shell Chiefs mean to make Sohiyo the next Great Sun. They have told the Sun 
 
 A party that comes up the river from the coast finds him an easy host and a curious one. A party that serves him well in the next year serves the man who may hold the fire on the great mound, and makes an enemy of the man who also wants it.
 
-What he wants is to be chosen Great Sun, and to keep the Shell Promise whole once he is.
-
 ## Background
 
 He was seven when the Sun Mother sent him down to Great Shell as the coast's pledge, and twenty when he came back to Sun Mound speaking Tokchili with a salt accent. He has lived among the Suns for the ten years since, and the coast still calls him its own.

@@ -36,11 +36,11 @@ Rukbiiloq Chuyelur is a 31-year-old man who stands 5'4" tall and is of medium bu
 
 # Dossier {#dossier}
 
-Rukbiiloq Chuyelur holds the office of War Captain among the [[affiliation-chylrtrb|Chuyelur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-wlqtrrgn|Volketor]]. He has led five raids on the March's herds and lost no rider on any. He wants the union's war, because a war would put his name in a song the singer has not refused to sing.
+Rukbiiloq Chuyelur holds the office of War Captain among the [[affiliation-chylrtrb|Chuyelur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-wlqtrrgn|Volketor]]. He has led five raids on the [[place-eastrnmrch|March]]'s herds and lost no rider on any. He wants the union's war, because a war would put his name in a song the singer has not refused to sing.
 
 ## Background
 
-He leads each Chuyelur raid, and the riders follow him because they want their names sung. He has led five raids on the [[place-eastrnmrch|March]]'s herds and lost no rider on any. A Chuyelur youth keeps a child's name until he has taken a herd in a raid and the old singer names him for it, and every rider who has been named on a raid of his is in his debt.
+He leads each Chuyelur raid, and the riders follow him because they want their names sung. A Chuyelur youth keeps a child's name until he has taken a herd in a raid and the old singer names him for it, and every rider who has been named on a raid of his is in his debt.
 
 ## Psyche
 

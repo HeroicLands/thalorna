@@ -365,7 +365,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Hvirnorv stands 5'10" with a gaunt, wasted frame that belies the terrible power coiled within. In undeath, his pale skin has become translucent, showing the dark veins that web beneath like cracks in old parchment. His black hair hangs lank and lifeless past his shoulders, and his black eyes are fathomless voids that seem to absorb the light around them. His features are sharp and cadaverous—sunken cheeks, a thin hooked nose, bloodless lips drawn tight over teeth, and brows like slashes of charcoal. A chill emanates from his presence that no cloak can ward against, and plants wilt visibly when he passes. Hvirnorv wears robes of black and deep violet, trimmed with silver thread that traces necromantic sigils. The corrupted [Heart of Judgment]{.name data-type="miscgear"} hangs from a chain at his chest, pulsing with a sickly light. His hands, once a scholar's, are now tipped with nails grown long and dark as talons.
+Hvirnorv stands 5'10" with a gaunt, wasted frame. In undeath, his pale skin has become translucent, showing the dark veins that web beneath like cracks in old parchment. His black hair hangs lank and lifeless past his shoulders, and his black eyes seem to absorb the light around them. His features are sharp and cadaverous—sunken cheeks, a thin hooked nose, bloodless lips drawn tight over teeth, and brows like slashes of charcoal. A chill emanates from his presence that no cloak can ward against, and plants wilt visibly when he passes. Hvirnorv wears robes of black and deep violet, trimmed with silver thread that traces necromantic sigils. The corrupted [Heart of Judgment]{.name data-type="miscgear"} hangs from a chain at his chest, pulsing with a sickly light. His hands, once a scholar's, are now tipped with nails grown long and dark as talons.
 
 # Dossier {#dossier}
 
@@ -377,7 +377,7 @@ The most infamous saga of Hvirnorv the Deathmage recounts his assault on a grand
 
 ### Personality
 
-Hvirnorv plans coldly and feels no remorse. He views living beings as raw materials and dead ones as tools, and this utilitarian cruelty extends to his own followers, whom he considers expendable. He is intellectually brilliant and takes pleasure in the elegance of a well-executed plan, though his definition of elegance includes acts of staggering cruelty. The one vestige of his former humanity is a fascination with beautiful objects—he collects art, jewelry, and fine craftsmanship.
+Hvirnorv plans coldly and feels no remorse. He views living beings as raw materials and dead ones as tools, and he counts his own followers expendable. He is brilliant and takes pleasure in the elegance of a well-executed plan, and what he calls elegant includes acts of extreme cruelty. The one vestige of his former humanity is a fascination with beautiful objects—he collects art, jewelry, and fine craftsmanship.
 
 ### Motivation
 
@@ -385,7 +385,7 @@ Hvirnorv seeks complete dominion over death itself, answering to no one—not ev
 
 ### Strengths
 
-Hvirnorv's necromantic powers are staggering: he can raise armies of the dead, bind spirits, drain life force, and project devastating shadow magic. As a Nightwight, he is immune to most physical attacks and conventional weapons. His intellect and centuries of accumulated knowledge make him a cold and dangerous strategist. The Heart of Judgment, though corrupted, still retains some of its original power, which Hvirnorv has bent to his own purposes.
+Hvirnorv can raise armies of the dead, bind spirits, drain life force, and project shadow magic. As a Nightwight, he is immune to most physical attacks and conventional weapons. His intellect and centuries of accumulated knowledge make him a cold and dangerous strategist. The Heart of Judgment, though corrupted, still retains some of its original power, which Hvirnorv has bent to his own purposes.
 
 ## Social
 

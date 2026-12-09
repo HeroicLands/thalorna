@@ -36,11 +36,11 @@ Orimsha of Ashkarad is a 47-year-old woman who stands 5'0" tall and is of heavy 
 
 # Dossier {#dossier}
 
-Orimsha of Ashkarad holds the office of Factor of the House of the [[affiliation-hseashkarad|House of Ashkarad]]. She lives at the exile court in [[place-shebarakhend|Shebarakhend]]. She has sailed the Vilérian Sea thirty times on the house's cargoes and knows the harbor masters of every port on it. The money she brings in keeps the exile court at Amradad.
+Orimsha of Ashkarad holds the office of Factor of the House of the [[affiliation-hseashkarad|House of Ashkarad]]. She lives at the exile court in [[place-shebarakhend|Shebarakhend]]. She has sailed the [[place-vylarianse|Vilérian Sea]] thirty times on the house's cargoes and knows the harbor masters of every port on it. The money she brings in keeps the exile court at Amradad.
 
 ## Background
 
-She has sailed the [[place-vylarianse|Vilérian Sea]] thirty times on the house's cargoes and knows the harbor masters of every port on it. She runs the House of Ashkarad's trade from Amradad, and the money she brings in keeps the exile court. She decides which craft families in [[place-ashkarad|Ashkarad]] the house lends to, and she knows whose silver the old quarter takes and whose price it cannot bear.
+She runs the House of Ashkarad's trade from Amradad, and the money she brings in keeps the exile court. She decides which craft families in [[place-ashkarad|Ashkarad]] the house lends to, and she knows whose silver the old quarter takes and whose price it cannot bear.
 
 ## Psyche
 

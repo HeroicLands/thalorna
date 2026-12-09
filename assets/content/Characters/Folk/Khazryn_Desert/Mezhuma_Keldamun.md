@@ -40,7 +40,7 @@ Mezhuma Keldamun holds the office of Agent in the Lost Cities of the [[affiliati
 
 ## Background
 
-Mezhuma is the Agent in the Lost Cities of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]], a Tellumi who lives in [[place-ashkarad|Ashkarad]] as a water-master. She lives among the Atarzád and the Tellumi who stayed, and she reads a water-tally as easily as she reads a face. The exile houses hear from her twice a year, by a route she has not told the court.
+Mezhuma is the Agent in the Lost Cities of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]], a Tellumi who lives in [[place-ashkarad|Ashkarad]] as a water-master.
 
 ## Psyche
 

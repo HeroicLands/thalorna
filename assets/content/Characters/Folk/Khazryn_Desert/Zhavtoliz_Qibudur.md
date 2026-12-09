@@ -40,7 +40,7 @@ Zhavtoliz Qibudur holds the office of Elder among the [[affiliation-qbdrtrb|Qibu
 
 ## Background
 
-He can say which stallion sired which line of the central steppe, and he is called to settle any dispute over a brand. He thinks the tribe has grown too close to its traders. The traders' accounts bind half the central steppe to the tribe, and the dovaq consults them before the elders.
+The traders' accounts bind half the central steppe to the tribe, and the dovaq consults them before the elders.
 
 ## Psyche
 

@@ -40,7 +40,7 @@ Rukjilaq Oroqidur holds the office of War Captain among the [[affiliation-rqdrtr
 
 ## Background
 
-The tribe is perhaps forty families, and its rangers are a dozen riders who live as much by rescue as by herding. He leads them. He has brought three lost strings to the hidden oasis and asked each for nothing, as the tribe's custom requires: the Oroqidur count what they are owed in another way.
+He leads the tribe's rangers. He has brought three lost strings to the hidden oasis and asked each for nothing, as the tribe's custom requires: the Oroqidur count what they are owed in another way.
 
 ## Psyche
 

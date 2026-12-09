@@ -48,8 +48,6 @@ The valleys pay no Northern Strand and remember the [Pointing]{.name data-type="
 
 He is fifty-one, lean, a good hunter and a better arguer, and he is the first man a stranger meets who comes up the river into the valleys. A party that wants the valleys' help, against raiders or against the coast, has to persuade him, and he trusts nobody who arrived in a coast canoe.
 
-What he wants is the dream drink given to valley children at a price a valley family can pay.
-
 ## Background
 
 He grew up on the canyon slopes among his family's oak groves, hunting before he argued, and he learned the valley's grievance over the Pointing from the elders of the valley villages. He took the headman's place at Oak Place because his family's groves are the best in the valleys and because he speaks well at the Acorn Gathering.

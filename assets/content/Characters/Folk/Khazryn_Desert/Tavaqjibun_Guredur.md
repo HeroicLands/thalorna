@@ -40,7 +40,7 @@ Tavaqjibun Guredur holds the office of Raid Leader among the [[affiliation-grdrt
 
 ## Background
 
-The camp heads have chosen him for three raids in a row, each on the Bodekur camels near Jibun, and each time he has come home with camels and without a killing. The Guredur raid by a strict rule: herds are driven off, nobody is killed who does not fight, and a camel taken from a brother is returned. He wants the well at Jibun cut over for good and the Bodekur out of the sands.
+The camp heads have chosen him for three raids in a row, each on the Bodekur camels near Jibun, and each time he has come home with camels and without a killing. The Guredur raid by a strict rule: herds are driven off, nobody is killed who does not fight, and a camel taken from a brother is returned.
 
 ## Psyche
 

@@ -48,8 +48,6 @@ The last Dry Search he took part in, as a boy carrying the meal, named his mothe
 
 He is seventy, stooped, and gentle with the sick. He has cured more people in the canyon than anyone living, and he has named only three of them as having had a sickness put into them by a neighbor, all three in his first years. The bear doctors are on both sides of the quarrel, and the younger ones look to him. A party with a sickness in the canyon is taken to him, and a party that asks him about his mother is answered, once, and not again.
 
-What he wants is to learn, before he looks through his crystal at the canyon, whether his mother's heart was dry.
-
 ## Background
 
 He was the boy carrying the meal at the Dry Search that named his mother, and he entered the Bear chamber not long after. He learned the crystal and the sucking cure from the bear doctors of his youth, and is the oldest of them now because the doctors who taught him have died.

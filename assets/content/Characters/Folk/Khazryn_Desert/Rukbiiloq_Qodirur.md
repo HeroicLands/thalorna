@@ -40,7 +40,7 @@ Rukbiiloq Qodirur holds the office of War Captain among the [[affiliation-qdrrtr
 
 ## Background
 
-He leads the riders that hold the mesas against the [[affiliation-dqrkrtrb|Diqrakur]]'s raids on the client families. The clients are what keeps the ring's wells worked, and he answers the raids by guarding them. He has lost eleven riders to the Diqrakur and set no stones for them.
+He leads the riders that hold the mesas against the [[affiliation-dqrkrtrb|Diqrakur]]'s raids on the client families. The clients are what keeps the ring's wells worked, and he answers the raids by guarding them.
 
 ## Psyche
 

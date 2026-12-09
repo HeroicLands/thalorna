@@ -51,8 +51,6 @@ A party that wants to reach Bead Island hires him or one of his brothers; he tak
 
 His brothers of the Canoe Kin carry for him as he carries for them, and the brotherhood expects him to keep the island's price where it is. If the young chief finds another way across, his brothers' canoes sit idle first, and he pushes her partly because he cannot be seen to let her go.
 
-What he wants is a larger share of every cargo that crosses to Bead Island, and a chief who gives it without being pushed.
-
 ## Background
 
 He is a Bead Island man who took the oath of the Canoe Kin as a youth and learned the crossings between the island and the mainland, carrying the wood, acorns and meat the town cannot grow. He rose to a plank canoe of his own and now carries more than any other master of the island.

@@ -48,8 +48,6 @@ The Keepers of the Fire distrust the knowers, because a knower who can bargain w
 
 She is sixty, broad, slow-moving and amused by most things. Every knower in the nation is being asked what will happen to those who go with the old Great Sun, and she has been asked more often than any. Whatever she answers, a knower who speaks of the Great Sun's following gives the Keepers the accusation they have waited for, and she has not yet decided whether a frightened household's question is worth that. A party with a sickness, a lost companion or a question about the swamp can hire her, and she sets her price by what she thinks the party can bear.
 
-What she wants is the knowers left to work the swamp without the Keepers' leave.
-
 ## Background
 
 She was born at Ash and trained among its knowers, first learning the swamp and its plants and then its bargains. The story of the Black Water made her name, and she has been the knower the swamp towns send for ever since.

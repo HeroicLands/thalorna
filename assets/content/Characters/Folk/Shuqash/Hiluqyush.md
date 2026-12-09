@@ -49,8 +49,6 @@ She is thirty, and she has led her own village into the hills four times. Twice 
 
 The [[affiliation-kelwanuk|Cedar People]]'s war canoes come up from the bay because the coast towns pay them to stay away from the coast, and she says so to any coast trader who comes up the river. A party in the valleys in summer may be taken at first for raiders' scouts. A party that can watch a river mouth, or that knows when the Cedar canoes leave their beaches, is worth more to her than beads.
 
-What she wants is every valley child in the hills before a war canoe reaches the first village.
-
 ## Background
 
 She was born in a valley village near Oak Place and learned the basket maker's coil from the women of her family, tight enough to hold water. She keeps the watch fires as Kowiqnaq, Acorn Seed, did, the basket maker who built the first of them, and she learned the ridges and the hiding places on foot, leading her village into the hills when the fires were lit.

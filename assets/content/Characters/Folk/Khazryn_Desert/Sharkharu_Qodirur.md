@@ -40,7 +40,7 @@ Sharkharu Qodirur holds the office of Elder among the [[affiliation-qdrrtrb|Qodi
 
 ## Background
 
-He remembers the building of the ring at Beyuk, and he sits in the moot inside it that gives the dovaq her counsel. He argues for the clients when the moot forgets them, and the dovaq lets him. This year two client heads have not come to the ring with their gifts, and he is the elder who goes out to the client camps and listens.
+He remembers the building of the ring at Beyuk, and he sits in the moot inside it that gives the dovaq her counsel. This year two client heads have not come to the ring with their gifts, and he is the elder who goes out to the client camps and listens.
 
 ## Psyche
 

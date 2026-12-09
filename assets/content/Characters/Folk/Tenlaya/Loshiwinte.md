@@ -46,13 +46,11 @@ Loshiwinte, Gives Corn, is a lodge owner (_moshenka_) of [[place-kopenmokin|Flin
 
 She is a broad, cheerful woman of fifty-five who has quilled eagle feathers into the hair of three husbands and outlived two of them, and she is said to know the worth of a flint blank by its sound when she drops it. A band that digs on her ground unasked has its blanks taken off it at the foot of the bluff, and she enjoys telling the story afterward, because it is always a young war leader in a hurry.
 
-Flint Hill is also the last village up the river, and when the northern bands come back in autumn from trading with the [[lore-kawiskakclt|Spruce People]] beyond the aspen country, Flint Hill trades for their furs, birch-bark canoes and northern copper first, and she bargains first among the lodge owners. A party that wants flint, a guide north, or a birch-bark canoe deals with her, and she gives good weight to anyone who asks first.
-
-What she wants is the bluff kept with the lodges that own it, and every band asking before it digs.
+Flint Hill is also the last village up the river, and when the northern bands come back in autumn from trading with the [[lore-kawiskakclt|Spruce People]] beyond the aspen country, Flint Hill trades for their furs, birch-bark canoes and northern copper first, and she bargains first among the lodge owners.
 
 ## Background
 
-She received the largest stretch of the Flint Hill bluff with her mother's lodge, as the pits pass from mother to daughter, and learned the worth of flint by digging as a girl. She has married three times and outlived two of her husbands, and she speaks for the pits at the autumn trading.
+She received the largest stretch of the Flint Hill bluff with her mother's lodge, as the pits pass from mother to daughter, and learned the worth of flint by digging as a girl.
 
 ## Psyche
 

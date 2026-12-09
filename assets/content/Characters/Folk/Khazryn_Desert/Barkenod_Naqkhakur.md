@@ -40,7 +40,7 @@ Barkenod Naqkhakur holds the office of Housemaster among the [[affiliation-nqkhk
 
 ## Background
 
-Barkenod is the Housemaster of a winter house at Jonkhiq, the cluster of mud-brick houses round a deep spring where the [[affiliation-nqkhkrtrb|Naqkhakur]] sow barley in the clay pans. The housemasters outnumber the herding tents in the moot, and he counts the cost of a raid in grain before he counts it in horses. He leaves his house empty from the grass to the cold and returns when the flocks come in.
+Barkenod is the Housemaster of a winter house at Jonkhiq, the cluster of mud-brick houses round a deep spring where the [[affiliation-nqkhkrtrb|Naqkhakur]] sow barley in the clay pans. He leaves his house empty from the grass to the cold and returns when the flocks come in.
 
 ## Psyche
 

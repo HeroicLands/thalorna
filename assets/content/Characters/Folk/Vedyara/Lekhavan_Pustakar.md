@@ -39,8 +39,6 @@ Lekhavan lives at [[place-lipigram|Lipigram]], in the [[place-rajepurjnpd|Rajepu
 
 Lekhavan trained as a copyist at [[place-lipigram|Lipigram]] and took over its largest scriptorium when his master died. The village's four scriptoria work on an endowment six hundred years old, so every sheet is copied under the temple's eye, and he has been headman for six years.
 
-He takes commissions from the courts and keeps the temple's own texts current before he accepts any other.
-
 ## Psyche
 
 ### Personality

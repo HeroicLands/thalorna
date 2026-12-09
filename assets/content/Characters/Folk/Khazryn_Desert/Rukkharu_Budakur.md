@@ -36,7 +36,7 @@ Rukkharu Budakur is a 52-year-old man who stands 5'10" tall and is of light buil
 
 # Dossier {#dossier}
 
-Rukkharu Budakur holds the office of Clan Head among the [[affiliation-bdkrtrb|Budakur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-idwkrrgn|Idvaqor]]. His share of the pay is counted by a tally older than any clan head, and he has never disputed it. His son is his clan's surety at the Tantsou garrison, and he rides to the pass twice a year to see the boy.
+Rukkharu Budakur holds the office of Clan Head among the [[affiliation-bdkrtrb|Budakur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-idwkrrgn|Idvaqor]]. His share of the pay is counted by a tally older than any clan head, and he has never disputed it.
 
 ## Background
 

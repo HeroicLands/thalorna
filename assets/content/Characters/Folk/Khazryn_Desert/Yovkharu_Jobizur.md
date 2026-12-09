@@ -40,7 +40,7 @@ Yovkharu Jobizur holds the offices of Guide and Water-Warden among the [[affilia
 
 ## Background
 
-He keeps more wells than the Koserur to the south can count, and he sets the order in which the herds are watered. He sends a guide with every caravan that has bought passage, and he goes himself with the ones that matter. The tribe holds the northern grass, and he knows every water of it.
+The tribe holds the northern grass, and he knows every water of it.
 
 ## Psyche
 

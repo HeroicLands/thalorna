@@ -48,8 +48,6 @@ He chooses his cedar in winter, walks to it, tells it what it will be and asks i
 
 The commoners of a house do the fishing, rendering, weaving and carving that make a feast's gifts, and the chief gives them away. Kwemlatsuma's poles stand before other men's doors, and some of the coast's commoners hold that this is the whole of the arrangement.
 
-What he wants is work done in the time the cedar gives it, whoever is waiting for it.
-
 ## Background
 
 Kwemlatsuma was born a commoner of the Raven House at Eagle Beach and was set to the adze as a boy, learning from the master carver before him which cedars to ask and which to leave. He took the master carver's place when he was young and has stood poles before the doors of half the northern fjords' houses, though he has no seat at any of their feasts.

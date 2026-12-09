@@ -40,7 +40,7 @@ Sharlun Koserur holds the office of Shaman among the [[affiliation-ksrrtrb|Koser
 
 ## Background
 
-She reads the weather for the three wells and has read it dry for two years. She says the storm that filled the pans at Gorenevod was owed to the tribe, and she keeps the tribe's storm rites and its laying-out ground. The first tribe to camp at the pans holds the water this season, and she wants the Koserur there.
+She says the storm that filled the pans at Gorenevod was owed to the tribe, and she keeps the tribe's storm rites and its laying-out ground. The first tribe to camp at the pans holds the water this season, and she wants the Koserur there.
 
 ## Psyche
 

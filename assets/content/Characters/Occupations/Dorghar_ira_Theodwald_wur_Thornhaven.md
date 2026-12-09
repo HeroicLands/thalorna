@@ -398,7 +398,7 @@ Dorghár ira Theodwald wur Thornhaven is a 25-year-old man who stands 6'1" tall 
 
 **Age 25. Huscarl of [[place-thornhaven|Thornhaven]]. Wants to know who gives the orders before he stands a watch.**
 
-Dorghár is known for his intimidating presence and fearlessness in battle. He guards Thornhaven with its war-band and has built a reputation as a reliable protector. He trains younger fighters beside the people who have fought with him for years. While he thrives in battle, he struggles to express his emotions outside it.
+Dorghár guards Thornhaven with its war-band.
 
 He asks one question of every bargain the War Chief makes with outsiders: who gives the orders when the two sides disagree. A fort held by two peoples, such as the half-burned fort at [Theodburg]{.name data-type="place/structure"} on the Thornwald crossing, is to him a fort with two commanders, and he does not stand a watch on one until somebody answers him.
 
@@ -414,7 +414,7 @@ He asks one question of every bargain the War Chief makes with outsiders: who gi
 
 ### Personality
 
-He struggles to express his emotions and is sometimes overly aggressive.
+He thrives in battle and is sometimes overly aggressive.
 
 ### Motivation
 

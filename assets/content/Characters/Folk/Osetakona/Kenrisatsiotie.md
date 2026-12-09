@@ -49,8 +49,6 @@ Hammerstone sells copper to the traders of the [[affiliation-tokchiaska|One Fire
 
 She is sixty, broad and quiet, with burn scars on her hands from her girlhood at the hearths. She has grandchildren married into River People longhouses. A party that brings her news from the south, of who carries Hammerstone's copper and what it is used for, gets a hearing and a meal, and a party that tells her what the One Fire would pay for copper elsewhere has given her something to weigh.
 
-What she wants is a council answer that costs Hammerstone neither its copper nor its kin downriver.
-
 ## Background
 
 Kenrisatsiotie grew up at the hearths of Hammerstone, the Copper People's chief village on the [[place-tsknhkhnion|Copper Lake]], where she tended the hearths as a girl and learned what the beaten metal is worth. She became a clan mother of the village and named its smith Tsikenhakahtiron her clan's speaker, with grandchildren married into River People longhouses.
