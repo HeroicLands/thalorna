@@ -6,81 +6,189 @@ name:
 ---
 
 1. **Badger: Tenacious and Independent**
-   - **Animal Ideal:** Tenacious and solitary, badgers are fiercely independent animals that will defend their territory with determination and persistence.
-   - **Description:** A Badger person works alone by preference and holds to a few principles with great stubbornness. Anyone who trespasses on that private ground meets a defender who does not tire.
-   - **Positive:** Determined, self-reliant, and resilient.
-   - **Negative:** Stubborn, isolated, and resistant to collaboration.
-   - **Minor Trait:** Self-sufficient.
-   - **Major Disorder:** Obsessive-Compulsive Personality Disorder (OCPD) due to extreme stubbornness and rigidity in behaviors.
+
+Animal Ideal
+: Tenacious and solitary, badgers are fiercely independent animals that will defend their territory with determination and persistence.
+
+Description
+: A Badger person works alone by preference and holds to a few principles with great stubbornness. A trespass on that private ground meets a defender who does not tire.
+
+Positive
+: Determined, self-reliant, and resilient.
+
+Negative
+: Stubborn, isolated, and resistant to working with others.
+
+Minor Trait
+: Self-sufficient.
+
+Major Disorder
+: Obsessive, from an extreme stubbornness and rigid habits.
 
 2. **Bass: Stealthy and Opportunistic**
-   - **Animal Ideal:** Opportunistic and stealthy, bass lie in wait to ambush unsuspecting prey, capitalizing on their surroundings to strike with precision.
-   - **Description:** A Bass person is patient and waits for the perfect moment. Opportunities are spotted early and used with precision and discretion.
-   - **Positive:** Strategic, patient, and precise.
-   - **Negative:** Secretive, mistrustful, and opportunistic at the expense of others.
-   - **Minor Trait:** Reticent.
-   - **Major Disorder:** Predatory Stalking Disorder, characterized by a calculating and covert apporach to manipulating and exploiting others involving a distinct lack of empathy or remorse, with behavior driven by a desire for control, dominance, or personal gain and the expense of others.
+
+Animal Ideal
+: Opportunistic and stealthy, bass lie in wait to ambush unsuspecting prey, using the cover around them to strike with precision.
+
+Description
+: A Bass person is patient and waits for the perfect moment. Such a person spots an opening early and uses it with precision and discretion.
+
+Positive
+: Far-sighted, patient, and precise.
+
+Negative
+: Secretive, mistrustful, and opportunistic at the expense of others.
+
+Minor Trait
+: Reticent.
+
+Major Disorder
+: Predatory Stalking, in which the person works on others covertly and with cold calculation, manipulating and exploiting them without pity or remorse, for control, mastery or gain at their expense.
 
 3. **Bear: Solitary and Calm**
-   - **Animal Ideal:** Quiet and shy, bears prefer to avoid confrontation, retreating into the wilderness where they live a largely solitary and reclusive life.
-   - **Description:** The Bear person likes their own company and avoids quarrels. Peaceful, solitary places suit such a person, who does best when left alone.
-   - **Positive:** Self-sufficient, calm, and introspective.
-   - **Negative:** Reclusive, avoidant, and emotionally distant.
-   - **Minor Trait:** Introverted.
-   - **Major Disorder:** Avoidant Personality Disorder, characterized by extreme shyness and avoidance of social interaction.
+
+Animal Ideal
+: Quiet and shy, bears prefer to avoid confrontation, retreating into the wilderness where they live a largely solitary and reclusive life.
+
+Description
+: The Bear person likes their own company and avoids quarrels. Peaceful, solitary places suit such a person, who does best when left alone.
+
+Positive
+: Self-sufficient, calm, and introspective.
+
+Negative
+: Reclusive, avoidant, and emotionally distant.
+
+Minor Trait
+: Introverted.
+
+Major Disorder
+: Avoidant, a shyness so extreme that the person shuns company altogether.
 
 4. **Bison: Stoic and Protective**
-   - **Animal Ideal:** Stoic and protective, bison form strong herd bonds and will fiercely defend their young and territory from any threats.
-   - **Description:** Family and community come first for a Bison person. Loved ones are protected at almost any cost, and others lean on that strength.
-   - **Positive:** Loyal, dependable, and community-oriented.
-   - **Negative:** Overprotective, inflexible, and resistant to change.
-   - **Minor Trait:** Reliable.
-   - **Major Disorder:** Protective Stoicism Disorder, exhibiting a stoic demeanor while being exceedingly overprotective, inflexible, and resistant to change. This disorder also encompasses traits of Dependent Personality Disorder, resulting in a blend of emotional rigidity, excessive caution, and an overwhelming need to guard and control their environment and relationships for a perceived sense of safety and stability.
+
+Animal Ideal
+: Stoic and protective, bison form strong herd bonds and will fiercely defend their young and territory from any threats.
+
+Description
+: Family and community come first for a Bison person. Loved ones are protected at almost any cost, and others lean on that strength.
+
+Positive
+: Loyal, dependable, and devoted to the community.
+
+Negative
+: Overprotective, inflexible, and resistant to change.
+
+Minor Trait
+: Reliable.
+
+Major Disorder
+: Stoic, a stony outward calm over a guarding that has passed all measure: the person is overprotective, inflexible and set against change. The condition carries the clinging dependence of the Codependent as well, so that rigid feeling, excessive caution and an overwhelming need to guard and control their surroundings and the people close to them are what the person relies on to feel safe and settled.
 
 5. **Boar: Willful and Determined**
-   - **Animal Ideal:** Willful and stubborn, boars are highly determined and will fight vigorously when provoked, relying on their strength and tenacity.
-   - **Description:** A Boar person meets trouble head-on. Giving up is not in the nature, and the person pushes through even the worst going.
-   - **Positive:** Strong-willed, determined, and resilient.
-   - **Negative:** Stubborn, aggressive, and hard to reason with.
-   - **Minor Trait:** Assertive.
-   - **Major Disorder:** Oppositional Defiant Disorder (ODD), due to chronic stubbornness and defiance.
+
+Animal Ideal
+: Willful and stubborn, boars are highly determined and will fight vigorously when provoked, relying on their strength and tenacity.
+
+Description
+: A Boar person meets trouble head-on, does not give up, and pushes through even the worst going.
+
+Positive
+: Strong-willed, determined, and resilient.
+
+Negative
+: Stubborn, aggressive, and hard to reason with.
+
+Minor Trait
+: Assertive.
+
+Major Disorder
+: Stubborn, from a defiance and obstinacy that never let up.
 
 6. **Bobcat: Secretive and Cautious**
-   - **Animal Ideal:** Secretive and cautious, bobcats are elusive hunters, using their stealth and patience to silently stalk and ambush their prey.
-   - **Description:** Bobcat people keep out of the light and watch their surroundings before they act. They decide from what they have seen.
-   - **Positive:** Cautious, observant, and strategic.
-   - **Negative:** Secretive, withdrawn, and overly suspicious.
-   - **Minor Trait:** Vigilant.
-   - **Major Disorder:** Social Anxiety Disorder, linked to heightened caution and reluctance to social exposure.
+
+Animal Ideal
+: Secretive and cautious, bobcats are elusive hunters, using their stealth and patience to silently stalk and ambush their prey.
+
+Description
+: Bobcat people keep out of the light and watch their surroundings before they act. They decide from what they have seen.
+
+Positive
+: Cautious, observant, and shrewd.
+
+Negative
+: Secretive, withdrawn, and overly suspicious.
+
+Minor Trait
+: Vigilant.
+
+Major Disorder
+: Anxiety, in which heightened caution grows into a reluctance to be seen in company.
 
 7. **Bull: Destructive and Unpredictable**
-   - **Animal Ideal:** Destructive and unpredictable, bulls are powerful animals that can quickly become aggressive, especially when threatened or provoked.
-   - **Description:** Strength and strong feeling mark a Bull person, who turns aggressive when provoked. The reaction, when it comes, is forceful.
-   - **Positive:** Powerful, assertive, and decisive.
-   - **Negative:** Aggressive, volatile, and difficult to control.
-   - **Minor Trait:** Decisive.
-   - **Major Disorder:** Intermittent Explosive Disorder, marked by episodes of aggressive outbursts.
+
+Animal Ideal
+: Destructive and unpredictable, bulls are powerful animals that can quickly become aggressive, especially when threatened or provoked.
+
+Description
+: A Bull person is strong and feels strongly, and turns aggressive when provoked. The reaction, when it comes, is forceful.
+
+Positive
+: Powerful, assertive, and decisive.
+
+Negative
+: Aggressive, volatile, and difficult to control.
+
+Minor Trait
+: Decisive.
+
+Major Disorder
+: Chronic Anger, which breaks out in fits of aggressive rage.
 
 8. **Catfish: Nocturnal and Opportunistic**
-   - **Animal Ideal:** Nocturnal and opportunistic, catfish are bottom-dwellers that take advantage of the cover of darkness to feed on whatever they can find.
-   - **Description:** The Catfish person works out of sight and takes the openings others pass by. Such people are most productive in places nobody is looking at.
-   - **Positive:** Adaptable, resourceful, and efficient.
-   - **Negative:** Opportunistic, secretive, and may avoid daytime interactions.
-   - **Minor Trait:** Adaptable.
-   - **Major Disorder:** Antisocial Personality Disorder, associated with taking advantage of situations without regard for others.
+
+Animal Ideal
+: Nocturnal and opportunistic, catfish are bottom-dwellers that take advantage of the cover of darkness to feed on whatever they can find.
+
+Description
+: The Catfish person works out of sight and takes the openings others pass by. They get the most done where nobody is looking.
+
+Positive
+: Adaptable, resourceful, and wastes nothing.
+
+Negative
+: Opportunistic, secretive, and may avoid dealings by day.
+
+Minor Trait
+: Adaptable.
+
+Major Disorder
+: Antisocial, from taking every advantage a situation offers with no thought for others.
 
 9. **Chicken: Timid and Skittish**
-   - **Animal Ideal:** Timid and skittish, chickens are easily startled and rely on their quick reflexes and flocking behavior for safety.
-   - **Description:** Chicken people startle easily and look for safety in familiar things and routine. Quick reflexes and a circle of acquaintances keep them clear of danger.
-   - **Positive:** Quick reflexes, cautious, and community-oriented.
-   - **Negative:** Easily startled, anxious, and overly reliant on group dynamics.
-   - **Minor Trait:** Cautious.
-   - **Major Disorder:** Generalized Anxiety Disorder (GAD), characterized by persistent worry and fear.
+
+Animal Ideal
+: Timid and skittish, chickens are easily startled and rely on their quick reflexes and flocking behavior for safety.
+
+Description
+: Chicken people startle easily and look for safety in familiar things and routine. Quick reflexes and a circle of acquaintances keep them clear of danger.
+
+Positive
+: Quick reflexes, cautious, and devoted to the community.
+
+Negative
+: Easily startled, anxious, and overly reliant on the group.
+
+Minor Trait
+: Cautious.
+
+Major Disorder
+: Anxiety, a constant worry and fear.
 
 10. **Cow: Gentle and Routine-Oriented**
 
 Animal Ideal
-: Docile and routine-oriented, cows are gentle creatures that thrive in familiar environments, following established patterns for feeding and resting.
+: Docile and routine-oriented, cows are gentle creatures that thrive in familiar surroundings, following established patterns for feeding and resting.
 
 Description
 : Calm and gentle, the Cow person depends on routine and does best where the patterns are familiar.
@@ -95,7 +203,7 @@ Minor Trait
 : Calm.
 
 Major Disorder
-: Depressive Disorder related to lack of initiative and resistance to change.
+: Depression, which comes of a lack of initiative and a resistance to change.
 
 11. **Crow: Curious and Resourceful**
 
@@ -106,16 +214,16 @@ Description
 : A Crow person is curious, playful and good at solving problems, and enjoys tricks. Wit gets such a person through tangled situations.
 
 Positive
-: Resourceful, innovative, and problem-solving.
+: Resourceful, inventive, and good at solving problems.
 
 Negative
 : Mischievous, vindictive, and may play tricks on others.
 
 Minor Trait
-: Innovative
+: Innovative.
 
 Major Disorder
-: Narcissistic Personality Disorder (NPD), linked with vindictive and manipulative behaviors.
+: Narcissistic, given to vindictive and manipulative behavior.
 
 12. **Deer: Alert and Elusive**
 
@@ -123,19 +231,19 @@ Animal Ideal
 : Alert and elusive, deer are constantly vigilant, using their keen senses to detect danger and flee at the first sign of a threat.
 
 Description
-: The Deer person is always watching the surroundings and is quick to slip away from danger. Blending into the background is preferred to open confrontation.
+: The Deer person is always watching the surroundings, is quick to slip away from danger, and would sooner blend into the background than face an open confrontation.
 
 Positive
 : Vigilant, alert, and responsive to danger.
 
 Negative
-: Skittish, elusive, and may avoid social interactions.
+: Skittish, elusive, and may avoid company.
 
 Minor Trait
 : Responsive.
 
 Major Disorder
-: Hypervigilant Elusiveness Disorder, characterized by an individual's intense vigilance and alertness, combined with an elusive nature and heightened sensitivity to perceived dangers, they are constantly on guard, excessively aware of their surroundings, and quick to withdraw or evade potential threats. This combination often results in significant social and occupational difficulties due to their constant state of alertness and avoidance behaviors.
+: Anxiety, a watchfulness so intense, joined to an elusive nature and a sharp alarm at any sign of danger, that the person is always on guard, overly aware of the surroundings and quick to withdraw from any threat or slip away from it. Living in that constant alarm and flight makes ordinary dealings with others, and steady work, hard to keep up.
 
 13. **Donkey: Patient and Obstinate**
 
@@ -155,18 +263,18 @@ Minor Trait
 : Persistent.
 
 Major Disorder
-: Resilient Stubbornness Disorder, characterized by an individual's extreme patience coupled with profound obstinacy, individuals are generally calm and persistent, but as they encounter provocation or pressure, their stubbornness and inflexibility intensify dramatically. This disorder manifests as a combination of steadfast determination and an increasing resistance to change when faced with adversity or challenge.
+: Stubborn, an extreme patience joined to a deep obstinacy: the person is usually calm and persistent, but under provocation or pressure the stubbornness and inflexibility harden sharply, and adversity meets steady determination and an ever harder resistance to change.
 
 14. **Dove: Gentle and Companionable**
 
 Animal Ideal
-: Gentle and peaceful, instinctively seeking harmony and companionship, often displaying strong pair bonding and a calming presence in their surroundings.
+: Gentle and peaceful, doves seek harmony and companionship by instinct, often form strong pair bonds, and bring calm to their surroundings.
 
 Description
-: Peace marks a Dove person, who looks for close, friendly bonds. Others find the company calming, and the person works for quiet and companionship in every relationship.
+: A Dove person wants peace and close, friendly bonds, and works for quiet and companionship in every relationship. Others find that company calming.
 
 Positive
-: Peaceful, harmonious, and good at forming bonds.
+: Peaceful, easy to live with, and good at forming bonds.
 
 Negative
 : Overly dependent on companionship and may avoid conflict even when necessary.
@@ -175,58 +283,58 @@ Minor Trait
 : Agreeable.
 
 Major Disorder
-: Dependent Personality Disorder, due to dependence on companionship and others for decision-making.
+: Codependent, from leaning on companions for comfort and on others to make decisions.
 
 15. **Duck: Adaptable and Social**
 
 Animal Ideal
-: Gregarious and adaptable, ducks are social birds that thrive in diverse environments, often forming strong bonds with their flock.
+: Gregarious and adaptable, ducks are social birds that thrive in many kinds of country, often forming strong bonds with their flock.
 
 Description
-: Ducks do well among many kinds of people and form strong social ties. A Duck person adapts to new circumstances and likes belonging to a community.
+: A Duck person does well among many kinds of people and forms strong social ties, adapts to new circumstances, and likes belonging to a community.
 
 Positive
-: Social, adaptable, and builds strong relationships.
+: Social, adaptable, and forms strong ties.
 
 Negative
-: May be too reliant on social approval and could struggle with independence.
+: May lean too heavily on the approval of others and find it hard to stand alone.
 
 Minor Trait
 : Sociable.
 
 Major Disorder
-: Histrionic Personality Disorder (HPD), characterized by dependence on social approval and attention.
+: Narcissistic, a dependence on the approval and attention of others.
 
 16. **Eagle: Merciless and Focused**
 
 Animal Ideal
-: Blunt, impatient, and merciless, eagles are apex predators that strike with precision, showing little tolerance for any hindrances in their pursuit of prey.
+: Blunt, impatient, and merciless, eagles are hunters that nothing hunts; they strike with precision and have little tolerance for anything that hinders them in pursuit of prey.
 
 Description
-: An Eagle person is blunt and decisive, has little patience with obstacles and pursues goals ruthlessly. Once the person has chosen a mark, nothing turns the person aside.
+: An Eagle person is blunt and decisive, has little patience with obstacles and pursues goals ruthlessly. Once they have chosen a mark, nothing turns them aside.
 
 Positive
 : Blunt, decisive, and highly effective.
 
 Negative
-: Ruthless, intolerant of mistakes, and could be overly aggressive in pursuits.
+: Ruthless, intolerant of mistakes, and may be overly aggressive in pursuit.
 
 Minor Trait
 : Goal-oriented.
 
 Major Disorder
-: Antisocial Personality Disorder, characterized by ruthless and aggressive pursuit of goals.
+: Antisocial, a ruthless and aggressive pursuit of goals.
 
 17. **Falcon: Precise and Relentless**
 
 Animal Ideal
-: Precise and relentless, falcons are master hunters that dive at incredible speeds to capture prey, showing unparalleled focus and determination.
+: Precise and relentless, falcons are skilled hunters that dive on their prey at great speed, with fierce focus and determination.
 
 Description
-: A Falcon person dives into a task with complete focus and precision. Concentration is what lets such a person see objectives through.
+: A Falcon person dives into a task with complete focus and precision, and that concentration carries them through to the objective.
 
 Positive
-: Highly focused, determined, and efficient.
+: Highly focused, determined, and wastes no effort.
 
 Negative
 : Can be overly intense and may not tolerate distractions or setbacks well.
@@ -235,18 +343,18 @@ Minor Trait
 : Precise.
 
 Major Disorder
-: Obsessive-Compulsive Personality Disorder (OCPD), linked to relentless perfectionism.
+: Obsessive, from a perfectionism that never lets up.
 
 18. **Fox: Cunning and Resourceful**
 
 Animal Ideal
-: Deceitful and cunning, foxes are highly intelligent and resourceful, using their wits to outsmart both prey and predators alike.
+: Deceitful and cunning, foxes are highly intelligent and resourceful, using their wits to outsmart prey and predators alike.
 
 Description
 : The Fox person is clever and deceitful, outwitting both rivals and difficulties. A sharp mind usually finds the way through.
 
 Positive
-: Clever, strategic, and resourceful.
+: Clever, shrewd, and resourceful.
 
 Negative
 : Deceitful, manipulative, and may use cunning at the expense of others' trust.
@@ -255,15 +363,15 @@ Minor Trait
 : Resourceful.
 
 Major Disorder
-: Antisocial Personality Disorder, due to manipulative and deceitful behavior.
+: Antisocial, from manipulative and deceitful behavior.
 
 19. **Goat: Curious and Determined**
 
 Animal Ideal
-: Curious and determined, goats are naturally inquisitive animals that will climb, explore, and test their environment to satisfy their curiosity.
+: Curious and determined, goats are naturally inquisitive animals that will climb, explore, and test their surroundings to satisfy their curiosity.
 
 Description
-: Goat people explore and test whatever is around them. Determination carries them over barriers and satisfies their curiosity.
+: Goat people explore and test whatever is around them, and determination carries them over the barriers their curiosity runs into.
 
 Positive
 : Inquisitive, adventurous, and resilient.
@@ -275,7 +383,7 @@ Minor Trait
 : Inquisitive.
 
 Major Disorder
-: Attention Deficit Hyperactivity Disorder (ADHD), characterized by impulsive and exploratory behaviors.
+: Impulsive, given to rash and restless exploring.
 
 20. **Goose: Territorial and Aggressive**
 
@@ -295,7 +403,7 @@ Minor Trait
 : Assertive.
 
 Major Disorder
-: Borderline Personality Disorder (BPD), due to extreme aggression and difficulty managing relationships.
+: Impulsive, from extreme aggression and a difficulty in keeping relationships steady.
 
 21. **Hamster: Cautious and Hoarding**
 
@@ -303,24 +411,24 @@ Animal Ideal
 : Cautious and hoarding, hamsters instinctively gather and store food in their cheek pouches, always preparing for future scarcity.
 
 Description
-: The Hamster person is always preparing for lean times, gathering supplies and keeping something in reserve. Needs are secured well ahead.
+: The Hamster person is always preparing for lean times: gathering supplies, keeping something in reserve, and securing what they need well ahead.
 
 Positive
 : Prepared, cautious, and resourceful.
 
 Negative
-: Overly cautious, hoarding behaviors, and may struggle with trust.
+: Overly cautious, given to hoarding, and may struggle with trust.
 
 Minor Trait
 : Prudent.
 
 Major Disorder
-: Hoarding Disorder, linked to excessive gathering and storage.
+: Obsessive, a compulsion to gather and store far beyond need.
 
 22. **Hawk: Observant and Swift**
 
 Animal Ideal
-: Observant and swift, hawks use their sharp vision to spot prey from great distances and strike with incredible speed and accuracy.
+: Observant and swift, hawks use their sharp vision to spot prey from great distances and strike fast and true.
 
 Description
 : A Hawk person sees both chances and dangers from far off and acts quickly. Fast movement and sharp focus make such a person effective.
@@ -329,13 +437,13 @@ Positive
 : Highly observant, quick-witted, and effective.
 
 Negative
-: May be impulsive and overly focused, potentially missing broader contexts.
+: May be impulsive and overly focused, and may miss the wider picture.
 
 Minor Trait
 : Focused.
 
 Major Disorder
-: Obsessive-Compulsive Disorder (OCD), linked to hyper-focus and compulsion.
+: Obsessive, from a fixed attention that hardens into compulsion.
 
 23. **Hedgehog: Defensive and Solitary**
 
@@ -343,7 +451,7 @@ Animal Ideal
 : Defensive and solitary, hedgehogs rely on their spines for protection and prefer to remain hidden and alone in their burrows.
 
 Description
-: Hedgehog people stay hidden and alone, and rely on their defenses when they must deal with others. Solitude is chosen over company.
+: Hedgehog people stay hidden and alone, and rely on their defenses when they must deal with others. They choose solitude over company.
 
 Positive
 : Self-protective, independent, and resilient.
@@ -355,27 +463,27 @@ Minor Trait
 : Self-protective.
 
 Major Disorder
-: Schizoid Personality Disorder (SPD), characterized by a preference for solitude and limited social interaction.
+: Avoidant, a liking for solitude so strong that the person keeps almost no company.
 
 24. **Horse: Free-Spirited and Independent**
 
 Animal Ideal
-: Undisciplined and irresponsible, horses in the wild are free-spirited animals that roam in herds, often following their instincts over any imposed structure.
+: Undisciplined and irresponsible, horses in the wild are free-spirited animals that roam in herds, often following their instincts over any rule set on them.
 
 Description
-: The Horse person has a free spirit, does well in a group and follows instinct over fixed rules. Exploring and living on their own terms are what the person loves.
+: The Horse person has a free spirit, does well in a group and follows instinct over fixed rules. The person loves to explore and to live on their own terms.
 
 Positive
 : Independent, adventurous, and freedom-loving.
 
 Negative
-: Undisciplined, irresponsible, and resistant to structure.
+: Undisciplined, irresponsible, and resistant to rules.
 
 Minor Trait
 : Adventurous.
 
 Major Disorder
-: Conduct Disorder, linked to resistance to conformity and reckless behavior.
+: Aggressive, from a refusal to conform and a habit of reckless behavior.
 
 25. **Jaguar: Stealthy and Powerful**
 
@@ -383,19 +491,19 @@ Animal Ideal
 : Stealthy and powerful, jaguars are solitary hunters that rely on their strength and stealth to ambush and overpower their prey in dense forests.
 
 Description
-: A Jaguar person is solitary and calculating, and relies on strength and stealth to reach goals. Work is done efficiently and usually alone.
+: A Jaguar person is solitary and calculating, and relies on strength and stealth to reach goals. Such a person works with no wasted effort and usually alone.
 
 Positive
-: Strong, efficient, and strategic.
+: Strong, sparing of effort, and shrewd.
 
 Negative
-: Secretive, solitary, and may avoid teamwork.
+: Secretive, solitary, and may avoid working with others.
 
 Minor Trait
 : Cunning.
 
 Major Disorder
-: Antisocial Personality Disorder, noted for solitary tendencies and calculating behaviors.
+: Antisocial, marked by a solitary and calculating nature.
 
 26. **Leopard: Independent and Secretive**
 
@@ -403,30 +511,30 @@ Animal Ideal
 : Independent and secretive, leopards are solitary predators that prefer to hunt alone, often dragging their kill into trees to avoid scavengers.
 
 Description
-: The Leopard person is self-reliant and keeps to themselves. Successes are hidden from others so as not to draw attention.
+: The Leopard person is self-reliant and keeps to themselves. Such a person hides successes from others so as not to draw attention.
 
 Positive
-: Self-reliant, strategic, and capable.
+: Self-reliant, shrewd, and capable.
 
 Negative
-: Secretive, avoidant, and may struggle with trust and collaboration.
+: Secretive, avoidant, and may struggle with trust and with working alongside others.
 
 Minor Trait
 : Independent.
 
 Major Disorder
-: Schizotypal Personality Disorder (STPD), linked to odd or eccentric behavior and social isolation.
+: Avoidant, from odd or eccentric behavior and a life kept apart from others.
 
-27. **Lion: Dominant and Strategic**
+27. **Lion: Dominant and Far-sighted**
 
 Animal Ideal
-: Dominant and strategic, lions are social big cats that work cooperatively within a pride to hunt and defend their territory with calculated precision.
+: Dominant and far-sighted, lions are social big cats that work together within a pride to hunt and defend their territory with calculated precision.
 
 Description
 : Lions lead, and a Lion person is a natural leader who works well in a team. The person plans for the group, defends it and takes charge of events.
 
 Positive
-: Natural leader, cooperative, and strategic.
+: Natural leader, cooperative, and far-sighted.
 
 Negative
 : Can be domineering and may struggle with letting others take charge.
@@ -435,7 +543,7 @@ Minor Trait
 : Assertive.
 
 Major Disorder
-: Narcissistic Personality Disorder (NPD), characterized by dominance and a need for admiration.
+: Narcissistic, marked by dominance and a need for admiration.
 
 28. **Lynx: Elusive and Nocturnal**
 
@@ -446,21 +554,21 @@ Description
 : A Lynx person is at ease in the quiet of night, watchful and alone. Sharp senses guide the person while staying out of sight.
 
 Positive
-: Highly aware, observant, and strategic.
+: Highly aware, observant, and shrewd.
 
 Negative
-: Secretive, reclusive, and may avoid daytime engagement.
+: Secretive, reclusive, and may avoid company by day.
 
 Minor Trait
 : Watchful.
 
 Major Disorder
-: Avoidant Personality Disorder, characterized by social withdrawal and preference for isolation.
+: Avoidant, a withdrawal from company and a preference for being alone.
 
 29. **Otter: Playful and Curious**
 
 Animal Ideal
-: Playful and curious, otters are highly social animals that enjoy engaging in group activities, often seen playing in water or using tools to crack open food.
+: Playful and curious, otters are highly social animals that play together, often in the water, and use tools to crack open food.
 
 Description
 : Otter people are sociable and inquisitive and love play. They throw themselves into their surroundings and into other people, and bring joy to those around them.
@@ -475,7 +583,7 @@ Minor Trait
 : Playful.
 
 Major Disorder
-: Hyperactivity Disorder, linked to constant need for engagement and restlessness.
+: Impulsive, a restlessness and a constant need for something to do.
 
 30. **Owl: Mysterious and Patient**
 
@@ -489,21 +597,21 @@ Positive
 : Wise, patient, and observant.
 
 Negative
-: Overly enigmatic, isolated, and may delay actions excessively waiting for the perfect moment.
+: Too hard to read, isolated, and may put off acting too long while waiting for the perfect moment.
 
 Minor Trait
 : Enigmatic.
 
 Major Disorder
-: Schizoid Personality Disorder (SPD), characterized by extreme introversion and emotional detachment.
+: Avoidant, an extreme turning inward and a coldness of feeling.
 
 31. **Ox: Strong and Dependable**
 
 Animal Ideal
-: Strong and dependable, oxen are resilient animals used in agriculture for their ability to carry heavy loads and work tirelessly in fields.
+: Strong and dependable, oxen are resilient animals used in farming for their ability to carry heavy loads and work tirelessly in the fields.
 
 Description
-: The Ox person is the backbone of any group. Heavy responsibilities are carried without complaint, and the strength is well known.
+: The Ox person is the backbone of any group, carrying its heaviest responsibilities without complaint, and that strength is well known.
 
 Positive
 : Reliable, strong, and hardworking.
@@ -512,33 +620,35 @@ Negative
 : Predictable, resistant to change, and may be overly burdensome.
 
 Minor Trait
-: Resiliant.
+: Resilient.
 
 Major Disorder
-: Dependent Personality Disorder, due to excessive reliability and dependence on routines.
+: Codependent, from a reliability carried too far and a dependence on routine.
 
 32. **Parrot: Social and Vocal**
-    - **Animal Ideal:** Social and vocal, parrots are intelligent birds that thrive on interaction and are known for their ability to mimic sounds and engage with their environment.
+
+Animal Ideal
+: Social and vocal, parrots are intelligent birds that thrive on company, mimic the sounds around them and take an active part in their surroundings.
 
 Description
 : A Parrot person is outgoing and talkative and enjoys the company of others. Articulate and loud, the person brings life to any gathering.
 
-    Positive
-    : Communicative, social, and interactive.
+Positive
+: Communicative, social, and lively in company.
 
-    Negative
-    : Overly talkative, needs attention, and may not enjoy solitude.
+Negative
+: Overly talkative, needs attention, and may not enjoy solitude.
 
-    Minor Trait
-    : Expressive.
+Minor Trait
+: Expressive.
 
-    Major Disorder
-    : Histrionic Personality Disorder (HPD), characterized by a constant need for attention and approval.
+Major Disorder
+: Narcissistic, a constant need for attention and approval.
 
 33. **Pigeon: Loyal and Oriented**
 
 Animal Ideal
-: Loyal and routine-oriented, pigeons are known for their strong homing instincts, often returning to the same location repeatedly with remarkable accuracy.
+: Loyal and routine-oriented, pigeons are known for their strong homing instincts, finding their way back to the same place again and again.
 
 Description
 : Pigeon people are faithful to routine and have a strong homing instinct, with loyalty to familiar places and people. Their habits are dependable and unchanging.
@@ -553,12 +663,12 @@ Minor Trait
 : Loyal.
 
 Major Disorder
-: Obsessive-Compulsive Personality Disorder (OCPD), linked to rigid adherence to routines and loyalty.
+: Obsessive, from a rigid keeping of routines and loyalties.
 
 34. **Rabbit: Nervous and Quick**
 
 Animal Ideal
-: Nervous and quick, rabbits are prey animals that rely on their agility and rapid breeding to survive in environments filled with predators.
+: Nervous and quick, rabbits are prey animals that rely on their agility and rapid breeding to survive in country full of predators.
 
 Description
 : The Rabbit person is agile and easily startled, and trusts quick thinking and fast action. Others see a cautious person who reacts quickly to threats.
@@ -567,38 +677,38 @@ Positive
 : Agile, quick-thinking, and responsive.
 
 Negative
-: Easily startled and anxious, may struggle with calm environments.
+: Easily startled and anxious, may struggle with calm surroundings.
 
 Minor Trait
 : Nervous.
 
 Major Disorder
-: Generalized Anxiety Disorder (GAD), characterized by persistent anxiety and quick to startle.
+: Anxiety, a persistent fearfulness and a readiness to startle.
 
 35. **Sea Bass: Cautious and Opportunistic**
 
 Animal Ideal
-: Cautious and opportunistic, sea bass navigate coastal waters, using their stealth to ambush prey while remaining alert to potential threats.
+: Cautious and opportunistic, sea bass keep to coastal waters, using their stealth to ambush prey while staying alert to threats.
 
 Description
-: A Sea Bass person is patient and waits for the perfect moment. Opportunities are spotted early and used with precision and discretion.
+: A Sea Bass person waits patiently for the perfect moment, sees an opening early, and takes it with precision and discretion.
 
 Positive
-: Strategic, adaptable, and vigilant.
+: Far-sighted, adaptable, and vigilant.
 
 Negative
-: May be overly cautious and opportunistic, potentially perceived as untrustworthy.
+: May be overly cautious and opportunistic, and others may take the person for untrustworthy.
 
 Minor Trait
 : Vigilant.
 
 Major Disorder
-: Paranoid Personality Disorder (PPD), due to extreme caution and mistrust.
+: Suspicious, from extreme caution and mistrust.
 
 36. **Shark: Relentless and Instinctive**
 
 Animal Ideal
-: Relentless and instinctive, sharks are apex predators that patrol the oceans with unyielding focus, driven by their powerful senses to hunt and survive.
+: Relentless and instinctive, sharks are hunters that nothing in the sea hunts; they patrol the oceans with unyielding focus, and their powerful senses drive them to hunt and survive.
 
 Description
 : Instinct drives a Shark person, who pursues goals with relentless focus. Sharp senses carry such a person to success.
@@ -613,7 +723,7 @@ Minor Trait
 : Driven.
 
 Major Disorder
-: Antisocial Personality Disorder, characterized by relentless pursuit of goals and lack of empathy.
+: Antisocial, marked by a relentless pursuit of goals and no fellow feeling for others.
 
 37. **Sheep: Docile and Social**
 
@@ -627,33 +737,33 @@ Positive
 : Cooperative, social, and mild-mannered.
 
 Negative
-: Overly dependent on group dynamics, lacking in individual initiative.
+: Overly dependent on the group, lacking in individual initiative.
 
 Minor Trait
 : Agreeable.
 
 Major Disorder
-: Dependent Personality Disorder, linked to excessive reliance on social structures and leaders.
+: Codependent, from leaning too heavily on the community and its leaders.
 
 38. **Snake: Silent and Patient**
 
 Animal Ideal
-: Silent and patient, snakes are stealthy hunters that rely on ambush tactics, waiting motionless for the perfect moment to strike their prey.
+: Silent and patient, snakes are stealthy hunters that rely on ambush, waiting motionless for the perfect moment to strike their prey.
 
 Description
-: A Snake person moves stealthily and waits for the right moment to strike. The surface is calm, and when action is needed it is decisive and effective.
+: A Snake person moves stealthily and waits for the right moment to strike. Such a person seems calm on the surface, and acts decisively and effectively when action is needed.
 
 Positive
-: Stealthy, patient, and strategic.
+: Stealthy, patient, and shrewd.
 
 Negative
-: Secretive, distant, and may be perceived as untrustworthy.
+: Secretive, distant, and may seem untrustworthy.
 
 Minor Trait
 : Calm.
 
 Major Disorder
-: Avoidant Personality Disorder, characterized by social withdrawal and passive-aggressiveness.
+: Avoidant, marked by withdrawal from company and by a hostility that shows only in sullen, roundabout ways.
 
 39. **Stag: Proud and Vigilant**
 
@@ -661,7 +771,7 @@ Animal Ideal
 : Proud and vigilant, stags are territorial animals that display their strength and dominance during the rutting season to attract mates and fend off rivals.
 
 Description
-: The Stag person is proud and steady, knows their own strengths and stays on guard. Capabilities are shown with confidence, and territory is defended.
+: The Stag person is proud and steady, knows their own strengths and stays on guard. Such a person shows their capabilities with confidence and defends their territory.
 
 Positive
 : Strong, vigilant, and confident.
@@ -673,12 +783,12 @@ Minor Trait
 : Confident.
 
 Major Disorder
-: Narcissistic Personality Disorder (NPD), characterized by excessive pride and vigilance toward threats to self-esteem.
+: Narcissistic, marked by excessive pride and a constant guard against any threat to the person's self-esteem.
 
 40. **Sturgeon: Resilient and Steadfast**
 
 Animal Ideal
-: Resilient and steadfast, sturgeons thrive in diverse environments, moving slowly but purposefully, and enduring through various challenges with their strength and persistence.
+: Resilient and steadfast, sturgeons live in many kinds of water, move slowly but with purpose, and endure hardship through strength and persistence.
 
 Description
 : A Sturgeon person is composed and methodical, durable and reliable. Others count on the person for stability and good counsel, in private life and in work.
@@ -693,7 +803,7 @@ Minor Trait
 : Patient.
 
 Major Disorder
-: Avoidant Personality Disorder, due to social inhibition and a strong resistance to change.
+: Avoidant, from a reserve that holds the person back from others and a strong resistance to change.
 
 41. **Trout: Swift and Wary**
 
@@ -707,13 +817,13 @@ Positive
 : Agile, quick, and vigilant.
 
 Negative
-: Wary, easily stressed, and may struggle to relax.
+: Wary, easily unsettled, and may struggle to relax.
 
 Minor Trait
 : Perceptive.
 
 Major Disorder
-: Generalized Anxiety Disorder (GAD), due to constant vigilance and wariness.
+: Anxiety, from constant watchfulness and wariness.
 
 42. **Tuna: Driven and Enduring**
 
@@ -733,7 +843,7 @@ Minor Trait
 : Driven.
 
 Major Disorder
-: Obsessive-Compulsive Personality Disorder (OCPD), linked to obsessive drive and persistence.
+: Obsessive, from a drive and persistence that never ease.
 
 43. **Turkey: Proud and Cautious**
 
@@ -753,38 +863,38 @@ Minor Trait
 : Vigilant.
 
 Major Disorder
-: Paranoid Personality Disorder (PPD), characterized by cautious and overly proud behavior.
+: Suspicious, marked by caution and an excess of pride.
 
 44. **Whale: Majestic and Communicative**
 
 Animal Ideal
-: Majestic and communicative, whales are highly social marine mammals that travel in pods, using complex vocalizations to coordinate and express themselves.
+: Majestic and communicative, whales are highly social beasts of the sea that travel in pods and call to one another in complex songs to keep together and to express themselves.
 
 Description
 : Whale people are sociable and expressive, and value deep ties with others. They use speech to build relationships and handle company with grace and clarity.
 
 Positive
-: Social, expressive, and empathetic.
+: Social, expressive, and quick to feel for others.
 
 Negative
-: Can become overwhelmed by group dynamics and may struggle with solitary tasks.
+: Can be overwhelmed by the moods and pulls of a crowd, and may struggle with tasks done alone.
 
 Minor Trait
 : Sensitive.
 
 Major Disorder
-: Avoidant Personality Disorder, due to heightened sensitivity to social dynamics and potential rejection.
+: Avoidant, from a keen sensitivity to how others regard the person and a fear of rejection.
 
-45. **Wolf: Cooperative and Strategic**
+45. **Wolf: Cooperative and Far-sighted**
 
 Animal Ideal
-: Cooperative and strategic, wolves are pack animals that rely on teamwork and careful planning to hunt and protect their territory.
+: Cooperative and far-sighted, wolves are pack animals that rely on teamwork and careful planning to hunt and protect their territory.
 
 Description
-: A Wolf person values teamwork and planning and works well within a group. Strategy and cooperation are how the group's goals are reached.
+: A Wolf person values teamwork and planning and works well within a group. Such a person reaches the group's goals through planning and cooperation.
 
 Positive
-: Team player, strategic, and cooperative.
+: Pulls with the group, far-sighted, and cooperative.
 
 Negative
 : May be overly reliant on group decisions and struggle with independence.
@@ -793,43 +903,79 @@ Minor Trait
 : Team-oriented.
 
 Major Disorder
-: Dependent Personality Disorder, characterized by over-reliance on group decision-making and lack of independence.
+: Codependent, from leaning on the group to decide and a lack of independence.
 
 1. **Badger:**
-   - **Physical:** Strong, stocky build; possibly sharper, more penetrating gaze.
-   - **Behavioral:** Highly determined, fiercely independent, unwilling to let go of tasks.
+
+Physical
+: Strong, stocky build; possibly a sharper, more penetrating gaze.
+
+Behavioral
+: Highly determined, fiercely independent, unwilling to let go of tasks.
 
 2. **Bass:**
-   - **Physical:** Sleek, muscular body; still, patient posture.
-   - **Behavioral:** Stealthy, waits for the right moment and strikes with precision.
+
+Physical
+: Sleek, muscular body; still, patient posture.
+
+Behavioral
+: Stealthy, waits for the right moment and strikes with precision.
 
 3. **Bear:**
-   - **Physical:** Large, robust frame; capable of producing an intimidating presence.
-   - **Behavioral:** Prefers solitude, generally calm demeanor but potentially explosive when provoked.
+
+Physical
+: Large, robust frame; capable of producing an intimidating presence.
+
+Behavioral
+: Prefers solitude, generally calm demeanor but potentially explosive when provoked.
 
 4. **Bison:**
-   - **Physical:** Sturdy, muscular build; a grounded and imposing presence.
-   - **Behavioral:** Stoic in face of adversity, protective of loved ones and territory.
+
+Physical
+: Sturdy, muscular build; a grounded and imposing presence.
+
+Behavioral
+: Stoic in face of adversity, protective of loved ones and territory.
 
 5. **Boar:**
-   - **Physical:** Strong, solid body; possibly more facial hair or hirsute.
-   - **Behavioral:** Willful, confrontational, takes a headstrong approach to challenges.
+
+Physical
+: Strong, solid body; possibly more facial and body hair than most.
+
+Behavioral
+: Willful, confrontational, takes a headstrong approach to challenges.
 
 6. **Bobcat:**
-   - **Physical:** Lean, agile physique; sharp, penetrating eyes.
-   - **Behavioral:** Extremely cautious, prefers to stay under the radar, secretive.
+
+Physical
+: Lean, agile physique; sharp, penetrating eyes.
+
+Behavioral
+: Extremely cautious, secretive, and careful to go unnoticed.
 
 7. **Bull:**
-   - **Physical:** Thick, muscular neck and broad shoulders; imposing stance.
-   - **Behavioral:** Potentially volatile and destructive, unpredictable in reactions.
+
+Physical
+: Thick, muscular neck and broad shoulders; imposing stance.
+
+Behavioral
+: Potentially volatile and destructive, unpredictable in reactions.
 
 8. **Catfish:**
-   - **Physical:** Smooth skin with a slight sheen; sinuous movements.
-   - **Behavioral:** Active at night, takes advantage of situations and opportunities.
+
+Physical
+: Smooth skin with a slight sheen; sinuous movements.
+
+Behavioral
+: Active at night, takes advantage of situations and opportunities.
 
 9. **Chicken:**
-   - **Physical:** Smaller, less imposing frame; possibly quick, jittery movements.
-   - **Behavioral:** Timid and easily startled, wary of risks and changes.
+
+Physical
+: Smaller, less imposing frame; possibly quick, jittery movements.
+
+Behavioral
+: Timid and easily startled, wary of risks and changes.
 
 10. **Cow:**
 
@@ -840,141 +986,281 @@ Behavioral
 : Gentle, prefers routines, calm demeanor.
 
 11. **Crow:**
-    - **Physical:** Keen, observant eyes; lean and agile.
-    - **Behavioral:** Highly curious, resourceful in problem-solving and tool use.
+
+Physical
+: Keen, observant eyes; lean and agile.
+
+Behavioral
+: Highly curious, resourceful in solving problems and in using tools.
 
 12. **Deer:**
-    - **Physical:** Lean, light build; graceful and delicate movements.
-    - **Behavioral:** Always alert, evasive and elusive, often avoiding confrontation.
+
+Physical
+: Lean, light build; graceful and delicate movements.
+
+Behavioral
+: Always alert, evasive and elusive, often avoiding confrontation.
 
 13. **Donkey:**
-    - **Physical:** Compact, sturdy build; strong legs and back.
-    - **Behavioral:** Extremely patient, often stubborn and resistant to change.
+
+Physical
+: Compact, sturdy build; strong legs and back.
+
+Behavioral
+: Extremely patient, often stubborn and resistant to change.
 
 14. **Dove:**
-    - **Physical:** Soft, gentle features; calm and serene appearance.
-    - **Behavioral:** Companionable, seeks peace and harmony in social settings.
+
+Physical
+: Soft, gentle features; calm and serene appearance.
+
+Behavioral
+: Companionable, seeks peace and harmony in company.
 
 15. **Duck:**
-    - **Physical:** Agile, adept at both land and water movement; webbed feet.
-    - **Behavioral:** Highly adaptable, enjoys social interaction, quick to adjust to surroundings.
+
+Physical
+: Agile, adept at both land and water movement; webbed feet.
+
+Behavioral
+: Highly adaptable, enjoys company, quick to adjust to surroundings.
 
 16. **Eagle:**
-    - **Physical:** Sharp vision; strong, prominent features, especially the nose and brow.
-    - **Behavioral:** Focused to the point of being ruthless, relentless in pursuits.
+
+Physical
+: Sharp vision; strong, prominent features, especially the nose and brow.
+
+Behavioral
+: Focused to the point of being ruthless, relentless in pursuits.
 
 17. **Falcon:**
-    - **Physical:** Streamlined, athletic build; intense, unwavering gaze.
-    - **Behavioral:** Precise in actions, relentless in efforts and pursuits.
+
+Physical
+: Streamlined, athletic build; an intense, steady gaze.
+
+Behavioral
+: Precise in actions, relentless in efforts and pursuits.
 
 18. **Fox:**
-    - **Physical:** Lean, quick; alert, watchful eyes.
-    - **Behavioral:** Smart, resourceful, able to outwit and maneuver through challenges.
+
+Physical
+: Lean, quick; alert, watchful eyes.
+
+Behavioral
+: Smart, resourceful, able to outwit and maneuver through challenges.
 
 19. **Goat:**
-    - **Physical:** Lean, muscular legs; agile and sure-footed.
-    - **Behavioral:** Inquisitive and determined, won't shy away from obstacles.
+
+Physical
+: Lean, muscular legs; agile and sure-footed.
+
+Behavioral
+: Inquisitive and determined, won't shy away from obstacles.
 
 20. **Goose:**
-    - **Physical:** Broad, strong shoulders; sharp eyes.
-    - **Behavioral:** Highly territorial, can be surprisingly aggressive in defense.
+
+Physical
+: Broad, strong shoulders; sharp eyes.
+
+Behavioral
+: Highly territorial, can be surprisingly aggressive in defense.
 
 21. **Hamster:**
-    - **Physical:** Small, compact frame; nimble, capable of quick movements.
-    - **Behavioral:** Cautious and highly protective of personal space and possessions.
+
+Physical
+: Small, compact frame; nimble, capable of quick movements.
+
+Behavioral
+: Cautious and highly protective of personal space and possessions.
 
 22. **Hawk:**
-    - **Physical:** Piercing eyes; quick, agile movements.
-    - **Behavioral:** Observant, takes swift and decisive actions.
+
+Physical
+: Piercing eyes; quick, agile movements.
+
+Behavioral
+: Observant, takes swift and decisive actions.
 
 23. **Hedgehog:**
-    - **Physical:** Small, round build; defensive body language.
-    - **Behavioral:** Prefers solitude, defensive and wary of threats.
+
+Physical
+: Small, round build; defensive body language.
+
+Behavioral
+: Prefers solitude, defensive and wary of threats.
 
 24. **Horse:**
-    - **Physical:** Strong, lean build; fluid and graceful in movements.
-    - **Behavioral:** Free-spirited, values independence, often rebellious.
+
+Physical
+: Strong, lean build; fluid and graceful in movements.
+
+Behavioral
+: Free-spirited, values independence, often rebellious.
 
 25. **Jaguar:**
-    - **Physical:** Muscular and agile; quiet but powerful movements.
-    - **Behavioral:** Stealthy, capable of intense bursts of power and action.
+
+Physical
+: Muscular and agile; quiet but powerful movements.
+
+Behavioral
+: Stealthy, capable of intense bursts of power and action.
 
 26. **Leopard:**
-    - **Physical:** Lean and muscular; quiet and agile.
-    - **Behavioral:** Prefers solitude and secrecy, rarely seen but highly capable.
+
+Physical
+: Lean and muscular; quiet and agile.
+
+Behavioral
+: Prefers solitude and secrecy, rarely seen but highly capable.
 
 27. **Lion:**
-    - **Physical:** Strong, dominant presence; regal and authoritative appearance.
-    - **Behavioral:** Dominant, strategic in leadership and social engagements.
+
+Physical
+: Strong, dominant presence; regal and authoritative appearance.
+
+Behavioral
+: Dominant, plans ahead for the group, and takes the lead in company.
 
 28. **Lynx:**
-    - **Physical:** Sharp features; keen, watchful eyes, agile.
-    - **Behavioral:** Highly elusive, prefers night-time activity, secretive.
+
+Physical
+: Sharp features; keen, watchful eyes, agile.
+
+Behavioral
+: Highly elusive, prefers to be about at night, secretive.
 
 29. **Otter:**
-    - **Physical:** Sleek, smooth build; playful and energetic movements.
-    - **Behavioral:** Highly curious, playful, enjoys exploring new environments.
+
+Physical
+: Sleek, smooth build; playful and energetic movements.
+
+Behavioral
+: Highly curious, playful, enjoys exploring new surroundings.
 
 30. **Owl:**
-    - **Physical:** Large, wide eyes; silent, smooth movements.
-    - **Behavioral:** Patient, mysterious, often working silently behind the scenes.
+
+Physical
+: Large, wide eyes; silent, smooth movements.
+
+Behavioral
+: Patient, mysterious, often working silently behind the scenes.
 
 31. **Ox:**
-    - **Physical:** Extremely strong, robust frame; steady and solid stance.
-    - **Behavioral:** Dependable, reliable under pressure, does not tire easily.
+
+Physical
+: Extremely strong, robust frame; steady and solid stance.
+
+Behavioral
+: Dependable, reliable under pressure, does not tire easily.
 
 32. **Parrot:**
-    - **Physical:** Bright, expressive appearance; social body language.
-    - **Behavioral:** Highly social, vocal and communicative, enjoys interaction.
+
+Physical
+: Bright, expressive appearance; social body language.
+
+Behavioral
+: Highly social, vocal and communicative, enjoys company.
 
 33. **Pigeon:**
-    - **Physical:** Compact, agile physique; soft and gentle demeanor.
-    - **Behavioral:** Loyal, prefers routine and familiar environments.
+
+Physical
+: Compact, agile physique; soft and gentle demeanor.
+
+Behavioral
+: Loyal, prefers routine and familiar surroundings.
 
 34. **Rabbit:**
-    - **Physical:** Small, quick, agile; alert and reactive.
-    - **Behavioral:** Nervous, extremely quick responses, always on alert.
+
+Physical
+: Small, quick, agile; alert and reactive.
+
+Behavioral
+: Nervous, extremely quick responses, always on alert.
 
 35. **Sea Bass:**
-    - **Physical:** Streamlined, smooth body; fluid and silent movements.
-    - **Behavioral:** Stealthy, takes full advantage of opportunities that arise.
+
+Physical
+: Streamlined, smooth body; fluid and silent movements.
+
+Behavioral
+: Stealthy, takes full advantage of opportunities that arise.
 
 36. **Shark:**
-    - **Physical:** Strong, sleek build; intense, penetrating gaze.
-    - **Behavioral:** Relentless, driven by strong instincts, effective in pursuit.
+
+Physical
+: Strong, sleek build; intense, penetrating gaze.
+
+Behavioral
+: Relentless, driven by strong instincts, effective in pursuit.
 
 37. **Sheep:**
-    - **Physical:** Soft appearance; docile body language.
-    - **Behavioral:** Extremely social, follows group dynamics, generally docile.
+
+Physical
+: Soft appearance; docile body language.
+
+Behavioral
+: Extremely social, goes where the group goes, generally docile.
 
 38. **Snake:**
-    - **Physical:** Sinuous, fluid movements; steady gaze.
-    - **Behavioral:** Silent, patient, strategic in timing and actions.
+
+Physical
+: Sinuous, fluid movements; steady gaze.
+
+Behavioral
+: Silent, patient, careful in timing and action.
 
 39. **Stag:**
-    - **Physical:** Strong, proud stance; alert and watchful eyes.
-    - **Behavioral:** Proud, vigilant, always aware of surroundings.
+
+Physical
+: Strong, proud stance; alert and watchful eyes.
+
+Behavioral
+: Proud, vigilant, always aware of surroundings.
 
 40. **Sturgeon:**
-    - **Physical:** Strong build; steady and fluid in movement.
-    - **Behavioral:** Steadfast, reserved, can endure a lot without complaint.
+
+Physical
+: Strong build; steady and fluid in movement.
+
+Behavioral
+: Steadfast, reserved, can endure a lot without complaint.
 
 41. **Trout:**
-    - **Physical:** Sleek, smooth build; quick, darting movements.
-    - **Behavioral:** Swift, wary, quick to react to threats.
+
+Physical
+: Sleek, smooth build; quick, darting movements.
+
+Behavioral
+: Swift, wary, quick to react to threats.
 
 42. **Tuna:**
-    - **Physical:** Robust, powerful build; exceptional stamina.
-    - **Behavioral:** Highly driven, endures through long challenges and pursuits.
+
+Physical
+: Robust, powerful build; the stamina to keep a hard pace for a long time.
+
+Behavioral
+: Highly driven, endures through long challenges and pursuits.
 
 43. **Turkey:**
-    - **Physical:** Large, rounded physique; keen, observant eyes.
-    - **Behavioral:** Proud, cautious, always on the lookout for danger.
+
+Physical
+: Large, rounded physique; keen, observant eyes.
+
+Behavioral
+: Proud, cautious, always on the lookout for danger.
 
 44. **Whale:**
-    - **Physical:** Large, commanding presence; graceful in movement.
-    - **Behavioral:** Majestic, highly communicative, cooperative in social structures.
+
+Physical
+: Large, commanding presence; graceful in movement.
+
+Behavioral
+: Majestic, highly communicative, works readily within a group.
 
 45. **Wolf:**
-    - **Physical:** Lean, strong build; sharp, alert movements.
-    - **Behavioral:** Highly cooperative, skilled in social strategies and teamwork.
+
+Physical
+: Lean, strong build; sharp, alert movements.
+
+Behavioral
+: Highly cooperative, skilled at reading the group and working within it.
