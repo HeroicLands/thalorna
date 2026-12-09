@@ -89,7 +89,7 @@ The Seilvri call it the Hunting. In Reimauth, on the western estates and among t
 
 ## What the Knights Heard
 
-The stated reason was raiding, and the Order's knights, who were sent to answer raids, found little to support it. The knights heard others from the Synod's _marendoi_ (masters) and from one another: that the Seilvri held a thing the Synod wanted, that they had refused it and that they were dangerous for it. The accounts did not agree and none was confirmed. Most of the Order's Knight-Captains did their duty and have not spoken of it.
+The stated reason was raiding, and the Order's knights, who were sent to answer raids, found little to support it. The knights heard others from the Synod's marendoi (masters) and from one another: that the Seilvri held a thing the Synod wanted, that they had refused it and that they were dangerous for it. The accounts did not agree and none was confirmed. Most of the Order's Knight-Captains did their duty and have not spoken of it.
 
 :::secret {title="A Knight-Captain's conscience"}
 [[being-toradhtaravren|Dame Torad Taravren]] fought in the crusade's first years as a decorated warrior of several campaigns and holds it contrary to the principles of the Order and of the [[affiliation-ardavon|Faith of Árdavon]], whose god the Order serves. She has said so to no one. Her posting to the embassy to Tantsou keeps her out of the war in the west.

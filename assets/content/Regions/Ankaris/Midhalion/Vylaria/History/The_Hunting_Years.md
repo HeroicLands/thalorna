@@ -46,7 +46,7 @@ data:
         - how many practitioners the hunt took, which the Sekran's register does not give
 ---
 
-A _sekeros_'s notary, filing the report on a hedge-witch's cottage in a [[place-moktur|Moktur]] valley, looks up the date on the standing instruction for the work: the instruction is nearly eight hundred years old and has been reissued without a change of wording. "It is the same hunt," he says. "It was never closed, it only got smaller."
+A sekeros's notary, filing the report on a hedge-witch's cottage in a [[place-moktur|Moktur]] valley, looks up the date on the standing instruction for the work: the instruction is nearly eight hundred years old and has been reissued without a change of wording. "It is the same hunt," he says. "It was never closed, it only got smaller."
 
 ## The Monopoly Meets the Country
 

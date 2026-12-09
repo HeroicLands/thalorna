@@ -8,7 +8,7 @@ tags: [lore, kalihara, ithari-work, kaan-sul]
 data: {packFolder: settinglore, culture: kaliharanclt}
 ---
 
-_Ithasul_ (precursor stone) is the custodians' name for the substance of the inherited works on [[place-klhrcntnnt|Kalihara]]. The [[affiliation-tharivaan|Ithakan]] keep the handling account below within their formation: how a work looks and feels, what state it stands in, what may be done beside it and what may not. It is not an account they share at the ports. They call the teachers Ithari, but have identified neither the substance nor the principles underlying the works.
+Ithasul (precursor stone) is the custodians' name for the substance of the inherited works on [[place-klhrcntnnt|Kalihara]]. The [[affiliation-tharivaan|Ithakan]] keep the handling account below within their formation: how a work looks and feels, what state it stands in, what may be done beside it and what may not. It is not an account they share at the ports. They call the teachers Ithari, but have identified neither the substance nor the principles underlying the works.
 
 ## In the Hand
 
@@ -39,7 +39,7 @@ A custodian can:
 - observe the state a work is in;
 - open a work that has an oval, by its liturgy;
 - take the held stone a cracked work gives up, and record the failure;
-- convene, through a _silkan_ (clear-seer, the highest rank), the council that decides whether a procedure may be adjusted.
+- convene, through a silkan (clear-seer, the highest rank), the council that decides whether a procedure may be adjusted.
 
 A custodian cannot:
 
@@ -65,7 +65,7 @@ A _kaan-sul_ (held stone) is a piece of ithasul small enough to carry in the han
 
 **A dead held stone** is bone-white and hard, with none of a living work's gray and none of its give, and a custodian knows one by feel the moment it is in the hand. A white work that has cracked is the only kind that has ever let a piece go. It yields only what it yields: no blow takes a piece off, and none has ever been taken from a living work, nor tried for.
 
-Every dead held stone ends in a sanctuary's keeping, and it comes there by one of two roads. Most come from the [Rite of Last Tending]{.name data-type="lore/custom"}, when the custodians take a single held stone from a cracked white work and carry it back to the sanctuary, and the rest are surrendered by the lineages that kept them as living stones, each given up when its work died. Every sanctuary keeps at least one. Dead held stones are the island's reference pieces for what becomes of the substance after a work dies, and a _kaan-sili_ (novice custodian) learns on them to tell dead stone from living, a held stone in one hand and a living work under the other. Custodians still call a dead held stone a fragment as often as not, as though it had been broken from something; nothing is ever broken from a work, and the two words name the same piece.
+Every dead held stone ends in a sanctuary's keeping, and it comes there by one of two roads. Most come from the [Rite of Last Tending]{.name data-type="lore/custom"}, when the custodians take a single held stone from a cracked white work and carry it back to the sanctuary, and the rest are surrendered by the lineages that kept them as living stones, each given up when its work died. Every sanctuary keeps at least one. Dead held stones are the island's reference pieces for what becomes of the substance after a work dies, and a kaan-sili (novice custodian) learns on them to tell dead stone from living, a held stone in one hand and a living work under the other. Custodians still call a dead held stone a fragment as often as not, as though it had been broken from something; nothing is ever broken from a work, and the two words name the same piece.
 
 :::secret
 
