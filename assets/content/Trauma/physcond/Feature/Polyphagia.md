@@ -4,7 +4,11 @@ name: {full: Polyphagia}
 type: trauma
 subType: physcond
 tags: []
-data: {kind: physcond, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: traumaphysical}
+data:
+  kind: physcond
+  icon: sohl-none-icon-battlegear
+  templatePriority: 0
+  packFolder: traumaphysical
 sohl: {kbcat: physfeature, system: {category: trait}}
 ---
 
@@ -14,7 +18,7 @@ Polyphagia is an unquenchable hunger that strikes from within the body itself—
 
 At its mildest, the trait manifests as an uncommonly hearty appetite. A person so inclined eats larger portions at meals and may ask for second helpings more often than their companions. They are often sturdy and broad-bellied, with the build of a laborer or a prosperous farmer. Others may tease them gently about their fondness for eating, but it poses no great hardship. They simply require more grain at harvest, more cheese at market, and are thought peculiar rather than afflicted.
 
-**Example:** A man in a village who is known for his voracious appetite, always finishing his bowl first at communal meals and stopping by the baker's stall for an extra loaf. His neighbors joke that he eats like a woodcutter, and while his appetite is remarkable, it has not bankrupted his household or caused him undue distress.
+**Example:** A man in a village who is known for his voracious appetite, always finishing his bowl first at communal meals and stopping by the baker's stall for an extra loaf. His neighbors joke that he eats like a woodcutter, and while his appetite is large, it has not bankrupted his household or caused him undue distress.
 
 ### Impediment
 
@@ -36,6 +40,6 @@ The hunger is a voice that will not quieten. _Eat. More. Always more._ In disord
 
 ### Emotional Distress
 
-At benign levels, the person may feel only a vague embarrassment about their appetite. At impulse intensity, shame mingles with a desperate, animal urgency. In disorder, the emotional toll is catastrophic—they feel utterly alienated from their own body, disgusted by themselves, yet powerless to stop. Despair and self-loathing are constant companions.
+At benign levels, the person may feel only a vague embarrassment about their appetite. At impulse intensity, shame mingles with a desperate, animal urgency. In disorder, the emotional toll is catastrophic—they feel alienated from their own body, disgusted by themselves, yet powerless to stop. Despair and self-loathing are constant companions.
 
 **Example:** A chandler's wife named Margery, who seemed at first merely fond of her food, has descended into a ghastly affliction. She eats the family's stores at such a rate that her husband has begun to suspect her of some grievous sin. She hides bread beneath her bed, gnaws at lard directly from the pot, and her belly—once comfortably round—has become a grotesque, sagging protrusion. Yet she remains thin everywhere else, her cheeks hollow, her arms stick-like. The village whispers that she is cursed, and Margery herself has ceased attending church, believing herself damned.

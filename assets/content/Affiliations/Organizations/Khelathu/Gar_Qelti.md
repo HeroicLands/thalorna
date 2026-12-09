@@ -46,7 +46,7 @@ When the timber-merchants and craftspeople of [[place-aukhelathrgq|Au'Khelathu]]
 
 ## Character
 
-A timber-merchant who has watched House Qelti at work gives a young partner one piece of advice: read the terms before you are flattered by the name. The house is acquisitive and quick to lend its name to a venture it expects to profit by, which is why its backing is sought after and, to a cautious partner, slightly suspect.
+The house is acquisitive. A timber-merchant who has watched it at work advises a young partner to read the terms before being flattered by the name.
 
 Its master decides which ventures carry the name. The decision is a judgment about profit, made by one person, and it can be made in an afternoon.
 
@@ -58,7 +58,7 @@ Generations of patronage have made House Qelti the house a timber-merchant or cr
 
 The house is wealthy from trade across the empire and from the capital it extends to the people it patronizes. When a venture is backed, the house's own profit is written into the terms before anyone else's.
 
-Have a scribe read the entry back to you before you sign, line by line, and ask which line is Qelti's. The house expects the question, and an honest partner asks it.
+A careful partner has a scribe read the entry back line by line before signing and asks which line is Qelti's. The house expects the question.
 
 ## The Order Now {#present}
 

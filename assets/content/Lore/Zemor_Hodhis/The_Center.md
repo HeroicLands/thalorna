@@ -36,7 +36,7 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-**Kentra** is not a seventh _rhezin_ (current) of the [[affiliation-zemorhodhis|Zemor Hodhis]] but the _mastery_ of all six. Kentra mages stand at the center of the [[affiliation-zemorhodhis|Thizaron]], able to attune to and work magic across all six _rheza_ with equal facility. They are the rarest practitioners in the [[affiliation-ordoarcanis|Order]], and among the most powerful. Within Order cosmology, they represent the pinnacle of arcane achievement: the mage who has mastered every form magic can take.
+**Kentra** is not a seventh _rhezin_ (current) of the [[affiliation-zemorhodhis|Zemor Hodhis]] but the _mastery_ of all six. Kentra mages stand at the center of the [[affiliation-zemorhodhis|Thizaron]], able to attune to and work magic across all six _rheza_ with equal facility. They are the rarest practitioners in the [[affiliation-ordoarcanis|Order]], and among the most powerful. Within Order cosmology, they represent the highest arcane achievement: the mage who has mastered every form magic can take.
 
 ## The Nature of Kentra
 
@@ -64,7 +64,7 @@ In practice, Kentra mages tend to find each other through informal networks—a 
 
 There is no curriculum for becoming Kentra. The Order cannot teach it directly, because what is required is not a body of knowledge to be transmitted but a sustained discipline of self-extension that no syllabus can compress. What the Order _can_ do—and what the best _marendoi_ quietly encourage in their most promising students—is create the conditions under which the discipline becomes possible.
 
-These conditions seem to include: deep mastery of at least one _rhezin_ (the practitioner must have something from which to extend); patient cultivation of adjacent _rheza_ over many years; intellectual humility about the limits of one's own attunement; and time. Most Kentra mages reach full mastery of the Thizaron in middle age or later, after decades of practice. The handful who have achieved it earlier were invariably unusual—practitioners of exceptional talent whose careers were structured around methodical extension from the beginning, often under the guidance of a senior Kentra mentor.
+These conditions seem to include: deep mastery of at least one _rhezin_ (the practitioner must have something from which to extend); patient cultivation of adjacent _rheza_ over many years; intellectual humility about the limits of one's own attunement; and time. Most Kentra mages reach full mastery of the Thizaron in middle age or later, after decades of practice. The handful who have achieved it earlier were invariably unusual—practitioners of rare talent whose careers were structured around methodical extension from the beginning, often under the guidance of a senior Kentra mentor.
 
 The Order presents Kentra as the natural culmination of a lifetime of dedicated practice within the Zemor Hodhis: the practitioner who has fully internalized the Six and made them their own. The framework, the doctrine, the institutional structure—all of it, the Order teaches, leads to this. The Kentra mage is what the Order's training produces when the training is taken to its furthest conclusion.
 

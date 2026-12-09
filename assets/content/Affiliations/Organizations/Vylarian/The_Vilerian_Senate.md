@@ -60,7 +60,7 @@ Answerable to
 
 The great bronze doors open on a tiered semicircular chamber, banked so that every member faces the floor and the speakers' space at its focus. Here the rhetoric of the patrician class is made: the formal oratory, the cultivated insults, and the alliances signaled by who sits beside whom and who rises to answer whom.
 
-Much of what passes is theater, and the _kurthoi_ know it. Theater in the Seldan is a form of politics in its own right, and a speech well aimed, or a silence well kept, can shift the standing of a house or the fortunes of a faction. The chamber's traditions are ancient and elaborate, and a newly elevated house learns quickly that the forms of the Seldan are a language it must master to be heard. A _kurthos_ of an established _ankren_ (Silver) house, seated by standing, holds a voice beneath the dome. A _kurthos_ of a founding _ethlen_ (Gilded) house, traceable to the empire's first century, has a name that carries weight before he rises, and the chamber's ancient forms are his family's custom.
+Much of what passes is theater, and the _kurthoi_ know it. Theater in the Seldan is itself a form of politics, and a speech well aimed, or a silence well kept, can shift the standing of a house or the fortunes of a faction. The chamber's traditions are ancient and elaborate, and a newly elevated house learns quickly that the forms of the Seldan are a language it must master to be heard. A _kurthos_ of an established _ankren_ (Silver) house, seated by standing, holds a voice beneath the dome. A _kurthos_ of a founding _ethlen_ (Gilded) house, traceable to the empire's first century, has a name that carries weight before he rises, and the chamber's ancient forms are his family's custom.
 
 ## Power and the Throne
 

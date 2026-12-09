@@ -32,7 +32,7 @@ What varies along the spectrum is primarily the **scale and capacity of the soul
 
 This continuity matters. It means there is no clean metaphysical line separating "natural" beings from "supernatural" ones. The peasant and the god are made of the same kind of stuff, in the same kind of structure, just at radically different scales. It also means that all the mechanisms that operate on souls—death and transit, framework-magic, predator spirits in the spirit realm, the protections of community—operate across the whole spectrum, with appropriate adjustments for scale.
 
-The soul-spectrum permits, in principle, movement up and down it, though such movement is rare and usually one-directional. A particularly remarkable mortal soul may, through long development and unusual circumstance, become something more than mortal—a saint, a demi-divine entity, perhaps in extreme cases more. A diminished god may, conversely, fall in capacity over long ages—an entropy of divinity that no one observes directly but that the cosmology does not preclude.
+The soul-spectrum permits, in principle, movement up and down it, though such movement is rare and usually one-directional. A mortal soul of unusual strength may, through long development and rare circumstance, become something more than mortal—a saint, a demi-divine entity, perhaps in extreme cases more. A diminished god may, conversely, fall in capacity over long ages—an entropy of divinity that no one observes directly but that the cosmology does not preclude.
 
 ## The Spirit Realm
 
@@ -156,7 +156,7 @@ The Ancestor regions are among the safer places in the spirit realm, by virtue o
 
 This pathway is available primarily to those whose lives were already deeply aligned with a totem. A casual devotee will probably go to the general ancestor pool of their tradition; a shaman or dedicated practitioner of totemic relation may follow their totem instead.
 
-**Reincarnation.** Some souls give themselves up to be _reused_ and _reforged_ into new bodies. The mechanism strips most memory and identity; the soul that emerges in the new body is mostly new, with only fragments of the old surfacing as deja vu, dream-imagery, or unaccountable affinities. A few exceptional souls retain or recover more of their past. Such figures can be disturbing, and their tradition may or may not value the recall.
+**Reincarnation.** Some souls give themselves up to be _reused_ and _reforged_ into new bodies. The mechanism strips most memory and identity; the soul that emerges in the new body is mostly new, with only fragments of the old surfacing as deja vu, dream-imagery, or unaccountable affinities. A few souls retain or recover more of their past. Such figures can be disturbing, and their tradition may or may not value the recall.
 
 Different traditions hold different things about reincarnation. Some traditions hold it as the proper path, with karmic consequences shaping each new life. Some hold it as one option among several, available to souls who have not been claimed by other pathways. Some hold it as the universal default, with the apparent diversity of afterlife pathways being illusions or partial perceptions of the underlying single truth. The cosmology does not commit. Multiple traditions may be partly correct; reincarnation may be available to some souls and not to others, by mechanisms the GM can decide.
 
@@ -190,7 +190,7 @@ Where do new souls come from? On this question, the cosmology is unclear, and di
 
 **The agnostic traditions**—including, notably, the Senali's most sophisticated theology—hold that the question is not answerable from within the cosmology. The mechanisms by which new souls come into being are not directly observable; the reports of mortals are partial; the gods (if asked) do not answer. The honest position is that the question is open and may remain open indefinitely.
 
-The cosmology of Thalorna does not commit. The GM may decide for any given soul or population which model applies—or may leave it open across the entire campaign, treating the question as one of the genuine mysteries of the world. None of the major game mechanics depend on the answer. [[doc-magictruth|The Truth of Magic]]'s account of Aura, the channeling mechanisms, and the death-and-transit architecture all work the same regardless of whether new souls are recycled or fresh. The question is theological, not mechanical.
+The cosmology of Thalorna does not commit. The GM may decide for any given soul or population which model applies—or may leave it open across the entire campaign, treating the question as one of the world's open mysteries. None of the major game mechanics depend on the answer. [[doc-magictruth|The Truth of Magic]]'s account of Aura, the channeling mechanisms, and the death-and-transit architecture all work the same regardless of whether new souls are recycled or fresh. The question is theological, not mechanical.
 
 A practical note for the GM: the _grim default fate_ described above does not depend on the origin question either. Whether souls are recycled or fresh, an unprotected soul still ends up in the spirit realm and faces predation. The horror of the unreceived soul is structural to the cosmology, not contingent on which origin theory is correct.
 
