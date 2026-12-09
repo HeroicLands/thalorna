@@ -131,6 +131,12 @@ data:
       attaches: "replaces -andar"
       replaces: andar
       examples: ["dorandar > doranthi"]
+    - form: "-ai"
+      gloss: "in the manner of it: the adverb of an adjective in -os"
+      attaches: "replaces the adjective's ending"
+      replaces: os
+      attachesTo: [adj]
+      examples: ["thelvaros > thelvarai"]
     - form: "-immos"
       gloss: "the most: the superlative of an adjective"
       attaches: "replaces the adjective's ending"
@@ -141,6 +147,226 @@ data:
       gloss: "the reverse of it"
       attaches: "prefixed"
       examples: ["ulthathen > anulthathen", "olmathen > anolmathen"]
+  elements:
+    - {form: "aistr-", sense: "north", word: aistron, examples: [aistren]}
+    - {form: "amr-", sense: "to bring", word: amrethen, examples: [amrandar]}
+    - {form: "ankraz-", sense: "silver", examples: [ankren]}
+    - {form: "daimel-", sense: "a patron", word: daimela, examples: [daimelalon]}
+    - {form: "del-", sense: "to trade", word: delathen, examples: [delalon, delandar]}
+    - {form: "dok-", sense: "to speak; to say before others", word: dokathen, examples: [dokos]}
+    - {form: "dumvar-", sense: "a guest", word: dumvaros, examples: [dumvaralon]}
+    - {form: "elthez-", sense: "gold", examples: [ethlen, ethla]}
+    - form: "elz-"
+      sense: "ash"
+      word: elza
+      examples: [elztholbema, elztholmeza, elzen, elzkambetha]
+    - {form: "felz-", sense: "to send; four", examples: [felzos, felza, felzoros]}
+    - form: "fezum-"
+      sense: "to lend at interest"
+      word: fezumathen
+      examples: [fezumalon, fezumos]
+    - {form: "frenk-", sense: "property", word: frenkon, examples: [frenkos]}
+    - form: "gart-"
+      sense: "a bench; a master's place in a workshop"
+      word: gartema
+      examples: [gartos]
+    - {form: "gaur-", sense: "to build", word: gaurathen, examples: [gauros]}
+    - {form: "gulm-", sense: "a horse", word: gulmos, examples: [gulman, gulmalon]}
+    - {form: "gulmal-", sense: "the horse order", word: gulmalon, examples: [gulmen]}
+    - {form: "gurim-", sense: "a vine", word: gurima, examples: [gurimalon]}
+    - {form: "hilther-", sense: "the evening", word: hilthera, examples: [hilthersorima]}
+    - form: "hol-"
+      sense: "senior; high; first in rank"
+      examples:
+        - holzaros
+        - holsekeros
+        - holrozimos
+        - holkelros
+        - holthorgila
+        - holdekazu
+        - holmarendos
+        - holmezara
+        - holhelthos
+    - form: "humelth-"
+      sense: "to rest, said of a building no one has repaired"
+      word: humelthathen
+      examples: [humelthandar]
+    - {form: "ilther-", sense: "a star", word: ilthera, examples: [iltheron]}
+    - form: "kalmeth-"
+      sense: "to go to the ancestors; to die"
+      word: kalmethathen
+      examples: [kalmethandon]
+    - {form: "kalpez-", sense: "a gate", word: kalpeza, examples: [kalpezthauras, kalpeztalothos]}
+    - {form: "kar-", sense: "fire", examples: [karthorgila]}
+    - {form: "karalz-", sense: "the kept fire", word: karalzon, examples: [karalzis]}
+    - form: "karez-"
+      sense: "to see to; to manage a thing for its owner"
+      word: karezathen
+      examples: [karezos, karezalon]
+    - {form: "karz-", sense: "three", word: karzis, examples: [karzoros]}
+    - {form: "kelbor-", sense: "grain", word: kelbora, examples: [kelborkistela]}
+    - form: "kelmar-"
+      sense: "a curse; to put outside the gods' care"
+      word: kelmaron
+      examples: [kelmarthos]
+    - {form: "kelr-", sense: "a guild", word: kelron, examples: [kelralon, kelros]}
+    - form: "kelth-"
+      sense: "to keep a secret; to hold a craft closed"
+      word: kelthathen
+      examples: [kelthalon]
+    - {form: "kerm-", sense: "to break", word: kermathen, examples: [kermandar]}
+    - {form: "kiram-", sense: "bright; famous", word: kiramos, examples: [kiramharlen]}
+    - {form: "klam-", sense: "to call out; to shout", word: klamethen, examples: [klamandon]}
+    - {form: "kolsam-", sense: "a harvest", word: kolsama, examples: [kolsamos]}
+    - {form: "komrel-", sense: "a villa", word: komrela, examples: [komrelalon]}
+    - form: "korvel-"
+      sense: "a roll; the written list of a body's members"
+      word: korvela
+      examples: [korvelos]
+    - {form: "kur-", sense: "to take", word: kurethen, examples: [kurandon]}
+    - form: "kurth-"
+      sense: "a senate; a body that sits and votes"
+      word: kurthema
+      examples: [kurthos, kurthalon, kurthas]
+    - {form: "kurthal-", sense: "a council", word: kurthalon, examples: [kurthalos]}
+    - form: "lend-"
+      sense: "to set; to lay a thing in its place"
+      word: lendathen
+      examples: [lendos, lendgartos]
+    - {form: "lok-", sense: "to come", word: lokathen, examples: [lokanthi]}
+    - {form: "lorez-", sense: "to read aloud; to lecture", word: lorezathen, examples: [lorezos]}
+    - {form: "loz-", sense: "to carry", word: lozethen, examples: [lozos]}
+    - {form: "lus-", sense: "to protect; to stand before", word: lusathen, examples: [lusos]}
+    - {form: "marend-", sense: "learning; teaching", examples: [marendalon, marendos]}
+    - {form: "nazd-", sense: "judgment; to decide", word: nazdathen, examples: [nazdos, nazdalon]}
+    - {form: "nemb-", sense: "to fall", word: nembethen, examples: [nemborva]}
+    - {form: "ok-", sense: "to see", word: okethen, examples: [okos, okandon]}
+    - form: "omb-"
+      sense: "to sit; to take one's seat in order"
+      word: ombithen
+      examples: [ombalon]
+    - form: "orkaim-"
+      sense: "an eagle; a legion's standard"
+      word: orkaima
+      examples: [orkaimos]
+    - {form: "orlem-", sense: "a crown", word: orlema, examples: [orlemthumisa]}
+    - form: "orz-"
+      sense: "to rule; to hold command over"
+      word: orzathen
+      examples: [orznazdalon, orzas, orzalon, orzen]
+    - {form: "ozeth-", sense: "an omen; a sign", word: ozethon, examples: [ozethos]}
+    - {form: "peler-", sense: "new", word: peleros, examples: [pelerenos]}
+    - {form: "pelthr-", sense: "a ward of a city", word: pelthra, examples: [peltros, pelthralon]}
+    - {form: "polth-", sense: "a field; farmland", word: polthamis, examples: [polthos]}
+    - form: "pozer-"
+      sense: "a road"
+      word: pozera
+      examples: [pozerus, pozertalothos, pozersorima]
+    - {form: "rithez-", sense: "a wound", word: rithezon, examples: [rithezos]}
+    - {form: "rozim-", sense: "to count; to reckon", word: rozimathen, examples: [rozimos]}
+    - form: "sarken-"
+      sense: "a temple; a god's house"
+      word: sarkena
+      examples: [sarkenandos, sarkenanda]
+    - form: "seker-"
+      sense: "to search; an inquiry"
+      word: sekerathen
+      examples: [sekeros, sekeralon]
+    - {form: "selth-", sense: "six", word: selthur, examples: [selthkelmeza, selthoros]}
+    - {form: "silkar-", sense: "to watch", word: silkarethen, examples: [silkara]}
+    - {form: "sokat-", sense: "a tax", word: sokata, examples: [sokatos]}
+    - {form: "sorim-", sense: "to sing; a song", word: sorimathen, examples: [sorimos]}
+    - {form: "takez-", sense: "a century of soldiers", word: takeza, examples: [takezos]}
+    - form: "talk-"
+      sense: "a magistrate; the writ of a year"
+      word: talkos
+      examples: [talkalon, talktholbema]
+    - {form: "tamb-", sense: "to make; to do", word: tambathen, examples: [tambandon]}
+    - form: "tarkel-"
+      sense: "the treasury; the public chest"
+      word: tarkelon
+      examples: [tarkelos]
+    - {form: "tav-", sense: "two", examples: [tavos, tavtherkos, tavalon]}
+    - {form: "taval-", sense: "a consulship", word: tavalon, examples: [tavalen]}
+    - {form: "tavem-", sense: "two", word: tavemer, examples: [tavemos, tavemyenthamis]}
+    - form: "thaur-"
+      sense: "to keep; to guard"
+      word: thaurathen
+      examples: [thauras, thauralon, thauros, thaurusos]
+    - {form: "thav-", sense: "to hear", word: thavithen, examples: [thavandon]}
+    - {form: "thelm-", sense: "a client", word: thelmos, examples: [thelmalon]}
+    - {form: "thelvar-", sense: "high; noble", word: thelvaros, examples: [thelvaralon]}
+    - form: "therk-"
+      sense: "a governor; the holding of a province for the sovereign"
+      word: therkos
+      examples: [therkalon]
+    - {form: "therkal-", sense: "a province", word: therkalon, examples: [therkalen]}
+    - {form: "theron-", sense: "a census", word: therona, examples: [theronos]}
+    - form: "thes-"
+      sense: "that of yours; what another has"
+      word: thesos
+      examples: [thesavethen]
+    - form: "thil-"
+      sense: "to write"
+      word: thilathen
+      examples: [thilos, thilandon, thilgartos, thilyunakos]
+    - form: "thiland-"
+      sense: "a book; a written thing"
+      word: thilandon
+      examples: [thilandthauras, thilandalon]
+    - form: "thizar-"
+      sense: "a seal"
+      word: thizaron
+      examples: [thizaros, thizaralon, thizarlambizon]
+    - form: "thordim-"
+      sense: "magic; the art"
+      word: thordima
+      examples: [thordimthilandon, thordimos, thordimalon]
+    - form: "thradin-"
+      sense: "a scale; a balance for weighing"
+      word: thradina
+      examples: [thradinos]
+    - form: "thramez-"
+      sense: "a legion; the soldier's oath"
+      word: thramezos
+      examples: [thramezan, thramezgartos]
+    - {form: "threnem-", sense: "a ship", word: threnema, examples: [threnemalon, threnemos]}
+    - form: "thrim-"
+      sense: "the hallowed boundary of a city"
+      word: thrima
+      examples: [thrimvalmas]
+    - {form: "thulem-", sense: "a banner", word: thulemon, examples: [thulemalon]}
+    - {form: "thumb-", sense: "the forge", word: thumbalis, examples: [thumbos]}
+    - {form: "thurdim-", sense: "bronze", word: thurdimon, examples: [thurden]}
+    - {form: "tig-", sense: "to go", word: tigathen, examples: [tigandon]}
+    - {form: "ulmer-", sense: "water", word: ulmera, examples: [ulmerpozera, ulmerkazthos]}
+    - form: "ulth-"
+      sense: "to hallow"
+      word: ulthathen
+      examples: [ulthas, ulthandon, ulthalon, ulthnethoron]
+    - {form: "uthri-", sense: "the frontier", word: uthrima, examples: [uthrisokata]}
+    - {form: "valm-", sense: "the foot; to walk", examples: [thrimvalmas, valmandon, valmdekis]}
+    - {form: "varel-", sense: "true; to believe", examples: [varelza, varlai]}
+    - {form: "veram-", sense: "a city", word: veramis, examples: [veramus]}
+    - {form: "veros-", sense: "a citizen", word: verosa, examples: [verosalon]}
+    - form: "veth-"
+      sense: "oneself; the reflexive"
+      word: vethis
+      examples: [vethvelda, vethdokemon, vethdokathen]
+    - {form: "vorn-", sense: "a law", word: vornon, examples: [vornalon, vornos]}
+    - {form: "yolem-", sense: "five", word: yolemiks, examples: [yolemoros]}
+    - {form: "zalv-", sense: "the imperial cult", word: zalvon, examples: [zalvos]}
+    - {form: "zar-", sense: "to swear; an oath", word: zarathen, examples: [zaros, zaralon]}
+    - {form: "zarg-", sense: "iron", word: zargon, examples: [zargelza]}
+    - {form: "zemrol-", sense: "a tomb", word: zemrolon, examples: [zemrolara]}
+    - form: "zet-"
+      sense: "every; all; whole"
+      word: zetimos
+      examples: [zetmarendalon, zetmarendos]
+    - {form: "zik-", sense: "fate", word: zikon, examples: [zikai]}
+    - {form: "ziroth-", sense: "a step of rank; to place", word: zirothos, examples: [zirothalon]}
+    - {form: "zoral-", sense: "the watch", word: zorala, examples: [zoralus]}
+    - {form: "zork-", sense: "a household", word: zorka, examples: [zorkos]}
   grammar:
     plural:
       - {ending: alon, becomes: alar}
@@ -3047,6 +3273,12 @@ data:
       gloss: "to go"
       concept: go
       source: {kind: inherited}
+    - form: tigandon
+      class: n n
+      field: "Doing, going and being"
+      gloss: "a going; a passage"
+      source: {kind: coined}
+      built: ["tig-", "-andon"]
     - form: okethen
       class: v
       field: "Doing, going and being"
