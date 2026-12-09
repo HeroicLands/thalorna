@@ -74,11 +74,11 @@ Two polyreme hulls, several men to each oar, are joined by a broad fighting deck
 | Operating crew | 25                                                     |
 | Oarsmen        | 588, both hulls together, at the polyreme rate (×1.75) |
 | Build time     | 58,800 man-days                                        |
-| Cost           | 352,800 Pence                                          |
+| Cost           | 352,800α                                               |
 
 The operating crew steers, commands and works the sails; the oarsmen are counted separately, and the oarsmen of one hull are worked out from that hull's own beam and then doubled ([[doc-vesselcrew|Vessel Crew and Oarsmen]]). The burthen is worked out for one hull and doubled ([[doc-vesselhulls|Vessel Dimensions and Burthen]]). The burthen of a warship is hull volume, not cargo space, and so is the capacity recorded here: rowers, marines, water and stores fill the hulls. Any cargo is the Game Master's choice.
 
-Length, beam, hull depth and burthen follow [[doc-vesselhulls|Vessel Dimensions and Burthen]], the crew follows [[doc-vesselcrew|Vessel Crew and Oarsmen]], and the time and cost, counted in [[miscgear-pence|Pence]], follow [[doc-vesselbuild|Shipbuilding Time and Cost]]. The grades are explained in [[doc-vesselgrades|Vessel Grades]] and the rig in [[doc-vesselrigs|Vessel Rigs]]. The hull is built mortise-and-tenon, a method described in [[doc-vesselbuild|Shipbuilding Time and Cost]].
+Length, beam, hull depth and burthen follow [[doc-vesselhulls|Vessel Dimensions and Burthen]], the crew follows [[doc-vesselcrew|Vessel Crew and Oarsmen]], and the time and cost, counted in [[miscgear-ard|Ardin]], follow [[doc-vesselbuild|Shipbuilding Time and Cost]]. The grades are explained in [[doc-vesselgrades|Vessel Grades]] and the rig in [[doc-vesselrigs|Vessel Rigs]]. The hull is built mortise-and-tenon, a method described in [[doc-vesselbuild|Shipbuilding Time and Cost]].
 
 ## A Day's Passage
 
