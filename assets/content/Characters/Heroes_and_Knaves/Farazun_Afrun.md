@@ -471,7 +471,7 @@ For twenty-four years, he has traveled the routes connecting the major cities of
 
 ### Personality
 
-Farazun is a man of few words and considerable emotional depth, though he expresses that depth primarily through action rather than speech. He is gruff and direct, uncomfortable with social niceties and elaborate courtesy, and his blunt manner sometimes offends those unfamiliar with his character. Yet beneath his rough exterior lies warmth toward those he considers friends, a fierce protective instinct, and a philosophical nature honed by years spent in quiet contemplation while guiding wagons across long distances. He is neither educated nor eloquent, but he possesses a practical wisdom and an understanding of human nature born from observing people under stress and duress. He has little patience for pretense or cruelty, and though he avoids violence when possible, he will defend himself and those dependent on him with ferocity.
+Farazun is a man of few words and considerable emotional depth, though he expresses that depth primarily through action rather than speech. He is gruff and direct, uncomfortable with social niceties and elaborate courtesy, and his blunt manner sometimes offends those unfamiliar with his character. He is warm toward those he considers friends and fiercely protective of them, and years of quiet thought while guiding wagons across long distances have made him something of a philosopher. He is neither educated nor eloquent, but he possesses a practical wisdom and an understanding of human nature born from observing people under stress and duress. He has little patience for pretense or cruelty, and though he avoids violence when possible, he will defend himself and those dependent on him with ferocity.
 
 ### Motivation
 

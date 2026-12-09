@@ -484,7 +484,7 @@ Her devotion to [[affiliation-gewaatis|Gewa'atis the Voyager]] flows naturally f
 
 ### Personality
 
-Githara possesses a contemplative nature, often found standing silently before a towering oak or pine, running her fingertips across its bark as though reading prophecy in its ridges. This meditative quality masks a passionate conviction about quality and craftsmanship. She speaks deliberately, choosing her words with the same precision she applies to her work, and harbors little patience for idle gossip or sloppy thinking. Yet beneath her austere exterior lies a dry wit that catches friends by surprise—her humor emerges like hidden grain revealed by a master carpenter's chisel.
+Githara possesses a contemplative nature, often found standing silently before a towering oak or pine, running her fingertips across its bark as though reading prophecy in its ridges. This meditative quality masks a passionate conviction about quality and craftsmanship. She speaks deliberately, choosing her words with the same precision she applies to her work, and harbors little patience for idle gossip or sloppy thinking. She also has a dry wit that catches her friends by surprise.
 
 She is fiercely loyal to those she respects and unforgiving of incompetence or dishonesty. Her moral compass, guided by the voyager aspect of Gewa'atis, points toward integrity and forward motion—she believes people, like wood, must constantly grow or risk becoming brittle and useless.
 

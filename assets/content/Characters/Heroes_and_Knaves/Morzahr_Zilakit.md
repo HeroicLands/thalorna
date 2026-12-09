@@ -472,7 +472,7 @@ Now operating out of a modest workshop deep in the borderlands, Morzáhr has bec
 
 ### Personality
 
-Morzáhr is a man of silence, but his quiet is not that of shyness—it is the quietude of someone entirely content with his own thoughts. He speaks only when necessary, and then with brutal honesty that others often find uncomfortable. He does not gossip, does not engage in small talk, and shows no interest in the petty affairs of town or guild politics. Yet beneath his gruff exterior lies a subtle humor, dry and sharp, that emerges rarely but unforgettably when least expected. He treats those who respect his work and his methods with consistent fairness, though never with warmth. Younger apprentices sometimes find him stern, but those who persist in studying under him discover that his apparent coldness masks a deep commitment to their development. He judges people by their work ethic and integrity alone; social status means nothing to him.
+Morzáhr is a man of silence, not from shyness but because he is content with his own thoughts. He speaks only when necessary, and then with brutal honesty that others often find uncomfortable. He does not gossip, does not engage in small talk, and shows no interest in the petty affairs of town or guild politics. He has a dry, sharp humor that shows itself rarely and when least expected. He treats those who respect his work and his methods with consistent fairness, though never with warmth. Younger apprentices sometimes find him stern, but he is deeply committed to the development of those who persist in studying under him. He judges people by their work ethic and integrity alone; social status means nothing to him.
 
 ### Motivation
 

@@ -487,7 +487,7 @@ Zekhemet stands 5'9" tall with a light build. She has dark brown skin, very dark
 
 # Dossier {#dossier}
 
-Zekhemet Gul'Zekhenu was born to a family of modest merchants with shipping interests in the [[affiliation-empireakhlth|Empire of Au'Khelathu]] delta. As the only daughter among three sons, she was initially groomed for an advantageous marriage, but her brilliant mind and natural charisma made her far more valuable as a business asset. Her father allowed her to apprentice in the family trade, an unusual but pragmatic decision that proved inspired when Zekhemet showed an exceptional gift for managing complex shipping networks.
+Zekhemet Gul'Zekhenu was born to a family of modest merchants with shipping interests in the [[affiliation-empireakhlth|Empire of Au'Khelathu]] delta. As the only daughter among three sons, she was initially groomed for an advantageous marriage, but her brilliant mind and natural charisma made her far more valuable as a business asset. Her father allowed her to apprentice in the family trade, an unusual but practical decision that paid off when Zekhemet proved to have a gift for managing complex shipping networks.
 
 She earned her pilot's marks at an unusually young age and quickly became known for her reliability, her ability to deliver cargo intact and on schedule despite the treacherous river and coastal routes she navigated. Seven years ago, a catastrophic accident—still partly unexplained—damaged her vessel and nearly killed her, resulting in the scar that marks her body. She recovered her confidence, though not without struggle, and has since earned a reputation as one of the most dependable pilots in the entire Empire, commanding premium rates from merchants who value certainty above price.
 

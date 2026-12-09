@@ -465,11 +465,11 @@ For the past decade, Driksharana has served his current employer with dedication
 
 ### Personality
 
-Driksharana possesses a quiet observational intelligence that borders on prescience; he notices the small tensions in a room before they surface, reads the unspoken desires in a guest's glance, and moves through the world with an almost meditative calm. Yet beneath this serene exterior lies a sensitive soul prone to overthinking, to internalizing slights that others would dismiss, and to doubting his own worth despite consistent validation from those who rely upon him. He is unfailingly polite—sometimes painfully so—and his courtesy can veer into self-effacement. He speaks with precision when addressed, prefers listening to conversation, and possesses a dry, understated humor that catches people off guard when it emerges.
+Driksharana possesses a quiet observational intelligence that borders on prescience; he notices the small tensions in a room before they surface, reads the unspoken desires in a guest's glance, and moves through the world with an almost meditative calm. The calm covers a sensitive man: he overthinks, takes to heart slights that others would dismiss, and doubts his own worth even though the people who rely on him keep telling him he serves them well. He is unfailingly polite—sometimes painfully so—and his courtesy can veer into self-effacement. He speaks with precision when addressed, prefers listening to conversation, and possesses a dry, understated humor that catches people off guard when it emerges.
 
 ### Motivation
 
-Driksharana seeks neither power nor wealth, but rather a deeper sense of purpose and belonging. The tattoo he wears is more than decoration; it represents his belief that life, like water, should flow around obstacles rather than resist them. He harbors a quiet ambition to earn respect—not through dominance but through becoming so perfectly attuned to those around him that his service goes beyond duty and becomes something approaching art. Beneath this lies a half-buried longing to understand the world beyond the servants' passages, to trace the currents that move through power itself.
+Driksharana wants purpose and belonging, not power or wealth. The tattoo he wears stands for his belief that life, like water, should flow around obstacles rather than resist them. He harbors a quiet ambition to earn respect—not through dominance but through becoming so perfectly attuned to those around him that his service goes beyond duty and becomes something approaching art. He also carries a half-buried longing to understand the world beyond the servants' passages and how power moves through it.
 
 ### Strengths
 

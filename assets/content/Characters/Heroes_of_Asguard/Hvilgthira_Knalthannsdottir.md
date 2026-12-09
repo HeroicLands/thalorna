@@ -386,7 +386,7 @@ Hvilgthira seeks to prove that wisdom and martial prowess belong together. She m
 
 ### Strengths
 
-Hvilgthira is a formidable warrior whose runic shield provides both physical and magical protection. Her martial skill and her knowledge of the runes together make her a dangerous opponent for any sorcerer. She is an expert tracker and can survive in the wilderness for weeks on end. Her reputation as the woman who broke Svulthorv's spell earns her respect and hospitality in villages throughout the north.
+Hvilgthira's runic shield turns sorcery as well as blades, and her martial skill joined to her knowledge of the runes makes her a dangerous opponent for any sorcerer. She is an expert tracker and can survive in the wilderness for weeks on end. Her reputation as the woman who broke Svulthorv's spell earns her respect and hospitality in villages throughout the north.
 
 ## Social
 

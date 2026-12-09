@@ -468,7 +468,7 @@ Now in his thirtieth year, Tvalgthann finds himself caught between the comfort o
 
 ### Personality
 
-Tvalgthann possesses the chameleon's gift, adapting his persona to whatever audience surrounds him. He can evoke laughter from the hardest merchant, draw tears from the coldest nobleman, and inspire courage in the fearful through careful deployment of jest and truth. Yet beneath the perpetual performance lies a contemplative soul, deeply aware of the weight of words and their power to heal or wound. He carries the jester's burden—the knowledge that those who make others laugh often hide the deepest sorrows.
+Tvalgthann possesses the chameleon's gift, adapting his persona to whatever audience surrounds him. He can evoke laughter from the hardest merchant, draw tears from the coldest nobleman, and inspire courage in the fearful through careful deployment of jest and truth. Away from an audience he is contemplative, and he knows how far a word can heal or wound. Like many who make others laugh, he keeps his own sorrows hidden.
 
 His wit is famous but double-edged; he has wounded as many feelings as he has charmed, though rarely without purpose. His self-awareness borders on obsessive, often leading him to overanalyze his own motivations and question the authenticity of his connections with others. He struggles with vulnerability, fearing that any moment of true feeling might compromise his carefully constructed mask.
 

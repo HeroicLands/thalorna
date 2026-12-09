@@ -469,7 +469,7 @@ Now twenty-six years old, Qelatha exists in a state of displacement. She works o
 
 ### Personality
 
-Qelatha is quiet and reserved, speaking only when she has something to say, and then with precision and directness. She is most comfortable in natural environments and becomes visibly tense in crowded settlements or formal social situations. She possesses a dry humor that catches people off guard, and those who take time to know her discover warmth and loyalty beneath her taciturn exterior. Her emotions run deep but are carefully controlled; she does not demonstrate vulnerability easily.
+Qelatha is quiet and reserved, speaking only when she has something to say, and then with precision and directness. She is most comfortable in natural environments and becomes visibly tense in crowded settlements or formal social situations. Her dry humor catches people off guard, and she is warm and loyal toward those who take the time to know her. Her emotions run deep but are carefully controlled; she does not demonstrate vulnerability easily.
 
 She is capable of great patience when tracking prey or enemies, yet also prone to sudden, fierce action when she perceives a threat to something she values. She is guided by a strong moral code rooted in her people's traditions: respect for life, reciprocal exchange rather than exploitation, and responsibility toward the natural world. This code sometimes puts her at odds with the laws and expectations of the settled world.
 

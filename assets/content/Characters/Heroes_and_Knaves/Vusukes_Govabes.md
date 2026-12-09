@@ -479,7 +479,7 @@ Since then, Vusukes has made his living as an independent trapper and hunter, su
 
 Vusukes is a man of few words and fewer pretenses. He speaks only when silence will not serve, and his silences are purposeful, not awkward. There is no malice in his taciturn nature—merely an honest assessment that most conversation wastes breath that could be better spent observing. With those who respect the wild as he does, he can be surprisingly warm, sharing stories of hunts and near-misses with the gentle humor of one who has made peace with danger.
 
-His values are straightforward: he respects the animals he kills, wastes nothing from their bodies, and leaves the forest better than he found it. He has no patience for poachers or commercial hunters who strip landscapes bare, and those who desecrate the wild are one of the few subjects on which he speaks sharply.
+His values are straightforward: he respects the animals he kills, wastes nothing from their bodies, and leaves the forest better than he found it. He has no patience for poachers or commercial hunters who strip landscapes bare; the desecration of the wild is one of the few subjects on which he speaks sharply.
 
 ### Motivation
 

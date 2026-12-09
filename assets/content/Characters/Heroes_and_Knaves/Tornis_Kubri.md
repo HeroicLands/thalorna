@@ -468,7 +468,7 @@ Combat
 
 ### Personality
 
-Tornis is charming and affable, able to blend into any crowd. However, beneath his smooth exterior lies a deeply cautious and calculating individual. He trusts no one completely, preferring to stay emotionally distant even while maintaining a friendly demeanor. His past haunts him, but he is determined never to let it define him.
+Tornis is charming and affable, able to blend into any crowd. Under the charm he is cautious and calculating. He trusts no one completely, preferring to stay emotionally distant even while maintaining a friendly demeanor. His past haunts him, but he is determined never to let it define him.
 
 ### Motivation
 

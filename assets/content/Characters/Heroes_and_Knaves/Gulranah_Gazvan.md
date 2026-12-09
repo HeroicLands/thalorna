@@ -473,7 +473,7 @@ Now twenty-eight winters old, Gulranah operates her kilns with renown throughout
 
 Gulranah is a woman of few words, her communication earned rather than lavish. In the presence of her craft, she becomes almost meditative—absorbed in the work with an intensity that borders on spiritual communion. Away from the kilns, she grows tense, restless, as though her purpose drains with each hour spent idle. She harbors no contempt for others, merely a difficulty in maintaining the social choreography most humans navigate instinctively. The charcoal masters respect her technical mastery, but few claim true friendship with her.
 
-Beneath the distance lies an integrity. Gulranah's word is law; she will not compromise quality for profit, nor will she compromise safety for speed. This moral steadfastness has made her enemies among those who would exploit her talent for shortcuts. Conversely, it has garnered loyalty from those who value substance over convenience. When she does engage in conversation, her observations are sharp and often uncomfortably perceptive, as though her years of reading fire and ash have taught her to read souls as well.
+Gulranah keeps her word, and she will not trade quality for profit or safety for speed. That has made her enemies among those who want to use her talent to cut corners, and it has won her the loyalty of those who want the work done properly. When she does engage in conversation, her observations are sharp and often uncomfortably perceptive, as though her years of reading fire and ash have taught her to read souls as well.
 
 ### Motivation
 

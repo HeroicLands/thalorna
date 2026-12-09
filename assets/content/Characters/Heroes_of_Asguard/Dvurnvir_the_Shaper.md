@@ -385,7 +385,7 @@ Dvurnvir seeks to complete what Mótefnir began—to perfect the art of creation
 
 ### Strengths
 
-Dvurnvir's understanding of the Dreadspawn is unparalleled; he can predict their behavior, communicate with them to some degree, and modify their physical forms. His alchemical and scholarly knowledge is vast, spanning disciplines that most scholars would consider mutually exclusive. The Forsaken Guardian he created is both protector and companion, a formidable creature that obeys his commands with surprising loyalty.
+Dvurnvir understands the Dreadspawn well enough to predict their behavior, communicate with them to some degree, and modify their physical forms. His alchemical and scholarly knowledge is vast, spanning disciplines that most scholars would consider mutually exclusive. The Forsaken Guardian he created is a dangerous creature, his protector and his companion, and it obeys his commands with surprising loyalty.
 
 ## Social
 

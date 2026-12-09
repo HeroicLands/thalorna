@@ -488,7 +488,7 @@ Herbalism
 : An expert botanist with an encyclopedic knowledge of medicinal plants. She gathers specimens wherever the band travels, building a growing collection of rare ingredients.
 
 Charm
-: Élithe has a bubbly, disarming manner that makes people trust her instinctively. This is not an act—she is warm—but it also is effective camouflage for the things she chooses not to reveal.
+: Élithe has a bubbly, disarming manner that makes people trust her instinctively. The warmth is real, and it also hides the things she chooses not to reveal.
 
 ## Psyche
 

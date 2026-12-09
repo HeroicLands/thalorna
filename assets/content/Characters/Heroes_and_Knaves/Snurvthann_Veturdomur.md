@@ -469,7 +469,7 @@ At twenty-four, Snurvthann married [Unthinda]{.name data-type="being/npc"}, a fa
 
 ### Personality
 
-Snurvthann is quiet and somewhat taciturn, with little interest in clever speech or elaborate conversation. He expresses himself primarily through his work, and those who attempt to know him must learn to read the language of his craft. He is honest to the point of bluntness—a customer asking if he can stretch their purse to add extra work will receive a straightforward answer about whether it can be done well or not, without flattery or false assurance.
+Snurvthann is quiet and somewhat taciturn, with little interest in clever speech or elaborate conversation. He says more through his work than in words. He is honest to the point of bluntness—a customer asking if he can stretch their purse to add extra work will receive a straightforward answer about whether it can be done well or not, without flattery or false assurance.
 
 His relationship with the [[affiliation-motefnir|Faith of Mótefnir]], devoted to [[lore-motefnirdty|Mótefnir]] the Maker, is deeply felt but expressed simply. He observes the seasonal rites and makes offerings at appropriate times, viewing his work as participation in the making Mótefnir has never finished. He carries a small carved figurine of the god, touched for blessings before beginning particularly complex or dangerous work. Despite his quiet nature, Snurvthann possesses a dry, understated humor that surfaces in conversation with fellow craftspeople—observations about weather, clients, or the general absurdities of his profession delivered in deadpan tones that cause real laughter among those who work closely with him.
 
