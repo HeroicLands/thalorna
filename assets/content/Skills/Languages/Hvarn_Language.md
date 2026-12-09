@@ -4546,7 +4546,7 @@ data:
     - {name: Hvurnash, tongue: hvarn, kind: body}
     - {name: Dzelbern, tongue: hvarn, kind: byname}
     - {name: Vrestun, tongue: hvarn, kind: byname}
-    - {name: Shulner, tongue: hvarn, kind: given}
+    - {name: Shulner, tongue: hvarn, kind: body}
     - {name: Wet Step, tongue: translation}
     - {name: Butter Stone, tongue: translation}
     - {name: Knee, tongue: translation}
