@@ -62,11 +62,11 @@ Crews walk treadmills inside an enclosed hull and turn the wheels, so no rower i
 | Operating crew | 8                           |
 | Oarsmen        | 72 treadmill walkers        |
 | Build time     | 8,533 man-days              |
-| Cost           | 51,200 Pence                |
+| Cost           | 51,200α                     |
 
 The operating crew steers and commands. The treadmill walkers are counted as oarsmen ([[doc-vesselcrew|Vessel Crew and Oarsmen]]). The burthen of a warship is hull volume, not cargo space, and so is the capacity recorded here: walkers, water, stores and soldiers fill the hull. Any cargo is the Game Master's choice.
 
-Length, beam, hull depth and burthen follow [[doc-vesselhulls|Vessel Dimensions and Burthen]], and the time and cost, counted in [[miscgear-pence|Pence]], follow [[doc-vesselbuild|Shipbuilding Time and Cost]]. The grades are explained in [[doc-vesselgrades|Vessel Grades]].
+Length, beam, hull depth and burthen follow [[doc-vesselhulls|Vessel Dimensions and Burthen]], and the time and cost, counted in [[miscgear-ard|Ardin]], follow [[doc-vesselbuild|Shipbuilding Time and Cost]]. The grades are explained in [[doc-vesselgrades|Vessel Grades]].
 
 ## A Day's Passage
 

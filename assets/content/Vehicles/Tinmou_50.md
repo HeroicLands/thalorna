@@ -62,11 +62,11 @@ The Tinmou exists to close with an enemy quickly, grapple and put boarders acros
 | Operating crew | 5                           |
 | Oarsmen        | 23 on a single bank         |
 | Build time     | 1,667 man-days              |
-| Cost           | 10,000 Pence                |
+| Cost           | 10,000α                     |
 
 The operating crew steers and commands; the oarsmen are counted separately ([[doc-vesselcrew|Vessel Crew and Oarsmen]]). The burthen of a warship is hull volume, not cargo space, and so is the capacity recorded here: rowers, water, stores and boarders fill the hull. Any cargo is the Game Master's choice.
 
-Length, beam, hull depth and burthen follow [[doc-vesselhulls|Vessel Dimensions and Burthen]], and the time and cost, counted in [[miscgear-pence|Pence]], follow [[doc-vesselbuild|Shipbuilding Time and Cost]]. The grades are explained in [[doc-vesselgrades|Vessel Grades]].
+Length, beam, hull depth and burthen follow [[doc-vesselhulls|Vessel Dimensions and Burthen]], and the time and cost, counted in [[miscgear-ard|Ardin]], follow [[doc-vesselbuild|Shipbuilding Time and Cost]]. The grades are explained in [[doc-vesselgrades|Vessel Grades]].
 
 ## A Day's Passage
 
