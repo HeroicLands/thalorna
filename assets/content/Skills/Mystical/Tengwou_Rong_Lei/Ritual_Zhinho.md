@@ -18,7 +18,7 @@ sohl:
 ## Ritual: Zhinho
 
 Rite
-: The burning that files every petition. Ho Sei, the Bureau of Transformation, administers the postal system of the cosmos, because fire is the medium by which a document passes from the mortal plane to the celestial one. Burning a correctly addressed petition files it, burning spirit money credits an account, and burning offerings for the dead provisions them. The bureau also seats the Tsaiken in every household, and families make offerings to the Hearth Monitor to ensure favorable annual reports
+: The burning that files every petition. Ho Sei, the Bureau of Transformation, governs how petitions are received and sent on between the temples and the celestial bureaus, because fire is the medium by which a document passes from the mortal plane to the celestial one. Burning a correctly addressed petition files it, burning spirit money credits an account, and burning offerings for the dead provisions them. The bureau also seats the Tsaiken in every household, and families make offerings to the Hearth Monitor to ensure favorable annual reports
 
 Cost
 : The temple's fee, since preparing a petition correctly is expertise, and the tribute that pays the petition's carriage (coin, grain, cloth or livestock), which the Receiver of Tribute enters to the petitioner's credit
