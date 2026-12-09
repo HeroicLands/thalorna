@@ -443,9 +443,9 @@ sohl:
 
 ![[hrndrndrknt|Hrandrinna Drekanótt]]{float=top-left}
 
-Hrandrinna stands 5'7" tall with a light build. She has light fair skin, blonde hair, and brown eyes. Her features include an oval face, a small nose, a rounded chin, a wide mouth, light brows, and rosy cheeks. She has a scar running down her right leg.
+Hrandrinna stands 5'7" tall with a light build. She has light fair skin, blonde hair, and brown eyes. She has an oval face, a small nose, a rounded chin, a wide mouth, light brows and rosy cheeks. She has a scar running down her right leg.
 
-Despite the demands of her craft, Hrandrinna carries herself with an easy grace and natural confidence, the bearing of someone completely comfortable in her own skin and sure of her competence.
+Hrandrinna carries herself with an easy grace and the confidence of a craftswoman sure of her work.
 
 # Dossier {#dossier}
 
@@ -453,53 +453,53 @@ Despite the demands of her craft, Hrandrinna carries herself with an easy grace 
 
 ### The Wild Child
 
-Hrandrinna Drekanótt was born into a family of thatchers in the northern reaches of the [[affiliation-kingdomlgn|Kingdom of Malagna]], where the climate is harsh, the winters are long, and every roof is a battleground between human ingenuity and the relentless forces of nature. Her father, [Druskthann Drekanótt]{.name data-type="being/npc"}, was a skilled thatcher of considerable reputation, and her mother, [Glarvselda]{.name data-type="being/npc"}, was the daughter of a timber merchant with a shrewd business sense. From her earliest years, Hrandrinna showed an unusual combination of traits for her gender and station: she possessed her father's natural skill with materials and structural concepts, combined with her mother's eye for a better method and for money.
+Hrandrinna Drekanótt was born into a family of thatchers in the northern reaches of the [[affiliation-kingdomlgn|Kingdom of Malagna]], where the winters are long and harsh and a roof must hold against them. Her father, [Druskthann Drekanótt]{.name data-type="being/npc"}, was a skilled and well-known thatcher, and her mother, [Glarvselda]{.name data-type="being/npc"}, a timber merchant's daughter, had a shrewd head for business. From early childhood Hrandrinna had her father's skill with materials and with how a roof stands, and her mother's eye for a better method and for money.
 
-Rather than being confined to the domestic tasks expected of a girl, Hrandrinna was permitted—and encouraged—by her father to work alongside him on roofs. By age twelve, she was already assisting on full contracts. By sixteen, she was working on significant projects largely independently, with her father supervising and providing guidance rather than doing the work himself. Her unusual path raised eyebrows in conservative communities, but her competence was undeniable, and in a trade where quality work was more valued than social convention, she gradually earned acceptance.
+Her father let her work beside him on the roofs, and encouraged it, instead of keeping her to the household tasks expected of a girl. By twelve she was assisting on full contracts. By sixteen she was doing large jobs largely on her own, with her father supervising and providing guidance rather than doing the work himself. Conservative villages frowned on a girl on the roofs, but her work was good, and in a trade that valued good work above convention she was gradually accepted.
 
 ### The Accident and Its Aftermath
 
-At nineteen, working on the roof of the King's hunting lodge, Hrandrinna made a mistake. An unexpected shift in wind, combined with a split-second miscalculation of footing on wet thatch, sent her tumbling from the roofline. She fell twenty feet, striking the edge of a stone wall and a rain barrel, and coming to rest in mud that broke the final impact. The fall left her with a shattered right leg, torn flesh, and injuries that kept her bedridden for three months and in recovery for a full year.
+At nineteen, working on the roof of the King's hunting lodge, Hrandrinna made a mistake: a sudden shift of wind and a misjudged step on wet thatch sent her off the roofline. She fell twenty feet, striking the edge of a stone wall and a rain barrel, and coming to rest in mud that broke the final impact. The fall left her with a shattered right leg, torn flesh, and injuries that kept her bedridden for three months and in recovery for a full year.
 
-Everyone, including Hrandrinna herself, assumed her working life was finished. Her father grieved the loss of his successor and began training her younger brother instead. But during her long recovery, something shifted in Hrandrinna's mind. The forced stillness allowed her to think deeply about the craft in ways her constant activity had never permitted. She studied the structural principles underlying good thatching, began sketching improvements to tools and techniques, and conceived of improvements that would make the work both faster and more aesthetically elegant. When she finally returned to full mobility, she returned a craftsperson with a vision of her own.
+Everyone, Hrandrinna included, thought her working life was finished, and her father, grieving the loss of his successor, began training her younger brother instead. Lying still for months, she thought about the craft as she had never had time to on the roofs. She studied what makes good thatch stand, and sketched improvements to tools and techniques that would make the work faster and the roofs handsomer. When she could climb again, she went back to work with methods of her own.
 
 ### The Master Years
 
-From her early twenties onward, Hrandrinna established herself as one of the finest thatchers in the Kingdom. Her reputation was built on three pillars: uncompromising quality, new designs that pushed what thatching could achieve to the eye, and a commitment to her clients' needs and purses. Unlike her father, who charged high rates and refused to adapt his methods, Hrandrinna was willing to work for rich and poor alike, taking smaller jobs that allowed her to refine her skills and larger, more prestigious commissions that pushed her to expand her capabilities.
+From her early twenties Hrandrinna was counted among the best thatchers in the Kingdom. She was known for three things: work of the highest quality, new designs that made a thatched roof handsomer than it had been, and care for her clients' needs and purses. Her father charged high rates and kept to his old methods; Hrandrinna worked for rich and poor alike, taking small jobs that sharpened her skills and large, prestigious commissions that stretched them.
 
-She never married, though she had several offers and at least two relationships that might have led to marriage. Instead, she remained focused on her work, eventually establishing a small team of apprentices and assistants who worked under her direction, allowing her to handle larger contracts while maintaining her personal standards.
+She never married, though she had several offers and at least two courtships that might have led to marriage. She kept to her work instead, and in time took on a few apprentices and assistants who work under her direction, so that she can take larger contracts and still hold them to her own standards.
 
-Her yard stands at [[place-hvalgvik|Hvalgvík]], where the bay lies calm behind its headland and the houses that shelter there are roofed with reed cut at the marsh's inner end. The scar on her leg never fully healed—she walks with a slight limp that is barely perceptible to most people but that she herself is constantly aware of. It is a permanent reminder of her vulnerability and of the fragility of the work her life is built on.
+Her yard stands at [[place-hvalgvik|Hvalgvík]], where the bay lies calm behind its headland and the houses that shelter there are roofed with reed cut at the marsh's inner end. The scar on her leg never fully healed, and she walks with a slight limp that most people hardly notice and that she never forgets.
 
 ## Psyche
 
 ### Personality
 
-Hrandrinna is direct, competent, and refreshingly unconcerned with the social conventions that constrain most people. She says what she thinks, acknowledges problems when they arise, and immediately begins working on solutions rather than dwelling on blame or complaint. This straightforward approach endears her to practical people and troubles those who expect more delicacy in company.
+Hrandrinna is direct and competent, and she cares little for social convention. She says what she thinks, owns a problem when it arises, and sets to work on it at once. Practical people like her for it; those who expect more delicacy in company do not.
 
-She is ambitious in her own way—not for wealth or status, but for the opportunity to work on increasingly challenging and significant projects, to refine her craft to ever greater perfection, and to prove through action that her unusual path was not a mistake. She has a competitive streak, viewing her work not in isolation but in comparison to other thatchers, constantly measuring herself against the best work in her region and the craft as a whole.
+Her ambition is for harder and larger work and an ever finer craft, and she cares little for wealth or status. She is competitive, and measures her work against the best of other thatchers in her region and in the craft as a whole.
 
-She is also restless, struggling to be idle and filling downtime with additional projects, refinements to her tools, or work on experimental techniques. This restlessness sometimes extends to her relationships and her contracts—she has occasionally abandoned projects partway through when a more interesting opportunity arose, and she has broken off working relationships when she felt they were limiting her growth.
+She is restless, too, and fills idle time with more projects, improvements to her tools or trials of new techniques. The restlessness reaches her contracts and her partnerships: she has left jobs half done when a more interesting one came up, and broken off working partnerships she felt were holding her back.
 
 ### Motivation
 
-Hrandrinna's primary motivation is the mastery of her craft and the creation of works that represent the summit of what thatching can achieve. She is driven by a need to prove that her unconventional path was justified, that the accident that nearly ended her working life actually transformed her into something greater. Secondarily, she is motivated by a desire for independence—she has deliberately avoided marriage and family obligations specifically to maintain the freedom to accept or refuse work according to her own judgment, and to pursue projects of her own choosing.
+Hrandrinna wants to master her craft and to raise the finest roofs that thatch allows. She needs to prove that her unconventional path was right, and that the fall that nearly ended her working life made her a better thatcher. She also wants her independence: she has stayed clear of marriage and family obligations to keep the freedom to accept or refuse work by her own judgment and to choose her own projects.
 
-She is also motivated by the persistent fear that her leg injury will eventually become debilitating, that the scar tissue will worsen with age, that arthritis or some other age-related condition will slowly steal her ability to perform the physical work that is her life. This fear drives her to accept too much work, to push herself harder than is wise, and to avoid acknowledging any limitation that might suggest her working years are not endless.
+She is afraid that her leg will fail her: that the scar will worsen with age, or that stiffening joints will slowly take away the physical work that is her life. The fear drives her to take too much work, to push herself harder than is wise, and to admit no limit that might suggest her working years will end.
 
 ### Strengths
 
-Technical Skill Combined with Innovation
-: Hrandrinna has mastered traditional thatching techniques, but unlike more conventional practitioners, she is willing to experiment, to try new approaches, and to take up new methods that improve the craft. Her roofs are both technically sound and aesthetically superior.
+Skill and New Methods
+: Hrandrinna has mastered the traditional techniques of thatching, and unlike more conventional thatchers she tries new approaches and takes up methods that improve the craft. Her roofs are sound, and handsomer than most.
 
 Rapid Problem-Solving
-: Her quick mind and willingness to think unconventionally mean she can adapt to unexpected challenges on the fly. When standard approaches fail, she finds alternatives that maintain quality while addressing new constraints.
+: Her quick mind lets her meet unexpected trouble on a roof as it comes. When the usual way fails, she finds another that keeps the quality and meets the new difficulty.
 
 Reliability and Integrity
-: Unlike some who accept more work than they can handle, Hrandrinna generally delivers what she promises, on time, in excellent condition. Her word is reliable, and this has built her reputation steadily.
+: Hrandrinna generally delivers what she promises, on time and in excellent condition. Her word is reliable, and her reputation rests on it.
 
 Physical Capability
-: Despite her injury, Hrandrinna remains very capable. Her climbing ability is superior to most men's, her strength is considerable, and her balance and coordination are superb. She has learned to work with her injury rather than against it.
+: Hrandrinna climbs better than most men in spite of her leg, and she is strong, with superb balance and coordination. She has learned what the leg will bear and works within it.
 
 Independent Judgment
 : She does not accept work she believes is compromised in quality, even when clients pressure her to rush or cut corners. She maintains her standards even when it costs her financially.
@@ -507,37 +507,37 @@ Independent Judgment
 ### Weaknesses
 
 Overcommitment
-: Hrandrinna's ambitious nature and her difficulty saying no to clients means she regularly takes on too much work, leading to exhaustion, mistakes, and stress on her working relationships. She sometimes accepts projects without adequate time for planning or execution.
+: Hrandrinna's ambition and her difficulty refusing clients mean that she regularly takes on too much work, which brings exhaustion, mistakes and strain on her working partnerships. She sometimes accepts a job without time enough to plan or carry it out.
 
 Perfectionist Paralysis on Major Projects
-: While generally able to complete work, on larger or more prestigious commissions, Hrandrinna sometimes becomes obsessive about details, spending excessive time on refinements that may not justify their cost in terms of overall improvement.
+: On larger or more prestigious commissions Hrandrinna sometimes fixes on details and spends more time on refinements than they are worth.
 
 Physical Vulnerability
-: The injury to her right leg, while stable, is a constant concern. Repetitive strain, weight-bearing work, and the aging process all pose risks to the health of that leg. Any serious reinjury could threaten her ability to continue in the trade.
+: The injury to her right leg is stable, and a constant concern. Repeated strain, weight-bearing work and age all threaten the leg, and a serious new injury could end her work in the trade.
 
 Difficulty with Delegation and Team Management
-: Though she has apprentices and assistants, Hrandrinna struggles to fully trust their work and often ends up redoing portions of projects herself, undermining the point of having a team. This waste of effort frustrates both her and her workers.
+: Though she has apprentices and assistants, Hrandrinna does not fully trust their work and often redoes parts of a job herself, which wastes the help she pays for. The waste frustrates her and her workers alike.
 
 Relationship Avoidance
-: Hrandrinna's commitment to independence has left her without close personal connections or family ties. While this allows her freedom in her work, it also leaves her isolated and without the ties that give most people stability.
+: Hrandrinna's independence has left her without close friends or family ties. It keeps her free in her work, and alone.
 
 ## Social
 
 ### Patrons
 
 **[[being-hvilgthanngl|Hvilgthann Glarvidrok]]**, Hersvald of [[place-glarvey|Glarvei]]
-: The hersvald has engaged Hrandrinna for all his holdings' thatching work for the past decade, appreciating both her quality and her willingness to work within what he can pay. Hvilgthann has become one of her most consistent and reliable clients.
+: The hersvald has had Hrandrinna thatch every roof of his holdings for the past decade, for the quality of her work and her readiness to work for what he can pay.
 
 The Farming Families of the Northern Reach
-: A group of households who pool resources for major maintenance projects contracts with Hrandrinna for seasonal work. While individual projects are small, the aggregate volume provides steady income and allows her to employ her assistant team consistently.
+: Households that pool their means for the large repairs hire Hrandrinna for seasonal work. Each job is small, but together they give her a steady income and keep her assistants employed.
 
 Hofgudi [[being-rilthorv|Rilthorv]] of the hov of [[affiliation-thrunvald|Thrunvald]]
-: The hov of the storm god commissions Hrandrinna for specialized high-pitched roofing work designed to shed snow and endure particularly harsh weather. The gudi values her skill and the quality of her work.
+: The hov of the storm god has Hrandrinna build its steep roofs, pitched to shed snow and to stand the worst weather. The gudi values her work.
 
 ### Enemies
 
 [Dvilgthann the Conventional]{.name data-type="being/npc"}
-: A neighboring thatcher of considerable age and conservative methods, Dvilgthann views Hrandrinna's new methods as dangerous shortcuts that compromise quality. He has publicly criticized her work and attempted to persuade clients away from her, viewing her success as a threat to the traditional understanding of the craft. Their disagreement over the craft has become tinged with personal dislike.
+: A neighboring thatcher of considerable age and conservative methods, Dvilgthann views Hrandrinna's new methods as dangerous shortcuts that compromise quality. He has criticized her work in public and tried to draw clients away from her, and he sees her success as a threat to the craft as he learned it. The quarrel over the craft has turned personal.
 
 ### Affiliations
 
@@ -547,16 +547,16 @@ The Craftspeople of Malagna
 ## Plot Hooks
 
 The Season Across the Water
-: Each season Hrandrinna crosses from [[place-hvalgvik|Hvalgvík]] to thatch the roofs of [[place-glarvey|Glarvei]] for Hersvald [[being-hvilgthanngl|Hvilgthann Glarvidrok]], who pays what he can. This year a hersvald's relative on the island offers her a larger contract for a hall, at higher pay, if she will leave the hersvald's roofs for a season. She can take the hall and strain a decade-old patron, or keep to Hvilgthann and lose the commission she has wanted.
+: Each season Hrandrinna crosses from [[place-hvalgvik|Hvalgvík]] to thatch the roofs of [[place-glarvey|Glarvei]] for Hersvald [[being-hvilgthanngl|Hvilgthann Glarvidrok]], who pays what he can. This year a hersvald's relative on the island offers her a larger contract for a hall, at higher pay, if she will leave the hersvald's roofs for a season. The hall is the commission she has wanted, and Hvilgthann has been her patron for a decade.
 
 Dvilgthann's Roof
-: Dvilgthann the Conventional is badly hurt, and his family asks Hrandrinna to finish his contracts. Taking them means thatching in his old way over his own work, and possibly proving her methods in his name. His family wants the roofs done, and Dvilgthann wants no help from her. She can take the contracts and be known for it, or leave the roofs to rot.
+: Dvilgthann the Conventional is badly hurt, and his family asks Hrandrinna to finish his contracts. Taking them means thatching in his old way over his own work, and possibly proving her methods in his name. His family wants the roofs done before they rot, and Dvilgthann wants no help from her.
 
 The Leg
-: The scar on her leg begins to hurt, and a healer tells her that her working life may be at risk if she keeps climbing. The season's contracts depend on her. She can hide the pain and work, tell her apprentices and hand them the high roofs, or stop and let her reputation rest on what she has built.
+: The scar on her leg begins to hurt, and a healer tells her that her working life may be at risk if she keeps climbing. The season's contracts depend on her. She can hide the pain and keep working; handing the high roofs to her apprentices means telling them; stopping means letting her reputation rest on what she has built.
 
 The Apprentice Takes a Hall
-: One of her best apprentices takes a contract for a prestigious roof in secret and means to use Hrandrinna's techniques without her name. The roof is raised on a house whose owner thinks Hrandrinna has done the work. She can expose the apprentice, finish the roof herself and say nothing, or let the work stand on its own.
+: One of her best apprentices takes a contract for a prestigious roof in secret and means to use Hrandrinna's techniques without her name. The roof is raised on a house whose owner thinks Hrandrinna has done the work, so her name stands behind a roof she did not make.
 
 :::secret {title="What the Game Master knows"}
 Working on the roof of an old building, Hrandrinna finds that its thatch is part of a system built to collect water and channel it through hidden pipes to a store no one remembers. She suspects the structure holds something more, and an emissary from a distant region arrives soon after, asking for a roof built to specifications that match it.

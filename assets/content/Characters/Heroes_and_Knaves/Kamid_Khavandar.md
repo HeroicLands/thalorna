@@ -435,13 +435,13 @@ For the past thirteen years Kamid has lived as a vagrant, and for most of them i
 
 ### Personality
 
-Kamid is a man of few words in conversation and many in verse. He speaks little unless addressed, and what he says is plain. He keeps his dignity and refuses, sometimes violently, to be treated as less than a man. He is kind to other vagrants and to anyone the quarter has thrown away, out of knowing their pain more than out of warmth.
+Kamid is a man of few words in conversation and many in verse. He speaks little unless addressed, and what he says is plain. He keeps his dignity and refuses, sometimes violently, to be treated as less than a man. He is kind to other vagrants and to anyone the quarter has thrown away, because he knows their pain; he is not a warm man.
 
-Beneath the stoicism is a deep bitterness. He feels betrayed by the gods, and his faith in **[[lore-bazhramisdty|Bazhrámish]]**, the storm god, is anger mixed with a desperate hope that some storm will come to sweep the present order away. He has dark days, and his poems are darkest then.
+He is a bitter man. He feels betrayed by the gods, and his faith in **[[lore-bazhramisdty|Bazhrámish]]**, the storm god, is anger mixed with a desperate hope that some storm will come to sweep the present order away. He has dark days, and his poems are darkest then.
 
 ### Motivation
 
-Kamid wants to stand on his own land again and prove that the desert has not broken him. He dreams of water-hours and a deed in his own name. Under the dream is rage at the drought, at the creditors and at a world that casts aside men who have given their lives to work, and the rage goes into the poems.
+Kamid wants to stand on his own land again and prove that the desert has not broken him. He dreams of water-hours and a deed in his own name. He is angry at the drought, at the creditors and at a world that casts aside men who have given their lives to work, and the anger goes into the poems.
 
 ### Strengths
 

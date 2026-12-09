@@ -447,47 +447,47 @@ Zerofon is a lean man of 5'11" with weathered, tanned skin, dark brown hair and 
 
 **The Soldier's Path**
 
-Zerofon was not born to the work of imprisonment. He entered adulthood as a soldier of the city watch of [[place-tyrellan|Tirellan]], one of the urban cohorts of the [[affiliation-provncmktr|Province of Moktur]], the [[affiliation-vylarinmpr|Vilérian Empire]]'s mountainous northern province, distinguishing himself as a reliable, methodical officer willing to perform the less glamorous work of law enforcement. Where younger officers sought glory and advancement through dramatic arrests or visible patrols, Zerofon specialized in the tedious work of evidence gathering, the keeping of records, and the patient questioning of suspects. His superiors recognized in him an unusual combination: a man of integrity who refused to participate in corruption, coupled with the flexibility to understand that law existed on a spectrum and that rigid application of rules without consideration of context served justice poorly.
+Zerofon began as a soldier of the city watch of [[place-tyrellan|Tirellan]], one of the urban cohorts of the [[affiliation-provncmktr|Province of Moktur]], the [[affiliation-vylarinmpr|Vilérian Empire]]'s mountainous northern province, and made his name there as a reliable, methodical officer who took on the less glamorous work of keeping the law. Younger officers sought advancement through dramatic arrests and visible patrols; Zerofon gathered evidence, kept the records and questioned suspects patiently. His superiors saw that he refused any part in corruption, and that he also knew rules applied without regard to circumstance serve justice poorly.
 
 **The Jailer's Burden**
 
-At the age of twenty, following a street altercation that left him with the scar on his ear—a wound inflicted by a suspect's desperate blade—Zerofon made the difficult choice to move from street patrol to incarceration work. He went up the rock road to [Kezrora]{.name data-type="place/structure"}, the province's great prison on the crag above [[place-sanctara|Ulthora]], and the post of jailer there, the guard supervisor who runs the prison day to day, carries significant authority and responsibility. Zerofon's eighteen years in this post have been marked by a reputation for fairness, consistency, and an almost eerie competence in maintaining order without resorting to excessive violence. He understands the minds of prisoners in an intuitive way, recognizing the hierarchies and tensions that develop among confined populations, and he manages these forces with the delicacy of someone playing a complex game while aware that a single miscalculation could result in riot and death.
+At twenty, after a street fight in which a suspect's blade notched his ear, Zerofon left street patrol for the prisons. He went up the rock road to [Kezrora]{.name data-type="place/structure"}, the province's great prison on the crag above [[place-sanctara|Ulthora]], and the post of jailer there—the guard supervisor who runs the prison day to day—carries much authority and responsibility. In his eighteen years in the post he has been known for fairness and consistency, and for keeping order without excessive violence. He reads prisoners well: he sees the hierarchies and tensions that grow among men held together, and he handles them carefully, knowing that one mistake can bring a riot and deaths.
 
 **The Iron Structure**
 
-Over nearly two decades, Zerofon has become, in many respects, the ruler of Kezrora in all but name. The warden, a _kurthos_'s cousin who visits once a month, defers to his judgment regarding prisoner classification, security arrangements, and disciplinary measures. Younger guards look to him for guidance and mentorship. Even the prisoners, despite their natural enmity toward their captors, recognize in him a man of rigid principle who maintains order through consistent, predictable responses rather than through arbitrary cruelty. Zerofon is not gentle, but he is just, and in a prison, justice is a form of mercy.
+In nearly two decades Zerofon has become the ruler of Kezrora in all but name. The warden, a _kurthos_'s cousin who visits once a month, defers to his judgment on how prisoners are classed, on security and on discipline. Younger guards look to him for guidance and teaching. Even the prisoners, who hate their captors, know him for a man of rigid principle whose responses are consistent and predictable and who is never cruel on a whim. Zerofon is hard, and he is just.
 
 **The Approaching Obsolescence**
 
-Now at thirty-eight winters, Zerofon finds himself increasingly aware of generational change within his trade. A new generation of younger guards, trained in ever more elaborate methods of control and watching, approaches imprisonment more like a problem of arrangement than a human one. They speak of new systems, new chains, and new locks that promise to reduce the need for the kind of intuitive, constant attention that Zerofon has made his life's work. He senses, though it has not been explicitly stated, that his position may eventually become redundant, superseded by systems that promise to do more with fewer men at lower cost. This awareness does not frighten him as such, but it fills him with a quiet feeling of ending, of a way of life approaching its natural conclusion.
+At thirty-eight winters, Zerofon sees his trade changing. The younger guards, trained in ever more elaborate methods of control and watching, treat imprisonment as a problem of arrangement more than of men. They speak of new systems, new chains and new locks that promise to spare the constant attention Zerofon has made his life's work. Nobody has said it to him, but he senses that his post may be done away with, and new devices that do more with fewer men at lower cost put in its place. The prospect does not frighten him; to him it means that the way of life he has known is coming to its end.
 
 ## Psyche
 
 ### Personality
 
-Zerofon is a man of extreme discipline, emotional economy, and almost monastic dedication to principle. He speaks sparingly, and when he does, his words are direct and unadorned. He does not traffic in flattery, small talk, or social niceties that serve no purpose. This can read to those unused to him as coldness or even cruelty, but those who work closely with him understand that his directness is actually a form of respect—he treats everyone with sufficient regard to be truthful rather than soothing.
+Zerofon is disciplined, sparing of feeling and devoted to principle. He speaks little, and plainly, and he has no use for flattery, small talk or courtesies that serve no purpose. People unused to him take this for coldness or even cruelty. Those who work closely with him know that he tells everyone the truth, welcome or not, and they take it as respect.
 
-His sense of duty borders on the theological. Zerofon believes that his work matters—that the maintenance of order, the enforcement of consequence, and the containment of those judged dangerous are moral necessities. This belief sustains him through the grimness of his daily work and prevents the cynicism that affects many in similar positions.
+Zerofon believes his work matters: that keeping order, enforcing consequences and holding those judged dangerous are moral necessities. The belief carries him through the grimness of the daily work and keeps him from the cynicism common among men in his trade.
 
-Zerofon also possesses a subtle capacity for compassion that he carefully constrains to prevent it from compromising his effectiveness. He will, on rare occasions, extend a small mercy—a slightly better treatment, a quiet word of encouragement to a prisoner honestly attempting reform—because he understands that complete dehumanization serves no constructive purpose. However, these mercies are offered carefully and never in ways that would suggest weakness or inconsistency.
+He is capable of compassion, and he keeps it in check so that it does not weaken his hold on the prison. On rare occasions he grants a small mercy—slightly better treatment, or a quiet word of encouragement to a prisoner honestly trying to reform—because he holds that stripping a prisoner of all dignity serves no purpose. He grants these mercies carefully, and never in a way that could look like weakness or inconsistency.
 
 ### Motivation
 
-Zerofon is motivated fundamentally by the belief that order is a prerequisite for all other goods, and that his work—however unpleasant—is essential to maintaining that order. He has internalized the philosophy of the twelve faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]], with their emphasis on organization and structure, viewing himself as a servant of larger cosmic principles of law and consequence. He seeks neither glory nor advancement, only to perform his duties with the maximum competence and integrity of which he is capable. As he approaches the latter part of his life, he is motivated by an awareness that his legacy will be measured not in dramatic achievements but in the consistency of his principles and the respect of those who worked beneath him.
+Zerofon believes that order comes before every other good, and that his work, unpleasant as it is, keeps that order. He has taken to heart the teaching of the twelve faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] on organization and structure, and he sees himself as the servant of a cosmic law and consequence. He seeks neither glory nor advancement, only to do his duty as well and as honestly as he can. As he grows older, he knows that what he leaves behind is the consistency of his principles and the respect of the men who served under him.
 
 ### Strengths
 
 Authoritative Presence
-: Zerofon's bearing and voice command immediate respect and obedience. His ability to establish and maintain control over potentially dangerous populations is rare and relies primarily on consistency rather than excessive force.
+: Zerofon's bearing and voice draw respect and obedience at once.
 
 Knowledge of Human Nature
-: His nearly two decades managing confined populations have given him deep insight into how people think, into deception, and into the subtle indicators of danger or instability.
+: His nearly two decades among prisoners have taught him how people think, how they lie, and which small signs come before violence or a breakdown.
 
 Systematic Competence
-: He excels at organizing complex systems, managing hierarchies, maintaining records, and establishing routines that allow large numbers of people to coexist in close quarters without disorder.
+: He organizes well: he keeps order among the ranks of prisoners and guards, keeps records and sets routines that let large numbers of people live in close quarters without disorder.
 
-Unquestionable Integrity
-: No one—from the highest official to the lowest prisoner—questions Zerofon's commitment to his stated principles. His word is considered absolutely reliable.
+Integrity
+: No one, from the highest official to the lowest prisoner, doubts that Zerofon keeps to his stated principles, and his word is relied on.
 
 ### Weaknesses
 
@@ -495,13 +495,13 @@ Inflexibility
 : Zerofon's commitment to consistent application of rules sometimes prevents him from recognizing when situations call for flexibility or when circumstances have changed enough to justify different approaches.
 
 Emotional Distance
-: His discipline and reserve, while useful in his work, can prevent close connection with others. He struggles to communicate in ways that acknowledge emotional reality or individual human complexity.
+: His discipline and reserve, useful in his work, keep him from growing close to anyone. He finds it hard to speak to what other people feel.
 
-Resistance to Innovation
-: He views new systems and methods with suspicion, believing that proven approaches are inherently superior to untested novelty, sometimes preventing adoption of changes that would help.
+Distrust of the New
+: He distrusts new systems and methods and holds that proven ways are better than untried ones, and he sometimes blocks a change that would help.
 
 Limited Vision Beyond Duty
-: Zerofon has organized his entire life around his role as Jailer. He has little idea of who he is or what he is for beyond this function, and faces real uncertainty as he contemplates eventual retirement or diminishment of his position.
+: Zerofon has built his whole life around his role as Jailer. He has little idea of who he is or what he is for outside it, and the thought of retiring or losing his post leaves him unsure of both.
 
 ## Social
 

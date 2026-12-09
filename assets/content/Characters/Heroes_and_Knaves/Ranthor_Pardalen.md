@@ -479,53 +479,53 @@ Valdun is long on opinions this year. Men hired by the [[affiliation-ordoarcanis
 
 ### Personality
 
-Ranthor is a man of few words and direct speech; he does not traffic in spiritual pretense or mystical obscurantism. When asked for guidance, he provides practical, actionable counsel rather than cryptic prophecies. This makes him immensely popular with warriors, hunters, and practical people while earning him dismissal or contempt from more traditionally mystical shamans who view his approach as reductive. He possesses a subtle dry humor, often directed at the grandiosity of other shamans or the follies of nobility and hierarchy.
+Ranthor is a man of few words and direct speech. Asked for guidance, he says plainly what he thinks should be done. Warriors, hunters and other practical people seek him out for it, and the more traditionally mystical shamans dismiss or despise his approach as reductive. He has a dry humor, often aimed at the grandiosity of other shamans and at the follies of nobility and hierarchy.
 
-He has a sharp intelligence and real compassion for those who suffer, though he expresses it through action rather than words. He respects competence and honesty in all people regardless of station, and he has little patience for pretense, self-deception, or cruelty. He is not warm, but he is fair, and his fairness earns him the respect of the people who work with him. There is a melancholy to him—the sense of a man who has survived things that changed him, who has seen the worst of both civilization and wilderness, and who has made peace with neither but simply accepts them as facts of existence.
+He has a sharp mind and real compassion for those who suffer, and he shows it in what he does for them. He respects competence and honesty in people of every station, and he has little patience for pretense, self-deception or cruelty. He is fair, though seldom warm, and the people who work with him respect him for it. He is a melancholy man. He was wounded and lost in the hills and found dying, and he has seen the worst of both the settled lands and the wilderness; he has made peace with neither, and takes both as they are.
 
 ### Motivation
 
-Ranthor is motivated by a commitment to prevent the suffering he experienced in the conflicts between his former military service and the shamanic communities. He works tirelessly to build peace and understanding between the crown and the tribes, believing that spiritual wisdom and martial strength can and should be integrated rather than placed in opposition. He is driven by pragmatic belief that the shamanic arts are most valuable when applied to real human problems—healing injuries, resolving conflicts, preparing minds and spirits for necessary struggle—rather than being divorced into pure mysticism. Beyond these larger commitments, he is motivated by personal loyalty to those who have aided him, and by a quiet desire to mentor younger shamans (both traditional and pragmatic) in the integration of martial discipline with spiritual practice.
+Ranthor wants to spare others the suffering he saw in the fighting between the soldiers he once served with and the shamanic communities. He works for peace between the crown and the tribes, and he holds that spiritual wisdom and martial strength belong together. He believes the shamanic arts are worth most when they meet real needs: healing injuries, settling quarrels, and readying minds and spirits for a fight that cannot be avoided. He is also loyal to those who have helped him, and he wants to teach younger shamans, of the traditional path and of his own, to join martial discipline with spiritual practice.
 
 ### Strengths
 
 Combat-Ready Spiritual Training
-: Unlike most shamans, Ranthor is a dangerous physical combatant; he can fight effectively in melee or from range and weaves shamanic techniques into his martial skill.
+: Unlike most shamans, Ranthor is a dangerous fighter, in melee or at range, and he works shamanic techniques into his fighting.
 
 Mediation
-: Ranthor has brokered peace between groups that seemed implacably opposed; his ability to understand both sides of a dispute and find face-saving compromises is rare.
+: Ranthor has brokered peace between groups that seemed implacably opposed; he understands both sides of a dispute and finds compromises that let each save face.
 
 Practical Ritual Mastery
-: His rituals are designed to have measurable, practical effects—they heal injuries, calm anxious minds, steel warriors' resolve—rather than seeking communion with abstract spiritual forces.
+: His rituals aim at effects a person can see or feel: they heal injuries, calm anxious minds and steady warriors' resolve.
 
-Strategic Political Understanding
-: His years in royal service combined with shamanic training give him a deep understanding of how power works in both court and tribe; he handles political tangles with considerable skill.
+Political Understanding
+: His years in royal service and his shamanic training have shown him how power works in both court and tribe, and he handles political tangles with skill.
 
-Unshakeable Moral Authority
-: Ranthor's reputation for absolute integrity gives his words and judgments enormous weight; even those who dislike him respect his honesty and consistency.
+Moral Authority
+: Ranthor is known for his integrity, and his words and judgments carry weight for it; even those who dislike him respect his honesty and consistency.
 
 Mixed Heritage Insight
-: His background spanning both civilization and shamanic tradition, military and mystical training, gives him unique perspective on seemingly irreconcilable conflicts.
+: He knows the settled lands and the tribes, the soldier's training and the spirit-worker's, from the inside, and he can explain each to the other.
 
 ### Weaknesses
 
 Dismissal of Mysticism
-: His grounding in pragmatism can prevent him from recognizing or accepting true mystical phenomena that don't fit his rational framework; he may dismiss real spiritual threats as superstition.
+: His pragmatism can keep him from recognizing true mystical phenomena that do not fit his reasoning, and he may dismiss a real spiritual threat as superstition.
 
 Limitations in Work
-: He is significantly less capable than purely mystical shamans at accessing the deepest levels of spirit realm communion, astral projection, or pure visionary work.
+: He is much less able than the purely mystical shamans to reach the deepest communion with the spirit realm, to travel out of the body or to work in visions.
 
 Isolation Among Peers
 : His plainness and skepticism leave him isolated among the spirit-workers of the tribes, and he lacks the support among them that a born Áelendan would have.
 
 Vulnerability to Emotional Isolation
-: His commitment to pragmatism and distance can mask deep loneliness; he allows few people close enough to truly know him.
+: He keeps his distance and lets few people close enough to know him, and he is lonely for it.
 
 Past Conflicts Unresolved
-: His history of serving both kingdom and tribe, and his mysterious past symbolized by the crown, suggests unresolved conflicts or secrets that could become liabilities if exposed.
+: His service to both kingdom and tribe, and the unexplained crown on his chest, point to old quarrels or secrets that could hurt him if they came out.
 
 Underestimation of Subtle Threats
-: His tendency to value what is concrete and observable can cause him to miss elaborate conspiracies, subtle magic, or threats that operate through indirection rather than direct confrontation.
+: He trusts what is concrete and observable, and he can miss elaborate conspiracies, subtle magic, or threats that work through indirection rather than direct confrontation.
 
 ## Social
 

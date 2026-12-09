@@ -461,17 +461,17 @@ Thamiyra is a small, light-built woman of thirty-five, 5'3", with dark brown ski
 
 # Dossier {#dossier}
 
-Thamiyra was born to the house of a minor scribe of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], and spent her childhood among ledgers and ceremonial robes, learning the unspoken language of power before she could read formal script. At fourteen her family's fortunes broke when her father's loyalty to a disgraced official came out. Rather than accept ruin, her mother placed her in the household of a wealthy merchant of [[place-garanlaghet|Gar-Anlaghet]], where she learned charm, conversation and influence, and found that she could make men and women alike believe she understood their deepest wishes.
+Thamiyra was born to the house of a minor scribe of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], and spent her childhood among ledgers and ceremonial robes, learning the manners of the powerful before she could read formal script. At fourteen her family's fortunes broke when her father's loyalty to a disgraced official came out. Rather than accept ruin, her mother placed her in the household of a wealthy merchant of [[place-garanlaghet|Gar-Anlaghet]], where she learned charm, conversation and influence, and found that she could make men and women alike believe she understood their deepest wishes.
 
-By her late twenties she was the most prized courtesan in Gar-Anlaghet, a mercantile, pleasure-loving port that pays well for wit, and she was sought for an intelligence that rivaled the scribes' as much as for her beauty. Then came the scandal: an affair with the soldier-lord [[being-zahuraanlagh|Zahura Anlaghet'Zaru]] and a bundle of forged diplomatic letters that nearly broke a trade agreement. It nearly ruined her, and careful maneuvering and well-placed patrons brought her through it, cautiously intact.
+By her late twenties she was the most prized courtesan in Gar-Anlaghet, a mercantile, pleasure-loving port that pays well for wit, and she was sought for an intelligence that rivaled the scribes' as much as for her beauty. Then came the scandal: an affair with the soldier-lord [[being-zahuraanlagh|Zahura Anlaghet'Zaru]] and a bundle of forged diplomatic letters that nearly broke a trade agreement. It nearly ruined her, and careful maneuvering and well-placed patrons brought her through it.
 
-She is thirty-five, and she works with the wariness of someone who knows how quickly fortune collapses. Her circle reaches past the nobles and merchants of the port to scholars, factors and people who keep to the shadows. The scar on her neck is from an assassin's knife five years ago, and she does not cover it.
+She is thirty-five, and she works warily, knowing how quickly fortune can turn. Her circle reaches past the nobles and merchants of the port to scholars, factors and people who keep to the shadows. The scar on her neck is from an assassin's knife five years ago, and she does not cover it.
 
 ## Psyche
 
 ### Personality
 
-In company Thamiyra is grace itself: witty, charming and seemingly open-hearted, and she listens more than she speaks. Behind it a calculating mind never stops assessing. In private, with the few she trusts, she is direct and candid, and will talk philosophy about power, love and death. She values her word and her obligations, and treats those beneath her with respect.
+In company Thamiyra is graceful, witty, charming and seemingly open-hearted, and she listens more than she speaks, weighing everything she hears. In private, with the few she trusts, she is direct and candid, and will talk philosophy about power, love and death. She values her word and her obligations, and treats those beneath her with respect.
 
 ### Motivation
 

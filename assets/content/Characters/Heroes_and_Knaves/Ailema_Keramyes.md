@@ -465,7 +465,7 @@ sohl:
 
 ![[ailemkrmys|Ailema Keramyes]]{float=top-left}
 
-Ailema stands 5'11" tall with a medium build. She has light olive skin, chestnut hair, and brown eyes. Her features include a long face, an aquiline nose, a pointed chin, full lips, heavy brows, and sculpted cheeks.
+Ailema stands 5'11" tall with a medium build. She has light olive skin, chestnut hair, and brown eyes. She has a long face, an aquiline nose, a pointed chin, full lips, heavy brows and sculpted cheeks.
 
 # Dossier {#dossier}
 
@@ -473,27 +473,27 @@ Ailema stands 5'11" tall with a medium build. She has light olive skin, chestnut
 
 ### The Child of Letters
 
-Ailema was born in [[place-alyssar|Alessar]], the provincial capital of [[place-alyssa|Alessa]], within the [[affiliation-vylarinmpr|Empire of Viléria]], into the [Keramyes family]{.name data-type="affiliation/lineage"}—a family of scholars and administrators of modest means but considerable reputation for intellectual achievement. Her father, [Veridan Keramyes]{.name data-type="being/npc"}, was himself a scribe of some renown, known for his careful work on historical chronicles and legal documents. Her mother, [Istrylla d'Alessa]{.name data-type="being/npc"}, came from a merchant family but was equally educated and taught the children of nobility. From her earliest years, Ailema was immersed in the world of letters. She learned to form her first words while watching her father at his work table, fascinated to watch thought become marks on parchment. By age five, she was already being tutored in basic script; by ten, she was assisting her father on commissioned work.
+Ailema was born in [[place-alyssar|Alessar]], the provincial capital of [[place-alyssa|Alessa]], within the [[affiliation-vylarinmpr|Empire of Viléria]], into the [Keramyes family]{.name data-type="affiliation/lineage"}, scholars and administrators of modest means and a good name for learning. Her father, [Veridan Keramyes]{.name data-type="being/npc"}, was a scribe known for his careful work on chronicles and legal documents. Her mother, [Istrylla d'Alessa]{.name data-type="being/npc"}, came from a merchant family, was as well educated as her husband, and taught the children of the nobility. Ailema grew up among books and pens, and she learned her first words at her father's work table, watching him set words down on parchment. At five she was being taught her letters, and at ten she was helping her father with his commissions.
 
 ### Scholarly Apprenticeship
 
-At age fourteen, Ailema was formally apprenticed to Master Scriptorium Director [[being-thalurossolt|Thaluros]], the head of the [Imperial Scribal Academy]{.name data-type="affiliation"} and arguably the most respected calligrapher in the Empire. Where many apprentices would have been daunted by Thaluros's exacting standards and notorious harshness, Ailema found them clarifying: his demand for perfection matched her own, and his refusal to accept excuses drove her. Under his mentorship for six years, she mastered [[skill-semrnscrpt|Semaron Script]], the basic Vilérian script, and three additional historical and ceremonial scripts, studied the theory and practice of ink preparation, learned the craft of parchment evaluation and treatment, and came to think of her work as giving thought a lasting form.
+At fourteen Ailema was apprenticed to Master Scriptorium Director [[being-thalurossolt|Thaluros]], the head of the [Imperial Scribal Academy]{.name data-type="affiliation"}, whom many counted the most respected calligrapher in the Empire. Thaluros was exacting and famously harsh, and Ailema throve under him: his demand for perfection matched her own, and his refusal to accept excuses drove her. In six years under him she mastered [[skill-semrnscrpt|Semaron Script]], the basic Vilérian script, and three older and ceremonial scripts; she learned to make inks and to judge and prepare parchment; and she came to think of her work as giving thought a lasting form.
 
-At the end of her apprenticeship, at age twenty, she was commissioned to create an illuminated copy of the [Code of Imperial Law]{.name data-type="lore"}—a manuscript that required eighteen months of painstaking work and was the most important commission ever given to anyone so young. The completed work was displayed in the [Imperial Palace]{.name data-type="place/structure"} and widely praised. She was granted her full Guildmaster credentials at age twenty-two, an unusually early achievement, and was awarded standing within [[affiliation-imprlscrblgld|the Scribal Guild]] that gave her access to the finest materials and most prestigious commissions.
+At the end of her apprenticeship, at twenty, she was commissioned to make an illuminated copy of the [Code of Imperial Law]{.name data-type="lore"}: eighteen months of painstaking work, and the most important commission ever given to anyone so young. The finished book was shown in the [Imperial Palace]{.name data-type="place/structure"} and widely praised. She was made a full Guildmaster at twenty-two, unusually young, and her standing in [[affiliation-imprlscrblgld|the Scribal Guild]] gave her the finest materials and the most prestigious commissions.
 
 ### Current Life and Growing Complications
 
-Now twenty-eight, Ailema operates a well-established scribal practice in Alessar. She maintains a small workshop where she takes on commissions ranging from legal documents and historical transcriptions to artistic illuminated texts and personal correspondence for the nobility. Her clients pay premium prices and know that work from Ailema Keramyes will come on schedule, to exacting standards, and with every detail attended to. Her income is substantial, though much of it is reinvested in maintaining her workshop and acquiring the finest materials.
+Ailema is twenty-eight and keeps a small, respected workshop in Alessar, where she takes commissions for legal documents, historical transcriptions, illuminated books and the private letters of the nobility. Her clients pay her high fees and know that her work will come when promised, finished to the last detail. She earns well, and spends much of it on the workshop and on the finest materials.
 
-However, Ailema has grown dissatisfied. Her perfectionism has come to feel like a cage. She revises and perfects her commissions endlessly, unable to declare them truly "finished" even when they already exceed what her clients asked for. She has begun to wonder whether her devotion to [[lore-lizelasdty|Lizelas]]—the fertility goddess whose aspect encompasses growth, change, and the cycles of life—has been eclipsed by her fixation on creating permanent, unchanging perfection. She is increasingly aware that she has let her personal life wither: she has few close relationships, no romantic attachments, and her world has shrunk to encompass primarily her workshop and her clients.
+Ailema has grown dissatisfied, and her perfectionism has begun to feel like a cage. She revises her commissions endlessly, unable to call them finished even when they are already better than her clients asked. She has begun to wonder whether her devotion to [[lore-lizelasdty|Lizelas]], the fertility goddess of growth, change and the cycles of life, has given way to a fixation on making things perfect and unchanging. She knows she has let the rest of her life wither: she has few close friends and no lover, and her world has shrunk to her workshop and her clients.
 
 ## Psyche
 
 ### Personality
 
-Ailema thinks quickly and incisively. She is articulate and intelligent, comfortable discussing complex topics and willing to engage in rigorous debate about matters of importance. She speaks with precision and clarity, but she cannot move or persuade a crowd. At work she is composed and gracious; in company she can be reserved and somewhat aloof, and she finds it hard to sense the needs or perspectives of others.
+Ailema thinks quickly and sharply. She talks well about difficult subjects and enjoys a hard argument on a matter that counts. She speaks clearly and exactly, but she cannot move or persuade a crowd. At work she is composed and gracious; in company she can be reserved and somewhat aloof, and she finds it hard to tell what others need or how they see a matter.
 
-She is exacting with herself and others, holding everyone—but especially herself—to high standards of workmanship and integrity. This makes her trustworthy and dependable but also can make her seem harsh or unforgiving when others fail to meet her expectations. She has little patience for mediocrity or excuses, viewing them as signs of insufficient effort rather than circumstance. Her wit, when expressed, tends toward pointed commentary rather than warm humor. Those who know her well know her as a woman of deep principle and commitment to her values; she is simply not skilled at expressing warmth, and she assumes that her consistent, reliable presence over time will communicate her regard more clearly than any effusive gesture could.
+She holds everyone to high standards of workmanship and honesty, and herself highest of all. It makes her dependable, and it makes her seem harsh when others fall short. She has little patience for poor work or excuses, and puts them down to lack of effort far more often than to circumstance. Her wit is pointed. Those who know her well know her for a woman of principle. She does not show affection easily, and she trusts that years of steady, reliable presence will show her regard better than any display.
 
 ### Motivation
 
@@ -501,83 +501,83 @@ Ailema wants two things that pull against each other. The first is excellence: s
 
 ### Strengths
 
-Intellectual Acuity
-: Ailema has a sharp analytical mind. She can parse complex information, identify logical patterns and inconsistencies, and solve difficult intellectual problems with great speed. She excels at understanding how systems work and how to make use of them.
+A Quick Mind
+: Ailema reasons sharply and fast. She takes in a tangle of facts quickly, sees the pattern in it and the place where it does not hold, and works out hard problems with speed. She is good at seeing how a thing is arranged and how to use the arrangement.
 
 Masterful Calligraphy and Script
-: Her script, her drawing ability, and her dexterity make her one of the finest calligraphers in the Empire. She can reproduce any written form exactly and can create beautiful illuminated texts that are works of art. She is fluent in multiple writing systems and historical scripts.
+: Her hand, her drawing and her dexterity make her one of the finest calligraphers in the Empire. She can copy any hand exactly and make illuminated books of great beauty, and she writes several scripts, old and current.
 
 Perception and Awareness
-: She notices details that others miss. She is skilled at reading between lines—both literally, in written texts, and figuratively, in understanding subtext and hidden meanings. Her tracking ability is unusual for someone of her trade.
+: She notices details that others miss. She reads between the lines, of a document and of a conversation, and finds the meaning under the words. She can also follow a trail, which is unusual in a scribe.
 
 Scholarly Knowledge
-: She is learned in folklore, mathematics, and physic: she understands history, knows medicinal substances and techniques in detail, and can carry out advanced mathematical analysis.
+: She is learned in folklore, mathematics, and physic: she understands history, knows medicinal substances and remedies in detail, and can work difficult reckonings.
 
 Physical Precision
-: Dexterity is her highest physical attribute, and she can perform fine manipulations with great control. She is also skilled at climbing and has decent archery and throwing ability, skills uncommon in a scribe.
+: Her hands are quick and sure, and she can do fine work with great control. She also climbs well and is a fair shot with a bow and with a thrown weapon, which few scribes are.
 
 ### Weaknesses
 
 Limited Physical Strength
-: Ailema is physically weak. She cannot engage in sustained physical combat or heavy labor, and she would be vulnerable in direct confrontation.
+: Ailema is physically weak. She cannot fight for long or do heavy labor, and she is easily overcome at close quarters.
 
 Social Awkwardness
-: Her feel for others is her weakest quality. She struggles to understand emotional nuance, is often unintentionally insensitive, and reads social situations poorly. She cannot charm people easily and is often perceived as cold or distant. Her limited eloquence compounds this difficulty.
+: Her feel for others is her weakest quality. She misses what people feel, often hurts them without meaning to, and misreads company. She does not charm easily, people often think her cold or distant, and she lacks the eloquence that might make up for it.
 
-Perfectionism as Dysfunction
-: Her need for perfection frequently paralyzes her ability to take action or make decisions. She spends excessive time refining and revising when "good enough" would serve, wasting energy and sometimes missing deadlines or opportunities while waiting for the perfect moment.
+Perfectionism
+: Her need for perfection often keeps her from acting or deciding. She refines and revises long after the work would serve, wasting effort and sometimes missing a promised day or a chance while she waits for the perfect moment.
 
 Difficulty with Improvisation
-: While skilled at planning and methodical execution, her creativity, lower than her other mental attributes, means she struggles when circumstances demand novel solutions or deviation from established procedures.
+: She plans well and works methodically, but she has less invention than her other gifts, and she struggles when circumstances call for something new or a departure from the usual way.
 
 Emotional Withdrawal
-: Her tendency to retreat into intellectual analysis when confronted with emotional situations leaves her vulnerable in interpersonal conflicts. She avoids confrontation and emotional expression, leading others to perceive her as uncaring when she is simply inarticulate about feelings.
+: Faced with strong feeling, she retreats into reasoning, and it leaves her at a loss in a quarrel. She avoids confrontation and does not show what she feels, so others think her uncaring when she simply cannot put her feelings into words.
 
 Limited Resilience in Adversity
-: Her modest will and endurance mean she does not recover quickly from setback or physical hardship. She is brittle when circumstances deviate significantly from her plans.
+: She has no great store of will or endurance, and she is slow to recover from a setback or from hardship. When events go far from her plans, she is brittle.
 
 ## Social
 
 ### Patrons
 
 Imperial Archivist [Saludor]{.name data-type="being/npc"}
-: The head of the [Imperial Archives]{.name data-type="affiliation"}, who commissions Ailema regularly for the transcription and preservation of historical documents. He values her reliability and her understanding of archival standards.
+: The head of the [Imperial Archives]{.name data-type="affiliation"}, who regularly hires Ailema to copy and preserve old documents. He values her reliability and her knowledge of how records are kept.
 
 Merchant-Lady [[being-nelamapirkel|Nelama Pirkelis]]
-: A wealthy merchant of considerable influence who employs Ailema to handle her personal correspondence and record-keeping. Nelama appreciates Ailema's discretion and has become something of a patron to her.
+: A wealthy and influential merchant who employs Ailema to write her private letters and keep her records. Nelama values her discretion and has come to act as her patron.
 
 Master Thaluros
-: Her former teacher, now elderly and retired, who maintains contact with Ailema and occasionally seeks her advice on historical scribal techniques and is an informal mentor to her.
+: Her former teacher, now elderly and retired, who keeps in touch with her, sometimes asks her advice on old scribal techniques, and still guides her.
 
 ### Enemies
 
 Scribe-Master [Thelvun]{.name data-type="being/npc"}
-: A rival scribe who operates a competing workshop in Alessar. Thelvun practices a more commercial, volume-oriented approach to scribal work, and he views Ailema's perfectionism and premium pricing as elitist. He has actively worked to undercut her prices and has spread rumors questioning whether her premium pricing is justified by proportionally superior quality.
+: A rival scribe with a workshop of his own in Alessar. Thelvun turns out many documents quickly and cheaply, and he calls Ailema's perfectionism and high fees vanity. He sets his prices to undercut hers and spreads word that her work is not worth what she charges.
 
 [The Merchant-Bureaucrats of Trade]{.name data-type="affiliation"}
-: A faction within the merchant guilds who view scribal services as an unnecessary luxury and have advocated for the replacement of hand-written documents with printed or more economical alternatives. They see Ailema as an example of the kind of unnecessary refinement that slows commerce.
+: A faction within the merchant guilds that counts fine scribal work a needless luxury and presses for cheaper, plainer copying. They hold Ailema up as the kind of refinement that slows trade.
 
 ### Affiliations
 
 [[affiliation-imprlscrblgld|The Imperial Scribal Guild]]
-: Ailema maintains full Guildmaster standing and participates in the guild's formal structures, though she does not hold an official position. She is well-respected within the organization and is occasionally consulted on matters of standards and authenticity.
+: Ailema holds full Guildmaster standing and takes part in the guild's formal business, though she holds no office. She is well respected in the guild, and it sometimes consults her on standards of work and on whether a document is authentic.
 
 [[affiliation-lizelas|The Temple of Lizelas]]
-: She participates sporadically in temple activities and maintains a nominal spiritual affiliation with the fertility goddess. However, her engagement with the temple has been minimal compared to her earlier years, a fact that occasionally troubles her conscience.
+: She goes to the temple now and then and worships the goddess in name. She goes far less than she did when she was younger, and it sometimes troubles her conscience.
 
 ## Plot Hooks
 
 The Book of Lost Kings
-: An elderly nobleman approaches Ailema with an unusual commission. He possesses a fragmentary ancient manuscript—portions of what appears to be a historical account from the early days of the Vilérian Empire. Most pages are damaged, faded, or illegible; others are in a dialect of ancient Vilérian script that is only partially understood. He wants Ailema to restore, interpret, and transcribe the text into modern script, creating a complete readable version. The pay is extraordinary, and the intellectual challenge is captivating. However, as Ailema works through the text, she begins to discover that the manuscript contains accounts of historical events that contradict the official Imperial history—accounts that suggest the empire's founding was far more morally complex and troubling than the sanctioned narrative. If she completes the transcription faithfully, she will create a document that could undermine the legitimacy of the current Imperial dynasty. She can complete the work as requested, censor certain passages, or abandon the project entirely.
+: An elderly nobleman brings Ailema the fragments of an old manuscript, part of what seems to be a chronicle of the early Vilérian Empire. Most pages are damaged, faded or illegible, and the rest are in an old form of Vilérian script that is only partly understood. He wants the text restored, read and copied fair into the current script. He pays very well, and the problem is the kind she loves. As she works, she finds that the chronicle contradicts the official history of the Empire's founding and tells of deeds that do the founders no credit. A faithful copy would be a document that could shake the present dynasty's claim to rule.
 
 The Cipher Request
-: A mysterious stranger—who may be an Imperial agent, a criminal, or something else entirely—approaches Ailema with a request. He requires her to transcribe a series of documents that are written in code. The content of the actual text is hidden, but from the patterns and structure, Ailema suspects these are military or political communications of considerable sensitivity. He offers payment that would allow her to fund her workshop for five years with no commissions, but he makes clear that if she discusses this work with anyone, there will be consequences. Her pride in her abilities and her intellectual curiosity war against her moral discomfort with whatever she is helping facilitate. What she gradually uncovers is that the cipher work involves identifying and tracking dissidents within the Empire—people whose only crime is philosophical disagreement with imperial doctrine.
+: A stranger who may be an Imperial agent, a criminal or something else asks Ailema to copy a series of documents written in cipher. She cannot read what they say, but from their patterns and arrangement she suspects military or political letters that someone wants kept close. He offers enough to keep her workshop for five years without another commission, and he makes it plain that if she speaks of the work to anyone, there will be consequences. Her pride in her skill and her curiosity pull against her unease at what she may be helping to do. As the work goes on, she learns that the ciphers serve to find and follow dissidents within the Empire, people whose only crime is disagreeing with imperial doctrine.
 
 The Restoration of the Forgotten Archive
-: The Temple of Lizelas hires Ailema to restore and catalog an ancient archive of temple documents that have been stored in poor conditions for generations. The texts include religious writings, spiritual practices, and historical records of the temple's activities across centuries. As she works through the documents, she discovers something troubling: there is clear evidence that the modern practice and theology of the temple differs significantly from the original teachings of [[affiliation-lizelas|Lizelas]] as understood in earlier centuries. She also finds hints that the temple deliberately suppressed certain texts and altered others. She discovers that her own mentor, the now-elderly Thaluros, may have been directly involved in this suppression decades ago. She can suppress what she has discovered, expose it and devastate the temple and her mentor, or take what she has found to Thaluros before anyone else.
+: The Temple of Lizelas hires Ailema to restore and catalog an old archive of its documents, badly stored for generations: writings of the faith, rules of practice, and records of the temple's doings over centuries. As she works, she finds clear evidence that the temple's present practice and teaching differ widely from the teachings of [[affiliation-lizelas|Lizelas]] as earlier centuries understood them, and hints that the temple suppressed some texts and altered others. Her own teacher, the aged Thaluros, may have taken part in the suppression decades ago. Made public, the find would shame the temple and her teacher alike.
 
 The Duchess's Secret
-: A high noblewoman, Duchess [Minerva d'Alyss]{.name data-type="being/npc"}, commissions Ailema for a delicate task: she wants certain personal correspondence transcribed into a specialized cipher, hidden within illuminated texts that appear to be innocent religious documents. The duchess hints that this work is necessary to protect herself from political enemies and that failure to complete it would leave her vulnerable. The implicit threat is clear, though never directly stated. Ailema's work would effectively create documents that could be used to deceive or manipulate others. However, the duchess is sympathetic in some ways—she has little standing against the men who hold power around her, and her enemies are dangerous. Ailema finds herself drawn into the dangerous world of imperial politics, where her skills with documents and ciphers become valuable to several factions willing to go to great lengths to secure her loyalty.
+: A high noblewoman, Duchess [Minerva d'Alyss]{.name data-type="being/npc"}, wants certain private letters put into a cipher and hidden inside illuminated books that look like harmless devotional texts. She hints that she needs them to protect herself from political enemies and that she will be exposed if the work is not done, and behind the request is a threat she never states. The books Ailema would make could be used to deceive. The duchess has little standing against the men who hold power around her, and her enemies are dangerous. Once Ailema takes the work, her skill with documents and ciphers becomes known to several factions of the imperial court, each ready to go far to win her loyalty.
 
 The Wanderer's Request
-: A mysterious traveler—a woman named [Kest]{.name data-type="being/npc"}, who claims to be a scholar of ancient languages—seeks out Ailema with samples of writing in a script that Ailema has never encountered. Kest says she is searching for the origins of this script and believes that if Ailema can help her decipher it, the two of them could unlock the location of a fabled library containing all the knowledge of a lost civilization. Ailema wants the work badly: it is the hardest problem a scribe could be offered. However, Kest is somewhat evasive about how she obtained the samples, who is funding her search, and what ultimately she intends to do with the information. Accompanying Kest on this quest would mean leaving her workshop, traveling into unknown territory, and putting herself in a position where her talents could be used for purposes she does not fully understand.
+: A traveler named [Kest]{.name data-type="being/npc"}, who says she is a scholar of old languages, brings Ailema samples of writing in a script Ailema has never seen. Kest is looking for where the script came from, and believes that if Ailema can read it, the two of them can find a library said to hold the learning of a people long gone. Ailema wants the work badly: it is the hardest problem a scribe could be offered. Kest is evasive about how she came by the samples, who pays for her search and what she means to do with what she finds. Going with her would mean leaving the workshop for country Ailema does not know, where her skill could serve purposes she does not understand.

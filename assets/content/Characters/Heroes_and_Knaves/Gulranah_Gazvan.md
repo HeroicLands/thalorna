@@ -457,58 +457,58 @@ Gulranah is a tall, slender woman of 6'1" with light olive skin, dark brown hair
 
 ### Early Years
 
-Born to the [Gazvan clan]{.name data-type="affiliation/lineage"} in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] during a season of great drought, Gulranah showed an unusual affinity for fire and ash from her earliest years. While other children played at merchant games, she watched the charcoalers work, mesmerized by the transformation of wood into black treasure. Her mother, a respected herbalist named [Pezhinah Gazvan]{.name data-type="being/npc"}, recognized the girl's calling and, rather than resist it as unseemly, arranged apprenticeship with the master charcoaler **[Zalmor Kharvan]{.name data-type="being/npc"} of the [Northern Kiln]{.name data-type="place/structure"}**—a rare honor for a child of noble guild-standing.
+Born to the [Gazvan clan]{.name data-type="affiliation/lineage"} in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] during a season of great drought, Gulranah was drawn to fire and ash from early childhood. While other children played at buying and selling, she watched the charcoalers turn wood into charcoal. Her mother, a respected herbalist named [Pezhinah Gazvan]{.name data-type="being/npc"}, saw where the girl's bent lay and, rather than resist it as unseemly, arranged apprenticeship with the master charcoaler **[Zalmor Kharvan]{.name data-type="being/npc"} of the [Northern Kiln]{.name data-type="place/structure"}**—a rare honor for a child of noble guild-standing.
 
 ### Training and Mastery
 
-Under Zalmor's exacting tutelage for twelve seasons, Gulranah learned how air, heat, and wood must be balanced. She mastered the timing of carbonization, the construction of kilns that burned hotter and cleaner than competitors', and the secrets of producing charcoal fit for ritual herbalism. A kiln accident at age seventeen left her scarred but not defeated; if anything, the burn refined her respect for the unpredictable fury she worked with daily. She became Zalmor's finest student and, upon his retirement, assumed stewardship of the Northern Kiln at merely twenty-three years old.
+In twelve seasons under the exacting Zalmor, Gulranah learned how air, heat and wood must be balanced. She mastered the timing of the burn, the building of kilns that burned hotter and cleaner than other charcoalers' kilns, and the making of charcoal fit for ritual herbalism. A kiln accident at seventeen left her scarred, and she has handled the fire with more care since. She became Zalmor's best student, and when he retired she took charge of the Northern Kiln at twenty-three.
 
 ### Present Standing
 
-Now twenty-eight winters old, Gulranah operates her kilns with renown throughout Amradad's trading districts. Her charcoal is sought by the realm's finest smiths for its purity and the metalsmiths for its control of heat. The herbalists—particularly the disciples of [Zúrathra's Fertility Rites]{.name data-type="lore/custom"}—prize her product for ceremonial fires. Yet success has cost her a measure of ease; the weight of reputation and the demands of quality work have drawn her into a solitary existence that outsiders sometimes mistake for arrogance.
+At twenty-eight winters, Gulranah is known for her kilns throughout Amradad's trading districts. The realm's best smiths seek her charcoal for its purity and for the steady heat it gives. The herbalists, and above all the disciples of [Zúrathra's Fertility Rites]{.name data-type="lore/custom"}, prize it for ceremonial fires. Her reputation and the demands of her work keep her much alone, and outsiders sometimes take her solitude for arrogance.
 
 ## Psyche
 
 ### Personality
 
-Gulranah is a woman of few words, her communication earned rather than lavish. In the presence of her craft, she becomes almost meditative—absorbed in the work with an intensity that borders on spiritual communion. Away from the kilns, she grows tense, restless, as though her purpose drains with each hour spent idle. She harbors no contempt for others, merely a difficulty in maintaining the social choreography most humans navigate instinctively. The charcoal masters respect her technical mastery, but few claim true friendship with her.
+Gulranah says little. At the kilns she is calm and wholly absorbed in the work. Away from them she grows tense and restless, and idle hours wear on her. She feels no contempt for others, but she finds the ordinary courtesies of company hard to keep up. The charcoal masters respect her skill, and few of them call her a friend.
 
-Gulranah keeps her word, and she will not trade quality for profit or safety for speed. That has made her enemies among those who want to use her talent to cut corners, and it has won her the loyalty of those who want the work done properly. When she does engage in conversation, her observations are sharp and often uncomfortably perceptive, as though her years of reading fire and ash have taught her to read souls as well.
+Gulranah keeps her word, and she will not trade quality for profit or safety for speed. That has made her enemies among those who want to use her talent to cut corners, and it has won her the loyalty of those who want the work done properly. When she does talk, her remarks are sharp and often uncomfortably perceptive.
 
 ### Motivation
 
-Gulranah seeks only to produce the finest charcoal the Kingdom has ever known—a legacy that will outlast her body and be remembered long after her name fades. She takes no pride in wealth, though her independence demands it, and no pride in reputation, though it naturally follows excellence. What drives her is the pursuit of perfection in her art, the knowledge that her kiln's smoke carries the essence of her discipline skyward.
+Gulranah wants to make the best charcoal the Kingdom has known, and to leave work that is remembered after her name is forgotten. She takes no pride in wealth, though she needs it to stay independent, nor in her reputation, though good work has brought it.
 
 ### Strengths
 
 Master Charcoaler
-: Produces charcoal of purity and consistency, commanding premium prices from smiths, alchemists, and ritualists across the kingdom
+: Makes charcoal of steady purity that smiths, alchemists and ritualists across the kingdom pay well for
 
 Fire Sense
-: Reads kilns with near-supernatural precision, intuitively understanding temperature, moisture, and burn progression through observation and experience
+: Judges a kiln's heat, moisture and the progress of its burn by eye, from long experience
 
 Physical Endurance
-: Can work grueling hours in extreme heat without fatigue, the result of disciplined conditioning
+: Works long hours in great heat without tiring, hardened by years at the kilns
 
 Integrity
-: Never compromises safety or quality regardless of economic pressure or personal sacrifice
+: Never trades safety or quality for money or for her own comfort
 
 Keen Perception
-: Observes details others miss, reading meaning in patterns of ash, behavior, and circumstance
+: Notices details others miss in ash, in behavior and in circumstance
 
 ### Weaknesses
 
 Extreme Reclusiveness
-: Retreats from social interaction for weeks or months, isolating herself to dangerous degrees and damaging vital business relationships
+: Retreats from social interaction for weeks or months, isolating herself to dangerous degrees and damaging the dealings her trade depends on
 
 Poor Communication
-: Struggles to articulate her knowledge or needs verbally; tends toward monosyllabic responses that frustrate potential allies and patrons
+: Struggles to put her knowledge or needs into words; answers in single words that frustrate would-be allies and patrons
 
 Inflexibility
 : Refuses to adapt methods even when alternatives might suit clients better; her way is the only way
 
 Emotional Detachment
-: Difficulty forming human connections; tends to view people as either useful or irrelevant to her work
+: Forms few human ties; tends to judge people as either useful or irrelevant to her work
 
 Vulnerability to Obsession
 : Once fixated on a problem or improvement, neglects all other aspects of life and work until resolution
@@ -518,24 +518,24 @@ Vulnerability to Obsession
 ### Patrons
 
 Master Zalmor Kharvan
-: Her retired mentor, now a wealthy merchant. Though he no longer practices the craft himself, he champions her work and occasionally contracts for specialty batches
+: Her retired mentor, now a wealthy merchant. Though he no longer practices the craft himself, he speaks for her work and now and then orders special batches
 
 The Herbalists of Amradad
 : Ritual herbalists of the town who have made her the exclusive supplier of ceremonial charcoal for fertility rites of [[affiliation-zurathra|Zúrathra]]
 
 A merchant house of the Kingdom
-: Commissions her finest work and pays handsomely to keep competitors deprived of her product
+: Commissions her finest work and pays well to keep her charcoal from its competitors
 
 ### Enemies
 
 [Rozhvan Durmand]{.name data-type="being/npc"} and the Ash-Brothers
-: A circle of male charcoalers who publicly declaim that women have no place in the trade and actively undermine her reputation with potential customers
+: A circle of male charcoalers who say in public that women have no place in the trade, and who work against her reputation with buyers
 
 A ring of gray-market traders
 : Smugglers who resent her refusal to supply them with specialized charcoal for alchemical purposes she considers unsavory.
 
 [Tormun Esharad]{.name data-type="being/npc"}
-: A rival charcoaler whose inferior product's lower price undercuts hers; he spreads rumors that her seclusion masks madness or curse
+: A rival charcoaler who undersells her with poorer charcoal; he spreads rumors that her seclusion hides madness or a curse
 
 ### Affiliations
 
@@ -560,5 +560,5 @@ Rozhvan's Rumor
 : Rozhvan Durmand tells the caravan quarter that her kilns are cursed. She asks a party to follow the rumor to its source and bring the source to her yard.
 
 :::secret {title="What the Game Master knows"}
-Gulranah wonders whether perfecting her craft might earn her a place in the cycles of [[lore-zurathradty|Zúrathra]]'s eternal fertility, so that her work feeds the world's growth beyond the material plane. She has told no one, and it is why she refuses any commission that would burn her charcoal to an end she judges profane.
+Gulranah wonders whether perfecting her craft might earn her a place in the cycles of [[lore-zurathradty|Zúrathra]]'s eternal fertility, so that her work feeds the world's growth beyond what can be seen. She has told no one, and it is why she refuses any commission that would burn her charcoal to an end she judges profane.
 :::
