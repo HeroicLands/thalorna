@@ -14,7 +14,7 @@ data:
   governance:
     model: meritocracy
     summary: >-
-      Not a church but an administration. Temples of the Raushou Sei are celestial post offices and their clergy are clerks; standing follows competence with forms, seals, precedent and the correct bureau. A weather petition is written, sealed, accompanied by tribute in coin and in kind, and burned at the censer, which is the act that files it. A petition filed to the wrong bureau is simply lost.
+      Not a church but an administration. Temples of the Raushou Sei are where petitions are received and sent on to the celestial bureaus, and their clergy are clerks; standing follows competence with forms, seals, precedent and the correct bureau. A weather petition is written, sealed, accompanied by tribute in coin and in kind, and burned at the censer, which is the act that files it. A petition filed to the wrong bureau is simply lost.
     ranks:
       - level: 0
         title: Struck from the Rolls

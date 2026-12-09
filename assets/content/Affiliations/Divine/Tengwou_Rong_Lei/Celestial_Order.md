@@ -15,7 +15,7 @@ data:
   governance:
     model: meritocracy
     summary: >-
-      Not a church but an administration. Temples are celestial post offices and their clergy are clerks; standing follows competence with forms, seals, precedent and the correct bureau, within the bounds the Tanchei caste sets on who may be trained at all. Petitions are written, sealed, accompanied by tribute in coin and in kind, and burned at the censer, which is the act that files them. A petition filed to the wrong bureau is simply lost.
+      Not a church but an administration. Temples are where petitions are received and sent on to the celestial bureaus, and their clergy are clerks; standing follows competence with forms, seals, precedent and the correct bureau, within the bounds the Tanchei caste sets on who may be trained at all. Petitions are written, sealed, accompanied by tribute in coin and in kind, and burned at the censer, which is the act that files them. A petition filed to the wrong bureau is simply lost.
     ranks:
       - level: 0
         title: Struck from the Rolls
@@ -134,7 +134,7 @@ A god's power derives not from inherent divinity but from the _authority of thei
 
 In this account, gods can be—and historically have been—**promoted, demoted, reassigned, and dismissed**. A mortal who accumulates sufficient spiritual credit through the moral ledger (see [[lore-ancstrwrshp|Ancestor Worship]]) and demonstrates administrative competence can, after death, be appointed to a divine post. Several of the current bureau overseers are believed to have been mortal in a previous cosmic cycle. Conversely, a god who fails in their duties—who allows their domain to fall into disorder—can be stripped of their office and reduced to a lesser spirit.
 
-The Tantsou do not pray to their gods. They **petition** them. A petition is a formal spiritual document, structured according to protocol, addressed to the correct bureau, stamped with the appropriate seals. The temple is not a church—it is a **celestial post office**. The priests are not pastors—they are **clerks** who know the correct forms.
+The Tantsou do not pray to their gods. They **petition** them. A petition is a formal spiritual document, structured according to protocol, addressed to the correct bureau, stamped with the appropriate seals. The temple is not a church—it is **where petitions are received and sent on to the celestial bureaus**. The priests are not pastors—they are **clerks** who know the correct forms.
 
 ---
 
