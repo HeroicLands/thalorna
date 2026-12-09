@@ -8454,7 +8454,7 @@ The roman inventory includes `j` and `J` for established place names such as Gar
 
 ## Overview
 
-Khelathi is the ancient and sacred tongue of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], the monumental empire spanning the southern reaches of the [[place-xerathia|Zerathia]] continent. For over three millennia, Khelathi has served as the language of state, ritual, and sacred knowledge—deeply intertwined with the religious and magical traditions that form the bedrock of Khelathi civilization. Even as vernacular speech has evolved, the written and ritual languages remain largely frozen in their classical forms, creating a diglossia between the formal religious register and the spoken dialects of common life.
+Khelathi is the ancient and sacred tongue of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], the monumental empire spanning the southern reaches of the [[place-xerathia|Zerathia]] continent. For over three millennia, Khelathi has been the language of state, ritual, and sacred knowledge, bound up with the religious and magical traditions on which Khelathi civilization rests. Even as vernacular speech has evolved, the written and ritual languages remain largely frozen in their classical forms, creating a diglossia between the formal religious register and the spoken dialects of common life.
 
 Khelathi is spoken by an estimated 8-12 million people across the Khelathi Empire and its trading colonies. It is also the liturgical tongue of several mystery cults and esoteric orders, giving it prestige and mystical authority far beyond its geographic boundaries.
 

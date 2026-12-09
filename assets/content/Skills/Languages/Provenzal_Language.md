@@ -7880,7 +7880,7 @@ Provenzal is marked by a high proportion of sonorant consonants and open vowel p
 
 **Gender:** Provenzal maintains two primary genders (masculine and feminine) marked through article and adjective agreement. Neuter nouns have been largely absorbed into one of the primary genders over centuries of change. The gender system is somewhat irregular, reflecting the language's mixed heritage.
 
-**Articles and Definiteness:** Provenzal employs a complex system of articles reflecting not just definiteness but also closeness to speaker (near/far/neutral distinctions). Some dialects employ four-way distinctions; others reduce this to two.
+**Articles and Definiteness:** Provenzal employs a complex system of articles that marks both definiteness and closeness to the speaker (near/far/neutral distinctions). Some dialects employ four-way distinctions; others reduce this to two.
 
 ## Everyday expressions
 

@@ -5439,7 +5439,7 @@ FROM name_shapes WHERE language = 'thalorna-note-skill-varokhlng' ORDER BY posit
 
 **Articles:** Varokhi employs free-standing articles (not enclitics as in Nordmal) that are somewhat variable in use, reflecting the language's flexibility. The distinction between definite and indefinite is present but not obligatory.
 
-**Derivational Morphology:** Varokhi employs productive derivational suffixes to create new words from roots, allowing speakers considerable freedom to coin new terms. This makes the language highly adaptive to new situations and technologies.
+**Derivational Morphology:** Varokhi employs productive derivational suffixes to create new words from roots, allowing speakers considerable freedom to coin new terms. This lets the language adapt easily to new situations and new tools.
 
 ## Script & Literacy
 

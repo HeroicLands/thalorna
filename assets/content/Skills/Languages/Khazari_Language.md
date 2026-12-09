@@ -13193,7 +13193,7 @@ Khazari is the language of the **[[lore-flkkhazar|Khazari]]** (known in human le
 
 To the human ear, Khazari sounds hard and percussive: short, consonant-heavy words that crack and resound like hammer-blows on stone. There are no long vowels and few flowing transitions. The language runs on sharp stops, rolled liquids and back fricatives that carry along a passage. A Khazari speaker sounds strong and commanding even when speaking softly.
 
-What makes the language strange to a human ear is not its sound but its build. A Khazari word is not a stem with endings glued on. It is a **skeleton of three consonants**, carrying the meaning, into which a **frame of vowels** is poured, carrying the grammar. The same three consonants yield the stone, the mason, the quarrying and the quarry, and a word never heard before is still readable from its skeleton. Where a human tongue makes a new word by hanging a piece on the end of an old one, Khazari makes it by pouring a different frame through the same skeleton.
+The language strikes a human ear as strange for its build, not its sound. A Khazari word is not a stem with endings glued on. It is a **skeleton of three consonants**, carrying the meaning, into which a **frame of vowels** is poured, carrying the grammar. The same three consonants yield the stone, the mason, the quarrying and the quarry, and a word never heard before is still readable from its skeleton. Where a human tongue makes a new word by hanging a piece on the end of an old one, Khazari makes it by pouring a different frame through the same skeleton.
 
 ## How Khazari sounds
 
@@ -13526,7 +13526,7 @@ Historical layers in Khazari:
 - **Classical layer** (the main body of Khazari tradition): The form preserved in genealogies, craft records, and ancestral epics
 - **Modern layer** (contemporary Khazari): Philosophical vocabulary reflecting Khazari concerns with craft, honor, and legacy
 
-The language has **absorbed minimal borrowings** from other tongues, for the reason the frames make plain: a Khazari who meets a foreign thing coins a skeleton for it rather than taking the foreign word, and the coinage is transparent to everyone at once. Khazari pride in linguistic purity is legendary, and it is cheaper for them than for anybody else.
+The language has **absorbed minimal borrowings** from other tongues, for the reason the frames make plain: a Khazari who meets a foreign thing coins a skeleton for it rather than taking the foreign word, and the coinage is transparent to everyone at once. Khazari pride in linguistic purity is well known, and it is cheaper for them than for anybody else.
 
 ## Regional Dialects
 

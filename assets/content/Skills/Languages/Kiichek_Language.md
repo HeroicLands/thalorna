@@ -4286,7 +4286,7 @@ _Ni ch'ul ti ts'omashal ha'kan_
 
 ## Related Languages
 
-Kì'ì'chek exists in **complete isolation** on Thalorna. No other language shares its grammatical structure, phonological inventory, or root vocabulary. Scholars debate whether this reflects genuine historical separation (a separate diaspora) or merely the vast age of both the language and the Kì'ìch'chik civilization.
+Kì'ì'chek exists in **complete isolation** on Thalorna. No other language shares its grammatical structure, phonological inventory, or root vocabulary. Scholars debate whether this reflects a historical separation (a separate diaspora) or merely the vast age of both the language and the Kì'ìch'chik civilization.
 
 Minimal borrowing occurs between Kì'ì'chek and other Thalorna languages. A few terms related to exotic Kì'ìch'chik goods have entered maritime pidgins (e.g., _ch'ishal_—the bitter bean drink), but Kì'ì'chek speakers pride themselves on linguistic purity.
 

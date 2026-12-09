@@ -6652,7 +6652,7 @@ Kalihari is often described as "musical" because pitch and rhythm are fundamenta
 
 ### Sentence Structure
 
-Kalihari employs **Verb-Subject-Object (VSO)** word order, unusual among world languages but reflecting a philosophy where action comes first, then the actor, then the acted-upon:
+Kalihari employs **Verb-Subject-Object (VSO)** word order, matching a philosophy in which action comes first, then the actor, then the acted-upon:
 
 _Ithavao Kulanei marivoal_
 : "Flows Kulanei the warm stone" (poetic: "Kulanei's warmth flows like stone")
@@ -6832,11 +6832,11 @@ Memorization does what writing does elsewhere. Vaarthari keeps a lineage, a pact
 
 In their private account, the Kaliharans trace their civilization to teachers they call Ithari, who came before them and departed long ago. They do not share that name or account at the ports. They do not claim the tongue from them. By their own account those people left no word of any kind behind them and were never heard to speak—what was received was understanding, not language—so Kalihari is held to be the islanders' own, enlarged over eighty centuries by everything they were given to name. No scholar outside the island can test any part of that account, and none has been permitted to try. What the foreign evidence supports is the isolation itself and nothing further.
 
-The language has **changed remarkably little in core structure** over recorded history, held in place by Kaliharan conservatism and reverence for ancestral knowledge. However, **vocabulary has evolved** with geography and trade:
+The language has **changed very little in core structure** over recorded history, held in place by Kaliharan conservatism and reverence for ancestral knowledge. However, **vocabulary has evolved** with geography and trade:
 
 - **Ancient layer** (the stratum Kaliharans date to the teaching): Core spirituality, cosmology, natural phenomena
 - **Classical layer** (the island's own development): Administrative, architectural, philosophical terms
-- **Modern layer** (port contact): Valtari borrowings, trade vocabulary, new technologies
+- **Modern layer** (port contact): Valtari borrowings, trade vocabulary, words for new tools and crafts
 
 Port Kalihari retains perhaps 70% of Interior Kalihari vocabulary; the remaining 30% is Valtari loanwords and simplified forms.
 
@@ -6871,7 +6871,7 @@ _Naoluvithei korivani_
 
 Kalihari is a **complete isolate** with no known relatives on Thalorna. Its isolation raises historical questions nobody can answer: what the islanders spoke before the record begins, and whether lost languages lie buried at sites no one has been allowed to dig. Scholars remain baffled, and have nothing to work from but the language itself.
 
-Linguistically, Kalihari shares **no demonstrable connection** to any other Thalorna language family. Phonologically, it is unique in its vowel emphasis and consonantal gentleness. Grammatically, its VSO word order is rare. Its deep antiquity and isolation make it invaluable to scholars of historical linguistics, who have no other example of anything like it.
+Linguistically, Kalihari shares **no demonstrable connection** to any other Thalorna language family. Phonologically, it is unique in its vowel emphasis and consonantal gentleness. Grammatically, its VSO word order is rare. Its deep antiquity and isolation give scholars of the history of languages an example they find nowhere else.
 
 ## Naming Traditions
 

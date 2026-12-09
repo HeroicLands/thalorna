@@ -3442,13 +3442,13 @@ sohl:
 
 Bizarian is a tongue of the [Helonik Family]{.name data-type="lore"}. Fluency measures the sophistication of expression in Bizarian, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
-The tongue of the [[affiliation-byzarianlg|Bizarian League]] and the crossroads trading emporia of the eastern frontier. Bizarian represents a linguistic synthesis born of geography and commerce—a grammatical foundation from [[skill-helonclng|Helonik Language]] layered with centuries of vocabulary, phonetic patterns, and structural innovations from the great trading networks that flow through [[place-byzariargn|Bizaria]]. It is the language of merchants, diplomats, and cosmopolitan traders; to speak Bizarian fluently is to be recognized as someone who understands the world beyond provincial borders.
+The tongue of the [[affiliation-byzarianlg|Bizarian League]] and the crossroads trading emporia of the eastern frontier. Bizarian is a product of geography and commerce: a grammatical foundation from [[skill-helonclng|Helonik Language]] layered with centuries of vocabulary, phonetic patterns, and structural innovations from the great trading networks that flow through [[place-byzariargn|Bizaria]]. It is the language of merchants, diplomats, and cosmopolitan traders; a fluent speaker is recognized as someone who knows the world beyond provincial borders.
 
 ## Overview
 
 Bizarian is the mongrel tongue of civilization's great intersection. To Helonik ears, it sounds vaguely familiar yet foreign—the grammar and basic vocabulary evoke home, but the sounds are harsher, the consonants more clipped, and the vowels often shortened into rapid, practical utterances. To eastern ears, it is a compromise language with enough of the eastern aesthetic to be comfortable, yet structured around principles they recognize as "western" enough to trust.
 
-The language reflects its mercantile character: it is pragmatic, efficient, and designed for speed of communication and precise specification of values, quantities, and terms. Yet it retains enough of Helonik's poetic potential that educated speakers and poets can still craft elaborate expressions. The result is a language that serves both the bazaar and the court.
+The language reflects its mercantile character: it is pragmatic and economical, made for speed of communication and for stating values, quantities, and terms precisely. Yet it retains enough of Helonik's poetic potential that educated speakers and poets can still craft elaborate expressions. It is a language of the bazaar and of the court alike.
 
 ## How Bizarian sounds
 
@@ -3657,7 +3657,7 @@ Helonik-rooted names
 : Preferred in old merchant dynasties and among the cultural elite. Used formally and in official contexts. Names drawn from the Helonik name tradition signal both Bizarian identity and Helonik learning. They close on `-on`, `-os`, `-ios` or `-es`.
 
 Eastern-influenced names
-: Common among families with eastern intermarriage and among those who have integrated into eastern trading networks; they signal cosmopolitan credentials and eastern connections. An eastern root takes a Helonik or Bizarian ending—`-ikos`, `-ikon`, `-ion`, `-eon`, `-is` for a man, `-ana`, `-éna`, `-éla`, `-ína`, `-ai`, `-éa` for a woman.
+: Common among families with eastern intermarriage and among those who have integrated into eastern trading networks; they mark the bearer as worldly and connected in the east. An eastern root takes a Helonik or Bizarian ending—`-ikos`, `-ikon`, `-ion`, `-eon`, `-is` for a man, `-ana`, `-éna`, `-éla`, `-ína`, `-ai`, `-éa` for a woman.
 
 Hybrid Bizarian names
 : Invented forms that synthesize Helonik and eastern elements, creating uniquely Bizarian identities, and the mark of Bizarian identity proper. A man's hybrid ending is `-áhr`, `-ash`, `-azur`, `-kar`, `-áz`, `-marzan`, `-in` or `-azul`; a woman's is `-íza`, `-éze`, `-ara`, `-éhran`, `-ánaz`, `-áze`, `-iásh`, `-ázira`, `-áhre` or `-ade`.

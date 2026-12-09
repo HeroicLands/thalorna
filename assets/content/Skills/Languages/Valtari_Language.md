@@ -5925,7 +5925,7 @@ Valtari is **rarely written**. When it is, speakers employ:
 Improvisational symbols
 : Abbreviated marks and hastily invented notation for quick transaction records
 
-There is **no standardized Valtari orthography**. A word like _kiromu_ might be written as _kiromu_, _kyromu_, _chiromu_, or _kiromou_ depending on the scribe's native language and knowledge. This orthographic chaos reflects Valtari's nature: a language of the moment, not preserved in books.
+There is **no standardized Valtari orthography**. A word like _kiromu_ might be written as _kiromu_, _kyromu_, _chiromu_, or _kiromou_ depending on the scribe's native language and knowledge. The disorder follows from what Valtari is: a language of the moment, not kept in books.
 
 Literacy in Valtari is minimal. Most dock workers cannot read or write the language; communication is **oral and gestural**. Even merchants, who may keep written records, often rely on translators or script-speakers from their native communities to handle documentation.
 
@@ -6016,7 +6016,7 @@ Valtari has **no descendants**—it does not natively reproduce itself. Children
 
 ### Valtari Names as Trade Names
 
-Valtari names are not birth names but rather **trade names**—professional identities adopted for commerce. A person operating in the maritime world may carry two names:
+Valtari names are **trade names**, not birth names: working names taken up for commerce. A person operating in the maritime world may carry two names:
 
 1. **Birth name** (in native language): Used at home, among family, in religious contexts
 2. **Valtari trade name**: Used on the docks, in business records, among colleagues

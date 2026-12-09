@@ -6475,7 +6475,7 @@ The roman repertoire includes `j` and `J` in its own given and clan names, inclu
 
 ## Overview
 
-Helonik is characterized by its flowing, musical quality—a language that rewards the ear and encourages elaborate periodic constructions. The rhythm and stress patterns make it naturally suited to dramatic recitation and poetic meter. Vowels are clear and often long; consonants, while distinct, rarely cluster in harsh ways. The language appears designed for contemplation and beauty of expression, reflecting the philosophical values of its speakers.
+Helonik is characterized by its flowing, musical quality—a language that rewards the ear and encourages elaborate periodic constructions. The rhythm and stress patterns make it naturally suited to dramatic recitation and poetic meter. Vowels are clear and often long; consonants, while distinct, rarely cluster in harsh ways. It lends itself to contemplation and beauty of expression, the things its speakers' philosophy prizes.
 
 ## How Helonik sounds
 
@@ -6547,7 +6547,7 @@ Articles
 Participial constructions
 : Helonik is famous for its flexible use of participles, allowing compact and elegant subordinate clauses
 
-The grammar reflects philosophical precision, and the language's flexibility supports the construction of elaborate, nested arguments.
+The grammar is precise enough for philosophy, and its flexibility lets a speaker build elaborate, nested arguments.
 
 ## Script and Literacy
 

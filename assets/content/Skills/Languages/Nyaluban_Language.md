@@ -7133,7 +7133,7 @@ The dictionary and cited constructions supply the words and grammar of a passage
 
 ### Drum Communication
 
-Nyáluban possesses a sophisticated system of long-distance communication through drum patterns that encode tonal and phonological information. The drum patterns follow the tonal melody of the language, permitting skilled drummers to transmit complex messages over distances of up to 10-20 kilometers. This system encodes:
+Nyáluban has a system of long-distance communication through drum patterns that encode tonal and phonological information. The drum patterns follow the tonal melody of the language, permitting skilled drummers to transmit complex messages over distances of up to 10-20 kilometers. This system encodes:
 
 - Personal names and titles
 - Clan affiliations
@@ -7352,7 +7352,7 @@ The historical record of Nyáluban is preserved almost entirely through oral tra
 
 ### Contact-Induced Change
 
-In the last 500 years, intensifying contact with neighboring peoples (particularly peoples speaking [[skill-okharclng|Okharik Language]] to the north) has introduced loanwords, particularly in the domains of trade, warfare, and new technologies. These loanwords are often phonetically adapted to fit Nyáluban phonotactic patterns.
+In the last 500 years, intensifying contact with neighboring peoples (particularly peoples speaking [[skill-okharclng|Okharik Language]] to the north) has introduced loanwords, particularly in the domains of trade, warfare, and new tools and crafts. These loanwords are often phonetically adapted to fit Nyáluban phonotactic patterns.
 
 ### Modern Dialect Variation
 
