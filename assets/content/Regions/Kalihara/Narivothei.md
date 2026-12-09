@@ -29,7 +29,7 @@ The lineage Narivothei holds the valley, the spring and the paths down to the De
 
 ## The Failing {#present}
 
-Two [Tenth-Year Walk]{.name data-type="lore/custom"}s ago the stone went dark. It stands by the spring as a smooth swelling gone bone-white and hard, and it can be told from across the valley. The spring still runs, but it runs muddier than it did, and after rain it runs brown. The kaan-vaar has performed the [Rite of Last Tending]{.name data-type="lore/custom"} over it as the custodians prescribe, and the stone has not changed. The village keeps its people and has lost its standing: the lineages round it reckon it poorer, and [[affiliation-councilisland|the Council]] has sent no custodian to answer the petition the Elder sent in the second year.
+Two [Tenth-Year Walk]{.name data-type="lore/custom"}s ago the stone died. It stands by the spring as a smooth swelling gone bone-white and hard, and it can be told from across the valley. The spring still runs, but it runs muddier than it did, and after rain it runs brown. The kaan-vaar has performed the [Rite of Last Tending]{.name data-type="lore/custom"} over it as the custodians prescribe, and the stone has not changed. The village keeps its people and has lost its standing: the lineages round it reckon it poorer, and [[affiliation-councilisland|the Council]] has sent no custodian to answer the petition the Elder sent in the second year.
 
 ## What Is Seen from It {#what-is-seen}
 
@@ -48,4 +48,4 @@ Narivothei lies a long day from the shore of the lake by forest paths that belon
 : the mountains above the valley
 
 [[place-reithovani|Reithovani]]
-: a coastal village whose stone has also gone dark
+: a coastal village whose stone has also gone white

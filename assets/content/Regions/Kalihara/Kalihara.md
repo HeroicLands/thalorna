@@ -29,7 +29,7 @@ data:
       - level: 3
         title: Ithakan
         description: >-
-          Keeper of the ancient structures, trained from childhood in maintenance rites whose purpose is no longer wholly understood. Every custodian stands here, of whichever of the faith's four ranks—kaan-sili, kaan-vaar, kaan-thari or silkan—and the order among them is the faith's own.
+          Keeper of the ancient structures, trained from childhood in tending rites whose purpose is no longer wholly understood. Every custodian stands here, of whichever of the faith's four ranks—kaan-sili, kaan-vaar, kaan-thari or silkan—and the order among them is the faith's own.
     offices:
       Speaker for the Island:
         description: >-
@@ -92,7 +92,7 @@ The record puts the departure some eighty centuries back: a disturbance, hurried
 
 ## Cosmology and Faith
 
-Ask the factor what the Kaliharans worship and he answers, correctly, that they do not. There are no gods on Kalihara, no deities who answer prayers, grant blessings or demand sacrifice, no doctrine of an afterlife and no reward or punishment beyond death. What there is instead is Thari-vaan, the Living Whole, and the three habits by which every Kaliharan takes part in it: the daily watching of some corner of the world, the tending of the garden, grove or shore that is one's own, and the exact keeping of inherited practice. The tradition note [[affiliation-tharivaan|Thari-vaan]] sets out the observances, the custodians' ranks and the liturgies in full.
+Ask the factor what the Kaliharans worship and he answers, correctly, that they do not. There are no gods on Kalihara, no deities who answer prayers, grant blessings or demand sacrifice, no doctrine of an afterlife and no reward or punishment beyond death. What there is instead is Thari-vaan, the Living Whole, and the three habits by which every Kaliharan takes part in it: the daily watching of some corner of the world, the tending of the garden, grove or shore that is one's own, and the exact keeping of inherited practice. The observances, the custodians' ranks and the liturgies are set out in full under [[affiliation-tharivaan|Thari-vaan]].
 
 The Kaliharans hold the connectedness of things to be observed fact and not doctrine, confirmed, as they count it, by nearly a hundred centuries of attention to one island: the canopy and the reef, the volcanic soil and the monsoon, the household and the birds in its gardens, the [[being-dsksft|Dusk Swift]] flocks among them, each part's health answering to every other's. The posture that follows is a reverence without worship, a respect for the world as it is with an obligation attached. Kaliharans do not pray; they observe. They do not make offerings; they tend.
 
@@ -110,9 +110,9 @@ Nothing can be cut from a structure, added to one or joined to one, and no struc
 
 Custodians credit some works with the island's favorable rainfall and difficult sea approaches.
 
-What is increasingly apparent, though the Kaliharans speak of it only in the most guarded terms, is that the structures are beginning to fail. Effects once reliable have become intermittent; installations that glowed steadily for centuries glow weakly or not at all. These are living structures faltering, still gray, still giving under the hand, doing their office badly rather than ceasing to be, and they are where all the custodians' anxiety sits, because a work going wrong gives no sign of how long it has. Everything wrong with it is in what it does; nothing is in what it is, and there is nothing whatever to inspect. A few structures have stopped outright without altering in any way, and many tending-stones and three of the wind-stones have gone bone-white and hard, the give gone out of them, one or two of those since opening cracks. A whitened structure is unmistakable at a glance and beyond question dead; nothing goes part white. None of this is wear or damage. The substance takes no harm from anything, and a work that has ended has ended of itself.
+What is increasingly apparent, though the Kaliharans speak of it only in the most guarded terms, is that the structures are beginning to fail. Effects once reliable have become intermittent; works that glowed steadily for centuries glow weakly or not at all. These are living structures faltering, still gray, still giving under the hand, doing their office badly rather than ceasing to be, and they are where all the custodians' anxiety sits, because a work going wrong gives no sign of how long it has. Everything wrong with it is in what it does; nothing is in what it is, and there is nothing whatever to inspect. A few structures have stopped outright without altering in any way, and many tending-stones and three of the wind-stones have gone bone-white and hard, the give gone out of them, one or two of those since opening cracks. A whitened structure is unmistakable at a glance and beyond question dead; nothing goes part white. None of this is wear or damage. The substance takes no harm from anything, and a work that has ended has ended of itself.
 
-The Ithakan perform their liturgies with growing urgency, and there are whispered accounts of structures that have ceased despite the custodians' best efforts. The Kaliharans have no understanding of what underlies the works; they know the procedures and not the principles. A liturgy that has kept a structure working for a hundred generations may one day simply stop working, and the Ithakan cannot repair what they do not understand. This slow failure is the most closely guarded secret of Kaliharan civilization. Custodians fear for the harvest and the island’s defenses, but cannot establish what follows from a particular failure. The Kaliharans have lived on the Ithari's legacy for eighty centuries, and what happens when it gives out is a question the Ithakan contemplate in silence, because they have no answer.
+The Ithakan perform their liturgies with growing urgency, and there are whispered accounts of structures that have ceased despite the custodians' best efforts. The Kaliharans have no understanding of what underlies the works; they know the procedures and not the principles. A structure tended by the same liturgy for as long as the record runs may one day stop, and the Ithakan cannot repair what they do not understand. How far the failure has gone is the most closely guarded secret of Kaliharan civilization. Custodians fear for the harvest and the island’s defenses, but cannot establish what follows from a particular failure. The Kaliharans have lived on the Ithari's legacy for eighty centuries, and what happens when it gives out is a question the Ithakan contemplate in silence, because they have no answer.
 
 :::
 
@@ -122,7 +122,7 @@ The [[lore-flksenali|Senali]] and later the [[lore-flkkhazar|Khazari]] sought se
 
 :::secret
 
-The Kaliharans place those visits after the teachers' departure. They hold that their civilization was complete and that the teachers' conduct on their island offered an example of tending what was theirs without expanding beyond it. This is their interpretation of their own record, not evidence of the teachers' intentions elsewhere. The island has not shared its account with either elder people.
+The Kaliharans place those visits after the teachers' departure. They hold that their civilization was complete and that the teachers' conduct on their island offered an example of tending what was theirs without expanding beyond it. The island has not shared its account with either elder people.
 
 :::
 

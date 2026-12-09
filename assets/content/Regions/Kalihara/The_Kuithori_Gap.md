@@ -20,7 +20,7 @@ The Kuithori Gap is the one place where [[place-klhrring|the Ring]] of [[place-k
 
 ## The Lineage and the Work
 
-The Kuithori hold the gorge from the lake's outlet to the foot of the Ring, and the road beside the river is theirs. At the head of the gap, where the river leaves the Bowl, an inherited work lies across the bed: a long, low swell of gray stone without a seam, over which the water slides smooth. The lake holds its level through [[lore-walksreckon|Deepwater]] and does not drain in the dry months, and the terraces on its shores neither drown nor dry; the custodians say the work is the reason. The custodians of [[place-mirthaan|Mirthaan]] tend it jointly with the Kuithori.
+The Kuithori hold the gorge from the lake's outlet to the foot of the Ring, and the road beside the river is theirs. At the head of the gap, where the river leaves the Bowl, an inherited work lies across the bed: a long, low swell of gray stone without a seam, over which the water slides smooth. Until the present rise, every account the Kuithori keep has the lake holding its level through [[lore-walksreckon|Deepwater]] and not draining in the dry months, with the terraces on its shores neither drowned nor dried; the custodians say the work is the reason. The custodians of [[place-mirthaan|Mirthaan]] tend it jointly with the Kuithori.
 
 The lake stands three hands above the Kuithori's marks, and the lowest terraces on its eastern shore are under water. The work at the head of the gap is as gray, and gives as much under the hand, as it does in the oldest account anyone has of it. The Kuithori argue among themselves about what that means, and the argument has not left the gap.
 

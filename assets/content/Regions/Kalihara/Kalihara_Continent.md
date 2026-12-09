@@ -66,7 +66,7 @@ Foreign merchants know [[affiliation-kalihara|Kalihara]] through its ports. The 
 
 The Kaliharans hold that Ithari ("Those Who Came Before") came to the island in the deepest prehistory, long before the Elder Races reached Thalorna; found scattered human bands living there; took them in; and taught them agriculture, medicine, governance, a vocabulary for all of it, and the understanding of the world as one living whole that everything Kaliharan has been built on since. Some eighty centuries ago, by their count, the Ithari departed, abruptly and for reasons the Kaliharans either do not know or do not share.
 
-The Kaliharans kept what they were given, and eighty centuries later they keep it still. That includes the [[affiliation-kalihara#the-ancient-structures|ancient structures]] standing across the interior, which they hold their teachers left, some of which continue to do their work in ways the Kaliharans themselves no longer wholly understand, and it includes [[affiliation-tharivaan|Thari-vaan]] ("The Living Whole"), a tradition with no gods, no prayers and no offerings, in which a person observes the world and tends the part of it that is his. The custodians of both, the [Ithakan]{.name data-type="affiliation/order"}, are the island's institutional heart. The polity note [[affiliation-kalihara|Kalihara]] carries the councils, the structures and the ports in detail.
+The Kaliharans kept what they were given, and eighty centuries later they keep it still. That includes the [[affiliation-kalihara#the-ancient-structures|ancient structures]] standing across the interior, which they hold their teachers left, some of which continue to do their work in ways the Kaliharans themselves no longer wholly understand, and it includes [[affiliation-tharivaan|Thari-vaan]] ("The Living Whole"), a tradition with no gods, no prayers and no offerings, in which a person observes the world and tends the part of it that is his. The custodians of both, the [Ithakan]{.name data-type="affiliation/order"}, are the island's institutional heart. The councils, the structures and the ports are set out in detail under [[affiliation-kalihara|Kalihara]].
 
 :::
 
@@ -78,7 +78,7 @@ The Senali had met the island's teachers before. The people the Senali call the 
 
 :::secret
 
-The islanders place the Senali visit after the teachers' departure and the Khazari visit later still. The teachers had left the island but were still in the world when the wayfarers came. The islanders' inherited account does not tell of the Senali meeting with them ([[lore-itharicntc|The Senali Meet the Earlier Strangers]]), and it does not establish a common origin for works elsewhere. The private records of [[lore-ithariarrv|The Coming of the Teachers]], [[lore-kaliharupl|The Raising of Kalihara]] and [[lore-itharidprt|The Departure of the Teachers]] give the account's dating limits.
+The islanders place the Senali visit after the teachers' departure and the Khazari visit later still. The teachers had left the island but were still in the world when the wayfarers came. The islanders' inherited account does not tell of the Senali meeting with them ([[lore-itharicntc|The Senali Meet the Earlier Strangers]]). The private records of [[lore-ithariarrv|The Coming of the Teachers]], [[lore-kaliharupl|The Raising of Kalihara]] and [[lore-itharidprt|The Departure of the Teachers]] give the account's dating limits.
 
 :::
 

@@ -25,7 +25,7 @@ Koathivai is the terrace town. It stands where the broadest of the eastern valle
 
 ## The Holding
 
-The lineage Koathivai holds the town, its granaries and the terraces round it, and its households have worked the same walls for thirty generations or more. A household's terrace is its own part of the [[affiliation-tharivaan|Whole]], and a wall is rebuilt by whoever it belongs to. The granaries are low stone halls roofed in thick thatch, one to a valley, and the Master of the Terraces counts what goes into them. Custodians come down from [[place-mirthaan|Mirthaan]] with the Master's word to tend the works the terraces depend on.
+The lineage Koathivai holds the town, its granaries and the terraces round it, and its households have worked the same walls for as long as the record runs. A household's terrace is its own part of the [[affiliation-tharivaan|Whole]], and a wall is rebuilt by whoever it belongs to. The granaries are low stone halls roofed in thick thatch, one to a valley, and the Master of the Terraces counts what goes into them. Custodians come down from [[place-mirthaan|Mirthaan]] with the Master's word to tend the works the terraces depend on.
 
 ## The Granaries and the Market {#what-the-town-lives-by}
 

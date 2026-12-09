@@ -44,7 +44,7 @@ Naoluvithei Avonithei is a 22-year-old woman who stands 5'3" tall with a light b
 
 **Age 22. Bondservant of the Ithorinu. Wants to say what she feels without being made to stop carrying water for it.**
 
-Naoluvithei Avonithei is a bondservant held in service to the lineage [Ithorinu]{.name data-type="affiliation/lineage"} at [[place-ithorianu|Ithorinu]], the lakeside town where the island's record of Council decisions is kept and recited. She carries water from the lake to the record hall, where the lineage's holders of record recite the decisions in turn, and she is in and out of the hall twenty times a day. She was born of the [Avonithei]{.name data-type="affiliation/lineage"} of the terraces and came into the Ithorinu's service as a girl. Her household calls her _Vethei_.
+Naoluvithei Avonithei is a bondservant held in service to the lineage [Ithorinu]{.name data-type="affiliation/lineage"} at [[place-ithorianu|Ithorinu]], the lakeside town where the island's record of Council decisions is kept and recited. She carries water from the lake to the record hall, where the lineage's holders of record recite the decisions in turn, and she is in and out of the hall twenty times a day. She was born of the [Avonithei]{.name data-type="affiliation/lineage"} of the terraces and came into the Ithorinu's service as a girl. Her household calls her _Vithei_.
 
 ## Background
 
