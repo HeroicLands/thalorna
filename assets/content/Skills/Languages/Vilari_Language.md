@@ -72,6 +72,10 @@ data:
       attaches: "replaces the final vowel"
       replaces: vowel
       examples: ["tamb- > tambandon"]
+    - form: "-za"
+      gloss: "the quality of being it: an abstract noun"
+      attaches: "added"
+      examples: ["varel- > varelza"]
     - form: "-andar"
       gloss: "doing it: the present participle"
       attaches: "replaces the final vowel"
@@ -237,6 +241,7 @@ data:
     - {form: "lorez-", sense: "to read aloud; to lecture", word: lorezathen, examples: [lorezos]}
     - {form: "loz-", sense: "to carry", word: lozethen, examples: [lozos]}
     - {form: "lus-", sense: "to protect; to stand before", word: lusathen, examples: [lusos]}
+    - {form: "malthos", sense: "a hill", word: malkothos, examples: [sirethalmalthos]}
     - {form: "marend-", sense: "learning; teaching", examples: [marendalon, marendos]}
     - {form: "nazd-", sense: "judgment; to decide", word: nazdathen, examples: [nazdos, nazdalon]}
     - {form: "nemb-", sense: "to fall", word: nembethen, examples: [nemborva]}
@@ -314,6 +319,7 @@ data:
       sense: "a book; a written thing"
       word: thilandon
       examples: [thilandthauras, thilandalon]
+    - {form: "thir-", sense: "hallowed; set apart", word: thirelos, examples: [thrima]}
     - form: "thizar-"
       sense: "a seal"
       word: thizaron
@@ -8640,7 +8646,7 @@ data:
       field: The state and its offices
       gloss: "the Republic"
       source: {kind: coined}
-      built: [kurthema, malon]
+      built: [kurthema, -alon]
 
     - form: "anklame tigandon"
       class: n n
@@ -11562,6 +11568,8 @@ Two habits of speech are never written. In ordinary talk a long vowel in an unst
 ### Suffixes
 
 Most new words are a stem and a suffix. An office is a verb stem with _-os_ (a man who does it) or _-a_ (a woman), and the office itself takes _-alon_: from _usathen_ (to set over) come _usos_, a prefect, and _usalon_, a prefecture. A suffix that opens on a vowel replaces the stem's last vowel.
+
+A quality takes _-za_, which makes the abstract noun of it, the quality of being it. The suffix is added to the stem of the word that names the quality: _varel-_ (true), the stem of _varelin_ (true), gives _varelza_, truth, the plain fact of a thing being true. Any stem that names a quality takes it the same way.
 
 ```sql
 SELECT '`' || form || '`' AS "Suffix", attaches AS "Stem", gloss AS "Makes", coalesce(nullif(array_to_string(list_transform(examples, e -> regexp_replace(e, '^(\S+) > ([^\s,;]+)', '_\1_ > _\2_')), ', '), ''), '—') AS "Example"
