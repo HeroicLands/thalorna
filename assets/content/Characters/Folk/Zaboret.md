@@ -42,4 +42,4 @@ Zaboret is a 45-year-old woman who stands 5'5" tall with a light build. She has 
 
 # Dossier {#dossier}
 
-Zaboret is mother to a timber-merchant, home in [[place-khelzuret|Khelzuret]]. She taught her daughter the language of trees before she taught her to read at all. The order of those two lessons tells most of what matters about this household's priorities.
+Zaboret is mother to a timber-merchant, home in [[place-khelzuret|Khelzuret]]. She taught her daughter the language of trees before she taught her to read at all.

@@ -42,4 +42,4 @@ Menlaha is a 32-year-old man who stands 5'10" tall with a medium build. He has e
 
 # Dossier {#dossier}
 
-Menlaha apprentices out of [[place-galezkara|Galezkara]], taken on so a master's technique survives past the age that will eventually take the master from the craft. The technique is the whole point of the arrangement, more than the apprentice's own advancement. What Menlaha learns now is what the craft itself will have left, once the master is gone.
+Menlaha apprentices out of [[place-galezkara|Galezkara]], taken on so a master's technique survives past the age that will eventually take the master from the craft. The technique is the whole point of the arrangement, more than the apprentice's own advancement.

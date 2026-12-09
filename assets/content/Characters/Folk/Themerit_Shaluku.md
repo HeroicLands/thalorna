@@ -42,4 +42,4 @@ Themerit Shaluku is a 47-year-old woman who stands 5'7" tall with a medium build
 
 # Dossier {#dossier}
 
-Themerit Shaluku is an aging widow and powerful patron, home in [[place-garanlaghet|Gar-Anlaghet]]. She sees in her protégée the ambitious mind she once carried herself. The patronage she extends is, in that sense, an argument she is still making on her own behalf.
+Themerit Shaluku is an aging widow and powerful patron, home in [[place-garanlaghet|Gar-Anlaghet]]. She sees in her protégée the ambitious mind she once carried herself. In backing her she is still arguing her own case.

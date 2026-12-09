@@ -42,4 +42,4 @@ Zabuia is a 35-year-old woman who stands 5'3" tall with a light build. She has t
 
 # Dossier {#dossier}
 
-Zabuia is a widow of [[place-amqelulegez|Amqelu-Legez]] whose case an advocate took on when nobody else would touch it. Her gratitude for that has proved useful to the advocate more than once since. What began as charity has become, in effect, an ongoing arrangement.
+Zabuia is a widow of [[place-amqelulegez|Amqelu-Legez]] whose case an advocate took on when nobody else would touch it. Her gratitude for that has proved useful to the advocate more than once since. What began as charity is now, in effect, an ongoing arrangement.

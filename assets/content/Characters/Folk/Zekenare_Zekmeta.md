@@ -42,4 +42,4 @@ Zekenare Zekmeta is a 48-year-old man who stands 5'6" tall with a light build. H
 
 # Dossier {#dossier}
 
-Zekenare Zekmeta is father to a smith, home in [[place-galezkara|Galezkara]], from a house that has worked the forge for three generations already. A fourth generation is expected, not merely hoped for. The house treats that expectation as settled fact rather than as an open question.
+Zekenare Zekmeta is father to a smith, home in [[place-galezkara|Galezkara]], from a house that has worked the forge for three generations already. A fourth generation is expected, not merely hoped for.

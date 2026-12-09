@@ -42,4 +42,4 @@ Lekhebu is a 39-year-old man who stands 6'3" tall with a massive build. He has d
 
 # Dossier {#dossier}
 
-Lekhebu deals in fine furnishings out of [[place-khelzuret|Khelzuret]], supplying the houses that want to be seen owning the best. Being seen with the goods matters to the clients as much as owning them does. Lekhebu's furnishings end up, consequently, in every house whose owner cares what is noticed.
+Lekhebu deals in fine furnishings out of [[place-khelzuret|Khelzuret]], supplying the houses that want to be seen owning the best. Being seen with the goods matters to the clients as much as owning them does.

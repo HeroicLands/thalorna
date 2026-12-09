@@ -42,4 +42,4 @@ Talet Akun'Rasheku is a 41-year-old man who stands 6'2" tall with a heavy build.
 
 # Dossier {#dossier}
 
-Talet Akun'Rasheku is father to an architect, home in [[place-galezkara|Galezkara]]. He taught his son to see a roof as sculpture rather than as mere shelter. The buildings his son raises now carry that lesson forward whether or not a viewer knows where it came from.
+Talet Akun'Rasheku is father to an architect, home in [[place-galezkara|Galezkara]]. He taught his son to see a roof as sculpture rather than as mere shelter. The buildings his son raises carry that lesson.

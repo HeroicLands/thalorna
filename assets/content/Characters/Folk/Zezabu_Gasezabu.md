@@ -42,4 +42,4 @@ Zezabu Gasezabu is a 40-year-old woman who stands 5'5" tall with a light build. 
 
 # Dossier {#dossier}
 
-Zezabu Gasezabu is a lady and scholar of [[place-galezkara|Galezkara]] who served the [[affiliation-empireakhlth|empire]] on diplomatic missions to neighboring realms. She raised a daughter to carry on the same work. The family's diplomatic record now spans two generations rather than one.
+Zezabu Gasezabu is a lady and scholar of [[place-galezkara|Galezkara]] who served the [[affiliation-empireakhlth|empire]] on diplomatic missions to neighboring realms. She raised a daughter to carry on the same work. Her daughter now serves as a diplomat as well.

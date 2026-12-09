@@ -42,4 +42,4 @@ Zefrethu Malu'Shegatu is a 38-year-old woman who stands 5'4" tall with a light b
 
 # Dossier {#dossier}
 
-Zefrethu Malu'Shegatu boats for the [[affiliation-zeghetnelgu|Zeghet'Nelgu]] out of [[place-galezkara|Galezkara]], continuing a family service that runs four generations deep. Not one boat in that service has been lost to the currents yet. The record stands as the family's whole argument for why the company keeps trusting it with the water.
+Zefrethu Malu'Shegatu boats for the [[affiliation-zeghetnelgu|Zeghet'Nelgu]] out of [[place-galezkara|Galezkara]], continuing a family service that runs four generations deep. Not one boat in that service has been lost to the currents yet. The family's whole claim to the company's continued trust with the water rests on that record.

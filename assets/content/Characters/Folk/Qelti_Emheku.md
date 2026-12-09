@@ -52,7 +52,7 @@ Qelti Emheku is a 43-year-old man who stands 6'6" tall with a massive build. He 
 
 # Dossier {#dossier}
 
-Qelti Emheku trades as a wealthy merchant lord out of [[place-galezkara|Galezkara]], with interests reaching into several trades at once. His name opens most doors in the capital before his business does. Anyone needing a door opened quickly learns whose name to mention first.
+Qelti Emheku trades as a wealthy merchant lord out of [[place-galezkara|Galezkara]], with interests reaching into several trades at once. His name opens most doors in the capital before his business does.
 
 His house holds the Halzi'a's seat of [[affiliation-selatgaulegr|The Selat of Gau-Legiru]], the garden coast, and he governs from [[place-gau|Gau]] the citrus orchards, olive groves and vineyards along the shore.
 

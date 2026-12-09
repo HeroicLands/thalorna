@@ -42,4 +42,4 @@ Latari is a 73-year-old man who stands 5'2" tall with a scant build. He has tawn
 
 # Dossier {#dossier}
 
-Latari is an ancient mentor, long retired, home in [[place-garanlaghet|Gar-Anlaghet]]. His teaching still shapes how his pupil handles every beast given into their care. Retirement ended his active work; it did not end his influence over how the work gets done.
+Latari is an ancient mentor, long retired, home in [[place-garanlaghet|Gar-Anlaghet]]. His teaching still shapes how his pupil handles every beast given into their care.

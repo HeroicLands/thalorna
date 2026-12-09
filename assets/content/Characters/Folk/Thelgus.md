@@ -42,4 +42,4 @@ Thelgus is a 32-year-old man who stands 5'8" tall with a light build. He has oli
 
 # Dossier {#dossier}
 
-Thelgus entertains out of [[place-galezkara|Galezkara]], and spreads rumors that a rival performer's music is tainted and the scars a mark of a curse. The rumors cost him nothing to spread and the rival something to deny. Anyone booking either performer hears both the music and the rumor before deciding.
+Thelgus entertains out of [[place-galezkara|Galezkara]], and spreads rumors that a rival performer's music is tainted and the scars a mark of a curse. The rumors cost him nothing to spread and the rival something to deny. The rumor reaches everyone booking either performer, along with the music, before they decide.
