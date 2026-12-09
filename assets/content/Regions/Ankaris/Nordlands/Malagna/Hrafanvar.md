@@ -29,6 +29,7 @@ data:
   seat: null
   range: [malagna]
   population: {actual: 70000}
+  territorial_population: {actual: null}
   economy: []
   lore: []
   parents: [kingdomlgn]
