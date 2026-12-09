@@ -42,4 +42,4 @@ Amqelimun is a 47-year-old woman who stands 5'9" tall with a medium build. She h
 
 # Dossier {#dossier}
 
-Amqelimun holds standing as a Zabet in [[place-amqelulegez|Amqelu-Legez]], and a distant kinship with the high priestess. Her family placed her at court for exactly that connection, and she has made use of it rather than let it go to waste. Anyone courting the high priestess's favor finds Amqelimun already standing between them.
+Amqelimun holds standing as a Zabet in [[place-amqelulegez|Amqelu-Legez]], and a distant kinship with the high priestess. Her family placed her at court for exactly that connection, and she uses it: she stands between the high priestess and those who court the priestess's favor.

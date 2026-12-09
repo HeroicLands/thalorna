@@ -54,7 +54,7 @@ She recognized the dexterity and creative instinct of the twelve-year-old [[bein
 
 ### Personality
 
-She is gruff, blunt and impatient, and she means very little of her rudeness. She values good work above every other thing, and she has no opinion about anything that cannot be forged, which she will tell you at length.
+She is gruff, blunt and impatient, and she means very little of her rudeness. She values good work above every other thing, and she has no opinion about anything that cannot be forged, and says so at length.
 
 ### Motivation
 

@@ -49,6 +49,6 @@ Imsazu is a 41-year-old woman who stands 5'8" tall with a medium build. She has 
 
 # Dossier {#dossier}
 
-Imsazu leads the design on one of the empire's great works, out of [[place-khelzuret|Khelzuret]]. The name on the plans is theirs, and the standing that follows rests entirely on what those plans deliver. Anyone judging the work is, whether they know it or not, judging Imsazu.
+Imsazu leads the design on one of the empire's great works, out of [[place-khelzuret|Khelzuret]]. The name on the plans is theirs, and the standing that follows rests entirely on what those plans deliver.
 
 The walled village of tomb-workers at [[place-zelqar|Zel-Qar]] cuts and builds to these designs, and the design office keeps a house there for the building season.

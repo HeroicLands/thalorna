@@ -423,7 +423,7 @@ Pathavik is a middle-sized man of 53, 5' 7", with tanned skin, gray hair and bro
 
 ### The Road-Book
 
-Pathavik chairs the Roads Committee of the [[affiliation-assmblycmpct|Assembly of the Compact]], the maintainer of the caravan infrastructure the Compact holds in common and the arbiter of the road-tax disputes between its seats. He rose from the caravan trade, where he learned to judge a road by its axles.
+Pathavik chairs the Roads Committee of the [[affiliation-assmblycmpct|Assembly of the Compact]], which keeps up the caravan roads and wells the Compact holds in common and settles the road-tax disputes between its seats. He rose from the caravan trade, where he learned to judge a road by its axles.
 
 ### The Present
 

@@ -42,4 +42,4 @@ Qelleret is a 50-year-old woman who stands 6'2" tall with a heavy build. She has
 
 # Dossier {#dossier}
 
-Qelleret was dismissed from service in [[place-garanlaghet|Gar-Anlaghet]] for sloppiness and dangerous corner-cutting. The dismissal has not changed the view that the standards themselves were the real problem. Anyone hiring Qelleret now hears that argument before the work even starts.
+Qelleret was dismissed from service in [[place-garanlaghet|Gar-Anlaghet]] for sloppiness and dangerous corner-cutting. She still holds that the standards themselves were the real problem, and she tells every new employer so before the work starts.

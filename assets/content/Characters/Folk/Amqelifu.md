@@ -42,4 +42,4 @@ Amqelifu is a 40-year-old woman who stands 5'5" tall with a light build. She has
 
 # Dossier {#dossier}
 
-Amqelifu works the kitchens of a noble household in [[place-amqelulegez|Amqelu-Legez]], and takes outside commissions reordering other great houses besides. The extra work has not bought her the promotion she wants, and the steward withholding it knows exactly how she feels about it. Anyone hiring her for the outside work gets competence, and an earful about her employer if the subject comes up.
+Amqelifu works the kitchens of a noble household in [[place-amqelulegez|Amqelu-Legez]], and takes outside commissions reordering other great houses besides. The extra work has not bought her the promotion she wants, and the steward withholding it knows exactly how she feels about it. She does the outside work competently, and gives the houses that hire her an earful about her employer if the subject comes up.

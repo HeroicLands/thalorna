@@ -42,4 +42,4 @@ Ahmetega Zekar is a 38-year-old man who stands 6'4" tall with a heavy build. He 
 
 # Dossier {#dossier}
 
-Ahmetega Zekar holds a commission in the river fleet out of [[place-galezkara|Galezkara]], and his service is a matter of record rather than of reputation. He has the decorations to prove the record and the opinions that come of having earned them. Anyone seeking the fleet's ear finds him willing to give it and disinclined to soften what he says.
+Ahmetega Zekar holds a commission in the river fleet out of [[place-galezkara|Galezkara]], and his service is a matter of record rather than of reputation. He has the decorations to prove the record and the opinions that come of having earned them. He listens to anyone who wants the fleet's ear, and does not soften what he says back.

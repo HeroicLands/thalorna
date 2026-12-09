@@ -42,4 +42,4 @@ Lekhebur is a 39-year-old woman who stands 6'3" tall with a heavy build. She has
 
 # Dossier {#dossier}
 
-Lekhebur is a noble of [[place-galezkara|Galezkara]] whose arrangements are widely suspected and nowhere written down. Suspicion alone has never been enough to produce a document naming what is suspected. Anyone trying to prove the arrangements finds exactly what everyone else has found: nothing on paper.
+Lekhebur is a noble of [[place-galezkara|Galezkara]] whose arrangements are widely suspected and nowhere written down. Every attempt to prove them has found nothing on paper.

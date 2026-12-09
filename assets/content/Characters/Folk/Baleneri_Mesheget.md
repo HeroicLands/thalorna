@@ -42,4 +42,4 @@ Baleneri Mesheget is a 32-year-old man who stands 5'9" tall with a medium build.
 
 # Dossier {#dossier}
 
-Baleneri Mesheget is a noble of considerable wealth, home in [[place-anlaghzetun|Anlagh-Zetun]]. The patronage this wealth buys is sought after, and the conditions attached to it are not light. Anyone accepting that patronage learns the conditions before they learn much else.
+Baleneri Mesheget is a noble of considerable wealth, home in [[place-anlaghzetun|Anlagh-Zetun]]. The patronage this wealth buys is sought after, and its conditions are heavy and are set out before anything else.

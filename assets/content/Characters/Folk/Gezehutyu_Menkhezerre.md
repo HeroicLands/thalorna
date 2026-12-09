@@ -42,4 +42,4 @@ Gezehutyu Menkhezerre is a 29-year-old man who stands 5'7" tall with a light bui
 
 # Dossier {#dossier}
 
-Gezehutyu Menkhezerre administers at the middle rank out of [[place-galezkara|Galezkara]], diligently and without complaint. The diligence is real; so is the ceiling above it, which promotion will not lift. Anyone needing something done reliably, rather than brilliantly, knows where to send it.
+Gezehutyu Menkhezerre administers at the middle rank out of [[place-galezkara|Galezkara]], diligently and without complaint. The diligence is real; so is the ceiling above it, which promotion will not lift. Work that must be done reliably, rather than brilliantly, is sent to him.

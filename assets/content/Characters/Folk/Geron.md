@@ -42,4 +42,4 @@ Geron is a 42-year-old man who stands 5'7" tall with a light build. He has dark 
 
 # Dossier {#dossier}
 
-Geron practices alchemy out of [[place-galezkara|Galezkara]], and treats independent practitioners as rivals to be opposed on principle. Women working outside male supervision draw a particular hostility, more than independent practice from men does. Anyone studying alchemy near Geron learns which arrangements will be tolerated and which will not.
+Geron practices alchemy out of [[place-galezkara|Galezkara]], and treats independent practitioners as rivals to be opposed on principle. He keeps his sharpest hostility for women who work outside male supervision.

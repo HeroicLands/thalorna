@@ -42,4 +42,4 @@ Methisi is a 36-year-old man who stands 5'6" tall with a medium build. He has ta
 
 # Dossier {#dossier}
 
-Methisi stands as an enemy of the auditors out of [[place-khelzuret|Khelzuret]], and holds a quiet bounty for it. Nobody willing to collect that bounty openly has yet come forward. The quiet is doing as much work as the bounty itself.
+Methisi is an enemy of the auditors out of [[place-khelzuret|Khelzuret]], and holds a quiet bounty for it. Nobody willing to collect that bounty openly has yet come forward.

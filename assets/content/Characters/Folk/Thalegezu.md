@@ -42,4 +42,4 @@ Thalegezu is a 67-year-old man who stands 5'9" tall with a medium build. He has 
 
 # Dossier {#dossier}
 
-Thalegezu scribes out of [[place-garanlaghet|Gar-Anlaghet]], elderly and meticulous in equal measure. He is the last man in the bureau who remembers how the older filings were arranged. When that memory goes, the bureau loses a reference nothing else currently holds.
+Thalegezu is an elderly and meticulous scribe out of [[place-garanlaghet|Gar-Anlaghet]]. He is the last man in the bureau who remembers how the older filings were arranged, and no other reference in the bureau holds that arrangement.

@@ -42,7 +42,7 @@ K'ankul Ne'ok is a 58-year-old woman who stands 5'2" tall and is of light build.
 
 # Dossier {#dossier}
 
-K'ankul Ne'ok is a priest of the fortress-temple at [[place-qapteltzakl2|Q'aptel Tsa'kul]], the seat of the border realm. The temple-fortresses sell passage itself: guides, provisions, and the priests' blessing. They hoard dried foods that survive the journey, cloths that protect against the toxic miasmas, and consecrated amulets. All potable water is carried in or dug from deep wells, since the one lake, a mineral-laden sheet in the north, is undrinkable. Most of those who travel here are bound for the wastes by oath or doom, and the priests mostly ensure that the proper offerings are made before they leave.
+K'ankul Ne'ok is a priest of the fortress-temple at [[place-qapteltzakl2|Q'aptel Tsa'kul]], the seat of the border realm. The temple-fortresses sell passage itself: guides, provisions, and the priests' blessing. They hoard dried foods that survive the journey, cloths that protect against the toxic miasmas, and consecrated amulets. All potable water is carried in or dug from deep wells, since the one lake, a mineral-laden sheet in the north, is undrinkable. Most of those who travel here are bound for the wastes by oath or doom, and the priests mostly see that the proper offerings are made before they leave.
 
 Her priesthood is intensely focused on two deities: [[lore-puqilchaqundty|P'uqil Ch'akun]], who commands the weather and the fury of storms, and [[lore-tzuqilixbaldty|Ts'uqil Ish'bal]], mistress of death. Blood flows freely on the altars in the hope of safe passage through what lies beyond.
 

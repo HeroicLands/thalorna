@@ -42,4 +42,4 @@ Gezebari is a 41-year-old woman who stands 5'3" tall with a scant build. She has
 
 # Dossier {#dossier}
 
-Gezebari trades in fine goods out of [[place-khelzuret|Khelzuret]], moving caravans of what the capital's great houses want and cannot otherwise get. The houses that want what only this merchant-prince can supply pay the price asked rather than go without. Anyone needing a rare good delivered to the capital eventually comes to Gezebari's door.
+Gezebari trades in fine goods out of [[place-khelzuret|Khelzuret]], moving caravans of what the capital's great houses want and cannot otherwise get. The houses that want what only this merchant-prince can supply pay the price asked rather than go without.

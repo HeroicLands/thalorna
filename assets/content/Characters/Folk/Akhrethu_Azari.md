@@ -42,4 +42,4 @@ Akhrethu Azari is a 49-year-old man who stands 5'5" tall with a light build. He 
 
 # Dossier {#dossier}
 
-Akhrethu Azari hunts with the [[affiliation-zeghetnelgu|Zeghet'Nelgu]] out of [[place-galezkara|Galezkara]], and the kills bear the skill out. The confidence runs a little ahead of the skill, all the same. Anyone hunting alongside them learns to watch for the gap between what they can do and what they believe they can do.
+Akhrethu Azari hunts with the [[affiliation-zeghetnelgu|Zeghet'Nelgu]] out of [[place-galezkara|Galezkara]], and the kills bear the skill out. The confidence runs a little ahead of the skill, all the same.

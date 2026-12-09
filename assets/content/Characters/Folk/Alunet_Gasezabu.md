@@ -42,4 +42,4 @@ Alunet Gasezabu is a 40-year-old man who stands 6'2" tall with a heavy build. He
 
 # Dossier {#dossier}
 
-Alunet Gasezabu was a lord of [[place-galezkara|Galezkara]], dead some years now. His line did not end with him: it has produced generations of administrators, generals and patrons of the arts who still answer for the name. Anyone establishing a family's credentials in the capital eventually traces them back to him.
+Alunet Gasezabu was a lord of [[place-galezkara|Galezkara]], dead some years now. His line did not end with him: it has produced generations of administrators, generals and patrons of the arts who still answer for the name, and the family's standing in the capital traces back to him.

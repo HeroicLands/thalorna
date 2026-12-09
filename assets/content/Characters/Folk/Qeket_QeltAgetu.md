@@ -42,4 +42,4 @@ Qeket Qelt'Agetu is a 41-year-old woman who stands 5'8" tall with a medium build
 
 # Dossier {#dossier}
 
-Qeket Qelt'Agetu is an elder noblewoman of [[place-galezkara|Galezkara]], whose memory of who owes what to whom outlasts the written records. It is also better organized than the records, which she will say plainly if asked. Anyone settling an old debt in the capital checks her memory before they check the ledger.
+Qeket Qelt'Agetu is an elder noblewoman of [[place-galezkara|Galezkara]], whose memory of who owes what to whom outlasts the written records. It is also better organized than the records, which she says plainly if asked, and an old debt in the capital is checked against her memory before the ledger.

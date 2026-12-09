@@ -42,4 +42,4 @@ Vraldmil Braldaruk is a 23-year-old man who stands 5'11" tall with a heavy build
 
 # Dossier {#dossier}
 
-Vraldmil Braldaruk is a wealthy noble with an appreciation for fine art and textiles who has commissioned tapestries from [[being-glrvrnstrmrt|Glirvrinna Snarvumak]]. He has commissioned multiple tapestries from Glirvrinna.
+Vraldmil Braldaruk is a wealthy noble with an appreciation for fine art and textiles who has commissioned several tapestries from [[being-glrvrnstrmrt|Glirvrinna Snarvumak]].

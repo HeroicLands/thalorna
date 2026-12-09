@@ -42,6 +42,6 @@ Kralmil the Miser is a man who stands 5'11" tall with a heavy build. He has pale
 
 # Dossier {#dossier}
 
-Kralmil the Miser is a lord who has built his power on controlling trade through his territory. He views [[being-glrvsldslvrhnd|Glurvselda Silverhand]]'s alternative trade routes as an existential threat to his wealth.
+Kralmil the Miser is a lord who has built his power on controlling trade through his territory. He fears that [[being-glrvsldslvrhnd|Glurvselda Silverhand]]'s alternative trade routes could ruin him.
 
 Kralmil the Miser is a figure of the songs of the [[doc-heroessgrd|Heroes of Asguard]].

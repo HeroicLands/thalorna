@@ -42,4 +42,4 @@ Qeltiri is a 43-year-old woman who stands 5'7" tall with a light build. She has 
 
 # Dossier {#dossier}
 
-Qeltiri holds influence at court in [[place-amqelulegez|Amqelu-Legez]] without holding any office to explain it. The pronouncements made under that influence serve local interests more often than they serve the goddess's truth. Anyone citing Qeltiri as a religious authority should check whose interest is actually being served.
+Qeltiri holds influence at court in [[place-amqelulegez|Amqelu-Legez]] without holding any office to explain it. The pronouncements made under that influence serve local interests more often than they serve the goddess's truth.

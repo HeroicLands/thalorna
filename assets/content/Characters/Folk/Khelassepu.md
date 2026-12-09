@@ -42,4 +42,4 @@ Khelassepu is a 46-year-old woman who stands 5'9" tall with a medium build. She 
 
 # Dossier {#dossier}
 
-Khelassepu holds the posts of Senior Accountant and Principal Auditor out of [[place-khelzuret|Khelzuret]]. Her own right hand did the work that exposed a great deal of what the audit found, and her position shielded her while it was done. Anyone she has audited since has reason to wonder what else that right hand is looking at.
+Khelassepu holds the posts of Senior Accountant and Principal Auditor out of [[place-khelzuret|Khelzuret]]. Her own right hand did the work that exposed a great deal of what the audit found, and her position shielded her while it was done. Those she has audited since cannot know what else that right hand is looking at.

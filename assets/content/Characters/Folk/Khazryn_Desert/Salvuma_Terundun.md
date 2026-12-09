@@ -56,7 +56,7 @@ She wants the pans worked and the gates closed against anyone the house has not 
 
 ### Strengths
 
-She knows the crust, the gates and the buried channels, and no merchant can tell her where a camel will bear. The prince trusts her with the oasis's water.
+She knows the crust, the gates and the buried channels, and judges better than any merchant where a camel will bear. The prince trusts her with the oasis's water.
 
 ### Weaknesses
 
