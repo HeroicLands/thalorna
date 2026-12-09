@@ -5,8 +5,9 @@
 
 /**
  * The common-word guard: a `common: true` glossary word that an italic span of
- * prose shows, alone, marked up or within a phrase, is a warning, and roman
- * use, uncommon words, verse, titles of works and literature pass.
+ * prose shows, alone or marked up, is a warning, and roman use, uncommon words,
+ * italic phrases, titles, foreign-language spans, cited words, verse and
+ * literature pass.
  * It reads the content index, and its command line exits 1 without one.
  */
 
@@ -15,7 +16,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import test from "node:test";
-import { check, forms, main } from "./glossary-roman.mjs";
+import { check, forms, isCited, main } from "./glossary-roman.mjs";
 import { culture, indexed, language, note, tree } from "./glossary-fixture.mjs";
 import { CONTENT_DIR } from "./note-index.mjs";
 
@@ -106,17 +107,37 @@ test("a common word's declared plural is reported, from its dictionary word or i
     assert.match(findings[1].message, /"gydjur".*\(gudja\)/);
 });
 
-test("a common word inside a longer italic phrase is reported, and the phrase in roman passes", () => {
-    const findings = findingsOf(
-        "- _Hear the jarl:_ she speaks.\n- _Confront the Jarl._ He waits.\n- Hear the jarl: she speaks.",
+test("an italic phrase, title or foreign-language span that holds a common word passes", () => {
+    assert.equal(
+        findingsOf(
+            "- _Hear the jarl:_ she speaks.\n- _Confront the Jarl._ He waits.\n" +
+                "- _Rong jarl_ and _The Jarl's Office_ and _Zik jarl bep_.",
+        ).length,
+        0,
     );
+    assert.equal(findingsOf("Hear the jarl: she speaks.").length, 0);
+});
+
+test("a single italic word is a warning beside punctuation and in its plural", () => {
+    const findings = findingsOf("_Jarl._ and _jarls,_ and _jarl's_ and *jarl*:");
     assert.deepEqual(
-        findings.map((f) => [f.line, f.column, f.message.match(/^"([^"]+)"/)[1]]),
-        [
-            [9, 3, "jarl"],
-            [10, 3, "Jarl"],
-        ],
+        findings.map((f) => f.column),
+        [1, 13, 26, 39],
     );
+});
+
+test("a cited word passes by its form: a hyphenated morpheme or a word named as a word", () => {
+    assert.equal(
+        findingsOf(
+            "The name is _thurs-_, a giant, and _-jarl_, a lord. They refuse the word _jarl_; " +
+                "the ending _jarls_ differs, as in _jarl_, such as _jarl_ or, for example, _jarl_.",
+        ).length,
+        0,
+    );
+    assert.equal(findingsOf("The Ten speak of _jarl_ and the word jarl.").length, 1);
+    assert.equal(isCited("-blet", "and "), true);
+    assert.equal(isCited("blet", "the word "), true);
+    assert.equal(isCited("blet", "and "), false);
 });
 
 test("a marked-up italic word is read as it renders, and the same markup in roman passes", () => {

@@ -9,12 +9,17 @@
  * A culture's common words, its glossary entries marked `common: true`, are set
  * in roman wherever they appear. The guard collects every such entry from the
  * notes' `data.glossary` and reports each such word, or an inflection of it,
- * that an italic span of a note's prose shows a reader: the word with `s`, `es`,
+ * that an italic span of a note's prose consists of: the word with `s`, `es`,
  * `'s`, or `ies` for a final `y`, and the word's own plural with `'s` (its
  * dictionary word's `plural`, else its language's `data.grammar.plural` rule).
- * A span is read as it renders: a link or a `[…]{…}` span shows its label, and
- * a term matches as whole words anywhere in the span, beside punctuation or
- * other words. Verse (`.verse` divs and inline `[…]{.verse}` quotations), the
+ * A span is read as it renders: a link or a `[…]{…}` span shows its label. Only
+ * a span that shows exactly one common word, beside at most punctuation, is a
+ * finding. A span with other words is a phrase, a title or a foreign-language
+ * quotation, and italics are right for it. A span that cites a word as a word
+ * is not a finding either; it is recognised by its form, never by a list of
+ * words: a morpheme written with a hyphen at its edge (`-blet`, `thurs-`), or a
+ * span that follows a phrase naming the word as a word (`the word`, `the
+ * ending`, `as in`, `such as`, `for example`). Verse (`.verse` divs and inline `[…]{.verse}` quotations), the
  * titles of works (`[…]{.name data-type="lore/literature"}`), notes of
  * `subType: literature`, code and frontmatter are not read. The entries and the
  * notes to read come from the content index; the italic spans are the only thing
@@ -47,6 +52,14 @@ const ITALIC = /(?<![\w*_\\])([*_])(?![\s*_])([^*_\n]+?)(?<![\s\\])\1(?![\w*_])/
 
 /** A word as a reader sees it: letters and digits, joined by apostrophes or hyphens. */
 const WORD = /[\p{L}\p{M}\p{N}]+(?:['’-][\p{L}\p{M}\p{N}]+)*/gu;
+
+/**
+ * The words before an italic span that mark it as a word cited as a word: the
+ * text before the span ends with one of these, then at most a colon, comma,
+ * bracket or quotation mark.
+ */
+const CITING =
+    /\b(?:the\s+(?:word|words|term|terms|name|names|ending|endings|suffix|prefix|stem|root|form|forms|particle|morpheme)|as\s+in|such\s+as|for\s+example|e\.g\.)[\s:,(“"']*$/iu;
 
 /** Lowercase NFC, the key every form and every candidate is compared under. */
 const key = (text) => text.normalize("NFC").toLowerCase().replace(/\s+/g, " ");
@@ -149,7 +162,20 @@ export function termsIn(text, common) {
 }
 
 /**
- * Italic uses of the common words in one note's text.
+ * Whether an italic span cites a word as a word: a morpheme written with a
+ * hyphen at either edge, or a span that follows a phrase naming a word.
+ *
+ * @param {string} shown The span as a reader sees it.
+ * @param {string} before The line's text before the span.
+ * @returns {boolean}
+ */
+export function isCited(shown, before) {
+    return /^\s*-|-\s*$/.test(shown.replace(/[\s.,;:!?)"”’']+$/u, "")) || CITING.test(before);
+}
+
+/**
+ * Italic uses of the common words in one note's text: each span that shows
+ * exactly one common word and is not a cited word.
  *
  * @param {string} raw The note's text.
  * @param {Map<string, string>} common From {@link commonForms}.
@@ -159,8 +185,13 @@ export function italicUses(raw, common) {
     const found = [];
     for (const { line, text } of proseLines(raw, { skipVerse: true })) {
         for (const m of text.matchAll(ITALIC)) {
-            for (const { word, entry } of termsIn(visibleText(m[2]), common))
-                found.push({ line, column: m.index + 1, word, entry });
+            const shown = visibleText(m[2]);
+            const terms = termsIn(shown, common);
+            if (terms.length !== 1) continue;
+            const { word, entry } = terms[0];
+            if ((shown.match(WORD) ?? []).length !== word.split(" ").length) continue;
+            if (isCited(shown, text.slice(0, m.index))) continue;
+            found.push({ line, column: m.index + 1, word, entry });
         }
     }
     return found;
