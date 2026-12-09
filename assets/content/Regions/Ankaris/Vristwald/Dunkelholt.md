@@ -26,17 +26,17 @@ North of the Vilérian passes [[lore-legionsroad|the Legions' Road]] drops off t
 
 ## The Guesthouse
 
-For some winters the post has been a guesthouse. The gatehouse and the old barracks range are roofed again in bark and turf, a plank-and-rope span crosses the four piers, and a lamp burns in the window facing the road from dusk. A traveler coming down off the passes in bad weather finds smoke, a fire, a stable and dry beds a day short of anywhere else. The keeper is a man of [[place-vandgrund|Vandgrund]], and he charges in aurions or in furs and does not haggle.
+For some winters the post has been a guesthouse. The gatehouse and the old barracks range are roofed again in bark and turf, a plank-and-rope span crosses the four piers, and a lamp burns in the window facing the road from dusk. A traveler coming down off the passes in bad weather finds smoke, a fire, a stable and dry beds a day short of anywhere else. The keeper is a man of [[place-vandgrund|Vandgrund]], and he charges in [[lore-vylrncrncy|Vilérian coin]] or in furs and does not haggle.
 
 The guest rooms are the barracks loft, eight beds up a stair from the dining room. The gatehouse bars are on the outside of the guest doors, and new iron hasps hold the shutters fastened from outside; the house says this is against the wind off the highland.
 
-:::secret {title="The bars and the hasps"}
+:::secret
 The bars and hasps keep guests in. The wind off the highland is real, and it is not what they are for.
 :::
 
 A stream runs through the yard in a stone channel the legions cut, past the stable and under the woodshed, where an iron grate in the floor drains the yard and water runs loud beneath it. An icehouse is dug into the bank behind the stable. The woodshed holds firewood, and a stack of planks and coils of rope enough to lay the span again.
 
-:::secret {title="The woodshed grate"}
+:::secret
 The grate is the head of the legions' sally passage, the one way into the cellars that the stair does not guard.
 
 The planks and rope are kept because the keeper cuts the span behind every party his kin send him, as soon as it has crossed, and the span stays down until that party has gone down the cellar stair. Then he lays it again, alone and by daylight, working out from the inn bank over two days; the goods go south over it, and the next party comes north over it. Whoever holds the woodshed holds the crossing. A party with the planks and rope can lay the span itself in a long day of daylight work, and a fire in the woodshed leaves the house and everyone in it on the inn bank until new timber is cut and dressed.
@@ -59,7 +59,7 @@ By the Legions' Road from the passes, two days north of the last farms of Vandgr
 
 ## The Present {#present}
 
-The guesthouse takes in every party that comes down off the passes in bad weather: a fire, a stable and dry beds in the barracks loft, a lamp lit in the window facing the road from dusk, and a keeper from Vandgrund who charges in aurions or furs and does not haggle. Vandgrund's pass guides send their parties to it as the only roof on the road. The villages of Vandstein keep their talk of a hrag on the old road, the Shaman of Thrastein tells her people not to cross the gorge after dark, and the Blackpine Wolves turn back at the river and blame the house for two of their own. Travelers who have stayed praise the fire and the venison.
+The guesthouse takes in every party that comes down off the passes in bad weather: a fire, a stable and dry beds in the barracks loft, a lamp lit in the window facing the road from dusk, and a keeper from Vandgrund who charges in Vilérian coin or furs and does not haggle. Vandgrund's pass guides send their parties to it as the only roof on the road. The villages of Vandstein keep their talk of a hrag on the old road, the Shaman of Thrastein tells her people not to cross the gorge after dark, and the Blackpine Wolves turn back at the river and blame the house for two of their own. Travelers who have stayed praise the fire and the venison.
 
 ## See Also {#see-also}
 

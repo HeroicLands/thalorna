@@ -107,7 +107,7 @@ data:
       unresolved: ["whether any post was handed over rather than burned, and to whom"]
 ---
 
-A Varokh in [[place-vandstein|Vandstein]] who wants to say that a thing is foreign and will not last calls it "a milestone". The road the milestones stand beside is **the Legions' Road**, and it is the only road anyone ever built in [[place-vrystwald|Vristwald]]. It ran north out of [[place-moktur|Moktur]] for a hundred and sixty years and then stopped running, and every Vilérian ruin in the southern woods stands on it.
+A Varokh in [[place-vandstein|Vandstein]] who wants to say that a thing is foreign and will not last calls it "a milestone". The road the milestones stand beside is **the Legions' Road**, and it is the only road anyone ever built in [[place-vrystwald|Vristwald]]. It ran north out of [[place-moktur|Moktur]] for more than two hundred years and then stopped running, and every Vilérian ruin in the southern woods stands on it.
 
 ## The Road Comes North
 

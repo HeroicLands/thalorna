@@ -17,7 +17,7 @@ data:
   governance:
     model: autocracy
     summary: >-
-      A clan's sworn hunting company under a Wurlár who answers to the chief, bound by tradition rather than by contract.
+      A clan's sworn hunting company under a Wurlár who answers to the village's War Chief, bound by tradition rather than by contract.
     ranks:
       - level: 0
         title: Wulfrith
@@ -35,7 +35,7 @@ data:
           Trusted with the spear at the kill and consulted before the company commits to a season, carrying whatever charge the hunt gives them and sharing in the company's take.
     offices:
       Wurlár: >-
-        Leader of the company, holding it by example and unquestioned authority, and answering to the clan chief.
+        Leader of the company, holding it by example and unquestioned authority, and answering to the village's War Chief.
       Erthrith: Commander of a party working its own line, and answerable for every Erthjagár on it.
       Sundmund: Keeper of the company's wounded and reader of what ails the herds it lives on.
       Brunjthúl:
@@ -58,9 +58,9 @@ sohl: {system: {commonSkills: []}}
 
 **Wuljagar erund Garskald:** _[[lore-varokhiclt|Varokhi]] Deep Forest Hunting Party_ _[[skill-varokhlng|Varokhi]]: "The Wild Hunt of the Speakers of the Spear"_
 
-The deep [[place-vrystwald|Vristwald]] forests belong to those who know them, and the Wuljagar of clan [Garskald]{.name data-type="affiliation/lineage"}—the Speakers of the Spear—know them as well as anything human can. This is no rabble of amateur poachers. These are the clan's dedicated hunting company: skilled trackers and killers of great game who operate under strict tribal law and the direct authority of their chief. They hunt elk, boar, and brown bear in the primeval forests north of the [[affiliation-vylarinmpr|Vilérian Empire]]'s border, where the trees grow so thick that midday looks like dusk. They are prideful, territorial, and absolutely deadly to those foolish enough to interfere with their kill or poach their grounds.
+The deep [[place-vrystwald|Vristwald]] forests belong to those who know them, and the Wuljagar of clan [Garskald]{.name data-type="affiliation/lineage"}—the Speakers of the Spear—know them as well as anything human can. This is no rabble of amateur poachers. These are the clan's dedicated hunting company: skilled trackers and killers of great game who operate under strict tribal law and the direct authority of their village's War Chief. They hunt elk, boar, and brown bear in the primeval forests north of the [[affiliation-vylarinmpr|Vilérian Empire]]'s border, where the trees grow so thick that midday looks like dusk. They are prideful, territorial, and absolutely deadly to those foolish enough to interfere with their kill or poach their grounds.
 
-The Wuljagar exists because the Garskald cannot survive without it. The clan numbers perhaps two hundred souls—warriors, farmers, children, elders—spread across a handful of forest settlements in the central Vristwald. The forest provides, but only to those who know how to take from it. The Wuljagar feeds the clan.
+The Wuljagar exists because the Garskald cannot survive without it. The Garskald of the central forest number perhaps two hundred souls—warriors, farmers, children, elders—in one village and the company's seasonal camps. The forest provides, but only to those who know how to take from it. The Wuljagar feeds the clan.
 
 ## Backstory
 
@@ -68,17 +68,17 @@ The Garskald have hunted the central Vristwald for as long as anyone can remembe
 
 But the forest is changing, and the Garskald are struggling to understand why.
 
-It started eighteen months ago, when the elk herds that normally winter in the [[place-vethwald|Deepwood]] valleys failed to arrive. [Tháralund Garskald]{.name data-type="being/npc"}—the clan's Wurlár and the Wuljagar's leader—led scouting parties deep into the northern forest and found the answer: the herds had shifted their migration routes, moving west into territory claimed by the [Hildskorn]{.name data-type="affiliation/lineage"} clan. The cause was unclear—Tháralund suspects that Vilérian logging operations along the southern edge of the forest have disrupted the ancient paths the herds follow—but the result was immediate. The Garskald's winter meat stores fell to half their normal levels. Children went hungry. The clan chief, an aging warrior named [Helmrík Garskald]{.name data-type="being/npc"}, was forced to trade weapons and iron tools to the Hildskorn for dried meat—a humiliation that still burns.
+It started eighteen months ago, when the elk herds that normally winter in the [[place-vethwald|Deepwood]] valleys failed to arrive. [Tháralund Garskald]{.name data-type="being/npc"}—the clan's Wurlár and the Wuljagar's leader—led scouting parties deep into the northern forest and found the answer: the herds had shifted their migration routes, moving west into territory claimed by the [Hildskorn]{.name data-type="affiliation/lineage"} clan. The cause was unclear—Tháralund suspects that Vilérian logging operations along the southern edge of the forest have disrupted the ancient paths the herds follow—but the result was immediate. The Garskald's winter meat stores fell to half their normal levels. Children went hungry. The War Chief of the Garskald's village, an aging warrior named [Helmrík Garskald]{.name data-type="being/npc"}, was forced to trade weapons and iron tools to the Hildskorn for dried meat—a humiliation that still burns.
 
-Then the boar population crashed. A disease—something that causes swelling in the joints and eventual paralysis—swept through the central Vristwald's boar herds, killing or disabling nearly half the breeding population. [Isgard Waldarik]{.name data-type="being/npc"}, the Wuljagar's healer and naturalist, has examined the sick animals and believes the disease originated in the south, possibly carried north by animals fleeing the Vilérian logging. She has not been able to cure it, and she fears it may spread to the domestic pigs the clan keeps in their settlements.
+Then the boar population crashed. A disease—something that causes swelling in the joints and eventual paralysis—swept through the central Vristwald's boar herds, killing or disabling nearly half the breeding population. [Isgard Waldarik]{.name data-type="being/npc"}, the Wuljagar's healer and naturalist, has examined the sick animals and believes the disease originated in the south, possibly carried north by animals fleeing the Vilérian logging. She has not been able to cure it, and she fears it may spread to the domestic pigs the clan keeps in its village.
 
 The Garskald face a winter they may not survive. The elk are in Hildskorn territory. The boar are dying. The bear—always dangerous, always the hunt of last resort—remain, but bear-hunting in winter is deadly work, and the clan cannot afford to lose hunters. Tháralund has proposed something unprecedented: a great hunt beyond the clan's traditional territory, pushing north past Blackthorn Ridge into the wild country where no Varokh clan holds recognized rights. The land beyond the ridge is unclaimed for good reason—it is rough, poorly mapped, and haunted by stories of things that live in the deep forest that are not animals. But Tháralund believes there are elk herds in the northern valleys, untouched by the migration shift, and if the Wuljagar can reach them before the deep snows, the clan will eat this winter.
 
-Chief Helmrík has given his reluctant blessing. The Wuljagar is preparing to march north.
+Helmrík has given his reluctant blessing. The Wuljagar is preparing to march north.
 
 ## Organization
 
-The party is led by **Tháralund Garskald**, a scarred veteran Wurlár in his fifties with an unforgiving reputation and three kills of the great northern bear to his name. He leads by example and unquestioned authority—a Varokh hunting company is not a democracy. Tháralund answers directly to the clan chief and holds his position through demonstrated skill and the respect of every warrior in the Vristwald. But this season's failures have shaken confidence in his leadership for the first time, and the younger hunters smell opportunity.
+The party is led by **Tháralund Garskald**, a scarred veteran Wurlár in his fifties with an unforgiving reputation and three kills of the great northern bear to his name. He leads by example and unquestioned authority—a Varokh hunting company is not a democracy. Tháralund answers directly to the War Chief and holds his position through demonstrated skill and the respect of every warrior in the Vristwald. But this season's failures have shaken confidence in his leadership for the first time, and the younger hunters smell opportunity.
 
 The current roster stands at seven—every experienced hunter the clan can spare:
 
@@ -95,7 +95,7 @@ Tháralund Garskald
 : Bow-hunter. Deadly at range, but growing old and increasingly bitter about younger rivals. His eyesight is going—he's missed shots he would have made five years ago—and his pride makes him sharp-tongued and difficult.
 
 [Skaldar Arnthúl]{.name data-type="being/npc"}
-: Heavy weapons specialist. Massive and strong, carries a battle-axe and makes ambush kills on the largest game. He is the clan chief's nephew, which gives him political weight beyond his skill, and he knows it.
+: Heavy weapons specialist. Massive and strong, carries a battle-axe and makes ambush kills on the largest game. He is the War Chief's nephew, which gives him political weight beyond his skill, and he knows it.
 
 Isgard Waldarik
 : Sundmund and naturalist. Knows the forest's plants and can treat wounds; trusted advisor to Tháralund. She has been studying the boar disease obsessively, and her concern is deepening—she believes it may not be natural.
@@ -115,7 +115,7 @@ The territory beyond Blackthorn Ridge—the target of Tháralund's northern hunt
 
 Tháralund's hunts are elaborate affairs, planned weeks in advance through careful observation of animal movements, weather patterns, and the tribal calendar. The Wuljagar uses a combination of tactics: long-distance tracking to locate prey, ambush positions set with patience, and coordinated drives to herd game toward prepared killing zones. Frodmún reads the forest like text, identifying the age and health of animals from tracks and droppings. Erinthil waits in tree stands for hours at a time. Skaldar prepares blind positions where a single strike with his axe drops a boar or brings down a wounded elk.
 
-When a major kill is made—a great bear, a prime bull elk—the entire party participates in the ceremony. The animal is butchered according to ancient custom, with prayers to the forest spirits and the ancestors. Prime cuts go to the clan chief and the clan's elders; the bones are carved for tools and amulets; the hide is worked into leather and furs. Nothing is wasted.
+When a major kill is made—a great bear, a prime bull elk—the entire party participates in the ceremony. The animal is butchered according to ancient custom, with prayers to the forest spirits and the ancestors. Prime cuts go to the War Chief and the village's other elders; the bones are carved for tools and amulets; the hide is worked into leather and furs. Nothing is wasted.
 
 The Wuljagar does not hunt for sport or trophy. They hunt to feed the clan, to honor the animals they kill, and to maintain the balance of the forest. This is sacred work in Varokh culture, and they execute it with absolute seriousness.
 
@@ -125,19 +125,19 @@ The northern expedition will test every skill the Wuljagar possesses. They will 
 
 The Wuljagar functions with strong cohesion, but the food crisis has exposed fault lines:
 
-- **Hárundar's challenge** to Tháralund's authority is the most visible tension. He argues—not without reason—that negotiating shared hunting rights with the Hildskorn is safer than gambling the entire company on an expedition into unknown territory. The fact that Hárundar has been courting the Hildskorn chief's daughter adds a personal dimension to his preference for diplomacy. Tháralund sees the boy's argument as cowardice dressed up as prudence, and has said so publicly.
+- **Hárundar's challenge** to Tháralund's authority is the most visible tension. He argues—not without reason—that negotiating shared hunting rights with the Hildskorn is safer than gambling the entire company on an expedition into unknown territory. The fact that Hárundar has been courting the daughter of the War Chief of a Hildskorn village adds a personal dimension to his preference for diplomacy. Tháralund sees the boy's argument as cowardice dressed up as prudence, and has said so publicly.
 - **Erinthil's decline** is a slow-motion catastrophe. His eyesight is failing, his reflexes are a half-step slower than they were, and he knows it. The northern hunt will demand the best from every hunter, and Erinthil may no longer be the best. He has compensated so far with cunning and experience, but a missed shot at the wrong moment—a charging bear, a startled elk herd—could cost lives. He will not step down voluntarily. In Varokh culture, a hunter who admits he can no longer hunt is admitting he is ready to die.
 - **Isgard's theory** about the boar disease has unsettled the company. She has been examining the sick animals with increasing alarm and has told Tháralund—privately—that she believes the disease is not natural. The symptoms do not match anything in her considerable knowledge of forest ailments. She suspects the disease is connected to something in the southern forest—something related to the Vilérian presence—but she has no proof, and saying so publicly would cause panic.
-- **Skaldar's political weight** as the chief's nephew creates an uncomfortable dynamic. He is a good hunter but not a great one, and he knows his position in the Wuljagar owes something to his bloodline. If the northern hunt goes badly, Skaldar's report to the chief will carry more weight than Tháralund's—and Skaldar and Hárundar have been talking.
+- **Skaldar's political weight** as the War Chief's nephew creates an uncomfortable dynamic. He is a good hunter but not a great one, and he knows his position in the Wuljagar owes something to his bloodline. If the northern hunt goes badly, Skaldar's report to the War Chief will carry more weight than Tháralund's—and Skaldar and Hárundar have been talking.
 - **Wulfrin's sensitivity** stands out in a group of hardened killers. He struggles with the violence of the hunt, despite his growing skill. Tháralund sees in the boy something the others do not—a depth of attention to the forest that the more experienced hunters have lost. Wulfrin notices things: shifts in birdsong, changes in the soil, the subtle wrongness that Isgard has been trying to articulate. Whether this sensitivity is a gift or a liability depends on what they find beyond the ridge.
 
 ## Plot Hooks
 
 - **The Northern Hunt.** The Wuljagar is preparing to cross Blackthorn Ridge into unclaimed territory—a desperate gamble to find elk herds that will keep the Garskald alive through winter. They could use additional hands: fighters who can handle themselves in deep forest, a healer to supplement Isgard, or anyone who has traveled the country beyond the ridge. The work is hard, the territory is unknown, and the clan's survival depends on success.
-- **The Hildskorn Dispute.** The elk herds that normally feed the Garskald have migrated into Hildskorn territory. Hárundar Hildrik wants to negotiate—his relationship with the Hildskorn chief's daughter could open a door. Tháralund refuses, viewing it as surrendering the clan's independence. A mediator who could broker a deal between the two clans would be worth a great deal—but both sides have pride invested in the outcome, and a clumsy intervention could trigger a feud.
+- **The Hildskorn Dispute.** The elk herds that normally feed the Garskald have migrated into Hildskorn territory. Hárundar Hildrik wants to negotiate—his relationship with the daughter of the War Chief of a Hildskorn village could open a door. Tháralund refuses, viewing it as surrendering the clan's independence. A mediator who could broker a deal between the two clans would be worth a great deal—but both sides have pride invested in the outcome, and a clumsy intervention could trigger a feud.
 - **The Boar Plague.** Isgard is convinced that the disease killing the Vristwald's boar herds is not natural. She wants to trace it to its source—south, toward the Vilérian border, where the empire's logging operations have been pushing deeper into the forest for the past three years. If the disease is connected to the Vilérian presence, the implications are enormous: not just for the Garskald, but for every Varokh clan that depends on the forest. Isgard needs someone to accompany her on a scouting expedition south—someone who can handle Vilérian soldiers if the investigation takes them into imperial territory.
 - **The Stone Circles.** The elders' stories about the land beyond Blackthorn Ridge are more than superstition. There are stone circles in the northern forest—ancient, moss-covered, carved with symbols that are neither Varokh nor Vilérian. The few hunters who have seen them from a distance report an unsettling feeling of being watched. If the Wuljagar crosses the ridge, they will enter territory where these ruins are common—and whatever purpose they served may not be entirely in the past.
-- **The Vilérian Logging Camp.** A new Vilérian logging operation has established itself along the Moldún River, within sight of the Garskald's southern boundary markers. The loggers are cutting deep into the forest, felling ancient trees that the Varokh consider sacred. The clan chief wants them gone but cannot afford a military confrontation with the empire. A more subtle approach—sabotage, negotiation, or finding leverage over the logging company's patron—would be worth exploring.
+- **The Vilérian Logging Camp.** A new Vilérian logging operation has established itself along the Moldún River, within sight of the Garskald's southern boundary markers. The loggers are cutting deep into the forest, felling ancient trees that the Varokh consider sacred. The War Chief wants them gone but cannot afford a military confrontation with the empire. A more subtle approach—sabotage, negotiation, or finding leverage over the logging company's patron—would be worth exploring.
 
 ## Using the Wuljagar
 

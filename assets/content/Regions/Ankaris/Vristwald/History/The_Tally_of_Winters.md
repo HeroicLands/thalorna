@@ -101,7 +101,7 @@ The Nordmen took [[place-stormveld|Stormveld]] and needed thralls by the tens of
 
 ### The Posts at Hrindstead (PH), from 708 AF
 
-The present age. [[place-nordheim|Nordheim]] settlers planted their hall-posts in the [Eichthúl]{.name data-type="affiliation/lineage"} grove at Hrindstead and the Eichthúl burned the first stockade ([[lore-nalthmrktkng|The Nalthmark Land-Taking]]). The Empire has drawn back to its core and Moktur's _therkoi_ (governors) act on their own; Vilérian loggers fell sacred trees on the Moldún upstream of Skathhreth; and [[affiliation-sonsmuspell|the Sons of Eldheim]] have come ashore on the western bay and burned a village ([[lore-westernshore|The Sons on the Western Shore]]). The reciters expect the next thing every hearth remembers to start a new count, and they cannot say whether it will be a muster.
+The present age. [[place-nordheim|Nordheim]] settlers planted their hall-posts in the [Eichthúl]{.name data-type="affiliation/lineage"} grove at Hrindstead and the Eichthúl burned the first stockade ([[lore-nalthmrktkng|The Nalthmark Land-Taking]]). The Empire has drawn back to its core and Moktur's _therkoi_ (governors) act on their own; Vilérian loggers fell sacred trees on the Moldún upstream of Skathhreth; and [[affiliation-sonsmuspell|the Sons of Eldheim]] have come ashore on the western bay and burned villages ([[lore-westernshore|The Sons on the Western Shore]]). The reciters expect the next thing every hearth remembers to start a new count, and they cannot say whether it will be a muster.
 
 ## Carrying a Winter to the Vilérian Calendar
 
