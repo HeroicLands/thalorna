@@ -58,12 +58,16 @@ data:
       definition: "A dream; what the soul wants, and asks for while the body sleeps."
     - name: "ohsterio"
       definition: "Corn soup; the pot that is always on a longhouse fire, for anyone who comes in."
-    - {name: "kiontsa ohnerakwa"}
-    - {name: "ostakahen"}
-    - {name: "tsiotsi okwaria"}
+    - name: "kiontsa ohnerakwa"
+      definition: "The Sap Feast, when the maples are tapped and the year begins; built from kiontsa (sap) and ohnerakwa (a feast)."
+    - name: "ostakahen"
+      definition: "The Keeper of the Kettle: the speaker of the host nation, who opens and closes a great council and tends its fire; built from ostaka (a kettle) and -hen (one who does it or keeps it)."
+    - name: "tsiotsi okwaria"
+      definition: "A sapling: one the great council lets sit and speak without a line's title, for as long as he lives; built from tsiotsi (young) and okwaria (a tree)."
     - name: "otsiskwen ostaka"
       definition: "The Cold Pot: the great council's sentence on a nation that will neither keep an agreement nor sweeten its breach. Until the nation sweetens, the council sends it no sugar at the Sap Feast, receives none of its runners and feeds none of its speakers at the Kettle."
-    - {name: "tiatorenhsa"}
+    - name: "tiatorenhsa"
+      definition: "An answering: the giving of what a dream, a power or the dead ask for, and the faith of the Grove named for it; built from tiatoren (to answer) and -hsa (the act of it)."
     - name: "tsiakwen"
       definition: "A Face: one of the shapeless powers of the deep woods that wander through the villages unseen, bringing sickness, bad luck and quarrels and able to take them away; also the mask a healer carves from a living maple to speak to them."
     - name: "osetakona"

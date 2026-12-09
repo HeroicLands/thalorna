@@ -56,7 +56,8 @@ data:
     - name: "kowiqash"
       definition: "Acorn people: the coast's word for the people of the oak valleys, not always kindly meant."
     - {name: "tulishash", definition: "Oak people: the valley people's own name for themselves."}
-    - {name: "tiyup tahai"}
+    - name: "tiyup tahai"
+      definition: "The Sky Elder: the eldest astronomer-priest, who sits at Kulaiwil, keeps the Measure and is the only person whose word is heard in every town; built from tiyup (the sky) and tahai (an elder)."
     - name: "tiyup pilikin"
       definition: "The Sky's Count, the faith of the Shell-Bead People: the sky keeps count of every day it lends, the world runs on credit, and the debt falls due."
   appearanceProfile:

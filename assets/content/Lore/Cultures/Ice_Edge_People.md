@@ -57,8 +57,10 @@ data:
     - name: "kipirit"
       definition: "Those Who Give Way: the coast's name for the older people of the eastern tundra."
     - {name: "mapirit", definition: "The East People: the kin who have gone east along the ice."}
-    - {name: "akluqun"}
-    - {name: "tayuqun"}
+    - name: "akluqun"
+      definition: "A going beneath: a shaman's journey to the houses of the animals and the dead, and the faith named for it; built from aklu (to go beneath) and -qun (the act of it)."
+    - name: "tayuqun"
+      definition: "An asking; the Asking, the masked dance of late winter that asks the animals to come in the spring; built from tayu (to ask) and -qun (the act of it)."
   appearanceProfile:
     frame: {medium: 4, heavy: 5, massive: 1}
     eye_color: {dark_brown: 7, brown: 3}

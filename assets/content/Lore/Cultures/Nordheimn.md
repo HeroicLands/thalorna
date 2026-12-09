@@ -83,17 +83,20 @@ data:
       definition: "The end of the present age in the north's telling: the gods' last muster, the fire that takes both worlds and the remade world kindled from the coals; the skalds call it the Fall of the Ash"
     - name: "Eidefnir"
       definition: "The candidate rank of the Asguardian orders: the Frost-Touched of the Giant's Children, the Storm-Aspirant of the Storm-Speakers and the Hand-Squire of the Order of the Sworn Hand"
-    - {name: "hafthresk"}
+    - name: "hafthresk"
+      definition: "The open-sea keel, the ocean-going trading hull of the northern yards; built from haf- (the open sea) and thresk (a keel)"
     - name: "Hirvskáld"
       definition: "A court skald in formal service to a jarl or king, the most prestigious working standing the Skalds' Circle offers"
     - name: "niding"
       definition: "One outlawed by the ting for a crime no wergild can settle: anyone may kill him without penalty, a hall that feeds him answers for it, and he is given no funeral rite"
-    - {name: "ormthresk"}
+    - name: "ormthresk"
+      definition: "The serpent keel, the longship of the northern yards; built from ormla (a serpent, a large snake or sea serpent) and thresk (a keel)"
     - name: "Skaldating"
       definition: "The Skalds' Circle's yearly gathering, where apprentices present their first sagas, the repertoire is checked by recitation and disputed verses are settled"
     - name: "Somarmál"
       definition: "The beginning of summer, the blet of return, when ships go back on the water, warriors come home from winter quarters, cattle go up to the high pastures and the season of tings opens"
-    - {name: "strandarv"}
+    - name: "strandarv"
+      definition: "The shore-oar, the coastal and fjord trading hull of the northern yards; built from strandva (a shore) and arvi (an oar)"
     - name: "Tingverdir"
       definition: "The sworn men who keep the ting-peace within Knalthstead's walls"
     - name: "Valdrengir"
@@ -102,7 +105,8 @@ data:
       definition: 'The Cairn-Giant, "the wall-giant": a dreadspawn giant that carries stone across a Nordland valley and lays it in a wall across the valley''s throat'
     - name: "Veturnetur"
       definition: "The Winter Nights at the turn toward winter in late autumn, when a household slaughters what it cannot feed through winter, seats its honored old by the door and honors its dead"
-    - {name: "vredgnum"}
+    - name: "vredgnum"
+      definition: "The wide pot, the broad bulk-carrying hull of the northern yards; built from vredi (wide) and gnum (a clay pot)"
     - name: "Nordheimn"
       definition: "The people of the Nordlands, also called the Nordmen, who live along the coast and the inland rivers of a homeland of thin fields and long winters"
     - name: "Odvar"

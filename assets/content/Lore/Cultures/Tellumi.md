@@ -24,7 +24,8 @@ data:
     - name: "Shekhulukhem"
       definition: "The body of the priesthood, which keeps the faith, the calendar, the law and the records"
     - {name: "sirveshpedin", definition: "A cursed field: a thin blood-field"}
-    - {name: "tselvun"}
+    - name: "tselvun"
+      definition: "A council; as a name, the Council of the Princes, the one body that speaks for the whole Tellumi Confederation; a plain stem"
     - name: "varmesh hagmen"
       definition: 'The Maze-Keeper, "the keeper of the branchings": a bull-headed dreadspawn hunter of the cut passages under the Grazian Mountains'
     - name: "Turem"

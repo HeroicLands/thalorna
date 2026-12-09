@@ -91,7 +91,8 @@ data:
       definition: '"Black Lotus house": the Black Lotus Society, the preeminent criminal organization of the Empire of Tantsou, whose trade includes forged tablets, bought omens and the starving of rivals'' ancestors'
     - name: "Ha Zhau"
       definition: '"Shadow house": the Shadow Sect, a network of Wandwo who have escaped their owners, sell forbidden magic and work toward magic freed from the classification'
-    - {name: "haimou"}
+    - name: "haimou"
+      definition: '"Carrying wood": the tribute barge of the canals; built from hai (to carry) and mou (wood)'
     - name: "Halei"
       definition: "Transit Spirits of the Ministry of Final Account, who escort souls from death to processing"
     - {name: "Hatsou", definition: '"Shadow folk": another name of Ha Zhau, the Shadow Sect'}
@@ -105,8 +106,10 @@ data:
       definition: "Controlled Dissolution Spirits of the Bureau of Unraveling, who carry out authorized unraveling"
     - name: "Hwenzhwo"
       definition: '"Chaos lord": the Lord of the Unclassified, eldest of the demon lords of the Youweng, formed at the Great Sorting from the part of the Hwenlei that refused classification'
-    - {name: "jari"}
-    - {name: "kantong"}
+    - name: "jari"
+      definition: '"Blade sail": the war junk, a Wongri built lighter and finer for war; built from ja (a blade) and ri (a sail)'
+    - name: "kantong"
+      definition: '"Wide floor": the flat-bottomed sand ship of the shallow coasts and estuaries; built from kan (wide) and tong (a floor)'
     - name: "Lanei"
       definition: "The Lightning Clerk of the Bureau of Thunder and Rain, who processes punitive strike orders"
     - name: "Lengwo"
@@ -133,7 +136,8 @@ data:
       definition: '"Thunder Minister": the Minister of Storms, overseer of the Bureau of Thunder and Rain, who allocates rainfall by schedule and approved petition and carries out punitive weather'
     - name: "Rinho Dauweng"
       definition: "The Lord of Wood, an Elemental Lord of the Celestial Order who answers to Weizhwo directly and accepts a petition in a region's or a craft's own form; loggers, carpenters and shipbuilders petition him"
-    - {name: "shouwou"}
+    - name: "shouwou"
+      definition: '"River hall": the many-storied tower ship; built from shou (water, a river) and wou (a court, a hall)'
     - name: "Singwou"
       definition: '"Death court": the Ministry of Final Account, overseen by Wansou Zhwo, which arrests each soul at death, reviews its moral ledger and sentences it'
     - name: "Tanzho"
@@ -144,13 +148,16 @@ data:
       definition: '"Celestial Minister": the overseer of one of the Spirit Bureaus, whose power is the authority of the office and not of the person'
     - name: "Tengwou Rong Lei"
       definition: '"The Celestial Court of Ten Thousand Spirits": the formal name of the Celestial Order, the religious and cosmological framework of the Empire of Tantsou, whose gods are officials of an impersonal bureaucracy'
-    - {name: "tinmou"}
+    - name: "tinmou"
+      definition: '"Striking wood": the hide-covered charging boat; built from tin (to strike) and mou (wood)'
     - name: "Tsai Sei"
       definition: '"Creation Bureau": the Bureau of Creation, overseen by Neitsai, which governs birth, growth, reproduction and repair, the perpetuation of classified things'
     - name: "Tsaiken"
       definition: "The Hearth Monitor, a household spirit of the Bureau of Transformation assigned to every family, who observes its daily conduct and reports on it each year; families make offerings to it to ensure a favorable report"
-    - {name: "tseising"}
-    - {name: "twenmou"}
+    - name: "tseising"
+      definition: '"Self-death": ritual suicide performed to atone for a dishonor or to protest an injustice; built from tsei (self) and sing (death)'
+    - name: "twenmou"
+      definition: '"Walking wood": the treadmill-driven paddle-wheel ship; built from twen (to walk) and mou (wood)'
     - name: "Wai Singzhwo"
       definition: "The Ten Magistrates of the Dead in the Ministry of Final Account, each presiding over a different category of moral failing"
     - name: "Wansou Zhwo"
@@ -169,7 +176,8 @@ data:
       definition: "The Minister of Roads, overseer of Dou Sei, the Bureau of Passage; every road, river and trade route is under his jurisdiction, and an offering at a roadside shrine is a transit petition"
     - name: "Wojing Ja"
       definition: "The Lord of Fire, an Elemental Lord of the Celestial Order who answers to Weizhwo directly and holds fire as the principle of transformation; smiths, alchemists and mortuary workers petition him"
-    - {name: "wongri"}
+    - name: "wongri"
+      definition: '"Sea sail": the seagoing merchant junk of the long sea routes; built from wong (the sea) and ri (a sail)'
     - name: "Wouchei"
       definition: "The Instructor, a spirit of the Bureau of Creation who preserves cultural continuity, the passing of knowledge and technique across generations"
     - name: "Yolei"

@@ -43,7 +43,8 @@ data:
       definition: "The deep wood: the word in the title of Lonkunno, the Keeper of the Wood of Seirasto, and in the hearth name Lonkunto"
     - name: "Lonkunno"
       definition: "The Keeper of the Wood, head of the Enclave of Seirasto, raised by every voice of the hearths; holds the wood and nothing beyond it, drives out the outlaw and decides which embassies the wood receives; built from lonku (the deep wood) and -nno (the one who does it)"
-    - {name: "lonkwolmarna"}
+    - name: "lonkwolmarna"
+      definition: "The heart of the deep wood, where the hearths of Seirasto gather to decide; built from lonku (the deep wood) and olmarna (the heartwood)"
     - name: "Mervunno"
       definition: "The Keeper of the Stillness at Hersellonku, who holds the silence in which the council of the hearths speaks and says aloud what it concludes; built from mervu (stillness) and -nno (the one who does it)"
     - name: "Nelpenno"

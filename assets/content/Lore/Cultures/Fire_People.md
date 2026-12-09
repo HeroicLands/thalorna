@@ -43,12 +43,18 @@ data:
       definition: "Fire, and the hearth-fire every household relights each year from the fire on the great mound."
     - name: "Tokchi Falisi"
       definition: "The New Fire: the midsummer festival of the green maize, when every fire is put out and lit again from the great mound."
-    - {name: "Kiyo Imala"}
-    - {name: "Koyo Imala"}
-    - {name: "Sakko Hapilo"}
-    - {name: "Tako Wasilo"}
-    - {name: "Tokchi Hapilo"}
-    - {name: "iklilo"}
+    - name: "Kiyo Imala"
+      definition: "The Falcon Chief: a Sun or a Noble named by the Great Sun to lead a war, who leads the falcon dancers through the plaza before it and the warriors in it; built from kiyo (a falcon, the bird of the war dancers) and imala (a chief)."
+    - name: "Koyo Imala"
+      definition: "A Shell Chief: the chief of a shell town of the coast, who collects tribute from the smaller towns around it and sends part of it up the river to Hayo Pokta; built from koyo (a shell) and imala (a chief)."
+    - name: "Sakko Hapilo"
+      definition: "The Keeper of the Yard, who keeps the yard of the rolling-stone game, holds the wagers and judges the throws; built from sakko (a stone, the polished stone of the rolling game) and hapilo (a keeper)."
+    - name: "Tako Wasilo"
+      definition: "A Coal Bearer: an Honored runner of the Great Sun's household, who carries his word to the towns between New Fires and the New Fire's coal when it is lit; built from tako (coal) and wasilo (a carrier)."
+    - name: "Tokchi Hapilo"
+      definition: "A Keeper of the Fire: a priest of the hereditary priesthood of Noble rank that feeds the fire on the great mound, keeps the bones of the dead Suns, recites the line of the Suns and conducts every funeral; built from tokchi (fire) and hapilo (a keeper)."
+    - name: "iklilo"
+      definition: "A knower: one called by a dream or an illness to cure, divine and deal with what lies under the river; built from ikla (to know) and -ilo (one who does it)."
     - name: "tokchi hapaka"
       definition: "Fire-Keeping, the faith of the One Fire: the keeping of the fire that came down from the sun, in every hearth, on every mound and in every person who must come to it clean."
   appearanceProfile:
