@@ -55,7 +55,7 @@ data:
       system: {weight: 0.8}
     - {key: flintandtinder, name: Flint and tinder, kind: miscgear, system: {weight: 0.3}}
     - {key: stdrtns, model: miscgear-stdrtns, kind: miscgear, system: {quantity: 4}}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 12}}
+    - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 12}}
     - {key: backpk, model: containergear-backpk, kind: container}
     - {key: wtrskin, model: containergear-wtrskin, kind: container}
     - key: whistleforcallingher
@@ -145,7 +145,7 @@ sohl:
       type: miscgear
       system: {shortcode: flintandtinder, weight: 0.3, value: 100, durability: 3}
     - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 4}}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 12}}
+    - {key: ard, model: thalorna-sohl-miscgear-ard, system: {quantity: 12}}
     - {key: backpk, model: thalorna-sohl-containergear-backpk}
     - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
     - key: whistleforcallingher

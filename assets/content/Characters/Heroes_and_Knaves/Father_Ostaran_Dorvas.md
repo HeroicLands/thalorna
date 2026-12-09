@@ -62,7 +62,7 @@ data:
       name: Parchment and writing supplies
       kind: miscgear
       system: {weight: 1}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 5}}
+    - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 5}}
     - {key: bpchmd, model: containergear-bpchmd, kind: container}
 sohl:
   items:
@@ -141,7 +141,7 @@ sohl:
       name: Parchment and writing supplies
       type: miscgear
       system: {shortcode: parchmentandwriting, weight: 1, value: 100, durability: 3}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 5}}
+    - {key: ard, model: thalorna-sohl-miscgear-ard, system: {quantity: 5}}
     - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:

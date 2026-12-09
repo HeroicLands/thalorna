@@ -62,7 +62,7 @@ data:
       kind: miscgear
       system: {weight: 1}
     - {key: tndrbx, model: miscgear-tndrbx, kind: miscgear}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 10}}
+    - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 10}}
     - {key: bpchmd, model: containergear-bpchmd, kind: container}
 sohl:
   items:
@@ -140,7 +140,7 @@ sohl:
       type: miscgear
       system: {shortcode: clothforcleaning, weight: 1, value: 100, durability: 3}
     - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 10}}
+    - {key: ard, model: thalorna-sohl-miscgear-ard, system: {quantity: 10}}
     - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:

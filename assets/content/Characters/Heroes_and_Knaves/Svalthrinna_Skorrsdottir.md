@@ -41,7 +41,7 @@ data:
     - {key: plvamb, model: armorgear-plvamb, kind: armor}
     - {key: mbyr, model: armorgear-mbyr, kind: armor}
     - {key: bpchmd, model: containergear-bpchmd, kind: container}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 168}}
+    - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 168}}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}
@@ -99,7 +99,7 @@ sohl:
     - {key: plvamb, model: thalorna-sohl-armorgear-plvamb}
     - {key: mbyr, model: thalorna-sohl-armorgear-mbyr}
     - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 168}}
+    - {key: ard, model: thalorna-sohl-miscgear-ard, system: {quantity: 168}}
   system:
     body:
       structure:

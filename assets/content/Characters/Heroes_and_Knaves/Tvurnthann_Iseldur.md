@@ -55,7 +55,7 @@ data:
       name: Parchment (spell paper)
       kind: miscgear
       system: {quantity: 20, weight: 1}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 20}}
+    - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 20}}
     - {key: backpk, model: containergear-backpk, kind: container}
     - {key: bpchlg, model: containergear-bpchlg, kind: container}
     - {key: spellbook, name: Spellbook, kind: miscgear, system: {weight: 1}}
@@ -137,7 +137,7 @@ sohl:
       name: Parchment (spell paper)
       type: miscgear
       system: {shortcode: parchment, quantity: 20, weight: 1, value: 100, durability: 3}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 20}}
+    - {key: ard, model: thalorna-sohl-miscgear-ard, system: {quantity: 20}}
     - {key: backpk, model: thalorna-sohl-containergear-backpk}
     - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
     - key: spellbook

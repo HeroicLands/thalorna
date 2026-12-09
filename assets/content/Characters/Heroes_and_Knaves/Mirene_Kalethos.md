@@ -53,7 +53,7 @@ data:
       kind: miscgear
       system: {weight: 1}
     - {key: mendicantscord, name: Mendicant's cord and seal, kind: miscgear, system: {weight: 1}}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 15}}
+    - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 15}}
     - {key: tndrbx, model: miscgear-tndrbx, kind: miscgear}
     - {key: bgsmcvs, model: containergear-bgsmcvs, kind: container}
     - {key: wtrskin, model: containergear-wtrskin, kind: container}
@@ -128,7 +128,7 @@ sohl:
       name: Mendicant's cord and seal
       type: miscgear
       system: {shortcode: mendicantscord, weight: 1, value: 100, durability: 3}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 15}}
+    - {key: ard, model: thalorna-sohl-miscgear-ard, system: {quantity: 15}}
     - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
     - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}

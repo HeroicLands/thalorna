@@ -36,7 +36,7 @@ data:
     - {key: ltshoe, model: armorgear-ltshoe, kind: clothing}
     - {key: bgsmcvs, model: containergear-bgsmcvs, kind: container}
     - {key: sston, model: projectilegear-sston, kind: projectile, system: {quantity: 2}}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 2}}
+    - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 2}}
 sohl:
   kbcat: npc
   items:
@@ -79,7 +79,7 @@ sohl:
     - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
     - {key: sston, model: thalorna-sohl-projectilegear-sston, system: {quantity: 2}}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 2}}
+    - {key: ard, model: thalorna-sohl-miscgear-ard, system: {quantity: 2}}
     - {model: sohl-sohl-skill-spirit, initSkillMult: 3}
     - {model: sohl-sohl-skill-bflkbite, initSkillMult: 2}
     - {model: sohl-sohl-skill-bflkgrab, initSkillMult: 2}

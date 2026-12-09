@@ -35,7 +35,7 @@ data:
     - {key: ltvest, model: armorgear-ltvest, kind: clothing}
     - {key: ltshoe, model: armorgear-ltshoe, kind: clothing}
     - {key: bpchmd, model: containergear-bpchmd, kind: container}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 21}}
+    - {key: tard, model: miscgear-tard, kind: miscgear, system: {quantity: 21}}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 13}}
@@ -91,7 +91,7 @@ sohl:
     - {key: ltvest, model: thalorna-sohl-armorgear-ltvest}
     - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 21}}
+    - {key: tard, model: thalorna-sohl-miscgear-tard, system: {quantity: 21}}
   system:
     body:
       structure:

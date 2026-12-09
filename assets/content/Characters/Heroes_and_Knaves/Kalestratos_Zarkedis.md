@@ -67,7 +67,7 @@ data:
       name: Herbal cooking ingredients and spice kit
       kind: miscgear
       system: {weight: 0.8}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 30}}
+    - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 30}}
     - {key: backpk, model: containergear-backpk, kind: container}
     - {key: wtrskin, model: containergear-wtrskin, kind: container}
 sohl:
@@ -150,7 +150,7 @@ sohl:
       name: Herbal cooking ingredients and spice kit
       type: miscgear
       system: {shortcode: herbalcooking, weight: 0.8, value: 100, durability: 3}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 30}}
+    - {key: ard, model: thalorna-sohl-miscgear-ard, system: {quantity: 30}}
     - {key: backpk, model: thalorna-sohl-containergear-backpk}
     - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:

@@ -60,7 +60,7 @@ data:
     - {key: mortarandpestle, name: Mortar and pestle (stone), kind: miscgear, system: {weight: 1}}
     - {key: oillampandst, name: Oil lamp and stand, kind: miscgear, system: {weight: 0.8}}
     - {key: tndrbx, model: miscgear-tndrbx, kind: miscgear}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 28}}
+    - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 28}}
     - {key: backpk, model: containergear-backpk, kind: container}
     - {key: bpchlg, model: containergear-bpchlg, kind: container}
 sohl:
@@ -150,7 +150,7 @@ sohl:
       type: miscgear
       system: {shortcode: oillampandst, weight: 0.8, value: 100, durability: 3}
     - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 28}}
+    - {key: ard, model: thalorna-sohl-miscgear-ard, system: {quantity: 28}}
     - {key: backpk, model: thalorna-sohl-containergear-backpk}
     - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:

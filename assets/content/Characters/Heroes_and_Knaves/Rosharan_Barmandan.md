@@ -64,7 +64,7 @@ data:
       kind: miscgear
       system: {weight: 1}
     - {key: tndrbx, model: miscgear-tndrbx, kind: miscgear}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 25}}
+    - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 25}}
     - {key: bktlrg, model: containergear-bktlrg, kind: container}
     - {key: bpchlg, model: containergear-bpchlg, kind: container}
 sohl:
@@ -156,7 +156,7 @@ sohl:
       type: miscgear
       system: {shortcode: sealingwaxandink, weight: 1, value: 100, durability: 3}
     - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 25}}
+    - {key: ard, model: thalorna-sohl-miscgear-ard, system: {quantity: 25}}
     - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
     - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:

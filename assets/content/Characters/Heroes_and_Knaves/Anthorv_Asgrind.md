@@ -55,7 +55,7 @@ data:
       name: Theatrical makeup and paint
       kind: miscgear
       system: {weight: 1}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 15}}
+    - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 15}}
     - {key: bgsmcvs, model: containergear-bgsmcvs, kind: container}
     - {key: backpk, model: containergear-backpk, kind: container}
     - {key: jugglingballs, name: Juggling balls, kind: miscgear, system: {weight: 1}}
@@ -141,7 +141,7 @@ sohl:
       name: Theatrical makeup and paint
       type: miscgear
       system: {shortcode: theatricalmakeup, weight: 1, value: 100, durability: 3}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 15}}
+    - {key: ard, model: thalorna-sohl-miscgear-ard, system: {quantity: 15}}
     - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
     - {key: backpk, model: thalorna-sohl-containergear-backpk}
     - key: jugglingballs

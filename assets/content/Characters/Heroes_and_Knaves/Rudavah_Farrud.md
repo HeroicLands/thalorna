@@ -55,7 +55,7 @@ data:
       name: Flask of rosewater (personal)
       kind: miscgear
       system: {quantity: 1, weight: 1}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 15}}
+    - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 15}}
     - {key: bgsmcvs, model: containergear-bgsmcvs, kind: container}
     - {key: wtrskin, model: containergear-wtrskin, kind: container}
 sohl:
@@ -138,7 +138,7 @@ sohl:
       name: Flask of rosewater (personal)
       type: miscgear
       system: {shortcode: flaskofrosewater, quantity: 1, weight: 1, value: 100, durability: 3}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 15}}
+    - {key: ard, model: thalorna-sohl-miscgear-ard, system: {quantity: 15}}
     - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
     - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:

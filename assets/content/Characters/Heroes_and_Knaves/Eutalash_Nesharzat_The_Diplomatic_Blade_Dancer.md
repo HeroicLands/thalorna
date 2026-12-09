@@ -68,7 +68,7 @@ data:
       kind: miscgear
       system: {quantity: 3, weight: 1}
     - {key: letters, name: Letters of introduction from court, kind: miscgear, system: {weight: 1}}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 50}}
+    - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 50}}
     - {key: bpchlg, model: containergear-bpchlg, kind: container}
     - {key: bgsmcvs, model: containergear-bgsmcvs, kind: container}
 sohl:
@@ -153,7 +153,7 @@ sohl:
       name: Letters of introduction from court
       type: miscgear
       system: {shortcode: letters, weight: 1, value: 100, durability: 3}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 50}}
+    - {key: ard, model: thalorna-sohl-miscgear-ard, system: {quantity: 50}}
     - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
     - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:

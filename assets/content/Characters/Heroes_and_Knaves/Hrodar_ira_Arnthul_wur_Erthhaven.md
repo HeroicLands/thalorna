@@ -36,7 +36,7 @@ data:
     - {key: ltcboot, model: armorgear-ltcboot, kind: clothing}
     - {key: ltcowl, model: armorgear-ltcowl, kind: clothing}
     - {key: bpchmd, model: containergear-bpchmd, kind: container}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 9}}
+    - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 9}}
     - {key: medsupil, model: miscgear-medsupil, kind: miscgear, system: {quantity: 3}}
     - {key: torch, model: miscgear-torch, kind: miscgear, system: {quantity: 2}}
 sohl:
@@ -81,7 +81,7 @@ sohl:
     - {key: ltcboot, model: thalorna-sohl-armorgear-ltcboot}
     - {key: ltcowl, model: thalorna-sohl-armorgear-ltcowl}
     - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 9}}
+    - {key: ard, model: thalorna-sohl-miscgear-ard, system: {quantity: 9}}
     - {key: medsupil, model: thalorna-sohl-miscgear-medsupil, system: {quantity: 3}}
     - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
   system:
