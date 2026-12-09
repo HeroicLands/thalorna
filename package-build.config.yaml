@@ -1271,9 +1271,6 @@ exceptions:
     - rule: earth-names.reader-language
       address: doc-aelwsemaronenc
       reason: The encoding explains its spelling conventions by the reader's languages.
-    - rule: content.charset-refused
-      address: doc-aelwsemaronenc
-      reason: The encoding accepts a bare combining acute because it composes a vowel that carries both a grave and an acute, which has no precomposed letter.
     - rule: content.metre-beats
       address: lore-twodispersals
       reason: The song's three-beat line is received verse, which is kept as received and not rewritten to fill the metre.
