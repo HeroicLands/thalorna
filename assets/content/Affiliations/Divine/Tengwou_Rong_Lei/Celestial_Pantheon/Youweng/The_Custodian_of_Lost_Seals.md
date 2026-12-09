@@ -34,16 +34,26 @@ data:
         description: >-
           Holds this one's particular forms and prohibitions, drafts, files, and keeps whatever censer they can keep—rarely a shrine and almost never a temple. Charges at rates reflecting the risk rather than the skill, because the drafting is the service: a loosely drawn petition is honored to the letter.
     offices:
-      Keeper of the Forms: >-
-        Holds the forms of address and appeasements particular to this one, which cannot be improvised and are taught to very few.
-      Seal-Forger: >-
-        Cuts and applies stamps the bureaus never issued—the most technically demanding work, and the most prosecuted.
-      Clerk of Transmission: >-
-        Burns the petition at an unlicensed censer, which files it wherever it goes.
-      Receiver of Tribute: >-
-        Takes the sacrifice, which is generally larger here, because the carriage is worse and the risk is real.
-      Gap-Maker: >-
-        Forges not for a supplicant but to shift a boundary and leave a space no bureau oversees. The work pays nothing and is the most prized in the cultus.
+      Keeper of the Forms:
+        description: >-
+          Holds the forms of address and appeasements particular to this one, which cannot be improvised and are taught to very few.
+        heldBy: 3
+      Seal-Forger:
+        description: >-
+          Cuts and applies stamps the bureaus never issued—the most technically demanding work, and the most prosecuted.
+        heldBy: 3
+      Clerk of Transmission:
+        description: >-
+          Burns the petition at an unlicensed censer, which files it wherever it goes.
+        heldBy: 3
+      Receiver of Tribute:
+        description: >-
+          Takes the sacrifice, which is generally larger here, because the carriage is worse and the risk is real.
+        heldBy: 3
+      Gap-Maker:
+        description: >-
+          Forges not for a supplicant but to shift a boundary and leave a space no bureau oversees. The work pays nothing and is the most prized in the cultus.
+        heldBy: 3
       Watcher: >-
         Keeps the cultus ahead of the Celestial Marshals and the archive's inspectors, and carries out the sentence when loyalty fails.
   seat: null

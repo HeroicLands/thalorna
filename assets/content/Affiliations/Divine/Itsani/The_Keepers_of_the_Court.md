@@ -37,12 +37,18 @@ data:
         description: >-
           Chosen by the Keepers of the cities for the round of fifty-two years, who names the court for every suit between two cities and hears any charge against a Keeper.
     offices:
-      First Keeper: >-
-        Names the third court for every suit between two cities, and strikes from the court any Keeper found to have taken a gift.
-      Keeper of the Court: >-
-        Holds a city's court beside its solar pyramid, accepts or refuses a suit, sets its day and its count, and sends each judgment to the Presiding Ch'alish Tq'an and the Warden of the Debt.
-      Caller of the Count: >-
-        Calls the points of a game from the marker stones, and keeps the tally the Keeper records.
+      First Keeper:
+        description: >-
+          Names the third court for every suit between two cities, and strikes from the court any Keeper found to have taken a gift.
+        heldBy: 4
+      Keeper of the Court:
+        description: >-
+          Holds a city's court beside its solar pyramid, accepts or refuses a suit, sets its day and its count, and sends each judgment to the Presiding Ch'alish Tq'an and the Warden of the Debt.
+        heldBy: 3
+      Caller of the Count:
+        description: >-
+          Calls the points of a game from the marker stones, and keeps the tally the Keeper records.
+        heldBy: 2
       Keeper of the Judgment Stones: >-
         Cuts each judgment of the court, the names of the sides and what the loser owes, into the stones that line the court's walls.
   seat: null

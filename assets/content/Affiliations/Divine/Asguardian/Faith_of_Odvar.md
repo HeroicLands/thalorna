@@ -47,10 +47,14 @@ data:
         Founder of a hov, honored as its father or mother for life.
       Landsgudi: >-
         Priest of the land, who hallows the ting island and speaks for the Ten with one voice.
-      Hofsgudi: >-
-        Keeper of a named rune-hall, its stores and its blet.
-      Rune-caster: >-
-        Reads the carved rune-staves to discern the currents of nelth, a practice properly this clergy's own.
+      Hofsgudi:
+        description: >-
+          Keeper of a named rune-hall, its stores and its blet.
+        heldBy: 3
+      Rune-caster:
+        description: >-
+          Reads the carved rune-staves to discern the currents of nelth, a practice properly this clergy's own.
+        heldBy: 3
   seat: null
   population: {actual: null}
   economy: []

@@ -38,8 +38,10 @@ data:
         description: >-
           Takes the sacrifices of a hidden hov and teaches the observances that raise an offerer to an initiate; no office of the cult answers above him.
     offices:
-      Soulweaver: >-
-        A priest specialized in binding souls to Nahild's service, in life and after death.
+      Soulweaver:
+        description: >-
+          A priest specialized in binding souls to Nahild's service, in life and after death.
+        heldBy: 3
   seat: null
   population: {actual: null}
   economy: []

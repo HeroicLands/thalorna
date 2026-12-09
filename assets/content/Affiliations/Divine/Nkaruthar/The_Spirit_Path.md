@@ -40,18 +40,26 @@ data:
         description: >-
           Long bound and widely consulted; teaches candidates, judges who may attempt the Hunt, and carries the tribe's account of its dealings with its zohira.
     offices:
-      Elder of the Spirit: >-
-        Teacher of candidates and judge of who is ready to attempt the Spirit Hunt, which is the only gate the tradition keeps.
-      Kwendari Zohiring: >-
-        The tribe's shaman: communes with the zohira, interprets their will, and intercedes on the people's behalf.
+      Elder of the Spirit:
+        description: >-
+          Teacher of candidates and judge of who is ready to attempt the Spirit Hunt, which is the only gate the tradition keeps.
+        heldBy: 4
+      Kwendari Zohiring:
+        description: >-
+          The tribe's shaman: communes with the zohira, interprets their will, and intercedes on the people's behalf.
+        heldBy: 3
       Master of the Hunt: >-
         Conducts the Spirit Hunt—names the quarry, sets the ground, and receives the candidate who returns.
       Keeper of a Cairn: >-
         Tends one shrine and the zohira seated at it, and knows what that particular spirit will accept.
-      Interpreter of Signs: >-
-        Reads a zohira's answer where it is given in weather, water, beast or bone rather than in words.
-      Intercessor: >-
-        Carries a petition from the people to a zohira, and carries back what is required in return.
+      Interpreter of Signs:
+        description: >-
+          Reads a zohira's answer where it is given in weather, water, beast or bone rather than in words.
+        heldBy: 3
+      Intercessor:
+        description: >-
+          Carries a petition from the people to a zohira, and carries back what is required in return.
+        heldBy: 3
       Blade-Singer: >-
         Magara office: sings the bond between a Spirit Blade and the zohira within it, and judges when a blade has chosen.
       Bone-Reader: >-

@@ -39,16 +39,26 @@ data:
         description: >-
           Long practiced and widely consulted: teaches the called, judges who may go out for the forty days, and speaks for the tribe's shamans at the moot.
     offices:
-      Weather-Reader: >-
-        A Shaman or Elder Shaman who reads the sky for the dovaq and the moot before a camp moves or a raid rides; where a tribe has a circle of shamans, the circle reads together and can halt a migration for an omen.
-      Healer: >-
-        A Shaman who treats wounds, fevers and the sicknesses of beasts with herbs, the knife and the rites.
-      Keeper of the Laying-Out Ground: >-
-        A Shaman or Elder Shaman who keeps the tribe's yeloz, lays out its dead with their faces to the sky, and knows whose bones lie where.
-      Witness of the Oath: >-
-        A Shaman who stands with the parties while a treaty or a bargain is sworn under open sky, watches the sky as the words are said, and gives the reading aloud afterward.
-      Opener of the Grave: >-
-        An Elder Shaman who digs the grave of one killed unavenged, sets his spear upright in it, and opens it again when the feud is ended.
+      Weather-Reader:
+        description: >-
+          A Shaman or Elder Shaman who reads the sky for the dovaq and the moot before a camp moves or a raid rides; where a tribe has a circle of shamans, the circle reads together and can halt a migration for an omen.
+        heldBy: 3
+      Healer:
+        description: >-
+          A Shaman who treats wounds, fevers and the sicknesses of beasts with herbs, the knife and the rites.
+        heldBy: 3
+      Keeper of the Laying-Out Ground:
+        description: >-
+          A Shaman or Elder Shaman who keeps the tribe's yeloz, lays out its dead with their faces to the sky, and knows whose bones lie where.
+        heldBy: 3
+      Witness of the Oath:
+        description: >-
+          A Shaman who stands with the parties while a treaty or a bargain is sworn under open sky, watches the sky as the words are said, and gives the reading aloud afterward.
+        heldBy: 3
+      Opener of the Grave:
+        description: >-
+          An Elder Shaman who digs the grave of one killed unavenged, sets his spear upright in it, and opens it again when the feud is ended.
+        heldBy: 4
       Caller: >-
         The eldest of the dead person's kin, of any rank, who calls the name to the four winds at the laying-out while the children answer. It is the one rite of the faith that no shaman performs.
   seat: null
