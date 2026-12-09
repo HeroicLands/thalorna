@@ -12,7 +12,7 @@ A money-changer at the [Grand Market Circle]{.name data-type="place/site"} in [[
 
 **Scope:** The Vilérian currency is the standard currency of the western and central [[place-ankrscntnnt|Ankaris]]. It is legal tender in [[affiliation-vylarinmpr|Viléria]], in [[place-helionis|Helionis]], which is independent in fact with formal ties to the empire, and in [[place-byzariargn|Bizaria]], which is annexed in law and governed by its own councils. It is the practical standard of commerce in the kingdoms of the [[place-aureldirgn|Aureldia Region]], the post-imperial commonwealth members. It is accepted as a foreign currency, alongside the local Khelathi system, in the **[[place-nrthrnfrtlrgn|Northern Fertile Region]] of [[place-xerathia|Zerathia]]**: [[place-bethuargn|Bethua Region]], [[place-okharisrgn|Okharis Region]] and [[place-aukhelathrgq|Au'Khelathu Region]]. Outside these regions moneylenders will exchange it, but it is not the dominant medium of exchange.
 
-[[affiliation-tarmex|The Tarmeks Orzan]], the imperial treasury, mints and authorizes the currency. Imperial mints in Vilérian cities strike Ardini and Ogdeli under Tarmeks standards, and Soldeni are minted only at Orzara. The post-imperial polities mint no Vilérian coin of their own. Their commercial life draws on the imperial coinage without producing it.
+[[affiliation-tarmex|The Tarmeks Orzan]], the imperial treasury, mints and authorizes the currency. Imperial mints in Vilérian cities strike Ardini and Ogdeli under Tarmeks standards, and the imperial Soldeni are minted only at Orzara. These imperial issues are the standard coins of the system, and the mints of Helionis strike Ardini and Bits under the same imperial standards. Some polities and cities also strike coin in their own names and to their own standards, among them the [[affiliation-frctyvlthr|Free City of Valthari]] and each city of the [[affiliation-byzarianlg|Bizarian League]]. Such a coin may carry the name of a Vilérian coin, Solden, Ardin or Bit, with a worth of its own; Writing Prices below sets out how such a price is written.
 
 ## The Three Coins
 
@@ -45,6 +45,12 @@ The Ogdel, colloquially the _Bit_, is physically one-eighth of an Ardin, cut fro
 The imperial and provincial mints also strike Bits in advance: clean wedges of silver, more uniform in weight than hand-cut ones, with a small imperial cipher on one face. Mint-struck Bits are preferred wherever weight matters, and hand-cut Bits are accepted but sometimes weighed. The two forms are interchangeable in casual use, and only mint-struck Bits are recognized at face value in formal contracts.
 
 The Bit is the coin of everyday life: a loaf of bread, a tankard of beer, a tip to a porter, a hot pie at a market stall. Most common people handle Bits daily, Ardini weekly and Soldeni never.
+
+## Writing Prices
+
+This note writes a price as a number followed by the coin's mark, with no space between them: α for the Ardin, β for the Bit and $ for the Solden, the $ being an S with a line through it. The α and β are the forms used in print, and a and b, the forms typed on a plain keyboard, may stand in their place; the $ is the same in both. A loaf of common bread costs 2β (2b in plain text), a pint of beer 4β (4b), a simple iron tool 6α (6a) and a peasant's smallholding 5$ to 20$. The mark always follows the number, so a $ before a number is not a Solden. The prices of items of gear are in Ardin.
+
+A price written with the mark alone is in the local coin: 25α is 25 Ardin of the place where the price is asked, whichever polity struck that Ardin. A coin from somewhere else is marked with its polity's code, two capital letters written between the number and the mark: 25EVα (25EVa in plain text) is 25 Élavendre Ardin, and 25VLα is 25 Vilérian Ardin. VL is a code like any other, written when the Vilérian coin is meant away from Viléria, and any other polity's coin takes that polity's code in the same place. This note describes the Vilérian coin, so its own prices, written without a code, are in Vilérian coin. How much one polity's coin is worth against another's of the same name is the GM's choice, and the notes fix no rate between them; a GM may decide, for instance, that 25EVα is worth 32VLα. A game may leave the codes out altogether and read every price as α, β or $ in the local coin. A GM who wants room for trading on the difference may make a polity's Ardin worth something different in Viléria, or to a Vilérian factor, than where it was struck.
 
 ## Sample Prices
 
@@ -227,7 +233,7 @@ Scrip is the medium in which most large transactions are actually settled, inclu
 | **Foreign currency, exchanged through native systems**                          | Taruzel (parallel system; see [[lore-trzlncrncy\|Taruzelian Currency]]); Northern Fertile Region (Khelathi-standard; see [[lore-aukhlthcrncy\|Au'Khelathu Currency]]); [[place-vedyarargn\|Vedyara]] (Merchant Collective; see [[lore-vdyrnbnkng\|Vedyaran Banking]]); [[place-tantsouregin\|Tantsou]] (bureaucratic-ledger; see [[lore-tantsoucrncy\|Tantsou Currency]]) |
 | **Effectively absent or barter-dominated**                                      | [[place-khzryndsrtrgn\|Khazrin]], [[place-dunharargn\|Dunhara]], Southern Savannahs, [[affiliation-nylbtrblntn\|Nyáluba]], distant continents (Kì'ìch'chik, Iseron, Aurionis, Kalihara). See [[lore-bartercnmy\|Barter Economy]] and [[lore-kinhalcrdt\|Kin and Hall Credit]].                                                                                            |
 
-Each polity's own note describes its specific monetary situation in its "Commerce and Currency" section, including local arrangements, exchange rates and credit-system interactions.
+Each polity's own note describes its specific monetary situation in its "Commerce and Currency" section, including local arrangements and credit-system interactions.
 
 ## Practical Notes
 
