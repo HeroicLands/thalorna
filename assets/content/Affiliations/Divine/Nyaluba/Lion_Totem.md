@@ -40,8 +40,10 @@ data:
     offices:
       Guardian of the Pact-Baobab: >-
         Warden of the tree in central Ruwozi country under which Nyoli Ruwozi swore the Long Pact, and of who may approach it.
-      Zherami Nyende: >-
-        Spirit-Speaker of the lion, who addresses the guide on the clan's behalf at the cattle-seasons and before any open challenge.
+      Zherami Nyende:
+        description: >-
+          Spirit-Speaker of the lion, who addresses the guide on the clan's behalf at the cattle-seasons and before any open challenge.
+        heldBy: 3
       Griot of the Ruwozi: >-
         Keeper of the lion genealogies and of the memory-song of the Pact's swearing.
       Initiator: >-

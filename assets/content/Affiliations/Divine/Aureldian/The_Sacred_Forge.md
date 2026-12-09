@@ -39,12 +39,18 @@ data:
         description: >-
           Supreme priest or priestess overseeing every Sacred Forge temple and its clergy across western Ankaris.
     offices:
-      Hamsarnor: >-
-        Supreme priest or priestess overseeing every Sacred Forge temple and its clergy across western Ankaris.
-      Hammer-Priests: >-
-        Ordained clergy who lead individual temples, consecrate forges, bless craftspeople and train the acolytes; themselves typically accomplished smiths.
-      Acolytes: >-
-        Younger initiates, many of them apprentices to master smiths, learning the practical craft alongside theology.
+      Hamsarnor:
+        description: >-
+          Supreme priest or priestess overseeing every Sacred Forge temple and its clergy across western Ankaris.
+        heldBy: 4
+      Hammer-Priests:
+        description: >-
+          Ordained clergy who lead individual temples, consecrate forges, bless craftspeople and train the acolytes; themselves typically accomplished smiths.
+        heldBy: 3
+      Acolytes:
+        description: >-
+          Younger initiates, many of them apprentices to master smiths, learning the practical craft alongside theology.
+        heldBy: 2
       Lay Order: >-
         The guild masters in good standing who belong to the faith without ordination, through whom it reaches the smiths' guilds of every city.
   seat: null

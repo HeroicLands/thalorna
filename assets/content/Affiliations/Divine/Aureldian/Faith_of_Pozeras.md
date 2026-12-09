@@ -39,12 +39,18 @@ data:
         description: >-
           The nominal apex of a uniquely decentralized and mobile priesthood—an archivist of travelers rather than a commander of them.
     offices:
-      Tramar: >-
-        The nominal apex of a uniquely decentralized and mobile priesthood—an archivist of travelers rather than a commander of them.
-      Tramor: >-
-        The Keepers of Roads—fifty to a hundred ordained priests stationed at way-shrines and crossings, scattered by design.
-      Acolytes of the Road: >-
-        Initiates who travel with a Tramor before they are given a shrine of their own.
+      Tramar:
+        description: >-
+          The nominal apex of a uniquely decentralized and mobile priesthood—an archivist of travelers rather than a commander of them.
+        heldBy: 4
+      Tramor:
+        description: >-
+          The Keepers of Roads—fifty to a hundred ordained priests stationed at way-shrines and crossings, scattered by design.
+        heldBy: 3
+      Acolytes of the Road:
+        description: >-
+          Initiates who travel with a Tramor before they are given a shrine of their own.
+        heldBy: 2
       Way-Shrines: >-
         The shrines along the roads at which the Tramori are stationed and travelers are blessed.
   seat: null

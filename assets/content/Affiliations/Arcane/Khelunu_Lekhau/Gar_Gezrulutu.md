@@ -41,8 +41,10 @@ data:
     offices:
       Warden of the Tracks: >-
         Sets and maintains the workings on the desert roads, water-stations and quarry-camps.
-      Keeper of the Sealed Forms: >-
-        Holds the House's plague and drought formulae, which are kept under the same restriction as Gar-Zelgút's treatises though they are not themselves Chaos.
+      Keeper of the Sealed Forms:
+        description: >-
+          Holds the House's plague and drought formulae, which are kept under the same restriction as Gar-Zelgút's treatises though they are not themselves Chaos.
+        heldBy: 3
   seat: khelunu
   population: {actual: null}
   economy: []

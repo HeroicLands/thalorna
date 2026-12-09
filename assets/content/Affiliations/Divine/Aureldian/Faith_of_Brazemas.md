@@ -39,16 +39,24 @@ data:
         description: >-
           High Priest of the Storm: primary voice of the god and interpreter of his will as revealed in natural phenomena, consulted by kings and city councils.
     offices:
-      Bravsarnor: >-
-        High Priest of the Storm: primary voice of the god and interpreter of his will as revealed in natural phenomena, consulted by kings and city councils.
-      Bravsar: >-
-        The Priests of Storms—thirty or forty ordained clergy across the cities and coastal settlements, who keep the temples and advise farmers, merchants and sailors.
-      Bravlir: >-
-        Young acolytes and apprentices, typically youths who survived a near-fatal storm or show unusual sensitivity to weather.
+      Bravsarnor:
+        description: >-
+          High Priest of the Storm: primary voice of the god and interpreter of his will as revealed in natural phenomena, consulted by kings and city councils.
+        heldBy: 4
+      Bravsar:
+        description: >-
+          The Priests of Storms—thirty or forty ordained clergy across the cities and coastal settlements, who keep the temples and advise farmers, merchants and sailors.
+        heldBy: 3
+      Bravlir:
+        description: >-
+          Young acolytes and apprentices, typically youths who survived a near-fatal storm or show unusual sensitivity to weather.
+        heldBy: 2
       Weather-Watcher: >-
         Tracks storm patterns and rainfall and reports omens to the central temple.
-      Storm-Reader: >-
-        Sells predictions to maritime merchants—a specialism many Bravlili settle into.
+      Storm-Reader:
+        description: >-
+          Sells predictions to maritime merchants—a specialism many Bravlili settle into.
+        heldBy: 2
   seat: null
   range: [ankrscntnnt]
   population: {actual: null}

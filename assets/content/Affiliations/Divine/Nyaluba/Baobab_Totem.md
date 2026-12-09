@@ -41,8 +41,10 @@ data:
         Custodian of one ancient tree and the village gathered around it; by custom the senior griot of that village holds the office.
       Senior Griot: >-
         Keeper of the Long Pact and of the genealogies of all five clans—the office on which the confederation's memory rests.
-      Zherami Nyende: >-
-        Spirit-Speaker of the baobab, who addresses the guide at the seasons and at every gathering held beneath it.
+      Zherami Nyende:
+        description: >-
+          Spirit-Speaker of the baobab, who addresses the guide at the seasons and at every gathering held beneath it.
+        heldBy: 3
       Keeper of the Tally: >-
         Recorder of the offerings owed by each household of the village to its tree.
       Initiator: >-

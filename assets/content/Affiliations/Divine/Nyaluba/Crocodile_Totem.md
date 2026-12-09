@@ -37,10 +37,14 @@ data:
         description: >-
           Long practiced, teaching initiates and sitting on the council, where their word carries the greater weight in what the younger Spirit-Speakers dispute.
     offices:
-      Guardian of a Crossing: >-
-        Warden of one dangerous reach or ford and of who may enter it; a different Spirit-Speaker holds each, and none holds two.
-      Zherami Nyende: >-
-        Spirit-Speaker of the crocodile—the most sought of any clan's, called across the savannahs for judgment, healing and the negotiation of difficult spirits.
+      Guardian of a Crossing:
+        description: >-
+          Warden of one dangerous reach or ford and of who may enter it; a different Spirit-Speaker holds each, and none holds two.
+        heldBy: 3
+      Zherami Nyende:
+        description: >-
+          Spirit-Speaker of the crocodile—the most sought of any clan's, called across the savannahs for judgment, healing and the negotiation of difficult spirits.
+        heldBy: 3
       Griot of the Kolembozi: >-
         Keeper of the river genealogies, which name the crocodiles as well as the people.
       Keeper of the Tally: >-

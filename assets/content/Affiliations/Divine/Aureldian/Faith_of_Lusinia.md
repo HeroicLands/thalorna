@@ -39,12 +39,18 @@ data:
         description: >-
           High Priestess or High Priest, typically a figure of great age and wisdom.
     offices:
-      Sirela: >-
-        High Priestess or High Priest, typically a figure of great age and wisdom.
-      Sarnor: >-
-        Ordained clergy of the World-Weaver, keeping the rites of growth and making.
-      Acolytes of the Spring: >-
-        Young initiates training in spiritual practice alongside gardening, herbalism and midwifery.
+      Sirela:
+        description: >-
+          High Priestess or High Priest, typically a figure of great age and wisdom.
+        heldBy: 4
+      Sarnor:
+        description: >-
+          Ordained clergy of the World-Weaver, keeping the rites of growth and making.
+        heldBy: 3
+      Acolytes of the Spring:
+        description: >-
+          Young initiates training in spiritual practice alongside gardening, herbalism and midwifery.
+        heldBy: 2
       Marendalon of Growing Things: >-
         The body in which the faith's practical knowledge of cultivation is held and taught.
   seat: null

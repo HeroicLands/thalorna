@@ -39,12 +39,18 @@ data:
         description: >-
           High Priestess or High Priest—the title is used regardless of gender—typically an elderly visionary whose dreams have guided kingdoms.
     offices:
-      Nirvena: >-
-        High Priestess or High Priest—the title is used regardless of gender—typically an elderly visionary whose dreams have guided kingdoms.
-      Ozel: >-
-        Ordained dream-healers and interpreters of vision, trained for years in lucid dreaming and the reading of symbols.
-      Dunir: >-
-        Acolytes and servants of the night, who keep the temples through the dark hours, tend the sacred lamps and prepare the sleeping chambers.
+      Nirvena:
+        description: >-
+          High Priestess or High Priest—the title is used regardless of gender—typically an elderly visionary whose dreams have guided kingdoms.
+        heldBy: 4
+      Ozel:
+        description: >-
+          Ordained dream-healers and interpreters of vision, trained for years in lucid dreaming and the reading of symbols.
+        heldBy: 3
+      Dunir:
+        description: >-
+          Acolytes and servants of the night, who keep the temples through the dark hours, tend the sacred lamps and prepare the sleeping chambers.
+        heldBy: 2
       House of Sleep: >-
         The temple-house in which petitioners sleep to receive their dreams.
   seat: null

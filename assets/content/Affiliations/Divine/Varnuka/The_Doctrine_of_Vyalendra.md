@@ -37,16 +37,24 @@ data:
         description: >-
           "Supreme Master"—senior priest of a temple, granted only after a rigorous philosophical examination, and expected to have published.
     offices:
-      Parema-Achorya: >-
-        "Supreme Master"—senior priest of a temple, granted only after a rigorous philosophical examination, and expected to have published.
-      Achorya: >-
-        The working priesthood: scholar-priests trained in architecture, mathematics and theological argument as well as liturgy.
-      Antevosin: >-
-        "One who dwells near"—acolytes, often of mature age, drawn from the building trades and the academies.
+      Parema-Achorya:
+        description: >-
+          "Supreme Master"—senior priest of a temple, granted only after a rigorous philosophical examination, and expected to have published.
+        heldBy: 4
+      Achorya:
+        description: >-
+          The working priesthood: scholar-priests trained in architecture, mathematics and theological argument as well as liturgy.
+        heldBy: 3
+      Antevosin:
+        description: >-
+          "One who dwells near"—acolytes, often of mature age, drawn from the building trades and the academies.
+        heldBy: 2
       Examiner: >-
         Conducts the philosophical examination on which the Parema-Achorya rank turns.
-      Temple Architect: >-
-        The Achorya charged with a building work, this tradition's priesthood and its building trade being the same people.
+      Temple Architect:
+        description: >-
+          The Achorya charged with a building work, this tradition's priesthood and its building trade being the same people.
+        heldBy: 3
   seat: null
   population: {actual: null}
   economy: []

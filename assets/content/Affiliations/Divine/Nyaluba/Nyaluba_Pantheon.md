@@ -41,12 +41,18 @@ data:
         Keeper of the genealogies, the standing pacts and the memory-songs—a people who do not write keep their whole record in this office.
       Drum-Speaker: >-
         Carries word across the drum-network, and keeps the ceremonial drumming without which the rites do not begin.
-      Zherami Nyende: >-
-        The Spirit-Speaker who addresses the spirits for the clan and reports what they answer.
-      Elder Shaman: >-
-        Of the council whose judgment settles what the younger Spirit-Speakers dispute; the tradition's nearest thing to authority, and it is collective.
-      Guardian of a Sacred Site: >-
-        Warden of one grove, crossing, cairn or Old Heto, and of who may approach it. A different shaman holds each site; nobody holds two.
+      Zherami Nyende:
+        description: >-
+          The Spirit-Speaker who addresses the spirits for the clan and reports what they answer.
+        heldBy: 3
+      Elder Shaman:
+        description: >-
+          Of the council whose judgment settles what the younger Spirit-Speakers dispute; the tradition's nearest thing to authority, and it is collective.
+        heldBy: 4
+      Guardian of a Sacred Site:
+        description: >-
+          Warden of one grove, crossing, cairn or Old Heto, and of who may approach it. A different shaman holds each site; nobody holds two.
+        heldBy: 3
       Initiator: >-
         Conductor of the ordeal by which an aspirant becomes an initiate, and judge of who is ready to attempt it.
       Mask-Maker: >-

@@ -45,8 +45,10 @@ data:
         Holds the litany by which a soul is guided through the night, and is answerable for its exactness at every hour.
       Binder of the Chamber: >-
         Sets the workings in the deepest chambers—the zaglu-warriors, dumatu that wake at a broken seal, and the revenant-wardens, terebu set to walk the dark with their wits about them.
-      Reader of the Sealed Work: >-
-        Alone permitted to open a sealed chamber to correct a failed binding, and required to reseal it the same night.
+      Reader of the Sealed Work:
+        description: >-
+          Alone permitted to open a sealed chamber to correct a failed binding, and required to reseal it the same night.
+        heldBy: 4
   seat: khelunu
   population: {actual: null}
   economy: []

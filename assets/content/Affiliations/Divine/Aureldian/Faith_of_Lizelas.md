@@ -39,12 +39,18 @@ data:
         description: >-
           High Priestess, and occasionally High Priest, though the role is more often filled by a woman.
     offices:
-      Lizena: >-
-        High Priestess, and occasionally High Priest, though the role is more often filled by a woman.
-      Sarnor: >-
-        Ordained priestesses and priests serving as healers, midwives, gardeners and officiants at marriages.
-      Acolytes of the Garden: >-
-        Initiates training in both spiritual practice and the practical work of the garden.
+      Lizena:
+        description: >-
+          High Priestess, and occasionally High Priest, though the role is more often filled by a woman.
+        heldBy: 4
+      Sarnor:
+        description: >-
+          Ordained priestesses and priests serving as healers, midwives, gardeners and officiants at marriages.
+        heldBy: 3
+      Acolytes of the Garden:
+        description: >-
+          Initiates training in both spiritual practice and the practical work of the garden.
+        heldBy: 2
       House of Healing: >-
         The infirmary the priesthood keeps, and the face the faith shows the sick.
   seat: null

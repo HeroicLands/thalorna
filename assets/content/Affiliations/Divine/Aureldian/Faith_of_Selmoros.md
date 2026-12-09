@@ -43,10 +43,14 @@ data:
         description: >-
           Held by one among the Limori; the hierarchy is defined by wisdom and philosophical depth rather than administrative rank.
         heldBy: 3
-      Limor: >-
-        The Threshold Keepers—twenty or thirty ordained priests across the cities of western Ankaris, who perform funeral rites and keep the temple records of the dead.
-      Novices of the Silent Watch: >-
-        Young men and women, often survivors of a near-death experience, in extensive training in funerary practice and theology.
+      Limor:
+        description: >-
+          The Threshold Keepers—twenty or thirty ordained priests across the cities of western Ankaris, who perform funeral rites and keep the temple records of the dead.
+        heldBy: 3
+      Novices of the Silent Watch:
+        description: >-
+          Young men and women, often survivors of a near-death experience, in extensive training in funerary practice and theology.
+        heldBy: 2
   seat: null
   range: [ankrscntnnt]
   population: {actual: null}

@@ -37,16 +37,26 @@ data:
         description: >-
           "Master of Dreams"—senior priest of a monastery or temple; almost always a proven oneiromancer of many years' standing.
     offices:
-      Svopna-Achorya: >-
-        "Master of Dreams"—senior priest of a monastery or temple; almost always a proven oneiromancer of many years' standing.
-      Dorshaka: >-
-        "Seer"—the working priesthood, trained in dream-reading, meditation, and the careful recording of the dreams brought by the faithful.
-      Nidrapala: >-
-        "Keeper of Sleep"—acolytes who attend the dream-chambers and keep watch over sleeping petitioners.
-      Keeper of the Dream-Record: >-
-        Holds the monastery's accumulated recording of dreams brought by the faithful, against which new ones are read.
-      Chamber-Warden: >-
-        The Nidrapala on watch over a sleeping petitioner, answerable for what happens while they sleep.
+      Svopna-Achorya:
+        description: >-
+          "Master of Dreams"—senior priest of a monastery or temple; almost always a proven oneiromancer of many years' standing.
+        heldBy: 4
+      Dorshaka:
+        description: >-
+          "Seer"—the working priesthood, trained in dream-reading, meditation, and the careful recording of the dreams brought by the faithful.
+        heldBy: 3
+      Nidrapala:
+        description: >-
+          "Keeper of Sleep"—acolytes who attend the dream-chambers and keep watch over sleeping petitioners.
+        heldBy: 2
+      Keeper of the Dream-Record:
+        description: >-
+          Holds the monastery's accumulated recording of dreams brought by the faithful, against which new ones are read.
+        heldBy: 3
+      Chamber-Warden:
+        description: >-
+          The Nidrapala on watch over a sleeping petitioner, answerable for what happens while they sleep.
+        heldBy: 2
   seat: null
   population: {actual: null}
   economy: []

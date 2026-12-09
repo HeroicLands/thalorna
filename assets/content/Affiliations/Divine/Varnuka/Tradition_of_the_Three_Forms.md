@@ -37,16 +37,26 @@ data:
         description: >-
           "Master of the Three"—senior priest of a temple, ordained to serve all three forms at once. The rank is difficult to attain; most priests specialize in one and serve the others.
     offices:
-      Triyacharya: >-
-        "Master of the Three"—senior priest of a temple, ordained to serve all three forms at once. The rank is difficult to attain; most priests specialize in one and serve the others.
-      Achorya: >-
-        The working priesthood, ordained to one of the three forms but required to keep the rites of the other two.
-      Seboka: >-
-        "Servant"—acolytes and assistants, who train at least five years in all three forms before requesting ordination to one.
-      Achorya of a Form: >-
-        A working priest ordained to one of the three, who nonetheless keeps the rites of the other two.
-      Keeper of the Three Rites: >-
-        Charged with the temple's observance of all three forms in their proper proportion, which is what the Sampradeya exists to maintain.
+      Triyacharya:
+        description: >-
+          "Master of the Three"—senior priest of a temple, ordained to serve all three forms at once. The rank is difficult to attain; most priests specialize in one and serve the others.
+        heldBy: 4
+      Achorya:
+        description: >-
+          The working priesthood, ordained to one of the three forms but required to keep the rites of the other two.
+        heldBy: 3
+      Seboka:
+        description: >-
+          "Servant"—acolytes and assistants, who train at least five years in all three forms before requesting ordination to one.
+        heldBy: 2
+      Achorya of a Form:
+        description: >-
+          A working priest ordained to one of the three, who nonetheless keeps the rites of the other two.
+        heldBy: 3
+      Keeper of the Three Rites:
+        description: >-
+          Charged with the temple's observance of all three forms in their proper proportion, which is what the Sampradeya exists to maintain.
+        heldBy: 4
   seat: null
   population: {actual: null}
   economy: []

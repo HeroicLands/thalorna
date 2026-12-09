@@ -37,16 +37,26 @@ data:
         description: >-
           "Root of the Burning"—senior priest of a regional chapter; a rare rank, since most of the sect's authority rests with individual priests on the road.
     offices:
-      Dahona-Mulka: >-
-        "Root of the Burning"—senior priest of a regional chapter; a rare rank, since most of the sect's authority rests with individual priests on the road.
-      Jvelita: >-
-        "Kindled One"—the ordinary priesthood: itinerant, typically traveling alone or in pairs, each carrying their own ember-vessel.
-      Bhosma: >-
-        "Ash"—novices, who serve a five-year probation of travel and work before being entrusted with a vessel of their own.
-      Ember-Bearer: >-
-        A Jvelita entrusted with a vessel of their own, which is what ordination in this sect actually confers.
-      Chapter Root: >-
-        The Dahona-Mulka of a region, on the rare occasions a chapter is settled enough to have one.
+      Dahona-Mulka:
+        description: >-
+          "Root of the Burning"—senior priest of a regional chapter; a rare rank, since most of the sect's authority rests with individual priests on the road.
+        heldBy: 4
+      Jvelita:
+        description: >-
+          "Kindled One"—the ordinary priesthood: itinerant, typically traveling alone or in pairs, each carrying their own ember-vessel.
+        heldBy: 3
+      Bhosma:
+        description: >-
+          "Ash"—novices, who serve a five-year probation of travel and work before being entrusted with a vessel of their own.
+        heldBy: 2
+      Ember-Bearer:
+        description: >-
+          A Jvelita entrusted with a vessel of their own, which is what ordination in this sect actually confers.
+        heldBy: 3
+      Chapter Root:
+        description: >-
+          The Dahona-Mulka of a region, on the rare occasions a chapter is settled enough to have one.
+        heldBy: 4
   seat: null
   population: {actual: null}
   economy: []

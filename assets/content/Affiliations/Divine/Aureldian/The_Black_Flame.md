@@ -39,14 +39,22 @@ data:
         description: >-
           Also styled Ashlord. Each leads a semi-independent cell or warband and operates alone; the faith recognizes no Hamsarnor and no supreme authority, and alliances between Wardens are temporary.
     offices:
-      Flame-Warden: >-
-        Also styled Ashlord. Each leads a semi-independent cell or warband and operates alone; the faith recognizes no Hamsarnor and no supreme authority, and alliances between Wardens are temporary.
-      Scorchmaster: >-
-        Those who have undergone the highest ordeals and proven themselves as warriors and believers; lieutenants to a Flame-Warden, who train acolytes and lead its operations.
-      Aspirant: >-
-        Also called Acolytes of Ash—the newest members, who have passed the basic ordeals and sworn oaths to Ústaron's destructive vision.
-      Ashlord: >-
-        An alternative style for a Flame-Warden, used where the warband is large enough to hold territory.
+      Flame-Warden:
+        description: >-
+          Also styled Ashlord. Each leads a semi-independent cell or warband and operates alone; the faith recognizes no Hamsarnor and no supreme authority, and alliances between Wardens are temporary.
+        heldBy: 4
+      Scorchmaster:
+        description: >-
+          Those who have undergone the highest ordeals and proven themselves as warriors and believers; lieutenants to a Flame-Warden, who train acolytes and lead its operations.
+        heldBy: 3
+      Aspirant:
+        description: >-
+          Also called Acolytes of Ash—the newest members, who have passed the basic ordeals and sworn oaths to Ústaron's destructive vision.
+        heldBy: 2
+      Ashlord:
+        description: >-
+          An alternative style for a Flame-Warden, used where the warband is large enough to hold territory.
+        heldBy: 4
       High Flame-Warden of Viléria:
         description: >-
           Held by a Flame-Warden. Oversees the faith's registered temples in the Vilérian Empire from the Ashen Temple in Orzara and keeps order among their Flame-Wardens by the weight of his own standing, not by any rank above theirs.

@@ -38,12 +38,18 @@ data:
         description: >-
           Senior priest of one shrine, answerable for its register, its stores and its refusals.
     offices:
-      Keeper of the Col: >-
-        Senior priest of one shrine; answers for the register, the stores and every blessing refused.
-      Register-writer: >-
-        Enters who crossed, with how many beasts, in whose employ and on what day—the only written account of traffic on the wall that is not a customs document.
-      Fire-watcher: >-
-        Keeps the fire alive through the closed months; the work by which the line measures everyone in it.
+      Keeper of the Col:
+        description: >-
+          Senior priest of one shrine; answers for the register, the stores and every blessing refused.
+        heldBy: 4
+      Register-writer:
+        description: >-
+          Enters who crossed, with how many beasts, in whose employ and on what day—the only written account of traffic on the wall that is not a customs document.
+        heldBy: 3
+      Fire-watcher:
+        description: >-
+          Keeps the fire alive through the closed months; the work by which the line measures everyone in it.
+        heldBy: 2
       Reader of the Cistern Wall: >-
         Keeps the count of the dead by name, and recites it at the turn of the closed season.
   seat: pssshrines

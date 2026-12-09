@@ -43,8 +43,10 @@ data:
         Holds the sealed accounts of the chaos god—his nature, his manifestations, his methods of attack—and decides who may read them.
       Reader of Broken Work: >-
         Called to a working that has failed or been tampered with, to determine which of its forms is live, which is bluff, and which has been turned.
-      Second of the Watch: >-
-        A practitioner seconded from another House for a term, who returns to it afterward and is thereafter watched for life.
+      Second of the Watch:
+        description: >-
+          A practitioner seconded from another House for a term, who returns to it afterward and is thereafter watched for life.
+        heldBy: 2
   seat: null
   range: [khelunu, yathtelgu]
   population: {actual: null}

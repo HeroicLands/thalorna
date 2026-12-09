@@ -39,8 +39,10 @@ data:
     offices:
       Guardian of a Forest Path: >-
         Warden of one route into the rainforest margin and of the observances a party must keep upon it.
-      Zherami Nyende: >-
-        Spirit-Speaker of the leopard, who addresses the guide before a trading party departs and on its return.
+      Zherami Nyende:
+        description: >-
+          Spirit-Speaker of the leopard, who addresses the guide before a trading party departs and on its return.
+        heldBy: 3
       Griot of the Sengala: >-
         Keeper of the trade genealogies, and of which foreign peoples the clan stands in what relation to.
       Drum-Speaker: >-

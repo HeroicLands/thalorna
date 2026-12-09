@@ -35,12 +35,16 @@ data:
         description: >-
           The priests and philosophers of the god, who are of the Circle by claiming to be and hold no rank within it. There is nothing above this.
     offices:
-      Circle of the Threshold: >-
-        The loose, constantly shifting fellowship of priests and philosophers that is the whole of the faith's organization.
+      Circle of the Threshold:
+        description: >-
+          The loose, constantly shifting fellowship of priests and philosophers that is the whole of the faith's organization.
+        heldBy: 3
       Hermit of Chaos: >-
         One who has withdrawn entirely, holding no place in the Circle and consulted precisely because of it.
-      Acolyte of the Threshold: >-
-        An initiate attached to a single teacher rather than to the faith at large.
+      Acolyte of the Threshold:
+        description: >-
+          An initiate attached to a single teacher rather than to the faith at large.
+        heldBy: 2
   seat: null
   range: [ankrscntnnt]
   population: {actual: null}

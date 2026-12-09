@@ -38,12 +38,16 @@ data:
         description: >-
           Holds a polity's standing warrant, settles which deaths are asked at and which are not, and answers to that polity's court for every consultation done under it.
     offices:
-      Warrant-holder: >-
-        Holds a polity's standing warrant and decides which deaths are asked at; answerable to that polity's court for every consultation done under it.
+      Warrant-holder:
+        description: >-
+          Holds a polity's standing warrant and decides which deaths are asked at; answerable to that polity's court for every consultation done under it.
+        heldBy: 4
       Framer of the Question: >-
         Puts the court's dispute into the one sentence a dying breath can answer, and is not the keeper who asks it.
-      Witness of Record: >-
-        One of the two who hear the answer and set it down; a consultation heard by one witness is not evidence anywhere.
+      Witness of Record:
+        description: >-
+          One of the two who hear the answer and set it down; a consultation heard by one witness is not evidence anywhere.
+        heldBy: 2
       Keeper of the Register: >-
         Holds the record of every consultation made under a warrant, open to the court that issued it and to nobody else.
   seat: null

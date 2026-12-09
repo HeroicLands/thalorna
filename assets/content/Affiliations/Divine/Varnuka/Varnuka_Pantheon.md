@@ -34,12 +34,16 @@ data:
         description: >-
           Ordained into one of the four schools—Agmi-pantra, Svapnasari Sameja, Triyanga Sampradeya, Vyalendravada—each of which carries its own ladder. Priesthood in Varnuka belongs to the school, never to the god.
     offices:
-      Householder: >-
-        Keeps the household shrine and its observances, which is what devotion to a Varnukan god ordinarily consists of.
+      Householder:
+        description: >-
+          Keeps the household shrine and its observances, which is what devotion to a Varnukan god ordinarily consists of.
+        heldBy: 1
       Vreta-Holder: >-
         Under, or having completed, a named Ordeal for Favor of a particular god.
-      Achorya: >-
-        The working priest of a sampradeya, whose ordination is to the school and whose service is to whichever gods its doctrine requires.
+      Achorya:
+        description: >-
+          The working priest of a sampradeya, whose ordination is to the school and whose service is to whichever gods its doctrine requires.
+        heldBy: 3
   seat: null
   population: {actual: null}
   economy: []

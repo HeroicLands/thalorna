@@ -39,12 +39,18 @@ data:
         description: >-
           High Priestess or High Priest, typically an older priestess who has spent a lifetime at the bedsides of the dying.
     offices:
-      Valmena: >-
-        High Priestess or High Priest, typically an older priestess who has spent a lifetime at the bedsides of the dying.
-      Sarnor of Twilight: >-
-        Ordained priests who serve as healers to the terminally ill and counselors to the bereaved.
-      Acolytes of Decay: >-
-        Initiates learning the rites of the waning and the care of those who are ending.
+      Valmena:
+        description: >-
+          High Priestess or High Priest, typically an older priestess who has spent a lifetime at the bedsides of the dying.
+        heldBy: 4
+      Sarnor of Twilight:
+        description: >-
+          Ordained priests who serve as healers to the terminally ill and counselors to the bereaved.
+        heldBy: 3
+      Acolytes of Decay:
+        description: >-
+          Initiates learning the rites of the waning and the care of those who are ending.
+        heldBy: 2
       Hospices of the Waning Moon: >-
         The houses the faith keeps for the dying, and its most visible work.
   seat: null

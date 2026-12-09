@@ -39,12 +39,18 @@ data:
         description: >-
           Each major city's temple is governed by its own High Priestess—or High Priest, though priestesses are far more common. There is no centralized hierarchy above them.
     offices:
-      High Priestess of a Temple: >-
-        Each major city's temple is governed by its own High Priestess—or High Priest, though priestesses are far more common. There is no centralized hierarchy above them.
-      Priestesses of the Temple: >-
-        Ordained clergy who manage daily worship, keep the sacred spaces and counsel those seeking the goddess's favor.
-      Acolytes: >-
-        Younger devotees in training, not yet ordained, who study the theology of prosperity and often serve as scribes and administrators.
+      High Priestess of a Temple:
+        description: >-
+          Each major city's temple is governed by its own High Priestess—or High Priest, though priestesses are far more common. There is no centralized hierarchy above them.
+        heldBy: 4
+      Priestesses of the Temple:
+        description: >-
+          Ordained clergy who manage daily worship, keep the sacred spaces and counsel those seeking the goddess's favor.
+        heldBy: 3
+      Acolytes:
+        description: >-
+          Younger devotees in training, not yet ordained, who study the theology of prosperity and often serve as scribes and administrators.
+        heldBy: 2
       Temple Companion: >-
         A practitioner of courtesanship consecrated to the goddess and understood as a sacred priestess in her own right—a formally recognized office of this faith.
   seat: null

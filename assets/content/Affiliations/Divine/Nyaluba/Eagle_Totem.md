@@ -41,8 +41,10 @@ data:
         description: >-
           Warden of one ruin of the stone-builders and of who may enter it; held by a different Spirit-Speaker for each, and by no outsider ever.
         heldBy: 3
-      Zherami Nyende: >-
-        Spirit-Speaker of the eagle, who carries word between the living clan and the dead who built in stone.
+      Zherami Nyende:
+        description: >-
+          Spirit-Speaker of the eagle, who carries word between the living clan and the dead who built in stone.
+        heldBy: 3
       Griot of the Ngonzi: >-
         Keeper of the highland genealogies, including the contested descent from the stone-builders.
       Mask-Maker: >-
