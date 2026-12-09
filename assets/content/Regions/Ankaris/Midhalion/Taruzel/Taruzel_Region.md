@@ -7,7 +7,16 @@ description: The Taruzelian archipelago in the eastern Vilérian Sea, off the co
 tags: [region]
 data:
   demonym: null
-  lore: []
+  lore:
+    - harbordue
+    - hullstrongroom
+    - roadpaidthrice
+    - seaowednothing
+    - trzlncrncy
+    - fleetreview
+    - tamzirbattle
+    - taruzelbetrayal
+    - taruzelwar
   parents: [midhalnrgn]
   routes:
     - {to: helionis, bearing: N, mode: ship, days: 5, terrain: [open-sea]}

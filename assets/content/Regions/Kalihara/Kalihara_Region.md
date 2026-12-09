@@ -7,7 +7,20 @@ description: The inhabited country of the island of Kalihara—jungle lowlands, 
 tags: [region]
 data:
   demonym: Kaliharan
-  lore: [humanflk, hstrykalihara, elderrefusd, klhrprttrd, lasttendings, klhrcurfalt, klhrlakerise]
+  lore:
+    - humanflk
+    - hstrykalihara
+    - elderrefusd
+    - klhrprttrd
+    - lasttendings
+    - klhrcurfalt
+    - klhrlakerise
+    - kaliharanclt
+    - factortwice
+    - klhrflora
+    - itharisul
+    - klhrsnctrs
+    - walksreckon
   parents: [klhrcntnnt]
   population: {actual: 3000000}
   packFolder: kalihara

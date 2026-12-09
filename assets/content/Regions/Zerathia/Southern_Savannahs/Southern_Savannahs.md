@@ -7,7 +7,7 @@ description: The vast subtropical grasslands of southern Zerathia—open herd-co
 tags: [region]
 data:
   demonym: null
-  lore: [humanflk]
+  lore: [humanflk, twodispersals, nyalubahist, stonetongue, swearbaobab]
   parents: [xerathia]
   borders: [{to: cntrlrnfrsts, bearing: N}]
   routes: [{to: cntrlrnfrsts, bearing: N, mode: land, days: 30, terrain: [plain, jungle]}]

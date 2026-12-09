@@ -8,7 +8,18 @@ tags: [region, aureldia]
 data:
   culture: aureldianclt
   demonym: Aureldian
-  lore: [humanflk, grukarfolk, flksenali, flkkhazar]
+  lore:
+    - humanflk
+    - grukarfolk
+    - flksenali
+    - flkkhazar
+    - hstryaureldia
+    - ustaranschism
+    - pelwarpepl
+    - pelwarmigr
+    - longnhrtnc
+    - silentpassage
+    - thunderheadvigil
   parents: [ankrscntnnt]
   borders: [{to: nrdlndsrgn, bearing: N}, {to: vrystwald, bearing: N}]
   population: {actual: 11000000}

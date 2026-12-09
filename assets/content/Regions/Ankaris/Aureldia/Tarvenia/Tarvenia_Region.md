@@ -6,7 +6,18 @@ subType: region
 description: "Region of the Aureldian heartland—patchwork of independent fiefdoms, city-states, and free territories bound by shared Tarveni language and warrior culture."
 data:
   demonym: null
-  lore: []
+  lore:
+    - tarvfallsawy
+    - horngorgebtl
+    - sealedwordfnd
+    - lowlandstaken
+    - summerwar
+    - ularrekelect
+    - adepthail
+    - lightatfront
+    - motheryesno
+    - lowerendsong
+    - fairverses
   parents: [aureldirgn]
   population: {actual: 3500000}
   borders:

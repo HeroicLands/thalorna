@@ -7,7 +7,24 @@ description: The largest and emptiest country of Ankaris—desert and dry grassl
 tags: [region]
 data:
   demonym: null
-  lore: [humanflk, swdsclndr]
+  lore:
+    - humanflk
+    - swdsclndr
+    - comingdown
+    - golemcrtr
+    - waterunder
+    - wemaqcalling
+    - roadnights
+    - turemrecital
+    - velkunsong
+    - khazrynclt
+    - basinbldrs
+    - wemaqbattle
+    - turembrkng
+    - zargandfall
+    - frstorqwnq
+    - towercities
+    - ownedoasis
   parents: [ankrscntnnt]
   borders:
     - {to: velanthrgn, bearing: W}

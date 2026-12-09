@@ -6,7 +6,25 @@ subType: region
 description: "Woodland kingdom where Senali and humans coexist in a culture of music, prophecy, and ancient magic—the only human realm in Ankaris where the Elder Races walk openly as equals."
 data:
   demonym: null
-  lore: [humanflk]
+  lore:
+    - humanflk
+    - aelendnppl
+    - elavendrnppl
+    - blacksnow
+    - northshorefire
+    - nelgancross
+    - firesnelgan
+    - firstcrown
+    - lowestpoolpct
+    - sorvandaclose
+    - elvtribute
+    - seasnlcncls
+    - roadsendlmnt
+    - springguest
+    - handsbarnight
+    - theasking
+    - seventowers
+    - elavendriclt
   parents: [aureldirgn]
   population: {actual: 2000000}
   borders:

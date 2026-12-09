@@ -7,7 +7,16 @@ description: Trackless equatorial jungle at the heart of Zerathia—teeming with
 tags: [region]
 data:
   demonym: null
-  lore: [humanflk, flksenali]
+  lore:
+    - humanflk
+    - flksenali
+    - yesomaclt
+    - kubindoclt
+    - pewayeclt
+    - gorgfolkclt
+    - luwandoclt
+    - bikoclt
+    - rainforhist
   parents: [xerathia]
   borders:
     - {to: okharisrgn, bearing: N}

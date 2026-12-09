@@ -8,7 +8,7 @@ tags: [region]
 data:
   culture: kiichchikclt
   demonym: null
-  lore: [kiichchikclt]
+  lore: [kiichchikclt, housename, latefire, lvngflmrnds, itsaniclndr]
   parents: [kiichchik]
   population: {actual: 28000000}
   packFolder: kiichchik

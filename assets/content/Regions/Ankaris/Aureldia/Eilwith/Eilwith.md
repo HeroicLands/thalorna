@@ -6,7 +6,26 @@ subType: region
 description: "Great island north-west of Élavendre across the cold sea—deeply legendary. The Peshtar Wilderness holds the north-west, Stormveld the mountainous north, Ondareth the west and south-west, and Aldorath and Dúnavarre the east and south-east, around a great central lake."
 data:
   demonym: null
-  lore: []
+  lore:
+    - kingshlwcrwn
+    - endgreatwar
+    - ondarethfall
+    - jointcrown
+    - dunavarresynod
+    - saelvricrusade
+    - stormveldtkn
+    - aelwythanclt
+    - vorgaldcut
+    - grukarcomes
+    - vargfukar
+    - coldfordhead
+    - hildricplay
+    - reevesthrees
+    - kingswassail
+    - lonagarclt
+    - kelivrentrny
+    - peshtarclans
+    - khazariclt
   parents: [aureldirgn]
   routes: [{to: elavendre, bearing: SE, mode: ship, days: 5, terrain: [open-sea, coast]}]
   population: {actual: 670000}

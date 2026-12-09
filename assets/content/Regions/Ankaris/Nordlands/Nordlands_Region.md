@@ -7,7 +7,53 @@ description: The frozen fjord-lands of northern Ankaris—homeland of the Nordme
 tags: [region]
 data:
   demonym: Nordmen
-  lore: [nordheimnclt]
+  lore:
+    - nordheimnclt
+    - aldarhringur
+    - aldarlok
+    - asvinir
+    - dulmvargur
+    - ginnauga
+    - gnumborinn
+    - heimsask
+    - heimsormur
+    - domseycount
+    - compactsignd
+    - southrnfleets
+    - stormveldtkn
+    - threewinters
+    - westrnvoyages
+    - hugvin
+    - minnir
+    - munvin
+    - skjalfgeir
+    - thrunhamarr
+    - thursaett
+    - thursblot
+    - tvelgaett
+    - valdrengir
+    - vetrulfur
+    - nagengir
+    - jol
+    - sumarmal
+    - nrdlndsfnrl
+    - nrdlndsraid
+    - kinhalcrdt
+    - nordfirstsit
+    - nordkinwars
+    - nalthmrktkng
+    - vthgrdsccwrs
+    - mlgnahstry
+    - nrdhmhstry
+    - nrgadhstry
+    - storalddraskborg
+    - trgdahstry
+    - nrdlndsseal
+    - renewalwound
+    - njordurritlbinding
+    - nrdlndswhal
+    - vthgdhstry
+    - varkhadcnq
   parents: [ankrscntnnt]
   borders:
     - {to: aureldirgn, bearing: S}

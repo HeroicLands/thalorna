@@ -6,7 +6,7 @@ subType: region
 description: "The forest-and-river belt south and east of the Nordlands, north of Aureldia and west of Velanthia—taiga, mixed woodland and slow rivers held by the Varokh."
 data:
   demonym: null
-  lore: [varokhiclt]
+  lore: [varokhiclt, varkhadcnq]
   parents: [ankrscntnnt]
   borders:
     - {to: nrdlndsrgn, bearing: NW}

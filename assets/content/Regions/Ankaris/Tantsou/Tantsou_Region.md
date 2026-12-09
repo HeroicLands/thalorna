@@ -7,7 +7,38 @@ description: The Tantsou heartland—the mountain-guarded river basins and plain
 tags: [region]
 data:
   demonym: Tantsou
-  lore: [humanflk]
+  lore:
+    - humanflk
+    - celestlrdr
+    - clstlpnthn
+    - fvlmntlrds
+    - infrnlrlms
+    - mandatehvn
+    - tuijarevolt
+    - marriage
+    - medicine
+    - personlnms
+    - phlsphyleiwo
+    - tseising
+    - tantsouclt
+    - annaljenshou
+    - hearthaccount
+    - lastrecordiron
+    - petitionseals
+    - unnumberedtwr
+    - tantsoumrchclt
+    - tantsoutribclt
+    - henhatoutsouclt
+    - clndrstrlgy
+    - elderraces
+    - southfamine
+    - tantsouaccsn
+    - wogenunion
+    - numerology
+    - weizhairui
+    - chaizho
+    - longnhrtnc
+    - khazariclt
   parents: [ankrscntnnt]
   borders:
     - {to: khzryndsrtrgn, bearing: W}

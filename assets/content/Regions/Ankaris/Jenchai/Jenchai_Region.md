@@ -7,7 +7,7 @@ description: The Jenchai archipelago—a great volcanic island, a lesser island 
 tags: [region]
 data:
   demonym: Jenchai
-  lore: [humanflk]
+  lore: [humanflk, tsaigenverse, hstryjenchai, empseatwar]
   parents: [ankrscntnnt]
   borders: [{to: easternstrt, bearing: W}]
   routes: [{to: easternstrt, bearing: W, mode: ship, days: 1, terrain: [open-sea]}]

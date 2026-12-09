@@ -7,7 +7,7 @@ description: The Midhalión basin—a cross-continental constellation of politie
 tags: [region]
 data:
   demonym: null
-  lore: [humanflk, grukarfolk, flksenali, flkkhazar]
+  lore: [humanflk, grukarfolk, flksenali, flkkhazar, empirdclne, hstrymdhln]
   parents: [ankrscntnnt]
   population: {actual: 38000000}
   packFolder: midhalion

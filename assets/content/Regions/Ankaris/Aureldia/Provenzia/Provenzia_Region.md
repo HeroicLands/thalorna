@@ -6,7 +6,19 @@ subType: region
 description: "The rich southwest of Aureldia, a kingdom of chartered cities between a warm sea and a cold ocean, where crown, peers and cities share power under the Charter of Rights and a frontier war with Tarvénia runs by the season."
 data:
   demonym: null
-  lore: []
+  lore:
+    - bloodhillsbtl
+    - bloodfields
+    - tiravlenbattle
+    - malnebris
+    - aurelianefound
+    - velarikreign
+    - charterwar
+    - warprinces
+    - provenzianclt
+    - courtlylove
+    - saltpansongs
+    - ellevirsa
   parents: [aureldirgn]
   population: {actual: 5000000}
   borders:

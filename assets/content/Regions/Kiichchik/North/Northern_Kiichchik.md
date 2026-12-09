@@ -16,6 +16,7 @@ data:
     - shuqashclt
     - tikupilaritclt
     - kawiskakclt
+    - nrthcopprcrncy
   parents: [kiichchik]
   population: {actual: 3500000}
   packFolder: kiichchik

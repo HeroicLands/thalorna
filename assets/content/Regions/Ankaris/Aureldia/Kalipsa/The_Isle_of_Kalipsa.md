@@ -8,7 +8,7 @@ tags: [region, island, coastal]
 data:
   culture: kalipsanclt
   demonym: Kalipsi
-  lore: [humanflk]
+  lore: [humanflk, calypsacivilwar]
   parents: [aureldirgn]
   routes: [{to: elavendre, bearing: S, mode: ship, days: 2, terrain: [open-sea, coast]}]
   population: {actual: 45000}

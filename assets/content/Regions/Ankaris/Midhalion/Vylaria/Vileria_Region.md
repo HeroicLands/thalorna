@@ -7,7 +7,28 @@ description: "The heartland of the Vilérian Empire on the northern shore of the
 tags: []
 data:
   demonym: null
-  lore: []
+  lore:
+    - commissioncmp
+    - deltaexped
+    - arzanasedict
+    - huntingyears
+    - westernwars
+    - vylariages
+    - commoncal
+    - vylarianclt
+    - eveningsongs
+    - morningcall
+    - maskspraise
+    - goldbandsng
+    - thefounding
+    - kandrol
+    - nartumrefuse
+    - archivefire
+    - olcassabtl
+    - brkensuccsn
+    - easternline
+    - restorehouse
+    - veteranslaw
   parents: [midhalnrgn]
   borders:
     - {to: velanthrgn, bearing: N}

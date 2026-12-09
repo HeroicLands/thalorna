@@ -7,7 +7,59 @@ description: The productive belt along Zerathia's northern shore—three distinc
 tags: [region]
 data:
   demonym: null
-  lore: [humanflk]
+  lore:
+    - humanflk
+    - childfloods
+    - akhrestcrown
+    - eternallibrary
+    - lutu
+    - westernestates
+    - bethuanclt
+    - risakostest
+    - stelaquzuqa
+    - qethgezerker
+    - qettelgu
+    - khelunulekha
+    - aukhlthcrncy
+    - bethuahist
+    - azletssn
+    - geletssn
+    - sealedgran
+    - foreignhs
+    - hillhouse
+    - seahouse
+    - thaulgau
+    - akhcountmon
+    - crossmound
+    - akhdivriver
+    - failfloods
+    - akhfirsttab
+    - sacredhand
+    - greatremovl
+    - khelathhist
+    - akhhsmeqes
+    - judgfalseuq
+    - akhpriestthr
+    - qalezusanction
+    - searaiders
+    - bethuasep
+    - eastroad
+    - akhstruckhs
+    - sunhouse
+    - akhsunroad
+    - thronelnz
+    - templetrib
+    - vylconquest
+    - twothrones
+    - sheluessn
+    - firstoccasion
+    - readingweigh
+    - zelgeru
+    - rethzethu
+    - okharinclt
+    - scalesoath
+    - ashbornsong
+    - okharishist
   parents: [xerathia]
   population: {actual: 26000000}
   packFolder: northernfertileregion

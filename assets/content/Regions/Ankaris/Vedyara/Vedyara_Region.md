@@ -7,7 +7,48 @@ description: The southeastern subcontinent of Ankaris, bounded to the north by t
 tags: [region, endowed, held]
 data:
   demonym: Vedyaran
-  lore: [vedyariclt]
+  lore:
+    - vedyariclt
+    - chayacondm
+    - cutthread
+    - janpdform
+    - bhmplraise
+    - stndrdmdstn
+    - vdyrnbnkng
+    - balvfunad
+    - rjprprotct
+    - agecopyists
+    - agekingdoms
+    - agepatrons
+    - passcharter
+    - compactpeace
+    - conchdoor
+    - drwnngseat
+    - vylndrkngs
+    - marupalfl
+    - fieldelephnt
+    - wellbrk1
+    - foundingage
+    - hardgenrtn
+    - hghlndfndn
+    - hghlndwar
+    - hundredcrwn
+    - kindlford
+    - mhndkngdm
+    - lastgldrd
+    - moonsettle
+    - nineice
+    - vylndrcrwn
+    - emptycrct
+    - silenthall
+    - thirdcmpct
+    - agmipartng
+    - unburnford
+    - unnumbrdage
+    - widowaccl
+    - rcitkngsmhnd
+    - fortydays
+    - mdstncnt
   parents: [ankrscntnnt]
   borders:
     - {to: dunharargn, bearing: NW}

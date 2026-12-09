@@ -7,7 +7,38 @@ description: Crossroads region of southern Ankaris—a transitional zone of city
 tags: [region]
 data:
   demonym: Helládian
-  lore: [humanflk]
+  lore:
+    - humanflk
+    - heladwells
+    - daughtercts
+    - heladsilverveil
+    - heladvezhnur
+    - huntingyears
+    - byzarianclt
+    - fivedefects
+    - lifekitvarn
+    - twosealed
+    - helioniteclt
+    - keelburning
+    - unreceived
+    - helionscnq
+    - panepistfnd
+    - heladcompact
+    - heladconcordat
+    - heladeastwar
+    - firstgames
+    - heladhist
+    - heladlandngs
+    - heladordinance
+    - heladpelagtrty
+    - heladreswear
+    - heladthyrsiege
+    - heladcitadel
+    - heladtruce
+    - heladturnedwrk
+    - heladharbors
+    - heladweighing
+    - helladcal
   parents: [midhalnrgn]
   borders:
     - {to: velanthrgn, bearing: N}

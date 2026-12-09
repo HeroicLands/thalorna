@@ -7,7 +7,14 @@ description: "Vast southern desert of the Dunhari: the settled Kingdom of Amrada
 tags: [region]
 data:
   demonym: Dunharan
-  lore: [humanflk]
+  lore:
+    - humanflk
+    - exilecoming
+    - lastguestreading
+    - blackstonesode
+    - vahrundenun
+    - amradfndng
+    - circlrefusl
   parents: [ankrscntnnt]
   borders:
     - {to: khzryndsrtrgn, bearing: N}
