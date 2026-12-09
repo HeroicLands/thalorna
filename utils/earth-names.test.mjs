@@ -132,12 +132,23 @@ test("the guard audits an entry that suppresses nothing and one that matches no 
 });
 
 test("the data.english key passes and the word elsewhere is still refused", () => {
+    // A note opens on frontmatter; without it the file reads as a guide.
+    const asNote = (yaml, body = "") => `---\n${yaml}---\n${body}`;
     const note = 'data:\n  english: {demonym: "Aelendan", reading: "ay-LEN-dun"}\n';
-    assert.deepEqual(findEarthNames("a.md", note), []);
-    assert.deepEqual(findEarthNames("a.md", "data:\n  english:\n    demonym: Aelendan\n"), []);
-    assert.equal(findEarthNames("a.md", note + "The English rendering is rhymed.").length, 1);
-    assert.equal(findEarthNames("a.md", "data:\n  english: {demonym: English}").length, 1);
-    assert.equal(findEarthNames("a.md", "data:\n    english: x").length, 1);
+    assert.deepEqual(findEarthNames("a.md", asNote(note)), []);
+    assert.deepEqual(
+        findEarthNames("a.md", asNote("data:\n  english:\n    demonym: Aelendan\n")),
+        [],
+    );
+    assert.equal(
+        findEarthNames("a.md", asNote(note, "The English rendering is rhymed.")).length,
+        1,
+    );
+    assert.equal(
+        findEarthNames("a.md", asNote("data:\n  english: {demonym: English}\n")).length,
+        1,
+    );
+    assert.equal(findEarthNames("a.md", asNote("data:\n    english: x\n")).length, 1);
 });
 
 test("the data.english key passes in a flow-style data map", () => {

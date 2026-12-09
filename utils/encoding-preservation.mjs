@@ -1393,6 +1393,10 @@ const REVISED_PROSE = new Map([
                 "tenth of a _gezan_ is a _qelu_ in the street and a _qezelet_ on an attestation,",
                 "tenth of a gezan is a qelu in the street and a _qezelet_ on an attestation,",
             ],
+            [
+                "Khelathi is the ancient and sacred tongue of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], the monumental empire spanning the southern reaches of the [[place-xerathia|Zerathia]] continent. For over three millennia, Khelathi has served as the language of state, ritual, and sacred knowledge—deeply intertwined with the religious and magical traditions that form the bedrock of Khelathi civilization. Even as vernacular speech has evolved, the written and ritual languages remain largely frozen in their classical forms, creating a diglossia between the formal religious register and the spoken dialects of common life.",
+                "Khelathi is the ancient and sacred tongue of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], the monumental empire spanning the southern reaches of the [[place-xerathia|Zerathia]] continent. For over three millennia, Khelathi has been the language of state, ritual, and sacred knowledge, bound up with the religious and magical traditions on which Khelathi civilization rests. Even as vernacular speech has evolved, the written and ritual languages remain largely frozen in their classical forms, creating a diglossia between the formal religious register and the spoken dialects of common life.",
+            ],
         ],
     ],
     [
@@ -1427,6 +1431,18 @@ const REVISED_PROSE = new Map([
                 "The practice of _eth-kethrun_ (taking a true name) marks the transition to adulthood. A young person earns their true name through a deed of significance, and thereafter this becomes their primary identifier. Some individuals hold multiple names from different periods of their life, each encoding a chapter of their biography.",
                 "The practice of eth-kethrun (taking a true name) marks the transition to adulthood. A young person earns their true name through a deed of significance, and thereafter this becomes their primary identifier. Some individuals hold multiple names from different periods of their life, each encoding a chapter of their biography.",
             ],
+            [
+                "**Derivational Morphology:** Varokhi employs productive derivational suffixes to create new words from roots, allowing speakers considerable freedom to coin new terms. This makes the language highly adaptive to new situations and technologies.",
+                "**Derivational Morphology:** Varokhi employs productive derivational suffixes to create new words from roots, allowing speakers considerable freedom to coin new terms. This lets the language adapt easily to new situations and new tools.",
+            ],
+            [
+                "Armund, Arnmund, Arnrád, Athalrik, Athalwin, Balthgar, Balthrith, Balthulf, Brunjár, Brunjulf, Dagbán, Dagrith, Domrik, Domvith, Domwin, Dorghár, Dorgulf, Druthrik, Druthulf, Edrarith, Edrigar, Ermarik, Erthmund, Erthran, Erthrik, Erthulf, Falkwin, Frithgár, Frithrád, Frodhelm, Frodrik, Garbán, Garstein, Garulf, Grimbán, Grimhár, Grimrik, Harmund, Harskald, Hildrik, Hildwin, Hrodar, Hrodmund, Mahnrád, Mahnulf, Othgar, Othwin, Radwin, Rikmund, Skaldár, Skaldwin, Skathrik, Skathulf, Sundgar, Sundrith, Sundrik, Thalrith, Thalwin, Theodbán, Theodhár, Theodmund, Thornak, Thornulf, Thragrim, Thrastein, Thrawald, Vandarik, Vandhelm, Vethar, Vethgar, Wíthgar, Vithmund, Vithskorn, Vristmund, Vristulf, Waldarik, Waldhár, Waldulf, Wítharik, Wulfbán, Wulfrád, Wulfstein",
+                "Armund, Arnmund, Arnrád, Athalrik, Athalwin, Balthgar, Balthrith, Balthulf, Brunjár, Brunjulf, Dagbán, Dagrith, Domrik, Domvith, Domwin, Dorghár, Dorgulf, Druthrik, Druthulf, Edrarith, Edrigar, Ermarik, Ermulf, Erthmund, Erthran, Erthrik, Erthulf, Falkwin, Frithgár, Frithrád, Frodgar, Frodhelm, Frodrik, Garbán, Garstein, Garulf, Grimbán, Grimhár, Grimhelm, Grimrik, Harmund, Harskald, Harulf, Hildrik, Hildwin, Hrodar, Hrodmund, Mahnrád, Mahnulf, Othgar, Othwin, Radwin, Rikmund, Skaldár, Skaldwin, Skathrik, Skathulf, Sundgar, Sundrith, Sundrik, Thalmund, Thalrith, Thalwin, Theodbán, Theodhár, Theodmund, Thornak, Thornil, Thornulf, Thragrim, Thrastein, Thrawald, Vandarik, Vandhelm, Vethar, Vethgar, Wíthgar, Vithmund, Vithskorn, Vristmund, Vristulf, Waldarik, Waldhár, Waldulf, Wítharik, Wulfbán, Wulfrád, Wulfstein",
+            ],
+            [
+                "Árhilda, Arwin, Arnhilda, Arnwin, Athalrún, Athalwa, Balthilda, Balthwin, Brunjara, Dagrún, Dagwin, Dómhilda, Dómrika, Domrún, Druthilda, Druthwin, Edrarún, Edrilda, Eldrún, Ermawin, Ermina, Erthilda, Erthwin, Falkilda, Falkwen, Frithilda, Frithwen, Fródhilda, Frodrún, Frodwin, Gárhilda, Garwin, Grimhilda, Grimwin, Harwen, Hildawin, Hildris, Hildrún, Hródara, Hródila, Hrodwin, Mahnilda, Othrún, Othwen, Rádhilda, Radrún, Ríkhilda, Rikwin, Skaldrún, Skaldwen, Skathilda, Skathrún, Skathwin, Sundilda, Sundwira, Sundwin, Thaldrá, Thalrún, Thalwen, Theodris, Theodrún, Theodwin, Thornila, Thornina, Thornwin, Thrarún, Thrawin, Vandilda, Vethwin, Vithilda, Vithwin, Vristwin, Waldrún, Waldwin, Wíthilda, Withrún, Wulfrún, Wulfwin",
+                "Árhilda, Arwin, Arnhilda, Arnwin, Athalrún, Athalwa, Balthilda, Balthwin, Brunjara, Dagrún, Dagwin, Dómhilda, Dómrika, Domrún, Druthilda, Druthwin, Edrarún, Edrilda, Eldrún, Ermawin, Ermina, Erthilda, Erthwin, Falkilda, Falkwen, Frithilda, Frithwen, Fródhilda, Frodrún, Frodwin, Gárhilda, Garwin, Grimhilda, Grimwin, Harwen, Hildawin, Hildris, Hildrún, Hródara, Hródila, Hrodwin, Mahnilda, Othrún, Othwen, Rádhilda, Radris, Radrún, Ríkhilda, Rikwin, Skaldrún, Skaldwen, Skathilda, Skathrún, Skathwin, Sundilda, Sundwira, Sundwin, Thaldrá, Thalrún, Thalwen, Theodris, Theodrún, Theodwin, Thornila, Thornina, Thornwin, Thrarún, Thrawin, Vandilda, Vethwin, Vithilda, Vithwin, Vristwin, Waldrún, Waldwin, Wíthilda, Withrún, Wulfrún, Wulfwin",
+            ],
         ],
     ],
     [
@@ -1447,6 +1463,14 @@ const REVISED_PROSE = new Map([
             [
                 "**A person** carries a given name and a clan or tribe, joined by _nu_: [[being-tabesnfnjr|Tabeso nu Fénjara]] is Tabeso, of the [[affiliation-fenjara|Fénjara]]. A man's given name commonly closes on _-o_, and a woman's on _-a_; the name lists above hold the names in use, and a name of standing such as _Nyoli Ruwozi_ passes from one holder to the next.",
                 "**A person** carries a given name and a clan or tribe, joined by _nu_: [[being-tabesnfnjr|Tabeso nu Fénjara]] is Tabeso, of the [[affiliation-fenjara|Fénjara]]. A man's given name commonly closes on _-o_, and a woman's on _-a_; the name lists above hold the names in use, and a name of standing such as Nyoli Ruwozi passes from one holder to the next.",
+            ],
+            [
+                "Nyáluban possesses a sophisticated system of long-distance communication through drum patterns that encode tonal and phonological information. The drum patterns follow the tonal melody of the language, permitting skilled drummers to transmit complex messages over distances of up to 10-20 kilometers. This system encodes:",
+                "Nyáluban has a system of long-distance communication through drum patterns that encode tonal and phonological information. The drum patterns follow the tonal melody of the language, permitting skilled drummers to transmit complex messages over distances of up to 10-20 kilometers. This system encodes:",
+            ],
+            [
+                "In the last 500 years, intensifying contact with neighboring peoples (particularly peoples speaking [[skill-okharclng|Okharik Language]] to the north) has introduced loanwords, particularly in the domains of trade, warfare, and new technologies. These loanwords are often phonetically adapted to fit Nyáluban phonotactic patterns.",
+                "In the last 500 years, intensifying contact with neighboring peoples (particularly peoples speaking [[skill-okharclng|Okharik Language]] to the north) has introduced loanwords, particularly in the domains of trade, warfare, and new tools and crafts. These loanwords are often phonetically adapted to fit Nyáluban phonotactic patterns.",
             ],
         ],
     ],
