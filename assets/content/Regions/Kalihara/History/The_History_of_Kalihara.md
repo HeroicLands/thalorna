@@ -22,7 +22,7 @@ The custodians' tradition places the teachers on the island more than a hundred 
 
 ## The Count of Walks
 
-The island counts its years from the year its tradition gives for the morning it woke to find its teachers gone. The count is kept in Walks, the ten years between one [Tenth-Year Walk]{.name data-type="lore/custom"} and the next, and Visvaan's archive counts more than eight hundred of them ([[lore-walksreckon|The Reckoning by Walks]]). Everything after the departure is the keeping: the custodians tending the works by procedure, exactly, every morning, and the lineages holding the land, each named for the feature it tends.
+The island counts its years from the year its tradition gives for the morning it woke to find its teachers gone. The count is kept in Walks, the ten years between one [Tenth-Year Walk]{.name data-type="lore/custom"} and the next, and Visvaan's archive puts them at some eight hundred by its own count ([[lore-walksreckon|The Reckoning by Walks]]). Everything after the departure is the keeping: the custodians tending the works by procedure, exactly, every morning, and the lineages holding the land, each named for the feature it tends.
 
 In the first generations after the departure the offices went to the people the works answered. The offices passed into the lineages and became hereditary, and the answering did not follow the blood. The order of standing and the map of who is answered have disagreed ever since, and the island has lived with the disagreement for the eighty centuries it counts without a quarrel it could not settle by agreement.
 

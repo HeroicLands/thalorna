@@ -27,7 +27,7 @@ The Reckoning by Walks is how [[place-klhrcntnnt|Kalihara]] counts its years. It
 
 ## The Count
 
-The count belongs to the custodians of [[affiliation-tharivaan|Thari-vaan]]. Each sanctuary keeps the count of its own Tenth-Year Walks, the rounds its senior custodians make of their region's works once in every ten years. The count of the whole island is kept at [[place-veshvaan|Visvaan]], whose archive numbers the Walks from the year the islanders hold that the teachers left them the works. That reckoning has run past its eight-hundredth Walk without a break, and the island keeps no other: no count from a founding, a reign or a council.
+The count belongs to the custodians of [[affiliation-tharivaan|Thari-vaan]]. Each sanctuary keeps the count of its own Tenth-Year Walks, the rounds its senior custodians make of their region's works once in every ten years. The count of the whole island is kept at [[place-veshvaan|Visvaan]], whose archive numbers the Walks from the year the islanders hold that the teachers left them the works. That reckoning stands at some eight hundred Walks by the archive's own count, and the island keeps no other: no count from a founding, a reign or a council.
 
 A year before the count is written as so many years before the Walks, and the custodians use the form only for the accounts of the teachers' time. A date in a sanctuary's own count serves its region; a date that the Council or the archive records is set against Visvaan's.
 

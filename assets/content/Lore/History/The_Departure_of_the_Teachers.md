@@ -39,7 +39,7 @@ In their account, what followed was quick. The teachers went to the caretakers o
 
 The instructions survive within the practice of [[affiliation-tharivaan|The Living Whole]]. Nothing in the inherited tending marks which procedures were added at the end, and the custodians cannot explain what the additions were for.
 
-The departure falls in 7248 BF. The Kaliharans do not hold the year: their tradition puts the departure some eighty centuries back, and the custodians count their Walks from the year that tradition gives it ([[lore-walksreckon|the Reckoning by Walks]]). The arrival, the raising and the Senali visit are tradition too, reckoned in centuries. The record names no destination or subsequent fate.
+The departure falls in 7248 BF. The Kaliharans do not hold the year: their tradition puts the departure some eighty centuries back, and the custodians count their Walks from the year that tradition gives it, not from the true one, which falls some fifty years later ([[lore-walksreckon|the Reckoning by Walks]]). The arrival, the raising and the Senali visit are tradition too, reckoned in centuries. The record names no destination or subsequent fate.
 
 ## See Also {#see-also}
 

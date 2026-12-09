@@ -38,7 +38,7 @@ In **The Raising of Kalihara**, the islanders describe a civilization taught to 
 
 The Kaliharans call their teachers Ithari and hold that they were taught because teaching was the right way to treat the people the teachers found. That is the islanders' understanding of the gift; the account does not explain the teachers' purposes beyond it.
 
-The raising falls around 9000 BF, nearly a hundred centuries before the present. Kaliharan tradition keeps the span as a count in centuries and no year, and no surviving record fixes one. The departure is tradition in the same way, though custodianship is counted from it.
+The raising falls around 9000 BF, nearly a hundred centuries before the present. Kaliharan tradition keeps the span as a count in centuries and no year, and no surviving record fixes one. The departure is tradition in the same way, and custodianship is counted from the year that tradition gives it.
 
 [[lore-itharisul|Precursor Stone]] gives the private custodial account.
 
