@@ -35,7 +35,8 @@ data:
     - {key: incense, model: miscgear-incense, name: "Funeral incense", kind: miscgear}
     - {key: scalesweig, model: miscgear-scalesweig, kind: miscgear}
     - {key: keys, model: miscgear-keys, name: "Keys of the shop", kind: miscgear}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 12}}
+    - {key: twentytatoken, model: miscgear-twentytatoken, kind: miscgear, system: {quantity: 4}}
+    - {key: tatoken, model: miscgear-tatoken, kind: miscgear, system: {quantity: 16}}
 sohl:
   items:
     - {model: sohl-sohl-attribute-agl, system: {scoreBase: 11}}
@@ -72,7 +73,8 @@ sohl:
     - {key: incense, model: thalorna-sohl-miscgear-incense}
     - {key: scalesweig, model: thalorna-sohl-miscgear-scalesweig}
     - {key: keys, model: thalorna-sohl-miscgear-keys}
-    - {key: pence, model: thalorna-sohl-miscgear-pence}
+    - {key: twentytatoken, model: thalorna-sohl-miscgear-twentytatoken, system: {quantity: 4}}
+    - {key: tatoken, model: thalorna-sohl-miscgear-tatoken, system: {quantity: 16}}
   system:
     body:
       structure:
