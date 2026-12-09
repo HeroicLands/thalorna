@@ -75,7 +75,7 @@ The same queen chartered the guild of [[affiliation-garmelnu|Gar'Melnu]], so the
 
 ## A Century Before Taruzel
 
-The separation of Bethua belongs to the age in which the [[affiliation-vylarinmpr|Vilérian Empire]] and its neighbors began losing provinces ([[lore-empirdclne|the Decline Begins]]). Provénzia—now the [[affiliation-kngdmprvnz|Kingdom of Provénzia]]—drifted out of its empire's hands without a war and became a realm in all but name; Bethua, on the southern shore of the same sea, left its own metropole by war, and the Khelathi court lent the gold openly, as a loan, with its engineers walking the capital's streets. About a century later the court repeated the arrangement for [[affiliation-cnfdrtntrzlnstts|Taruzel]], in secret and under the name of humanitarian commerce.
+The separation of Bethua belongs to the age in which the [[affiliation-vylarinmpr|Vilérian Empire]] and its neighbors began losing provinces ([[lore-empirdclne|the Decline Begins]]). In the same years Provénzia—now the [[affiliation-kngdmprvnz|Kingdom of Provénzia]]—won a charter from its empire after its estates had fought the governor's legion for nine years, and became a realm in all but name ([[lore-charterwar|The War of the Charter]]). Bethua, on the southern shore of the same sea, left its own metropole by a war that foreign money paid for: the Khelathi court lent the gold openly, as a loan, with its engineers walking the capital's streets. About a century later the court repeated the arrangement for [[affiliation-cnfdrtntrzlnstts|Taruzel]], in secret and under the name of humanitarian commerce.
 
 ## What It Left {#what-it-left}
 

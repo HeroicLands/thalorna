@@ -8,7 +8,7 @@ tags: [history, velanthia]
 data: {culture: velanthclt, packFolder: velanthia}
 ---
 
-[[place-velanthrgn|Velanthia]] keeps its history the way it keeps its grain: in many barns, none of them counted by the same hand. The river-courts keep coronation rolls, the Hosts keep their founding lines, the granary monasteries keep their vows and the merchant houses keep their ledgers, and no one of them keeps the whole. **The History of Velanthia** reads them together, from the first dated event the land's own notes give to the harvest of 720 AF, and closes each part on what it left for a party to meet.
+[[place-velanthrgn|Velanthia]] keeps its history the way it keeps its grain: in many barns, none of them counted by the same hand. The river-courts keep coronation rolls, the Hosts keep their founding lines, the granary monasteries keep their vows and the merchant houses keep their ledgers, and no one of them keeps the whole. **The History of Velanthia** reads them together, from the first event the land dates to the harvest of 720 AF, and closes each part on what it left for a party to meet.
 
 Every year here is a year of [[lore-commoncal|the Vilérian Calendar]]. Where an event belongs to a neighbor or to the world, it is named and linked, and its own note tells it.
 

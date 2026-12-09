@@ -51,7 +51,7 @@ data:
         - whether any fort held a garrison after the sun-house closed
 ---
 
-Ask a drover of the [[place-sthmrchsrgn|South Marches]] who built the forts on the long wells and he will give you the name of the clan that owns the well now. The first builders are older than any clan's claim, and they were Khelathi.
+The drovers of the [[place-sthmrchsrgn|South Marches]] call each fort on the long wells by the clan that owns the well now. The first builders are older than any clan's claim, and they were Khelathi.
 
 ## The Reach West
 
@@ -61,17 +61,17 @@ The court sent an embassy with an army behind it. The embassy carried gifts and 
 
 ## The Forts
 
-The South Marches have no river, and a column cannot cross them on what it brings. So the army dug and deepened wells along the line of march, and built a fort at each one: a chain of walled posts across the dry country, each a day from the next, with cisterns, barracks and a store for the tribute that was to come back along the road. The Khelathi name for the chain is [[place-khuqetzalu|Khuqet-Zalu]], the southern desert-march. The Okharik temple-cities received the embassy and paid, and the first carriers came east.
+The South Marches have no river, and a column cannot cross them on what it brings. So the army dug and deepened wells along the line of march, and built a fort at each one: a chain of walled posts across the dry country, each a day from the next, with cisterns, barracks and a store for the tribute that was to come back along the road. The Khelathi name for the chain is [[place-khuqetzalu|Khuqet-Zalu]], the southern desert-march. What came back along the road is told two ways. The Khelathi record says the Okharik temple-cities paid the Gar-Au's due and that the first carriers came east with it. The temple-cities say they received the envoys with gifts and sent them home with gifts, and that what the Khelathi booked as tribute was the guest-price of a long road.
 
 ## Why It Failed
 
-The venture was the sun-house's and it ended with the sun-house. When the house closed in 1822 ST (289 BF) and the court went back to [[place-galezkara|Galezkara]], the new house had no use for a distant claim that cost a garrison a year in wells and grain. The tribute stopped, the garrisons were called in, and the forts were left standing across a country nobody in the valley wanted to hold. The generation the venture lasted is the longest the Khelathi record admits.
+The venture was the sun-house's and it ended with the sun-house. When the house closed in 1822 ST (289 BF) and the court went back to [[place-galezkara|Galezkara]], the new house had no use for a distant claim that cost a garrison a year in wells and grain. The carriers stopped coming east, the garrisons were called in, and the forts were left standing across a country nobody in the valley wanted to hold. The generation the venture lasted is the longest the Khelathi record admits.
 
 ## What It Left {#what-it-left}
 
 - **The forts.** Broken mud-brick, standing cisterns and a chain of dry-country wells that the free companies of the Marches use as lairs ([[place-khuqetzalu|Khuqet-Zalu]]).
 - **A wariness.** The Okharik temple-cities treat a Khelathi embassy as a thing that wants something, and have done so since.
-- **An unclaimed treasury.** Somewhere along the chain, the tribute of one generation that nobody came east to collect.
+- **An unclaimed treasury.** Somewhere along the chain, what the court booked as one generation's tribute, which nobody came east to collect.
 
 ## See Also {#see-also}
 

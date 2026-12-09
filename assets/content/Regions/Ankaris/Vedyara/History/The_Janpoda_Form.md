@@ -29,7 +29,7 @@ data:
         - whether "nearly three thousand years" is a count or a figure of speech; no record on the subcontinent reaches so far
 ---
 
-Ask a janpoda's **Dutsa** (envoy) how old his republic is, and he will give you two answers in the same breath. His own janpoda is as old as its temple, and that he can date. The form it takes is older than anything on the subcontinent that keeps a date: nearly three thousand years, by the janpodas' own reckoning, which puts its beginning somewhere about 2250 BF.
+A janpoda gives its age two ways, and its **Dutsa** (envoy) gives both in the same breath. His own janpoda is as old as its temple, and that he can date. The form it takes is older than anything on the subcontinent that keeps a date: nearly three thousand years, by the janpodas' own reckoning, which puts its beginning somewhere about 2250 BF.
 
 **The Janpoda Form** is that claim. A cluster of villages owns its land collectively through a temple. The temple keeps the irrigation works, the boundary stones, the granary, the genealogies and the codes, and the householders of the villages sit as a sabhra in its great hall. The janpodas hold that the form has run unbroken from its beginning to the present, through temples burned and villages emptied by drought and kingdoms that took smaller polities in and let them go again, and that a village-cluster today is governed much as one was when the [[affiliation-vylarinmpr|Vilérian Empire]] was founded.
 

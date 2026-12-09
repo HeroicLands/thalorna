@@ -62,7 +62,7 @@ About 406 Makandas took the city from the north ([[lore-restorehouse|The Restora
 
 His successor, [Arzanas]{.name data-type="being/npc"}, gave the Empire the machinery it runs on today between about 418 and 425 ([[lore-arzanasedict|The Edicts of Arzanas]]). He closed the western conquests by edict and founded [[affiliation-tevran|the Tevran Maldor]] to put every conquered city's guilds under one charter. He constituted [[affiliation-tolvan|the Tolvan]] and its tax-farmers, made [[affiliation-tarmex|the Tarmeks Orzan]] the central bank of the paper-note system and built its strongroom, rebuilt the Palvar, and lined the Paldor with three centuries of trophies. For a century the Empire reached from the Élavendren border to the coast of Taruzel, and the pensions were paid from tribute.
 
-**What it left.** Nearly every institution a party deals with in Viléria: the guild charter, the tax-farmers, the central bank and its paper. "Three centuries ago" is the phrase Vilérian notes give for all of them. The donative an Orzas owes the legions and the Guard at his accession. The line "restored by Makandas" on every monument in the capital, and the Helarkales who still sit the throne.
+**What it left.** Nearly every institution a party deals with in Viléria: the guild charter, the tax-farmers, the central bank and its paper. "Three centuries ago" is the phrase Viléria uses for all of them. The donative an Orzas owes the legions and the Guard at his accession. The line "restored by Makandas" on every monument in the capital, and the Helarkales who still sit the throne.
 
 ## The Drift, 512 to 619
 
@@ -121,7 +121,7 @@ Between the two, the old quarrels keep their shape. Viléria refuses the indemni
 : the kingdom that refused
 
 [[lore-empirdclne|The Decline of the Vilérian Empire]]
-: the spine of the last two centuries
+: the long loosening of the last two centuries
 
 [[place-midhalnrgn|Midhalión Region]]
 : the lands the history covers

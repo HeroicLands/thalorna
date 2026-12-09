@@ -8,7 +8,7 @@ tags: [history, kalihara]
 data: {culture: kaliharanclt, packFolder: kalihara}
 ---
 
-[[affiliation-kalihara|Kalihara]] keeps the longest unbroken record of any people on [[place-worldthlrn|Thalorna]], and none of it is written. It is what the island recites: each lineage its own, each household its own, and the custodians of [[affiliation-tharivaan|Thari-vaan]] the whole, counted in Walks at [[place-veshvaan|Visvaan]]. The record holds no war, no conquest and no change of dynasty, because there was never a dynasty to change. What it holds is a gift, a long keeping of the gift, a door kept to the width the island chose, and, within the last three generations, the gift beginning to give out.
+[[affiliation-kalihara|Kalihara]] keeps what it counts as the longest unbroken record of any people on [[place-worldthlrn|Thalorna]], and none of it is written. It is what the island recites: each lineage its own, each household its own, and the custodians of [[affiliation-tharivaan|Thari-vaan]] the whole, counted in Walks at [[place-veshvaan|Visvaan]]. The record holds no war, no conquest and no change of dynasty, because there was never a dynasty to change. What it holds is a gift, a long keeping of the gift, a door kept to the width the island chose, and, within the last three generations, the gift beginning to give out.
 
 ## The Gift
 
