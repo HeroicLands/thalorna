@@ -4,7 +4,11 @@ name: {full: "Alembic, copper, 1 gallon"}
 type: containergear
 description: "Copper still-head for distillation, one gallon."
 tags: []
-data: {kind: container, icon: sohl-none-icon-cookingpot, templatePriority: 0, packFolder: containers}
+data:
+  kind: container
+  icon: sohl-none-icon-cookingpot
+  templatePriority: 0
+  packFolder: containers
 sohl:
   craft: {skill: mtlc, secondary: []}
   system: {weightBase: 5, valueBase: 60, qualityBase: 0, durabilityBase: 4, maxCapacityBase: 8}

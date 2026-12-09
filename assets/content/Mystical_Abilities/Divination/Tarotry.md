@@ -5,7 +5,11 @@ type: mysticalability
 subType: divination
 description: "Laying cards in a spread and reading the human situation they describe."
 tags: []
-data: {kind: divination, icon: sohl-none-icon-cardrandom, templatePriority: 0, packFolder: mysticalabilities}
+data:
+  kind: divination
+  icon: sohl-none-icon-cardrandom
+  templatePriority: 0
+  packFolder: mysticalabilities
 sohl: {system: {assocSkillCode: "", masteryLevelBase: 0, levelBase: 0}}
 ---
 

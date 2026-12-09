@@ -4,7 +4,11 @@ name: {full: Plate Helm}
 type: armorgear
 description: "Plain steel skullcap helm; covers the crown alone and leaves the face open."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-crestedhelmet, templatePriority: 0, packFolder: armorarmor}
+data:
+  kind: armor
+  icon: sohl-none-icon-crestedhelmet
+  templatePriority: 0
+  packFolder: armorarmor
 sohl:
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   kbcat: plate

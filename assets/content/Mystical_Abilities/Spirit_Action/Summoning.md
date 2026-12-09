@@ -5,7 +5,11 @@ type: mysticalability
 subType: spiritaction
 description: "Calling a spirit or other entity, and binding or bargaining it into service."
 tags: []
-data: {kind: psychicgift, icon: sohl-none-icon-enrage, templatePriority: 0, packFolder: mysticalabilities}
+data:
+  kind: psychicgift
+  icon: sohl-none-icon-enrage
+  templatePriority: 0
+  packFolder: mysticalabilities
 sohl: {system: {assocSkillCode: "", masteryLevelBase: 0, levelBase: 0}}
 ---
 

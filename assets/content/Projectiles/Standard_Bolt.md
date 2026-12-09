@@ -5,7 +5,11 @@ type: projectilegear
 subType: bolt
 description: "Stout hardwood quarrel, simple iron head; cheap volley fire against unarmoured."
 tags: []
-data: {kind: projectile, icon: sohl-none-icon-broadheadarrow, templatePriority: 0, packFolder: projectiles}
+data:
+  kind: projectile
+  icon: sohl-none-icon-broadheadarrow
+  templatePriority: 0
+  packFolder: projectiles
 sohl:
   craft: {skill: fltch, secondary: [wood, mtlc]}
   traits: {ARvalue: 4, bleed: false}
