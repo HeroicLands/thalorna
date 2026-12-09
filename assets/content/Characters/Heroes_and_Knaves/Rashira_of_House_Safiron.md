@@ -43,7 +43,7 @@ data:
       system: {weight: 2}
     - {key: tndrbx, model: miscgear-tndrbx, kind: miscgear}
     - {key: frtns, model: miscgear-frtns, kind: miscgear, system: {quantity: 4}}
-    - {key: gldcrwn, model: miscgear-gldcrwn, kind: miscgear, system: {quantity: 30}}
+    - {key: solden, model: miscgear-solden, kind: miscgear, system: {quantity: 30}}
     - {key: bpchlg, model: containergear-bpchlg, kind: container}
     - {key: wtrskin, model: containergear-wtrskin, kind: container}
 sohl:
@@ -94,7 +94,7 @@ sohl:
       system: {shortcode: scribeswritingkit, weight: 2, value: 120, durability: 3}
     - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 4}}
-    - {key: gldcrwn, model: thalorna-sohl-miscgear-gldcrwn, system: {quantity: 30}}
+    - {key: solden, model: thalorna-sohl-miscgear-solden, system: {quantity: 30}}
     - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
     - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:

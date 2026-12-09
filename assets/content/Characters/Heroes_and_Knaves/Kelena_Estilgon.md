@@ -50,8 +50,8 @@ data:
       kind: miscgear
       system: {weight: 1}
     - {key: velvetcoinpurse, name: Velvet coin purse, kind: miscgear, system: {weight: 1}}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 75}}
-    - {key: gldcrwn, model: miscgear-gldcrwn, kind: miscgear}
+    - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 75}}
+    - {key: solden, model: miscgear-solden, kind: miscgear}
     - {key: bpchmd, model: containergear-bpchmd, kind: container}
 sohl:
   items:
@@ -117,8 +117,8 @@ sohl:
       name: Velvet coin purse
       type: miscgear
       system: {shortcode: velvetcoinpurse, weight: 1, value: 100, durability: 3}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 75}}
-    - {key: gldcrwn, model: thalorna-sohl-miscgear-gldcrwn}
+    - {key: ard, model: thalorna-sohl-miscgear-ard, system: {quantity: 75}}
+    - {key: solden, model: thalorna-sohl-miscgear-solden}
     - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
   system:
     body:

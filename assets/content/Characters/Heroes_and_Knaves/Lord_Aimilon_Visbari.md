@@ -35,8 +35,8 @@ data:
     - {key: cleg, model: armorgear-cleg, kind: armor}
     - {key: cmntl, model: armorgear-cmntl, kind: armor}
     - {key: ltshoe, model: armorgear-ltshoe, kind: clothing}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 342}}
-    - {key: gldcrwn, model: miscgear-gldcrwn, kind: miscgear}
+    - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 342}}
+    - {key: solden, model: miscgear-solden, kind: miscgear}
     - key: walkingstick
       name: "Walking stick (blackthorn, well-worn)"
       kind: miscgear
@@ -101,8 +101,8 @@ sohl:
     - {key: cleg, model: thalorna-sohl-armorgear-cleg}
     - {key: cmntl, model: thalorna-sohl-armorgear-cmntl}
     - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 342}}
-    - {key: gldcrwn, model: thalorna-sohl-miscgear-gldcrwn}
+    - {key: ard, model: thalorna-sohl-miscgear-ard, system: {quantity: 342}}
+    - {key: solden, model: thalorna-sohl-miscgear-solden}
     - key: walkingstick
       name: Walking stick (blackthorn, well-worn)
       type: miscgear

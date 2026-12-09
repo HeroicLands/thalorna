@@ -25,9 +25,9 @@ The **complexity factor** (_n_) is one number for how much skill and labor a typ
 
 > **Cost = n × Length²**
 
-Cost in Pence is six times the time in man-days. A [[miscgear-gldcrwn|Gold Crown]] is worth 35 Pence, so a large cost is stated in Gold Crowns as well.
+Cost in Pence is six times the time in man-days. A [[miscgear-solden|Solden]] is worth 160 Pence, so a large cost is stated in Soldeni as well.
 
-**Example.** A hull 50 feet long with a complexity factor of 4 takes 4 × 2,500 ÷ 6, about 1,667 man-days, and costs 4 × 2,500 = 10,000 Pence, about 286 Gold Crowns. A hull 120 feet long with a complexity factor of 8 takes 19,200 man-days and costs 115,200 Pence, about 3,291 Gold Crowns.
+**Example.** A hull 50 feet long with a complexity factor of 4 takes 4 × 2,500 ÷ 6, about 1,667 man-days, and costs 4 × 2,500 = 10,000 Pence, 62½ Soldeni. A hull 120 feet long with a complexity factor of 8 takes 19,200 man-days and costs 115,200 Pence, 720 Soldeni.
 
 ## Hull Construction
 

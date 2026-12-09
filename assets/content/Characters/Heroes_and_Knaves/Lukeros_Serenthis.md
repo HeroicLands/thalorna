@@ -36,8 +36,8 @@ data:
     - {key: ltshoe, model: armorgear-ltshoe, kind: clothing}
     - {key: bpchmd, model: containergear-bpchmd, kind: container}
     - {key: surgkit, model: miscgear-surgkit, kind: miscgear}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 233}}
-    - {key: gldcrwn, model: miscgear-gldcrwn, kind: miscgear, system: {quantity: 3}}
+    - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 233}}
+    - {key: solden, model: miscgear-solden, kind: miscgear, system: {quantity: 3}}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 12}}
@@ -89,8 +89,8 @@ sohl:
     - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - {key: bpchmd, model: thalorna-sohl-containergear-bpchmd}
     - {key: surgkit, model: thalorna-sohl-miscgear-surgkit}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 233}}
-    - {key: gldcrwn, model: thalorna-sohl-miscgear-gldcrwn, system: {quantity: 3}}
+    - {key: ard, model: thalorna-sohl-miscgear-ard, system: {quantity: 233}}
+    - {key: solden, model: thalorna-sohl-miscgear-solden, system: {quantity: 3}}
   system:
     body:
       structure:

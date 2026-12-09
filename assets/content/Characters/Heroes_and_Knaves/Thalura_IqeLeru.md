@@ -60,7 +60,7 @@ data:
       name: Gold pectoral collar of office
       kind: miscgear
       system: {weight: 1}
-    - {key: gldcrwn, model: miscgear-gldcrwn, kind: miscgear}
+    - {key: solden, model: miscgear-solden, kind: miscgear}
     - {key: khelthslvrql, model: miscgear-khelthslvrql, kind: miscgear, system: {quantity: 7}}
     - {key: khelthcpprql, model: miscgear-khelthcpprql, kind: miscgear, system: {quantity: 5}}
     - key: incensefortempleuse
@@ -151,7 +151,7 @@ sohl:
       name: Gold pectoral collar of office
       type: miscgear
       system: {shortcode: goldpectoralcollar, value: 60, weight: 1, durability: 3}
-    - {key: gldcrwn, model: thalorna-sohl-miscgear-gldcrwn}
+    - {key: solden, model: thalorna-sohl-miscgear-solden}
     - {key: khelthslvrql, model: thalorna-sohl-miscgear-khelthslvrql, system: {quantity: 7}}
     - {key: khelthcpprql, model: thalorna-sohl-miscgear-khelthcpprql, system: {quantity: 5}}
     - key: incensefortempleuse

@@ -36,7 +36,7 @@ data:
       name: Sealed letters of credit and forged passes
       kind: miscgear
       system: {weight: 0.5}
-    - {key: gldcrwn, model: miscgear-gldcrwn, kind: miscgear, system: {quantity: 60}}
+    - {key: solden, model: miscgear-solden, kind: miscgear, system: {quantity: 60}}
     - {key: tndrbx, model: miscgear-tndrbx, kind: miscgear}
     - {key: bpchlg, model: containergear-bpchlg, kind: container}
 sohl:
@@ -82,7 +82,7 @@ sohl:
       name: Sealed letters of credit and forged passes
       type: miscgear
       system: {shortcode: sealedletters, weight: 0.5, value: 200, durability: 2}
-    - {key: gldcrwn, model: thalorna-sohl-miscgear-gldcrwn, system: {quantity: 60}}
+    - {key: solden, model: thalorna-sohl-miscgear-solden, system: {quantity: 60}}
     - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:

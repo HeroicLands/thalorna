@@ -43,7 +43,7 @@ data:
     - {key: warhorse, name: War-horse (desert-bred mare), kind: miscgear, system: {weight: 0}}
     - {key: hvybdrl, model: miscgear-hvybdrl, kind: miscgear}
     - {key: frtns, model: miscgear-frtns, kind: miscgear, system: {quantity: 5}}
-    - {key: gldcrwn, model: miscgear-gldcrwn, kind: miscgear, system: {quantity: 25}}
+    - {key: solden, model: miscgear-solden, kind: miscgear, system: {quantity: 25}}
     - {key: wtrskin, model: containergear-wtrskin, kind: container, system: {quantity: 2}}
     - {key: backpk, model: containergear-backpk, kind: container}
 sohl:
@@ -93,7 +93,7 @@ sohl:
       system: {shortcode: warhorse, weight: 0, value: 2500, durability: 5}
     - {key: hvybdrl, model: thalorna-sohl-miscgear-hvybdrl}
     - {key: frtns, model: thalorna-sohl-miscgear-frtns, system: {quantity: 5}}
-    - {key: gldcrwn, model: thalorna-sohl-miscgear-gldcrwn, system: {quantity: 25}}
+    - {key: solden, model: thalorna-sohl-miscgear-solden, system: {quantity: 25}}
     - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin, system: {quantity: 2}}
     - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
