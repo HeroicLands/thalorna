@@ -83,6 +83,47 @@ data:
       gloss: "a woman: the feminine of a man's word"
       attaches: "added"
       examples: ["lonthand > lónthanda"]
+  elements:
+    - {form: ael, position: either, sense: first light}
+    - {form: kir, position: either, sense: light, word: kiron, examples: [kírnasal, kírnala]}
+    - {form: sil, position: either, sense: song, word: sílderon, examples: [silmaren, silmara]}
+    - {form: sir, position: either, sense: living water, word: sira}
+    - {form: than, position: either, sense: the deep dark, examples: [thándukar, thánduka]}
+    - {form: dul, position: either, sense: deep, word: dulna, examples: [dúlmaren]}
+    - {form: thal, position: either, sense: shadow, examples: [thálmoren, thálmora]}
+    - form: tal
+      position: either
+      sense: standing stone
+      word: talgis
+      examples: [tálgureth, taldor, tálgura, tálmena]
+    - {form: nel, position: either, sense: snow, word: nelis, examples: [néldramar, néldrama]}
+    - {form: khal, position: either, sense: hall, word: khálalon, examples: [khalden, khálisa]}
+    - {form: mogh, position: either, sense: memory, word: móghalon, examples: [móghoren, móghora]}
+    - {form: mir, position: either, sense: "ground, footing", word: mirgon}
+    - form: ron
+      position: either
+      sense: "summit, horn"
+      word: rónithen
+      examples: [rónkaleth, rónkala]
+    - {form: ken, position: either, sense: kindred}
+    - {form: dhar, position: either, sense: "oath, the Pact", word: dharthon, examples: [dhargan]}
+    - form: gan
+      position: either
+      sense: "pass, gate"
+      word: ganthis
+      examples: [gánthelar, gánthira]
+    - {form: kar, position: either, sense: kept fire, word: kárathon, examples: [karnoth, kársela]}
+    - {form: ten, position: either, sense: unbroken, word: tenthar, examples: [ténkalor, ténkala]}
+    - {form: gol, position: either, sense: root, examples: [gólmaren, gólmena]}
+    - {form: sath, position: either, sense: wind off the ice}
+    - {form: tir, position: either, sense: pasture, examples: [tirlagan, tirlaga]}
+    - {form: ur, position: either, sense: elder, word: uron, examples: [urgadhen, urgadha]}
+    - {form: lor, position: either, sense: keeper, word: lornand, examples: [lóranthek, lórantha]}
+    - {form: dran, position: either, sense: thunder, examples: [dranketh, dránela]}
+    - {form: red, position: either, sense: peace, word: redha}
+    - {form: thaur, position: either, sense: keeping}
+    - {form: ghulm, position: either, sense: horse}
+    - {form: semr, position: either, sense: "brother, sister"}
   words:
     - form: ghélathen
       class: v
@@ -7647,9 +7688,9 @@ The roots are ordinary vocabulary, and a speaker hears the sense as he hears the
 | sil  | song           | ken  | kindred          |
 | sir  | living water   | dhar | oath, the Pact   |
 | than | the deep dark  | gan  | pass, gate       |
-| dul  | deep           | k'ar | kept fire        |
-| thal | shadow         | t'en | unbroken         |
-| tal  | standing stone | g'ol | root             |
+| dul  | deep           | kar  | kept fire        |
+| thal | shadow         | ten  | unbroken         |
+| tal  | standing stone | gol  | root             |
 | nel  | snow           | sath | wind off the ice |
 | khal | hall           | tir  | pasture          |
 | mogh | memory         | ur   | elder            |
@@ -7713,7 +7754,7 @@ FROM edges WHERE language = 'thalorna-note-skill-aelendlng' ORDER BY position
 
 ### Clusters
 
-No more than three consonants stand together, and a pair of letters such as `th` or `k'` counts as one.
+No more than three consonants stand together, and a pair of letters such as `th` or `kh` counts as one.
 
 ```sql
 SELECT 'Most consonants together inside a word' AS "Rule", max AS "Count"
@@ -7763,36 +7804,13 @@ A man's name closes on a consonant, as the masculine does, and needs no ending; 
 
 The names are older than most of the words. A name element is the stem of a word, often a word the tongue has since lost or let shrink to the name alone, and the Tradition Keepers hold the meaning of each. The table gives each with its sense, and with the word it is the stem of where the lexicon has that word.
 
-| Element | Sense            | Word       |
-| ------- | ---------------- | ---------- |
-| `ael`   | first light      | —          |
-| `kir`   | light            | `kiron`    |
-| `sil`   | song             | `sílderon` |
-| `sir`   | living water     | `sira`     |
-| `than`  | the deep dark    | —          |
-| `dul`   | deep             | `dulna`    |
-| `thal`  | shadow           | —          |
-| `tal`   | standing stone   | `talgis`   |
-| `nel`   | snow             | `nelis`    |
-| `khal`  | hall             | `khálalon` |
-| `mogh`  | memory           | `móghalon` |
-| `mir`   | ground, footing  | `mirgon`   |
-| `ron`   | summit, horn     | `rónithen` |
-| `ken`   | kindred          | —          |
-| `dhar`  | oath, the Pact   | `dharthon` |
-| `gan`   | pass, gate       | `ganthis`  |
-| `k'ar`  | kept fire        | `kárathon` |
-| `t'en`  | unbroken         | `tenthar`  |
-| `g'ol`  | root             | —          |
-| `sath`  | wind off the ice | —          |
-| `tir`   | pasture          | —          |
-| `ur`    | elder            | `uron`     |
-| `lor`   | keeper           | `lornand`  |
-| `dran`  | thunder          | —          |
-| `red`   | peace            | `redha`    |
-| `thaur` | keeping          | —          |
-| `ghulm` | horse            | —          |
-| `semr`  | brother, sister  | —          |
+```sql
+SELECT '`' || form || '`' AS "Element", sense AS "Sense",
+       coalesce('`' || word || '`', '—') AS "Word"
+FROM elements
+WHERE language = 'thalorna-note-skill-aelendlng'
+ORDER BY position
+```
 
 ## Words {#words}
 
