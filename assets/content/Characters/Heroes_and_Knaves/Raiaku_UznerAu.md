@@ -43,7 +43,7 @@ data:
     - {key: whetstone, name: Whetstone, kind: miscgear, system: {weight: 1}}
     - {key: tndrbx, model: miscgear-tndrbx, kind: miscgear}
     - {key: stdrtns, model: miscgear-stdrtns, kind: miscgear, system: {quantity: 3}}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 20}}
+    - {key: khelthslvrql, model: miscgear-khelthslvrql, kind: miscgear, system: {quantity: 10}}
     - {key: bktlrg, model: containergear-bktlrg, kind: container}
 sohl:
   items:
@@ -108,7 +108,7 @@ sohl:
       system: {shortcode: whetstone, weight: 1, value: 5, durability: 0}
     - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 20}}
+    - {key: khelthslvrql, model: thalorna-sohl-miscgear-khelthslvrql, system: {quantity: 10}}
     - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
   system:
     body:

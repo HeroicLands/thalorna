@@ -57,7 +57,7 @@ data:
       kind: miscgear
       system: {weight: 0.3}
     - {key: inkandquills, name: Ink and quills, kind: miscgear, system: {weight: 1}}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 40}}
+    - {key: khelthslvrql, model: miscgear-khelthslvrql, kind: miscgear, system: {quantity: 20}}
     - {key: bpchlg, model: containergear-bpchlg, kind: container}
     - {key: bgsmcvs, model: containergear-bgsmcvs, kind: container}
 sohl:
@@ -133,7 +133,7 @@ sohl:
       name: Ink and quills
       type: miscgear
       system: {shortcode: inkandquills, weight: 1, value: 100, durability: 3}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 40}}
+    - {key: khelthslvrql, model: thalorna-sohl-miscgear-khelthslvrql, system: {quantity: 20}}
     - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
     - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
   system:

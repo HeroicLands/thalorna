@@ -50,7 +50,7 @@ data:
     - {key: rope, name: "Rope (hemp, braided)", kind: miscgear, system: {quantity: 2, weight: 1}}
     - {key: tndrbx, model: miscgear-tndrbx, kind: miscgear}
     - {key: stdrtns, model: miscgear-stdrtns, kind: miscgear, system: {quantity: 5}}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 40}}
+    - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 40}}
     - {key: backpk, model: containergear-backpk, kind: container}
     - {key: wtrskin, model: containergear-wtrskin, kind: container}
 sohl:
@@ -129,7 +129,7 @@ sohl:
       system: {shortcode: rope, quantity: 2, weight: 1, value: 100, durability: 3}
     - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
     - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 5}}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 40}}
+    - {key: ard, model: thalorna-sohl-miscgear-ard, system: {quantity: 40}}
     - {key: backpk, model: thalorna-sohl-containergear-backpk}
     - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
   system:

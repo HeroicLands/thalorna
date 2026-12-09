@@ -38,7 +38,7 @@ data:
     - {key: vglv, model: armorgear-vglv, kind: clothing}
     - {key: ltshoe, model: armorgear-ltshoe, kind: clothing}
     - {key: slkclk, model: armorgear-slkclk, kind: clothing}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 150}}
+    - {key: khelthslvrql, model: miscgear-khelthslvrql, kind: miscgear, system: {quantity: 75}}
     - {key: gldcrwn, model: miscgear-gldcrwn, kind: miscgear, system: {quantity: 2}}
     - key: merchantsledger
       name: Merchant's ledger (personal business records)
@@ -103,7 +103,7 @@ sohl:
     - {key: vglv, model: thalorna-sohl-armorgear-vglv}
     - {key: ltshoe, model: thalorna-sohl-armorgear-ltshoe}
     - {key: slkclk, model: thalorna-sohl-armorgear-slkclk}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 150}}
+    - {key: khelthslvrql, model: thalorna-sohl-miscgear-khelthslvrql, system: {quantity: 75}}
     - {key: gldcrwn, model: thalorna-sohl-miscgear-gldcrwn, system: {quantity: 2}}
     - key: merchantsledger
       name: Merchant's ledger (personal business records)

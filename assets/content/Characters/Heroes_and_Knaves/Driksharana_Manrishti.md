@@ -52,7 +52,7 @@ data:
       system: {quantity: 2, weight: 1.5}
     - {key: pocketwatch, name: Pocket watch, kind: miscgear, system: {weight: 1.5}}
     - {key: tndrbx, model: miscgear-tndrbx, kind: miscgear}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 5}}
+    - {key: tomra, model: miscgear-tomra, kind: miscgear, system: {quantity: 5}}
     - {key: handkerchief, name: Handkerchief (linen), kind: miscgear, system: {weight: 1.5}}
     - {key: bpchmd, model: containergear-bpchmd, kind: container}
 sohl:
@@ -126,7 +126,7 @@ sohl:
       type: miscgear
       system: {shortcode: pocketwatch, weight: 1.5, value: 100, durability: 3}
     - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 5}}
+    - {key: tomra, model: thalorna-sohl-miscgear-tomra, system: {quantity: 5}}
     - key: handkerchief
       name: Handkerchief (linen)
       type: miscgear

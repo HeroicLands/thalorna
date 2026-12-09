@@ -61,7 +61,8 @@ data:
       kind: miscgear
       system: {weight: 1}
     - {key: gldcrwn, model: miscgear-gldcrwn, kind: miscgear}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 15}}
+    - {key: khelthslvrql, model: miscgear-khelthslvrql, kind: miscgear, system: {quantity: 7}}
+    - {key: khelthcpprql, model: miscgear-khelthcpprql, kind: miscgear, system: {quantity: 5}}
     - key: incensefortempleuse
       name: Incense for temple use
       kind: miscgear
@@ -151,7 +152,8 @@ sohl:
       type: miscgear
       system: {shortcode: goldpectoralcollar, value: 60, weight: 1, durability: 3}
     - {key: gldcrwn, model: thalorna-sohl-miscgear-gldcrwn}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 15}}
+    - {key: khelthslvrql, model: thalorna-sohl-miscgear-khelthslvrql, system: {quantity: 7}}
+    - {key: khelthcpprql, model: thalorna-sohl-miscgear-khelthcpprql, system: {quantity: 5}}
     - key: incensefortempleuse
       name: Incense for temple use
       type: miscgear

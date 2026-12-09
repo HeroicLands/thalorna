@@ -54,7 +54,8 @@ data:
       name: Flask of rum (personal)
       kind: miscgear
       system: {quantity: 1, weight: 1}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 25}}
+    - {key: chendra, model: miscgear-chendra, kind: miscgear, system: {quantity: 3}}
+    - {key: tomra, model: miscgear-tomra, kind: miscgear, system: {quantity: 1}}
     - {key: bktlrg, model: containergear-bktlrg, kind: container}
     - {key: wtrskin, model: containergear-wtrskin, kind: container}
     - {key: leatherbag, name: Leather bag for personal items, kind: miscgear, system: {weight: 1}}
@@ -144,7 +145,8 @@ sohl:
       name: Flask of rum (personal)
       type: miscgear
       system: {shortcode: flaskofrum, quantity: 1, weight: 1, value: 100, durability: 3}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 25}}
+    - {key: chendra, model: thalorna-sohl-miscgear-chendra, system: {quantity: 3}}
+    - {key: tomra, model: thalorna-sohl-miscgear-tomra, system: {quantity: 1}}
     - {key: bktlrg, model: thalorna-sohl-containergear-bktlrg}
     - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
     - key: leatherbag

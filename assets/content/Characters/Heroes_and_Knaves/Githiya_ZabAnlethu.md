@@ -65,7 +65,7 @@ data:
       name: Wax candles (household stock sample)
       kind: miscgear
       system: {quantity: 4, weight: 1.5}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 10}}
+    - {key: khelthslvrql, model: miscgear-khelthslvrql, kind: miscgear, system: {quantity: 5}}
     - {key: bgsmcvs, model: containergear-bgsmcvs, kind: container}
     - {key: bpchlg, model: containergear-bpchlg, kind: container}
     - {key: cleaningsupplies, name: Cleaning supplies, kind: miscgear, system: {weight: 1.5}}
@@ -152,7 +152,7 @@ sohl:
       name: Wax candles (household stock sample)
       type: miscgear
       system: {shortcode: waxcandles, quantity: 4, weight: 1.5, value: 100, durability: 3}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 10}}
+    - {key: khelthslvrql, model: thalorna-sohl-miscgear-khelthslvrql, system: {quantity: 5}}
     - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
     - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
     - key: cleaningsupplies

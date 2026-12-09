@@ -55,7 +55,7 @@ data:
       system: {weight: 0.3}
     - {key: rope, name: "Rope (hemp, coiled)", kind: miscgear, system: {quantity: 2, weight: 1}}
     - {key: tndrbx, model: miscgear-tndrbx, kind: miscgear}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 22}}
+    - {key: khelthslvrql, model: miscgear-khelthslvrql, kind: miscgear, system: {quantity: 11}}
     - {key: backpk, model: containergear-backpk, kind: container}
     - {key: wtrskin, model: containergear-wtrskin, kind: container}
     - {key: cargomanifests, name: Cargo manifests, kind: miscgear, system: {weight: 1}}
@@ -145,7 +145,7 @@ sohl:
       type: miscgear
       system: {shortcode: rope, quantity: 2, weight: 1, value: 100, durability: 3}
     - {key: tndrbx, model: thalorna-sohl-miscgear-tndrbx}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 22}}
+    - {key: khelthslvrql, model: thalorna-sohl-miscgear-khelthslvrql, system: {quantity: 11}}
     - {key: backpk, model: thalorna-sohl-containergear-backpk}
     - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
     - key: cargomanifests

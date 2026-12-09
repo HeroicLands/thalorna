@@ -53,7 +53,7 @@ data:
       name: Carved bone dice for divination
       kind: miscgear
       system: {weight: 0.2}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 30}}
+    - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 30}}
     - {key: backpk, model: containergear-backpk, kind: container}
     - {key: bpchlg, model: containergear-bpchlg, kind: container}
 sohl:
@@ -136,7 +136,7 @@ sohl:
       name: Carved bone dice for divination
       type: miscgear
       system: {shortcode: carvedbonedice, weight: 0.2, value: 100, durability: 3}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 30}}
+    - {key: ard, model: thalorna-sohl-miscgear-ard, system: {quantity: 30}}
     - {key: backpk, model: thalorna-sohl-containergear-backpk}
     - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:

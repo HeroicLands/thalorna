@@ -48,7 +48,7 @@ data:
       name: "Concealed ritual implements of Qe'aret (bronze scales, tablet token, consecrated chalk)"
       kind: miscgear
       system: {weight: 0.5}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 40}}
+    - {key: khelthslvrql, model: miscgear-khelthslvrql, kind: miscgear, system: {quantity: 20}}
     - {key: stdrtns, model: miscgear-stdrtns, kind: miscgear, system: {quantity: 2}}
     - {key: torch, model: miscgear-torch, kind: miscgear, system: {quantity: 2}}
     - {key: metalwrktl, model: miscgear-metalwrktl, kind: miscgear}
@@ -118,7 +118,7 @@ sohl:
       name: Concealed ritual implements of Qe'aret (bronze scales, tablet token, consecrated chalk)
       type: miscgear
       system: {shortcode: concealedritual, weight: 0.5, value: 100, durability: 3}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 40}}
+    - {key: khelthslvrql, model: thalorna-sohl-miscgear-khelthslvrql, system: {quantity: 20}}
     - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 2}}
     - {key: torch, model: thalorna-sohl-miscgear-torch, system: {quantity: 2}}
     - {key: metalwrktl, model: thalorna-sohl-miscgear-metalwrktl}

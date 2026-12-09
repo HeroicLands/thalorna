@@ -60,7 +60,8 @@ data:
       name: Small silver pendant (personal work)
       kind: miscgear
       system: {weight: 1}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 25}}
+    - {key: chendra, model: miscgear-chendra, kind: miscgear, system: {quantity: 3}}
+    - {key: tomra, model: miscgear-tomra, kind: miscgear, system: {quantity: 1}}
     - {key: bgsmcvs, model: containergear-bgsmcvs, kind: container}
     - {key: bpchlg, model: containergear-bpchlg, kind: container}
 sohl:
@@ -139,7 +140,8 @@ sohl:
       name: Small silver pendant (personal work)
       type: miscgear
       system: {shortcode: smallsilverpendant, weight: 1, value: 100, durability: 3}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 25}}
+    - {key: chendra, model: thalorna-sohl-miscgear-chendra, system: {quantity: 3}}
+    - {key: tomra, model: thalorna-sohl-miscgear-tomra, system: {quantity: 1}}
     - {key: bgsmcvs, model: thalorna-sohl-containergear-bgsmcvs}
     - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
   system:

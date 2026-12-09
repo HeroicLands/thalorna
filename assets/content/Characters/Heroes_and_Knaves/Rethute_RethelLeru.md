@@ -55,7 +55,8 @@ data:
       kind: miscgear
       system: {quantity: 4, weight: 1.5}
     - {key: whetstone, name: Whetstone, kind: miscgear, system: {weight: 0.5}}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 35}}
+    - {key: khelthslvrql, model: miscgear-khelthslvrql, kind: miscgear, system: {quantity: 17}}
+    - {key: khelthcpprql, model: miscgear-khelthcpprql, kind: miscgear, system: {quantity: 5}}
     - {key: bglgcvs, model: containergear-bglgcvs, kind: container}
     - {key: wtrskin, model: containergear-wtrskin, kind: container}
     - {key: cookingtools, name: Cooking tools, kind: miscgear, system: {weight: 2}}
@@ -135,7 +136,8 @@ sohl:
       name: Whetstone
       type: miscgear
       system: {shortcode: whetstone, weight: 0.5, value: 100, durability: 3}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 35}}
+    - {key: khelthslvrql, model: thalorna-sohl-miscgear-khelthslvrql, system: {quantity: 17}}
+    - {key: khelthcpprql, model: thalorna-sohl-miscgear-khelthcpprql, system: {quantity: 5}}
     - {key: bglgcvs, model: thalorna-sohl-containergear-bglgcvs}
     - {key: wtrskin, model: thalorna-sohl-containergear-wtrskin}
     - key: cookingtools

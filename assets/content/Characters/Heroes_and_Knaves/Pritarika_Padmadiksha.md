@@ -57,7 +57,8 @@ data:
       name: Carved wooden prayer beads (Mahajaya)
       kind: miscgear
       system: {weight: 1.5}
-    - {key: pence, model: miscgear-pence, kind: miscgear, system: {quantity: 50}}
+    - {key: chendra, model: miscgear-chendra, kind: miscgear, system: {quantity: 6}}
+    - {key: tomra, model: miscgear-tomra, kind: miscgear, system: {quantity: 2}}
     - {key: bpchlg, model: containergear-bpchlg, kind: container}
     - {key: backpk, model: containergear-backpk, kind: container}
 sohl:
@@ -137,7 +138,8 @@ sohl:
       name: Carved wooden prayer beads (Mahajaya)
       type: miscgear
       system: {shortcode: carvedwoodenprayer, weight: 1.5, value: 100, durability: 3}
-    - {key: pence, model: thalorna-sohl-miscgear-pence, system: {quantity: 50}}
+    - {key: chendra, model: thalorna-sohl-miscgear-chendra, system: {quantity: 6}}
+    - {key: tomra, model: thalorna-sohl-miscgear-tomra, system: {quantity: 2}}
     - {key: bpchlg, model: thalorna-sohl-containergear-bpchlg}
     - {key: backpk, model: thalorna-sohl-containergear-backpk}
   system:
