@@ -56,3 +56,6 @@ For game purposes, Taruzelian coin converts to Vilérian and Khelathi currencies
 
 [[affiliation-tarmex|Tarmeks Orzan]]
 : the Vilérian institutional counterpart; structurally separate, politically non-recognizing
+
+[[lore-valuewrks|How Value Works]]
+: how a base value becomes a price in a place, and the default pars

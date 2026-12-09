@@ -62,3 +62,6 @@ Vilérian, Khelathi and Vedyaran coin is exchangeable at the empire's frontier t
 
 [[lore-vylrncrncy|Vilérian Currency]]
 : the western coin exchanged at the frontier
+
+[[lore-valuewrks|How Value Works]]
+: how a base value becomes a price in a place, and the default pars

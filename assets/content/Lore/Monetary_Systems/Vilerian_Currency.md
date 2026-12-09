@@ -276,3 +276,6 @@ A merchant on the road typically carries a modest mix. He keeps a handful of Sol
 
 [[lore-aukhlthcrncy|Au'Khelathu Currency]]
 : the standard currency of the Northern Fertile Region
+
+[[lore-valuewrks|How Value Works]]
+: how a base value becomes a price in a place, and the default pars

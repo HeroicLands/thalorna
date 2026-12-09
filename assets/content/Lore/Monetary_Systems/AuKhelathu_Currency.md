@@ -266,3 +266,6 @@ Like the Vilérian system, large sums of physical metal are heavy. 100 silver ge
 
 [[affiliation-tarmex|The Tarmeks Orzan]]
 : the Vilérian central treasury; the institutional counterpart whose existence the Gar-Hálzi system is structurally distinct from
+
+[[lore-valuewrks|How Value Works]]
+: how a base value becomes a price in a place, and the default pars
