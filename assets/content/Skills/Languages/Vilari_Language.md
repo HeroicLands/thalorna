@@ -9367,7 +9367,6 @@ data:
     - {name: epistémion, tongue: other:helonic}
     - {name: The Academy, tongue: translation}
     - {name: Academy of Knowledge, tongue: translation}
-    - {name: epistémion, tongue: other:helonic}
     - {name: Student, tongue: translation}
     - {name: Scholar, tongue: translation}
     - {name: Senior Scholar, tongue: translation}

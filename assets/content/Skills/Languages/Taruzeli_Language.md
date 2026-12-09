@@ -7238,7 +7238,6 @@ data:
     - {name: bilgun, tongue: taruzeli, kind: given}
     - {name: Grand Council, tongue: translation}
     - {name: qizikuni, tongue: taruzeli, kind: byname, built: [qizik-, -uni]}
-    - {name: rusakuni, tongue: taruzeli, kind: byname, built: [rusak-, -uni]}
     - {name: tirmana qizikuni, tongue: taruzeli, kind: given}
     - {name: zarutan qizikuni, tongue: taruzeli, kind: given, built: [zarut-, -an, qizik-, -uni]}
     - {name: delzuru tanaduni, tongue: taruzeli, kind: given}
