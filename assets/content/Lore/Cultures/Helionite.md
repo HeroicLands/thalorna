@@ -37,7 +37,7 @@ data:
     - name: "strátimor"
       definition: "Elected commander of a city-state's forces by land and sea, re-electable without limit"
       common: true
-    - {name: "kléandir"}
+    - {name: "kléandir", definition: "A hero, one whom the stories keep"}
     - name: "Hidalis"
       definition: "Water as a principle: the current of flow and healing, one of the six currents of the Zemor Hodhis; as a name, the Fellowship of Water, the Thordimalon's healers, diviners and mediators"
     - name: "Neumenos"

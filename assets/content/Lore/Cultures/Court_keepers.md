@@ -7,7 +7,9 @@ description: "The court-keepers of the central Zerathian forest: foraging tribes
 tags: []
 data:
   lang: ekpe
-  glossary: [{name: "kelendo"}]
+  glossary:
+    - name: "kelendo"
+      definition: "The keeper, the eldest who knows a court's manners entire; built from kele (to keep, to tend, to observe the etiquette of) and -ndo (the keeper of it)"
   appearanceProfile:
     frame: {light: 3, medium: 5, heavy: 1}
     eye_color: {dark_brown: 6, brown: 3, black: 1}

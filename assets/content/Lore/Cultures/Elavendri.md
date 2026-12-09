@@ -26,11 +26,14 @@ data:
     - {name: "song-binding", definition: "A bardic art that binds through song"}
     - name: "Araelwen"
       definition: "A thin place the Áelendan hold sacred, tied to the fae and forbidden to every outsider; the same word in the plural"
-    - {name: "lirthelkon"}
-    - {name: "ólvarne"}
+    - name: "lirthelkon"
+      definition: "The shore-load, the coasting hull; built from lirve (a shore) and thelkon (a load, the baggage carried on a journey)"
+    - name: "ólvarne"
+      definition: "Evening, as the wood reckons it; borrowed from Áelendi ólparne"
     - name: "salvegeiland"
       definition: 'The Grove-Warden, "the tree-keeper": a dreadspawn in the shape of an old oak that keeps a grove with a dryad in the northern woods'
-    - {name: "sorhand"}
+    - name: "sorhand"
+      definition: "The head of a household, who speaks for a hearth in council; borrowed from Áelendi sorkhand"
   appearanceProfile:
     frame: {light: 4, medium: 5, heavy: 2}
     eye_color: {green: 4, blue: 3, brown: 3, grey: 2, hazel: 2, amber: 1}

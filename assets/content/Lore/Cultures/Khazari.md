@@ -32,7 +32,8 @@ data:
       common: true
     - {name: "tob", definition: "One.", common: true}
     - {name: "vazath", definition: "A great count: sixteen sixteens, 256.", common: true}
-    - {name: "dagar-kurág"}
+    - name: "dagar-kurág"
+      definition: "The ringing-round of forcing: the rings that warp mind and soul. It joins dagar, force against the stone, with kurág, to forge a ring of the old realm."
     - name: "gate-row"
       definition: "The reduced row of Pirzath a hold taught its tribe for tally, mark, measure and oath."
     - name: "oath-day"

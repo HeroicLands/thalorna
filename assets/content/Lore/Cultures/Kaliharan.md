@@ -36,7 +36,8 @@ data:
     - name: "ithasul"
       definition: '"Precursor stone": the substance of the Ithari works, which takes no mark while the work lives'
       common: true
-    - {name: "kaan-sul"}
+    - name: "kaan-sul"
+      definition: '"Held stone": a piece of ithasul small enough to carry in the hand; built from kaan- (to keep, to tend what is left in one''s charge) and sul- (stone that takes no mark)'
     - name: "Kalihari"
       definition: "The language of the Kaliharans, an isolate with no known kin; the harbor pidgin Valtari is spoken in the ports"
     - name: "Kalovail"
@@ -55,7 +56,8 @@ data:
       definition: 'The Dusk Swift, "star wind": a sparrow-sized bird whose flock streams home to the village gardens at dusk; a household''s olithuri count is its daily count of that flock'
     - name: "reikula"
       definition: 'The Island Turtle, "the old one that goes round": a green-black sea turtle of seven to nine feet'
-    - {name: "sari-sul"}
+    - name: "sari-sul"
+      definition: '"Tending-stone": the small inherited work a lineage village keeps beside the one thing it most depends on, and which the lineages hold their teachers left to them; built from sari- (to tend) and sul- (stone that takes no mark)'
     - name: "sulkula"
       definition: 'The Cloud Goat, "the one that goes round the stone": a white-coated goat of the cliffs of the Ring, which nobody hunts'
     - name: "Thari-vaan"

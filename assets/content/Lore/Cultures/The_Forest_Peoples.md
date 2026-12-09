@@ -7,7 +7,14 @@ description: "The forest peoples of central Zerathia: many small tribes in four 
 tags: []
 data:
   lang: ekpe
-  glossary: [{name: "gbenindo"}, {name: "kpaso"}, {name: "mbeli"}, {name: "tolu"}, {name: "wibo"}]
+  glossary:
+    - name: "gbenindo"
+      definition: "A trade-keeper, who holds a trade-friendship, the hereditary bond between a forest family and an outside one, by inheritance; built from gbeni (a trade-friendship) and -ndo (the keeper of it)"
+    - {name: "kpaso", definition: "The tribal leader, the one person the tribe follows"}
+    - name: "mbeli"
+      definition: "An elder, a member whose memory and dealings with the spirits count"
+    - {name: "tolu", definition: "A dependent: a child, a captive, or a stranger not yet taken in"}
+    - {name: "wibo", definition: "A member, a full adult with a voice in the band"}
   appearanceProfile:
     frame: {light: 3, medium: 5, heavy: 2}
     eye_color: {dark_brown: 6, brown: 3, black: 1}

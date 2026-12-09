@@ -5942,7 +5942,7 @@ data:
     - {name: Long Inlets, tongue: translation}
     - {name: tsawis yumis, tongue: kelwanuk, kind: place, built: [tsawis, yumis]}
     - {name: Outer Beaches, tongue: translation}
-    - {name: yatsala, tongue: kelwanuk, built: [yatsu, -ala]}
+    - {name: yatsala, tongue: kelwanuk, kind: place, built: [yatsu, -ala]}
     - {name: Outer Islands, tongue: translation}
     - {name: gwemlasis, tongue: kelwanuk, kind: place, built: [gwemlas, -is]}
     - {name: Thunderbird Beach, tongue: translation}

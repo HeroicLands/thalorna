@@ -53,13 +53,17 @@ data:
       common: true
     - name: "Gar-Auu"
       definition: "The plural of Gar-Au: the divine sovereigns of Au'Khelathu taken together, the line the temple king-lists reckon from the Qet Telgu"
-    - {name: "khanigel"}
+    - name: "khanigel"
+      definition: "The river-hound, the light patrol galley of the navy of Au'Khelathu; built from khanur (a dog) and igelu (the river)"
     - name: "Legha'lutu"
       definition: "The master of an estate, who holds a manor, its lands and its attached village and answers to the Halzi'a of the selat; the mistress is the Zabet'lutu"
-    - {name: "makhalar"}
-    - {name: "meglar"}
-    - {name: "shalqazet"}
-    - {name: "thazmakhalar"}
+    - name: "makhalar"
+      definition: "The fighter, the battle galley of the navy of Au'Khelathu; built from makhal (to fight) and -ar (one who does or handles the named thing)"
+    - {name: "meglar", definition: "A royal guard, a soldier in the ruler's levy"}
+    - name: "shalqazet"
+      definition: "The rope-spine, the Khelathi sea trader of the delta and the southern shore, its keel-less hull held by a truss of heavy rope; built from shalmur (rope) and qazret (spine)"
+    - name: "thazmakhalar"
+      definition: "The great fighter, the twin-hulled galley; built from thaz (great) and makhalar (the fighter)"
     - name: "Zelgeru"
       definition: "The great temple-estates of Au'Khelathu, each with its granaries, workshops and tenant villages, rivaling the Gar-Au's palace in power"
     - name: "Zemelu"

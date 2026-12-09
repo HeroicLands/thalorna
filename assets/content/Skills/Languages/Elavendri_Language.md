@@ -6911,7 +6911,7 @@ data:
     - {name: Káralson, tongue: elavendri, kind: place}
     - {name: The Hall Under the Hill, tongue: translation}
     - {name: The Dusk Ford, tongue: translation}
-    - {name: Ólvarne, tongue: elavendri}
+    - {name: Ólvarne, tongue: elavendri, kind: place}
     - {name: The Hunter's Ring, tongue: translation}
     - {name: Pálmirno, tongue: other:aelendi}
     - {name: Áimeline Úlmernde, tongue: elavendri, kind: given}

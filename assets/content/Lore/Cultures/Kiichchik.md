@@ -54,7 +54,8 @@ data:
       definition: "Jade, the green stone, named for _ha'nak_, green: the money of lords, passed by weight, with its color and cutting counting for as much."
     - name: "ha'kin"
       definition: "A mirror; it names Mirror Mountain, _Ha'kin Ts'ultel_, the hill of standing obsidian and mica slabs in the Ash Country, each polished on both faces."
-    - {name: "k'otsel"}
+    - name: "k'otsel"
+      definition: "The knotted cord-records, into which a cord-keeper ties a valley's households, harvests, herds and stores; also the K'otsel Cord Script they are tied in. The name joins k'ots-, to knot, with -el, the thing its act makes."
     - name: "kulikok"
       definition: "The Ash Cairn: a headless heap of warm gray plates on many legs that stands in the ash of the waste and stings whoever rests against it at dusk. The name means full of plates."
     - name: "ne'lumal"
@@ -65,7 +66,8 @@ data:
       definition: "The One More: a hairless, eyeless dog-shaped thing of the waste that hunts in packs, always one more in number than the party it follows. The name means hairless."
     - name: "ts'ultel ts'akanal"
       definition: "The Mountain-Shaker: a white thing of the Long Winter as large as a hill, lying under the snow and ice and felt far more often than seen. The name means the mountain that moves."
-    - {name: "Q'emul Tq'an"}
+    - name: "Q'emul Tq'an"
+      definition: "The Supreme Boundary: the head of the Itsani Hierarchy at Kul'taq'an, chosen from among the Presiding Ch'alish Tq'an by all of them together. The title joins q'emul, supreme, with tq'an, the edge and boundary that every priestly title is built on."
     - name: "Ts'umaq'ob"
       definition: "The serpent-keepers, the binding branch of P'uqil Ch'akun's priests, drawn from the scribal and noble houses: they keep the calculations of the world's ending sealed, keep the cities' fear of it short of panic, and hunt the Serpent Awakeners."
     - name: "Ts'en'ul Tq'an"

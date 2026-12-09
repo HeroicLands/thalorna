@@ -33,21 +33,34 @@ data:
       definition: "A member of the Warrior's Circle, named by acclamation; plural bahvaran"
     - name: "voice-bearer"
       definition: "Storm-cult orator who carries the repertoire of myth, hymn and ritual formula; sehvogar"
-    - {name: "Belgogar"}
-    - {name: "ghuzmogar"}
+    - name: "Belgogar"
+      definition: "A rain-caller, the storm-cult practitioner who conducts the rain rites at the season-turns and in drought; built from belg- (to call rain) and -ogar (the one who does it, by calling or rank)"
+    - name: "ghuzmogar"
+      definition: "A storm-walker, the storm-cult practitioner who walks into storms to read them from within; built from ghuzm- (storm) and -ogar (the one who does it, by calling or rank)"
     - name: "hamelogar"
       definition: "An apprentice of a storm-cult lineage, learning its craft, whether the reading of wind, the calling of rain or the walking into storms; built from hamel- (to learn) and -ogar (the one who does it, by calling or rank)"
-    - {name: "Qeshvi"}
-    - {name: "Sehvogar"}
-    - {name: "Zevrogar"}
-    - {name: "Shebarader"}
-    - {name: "Vashkader"}
-    - {name: "Gholvabun"}
-    - {name: "Yorvabun"}
-    - {name: "ghedvader"}
-    - {name: "tagemader"}
-    - {name: "vazhmader"}
-    - {name: "nuzgader"}
+    - name: "Qeshvi"
+      definition: "Lightning-marked: of the smallest and most prestigious storm-cult lineage, whose members the god has touched in vision or by lightning; built from qeshv- (lightning) and -i (of it, marked by it)"
+    - name: "Sehvogar"
+      definition: "A voice-bearer, the storm-cult orator who carries the repertoire of myth, hymn and ritual formula; built from sehv- (voice) and -ogar (the one who does it, by calling or rank)"
+    - name: "Zevrogar"
+      definition: "A wind-reader, the storm-cult diviner who reads omens and weather in the wind; built from zevr- (wind) and -ogar (the one who does it, by calling or rank)"
+    - name: "Shebarader"
+      definition: "The sovereign, who sits in state over the realm; built from shebar- (to sit in state, to hold court) and -ader (the holder of an office, by grant)"
+    - name: "Vashkader"
+      definition: "A minister of one department of state, who bears a charge of state for another; the Grand Vashkader heads them all; built from vashk- (to bear a charge of state for another) and -ader (the holder of an office, by grant)"
+    - name: "Gholvabun"
+      definition: "A chamberlain, who keeps the door to the Shebarader; built from gholv- (to keep the threshold) and -abun (the keeper of a thing, a door or a household)"
+    - name: "Yorvabun"
+      definition: "A keeper of the registers and the realm's revenue; built from yorv- (to enter in the roll) and -abun (the keeper of a thing, a door or a household)"
+    - name: "ghedvader"
+      definition: "A great officer commanding armies or provinces; built from ghedv- (to lead a host) and -ader (the holder of an office, by grant)"
+    - name: "tagemader"
+      definition: "A governor of a city or oasis, who holds it in trust in the Shebarader's name; built from tagem- (to hold in trust for another) and -ader (the holder of an office, by grant)"
+    - name: "vazhmader"
+      definition: "A judge of a city, by law and custom; built from vazhm- (to weigh a claim) and -ader (the holder of an office, by grant)"
+    - name: "nuzgader"
+      definition: "An inspector of markets, weights and public morals; built from nuzg- (to test a measure) and -ader (the holder of an office, by grant)"
     - name: "Qavrogar"
       definition: "The Crag-Roc, a single made bird of prey of the Dunhara Desert that takes one beast at a time from the herds and carries it to its ledge; built from qavr- (to take) and -ogar (the one who does it, by calling or rank): the taker"
     - name: "sevrabun"
