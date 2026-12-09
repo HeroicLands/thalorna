@@ -40,8 +40,10 @@ data:
     offices:
       Warden of the Papyrus Harvest: >-
         Blesses and oversees the cutting of the reed-beds. The empire's paper comes from this selat, and with it every tax roll, contract and temple record in Au'Khelathu.
-      Priest of the Fowling-Grounds: >-
-        Keeps the rites of the marsh, where fowling and reed-craft are the whole of the local livelihood.
+      Priest of the Fowling-Grounds:
+        description: >-
+          Keeps the rites of the marsh, where fowling and reed-craft are the whole of the local livelihood.
+        heldBy: 3
   seat: garshebazet
   population: {actual: null}
   economy: []

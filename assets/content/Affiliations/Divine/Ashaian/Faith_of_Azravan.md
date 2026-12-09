@@ -39,18 +39,30 @@ data:
         description: >-
           "Master of Fire"—senior priest of a major fire-temple or a regional authority, personally responsible for its eternal flame and keeper of its fire-lineage records. Adjudicates theological disputes; the Shekhul of the Great Fire-Temple of Amradad holds influence rivaling the Shebarader's vashkader.
     offices:
-      Shekhul: >-
-        Master of Fire—senior priest of a major fire-temple, personally answerable for the eternal flame and keeper of the temple's fire-lineage records.
-      Delkoshekh: >-
-        Teacher-Priest—specializes in fire-ritual and teaches both the sacred procedures and the practical knowledge a healthy flame requires.
-      Roqeshekh: >-
-        Fire-Keeper—initiate charged with feeding, sheltering and preserving the flame and its ashes.
-      Flame-Reader: >-
-        A Delkoshekh skilled in reading a fire: color for the quality of an offering, flicker for the god's mood, and the ash-patterns on the altar stones as messages.
-      Keeper of the Fire-Lineage: >-
-        Holds the record of a flame's descent—which fire it was kindled from, and when—on which a temple's standing rests.
-      Caravan Priest: >-
-        A Delkoshekh who travels with the caravans and ministers to tribal communities beyond any temple's reach.
+      Shekhul:
+        description: >-
+          Master of Fire—senior priest of a major fire-temple, personally answerable for the eternal flame and keeper of the temple's fire-lineage records.
+        heldBy: 4
+      Delkoshekh:
+        description: >-
+          Teacher-Priest—specializes in fire-ritual and teaches both the sacred procedures and the practical knowledge a healthy flame requires.
+        heldBy: 3
+      Roqeshekh:
+        description: >-
+          Fire-Keeper—initiate charged with feeding, sheltering and preserving the flame and its ashes.
+        heldBy: 2
+      Flame-Reader:
+        description: >-
+          A Delkoshekh skilled in reading a fire: color for the quality of an offering, flicker for the god's mood, and the ash-patterns on the altar stones as messages.
+        heldBy: 3
+      Keeper of the Fire-Lineage:
+        description: >-
+          Holds the record of a flame's descent—which fire it was kindled from, and when—on which a temple's standing rests.
+        heldBy: 4
+      Caravan Priest:
+        description: >-
+          A Delkoshekh who travels with the caravans and ministers to tribal communities beyond any temple's reach.
+        heldBy: 3
   seat: null
   population: {actual: null}
   economy: []

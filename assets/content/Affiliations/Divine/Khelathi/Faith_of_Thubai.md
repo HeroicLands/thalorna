@@ -38,12 +38,18 @@ data:
         description: >-
           "Great of Sacred Power"—High Priest of Thuba'i, chosen not only for spiritual knowledge but for demonstrated ability to organize festivals and maintain the temple's reputation for generosity and excellent food.
     offices:
-      Keeper of the Wine Vaults: >-
-        The Lem'Nelgir responsible for the temple's wine.
-      Keeper of the Granaries: >-
-        The Lem'Nelgir responsible for the temple's stores. The great granaries anchor the grain-credit economy and supply the dole given out to temple-dependents, the flood-season construction gangs and the registered poor—which is less charity than statecraft: a hungry capital is a dangerous one, and whoever controls the granaries holds a lever on the peace of the city.
-      Keeper of the Festival Calendar: >-
-        The Lem'Nelgir who sets and keeps the cycle of feasts on which the cult's standing rests.
+      Keeper of the Wine Vaults:
+        description: >-
+          The Lem'Nelgir responsible for the temple's wine.
+        heldBy: 3
+      Keeper of the Granaries:
+        description: >-
+          The Lem'Nelgir responsible for the temple's stores. The great granaries anchor the grain-credit economy and supply the dole given out to temple-dependents, the flood-season construction gangs and the registered poor—which is less charity than statecraft: a hungry capital is a dangerous one, and whoever controls the granaries holds a lever on the peace of the city.
+        heldBy: 3
+      Keeper of the Festival Calendar:
+        description: >-
+          The Lem'Nelgir who sets and keeps the cycle of feasts on which the cult's standing rests.
+        heldBy: 3
   seat: null
   range: [aukhelathrgq]
   population: {actual: null}

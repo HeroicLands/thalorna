@@ -38,18 +38,26 @@ data:
         description: >-
           "Great of Sacred Power"—High Priest of Hezmu'iri, wielding influence second only to the Gar-Au and occasionally rivaling it, according to the political alignments of the moment.
     offices:
-      Master Embalmer: >-
-        A Lem'Nelgir who has spent decades perfecting the technical preservation of bodies; the most capable found families that keep the practice for generations.
-      Funerary Ritualist: >-
-        A Lem'Nelgir who chants the required prayers and supervises the ceremonies rather than performing the preparation.
-      Warden of the Embalming Houses: >-
-        Manages the drying beds where bodies are treated with natron, the workshops preparing linen, and the chambers where aromatic oils and ointments are made.
+      Master Embalmer:
+        description: >-
+          A Lem'Nelgir who has spent decades perfecting the technical preservation of bodies; the most capable found families that keep the practice for generations.
+        heldBy: 3
+      Funerary Ritualist:
+        description: >-
+          A Lem'Nelgir who chants the required prayers and supervises the ceremonies rather than performing the preparation.
+        heldBy: 3
+      Warden of the Embalming Houses:
+        description: >-
+          Manages the drying beds where bodies are treated with natron, the workshops preparing linen, and the chambers where aromatic oils and ointments are made.
+        heldBy: 3
       Embalmer of the First Class: >-
         Performs the full treatment of some seventy days—the body drawn, dried in natron, anointed with costly resins, and wrapped in fine linen with amulets at every joint. The trade is graded by old custom into first, second and third class, and the scale of preparation tracks wealth with brutal precision.
       Keeper of the Paupers' Field: >-
         Because the weighing of the heart spares no one, no soul may be left without the minimum rites. The temples keep paupers' fields and say the words over the destitute, alongside the neighborhood and guild burial-clubs ordinary folk pay into so that no member goes to the West unwrapped and unmourned.
-      Cult-Priest of an Offering-Chapel: >-
-        Endowed to lay bread and beer and say the rites at a tomb's offering-chapel. The endowment is the tomb's true defense: where a cult dwindles or a line is forgotten, decay creeps in—and those are exactly the reaches where the tomb-robbers work.
+      Cult-Priest of an Offering-Chapel:
+        description: >-
+          Endowed to lay bread and beer and say the rites at a tomb's offering-chapel. The endowment is the tomb's true defense: where a cult dwindles or a line is forgotten, decay creeps in—and those are exactly the reaches where the tomb-robbers work.
+        heldBy: 3
   seat: khelzuret
   population: {actual: null}
   economy: [affiliation-garhalzi]

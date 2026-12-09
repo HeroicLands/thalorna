@@ -38,14 +38,22 @@ data:
         description: >-
           "Great of Sacred Power"—High Priest of Weth'ur, overseeing the mortuary temples and the mortuary industry, responsible for maintaining standards of sacred practice and for all the dead—whatever their status—receiving appropriate preparation and burial.
     offices:
-      Wer'Khat: >-
-        A master embalmer—a Wazu who never advanced to full priesthood but gained significant status and wealth through skill and knowledge instead.
-      Warden of a Mortuary Temple: >-
-        The Lem'Nelgir overseeing one temple and performing its embalming and funeral rites.
-      Keeper-Priest of the Mortuary Rites: >-
-        Performs the daily offerings and the ceaseless calendar of mortuary rites for the royal dead, as part of the standing corps tens of thousands strong that keeps the necropolis running.
-      Watch-Priest: >-
-        Endowed by the wealthy to keep standing watch above a tomb—the outermost of the guarded layer, above the barriers, the traps and the curses.
+      Wer'Khat:
+        description: >-
+          A master embalmer—a Wazu who never advanced to full priesthood but gained significant status and wealth through skill and knowledge instead.
+        heldBy: 2
+      Warden of a Mortuary Temple:
+        description: >-
+          The Lem'Nelgir overseeing one temple and performing its embalming and funeral rites.
+        heldBy: 3
+      Keeper-Priest of the Mortuary Rites:
+        description: >-
+          Performs the daily offerings and the ceaseless calendar of mortuary rites for the royal dead, as part of the standing corps tens of thousands strong that keeps the necropolis running.
+        heldBy: 3
+      Watch-Priest:
+        description: >-
+          Endowed by the wealthy to keep standing watch above a tomb—the outermost of the guarded layer, above the barriers, the traps and the curses.
+        heldBy: 3
       Binder of the Warded Chamber: >-
         Sets the bindings in the deepest chambers: zaglu-warriors, dumatu that wake and strike when the seal is broken, and revenant-wardens, terebu that keep their wits and their post in the dark forever. It is the costliest defense and the most dreaded—and the robbers' surest master-key is a corrupt priest who knows which glyph is live and which is bluff.
   seat: khelzuret

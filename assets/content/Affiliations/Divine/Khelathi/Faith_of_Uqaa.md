@@ -38,16 +38,26 @@ data:
         description: >-
           "Great of Sacred Power"—High Priest of Uqa'a, holding extraordinary political and spiritual authority. Chosen by the sitting Gar-Au in consultation with the outgoing holder—a succession the priesthood has occasionally contested, sometimes to open conflict.
     offices:
-      Keeper of the Observatory: >-
-        Maintains the temple's solar observatory and tracks the movements of sun, moon and stars, which serves both the cult's theology and practical prediction of the seasons.
-      Initiate of the Hidden Names: >-
-        A Wazu trained in the secret mysteries: the nature of the god's nightly battle, and the names of power through which the priesthood communes with him.
-      Keeper of the Azu'athis Records: >-
-        A Thaz'Lekhau holding the secret records and treatises on the chaos god, so the priesthood can counsel the Gar-Au and prepare the realm for catastrophe.
-      Reader of the Measure: >-
-        Reads the great igelu-gauge of the capital daily through the inundation and carries the count to the temple. As the flood nears its crest the reading is proclaimed to the city and the empire as the single most important number of the year: the height of the flood foretells the harvest, and the harvest sets the taxes. Falsifying it is among the gravest crimes a Khelathi can name.
-      Keeper of the Inner Sanctuary: >-
-        Only the Thaz'Lekhau of Uqa'a and the Gar-Au may enter the small, dark, ancient sanctuary at the heart of the Great Temple, where the god's image dwells.
+      Keeper of the Observatory:
+        description: >-
+          Maintains the temple's solar observatory and tracks the movements of sun, moon and stars, which serves both the cult's theology and practical prediction of the seasons.
+        heldBy: 3
+      Initiate of the Hidden Names:
+        description: >-
+          A Wazu trained in the secret mysteries: the nature of the god's nightly battle, and the names of power through which the priesthood communes with him.
+        heldBy: 2
+      Keeper of the Azu'athis Records:
+        description: >-
+          A Thaz'Lekhau holding the secret records and treatises on the chaos god, so the priesthood can counsel the Gar-Au and prepare the realm for catastrophe.
+        heldBy: 4
+      Reader of the Measure:
+        description: >-
+          Reads the great igelu-gauge of the capital daily through the inundation and carries the count to the temple. As the flood nears its crest the reading is proclaimed to the city and the empire as the single most important number of the year: the height of the flood foretells the harvest, and the harvest sets the taxes. Falsifying it is among the gravest crimes a Khelathi can name.
+        heldBy: 3
+      Keeper of the Inner Sanctuary:
+        description: >-
+          Only the Thaz'Lekhau of Uqa'a and the Gar-Au may enter the small, dark, ancient sanctuary at the heart of the Great Temple, where the god's image dwells.
+        heldBy: 4
       Warden of the Binding: >-
         Maintains the wards the priesthood set on the cursed Way of the False Uqa'a, whose death-magic was sealed into the tomb with him. The order is unchanged in four and a half centuries and has never been relaxed: any soul seen seeking the cursed road is killed where they stand.
       Bearer of the God's Image: >-

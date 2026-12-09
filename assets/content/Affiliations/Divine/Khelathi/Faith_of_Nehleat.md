@@ -38,10 +38,14 @@ data:
         description: >-
           "Great of Sacred Power"—High Priest of Nehle'at, overseeing a smaller and far more specialized body than the clergy of the great cults.
     offices:
-      Keeper of the Vigil: >-
-        Assists through the nightlong festival vigils, which is where the acolyte's aptitude for the god's work first shows.
-      Shrine-Keeper: >-
-        Maintains the shrines and prepares the incense and offerings.
+      Keeper of the Vigil:
+        description: >-
+          Assists through the nightlong festival vigils, which is where the acolyte's aptitude for the god's work first shows.
+        heldBy: 2
+      Shrine-Keeper:
+        description: >-
+          Maintains the shrines and prepares the incense and offerings.
+        heldBy: 2
   seat: null
   range: [aukhelathrgq]
   population: {actual: null}

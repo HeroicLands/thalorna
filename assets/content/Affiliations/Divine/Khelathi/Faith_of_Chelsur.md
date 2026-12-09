@@ -38,10 +38,14 @@ data:
         description: >-
           "Great of Sacred Power"—the High Priest or High Priestess, elevated from among the senior Lem'Nelgir. A selat god's Thaz'Lekhau carries real weight inside the selat and very little outside it.
     offices:
-      Priest of the River-Beast Cult: >-
-        Keeps the cult in the eastern marsh, where the crocodile is venerated and the river-beast hunters live off it in the same breath.
-      Sanctioner of the Cull: >-
-        The rite that permits the killing of a beast sacred to the god. Gar'Nul's cullers answer when crocodiles threaten the villages along the Zumelesh, and the guild's own doctrine holds that wantonness in the killing offends the gods as well as the imperial order—so the cull is a religious act before it is a commercial one.
+      Priest of the River-Beast Cult:
+        description: >-
+          Keeps the cult in the eastern marsh, where the crocodile is venerated and the river-beast hunters live off it in the same breath.
+        heldBy: 3
+      Sanctioner of the Cull:
+        description: >-
+          The rite that permits the killing of a beast sacred to the god. Gar'Nul's cullers answer when crocodiles threaten the villages along the Zumelesh, and the guild's own doctrine holds that wantonness in the killing offends the gods as well as the imperial order—so the cull is a religious act before it is a commercial one.
+        heldBy: 3
   seat: lutchelsur
   population: {actual: null}
   economy: []

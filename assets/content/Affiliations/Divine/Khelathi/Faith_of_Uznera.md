@@ -38,12 +38,18 @@ data:
         description: >-
           "Great of Sacred Power"—High Priestess of Uzn'era, the apex of a priesthood in which the top authority is held by women.
     offices:
-      Zethu: >-
-        An accomplished healer—a Wazu who never advanced to full priesthood but serves the temples and communities in that capacity for life.
-      Lem'Nelgir Djem: >-
-        A male priest, serving in smaller numbers and typically not in top authority; usually specializing in botanical knowledge, the sacred gardens, or the study of heredity and bloodlines.
-      Keeper of the Sacred Gardens: >-
-        Cultivates the gardens on which the healing practice depends.
+      Zethu:
+        description: >-
+          An accomplished healer—a Wazu who never advanced to full priesthood but serves the temples and communities in that capacity for life.
+        heldBy: 2
+      Lem'Nelgir Djem:
+        description: >-
+          A male priest, serving in smaller numbers and typically not in top authority; usually specializing in botanical knowledge, the sacred gardens, or the study of heredity and bloodlines.
+        heldBy: 3
+      Keeper of the Sacred Gardens:
+        description: >-
+          Cultivates the gardens on which the healing practice depends.
+        heldBy: 3
       Doctrine of the Balanced Partnership: >-
         This cult supplies the theological basis for Khelathi women's unusual legal standing—that creation requires the balanced partnership of masculine and feminine divine principles. Khelathi women own property, initiate divorce, plead in the Genzet, practice medicine and magic, conduct business independently, and serve as priestesses including in high offices; several of the ablest rulers in Khelathi history governed as Gar-Au in their own right.
   seat: null

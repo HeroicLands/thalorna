@@ -29,8 +29,10 @@ data:
         description: >-
           "Great of Sacred Power"—the High Priest of Thuba'i, at the head of the priesthood.
     offices:
-      Keeper of the Flood-Records: >-
-        Holds the records that set the planting season, against which the granary stores and the tax assessments are set.
+      Keeper of the Flood-Records:
+        description: >-
+          Holds the records that set the planting season, against which the granary stores and the tax assessments are set.
+        heldBy: 1
   seat: null
   range: [aukhelathrgq]
   population: {actual: 0}

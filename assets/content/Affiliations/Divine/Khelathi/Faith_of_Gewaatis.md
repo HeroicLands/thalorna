@@ -38,10 +38,14 @@ data:
         description: >-
           "Great of Sacred Power"—High Priest of Gewa'atis, maintaining networks of priests stationed not only in great temples but in shrine-stations along the major travel routes.
     offices:
-      Shrine-Station Priest: >-
-        Holds one of the stations positioned along a major travel route, rather than a place in a great temple.
-      Route-Counsellor: >-
-        The Lem'Nelgir advising a military commander planning a campaign or a merchant guild planning a caravan.
+      Shrine-Station Priest:
+        description: >-
+          Holds one of the stations positioned along a major travel route, rather than a place in a great temple.
+        heldBy: 3
+      Route-Counsellor:
+        description: >-
+          The Lem'Nelgir advising a military commander planning a campaign or a merchant guild planning a caravan.
+        heldBy: 3
   seat: null
   range: [aukhelathrgq]
   population: {actual: null}

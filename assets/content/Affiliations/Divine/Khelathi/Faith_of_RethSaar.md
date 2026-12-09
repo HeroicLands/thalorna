@@ -38,12 +38,18 @@ data:
         description: >-
           "Great of Sacred Power"—High Priest or High Priestess of Reth'Sa'ar, at the head of the temples that hold the archives.
     offices:
-      Keeper of the Astronomical Tables: >-
-        The Lem'Nelgir holding that archive and training its younger scholars.
-      Keeper of the Medical Texts: >-
-        The Lem'Nelgir holding that archive and training its younger scholars.
-      Keeper of the Architectural Plans: >-
-        The Lem'Nelgir holding that archive and training its younger scholars.
+      Keeper of the Astronomical Tables:
+        description: >-
+          The Lem'Nelgir holding that archive and training its younger scholars.
+        heldBy: 3
+      Keeper of the Medical Texts:
+        description: >-
+          The Lem'Nelgir holding that archive and training its younger scholars.
+        heldBy: 3
+      Keeper of the Architectural Plans:
+        description: >-
+          The Lem'Nelgir holding that archive and training its younger scholars.
+        heldBy: 3
       Recorder of the Chaos God: >-
         Reth'Sa'ar's scribes record everything bearing on the understanding of Azu'athis, knowledge being held the strongest defense against chaos.
       Keeper of the King-Lists: >-

@@ -34,8 +34,10 @@ data:
         description: >-
           Bound by the sacred obligation, permitted at the rites, and permitted to strike at the quarry. The god's due is taken from the kill before any other share.
     offices:
-      Reader of the Water: >-
-        Pronounces the god's will before an expedition. An unfavorable reading stops the hunt, which gives the office real power over a company whose charter depends on hunting successfully—and makes a reader whose pronouncements have grown hard to parse a dangerous secret.
+      Reader of the Water:
+        description: >-
+          Pronounces the god's will before an expedition. An unfavorable reading stops the hunt, which gives the office real power over a company whose charter depends on hunting successfully—and makes a reader whose pronouncements have grown hard to parse a dangerous secret.
+        heldBy: 2
       Butcher of the Offering: >-
         Divides what is taken between the temples, the selatu and the company. The prime cuts go to the temple and the Halzi'a, the secondary to the farming villages, the bones and hides to the craftspeople; the animal's spirit is honored and commended to the god for judgment.
       Warden of the Sacred Stones: >-

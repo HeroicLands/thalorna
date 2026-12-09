@@ -38,16 +38,24 @@ data:
         description: >-
           "Great of Sacred Power"—High Priest or High Priestess of Qe'aret, at the head of the cult that holds the law.
     offices:
-      Judge: >-
-        A Lem'Nelgir seated to hear a case, which in this cult is a priestly function rather than a civil one.
-      Keeper of Law: >-
-        Holds and interprets the legal codes on which the cult's authority rests.
-      Temple Scribe: >-
-        A Wazu serving as scribe and administrator within the temple complex.
+      Judge:
+        description: >-
+          A Lem'Nelgir seated to hear a case, which in this cult is a priestly function rather than a civil one.
+        heldBy: 3
+      Keeper of Law:
+        description: >-
+          Holds and interprets the legal codes on which the cult's authority rests.
+        heldBy: 3
+      Temple Scribe:
+        description: >-
+          A Wazu serving as scribe and administrator within the temple complex.
+        heldBy: 2
       Weigher of the Heart: >-
         Keeps the central eschatological doctrine: the postmortem weighing of both accounts, the temple's and the one the goddess keeps herself. It exerts moral influence on daily life—even the powerful fear a negative judgment, and the knowledge that wealth cannot buy a favorable verdict is a real, if imperfect, check on the worst abuses of power.
-      Legal Arbiter: >-
-        Legal arbitration is one of the recognized Lem'Nelgir specializations, and this cult supplies it. Women plead in the Genzet as well as men.
+      Legal Arbiter:
+        description: >-
+          Legal arbitration is one of the recognized Lem'Nelgir specializations, and this cult supplies it. Women plead in the Genzet as well as men.
+        heldBy: 3
   seat: galezkara
   population: {actual: null}
   economy: [affiliation-garhalzi]

@@ -34,8 +34,10 @@ data:
         description: >-
           "Great of Sacred Power"—the High Priest of Thuba'i, whose reading of the flood the granaries and the tax rolls are set against.
     offices:
-      Reader of the River: >-
-        Reads the year's rise and sets the prosperity rites against it.
+      Reader of the River:
+        description: >-
+          Reads the year's rise and sets the prosperity rites against it.
+        heldBy: 2
       Keeper of the Granaries: >-
         Holds the temple's grain, the reserve the state draws on when the harvest falls short.
   seat: null

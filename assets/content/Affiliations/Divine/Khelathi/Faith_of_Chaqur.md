@@ -38,12 +38,16 @@ data:
         description: >-
           "Great of Sacred Power"—High Priest of Chaq'ur, at the head of a smaller and more specialized priesthood than those of the great order-oriented gods.
     offices:
-      Storm-Strategist: >-
-        A Lem'Nelgir advising military commanders on the timing of campaigns from storm-pattern and astrological alignment.
+      Storm-Strategist:
+        description: >-
+          A Lem'Nelgir advising military commanders on the timing of campaigns from storm-pattern and astrological alignment.
+        heldBy: 3
       Keeper of the Scorch-Records: >-
         Holds the detailed drawings of strike-patterns the acolytes record from the temple roofs.
-      Channel-Warden: >-
-        The Wazu charged with the lightning-conducting channels on the high roofs—the cult's most dangerous ordinary duty.
+      Channel-Warden:
+        description: >-
+          The Wazu charged with the lightning-conducting channels on the high roofs—the cult's most dangerous ordinary duty.
+        heldBy: 2
   seat: null
   range: [aukhelathrgq]
   population: {actual: null}

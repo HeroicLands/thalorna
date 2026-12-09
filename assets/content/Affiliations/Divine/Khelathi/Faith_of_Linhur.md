@@ -40,8 +40,10 @@ data:
     offices:
       Scrutineer of the Hunt: >-
         The god's patronage of the hunt is held to include scrutiny of the hunter's conduct—which is the religious weight behind the guild's principle of the Hunter's Respect.
-      Witness of the Elevation: >-
-        Conducts the guild's senior elevation in tandem with the temple of Linkur; neither rite counts without the other.
+      Witness of the Elevation:
+        description: >-
+          Conducts the guild's senior elevation in tandem with the temple of Linkur; neither rite counts without the other.
+        heldBy: 3
   seat: null
   range: [aukhelathrgq]
   population: {actual: null}

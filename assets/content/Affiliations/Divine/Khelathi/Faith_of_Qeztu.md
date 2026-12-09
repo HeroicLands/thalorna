@@ -40,10 +40,14 @@ data:
     offices:
       Keeper of the War-Temple: >-
         Holds the war-temple at Balehen, the cult's chief house and the one the southern march measures itself by.
-      Priest of the Frontier Garrisons: >-
-        Serves the forward forts beyond the first cataract—the empire's hardest postings—where the cult is stronger than anywhere else in the realm.
-      Priest of the Chariot-Corps: >-
-        Attached to the garrison heartland of Gar-Qeztu, where the chariot-corps drill-grounds and the officer schools are.
+      Priest of the Frontier Garrisons:
+        description: >-
+          Serves the forward forts beyond the first cataract—the empire's hardest postings—where the cult is stronger than anywhere else in the realm.
+        heldBy: 3
+      Priest of the Chariot-Corps:
+        description: >-
+          Attached to the garrison heartland of Gar-Qeztu, where the chariot-corps drill-grounds and the officer schools are.
+        heldBy: 3
   seat: balehen
   population: {actual: null}
   economy: []

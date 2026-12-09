@@ -34,12 +34,18 @@ data:
         description: >-
           "Great of Sacred Power"—the High Priest of Reth'Sa'ar, at the head of the archives, the observatory and the schools.
     offices:
-      Keeper of the Archives: >-
-        Catalogs what the empire knows and answers for what the temple holds.
-      Watcher of the Stars: >-
-        Tracks the stars for the calendar the administration runs on, and supplies the regnal and temple reckonings.
-      Teacher of Scribes: >-
-        Trains the scribes who staff the administration in the temple's schools.
+      Keeper of the Archives:
+        description: >-
+          Catalogs what the empire knows and answers for what the temple holds.
+        heldBy: 2
+      Watcher of the Stars:
+        description: >-
+          Tracks the stars for the calendar the administration runs on, and supplies the regnal and temple reckonings.
+        heldBy: 2
+      Teacher of Scribes:
+        description: >-
+          Trains the scribes who staff the administration in the temple's schools.
+        heldBy: 2
   seat: null
   range: [aukhelathrgq]
   population: {actual: 0}

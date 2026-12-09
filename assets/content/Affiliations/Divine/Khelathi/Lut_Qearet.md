@@ -34,10 +34,14 @@ data:
         description: >-
           "Great of Sacred Power"—the High Priest or High Priestess of Qe'aret, presiding over the great judicial rites and answering to the court and the aristocracy for the temple.
     offices:
-      Judge: >-
-        A Lem'Nelgir seated to hear a case, whose ruling carries into the imperial courts.
-      Overseer of the Provincial Temples: >-
-        The nominal supervisory authority the Thaz'Lekhau of the great temple holds over the provincial temples of Qe'aret.
+      Judge:
+        description: >-
+          A Lem'Nelgir seated to hear a case, whose ruling carries into the imperial courts.
+        heldBy: 2
+      Overseer of the Provincial Temples:
+        description: >-
+          The nominal supervisory authority the Thaz'Lekhau of the great temple holds over the provincial temples of Qe'aret.
+        heldBy: 3
   seat: galezkara
   population: {actual: 0}
   economy: []

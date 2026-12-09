@@ -38,8 +38,10 @@ data:
         description: >-
           "Great of Sacred Power"—High Priest of Saq'aru, presiding over a priesthood whose real work is distributed through the workshops and quarries rather than gathered in sanctuaries.
     offices:
-      Master of a Craft: >-
-        The Lem'Nelgir specializing in one aspect of the craft tradition, which is how this priesthood divides its work.
+      Master of a Craft:
+        description: >-
+          The Lem'Nelgir specializing in one aspect of the craft tradition, which is how this priesthood divides its work.
+        heldBy: 3
       Keeper of the Building Arts: >-
         Charged with keeping the temple current with innovations and developments in building, the cult's standing resting on that currency.
       Overseer of the Works: >-

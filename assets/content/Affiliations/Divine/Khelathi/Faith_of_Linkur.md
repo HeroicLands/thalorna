@@ -40,8 +40,10 @@ data:
     offices:
       Scrutineer of the Kill: >-
         Where Linhur's scrutiny falls on the hunter, this cult's falls on the killing itself: that it be done with the speed and efficiency the beast's nature permits, wantonness offending the gods as much as the imperial order.
-      Witness of the Elevation: >-
-        Conducts the guild's senior elevation in tandem with the temple of Linhur; neither rite counts without the other.
+      Witness of the Elevation:
+        description: >-
+          Conducts the guild's senior elevation in tandem with the temple of Linhur; neither rite counts without the other.
+        heldBy: 3
   seat: null
   range: [aukhelathrgq]
   population: {actual: null}

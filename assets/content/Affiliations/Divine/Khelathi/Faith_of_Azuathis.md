@@ -30,10 +30,14 @@ data:
         description: >-
           One who has turned to actual worship, believing appeasement offers personal power or that destruction is preferable to the constraints of order. A capital heresy, kept entirely secret, and with no structure above it to belong to.
     offices:
-      Shrine-Keeper: >-
-        Maintains a hidden shrine to the chaos god—the single act whose discovery is capital.
-      Ward-Worker: >-
-        A frontier practitioner working protection and appeasement against storm, earthquake and drought.
+      Shrine-Keeper:
+        description: >-
+          Maintains a hidden shrine to the chaos god—the single act whose discovery is capital.
+        heldBy: 2
+      Ward-Worker:
+        description: >-
+          A frontier practitioner working protection and appeasement against storm, earthquake and drought.
+        heldBy: 1
       Hunted: >-
         Most of what the temple-inquisitors and the Meglai turn up is harmless desperation rather than the sect they are actually looking for—which does not soften what happens to it.
       The Sect of the Waking: >-

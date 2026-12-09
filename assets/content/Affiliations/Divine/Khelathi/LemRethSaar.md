@@ -29,8 +29,10 @@ data:
         description: >-
           "Great of Sacred Power"—the High Priest of Reth'Sa'ar, at the head of the priesthood.
     offices:
-      Keeper of the Disciplines: >-
-        Sets the disciplines of the written hand that every scribal text is measured against.
+      Keeper of the Disciplines:
+        description: >-
+          Sets the disciplines of the written hand that every scribal text is measured against.
+        heldBy: 1
   seat: null
   range: [aukhelathrgq]
   population: {actual: 0}
