@@ -40,10 +40,14 @@ data:
         description: >-
           A senior among the oath-sworn peers who choose the order's chair. Leads tactical actions in the field, instructs Aspirants, and sits in the conclave that chooses the Voice of the Hammer.
     offices:
-      Stormhofding: >-
-        An Eidhofding who leads the storm-speech in an engagement, reading the weather and deciding whether it is called; held for the engagement, not for life.
-      Voice of the Hammer: >-
-        The order's chair, chosen for life by conclave of the Storm-Captains; one position.
+      Stormhofding:
+        description: >-
+          An Eidhofding who leads the storm-speech in an engagement, reading the weather and deciding whether it is called; held for the engagement, not for life.
+        heldBy: 4
+      Voice of the Hammer:
+        description: >-
+          The order's chair, chosen for life by conclave of the Storm-Captains; one position.
+        heldBy: 4
   seat: null
   population: {actual: null}
   economy: []

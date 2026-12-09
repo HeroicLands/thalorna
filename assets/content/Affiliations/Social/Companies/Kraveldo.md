@@ -29,14 +29,20 @@ data:
         description: >-
           Sworn through three contracts or more; heard before the captain signs a new one and paid a share of any bonus the contract carries.
     offices:
-      Captain: >-
-        An Old Crow to whom the company swears; she signs each contract, holds the company's silver and pays it out on the day.
-      Lieutenant: >-
-        An Old Crow who commands the company in the field when the captain is treating with the paymaster.
+      Captain:
+        description: >-
+          An Old Crow to whom the company swears; she signs each contract, holds the company's silver and pays it out on the day.
+        heldBy: 2
+      Lieutenant:
+        description: >-
+          An Old Crow who commands the company in the field when the captain is treating with the paymaster.
+        heldBy: 2
       Clerk: >-
         A man who can read, who keeps the company's book, reads every contract aloud to the assembled company before it is sworn and reads its clauses again when they fall due.
-      File-Leader: >-
-        An Old Crow over a file of ten, who answers for its pay, its bolts and its watch.
+      File-Leader:
+        description: >-
+          An Old Crow over a file of ten, who answers for its pay, its bolts and its watch.
+        heldBy: 2
   seat: herthema
   population: {actual: null}
   economy: []

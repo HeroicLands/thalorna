@@ -27,8 +27,10 @@ data:
     offices:
       Examiner: >-
         Examines the candidates who seek admission to the roster.
-      Adviser: >-
-        An advocate the guild retains to advise it rather than to argue cases.
+      Adviser:
+        description: >-
+          An advocate the guild retains to advise it rather than to argue cases.
+        heldBy: 1
   range: [galezkara]
   seat: null
   population: {actual: 0}

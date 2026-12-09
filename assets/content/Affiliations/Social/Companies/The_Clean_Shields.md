@@ -29,18 +29,30 @@ data:
         description: >-
           Of three years' service or more, drawing a larger wage and holding the company's arms as his own while he serves.
     offices:
-      Captain: >-
-        A Veteran who holds the imperial contract and the company's articles, and treats with the war council and the river's people.
-      Lieutenant: >-
-        A Veteran who holds the company in the captain's absence and commands its horse.
-      Purser: >-
-        A Veteran who keeps the company's accounts and its strongbox, and pays every man on the day.
-      Quartermaster: >-
-        A Veteran who keeps the company's arms, mail, horses and stores, and issues them.
-      Master-at-Arms: >-
-        A Veteran who keeps the company's discipline and trains its recruits.
-      River-Master: >-
-        A Veteran who commands the escort of the barge strings and keeps the company's boats.
+      Captain:
+        description: >-
+          A Veteran who holds the imperial contract and the company's articles, and treats with the war council and the river's people.
+        heldBy: 2
+      Lieutenant:
+        description: >-
+          A Veteran who holds the company in the captain's absence and commands its horse.
+        heldBy: 2
+      Purser:
+        description: >-
+          A Veteran who keeps the company's accounts and its strongbox, and pays every man on the day.
+        heldBy: 2
+      Quartermaster:
+        description: >-
+          A Veteran who keeps the company's arms, mail, horses and stores, and issues them.
+        heldBy: 2
+      Master-at-Arms:
+        description: >-
+          A Veteran who keeps the company's discipline and trains its recruits.
+        heldBy: 2
+      River-Master:
+        description: >-
+          A Veteran who commands the escort of the barge strings and keeps the company's boats.
+        heldBy: 2
   seat: outskirtsorz
   population: {actual: null}
   economy: []

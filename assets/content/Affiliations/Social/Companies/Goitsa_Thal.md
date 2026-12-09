@@ -29,18 +29,30 @@ data:
         description: >-
           Kept on through more than one contract and given an earned name by his companions; heard before the company swears a new contract.
     offices:
-      Captain: >-
-        A Named Man to whom the company swears; he holds the contract, treats with the paymaster and says the contract over at the stone each spring.
-      Captain's Companion: >-
-        A Named Man who rides beside the captain and holds the company when the captain is away.
-      Sergeant: >-
-        A Named Man over a file of twenty, who answers for its pay, its bolts and its watch.
-      Purser: >-
-        A Named Man who keeps the muster roll and the pay, and carries the company's notes to the moneylenders to be changed for silver.
-      Singer: >-
-        A Named Man who was there, and who sings the company's long poem after supper.
-      Surgeon: >-
-        A Sworn Man or a Named Man who closes the company's wounds and is excused the watch for it.
+      Captain:
+        description: >-
+          A Named Man to whom the company swears; he holds the contract, treats with the paymaster and says the contract over at the stone each spring.
+        heldBy: 2
+      Captain's Companion:
+        description: >-
+          A Named Man who rides beside the captain and holds the company when the captain is away.
+        heldBy: 2
+      Sergeant:
+        description: >-
+          A Named Man over a file of twenty, who answers for its pay, its bolts and its watch.
+        heldBy: 2
+      Purser:
+        description: >-
+          A Named Man who keeps the muster roll and the pay, and carries the company's notes to the moneylenders to be changed for silver.
+        heldBy: 2
+      Singer:
+        description: >-
+          A Named Man who was there, and who sings the company's long poem after supper.
+        heldBy: 2
+      Surgeon:
+        description: >-
+          A Sworn Man or a Named Man who closes the company's wounds and is excused the watch for it.
+        heldBy: 1
   seat: null
   range: [asturath, kervaron]
   population: {actual: null}

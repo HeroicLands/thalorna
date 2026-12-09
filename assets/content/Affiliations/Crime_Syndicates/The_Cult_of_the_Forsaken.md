@@ -29,8 +29,10 @@ data:
         description: >-
           Has performed the act of irreversible commitment on which recruitment deliberately culminates—a public blasphemy, a petty sabotage of a local temple, a first small act of violence—after which standing in the mainstream order cannot be recovered. There is no rank above this that anyone has ever confirmed.
     offices:
-      Cell Operator: >-
-        A member of a regional cell, which conceives, plans and executes its own operations without reference to any other.
+      Cell Operator:
+        description: >-
+          A member of a regional cell, which conceives, plans and executes its own operations without reference to any other.
+        heldBy: 2
       Intermediary: >-
         Carries messages between cells. The function is purely message-bearing, and the holder knows no operational detail—which is what makes the network survive interrogation.
       Recruiter: >-

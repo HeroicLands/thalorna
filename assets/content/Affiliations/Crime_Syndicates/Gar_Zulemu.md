@@ -26,10 +26,14 @@ data:
         description: >-
           Keeps the ring's accounts and collects on them, knowing what the others do not.
     offices:
-      Lander: >-
-        Brings the cargo ashore past the weighing.
-      Seller: >-
-        Sells what was landed, without meeting the man who landed it.
+      Lander:
+        description: >-
+          Brings the cargo ashore past the weighing.
+        heldBy: 1
+      Seller:
+        description: >-
+          Sells what was landed, without meeting the man who landed it.
+        heldBy: 1
       Middleman: >-
         Stands between the lander and the seller, the man both must be sure of.
   range: [galezkara]

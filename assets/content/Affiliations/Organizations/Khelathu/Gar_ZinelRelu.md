@@ -25,8 +25,10 @@ data:
         description: >-
           Belonged to the fallen house, its name struck from every wall with its last sovereign's.
     offices:
-      Gar-Au: >-
-        The throne, held by the house's head while the dynasty stood.
+      Gar-Au:
+        description: >-
+          The throne, held by the house's head while the dynasty stood.
+        heldBy: 1
   range: [aukhelathrgq]
   seat: null
   population: {actual: 0}

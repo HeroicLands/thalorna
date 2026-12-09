@@ -25,12 +25,18 @@ data:
         description: >-
           A seaman on the roll, marked on the right arm after his first voyage home, and hired by the voyage in the roll's turn or by name.
     offices:
-      Korvelos: >-
-        The Keeper of the Roll, a Hand chosen each year by the hands ashore. Keeps the roll, sets its turn, takes the fee for a hand called by name and speaks for the guild to the owners.
-      Kelros: >-
-        A Hand the guild sends to sit on the Tevran of Elissara, the council of the city's guilds, for five years.
-      Marker: >-
-        A Hand who pricks the guild's mark on a new hand's arm, and bars it through when the guild strikes a man.
+      Korvelos:
+        description: >-
+          The Keeper of the Roll, a Hand chosen each year by the hands ashore. Keeps the roll, sets its turn, takes the fee for a hand called by name and speaks for the guild to the owners.
+        heldBy: 1
+      Kelros:
+        description: >-
+          A Hand the guild sends to sit on the Tevran of Elissara, the council of the city's guilds, for five years.
+        heldBy: 1
+      Marker:
+        description: >-
+          A Hand who pricks the guild's mark on a new hand's arm, and bars it through when the guild strikes a man.
+        heldBy: 1
   seat: aelissium
   population: {actual: 3000}
   economy: [affiliation-tevran]

@@ -22,8 +22,10 @@ data:
         description: >-
           A brother of the band, owed nothing in writing and owing nothing against a brother.
     offices:
-      Leader of the Band: >-
-        Leads the raids and swears the band's blood-grudges.
+      Leader of the Band:
+        description: >-
+          Leads the raids and swears the band's blood-grudges.
+        heldBy: 1
   range: [aukhelathrgq]
 ---
 

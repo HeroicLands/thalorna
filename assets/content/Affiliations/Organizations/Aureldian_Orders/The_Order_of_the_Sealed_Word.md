@@ -35,11 +35,17 @@ data:
         description: >-
           Elevated by chapter vote; may take wards, convene a formal oath-hearing independently, and sit on the Council of the Seal.
     offices:
-      First Marendos: The order's chair, chosen by conclave of the marendoi for a fifteen-year term.
-      Marendos of the Order: >-
-        Leader of a chapter house, presiding over its affairs and representing it before the Council of the Seal.
-      Councilor of the Seal: >-
-        One of the twelve Senior Brothers, drawn from the five kingdoms, who sit on the Council of the Seal and meet quarterly at Ólvestra.
+      First Marendos:
+        description: The order's chair, chosen by conclave of the marendoi for a fifteen-year term.
+        heldBy: 2
+      Marendos of the Order:
+        description: >-
+          Leader of a chapter house, presiding over its affairs and representing it before the Council of the Seal.
+        heldBy: 2
+      Councilor of the Seal:
+        description: >-
+          One of the twelve Senior Brothers, drawn from the five kingdoms, who sit on the Council of the Seal and meet quarterly at Ólvestra.
+        heldBy: 3
   seat: null
   range: [aureldirgn]
   population: {actual: null}

@@ -35,8 +35,10 @@ data:
         description: >-
           The senior officer of a chartered guild, holding its seat on the Council of the Three-Flame Charters.
     offices:
-      Steward of the Trades: >-
-        A royal appointment from the chartered moneylender ranks, chairing the Council of the Three-Flame Charters at the Crown's pleasure for a typical term of five to ten years.
+      Steward of the Trades:
+        description: >-
+          A royal appointment from the chartered moneylender ranks, chairing the Council of the Three-Flame Charters at the Crown's pleasure for a typical term of five to ten years.
+        heldBy: 3
   range: [okharisrgn]
   seat: null
   population: {actual: null}

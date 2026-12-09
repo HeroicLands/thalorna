@@ -41,8 +41,10 @@ data:
         A companion of the Gar-Au, holding favor and access rather than territory. Held by a Zabu.
       Zabet: >-
         A woman of rank at court. Held by a Zabu.
-      Judicial and Religious Advisor: >-
-        Attends the court to advise on law and the gods, with a residence in the palace complex.
+      Judicial and Religious Advisor:
+        description: >-
+          Attends the court to advise on law and the gods, with a residence in the palace complex.
+        heldBy: 1
   seat: yathtelgu
   population: {actual: 0}
   economy: []

@@ -36,8 +36,10 @@ data:
         description: >-
           Of the Tigh'Vast, the informal inner body of those whose service has been longest. It does not vote separately, but a question on which it is united is rarely opposed by the full Circle.
     offices:
-      Voice of the Quarter: >-
-        Calls the meeting to order, frames the questions and announces the rulings. Chosen by lot from among those present and rotating each meeting, from marked stones the Storm Cults keep in trust between sittings.
+      Voice of the Quarter:
+        description: >-
+          Calls the meeting to order, frames the questions and announces the rulings. Chosen by lot from among those present and rotating each meeting, from marked stones the Storm Cults keep in trust between sittings.
+        heldBy: 1
   seat: null
   range: [dunhardsrtrgn]
   population: {actual: null}

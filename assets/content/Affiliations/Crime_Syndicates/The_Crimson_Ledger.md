@@ -33,8 +33,10 @@ data:
         description: >-
           One of the trade factors and counting house owners who direct the network together, insulated from its enforcers by managers and handlers.
     offices:
-      Council of Principals: >-
-        Held collectively by the principals in Besikar and Yamuzel. It directs the network's dealings through its managers; no single principal holds the council's authority alone.
+      Council of Principals:
+        description: >-
+          Held collectively by the principals in Besikar and Yamuzel. It directs the network's dealings through its managers; no single principal holds the council's authority alone.
+        heldBy: 3
       Manager of Operations:
         description: >-
           Held by a Manager, directing loan collection, bribery schedules and laundering flows for the businesses in that manager's charge.

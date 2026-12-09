@@ -46,14 +46,22 @@ data:
         description: >-
           Second in command aboard, keeping the crew at its work in the captain's absence. Held by a Veteran.
         heldBy: 4
-      Pilot: >-
-        Keeper of the ship's course through the straits, channels and shoals. Held by a Sworn Member or a Veteran.
-      Shipwright: >-
-        Keeper of the hull and its repairs. Held by a Sworn Member or a Veteran.
-      Physician: >-
-        Keeper of the crew's sick and wounded. Held by a Sworn Member or a Veteran.
-      "Officer": >-
-        Holding a charge in the company—its stores, its scouts, its accounts, its discipline. Held by a Sworn Member or a Veteran.
+      Pilot:
+        description: >-
+          Keeper of the ship's course through the straits, channels and shoals. Held by a Sworn Member or a Veteran.
+        heldBy: 3
+      Shipwright:
+        description: >-
+          Keeper of the hull and its repairs. Held by a Sworn Member or a Veteran.
+        heldBy: 3
+      Physician:
+        description: >-
+          Keeper of the crew's sick and wounded. Held by a Sworn Member or a Veteran.
+        heldBy: 3
+      "Officer":
+        description: >-
+          Holding a charge in the company—its stores, its scouts, its accounts, its discipline. Held by a Sworn Member or a Veteran.
+        heldBy: 3
       Lieutenant:
         description: >-
           Second in the company, commanding in the captain's absence and detached with a part of it. Held by a Veteran.

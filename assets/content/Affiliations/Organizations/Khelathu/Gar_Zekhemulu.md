@@ -29,8 +29,10 @@ data:
         description: >-
           Holds mastery of the household and answers at law for it.
     offices:
-      Steward: >-
-        Manages the household's affairs on the master's behalf, and is replaced when the work falls short.
+      Steward:
+        description: >-
+          Manages the household's affairs on the master's behalf, and is replaced when the work falls short.
+        heldBy: 1
   range: [galezkara]
   seat: null
   population: {actual: 0}

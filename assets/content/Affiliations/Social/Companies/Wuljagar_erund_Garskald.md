@@ -38,8 +38,10 @@ data:
         Leader of the company, holding it by example and unquestioned authority, and answering to the clan chief.
       Erthrith: Commander of a party working its own line, and answerable for every Erthjagár on it.
       Sundmund: Keeper of the company's wounded and reader of what ails the herds it lives on.
-      Brunjthúl: >-
-        Holder of the killing spear at the stand, a charge given to the steadiest rather than the strongest.
+      Brunjthúl:
+        description: >-
+          Holder of the killing spear at the stand, a charge given to the steadiest rather than the strongest.
+        heldBy: 3
       Ermmund: >-
         Master of what is taken—the hide, the meat, the division of both between hunters and clan.
       Thramund: Warden of the hounds, without which the great game is not brought to bay.

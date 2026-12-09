@@ -33,8 +33,10 @@ data:
         description: >-
           One of perhaps twenty-five houses whose senior partners sit on the Council of the Danvori, holding standing accounts with the Tarmeks Orzan.
     offices:
-      Danvor Maldor: >-
-        The guild's chief officer, elected by the Council of the Danvori for a ten-year term, renewable once.
+      Danvor Maldor:
+        description: >-
+          The guild's chief officer, elected by the Council of the Danvori for a ten-year term, renewable once.
+        heldBy: 3
       Danvel: >-
         A senior moneylender elected by the local member moneylenders for a five-year term to administer a chapterhouse, manage its strongroom and countersign notes drawn against it.
       Rozimoi: >-

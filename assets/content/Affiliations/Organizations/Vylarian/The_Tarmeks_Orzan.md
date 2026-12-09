@@ -37,16 +37,26 @@ data:
         description: >-
           The Tarmeks's chief officer, appointed by the Orzas on the Dukran's recommendation and serving for life, holding one of the six standing accesses to the imperial privy presence.
     offices:
-      Imperial Tarkelos: >-
-        Chief officer of the Tarmeks, appointed by the Orzas on the Dukran's recommendation and serving for life or until imperial dismissal.
-      Holrozimos: >-
-        Senior of the sixteen rozimoi of the Tarmeks, and one of the three keys by which the strongroom at Orzara is secured.
-      Orsan of Treasury Operations: >-
-        Holds the receipt of revenue and the disbursement of imperial expenditure, which is released only on the joint authorization of the Orzas and the Dukran.
-      Orsan of the Scrip: >-
-        Holds the note-issuance and clearing system on which most large-value commerce in member territory depends.
-      Orsan of the Strongroom: >-
-        Holds the reserves and the strongroom at Orzara, which has never been breached in three centuries.
+      Imperial Tarkelos:
+        description: >-
+          Chief officer of the Tarmeks, appointed by the Orzas on the Dukran's recommendation and serving for life or until imperial dismissal.
+        heldBy: 5
+      Holrozimos:
+        description: >-
+          Senior of the sixteen rozimoi of the Tarmeks, and one of the three keys by which the strongroom at Orzara is secured.
+        heldBy: 1
+      Orsan of Treasury Operations:
+        description: >-
+          Holds the receipt of revenue and the disbursement of imperial expenditure, which is released only on the joint authorization of the Orzas and the Dukran.
+        heldBy: 4
+      Orsan of the Scrip:
+        description: >-
+          Holds the note-issuance and clearing system on which most large-value commerce in member territory depends.
+        heldBy: 4
+      Orsan of the Strongroom:
+        description: >-
+          Holds the reserves and the strongroom at Orzara, which has never been breached in three centuries.
+        heldBy: 4
   seat: arvon
   population: {actual: null}
   economy: [affiliation-danvar, affiliation-tolvan, affiliation-tevran, lore-vylrncrncy]

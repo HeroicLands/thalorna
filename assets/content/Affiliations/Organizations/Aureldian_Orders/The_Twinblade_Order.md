@@ -36,9 +36,16 @@ data:
         description: >-
           Elevated by chapter vote; fit to command a station of importance or a short circuit of stations, and may take wards.
     offices:
-      Voice of the Twin Gate: The order's chair, chosen by the assembled marendoi and serving for life or until resignation.
-      Marendos of the Gate: Leader of a chapter house, presiding over its affairs and its stations.
-      Station Commander: A Senior Twinblade in command of a station of importance or a short circuit of stations.
+      Voice of the Twin Gate:
+        description: The order's chair, chosen by the assembled marendoi and serving for life or until resignation.
+        heldBy: 2
+      Marendos of the Gate:
+        description: Leader of a chapter house, presiding over its affairs and its stations.
+        heldBy: 2
+      Station Commander:
+        description: >-
+          A Senior Twinblade in command of a station of importance or a short circuit of stations.
+        heldBy: 3
   seat: null
   range: [aureldirgn]
   population: {actual: null}

@@ -36,8 +36,10 @@ data:
         description: >-
           Of the great mercantile houses admitted by inheritance, whose vote carries weight in proportion to the house's contribution to the common fund. Distinguished as "Kulena House" from Chendrapur's own Kulena, the unrelated seat one of the Nine Houses holds at that city-state's court.
     offices:
-      High Speaker of the Collective: >-
-        Elected by the kulena from among themselves for a seven-year term, presiding over the Assembly of the Compact.
+      High Speaker of the Collective:
+        description: >-
+          Elected by the kulena from among themselves for a seven-year term, presiding over the Assembly of the Compact.
+        heldBy: 3
   seat: null
   range: [vedyarargn]
   population: {actual: null}

@@ -32,14 +32,20 @@ data:
         description: >-
           Magistrate of a ward, holding the only court most Orzarans will ever see: markets and licenses, weights and measures, building and sanitation, nuisance and petty disorder. Levies fines, shutters premises and condemns buildings, with the City Watch supplying the muscle behind the ruling.
     offices:
-      Peltros: >-
-        Holds the bench for one quarter of the city. The office has no single holder and the body no head: the peltroi hold it together, each in his own ward, and no one of them speaks for the rest. What may be traded where is his to enforce, and the district law he enforces is dense enough that almost any premises is in breach of something.
-      Inspector: >-
-        The peltros's hand in the street. An inspection is the instrument of the office, and a scheduled one is a negotiation.
+      Peltros:
+        description: >-
+          Holds the bench for one quarter of the city. The office has no single holder and the body no head: the peltroi hold it together, each in his own ward, and no one of them speaks for the rest. What may be traded where is his to enforce, and the district law he enforces is dense enough that almost any premises is in breach of something.
+        heldBy: 3
+      Inspector:
+        description: >-
+          The peltros's hand in the street. An inspection is the instrument of the office, and a scheduled one is a negotiation.
+        heldBy: 2
       Keeper of the Weights: >-
         Attests the measures the markets trade by. A false weight is the ward's commonest charge and its most reliable revenue.
-      Clerk of the Roll: >-
-        Holds the licenses and the record of every ruling made in the ward—including the pattern, plain in the register, of which premises are inspected and which are not.
+      Clerk of the Roll:
+        description: >-
+          Holds the licenses and the record of every ruling made in the ward—including the pattern, plain in the register, of which premises are inspected and which are not.
+        heldBy: 1
   seat: orzara
   population: {actual: null}
   economy: []

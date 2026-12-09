@@ -22,14 +22,22 @@ data:
         description: >-
           Holds a recorded part in the chain that takes protected beasts from the hunting grounds.
     offices:
-      Taker: >-
-        Takes the protected beasts out of the hunting grounds.
-      Carrier: >-
-        Moves them to the buyer without meeting either end.
-      Buyer: >-
-        Takes the beasts off the carrier's hands.
-      Official Who Looks Elsewhere: >-
-        Holds the office that should stop the trade, and does not.
+      Taker:
+        description: >-
+          Takes the protected beasts out of the hunting grounds.
+        heldBy: 1
+      Carrier:
+        description: >-
+          Moves them to the buyer without meeting either end.
+        heldBy: 1
+      Buyer:
+        description: >-
+          Takes the beasts off the carrier's hands.
+        heldBy: 1
+      Official Who Looks Elsewhere:
+        description: >-
+          Holds the office that should stop the trade, and does not.
+        heldBy: 1
   range: [aukhelathrgq]
 ---
 

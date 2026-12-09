@@ -25,10 +25,14 @@ data:
         description: >-
           A scribe of the guild keeping the library's texts.
     offices:
-      Keeper of Lut-Zethu: >-
-        Holds the library for the scribes' guild and grants or refuses a reader's permission.
-      Keeper of the Further Door: >-
-        Holds the door to the library's texts on the spirit-realm, open to fewer readers than the rest.
+      Keeper of Lut-Zethu:
+        description: >-
+          Holds the library for the scribes' guild and grants or refuses a reader's permission.
+        heldBy: 1
+      Keeper of the Further Door:
+        description: >-
+          Holds the door to the library's texts on the spirit-realm, open to fewer readers than the rest.
+        heldBy: 1
   seat: khelunu
   population: {actual: 0}
   economy: []

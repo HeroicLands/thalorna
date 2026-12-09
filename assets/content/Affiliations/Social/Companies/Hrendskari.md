@@ -29,14 +29,22 @@ data:
         description: >-
           Of more than one contract with the company, drawing a larger share of the pay and heard when the captain calls the company to the fire.
     offices:
-      Captain: >-
-        An Old Hand to whom the company swears; she holds the contract, keeps the pay chest and answers to the legion commander at Dolvar for the towers.
-      Tower-Warden: >-
-        An Old Hand who holds one tower, its watch and its smoke tally, and sends the tally down to Dolvar with the dispatch.
-      Purser: >-
-        An Old Hand who counts the pay chest on the day it comes, pays each tower its share and keeps the company's debts in the lower town.
-      Standard-Bearer: >-
-        A Spear-Sworn or an Old Hand who carries the company's standard, a gray boundary-stone on a black field, when the company marches.
+      Captain:
+        description: >-
+          An Old Hand to whom the company swears; she holds the contract, keeps the pay chest and answers to the legion commander at Dolvar for the towers.
+        heldBy: 2
+      Tower-Warden:
+        description: >-
+          An Old Hand who holds one tower, its watch and its smoke tally, and sends the tally down to Dolvar with the dispatch.
+        heldBy: 2
+      Purser:
+        description: >-
+          An Old Hand who counts the pay chest on the day it comes, pays each tower its share and keeps the company's debts in the lower town.
+        heldBy: 2
+      Standard-Bearer:
+        description: >-
+          A Spear-Sworn or an Old Hand who carries the company's standard, a gray boundary-stone on a black field, when the company marches.
+        heldBy: 1
   seat: dolvar
   population: {actual: null}
   economy: []

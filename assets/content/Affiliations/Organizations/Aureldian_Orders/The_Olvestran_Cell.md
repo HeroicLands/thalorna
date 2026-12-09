@@ -33,7 +33,10 @@ data:
         description: >-
           The cell's commander.
     offices:
-      Cell Commander: The Elder of the Ash in command of the cell. Its holder is not publicly known.
+      Cell Commander:
+        description: >-
+          The Elder of the Ash in command of the cell. Its holder is not publicly known.
+        heldBy: 3
   seat: olvestria
   population: {actual: null}
   economy: []

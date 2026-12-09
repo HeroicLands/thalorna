@@ -25,8 +25,10 @@ data:
         description: >-
           A bandit who lives at a camp's fire, takes a share of the tribute it collects and answers to the camp's fire.
     offices:
-      Sentry: >-
-        A camp brigand posted to the watch, in pairs, at the wood's edge and beside the camp fire, who counts what goes in and what comes out.
+      Sentry:
+        description: >-
+          A camp brigand posted to the watch, in pairs, at the wood's edge and beside the camp fire, who counts what goes in and what comes out.
+        heldBy: 1
   seat: ravenswood
   population: {actual: null}
   economy: []

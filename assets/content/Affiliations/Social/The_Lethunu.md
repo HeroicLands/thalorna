@@ -25,8 +25,10 @@ data:
         description: >-
           Presses within the guild for change to its apprenticeship, its recruitment or its accounts.
     offices:
-      Public Leader: >-
-        Speaks for the faction in the guild, first among its members.
+      Public Leader:
+        description: >-
+          Speaks for the faction in the guild, first among its members.
+        heldBy: 1
   seat: null
   range: [aukhelathrgq]
   population: {actual: 0}

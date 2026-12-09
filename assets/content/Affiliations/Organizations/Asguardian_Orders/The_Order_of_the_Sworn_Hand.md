@@ -37,8 +37,10 @@ data:
         description: >-
           A senior among the oath-sworn peers who choose the order's chair. Takes apprentices, may strip a knight of rank on the spot pending trial, and sits among the twelve on the Council of Hands that elects the Voice of Logstead.
     offices:
-      Voice of Logstead: >-
-        The order's chair, elected from the Council of Hands for life; one position, acting as first among equals rather than as a commander.
+      Voice of Logstead:
+        description: >-
+          The order's chair, elected from the Council of Hands for life; one position, acting as first among equals rather than as a commander.
+        heldBy: 4
   seat: logstead
   population: {actual: 600}
   economy: []

@@ -40,8 +40,10 @@ data:
         description: >-
           Leads the order's actions in the field, instructs candidates, and sits among the Fathers of the Halls who choose the Voice from the Wound.
     offices:
-      Father of the Hall: >-
-        Chapter leader; one per chapter hall, nine in all, presiding over initiations and the hall's standing affairs.
+      Father of the Hall:
+        description: >-
+          Chapter leader; one per chapter hall, nine in all, presiding over initiations and the hall's standing affairs.
+        heldBy: 4
       Voice from the Wound: >-
         The order's chair, chosen by the assembled Fathers of the Halls in conclave; one position.
   seat: null

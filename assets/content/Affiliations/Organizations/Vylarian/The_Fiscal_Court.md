@@ -37,10 +37,14 @@ data:
         description: >-
           The Council's chair and the Tolvan's chief officer, appointed by the Orzas for a ten-year term, renewable, and sitting formally with the Dukran, the Imperial Tarkelos and twice a year the Orzas himself.
     offices:
-      Talkor of the Tolvan: >-
-        Chair of the Council of the Fiscal Court and the Tolvan's chief officer, appointed by the Orzas for a renewable ten-year term and dismissed at imperial discretion.
-      Holrozimos of the Tolvan: >-
-        Senior of the twenty rozimoi of the Tolvan, reporting to the Council and to the Talkor directly, and answerable for the discipline arm's case-rate against the Tolari.
+      Talkor of the Tolvan:
+        description: >-
+          Chair of the Council of the Fiscal Court and the Tolvan's chief officer, appointed by the Orzas for a renewable ten-year term and dismissed at imperial discretion.
+        heldBy: 5
+      Holrozimos of the Tolvan:
+        description: >-
+          Senior of the twenty rozimoi of the Tolvan, reporting to the Council and to the Talkor directly, and answerable for the discipline arm's case-rate against the Tolari.
+        heldBy: 1
   seat: arvon
   population: {actual: null}
   economy: [affiliation-tarmex, affiliation-danvar, affiliation-tevran]

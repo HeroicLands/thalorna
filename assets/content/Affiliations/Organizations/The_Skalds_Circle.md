@@ -40,10 +40,14 @@ data:
         description: >-
           Acclaimed by his peers, not appointed, when his composed sagas enter the standing repertoire taught to every apprentice; perhaps a dozen hold the standing at a time.
     offices:
-      Hirvskáld: >-
-        A court skald in formal service to a jarl or king—the most prestigious working position among the Circle's own, and conferred by no rank above Skald.
-      Logskáld: >-
-        Specialized in the recitation of legal precedents and the witnessing of formal proceedings; few in number but indispensable to Nordland legal practice.
+      Hirvskáld:
+        description: >-
+          A court skald in formal service to a jarl or king—the most prestigious working position among the Circle's own, and conferred by no rank above Skald.
+        heldBy: 3
+      Logskáld:
+        description: >-
+          Specialized in the recitation of legal precedents and the witnessing of formal proceedings; few in number but indispensable to Nordland legal practice.
+        heldBy: 3
   seat: null
   population: {actual: null}
   economy: []

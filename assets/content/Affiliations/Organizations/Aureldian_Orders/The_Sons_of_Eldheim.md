@@ -24,7 +24,8 @@ data:
         title: Order Warrior
         description: >-
           A warrior of the Sons of Eldheim, fighting in a military band of the Black Flame under its Blazewarden.
-    offices: {Blazewarden: Commander of an order warband and its campaign.}
+    offices:
+      Blazewarden: {description: Commander of an order warband and its campaign., heldBy: 1}
   seat: null
   range: [stormveld, vrystwald]
   population: {actual: null}

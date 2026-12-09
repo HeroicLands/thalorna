@@ -31,8 +31,10 @@ data:
         description: >-
           One of perhaps a dozen senior trading clans whose matriarch sits on the Council of Matriarchs, holding formal correspondent accounts at Khelathi temples.
     offices:
-      Speaker of the Council: >-
-        Chosen by consensus from among the present matriarchs for each session; presides over the session, frames the questions and announces the rulings, but carries prestige rather than standing executive authority.
+      Speaker of the Council:
+        description: >-
+          Chosen by consensus from among the present matriarchs for each session; presides over the session, frames the questions and announces the rulings, but carries prestige rather than standing executive authority.
+        heldBy: 3
   range: [bethuargn]
   seat: null
   population: {actual: null}

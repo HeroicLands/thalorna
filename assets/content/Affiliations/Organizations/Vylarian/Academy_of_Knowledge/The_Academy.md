@@ -33,8 +33,10 @@ data:
         description: >-
           Head of a college, convened with the other colleges' heads in common assembly to set institutional policy, resolve disputes and maintain the Epistémion's standards.
     offices:
-      Common Assembly: >-
-        Held collectively by the heads of the philosophical colleges, convened to set institutional policy, resolve disputes and maintain standards. The Thordimalon dominates the federation in practice.
+      Common Assembly:
+        description: >-
+          Held collectively by the heads of the philosophical colleges, convened to set institutional policy, resolve disputes and maintain standards. The Thordimalon dominates the federation in practice.
+        heldBy: 4
   seat: orzara
   population: {actual: null}
   economy: [affiliation-tevran]

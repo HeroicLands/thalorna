@@ -33,8 +33,10 @@ data:
         description: >-
           The senior _vezakum_ (guild-warden) of a recognized trade-category, elected by that trade's own masters to one of the thirty-two seats of the standing council.
     offices:
-      Dirabum: >-
-        He Who Presides—the head, elected from among the sitting wardens of the great trades by the assembled Gatitush for a renewable seven-year term.
+      Dirabum:
+        description: >-
+          He Who Presides—the head, elected from among the sitting wardens of the great trades by the assembled Gatitush for a renewable seven-year term.
+        heldBy: 4
       Chief Overseer: >-
         Senior of the Pazasuni, the discipline arm of eight officers who inspect, investigate charter violations and prosecute disciplinary cases before the Vezakuni.
       Kubasum: >-

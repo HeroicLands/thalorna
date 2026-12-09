@@ -39,8 +39,10 @@ data:
         description: >-
           Qualified by a vote of sitting masters after a presented original work, granted the right to seal commissions, take apprentices and sit on guild councils.
     offices:
-      Grand Cartographer: >-
-        Chair of the Council of Masters, presently Olara Marenies, governing examination standards, commission disputes and the guild's relations with the League's civilian and military authorities.
+      Grand Cartographer:
+        description: >-
+          Chair of the Council of Masters, presently Olara Marenies, governing examination standards, commission disputes and the guild's relations with the League's civilian and military authorities.
+        heldBy: 3
   seat: null
   range: [byzariargn]
   population: {actual: null}

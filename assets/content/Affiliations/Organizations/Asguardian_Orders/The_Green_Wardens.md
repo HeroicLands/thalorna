@@ -32,8 +32,10 @@ data:
         description: >-
           A senior among the oath-sworn peers who choose the order's chair. Oversees training, may hold a more important valley's station, and sits on the Chapter that elects the Speaker of the Green.
     offices:
-      Speaker of the Green: >-
-        The order's chair, elected by the Chapter for a five-year term; one position, acting as administrative coordinator rather than as a commander.
+      Speaker of the Green:
+        description: >-
+          The order's chair, elected by the Chapter for a five-year term; one position, acting as administrative coordinator rather than as a commander.
+        heldBy: 4
   seat: null
   population: {actual: null}
   economy: []

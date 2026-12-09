@@ -29,16 +29,26 @@ data:
         description: >-
           One of the five, appointed from the senatorial order, holding a standing portfolio and deciding the weightier matters with the others by majority. The chair rotates so that none becomes the head of the city.
     offices:
-      Veramus of Law: >-
-        The city's chief judicial authority, overseeing the peltroi, the Civil Courts and the Criminal Tribunal, and presiding when the council sits as the supreme civic court.
-      Veramus of Order: >-
-        Commands the City Watch and answers for public order, the watch-houses and the city jails.
-      Veramus of the Grain: >-
-        The granaries, the licensed markets and the unceasing daily supply on which the capital lives.
-      Veramus of Works and Waters: >-
-        The fabric of the city: its streets and bridges, its aqueducts and sewers, its public buildings and baths.
-      Veramus of the Rolls: >-
-        The census, the citizen-rolls, the city's records and its correspondence with the throne; by custom the council's coordinating seat.
+      Veramus of Law:
+        description: >-
+          The city's chief judicial authority, overseeing the peltroi, the Civil Courts and the Criminal Tribunal, and presiding when the council sits as the supreme civic court.
+        heldBy: 3
+      Veramus of Order:
+        description: >-
+          Commands the City Watch and answers for public order, the watch-houses and the city jails.
+        heldBy: 3
+      Veramus of the Grain:
+        description: >-
+          The granaries, the licensed markets and the unceasing daily supply on which the capital lives.
+        heldBy: 3
+      Veramus of Works and Waters:
+        description: >-
+          The fabric of the city: its streets and bridges, its aqueducts and sewers, its public buildings and baths.
+        heldBy: 3
+      Veramus of the Rolls:
+        description: >-
+          The census, the citizen-rolls, the city's records and its correspondence with the throne; by custom the council's coordinating seat.
+        heldBy: 3
   seat: platandstr
   population: {actual: null}
   economy: [affiliation-tarmex, affiliation-tolvan]

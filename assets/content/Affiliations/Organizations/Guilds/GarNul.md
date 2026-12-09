@@ -38,8 +38,10 @@ data:
         description: >-
           Wer-nul—the most senior masters, convened as the Council of the Long Spear, advising the imperial administration and adjudicating the highest guild disputes.
     offices:
-      First Hunter of the Gar-Au: >-
-        Ilmy-Qelt Nul—chair of the Council of the Long Spear, presently Germeryt Qeltawes, unifying the guild's specialty divisions and speaking for it to the imperial administration.
+      First Hunter of the Gar-Au:
+        description: >-
+          Ilmy-Qelt Nul—chair of the Council of the Long Spear, presently Germeryt Qeltawes, unifying the guild's specialty divisions and speaking for it to the imperial administration.
+        heldBy: 4
   range: [aukhelathrgq]
   seat: null
   population: {actual: null}

@@ -35,12 +35,16 @@ data:
         description: >-
           Teaches. Takes one student, or two, and does not meet the students of other lines.
     offices:
-      Keeper of a Line: >-
-        Teaches the vow to one or two students and holds the line's account of itself; the nearest thing the Chaya-vreta has to an office.
+      Keeper of a Line:
+        description: >-
+          Teaches the vow to one or two students and holds the line's account of itself; the nearest thing the Chaya-vreta has to an office.
+        heldBy: 3
       Broker: >-
         Stands between a line and a shadow-brotherhood's contract, so that neither has to know the other's name.
-      Preparer: >-
-        Works the misdirection in advance of someone else's business and is gone before it happens; the rank of the trade most lines will admit to.
+      Preparer:
+        description: >-
+          Works the misdirection in advance of someone else's business and is gone before it happens; the rank of the trade most lines will admit to.
+        heldBy: 1
   seat: null
   range: [vedyarargn]
   population: {actual: null}

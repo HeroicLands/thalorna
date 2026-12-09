@@ -30,8 +30,10 @@ data:
         description: >-
           Head of one of the eight greatest temples, constituting the Council of the High Priests, the network's governing body.
     offices:
-      Ilmy'Za Halzi: >-
-        The Overseer of the Account—the network's chief officer, appointed by the Council of the High Priests from among their number to serve for life, administering the network's central affairs.
+      Ilmy'Za Halzi:
+        description: >-
+          The Overseer of the Account—the network's chief officer, appointed by the Council of the High Priests from among their number to serve for life, administering the network's central affairs.
+        heldBy: 3
       Lem-Halzi: >-
         Servant of the Account—a senior priest assigned to a chapter-temple's treasury function, working under the local high priest's authority with substantial day-to-day autonomy.
       Ilmy'Qelt Weglat: >-
