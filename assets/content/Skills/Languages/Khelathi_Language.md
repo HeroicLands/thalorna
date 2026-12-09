@@ -8128,6 +8128,7 @@ data:
       field: Everyday speech
       gloss: turn; change direction or facing
       source: {kind: coined}
+    - {form: qezmel, class: v, field: Doing, gloss: press, source: {kind: coined}}
   retired:
     - {form: Gar-Meglay, instead: Gar-Meglai, why: closing ay is not a spelling}
     - {form: Chelsuk, instead: Chelsur, why: "ends in none of a vowel, n, t, s, r, l, z or th"}
@@ -9151,7 +9152,7 @@ whether the body is a trade, a household, a priesthood or a court.
 | _Lin'_    | a sworn body of a trade                 | _Lin'Githar_, the weavers       |
 | _Lut-_    | a mansion: a god's temple, or an estate | _Lut-Uzn'era_, _Lut-Mulu_       |
 | _Lem'_    | an order, the servants of a god         | _Lem'Thuba'i_                   |
-| _Genzet'_ | a court or council                      | _Genzet'Uzn'era_                |
+| Genzet'   | a court or council                      | _Genzet'Uzn'era_                |
 | _Zab'_    | the lords of a thing                    | _Zab elu Au'Khelathu_           |
 | _Zeghet'_ | a company that goes out                 | _Zeghet'Nelgu_, the sacred hunt |
 

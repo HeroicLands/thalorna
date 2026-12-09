@@ -212,7 +212,7 @@ test("Kalihari keeps the complete original stock, body and reserved interpretati
     // The original stock changes only by owner ruling.
     assert.equal(
         hash(originalWords.map(({ concept, ...w }) => w)),
-        "2977f6605b6d175f794be9687c48af3101c42e55444f3c382c9b7a13f789232f",
+        "c6392c21073cacc2e18d21e0e8c057a42cfb43d644c40d4a097c5a2d998b2d4f",
     );
     for (const [form, id] of [
         ["vaar-", "hold"],

@@ -21,6 +21,13 @@ data:
       holds: "The article, the particles, the pronouns and the numbers that hold a sentence together."
     - name: Everyday expression
       holds: "The native citations of inherited words and the ordinary expressions used with them."
+  elements:
+    - {form: "ámpel-", sense: "vine", word: "ámpelir", examples: ["Ampelena"]}
+    - {form: "hulit-", sense: "wood", word: hulitin, examples: ["Hulition"]}
+    - {form: "kion-", sense: "snow", word: kionir, examples: ["Kionlofos", "Kionteikhos"]}
+    - {form: "limen-", sense: "harbor", word: limenir, examples: ["Limenteikhos"]}
+    - {form: "litor-", sense: "a stone or rock", word: litorin, examples: ["Litorion"]}
+    - {form: "skit-", sense: "leather", word: skitin, examples: ["Skitena"]}
   words:
     - form: arkhidin
       class: n

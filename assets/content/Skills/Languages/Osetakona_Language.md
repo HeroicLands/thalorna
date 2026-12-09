@@ -6459,7 +6459,7 @@ data:
     - {name: Island People, tongue: translation}
     - {name: tsiotien kahnion, tongue: osetakona, built: [tsiotien, kahnion]}
     - {name: Lake of Islands, tongue: translation}
-    - {name: tsikenha kahnion, tongue: osetakona, built: [tsikenha, kahnion]}
+    - {name: tsikenha kahnion, tongue: osetakona, kind: place, built: [tsikenha, kahnion]}
     - {name: Copper Lake, tongue: translation}
     - {name: ohiatse kahten, tongue: osetakona, built: [ohiatse, kahten]}
     - {name: Great River, tongue: translation}

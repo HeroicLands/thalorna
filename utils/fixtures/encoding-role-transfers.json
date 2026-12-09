@@ -24,8 +24,8 @@
             "entry": {
                 "name": "shekhul",
                 "tongue": "atarzadi",
-                "gloss": "elder of the flame: the senior priest of a major fire-temple; `Mobad` is retired",
-                "built": ["shekhul", "sighot"]
+                "gloss": "Master of Fire: the senior priest of a major fire-temple",
+                "built": ["shekhul"]
             }
         },
         "ordinaryAfter": {

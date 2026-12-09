@@ -429,7 +429,7 @@ data:
     - form: shekhulukhem
       class: name
       field: Derived words
-      gloss: "council of the flame: the body of the priesthood; `Mobadate` is retired"
+      gloss: "council of the flame: the body of the priesthood"
       built: [shekhul, lukhem]
     - form: leqoshzuqel
       class: name
@@ -4577,8 +4577,8 @@ data:
     - {name: atarzad, tongue: faith}
     - name: shekhul
       tongue: atarzadi
-      gloss: "elder of the flame: the senior priest of a major fire-temple; `Mobad` is retired"
-      built: [shekhul, sighot]
+      gloss: "Master of Fire: the senior priest of a major fire-temple"
+      built: [shekhul]
     - name: toqel
       tongue: atarzadi
       gloss: "to keep: Keeper of the Unconsuming Flame"

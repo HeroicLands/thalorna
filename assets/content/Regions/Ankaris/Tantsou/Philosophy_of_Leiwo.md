@@ -39,7 +39,7 @@ Neither is good or evil, and both are needed. A cosmos of pure Leng would be fro
 
 Magic in Tantsou is ordered by the **domains of classification**, the basic categories set at the Great Sorting. Five are material, and each is administered by one of the [[lore-fvlmntlrds|Five Elemental Lords]], the bureau chiefs of the elements.
 
-1. **Air** (_Lei_): breath, speech and the medium through which every other classification moves. Air carries; it connects sorted things to one another and keeps the world from going stagnant. Its lord is [[lore-wengdaozhouwodty|Wengdau Zhouwo]].
+1. **Air** (Lei): breath, speech and the medium through which every other classification moves. Air carries; it connects sorted things to one another and keeps the world from going stagnant. Its lord is [[lore-wengdaozhouwodty|Wengdau Zhouwo]].
 2. **Fire** (_Ho_): transformation, purification and passage. Fire turns things from one classification into another—the physical into the spiritual, the living into the ancestor—and it carries spirit documents up to the celestial archive. Its lord is [[lore-rinhodaowengdty|Rinho Dauweng]] of the [Bureau of Transformation]{.name data-type="affiliation"} (Ho Sei).
 3. **Earth** (_Tou_): stability, foundation and persistence. Earth holds classifications in place; it is the sorted world's resistance to change. Its lord is [[lore-daotouwochaidty|Dautou Wochai]].
 4. **Metal** (_Jing_): distinction, boundary and enforcement. Metal draws the sharp line between one category and the next, and it is the domain of law, judgment and precision. Its lord is [[lore-wojingjadty|Wojing Ja]].

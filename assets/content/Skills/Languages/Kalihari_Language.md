@@ -75,7 +75,7 @@ data:
     - form: "sari-kaan"
       class: "n"
       field: The keeping
-      gloss: "the tending-acts, the custodians' maintenance liturgies"
+      gloss: "the tending-acts, the custodians' tending liturgies"
       built: ["sari-", "kaan-"]
     - form: "kaan-sari-val"
       class: "n"

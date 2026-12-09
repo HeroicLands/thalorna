@@ -180,6 +180,17 @@ data:
       attaches: "replaces a closing vowel"
       replaces: vowel
       examples: ["Hiér- > Hiere"]
+  elements:
+    - {form: "bother-", sense: "pasture", word: botherin, examples: ["Botherea"]}
+    - {form: "holkh-", sense: "furrow in a field", word: holkhon, examples: ["Holkhea"]}
+    - {form: "kafel-", sense: "smoke", word: kafelin, examples: ["Kafelea"]}
+    - {form: "koneth-", sense: "dust", word: konethin, examples: ["Konethea"]}
+    - {form: "krith-", sense: "barley", word: krithon, examples: ["Krithpedhon"]}
+    - form: "polthar-"
+      sense: "terrace supporting a field"
+      word: poltharin
+      examples: ["Poltharea"]
+    - {form: "thorn-", sense: "ridge", word: thornir, examples: ["Elaisthornos"]}
   words:
     - form: soth-
       class: stem

@@ -755,6 +755,16 @@ const wordRenames = new Map([
                     built: ["ghisham", "-ekh"],
                 },
             },
+            {
+                from: "shekhulukhem",
+                to: {
+                    form: "shekhulukhem",
+                    class: "name",
+                    field: "Derived words",
+                    gloss: "council of the flame: the body of the priesthood",
+                    built: ["shekhul", "lukhem"],
+                },
+            },
         ],
     ],
 ]);
@@ -1380,6 +1390,10 @@ const REVISED_PROSE = new Map([
             [
                 "| _lutgar_  | the inn, innkeepers       | _genzet_  | the court, litigants         |",
                 "| _lutgar_  | the inn, innkeepers       | genzet    | the court, litigants         |",
+            ],
+            [
+                "| _Genzet'_ | a court or council                      | _Genzet'Uzn'era_                |",
+                "| Genzet'   | a court or council                      | _Genzet'Uzn'era_                |",
             ],
             [
                 "| _gezan_   | a weight of metal, debt   | _mazgaru_ | bulk, volume                 |",

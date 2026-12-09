@@ -143,7 +143,7 @@ An ordinary Kaliharan keeps the three observances. [Silkari]{.name data-type="lo
 
 The [[affiliation-tharivaan#the-ithakan|Ithakan]] carry the same observances to the works. A custodian, trained from childhood in ecology, seasonal cycles, agriculture and the care of the ancient structures, performs [The Dawn Tending]{.name data-type="lore/custom"} in every weather: the hour before sunrise, a walk around a structure's perimeter, a sequence of words of which half the meaning is lost, a hand laid on its surface in a fixed order.
 
-Maintenance here means tending and procedure and nothing else, because the fabric of the works cannot be worked on. In the eighty centuries the custodians count there has never been anything for a custodian to mend, replace or shore up—only a sequence of actions performed at appointed times. Over that span the procedures have acquired layers of ritual meaning. The Ithakan perform them as liturgy and to the letter, in the settled conviction that the health of the island depends on it.
+Care here means tending and procedure and nothing else, because the fabric of the works cannot be worked on. In the eighty centuries the custodians count there has never been anything for a custodian to mend, replace or shore up—only a sequence of actions performed at appointed times. Over that span the procedures have acquired layers of ritual meaning. The Ithakan perform them as liturgy and to the letter, in the settled conviction that the health of the island depends on it.
 
 ## The Answering
 
