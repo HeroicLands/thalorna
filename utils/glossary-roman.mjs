@@ -18,12 +18,17 @@
  * quotation, and italics are right for it. A span that cites a word as a word
  * is not a finding either; it is recognised by its form, never by a list of
  * words: a morpheme written with a hyphen at its edge (`-blet`, `thurs-`), or a
- * span that follows a phrase naming the word as a word (`the word`, `the
- * ending`, `as in`, `such as`, `for example`). Verse (`.verse` divs and inline `[…]{.verse}` quotations), the
- * titles of works (`[…]{.name data-type="lore/literature"}`), notes of
- * `subType: literature`, code and frontmatter are not read. The entries and the
- * notes to read come from the content index; the italic spans are the only thing
- * read from a note's source.
+ * span that follows one of these phrases: `the word`, `the words`, `the term`,
+ * `the terms`, `the name`, `the names`, `the ending`, `the endings`, `the
+ * suffix`, `the prefix`, `the stem`, `the root`, `the form`, `the forms`, `the
+ * particle`, `the morpheme`, `as in`, `such as`, `for example` and `e.g.`.
+ * The phrases are an accepted tradeoff: they also let a plain use through
+ * ("Lords such as _jarls_ rule."), because the guard reads the words before a
+ * span and not their sense. Verse (`.verse` divs and inline `[…]{.verse}`
+ * quotations), the titles of works (`[…]{.name data-type="lore/literature"}`),
+ * notes of `subType: literature`, code and frontmatter are not read. The
+ * entries and the notes to read come from the content index; the italic spans
+ * are the only thing read from a note's source.
  *
  * Findings are written `file:line:column: warning: message`, the path first and
  * relative to the working directory, to stderr; the summary goes to stdout. A

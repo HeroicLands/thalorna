@@ -129,7 +129,7 @@ test("a single italic word is a warning beside punctuation and in its plural", (
 test("a cited word passes by its form: a hyphenated morpheme or a word named as a word", () => {
     assert.equal(
         findingsOf(
-            "The name is _thurs-_, a giant, and _-jarl_, a lord. They refuse the word _jarl_; " +
+            "The name is _jarl-_, a giant, and _-jarl_, a lord. They refuse the word _jarl_; " +
                 "the ending _jarls_ differs, as in _jarl_, such as _jarl_ or, for example, _jarl_.",
         ).length,
         0,
@@ -138,6 +138,46 @@ test("a cited word passes by its form: a hyphenated morpheme or a word named as 
     assert.equal(isCited("-blet", "and "), true);
     assert.equal(isCited("blet", "the word "), true);
     assert.equal(isCited("blet", "and "), false);
+});
+
+test("every accepted lead-in phrase exempts a cited word", () => {
+    const phrases = [
+        "the word",
+        "the words",
+        "the term",
+        "the terms",
+        "the name",
+        "the names",
+        "the ending",
+        "the endings",
+        "the suffix",
+        "the prefix",
+        "the stem",
+        "the root",
+        "the form",
+        "the forms",
+        "the particle",
+        "the morpheme",
+        "as in",
+        "such as",
+        "for example",
+        "e.g.",
+    ];
+    for (const phrase of phrases) {
+        assert.equal(isCited("jarl", `See ${phrase} `), true, phrase);
+        assert.equal(findingsOf(`See ${phrase} _jarl_.`).length, 0, phrase);
+    }
+    assert.equal(findingsOf("See the lord _jarl_.").length, 1);
+});
+
+test("a lead-in phrase also lets a plain use through, an accepted tradeoff", () => {
+    assert.equal(findingsOf("Lords such as _jarls_ rule.").length, 0);
+});
+
+test("trailing punctuation is stripped before the hyphen test", () => {
+    assert.equal(isCited("jarl-,", "and "), true);
+    assert.equal(isCited("jarl-.)", "and "), true);
+    assert.equal(isCited("jarl.", "and "), false);
 });
 
 test("a marked-up italic word is read as it renders, and the same markup in roman passes", () => {
