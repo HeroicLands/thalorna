@@ -611,7 +611,7 @@ Ar dokamen eza teremai ves nizelai sedon thalezor./
 Naren denon dokamen ko, holethi ir thrima yarezor./
 Lokanthi verezos aistren fir sedon zelon lokazor/
 fir veramis kremtha ir elza, fir kembothoi kermthoi ul elzen,/
-ul ankra daimazor fa thramezoi kordandar kona alathos,/
+ul ardin daimazor fa thramezoi kordandar kona alathos,/
 ul alathoi anorfenazor, ul kembothoi teremoi antigai gaurazor,/
 ul thelvaralon ol alathos veramis antigai urzithen tambazor/
 ir okandon kedis denkanai thalezor, ul harlen ol vethis/

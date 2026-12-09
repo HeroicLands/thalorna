@@ -1479,16 +1479,16 @@ data:
       field: "The crown, the law and the University"
       gloss: "an envoy of the empire"
       source: {kind: borrowed, language: skill-vylarilng, form: felzos}
-    - form: élthezas
+    - form: solden
       class: n
       field: "The crown, the law and the University"
       gloss: "the gold coin"
-      source: {kind: borrowed, language: skill-vylarilng, form: ethla}
-    - form: anhraz
+      source: {kind: borrowed, language: skill-vylarilng, form: solden}
+    - form: ardin
       class: n
       field: "The crown, the law and the University"
       gloss: "the silver coin"
-      source: {kind: borrowed, language: skill-vylarilng, form: ankra}
+      source: {kind: borrowed, language: skill-vylarilng, form: ardin}
     - form: fézumalon
       class: n
       field: "The crown, the law and the University"

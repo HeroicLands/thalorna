@@ -197,7 +197,7 @@ Geirnin méisathen al legandon al nogand greile al rinel gyerth al mirlathon, re
 
 [Al ánhrason geile al mórvalis.]{.emph} Nal al rinel, giethe al lonke, elnathen uk mirlathon géilathen al auldar drun. Sárgathen tose al auldar drun, kurnar, geildar, reik al geirasa sárgathen tose. Dónkathen al drungailand nal al neldra thren, reik géilathen al délsara al mirlathon lothe al hélnora, Derva, teihes reik gondis kirdon, reik lothe al helnor, Sevrel, meithur kirdon. Nond gyernathen geinra sendrel gyernathen al derar, geirnen en al drun geile al gorth leigis, reik nond ránathen tose al drun. Geirnin pínathen al legyon geinra.
 
-Góldathen al legyon al drun, alnar, gyerth al thelkon, reik léigathen gene uk fírsamis nond geindathen kendar rith al áuldalon lesathen. Reik gonde árnathen al nogand al legandon, uk tharan nond menthar rith uk lurmon gorkon, ryenathen nusri óstila angeildar, reik hóuthathen gene nal al mórvalis al délsara, nond leithar, geithe gársathen geinra, reik légathen gene geile gene uk gyelmon ánhrason. Nond uk desnon. Uk gyelmon. Al anhraz al Órzalon, lothe al raumel geile gene, geirin thinar al mirlathon nóurethen rith ta teihes kirdon drun.
+Góldathen al legyon al drun, alnar, gyerth al thelkon, reik léigathen gene uk fírsamis nond geindathen kendar rith al áuldalon lesathen. Reik gonde árnathen al nogand al legandon, uk tharan nond menthar rith uk lurmon gorkon, ryenathen nusri óstila angeildar, reik hóuthathen gene nal al mórvalis al délsara, nond leithar, geithe gársathen geinra, reik légathen gene geile gene uk gyelmon ánhrason. Nond uk desnon. Uk gyelmon. Al ardin al Órzalon, lothe al raumel geile gene, geirin thinar al mirlathon nóurethen rith ta teihes kirdon drun.
 
 Ryenathen gene «He elnathen uk senthron greile al lonke?»
 

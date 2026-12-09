@@ -954,11 +954,11 @@ data:
       field: Coin and trade
       gloss: "a warehouse"
       source: {kind: worn, form: selwaron}
-    - form: eltheza
+    - form: solden
       class: n n
       field: Coin and trade
       gloss: "the gold coin"
-      source: {kind: inherited, form: ethla}
+      source: {kind: borrowed, language: skill-vylarilng, form: solden}
     - form: solko
       class: n n
       field: Coin and trade

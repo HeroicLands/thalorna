@@ -857,21 +857,21 @@ data:
       field: "The market and the counting-house"
       gloss: "a moneylender"
       source: {kind: inherited, form: fezumos}
-    - form: eltezande
+    - form: solden
       class: n m
       field: "The market and the counting-house"
       gloss: "the gold coin"
-      source: {kind: inherited, form: ethla}
+      source: {kind: borrowed, language: skill-vylarilng, form: solden}
     - form: solkimo
       class: n m
       field: "The market and the counting-house"
       gloss: "a weight; a pound of a city's standard"
       source: {kind: borrowed, language: skill-vylarilng, form: solkimon}
-    - form: anchrazo
+    - form: ardin
       class: n m
       field: "The market and the counting-house"
       gloss: "the silver coin"
-      source: {kind: borrowed, language: skill-vylarilng, form: ankra}
+      source: {kind: borrowed, language: skill-vylarilng, form: ardin}
     - form: tradina
       class: n f
       field: "The market and the counting-house"

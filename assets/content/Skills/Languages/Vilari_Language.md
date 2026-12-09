@@ -159,7 +159,7 @@ data:
     - {form: "del-", sense: "to trade", word: delathen, examples: [delalon, delandar]}
     - {form: "dok-", sense: "to speak; to say before others", word: dokathen, examples: [dokos]}
     - {form: "dumvar-", sense: "a guest", word: dumvaros, examples: [dumvaralon]}
-    - {form: "elthez-", sense: "gold", examples: [ethlen, ethla]}
+    - {form: "elthez-", sense: "gold", examples: [ethlen]}
     - form: "elz-"
       sense: "ash"
       word: elza
@@ -2061,14 +2061,15 @@ data:
       field: "Coin, trade and the counting-table"
       gloss: "a coin"
       source: {kind: inherited}
-    - form: ethla
+    - form: solden
       class: n
+      plural: soldeni
       field: "Coin, trade and the counting-table"
       gloss: "the gold coin; struck only at the capital, with the sovereign's face"
       source: {kind: inherited}
-      built: ["elthez-", "-as"]
-    - form: ankra
+    - form: ardin
       class: n m
+      plural: ardini
       field: "Coin, trade and the counting-table"
       gloss: "the silver coin; the coin of account"
       source: {kind: inherited}
@@ -2076,6 +2077,12 @@ data:
       class: n n
       field: "Coin, trade and the counting-table"
       gloss: "a wedge; one eighth of the silver coin, cut from it"
+      source: {kind: inherited}
+    - form: ogdel
+      class: n n
+      plural: ogdeli
+      field: "Coin, trade and the counting-table"
+      gloss: "the Bit; one eighth of the silver coin, the everyday small coin"
       source: {kind: inherited}
     - form: fezumalon
       class: n n
@@ -11680,7 +11687,7 @@ A guild is _tevran_, a body chartered for one craft, and the guilds of a city to
 
 ### Coin, trade and the counting-table
 
-The empire's money has three names, each a step down. The gold coin is Solden, hallowed like a god and struck only at the capital with the sovereign's face on it; the silver coin, _ankra_, is the coin of account in which prices are reckoned; and the _kezilon_, the wedge, is one eighth of a silver coin, cut from it with a chisel when change is wanted. A gold coin's hallowed ending is the reason an ordinary Vilérian who handles one says its name with a little ceremony.
+The empire's money has three names, each a step down. The gold coin, _solden_, is struck only at the capital with the sovereign's face on it; the silver coin, _ardin_, is the coin of account in which prices are reckoned; and the _ogdel_, the Bit of the market, is one eighth of a silver coin, a wedge, _kezilon_, cut from it with a blade when change is wanted.
 
 The moneylender, _fezumos_, lends at interest, _fezumalon_, and issues paper notes against the treasury's reserves. The merchant, _delamos_, is respectable and rich and is never quite a gentleman, since a man of standing lives from land.
 
