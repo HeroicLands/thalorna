@@ -37,7 +37,7 @@ Honor and status
 **Duties**
 
 The code
-: unwavering adherence to the Wo Hou Lou, whose violation falls on the man and his house
+: strict adherence to the Wo Hou Lou, whose violation falls on the man and his house
 
 Defense of the realm
 : the obligation to protect the empire and its people from every threat

@@ -25,7 +25,7 @@ A Delalara sailing master, taking a new mate along the quays on his first mornin
 
 ## Economy
 
-Maritime trade, shipbuilding and fishing drive Salkalon's economy. The imperial shipyards, building both warships and merchant vessels, are the province's largest employer. The port cities also serve as manufacturing centers, processing imported raw materials into finished goods. Salkalon's fishing fleets supply fresh seafood to the capital and the interior provinces, while the agrarian estates of the inland country grow the grain, wool and leather that feed the ports.
+Maritime trade, shipbuilding and fishing drive Salkalon's economy. The imperial shipyards, building both warships and merchant vessels, are the province's largest employer. The port cities are also manufacturing centers, processing imported raw materials into finished goods. Salkalon's fishing fleets supply fresh seafood to the capital and the interior provinces, while the agrarian estates of the inland country grow the grain, wool and leather that feed the ports.
 
 ## Notable Features
 

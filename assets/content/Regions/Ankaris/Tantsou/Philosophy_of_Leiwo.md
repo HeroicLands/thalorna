@@ -54,7 +54,7 @@ Two domains lie beyond any single lord, because they are too near the root of th
 
 Every magical tradition channels the cosmic energy through mental forms, structured images built from the practitioner's own aura, and the form decides how the energy flows. The Tantsou build their forms as documents.
 
-A [[lore-wanduo|Wandwo]] sorcerer preparing a working builds a formal petition in his mind's eye: addressed to the right celestial bureau, stamped with the right seals of authority, and filed through the proper channels. The petition is the form. The seals hold it together, the address decides which domain the energy runs through, and the wording fixes the effect. The image genuinely shapes the energy, as the Arcane Order's geometries shape theirs, and it gives Tantsou magic a character of its own.
+A [[lore-wanduo|Wandwo]] sorcerer preparing a working builds a formal petition in his mind's eye: addressed to the right celestial bureau, stamped with the right seals of authority, and filed through the proper channels. The petition is the form. The seals hold it together, the address decides which domain the energy runs through, and the wording fixes the effect. The image itself shapes the energy, as the Arcane Order's geometries shape theirs, and it gives Tantsou magic a character of its own.
 
 **What the model does well.**
 

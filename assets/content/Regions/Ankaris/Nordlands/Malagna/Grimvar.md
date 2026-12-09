@@ -39,7 +39,7 @@ sohl: {system: {commonSkills: []}}
 
 ## Overview {#overview}
 
-Ask a Grimvar who owes whom in [[place-malagna|Malagna]] and the answer starts three generations back, in a shipyard at [[place-gnarthborg|Gnarthborg]], with a boy killed in a quarrel. The Grimvar are one of the two great clans of the kingdom, under the crown at Gnarthborg like every other, and they remember that killing as a debt that wergild could not close.
+For a Grimvar, the account of who owes whom in [[place-malagna|Malagna]] starts three generations back, in a shipyard at [[place-gnarthborg|Gnarthborg]], with a boy killed in a quarrel. The Grimvar are one of the two great clans of the kingdom, under the crown at Gnarthborg like every other, and they remember that killing as a debt that wergild could not close.
 
 ## How It Is Ruled {#how-it-is-ruled}
 

@@ -51,7 +51,7 @@ data:
   packFolder: nordlands
 ---
 
-Ask a Nordman when a thing happened and he answers with a sitting: "the thirty-fourth sitting", "two sittings before the fleets went south", "the year before the sixty-third." **The Domsei count** is the reckoning behind the answer. It numbers the years from the first time the five kings sat together on [[place-domsey|Domsei]], in 287 AF by [[lore-commoncal|the Vilérian reckoning]], and because the kings have sat there every seventh year since, a year of the count divides by seven into a sitting. The present year is the four hundred and thirty-fourth of the count, written 434 PR, and the sixty-third sitting falls at the next [[lore-sumarmal|Somarmál]].
+A Nordman dates a thing by the sitting: "the thirty-fourth sitting", "two sittings before the fleets went south", "the year before the sixty-third." **The Domsei count** is the reckoning behind those dates. It numbers the years from the first time the five kings sat together on [[place-domsey|Domsei]], in 287 AF by [[lore-commoncal|the Vilérian reckoning]], and because the kings have sat there every seventh year since, a year of the count divides by seven into a sitting. The present year is the four hundred and thirty-fourth of the count, written 434 PR, and the sixty-third sitting falls at the next [[lore-sumarmal|Somarmál]].
 
 ## Three Ways to Date an Event
 

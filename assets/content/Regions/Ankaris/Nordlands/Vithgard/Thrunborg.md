@@ -47,7 +47,7 @@ With the first snow the kingdom's hersvaldar come within the walls of Thrunborg 
 ## See Also {#see-also}
 
 [[affiliation-kngdmvthgrd|Kingdom of Vithgard]]
-: the kingdom this town serves as seat
+: the kingdom whose seat this town is
 
 [[affiliation-asguardian|Asguardian Pantheon]]
 : gods of the north

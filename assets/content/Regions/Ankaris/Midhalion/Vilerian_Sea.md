@@ -61,7 +61,7 @@ The port cities on both shores are polyglot and plural, and in some ways closer 
 
 Three major navies contest the sea:
 
-- **The [[affiliation-vylarinmpr|Vilérian]] navy** was once dominant and, despite its long decline, remains formidable in home waters. Its heavy galleys and the accumulated knowledge of its admiralty are not easily replaced.
+- **The [[affiliation-vylarinmpr|Vilérian]] navy** was once dominant and, despite its long decline, remains strong in home waters. Its heavy galleys and the accumulated knowledge of its admiralty are not easily replaced.
 - **The [[affiliation-cnfdrtntrzlnstts|Taruzelian fleet]]**, ascendant since the war of independence, is the most modern navy on the sea: fast, well led, and politically eager to prove itself.
 - **The navy of [[affiliation-empireakhlth|Au'Khelathu]]** is large and given mainly to defending the southern shore and holding the southern half of the central narrows. It has rarely reached into strategic operations in the north.
 

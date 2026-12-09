@@ -33,7 +33,7 @@ Belekos is clean, prosperous and new-looking, and it is the one city in Alessa w
 
 The mercantile families have accumulated wealth and influence over centuries, and they work from elaborate estates that blend palatial residence with warehousing and counting rooms. The line between home and enterprise is deliberately blurred.
 
-The atmosphere is one of calculated sophistication. The merchant elite keep libraries, sponsor scholars and collect art, knowing that such patronage shows both refinement and power. Beneath the civility runs sharp competition. The houses keep up public courtesy and formal alliance networks, and meanwhile they maneuver constantly for advantage: favorable trade agreements, advantageous marriages, and a position to win imperial contracts. A family's fall from grace can be swift and absolute, and every house in the city has watched one happen.
+The atmosphere is one of calculated sophistication. The merchant elite keep libraries, sponsor scholars and collect art, knowing that such patronage shows both refinement and power. The civility covers sharp competition. The houses keep up public courtesy and formal alliance networks, and meanwhile they maneuver constantly for advantage: favorable trade agreements, advantageous marriages, and a position to win imperial contracts. A family's fall from grace can be swift and absolute, and every house in the city has watched one happen.
 
 Not every house is old. Some are families from elsewhere who came for the grain trade and stayed, such as the Helionite-descended Kalethos household of [[being-myrnklypss|Mirene Kalethos]], which settled in Belekos two generations ago and does well enough to be asked to the right gatherings and carefully enough to stay out of the houses' feuds.
 

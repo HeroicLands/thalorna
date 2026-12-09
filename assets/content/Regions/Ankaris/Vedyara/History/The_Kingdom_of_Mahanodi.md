@@ -113,7 +113,7 @@ data:
         - how the last king died; the chronicle enters the death and not its manner, and the poisoning by his cook is tradition
 ---
 
-The junior scribe who meets you at the gate of [[place-rajavalilib|the Rajavali Library]] will tell you the shape of **the Kingdom of Mahanodi** before you have asked for it: four centuries of kings, forty days of sabhra, and nine centuries since in which [[affiliation-rajeprjnpd|Rajepur]] has had no king and has never wanted one. Everything else in the library is detail.
+The junior scribe at the gate of [[place-rajavalilib|the Rajavali Library]] gives a visitor the shape of **the Kingdom of Mahanodi** before it is asked for: four centuries of kings, forty days of sabhra, and nine centuries since in which [[affiliation-rajeprjnpd|Rajepur]] has had no king and has never wanted one. Everything else in the library is detail.
 
 ## The Kingdom
 

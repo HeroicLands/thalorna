@@ -38,7 +38,7 @@ data:
   packFolder: vrystwald
 ---
 
-Ask a [[lore-varokhiclt|Varokh]] how old a feud is and the answer is a count of winters from something everyone remembers: "the fortieth winter since the posts burned", "the ninth winter since the rivers opened". **The Tally of Winters** is that count, and the reciters keep it. Nothing in [[place-vrystwald|Vristwald]] is written down, so a year is a winter that somebody can name, and an age is the stretch of winters counted from one remembered thing before the next one starts the count again. The present winter is the thirteenth since the settlers planted their posts at [[place-hrindstead|Hrindstead]], written 13 PH.
+A [[lore-varokhiclt|Varokh]] gives the age of a feud as a count of winters from something everyone remembers: "the fortieth winter since the posts burned", "the ninth winter since the rivers opened". **The Tally of Winters** is that count, and the reciters keep it. Nothing in [[place-vrystwald|Vristwald]] is written down, so a year is a winter that somebody can name, and an age is the stretch of winters counted from one remembered thing before the next one starts the count again. The present winter is the thirteenth since the settlers planted their posts at [[place-hrindstead|Hrindstead]], written 13 PH.
 
 ## How the Forest Counts
 

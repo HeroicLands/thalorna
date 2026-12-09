@@ -110,7 +110,7 @@ If the alliance is exposed, the law finishes the house: the Black Lotus connecti
 
 ## History as Told {#history}
 
-The house was formidable in the Jade Fan Dance for generations, and it lost its standing the way houses do: a previous head, incompetent at the game and slow to know it, let the house's petitions be redirected and its allies bought, and the house's reputation went with its influence. Its ancestor altar is still well provisioned and its lands are intact, and neither counts for much in a court that measures a house by what it can make happen.
+The house was strong in the Jade Fan Dance for generations, and it lost its standing the way houses do: a previous head, incompetent at the game and slow to know it, let the house's petitions be redirected and its allies bought, and the house's reputation went with its influence. Its ancestor altar is still well provisioned and its lands are intact, and neither counts for much in a court that measures a house by what it can make happen.
 
 ## See Also {#see-also}
 
