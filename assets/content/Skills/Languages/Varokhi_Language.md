@@ -61,6 +61,7 @@ data:
         - "Othrún"
         - "Othwen"
         - "Rádhilda"
+        - "Radris"
         - "Radrún"
         - "Ríkhilda"
         - "Rikwin"
@@ -117,6 +118,7 @@ data:
         - "Edrarith"
         - "Edrigar"
         - "Ermarik"
+        - "Ermulf"
         - "Erthmund"
         - "Erthran"
         - "Erthrik"
@@ -124,6 +126,7 @@ data:
         - "Falkwin"
         - "Frithgár"
         - "Frithrád"
+        - "Frodgar"
         - "Frodhelm"
         - "Frodrik"
         - "Garbán"
@@ -134,6 +137,7 @@ data:
         - "Grimrik"
         - "Harmund"
         - "Harskald"
+        - "Harulf"
         - "Hildrik"
         - "Hildwin"
         - "Hrodar"
@@ -151,12 +155,14 @@ data:
         - "Sundgar"
         - "Sundrith"
         - "Sundrik"
+        - "Thalmund"
         - "Thalrith"
         - "Thalwin"
         - "Theodbán"
         - "Theodhár"
         - "Theodmund"
         - "Thornak"
+        - "Thornil"
         - "Thornulf"
         - "Thragrim"
         - "Thrastein"
@@ -5327,6 +5333,32 @@ data:
     - {name: Skathwald, tongue: varokhi, kind: place}
     - {name: Thornwald, tongue: varokhi, kind: place}
     - {name: Vandstein, tongue: varokhi, kind: place}
+    - name: Thalmund
+      tongue: varokhi
+      kind: given
+      built: [thal-, -mund]
+      gloss: the dale's guardian
+    - name: Harulf
+      tongue: varokhi
+      kind: given
+      built: [hár-, -ulf]
+      gloss: the wolf of the war-host
+    - name: Frodgar
+      tongue: varokhi
+      kind: given
+      built: [fród-, -gar]
+      gloss: the seasoned spear
+    - {name: Ermulf, tongue: varokhi, kind: given, built: [erm-, -ulf], gloss: the unbroken wolf}
+    - name: Radris
+      tongue: varokhi
+      kind: given
+      built: [rád-, -ris]
+      gloss: she who rules by counsel
+    - name: Thornil
+      tongue: varokhi
+      kind: given
+      built: [thorn-, -il]
+      gloss: the younger of the thorn
   retired:
     - {form: Wíthar, instead: Wíthgar, why: "an Earth word, a man's name"}
     - {form: Aelwyth, instead: Eilwìth, why: respelled to Pronouncing Thalorna}
@@ -5638,11 +5670,11 @@ The particle `vird` is a word and no element is spelled the same way, so a sente
 
 ## Male Given Names
 
-Armund, Arnmund, Arnrád, Athalrik, Athalwin, Balthgar, Balthrith, Balthulf, Brunjár, Brunjulf, Dagbán, Dagrith, Domrik, Domvith, Domwin, Dorghár, Dorgulf, Druthrik, Druthulf, Edrarith, Edrigar, Ermarik, Erthmund, Erthran, Erthrik, Erthulf, Falkwin, Frithgár, Frithrád, Frodhelm, Frodrik, Garbán, Garstein, Garulf, Grimbán, Grimhár, Grimrik, Harmund, Harskald, Hildrik, Hildwin, Hrodar, Hrodmund, Mahnrád, Mahnulf, Othgar, Othwin, Radwin, Rikmund, Skaldár, Skaldwin, Skathrik, Skathulf, Sundgar, Sundrith, Sundrik, Thalrith, Thalwin, Theodbán, Theodhár, Theodmund, Thornak, Thornulf, Thragrim, Thrastein, Thrawald, Vandarik, Vandhelm, Vethar, Vethgar, Wíthgar, Vithmund, Vithskorn, Vristmund, Vristulf, Waldarik, Waldhár, Waldulf, Wítharik, Wulfbán, Wulfrád, Wulfstein
+Armund, Arnmund, Arnrád, Athalrik, Athalwin, Balthgar, Balthrith, Balthulf, Brunjár, Brunjulf, Dagbán, Dagrith, Domrik, Domvith, Domwin, Dorghár, Dorgulf, Druthrik, Druthulf, Edrarith, Edrigar, Ermarik, Ermulf, Erthmund, Erthran, Erthrik, Erthulf, Falkwin, Frithgár, Frithrád, Frodgar, Frodhelm, Frodrik, Garbán, Garstein, Garulf, Grimbán, Grimhár, Grimrik, Harmund, Harskald, Harulf, Hildrik, Hildwin, Hrodar, Hrodmund, Mahnrád, Mahnulf, Othgar, Othwin, Radwin, Rikmund, Skaldár, Skaldwin, Skathrik, Skathulf, Sundgar, Sundrith, Sundrik, Thalmund, Thalrith, Thalwin, Theodbán, Theodhár, Theodmund, Thornak, Thornil, Thornulf, Thragrim, Thrastein, Thrawald, Vandarik, Vandhelm, Vethar, Vethgar, Wíthgar, Vithmund, Vithskorn, Vristmund, Vristulf, Waldarik, Waldhár, Waldulf, Wítharik, Wulfbán, Wulfrád, Wulfstein
 
 ## Female Given Names
 
-Árhilda, Arwin, Arnhilda, Arnwin, Athalrún, Athalwa, Balthilda, Balthwin, Brunjara, Dagrún, Dagwin, Dómhilda, Dómrika, Domrún, Druthilda, Druthwin, Edrarún, Edrilda, Eldrún, Ermawin, Ermina, Erthilda, Erthwin, Falkilda, Falkwen, Frithilda, Frithwen, Fródhilda, Frodrún, Frodwin, Gárhilda, Garwin, Grimhilda, Grimwin, Harwen, Hildawin, Hildris, Hildrún, Hródara, Hródila, Hrodwin, Mahnilda, Othrún, Othwen, Rádhilda, Radrún, Ríkhilda, Rikwin, Skaldrún, Skaldwen, Skathilda, Skathrún, Skathwin, Sundilda, Sundwira, Sundwin, Thaldrá, Thalrún, Thalwen, Theodris, Theodrún, Theodwin, Thornila, Thornina, Thornwin, Thrarún, Thrawin, Vandilda, Vethwin, Vithilda, Vithwin, Vristwin, Waldrún, Waldwin, Wíthilda, Withrún, Wulfrún, Wulfwin
+Árhilda, Arwin, Arnhilda, Arnwin, Athalrún, Athalwa, Balthilda, Balthwin, Brunjara, Dagrún, Dagwin, Dómhilda, Dómrika, Domrún, Druthilda, Druthwin, Edrarún, Edrilda, Eldrún, Ermawin, Ermina, Erthilda, Erthwin, Falkilda, Falkwen, Frithilda, Frithwen, Fródhilda, Frodrún, Frodwin, Gárhilda, Garwin, Grimhilda, Grimwin, Harwen, Hildawin, Hildris, Hildrún, Hródara, Hródila, Hrodwin, Mahnilda, Othrún, Othwen, Rádhilda, Radris, Radrún, Ríkhilda, Rikwin, Skaldrún, Skaldwen, Skathilda, Skathrún, Skathwin, Sundilda, Sundwira, Sundwin, Thaldrá, Thalrún, Thalwen, Theodris, Theodrún, Theodwin, Thornila, Thornina, Thornwin, Thrarún, Thrawin, Vandilda, Vethwin, Vithilda, Vithwin, Vristwin, Waldrún, Waldwin, Wíthilda, Withrún, Wulfrún, Wulfwin
 
 ## Clan Names
 

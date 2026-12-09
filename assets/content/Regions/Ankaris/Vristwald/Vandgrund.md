@@ -13,9 +13,7 @@ data:
   market: local
   type: village
   borders: [{to: thrastein, bearing: E}]
-  routes:
-    - {to: hildholt, bearing: NW, mode: land, days: 5, terrain: [track, forest]}
-    - {to: thrastein, bearing: E, mode: land, days: 3, terrain: [track, forest]}
+  routes: [{to: thrastein, bearing: E, mode: land, days: 3, terrain: [track, forest]}]
   government: vrystwldvlgcncl
   packFolder: vrystwald
   notes: "A Varokh village in Vandstein."
@@ -25,7 +23,7 @@ data:
 
 **Vandgrund** (370 people) occupies the exacting valley floor in [[place-vandstein|Vandstein]]. A steep valley below the Vilérian passes gives just enough arable ground to feed its households. The Other Chief counts every sack that travels uphill and sets aside grain for the road’s winter closure. A family trading with pass guides has hidden part of its harvest rather than surrender it to the common store. The Shaman supports a public reckoning; the War Chief fears a harsh judgment will drive the guides away.
 
-The Other Chief holds the strongest of the three seats, and the Shaman keeps the [[lore-goatttm|goat]] as the village’s single totem. Narrow forest tracks, used by messengers and small parties, lead to [[place-hildholt|Hildholt]] and [[place-thrastein|Thrastein]], each with its own council.
+The Other Chief holds the strongest of the three seats, and the Shaman keeps the [[lore-goatttm|goat]] as the village’s single totem. A narrow forest track, used by messengers and small parties, leads to [[place-thrastein|Thrastein]], which has its own council.
 
 The Other Chief is [[being-vndhlmblthskr|Vandhelm ira Balthskorn wur Vandgrund]].
 
@@ -38,8 +36,8 @@ The Other Chief counts every sack that travels uphill and sets aside grain for t
 [[place-vandstein|Vandstein]]
 : the reach around the village
 
-[[place-hildholt|Hildholt]] and [[place-thrastein|Thrastein]]
-: neighboring villages reached by forest tracks
+[[place-thrastein|Thrastein]]
+: the neighboring village reached by a forest track
 
 [[affiliation-vrystwldtrbs|Vristwald Tribes]]
 : the wider web of independent villages
