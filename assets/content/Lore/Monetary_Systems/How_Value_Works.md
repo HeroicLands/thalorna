@@ -11,7 +11,7 @@ Every item of gear carries one number, and that number is not the price of the i
 
 ## The Base Value
 
-The number in the gear catalog is the item's **base value**: what it is worth in the reference Ardin, which is the Vilérian Ardin. The gear catalog, which other settings share, writes its numbers in pence, and Thalorna reads one penny as one Ardin, so a number in the catalog is that many Ardin of base value with no conversion. A [[weapongear-batlswd|Battlesword]] has a base value of 240, a day's [[miscgear-stdrtns|Standard Rations]] 2 and a [[miscgear-breadryelo|rye loaf]] ¼. The catalog notes keep these numbers. They give every object one stable value against which the GM compares a sword, a field and a debt, whatever coin a place uses.
+The number in the gear catalog is the item's **base value**: what it is worth in the reference Ardin, which is the Vilérian Ardin. The gear catalog, which other settings share, writes its numbers in pence, and Thalorna reads one penny as one Ardin, so a number in the catalog is that many Ardin of base value with no conversion. In an item's cost or value, a bare α means the reference Ardin wherever the item is, so the figure is the base value; this differs from prose, where a bare mark is the local coin. A [[weapongear-batlswd|Battlesword]] has a base value of 240, a day's [[miscgear-stdrtns|Standard Rations]] 2 and a [[miscgear-breadryelo|rye loaf]] ¼. The catalog notes keep these numbers. They give every object one stable value against which the GM compares a sword, a field and a debt, whatever coin a place uses.
 
 ## The Price in a Place
 
