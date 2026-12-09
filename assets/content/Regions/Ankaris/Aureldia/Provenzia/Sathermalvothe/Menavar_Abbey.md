@@ -41,7 +41,7 @@ Something was kept at Ménavar that was not carried out: [[miscgear-menavarreliq
 have **healing properties**, and rumored with enough consistency and for long enough that serious
 people take it seriously.
 
-Where it is within the ruins is genuinely uncertain. The abbey's own plans survive in three versions
+Where it is within the ruins is uncertain. The abbey's own plans survive in three versions
 that do not agree, and the discrepancies are not the ordinary carelessness of copyists—they conflict
 precisely where they matter, which some read as deliberate and others as the reason the brothers
 thought the relic safe.

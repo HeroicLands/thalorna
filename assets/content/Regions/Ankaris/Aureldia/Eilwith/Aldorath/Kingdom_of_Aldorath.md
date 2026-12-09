@@ -294,7 +294,7 @@ equivalent of Ondareth's civic politics.
 a city rather than a market town, and the only one where anyone lives who is not directly answerable to
 a manor.
 
-The arrangement makes Aldorath populous, agriculturally productive, militarily formidable on its own
+The arrangement makes Aldorath populous, agriculturally productive, militarily strong on its own
 ground, and slow: everything the crown wishes to do must pass through lords whose interests are their
 estates. Dúnavarre's mages find this contemptible and have never been able to exploit it.
 

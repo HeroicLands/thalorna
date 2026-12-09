@@ -55,7 +55,7 @@ sohl: {system: {commonSkills: [elvndrlng]}}
 
 The **House of Kírethel** is the royal house of the [[affiliation-kngdmlvndr|Kingdom of Élavendre]], and it holds its court at [[place-beravel|Péravel]]. It is the second house to wear the crown. The first, the house of [Orethan]{.name data-type="affiliation/lineage"}, ran out without an heir, and [[affiliation-bardicolgs|the Bardic Circle]] chose a king from Kírethel. That king was [Hóuradel]{.name data-type="being/npc"}, who opened the workings above the tree line that the [[lore-aelendnppl|Áelendan]] call the King's Cut ([[lore-sorvandaclose|The Sórvanda Closing]]), and the house has held the crown since.
 
-Its right to rule is the right every Élavendren house claims, made larger: that it comes from the Áelendan, and that the Colleges have proved it. Its reputation is the one the region gives the crown. It is genuinely warm to the [[affiliation-ordoarcanis|Thordimalon]] inside the walls and careful of the Áelendan beyond them, and it has kept close relations for generations with the mage [[affiliation-dunavarsynod|Synod]] of Dúnavarre across the water ([[place-elavendre|Élavendre]]).
+Its right to rule is the right every Élavendren house claims, made larger: that it comes from the Áelendan, and that the Colleges have proved it. Its reputation is the one the region gives the crown. It is warm to the [[affiliation-ordoarcanis|Thordimalon]] inside the walls and careful of the Áelendan beyond them, and it has kept close relations for generations with the mage [[affiliation-dunavarsynod|Synod]] of Dúnavarre across the water ([[place-elavendre|Élavendre]]).
 
 Kind
 : the royal house

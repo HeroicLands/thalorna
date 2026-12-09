@@ -237,7 +237,7 @@ Ambassador
 
 ## Relations
 
-Ondareth has cultivated diplomatic channels with the [[affiliation-vylarinmpr|Vilérian Empire]], sending diplomats there and trading military expertise for political recognition. Viléria has on occasion sent missions to Ondareth to keep its options open, and keeps no regular relations with it. Relations with [[affiliation-kingdmdnvr|Dúnavarre]] are respectful but wary—the two polities share a border and compete for influence over the southern coast. The [[lore-grukaraelwyth|Grukar]] nests in the Highlands' crags and ravines raid its upland farms, and no Senate has ever voted a campaign against them, because the losses fall on small breeders and not on senators. The [[place-pshtrwldrns|Peshtar tribes]] to the north are a chronic security concern, and Ondarethan legions regularly patrol the frontier. The Nordmen of [[affiliation-jrldmstrmvld|Stormveld]], beyond the forest, meet Ondareth only at sea, where their jarls take Ondarethan coasters when it suits them. [[affiliation-kngdmldrth|Aldorath]] lies across [[place-eilissa|Lake Eilìssa]] to the east, and the two share the lake without a line on it. The free city of [[place-veldareth|Veldareth]], on the coast between Ondareth and Dúnavarre, serves as a neutral meeting ground and center of learning.
+Ondareth has cultivated diplomatic channels with the [[affiliation-vylarinmpr|Vilérian Empire]], sending diplomats there and trading military expertise for political recognition. Viléria has on occasion sent missions to Ondareth to keep its options open, and keeps no regular relations with it. Relations with [[affiliation-kingdmdnvr|Dúnavarre]] are respectful but wary—the two polities share a border and compete for influence over the southern coast. The [[lore-grukaraelwyth|Grukar]] nests in the Highlands' crags and ravines raid its upland farms, and no Senate has ever voted a campaign against them, because the losses fall on small breeders and not on senators. The [[place-pshtrwldrns|Peshtar tribes]] to the north are a chronic security concern, and Ondarethan legions regularly patrol the frontier. The Nordmen of [[affiliation-jrldmstrmvld|Stormveld]], beyond the forest, meet Ondareth only at sea, where their jarls take Ondarethan coasters when it suits them. [[affiliation-kngdmldrth|Aldorath]] lies across [[place-eilissa|Lake Eilìssa]] to the east, and the two share the lake without a line on it. The free city of [[place-veldareth|Veldareth]], on the coast between Ondareth and Dúnavarre, is a neutral meeting ground and a center of learning.
 
 ## Commerce and Currency
 
@@ -347,7 +347,7 @@ without exception and cannot be reached, bought, flattered or deferred is not an
 only judge most Ondarethans believe they will ever face on equal terms with their betters, and they know it. The
 Sélmoran clergy are correspondingly the one institution in the republic with unpurchased moral
 authority: they take no part in elections, accept no civic office, and are the customary arbiters in
-disputes that both parties genuinely want settled rather than won.
+disputes that both parties want settled rather than won.
 
 The result is that the two most powerful religious bodies in Ondareth are a suppressed cult of
 domination and a death-cult of impartial judgment, and they are not allies. Both deal in death and they

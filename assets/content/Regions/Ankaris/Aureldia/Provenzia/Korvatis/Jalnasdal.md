@@ -39,7 +39,7 @@ spent generations positioning themselves in that gap, and cautious ones—like t
 [[place-lizela|Lizela]]—have spent the same generations keeping their heads down in it.
 
 Nothing about the contest is revolutionary. It is conducted through offices, marriages, loans and the
-placing of relatives, and its participants would be genuinely shocked to be told they were doing
+placing of relatives, and its participants would be shocked to be told they were doing
 anything but serving the realm.
 
 ## The City

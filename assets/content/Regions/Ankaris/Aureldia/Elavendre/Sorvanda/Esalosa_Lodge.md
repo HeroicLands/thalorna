@@ -21,7 +21,7 @@ data:
 
 ## Overview {#overview}
 
-**Ésalosa Lodge** is the principal settlement of the [[lore-aelendnppl|Áelendan]]—a ceremonial, political, and residential center tucked into a sheltered valley within [[place-drenavrspn|the Drenavar Spine]]. It is not a city in the Élavendri sense, nor a fortress in the lowland sense. It is something older and harder to describe: a permanent gathering place that has been continuously inhabited and maintained since the earliest Pelwar settlement of the interior, and that serves as the center of Áelendan collective life.
+**Ésalosa Lodge** is the principal settlement of the [[lore-aelendnppl|Áelendan]]—a ceremonial, political, and residential center tucked into a sheltered valley within [[place-drenavrspn|the Drenavar Spine]]. It is not a city in the Élavendri sense, nor a fortress in the lowland sense. It is something older and harder to describe: a permanent gathering place that has been continuously inhabited and maintained since the earliest Pelwar settlement of the interior, and that is the center of Áelendan collective life.
 
 ## Character
 

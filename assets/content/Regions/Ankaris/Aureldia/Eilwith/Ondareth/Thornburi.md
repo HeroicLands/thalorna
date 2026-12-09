@@ -55,7 +55,7 @@ the first rank keep the houses from which they ruin one another's clients. Every
 public and nothing openly, and a visitor with money is assumed to be here for that purpose until he
 proves otherwise.
 
-The harbor beneath is genuinely busy—Ondareth's carrying trade is real and profitable—and its
+The harbor beneath is busy—Ondareth's carrying trade is real and profitable—and its
 masters comply, resentfully and without exception, with the requirement to call at
 [[place-ravenmoor|Reivònmuur]].
 

@@ -127,7 +127,7 @@ The families rule inside the forms every Helionite city-state keeps: a sovereign
 
 ## The Academy of the Silver Veil
 
-The Academy represents the Helionite belief that education, social grace and intellectual accomplishment cannot be separated. Its graduates occupy a distinct position in courts and salons across Midhalión: socially elevated, intellectually formidable and well informed. A junior of the Academy, asked what the first year teaches, says: "To remember what was said at dinner, and by whom." The graduates keep in touch, and the network they form is an unofficial web of intelligence. It makes Kalidria far more influential than its military strength would suggest.
+The Academy represents the Helionite belief that education, social grace and intellectual accomplishment cannot be separated. Its graduates occupy a distinct position in courts and salons across Midhalión: socially elevated, sharp of mind and well informed. A junior of the Academy, asked what the first year teaches, says: "To remember what was said at dinner, and by whom." The graduates keep in touch, and the network they form is an unofficial web of intelligence. It makes Kalidria far more influential than its military strength would suggest.
 
 The patron families of Kalidria founded the Academy about 260 BF, half a century after the conquest ([[lore-heladsilverveil|The Founding of the Silver Veil]]).
 

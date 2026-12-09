@@ -95,7 +95,7 @@ Three exceptions are recognized, and they are exceptions of person rather than o
   [[being-kelkasivotlknt|Kelkasivo Tellakinto]]. The reception is not warm, and the
   [[affiliation-dunavarsynod|Synod]] is under no illusion about the difference between being tolerated
   and being welcome.
-- [[affiliation-kngdmlvndr|Élavendre]] is genuinely welcome, on the strength of a relationship the
+- [[affiliation-kngdmlvndr|Élavendre]] is welcome, on the strength of a relationship the
   Senali hold with that kingdom and not with this island. Its embassies come by sea and are met on the
   southern shore.
 - The [[lore-aelendnppl|Áelendan]] most of all. An Áelendan embassy from across the water is

@@ -232,7 +232,7 @@ Above the baron the Earl of Hárivren takes his tolls on everything that goes in
 
 ## Adventuring in Zuravlen
 
-The barony is small, rich, and utterly dependent on a crop that can be destroyed in one cold night—which makes it unusually easy to hurt and unusually worth hurting. Water-turns, folding rights,
+The barony is small and rich, and it depends on a crop that can be destroyed in one cold night—which makes it unusually easy to hurt and unusually worth hurting. Water-turns, folding rights,
 drying-yard shares, salt, the harbor cut and the grading table at Eltrembis are all worth killing
 over on a small scale, and all of them are written down somewhere that could be altered. See
 [[scenario-pechszrvln|The Peaches of Zuravlen]]{.show}.

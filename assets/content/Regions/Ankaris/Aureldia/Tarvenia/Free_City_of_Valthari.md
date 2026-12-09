@@ -167,7 +167,7 @@ The Free City holds [[place-valthari|Valthari]] itself and the coast around it, 
 
 ## How It Is Ruled {#how-it-is-ruled}
 
-The Konsezarath decides and the city's officers carry it out. The council is drawn from the dozen or so merchant dynasties that control the city's major trading houses, [[place-vlthrshpyrds|shipyards]] and banking operations; the heads of the houses on its Roll of Great Houses elect the councilors, and the councilors elect the First of the Council for a fixed term. Seats are fiercely contested, and Valthari politics is an intricate dance of commercial alliances, marriage pacts and, occasionally, discreet assassination.
+The Konsezarath decides and the city's officers carry it out. The council is drawn from the dozen or so merchant dynasties that control the city's major trading houses, [[place-vlthrshpyrds|shipyards]] and banking operations; the heads of the houses on its Roll of Great Houses elect the councilors, and the councilors elect the First of the Council for a fixed term. Seats are fiercely contested, and Valthari politics runs on commercial alliances, marriage pacts and, occasionally, discreet assassination.
 
 The council names the city's officers, each held from a standing in the city's register:
 

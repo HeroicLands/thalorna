@@ -61,7 +61,7 @@ retinues.
 
 ## The Court
 
-Aldorath's aristocracy is landed, hereditary and genuinely powerful, and Dùnmir is where that power is
+Aldorath's aristocracy is landed, hereditary and powerful, and Dùnmir is where that power is
 negotiated. A king who wants anything done must obtain it from men whose estates are their real
 interest, and the bargaining is conducted in hall, at table and in the yards outside—slowly, publicly,
 and with an attention to precedence that visitors from [[affiliation-kingdmdnvr|Dúnavarre]] find

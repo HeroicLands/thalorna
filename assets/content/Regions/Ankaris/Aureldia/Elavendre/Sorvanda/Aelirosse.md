@@ -32,7 +32,7 @@ Aelirosse have a way of leading elsewhere.
 ## The Nearest Neighbors
 
 Aelirosse is the closest that Senali and humans live to one another anywhere in Thalorna, and the
-relationship with the surrounding [[lore-aelendnppl|Áelendan]] is **genuinely cordial**—not an alliance, which would
+relationship with the surrounding [[lore-aelendnppl|Áelendan]] is **cordial**—not an alliance, which would
 imply purposes held in common, but a long neighborliness between peoples who share a wood and have had
 many centuries to work out how.
 

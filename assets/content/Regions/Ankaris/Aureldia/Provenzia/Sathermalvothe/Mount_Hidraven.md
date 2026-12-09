@@ -37,7 +37,7 @@ Crown could make about sovereignty is worth less than the water.
 
 ## The Cold
 
-Hidraven is genuinely dangerous ground from autumn to late spring. The high routes close, and the
+Hidraven is dangerous ground from autumn to late spring. The high routes close, and the
 tribes' own people do not use them in winter either. Bodies come down with the thaw most years, and the
 Áelendan bring them to the nearest Provénzian village without comment, which is the whole of the
 relationship in one gesture.

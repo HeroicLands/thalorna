@@ -54,7 +54,7 @@ data:
         - which of the founding ships came first, which the cities have never agreed
 ---
 
-Ask a Thirenaean which ship brought the first families to the valley and he names one; ask a Pelagoran and he names another, and each city can show a keel-stone in its agorin as proof. **The Landings** are what is left when the claims are set side by side: a people with ships, a coast that was nearly empty of anyone who could stop them, and a century and a half in which they went from the landing beaches to every valley that held water.
+Thirenaeans name one ship as the one that brought the first families to the valley, Pelagorans name another, and each city can show a keel-stone in its agorin as proof. **The Landings** are what is left when the claims are set side by side: a people with ships, a coast that was nearly empty of anyone who could stop them, and a century and a half in which they went from the landing beaches to every valley that held water.
 
 ## The Coast
 

@@ -26,7 +26,7 @@ An oligarchy of wealthy patron families governs [[affiliation-kalydria|Kalidria]
 
 ## The Academy of the Silver Veil
 
-The town's most distinctive institution is the [[affiliation-slvrvlacdmy|Academy of the Silver Veil]], which trains the hetairin: educated companions schooled in music, philosophy, rhetoric and the social arts. Its graduates leave to serve as companions and advisors in courts and salons across [[place-midhalnrgn|Midhalión]], socially elevated and intellectually formidable, and they stay in touch. That unofficial web of well-informed women is why Kalidria, small in military strength, matters in rooms where armies do not.
+The town's most distinctive institution is the [[affiliation-slvrvlacdmy|Academy of the Silver Veil]], which trains the hetairin: educated companions schooled in music, philosophy, rhetoric and the social arts. Its graduates leave to serve as companions and advisors in courts and salons across [[place-midhalnrgn|Midhalión]], socially elevated and sharp of mind, and they stay in touch. That unofficial web of well-informed women is why Kalidria, small in military strength, matters in rooms where armies do not.
 
 ## Making a Living
 

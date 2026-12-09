@@ -74,7 +74,7 @@ The **marshlands** of the central and southern lowlands are the region's most di
 
 The **river systems**—the slow brown rivers that wind across the country toward the open Velanthian grain country—provide what long-distance transport the region has. Grukar war-canoes move warriors and goods along these rivers in summer; in winter the frozen rivers become the highways of overland movement. The rivers also carry raiding parties toward the Velanthian reaches. A landing can be watched or attacked, but it is no meeting place for an agreed exchange.
 
-The climate is continental: cold snowy winters, warm humid summers, distinct spring thaw and autumn freeze. It is not the killing extreme of the far-northern taiga—Grukarholm's winters are survivable, by Grukar standards even comfortable—but the marshlands' summer mosquitoes are legendary, and the spring thaw turns the country into an impassable mire for weeks every year.
+The climate is continental: cold snowy winters, warm humid summers, distinct spring thaw and autumn freeze. It is not the killing extreme of the far-northern taiga—Grukarholm's winters are survivable, by Grukar standards even comfortable—but the marshlands swarm with mosquitoes in summer, and the spring thaw turns the country into an impassable mire for weeks every year.
 
 ## There Is No Kingdom
 

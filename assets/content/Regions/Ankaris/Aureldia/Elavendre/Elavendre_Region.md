@@ -139,7 +139,7 @@ complicated, and above all _discouraged on grounds of safety_—the interior is 
 happen to a distinguished visitor beyond the tree line. And since the crown would not dream of leaving
 its guests to chance, it provides **guides** to mediate any contact with the tribes.
 
-The guides are excellent. They are courteous, knowledgeable, genuinely skilled, and they do not lead
+The guides are excellent. They are courteous, knowledgeable and skilled, and they do not lead
 the Order anywhere that matters. An expedition guided out of [[place-liranel|Liranel]] will see real
 country, meet real tribesfolk, and come back with real notes about nothing of consequence.
 
@@ -162,7 +162,7 @@ The Order's scholars cannot reach them with the crown's guides, and the Wardens 
 
 ### The Senali
 
-Élavendre's magical character is not merely cultural—it reflects genuine proximity to the [[lore-flksenali|Senali]], the elder race whose enclaves in the deep forests of the western coast predate human settlement by thousands of years. Both the Áelendan and the Élavendren royal family have maintained a relationship with the local Senalian communities for centuries. This is not an alliance in the political sense. The Senali have kings, queens and lords of their own, who do not work as human ones do, and the royal family's formal relation is carried day to day by Áelendan intermediaries. It is closer to a neighborly understanding between peoples who share the same forests and have, over many generations, learned to respect each other's presence.
+Élavendre's magical character is cultural, and it also reflects the kingdom's proximity to the [[lore-flksenali|Senali]], the elder race whose enclaves in the deep forests of the western coast predate human settlement by thousands of years. Both the Áelendan and the Élavendren royal family have maintained a relationship with the local Senalian communities for centuries. This is not an alliance in the political sense. The Senali have kings, queens and lords of their own, who do not work as human ones do, and the royal family's formal relation is carried day to day by Áelendan intermediaries. It is closer to a neighborly understanding between peoples who share the same forests and have, over many generations, learned to respect each other's presence.
 
 The Áelendan fae traditions—the sacred groves, the nature spirits, the bardic magic—are not superstition. They reflect genuine contact with the Senali and with the other fae beings that inhabit these ancient forests. The bardic colleges preserve songs and stories that the Senali have shared with them, and Áelendan grovekeepers practice forms of magic that bear a distant, diluted resemblance to Senalian arts. The Senali tolerate this—perhaps even encourage it—in a way they do not elsewhere.
 

@@ -36,7 +36,7 @@ marsh into excellent grazing and some of it into arable, and the works are maint
 sewers whose disputes are the most tedious and most bitterly fought litigation in the kingdom.
 
 The flats below the town are dangerous and change; pilotage into Greiwater is hereditary, jealously
-guarded, and the Levels' one genuinely irreplaceable trade.
+guarded, and the Levels' one irreplaceable trade.
 
 ## Current Situation {#present}
 
