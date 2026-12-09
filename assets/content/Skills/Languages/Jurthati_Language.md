@@ -7605,7 +7605,7 @@ FROM tongues WHERE language = 'thalorna-note-skill-jurthatlng' ORDER BY position
 
 ```sql
 SELECT '**' || name || '**' AS "Name",
-       coalesce(array_to_string(list_transform(notes, n -> '[[' || n || '|' || name || ']]'), ', '), '—') AS "Notes",
+       coalesce(array_to_string(list_transform(list_sort(list_distinct(list_transform(notes, n -> split_part(n, '#', 1)))), n -> '[[' || n || '|' || name || ']]'), ', '), '—') AS "Notes",
        '`' || tongue || '`' AS "Tongue",
        coalesce(array_to_string(list_transform(built, x -> '`' || x || '`'), ' + '), '—') AS "Built from"
 FROM register WHERE language = 'thalorna-note-skill-jurthatlng' ORDER BY position

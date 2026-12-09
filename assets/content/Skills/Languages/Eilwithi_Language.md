@@ -10110,7 +10110,7 @@ FROM name_draws WHERE language = 'thalorna-note-skill-aelwthlng' ORDER BY positi
 
 ```sql
 SELECT '**' || name || '**' AS "Name",
-       coalesce(array_to_string(list_transform(notes, n -> '[[' || n || '|' || name || ']]'), ', '), '—') AS "Notes",
+       coalesce(array_to_string(list_transform(list_sort(list_distinct(list_transform(notes, n -> split_part(n, '#', 1)))), n -> '[[' || n || '|' || name || ']]'), ', '), '—') AS "Notes",
        '`' || kind || '`' AS "Kind", coalesce(array_to_string(list_transform(built, x -> '`' || x || '`'), ' + '), '—') AS "Built from"
 FROM register WHERE language = 'thalorna-note-skill-aelwthlng' AND why IS NULL ORDER BY position
 ```
@@ -10121,7 +10121,7 @@ Each name here is listed with the reason no element builds it. The register reco
 
 ```sql
 SELECT '**' || name || '**' AS "Name",
-       coalesce(array_to_string(list_transform(notes, n -> '[[' || n || '|' || name || ']]'), ', '), '—') AS "Notes",
+       coalesce(array_to_string(list_transform(list_sort(list_distinct(list_transform(notes, n -> split_part(n, '#', 1)))), n -> '[[' || n || '|' || name || ']]'), ', '), '—') AS "Notes",
        '`' || kind || '`' AS "Kind", why AS "Why"
 FROM register WHERE language = 'thalorna-note-skill-aelwthlng' AND why IS NOT NULL ORDER BY position
 ```

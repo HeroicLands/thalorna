@@ -8740,7 +8740,7 @@ FROM tongues WHERE language = 'thalorna-note-skill-senalilng' ORDER BY position
 
 ```sql
 SELECT '**' || name || '**' AS "Name",
-       coalesce(array_to_string(list_transform(notes, n -> '[[' || n || '|' || name || ']]'), ', '), '—') AS "Note",
+       coalesce(array_to_string(list_transform(list_sort(list_distinct(list_transform(notes, n -> split_part(n, '#', 1)))), n -> '[[' || n || '|' || name || ']]'), ', '), '—') AS "Note",
        '`' || tongue || '`' AS "Tongue",
        coalesce(array_to_string(list_transform(built, x -> '`' || x || '`'), ' + ') || CASE WHEN gloss = 'worn' THEN ', worn' ELSE '' END, '—') AS "Built from"
 FROM register WHERE language = 'thalorna-note-skill-senalilng' ORDER BY position

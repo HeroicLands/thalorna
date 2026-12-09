@@ -13844,7 +13844,7 @@ a name older than the rules is listed among the words older than the rules above
 
 ```sql
 SELECT name AS "Name",
-       coalesce(array_to_string(list_transform(notes, n -> '[[' || n || '|]]'), ', '), '—') AS "Address",
+       coalesce(array_to_string(list_transform(list_sort(list_distinct(list_transform(notes, n -> split_part(n, '#', 1)))), n -> '[[' || n || '|]]'), ', '), '—') AS "Address",
        '`' || tongue || '`' AS "Language",
        CASE tongue
          WHEN 'khazari' THEN '`' || array_to_string(built[1:len(built) - 1], '`' || ' + ' || '`') || '`' || ' ' || built[len(built)]

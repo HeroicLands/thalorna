@@ -4726,7 +4726,7 @@ FROM words WHERE language = 'thalorna-note-skill-atarzadilng' AND field = 'Deriv
 Every name of every note in the region stands in the register of the tongue it belongs to, with the note it names and its tag. A name in one of the three tongues carries its derivation.
 
 ```sql
-SELECT name AS "Name", coalesce(gloss, '—') AS "Meaning", coalesce(array_to_string(list_transform(notes, n -> '[[' || n || '|]]'), ', '), '—') AS "Address", '`' || tongue || '`' AS "Language",
+SELECT name AS "Name", coalesce(gloss, '—') AS "Meaning", coalesce(array_to_string(list_transform(list_sort(list_distinct(list_transform(notes, n -> split_part(n, '#', 1)))), n -> '[[' || n || '|]]'), ', '), '—') AS "Address", '`' || tongue || '`' AS "Language",
        CASE WHEN why IS NOT NULL THEN why
             WHEN tongue = 'older' THEN 'a name older than the rules'
             WHEN tongue = 'gloss' THEN CASE WHEN built IS NULL THEN '—' ELSE 'a glossed name on ' || array_to_string(list_transform(built, x -> '`' || x || '`'), ' and ') END

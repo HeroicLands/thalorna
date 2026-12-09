@@ -153,7 +153,7 @@ FROM tongues WHERE language = 'thalorna-note-skill-grukarlng' ORDER BY position
 
 ```sql
 SELECT '**' || name || '**' AS "Name",
-       coalesce(array_to_string(list_transform(notes, n -> '[[' || n || '|' || name || ']]'), ', '), '—') AS "Notes",
+       coalesce(array_to_string(list_transform(list_sort(list_distinct(list_transform(notes, n -> split_part(n, '#', 1)))), n -> '[[' || n || '|' || name || ']]'), ', '), '—') AS "Notes",
        '`' || tongue || '`' AS "Tongue"
 FROM register WHERE language = 'thalorna-note-skill-grukarlng' ORDER BY position
 ```
