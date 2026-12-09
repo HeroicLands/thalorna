@@ -46,9 +46,13 @@ The ford is crossed by day or not at all. Each spring the Shamans of the nearest
 
 ## Hooks {#hooks}
 
+:::secret {title="Hooks"}
+
 - Men from the logging camp begin to vanish at night, and the camp's master blames the Garskald. The Garskald's War Chief, who wants the camp gone, does not deny it and did not do it.
 - A Mokturan _Lusar_ hires a party to raise the eagle from the riverbed. Raising it brings the column up the bank, and the column has been looking for its eagle for four hundred years.
 - A Shaman laying the ash line finds it already laid, by somebody who did not know the words.
+
+:::
 
 ## See Also {#see-also}
 
