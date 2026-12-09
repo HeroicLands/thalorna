@@ -741,19 +741,31 @@ before it is used, with its tongue:
 
 ```yaml
 register:
-  - { name: Thordimalon, tongue: vylari }
+  - { name: thordimalon, tongue: vylari }
   - { name: The Arcane Order, tongue: translation }
-  - { name: Brazemandi, tongue: vylari, built: [brazem-, -andi] }
-  - { name: Epistémion, tongue: other:helonic }
+  - { name: brazemandi, tongue: vylari, built: [brazem-, -andi] }
+  - { name: epistémion, tongue: other:helonic }
 ```
+
+**A language with a one-case encoding writes its forms in lowercase.** Every
+encoding of a language must spell every word, name-list entry and register name
+in its note, and an encoding for a script without capitals accepts only
+lowercase letters. Where any encoding of the language is one-case, its
+`data.words`, its name lists and every register row but a `translation` row are
+lowercase, even where its `data.roman` keeps capitals for another script.
+Vilari is written in Semaron, which has capitals, and in Tharavarkon, which has
+none, so its register holds `thordimalon` and `epistémion`. A `translation` row
+is English and keeps its capitals, as `The Arcane Order` does. A capital in a
+checked form is an `encoding.roman-spelling-invalid` error at that form.
 
 - **A name in this language** takes the language's own tag, `vylari`, with
   `built` when the name is made of the language's words and affixes.
 - **A foreign name used in this language's text** is listed as `other:<tongue>`
   (a name in another tongue as its speakers give it) or `exonym:<tongue>` (a
   name this people gives to another). **It must also be in its own language's
-  register**: the build checks it. `Epistémion` is listed in Vylari as
-  `other:helonic`, and Helonic's register lists `Epistémion` as `helonic`. The
+  register**: the build checks it. `epistémion` is listed in Vylari as
+  `other:helonic`, and Helonic's register lists `Epistémion` as `helonic`; the
+  check matches the two names whatever their case. The
   tag `helonic` is declared in Helonic's note with `language: skill-helonclng`,
   and that declaration is what links the tag to the note. A tongue that no
   declaration links to one language note, or that two declarations link, is an
@@ -785,9 +797,9 @@ neither a person nor a place.
 
 ```yaml
 register:
-  - { name: Pramiza Thelvaris, tongue: vylari, kind: given }
-  - { name: Veldis, tongue: vylari, kind: byname, built: ["veld-", "-is"] }
-  - { name: Vindara, tongue: vylari, kind: place }
+  - { name: pramiza thelvaris, tongue: vylari, kind: given }
+  - { name: veldis, tongue: vylari, kind: byname, built: ["veld-", "-is"] }
+  - { name: vindara, tongue: vylari, kind: place }
 ```
 
 ```yaml
@@ -851,7 +863,9 @@ name: { full: Turquoise People, kiichek: [Ishtem Tsul], teyu: [teyumi] }
 - **The first form under a code** is that language's standard form.
 - **`en` never repeats `full`**, which already counts as English.
 - **A caseless language's forms are lowercase**: Tenlaya, Khelathi, Nordmal and
-  every other tongue whose `data.roman` holds no capital letter.
+  every other tongue whose `data.roman` holds no capital letter. A note's forms
+  follow `data.roman`, not the register, so a note's Vilari form keeps its
+  capital while Vilari's register writes the same name in lowercase.
 - **A people** gives its English name as `full`, its own name first under its own
   code, and another people's name for it, an exonym, under that people's code.
   A name a note carries this way needs no `exonym:<tongue>` or `translation`

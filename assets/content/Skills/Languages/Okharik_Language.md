@@ -4514,188 +4514,188 @@ data:
     pattern: "{given} {tribe}"
     given:
       female:
-        - "Adeli"
-        - "Ádhora"
-        - "Akeva"
-        - "Árethi"
-        - "Ásira"
-        - "Beda"
-        - "Bómeli"
-        - "Búkisa"
-        - "Dóuma"
-        - "Ézura"
-        - "Fáreba"
-        - "Fureli"
-        - "Jara"
-        - "Jeza"
-        - "Kara"
-        - "Kesa"
-        - "Kéthira"
-        - "Kithma"
-        - "Láfara"
-        - "Lanthi"
-        - "Leya"
-        - "Lomba"
-        - "Mbaka"
-        - "Mbara"
-        - "Mbika"
-        - "Mbula"
-        - "Míseka"
-        - "N'aleya"
-        - "N'kala"
-        - "Nangu"
-        - "Ndori"
-        - "Neba"
-        - "Ngomi"
-        - "Nola"
-        - "Nomeli"
-        - "Nyora"
-        - "Ogana"
-        - "Ókira"
-        - "Ólida"
-        - "Ómazi"
-        - "Omera"
-        - "Oruna"
-        - "Pékani"
-        - "Pembura"
-        - "Rato"
-        - "Ruta"
-        - "Sáfila"
-        - "Sárela"
-        - "Sashira"
-        - "Séngola"
-        - "Sunari"
-        - "Tameka"
-        - "Táreli"
-        - "Tásara"
-        - "Tebo"
-        - "Tebu"
-        - "Tenzi"
-        - "Wákori"
-        - "Wíthala"
-        - "Zani"
+        - "adeli"
+        - "ádhora"
+        - "akeva"
+        - "árethi"
+        - "ásira"
+        - "beda"
+        - "bómeli"
+        - "búkisa"
+        - "dóuma"
+        - "ézura"
+        - "fáreba"
+        - "fureli"
+        - "jara"
+        - "jeza"
+        - "kara"
+        - "kesa"
+        - "kéthira"
+        - "kithma"
+        - "láfara"
+        - "lanthi"
+        - "leya"
+        - "lomba"
+        - "mbaka"
+        - "mbara"
+        - "mbika"
+        - "mbula"
+        - "míseka"
+        - "n'aleya"
+        - "n'kala"
+        - "nangu"
+        - "ndori"
+        - "neba"
+        - "ngomi"
+        - "nola"
+        - "nomeli"
+        - "nyora"
+        - "ogana"
+        - "ókira"
+        - "ólida"
+        - "ómazi"
+        - "omera"
+        - "oruna"
+        - "pékani"
+        - "pembura"
+        - "rato"
+        - "ruta"
+        - "sáfila"
+        - "sárela"
+        - "sashira"
+        - "séngola"
+        - "sunari"
+        - "tameka"
+        - "táreli"
+        - "tásara"
+        - "tebo"
+        - "tebu"
+        - "tenzi"
+        - "wákori"
+        - "wíthala"
+        - "zani"
       male:
-        - "Amaru"
-        - "Báhatu"
-        - "Bárachi"
-        - "Bawe"
-        - "Bázou"
-        - "Chumeth"
-        - "Dethu"
-        - "Douma"
-        - "Esa"
-        - "Ezoro"
-        - "Foma"
-        - "Ghizu"
-        - "Hambor"
-        - "Ijato"
-        - "Isoreth"
-        - "Jara"
-        - "Jara"
-        - "Joma"
-        - "Jori"
-        - "Juka"
-        - "Kelé"
-        - "Kíngare"
-        - "Kwathor"
-        - "Lemi"
-        - "Lésothi"
-        - "Lézaru"
-        - "Loro"
-        - "Makoda"
-        - "Manjor"
-        - "Mbato"
-        - "Moseka"
-        - "Neka"
-        - "Ngalu"
-        - "Ngoro"
-        - "Nkamu"
-        - "Ntemba"
-        - "Omala"
-        - "Omare"
-        - "Omengo"
-        - "Orube"
-        - "Otham"
-        - "Pajo"
-        - "Peka"
-        - "Rembol"
-        - "Romba"
-        - "Ruko"
-        - "Saidhor"
-        - "Sámbaro"
-        - "Táfuro"
-        - "Taki"
-        - "Tárasi"
-        - "Teko"
-        - "Tekor"
-        - "Tidi"
-        - "Tofi"
-        - "Tuko"
-        - "Ukara"
-        - "Wega"
-        - "Yambá"
-        - "Zenthar"
+        - "amaru"
+        - "báhatu"
+        - "bárachi"
+        - "bawe"
+        - "bázou"
+        - "chumeth"
+        - "dethu"
+        - "douma"
+        - "esa"
+        - "ezoro"
+        - "foma"
+        - "ghizu"
+        - "hambor"
+        - "ijato"
+        - "isoreth"
+        - "jara"
+        - "jara"
+        - "joma"
+        - "jori"
+        - "juka"
+        - "kelé"
+        - "kíngare"
+        - "kwathor"
+        - "lemi"
+        - "lésothi"
+        - "lézaru"
+        - "loro"
+        - "makoda"
+        - "manjor"
+        - "mbato"
+        - "moseka"
+        - "neka"
+        - "ngalu"
+        - "ngoro"
+        - "nkamu"
+        - "ntemba"
+        - "omala"
+        - "omare"
+        - "omengo"
+        - "orube"
+        - "otham"
+        - "pajo"
+        - "peka"
+        - "rembol"
+        - "romba"
+        - "ruko"
+        - "saidhor"
+        - "sámbaro"
+        - "táfuro"
+        - "taki"
+        - "tárasi"
+        - "teko"
+        - "tekor"
+        - "tidi"
+        - "tofi"
+        - "tuko"
+        - "ukara"
+        - "wega"
+        - "yambá"
+        - "zenthar"
     tribe:
-      - "Akeri"
-      - "Árambu"
-      - "Bámare"
-      - "Békata"
-      - "Chándira"
-      - "Dómana"
-      - "Dúngara"
-      - "Endu"
-      - "Fámali"
-      - "Fimbwa"
-      - "Góbani"
-      - "Jákora"
-      - "Jándaka"
-      - "Jondo"
-      - "Kárambi"
-      - "Kásara"
-      - "Káwiri"
-      - "Kúmawe"
-      - "Kweni"
-      - "Lémkata"
-      - "Mágara"
-      - "Mágosi"
-      - "Mbárazi"
-      - "Mbáromi"
-      - "Mbesa"
-      - "Múbari"
-      - "Mugba"
-      - "N'dalu"
-      - "Nánjeri"
-      - "Ndamo"
-      - "Nézika"
-      - "Ngolu"
-      - "Ngombeth"
-      - "Nogari"
-      - "Nyanthel"
-      - "Óbamba"
-      - "Olumba"
-      - "Ómiwa"
-      - "Ónkura"
-      - "Órachi"
-      - "Ótanda"
-      - "Otanga"
-      - "Pébara"
-      - "Pézawa"
-      - "Rébara"
-      - "Rómara"
-      - "Sábeni"
-      - "Sángweri"
-      - "Shéwuru"
-      - "Sónkara"
-      - "Tángwari"
-      - "Tárombu"
-      - "Tébara"
-      - "Téwala"
-      - "Tókosi"
-      - "Tómanga"
-      - "Úlambo"
-      - "Wótara"
-      - "Yumbaro"
-      - "Zékara"
+      - "akeri"
+      - "árambu"
+      - "bámare"
+      - "békata"
+      - "chándira"
+      - "dómana"
+      - "dúngara"
+      - "endu"
+      - "fámali"
+      - "fimbwa"
+      - "góbani"
+      - "jákora"
+      - "jándaka"
+      - "jondo"
+      - "kárambi"
+      - "kásara"
+      - "káwiri"
+      - "kúmawe"
+      - "kweni"
+      - "lémkata"
+      - "mágara"
+      - "mágosi"
+      - "mbárazi"
+      - "mbáromi"
+      - "mbesa"
+      - "múbari"
+      - "mugba"
+      - "n'dalu"
+      - "nánjeri"
+      - "ndamo"
+      - "nézika"
+      - "ngolu"
+      - "ngombeth"
+      - "nogari"
+      - "nyanthel"
+      - "óbamba"
+      - "olumba"
+      - "ómiwa"
+      - "ónkura"
+      - "órachi"
+      - "ótanda"
+      - "otanga"
+      - "pébara"
+      - "pézawa"
+      - "rébara"
+      - "rómara"
+      - "sábeni"
+      - "sángweri"
+      - "shéwuru"
+      - "sónkara"
+      - "tángwari"
+      - "tárombu"
+      - "tébara"
+      - "téwala"
+      - "tókosi"
+      - "tómanga"
+      - "úlambo"
+      - "wótara"
+      - "yumbaro"
+      - "zékara"
   sounds:
     letters:
       - a
@@ -4765,8 +4765,8 @@ data:
     - {tag: okharik, meaning: an Okharik name, language: skill-okharclng}
     - {tag: translation, meaning: a name given in the language of these pages}
   register:
-    - {name: Ambelari Zheking, tongue: okharik, built: [ambel-, -ari, zheku, -ing]}
-    - {name: Ashenda, tongue: okharik, kind: given, built: [ashénd-, -a]}
+    - {name: ambelari zheking, tongue: okharik, built: [ambel-, -ari, zheku, -ing]}
+    - {name: ashenda, tongue: okharik, kind: given, built: [ashénd-, -a]}
     - {name: Blade-Singer, tongue: translation}
     - {name: Bondservant, tongue: translation}
     - {name: Bondsman, tongue: translation}
@@ -4780,70 +4780,70 @@ data:
     - {name: Delegate, tongue: translation}
     - {name: Dóngaru Tribe, tongue: translation}
     - {name: Dóngaru Village, tongue: translation}
-    - {name: Dorumbe, tongue: okharik, kind: body}
+    - {name: dorumbe, tongue: okharik, kind: body}
     - {name: Elder, tongue: translation}
     - {name: Elder of the Spirit, tongue: translation}
     - {name: Envoy, tongue: translation}
     - {name: Exalted One, tongue: translation}
-    - {name: Gorombe, tongue: okharik, built: [gorombe]}
+    - {name: gorombe, tongue: okharik, built: [gorombe]}
     - {name: Gorombe Spirit Power, tongue: translation}
     - {name: Granary-Keeper, tongue: translation}
-    - {name: Hasembe, tongue: okharik, kind: body}
+    - {name: hasembe, tongue: okharik, kind: body}
     - {name: High Priest, tongue: translation}
     - {name: Honored One, tongue: translation}
     - {name: Householder, tongue: translation}
-    - {name: Imbilari, tongue: okharik, built: [imbil-, -ari]}
+    - {name: imbilari, tongue: okharik, built: [imbil-, -ari]}
     - {name: Intercessor, tongue: translation}
     - {name: Interpreter of Signs, tongue: translation}
-    - {name: Kaljekor, tongue: okharik, kind: place}
+    - {name: kaljekor, tongue: okharik, kind: place}
     - {name: Keeper of a Cairn, tongue: translation}
     - {name: Keeper of the Ashmark, tongue: translation}
     - {name: Keeper of the Feud, tongue: translation}
     - {name: Keeper of the Three Flames, tongue: translation}
     - {name: Khamunda Tribe, tongue: translation}
     - {name: Khamunda Village, tongue: translation}
-    - {name: Khandoru, tongue: okharik, kind: given}
+    - {name: khandoru, tongue: okharik, kind: given}
     - {name: King, tongue: translation}
     - {name: Kinless, tongue: translation}
     - {name: Kinsman, tongue: translation}
-    - {name: Kiroba, tongue: okharik, kind: given}
+    - {name: kiroba, tongue: okharik, kind: given}
     - {name: Kirofa Tribe, tongue: translation}
     - {name: Kirofa Village, tongue: translation}
-    - {name: Korthari Nkaring, tongue: okharik, built: [korth-, -ari, nkaru, -ing]}
-    - {name: Korthari Zohiring, tongue: okharik, built: [korth-, -ari, zohira, -ing]}
-    - {name: Kwendari Zohiring, tongue: okharik, built: [kwend-, -ari, zohira, -ing]}
-    - {name: Kwendelo Nkaring, tongue: okharik, built: [kwend-, -elo, nkaru, -ing]}
-    - {name: Kwendo, tongue: okharik, kind: place}
+    - {name: korthari nkaring, tongue: okharik, built: [korth-, -ari, nkaru, -ing]}
+    - {name: korthari zohiring, tongue: okharik, built: [korth-, -ari, zohira, -ing]}
+    - {name: kwendari zohiring, tongue: okharik, built: [kwend-, -ari, zohira, -ing]}
+    - {name: kwendelo nkaring, tongue: okharik, built: [kwend-, -elo, nkaru, -ing]}
+    - {name: kwendo, tongue: okharik, kind: place}
     - {name: Licensee, tongue: translation}
-    - {name: Magara, tongue: okharik, kind: byname}
+    - {name: magara, tongue: okharik, kind: byname}
     - {name: Magara Tribe, tongue: translation}
     - {name: Magara Village, tongue: translation}
     - {name: Master of the Hunt, tongue: translation}
-    - {name: Mbarelo, tongue: okharik, kind: given}
-    - name: Ndawelari Thakwaring
+    - {name: mbarelo, tongue: okharik, kind: given}
+    - name: ndawelari thakwaring
       tongue: okharik
       kind: deity
       built: [ndawel-, -ari, thakwari, -ing]
-    - {name: Ndumbari Zhabing, tongue: okharik, built: [ndumb-, -ari, zhab-, -ing]}
-    - {name: Ngarali, tongue: okharik, kind: place}
-    - {name: Njeko, tongue: okharik, kind: place}
-    - {name: Ngolu Nkaring, tongue: okharik, built: [ngolu, nkaru, -ing]}
+    - {name: ndumbari zhabing, tongue: okharik, built: [ndumb-, -ari, zhab-, -ing]}
+    - {name: ngarali, tongue: okharik, kind: place}
+    - {name: njeko, tongue: okharik, kind: place}
+    - {name: ngolu nkaring, tongue: okharik, built: [ngolu, nkaru, -ing]}
     - {name: Ngorasha Tribe, tongue: translation}
     - {name: Ngorasha Village, tongue: translation}
-    - {name: Nkaru'thar, tongue: okharik, kind: deity, built: [nkaru, thar-]}
+    - {name: nkaru'thar, tongue: okharik, kind: deity, built: [nkaru, thar-]}
     - {name: Of the People, tongue: translation}
     - {name: Okharik, tongue: translation}
     - {name: Okharik Language, tongue: translation}
     - {name: Okharik Lexicon, tongue: translation}
-    - {name: Okharin, tongue: okharik, built: [okhár-, -in]}
-    - {name: Okharis, tongue: okharik, built: [okhár-, -is]}
+    - {name: okharin, tongue: okharik, built: [okhár-, -in]}
+    - {name: okharis, tongue: okharik, built: [okhár-, -is]}
     - {name: Okharis Adventurer's Guide, tongue: translation}
     - {name: Okharis Region, tongue: translation}
     - {name: Okhatha-zethu Script, tongue: translation}
-    - {name: Okhelo, tongue: okharik, kind: place}
+    - {name: okhelo, tongue: okharik, kind: place}
     - {name: Oracle, tongue: translation}
     - {name: Outcast, tongue: translation}
-    - name: Pemburari Khutheling
+    - name: pemburari khutheling
       tongue: okharik
       kind: deity
       built: [pembur-, -ari, khuthel, -ing]
@@ -4854,25 +4854,25 @@ data:
     - {name: Revoked Charter, tongue: translation}
     - {name: "Ritual: Nkaru'thar", tongue: translation}
     - {name: Royal Trades of Okharis, tongue: translation}
-    - {name: Shókuma, tongue: okharik, kind: body}
+    - {name: shókuma, tongue: okharik, kind: body}
     - {name: South Marches Adventurer's Guide, tongue: translation}
-    - {name: Tálumeng, tongue: okharik, kind: body}
-    - {name: Tarembe, tongue: okharik, kind: place}
-    - {name: Thumbel, tongue: okharik, kind: place}
-    - {name: Wámbuchi, tongue: okharik, kind: body}
-    - {name: Yéshiro, tongue: okharik, kind: body}
-    - {name: Zhíkande, tongue: okharik, kind: body}
-    - {name: Dóngaru, tongue: okharik, kind: body}
-    - {name: Kirofa, tongue: okharik, kind: body}
-    - {name: Ngorasha, tongue: okharik, kind: body}
+    - {name: tálumeng, tongue: okharik, kind: body}
+    - {name: tarembe, tongue: okharik, kind: place}
+    - {name: thumbel, tongue: okharik, kind: place}
+    - {name: wámbuchi, tongue: okharik, kind: body}
+    - {name: yéshiro, tongue: okharik, kind: body}
+    - {name: zhíkande, tongue: okharik, kind: body}
+    - {name: dóngaru, tongue: okharik, kind: body}
+    - {name: kirofa, tongue: okharik, kind: body}
+    - {name: ngorasha, tongue: okharik, kind: body}
     - {name: Shókuma Tribe, tongue: translation}
     - {name: Shókuma Village, tongue: translation}
-    - {name: Shurem, tongue: okharik, built: [shurem]}
-    - {name: Shuremis, tongue: okharik, kind: place}
+    - {name: shurem, tongue: okharik, built: [shurem]}
+    - {name: shuremis, tongue: okharik, kind: place}
     - {name: Spirit-Deaf, tongue: translation}
     - {name: Steward of the Trades, tongue: translation}
-    - {name: Tákoro Zanethar, tongue: okharik, kind: given}
-    - {name: Talithari Nkaring, tongue: okharik, built: [talith-, -ari, nkaru, -ing]}
+    - {name: tákoro zanethar, tongue: okharik, kind: given}
+    - {name: talithari nkaring, tongue: okharik, built: [talith-, -ari, nkaru, -ing]}
     - {name: Tálumeng Tribe, tongue: translation}
     - {name: Tálumeng Village, tongue: translation}
     - {name: Temple Steward, tongue: translation}
@@ -4902,65 +4902,65 @@ data:
     - {name: The Way of the Zohira, tongue: translation}
     - {name: The Wild Flame, tongue: translation}
     - {name: Tribute-Warden, tongue: translation}
-    - {name: Ukhedo, tongue: okharik, kind: given}
+    - {name: ukhedo, tongue: okharik, kind: given}
     - {name: Villager/Townsman, tongue: translation}
-    - {name: Vuthraka, tongue: okharik, kind: place}
+    - {name: vuthraka, tongue: okharik, kind: place}
     - {name: Wámbuchi Tribe, tongue: translation}
     - {name: Wámbuchi Village, tongue: translation}
     - {name: Warden of the Frontier, tongue: translation}
-    - {name: Yanda Zohiring, tongue: okharik, kind: place}
-    - {name: Yenor Zohiring, tongue: okharik, kind: body, built: [yenor, zohira, -ing]}
+    - {name: yanda zohiring, tongue: okharik, kind: place}
+    - {name: yenor zohiring, tongue: okharik, kind: body, built: [yenor, zohira, -ing]}
     - {name: Yéshiro Tribe, tongue: translation}
     - {name: Yéshiro Village, tongue: translation}
-    - {name: Yombel Ngoriring, tongue: okharik, kind: deity, built: [yombel, ngorira, -ing]}
+    - {name: yombel ngoriring, tongue: okharik, kind: deity, built: [yombel, ngorira, -ing]}
     - {name: Yombel Ngoriring Spirit Power, tongue: translation}
-    - {name: Zarhanis, tongue: okharik, kind: place}
+    - {name: zarhanis, tongue: okharik, kind: place}
     - {name: Zhíkande Tribe, tongue: translation}
     - {name: Zhíkande Village, tongue: translation}
-    - {name: Zhimbalu Ombing, tongue: okharik, kind: deity, built: [zhimbalu, ombe, -ing]}
+    - {name: zhimbalu ombing, tongue: okharik, kind: deity, built: [zhimbalu, ombe, -ing]}
     - {name: Zhimbalu Ombing Spirit Power, tongue: translation}
-    - {name: Zhonkari Nkaring, tongue: okharik, built: [zhonk-, -ari, nkaru, -ing]}
-    - {name: Zohira, tongue: okharik, built: [zoh-, -ira]}
-    - {name: Zohu Shéngeling, tongue: okharik, kind: deity, built: [zoh-, -u, shengel, -ing]}
+    - {name: zhonkari nkaring, tongue: okharik, built: [zhonk-, -ari, nkaru, -ing]}
+    - {name: zohira, tongue: okharik, built: [zoh-, -ira]}
+    - {name: zohu shéngeling, tongue: okharik, kind: deity, built: [zoh-, -u, shengel, -ing]}
     - {name: Zohu Shéngeling Spirit Power, tongue: translation}
-    - {name: Ntemba Kásara, tongue: okharik, kind: given}
+    - {name: ntemba kásara, tongue: okharik, kind: given}
     - {name: Chief Ntemba, tongue: translation}
-    - {name: Otham, tongue: okharik, kind: given}
-    - {name: Mbato, tongue: okharik, kind: given}
-    - {name: Rembol, tongue: okharik, kind: given}
-    - {name: Ásira, tongue: okharik, kind: given}
-    - {name: Jengu, tongue: okharik, kind: given}
-    - {name: Tiru, tongue: okharik, kind: given}
-    - {name: Lakhor, tongue: okharik, kind: given}
-    - {name: Ngoro, tongue: okharik, kind: given}
-    - {name: Khamunda, tongue: okharik, kind: body}
-    - {name: Thokili Zheking, tongue: okharik, built: [thokili, zheku, -ing]}
-    - {name: Yenor Zhabing, tongue: okharik, built: [yenor, zhab-, -ing]}
-    - {name: Ngorelku Ngweloring, tongue: okharik, built: [ngorelku, ngweloru, -ing]}
-    - {name: Ombe Vuthring, tongue: okharik, built: [ombe, vuthr-, -ing]}
-    - {name: Ndozhoru Nkaring, tongue: okharik, built: [ndozhoru, nkaru, -ing]}
-    - {name: Ombelu Shimbing, tongue: okharik, built: [ombelu, shimb-, -ing]}
-    - {name: Ombe Nkarking, tongue: okharik, built: [ombe, nkarku, -ing]}
-    - {name: Ombe Thangoring, tongue: okharik, built: [ombe, thangoru, -ing]}
-    - {name: Ngorelu Khubeling, tongue: okharik, built: [ngorelu, khubelu, -ing]}
-    - {name: Ombelu Meboruling, tongue: okharik, built: [ombelu, meborulu, -ing]}
-    - {name: Ngoru Pembomeling, tongue: okharik, built: [ngoru, pembomelu, -ing]}
-    - {name: Ngoru Thangeling, tongue: okharik, built: [ngoru, thangelu, -ing]}
-    - {name: Khuthin Vuthring, tongue: okharik, built: [khuthin, vuthr-, -ing]}
-    - {name: Thokili Ngorening, tongue: okharik, built: [thokili, ngorenu, -ing]}
-    - {name: Ngoru Ngweloring, tongue: okharik, built: [ngoru, ngweloru, -ing]}
-    - {name: Thokenu Nkareming, tongue: okharik, built: [thokenu, nkaremu, -ing]}
-    - {name: Thangelu Lemin, tongue: okharik, built: [thangelu, lemin]}
-    - {name: Ngoru Ombing, tongue: okharik, built: [ngoru, ombe, -ing]}
-    - {name: Khuthin Nkombiring, tongue: okharik, built: [khuthin, nkombira, -ing]}
-    - {name: Ngorelu Zhebething, tongue: okharik, built: [ngorelu, zhebethu, -ing]}
-    - {name: Thokili Pembening, tongue: okharik, built: [thokili, pembenu, -ing]}
-    - {name: Khuthin Pembiling, tongue: okharik, built: [khuthin, pembilu, -ing]}
-    - {name: Ombelu Pembiling, tongue: okharik, built: [ombelu, pembilu, -ing]}
-    - {name: Thangelu Mboloring, tongue: okharik, built: [thangelu, mboloru, -ing]}
-    - {name: Ombe Mboloring, tongue: okharik, built: [ombe, mboloru, -ing]}
-    - {name: Ngoru Ngemboring, tongue: okharik, built: [ngoru, ngemboru, -ing]}
-    - {name: Ombelu Ngembeling, tongue: okharik, built: [ombelu, ngembelu, -ing]}
+    - {name: otham, tongue: okharik, kind: given}
+    - {name: mbato, tongue: okharik, kind: given}
+    - {name: rembol, tongue: okharik, kind: given}
+    - {name: ásira, tongue: okharik, kind: given}
+    - {name: jengu, tongue: okharik, kind: given}
+    - {name: tiru, tongue: okharik, kind: given}
+    - {name: lakhor, tongue: okharik, kind: given}
+    - {name: ngoro, tongue: okharik, kind: given}
+    - {name: khamunda, tongue: okharik, kind: body}
+    - {name: thokili zheking, tongue: okharik, built: [thokili, zheku, -ing]}
+    - {name: yenor zhabing, tongue: okharik, built: [yenor, zhab-, -ing]}
+    - {name: ngorelku ngweloring, tongue: okharik, built: [ngorelku, ngweloru, -ing]}
+    - {name: ombe vuthring, tongue: okharik, built: [ombe, vuthr-, -ing]}
+    - {name: ndozhoru nkaring, tongue: okharik, built: [ndozhoru, nkaru, -ing]}
+    - {name: ombelu shimbing, tongue: okharik, built: [ombelu, shimb-, -ing]}
+    - {name: ombe nkarking, tongue: okharik, built: [ombe, nkarku, -ing]}
+    - {name: ombe thangoring, tongue: okharik, built: [ombe, thangoru, -ing]}
+    - {name: ngorelu khubeling, tongue: okharik, built: [ngorelu, khubelu, -ing]}
+    - {name: ombelu meboruling, tongue: okharik, built: [ombelu, meborulu, -ing]}
+    - {name: ngoru pembomeling, tongue: okharik, built: [ngoru, pembomelu, -ing]}
+    - {name: ngoru thangeling, tongue: okharik, built: [ngoru, thangelu, -ing]}
+    - {name: khuthin vuthring, tongue: okharik, built: [khuthin, vuthr-, -ing]}
+    - {name: thokili ngorening, tongue: okharik, built: [thokili, ngorenu, -ing]}
+    - {name: ngoru ngweloring, tongue: okharik, built: [ngoru, ngweloru, -ing]}
+    - {name: thokenu nkareming, tongue: okharik, built: [thokenu, nkaremu, -ing]}
+    - {name: thangelu lemin, tongue: okharik, built: [thangelu, lemin]}
+    - {name: ngoru ombing, tongue: okharik, built: [ngoru, ombe, -ing]}
+    - {name: khuthin nkombiring, tongue: okharik, built: [khuthin, nkombira, -ing]}
+    - {name: ngorelu zhebething, tongue: okharik, built: [ngorelu, zhebethu, -ing]}
+    - {name: thokili pembening, tongue: okharik, built: [thokili, pembenu, -ing]}
+    - {name: khuthin pembiling, tongue: okharik, built: [khuthin, pembilu, -ing]}
+    - {name: ombelu pembiling, tongue: okharik, built: [ombelu, pembilu, -ing]}
+    - {name: thangelu mboloring, tongue: okharik, built: [thangelu, mboloru, -ing]}
+    - {name: ombe mboloring, tongue: okharik, built: [ombe, mboloru, -ing]}
+    - {name: ngoru ngemboring, tongue: okharik, built: [ngoru, ngemboru, -ing]}
+    - {name: ombelu ngembeling, tongue: okharik, built: [ombelu, ngembelu, -ing]}
   retired:
     - form: Táluméng
       instead: Tálumeng
@@ -5107,7 +5107,7 @@ sohl:
 
 Okharik is a tongue of the Okharik (isolate) family. Fluency measures the sophistication of expression in Okharik, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
-The roman repertoire includes the established name spellings `j` and `J` (Jákora, Nánjeri) and the straight catch apostrophe (Nkaru'thar, N'aleya).
+The roman repertoire includes the established name spelling `j` (Jákora, Nánjeri) and the straight catch apostrophe (Nkaru'thar, N'aleya).
 
 ## Overview
 

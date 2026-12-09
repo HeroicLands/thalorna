@@ -55,11 +55,34 @@ const respelled = [
     ["Sunari", "Suna"],
     ["Tálumeng", "Táluméng"],
 ];
-const beforeRespelling = (text) =>
-    respelled.reduce(
+const beforeRespelling = (text, pairs = respelled) =>
+    pairs.reduce(
         (out, [now, was]) => out.replace(new RegExp(`(?<!\\p{L})${now}(?!\\p{L})`, "gu"), was),
         text,
     );
+/** The respelled names as the name lists and the register write them, in lowercase. */
+const respelledLowercase = respelled.map((pair) => pair.map((name) => name.toLowerCase()));
+/**
+ * A register row as the comparison reads it. The one-case Okhatha-zethu
+ * encoding writes Okharik's Roman spelling in lowercase, so every register name
+ * but a translation compares in lowercase.
+ */
+const romanCase = (row) =>
+    row?.tongue === "translation" || typeof row?.name !== "string" ?
+        row
+    :   { ...row, name: row.name.toLowerCase() };
+/** The name lists in lowercase, their patterns and metadata as written. */
+const lowerNames = (value) =>
+    typeof value === "string" ? value.toLowerCase()
+    : Array.isArray(value) ? value.map(lowerNames)
+    : value && typeof value === "object" ?
+        Object.fromEntries(
+            Object.entries(value).map(([key, item]) => [
+                key,
+                key === "pattern" || key === "metadata" ? item : lowerNames(item),
+            ]),
+        )
+    :   value;
 /** Maps one exact English form to the preservation baseline and requires exactly one occurrence. */
 const swapOnce = (text, current, original) => {
     assert.equal(text.split(current).length, 2, current);
@@ -75,8 +98,8 @@ const approvedEnglishForms = (body) => {
     );
     return swapOnce(
         out,
-        "\n**An Okharik person** carries a given name",
-        "\n**An Okharin person** carries a given name",
+        "\n**An Okharik person** is named by a given name and described as of a tribe:",
+        "\n**An Okharin person** carries a given name and a tribe:",
     );
 };
 const hash = (o) =>
@@ -211,7 +234,7 @@ test("Okharik preserves original words, meanings, names, metadata and prose", ()
     const encodingSentence =
         " The [[doc-okhaokhathazethuenc|Okharik Okhatha-zethu Encoding]] writes Okharik in this consonantal form.";
     const romanNote =
-        "The roman repertoire includes the established name spellings `j` and `J` (Jákora, Nánjeri) and the straight catch apostrophe (Nkaru'thar, N'aleya).";
+        "The roman repertoire includes the established name spelling `j` (Jákora, Nánjeri) and the straight catch apostrophe (Nkaru'thar, N'aleya).";
     assert.equal(splitFrontmatter(note.raw).body.split(romanNote).length, 2);
     assert.equal(
         hash(
@@ -390,7 +413,7 @@ test("configured Okharik stays Roman and enforces its real wordbook and language
     assert(roman.markdown.includes("mbokhazu"));
 });
 
-const ORIGINAL_DIGEST = "8a44d9caa84bc3ac5c0ecbee72e6bc85f713931682bb433dd6af5655337021fe";
+const ORIGINAL_DIGEST = "d9bbf080cf5fb499b61223e4857099f256f5adf463883a6e1fcb9cb7f2ecd6d4";
 /** Register rows the language note accepts beyond its original register, each exactly once. */
 const approvedRegisterRows = () => [
     { name: "Dorumbe", tongue: "okharik", kind: "body" },
@@ -440,16 +463,19 @@ const settlementRegisterRows = () =>
     ].map(([name, built]) => ({ name, tongue: "okharik", built }));
 /**
  * The register without the given approved additions, by default all of them. Each approved row
- * must appear once exactly as fixed; every other row stays in place and in order.
+ * must appear once exactly as fixed, its Roman name in lowercase; every other row stays in place
+ * and in order.
  */
 function historicalRegister(register, additions = approvedRegisterRows()) {
     const rows = [...register];
     for (const approved of additions) {
-        const at = rows.flatMap((r, i) => (r?.name === approved.name ? [i] : []));
+        const at = rows.flatMap((r, i) =>
+            r?.name?.toLowerCase() === approved.name.toLowerCase() ? [i] : [],
+        );
         if (at.length === 0) throw new Error(`missing approved register row ${approved.name}`);
         if (at.length > 1) throw new Error(`duplicate approved register row ${approved.name}`);
         try {
-            assert.deepEqual(rows[at[0]], approved);
+            assert.deepEqual(rows[at[0]], romanCase(approved));
         } catch {
             throw new Error(`register row ${approved.name} differs from its approved form`);
         }
@@ -460,11 +486,19 @@ function historicalRegister(register, additions = approvedRegisterRows()) {
 /**
  * Digest of the language note's original metadata: respelled names and the description's English
  * name mapped back, and the approved register additions and the sound letter inventory excluded.
- * The letter inventory is the alphabet the sound-script encoding writes from.
+ * The letter inventory is the alphabet the sound-script encoding writes from. The name lists and
+ * the register's Roman names enter the digest in lowercase.
  */
 function originalDigest(fm) {
     const { words: _words, fields: _fields, roman: _roman, ...authored } = fm.data;
-    const data = JSON.parse(beforeRespelling(JSON.stringify(authored)));
+    const caseless = {
+        ...authored,
+        names: lowerNames(authored.names),
+        register: authored.register.map(romanCase),
+    };
+    const data = JSON.parse(
+        beforeRespelling(beforeRespelling(JSON.stringify(caseless)), respelledLowercase),
+    );
     delete data.sounds.letters;
     data.retired = data.retired.filter((row) => !respelled.some(([, was]) => row.form === was));
     data.register = historicalRegister(data.register).map(({ kind, ...row }) =>
@@ -474,7 +508,7 @@ function originalDigest(fm) {
     return hash({ ...fm, description, data });
 }
 const cloneFm = () => structuredClone(note.fm);
-const approvedNames = new Set(approvedRegisterRows().map((r) => r.name));
+const approvedNames = new Set(approvedRegisterRows().map((r) => romanCase(r).name));
 test("Okharik register additions are exactly the approved rows", () => {
     assert.equal(approvedRegisterRows().length, 12 + settlementRegisterRows().length);
     assert.equal(originalDigest(note.fm), ORIGINAL_DIGEST);
@@ -525,7 +559,8 @@ test("Okharik settlement names are built from pieces with their reviewed meaning
         assert.equal(meaning(piece), SETTLEMENT_PIECE_MEANINGS[piece], piece);
 });
 test("Okharik register rejects approved rows that are missing, duplicated, misspelled or altered", () => {
-    const at = (fm, name) => fm.data.register.findIndex((r) => r.name === name);
+    const at = (fm, name) =>
+        fm.data.register.findIndex((r) => r.name.toLowerCase() === name.toLowerCase());
     const missing = cloneFm();
     missing.data.register.splice(at(missing, "Thumbel"), 1);
     assert.throws(() => originalDigest(missing), /missing approved register row Thumbel$/u);

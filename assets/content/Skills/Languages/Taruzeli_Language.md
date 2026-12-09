@@ -6847,188 +6847,188 @@ data:
     pattern: "{given} {family}"
     given:
       female:
-        - "Tulina"
-        - "Azara"
-        - "Belgina"
-        - "Tirmana"
-        - "Muluya"
-        - "Shamaya"
-        - "Pelitum"
-        - "Libuna"
-        - "Salmuya"
-        - "Anasha"
-        - "Lamuna"
-        - "Kadumuya"
-        - "Zattuya"
-        - "Ellamuna"
-        - "Katira"
-        - "Shezuya"
-        - "Zarmuta"
-        - "Eziyana"
-        - "Mukamu"
-        - "Pallitu"
-        - "Ninuri"
-        - "Pashtum"
-        - "Termuza"
-        - "Simruya"
-        - "Saduya"
-        - "Razzina"
-        - "Bashimuya"
-        - "Gashmuna"
-        - "Alamia"
-        - "Beshura"
-        - "Shammaya"
-        - "Tushina"
-        - "Nimratu"
-        - "Teshuda"
-        - "Zubura"
-        - "Lashira"
-        - "Nazzuna"
-        - "Shalimu"
-        - "Naguya"
-        - "Pakuya"
-        - "Damina"
-        - "Parza"
-        - "Girratu"
-        - "Sallina"
-        - "Durim"
-        - "Kashmuna"
-        - "Ludina"
-        - "Shimuna"
-        - "Elzina"
-        - "Niraya"
-        - "Ammashi"
-        - "Silmuna"
-        - "Naduya"
-        - "Urumi"
-        - "Lamazi"
-        - "Ashtari"
-        - "Pasira"
-        - "Kutunu"
-        - "Dalura"
-        - "Mirmura"
+        - "tulina"
+        - "azara"
+        - "belgina"
+        - "tirmana"
+        - "muluya"
+        - "shamaya"
+        - "pelitum"
+        - "libuna"
+        - "salmuya"
+        - "anasha"
+        - "lamuna"
+        - "kadumuya"
+        - "zattuya"
+        - "ellamuna"
+        - "katira"
+        - "shezuya"
+        - "zarmuta"
+        - "eziyana"
+        - "mukamu"
+        - "pallitu"
+        - "ninuri"
+        - "pashtum"
+        - "termuza"
+        - "simruya"
+        - "saduya"
+        - "razzina"
+        - "bashimuya"
+        - "gashmuna"
+        - "alamia"
+        - "beshura"
+        - "shammaya"
+        - "tushina"
+        - "nimratu"
+        - "teshuda"
+        - "zubura"
+        - "lashira"
+        - "nazzuna"
+        - "shalimu"
+        - "naguya"
+        - "pakuya"
+        - "damina"
+        - "parza"
+        - "girratu"
+        - "sallina"
+        - "durim"
+        - "kashmuna"
+        - "ludina"
+        - "shimuna"
+        - "elzina"
+        - "niraya"
+        - "ammashi"
+        - "silmuna"
+        - "naduya"
+        - "urumi"
+        - "lamazi"
+        - "ashtari"
+        - "pasira"
+        - "kutunu"
+        - "dalura"
+        - "mirmura"
       male:
-        - "Rumukush"
-        - "Pazasan"
-        - "Zabanu"
-        - "Tanadan"
-        - "Tarruk"
-        - "Bibudan"
-        - "Mugilush"
-        - "Mesaku"
-        - "Lushar"
-        - "Shabaru"
-        - "Dapuman"
-        - "Danashu"
-        - "Almarum"
-        - "Nirabu"
-        - "Rimash"
-        - "Bilgun"
-        - "Laziru"
-        - "Shatum"
-        - "Matun"
-        - "Niburan"
-        - "Zarutan"
-        - "Ulamar"
-        - "Nabazir"
-        - "Ekuran"
-        - "Numaru"
-        - "Jiraman"
-        - "Samran"
-        - "Kusadan"
-        - "Sharrush"
-        - "Abarash"
-        - "Kubasan"
-        - "Shamut"
-        - "Lartush"
-        - "Adunan"
-        - "Gabbarim"
-        - "Edrum"
-        - "Ashku"
-        - "Berinu"
-        - "Lamashar"
-        - "Bissush"
-        - "Tukuram"
-        - "Ashuraz"
-        - "Maranu"
-        - "Bammul"
-        - "Zilmar"
-        - "Kadishar"
-        - "Ushmun"
-        - "Delzuru"
-        - "Lurum"
-        - "Arzam"
-        - "Petum"
-        - "Pushutan"
-        - "Rudam"
-        - "Attuman"
-        - "Namzu"
-        - "Dammush"
-        - "Sharuk"
-        - "Tumran"
-        - "Kitum"
-        - "Zadunu"
+        - "rumukush"
+        - "pazasan"
+        - "zabanu"
+        - "tanadan"
+        - "tarruk"
+        - "bibudan"
+        - "mugilush"
+        - "mesaku"
+        - "lushar"
+        - "shabaru"
+        - "dapuman"
+        - "danashu"
+        - "almarum"
+        - "nirabu"
+        - "rimash"
+        - "bilgun"
+        - "laziru"
+        - "shatum"
+        - "matun"
+        - "niburan"
+        - "zarutan"
+        - "ulamar"
+        - "nabazir"
+        - "ekuran"
+        - "numaru"
+        - "jiraman"
+        - "samran"
+        - "kusadan"
+        - "sharrush"
+        - "abarash"
+        - "kubasan"
+        - "shamut"
+        - "lartush"
+        - "adunan"
+        - "gabbarim"
+        - "edrum"
+        - "ashku"
+        - "berinu"
+        - "lamashar"
+        - "bissush"
+        - "tukuram"
+        - "ashuraz"
+        - "maranu"
+        - "bammul"
+        - "zilmar"
+        - "kadishar"
+        - "ushmun"
+        - "delzuru"
+        - "lurum"
+        - "arzam"
+        - "petum"
+        - "pushutan"
+        - "rudam"
+        - "attuman"
+        - "namzu"
+        - "dammush"
+        - "sharuk"
+        - "tumran"
+        - "kitum"
+        - "zadunu"
     family:
-      - "Jakuduni"
-      - "Tanaduni"
-      - "Zadduni"
-      - "Shamurin"
-      - "Tazirish"
-      - "Pilmuni"
-      - "Hitusuni"
-      - "Yushudum"
-      - "Kumuni"
-      - "Rusakuni"
-      - "Funatum"
-      - "Kassuruni"
-      - "Paltiram"
-      - "Nimkushi"
-      - "Shamiru"
-      - "Kadira"
-      - "Balinuni"
-      - "Telmush"
-      - "Lartuni"
-      - "Eshkarum"
-      - "Ilammu"
-      - "Shilmuni"
-      - "Padduni"
-      - "Shaduni"
-      - "Tumani"
-      - "Iltashi"
-      - "Kerruni"
-      - "Parushi"
-      - "Ezzinu"
-      - "Kubasuni"
-      - "Tarmumi"
-      - "Badushi"
-      - "Gimruni"
-      - "Zukuni"
-      - "Gatituni"
-      - "Sudram"
-      - "Urdinu"
-      - "Giruni"
-      - "Ilzishi"
-      - "Qizikuni"
-      - "Belginum"
-      - "Barumi"
-      - "Tamziru"
-      - "Shaduni"
-      - "Dupari"
-      - "Pasharu"
-      - "Lamziru"
-      - "Mimumi"
-      - "Narumi"
-      - "Bammulam"
-      - "Pulamu"
-      - "Laddush"
-      - "Urganu"
-      - "Gazzuni"
-      - "Teraku"
-      - "Temadum"
-      - "Elduni"
-      - "Daruzi"
-      - "Kassumi"
-      - "Parimu"
+      - "jakuduni"
+      - "tanaduni"
+      - "zadduni"
+      - "shamurin"
+      - "tazirish"
+      - "pilmuni"
+      - "hitusuni"
+      - "yushudum"
+      - "kumuni"
+      - "rusakuni"
+      - "funatum"
+      - "kassuruni"
+      - "paltiram"
+      - "nimkushi"
+      - "shamiru"
+      - "kadira"
+      - "balinuni"
+      - "telmush"
+      - "lartuni"
+      - "eshkarum"
+      - "ilammu"
+      - "shilmuni"
+      - "padduni"
+      - "shaduni"
+      - "tumani"
+      - "iltashi"
+      - "kerruni"
+      - "parushi"
+      - "ezzinu"
+      - "kubasuni"
+      - "tarmumi"
+      - "badushi"
+      - "gimruni"
+      - "zukuni"
+      - "gatituni"
+      - "sudram"
+      - "urdinu"
+      - "giruni"
+      - "ilzishi"
+      - "qizikuni"
+      - "belginum"
+      - "barumi"
+      - "tamziru"
+      - "shaduni"
+      - "dupari"
+      - "pasharu"
+      - "lamziru"
+      - "mimumi"
+      - "narumi"
+      - "bammulam"
+      - "pulamu"
+      - "laddush"
+      - "urganu"
+      - "gazzuni"
+      - "teraku"
+      - "temadum"
+      - "elduni"
+      - "daruzi"
+      - "kassumi"
+      - "parimu"
   sounds:
     letters: [a, e, i, o, u, b, d, f, h, l, m, n, p, s, t, v, z, g, k, sh, kh, j, y, q, r]
     edges: [{edge: closeConsonant, sounds: [n, r, m, l, sh, k, z, t, b]}]
@@ -7046,99 +7046,99 @@ data:
     - {tag: other, meaning: a name in no tongue these pages name}
     - {tag: translation, meaning: a name given in the language of these pages}
   register:
-    - {name: Kadumuya Telmuni, tongue: taruzeli, kind: given, built: [kadum-, -uya, telm-, -uni]}
-    - {name: Tanadan Fusanuni, tongue: taruzeli, kind: given, built: [tanad-, -an, fusan-, -uni]}
-    - {name: Salmuya Shilmuni, tongue: taruzeli, kind: given}
-    - {name: Ulamar Gazzuni, tongue: taruzeli, kind: given}
-    - {name: Samran Kassumi, tongue: taruzeli, kind: given}
-    - {name: Tushina Gimruni, tongue: taruzeli, kind: given}
-    - {name: Dammush Parimu, tongue: taruzeli, kind: given}
+    - {name: kadumuya telmuni, tongue: taruzeli, kind: given, built: [kadum-, -uya, telm-, -uni]}
+    - {name: tanadan fusanuni, tongue: taruzeli, kind: given, built: [tanad-, -an, fusan-, -uni]}
+    - {name: salmuya shilmuni, tongue: taruzeli, kind: given}
+    - {name: ulamar gazzuni, tongue: taruzeli, kind: given}
+    - {name: samran kassumi, tongue: taruzeli, kind: given}
+    - {name: tushina gimruni, tongue: taruzeli, kind: given}
+    - {name: dammush parimu, tongue: taruzeli, kind: given}
     - {name: Alz River, tongue: translation}
     - {name: Auric Compact, tongue: translation}
-    - {name: Bashimuya Telmuni, tongue: taruzeli, kind: given, built: [bashim-, -uya, telm-, -uni]}
-    - {name: Bazunel, tongue: taruzeli, kind: place, built: [bazun-, -el]}
-    - {name: Belgina, tongue: taruzeli, kind: given, built: [belgin-, -a]}
-    - {name: Besikar, tongue: taruzeli, kind: place, built: [besik-, -ar]}
-    - {name: Bibudan Belginum, tongue: taruzeli, kind: given, built: [bibud-, -an, belgin-, -um]}
-    - {name: Bissush Tanaduni, tongue: taruzeli, kind: given, built: [biss-, -ush, tanad-, -uni]}
-    - {name: Bu, tongue: taruzeli, kind: given}
+    - {name: bashimuya telmuni, tongue: taruzeli, kind: given, built: [bashim-, -uya, telm-, -uni]}
+    - {name: bazunel, tongue: taruzeli, kind: place, built: [bazun-, -el]}
+    - {name: belgina, tongue: taruzeli, kind: given, built: [belgin-, -a]}
+    - {name: besikar, tongue: taruzeli, kind: place, built: [besik-, -ar]}
+    - {name: bibudan belginum, tongue: taruzeli, kind: given, built: [bibud-, -an, belgin-, -um]}
+    - {name: bissush tanaduni, tongue: taruzeli, kind: given, built: [biss-, -ush, tanad-, -uni]}
+    - {name: bu, tongue: taruzeli, kind: given}
     - {name: Confederation of Taruzelian States, tongue: translation}
     - {name: Corsair League, tongue: translation}
-    - {name: Tulurel, tongue: taruzeli, kind: place, built: [tulur-, -el]}
+    - {name: tulurel, tongue: taruzeli, kind: place, built: [tulur-, -el]}
     - {name: The Hill Country, tongue: translation}
     - {name: Council of the Hills, tongue: translation}
-    - {name: Qazishuni, tongue: taruzeli, kind: byname, built: [qazish-, -uni]}
-    - {name: Saliruni, tongue: taruzeli, kind: body, built: [salir-, -uni]}
-    - {name: Haduruni, tongue: taruzeli, kind: body, built: [hadur-, -uni]}
-    - {name: Ralumar, tongue: taruzeli, kind: place, built: [ralum-, -ar]}
+    - {name: qazishuni, tongue: taruzeli, kind: byname, built: [qazish-, -uni]}
+    - {name: saliruni, tongue: taruzeli, kind: body, built: [salir-, -uni]}
+    - {name: haduruni, tongue: taruzeli, kind: body, built: [hadur-, -uni]}
+    - {name: ralumar, tongue: taruzeli, kind: place, built: [ralum-, -ar]}
     - {name: The Doors, tongue: translation}
-    - {name: Qatush Qazishuni, tongue: taruzeli, kind: given, built: [qat-, -ush, qazish-, -uni]}
+    - {name: qatush qazishuni, tongue: taruzeli, kind: given, built: [qat-, -ush, qazish-, -uni]}
     - {name: The Council of the Guild-Wardens, tongue: translation}
-    - {name: Dapuman Jakuduni, tongue: taruzeli, kind: given, built: [dapum-, -an, jakud-, -uni]}
-    - {name: Genira Bibudi, tongue: taruzeli, kind: given, built: [genir-, -a, bibud-, -i]}
-    - {name: Hitusel, tongue: taruzeli, kind: place, built: [hitus-, -el]}
+    - {name: dapuman jakuduni, tongue: taruzeli, kind: given, built: [dapum-, -an, jakud-, -uni]}
+    - {name: genira bibudi, tongue: taruzeli, kind: given, built: [genir-, -a, bibud-, -i]}
+    - {name: hitusel, tongue: taruzeli, kind: place, built: [hitus-, -el]}
     - {name: Council of Hitusel, tongue: translation}
-    - name: Hushaduya Kusaduni
+    - name: hushaduya kusaduni
       tongue: taruzeli
       kind: given
       built: [hushad-, -uya, kusad-, -uni]
-    - {name: Jakuduni, tongue: taruzeli, kind: byname, built: [jakud-, -uni]}
-    - {name: Jiraman Ashuruni, tongue: taruzeli, kind: given, built: [jiram-, -an, ashur-, -uni]}
-    - {name: Kadumuya Kubasuni, tongue: taruzeli, kind: given, built: [kadum-, -uya, kubas-, -uni]}
-    - {name: Khurutush Kalurum, tongue: taruzeli, kind: given, built: [khurut-, -ush, kalur-, -um]}
-    - {name: Lartush Genirum, tongue: taruzeli, kind: given, built: [lart-, -ush, genir-, -um]}
-    - {name: Lataruya Qizikuni, tongue: taruzeli, kind: given, built: [latar-, -uya, qizik-, -uni]}
-    - {name: Merazan, tongue: taruzeli, built: [meraz-, -an]}
+    - {name: jakuduni, tongue: taruzeli, kind: byname, built: [jakud-, -uni]}
+    - {name: jiraman ashuruni, tongue: taruzeli, kind: given, built: [jiram-, -an, ashur-, -uni]}
+    - {name: kadumuya kubasuni, tongue: taruzeli, kind: given, built: [kadum-, -uya, kubas-, -uni]}
+    - {name: khurutush kalurum, tongue: taruzeli, kind: given, built: [khurut-, -ush, kalur-, -um]}
+    - {name: lartush genirum, tongue: taruzeli, kind: given, built: [lart-, -ush, genir-, -um]}
+    - {name: lataruya qizikuni, tongue: taruzeli, kind: given, built: [latar-, -uya, qizik-, -uni]}
+    - {name: merazan, tongue: taruzeli, built: [meraz-, -an]}
     - {name: Merazan Script, tongue: translation}
     - {name: Merchantry of the Veil, tongue: translation}
-    - {name: Mugilush Hitusuni, tongue: taruzeli, kind: given, built: [mugil-, -ush, hitus-, -uni]}
-    - {name: Niburan Fusanuni, tongue: taruzeli, kind: given, built: [nibur-, -an, fusan-, -uni]}
-    - {name: Pashinar, tongue: taruzeli, kind: place, built: [pashin-, -ar]}
+    - {name: mugilush hitusuni, tongue: taruzeli, kind: given, built: [mugil-, -ush, hitus-, -uni]}
+    - {name: niburan fusanuni, tongue: taruzeli, kind: given, built: [nibur-, -an, fusan-, -uni]}
+    - {name: pashinar, tongue: taruzeli, kind: place, built: [pashin-, -ar]}
     - {name: Guild Board of Pashinar, tongue: translation}
-    - {name: Pazasan Khidizum, tongue: taruzeli, kind: given, built: [pazas-, -an, khidiz-, -um]}
-    - {name: Pazirush Ilammuni, tongue: taruzeli, kind: given, built: [pazir-, -ush, ilamm-, -uni]}
-    - {name: Pushutan Qizikuni, tongue: taruzeli, kind: given, built: [pushut-, -an, qizik-, -uni]}
-    - {name: Kubasan Lartuni, tongue: taruzeli, kind: given, built: [kubas-, -an, lart-, -uni]}
-    - {name: Kudumel, tongue: taruzeli, kind: place, built: [kudum-, -el]}
-    - {name: Kusadan Yushudum, tongue: taruzeli, kind: given, built: [kusad-, -an, yushud-, -um]}
-    - {name: Rasunum Gatituni, tongue: taruzeli, kind: given, built: [rasun-, -um, gatit-, -uni]}
-    - {name: Rumukush Temadum, tongue: taruzeli, kind: given, built: [rumuk-, -ush, temad-, -um]}
-    - {name: Rusakuni, tongue: taruzeli, kind: byname, built: [rusak-, -uni]}
-    - {name: Sazumun, tongue: taruzeli, kind: place, built: [sazum-, -un]}
-    - {name: Shamular, tongue: taruzeli, kind: place, built: [shamul-, -ar]}
+    - {name: pazasan khidizum, tongue: taruzeli, kind: given, built: [pazas-, -an, khidiz-, -um]}
+    - {name: pazirush ilammuni, tongue: taruzeli, kind: given, built: [pazir-, -ush, ilamm-, -uni]}
+    - {name: pushutan qizikuni, tongue: taruzeli, kind: given, built: [pushut-, -an, qizik-, -uni]}
+    - {name: kubasan lartuni, tongue: taruzeli, kind: given, built: [kubas-, -an, lart-, -uni]}
+    - {name: kudumel, tongue: taruzeli, kind: place, built: [kudum-, -el]}
+    - {name: kusadan yushudum, tongue: taruzeli, kind: given, built: [kusad-, -an, yushud-, -um]}
+    - {name: rasunum gatituni, tongue: taruzeli, kind: given, built: [rasun-, -um, gatit-, -uni]}
+    - {name: rumukush temadum, tongue: taruzeli, kind: given, built: [rumuk-, -ush, temad-, -um]}
+    - {name: rusakuni, tongue: taruzeli, kind: byname, built: [rusak-, -uni]}
+    - {name: sazumun, tongue: taruzeli, kind: place, built: [sazum-, -un]}
+    - {name: shamular, tongue: taruzeli, kind: place, built: [shamul-, -ar]}
     - {name: Guild Board of Shamular, tongue: translation}
-    - {name: Sharimun, tongue: taruzeli, kind: place, built: [sharim-, -un]}
+    - {name: sharimun, tongue: taruzeli, kind: place, built: [sharim-, -un]}
     - {name: Guild Board of Sharimun, tongue: translation}
-    - {name: Khurutun, tongue: taruzeli, kind: place, built: [khurut-, -un]}
+    - {name: khurutun, tongue: taruzeli, kind: place, built: [khurut-, -un]}
     - {name: Litigants' Guild, tongue: translation}
     - {name: Gladiators' Guild of Sharimun, tongue: translation}
     - {name: Glassworkers' Guild of Sharimun, tongue: translation}
     - {name: The Forgetting, tongue: translation}
-    - {name: Belgina Sinnuni, tongue: taruzeli, kind: given, built: [belgin-, -a, sinn-, -uni]}
-    - {name: Qadurum Basharuni, tongue: taruzeli, kind: given, built: [qadur-, -um, bashar-, -uni]}
-    - {name: Qazima Zazuruni, tongue: taruzeli, kind: given, built: [qazim-, -a, zazur-, -uni]}
-    - {name: Ashuran Dapumi, tongue: taruzeli, kind: given, built: [ashur-, -an, dapum-, -i]}
-    - {name: Meraza Latari, tongue: taruzeli, kind: given, built: [meraz-, -a, latar-, -i]}
-    - {name: Lamiran Dammuni, tongue: taruzeli, kind: given, built: [lamir-, -an, damm-, -uni]}
-    - {name: Dammuni, tongue: taruzeli, kind: byname, built: [damm-, -uni]}
-    - {name: Tasiran Zattuni, tongue: taruzeli, kind: given, built: [tasir-, -an, zatt-, -uni]}
-    - name: Sharrush Khamisuni
+    - {name: belgina sinnuni, tongue: taruzeli, kind: given, built: [belgin-, -a, sinn-, -uni]}
+    - {name: qadurum basharuni, tongue: taruzeli, kind: given, built: [qadur-, -um, bashar-, -uni]}
+    - {name: qazima zazuruni, tongue: taruzeli, kind: given, built: [qazim-, -a, zazur-, -uni]}
+    - {name: ashuran dapumi, tongue: taruzeli, kind: given, built: [ashur-, -an, dapum-, -i]}
+    - {name: meraza latari, tongue: taruzeli, kind: given, built: [meraz-, -a, latar-, -i]}
+    - {name: lamiran dammuni, tongue: taruzeli, kind: given, built: [lamir-, -an, damm-, -uni]}
+    - {name: dammuni, tongue: taruzeli, kind: byname, built: [damm-, -uni]}
+    - {name: tasiran zattuni, tongue: taruzeli, kind: given, built: [tasir-, -an, zatt-, -uni]}
+    - name: sharrush khamisuni
       tongue: taruzeli
       kind: given
       built: [sharr-, -ush, khamis-, -uni]
     - {name: Tamzir Shoals, tongue: translation}
     - {name: Free Captains, tongue: translation}
     - {name: The Free Captains, tongue: translation}
-    - {name: Yazila Ilammuni, tongue: taruzeli, kind: given, built: [yazil-, -a, ilamm-, -uni]}
+    - {name: yazila ilammuni, tongue: taruzeli, kind: given, built: [yazil-, -a, ilamm-, -uni]}
     - {name: Unchained, tongue: translation}
     - {name: The Unchained, tongue: translation}
     - {name: Shoals Brotherhood, tongue: translation}
     - {name: The Shoals Brotherhood, tongue: translation}
     - {name: The Brotherhood, tongue: translation}
-    - {name: Qatilush, tongue: taruzeli, built: [qatil-, -ush]}
+    - {name: qatilush, tongue: taruzeli, built: [qatil-, -ush]}
     - {name: The Keeping, tongue: translation}
-    - {name: Sulimar, tongue: taruzeli, kind: place, built: [sulim-, -ar]}
-    - {name: Burakan Zupumi, tongue: taruzeli, kind: given, built: [burak-, -an, zupum-, -i]}
+    - {name: sulimar, tongue: taruzeli, kind: place, built: [sulim-, -ar]}
+    - {name: burakan zupumi, tongue: taruzeli, kind: given, built: [burak-, -an, zupum-, -i]}
     - {name: Fleet Review, tongue: translation}
     - {name: The Fleet Review, tongue: translation}
     - {name: The Review, tongue: translation}
@@ -7152,65 +7152,65 @@ data:
     - {name: The Betrayal of the Revolution, tongue: translation}
     - {name: The Betrayal, tongue: translation}
     - {name: The Discharge, tongue: translation}
-    - {name: Tanadan Helaruni, tongue: taruzeli, kind: given, built: [tanad-, -an, helar-, -uni]}
-    - {name: Taruzel, tongue: taruzeli, kind: place, built: [taruz-, -el]}
+    - {name: tanadan helaruni, tongue: taruzeli, kind: given, built: [tanad-, -an, helar-, -uni]}
+    - {name: taruzel, tongue: taruzeli, kind: place, built: [taruz-, -el]}
     - {name: Taruzel Region, tongue: translation}
-    - {name: Qalirel, tongue: taruzeli, kind: place, built: [qalir-, -el]}
-    - {name: Nishurel, tongue: taruzeli, kind: place, built: [nishur-, -el]}
-    - {name: Khamisar, tongue: taruzeli, kind: place, built: [khamis-, -ar]}
-    - {name: Visizel, tongue: taruzeli, kind: place, built: [visiz-, -el]}
-    - {name: Tashilar, tongue: taruzeli, kind: place, built: [tashil-, -ar]}
-    - {name: Milazun, tongue: taruzeli, kind: place, built: [milaz-, -un]}
-    - {name: Zupumun, tongue: taruzeli, kind: place, built: [zupum-, -un]}
+    - {name: qalirel, tongue: taruzeli, kind: place, built: [qalir-, -el]}
+    - {name: nishurel, tongue: taruzeli, kind: place, built: [nishur-, -el]}
+    - {name: khamisar, tongue: taruzeli, kind: place, built: [khamis-, -ar]}
+    - {name: visizel, tongue: taruzeli, kind: place, built: [visiz-, -el]}
+    - {name: tashilar, tongue: taruzeli, kind: place, built: [tashil-, -ar]}
+    - {name: milazun, tongue: taruzeli, kind: place, built: [milaz-, -un]}
+    - {name: zupumun, tongue: taruzeli, kind: place, built: [zupum-, -un]}
     - {name: The Channels, tongue: translation}
     - {name: Taruzeli, tongue: translation}
     - {name: Taruzeli Language, tongue: translation}
     - {name: Taruzeli Lexicon, tongue: translation}
     - {name: Taruzelian, tongue: translation}
     - {name: Taruzelian Confederation, tongue: translation}
-    - {name: Teshuda Funatum, tongue: taruzeli, kind: given, built: [teshud-, -a, funat-, -um]}
+    - {name: teshuda funatum, tongue: taruzeli, kind: given, built: [teshud-, -a, funat-, -um]}
     - {name: The Alz, tongue: translation}
-    - {name: Vezakar, tongue: taruzeli, kind: place, built: [vezak-, -ar]}
-    - {name: Vezakuni, tongue: taruzeli, kind: body, built: [vezak-, -uni]}
-    - {name: Visiza Zupumi, tongue: taruzeli, kind: given, built: [visiz-, -a, zupum-, -i]}
-    - {name: Yamuzel, tongue: taruzeli, kind: place, built: [yamuz-, -el]}
-    - {name: Yutalush Pushutum, tongue: taruzeli, kind: given, built: [yutal-, -ush, pushut-, -um]}
-    - {name: Zabuzum, tongue: taruzeli, kind: given, built: [zabuz-, -um]}
-    - {name: Zattuya Balinuni, tongue: taruzeli, kind: given, built: [zatt-, -uya, balin-, -uni]}
-    - {name: Zazuran Kusaduni, tongue: taruzeli, kind: given, built: [zazur-, -an, kusad-, -uni]}
-    - {name: Merazuni, tongue: taruzeli, kind: body, built: [meraz-, -uni]}
+    - {name: vezakar, tongue: taruzeli, kind: place, built: [vezak-, -ar]}
+    - {name: vezakuni, tongue: taruzeli, kind: body, built: [vezak-, -uni]}
+    - {name: visiza zupumi, tongue: taruzeli, kind: given, built: [visiz-, -a, zupum-, -i]}
+    - {name: yamuzel, tongue: taruzeli, kind: place, built: [yamuz-, -el]}
+    - {name: yutalush pushutum, tongue: taruzeli, kind: given, built: [yutal-, -ush, pushut-, -um]}
+    - {name: zabuzum, tongue: taruzeli, kind: given, built: [zabuz-, -um]}
+    - {name: zattuya balinuni, tongue: taruzeli, kind: given, built: [zatt-, -uya, balin-, -uni]}
+    - {name: zazuran kusaduni, tongue: taruzeli, kind: given, built: [zazur-, -an, kusad-, -uni]}
+    - {name: merazuni, tongue: taruzeli, kind: body, built: [meraz-, -uni]}
     - {name: Taruzel Adventurer's Guide, tongue: translation}
     - {name: Taruzelian Currency, tongue: translation}
     - {name: Taruzelian Currency System, tongue: translation}
     - {name: The Crimson Ledger, tongue: translation}
-    - {name: The Tamzir, tongue: taruzeli, kind: body}
-    - {name: Ashuraz Hitusuni, tongue: taruzeli, kind: given}
+    - {name: the tamzir, tongue: taruzeli, kind: body}
+    - {name: ashuraz hitusuni, tongue: taruzeli, kind: given}
     - {name: Prince Ashuraz Hitusuni, tongue: translation}
     - {name: Merchant Prince Ashuraz Hitusuni, tongue: translation}
     - {name: Merchant Prince Ashuraz, tongue: translation}
-    - {name: Beshura Tarmumi, tongue: taruzeli, kind: given}
+    - {name: beshura tarmumi, tongue: taruzeli, kind: given}
     - {name: Captain Beshura Tarmumi, tongue: translation}
     - {name: Captain Beshura, tongue: translation}
-    - {name: Ninuri Shamiru, tongue: taruzeli, kind: given}
+    - {name: ninuri shamiru, tongue: taruzeli, kind: given}
     - {name: Merchant-Mother Ninuri Shamiru, tongue: translation}
-    - {name: Tarruk Eshkarum, tongue: taruzeli, kind: given}
+    - {name: tarruk eshkarum, tongue: taruzeli, kind: given}
     - {name: Magistrate Tarruk Eshkarum, tongue: translation}
     - {name: Magistrate Eshkarum, tongue: translation}
     - {name: When the Sea Owed Nothing, tongue: translation}
     - {name: The Harbor Due, tongue: translation}
-    - {name: Tanaduya, tongue: taruzeli, kind: given, built: [tanad-, -uya]}
-    - {name: Helarum Kubasuni, tongue: taruzeli, kind: given, built: [helar-, -um, kubas-, -uni]}
-    - {name: Kubasuni, tongue: taruzeli, kind: byname, built: [kubas-, -uni]}
-    - {name: Tanaduni, tongue: taruzeli, kind: byname, built: [tanad-, -uni]}
-    - {name: Balinuni, tongue: taruzeli, kind: byname, built: [balin-, -uni]}
-    - {name: Hitusuni, tongue: taruzeli, kind: byname, built: [hitus-, -uni]}
+    - {name: tanaduya, tongue: taruzeli, kind: given, built: [tanad-, -uya]}
+    - {name: helarum kubasuni, tongue: taruzeli, kind: given, built: [helar-, -um, kubas-, -uni]}
+    - {name: kubasuni, tongue: taruzeli, kind: byname, built: [kubas-, -uni]}
+    - {name: tanaduni, tongue: taruzeli, kind: byname, built: [tanad-, -uni]}
+    - {name: balinuni, tongue: taruzeli, kind: byname, built: [balin-, -uni]}
+    - {name: hitusuni, tongue: taruzeli, kind: byname, built: [hitus-, -uni]}
     - {name: Of the One Who Asked for a Year, tongue: translation}
-    - {name: Numaru Kadumi, tongue: taruzeli, kind: given, built: [numar-, -u, kadum-, -i]}
-    - {name: Rumukuya Kadumi, tongue: taruzeli, kind: given, built: [rumuk-, -uya, kadum-, -i]}
+    - {name: numaru kadumi, tongue: taruzeli, kind: given, built: [numar-, -u, kadum-, -i]}
+    - {name: rumukuya kadumi, tongue: taruzeli, kind: given, built: [rumuk-, -uya, kadum-, -i]}
     - {name: The Honey Owed Under the Water, tongue: translation}
-    - {name: Visizuni, tongue: taruzeli, kind: byname, built: [visiz-, -uni]}
-    - {name: Azara Visizuni, tongue: taruzeli, kind: given}
-    - {name: Visizan, tongue: taruzeli, built: [visiz-, -an]}
+    - {name: visizuni, tongue: taruzeli, kind: byname, built: [visiz-, -uni]}
+    - {name: azara visizuni, tongue: taruzeli, kind: given}
+    - {name: visizan, tongue: taruzeli, built: [visiz-, -an]}
     - {name: The One Under the Water, tongue: translation}
     - {name: The Black Island, tongue: translation}
     - {name: The Dispute of the Hull and the Strongroom, tongue: translation}
@@ -7218,9 +7218,9 @@ data:
     - {name: Temple of Two Fires, tongue: translation}
     - {name: The Temple of Two Fires, tongue: translation}
     - {name: Two Fires, tongue: translation}
-    - {name: Sharimush Qatuni, tongue: taruzeli, kind: given, built: [sharim-, -ush, qat-, -uni]}
-    - {name: Pashinuya Lartuni, tongue: taruzeli, kind: given, built: [pashin-, -uya, lart-, -uni]}
-    - {name: Temada Bissi, tongue: taruzeli, kind: given, built: [temad-, -a, biss-, -i]}
+    - {name: sharimush qatuni, tongue: taruzeli, kind: given, built: [sharim-, -ush, qat-, -uni]}
+    - {name: pashinuya lartuni, tongue: taruzeli, kind: given, built: [pashin-, -uya, lart-, -uni]}
+    - {name: temada bissi, tongue: taruzeli, kind: given, built: [temad-, -a, biss-, -i]}
     - {name: Harbor Due, tongue: translation}
     - {name: Festival of the Golden Harvest, tongue: translation}
     - {name: The Golden Harvest, tongue: translation}
@@ -7231,25 +7231,25 @@ data:
     - {name: Festival of the Silent Passage, tongue: translation}
     - {name: The Silent Passage, tongue: translation}
     - {name: Silent Passage, tongue: translation}
-    - {name: Shabaru Hitusuni, tongue: taruzeli, kind: given}
-    - {name: Tirmana Zadduni, tongue: taruzeli, kind: given}
-    - {name: Gadarun, tongue: taruzeli, kind: given}
+    - {name: shabaru hitusuni, tongue: taruzeli, kind: given}
+    - {name: tirmana zadduni, tongue: taruzeli, kind: given}
+    - {name: gadarun, tongue: taruzeli, kind: given}
     - {name: The Road Paid Three Times, tongue: translation}
-    - {name: Bilgun, tongue: taruzeli, kind: given}
+    - {name: bilgun, tongue: taruzeli, kind: given}
     - {name: Grand Council, tongue: translation}
-    - {name: Qizikuni, tongue: taruzeli, kind: byname, built: [qizik-, -uni]}
-    - {name: Rusakuni, tongue: taruzeli, kind: byname, built: [rusak-, -uni]}
-    - {name: Tirmana Qizikuni, tongue: taruzeli, kind: given}
-    - {name: Zarutan Qizikuni, tongue: taruzeli, kind: given, built: [zarut-, -an, qizik-, -uni]}
-    - {name: Delzuru Tanaduni, tongue: taruzeli, kind: given}
-    - {name: Katira Tanaduni, tongue: taruzeli, kind: given}
-    - {name: Ellamuna Balinuni, tongue: taruzeli, kind: given}
-    - {name: Nirabu Balinuni, tongue: taruzeli, kind: given}
-    - {name: Abarash Rusakuni, tongue: taruzeli, kind: given}
-    - {name: Lushar Rusakuni, tongue: taruzeli, kind: given}
-    - {name: Jiraman Rusakuni, tongue: taruzeli, kind: given, built: [jiram-, -an, rusak-, -uni]}
-    - {name: Danashu Kumuni, tongue: taruzeli, kind: given}
-    - name: Yushuduya Jakuduni
+    - {name: qizikuni, tongue: taruzeli, kind: byname, built: [qizik-, -uni]}
+    - {name: rusakuni, tongue: taruzeli, kind: byname, built: [rusak-, -uni]}
+    - {name: tirmana qizikuni, tongue: taruzeli, kind: given}
+    - {name: zarutan qizikuni, tongue: taruzeli, kind: given, built: [zarut-, -an, qizik-, -uni]}
+    - {name: delzuru tanaduni, tongue: taruzeli, kind: given}
+    - {name: katira tanaduni, tongue: taruzeli, kind: given}
+    - {name: ellamuna balinuni, tongue: taruzeli, kind: given}
+    - {name: nirabu balinuni, tongue: taruzeli, kind: given}
+    - {name: abarash rusakuni, tongue: taruzeli, kind: given}
+    - {name: lushar rusakuni, tongue: taruzeli, kind: given}
+    - {name: jiraman rusakuni, tongue: taruzeli, kind: given, built: [jiram-, -an, rusak-, -uni]}
+    - {name: danashu kumuni, tongue: taruzeli, kind: given}
+    - name: yushuduya jakuduni
       tongue: taruzeli
       kind: given
       built: [yushud-, -uya, jakud-, -uni]
@@ -7258,53 +7258,53 @@ data:
     - {name: The Prize, tongue: translation}
     - {name: Strait Fortress, tongue: translation}
     - {name: Caravan Gate, tongue: translation}
-    - {name: Zabuzun, tongue: taruzeli, kind: place, built: [zabuz-, -un]}
+    - {name: zabuzun, tongue: taruzeli, kind: place, built: [zabuz-, -un]}
     - {name: Painted Harbor, tongue: translation}
     - {name: Design Yards, tongue: translation}
     - {name: House of Factors, tongue: translation}
-    - {name: Zatturel, tongue: taruzeli, kind: place, built: [zattur-, -el]}
-    - {name: Jiramun, tongue: taruzeli, kind: place, built: [jiram-, -un]}
-    - {name: Nibura Visizuni, tongue: taruzeli, kind: given, built: [nibur-, -a, visiz-, -uni]}
-    - {name: Helaruya Rasuni, tongue: taruzeli, kind: given, built: [helar-, -uya, rasun-, -i]}
-    - {name: Pazasu Rasuni, tongue: taruzeli, kind: given, built: [pazas-, -u, rasun-, -i]}
-    - {name: Razzina Padduni, tongue: taruzeli, kind: given}
-    - {name: Nazzuna Tarshuni, tongue: taruzeli, kind: given}
-    - {name: Zilmar Ezzinu, tongue: taruzeli, kind: given}
-    - {name: Taruzelian, tongue: taruzeli}
-    - {name: Qaturum, tongue: taruzeli, built: [qatur-, -um], gloss: the one that stops}
+    - {name: zatturel, tongue: taruzeli, kind: place, built: [zattur-, -el]}
+    - {name: jiramun, tongue: taruzeli, kind: place, built: [jiram-, -un]}
+    - {name: nibura visizuni, tongue: taruzeli, kind: given, built: [nibur-, -a, visiz-, -uni]}
+    - {name: helaruya rasuni, tongue: taruzeli, kind: given, built: [helar-, -uya, rasun-, -i]}
+    - {name: pazasu rasuni, tongue: taruzeli, kind: given, built: [pazas-, -u, rasun-, -i]}
+    - {name: razzina padduni, tongue: taruzeli, kind: given}
+    - {name: nazzuna tarshuni, tongue: taruzeli, kind: given}
+    - {name: zilmar ezzinu, tongue: taruzeli, kind: given}
+    - {name: taruzelian, tongue: taruzeli}
+    - {name: qaturum, tongue: taruzeli, built: [qatur-, -um], gloss: the one that stops}
     - {name: The Hull-Gripper, tongue: translation}
-    - {name: Ólvenia, tongue: other:vylari}
-    - {name: Brazemas, tongue: other:vylari}
-    - {name: Pozeras, tongue: other:vylari}
-    - {name: Sélmoros, tongue: other:elavendri}
-    - {name: Therkos, tongue: other:vylari}
-    - {name: Helionis, tongue: other:helonic}
+    - {name: ólvenia, tongue: other:vylari}
+    - {name: brazemas, tongue: other:vylari}
+    - {name: pozeras, tongue: other:vylari}
+    - {name: sélmoros, tongue: other:elavendri}
+    - {name: therkos, tongue: other:vylari}
+    - {name: helionis, tongue: other:helonic}
     - {name: khelathi, tongue: other:khelathi}
     - {name: bazhrámish, tongue: other}
-    - {name: Lumizel, tongue: taruzeli, built: [lumiz-, -el], gloss: the soft ground}
-    - {name: Belginun, tongue: taruzeli, built: [belgin-, -un], gloss: where the boats put out}
-    - {name: Kusadun, tongue: taruzeli, built: [kusad-, -un], gloss: where they carry}
-    - {name: Dalurel, tongue: taruzeli, built: [dalur-, -el], gloss: the low ground}
-    - {name: Salimel, tongue: taruzeli, built: [salim-, -el], gloss: the white ground}
-    - {name: Hamirel, tongue: taruzeli, built: [hamir-, -el], gloss: the warm ground}
-    - {name: Lamuzel, tongue: taruzeli, built: [lamuz-, -el], gloss: the ground of contentment}
-    - {name: Ramuzun, tongue: taruzeli, built: [ramuz-, -un], gloss: where it is loud}
-    - {name: Sufilun, tongue: taruzeli, built: [sufil-, -un], gloss: where the fragrance is made}
-    - {name: Namurel, tongue: taruzeli, built: [namur-, -el], gloss: the ground of rest}
-    - {name: Lamizun, tongue: taruzeli, built: [lamiz-, -un], gloss: where it is blue}
-    - {name: Qadilar, tongue: taruzeli, built: [qadil-, -ar], gloss: where the rough is kept}
-    - {name: Palurar, tongue: taruzeli, built: [palur-, -ar], gloss: where the food is kept}
-    - {name: Hadirun, tongue: taruzeli, built: [hadir-, -un], gloss: where one goes through}
-    - {name: Khidizel, tongue: taruzeli, built: [khidiz-, -el], gloss: the little ground}
-    - {name: Barular, tongue: taruzeli, built: [barul-, -ar], gloss: where the red is kept}
-    - {name: Neshikel, tongue: taruzeli, built: [neshik-, -el], gloss: the ground in sight}
-    - {name: Lulumar, tongue: taruzeli, built: [lulum-, -ar], gloss: where the smooth is kept}
-    - {name: Sazilun, tongue: taruzeli, built: [sazil-, -un], gloss: where it is cool}
-    - {name: Numarun, tongue: taruzeli, built: [numar-, -un], gloss: where they value}
-    - {name: Yashilel, tongue: taruzeli, built: [yashil-, -el], gloss: the green ground}
-    - {name: Tasirun, tongue: taruzeli, built: [tasir-, -un], gloss: where it is salted}
-    - {name: Bibudun, tongue: taruzeli, built: [bibud-, -un], gloss: where it is large}
-    - {name: Pazasar, tongue: taruzeli, built: [pazas-, -ar], gloss: where the lookout is kept}
+    - {name: lumizel, tongue: taruzeli, built: [lumiz-, -el], gloss: the soft ground}
+    - {name: belginun, tongue: taruzeli, built: [belgin-, -un], gloss: where the boats put out}
+    - {name: kusadun, tongue: taruzeli, built: [kusad-, -un], gloss: where they carry}
+    - {name: dalurel, tongue: taruzeli, built: [dalur-, -el], gloss: the low ground}
+    - {name: salimel, tongue: taruzeli, built: [salim-, -el], gloss: the white ground}
+    - {name: hamirel, tongue: taruzeli, built: [hamir-, -el], gloss: the warm ground}
+    - {name: lamuzel, tongue: taruzeli, built: [lamuz-, -el], gloss: the ground of contentment}
+    - {name: ramuzun, tongue: taruzeli, built: [ramuz-, -un], gloss: where it is loud}
+    - {name: sufilun, tongue: taruzeli, built: [sufil-, -un], gloss: where the fragrance is made}
+    - {name: namurel, tongue: taruzeli, built: [namur-, -el], gloss: the ground of rest}
+    - {name: lamizun, tongue: taruzeli, built: [lamiz-, -un], gloss: where it is blue}
+    - {name: qadilar, tongue: taruzeli, built: [qadil-, -ar], gloss: where the rough is kept}
+    - {name: palurar, tongue: taruzeli, built: [palur-, -ar], gloss: where the food is kept}
+    - {name: hadirun, tongue: taruzeli, built: [hadir-, -un], gloss: where one goes through}
+    - {name: khidizel, tongue: taruzeli, built: [khidiz-, -el], gloss: the little ground}
+    - {name: barular, tongue: taruzeli, built: [barul-, -ar], gloss: where the red is kept}
+    - {name: neshikel, tongue: taruzeli, built: [neshik-, -el], gloss: the ground in sight}
+    - {name: lulumar, tongue: taruzeli, built: [lulum-, -ar], gloss: where the smooth is kept}
+    - {name: sazilun, tongue: taruzeli, built: [sazil-, -un], gloss: where it is cool}
+    - {name: numarun, tongue: taruzeli, built: [numar-, -un], gloss: where they value}
+    - {name: yashilel, tongue: taruzeli, built: [yashil-, -el], gloss: the green ground}
+    - {name: tasirun, tongue: taruzeli, built: [tasir-, -un], gloss: where it is salted}
+    - {name: bibudun, tongue: taruzeli, built: [bibud-, -un], gloss: where it is large}
+    - {name: pazasar, tongue: taruzeli, built: [pazas-, -ar], gloss: where the lookout is kept}
   retired:
     - {form: Tamavar, instead: Besikar, why: one letter from an Earth word}
     - {form: Kethara, instead: Yamuzel, why: an Earth word}

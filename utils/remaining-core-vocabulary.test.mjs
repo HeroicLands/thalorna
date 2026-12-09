@@ -493,6 +493,30 @@ function withCaselessNames(fm, current, file) {
             row.built = row.built.map((piece) => (forms.has(piece) ? piece.toLowerCase() : piece));
     return copy;
 }
+/** The name lists in lowercase, their patterns and metadata as written. */
+const lowerNames = (value) =>
+    typeof value === "string" ? value.toLowerCase()
+    : Array.isArray(value) ? value.map(lowerNames)
+    : value && typeof value === "object" ?
+        Object.fromEntries(
+            Object.entries(value).map(([key, item]) => [
+                key,
+                key === "pattern" || key === "metadata" ? item : lowerNames(item),
+            ]),
+        )
+    :   value;
+// The one-case Merazan encoding writes Taruzeli's Roman spelling in lowercase:
+// the baseline's name lists and every register name but a translation compare
+// in lowercase.
+function withRomanCase(fm, file) {
+    if (file !== notePath("skill-taruzelilng")) return fm;
+    const copy = structuredClone(fm);
+    copy.data.names = lowerNames(copy.data.names);
+    for (const row of copy.data.register ?? [])
+        if (row?.tongue !== "translation" && typeof row?.name === "string")
+            row.name = row.name.toLowerCase();
+    return copy;
+}
 const ordinary = new Set(
     WORD_CLASS_BASES.filter((item) => item.glossary).map((item) => item.token),
 );
@@ -585,7 +609,7 @@ test("original language entries, metadata and prose are retained", () => {
         const before = withGuidePairSpellings({ file, ...read(file, fromBaseline(file)) });
         before.body = splitFrontmatter(before.raw).body;
         const after = read(file);
-        before.fm = withCaselessNames(before.fm, after.fm, file);
+        before.fm = withRomanCase(withCaselessNames(before.fm, after.fm, file), file);
         const oldWords = before.fm.data.words;
         const newWords = after.fm.data.words;
 
