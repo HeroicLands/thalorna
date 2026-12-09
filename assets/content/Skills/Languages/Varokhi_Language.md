@@ -134,6 +134,7 @@ data:
         - "Garulf"
         - "Grimbán"
         - "Grimhár"
+        - "Grimhelm"
         - "Grimrik"
         - "Harmund"
         - "Harskald"
@@ -5359,6 +5360,7 @@ data:
       kind: given
       built: [thorn-, -il]
       gloss: the younger of the thorn
+    - {name: Grimhelm, tongue: varokhi, kind: given, built: [grim-, -helm], gloss: the fierce helm}
   retired:
     - {form: Wíthar, instead: Wíthgar, why: "an Earth word, a man's name"}
     - {form: Aelwyth, instead: Eilwìth, why: respelled to Pronouncing Thalorna}
@@ -5670,7 +5672,7 @@ The particle `vird` is a word and no element is spelled the same way, so a sente
 
 ## Male Given Names
 
-Armund, Arnmund, Arnrád, Athalrik, Athalwin, Balthgar, Balthrith, Balthulf, Brunjár, Brunjulf, Dagbán, Dagrith, Domrik, Domvith, Domwin, Dorghár, Dorgulf, Druthrik, Druthulf, Edrarith, Edrigar, Ermarik, Ermulf, Erthmund, Erthran, Erthrik, Erthulf, Falkwin, Frithgár, Frithrád, Frodgar, Frodhelm, Frodrik, Garbán, Garstein, Garulf, Grimbán, Grimhár, Grimrik, Harmund, Harskald, Harulf, Hildrik, Hildwin, Hrodar, Hrodmund, Mahnrád, Mahnulf, Othgar, Othwin, Radwin, Rikmund, Skaldár, Skaldwin, Skathrik, Skathulf, Sundgar, Sundrith, Sundrik, Thalmund, Thalrith, Thalwin, Theodbán, Theodhár, Theodmund, Thornak, Thornil, Thornulf, Thragrim, Thrastein, Thrawald, Vandarik, Vandhelm, Vethar, Vethgar, Wíthgar, Vithmund, Vithskorn, Vristmund, Vristulf, Waldarik, Waldhár, Waldulf, Wítharik, Wulfbán, Wulfrád, Wulfstein
+Armund, Arnmund, Arnrád, Athalrik, Athalwin, Balthgar, Balthrith, Balthulf, Brunjár, Brunjulf, Dagbán, Dagrith, Domrik, Domvith, Domwin, Dorghár, Dorgulf, Druthrik, Druthulf, Edrarith, Edrigar, Ermarik, Ermulf, Erthmund, Erthran, Erthrik, Erthulf, Falkwin, Frithgár, Frithrád, Frodgar, Frodhelm, Frodrik, Garbán, Garstein, Garulf, Grimbán, Grimhár, Grimhelm, Grimrik, Harmund, Harskald, Harulf, Hildrik, Hildwin, Hrodar, Hrodmund, Mahnrád, Mahnulf, Othgar, Othwin, Radwin, Rikmund, Skaldár, Skaldwin, Skathrik, Skathulf, Sundgar, Sundrith, Sundrik, Thalmund, Thalrith, Thalwin, Theodbán, Theodhár, Theodmund, Thornak, Thornil, Thornulf, Thragrim, Thrastein, Thrawald, Vandarik, Vandhelm, Vethar, Vethgar, Wíthgar, Vithmund, Vithskorn, Vristmund, Vristulf, Waldarik, Waldhár, Waldulf, Wítharik, Wulfbán, Wulfrád, Wulfstein
 
 ## Female Given Names
 
