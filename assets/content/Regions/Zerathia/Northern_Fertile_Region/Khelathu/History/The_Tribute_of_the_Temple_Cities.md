@@ -3,7 +3,7 @@ shortcode: templetrib
 name: {full: The Tribute of the Temple-Cities}
 type: lore
 subType: history
-description: "About 1800 to 1825 ST (311 to 286 BF) the sun-house sent an army and an embassy across the South Marches to make the eastern temple-cities of Okharis pay tribute to the Gar-Au; a chain of forts on wells was built for the road, and within a generation the tribute stopped and the forts were abandoned."
+description: "About 1800 to 1825 ST (311 to 286 BF) the sun-house sent an army and an embassy across the South Marches to make the eastern temple-cities of Okharis pay tribute to the Gar-Au; a chain of forts on wells was built for the road and abandoned within a generation. The Khelathi record says the temple-cities paid for that generation; the temple-cities remember what they gave as the guest-price of a long road."
 tags: [history, khelathu]
 data:
   culture: khelathiclt
@@ -20,13 +20,13 @@ data:
         - place-sthmrchsrgn
         - place-nrthrnfrtlrgn
       summary: >-
-        In the years of the sun-house the court sends an army and an embassy west through the South Marches to make the eastern temple-cities of Okharis tributary to the Gar-Au. A chain of forts, each on a well, is built across the dry country for the tribute road. Within a generation the tribute stops coming and the forts are abandoned.
+        In the years of the sun-house the court sends an army and an embassy west through the South Marches to make the eastern temple-cities of Okharis tributary to the Gar-Au. A chain of forts, each on a well, is built across the dry country for the tribute road. The Khelathi record says the temple-cities paid the Gar-Au's due for a generation; the temple-cities remember what they gave as the guest-price of a long road. Within a generation the forts are abandoned.
       standing: attested
       where:
         locus: [place-sthmrchsrgn]
         reach:
           - place: place-okharisrgn
-            how: the eastern temple-cities receive the embassy and pay for a time
+            how: the eastern temple-cities receive the embassy
             knowledge: named
           - place: place-khuqetzalu
             how: the forts of the tribute road are left standing and empty

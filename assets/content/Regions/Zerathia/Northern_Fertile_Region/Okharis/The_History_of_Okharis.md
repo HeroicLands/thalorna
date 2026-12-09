@@ -16,7 +16,7 @@ data:
       depth: region
       sources: [lore-templetrib, affiliation-empireakhlth, affiliation-okharis, place-sthmrchsrgn]
       summary: >-
-        In the years of the sun-house of Magu-Thelqen the Khelathi court sends an army and an embassy across the South Marches to make the eastern temple-cities of Okharis pay tribute to the Gar-Au, digs wells and builds a chain of forts for the road, and abandons the whole when the house closes. Okharis never becomes a tributary.
+        In the years of the sun-house of Magu-Thelqen the Khelathi court sends an army and an embassy across the South Marches to make the eastern temple-cities of Okharis pay tribute to the Gar-Au, digs wells and builds a chain of forts for the road, and abandons the whole when the house closes. The Khelathi record says the temple-cities paid the Gar-Au's due for a generation; what the Khelathi book as tribute, the temple-cities remember as the guest-price of a long road.
       standing: attested
       where:
         locus: [place-sthmrchsrgn]
