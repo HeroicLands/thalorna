@@ -136,6 +136,17 @@ ORDER BY name.full COLLATE NOCASE
 
 ## Ways In
 
+Six kinds of party find work in the empire, and each carries a grievance the capital shares.
+
+| Party concept                       | What binds it to the present                                   |
+| ----------------------------------- | -------------------------------------------------------------- |
+| Discharged veterans                 | Pensions the pay-halls cannot meet in full                     |
+| Grain-convoy guards                 | A river that runs low while the city's bread runs thin         |
+| Retainers of a house in debt        | An old ruler, no adopted heir and lenders at the door          |
+| Provincial envoys                   | Provinces that answer the capital slowly                       |
+| Hired escorts of a claimant         | A Guard whose donative every claimant must find the silver for |
+| Agents of a Salkalon shipping house | Trade across the strait with the empire's old province         |
+
 A party can arrive by sea at Delalara, by grain ship up the Vilaris, over the Kervaron passes, or down the old paved roads from provinces the empire no longer holds. A Vilérian character might be a veteran newly discharged a citizen, a _Lusel_ whose family bought a commission he never wanted, a _therman_ of the Order sent to a provincial chapter, a scribe whose fine hand has drawn the wrong patron, or a resident whose waiver ends with a master's death. At the first gate, court, or dinner, three questions place a character in the empire: **Are you a citizen? Whom do you serve? Whose guest are you?**
 
 Campaigns start well from the forms. A patron needs a client to stand beside him in court. A household's waiver is about to lapse, and its servants must find a new master or leave the city. A child in a market town has shown talent nobody reported. A _Hundar Maldor_ wants proof that his examination was rigged. A grain convoy is late and the Circles are turning ugly.
@@ -146,6 +157,16 @@ Campaigns start well from the forms. A patron needs a client to stand beside him
 
 :::secret {title="How the ways in fit together"}
 **For the GM:** These ways in are written as scenarios. [[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]{.show} is the campaign frame for a season in Orzara, and it gathers the capital's three: [[scenario-sndbnthcrst|The Sand Beneath the Crust]]{.show} for the late grain convoy and the granaries, [[scenario-hlfwrdshrt|Half a Ward Short]]{.show} for a pension paid short on the Circles, and [[scenario-prmsndcoin|The Promise and the Coin]]{.show} for the Guard's donative. Each province and the holy kingdom has its own: [[scenario-rdtsrks|The Road to Soraks]]{.show} in Alessa, [[scenario-rtbfrwddng|The Rite Before the Wedding]]{.show} in Hilen, [[scenario-lttrnbdypnd|The Letter Nobody Opened]]{.show} in Moktur, [[scenario-hllsndrfrtrs|The Hulls Under the Fortress]]{.show} from Salkalon across the strait, and [[scenario-bxsldkngsrng|A Box Sealed with the King's Ring]]{.show} in Nartun.
+
+| Party concept                       | Where it starts                                                                                                          |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| Discharged veterans                 | [[scenario-hlfwrdshrt\|Half a Ward Short]]{.show}                                                                        |
+| Grain-convoy guards                 | [[scenario-sndbnthcrst\|The Sand Beneath the Crust]]{.show}                                                              |
+| Retainers of a house in debt        | [[scenario-qrtrdyoldrgn\|The Quarter Day of an Old Reign]]{.show}                                                        |
+| Provincial envoys                   | [[scenario-rtbfrwddng\|The Rite Before the Wedding]]{.show} or [[scenario-lttrnbdypnd\|The Letter Nobody Opened]]{.show} |
+| Hired escorts of a claimant         | [[scenario-prmsndcoin\|The Promise and the Coin]]{.show}                                                                 |
+| Agents of a Salkalon shipping house | [[scenario-hllsndrfrtrs\|The Hulls Under the Fortress]]{.show}                                                           |
+
 :::
 
 ## Where to Read Next

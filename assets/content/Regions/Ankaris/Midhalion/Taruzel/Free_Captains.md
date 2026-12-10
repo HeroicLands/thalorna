@@ -75,7 +75,7 @@ During the war the captains of the flotilla stored their prize cargoes in the bo
 
 ## The Banker
 
-The Free Captains borrow, as every Taruzelian captain does. Their lender is [Yazila Ilammuni]{.name data-type="being/npc"}, who keeps a factor's counting-room in [[place-pashinar|Pashinar]], above the ferry quays where the caravan goods cross from the mainland. Her husband's house fitted out three hulls of the flotilla at its own cost and was ruined when the Compact called the loans it had taken to do it, and she lends the Captains money against their next takings at a rate no guild lender would offer an outlaw. She sells their cargoes to the caravan factors, and her ledger is the nearest thing the Free Captains have to a treasury.
+The Free Captains borrow, as every Taruzelian captain does. Their lender is [[being-yzlilmn|Yazila Ilammuni]], who keeps a factor's counting-room in [[place-pashinar|Pashinar]], above the ferry quays where the caravan goods cross from the mainland. Her husband's house fitted out three hulls of the flotilla at its own cost and was ruined when the Compact called the loans it had taken to do it, and she lends the Captains money against their next takings at a rate no guild lender would offer an outlaw. She sells their cargoes to the caravan factors, and her ledger is the nearest thing the Free Captains have to a treasury.
 
 ## Relations
 

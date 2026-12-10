@@ -3,7 +3,7 @@ shortcode: taruzelrgn
 name: {full: Taruzel Region}
 type: place
 subType: region
-description: The Taruzelian archipelago in the eastern Vilérian Sea, off the coast of the Kingdom of Amradad—five merchant city-states of the Confederation of Taruzelian States, their islands of harbors, hills and scrub, and the channels between them.
+description: "A revolution won at sea and sold by its financiers: the Taruzelian archipelago in the eastern Vilérian Sea, off the coast of the Kingdom of Amradad—five merchant city-states of the Confederation of Taruzelian States, their islands of harbors, hills and scrub, and the channels between them."
 tags: [region]
 data:
   demonym: null
@@ -27,7 +27,7 @@ data:
   culture: taruzelianclt
   government: cnfdrtntrzlnstts
 
-# terran_analog: ""
+# terran_analog: "A revolution won at sea and sold by its financiers: the independence wars of the 1780s, with their unpaid veterans and creditor republics, set in the guild-run harbors of the Dutch trading cities and the Phoenician and Levantine city-states. Departs: the war is won by a pilot-led ram fleet on charted shoals, not by a frigate navy; the buyers are the guild boards and the Auric Compact, not a national bank; the freed colony has five rival city-states instead of one capital; and the tribal hill country fights on the veterans' side."
 ---
 
 > The pilot comes aboard where the strait narrows under the walls of [[place-yamuzel2|Yamuzel]], a gray-bearded man in a salt-stiff coat who smells of tar and strong coffee. He takes the steering oar without asking, reads the water ahead—pale green over sand, dark blue where the channel runs—and points his chin at the islands off the bow. "My name is [Nadumar]{.name data-type="being/npc"}, and twelve years ago I took a fishing boat with a ram spiked to her bow into the shoals out there and watched an emperor's squadron break up on the sand. Everything you buy in Taruzel was paid for that week. Remember who paid for it, and remember who collects."

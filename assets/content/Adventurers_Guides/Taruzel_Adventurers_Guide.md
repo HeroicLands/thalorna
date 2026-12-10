@@ -135,6 +135,15 @@ ORDER BY name.full COLLATE NOCASE
 
 ## Ways In
 
+Four kinds of party find work on the islands, and each carries a grievance the coast shares.
+
+| Party concept             | What binds it to the present                           |
+| ------------------------- | ------------------------------------------------------ |
+| Clerks of a banking house | Council seats and credit passing from house to house   |
+| Veterans of the Shoals    | Plots promised, a purse of silver paid, nobody to lead |
+| A Free Captain's freemen  | Prize money the war never paid                         |
+| Strait watchers           | The empire's war-port across the narrows               |
+
 A party can arrive on a merchant ship at Besikar, cross the strait from Amradad with a caravan, or come aboard a Khelathi trader bound for the islands. A Taruzelian character might be a captain's mate whose captain owes the Compact, a scribe of the Academy of the Tides with charts a guild wants, a veteran's daughter who keeps her father's broadsheet, or a tribesman come down from the hills to collect what the cities promised. At the first quay, ask three questions: **Whose credit are you trading on? Which guild's flag do you sail under? Which side were you on at the Shoals?**
 
 Campaigns start well from a debt. A house calls in a loan from a captain who cannot pay, and the party is hired to collect, to hide him, or to sail his last cargo. A guild needs a witness moved quietly between two cities whose laws disagree about what she saw. A Free Captain offers a fair price for a manifest the Corsair League would kill to keep. A Vilérian agent wants something from the [[place-grandcnclhall|Grand Council Hall]] and will pay in coin no Taruzelian changer will touch.
@@ -145,6 +154,14 @@ Campaigns start well from a debt. A house calls in a loan from a captain who can
 
 :::secret {title="How the ways in fit together"}
 **For the GM:** These ways in are written as scenarios. [[scenario-mnthbfrrvw|The Month Before the Review]]{.show} is the campaign frame for the month before the Fleet Review, and it gathers four: [[scenario-lstbtnrrws|The Last Boat Through the Narrows]]{.show} for the Review and the rising, [[scenario-frmnspttn|The Freeman's Petition]]{.show} for a Free Captain's claim carried into the Grand Council Hall, [[scenario-clsdroll|The Closed Roll]]{.show} for the Qizikuni's letters and the treasury's audit, and [[scenario-hllsndrfrtrs|The Hulls Under the Fortress]]{.show} for the strait seen from the Vilérian side. Across the strait, [[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]{.show} is the frame in the capital of the empire Taruzel left.
+
+| Party concept             | Where it starts                                                   |
+| ------------------------- | ----------------------------------------------------------------- |
+| Clerks of a banking house | [[scenario-clsdroll\|The Closed Roll]]{.show}                     |
+| Veterans of the Shoals    | [[scenario-lstbtnrrws\|The Last Boat Through the Narrows]]{.show} |
+| A Free Captain's freemen  | [[scenario-frmnspttn\|The Freeman's Petition]]{.show}             |
+| Strait watchers           | [[scenario-hllsndrfrtrs\|The Hulls Under the Fortress]]{.show}    |
+
 :::
 
 ## Where to Read Next
