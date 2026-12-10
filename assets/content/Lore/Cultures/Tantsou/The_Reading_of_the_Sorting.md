@@ -196,11 +196,11 @@ Every twenty-seven years the record of heaven is closed./
 Nine years rising: new records open./
 Nine years in balance: the bureaus have no debit./
 Nine years falling. The records are old. The officials are old./
-The two hundred and fifty-eighth, the twentieth year,/
+The two hundred and fifty-fifth, the twenty-first year,/
 the year of the Golden Dragon, in the falling nine./
 The Tanchei does not hide it. The wall has the record./
-Seven years remain. The first year comes, and the record opens./
-Two hundred and fifty-eight times it has opened./
+Six years remain. The first year comes, and the record opens./
+Two hundred and fifty-five times it has opened./
 Heaven says nothing. Heaven sets ranks. The ranked come.
 
 [The hall:]{.speaker}/
