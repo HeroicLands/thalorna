@@ -3,7 +3,7 @@ shortcode: elvtribute
 name: {full: The Tribute of Élavendre, en: [The Treaty of Valdun]}
 type: lore
 subType: history
-description: "From about 166 to 171 AF a Vilérian legion struck into the hills of Áuldalon and was harried into the forest margin, a cohort was lost, and Queen Réidane treated at Valdun: Élavendre kept its laws and its line and paid a yearly tribute in silver, and a Vilérian felzos took a house at Péravel."
+description: "From about 86 to 91 AF a Vilérian legion struck into the hills of Áuldalon and was harried into the forest margin, a cohort was lost, and Queen Réidane treated at Valdun: Élavendre kept its laws and its line and paid a yearly tribute in silver, and a Vilérian felzos took a house at Péravel."
 tags: [history]
 data:
   culture: elavendriclt
@@ -22,7 +22,7 @@ data:
         - place-valdun
         - place-beravel
       summary: >-
-        From the lowlands the legions have taken, a legion strikes north-west into the hills of Áuldalon. The hill levy and the Áelendan war-bands give it no battle; they harry it toward the forest margin, where a cohort that follows a path is not seen again. Queen Réidane of the house of Orethan treats at Valdun. Élavendre keeps its laws, its customs and its line, and pays a yearly tribute in silver, and a Vilérian felzos takes a house at Péravel. The Thordimalon comes in by the felzos's door, and the University of Péravel is chartered about 230.
+        From the lowlands the legions have taken, a legion strikes north-west into the hills of Áuldalon. The hill levy and the Áelendan war-bands give it no battle; they harry it toward the forest margin, where a cohort that follows a path is not seen again. Queen Réidane of the house of Orethan treats at Valdun. Élavendre keeps its laws, its customs and its line, and pays a yearly tribute in silver, and a Vilérian felzos takes a house at Péravel. The Thordimalon comes in by the felzos's door, and the University of Péravel is chartered about 150.
       standing: attested
       names:
         - {name: the Tribute of Élavendre, by: affiliation-vylarinmpr}
@@ -82,7 +82,7 @@ The Tribute of Élavendre is marked by imperial milestones on the road out of [[
 
 ## The March
 
-The legions had taken the lowlands of [[place-tarvenirgn|Tarvénia]] and held [[place-leonrik|Lyenrik]] as an occupied march by the middle of the second century ([[lore-lowlandstaken|The Lowlands Taken]]). From there a legion struck north-west into the eastern hills of Áuldalon, on the road a column would take to the [[place-ellive|Éllive]] basin. It was a march of some three hundred miles.
+The legions had taken the lowlands of [[place-tarvenirgn|Tarvénia]] and held [[place-leonrik|Lyenrik]] as an occupied march by the latter half of the first century ([[lore-lowlandstaken|The Lowlands Taken]]). From there a legion struck north-west into the eastern hills of Áuldalon, on the road a column would take to the [[place-ellive|Éllive]] basin. It was a march of some three hundred miles.
 
 The hill levy and the Áelendan war-bands gave the legion no battle. The legion found a country of ditched steadings and empty ground, and the levy took a wagon here and a picket there and fell back. The war-bands came down out of the mountains behind it and out of the forest ahead of it, and drew the column into the forest margin. A cohort that followed a path into the woods was not seen again.
 
@@ -96,7 +96,7 @@ The road the legion had marched became the tribute's road. Silver went east alon
 
 ## The Felzos's House
 
-The Empire's _felzos_ took a house at Péravel and lived in it. The [[affiliation-ordoarcanis|Thordimalon]] (the Arcane Order) came in by the _felzos_'s door: first clerks, then lecturers, then a school. The [[affiliation-univperavel|University of Péravel]] was chartered about 230 AF, and the _felzos_'s house became its oldest court.
+The Empire's _felzos_ took a house at Péravel and lived in it. The [[affiliation-ordoarcanis|Thordimalon]] (the Arcane Order) came in by the _felzos_'s door: first clerks, then lecturers, then a school. The [[affiliation-univperavel|University of Péravel]] was chartered about 150 AF, and the _felzos_'s house became its oldest court.
 
 The Áelendan have never forgiven the door. Order expeditions have taken artifacts from the sacred sites for as long as the Order has been permitted into the kingdom, and the Áelendan count the permission, and not any single theft, as the offense.
 

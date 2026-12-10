@@ -27,7 +27,7 @@ data:
 
 ## History {#history}
 
-The kings of Dúnavarre built Kelivren as a hunting lodge and a fort against the hill country, and the first king to hold a tournament there gave it the name it keeps. When the crown was set aside about 490 AF the Synod granted the house to the Order, which made it a commandery and kept the tournament ([[lore-dunavarresynod|The Mages Take Dúnavarre]]). Since about 694 the war on the [[affiliation-saelvri|Seilvri]] has been mustered here, and the valleys above the village are the first the Order took from them ([[lore-saelvricrusade|The Seilvri Crusade]]).
+The kings of Dúnavarre built Kelivren as a hunting lodge and a fort against the hill country, and the first king to hold a tournament there gave it the name it keeps. When the crown was set aside about 410 AF the Synod granted the house to the Order, which made it a commandery and kept the tournament ([[lore-dunavarresynod|The Mages Take Dúnavarre]]). Since about 614 the war on the [[affiliation-saelvri|Seilvri]] has been mustered here, and the valleys above the village are the first the Order took from them ([[lore-saelvricrusade|The Seilvri Crusade]]).
 
 ## Current Situation {#present}
 

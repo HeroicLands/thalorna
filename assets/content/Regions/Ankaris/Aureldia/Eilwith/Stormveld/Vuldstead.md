@@ -39,7 +39,7 @@ The jarl rules from his hall and keeps his own moot. The men of the forest-edge 
 
 ## The Present {#present}
 
-Vrithorv Marvidrok has sworn two pacts in two years. The first, in 718, with the jarl of [[place-drasknes|Drasknes]], took five hundred cattle and thirty captives from a forest tribe, and the tribe's answer fell on the High Jarl's steadings in the Nordfells rather than on Vuldstead's. The second, in the autumn of 719, with the High Jarl himself, closed the northern inlets to the free coasters and turned the jarl of Drasknes against them both. Vrithorv keeps his steadings armed for the tribe's next answer, and Anthorv Rultharuk has asked him how long the district must stand to arms for cattle the hall has already eaten.
+Vrithorv Marvidrok has sworn two pacts in two years. The first, in 638, with the jarl of [[place-drasknes|Drasknes]], took five hundred cattle and thirty captives from a forest tribe, and the tribe's answer fell on the High Jarl's steadings in the Nordfells rather than on Vuldstead's. The second, in the autumn of 639, with the High Jarl himself, closed the northern inlets to the free coasters and turned the jarl of Drasknes against them both. Vrithorv keeps his steadings armed for the tribe's next answer, and Anthorv Rultharuk has asked him how long the district must stand to arms for cattle the hall has already eaten.
 
 ## Where a Party Lodges {#lodging}
 

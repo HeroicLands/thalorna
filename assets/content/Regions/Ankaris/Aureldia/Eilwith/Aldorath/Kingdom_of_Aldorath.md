@@ -232,7 +232,7 @@ sohl: {system: {commonSkills: [aelwthlng, elvndrlng]}}
 
 ## Overview {#overview}
 
-The Kingdom of Aldorath is the heartland kingdom of [[place-eilwith|Eilwìth]], occupying the fertile lowlands and gentle hills east of the great central lake, [[place-eilissa|Lake Eilìssa]]. Aldorath is the most storied of the island's realms—a feudal monarchy of knights and castles, ancient oaths and courtly intrigue, where the boundary between history and legend is hopelessly blurred. The king rules from a lakeside fortress, advised by a council of barons whose families have held their lands since the earliest human settlement; the first of its kings, [Drethar of Kings-hollow]{.name data-type="being/npc"}, was one of them, crowned by his peers about 120 AF ([[lore-kingshlwcrwn|the Crowning at Kings-hollow]]). The kingdom holds the land of the [[place-aldorathrgn|Aldorath Region]]: the lake's eastern shore and the country east of it to the sea, under the Aiòrnfells, while the western shore is upland that no realm holds.
+The Kingdom of Aldorath is the heartland kingdom of [[place-eilwith|Eilwìth]], occupying the fertile lowlands and gentle hills east of the great central lake, [[place-eilissa|Lake Eilìssa]]. Aldorath is the most storied of the island's realms—a feudal monarchy of knights and castles, ancient oaths and courtly intrigue, where the boundary between history and legend is hopelessly blurred. The king rules from a lakeside fortress, advised by a council of barons whose families have held their lands since the earliest human settlement; the first of its kings, [Drethar of Kings-hollow]{.name data-type="being/npc"}, was one of them, crowned by his peers about 40 AF ([[lore-kingshlwcrwn|the Crowning at Kings-hollow]]). The kingdom holds the land of the [[place-aldorathrgn|Aldorath Region]]: the lake's eastern shore and the country east of it to the sea, under the Aiòrnfells, while the western shore is upland that no realm holds.
 
 Its king is [[being-aldrikdrthng|Aldrik Drething]], of Drethar's line, and he reigns from [[place-dunmere|Dùnmir]]. The tension that defines the kingdom's present is the one it was founded on: the crown was the barons' gift, and the king wants to settle who follows him before the barons can give it again.
 
@@ -268,7 +268,7 @@ Forester
 
 ## Current Situation {#present}
 
-Aldrik Drething was crowned at Kings-hollow in 711 AF and has reigned since. He is a soldier king whose quarrel is with his own council.
+Aldrik Drething was crowned at Kings-hollow in 631 AF and has reigned since. He is a soldier king whose quarrel is with his own council.
 
 - **The heir.** The king has asked the council of barons to accept his nine-year-old son at Kings-hollow as king-to-be, while the king lives. No king of Aldorath has been accepted before his father's burial, and Godwald Storli holds the council against it: the crown is the barons' to give at each vacancy. The council sits at Dùnmir at midsummer, and the king is buying voices among the barons of the Aldorveil with royal forest and marriages.
 - **Midwinter.** The king has kept the last three midwinter feasts at Dùnmir rather than at Kings-hollow, and the Steward has stood at the hall door in his place when the tenants sang [[lore-kingswassail|the Wassail]]. The barons count each absence as a slight to the gift.
@@ -322,7 +322,7 @@ Kingdom of Aldorath uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ar
 
 ## History {#history}
 
-The eastern barons crowned Drethar of Kings-hollow about 120 AF because they wanted a war-leader against the forest and a judge for their quarrels, and they crowned a man whose land they could ride across in a day ([[lore-kingshlwcrwn|the Crowning at Kings-hollow]]). In the reign of [Tenral]{.name data-type="being/npc"} the court moved to the lakeside at Dùnmir, and the kings kept the hall, the chapel and the graves at Kings-hollow. [Réncaris]{.name data-type="being/npc"}, a king of the third century, led the crown's first campaign against the Grukar, and a dozen more have followed it, each declared a success. Since the Nordmen took the Stormplein in 660 AF the passes over the Sùndòrfells have been the kingdom's frontier with [[affiliation-jrldmstrmvld|Stormveld]].
+The eastern barons crowned Drethar of Kings-hollow about 40 AF because they wanted a war-leader against the forest and a judge for their quarrels, and they crowned a man whose land they could ride across in a day ([[lore-kingshlwcrwn|the Crowning at Kings-hollow]]). In the reign of [Tenral]{.name data-type="being/npc"} the court moved to the lakeside at Dùnmir, and the kings kept the hall, the chapel and the graves at Kings-hollow. [Réncaris]{.name data-type="being/npc"}, a king of the second century, led the crown's first campaign against the Grukar, and a dozen more have followed it, each declared a success. Since the Nordmen took the Stormplein in 580 AF the passes over the Sùndòrfells have been the kingdom's frontier with [[affiliation-jrldmstrmvld|Stormveld]].
 
 ## Relations {#relations}
 

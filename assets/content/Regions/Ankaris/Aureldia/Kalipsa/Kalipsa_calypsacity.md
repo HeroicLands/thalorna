@@ -37,7 +37,7 @@ The Harbormaster's customs officers board every hull before it berths. They take
 
 ## Politics {#present}
 
-The city is counting hulls. [[being-hrundthrsk|Hrundselda Thraskumak]]'s term as Harbormaster ends at the spring sitting of 720, and the Council's voices at the election follow the tonnage census taken that spring. [[being-knilthtvrn|Knilthorv Tvarnidrok]] of [[affiliation-hsetvarnidrok|Tvarnidrok]], the head of the old houses, has the voices on last year's roll. [[being-kubasornrd|Kubasor Norodari]] of [[affiliation-hsenorodari|the Norodari]] has bought and ordered hulls all winter to take them away. Three Norodari hulls lost in the autumn fog are before [[place-sealawhall|the Sea-Law Hall]], and if [[affiliation-bondsyndcts|the Bond Syndicates]] do not pay for them the Norodari come to the census short.
+The city is counting hulls. [[being-hrundthrsk|Hrundselda Thraskumak]]'s term as Harbormaster ends at the spring sitting of 640, and the Council's voices at the election follow the tonnage census taken that spring. [[being-knilthtvrn|Knilthorv Tvarnidrok]] of [[affiliation-hsetvarnidrok|Tvarnidrok]], the head of the old houses, has the voices on last year's roll. [[being-kubasornrd|Kubasor Norodari]] of [[affiliation-hsenorodari|the Norodari]] has bought and ordered hulls all winter to take them away. Three Norodari hulls lost in the autumn fog are before [[place-sealawhall|the Sea-Law Hall]], and if [[affiliation-bondsyndcts|the Bond Syndicates]] do not pay for them the Norodari come to the census short.
 
 Every house on the quay has taken a side. The yards of [[affiliation-hsethraskumak|Thraskumak]], the Harbormaster's own house, are building two of the Norodari hulls, and the old houses say so in the taverns as well as the Council. The tonnage levy has risen three years running, and both candidates promise to lower it.
 
@@ -83,7 +83,7 @@ The inns of the quay take captains and factors and charge by the night. The lodg
 
 The [[place-oldmole|Old Mole]]'s stones are the oldest thing in the city, and the city's tradition says refugees from a forgotten Helionite colony laid them. The Nordmen fishers and traders who settled the harbor gave the old city its tongue and its oldest houses. Under the [[affiliation-vylarinmpr|Vilérian Empire]] the city took the guild charter of [[affiliation-tevran|the Tevran Maldor]], paid its dues and kept its Council.
 
-About 470 AF a Harbormaster who would not give up the office brought on a civil war among the houses, fought in the harbor and the streets of the old city ([[lore-calypsacivilwar|The Civil War of Kalipsa]]). The houses that won it gave the Harbormaster a single term and built the Sea-Law Hall. When [[lore-southrnfleets|the Southern Fleets]] of the Nordmen came south between 519 and 530, the houses hung the harbor chain, raised the Lantern's tower and built the navy on the tonnage levy, and the fleets that burned Élavendre's north shore passed the island by. Since [[lore-crownssettle|the Settlement of the Crowns]] the city has paid tax to nobody. The marriages of [Hlurthann II]{.name data-type="being/npc"} of [[affiliation-kingdomlgn|Malagna]] into the old houses in the early seventh century opened the northern trade, and the city has stayed out of every Nordmen dynastic quarrel for three centuries.
+About 390 AF a Harbormaster who would not give up the office brought on a civil war among the houses, fought in the harbor and the streets of the old city ([[lore-calypsacivilwar|The Civil War of Kalipsa]]). The houses that won it gave the Harbormaster a single term and built the Sea-Law Hall. When [[lore-southrnfleets|the Southern Fleets]] of the Nordmen came south between 439 and 450, the houses hung the harbor chain, raised the Lantern's tower and built the navy on the tonnage levy, and the fleets that burned Élavendre's north shore passed the island by. Since [[lore-crownssettle|the Settlement of the Crowns]] the city has paid tax to nobody. The marriages of [Hlurthann II]{.name data-type="being/npc"} of [[affiliation-kingdomlgn|Malagna]] into the old houses in the early sixth century opened the northern trade, and the city has stayed out of every Nordmen dynastic quarrel for three centuries.
 
 ## Hooks {#hooks}
 
@@ -114,5 +114,5 @@ About 470 AF a Harbormaster who would not give up the office brought on a civil 
 [[scenario-oldmoleface|Before the Stone Is Covered]]{.show}
 : a scenario: a carving laid bare below the harbor stonework, to be copied before the repairs bury it
 
-[[scenario-sprngsttng|The Spring Sitting of 720]]{.show}
+[[scenario-sprngsttng|The Spring Sitting of 640]]{.show}
 : a scenario set here

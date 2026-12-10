@@ -47,7 +47,7 @@ The island and its waters are governed by the [[affiliation-calypsa|city-state o
 
 ## Current Situation {#present}
 
-Kalipsa is rich, armed and anxious about money. The tonnage levy that pays for the navy has risen three years running, and the houses that pay most of it are the houses that want it lowest. The present Harbormaster, [[being-hrundthrsk|Hrundselda Thraskumak]], has held it, and her term ends at the spring sitting of 720.
+Kalipsa is rich, armed and anxious about money. The tonnage levy that pays for the navy has risen three years running, and the houses that pay most of it are the houses that want it lowest. The present Harbormaster, [[being-hrundthrsk|Hrundselda Thraskumak]], has held it, and her term ends at the spring sitting of 640.
 
 The election that follows is the island's quarrel. [[being-knilthtvrn|Knilthorv Tvarnidrok]], head of the oldest house on the Council, means to succeed her. [[being-kubasornrd|Kubasor Norodari]], whose house has risen in a decade on the fur trade through [[place-sarmelis|Sarmelis]], means to stop him. The two are counting the same hulls: the Council's voices follow the tonnage census taken each spring, and three of the Norodari hulls went down on the Kalipsa Run in the autumn fogs. Whether the [[affiliation-bondsyndcts|Bond Syndicates]] pay for them, and whether Norodari can buy their replacements before the census, is before the arbitrators of the Sea-Law Hall.
 
@@ -75,7 +75,7 @@ The faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] are the island's
 
 ## History {#history}
 
-The Old Mole's stones are the oldest thing on the island, and nobody can date them. The Nordmen fishers and traders who settled the harbor gave the old city its tongue, and the oldest houses count their lines from them. Under the [[affiliation-vylarinmpr|Vilérian Empire]] the port took the guild charter of [[affiliation-tevran|the Tevran Maldor]] and paid its dues, and kept its own Council. A [[lore-calypsacivilwar|civil war among the houses]] about 470 AF gave the Harbormaster a single term. The houses built their navy on the tonnage levy in the years of [[lore-southrnfleets|the Southern Fleets]], and since [[lore-crownssettle|the Settlement of the Crowns]] the island has paid tax to nobody. The city-state's note tells the history at length.
+The Old Mole's stones are the oldest thing on the island, and nobody can date them. The Nordmen fishers and traders who settled the harbor gave the old city its tongue, and the oldest houses count their lines from them. Under the [[affiliation-vylarinmpr|Vilérian Empire]] the port took the guild charter of [[affiliation-tevran|the Tevran Maldor]] and paid its dues, and kept its own Council. A [[lore-calypsacivilwar|civil war among the houses]] about 390 AF gave the Harbormaster a single term. The houses built their navy on the tonnage levy in the years of [[lore-southrnfleets|the Southern Fleets]], and since [[lore-crownssettle|the Settlement of the Crowns]] the island has paid tax to nobody. The city-state's note tells the history at length.
 
 ## Hooks {#hooks}
 
@@ -102,5 +102,5 @@ The Old Mole's stones are the oldest thing on the island, and nobody can date th
 [[lore-hstryaureldia|The History of Aureldia]]
 : the island's past within the history of the five lands
 
-[[scenario-sprngsttng|The Spring Sitting of 720]]{.show}
+[[scenario-sprngsttng|The Spring Sitting of 640]]{.show}
 : a scenario set here

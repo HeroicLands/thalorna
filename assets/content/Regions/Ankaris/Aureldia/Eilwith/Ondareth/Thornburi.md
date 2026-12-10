@@ -70,7 +70,7 @@ The First Senator, [[being-harwingrymr|Harwin Greimor]], holds the chair for one
 
 ## History {#history}
 
-[Tralkar]{.name data-type="being/npc"}, the last king of the western coast, kept his castle on the rock until the coast's levies under [Zalmen]{.name data-type="being/npc"} threw it down about 440 AF, and the captains who had paid for the rising raised the Senate house below it ([[lore-ondarethfall|the Fall of the Last King of Ondareth]]). The city has been the republic's seat since.
+[Tralkar]{.name data-type="being/npc"}, the last king of the western coast, kept his castle on the rock until the coast's levies under [Zalmen]{.name data-type="being/npc"} threw it down about 360 AF, and the captains who had paid for the rising raised the Senate house below it ([[lore-ondarethfall|the Fall of the Last King of Ondareth]]). The city has been the republic's seat since.
 
 ## See Also {#see-also}
 

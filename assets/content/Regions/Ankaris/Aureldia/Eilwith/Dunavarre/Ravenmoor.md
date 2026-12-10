@@ -36,7 +36,7 @@ Reivònmuur keeps one of the island's five [[affiliation-panepistmm|Epistémion]
 The Synod **requires every vessel crossing between the mainland and Eilwìth to put in at Reivònmuur
 first**: inbound before it may proceed to any other port on the island, outbound before it may leave for
 the mainland. There are no exceptions worth the name, and the requirement applies to Ondarethan,
-Aldorathi and Stormveld shipping exactly as it applies to foreigners. The Synod instituted the call in 660 AF, the year the Nordmen took the north of the island ([[lore-stormveldtkn|the Taking of Stormveld]]), in the name of a coast that had just been invaded.
+Aldorathi and Stormveld shipping exactly as it applies to foreigners. The Synod instituted the call in 580 AF, the year the Nordmen took the north of the island ([[lore-stormveldtkn|the Taking of Stormveld]]), in the name of a coast that had just been invaded.
 
 The Synod's officers inspect cargo and manifests as customs officials anywhere would, looking for
 prohibited goods in both directions. That much is unremarkable and, on the whole, welcome: Eilwìth's
@@ -115,7 +115,7 @@ what may cross. Of all the ways Eilwìth is kept insular, this is the only delib
 
 ## History {#history}
 
-Reivònmuur was the seat of the kings of Dúnavarre, and their mage advisors kept their chantry beside the hall. Over three reigns the advisors took the kings' offices one by one, and when the last king was set aside about 490 AF the Synod went on governing from the same hall, with his chair kept empty at the head of the room ([[lore-dunavarresynod|The Mages Take Dúnavarre]]). The Synod made Reivònmuur the island's compulsory port of call in 660, and the war on the Seilvri has been ordered from its hall since about 694.
+Reivònmuur was the seat of the kings of Dúnavarre, and their mage advisors kept their chantry beside the hall. Over three reigns the advisors took the kings' offices one by one, and when the last king was set aside about 410 AF the Synod went on governing from the same hall, with his chair kept empty at the head of the room ([[lore-dunavarresynod|The Mages Take Dúnavarre]]). The Synod made Reivònmuur the island's compulsory port of call in 580, and the war on the Seilvri has been ordered from its hall since about 614.
 
 ## See Also {#see-also}
 

@@ -58,7 +58,7 @@ Head
 
 ## The House Now {#the-house-now}
 
-Kubasor Norodari heads the house, and he took its seat on the Council when its tonnage first passed the census floor. He means to deny the Harbormaster's office to [[affiliation-hsetvarnidrok|Tvarnidrok]] at the election of 720, and the newer houses follow him because a Tvarnidrok Harbormaster would hold the levy on the old houses' terms. The house keeps a counting-room at Sarmelis behind the outer quay and another on Kalipsa's lower quay, and its factors buy at both.
+Kubasor Norodari heads the house, and he took its seat on the Council when its tonnage first passed the census floor. He means to deny the Harbormaster's office to [[affiliation-hsetvarnidrok|Tvarnidrok]] at the election of 640, and the newer houses follow him because a Tvarnidrok Harbormaster would hold the levy on the old houses' terms. The house keeps a counting-room at Sarmelis behind the outer quay and another on Kalipsa's lower quay, and its factors buy at both.
 
 ## Holdings {#holdings}
 

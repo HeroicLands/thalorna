@@ -23,7 +23,7 @@ data:
 
 It is the country of [[affiliation-kelgar|the Kelgar]], about twenty-two thousand people in some forty clans. Their stone circle stands in the largest glen, a day's walk from the plain. The lowland name is Stormveld's, for the forest at the plain's edge; the Kelgar call it by the names of its glens.
 
-The glens nearest the plain have been raided and burned since the jarls' pact of 718, and the clans that held them have taken their herds west into the deeper forest.
+The glens nearest the plain have been raided and burned since the jarls' pact of 638, and the clans that held them have taken their herds west into the deeper forest.
 
 The Kelgar are riders and raiders before they are anything else. Their wealth is the herds they drive into the forest glens each summer and back to the sheltered valleys each winter, and they win as many cattle from their enemies as they breed. Gronkel is a winter valley in the deeper forest, where a clan of the emptied glens has driven its herds. Senlob is a clan's winter valley below the largest glen, and its herds pass through that glen's ring of standing stones on the drive up each summer. Rodgel is a summer camp on the high pastures toward the Bradhar country, where Kelgar herds graze ground the Bradhar call theirs.
 

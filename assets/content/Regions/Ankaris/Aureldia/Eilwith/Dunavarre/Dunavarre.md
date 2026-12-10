@@ -50,11 +50,11 @@ The [[affiliation-dunavarsynod|Synod]] at Reivònmuur holds the whole land and g
 : The deep forest on the edge of Seirasto, the last country of the Seilvri, and the war's front.
 
 [[place-hushwood|The Hùshwùd]]
-: The blood-field in the western forest where the Order killed several thousand Seilvri about 703 AF, forbidden by the Synod.
+: The blood-field in the western forest where the Order killed several thousand Seilvri about 623 AF, forbidden by the Synod.
 
 ## Current Situation {#present}
 
-Dúnavarre is at peace everywhere but its western estates, where the Order makes war on the Seilvri and [[affiliation-durrask|the Durrask]] raid out of the Thornwold. Since about 694 AF the Order of the Just Blade has made the Synod's war on the Seilvri, and it is winning ([[lore-saelvricrusade|The Seilvri Crusade]]). Each spring the Order's knights ride the tournament at Kelivren, and each summer the Knight-Captain of the West, [[being-merraddovvrn|Sir Merrad Dovavren]], leads them up the valley and cuts the road a few miles deeper into Teilvari. The valleys the Order has taken are granted to estates, whose stewards hold the Seilvri who came out under the Order's terms as unfree tenants.
+Dúnavarre is at peace everywhere but its western estates, where the Order makes war on the Seilvri and [[affiliation-durrask|the Durrask]] raid out of the Thornwold. Since about 614 AF the Order of the Just Blade has made the Synod's war on the Seilvri, and it is winning ([[lore-saelvricrusade|The Seilvri Crusade]]). Each spring the Order's knights ride the tournament at Kelivren, and each summer the Knight-Captain of the West, [[being-merraddovvrn|Sir Merrad Dovavren]], leads them up the valley and cuts the road a few miles deeper into Teilvari. The valleys the Order has taken are granted to estates, whose stewards hold the Seilvri who came out under the Order's terms as unfree tenants.
 
 The realm honors the Order as its chivalry: its knights keep the roads safe and the law even, and the island's other courts measure their own knighthood against it. On the western estates and in Reimauth's taverns many of the same people call the war a murder, and the tenants of the forest edge trade with the Seilvri and are hanged for it when the Order learns of it. The Order's chaplain preaches the war as the light of [[lore-ardavondty|Árdavon]] carried to a people outside every law.
 

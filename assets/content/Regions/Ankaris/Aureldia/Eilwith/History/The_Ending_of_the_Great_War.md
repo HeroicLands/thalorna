@@ -75,7 +75,7 @@ The works of [[lore-jointcrown|the Joint Crown]] stood on that ground and had no
 ## What It Left {#what-it-left}
 
 - **The bounds of [[place-vardanreach|Vardanriich]].** An eighth of the island, kept by the one hold that never claimed to rule it.
-- **A friendship of thousands of years.** The Vardain's standing with Vorgald, which lasts until [[lore-stormveldtkn|the Taking of Stormveld]] by the Nordmen in 660 AF.
+- **A friendship of thousands of years.** The Vardain's standing with Vorgald, which lasts until [[lore-stormveldtkn|the Taking of Stormveld]] by the Nordmen in 580 AF.
 - **Every Eilwìthan realm's ground.** Land that came to the humans because the elder races stopped, and not because anyone gave it.
 - **An unwritten ending.** The Khazari archive records the war and its end in the same entry, and the entry is two lines long.
 

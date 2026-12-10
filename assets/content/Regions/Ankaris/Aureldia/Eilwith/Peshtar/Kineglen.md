@@ -3,7 +3,7 @@ shortcode: kineglen
 name: {full: Kain-glen}
 type: place
 subType: site
-description: "The Kelgar glen nearest the Stormplein, emptied by the jarls' raid of 718, where a young Grukar nest has taken the deserted byres and raids Vuldstead's forest edge."
+description: "The Kelgar glen nearest the Stormplein, emptied by the jarls' raid of 638, where a young Grukar nest has taken the deserted byres and raids Vuldstead's forest edge."
 tags: [lair, forest, frontier]
 data:
   demonym: null
@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-**Kain-glen** is the easternmost glen of [[place-stormwood|the Stormwùd]], the one nearest the grain land of [[place-stormplain|the Stormplein]] and the forest-edge steadings of [[place-vuldstead|Vuldstead]]. Its lowland name is the cattle glen. A [[affiliation-kelgar|Kelgar]] clan kept its herds there until the jarls' raid of 718, and a young [[lore-grukaraelwyth|Grukar]] nest holds it now.
+**Kain-glen** is the easternmost glen of [[place-stormwood|the Stormwùd]], the one nearest the grain land of [[place-stormplain|the Stormplein]] and the forest-edge steadings of [[place-vuldstead|Vuldstead]]. Its lowland name is the cattle glen. A [[affiliation-kelgar|Kelgar]] clan kept its herds there until the jarls' raid of 638, and a young [[lore-grukaraelwyth|Grukar]] nest holds it now.
 
 ## Who Holds It {#who-holds-it}
 
@@ -23,9 +23,9 @@ The nest holds the glen, its grazing, and the forest edge below it. It lives in 
 
 ## Layers {#history}
 
-The glen was Kelgar grazing from the time the [[lore-pelwarpepl|Pelwar]] came to the island. In the summer of 718 the jarls of Vuldstead and [[place-drasknes|Drasknes]] raided it under their pact, took the herds and thirty of the clan's people, and burned the shielings. The clan drove what was left of its herds west into the deeper forest, and the glen stood empty.
+The glen was Kelgar grazing from the time the [[lore-pelwarpepl|Pelwar]] came to the island. In the summer of 638 the jarls of Vuldstead and [[place-drasknes|Drasknes]] raided it under their pact, took the herds and thirty of the clan's people, and burned the shielings. The clan drove what was left of its herds west into the deeper forest, and the glen stood empty.
 
-In 719 a faction broke from the nest at Heizòlbreik, on a ridge deeper in the Stormwùd, with a reserve spawner stolen from the chamber door, and ran east until the reserve woke fertile in the empty glen. The new nest dug in behind the byres. It is the youngest on the island.
+In 639 a faction broke from the nest at Heizòlbreik, on a ridge deeper in the Stormwùd, with a reserve spawner stolen from the chamber door, and ran east until the reserve woke fertile in the empty glen. The new nest dug in behind the byres. It is the youngest on the island.
 
 ## What Is There Now {#present}
 

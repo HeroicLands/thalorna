@@ -23,7 +23,7 @@ The nest holds the crag and the narrows, and everything that crosses them is its
 
 ## Layers {#history}
 
-The path was a Vardain path before the Nordmen took the plain, and the Khazari kept watch over it from the heights. When [[affiliation-jrldmstrmvld|Stormveld]] took the plain in 660 AF the runaways began, and the path filled with people traveling light, alone and in the dark. The nest at the crag is older than that, but the runaways have made it rich. The smugglers have lost ponies at the narrows for as long as they have run goods over the pass, and they cross it by day and in numbers.
+The path was a Vardain path before the Nordmen took the plain, and the Khazari kept watch over it from the heights. When [[affiliation-jrldmstrmvld|Stormveld]] took the plain in 580 AF the runaways began, and the path filled with people traveling light, alone and in the dark. The nest at the crag is older than that, but the runaways have made it rich. The smugglers have lost ponies at the narrows for as long as they have run goods over the pass, and they cross it by day and in numbers.
 
 ## What Is There Now {#present}
 

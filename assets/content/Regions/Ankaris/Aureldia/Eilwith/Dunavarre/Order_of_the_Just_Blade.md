@@ -57,7 +57,7 @@ The **Order of the Just Blade** is a knightly order of the [[affiliation-ardavon
 
 Dúnavarre honors it above every other body in the realm, the Synod included. Its knights keep the roads, ride escort for anyone the law protects, sit beside Árdavon's priests when a temple court hears a case of arms, and are held to their oath in public. The island's other courts measure their chivalry against it. Its commandery is at [[place-kelivren|Kelivren]], where it holds the [[lore-kelivrentrny|Royal Kelivren Tournament of Chivalry]] every spring.
 
-It is also the instrument of the Synod's war on the [[affiliation-saelvri|Seilvri]], which it has waged since about 694 AF ([[lore-saelvricrusade|The Seilvri Crusade]]).
+It is also the instrument of the Synod's war on the [[affiliation-saelvri|Seilvri]], which it has waged since about 614 AF ([[lore-saelvricrusade|The Seilvri Crusade]]).
 
 ## Membership {#membership}
 

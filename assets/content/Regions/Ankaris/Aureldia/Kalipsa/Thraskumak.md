@@ -58,7 +58,7 @@ Head
 
 ## The House Now {#the-house-now}
 
-Hrundselda Thraskumak heads the house and holds the Harbormaster's office to the spring sitting of 720. The house belongs to neither of the Council's parties: it builds for the old houses and the new alike, and it builds the navy's hulls at the price the tonnage levy pays. Every Councilor owes the yards money or a hull, and the house is careful never to say so.
+Hrundselda Thraskumak heads the house and holds the Harbormaster's office to the spring sitting of 640. The house belongs to neither of the Council's parties: it builds for the old houses and the new alike, and it builds the navy's hulls at the price the tonnage levy pays. Every Councilor owes the yards money or a hull, and the house is careful never to say so.
 
 ## Holdings {#holdings}
 

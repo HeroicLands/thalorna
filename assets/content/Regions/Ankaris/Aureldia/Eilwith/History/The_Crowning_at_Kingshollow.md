@@ -3,7 +3,7 @@ shortcode: kingshlwcrwn
 name: {full: The Crowning at Kings-hollow, en: [The First Crowning of Aldorath]}
 type: lore
 subType: history
-description: "About 120 AF the eastern barons of Eilwìth accepted Drethar of Kings-hollow, one of their own, as king; the kings of Aldorath are crowned in the same chapel and buried in the same ground."
+description: "About 40 AF the eastern barons of Eilwìth accepted Drethar of Kings-hollow, one of their own, as king; the kings of Aldorath are crowned in the same chapel and buried in the same ground."
 tags: [history]
 data:
   culture: aelwythanclt
@@ -36,7 +36,7 @@ data:
         - whether Drethar was the first king the barons crowned, or only the first they remember
 ---
 
-The Crowning at Kings-hollow began a tradition kept by the kings of the [[affiliation-kngdmldrth|Kingdom of Aldorath]]: they are crowned in a chapel at [[place-kingsholow|Kings-hollow]], a small town in a sheltered fold of the eastern country, because the first of them was a baron whose hall stood beside it. [Drethar of Kings-hollow]{.name data-type="being/npc"} was crowned there about 120 AF, and the line he began has never taken a crown anywhere else.
+The Crowning at Kings-hollow began a tradition kept by the kings of the [[affiliation-kngdmldrth|Kingdom of Aldorath]]: they are crowned in a chapel at [[place-kingsholow|Kings-hollow]], a small town in a sheltered fold of the eastern country, because the first of them was a baron whose hall stood beside it. [Drethar of Kings-hollow]{.name data-type="being/npc"} was crowned there about 40 AF, and the line he began has never taken a crown anywhere else.
 
 ## A King Chosen From Among Them
 
@@ -48,7 +48,7 @@ The arrangement shaped the crown that followed. A king of Aldorath rules with th
 
 - **The hall, the chapel and the royal graves.** Kept in repair for six centuries by successive kings. The court moved to [[place-dunmere|Dùnmir]] generations later, in the reign of [Tenral]{.name data-type="being/npc"}, and no king has given up the hall, the midwinter feast or the burial ground behind it.
 - **The royal forest.** The wood above the town, hunted by the kings under forest law, and the grievance of the tenants beside it who may not cut the timber.
-- **The first formal campaign.** [Réncaris]{.name data-type="being/npc"}, a king of the third century, led the first campaign the crown mounted against the Grukar. It was declared a success, as each of the dozen that followed it was.
+- **The first formal campaign.** [Réncaris]{.name data-type="being/npc"}, a king of the second century, led the first campaign the crown mounted against the Grukar. It was declared a success, as each of the dozen that followed it was.
 - **The barons' memory.** Aldorath's lords keep a record in which the crown is a gift of theirs.
 
 ## See Also {#see-also}

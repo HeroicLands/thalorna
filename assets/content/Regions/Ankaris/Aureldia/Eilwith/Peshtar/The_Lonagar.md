@@ -92,13 +92,13 @@ sohl: {system: {commonSkills: [peshtarilng]}}
 
 **The Lonagar** (_loh-NAH-gar_) are the smallest of [[lore-peshtarclans|the Peshtar's three tribes]], about seventeen thousand people in some twenty-five clans on [[place-nordmoor|the Nordmuur]], the open moor and cliff coast of the [[place-pshtrwldrns|Peshtar Wilderness]]'s north and north-west. They are a forest people: each clan lives in a wooded fold that runs down through the moor to an inlet. They herd sheep and black cattle on the moor above, fish the inlets from skin boats, and trade. Their shamans hold [Veirael]{.name data-type="lore/deity"}, the walker in the mist, first of the gods, and read the fog for the boats.
 
-Of the three tribes they deal most with the lowlands, and most peaceably. The coasters of [[affiliation-repblcndrth|Ondareth]] and of the north shore put in at their inlets with salt, iron and cloth and take away wool, hides and salted fish. Since the autumn of 719 the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]]'s ships have closed that water, and the Lonagar have a War-Leader for the first time in a generation.
+Of the three tribes they deal most with the lowlands, and most peaceably. The coasters of [[affiliation-repblcndrth|Ondareth]] and of the north shore put in at their inlets with salt, iron and cloth and take away wool, hides and salted fish. Since the autumn of 639 the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]]'s ships have closed that water, and the Lonagar have a War-Leader for the first time in a generation.
 
 ## How It Is Led {#how-it-is-led}
 
 Each clan is ruled by its **war-chief** and its **shaman**, and a Lonagar war-chief makes the clan's bargains with the coasters as well as leading its fighters. The shamans gather on the headland above the largest inlet, and in war they name a **War-Leader**.
 
-The War-Leader is [[being-sennog|Sennog]], the oldest war-chief of the tribe, named at the midwinter gathering of 719 after the jarls' ships burned his clan's boats on its strand.
+The War-Leader is [[being-sennog|Sennog]], the oldest war-chief of the tribe, named at the midwinter gathering of 639 after the jarls' ships burned his clan's boats on its strand.
 
 ## Range, Wells and Grounds {#range}
 
@@ -114,7 +114,7 @@ The Nordmuur is bog and heather behind a cliff coast, with fog on most of it mos
 
 The Lonagar have fished the northern inlets and grazed the moor since the [[lore-pelwarpepl|Pelwar]] came to the island. They traded with the coasters of the western coast before the republic was raised, and with the north-shore coasters since Stormveld's harbors were built. The trade was small and steady, and the Lonagar kept out of the wars of the other two tribes.
 
-In the autumn of 719 the High Jarl, [[being-ulthorvhrnd|Ulthorv Hrindaruk]], and Vrithorv Marvidrok of Vuldstead swore their pact against the coasters, and within the month their ships took a Thornburi coaster off the Nordfells with the salt the Lonagar had bought for the winter. Before the snow the pact's ships put men ashore at the easternmost inlet and burned Sennog's clan's boats on their strand. The shamans named him War-Leader at midwinter.
+In the autumn of 639 the High Jarl, [[being-ulthorvhrnd|Ulthorv Hrindaruk]], and Vrithorv Marvidrok of Vuldstead swore their pact against the coasters, and within the month their ships took a Thornburi coaster off the Nordfells with the salt the Lonagar had bought for the winter. Before the snow the pact's ships put men ashore at the easternmost inlet and burned Sennog's clan's boats on their strand. The shamans named him War-Leader at midwinter.
 
 ## The Present Pressure {#present}
 

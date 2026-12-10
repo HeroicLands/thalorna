@@ -81,7 +81,7 @@ Master of Works
 : Rimik Tabar-suláth.
 
 Reeve of the Valleys
-: [[being-davrimhssk|Davrim Hessek]] of Vargeit, chosen at the autumn tally of 716.
+: [[being-davrimhssk|Davrim Hessek]] of Vargeit, chosen at the autumn tally of 636.
 
 Tally-Keeper
 : [[being-kessatrrk|Kessa Torrek]] of Hudakal.
@@ -109,9 +109,9 @@ Keeper of the Dead
 
 ## History {#history}
 
-The Khazari cut Vorgald about 3100 BF, before the Fall of Khazartúrn, at the far western end of the city's reach, and taught the people beneath it to farm ([[place-ironfells|The Aiòrnfells]]). From about 1585 BF the hold shared [[lore-jointcrown|the Joint Crown]] of the island with the Senali, until the Senali king was killed at the Three Sisters in 984 BF and the Senali withdrew into the forest. The Khazari finished the war alone, fixed the bounds of [[place-vardanreach|Vardanriich]] for the Vardain, and kept that nation's friendship for more than sixteen centuries ([[lore-endgreatwar|the Ending of the Great War]]).
+The Khazari cut Vorgald about 3100 BF, before the Fall of Khazartúrn, at the far western end of the city's reach, and taught the people beneath it to farm ([[place-ironfells|The Aiòrnfells]]). From about 1585 BF the hold shared [[lore-jointcrown|the Joint Crown]] of the island with the Senali, until the Senali king was killed at the Three Sisters in 984 BF and the Senali withdrew into the forest. The Khazari finished the war alone, fixed the bounds of [[place-vardanreach|Vardanriich]] for the Vardain, and kept that nation's friendship for more than fifteen centuries ([[lore-endgreatwar|the Ending of the Great War]]).
 
-In 660 AF the Nordmen took the plain and enslaved most of the Vardain ([[lore-stormveldtkn|the Taking of Stormveld]]). The hold did not intervene, and has not said why. It admitted those who reached the passes to the valleys beneath it, and has protected them since.
+In 580 AF the Nordmen took the plain and enslaved most of the Vardain ([[lore-stormveldtkn|the Taking of Stormveld]]). The hold did not intervene, and has not said why. It admitted those who reached the passes to the valleys beneath it, and has protected them since.
 
 ## Relations {#relations}
 

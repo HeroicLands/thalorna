@@ -3,7 +3,7 @@ shortcode: bradhar
 name: {full: The Bradhar, en: [Bradhar]}
 type: affiliation
 subType: polity
-description: "The horse-breeding tribe of the Haiwùd, the pine highlands of the southern Peshtar Wilderness, which has raided Ondareth's northern frontier for as long as the republic has stood and burned two of the legion's watch-burgs north of Kaermauth in the autumn of 719."
+description: "The horse-breeding tribe of the Haiwùd, the pine highlands of the southern Peshtar Wilderness, which has raided Ondareth's northern frontier for as long as the republic has stood and burned two of the legion's watch-burgs north of Kaermauth in the autumn of 639."
 tags: [tribe]
 data:
   culture: bradharclt
@@ -58,7 +58,7 @@ data:
       holder: "Its river clan"
       population: {actual: 450}
       market: local
-      notes: "Cattle glen. A river clan's glen where the cattle winter, whose lower end the legion's patrols burned in the summer of 719."
+      notes: "Cattle glen. A river clan's glen where the cattle winter, whose lower end the legion's patrols burned in the summer of 639."
     - settlement: Skelros
       polity: affiliation-bradhar
       location: place-highwood
@@ -98,7 +98,7 @@ Their country comes down to the frontier of the [[affiliation-repblcndrth|Republ
 
 Each clan is ruled by its **war-chief** and its **shaman**. When a war comes, the shamans meet at the tribe's stone circle and name a **War-Leader** from among the war-chiefs, and the clans that agree follow. A clan that does not agree goes home, and the Bradhar have rarely gone to war with every clan behind them.
 
-The War-Leader is [[being-taskain|Taskain]], war-chief of a hill clan of the high moor, named at the autumn gathering of 719 after she burned the legion's watch-burgs. The clans of the river glens nearest Kaermauth, which trade at the forest edge, have not sent their fighters to her.
+The War-Leader is [[being-taskain|Taskain]], war-chief of a hill clan of the high moor, named at the autumn gathering of 639 after she burned the legion's watch-burgs. The clans of the river glens nearest Kaermauth, which trade at the forest edge, have not sent their fighters to her.
 
 ## Range, Wells and Grounds {#range}
 
@@ -116,7 +116,7 @@ The Haiwùd is granite and pine, cut by cold rivers in steep glens, with open mo
 
 The Bradhar have held the Haiwùd since the [[lore-pelwarpepl|Pelwar]] came to the island, and they raided the western coast under its kings as they raid it under its Senate. When the republic raised its standing legion at Kaermauth, a generation after the [[lore-ondarethfall|Fall of the Last King]], the raids became a frontier: the legion burned the ground north of the river into a two-mile strip of ash and stumps, and the clans learned to cross it at night.
 
-In the summer of 719 the legion's patrols burned the forest edge a further mile north, across the lower end of a glen where the river clans winter their cattle. In the autumn Taskain's clan and two others crossed the ash, took two watch-burgs at night and killed their crews, and burned them. The shamans named her War-Leader at the autumn gathering.
+In the summer of 639 the legion's patrols burned the forest edge a further mile north, across the lower end of a glen where the river clans winter their cattle. In the autumn Taskain's clan and two others crossed the ash, took two watch-burgs at night and killed their crews, and burned them. The shamans named her War-Leader at the autumn gathering.
 
 ## The Present Pressure {#present}
 

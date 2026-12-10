@@ -160,7 +160,7 @@ They leave the people of Seirasto alone.
 
 Each stead is ruled by its **stead-head**, who keeps its stores and its spears. Each autumn the spears of all the steads meet at the autumn fire on the largest of the hill ramparts, and swear to one **War-Leader** for the year's raiding. A War-Leader whose year went badly is not sworn to again.
 
-The War-Leader is [[being-kadrum|Kadrum]], sworn at the autumn fire of 719 for the third year running, which few War-Leaders reach.
+The War-Leader is [[being-kadrum|Kadrum]], sworn at the autumn fire of 639 for the third year running, which few War-Leaders reach.
 
 The **Gray Heads**, the old of the steads, keep **the count**: every Durrask killed by a lowlander, by name, by stead and by the realm that owes the death. They recite it at the autumn fire, and a death comes off the count only when a death of that realm's people is set against it. The realms answer raids with hangings and burnings, each answer adds to the count, and the count has never stood at nothing.
 
@@ -180,15 +180,15 @@ The Thornwold is gorse and thorn on the ridges, oak in the folds and bog in the 
 
 The Durrask descend from Peshtar clans who went south into the Thornwold, and through them from the [[lore-pelwarpepl|Pelwar]], as nearly every human on the island does, and their steads have stood in the Thornwold since before the kings of Aldorath were crowned at [[place-kingsholow|Kings-hollow]]. The kingdom's southern manors have pressed into the upland's edge ever since, field by field, and the Durrask have answered every field with a raid. The Gray Heads' count goes back further than any of them can recite at one fire, and they recite only the deaths of the last three generations.
 
-Kadrum was first sworn War-Leader at the autumn fire of 717.
+Kadrum was first sworn War-Leader at the autumn fire of 637.
 
 ## The Present Pressure {#present}
 
 Kadrum's spears are raiding all three realms at once.
 
-- **Aldorath: the shore mills.** In the autumn of 719 Kadrum's raiders burned a mill on Aldorath's shore of Lake Eilìssa, a morning's ride from [[place-dunmere|Dùnmir]], and drove off the plow-oxen of three manors. The barons of the shore have asked the king for men, and the king's men are on the Wiindmarch, short already.
+- **Aldorath: the shore mills.** In the autumn of 639 Kadrum's raiders burned a mill on Aldorath's shore of Lake Eilìssa, a morning's ride from [[place-dunmere|Dùnmir]], and drove off the plow-oxen of three manors. The barons of the shore have asked the king for men, and the king's men are on the Wiindmarch, short already.
 - **Dúnavarre: the five hanged men.** Knights of the Order of the Just Blade took five Durrask raiders on a western estate in the summer and hanged them at the roadside. The Gray Heads have entered five deaths against Dúnavarre, and Kadrum's spears have raided the western estates twice this winter.
-- **Ondareth: the mares.** In the summer of 719 the Durrask drove forty brood mares off the southern grazing of [[place-cntrlhghlnds|the Central Highlands]], and the herdsmen who rode after them killed Kadrum's brother at a ford. The Senate's levy has taken the Highlands' young men north to the frontier, and the southern breeders say there is no one left to ride after the next raid.
+- **Ondareth: the mares.** In the summer of 639 the Durrask drove forty brood mares off the southern grazing of [[place-cntrlhghlnds|the Central Highlands]], and the herdsmen who rode after them killed Kadrum's brother at a ford. The Senate's levy has taken the Highlands' young men north to the frontier, and the southern breeders say there is no one left to ride after the next raid.
 
 ## The Gathering Place {#gathering-place}
 

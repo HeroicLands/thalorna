@@ -58,14 +58,14 @@ Head
 
 ## The House Now {#the-house-now}
 
-The head of the house is Knilthorv Tvarnidrok, who sits on the Council and leads the old houses' party there. He means to be Harbormaster at the election of 720, and on last year's census he has the voices to win. The house sails about a dozen hulls of its own and holds shares in as many more, most of them in the Malagnan trade: iron, amber and timber from [[place-gnarthborg|Gnarthborg]], and wine and cloth north in return.
+The head of the house is Knilthorv Tvarnidrok, who sits on the Council and leads the old houses' party there. He means to be Harbormaster at the election of 640, and on last year's census he has the voices to win. The house sails about a dozen hulls of its own and holds shares in as many more, most of them in the Malagnan trade: iron, amber and timber from [[place-gnarthborg|Gnarthborg]], and wine and cloth north in return.
 
 ## Holdings {#holdings}
 
 - **The deep berths** on the inner quay of the Old Mole, which the house has held longer than the Council has kept a census roll.
 - **Its hall** in the old city, and the vineyards and upland grazing below [Hlomfell]{.name data-type="place/feature"} that the South Shore families graze on shares.
 - **The largest share of the book** of [the Syndicate of the Two Ships]{.name data-type="affiliation/venture"}, the eldest of [[affiliation-bondsyndcts|the Bond Syndicates]].
-- **The Malagnan marriage.** [Hlurthann II]{.name data-type="being/npc"} of [[affiliation-kingdomlgn|Malagna]] married one of the crown's daughters into the house in the early seventh century, and Tvarnidrok has had the run of the Gnarthborg yards since.
+- **The Malagnan marriage.** [Hlurthann II]{.name data-type="being/npc"} of [[affiliation-kingdomlgn|Malagna]] married one of the crown's daughters into the house in the early sixth century, and Tvarnidrok has had the run of the Gnarthborg yards since.
 
 ## Quarrels and Debts {#present}
 
@@ -77,7 +77,7 @@ The head of the house is Knilthorv Tvarnidrok, who sits on the Council and leads
 
 ## History as Told {#history}
 
-The house recites its line to the Nordmen who first tied up in Kalipsa's harbor, and it says it was old when the Council first sat. It fought on the winning side of [[lore-calypsacivilwar|the civil war]] of about 470 AF that gave the Harbormaster a single term, and four of its heads have held the office since. Its Malagnan marriage brought it the northern trade, and the house has stayed out of every Nordmen quarrel since with the care of a house that has kin on both sides.
+The house recites its line to the Nordmen who first tied up in Kalipsa's harbor, and it says it was old when the Council first sat. It fought on the winning side of [[lore-calypsacivilwar|the civil war]] of about 390 AF that gave the Harbormaster a single term, and four of its heads have held the office since. Its Malagnan marriage brought it the northern trade, and the house has stayed out of every Nordmen quarrel since with the care of a house that has kin on both sides.
 
 ## Arms {#arms}
 

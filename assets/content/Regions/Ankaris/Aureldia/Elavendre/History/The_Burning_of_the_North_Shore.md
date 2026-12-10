@@ -3,7 +3,7 @@ shortcode: northshorefire
 name: {full: The Burning of the North Shore}
 type: lore
 subType: history
-description: "From 519 to 530 AF the Nordmen fleets burned Lísere's villages and Sarmelis more than once, King Thélmoren swore the crown would make no treaty with them, and in the years after the crown raised stone at the bay's head and the shore's beacons became a chain."
+description: "From 439 to 450 AF the Nordmen fleets burned Lísere's villages and Sarmelis more than once, King Thélmoren swore the crown would make no treaty with them, and in the years after the crown raised stone at the bay's head and the shore's beacons became a chain."
 tags: [history, lisere]
 data:
   culture: elavendriclt
@@ -70,7 +70,7 @@ data:
           note: the crown answers the burning with a wall and a chain of lamps
 ---
 
-The Burning of the North Shore is what the shore means when it says _the burning_: the summers from 519 to 530 AF in which the Nordmen fleets of the [[lore-southrnfleets|Southern Fleets]] came in numbers and stayed to burn. Nordmen had landed on the north shore before them. The earliest landings are older than the stone at [[place-durmelen|Durmelen]], the families whose boats were raided first tell of them, and the beacon chain is what those families built from them.
+The Burning of the North Shore is what the shore means when it says _the burning_: the summers from 439 to 450 AF in which the Nordmen fleets of the [[lore-southrnfleets|Southern Fleets]] came in numbers and stayed to burn. Nordmen had landed on the north shore before them. The earliest landings are older than the stone at [[place-durmelen|Durmelen]], the families whose boats were raided first tell of them, and the beacon chain is what those families built from them.
 
 ## The Summers
 

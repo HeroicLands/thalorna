@@ -54,7 +54,7 @@ The crew of a Thornburi coaster taken off the Nordfells in the autumn is held in
 
 ## History {#history}
 
-The fleets of Nordheim, Norgaad and Vithgard took the Vardain plain in one season in 660 AF ([[lore-stormveldtkn|the Taking of Stormveld]]), and the jarls who took it hold it under a High Jarl they elect among themselves. The Vardain were enslaved where they stood, and the thralls have risen twice; both risings began at Stormveil, and neither reached its second year. [[being-ulthorvhrnd|Ulthorv Hrindaruk]], born on the plain the year after the taking, was elected High Jarl at the Midsomar moot of 709 AF, after an election his men won by holding the moot-field.
+The fleets of Nordheim, Norgaad and Vithgard took the Vardain plain in one season in 580 AF ([[lore-stormveldtkn|the Taking of Stormveld]]), and the jarls who took it hold it under a High Jarl they elect among themselves. The Vardain were enslaved where they stood, and the thralls have risen twice; both risings began at Stormveil, and neither reached its second year. [[being-ulthorvhrnd|Ulthorv Hrindaruk]], born on the plain the year after the taking, was elected High Jarl at the Midsomar moot of 629 AF, after an election his men won by holding the moot-field.
 
 ## See Also {#see-also}
 

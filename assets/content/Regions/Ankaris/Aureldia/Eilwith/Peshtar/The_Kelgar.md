@@ -3,7 +3,7 @@ shortcode: kelgar
 name: {full: The Kelgar, en: [Kelgar]}
 type: affiliation
 subType: polity
-description: "The mounted raiding tribe of the Stormwùd, the eastern forest of the Peshtar Wilderness, raided by two of Stormveld's jarls under their pact of 718 and at war with the Jarldom since they burned the High Jarl's steadings in 719."
+description: "The mounted raiding tribe of the Stormwùd, the eastern forest of the Peshtar Wilderness, raided by two of Stormveld's jarls under their pact of 638 and at war with the Jarldom since they burned the High Jarl's steadings in 639."
 tags: [tribe]
 data:
   culture: kelgarclt
@@ -82,13 +82,13 @@ sohl: {system: {commonSkills: [peshtarilng]}}
 
 **The Kelgar** (_KEL-gar_) are the easternmost of [[lore-peshtarclans|the Peshtar's three tribes]], about twenty-two thousand people in some forty clans in [[place-stormwood|the Stormwùd]], the forest between [[place-stormplain|the Stormplein]] and the western [[place-nordfells|Nordfells]]. They are riders and raiders before they are anything else. Their wealth is the herds they drive into the forest glens each summer and back to the sheltered valleys each winter, and they win as many of those cattle from their enemies as they breed. Their shamans hold [Kalmara]{.name data-type="lore/deity"}, the mother of herds, first of the gods.
 
-They are at war with [[affiliation-jrldmstrmvld|the Jarldom of Stormveld]]. Two of its jarls raided their pastures in 718, and in 719 the Kelgar burned four of the High Jarl's steadings in the Nordfells.
+They are at war with [[affiliation-jrldmstrmvld|the Jarldom of Stormveld]]. Two of its jarls raided their pastures in 638, and in 639 the Kelgar burned four of the High Jarl's steadings in the Nordfells.
 
 ## How It Is Led {#how-it-is-led}
 
 Each clan is ruled by its **war-chief** and its **shaman**. The shamans of the forty clans meet at the tribe's stone circle at the turns of the year, and in war they name one war-chief the **War-Leader** of the Kelgar, whom the other clans follow while the war goes well.
 
-The War-Leader is [[being-bronnakh|Bronnakh]], war-chief of the clan whose glen lay nearest the plain and whose herds the jarls took. The shamans named him at the midsummer gathering of 718, after the raid.
+The War-Leader is [[being-bronnakh|Bronnakh]], war-chief of the clan whose glen lay nearest the plain and whose herds the jarls took. The shamans named him at the midsummer gathering of 638, after the raid.
 
 ## Range, Wells and Grounds {#range}
 
@@ -96,16 +96,16 @@ The Stormwùd is oak and hazel in the low ground and pine on the ridges, with lo
 
 ## Relations {#relations}
 
-- **[[affiliation-jrldmstrmvld|The Jarldom of Stormveld]].** The enemy. The forest-edge steadings and the Kelgar traded cattle and raided each other's stock from the taking of the plain until the jarls of Vuldstead and [[place-drasknes|Drasknes]] swore their pact against the tribe in 718. Thirty Kelgar taken in that raid are thralls at Vuldstead and Drasknes.
+- **[[affiliation-jrldmstrmvld|The Jarldom of Stormveld]].** The enemy. The forest-edge steadings and the Kelgar traded cattle and raided each other's stock from the taking of the plain until the jarls of Vuldstead and [[place-drasknes|Drasknes]] swore their pact against the tribe in 638. Thirty Kelgar taken in that raid are thralls at Vuldstead and Drasknes.
 - **[[affiliation-bradhar|The Bradhar]].** Rivals for the high pastures between their countries. The Kelgar clans driven west from the plain's edge now graze ground the Bradhar call theirs, and there has been blood over it twice since the raid.
 - **[[lore-grukaraelwyth|The Grukar]].** Fought without pause. The nest at Heizòlbreik raids the herds driven west, and a young nest has taken the emptied glen nearest the plain, [[place-kineglen|Kain-glen]], whose clan wants it back.
 - **[[affiliation-lonagar|The Lonagar]].** Trading partners and nothing more. Kelgar hides and cattle go north to the Lonagar inlets, and Lonagar salt and fish come south.
 
 ## History {#history}
 
-The Kelgar have grazed the Stormwùd glens since the [[lore-pelwarpepl|Pelwar]] came to the island. When the Nordmen took the plain in 660 AF the forest edge became Stormveld's frontier, and for two generations the steadings and the clans raided each other's stock, traded cattle at the forest edge and paid for killings in cattle by an understanding older than any jarl.
+The Kelgar have grazed the Stormwùd glens since the [[lore-pelwarpepl|Pelwar]] came to the island. When the Nordmen took the plain in 580 AF the forest edge became Stormveld's frontier, and for two generations the steadings and the clans raided each other's stock, traded cattle at the forest edge and paid for killings in cattle by an understanding older than any jarl.
 
-In the spring of 718 [[being-vrithorvmrvd|Vrithorv Marvidrok]] of Vuldstead and [[being-draskmilglrv|Draskmil Glarvendik]] of Drasknes swore a pact against the tribe, and that summer their men raided the pastures of the eastern glens together. They took some five hundred cattle and thirty captives. In the spring of 719 Bronnakh led the Kelgar's answer, not at Vuldstead but across the forest into the western Nordfells, and burned four steadings held by the High Jarl's sworn men. At the Midsomar moot the Lawspeaker ruled that the pact bound only its two jarls and that the burned steadings were not on their ground, and the moot awarded the High Jarl nothing.
+In the spring of 638 [[being-vrithorvmrvd|Vrithorv Marvidrok]] of Vuldstead and [[being-draskmilglrv|Draskmil Glarvendik]] of Drasknes swore a pact against the tribe, and that summer their men raided the pastures of the eastern glens together. They took some five hundred cattle and thirty captives. In the spring of 639 Bronnakh led the Kelgar's answer, not at Vuldstead but across the forest into the western Nordfells, and burned four steadings held by the High Jarl's sworn men. At the Midsomar moot the Lawspeaker ruled that the pact bound only its two jarls and that the burned steadings were not on their ground, and the moot awarded the High Jarl nothing.
 
 ## The Present Pressure {#present}
 

@@ -153,7 +153,7 @@ Khazartúrn fell in 2427 BF, when a Senali outlaw wielding [[miscgear-secondvoic
 
 [[lore-jointcrown|The Joint Crown]] began about 1585 BF, a single crown held by a Senali king over an island the Senali and the Khazari managed jointly for six hundred years. The Pelwar reached Eilwìth around 1200 BF, driven off the mainland by [[lore-varkhadcnq|the Varkhad Conquest]]. Two centuries of pressure became the Great War, and in 984 BF the king was killed by the Varkhad among them at [[place-threesisters|the Three Sisters]]. The surviving Senali withdrew into the forest that is now Seirasto and left the Khazari to finish the war alone.
 
-The Nordmen took the plain below in 660 AF ([[lore-stormveldtkn|the Taking of Stormveld]]), and the Khazari admitted the free Vardain of [[place-vardainvalleys|the valleys]] as refugees.
+The Nordmen took the plain below in 580 AF ([[lore-stormveldtkn|the Taking of Stormveld]]), and the Khazari admitted the free Vardain of [[place-vardainvalleys|the valleys]] as refugees.
 
 ## See Also {#see-also}
 

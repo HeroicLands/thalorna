@@ -3,7 +3,7 @@ shortcode: saelvricrusade
 name: {full: The Seilvri Crusade, en: [The Hunting of the Seilvri, The War in the West]}
 type: lore
 subType: history
-description: "Since about 694 AF the Order of the Just Blade has waged the Synod of Dúnavarre's war on the Seilvri, a forest people of the western woods: it took their valleys, killed several thousand of them in the Hùshwùd about 703, and now cuts its road into Teilvari, the last forest they hold."
+description: "Since about 614 AF the Order of the Just Blade has waged the Synod of Dúnavarre's war on the Seilvri, a forest people of the western woods: it took their valleys, killed several thousand of them in the Hùshwùd about 623, and now cuts its road into Teilvari, the last forest they hold."
 tags: [history]
 data:
   culture: aelwythanclt
@@ -21,7 +21,7 @@ data:
         - place-teilvari
         - place-dunavarre
       summary: >-
-        The Synod of Dúnavarre declares the Seilvri, a forest people of the western woods, a danger to the island and sends the Order of the Just Blade against them. Over nine years the Order drives them out of their valleys, and at the turn of the year about 703 it kills several thousand of them, with their children, in the Hùshwùd, the wood of their dead, in three days. The survivors withdraw into Teilvari on the edge of Seirasto, and the Order follows them, cutting a road deeper into the forest every summer. The Synod's stated reason is raiding. The Order holds that it carries the light of Árdavon to a people outside every law and oath.
+        The Synod of Dúnavarre declares the Seilvri, a forest people of the western woods, a danger to the island and sends the Order of the Just Blade against them. Over nine years the Order drives them out of their valleys, and at the turn of the year about 623 it kills several thousand of them, with their children, in the Hùshwùd, the wood of their dead, in three days. The survivors withdraw into Teilvari on the edge of Seirasto, and the Order follows them, cutting a road deeper into the forest every summer. The Synod's stated reason is raiding. The Order holds that it carries the light of Árdavon to a people outside every law and oath.
       standing: attested
       names:
         - {name: the Seilvri Crusade, by: affiliation-justbladeordr}
@@ -71,7 +71,7 @@ The [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]]'s own records call the [[af
 
 ## Nine Years
 
-The Seilvri held the valleys and woods of Dúnavarre's west, with their own speech, their own rites and their own dead. The Synod declared them a danger to the island in about 694 AF, and the Order of the Just Blade took the field. The Knight-Captains drove them out valley by valley, burning steadings and taking the passes, and the Seilvri withdrew toward the oldest of their woods. By the turn of the year about 703 several thousand of them, with their children, were gathered in it, and the Order went in. The killing took three days. The ground is [[place-hushwood|the Hùshwùd]].
+The Seilvri held the valleys and woods of Dúnavarre's west, with their own speech, their own rites and their own dead. The Synod declared them a danger to the island in about 614 AF, and the Order of the Just Blade took the field. The Knight-Captains drove them out valley by valley, burning steadings and taking the passes, and the Seilvri withdrew toward the oldest of their woods. By the turn of the year about 623 several thousand of them, with their children, were gathered in it, and the Order went in. The killing took three days. The ground is [[place-hushwood|the Hùshwùd]].
 
 ## The War in the West
 

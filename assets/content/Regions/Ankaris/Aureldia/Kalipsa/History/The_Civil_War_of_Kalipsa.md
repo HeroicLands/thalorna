@@ -3,7 +3,7 @@ shortcode: calypsacivilwar
 name: {full: The Civil War of Kalipsa}
 type: lore
 subType: history
-description: "About 470 AF a Harbormaster who would not give up the office brought on a civil war among Kalipsa's houses, fought in the harbor and the streets of the old city; the houses that won it limited the Harbormaster to a single term and built the Sea-Law Hall."
+description: "About 390 AF a Harbormaster who would not give up the office brought on a civil war among Kalipsa's houses, fought in the harbor and the streets of the old city; the houses that won it limited the Harbormaster to a single term and built the Sea-Law Hall."
 tags: [history]
 data:
   culture: kalipsanclt
@@ -41,7 +41,7 @@ data:
         - how long the fighting lasted
 ---
 
-In Kalipsa the Harbormaster serves a single three-year term and may not serve the next. The civil war of about 470 AF gave the rule, and it has been honored since without exception.
+In Kalipsa the Harbormaster serves a single three-year term and may not serve the next. The civil war of about 390 AF gave the rule, and it has been honored since without exception.
 
 ## The War
 

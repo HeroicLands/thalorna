@@ -15,10 +15,10 @@ data: {packFolder: eilwith, english: {demonym: "Peshtar", reading: "PESH-tar", p
 ## The Three Tribes
 
 [[affiliation-kelgar|The Kelgar]] (_KEL-gar_)
-: about twenty-two thousand, the mounted raiders and cattle clans of [[place-stormwood|the Stormwùd]] in the east, where the forest meets the grain land of [[affiliation-jrldmstrmvld|Stormveld]]. The jarls raided their pastures in 718, and they burned the High Jarl's steadings in 719.
+: about twenty-two thousand, the mounted raiders and cattle clans of [[place-stormwood|the Stormwùd]] in the east, where the forest meets the grain land of [[affiliation-jrldmstrmvld|Stormveld]]. The jarls raided their pastures in 638, and they burned the High Jarl's steadings in 639.
 
 [[affiliation-bradhar|The Bradhar]] (_BRAH-dhar_)
-: about twenty-four thousand, the horse-breeding clans of [[place-highwood|the Haiwùd]], the pine highlands in the south above [[affiliation-repblcndrth|Ondareth]]'s frontier. They burned the watch-burgs north of [[place-kaermouth|Kaermauth]] in the autumn of 719.
+: about twenty-four thousand, the horse-breeding clans of [[place-highwood|the Haiwùd]], the pine highlands in the south above [[affiliation-repblcndrth|Ondareth]]'s frontier. They burned the watch-burgs north of [[place-kaermouth|Kaermauth]] in the autumn of 639.
 
 [[affiliation-lonagar|The Lonagar]] (_loh-NAH-gar_)
 : about seventeen thousand, the forest clans of the wooded folds of [[place-nordmoor|the Nordmuur]], the cliff coast and moor of the north and north-west, who herd the moor and fish the inlets. They trade with the coasters that put in at their inlets, and Stormveld's ships now close the inlets.

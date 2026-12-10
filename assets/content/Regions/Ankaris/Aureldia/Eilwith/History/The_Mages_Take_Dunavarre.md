@@ -3,7 +3,7 @@ shortcode: dunavarresynod
 name: {full: The Mages Take Dúnavarre, en: [The Setting-Aside of the Crown]}
 type: lore
 subType: history
-description: "Between about 450 and 490 AF the Arcane Order's advisors at Reivònmuur took the offices of Dúnavarre from its kings one by one, until the last king, Yenral, was set aside without a blow and the Synod governed alone."
+description: "Between about 370 and 410 AF the Arcane Order's advisors at Reivònmuur took the offices of Dúnavarre from its kings one by one, until the last king, Yenral, was set aside without a blow and the Synod governed alone."
 tags: [history]
 data:
   culture: aelwythanclt
@@ -20,7 +20,7 @@ data:
         - place-ravenmoor
         - place-dunavarre
       summary: >-
-        Over three reigns the Arcane Order's advisors at Reivònmuur take one office after another from kings who cannot hold them: the treasury, the courts, the harbors, the command of the host. The last king, Yenral, is set aside about 490 without a blow and lives out his life in comfort at Reivònmuur. The Synod governs from then on, with the Order of the Just Blade as its arm.
+        Over three reigns the Arcane Order's advisors at Reivònmuur take one office after another from kings who cannot hold them: the treasury, the courts, the harbors, the command of the host. The last king, Yenral, is set aside about 410 without a blow and lives out his life in comfort at Reivònmuur. The Synod governs from then on, with the Order of the Just Blade as its arm.
       standing: attested
       where:
         locus: [place-ravenmoor]
@@ -51,7 +51,7 @@ data:
         - why the Arcane Order wanted a kingdom here when it already advised every court on the island
 ---
 
-The last king of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] is remembered, in so far as he is remembered, for his chair. [Yenral]{.name data-type="being/npc"} was set aside about 490 AF without a blow and lived out his life in comfort at [[place-ravenmoor|Reivònmuur]]. The chair he sat in at the head of the hall is still there, kept and dusted, and no one has sat in it since.
+The last king of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] is remembered, in so far as he is remembered, for his chair. [Yenral]{.name data-type="being/npc"} was set aside about 410 AF without a blow and lived out his life in comfort at [[place-ravenmoor|Reivònmuur]]. The chair he sat in at the head of the hall is still there, kept and dusted, and no one has sat in it since.
 
 ## Three Reigns
 
@@ -68,7 +68,7 @@ The Synod governs from Reivònmuur, and its presiding mage, the Prime Marendos, 
 - **The Synod.** A closed session of Arcane Order mages that sets policy, judges, commands and answers to nobody outside it.
 - **The empty chair.** The last king's seat in Reivònmuur's hall, kept and never filled, which petitioners to the Synod are shown on their way in.
 - **A darker telling.** Aldorath's and Ondareth's account of how it was done, kept alive as a reason for caution.
-- **The compulsory call.** The Synod's rule that every ship between the island and the mainland put in at Reivònmuur, which it has imposed since 660 AF.
+- **The compulsory call.** The Synod's rule that every ship between the island and the mainland put in at Reivònmuur, which it has imposed since 580 AF.
 
 ## See Also {#see-also}
 

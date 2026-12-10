@@ -3,7 +3,7 @@ shortcode: ondarethfall
 name: {full: The Fall of the Last King of Ondareth, en: [The Rising at Thornburi]}
 type: lore
 subType: history
-description: "About 440 AF the coast levies under Zalmen threw down King Tralkar's castle at Thornburi, and the shipmasters who had paid for the rising built a republic out of what travelers had told them about Viléria."
+description: "About 360 AF the coast levies under Zalmen threw down King Tralkar's castle at Thornburi, and the shipmasters who had paid for the rising built a republic out of what travelers had told them about Viléria."
 tags: [history]
 data:
   culture: aelwythanclt

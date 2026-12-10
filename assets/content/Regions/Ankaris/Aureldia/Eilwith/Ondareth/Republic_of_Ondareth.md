@@ -188,7 +188,7 @@ The Republic of Ondareth is a western republic governed by a senate of landed ci
 
 ## Character
 
-The republic emerged from a military uprising against a tyrannical king several centuries ago ([[lore-ondarethfall|the Fall of the Last King of Ondareth]], about 440 AF), and its citizens take fierce pride in their self-governance. The Senate—composed of elected representatives from the landholding and military classes—debates policy with a directness that strikes the courtiers of Dúnavarre as vulgar and the barons of Aldorath as presumptuous. Ondarethans consider both attitudes proof of their neighbors' decadence.
+The republic emerged from a military uprising against a tyrannical king several centuries ago ([[lore-ondarethfall|the Fall of the Last King of Ondareth]], about 360 AF), and its citizens take fierce pride in their self-governance. The Senate—composed of elected representatives from the landholding and military classes—debates policy with a directness that strikes the courtiers of Dúnavarre as vulgar and the barons of Aldorath as presumptuous. Ondarethans consider both attitudes proof of their neighbors' decadence.
 
 Ondarethan legions—disciplined, well-drilled, and motivated by civic duty rather than feudal obligation—are the most professional fighting force on the island. Military service is both a civic obligation and the primary path to political advancement; a senator who has not served is a rarity and regarded with suspicion.
 
@@ -370,7 +370,7 @@ are careful to be seen at both temples.
 
 ## History {#history}
 
-A king ruled the western coast until about 440 AF, when [Tralkar]{.name data-type="being/npc"} taxed the carrying trade to ruin and hanged the captains who complained. The coast's levies and the highland farms rose under [Zalmen]{.name data-type="being/npc"}, threw his castle down at Thornburi, and the captains built the republic out of what travelers had told them of Viléria ([[lore-ondarethfall|the Fall of the Last King of Ondareth]]). A generation later the Senate voted a standing legion for the northern frontier and raised its camp at Kaermauth. Since the Nordmen took the north in 660 AF, the Jarldom's ships have shared the northern water with Ondareth's.
+A king ruled the western coast until about 360 AF, when [Tralkar]{.name data-type="being/npc"} taxed the carrying trade to ruin and hanged the captains who complained. The coast's levies and the highland farms rose under [Zalmen]{.name data-type="being/npc"}, threw his castle down at Thornburi, and the captains built the republic out of what travelers had told them of Viléria ([[lore-ondarethfall|the Fall of the Last King of Ondareth]]). A generation later the Senate voted a standing legion for the northern frontier and raised its camp at Kaermauth. Since the Nordmen took the north in 580 AF, the Jarldom's ships have shared the northern water with Ondareth's.
 
 ## See Also
 

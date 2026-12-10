@@ -3,7 +3,7 @@ shortcode: saelvri
 name: {full: Seilvri, en: [The Seilvri]}
 type: affiliation
 subType: polity
-description: "A peaceful forest people of western Dúnavarre, perhaps two thousand strong, who keep the old woods of Teilvari on the edge of Seirasto and are losing a war the Order of the Just Blade has waged on them since about 694 AF."
+description: "A peaceful forest people of western Dúnavarre, perhaps two thousand strong, who keep the old woods of Teilvari on the edge of Seirasto and are losing a war the Order of the Just Blade has waged on them since about 614 AF."
 tags: [tribe]
 data:
   culture: seilvriclt
@@ -428,7 +428,7 @@ sohl: {system: {commonSkills: [peshtarilng]}}
 
 The **Seilvri** (_SAIL-vree_) are a forest people of [[place-dunavarre|Dúnavarre]]'s west, perhaps two thousand of them, living in the old woods of [[place-teilvari|Teilvari]] where Dúnavarre's forest runs up to the edge of [[place-hallowwood|Seirasto]]. They hunt, gather, keep pigs and small gardens in their clearings, and trade honey, furs and wax at the forest edge. They have their own speech and their own rites for the dead, and they keep no lords.
 
-They are losing a war. Since about 694 AF the [[affiliation-justbladeordr|Order of the Just Blade]] has fought them at the [[affiliation-dunavarsynod|Synod]]'s command, and the war has taken their valleys, the wood where their dead lie, and more than half their people ([[lore-saelvricrusade|The Seilvri Crusade]]). They fight back with the bow, in the woods they know, against knights in mail with roads, fire and numbers behind them.
+They are losing a war. Since about 614 AF the [[affiliation-justbladeordr|Order of the Just Blade]] has fought them at the [[affiliation-dunavarsynod|Synod]]'s command, and the war has taken their valleys, the wood where their dead lie, and more than half their people ([[lore-saelvricrusade|The Seilvri Crusade]]). They fight back with the bow, in the woods they know, against knights in mail with roads, fire and numbers behind them.
 
 ## How It Is Led {#how-it-is-led}
 
@@ -448,7 +448,7 @@ Before the war the Seilvri held the wooded valleys between Dúnavarre's estates 
 
 ## History {#history}
 
-The Seilvri descend from Peshtar clans who came south into these woods long before the realms, and their speech and rites have grown into their own. They held their valleys before Dúnavarre's first estate was cut from them, by their own telling and by the kingdom's oldest charters, which grant land "to the edge of the Seilvri woods." Dúnavarre traded with them for centuries. In about 694 AF the Synod declared them a danger to the island, and the Order took the field. At the turn of the year about 703 the Order trapped several thousand of the people in [[place-hushwood|the Hùshwùd]], the oldest of their woods and the ground of their dead, and killed them in three days. The survivors went west into Teilvari, and the Order has followed them there.
+The Seilvri descend from Peshtar clans who came south into these woods long before the realms, and their speech and rites have grown into their own. They held their valleys before Dúnavarre's first estate was cut from them, by their own telling and by the kingdom's oldest charters, which grant land "to the edge of the Seilvri woods." Dúnavarre traded with them for centuries. In about 614 AF the Synod declared them a danger to the island, and the Order took the field. At the turn of the year about 623 the Order trapped several thousand of the people in [[place-hushwood|the Hùshwùd]], the oldest of their woods and the ground of their dead, and killed them in three days. The survivors went west into Teilvari, and the Order has followed them there.
 
 ## The Present Pressure {#present}
 
