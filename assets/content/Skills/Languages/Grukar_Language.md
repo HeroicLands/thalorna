@@ -44,7 +44,7 @@ data:
     - {name: The Appearing, tongue: translation}
     - {name: The Appearing of the Grukar, tongue: translation}
     - {name: The Grukar of Eilwìth, tongue: translation}
-    - {name: Horsemark, tongue: translation}
+    - {name: Whitejaw, tongue: translation}
     - {name: Stillwader, tongue: translation}
     - {name: Fellwatch, tongue: translation}
     - {name: The Old Hushk of Kingsdelf, tongue: translation}

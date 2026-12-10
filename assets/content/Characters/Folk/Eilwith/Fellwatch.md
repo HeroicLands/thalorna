@@ -19,8 +19,8 @@ data:
   species: grukarfolk
   born: "633.150"
   died: null
-  height: 5' 3"
-  weight: 125 lbs
+  height: 4' 11"
+  weight: 102 lbs
   frame: light
   appearance:
     eye_color: amber
@@ -33,7 +33,7 @@ data:
 
 # Appearance {#appearance}
 
-Fellwatch is a [[being-grkrsh|Grukar-Sha]] about six years out of the egg, 5'3" and light build, thin and stooped, with a rough, pale brown hide, a low ridge of black bristle and amber eyes. Its fingers and face carry the pale scars of frostbite from seasons spent lying out on the crest. It wraps itself in a gray sheepskin and carries a Vardain shepherd's crook. Use the Grukar-Sha's statistics.
+Fellwatch is a [[being-grkrsh|Grukar-Sha]] about six years out of the egg, 4'11" and light build, thin and stooped, with a rough, pale brown hide, a low ridge of black bristle and amber eyes. Its fingers and face carry the pale scars of frostbite from seasons spent lying out on the crest. It wraps itself in a gray sheepskin, winds strips of the same skin round its throat and wrists, and carries a Vardain shepherd's crook. Use the Grukar-Sha's statistics.
 
 # Dossier {#dossier}
 

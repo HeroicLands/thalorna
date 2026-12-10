@@ -30,7 +30,7 @@ data:
       definition: "The scent-marks at the edge of a colony's ground, refreshed by its Hushk on their rounds; at Mevrobor, the boundary a hamlet and a nest both keep."
   appearanceProfile:
     frame: {heavy: 17, light: 2, massive: 1}
-    eye_color: {amber: 4, yellow: 3, dark_brown: 2, grey: 1}
+    eye_color: {amber: 4, dark_brown: 4, black: 2}
     hair_color: {black: 7, dark_brown: 3}
     skin_color: {brown: 6, tawny: 2, dark_brown: 2}
     complexion: {blotchy: 5, oily: 3, rough: 1, leathery: 1}
@@ -45,7 +45,7 @@ data:
   english: {demonym: "Grukar", reading: "GROO-kar", plural: "Grukar", land: "Grukarholm"}
 ---
 
-The Grukar have a culture, and none of them learned it. A Grukar hatches knowing how to hold a spear, which fungus is safe, where the colony's water lies and what a Hushk's raised chin means, and it hatches wanting what its colony's spawner wants. Everything a human would call the Grukar way of life follows from three facts about them: a colony is one fertile [[being-grkrahk|Grukar-ahk]] and everything it has laid; a Grukar's mind arrives with its body and grows, if at all, only in the channel its caste allows; and nothing passes between them in words. [[lore-grukarfolk|Grukar Folk]] describes the body and the society. This note describes what that society holds a Grukar to be for, how a colony thinks and remembers, and what the humans who live near one have learned of it. The Grukar give no names, and every term below is a human one, coined by the frontier peoples who watch them.
+The Grukar have a culture, and none of them learned it. A Grukar hatches knowing how to hold a spear, which fungus is safe, where the colony's water lies and what a Hushk's raised bristle-ridge means, and it hatches wanting what its colony's spawner wants. Everything a human would call the Grukar way of life follows from three facts about them: a colony is one fertile [[being-grkrahk|Grukar-ahk]] and everything it has laid; a Grukar's mind arrives with its body and grows, if at all, only in the channel its caste allows; and nothing passes between them in words. [[lore-grukarfolk|Grukar Folk]] describes the body and the society. This note describes what that society holds a Grukar to be for, how a colony thinks and remembers, and what the humans who live near one have learned of it. The Grukar give no names, and every term below is a human one, coined by the frontier peoples who watch them.
 
 ## What Hatches With Them
 
