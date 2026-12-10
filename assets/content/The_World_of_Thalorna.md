@@ -17,11 +17,13 @@ name: {full: The World of Thalorna}
 # something to install.
 type: homepage
 description: >-
-  A world of feuding realms, old faiths, and older powers—its peoples, places, creatures, and the lore that binds them.
+  Thalorna's realms live on inheritances they never chose, and in the year 640 the old accounts are coming due.
 tags: [draft]
 data: {banner: thalornabnr}
 
 # terran_analog: Thalorna is patterned loosely after an alternate Earth; its continents and civilizations echo Terran geography and history.
 ---
 
-Somewhere in the forests and mist-shrouded valleys of Thalorna, the [Senali Folk](lore-flksenali/) keep enclaves that appear on no human map, and the [Khazár Folk](lore-flkkhazar/) hold cliff-face cities cut into the mountains. Both peoples were here long before humanity. Above them, the empires, republics, tribes and faiths of the year 720 range from lush subtropical lands to vast deserts and icy wastes, and no two of them count the year the same way. Begin with [The World of Thalorna](place-worldthlrn/) for the shape of the world, then follow the continents and regions to the places and peoples within them.
+Thalorna's realms live on inheritances they never chose. Viléria promised the dragons their dead back in return for their war, refused, and holds the souls in sealed jars. In Au'Khelathu the dead are judged on the obligations they left unsettled. In its own account, Kalihara lives on works its teachers left behind, and the works are failing. It is the year 640, and the old accounts are coming due.
+
+The empires, republics, tribes and faiths of humanity range from lush subtropical lands to vast deserts and icy wastes, and no two of them count the year the same way. They share the world with older peoples: the [Senali Folk](lore-flksenali/) and the [Khazár Folk](lore-flkkhazar/), rare and old and bound to humans by older debts, kept at a distance in most lands and filed in the imperial caste order in Tantsou, the [Grukar](lore-grukarclt/), who have no words, and the dragons, who have not forgotten. [What Makes Thalorna Different](doc-thlrnpllrs/) sets out nine things that make the world strange, each with a way in. Begin with [The World of Thalorna](place-worldthlrn/) for the shape of the world, then follow the continents and regions to the places and peoples within them.
