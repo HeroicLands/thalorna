@@ -94,7 +94,7 @@ The River Vilaris
 
 ## What Walks Here
 
-The heartland is tame country by the frontier's measure: roads, terraced hills, shrines and towns a day apart. What is strange in it has been fenced, sealed or set on a plinth by somebody. No dragon walks it: the [[being-oldfrdrg|Old Fire Dragon]] of the bestiaries lives a world away and is old enough to have seen the Helionite war.
+The heartland is tame country by the frontier's measure: roads, terraced hills, shrines and towns a day apart. What is strange in it has been fenced, sealed or set on a plinth by somebody. No dragon walks it. The dragons known by name live far from it, and the eldest of them, [[being-chumelshaqal|Ch'umel Sh'aqal]] of the Ash Country, is old enough to have flown in the Helionite war.
 
 Pilgrims to a shrine that keeps silver leave their weapons at the foot of its steps, and a stranger who asks why is shown the statue beside the door. A [[being-thresholdstatue|Thaurandon]] (threshold statue) is stone set in motion by a mage, carved like any temple figure and marked by a small round seal on its brow. It strikes whoever breaks the one rule its maker gave it: nothing leaves the shrine, or nobody enters armed, or nobody passes the step after dark. It never steps down from its plinth, and only the keeper who holds its word carries the offerings in and out.
 

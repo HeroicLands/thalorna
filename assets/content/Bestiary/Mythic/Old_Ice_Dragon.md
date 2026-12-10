@@ -3,7 +3,7 @@ shortcode: oldicdrg
 name: {full: Old Ice Dragon, en: [Frost Wyrm]}
 type: being
 subType: creature
-description: "A colossal, ancient ice-wyrm exceeding forty feet, embodying merciless patience and predatory cunning honed across centuries of frozen dominion."
+description: "An ice dragon of four centuries or more, thirty-two to forty-eight feet long, built more like a glacier than an animal, patient past measure and preparing for its death in the deepest ice."
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
@@ -15,7 +15,7 @@ data:
   homes: []
   affiliations: {}
   gender: null
-  species: null
+  species: flkdragon
   age: null
   born: "unknown"
   frame: null
@@ -357,7 +357,7 @@ The ice sheet runs white to every horizon, and the katabatic wind has dropped fo
 
 # Dossier {#dossier}
 
-The Old Ice Dragon is an ice dragon of four to eight centuries or more: thirty-two to forty-eight feet long, with wings of sixty feet and more, and eight thousand pounds of patience and cold. It has outlived whole bloodlines of the heroes who came to kill it, and it moves with the slowness of a thing that has time. Its breath flash-freezes living flesh, its cold kills at two hundred feet, and it is old enough that the oldest of its kind may remember the dragons' war in the west and the betrayal that followed it. Like every dragon it is a mortal creature with a vast soul, and magic does not hold near it. The few expeditions that have returned from [[place-isrncntnnt|Iseron]], the ice continent at the southern pole and the least known country in the world, say that one lives in its interior, and they bring back the rumor of it with the rumors of ruins under the ice.
+The Old Ice Dragon is a dragon of four centuries or more that has grown up in ice country: thirty-two to forty-eight feet long, with wings of sixty feet and more, and eight thousand pounds of patience and cold. It has outlived whole bloodlines of the heroes who came to kill it, and it moves with the slowness of a thing that has time. Its breath flash-freezes living flesh, its cold kills at two hundred feet, and the oldest of its age may remember the dragons' war in the west and the refusal that followed it. Like every dragon ([[lore-flkdragon|Dragon Folk]]) it is mortal, with a vast soul, and magic does not hold near it. No old ice dragon is known by name. The few expeditions that have returned from [[place-isrncntnnt|Iseron]], the ice continent at the southern pole and the least known country in the world, say that one lives in its interior, and they bring back the rumor of it with the rumors of ruins under the ice.
 
 ## Presentation
 
@@ -365,15 +365,15 @@ An old ice dragon is colossal and heavy, built more like a glacier than an anima
 
 ## In the Land
 
-Iseron is a continent of ice, a sheet covering the interior broken by nunatak peaks where buried mountain ranges break through, with glaciers flowing to coasts that show bare rock only in the brief southern summer. By the expedition masters' account, an old ice dragon holds the interior, the ice plains and the nunataks, and its lair is in a great cavern under the ice beneath a ring of black peaks. It hunts the coasts in summer, seals, whales, the great seabird colonies, and in winter it sleeps or broods in the dark. Whether its lair has anything to do with the ruins rumored under Iseron's ice, nobody who has come back can say. It has had centuries to move glaciers by small increments of will, and the expedition masters say the ice of the interior is not where the charts left it.
+Old ice dragons keep to the deepest ice: interior ice sheets broken by nunatak peaks, glaciers that flow to coasts bare only in the brief summer, and caverns under the ice. An old dragon hunts the coasts in summer, seals, whales and the great seabird colonies, and in winter it sleeps or broods in the dark. Where it means to die is its own secret, and it has had centuries to shape the ice round its lair by small increments of will. By the expedition masters' account an old ice dragon holds the interior of Iseron, with its lair in a great cavern under the ice beneath a ring of black peaks, and the ice of that interior is not where the charts left it. Nobody who has come back has seen the cavern.
 
 ## Key Behaviors
 
-An old ice dragon's patience is beyond measure. It waits a century for circumstances to arrange themselves as it wishes, and it arranges what it can toward that end, slowly, by increments. It is merciless and cunning, and it does nothing quickly that can be done slowly and surely. It speaks, when it chooses, and it is a great mind, with long memory and long views; it does not need anything from anyone and is not easily moved. It tolerates no rival in its country. It remembers the wrongs done to dragonkind, and it has nothing but time in which to consider them.
+An old ice dragon's patience is beyond measure. It waits a century for circumstances to arrange themselves as it wishes, and it arranges what it can toward that end, slowly, by increments. It is merciless and cunning, and it does nothing quickly that can be done slowly and surely. It speaks, when it chooses, and it is a great mind, with long memory and long views; it is not easily moved. It tolerates no rival in its country. It remembers the wrongs done to its kind, and it has nothing but time in which to consider them.
 
 ## What Expeditions Do
 
-The expedition masters who still sail south, and the handful of crews that have come back, treat the old ice dragon as they treat the katabatic wind: as a fact of the interior that kills those who are careless. They do not go into the interior at all if they can help it, and when they do they travel in the dead of the brief summer, when the dragon hunts the coasts and its country is empty. They carry far more fuel than they need, because fire is the only thing that hurts it. Scholars in the west who study dragons, and the [[affiliation-ordoarcanis|Thordimalon]], which has hoped for centuries that the dragons would forget, have funded expeditions to find it and learn what it knows. Two of those expeditions did not come back. One came back short of half its people, with its leader unwilling to say what had been said to him.
+The expedition masters who still sail south, and the handful of crews that have come back, treat the old ice dragon they say holds Iseron's interior as they treat the katabatic wind: as a fact of the interior that kills those who are careless. They do not go into the interior at all if they can help it, and when they do they travel in the dead of the brief summer, when the dragon is said to hunt the coasts and its country is empty. They carry far more fuel than they need, because fire is the only thing they trust against it. Scholars in the west who study dragons, and the [[affiliation-ordoarcanis|Thordimalon]], which has hoped for centuries that the dragons would forget, have funded expeditions to find it and learn what it knows. Two of those expeditions did not come back. One came back short of half its people, with its leader unwilling to say what had been said to him.
 
 ## Signs
 

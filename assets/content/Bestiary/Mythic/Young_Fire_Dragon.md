@@ -3,7 +3,7 @@ shortcode: yngfrdrg
 name: {full: Young Fire Dragon}
 type: being
 subType: creature
-description: "A century-old fire dragon at its most volatile, killing with raw territorial ferocity as it carves out fresh land and hoard."
+description: "A fire dragon in its first century or so, sixteen to twenty-four feet long: restless, quick to anger and seen far more often than its elders, still choosing the ground it will hold."
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
@@ -15,7 +15,7 @@ data:
   homes: []
   affiliations: {}
   gender: null
-  species: null
+  species: flkdragon
   age: null
   born: "unknown"
   frame: null
@@ -357,7 +357,7 @@ You come round the shoulder of the mesa and stop, because the heat is wrong: a s
 
 # Dossier {#dossier}
 
-The Young Fire Dragon is a fire dragon about a century old: sixteen feet from nose to rump, with a twenty-four-foot wingspan, at its most restless and most dangerous, carving out ground and a hoard of its own and killing with straightforward ferocity. Dragons are mortal creatures of the material world, born, long-lived and dying like any other, and what sets them apart is the vastness of their souls: their Aura is so great that their instinctive channeling floods the currents of magic round them, and a mage near a dragon finds his spells misfiring in his hands. Every young dragon alive was hatched long after the [Vilérian Republic]{.name data-type="affiliation/polity"} broke faith with dragonkind, and it has grown up knowing what the elder dragons and the dragon dead remember. One has come down in the last few years into the open desert of the [[place-dunhardsrtrgn|Dunhara]], among the mesas and volcanic plugs where the tribes ride their circuits.
+The Young Fire Dragon is a dragon of about a century that has grown up in fire country: sixteen to twenty-four feet from snout to rump, with a wingspan of twenty-four feet and more, at its most restless and most dangerous. The dragons are a mortal people ([[lore-flkdragon|Dragon Folk]]), one folk whether they grow up in fire country or ice, born, long-lived and dying like any other, and what sets them apart is the size of their souls. A dragon's channeling floods the currents of magic round it, and a mage near one finds his working coming apart in his hands. Every young dragon alive was hatched long after the [Vilérian Republic]{.name data-type="affiliation/polity"} refused the dragons their dead, and it knows that grievance from its elders and from what it says its dead tell it. [[being-ghavash|Ghavash]], in the open desert of the [[place-dunhardsrtrgn|Dunhara]], is one.
 
 ## Presentation
 
@@ -365,15 +365,15 @@ A young fire dragon is sleek and muscular, built for speed as much as power, lea
 
 ## In the Land
 
-The open desert of the Dunhara is sand seas, rocky mesas, lone volcanic plugs and the pale floors of dry lakes, with oases as the fixed points of everything, and no one rules it. The young dragon has taken one of the volcanic plugs for its lair, a crag of black rock with caves in it, and it is claiming the country round it: a stretch of mesas and two of the oases that the tribes' circuits pass through. It hunts the gazelle, the wild asses and the tribes' camels and goats, and it has begun to gather a hoard from the caravans it has burned: silver, brass, the painted chests of merchants, anything that shines. Young dragons range far and hunt actively, and this one is seen much more often than an older dragon would be.
+Young fire dragons are found where the ground is hot: volcanic country, desert crags, vents and hot springs. A young dragon has usually left the ground it hatched on and is choosing its own. It takes a crag or a cave for a lair, claims the country round it, and hunts that country hard: wild herds, the herds of the people who live there, and whatever crosses it. It ranges farther and is seen far more often than an older dragon, and the people near it learn of it in its first season.
 
 ## Key Behaviors
 
-A young fire dragon is territorial, impulsive and proud. It attacks anything that seems to threaten its ground or its hoard, hunts for sport as much as food, and pursues what flees a long way. It is newly obsessed with its hoard and guards it with fury. It is curious about the world and vain about its powers, and it sometimes spares a victim for a moment to gloat over it. Any defiance or disrespect brings an instant, explosive response, and once it has taken offense there is no talking to it. It has not yet learned that words can be more useful than fire. It remembers who has wronged it, and it hunts down anyone who has wounded it or touched its hoard. It knows what humans did to its kind, and it does not distinguish one human people from another.
+A young fire dragon is territorial, impulsive and proud. It attacks anything that seems to threaten its ground, hunts for sport as much as food, and pursues what flees a long way. It is curious about the world and vain about its powers. Any defiance brings an instant, explosive answer, and once it has taken offense there is no talking to it. It has seldom chosen its dying place, and it keeps no household yet, or one of a single human it has spared. The young are the loudest in the dragons' quarrel over the return of the bound, and the commonest among both the zealous and the indifferent. It knows what humans did to its kind, and it does not always distinguish one human people from another.
 
-## What the Tribes Do
+## What Its Neighbors Do
 
-The tribes of the Dunhara live by custom, the code of salt, feud and reputation, and by the circuits each tribe rides through the year, and the dragon has broken two of those circuits. The tribes whose oases it has claimed have taken the long way round for two seasons, and have lost herds anyway. Their sheikhs have met in council about it and have not agreed: some want to go to the dragon with gifts and buy their wells back, some want to raise the confederation and kill it, and the poets, who keep the law in verse, have already begun composing the verses for both outcomes. Caravans that cross its stretch of desert do so at night, without lamps, and pay the tribes' guides double. A Vilérian agent of the [[affiliation-ordoarcanis|Thordimalon]] has been seen in the Amradi cities asking about it, and the tribes have not decided whether that is good news.
+The people whose ground a young dragon claims lose herds first and wells or roads after. Herders take the long way round its country, caravans cross it at night without lamps, and the councils of the people round it argue between going to it with gifts and raising enough spears to kill it; neither has much worked. A young dragon is the likeliest of its kind to take a human into its service, and the first member of a new household is often a guide, a scribe or a herder it chose not to kill. Mages keep away from it, and the [[affiliation-ordoarcanis|Thordimalon]] pays for news of it.
 
 ## Signs
 

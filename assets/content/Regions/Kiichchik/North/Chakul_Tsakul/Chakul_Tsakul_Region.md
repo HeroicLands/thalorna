@@ -38,7 +38,7 @@ Water is the fundamental scarcity in Ch'akul Tsa'kul. A few isolated springs sur
 Ruins stand all through Ch'akul Tsa'kul: walls half buried in the sand seas, terraces cut into mesa sides, mounds on the salt flats that turn out to be buildings, and lines in the gravel that show from a mesa top as the outlines of rooms. The priests of the south say they are older than the first of their own cities, and nobody in the north or the south claims them. Five are known well enough to find:
 
 - **[[place-greenspring|The Green Spring]]**, a stone-lined sink in the western mesas with palms, fig trees and a pool of clear water at its bottom, the kindest water in the desert, where those who sleep beside it do not wake.
-- **[[place-blackpyramid|The Black Pyramid]]**, a stepped pyramid of black stone at the head of the deepest canyon of the central badlands, its upper tiers run like wax, where the [[being-mtrfrdrg|Mature Fire Dragon]] keeps its hoard.
+- **[[place-blackpyramid|The Black Pyramid]]**, a stepped pyramid of black stone at the head of the deepest canyon of the central badlands, its upper tiers run like wax, where the fire dragon [[being-nalukkanul|Nal'uk K'anul]] keeps his hoard.
 - **[[place-writtenwall|The Written Wall]]**, a mesa cliff in the western badlands cut from foot to rim with rows of signs that no scribe can read, every one of them a scorpion's den.
 - **[[place-sleepingpyr|The Sleeping Pyramid]]**, a white, painted pyramid in the northern sand seas that the dunes bury and uncover, so that most years only its top shrine shows above the sand.
 - **[[place-salthouse|The Salt House]]**, a terraced house of many rooms on a rock island in the southern salt flats, grown over with salt crystal, whose rooms keep cloth, baskets and seated dead.

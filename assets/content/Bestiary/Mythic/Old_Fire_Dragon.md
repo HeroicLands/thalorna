@@ -3,7 +3,7 @@ shortcode: oldfrdrg
 name: {full: Old Fire Dragon, en: [Fire Wyrm]}
 type: being
 subType: creature
-description: "A millennium-old fire-breathing wyrm of ash and calamity, sapient and vengeful, hoarding kingdom-bankrupting wealth over lands it conquers and razes."
+description: "A fire dragon of four centuries or more, thirty-two to forty-eight feet long, with a mind that has watched kingdoms rise and fall; the eldest are old enough to have flown in the war in the west, and every old dragon is preparing for its death."
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
@@ -15,7 +15,7 @@ data:
   homes: []
   affiliations: {}
   gender: null
-  species: null
+  species: flkdragon
   age: null
   born: "unknown"
   frame: null
@@ -353,11 +353,11 @@ sohl:
 
 # Appearance {#appearance}
 
-The ash plain runs to a horizon that glows a sullen red, and the air tastes of sulfur and hot iron. In the middle of the plain a hill of black rock is breathing. Then the hill lifts its head. It is a dragon, thirty-two feet of it and more, its scales layered and beveled like old plate armor, black and deep red and dull gold, with the dust of a thousand years in the seams. Fire moves slowly under the scales of its throat like coals under ash. Its eyes open, molten and enormous, and look at you without any hurry, as a scholar looks at an unexpected word on a page. When it speaks, in your own tongue, the voice comes up through the ground into your feet. "You have come a long way," it says, "to die somewhere this ugly."
+The ash plain runs to a horizon that glows a sullen red, and the air tastes of sulfur and hot iron. In the middle of the plain a hill of black rock is breathing. Then the hill lifts its head. It is a dragon, thirty-two feet of it and more, its scales layered and beveled like old plate armor, black and deep red and dull gold, with the dust of a thousand years in the seams. Fire moves slowly under the scales of its throat like coals under ash. Its eyes open, molten and enormous, and look at you without any hurry, as a scholar looks at an unexpected word on a page. When it speaks, in your own tongue, the voice comes up through the ground into your feet, and the first thing it asks is who sent you.
 
 # Dossier {#dossier}
 
-The Old Fire Dragon is a fire dragon more than a thousand years old: thirty-two feet from snout to rump, its wings nearly fifty feet across, a weight of eight thousand pounds, and a mind that has watched kingdoms rise and fall. It speaks human tongues and tongues dead for centuries, composes and threatens, and it remembers everything. Like every dragon it is mortal, a creature of the material world with a soul of a scale no human approaches, and its channeling floods the magic round it so that no mage's working holds near it. It is old enough to have seen [[lore-helionscnq|the Helionite war]], when the [Vilérian Republic]{.name data-type="affiliation/polity"} bought the dragons' help with the return of their bound dead, and the betrayal that followed, when the Republic refused the return and began the killing. It lives now in the forsaken wastes of [[place-xelemixbalrgn|Shelem Ish'bal]], at the southern end of [[place-kiichchik|Kì'ìch'chik]], a world away from [[place-vylariargn|Viléria]].
+The Old Fire Dragon is a dragon of four centuries or more that has grown up in fire country: thirty-two feet and more from snout to rump, its wings fifty feet and more across, a weight of eight thousand pounds, and a mind that has watched kingdoms rise and fall. It speaks the tongues of its neighbors and tongues dead for centuries, and it remembers everything. Like every dragon ([[lore-flkdragon|Dragon Folk]]) it is mortal, a creature of the material world with a soul of a scale no human approaches, and its channeling floods the magic round it so that no mage's working holds near it. The eldest old dragons flew in [[lore-helionscnq|the Helionite war]], when the [Vilérian Republic]{.name data-type="affiliation/polity"} bought the dragons' help with the return of their bound dead, and saw the Republic refuse it. [[being-chumelshaqal|Ch'umel Sh'aqal]], under the Dead Mountain of [[place-xelemixbalrgn|Shelem Ish'bal]], is one.
 
 ## Presentation
 
@@ -365,33 +365,27 @@ An old fire dragon is a creature of terrible majesty. Its scales are thick and l
 
 ## In the Land
 
-Shelem Ish'bal is forsaken country, blasted rock and ash, fields of ice, geysers and fire breaking from the ground, poisoned water and fungi the size of houses, and no one truly rules it; the [[affiliation-itzanpnthn|Itsani priesthood]] watches it from its threshold, and the warriors and priests who go into it to test themselves mostly do not come back. The dragon holds the ash plains of [[place-ashcountry|the Ash Country]], where the fire comes up out of the earth, and its lair is in a cavern under a dead volcano, where its hoard lies: the plunder of a thousand years, taken from more lands than anyone in Kì'ìch'chik has heard of. It hunts the wastes and the margins of the wastes, and it leaves them when it chooses, on errands of its own, and comes back.
+Old fire dragons keep to the far, hot, empty country: ash plains, dead volcanoes and wastes where nobody rules. An old dragon moves little and hunts less every decade. The country round its lair shows centuries of its presence: rock glazed into glass in long swathes, ground hotter or colder than the land round it, and goods laid in rows at the cavern mouth, with the bones of those who came to take from them. Where an old dragon means to die is its own secret, and its household keeps it.
 
 ## Key Behaviors
 
-An old fire dragon is a mind of vast intellect and perfect memory. It remembers every significant event of its life with clarity: the names of the warriors who wounded it, the lineages of the kingdoms it has watched rise and fall, the places where it buried what it buried. It plans across decades. It speaks and enjoys speaking, and anyone who stands before it is at a disadvantage, because it knows exactly what everyone wants and how long it can wait. It is vengeful beyond anything human: it does not forgive and does not forget, and it holds the Vilérian betrayal, which it saw, as a debt still owed. It keeps servants and lesser creatures. It hunts when it is hungry and kills when it is offended, and both are rarer than they were.
+An old fire dragon is a mind of vast intellect and long memory. It remembers every significant event of its life with clarity: the names of the warriors who wounded it, the lineages of the kingdoms it has watched rise and fall, the debts owed to it and by it. It plans across decades. It speaks, and says what it wants in its first words, and anyone who stands before it is at a disadvantage, because it knows exactly what it can wait for. It holds the Vilérian refusal as a debt still owed. Its household is old, its death-guards have served it for generations, and much of what it does now is done for the hour of its death.
 
-:::secret {title="The rare tribute"}
+## What Its Household and Its Neighbors Do
 
-Once in a long while the dragon accepts a tribute from a petitioner whose offer interests it, and keeps the arrangement exactly as long as it suits the dragon. Some of the hoard came to it this way, as tribute, rather than by plunder. The bones at its cavern mouth belong to those who brought tribute it did not want.
-
-:::
-
-## What the Priests and the Seekers Do
-
-The Itsani priesthood that watches the wastes from their threshold regards the dragon as one of the terrors of Shelem Ish'bal, and some of its priests regard it as something more, a power of the wastes to be approached with offerings. Warriors who go into the wastes to prove themselves sometimes go looking for the dragon, and the ones who come back, very few, come back changed, and some come back carrying a message for someone. Scholars of the dragons in the west, and agents of the [[affiliation-ordoarcanis|Thordimalon]], which has spent centuries hoping the dragons forget, have heard rumors of an old fire dragon at the bottom of the world and would give a great deal to know what it knows of [[lore-dragondead|the Dragon Dead at Theradon]]—the dead the Republic still holds—and what it means to do about them. The dragon has spoken to one or two of them. What it said, they have not repeated.
+The peoples round an old dragon's country treat it as a power of the land: priests approach it with offerings, warriors go to test themselves against it and mostly do not come back, and those who return sometimes carry a message from it for one person. Its household keeps to itself and marries into the families who carry its messages. Scholars of the dragons in the west, and agents of the [[affiliation-ordoarcanis|Thordimalon]], would give a great deal to know what an old dragon knows of [[lore-dragondead|the Dragon Dead at Theradon]]—the dead the Republic still holds—and what it means to do about them.
 
 ## Signs
 
 - An ash plain glazed into glass in long, broad swathes where fire has been breathed across it.
-- Heat that grows as one walks toward a dead volcano, until metal gear is too hot to touch.
+- Heat that grows as one walks toward a cold mountain, until metal gear is too hot to touch.
 - Tracks in ash the size of a cart, and the drag of a tail like a tree-trunk.
-- Gear, coin and the bones of travelers lying in rows at the mouth of a cavern.
+- Goods laid in rows at the mouth of a cavern, and the bones of those who came to take them.
 - A voice heard at night across the wastes, speaking a language the listener does not know, and answering itself.
 
 ## Combat Strategy
 
-An old fire dragon is a master tactician with a thousand years of fighting behind it. It understands sieges, cavalry and the limits of human weapons, chooses its ground, feigns, waits, and uses servants and lesser creatures to wear its enemies down while it watches. When it strikes, it strikes overwhelmingly: fire from the air that melts stone, then bite and claw on what is left. It does not fight a fight it cannot win, and it can always wait. It is not reckless with its life. It has heard every argument a man has to offer and has killed most of the men who offered them.
+An old fire dragon is a master tactician with centuries of fighting behind it. It understands sieges, cavalry and the limits of human weapons, chooses its ground, feigns, waits, and uses servants and lesser creatures to wear its enemies down while it watches. When it strikes, it strikes overwhelmingly: fire from the air that melts stone, then bite and claw on what is left. It does not fight a fight it cannot win, and it can always wait. It is not reckless with its life. It has heard every argument a man has to offer and has killed most of the men who offered them.
 
 ## Attack Methods
 
@@ -451,7 +445,7 @@ It speaks human tongues, its own, and tongues dead for centuries, and it argues,
 
 ### Immortal Memory
 
-It remembers every significant event of a thousand years: names, places, lineages, treasures, debts. It is a priceless source for anyone who can survive asking.
+It remembers every significant event of its centuries: names, places, lineages, treasures, debts. It is a priceless source for anyone who can survive asking.
 
 ## Attributes
 

@@ -87,3 +87,5 @@ _default_ rather than an ambush—and the reason the missing records are the ter
 is that what was suppressed is the evidence of a debt still owed and an object still held.
 
 Two other readings stand over the same silence, and each is held in earnest: the Helionite academies hold that there were no dragons, and the [[lore-aelendnppl|Áelendan peoples]] hold that the mounts were drakes that men called dragons.
+
+The dragons who survived went far from the west, and they have kept the debt ever since ([[lore-flkdragon|Dragon Folk]]). The eldest of those known by name, [[being-chumelshaqal|Ch'umel Sh'aqal]], flew in the war and came south after the refusal.

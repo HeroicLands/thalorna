@@ -3662,6 +3662,12 @@ data:
       kind: place
       built: ["ts'ultel", "ts'uqil"]
       gloss: the dead mountain
+    - {name: The Far Voice, tongue: translation}
+    - name: "Ch'umel Sh'aqal"
+      tongue: kiichek
+      kind: given
+      built: ["ch'umel", "sh'aqal"]
+      gloss: the far voice
     - {name: The Far Flat, tongue: translation}
     - name: "Nalum Sh'aqal"
       tongue: kiichek
@@ -3824,6 +3830,12 @@ data:
       kind: place
       built: ["kul'qat", "p'uqan"]
       gloss: the black pyramid
+    - {name: The Golden Hunger, tongue: translation}
+    - name: "Nal'uk K'anul"
+      tongue: kiichek
+      kind: given
+      built: ["nal'uk", "k'anul"]
+      gloss: the golden hunger
     - {name: The Written Wall, tongue: translation}
     - name: "Sh'ulak P'ilam"
       tongue: kiichek

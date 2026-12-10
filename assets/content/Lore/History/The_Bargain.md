@@ -85,3 +85,6 @@ Nearly three centuries later the term was not renewed and the return was refused
 
 [[lore-vylarirpbl|The Establishment of the Vilérian Republic]]
 : the Republic that made the agreement
+
+[[lore-flkdragon|Dragon Folk]]
+: the dragons as a people, and what the return means to them

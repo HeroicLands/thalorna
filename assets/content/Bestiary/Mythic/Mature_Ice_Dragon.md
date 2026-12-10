@@ -3,7 +3,7 @@ shortcode: mtricdrg
 name: {full: Mature Ice Dragon}
 type: being
 subType: creature
-description: "A patient apex ice dragon spanning thirty-six feet with fifty-foot wings, an ancient architect of its own legend after centuries of scheming."
+description: "An ice dragon of two to four centuries, twenty-four to thirty-six feet long with wings of thirty-six to fifty feet: patient beyond any human measure, keeper of a household and of a range of high glaciers."
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
@@ -15,7 +15,7 @@ data:
   homes: []
   affiliations: {}
   gender: null
-  species: null
+  species: flkdragon
   age: null
   born: "unknown"
   frame: null
@@ -353,11 +353,11 @@ sohl:
 
 # Appearance {#appearance}
 
-The storm came up the valley with no warning, as the guide said they do, and now it has passed, and the col is white and silent. On the far side of the col, where the ice runs down to a frozen lake, the snow is moving. A shape rises out of it that is the size of a ship, pale blue and white and gray, scarred across the shoulders and the neck with old, long-healed wounds, and it unfolds a pair of wings that cover half the lake. The air between you warps, like heat-shimmer made of cold, and in it you see the col doubled, and a second dragon beside the first that is not there. The real one lowers its head, and its pale eyes go from your [[lore-hvarnclt|Hvarn]] guide to you, and stay there.
+The storm came up the valley with no warning, as the guide said they do, and now it has passed, and the col is white and silent. On the far side of the col, where the ice runs down to a frozen lake, the snow is moving. A shape rises out of it that is the size of a ship, pale blue and white and gray, scarred across the shoulders and the neck with old, long-healed wounds, and it unfolds a pair of wings that cover half the lake. The air between you warps, like heat-shimmer made of cold, and in it you see the col doubled, and a second dragon beside the first that is not there. The real one lowers its head, and its pale eyes go from your guide to you, and stay there.
 
 # Dossier {#dossier}
 
-The Mature Ice Dragon is an ice dragon of two or three centuries: twenty-four to thirty-six feet long with wings of fifty feet and more, at the height of its power, patient beyond any human measure, and the architect of its own legend. It holds a great range with several lairs, hunts with deliberation, plays a long game with the peoples round it, and speaks. Like every dragon it is a mortal creature with a vast soul, and magic comes apart near it. It was hatched in the centuries after the [Vilérian Republic]{.name data-type="affiliation/polity"} betrayed the dragons, and it has made a life far from the west. It holds the high glaciers of [[place-estrnreach|the Eastern Reach]], the cold arc of [[place-graznmntns|the Grazian range]] that turns east toward [[place-tantsouregin|Tantsou]], and [[affiliation-hvarnguides|the Hvarn]] who keep the two eastern crossings know it as well as they know the weather.
+The Mature Ice Dragon is a dragon of two to four centuries that has grown up in ice country: twenty-four to thirty-six feet long with wings of thirty-six to fifty feet, at the height of its power, patient beyond any human measure, and the architect of its own legend. It holds a great range with several lairs, hunts with deliberation, keeps a household, and speaks. Like every dragon ([[lore-flkdragon|Dragon Folk]]) it is mortal, with a vast soul, and magic comes apart near it. It was hatched in the centuries after the [Vilérian Republic]{.name data-type="affiliation/polity"} refused the dragons their dead, and it has made its life far from the west. [[being-listener|The Listener]], of the high glaciers of [[place-estrnreach|the Eastern Reach]], is one.
 
 ## Presentation
 
@@ -365,22 +365,22 @@ A mature ice dragon is massive and long, its scales pale blue, white and gray, t
 
 ## In the Land
 
-The Eastern Reach is lower and narrower than [[place-sthrnwall|the Southern Wall]] and colder for it, with storms that come up the eastern valleys without warning, and its crossings, [[place-jnanadvar|Jnanadvar]] and [[place-shankhadvr|Shankhadvar]], are Hvarn ground. The dragon holds the glaciers and cirques of the high Reach between the two crossings, with lairs in ice caves at several of them, and it moves between them with the seasons. It hunts the wild yaks, sheep and goats of the high pastures and, now and then, a caravan's beasts. The Tantsou way-station of [[place-kwisen|Kwisen]] beyond Jnanadvar, which keeps a register of everything that comes through, has an entry for it.
+A mature ice dragon holds the glaciers and cirques of a high range, with lairs in ice caves at several of them, and moves between them with the seasons. It hunts the wild yaks, sheep and goats of the high pastures and, now and then, the beasts of a caravan that crosses without leave. Its household lives below its ground, among the people who keep the passes or herd the high pastures, and its treasury lies in its ice caves, where nobody else can reach it.
 
 ## Key Behaviors
 
-A mature ice dragon is patient past any human sense of the word. It waits years for revenge and decades for an opportunity; it watches kingdoms for generations and learns their defenses. It hunts deliberately and seldom, and it can go a long time between meals. It cultivates its own legend: it lets itself be seen, at the right moment, by the right people, and it shapes the stories told of it, so that the peoples round it do what it wants because the stories tell them to. It speaks several tongues. It seldom bargains, because it needs little that it cannot take, and a bargain it does make it keeps for exactly as long as the bargain serves it. It holds grudges for centuries.
+A mature ice dragon is patient past any human sense of the word. It waits years for revenge and decades for an opportunity; it watches kingdoms for generations and learns their defenses. It hunts deliberately and seldom, and it can go a long time between meals. It cultivates its own legend: it lets itself be seen, at the right moment, by the right people, and it shapes the stories told of it, so that the peoples round it do what it wants because the stories tell them to. It speaks several tongues, and it speaks to strangers through its household. It holds grudges for centuries.
 
-## What the Hvarn Do
+## What Its Household and Its Neighbors Do
 
-The Hvarn share their roads out each winter among their hearths, and every hearth that draws a crossing under the dragon's glaciers draws the dragon with it. Its guides know the lairs, the seasons in which the dragon moves between them and the weather it hunts in, and they take their parties round its ground or hold them in camp until it has passed. Parties under a Hvarn guide cross the high Reach and come down again. Lowland merchants who try to cross without one, to save the guide's share, are the dragon's usual meals. Lowlanders on the eastern road say the Hvarn have an understanding with it; the Hvarn say that they know its ground, and say nothing more. Kwisen's register carries the dragon as a classified creature of the frontier, with notes on its habits that go back two centuries.
+The people who keep the passes under a mature ice dragon's range know its lairs, the seasons in which it moves between them and the weather it hunts in, and they take their parties round its ground or hold them in camp until it has passed. Lowlanders who try to cross without them are its usual meals. Lowlanders say such people have an understanding with the dragon, and the people say that they know its ground. Mages keep away from its range, and the registers of the empires that border it carry it as a creature of the frontier.
 
 ## Signs
 
 - Mirages in still, bitter air: doubled peaks, a second figure beside the first.
 - Yaks and sheep frozen where they stood on a high pasture, with nothing else disturbed.
 - Ice formed overnight across a stream in summer, in a band, where something cold has crossed.
-- A Hvarn guide who turns a party off the road, or holds it in camp, and does not say why.
+- A guide who turns a party off the road, or holds it in camp, and does not say why.
 
 ## Combat Strategy
 
@@ -474,17 +474,5 @@ Eloquence
 
 ## Plot Hooks
 
-1. **No guide's share.** A lowland merchant means to cross Jnanadvar without a Hvarn guide, to save the guide's share, and hires the party as his escort instead.
-2. **The register's notes.** A scholar of dragons from the west wants a copy of Kwisen's notes on the dragon, two centuries of its habits, and Kwisen keeps its register to itself.
-
-:::secret {title="The Hvarn arrangement"}
-
-The Hvarn have an arrangement with the dragon, a rare thing among dragons, and they keep its terms from lowlanders. Their parties are not touched. A share of every caravan's goods is left on a flat stone at the top of the col, heaped there for the dragon to take, and the guides stop at a particular place on the road and tell the empty mountainside aloud who is crossing and why, and the dragon hears them. [[place-sangrafort|The Sangra-fort]]'s garrison, which runs on Hvarn pack-trains, pays its part without being told what it is paying for. The station's [[lore-tanchei|Tanchei]] registrar at Kwisen believes the dragon reads the register, and he may be right.
-
-:::
-
-:::secret {title="A hook from the arrangement"}
-
-- **Short every season.** An officer of the Sangra-fort's garrison finds the pack-train accounts short by the same share every season, and asks the party to go up with the next train and see where it goes.
-
-:::
+1. **The guide's silence.** A party's guide holds it in camp for three days under a high col and will not say why, and a merchant in the party wants to go on without him.
+2. **The frozen pasture.** A herding family has lost a pasture's flock to the cold in one night and wants the party to learn whether a dragon has moved into the range above it.

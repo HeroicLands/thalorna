@@ -3,7 +3,7 @@ shortcode: mtrfrdrg
 name: {full: Mature Fire Dragon}
 type: being
 subType: creature
-description: "A calculating apex fire dragon of three or four centuries, cruel and supreme, selecting its prey with deliberate predatory strategy."
+description: "A fire dragon of two to four centuries, twenty-four to thirty-six feet long, in the full of its strength: it holds its ground, keeps a household and a treasury, and chooses its fights."
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
@@ -15,7 +15,7 @@ data:
   homes: []
   affiliations: {}
   gender: null
-  species: null
+  species: flkdragon
   age: null
   born: "unknown"
   frame: null
@@ -357,7 +357,7 @@ The mesa stands alone above the salt flat, and the scouts said it was empty. It 
 
 # Dossier {#dossier}
 
-The Mature Fire Dragon is a fire dragon of three or four centuries: twenty-four feet from snout to rump, with a thirty-six-foot wingspan, in the full of its strength and its cunning, with its ground held and its hoard gathered, and with the patience to choose its prey. Its cruelty is deliberate. Like every dragon it is a mortal creature with a soul of vast scale, whose instinctive channeling floods the magic round it and makes a mage's spells come apart in his hands. It remembers every insult and every broken bargain, and it was hatched in the centuries after the [Vilérian Republic]{.name data-type="affiliation/polity"} betrayed the dragons who had won its war, and has heard from its elders, and from the dragon dead, what was done. One holds the mesas and badlands of [[place-chakultzklrgn|Ch'akul Tsa'kul]], the Thirsty Land, the desert barrier between the tribal north of [[place-kiichchik|Kì'ìch'chik]] and the southern civilizations.
+The Mature Fire Dragon is a dragon of two to four centuries that has grown up in fire country: twenty-four to thirty-six feet from snout to rump, with a wingspan of thirty-six to fifty feet, in the full of its strength and its cunning, with its ground held and its household gathered. Like every dragon ([[lore-flkdragon|Dragon Folk]]) it is mortal, with a soul of vast scale, and its instinctive channeling floods the magic round it and makes a mage's spells come apart in his hands. It was hatched in the centuries after the [Vilérian Republic]{.name data-type="affiliation/polity"} refused the dragons their dead, and it has heard from its elders, and from what it says its dead tell it, what was done. [[being-nalukkanul|Nal'uk K'anul]], of the badlands of [[place-chakultzklrgn|Ch'akul Tsa'kul]], is one.
 
 ## Presentation
 
@@ -365,29 +365,23 @@ A mature fire dragon is massive and heavily muscled, its scales thick, overlappi
 
 ## In the Land
 
-Ch'akul Tsa'kul is sand seas in the north, rocky plateaus, mesas and badlands in the center and west, and salt flats in the south where ancient seas dried away, with the ruins of an older, wetter age scattered through it. The dragon holds the central badlands, a great stretch of mesas and box canyons, with lairs in several of them and its hoard in the deepest, in [[place-blackpyramid|the Black Pyramid]], a ruin from that older age. It hunts the desert's herds, and it takes what crosses its ground: the caravans that carry trade between the tribal north and the south, and the travelers who come prepared with water and the knowledge of hidden oases and still do not emerge. It holds its ground against every rival large enough to matter.
+A mature fire dragon holds a range of hot country, badlands, ash or volcanic hills, with lairs in several places and its treasury in the deepest of them. Its household lives at the edge of its range, in a village or a few camps that pay tax to nobody else, and it chose its dying place long ago and keeps it secret. It hunts wild herds and the herds of people outside its household, and it takes what crosses its ground without leave. It tolerates no rival large enough to be one.
 
 ## Key Behaviors
 
-A mature fire dragon is a strategist. It studies its prey before it strikes, chooses the weakest point, and strikes once, decisively. It holds grudges for centuries and seeks its revenge when the revenge will be complete. It keeps a careful hoard and knows every piece in it. It speaks, though few who cross its ground hear it speak: to the dragon, nearly everything that crosses its ground is prey. It does not trust humans and does not forget that it has reason not to. It tolerates no rival large enough to be one.
+A mature fire dragon is a strategist. It studies its prey before it strikes, chooses the weakest point, and strikes once, decisively. It holds grudges for centuries and seeks its revenge when the revenge will be complete. It speaks, to its household above all, and through its steward to everyone else. It does not trust humans outside its household, and it does not forget that it has reason not to. It is preparing its death, slowly, and the store at its door grows with every year.
 
-## What the Peoples of the Border Do
+## What Its Household and Its Neighbors Do
 
-No nation claims Ch'akul Tsa'kul. The tribal peoples to the north and the Kì'ìch'chik to the south both cross it, by the routes they know, and both lose animals and lives to the dragon's badlands, and neither has found a safe way through. Caravans cross only in the season when the dragon has fed, and go far round its ground where the country allows. Some traders who carry northern goods south set metal, worked stone and things that shine at the foot of one particular mesa, and say nothing of why. Itsani priests at the southern edge read the dragon as a sign of something, and do not agree on what. Travelers who come to the badlands for the ruins of the older age, scholars and treasure-hunters both, are told by the guides which mesas not to climb, and the guides keep their fees whether or not the warning is taken. The survivors of a Kì'ìch'chik war party sent to kill it came back at the end of a season with a message, which they would not repeat.
-
-:::secret {title="The tribute at the mesa"}
-
-The dragon takes what the traders leave at the foot of its mesa, and lets their caravans cross its badlands in return. A mature dragon has learned that words can be worth more than fire, and it keeps this bargain exactly as long as it suits it. The bargain is the traders' alone; the rest of what crosses its ground is prey.
-
-:::
+A mature dragon's household does its talking. Its steward meets strangers at the edge of the range and decides whether the dragon hears of them, its traders sell what the household makes in the markets round the range, and its death-guards keep away from everyone. The peoples round the range cross it by the routes the household allows, or go far round it, and caravans that cross without leave cross in the season after the dragon has fed. A mage is turned back at the edge of the range, and one who will not turn is the dragon's business.
 
 ## Signs
 
-- A mesa-top in the badlands whose rocks are glazed and fused, as if from great heat.
-- Bones of large animals, horses and men among them, heaped at the foot of a cliff, and ash.
-- Metal, worked stone and shining things set at the foot of a mesa, and the tracks of the people who left them going away fast.
+- A mesa-top or ridge whose rocks are glazed and fused, as if from great heat.
+- Bones of large animals, horses among them, at the foot of a cliff, and ash.
+- A village at the edge of the badlands that pays tax to nobody, whose people go armed and work no magic.
 - A heat-shimmer over a box canyon at dawn, before the sun is high.
-- Caravan routes that go far round a stretch of the badlands for no reason the country explains.
+- Caravan routes that go far round a stretch of country for no reason the land explains.
 
 ## Combat Strategy
 

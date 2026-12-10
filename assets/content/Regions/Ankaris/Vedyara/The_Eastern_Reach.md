@@ -30,7 +30,7 @@ Below the Gorges the ground falls into forest that no janpoda has ever sent an a
 
 ## Converging Interests {#present}
 
-Two crossings serve the Reach and both are Hvarn ground: [[place-jnanadvar|Jnanadvar]], which envoys and scholars use, and [[place-shankhadvr|Shankhadvar]], which almost nobody uses. The smithing clans of [[place-slvrgorges|the Silver Gorges]] hold their workings by prerogatives older than the charter of [[affiliation-shikhalaya|Shikhalaya]] that supposedly grants them. Below the Gorges the forest has never received an assembly from any janpoda, and rumors of [[lore-flksenali|Senali]] enclaves there and Khazari halls above the tree line are old, consistent and unconfirmed. [[affiliation-tantsouempr|Tantsou]] keeps the way-station [[place-kwisen|Kwisen]] beyond the throat of Jnanadvar and takes a documented interest in who comes through it; its frontier officers hold an accurate register of every Vedyari caravan.
+Two crossings serve the Reach and both are Hvarn ground: [[place-jnanadvar|Jnanadvar]], which envoys and scholars use, and [[place-shankhadvr|Shankhadvar]], which almost nobody uses. Between them the ice dragon [[being-listener|the Listener]] holds the high glaciers, and the Hvarn guides steer their parties round his ground. The smithing clans of [[place-slvrgorges|the Silver Gorges]] hold their workings by prerogatives older than the charter of [[affiliation-shikhalaya|Shikhalaya]] that supposedly grants them. Below the Gorges the forest has never received an assembly from any janpoda, and rumors of [[lore-flksenali|Senali]] enclaves there and Khazari halls above the tree line are old, consistent and unconfirmed. [[affiliation-tantsouempr|Tantsou]] keeps the way-station [[place-kwisen|Kwisen]] beyond the throat of Jnanadvar and takes a documented interest in who comes through it; its frontier officers hold an accurate register of every Vedyari caravan.
 
 ## See Also {#see-also}
 
@@ -42,3 +42,4 @@ Two crossings serve the Reach and both are Hvarn ground: [[place-jnanadvar|Jnana
 - [[place-tamradvar|The Copper-Door]]
 - [[place-forestnoroad|The Forest of No Road]]
 - [[place-sangrafort|The Sangra-fort]]
+- [[being-listener|The Listener]], the ice dragon of the high Reach

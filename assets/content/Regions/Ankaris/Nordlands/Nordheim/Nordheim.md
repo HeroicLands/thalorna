@@ -24,7 +24,7 @@ Nordheim is the land of the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]], the 
 
 Jagged ranges drop straight into icy fjords along the whole coast. The coastline is so deeply cut that it holds thousands of natural harbors, and the great fjords reach far into the mountains as sheltered roads for the longship fleets. The king's seat, [[place-knalthstead|Knalthstead]], stands on that water, and so does [[place-domsey|Domsei]], the low ting island in Nordheim's waters where the five kingdoms meet every seventh year.
 
-Behind the coast the interior mixes boreal forest, glacial valleys and high tundra. The caribou herds migrate across the high plateau, and the most isolated clans live up there, far from any harbor. The interior keeps the kingdom's oldest and strangest places: [[place-horgsvangur|Horgsvangur]], the altar-field older than any present kingdom, and the blighted valley of [[place-haulonna|Thalmdal]], where a destroyed [[lore-flksenali|Senali]] enclave's corruption is creeping into the highland clans' hunting grounds. To the south the [[place-nalthmark|Nalthmark]] road runs down past the last fenced farms to the forest frontier.
+Behind the coast the interior mixes boreal forest, glacial valleys and high tundra. The caribou herds migrate across the high plateau, and the most isolated clans live up there, far from any harbor. A young ice dragon, [[being-skalfinda|Skalfinda]], keeps a glacier at the head of one of the high valleys, and the clans nearest it treat her as part of the winter. The interior keeps the kingdom's oldest and strangest places: [[place-horgsvangur|Horgsvangur]], the altar-field older than any present kingdom, and the blighted valley of [[place-haulonna|Thalmdal]], where a destroyed [[lore-flksenali|Senali]] enclave's corruption is creeping into the highland clans' hunting grounds. To the south the [[place-nalthmark|Nalthmark]] road runs down past the last fenced farms to the forest frontier.
 
 Off the northwestern coast lie volcanic islands where hot springs warm the ground through the depths of winter.
 
@@ -58,6 +58,12 @@ On the coast the work goes on as it does every year. The fleets run the fjords, 
 
 [[place-raltholm|Raltholm]]
 : the holm of the hersvald's horn
+
+[[being-skalfinda|Skalfinda]]
+: the ice dragon of the high country
+
+[[place-skalfindaice|Skalfinda's Glacier]]
+: the glacier where Skalfinda keeps her lair
 
 [[place-skraldborg|Skraldborg]]
 : the hill fort above the headland

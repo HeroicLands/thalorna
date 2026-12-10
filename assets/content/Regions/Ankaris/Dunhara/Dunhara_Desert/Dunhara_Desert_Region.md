@@ -87,7 +87,7 @@ The desert lives on its herds and its roads. Camels, sheep and goats give milk, 
 
 ## Dangers {#dangers}
 
-Thirst is the first danger and the commonest killer, and the guides exist because of it. After thirst come people. The [[lore-sowidesclt|Sovidur]] of the Khazrin steppe raid the northern wells, and the Kinless, cast out by their own kin and owed nothing by anyone, take what they can from caravans that travel without a guide's protection. In the south the dead of the old vaults walk against the pastures in some years, and the Pale Floor kills caravans that cross it on the wrong day.
+Thirst is the first danger and the commonest killer, and the guides exist because of it. After thirst come people. The [[lore-sowidesclt|Sovidur]] of the Khazrin steppe raid the northern wells, and the Kinless, cast out by their own kin and owed nothing by anyone, take what they can from caravans that travel without a guide's protection. In the south the dead of the old vaults walk against the pastures in some years, and the Pale Floor kills caravans that cross it on the wrong day. Among the mesas a young fire dragon, [[being-ghavash|Ghavash]], has taken a volcanic plug and two of the oases on the tribes' circuits, and he burns caravans on the roads to the Vilérian shore.
 
 ## See Also {#see-also}
 
@@ -96,6 +96,12 @@ Thirst is the first danger and the commonest killer, and the guides exist becaus
 
 [[affiliation-dunhartrbs|Dunhara Tribes]]
 : the confederations that range this desert
+
+[[being-ghavash|Ghavash]]
+: the young fire dragon among the mesas
+
+[[place-burnedcrag|The Burned Crag]]
+: the volcanic plug Ghavash has taken for his lair
 
 [[place-amradadrgn|Amradad Region]]
 : the Kingdom's country north-west of the desert

@@ -284,35 +284,33 @@ When a dragon dies, its soul transits to the spirit realm. There it joins the _d
 
 What is certain is that the dragon ancestor pool is _powerful_. Other forces in the spirit realm do not challenge it. Predator spirits do not attack it. Other gods' agents do not interfere with it. The dragon ancestors' collective Aura, even diluted across however many dragon souls have accumulated, is enough to ward against any threat the realm contains. Dragons in death are even more imposing, as a collective, than they were individually in life.
 
-The pool functions as the dragons' totem and afterlife in one. Surviving dragons, in life, presumably have some relationship with their ancestor pool—whether through dreams, through ritual, through the mediation of dragons who serve as bridges to the dead, or through some other means is not part of mortal-accessible knowledge. The dragons do not share their internal cosmology.
+The pool functions as the dragons' totem and afterlife in one. Surviving dragons, in life, presumably have some relationship with their ancestor pool—whether through dreams, through ritual, through the mediation of dragons who serve as bridges to the dead, or through some other means is not part of mortal-accessible knowledge. The dragons share little of their internal cosmology.
 
-### The Vilérian Compact and Its Betrayal
+### The Bargain and Its Refusal
 
-In the years before the founding of the [[affiliation-ordoarcanis|Thordimalon]] (the Arcane Order), the Vilérian Republic, locked in the Helionite war, found itself losing to mage-warlords whose unrestricted arcane work was tearing through the Republic's legions. The Republic needed something that could break magic, and it discovered that dragons, by their nature, did exactly that.
+In the years before the founding of the [[affiliation-ordoarcanis|Thordimalon]] (the Arcane Order), the Vilérian Republic, locked in the Helionite war, found itself losing to mage-warlords whose unrestricted arcane work was tearing through the Republic's legions. The Republic needed something that could break magic, and dragons, by their nature, did exactly that.
 
-How the Republic made contact with dragons is not part of the documented record. The Order's archives, suppressed and incomplete, do not say. What the records do say is that the Republic and the dragons reached some kind of agreement, and that dragons participated in the war, and that the Helionite mages were broken and the war ended.
-
-What was promised to the dragons in exchange for their participation is not known. The agreement may have included specific lands, specific recognitions, specific freedoms, specific protections. It may have included something stranger and more particular—concessions on matters that mattered to dragons in ways the Republic understood imperfectly. Whatever was promised, it was substantial enough that the dragons agreed.
+What the Republic had to offer them came out of [[place-theradon2|Theradon]]. A mage-warlord there had killed dragons and taken their souls at the transit, binding them into jars, and in 330 BF the Republic took his workshop and the jars with it ([[lore-dragondead|The Dragon Dead at Theradon]]). A dragon cannot be threatened with its body; it can be threatened with its dead. The Republic offered the return of the bound to the pool, and the dragons' price was the war ([[lore-thebargain|The Bargain]]). Nothing of the terms was written down, and the agreement ran as a term of years, renewed every year.
 
 The [Dragon Riders]{.name data-type="affiliation"} stood as a corps for nearly three centuries, from the war on. Around 45 BF the Republic did not renew the arrangement, the Riders were disbanded and the [[place-eyriearvel|Eyrie of the Dragon Riders]] at [[place-arvel|Arvel]] was sealed. The reason usually given is that the dragons' presence was incompatible with the Thordimalon, chartered in 73 BF out of the conquered Helionite College of Arcane Philosophy: its research would fail and its training would be impossible beside creatures that unravel magic.
 
-The Republic chose to break faith. The specifics—what was done, when, by whom—are among the most carefully suppressed records in Vilérian history. What seems certain: many dragons were killed. Some escaped. Some may have been captured, bound, or driven into hiding. The Dragon Riders who had bonded with dragons during the war were quietly disbanded; their dragons were taken from them, killed, or vanished.
+The Republic refused the return as well, and broke faith. The specifics—what was done, when, by whom—are among the most carefully suppressed records in Vilérian history. What seems certain: many dragons were killed. Some escaped. Some may have been captured, bound, or driven into hiding. The Dragon Riders who had served with dragons during the war were quietly disbanded; their dragons were taken from them, killed, or vanished. The jars were never returned, and they are still held ([[lore-ridersdisb|The Lease Refused]]).
 
-The killed dragons' souls went to the dragon ancestor pool. Their grievances are remembered there. The surviving dragons remember directly. Wherever they are now, however many remain, they have not forgotten and they have not forgiven.
+The killed dragons' souls went to the dragon ancestor pool. Their grievances are remembered there. The surviving dragons remember directly. Wherever they are now, however many remain, they have not forgotten and they have not forgiven. What the jars mean to them, and how they order their lives round the danger of the transit, is in [[lore-flkdragon|Dragon Folk]].
 
 ### The Dragons Now
 
-Where the surviving dragons are, what they are doing, and what they intend are open questions. Several patterns are possible:
+Some living dragons are known by name to the peoples who live near them ([[lore-flkdragon#known-dragons|Dragon Folk]]), all far from the west. They live openly, keep human households, and take sides in their kind's quarrel over the debt. How many others there are, where they are, and what they intend are open questions. Of the dragons nobody knows of, several patterns are possible:
 
-- **Hidden and waiting.** The surviving dragons may be in deep hiding, perhaps in remote regions of Thalorna that mortals do not visit, biding time until conditions favor their return. Centuries of suppressed grievance may translate into patient strategy.
-- **Scattered and broken.** The Republic's betrayal may have done more damage than even the dragon ancestor pool can repair. The survivors may be few, isolated, and individually limited in what they can do—though even a few dragons remain enormously powerful by mortal standards.
-- **In contact with mortals.** Some surviving dragons may have made cautious contact with particular mortal individuals or groups—sharing some knowledge, accepting some service, building relationships outside the Order's awareness. Such contacts would necessarily be discreet.
-- **Preparing.** The surviving dragons, possibly in counsel with the ancestor pool through whatever means dragons use for spirit-world consultation, may be preparing some response to the betrayal. The response may be slow—dragon time-scales are not human time-scales—but it may be coming.
-- **Some combination.** Different dragons in different places may be doing different things. The dragon nation, if it can be called that, is not necessarily unified in its approach to the post-betrayal era.
+- **Hidden and waiting.** Some may be in deep hiding, perhaps in remote regions of Thalorna that mortals do not visit, biding time until conditions favor their return. Centuries of suppressed grievance may translate into patient strategy.
+- **Scattered and broken.** The Republic's betrayal may have done more damage than even the dragon ancestor pool can repair. The unknown dragons may be few, isolated, and individually limited in what they can do—though even a few dragons remain enormously powerful by mortal standards.
+- **In contact with the powers.** Some may have opened dealings with a human power beyond their own households—a court, a temple, an order—outside the Order's awareness.
+- **Preparing.** The dragons, possibly in counsel with the ancestor pool through whatever means dragons use for spirit-world consultation, may be preparing some response to the betrayal. The response may be slow—dragon time-scales are not human time-scales—but it may be coming.
+- **Some combination.** Different dragons in different places may be doing different things. The known dragons are not unified: they quarrel over whether to bargain, fight or let the bound go, and over who speaks for their dead.
 
-The Order and the [[affiliation-vylarinmpr|Empire]] have spent nearly eight centuries hoping the dragons forget. This is a false hope. Dragons do not forget. The dragon ancestor pool does not forget. The question is not whether the betrayal will eventually have consequences but when, in what form, and whether the consequences will be addressable when they arrive.
+The Order and the [[affiliation-vylarinmpr|Empire]] have spent nearly seven centuries hoping the dragons forget. This is a false hope. Dragons do not forget. The dragon ancestor pool does not forget. The question is not whether the betrayal will eventually have consequences but when, in what form, and whether the consequences will be addressable when they arrive.
 
-The GM has wide latitude in deciding the dragons' current state and intentions for any given campaign. The cosmological framework supports any of the possibilities above; campaigns can be constructed around discovering which apply, around encountering specific surviving dragons, around the ancestor pool's eventual response, or around the slow return of dragons to the open world after their long withdrawal.
+The GM has wide latitude in deciding the dragons' current state and intentions for any given campaign. The cosmological framework supports any of the possibilities above; campaigns can be constructed around discovering which apply, around encountering specific dragons, around the ancestor pool's eventual response, or around a hidden dragon coming out into a world that has forgotten it.
 
 ## Necromancy
 
@@ -444,7 +442,7 @@ The damaged soul's fate is therefore proportionally worse, on average, than the 
 
 **The spirit realm itself can be a setting.** Campaigns can involve travel to the spirit realm—by shamans, by mortals using thin places, by characters undergoing near-death experiences. Such episodes are dangerous (predators, lost-soul vulnerability) and require careful framing. Few mortals can survive prolonged time in the spirit realm; the GM should set the limits clearly.
 
-**Some questions remain deliberately open.** Where new souls come from. What lies in the gods' planes specifically. The full structure of other planes. How dragons reproduce, how long dragons live, what dragons think. The cosmology supports multiple answers; the GM should choose what works for the campaign and leave the rest unsettled.
+**Some questions remain deliberately open.** Where new souls come from. What lies in the gods' planes specifically. The full structure of other planes. What dragons hear from their dead, and whether an egg truly quickens when one of them returns; Dragon Folk sets out what is known of their eggs, ages and households. The cosmology supports multiple answers; the GM should choose what works for the campaign and leave the rest unsettled.
 
 ## See Also
 

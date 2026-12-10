@@ -3,7 +3,7 @@ shortcode: ashcountry
 name: {full: The Ash Country, kiichek: ["K'aipukal"]}
 type: place
 subType: region
-description: "The first country of the waste below the gate: ash terraces, boiling ground, black glass and a dead mountain where the Old Fire Dragon lairs."
+description: "The first country of the waste below the gate: ash terraces, boiling ground, black glass and a dead mountain where the old fire dragon Ch'umel Sh'aqal lairs."
 tags: [region, waste]
 data:
   demonym: null
@@ -29,7 +29,7 @@ The country's landmarks are its dangers:
 
 - **[[place-boilingground|The Boiling Ground]]**, a field of geysers and mud pots that open without warning, two days south of the Stair.
 - **[[place-mirrormountain|Mirror Mountain]]**, a hill of standing slabs of obsidian where warriors go to see their deaths.
-- **[[place-deadmountain|The Dead Mountain]]**, a cold cone among the hot ones, with a cavern at its foot where the [[being-oldfrdrg|Old Fire Dragon]] lairs.
+- **[[place-deadmountain|The Dead Mountain]]**, a cold cone among the hot ones, with a cavern at its foot where the old fire dragon [[being-chumelshaqal|Ch'umel Sh'aqal]] lairs.
 - **[[place-quietsill|The Quiet Sill]]**, a mile of bare gray four days below the Stair, where ash will not settle and footsteps make no sound.
 - **The first three of [[place-sevenhouses|the Seven Houses]]**, standing a few days apart along the line of the mountains.
 
@@ -41,7 +41,7 @@ The sky over the Ash Country is seldom blue. By day it is yellow or brown with a
 
 The ash itself kills more than anything that lives in it. An ash-storm rises in an hour, fills the air so thickly that a man cannot see his hand, and lays down a drift that buries a sleeping party where it lies. The returners' rule is to keep walking through a storm, roped together, with cloth over the mouth, and never to lie down in it. Under the ash the ground is treacherous: a crust over a boiling pool looks like any other ash, and a sinkhole opens where a party stood the day before.
 
-The beasts of the Ash Country are the waste's best known. Scorpion-things with plates the size of a man's head move across the ash at dusk, and packs of hairless dog-shaped things follow a party for days, waiting for the weakest to fall behind. The Old Fire Dragon hunts the whole country, and the glazed swathes it leaves across the ash, where fire has been breathed across it, run for miles.
+The beasts of the Ash Country are the waste's best known. Scorpion-things with plates the size of a man's head move across the ash at dusk, and packs of hairless dog-shaped things follow a party for days, waiting for the weakest to fall behind. The dragon hunts the whole country, and the glazed swathes she leaves across the ash, where fire has been breathed across it, run for miles.
 
 ## What the Returners Say
 
@@ -82,8 +82,8 @@ The Ash Country quarrels over what comes out of it. The keepers of the storehous
 [[place-quietsill|The Quiet Sill]]
 : the gray road through the ash
 
-[[being-oldfrdrg|Old Fire Dragon]]
-: the wyrm of the ash plains
+[[being-chumelshaqal|Ch'umel Sh'aqal]]
+: the dragon of the Dead Mountain
 
 [[being-ashcairn|Kulikok]]
 : the scorpion-things of the ash

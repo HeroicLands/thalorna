@@ -70,6 +70,9 @@ This year a Helionite scholar has leave to measure the door for a book that will
 [[lore-thebargain|The Bargain]]
 : the lease the Riders served under
 
+[[lore-flkdragon|Dragon Folk]]
+: the dragons the Riders served, as a people
+
 [[lore-eaglecityrse|The Raising of the Eagle City]]
 : the walling of the hill over the galleries
 

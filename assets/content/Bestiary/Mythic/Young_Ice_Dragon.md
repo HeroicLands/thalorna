@@ -3,7 +3,7 @@ shortcode: yngicdrg
 name: {full: Young Ice Dragon}
 type: being
 subType: creature
-description: "A young apex ice-wyrm of high peaks and glaciers, methodical and cold rather than aggressive, mastering the frozen air."
+description: "An ice dragon in its first century or so, sixteen to twenty-four feet long: patient and methodical where a young fire dragon is reckless, curious about the people round it, and still choosing the ground it will hold."
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
@@ -15,7 +15,7 @@ data:
   homes: []
   affiliations: {}
   gender: null
-  species: null
+  species: flkdragon
   age: null
   born: "unknown"
   frame: null
@@ -357,7 +357,7 @@ The glacier fills the head of the valley like a frozen river, blue in its cracks
 
 # Dossier {#dossier}
 
-The Young Ice Dragon is an ice dragon in its first century or so: sixteen to twenty-four feet long, with wings of twenty-four feet and more, a hunter of high peaks and glaciers that is methodical and cold where a young fire dragon would be reckless. It masters the frozen air, breathes supercooled mist that freezes flesh, and radiates a cold that kills. Like every dragon it is a mortal creature with a soul of vast scale, and its channeling floods the magic round it so that a mage's workings misfire near it. It was hatched long after the [Vilérian Republic]{.name data-type="affiliation/polity"} broke faith with the dragons, and it carries that memory as every dragon does. One hunts the glacial valleys and high tundra behind the coast of [[place-nordheim|Nordheim]], where the caribou herds cross the high plateau and the most isolated clans of the north live far from any harbor.
+The Young Ice Dragon is a dragon in its first century or so that has grown up in ice country: sixteen to twenty-four feet long, with wings of twenty-four feet and more, a hunter of high peaks and glaciers that is methodical and cold where a young fire dragon would be reckless. It masters the frozen air, breathes supercooled mist that freezes flesh, and carries a cold round it that kills. Like every dragon ([[lore-flkdragon|Dragon Folk]]) it is mortal, with a soul of vast scale, and its channeling floods the magic round it so that a mage's workings misfire near it. It was hatched long after the [Vilérian Republic]{.name data-type="affiliation/polity"} refused the dragons their dead, and it knows that grievance as a story its elders tell. [[being-skalfinda|Skalfinda]], of the high country behind [[place-nordheim|Nordheim]], is one.
 
 ## Presentation
 
@@ -365,15 +365,15 @@ A young ice dragon is lean, long-necked and long-tailed, built for climbing ice 
 
 ## In the Land
 
-Behind Nordheim's fjord coast the interior mixes boreal forest, glacial valleys and high tundra, and in the long winter the country is dark for months. The young ice dragon has claimed a glacier at the head of a valley in the high country, with a lair in the ice caves under it, and it hunts the plateau round it: caribou, elk, musk-oxen and the herds of the clans that follow the caribou. In winter it ranges widely through the dark, and in summer it keeps to the glacier and the high snow. It is still building its territory and its hoard, and it is seen more often than an older dragon would be, sitting on a ridge of ice above a valley, watching.
+Young ice dragons are found in the high cold: glacial valleys, high tundra and the ice caves at the snouts of glaciers. A young dragon claims a glacier or a high valley with a lair in the ice, and hunts the plateau round it: caribou, elk, musk-oxen and the herds of the people who follow them. In winter it ranges widely through the dark, and in summer it keeps to the high snow. It is seen more often than an older dragon, sitting on a ridge of ice above a valley, watching.
 
 ## Key Behaviors
 
-A young ice dragon is patient and methodical. It studies its prey and its ground before it hunts, chooses its moment, and strikes from above out of a winter storm or the dark. It does not waste effort. It is territorial and drives off other predators, wolves, bears, other dragons, but it is slower to rage than a young fire dragon, and it can be curious about men and watch them for days. It gathers a hoard of what it takes, bright metal and carved bone from the clans' camps. It remembers what its kind remembers about humans, and it is wary of them.
+A young ice dragon is patient and methodical. It studies its prey and its ground before it hunts, chooses its moment, and strikes from above out of a winter storm or the dark. It does not waste effort. It drives off other predators, but it is slower to rage than a young fire dragon, and it can be curious about people and watch them for days. It has seldom chosen its dying place, and the people it watches longest are often the ones who become its household.
 
-## What the Clans Do
+## What Its Neighbors Do
 
-The highland clans of the plateau, who follow the caribou far from any harbor and keep to the old places, have lived beside ice dragons in the high country for longer than the kingdom's skalds can count, and they treat the dragon as part of the winter. They move their herds away from the glacier when the frost comes early, leave the carcass of a caribou on the ice at the start of each winter where the dragon can see it, and do not hunt on its glacier. A clan that has lost herds to it sends its best hunters to the coast to ask the hall for help, and the hall, which is a long way off and has its own troubles, sends advice. The skalds in the coastal halls tell of heroes who went up to the ice to kill a dragon, and in the halls nearest the high country the tales end badly.
+Herding peoples who live beside an ice dragon treat it as part of the winter. They move their herds away from its glacier when the frost comes early, leave a carcass on the ice where it can see it, and do not hunt on its ground. A people that has lost herds to it sends its hunters to ask a distant lord for help, and gets advice. Mages keep away from it, and the skalds and singers of the lowlands tell of heroes who went up to the ice to kill a dragon; in the halls nearest the high country those tales end badly.
 
 ## Signs
 

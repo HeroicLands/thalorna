@@ -66,6 +66,10 @@ The [[lore-flkkhazar|Khazari]]. The Deep Folk. The Stone-Wrights. A nearly blind
 
 In the deepest past, the Senali and the Khazari lived and worked together under some form of shared accord—what fragmentary traditions call [[lore-oldcompact|the Old Compact]]. This cooperation produced wonders that neither race could have achieved alone. But something shattered the Compact in an age before human memory, and the two elder races separated completely. They do not speak to each other. They do not trade. Neither will discuss the breach with humans. Whatever happened, it has not been forgiven across thousands of years of silence.
 
+### The Dragons
+
+The [[lore-flkdragon|Dragon Folk]] are a mortal people of vast souls, near whom magic comes apart. Their one real danger is the hour of their death, when a dragon's soul can be taken, so each of them prepares its dying place over centuries and keeps a human household to guard it. They are few, and every dragon known lives far from the west. They want back the dead the Vilérian Empire still holds in jars, and they disagree among themselves about how.
+
 ## Pantheons
 
 ```sql
