@@ -3,7 +3,7 @@ shortcode: tirnuhall
 name: {full: The Silenced Hall of Tirnugram, en: [The Silenced Hall]}
 type: place
 subType: site
-description: "The roofless temple hall of a janpoda burned with its sabhra inside by the conch-door adventurer about 320 AF, its doors bricked up by order of the Melka and its bronze bell still hanging unrung in the gate."
+description: "The roofless temple hall of a janpoda burned with its sabhra inside by the conch-door adventurer about 240 AF, its doors bricked up by order of the Melka and its bronze bell still hanging unrung in the gate."
 tags: [ruin, sacred, hill]
 data:
   demonym: null
@@ -13,7 +13,7 @@ data:
   packFolder: vedyara
 ---
 
-**The Silenced Hall** stands in the hill country below the conch-door road, on the way up to [[place-sangrafort|the Sangra-fort]], and it is the whole of what is left of a janpoda. [Tirnugram]{.name data-type="place/settlement"}, the village of the bell, refused the conch-door adventurer about 320 AF, and he shut its sabhra in this hall and fired the roof ([[lore-silenthall|the Silenced Hall]]). The [Mahva-Melka]{.name data-type="lore/gathering"} of 320 mourned the janpoda on the roll, divided its land, and had the doors bricked up.
+**The Silenced Hall** stands in the hill country below the conch-door road, on the way up to [[place-sangrafort|the Sangra-fort]], and it is the whole of what is left of a janpoda. [Tirnugram]{.name data-type="place/settlement"}, the village of the bell, refused the conch-door adventurer about 240 AF, and he shut its sabhra in this hall and fired the roof ([[lore-silenthall|the Silenced Hall]]). The [Mahva-Melka]{.name data-type="lore/gathering"} of 240 mourned the janpoda on the roll, divided its land, and had the doors bricked up.
 
 ## Not a Blood-field
 
@@ -28,7 +28,7 @@ That does not make the hall a pleasant place at night. The hill people keep away
 
 ## Layers {#history}
 
-About 320 AF the adventurer who came over the conch-door refused by Tirnugram shut its sabhra in this hall and fired the roof ([[lore-silenthall|the Silenced Hall]], [[lore-conchdoor|the Conch-Door Incursion]]). The sabhra burned with the janpoda's survey, boundary register and genealogies, and the janpoda did not survive. The Mahva-Melka of that year mourned it on the roll in the same ten days in which it swore the Third Compact ([[lore-thirdcmpct|the Third Compact]]), and ordered the doors bricked to the lintel with the Melka's own brick and the clapper taken out of the bell. The priests struck the adventurer's name from their speech. The hill villages that took Tirnugram's land have held it since, and the division is about four centuries old.
+About 240 AF the adventurer who came over the conch-door refused by Tirnugram shut its sabhra in this hall and fired the roof ([[lore-silenthall|the Silenced Hall]], [[lore-conchdoor|the Conch-Door Incursion]]). The sabhra burned with the janpoda's survey, boundary register and genealogies, and the janpoda did not survive. The Mahva-Melka of that year mourned it on the roll in the same ten days in which it swore the Third Compact ([[lore-thirdcmpct|the Third Compact]]), and ordered the doors bricked to the lintel with the Melka's own brick and the clapper taken out of the bell. The priests struck the adventurer's name from their speech. The hill villages that took Tirnugram's land have held it since, and the division is about four centuries old.
 
 ## What Is There {#present}
 

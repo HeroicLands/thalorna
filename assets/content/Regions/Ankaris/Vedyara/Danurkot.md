@@ -36,7 +36,7 @@ Its priests are of the janpoda and are not of the Mahajaya temple. The two estab
 
 ## History {#history}
 
-The town grew up below the bow-fort, and the fort is older than the town and than the janpoda. The four academies were founded inside it about 780 BF, in the age of [[lore-hghlndfndn|the Highland Foundations]], and the town has lived by them since: the lodging-houses, the bowyers and the provisioners all trace to the academies' trade. The one occasion on which the janpoda used its prerogatives against a patron was about 415 AF, when the masters recalled every graduate in Daunapur's service ([[lore-hghlndwar|the Highland War]]); the graduates who stayed were struck from the rolls, and the Festival of the Returning is kept in the town every autumn for those who came home. Daunapur's reprisal column turned back at the sight of the walls.
+The town grew up below the bow-fort, and the fort is older than the town and than the janpoda. The four academies were founded inside it about 780 BF, in the age of [[lore-hghlndfndn|the Highland Foundations]], and the town has lived by them since: the lodging-houses, the bowyers and the provisioners all trace to the academies' trade. The one occasion on which the janpoda used its prerogatives against a patron was about 335 AF, when the masters recalled every graduate in Daunapur's service ([[lore-hghlndwar|the Highland War]]); the graduates who stayed were struck from the rolls, and the Festival of the Returning is kept in the town every autumn for those who came home. Daunapur's reprisal column turned back at the sight of the walls.
 
 ## The Present {#present}
 

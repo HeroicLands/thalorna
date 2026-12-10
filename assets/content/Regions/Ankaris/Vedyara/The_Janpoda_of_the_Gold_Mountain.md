@@ -179,7 +179,7 @@ The three Mahajaya temples were raised about fifteen centuries ago, within a cen
 
 About 80 BF raiders from a neighboring hill kingdom took a month's gold from the weighing-station. Bharyastan's king Dursabira rode them down in the gorges and returned the gold by weight, and at the next weighing the janpoda and the king swore the treaty of horse for gold ([[lore-lastgldrd|the Last Gold Raid]]). The guard was raised to three hundred, observation posts were set on the high slopes and the Raiders' Cairn stands where the raiders fell.
 
-About 415 the kingdom of Daunapur marched on Suvargeri with Danurkot graduates in its companies. The academies recalled them, and they rode with Bharyastan's horse to stop the host at Sharamukha ([[lore-hghlndwar|the Highland War]]). Suvargeri has not been seriously threatened since.
+About 335 the kingdom of Daunapur marched on Suvargeri with Danurkot graduates in its companies. The academies recalled them, and they rode with Bharyastan's horse to stop the host at Sharamukha ([[lore-hghlndwar|the Highland War]]). Suvargeri has not been seriously threatened since.
 
 ## Outside the Ladder
 

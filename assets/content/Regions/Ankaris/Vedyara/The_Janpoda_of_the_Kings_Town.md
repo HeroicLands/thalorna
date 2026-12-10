@@ -83,7 +83,7 @@ sohl: {system: {commonSkills: [vedyarlng]}}
 
 The **Rajepur Janpoda** dissolved its own kingdom, and it has opened every session of its assembly since by reciting the kings it ended. It is the federation of the villages of the [[place-mahanodi|Mahanodi floodplain]] in the central plains, one of the larger and wealthier janpodas of the [[affiliation-janpdsvdyr|Mahva-Sangra]], and it took its name and its temple-seat from the ruins of a royal capital. Every Vedyari course in political philosophy teaches it as the classical case of a janpoda that _replaced_ a kingdom where the others grew up beside one. The janpoda holds the land of [[place-rajepurjnpd|Rajepur Janpoda]].
 
-The "King's-Town" of the name is a memory. There has been no king here for nine hundred years and more.
+The "King's-Town" of the name is a memory. There has been no king here for eight hundred years and more.
 
 Visiting scholars are met at the gate of [[place-rajavalilib|the Rajavali Library]] by one of the **Memory-Keeper**'s junior scribes, and the first thing the scribe tells them is a warning. "If you have come for the [Day of the Dissolution]{.name data-type="lore/gathering"}, you will get nothing done on it. Nobody sells, nobody works, nobody opens a book but the one being read aloud. Come the day after, and the whole town will want to tell you why."
 
@@ -110,7 +110,7 @@ The sabhra met for forty days. It declared the kingdom dissolved and the dynasti
 - The royal army was disbanded, and its men were given parcels of land and taken into the cultivating and artisan households of the new janpoda.
 - The council-chamber was kept, and the record in it was kept whole.
 
-The classical chronicles put this in the first year of [[lore-agecopyists|the Age of Copyists]] (1 AC) in [[lore-mdstncnt|the Madustan count]], 241 BF in the [[affiliation-vylarinmpr#the-vylarian-calendar|Vilérian reckoning]], some nine hundred and sixty years ago. Rajepur has governed itself by the same arrangement ever since, with adjustments at the margins.
+The classical chronicles put this in the first year of [[lore-agecopyists|the Age of Copyists]] (1 AC) in [[lore-mdstncnt|the Madustan count]], 241 BF in the [[affiliation-vylarinmpr#the-vylarian-calendar|Vilérian reckoning]], some eight hundred and eighty years ago. Rajepur has governed itself by the same arrangement ever since, with adjustments at the margins.
 
 [[lore-fortydays|The Forty Days]] records the sabhra's answer:
 
@@ -132,7 +132,7 @@ _Gloss._ The last four words are the whole of the matter, and the chronicler wro
 shaltun. kaldunganstal sotra shaltu kartum varsu orsa, le lepika vena nortu navu shaltu shem lipak.
 :::
 
-The janpoda kept no soldiers after the dissolution. About 525 a kingdom up the river took its head-gate village of Khandapur for a season and was put out by Chendrapur's money and a hired company, and the sabhra signed a formal protection with the city for grain and copyists ([[lore-rjprprotct|Rajepur Under Protection]]).
+The janpoda kept no soldiers after the dissolution. About 445 a kingdom up the river took its head-gate village of Khandapur for a season and was put out by Chendrapur's money and a hired company, and the sabhra signed a formal protection with the city for grain and copyists ([[lore-rjprprotct|Rajepur Under Protection]]).
 
 ## The Memory-Keeper
 

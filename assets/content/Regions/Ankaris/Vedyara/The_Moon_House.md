@@ -20,7 +20,7 @@ It is low, wide and old. The oldest court is a plain square of unornamented ston
 
 ## The Hall of Nine Seats
 
-The [Nine Houses]{.name data-type="affiliation"} sit in one hall, on nine seats that are physically the same seat repeated: same height, same stone, same distance from the dais. The point is made by the furniture and is not made in words. A **Kulena** takes his seat by his house's charter and the crown's confirmation, and the crown has twice refused a confirmation and has never explained either refusal. The seats were set at one height by [[lore-moonsettle|the Moon House Settlement]] about 312 AF.
+The [Nine Houses]{.name data-type="affiliation"} sit in one hall, on nine seats that are physically the same seat repeated: same height, same stone, same distance from the dais. The point is made by the furniture and is not made in words. A **Kulena** takes his seat by his house's charter and the crown's confirmation, and the crown has twice refused a confirmation and has never explained either refusal. The seats were set at one height by [[lore-moonsettle|the Moon House Settlement]] about 232 AF.
 
 The dais is one step and no more. A Maharava of [[affiliation-chendrapur|Chendrapur]] sits above his court by the thickness of a stair tread, which visiting envoys from the kingdoms find either charming or insolent depending on what they came to ask for.
 

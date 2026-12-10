@@ -23,7 +23,7 @@ The senior priest of Sangema is **Sabhapavi of the Melka**. He convenes the twel
 
 ## The Roll
 
-The temple keeps the roll of the janpodas: which of them sent a delegation to each Melka, which circuit each belongs to, which have been recognized as newly formed, and which have collapsed since the previous assembly and been formally mourned. The reckoning of about six thousand temple-republics in the confederation is the roll's, and everyone who quotes it quotes Sangema. The most remembered entry is [Tirnugram]{.name data-type="affiliation/polity"}, mourned at the Melka of 320 in the same ten days [[lore-thirdcmpct|the Third Compact]] was sworn ([[lore-silenthall|the Silenced Hall]]); its descendants have never accepted the division of its land.
+The temple keeps the roll of the janpodas: which of them sent a delegation to each Melka, which circuit each belongs to, which have been recognized as newly formed, and which have collapsed since the previous assembly and been formally mourned. The reckoning of about six thousand temple-republics in the confederation is the roll's, and everyone who quotes it quotes Sangema. The most remembered entry is [Tirnugram]{.name data-type="affiliation/polity"}, mourned at the Melka of 240 in the same ten days [[lore-thirdcmpct|the Third Compact]] was sworn ([[lore-silenthall|the Silenced Hall]]); its descendants have never accepted the division of its land.
 
 The roll is also the standing argument. Which circuit a border janpoda belongs to has gone to litigation, in one case for two hundred and ten years, and the temple is where the litigation is heard.
 

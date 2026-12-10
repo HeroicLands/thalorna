@@ -3,7 +3,7 @@ shortcode: ludrapur
 name: {full: Ludrapur}
 type: place
 subType: site
-description: "The walled capital of the march kingdom of Marupal, burned by the Storm of the Hundred Banners in 315 AF and never reoccupied: a wall-circuit, a burned palace mound and an empty temple off the road between the coast and Ashvapada, where the march companies winter."
+description: "The walled capital of the march kingdom of Marupal, burned by the Storm of the Hundred Banners in 235 AF and never reoccupied: a wall-circuit, a burned palace mound and an empty temple off the road between the coast and Ashvapada, where the march companies winter."
 tags: [ruin, frontier, fortified]
 data:
   demonym: null
@@ -13,7 +13,7 @@ data:
   packFolder: vedyara
 ---
 
-**Ludrapur**, the walled town, was the capital of the march before [[affiliation-bhumipal|Bhumipal]] existed. It lies a few miles off [[place-marchroad|the march road]] between [[place-sandyapur|Sandyapur]] and [[place-ashvapada|Ashvapada]], on a rise above a seasonal river that is dry for eight months of the year. In 315 AF the host of [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] came down the road after destroying the kingdom's army at [[place-lantustal|Lantustal]], and burned it ([[lore-marupalfl|the Fall of Marupal]]). Nobody has lived in it since.
+**Ludrapur**, the walled town, was the capital of the march before [[affiliation-bhumipal|Bhumipal]] existed. It lies a few miles off [[place-marchroad|the march road]] between [[place-sandyapur|Sandyapur]] and [[place-ashvapada|Ashvapada]], on a rise above a seasonal river that is dry for eight months of the year. In 235 AF the host of [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] came down the road after destroying the kingdom's army at [[place-lantustal|Lantustal]], and burned it ([[lore-marupalfl|the Fall of Marupal]]). Nobody has lived in it since.
 
 ## What Is There
 
@@ -29,7 +29,7 @@ The dead of Ludrapur were the townspeople, killed in their streets, and the town
 
 ## Layers {#history}
 
-Ludrapur was the capital of the march kingdom of Marupal. In the spring of 315 AF [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] destroyed the kingdom's army at [[place-lantustal|Lantustal]] ([[lore-marupalfl|the Fall of Marupal]]), came down the march road and burned the town, killing the townspeople in their streets. About a generation later the Bhumipal court carried the temple's image down to Sandyapur and installed it there, leaving the temple at Ludrapur without a god. The Samontas who raised Bhumipal in the empty march ([[lore-bhmplraise|the Raising of Bhumipal]]) seated their court at Sandyapur and never moved back in, and the town has been a ruin of walls and mounds since.
+Ludrapur was the capital of the march kingdom of Marupal. In the spring of 235 AF [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] destroyed the kingdom's army at [[place-lantustal|Lantustal]] ([[lore-marupalfl|the Fall of Marupal]]), came down the march road and burned the town, killing the townspeople in their streets. About a generation later the Bhumipal court carried the temple's image down to Sandyapur and installed it there, leaving the temple at Ludrapur without a god. The Samontas who raised Bhumipal in the empty march ([[lore-bhmplraise|the Raising of Bhumipal]]) seated their court at Sandyapur and never moved back in, and the town has been a ruin of walls and mounds since.
 
 ## What Is There Now {#present}
 

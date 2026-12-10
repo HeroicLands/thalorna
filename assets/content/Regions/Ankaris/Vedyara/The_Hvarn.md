@@ -112,7 +112,7 @@ Lowland parties also ask for guides out of turn. The Hvarn give out their work o
 
 The Hvarn have no kings and no founding charter. Their order is the rotation, and it exists because the eastern trade cannot carry the western arrangement of one lineage to one road. Two crossings, one of them almost unused, would not keep six lineages as a single Suryadvar lineage keeps itself.
 
-The fort is the one dated event in their keeping. About 320 an adventurer with Tantsou backing came over the conch-door and took a string of the eastern janpodas ([[lore-conchdoor|the Conch-Door Incursion]]), and the Janpodas raised the Sangra-fort on the col in answer. The pack-trains of the Hvarn have fed it under an old contract since, and the contract made them the confederation's eyes on a frontier it has no other way of watching.
+The fort is the one dated event in their keeping. About 240 an adventurer with Tantsou backing came over the conch-door and took a string of the eastern janpodas ([[lore-conchdoor|the Conch-Door Incursion]]), and the Janpodas raised the Sangra-fort on the col in answer. The pack-trains of the Hvarn have fed it under an old contract since, and the contract made them the confederation's eyes on a frontier it has no other way of watching.
 
 The **Bone-bringer**'s account of the dead is the longest continuous record the people hold.
 

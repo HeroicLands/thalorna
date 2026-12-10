@@ -66,7 +66,7 @@ data:
 
 ## The Epoch
 
-The count begins with [[lore-stndrdmdstn|the Standardization at Madustan]], the standardization of Classical [[skill-vedyarlng|Vedyari]], "roughly 1,200 years before the present," under the philosopher-kings of [[place-madustan|Madustan]], whose capital gave the era its name. That reign produced the great philosophical commentaries, legal codes and epic narratives that are still the prestige texts of the civilization. Vedyaran reckoning takes its first year from that reign, and from no Vilérian, Khelathi or Tantsou event. That year, 1 AK, falls in 480 BF. The count runs on unbroken from it, twelve hundred years to the present, and the scholars divide it into six ages, each of which numbers its own years from 1. A year before the count is numbered backwards from it and written BMC, [Before the Madustan Count]{.name data-type="lore/calendar"}: the year before 1 AK is 1 BMC, which is 481 BF.
+The count begins with [[lore-stndrdmdstn|the Standardization at Madustan]], the standardization of Classical [[skill-vedyarlng|Vedyari]], "roughly 1,120 years before the present," under the philosopher-kings of [[place-madustan|Madustan]], whose capital gave the era its name. That reign produced the great philosophical commentaries, legal codes and epic narratives that are still the prestige texts of the civilization. Vedyaran reckoning takes its first year from that reign, and from no Vilérian, Khelathi or Tantsou event. That year, 1 AK, falls in 480 BF. The count runs on unbroken from it, eleven hundred and twenty years to the present, and the scholars divide it into six ages, each of which numbers its own years from 1. A year before the count is numbered backwards from it and written BMC, [Before the Madustan Count]{.name data-type="lore/calendar"}: the year before 1 AK is 1 BMC, which is 481 BF.
 
 To carry a date to the [[lore-commoncal|Vilérian Calendar]], add the age's own year to the year the age began, less one, and read the result on the table below; the year 1 AF falls in [[lore-agecopyists|the Age of Copyists]], at 242 AC.
 
@@ -141,19 +141,19 @@ A Vedyari scholar names a year by the age it falls in, the way a chronicle names
 | ----------------------------------------- | ------- | -------------------------------- | --------------------- |
 | Before the Madustan Count                 | BMC     | counted back from 1 BMC          | 481 BF and earlier    |
 | [[lore-agekingdoms\|The Age of Kingdoms]] | AK      | 1 AK to 239 AK                   | 480 to 242 BF         |
-| [[lore-agecopyists\|The Age of Copyists]] | AC      | 1 AC to 390 AC                   | 241 BF to 149 AF      |
-| [[lore-hundredcrwn\|The Hundred Crowns]]  | HC      | 1 HC to 163 HC                   | 150 to 312 AF         |
-| [[lore-hardgenrtn\|The Hard Generation]]  | HG      | 1 HG to 22 HG                    | 313 to 334 AF         |
-| [[lore-compactpeace\|The Compact Peace]]  | CP      | 1 CP to 190 CP                   | 335 to 524 AF         |
-| [[lore-agepatrons\|The Age of Patrons]]   | AP      | from 1 AP; the present is 196 AP | 525 AF to the present |
+| [[lore-agecopyists\|The Age of Copyists]] | AC      | 1 AC to 310 AC                   | 241 BF to 69 AF       |
+| [[lore-hundredcrwn\|The Hundred Crowns]]  | HC      | 1 HC to 163 HC                   | 70 to 232 AF          |
+| [[lore-hardgenrtn\|The Hard Generation]]  | HG      | 1 HG to 22 HG                    | 233 to 254 AF         |
+| [[lore-compactpeace\|The Compact Peace]]  | CP      | 1 CP to 190 CP                   | 255 to 444 AF         |
+| [[lore-agepatrons\|The Age of Patrons]]   | AP      | from 1 AP; the present is 196 AP | 445 AF to the present |
 
 **Before the count.** Everything older than the standardization is written BMC. The scholars tell two ages in it without numbering either: [[lore-unnumbrdage|the Unnumbered Age]], everything the janpodas say of themselves and nothing anyone can date, and [[lore-foundingage|the Founding Age]], from the highland temples of about 300 BMC (780 BF) to the eve of the count, when the [[lore-mhndkngdm|Mahanodi kings]] held the upper river from a seat the library never recorded.
 
 **[[lore-agekingdoms|The Age of Kingdoms]]** opens with the count itself. [[place-rajepur|Rajepur]] is raised, the kingdoms grow along the rivers, and the six last kings of Mahanodi end the age in a famine.
 
-**The Age of Copyists** opens in the year of [[lore-fortydays|the Forty Days]], 1 AC, when the kingdom of Mahanodi was dissolved. Four quiet centuries of libraries and endowments follow, and the Vyalendri crown rises and falls inside them.
+**The Age of Copyists** opens in the year of [[lore-fortydays|the Forty Days]], 1 AC, when the kingdom of Mahanodi was dissolved. Three quiet centuries of libraries and endowments follow, and the Vyalendri crown rises and falls inside them.
 
-**[[lore-hundredcrwn|The Hundred Crowns]]** opens with the end of the Vyalendri kingship, about 150 AF, and its small kingdoms fight each other until [[place-chendrapur2|Chendrapur]]'s temples refuse a king in about 163 HC.
+**[[lore-hundredcrwn|The Hundred Crowns]]** opens with the end of the Vyalendri kingship, about 70 AF, and its small kingdoms fight each other until [[place-chendrapur2|Chendrapur]]'s temples refuse a king in about 163 HC.
 
 **[[lore-hardgenrtn|The Hard Generation]]** opens in 1 HG and runs twenty-two years: the steppe host, the conch-door adventurer and [[lore-thirdcmpct|the Third Compact]], sworn at the Melka of 8 HG.
 

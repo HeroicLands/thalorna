@@ -105,7 +105,7 @@ The temples of the [[affiliation-vrnkpnthn|Varnuka]] are the older seat of power
 
 Chendrapur keeps a king, which among the great cities of the coast is the uncommon arrangement. The **Maharava of [[place-moonhouse|the Moon House]]** rules by descent, and the temples confirm the rule: the rites the Varnuka ushtakas perform at an accession are what make the man king, and no claimant they would not crown has ever reigned.
 
-The Maharava rules with a court, and the court is the [Nine Houses]{.name data-type="affiliation"}. Their heads sit as Kulena. Each holds one of the nine seats, the charters of his own trade, and the quarter of the city his house has always kept, and a dispute between two men of one quarter goes to its Kulena. The seats descend within the houses; the crown confirms each succession and has twice refused one. The temples' first refusal of a king, about 312, is [[lore-moonsettle|the Moon House Settlement]] that set the Nine on their seats.
+The Maharava rules with a court, and the court is the [Nine Houses]{.name data-type="affiliation"}. Their heads sit as Kulena. Each holds one of the nine seats, the charters of his own trade, and the quarter of the city his house has always kept, and a dispute between two men of one quarter goes to its Kulena. The seats descend within the houses; the crown confirms each succession and has twice refused one. The temples' first refusal of a king, about 232, is [[lore-moonsettle|the Moon House Settlement]] that set the Nine on their seats.
 
 A Kulena is not a **Samonta** and holds no land of the king's grant. His standing is his house's charter, and a house that loses its trade loses its seat within a generation. That is the difference between this court and a kingdom's.
 
@@ -115,7 +115,7 @@ The rest of the court fills out the ordinary offices of a Vedyari crown. The **R
 
 ## Current Situation {#present}
 
-The bargain between crown and Nine holds, and both sides press on its edges. Two refusals stand unexplained: the temples refused a claimant to the crown a second time about 600, and the crown refused a House's succession a second time about 640. A Kulena's seat descends within his house, and the crown confirms each succession, so each refusal sends the other eight houses looking for the Maharava's reasons.
+The bargain between crown and Nine holds, and both sides press on its edges. Two refusals stand unexplained: the temples refused a claimant to the crown a second time about 520, and the crown refused a House's succession a second time about 560. A Kulena's seat descends within his house, and the crown confirms each succession, so each refusal sends the other eight houses looking for the Maharava's reasons.
 
 The fleet is a sore point. The **Nau-senapavi** answers for the river mouth, and the post stands unconfirmed: the temples have neither confirmed nor refused the candidate in three years, and the Nine Houses press three candidates of their own. Vyalendra's offer of the Triyacharya's voice for a fixed hire ties the choice to the rate [[affiliation-vyalendra2|Vyalendra]] pays for its escort, which is settled late each sailing season.
 
@@ -135,11 +135,11 @@ A galley's crew works outside the order of stations, as every crew on this coast
 
 ## History {#history}
 
-The court's present shape dates from about 312, when the temples of Chendrapur refused to crown the dead king's son, Ratnasura. The nine great cutting houses brokered a cousin, Elvunata, onto the throne on their terms: nine seats of one height, each House's quarter its own, and the crown's revenue the tenth district of waterfront and market ground that belongs to no house ([[lore-moonsettle|the Moon House Settlement]]). The court has sat on those terms since, and the settlement belongs to the age of the small kingdoms ([[lore-hundredcrwn|the Hundred Crowns]]).
+The court's present shape dates from about 232, when the temples of Chendrapur refused to crown the dead king's son, Ratnasura. The nine great cutting houses brokered a cousin, Elvunata, onto the throne on their terms: nine seats of one height, each House's quarter its own, and the crown's revenue the tenth district of waterfront and market ground that belongs to no house ([[lore-moonsettle|the Moon House Settlement]]). The court has sat on those terms since, and the settlement belongs to the age of the small kingdoms ([[lore-hundredcrwn|the Hundred Crowns]]).
 
-About 525 a kingdom up the river took the head-gate village of the Rajepur janpoda for a season. Chendrapur's money and a hired company put it out, and the janpoda signed a formal protection with the city for grain and copyists ([[lore-rjprprotct|Rajepur Under Protection]]). The protection is the model for the arrangements of the age ([[lore-agepatrons|the Age of Patrons]]): Chendrapur holds a weaker polity by protecting it, not by garrisoning it.
+About 445 a kingdom up the river took the head-gate village of the Rajepur janpoda for a season. Chendrapur's money and a hired company put it out, and the janpoda signed a formal protection with the city for grain and copyists ([[lore-rjprprotct|Rajepur Under Protection]]). The protection is the model for the arrangements of the age ([[lore-agepatrons|the Age of Patrons]]): Chendrapur holds a weaker polity by protecting it, not by garrisoning it.
 
-Two later refusals are on the record and unexplained. About 600 the temples refused a claimant for the second time, and about 640 the crown refused a House's succession for the second time. The temples' first refusal was the one of 312.
+Two later refusals are on the record and unexplained. About 520 the temples refused a claimant for the second time, and about 560 the crown refused a House's succession for the second time. The temples' first refusal was the one of 232.
 
 ## Relations
 

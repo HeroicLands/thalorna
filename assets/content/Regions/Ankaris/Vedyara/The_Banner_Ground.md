@@ -3,7 +3,7 @@ shortcode: lantustal
 name: {full: The Banner Ground, vedy: [lantustal]}
 type: place
 subType: site
-description: "The fan of stony ground where the Western Descent opens onto the march road and the march kingdom of Marupal died in 315 AF: a dread, the thinnest shorukshetra in Vedyara, and a cursed field whose road is barred at dusk."
+description: "The fan of stony ground where the Western Descent opens onto the march road and the march kingdom of Marupal died in 235 AF: a dread, the thinnest shorukshetra in Vedyara, and a cursed field whose road is barred at dusk."
 tags: [frontier, hill, caravan]
 data:
   demonym: null
@@ -17,7 +17,7 @@ The march companies of [[affiliation-bhumipal|Bhumipal]] call it **Lantustal**, 
 
 ## How It Was Made
 
-In the spring of 315 AF the march kingdom of [Marupal]{.name data-type="affiliation/polity"} met [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] here and died with its last king ([[lore-marupalfl|the Fall of Marupal]]). Two sets of dead lie on the ground unburned, the march's and the steppe's, and neither was received by its own rite.
+In the spring of 235 AF the march kingdom of [Marupal]{.name data-type="affiliation/polity"} met [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] here and died with its last king ([[lore-marupalfl|the Fall of Marupal]]). Two sets of dead lie on the ground unburned, the march's and the steppe's, and neither was received by its own rite.
 
 ## The Dread
 
@@ -67,7 +67,7 @@ The drivers at Ashvapada say that a caravan of three wagons belonging to a cloth
 
 ## Layers {#history}
 
-The ground was a wayside stretch of the old march before it was a field. A squat stone shrine stands on the rise in its southern part, older than the ruin. In the spring of 315 AF the march kingdom of Marupal took its whole host up the road to meet [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] on this fan of stony ground, the last open ground before the foothills, and the host was overrun and its last king killed with it ([[lore-marupalfl|the Fall of Marupal]]). Nobody was left to burn the dead, and the steppe's dead were not received by their own rites either, so the field is the third blood-field of Vedyara and the thinnest. The Bhumipal court that took the empty march ([[lore-bhmplraise|the Raising of Bhumipal]]) built every fort on the road after that spring and made the field's three rules the march's own: the road goes round, the road is barred at dusk, and the edge is marked.
+The ground was a wayside stretch of the old march before it was a field. A squat stone shrine stands on the rise in its southern part, older than the ruin. In the spring of 235 AF the march kingdom of Marupal took its whole host up the road to meet [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] on this fan of stony ground, the last open ground before the foothills, and the host was overrun and its last king killed with it ([[lore-marupalfl|the Fall of Marupal]]). Nobody was left to burn the dead, and the steppe's dead were not received by their own rites either, so the field is the third blood-field of Vedyara and the thinnest. The Bhumipal court that took the empty march ([[lore-bhmplraise|the Raising of Bhumipal]]) built every fort on the road after that spring and made the field's three rules the march's own: the road goes round, the road is barred at dusk, and the edge is marked.
 
 ## What Is There Now {#present}
 

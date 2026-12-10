@@ -35,7 +35,7 @@ Those are the **oxbow towns**: river-towns stranded in the floodplain, their lan
 
 ## Layers {#history}
 
-The town was a royal seat of [[lore-mhndkngdm|the Kingdom of Mahanodi]], and the kingdom's chronicle counts it among the kingdom's works. About 120 AF, some three and a half centuries after the forty-day sabhra dissolved the kingdom, the Mahanodi moved its channel below Rajepur and drowned it ([[lore-drwnngseat|the Drowning of the Royal Seat]]). The town the river took was by then governed by a sabhra and not by a king, but the royal buildings are what remain as the hazard, and the kingly name stayed. It is the only one of the river's four recorded moves whose year the record gives. The [[place-rajavalilib|Rajavali Library]] holds the year and the chronicle holds the name, and nobody holds a plan.
+The town was a royal seat of [[lore-mhndkngdm|the Kingdom of Mahanodi]], and the kingdom's chronicle counts it among the kingdom's works. About 40 AF, some two hundred and eighty years after the forty-day sabhra dissolved the kingdom, the Mahanodi moved its channel below Rajepur and drowned it ([[lore-drwnngseat|the Drowning of the Royal Seat]]). The town the river took was by then governed by a sabhra and not by a king, but the royal buildings are what remain as the hazard, and the kingly name stayed. It is the only one of the river's four recorded moves whose year the record gives. The [[place-rajavalilib|Rajavali Library]] holds the year and the chronicle holds the name, and nobody holds a plan.
 
 ## What Is There Now {#present}
 

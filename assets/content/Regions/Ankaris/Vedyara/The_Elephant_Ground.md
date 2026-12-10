@@ -13,7 +13,7 @@ data:
   packFolder: vedyara
 ---
 
-**Gajastal**, the elephant ground, is the long slope of coarse grass where [[place-vandyabhumi|Vandyabhumi]]'s plateau comes down to the plain of [[place-mahanodi|the Mahanodi]]. About 270 AF the coalition of [[affiliation-gomarga|Gomarga]] and the river kingdom of [Purnatir]{.name data-type="affiliation/polity"} met here with their war-elephants, both lines broke, and the dead were left to the rains ([[lore-fieldelephnt|the Field of Elephants]]). It is the second _shorukshetra_ (blood-field) in [[place-vedyarargn|Vedyara]], and the shallowest: a recurrence, slight, and wide.
+**Gajastal**, the elephant ground, is the long slope of coarse grass where [[place-vandyabhumi|Vandyabhumi]]'s plateau comes down to the plain of [[place-mahanodi|the Mahanodi]]. About 190 AF the coalition of [[affiliation-gomarga|Gomarga]] and the river kingdom of [Purnatir]{.name data-type="affiliation/polity"} met here with their war-elephants, both lines broke, and the dead were left to the rains ([[lore-fieldelephnt|the Field of Elephants]]). It is the second _shorukshetra_ (blood-field) in [[place-vedyarargn|Vedyara]], and the shallowest: a recurrence, slight, and wide.
 
 ## What Is There
 
@@ -33,11 +33,11 @@ Living elephants refuse the slope at any season, by day or night, and a mahout w
 - **Gomargi drovers**, on the droveway round it.
 - **Temple buyers**, who purchase old ivory and do not ask where it was dug.
 
-Nobody tends the field. The [[affiliation-agmipantra|Agmi-pantra]] tried to burn it about 280 AF against the kings' ban, and it was a recurrence before the sect came and a recurrence after.
+Nobody tends the field. The [[affiliation-agmipantra|Agmi-pantra]] tried to burn it about 200 AF against the kings' ban, and it was a recurrence before the sect came and a recurrence after.
 
 ## Layers {#history}
 
-About 270 AF the coalition of Gomarga and the river kingdom of Purnatir met on this slope with their war-elephants, both lines broke among the beasts, and the dead were left to the rains ([[lore-fieldelephnt|the Field of Elephants]]). The war followed the king of Gomarga's seizure of three lineages' wells about 265 AF ([[lore-wellbrk1|the First Breaking of the Well Bargain]]). About 280 AF the Agmi-pantra fasted and burned the slope in lines against the ban of the kings of [[lore-hundredcrwn|the Hundred Crowns]], and three capitals banned the sect for it ([[lore-agmipartng|the Three Partings]]); the field was a recurrence before and after. The villages along the foot have built the bones into their walls for five centuries, and the field is the second blood-field in Vedyara.
+About 190 AF the coalition of Gomarga and the river kingdom of Purnatir met on this slope with their war-elephants, both lines broke among the beasts, and the dead were left to the rains ([[lore-fieldelephnt|the Field of Elephants]]). The war followed the king of Gomarga's seizure of three lineages' wells about 185 AF ([[lore-wellbrk1|the First Breaking of the Well Bargain]]). About 200 AF the Agmi-pantra fasted and burned the slope in lines against the ban of the kings of [[lore-hundredcrwn|the Hundred Crowns]], and three capitals banned the sect for it ([[lore-agmipartng|the Three Partings]]); the field was a recurrence before and after. The villages along the foot have built the bones into their walls for five centuries, and the field is the second blood-field in Vedyara.
 
 ## What Is There Now {#present}
 

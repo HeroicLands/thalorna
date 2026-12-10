@@ -3,7 +3,7 @@ shortcode: shunyakupa
 name: {full: The Empty Well, vedy: [shunyakupa]}
 type: place
 subType: site
-description: "A great lineage's well on the eastern plateau, filled with stones by its own keepers about 440 AF when the crown failed to defend it, among the abandoned well-villages of the dead droveway the Empty Circuit left."
+description: "A great lineage's well on the eastern plateau, filled with stones by its own keepers about 360 AF when the crown failed to defend it, among the abandoned well-villages of the dead droveway the Empty Circuit left."
 tags: [inland, ruin]
 data:
   demonym: null
@@ -13,7 +13,7 @@ data:
   packFolder: vedyara
 ---
 
-**Shunyakupa**, the empty well, is a great lineage's well on the eastern edge of [[place-vandyabhumi|Vandyabhumi]], and it has had no water in it for nearly three centuries. About 440 AF a raid out of the river country took the lineage's wells and the king of [[affiliation-gomarga|Gomarga]] did not ride to defend them. The lineage filled this well with stones so the raiders could not water at it, and walked its herds off the plateau ([[lore-emptycrct|the Second Breaking and the Empty Circuit]]).
+**Shunyakupa**, the empty well, is a great lineage's well on the eastern edge of [[place-vandyabhumi|Vandyabhumi]], and it has had no water in it for nearly three centuries. About 360 AF a raid out of the river country took the lineage's wells and the king of [[affiliation-gomarga|Gomarga]] did not ride to defend them. The lineage filled this well with stones so the raiders could not water at it, and walked its herds off the plateau ([[lore-emptycrct|the Second Breaking and the Empty Circuit]]).
 
 ## What Is There
 
@@ -27,7 +27,7 @@ Drovers will not water near it, and the droveway that passed it has a new course
 
 ## Layers {#history}
 
-The well belongs to the plateau's law of wells, which is called a hundred generations old: the crown of Gomarga holds the wells and the droveways, and a lineage keeps the well it keeps. About 265 AF the king took three lineages' wells into his own hand to pay for a war ([[lore-wellbrk1|the First Breaking of the Well Bargain]]). About 440 AF a raid out of the river country took this lineage's wells and the king did not ride to them, and the lineage filled the well with stones so the raiders could not use it, then walked its herds off the circuit ([[lore-emptycrct|the Second Breaking and the Empty Circuit]]). For a century, to about 540, the moving court arrived at wells with nobody at them. The droveway that passed here has a new course two days to the south, and the plateau says "he filled the well" of a man who broke his word.
+The well belongs to the plateau's law of wells, which is called a hundred generations old: the crown of Gomarga holds the wells and the droveways, and a lineage keeps the well it keeps. About 185 AF the king took three lineages' wells into his own hand to pay for a war ([[lore-wellbrk1|the First Breaking of the Well Bargain]]). About 360 AF a raid out of the river country took this lineage's wells and the king did not ride to them, and the lineage filled the well with stones so the raiders could not use it, then walked its herds off the circuit ([[lore-emptycrct|the Second Breaking and the Empty Circuit]]). For a century, to about 460, the moving court arrived at wells with nobody at them. The droveway that passed here has a new course two days to the south, and the plateau says "he filled the well" of a man who broke his word.
 
 ## What Is There Now {#present}
 

@@ -29,7 +29,7 @@ Nothing in the lower courses has harmed anyone. The cutters who work above them 
 
 ## Layers {#history}
 
-The lower courses are older than any record of the city. The [[lore-unnumbrdage|Unnumbered Age]] lists them among the stones nobody laid within memory, and no account connects them to any other work. The temples of the Varnuka say the older city was the god's before it was the crown's, and that is why the temples are older than the crown. The city above them is built to the present plan: the oldest court of the Moon House sits on the courses, and a rule older than any charter forbids its rebuilding, which kept the plain square intact while the palace grew round it. The nine quarters and the settlement between the crown and the Nine Houses are about 312 AF and later ([[lore-moonsettle|the Moon House Settlement]]), and the cellars of several Houses are floored with the old stone and walled with the new.
+The lower courses are older than any record of the city. The [[lore-unnumbrdage|Unnumbered Age]] lists them among the stones nobody laid within memory, and no account connects them to any other work. The temples of the Varnuka say the older city was the god's before it was the crown's, and that is why the temples are older than the crown. The city above them is built to the present plan: the oldest court of the Moon House sits on the courses, and a rule older than any charter forbids its rebuilding, which kept the plain square intact while the palace grew round it. The nine quarters and the settlement between the crown and the Nine Houses are about 232 AF and later ([[lore-moonsettle|the Moon House Settlement]]), and the cellars of several Houses are floored with the old stone and walled with the new.
 
 ## What Is There Now {#present}
 

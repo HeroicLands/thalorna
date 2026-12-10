@@ -135,7 +135,7 @@ The Bharava-Devabhona uses [[lore-vdyrnbnkng|the Vedyaran banking system]], admi
 
 The forest was given to a temple in perpetuity as devabhona, the god's portion, about fifteen centuries ago, in the same age as the highland temples ([[lore-hghlndfndn|the Highland Foundations]]). The gift was made again and again across fifteen centuries, and what accumulated is a country with no assembly, no sabhra and no roll. The estates are older than the Mahva-Sangra's roll, and the Devabhona holds that an endowment cannot be revoked by a body it predates.
 
-The estates and the hostels they pay for date to the same foundation as the gold temples of Suvargeri. The Merchant Collective, which dates from the Third Compact of 320 ([[lore-thirdcmpct|the Third Compact]]), has been refused a weighing-house on the lower river by every mother-temple it has asked.
+The estates and the hostels they pay for date to the same foundation as the gold temples of Suvargeri. The Merchant Collective, which dates from the Third Compact of 240 ([[lore-thirdcmpct|the Third Compact]]), has been refused a weighing-house on the lower river by every mother-temple it has asked.
 
 ## Outside the Ladder
 

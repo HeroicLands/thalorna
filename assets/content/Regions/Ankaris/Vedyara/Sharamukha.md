@@ -3,7 +3,7 @@ shortcode: sharamukha
 name: {full: Sharamukha}
 type: place
 subType: site
-description: "The gorge-mouth below the gold road where Bharyastan's horse and Danurkot's recalled graduates stopped Daunapur's host about 415 AF: a cairn of broken arrows and a small Mahajaya shrine where each year's returning graduates leave one arrow."
+description: "The gorge-mouth below the gold road where Bharyastan's horse and Danurkot's recalled graduates stopped Daunapur's host about 335 AF: a cairn of broken arrows and a small Mahajaya shrine where each year's returning graduates leave one arrow."
 tags: [mountain, sacred, frontier]
 data:
   demonym: null
@@ -13,7 +13,7 @@ data:
   packFolder: vedyara
 ---
 
-**Sharamukha**, the mouth of arrows, is where the gold road comes down out of the hills below [[place-suvargerijnpd|Suvargeri]] through a gorge barely wide enough for two carts, and opens onto the valley floor. About 415 AF the mountain kingdom of [Daunapur]{.name data-type="affiliation/polity"} came up this road toward the gold, and [[affiliation-bharyastan|Bharyastan]]'s horse and the [[affiliation-dnrktjnpd|Danurkot Janpoda]]'s recalled graduates stopped it at the mouth ([[lore-hghlndwar|the Highland War]]).
+**Sharamukha**, the mouth of arrows, is where the gold road comes down out of the hills below [[place-suvargerijnpd|Suvargeri]] through a gorge barely wide enough for two carts, and opens onto the valley floor. About 335 AF the mountain kingdom of [Daunapur]{.name data-type="affiliation/polity"} came up this road toward the gold, and [[affiliation-bharyastan|Bharyastan]]'s horse and the [[affiliation-dnrktjnpd|Danurkot Janpoda]]'s recalled graduates stopped it at the mouth ([[lore-hghlndwar|the Highland War]]).
 
 ## What Is There
 
@@ -31,7 +31,7 @@ The dead were few by the standard of the river wars, and both sides carried thei
 
 ## Layers {#history}
 
-The gorge-mouth took its name and its cairn from [[lore-hghlndwar|the Highland War]]. About 415 AF the host of Daunapur came up the gold road toward Suvargeri and was stopped here by Bharyastan's four hundred horse and the graduates the Danurkot academies had recalled from Daunapur's service. The dead were few, and both sides carried theirs home and burned them, so the ground never became a blood-field. The cairn of broken arrows and the Mahajaya shrine beside it are the whole of what was built afterward, and the autumn custom of breaking one arrow on the cairn is kept by the graduates who come home for the Festival of the Returning. The gold treaty under which Bharyastan's horse were called is the one sworn after [[lore-lastgldrd|the Last Gold Raid]].
+The gorge-mouth took its name and its cairn from [[lore-hghlndwar|the Highland War]]. About 335 AF the host of Daunapur came up the gold road toward Suvargeri and was stopped here by Bharyastan's four hundred horse and the graduates the Danurkot academies had recalled from Daunapur's service. The dead were few, and both sides carried theirs home and burned them, so the ground never became a blood-field. The cairn of broken arrows and the Mahajaya shrine beside it are the whole of what was built afterward, and the autumn custom of breaking one arrow on the cairn is kept by the graduates who come home for the Festival of the Returning. The gold treaty under which Bharyastan's horse were called is the one sworn after [[lore-lastgldrd|the Last Gold Raid]].
 
 ## What Is There Now {#present}
 

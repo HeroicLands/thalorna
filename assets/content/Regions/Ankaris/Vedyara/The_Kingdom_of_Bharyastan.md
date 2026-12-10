@@ -131,7 +131,7 @@ The eight Samontas hold the kingdom's weight, and the ones with estates on the p
 
 The kingdom's founding event is the last gold raid. About 80 BF raiders from a neighboring hill kingdom took a month's gold off Suvargeri's weighing-station and carried it down toward the gorges, along the road that runs past Bharyastan. Its king, Dursabira, had four hundred horse and a district that grew barley and walnuts. He rode the raiders down in a gorge, killed most of them, and brought the gold back to the weighing-station, where it weighed to the grain. At the next new moon he and Suvargeri's sabhra swore the treaty both sides still keep ([[lore-lastgldrd|the Last Gold Raid]]).
 
-About 415 the treaty was called again when the mountain kingdom of Daunapur marched on Suvargeri. Bharyastan's four hundred horse rode with the Danurkot graduates to the gorge-mouth of Sharamukha and stopped the host ([[lore-hghlndwar|the Highland War]]). The palace was fortified that year, and an heir who had not ridden to Sharamukha was passed over by the council at the next succession, one of the kingdom's two acclamations in four hundred years.
+About 335 the treaty was called again when the mountain kingdom of Daunapur marched on Suvargeri. Bharyastan's four hundred horse rode with the Danurkot graduates to the gorge-mouth of Sharamukha and stopped the host ([[lore-hghlndwar|the Highland War]]). The palace was fortified that year, and an heir who had not ridden to Sharamukha was passed over by the council at the next succession, one of the kingdom's two acclamations in four hundred years.
 
 ## Relations
 
