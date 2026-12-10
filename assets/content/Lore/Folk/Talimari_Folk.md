@@ -139,7 +139,7 @@ No band is like another, and no Talimari speaks for its people. Every band has i
 
 **The bond.** Against that stand the reasons the two peoples need each other. The Talimari need metal, and humans make it. Humans need pilots, pearls and the deep catch, and the Talimari have them. Agreements over river mouths, passage through dams and nursery seasons when a harbor closes its inner water to keels are struck where both sides see the need. Most of them are local, unwritten on the human side and remembered on the Talimari side in carved stone.
 
-**Where humans meet them.** A human is most likely to meet the Talimari at a river mouth in spring, on a lake whose villages trade with a band, aboard a ship that has hired a pilot, or at the slate of a fishing village. They are numerous on [[place-vylarianse|the Vilérian Sea]], where their name comes from, and the [[place-vylarismths|Mouths]] of the [[place-vylarisrvr|River Vilaris]] below [[place-aelissium|Elissara]] are among their best-known nurseries. The marshes and channels of [[affiliation-deltaselatu|the Delta Selatu]], where [[place-zumeleshrvr|the Zumelesh]] meets the same sea, hold the largest spring gathering on its southern shore. On [[place-eilwith|Eilwìth]] a lake band follows the char and the eels round [[place-eilissa|Lake Eilìssa]] and goes down the gray river to the tidal reach below [[place-greywater|Greiwater]] each spring. Whether bands keep the waters of [[place-isrncntnnt|Iseron]] and [[place-arnscntnnt|Aurionis]], nobody knows.
+**Where humans meet them.** A human is most likely to meet the Talimari at a river mouth in spring, on a lake whose villages trade with a band, aboard a ship that has hired a pilot, or at the slate of a fishing village. They are numerous on [[place-vylarianse|the Vilérian Sea]], where their name comes from, and the [[place-vylarismths|Mouths]] of the [[place-vylarisrvr|River Vilaris]] below [[place-aelissium|Elissara]] are among their best-known nurseries. The marshes and channels of [[affiliation-deltaselatu|the Delta Selatu]], where [[place-zumeleshrvr|the Zumelesh]] meets the same sea, hold the largest spring gathering on its southern shore. On [[place-eilwith|Eilwìth]] a lake band follows the char and the eels round [[place-eilissa|Lake Eilìssa]] and goes down the gray river to the tidal reach below [[place-greywater|Greiwater]] each spring. Far out in [[place-surtasamdra|the Surta-samedra]], the ocean bands share the reef passes and lagoons of [[place-seloweislnds|the Selowe Islands]] with the canoes of the [[lore-seloweclt|Selowe]], their nearest human neighbors on the open sea, and a few bands brood each spring in the one stream mouth of [[place-owarel|Owarel]]. Whether bands keep the waters of [[place-isrncntnnt|Iseron]] and [[place-arnscntnnt|Aurionis]], nobody knows.
 
 :::secret {title="Hooks"}
 
@@ -168,6 +168,9 @@ No band is like another, and no Talimari speaks for its people. Every band has i
 
 [[skill-valtarlng|Valtari Language]]
 : the dock-talk that gave the Talimari their human name
+
+[[lore-seloweclt|Selowe]]
+: the sea-road people of the low islands, who meet the ocean bands on the open water
 
 [[lore-flksenali|Senali Folk]], [[lore-flkkhazar|Khazár Folk]]
 : the elder peoples of the land

@@ -132,6 +132,7 @@ For a player, the one thing to understand first is that every Talimari was born 
 - [[place-vylarismths|The Mouths]]—the river mouth of the Vilaris, a nursery and a gathering ground
 - [[skill-talimarilng|Talimari Pattern-Speech]]—how they speak, and the welcome of the water
 - [[skill-valtarlng|Valtari Language]]—the dock-talk that names them, and the trade names of the quay
+- [[lore-seloweclt|Selowe]]—the sea-road people of the low islands, who meet the ocean bands on the open water
 
 ## Glossary {#glossary}
 

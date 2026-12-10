@@ -123,6 +123,8 @@ export const SOURCES = {
     "skill-provnzlng": ["occitan", "galician", "portuguese"],
     // The word lists hold no chumash list, so a Shuqash coinage is checked by reading.
     "skill-shuqashlng": ["barbareno-chumash", "ventureno-chumash"],
+    // The word lists hold no woleaian list, so a Selowe coinage is checked by reading.
+    "skill-selowelng": ["woleaian"],
     "skill-senalilng": ["finnish"],
     "skill-sowideslng": ["mongolian", "turkish"],
     "skill-tantsoulng": ["chinese"],

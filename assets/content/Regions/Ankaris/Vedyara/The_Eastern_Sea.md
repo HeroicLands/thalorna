@@ -46,7 +46,7 @@ What the deck gives, it gives only afloat. A sailor who takes his pay and stays 
 
 ## The Talimari
 
-The [[lore-flktalimari|Talimari]] keep this sea in the months it is closed to shipping as well as the months it is open. Their ocean bands follow the shoals out to the banks and back, and the river mouths of the coast hold their nurseries in spring, where the junks and the Jenchai hulls anchor in the same water.
+The [[lore-flktalimari|Talimari]] keep this sea in the months it is closed to shipping as well as the months it is open. Their ocean bands follow the shoals out to the banks and back, and the river mouths of the coast hold their nurseries in spring, where the junks and the Jenchai hulls anchor in the same water. Far out beyond [[place-surtaislnds|the Surta-samedra Islands]], the ocean bands range the reefs and lagoons of [[place-seloweislnds|the Selowe Islands]], where the canoes of the [[lore-seloweclt|Selowe]] meet them on the open water.
 
 ## Current Situation {#present}
 
@@ -62,6 +62,9 @@ The sea is one road with one sailing window. Tantsou junks, Jenchai hulls, Vedya
 
 [[place-surtaislnds|The Surta-samedra Islands]]
 : the island chain to the southeast
+
+[[place-seloweislnds|The Selowe Islands]]
+: the low islands of the sea-road people, beyond the chain
 
 [[place-meghrsmdra|The Meghra-samedra]]
 : the southern sea

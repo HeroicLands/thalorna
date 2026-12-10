@@ -40,12 +40,13 @@ This note maps the languages spoken across [[place-worldthlrn|Thalorna]], the po
 
 ## Southern and Eastern Ankaris
 
-| Language    | Spoken In                                                                                                                                  | Reference                               | Notes                                                                                                                                                     |
-| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Dunhari** | [[place-dunharargn\|Dunhara Region]] tribes, [[place-khzryndsrtrgn\|Khazrin Desert Region]], [[affiliation-kngdmmrdd\|Kingdom of Amradad]] | [[skill-dunharlng\|Dunhari Language]]   | The language of the desert peoples. Highly poetic; oral tradition is the primary literary form.                                                           |
-| **Vedyari** | [[place-vedyarargn\|Vedyara Region]]                                                                                                       | [[skill-vedyarlng\|Vedyari Language]]   | An ancient language family with many regional dialects. Sacred texts are composed in Classical Vedyari, distinct from the spoken vernaculars.             |
-| **Tantsou** | [[affiliation-tantsouempr\|Tantsou]]                                                                                                       | [[skill-tantsoulng\|Tantsou Language]]  | A logographic language with complex compound morphology. The imperial dialect is the standard; regional variations are extensive.                         |
-| **Jenchai** | [[affiliation-jenchaiempr\|Jenchai]]                                                                                                       | [[skill-jurthatlng\|Jurthati Language]] | The island speech of the Nine Mountains—a daughter of Tantsou with an elaborate honorific system; written in the same logographic script as the mainland. |
+| Language    | Spoken In                                                                                                                                  | Reference                               | Notes                                                                                                                                                                               |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Dunhari** | [[place-dunharargn\|Dunhara Region]] tribes, [[place-khzryndsrtrgn\|Khazrin Desert Region]], [[affiliation-kngdmmrdd\|Kingdom of Amradad]] | [[skill-dunharlng\|Dunhari Language]]   | The language of the desert peoples. Highly poetic; oral tradition is the primary literary form.                                                                                     |
+| **Vedyari** | [[place-vedyarargn\|Vedyara Region]]                                                                                                       | [[skill-vedyarlng\|Vedyari Language]]   | An ancient language family with many regional dialects. Sacred texts are composed in Classical Vedyari, distinct from the spoken vernaculars.                                       |
+| **Tantsou** | [[affiliation-tantsouempr\|Tantsou]]                                                                                                       | [[skill-tantsoulng\|Tantsou Language]]  | A logographic language with complex compound morphology. The imperial dialect is the standard; regional variations are extensive.                                                   |
+| **Jenchai** | [[affiliation-jenchaiempr\|Jenchai]]                                                                                                       | [[skill-jurthatlng\|Jurthati Language]] | The island speech of the Nine Mountains—a daughter of Tantsou with an elaborate honorific system; written in the same logographic script as the mainland.                           |
+| **Selowe**  | [[place-seloweislnds\|The Selowe Islands]]                                                                                                 | [[skill-selowelng\|Selowe Language]]    | The unwritten tongue of the sea-road people, light and open and full of l. The schools of navigators keep their sea-roads in it as recitations and refuse to let a road be written. |
 
 ## Zerathia
 
@@ -98,7 +99,7 @@ Kì'ì'chek
 : An independent language family with no known relatives on other continents.
 
 Isolates
-: [[skill-kalihrlng|Kalihari Language]], [[skill-okharclng|Okharik Language]], [[skill-grukarlng|Grukar Language]], [[skill-velanthlng|Velanthian Language]], [[skill-nyalbnlng|Nyáluban Language]], and [[skill-ekpelulng|Ekpelu]] each stand alone with no demonstrated relationship to other language families.
+: [[skill-kalihrlng|Kalihari Language]], [[skill-okharclng|Okharik Language]], [[skill-grukarlng|Grukar Language]], [[skill-velanthlng|Velanthian Language]], [[skill-nyalbnlng|Nyáluban Language]], [[skill-ekpelulng|Ekpelu]], and [[skill-selowelng|Selowe Language]] each stand alone with no demonstrated relationship to other language families.
 
 ## Scripts
 
