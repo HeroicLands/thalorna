@@ -429,7 +429,7 @@ The fertile Ahk chooses at the moment of laying which caste each clutch will hat
 
 An infertile Ahk carried beyond the reach of the spawner's scent wakes fertile over weeks to months and begins at once to lay a clutch shaped to its new ground. This is how new colonies are made.
 
-### Tribal Awareness
+### Colony Awareness
 
 A fertile Ahk knows, in some way outsiders do not understand, the state of every Grukar in its colony: their numbers, their deaths, the maturing of each clutch. It cannot be deceived about its own colony.
 

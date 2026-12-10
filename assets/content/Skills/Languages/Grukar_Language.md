@@ -91,7 +91,7 @@ The sounds the frontier peoples have learned to tell apart are below, with what 
 | A double bark, the head thrust toward the quarry     | The quarry the body already points at                         |
 | A low, falling grunt                                 | A quarry or an enemy down                                     |
 | A snarl over food or a thing held                    | Possession                                                    |
-| A long rumbling snarl                                | A thing of the colony, and so of its spawner                   |
+| A long rumbling snarl                                | A thing of the colony, and so of its spawner                  |
 | A hiss through the teeth                             | A warning to back off                                         |
 | A boundary bellow                                    | Ground already marked by scent and sign                       |
 | A long call between bands out of sight of each other | Presence, carried farther than scent travels against the wind |
