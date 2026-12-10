@@ -47,7 +47,7 @@ The party enters as the heir's companions on the road to [[place-thornhaven|Thor
 
 **Thornhaven.** Since the refusal at Theodburg, the princes' agents have gone straight to Thornhaven's War Chief and never to its Other Chief, who in every other Varokh village speaks for the village to strangers. The War Chief wants the season's pay and the crossing, and he is ready to agree. But a bargain between a village and outsiders is not a bargain until the Other Chief witnesses it, and no prince's agent has asked her seat for anything in a century. The present Other Chief witnesses a bargain only if it is spoken before both peoples at the fort, as the last one was, and she refuses it if anything in it is tribute. She also sets a condition on this bargain: who feeds the garrison in the season the prince's silver does not come.
 
-**The Grukar.** The gatehouse stands on the river path that Grukar raiding parties take toward the clearings. They come out of the north-east in small parties, they bargain with nobody and they take nobody back, and they have watched the ruin since it burned.
+**The Grukar.** The gatehouse stands on the river path that Grukar raiding parties take toward the clearings. They come out of the north-east in small parties, they carry no Sha to make terms and they take nobody back, and they have watched the ruin since it burned.
 
 > [!IMPORTANT]
 > This scenario does not say whose torch fired the fort a century ago, and nothing at the gatehouse settles it. The question is whether a shared fort can be shared twice, and the Game Master decides what the Other Chief makes of the party's answer to her question.

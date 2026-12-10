@@ -114,7 +114,7 @@ The Khazari of Vorgald extend a measured indifference to nearly everything on th
 none whatever to [[lore-grukaraelwyth|Grukar]], who have been on Eilwìth for some seven hundred
 years and in these mountains for most of them.
 
-The hold is at war with them, and the war has no end: no peace can be made with a nest, and the Khazari would not make one if it could. They kill them **immediately, wherever found, without negotiation and without exception**—and without
+The hold is at war with them, and the war has no end: the Khazari make no peace with a nest and hear no Sha that offers one. They kill them **immediately, wherever found, without negotiation and without exception**—and without
 any part of the enormous patience they show every other living thing here. It is the only subject on
 which the Deep Folk have ever been observed to act quickly.
 

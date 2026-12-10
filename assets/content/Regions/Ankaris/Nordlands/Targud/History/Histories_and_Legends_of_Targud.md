@@ -38,7 +38,7 @@ data:
 ---
 
 [[place-targud|Targud]]'s eastern border is marked by burned farms, abandoned watchtowers and forts whose duty passes
-from one district to the next. Its skalds remember defenses that failed as readily as victories. The watch learns the [[lore-grukarfolk|Grukar]] from patrols and survivors, and no border lord has a peace to buy from a nest.
+from one district to the next. Its skalds remember defenses that failed as readily as victories. The watch learns the [[lore-grukarfolk|Grukar]] from patrols and survivors, and no border lord buys peace from a nest.
 
 ## The Kingdom's Past
 

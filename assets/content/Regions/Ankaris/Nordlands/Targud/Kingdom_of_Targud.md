@@ -141,7 +141,7 @@ Life in Targud is defined by its eastern frontier. The Grukar are a daily realit
 
 ## What the Watch Knows
 
-Targud's grim reputation hides one distinction: it is the kingdom with the most knowledge of the Grukar. The watch knows their castes, their watch paths and the places where nests divide, and none of it came from trade. It came from patrols and survivors. A border lord of Targud cannot buy peace from a nest, or ransom back a person taken in a raid. [[lore-trgdahstry|Histories and Legends of Targud]] keeps the frontier's memory, including the sword said to be bound behind the king's seat at Tvalgard.
+Targud's grim reputation hides one distinction: it is the kingdom with the most knowledge of the Grukar. The watch knows their castes, their watch paths and the places where nests divide, and none of it came from trade. It came from patrols and survivors. A border lord of Targud buys no peace from a nest and pays no ransom to one: the watch knows that a nest's Sha sells a season of quiet and keeps it only while it pays the nest, and that the forts hold longer than any season it sells. [[lore-trgdahstry|Histories and Legends of Targud]] keeps the frontier's memory, including the sword said to be bound behind the king's seat at Tvalgard.
 
 ## Relations
 
@@ -157,7 +157,7 @@ Targud is a kingdom on the wall. Raids from the Grukar come with the seasons, th
 
 The crown has changed hands often of late, a hard run for a kingdom with three seats on [[place-domsey|Domsei]]. Braldmil II holds it now, and the court at Tvalgard watches the men who stand closest to him. He takes advice from his jester and denies it in public.
 
-The watch holds knowledge of the Grukar that comes from patrols and survivors, and a border lord has no peace to buy from a nest or ransom to pay for a person taken in a raid. With the other four kingdoms Targud deals as an equal at the table on Domsei, and the one enemy it keeps is the one on its own border.
+The watch holds knowledge of the Grukar that comes from patrols and survivors, and a border lord buys no peace from a nest and pays no ransom to one, because what a nest's Sha sells lasts only while it pays the nest. With the other four kingdoms Targud deals as an equal at the table on Domsei, and the one enemy it keeps is the one on its own border.
 
 ## History {#history}
 

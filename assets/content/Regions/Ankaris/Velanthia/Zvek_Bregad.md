@@ -27,7 +27,7 @@ The Grukar come to it as a raiding party and for nothing else. The wardens of [[
 
 ## Dangers
 
-A Grukar party that lands does not parley, does not ransom what it takes and does not leave a message. The Uk and the Hushk cannot bargain.
+A Grukar party that lands does not parley, does not ransom what it takes and does not leave a message. The Uk cannot bargain and the Hushk do not stop to; only a Sha makes terms for a nest, and a Sha is seldom in a canoe that lands.
 
 ## Converging Interests {#present}
 

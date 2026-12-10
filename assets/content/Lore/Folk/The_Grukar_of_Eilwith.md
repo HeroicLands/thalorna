@@ -202,8 +202,8 @@ The names favor short, hard elements of the island's common speech, in its own s
 
 ## The War Without End
 
-The Grukar are at war with everyone on Eilwìth. No people, realm or tribe has a peace with any nest,
-because a nest cannot make one and nobody can make one with it.
+The Grukar are at war with everyone on Eilwìth. No people, realm or tribe has a peace with any nest.
+A nest would sell one through its Sha ([[lore-grukarfolk#terms|Grukar Folk]]), but the island's peoples kill a Sha on sight and will not trust terms that last only while they pay a nest.
 
 **The tribal peoples** carry the weight of it, and always have.
 

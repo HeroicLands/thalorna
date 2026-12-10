@@ -29,7 +29,7 @@ The Grukar forage here as hunters, trappers and fishers. Fur hunters work its ma
 
 ## Dangers
 
-No neighbor contests the ground. A party that enters meets Grukar who do not trade, treat or ransom: a person taken is eaten. A party caught on a cause-walk by the thaw has nowhere to go. A [[being-ncrtcmr|Necrotic Mire]] moves through the marsh, and the nests keep off its track. In Skathwald's marsh the thicket at [[place-grimak|Grimak]] is a blood-field of the silence, and [[lore-bloodfield|Blood-fields]] says what that is.
+No neighbor contests the ground. A party that enters meets Grukar parties that do not trade, treat or ransom, and a person taken is eaten; a nest makes terms only through its Sha, and only when terms pay it better than the taking. A party caught on a cause-walk by the thaw has nowhere to go. A [[being-ncrtcmr|Necrotic Mire]] moves through the marsh, and the nests keep off its track. In Skathwald's marsh the thicket at [[place-grimak|Grimak]] is a blood-field of the silence, and [[lore-bloodfield|Blood-fields]] says what that is.
 
 ## Converging Interests {#present}
 

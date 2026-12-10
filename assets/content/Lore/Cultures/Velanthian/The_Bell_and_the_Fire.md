@@ -32,7 +32,7 @@ The watch also fails where the wardens fail. A warden owed months of pay sells a
 
 ## Who It Faces
 
-On the north-western frontier the bell faces the Grukar country of [[place-grkrhlmrgn|Grukarholm]], whose raiding parties come down the rivers in summer, and the Varokh war-bands who cross the forest edge in autumn. No Velanthian bargains with a Grukar nest, so the bell is rung for a Grukar party without a second thought. A war-band of the forest can be bargained with, and a captive it takes can be ransomed, and the village that rings for it still rings.
+On the north-western frontier the bell faces the Grukar country of [[place-grkrhlmrgn|Grukarholm]], whose raiding parties come down the rivers in summer, and the Varokh war-bands who cross the forest edge in autumn. No Velanthian village makes terms with a Grukar nest, which keeps terms only while they pay it, so the bell is rung for a Grukar party without a second thought. A war-band of the forest can be bargained with, and a captive it takes can be ransomed, and the village that rings for it still rings.
 
 On the eastern margin the Hosts keep their own watch on the steppe, by riders and not by bells, and the custom of the bell belongs to the forest edge and the villages beneath the princes' forts.
 

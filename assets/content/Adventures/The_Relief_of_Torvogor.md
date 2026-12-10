@@ -47,7 +47,7 @@ The party enters as the escort of the silver, as passengers on Brelana's boat on
 **The raid.** The nest's raids come the way they always come. The canoes land at Zvek Bregad, where canoes have always landed, and a few [[being-grukaruk|Grukar-Uk]] stay with them. The party itself, a [[being-grkrhshk|Grukar-Hushk]] at its head and a few dozen Uk behind it, takes the nest's walk along the bank toward the village fields. Nothing in it is aimed at the garrison. The harm lies in the garrison's own habit: the fire sends every warden to the landing, and the village is emptiest of spears when the raid reaches it.
 
 > [!IMPORTANT]
-> The Grukar in this scenario are the danger and nothing else. They raid, take food, stock and people, and fight; a person they carry off is eaten. Nobody bargains with them, and nothing they do is a message to anyone. They appear in this adventure only as creature templates, the Hushk and the Uk of the raiding party, and are never cast as people. Their numbers and their fighting are on the linked bestiary notes.
+> The Grukar in this scenario are the danger and nothing else. They raid, take food, stock and people, and fight; a person they carry off is eaten. The raiding party carries no Sha, so it has nobody to make terms, and nothing it does is a message to anyone. They appear in this adventure only as creature templates, the Hushk and the Uk of the raiding party, and are never cast as people. Their numbers and their fighting are on the linked bestiary notes.
 
 ## Hooks {#hooks}
 

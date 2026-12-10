@@ -36,7 +36,7 @@ The work is recovery from very dangerous ground: a season's furs, and what is le
 **The horn.** Wulfrún is never wrong about a sound, and she knows that she heard one walker and not a raiding party. The elders take her warnings without a vote, so the horn waits on her word. If she gives it, the neighbors come in with their families, the Other Chief keeps the promise of room, and the stores of the last winter weeks are shared out among far more people than they were laid in for. She wants to know what she heard before she says anything.
 
 > [!IMPORTANT]
-> No raiding party comes out along Grimhreth this season: the nest that keeps the walk will not use it until a season has passed. The danger is on the walk and beyond it, to the people who go in: the rotted logs, the Necrotic Mire and the nest's hunters on the ice. The Grukar are never bargained with and never help anyone; they hunt, and a person they take is eaten. The Grukar appear in this adventure only as creature templates, the Uk of the nest's hunters, and are never cast as people. Nobody at Hildholt knows this. The party learns it by seeing the rotted logs, and Skathrik, who knows what a Mire's crossing means to a nest, can tell them.
+> No raiding party comes out along Grimhreth this season: the nest that keeps the walk will not use it until a season has passed. The danger is on the walk and beyond it, to the people who go in: the rotted logs, the Necrotic Mire and the nest's hunters on the ice. The nest's hunters are Uk with no Sha among them, so nobody on the ice can make terms; they hunt, and a person they take is eaten. The Grukar appear in this adventure only as creature templates, the Uk of the nest's hunters, and are never cast as people. Nobody at Hildholt knows this. The party learns it by seeing the rotted logs, and Skathrik, who knows what a Mire's crossing means to a nest, can tell them.
 
 ## Hooks {#hooks}
 
@@ -184,7 +184,7 @@ Wulfrún hears no second step and keeps the horn silent. Skathrik goes in alone,
 : the nest's hunters on the line
 
 [[lore-grukarfolk|Grukar Folk]]
-: the nests and why nobody bargains with them
+: the nests, and how a colony makes terms through its Sha
 
 [[place-grkrhlmrgn|Grukarholm Region]]
 : the country of the nests
