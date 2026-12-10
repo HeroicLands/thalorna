@@ -71,6 +71,8 @@ The Bizarians are human and of Helonik stock at root, but the coast and the cara
 
 Bizarian culture is the culture of the bargain. Its language has more words for kinds of agreement than most languages have for colors; its courts are staffed by professional arbitrators; its highest civic honor is to be named Warden of the Weights, the officer whose inspections make the city's word good. Guilds are the skeleton of society—every trade is chartered, every charter carries privileges and obligations, and a master's seal from Bizaris or Órashion opens doors from Taruzel to [[affiliation-jenchaiempr|Jenchai]].
 
+The house names in the registers read like plain words of trade and place because the League's assessors grant them that way. A house name states what the house answers for, and its ending says on what footing: _Nomismakit_ is a house of coin, _Limenikot_ a house of a harbor, and a founder's line or a house that claims an eastern ancestor takes another ending. A house keeps the name it was registered under, so a coin-house may now deal in wool, and a harbor-house may be one whose people have never seen the sea.
+
 ## Religion
 
 The faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] are the civic religious traditions, practiced in the [[affiliation-eastrnrite|Eastern Rite]]: mystical, contemplative and elaborate, served by monks rather than priests. The monasteries of the eastern rite are the region's chroniclers, healers and manuscript houses, and those of Argirteikhos double as diplomatic intermediaries with the peoples beyond the passes. Nikhtion, with its temples and its hereditary tomb-keepers, is the rite's greatest sanctuary and a power in League politics in its own right.

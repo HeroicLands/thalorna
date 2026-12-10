@@ -86,14 +86,10 @@ A scattered but persistent population of [[affiliation-ashanpnthn|Ashaian worshi
 
 ## Politics and Power
 
-Velanthia has no single sovereign. The region is governed jointly by:
+Velanthia has no single sovereign. The region is governed jointly by four powers:
 
 The **river-prince kingdoms** of the heartland
 : perhaps a dozen substantial princely states, plus several smaller ones, each ruled by a hereditary princely house and centered on a fortified river-junction capital. The major kingdoms are loosely confederated through dynastic intermarriage, occasional joint councils, and a shared body of Velanthian customary law that all the princely houses recognize as binding.
-
-Three of the princely states are told in full: the [[affiliation-prncdmzhtvsh|Princedom of Zhitavesh]], which holds the grain lowlands and their granaries from its seat at [[place-zhtvsh|Zhitavesh]]; the [[affiliation-prncdmbrlvsh|Princedom of Brelavesh]], which holds the river-port and its merchant houses from [[place-brlvsh|Brelavesh]], the one city of the land; and the [[affiliation-prncdmbrvvsh|Princedom of Brevavesh]], which holds the frontier forts against the Grukar from [[place-brvvsh|Brevavesh]]. Together they hold about 1,500,000 of Velanthia's 4,000,000 people, and about 300,000 of those live in the country of the three Hosts. The other princely states hold the remaining 2,500,000 and are told here only in outline. Their capitals are towns.
-
-The roughly 2,500,000 people who live outside the named polities stand in a tail: the unnamed towns, villages and farms of the lesser princely states, which carry no settlement rows of their own.
 
 The **Velanthian Hosts** of the eastern frontier
 : formally subordinate to nearby river-princes, practically self-governing under their atamans and Host councils. Each Host serves a river-prince for pay, musters its own forces, makes its own peace with the steppe tribes across the frontier, and sometimes makes its own war. A Host wants autonomy, pay and plunder rights, and it can walk away from a prince who pays late or badly. The princes fear a Host changing sides more than any raid, because the frontier it guards then opens from the inside.
@@ -104,9 +100,22 @@ The **monastic establishments** of the grain belt
 The **merchant houses** of the major grain-belt towns
 : the [[affiliation-mrchnthsrvr|Merchant Houses of the Rivers]], wealthy, well-connected, and influential through grain credit and trade financing.
 
+Three of the princely states are told in full: the [[affiliation-prncdmzhtvsh|Princedom of Zhitavesh]], which holds the grain lowlands and their granaries from its seat at [[place-zhtvsh|Zhitavesh]]; the [[affiliation-prncdmbrlvsh|Princedom of Brelavesh]], which holds the river-port and its merchant houses from [[place-brlvsh|Brelavesh]], the one city of the land; and the [[affiliation-prncdmbrvvsh|Princedom of Brevavesh]], which holds the frontier forts against the Grukar from [[place-brvvsh|Brevavesh]]. Together they hold about 1,500,000 of Velanthia's 4,000,000 people, and about 300,000 of those live in the country of the three Hosts. The other princely states hold the remaining 2,500,000 and are told here only in outline. Their capitals are towns.
+
 The three differ by their river and their trade, and each needs the others. Zhitavesh has the grain, and the monasteries that keep the reserve stand in its towns; it takes its tithe in kind. Brelavesh has the port, the merchant houses and the mint, and it takes its tolls in silver. Brevavesh has the stone forts on the edge of the Grukar country and no fields worth the plow, so the lowland prince's grain feeds its garrisons and the port prince's silver pays its wardens. Neither delivery is on time, and each prince knows what the others owe him, so their rivalry is constant and checked.
 
 The river-princes pay for the frontier. A stone fort is raised at a prince's expense, its warden is appointed by him and paid from the port's silver, and the villages beneath it keep a watch of their own that rings a bell and burns a signal fire when a raiding party crosses the margin. The wardens are paid, tired and corruptible, and a late payment shows first in who is let through at night.
+
+The roughly 2,500,000 people who live outside the three princedoms told in full stand in a tail: the towns, villages and farms of the lesser princely states, which carry no settlement rows of their own.
+
+[Princedom of Mevravesh]{.name data-type="affiliation/polity"}
+: the river-kingdom of the western forest belt, about 250,000 people under a prince who holds the timber, fur and honey country at the Vristwald margin from the town of [Mevravesh]{.name data-type="place/settlement"}. Its court lives on the fur trade and its wardens on what raiding parties pay to be let through at night, and the two quarrel over whether the Varokh across the frontier are customers or raiders.
+
+[Princedom of Slevavesh]{.name data-type="affiliation/polity"}
+: the northern court on the Targud side, about 200,000 people, whose prince keeps the most ceremony in Velanthia from the town of [Slevavesh]{.name data-type="place/settlement"}. His house has married into Nordmal families for generations, and the cousins who sit in jarls' halls ask him to let their grain-buyers through while his own steward counts what that does to the lowland price.
+
+[Princedom of Kelodavesh]{.name data-type="affiliation/polity"}
+: the eastern river community on the Khazrin margin, about 150,000 people, speaking Velanthian with Sovidur words from the town of [Kelodavesh]{.name data-type="place/settlement"}. The coronation rolls list its prince as a Velanthian, and the headmen of its oasis villages decide each year whether to pay him or the nearest steppe tribe, so he spends his grain on keeping their answer the same.
 
 Coordination across these power centers happens through ad-hoc councils called when joint action is needed: a major steppe incursion, a Nordmal pressure-play in the west, a famine year, a particularly egregious dispute between major princely houses. The councils are occasional, not an office: they have no permanent existence and no executive authority; they advise, negotiate, and sometimes (when the threat is large enough) coordinate joint military response.
 
