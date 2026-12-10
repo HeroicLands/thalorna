@@ -3,7 +3,7 @@ shortcode: gatheringend
 name: {full: The Gathering on the End, sina: [oltandiren aulirakko]}
 type: lore
 subType: literature
-description: "The account, carried down from Ethalosse, of the open convocation the Senali called in the Age of Stars on how the world ends, which has never reached accord and so has never closed: four sung speeches, the exchanges between them, and the answer the Élavendren court received when it asked for one word."
+description: "The account, carried down from Ethalosse, of the open convocation the Senali called in the Age of the Deep Wood on how the world ends, which has never reached accord and so has never closed: four sung speeches, the exchanges between them, and the answer the Élavendren court received when it asked for one word."
 tags: [senali]
 data:
   culture: senaliclt
@@ -15,7 +15,7 @@ data:
 # terran_analog: "The Kalevala and Kanteletar line that is restated by the line after it, for the sung speeches; the Icelandic Althing and the Buddhist councils as recorded by partisans, for a deliberative body whose record keeps the disagreement; the rabbinic habit of keeping a dissent beside the majority; Canu Heledd for a survivor speaking over an emptied hall."
 ---
 
-**The Gathering on the End**, _Oltandiren aulirakko_, is what came down from [[place-ethalosse|Ethalosse]] when the court at [[place-beravel|Péravel]] asked, through the [[lore-aelendnppl|Áelendan]] who carry, how the [[lore-flksenali|Senali]] hold that the world ends. The question went up in the ordinary way, in the mouths of two elders asked to carry it, and what came back down in the same mouths is the account of an [Aulirakko]{.name data-type="affiliation/governmental"}, the open convocation of the faith whose god is [[lore-goddreams|the God of Dreams]] (Aulveira), called on that question in the Age of Stars (see [[lore-senaliarrv|the Coming of the Senali]]). An Aulirakko speaks until it reaches accord. This one has not, so by its own rule it has never closed: a Senalo may rise and add a speech to it in any age, and the latest was added after the fall of [[place-haulonna|Haulonna]].
+**The Gathering on the End**, _Oltandiren aulirakko_, is what came down from [[place-ethalosse|Ethalosse]] when the court at [[place-beravel|Péravel]] asked, through the [[lore-aelendnppl|Áelendan]] who carry, how the [[lore-flksenali|Senali]] hold that the world ends. The question went up in the ordinary way, in the mouths of two elders asked to carry it, and what came back down in the same mouths is the account of an [Aulirakko]{.name data-type="affiliation/governmental"}, the open convocation of the faith whose god is [[lore-goddreams|the God of Dreams]] (Aulveira), called on that question in the Age of the Deep Wood (see [[lore-senaliarrv|the Coming of the Senali]]). An Aulirakko speaks until it reaches accord. This one has not, so by its own rule it has never closed: a Senalo may rise and add a speech to it in any age, and the latest was added after the fall of [[place-haulonna|Haulonna]].
 
 The carriers were given the account as the Senali keep it, and they brought it down as it was given, adding nothing. Where a passage was withheld from them they say so, where they did not follow what was sung they say that too, and the court's scribe kept both in the copy he took down from their mouths, which is the copy below. The archive at Péravel keeps that copy under the two words the carriers gave for its standing, no accord, and the copy does not say why the court asked. [[affiliation-bardicolgs|The Bardic Colleges]] have read it and have not set it, since it is prose with the speeches sung inside it, and nothing in it is theirs to sing.
 
@@ -274,7 +274,7 @@ Speaks the gathering.
 : the people whose gathering this is
 
 [[lore-senaliarrv|The Coming of the Senali]]
-: the Age of Stars, in which it was called
+: the Age of the Deep Wood, in which it was called
 
 [[place-ethalosse|Ethalosse]]
 : the enclave through which the question went up and the account came down

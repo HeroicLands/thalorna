@@ -3,14 +3,14 @@ shortcode: fifthagecnt
 name: {full: The Count of the Ages}
 type: lore
 subType: history
-description: "The Itsani reckoning of the world's ages: four ages that left nothing to be dated, and a Fifth Age whose first sun the priesthood counts from the winter solstice of 3439 BF."
+description: "The Itsani reckoning of the world's ages: four ages that left nothing to be dated, and a Fifth Age whose first sun the priesthood counts from the winter solstice of 3519 BF."
 tags: [history, kiichchik]
 data:
   culture: kiichchikclt
   packFolder: kiichchik
   events:
     - id: fifthage
-      when: -3439
+      when: -3519
       kind: founding
       depth: region
       stated: {calendar: itsaniclndr, text: "1 FA"}
@@ -45,7 +45,7 @@ data:
         - what the Itsani counted before the priesthood fixed the first solstice of the Fifth Age
 ---
 
-The Itsani do not date the past by kings. The year is a year of the Fifth Age, and every date the priesthood writes, from a stair text to a tribute cord, closes with its number. The count opens at the winter solstice of 3439 BF in the western reckoning ([[lore-itsaniclndr|The Itsani Calendar]]), and the present year is the 4158th.
+The Itsani do not date the past by kings. The year is a year of the Fifth Age, and every date the priesthood writes, from a stair text to a tribute cord, closes with its number. The count opens at the winter solstice of 3519 BF in the western reckoning ([[lore-itsaniclndr|The Itsani Calendar]]), and the present year is the 4158th.
 
 ## What the Priesthood Teaches {#teaching}
 

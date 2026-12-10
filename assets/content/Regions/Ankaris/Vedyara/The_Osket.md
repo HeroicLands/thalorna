@@ -111,7 +111,7 @@ The sixth road, the crossing nobody blesses or taxes, remains the lineages' own.
 
 ## History {#history}
 
-The Osket keep no founding charter either. They are older than the kingdom across Suryadvar. About 60 AF the clans of the northern highlands and the line of the Pass-Shrines chartered a king to stand at the throat of that pass ([[lore-passcharter|the Charter of the Pass-Road]]), and the lineages of Suryadvar have held their road beside his citadel since. The crown holds the road's customs; the lineages hold the crossing above it, and no warden of the crown has overruled a guide-mother twice.
+The Osket keep no founding charter either. They are older than the kingdom across Suryadvar. About 20 BF the clans of the northern highlands and the line of the Pass-Shrines chartered a king to stand at the throat of that pass ([[lore-passcharter|the Charter of the Pass-Road]]), and the lineages of Suryadvar have held their road beside his citadel since. The crown holds the road's customs; the lineages hold the crossing above it, and no warden of the crown has overruled a guide-mother twice.
 
 Vedyari jurists have written around the Osket position for eight centuries, and it has never been tested in a court. The two occasions on which a lineage sold the sixth road are remembered by the Osket in detail and by everyone else as rumor.
 

@@ -3,7 +3,7 @@ shortcode: hstrykiich
 name: {full: The History of Kì'ìch'chik}
 type: lore
 subType: history
-description: "A Game Master's reading history of Kì'ìch'chik's three regions: the Itsani count of the Fifth Age from 3439 BF and the Living Flames that close its rounds, the late fire of 371 BF and the flame of 670 AF, and the unwritten north, where strangers from the eastern sea came in 699 and 719 and the One Fire burned the Forks in the winter of 720."
+description: "A Game Master's reading history of Kì'ìch'chik's three regions: the Itsani count of the Fifth Age from 3519 BF and the Living Flames that close its rounds, the late fire of 451 BF and the flame of 590 AF, and the unwritten north, where strangers from the eastern sea came in 619 and 639 and the One Fire burned the Forks in the winter of 640."
 tags: [history, kiichchik]
 data: {culture: kiichchikclt, packFolder: kiichchik}
 ---
@@ -22,11 +22,11 @@ The priesthood's own teaching reaches further back and dates none of it. [[lore-
 
 ## Central and Southern Kì'ìch'chik: the Fifth Age
 
-The Itsani count opens at the winter solstice of 3439 BF, the first sun of the Fifth Age. Every city offers blood to [[lore-tzenultqandty|Ts'en'ul Tq'an]], and the priesthood teaches that the age is his, that his sunrise is bought with that blood each day, and that the sacrifice of every city is the price of keeping chaos from returning ([[lore-fifthagecnt#teaching|What the Priesthood Teaches]]). Every date the priesthood writes closes with the number of the Fifth Age, and the present year is its 4158th ([[lore-fifthagecnt|The Count of the Ages]]). The count binds the four realms of [[place-centralkiichchik|Central Kì'ìch'chik]] and the realms of [[place-southkiichchik|Southern Kì'ìch'chik]] alike: one calendar, one priesthood and one relay of runners on the white roads.
+The Itsani count opens at the winter solstice of 3519 BF, the first sun of the Fifth Age. Every city offers blood to [[lore-tzenultqandty|Ts'en'ul Tq'an]], and the priesthood teaches that the age is his, that his sunrise is bought with that blood each day, and that the sacrifice of every city is the price of keeping chaos from returning ([[lore-fifthagecnt#teaching|What the Priesthood Teaches]]). Every date the priesthood writes closes with the number of the Fifth Age, and the present year is its 4158th ([[lore-fifthagecnt|The Count of the Ages]]). The count binds the four realms of [[place-centralkiichchik|Central Kì'ìch'chik]] and the realms of [[place-southkiichchik|Southern Kì'ìch'chik]] alike: one calendar, one priesthood and one relay of runners on the white roads.
 
 The age is divided into rounds of fifty-two years. A round closes when the Tq'an count and the Ts'en year come round to the same opening day, and it closes with the Living Flame: the one darkness the Itsani allow themselves, which ends when the new fire is drawn at the winter solstice ([[lore-lvngflmrnds|The Rounds of the Living Flame]]).
 
-**The late fire, 371 BF.** At the close of the fifty-ninth round the sun did not come to the mirrors at dawn, cloud lay on the pyramid of the sun at [[place-netsumul|Ne' Ts'umul]], and a Reckoner of Ages declared the age ended. The high priest of the city would not hear it before sunset, and the fire took in the afternoon. The builder-priests of the [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] cut the account on the stair of the fire temple eighty-six days after ([[lore-latefire|The Late Fire]]). The river quarter below the city tells it differently, and the temple and the quarter have never settled the account between them.
+**The late fire, 451 BF.** At the close of the fifty-ninth round the sun did not come to the mirrors at dawn, cloud lay on the pyramid of the sun at [[place-netsumul|Ne' Ts'umul]], and a Reckoner of Ages declared the age ended. The high priest of the city would not hear it before sunset, and the fire took in the afternoon. The builder-priests of the [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] cut the account on the stair of the fire temple eighty-six days after ([[lore-latefire|The Late Fire]]). The river quarter below the city tells it differently, and the temple and the quarter have never settled the account between them.
 
 **The flame of 670 AF.** At the close of the seventy-ninth round the cities relit their hearths from the temple fire, and the Presiding Ch'alish Tq'an of every city came to [[place-kultaqan|Kul'taq'an]] with a coal of its new fire and chose the Q'emul Tq'an, the head of [[affiliation-itsanihierarchy|the Itsani Hierarchy]], for the fifty-two years that followed. The high priests of [[affiliation-ixilankul|Ish'ilankul]]'s cities have been chosen at every conclave, and the south's high priest goes north to every one of them to press for a Q'emul Tq'an from the south.
 
@@ -45,8 +45,8 @@ The north dates nothing in writing, and the desert of [[place-chakultzklrgn|Ch'a
 ## What It Left {#what-it-left}
 
 - **The count.** Every Itsani date is a year of the Fifth Age, and every round ends in a Living Flame.
-- **The turning round.** The flame of 722 AF closes the eightieth round and opens the conclave that chooses the next Q'emul Tq'an.
-- **The disputed fire.** The late fire of 371 BF, cut on a temple stair and told otherwise in the river quarter below it.
+- **The turning round.** The flame of 642 AF closes the eightieth round and opens the conclave that chooses the next Q'emul Tq'an.
+- **The disputed fire.** The late fire of 451 BF, cut on a temple stair and told otherwise in the river quarter below it.
 - **The unwritten north.** Nations that keep their past in memory, a compact that has never settled what binds it, and a coast that strangers have found twice.
 - **The Forks.** A burned wall and a refusal, in the winter before the summer the compact next meets.
 

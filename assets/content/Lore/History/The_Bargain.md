@@ -45,7 +45,7 @@ data:
           agrees: silent
         - by: place-helionis
           says: >-
-            There were no dragons. No such creature has been seen in western Ankaris in nearly eight centuries, the mounts were never shown in any triumph, and magic failing on a battlefield is what a large working does.
+            There were no dragons. No such creature has been seen in western Ankaris in nearly seven centuries, the mounts were never shown in any triumph, and magic failing on a battlefield is what a large working does.
           agrees: denies
       unresolved:
         - what was promised, in so many words, the terms having never been written down at all

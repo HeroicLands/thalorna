@@ -3,7 +3,7 @@ shortcode: cnvnrspkslst
 name: {full: The Convener Speaks Last}
 type: scenario
 subType: adventure
-description: "The Great Lubemo of 720 gathers at Heto Lubemo with a war between two of the five clans as its first business and the Convener a party to it, and nobody has read the channel whose turning began it."
+description: "The Great Lubemo of 640 gathers at Heto Lubemo with a war between two of the five clans as its first business and the Convener a party to it, and nobody has read the channel whose turning began it."
 tags: [gm]
 data:
   parents: []

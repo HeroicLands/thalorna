@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Hwomala Liserinto is a woman of 700 years who stands 5' 11" tall, short for her people, and is of light build. Her dark brown hair is tied back out of the way, her eyes are brown, and her olive skin is clear, with fingertips stained green by crushed leaves. She carries a bag of herbs wrapped in wet moss and smells of the springs.
+Hwomala Liserinto is a woman of 620 years who stands 5' 11" tall, short for her people, and is of light build. Her dark brown hair is tied back out of the way, her eyes are brown, and her olive skin is clear, with fingertips stained green by crushed leaves. She carries a bag of herbs wrapped in wet moss and smells of the springs.
 
 # Dossier {#dossier}
 
-**Age 700. Healer of the Valley. Wants nobody hurt at the edge of the fog.**
+**Age 620. Healer of the Valley. Wants nobody hurt at the edge of the fog.**
 
 Hwomala Liserinto is a member of the [[affiliation-nclvtalvst|Enclave of Talvesto]] who heals the hearths and keeps the springs of the valley floor, where her herbs grow in the wet ground under the fog. Her hearth is Liserinto, the hearth of still water.
 

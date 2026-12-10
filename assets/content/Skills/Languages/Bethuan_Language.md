@@ -1104,13 +1104,13 @@ Bethuan evolved from **Proto-Helonik** along a distinct path, isolated by geogra
 Ancient Bethuan (before about 480 BF)
 : Little is known; presumably similar to contemporary Helonik, though some older phonetic features were retained.
 
-Classical Bethuan (about 480 BF to 220 AF)
+Classical Bethuan (about 480 BF to 140 AF)
 : The period when the matriarchal society crystallized. The register system emerged during this era, initially as social convention, then formalized into grammar. Texts from this period show transition from a single grammatical system to the two-register paradigm.
 
-Medieval Bethuan (about 220 to 520 AF)
+Medieval Bethuan (about 140 to 440 AF)
 : The golden age of Bethuan literature, philosophy, and theatrical arts. The feminine register reached its fullest elaboration; conservative grammar was celebrated as a marker of elite identity.
 
-Modern Bethuan (from about 520 AF)
+Modern Bethuan (from about 440 AF)
 : Gradual simplification of the masculine register through contact with practical trades, and—the great lexical event of the modern period—a heavy influx of **Khelathi loanwords** following independence, as the realm rebuilt its treasury, its water-engineering, its calendar, and its overseas commerce on Khelathi models (see below). Yet the prestige of the feminine register keeps it in use in formal contexts, and the loanwords largely spared the literary language. Modern poets and philosophers deliberately employ archaic feminine forms—and pointedly _un_-borrowed Helonik vocabulary—to signal learning and refinement.
 
 ## The Khelathi Superstrate {#the-khelathi-superstrate}

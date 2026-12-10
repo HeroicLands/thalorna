@@ -3,7 +3,7 @@ shortcode: childfloods
 name: {full: The Child of Three Floods}
 type: lore
 subType: history
-description: "In 2580 ST the child Gar-Au Kuz'el'Retha III went to the West in the night, and Meqes of Zu'Meku, who had stood beside the throne as regent, was crowned in the child's second year and founded the house that reigns today."
+description: "In 2500 ST the child Gar-Au Kuz'el'Retha III went to the West in the night, and Meqes of Zu'Meku, who had stood beside the throne as regent, was crowned in the child's second year and founded the house that reigns today."
 tags: [history, khelathu]
 data:
   culture: khelathiclt
@@ -39,13 +39,13 @@ At [[place-khelunu|Khelunu]] a Keeper of the King-Lists lays a thumbnail beside 
 
 ## The Child and the Regent
 
-The house of [Qelt'Gultau]{.name data-type="affiliation/lineage"} took the throne in 2559 ST (449 AF), and its first Gar-Au, [Kuz'el'Retha I]{.name data-type="being/npc"}, reigned eighteen years. [Kuz'el'Retha II]{.name data-type="being/npc"} followed her and reigned four. When he went to the West in 2579 ST (469 AF), [Kuz'el'Retha III]{.name data-type="being/npc"} was crowned a child of three floods, and [[affiliation-zumeku|Zu'Meku]] stood beside him.
+The house of [Qelt'Gultau]{.name data-type="affiliation/lineage"} took the throne in 2479 ST (369 AF), and its first Gar-Au, [Kuz'el'Retha I]{.name data-type="being/npc"}, reigned eighteen years. [Kuz'el'Retha II]{.name data-type="being/npc"} followed her and reigned four. When he went to the West in 2499 ST (389 AF), [Kuz'el'Retha III]{.name data-type="being/npc"} was crowned a child of three floods, and [[affiliation-zumeku|Zu'Meku]] stood beside him.
 
 That is the list's formula for a regent. A child of three floods cannot hold the scepter or speak the rites, and the head of a named house stands beside him to do both. The list enters the two names together for the child's reign, as it enters them in every reign of this kind, and the Keepers read the pair as a warning, because a regent of a named house stands closer to the mound than anyone else in the valley.
 
 ## The Night
 
-In 2580 ST (470 AF), in the child's second year, the child went to the West in the night. The list enters the manner of a death in no reign, and it enters none here. It enters the line above the crowning and the crowning below it, in the same year, and the line that carries them both is the one the copyist read: **the throne passed to the one who stood beside it.**
+In 2500 ST (390 AF), in the child's second year, the child went to the West in the night. The list enters the manner of a death in no reign, and it enters none here. It enters the line above the crowning and the crowning below it, in the same year, and the line that carries them both is the one the copyist read: **the throne passed to the one who stood beside it.**
 
 The priesthood of [[affiliation-uqaa|Uqa'a]] crowned [Meqes I]{.name data-type="being/npc"} of Zu'Meku on the mound at [[place-yathtelgu|Yath-Telgu]] in the same year. The house of Zu'Meku was not one of the great houses of the delta or the upper river. Its head had been a regent for two years, and the priesthood had the choice of crowning him or of raising a house of its own, as it had raised the houses before him. It crowned him. The list does not say why, and the Keepers say that the list is right not to.
 

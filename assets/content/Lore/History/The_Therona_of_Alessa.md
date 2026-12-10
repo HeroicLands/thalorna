@@ -19,7 +19,7 @@ data:
         reach:
           - place: place-midhalnrgn
             how: >-
-              a tract of good farmland is still bare and still fenced nearly eight centuries later, at the charge of a body that has never dug it and will stop anyone who tries
+              a tract of good farmland is still bare and still fenced more than seven centuries later, at the charge of a body that has never dug it and will stop anyone who tries
             knowledge: named
           - place: place-helionis
             how: >-

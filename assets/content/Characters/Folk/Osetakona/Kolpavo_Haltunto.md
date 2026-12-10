@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Kolpavo Haltunto is a man of 640 years who stands 6' 2" tall and is of medium build. His dark brown hair is cropped close, his eyes are hazel, and his skin is tanned dark by wind off the lakes. The first two fingers of his right hand are whitened by a bowstring callus. He wears a leather jerkin stitched with pine root and carries a short bow and a long knife, and he moves through the pines without a sound.
+Kolpavo Haltunto is a man of 560 years who stands 6' 2" tall and is of medium build. His dark brown hair is cropped close, his eyes are hazel, and his skin is tanned dark by wind off the lakes. The first two fingers of his right hand are whitened by a bowstring callus. He wears a leather jerkin stitched with pine root and carries a short bow and a long knife, and he moves through the pines without a sound.
 
 # Dossier {#dossier}
 
-**Age 640. Warden of the Far Ridges. Wants the ridges kept as the hearths hold them.**
+**Age 560. Warden of the Far Ridges. Wants the ridges kept as the hearths hold them.**
 
 Kolpavo Haltunto is a warden of the [[affiliation-nclvhrsllnk|Enclave of Hersellonku]], a hunter and a bowman, who walks the far ridges in every season. His hearth is Haltunto, the hearth of the hollow log. He has never fired on a man and has never been asked to.
 
