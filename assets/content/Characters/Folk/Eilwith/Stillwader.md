@@ -6,7 +6,7 @@ subType: npc
 description: "A Grukar-Sha of the Riidgill nest above Lake Eilìssa's northern shore, seen standing still in the shallows at dusk by the reed-cutters of Koldmir and Brinwold, who named it for the heron it stands like."
 tags: []
 data:
-  icon: icon-orchead
+  icon: icon-person
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Sha of the Riidgill nest
@@ -19,21 +19,24 @@ data:
   species: grukarfolk
   born: "635.200"
   died: null
-  height: 5' 2"
-  weight: 120 lbs
-  frame: light
+  height: 4' 10"
+  weight: 80 lbs
+  frame: null
   appearance:
-    eye_color: yellow
-    hair_color: black
-    skin_color: olive
-    complexion: [oily]
-    extra_features: [long thin legs and arms, a narrow head held forward, pale mud to the knees]
+    eye_color: null
+    hair_color: null
+    skin_color: null
+    complexion: null
+    extra_features:
+      - four long thin legs
+      - the fore-body held still and leaning forward
+      - pale lake mud daubed on its joints and feeler-bases
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Stillwader is a [[being-grkrsh|Grukar-Sha]] about four years out of the egg, 5'2" and light build, thin through the body and long in the legs and arms, with oily olive skin, a black crest of bristles and yellow eyes. It holds its narrow head forward, and it stands for long stretches without moving, up to its knees in the shallows, with pale lake mud drying on its legs. It carries a cutter's reed-knife. Use the Grukar-Sha's statistics.
+Stillwader is a [[being-grkrsh|Grukar-Sha]] about four years out of the egg, 4'10" standing reared and lightly built, its four legs long and thin under a narrow hind-body and its pale plates faintly banded. It holds its fore-body leaning forward, its long feelers low over the water, and it stands for long stretches without moving, its legs in the shallows to the first joint, with pale lake mud daubed over its joints and the bases of its feelers. It carries a cutter's reed-knife in its fine fingers. Use the Grukar-Sha's statistics.
 
 # Dossier {#dossier}
 
@@ -69,7 +72,7 @@ The raiders of its nest, whom it steers through the Hushk that lead them.
 
 ### Patrons
 
-The Riidgill spawner, which protects it from the Hushk.
+The Riidgill spawner, who protects it from the Hushk and watches it.
 
 ### Enemies
 
@@ -81,5 +84,5 @@ The reed-cutters of both shores, and the reed-reeve of Koldmir, [[being-elfithwg
 2. **The quarrel.** Elfith Wigden will listen to anyone who can tell her where her lost boat went.
 
 :::secret {title="The nets"}
-Stillwader keeps the reed-bed quarrel alive. On dark nights the nest's raiders cut the nets of both shores in the bays, and in the autumn they took Koldmir's boat and its two cutters, which Koldmir blames on Brinwold. Two villages watching each other do not watch the ravine. Stillwader has learned enough of the shore speech to know whose names to leave beside a cut net, and it has begun to fear that the spawner has noticed how much it knows.
+Stillwader keeps the reed-bed quarrel alive. On dark nights the nest's raiders cut the nets of both shores in the bays, and in the autumn they took Koldmir's boat and its two cutters, which Koldmir blames on Brinwold. Two villages watching each other do not watch the ravine. Stillwader has learned enough of the shore speech to know whose names to leave beside a cut net, and on one dark night a Koldmir cutter heard his own neighbor's voice curse Brinwold from the Brinwold side, and it has begun to fear that the spawner has noticed how much it knows.
 :::

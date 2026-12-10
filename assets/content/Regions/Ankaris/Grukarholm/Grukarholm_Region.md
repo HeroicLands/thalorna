@@ -117,7 +117,7 @@ Humans appear at the margins as hunters for furs, and as soldiers or fugitives p
 
 ## Each Colony Alone
 
-No Ahk acknowledges another as a superior, and no colony can make terms for its neighbors. Colonies grow and split when a faction carries an infertile Ahk beyond its parent's suppressing influence; the new spawner establishes a new nest rather than a province of the old one. Their collisions are local and frequent. No two colonies want quite the same thing: the canoe nests of the rivers, the nest that lays a cause-walk into the marsh and the nest that holds a granite tor each answer the same body in their own way, and a daughter colony is its mother's rival from the night it is founded ([[lore-grukarfolk#divisions|Grukar Folk]]). The name Grukarholm describes where nests are thickest, not a kingdom, a league or a single front an army can defeat.
+No Ahk acknowledges another as a superior, and no colony can make terms for its neighbors. Colonies grow and split when a faction carries a guardian Ahk beyond the reach of her mother's hormones; the new spawner establishes a new nest rather than a province of the old one. Their collisions are local and frequent. No two colonies want quite the same thing: the canoe nests of the rivers, the nest that lays a cause-walk into the marsh and the nest that holds a granite tor each answer the same body in their own way, and a daughter colony is its mother's rival from the night it is founded ([[lore-grukarfolk#divisions|Grukar Folk]]). The name Grukarholm describes where nests are thickest, not a kingdom, a league or a single front an army can defeat.
 
 ## The Frontier Gives Nothing Back
 
@@ -167,10 +167,10 @@ Velanthia lies on the southeastern side of the thickest Grukar country, which ov
 : the castes, inheritance rite and appetite
 
 [[being-grukaruk|Grukar-Uk]], [[being-grkrsh|Grukar-Sha]], [[being-grkrhshk|Grukar-Hushk]]
-: the three subspecies
+: the three castes the spawner lays besides her own
 
 [[skill-grukarlng|Grukar Language]]
-: body language and scent, with sounds only for emphasis
+: scent, posture and a thrum felt through the ground, with no words
 
 [[place-skathengrund|Skathengrund]] and [[place-grimhreth|Grimhreth]]
 : the marsh of the nests and a nest's cause-walk into it

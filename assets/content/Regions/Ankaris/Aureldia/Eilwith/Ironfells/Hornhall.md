@@ -43,7 +43,7 @@ The hold, above all. A Khazari company that comes to clear the hall kills everyt
 
 ## What a Party Finds {#what-a-party-finds}
 
-A door cut square in the crag face, with a pair of stag's antlers carved in the rock above it and worn almost smooth. Behind it a long hall with a hearth-pit and a smoke shaft, racks cut in the walls for drying meat, and sleeping rooms off a passage at the back. The nest has walled the passage into chambers with rubble, and the innermost room, warm and close, holds the spawner and its guard. Old Khazari iron, hooks and a broken spit, lies under the nest's litter.
+A door cut square in the crag face, with a pair of stag's antlers carved in the rock above it and worn almost smooth. Behind it a long hall with a hearth-pit and a smoke shaft, racks cut in the walls for drying meat, and sleeping rooms off a passage at the back. The nest has walled the passage into chambers with rubble, and the innermost room, warm and close, holds the spawner and her guard. Old Khazari iron, hooks and a broken spit, lies under the nest's litter.
 
 ## Hooks {#hooks}
 

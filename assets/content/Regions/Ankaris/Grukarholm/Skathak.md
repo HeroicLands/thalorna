@@ -62,7 +62,7 @@ The fur ground is the treasure. The beaver and marten that the nest spares in le
 :::
 
 :::secret {title="Why the nest does not last"}
-The nest's ground is failing. The Ahk answers as an Ahk does: it rations, lays Uk instead of Hushk, lays fewer, and sends its hunters farther out. Farther out is the fur hunters' margin and the villages beneath the walk, and each raid that comes out of Grimhreth hardens Skathwald toward a muster.
+The nest's ground is failing. The Ahk answers as an Ahk does: she rations, lays Uk instead of Hushk, lays fewer, and sends her hunters farther out. Farther out is the fur hunters' margin and the villages beneath the walk, and each raid that comes out of Grimhreth hardens Skathwald toward a muster.
 
 Two endings stand open, and the GM chooses. The Skathwald villages raise a muster and go in along the walk or over the ice, and the island burns as Grimak burned. Or a Sha sees the end coming, gathers a second Sha and a Hushk with a grievance, and carries a proto-Ahk out into unclaimed land, while the nest left behind declines in good order and dies on its island. A colony budded that way can stand anywhere in Skathwald's marsh, and nobody in Skathwald can say where.
 :::

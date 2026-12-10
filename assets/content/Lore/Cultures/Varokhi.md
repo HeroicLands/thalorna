@@ -57,7 +57,7 @@ data:
     - name: "Weskskald"
       definition: "The Totem Reciter, a deep-winter evening when each household recites its eldskorn, the tally of its dead, name by name."
     - name: "Grukar"
-      definition: "The tusked, thick-skinned folk of the wastes and ravines, who have no words of their own; a tribe is one spawner and everything it has laid."
+      definition: "The six-legged, shelled folk of the wastes and ravines, who have no words of their own; a tribe is one spawner and everything she has laid."
     - name: "Nordmen"
       definition: "The people of Nordheim, in the Varokh's own speech; the Eichthúl tally names them as the settlers whose hall-posts stand at Hrindstead and the farmers across the ice from whom Hildris brought back grain."
   appearanceProfile:

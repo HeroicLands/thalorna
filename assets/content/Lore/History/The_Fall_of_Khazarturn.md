@@ -72,7 +72,7 @@ data:
           agrees: silent
         - by: lore-grukarfolk
           says: >-
-            Nothing. The colonies so emptied did not recover, and an Ahk that loses its spawn does not stop existing afterward.
+            Nothing. The colonies so emptied did not recover, and an Ahk that loses her spawn does not stop existing afterward.
           agrees: silent
       unresolved:
         - who made the Second Voice, and why neither Elder Race ever said it existed

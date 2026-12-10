@@ -3,7 +3,7 @@ shortcode: skldrblthlm
 name: {full: Skaldár ira Balthhelm wur Falkenstein}
 type: being
 subType: npc
-description: "A former war-band fighter of Falkenstein, lamed by a Grukar spear, who carves jointed wooden animals for the fort's children and the river-traders."
+description: "A former war-band fighter of Falkenstein, lamed by a Grukar's forelimb blade, who carves jointed wooden animals for the fort's children and the river-traders."
 tags: [tradesfolk]
 data:
   icon: icon-person
@@ -402,9 +402,9 @@ Skaldár is a man past fifty of middle height and spare build, with a limp that 
 
 # Dossier {#dossier}
 
-Skaldár is a toymaker of [[place-falkensten|Falkenstein]], a hill fort of the [[lore-varokhiclt|Varokh]] in [[place-vrystwald|Vristwald]], a Varokh who fought until a [[lore-grukarfolk|Grukar spear]] ended it and has carved toys for the fort's children in the twenty years since.
+Skaldár is a toymaker of [[place-falkensten|Falkenstein]], a hill fort of the [[lore-varokhiclt|Varokh]] in [[place-vrystwald|Vristwald]], a Varokh who fought until a [[lore-grukarfolk|Grukar blade]] ended it and has carved toys for the fort's children in the twenty years since.
 
-Skaldár was a warrior of Falkenstein's war-band until a spear through the thigh in the marsh fighting left him a limp that no war-band would carry. A Varokh man who cannot fight has no place the forest recognizes, and Skaldár found one with a knife: he had always carved for his own children, and he began to carve for everyone's. His toys move. A wolf with jointed legs that lopes when it is pulled, a boatman whose arms row, birds on a string that beat their wings; he has spent twenty years learning how a joint should be cut so that a thing of wood looks for a moment alive. The fort's households pay him in meat and furs, and the river-traders carry his animals down to the [[lore-nordheimnclt|Nordman]] markets. Lately the traders bring painted Nordman toys back up the river, and the children have begun to prefer them.
+Skaldár was a warrior of Falkenstein's war-band until a forelimb blade through the thigh in the marsh fighting left him a limp that no war-band would carry. A Varokh man who cannot fight has no place the forest recognizes, and Skaldár found one with a knife: he had always carved for his own children, and he began to carve for everyone's. His toys move. A wolf with jointed legs that lopes when it is pulled, a boatman whose arms row, birds on a string that beat their wings; he has spent twenty years learning how a joint should be cut so that a thing of wood looks for a moment alive. The fort's households pay him in meat and furs, and the river-traders carry his animals down to the [[lore-nordheimnclt|Nordman]] markets. Lately the traders bring painted Nordman toys back up the river, and the children have begun to prefer them.
 
 ## Psyche
 

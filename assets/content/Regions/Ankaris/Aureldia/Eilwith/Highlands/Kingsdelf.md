@@ -29,7 +29,7 @@ The Grukar came into the galleries long before the republic, and the Stoniford b
 
 ## What Is There Now {#present}
 
-The levy for the frontier is taking the herders north, and fewer of them are on the saddle this spring. The nest's raiders have taken foals off the runs all winter and killed a herder at the spring-head below the north face, and the spawner has laid Hushk to take more once the grass comes. The breeders know the raiding party by its leader, an old Hushk they call [[being-greytusk|Greytusk]], and the fair-court at Stoniford has posted a horse's price for its head for years.
+The levy for the frontier is taking the herders north, and fewer of them are on the saddle this spring. The nest's raiders have taken foals off the runs all winter and killed a herder at the spring-head below the north face, and the spawner has laid Hushk to take more once the grass comes. The breeders know the raiding party by its leader, an old Hushk they call [[being-greytusk|Whitejaw]], and the fair-court at Stoniford has posted a horse's price for its head for years.
 
 A digger paid by the scholar of the [[affiliation-panepistmm|Epistémion]] who buys the iron turned up on the saddle went up to the north face in the winter to search the quarry ramp for worked stone, and has not come back.
 
@@ -43,7 +43,7 @@ Square-cut terraces climb the north face, each with a gallery mouth, and the ram
 
 ## Hooks {#hooks}
 
-- **The bounty.** The Stoniford fair-court pays a horse's price for Greytusk's head, and the breeders add to it with every foal they lose.
+- **The bounty.** The Stoniford fair-court pays a horse's price for Whitejaw's head, and the breeders add to it with every foal they lose.
 - **The digger.** The Epistémion scholar wants her digger found, alive or dead, and what he found in the quarry with him.
 - **The marks.** The marks on the unsent blocks are the same as the marks on the Crown Road's stones, and the Epistémion's chapterhouse at Thornburi pays for copies of such marks.
 
@@ -55,5 +55,5 @@ Square-cut terraces climb the north face, each with a gallery mouth, and the ram
 [[place-threesisters|The Three Sisters]]
 : the peaks the quarry is cut into
 
-[[being-greytusk|Greytusk]]
+[[being-greytusk|Whitejaw]]
 : the Hushk that leads its raids

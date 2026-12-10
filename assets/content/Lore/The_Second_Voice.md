@@ -33,7 +33,7 @@ demonstrably achieved.
 ## What It Does {#what-it-does}
 
 A [[lore-grukarfolk|Grukar colony]] is held together by its [[being-grkrahk|Ahk]]. The spawner's chemical suppression keeps
-rival proto-Ahks barren, and its authority over its own spawn is not obedience but something closer to
+rival proto-Ahks barren, and her authority over her own spawn is not obedience but something closer to
 physiology. This is also the single constraint that keeps the Grukar a nuisance rather than a
 catastrophe: **Ahks do not cooperate.** They cannot. Two colonies cannot combine, and so the Grukar have
 never in their history fielded anything that could be called an army.

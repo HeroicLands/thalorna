@@ -27,7 +27,7 @@ The path was a Vardain path before the Nordmen took the plain, and the Khazari k
 
 ## What Is There Now {#present}
 
-The snow is on the pass, and nothing crosses it. The nest dug in for the winter on short stores, after a season in which the garrisons at both pass-heads killed more of its raiders than usual. Its spawner has laid Uk, which hatch quickest and eat least, and it waits for the thaw. When the snow goes, the first to cross are the runaways who have waited out the winter on the plain, and the nest is waiting for them hungry.
+The snow is on the pass, and nothing crosses it. The nest dug in for the winter on short stores, after a season in which the garrisons at both pass-heads killed more of its raiders than usual. Its spawner has laid Uk, which hatch quickest and eat least, and she waits for the thaw. When the snow goes, the first to cross are the runaways who have waited out the winter on the plain, and the nest is waiting for them hungry.
 
 ## Dangerous Neighbors {#dangerous-neighbors}
 

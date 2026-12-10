@@ -167,7 +167,7 @@ data:
       definition: "The law-rock: the outcrop on Domsei where the Lawspeakers stand to recite and below which each party to a quarrel speaks"
     - {name: "kallma", definition: "A call"}
     - name: "Grukar"
-      definition: "The tusked, thick-skinned folk of the wastes and ravines, who have no words of their own; a tribe is one spawner and everything it has laid"
+      definition: "The six-legged, shelled folk of the wastes and ravines, who have no words of their own; a tribe is one spawner and everything she has laid"
     - name: "Hlarthumak"
       definition: "Merchant House Hlarthumak, a major trading consortium and the patron of the teamster Knalthrinna Hafringur"
     - name: "Skipvin"

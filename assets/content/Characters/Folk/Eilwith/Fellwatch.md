@@ -6,7 +6,7 @@ subType: npc
 description: "A Grukar-Sha of the Hornhall nest in the Aiòrnfells heights, seen on the crest above Haifold's summer pastures by the Vardain herders, who is watching the valleys of Vorgald Hold for a way in the hold does not guard."
 tags: []
 data:
-  icon: icon-orchead
+  icon: icon-person
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Sha of the Hornhall nest
@@ -19,27 +19,30 @@ data:
   species: grukarfolk
   born: "633.150"
   died: null
-  height: 5' 3"
-  weight: 125 lbs
-  frame: light
+  height: 4' 11"
+  weight: 85 lbs
+  frame: null
   appearance:
-    eye_color: amber
-    hair_color: black
-    skin_color: olive
-    complexion: [rough]
-    extra_features: [frostbite scars on the hands and ears, a thin, stooped frame]
+    eye_color: null
+    hair_color: null
+    skin_color: null
+    complexion: null
+    extra_features:
+      - frost-cracked plates sealed dark on the forelimbs and feelers
+      - a thin fore-body held low
+      - a gray sheepskin over its back
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Fellwatch is a [[being-grkrsh|Grukar-Sha]] about six years out of the egg, 5'3" and light build, thin and stooped, with rough olive skin, black bristles and amber eyes. Its hands and ears carry the pale scars of frostbite from seasons spent lying out on the crest. It wraps itself in a gray sheepskin and carries a Vardain shepherd's crook. Use the Grukar-Sha's statistics.
+Fellwatch is a [[being-grkrsh|Grukar-Sha]] about six years out of the egg, 4'11" standing reared and lightly built, thin, with its fore-body held low. The plates of its forelimbs and the joints of its feelers are cracked by frost from seasons spent lying out on the crest, and the cracks have sealed dark. It lies under a gray sheepskin thrown over its back and hind-body, which hides its shape against the snow, and it daubs its joints with ash. Use the Grukar-Sha's statistics.
 
 # Dossier {#dossier}
 
 **Sha of Hornhall. Watches the high grazing of the Vardain valleys. Wants a way into the valleys the Khazari do not guard.**
 
-Fellwatch is a Sha of the [[lore-grukaraelwyth|Grukar]] nest at [[place-hornhall|Hornhall]], the abandoned Khazari hunting hall in the heights of [[place-ironfells|the Aiòrnfells]] north of [[place-vardainvalleys|the Vardain Valleys]]. The herders of [[place-highfold|Haifold]] have seen a thin figure on the crest above their summer pastures twice this winter, sitting still in the snow and watching, and they call it Fellwatch.
+Fellwatch is a Sha of the [[lore-grukaraelwyth|Grukar]] nest at [[place-hornhall|Hornhall]], the abandoned Khazari hunting hall in the heights of [[place-ironfells|the Aiòrnfells]] north of [[place-vardainvalleys|the Vardain Valleys]]. The herders of [[place-highfold|Haifold]] have seen a thin figure on the crest above their summer pastures twice this winter, lying still in the snow and watching, and they call it Fellwatch. On the night of the first sighting a herder's dog answered a whistle from the crest that the herders say was their own.
 
 In the autumn a band from Hornhall crossed the high grazing above Haifold and [[place-dorrin|Dorrin]], took three of [[being-telvamdrk|Telva Midrek]]'s ewes, and reached the hold's outer workings above Dorrin, where the [[lore-flkkhazar|Khazari]] killed it. Fellwatch did not go with the band. It watched.
 

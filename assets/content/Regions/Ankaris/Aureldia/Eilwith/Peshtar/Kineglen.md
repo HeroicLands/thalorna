@@ -35,7 +35,7 @@ The clan whose glen it was wants it back, and its war-chief has asked the tribe'
 
 ## Dangerous Neighbors {#dangerous-neighbors}
 
-Vuldstead's forest-edge watch, which shoots at anything in the trees. The Kelgar clan that wants its glen back. The nest at Heizòlbreik, whose spawner cannot follow its stolen reserve and does not forget it either.
+Vuldstead's forest-edge watch, which shoots at anything in the trees. The Kelgar clan that wants its glen back. The nest at Heizòlbreik, whose spawner cannot follow her stolen reserve and does not forget it either.
 
 ## What a Party Finds {#what-a-party-finds}
 

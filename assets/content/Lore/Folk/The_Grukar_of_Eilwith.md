@@ -44,7 +44,7 @@ and left: the quarries and hunting halls the Deep Folk worked under [[lore-joint
 and abandoned when they went back inside the mountain after the Great War.
 
 They hold no territory a realm would recognize and have no single head. Each nest is a colony around
-its own Ahk: one spawner and everything it has laid. The colonies grow and split and send fragments
+its own Ahk: one spawner and everything she has laid. The colonies grow and split and send fragments
 outward in every direction, so seven centuries of killing them has not reduced their number. Every
 generation of Eilwìthans has believed the problem was worse than it used to be, and every generation
 has been wrong; it is exactly what it has always been. The Grukar are endemic to the island, and they
@@ -65,7 +65,7 @@ upland farms and horse runs, and the northern shore of the lake.
   - _Territory:_ the cut galleries, the saddle between the peaks where the [[place-stonyford|Stoniford]] breeders run their horses, and the folds below.
   - _Covets:_ the galleries themselves, dry, deep and easy to hold, with a Khazari cistern at their far end.
   - _Enemy:_ the Stoniford breeders, and the nest at Reivònkeld, which raids the same steadings from the north.
-  - _Now:_ the Senate's levy is taking the herders north and the runs lie half watched. The spawner has laid Hushk to take them, and an old Hushk, [[being-greytusk|Greytusk]], leads the raids while the new clutch grows.
+  - _Now:_ the Senate's levy is taking the herders north and the runs lie half watched. The spawner has laid Hushk to take them, and an old Hushk, [[being-greytusk|Whitejaw]], leads the raids while the new clutch grows.
 - **[[place-reedgill|Riidgill]]**, dens dug in the banks of a wooded ravine above Lake Eilìssa's northern bays.
   - _Territory:_ the ravine, the moor's edge above it, and the reed-beds and bays at its foot.
   - _Covets:_ the bays, their fish, and the boats and nets of the cutters who work them.
@@ -75,7 +75,7 @@ upland farms and horse runs, and the northern shore of the lake.
   - _Territory:_ the gorge and the northern steadings of the Highlands below it.
   - _Covets:_ the spring, the one water in the gorge that never fails.
   - _Enemy:_ the Bradhar hill clans on the moor above it, and Kingsdelf to the south.
-  - _Now:_ the legion's burning of the forest edge north of [[place-kaermouth|Kaermauth]] has driven the deer east and thinned the gorge's game. The spawner has turned its raiders onto the northern steadings' cattle.
+  - _Now:_ the legion's burning of the forest edge north of [[place-kaermouth|Kaermauth]] has driven the deer east and thinned the gorge's game. The spawner has turned her raiders onto the northern steadings' cattle.
 - **Stonholt**, tumbled crag caves in the wooded rocks above Lake Eilìssa's south-western shore, where the Highlands meet the Thornwold.
   - _Territory:_ the crags and the southern horse-grazing below them.
   - _Covets:_ the brood mares and foals of the southern breeders.
@@ -195,8 +195,8 @@ The [[place-nordfells|Nordfells]] hold nests in their high folds and old working
 The Grukar give no names, so every name of theirs on the island is a human one, in [[skill-aelwthlng|Eilwìthi]].
 
 - **A nest** is named for its site, in two plain parts: the place's look or use, then the ground—_-delf_, _-gill_, _-glen_, _-hall_, _-fell_, _-ring_, _-mair_, _-bank_, _-diin_, _-ston_. The colony is the nest, and the nest's name is its only name.
-- **A spawner** is not named. Hardly anyone has seen one, and it is "the Kingsdelf spawner" when it must be spoken of at all.
-- **A known Grukar**, the rare Hushk or Sha that a frontier comes to recognize, is given a byname from its mark or its habit, in two plain parts: [[being-greytusk|Greytusk]], [[being-stillwader|Stillwader]], [[being-fellwatch|Fellwatch]].
+- **A spawner** is not named. Hardly anyone has seen one, and she is "the Kingsdelf spawner" when she must be spoken of at all.
+- **A known Grukar**, the rare Hushk or Sha that a frontier comes to recognize, is given a byname from its mark or its habit, in two plain parts: [[being-greytusk|Whitejaw]], [[being-stillwader|Stillwader]], [[being-fellwatch|Fellwatch]].
 
 The names favor short, hard elements of the island's common speech, in its own spellings: _k_ for the hard sound and never _c_, _kold_ for cold. They leave out _c_, _q_, _x_, a _y_ that is a vowel and the doubled _oo_, and they avoid the Eilwìthi given-name endings _-wald_, _-rik_, _-mund_ and _-ith_.
 

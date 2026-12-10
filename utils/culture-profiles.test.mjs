@@ -79,6 +79,8 @@ test("every culture resolves the language its people speak", () => {
 /** Cultures whose people have no human body to profile, keyed by shortcode, with the reason. */
 const noHumanBody = {
     charvadclt: "A Charvad person is four to eight gliders, with no human frame, hair or height.",
+    grukarclt:
+        "A Grukar is a six-limbed insect in a jointed shell, with no human frame, skin, hair or face.",
 };
 
 test("every culture states an appearance profile", () => {

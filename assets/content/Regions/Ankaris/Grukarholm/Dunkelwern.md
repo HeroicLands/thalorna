@@ -62,7 +62,7 @@ The Black Road itself carries what the Mire could not eat. Spearheads, knife bla
 :::
 
 :::secret {title="Why the nest does not last"}
-The nest's water is failing. The lake feeds the colony well in every season the Mire stays away, and the Mire comes back more often than the reed grows. The Ahk answers as an Ahk does: it rations, lays Uk instead of Hushk, lays fewer, and sends its hunters farther out, west into Skathak's league, where they meet Skathak's hunters.
+The nest's water is failing. The lake feeds the colony well in every season the Mire stays away, and the Mire comes back more often than the reed grows. The Ahk answers as an Ahk does: she rations, lays Uk instead of Hushk, lays fewer, and sends her hunters farther out, west into Skathak's league, where they meet Skathak's hunters.
 
 Two endings stand open, and the GM chooses. In a dry summer the colony burns the last standing reed and the Mire comes up the landing onto the rise anyway; the colony fights it with fire, and what the Mire leaves dies with the fish in the fouled water. Or a Sha sees the end coming, gathers a second Sha and a Hushk with a grievance, and carries a proto-Ahk out into unclaimed land, while the nest left behind declines in good order and dies on its rise all the same. Either way the dead nest leaves the amber of its shore to whoever reaches it first, with the Mire still on its road.
 :::

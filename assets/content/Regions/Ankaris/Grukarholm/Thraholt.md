@@ -22,7 +22,7 @@ data:
 A young colony of the [[lore-grukarfolk|Grukar]] holds the copse. The Skathwald villages know it as new by what they see from the ring: fresh longhouses, fresh trampling, and hunters at the thicket's edge where none came before.
 
 :::secret {title="What the colony is"}
-The colony is a few dozen gathered round a spawner that woke here when a faction carried it out of another colony. Most of them are Uk. A few Hushk lead its hunters, and a Sha or two keep the watch on the villages. The colony grows by its spawner's clutches, and the nest is small enough that the villages of Skathwald could burn it in a day.
+The colony is a few dozen gathered round a spawner who woke here when a faction carried her out of another colony. Most of them are Uk. A few Hushk lead its hunters, and a Sha or two keep the watch on the villages. The colony grows by its spawner's clutches, and the nest is small enough that the villages of Skathwald could burn it in a day.
 :::
 
 ## Layers {#history}
