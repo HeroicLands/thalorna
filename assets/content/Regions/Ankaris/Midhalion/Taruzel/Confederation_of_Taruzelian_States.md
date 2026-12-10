@@ -192,7 +192,7 @@ Helionis, to the north-west, is Taruzel's natural trading partner, and the two s
 
 The Kingdom of Amradad holds the mainland across the strait, and relations with it are cordial: the Kingdom, long antagonistic to Viléria, was among those who helped Taruzel win its independence. Beyond its shore, relations with the nomadic tribes of Dunhara are complicated: the desert peoples hold the overland trade routes the island cities depend on, which makes the relationship profitable to both and often tense.
 
-The [[affiliation-tribestrzd|Atarzád]] of the Khazrin count an old obligation to the islands. More than a century ago, when Taruzel was still a Vilérian province, its merchants shipped grain, fresh water and what Taruzelian chroniclers call "discounted iron" across the strait to the Atarzád host on the first leg of its Exodus. Atarzád law forbids raiding into Taruzel, the Teghumod merchant-houses keep especially scrupulous dealings with their Taruzelian counterparts, and Taruzelian bankers handle Atarzád commerce on the Vilérian Sea.
+The [[affiliation-tribestrzd|Atarzád]] of the Khazrin count an old obligation to the islands. More than a century ago, when Taruzel was still a Vilérian province, its merchants shipped grain, fresh water and what Taruzelian chroniclers call "discounted iron" across the strait to the Atarzád host on the first leg of its road to the Khazrin. Atarzád law forbids raiding into Taruzel, the Teghumod merchant-houses keep especially scrupulous dealings with their Taruzelian counterparts, and Taruzelian bankers handle Atarzád commerce on the Vilérian Sea.
 
 ## The City-States
 

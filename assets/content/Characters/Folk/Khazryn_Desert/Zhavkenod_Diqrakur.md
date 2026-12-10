@@ -73,7 +73,7 @@ None.
 ### Enemies
 
 - [[affiliation-qdrrtrb|Qodirur]]: the tribe whose ring the Diqrakur call a pen.
-- [Burqalod]{.name data-type="affiliation/polity"}: the Atarzád herds on the highland round Mount Shofar.
+- [Burqalod]{.name data-type="affiliation/polity"}: the Atarzád herds on the highland round Mount Burqal.
 
 ### Affiliations
 
@@ -83,4 +83,4 @@ None.
 
 1. **The elders' doubt.** The elders fear a union that can forbid a feud can forbid the rows. He wants someone to ask the gathering man's riders what the union says of a stone.
 2. **The Burqalod herd-chief's price.** A Burqalod herd-chief offers a price for his son's body. He wants a witness at the exchange to say what the row stood for.
-3. **The Council of the Twelve.** The Council of the Twelve at Beit-Shofár is weighing a war-leader against the steppe. He wants to know what the Atarzád say of the Diqrakur's raids.
+3. **The Council of the Twelve.** The Council of the Twelve at Toqelez is weighing a war-leader against the steppe. He wants to know what the Atarzád say of the Diqrakur's raids.

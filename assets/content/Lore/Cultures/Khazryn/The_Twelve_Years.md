@@ -15,7 +15,7 @@ data:
     - lore-khazrynclt
     - lore-zargandfall
     - lore-bloodfield
-    - place-mountshofar
+    - place-mountburqal
     - place-zargandur
     - place-henhulpedin
     - place-ashkarad
@@ -24,13 +24,13 @@ data:
   lang: atar
 ---
 
-**The Twelve Years** is the [[affiliation-tribestrzd|Atarzád account]] of the war the [[lore-khazrynclt|Tellumi]] call [Turem]{.name data-type="lore/history"}, the Breaking. It is told in the speaker's own voice at [The Festival of the Promise]{.name data-type="lore/gathering"}, where the tribes gather at [[place-mountshofar|Mount Shofar]] and renew the [Covenant]{.name data-type="lore/law"}. The telling below belongs to no named house; it gives the tribes' account of what they hold, and leaves the Tellumi answer in the mouth of the people who keep it.
+**The Twelve Years** is the [[affiliation-tribestrzd|Atarzád account]] of the war the [[lore-khazrynclt|Tellumi]] call [Turem]{.name data-type="lore/history"}, the Breaking. It is told in the speaker's own voice at [The Festival of the Promise]{.name data-type="lore/gathering"}, where the tribes gather at [[place-mountburqal|Mount Burqal]] and renew the [Covenant]{.name data-type="lore/law"}. The telling below belongs to no named house; it gives the tribes' account of what they hold, and leaves the Tellumi answer in the mouth of the people who keep it.
 
 : The Twelve Years {#twelve-years}
 
 You have heard the Tellumi call us guests. You have heard them say that a guest took their water and broke the welcome given to him. I will tell you what we say of those years, and you may carry both tellings in your mind. We do not deny that the Tellumi were here before our tribes entered [[place-swoasisbelt|Tellumel]]. We say that [[lore-atarosdty|Ataros]], the Sacred Flame, promised Tellumel to the Flame-born, and that the [Promise of the Tellumel]{.name data-type="lore"} binds us still.
 
-The tribes came out of bondage in [[affiliation-empireakhlth|Au'Khelathu]] and crossed the dry country under [Yotekhor]{.name data-type="being/npc"}. He brought us to Mount Shofar, where the Sacred Flame gave the Promise. Yotekhor died on the mountain's slope before he entered the land. His successor, [Nozhikor]{.name data-type="being/npc"}, led the tribes into Tellumel. We came as twelve tribes, with our herds and our children, and the Tellumi gave us ground at the edge of their watered land. They say the ground was given to guests. We say the Promise had already named the land.
+We came down off the stone uplands as twelve tribes behind twelve lamps, with our herds and our children, and the Tellumi gave us ground at the edge of their watered land. They say the ground was given to guests. We say the water on it was the princes' water, sold to us by the hour, that our children were born owing it, and that their priests put out every lamp they found. That is the bondage we recite. [Yotekhor]{.name data-type="being/npc"} kept the princes' flocks on the uplands, and he climbed the black mountain to the light on its face, and there the Sacred Flame gave the Promise. Yotekhor died on the mountain's slope before a city was taken. His successor, [Nozhikor]{.name data-type="being/npc"}, led the tribes out from under the debt. We say the Promise had already named the land.
 
 When the war began, the Tellumi had walls, wells and seven cities joined by their water. We had twelve tribes joined by the Covenant. The Tellumi say no god can give one people's home to another. We say the Sacred Flame gave it to us. That is where our accounts part. Do not mistake the difference for a forgotten word; each people remembers what it believes it must keep.
 
@@ -46,7 +46,7 @@ In the eleventh year the tribes took [[place-oasishirvn|Shirvan]], the first cit
 
 The war's name holds twelve years. We say that the Promise brought the tribes through them, and that the four cities taken in that war are the four cities we hold. The Tellumi keep the dead, the lost temples and the burned tablets in their telling. They say the war is not over while their claim remains open. We do not grant that claim, and they do not grant ours. Do not take a silence in either telling for peace.
 
-At Mount Shofar we renew the Covenant before the [[place-unconsflame|Unconsuming Flame]]{.name}. The Toqel keeps the flame, the tribes hear the Promise again, and each child learns the names of the twelve tribes. The Tellumi recite their case in their courts and in the cities we took. We know the lamps they light for the war-house's dead. We know the ground where their riders lie. Still we say the land was promised, and we will not cast the Promise out of our mouths.
+At Mount Burqal we renew the Covenant before the [[place-unconsflame|Unconsuming Flame]]{.name}. The Toqel keeps the flame, the tribes hear the Promise again, and each child learns the names of the twelve tribes. The Tellumi recite their case in their courts and in the cities we took. We know the lamps they light for the war-house's dead. We know the ground where their riders lie. Still we say the land was promised, and we will not cast the Promise out of our mouths.
 
 ## See Also
 

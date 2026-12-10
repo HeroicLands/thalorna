@@ -3,7 +3,7 @@ shortcode: cncltwelve
 name: {full: Council of the Twelve, atar: [ghizolukhem]}
 type: affiliation
 subType: governmental
-description: "The common council of the twelve Atarzád tribes, which sits for six weeks each year at Beit-Shofár, keeps the treasury and the Covenant, and acclaims a Zhudek when a crisis needs one."
+description: "The common council of the twelve Atarzád tribes, which sits for six weeks each year at Toqelez, keeps the treasury and the Covenant, and acclaims a Zhudek when a crisis needs one."
 tags: []
 data:
   templatePriority: null
@@ -13,7 +13,7 @@ data:
   governance:
     model: council
     summary: >-
-      Each tribe sends its Rezhul, the senior elders of its principal lineages and its senior priest to Beit-Shofár for a six-week session each year. The Council sets common policy on defense, taxation, disputed ground and quarrels between tribes, renews the Covenant and keeps a modest treasury. It has no head of its own: in a crisis it acclaims a Zhudek after consulting the Toqel, and the Zhudek's authority ends with the crisis.
+      Each tribe sends its Rezhul, the senior elders of its principal lineages and its senior priest to Toqelez for a six-week session each year. The Council sets common policy on defense, taxation, disputed ground and quarrels between tribes, renews the Covenant and keeps a modest treasury. It has no head of its own: in a crisis it acclaims a Zhudek after consulting the Toqel, and the Zhudek's authority ends with the crisis.
     ranks:
       - level: 0
         title: Outside the Twelve
@@ -32,7 +32,7 @@ data:
         Held by a Flame-born the Council acclaims, who need not have sat in it: by tradition a prophet or a warrior of proven capability, chosen after consultation with the Toqel. Holds broad authority over the tribes in war, drought, schism or a dangerous Tellumi rising, for the length of the crisis and not a day past it. The office is empty.
       Keeper of the Treasury:
         description: >-
-          Held by a Delegate. Receives each tribe's contribution at the session, keeps the Council's standing treasury at Beit-Shofár, and pays out what the Council votes.
+          Held by a Delegate. Receives each tribe's contribution at the session, keeps the Council's standing treasury at Toqelez, and pays out what the Council votes.
         heldBy: 1
       Reciter of the Covenant:
         description: >-
@@ -42,7 +42,7 @@ data:
         description: >-
           Held by a Delegate. Carries the Council's word to a foreign court, and keeps the cool correspondence with the Kingdom of Amradad that the Teghumod merchants need unbroken.
         heldBy: 1
-  seat: beitshofar
+  seat: toqelez
   population: {actual: 100}
   economy: []
   lore: [humanflk]
@@ -54,7 +54,7 @@ sohl: {system: {commonSkills: [atarzadilng]}}
 
 ## Overview {#overview}
 
-The **Council of the Twelve**, the _ghizolukhem_ in [[skill-atarzadilng|Atárzadi]], is the common council of the [[affiliation-tribestrzd|Tribes of Atarzád]], and the nearest thing the tribes have to a government. It meets once a year at [[place-beitshofar|Beit-Shofár]], the priestly seat at the foot of [[place-mountshofar|Mount Shofar]], for a session of six weeks. Each of the twelve tribes sends its Rezhul (hereditary chieftain), the senior elders of its principal lineages and its senior priest. Between sessions there is no council at all: each tribe governs the city or the ground apportioned to it, and the Rezhuls deal with each other directly.
+The **Council of the Twelve**, the _ghizolukhem_ in [[skill-atarzadilng|Atárzadi]], is the common council of the [[affiliation-tribestrzd|Tribes of Atarzád]], and the nearest thing the tribes have to a government. It meets once a year at [[place-toqelez|Toqelez]], the priestly seat at the foot of [[place-mountburqal|Mount Burqal]], for a session of six weeks. Each of the twelve tribes sends its Rezhul (hereditary chieftain), the senior elders of its principal lineages and its senior priest. Between sessions there is no council at all: each tribe governs the city or the ground apportioned to it, and the Rezhuls deal with each other directly.
 
 ## No King, and No Head
 
@@ -68,21 +68,21 @@ The Council guards the limit closely. Every attempt to raise a successful Zhudek
 
 The session follows the business it has to do. The tribes present their contributions to the treasury first, since there is no tax-collector and each tribe raises its own share. The Rezhuls then hear the quarrels between tribes, over grazing on the uplands, over a share of the caravan tolls, over a boundary in the irrigated districts of a held city, and settle the disposition of any disputed ground. The common policy on defense comes next, and the twelve warrior societies agree how they will move together if the tribes have to act as one. The session closes with the renewal of the Covenant, recited in full.
 
-Its acts reach far past Beit-Shofár. Two generations ago the Council abolished the formal bondage that had bound the Tellumi survivors of the war, and the Tellumi of the four held cities have not been slaves since. Its policy on taxation includes the water-tax that falls on Tellumi heads of household alone, and its policy on the held cities keeps the Tellumi from land, arms and public worship outside their quarters. It leaves the University at [[place-caldar|Kaldar]] alone, because the University earns money and Atarzád sons study there. And it decides what the tribes say to the world: the [[lore-garauu|Gar-Au]] of [[affiliation-empireakhlth|Au'Khelathu]] has made overtures in recent years, and the Council has not deigned to reply.
+Its acts reach far past Toqelez. Two generations ago the Council abolished the formal bondage that had bound the Tellumi survivors of the war, and the Tellumi of the four held cities have not been slaves since. Its policy on taxation includes the water-tax that falls on Tellumi heads of household alone, and its policy on the held cities keeps the Tellumi from land, arms and public worship outside their quarters. It leaves the University at [[place-caldar|Kaldar]] alone, because the University earns money and Atarzád sons study there. And it decides what the tribes say to the world: the [[lore-garauu|Gar-Au]] of [[affiliation-empireakhlth|Au'Khelathu]] has made overtures in recent years for a compact on the eastern road, the line of wells that carries the empire's trade to the desert, and the Council has not deigned to reply: the Teghumod ship to the Northern Fertile Region on Taruzelian hulls and bank with Taruzelian houses, and an overland road would carry their trade past the Taruzelian merchants they owe it to.
 
 ## The Officers
 
-The Council keeps three standing offices, each held by a Delegate. [[being-teqemortegh|Teqemor Teghumod]], an elder of the merchant-tribe, is Keeper of the Treasury: he receives the contributions, keeps the treasury at Beit-Shofár between sessions and pays out what the Council votes. [[being-dokhimorozhm|Dokhimor Ozhmarod]], senior priest of the strict tribe, is Reciter of the Covenant and closes each session with the renewal. [[being-ghazrelortoz|Ghazrelor Tozhirod]], an elder of the scholar-tribe of [[place-kethramir|Kethramír]], is Envoy of the Twelve and carries the Council's word abroad. The fourth office, the Zhudek's, stands empty.
+The Council keeps three standing offices, each held by a Delegate. [[being-teqemortegh|Teqemor Teghumod]], an elder of the merchant-tribe, is Keeper of the Treasury: he receives the contributions, keeps the treasury at Toqelez between sessions and pays out what the Council votes. [[being-dokhimorozhm|Dokhimor Ozhmarod]], senior priest of the strict tribe, is Reciter of the Covenant and closes each session with the renewal. [[being-ghazrelortoz|Ghazrelor Tozhirod]], an elder of the scholar-tribe of [[place-kethramir|Kethramír]], is Envoy of the Twelve and carries the Council's word abroad. The fourth office, the Zhudek's, stands empty.
 
 ## What It Has Not Decided {#present}
 
 The question before the Council now is [Aqeshat]{.name data-type="being/npc"} the Prophet, a young woman who preaches that Ataros has shown her the return of Yotekhor in the flesh, and that the Flame-born must prepare by stricter observance and by expelling the Tellumi from the cities. The [Ozhmarod]{.name data-type="affiliation/polity"}, the strictest of the twelve, listen to her. The [Teghumod]{.name data-type="affiliation/polity"}, whose trade runs on Tellumi hands, do not. The Council has not decided whether she is to be honored or repudiated, and her following grows each season it waits.
 
-The second question has come down the caravan road. A dovaq of the northern steppe is gathering tribes under his banner by victory and by marriage, and whether he unites them is not yet known. The uplands round Mount Shofar lie open to the steppe's raiders, and the caravans whose tolls the tribes live on come down from the steppe. Some Rezhuls hold that a rising union is the crisis the office of Zhudek exists for, and that an acclaimed Khemozor would hold the twelve warrior societies together for as long as it lasts. Others hold that a union on the steppe is the steppe's affair until it reaches the uplands. The Council has not decided that either, and the steppe may decide it first.
+The second question has come down the caravan road. A dovaq of the northern steppe is gathering tribes under his banner by victory and by marriage, and the steppe has not said whether he unites them. The uplands round Mount Burqal lie open to the steppe's raiders, and the caravans whose tolls the tribes live on come down from the steppe. Some Rezhuls hold that a rising union is the crisis the office of Zhudek exists for, and that an acclaimed Khemozor would hold the twelve warrior societies together for as long as it lasts. Others hold that a union on the steppe is the steppe's affair until it reaches the uplands. The Council has not decided that either, and the steppe may decide it first.
 
 ## Coming Before the Council
 
-Only a tribe has standing at the session. An outsider with business there, a caravan master with a complaint against the toll at a gate or a Tellumi family with a water-right in dispute, finds a tribe to bring it, and the tribe decides whether the matter is worth its Rezhul's breath. A party that arrives at Beit-Shofár during the session finds a settlement of three thousand swollen with the households of twelve chieftains, every tent of them full of men who want a word carried to another tent. Testimony is heard before the Rezhuls, and a witness who is found to have lied to the Council is repudiated if he is Flame-born and expelled from the tribes' ground if he is not.
+Only a tribe has standing at the session. An outsider with business there, a caravan master with a complaint against the toll at a gate or a Tellumi family with a water-right in dispute, finds a tribe to bring it, and the tribe decides whether the matter is worth its Rezhul's breath. A party that arrives at Toqelez during the session finds a settlement of three thousand swollen with the households of twelve chieftains, every tent of them full of men who want a word carried to another tent. Testimony is heard before the Rezhuls, and a witness who is found to have lied to the Council is repudiated if he is Flame-born and expelled from the tribes' ground if he is not.
 
 ## Hooks {#hooks}
 
@@ -95,7 +95,7 @@ Only a tribe has standing at the session. An outsider with business there, a car
 [[affiliation-tribestrzd|Tribes of Atarzád]]
 : the confederation the Council speaks for
 
-[[place-beitshofar|Beit-Shofár]]
+[[place-toqelez|Toqelez]]
 : where it meets
 
 [[affiliation-ataros|Faith of Ataros]]

@@ -22,7 +22,7 @@ data:
         - place-kethramir
         - place-oasishirvn
       summary: >-
-        The twelve tribes of the Atarzád, who came to the belt as guests, go to war on the Tellumi cities under the Zhudek Nozhikor and take four of the seven in twelve years: Zargandur in the second year, Ashkarad in the fifth, Kethramír in the eighth and Shirvan in the eleventh. The fall of Shirvan ends the war. The surviving princely houses withdraw to the peripheral oases or flee to the Kingdom of Amradad, and the Tellumi who stay are a subject class of merchants and craftsmen in the held cities.
+        The twelve tribes of the Atarzád, who came to the belt as guests and lived nine years on its dry edge, go to war on the Tellumi cities under the Zhudek Nozhikor and take four of the seven in twelve years: Zargandur in the second year, Ashkarad in the fifth, Kethramír in the eighth and Shirvan in the eleventh. The fall of Shirvan ends the war. The surviving princely houses withdraw to the peripheral oases or flee to the Kingdom of Amradad, and the Tellumi who stay are a subject class of merchants and craftsmen in the held cities.
       standing: attested
       names:
         - {name: Turem, by: affiliation-khzrncnfdrtn, gloss: the Breaking}
@@ -52,16 +52,18 @@ data:
       accounts:
         - by: affiliation-tribestrzd
           says: >-
-            The Flame gave the Tellumel to the Flame-born at Mount Shofar, and the war took what the Promise had named.
+            The guest-ground was a bondage: the princes sold the tribes their water by the hour, and their children were born owing it. The Flame gave the Tellumel to the Flame-born at Mount Burqal, and the war took what the Promise had named.
           agrees: partly
         - by: affiliation-khzrncnfdrtn
           says: >-
-            The guests waited until they were strong enough and then turned on their hosts, and the Promise they cite is a legal fiction.
+            The guests were fed and set no tasks, and the tithe they paid was the ordinary term of a stranger's stay. They waited until they were strong enough and then turned on their hosts, and the Promise they cite is a legal fiction.
           agrees: disputes
-      unresolved: [whether the Atarzád planned the war from their arrival or came to it later]
+      unresolved:
+        - whether the Atarzád planned the war from their arrival or came to it later
+        - whether the guest-ground was hospitality or a debt the tribes could not pay, since the tablets of its terms burned at Shirvan
 ---
 
-The [[lore-khazrynclt|Tellumi]] call the war **Turem**, the Breaking, and recite it at every festival, court ceremonial and funeral of a senior member of a princely house. The Atarzád call it the Conquest and the War of the Twelve Years, and tell it as the fulfillment of a promise.
+The [[lore-khazrynclt|Tellumi]] call the war **Turem**, the Breaking, and recite it at every festival, court ceremonial and funeral of a senior member of a princely house. The Atarzád call it the Conquest and the War of the Twelve Years, and tell it as the fulfillment of a promise and the end of a bondage: the nine years their tribes lived as the cities' guests, drinking the princes' water on debt.
 
 ## The Four Cities
 
@@ -69,7 +71,7 @@ The Atarzád took the cities in order. [[place-zargandur|Zargandur]] fell in the
 
 ## What It Left {#what-it-left}
 
-- **The held cities.** The Atarzád hold the four cities and the ground around [[place-mountshofar|Mount Shofar]], and have taken no more.
+- **The held cities.** The Atarzád hold the four cities and the ground around [[place-mountburqal|Mount Burqal]], and have taken no more.
 - **The exile.** The four princely houses went to the Kingdom of Amradad ([[lore-exilecoming|The Exile Houses Come to Amradad]]).
 - **The archive.** Most of the records of the Great Temple burned at Shirvan, and the rest is scattered across the exile courts.
 

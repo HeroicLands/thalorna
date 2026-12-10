@@ -80,6 +80,8 @@ export const RETIRED = [
     },
     { retired: ["Tz'umaq'ob"], replacement: "Ts'umaq'ob", scope: "corpus" },
     { retired: ["Tz'ab"], replacement: "Ts'ab", scope: "corpus" },
+    { retired: ["Shofar", "Shofár"], replacement: "Burqal", scope: "corpus" },
+    { retired: ["Beit-Shofár", "Beit Shofar"], replacement: "Toqelez", scope: "corpus" },
     { retired: ["Kael"], replacement: "the host culture's given names", scope: "corpus" },
     {
         retired: ["Theron"],

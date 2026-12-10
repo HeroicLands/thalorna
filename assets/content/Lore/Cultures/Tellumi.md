@@ -127,7 +127,7 @@ data:
           agrees: partly
         - by: affiliation-tribestrzd
           says: >-
-            The Flame promised the oases to the Flame-born, and the Promise was kept.
+            The guest-ground was a bondage of debt for the princes' water, the Flame promised the oases to the Flame-born, and the Promise was kept.
           agrees: partly
       unresolved:
         - how much of the seven-city confederation's fall was decline and how much was Atarzád skill

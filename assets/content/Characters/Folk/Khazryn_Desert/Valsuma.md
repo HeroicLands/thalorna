@@ -46,7 +46,7 @@ The temple raised [[being-shrmnhthvn|Sharminah Tahvan]], a foundling pulled from
 
 **The foundling.** Valsuma came to the temple as an infant with no lineage, a generation after the Conquest. The temple raises a child with no lineage as its own, and the name she was brought in with was the only thing she brought.
 
-**The priestess.** She was ordained a Fire-Keeper at eighteen, a Delkoshekh at thirty and the temple's Shekhul at fifty-two, the first woman to hold the flame of Shirvan. Under her the temple has never let its fire fail, and she has carried [[miscgear-shirvanlamp|the lamp of its lineage]] up Mount Shofar to be relit every festival for twenty-six years.
+**The priestess.** She was ordained a Fire-Keeper at eighteen, a Delkoshekh at thirty and the temple's Shekhul at fifty-two, the first woman to hold the flame of Shirvan. Under her the temple has never let its fire fail, and she has carried [[miscgear-shirvanlamp|the lamp of its lineage]] up Mount Burqal to be relit every festival for twenty-six years.
 
 **The present.** She has given the temple's daily work to its senior priests and keeps the night watch over the flame herself. Sharminah, whom the temple sends into the other held cities as its enforcer, comes back to Shirvan to kneel at her feet after every mission.
 
@@ -84,7 +84,7 @@ She is old and tired, and she has let the temple's senior priests and Sharminah 
 
 ## Plot Hooks
 
-1. **The lamp.** Valsuma is too frail to carry the temple's lamp up Mount Shofar at the next festival, for the first time in twenty-six years. She asks a party of pilgrims to escort the priest who carries it in her place, because the senior priests disagree about who that should be.
+1. **The lamp.** Valsuma is too frail to carry the temple's lamp up Mount Burqal at the next festival, for the first time in twenty-six years. She asks a party of pilgrims to escort the priest who carries it in her place, because the senior priests disagree about who that should be.
 2. **The audience.** A party seeking the temple's blessing for a caravan is brought before Valsuma at night. She asks them one question about the Tellumi quarter, listens to the answer, and gives the blessing.
 3. **The successor.** The senior priests are already choosing her successor, and Sharminah is their favorite. Valsuma asks a party to find her a priest of the temple who would keep the flame and not the sword.
 

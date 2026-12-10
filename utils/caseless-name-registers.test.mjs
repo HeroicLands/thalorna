@@ -15,6 +15,9 @@ import { notePath } from "./note-index.mjs";
 // The source before #784 supplies the names, collisions and references. Keep
 // every ordinary word and name sense through that migration.
 const baseline = "fa9ebd561417595fce34ccc29fb00c525641b1c4";
+// Register identities renamed after the baseline: the Atarzád mountain and its
+// priestly seat take Atárzadi names, registered in the Atárzadi note.
+const renamedIdentities = new Set(["Mount Shofar", "Mt. Shofar", "Beit-Shofár"]);
 const read = (raw) => {
     const { yaml, body } = splitFrontmatter(raw);
     return { fm: YAML.parse(yaml), body };
@@ -90,7 +93,10 @@ for (const address of ["skill-sowideslng", "skill-tellumilng"]) {
         fm: withGuidePairSpellings({ file, fm: original.fm, raw: "" }).fm,
     };
     const after = read(fs.readFileSync(file, "utf8"));
-    const oldData = before.fm.data;
+    const oldData = {
+        ...before.fm.data,
+        register: before.fm.data.register.filter((row) => !renamedIdentities.has(row.name)),
+    };
     const data = after.fm.data;
     const names = oldData.words.filter(
         (word) => word.class === "name" && word.form !== word.form.toLowerCase(),

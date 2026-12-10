@@ -6,7 +6,7 @@ name:
   atar: [atárzadegan, atarzád]
 type: affiliation
 subType: polity
-description: A confederation of twelve tribes who came up out of bondage in Au'Khelathu and, about ninety years ago, took four of the Tellumi cities of Tellumel by the Promise of Ataros—the Sacred Flame. Monolatrous, covenantal, militant, and locked in blood-feud with the Tellumi whose cities they took. They hold those cities and the ground around Mount Shofar, and nothing beyond.
+description: A confederation of twelve tribes who came to Tellumel as wanderers, lived nine years as guests on the dry edge of the belt, and about ninety years ago took four of the Tellumi cities by the Promise of Ataros—the Sacred Flame. They recite the guest years as bondage, a debt for water owed to the people whose cities they now hold. Monolatrous, covenantal, militant, and locked in blood-feud with the Tellumi. They hold those cities and the ground around Mount Burqal, and nothing beyond.
 tags: []
 data:
   templatePriority: null
@@ -16,7 +16,7 @@ data:
   governance:
     model: confederation
     summary: >-
-      Twelve tribes, each under a hereditary Rezhul (chieftain) and the elders of its principal lineages, with no king by the Covenant's own command. The Council of the Twelve meets for six weeks each year at Beit-Shofár to set common policy on defense, taxation and disputed ground, settle quarrels between tribes and renew the Covenant. In a crisis it acclaims a Zhudek (judge) for the length of the crisis, after consulting the Toqel, the Keeper of the Unconsuming Flame. Each tribe governs the city or ground apportioned to it, and the Tellumi of the four held cities live there as subjects under its magistrates.
+      Twelve tribes, each under a hereditary Rezhul (chieftain) and the elders of its principal lineages, with no king by the Covenant's own command. The Council of the Twelve meets for six weeks each year at Toqelez to set common policy on defense, taxation and disputed ground, settle quarrels between tribes and renew the Covenant. In a crisis it acclaims a Zhudek (judge) for the length of the crisis, after consulting the Toqel, the Keeper of the Unconsuming Flame. Each tribe governs the city or ground apportioned to it, and the Tellumi of the four held cities live there as subjects under its magistrates.
     ranks:
       - level: 0
         title: Repudiated
@@ -25,7 +25,7 @@ data:
       - level: 1
         title: Flame-born
         description: >-
-          Of one of the twelve tribes by a genealogy that runs back to Ebozor: bound by the Covenant and its dietary law, owing the tithe, the first fruits and the pilgrimage to Mount Shofar, and from sixteen to the forties a member of the tribe's warrior society.
+          Of one of the twelve tribes by a genealogy that runs back to a household that walked behind one of the twelve lamps on the road: bound by the Covenant and its dietary law, owing the tithe, the first fruits and the pilgrimage to Mount Burqal, and from sixteen to the forties a member of the tribe's warrior society.
       - level: 2
         title: Elder
         description: >-
@@ -41,7 +41,7 @@ data:
         heldBy: 1
       Keeper of the Unconsuming Flame:
         description: >-
-          Held for life by an Elder of the Burqalod, the Toqel, raised only when the previous Keeper dies. Keeps the Flame on Mount Shofar, reads the will of Ataros in it, and is consulted before a Zhudek is acclaimed; the senior religious authority of the tribes.
+          Held for life by an Elder of the Burqalod, the Toqel, raised only when the previous Keeper dies. Keeps the Flame on Mount Burqal, reads the will of Ataros in it, and is consulted before a Zhudek is acclaimed; the senior religious authority of the tribes.
         heldBy: 2
       Senior Priest of a Tribe:
         description: >-
@@ -49,7 +49,7 @@ data:
         heldBy: 1
       Keeper of the Treasury:
         description: >-
-          Held by an Elder. Receives each tribe's contribution at the Council's session and keeps the standing treasury at Beit-Shofár.
+          Held by an Elder. Receives each tribe's contribution at the Council's session and keeps the standing treasury at Toqelez.
         heldBy: 2
       Prefect of a City:
         description: >-
@@ -67,7 +67,7 @@ data:
         description: >-
           Held by a Flame-born of the holding tribe. Takes the toll on every loaded camel, the fee for a guide through the canal country and the levy for lodging where the caravan road enters the belt.
         heldBy: 1
-  seat: beitshofar
+  seat: toqelez
   population: {actual: 1000000}
   territorial_population: {actual: 1000000}
   settlements:
@@ -107,7 +107,7 @@ data:
       stronghold: null
       population: {actual: 300}
       market: local
-      notes: "The Holding of Sheep. A herding village on the uplands round Mount Shofar, whose households pay the herding tribes' tithe in cattle and horses."
+      notes: "The Holding of Sheep. A herding village on the uplands round Mount Burqal, whose households pay the herding tribes' tithe in cattle and horses."
   economy: [lore-bartercnmy, lore-kinhalcrdt, lore-vdyrnbnkng]
   lore: [humanflk]
   parents: []
@@ -116,10 +116,10 @@ data:
   english: {demonym: "Atarzad", reading: "ah-tar-ZAHD", plural: "Atarzad"}
 sohl: {system: {commonSkills: [atarzadilng]}}
 
-# terran_analog: "Israelites of the Exodus and Conquest—twelve-tribe nomadic-pastoral confederation, monolatrous fire-cult, covenantal land-claim, post-bondage founding narrative under a singular prophet, blood-feud with the indigenous urban polytheists whose territory they seized"
+# terran_analog: "Israelites of the Exodus and Conquest in outline—twelve-tribe nomadic-pastoral confederation, monolatrous fire-cult, covenantal land-claim, a prophet of the Promise, blood-feud with the indigenous urban polytheists whose territory they seized. Departs: the bondage the tribes recite is the nine guest years on the edge of the belt, a debt for water owed to the people they later conquered, not a foreign empire they escaped; the tribes are the companies of twelve lamps carried on a road, not the sons of one patriarch, and no genealogy reaches past the road; the Promise came to a debtor herdsman in sight of the land."
 ---
 
-The **Tribes of Atarzád** are a confederation of twelve allied tribes who hold four of the walled cities of [[place-swoasisbelt|Tellumel]], the oasis belt at the north foot of [[place-graznmntns|the Grazian Mountains]], and the high ground around [[place-mountshofar|Mount Shofar]]. They are newcomers—by the reckoning of their own griots, three generations have passed since [[lore-turembrkng|The Breaking]]{.name}, the Conquest, and the forebears who came up out of bondage in the [[affiliation-empireakhlth|Empire of Au'Khelathu]] under the prophet [Yotekhor]{.name data-type="being/npc"} and received the [Promise of the Tellumel]{.name data-type="lore"} at the [[place-unconsflame|Unconsuming Flame]]{.name} are the stuff of recitation. By the reckoning of their adversaries, the [[affiliation-khzrncnfdrtn|Tellumi]], they are three generations of trespassers whose claim rests on theology rather than on right.
+The **Tribes of Atarzád** are a confederation of twelve allied tribes who hold four of the walled cities of [[place-swoasisbelt|Tellumel]], the oasis belt at the north foot of [[place-graznmntns|the Grazian Mountains]], and the high ground around [[place-mountburqal|Mount Burqal]]. They hold the cities of the people whose guests they were. By the reckoning of their own tellers, three generations have passed since [[lore-turembrkng|The Breaking]]{.name}, the Conquest. The nine years before it, when the tribes lived on the dry edge of the belt and drank by the Tellumi princes' water-hours, are recited at every festival as the bondage: a debt for water that grew in every dry season and was written on the princes' clay. Out of those years came the prophet [Yotekhor]{.name data-type="being/npc"} and the [Promise of the Tellumel]{.name data-type="lore"} he brought down from the [[place-unconsflame|Unconsuming Flame]]{.name}. By the reckoning of their adversaries, the [[affiliation-khzrncnfdrtn|Tellumi]], the tribes were starving strangers fed without a question asked, and they are three generations of trespassers whose claim rests on theology rather than on right.
 
 The Tribes are a power of one corner of the [[place-khzryndsrtrgn|Khazrin]], not of the waste. The steppe tribes to the north answer to no one in Tellumel, the wells and grazing of the open waste belong to the tribes that own them, and an Atarzád caravan master buys safe passage there tribe by tribe like any other.
 
@@ -129,29 +129,33 @@ Both reckonings are correct. The Atarzád do not deny that the Tellumi were here
 
 The Tribes hold their four cities in what their own elders call a quiet phase. No Zhudek has been acclaimed since the Shirvan rising about 626, and [Khemozor of Zhoqarod]{.name data-type="being/npc"}, Rezhul of the largest tribe, is the man most likely to be acclaimed when the next crisis comes. The Toqel, [[being-sighotornozh|Sighotor son of Nozhikor]], is about eighty. [Aqeshat]{.name data-type="being/npc"} the Prophet preaches the imminent return of Yotekhor and the expulsion of the Tellumi from the cities; the Council of the Twelve has not decided whether to honor or repudiate her, and her following grows. The next Tellumi rising is held overdue, and word has come from the steppe of a union rising in the north.
 
-## Origins: The Bondage and the Exodus {#history}
+## Origins: The Road and the Guest-Ground {#history}
 
-Every festival of the Atarzád opens with the recitation of the founding, and a child who falters in it is made to begin again. By that tradition the ancestors of the Twelve Tribes were a single labor-caste in the temple-cities of Au'Khelathu, brought from somewhere to the east in a generation now beyond memory and held there for centuries as builders, brick-makers, and irrigation-diggers under the Gar-Au's quarry-overseers. They worshipped Ataros in secret, in lamps kept burning behind hearth-stones, while the priests of the Khelathi temples sought to drive them into the worship of [[lore-uqaadty|Uqa'a]] and [[lore-thubaidty|Thuba'i]].
+Every festival of the Atarzád opens with the recitation of the founding, and a child who falters in it is made to begin again. The recitation begins on a road. It names no land behind the tribes. It says only that the Flame-born had lost their ground and kept their fire, that they carried the fire in twelve lamps, and that every household walked behind one of them. No Flame-born names a forebear who did not walk the road, and the recitation does not say what the households were before the lamps.
 
-The [Exodus]{.name data-type="lore/history"} narrative has gathered many elaborations in recitation. Its core: a prophet named **Yotekhor**, born to a labor-caste woman but raised in a minor noble household after some accident of fortune, was called by Ataros at a desert flame that burned without consuming its tinder. In this narrative, Ataros commanded Yotekhor to lead the Flame-born out of bondage and across the desert into a land that had been kept for them. Yotekhor confronted the Gar-Au of the day, who refused; Ataros afflicted Au'Khelathu until the Gar-Au relented; the Flame-born departed.
+The road is by tradition divided into three legs.
 
-The route of the Exodus is by tradition divided into three legs.
+The **first leg** ran up the eastern shore of the [[place-vylarianse|Vilérian Sea]], opposite the islands of [[place-taruzelrgn|Taruzel]]. That was a generation and more before the conquest, so more than a century ago, when Taruzel was still a Vilérian province. Its merchants, recognizing both an opportunity and a moral obligation, shipped supplies across the strait and provisioned the host with grain, fresh water, and what Taruzelian chroniclers euphemistically call "discounted iron." Atarzád law to this day forbids raiding into Taruzel, and the [Teghumod]{.name data-type="affiliation/polity"} merchant-houses maintain especially scrupulous trading relationships with Taruzelian counterparts in continued recognition of the obligation.
 
-The **first leg** carried the Flame-born northeast out of Au'Khelathu, across the narrow desert that joins the [[place-nrthrnfrtlrgn|Northern Fertile Region]] to the southern coast of the [[place-vylarianse|Vilérian Sea]], and up the eastern shore of that sea, opposite the islands of [[place-taruzelrgn|Taruzel]]. That was a generation and more before the conquest, so more than a century ago, when Taruzel was still a Vilérian province. Its merchants, recognizing both an opportunity and a moral obligation, shipped supplies across the strait and provisioned the host with grain, fresh water, and what Taruzelian chroniclers euphemistically call "discounted iron." Atarzád law to this day forbids raiding into Taruzel, and the [Teghumod]{.name data-type="affiliation/polity"} merchant-houses maintain especially scrupulous trading relationships with Taruzelian counterparts in continued recognition of the obligation.
+The **second leg** carried the Flame-born east-and-north through the **Dunhari uplands**—the long traverse of the high Dunhari plateau that runs between the [[affiliation-kngdmmrdd|Kingdom]] (whose southern marches the Atarzád skirted with care) and the open [[place-dunharargn|Dunhari tribal interior]] to the south. The Dunhari sheikhs of the day were too occupied with their own internal feuds to oppose the migration; the Flame-born paid passage in horses and proceeded.
 
-The **second leg** carried the Flame-born east-and-north through the **Dunhari uplands**—the long traverse of the high Dunhari plateau that runs between the [[affiliation-kngdmmrdd|Kingdom]] (whose southern marches the Atarzád skirted with care) and the open [[place-dunharargn|Dunhari tribal interior]] to the south. The Dunhari sheikhs of the day were too occupied with their own internal feuds to oppose the migration; the Flame-born paid passage in temple-gold and proceeded.
+The **third leg** was the [Wandering]{.name data-type="lore/history"} itself—the long traverse of the great central deserts and the high-cold plateaus that stretch between the eastern Dunhara and the southern Khazrin. The old died in the dry country and the herds thinned. By the time the Flame-born came down off [[place-dkrqrrgn|Diqraqor]], the Stone Uplands, past the black mountain into Tellumel, their water was spent, and they came to the edge of the belt as every wanderer in extremity comes, asking for bread, water and shade.
 
-The **third leg** was the [Wandering]{.name data-type="lore/history"} itself—the long traverse of the great central deserts and the high-cold plateaus that stretch between the eastern Dunhara and the southern Khazrin. The original generation died in the dry country; a new generation, born free, completed the crossing and prepared to enter the land. By the time the Flame-born came down off [[place-dkrqrrgn|Diqraqor]], the Stone Uplands, past Mount Shofar into Tellumel, those who had personally remembered Au'Khelathu were nearly all dead, and the people who would conquer the Tellumi were a wholly new generation—born free, raised in the Promise, hardened by the wilderness.
+### The Guest-Ground
 
-In their account, the Promise itself was given to Yotekhor at **Mt. Shofar**, a black-rock peak at the southern edge of the Stone Uplands, rising over the eastern half of Tellumel, where Ataros revealed himself in a flame that burned in the open air on bare stone for three days and nights without any fuel and without diminishing. The [Covenant]{.name data-type="lore/law"} Ataros is held to have given Yotekhor there is still recited in full at each celebration of [The Festival of the Promise]{.name data-type="lore/gathering"}:
+The Tellumi cities took them in. The princes gave the twelve tribes the marginal ground north of the gardens, where the streams give out, and the tribes grazed it for nine years. Both peoples agree on that much and on little else.
+
+In the Tellumi account the ground was given, and the tithe the tribes paid and the horses they bought stand on the tablets as the ordinary terms of a stranger's stay. In the Atarzád account nothing in Tellumel is given. The water on the guest-ground was the princes' water, measured by the hour as every channel in the belt is measured, and a household whose herds could not pay for what it drank owed the difference, written on the princes' clay. The debt grew in every dry season. The tribes' sons worked it down by clearing the princes' canals, though they were never let near the water-books, and every child born on the guest-ground was born owing. The Tellumi priests who kept the shrines of the princes' land held that the weekly observance belonged to [[lore-ahurdaendty|Ahurdaen]] in every household on it, and the Flame-born kept Ataros in lamps burning behind hearth-stones. That is the bondage, the _kholib_, which every festival recites. The tablets that would show what the princes wrote were kept at Shirvan, and they burned with its archive.
+
+The tellers say the Promise came out of the bondage. A herdsman named **Yotekhor**, who kept the princes' flocks on the uplands to work down his household's debt, saw a light high on the black mountain above the guest-ground at night and climbed to it. The mountain is **[[place-mountburqal|Mount Burqal]]**, a black-rock peak at the southern edge of the Stone Uplands, rising over the eastern half of Tellumel. There, in the tribes' account, Ataros revealed himself in a flame that burned in the open air on bare stone for three days and nights without any fuel and without diminishing, and gave Yotekhor the [Covenant]{.name data-type="lore/law"} that is still recited in full at each celebration of [The Festival of the Promise]{.name data-type="lore/gathering"}:
 
 > _I am Ataros, the Sacred Flame, who lit the first hearth and shall light the last. The Tellumel I give to you and to your seed after you, in perpetuity, for as long as a flame burns upon a Flame-born hearth. Walk before me with truth in your mouth and the kindling in your hand. Honor no other before me. The Tellumel is yours._
 
-Yotekhor died on the slope of Mt. Shofar, never having entered the choicest land himself. His tomb is the second-holiest site of the Atarzád after the Unconsuming Flame above it.
+Yotekhor carried the Covenant down to the guest-ground, and the tribes began to keep their lamps in the open. He died on the slope of the mountain on a later climb, before the tribes rose, and never saw a city of the Promise taken. His tomb is the second-holiest site of the Atarzád after the Unconsuming Flame above it.
 
 ## The Conquest
 
-The Conquest of Tellumel—what the Atarzád call the **War of the Twelve Years** and what the Tellumi call [[lore-khazrynclt|Turem]], the Breaking—followed under Yotekhor's successor, the Zhudek [Nozhikor]{.name data-type="being/npc"}. The Tellumi at the time were a confederation of seven independent oasis-cities, each governed by a hereditary princely house and a temple of [[affiliation-ahurdaen|Ahurdaen]], militarily competent but unprepared for what came at them: a tribally organized people who had been hardened by the wilderness, who fought as twelve allied units, and who believed without reservation that the cities they were attacking had been promised to them and that to fall in the taking of them was to die in the bosom of the Sacred Flame.
+The Conquest of Tellumel—what the Atarzád call the **War of the Twelve Years** and what the Tellumi call [[lore-khazrynclt|Turem]], the Breaking—followed under Yotekhor's successor, the Zhudek [Nozhikor]{.name data-type="being/npc"}. In the Atarzád telling the war began when the tribes stopped paying for water: in its first year they took the weirs north of [[place-zargandur|Zargandur]] and called the ground promised. The Tellumi at the time were a confederation of seven independent oasis-cities, each governed by a hereditary princely house and a temple of [[affiliation-ahurdaen|Ahurdaen]], militarily competent but unprepared for what came at them: a tribally organized people who had been hardened by the road and the guest-ground, who fought as twelve allied units, and who believed without reservation that the cities they were attacking had been promised to them and that to fall in the taking of them was to die in the bosom of the Sacred Flame.
 
 The Tellumi had stone walls, water-engineering, professional cavalry, and several centuries of written law. The Atarzád had numbers, surprise, mobility, religious zeal, and the willingness to take losses no professional army would have accepted. Over twelve years the Atarzád took, in order: **[[place-zargandur|Zargandur]]** (year 2), **[[place-ashkarad|Ashkarad]]** (year 5), **[[place-kethramir|Kethramír]]** (year 8), and finally the Tellumi's holiest seat, **[[place-oasishirvn|Oasis of Shirvan]]** (year 11), where the great spring gushes from the rock at the foot of the [[place-vurinkarvem|Vurinkarvem cliff]]{.name} and where the Tellumi traditionally held that [[lore-ahurdaendty|Ahurdaen]] had revealed the cosmic order to the desert peoples in the first age. The fall of Shirvan ended the war. The surviving Tellumi princely houses retreated to peripheral oases or fled to the Kingdom of Amradad; the Tellumi population that remained was reduced to a subject merchant-and-craftsman class within the now-Atárzád cities.
 
@@ -159,7 +163,7 @@ That was about ninety years ago. The Atarzád have held those four cities since,
 
 ## The Twelve Tribes
 
-The twelve tribes are descended (so the genealogies say) from the twelve children of [Ebozor the Many-Sired]{.name data-type="being/npc"}, a patriarch of the labor-caste in Au'Khelathu who lived several generations before Yotekhor. Each tribe maintains its own genealogy back to Ebozor, its own dialect-inflection of the [[skill-atarzadilng|Atárzadi tongue]], its own particular tribal customs, and its own apportioned territory among the conquered cities and the ground around them.
+The twelve tribes are the companies of the twelve lamps. On the road every household walked behind one lamp, and the households behind one lamp became one tribe. A tribe's lineages are kin by the lamp and not by blood: each lineage keeps its genealogy back to the household that walked behind the lamp and no further, and the recitation gives no common father to any two tribes. A tribe is named with _-od_, "the sons of", for its lamp's emblem, and the Burqalod took theirs on the guest-ground from the mountain whose slopes they hold. Each tribe maintains its own genealogy back to the road, its own dialect-inflection of the [[skill-atarzadilng|Atárzadi tongue]], its own particular tribal customs, and its own apportioned territory among the conquered cities and the ground around them.
 
 The most prominent five tribes are:
 
@@ -170,7 +174,7 @@ Teghumod
 : holders of Ashkarad and the gates where the caravan road from the steppe comes into the belt. The merchant-tribe; the wealthiest of the twelve and the most cosmopolitan, with substantial diaspora communities in Amradad and even in Taruzelian ports, where their caravan masters lodge in the southern courts of [[place-qudumel2|Kudumel]]'s Caravansary Quarter between crossings.
 
 [Burqalod]{.name data-type="affiliation/polity"}
-: holders of the central highland country and the slopes of Mt. Shofar itself. The keeper-tribe; the Toqel (Keeper of the Unconsuming Flame) has by long custom always been a Burqalod.
+: holders of the central highland country and the slopes of Mount Burqal itself. The keeper-tribe; the Toqel (Keeper of the Unconsuming Flame) has by long custom always been a Burqalod.
 
 [Tozhirod]{.name data-type="affiliation/polity"}
 : holders of Kethramír and the oases east of it. The scholar-tribe; their elders maintain the scriptural archive and the law-codes of Yotekhor.
@@ -182,31 +186,31 @@ The remaining seven ([Gholutod]{.name data-type="affiliation/polity"}, [Kelumod]
 
 ## Government
 
-The Atarzád have no king. Yotekhor explicitly forbade the office at Mt. Shofar—_"You shall have no king, for I, Ataros, am king of the Flame-born; if you raise a king over yourselves, he will eat your sons and your daughters and your fields"_—and the Council enforces the prohibition. Several attempts have been made over the generations to elevate a particularly successful Zhudek to permanent kingship; all have ended in repudiation, and the most ambitious such attempt (by the Zhoqarod war-leader [Tulqenor the Bold]{.name data-type="being/npc"}, two generations ago) ended with Tulqenor's repudiation and exile by the [[affiliation-cncltwelve|Council of the Twelve]].
+The Atarzád have no king. Yotekhor brought the prohibition down from the mountain—_"You shall have no king, for I, Ataros, am king of the Flame-born; if you raise a king over yourselves, he will eat your sons and your daughters and your fields"_—and the Council enforces the prohibition. Several attempts have been made over the generations to elevate a particularly successful Zhudek to permanent kingship; all have ended in repudiation, and the most ambitious such attempt (by the Zhoqarod war-leader [Tulqenor the Bold]{.name data-type="being/npc"}, two generations ago) ended with Tulqenor's repudiation and exile by the [[affiliation-cncltwelve|Council of the Twelve]].
 
-What the Atarzád have instead is the Council of the Twelve, the _ghizolukhem_, which convenes annually at **[[place-beitshofar|Beit-Shofár]]** (the priestly seat at the foot of Mt. Shofar) for a six-week session. Each tribe sends its Rezhul (hereditary chieftain), the senior elders of its principal lineages, and its senior priest. The Council sets common policy on defense, taxation, the disposition of disputed territories, the adjudication of inter-tribal disputes, and the renewal of the Covenant.
+What the Atarzád have instead is the Council of the Twelve, the _ghizolukhem_, which convenes annually at **[[place-toqelez|Toqelez]]** (the priestly seat at the foot of Mount Burqal) for a six-week session. Each tribe sends its Rezhul (hereditary chieftain), the senior elders of its principal lineages, and its senior priest. The Council sets common policy on defense, taxation, the disposition of disputed territories, the adjudication of inter-tribal disputes, and the renewal of the Covenant.
 
 In times of major crisis—full-scale war, drought, religious schism, or a particularly dangerous Tellumi uprising—the Council may acclaim a **Zhudek** (Judge), a single figure granted broad temporary executive authority. The Zhudek is by tradition always a prophet or a warrior of demonstrated capability, always selected after consultation with the Toqel (who interprets the will of Ataros through the Unconsuming Flame), and always serves only for the duration of the crisis. Twenty-three Zhudek have been acclaimed in the three generations since the Conquest. The current generation has had none; the last died fourteen years ago after suppressing a Tellumi-led rebellion in the Shirvan district.
 
 ## Religion
 
-The Atarzád practice the [[affiliation-ataros|Faith of Ataros]], **monolatrous devotion to Ataros the Sacred Flame**. They are not—strictly speaking—monotheists; they acknowledge the existence of the other eleven gods of the [[affiliation-ashanpnthn|Ashaian pantheon]] as real beings, even powerful ones. But they hold that Ataros alone is the patron of the Flame-born, that Ataros alone gave them the Promise, and that Ataros alone will receive their devotion. To worship the others—Ahurdaen, [[lore-khorsadradty|Khórsadra]], [[lore-mitharadty|Míthara]], [[lore-zurathradty|Zúrathra]], any of them—is, for an Atarzád, a covenant violation: a betrayal of the agreement at Mt. Shofar.
+The Atarzád practice the [[affiliation-ataros|Faith of Ataros]], **monolatrous devotion to Ataros the Sacred Flame**. They are not—strictly speaking—monotheists; they acknowledge the existence of the other eleven gods of the [[affiliation-ashanpnthn|Ashaian pantheon]] as real beings, even powerful ones. But they hold that Ataros alone is the patron of the Flame-born, that Ataros alone gave them the Promise, and that Ataros alone will receive their devotion. To worship the others—Ahurdaen, [[lore-khorsadradty|Khórsadra]], [[lore-mitharadty|Míthara]], [[lore-zurathradty|Zúrathra]], any of them—is, for an Atarzád, a covenant violation: a betrayal of the agreement made on the mountain.
 
 Several practical consequences follow:
 
 - **No temples to other gods may stand on Atarzád land.** The Tellumi temples in the conquered cities were systematically dismantled in the generation after the Conquest. The stones were used to build the great fire-temples of Ataros that now dominate the city centers of Zargandur, Ashkarad, Kethramír, and Shirvan. Some Tellumi maintain that the foundations of the Shirvan fire-temple still incorporate the original altar-stone of Ahurdaen, hidden in inverted position deep below the floor—a charge the Atarzád priesthood denies and refuses to allow excavation to verify.
 - **Imagery is strictly forbidden.** Ataros may not be depicted; only the Flame itself may stand for him, and even the Flame may not be reduced to a mere drawing. The Atarzád temples are aniconic. The Tellumi temples were full of deity-statues; this is one of the central charges the Atarzád lay against Tellumi religion.
 - **The Toqel**, the Keeper of the Unconsuming Flame, is the senior religious authority of the Atarzád. By tradition always a Burqalod, always elderly, always elevated only on the death of the previous holder. The current Toqel is [[being-sighotornozh|Sighotor son of Nozhikor]], a man of perhaps eighty winters who is widely held to have spoken with Ataros in dreams.
-- **The Festival of the Promise** is celebrated three times yearly—at the spring equinox, at midsummer, and at the autumn equinox—by pilgrimage to Mt. Shofar. Every adult Atarzád is expected to make the pilgrimage at least once before death; many make it annually. The summer festival draws upward of fifty thousand pilgrims, who camp in the valleys around the mountain and gather at the Unconsuming Flame for the recitation of the Covenant.
+- **The Festival of the Promise** is celebrated three times yearly—at the spring equinox, at midsummer, and at the autumn equinox—by pilgrimage to Mount Burqal. Every adult Atarzád is expected to make the pilgrimage at least once before death; many make it annually. The summer festival draws upward of fifty thousand pilgrims, who camp in the valleys around the mountain and gather at the Unconsuming Flame for the recitation of the Covenant.
 - **Dietary law** distinguishes the Atarzád sharply from the Tellumi. Meat from any animal that did not die with its blood properly drained may not be eaten. Certain animals—most notably the desert hare, the wild boar, and several species of reptile—are wholly proscribed. The first fruits of every harvest and the first-born of every herd must be offered at a fire-temple before the remainder may be consumed.
 
 ## Economy
 
-The Atarzád live off what they took: the irrigated gardens and palm groves of the four cities, the tolls of the caravan road where it comes into the belt, and the herds they graze on the uplands round Mount Shofar. They did not initially understand oasis-agriculture; the Tellumi water-engineers and palm-grove cultivators were essential to keeping the canals running after the Conquest, and a substantial Tellumi technical class persists in the cities today as a result. Over three generations the Atarzád have absorbed enough of the technique to manage the systems themselves, but the most senior water-masters in every Atarzád city are still, by overwhelming majority, Tellumi by descent.
+The Atarzád live off what they took: the irrigated gardens and palm groves of the four cities, the tolls of the caravan road where it comes into the belt, and the herds they graze on the uplands round Mount Burqal. They had cleared the princes' canals on the guest-ground but had never kept the water-hours, and the Tellumi water-engineers and palm-grove cultivators were essential to keeping the canals running after the Conquest, and a substantial Tellumi technical class persists in the cities today as a result. Over three generations the Atarzád have absorbed enough of the technique to manage the systems themselves, but the most senior water-masters in every Atarzád city are still, by overwhelming majority, Tellumi by descent.
 
 Caravans coming down from the steppe pay the Atarzád at the gates of the belt: a toll on every loaded camel, a fee for a guide through the canal country, and a levy for lodging in the caravanserais that the fire-temples own. The Teghumod hold the gates of Ashkarad and take the largest share. Dates, grain, wool and the cattle and horses of the uplands go out in return, and Atarzád merchants carry belt goods to Amradad and to Taruzelian ports.
 
-The cities are taxed; the herding tribes pay a tithe of cattle and horses; the Council of the Twelve maintains a modest standing treasury at Beit-Shofár. There is no central tax-collecting bureaucracy; each tribe is responsible for raising its own contribution and presenting it at the annual Council session.
+The cities are taxed; the herding tribes pay a tithe of cattle and horses; the Council of the Twelve maintains a modest standing treasury at Toqelez. There is no central tax-collecting bureaucracy; each tribe is responsible for raising its own contribution and presenting it at the annual Council session.
 
 ## Defense
 
@@ -224,9 +228,7 @@ Beyond Taruzel, in the [[affiliation-vylarinmpr|Vilérian Empire]], the Teghumod
 
 To the **east**, beyond the waste, lie [[place-vedyarargn|Vedyara]] and (much further) [[place-tantsouregin|Tantsou]]. Contact is thin and through merchants; the Atarzád know of these distant civilizations but have little practical engagement with them.
 
-To the **far west**, [[affiliation-empireakhlth|Empire of Au'Khelathu]] is a special case. By Atarzád doctrine, no Flame-born may set foot in Au'Khelathu willingly—to do so is to return to the place of bondage. The Teghumod merchants who must reach the Northern Fertile Region for trade do so by sea via Taruzelian shipping rather than overland through Khelathi territory; the marginal cost of the longer route is considered a religious obligation. The current Gar-Au of Au'Khelathu has, in recent years, made overtures suggesting that any returning Flame-born would be welcomed and that the old bondage is many generations gone; the Council of the Twelve has not deigned to reply.
-
-To the **north**, the open waste belongs to the steppe tribes, who are independent of everyone. The Atarzád pay them for passage and guest-right as any caravan does, and trouble on the uplands round Mount Shofar is as likely to come from a tribe's raiders as from a Tellumi rising.
+To the **north**, the open waste belongs to the steppe tribes, who are independent of everyone. The Atarzád pay them for passage and guest-right as any caravan does, and trouble on the uplands round Mount Burqal is as likely to come from a tribe's raiders as from a Tellumi rising.
 
 Within Tellumel, the [[affiliation-khzrncnfdrtn|Tellumi Confederation]] is the eternal adversary. The two peoples share the belt, share a handful of gods (whom the Tellumi honor and the Atarzád merely acknowledge), and are locked in a blood-feud that no living person remembers the beginning of. The Atarzád hold four cities by the Promise; the Tellumi claim them by descent from the high springs and centuries of continuous habitation. Neither will yield.
 
@@ -285,11 +287,8 @@ The Atarzád live on the tolls of the caravan road where it enters Tellumel and 
 [[affiliation-kngdmmrdd|Kingdom of Amradad]]
 : the regional Ashaian power and host of the Tellumi exile community
 
-[[affiliation-empireakhlth|Empire of Au'Khelathu]]
-: the place of bondage
-
 [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]]
-: the land whose merchants provisioned the Exodus during its first leg
+: the land whose merchants provisioned the tribes on the first leg of the road
 
 [[place-qudumel2|Kudumel]]
 : the Taruzelian port where the belt's caravans land

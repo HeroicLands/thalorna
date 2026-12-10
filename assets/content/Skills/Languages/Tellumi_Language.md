@@ -6585,9 +6585,6 @@ data:
     - {name: Desert of Hek'ar, tongue: older}
     - {name: Kethramír, tongue: older}
     - {name: Mernagord, tongue: older}
-    - {name: Mount Shofar, tongue: older}
-    - {name: Mt. Shofar, tongue: older}
-    - {name: Beit-Shofár, tongue: older}
     - {name: Oasis of Shirvan, tongue: older}
     - {name: Ruins of Arkor, tongue: older}
     - {name: Ushtra-ber, tongue: older}
@@ -6767,9 +6764,6 @@ data:
     - {form: Desert of Hek'ar}
     - {form: Kethramír}
     - {form: Mernagord}
-    - {form: Mount Shofar}
-    - {form: Mt. Shofar}
-    - {form: Beit-Shofár}
     - {form: Oasis of Shirvan}
     - {form: Ruins of Arkor}
     - {form: Ushtra-ber}
@@ -6831,7 +6825,7 @@ Tellumi is the tongue of the [[lore-khazrynclt|Tellumi]], the old oasis people w
 
 The roman inventory includes `o` and `O` for surviving older names such as Mernagord, recorded in the older-name lists below. This does not add an `o` to ordinary Tellumi word formation.
 
-The surviving older-name repertoire also keeps `z` and `Z`, acute `á` and `í` with their capitals, and the straight catch apostrophe, as in Zargandur, Beit-Shofár, Kethramír and Hek'ar. These are recorded older spellings, not additions to ordinary Tellumi word formation.
+The surviving older-name repertoire also keeps `z` and `Z`, acute `í` with its capital, and the straight catch apostrophe, as in Zargandur, Kethramír and Hek'ar. These are recorded older spellings, not additions to ordinary Tellumi word formation.
 
 ## How Tellumi sounds
 

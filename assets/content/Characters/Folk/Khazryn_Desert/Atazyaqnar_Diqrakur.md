@@ -84,7 +84,7 @@ The stone-setter
 ### Enemies
 
 The Burqalod
-: The Atarzád herds on the highland round Mount Shofar, whose dead make most of the newest stones.
+: The Atarzád herds on the highland round Mount Burqal, whose dead make most of the newest stones.
 
 The [[affiliation-qdrrtrb|Qodirur]]
 : Whose clients his riders raid.
@@ -102,5 +102,5 @@ The Offer North
 The Body Below the Rows
 : A Burqalod herd-chief offers a price for his son's body, and the stone-setter has raised no stone for him. Atazyaqnar asks the party to learn whether the dead man is one of his or someone else's.
 
-The Count at Beit-Shofár
-: Word comes that the Council of the Twelve is weighing a war-leader against the steppe. Atazyaqnar wants someone to learn at Beit-Shofár whether the Diqrakur raids are already written into it.
+The Count at Toqelez
+: Word comes that the Council of the Twelve is weighing a war-leader against the steppe. Atazyaqnar wants someone to learn at Toqelez whether the Diqrakur raids are already written into it.

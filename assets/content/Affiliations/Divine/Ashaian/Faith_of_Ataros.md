@@ -101,7 +101,7 @@ The **Roqeshekh** (Fire-Keeper) are initiates whose primary duty is the maintena
 
 The priesthood of Ataros is notably free of the schisms over rite that divide other faiths. Unlike the Aureldian Ústaran, who split into [[affiliation-sacredforge|the Sacred Forge]] and [[affiliation-blackflame|Black Flame]] traditions, the priesthood of Ataros keeps one practice of the fire across all lands and sects. No hierarchy enforces that unity. A Delkoshekh in a remote part of the [[place-dunharargn|Dunhara Region]] uses the same procedures and recites the same prayers as one in Amradad, because the priesthood teaches that the sacred fire answers to proper technique and sincere faith and to no innovation in doctrine.
 
-The faith's one quarrel is over the other gods, and it runs through the [[place-khzryndsrtrgn|Khazrin Desert Region]]. The [[affiliation-tribestrzd|Tribes of Atarzád]] keep the faith as a monolatry: they acknowledge the other eleven gods, but hold that Ataros alone gave them the Promise at [[place-mountshofar|Mount Shofar]] and alone receives their devotion, and they raise no image of him. The [[affiliation-khzrncnfdrtn|Tellumi]] keep Ataros as one of the twelve, the means by which Ahurdaen is made manifest.
+The faith's one quarrel is over the other gods, and it runs through the [[place-khzryndsrtrgn|Khazrin Desert Region]]. The [[affiliation-tribestrzd|Tribes of Atarzád]] keep the faith as a monolatry: they acknowledge the other eleven gods, but hold that Ataros alone gave them the Promise at [[place-mountburqal|Mount Burqal]] and alone receives their devotion, and they raise no image of him. The [[affiliation-khzrncnfdrtn|Tellumi]] keep Ataros as one of the twelve, the means by which Ahurdaen is made manifest.
 
 ## Relations
 

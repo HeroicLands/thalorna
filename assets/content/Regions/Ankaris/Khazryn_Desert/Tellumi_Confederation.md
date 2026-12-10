@@ -170,7 +170,7 @@ The civilization that flourished before [[lore-turembrkng|The Breaking]] was urb
 
 The Atarzád call the events the Conquest and the War of the Twelve Years. The Tellumi call them **Turem**, the Breaking, and the emphasis in their account is sharply different:
 
-- The Atarzád arrived as refugees. The Tellumi cities received them with the hospitality the desert extends to every wanderer in extremity, and settled them on marginal land at the edge of the belt under princely patronage.
+- The Atarzád arrived as refugees. The Tellumi cities received them with the hospitality the desert extends to every wanderer in extremity, and settled them on marginal land at the edge of the belt under princely patronage. The tablets of Kethramír and Zargandur record the tithe the guests paid and the horses they bought as the ordinary terms of a stranger's stay. Every household in the belt pays for its water by the hour, the princes' own kin among them, and the bondage the Atarzád recite was never a term on any tablet.
 - The newcomers waited until they were strong enough, then turned on their hosts in a religious war they had been planning from the start. It ended about ninety years ago, three generations back.
 - The conquest was brutal: Tellumi temples demolished and their stones reused for Atarzád fire-temples, public worship of Ahurdaen proscribed, the Delkoshekhs who refused to flee slaughtered, and sacrificial fires built directly over the holy water at Shirvan.
 - The war was lost as much by decline as by Atarzád skill. The seven-city confederation had weakened for generations, the princely houses were deep in faction, and the Kingdom of Amradad, which should have intervened, was absorbed in its own succession crisis at the decisive moment.

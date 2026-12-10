@@ -3,7 +3,7 @@ shortcode: sighotornozh
 name: {full: Sighotor son of Nozhikor, en: [The Toqel, Keeper of the Unconsuming Flame]}
 type: being
 subType: npc
-description: "The Toqel, Keeper of the Unconsuming Flame on Mount Shofar and senior religious authority of the Atarzád, a Burqalod elder of about eighty winters who is widely held to dream of Yotekhor and whose reading of the Flame the Council of the Twelve must hear before it acclaims a Zhudek."
+description: "The Toqel, Keeper of the Unconsuming Flame on Mount Burqal and senior religious authority of the Atarzád, a Burqalod elder of about eighty winters who is widely held to dream of Yotekhor and whose reading of the Flame the Council of the Twelve must hear before it acclaims a Zhudek."
 tags: []
 data:
   icon: icon-person
@@ -12,7 +12,7 @@ data:
   occupation: Keeper of the Unconsuming Flame
   lore: []
   culture: atrzdclt
-  homes: [beitshofar]
+  homes: [toqelez]
   affiliations: {tribestrzd: {rank: 2, office: Keeper of the Unconsuming Flame}, ataros: {rank: 4}}
   socialTies: {being-narvunakethr: acquaintance, affiliation-cncltwelve: acquaintance}
   gender: male
@@ -38,13 +38,13 @@ Sighotor son of Nozhikor is an 80-year-old man who stands 5'8" tall and is of sc
 
 # Dossier {#dossier}
 
-Sighotor son of Nozhikor is the Toqel, the Keeper of the [[place-unconsflame|Unconsuming Flame]] on [[place-mountshofar|Mount Shofar]] and the senior religious authority of the [[affiliation-tribestrzd|Tribes of Atarzád]]. By custom the Keeper is always a [Burqalod]{.name data-type="affiliation/polity"}, always elderly, and raised only when the previous Keeper dies, and Sighotor has held the office for twenty-six years. He lives in the low stone house at the back of the shelf with the keepers who serve him, and comes down to [[place-beitshofar|Beit-Shofár]] at the mountain's foot only for the Festivals of the Promise and when the [[affiliation-cncltwelve|Council of the Twelve]] sends for him.
+Sighotor son of Nozhikor is the Toqel, the Keeper of the [[place-unconsflame|Unconsuming Flame]] on [[place-mountburqal|Mount Burqal]] and the senior religious authority of the [[affiliation-tribestrzd|Tribes of Atarzád]]. By custom the Keeper is always a [Burqalod]{.name data-type="affiliation/polity"}, always elderly, and raised only when the previous Keeper dies, and Sighotor has held the office for twenty-six years. He lives in the low stone house at the back of the shelf with the keepers who serve him, and comes down to [[place-toqelez|Toqelez]] at the mountain's foot only for the Festivals of the Promise and when the [[affiliation-cncltwelve|Council of the Twelve]] sends for him.
 
 His office has one part in government. When the Council considers acclaiming a Zhudek, a judge with broad authority for one crisis, it consults the Toqel first, and he reads the will of [[lore-atarosdty|Ataros]] in the Flame. A Toqel who comes down from the shelf and says nothing has given an answer too. Sighotor is widely held to have spoken with Ataros in dreams and to have dreamed of [Yotekhor]{.name data-type="being/npc"}, and the tribes hold him in a reverence that no Rezhul commands.
 
 ## Background
 
-**The keeper.** Sighotor was born at Beit-Shofár to a Burqalod lineage of keepers, the son of a Burqalod elder named for [Nozhikor]{.name data-type="being/npc"}, the Zhudek of the Conquest. He climbed the stair for his first night's watch at sixteen and has slept on the shelf more nights than in any bed.
+**The keeper.** Sighotor was born at Toqelez to a Burqalod lineage of keepers, the son of a Burqalod elder named for [Nozhikor]{.name data-type="being/npc"}, the Zhudek of the Conquest. He climbed the stair for his first night's watch at sixteen and has slept on the shelf more nights than in any bed.
 
 **The office.** He was raised Toqel at fifty-four, on the death of his predecessor, over two older keepers. The Council asked his reading twice in his first ten years, and both times the Zhudek it acclaimed put down the crisis and gave the office back. It asked a third time fourteen years ago, for the Tellumi rising in the Shirvan district, and that Zhudek died in office when the rising was done.
 

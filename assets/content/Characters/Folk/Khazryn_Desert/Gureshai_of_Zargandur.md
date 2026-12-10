@@ -103,7 +103,7 @@ He has no army. The Kingdom will not lend him one, the Council will not raise on
 3. **The troop.** A Tellumi trooper of his has deserted with two horses and a Kingdom saber, and has been seen riding east on the belt road. Gureshai wants him found before the Kingdom asks why a Tellumi prince's man is riding toward the held cities armed.
 
 :::secret {title="The bows in Zargandur"}
-Gureshai has a date. He means to ride on Zargandur on the night of the summer Festival of the Promise in four years' time, when most of the Zhoqarod warrior society is on [[place-mountshofar|Mount Shofar]] and the garrison is old men and boys. His men have been carrying silver into the Tellumi quarter of Zargandur for two years, and the silver has bought bows, which lie under the floors of three workshops near the north gate. Nimeshai's counting room pays for the silver and does not ask where it goes.
+Gureshai has a date. He means to ride on Zargandur on the night of the summer Festival of the Promise in four years' time, when most of the Zhoqarod warrior society is on [[place-mountburqal|Mount Burqal]] and the garrison is old men and boys. His men have been carrying silver into the Tellumi quarter of Zargandur for two years, and the silver has bought bows, which lie under the floors of three workshops near the north gate. Nimeshai's counting room pays for the silver and does not ask where it goes.
 
 The count he is buying is for that night. He has two counts already, from men he trusts, and they disagree by four hundred riders.
 

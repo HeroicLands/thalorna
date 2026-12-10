@@ -3,7 +3,7 @@ shortcode: rukjilaqdqrkr
 name: {full: Rukjilaq Diqrakur}
 type: being
 subType: npc
-description: "War Captain of the Diqrakur, who leads the warband on the southern slopes where the Atarzád herds come up from Mount Shofar."
+description: "War Captain of the Diqrakur, who leads the warband on the southern slopes where the Atarzád herds come up from Mount Burqal."
 tags: []
 data:
   icon: icon-person
@@ -40,7 +40,7 @@ Rukjilaq Diqrakur holds the office of War Captain among the [[affiliation-dqrkrt
 
 ## Background
 
-He leads the riders against the [[affiliation-tribestrzd|Atarzád]] herds that come up from [[place-mountshofar|Mount Shofar]], and he sends the kills to the stone-setter to be witnessed. He has set seven stones, one for each kill the moot has heard witnessed, at the end of his row. He wants the dovaq's row overtaken in his own lifetime.
+He leads the riders against the [[affiliation-tribestrzd|Atarzád]] herds that come up from [[place-mountburqal|Mount Burqal]], and he sends the kills to the stone-setter to be witnessed. He has set seven stones, one for each kill the moot has heard witnessed, at the end of his row. He wants the dovaq's row overtaken in his own lifetime.
 
 ## Psyche
 
@@ -72,7 +72,7 @@ The dovaq, [[being-atazyaqnardqrkr|Atazyaqnar Diqrakur]], has twenty-two stones,
 
 ### Enemies
 
-- **[[affiliation-tribestrzd|Atarzád]]**: The herd tribes of Mount Shofar, whose Burqalod herds are the nearest.
+- **[[affiliation-tribestrzd|Atarzád]]**: The herd tribes of Mount Burqal, whose Burqalod herds are the nearest.
 
 ### Affiliations
 

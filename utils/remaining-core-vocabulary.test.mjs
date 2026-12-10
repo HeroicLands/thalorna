@@ -178,7 +178,11 @@ const replacedOlderNames = new Map([
         new Set([
             "Azardan",
             "Bazudar Shahrun",
+            // The Atarzád mountain and seat take Atárzadi names: Mount Burqal and Toqelez.
+            "Beit-Shofár",
             "Durmand",
+            "Mount Shofar",
+            "Mt. Shofar",
             "Nari Sahravan",
             "Sahri",
             "Shirzari",

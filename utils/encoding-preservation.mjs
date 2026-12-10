@@ -765,6 +765,39 @@ const wordRenames = new Map([
                     built: ["shekhul", "lukhem"],
                 },
             },
+            // The mountain of the Promise is renamed Mount Burqal.
+            {
+                from: "burqalod",
+                to: {
+                    form: "burqalod",
+                    class: "name",
+                    field: "Derived words",
+                    gloss: "a tribe: the sons of the mountain; the keeper-tribe of Mount Burqal; `Khorshad` is retired",
+                    built: ["burqal", "-od"],
+                },
+            },
+            // The tribes descend from twelve lamps on a road, not from one patriarch.
+            {
+                from: "ebozor",
+                to: {
+                    form: "ebozor",
+                    class: "name",
+                    field: "Derived words",
+                    gloss: "a man's name: father; `Atarpat` is retired",
+                    built: ["eboz", "-or"],
+                },
+            },
+            // The tribes' founding story no longer carries the Exodus name.
+            {
+                from: "yotekhor",
+                to: {
+                    form: "yotekhor",
+                    class: "name",
+                    field: "Derived words",
+                    gloss: "a man's name: covenant; the prophet of the Promise; `Mushara` is retired",
+                    built: ["yotekh", "-or"],
+                },
+            },
         ],
     ],
 ]);

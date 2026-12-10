@@ -3,7 +3,7 @@ shortcode: teqemortegh
 name: {full: Teqemor Teghumod}
 type: being
 subType: npc
-description: "A Teghumod lineage elder of Ashkarad and the Keeper of the Treasury of the Council of the Twelve, who counts every tribe's contribution at Beit-Shofár."
+description: "A Teghumod lineage elder of Ashkarad and the Keeper of the Treasury of the Council of the Twelve, who counts every tribe's contribution at Toqelez."
 tags: []
 data:
   icon: icon-person
@@ -12,7 +12,7 @@ data:
   occupation: "Keeper of the Treasury"
   lore: []
   culture: atrzdclt
-  homes: [ashkarad, beitshofar]
+  homes: [ashkarad, toqelez]
   affiliations:
     cncltwelve: {rank: 1, office: Keeper of the Treasury}
     tribestrzd: {rank: 2, office: Keeper of the Treasury}
@@ -42,7 +42,7 @@ Teqemor Teghumod is a man of 57 who stands 5'7" tall and is heavy-set, with oliv
 
 **Keeper of the Treasury of the Council of the Twelve.**
 
-Teqemor Teghumod is the elder of one of the principal lineages of the [Teghumod]{.name data-type="affiliation/polity"}, the merchant-tribe that holds [[place-ashkarad|Ashkarad]] and the gates of the caravan road, and a Delegate of his tribe to the [[affiliation-cncltwelve|Council of the Twelve]]. He holds the Council's office of Keeper of the Treasury. At each session at [[place-beitshofar|Beit-Shofár]] he receives the twelve tribes' contributions, keeps the standing treasury between sessions and pays out what the Council votes.
+Teqemor Teghumod is the elder of one of the principal lineages of the [Teghumod]{.name data-type="affiliation/polity"}, the merchant-tribe that holds [[place-ashkarad|Ashkarad]] and the gates of the caravan road, and a Delegate of his tribe to the [[affiliation-cncltwelve|Council of the Twelve]]. He holds the Council's office of Keeper of the Treasury. At each session at [[place-toqelez|Toqelez]] he receives the twelve tribes' contributions, keeps the standing treasury between sessions and pays out what the Council votes.
 
 ## Background
 
@@ -87,6 +87,6 @@ He is a Teghumod first, and the stricter tribes count every payment he makes as 
 
 ## Plot Hooks
 
-1. **The short contribution.** A tribe's contribution arrives short at Beit-Shofár, and he wants the caravan that carried it questioned before the session opens.
+1. **The short contribution.** A tribe's contribution arrives short at Toqelez, and he wants the caravan that carried it questioned before the session opens.
 2. **A payment to argue.** The Council has voted silver to an envoy riding north, and he needs a guard for the silver as far as the steppe gates.
 3. **A tribe to bring it.** A party with a matter for the Council and no tribe to bring it finds him willing to hear it, for a price in favors to the Teghumod.

@@ -45,7 +45,7 @@ The Tellumi law of water is older than the conquest, and it runs in all seven ci
 - **In a short year every hour is cut alike.** When the river falls the keeper shortens every hour on the channel by the same share, the prince's hours included.
 - **The tablet decides.** A dispute is settled by reading the parties' tablets aloud and sending for an older one from the archive. An authority with no tablet in the matter has no standing in it.
 
-The Atarzád lay their own claim over that law. The [Promise of the Tellumel]{.name data-type="lore"} gives them the land below [[place-mountshofar|Mount Shofar]] as far as the Grazian wall, and in their reckoning the water comes with the land. In each held city the tribe that holds it levies a water-tax at the basin gate or the weir, in coin or in kind. Its magistrate hears any water dispute that touches an Atarzád household, and in a dry year it sets its own order: the garrison and the herds first, the settlers' fields next and the Tellumi plots last. Quarrels over water between tribes go to the [[affiliation-cncltwelve|Council of the Twelve]], which settles the boundaries of the irrigated districts at its yearly session in [[place-beitshofar|Beit-Shofár]].
+The Atarzád lay their own claim over that law. The [Promise of the Tellumel]{.name data-type="lore"} gives them the land below [[place-mountburqal|Mount Burqal]] as far as the Grazian wall, and in their reckoning the water comes with the land. In each held city the tribe that holds it levies a water-tax at the basin gate or the weir, in coin or in kind. Its magistrate hears any water dispute that touches an Atarzád household, and in a dry year it sets its own order: the garrison and the herds first, the settlers' fields next and the Tellumi plots last. Quarrels over water between tribes go to the [[affiliation-cncltwelve|Council of the Twelve]], which settles the boundaries of the irrigated districts at its yearly session in [[place-toqelez|Toqelez]].
 
 The two laws meet at every sluice. The Tellumi water-masters keep the ledgers of all four held cities because nobody else can read them, and the order they open the sluices in is the order the tribe has set.
 
@@ -57,7 +57,7 @@ In every held city the water-masters keep two ledgers, the one the assessors see
 
 No wall divides the two peoples' ground, and on a map it looks like a scatter. On the ground the rule is simple: **a field belongs to whoever holds the water it drinks.** A canal village whose channel runs from Shirvan's basin pays Shirvan's water-tax and answers to the tribe that holds Shirvan, whatever tongue its people speak. A garden on a terrace that drinks from Mernagord's buried channels is Tellumi ground, however close to Shirvan it lies. The last field on a channel is the border, and everyone in the belt knows which channel each village drinks from.
 
-Atarzád ground is the larger. It takes in the four held cities and Kaldar with their irrigated plains, the lesser oases between them that the seven smaller tribes hold, and the open pastures between the oases where the Atarzád raise the long-legged desert horse. The [Zhoqarod]{.name data-type="affiliation"} graze the great pasture north of Zargandur, and in the east the [Tozhirod]{.name data-type="affiliation"} hold the oases beyond Kethramír. Above the belt Atarzád ground runs onto the plateau. The [Burqalod]{.name data-type="affiliation"} hold the highland round Mount Shofar, and Atarzád flocks graze the southern slopes of Diqraqor, where the line with the upland tribes runs from well to well.
+Atarzád ground is the larger. It takes in the four held cities and Kaldar with their irrigated plains, the lesser oases between them that the seven smaller tribes hold, and the open pastures between the oases where the Atarzád raise the long-legged desert horse. The [Zhoqarod]{.name data-type="affiliation"} graze the great pasture north of Zargandur, and in the east the [Tozhirod]{.name data-type="affiliation"} hold the oases beyond Kethramír. Above the belt Atarzád ground runs onto the plateau. The [Burqalod]{.name data-type="affiliation"} hold the highland round Mount Burqal, and Atarzád flocks graze the southern slopes of Diqraqor, where the line with the upland tribes runs from well to well.
 
 Tellumi ground is the three free oases. Mernagord's runs from the foot of the Descent and the salt pans east to its last terraced watercourse, a day short of the first village that drinks from Shirvan. Vahurdash holds one channel on the rim and pays a quiet tribute in dates to keep it. Ushtra-ber holds its valley to the head of its glacier stream, a long way from any Atarzád field. Together they hold about a quarter of a million people. The rest of the Confederation's 800,000 live on Atarzád ground, in the quarters of the held cities, where a Delkoshekh's court sits under the tribe's magistrate, and in the canal villages that feed those cities.
 
@@ -71,7 +71,7 @@ The feud between the two peoples is in a quiet phase, and the quiet is wearing t
 - **In the west,** [[being-hemvanaymern|Hemvanai of Mernagord]] has left an Atarzád offer of a trade compact unanswered, and the exile houses call the idea treason.
 - **In Amradad,** [[being-gureshayzarg|Gureshai of Zargandur]] trains for a reclamation that the Council of the Princes neither endorses nor forbids.
 - **On the rim,** the revived house at Vahurdash cannot prove its descent, and its rivals say an acclamation cannot make a prince.
-- **Above the belt,** word has come from the steppe of a union rising in the north, and the upland tribes take stragglers off the pilgrim tracks to Mount Shofar.
+- **Above the belt,** word has come from the steppe of a union rising in the north, and the upland tribes take stragglers off the pilgrim tracks to Mount Burqal.
 
 ## Roads
 
@@ -96,7 +96,7 @@ The days are a loaded camel's; a rider on a good horse takes about half.
 
 **The way west.** At the western end the road leaves Mernagord and goes round the end of the range by the Western Descent, the one stretch of the Grazian wall a caravan crosses without a guide. Beyond it lie the oases of the [[place-dunharargn|Dunhara Region]] and the [[affiliation-kngdmmrdd|Kingdom of Amradad]], the belt's chief market and the home of the Tellumi houses in exile, and [[place-marchroad|the March Road]] east into the Vedyari marches.
 
-**The pilgrim roads.** Three times a year the belt road fills with Atarzád families on their way to Mount Shofar for [The Festival of the Promise]{.name data-type="lore/gathering"}, and pilgrim tracks climb to Beit-Shofár from Kethramír, three days, and from the first of the eastern valleys. The Burqalod ride those tracks at festival time.
+**The pilgrim roads.** Three times a year the belt road fills with Atarzád families on their way to Mount Burqal for [The Festival of the Promise]{.name data-type="lore/gathering"}, and pilgrim tracks climb to Toqelez from Kethramír, three days, and from the first of the eastern valleys. The Burqalod ride those tracks at festival time.
 
 ## The Western End
 
@@ -106,18 +106,18 @@ The tribe that holds Shirvan sits a few days east and could take Mernagord in a 
 
 ## The Eastern Reach
 
-East of Kethramír the belt stops being a belt. It becomes a chain of valleys under the Eastern Reach, each with its stream, its terraces and its village, divided from the next by a day or two of dry stony ground. The Tozhirod hold the nearer valleys and leave them to their village elders. Mount Shofar stands on the northern skyline above the first of them, black over the mesas, and the pilgrim tracks climb toward it.
+East of Kethramír the belt stops being a belt. It becomes a chain of valleys under the Eastern Reach, each with its stream, its terraces and its village, divided from the next by a day or two of dry stony ground. The Tozhirod hold the nearer valleys and leave them to their village elders. Mount Burqal stands on the northern skyline above the first of them, black over the mesas, and the pilgrim tracks climb toward it.
 
 Ushtra-ber is the last valley and the last city, still under its own house because the road to it is long, its valley is easy to hold and the Tozhirod find its archive more interesting than its land. Beyond it the ground rises into [[place-idwkrrgn|Idvaqor]], the stone desert, and a caravan bound for the frontier of the [[affiliation-tantsouempr|Empire of Tantsou]] takes on a guide at Ushtra-ber who knows which tribe holds which well. The Hvarn come down from the Reach every autumn to buy grain, and snow shuts the valley road from late autumn to the thaw.
 
 ## The Year
 
-The belt keeps two calendars, the Tellumi year that opens at the spring equinox and the Atarzád round of three festivals at Mount Shofar, and both follow the water.
+The belt keeps two calendars, the Tellumi year that opens at the spring equinox and the Atarzád round of three festivals at Mount Burqal, and both follow the water.
 
 | Season      | The water                                                         | In the fields and cities                                                                                                   | On the roads                                                                                                |
 | ----------- | ----------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
 | Late winter | channels dry; springs and shafts only                             | every household clears its stretch of channel; the five-day festival closes the Tellumi year                               | the belt road quiet; in a hard year the Dunhari tribes come over the Descent                                |
-| Spring      | the melt comes down brown and cold; the western watercourses run  | sowing; the Tellumi new year at the equinox; the first Festival of the Promise at Mount Shofar                             | the spring caravans come down the spur to Kethramír; sandstorms on the plateau; the horse-fair at Zargandur |
+| Spring      | the melt comes down brown and cold; the western watercourses run  | sowing; the Tellumi new year at the equinox; the first Festival of the Promise at Mount Burqal                             | the spring caravans come down the spur to Kethramír; sandstorms on the plateau; the horse-fair at Zargandur |
 | Summer      | the western rivers fall; the eastern glacier streams run high     | the dry-year order if the river fails; the midsummer festival draws fifty thousand pilgrims to the mountain                | the Grazian passes open for a few weeks at the end of summer                                                |
 | Autumn      | the rivers at their lowest; the springs and shafts carry the belt | the date harvest, a month long in the great groves; the autumn festival at the mountain; the Hvarn come down to Ushtra-ber | the autumn caravans; the cold winds close the northern and eastern roads; snow shuts Ushtra-ber's valley    |
 | Winter      | little running water but the springs                              | the water-masters reckon the year's hours; snow lies for weeks in the shadows on Diqraqor                                  | the road all but empty                                                                                      |
@@ -135,7 +135,7 @@ In the free oases the economy is the oasis economy it has always been: dates, pa
 Tellumi tradition holds that the first Tellumi came down from the Grazian Mountains in the deep first age and settled the great springs. The old houses hold that they came through [[place-vurdil|Vurdish]], and the houses of the west that they walked down [[place-wstrndscnt|the Western Descent]] ([[lore-comingdown|The Coming Down]]). The seven cities stand in the order of their founding: [[place-oasishirvn|Shirvan]], [[place-ashkarad|Ashkarad]], [[place-zargandur|Zargandur]], [[place-kethramir|Kethramír]], [[place-vahurdash|Vahurdash]], [[place-mehrnagord|Mernagord]] and [[place-ushtraber|Ushtra-ber]]. Their scribes keep the records on baked clay for nearly two thousand years before the Breaking, and hereditary princes rule the cities for most of three thousand. Vahurdash is given back to the desert by a drought in the deep past and is resettled beside the stones of Old Vahurdash within the last generation.
 
 - **About 235 AF.** [[lore-hndrdbnnrs|The Storm of the Hundred Banners]] goes round the Western Descent into Vedyara and Dunhara. The Tellumel is largely spared, because the storm-chief respects the Kingdom of Amradad's missions to its cities.
-- **In the years before the Breaking.** The Atarzád come off the stone uplands past Mount Shofar. In the Tellumi account the cities receive them as guests and settle them on marginal land at the edge of the belt.
+- **In the years before the Breaking.** The Atarzád come off the stone uplands past Mount Burqal. In the Tellumi account the cities receive them as guests and settle them on marginal land at the edge of the belt; the tribes recite the nine years they spend there as a bondage of debt for the princes' water.
 - **About 539 to 550 AF.** The war the Tellumi call Turem, the Breaking, and the Atarzád call the War of the Twelve Years ([[lore-turembrkng|The Breaking]]). The cities send to Amradad for help in its first years, and no host comes, because the Kingdom is occupied with a disputed succession. Zargandur falls in the second year ([[lore-zargandfall|The Fall of Zargandur]]), Ashkarad in the fifth, Kethramír in the eighth and Shirvan in the eleventh. Most of the Great Temple's archive burns with Shirvan.
 - **About 540 to 549 AF.** The princely houses of the four fallen cities go into exile in the Kingdom of Amradad, one by one, and are received as guests of the throne ([[lore-exilecoming|The Exile Houses Come to Amradad]]).
 - **About 580 AF.** The High Shekhul of Ahurdaen takes up the convening of the exile Council.
@@ -146,7 +146,7 @@ Mernagord and Ushtra-ber stay under their own princes. In the generations after 
 
 - **The new channel.** An Atarzád settler family has cut a channel past the last of Mernagord's terraces, and a Tellumi village now drinks from it. The prince wants the tablets that show which water the village drank before; the tribe that holds Shirvan wants the village. Both will pay a party that can find the tablets first.
 - **The short melt.** The river at Zargandur has come down thin, and the dry-year order cuts the Tellumi plots. A water-master's apprentice offers a party good money to stand at a weir on the night the second ledger says it opens.
-- **The pilgrim string.** An Atarzád family from Shirvan needs escort to Mount Shofar for midsummer, and the upland tribes have been taking stragglers off the pilgrim tracks.
+- **The pilgrim string.** An Atarzád family from Shirvan needs escort to Mount Burqal for midsummer, and the upland tribes have been taking stragglers off the pilgrim tracks.
 - **The last valley.** A caravan for Tantsou has reached Ushtra-ber in late autumn, and its master wants to go on before the snow. The guide he has hired has a feud in the Hvarn villages above the valley.
 
 ## See Also {#see-also}
@@ -172,7 +172,7 @@ Mernagord and Ushtra-ber stay under their own princes. In the generations after 
 [[place-oasishirvn|Oasis of Shirvan]], [[place-ashkarad|Ashkarad]], [[place-zargandur|Zargandur]], [[place-kethramir|Kethramír]]
 : The four great cities
 
-[[place-beitshofar|Beit-Shofár]]
+[[place-toqelez|Toqelez]]
 : Seat of the Council of the Twelve
 
 [[place-henhulpedin|Henhutpedin]]

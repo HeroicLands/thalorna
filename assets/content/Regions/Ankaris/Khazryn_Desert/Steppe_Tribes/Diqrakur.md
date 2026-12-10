@@ -51,7 +51,7 @@ data:
 sohl: {system: {commonSkills: [sowideslng]}}
 ---
 
-The **Diqrakur**, "the stone people", are a [[lore-sowidesclt|Sovidur]] tribe of the southern [[place-dkrqrrgn|Diqraqor]], in the [[place-khzryndsrtrgn|Khazrin]], on the plateau's southern slopes where the [[affiliation-tribestrzd|Atarzád]] herds come up from round [[place-mountshofar|Mount Shofar]]. For every enemy a Diqrakur man kills, the tribe raises a standing stone, and a man is read by his row. Their feud with the Atarzád is the most active on the plateau, and it lengthens the rows every year.
+The **Diqrakur**, "the stone people", are a [[lore-sowidesclt|Sovidur]] tribe of the southern [[place-dkrqrrgn|Diqraqor]], in the [[place-khzryndsrtrgn|Khazrin]], on the plateau's southern slopes where the [[affiliation-tribestrzd|Atarzád]] herds come up from round [[place-mountburqal|Mount Burqal]]. For every enemy a Diqrakur man kills, the tribe raises a standing stone, and a man is read by his row. Their feud with the Atarzád is the most active on the plateau, and it lengthens the rows every year.
 
 ## The Range
 
@@ -69,7 +69,7 @@ The dovaq is [[being-atazyaqnardqrkr|Atazyaqnar Diqrakur]], "great dusk", a man 
 
 ## Feuds
 
-Since the Atarzád took four of the Tellumi cities and their flocks came up onto the plateau's southern slopes, the Diqrakur have fought them over the grazing, and the line between the two runs along wells. The Burqalod herds on the highland round Mount Shofar are the nearest, and most of the stones raised since then answer for Burqalod dead.
+Since the Atarzád took four of the Tellumi cities and their flocks came up onto the plateau's southern slopes, the Diqrakur have fought them over the grazing, and the line between the two runs along wells. The Burqalod herds on the highland round Mount Burqal are the nearest, and most of the stones raised since then answer for Burqalod dead.
 
 To the north the Diqrakur raid the client families of the [[affiliation-qdrrtrb|Qodirur]], whose ring the Diqrakur call a pen, and a Qodirur killed in that feud is a stone like any other.
 
@@ -77,7 +77,7 @@ To the north the Diqrakur raid the client families of the [[affiliation-qdrrtrb|
 
 A dovaq of the northern steppe is gathering tribes by victory and by marriage, and the Diqrakur think of one thing: a host strong enough to clear the Atarzád off the plateau's slopes. Atazyaqnar has sent riders north to say so. The elders are less sure. A union has no law but the orghun's word, and a man who can forbid a feud can forbid the rows.
 
-The Atarzád have heard of the gathering too, and [[affiliation-cncltwelve|the Council of the Twelve]] at [[place-beitshofar|Beit-Shofár]] is weighing whether to acclaim a war-leader against the steppe. The Diqrakur expect every raid of theirs on the slopes to be counted there as a raid by the union, and they do not mind it.
+The Atarzád have heard of the gathering too, and [[affiliation-cncltwelve|the Council of the Twelve]] at [[place-toqelez|Toqelez]] is weighing whether to acclaim a war-leader against the steppe. The Diqrakur expect every raid of theirs on the slopes to be counted there as a raid by the union, and they do not mind it.
 
 ## Where They Come From {#history}
 
@@ -102,5 +102,5 @@ The oldest rows at Khamaq are worn round and lean, and the stone-setter names th
 [[affiliation-qdrrtrb|Qodirur]]
 : the ring tribe to the north
 
-[[place-mountshofar|Mount Shofar]]
+[[place-mountburqal|Mount Burqal]]
 : the holy peak at the plateau's southern edge

@@ -143,6 +143,8 @@ data:
       meaning: "an Atárzadi name, built from Atárzadi stems"
       language: skill-atarzadilng
     - {tag: faith, meaning: a name built on a word of the Ashaian faith}
+    - tag: gloss
+      meaning: a glossed name or epithet; any in-world word it quotes is registered too
     - {tag: translation, meaning: a name given in the language of these pages}
   scope:
     folders: [khazryndesert, ankariskhazryndesert]
@@ -263,7 +265,7 @@ data:
     - form: ghizolukhem
       class: name
       field: Derived words
-      gloss: "the council of the twelve: the Council of the Twelve at Beit-Shofár"
+      gloss: "the council of the twelve: the Council of the Twelve at Toqelez"
       built: [ghizol, lukhem]
     - form: zhoqarod
       class: name
@@ -319,7 +321,7 @@ data:
     - form: burqalod
       class: name
       field: Derived words
-      gloss: "a tribe: the sons of the mountain; the keeper-tribe of Mount Shofar; `Khorshad` is retired"
+      gloss: "a tribe: the sons of the mountain; the keeper-tribe of Mount Burqal; `Khorshad` is retired"
       built: [burqal, -od]
     - form: tozhirod
       class: name
@@ -364,12 +366,12 @@ data:
     - form: ebozor
       class: name
       field: Derived words
-      gloss: "a man's name: father; the patriarch of the twelve tribes; `Atarpat` is retired"
+      gloss: "a man's name: father; `Atarpat` is retired"
       built: [eboz, -or]
     - form: yotekhor
       class: name
       field: Derived words
-      gloss: "a man's name: covenant; the prophet of the Exodus; `Mushara` is retired"
+      gloss: "a man's name: covenant; the prophet of the Promise; `Mushara` is retired"
       built: [yotekh, -or]
     - form: nozhikor
       class: name
@@ -4608,10 +4610,25 @@ data:
       gloss: "the holding of the date palms"
     - {name: leqoshez, tongue: atarzadi, built: [leqosh, -ez], gloss: "the holding of gardens"}
     - {name: kelumez, tongue: atarzadi, built: [kelum, -ez], gloss: "the holding of sheep"}
+    - name: burqal
+      tongue: atarzadi
+      built: [burqal]
+      gloss: "the mountain: Mount Burqal, the mountain of the Promise"
+    - {name: Mount Burqal, tongue: gloss, built: [burqal]}
+    - name: toqelez
+      tongue: atarzadi
+      built: [toqel, -ez]
+      gloss: "the holding of the keeper: the priestly seat at the foot of Mount Burqal"
   retired:
     - {form: Teqemod, instead: Ozhmarod, why: too like Teghumod to tell apart at the table}
     - {form: teqemod, instead: ozhmarod, why: too like teghumod to tell apart at the table}
     - {form: Khazryn, instead: Khazrin, why: respelled to Pronouncing Thalorna}
+    - form: Shofar
+      instead: Burqal
+      why: an Earth word; the mountain takes the tribes' own word for mountain
+    - form: Beit-Shofár
+      instead: Toqelez
+      why: Earth words; the seat is named for the Keeper it holds
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

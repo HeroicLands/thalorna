@@ -2,7 +2,7 @@
 shortcode: shirvanlamp
 name: {full: The Lineage Lamp of Shirvan, en: [The Lamp of Shirvan]}
 type: miscgear
-description: "The lamp of the great fire-temple of Ataros at Shirvan, the first entry in its fire-lineage, which the temple's Shekhul carries up Mount Shofar to be relit at the Unconsuming Flame every festival; Valsuma has carried it for twenty-six years and is too frail to carry it again."
+description: "The lamp of the great fire-temple of Ataros at Shirvan, the first entry in its fire-lineage, which the temple's Shekhul carries up Mount Burqal to be relit at the Unconsuming Flame every festival; Valsuma has carried it for twenty-six years and is too frail to carry it again."
 tags: [artifact, khazryn]
 data:
   kind: miscgear
@@ -15,7 +15,7 @@ sohl: {system: {weightBase: 2, valueBase: 0, qualityBase: 0, durabilityBase: 15}
 
 ## Overview {#overview}
 
-The lineage lamp is the lamp of the great fire-temple of [[affiliation-ataros|Ataros]] at the [[place-oasishirvn|Oasis of Shirvan]], whose offering flame burns at the foot of the [[place-vurinkarvem|Vurinkarvem]] cliff. It is a lamp of dark bronze with a closed cover, made to carry a flame down a mountain stair in wind. Every festival the temple's Shekhul carries it up [[place-mountshofar|Mount Shofar]] and brings it down relit at the [[place-unconsflame|Unconsuming Flame]].
+The lineage lamp is the lamp of the great fire-temple of [[affiliation-ataros|Ataros]] at the [[place-oasishirvn|Oasis of Shirvan]], whose offering flame burns at the foot of the [[place-vurinkarvem|Vurinkarvem]] cliff. It is a lamp of dark bronze with a closed cover, made to carry a flame down a mountain stair in wind. Every festival the temple's Shekhul carries it up [[place-mountburqal|Mount Burqal]] and brings it down relit at the [[place-unconsflame|Unconsuming Flame]].
 
 ## Who Holds It {#who-holds-it}
 
@@ -37,7 +37,7 @@ It carries the temple's flame to the mountain and back, and with it the temple's
 
 ## Hooks {#hooks}
 
-- Valsuma asks a party of pilgrims to escort the priest who carries the lamp up Mount Shofar in her place, because the senior priests disagree about who that should be ([[being-valsuma|Valsuma]]).
+- Valsuma asks a party of pilgrims to escort the priest who carries the lamp up Mount Burqal in her place, because the senior priests disagree about who that should be ([[being-valsuma|Valsuma]]).
 - A priest who lost the carrying pays a party to see that the lamp comes down the stair unlit, so that the festival shames the one who carried it.
 
 :::secret {title="What is under the foot"}

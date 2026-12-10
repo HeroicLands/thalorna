@@ -43,7 +43,7 @@ Dokhimor Ozhmarod is a man of 64 who stands 5'10" tall and is lean, with olive, 
 
 **Reciter of the Covenant of the Council of the Twelve.**
 
-Dokhimor Ozhmarod is the senior priest of the [Ozhmarod]{.name data-type="affiliation/polity"}, the strictest of the twelve tribes, a Shekhul of the [[affiliation-ataros|Faith of Ataros]] at [[place-oasishirvn|Shirvan]], and his tribe's priest at the [[affiliation-cncltwelve|Council of the Twelve]]. He holds the Council's office of Reciter of the Covenant. At the renewal that closes each session at [[place-beitshofar|Beit-Shofár]] he recites the Covenant in full, and corrects any Rezhul who falters in his part of it.
+Dokhimor Ozhmarod is the senior priest of the [Ozhmarod]{.name data-type="affiliation/polity"}, the strictest of the twelve tribes, a Shekhul of the [[affiliation-ataros|Faith of Ataros]] at [[place-oasishirvn|Shirvan]], and his tribe's priest at the [[affiliation-cncltwelve|Council of the Twelve]]. He holds the Council's office of Reciter of the Covenant. At the renewal that closes each session at [[place-toqelez|Toqelez]] he recites the Covenant in full, and corrects any Rezhul who falters in his part of it.
 
 ## Background
 

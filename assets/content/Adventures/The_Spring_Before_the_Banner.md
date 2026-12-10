@@ -23,7 +23,7 @@ data:
     - zargandur
     - caldar
     - kethramir
-    - beitshofar
+    - toqelez
     - qisomrktcmp
   cast:
     - llmnblnn
@@ -74,7 +74,7 @@ Every spring the caravan masters in the Caravansary Quarter of [[place-qudumel2|
 
 **The cliff.** At the western end of the [[place-vurinkarvem|Vurinkarvem]] cliff over Shirvan the quarrymen cut back into the stone and opened a chamber that had been walled up. They bricked it up again and ask a price to open it. The cliff is Ozhmarod ground.
 
-**The banner.** The union is the fuse under all of it. Caravans whose tolls the Atarzád live on come down from the steppe, the uplands round [[place-mountshofar|Mount Shofar]] lie open to its raiders, and Mernagord's salt goes out by roads a union could close. Beyond the belt a caravan master buys passage tribe by tribe, and a union on the steppe would set the price of every stretch.
+**The banner.** The union is the fuse under all of it. Caravans whose tolls the Atarzád live on come down from the steppe, the uplands round [[place-mountburqal|Mount Burqal]] lie open to its raiders, and Mernagord's salt goes out by roads a union could close. Beyond the belt a caravan master buys passage tribe by tribe, and a union on the steppe would set the price of every stretch.
 
 The stakes are the spring's trade between the strait and the interior, the peace of four cities two peoples claim, and whether the steppe rises with the road already promised to it.
 
@@ -120,7 +120,7 @@ The stakes are the spring's trade between the strait and the interior, the peace
 : An old man holding a three-well tribe together at the last halt before [[place-qisomrktcmp|Qiiso]], weighing the Jobizur's protection against his tribe's independence.
 
 The bodies
-: The Council of the Twelve at [[place-beitshofar|Beit-Shofár]], where [Khemozor of Zhoqarod]{.name data-type="being/npc"} is the name the tents speak most for Zhudek; the Council of the Princes and the exile courts of Amradad; the Teghumod at Ashkarad's gates, the Ozhmarod at Shirvan and the [Tozhirod]{.name data-type="affiliation"} at Kethramír; Kethramír's guides' company, whose word closes the road to a cheat; the [[affiliation-gldbrdpshnr|Guild Board of Pashinar]] and its Warden of the Weights; and Aqeshat's followers in every held city.
+: The Council of the Twelve at [[place-toqelez|Toqelez]], where [Khemozor of Zhoqarod]{.name data-type="being/npc"} is the name the tents speak most for Zhudek; the Council of the Princes and the exile courts of Amradad; the Teghumod at Ashkarad's gates, the Ozhmarod at Shirvan and the [Tozhirod]{.name data-type="affiliation"} at Kethramír; Kethramír's guides' company, whose word closes the road to a cheat; the [[affiliation-gldbrdpshnr|Guild Board of Pashinar]] and its Warden of the Weights; and Aqeshat's followers in every held city.
 
 ## The Arcs
 
@@ -129,7 +129,7 @@ The frame follows the road east and points beyond its end, each arc turning one 
 1. **The strait.** The caravan makes up in Kudumel and Pashinar, where its road meets the frames of Midhalión. [[scenario-mnthbfrrvw|The Month Before the Review]] runs the Confederation's month of reckoning on the same islands, and [[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]] the empire's season across the water. Kudumel's cheap goods and Pashinar's Forgetting decide which masters sail with credit.
 2. **The western gate.** At Mernagord the caravan meets Sunhema Karvemun's ambitions and Hemvanai's silence, and [[scenario-roadroundwall|The Road Round the Wall]] runs the march road the Descent opens onto, the one way a steppe host has taken into Vedyara.
 3. **The held cities.** The belt road runs through the cities the Atarzád hold, and past their strangest ground. [[scenario-drywellshirvn|The Well That Reads]]{.show} lies under the Vurinkarvem cliff, [[scenario-glassprincetbl|Twelve at the Glass Table]]{.show} and [[scenario-emptytowerdead|The Bearers of the Dark Moon]]{.show} near Ashkarad, and [[scenario-trenchprinces|Masks in the Dry Wash]]{.show} outside Zargandur. Off the road on the dry rim, [[scenario-knockvelkun|The Voice at the Barred Gate]]{.show} waits at [[place-vahurdash|Vahurdash]].
-4. **Kethramír and the mountain.** At the end of the road the spring caravans fill the yards, the guides' company rules on a cheat, and Kenbeshai's temple feeds more of the Tellumi quarter than the magistrate would like. The pilgrim track climbs from Kethramír to Beit-Shofár in three days, where the Council of the Twelve sits on the Prophet and the steppe.
+4. **Kethramír and the mountain.** At the end of the road the spring caravans fill the yards, the guides' company rules on a cheat, and Kenbeshai's temple feeds more of the Tellumi quarter than the magistrate would like. The pilgrim track climbs from Kethramír to Toqelez in three days, where the Council of the Twelve sits on the Prophet and the steppe.
 5. **Up the spur.** The spur leaves Kethramír for Qiiso, about twenty days across [[place-dkrqrrgn|Diqraqor]], past the empty walls of [[place-qimod|Qiimod]], where the last union came down in the week of the autumn market. Beyond Qiiso the main road runs west to [[place-longdry|the Long Dry]], where [[scenario-weightwell|The Weight upon the Well]]{.show} waits off the track, and [[scenario-wludwtchmn|The Watchman beneath Vulud]]{.show} lies in the sands.
 
 The arcs run in the road's order or out of it, and each moves the choosing whether or not the party finishes it. A party that carries one answer up the road carries it past everyone else who has been asked.
@@ -173,7 +173,7 @@ The arcs run in the road's order or out of it, and each moves the choosing wheth
 [[place-ashkarad|Ashkarad]] · [[place-zargandur|Zargandur]]
 : The merchant-tribe's gates and the war-city: _The loan_, _The reclamation plan_ and _The horse-fair_.
 
-[[place-kethramir|Kethramír]] · [[place-beitshofar|Beit-Shofár]]
+[[place-kethramir|Kethramír]] · [[place-toqelez|Toqelez]]
 : The end of the road and the mountain above it: _The book_, _The cheat_, _The spur_, _The wells_, _Honored or repudiated_ and _Counting banners_.
 
 ## See Also

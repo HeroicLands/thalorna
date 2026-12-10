@@ -21,7 +21,7 @@ The tombs are the burial ground of the rulers of [[lore-basinbldrs|the Basin Bui
 
 ## Layers {#history}
 
-The tombs belong to [[lore-basinbldrs|the Basin Builders]], who farmed the lake shore from before 2600 BF until the water failed around 1700 BF and carried their rulers up into the highlands to be buried. The [[affiliation-tribestrzd|Atarzád]] came down off the Diqraqor in the last leg of their Exodus, and their herds now graze the range's southern edge; they hold the ravines unclean.
+The tombs belong to [[lore-basinbldrs|the Basin Builders]], who farmed the lake shore from before 2600 BF until the water failed around 1700 BF and carried their rulers up into the highlands to be buried. The [[affiliation-tribestrzd|Atarzád]] came down off the Diqraqor in the last leg of their road, and their herds now graze the range's southern edge; they hold the ravines unclean.
 
 ## What the People Believe
 

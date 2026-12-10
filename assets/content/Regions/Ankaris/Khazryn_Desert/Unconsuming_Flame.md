@@ -3,27 +3,27 @@ shortcode: unconsflame
 name: {full: Unconsuming Flame}
 type: place
 subType: site
-description: "The flame that burns on bare stone high on the southern face of Mount Shofar, with no hearth, no fuel and no ash, kept by the Toqel and the first holy site of the Atarzád."
+description: "The flame that burns on bare stone high on the southern face of Mount Burqal, with no hearth, no fuel and no ash, kept by the Toqel and the first holy site of the Atarzád."
 tags: [sacred, pilgrimage]
 data:
   demonym: null
   lore: []
-  parents: [mountshofar]
+  parents: [mountburqal]
   population: {actual: 0}
   packFolder: khazryndesert
 ---
 
-The stair from Beit-Shofár ends on a shelf of black stone high on the southern face of [[place-mountshofar|Mount Shofar]], and the Flame stands in the middle of it. It is about the height of a kneeling man, pale yellow at the root and clear at the tip, and it comes straight out of the bare rock: no hearth, no wood, no oil, and no crack in the stone beneath it. It makes no sound. The wind bends it and lets it go. A pilgrim who reaches the top of the stair at dawn sees it before seeing anything else on the shelf, and most kneel there, at the last step, before going any nearer.
+The stair from Toqelez ends on a shelf of black stone high on the southern face of [[place-mountburqal|Mount Burqal]], and the Flame stands in the middle of it. It is about the height of a kneeling man, pale yellow at the root and clear at the tip, and it comes straight out of the bare rock: no hearth, no wood, no oil, and no crack in the stone beneath it. It makes no sound. The wind bends it and lets it go. A pilgrim who reaches the top of the stair at dawn sees it before seeing anything else on the shelf, and most kneel there, at the last step, before going any nearer.
 
 ## Overview {#overview}
 
-The **Unconsuming Flame** is the first holy site of the [[affiliation-tribestrzd|Atarzád]]. In their teaching it is the flame in which [[lore-atarosdty|Ataros]] revealed himself to the prophet [Yotekhor]{.name data-type="being/npc"} and gave him the [Promise of the Tellumel]{.name data-type="lore"}, burning in the open air on bare stone for three days and nights without fuel and without diminishing, and it still burns. Below it on the slope stands the tomb of Yotekhor, the second holy site, and at the mountain's foot lies the priestly seat of [[place-beitshofar|Beit-Shofár]].
+The **Unconsuming Flame** is the first holy site of the [[affiliation-tribestrzd|Atarzád]]. In their teaching it is the flame in which [[lore-atarosdty|Ataros]] revealed himself to the prophet [Yotekhor]{.name data-type="being/npc"} and gave him the [Promise of the Tellumel]{.name data-type="lore"}, burning in the open air on bare stone for three days and nights without fuel and without diminishing, and it still burns. Below it on the slope stands the tomb of Yotekhor, the second holy site, and at the mountain's foot lies the priestly seat of [[place-toqelez|Toqelez]].
 
 The Flame is kept by the Toqel, the Keeper of the Unconsuming Flame and the senior religious authority of the tribes, who is always a [Burqalod]{.name data-type="affiliation"}, always elderly, and raised only when the previous Toqel dies. The present Toqel is [[being-sighotornozh|Sighotor son of Nozhikor]]{.name}, about eighty winters old.
 
 ## Layers {#history}
 
-The Atarzád date the Flame from the Promise. At the end of their Exodus their forebears came down off the Diqraqor past Mount Shofar, and here, in their account, Ataros revealed himself to Yotekhor in a flame that burned three days and nights on bare stone. Yotekhor died on the slope below without entering the belt, and his tomb stands there. Under his successor, the Zhudek [Nozhikor]{.name data-type="being/npc"}, the tribes took four Tellumi cities in the War of the Twelve Years, about 539 to 550 AF, and the fire-temple of each city records as its first flame a lamp carried down from the shelf.
+The Atarzád date the Flame from the Promise. At the end of the Wandering their forebears came down off the Diqraqor past the mountain and were settled as guests on the dry edge of the belt below it. In their account Yotekhor, who kept the princes' flocks on the uplands, saw the light on the mountain at night and climbed to it, and Ataros revealed himself to him in a flame that burned three days and nights on bare stone. Yotekhor died on the slope below before the tribes rose, and his tomb stands there. Under his successor, the Zhudek [Nozhikor]{.name data-type="being/npc"}, the tribes took four Tellumi cities in the War of the Twelve Years, about 539 to 550 AF, and the fire-temple of each city records as its first flame a lamp carried down from the shelf.
 
 ## The Shelf
 
@@ -71,10 +71,10 @@ The keepers sit their turns of four as they always have, and the Toqel who reads
 
 ## See Also {#see-also}
 
-[[place-mountshofar|Mount Shofar]]
+[[place-mountburqal|Mount Burqal]]
 : the mountain it burns on
 
-[[place-beitshofar|Beit-Shofár]]
+[[place-toqelez|Toqelez]]
 : the priestly seat at the mountain's foot
 
 [[affiliation-ataros|Faith of Ataros]]
