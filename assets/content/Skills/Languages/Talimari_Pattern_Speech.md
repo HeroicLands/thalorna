@@ -11,6 +11,19 @@ data:
   icon: icon-speaking
   templatePriority: null
   packFolder: language
+  scope: {addresses: [skill-talimarilng, lore-flktalimari, lore-talimariclt, doc-talimariadvguide]}
+  tongues:
+    - {tag: exonym, meaning: "a name another people gives, its tongue not stated"}
+    - {tag: translation, meaning: a name given in the language of these pages}
+  register:
+    - {name: Talimari, tongue: exonym}
+    - {name: Fureleni, tongue: exonym}
+    - {name: Talimari Folk, tongue: translation}
+    - {name: The Sea's Crew, tongue: translation}
+    - {name: Talimari Pattern-Speech, tongue: translation}
+    - {name: Pattern-Speech, tongue: translation}
+    - {name: Movement-Speech, tongue: translation}
+    - {name: Talimari Adventurer's Guide, tongue: translation}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"
@@ -57,6 +70,37 @@ The Talimari write no words. They mark hide, shell, wood and stone with their ow
 ## Names {#names}
 
 A band names itself with a pattern that no other band uses, and a Talimari names itself with a shorter one inside it. No such name can be said aloud. On the quays a Talimari who deals with humans takes a trade name in [[skill-valtarlng|Valtari]], built from a word of the quay and a name ending. The name Talimari is itself Valtari, the sea's crew, and the Talimari have no name for themselves as a whole.
+
+## Scope {#scope}
+
+The register below holds every name of the Talimari notes. A note is in the register when one of these values names it:
+
+```sql
+SELECT CASE kind WHEN 'addresses' THEN 'address' END AS "Kind",
+       string_agg('`' || CASE WHEN kind IN ('addresses', 'skip') THEN regexp_replace(value, '^thalorna-note-', '') WHEN kind IN ('paths', 'types') THEN value ELSE regexp_replace(value, '^thalorna-(?:note-[a-z]+-|none-folder-)', '') END || '`', ' ') AS "Value"
+FROM scope WHERE language = 'thalorna-note-skill-talimarilng'
+GROUP BY kind ORDER BY CASE kind WHEN 'addresses' THEN 0 END
+```
+
+## Attested names {#attested-names}
+
+Every name the setting gives the Talimari and their speech, with the note where it is met. All of them are names other peoples give, or names in the reader's tongue, because no Talimari name can be said aloud.
+
+### Tongues
+
+```sql
+SELECT '`' || tag || '`' AS "Tongue", meaning AS "Meaning"
+FROM tongues WHERE language = 'thalorna-note-skill-talimarilng' ORDER BY position
+```
+
+### Names
+
+```sql
+SELECT '**' || name || '**' AS "Name",
+       coalesce(array_to_string(list_transform(list_sort(list_distinct(list_transform(notes, n -> split_part(n, '#', 1)))), n -> '[[' || n || '|' || name || ']]'), ', '), '—') AS "Notes",
+       '`' || tongue || '`' AS "Tongue"
+FROM register WHERE language = 'thalorna-note-skill-talimarilng' ORDER BY position
+```
 
 ## See Also {#see-also}
 

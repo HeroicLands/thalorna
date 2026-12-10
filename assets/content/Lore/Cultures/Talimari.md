@@ -100,7 +100,7 @@ Trade with humans happens at the waterline: on the wet steps of a quay, in a tid
 
 ## Courtesies {#courtesies}
 
-A band greets a guest at the waterline with the welcome of the water, a wash of color down the whole body ending in two white flickers at the tips of the long arms, which says that the water is shared while the guest is in it. A human answers by laying a hand flat on the water until the greeting ends; [[skill-talimarilng#greetings|Talimari Pattern-Speech]] gives the form.
+Most bands of the Vilérian Sea greet a guest at the waterline with the welcome of the water, a wash of color down the whole body ending in two white flickers at the tips of the long arms, which says that the water is shared while the guest is in it. A human answers by laying a hand flat on the water until the greeting ends; [[skill-talimarilng#greetings|Talimari Pattern-Speech]] gives the form.
 
 What gives offense to a band is plain once known, and a stranger gives it without knowing.
 

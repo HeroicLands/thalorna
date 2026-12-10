@@ -18,7 +18,7 @@ The Venaria Sea lies on the pilgrim road of the astrologers of [[place-aukhelath
 
 ## The Talimari
 
-Bands of the [[lore-flktalimari|Talimari]] work the shores of the Venaria Sea, and a pilgrim ship crossing it may see one of them at the edge of a shoal, or hire a Talimari pilot where a harbor keeps them.
+Bands of the [[lore-flktalimari|Talimari]] work the shores of the Venaria Sea and its shoals.
 
 ## See Also {#see-also}
 
