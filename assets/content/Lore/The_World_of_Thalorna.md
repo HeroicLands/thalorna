@@ -66,6 +66,10 @@ The [[lore-flkkhazar|Khazari]]. The Deep Folk. The Stone-Wrights. A nearly blind
 
 In the deepest past, the Senali and the Khazari lived and worked together under some form of shared accord—what fragmentary traditions call [[lore-oldcompact|the Old Compact]]. This cooperation produced wonders that neither race could have achieved alone. But something shattered the Compact in an age before human memory, and the two elder races separated completely. They do not speak to each other. They do not trade. Neither will discuss the breach with humans. Whatever happened, it has not been forgiven across thousands of years of silence.
 
+### The Talimari
+
+The [[lore-flktalimari|Talimari]] are the people of the water: many-armed, boneless and voiceless, about seven feet long, speaking with color and pattern on the skin and hiding with the same skin against stone, weed and mud. They live in small bands of a few families that follow their fish, seals and shellfish through the seas, the rivers and the lakes along routes they hold against humans and against one another. Lake bands and ocean bands are one kind, because every Talimari is born in brackish water, where a river meets the sea, and the mother dies when her brood hatches. Human ports stand on exactly those river mouths. The Talimari cannot use fire, so every knife, hook and pot they own came from the land, and they pay for it in pearls, the deep catch and pilotage. Where they came from, no account says. The [[doc-talimariadvguide|Talimari Adventurer's Guide]] introduces them.
+
 ## Pantheons
 
 ```sql
@@ -119,4 +123,5 @@ ORDER BY name.full COLLATE NOCASE
 - [[place-arnscntnnt|Aurionis Continent]]
 - [[place-isrncntnnt|Iseron Continent]]
 - [[place-klhrcntnnt|Kalihara Continent]]
+- [[lore-flktalimari|Talimari Folk]]
 - [[place-xerathia|Zerathia]]

@@ -37,6 +37,8 @@ The Aldorathi shore lives off the lake as much as off the land. Its hamlets fish
 
 The western shore uses it less. The free steadings of the Highlands water cattle and horses there, and the reed-cutters of [[place-koldmere|Koldmir]] work the bays at the northern end.
 
+A band of the [[lore-flktalimari|Talimari]] uses it most of all. It follows the char and the eels round the lake through the year, from the reed-beds of the northern bays to the deep water under the western shore, and trades eels and the lake's freshwater pearls for hooks and needles at the slates of the eastern hamlets. Each spring it goes down the gray river past the mills of the Aldorveil to the tidal reach below [[place-greywater|Greiwater]], where its children are born, and comes back up with the yearlings in the summer.
+
 Both shores keep the lake's observances. A household that has something to ask leaves bread or a coin at the water's margin at dusk, and the [[affiliation-kngdmldrth|Aldorathi]] court seers read the mists from the shore below Dùnmir castle, as the kings' seers have since before the court came to the city.
 
 ## Dangers {#dangers}
@@ -60,6 +62,9 @@ On the kingdom's shore above Dùnmir the manors watch by night since the Durrask
 At Dùnmir the court waits on the mists. King [[being-aldrikdrthng|Aldrik Drething]] has asked the council of barons to accept his son as king-to-be, and both the king and the barons who oppose him have asked [[being-elfrunthrnl|Elfrun Thornli]], the First Seer, what the lake shows of it. She has read the mists three times since the autumn and has given no reading to either side. The advisor that [[affiliation-ordoarcanis|the Order]] keeps at the court has asked to stand on the shore with her when she reads again, and she has refused him.
 
 ## See Also {#see-also}
+
+[[lore-flktalimari|Talimari Folk]]
+: the people of the water, whose lake band keeps the lake
 
 [[place-cntrlhghlnds|The Central Highlands]]
 : the upland the lake lies in

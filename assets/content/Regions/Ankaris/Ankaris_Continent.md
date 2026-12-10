@@ -46,6 +46,8 @@ Two non-human peoples hold substantial territory. The [[lore-grukarfolk|Grukar]]
 
 The Elder Races—the [[lore-flksenali|Senali]] who arrived about 7500 BF and the [[lore-flkkhazar|Khazari]] who followed about 5300 BF—are vanishingly rare on Ankaris as everywhere else. Fewer than one in ten thousand Ankarians has ever seen a Senali or Khazari; most doubt they exist at all. Where they do persist, they do so in remote enclaves: Senalian communities in the oldest forests of [[place-elavendre|Élavendre]] and in the imperial court of Tantsou, Khazari holds in the high faces of the eastern ranges.
 
+The [[lore-flktalimari|Talimari]] are not rare at all, only hard to see. Their bands work every coast of Ankaris and its great rivers and lakes, and every one of them was born in a river mouth, where the continent's ports stand. Most Ankarians who live by the water have seen one, a shape in the reeds or a pilot at the wet steps, and most who live inland have heard them taken for a sailor's tale.
+
 Religiously, Ankaris is divided rather than united. The [[affiliation-arldnpnthn|Aureldian Pantheon]] comprises the distinct faiths of the western heartlands and Midhalión. The [[affiliation-asguardian|Asguardian Pantheon]] holds the north. The [[affiliation-ashanpnthn|Ashaian Pantheon]] dominates the central and southern deserts. The [[affiliation-vrnkpnthn|Varnuka Pantheon]] anchors Vedyara. The [[affiliation-tengwouronglei|Celestial Order]] of Tantsou and Jenchai stands entirely apart from the western religious world. Older still, the tradition of [[affiliation-firstgods|the First Gods]] among the [[lore-aelendnppl|Áelendan People]] persists beneath the Aureldian surface in certain corners of the west.
 
 ## History
@@ -95,6 +97,9 @@ ORDER BY name.full COLLATE NOCASE
 ```
 
 ## See Also
+
+[[lore-flktalimari|Talimari Folk]]
+: the people of the water, on every coast
 
 [[place-worldthlrn|The World of Thalorna]]
 : World overview

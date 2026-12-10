@@ -93,6 +93,8 @@ The land shapes the people who work it:
 - The marshes breed fowlers, fishers, papyrus-cutters and reed-boat crews.
 - The port cities breed factors, scribes and customs men, and hold the largest concentration of free artisans in the empire.
 
+The delta has a people the census does not count. The [[lore-flktalimari|Talimari]] work its channels and marshes the year round, and every spring the bands of the southern shore of the Vilérian Sea, of the open sea and of the lower river come in to its brackish lagoons to breed, in the largest of their gatherings on that shore. The marsh villages trade with them at the waterline, the ports hire their pilots, and the Dike-Wardens who cut and clear the channels deal with them whether the Halzi'a know it or not. In a year of short flood the salt reaches farther up the channels, and the bands move their nurseries upstream into ground the villages fish.
+
 The Delta worships [[lore-thubaidty|Thuba'i]], god of prosperity, abundance and pleasure, with a fervor that scandalizes nobody. The Delta is rich and intends to enjoy it.
 
 ## Economy
@@ -149,6 +151,9 @@ The Delta Selatu use the [[lore-aukhlthcrncy|Au'Khelathu currency]] of temple-at
 The delta's recorded events are told in the histories of [[affiliation-selatchathu#history|Chathu]] and [[affiliation-selatkhelaga#history|Khelaga]]. Khelaga, [[affiliation-selatgaulegr#history|Gau-Legiru]], [[affiliation-selatgezazab#history|Gezazabu]] and [[affiliation-selatizetge#history|Izet-Ge]] are four of the fourteen selatu whose standards the victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] counts ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]).
 
 ## See Also {#see-also}
+
+[[lore-flktalimari|Talimari Folk]]
+: the people of the water, whose great southern gathering is in the delta
 
 [[affiliation-empireakhlth|Empire of Au'Khelathu]]
 : the empire

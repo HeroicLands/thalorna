@@ -37,11 +37,16 @@ It is also, inevitably, the way [[lore-southrnfleets|the Nordheim raids]] came t
 Provénzia's memory of the sea is colored accordingly. The
 [[place-bldfldyharvalen|Blood-field of Yarvalen]] is not far inland.
 
+## The Talimari
+
+Ocean bands of the [[lore-flktalimari|Talimari]] come into the gulf in spring on their way to the river mouths of the coast, where they breed, and go out to the cold banks for the summer fish. A ship that hires a Talimari pilot at the gulf's harbor comes in through water its master cannot read.
+
 ## Converging Interests {#present}
 
 The gulf is uneasy water this season. Masters coming in from the north report hulls that come out of the morning fog without lights or colors, shadow a merchantman for an hour and are gone, and two vessels have been stopped and searched by crews their masters will not describe. The harbor at Bataren has doubled its fees for a pilot, the insurers in the city have raised their rates, and the Élavendren and Provénzian shipping houses each suspect the other of spreading the stories to frighten trade off. See [[scenario-ghstshpsglfbtrn|The Ghost Ships of the Gulf of Bataren]]{.show}.
 
 ## See Also {#see-also}
 
+- [[lore-flktalimari|Talimari Folk]]
 - [[place-batarencity|Bataren City]] · [[place-provenzrgn|Provénzia Region]]
 - [[scenario-ghstshpsglfbtrn|The Ghost Ships of the Gulf of Bataren]]{.show}

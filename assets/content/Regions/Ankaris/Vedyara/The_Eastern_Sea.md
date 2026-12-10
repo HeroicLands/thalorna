@@ -44,11 +44,18 @@ A ship's crew works outside the order of stations, the rank a Vedyari carries ma
 
 What the deck gives, it gives only afloat. A sailor who takes his pay and stays ashore is what he was before he signed.
 
+## The Talimari
+
+The [[lore-flktalimari|Talimari]] keep this sea in the months it is closed to shipping as well as the months it is open. Their ocean bands follow the shoals out to the banks and back, and the river mouths of the coast hold their nurseries in spring, where the junks and the Jenchai hulls anchor in the same water.
+
 ## Current Situation {#present}
 
 The sea is one road with one sailing window. Tantsou junks, Jenchai hulls, Vedyari coasting ships and the deep-water hulls of [[place-chandrmukha|Chendramukhva]] load, carry and sell inside the same open season, and a master who does not know a river mouth waits for a pilot while the season runs down. Crews sail outside the order of stations, and only for as long as they are signed.
 
 ## See Also {#see-also}
+
+[[lore-flktalimari|Talimari Folk]]
+: the people of the water, who breed in the river mouths of this coast
 
 [[place-vedyarargn|Vedyara Region]]
 : the coast this sea takes

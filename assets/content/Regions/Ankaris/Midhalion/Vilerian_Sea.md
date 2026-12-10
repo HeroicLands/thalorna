@@ -57,6 +57,8 @@ The Vilérian Sea is shared between Ankaris and Zerathia, and no other body of w
 
 The port cities on both shores are polyglot and plural, and in some ways closer to one another than to the interiors of their own regions. A Vilérian sailor and a Khelathi sailor share more of daily life—the superstitions of the sea, the codes of shipboard discipline, and a taste for taverns and brothels that their inland kin disapprove of—than either shares with a landsman of his own nation.
 
+The sea has a people of its own besides. The [[lore-flktalimari|Talimari]], many-armed and voiceless, work its coasts, its islands and its open water in small bands, and every one of them was born in one of its river mouths, where fresh water runs out into the salt. The ports of the sea are built on those same river mouths, so every harbor from [[place-vylarismths|the Mouths]] of the Vilaris to the delta of [[place-zumeleshrvr|the Zumelesh]] stands in a Talimari nursery, and the sailors' own dock-talk gave the Talimari the name the learned use for them. Their pilots bring ships into harbors that keep faith with their bands; their warriors cut the cables of harbors that do not.
+
 ## Maritime Powers
 
 Three major navies contest the sea:
@@ -114,6 +116,9 @@ Around 650 BF the patrician Republic of Viléria began its growth from a city-st
 
 [[place-midhalnrgn|Midhalión Region]]
 : the region the sea holds together
+
+[[lore-flktalimari|Talimari Folk]]
+: the people of the water, born in the river mouths of the sea
 
 [[affiliation-vylarinmpr|Vilérian Empire]]
 : the northern imperial power

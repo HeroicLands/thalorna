@@ -48,11 +48,18 @@ The raids cross it too. Jenchai flotillas, mercenary captains and pirates strike
 
 A trader crosses for the margin, since jade and silver are worth more to the islands than anything the mainland pays for blades and salt. A captain without a berth finds hire on either shore, from a lord who wants a crew or an official who wants a ship that knows the water. A pilgrim crosses to a headland shrine to make an offering to the storm. A Jenchai lord's agent crosses to buy silver, and the empire's agent crosses to buy a captain.
 
+## The Talimari
+
+The strait is [[lore-flktalimari|Talimari]] water too. Its bands follow the shoals through the channel in the seasons the storms allow, breed in the river mouths of both coasts, and hold their own grounds between them. Salvage from the wrecked fleets on the bottom of the strait comes up through Talimari hands, and both coasts buy it.
+
 ## Converging Interests {#present}
 
 The Shuiwojai and Rinjai fleets make the strait pay: tolls and ransoms on its water, and plunder from the mainland coast. [[being-henzoshuiwo|Shuiwojai Henzo]] wants to be named Teng Ja. The coastal magistrates want the raids stopped and their captured officers returned. The court of Tantsou wants the strait cleared of the islands' ships and has no fleet that can do it. The pilots want the crossing left alone. Whoever carries cargo, letters or a hostage across the strait meets each of these interests at both ends of the crossing.
 
 ## See Also {#see-also}
+
+[[lore-flktalimari|Talimari Folk]]
+: the people of the water, who hold the strait's grounds and salvage its wrecks
 
 [[place-tantsouregin|Tantsou Region]]
 : the mainland coast

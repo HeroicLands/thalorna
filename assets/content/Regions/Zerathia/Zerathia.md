@@ -51,6 +51,8 @@ The rainforest and savannah peoples are far more diverse and far less documented
 
 Non-human peoples are extremely rare. Two [[lore-flksenali|Senali]] enclaves stand in the Central Rainforests, [[affiliation-nclvslmrst|Solmeristo]] in the deep interior and [[affiliation-nclvtalvst|Talvesto]] in the eastern forest; the [[lore-flkkhazar|Khazari]] are absent from almost all Zerathian accounts except for a handful of mountain halls in the continent's interior highlands.
 
+The [[lore-flktalimari|Talimari]], the people of the water, are the exception to that rarity. Their bands work Zerathia's coasts and its great rivers, and the delta of [[place-zumeleshrvr|the Zumelesh]], where the river fans into the Vilérian Sea, holds the largest of their spring gatherings on the southern shore.
+
 ## History
 
 Zerathia's recorded history is older than Ankaris's in some respects. The Empire of Au'Khelathu reckons from [[lore-qettelgu|the Qet Telgu]] ("First Occasion"), the mythological unification of its river valley approximately 2,830 years ago—nearly four times as long as [[lore-commoncal|the Vilérian Calendar]]'s 720 years. Neighboring polities including Okharis adopted the Qet Telgu reckoning, and within the northern crescent it remains the standard dating system.
@@ -66,6 +68,9 @@ Zerathia's connection to the wider world runs primarily across the Vilérian Sea
 Beyond the Vilérian Sea, Zerathia's contact with the rest of Thalorna is thin. The western coast touches the open ocean but has no significant seafaring tradition that has produced regular contact with the [[place-kiichchik|Kì'ìch'chik Continent]] or the [[place-klhrcntnnt|Kalihara Continent]]. The eastern coast faces the [[place-sandvsmdr|Sandva-samedra]] and the western shore of [[place-vedyarargn|Vedyara]] a month's sailing beyond it, and no regular traffic crosses that water either; what moves between the two continents goes round by the Khelathi delta. The continent's southern tip is known to be coastline, but beyond that coastline lies speculation rather than geography.
 
 ## See Also
+
+[[lore-flktalimari|Talimari Folk]]
+: the people of the water, on Zerathia's coasts and rivers
 
 [[place-worldthlrn|The World of Thalorna]]
 : World overview
