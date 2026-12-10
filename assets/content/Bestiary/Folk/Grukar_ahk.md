@@ -3,7 +3,7 @@ shortcode: grkrahk
 name: {full: Grukar-ahk}
 type: being
 subType: creature
-description: "A self-fertilizing Grukar spawner, one per tribe, uniquely able to choose the subspecies of each clutch it lays."
+description: "A self-fertilizing Grukar spawner, one per colony, uniquely able to choose the subspecies of each clutch it lays."
 tags: [folk]
 data:
   packFolder: folk
@@ -383,7 +383,7 @@ The last of the guards is down in the passage, and the chamber beyond it is warm
 
 # Dossier {#dossier}
 
-The Grukar-ahk is the spawner of the Grukar, the caste on which every tribe's existence depends. It is self-fertilizing, and every Grukar of its tribe hatched from its eggs. It chooses what each clutch will become, [[being-grukaruk|Grukar-Uk]], [[being-grkrsh|Grukar-Sha]] or [[being-grkrhshk|Grukar-Hushk]], by what it feeds into the eggs as it lays them, and the clutch hatches on the schedule of whatever it was told to become: six weeks for Uk, twelve for Hushk, eighteen for Sha and for Ahk alike. A tribe has one fertile Ahk and three to six infertile ones, its guards and its reserves. The Ahk has no ambition of its own. The welfare and increase of its tribe is its whole purpose, and every cruelty and calculation in a Grukar tribe serves it.
+The Grukar-ahk is the spawner of the Grukar, the caste on which every colony's existence depends. It is self-fertilizing, and every Grukar of its colony hatched from its eggs. It chooses what each clutch will become, [[being-grukaruk|Grukar-Uk]], [[being-grkrsh|Grukar-Sha]] or [[being-grkrhshk|Grukar-Hushk]], by what it feeds into the eggs as it lays them, and the clutch hatches on the schedule of whatever it was told to become: six weeks for Uk, twelve for Hushk, eighteen for Sha and for Ahk alike. A colony has one fertile Ahk and three to six infertile ones, its guards and its reserves. The Ahk has no ambition of its own. The welfare and increase of its colony is its whole purpose, and every cruelty and calculation in a Grukar colony serves it.
 
 The name Grukar-ahk is an old human convention. The [[lore-pelwarpepl|Pelwar]] and the folk before them coined the caste names for the four kinds of Grukar they see, the Ahk among them. Nobody knows whether the Grukar recognize the distinction themselves.
 
@@ -393,15 +393,15 @@ A Grukar-ahk stands about five to five and a half feet tall, shorter than a Hush
 
 ## In the Land
 
-A Grukar tribe is a place with a spawner in it, and the Ahk is the reason the tribe is where it is. It lives in the spawn-chamber at the heart of the nest, in [[place-grkrhlmrgn|Grukarholm]], the eastern [[place-vrystwald|Vristwald]] and [[place-skathwald|Skathwald]], the borderland of [[place-targud|Targud]], and the empty interior of [[place-eilwith|Eilwìth]], and it almost never leaves. Its infertile reserves cannot leave either: they stay barren only while they are near enough to taste the spawner's suppressing scent, which reaches a chamber or two and no more, and one carried beyond it wakes fertile and founds a new tribe. That is how the Grukar spread. They do not migrate; they bud, a faction stealing a reserve and running with it into unclaimed land, and so the nests move outward one theft at a time.
+A Grukar colony is a place with a spawner in it, and the Ahk is the reason the colony is where it is. It lives in the spawn-chamber at the heart of the nest, in [[place-grkrhlmrgn|Grukarholm]], the eastern [[place-vrystwald|Vristwald]] and [[place-skathwald|Skathwald]], the borderland of [[place-targud|Targud]], and the empty interior of [[place-eilwith|Eilwìth]], and it almost never leaves. Its infertile reserves cannot leave either: they stay barren only while they are near enough to taste the spawner's suppressing scent, which reaches a chamber or two and no more, and one carried beyond it wakes fertile and founds a new colony. That is how the Grukar spread. They do not migrate; they bud, a faction stealing a reserve and running with it into unclaimed land, and so the nests move outward one theft at a time.
 
 ## Key Behaviors
 
-The Ahk cultivates its tribe the way a farmer works a field. It reads the reports of its Hushk and the counsel of its Sha and decides what the next clutches will be: Uk when the tribe needs labor or is short of food, Sha when it needs minds, Hushk, rarely and at great cost, when it means war. It spawns Hushk in numbers that keep them fighting each other, so that no Hushk ever holds power long enough to wonder what controlling the spawner would be worth. It protects the Sha and uses them as its instruments. It is careful with its land, pacing the hunting and the raids so that game and neighbors recover, and it chooses weak targets and leaves alone those that could bring an army down on the nest. It is the tribe's memory: a Grukar that knows something the tribe cannot lose is invited to dinner, and its brain and nerve-cord are fed to the Ahk, which writes the knowledge into the next laying. It watches its own reserves more closely than any enemy. When the land fails, it does not leave; it manages the decline in good order to the end, and only a conspiracy of Sha saves any part of the tribe.
+The Ahk cultivates its colony the way a farmer works a field. It reads the reports of its Hushk and the counsel of its Sha and decides what the next clutches will be: Uk when the colony needs labor or is short of food, Sha when it needs minds, Hushk, rarely and at great cost, when it means war. It spawns Hushk in numbers that keep them fighting each other, so that no Hushk ever holds power long enough to wonder what controlling the spawner would be worth. It protects the Sha and uses them as its instruments. It is careful with its land, pacing the hunting and the raids so that game and neighbors recover, and it chooses weak targets and leaves alone those that could bring an army down on the nest. It is the colony's memory: a Grukar that knows something the colony cannot lose is invited to dinner, and its brain and nerve-cord are fed to the Ahk, which writes the knowledge into the next laying. It watches its own reserves more closely than any enemy. When the land fails, it does not leave; it manages the decline in good order to the end, and only a conspiracy of Sha saves any part of the colony.
 
 ## What the Frontier Peoples Do
 
-Few people outside the Grukar have seen a spawner and lived, and those who have are mostly [[lore-flkkhazar|Khazari]], who kill Grukar on sight, and veterans of the rare raids that reached a spawn-chamber. Those raids are the frontier's great ambition and its great disappointment. A tribe whose fertile Ahk dies with no reserve near to wake in its place collapses; but the reserves wake, the chamber is defended by the toughest Grukar of the tribe, and a raid that kills the spawner and leaves a reserve alive has only made a new tribe. The commanders who have studied the matter in [[place-wyndmarch|the Wiindmarch]] of [[place-aldorathrgn|Aldorath Region]] and on Targud's wall say the only raid worth the cost is one that kills every Ahk in the chamber, and that it has been done perhaps twice. More often, what a frontier sees of the Ahk is its work: a nest that has been quiet for years suddenly sending out Hushk, because the spawner decided on war a season ago.
+Few people outside the Grukar have seen a spawner and lived, and those who have are mostly [[lore-flkkhazar|Khazari]], who kill Grukar on sight, and veterans of the rare raids that reached a spawn-chamber. Those raids are the frontier's great ambition and its great disappointment. A colony whose fertile Ahk dies with no reserve near to wake in its place collapses; but the reserves wake, the chamber is defended by the toughest Grukar of the colony, and a raid that kills the spawner and leaves a reserve alive has only made a new colony. The commanders who have studied the matter in [[place-wyndmarch|the Wiindmarch]] of [[place-aldorathrgn|Aldorath Region]] and on Targud's wall say the only raid worth the cost is one that kills every Ahk in the chamber, and that it has been done perhaps twice. More often, what a frontier sees of the Ahk is its work: a nest that has been quiet for years suddenly sending out Hushk, because the spawner decided on war a season ago.
 
 ## Signs
 
@@ -413,7 +413,7 @@ Few people outside the Grukar have seen a spawner and lived, and those who have 
 
 ## Combat Strategy
 
-The Ahk is not a fighter and fights only when the guards have failed and the chamber itself is breached. Then the fertile spawner fights with desperate strength and a cold authority, and the infertile reserves, which the tribe expects to die before it does, fight as a tight guard at the chamber door, hard to put down and slow to bleed. They do not fight well, but they hatched knowing how to hold a door, and they hold it. A party that has fought through the Hushk to reach the chamber usually finds the reserves the hardest part.
+The Ahk is not a fighter and fights only when the guards have failed and the chamber itself is breached. Then the fertile spawner fights with desperate strength and a cold authority, and the infertile reserves, which the colony expects to die before it does, fight as a tight guard at the chamber door, hard to put down and slow to bleed. They do not fight well, but they hatched knowing how to hold a door, and they hold it. A party that has fought through the Hushk to reach the chamber usually finds the reserves the hardest part.
 
 ## Special Abilities
 
@@ -423,15 +423,15 @@ An Ahk that fights uses a heavy club or mace, swung with deliberate weight to di
 
 ### Demographic Spawning (fertile only)
 
-The fertile Ahk chooses at the moment of laying which caste each clutch will hatch as. The effect shows only months later, when the clutch hatches and grows, but it is the most important power in any Grukar tribe.
+The fertile Ahk chooses at the moment of laying which caste each clutch will hatch as. The effect shows only months later, when the clutch hatches and grows, but it is the most important power in any Grukar colony.
 
 ### Latent Fertility (infertile only)
 
-An infertile Ahk carried beyond the reach of the spawner's scent wakes fertile over weeks to months and begins at once to lay a clutch shaped to its new ground. This is how new tribes are made.
+An infertile Ahk carried beyond the reach of the spawner's scent wakes fertile over weeks to months and begins at once to lay a clutch shaped to its new ground. This is how new colonies are made.
 
 ### Tribal Awareness
 
-A fertile Ahk knows, in some way outsiders do not understand, the state of every Grukar in its tribe: their numbers, their deaths, the maturing of each clutch. It cannot be deceived about its own tribe.
+A fertile Ahk knows, in some way outsiders do not understand, the state of every Grukar in its colony: their numbers, their deaths, the maturing of each clutch. It cannot be deceived about its own colony.
 
 ### Resilient Constitution
 

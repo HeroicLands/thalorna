@@ -260,7 +260,7 @@ A huge, heavy wolf with longer legs and a deeper chest than any dire wolf, in fu
 
 ## In the Land
 
-Wargs hold the deep mixed forest and the frozen marshes of Grukarholm, where the country is roadless and the Grukar tribes are thickest, and they range west into the Skathwald reach of Vristwald and south toward the Velanthian frontier in hard winters. A pack holds a range of many square miles and raids the ranges of other packs on purpose. They den in windfalls, old Grukar diggings and the banks of the slow rivers, and they are commonest where the Grukar war-trails run, since a Grukar war-band leaves dead behind it. The Grukar neither hunt the wargs nor are much hunted by them; the two give each other room in a way the Varokh find worse than war.
+Wargs hold the deep mixed forest and the frozen marshes of Grukarholm, where the country is roadless and the Grukar colonies are thickest, and they range west into the Skathwald reach of Vristwald and south toward the Velanthian frontier in hard winters. A pack holds a range of many square miles and raids the ranges of other packs on purpose. They den in windfalls, old Grukar diggings and the banks of the slow rivers, and they are commonest where the Grukar war-trails run, since a Grukar war-band leaves dead behind it. The Grukar neither hunt the wargs nor are much hunted by them; the two give each other room in a way the Varokh find worse than war.
 
 ## Key Behaviors
 

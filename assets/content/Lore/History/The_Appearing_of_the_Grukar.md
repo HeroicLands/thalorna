@@ -23,7 +23,7 @@ data:
               within three thousand years they hold a substantial share of the continent, budding outward along the frontier of viable land
             knowledge: unlinked
           - place: place-grkrhlmrgn
-            how: tribes arrive and settle in country nobody else wanted, and keep arriving
+            how: colonies arrive and settle in country nobody else wanted, and keep arriving
             knowledge: unlinked
       who: [{ref: lore-grukarfolk, role: actor}, {ref: lore-flkkhazar, role: witness}]
       accounts:
@@ -46,7 +46,7 @@ Where they came from is not known. The Khazari account, which is the only contem
 
 The Khazari studied the new species and wrote their assessment: a vicious but manageable vermin of the deep country, dangerous at a frontier, incapable of concentration, and permanently limited because Ahks do not cooperate and so can never combine into an army. The assessment was correct, and it is still correct. It lay in the archive when Grukar answering a single will destroyed the city ([[lore-fallkhazturn|the Fall of Khazartúrn]]), and the Khazari copy it out entire and read it at intervals.
 
-What is beyond dispute is the speed of their spread. Within three thousand years the Grukar held a substantial share of [[place-ankrscntnnt|Ankaris]], budding outward along the frontier of viable land, and their tribes still arrive in [[place-grkrhlmrgn|Grukarholm]] and settle country nobody else wanted.
+What is beyond dispute is the speed of their spread. Within three thousand years the Grukar held a substantial share of [[place-ankrscntnnt|Ankaris]], budding outward along the frontier of viable land, and their colonies still arrive in [[place-grkrhlmrgn|Grukarholm]] and settle country nobody else wanted.
 
 ## See Also {#see-also}
 

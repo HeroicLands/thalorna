@@ -95,7 +95,7 @@ Nothing in the forest is written, so its learning is what its reciters hold word
 
 ## Neighbors and Dangers
 
-The Grukar are the enemy no oath, hospitality or ransom reaches. They take no captives worth ransoming, send no envoys and eat the Varokh they take. [[lore-mahnrythlament|The Mahnreth Lament]] says it once and never again: [The Grukar take no ransom. There is nobody to carry it to.]{.verse} Every Grukar tribe answers to its own spawner, so what comes out of their country is an endless scatter of small raids, and a tribe that outgrows its ground can wake deep in Vristwald's own forest.
+The Grukar are the enemy no oath, hospitality or ransom reaches. They take no captives worth ransoming, send no envoys and eat the Varokh they take. [[lore-mahnrythlament|The Mahnreth Lament]] says it once and never again: [The Grukar take no ransom. There is nobody to carry it to.]{.verse} Every Grukar colony answers to its own spawner, so what comes out of their country is an endless scatter of small raids, and a colony that outgrows its ground can wake deep in Vristwald's own forest.
 
 The people of the [[place-nrdlndsrgn|Nordlands Region]] to the north and west share Pelwar ancestry, martial values and a good deal of custom with the Varokh, and the two peoples trade, intermarry and raid each other in turn. Twelve years ago Nordmal settlers planted hall-posts at [[place-hrindstead|Hrindstead]] in a grove the [Eichthúl]{.name data-type="affiliation/lineage"} clan claims, and the Eichthúl burned the first stockade. The oaks remain a claim neither people can give up; the [[lore-nrdhmhstry|Nordheim histories]] tell the Nordmal side.
 

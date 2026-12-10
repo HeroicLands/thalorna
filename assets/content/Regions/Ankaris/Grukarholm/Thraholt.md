@@ -19,19 +19,19 @@ data:
 
 ## Who Holds It {#who-holds-it}
 
-A young tribe of the [[lore-grukarfolk|Grukar]] holds the copse. The Skathwald villages know it as new by what they see from the ring: fresh longhouses, fresh trampling, and hunters at the thicket's edge where none came before.
+A young colony of the [[lore-grukarfolk|Grukar]] holds the copse. The Skathwald villages know it as new by what they see from the ring: fresh longhouses, fresh trampling, and hunters at the thicket's edge where none came before.
 
-:::secret {title="What the tribe is"}
-The tribe is a few dozen gathered round a spawner that woke here when a faction carried it out of another tribe. Most of them are Uk. A few Hushk lead its hunters, and a Sha or two keep the watch on the villages. The tribe grows by its spawner's clutches, and the nest is small enough that the villages of Skathwald could burn it in a day.
+:::secret {title="What the colony is"}
+The colony is a few dozen gathered round a spawner that woke here when a faction carried it out of another colony. Most of them are Uk. A few Hushk lead its hunters, and a Sha or two keep the watch on the villages. The colony grows by its spawner's clutches, and the nest is small enough that the villages of Skathwald could burn it in a day.
 :::
 
 ## Layers {#history}
 
-A Grukar tribe woke a nest in this thicket about 452 AF and took three Varokh villages in a winter. In 456 the Skathwald villages came in over the ice and burned the nest with its spawner in it ([[lore-grimakburning|The Burning at Grimak]]). The thicket grew back as thorn over the stumps, and nothing sings in it. The tribe at its edge is new, and nobody in Skathwald can say whether the place drew it or whether it found unclaimed ground there, as the first one did.
+A Grukar colony woke a nest in this thicket about 452 AF and took three Varokh villages in a winter. In 456 the Skathwald villages came in over the ice and burned the nest with its spawner in it ([[lore-grimakburning|The Burning at Grimak]]). The thicket grew back as thorn over the stumps, and nothing sings in it. The colony at its edge is new, and nobody in Skathwald can say whether the place drew it or whether it found unclaimed ground there, as the first one did.
 
 ## What Is There Now {#present}
 
-The tribe is budding, and Skathwald has not decided what to do about it. A muster needs the elders of the villages to agree that the danger is common to all of them, and the elders who must agree are the descendants of the villages that argued over the first muster. The grove council at [[place-radholt|Radholt]] sounds its alarm whenever anyone is missing near the thicket, and young men walk the ring at night to say they did. [[place-frithholt|Frithholt]] is the nearest village to the old lost ground, and Mahnreth's old people can say which of the lost villages their kindred came from.
+The colony is budding, and Skathwald has not decided what to do about it. A muster needs the elders of the villages to agree that the danger is common to all of them, and the elders who must agree are the descendants of the villages that argued over the first muster. The grove council at [[place-radholt|Radholt]] sounds its alarm whenever anyone is missing near the thicket, and young men walk the ring at night to say they did. [[place-frithholt|Frithholt]] is the nearest village to the old lost ground, and Mahnreth's old people can say which of the lost villages their kindred came from.
 
 :::secret {title="The hunting range"}
 The nest hunts about a league out from its copse. That league covers the ground of the three villages the first nest took: their old clearings and fields, long since grown back to birch and pine, and the marsh between them. It does not reach Mahnreth, a day's walk west. How near it comes to Frithholt and Radholt is for the GM to set.
@@ -46,7 +46,7 @@ The voice in the thorn calls Varokh names and draws people toward the hollow, an
 The villages of Skathwald stand round the nest on every side but the marsh, and they burned the last nest on this spot.
 
 :::secret {title="What hems the nest in"}
-The young tribe is weak in the way every new tribe is. Its spawner lays Uk because Uk are cheap and the larder is thin, and a hungry tribe cannot spawn Hushk. The thicket at its back gives it no game, the predators at the hollow hunt the same ground as the nest and take what comes in, and the villages hold the forest it would hunt outward into. The first nest here grew in a forest the famine had emptied. This one stands among the villages that burned the first.
+The young colony is weak in the way every new colony is. Its spawner lays Uk because Uk are cheap and the larder is thin, and a hungry colony cannot spawn Hushk. The thicket at its back gives it no game, the predators at the hollow hunt the same ground as the nest and take what comes in, and the villages hold the forest it would hunt outward into. The first nest here grew in a forest the famine had emptied. This one stands among the villages that burned the first.
 :::
 
 ## What a Party Finds {#what-a-party-finds}
@@ -60,7 +60,7 @@ Iron from the lost villages lies in the black hollow. What the first nest took i
 :::
 
 :::secret {title="Why the nest does not last"}
-A tribe that buds at the far edge of viable land starts small, and this one has budded among villages that have done this before. If Skathwald musters while the nest is a few dozen, the copse burns as the thicket burned. If the elders argue through a winter, the tribe grows, its hunters go out from the poor ground of the thicket to the villages' pens and paths, and its raids fall on Skathwald as the first nest's did. Then the muster comes later, against a larger nest. Which tribe this one budded from is for the GM to decide; [[place-skathak|Skathak]], at the end of the Grimhreth walk, is one nest on Skathwald's side of the marsh whose ground is failing.
+A colony that buds at the far edge of viable land starts small, and this one has budded among villages that have done this before. If Skathwald musters while the nest is a few dozen, the copse burns as the thicket burned. If the elders argue through a winter, the colony grows, its hunters go out from the poor ground of the thicket to the villages' pens and paths, and its raids fall on Skathwald as the first nest's did. Then the muster comes later, against a larger nest. Which colony this one budded from is for the GM to decide; [[place-skathak|Skathak]], at the end of the Grimhreth walk, is one nest on Skathwald's side of the marsh whose ground is failing.
 :::
 
 ## Hooks {#hooks}
@@ -90,7 +90,7 @@ A tribe that buds at the far edge of viable land starts small, and this one has 
 : the villages nearest the nest
 
 [[lore-grukarfolk|Grukar Folk]]
-: how a tribe buds and why a new one starts small
+: how a colony buds and why a new one starts small
 
 [[place-grkrhlmrgn|Grukarholm Region]]
 : the country of the nests

@@ -18,12 +18,12 @@ data:
 **Dunkelwern**, the dark lake, is the name the Varokh fur hunters of [[place-skathwald|Skathwald]] give a lake of black peat water deep in the western marsh of [[place-skathengrund|Skathengrund]], the Drowned Country, east of [[place-skathak|Skathak]], and the Grukar nest on its shore. It lies farther into the marsh than the end of [[place-grimhreth|Grimhreth]] or any canoe-way a fur hunter uses, within [[place-grkrhlmrgn|Grukarholm Region]]. Open water, reed-beds and low islands of alder and birch surround it, and no cause-walk reaches it. A party comes to it by canoe through the reed or on foot over the winter ice.
 
 :::secret {title="The rise"}
-The nest stands on a low rise of sand and firm peat on the lake's north shore, the one dry ground for a long way in any direction. Its longhouses are long and well kept, roofed with reed, and its spawn-chamber is dug into the crown of the rise. Below it the tribe's canoes lie drawn up on a landing of trodden peat. The tribe numbers several hundred, more than most nests of the western marsh, and the lake feeds it better than the margin feeds its neighbors.
+The nest stands on a low rise of sand and firm peat on the lake's north shore, the one dry ground for a long way in any direction. Its longhouses are long and well kept, roofed with reed, and its spawn-chamber is dug into the crown of the rise. Below it the colony's canoes lie drawn up on a landing of trodden peat. The colony numbers several hundred, more than most nests of the western marsh, and the lake feeds it better than the margin feeds its neighbors.
 :::
 
 ## Who Holds It {#who-holds-it}
 
-One tribe of the [[lore-grukarfolk|Grukar]] holds the lake, centered on its spawner. Its canoes are the only boats on the open water, and its hunters work the reed-beds round the shore. No other nest is seen on the lake.
+One colony of the [[lore-grukarfolk|Grukar]] holds the lake, centered on its spawner. Its canoes are the only boats on the open water, and its hunters work the reed-beds round the shore. No other nest is seen on the lake.
 
 ## Layers {#history}
 
@@ -41,19 +41,19 @@ Raiding is another matter. The nest's raiding parties go out by the canoe-ways t
 
 ## Dangerous Neighbors {#dangerous-neighbors}
 
-The [[being-ncrtcmr|Necrotic Mire]] moves through the marsh, and the nests keep off its track, the [Black Road]{.name data-type="place/feature"}: a road of gray, rotted reed and dead water across the bog. The marsh tribes burn reed against it.
+The [[being-ncrtcmr|Necrotic Mire]] moves through the marsh, and the nests keep off its track, the [Black Road]{.name data-type="place/feature"}: a road of gray, rotted reed and dead water across the bog. The marsh colonies burn reed against it.
 
 A [[being-gntbvr|Giant Beaver]] family holds the lake's outflow with a dam of stripped trunks higher than a man, and attacks anything that comes onto the dam or into the water beside it.
 
 Other nests lie in the marsh round the lake.
 
 :::secret {title="What hems the nest in"}
-The Black Road runs to the lake from the south, and the Mire has learned the lake. Its landing is where the tribe's canoes put in and out every day, the kind of crossing where prey comes and the Mire waits, and the Mire comes back along its road whenever it has healed. The tribe does what the marsh tribes do: it burns the reed-beds in front of the Mire, and the burned strip turns it aside. Each burning costs the tribe the reed where its waterfowl nest and its fish spawn, the reed grows back slowly, and the dead water the Mire leaves behind kills the fish in the lake's southern bay for a season. The tribe cannot fight the Mire hand to hand, and it does not touch the beavers, whose dam holds the lake at the level its canoes need. To the west lies Skathak's league, where any hunting the tribe takes is taken by fighting.
+The Black Road runs to the lake from the south, and the Mire has learned the lake. Its landing is where the colony's canoes put in and out every day, the kind of crossing where prey comes and the Mire waits, and the Mire comes back along its road whenever it has healed. The colony does what the marsh colonies do: it burns the reed-beds in front of the Mire, and the burned strip turns it aside. Each burning costs the colony the reed where its waterfowl nest and its fish spawn, the reed grows back slowly, and the dead water the Mire leaves behind kills the fish in the lake's southern bay for a season. The colony cannot fight the Mire hand to hand, and it does not touch the beavers, whose dam holds the lake at the level its canoes need. To the west lies Skathak's league, where any hunting the colony takes is taken by fighting.
 :::
 
 ## What a Party Finds {#what-a-party-finds}
 
-A party that reaches the lake finds a ring of burned reed round the shore, black stubble standing in the shallows, and the smell of old smoke over the water. On the far shore the reeds stand gray and rotted, and in the water beside them nothing lives. The nest's canoes cross the open water at dawn and dusk, and the longhouses stand on the rise above them. The smell of the nest reaches a party before the longhouses do. The tribe fights hardest at the spawn-chamber, and the Grukar on the lake do not take prisoners or trade. A person taken is eaten.
+A party that reaches the lake finds a ring of burned reed round the shore, black stubble standing in the shallows, and the smell of old smoke over the water. On the far shore the reeds stand gray and rotted, and in the water beside them nothing lives. The nest's canoes cross the open water at dawn and dusk, and the longhouses stand on the rise above them. The smell of the nest reaches a party before the longhouses do. The colony fights hardest at the spawn-chamber, and the Grukar on the lake do not take prisoners or trade. A person taken is eaten.
 
 :::secret {title="What lies on the shore"}
 The burned shore is the treasure. The burning has stripped the reed and the turf from the peat of the lake's eastern shore, the spring flood washes the bared peat out, and [[miscgear-amber|amber]] lies in the shallows and in the cut face of the peat in lumps from a thumbnail to a fist. The Grukar have no use for it, and it lies where the water leaves it. Amber goes down the rivers from Vristwald beside the furs, and a bed like this one is worth more than a fur party's season, but it lies inside the nest's league with the Mire's road on the far shore.
@@ -62,9 +62,9 @@ The Black Road itself carries what the Mire could not eat. Spearheads, knife bla
 :::
 
 :::secret {title="Why the nest does not last"}
-The nest's water is failing. The lake feeds the tribe well in every season the Mire stays away, and the Mire comes back more often than the reed grows. The Ahk answers as an Ahk does: it rations, lays Uk instead of Hushk, lays fewer, and sends its hunters farther out, west into Skathak's league, where they meet Skathak's hunters.
+The nest's water is failing. The lake feeds the colony well in every season the Mire stays away, and the Mire comes back more often than the reed grows. The Ahk answers as an Ahk does: it rations, lays Uk instead of Hushk, lays fewer, and sends its hunters farther out, west into Skathak's league, where they meet Skathak's hunters.
 
-Two endings stand open, and the GM chooses. In a dry summer the tribe burns the last standing reed and the Mire comes up the landing onto the rise anyway; the tribe fights it with fire, and what the Mire leaves dies with the fish in the fouled water. Or a Sha sees the end coming, gathers a second Sha and a Hushk with a grievance, and carries a proto-Ahk out into unclaimed land, while the nest left behind declines in good order and dies on its rise all the same. Either way the dead nest leaves the amber of its shore to whoever reaches it first, with the Mire still on its road.
+Two endings stand open, and the GM chooses. In a dry summer the colony burns the last standing reed and the Mire comes up the landing onto the rise anyway; the colony fights it with fire, and what the Mire leaves dies with the fish in the fouled water. Or a Sha sees the end coming, gathers a second Sha and a Hushk with a grievance, and carries a proto-Ahk out into unclaimed land, while the nest left behind declines in good order and dies on its rise all the same. Either way the dead nest leaves the amber of its shore to whoever reaches it first, with the Mire still on its road.
 :::
 
 ## Hooks {#hooks}
@@ -94,7 +94,7 @@ Two endings stand open, and the GM chooses. In a dry summer the tribe burns the 
 : the river-trader and the scout who watch the marsh
 
 [[lore-grukarfolk|Grukar Folk]]
-: spawners, castes, and how a failing tribe splits
+: spawners, castes, and how a failing colony splits
 
 [[place-grkrhlmrgn|Grukarholm Region]]
 : the country of the nests

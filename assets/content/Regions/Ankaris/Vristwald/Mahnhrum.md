@@ -29,7 +29,7 @@ Mahnreth raises its lament at the mound at the seasonal turning, and every Skath
 
 ## History {#history}
 
-About 532 a Grukar tribe woke in a marsh thicket of the famine-emptied Skathwald and took three villages' people in a single winter. Four winters later the Skathwald villages went in over the frozen marsh and burned the nest with its spawner in it, and Mahnreth raised the mound for the taken ([[lore-grimakburning|The Burning at Grimak]]). The lament at the seasonal turning has been raised at it in every winter since.
+About 532 a Grukar colony woke in a marsh thicket of the famine-emptied Skathwald and took three villages' people in a single winter. Four winters later the Skathwald villages went in over the frozen marsh and burned the nest with its spawner in it, and Mahnreth raised the mound for the taken ([[lore-grimakburning|The Burning at Grimak]]). The lament at the seasonal turning has been raised at it in every winter since.
 
 ## See Also {#see-also}
 

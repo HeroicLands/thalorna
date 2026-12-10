@@ -200,7 +200,7 @@ The mire has no fixed shape. It is usually a heaving column or a low mound of bl
 
 ## In the Land
 
-Grukarholm's marshlands are a vast complex of swamp, peat-bog, slow water and seasonal flood covering perhaps a quarter of the region, passable on foot only when they freeze in deep winter or in a few weeks of dry summer. The mire moves through them slowly and has done so for longer than any Grukar tribe remembers, and behind it lies a track of dead bog, gray reeds and bare trees that the tribes call by their own words and the [[lore-varokhiclt|Varokh]] call the [Black Road]{.name data-type="place/feature"}. It eats fish, water birds, deer, carrion, the plants of the bog itself, and any Grukar or traveler it catches. It positions itself at the islands and cause-walks where animals and people must cross, and it goes deep into the wettest bog when it is hurt.
+Grukarholm's marshlands are a vast complex of swamp, peat-bog, slow water and seasonal flood covering perhaps a quarter of the region, passable on foot only when they freeze in deep winter or in a few weeks of dry summer. The mire moves through them slowly and has done so for longer than any Grukar colony remembers, and behind it lies a track of dead bog, gray reeds and bare trees that the colonies call by their own words and the [[lore-varokhiclt|Varokh]] call the [Black Road]{.name data-type="place/feature"}. It eats fish, water birds, deer, carrion, the plants of the bog itself, and any Grukar or traveler it catches. It positions itself at the islands and cause-walks where animals and people must cross, and it goes deep into the wettest bog when it is hurt.
 
 ## Key Behaviors
 
@@ -208,7 +208,7 @@ The mire exists to consume and grow. It senses prey through the vibration of the
 
 ## What the Grukar and Their Neighbors Do
 
-A Grukar tribe stays where its nest is, so the nests that stand on the mire's track are the ones that die, and none is founded there. The tribes of the marshes do not use the cause-walks it has crossed until a season has passed. They will not fight it hand to hand. When it comes near a longhouse, they burn the reed-beds in front of it, because fire destroys its body and stops it healing, and a burned strip of bog turns it aside. Varokh traders who cross the edges of Grukarholm by river ask at every landing where the mire was last seen, and the answer is worth paying for. The Nordmal, who have learned not to send armies into [[place-skathengrund|Skathengrund]], their Drowned Country, count the mire among the reasons.
+A Grukar colony stays where its nest is, so the nests that stand on the mire's track are the ones that die, and none is founded there. The colonies of the marshes do not use the cause-walks it has crossed until a season has passed. They will not fight it hand to hand. When it comes near a longhouse, they burn the reed-beds in front of it, because fire destroys its body and stops it healing, and a burned strip of bog turns it aside. Varokh traders who cross the edges of Grukarholm by river ask at every landing where the mire was last seen, and the answer is worth paying for. The Nordmal, who have learned not to send armies into [[place-skathengrund|Skathengrund]], their Drowned Country, count the mire among the reasons.
 
 ## Signs
 

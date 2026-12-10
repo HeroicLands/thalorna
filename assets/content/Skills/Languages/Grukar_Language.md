@@ -69,7 +69,7 @@ Two Grukar converse with the whole body and with the air around it. Posture, the
 
 To a human the exchange looks like restlessness and smells like a strong stink. A band of Grukar standing together never stands still: they shift their weight, roll their shoulders, turn their heads and edge closer and away, and the air round them grows rank and changes as it grows. A human sees fidgeting and smells a reek. What passes between the Grukar in that time is a conversation.
 
-The [[being-grkrahk|Grukar-ahk]]'s suppressing scent, which keeps its reserves barren within a chamber or two of it, is the strongest and steadiest of these signals, and the one every Grukar of a tribe lives inside.
+The [[being-grkrahk|Grukar-ahk]]'s suppressing scent, which keeps its reserves barren within a chamber or two of it, is the strongest and steadiest of these signals, and the one every Grukar of a colony lives inside.
 
 Its empty `data.roman` inventory states that this language has no written words; a tagged roman passage cannot supply vocabulary for its displays.
 
@@ -91,7 +91,7 @@ The sounds the frontier peoples have learned to tell apart are below, with what 
 | A double bark, the head thrust toward the quarry     | The quarry the body already points at                         |
 | A low, falling grunt                                 | A quarry or an enemy down                                     |
 | A snarl over food or a thing held                    | Possession                                                    |
-| A long rumbling snarl                                | A thing of the tribe, and so of its spawner                   |
+| A long rumbling snarl                                | A thing of the colony, and so of its spawner                   |
 | A hiss through the teeth                             | A warning to back off                                         |
 | A boundary bellow                                    | Ground already marked by scent and sign                       |
 | A long call between bands out of sight of each other | Presence, carried farther than scent travels against the wind |
@@ -105,7 +105,7 @@ Grukar communication serves four ends: dominance, fighting, ownership and territ
 
 **Fighting and hunting** are coordinated by body orientation, by the rhythm of movement and by gaze. Grukar fight in coordinated groups with an effectiveness that surprises those who take them for crude, because the physical coordination is not crude at all.
 
-**Ownership** is crouching over a thing, covering it with the body and snarling when it is approached. A thing belongs to the strongest Grukar or to the tribe as an extension of its spawner.
+**Ownership** is crouching over a thing, covering it with the body and snarling when it is approached. A thing belongs to the strongest Grukar or to the colony as an extension of its spawner.
 
 **Territory** is marked by scent, by signs and, where neither is enough, by the bellow. The signs are scratched trees, piled stones and displayed kills.
 
