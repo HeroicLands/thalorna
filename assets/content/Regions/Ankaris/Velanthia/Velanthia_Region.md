@@ -143,7 +143,7 @@ The recorded history of Velanthia is a series of overrun frontiers and recovered
 
 To the **north** lies [[place-targud|Targud]], and to the **northwest** lie [[place-malagna|Malagna]], [[place-norgaad|Norgaad]] and the rest of the Nordlands. Relations are old, complicated, and generally tense—Nordmal princes consider Velanthia a frontier prize within reach of whichever kingdom is strongest; Velanthian princes consider the Nordmal a perpetual problem requiring careful management. Trade is substantial despite the friction; intermarriage among the western princely houses and the eastern Nordmal jarls is common.
 
-The [[place-grkrhlmrgn|Grukarholm Region]] country, where Grukar nests are especially prevalent, overlies the northwestern part of Velanthia and the eastern edge of Vristwald. No line is drawn around it. Velanthia is raided from it, avoids it and watches it, and no Velanthian makes a bargain with a nest. The river-princes pay for stone forts along the frontier, held by wardens who are paid, tired and corruptible, and the villages beneath the forts ring bells and burn signal fires when a raiding party passes. Raiding canoes come ashore at [[place-zvekbregad|Zvek Bregad]], a Velanthian bank where the rivers out of the nests open toward the grain country.
+The [[place-grkrhlmrgn|Grukarholm Region]] country, where Grukar nests are especially prevalent, overlies the northwestern part of Velanthia and the eastern edge of Vristwald. No line is drawn around it. Velanthia is raided from it, avoids it and watches it, and no Velanthian makes a bargain with a nest. Above the last fort, the runaways of [[place-mevrobor|Mevrobor]] live below a nest's ridge on terms they never made in words, and the wardens count them as runaways and deserters. The river-princes pay for stone forts along the frontier, held by wardens who are paid, tired and corruptible, and the villages beneath the forts ring bells and burn signal fires when a raiding party passes. Raiding canoes come ashore at [[place-zvekbregad|Zvek Bregad]], a Velanthian bank where the rivers out of the nests open toward the grain country.
 
 To the **west** lies Vristwald—the Varokh forest country between Velanthia and Aureldia. The Vristwald-Velanthian frontier is the most permeable border in the region: the Varokh tribes and the Velanthian river-prince and grain-belt populations have intermarried, traded, raided one another, and shared frontier garrisons for many generations. The Velanthian river-princes consider them useful auxiliaries and unreliable subjects in approximately equal measure.
 
@@ -233,6 +233,9 @@ To the **south**, beyond the mountain line, lie Viléria, the Hellád, Helionis 
 
 [[place-lervobor|Lervobor]] and [[place-volkobor|Volkobor]]
 : the Grukar nests upstream of the landing, and a silent nest among hollow oaks
+
+[[place-mevrobor|Mevrobor]]
+: a hamlet of runaways among the canoe nests, which lives below a nest's ridge
 
 [[affiliation-kngdmmrdd|Kingdom of Amradad]]
 : eastern-shore trading partner

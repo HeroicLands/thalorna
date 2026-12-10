@@ -67,7 +67,7 @@ Brelana Duvashov poles a flat boat up the slow brown rivers from the forts to th
 
 **The place.** She went upriver at twenty-two with a boat and a debt, and found the forts needed salt.
 
-**Now.** She holds a route of eleven landings.
+**Now.** She holds a route of eleven landings. The farthest is [[place-mevrobor|Mevrobor]], the runaways' hamlet among the canoe nests, where she buys honey and wax twice a year; hers is the only boat that calls there, and she says nothing of it at the forts.
 
 ## Psyche
 
@@ -93,7 +93,10 @@ A wrong guess costs her boat, and she will not stay a night in a village she doe
 
 - **The villages of the forest edge**: They buy her salt, iron and needles and tell her where the marsh was last seen.
 - **The forts**: They need her salt.
+- **[[being-tshrmlvnch|Teshora Milvanich]]**: The headwoman of Mevrobor sells her the hamlet's honey and wax and trusts her to keep quiet.
 
 ## Plot Hooks
 
 1. **Where the marsh moved.** Brelana has heard that the Mire crossed a cause-walk near her route, and she wants a party to look at the bank before she poles through it.
+2. **The farthest landing.** On her autumn trip Brelana found Mevrobor arguing over a broken pen, and she wants to know before the thaw whether the hamlet will still be there to buy her salt.
+3. **Quiet at the forts.** The warden of Torvogor has begun asking where her wax comes from, and Brelana wants someone else's errand upriver to explain her boat.
