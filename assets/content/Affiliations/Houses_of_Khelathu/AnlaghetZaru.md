@@ -3,7 +3,7 @@ shortcode: anlaghetzaru
 name: {full: Anlaghet'Zaru}
 type: affiliation
 subType: lineage
-description: "The Halzi'a house of Anlagh-Zetun, whose head raised the upper river in 2378 ST against the Struck House and which keeps the Eleventh Granary shut."
+description: "The Halzi'a house of Anlagh-Zetun, whose head raised the upper river in 2298 ST against the Struck House and which keeps the Eleventh Granary shut."
 tags: [halzia]
 data:
   culture: khelathiclt
@@ -40,7 +40,7 @@ sohl: {system: {commonSkills: []}}
 
 ## Overview {#overview}
 
-"The house keeps the granary shut by order," a survey scribe of the selat says, "and the selat throws bread over the wall each year. Both are the house's doing." **Anlaghet'Zaru** is the Halzi'a house of [[place-anlaghzetun|Anlagh-Zetun]], whose head, [Gezanlaghur]{.name data-type="being/npc"}, raised the upper river in 2378 ST (268 AF). His own levies came first, the temple levies of the upper river came with them, and the host broke the god-king's guard at the granary gates ([[lore-sealedgran|the Battle of the Sealed Granaries]]). His rising delivered the last Gar-Au of the Struck House to the temple ([[lore-akhstruckhs|the Struck House]]).
+"The house keeps the granary shut by order," a survey scribe of the selat says, "and the selat throws bread over the wall each year. Both are the house's doing." **Anlaghet'Zaru** is the Halzi'a house of [[place-anlaghzetun|Anlagh-Zetun]], whose head, [Gezanlaghur]{.name data-type="being/npc"}, raised the upper river in 2298 ST (188 AF). His own levies came first, the temple levies of the upper river came with them, and the host broke the god-king's guard at the granary gates ([[lore-sealedgran|the Battle of the Sealed Granaries]]). His rising delivered the last Gar-Au of the Struck House to the temple ([[lore-akhstruckhs|the Struck House]]).
 
 ## The House Now {#the-house-now}
 

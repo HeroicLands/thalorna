@@ -83,7 +83,7 @@ Pronunciation
 
 The [[affiliation-svapnasarisameja|Svapnasari-sameja]] works the dream of a sleeper who has come and asked for it. The **Chaya-vreta** works the dream of a person who is awake and has not.
 
-That is the whole of the difference, and it is enough. The [Council of the Dream]{.name data-type="affiliation/governmental"} condemned the vow and holds the condemnation open; the Sameja's monasteries will not seat a Chaya-vreta and will not name one; and the vow has gone on being taught, one student at a time, for as long as the condemnation has been open. The condemnation dates from about 470 AF ([[lore-chayacondm|the Condemnation of the Chaya-vreta]]).
+That is the whole of the difference, and it is enough. The [Council of the Dream]{.name data-type="affiliation/governmental"} condemned the vow and holds the condemnation open; the Sameja's monasteries will not seat a Chaya-vreta and will not name one; and the vow has gone on being taught, one student at a time, for as long as the condemnation has been open. The condemnation dates from about 390 AF ([[lore-chayacondm|the Condemnation of the Chaya-vreta]]).
 
 ### What It Does
 

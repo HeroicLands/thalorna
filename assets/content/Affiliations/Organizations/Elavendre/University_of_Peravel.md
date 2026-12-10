@@ -3,7 +3,7 @@ shortcode: univperavel
 name: {full: University of Péravel, elav: [Zétmarendon]}
 type: affiliation
 subType: guild
-description: "The Epistémion campus at Péravel, chartered about 230 AF and held by the Thordimalon: a federation of courts and four Zulen chapterhouses that teaches the children of the nobility, licenses the book trade and fits out the Order's expeditions into the interior."
+description: "The Epistémion campus at Péravel, chartered about 150 AF and held by the Thordimalon: a federation of courts and four Zulen chapterhouses that teaches the children of the nobility, licenses the book trade and fits out the Order's expeditions into the interior."
 tags: [organization, scholarly, guild, arcane, elavendre]
 data:
   culture: elavendriclt
@@ -89,7 +89,7 @@ sohl: {system: {commonSkills: [elvndrlng]}}
 
 The **University of Péravel** is the largest campus of the [[affiliation-panepistmm|Epistémion]] outside the [[affiliation-vylarinmpr|Vilérian Empire]], and it is held by the [[affiliation-ordoarcanis|Thordimalon]]. It stands on both banks and on the islands of [[place-beravriver|the Berav]] at [[place-beravel|Péravel]], and it is not one building but a federation of courts, each with its own gate, endowment and table of fellows. In Élavendri it is the _zétmarendon_.
 
-The crown chartered it about 230 AF, and the house the empire's _felzos_ took after the treaty became its oldest court ([[lore-elvtribute|The Tribute of Élavendre]]). It teaches law, letters, natural philosophy and the arcane to the children of the nobility and to the sons and daughters of merchants who can pay, and the kingdom's clerks, magistrates and physicians are mostly its graduates.
+The crown chartered it about 150 AF, and the house the empire's _felzos_ took after the treaty became its oldest court ([[lore-elvtribute|The Tribute of Élavendre]]). It teaches law, letters, natural philosophy and the arcane to the children of the nobility and to the sons and daughters of merchants who can pay, and the kingdom's clerks, magistrates and physicians are mostly its graduates.
 
 Kind
 : a campus of the Epistémion held by the Order

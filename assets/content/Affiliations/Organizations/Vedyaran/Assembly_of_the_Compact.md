@@ -64,7 +64,7 @@ Sittings
 : Twice yearly—spring at Chendrapur, autumn at Vyalendra
 
 Founded
-: With the Compact itself, which tradition dates to the [[lore-thirdcmpct|Third Janpoda Compact]], sworn at the **Mahva-Melka** of 320 AF
+: With the Compact itself, which tradition dates to the [[lore-thirdcmpct|Third Janpoda Compact]], sworn at the **Mahva-Melka** of 240 AF
 
 ## Overview {#overview}
 

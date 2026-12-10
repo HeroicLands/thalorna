@@ -131,7 +131,7 @@ In institutional terms, the creation of the Thordimalon was a vivisection. The S
 
 ### The Long Decline
 
-In the nearly eight centuries since the Order was founded, the balance within the Epistémion has shifted for good. The Order commands more wealth than all the other colleges together, has the ear of the Vilérian Senate, and has enforcement powers, the [[affiliation-sekran|Sekran]], that no other college has. It has also used the Epistémion's umbrella to extend its influence into domains that are not strictly arcane.
+In the more than seven centuries since the Order was founded, the balance within the Epistémion has shifted for good. The Order commands more wealth than all the other colleges together, has the ear of the Vilérian Senate, and has enforcement powers, the [[affiliation-sekran|Sekran]], that no other college has. It has also used the Epistémion's umbrella to extend its influence into domains that are not strictly arcane.
 
 The College of Mind is the plainest casualty. The Order has repeatedly claimed that research into consciousness, mental states and the relation of mind and body falls within the arcane domain, since magic can affect all of them. Mind scholars who stray close to arcane territory find themselves "invited" to collaborate with the Order, which in practice means their work is absorbed and their independence ends.
 

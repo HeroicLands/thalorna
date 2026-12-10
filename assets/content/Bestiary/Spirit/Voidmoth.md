@@ -232,7 +232,7 @@ The march road runs across the stony fan at the foot of the hills, and the barri
 
 # Dossier {#dossier}
 
-The Voidmoth is a spirit-being of solidified darkness, a moth the size of a horse with a twenty-foot wingspan, born of or touched by the spaces between worlds, which gathers where reality has torn and the barrier between the worlds is weak. It feeds on something that is not food, perhaps magic, perhaps the force of the tear itself. It makes darkness, suppresses magic, and breaks men's reason with its gaze. It is one of the hunters that cross onto [[place-lantustal|Lantustal]], the thinnest blood-field in [[place-vedyarargn|Vedyara]], where the march kingdom of [Marupal]{.name data-type="affiliation/polity"} died in 315 AF and nobody's rites were said for the dead. Like the other hunters that gather where the dead were never received, it takes on a half-material form on the field, and in that form it kills.
+The Voidmoth is a spirit-being of solidified darkness, a moth the size of a horse with a twenty-foot wingspan, born of or touched by the spaces between worlds, which gathers where reality has torn and the barrier between the worlds is weak. It feeds on something that is not food, perhaps magic, perhaps the force of the tear itself. It makes darkness, suppresses magic, and breaks men's reason with its gaze. It is one of the hunters that cross onto [[place-lantustal|Lantustal]], the thinnest blood-field in [[place-vedyarargn|Vedyara]], where the march kingdom of [Marupal]{.name data-type="affiliation/polity"} died in 235 AF and nobody's rites were said for the dead. Like the other hunters that gather where the dead were never received, it takes on a half-material form on the field, and in that form it kills.
 
 ## Presentation
 

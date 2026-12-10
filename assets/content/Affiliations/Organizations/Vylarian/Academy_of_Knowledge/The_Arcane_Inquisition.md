@@ -116,4 +116,4 @@ The Sekran wants what it has wanted since 73 BF: the first clause answered and e
 
 # The First File {#truth .secret}
 
-The Sekran's founding file is kept at Orzara in the head's own keeping. It holds the first clause, the roll of the dead of the Therona, the inventory taken after the fire, and nearly eight centuries of notes added by the heads who have kept it. It does not say what the inventory came up short of, and the first clause does not name what it is looking for. A sekeros who is sent a copy of the file finds the second clause and everything after it struck through.
+The Sekran's founding file is kept at Orzara in the head's own keeping. It holds the first clause, the roll of the dead of the Therona, the inventory taken after the fire, and more than seven centuries of notes added by the heads who have kept it. It does not say what the inventory came up short of, and the first clause does not name what it is looking for. A sekeros who is sent a copy of the file finds the second clause and everything after it struck through.
