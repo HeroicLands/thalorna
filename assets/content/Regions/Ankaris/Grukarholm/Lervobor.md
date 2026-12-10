@@ -51,7 +51,7 @@ The raids on the pens are a sign of hunger. The Ahk leaves alone a neighbor whos
 
 ## What a Party Finds {#what-a-party-finds}
 
-A party going upstream finds the meadows empty of people, the reeds full of canoe channels and the banks marked by landing places too small to be a Velanthian landing. On the ridges the pine is cut back around the nests, and the longhouses stand above the flood line. The Grukar here do not parley, ransom or trade, and the Uk and Hushk among them cannot bargain at all.
+A party going upstream finds the meadows empty of people but for the runaways at Mevrobor, the reeds full of canoe channels and the banks marked by landing places too small to be a Velanthian landing. On the ridges the pine is cut back around the nests, and the longhouses stand above the flood line. The Grukar here do not parley, ransom or trade, and the Uk and Hushk among them cannot bargain at all.
 
 :::secret {title="What the meadows are worth"}
 The river meadows are the treasure. Flat, flood-fed and deep in silt, they are the kind of ground the rest of Velanthia grows its grain on, and they are the one good ground in a country otherwise worthless to a plough. They give no return while a nest hunts over them, because nobody ploughs them. A nest stamped out leaves a stretch of meadow the Princedom of Brevavesh could settle, and holding it gives the princedom ploughland on a frontier where its forts cost only silver.

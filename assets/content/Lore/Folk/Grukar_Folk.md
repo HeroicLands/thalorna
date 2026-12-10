@@ -12,7 +12,7 @@ data:
 ---
 
 Common Names
-: The Grukar; on the frontier, the nests, and a single colony is a tribe
+: The Grukar; on the frontier, the nests, with a single colony called a tribe
 
 Self-Name
 : None. The Grukar give no names, and _Grukar_ is a human word for them.
@@ -20,13 +20,16 @@ Self-Name
 Origins
 : Unknown; first recorded in the archive of the [[lore-flkkhazar|Khazár Folk]] about 3000 BF
 
+Body
+: Genderless, in four castes laid by one spawner: the stocky Uk about four and a half feet tall, the thin Sha four and a half to five, the broad spawners five to five and a half, and the massive Hushk five and a half to six and a half
+
 Colonies
 : Each is one fertile spawner and everything it has laid, a few hundred to a couple of thousand strong, in [[place-grkrhlmrgn|Grukarholm Region]], the eastern forest of [[place-vrystwald|Vristwald]], the borderland of [[place-targud|Targud]] and the empty interior of [[place-eilwith|Eilwìth]]
 
 Population
 : Uncounted; Grukarholm alone holds about fifty thousand
 
-The **Grukar** are a people whose every community is one body's offspring. A colony is a single fertile spawner, the [[being-grkrahk|Grukar-ahk]], and every Grukar it has laid. The spawner decides at the laying what each egg will hatch as, so the four castes of the Grukar are four answers to the colony's needs rather than four lineages. A Grukar hatches already knowing its work, and what the colony learns afterward reaches the next laying in one way only: the Grukar who learned it is fed to the spawner. Nothing passes between Grukar in words. They converse by posture and scent, and the restlessness and the strong smell that humans notice first are that conversation.
+The **Grukar** are a people whose every community is one body's offspring. A colony is a single fertile spawner, the [[being-grkrahk|Grukar-ahk]], and every Grukar it has laid. The spawner decides at the laying what each egg will hatch as, so the four castes of the Grukar are four answers to the colony's needs. A Grukar hatches already knowing its work, and what the colony learns afterward reaches the next laying in one way only: the Grukar who learned it is fed to the spawner. Nothing passes between Grukar in words. They converse by posture and scent, and the restlessness and the strong smell humans notice first are that conversation.
 
 To their neighbors the Grukar are the raid out of the trees and the person who does not come home. Among themselves they are hundreds of separate colonies, each answering the same body in its own way. Colonies fight one another more often than they fight anyone else, a colony's castes pull against its own spawner, and on one river of Grukarholm a hamlet of runaways lives beside a nest on terms that neither side has ever said aloud ([[place-mevrobor|Mevrobor]]).
 
@@ -93,7 +96,7 @@ A colony is centered on a single fertile Grukar-ahk, the spawner on whom the who
 
 When a colony grows too large for its territory to support, internal pressure builds toward fragmentation. A faction of disaffected Grukar—typically a Grukar-Hushk with its retainers, sometimes coordinated by a Grukar-Sha plotting an exit—will mount a raid on the inner sanctum, seize one of the infertile Grukar-ahk, and flee with it into unclaimed land. Once the abducted Grukar-ahk is sufficiently distant from its mother colony's fertile spawner, its dormant biology activates and it becomes fertile in turn. From that moment a new colony exists; from its first clutch of eggs, the new Grukar-ahk begins shaping it.
 
-This pattern of fission is the engine of Grukar expansion. A successful colony never remains static—it grows, splits, grows again, and splits again, sending daughter colonies outward in every direction along the frontier of viable land. The Grukar spread by budding rather than by march and conquest: a colony that has gathered enough mass to fracture sheds a daughter, and the daughter settles the nearest ground nobody holds.
+This pattern of fission is the engine of Grukar expansion. A successful colony never remains static—it grows, splits, grows again, and splits again, sending daughter colonies outward in every direction along the frontier of viable land. The Grukar spread by budding: a colony that has gathered enough mass to fracture sheds a daughter, and the daughter settles the nearest ground nobody holds.
 
 ## The Ahk's Quiet Hand
 
@@ -158,15 +161,15 @@ The rare exception is a colony whose Sha has watched a frontier for seasons and 
 No colony is like another, and no colony answers for any other. The body every Grukar shares sets the questions—what to lay, whom to feed to the spawner, when to split—and each colony answers them its own way. Those answers set colonies with or against humans and with or against their own kind.
 
 - **Colony against colony.** Where two colonies' hunting ranges meet, their hunters fight, and the fighting never ends while both nests stand. A colony that loses its stretch of river loses its hunting, and a colony that gains one grows. In Grukarholm this fighting holds the whole population below what the land could feed.
-- **Mother against daughter.** A daughter colony is founded by the troublemakers its mother could not keep, and it knows its mother's ground better than any stranger does. The two are rivals from the night of the abduction, and a daughter often settles close enough to fight over the same game.
+- **Mother against daughter.** A daughter colony is founded by the troublemakers its mother could not keep, and its founders know the mother's ground better than any stranger does; the daughter's own layings learn it only when the new spawner invites a founder. The two are rivals from the night of the abduction, and a daughter sometimes settles close enough to fight over the same game.
 - **Old against young.** An old colony is cautious: its layings carry many guests' worth of knowledge, and its spawner weighs every raid against the herds it has paced for years. A young colony knows little beyond what its founders carried out, is short of Hushk, and goes where an old one would not.
-- **What a colony was fed.** A colony's ways come from its guests. A colony whose guests watched the rivers keeps canoes, as the [[place-lervobor|Lervobor]] nests do; one whose guests learned the marsh lays a cause-walk, as [[place-skathak|Skathak]] does; one that took an empty hall of the Deep Folk holds it as the nest at [[place-dorgenstein|Dorgenstein]] does. Two colonies of the same forest can want different things because different Grukar were invited to dinner in them.
+- **What a colony was fed.** A colony's ways come from its guests. A colony whose guests watched the rivers keeps canoes, as the [[place-lervobor|Lervobor]] nests do; one whose guests learned the marsh lays a cause-walk, as [[place-skathak|Skathak]] does; one that holds a granite tor watches the forest from its crown, as the nest at [[place-dorgenstein|Dorgenstein]] does. Two colonies of the same forest can want different things because different Grukar were invited to dinner in them.
 - **Within the colony.** The spawner and its Hushk pull against each other, the Sha hide what they know from the chamber that would eat it, and the proto-Ahk at the door are guards and heirs at once. A colony is held together by the spawner's management of these quarrels, and it splits when the management fails.
 - **Humans.** Most colonies raid their human neighbors and are fought in return. Some avoid a strong neighbor for generations, because the spawner leaves alone a settlement whose answer could break it. A Sha may watch a road for years and take nothing from it. And on one river of Grukarholm a colony and a hamlet of runaways keep a line between them that neither crosses, at Mevrobor.
 
 ## Relations with Other Peoples
 
-The **Khazari** kill every Grukar they find, without exception and without delay, and the reason is Khazartúrn: they hold that the Grukar are ammunition, and that the only defense against another Second Voice is that there be no Grukar near a hold to be taken up. The Khazari of [[place-vorgald|Vorgald]] on Eilwìth fight the nests for the halls the Deep Folk cut and left.
+The **Khazari** kill Grukar on sight, and the reason is Khazartúrn: they hold that the Grukar are ammunition, and that the only defense against another Second Voice is that there be no Grukar near a hold to be taken up. The Khazari of [[place-vorgald|Vorgald]] on Eilwìth fight the nests for the halls the Deep Folk cut and left.
 
 The **Senali** kill Grukar at the edge of a grove and say nothing about it to anyone. The Senali who remember what was known of the Second Voice before Khazartúrn disagree whether that silence should ever be broken.
 

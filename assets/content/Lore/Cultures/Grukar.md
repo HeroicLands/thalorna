@@ -51,7 +51,7 @@ The Grukar have a culture, and none of them learned it. A Grukar hatches knowing
 
 ## What Hatches With Them
 
-The Grukar tell no story of where they came from, because they tell no stories. What a colony knows of the past is what was fed into its layings: the roads a guest walked, the walls it studied, the fight it survived. A colony remembers the shape of a river crossing three layings back and nothing at all about the colony it budded from. It has no first ancestor, no founding and no age before its own spawner, and the oldest thing any Grukar knows is the scent of the Ahk that laid it.
+The Grukar tell no story of where they came from, because they tell no stories. What a colony knows of the past is what was fed into its layings: the roads a guest walked, the walls it studied, the fight it survived. A colony remembers the shape of a river crossing three layings back, and its young know nothing of the colony it budded from until one of the founders who hatched there has been invited to dinner. It has no first ancestor, no founding and no age before its own spawner, and the oldest thing any Grukar knows is the scent of the Ahk that laid it.
 
 ## The Colony Is Everything
 
@@ -63,7 +63,7 @@ The Grukar judge nothing aloud, because they have nothing to judge with but the 
 
 The spawner never sees its colony's ground. It lies in the chamber, and the world reaches it in three ways: through what it is fed from the larder, through the scent of every Grukar that comes to the chamber, and through the Sha. A larder that thins, Hushk that come in smelling of wounds, and hunters that come in lean are the whole of a spawner's news, and the frontier peoples who have watched a nest through a season say they can see its decisions follow that news a laying behind.
 
-Every decision is a laying, and every laying is late. An Uk clutch answers a need six weeks after the spawner felt it, a Hushk clutch twelve, and a Sha clutch eighteen. A spawner therefore decides by what it expects rather than by what it sees: it lays Hushk for the raid it expects a season from now, Uk for the work the thaw will bring, and Sha when the colony's edge has grown too wide for the minds it has. It weighs each against the larder, because the larder pays for every egg.
+Every decision is a laying, and every laying is late. An Uk clutch answers a need six weeks after the spawner felt it, a Hushk clutch twelve, and a Sha clutch eighteen. A spawner therefore decides by what it expects: it lays Hushk for the raid it expects a season from now, Uk for the work the thaw will bring, and Sha when the colony's edge has grown too wide for the minds it has. It weighs each against the larder, because the larder pays for every egg.
 
 A spawner does not decide alone in practice, because the Sha decide what it hears. A Sha that wants a raid lets the chamber smell the Hushk's wounds and the rival colony's marks; a Sha that wants the colony quiet brings home news of soldiers. The spawner knows its Sha shape its news, and the Sha know that it knows. What a colony does is the outcome of that quarrel, settled a laying at a time.
 
@@ -73,7 +73,7 @@ A colony learns in jumps. Between one invitation and the next it learns nothing 
 
 The jumps leave seams. Grukar hatched before a guest was eaten do not know what the guest knew, so a colony carries several layings' worth of knowledge at once, and they disagree. Older Uk keep to a ford that silted up two summers ago while the young ones cross at the new bar below it. Older Hushk fear a fort whose garrison has gone home. A watcher who knows which Grukar are old and which are young can read in a raiding party which of its members know the newest thing the colony knows.
 
-A colony forgets as plainly as it remembers. What no guest carried dies with the last Grukar that hatched knowing it, and a colony that has not invited a guest in years is running on old knowledge. A daughter colony takes away only what its founders hatched with, so it knows its mother's ground up to the night of the abduction and nothing after. From then on the two colonies remember different worlds, and the difference widens with every guest.
+A colony forgets as plainly as it remembers. What no guest carried dies with the last Grukar that hatched knowing it, and a colony that has not invited a guest in years is running on old knowledge. A laying carries the body's common inheritance, the spear, the safe fungus and the postures, and what the spawner has eaten; it does not carry what the spawner itself hatched knowing. A new spawner has eaten nothing, so a daughter colony's first layings hatch knowing less than the founders who carried it out. The founders know the mother's ground up to the night of the abduction, and that knowledge reaches the daughter's young only when the new spawner invites one of them. A young spawner puts that off for as long as a founder is the only mind that knows the new ground, so a daughter colony runs for years on two knowledges: the founders' and the young's. From the first invitation on, mother and daughter remember different worlds, and the difference widens with every guest.
 
 The cost is the colony's best minds. A guest's knowledge goes into the next laying and the guest does not, so a colony that keeps what its Sha learned keeps none of its Sha's ability to learn more. The Sha know this better than anyone, and it is why every one of them lives balanced between being useful and being eaten.
 
@@ -166,7 +166,7 @@ The age ladder is short. A Grukar hatches from its caste's laying knowing its wo
 
 ## No Two Colonies Alike
 
-Every colony keeps the ways above, and no two keep them alike, because each is shaped by the guests it has eaten and the ground it holds. A colony fed by river-watchers keeps canoes and hidden walks along the banks; one fed by a Sha that studied a fort keeps away from the fort and raids the farms behind it; one whose last guest was a Hushk that survived a burning keeps its Hushk close and its raids short. Old colonies are cautious and young ones bold, and a daughter colony and its mother hate each other as no other two colonies do, because each knows the other's ground. [[lore-grukarfolk#divisions|Grukar Folk]] sets out the quarrels between and within colonies.
+Every colony keeps the ways above, and no two keep them alike, because each is shaped by the guests it has eaten and the ground it holds. A colony fed by river-watchers keeps canoes and hidden walks along the banks; one fed by a Sha that studied a fort keeps away from the fort and raids the farms behind it; one whose last guest was a Hushk that survived a burning keeps its Hushk close and its raids short. Old colonies are cautious and young ones bold, and a daughter colony and its mother hate each other as no other two colonies do, because the daughter's founders know the mother's ground. [[lore-grukarfolk#divisions|Grukar Folk]] sets out the quarrels between and within colonies.
 
 ## Living Beside a Colony
 
@@ -184,7 +184,7 @@ Each side understands the arrangement differently.
 
 The wrong the Grukar commit by their own purpose is the colony that dies in good order. When the place a colony lives in fails, from drought, famine or fouled water, the spawner does what it always does, harder: it rations, sends the hunters farther, lays fewer mouths and waits. It never orders a march, because every course it can weigh is a way of continuing here. A dying colony is very often a well-managed one, its spawner attending to the arrangements to the last.
 
-The blind spot is that the colony eats its own best minds: a colony that keeps what its Sha learned keeps none of its Sha's ability to learn more. The Sha are the only Grukar that see either fault, and they have no way to say it. When the end of a dying colony is plain enough, two Sha of one mind find a Hushk with a grievance, raid the spawn-chamber, cut out a proto-Ahk and run with it until it wakes fertile. Half the colony lives. The other half stays where it stood, in the ordered care of its spawner, and dies of whatever drove the others out.
+The blind spot is that the colony eats its own best minds. The Sha are the only Grukar that see either fault, and they have no way to say it. When the end of a dying colony is plain enough, two Sha of one mind find a Hushk with a grievance, raid the spawn-chamber, cut out a proto-Ahk and run with it until it wakes fertile. Half the colony lives. The other half stays where it stood, in the ordered care of its spawner, and dies of whatever drove the others out.
 
 ## See Also {#see-also}
 

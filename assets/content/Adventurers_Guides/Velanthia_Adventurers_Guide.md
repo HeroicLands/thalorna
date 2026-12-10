@@ -156,7 +156,7 @@ Behind the three princes stand the officers who do the work. [[being-trvkmvrnch|
 - **Pay a toll knowing what it buys.** On the eastern edge a koser is a safe-conduct and the toll for it, and the ataman of the Khorad Host wants for himself the toll that the river communities pay the tribe.
 - **Bargain in the square and cross the gate.** At Tveskavesh a bargain struck in the square binds until the wagon has crossed the south gate.
 - **Do not cut a standing oak at the Horse Oaks.** The villages of the bluff sell windfall and nothing standing, and a mill-wright who cuts without leave finds them at his back.
-- **Never bargain with a nest.** No Velanthian does, and no prince can make an agreement that binds a nest or the tribes behind it. A Grukar that appears to cooperate does so at a Sha's direction, and it is a pretense.
+- **Never bargain with a nest.** No Velanthian does, and no prince can make an agreement that binds a nest or the tribes behind it. A Grukar that appears to cooperate does so at a Sha's direction, and it binds the nest to nothing.
 - **Never cross a line at Mevrobor.** The strip between the hamlet's ditch and the nest's blazed trunks belongs to neither, and a stranger who walks onto it, or hunts the ridge, breaks what the hamlet has kept for a generation.
 
 ## Ways In

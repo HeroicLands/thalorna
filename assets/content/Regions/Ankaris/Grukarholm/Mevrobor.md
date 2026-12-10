@@ -39,7 +39,7 @@ The people of Mevrobor are runaways and their children. The first families came 
 
 They live on what the meadow and the water give. Rye grows on two strips inside the ditch, pigs root in the pine mast on the hamlet's side of the river, and the hives in the hollow pines give honey and wax. [[being-brlndvshv|Brelana Duvashov]] poles up to the hamlet's landing twice a year, the farthest of her eleven landings, with salt, iron and needles, and takes the wax and honey down to the forts.
 
-No prince taxes Mevrobor and no warden comes to it. [Teshora Milvanich]{.name data-type="being/npc"}, who came up the river as a girl with the first families, speaks first at the hamlet's fire, and what the fire agrees is what the hamlet does.
+No prince taxes Mevrobor and no warden comes to it. [[being-tshrmlvnch|Teshora Milvanich]], who came up the river as a girl with the first families, speaks first at the hamlet's fire, and what the fire agrees is what the hamlet does.
 
 ## The Present {#present}
 
@@ -51,7 +51,7 @@ The nest raided the hamlet twice in its first summer. The rider had dug the ditc
 
 ## Dangerous Neighbors
 
-The nest is the danger, and every child of the hamlet is taught where the line runs before it is taught to swim. Downriver the other canoe nests of Lervobor raid the bank villages, and none of them has any arrangement with Mevrobor. The forts of Brevavesh are a danger of another kind: the prince's wardens can take a runaway tenant back to his hall and a deserter back to his Host.
+The nest is the danger, and every child of the hamlet is taught where the line runs before it is taught to swim. Downriver the other canoe nests of Lervobor raid the bank villages, and none of them has any arrangement with Mevrobor. The forts of Brevavesh are a danger of another kind: the prince's wardens count the hamlet's people as runaways and deserters, and they can take a runaway tenant back to his hall and a deserter back to his Host.
 
 ## What a Party Finds
 
@@ -78,6 +78,9 @@ A party poling up the river finds a landing of split logs below a meadow, a ditc
 [[being-brlndvshv|Brelana Duvashov]]
 : the river-trader whose farthest landing is Mevrobor's
 
+[[being-tshrmlvnch|Teshora Milvanich]]
+: the headwoman who speaks first at the hamlet's fire
+
 [[place-trvgrfrt|Torvogor Fort]]
 : the fort downriver whose warden the hamlet's young people would go to
 
@@ -88,16 +91,16 @@ A party poling up the river finds a landing of split logs below a meadow, a ditc
 
 **How the terms were made.** The nest's terms were never agreed, and no Grukar of it remembers making them. A Sha of the nest watched the meadow from the ridge through the hamlet's first three seasons. It learned enough Velanthian to follow the arguing at the hamlet's fire, it counted the Hushk the ditch had cost, and it watched the first pigs taken off the strip without a fight. Then it came home, and it was invited to dinner. Every laying since has hatched knowing what that Sha knew: the ditch costs Hushk, pigs come to the line when the Hushk walk it, and the canoes pass the landing unbelled. To the nest these are not terms. They are part of what every one of its Grukar knows at hatching, as it knows where the water lies.
 
-**What the nest thinks it has.** The spawner counts the meadow as ground that yields pigs every autumn, and it husbands that ground as it husbands the herds it spares in a lean season. The hamlet's people, to the nest, are part of the meadow. The nest has never taken a person from Mevrobor because a raid on the ditch has always cost more than the pigs, and it is not restrained by anything else. Its present Sha keeps the young Hushk pointed downriver, at the bank villages, and the Hushk this season are many: the canoes met the bell at Zvek Bregad twice in the spring and came home short.
+**What holds the nest back.** The nest has never taken a person from Mevrobor because a raid on the ditch has always cost more than the pigs, and it is not restrained by anything else. Its present Sha keeps the young Hushk pointed downriver, at the bank villages, and the Hushk this season are many: the canoes met the bell at Zvek Bregad twice in the spring and came home short.
 
-**The daughter colony.** This spring the nest budded. A Sha, a Hushk with a grievance and a knot of Uk carried a proto-Ahk downstream and woke it on a pine ridge two bends below the hamlet. The founders hatched in the mother nest and know the line. The daughter's own first laying of Uk hatched six weeks after the waking, knowing only what the new spawner had been fed, which is nothing of Mevrobor. They are the small Grukar who crossed the ditch. The mother nest's Hushk have found them on the strip twice and fought them there, and the mother counts the strip as its own ground under attack.
+**The daughter colony.** This spring the nest budded. A Sha, a Hushk with a grievance and a knot of Uk carried a proto-Ahk downstream and woke it on a pine ridge two bends below the hamlet. The founders hatched in the mother nest and know the line, but they know it as the mother's: to them the pigs on the strip are the mother's larder, and the hamlet is the mother's herd, which a rival colony takes from. The daughter's own first laying of Uk hatched six weeks after the waking with the body's common inheritance and nothing else, because the new spawner has eaten no guest, and they do not know that the ditch costs Grukar. The founding Hushk drove a party of them across the ditch, and they are the small Grukar the hamlet saw. The mother nest's Hushk have found them on the strip twice and fought them there, and the mother counts the strip as its own ground under attack.
 
 > [!TIP]
-> The daughter's raiders are told apart by what can be seen: they are all young Uk with no Hushk among them, their tracks run downstream, and the mother nest's Hushk chase them off the strip. A hunter who knows Grukar scent marks can find the daughter's new line on the ridge two bends down.
+> The daughter's raiders are told apart by what can be seen: they are young Uk with one Hushk's large print among their small ones, their tracks run downstream, and the mother nest's Hushk chase them off the strip. A hunter who knows Grukar scent marks can find the daughter's new line on the ridge two bends down.
 
 **What the hamlet can do.** Four courses lie open, and the GM decides how each turns out.
 
-- **Teach the daughter the line.** The hamlet keeps its ditch, drives pigs to the daughter's new line when its Hushk walk it, and keeps doing so until a Sha of the daughter has watched the meadow long enough to be invited. That takes a season at the least, and nothing tells the hamlet when it has worked.
+- **Teach the daughter the line.** The hamlet keeps its ditch hard and drives pigs to the daughter's own line when its Hushk walk it, so that the founding Sha learns the arrangement as the daughter's own. Nothing of it reaches the daughter's young until the new spawner invites that Sha, which a young spawner puts off while the Sha is its only mind for the new ground; that may take years, and nothing tells the hamlet when it has happened. Meanwhile the mother nest watches pigs go to a rival's line.
 - **Let the colonies settle it.** The mother is larger and usually wins, but the fight is fought on the strip, and a nest that loses Hushk on the strip may look at the pens behind the ditch.
-- **Bring the forts.** The warden of Torvogor would pay to know the way to a nest, and a company that comes upriver against the daughter passes Mevrobor on the way and writes it on the warden's roll.
+- **Bring the forts.** The warden of Torvogor wants the way to a nest for his roll and would pay for it from his own purse, and a company that comes upriver against the daughter passes Mevrobor on the way and writes it on the warden's roll.
 - **Leave.** The young people's road downriver ends in a pardon only if the prince grants one, and the rider cannot go with them.
