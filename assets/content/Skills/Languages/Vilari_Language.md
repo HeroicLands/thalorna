@@ -147,6 +147,10 @@ data:
       replaces: os
       attachesTo: [adj]
       examples: ["dayos > dayimmon"]
+    - form: "-oi"
+      gloss: "the plural ending"
+      attaches: "a noun or an adjective, by the plural rule"
+      examples: ["talothos > talothoi", "harlen > harlenoi"]
     - form: "an-"
       gloss: "the reverse of it"
       attaches: "prefixed"

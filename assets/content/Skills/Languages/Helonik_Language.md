@@ -71,6 +71,14 @@ data:
       attaches: "replaces a closing vowel"
       replaces: vowel
       examples: ["lókh- > lókhion, a place of ambush"]
+    - form: "-ea"
+      gloss: "a place name of the old stock"
+      attaches: "added"
+      examples: ["frél- > Frelea, shore place"]
+    - form: "-on"
+      gloss: "a place name of the old stock, or a man's given name"
+      attaches: "added"
+      examples: ["krithpédh- > Krithpedhon, barley plain"]
     - form: "-ikos"
       gloss: "belonging to it; a man's name on an eastern root in Bizarian"
       attaches: "replaces a closing vowel"

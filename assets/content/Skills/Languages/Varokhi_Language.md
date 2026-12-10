@@ -5171,6 +5171,18 @@ data:
       sense: a wood
       examples: [Dunkelwald, Vristwald]
     - {form: -wern, position: closing, kind: place, sense: a lake, examples: [Falkwern]}
+    - form: -a-
+      position: link
+      sense: "a linking piece at the seam, with no sense of its own"
+      examples: [Wítharik]
+    - form: -i-
+      position: link
+      sense: "a linking piece at the seam, with no sense of its own"
+      examples: [Edrigar]
+    - form: -en-
+      position: link
+      sense: "a linking piece at the seam, with no sense of its own"
+      examples: [Eichengrund, Dorgenstein, Falkenstein]
   naming:
     edges:
       - {edge: openConsonant, sounds: [b, d, f, g, h, m, r, s, th, v, w], vowel: true}

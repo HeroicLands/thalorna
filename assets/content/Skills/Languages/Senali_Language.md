@@ -7749,7 +7749,7 @@ data:
     - {name: ellevirsa, tongue: senali, built: [ellevi, -rsa]}
     - {name: nìlkitti esselinto, tongue: senali, kind: given, built: [nìlki, -tti, esseli, -nto]}
     - {name: The Oak-Warden's Sayings, tongue: translation}
-    - {name: sorvel ortinnoren saunari, tongue: senali, built: [torvel, ortinno, -ren, saunari]}
+    - {name: sorvel ortinnoren saunari, tongue: senali, built: [torvel, ortinno, saunari]}
     - {name: sorvel ortinno, tongue: senali, built: [torvel, ortinno]}
     - {name: Oak-Warden, tongue: translation}
     - {name: sorvel saumikki, tongue: senali, built: [torvel, saumikki]}
@@ -7786,7 +7786,7 @@ data:
     - {name: kilpente, tongue: senali, kind: byname, built: [kilpe, -nte]}
     - {name: lonkunto, tongue: senali, kind: byname, built: [lonku, -nto]}
     - {name: The Gathering on the End, tongue: translation}
-    - {name: oltandiren aulirakko, tongue: senali, built: [oltandi, -ren, aulira, -kko]}
+    - {name: oltandiren aulirakko, tongue: senali, built: [oltandi, aulira, -kko]}
     - name: tellakitta eilavanto
       tongue: senali
       kind: given
@@ -7804,7 +7804,7 @@ data:
     - {name: tirvalitta, tongue: senali, kind: given, built: [tirvali, -tta]}
     - {name: tirvalitta tirvali, tongue: senali, kind: given, built: [tirvali, -tta, tirvali]}
     - {name: The Praise of the One Who Stays, tongue: translation}
-    - {name: sendeppinnoren tellame, tongue: senali, built: [sendeppinno, -ren, tellame]}
+    - {name: sendeppinnoren tellame, tongue: senali, built: [sendeppinno, tellame]}
     - {name: lapurinto, tongue: senali, kind: byname, built: [lapuri, -nto]}
     - {name: kalpinto, tongue: senali, kind: byname, built: [kalpi, -nto]}
     - {name: nuuvanto, tongue: senali, kind: byname, built: [nuuva, -nto]}

@@ -4579,6 +4579,7 @@ data:
       tongue: atarzadi
       gloss: "Master of Fire: the senior priest of a major fire-temple"
       built: [shekhul]
+    - {name: shekhulsighot, tongue: atarzadi, built: [shekhul, sighot]}
     - name: toqel
       tongue: atarzadi
       gloss: "to keep: Keeper of the Unconsuming Flame"
