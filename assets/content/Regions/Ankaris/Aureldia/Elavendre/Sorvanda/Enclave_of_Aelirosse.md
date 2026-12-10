@@ -59,6 +59,24 @@ The enclave and the Áelendan keep one law between them: no standing silver birc
 
 Whether Sóurimel's villagers understand what they live beside is a matter on which the Senali have never been asked and the Áelendan decline to speculate.
 
+:::secret
+Aelirosse wants [[place-sourimael|Sóurimel]]'s coppice pulled back from its western edge to the bound it remembers, and the wood beyond that bound let grow.
+
+A grove grows new ground only at its edges, and a Senali child is born only on new ground. Aelirosse's edge runs west, toward the village, and the village cuts hazel, withy and charcoal wood on that side, a stool at a time and a generation at a time. It fells no silver birch, so it keeps the birch law to the letter, and every cut it makes is ground the grove cannot grow into. The old of Aelirosse count the coppice in children the grove has not borne.
+
+Sóurimel stands on an arrangement nobody will produce in writing. The Áelendan who let the village stand asked Aelirosse first, and Aelirosse said yes to a bound named in so many words, one the enclave can still walk step by step. The Áelendan who carried that yes are long dead, the Tradition Keepers' telling of the arrangement names no bound, and the coppice has crept east across it. The village and the tribes know the arrangement in general. Aelirosse knows its words, and the Senali forget nothing.
+
+The enclave is divided on when to ask.
+
+- **The old,** who cannot leave the grove, want it asked now: the coppice let go back to wood east of the remembered bound, and the village left its deadfall and the ground west of it.
+- **[[being-lauppivosolme|Lauppivo Solmerinto]]** and the Senali who have married, fostered and kept friendships at the edge want it to wait. Sóurimel is under the [[affiliation-alndnwrdns|Wardens]]' questions over the bark cut from [[place-wkngstnd|the Waking Stand]], and a village under suspicion that is asked for its living as well may break.
+- **[[being-orvakkatnilki|Orvakkatti Nìlkinte]]** holds the matter between Aelirosse and the Áelendan. He has not sent it to [[affiliation-nclvthlss|Ethalosse]], because whatever goes through Ethalosse reaches the crown, and Sóurimel is an Élavendri village.
+
+The request, when it comes, goes to [[affiliation-mtslvrfrsts|the Moot of the Silver Forests]], which settles what the tribes owe the forest between them and is already divided over the bark. Sóurimel lives by its charcoal, and it believes its sufferance lapses the day it stops keeping its side. The priestess [[being-melvesaelarv|Mélvesa Elarven]] counsels the village to give way, and the charcoal-burners refuse. The Tradition Keepers would have to set their song beside the Senali's memory in front of the Moot, and they do not want to learn that the song has lost a line.
+
+A party meets this when Sóurimel hires it to learn what the Senali want before the Moot meets, when a Tradition Keeper asks it to find the bound on the ground, or when an Áelendan neighbor of Aelirosse asks it to stand with the village if the Moot closes the coppice.
+:::
+
 ## Defense {#arms}
 
 The enclave is protected the way every Senali enclave is protected: not by force, but because the paths that lead to Aelirosse have a way of leading elsewhere. Its Áelendan neighbors are the exception, and their coming and going is ordinary.

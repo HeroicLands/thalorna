@@ -57,10 +57,10 @@ data:
     height: {female: {min: 5' 3", max: 6' 0"}, male: {min: 5' 6", max: 6' 4"}}
   english: {demonym: "Elavendrian", reading: "el-uh-VEN-dree-un", land: "Elavendria"}
 
-# terran_analog: "Northern France and Switzerland (the Pelwar courtly sphere with its bardic colleges and an Alpine highland interior). Carries over: courtly aristocratic houses, bards, mountain monasteries and highland kin peoples. Departs: the Élavendri live openly beside the Elder Races, and the ancestor tribes (Áelendan) hold the ranges as pact-bound keepers of the old ways."
+# terran_analog: "Northern France and Switzerland (the Pelwar courtly sphere with its bardic colleges and an Alpine highland interior). Carries over: courtly aristocratic houses, bards, mountain monasteries and highland kin peoples. Departs: the Élavendri have the longest contact with the Elder Races and still deal with the Senali only through the Áelendan, and the ancestor tribes (Áelendan) hold the ranges as pact-bound keepers of the old ways."
 ---
 
-The Élavendri are the only human people in [[place-ankrscntnnt|Ankaris]] who live beside the Elder Races openly and as equals, and it has marked them more deeply than they usually admit. A culture that has spent centuries in the company of things older and stranger than itself acquires a particular manner: courteous, allusive, patient, and quietly certain that the obvious explanation is rarely the whole one. Their cities are built to be beautiful—towers of pale stone, bridges woven through with living vines, gardens where the line between cultivated and wild has been deliberately blurred—and the blurring is the point and not an effect.
+The Élavendri are the human people of [[place-ankrscntnnt|Ankaris]] with the longest contact with the [[lore-flksenali|Senali]], who stay in their groves and deal with the kingdom only through the Áelendan who carry, and that contact has marked them more deeply than they usually admit. A culture that has spent centuries in the company of things older and stranger than itself acquires a particular manner: courteous, allusive, patient, and quietly certain that the obvious explanation is rarely the whole one. Their cities are built to be beautiful—towers of pale stone, bridges woven through with living vines, gardens where the line between cultivated and wild has been deliberately blurred—and the blurring is the point and not an effect.
 
 ## The Houses and the Old Blood
 
@@ -101,7 +101,7 @@ The consequence is that the Élavendri are unimpressed by displays. Power casual
 
 The magic they study is the [[affiliation-zemorhodhis|Zemor Hodhis]], the Six Ways, as [[affiliation-ordoarcanis|the Thordimalon]] teaches it, and the houses' ties with the Order are very close: the [[affiliation-univperavel|University of Péravel]]{.name} and the Order's chapterhouses are where a well-bred Élavendri learns the art. The bond is a real point of tension with the Áelendan, who actively dislike the Order and do not tolerate its meddling in their sacred sites.
 
-Because the [[lore-flksenali|Senali]] walk openly among them, the Élavendri also have a settled sense of proportion about their own arts. They know what a truly old practitioner looks like, and the knowledge prevents a certain kind of human vanity.
+Because the Senali have been their neighbors for centuries, the Élavendri also have a settled sense of proportion about their own arts. They know what a truly old practitioner looks like, and the knowledge prevents a certain kind of human vanity.
 
 ## Prophecy, and the Long View
 

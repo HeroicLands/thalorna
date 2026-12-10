@@ -48,6 +48,9 @@ data:
     - mtslvrfrsts
     - groveconcl
     - bardicolgs
+    - nclvthlss
+    - nclvlrss
+    - nclvsrnthl
   follows: []
   party: {size: standard, archetypes: []}
   packFolder: adventures
@@ -78,6 +81,19 @@ The stake is the crown's ceiling. Élavendren legitimacy runs through the old bl
 **The Wardens and the tribes.** The Warden-Captain [[being-golmarenkara|Gólmaren]] counts the places the Wardens cannot cover. At the Fen Door [[being-keldiradhar|Kéldira]] keeps the watch alone. At the Lodge, the common council of the tribes under its Speaker, [[being-khoradeldhrg|Khoradel]], is divided over whether to tell the crown plainly that a hired guard taken on an Araelwen is dealt with as a desecrator, and the [[affiliation-mtslvrfrsts|Moot of the Silver Forests]] under [[being-talmenatirin|Tálmena]] is divided over what to carry to the Senali about a strip of bark cut from [[place-wkngstnd|the Waking Stand]].
 
 **The Colleges and the groves.** [[being-kurthandlauv|Kurthand Láuvinnde]], Master of [[affiliation-clgline|the College of the Line]], has not said whether the College will sing the heir's line at the fair. The [[affiliation-groveconcl|Grove Council]] petitions the court against the Order's licenses every season and has begun to say that the crown that permits the hiring shares the breach. At Elanmere the grovekeeper [[being-lanthevileha|Lánthevile Halren]] is mapping burned shrines that the crown's garrison cannot explain.
+
+**The Senali.** None of the three enclaves comes down, and each wants something this season that a human faction stands in the way of. [[affiliation-nclvthlss|Ethalosse]] wants the Royal Loremaster's scroll on the [[miscgear-heartofdhirikri|Heart of Dirikri]] carried up to its court and the Heart left where it lies, while some of its young want the Heart brought to a grove. [[affiliation-nclvlrss|Aelirosse]] wants [[place-sourimael|Sóurimel]]'s coppice pulled back from its western edge, and means to take it to the Moot, not through Ethalosse. [[affiliation-nclvsrnthl|Serenthale]] wants the innermost licensed blocks behind Liranel closed, and has gone around Ethalosse to ask the Áelendan of Lirve to withhold their part of the license. Each enclave is divided over how and when to press: Ethalosse's young against its old, Aelirosse's elders against those with ties at the edge, and Serenthale's lords between staying unfound and asking.
+
+**What each party wants:**
+
+| Party                            | Wants                                                                                                                | Fears                                                   |
+| -------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| The crown, under Queen Áurenthe  | the balance kept and the heir's line sung at Elanmere                                                                | being believed to have taken the Order's side           |
+| Prince Yélaras                   | the Wardens' leave to walk the margin of the Silver Forests                                                          | the tribes' verdict on his line at the fair             |
+| The University and the Order     | their scholars past the margins and what they bring back cataloged                                                   | the Wardens coming down to Péravel to ask               |
+| The Wardens and the tribes       | every Araelwen kept against every outsider, and the bark-cutter found                                                | more ground to cover than the Wardens have Wardens      |
+| The Colleges and the groves      | the Order's licenses withdrawn                                                                                       | a crown that shares the breach by permitting the hiring |
+| The Senali of the three enclaves | the Heart left and the scroll carried up, Sóurimel's coppice pulled back, the innermost blocks behind Liranel closed | a grove cut back further, and Serenthale found          |
 
 ## The Arcs
 

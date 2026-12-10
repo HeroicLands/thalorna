@@ -120,7 +120,7 @@ Midhalión dates by [[lore-commoncal|the Vilérian Calendar]]: years counted Aft
 : independent western peninsula
 
 [[place-elavendre|Élavendre]]
-: woodland kingdom where Senali and humans live as equals
+: woodland kingdom where the Senali answer through the Áelendan who carry
 
 [[place-eilwith|Eilwìth]]
 : the Misty Isle

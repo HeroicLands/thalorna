@@ -59,6 +59,26 @@ The royal family and the aristocracy of the [[affiliation-kngdmlvndr|Kingdom of 
 
 The court's last great question to Ethalosse stands unanswered. When Péravel asked, through two carriers, how the Senali hold that the world ends, what came down was [[lore-gatheringend|The Gathering on the End]], the account of a convocation that has never reached accord, with the gathering's standing as its answer: "We have not agreed. Ask again when you have a speech of your own."
 
+:::secret
+Ethalosse wants the Royal Loremaster's scroll carried up to the court of worked stone, with every copy made of it, and the [[miscgear-heartofdhirikri|Heart of Dirikri]] left where it lies in [[place-ukuaraelwen|Úkua-Araelwen]].
+
+The request came down with two carriers once word of [[being-aelithraenewyn|Áelithra Énevin]]'s proposal reached the tribes. It asks for the scroll and says nothing of the Heart. The crown has not answered. The queen cannot order her Loremaster to give up the one text the court holds on the Heart without saying why, and she cannot refuse the Senali without the tribes hearing of it. The Loremaster wants the scroll's broken lines made whole and her name on the reading, and she has sent a fair copy to her chapter of the [[affiliation-ordoarcanis|Thordimalon]].
+
+The enclave is not of one mind about the Heart, and the division follows the pull.
+
+- **The young.** Ethalosse is the smallest of the three enclaves, and its grove has the least new ground; it has borne few children in many human lifetimes. A thing that quickens growth could raise in a few years ground the grove takes centuries to grow. Some of the young, who travel and know what the Order does with what it finds, want the Heart carried to a grove, and to Ethalosse first. One of them is abroad in the lowlands with a cutting in a box, looking among the parties hired in [[place-beravel|Péravel]] for one that would bring the Heart east and not to the Loremaster.
+- **The old.** The elders cannot leave the court, and they decide. They want the Heart left, and they give the carriers no reason. They remember exactly what they knew of the Heart before the scroll was found, and they keep it as they keep the silence over the Second Voice.
+
+[[being-raltilaoltes|Raltila Oltessanto]] holds the enclave to the word the elders made, and she wants the young Senalo's bargaining stopped, because a Senalo who bargains with humans directly breaks the carrying she keeps.
+
+Nobody knows whether the Heart would work inside a grove at all, where a working that is not the Senali's own does not start. The setting fixes no reason for the elders' refusal, and two readings set the table differently:
+
+1. **They fear it.** A grove that grows in a season is ground its people have not grown into, and the elders have seen what comes of hurrying a grove once. The young are bargaining toward a harm only the old remember.
+2. **They guard their own rule.** A grove that bore many children at once would fill with young who travel and disagree, and the old who decide would be outnumbered. The young are right, and the elders' silence is politics.
+
+A party hired by the Loremaster finds an Áelendan carrier waiting at the Araelwen's edge with the enclave's request; a party hired by the young Senalo is asked to carry the Heart up to a court whose lord forbids it.
+:::
+
 ## Defense {#arms}
 
 Walls and armies do not protect a Senali enclave. A path that leads to one uninvited leads somewhere else. At Ethalosse the long open way to the court is watched, and visitors are seen arriving for a considerable time before they arrive. Ethalosse is the one Senali settlement in Élavendre a human has a realistic chance of being invited to, which is not the same as a realistic chance.

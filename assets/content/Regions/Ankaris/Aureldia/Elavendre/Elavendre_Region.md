@@ -3,7 +3,7 @@ shortcode: elavendre
 name: {full: Élavendre Region, elav: [Élavendre]}
 type: place
 subType: region
-description: "Woodland kingdom where Senali and humans coexist in a culture of music, prophecy, and ancient magic—the only human realm in Ankaris where the Elder Races walk openly as equals."
+description: "Woodland kingdom of music, prophecy and ancient magic, and the human realm with the longest contact with the Senali, who stay in their groves and answer the crown only through the Áelendan who carry."
 data:
   demonym: null
   lore:

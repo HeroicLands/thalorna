@@ -59,6 +59,24 @@ Every [[affiliation-ordoarcanis|Arcane Order]] expedition that comes to Lirve lo
 
 Nothing is taken from Lirve's deep forest without a license, and the license is not the crown's to give alone.
 
+:::secret
+Serenthale wants the innermost licensed blocks of [[place-siralonke|Siralonke]] closed and let grow back, so that its grove can grow east.
+
+The grove runs to the coast cliffs, and the sea is taking its western edge. The cliffs fall a little every winter, and storm salt kills the seaward trees for a bowshot inland. That loss is part of what other Senali mean by Serenthale's concern with the ocean, and the part that can be seen from a boat under the cliffs. A grove cannot walk, and it grows new ground only at its edges. To the west is the sea, and to the east the licensed belt behind [[place-liranel|Liranel]] comes a block nearer with every license. Serenthale is losing ground on both sides, and a grove that loses ground bears no children and loses its old first.
+
+The Senali of Serenthale remember exactly where the wood stood before the first license, and they hold that every numbered block on the tally-house roll was the grove's ground. Bounds on a roll can be moved, and their memory cannot.
+
+The enclave is divided over how to ask.
+
+- **[[being-rukkolaelvir|Rukkola Elvìrinte]]** wants Serenthale left unfound. A request to close the innermost blocks tells every fellow of the [[affiliation-ordoarcanis|Arcane Order]] in Liranel which way to walk, and she will not have it made.
+- **[[being-silkelehalle|Sìlkele Hallesinto]]** and the singers she has taught hold that the grove cannot wait out another century of licenses, and that a found enclave can be lived with and a shrinking one cannot.
+- **[[being-seittavonwomi|Seittavo Nwominto]]** has taken the middle course. He has gone out to an Áelendan elder of Lirve and asked that the Áelendan withhold their part of the license for the innermost blocks when it next comes up, and he has not said why.
+
+That course goes around [[affiliation-nclvthlss|Ethalosse]], through which the Senali of Élavendre deal with human powers. Going around Ethalosse breaks the carrying that [[being-raltilaoltes|Raltila Oltessanto]] keeps. The course also sets the Áelendan of Lirve against the forest court, against timber factors such as [[being-garrelpelth|Garrel Pelthal]] who hold licenses in the belt, and against a crown that takes Lirve's finest timber under those licenses. The Arcane Order wants the old forests smaller and Serenthale found, and a block closed without a reason given is the first map of the enclave it has ever had.
+
+A party meets this when a timber factor hires it to learn why the Áelendan of Lirve will not consent to his renewal, when the Arcane Order hires it to walk the blocks whose license is held up, or when Seittavo comes out to a party at the margin, at the enclave's choosing, to learn what the forest court means to do.
+:::
+
 ## Defense {#arms}
 
 The [[affiliation-alndnwrdns|Áelendan Wardens]] patrol the approaches as they patrol every sacred ground, and at Serenthale the arrangement differs in one respect: the Wardens do not know where the enclave is. They know the country it is in, they turn back anyone who goes too far into it, and they have never asked for more than that. Past them, the paths that lead to a Senali enclave lead elsewhere.
