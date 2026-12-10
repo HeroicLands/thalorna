@@ -6,7 +6,7 @@ subType: npc
 description: "A Grukar-Sha of the Hornhall nest in the Aiòrnfells heights, seen on the crest above Haifold's summer pastures by the Vardain herders, who is watching the valleys of Vorgald Hold for a way in the hold does not guard."
 tags: []
 data:
-  icon: icon-orchead
+  icon: icon-person
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Sha of the Hornhall nest
@@ -25,15 +25,15 @@ data:
   appearance:
     eye_color: amber
     hair_color: black
-    skin_color: olive
+    skin_color: tawny
     complexion: [rough]
-    extra_features: [frostbite scars on the hands and ears, a thin, stooped frame]
+    extra_features: [frostbite scars on the fingers and face, a thin, stooped frame]
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Fellwatch is a [[being-grkrsh|Grukar-Sha]] about six years out of the egg, 5'3" and light build, thin and stooped, with rough olive skin, black bristles and amber eyes. Its hands and ears carry the pale scars of frostbite from seasons spent lying out on the crest. It wraps itself in a gray sheepskin and carries a Vardain shepherd's crook. Use the Grukar-Sha's statistics.
+Fellwatch is a [[being-grkrsh|Grukar-Sha]] about six years out of the egg, 5'3" and light build, thin and stooped, with a rough, pale brown hide, a low ridge of black bristle and amber eyes. Its fingers and face carry the pale scars of frostbite from seasons spent lying out on the crest. It wraps itself in a gray sheepskin and carries a Vardain shepherd's crook. Use the Grukar-Sha's statistics.
 
 # Dossier {#dossier}
 

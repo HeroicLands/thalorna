@@ -32,14 +32,12 @@ data:
     frame: {heavy: 17, light: 2, massive: 1}
     eye_color: {amber: 4, yellow: 3, dark_brown: 2, grey: 1}
     hair_color: {black: 7, dark_brown: 3}
-    skin_color: {olive: 7, swarthy: 2, dark_brown: 1}
-    complexion: {rough: 4, leathery: 3, blotchy: 2, oily: 1}
-    hair_texture: {straight: 4, coily: 2, wavy: 2, curly: 1}
-    hair_style: {long: 3, locked: 3, shaved_sides: 2, shaved: 2, cropped: 2, braided: 1}
-    face_shape: {broad: 4, square: 3, angular: 3, long: 1}
-    nose: {broad: 5, crooked: 3, snub: 2, hooked: 1}
-    brow: {heavy: 6, bushy: 3, straight: 1}
-    mouth: {wide: 5, thin: 2, full: 2}
+    skin_color: {brown: 6, tawny: 2, dark_brown: 2}
+    complexion: {blotchy: 5, oily: 3, rough: 1, leathery: 1}
+    hair_texture: {straight: 1}
+    face_shape: {broad: 4, square: 3, angular: 3}
+    nose: {broad: 3, snub: 2}
+    mouth: {wide: 5, thin: 3}
     height:
       female: {min: 4' 4", max: 6' 8"}
       male: {min: 4' 4", max: 6' 8"}
@@ -71,7 +69,7 @@ A spawner does not decide alone in practice, because the Sha decide what it hear
 
 A colony learns in jumps. Between one invitation and the next it learns nothing it can pass on: an Uk dies knowing what it hatched with, a Hushk dies with its fights in it, and a Sha that is never invited takes everything it saw out of the world. At each invitation the colony takes in one guest's lifetime at a stroke, and the next laying hatches knowing what the guest knew. The frontier calls this the colony's dinner and the colony's memory both, and it is the same event.
 
-The jumps leave seams. Grukar hatched before a guest was eaten do not know what the guest knew, so a colony carries several layings' worth of knowledge at once, and they disagree. Older Uk keep to a ford that silted up two summers ago while the young ones cross at the new bar below it. Older Hushk fear a fort whose garrison has gone home. A watcher who knows which Grukar are old and which are young can read in a raiding party which of its members know the newest thing the colony knows.
+The jumps leave seams. Grukar hatched before a guest was eaten do not know what the guest knew, so a colony carries several layings' worth of knowledge at once, and they disagree. Older Uk keep to a ford that silted up two summers ago while the young ones cross at the new bar below it. Older Hushk fear a fort whose garrison has gone home. A Grukar's age shows in its hide, whose colony pattern fades as it grows old, so a watcher who reads the pattern can tell in a raiding party which of its members know the newest thing the colony knows.
 
 A colony forgets as plainly as it remembers. What no guest carried dies with the last Grukar that hatched knowing it, and a colony that has not invited a guest in years is running on old knowledge. A laying carries the body's common inheritance, the spear, the safe fungus and the postures, and what the spawner has eaten; it does not carry what the spawner itself hatched knowing. A new spawner has eaten nothing, so a daughter colony's first layings hatch knowing less than the founders who carried it out: they do not even know where the new ground's water lies, and the founders show them. The founders know the mother's ground up to the night of the abduction, and that knowledge reaches the daughter's young only when the new spawner invites one of them. A young spawner puts that off for as long as a founder is the only mind that knows the new ground, so a daughter colony runs for years on two knowledges: the founders' and the young's. From the first invitation on, mother and daughter remember different worlds, and the difference widens with every guest.
 

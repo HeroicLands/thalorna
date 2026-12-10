@@ -6,7 +6,7 @@ subType: npc
 description: "A Grukar-Sha of the Riidgill nest above Lake Eilìssa's northern shore, seen standing still in the shallows at dusk by the reed-cutters of Koldmir and Brinwold, who named it for the heron it stands like."
 tags: []
 data:
-  icon: icon-orchead
+  icon: icon-person
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Sha of the Riidgill nest
@@ -25,7 +25,7 @@ data:
   appearance:
     eye_color: yellow
     hair_color: black
-    skin_color: olive
+    skin_color: tawny
     complexion: [oily]
     extra_features: [long thin legs and arms, a narrow head held forward, pale mud to the knees]
   packFolder: aureldiaaelwyth
@@ -33,7 +33,7 @@ data:
 
 # Appearance {#appearance}
 
-Stillwader is a [[being-grkrsh|Grukar-Sha]] about four years out of the egg, 5'2" and light build, thin through the body and long in the legs and arms, with oily olive skin, a black crest of bristles and yellow eyes. It holds its narrow head forward, and it stands for long stretches without moving, up to its knees in the shallows, with pale lake mud drying on its legs. It carries a cutter's reed-knife. Use the Grukar-Sha's statistics.
+Stillwader is a [[being-grkrsh|Grukar-Sha]] about four years out of the egg, 5'2" and light build, thin through the body and long in the legs and arms, with an oily, pale brown hide on which its colony's pattern shows faintly, a low ridge of black bristle down its back, and yellow eyes. A strip of sacking is wound round its throat. It holds its narrow head forward, and it stands for long stretches without moving, up to its knees in the shallows, with pale lake mud drying on its legs. It carries a cutter's reed-knife. Use the Grukar-Sha's statistics.
 
 # Dossier {#dossier}
 

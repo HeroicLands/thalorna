@@ -260,7 +260,7 @@ sohl:
 
 ![[grkrsh|Grukar-Sha]]{float=top-left}
 
-You almost missed it. At the edge of the firelight, half turned as if already leaving, stands a figure that barely reads as one of the [[lore-grukarfolk|Grukar Folk]]: thin to the point of gauntness, all sinew and angular bone under gray-green skin drawn tight, about as tall as the squat ones and built like a blade on its edge. Its eyes are large for a Grukar, pale and quick, going over the room. Its long fingers keep moving. When it speaks, it speaks words you know, and the voice is wrong: the mouth shapes the syllables, but the sound comes from somewhere deeper in the chest, and you feel it against your ribs before you understand it. The huge warlord beside it has not moved since it began talking.
+You almost missed it. At the edge of the firelight, half turned as if already leaving, stands a figure that barely reads as one of the [[lore-grukarfolk|Grukar Folk]]: thin to the point of gauntness, all sinew and angular bone under a pale brown hide drawn tight, about as tall as the squat ones and built like a blade on its edge. A strip of dark cloth is wound round its throat, and its wrists are wrapped. Its eyes are large even for a Grukar, dark and quick, going over the room, and the slits of its nostrils open and close as it breathes the room in. Its long fingers keep moving. When it speaks, it speaks words you know, and the voice is wrong: the mouth shapes the syllables, but the sound comes from somewhere deeper in the chest, and you feel it against your ribs before you understand it. The huge warlord beside it has not moved since it began talking.
 
 # Dossier {#dossier}
 
@@ -270,7 +270,7 @@ The name Grukar-Sha is an old human convention. The [[lore-pelwarpepl|Pelwar]] a
 
 ## Presentation
 
-A Sha is lean to gauntness, with narrow shoulders, long limbs and long, dextrous fingers. Its skin is the Grukar gray-green, paler and more mottled than its kin's and often marked with paint or tattoos for concealment. Its features are sharper than other Grukar's, with high cheekbones, pointed ears, shorter tusks and large, pale, watchful eyes. It dresses in dark, plain stuff and carries small, hidden weapons, daggers, bone needles, poison. It moves with a nervous economy and always stands near a way out, a shadow or a protector. Alone among Grukar it speaks human tongues, in a voice made partly by the mouth and partly by the chest-resonance all Grukar use, so that it arrives a little out of step with the lips.
+A Sha is lean to gauntness, with narrow shoulders, long limbs and long, dextrous fingers. Its hide is the thinnest and palest of the castes, its colony's pattern faint on it, and it rubs mud and ash into the hide to dull it further. Its features are sharper than other Grukar's, with a narrow jaw, the widest nostril-slits of any caste, a bristle-ridge that lies low along the spine, and the largest eyes, dark and watchful. It is the only Grukar that covers its throat and wrists: it winds them in cloth or skin, so that neither dogs nor its own kind can read its scent. It dresses in dark, plain stuff and carries small, hidden weapons, daggers, bone needles, poison. It moves with a nervous economy and always stands near a way out, a shadow or a protector. Alone among Grukar it speaks human tongues, in a voice made partly by the mouth and partly by the chest-resonance all Grukar use, so that it arrives a little out of step with the lips.
 
 ## Human Tongues
 
@@ -278,7 +278,7 @@ Every other Grukar takes speech for sound, and sound for emphasis, and so takes 
 
 ## In the Land
 
-Every Grukar colony keeps its Sha, in [[place-grkrhlmrgn|Grukarholm]], the eastern [[place-vrystwald|Vristwald]] and the empty interior of [[place-eilwith|Eilwìth]], and the Sha go farther from the nest than any other Grukar. They spend seasons watching human roads, walls and rivalries from the forest edge, and the [[lore-varokhiclt|Varokh]] villages of [[place-skathwald|Skathwald]], the steadings of [[place-auldalon|Áuldalon]] and the frontier forts of [[place-targud|Targud]] all have stories of a thin gray figure seen at dusk watching a gate. What a Sha learns it carries home, because it is the only Grukar that can carry an idea home at all. A Sha clutch takes eighteen weeks to hatch, the longest of any, and a colony that loses a Sha feels it for a season and more.
+Every Grukar colony keeps its Sha, in [[place-grkrhlmrgn|Grukarholm]], the eastern [[place-vrystwald|Vristwald]] and the empty interior of [[place-eilwith|Eilwìth]], and the Sha go farther from the nest than any other Grukar. They spend seasons watching human roads, walls and rivalries from the forest edge, and the [[lore-varokhiclt|Varokh]] villages of [[place-skathwald|Skathwald]], the steadings of [[place-auldalon|Áuldalon]] and the frontier forts of [[place-targud|Targud]] all have stories of a thin, wrapped figure seen at dusk watching a gate. What a Sha learns it carries home, because it is the only Grukar that can carry an idea home at all. A Sha clutch takes eighteen weeks to hatch, the longest of any, and a colony that loses a Sha feels it for a season and more.
 
 ## Key Behaviors
 

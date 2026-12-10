@@ -44,7 +44,7 @@ data:
     - {name: The Appearing, tongue: translation}
     - {name: The Appearing of the Grukar, tongue: translation}
     - {name: The Grukar of Eilwìth, tongue: translation}
-    - {name: Greytusk, tongue: translation}
+    - {name: Horsemark, tongue: translation}
     - {name: Stillwader, tongue: translation}
     - {name: Fellwatch, tongue: translation}
     - {name: The Old Hushk of Kingsdelf, tongue: translation}
@@ -65,7 +65,7 @@ Grukar is the way the [[lore-grukarfolk|Grukar]] converse with one another: by b
 
 ## Overview
 
-Two Grukar converse with the whole body and with the air around it. Posture, the set of the shoulders, the angle of the head, bared teeth, raised bristles, the gaze held or dropped, the hands moved toward a weapon or away from it: that is half of it. The other half is scent. A Grukar gives off pheromones that shift with what it means, and another Grukar takes in the shift as plainly as it sees the posture. The two together carry everything one Grukar has to tell another.
+Two Grukar converse with the whole body and with the air around it. Posture, the set of the shoulders, the angle of the head, bared teeth, raised bristles, the gaze held or dropped, the hands moved toward a weapon or away from it: that is half of it. The other half is scent. A Grukar gives off pheromones from glands at its throat, its wrists and its breastbone, and they shift with what it means, and another Grukar takes in the shift as plainly as it sees the posture. The two together carry everything one Grukar has to tell another.
 
 To a human the exchange looks like restlessness and smells like a strong stink. A band of Grukar standing together never stands still: they shift their weight, roll their shoulders, turn their heads and edge closer and away, and the air round them grows rank and changes as it grows. A human sees fidgeting and smells a reek. What passes between the Grukar in that time is a conversation.
 
@@ -91,7 +91,7 @@ The sounds the frontier peoples have learned to tell apart are below, with what 
 | A double bark, the head thrust toward the quarry     | The quarry the body already points at                         |
 | A low, falling grunt                                 | A quarry or an enemy down                                     |
 | A snarl over food or a thing held                    | Possession                                                    |
-| A long rumbling snarl                                | A thing of the colony, and so of its spawner                   |
+| A long rumbling snarl                                | A thing of the colony, and so of its spawner                  |
 | A hiss through the teeth                             | A warning to back off                                         |
 | A boundary bellow                                    | Ground already marked by scent and sign                       |
 | A long call between bands out of sight of each other | Presence, carried farther than scent travels against the wind |

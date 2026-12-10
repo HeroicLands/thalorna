@@ -3,7 +3,7 @@ shortcode: grukaruk
 name: {full: Grukar-Uk}
 type: being
 subType: creature
-description: "A small, dull, lazy Grukar drone forming the teeming bulk of any colony, unremarkable but overwhelming in sheer numbers."
+description: "A short, broad Grukar laborer that hatches knowing its work and learns nothing more, the teeming bulk of any colony and overwhelming in sheer numbers."
 tags: [folk]
 data:
   packFolder: folk
@@ -260,17 +260,17 @@ sohl:
 
 ![[grukaruk|Grukar-Uk]]{float=top-left}
 
-They come out of the tree-line at a jog, twenty or thirty of them, short and broad and gray-green, bristled across the shoulders, and they do not shout. Each carries something to hit with: a hand-axe, a nail-studded club, a fire-hardened spear. Their faces are flat and heavy-browed, with small eyes and stubby tusks jutting from the lower jaw. They do not look at one another or at you; they look at the big one at the back, and when the big one barks, they all change direction at once, like a flock of birds, toward the gate of the steading, where the cattle are.
+They come out of the tree-line at a jog, twenty or thirty of them, short and broad and boldly blotched in brown and umber, a ridge of bristle down every back, and they do not shout. Each carries something to hit with: a hand-axe, a nail-studded club, a fire-hardened spear. Their heads are low, broad and hairless, with wide mouths and long slits for nostrils that flare as they come. They do not look at one another or at you; they look at the big one at the back, and when the big one barks, they all change direction at once, like a flock of birds, toward the gate of the steading, where the cattle are.
 
 # Dossier {#dossier}
 
-The Grukar-Uk is the common member of the [[lore-grukarfolk|Grukar Folk]], the laborer and foot soldier of its colony and roughly eighty-five percent of every colony's number: about four and a half feet tall, stocky, strong for its size, dull, lazy, and spawned in such numbers that its death matters to no one, least of all to the [[being-grkrahk|Grukar-ahk]] that laid it. An Uk hatches knowing everything it will ever know, how to hold a spear, which fungus is safe, where the colony's water lies, and it learns nothing afterward. One Uk is a nuisance. Fifty, driven by a [[being-grkrhshk|Grukar-Hushk]] and aimed by a [[being-grkrsh|Grukar-Sha]], are a tide that burns farmsteads, empties folds and carries off the people it catches, to eat.
+The Grukar-Uk is the common member of the [[lore-grukarfolk|Grukar Folk]], the laborer and foot soldier of its colony and roughly eighty-five percent of every colony's number: about four and a half feet tall, stocky, strong for its size, unable to learn, and spawned in such numbers that its death matters to no one, least of all to the [[being-grkrahk|Grukar-ahk]] that laid it. An Uk hatches knowing everything it will ever know, how to hold a spear, which fungus is safe, where the colony's water lies, and it learns nothing afterward. One Uk is a nuisance. Fifty, driven by a [[being-grkrhshk|Grukar-Hushk]] and aimed by a [[being-grkrsh|Grukar-Sha]], are a tide that burns farmsteads, empties folds and carries off the people it catches, to eat.
 
 The name Grukar-Uk is an old human convention. The [[lore-pelwarpepl|Pelwar]] and the folk before them coined the caste names for the four kinds of Grukar they see. Nobody knows whether the Grukar recognize the distinction themselves.
 
 ## Presentation
 
-A Grukar-Uk is short and wide, about four and a half feet tall and as heavy as a big man, with a broad chest, a thick neck, and arms that hang a little too long. Its skin is a dull gray-green, rougher than the other castes', with coarse dark bristles over the back, shoulders and forearms. The face is broad and flat, with a heavy brow, small eyes and a jutting lower jaw from which short tusks stick up. It wears whatever it has scavenged: ill-fitting leather, scraps of stolen mail, a dented helm. It carries rough, practical weapons, hand-axes, clubs, spears with fire-hardened points, and now and then a stolen sword it does not use well. Uk converse as all Grukar do, by posture, gesture and scent, and the clacks, rasps and grunts from the chest and throat only lend emphasis. To a human a band of Uk looks restless and stinks.
+A Grukar-Uk is short and wide, about four and a half feet tall and as heavy as a big man, with a broad chest, a thick neck, and arms that hang a little too long, ending in thick fingers with blunt digging claws. Its hide is the thickest of the castes and the most boldly marked, its colony's pattern dark on a brown ground, with a ridge of coarse bristle from the nape down the back. The head is broad and low, with a wide mouth of small, even teeth and long nostril-slits. It wears a carrying harness of hide straps and seldom anything more, and its throat, wrists and breastbone are always bare. It carries rough, practical weapons, hand-axes, clubs, spears with fire-hardened points, and now and then a stolen sword it does not use well. Uk converse as all Grukar do, by posture, gesture and scent, and the clacks, rasps and grunts from the chest and throat only lend emphasis. To a human a band of Uk looks restless and stinks.
 
 ## In the Land
 
@@ -278,7 +278,7 @@ Uk are wherever Grukar are: in the nests of [[place-grkrhlmrgn|Grukarholm]] and 
 
 ## Key Behaviors
 
-The Uk are idle by nature. Left to themselves they eat, sleep, squabble over food and sleeping places, and do as little as they can. What moves them is hunger, greed, and above all fear of the Hushk; they obey the Sha because a Sha makes obedience feel like their own idea. They do not scheme and do not rebel, and their quarrels rarely come to killing, because killing a neighbor draws attention from above. An Uk cannot learn: shown a task a hundred times, it does it on the hundred and first exactly as on the first. It fights as it hatched knowing how, and that is all. A lone Uk is a cringing thing, more likely to run or grovel than fight. In a mob, with a Hushk behind it, it does not run until the Hushk falls.
+An Uk does the work it hatched knowing and stops when that work is done. It does not look for the next task, because looking is not in what it was given, so Uk left without a Hushk or a Sha to set them working eat, sleep and squabble over food and sleeping places. What moves them is hunger, the scent of their spawner, and above all fear of the Hushk; they obey the Sha because a Sha makes obedience feel like their own idea. They do not scheme and do not rebel, and their quarrels rarely come to killing, because killing a neighbor draws attention from above. An Uk cannot learn: shown a task a hundred times, it does it on the hundred and first exactly as on the first. It fights as it hatched knowing how, and that is all. A lone Uk is a cringing thing, more likely to run or grovel than fight. In a mob, with a Hushk behind it, it does not run until the Hushk falls.
 
 ## What the Frontier Does
 
@@ -289,6 +289,7 @@ Every people that borders the Grukar deals with the Uk the same way, because the
 - Broad, splay-toed, clawed bare footprints in mud, many of them together, in an orderly file.
 - Stock gone from a fold in the night, the hurdles broken outward, and the guard dogs dead.
 - A rank, musky smell on the edge of a wood, and fresh dung in a pile at a trail-side.
+- Small, even teeth scattered on the ground where a band has eaten, shed as every Grukar sheds them.
 - Felled trees and dug earth at the edge of a forest where nobody from the village has been cutting.
 - Low clacks and rasps at night from the trees, and a pressure in the chest from sounds too low to hear.
 

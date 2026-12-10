@@ -7,7 +7,7 @@ description: "A self-fertilizing Grukar spawner, one per colony, uniquely able t
 tags: [folk]
 data:
   packFolder: folk
-  icon: icon-orchead
+  icon: icon-person
   templatePriority: null
   archetypes: []
   occupation: null
@@ -379,7 +379,7 @@ sohl:
 
 # Appearance {#appearance}
 
-The last of the guards is down in the passage, and the chamber beyond it is warm, warmer than any cave should be, and smells of damp earth, resin smoke and something sweet and rancid underneath that catches in your throat. The figure in the middle of it does not get up. It is one of the [[lore-grukarfolk|Grukar Folk]], but broad through the hips and belly, bell-shaped, soft in a way that has nothing to do with weakness, its gray-green skin smooth and patterned with dark whorls along the belly and the inner arms. Round it, in stone-lined hollows in the floor, lie eggs: dull gray ones, pale ridged ones, and two or three that are larger and darker than the rest. Its eyes are large and dark and very steady, and it looks at you with a slow, considering calm, as if you were a problem it has already begun to solve.
+The last of the guards is down in the passage, and the chamber beyond it is warm, warmer than any cave should be, and smells of damp earth, resin smoke and something sweet and rancid underneath that catches in your throat. The figure in the middle of it does not get up. It is one of the [[lore-grukarfolk|Grukar Folk]], but broad through the hips and belly, bell-shaped, soft in a way that has nothing to do with weakness, its brown hide smooth and swirled with darker whorls along the belly and the inner arms. Round it, in stone-lined hollows in the floor, lie eggs: dull gray ones, pale ridged ones, and two or three that are larger and darker than the rest. Its eyes are large and dark and very steady, and it looks at you with a slow, considering calm, as if you were a problem it has already begun to solve.
 
 # Dossier {#dossier}
 
@@ -389,7 +389,7 @@ The name Grukar-ahk is an old human convention. The [[lore-pelwarpepl|Pelwar]] a
 
 ## Presentation
 
-A Grukar-ahk stands about five to five and a half feet tall, shorter than a Hushk and much broader through the hips, belly and pelvis, so that its outline is bell-shaped. Its weight is in its body cavity and its glands, the spawning structures no human anatomist has ever dissected. Its skin is the Grukar gray-green, smoother and less scarred than the warrior castes', marked on the belly, inner arms and thighs with darker whorls only Grukar can read. Its face is heavier-jawed than a Sha's and less brutal than a Hushk's, with broad nostrils, wide-set dark eyes and short tusks. The fertile spawner is slow and heavy, often heavy with eggs; the infertile ones are leaner and quicker, though still slower than any warrior. The spawn-chamber always smells of it.
+A Grukar-ahk stands about five to five and a half feet tall, shorter than a Hushk and much broader through the hips, belly and pelvis, so that its outline is bell-shaped. Its weight is in its body cavity and its glands, the spawning structures no human anatomist has ever dissected. Its hide is smoother and less scarred than the warrior castes', and the darker whorls on its belly, inner arms and thighs are the densest fields of scent glands in the colony: the suppressing scent that keeps its reserves barren comes from them, and only Grukar can read them. Its face is heavier-jawed than a Sha's and lighter than a Hushk's, with wide nostril-slits and wide-set dark eyes. The fertile spawner is slow and heavy, often heavy with eggs; the infertile ones are leaner and quicker, though still slower than any warrior. The spawn-chamber always smells of it.
 
 ## In the Land
 
@@ -429,7 +429,7 @@ The fertile Ahk chooses at the moment of laying which caste each clutch will hat
 
 An infertile Ahk carried beyond the reach of the spawner's scent wakes fertile over weeks to months and begins at once to lay a clutch shaped to its new ground. This is how new colonies are made.
 
-### Tribal Awareness
+### Colony Awareness
 
 A fertile Ahk knows, in some way outsiders do not understand, the state of every Grukar in its colony: their numbers, their deaths, the maturing of each clutch. It cannot be deceived about its own colony.
 

@@ -21,7 +21,7 @@ Origins
 : Unknown; first recorded in the archive of the [[lore-flkkhazar|Khazár Folk]] about 3000 BF
 
 Body
-: Genderless, in four castes laid by one spawner: the stocky Uk about four and a half feet tall, the thin Sha four and a half to five, the broad spawners five to five and a half, and the massive Hushk five and a half to six and a half
+: Genderless, in four castes laid by one spawner: the stocky Uk about four and a half feet tall, the thin Sha four and a half to five, the broad spawners five to five and a half, and the massive Hushk five and a half to six and a half; a bare brown hide mottled in the colony's pattern, a ridge of bristle down the spine, and scent glands at the throat, the wrists and the breastbone
 
 Colonies
 : Each is one fertile spawner and everything it has laid, a few hundred to a couple of thousand strong, in [[place-grkrhlmrgn|Grukarholm Region]], the eastern forest of [[place-vrystwald|Vristwald]], the borderland of [[place-targud|Targud]] and the empty interior of [[place-eilwith|Eilwìth]]
@@ -67,6 +67,27 @@ The choice is made at the moment of laying. What decides a hatchling's caste is 
 What the dosing cannot do is hurry. An Uk clutch hatches in about six weeks; a Hushk clutch takes twelve; a Sha clutch takes eighteen, and an Ahk clutch the same. The longest waits do not yield the largest creatures—the time goes not into bulk but into the intricacy of the nervous system, which is why the colony's cleverest are also its slowest to arrive and its dearest to replace. Every clutch is a wager on where the colony will stand a season or a year hence: an Ahk cannot answer tomorrow's raid by laying warriors today, and a colony thick with Hushk is a colony whose spawner expected a war that may never have come.
 
 Nor can the dosing outrun the larder. A Hushk is an enormous quantity of meat to assemble, and the provision that goes into one Hushk clutch would have raised several times that number of Uk. A hungry colony cannot make warriors; it can only make laborers, and must spend them finding the food that might one day pay for a warrior. The colonies most desperate for Hushk are reliably the least able to spawn them, and this, more than any enemy, is what has kept the Grukar from simply covering the world.
+
+## The Body {#body}
+
+A Grukar's hide is its voice. The hide is thick, bare and faintly oily, mid-brown to umber, and pitted with the openings of scent glands, which crowd most thickly in three places: a broad patch over the breastbone, a band round the inside of each wrist, and the soft hollow of the throat under the jaw. A Grukar gives off what it means through those glands, and takes in what another means through two long slits of nostril set in a flat plate where a human has a nose; the slits flare and close as it reads the air. A ridge of coarse black or brown bristle runs from the nape down the spine and stands up in a display, fanning the scent off the back. The rest of the body is hairless.
+
+The hide is mottled, and the mottling belongs to the colony. The chemistry the spawner doses into an egg to settle its caste also settles the pattern of its hide, so every Grukar of one colony carries the same dapple of dark blotches over the shoulders and flanks, and the Grukar of the next colony carry another. The pattern is boldest at hatching and fades with age: a fresh laying is strongly marked, and an old Hushk is nearly plain. Frontier hunters tell one colony's dead from another's by the pattern alone. A daughter colony's young hatch in the new spawner's pattern while the founders who carried that spawner out still wear the mother's, so a young colony's two knowledges are written on its members' backs.
+
+The head is low and broad and bare. There is no outer ear: a fold of hide closes over the ear-opening behind the hinge of the jaw. The eyes are large, wide-set and dark, from amber to near-black, and a pale inner lid slides across them in strong light, so a Grukar sees best at dusk and in the dark of the nest. The mouth is wide and thin-lipped over rows of small, even, close-set teeth that a Grukar sheds and regrows all its life, and the floor of a nest and the ground of a kill are scattered with them. Each hand has three thick fingers and a thumb, each ending in a blunt dark claw made for digging, and the feet are broad, splay-toed and clawed the same way.
+
+The chest is deep, and behind the breastbone lies a hollow that the Grukar sound through. Their grunts and bellows come from the chest rather than the mouth, and the lowest of them reaches a human as pressure against the ribs before it is heard at all.
+
+A wound heals as a pale, ridged scar with no glands in it and none of the colony's pattern. A scar is plain to the eye and silent to the nose, and a Hushk's history is written on it in those pale, scentless patches.
+
+The castes differ in the body as much as in the mind:
+
+- **The Uk** are short and wide, with the thickest hide, the heaviest claws and the boldest pattern of any caste, built for digging, carrying and the press of a mob.
+- **The Sha** are lean and long-limbed, with long fingers, the largest eyes and the widest nostrils of any caste, and the thinnest hide and the faintest pattern.
+- **The Hushk** are massive, with the tallest bristle-ridge, the heaviest jaw and the strongest wrist glands in the colony.
+- **The Ahk** is bell-shaped, broad through the hips and belly, its hide smooth and swirled on the belly and inner arms with darker whorls that are the densest fields of glands in the colony. The suppressing scent every Grukar of the colony lives inside comes from them.
+
+The body decides much of what a colony does. A Grukar yields by baring its throat, which presents its glands to the one it yields to. The Hushk lay the line with their wrists, rubbing the wrist glands on blazed trunks and stakes as they walk the colony's ground. What a Grukar wears leaves the throat, the wrists and the breastbone bare, because hide or iron over them silences the wearer to its own colony: a Hushk straps plates over its back and shoulders and goes bare in front, and an Uk wears a carrying harness and nothing more. The Sha alone cover them. A Sha winds cloth or skin about its throat and wrists when it goes out among humans and their dogs, and it keeps them wrapped in the nest as well, because a Sha that cannot be read keeps what it knows from the chamber that would eat it.
 
 ## The Inherited Mind
 

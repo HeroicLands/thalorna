@@ -381,7 +381,7 @@ sohl:
 
 ![[grkrhshk|Grukar-Hushk]]{float=top-left}
 
-The thing that fills the doorway has to stoop to come through it. It is one of the [[lore-grukarfolk|Grukar Folk]], but built on another scale: six feet and more of gray-green muscle over heavy bone, broader across the shoulders than two men abreast, scarred everywhere, with chunks bitten out of its ears and a pair of cracked yellow tusks jutting from its underslung jaw. It carries a cleaver of black iron that looks made for something larger still, and it carries it easily. Behind it the smaller ones crowd and wait. It looks at you with small, deep-set eyes, and there is no measuring in the look. It has already decided what you are. It is only deciding where to begin.
+The thing that fills the doorway has to stoop to come through it. It is one of the [[lore-grukarfolk|Grukar Folk]], but built on another scale: six feet and more of brown hide over heavy bone, broader across the shoulders than two men abreast, its back and shoulders plated and its throat and chest bare. Pale scars cross the hide everywhere, and a ridge of black bristle stands up along its spine. It carries a long-hafted axe that looks made for something larger still, and it carries it easily. Behind it the smaller ones crowd and wait, and the air thickens with a rank musk that catches in the throat. It looks at you with large, dark eyes, and there is no measuring in the look. It has already decided what you are. It is only deciding where to begin.
 
 # Dossier {#dossier}
 
@@ -391,7 +391,7 @@ The name Grukar-Hushk is an old human convention. The [[lore-pelwarpepl|Pelwar]]
 
 ## Presentation
 
-A Grukar-Hushk is a slab of corded muscle over thick, heavy bone, dense enough that floors creak under it. Its skin runs from dark gray-green to a mottled brown-black and is a patchwork of ritual scars, bite marks and badly healed wounds, every one a trophy of a fight it won. The face is heavy-browed and brutal, with a pronounced underbite and cracked tusks, and the eyes are small, deep-set and lit with a feral intelligence. It wears armor of scavenged metal and bone, hung with trophies, fingers, teeth, scraps of banners. Its weapons are oversized, cleavers, great axes, war-clubs and swords no man could swing, and it swings them easily. It speaks no human tongue and takes nothing from one. It converses, as every Grukar does, by posture and scent, and its roars and bellows only lend that emphasis.
+A Grukar-Hushk is a slab of corded muscle over thick, heavy bone, dense enough that floors creak under it. Its hide runs from mid-brown to umber, its colony's pattern fading with age to a few dark blotches across the shoulders, and it is crossed with the pale scars of bites and blades, each a patch of hide that carries no scent and records a fight it won. A ridge of coarse bristle, the tallest of any caste, runs from its nape down its spine and stands up when it challenges. The head is broad and heavy-jawed, with the long nostril-slits of its kind and a wide mouth of small, even teeth, and its dark eyes narrow behind a pale inner lid in daylight. It straps plates of boiled hide or taken iron over its back and shoulders and leaves its throat, wrists and breastbone bare, because covering them would silence it to its own colony. Its weapons are oversized, great axes, war-clubs, heavy spears and swords no man could swing, and it swings them easily. It speaks no human tongue and takes nothing from one. It converses, as every Grukar does, by posture and scent, and its roars and bellows only lend that emphasis.
 
 ## In the Land
 
@@ -408,8 +408,8 @@ Commanders who face Grukar learn first to find the Hushk, because the Hushk is t
 ## Signs
 
 - Huge clawed footprints, deeper than an ox's, among the smaller tracks of a raiding party.
-- Trophies left on stakes at the edge of a raided steading: hands, heads, a broken banner.
-- The body of a Grukar-Hushk, killed by another Hushk, left where it fell with its trophies taken.
+- Stakes and trunks at the edge of a raided steading rubbed dark and rank at the height of a man's chest, where a Hushk has marked the ground as its colony's.
+- The body of a Grukar-Hushk, killed by another Hushk, left where it fell with its throat torn out.
 - A raiding party that moves with a single purpose and does not stop to plunder until its target is taken.
 - Trees and gateposts hacked through with a single stroke.
 
