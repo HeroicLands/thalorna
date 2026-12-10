@@ -749,6 +749,8 @@ data:
     - {name: "The Quiet Pine Wood", tongue: translation}
     - {name: Volkobor, tongue: velanthian, kind: place}
     - {name: "The Wolf Pine Wood", tongue: translation}
+    - {name: Mevrobor, tongue: velanthian, kind: place}
+    - {name: "The Honey Pine Wood", tongue: translation}
     - {name: "Sedrovod Fort", tongue: translation}
 sohl:
   system:

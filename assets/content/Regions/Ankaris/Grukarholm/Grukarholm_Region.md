@@ -62,7 +62,7 @@ data:
 # terran_analog: "Belarus—a forest-and-marsh region overlying eastern Vristwald and western Velanthia."
 ---
 
-Grukarholm names a landlocked concentration of [[lore-grukarfolk|Grukar]] nests amid dense mixed and coniferous forest, roadless marshland, slow brown rivers, and shallow lakes. It overlies the northwestern part of [[place-velanthrgn|Velanthia]] and the eastern edge of [[place-vrystwald|Vristwald]], and it lies south of [[place-norgaad|Norgaad]], southeast of Nordheim and southwest of [[place-malagna|Malagna]]. It is the easternmost part of Vristwald and the westernmost part of Velanthia, and no coast or drawn border fixes its extent. Its forests and swamps impede organized armies for most of the year. It is a region and not a state: the Grukar have no structure or cooperation outside their own nests, and the area is simply infested by them, so the humans gave it a name. The place is a shifting mosaic of Grukar tribal ground, not a confederation or a kingdom. It is laid over parts of two lands and has no polity of its own: every fort, village and landing within it belongs to Velanthia, under its river-princes, or to Vristwald, among the villages of the [[affiliation-vrystwldtrbs|Vristwald Tribes]].
+Grukarholm names a landlocked concentration of [[lore-grukarfolk|Grukar]] nests amid dense mixed and coniferous forest, roadless marshland, slow brown rivers, and shallow lakes. It overlies the northwestern part of [[place-velanthrgn|Velanthia]] and the eastern edge of [[place-vrystwald|Vristwald]], and it lies south of [[place-norgaad|Norgaad]], southeast of Nordheim and southwest of [[place-malagna|Malagna]]. It is the easternmost part of Vristwald and the westernmost part of Velanthia, and no coast or drawn border fixes its extent. Its forests and swamps impede organized armies for most of the year. It is a region and not a state: the Grukar have no structure or cooperation outside their own nests, and they live here thicker than anywhere else, so the humans gave the country a name. The place is a shifting mosaic of the ground of separate Grukar colonies, which the frontier calls tribes, not a confederation or a kingdom. It is laid over parts of two lands and has no polity of its own: every fort, village and landing within it belongs to Velanthia, under its river-princes, or to Vristwald, among the villages of the [[affiliation-vrystwldtrbs|Vristwald Tribes]].
 
 ## Geography
 
@@ -113,11 +113,11 @@ ferocity in Grukarholm. There is a permanent, structural shortage of **concentra
 
 The region holds about fifty thousand Grukar in many separate tribes, each centered on one fertile Ahk. The Ahk chooses which caste each clutch becomes. [[being-grukaruk|Uk]] work and fight with what they know at hatching; Hushk learn from battle; [[being-grkrsh|Sha]] can plan beyond the next fight and carry an idea back to the nest. None of those differences creates a ruler over another tribe. A nest's stores, watch paths and spawn-chamber belong to that tribe alone.
 
-Humans appear at the margins as hunters for furs, and as soldiers or fugitives passing through dangerous ground, not as a settled client population of the nests. The Grukar take people in raids and eat them. Human flesh is a delicacy to them; it is distinct from the rite in which an Ahk consumes a Grukar's nervous tissue to pass acquired knowledge into a later clutch. A captured human is not kept as a servant or held for ransom.
+Humans appear at the margins as hunters for furs, and as soldiers or fugitives passing through dangerous ground, not as a settled client population of the nests. The one human settlement that lives beside a nest is [[place-mevrobor|Mevrobor]], a hamlet of runaways on a river meadow among the canoe nests, where the hamlet's ditch and the nest's line have held for a generation without a word passing between them; the hamlet is no client of the nest, and the nest has made it no promise. The Grukar take people in raids and eat them. Human flesh is a delicacy to them; it is distinct from the rite in which an Ahk consumes a Grukar's nervous tissue to pass acquired knowledge into a later clutch. A captured human is not kept as a servant or held for ransom.
 
 ## Each Tribe Alone
 
-No Ahk acknowledges another as a superior, and no tribe can make terms for its neighbors. Tribes grow and split when a faction carries an infertile Ahk beyond its parent's suppressing influence; the new spawner establishes a new nest rather than a province of the old one. Their collisions are local and frequent. The name Grukarholm describes where nests are thickest, not a kingdom, a league or a single front an army can defeat.
+No Ahk acknowledges another as a superior, and no tribe can make terms for its neighbors. Tribes grow and split when a faction carries an infertile Ahk beyond its parent's suppressing influence; the new spawner establishes a new nest rather than a province of the old one. Their collisions are local and frequent. No two colonies want quite the same thing: the canoe nests of the rivers, the nest that lays a cause-walk into the marsh and the nest that holds a granite tor each answer the same body in their own way, and a daughter colony is its mother's rival from the night it is founded ([[lore-grukarfolk#divisions|Grukar Folk]]). The name Grukarholm describes where nests are thickest, not a kingdom, a league or a single front an army can defeat.
 
 ## The Frontier Gives Nothing Back
 
@@ -147,7 +147,7 @@ The forts within the region are Velanthian: [[place-trvgrfrt|Torvogor Fort]] and
 
 The nests hold the country and no neighbor contests it with an army. The Skathwald villages spend on their walls. On the Velanthian side the stone forts of the [[affiliation-prncdmbrvvsh|Princedom of Brevavesh]] watch the raiding paths from the southeast. Their prince, [[being-krdgrbrvgrch|Krodogor Brevogorich]], appoints every warden and cannot pay them on time, and the wardens, paid, tired and owed months, sell a night's passage to the fur hunters who work the margins. The hunters come out with what they can carry, and a hunter who goes in past the last fort is on his own: no warden follows him and no nest bargains with him. The warden of [[place-trvgrfrt|Torvogor Fort]], [[being-krvgrlrvkv|Karvogor Lervikov]], keeps the bell and the roll for the landing at [[place-zvekbregad|Zvek Bregad]], and [[being-skthrkrvndvth|Skathrik ira Vandvith wur Mahnreth]], a Varokh hunter, crosses the cause-walk at [[place-grimhreth|Grimhreth]] to reach the margin.
 
-Raids come as small parties along the rivers and the cause-walks, and the villages beneath the forts ring their bells and burn signal fires as each party passes. The tribes' own fighting keeps their numbers below what the land could feed, and none of them has combined with another.
+Raids come as small parties along the rivers and the cause-walks, and the villages beneath the forts ring their bells and burn signal fires as each party passes. Above the last fort, the hamlet of Mevrobor rings no bell for the canoes that pass its landing, and this summer something crossed its ditch for the first time in a generation. The tribes' own fighting keeps their numbers below what the land could feed, and none of them has combined with another.
 
 ## History {#history}
 
@@ -213,6 +213,12 @@ Velanthia lies on the southeastern side of the thickest Grukar country, which ov
 
 [[place-dorgenstein|Dorgenstein]] and [[place-volkobor|Volkobor]]
 : a nest in a walled granite tor, and a silent nest among hollow oaks
+
+[[place-mevrobor|Mevrobor]]
+: a hamlet of runaways below a nest's ridge, living beside it on terms nobody has said aloud
+
+[[lore-grukarclt|Grukar]]
+: the culture: how a spawner decides, what a colony remembers and why no two colonies are alike
 
 [[affiliation-vrystwldtrbs|Vristwald Tribes]]
 : the Varokh villages of the region's western part

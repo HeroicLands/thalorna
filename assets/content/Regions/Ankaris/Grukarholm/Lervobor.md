@@ -27,7 +27,7 @@ The forts' rolls record the canoes at Zvek Bregad every summer, and no roll reco
 
 ## What Is There Now {#present}
 
-The nests hold the ridges and the river meadows below them, and the forts of Brevavesh watch the landing. [[being-krvgrlrvkv|Karvogor Lervikov]] keeps the bell and the watch on Zvek Bregad from [[place-trvgrfrt|Torvogor Fort]]. [[being-skgrdbrshv|Sokogor Dobrashov]] tracks the marsh edge for [[place-sdrvdfrt|Sedrovod Fort]]. [[being-brlndvshv|Brelana Duvashov]] poles her flat boat along the river edge and hears at the bank villages which pens have lost their stock. Finding the nest that raids the landing, and stamping it out, is work the prince's silver does not pay for.
+The nests hold the ridges and the river meadows below them, and the forts of Brevavesh watch the landing. [[being-krvgrlrvkv|Karvogor Lervikov]] keeps the bell and the watch on Zvek Bregad from [[place-trvgrfrt|Torvogor Fort]]. [[being-skgrdbrshv|Sokogor Dobrashov]] tracks the marsh edge for [[place-sdrvdfrt|Sedrovod Fort]]. [[being-brlndvshv|Brelana Duvashov]] poles her flat boat along the river edge and hears at the bank villages which pens have lost their stock. Finding the nest that raids the landing, and stamping it out, is work the prince's silver does not pay for. Among the nests, on a meadow below one of the ridges, the runaways' hamlet of [[place-mevrobor|Mevrobor]] keeps a ditch the nest above it does not cross, and rings no bell when the canoes go by.
 
 :::secret {title="The hunting range"}
 Each nest hunts about a league out from its ridge, along both banks, through the backwaters and into the pine. The leagues of neighboring nests meet and overlap on the rivers, and the hunters of two nests fight where they meet. How long a league takes by canoe against the slow current is for the GM to set.
@@ -77,6 +77,9 @@ These nests crowd one another on rivers that do not feed them all. A nest that l
 
 [[place-zvekbregad|Zvek Bregad]]
 : the landing the canoes come down to
+
+[[place-mevrobor|Mevrobor]]
+: the hamlet among the nests that lives below a nest's ridge
 
 [[place-trvgrfrt|Torvogor Fort]] and [[place-sdrvdfrt|Sedrovod Fort]]
 : the paid forts below the nests

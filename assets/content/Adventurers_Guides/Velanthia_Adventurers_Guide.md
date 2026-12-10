@@ -100,13 +100,15 @@ Law is custom. No office joins the rivers: when the whole country must act, in a
 
 > From the hill beside [[place-trvgrfrt|Torvogor Fort]] you can see where the river leaves the forest. The bell hangs on a frame at the crest with the signal fire laid beneath it, and below the stone walls the village keeps its evening quiet: smoke, a cart, a man walking out toward the water. A healer is sorting rags on a bench. "The landing is hours from here," she says, nodding at the bend. "When the canoes come down at dusk, the man on the watch must see them and reach the hill before anything is lit." She wrings out a cloth. "Salt and iron come up on the river-trader's boat. Wounds come up on my cart."
 
-[[place-grkrhlmrgn|Grukarholm Region]] is the frontier country no neighbor tries to settle. It is a region and not a state: it is laid over the easternmost part of Vristwald and the westernmost part of Velanthia, and every fort, village and landing in it belongs to one of those two lands. It lies south of [[place-norgaad|Norgaad]], southeast of [[place-nordheim|Nordheim]] and southwest of [[place-malagna|Malagna]], and no line is drawn around it. It is a country of dense forest, slow brown rivers and a vast marsh in which perhaps fifty thousand [[lore-grukarfolk|Grukar Folk]] live in many separate tribes. Each tribe centers on its own fertile [[being-grkrahk|Grukar-ahk]], and the tribes have no structure and no cooperation outside their own nests. The area is infested by them, and the humans gave it a name. Nothing there is agriculturally worth the plow, so nobody else wanted it.
+[[place-grkrhlmrgn|Grukarholm Region]] is the frontier country no neighbor tries to settle. It is a region and not a state: it is laid over the easternmost part of Vristwald and the westernmost part of Velanthia, and every fort, village and landing in it belongs to one of those two lands. It lies south of [[place-norgaad|Norgaad]], southeast of [[place-nordheim|Nordheim]] and southwest of [[place-malagna|Malagna]], and no line is drawn around it. It is a country of dense forest, slow brown rivers and a vast marsh in which perhaps fifty thousand [[lore-grukarfolk|Grukar Folk]] live in many separate tribes. Each tribe centers on its own fertile [[being-grkrahk|Grukar-ahk]], and the tribes have no structure and no cooperation outside their own nests. The Grukar live there thicker than anywhere else, and the humans gave the country a name. Nothing there is agriculturally worth the plow, so nobody else wanted it.
 
-**The Grukar live in their nests, and nowhere else.** No Grukar lives in a fort or a village. A Grukar cannot communicate with a human, with one exception: only a [[being-grkrsh|Grukar-Sha]] can take in a stranger's words, and what it learns goes to its own spawner. A Grukar never cooperates with humans. At most a nest pretends to, on the direction of a Sha, and hearing a Sha speak is neither a parley nor a promise of safe passage. No trade, envoy or ransom passes between a nest and a neighbor, and a person the Grukar take is eaten. The frontier gives nothing back: no captive is sold, no market repays the labor of the watch, and a path through the nests has no protected place to stop.
+**The Grukar live in their nests, and nowhere else.** No Grukar lives in a fort or a village. A Grukar cannot communicate with a human, with one exception: only a [[being-grkrsh|Grukar-Sha]] can take in a stranger's words, and what it learns goes to its own spawner. No Grukar makes an agreement with a human. When a nest appears to cooperate, a Sha has directed it, and hearing a Sha speak is neither a parley nor a promise of safe passage. No trade, envoy or ransom passes between a nest and a neighbor, and a person the Grukar take is eaten. The frontier gives nothing back: no captive is sold, no market repays the labor of the watch, and a path through the nests has no protected place to stop.
 
 Humans go in at the margins as hunters for furs, who buy a night's passage from a tired warden and come out with what they can carry. The paid wardens are the river-princes' men, and their stone forts are raised at the prince of Brevavesh's expense. Each is a tverad, a paid fort, with a hall for the garrison, a village beneath its walls and a bell and signal fire on the hill. Each village gives a man to the watch in turn. The wardens are paid, tired and corruptible, and a late payment shows first in who is let through at night. A hunter who goes in past the last fort is on his own.
 
 The region's sites are its nests. A hunter of the margin, a Skathwald villager or a warden can name the nests known now, and many more are known to nobody. Nests appear and die, so no list of them is complete or current: a nest a party is told of may be gone, and a new one may stand where none was. Finding a nest nobody knows, clearing a known one, and recovering what a dead one left behind are each work for a party.
+
+**A tribe is a colony, and no two are alike.** Each is one spawner and everything it has laid, and it is shaped by the Grukar it has fed to the spawner: a colony whose wisest watched the rivers keeps canoes, and one whose wisest studied a fort keeps away from it and raids the farms behind. The colonies fight each other harder than they fight anyone, a daughter colony is its mother's rival from the night it is founded, and the frontier reads each nest as its own neighbor. Read a nest by its line, the blazed and scented trunks its Hushk walk at the edge of its ground; by its parties, which are young and bold in a new colony and few and careful in an old one; and by what it leaves alone. The [[lore-grukarclt|Grukar]] culture note says how a spawner decides and what a colony remembers.
 
 These are the places to know.
 
@@ -114,6 +116,7 @@ These are the places to know.
 - [[place-grimhreth|Grimhreth]], the fierce ford, is a cause-walk that one nest lays from the forest edge of [[place-skathwald|Skathwald]] into the marsh, laying the logs again as they sink; that nest lies at its far end. Raiding parties come out along it, and fur hunters who find it use it to reach the margin before the thaw closes it.
 - [[place-zvekbregad|Zvek Bregad]], the bell landing, is the Velanthian bank where the slow rivers open toward the grain country and where raiding canoes come ashore in summer from the nests upstream. The Grukar come to it as a raiding party and for nothing else.
 - [[place-grimak|Grimak]], the fierce thicket, is the blood-field of Skathwald's marsh, a ring of burned stumps around a black hollow where the Skathwald villages burned a Grukar nest in 456 AF ([[lore-grimakburning|The Burning at Grimak]]). A voice comes out of the thorn by a Varokh name and asks the listener to come and help. Every Shaman in Skathwald forbids answering it.
+- [[place-mevrobor|Mevrobor]], the honey pine wood, is a hamlet of runaways on a river meadow among the canoe nests, above the last fort. A nest holds the ridge behind it. The hamlet's ditch and the nest's line have held for a generation, the hamlet drives pigs onto the strip between them when the nest's Hushk walk the line in autumn, and nothing has ever been said across it. The wardens count its people as runaways and deserters, and one river-trader's boat is the only one that calls there.
 - [[place-trvgrfrt|Torvogor Fort]] is a Velanthian stone fort on a rise over a river that comes out of the marsh, and it watches the stretch of bank at Zvek Bregad, a landing some hours' travel away.
 - [[place-sdrvdfrt|Sedrovod Fort]], the other Velanthian fort, stands alone on the forest road with its village and no town around it, facing the Grukar country from the southeast, where Varokh war-bands cross the forest edge in autumn.
 
@@ -154,6 +157,7 @@ Behind the three princes stand the officers who do the work. [[being-trvkmvrnch|
 - **Bargain in the square and cross the gate.** At Tveskavesh a bargain struck in the square binds until the wagon has crossed the south gate.
 - **Do not cut a standing oak at the Horse Oaks.** The villages of the bluff sell windfall and nothing standing, and a mill-wright who cuts without leave finds them at his back.
 - **Never bargain with a nest.** No Velanthian does, and no prince can make an agreement that binds a nest or the tribes behind it. A Grukar that appears to cooperate does so at a Sha's direction, and it is a pretense.
+- **Never cross a line at Mevrobor.** The strip between the hamlet's ditch and the nest's blazed trunks belongs to neither, and a stranger who walks onto it, or hunts the ridge, breaks what the hamlet has kept for a generation.
 
 ## Ways In
 
@@ -180,7 +184,7 @@ These adventures begin in the season of the late rain and can be run alone or in
 
 A campaign among all of it runs on [[scenario-hrvstpy|The Harvest Pay]]{.show}, the season from the late rain to the snow on the passes, when every prince must find his Hosts' pay and every Host weighs what its prince's promise is worth.
 
-On the Grukarholm side a party is hired by the margin, never by the nests. A fur hunter must be across the cause-walk before the thaw closes it and has no village to stop in. A Varokh war-band offers its service for the season, and a warden has no silver to pay it. A river-trader asks at a landing where the Necrotic Mire was last seen, and the answer decides whether the boat goes in. At Zvek Bregad the canoes lie on the bank at dusk and the one man on the watch is hours from the hill.
+On the Grukarholm side a party is hired by the margin, never by the nests. A fur hunter must be across the cause-walk before the thaw closes it and has no village to stop in. A Varokh war-band offers its service for the season, and a warden has no silver to pay it. A river-trader asks at a landing where the Necrotic Mire was last seen, and the answer decides whether the boat goes in. At Zvek Bregad the canoes lie on the bank at dusk and the one man on the watch is hours from the hill. At Mevrobor, small Grukar crossed the hamlet's ditch this summer for the first time in a generation, and their tracks ran downstream, away from the nest on the ridge; the hamlet wants to know what crossed before its young people go down to the forts with the paths to the nest.
 
 Two adventures begin on the margin:
 
@@ -211,7 +215,13 @@ Two adventures begin on the margin:
 : the history of the Hosts, the frontier and the granaries
 
 [[lore-grukarfolk|Grukar Folk]]
-: the castes, the inheritance rite and the appetite
+: the castes, the inheritance rite, the appetite and the quarrels between colonies
+
+[[lore-grukarclt|Grukar]]
+: how a spawner decides, what a colony remembers, and how humans live beside one
+
+[[place-mevrobor|Mevrobor]]
+: the hamlet of runaways below a nest's ridge
 
 [[place-vrystwald|Vristwald]]
 : the forest country west of Velanthia, where Skathwald lies
