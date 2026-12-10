@@ -14,7 +14,7 @@ data:
   governance:
     model: monarchy
     summary: >-
-      A prince of the lowland house, who holds the river, its mills and its tithe of grain by descent. His hall keeps a sworn retinue and a judge who rules by the customary law, and its wealth is the grain in the princely granary. He pays the Hosts of the south-eastern margin in grain and silver.
+      A prince of the lowland house, who holds the river, its mills and its tithe of grain by descent. His hall keeps a sworn retinue and a judge who rules by the customary law, and its wealth is the grain in the princely granary. The fields of his villages rule themselves by the turn, one generation for seven harvests and then the next, and he draws his tithe and asks his levy through each field's speaker and seed-keeper. He pays the Hosts of the south-eastern margin in grain and silver.
     ranks:
       - level: 0
         title: Outcast
@@ -23,7 +23,7 @@ data:
       - level: 1
         title: Villager
         description: >-
-          A farmer or miller of the lowland villages, paying the tithe in grain and owed a place in the monastic barn in a bad year.
+          A farmer or miller of the lowland villages, whose field pays the tithe in grain through its seed barn, and who is owed bread from the seed barn in a bad year, or from the monastic barn if unsown.
       - level: 2
         title: Rider of the Hall
         description: >-
@@ -40,7 +40,7 @@ data:
       Prince: >-
         Hereditary holder of the lowland river, its mills and its tithe, and the one the Hosts of the south-eastern margin serve for pay.
       Judge of the Hall: >-
-        Rules by the customary law the princely houses share, and hears the disputes of the lowland villages and of the Hosts' clans.
+        Rules by the customary law the princely houses share, and hears what the fields' Holders do not: disputes between fields, the theft of grain, every case that touches the prince, and the disputes of the Hosts' clans.
       Captain of the Retinue: >-
         Commands the riders sworn to the prince's hall and the garrison of the seat.
       Keeper of the Princely Granary: >-
@@ -187,9 +187,11 @@ The Princedom of Zhitavesh holds the grain lowlands of the black-earth belt, fro
 
 The princedom passes in the prince's house, and the prince is [[being-zhtvddbrvdch|Zhitovod Dobrovodich]]. He holds the landings, the mills, the ferries and the tithe of grain, which he takes in kind, so that his wealth is the sacks in his granary and not the silver in his mint. His hall keeps a retinue of sworn riders under a captain, a judge who rules by the customary law the princely houses share, and a keeper of the princely granary, [[being-dvkrdvdch|Duvek Radovodich]], who answers for the stores and counts them against what the monasteries hold. The prince pays each Host in grain and silver at harvest, and the pay is the whole of his hold on them.
 
+The villages are another matter. The fields of the lowland keep [[lore-velanthclt#the-turn|the turn]]: each is ruled for seven harvests by one generation, the Holders, and then by the next, and its Holders allot its land, speak its law and call its muster. The prince's keeper draws the tithe from each field's seed barn through the seed-keeper the Holders' women chose, and the prince's levy is asked of each field's dolvar, the speaker of its Holders. Most of the riders of his hall are men the turn left unsown, and they owe the prince what they cannot owe a field.
+
 ## Current Situation {#present}
 
-The prince's difficulty is that his grain is worth what other people will pay for it. The barges that carry it go down to the port of [[place-brlvsh|Brelavesh]], where the merchant houses set the price, and every year he asks the same question: how much of the harvest can he sell upriver, at the passes, to the mining towns of Helionis and Bizaria, without the port noticing? The monasteries hold a reserve he cannot audit, and the keeper of his granary has twice been refused entry to a barn. This year's rain came late to the eastern fields, the Hosts' pay falls due at harvest, and a short harvest would leave him unable to pay both. The prince knows that an ataman who goes unpaid listens to the steppe tribes. His grain also goes up to the forts of the [[affiliation-prncdmbrvvsh|Princedom of Brevavesh]], whose garrisons cannot feed themselves, and a short harvest would leave them hungry too.
+The prince's difficulty is that his grain is worth what other people will pay for it. The barges that carry it go down to the port of [[place-brlvsh|Brelavesh]], where the merchant houses set the price, and every year he asks the same question: how much of the harvest can he sell upriver, at the passes, to the mining towns of Helionis and Bizaria, without the port noticing? The monasteries hold a reserve he cannot audit, and the keeper of his granary has twice been refused entry to a barn. This year's rain came late to the eastern fields, the Hosts' pay falls due at harvest, and a short harvest would leave him unable to pay both. The prince knows that an ataman who goes unpaid listens to the steppe tribes. His grain also goes up to the forts of the [[affiliation-prncdmbrvvsh|Princedom of Brevavesh]], whose garrisons cannot feed themselves, and a short harvest would leave them hungry too. The fields east of the seat hand over to their next Holders at the stubble after this harvest, and their incoming seed-keeper means to measure his tithe by the short harvest.
 
 ## History {#history}
 

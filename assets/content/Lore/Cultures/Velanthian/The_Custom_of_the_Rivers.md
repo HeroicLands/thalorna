@@ -38,6 +38,8 @@ A rider sworn to a prince's hall eats at his table and rides at his stirrup, and
 
 ## Where It Does Not Reach
 
+Inside a field the custom gives way to the field's own law. The fields of the grain belt keep [[lore-velanthclt#the-turn|the turn]], in which one generation rules a field for seven harvests, and the Holders of each term speak the law of strips, bounds, grazing, marriage and feud for their term, and judge it at the field's meadow. A prince's judge hears a case from inside a field only when it touches the prince, crosses into another field or concerns the theft of grain. Where the two laws meet, as when the Holders judge a theft from a household's strip that the judge calls a theft of grain, the judge and the Holders argue over whose case it is, and a starbrat is often sent for to settle it.
+
 The Hosts of the eastern margin keep their own law. A Host serves a prince for silver and grain, and it is bound to him by what was agreed and not by the custom of his river. Its riders answer to their polvod and the Host's council under the Host's own law, and its polvod can walk away from a prince who pays late or badly.
 
 The custom also stops at the edge of the settled land. Beyond the forts nobody keeps it, and a captive taken over the margin comes home by ransom where a family or a prince will pay. The peace of a ransom ford holds at the ford by the agreement of the people who use it, and the custom has no word for it.

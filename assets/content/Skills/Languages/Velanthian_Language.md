@@ -236,6 +236,8 @@ data:
       holds: "The granary and its keeper, and the monks and the head of the monastery that holds it."
     - name: "River and trade"
       holds: "The boatman, the merchant and the merchant house, the crossing and the landing."
+    - name: "The turn of the fields"
+      holds: "The order of grades that rules a field seven harvests at a time: the turn, a sowing, the gathering on the meadow, the speaker who holds the cord and the persons who keep the count."
     - name: "Greeting"
       holds: "The word of greeting: the welcome a holder of a place gives to one who arrives, and the answer."
     - name: "The black earth"
@@ -292,11 +294,33 @@ data:
     - form: perevad
       class: n
       field: "River and trade"
-      gloss: "a river crossing with its ferry and its toll, and the place where boats are hauled round a rapid"
+      gloss:
+        - "a river crossing with its ferry and its toll, and the place where boats are hauled round a rapid"
+        - "the crossing of the turn: the three days at the end of a term in which every sowing of a field moves up a grade and the cord passes to new Holders"
     - form: bregad
       class: n
       field: "River and trade"
       gloss: "a landing, the shore settlement where boats take on cargo"
+    - form: dolvad
+      class: n
+      field: "The turn of the fields"
+      gloss: "the turn: the order of six grades through which every sown man and woman of a field passes, seven harvests to a grade, the grade of the Holders ruling the field"
+    - form: dolvar
+      class: n
+      field: "The turn of the fields"
+      gloss: "the speaker of the turn: the man of the Holders whom his sowing chooses to keep the field's cord and speak for it through its seven harvests"
+    - form: sevad
+      class: n
+      field: "The turn of the fields"
+      gloss: "a sowing: the sons and daughters who enter the turn together and cross with one another through every grade"
+    - form: lervad
+      class: n
+      field: "The turn of the fields"
+      gloss: "the gathering of a field's turn on its uncut meadow, held at each crossing and in the fourth harvest of each term"
+    - form: zvekar
+      class: n
+      field: "The turn of the fields"
+      gloss: "a caller: a Charvad person whose body carries a knot of the turn, which keeps the count of harvests, calls the sowings at a crossing and recites the term's law"
     - form: dobrogesh
       class: call
       field: "Greeting"
@@ -848,7 +872,7 @@ ORDER BY position
 
 ## Velanthian Lexicon {#lexicon}
 
-This page gives the words of the court, the frontier, the monastery and the river, with the Sovidur loans of the east. Each entry names its class and its meaning; a loan names the Sovidur word it came from.
+This page gives the words of the court, the frontier, the monastery, the river and the turn of the fields, the greeting and the glider of the oak groves, with the Sovidur loans of the east. Each entry names its class and its meaning; a loan names the Sovidur word it came from.
 
 ### Fields
 
@@ -902,6 +926,17 @@ The river is worked by the _lodar_, the boatman, and its cargoes are sold by the
 SELECT form AS "Form", class AS "Class", gloss AS "Gloss"
 FROM words
 WHERE language = 'thalorna-note-skill-velanthlng' AND field = 'River and trade'
+ORDER BY position
+```
+
+### The turn of the fields
+
+A field of the heartland is ruled by the dolvad, the turn, in which each sevad, a sowing of sons and daughters, climbs one grade every seven harvests. The Holders gather the field on its uncut meadow, the lervad, and the dolvar of their sowing keeps the field's measuring cord for the term. The handover at the end of a term borrows the word for a river crossing, perevad, and a zvekar is a Charvad person that keeps the count of harvests for the turn. The two offices are built the way the tongue builds its others: dolvar on dolvad as zhitnar on zhitnad, and zvekar on _zvek_, a bell. The [[lore-velanthclt#the-turn|culture note]] tells how the turn works.
+
+```sql
+SELECT form AS "Form", class AS "Class", gloss AS "Gloss"
+FROM words
+WHERE language = 'thalorna-note-skill-velanthlng' AND field = 'The turn of the fields'
 ORDER BY position
 ```
 

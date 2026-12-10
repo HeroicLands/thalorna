@@ -3,7 +3,7 @@ shortcode: velanthrgn
 name: {full: Velanthia Region}
 type: place
 subType: region
-description: The vast forest-steppe and grain-belt that bridges the Nordlands forests in the west and the Khazrin steppes in the east—a transitional zone of river-prince kingdoms, semi-settled frontier Hosts, and the constant pull and shove of two utterly different ways of life pressing on each other across a long frontier.
+description: The vast forest-steppe and grain-belt that bridges the Nordlands forests in the west and the Khazrin steppes in the east—a transitional zone of river-prince kingdoms whose fields are ruled by one generation for seven harvests and then the next, semi-settled frontier Hosts, and the constant pull and shove of two utterly different ways of life pressing on each other across a long frontier.
 tags: [region]
 data:
   demonym: Velanthian
@@ -40,6 +40,8 @@ data:
 # terran_analog: "Moldova, Ukraine, southern Russia, and the Pontic steppe and forest-steppe—the great east-European grain belt and forest-steppe transitional zone, historically home to Scythians, Sarmatians, Cumans, Slavs, and Cossack-style frontier confederations."
 ---
 
+In Velanthia the rivers are held by princes for life and the fields by generations for seven harvests. Every sown man and woman of the grain belt climbs six grades with the children sown beside them, the generation on the fifth grade rules its field until its seventh harvest is in, and then, in three days on the field's meadow, every generation steps up and the next takes the land. The count of those harvests is kept by [[lore-flkcharvad|Charvad]] persons, minds of four to eight blind gliders each, who hold the oak groves and ravines the fields run up to, and no field lays out its land for a new generation until the persons' own assembly has answered it. [[lore-velanthclt#the-turn|The Velanthian culture note]] tells how the turn works.
+
 Velanthia is the great transitional zone east of the [[place-nrdlndsrgn|Nordlands]] and [[place-vrystwald|Vristwald]]—a forest-steppe belt and black-earth grain country between those forests and the open steppes of the [[place-khzryndsrtrgn|Khazrin]] to the east. The kingdom of [[place-targud|Targud]] lies to the north, [[place-malagna|Malagna]] to the northwest, and the [[place-vylariargn|Viléria Region]], the [[place-heladrgn|Hellád Region]] and [[place-byzariargn|Bizaria Region]] lie to the south. Mixed forest, river meadow, farmland, and horse-pasture interleave across the region.
 
 What Velanthia _has_ is rivers, soil, and a particular knack for surviving between predators. Its great river systems—the western, central, and eastern groups—are the trade arteries that carry Nordmal furs and ironwork, Khazrin horses and steppe-goods, and the region's own great grain surplus to the roads and markets that take them on. Its black-earth belt produces some of the finest cereal yields on the continent. And its political culture has been shaped, generation after generation, by the awkward fact that the great Nordmal kingdoms to the northwest and, now and then, an orghunoq of the steppe tribes to the east have both considered Velanthia a strategic prize worth taking.
@@ -68,6 +70,8 @@ Velanthians are overwhelmingly human and are organized along a clear cultural gr
 
 The **western and northern river-kingdoms** are the cultural heartland—settled, agricultural, urban around the river-junction capitals, with their own ancient liturgical-and-courtly language family that is unrelated to either Nordmal or Aureldian tongues. Their princely houses are old and intermarried; their towns are wooden-and-stone; their courts maintain elaborate ceremonial that mixes Aureldian courtly forms (absorbed via long contact with the western kingdoms) with older indigenous ritual that the priests have folded into the Aureldian pantheon over the centuries. The Velanthian river-courts are reputed to be the most ceremonious in eastern Ankaris.
 
+The **fields** of the heartland and the grain belt, each a dozen to twenty villages sharing one meadow and one measuring cord, keep the turn. A field's land belongs to the field and is re-allotted by each new generation of Holders, a household keeping strips from the time its man's sowing reaches the Sowers until his sons' sowing does, and a household with no sown son living on the seed barn after that. A field's seed barn is kept by the Holders' women, and its muster is called by its Holders and by no one else. The men the turn leaves out, the unsown, fill the princes' retinues, the monasteries, the towns and the Hosts.
+
 The **central grain-belt towns** are more cosmopolitan than the river-courts—mercantile, polyglot, host to merchant communities from every neighbor. The grain trade pulls in buyers from [[place-midhalnrgn|Midhalión]] and the Helládian city-states and produces a class of Velanthian merchants whose wealth and external connections sometimes rival the river-princes' political authority. The grain-belt monastic establishments are also distinctive—large endowed houses that combine religious function with massive agricultural management and (less openly) the storage of regional grain reserves against bad years and bad neighbors.
 
 The **eastern frontier confederations** are the most distinctive Velanthian population to outside eyes—the **Velanthian Hosts**, semi-settled communities of horse-keeping farmer-warriors organized around hereditary headmen called **atamans** (each Host is named for its founding ataman or its principal river: the [[affiliation-hsttrvl|Tarvál Host]], the [[affiliation-hstsvrt|Sevret Host]], the [[affiliation-hstkhrd|Khorad Host]], and several others). The Hosts maintain their own internal law, their own military organization, and a complicated tributary-and-alliance relationship with the river-prince kingdoms to the west and north. They are the practical defense of the eastern and southeastern frontier against tribal raiding from the steppe, and they are the primary mediators of trade and diplomacy with the western Khazrin tribes.
@@ -86,10 +90,13 @@ A scattered but persistent population of [[affiliation-ashanpnthn|Ashaian worshi
 
 ## Politics and Power
 
-Velanthia has no single sovereign. The region is governed jointly by four powers:
+Velanthia has no single sovereign. The region is governed jointly by five powers:
 
 The **river-prince kingdoms** of the heartland
 : perhaps a dozen substantial princely states, plus several smaller ones, each ruled by a hereditary princely house and centered on a fortified river-junction capital. The major kingdoms are loosely confederated through dynastic intermarriage, occasional joint councils, and a shared body of Velanthian customary law that all the princely houses recognize as binding.
+
+The **fields** of the heartland and the grain belt
+: each ruled by its Holders for seven harvests under [[lore-velanthclt#the-turn|the turn]], with its own law, its own seed barn and its own muster. A prince draws his tithe through each field's seed-keeper and asks his levy of each field's dolvar, the speaker of its Holders, and a field can answer a prince slowly.
 
 The **Velanthian Hosts** of the eastern frontier
 : formally subordinate to nearby river-princes, practically self-governing under their atamans and Host councils. Each Host serves a river-prince for pay, musters its own forces, makes its own peace with the steppe tribes across the frontier, and sometimes makes its own war. A Host wants autonomy, pay and plunder rights, and it can walk away from a prince who pays late or badly. The princes fear a Host changing sides more than any raid, because the frontier it guards then opens from the inside.
@@ -129,6 +136,8 @@ Each of the three named princes is short of what another holds. [[being-zhtvddbr
 
 The Hosts keep their price in view of the prince who pays them. [[being-vlkrkdgrch|Volkar Kodogorich]] of the [[affiliation-hsttrvl|Tarvál Host]] lets the prince of Brelavesh hear what the steppe tribes offer him. [[being-svdnvlktch|Sovidan Volketich]] of the [[affiliation-hstsvrt|Sevret Host]] holds the passes, and his riders collect their own tolls there if the harvest pay is late. [[being-blknkldv|Belukan Kelodov]] of the [[affiliation-hstkhrd|Khorad Host]] has told the river communities to stop paying the [[affiliation-sqrtrtrb|Soqritur]], and each side watches which way he turns. The princes fear a Host changing sides more than any raid.
 
+In the grain belt some fields cross to their next generation at every stubble, and the princes spend most in the autumns their own fields cross. The fields east of [[place-zhtvsh|Zhitavesh]] cross at the stubble after this harvest, while the lowland prince needs their tithe whole, and the only person that can call their count is a person at four with one old body.
+
 Raiding is constant on the western and northwestern frontier. Captives taken there are ransomed where a family or a prince will pay; those nobody ransoms go down Vristwald's rivers to Nordmen and to steppe traders. The northwestern reaches are watched from the princes' forts for the Grukar, whom no Velanthian bargains with, and fur hunters buy a night's passage from a tired warden to work the margins.
 
 ## Trade
@@ -143,7 +152,7 @@ The merchant houses of the grain-belt towns are the principal financial intermed
 
 ## Defense
 
-Velanthian defense rests on three pillars: the river-prince levies of the heartland, the Velanthian Hosts of the eastern frontier, and the difficulty of the terrain itself. The forest belt is hostile to steppe cavalry; the great rivers are defensible obstacles when properly garrisoned; on their home ground the Hosts are light cavalry as good as any.
+Velanthian defense rests on three pillars: the levies of the heartland, which a prince asks of each field's Holders, the Velanthian Hosts of the eastern frontier, and the difficulty of the terrain itself. The forest belt is hostile to steppe cavalry; the great rivers are defensible obstacles when properly garrisoned; on their home ground the Hosts are light cavalry as good as any.
 
 Major external threats have come from two directions: the western Nordmal kingdoms (occasionally), and the great steppe orghunoqs (rarely, but with far worse effect). The Nordmal incursions tend to be limited frontier wars that resolve into renegotiated borders within a generation. The steppe incursions are more dangerous: when an orghun forces the tribes of the central Khazrin into a great orghunoq, Velanthia is one of its first targets, and the region's eastern fringe has been overrun multiple times in recorded history. The pattern, well-understood by all parties, is that the heartland holds, the frontier is bled, the orghunoq eventually fragments, and Velanthian settlers slowly recolonize the lost ground over the next two generations.
 
@@ -234,8 +243,11 @@ To the **south**, beyond the mountain line, lie Viléria, the Hellád, Helionis 
 [[place-teshobor|Teshobor]]
 : a river meadow in the northern pine woods, with willows grown into arches
 
+[[lore-velanthclt#the-turn|The Turn of the Fields]]
+: the six grades, the seven-harvest term and the crossing by which the fields are ruled
+
 [[lore-flkcharvad|Charvad Folk]]
-: the native people of the forest-steppe, each person four to eight blind gliders
+: the native people of the forest-steppe, each person four to eight blind gliders, who keep the count of the turn
 
 [[place-longbalks|The Long Balks]] and [[place-hundredpaces|The Hundred Paces]]
 : the persons' wooded ravines and plateaux, where they den, hunt and assemble, and the district's meadow at Zhitavesh

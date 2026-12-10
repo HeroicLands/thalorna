@@ -278,6 +278,7 @@ Spread, it is a six-cornered sail. A skavel climbs a tall tree or a rock face, l
 **Telling a person's body from a wild skavel.**
 
 - **The thread.** A person that comes into a human town ties a red wool thread round one limb of each of its bodies. A grove person mostly does not.
+- **The knot.** A cord of undyed flax round a limb, knotted once for each crossing of the Velanthian [[lore-velanthclt#the-turn|turn]] the body has heard, marks a body of a caller, a person that keeps a field's count of harvests.
 - **The company.** A person's bodies keep within about forty paces of one another, and there are never fewer than four or more than eight. Wild skavels hunt alone or in a mother's family of two or three.
 - **The single mind.** A person's bodies turn their ears together and do not glide off from one human walking up to them. Several may be doing different work at once: one listening down the path, two holding a net, one carrying a sling.
 - **The voice.** A person speaks, in Velanthian, in several voices at once if it likes. A wild skavel mimics a sound it has heard often, a dog, a bell, a word, and does not answer.
@@ -294,7 +295,7 @@ A skavel hunts by ear, mostly at night and in the half-light, which are nothing 
 
 ## What the Farmers Do
 
-The villages of the lowland call the skavel a night-rat. A wild one takes chicks and eggs from a yard at the edge of a wood, it talks in human voices from the trees at night, and the farmers say it brings bad luck. They keep dogs against it, set box-traps at their own wood margins, and some villages still nail a bounty board on the headman's door, a copper an ear. A farmer cannot tell a wild skavel from a person's body by looking, and the persons do not accept that as an excuse: a house that kills a person's body pays the body-price, first in voices at its windows, then in its beasts, and last in a hunt for the man, unless the village pays for him. The villages nearest the ravines have let the bounty drop and warn off trappers who come from elsewhere. Their children learn not to whistle in the ravines at night and never to trap what answers, and their men do not walk a ravine after dusk.
+The villages of the lowland call the skavel a night-rat. A wild one takes chicks and eggs from a yard at the edge of a wood, it talks in human voices from the trees at night, and the farmers say it brings bad luck. They keep dogs against it, set box-traps at their own wood margins, and some villages still nail a bounty board on the headman's door, a copper an ear. A farmer cannot tell a wild skavel from a person's body by looking, and the persons do not accept that as an excuse: a house that kills a person's body pays the body-price, first in voices at its windows, then in its beasts, and last in a hunt for the man, unless the village pays for him. The villages nearest the ravines have let the bounty drop and warn off trappers who come from elsewhere. The bounty is field law, spoken again by each generation that comes to rule a field, and no field pays it on a body with a knotted flax cord round a limb; the field answers that killing itself. Their children learn not to whistle in the ravines at night and never to trap what answers, and their men do not walk a ravine after dusk.
 
 ## Signs
 
