@@ -3,14 +3,14 @@ shortcode: lvngflmrnds
 name: {full: The Rounds of the Living Flame}
 type: lore
 subType: history
-description: "The Living Flame that closes each fifty-two-year round of the Fifth Age: the dawn under cloud at Ne' Ts'umul in 371 BF, and the flame of 670 AF that opened the present round."
+description: "The Living Flame that closes each fifty-two-year round of the Fifth Age: the dawn under cloud at Ne' Ts'umul in 451 BF, and the flame of 590 AF that opened the present round."
 tags: [history, kiichchik]
 data:
   culture: kiichchikclt
   packFolder: kiichchik
   events:
     - id: lateflame
-      when: -371
+      when: -451
       kind: council
       depth: region
       stated: {calendar: itsaniclndr, text: "3069 FA"}
@@ -79,11 +79,11 @@ The Living Flame is the one darkness the Itsani allow themselves, and it falls o
 
 ## The Late Fire {#late-fire}
 
-The flame at the close of the fifty-ninth round, in 371 BF, is the one the cities remember for its lateness. The sun did not come to the mirrors at dawn on the solstice, cloud lay on the pyramid of the sun at [[place-netsumul|Ne' Ts'umul]], and a Reckoner of Ages declared the age ended while the high priest of the city would not hear it before sunset. The fire took in the afternoon. The builder-priests of [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] cut the account on the stair of the fire temple, eighty-six days after, as [[lore-latefire|The Late Fire]]. The river quarter below the city tells it differently, and the temple and the quarter have never settled the account between them.
+The flame at the close of the fifty-ninth round, in 451 BF, is the one the cities remember for its lateness. The sun did not come to the mirrors at dawn on the solstice, cloud lay on the pyramid of the sun at [[place-netsumul|Ne' Ts'umul]], and a Reckoner of Ages declared the age ended while the high priest of the city would not hear it before sunset. The fire took in the afternoon. The builder-priests of [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] cut the account on the stair of the fire temple, eighty-six days after, as [[lore-latefire|The Late Fire]]. The river quarter below the city tells it differently, and the temple and the quarter have never settled the account between them.
 
-## The Flame of 670 {#flame-670}
+## The Flame of 590 {#flame-590}
 
-The most recent flame was drawn at the winter solstice of 670 AF, at the close of the seventy-ninth round. The cities relit their hearths from the temple fire, and the Presiding Ch'alish Tq'an came to [[place-kultaqan|Kul'taq'an]] and chose the Q'emul Tq'an for the fifty-two years that followed. The next flame is due at the winter solstice of 722 AF and closes the eightieth round.
+The most recent flame was drawn at the winter solstice of 590 AF, at the close of the seventy-ninth round. The cities relit their hearths from the temple fire, and the Presiding Ch'alish Tq'an came to [[place-kultaqan|Kul'taq'an]] and chose the Q'emul Tq'an for the fifty-two years that followed. The next flame is due at the winter solstice of 642 AF and closes the eightieth round.
 
 ## See Also {#see-also}
 

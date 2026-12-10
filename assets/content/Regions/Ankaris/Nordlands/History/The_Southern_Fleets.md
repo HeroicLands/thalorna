@@ -48,7 +48,7 @@ data:
             how: southern church silver goes into a royal howe by the king's road
             knowledge: named
           - place: place-braldvik
-            how: one Malagna crew sails a captured galley through the western strait, is stranded on the Salkalon coast in 523, and leaves the bay its Nordmal name
+            how: one Malagna crew sails a captured galley through the western strait, is stranded on the Salkalon coast in 443, and leaves the bay its Nordmal name
             knowledge: named
       who:
         - {ref: affiliation-kngdmnrdhm, role: actor}

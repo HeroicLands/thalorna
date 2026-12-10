@@ -14,7 +14,7 @@ data:
       depth: region
       sources: [lore-hndrdbnnrs, affiliation-bhumipal, place-marchroad, place-wstrndscnt]
       summary: >-
-        In the spring of 315 the march kingdom of Marupal meets the Storm of the Hundred Banners where the foothills of the Western Descent open onto the march road, and its whole host dies there with its last king, Ashvakirti. The orghunoq burns the capital, Ludrapur, sweeps the march and turns west across Dunhara in the same year. Nobody is left to burn the dead of either side, and the field is Lantustal, the banner ground, the third and thinnest shorukshetra in Vedyara.
+        In the spring of 235 the march kingdom of Marupal meets the Storm of the Hundred Banners where the foothills of the Western Descent open onto the march road, and its whole host dies there with its last king, Ashvakirti. The orghunoq burns the capital, Ludrapur, sweeps the march and turns west across Dunhara in the same year. Nobody is left to burn the dead of either side, and the field is Lantustal, the banner ground, the third and thinnest shorukshetra in Vedyara.
       standing: attested
       where:
         locus: [place-lantustal]

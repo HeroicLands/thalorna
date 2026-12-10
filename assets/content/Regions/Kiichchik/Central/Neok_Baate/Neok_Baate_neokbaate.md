@@ -148,7 +148,7 @@ Each city of the isthmus pays its own tribute and makes its own bargain with the
 
 ## History {#history}
 
-The isthmus has never been one realm, and the northern scholars who call it the Fragment Realms mean it as a reproach. At the Living Flame of 371 BF at Ne' Ts'umul the sun did not come to the mirrors at dawn and the fire took only in the afternoon, and the city's fire temple carries the stair text of that Late Fire ([[lore-lvngflmrnds|The Rounds of the Living Flame]]). The Ts'enmah of the isthmus have now and then tried to raise messenger networks of their own outside the priesthood, and the Itsani have put down every one.
+The isthmus has never been one realm, and the northern scholars who call it the Fragment Realms mean it as a reproach. At the Living Flame of 451 BF at Ne' Ts'umul the sun did not come to the mirrors at dawn and the fire took only in the afternoon, and the city's fire temple carries the stair text of that Late Fire ([[lore-lvngflmrnds|The Rounds of the Living Flame]]). The Ts'enmah of the isthmus have now and then tried to raise messenger networks of their own outside the priesthood, and the Itsani have put down every one.
 
 ## See Also {#see-also}
 

@@ -18,7 +18,7 @@ data:
         - lore-vdyrnbnkng
         - affiliation-janpdsvdyr
       summary: >-
-        At the Mahva-Melka of 320 AF the polities of Vedyara swear the Third Compact: a body of standing trade law, with arbitration procedure, weights and measures, currency standards, and the roads, caravanserai and watch posts that carry commerce from one polity to the next, written over three generations by Shroshtins working across polities then at war. Each signatory constitutes, by the same instrument, the Assembly that renews and amends the law and the Merchant Collective that operates it.
+        At the Mahva-Melka of 240 AF the polities of Vedyara swear the Third Compact: a body of standing trade law, with arbitration procedure, weights and measures, currency standards, and the roads, caravanserai and watch posts that carry commerce from one polity to the next, written over three generations by Shroshtins working across polities then at war. Each signatory constitutes, by the same instrument, the Assembly that renews and amends the law and the Merchant Collective that operates it.
       standing: attested
       names:
         - name: the Third Janpoda Compact

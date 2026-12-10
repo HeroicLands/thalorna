@@ -6,7 +6,7 @@ subType: calendar
 description: "The four counts the Itsani priesthood keeps together: the Ts'en year of eighteen twenty-day months and five liminal days, the 260-day Tq'an count of twenty day-signs, the Ts'uqal moon, the Ish'ilan count of the years of the Fifth Age, and the fifty-two-year round that the Living Flame closes."
 tags: [reference, calendar]
 data:
-  epoch: "-3439.275"
+  epoch: "-3519.275"
   months:
     - {name: Ch'ulikal, days: 20}
     - {name: Ts'umaqal, days: 20}
@@ -125,11 +125,11 @@ That rule reaches into every household. A family planning a wedding, a house or 
 
 ## The Round of Fifty-Two Years {#round}
 
-The two counts meet again every fifty-two years, after 18,980 days. Each Ts'en year opens five signs further along the Tq'an count than the last, so only four signs ever open a year: Ne'ik, Ts'uqik, Shak'il and K'otsal. The number of the opening day climbs by one each year. A year is called by the day that opens it, and the present year, which opened at the winter solstice of 719, is _Olek' Pe' Ts'uqik_, Eleven Death.
+The two counts meet again every fifty-two years, after 18,980 days. Each Ts'en year opens five signs further along the Tq'an count than the last, so only four signs ever open a year: Ne'ik, Ts'uqik, Shak'il and K'otsal. The number of the opening day climbs by one each year. A year is called by the day that opens it, and the present year, which opened at the winter solstice of 639, is _Olek' Pe' Ts'uqik_, Eleven Death.
 
 When a year is due to open on _Pe' Ne'ik_ again, the round is complete and the [K'ayik Kul'al]{.name data-type="lore/custom"}, the Living Flame, is held. On Shots'ik, the last of the doors, the priests themselves put out every fire in the city. This is the one darkness the faith allows. The temples go dark, and the city keeps silence for a day and a night, believing that if the fire cannot be drawn again, Ts'en'ul Tq'an has withdrawn his sanction and the age is over. At sunrise on the solstice the Presiding Ch'alish Tq'an climbs the great pyramid with the highest fire-priests beside him, and the Master of the Living Flame works the obsidian mirrors and polished jade against the rising sun until the tinder catches. The Kindlers run the new fire to every quarter, and every hearth in the city is lit from that one spark.
 
-The last Living Flame was drawn at the winter solstice of 670. The next falls at the winter solstice of 722, 1 [Kalmethandi]{.name data-type="lore/calendar"} in [[lore-commoncal|the Vilérian Calendar]], and it closes the eightieth round of the Fifth Age.
+The last Living Flame was drawn at the winter solstice of 590. The next falls at the winter solstice of 642, 1 [Kalmethandi]{.name data-type="lore/calendar"} in [[lore-commoncal|the Vilérian Calendar]], and it closes the eightieth round of the Fifth Age.
 
 ## The Ts'uqal Cycle {#tsuqal}
 
@@ -141,11 +141,11 @@ The count turns at the dark of the moon. At each turning the death-walkers of [[
 
 The _ish'ilan_ count is the year of the fixed stars. The stars rise on the same night in every year that has been counted, so the stellar year and the sun's year run the same 365 days. The astronomers keep them as separate counts all the same, one read from the sun's horizon and the other from the stars. The Master of the Monoliths checks the solstice stones against the record each year, and the stellar count carries the great festivals that mark the ages of the world.
 
-It is also the count of the age itself. The astronomers number the years of the [Fifth Age]{.name data-type="lore/cosmology"} from the first winter solstice of its sun, and year 1 of the Fifth Age (FA) opened at the winter solstice of 3439 BF. The year that opened at the winter solstice of 719 AF is 4158 FA. The years before the Fifth Age (BFA) are counted backwards from it, though the priesthood holds that nothing of the four drowned, burned, shaken and scattered ages survived to be dated. The goddess is held to know where in this count the age will end, which is why Presiding Ch'alish Tq'ans have more than once ordered a prediction from the observatories suppressed.
+It is also the count of the age itself. The astronomers number the years of the [Fifth Age]{.name data-type="lore/cosmology"} from the first winter solstice of its sun, and year 1 of the Fifth Age (FA) opened at the winter solstice of 3519 BF. The year that opened at the winter solstice of 639 AF is 4158 FA. The years before the Fifth Age (BFA) are counted backwards from it, though the priesthood holds that nothing of the four drowned, burned, shaken and scattered ages survived to be dated. The goddess is held to know where in this count the age will end, which is why Presiding Ch'alish Tq'ans have more than once ordered a prediction from the observatories suppressed.
 
 ## Reading a Date
 
-A full date gives the Tq'an day, then the day and month of the Ts'en year, then the year of the Fifth Age: _Olek' Q'o Kulim, Q'ishe Shok'alal, 4158 FA_ is Twelve Stone, the eighth of the war month, in the year 4158, which is 14 [Elthezandi]{.name data-type="lore/calendar"} 720 AF. The Tq'an day and the Ts'en day together name one day in fifty-two years, and the year of the age fixes which round.
+A full date gives the Tq'an day, then the day and month of the Ts'en year, then the year of the Fifth Age: _Olek' Q'o Kulim, Q'ishe Shok'alal, 4158 FA_ is Twelve Stone, the eighth of the war month, in the year 4158, which is 14 [Elthezandi]{.name data-type="lore/calendar"} 640 AF. The Tq'an day and the Ts'en day together name one day in fifty-two years, and the year of the age fixes which round.
 
 ## See Also {#see-also}
 
