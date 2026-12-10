@@ -9,7 +9,8 @@ data:
   culture: khelathiclt
   packFolder: regkhhist
   events:
-    - when: ~460
+    - id: removal
+      when: ~460
       kind: making
       depth: region
       sources: [lore-garauu, place-zugezer, affiliation-wethur]
@@ -39,6 +40,16 @@ data:
       unresolved:
         - which of the older houses were rehoused whole and which in part
         - whether the house meant to follow its predecessors outward in its turn
+    - id: meqesvi
+      when: 449
+      kind: accession
+      depth: region
+      sources: [lore-akhhsmeqes]
+      summary: >-
+        Meqes VI takes the throne in 2559 of the count and reigns twenty-seven years, the longest reign of his house to that point and the height of its power.
+      standing: attested
+      where: {locus: [place-aukhelathrgq]}
+      who: [{ref: affiliation-zumeku, role: actor}]
 ---
 
 A keeper-priest in [[place-zugezer|Zu-Gezer]] stops at the first great gate the death-road meets after the water, and says to the new apprentice behind him: "Look up at the white stone. Now ask yourself who stood here before it." The question has an answer, and the necropolis does not volunteer it.

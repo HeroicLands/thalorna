@@ -11,7 +11,7 @@ data:
     - id: raising
       when: ~468
       kind: raising
-      depth: region
+      depth: world
       sources: [place-khzryndsrtrgn, place-velanthrgn, place-tantsouregin, lore-swdsclndr]
       summary: >-
         An orghun forces the independent tribes into the third great union, the one the steppe counts as the Silent Market. It overruns the eastern fringe of Velanthia and never seriously threatens Tantsou. It breaks up into the tribes it was made from when the orghun dies.

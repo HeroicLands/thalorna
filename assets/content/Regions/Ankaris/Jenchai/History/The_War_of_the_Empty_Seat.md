@@ -54,7 +54,7 @@ data:
       when: 629
       until: 632
       kind: war
-      depth: region
+      depth: world
       sources:
         - affiliation-jenchaiempr
         - affiliation-shuiwojaidmn

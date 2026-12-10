@@ -12,7 +12,7 @@ data:
     - id: forksburned
       when: ~640
       kind: battle
-      depth: region
+      depth: world
       sources: [affiliation-tokchiaska, affiliation-tenlaya, place-henushewan]
       summary: >-
         In the deep snow a war party of the One Fire comes up the frozen river at night, crosses both ditches of the Forks on the drifted snow and burns the lodges along the north wall before the village wakes. Twenty-six people die and thirty-one are taken, most of them women and children. The war party is gone down the ice by dawn.
@@ -42,7 +42,7 @@ data:
     - id: coyoteraids
       when: ~639
       kind: battle
-      depth: region
+      depth: world
       sources: [affiliation-tenlaya, affiliation-tokchiaska]
       summary: >-
         In the autumn the Coyote band of the Long Grass raids two of the One Fire's western towns under its war leader and brings home robes, copper and a dozen captives. The band goes to the winter grass and does not look back.

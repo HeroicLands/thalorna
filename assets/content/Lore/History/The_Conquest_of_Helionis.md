@@ -8,7 +8,8 @@ tags: [history, spine]
 data:
   packFolder: settinglore
   events:
-    - when: -335
+    - id: conquest
+      when: -335
       until: -312
       kind: conquest
       depth: world
@@ -69,6 +70,26 @@ data:
         - what the Republic promised the dragons for their part in it, which is written nowhere
         - what the standing appropriation was keeping, which the chancery's own word for it does not say
         - who kept what the Republic took at Theradon, which no war ministry roll names
+    - id: heavygrove
+      when: -322
+      kind: battle
+      depth: region
+      sources: [place-heavygrove, place-athenikos2, affiliation-athenikos, lore-bloodfield]
+      summary: >-
+        A legion marching on Ghenthos camps on the olive terraces below the tower of the city's mage-warlord, and in the night the warlord's working draws the roots of the grove through the sleeping legion and on through the city's militia drawn up below the terraces. Legion and militia lie in the roots together by morning, the trees hold the dead, and the place is a blood-field of the quickening, the Heavy Grove. Ghenthos opens its gates within the season.
+      standing: attested
+      where: {locus: [place-heavygrove]}
+      who: [{ref: affiliation-athenikos, role: actor}, {ref: affiliation-vylarinmpr, role: actor}]
+    - id: quietdefile
+      when: -319
+      kind: battle
+      depth: region
+      sources: [place-quietdefile, place-kalydria2, lore-bloodfield]
+      summary: >-
+        A legion column marching up from the coast to take Kalidria enters the defile in the afternoon, and Kalidria's mage-warlord, from a ledge above, brings the eastern cliff down along half a mile of the column. No Rider flies over the defile that day, the working does not turn, and the place is a blood-field of the silence, the Quiet Defile. Kalidria holds out two more summers and yields on terms that leave it its council.
+      standing: attested
+      where: {locus: [place-quietdefile]}
+      who: [{ref: affiliation-vylarinmpr, role: actor}]
 ---
 
 The Conquest of Helionis began in 335 BF when the [Vilérian Republic]{.name data-type="affiliation/polity"} turned its legions against the [[affiliation-ctysttshlns|Helionite city-states]], and twenty-three years later it took

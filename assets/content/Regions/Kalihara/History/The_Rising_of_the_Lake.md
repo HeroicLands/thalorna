@@ -12,7 +12,7 @@ data:
     - id: rise
       when: ~590
       kind: catastrophe
-      depth: region
+      depth: world
       sources:
         - place-klhrlake
         - place-stillwatersill
@@ -54,7 +54,7 @@ data:
     - id: firsttremor
       when: ~630
       kind: catastrophe
-      depth: region
+      depth: world
       sources: [place-klhrring, place-veshvaan, place-itharisari, place-sulvaan]
       summary: >-
         During Visvaan's Tenth-Year Walk the Ring trembles, and everyone on the Walk feels it. Nothing falls, and Ithari-sari, where the Walk ends, does not change. Visvaan's archive, which keeps the whole count of years, records no tremor in all its length before it.
@@ -74,7 +74,7 @@ data:
     - id: secondtremor
       when: ~639
       kind: catastrophe
-      depth: region
+      depth: world
       sources: [place-klhrring, place-veshvaan, place-sulvaan]
       summary: >-
         The Ring trembles again during the Tenth-Year Walk of Mirthaan's senior custodians, which ends, like every Walk, on Ithari-sari on the Massif. Everyone on the Walk feels it. Nothing falls.

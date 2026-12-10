@@ -15,7 +15,7 @@ data:
       when: 627
       until: 628
       kind: war
-      depth: region
+      depth: world
       sources:
         - place-taruzelrgn
         - affiliation-cnfdrtntrzlnstts

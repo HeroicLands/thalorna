@@ -7,7 +7,40 @@ type: lore
 subType: history
 description: "A Game Master's reading history of Tarvénia, Élavendre, Provénzia, Eilwìth and Kalipsa from the elder races to 640 AF, told by the seven ages Aureldia counts, each age closing on what it left for a party to meet today."
 tags: [history, aureldia]
-data: {culture: aureldianclt, packFolder: aureldia}
+data:
+  culture: aureldianclt
+  packFolder: aureldia
+  events:
+    - id: estaril
+      when: ~525
+      kind: accession
+      depth: region
+      sources: [affiliation-kingdmlnrk, affiliation-kingdmtrvn, place-lezkora, place-torvaleth]
+      summary: >-
+        Estaril of Lyenrik holds the High Kingship of Tarvénia, the first of several Liénriki High Kings, and the lords of Lyenrik contest the crown at every election after.
+      standing: attested
+      where: {locus: [place-tarvenirgn]}
+      who: [{ref: affiliation-kingdmlnrk, role: actor}]
+    - id: aurenthe
+      when: ~618
+      kind: accession
+      depth: region
+      sources: [being-aurenthekir, affiliation-kngdmlvndr, affiliation-hsekirethel]
+      summary: >-
+        Áurenthe Kírethel is crowned in the hall at Péravel at thirty, on her father's death, and stands bareheaded through the Lay of the Tree Line as every monarch before her.
+      standing: attested
+      where: {locus: [place-beravel]}
+      who: [{ref: being-aurenthekir, role: ruler}]
+    - id: aldrik
+      when: 631
+      kind: accession
+      depth: region
+      sources: [being-aldrikdrthng, affiliation-kngdmldrth]
+      summary: >-
+        Aldrik Drething is crowned in the chapel at Kings-hollow, after his father is buried in the ground behind the hall.
+      standing: attested
+      where: {locus: [place-kingsholow]}
+      who: [{ref: being-aldrikdrthng, role: ruler}]
 ---
 
 A carter bringing a load down the Tribute Road stops at the last imperial milestone outside [[place-valdun|Valdun]] to water his team, and a traveler from the south asks him what [[place-aureldirgn|Aureldia]] is. He answers in four sentences. "The Empire counted this road to the stone you are leaning on and not a mile past it. My kingdom keeps its own law and its own line of kings, and above the tree line it keeps nothing the Lodge has not allowed. Tarvénia elects its king, and not quietly, and Provénzia has a charter because it fought nine years for one. Eilwìth is one island and several realms, and Kalipsa pays its tax to nobody." It is a fair summary of the last five centuries, and the ages below are the long form of it, carried back to the years before there were crowns.

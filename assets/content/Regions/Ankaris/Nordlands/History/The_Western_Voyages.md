@@ -12,7 +12,7 @@ data:
     - id: testing
       when: 619
       kind: contact
-      depth: region
+      depth: world
       stated: {calendar: domseycount, text: "413 SG"}
       sources: [place-gnaldurfjord, skill-nordmalng, affiliation-osetakona]
       summary: >-
@@ -30,7 +30,7 @@ data:
     - id: greatraid
       when: 627
       kind: catastrophe
-      depth: region
+      depth: world
       stated: {calendar: domseycount, text: "421 PR"}
       sources: [place-gnaldurfjord, skill-nordmalng]
       summary: >-
@@ -51,7 +51,7 @@ data:
     - id: modestraid
       when: 639
       kind: contact
-      depth: region
+      depth: world
       stated: {calendar: domseycount, text: "433 PR"}
       sources: [place-gnaldurfjord, skill-nordmalng, affiliation-osetakona]
       summary: >-

@@ -40,6 +40,21 @@ data:
       standing: attested
       where: {locus: [place-yathtelgu]}
       who: [{ref: affiliation-zumeku, role: actor}]
+    - id: taruzelaid
+      when: 627
+      until: 628
+      depth: region
+      sources: [lore-khelathhist, lore-taruzelwar]
+      summary: >-
+        The court of Meqes XV uses the instruments it lent Bethua a century before, and its covert aid carries Taruzel out of the Vilérian Empire.
+      standing: attested
+      where:
+        locus: [place-aukhelathrgq]
+        reach:
+          - place: place-taruzelrgn
+            how: the merchant princes' war is carried by aid they do not name
+            knowledge: named
+      who: [{ref: affiliation-zumeku, role: actor}]
 ---
 
 Every contract, tax roll and temple receipt in [[affiliation-empireakhlth|Au'Khelathu]] is headed with the same name: Year 12 of [[being-garaumeqesxvi|Gar-Au Meqes]]. The House of Meqes is the age the empire lives in, the longest house of [The Near Count]{.name data-type="lore/history"}, and no clerk now alive has written any other.

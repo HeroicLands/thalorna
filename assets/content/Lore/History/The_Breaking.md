@@ -12,7 +12,7 @@ data:
       when: ~539
       until: ~550
       kind: war
-      depth: region
+      depth: world
       sources:
         - place-swoasisbelt
         - affiliation-tribestrzd
@@ -61,6 +61,24 @@ data:
       unresolved:
         - whether the Atarzád planned the war from their arrival or came to it later
         - whether the guest-ground was hospitality or a debt the tribes could not pay, since the tablets of its terms burned at Shirvan
+    - id: ashkarad
+      when: ~543
+      kind: conquest
+      depth: region
+      sources: [place-ashkarad]
+      summary: >-
+        The Teghumod take Ashkarad in the fifth year of the war, the second of the four cities to fall, and the House of Ashkarad goes into exile at Amradad.
+      standing: attested
+      where: {locus: [place-ashkarad]}
+    - id: kethramir
+      when: ~546
+      kind: conquest
+      depth: region
+      sources: [place-kethramir]
+      summary: >-
+        The Tozhirod take Kethramír in the eighth year of the war, the third of the four cities to fall, and its house goes into exile at Amradad.
+      standing: attested
+      where: {locus: [place-kethramir]}
 ---
 
 The [[lore-khazrynclt|Tellumi]] call the war **Turem**, the Breaking, and recite it at every festival, court ceremonial and funeral of a senior member of a princely house. The Atarzád call it the Conquest and the War of the Twelve Years, and tell it as the fulfillment of a promise and the end of a bondage: the nine years their tribes lived as the cities' guests, drinking the princes' water on debt.

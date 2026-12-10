@@ -7,7 +7,20 @@ type: lore
 subType: history
 description: "A reading history of the five Nordmal kingdoms and the Jarldom of Stormveld from the fjord-taking to 640 AF, told by the ages the Skalds' Circle counts, each age closing on what it left for a party to meet today."
 tags: [history, nordlands]
-data: {culture: nordheimnclt, packFolder: nordlands}
+data:
+  culture: nordheimnclt
+  packFolder: nordlands
+  events:
+    - id: skaldscircle
+      when: ~30
+      kind: council
+      depth: region
+      sources: [affiliation-skaldscrcl, place-hringstead]
+      summary: >-
+        The hall-skalds swear the Skalds' Circle at Hringstead, so that a judgment given in one fjord can be recited in another, and Hringstead is neutral ground from then on.
+      standing: attested
+      where: {locus: [place-hringstead]}
+      who: [{ref: affiliation-skaldscrcl, role: founder}]
 ---
 
 At every sitting on [[place-domsey|Domsei]] the Lawspeakers of the five kingdoms recite the law at the law-rock, and before the law they recite the count: how many sittings the kings have held, and what the north did between them. The recitation is short because the north keeps it short. The kings came late, the first time they met they killed each other, and everything since has been a quarrel over who sits nearest the rock, interrupted by famine, the southern raids, a Grukar horde and a conquest across the sea. The ages below are the long form of that recitation, carried back to the years before there were kings.

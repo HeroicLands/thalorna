@@ -9,7 +9,8 @@ data:
   culture: elavendriclt
   packFolder: elavendre
   events:
-    - when: ~86
+    - id: tribute
+      when: ~86
       until: ~91
       kind: war
       depth: region
@@ -76,6 +77,16 @@ data:
       unresolved:
         - which path the lost cohort followed, and from whom it learned that there was one
         - whether the Áelendan were consulted before the queen treated at Valdun
+    - id: peravel
+      when: ~150
+      kind: charter
+      depth: region
+      sources: [affiliation-univperavel, place-beravel]
+      summary: >-
+        The crown of Élavendre charters the University of Péravel, and the house the Empire's felzos took at Péravel after the treaty becomes its oldest court.
+      standing: attested
+      where: {locus: [place-beravel]}
+      who: [{ref: affiliation-univperavel, role: founder}]
 ---
 
 The Tribute of Élavendre is marked by imperial milestones on the road out of [[place-auldalon|Áuldalon]] that stop at [[place-valdun|Valdun]]. The road beyond is the kingdom's own.

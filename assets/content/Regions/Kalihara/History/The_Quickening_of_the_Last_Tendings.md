@@ -12,7 +12,7 @@ data:
     - id: quickening
       when: ~565
       kind: loss
-      depth: region
+      depth: world
       sources: [affiliation-tharivaan, lore-sarisul, affiliation-kalihara]
       summary: >-
         The Rite of Last Tending begins to be spoken more often across Kalihara, nearly always over a lineage village's tending-stone gone bone-white and hard. In the three generations that follow it is spoken more often than in the three centuries before them together.

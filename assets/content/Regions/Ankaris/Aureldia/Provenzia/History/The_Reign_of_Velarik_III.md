@@ -66,6 +66,15 @@ data:
           says: >-
             The crown passed to the king's nearest kin, as it should, and the realm accepted him.
           agrees: full
+    - id: greatseal
+      when: 624
+      depth: region
+      sources: [being-velzoreaitv, place-athavel, place-degavel]
+      summary: >-
+        Vélarik III gives the great seal to Velzore Aitevis, Count of Atavel, and the rivalry between Atavel and Degavel takes the shape it has in the Council now.
+      standing: attested
+      where: {locus: [place-jalnazdal]}
+      who: [{ref: being-kingvelarikiii, role: actor}, {ref: being-velzoreaitv, role: actor}]
 ---
 
 [[being-kingvelarikiii|Vélarik III]] reigned over the [[affiliation-kngdmprvnz|Kingdom of Provénzia]] from 608 to 629 AF, and his reign is the last turn of the long strengthening of the crown that began after [[lore-warprinces|the War of the Princes]]. He made the crown richer by taking from his own blood, and he left the kingdom the quarrel it argues now.

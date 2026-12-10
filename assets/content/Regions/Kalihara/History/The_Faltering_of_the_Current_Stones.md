@@ -12,7 +12,7 @@ data:
     - id: falter
       when: ~615
       kind: loss
-      depth: region
+      depth: world
       sources: [place-telvaristone, place-thalari, affiliation-wardensapproaches, place-vaelukoa]
       summary: >-
         The current-stones that the custodians of Thal-ari tend along Kalihara's coasts begin to run intermittently, the Thilvari Stone among them. A channel through the reefs that holds for a year sets differently in the next, and the pilots of the Wardens of the Approaches recut their tally-cords more often than they did.

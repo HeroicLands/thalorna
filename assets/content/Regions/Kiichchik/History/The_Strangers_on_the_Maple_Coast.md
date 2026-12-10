@@ -12,7 +12,7 @@ data:
     - id: shipoffshore
       when: 619
       kind: contact
-      depth: region
+      depth: world
       sources: [affiliation-osetakona, place-tsiorhenrgn]
       summary: >-
         A ship of a kind the Maple People have no word for stands off the eastern coast of the Grove and is gone. Nobody on the shore speaks to the men aboard, and the Dawn People can say only that it came from the water.
@@ -38,7 +38,7 @@ data:
     - id: burnedvillage
       when: 639
       kind: battle
-      depth: region
+      depth: world
       sources: [affiliation-osetakona, place-tsiorhenten]
       summary: >-
         A boat of men out of the sea falls on Tsiorhenten, the Dawn Place, burns the longhouses nearest the shore, kills six people and carries four away. The clan mother moves the village a day's walk inland, and it keeps its name.

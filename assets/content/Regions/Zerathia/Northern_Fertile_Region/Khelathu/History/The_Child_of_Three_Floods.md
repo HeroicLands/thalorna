@@ -9,7 +9,8 @@ data:
   culture: khelathiclt
   packFolder: regkhhist
   events:
-    - when: 390
+    - id: meqes
+      when: 390
       stated: {calendar: khelathclndr, text: "2500 HM"}
       kind: founding
       depth: region
@@ -33,6 +34,25 @@ data:
       unresolved:
         - whether the child was murdered, which the record does not enter
         - whether Meqes of Zu'Meku chose his own given name as his throne name or the priesthood chose it for him
+    - id: qeltgultau
+      when: 369
+      kind: accession
+      depth: region
+      sources: [lore-garauu]
+      summary: >-
+        The house of Qelt'Gultau takes the throne of Au'Khelathu in 2479 of the count, and its first Gar-Au, Kuz'el'Retha I, reigns eighteen years.
+      standing: attested
+      where: {locus: [place-aukhelathrgq]}
+    - id: childcrowned
+      when: 389
+      kind: accession
+      depth: region
+      sources: [lore-garauu, affiliation-zumeku, lore-khelathhist]
+      summary: >-
+        Kuz'el'Retha II goes to the West in 2499 of the count, and his heir Kuz'el'Retha III is crowned a child of three floods, with Zu'Meku standing beside him.
+      standing: attested
+      where: {locus: [place-aukhelathrgq]}
+      who: [{ref: affiliation-zumeku, role: actor}]
 ---
 
 At [[place-khelunu|Khelunu]] a Keeper of the King-Lists lays a thumbnail beside a line of the list and says to a new copyist: "Read me this one." The copyist reads: _the throne passed to the one who stood beside it._ "Now read the line above it." The copyist reads that a child of three floods had gone to the West in the night. "Now you can read the list," the Keeper says. "That is the line the present house is built on."

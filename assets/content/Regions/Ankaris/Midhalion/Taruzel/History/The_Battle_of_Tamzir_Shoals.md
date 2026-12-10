@@ -13,7 +13,7 @@ data:
       when: "628.104"
       until: "628.105"
       kind: battle
-      depth: region
+      depth: world
       sources:
         - place-tamzirshoals
         - affiliation-cnfdrtntrzlnstts
