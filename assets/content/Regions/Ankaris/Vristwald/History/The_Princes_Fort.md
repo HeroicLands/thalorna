@@ -3,7 +3,7 @@ shortcode: princesfort
 name: {full: The Prince's Fort, en: [The Shared Fort], varo: [theodburg]}
 type: lore
 subType: history
-description: "About 590 AF a Velanthian river-prince raised a fort on the Thornwald frontier for his soldiers and the Varokh war-bands to hold together against the Grukar; a generation later his son asked tribute for it, Thornhaven's Other Chief refused to witness the bargain, the war-bands walked out, and the fort was left half-burned."
+description: "About 510 AF a Velanthian river-prince raised a fort on the Thornwald frontier for his soldiers and the Varokh war-bands to hold together against the Grukar; a generation later his son asked tribute for it, Thornhaven's Other Chief refused to witness the bargain, the war-bands walked out, and the fort was left half-burned."
 tags: [history]
 data:
   culture: varokhiclt
@@ -42,7 +42,7 @@ data:
 
 ## The Shared Fort
 
-The [[place-velanthrgn|Velanthian]] frontier is the most permeable border the forest has: the families of [[place-thornwald|Thornwald]] and the river-folk beyond it have traded and married across it for generations, and the princes find the frontier tribes useful auxiliaries and unreliable subjects in about equal measure. About 590 one river-prince tried to make them less unreliable. Grukar raids out of the north-east were troubling his grain villages and the Varokh clearings alike, and he offered the frontier villages a fort to hold together: his soldiers and their war-bands under one roof, his stone and their timber, at a crossing both sides used. They built it, and called it **Theodburg**, the folk's stronghold, because it belonged to both.
+The [[place-velanthrgn|Velanthian]] frontier is the most permeable border the forest has: the families of [[place-thornwald|Thornwald]] and the river-folk beyond it have traded and married across it for generations, and the princes find the frontier tribes useful auxiliaries and unreliable subjects in about equal measure. About 510 one river-prince tried to make them less unreliable. Grukar raids out of the north-east were troubling his grain villages and the Varokh clearings alike, and he offered the frontier villages a fort to hold together: his soldiers and their war-bands under one roof, his stone and their timber, at a crossing both sides used. They built it, and called it **Theodburg**, the folk's stronghold, because it belonged to both.
 
 For a generation it worked. The Grukar raids along that stretch of the frontier fell off, the war-bands rotated through the fort by the season, and a Varokh warrior who had never left the forest learned enough of the river-folk's speech to be insulted in it.
 

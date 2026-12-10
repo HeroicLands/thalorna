@@ -132,7 +132,7 @@ Kì'ìch'chik is rich in resources. The central regions produce cacao, jade, obs
 : the heartland and the waste for a newcomer: arriving, the count, the laws that kill, and ways in
 
 [[lore-hstrykiich|The History of Kì'ìch'chik]]
-: the continent's history, region by region, from the first sun of the Fifth Age to the winter of 720
+: the continent's history, region by region, from the first sun of the Fifth Age to the winter of 640
 
 [[affiliation-itzanpnthn|Itsani Pantheon]]
 : The unified faith of Kì'ìch'chik

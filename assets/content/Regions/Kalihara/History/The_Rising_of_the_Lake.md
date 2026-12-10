@@ -3,7 +3,7 @@ shortcode: klhrlakerise
 name: {full: The Rising of the Lake, en: [The Trembling Ring]}
 type: lore
 subType: history
-description: "From about 670 AF the Bowl Lake rises above the marks the Kuithori read at the head of the Gap, and by about 692 it covers the lowest terraces of Koathivai; the Ring trembles during Visvaan's Tenth-Year Walk of about 710, the first tremor in all the archive's length, and again during the Walk of about 719."
+description: "From about 590 AF the Bowl Lake rises above the marks the Kuithori read at the head of the Gap, and by about 612 it covers the lowest terraces of Koathivai; the Ring trembles during Visvaan's Tenth-Year Walk of about 630, the first tremor in all the archive's length, and again during the Walk of about 639."
 tags: [history, kalihara]
 data:
   culture: kaliharanclt
@@ -89,17 +89,17 @@ The Bowl is the quiet country of [[affiliation-kalihara|Kalihara]]: a lake that 
 
 ## The Lake Over the Marks
 
-Through every Dry-Turn of the custodians' watch the lake stood at the marks that [[affiliation-lineagekuethori|the Kuithori]] read on the gorge wall at the head of [[place-klhrkthrgap|the Kuithori Gap]], and every terrace wall on its shores was built to that level. From about 670 AF it stands above them, a finger's width at first, then two, and higher at every Dry-Turn after. [[place-stillwatersill|The Still-Water Sill]], the work across the riverbed, stays as gray and giving as in the oldest account of it, and the river still slides over it smooth. The custodians do not speak the [Rite of Last Tending]{.name data-type="lore/custom"} over a work that still does something, so the sill is tended every morning as it always was.
+Through every Dry-Turn of the custodians' watch the lake stood at the marks that [[affiliation-lineagekuethori|the Kuithori]] read on the gorge wall at the head of [[place-klhrkthrgap|the Kuithori Gap]], and every terrace wall on its shores was built to that level. From about 590 AF it stands above them, a finger's width at first, then two, and higher at every Dry-Turn after. [[place-stillwatersill|The Still-Water Sill]], the work across the riverbed, stays as gray and giving as in the oldest account of it, and the river still slides over it smooth. The custodians do not speak the [Rite of Last Tending]{.name data-type="lore/custom"} over a work that still does something, so the sill is tended every morning as it always was.
 
-By about 692 the lake covers the lowest terraces of [[place-koathevoi|Koathivai]] on the eastern shore, and their walls stand in the water with reeds in the old furrows. The oldest granary of the interior stands damp at the base. The households of the drowned terraces hold the lake stone by stone up their walls, and [[lore-handingaccount|The Handing of the Account]] is one of those counts as a dead woman kept it. The Master of the Terraces counts the loss and lays it on the wind-stones of the crest; the Elder of the Koathivai counts it and lays it on the lake and the sill. The marks measure the lake, and the Elder's count rises with them to the finger. The marks say nothing about rain: the Master's case rests on the rain under the crest, which the terrace households' recitations give as falling less evenly than it did.
+By about 612 the lake covers the lowest terraces of [[place-koathevoi|Koathivai]] on the eastern shore, and their walls stand in the water with reeds in the old furrows. The oldest granary of the interior stands damp at the base. The households of the drowned terraces hold the lake stone by stone up their walls, and [[lore-handingaccount|The Handing of the Account]] is one of those counts as a dead woman kept it. The Master of the Terraces counts the loss and lays it on the wind-stones of the crest; the Elder of the Koathivai counts it and lays it on the lake and the sill. The marks measure the lake, and the Elder's count rises with them to the finger. The marks say nothing about rain: the Master's case rests on the rain under the crest, which the terrace households' recitations give as falling less evenly than it did.
 
 ## The First Tremor
 
-In about 710 AF, during the [Tenth-Year Walk]{.name data-type="lore/custom"} of [[place-veshvaan|Visvaan]]'s senior custodians, [[place-klhrring|the Ring]] trembles. Everyone on the Walk feels it, and nothing falls. The Walk ends as every Walk does, with the last tending on [[place-itharisari|Ithari-sari]], and the floor is as it always was. Visvaan's archive, which keeps the whole count of years from the teachers' departure, enters its first tremor.
+In about 630 AF, during the [Tenth-Year Walk]{.name data-type="lore/custom"} of [[place-veshvaan|Visvaan]]'s senior custodians, [[place-klhrring|the Ring]] trembles. Everyone on the Walk feels it, and nothing falls. The Walk ends as every Walk does, with the last tending on [[place-itharisari|Ithari-sari]], and the floor is as it always was. Visvaan's archive, which keeps the whole count of years from the teachers' departure, enters its first tremor.
 
 ## The Second Tremor
 
-In about 719 AF the Ring trembles again, during the Tenth-Year Walk of [[place-mirthaan|Mirthaan]]'s senior custodians, which ends on Ithari-sari like the rest. Everyone on the Walk feels it, and nothing falls. The archive now holds two tremors, in the last two Walks to end on the Massif, and none before them.
+In about 639 AF the Ring trembles again, during the Tenth-Year Walk of [[place-mirthaan|Mirthaan]]'s senior custodians, which ends on Ithari-sari like the rest. Everyone on the Walk feels it, and nothing falls. The archive now holds two tremors, in the last two Walks to end on the Massif, and none before them.
 
 :::secret
 

@@ -3,7 +3,7 @@ shortcode: skathhreth
 name: {full: Skathhreth, en: [The Harm Ford]}
 type: place
 subType: site
-description: "The ford on the Moldún where a Vilérian legion was destroyed in 291 AF; the thinnest blood-field in the Vristwald, where the column is seen on the water at dusk and the hungry spirits gather in the thaw."
+description: "The ford on the Moldún where a Vilérian legion was destroyed in 211 AF; the thinnest blood-field in the Vristwald, where the column is seen on the water at dusk and the hungry spirits gather in the thaw."
 tags: [site, ford, blood-field]
 data:
   demonym: null
@@ -15,13 +15,13 @@ data:
 
 ## Overview {#overview}
 
-**Skathhreth**, the harm ford, is a broad gravel crossing of the [[place-moldunriver|Moldún]] in the central forest of [[place-vrystwald|Vristwald]], and no village stands within a day's walk of it. In low water a man can wade it with the river at his knees. On the day in 291 AF when a Vilérian legion tried to cross it in the rain, the river was at a man's chest, and the muster that came out of the trees on both banks killed almost all of it ([[lore-skathhrethlss|The Loss of the Legion at Skathhreth]]). Several thousand men died there in an afternoon, far from their gods' ground and many of them in the water, and nobody judged them before the god [[lore-selmorosdty|Sélmoros]], as the [[affiliation-selmoros|Faith of Sélmoros]] teaches, or called them home to anything. The ford has been a [[lore-bloodfield|blood-field]] since, and it is the thinnest one in the forest.
+**Skathhreth**, the harm ford, is a broad gravel crossing of the [[place-moldunriver|Moldún]] in the central forest of [[place-vrystwald|Vristwald]], and no village stands within a day's walk of it. In low water a man can wade it with the river at his knees. On the day in 211 AF when a Vilérian legion tried to cross it in the rain, the river was at a man's chest, and the muster that came out of the trees on both banks killed almost all of it ([[lore-skathhrethlss|The Loss of the Legion at Skathhreth]]). Several thousand men died there in an afternoon, far from their gods' ground and many of them in the water, and nobody judged them before the god [[lore-selmorosdty|Sélmoros]], as the [[affiliation-selmoros|Faith of Sélmoros]] teaches, or called them home to anything. The ford has been a [[lore-bloodfield|blood-field]] since, and it is the thinnest one in the forest.
 
 ## Layers {#history}
 
 - **The crossing.** Before the battle the ford was a river crossing like any other on the Moldún, used by hunters and by the herds, and the Empire's [[lore-legionsroad|Legions' Road]] came north toward it out of [[place-moktur|Moktur]].
-- **The legion, 291 AF.** A Vilérian legion marched up the road to burn [[place-waldburg|Waldburg]] and was taken at the ford in the rain by the first common muster anyone can name. The next spring the elders broke the talisman of the common command at Waldburg, so that the muster's War Chief could not keep it.
-- **The field.** The dead were never judged or called home, and the ford became a blood-field. The Empire gave up its posts along the road about 340, and the ford was left to the column, the hungry spirits and the river.
+- **The legion, 211 AF.** A Vilérian legion marched up the road to burn [[place-waldburg|Waldburg]] and was taken at the ford in the rain by the first common muster anyone can name. The next spring the elders broke the talisman of the common command at Waldburg, so that the muster's War Chief could not keep it.
+- **The field.** The dead were never judged or called home, and the ford became a blood-field. The Empire gave up its posts along the road about 260, and the ford was left to the column, the hungry spirits and the river.
 - **The loggers.** A Vilérian logging camp has set itself up upstream on the Moldún, and its men water their oxen below the ford.
 
 ## What Crosses

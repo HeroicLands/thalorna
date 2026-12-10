@@ -3,7 +3,7 @@ shortcode: thrallrivers
 name: {full: The Thrall Rivers, en: [The Killing at the Waldburg Market, The First Frithmund]}
 type: lore
 subType: history
-description: "From 660 AF, when the Nordmen took Stormveld and needed thralls by the tens of thousands, captives went down Vristwald's rivers by the boatload; Waldburg grew past every limit, and about 672 a killing at its crowded market gave the market peace its present form and its first Frithmund."
+description: "From 580 AF, when the Nordmen took Stormveld and needed thralls by the tens of thousands, captives went down Vristwald's rivers by the boatload; Waldburg grew past every limit, and about 592 a killing at its crowded market gave the market peace its present form and its first Frithmund."
 tags: [history]
 data:
   culture: varokhiclt
@@ -80,13 +80,13 @@ The account of The Thrall Rivers begins in the middle of the [[place-waldburg|Wa
 
 ## The Rivers Open
 
-The [[lore-varokhiclt|Varokh]] have always taken captives, and they have always sold the ones nobody ransoms down the rivers. In 660 the Nordmen crossed the sea and took [[place-eilwith|Eilwìth]]'s north for the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] ([[lore-stormveldtkn|The Taking of Stormveld]]), and a jarldom that works a plain with thralls needs thralls by the tens of thousands, more than any raid on a coast can supply. The buyers came looking, and they found the forest.
+The [[lore-varokhiclt|Varokh]] have always taken captives, and they have always sold the ones nobody ransoms down the rivers. In 580 the Nordmen crossed the sea and took [[place-eilwith|Eilwìth]]'s north for the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] ([[lore-stormveldtkn|The Taking of Stormveld]]), and a jarldom that works a plain with thralls needs thralls by the tens of thousands, more than any raid on a coast can supply. The buyers came looking, and they found the forest.
 
 Within a decade captives taken on the [[place-velanthrgn|Velanthian]] frontier and in the passes of [[place-moktur|Moktur]] were going down the [[place-vrystwldrvrs|rivers]] to Nordmen buyers by the boatload, and the reciters began the count again from the summer the first full boats went down. The trade was the women's, as every trade in the forest is: they kept the landings, set the prices, fed the captives on the way and took the silver. The landings grew walls and wharves, [[place-grimholt|Grimholt]] among them, and the women who kept them grew rich. Waldburg, at the crossing where the rivers meet, grew past five hundred people and did not split, because nobody wanted to be the half that left the market. It holds eight hundred today, and its three elders cannot hear half of what is brought to them.
 
 ## The Killing at the Market
 
-About 672, at the summer market, a man of one village killed a man of another over the price of a captive both claimed to have taken. Both war-bands were at the market, and both armed. The Waldburg women did what no one had done before. They shut the market, every landing at once, and sent word to every war-band present that there would be no more trade until the killing was answered. The war-bands came to the stone, every one of them, and answered the killer together before his own kin could take him home and shelter him. His kin struck his name from their tally, and the market never learned it.
+About 592, at the summer market, a man of one village killed a man of another over the price of a captive both claimed to have taken. Both war-bands were at the market, and both armed. The Waldburg women did what no one had done before. They shut the market, every landing at once, and sent word to every war-band present that there would be no more trade until the killing was answered. The war-bands came to the stone, every one of them, and answered the killer together before his own kin could take him home and shelter him. His kin struck his name from their tally, and the market never learned it.
 
 The market peace takes its present form from that day. A killing at Waldburg's market is answered at once by every tribe present, not by the dead man's kin alone, and the peace is held by a Frithmund the market acclaims. The first was [Edrilda ira Othwald wur Waldburg]{.name data-type="being/npc"}, who had kept the landing where the killing happened and had shut it first. The office is acclaimed and never inherited: [Hródila ira Othwald wur Waldburg]{.name data-type="being/npc"} held it after her, and [Arnhilda ira Grimwald wur Waldburg]{.name data-type="being/npc"} holds it now. The Frithmund commands nobody and answers to no crown; she keeps the peace for the days of the market, and every war-band at it keeps the peace with her.
 

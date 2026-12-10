@@ -74,7 +74,7 @@ than any home-grown tradition.
 
 ## Politics and Power
 
-The region is the territory of the Matriarchy of Bethua, which won its separation from its metropole, [[affiliation-pelagora|Pelagora]], about 615 AF with Khelathi backing ([[lore-bethuasep|the Separation of Bethua]]).
+The region is the territory of the Matriarchy of Bethua, which won its separation from its metropole, [[affiliation-pelagora|Pelagora]], about 535 AF with Khelathi backing ([[lore-bethuasep|the Separation of Bethua]]).
 Along its western margins, Okharik frontier clans pay tribute to Bethuan
 authorities in exchange for grazing rights; its eastern frontier with
 Au'Khelathu Region is poorly defined and a recurring source of

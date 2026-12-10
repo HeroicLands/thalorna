@@ -19,8 +19,8 @@ North of the Vilérian passes [[lore-legionsroad|the Legions' Road]] drops off t
 
 ## Layers {#history}
 
-- **The post.** The [[affiliation-vylarinmpr|Empire]] cut [[lore-legionsroad|the Legions' Road]] north out of [[place-moktur|Moktur]] from about 120 AF and raised forward posts along it. Dunkelholt was one: a walled yard, a gatehouse, barracks, a granary on vaulted cellars and a tower.
-- **The burning.** About 340 the Empire withdrew the posts one by one. The Varokh burned what would burn and left the stone, and Dunkelholt's tower stands roofless from that burning.
+- **The post.** The [[affiliation-vylarinmpr|Empire]] cut [[lore-legionsroad|the Legions' Road]] north out of [[place-moktur|Moktur]] from about 40 AF and raised forward posts along it. Dunkelholt was one: a walled yard, a gatehouse, barracks, a granary on vaulted cellars and a tower.
+- **The burning.** About 260 the Empire withdrew the posts one by one. The Varokh burned what would burn and left the stone, and Dunkelholt's tower stands roofless from that burning.
 - **The empty road.** For generations the shell stood empty on a road that only hunters, pass guides and [[affiliation-blckpnwlvs|the Blackpine Wolves]] used.
 - **The guesthouse.** For some winters the post has been roofed again and kept as a guesthouse.
 

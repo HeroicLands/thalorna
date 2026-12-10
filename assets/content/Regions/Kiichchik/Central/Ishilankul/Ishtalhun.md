@@ -49,7 +49,7 @@ The ward has taken more orders than the black glass of the lower quarry face can
 
 The face of the ridge above the city is cut back in steps where generations of quarrymen have followed the glass into the hill, and the mirror-grinders' ward has made the great mirrors with which the Masters of the Living Flame draw the new fire, so that every city the white roads reach has a mirror of Ishtal'hun. The taking field is where the captive-warriors of the plateau are made, and a warrior from any city who has taken a captive cleanly may come after the war month and ask the Master of Ishtal'hun to test him.
 
-The ridge above the city has been quarried for generations, and its face is cut back in steps where the quarrymen followed the glass into the hill. The taking field below, where the captive-warriors of the plateau are made, is the other half of the city's trade. The flame of 722 is already filling the mirror-grinders' yards with the largest orders the ward has had ([[lore-lvngflmrnds|The Rounds of the Living Flame]]).
+The ridge above the city has been quarried for generations, and its face is cut back in steps where the quarrymen followed the glass into the hill. The taking field below, where the captive-warriors of the plateau are made, is the other half of the city's trade. The flame of 642 is already filling the mirror-grinders' yards with the largest orders the ward has had ([[lore-lvngflmrnds|The Rounds of the Living Flame]]).
 
 ## See Also {#see-also}
 

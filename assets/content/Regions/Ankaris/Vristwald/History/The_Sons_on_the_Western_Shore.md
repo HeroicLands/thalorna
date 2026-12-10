@@ -3,7 +3,7 @@ shortcode: westernshore
 name: {full: The Sons on the Western Shore, en: [The Burning of Arnwern]}
 type: lore
 subType: history
-description: "From about 715 AF the Sons of Eldheim, campaigning out of Stormveld for a road into the Nordlands, have come ashore on Vristwald's western bay and burned villages, Arnwern first and worst; no common muster has been raised against them, and Thornak Bludtusk Barsk wants one."
+description: "From about 635 AF the Sons of Eldheim, campaigning out of Stormveld for a road into the Nordlands, have come ashore on Vristwald's western bay and burned villages, Arnwern first and worst; no common muster has been raised against them, and Thornak Bludtusk Barsk wants one."
 tags: [history]
 data:
   culture: varokhiclt
@@ -43,7 +43,7 @@ data:
         - whether the western villages' elders will lay their fragments together, and for whom
 ---
 
-The cliff watch at [[place-arnholt|Arnholt]] on the western shore has warned of unfamiliar sails for as long as the village has stood. Since about 715 it has had something specific to warn of: hulls out of [[place-stormveld|Stormveld]] carrying [[affiliation-sonsmuspell|the Sons of Eldheim]], who come ashore on [[place-vrystwald|Vristwald]]'s western bay to burn villages and want the land they burn.
+The cliff watch at [[place-arnholt|Arnholt]] on the western shore has warned of unfamiliar sails for as long as the village has stood. Since about 635 it has had something specific to warn of: hulls out of [[place-stormveld|Stormveld]] carrying [[affiliation-sonsmuspell|the Sons of Eldheim]], who come ashore on [[place-vrystwald|Vristwald]]'s western bay to burn villages and want the land they burn.
 
 ## The Burning of Arnwern
 

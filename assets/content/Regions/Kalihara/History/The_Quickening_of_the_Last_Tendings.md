@@ -3,7 +3,7 @@ shortcode: lasttendings
 name: {full: The Quickening of the Last Tendings, en: [The Whitening on the Crest]}
 type: lore
 subType: history
-description: "From about 645 AF the custodians of Kalihara speak the Rite of Last Tending more often than in the three centuries before; three wind-stones of the Ring go white, the custodians of dark works at Kuomithei take a Keeper, and the spring-stone of Narivothei dies."
+description: "From about 565 AF the custodians of Kalihara speak the Rite of Last Tending more often than in the three centuries before; three wind-stones of the Ring go white, the custodians of dark works at Kuomithei take a Keeper, and the spring-stone of Narivothei dies."
 tags: [history, kalihara]
 data:
   culture: kaliharanclt
@@ -98,7 +98,7 @@ data:
       unresolved: [whether the spring runs muddy because the stone died]
 ---
 
-The failing of the works has no beginning that anyone on [[affiliation-kalihara|Kalihara]] can point to, since works have ended of themselves for as long as the custodians have counted them. **The Quickening of the Last Tendings** is the stretch of the record in which the ending speeds up: three generations, from about 645 AF, in which the custodians of [[affiliation-tharivaan|Thari-vaan]] speak the [Rite of Last Tending]{.name data-type="lore/custom"} more often than in the three centuries before them together.
+The failing of the works has no beginning that anyone on [[affiliation-kalihara|Kalihara]] can point to, since works have ended of themselves for as long as the custodians have counted them. **The Quickening of the Last Tendings** is the stretch of the record in which the ending speeds up: three generations, from about 565 AF, in which the custodians of [[affiliation-tharivaan|Thari-vaan]] speak the [Rite of Last Tending]{.name data-type="lore/custom"} more often than in the three centuries before them together.
 
 ## The Tending-Stones
 
@@ -112,11 +112,11 @@ The silkan who carry the count of failures keep it within their rank. Only the c
 
 ## The Wind-Stones
 
-Three of [[place-windstones|the twelve wind-stones]] on the crest of [[place-klhrring|the Ring]] go white in the same generations. The first, on the open crest, goes in about 658 AF and the second, on the open crest as well, in about 677. The third, on the southern crest west of [[place-kuomethei|Kuomithei]], goes in about 691. Its kaan-vaar, [[being-theimanukuom|Theimanu Kuomanei]], is answered by it and feels it go. Each went white entire and at once, and each shows as a pale mark on the skyline that a walker sees from a day off. Since the third, storms come over the southern crest whole, and the Kuomanei lose terrace walls in Deepwater that stood a hundred years.
+Three of [[place-windstones|the twelve wind-stones]] on the crest of [[place-klhrring|the Ring]] go white in the same generations. The first, on the open crest, goes in about 578 AF and the second, on the open crest as well, in about 597. The third, on the southern crest west of [[place-kuomethei|Kuomithei]], goes in about 611. Its kaan-vaar, [[being-theimanukuom|Theimanu Kuomanei]], is answered by it and feels it go. Each went white entire and at once, and each shows as a pale mark on the skyline that a walker sees from a day off. Since the third, storms come over the southern crest whole, and the Kuomanei lose terrace walls in Deepwater that stood a hundred years.
 
 ## The Keeper
 
-A custodian whose work dies keeps a charge with no object, and some go to Kuomithei, where the custodians of dark works live as guests of the [Kuomanei]{.name data-type="affiliation/lineage"} and keep the count of the white works. In about 694 AF they make Theimanu their Keeper, and the island's whole tally comes to rest with [[affiliation-keepershouse|the Keeper's House]].
+A custodian whose work dies keeps a charge with no object, and some go to Kuomithei, where the custodians of dark works live as guests of the [Kuomanei]{.name data-type="affiliation/lineage"} and keep the count of the white works. In about 614 AF they make Theimanu their Keeper, and the island's whole tally comes to rest with [[affiliation-keepershouse|the Keeper's House]].
 
 :::secret
 
@@ -126,7 +126,7 @@ The Keeper of the Failing Works holds an office of recent and unadmitted creatio
 
 ## The Spring at Narivothei
 
-In about 700 AF the spring-stone of [[place-narivothei|Narivothei]], in its valley on the northern inner slope of the Ring, goes bone-white and hard. The spring runs muddier after it and brown after rain, the village's kaan-vaar speaks the Rite over the stone, and in the second year the Elder sends a petition to the Council that no custodian has come to answer. The lineages around the valley begin to reckon the village poorer for its loss.
+In about 620 AF the spring-stone of [[place-narivothei|Narivothei]], in its valley on the northern inner slope of the Ring, goes bone-white and hard. The spring runs muddier after it and brown after rain, the village's kaan-vaar speaks the Rite over the stone, and in the second year the Elder sends a petition to the Council that no custodian has come to answer. The lineages around the valley begin to reckon the village poorer for its loss.
 
 ## What It Left {#what-it-left}
 

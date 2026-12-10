@@ -87,7 +87,7 @@ The Compact confers three standings:
 
 Day to day, the **Speaker of the Compact**, the _Bandalagstalsmadur_, runs the Hall. The Council elects the Speaker for a five-year term, and the present Speaker is [Hrindvir Vetreldur]{.name data-type="being/npc"}, a one-eyed veteran of [[lore-vthgrdsccwrs|the Vithgard succession wars]], widely respected and very much feared.
 
-Thirty-four signed companies of meaningful size answer to the Hall, from twelve-sword scouting bands to the Hringstead Long-Ship Fellowship, which counts nearly four hundred warriors and twelve ships. The largest signed company in living memory was the [Stormhand Brotherhood]{.name data-type="affiliation/venture"}, six hundred swords, [[lore-stormhandfld|broken about 692]] in western [[place-vrystwald|Vristwald]], a week's march over the frontier, on a Nordheim jarl's contract. People still tell its story as a caution.
+Thirty-four signed companies of meaningful size answer to the Hall, from twelve-sword scouting bands to the Hringstead Long-Ship Fellowship, which counts nearly four hundred warriors and twelve ships. The largest signed company in living memory was the [Stormhand Brotherhood]{.name data-type="affiliation/venture"}, six hundred swords, [[lore-stormhandfld|broken about 612]] in western [[place-vrystwald|Vristwald]], a week's march over the frontier, on a Nordheim jarl's contract. People still tell its story as a caution.
 
 Not every company signs. Some bands are small, regional or notorious; they never apply, or the Compact refuses them. An unsigned company is not illegal, but it works without the Compact's protection or testimony, and an employer who hires one has chosen a worse warranty and knows the price of it.
 

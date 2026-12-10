@@ -3,7 +3,7 @@ shortcode: grimak
 name: {full: Grimak, en: [The Fierce Thicket]}
 type: place
 subType: site
-description: "The marsh thicket in Skathwald where the Varokh burned a Grukar nest in 536 AF; a blood-field of the silence, where something calls Varokh names in a grandmother's voice."
+description: "The marsh thicket in Skathwald where the Varokh burned a Grukar nest in 456 AF; a blood-field of the silence, where something calls Varokh names in a grandmother's voice."
 tags: [site, marsh, blood-field]
 data:
   demonym: null
@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-**Grimak**, the fierce thicket, is a ring of burned stumps around a black hollow in a marsh of [[place-skathwald|Skathwald]], a day's walk east of the village of [[place-mahnryth|Mahnreth]]. Thorn has grown back over the stumps and the hollow stands full of black water, and no bird nests in any of it. A Grukar tribe woke a nest here about 532 AF and took three Varokh villages in a winter; in 536 the Skathwald villages came in over the ice and burned the nest with its spawner in it ([[lore-grimakburning|The Burning at Grimak]]). The muster's own dead were carried out and named. The people the Grukar had taken in the four winters before were never buried, because nothing of them was left, and nobody knows what received them.
+**Grimak**, the fierce thicket, is a ring of burned stumps around a black hollow in a marsh of [[place-skathwald|Skathwald]], a day's walk east of the village of [[place-mahnryth|Mahnreth]]. Thorn has grown back over the stumps and the hollow stands full of black water, and no bird nests in any of it. A Grukar tribe woke a nest here about 452 AF and took three Varokh villages in a winter; in 456 the Skathwald villages came in over the ice and burned the nest with its spawner in it ([[lore-grimakburning|The Burning at Grimak]]). The muster's own dead were carried out and named. The people the Grukar had taken in the four winters before were never buried, because nothing of them was left, and nobody knows what received them.
 
 ## What Crosses
 
@@ -34,7 +34,7 @@ Mahnreth raises its lament at the empty mound, [[place-mahnhrom|Mahnhrum]], and 
 
 ## Layers {#history}
 
-The ground under the thorn was a Grukar nest before it was a blood-field. A tribe woke it about 532 AF in the thicket and took three villages in one winter. In 536 the Skathwald villages burned it with its spawner inside ([[lore-grimakburning|The Burning at Grimak]]). Nothing in the thicket dates from before the waking, and the Varokh have no name for the ground from before the nest.
+The ground under the thorn was a Grukar nest before it was a blood-field. A tribe woke it about 452 AF in the thicket and took three villages in one winter. In 456 the Skathwald villages burned it with its spawner inside ([[lore-grimakburning|The Burning at Grimak]]). Nothing in the thicket dates from before the waking, and the Varokh have no name for the ground from before the nest.
 
 The silence came with the burning. The people the Grukar took died unreceived, and the voice in the thorn is the oldest layer the Varokh recognize in the place. The Grukarholm account of the thicket sits with the other burned and budding nests in [[lore-hstrygrkrhlm|The History of Grukarholm]].
 

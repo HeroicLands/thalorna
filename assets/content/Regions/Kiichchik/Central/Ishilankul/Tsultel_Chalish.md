@@ -49,7 +49,7 @@ The Ts'ultel Ch'alish is a casing. The builder-priests' register counts four old
 
 ## Current Situation {#present}
 
-The Living Flame falls at the winter solstice of 722, and the Sacred Mountain is being made ready for it. The builder-priests of [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] have the scaffolds up on this year's tier, and they mean to finish before the pilgrims fill the court. On the night of the Living Flame every fire of the city goes out, the coals of the new fire of every city come up the white roads to the hearth at the foot of the stair, and the Presiding Ch'alish Tq'an chosen as Q'emul Tq'an lays his own coal on it first. Every realm of the heartland is spending what it holds to change or keep that choice, and the column of breath over the summit is read every morning by priests who know which way each of them wants it to lean.
+The Living Flame falls at the winter solstice of 642, and the Sacred Mountain is being made ready for it. The builder-priests of [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] have the scaffolds up on this year's tier, and they mean to finish before the pilgrims fill the court. On the night of the Living Flame every fire of the city goes out, the coals of the new fire of every city come up the white roads to the hearth at the foot of the stair, and the Presiding Ch'alish Tq'an chosen as Q'emul Tq'an lays his own coal on it first. Every realm of the heartland is spending what it holds to change or keep that choice, and the column of breath over the summit is read every morning by priests who know which way each of them wants it to lean.
 
 ## Hooks {#hooks}
 

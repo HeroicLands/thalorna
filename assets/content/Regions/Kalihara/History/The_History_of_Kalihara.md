@@ -3,7 +3,7 @@ shortcode: hstrykalihara
 name: {full: The History of Kalihara, en: [History of Kalihara, The Count of Walks Told]}
 type: lore
 subType: history
-description: "The history of Kalihara as one account: a civilization its people say was given to them, eighty centuries counted in Walks from the teachers' departure, two elder peoples refused, four ports opened to the merchants of the continent, and the failing of the works since about 645 AF."
+description: "The history of Kalihara as one account: a civilization its people say was given to them, eighty centuries counted in Walks from the teachers' departure, two elder peoples refused, four ports opened to the merchants of the continent, and the failing of the works since about 565 AF."
 tags: [history, kalihara]
 data: {culture: kaliharanclt, packFolder: kalihara}
 ---
@@ -36,11 +36,11 @@ The trade the island allowed made the ports. For centuries merchants of [[place-
 
 ## The Failing
 
-Works have ended of themselves for as long as the custodians have counted them. From about 645 AF they end faster: the [Rite of Last Tending]{.name data-type="lore/custom"} is spoken more often in the three generations that follow than in the three centuries before them together, nearly always over a lineage village's tending-stone. Three of [[place-windstones|the wind-stones]] on the crest of [[place-klhrring|the Ring]] go white, in about 658, 677 and 691, and since the third, storms come over the southern crest whole. In about 694 the custodians of dark works at [[place-kuomethei|Kuomithei]] make one of their number Keeper of the Failing Works, and the island's whole count of white works rests with him. In about 700 the spring-stone of [[place-narivothei|Narivothei]] dies and the village's petition to the Council goes unanswered ([[lore-lasttendings|The Quickening of the Last Tendings]]).
+Works have ended of themselves for as long as the custodians have counted them. From about 565 AF they end faster: the [Rite of Last Tending]{.name data-type="lore/custom"} is spoken more often in the three generations that follow than in the three centuries before them together, nearly always over a lineage village's tending-stone. Three of [[place-windstones|the wind-stones]] on the crest of [[place-klhrring|the Ring]] go white, in about 578, 597 and 611, and since the third, storms come over the southern crest whole. In about 614 the custodians of dark works at [[place-kuomethei|Kuomithei]] make one of their number Keeper of the Failing Works, and the island's whole count of white works rests with him. In about 620 the spring-stone of [[place-narivothei|Narivothei]] dies and the village's petition to the Council goes unanswered ([[lore-lasttendings|The Quickening of the Last Tendings]]).
 
-On the coasts the current-stones begin to run intermittently in about 695, and the channels through the reefs shift from one year to the next. From about 712 foreign hulls make landfall without a pilot. In about 719 the fishing-stone of [[place-reithovani|Reithovani]] dies, the fish leave its reef, and the village stops speaking to Ilovanu ([[lore-klhrcurfalt|The Faltering of the Current-Stones]]).
+On the coasts the current-stones begin to run intermittently in about 615, and the channels through the reefs shift from one year to the next. From about 632 foreign hulls make landfall without a pilot. In about 639 the fishing-stone of [[place-reithovani|Reithovani]] dies, the fish leave its reef, and the village stops speaking to Ilovanu ([[lore-klhrcurfalt|The Faltering of the Current-Stones]]).
 
-In the Bowl the lake rises above the marks the Kuithori read at the head of the Gap from about 670, and by about 692 it covers the lowest terraces of [[place-koathevoi|Koathivai]]. The Ring trembles during Visvaan's Tenth-Year Walk in about 710, the first tremor in all the archive's length, and again during Mirthaan's Walk in about 719 ([[lore-klhrlakerise|The Rising of the Lake]]).
+In the Bowl the lake rises above the marks the Kuithori read at the head of the Gap from about 590, and by about 612 it covers the lowest terraces of [[place-koathevoi|Koathivai]]. The Ring trembles during Visvaan's Tenth-Year Walk in about 630, the first tremor in all the archive's length, and again during Mirthaan's Walk in about 639 ([[lore-klhrlakerise|The Rising of the Lake]]).
 
 None of it is wear or damage. The substance of the works takes no harm from anything, and the custodians know the procedures and not the principles. A work going wrong gives no sign of how long it has, and the island that counts eighty centuries of keeping its gift cannot repair it.
 

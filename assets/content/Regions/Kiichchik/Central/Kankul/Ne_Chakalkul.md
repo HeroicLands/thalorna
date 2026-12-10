@@ -34,7 +34,7 @@ Ne' Ch'akalkul is famous for one star. [K'inish'ilan]{.name data-type="place/cel
 The present court reckoner is [[being-neishqemul|Ne' Ish Q'emul]], a scribe of the royal house in her fifties who has spent thirty years on the westernmost steps and walks with a stoop from it. Her tables are carved on a row of stone panels in the gallery at the pyramid's foot, and astronomers come from the other cities of K'ankul and from [[place-netsumul|Ne' Ts'umul]] to copy them, for a fee and a gift.
 
 :::secret {title="The day the tables miss"}
-Ne' Ish has found that the day-tables [[affiliation-ishilanshulum|the Star House]] computed for the next round set the first dawn rising of K'inish'ilan after the [[lore-itsaniclndr#round|Living Flame]] one day late. Her own count is right and theirs is wrong. She has told the Ts'enmah and nobody else. The Ts'enmah means to announce the correction as his own discovery at the Living Flame of 722, in front of every city's envoys, and until then he wants it kept quiet so that the Star House cannot correct its tables first.
+Ne' Ish has found that the day-tables [[affiliation-ishilanshulum|the Star House]] computed for the next round set the first dawn rising of K'inish'ilan after the [[lore-itsaniclndr#round|Living Flame]] one day late. Her own count is right and theirs is wrong. She has told the Ts'enmah and nobody else. The Ts'enmah means to announce the correction as his own discovery at the Living Flame of 642, in front of every city's envoys, and until then he wants it kept quiet so that the Star House cannot correct its tables first.
 :::
 
 ## Politics {#present}

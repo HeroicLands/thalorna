@@ -49,7 +49,7 @@ The cities of K'ankul do not compete with armies. They compete in discoveries an
 K'ankul trades in knowledge. Its scribes and mathematicians are paid extraordinary sums to travel to the temples of Ish'ilankul and keep their calendars, and its books, astronomical instruments and carved jade make it a trading power second only to Ish'ilankul. Its coastal salt pans produce the salt that is traded for the grain surpluses of the plateau, and the honey of its stingless bees travels north and south.
 
 :::secret {title="The late cords"}
-The Ts'enmah knows that the court of Ish'ilankul wants K'ankul's partnership reduced to plain tribute before the conclave of 722. He has asked the First of the Star House, privately, to let it be known that the tables for the new round may be late if K'ankul is pressed, and the First has refused, because the house's honesty is its whole value. The Master of the Cords, who knots the tables and hands them to the runners, is the Ts'enmah's sister's son. He has said nothing to the First, and he has told his uncle that a cord can be knotted slowly.
+The Ts'enmah knows that the court of Ish'ilankul wants K'ankul's partnership reduced to plain tribute before the conclave of 642. He has asked the First of the Star House, privately, to let it be known that the tables for the new round may be late if K'ankul is pressed, and the First has refused, because the house's honesty is its whole value. The Master of the Cords, who knots the tables and hands them to the runners, is the Ts'enmah's sister's son. He has said nothing to the First, and he has told his uncle that a cord can be knotted slowly.
 :::
 
 ## Politics {#present}

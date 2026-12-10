@@ -3,7 +3,7 @@ shortcode: klhrcurfalt
 name: {full: The Faltering of the Current-Stones, en: [The Unsteady Approaches]}
 type: lore
 subType: history
-description: "From about 695 AF the current-stones of Kalihara's coasts run intermittently, the channels through the reefs shift from one year to the next, foreign hulls begin to make landfall without a pilot, and in about 719 AF the fishing-stone of Reithovani dies and the fish leave its reef."
+description: "From about 615 AF the current-stones of Kalihara's coasts run intermittently, the channels through the reefs shift from one year to the next, foreign hulls begin to make landfall without a pilot, and in about 639 AF the fishing-stone of Reithovani dies and the fish leave its reef."
 tags: [history, kalihara]
 data:
   culture: kaliharanclt
@@ -64,11 +64,11 @@ The approaches to [[affiliation-kalihara|Kalihara]]'s eastern coast have always 
 
 ## The Stones Run Unsteadily
 
-From about 695 AF the current-stones that the custodians of [[place-thalari|Thal-ari]] tend along the coasts run intermittently, [[place-telvaristone|the Thilvari Stone]] among them. They do not stop. A stone runs steady for days together, then wrong, then steady again, and a channel through the reefs that held for a year sets differently in the next. The pilots of [[affiliation-wardensapproaches|the Wardens of the Approaches]], raised at [[place-vaelukoa|Vailukoa]] and kept at [[place-telvari|Thilvari]], recut their tally-cords more often than their teachers did. The Warden tells the Council that the approaches hold.
+From about 615 AF the current-stones that the custodians of [[place-thalari|Thal-ari]] tend along the coasts run intermittently, [[place-telvaristone|the Thilvari Stone]] among them. They do not stop. A stone runs steady for days together, then wrong, then steady again, and a channel through the reefs that held for a year sets differently in the next. The pilots of [[affiliation-wardensapproaches|the Wardens of the Approaches]], raised at [[place-vaelukoa|Vailukoa]] and kept at [[place-telvari|Thilvari]], recut their tally-cords more often than their teachers did. The Warden tells the Council that the approaches hold.
 
 ## Landfall Without a Pilot
 
-From about 712 AF foreign masters begin to make landfall on the eastern coast without a pilot, some at the ports and some on the beaches of the lineages, where no foreign hull has come in unpiloted in the whole of the record. [[affiliation-housefactors|The House of Factors]] reckons every such hull good news for the quay and argues that the approaches open of themselves; the Wardens argue that they hold. The quarrel reaches the Council through the Councilor of the ports and through the Elders whose beaches the hulls come to.
+From about 632 AF foreign masters begin to make landfall on the eastern coast without a pilot, some at the ports and some on the beaches of the lineages, where no foreign hull has come in unpiloted in the whole of the record. [[affiliation-housefactors|The House of Factors]] reckons every such hull good news for the quay and argues that the approaches open of themselves; the Wardens argue that they hold. The quarrel reaches the Council through the Councilor of the ports and through the Elders whose beaches the hulls come to.
 
 :::secret
 
@@ -78,7 +78,7 @@ The Harbor-Warden of Ilovanu counts the ships that reach the coast without a pil
 
 ## The Black Sand
 
-In about 719 AF the fishing-stone of [[place-reithovani|Reithovani]], on the reef side of the black sand a half-day south of [[place-ilovanu|Ilovanu]], goes bone-white and hard. The fish leave the reef that season and do not come back. The village stops sending its catch to the coasters, the coasters stop calling, and Ilovanu has had no word from it since.
+In about 639 AF the fishing-stone of [[place-reithovani|Reithovani]], on the reef side of the black sand a half-day south of [[place-ilovanu|Ilovanu]], goes bone-white and hard. The fish leave the reef that season and do not come back. The village stops sending its catch to the coasters, the coasters stop calling, and Ilovanu has had no word from it since.
 
 ## What It Left {#what-it-left}
 

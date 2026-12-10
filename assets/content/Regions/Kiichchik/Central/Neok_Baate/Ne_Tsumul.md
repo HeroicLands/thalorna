@@ -31,7 +31,7 @@ The stones of Ne' Ts'umul are the tallest on the continent. Each is a single sla
 
 The fire temple of [[affiliation-kayikchalix|Faith of K'ayik Ch'alish]] stands at the foot of the pyramid of the sun, and its stair carries [[lore-latefire|The Late Fire]], a text of twelve risers recording the Living Flame at which the sun did not reach the mirrors until the afternoon. A scribe of the temple reads it aloud to pilgrims on the day of each Living Flame and to anyone else for a fee, and pilgrims touch the seventh riser, the one that tells of the fire taking, which is worn hollow by their hands. On the summit of the pyramid of the sun burns the fire that does not go out, tended day and night by the fire-priests, and it goes dark only for the darkness of each Living Flame.
 
-Below the bluffs, on planks over the riverbank, lives the river quarter, the households of fishermen and canoe-men who tell their own story of that Living Flame. On the day of every Living Flame someone from the quarter sits on the bottom step of the pyramid of the sun through the darkness, with an empty pot on their knees, and the priests let them. The next Living Flame falls at the winter solstice of 722, and the quarter is already arguing about who will sit.
+Below the bluffs, on planks over the riverbank, lives the river quarter, the households of fishermen and canoe-men who tell their own story of that Living Flame. On the day of every Living Flame someone from the quarter sits on the bottom step of the pyramid of the sun through the darkness, with an empty pot on their knees, and the priests let them. The next Living Flame falls at the winter solstice of 642, and the quarter is already arguing about who will sit.
 
 ## The Register of the Shut Temples
 

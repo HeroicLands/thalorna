@@ -3,7 +3,7 @@ shortcode: bethuahist
 name: {full: The History of Bethua}
 type: lore
 subType: history
-description: "Bethua from its planting as a Helonik daughter-colony about 650 BF, through twelve centuries under the council of Pelagora, to the war of separation about 615 AF and the Khelathi machinery the free Matriarchy runs on."
+description: "Bethua from its planting as a Helonik daughter-colony about 650 BF, through twelve centuries under the council of Pelagora, to the war of separation about 535 AF and the Khelathi machinery the free Matriarchy runs on."
 tags: [history, bethua]
 data:
   packFolder: bethua
@@ -63,7 +63,7 @@ data:
       unresolved: [how long the war ran]
 ---
 
-Bethua has two histories, one before 615 AF and one after, and the second is built from the first.
+Bethua has two histories, one before 535 AF and one after, and the second is built from the first.
 
 ## A Daughter of Pelagora
 
@@ -73,7 +73,7 @@ The council's rule lasted twelve centuries. In 314 BF, when Pelagora's assembly 
 
 ## The Separation
 
-About 615 AF Bethua fought a war of separation from Pelagora, and won it with Khelathi gold, engineers and loans under the queen Meqes XI ([[lore-bethuasep|the Separation of Bethua]]). The war ended the colony and began a patronage: the court at Galezkara saw in a free Bethua a partner on the southern shore of the sea that kept Helonik and Vilérian ambitions in Midhalión divided, and it has cultivated the Matriarchy since with subsidy and loans.
+About 535 AF Bethua fought a war of separation from Pelagora, and won it with Khelathi gold, engineers and loans under the queen Meqes XI ([[lore-bethuasep|the Separation of Bethua]]). The war ended the colony and began a patronage: the court at Galezkara saw in a free Bethua a partner on the southern shore of the sea that kept Helonik and Vilérian ambitions in Midhalión divided, and it has cultivated the Matriarchy since with subsidy and loans.
 
 ## The Rebuilding
 

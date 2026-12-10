@@ -38,7 +38,7 @@ A factor teaching a newcomer usually starts with the water, because every Bethua
 
 That water reaches the fields, and the capital's own fountains, through aqueducts, tunnel qanats, cisterns and canals, and the women who build and keep them are the [[affiliation-orderwaters|Order of the Waters]] (_Qanatissai_, "sisters of the qanat"), sworn priestesses who are half clergy and half engineers. Inside the irrigated strips the farms grow wheat, barley, millet and legumes; between the strips, the open grassland is pasture. The upkeep of the works employs tens of thousands of people across the interior year-round.
 
-The chief of the order is the **Izet-Mu** (Overseer of the Waters). She answers to the Metrissa directly and sits in the Sacred College by right of office, so the woman who keeps the capital's water also has a voice in choosing its queen. Her title is Khelathi, borrowed during the alliance with the [[affiliation-empireakhlth|Empire of Au'Khelathu]] that won Bethua its freedom about 615 AF ([[lore-bethuasep|the Separation of Bethua]]), and so is the treasurer's, the **Izet-Halzi** (Overseer of the Account). The titles of Bethura's temples and Houses are Helonik; the titles of its water and its money are Khelathi.
+The chief of the order is the **Izet-Mu** (Overseer of the Waters). She answers to the Metrissa directly and sits in the Sacred College by right of office, so the woman who keeps the capital's water also has a voice in choosing its queen. Her title is Khelathi, borrowed during the alliance with the [[affiliation-empireakhlth|Empire of Au'Khelathu]] that won Bethua its freedom about 535 AF ([[lore-bethuasep|the Separation of Bethua]]), and so is the treasurer's, the **Izet-Halzi** (Overseer of the Account). The titles of Bethura's temples and Houses are Helonik; the titles of its water and its money are Khelathi.
 
 ## The Seat of the Two Pillars
 
@@ -88,7 +88,7 @@ From the Hégissa of the southern cantons come reports that the tribute stock of
 
 ## History {#history}
 
-Bethura rebuilt its treasury and water corps on Khelathi models after the separation of 615 AF, and its offices bear Khelathi titles ([[lore-bethuahist|the History of Bethua]], [[lore-bethuasep|the Separation of Bethua]]).
+Bethura rebuilt its treasury and water corps on Khelathi models after the separation of 535 AF, and its offices bear Khelathi titles ([[lore-bethuahist|the History of Bethua]], [[lore-bethuasep|the Separation of Bethua]]).
 
 ## See Also {#see-also}
 

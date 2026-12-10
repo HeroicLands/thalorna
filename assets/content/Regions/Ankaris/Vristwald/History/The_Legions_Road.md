@@ -3,7 +3,7 @@ shortcode: legionsroad
 name: {full: The Legions' Road, en: [The Friendly Chiefs, The Posts Given Up]}
 type: lore
 subType: history
-description: "From about 120 AF the Vilérian Empire cut a road north out of Moktur into the Vristwald and raised forward posts along it; it bought the War Chiefs nearest the road about 200–260, lost a legion at Skathhreth in 291, and gave the posts up about 340, and the road is the Blackpine Wolves' hunting ground now."
+description: "From about 40 AF the Vilérian Empire cut a road north out of Moktur into the Vristwald and raised forward posts along it; it bought the War Chiefs nearest the road about 120–180, lost a legion at Skathhreth in 211, and gave the posts up about 260, and the road is the Blackpine Wolves' hunting ground now."
 tags: [history]
 data:
   culture: varokhiclt
@@ -111,19 +111,19 @@ A Varokh in [[place-vandstein|Vandstein]] who wants to say that a thing is forei
 
 ## The Road Comes North
 
-About 120 AF the [[affiliation-vylarinmpr|Empire]] at its height cut a road north out of Moktur over the Vandstein highlands, aimed at the river crossing at [[place-waldburg|Waldburg]]. Its engineers raised a chain of timber-and-stone forward posts beside it, each a day's march from the last, and set a milestone at every mile. Vilérian coin came up the road with the garrisons and stayed in the forest when the garrisons went back down it, which is why Vilérian coin is the money of Vristwald to this day.
+About 40 AF the [[affiliation-vylarinmpr|Empire]] at its height cut a road north out of Moktur over the Vandstein highlands, aimed at the river crossing at [[place-waldburg|Waldburg]]. Its engineers raised a chain of timber-and-stone forward posts beside it, each a day's march from the last, and set a milestone at every mile. Vilérian coin came up the road with the garrisons and stayed in the forest when the garrisons went back down it, which is why Vilérian coin is the money of Vristwald to this day.
 
 The road went where the engineers wanted except in one place. At [[place-frodhaven|Fródhaven]] it bends around a sacred shelter of the Varokh village there, and the bend is still in the ruts. The village tells it as the one time the legions were made to ask, and the tellings disagree about what the village was paid.
 
 ## The Friendly Chiefs
 
-From about 200 the _therkoi_ (governors) of the [[affiliation-provncmktr|Province of Moktur]] tried a cheaper way of holding the road than garrisons. They bought the War Chiefs of the villages nearest it with iron and silver, called them allies, and offered good land south of the highlands to any who would bring their people. The best remembered is [Vristulf ira Theodhild wur Balthreth]{.name data-type="being/npc"}, War Chief of [Balthreth]{.name data-type="place/settlement"}, who took the _therkos_'s gift and led his kindred south over the passes. His village's elders did not go with him. They withdrew their support from him, as a village may, and acclaimed another War Chief from the Hrodthúl who had stayed. Vristulf went south a man without a village, and the kindreds who followed him and the others like him are the [[lore-varokhiclt|Varokh]] communities that sit inside Moktur's border now, the half-Varokh blood of [[place-pinnhald|Pinnhald]] and [[place-stennvold|Stennvold]].
+From about 120 the _therkoi_ (governors) of the [[affiliation-provncmktr|Province of Moktur]] tried a cheaper way of holding the road than garrisons. They bought the War Chiefs of the villages nearest it with iron and silver, called them allies, and offered good land south of the highlands to any who would bring their people. The best remembered is [Vristulf ira Theodhild wur Balthreth]{.name data-type="being/npc"}, War Chief of [Balthreth]{.name data-type="place/settlement"}, who took the _therkos_'s gift and led his kindred south over the passes. His village's elders did not go with him. They withdrew their support from him, as a village may, and acclaimed another War Chief from the Hrodthúl who had stayed. Vristulf went south a man without a village, and the kindreds who followed him and the others like him are the [[lore-varokhiclt|Varokh]] communities that sit inside Moktur's border now, the half-Varokh blood of [[place-pinnhald|Pinnhald]] and [[place-stennvold|Stennvold]].
 
 Balthreth's pass scouts will not serve a foreign claimant, and they say so before they are asked. The forest's contempt for an office used to take from kin is older than Vristulf, but he is the man the reciters name when they explain it.
 
 ## The Posts Given Up
 
-The road could carry a legion north, and in 291 one marched up it to burn Waldburg and never came back ([[lore-skathhrethlss|The Loss of the Legion at Skathhreth]]). After that the posts could neither be supplied nor safely relieved. About 340 the Empire withdrew them one by one to the line of Moktur's mountains, and the Varokh burned what would burn behind them and left the stone, because there is nothing in stone a village needs. The reciters began the count again from the winter the last post burned, and the forest's southern edge has been the Empire's frontier and not its road ever since.
+The road could carry a legion north, and in 211 one marched up it to burn Waldburg and never came back ([[lore-skathhrethlss|The Loss of the Legion at Skathhreth]]). After that the posts could neither be supplied nor safely relieved. About 260 the Empire withdrew them one by one to the line of Moktur's mountains, and the Varokh burned what would burn behind them and left the stone, because there is nothing in stone a village needs. The reciters began the count again from the winter the last post burned, and the forest's southern edge has been the Empire's frontier and not its road ever since.
 
 ## What It Left {#what-it-left}
 

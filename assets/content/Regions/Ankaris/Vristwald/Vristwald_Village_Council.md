@@ -516,7 +516,7 @@ In each village the three [[lore-frodradrnk|Frodrád]] seats each hold one vote,
 
 ## History {#history}
 
-The tellings give the three seats no founding. The reciters hold that the Varokh village has been ruled by a Shaman, a War Chief and an Other Chief since the Mound Centuries, when the elders of [[place-vrystengrund|Vristengrund]] walked out rather than accept a chief over them ([[lore-wintertally|The Tally of Winters]]). The one change the tellings record came after the legion was taken at [[place-skathhreth|Skathhreth]] in 291: the elders broke the talisman of the common command at [[place-waldburg|Waldburg]], so that a War Chief acclaimed for one danger gives the command back when it ends and no seat outlasts a muster ([[lore-skathhrethlss|The Loss of the Legion at Skathhreth]]).
+The tellings give the three seats no founding. The reciters hold that the Varokh village has been ruled by a Shaman, a War Chief and an Other Chief since the Mound Centuries, when the elders of [[place-vrystengrund|Vristengrund]] walked out rather than accept a chief over them ([[lore-wintertally|The Tally of Winters]]). The one change the tellings record came after the legion was taken at [[place-skathhreth|Skathhreth]] in 211: the elders broke the talisman of the common command at [[place-waldburg|Waldburg]], so that a War Chief acclaimed for one danger gives the command back when it ends and no seat outlasts a muster ([[lore-skathhrethlss|The Loss of the Legion at Skathhreth]]).
 
 ## See Also {#see-also}
 

@@ -3,7 +3,7 @@ shortcode: mplshrstrngrs
 name: {full: The Strangers on the Maple Coast}
 type: lore
 subType: history
-description: "Twice in twenty-one years a boat of men out of the eastern sea has come to the Maple People's coast: a ship that stood off in 699 AF and was gone, and a raid in 719 AF that burned the Dawn Place."
+description: "Twice in twenty-one years a boat of men out of the eastern sea has come to the Maple People's coast: a ship that stood off in 619 AF and was gone, and a raid in 639 AF that burned the Dawn Place."
 tags: [history, kiichchik]
 data:
   culture: osetakonaclt
@@ -76,11 +76,11 @@ The Grove has met the men from the water twice. The first time they stood offsho
 
 ## The First Ship {#first-ship}
 
-In 699 AF a strange ship stood off the Dawn Shore and was gone. The Maple People had no word for it and no one to ask. The sea beyond the Dawn Shore was empty water to them, and nothing came out of it again for twenty years ([[lore-westrnvoyages|The Gnaldurfjord Crossings]]).
+In 619 AF a strange ship stood off the Dawn Shore and was gone. The Maple People had no word for it and no one to ask. The sea beyond the Dawn Shore was empty water to them, and nothing came out of it again for twenty years ([[lore-westrnvoyages|The Gnaldurfjord Crossings]]).
 
 ## The Burning of the Dawn Place {#dawn-place}
 
-In 719 AF a boat of the same men came ashore at [[place-tsiorhenten|Tsiorhenten]]. They burned the longhouses nearest the water, killed six people and carried four away over the sea. [[being-tsiorhensiwen|Tsiorhensiwen]], the clan mother, moved the village a day's walk inland before its fields gave out. A village keeps its name when it moves, and the Dawn Place is still called the Dawn Place though it can no longer see the dawn.
+In 639 AF a boat of the same men came ashore at [[place-tsiorhenten|Tsiorhenten]]. They burned the longhouses nearest the water, killed six people and carried four away over the sea. [[being-tsiorhensiwen|Tsiorhensiwen]], the clan mother, moved the village a day's walk inland before its fields gave out. A village keeps its name when it moves, and the Dawn Place is still called the Dawn Place though it can no longer see the dawn.
 
 The Dawn People have asked the great council of the Grove for warriors to hold the coves. The western nations, a month's paddle from the coast, have sent none, and answer that one boat in twenty-one years is not a war.
 

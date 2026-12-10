@@ -53,7 +53,7 @@ Non-human peoples are extremely rare. Two [[lore-flksenali|Senali]] enclaves sta
 
 ## History
 
-Zerathia's recorded history is older than Ankaris's in some respects. The Empire of Au'Khelathu reckons from [[lore-qettelgu|the Qet Telgu]] ("First Occasion"), the mythological unification of its river valley approximately 2,830 years ago—nearly four times as long as [[lore-commoncal|the Vilérian Calendar]]'s 720 years. Neighboring polities including Okharis adopted the Qet Telgu reckoning, and within the northern crescent it remains the standard dating system.
+Zerathia's recorded history is older than Ankaris's in some respects. The Empire of Au'Khelathu reckons from [[lore-qettelgu|the Qet Telgu]] ("First Occasion"), the mythological unification of its river valley approximately 2,750 years ago—more than four times as long as [[lore-commoncal|the Vilérian Calendar]]'s 640 years. Neighboring polities including Okharis adopted the Qet Telgu reckoning, and within the northern crescent it remains the standard dating system.
 
 The [[affiliation-vylarinmpr|Vilérian Empire]] at its height exerted significant commercial and diplomatic influence over the northern Zerathian coast, and in places military pressure, but it never succeeded in subjugating the great indigenous powers of Au'Khelathu or Okharis. Those empires were ancient when Viléria was a cluster of fishing villages and have watched Viléria's rise and decline with the patience of civilizations that measure their own history in millennia.
 

@@ -69,11 +69,11 @@ A date is given as the day of the season and the winter of the age: the elders b
 | ----------------------- | ------- | ---------------------------------- | --------------- |
 | Before the Kindreds     | BK      | —                                  | before ~1250 BF |
 | The Taking of the Wood  | TW      | the host comes into the forest     | ~1250–1101 BF   |
-| The Mound Centuries     | MC      | the host stops                     | ~1100 BF–119 AF |
-| The Legions' Road       | LR      | the road comes north out of Moktur | ~120–339 AF     |
-| The Southern Raiding    | SR      | the forward posts burn             | ~340–659 AF     |
-| The Thrall Rivers       | TR      | the Nordmen take Stormveld         | 660–707 AF      |
-| The Posts at Hrindstead | PH      | the settlers plant their posts     | 708 AF to now   |
+| The Mound Centuries     | MC      | the host stops                     | ~1100 BF–39 AF  |
+| The Legions' Road       | LR      | the road comes north out of Moktur | ~40–259 AF      |
+| The Southern Raiding    | SR      | the forward posts burn             | ~260–579 AF     |
+| The Thrall Rivers       | TR      | the Nordmen take Stormveld         | 580–627 AF      |
+| The Posts at Hrindstead | PH      | the settlers plant their posts     | 628 AF to now   |
 
 ### Before the Kindreds (BK)
 
@@ -87,19 +87,19 @@ The mixed host [[lore-varkhadcnq|the Varkhad conquest]] made out of the eastern 
 
 Twelve centuries of villages, palisades, totems and mounds, and the longest age by far. The three seats took their shape in it, and so did the custom of splitting a village at five hundred, which the tellings give to [[place-vrystengrund|Vristengrund]], a [[place-vethwald|Vethwald]] (Deepwood) village whose elders were offered a chief over them and walked out instead. Villages pushing into the eastern forest found the [[lore-grukarfolk|Grukar]] already there, sent parties to treat with them that never came back, and named that country [[place-skathwald|Skathwald]], the harm wood. The Nordmal kingdoms rose to the north, and [[place-vylariargn|Viléria]] was a rumor of the south.
 
-### The Legions' Road (LR), from about 120 AF
+### The Legions' Road (LR), from about 40 AF
 
-The [[affiliation-vylarinmpr|Empire]] at its height cut a road north out of [[place-moktur|Moktur]] through [[place-vandstein|Vandstein]], raised forward posts along it and bought the War Chiefs nearest the road. In 291 a legion marched up it to burn Waldburg, and the first common muster anyone can name took it at the [[place-moldunriver|Moldún River]]'s ford; the place is [[place-skathhreth|Skathhreth]] now, and nobody crosses it in the thaw. The War Chief who won would not give the command back, and the elders broke the talisman so that nobody ever could. [[lore-legionsroad|The Legions' Road]] and [[lore-skathhrethlss|the Loss of the Legion at Skathhreth]] tell this age.
+The [[affiliation-vylarinmpr|Empire]] at its height cut a road north out of [[place-moktur|Moktur]] through [[place-vandstein|Vandstein]], raised forward posts along it and bought the War Chiefs nearest the road. In 211 a legion marched up it to burn Waldburg, and the first common muster anyone can name took it at the [[place-moldunriver|Moldún River]]'s ford; the place is [[place-skathhreth|Skathhreth]] now, and nobody crosses it in the thaw. The War Chief who won would not give the command back, and the elders broke the talisman so that nobody ever could. [[lore-legionsroad|The Legions' Road]] and [[lore-skathhrethlss|the Loss of the Legion at Skathhreth]] tell this age.
 
-### The Southern Raiding (SR), from about 340 AF
+### The Southern Raiding (SR), from about 260 AF
 
 The Empire gave up its posts, and the Varokh burned what would burn. With nothing between the forest and Moktur's valleys but the mountains, raiding south became a generation's habit and then a way of life. The famine of [[lore-threewinters|the Three Winters]] sent the war-bands over the passes in numbers Moktur had never met, and a host of them died in [[lore-blackmarshbtl|the Black Marsh]] with a legion's eagle among them ([[lore-hungerraids|The Hunger Raids]]). In the emptied east a Grukar tribe woke inside Varokh country and took three villages in a winter, and Skathwald burned the nest four winters later at [[place-grimak|Grimak]] ([[lore-grimakburning|The Burning at Grimak]]). On the Velanthian frontier a prince's shared fort failed when he asked for tribute ([[lore-princesfort|The Prince's Fort]]).
 
-### The Thrall Rivers (TR), from 660 AF
+### The Thrall Rivers (TR), from 580 AF
 
-The Nordmen took [[place-stormveld|Stormveld]] and needed thralls by the tens of thousands, and the reciters began the count again from the summer the first thrall-boats went down the rivers full. Waldburg grew past every limit, the women who run the landings grew rich, and a killing at the crowded market gave the market peace its present form. A Nordmal company of six hundred came over the [[place-falkensten|Falkenstein]] frontier in 692 and did not go home ([[lore-thrallrivers|The Thrall Rivers]], [[lore-stormhandfld|the Stormhand's Field]]).
+The Nordmen took [[place-stormveld|Stormveld]] and needed thralls by the tens of thousands, and the reciters began the count again from the summer the first thrall-boats went down the rivers full. Waldburg grew past every limit, the women who run the landings grew rich, and a killing at the crowded market gave the market peace its present form. A Nordmal company of six hundred came over the [[place-falkensten|Falkenstein]] frontier in 612 and did not go home ([[lore-thrallrivers|The Thrall Rivers]], [[lore-stormhandfld|the Stormhand's Field]]).
 
-### The Posts at Hrindstead (PH), from 708 AF
+### The Posts at Hrindstead (PH), from 628 AF
 
 The present age. [[place-nordheim|Nordheim]] settlers planted their hall-posts in the [Eichthúl]{.name data-type="affiliation/lineage"} grove at Hrindstead and the Eichthúl burned the first stockade ([[lore-nalthmrktkng|The Nalthmark Land-Taking]]). The Empire has drawn back to its core and Moktur's _therkoi_ (governors) act on their own; Vilérian loggers fell sacred trees on the Moldún upstream of Skathhreth; and [[affiliation-sonsmuspell|the Sons of Eldheim]] have come ashore on the western bay and burned villages ([[lore-westernshore|The Sons on the Western Shore]]). The reciters expect the next thing every hearth remembers to start a new count, and they cannot say whether it will be a muster.
 
@@ -108,16 +108,16 @@ The present age. [[place-nordheim|Nordheim]] settlers planted their hall-posts i
 Each age's count is a fixed offset from a Vilérian year, and a day of the season is the same day of the Vilérian year, so only the year changes.
 
 [The Posts at Hrindstead]{.name data-type="lore/calendar"}
-: add 707 for the year AF. 13 PH is 720 AF.
+: add 627 for the year AF. 13 PH is 640 AF.
 
 The Thrall Rivers
-: add 659. 1 TR is 660 AF.
+: add 579. 1 TR is 580 AF.
 
 [The Southern Raiding]{.name data-type="lore/calendar"}
-: add 339. 176 SR is 515 AF.
+: add 259. 176 SR is 435 AF.
 
 The Legions' Road
-: add 119. 172 LR is 291 AF.
+: add 39. 172 LR is 211 AF.
 
 [The Mound Centuries]{.name data-type="lore/calendar"}
 : the first 1,100 winters fall before the Founding, so subtract the winter from 1,101 for the year BF; from 1,101 MC, subtract 1,100 for the year AF.

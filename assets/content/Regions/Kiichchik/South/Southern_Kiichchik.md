@@ -51,7 +51,7 @@ The south quarrels with the heartland over what it pays and what it is given bac
 ## See Also {#see-also}
 
 [[lore-hstrykiich|The History of Kì'ìch'chik]]
-: the continent's history, region by region, from the first sun of the Fifth Age to the winter of 720
+: the continent's history, region by region, from the first sun of the Fifth Age to the winter of 640
 
 [[place-kiichchik|Kì'ìch'chik Continent]]
 : the continent

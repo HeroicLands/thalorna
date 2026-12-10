@@ -3,7 +3,7 @@ shortcode: stormhandfld
 name: {full: The Stormhand's Field, en: [The Breaking of the Stormhand Brotherhood]}
 type: lore
 subType: history
-description: "About 692 AF the Stormhand Brotherhood, six hundred Nordmal swords on a Nordheim jarl's contract, crossed the Falkenstein frontier to take the hill and its crossing; the western villages' muster met it a week's march into the forest, broke it, ransomed its survivors and let them carry their dead home."
+description: "About 612 AF the Stormhand Brotherhood, six hundred Nordmal swords on a Nordheim jarl's contract, crossed the Falkenstein frontier to take the hill and its crossing; the western villages' muster met it a week's march into the forest, broke it, ransomed its survivors and let them carry their dead home."
 tags: [history]
 data:
   culture: varokhiclt
@@ -52,7 +52,7 @@ The Stormhand's Field is the story the [Compact-Hall]{.name data-type="place/str
 
 ## The Contract
 
-The hill of [[place-falkensten|Falkenstein]] commands the easiest crossing between the [[place-nrdlndsrgn|Nordlands]] and the western forest of [[place-falkhaven|Falkhaven]], and whoever holds it decides who moves between the two peoples' country. Nordmal expeditions had reached its slopes more than once and Varokh counter-raids had answered from them just as often. About 692 a jarl of [[affiliation-kngdmnrdhm|Nordheim]], whose name the Hall does not say, signed the largest company [[affiliation-malldbndlg|the Compact]] had ever signed to settle it: the Stormhand Brotherhood, to take the hill, hold the crossing and burn the villages that fed it.
+The hill of [[place-falkensten|Falkenstein]] commands the easiest crossing between the [[place-nrdlndsrgn|Nordlands]] and the western forest of [[place-falkhaven|Falkhaven]], and whoever holds it decides who moves between the two peoples' country. Nordmal expeditions had reached its slopes more than once and Varokh counter-raids had answered from them just as often. About 612 a jarl of [[affiliation-kngdmnrdhm|Nordheim]], whose name the Hall does not say, signed the largest company [[affiliation-malldbndlg|the Compact]] had ever signed to settle it: the Stormhand Brotherhood, to take the hill, hold the crossing and burn the villages that fed it.
 
 ## The Week in the Forest
 
