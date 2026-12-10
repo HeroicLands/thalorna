@@ -112,6 +112,20 @@ A merchant in Tantsou can send his silk by sea, and few do. Every leg of the sea
 
 The sea passage costs as many months as the camels and loses a larger share of what it carries. The Khazrin road is shorter, its losses are known, and every toll on it can be reckoned before the caravan leaves the March.
 
+## Who Meets on the Road
+
+Almost nobody crosses the road whole, so it is a chain of meetings, and a caravan meets its people in the order of the miles. The caravan-masters and their backing houses meet some thirty-five tribes a stretch at a time, and the tribes are not at peace with one another: two ranges at feud must be crossed in a particular order, and a tribe can close its wells over a killing that its neighbor denies.
+
+At the first toll-camp the first tribe's rider joins, a sovid who speaks for the caravan to every herdsman he meets and answers for it with his life. The toll paid there buys less than a western factor expects. It buys a tribe's restitution if its own people rob him and its vengeance if outsiders do, and the strings travel armed for that reason.
+
+Along the springs of Volketor the newcomer learns the water. A spring with no one at it looks free to drink at, and it belongs to a tribe that watches it from a ridge ([[lore-ownedoasis|The Owned Oasis]]).
+
+At Yemok, and again at Sovid, the tribes meet each other. The riders of one stretch give the caravan to the riders of the next before witnesses, one set from each tribe, and the outgoing rider shows the _qibud_. It looks like a receipt and is the next tribe's condition: until the rider shows it, the incoming tribe owes the caravan nothing. The backing houses stand surety for a master who has no goods left to pay with.
+
+At Qiiso the whole road meets for ten days: western factors on the west side, Tantsou and Vedyari on the east, the [[lore-khazrynclt|Tellumi]] and [[lore-atrzdclt|Atarzád]] houses on the south and the fur traders of the north on the north, with the tribesmen camped in the gaps. The moot's clerks keep the market's tallies in knotted cords. At the fires the factors of both ends ask what a leader gathering tribes into an orghunoq (steppe union) would make of the market, and the tribes divide between those who ride to him and those who stay out.
+
+The road bargains in [[skill-sowideslng|Sovidur]]. Each tribe speaks it with its own turns of phrase, and a rider of one tribe is understood in all the others, so a master learns its numbers and its courtesies before anything else. At Qiiso a trader finds his own people by the color of the cloth over the tent-pole.
+
 ## Trouble on the Road
 
 - A tribe has closed its wells to every caravan because its dovaq was killed by a rider of a neighboring tribe, and the rider's tribe has sworn that its range was never at fault.

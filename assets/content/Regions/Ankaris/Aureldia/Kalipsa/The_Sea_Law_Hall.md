@@ -48,10 +48,21 @@ The hall is one long room. The three chairs stand on a low step at the landward 
 
 A stranger may come in and listen to any hearing, and a stranger who has a dispute with a Kalipsan house may bring it here, pay his half of the arbitrators' fee, and be heard as a citizen would be.
 
+## Who Meets Here
+
+On a great hearing day the benches fill by quarrel. The old houses of the walled old city speak [[skill-nordmalng|Nordmal]] in their own streets and follow [[affiliation-hsetvarnidrok|Tvarnidrok]]; the newer houses of the lower quay keep their counting-rooms in a market where [[skill-valtarlng|Valtari]] is the language of every stall, and follow the Norodari. The Bond Syndicates answer for bonds whose shares merchants as far away as [[affiliation-vylarinmpr|the Vilérian Empire]] buy, and the pilots' guild has a stake in every loss a bond turns on. The foreigners come with the cargoes the island buys: grain from the Élavendri mainland, timber and furs from the [[place-nrdlndsrgn|Nordlands]], cloth from [[place-provenzrgn|Provénzia]] and metalwork from [[affiliation-orashion|Órashion]]. A traveler from Provénzia or the [[affiliation-byzarianlg|Bizarian League]] is understood anywhere on the island. [[place-calypsashore|The South Shore]], whose villages fish, dye and crew the navy, has no voice on the Council, and its people listen from the same benches as the houses that hold the seats.
+
+The hearing itself puts three chairs between the parties. Each party chooses one arbitrator and the two choose the third, and the parties pay all three in equal shares. A witness speaks from the stone before the step, and a stranger who speaks loosely from it has given evidence all the same. At the end the arbitrators recite the verdict, and a foreign party who asks for it in writing leaves the hall with nothing on paper: the roll carries his name and the date, and the verdict is kept by recitation.
+
+Abroad, a citizen who holds the city's seal in a foreign port acts as its agent for trade disputes there. A factor who keeps a house's counting-room for a share of what passes through it trades under the house's name without being of its kin.
+
+The custom every stranger is taught first is the guest's rule: a stranger who has eaten at a Kalipsan table or been given a berth in the harbor is under the city's protection, and a wrong done to him is judged twice as heavily as the same wrong done to a citizen. The rule binds the guest as well. A guest who accepts a bed in a house of the old city takes on that house's obligations along with its protection. The Sea-Law's limit is taught next: it binds nobody outside the city, an Élavendren court at [[place-sarmelis|Sarmelis]] owes it nothing, and a foreign house that refuses a verdict is answered only by the city's refusal to deal with it.
+
 ## Hooks {#hooks}
 
 - **The third arbitrator.** The two chosen arbitrators cannot agree on the third, and each party wants to know which of the master arbitrators the other has approached.
 - **A witness from the bay.** The Norodari need a witness from [[place-sarmelis|Sarmelis]] who saw the three hulls leave the outer quay and saw whether they asked for a pilot's mark, and the witness has not come over.
+- **A guest's dye.** A Provénzian cloth-merchant's factor, given a berth in the harbor, has paid for a season's purple-red dye from the vats of the South Shore that never reached him, and he means to bring the loss to the hall under the guest's rule. [[being-hvurnvrthm|Hvurnrinna Vrathumak]], elder of the dye-village whose vats made it, says the jars went over the ridge to him, and she wants strangers who are no party to the city's quarrels to walk him back along the shore by the long way before the arbitrators hear him.
 
 ## See Also {#see-also}
 

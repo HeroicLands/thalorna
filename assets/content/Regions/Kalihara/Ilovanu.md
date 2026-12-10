@@ -45,11 +45,25 @@ The population of the quarter is as mixed as any port on the Vilérian Sea: nati
 - **There is no one to bribe for the interior.** The port has no guide inland to sell, and a merchant who asks for one has told the wardens something about himself.
 - **Ilovanu has no enemies to be neutral between.** There is one power on the island and never has been another; the city's peace is the island's, and the quarrels of the realms across the water stop at the breakwater.
 
+## Who Meets Here
+
+Every bargain struck between the foreign quarter and a port household is recorded twice, by different people in different ways. The High Registry at the wardens' hall enters it in the foreign scripts of the quays. The household keeps its own account by recitation, and the full name opens it, as it opens every account a Kaliharan holds. A household that has no paper for a bargain has a record of it all the same, and a foreigner who treats the Registry entry as the only record has misread the household.
+
+The bargains pass through the hands of port Kaliharans who speak Valtari, Kalihari and usually Taruzeli. They have chosen the port over the interior, some of them have taken up a foreign faith at the Aureldian temple, and the interior keeps its distance from both without contempt. The warehouses belong to the three families of the House of Factors, who share one table and compete across it. The Kubasari keep the ledgers the other two families settle against, and their head, [[being-mahituatheil|Makithua Theiluori]], presides at the House as Eldest Factor. The merchant houses of [[place-nalurithan|Nalurithan]] dispute the gem trade with all three.
+
+A port family's name misleads a foreigner who reads it by his own rules. In the ports a lineage name follows either parent's line: Makithua carries his mother's, and the Theiluori of the eastern terraces count him as kin though he has never been up the road to their grove. A foreigner who traces a partner's kin through the father may be looking in the wrong lineage.
+
+The manner foreigners find hardest to read belongs to the interior. A Kaliharan of the interior answers a direct question accurately and volunteers nothing, holding unsolicited explanation to be a presumption. Foreigners call it evasion. The port, which has more in common with a factor of Helionis than with a custodian inland, tells every newcomer [[lore-factortwice|The Factor Who Asked Twice]] on the first evening: the tale of a Helionian who asked where the island's stones are dug and was answered exactly every time.
+
+The foreigners quarrel among themselves in the quarter's temples. The priests of the [[affiliation-brazemas|Faith of Brazemas]] count the readings of the port astrologer [[being-olvlthlr|Olivail Ithaluor]] a help to their own, and the priests of the [[affiliation-zunelas|Faith of Zunelas]] campaign to have her work suppressed.
+
+The quay's working custom is two names for one family: Valtari carries the bargain and Kalihari carries the household. Each of the three families trades under the Valtari name of its trade and keeps a Kalihari name for its own people.
+
 ## The Present {#present}
 
 Ilovanu's trade is good and its approaches are less certain than they were. The current-stones have run intermittently for a generation, the pilots recut their tally-cords more often, and some foreign masters have begun to make landfall on the eastern coast without one. The House of Factors wants more hulls and lower pilot fees, profits whichever way the approaches go, and sends its views to the Council through the Councilor of the ports. The Warden of the Approaches tells the Council, sitting in the same city, that the approaches hold.
 
-The island's quarrels reach the city from inland. The Avoluthei, who hold the road over [[place-klhrcldpss|the Cloud Pass]] behind the city, blame the failing on the ports and the foreign hulls they bring in, and keep their gate shut a little longer each year. [[place-reithovani|Reithovani]], a fishing village whose catch the coasters carried, has sent no word to Ilovanu for months. A dock-hand of the port is answered by a current-stone he has never seen. [[place-nalurithan|Nalurithan]]'s merchant houses hold that the gem trade is theirs by right of the rivers behind them, and the wardens of both ports keep the quarrel to prices and letters.
+The island's quarrels reach the city from inland. The Avoluthei, who hold the road over [[place-klhrcldpss|the Cloud Pass]] behind the city, blame the failing on the ports and the foreign hulls they bring in, and keep their gate shut a little longer each year. [[place-reithovani|Reithovani]], a fishing village whose catch the coasters carried, has sent no word to Ilovanu for months. A dock-hand of the port is answered by a current-stone he has never seen. Nalurithan's merchant houses hold that the gem trade is theirs by right of the rivers behind them, and the wardens of both ports keep the quarrel to prices and letters.
 
 ## See Also {#see-also}
 

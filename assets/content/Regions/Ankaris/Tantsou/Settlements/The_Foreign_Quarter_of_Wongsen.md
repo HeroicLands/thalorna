@@ -38,6 +38,18 @@ The quarter's population is not counted. The province enters each merchant as a 
 - **The streets.** Tributary people of the southern coast speak Tantsou in the accents and borrowed words of their own kingdoms, and the foreign merchants do their daily business with them.
 - **Behind the warehouses.** Sailors of the quarter say that a tablet can be bought behind the warehouses that no bureau issued.
 
+## Who Meets Here
+
+A foreign merchant meets the quarter desk by desk, and each desk answers to a different master. At the gate the Warden's Wohou officers read his tablet for the Prince of Wongsen, and what happens at those gates is read in the port as the Prince's doing. The officers place a man by his description, lineage and caste, and a foreign merchant has no lineage and no caste. The registers know one of them as [[being-frgnmrchntwng|First Son of the Merchant of No Clan, from Beyond the Border]], a description that names neither a clan nor a country, and that description is the only name the gate reads.
+
+In the warehouses the factors of the great Shwonong houses buy his goods and keep the documents every significant cargo passes through. The houses are rivals, and each loses its price to a merchant who finds a second buyer among the others. A factor reads the date on a merchant's tablet before she names a price, and the price falls each day the date comes nearer. Once the date passes, the goods belong to a man the law does not see, and no house buys from him.
+
+The desks of the commercial administration, where the Warden's office sends a merchant's request for an extension, keep a different manner. Their clerks decline a request without saying no, and a merchant who hears a courteous answer and takes it for a yes finds his request declined in a form he did not learn to hear. Between the factor's price, named once and lower each day, and the clerk's courteous refusal, a newcomer meets two manners of the same empire in a single morning.
+
+In the streets the tributary people of the southern coast keep the shops and do the quarter's daily business, and each of their older kingdoms keeps its own rulers, shrines and festivals under the Empire's seal. Each is written into the imperial registers all the same, so the shopkeeper who sells to a foreigner holds the caste and the lineage page that the foreigner lacks.
+
+A foreigner stands outside the empire's accounts with its dead as well as with its living. [[lore-ancstrwrshp|Ancestor worship]] is kept as a ledger, and a household that neglects its rites is in debt to its own dead. A foreign sailor who dies in the quarter has no household to burn spirit paper for him.
+
 ## Current Affairs {#present}
 
 The delta has rain while the other provinces go dry, and their Princes buy rice from the granaries of Wongsen at the price the Prince of Wongsen names. The rice goes up the rivers from the port in barges, and every significant movement of goods through Wongsen is documented, classified and taxed.
@@ -53,6 +65,7 @@ A foreigner without classification has no standing at all: he cannot own propert
 ## Hooks {#hooks}
 
 - **The expiring classification.** A foreign merchant's trading classification runs out in days, and his goods are still in a warehouse of the quarter. He needs a buyer, an extension or a way to move his goods before the Warden's officers come for the tablet, and he needs it from people the law can see.
+- **The dead man's warehouse.** A foreign merchant has died in the quarter with days still left on his tablet and his goods in a warehouse. [[being-shwnngfctrwng|First Daughter of the Grain-Factor of the Clan of Scales at the Open Door, near Wongsen]], the Shwonong factor who was buying his goods, wants them sold to her before the date passes, after which her house cannot buy them, and she asks a party to find someone the commercial administration will accept to sign the sale for the dead man: a partner, a shipmate or a kinsman aboard his ship.
 - **The wrong tablet.** A tablet bought from the wrong person in the quarter is either a forgery or a trap, and each answer has someone who wants it found: the Warden, whose officers watch the quarter, and the Black Lotus, which trades in forged tablets.
 - **The officer across the strait.** A coastal magistrate wants a captured officer back from the Jenchai houses across the strait, which the Empire calls a rebellious province, and he wants the offer carried by someone who is no Tantsou official: a foreigner of the quarter, who is no subject of either.
 

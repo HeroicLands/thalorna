@@ -102,6 +102,7 @@ He reads every change on the water as a change in prices, and he does not ask wh
 
 1. _Ilovanu · Council — The House's View._ Makithua wants the Councilor of the ports to carry to [[affiliation-councilisland|the Council]] a proposal that the pilots' fees be lowered while the approaches open of themselves. He wants a party to learn what [[being-luathenvaeluk|Luathin Vailukoa]], the Warden of the Approaches, means to say against it before the Council sits.
 2. _Ilovanu · Abroad — Cardamom Sold Forward._ The tables of [[being-olvlthlr|Olivail Ithaluor]] show the sky straying from its reckoning, and Makithua wants her findings kept from the House until he has sold the season's [[miscgear-kalicardamom|cardamom]] forward to the Vedyaran houses across the water.
+3. _Ilovanu · Registry — Two Accounts of One Sale._ A Vedyaran house of the foreign quarter holds a High Registry entry for a season's cloves at one price, and the port household that sold them recites the bargain at another. Makithua wants the matter settled at the merchants' table before it reaches the wardens' hall, where [[being-ithovalimarth|Ithovali Marithoa]] would hold the cloves for inquiry, and he wants a party to sit with the household's elder and hear the recitation through.
 
 :::secret
 

@@ -82,7 +82,17 @@ In 699 AF a strange ship stood off the Dawn Shore and was gone. The Maple People
 
 In 719 AF a boat of the same men came ashore at [[place-tsiorhenten|Tsiorhenten]]. They burned the longhouses nearest the water, killed six people and carried four away over the sea. [[being-tsiorhensiwen|Tsiorhensiwen]], the clan mother, moved the village a day's walk inland before its fields gave out. A village keeps its name when it moves, and the Dawn Place is still called the Dawn Place though it can no longer see the dawn.
 
-The Dawn People have asked the great council of the Grove for warriors to hold the coves. The western nations, a month's paddle from the coast, have not answered.
+The Dawn People have asked the great council of the Grove for warriors to hold the coves. The western nations, a month's paddle from the coast, have sent none, and answer that one boat in twenty-one years is not a war.
+
+## Who Meets Here
+
+Nobody meets here in the sense a trader means. The Dawn People and the men of [[place-gnaldurfjord|Gnaldurfjord]] have seen each other once from offshore and once across a burning village, and neither side has a word of the other's tongue. Each shore argues within itself about the other. The Dawn People want the sea treated as a border and the next Kettle held nearer the coast, so that the council can see what it is deciding about, and the western nations give them the same answer about one boat in twenty-one years. At the Dawn Place the young men want to take a canoe along the coast, and they call Tsiorhensiwen old and cold for refusing them a war. Across the water [Skeldvir Hafthannsen]{.name data-type="being/npc"}, the jarl's son, and the younger men want to go west again, and the widows and the whalers count the boats and men it has already cost.
+
+Four people stand between the shores, and none of them chose to. They were carried off from the Dawn Place, they are the only people of the shore who have seen the far side, and they speak a tongue nobody in the north can follow. Gnaldurfjord has learned to make itself understood to them by gesture, and those signs are the whole of the speech between the two shores. In the jarl's house the four are thralls. At the Dawn Place they are not counted as dead: their names are held open and their places at the fires stand empty.
+
+The shores do not count alike either. The Grove counts two visits from men it has no name for, and has not put the two together. Gnaldurfjord counts three crossings, and the middle one drowned far out at sea, seen by nobody on the shore, with two boats and thirty-five men. Even the ocean has two names: to Gnaldurfjord it is the western ocean, and the shore has its own name for it, because to the shore it is the eastern sea.
+
+What passes between the shores is watched for, not spoken. The Dawn People keep watchers on the headlands from the thaw to the first snow, with signal fires laid ready, and a smoke on a headland empties the coves in an afternoon. Across the water no king is at hand to forbid or bless another crossing, so the argument over the next one stays in the fjord's own hall, and both sides of it want an opinion from any stranger who reaches the fjord.
 
 ## See Also {#see-also}
 

@@ -53,6 +53,10 @@ Only Tsiorhensiwen and the rememberer, [[being-tsihkwakariote|Tsihkwakariote]] o
 
 :::
 
+## Hooks {#hooks}
+
+- **The canoe along the coast.** [[being-atoniatienha|Atoniatienha]] has agreed to wait one more year before the young men take a canoe along the coast after the men from the water, and nobody on the shore can speak to those men if the canoe finds them. He wants strangers aboard when it goes, people who might find a word in common with the men from the water.
+
 ## See Also {#see-also}
 
 [[place-tsiorhenrgn|Dawn Shore]]
@@ -63,6 +67,9 @@ Only Tsiorhensiwen and the rememberer, [[being-tsihkwakariote|Tsihkwakariote]] o
 
 [[lore-osetakonaclt|Osetakona]]
 : the culture, its names and its mourning wars
+
+[[lore-mplshrstrngrs|The Strangers on the Maple Coast]]
+: the ship and the raid as the shore remembers them, and the four who stand between the shores
 
 [[lore-westrnvoyages|The Western Voyages]]
 : the crossings from the Nordlands, and the raid as the men from the water tell it
