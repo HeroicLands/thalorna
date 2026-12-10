@@ -13,7 +13,7 @@ tags: [reference, demographics, worldbuilding]
 
 ## The Population of Thalorna
 
-A working demographic model of the inhabited world. [[place-worldthlrn|Thalorna]] in **720 AF** is a pre-industrial, overwhelmingly agrarian world in which some **85–90% of people live on the land**, in countless small villages and farms, and only a thin urban crust lives in the named cities and towns. The figures below are population _totals_ for whole regions—not the sum of named settlements, which are only the notable places.
+A working demographic model of the inhabited world. [[place-worldthlrn|Thalorna]] in **640 AF** is a pre-industrial, overwhelmingly agrarian world in which some **85–90% of people live on the land**, in countless small villages and farms, and only a thin urban crust lives in the named cities and towns. The figures below are population _totals_ for whole regions—not the sum of named settlements, which are only the notable places.
 
 Every figure here is **derived from the region and polity notes themselves**, rounded to two significant digits. Where a region's note states a number, that number governs and this page follows it; where the region's own note states nothing, the figure is the sum of the lands inside it. The world comes to roughly **360 million** souls, comparable to Earth around the 14th–15th centuries.
 

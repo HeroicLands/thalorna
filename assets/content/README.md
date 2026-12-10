@@ -277,10 +277,10 @@ that two books select. `folder` and `homepage` notes print in no book.
 
 A being's `data.born` supplies its birth date. With a known birth date, omit
 `data.age`: the published age counts completed years at the setting's present,
-which is `currentDate` in `package-build.config.yaml`. The value `720.1` is the
-first day of year 720, so a birthday later in that year has not yet occurred.
+which is `currentDate` in `package-build.config.yaml`. The value `640.1` is the
+first day of year 640, so a birthday later in that year has not yet occurred.
 
-For example, `born: 687/4/16` gives an age of 32 at that present. Keep an authored
+For example, `born: 607/4/16` gives an age of 32 at that present. Keep an authored
 `data.age` when the birth date is absent or `unknown`. An authored age overrides
 the calculation; use that override only when the setting calls for it.
 
