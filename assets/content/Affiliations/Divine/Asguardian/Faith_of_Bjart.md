@@ -81,6 +81,12 @@ Two festivals mark the year. The [Festival of the Radiant Dawn]{.name data-type=
 
 Four ordeals are held to win Bjart's particular favor, and each tests a different part of a seer. In the [Dreamwalk]{.name data-type="lore/custom"} the faithful travel through the spirit realm, facing their fears and desires until they emerge enlightened. The [Elder's Blessing]{.name data-type="lore/custom"} is a pilgrimage to the ancient groves or halls of the elder races, seeking their wisdom and Bjart's favor. The [Luminous Quest]{.name data-type="lore/custom"} sends the faithful to retrieve a lost artifact of light from a dark and dangerous place. In the [Rite of Pure Vision]{.name data-type="lore/custom"} a participant endures a period of sensory deprivation and comes out, if the rite works, with true vision and clarity.
 
+## The God Who Goes On
+
+The faith has a standing quarrel with the hall. The telling of [[lore-aldarlok|Aldarlok]] gives Bjart no place on [[place-vigvoll|Vigvoll]] beside the defending gods and no death, and the Ansorun teach what the silence means to them: Bjart is not among the Ten who end, and when the ash falls the god goes on in the keeping of the peoples who kept him first. The rune-priests of [[affiliation-odvar|Odvar]] hear in that a guest who eats at the table and will not stand at the door, and in a hall where the end is the measure of every oath, Bjart's faithful are asked at every feast whose side they will be on. "On the side that is still here afterward," an Ansorun says. "Someone ought to be."
+
+The quarrel matters because of the guests the faith brings. Bjart's priests are the only clergy in the north whom the Senali and the Khazari answer. A jarl who needs word carried to a grove, or a plateau clan that keeps the stores of a Khazari hold, as the Intharuk keep [[place-talgmukas|Talg-mukás]], goes to an Ansorun, and the clergy of the other nine resent the dependence as much as they resent the doctrine.
+
 ## See Also {#see-also}
 
 [[affiliation-bjarthond|Bjarthond]]

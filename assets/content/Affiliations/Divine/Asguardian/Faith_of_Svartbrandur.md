@@ -104,6 +104,10 @@ Three festivals mark the year. The Fire-Weeks are the faith's defining ordeal, k
 
 His favor is sought through two ordeals. In the [Firewalk]{.name data-type="lore/custom"} participants cross a bed of hot coals barefoot to prove their devotion. In the [Flame's Trial]{.name data-type="lore/custom"} the faithful must survive in a volcanic region, relying on Svartbrandur's protection to endure its heat and danger.
 
+## The Sons' Claim
+
+In [[place-stormveld|Stormveld]] the faith meets a claim on its own god. [[affiliation-sonsmuspell|The Sons of Eldheim]], a military order of the southern [[affiliation-blackflame|Black Flame]], preach that Svartbrandur and their fire-god [[lore-ustarondty|Ústaron]] are one fire, that the gate of [[place-eldheim|Eldheim]] stands open in this generation, and that a man who takes their oath rides in the muster the skalds sing. The forge-hovs deny all of it: their god keeps an appointed hour and keeps it himself, and a cult that sets the hour for him has mistaken the fire for its own hand. They refuse the order's men the ember-offering. Some of the god's extreme adherents at the Fire-Weeks have gone to listen to the order's preachers anyway, and the Hofgudar argue among themselves over whether to name them at the ting.
+
 ## See Also {#see-also}
 
 [[affiliation-smideldur|Smideldur]]

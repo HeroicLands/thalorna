@@ -32,7 +32,7 @@ Sealing Njorven turns on knowledge, strategy and diplomacy as much as on the rit
 
 ## Binding, Not Destroying
 
-The Ritual seals; it does not kill. It has evidently been worked before, since Njorven was in a watery prison to begin with and is stirring out of it now, and whatever the rite achieves is a reprieve of the same kind. The velva says it last, and plainly: the binding is a reprieve, and everyone involved knows it.
+The Ritual seals; it does not kill. It has evidently been worked before, since Njorven was in a watery prison to begin with and, by the seers' and the cult's account, is stirring out of it now, and whatever the rite achieves is a reprieve of the same kind. The velva says it last, and plainly: the binding is a reprieve, and everyone involved knows it.
 
 ## See Also {#see-also}
 

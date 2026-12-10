@@ -56,6 +56,8 @@ The blight is not contained. It has crept outward since the Age of Halls, slowly
 **The guardian.** Hlusmil draws dark power from the imprisoned Senalian spirits and the twisted remnants of their wards. The spirit of Ansorutti Lonkunto is believed to endure within the necropolis, resisting Hlusmil's control and working to undermine the sorcerer from within; the lament calls him the long-watcher and leaves him uncalled at his watch. If the reports are true, the fallen guardian may hold the key to unraveling the corruption, but reaching him means entering the heart of Hlusmil's domain.
 
 **The Thordimalon.** The [[affiliation-ordoarcanis|Thordimalon]] is keenly interested in how Hlusmil pierced the wards, and certain factions within the Arcane Order would dearly love to acquire that knowledge, for defensive purposes, they claim.
+
+**The blight.** What the highland clans see at the blight's edge, and four readings a campaign may choose among for why it spreads, are in [[doc-thlmdblgtgm|The Thalmdal Blight (GM)]].
 :::
 
 ## Dangerous Neighbors {#dangerous-neighbors}

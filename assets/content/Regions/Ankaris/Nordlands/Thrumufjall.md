@@ -474,7 +474,7 @@ berva hondi na gang bak‼
 
 ## The Present {#present}
 
-Two groups work the summit, each under its own vows. The Hofgudi of the hov keeps its rites and the sea-blessings, and ships from the harbor below come for them. The Storm-Speakers teach weather-craft in their mother-hall, and an aspirant stands out on the exposed height during a thunderstorm for the receptive examination. Every storm that comes in off the water reaches the summit, and the work of both goes on in it.
+Two groups work the summit, each under its own vows. The Hofgudi of the hov keeps its rites and the sea-blessings, and ships from the harbor below come for them. The Storm-Speakers teach weather-craft in their mother-hall, and an aspirant stands out on the exposed height during a thunderstorm for the receptive examination. Every storm that comes in off the water reaches the summit, and the work of both goes on in it. The [[being-thndrtln|thundertalon]] comes with the great storms and treats the summit as its own, and the Storm-Speakers' examiners watch the sky as closely as the candidate; in the last few seasons the storms have come in out of their seasons and out of their shapes, and the order's examiners say an aspirant on the summit now feels storms that do not come and misses the ones that do.
 
 ## See Also {#see-also}
 

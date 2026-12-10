@@ -35,6 +35,17 @@ The harbor door at Dvarnvík stays unbarred, and the port lives on what an open 
 
 The door also lets a debtor out. A trading dispute here can end with the ship gone before the ting rules on what it owed, and the hersvald answers for the custom that allowed it. [[place-askholm|Askholm]] lies off the port, and some plateau clans still avoid the harbor because of the ting that sent eleven people there.
 
+The port is counting whale seasons again. The great whales have passed late and far out for several years, the autumn run two seasons ago came so far out that half the coast's boats never reached it, and the ting has heard more quarrels over stranded whales in the last two sittings than in the ten before. The whole coast says the sea is going wrong. In Dvarnvík that is said with Askholm in sight, and the descendants of the eleven listen for who says it loudest. The southern ships that use the open door bring their own sign: crews off the sea-road from the [[place-batarengulf|Gulf of Bataren]] say a [[being-strmsr|stormseer]] has ridden the autumn storms farther north along it than any of them has seen, and two crews have come in with their masts split from top to deck.
+
+:::secret
+The evidence along the coast and the readings a campaign may choose among for it are in [[doc-seawronggm|The Sea Going Wrong (GM)]]. A thin whale season here brings back the question the Askholm ting asked, and the ruling of [[affiliation-eidhond|the Sworn Hand]] that foretelling alone is no working against a named person is the only thing between a hungry ting and a second burning.
+:::
+
+## Hooks {#hooks}
+
+- **Who says it loudest.** [Hliskvir Dvalgendik]{.name data-type="being/npc"}, a grandson of one of the eleven, wants witnesses at the next ting, because a skipstjori who lost his boat this autumn has begun naming the velvur who foretold it.
+- **The strand-case.** Two crews claim the same thin whale stranded below the port with no harpoon in it, and the hersvald has hired [[being-thrldrvvrnhm|Thraldorv Vornheim]] to watch the beach until the ting can sit; Thraldorv wants more hands than his own.
+
 ## See Also {#see-also}
 
 [[affiliation-kngdmvthgrd|Kingdom of Vithgard]]

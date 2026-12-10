@@ -31,7 +31,7 @@ Nalthmark's quarrel with its own hersvald is the frontier's oldest. A district t
 
 ## The Present {#present}
 
-The mark holds its line for one more year, and that is the whole of its business. The palisade yard keeps its paid watch against the plateau clans and whatever else comes down from the high country, the farmers weigh each season against whether the line holds, and the road to [[place-hrindstead|Hrindstead]] carries the settlers who push the claim of [[affiliation-kngdmnrdhm|Nordheim]] further into the forest.
+The mark holds its line for one more year, and that is the whole of its business. The palisade yard keeps its paid watch against the plateau clans and whatever else comes down from the high country or up out of the forest, and in the last two hard winters that has included a pack of [[being-warg|wargs]] ranging west out of the Vristwald, which took the yard's watchman from the gate without a sound. The farmers weigh each season against whether the line holds, and the road to [[place-hrindstead|Hrindstead]] carries the settlers who push the claim of [[affiliation-kngdmnrdhm|Nordheim]] further into the forest.
 
 The quarrel with the hersvald stands where it stood. He visits seldom, the settlement settles its disputes by custom first, and the question of what holding the frontier is worth in silver remains between them.
 

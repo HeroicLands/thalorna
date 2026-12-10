@@ -101,6 +101,8 @@ The wind is the [[lore-jelride|Jel-Ride]]: the dead who never had their grave-al
 
 Worship has no center: no pontiff, no synod and no chief temple. A household pours the first mead of the day on its own _horgur_. The hov is the shrine-hall where a gudi or gudja keeps the rites, witnesses oaths and often leads the district as well. The central act is the blet, an offering shared by the gods, the living and the dead; what is offered is eaten, not destroyed. Breaking an oath is graver than murder in the faith's eyes. [[lore-nahilddty|Nahild]] of the underworld is one of the Ten, and her cult is suppressed in every kingdom; its hovs are hidden and its offerings refused.
 
+Three of the Ten are argued over now, and a newcomer meets the arguments before the gods. Nahild's hidden clergy teach that Nulthei is rest and not a fading, and in the hard years on the whale-coasts and in the highlands they have converts among the kin of the dead no hall will seat. [[lore-bjarturdty|Bjart]] is the god the north was let in to, kept by the [[lore-flksenali|Senali]] and the [[lore-flkkhazar|Khazari]] before any Nordman: the telling of Aldarlok gives him no death, his priests say he goes on after the fire, and they are the only clergy the elder peoples answer. And in Stormveld [[affiliation-sonsmuspell|the Sons of Eldheim]], an order of the southern [[affiliation-blackflame|Black Flame]], preach that [[lore-svartbrandurdty|Svartbrandur]]'s fire-kin have already ridden out of [[place-eldheim|Eldheim]] and that a man who joins them rides in the last day's host.
+
 The velvur stand beside the priests and belong to no hov. A velva travels from settlement to settlement, eats at the jarl's table, sleeps by the hearth and takes the high seat to answer what the household needs to know. Her craft is _seid_, trance and spirit-walking, admired in a woman and scorned as _ergi_ in a man. _Rúnagaldur_, rune-cutting with intent, is open to either sex and belongs to Odvar's rune-masters. The [[affiliation-ordoarcanis|Thordimalon]] has almost no presence here; the velvur were practicing their craft for centuries before it existed.
 
 ## The Dead near Home
@@ -120,7 +122,7 @@ Seen from the Nordlands, Stormveld is arithmetic: a people whose land could not 
 Stormveld's ships run north, carrying produce out and bringing iron, ships, men and quarrels back, and some jarls hold land on both sides of the water. A party can come to it as Nordheim kin taking service, or from the southern kingdoms it raids.
 
 :::secret
-**For the GM:** About 9,000 free Vardain live in the high valleys of [[place-ironfells|the Aiòrnfells]] under [[lore-flkkhazar|Khazari]] protection, days away over [[place-sunderfells|the Sùndòrfells]]. The thralls of the plain know [[place-vardainvalleys|the valleys]] exist, and a few try to reach them every summer. The passes close with the first snow, and a thrall who leaves too late is found at the thaw. A party can be hired to guide the crossing, to hunt the runaways, or caught between the two.
+**For the GM:** About 9,000 free Vardain live in the high valleys of [[place-ironfells|the Aiòrnfells]] under Khazari protection, days away over [[place-sunderfells|the Sùndòrfells]]. The thralls of the plain know [[place-vardainvalleys|the valleys]] exist, and a few try to reach them every summer. The passes close with the first snow, and a thrall who leaves too late is found at the thaw. A party can be hired to guide the crossing, to hunt the runaways, or caught between the two.
 :::
 
 ## People to Meet

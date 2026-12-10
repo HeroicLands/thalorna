@@ -33,11 +33,13 @@ Weather decides the rest.
 
 ## Who Dwells There
 
-Nobody lives in the Shattered Peaks. The clans of the surrounding plateau, herders and hunters and the most reclusive in Norgaad, graze caribou on the lower shoulders in summer and hunt the goats that keep to the spires. They are the only people who know the saddle route well enough to guide a stranger over it. They do not go higher than the grazing, and they do not stay past the first snow.
+No Nordman lives in the Shattered Peaks. The clans of the surrounding plateau, herders and hunters and the most reclusive in Norgaad, graze caribou on the lower shoulders in summer and hunt the goats that keep to the spires. They are the only people who know the saddle route well enough to guide a stranger over it. They do not go higher than the grazing, they do not stay past the first snow, and asked who lives in the Peaks, they say nobody.
+
+The answer is a kept one. Above the eastern shoulder, where no guide takes a stranger, [[place-talgmukas|Talg-mukás]], a hold of the [[lore-flkkhazar|Khazari]], sleeps in the cliffs, and the [Intharuk]{.name data-type="affiliation/lineage"}, the plateau clan that guides the saddle, carry its stores up every autumn.
 
 ## Mithral and the Expeditions
 
-Norgaad's miners, who work the richest iron and silver seams in the north, insist that the broken stone of the Peaks carries mithral. The claim has never been proved, and the massif's reputation rests on that gap: the rumor is rich enough to draw expeditions, and the country is hard enough to lose them. Parties climb in from Tvarnmark with hired guides, sledges, and tents built for extreme cold, and a fair number are never heard of again.
+Norgaad's miners, who work the richest iron and silver seams in the north, insist that the broken stone of the Peaks carries mithral, finer than silver, that no seam elsewhere yields. The claim has never been proved, and the massif's reputation rests on that gap: the rumor is rich enough to draw expeditions, and the country is hard enough to lose them. Parties climb in from Tvarnmark with hired guides, sledges, and tents built for extreme cold, and a fair number are never heard of again.
 
 The Peaks hide things as readily as they swallow people. A cache set in the right cleft is safe from anyone who does not already know the cleft, and the same rumor that brings prospectors brings those with reasons of their own to reach a place nobody else can.
 
@@ -53,6 +55,9 @@ Expeditions leave Tvarnmark for the Peaks with hired guides, sledges and tents b
 
 [[affiliation-kingdmnrgd|Kingdom of Norgaad]]
 : the kingdom that holds the massif
+
+[[place-talgmukas|Talg-mukás]]
+: the hold in the cliffs above the eastern shoulder
 
 [[place-tvarnmark|Tvarnmark]]
 : the trade town at the foot of the pass road

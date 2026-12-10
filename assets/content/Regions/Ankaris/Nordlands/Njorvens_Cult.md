@@ -42,11 +42,11 @@ sohl: {system: {commonSkills: []}}
 
 ## What the Cult Wants
 
-Njorven was overthrown long ago—by Thrunvald, according to the tellings—and put into a watery prison beneath the northern seas, and it is stirring now. The cult's aim is to see it loose, which puts the cult in direct opposition to [[lore-njordurritlbinding|the Ritual of Binding]], the rite that would seal Njorven away again.
+Njorven was overthrown long ago—by Thrunvald, according to the tellings—and put into a watery prison beneath the northern seas, and the cult holds that it is stirring now. The cult's aim is to see it loose, which puts the cult in direct opposition to [[lore-njordurritlbinding|the Ritual of Binding]], the rite that would seal Njorven away again.
 
 ## How It Spreads
 
-As Njorven's influence grows, some coastal clans begin to abandon the [[affiliation-thrunvald|Faith of Thrunvald]], whose god is said to have vanquished the Sea Wraith, and turn to the sea spirit instead. The cult is an active faction, not a background color. Its cultists work to undermine [[being-grosdrnrgd|Tvarninda the Seid of Norgaad]]'s efforts and spread chaos along the coast, and exposing and dismantling the cult, while persuading the people to resist Njorven's allure, is part of what her campaign asks of her.
+As the cult's preachers tell it, Njorven's influence grows, and some coastal clans have begun to abandon the [[affiliation-thrunvald|Faith of Thrunvald]], whose god is said to have vanquished the Sea Wraith, and turn to the sea spirit instead. The cult is an active faction, not a background color. Its cultists work to undermine [[being-grosdrnrgd|Tvarninda the Seid of Norgaad]]'s efforts and spread chaos along the coast, and exposing and dismantling the cult, while persuading the people to resist Njorven's allure, is part of what her campaign asks of her.
 
 ## What Its Own Tellings Say
 

@@ -27,7 +27,11 @@ Nulthgard was the hall of the kings of Targud from the acclamations, in the gene
 
 ## What Is There Now {#present}
 
-The [[lore-grukarfolk|Grukar]] do not camp on the rise. The watch's patrols say that the horde that burned the hall never used it, and that nothing has used it since but foxes and the crows, which is the kind of thing the watch says about ground it does not understand. Robbers have been at the howes, and one of the four was found a few years ago opened from the inside, with the stone pushed outward and nothing taken; the watch set the stone back without going in, and the king's ride that year poured ale at three.
+The [[lore-grukarfolk|Grukar]] do not camp on the rise. The watch's patrols say that the horde that burned the hall never used it, and that nothing has used it since but foxes and the crows, which is the kind of thing the watch says about ground it does not understand. Robbers have been at the howes, and one of the four was found a few years ago opened from the inside, with the stone pushed outward and nothing taken; the watch set the stone back without going in, and the king's ride that year poured ale at three. The fort-captains at [[place-tvalgard|Tvalgard]] tell their patrols that a king laid in a howe on ground the crown no longer holds is a king owed something, and that the north has a word for the dead said to keep their own mounds: the [[lore-haugverdir|hrúmverdir]], the howe-wardens.
+
+:::secret
+The opened howe holds the father of Skruldmil II, and he is no longer in it. He walks the rise at night as one of the hrúmverdir, keeping enough of the king he was to know what he is owed, and he goes where a king of Targud is owed something: east toward the howes, never west toward the wall. The patrols that say nothing uses the rise have seen him and have chosen to call him a fox. A king who rides out and pours the grave-ale at all four howes, with the reckoning of the lost hall spoken over them, lays him again; a ride that pours at three, as the last one did, leaves him walking.
+:::
 
 ## What a Party Finds {#what-a-party-finds}
 

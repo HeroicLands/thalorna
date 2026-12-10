@@ -31,7 +31,7 @@ The Other Chief's daughter, [[being-edrrnfrdrnd|Edrarún ira Frodrúnd wur Edrih
 
 ## The Present {#present}
 
-Visitors who land at the bay are met by the Other Chief's record of boat dues and of the promises made to Áelendan visitors. The way to the shore now crosses the village grove, which her daughter opens to strangers and the Shaman calls trespass. The families whose ground the path cuts wait on an answer that neither elder can give alone.
+Visitors who land at the bay are met by the Other Chief's record of boat dues and of the promises made to Áelendan visitors. The way to the shore now crosses the village grove, which her daughter opens to strangers and the Shaman calls trespass, and it passes the edge of [[place-lstnngwtr|the Listening Water]], where the Áelendan Wardens have warned three parties of strangers this year. The families whose ground the path cuts wait on an answer that neither elder can give alone.
 
 ## See Also {#see-also}
 

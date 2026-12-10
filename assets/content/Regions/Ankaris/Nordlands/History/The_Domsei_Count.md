@@ -122,7 +122,7 @@ Nordheim's king sent the fleets of three kingdoms over open sea to take [[place-
 
 ### The Present Reckoning, from 621
 
-The truce holds in Vithgard. Nordheim settlers carried hall-posts into a Varokh grove in 628 ([[lore-nalthmrktkng|The Nalthmark Land-Taking]]). Targud's crown has passed three times in a quarter-century, Malagna's aging king has no acclaimed heir and two great clans on the edge of war, the sea is going wrong as [[being-njorven|Njorven]] stirs, and the sixty-third sitting is due at the next Somarmál. The age is the present and does not end.
+The truce holds in Vithgard. Nordheim settlers carried hall-posts into a Varokh grove in 628 ([[lore-nalthmrktkng|The Nalthmark Land-Taking]]). Targud's crown has passed three times in a quarter-century, Malagna's aging king has no acclaimed heir and two great clans on the edge of war, the sea is going wrong and [[being-njorven|Njorven]]'s cult says the Wraith stirs, and the sixty-third sitting is due at the next Somarmál. The age is the present and does not end.
 
 ## Who Keeps It
 

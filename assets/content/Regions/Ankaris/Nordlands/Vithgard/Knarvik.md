@@ -29,7 +29,13 @@ Knarvík's standing tension is with the ships' owners and not with the crown. A 
 
 Knarvík is a yard harbor. Skippers bring ribs and strakes to be reinforced before a whaling run or a winter crossing, and a joint cut here is known to hold under ice-pressure. The slipways and timber-yards crowd the frontage, and most of the townsfolk keep some skill at arms beside their craft, since no trade here is safe from the levy.
 
+The yards are busier than they were, and the work has changed. Hulls come in sprung along their strakes the way ice-pressure springs them, from crossings in seasons when their skippers met no ice, and the yardmasters want to know what the skippers met instead. The skippers say the sea is going wrong and do not say more.
+
 The yardmasters answer to the ships' owners, and a repair that takes longer than a captain wants to wait costs the yard custom. They argue with a hersvald who would rather see every hull patched fast than patched well. [[being-dvrnvrhrfnsvld|Dvarnvir Hrafansvald]] works the yards as a tentmaker and stands ready as a trained hand should the levy call him.
+
+## Hooks {#hooks}
+
+- **What sprang the hull.** The skipstjori [[being-hrldrvsklvrk|Hrildorv Skelvaruk]] wants a party to sail with him on the next crossing, because his own hull came in sprung as ice springs a hull, from a crossing in an open summer when he met no ice, and he means to find what was in the water.
 
 ## See Also {#see-also}
 

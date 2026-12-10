@@ -31,7 +31,18 @@ The village tells a tale as a warning. A woman of Hvalgvík went down after her 
 
 ## The Present {#present}
 
-Boats caught out by weather run for the bay and find calm water at the headland, and a wind-bound crew eats at a village hearth until the custom of the place says it must work for its keep. The village fishes from the sheltered bay, its free men answer the hersvald's levy when the kingdom's turn of duty comes, and Hrandrinna Drekanótt thatches the houses and crosses each season to thatch Glarvei's roofs.
+Boats caught out by weather run for the bay and find calm water at the headland, and in the last three winters more of them have come than the oldest households can remember. The storms come out of season and out of shape: a flat calm that holds for a week while the glass falls, then a sea that gets up with no wind behind it. In the worst of them the bay has held crews from half the Malagna coast and two from Vithgard, and the custom that says how long a wind-bound crew eats at a village hearth before it works for its keep has become the village's quarrel. The households that feed the crews want the days shortened; the hersvald's steward wants them kept, because a crew turned out into weather like this one's is a crew drowned on his lord's coast.
+
+The village says what the whole coast says, that the sea is going wrong, and it tells the tale of the woman who went down after her drowned husband more often than it used to. The village fishes from the sheltered bay, its free men answer the hersvald's levy when the kingdom's turn of duty comes, and Hrandrinna Drekanótt thatches the houses and crosses each season to thatch Glarvei's roofs.
+
+:::secret
+What the coast is seeing, and the readings a campaign may choose among for it, are in [[doc-seawronggm|The Sea Going Wrong (GM)]]. Hvalgvík sees the storms and the wind-bound crews first of any village in Malagna. In a campaign that takes the Wraith's reading, the storms that drive the crews into the bay are the attention of [[being-njorven|Njorven]] passing along the coast, and the headland's calm is the one water it does not reach.
+:::
+
+## Hooks {#hooks}
+
+- **The hearth-days.** A wind-bound Vithgard crew has outstayed the custom at the hearth of [[being-gnldrthnslvrgr|Gnaldurthann Solvargur]] and will not put out into the weather, and his household wants someone to argue its case to the hersvald's steward before the crew is put out or the household's stores are gone.
+- **The thatcher's crossing.** [[being-hrndrndrknt|Hrandrinna Drekanótt]] will not make the crossing to Glarvei in this season's calms, which she says are worse than its storms, and the hersvald on the island is waiting for his roofs.
 
 ## See Also {#see-also}
 

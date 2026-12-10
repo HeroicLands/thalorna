@@ -32,7 +32,11 @@ Winter is long and brutal, with months of near-total darkness; the short summer 
 
 ## Current Situation {#present}
 
-The pressure on Nordheim comes from its two edges. Inland, the blight in [[place-haulonna|Thalmdal]] spreads into the highland clans' hunting grounds, and the clans that live far from any harbor are the first to feel it. To the south, the [[place-nalthmark|Nalthmark]] road carries settlers past the last fenced farms toward the forest frontier, where their claims meet those of the [[lore-varokhiclt|Varokhi]].
+The pressure on Nordheim comes from its two edges. Inland, the blight in [[place-haulonna|Thalmdal]] spreads into the highland clans' hunting grounds, and the clans that live far from any harbor are the first to feel it: streams that sicken the herds below them, game that comes in lean and wrong, and a line in the forest, marked with the clans' cairns, where the birdsong stops. The line moves outward a little in every bad year, and no clan remembers it moving back. To the south, the [[place-nalthmark|Nalthmark]] road carries settlers past the last fenced farms toward the forest frontier, where their claims meet those of the [[lore-varokhiclt|Varokhi]].
+
+:::secret
+The evidence at the edge, and four readings a campaign may choose among for why the blight spreads, are in [[doc-thlmdblgtgm|The Thalmdal Blight (GM)]].
+:::
 
 On the coast the work goes on as it does every year. The fleets run the fjords, the halls keep their winter, and the pilots name each fjord by the smoke at its head. Every seventh year the five kingdoms meet at [[place-domsey|Domsei]], and the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]] hosts the ting in its own waters.
 

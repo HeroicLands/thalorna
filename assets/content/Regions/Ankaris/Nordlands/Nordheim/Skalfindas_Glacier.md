@@ -10,7 +10,7 @@ data: {demonym: null, lore: [], parents: [nordheim], population: {actual: 0}, pa
 
 ## Overview {#overview}
 
-Skalfinda's Glacier fills the head of a high valley on the plateau behind the fjord coast of [[place-nordheim|Nordheim]], blue in its cracks and riddled with ice caves at its snout. The young ice dragon [[being-skalfinda|Skalfinda]] keeps her lair in the caves and watches the valley from the ridges above them. The highland clan whose camps lie below it gave her name, and the coast calls the glacier by hers.
+Skalfinda's Glacier fills the head of a high valley on the plateau behind the fjord coast of [[place-nordheim|Nordheim]], blue in its cracks and riddled with ice caves at its snout. The [[being-yngicdrg|young ice dragon]] [[being-skalfinda|Skalfinda]] keeps her lair in the caves and watches the valley from the ridges above them. The highland clan whose camps lie below it gave her name, and the coast calls the glacier by hers.
 
 ## Converging Interests {#present}
 

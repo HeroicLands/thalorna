@@ -23,9 +23,22 @@ A hunter can stand on the ridge and see game trails in the valleys beyond, and n
 
 The ridge also has a season. The deep snows close it in early winter, and a party caught on the far side when they come stays there until spring. [[affiliation-wldjgrrndgrskld|Wuljagar erund Garskald]], the clan's hunting company, is planning a great hunt across it to find elk herds untouched by the shift in the migrations, and its leader has given the crossing three weeks for exactly that reason.
 
+:::secret
+**What lives beyond.** The deep forest north of the ridge is the margin of a living [[lore-flksenali|Senali]] grove, one of the enclaves of the Vristwald deep wood, and the things the elders' stories mean are the grove's doing and its people's. The grove's web grows ways and closes them, herds strangers in circles until they stand at its edge again, and moves the light under the canopy; the feeling of being watched is a Senalo of the grove's young, who walk its margin. The elk herds beyond the ridge are untouched because the grove turns every hunter out before he reaches them.
+
+**What the hunt meets.** A company that crosses the ridge is turned, unhurt, for as long as it only walks. A company that kills inside the grove's margin, or cuts wood there for its fires, is treating the grove as an axe does, and this grove's elders answer an axe as the old of most groves do: the ways close behind the company and do not open until the snow has closed the ridge. The leader of the hunt has no way to know which side of that line his camp stands on.
+
+**The stone circles.** The circles further north are not the grove's work, and the grove's people do not go near them.
+:::
+
 ## The Present {#present}
 
 The ridge is the edge of the Garskald's grounds and the elders' warning line. The clan's hunting company is planning a great hunt across it after elk herds untouched by the shift in the migrations, and its leader has given the crossing three weeks, because the deep snows close the ridge in early winter and a party caught on the far side stays there until spring. Hunters who have seen the stone circles in the northern forest from a distance speak of being watched, and the elders hold to the stories.
+
+## Hooks {#hooks}
+
+- **Carriers for the crossing.** [[affiliation-wldjgrrndgrskld|Wuljagar erund Garskald]] takes on outsiders who can carry, track and keep quiet for its three weeks beyond the ridge.
+- **The elders' warning.** A Garskald elder wants someone in the hunting company who will turn it back at the first sign of the stories coming true, and who will be listened to when the leader will not.
 
 ## See Also {#see-also}
 

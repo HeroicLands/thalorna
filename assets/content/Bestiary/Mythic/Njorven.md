@@ -3,7 +3,7 @@ shortcode: njorven
 name: {full: Njorven, en: [The Sea Wraith]}
 type: being
 subType: creature
-description: "The Sea Wraith of the Nordlands—long ago overthrown by Thrunvald, slowly waking beneath the northern seas, venerated by a cult that means to see it free, and the thing the Ritual of Binding exists to seal away."
+description: "The Sea Wraith of the Nordlands—long ago overthrown by Thrunvald and bound beneath the northern seas, said by its cult and by the seers to be waking, venerated by a cult that means to see it free, and the thing the Ritual of Binding exists to seal away."
 tags: [mythic]
 data:
   packFolder: mythic
@@ -55,17 +55,21 @@ sohl:
 
 Njorven is not seen. What is seen is the weather.
 
-A coast under its attention gets storms out of season and out of shape: a flat calm that holds for a week while the glass falls, then a sea that rises without wind behind it. Nets come up empty, then come up full of things nobody can name. The old people on the strand stop going out and will not say why, and the ones who do go out come back changed in ways their families notice before they do.
+The coasts that say it is waking point to storms out of season and out of shape: a flat calm that holds for a week while the glass falls, then a sea that rises without wind behind it. Nets come up empty, then come up full of things nobody can name. The old people on the strand stop going out and will not say why, and the ones who do go out come back changed in ways their families notice before they do.
 
 Those who claim to have looked on it directly do not agree on much. A shape under the water larger than the hull above it. A drowned hall lit from within. A face in the trough of a wave that was gone at the crest. The cult's own tellings are the most confident and the least consistent. The skalds who gather them say that every telling disagrees with the last on everything but one thing, and that thing is the cold.
 
 # Dossier {#dossier}
 
-The Sea Wraith was overthrown long ago by [[lore-thrunvalddty|Thrunvald]] and put into a watery prison beneath the northern seas, and it has lain there since. It is not dead. [[lore-njordurritlbinding|The Ritual of Binding]] seals and does not kill, and the evidence that it has been worked before is that Njorven was already imprisoned when this age began, and is stirring out of that prison now.
+The Sea Wraith was overthrown long ago by [[lore-thrunvalddty|Thrunvald]] and put into a watery prison beneath the northern seas, and it has lain there since. It is not dead. [[lore-njordurritlbinding|The Ritual of Binding]] seals and does not kill, and the evidence that it has been worked before is that Njorven was already imprisoned when this age began, and its cult and the seers who follow Tvarninda say it is stirring out of that prison now.
 
 ## Presentation
 
-What the people of the [[place-nrdlndsrgn|Nordlands Region]] meet is the stirring, never the thing itself. Storms come in violently and out of season, old curses that had gone quiet wake up, and the influence seeps inland far enough that the troubles of the [[affiliation-kingdomlgn|Kingdom of Malagna]] can no longer be separated from it. [[being-grosdrnrgd|Tvarninda the Seid of Norgaad]] has had a vision of three threats to the north, and she calls this one the most urgent, because the other two, the kingdom's internal strife and the foreign fleets, grow worse in proportion to it.
+What the people of the [[place-nrdlndsrgn|Nordlands Region]] meet, in the cult's telling and the seers', is the stirring, never the thing itself. Storms come in violently and out of season, old curses that had gone quiet wake up, and those who read them as the Wraith's say its influence seeps inland far enough that the troubles of the [[affiliation-kingdomlgn|Kingdom of Malagna]] can no longer be separated from it. Others on the same coasts read the same storms differently. [[being-grosdrnrgd|Tvarninda the Seid of Norgaad]] has had a vision of three threats to the north, and she calls this one the most urgent, because the other two, the kingdom's internal strife and the foreign fleets, grow worse in proportion to it.
+
+:::secret
+Whether the Wraith is the cause of the sea going wrong is a campaign's choice and not canon. [[doc-seawronggm|The Sea Going Wrong (GM)]] gives the evidence and four readings, and the campaign the Seid of Norgaad leads uses this one.
+:::
 
 **Njorven is not a problem that can be hit.** Nothing engages it in melee. Its minions can be fought and the cult can be fought, and both will be. The thing itself is reached only through the rite.
 
@@ -75,11 +79,11 @@ The campaign material states this early and by design, and [[miscgear-sprsigrid|
 
 ## In the Land
 
-Njorven lies under the northern seas, off the coasts of the Nordlands, and the coasts that face it, [[place-malagna|Malagna]]'s above all, feel it first: the fishing grounds, the strands, the harbors where the longships winter. Its influence reaches inland along the fjords and into the halls.
+Njorven lies under the northern seas, off the coasts of the Nordlands, and its cult says the coasts that face it, [[place-malagna|Malagna]]'s above all, feel it first: the fishing grounds, the strands, the harbors where the longships winter. In the cult's telling its influence reaches inland along the fjords and into the halls.
 
 ## Key Behaviors
 
-It does not act as a creature acts. It wakes, slowly, and as it wakes the sea and the weather answer it, curses stir, and those who serve it grow bolder. Its cult works on its behalf on land.
+It does not act as a creature acts. In its cult's telling it wakes, slowly, and as it wakes the sea and the weather answer it, curses stir, and those who serve it grow bolder. Its cult works on its behalf on land.
 
 :::secret {title="Where it can be sealed"}
 The one place where it can be sealed is a specific hidden temple on the coast, which the rite requires and nowhere else will serve, and which the cult knows as well as anyone.
@@ -98,6 +102,8 @@ And what it buys is a reprieve of the same kind the last one bought. Everyone wh
 :::
 
 ## Signs
+
+The cult and the seers who read the Wraith's waking point to these; other readings of the same coast give them other causes.
 
 - Storms out of season and out of shape: a flat calm that holds for a week while the glass falls, then a sea that rises with no wind behind it.
 - Nets that come up empty, then full of things nobody can name.

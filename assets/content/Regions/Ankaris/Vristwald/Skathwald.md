@@ -22,6 +22,8 @@ Skathwald is the part of [[place-vrystwald|Vristwald]] where [[lore-grukarfolk|G
 
 Grukar parties come in small numbers and repeatedly. No ahk can command all the others into one campaign, and no [[lore-varokhiclt|Varokh]] victory can end the incursions. There is no trade, ransom or envoy to make the danger predictable. Villages hold fewer goods and spend more labor on watches and defenses; a traveler who follows a familiar river toward Grukar country cannot assume its next landing is still occupied.
 
+The Grukar are not the only hunters here. Packs of [[being-warg|wargs]], wolves of four hundred pounds that plan an ambush a day ahead and kill the archer first, range west out of Grukarholm along the Grukar war-trails, and the villages of the reach bring their stock inside the palisade at dusk, set two men on the gate and send nobody down a forest path alone in winter. The Grukar and the wargs give each other room, so a village that drives off one has the other still in its woods.
+
 The concentration gives this reach its character, but it grants no common command to the Varokh villages. Their elders may join only for a danger they cannot meet alone, and that command ends with the response.
 
 ## The Present {#present}

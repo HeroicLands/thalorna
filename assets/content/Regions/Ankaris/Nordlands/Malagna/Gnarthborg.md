@@ -35,7 +35,7 @@ About 565 a Hrafanvar shipwright killed a Grimvar boy in a Gnarthborg shipyard, 
 
 ## The Present {#present}
 
-Gnarthborg's wharves are busy with western trade. Élavendrian and Eilwìthan traders deal with its merchant households under standing arrangements, and the hersvaldar and harbor-reeves spend much of their time brokering toll disputes with foreign factors. In the yards the shipwrights keep their craft to themselves. King Hlurthann III holds his hall in the town and does not lean on the clans that work the yards, because a strike by shipwrights is the one pressure a levy cannot answer.
+Gnarthborg's wharves are busy with western trade. Élavendrian and Eilwìthan traders deal with its merchant households under standing arrangements, and the hersvaldar and harbor-reeves spend much of their time brokering toll disputes with foreign factors. In the yards the shipwrights keep their craft to themselves, and in winter they keep their yards against the [[being-frstwng|frostwings]], with fire-pots along the sheds, sailcloth over every hull on the slip and a watch on the roofs with arrows wrapped in tarred rag. The birds have come in off the sea earlier each winter for several years and stayed into the spring, and snow has fallen out of a clear sky over the yards weeks before it fell anywhere else on the coast. King Hlurthann III holds his hall in the town and does not lean on the clans that work the yards, because a strike by shipwrights is the one pressure a levy cannot answer.
 
 ## See Also {#see-also}
 

@@ -100,6 +100,10 @@ Two festivals mark the year. [Night of the Dead]{.name data-type="lore/gathering
 
 Five ordeals are held to win her favor, and every one of them works against the living. In the [Walk of the Dead]{.name data-type="lore/custom"} the faithful cross a battlefield with the help of an unholy relic, summoning, confronting and surviving the spirits of the courageous fallen who would otherwise go to [[place-valsal|Valsal]]. The ordeal turns their souls onto Nulthei instead, to wander aimless and unfulfilled among the unworthy until they fade to nothing. In the [Blood Oath]{.name data-type="lore/custom"} the participant pledges their soul to Nahild in a binding pact made in blood, in exchange for dark powers. The [Grave Descent]{.name data-type="lore/custom"} is a trial in which the faithful spend a night buried alive, relying only on their faith in Nahild to survive. In the [Bone Ritual]{.name data-type="lore/custom"} participants fashion weapons from the bones of the dead and use them successfully in combat. In the [Shadow Hunt]{.name data-type="lore/custom"} the faithful track and capture a living sacrifice under cover of darkness and offer it to Nahild at dawn.
 
+## The Converts
+
+The other nine faiths call the faith's teaching of rest a heresy, and in hard years it is a heresy with converts. The halls of the honored dead seat no one who died of sickness without distinction, and the coasts that lose men to the sea and the highland households below the blighted valley of [[place-haulonna|Thalmdal]] have more such dead than they had a generation ago. Their kin are the faith's new Offerers. Most of them want nothing of the goddess but the promise that the person they lost is resting, and they keep a hidden hov's secret for that promise alone. "The nine would have me say I am recruiting," a Gudi says. "I am not. Their own halls turned these people away, and I opened a door." The kingdoms' answer to a proscribed faith is the same as ever, and the people who would enforce it now have converts among their own neighbors.
+
 ## See Also {#see-also}
 
 [[affiliation-nalok|Nalok]]
