@@ -1,6 +1,6 @@
 ---
 shortcode: klhrdvntrs
-name: {full: Kalihara Adventures}
+name: {full: The Held Stone of Thilvari}
 type: scenario
 subType: adventure
 description: "A foreign hull lies off Thilvari waiting for a pilot who does not come, because the pilots' households have lost the held stone of the Thilvari Stone, and the party lands on Kalihara's eastern coast with the island's door in an uproar behind it."

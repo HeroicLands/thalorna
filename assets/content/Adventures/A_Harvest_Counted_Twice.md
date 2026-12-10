@@ -6,7 +6,7 @@ subType: adventure
 description: "The Metrissa of Bethua, pressed by the Council of Houses to sell the aqueduct grain to the Khelathi patron and by the Sacred College to keep it, wants a count that both pillars must accept, and hires strangers to make it before she chooses."
 tags: [gm]
 data:
-  parents: []
+  parents: [fldthrn]
   locations: [bethura, sehela]
   cast:
     - amithenakrvn
@@ -36,7 +36,7 @@ data:
     - genzetpalu
     - empireakhlth
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

@@ -11,7 +11,7 @@ data:
   cast: [orshkrnlkt, zhambelinake, bruzanazghig, shdwstlk]
   factions: [byzarianlg, blackflame, rvnswdbrgnds]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

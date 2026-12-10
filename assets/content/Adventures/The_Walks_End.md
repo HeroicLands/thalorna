@@ -10,7 +10,7 @@ data:
   locations: [veshvaan, itharisari, sulvaan]
   cast: [tharivoaithev, luarivaomaeth, reivanokoamn, avotharikoalu, luoritheiluak]
   factions: [tharivaan, silharicircle, kalihara]
-  follows: []
+  follows: [klhrdvntrs]
   party: {size: standard, archetypes: [cleric, scholar, mariner, commoner]}
   packFolder: adventureskalihara
 ---

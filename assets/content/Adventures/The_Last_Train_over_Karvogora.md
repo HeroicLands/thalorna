@@ -6,7 +6,7 @@ subType: adventure
 description: "The last wagon trains of a short harvest load at Tveskavesh for the passes of Karvogora, the Sevret Host's harvest pay has not come, and the riders at the upper pass have begun to collect their own toll."
 tags: [gm]
 data:
-  parents: []
+  parents: [hrvstpy]
   locations: [tvskvsh, frrygrnry, tvsknv, krvgr]
   cast:
     - svdnvlktch

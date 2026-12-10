@@ -11,7 +11,7 @@ data:
   cast: [neilwa, arvanir, merraddovvrn, edrintalvvl, orvandkthvl]
   factions: [saelvri, justbladeordr, dunavarsynod, kingdmdnvr, ardavon]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

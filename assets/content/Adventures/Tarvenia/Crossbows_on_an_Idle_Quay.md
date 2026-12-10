@@ -6,7 +6,7 @@ subType: adventure
 description: "A company from the High King's own valley waits on Valthari's idle quay for a ship the seamen's strike will not sail, and the forfeit on its contract is the day a Valthari house calls a note on the old king's house."
 tags: [gm]
 data:
-  parents: []
+  parents: [whlhrthbrns]
   locations: [valthari, charterhall, vlthrshpyrds]
   cast:
     - hiltherbetsu
@@ -22,7 +22,7 @@ data:
     - tavirdlvnr
   factions: [frctyvlthr, consejarath, kngdmstrth, kingdmtrvn, pozeras]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

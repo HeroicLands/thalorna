@@ -11,7 +11,7 @@ data:
   cast: [wenlornereeve, damut, mirlatssm]
   factions: [kngdmldrth, vrgldhld]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

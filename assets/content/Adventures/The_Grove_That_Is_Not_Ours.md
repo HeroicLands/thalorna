@@ -6,7 +6,7 @@ subType: adventure
 description: "A license-holder's cutters have felled an oak ring at the margin of Siralonke, a grove-elder swears it is a Council grove and the Wardens say it is Áelendan ground, and the Wardens act at the dark of the moon."
 tags: [gm]
 data:
-  parents: []
+  parents: [smmrpsttrln]
   locations: [liranel, lirve, cardeth, wrghthllw]
   cast:
     - auliranekard
@@ -20,7 +20,7 @@ data:
     - kelpanedhar
   factions: [groveconcl, alndnwrdns, kngdmlvndr, twncnclprtaln]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

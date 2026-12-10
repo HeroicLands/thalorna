@@ -91,7 +91,7 @@ The island's quarrels reach the city from inland. The Avoluthei, who hold the ro
 [[skill-valtarlng|Valtari]]
 : the harbor pidgin of the quay
 
-[[scenario-klhrdvntrs|Kalihara Adventures]]{.show}
+[[scenario-klhrdvntrs|The Held Stone of Thilvari]]{.show}
 : a scenario set here
 
 [[scenario-apprchshold|The Approaches Hold]]{.show}

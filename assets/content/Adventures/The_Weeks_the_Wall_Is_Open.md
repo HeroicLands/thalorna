@@ -2,7 +2,7 @@
 shortcode: wallopenwks
 name: {full: The Weeks the Wall Is Open}
 type: scenario
-subType: adventure
+subType: campaign
 description: "A campaign frame for one open season on the Southern Wall, when Shikhalaya's king seeks his son's acclamation, an Osket guide-mother wants a man dead before the thaw, and the priests' one fort stands half manned."
 tags: [gm]
 data:

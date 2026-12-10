@@ -11,7 +11,7 @@ data:
   cast: [chuqirithgt, trvshshrdr, hyena]
   factions: [garmglykhqtm, qeztu, empireakhlth, dunhartrbs, trbtvrzvd]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

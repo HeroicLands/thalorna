@@ -11,7 +11,7 @@ data:
   cast: [slmrgrdls]
   factions: [selmoros, ordoarcanis, kngdmprvnz]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

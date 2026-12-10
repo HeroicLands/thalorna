@@ -11,7 +11,7 @@ data:
   cast: [dumarsrfrs]
   factions: [ctysttshlns, athenikos, korinthea, kostaros2]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

@@ -66,7 +66,7 @@ The pilots are chosen from those the current-stones answer, and the failing has 
 [[place-telvaristone|The Thilvari Stone]]
 : the greatest of the current-stones, across the islet from the town
 
-[[scenario-klhrdvntrs|Kalihara Adventures]]{.show}
+[[scenario-klhrdvntrs|The Held Stone of Thilvari]]{.show}
 : a scenario set here
 
 [[scenario-apprchshold|The Approaches Hold]]{.show}

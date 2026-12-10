@@ -6,7 +6,7 @@ subType: adventure
 description: "Lowland lords climb to Lezkora with the terms of the crown copied fair in the Court of Pleas, and a clerk who copied them needs an old High King who has not left his rooms for a month to hear a quarrel that is really a warning."
 tags: [gm]
 data:
-  parents: []
+  parents: [whlhrthbrns]
   locations: [lezkora, lezkorahall, ardalis]
   cast:
     - ularrekgarr
@@ -23,7 +23,7 @@ data:
     - jolrenlvnr
   factions: [kingdmtrvn, kngdmstrth, kingdmlnrk, ordrsldwrd, sacredforge]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

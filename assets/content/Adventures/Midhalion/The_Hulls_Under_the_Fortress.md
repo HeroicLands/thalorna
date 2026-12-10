@@ -6,12 +6,12 @@ subType: adventure
 description: "Two galleys built at the empire's war-port now row in the Corsair League's convoys under the Strait Fortress, the admiral who wants war with Taruzel does not know it, and the shipping houses of Salkalon would pay to be the ones who tell the Senate."
 tags: [gm]
 data:
-  parents: []
+  parents: [mnthbfrrvw, qrtrdyoldrgn]
   locations: [salkhalon, castamar, mercavia, kurzalora, straitfortress, yamuzel2]
   cast: [dlzrtndn, brshrskn, tharkasgurim, yalzemakaldr]
   factions: [provincvld, vylrnmltry, corsairleg, tanaduni, rusakuni, cnfdrtntrzlnstts]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

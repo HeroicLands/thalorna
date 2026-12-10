@@ -4,14 +4,14 @@ name: {full: The Bandits of Keravel Vale}
 type: scenario
 subType: adventure
 description: "The new lord of Belsaren hires the party to break the outlaws who strike his roads, in a village whose Tanevar majority feeds them and will not talk until the outlaws bring the fighting into its square."
-tags: [blood-and-ashes-in-ceravel-vale, gm]
+tags: [blood-and-ashes-in-keravel-vale, gm]
 data:
   parents: [bldshscrvlvl]
   locations: [belsaren]
   cast: [tarlasplnvr, diravekldrm, sateretrvl, revotakrms, branwldrgr, dornsyndlr, jarvelplnvr]
   factions: [kngdmprvnz, slntlncmpny, blackflame]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: bloodandashesinceravelvale
 ---
 
@@ -19,7 +19,7 @@ data:
 
 The outlaws of [[place-ceravelvale|Keravel Vale]] have harried its roads for years, and this year they strike as one band, under a leader who knows where the escorts are thinnest. They strike hardest at [[place-belsaren|Belsaren]], whose new lord, [[being-tarlasplnvr|Tarlas al Pélanvri na Belsaren]], must end the raids before the Marshal at [[place-caerceravel|Torvila Keravel]] decides another man would end them sooner. Tarlas has hired [[affiliation-slntlncmpny|the Silent Talon]] by the month, and the Talon has not found the band. He sends for the party.
 
-The party arrives in a village divided against itself. Its Tanevar majority remembers the house Tarlas replaced and feeds the outlaws; its Provénzian minority stays loyal to the lord. The party must find the band in woods it knows better than anyone, and it will learn that the band's captain is the heir of the lords Belsaren lost. The adventure ends when the village gives up the outlaws' cave. The assault on the cave is [[scenario-caveoutlin|Cave Outline]].
+The party arrives in a village divided against itself. Its Tanevar majority remembers the house Tarlas replaced and feeds the outlaws; its Provénzian minority stays loyal to the lord. The party must find the band in woods it knows better than anyone, and it will learn that the band's captain is the heir of the lords Belsaren lost. The adventure ends when the village gives up the outlaws' cave. The assault on the cave is [[scenario-caveoutlin|The Cave Below the Ridge]].
 
 ## What Is Really Happening {#what-is-really-happening}
 
@@ -163,7 +163,7 @@ The raids go on through the summer, and the Talon fails in the autumn. Tarlas ha
 
 ## Aftermath {#aftermath}
 
-The party knows where the cave is, and the village knows the party gave it up. The Tanevar families who fed Dirave feel betrayed by him and frightened of Tarlas. Some of the younger ones keep feeding the band, more angrily than before. Revota's families call for the lord's peace, and the lord means to make an example. The party carries a flame emblem it cannot explain, and the knowledge that the man it is hunting was once Belsaren's lord. The next step is the cave ([[scenario-caveoutlin|Cave Outline]]).
+The party knows where the cave is, and the village knows the party gave it up. The Tanevar families who fed Dirave feel betrayed by him and frightened of Tarlas. Some of the younger ones keep feeding the band, more angrily than before. Revota's families call for the lord's peace, and the lord means to make an example. The party carries a flame emblem it cannot explain, and the knowledge that the man it is hunting was once Belsaren's lord. The next step is the cave ([[scenario-caveoutlin|The Cave Below the Ridge]]).
 
 ### Rumors in Belsaren
 
@@ -209,7 +209,7 @@ A captured outlaw, questioned, may give any of these.
 [[place-belsaren|Belsaren]]
 : the village and its two lords
 
-[[scenario-caveoutlin|Cave Outline]]
+[[scenario-caveoutlin|The Cave Below the Ridge]]
 : the assault on the outlaws' cave
 
 [[scenario-bldshscrvlvl|Blood and Ashes in Keravel Vale]]

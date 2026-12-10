@@ -6,7 +6,7 @@ subType: adventure
 description: "Beneath a desert cliff a dry well answers any question for a price paid in blood, and someone in the city has been listening."
 tags: [gm]
 data:
-  parents: []
+  parents: [sprngbfrbnnr]
   locations: [peldenderal, oasishirvn]
   cast: [nurmelul, qeshumor, yelune]
   factions: []

@@ -6,7 +6,7 @@ subType: adventure
 description: "The heir to the crown means to ride to Ésalosa and ask the Wardens for leave to walk the Silver Forests, his friends at the University mean to bring back a living cutting from the Waking Stand, and the queen cannot ask anyone to stop either."
 tags: [gm]
 data:
-  parents: []
+  parents: [smmrpsttrln]
   locations: [beravel, eshalshldg, silvrfrsts, wkngstnd]
   cast:
     - aurenthekir
@@ -22,7 +22,7 @@ data:
     - lumredamoghor
   factions: [kngdmlvndr, hsekirethel, alndnwrdns, ordoarcanis, univperavel, aelndntrbs]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

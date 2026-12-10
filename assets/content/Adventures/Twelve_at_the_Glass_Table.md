@@ -6,7 +6,7 @@ subType: adventure
 description: "In a palace of fused glass that has not weathered in nearly a hundred years, twelve unaging hosts set a table for every guest and cannot turn one away."
 tags: [gm]
 data:
-  parents: []
+  parents: [sprngbfrbnnr]
   locations: [relvanninel, ashkarad]
   cast: [garmelul, yelhule, karvemai, bamdenai, hulena, reluma, nimeshayashk]
   factions: []

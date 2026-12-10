@@ -6,7 +6,7 @@ subType: adventure
 description: "A rider of the Khorad Host and the Soqritur's river-warden reach the river village of Semukarov on the same day, each to collect, while a killing over nets waits to be judged under two laws and the tribe's leader looks for a stranger to carry her terms across the frontier."
 tags: [gm]
 data:
-  parents: []
+  parents: [hrvstpy]
   locations: [smkrv, krdshv]
   cast: [byknsmkrv, blknkldv, grnrrdr, rdrsvrthst, vrnshsqrtr, khlvnsqrtr, grvnlrvch, sqrtlnsqrtr]
   factions: [sqrtrtrb, hstkhrd, vrkrtrb, prncdmzhtvsh]

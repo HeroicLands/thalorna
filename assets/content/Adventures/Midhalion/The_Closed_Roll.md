@@ -6,7 +6,7 @@ subType: adventure
 description: "The head of Besikar's oldest bank floats council seats that pass from a head to an heir, and the party carrying her sealed letters to the other houses learns why she also wants the treasury audited, and what the audit would find."
 tags: [gm]
 data:
-  parents: []
+  parents: [mnthbfrrvw]
   locations: [besikar2, grandcnclhall, khamisar, sazumun2, qudumel2]
   cast: [trmnqzkn, yshdyjkdn, dnshkmn, llmnblnn, ashurazhitus, dlzrtndn, brshrskn]
   factions:
@@ -21,7 +21,7 @@ data:
     - auricompct
     - mrchntryvl
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

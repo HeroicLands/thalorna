@@ -11,7 +11,7 @@ data:
   cast: [cardnchrns, slmrgrdls]
   factions: [zunelas, theoldway, firstgods, ordoarcanis]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

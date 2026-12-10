@@ -4,14 +4,14 @@ name: {full: Maul of Gashang}
 type: scenario
 subType: adventure
 description: "The cave shrine in the Blood Hills where the Black Flame's zealots hid the Ashlord Hazarak's spiked maul behind a blood gate, fire pits, a trapped altar and a bound guardian, and the choice of what to do with it."
-tags: [blood-and-ashes-in-ceravel-vale, gm]
+tags: [blood-and-ashes-in-keravel-vale, gm]
 data:
   parents: [bldshscrvlvl]
   locations: [bloodhills]
   cast: [darisenlrn, kilanilvrl, jarvelplnvr, kaldinlnvl]
   factions: [blackflame, sacredforge, selmoros, kngdmprvnz]
   follows: [firsbldhls]
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: bloodandashesinceravelvale
 ---
 

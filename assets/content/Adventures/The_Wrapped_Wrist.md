@@ -2,7 +2,7 @@
 shortcode: wrappedwrist
 name: {full: The Wrapped Wrist}
 type: scenario
-subType: adventure
+subType: campaign
 description: "A campaign frame for those who hide a station in Vedyara and those sent after them, from an Outcaste courier walking south to the sea with a mine's figures in her head to a runaway weaver hidden in a bale."
 tags: [gm]
 data:

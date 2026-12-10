@@ -6,12 +6,12 @@ subType: adventure
 description: "The Dúnavarre embassy comes over the Scholars' Door with weather shutting the col behind it, and at the way-station of Kwisen the registrar's daughter opens a fresh page for a party with no caste to answer with and will not let it go down the valley until the register can hold an account of it."
 tags: [gm]
 data:
-  parents: []
+  parents: [doornvrexst]
   locations: [jnanadvar, kwisen, tantsouregin]
   cast: [kwisenregdtr, vrndzlbrn, kwisenescrt, arancelavren, toradhtaravren, loristaravel]
   factions: [kingdmdnvr, dunavarsynod, tantsouempr, mwonouprv, hvarnguides, vylarinmpr]
   follows: [embsydnvrtantsou]
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

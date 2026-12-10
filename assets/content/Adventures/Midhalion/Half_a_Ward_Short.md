@@ -6,12 +6,12 @@ subType: adventure
 description: "The Spire Circle's pay-hall pays half a ward short and shuts its doors at noon, the rent falls due on Nerval tomorrow, and the silver that would quiet the queue is three days away and cannot be named."
 tags: [gm]
 data:
-  parents: []
+  parents: [qrtrdyoldrgn]
   locations: [warrensorz, platandstr, arvon, wharvesorz, rathaunamelvar, heightsorz]
   cast: [sthmrrdln, mrznszlmrs, rzmsplthn, drvnsrlln, mthszrtml, kholsamelint, trzmsbrkrts]
   factions: [citywatchorz, tarmex, imperialoffices, zargoi, blackflame, seldan, imprlscrblgld]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

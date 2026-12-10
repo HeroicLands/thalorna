@@ -20,7 +20,7 @@ data:
     - porenadhrl
   factions: [beaconfamlys, clgwoodsng, bardicolgs, groveconcl]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

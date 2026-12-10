@@ -11,7 +11,7 @@ data:
   cast: [nanwithkrake, haldrekvane, rootedchief, damut, cat, nnfrdswrrr, nnfrdsshmn]
   factions: [selmoros, kngdmldrth]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

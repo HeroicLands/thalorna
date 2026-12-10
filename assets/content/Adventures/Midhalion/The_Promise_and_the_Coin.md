@@ -6,7 +6,7 @@ subType: adventure
 description: "The Imperial Guard's watch-captains weigh the expected man's unpaid promise of a donative against the soldier's coin, and a party hired by one claimant learns where every claimant's silver comes from."
 tags: [gm]
 data:
-  parents: []
+  parents: [qrtrdyoldrgn]
   locations: [thaurzurgalis, arvon, palvar, heightsorz, wharvesorz, antel, selvin, mercavia]
   cast:
     - klvnsmrdvns
@@ -28,7 +28,7 @@ data:
     - blackflame
     - hlykngdmnrtm
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

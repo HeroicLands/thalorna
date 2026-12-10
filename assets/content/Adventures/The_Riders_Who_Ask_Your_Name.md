@@ -11,7 +11,7 @@ data:
   cast: [mlkhr, trvshshrdr]
   factions: [dunhartrbs]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

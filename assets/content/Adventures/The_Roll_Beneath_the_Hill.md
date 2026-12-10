@@ -11,7 +11,7 @@ data:
   cast: [solkimoslsr, thelvarnkpt, brakshrlns, lmnshd, ylthklmrth, malianardh, haliranrdh]
   factions: [vylrnmltry, vylarinmpr, bardicolgs, ordoarcanis]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

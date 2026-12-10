@@ -6,12 +6,12 @@ subType: adventure
 description: "An Order party camped below the Held Hour means to lower a man on a rope while the Wardens change watch, and the man already on the floor of the bowl has been waiting a month for a rope that moves."
 tags: [gm]
 data:
-  parents: []
+  parents: [smmrpsttrln]
   locations: [hldhr, drenavrspn]
   cast: [hetharpelth, taldorlidre, marennedhar, orpethward, ermintarve, shrdbk, belrktrvnl]
   factions: [alndnwrdns, ordoarcanis, univperavel, kngdmlvndr]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

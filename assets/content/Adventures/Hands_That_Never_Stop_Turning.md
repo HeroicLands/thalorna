@@ -11,7 +11,7 @@ data:
   cast: [cnstrctr, damut, tereb, portsalvager, siniluwala]
   factions: [luwalatribe]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

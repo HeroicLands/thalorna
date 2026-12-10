@@ -6,7 +6,7 @@ subType: adventure
 description: "Zenjai Tsuiwo will put his 1,500 spears behind whichever bloc fills the granaries of the north before the first snow, and the Strait and the loyalists have each promised rice that a party hired to carry or count it may find is not there."
 tags: [gm]
 data:
-  parents: []
+  parents: [vcntbld]
   locations: [buiwu, zenjai, hawu, yanwu]
   cast:
     - zenjaitsuiwo
@@ -19,7 +19,7 @@ data:
     - tsaihwosldr
   factions: [zenjaidmn, shuiwojaidmn, hojujaidmn, jenchaiempr]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

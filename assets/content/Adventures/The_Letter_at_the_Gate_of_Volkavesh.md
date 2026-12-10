@@ -6,7 +6,7 @@ subType: adventure
 description: "A Khazrin caravan reaches the toll gate of Volkavesh with a letter under the seal of the prince of Brelavesh excusing its toll, the toll-keeper cannot tell a true seal from a false one, and the Tarvál Host's ataman must either honor the prince's seal or refuse it."
 tags: [gm]
 data:
-  parents: []
+  parents: [hrvstpy]
   locations: [vlkvsh, brlvsh]
   cast: [dvshtrvgrch, vlkrkdgrch, mlgryrgrch, trvkmvrnch, drbshsvghr, lrvkdmvch]
   factions: [hsttrvl, prncdmbrlvsh]

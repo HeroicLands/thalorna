@@ -6,7 +6,7 @@ subType: adventure
 description: "Rinjai Hoja keeps a Tantsou prefect as a guest in his red hall, and the court wants the man returned, Shuiwojai Henzo wants him ransomed and a war junk lies off the coves, while Hoja holds the one oath and the one prisoner he cannot give to both."
 tags: [gm]
 data:
-  parents: []
+  parents: [vcntbld]
   locations: [lengwou, rinwu, rinjai, easternstrt]
   cast:
     - hojarinjai
@@ -23,7 +23,7 @@ data:
     - tsaihwosldr
   factions: [rinjaidmn, shuiwojaidmn, jenchaiempr, tantsouempr]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

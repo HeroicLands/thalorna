@@ -6,7 +6,7 @@ subType: adventure
 description: "The Marches clans' tribute to Bethua is late, a Dorumbe clan says Bethuan riders have already seized its share, the frontier posts say no patrol crossed, and the elders' circle at Dorumbe Camp is close to calling the tribute paid."
 tags: [gm]
 data:
-  parents: []
+  parents: [fldthrn]
   locations: [sehela, dorumbecamp, thumbelcamp, longwells, marchesroad, khuqetzalu]
   cast:
     - mbareloddrmb
@@ -32,7 +32,7 @@ data:
     - spearsisterhood
     - courtveil
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

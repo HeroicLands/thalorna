@@ -19,7 +19,7 @@ data:
   cast: [umrtdrtn, svnshvrdzn, drtpjdvtn, prtmjkydr, devanurvasa]
   factions: [bhumipal, dunhartrbs, svapnasarisameja, kngdmmrdd, mrchntclctvvdyr]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

@@ -6,7 +6,7 @@ subType: adventure
 description: Three lost hulls, a disputed pilot roster and an approaching census bring strangers before the Sea-Law Hall.
 tags: [gm]
 data:
-  parents: []
+  parents: [sprngsttng]
   locations: [sealawhall, calypsacity, oldmole, lantrnklps, kalipsarun]
   cast:
     - hrundthrsk
@@ -22,7 +22,7 @@ data:
     - tvilgrlthr
   factions: [captnscncl, hsenorodari, hsetvarnidrok, hsethraskumak, bondsyndcts, calypsa]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

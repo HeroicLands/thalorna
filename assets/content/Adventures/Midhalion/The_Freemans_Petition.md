@@ -6,12 +6,12 @@ subType: adventure
 description: "An outlaw captain asks a party of freemen to carry the war's unpaid promise of prize money and the receipts for the cargoes the Hitusuni still hold into the Grand Council Hall at Besikar, and three powers learn of the choice before the party reaches the city."
 tags: [gm]
 data:
-  parents: []
+  parents: [mnthbfrrvw]
   locations: [pashinar, besikar2, grandcnclhall, sazumun2]
   cast: [nzzntrshn, ashurazhitus, zlmrzzn, dnshkmn, llmnblnn, trmnqzkn, pzrshilmmn]
   factions: [freecaptains, hitusuni, auricompct, grandcouncil, qizikuni, balinuni, unchained]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

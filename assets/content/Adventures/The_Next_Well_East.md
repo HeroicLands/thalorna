@@ -11,7 +11,7 @@ data:
   cast: [khandoruhsmb, tradefactor, housecarter, hiredmarchr, jcklieutent, houslessftr]
   factions: [hasembetribe, jcklsthmrchs, frcmpnssthmrchs, bthntrdhss]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

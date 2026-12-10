@@ -41,7 +41,7 @@ The quarrel between the two lords serves a third. Kilan Ilovrel wants Belsaren's
 ## Hooks {#hooks}
 
 - **The pressing matter.** Tarlas hires a party of strangers to find the outlaws his village will not give up ([[scenario-bndtscrvlvl|The Bandits of Keravel Vale]]{.show}).
-- **The cave below the ridge.** The village gives up the outlaws' cave, and the deposed heir makes his stand there ([[scenario-caveoutlin|Cave Outline]]{.show}).
+- **The cave below the ridge.** The village gives up the outlaws' cave, and the deposed heir makes his stand there ([[scenario-caveoutlin|The Cave Below the Ridge]]{.show}).
 - **The clerk.** A clerk who drew the treason charge against the old lords lives in the village, and a party looking into the charge may need what he remembers ([[scenario-webdeceit|The Web of Deceit]]{.show}).
 - **The road east.** Belsaren's road is the way into the Blood Hills ([[scenario-firsbldhls|The Fires of the Blood Hills]]{.show}).
 
@@ -59,7 +59,7 @@ The quarrel between the two lords serves a third. Kilan Ilovrel wants Belsaren's
 [[place-ilovren|Ilovren]]
 : the neighboring lordship whose lord wants it
 
-[[scenario-caveoutlin|Cave Outline]]{.show}
+[[scenario-caveoutlin|The Cave Below the Ridge]]{.show}
 : a scenario set here
 
 [[scenario-firsbldhls|The Fires of the Blood Hills]]{.show}

@@ -1,17 +1,17 @@
 ---
 shortcode: caveoutlin
-name: {full: Cave Outline}
+name: {full: The Cave Below the Ridge}
 type: scenario
 subType: adventure
 description: "The assault on the outlaws' cave below the ridge south of Belsaren, where the deposed heir Dirave al Kaldremis makes his stand and the party finds flame emblems and a letter that point past him."
-tags: [blood-and-ashes-in-ceravel-vale, gm]
+tags: [blood-and-ashes-in-keravel-vale, gm]
 data:
   parents: [bldshscrvlvl]
   locations: [belsaren]
   cast: [diravekldrm, tarlasplnvr, sateretrvl, darisenlrn]
   factions: [kngdmprvnz, blackflame]
   follows: [bndtscrvlvl]
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: bloodandashesinceravelvale
 ---
 

@@ -6,12 +6,12 @@ subType: adventure
 description: Water-carts wait outside a locked village spring-house, while the shore asks who owns the water and the city asks who has authority to refuse it.
 tags: [gm]
 data:
-  parents: []
+  parents: [sprngsttng]
   locations: [calypsashore, calypsacity]
   cast: [hvurnvrthm, brildmdvrn, thruldsklf, krildtvlgr, hrundthrsk]
   factions: [calypsa, captnscncl]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

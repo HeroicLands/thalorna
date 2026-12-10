@@ -6,7 +6,7 @@ subType: adventure
 description: "The Overseer of the Granaries finds the capital crediting the smallest selat on the upper river with barge-loads of grain it never sent, and hires a party to follow the grain back to wherever it came from before he signs the year's reckoning."
 tags: [gm]
 data:
-  parents: []
+  parents: [fldthrn]
   locations: [anlaghzetun, yathlemet, galezkara, garanlaghet]
   cast:
     - zinurilsltr
@@ -28,7 +28,7 @@ data:
     - genzetpalu
     - empireakhlth
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

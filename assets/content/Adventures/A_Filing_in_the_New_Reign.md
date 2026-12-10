@@ -6,7 +6,7 @@ subType: adventure
 description: "The Dúnavarre embassy waits in its compound at Zhowen to file the papers that bring it before the Speaker, two clerks of the chancellery come to its gate for them, each for a different hall, and the roll for the next hearing closes at sunset on the fourth day."
 tags: [gm]
 data:
-  parents: []
+  parents: [doornvrexst]
   locations: [zhowen, tantsouregin]
   cast:
     - arancelavren
@@ -26,7 +26,7 @@ data:
     - kwozhengprv
     - vylarinmpr
   follows: [pgrgstrhld]
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

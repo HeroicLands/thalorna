@@ -54,7 +54,7 @@ data:
     - jbzrtrb
     - ksrrtrb
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

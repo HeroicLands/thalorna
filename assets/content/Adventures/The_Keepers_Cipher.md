@@ -6,7 +6,7 @@ subType: adventure
 description: "A copyist in the book quarter of Péravel holds a page of a cipher he cannot read, a grove-elder holds a petition the Proctor will not admit, and the woman who knows where every object in the University's collections was cut holds both answers."
 tags: [gm]
 data:
-  parents: []
+  parents: [smmrpsttrln]
   locations: [beravel, ellive]
   cast:
     - ulwendareth
@@ -27,7 +27,7 @@ data:
     - alndnwrdns
     - kngdmlvndr
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

@@ -11,7 +11,7 @@ data:
   cast: [kenrikbrandley, aldmundhardwik, wilriksunder, hangman, mule, pony]
   factions: [kngdmldrth, dunavarsynod]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

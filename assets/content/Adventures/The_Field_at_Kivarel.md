@@ -11,7 +11,7 @@ data:
   cast: [trlmzdms, selvarezrvl, plvzornts, lvnslkms, avaarlzlvrn]
   factions: [brnyzrvln, erldmhrvrn, selmoros, sacredforge, brnngbrnd]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

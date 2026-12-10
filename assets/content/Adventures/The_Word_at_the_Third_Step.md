@@ -11,7 +11,7 @@ data:
   cast: [trvshshrdr, viper]
   factions: [dunhartrbs, trbtvrzvd]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

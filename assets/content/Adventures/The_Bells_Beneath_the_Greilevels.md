@@ -11,7 +11,7 @@ data:
   cast: [aldgarwraymon, mildithbarnley, godrikstonibi, keeperleofwald, damut, tereb]
   factions: [selmoros, lusinia, kngdmldrth]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

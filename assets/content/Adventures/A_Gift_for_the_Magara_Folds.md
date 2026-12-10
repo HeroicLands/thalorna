@@ -6,7 +6,7 @@ subType: adventure
 description: "A Khelathi envoy whom the King cannot answer while the Oracle is silent rides on from Zarhanis to the Magara folds to name a price for their horsemen, and the King, the Captain of the Host and the Magara chieftain each want someone at the fire when he names it."
 tags: [gm]
 data:
-  parents: []
+  parents: [fldthrn]
   locations: [zarhanis, vuthraka, magaravlg]
   cast:
     - takorozanethar
@@ -21,7 +21,7 @@ data:
     - sldroffire
   factions: [okharis, nkaruthar, magaratrb, empireakhlth]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

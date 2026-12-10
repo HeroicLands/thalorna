@@ -6,12 +6,12 @@ subType: adventure
 description: "An Order scholar waits on the ridge above the Singing Tarn for a still night, with a clerk who writes music and wax for his guards' ears, while below him a mother sits at the shore for a son the Wardens say is not dead."
 tags: [gm]
 data:
-  parents: []
+  parents: [smmrpsttrln]
   locations: [sngngtrn, drenavrspn, eshalshldg]
   cast: [shrdbk, palvenorsel, lisraventha, aldrethtirin, rupenamother, belrktrvnl]
   factions: [alndnwrdns, ordoarcanis, univperavel]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

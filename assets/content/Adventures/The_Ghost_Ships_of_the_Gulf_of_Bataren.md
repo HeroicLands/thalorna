@@ -11,7 +11,7 @@ data:
   cast: [trdmarnts, kiramailthor, jaltezamlvt]
   factions: [kngdmprvnz, kngdmlvndr, crownships]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

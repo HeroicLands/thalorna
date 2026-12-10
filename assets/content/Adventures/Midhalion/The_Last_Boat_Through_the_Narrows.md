@@ -6,7 +6,7 @@ subType: adventure
 description: "In the last days before Taruzel's Fleet Review the veterans plow the plots they were promised, crates of the empire's crossbows lie under a cooper's floor, a League galley waits off the cape, and the man every side wants at the head of the rising answers nobody."
 tags: [gm]
 data:
-  parents: []
+  parents: [mnthbfrrvw]
   locations: [yamuzel2, khamisar, straitfortress, taruzelrgn]
   cast: [rzznpddn, zlmrzzn, nzzntrshn, zbzmjkdn, dlzrtndn, ashurazhitus]
   factions:
@@ -21,7 +21,7 @@ data:
     - thetamzir
     - vylarinmpr
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

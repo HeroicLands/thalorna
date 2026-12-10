@@ -6,7 +6,7 @@ subType: adventure
 description: "The lowland prince's keeper wants the monastic barn at Dobravesh counted before a short harvest, the monk who holds its keys wants a witness who writes down only what is shown, and a hungry village reaches the guest barn in the same week."
 tags: [gm]
 data:
-  parents: []
+  parents: [hrvstpy]
   locations: [dbrvsh]
   cast: [lrvshvldgrch, dbrndvkv, dvkrdvdch, sdrntvskvch]
   factions: [grnrymnstrs, prncdmzhtvsh]

@@ -11,7 +11,7 @@ data:
   cast: [zdmdrvs, orntstrs, velzoreaitv]
   factions: [kngdmprvnz, aelndntrbs, ordoarcanis, councilpeers]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

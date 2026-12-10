@@ -11,7 +11,7 @@ data:
   cast: [ghzrnmzhn, aravdnstrgz, deyenashamay, mazinanshirz]
   factions: [kngdmmrdd, ahurdaen, cnclprinces]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

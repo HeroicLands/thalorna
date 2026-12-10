@@ -11,7 +11,7 @@ data:
   cast: [chalzimechol, lrrmtlms, jaltezamlvt, ureleralwn, gredalekalv]
   factions: [kngdmprvnz, councilpeers, crownships]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

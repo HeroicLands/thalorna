@@ -11,7 +11,7 @@ data:
   cast: [vlrtlts, talvenekmrl, arislkrsvr, dilmaravlch]
   factions: [kngdmprvnz, wntrassize, kingdmtrvn]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

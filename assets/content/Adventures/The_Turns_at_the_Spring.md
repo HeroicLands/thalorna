@@ -25,7 +25,7 @@ data:
     - younglinrep
   factions: [ekunda, lobwezi, ruwozi, kolembozi, greatlubemo, nylbtrblntn, sengala]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

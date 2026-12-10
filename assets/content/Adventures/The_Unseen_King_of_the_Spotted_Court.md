@@ -11,7 +11,7 @@ data:
   cast: [lpdkngldr, leopard, dagbekpalula, ndokokpalula, spottedguard, liholabearer, ngotolahoney]
   factions: [kpalulatribe, liholatribe, ngotolatribe, sengala]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

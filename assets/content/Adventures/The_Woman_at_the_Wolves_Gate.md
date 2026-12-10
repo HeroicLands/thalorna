@@ -20,7 +20,7 @@ data:
     - mrchgrsnsldr
   factions: [irnwlvscmpny, byzarianlg, vllgcnclvrdn, cnclkstrsh]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

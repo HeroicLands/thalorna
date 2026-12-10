@@ -11,7 +11,7 @@ data:
   cast: [ashwarden, damut, tereb]
   factions: [kpalulatribe]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

@@ -6,7 +6,7 @@ subType: adventure
 description: "A village under Sedrovod Fort has raised the ransom for the man a war-band took from its watch, and at the ford of Yaravesh the war-band's go-between asks a warden's price for him."
 tags: [gm]
 data:
-  parents: []
+  parents: [hrvstpy]
   locations: [sdrvdfrt, brvvsh]
   cast:
     - tshvnsvdch

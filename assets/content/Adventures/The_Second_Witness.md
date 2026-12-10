@@ -6,7 +6,7 @@ subType: adventure
 description: "A student of the College of Ethics finds an old dialogue in the Library of Thirenae that draws the figure of the Six Ways as a figure of duties, the codex vanishes the night before the find can be witnessed, and in seven days the Epistémion's common assembly hears the loss and the Order's petition to close the library's presses of arcane theory."
 tags: [gm]
 data:
-  parents: []
+  parents: [ssnhrldsltr]
   locations: [thyrenae2, thyrnelbrry]
   cast:
     - cllgethstdnt
@@ -22,8 +22,8 @@ data:
     - amitharabish
     - anevirtbrs
   factions: [panepistmm, cllgofethcs, ordoarcanis, slvrvlacdmy, velvethand, thyrenae]
-  follows: []
-  party: {size: null, archetypes: []}
+  follows: [gmssnsnctry]
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

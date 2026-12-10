@@ -6,7 +6,7 @@ subType: adventure
 description: "Each night a settlement bars its gate against a knocking that speaks in a dead champion's words, and the few who answered it are gone."
 tags: [gm]
 data:
-  parents: []
+  parents: [sprngbfrbnnr]
   locations: [velkunvartun, vahurdash]
   cast: [khorsadvahur, hagele, murelul, dulmenul, gntcmlsp, damut]
   factions: []

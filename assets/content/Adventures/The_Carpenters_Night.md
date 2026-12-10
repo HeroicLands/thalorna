@@ -6,7 +6,7 @@ subType: adventure
 description: "An Order fellow at Liranel hires guards to take one of the made things out of the Wrought Hollow with nets and a cart, and a woodcutter's lost axe turns out to be the one thing the made things come back for."
 tags: [gm]
 data:
-  parents: []
+  parents: [smmrpsttrln]
   locations: [liranel, wrghthllw, lirve]
   cast:
     - blinkfox
@@ -20,7 +20,7 @@ data:
     - lenirasrdln
   factions: [alndnwrdns, ordoarcanis, neumenos, sekran, kngdmlvndr]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

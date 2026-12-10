@@ -6,7 +6,7 @@ subType: adventure
 description: "On the eve of the crest the Gar-Au asks a party from outside the bureaus to stand at the Measure through the night, and before dawn the old Reader of the Measure is too sick to go down the stair."
 tags: [gm]
 data:
-  parents: []
+  parents: [fldthrn]
   locations: [themeasure, qeltge, greattempluqaa, bridgecomingfrth, yathtelgu, galezkara]
   cast:
     - garaumeqesxv
@@ -21,7 +21,7 @@ data:
     - royalguardkh
   factions: [empireakhlth, uqaa, zumeku, gezeelanlaghu, capitalselat]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

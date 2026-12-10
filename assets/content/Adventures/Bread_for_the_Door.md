@@ -6,12 +6,12 @@ subType: adventure
 description: "An Order scholar hires guards on the Lísere coast to keep a lone Warden from the mound for a fortnight of dark nights, while the thing that killed her partner at midwinter hunts the forest edge behind the beacon village that feeds her."
 tags: [gm]
 data:
-  parents: []
+  parents: [smmrpsttrln]
   locations: [harnasel, fndr, lisere]
   cast: [mrlrkr, ilsevandsrdl, keldiradhar, solmerekalme, dorlenkirs, thrnkbldtscbr, belrktrvnl]
   factions: [alndnwrdns, ordoarcanis, beaconfamlys, kngdmlvndr]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

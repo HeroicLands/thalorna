@@ -6,12 +6,12 @@ subType: adventure
 description: "A tunnel-well in Bethua's dry southern interior has failed and the village below it is watching its barley brown, and the Izet-Mu hires strangers to learn whether the collapse was an accident before she sends a gang down."
 tags: [gm]
 data:
-  parents: []
+  parents: [fldthrn]
   locations: [bethuargn, soredia]
   cast: [izetmu, levywoman, tradefactor, diggerwife]
   factions: [mtrrchybth, orderwaters, sacredcollege, councilhouses, bthntrdhss]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

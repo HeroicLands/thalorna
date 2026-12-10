@@ -6,7 +6,7 @@ subType: adventure
 description: "Grave-robbers have dug into a sacked palace's tomb in a dry wash, and figures in cracked gold masks now stand at the edge of every campfire."
 tags: [gm]
 data:
-  parents: []
+  parents: [sprngbfrbnnr]
   locations: [relvanvesul, zargandur]
   cast: [hosikqenod, danilul, roqeshor, nushirnrsf, gureshayzarg, damut]
   factions: []

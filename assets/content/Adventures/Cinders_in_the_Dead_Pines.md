@@ -11,7 +11,7 @@ data:
   cast: [geroltsarne, tamsenorlik, damut]
   factions: [blackflame, sacredforge, selmoros, repblcndrth]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

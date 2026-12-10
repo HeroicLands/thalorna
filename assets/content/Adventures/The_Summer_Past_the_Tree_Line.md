@@ -49,7 +49,7 @@ data:
     - groveconcl
     - bardicolgs
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 
@@ -82,7 +82,7 @@ The stake is the crown's ceiling. Élavendren legitimacy runs through the old bl
 ## The Arcs
 
 1. **The thaw: the coast and the Spine.** The Fen Door needs hands before the relief comes down ([[scenario-brdfrthdr|Bread for the Door]]), and the Order's camps below the Held Hour and above the Singing Tarn go to work ([[scenario-rpctfrmblw|The Rope Cut from Below]], [[scenario-sngwrttnnwx|A Song Written in Wax]]).
-2. **The spring: Lirve's forest.** An Order fellow takes a cart and nets to [[place-wrghthllw|the Wrought Hollow]] ([[scenario-crpntrsnght|The Carpenter's Night]]), and a licensed block behind Liranel is found to have been felled on Áelendan ground ([[scenario-grvthtsntrs|The Grove That Is Not Ours]]).
+2. **The spring: Lirve's forest.** An Order fellow takes a cart and nets to [[place-wrghthllw|the Wrought Hollow]] ([[scenario-crpntrsnght|The Carpenters' Night]]), and a licensed block behind Liranel is found to have been felled on Áelendan ground ([[scenario-grvthtsntrs|The Grove That Is Not Ours]]).
 3. **The summer: the prince.** Yélaras rides for Ésalosa with the Order's friends behind him ([[scenario-thprncssmmr|The Prince's Summer]]).
 4. **The autumn: the capital and the fair.** A copied page of the Keeper's cipher surfaces in the book quarter ([[scenario-kprscphr|The Keeper's Cipher]]), and everyone who has a claim to make goes up to Elanmere to make it.
 

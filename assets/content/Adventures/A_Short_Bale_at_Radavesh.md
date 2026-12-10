@@ -6,7 +6,7 @@ subType: adventure
 description: "A Vristwald boatwoman wants to know why the port paid her partner more for the same pelts than the buyer at the Radavesh fur sheds paid her, and the buyer, the most generous man on the landing, offers to value the next bale himself."
 tags: [gm]
 data:
-  parents: []
+  parents: [hrvstpy]
   locations: [rdvsh, brlvsh]
   cast: [tvsknkrdgrch, trvkmvrnch, hlvrnrdrwthwrthrnwld, dvrkbrlvch, skthrkrvndvth]
   factions: [mrchnthsrvr, prncdmbrlvsh, vrystwldtrbs]

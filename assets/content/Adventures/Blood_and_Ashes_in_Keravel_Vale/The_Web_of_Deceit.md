@@ -4,14 +4,14 @@ name: {full: The Web of Deceit}
 type: scenario
 subType: adventure
 description: "The letter from the outlaws' cave leads to a scholar of Torvila Keravel, a grove near Ilovren at the new moon and the lord of Ilovren's dealings with the Black Flame, and Kilan turns the Marshal against the party before it can prove them."
-tags: [blood-and-ashes-in-ceravel-vale, gm]
+tags: [blood-and-ashes-in-keravel-vale, gm]
 data:
   parents: [bldshscrvlvl]
   locations: [ilovren, caerceravel, belsaren]
   cast: [kilanilvrl, darisenlrn, jarvelplnvr, nilaratlgn, tarlasplnvr, kaldinlnvl]
   factions: [kngdmprvnz, blackflame, selmoros]
   follows: [caveoutlin]
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: bloodandashesinceravelvale
 ---
 
@@ -131,7 +131,7 @@ Kilan is taken, dead or fled, and the party holds the map, the prayers and the n
 [[place-caerceravel|Torvila Keravel]]
 : the Marshal's hall and the scholar's rooms
 
-[[scenario-caveoutlin|Cave Outline]]
+[[scenario-caveoutlin|The Cave Below the Ridge]]
 : where the letter was found
 
 [[scenario-firsbldhls|The Fires of the Blood Hills]]

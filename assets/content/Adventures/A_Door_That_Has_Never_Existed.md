@@ -42,7 +42,7 @@ data:
     - hvarnguides
     - haluozhao
   follows: [embsydnvrtantsou]
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

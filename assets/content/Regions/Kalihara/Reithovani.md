@@ -51,7 +51,7 @@ Reithovani lies along the coast path south of Ilovanu, half a day's walk through
 [[place-kaliharargn|Kalihara Region]]
 : the island's country
 
-[[scenario-klhrdvntrs|Kalihara Adventures]]{.show}
+[[scenario-klhrdvntrs|The Held Stone of Thilvari]]{.show}
 : a scenario set here
 
 [[scenario-apprchshold|The Approaches Hold]]{.show}

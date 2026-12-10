@@ -57,7 +57,7 @@ Thilvari is reached by sea, and the stone is a walk across the islet from the to
 [[lore-itharisul|Ithasul]]
 : the substance of the works, and the states a work passes through
 
-[[scenario-klhrdvntrs|Kalihara Adventures]]{.show}
+[[scenario-klhrdvntrs|The Held Stone of Thilvari]]{.show}
 : a scenario set here
 
 [[scenario-apprchshold|The Approaches Hold]]{.show}

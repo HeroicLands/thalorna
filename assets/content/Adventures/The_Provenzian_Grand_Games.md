@@ -11,7 +11,7 @@ data:
   cast: [avaarlzlvrn, olztbrzms, lrrmtlms, rutalplnvr, velzoreaitv, trztrvls]
   factions: [erldmhrvrn, councilpeers, blackflame, sacredforge, ordoarcanis]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

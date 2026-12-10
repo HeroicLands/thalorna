@@ -6,12 +6,12 @@ subType: adventure
 description: "In Hilen the heir of Olkassa wants the field where legion killed legion settled by Sélmoros's rite before he marries the Grain House's daughter, and the Grain House has sold the field's next three harvests to the throne."
 tags: [gm]
 data:
-  parents: []
+  parents: [qrtrdyoldrgn]
   locations: [olcassafld, hylen, aravantia, messora, polthara]
   cast: [nthrsmrdvns, klvnsmrdvns, ylzmsmlvrts, rvthrbrmztr, lnthmsrvls]
   factions: [provnchyln, mardovanes, ganothandis, selmoros, ordoarcanis, blackflame, tarmex]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

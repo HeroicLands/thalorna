@@ -11,7 +11,7 @@ data:
   cast: [fireschlr, ashfoldshrm, okharikhrdr, bovine]
   factions: [nkaruthar, yenorzhrng]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

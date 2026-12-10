@@ -11,7 +11,7 @@ data:
   cast: [bldnstylgn, hrlkvlskyr, vrynbrnwyld, kolmetgrdl, solkimervtn]
   factions: [kngdmprvnz, acadlaw, acadmedcn, skaldscrcl, selmoros, zunelas]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

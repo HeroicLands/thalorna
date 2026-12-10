@@ -6,7 +6,7 @@ subType: adventure
 description: "The port's mill-wrights want the oldest oaks of a sacred grove for the prince's new mills, the villages of the bluff will sell only what has fallen, and the late rain has put off the first sheaf that is laid at the roots of the largest tree."
 tags: [gm]
 data:
-  parents: []
+  parents: [hrvstpy]
   locations: [hrsoks, brlvsh]
   cast:
     - mlgryrgrch

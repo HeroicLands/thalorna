@@ -4,7 +4,7 @@ name: {full: Blood and Ashes in Keravel Vale}
 type: scenario
 subType: campaign
 description: "A campaign frame for a raiding season in Keravel Vale, where a deposed Tanevar heir leads the outlaws against the lord who took his lordship, a neighboring lord feeds both for his own ends, and the road runs on into the Blood Hills and the Black Flame's lost maul."
-tags: [blood-and-ashes-in-ceravel-vale, gm]
+tags: [blood-and-ashes-in-keravel-vale, gm]
 data:
   parents: []
   locations: [ceravelvale, belsaren, ilovren, caerceravel, bloodhills]
@@ -21,7 +21,7 @@ data:
     - branwldrgr
   factions: [kngdmprvnz, blackflame, sacredforge, selmoros, slntlncmpny, twinbldrdr]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: bloodandashesinceravelvale
 ---
 
@@ -75,7 +75,7 @@ The stakes are who holds Belsaren when the season ends, whether its Tanevar vill
 The five adventures run in order, and each opens from what the one before it uncovers.
 
 1. **The village.** [[scenario-bndtscrvlvl|The Bandits of Keravel Vale]]: Tarlas hires the party, the village will not talk, the outlaws are baited on the Old South Road and strike back in the village square, and the village gives up the cave.
-2. **The cave.** [[scenario-caveoutlin|Cave Outline]]: the assault on Dirave's cave, his last stand, and the flame emblems and the letter the party finds there.
+2. **The cave.** [[scenario-caveoutlin|The Cave Below the Ridge]]: the assault on Dirave's cave, his last stand, and the flame emblems and the letter the party finds there.
 3. **The lord of Ilovren.** [[scenario-webdeceit|The Web of Deceit]]: the letter leads to a scholar and a grove, the grove to Kilan's dealings with Leravren, and Kilan turns the Marshal against the party before it can prove anything.
 4. **The hills.** [[scenario-firsbldhls|The Fires of the Blood Hills]]: the party goes into the blood-field with Kilan's map, with Kaldin's soldiers behind it and the Forge's knights at the vigil before it.
 5. **The shrine.** [[scenario-maulgashng|Maul of Gashang]]: the trapped cave, its guardian, the maul, and the choice of what to do with it.

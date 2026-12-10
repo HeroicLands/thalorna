@@ -11,7 +11,7 @@ data:
   cast: [plvzornts, selvarezrvl, thavenfrwn, fethardhrl, chalzimechol]
   factions: [brnyzrvln, erldmhrvrn, olvenia]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

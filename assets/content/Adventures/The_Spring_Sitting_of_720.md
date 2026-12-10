@@ -21,7 +21,7 @@ data:
     - telusorbzn
   factions: [calypsa, captnscncl, hsetvarnidrok, hsenorodari, hsethraskumak, bondsyndcts]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

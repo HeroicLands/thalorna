@@ -6,12 +6,12 @@ subType: adventure
 description: "The river is low, the barges ride late, and Orzara opens its week of grain; two halls on the River Circle hold sand under an arm's depth of wheat, and every house that can fill the gap names its price."
 tags: [gm]
 data:
-  parents: []
+  parents: [qrtrdyoldrgn]
   locations: [wharvesorz, orzara, grandmarketorz, gildedqrtr, ostenna, vylarisrvr, selvin]
   cast: [nthrsmrdvns, mrndsvskln, mthszrtml, drvnsrlln, amrzvlds, sthmrrdln, kholsamelint]
   factions: [mardovanes, tarmex, citywatchorz, cleanshlds, empireakhlth, zabaukhelath, danvar]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

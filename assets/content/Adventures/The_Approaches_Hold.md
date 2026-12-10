@@ -123,7 +123,7 @@ The bodies
 
 The frame follows the failing from the door inward, and each arc turns one strand of it.
 
-1. **The stone lifted.** [[scenario-klhrdvntrs|Kalihara Adventures]]{.show} opens the frame off Thilvari. The pilots' households have lost [[miscgear-telvaristoneheld|The Thilvari Stone's Held Stone]], no pilot comes out to the anchored hulls, and the party's master means to go in without one.
+1. **The stone lifted.** [[scenario-klhrdvntrs|The Held Stone of Thilvari]]{.show} opens the frame off Thilvari. The pilots' households have lost [[miscgear-telvaristoneheld|The Thilvari Stone's Held Stone]], no pilot comes out to the anchored hulls, and the party's master means to go in without one.
 2. **The quay.** At Ilovanu the House wants the pilots' fees lowered and the Warden wants them kept, and both want the party to learn what the other will say before the Council sits. The Harbor-Warden holds cargo for inquiry, a dock-hand answered by a current-stone he has never seen asks to be put on the pilots' roll, and a foreign master asks a question the Council has never been asked. In the quarter Thessan has a buyer for his diagrams, the Silkari Circle has a better offer, and the Wardens have a boat. At the back of the quarter [[place-klhrdryroom|the Dry Room]], a work the House lets by the day, opens for fewer factors every Walk, and its custodian has begun to count them.
 3. **The gate.** An outsider is almost never admitted inland, and the rare one who is goes through the Cloud Pass under [[miscgear-cloudpassblindfold|A Blindfold of the Cloud Pass]]. The custodians have given leave for one outsider to be walked in, and Kulanei, who blames the ports for the failing, chooses who leads the walk. A Counter of the White has been turned back at the same gate.
 4. **The Gap.** At [[place-kuethori|Kuithori]] the work the lineage holds drifts, and only a bondservant of the lineage feels it. The Kuithori have begun to tend it at an hour the procedure does not name, the Convener wants to know whether they have changed anything, and the Master of the Terraces and the Elder of Koathivai bring the Convener two counts of the drowned terraces that give different reasons. [[scenario-hourunnamed|The Hour Not Named]]{.show} plays this arc.
@@ -134,7 +134,7 @@ The stone lifted comes first, because the frame begins at the door. The quay run
 
 ## Ways In {#ways-in}
 
-1. **Aboard a foreign hull.** The party arrives as crew, guards or factors on a spice ship, as in Kalihara Adventures, and its work is at the boundary.
+1. **Aboard a foreign hull.** The party arrives as crew, guards or factors on a spice ship, as in The Held Stone of Thilvari, and its work is at the boundary.
 2. **For the House.** Makithua wants the voyages that come in without a pilot sworn to and the Warden's arguments learned before the Council sits.
 3. **For the Wardens.** Luathin wants outsiders who have no place in the corps: to watch a captain who offered a pilot coin, to bring an apprentice to Thilvari before the custodians take her, or to bring a lost thing home quietly.
 4. **For the Silkari Circle.** Arovail wants a foreign reader walked inland, passage abroad for a custodian, and the island's failing laid before the Council.
@@ -310,7 +310,7 @@ Irivail Luakovan
 
 ## See Also {#see-also}
 
-[[scenario-klhrdvntrs|Kalihara Adventures]]{.show}
+[[scenario-klhrdvntrs|The Held Stone of Thilvari]]{.show}
 : the stone lifted, and a foreign hull off Thilvari with no pilot coming
 
 [[scenario-hourunnamed|The Hour Not Named]]{.show}

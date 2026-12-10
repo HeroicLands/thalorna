@@ -11,7 +11,7 @@ data:
   cast: [strucklekhau, damut, clubwidow]
   factions: [garqeltnu, garithnetau, meglai, wethur]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

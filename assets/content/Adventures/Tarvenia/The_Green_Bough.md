@@ -26,7 +26,7 @@ data:
     - brygrlyskl
   factions: [kingdmtrvn, kngdmprvnz, kraveldo, alndnwrdns, aelndntrbs, selmoros]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

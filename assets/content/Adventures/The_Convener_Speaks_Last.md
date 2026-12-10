@@ -26,7 +26,7 @@ data:
     - mbadekofnjr
   factions: [greatlubemo, nylbtrblntn, ruwozi, kolembozi, ngonzi, sengala, lobwezi, fenjara]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

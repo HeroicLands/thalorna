@@ -6,7 +6,7 @@ subType: adventure
 description: "The high priesthood of Nartun moves to judge and unmake its anointed king, the forest dies while every party names a different cause, and the frightened king asks foreigners to carry a sealed box to the throne his kingdom refused."
 tags: [gm]
 data:
-  parents: []
+  parents: [qrtrdyoldrgn]
   locations: [nartumkngdm, nartum, kalderenna, dremenna, ashenmere]
   cast:
     - klvrsdrns
@@ -19,7 +19,7 @@ data:
     - dlmrsvrklns
   factions: [hlykngdmnrtm, sacredflame, selmoros, blackflame, sacredforge, varkalenis, vylarinmpr]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

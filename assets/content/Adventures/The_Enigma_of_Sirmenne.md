@@ -11,7 +11,7 @@ data:
   cast: [zdmdrvs, gredalekalv]
   factions: [aelndntrbs, ordoarcanis, kngdmprvnz]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

@@ -6,12 +6,12 @@ subType: adventure
 description: "In Moktur the governor the capital can neither pay nor replace keeps a letter of recall unopened in his strongroom, pays his riders on the day, and courts the Nordman company on the towers, while the Varokh come over the march."
 tags: [gm]
 data:
-  parents: []
+  parents: [qrtrdyoldrgn]
   locations: [tyrellan, moktur, korrast, dolvar]
   cast: [knrvsldvrnrk, arznlsbrds, korvathosvol, tharozatalot, zrmlshlrkls, thlmrsnlmn, sthrskrmrs]
   factions: [provncmktr, hrendskari, imperialoffices, vylrnmltry]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

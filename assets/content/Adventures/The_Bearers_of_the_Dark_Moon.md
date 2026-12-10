@@ -6,7 +6,7 @@ subType: adventure
 description: "North of a conquered city stands a tower empty but for vultures, and when the moon goes dark the newly buried vanish from the camps below."
 tags: [gm]
 data:
-  parents: []
+  parents: [sprngbfrbnnr]
   locations: [talbemsirvel, ashkarad]
   cast: [yumelul, nerire, birvale, voghalyemok, damut]
   factions: []

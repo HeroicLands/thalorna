@@ -10,7 +10,7 @@ data:
   locations: [koathevoi, kuethori, stillwatersill]
   cast: [ilavorireikov, avaelithkueth, luoritheiluak, ithavaokoath, koatheikoathe]
   factions: [lineagekuethori, tharivaan, kulanoa, thuari, kalihara]
-  follows: []
+  follows: [klhrdvntrs]
   party: {size: standard, archetypes: [commoner, scholar, cleric, woodsman]}
   packFolder: adventureskalihara
 ---

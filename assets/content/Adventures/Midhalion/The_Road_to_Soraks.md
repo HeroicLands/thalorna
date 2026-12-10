@@ -6,12 +6,12 @@ subType: adventure
 description: "Up Alessa's north road to a city that sells its colonnades to pay its taxes, carrying an act that would take away its court, sealed with a dying governor's ring that makes every act since spring a forgery."
 tags: [gm]
 data:
-  parents: []
+  parents: [qrtrdyoldrgn]
   locations: [alyssa, alyssar, vennara, lentora, skoraz]
   cast: [phltsklfts, klstrtsxrchds, iltherethalu, iltherosguri, kldrmslthzs, nethoren]
   factions: [provinclys, zarkedis, thalurates, imperialoffices]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

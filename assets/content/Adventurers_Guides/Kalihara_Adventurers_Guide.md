@@ -33,7 +33,7 @@ The [[affiliation-tharivaan#the-ithakan|Ithakan]] are the custodians, trained fr
 
 ## Ways In
 
-A party arrives as crew, guards or factors on a spice ship, and the work is at the boundary: a cargo held for a harbor-warden's inquiry, a foreign merchant who tried to buy a guide inland, or goods from the interior that should not be on a quay at all. [[scenario-klhrdvntrs|Kalihara Adventures]]{.show} is a single adventure at that boundary and the opening of the campaign frame [[scenario-apprchshold|The Approaches Hold]]{.show}, which follows the failing of the works inland to the Gap and the Massif.
+A party arrives as crew, guards or factors on a spice ship, and the work is at the boundary: a cargo held for a harbor-warden's inquiry, a foreign merchant who tried to buy a guide inland, or goods from the interior that should not be on a quay at all. [[scenario-klhrdvntrs|The Held Stone of Thilvari]]{.show} is a single adventure at that boundary and the opening of the campaign frame [[scenario-apprchshold|The Approaches Hold]]{.show}, which follows the failing of the works inland to the Gap and the Massif.
 
 :::secret
 **For the GM:** In their private account, the Kaliharans call their teachers Ithari and hold that they received their civilization from them. They tend inherited gray works through procedures whose principles they do not understand. Responses once reliable are intermittent, a few works have stopped, and many tending-stones and three wind-stones have gone bone-white and hard. The senior custodians know how far the failure has gone and keep it secret. They fear for the island.

@@ -6,12 +6,12 @@ subType: adventure
 description: A newly exposed carving lies below the harbor’s damaged stonework, and the next tide leaves little time to copy it before repairs bury it again.
 tags: [gm]
 data:
-  parents: []
+  parents: [sprngsttng]
   locations: [oldmole, calypsacity, lantrnklps]
   cast: [ralthannrulth, marvindnalth, hrundthrsk, krildtvlgr, flarnulthd, snurvdrskr]
   factions: [calypsa, captnscncl, ordoarcanis]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

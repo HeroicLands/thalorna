@@ -22,7 +22,7 @@ data:
     - hlvlnsrdlnd
   factions: [ordoarcanis, sideris, alndnwrdns, kngdmlvndr]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

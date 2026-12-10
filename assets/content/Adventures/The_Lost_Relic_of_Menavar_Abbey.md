@@ -11,7 +11,7 @@ data:
   cast: [ortmkrms, zdmdrvs, jntzgmls, kiramailthor]
   factions: [lizelas, ordoarcanis, blackflame, arldnpnthn]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

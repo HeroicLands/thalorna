@@ -11,7 +11,7 @@ data:
   cast: [elfithwgdn, alfmundkrtn, brnwldtnnt]
   factions: [kngdmldrth, repblcndrth]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 

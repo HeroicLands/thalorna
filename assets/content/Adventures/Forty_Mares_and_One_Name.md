@@ -11,7 +11,7 @@ data:
   cast: [kadrum, alfmundkrtn, courser]
   factions: [durrask, repblcndrth, kngdmldrth]
   follows: []
-  party: {size: null, archetypes: []}
+  party: {size: standard, archetypes: []}
   packFolder: adventures
 ---
 
