@@ -51,7 +51,7 @@ Between the oaks lie the collapsed frames of long, low houses of pine poles, the
 : the country of the nests
 
 [[lore-grukarfolk|Grukar Folk]]
-: how a tribe fails and splits
+: how a colony fails and splits
 
 [[place-trvgrfrt|Torvogor Fort]]
 : the fort whose warden wants the gear back
@@ -63,11 +63,11 @@ Between the oaks lie the collapsed frames of long, low houses of pine poles, the
 
 **The enclave.** The rise is **Koldisto**, "the place of the hall", an enclave of the [[lore-flksenali|Senali]], overrun. Its people worked their dwellings into the living oaks of the rise, one hearth to a tree, and the greatest oak was the enclave's hall. They led the trees for centuries before the first Grukar came into the forest, and the oaks grew to their girth in the enclave's keeping.
 
-**Its overrunning.** As the nests filled the forest, a tribe budding out of the marsh came up onto the rise. The enclave held against it for a season. Then its people went west through the forest toward the deep woods of [[place-vrystwald|Vristwald]], and the tribe took the oaks.
+**Its overrunning.** As the nests filled the forest, a colony budding out of the marsh came up onto the rise. The enclave held against it for a season. Then its people went west through the forest toward the deep woods of [[place-vrystwald|Vristwald]], and the colony took the oaks.
 
-**The nest.** The tribe ringed the pines to kill them for longhouse poles, walled the oaks' doorways with mud and used them as store-rooms, and dug its spawn-chamber down among the roots of the hall-oak. The digging broke into the course of the spring that fed the rise from under that oak. The spring sank and failed, the tribe carried its water from farther and farther off, and its Ahk drew in the hunting and laid fewer clutches until two Sha and a Hushk cut a proto-Ahk out of the chamber and took it away with a band of Uk. The old tribe died on the rise. Whether the new smoke to the north is the nest that band founded, or another tribe's, is the game master's to set.
+**The nest.** The colony ringed the pines to kill them for longhouse poles, walled the oaks' doorways with mud and used them as store-rooms, and dug its spawn-chamber down among the roots of the hall-oak. The digging broke into the course of the spring that fed the rise from under that oak. The spring sank and failed, the colony carried its water from farther and farther off, and its Ahk drew in the hunting and laid fewer clutches until two Sha and a Hushk cut a proto-Ahk out of the chamber and took it away with a band of Uk. The old colony died on the rise. Whether the new smoke to the north is the nest that band founded, or another colony's, is the game master's to set.
 
-**What is left.** The tribe kept what its raids brought home. Under the fallen longhouses lie spearheads, axes, a [[miscgear-ploughshare|ploughshare]] or two, iron pots, and the war-gear of men taken on the margin and eaten, the Brevavesh helmet among it. The pit under the hall-oak is the spawn-chamber, half fallen in, and the roots that hold the hall-oak up run through it.
+**What is left.** The colony kept what its raids brought home. Under the fallen longhouses lie spearheads, axes, a [[miscgear-ploughshare|ploughshare]] or two, iron pots, and the war-gear of men taken on the margin and eaten, the Brevavesh helmet among it. The pit under the hall-oak is the spawn-chamber, half fallen in, and the roots that hold the hall-oak up run through it.
 
 **The oak.** The hollow oak the fevered hunter slept in is a dwelling like the others, and nothing in it speaks; the wind across its doorway sounds through the hollow like a voice. The hall-oak is undermined by the spawn-chamber and leans a little more each year. A party that digs in the pit for the nest's leavings brings down the roof of the chamber, and perhaps the oak.
 

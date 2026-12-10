@@ -19,7 +19,7 @@ data:
 
 ## Who Holds It {#who-holds-it}
 
-Each nest is one tribe of the [[lore-grukarfolk|Grukar]], a few hundred around its own spawner, and no nest holds the reach for the others. Each keeps its own canoes, its own landing places on the bank. Which nest sends the canoes of a given summer is not known at the forts, and the canoes of one summer need not come from the nest of the last.
+Each nest is one colony of the [[lore-grukarfolk|Grukar]], a few hundred around its own spawner, and no nest holds the reach for the others. Each keeps its own canoes, its own landing places on the bank. Which nest sends the canoes of a given summer is not known at the forts, and the canoes of one summer need not come from the nest of the last.
 
 ## Layers {#history}
 
@@ -46,7 +46,7 @@ The [[being-ncrtcmr|Necrotic Mire]] moves through the marsh the rivers rise in, 
 :::secret {title="What hems the nests in"}
 The game is thin. The nests crowd the same rivers, each hunts the meadows to its league's edge, and the fur hunters take what fur the nests would eat. The nests fight one another for the reaches: a nest that loses its stretch of river loses its hunting, and a nest that gains one grows.
 
-The raids on the pens are a sign of hunger. The Ahk leaves alone a neighbor whose answer could break the tribe, and a settlement under a paid fort is such a neighbor. A nest that keeps taking stock from beneath Torvogor's hill has either a lean range or a Hushk pushing for the raid, and its Ahk tolerates the risk only while the meadows fail to feed the tribe. The hidden walk that runs along the bank from above the landing to the fields below the fort belongs to one such nest ([[scenario-rlftrvgr|The Relief of Torvogor]]{.show}).
+The raids on the pens are a sign of hunger. The Ahk leaves alone a neighbor whose answer could break the colony, and a settlement under a paid fort is such a neighbor. A nest that keeps taking stock from beneath Torvogor's hill has either a lean range or a Hushk pushing for the raid, and its Ahk tolerates the risk only while the meadows fail to feed the colony. The hidden walk that runs along the bank from above the landing to the fields below the fort belongs to one such nest ([[scenario-rlftrvgr|The Relief of Torvogor]]{.show}).
 :::
 
 ## What a Party Finds {#what-a-party-finds}
@@ -56,11 +56,11 @@ A party going upstream finds the meadows empty of people but for the runaways at
 :::secret {title="What the meadows are worth"}
 The river meadows are the treasure. Flat, flood-fed and deep in silt, they are the kind of ground the rest of Velanthia grows its grain on, and they are the one good ground in a country otherwise worthless to a plough. They give no return while a nest hunts over them, because nobody ploughs them. A nest stamped out leaves a stretch of meadow the Princedom of Brevavesh could settle, and holding it gives the princedom ploughland on a frontier where its forts cost only silver.
 
-The nests also hold what the canoes carry home: penned stock, and the iron of the bank villages' fields, a [[miscgear-ploughshare|ploughshare]] or a [[miscgear-scythe|scythe]] taken from a field left at the bell. Iron lies in the longhouses as the tribe left it, and the bones of the stock lie with it.
+The nests also hold what the canoes carry home: penned stock, and the iron of the bank villages' fields, a [[miscgear-ploughshare|ploughshare]] or a [[miscgear-scythe|scythe]] taken from a field left at the bell. Iron lies in the longhouses as the colony left it, and the bones of the stock lie with it.
 :::
 
 :::secret {title="Why the nests do not last"}
-These nests crowd one another on rivers that do not feed them all. A nest that loses its reach to a neighbor declines in place, its Ahk rationing to the end. At most a Sha carries a proto-Ahk out to found a tribe elsewhere, and the old nest dies all the same. A nest that keeps raiding beneath the forts draws the wardens upstream at last, once someone finds its walk and its ridge. The nests on these rivers change from summer to summer, and the canoes at the landing are a different nest's as often as the same one's.
+These nests crowd one another on rivers that do not feed them all. A nest that loses its reach to a neighbor declines in place, its Ahk rationing to the end. At most a Sha carries a proto-Ahk out to found a colony elsewhere, and the old nest dies all the same. A nest that keeps raiding beneath the forts draws the wardens upstream at last, once someone finds its walk and its ridge. The nests on these rivers change from summer to summer, and the canoes at the landing are a different nest's as often as the same one's.
 :::
 
 ## Hooks {#hooks}

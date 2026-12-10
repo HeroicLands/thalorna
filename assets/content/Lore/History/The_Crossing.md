@@ -32,7 +32,7 @@ data:
             knowledge: named
           - place: place-grkrhlmrgn
             how: >-
-              the killing on sight hardens into permanent doctrine rather than a generation's anger, because the thing that made the tribes into ammunition is still somewhere in the world
+              the killing on sight hardens into permanent doctrine rather than a generation's anger, because the thing that made the colonies into ammunition is still somewhere in the world
             knowledge: unlinked
       who: [{ref: lore-flksenali, role: actor}, {ref: lore-flkkhazar, role: signatory}]
       follows:

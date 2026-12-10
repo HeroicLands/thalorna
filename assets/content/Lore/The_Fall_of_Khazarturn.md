@@ -382,7 +382,7 @@ entire, correct in every particular, dated close to six centuries before it stop
 
 The record exists to transmit a conclusion, and the conclusion is not revenge.
 
-The Khazari know the Grukar were compelled. It is written down. They know the tribes were broken to make
+The Khazari know the Grukar were compelled. It is written down. They know the colonies were broken to make
 the thing that killed Khazartúrn, and that no Grukar chose any part of it.
 
 They kill them on sight anyway—everywhere, immediately, without negotiation and without the enormous

@@ -36,7 +36,7 @@ data:
             knowledge: named
           - place: place-grkrhlmrgn
             how: >-
-              tribes are killed on sight by a people that has never negotiated with anybody, for a reason no Grukar has ever been told
+              colonies are killed on sight by a people that has never negotiated with anybody, for a reason no Grukar has ever been told
             knowledge: unlinked
           - place: place-xerathia
             how: >-
@@ -72,7 +72,7 @@ data:
           agrees: silent
         - by: lore-grukarfolk
           says: >-
-            Nothing. The tribes so emptied did not recover, and an Ahk that loses its spawn does not stop existing afterward.
+            Nothing. The colonies so emptied did not recover, and an Ahk that loses its spawn does not stop existing afterward.
           agrees: silent
       unresolved:
         - who made the Second Voice, and why neither Elder Race ever said it existed
@@ -90,7 +90,7 @@ It was not a war and it was not a siege. It was a single act against a city buil
 anyone had ever imagined, carried out by an army that should not have been able to exist: **Ahks do not
 cooperate**, which is the constraint that has always kept the [[lore-grukarfolk|Grukar]] a frontier
 nuisance. [[miscgear-secondvoice|The Second Voice]] removes it, reaching the hatched directly and
-displacing the spawner's claim, so that Grukar of any number of tribes answer one will.
+displacing the spawner's claim, so that Grukar of any number of colonies answer one will.
 
 The city was in its slumber. Its guardians held the gates and the refuge door and failed, and the
 sleepers died in their chambers without waking; a sleeping city cannot be roused in time to fight, and its

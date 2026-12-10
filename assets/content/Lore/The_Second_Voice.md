@@ -32,19 +32,19 @@ demonstrably achieved.
 
 ## What It Does {#what-it-does}
 
-A [[lore-grukarfolk|Grukar tribe]] is held together by its [[being-grkrahk|Ahk]]. The spawner's chemical suppression keeps
+A [[lore-grukarfolk|Grukar colony]] is held together by its [[being-grkrahk|Ahk]]. The spawner's chemical suppression keeps
 rival proto-Ahks barren, and its authority over its own spawn is not obedience but something closer to
 physiology. This is also the single constraint that keeps the Grukar a nuisance rather than a
-catastrophe: **Ahks do not cooperate.** They cannot. Two tribes cannot combine, and so the Grukar have
+catastrophe: **Ahks do not cooperate.** They cannot. Two colonies cannot combine, and so the Grukar have
 never in their history fielded anything that could be called an army.
 
 The Second Voice removes the constraint. It does not persuade Ahks or ally them. It **speaks over them**—reaching the hatched directly and displacing the spawner's claim, so that Grukar of any number of
-tribes answer one will instead of many.
+colonies answer one will instead of many.
 
 The result is not an alliance. It is a single mind operating tens of thousands of bodies that do not
 tire, do not question, and were bred to fight.
 
-What it does to the tribes themselves is worse than what it does to their victims. An Ahk cannot move
+What it does to the colonies themselves is worse than what it does to their victims. An Ahk cannot move
 and cannot follow. It experiences its entire spawn walking away from it and does not stop existing
 afterward.
 

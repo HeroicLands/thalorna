@@ -20,7 +20,7 @@ forests and mountains of every range, each raiding every farm, steading and herd
 
 By the road the Grukar always take: **fission**.
 
-A tribe that outgrows its ground sheds a faction outward; a starving tribe does something worse, when a
+A colony that outgrows its ground sheds a faction outward; a starving colony does something worse, when a
 Sha sees the end of the line coming and conspires against its own Ahk. One or the other reached the
 northern water seven centuries ago, and Grukar cannot build a ship—so they were carried, in the holds
 of vessels crossing between the northern lands and this coast, in numbers too small for anyone aboard to
@@ -43,8 +43,8 @@ from the trees. Many nests are in caves, and several are in places the [[lore-fl
 and left: the quarries and hunting halls the Deep Folk worked under [[lore-jointcrown|the Joint Crown]]
 and abandoned when they went back inside the mountain after the Great War.
 
-They hold no territory a realm would recognize and have no single head. Each nest is a tribe around
-its own Ahk: one spawner and everything it has laid. The tribes grow and split and send fragments
+They hold no territory a realm would recognize and have no single head. Each nest is a colony around
+its own Ahk: one spawner and everything it has laid. The colonies grow and split and send fragments
 outward in every direction, so seven centuries of killing them has not reduced their number. Every
 generation of Eilwìthans has believed the problem was worse than it used to be, and every generation
 has been wrong; it is exactly what it has always been. The Grukar are endemic to the island, and they
@@ -194,7 +194,7 @@ The [[place-nordfells|Nordfells]] hold nests in their high folds and old working
 
 The Grukar give no names, so every name of theirs on the island is a human one, in [[skill-aelwthlng|Eilwìthi]].
 
-- **A nest** is named for its site, in two plain parts: the place's look or use, then the ground—_-delf_, _-gill_, _-glen_, _-hall_, _-fell_, _-ring_, _-mair_, _-bank_, _-diin_, _-ston_. The tribe is the nest, and the nest's name is its only name.
+- **A nest** is named for its site, in two plain parts: the place's look or use, then the ground—_-delf_, _-gill_, _-glen_, _-hall_, _-fell_, _-ring_, _-mair_, _-bank_, _-diin_, _-ston_. The colony is the nest, and the nest's name is its only name.
 - **A spawner** is not named. Hardly anyone has seen one, and it is "the Kingsdelf spawner" when it must be spoken of at all.
 - **A known Grukar**, the rare Hushk or Sha that a frontier comes to recognize, is given a byname from its mark or its habit, in two plain parts: [[being-greytusk|Greytusk]], [[being-stillwader|Stillwader]], [[being-fellwatch|Fellwatch]].
 

@@ -18,12 +18,12 @@ data:
 **Skathak**, the harm thicket, is the Varokh name for the nest at the far end of [[place-grimhreth|Grimhreth]], the cause-walk of sunken logs that runs from the forest of [[place-skathwald|Skathwald]] into [[place-skathengrund|Skathengrund]], the Drowned Country. It lies in the western edge of the marsh, where [[place-grkrhlmrgn|Grukarholm Region]] overlies the eastern reach of [[place-vrystwald|Vristwald]], out of sight of the forest edge.
 
 :::secret {title="The island"}
-The nest stands on an island of alder and firm peat that rises a little above the bog. Its longhouses are low and roofed with reed and turf, and its spawn-chamber is cut into the island's highest ground. Black water surrounds the island, and the walk is the only way onto it that does not need a canoe or the winter ice. The tribe on it numbers a few hundred.
+The nest stands on an island of alder and firm peat that rises a little above the bog. Its longhouses are low and roofed with reed and turf, and its spawn-chamber is cut into the island's highest ground. Black water surrounds the island, and the walk is the only way onto it that does not need a canoe or the winter ice. The colony on it numbers a few hundred.
 :::
 
 ## Who Holds It {#who-holds-it}
 
-One tribe of the [[lore-grukarfolk|Grukar]] holds the nest, centered on its spawner. The tribe lays the logs of Grimhreth and lays them again as they sink, and no other nest uses the walk. Its raiding parties come out along it into village country, and its hunters go out over the ice when the walk is closed.
+One colony of the [[lore-grukarfolk|Grukar]] holds the nest, centered on its spawner. The colony lays the logs of Grimhreth and lays them again as they sink, and no other nest uses the walk. Its raiding parties come out along it into village country, and its hunters go out over the ice when the walk is closed.
 
 ## Layers {#history}
 
@@ -55,7 +55,7 @@ The nest's league is shrinking. The Mire's track closes the walk for a season at
 
 ## What a Party Finds {#what-a-party-finds}
 
-A party that goes out along the walk finds a line of logs under black water, sound in some stretches and rotten in others, and the nest's hunters on the ice in winter. At the walk's end the alder closes in, the ground firms under the reed, and the smell of the nest reaches a party before the longhouses come into view. The tribe fights hardest at the spawn-chamber, and the Grukar on the island do not take prisoners or trade. A person taken is eaten.
+A party that goes out along the walk finds a line of logs under black water, sound in some stretches and rotten in others, and the nest's hunters on the ice in winter. At the walk's end the alder closes in, the ground firms under the reed, and the smell of the nest reaches a party before the longhouses come into view. The colony fights hardest at the spawn-chamber, and the Grukar on the island do not take prisoners or trade. A person taken is eaten.
 
 :::secret {title="What lies on the island"}
 The fur ground is the treasure. The beaver and marten that the nest spares in lean seasons make the water inside its league the best trapping in the western marsh, where a month's work fills a season's bales. The hunters who tried lie in it. Their packs, spears and [[miscgear-traphuntin2|hunting traps]] lie on the island and along the walk's far end with whatever bales of pelts they carried, where the nest's hunters dropped them after the kill.
@@ -64,7 +64,7 @@ The fur ground is the treasure. The beaver and marten that the nest spares in le
 :::secret {title="Why the nest does not last"}
 The nest's ground is failing. The Ahk answers as an Ahk does: it rations, lays Uk instead of Hushk, lays fewer, and sends its hunters farther out. Farther out is the fur hunters' margin and the villages beneath the walk, and each raid that comes out of Grimhreth hardens Skathwald toward a muster.
 
-Two endings stand open, and the GM chooses. The Skathwald villages raise a muster and go in along the walk or over the ice, and the island burns as Grimak burned. Or a Sha sees the end coming, gathers a second Sha and a Hushk with a grievance, and carries a proto-Ahk out into unclaimed land, while the nest left behind declines in good order and dies on its island. A tribe budded that way can stand anywhere in Skathwald's marsh, and nobody in Skathwald can say where.
+Two endings stand open, and the GM chooses. The Skathwald villages raise a muster and go in along the walk or over the ice, and the island burns as Grimak burned. Or a Sha sees the end coming, gathers a second Sha and a Hushk with a grievance, and carries a proto-Ahk out into unclaimed land, while the nest left behind declines in good order and dies on its island. A colony budded that way can stand anywhere in Skathwald's marsh, and nobody in Skathwald can say where.
 :::
 
 ## Hooks {#hooks}
@@ -95,7 +95,7 @@ Two endings stand open, and the GM chooses. The Skathwald villages raise a muste
 : the khezmel whose track closes the walk
 
 [[lore-grukarfolk|Grukar Folk]]
-: spawners, castes, and how a failing tribe splits
+: spawners, castes, and how a failing colony splits
 
 [[place-grkrhlmrgn|Grukarholm Region]]
 : the country of the nests

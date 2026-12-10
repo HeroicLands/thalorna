@@ -3,7 +3,7 @@ shortcode: grukaruk
 name: {full: Grukar-Uk}
 type: being
 subType: creature
-description: "A small, dull, lazy Grukar drone forming the teeming bulk of any tribe, unremarkable but overwhelming in sheer numbers."
+description: "A small, dull, lazy Grukar drone forming the teeming bulk of any colony, unremarkable but overwhelming in sheer numbers."
 tags: [folk]
 data:
   packFolder: folk
@@ -264,7 +264,7 @@ They come out of the tree-line at a jog, twenty or thirty of them, short and bro
 
 # Dossier {#dossier}
 
-The Grukar-Uk is the common member of the [[lore-grukarfolk|Grukar Folk]], the laborer and foot soldier of its tribe and roughly eighty-five percent of every tribe's number: about four and a half feet tall, stocky, strong for its size, dull, lazy, and spawned in such numbers that its death matters to no one, least of all to the [[being-grkrahk|Grukar-ahk]] that laid it. An Uk hatches knowing everything it will ever know, how to hold a spear, which fungus is safe, where the tribe's water lies, and it learns nothing afterward. One Uk is a nuisance. Fifty, driven by a [[being-grkrhshk|Grukar-Hushk]] and aimed by a [[being-grkrsh|Grukar-Sha]], are a tide that burns farmsteads, empties folds and carries off the people it catches, to eat.
+The Grukar-Uk is the common member of the [[lore-grukarfolk|Grukar Folk]], the laborer and foot soldier of its colony and roughly eighty-five percent of every colony's number: about four and a half feet tall, stocky, strong for its size, dull, lazy, and spawned in such numbers that its death matters to no one, least of all to the [[being-grkrahk|Grukar-ahk]] that laid it. An Uk hatches knowing everything it will ever know, how to hold a spear, which fungus is safe, where the colony's water lies, and it learns nothing afterward. One Uk is a nuisance. Fifty, driven by a [[being-grkrhshk|Grukar-Hushk]] and aimed by a [[being-grkrsh|Grukar-Sha]], are a tide that burns farmsteads, empties folds and carries off the people it catches, to eat.
 
 The name Grukar-Uk is an old human convention. The [[lore-pelwarpepl|Pelwar]] and the folk before them coined the caste names for the four kinds of Grukar they see. Nobody knows whether the Grukar recognize the distinction themselves.
 
@@ -274,7 +274,7 @@ A Grukar-Uk is short and wide, about four and a half feet tall and as heavy as a
 
 ## In the Land
 
-Uk are wherever Grukar are: in the nests of [[place-grkrhlmrgn|Grukarholm]] and the eastern [[place-vrystwald|Vristwald]], in the forest and tundra on [[place-targud|Targud]]'s eastern border, and in the empty interior of [[place-eilwith|Eilwìth]], where [[lore-grukaraelwyth|the island's Grukar]] have been for seven centuries. A tribe is a place with a spawner in it, and the Uk do the tribe's work round that place: they dig the chambers and the moats, gather the food, cut the wood, carry the loot home and die holding the pass. They go where they are driven. Raiding parties that come down on [[place-skathwald|Skathwald]]'s villages, [[place-auldalon|Áuldalon]]'s steadings and the forest-edge farms of [[place-wyndmarch|the Wiindmarch]] are mostly Uk.
+Uk are wherever Grukar are: in the nests of [[place-grkrhlmrgn|Grukarholm]] and the eastern [[place-vrystwald|Vristwald]], in the forest and tundra on [[place-targud|Targud]]'s eastern border, and in the empty interior of [[place-eilwith|Eilwìth]], where [[lore-grukaraelwyth|the island's Grukar]] have been for seven centuries. A colony is a place with a spawner in it, and the Uk do the colony's work round that place: they dig the chambers and the moats, gather the food, cut the wood, carry the loot home and die holding the pass. They go where they are driven. Raiding parties that come down on [[place-skathwald|Skathwald]]'s villages, [[place-auldalon|Áuldalon]]'s steadings and the forest-edge farms of [[place-wyndmarch|the Wiindmarch]] are mostly Uk.
 
 ## Key Behaviors
 
@@ -308,7 +308,7 @@ Uk are used to hardship and hunger, and they keep going through wounds and exhau
 
 ### Inherited Competence
 
-An Uk hatches knowing how to use the rough weapons and tools its tribe uses, and uses them adequately from the day it hatches. It never gets any better.
+An Uk hatches knowing how to use the rough weapons and tools its colony uses, and uses them adequately from the day it hatches. It never gets any better.
 
 ### Broken Without Leaders
 

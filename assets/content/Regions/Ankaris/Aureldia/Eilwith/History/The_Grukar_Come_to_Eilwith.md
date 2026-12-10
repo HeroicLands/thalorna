@@ -3,7 +3,7 @@ shortcode: grukarcomes
 name: {full: The Grukar Come to Eilwìth, en: [The Landing in the Holds]}
 type: lore
 subType: history
-description: "About 20 BF a splinter of a northern Grukar tribe crossed to Eilwìth in the holds of trading ships, too few to be noticed, and within a century held the empty third of the island, which they have not left."
+description: "About 20 BF a splinter of a northern Grukar colony crossed to Eilwìth in the holds of trading ships, too few to be noticed, and within a century held the empty third of the island, which they have not left."
 tags: [history]
 data:
   culture: aelwythanclt
@@ -14,7 +14,7 @@ data:
       depth: region
       sources: [lore-grukaraelwyth, lore-grukarfolk, place-eilwith, place-pshtrwldrns]
       summary: >-
-        A fragment of a northern Grukar tribe, shed in the Grukar way when its ground ran short, crosses to Eilwìth in the holds of vessels trading between the northern lands and the island's coast. Grukar cannot build a ship, and the numbers are too small for anyone aboard to notice or care. Within a century they hold the empty third of the island, the deep interior forest and the uplands and bog nobody works, and they have never left it.
+        A fragment of a northern Grukar colony, shed in the Grukar way when its ground ran short, crosses to Eilwìth in the holds of vessels trading between the northern lands and the island's coast. Grukar cannot build a ship, and the numbers are too small for anyone aboard to notice or care. Within a century they hold the empty third of the island, the deep interior forest and the uplands and bog nobody works, and they have never left it.
       standing: attested
       where:
         locus: [place-eilwith]
@@ -48,15 +48,15 @@ data:
           agrees: full
           withholds: nothing; the forest peoples keep no record of a first fight
       unresolved:
-        - which northern tribe shed the first faction, and which ships carried it
+        - which northern colony shed the first faction, and which ships carried it
         - whether the Khazari knew the Grukar had landed before the forest peoples did
 ---
 
-Nobody on [[place-eilwith|Eilwìth]] remembers the landing, which is the usual way for the [[lore-grukarfolk|Grukar]] to arrive in a country. A tribe that outgrows its ground sheds a faction outward, and a faction needs no fleet when the trading hulls of the northern lands are putting in along the island's coast with room to spare below the deck. Grukar cannot build a ship. They can sit in the hold of one.
+Nobody on [[place-eilwith|Eilwìth]] remembers the landing, which is the usual way for the [[lore-grukarfolk|Grukar]] to arrive in a country. A colony that outgrows its ground sheds a faction outward, and a faction needs no fleet when the trading hulls of the northern lands are putting in along the island's coast with room to spare below the deck. Grukar cannot build a ship. They can sit in the hold of one.
 
 ## The Third of the Island
 
-The faction that came over about 20 BF was small enough that the crews took it for rats, and it landed on a coast with a great deal of ground that nobody held. The island's good land was settled, and the [[lore-pelwarpepl|Pelwar]] who farmed it lived in the river valleys and on the open uplands. What lay between them was deep forest, bog and moor that no one had troubled to plow. The newcomers spread into it as their kind do: a tribe forms around an Ahk, outgrows its ground, and sheds another. Within a century the empty third of Eilwìth was theirs in the only sense a Grukar tribe holds ground, which is that nothing else lives there for long.
+The faction that came over about 20 BF was small enough that the crews took it for rats, and it landed on a coast with a great deal of ground that nobody held. The island's good land was settled, and the [[lore-pelwarpepl|Pelwar]] who farmed it lived in the river valleys and on the open uplands. What lay between them was deep forest, bog and moor that no one had troubled to plow. The newcomers spread into it as their kind do: a colony forms around an Ahk, outgrows its ground, and sheds another. Within a century the empty third of Eilwìth was theirs in the only sense a Grukar colony holds ground, which is that nothing else lives there for long.
 
 By the time of [[lore-kingshlwcrwn|the Crowning at Kings-hollow]], when [Drethar of Kings-hollow]{.name data-type="being/npc"} was crowned about 40 AF, the forest peoples of the interior and the southern woods were already at war with them.
 

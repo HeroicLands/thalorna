@@ -33,7 +33,7 @@ No neighbor contests the ground. A party that enters meets Grukar who do not tra
 
 ## Converging Interests {#present}
 
-Nobody holds the marsh, and everyone who borders it pays for that. The Varokh villages of Skathwald spend on their walls and stand watches whether or not raiders have come, and Velanthia's paid forts watch the rivers from [[place-trvgrfrt|Torvogor Fort]] and [[place-sdrvdfrt|Sedrovod Fort]]. Fur hunters have no protected place to stop. The tribes inside fight one another, which keeps their numbers low. Small raiding parties come out along the rivers and the cause-walks. A Necrotic Mire crosses cause-walks as it goes, and a nest does not use a walk it has crossed until a season has passed.
+Nobody holds the marsh, and everyone who borders it pays for that. The Varokh villages of Skathwald spend on their walls and stand watches whether or not raiders have come, and Velanthia's paid forts watch the rivers from [[place-trvgrfrt|Torvogor Fort]] and [[place-sdrvdfrt|Sedrovod Fort]]. Fur hunters have no protected place to stop. The colonies inside fight one another, which keeps their numbers low. Small raiding parties come out along the rivers and the cause-walks. A Necrotic Mire crosses cause-walks as it goes, and a nest does not use a walk it has crossed until a season has passed.
 
 ## Hooks {#hooks}
 

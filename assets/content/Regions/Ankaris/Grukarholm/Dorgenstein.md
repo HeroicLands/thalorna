@@ -49,7 +49,7 @@ A gray tor above the spruce, with a smudge of smoke over the cleft on a still da
 : the country of the nests
 
 [[lore-grukarfolk|Grukar Folk]]
-: spawners, castes, and how a tribe holds its ground
+: spawners, castes, and how a colony holds its ground
 
 [[place-skathwald|Skathwald]]
 : the Varokh forest whose hunters know the crag
@@ -66,13 +66,13 @@ A gray tor above the spruce, with a smudge of smoke over the cleft on a still da
 
 **Its leaving.** The keepers held the tor against the nests as the nests filled the forest, killing every Grukar that came within reach of the crown. The forest filled faster than the hold could clear it. The keepers gave up the tor and took the gate bar with them, and at the foot of the cleft they sealed their store behind a slab fitted into the rock, meaning to come back for it. They did not come back.
 
-**The nest.** A tribe took the empty tor, and the nest in it now is a few hundred around its spawner, which lies in the deepest fissure, where the rock holds the warmth of the tribe. It hunts about a league round the tor: elk and deer in the spruce, boar on the drier ground to the east, and the beaver ponds of the streams that run north. Its watchers on the crown see the forest to the edge of its league in every direction, and north toward the clearings of Norgaad.
+**The nest.** A colony took the empty tor, and the nest in it now is a few hundred around its spawner, which lies in the deepest fissure, where the rock holds the warmth of the colony. It hunts about a league round the tor: elk and deer in the spruce, boar on the drier ground to the east, and the beaver ponds of the streams that run north. Its watchers on the crown see the forest to the edge of its league in every direction, and north toward the clearings of Norgaad.
 
-**What hems it in.** To the south its league meets the league of another nest, and the hunters of the two fight where they meet. From the north the moot's companies come against it, seldom, and each one costs the tribe its best Hushk at the cleft. The tor holds water only in a cistern the keepers cut at the back of the rooms, and the cistern runs low in a dry summer. Then the tribe carries water up from the streams in the open, and its parties are smaller.
+**What hems it in.** To the south its league meets the league of another nest, and the hunters of the two fight where they meet. From the north the moot's companies come against it, seldom, and each one costs the colony its best Hushk at the cleft. The tor holds water only in a cistern the keepers cut at the back of the rooms, and the cistern runs low in a dry summer. Then the colony carries water up from the streams in the open, and its parties are smaller.
 
 **What is left.** The store at the cleft foot is untouched. The nest has no use for a fitted slab and cannot open one. Behind it lie the keepers' spare hunting iron, spear heads and arrowheads in bundles, a small anvil and the tools of a smith, all dry. Khazari iron of this kind is worth a great deal in Norgaad. The slab is the plain gray of the granite round it, and the litter of the cleft floor has buried its lower edge.
 
-**Why the nest does not last.** The crown is the one height in this part of the forest from which a watch sees to the clearings of Norgaad, and the moot wants it as badly as the tribe holds it. A company that clears the cleft takes the tor; a dry summer that drains the cistern while the southern nest presses on the league may do it first.
+**Why the nest does not last.** The crown is the one height in this part of the forest from which a watch sees to the clearings of Norgaad, and the moot wants it as badly as the colony holds it. A company that clears the cleft takes the tor; a dry summer that drains the cistern while the southern nest presses on the league may do it first.
 
 > [!TIP]
 > The trapper's sword lies in the litter below the steps, with the other iron the parties have brought home. The keepers' long hold against the nests, the sealed store and its iron, the cistern and the moot's earlier company are this note's own account; a game master may change them.
