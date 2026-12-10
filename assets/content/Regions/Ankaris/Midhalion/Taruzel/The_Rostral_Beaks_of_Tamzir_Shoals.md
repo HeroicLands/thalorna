@@ -2,7 +2,7 @@
 shortcode: rostralbeaks
 name: {full: The Rostral Beaks of Tamzir Shoals, en: [The Squadron's Rams, The Rams of the Shoals]}
 type: miscgear
-description: "The cast-bronze rams of the Vilérian squadron destroyed in the Tamzir Shoals in 708 AF, still on the wrecks where the outlaws of the Shoals Brotherhood live; Yamuzel wants them on a column, the empire wants them home, and the Brotherhood's code forbids selling a single one."
+description: "The cast-bronze rams of the Vilérian squadron destroyed in the Tamzir Shoals in 628 AF, still on the wrecks where the outlaws of the Shoals Brotherhood live; Yamuzel wants them on a column, the empire wants them home, and the Brotherhood's code forbids selling a single one."
 tags: [artifact, taruzel]
 data:
   kind: miscgear
@@ -15,7 +15,7 @@ sohl: {system: {weightBase: 900, valueBase: 0, qualityBase: 0, durabilityBase: 2
 
 ## Overview {#overview}
 
-Each heavy warship of the Vilérian squadron that followed the war's flotilla into the [[place-tamzirshoals|Tamzir Shoals]] in 708 carried a ram at her bow: a beak of cast bronze longer than a man and heavier than a cart can carry, made to stave in a hull at the waterline. The squadron died in the Shoals, and its rams lie there still, on the wrecks among which the [[affiliation-shoalsbrthd|Shoals Brotherhood]] lives. Only a few have ever been seen above water. They are the most valuable thing in the Shoals, and nobody can buy one.
+Each heavy warship of the Vilérian squadron that followed the war's flotilla into the [[place-tamzirshoals|Tamzir Shoals]] in 628 carried a ram at her bow: a beak of cast bronze longer than a man and heavier than a cart can carry, made to stave in a hull at the waterline. The squadron died in the Shoals, and its rams lie there still, on the wrecks among which the [[affiliation-shoalsbrthd|Shoals Brotherhood]] lives. Only a few have ever been seen above water. They are the most valuable thing in the Shoals, and nobody can buy one.
 
 ## Who Holds It {#who-holds-it}
 
@@ -23,7 +23,7 @@ The Shoals hold them. At low water on a spring tide the stern-posts and ribs of 
 
 ## Its Story {#its-story}
 
-By the spring of 708 the Taruzelian flotilla had closed the island channels, and the empire sent some forty warships out of [[place-castamar|Kastamar]] to break the blockade ([[lore-tamzirbattle|The Battle of Tamzir Shoals]]). Its heaviest ships had three banks of oars and a bronze ram at the bow, and nothing in the islands could stand against one in open water. The flotilla drew the squadron into the Shoals. The deep-keeled warships took the sand on the falling tide, the fishing boats with rams spiked to their bows staved in their oars, and the fire-boats came down on the flood. In two days the squadron ceased to exist. Six warships were towed out as prizes, and the rest burned or broke up where they lay, their rams with them.
+By the spring of 628 the Taruzelian flotilla had closed the island channels, and the empire sent some forty warships out of [[place-castamar|Kastamar]] to break the blockade ([[lore-tamzirbattle|The Battle of Tamzir Shoals]]). Its heaviest ships had three banks of oars and a bronze ram at the bow, and nothing in the islands could stand against one in open water. The flotilla drew the squadron into the Shoals. The deep-keeled warships took the sand on the falling tide, the fishing boats with rams spiked to their bows staved in their oars, and the fire-boats came down on the flood. In two days the squadron ceased to exist. Six warships were towed out as prizes, and the rest burned or broke up where they lay, their rams with them.
 
 The halls of the veterans tell the battle as the islands' freedom. The navy at Kastamar tells it by the names of the drowned, cut on the mole.
 

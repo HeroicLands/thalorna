@@ -23,7 +23,7 @@ The dead do. The chain went into the trench with the household and the gold of t
 
 ## Its Story {#its-story}
 
-Zargandur fell in the second year of the Breaking, about 620 AF ([[lore-zargandfall|The Fall of Zargandur]]). The war-house's cavalry rode out of the north gate and died on the pasture, the house's princes among them, and the city fell by noon. On the third day the Zhoqarod drove the palace household out of the palace court and into a trench cut across the wash: the princes' women and children, the old officers, the guard, the clerks and the priests of the shrines.
+Zargandur fell in the second year of the Breaking, about 540 AF ([[lore-zargandfall|The Fall of Zargandur]]). The war-house's cavalry rode out of the north gate and died on the pasture, the house's princes among them, and the city fell by noon. On the third day the Zhoqarod drove the palace household out of the palace court and into a trench cut across the wash: the princes' women and children, the old officers, the guard, the clerks and the priests of the shrines.
 
 The fire-priests of the [[affiliation-tribestrzd|Tribes of Atarzád]] judged the gold of the Tellumi shrines unclean to the Flame and unfit to melt for any use of the Flame-born, and ordered it buried with those who had kept it. Cups, lamp-stands, seals and signets, the thin plates of gold the Tellumi lay on the eyes of their great dead, and the prince's chain of office went into the trench with the household. No names were read over it and no lamps were lit.
 

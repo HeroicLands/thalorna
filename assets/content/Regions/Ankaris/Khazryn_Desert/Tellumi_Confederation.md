@@ -204,7 +204,7 @@ What the Tellumi have is expertise. They are the water-engineers, irrigation-mas
 
 That dependence is the structural fact of the relationship. It is the reason Atarzád suppression of rebellion, however brutal, has always stopped short of depopulating the Tellumi quarters: the cities do not run without the people who keep their canals. Neither side finds the arrangement comfortable, and both have learned to live inside it.
 
-The last rising was in the Shirvan district about 706, and the Atarzád put it down under the last Zhudek their Council has acclaimed. The year after, the islands of [[place-taruzelrgn|Taruzel]] rose against the Vilérian Empire across the strait, and the Kingdom that shelters the exile courts was among those that helped them win their freedom ([[lore-taruzelwar|The Taruzelian War of Independence]]). Tellumi caravan-masters carry the houses' trade over the strait to the islands' ports, and at [[place-qudumel2|Kudumel]] they lodge in the southern courts of the Caravansary Quarter with the other Khazrin masters, in courts of their own apart from the Atarzád.
+The last rising was in the Shirvan district about 626, and the Atarzád put it down under the last Zhudek their Council has acclaimed. The year after, the islands of [[place-taruzelrgn|Taruzel]] rose against the Vilérian Empire across the strait, and the Kingdom that shelters the exile courts was among those that helped them win their freedom ([[lore-taruzelwar|The Taruzelian War of Independence]]). Tellumi caravan-masters carry the houses' trade over the strait to the islands' ports, and at [[place-qudumel2|Kudumel]] they lodge in the southern courts of the Caravansary Quarter with the other Khazrin masters, in courts of their own apart from the Atarzád.
 
 ## Religion
 

@@ -46,7 +46,7 @@ The tribes hold the caverns as the country's own lungs and bar them to strangers
 
 ## History {#history}
 
-The great unions of the steppe leave the east range at their edge. [[lore-thrdorqwnq|The Third Orghunoq]], about 548 AF, never seriously threatens Tantsou and does not reach its marches, and [[lore-hndrdbnnrs|the Storm of the Hundred Banners]], about 315 AF, goes round the western end of the Grazian wall, at the far end of the range from Idvaqor's [[place-estrnreach|Eastern Reach]].
+The great unions of the steppe leave the east range at their edge. [[lore-thrdorqwnq|The Third Orghunoq]], about 468 AF, never seriously threatens Tantsou and does not reach its marches, and [[lore-hndrdbnnrs|the Storm of the Hundred Banners]], about 235 AF, goes round the western end of the Grazian wall, at the far end of the range from Idvaqor's [[place-estrnreach|Eastern Reach]].
 
 What the range holds from earlier ages is unsigned. The cisterns of [[place-ruweq|Uruvaq]] are cut in the cavern rock and the walls beside them carry a painted script that no one reads; whoever cut them left no name. The tribes bar the caverns to strangers and keep the wells.
 

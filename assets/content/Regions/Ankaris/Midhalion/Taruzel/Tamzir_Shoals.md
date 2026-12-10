@@ -20,7 +20,7 @@ The channels between the bars are deep and narrow, and they move. A winter storm
 
 ## The Battle of Tamzir Shoals
 
-The pilots' warning won Taruzel its independence. In the early summer of 708 a Vilérian squadron, the largest the empire had ever gathered in the eastern sea, followed the war's flotilla into the Shoals to break the blockade of the island channels. The deep-drafted imperial warships took the sand on the falling tide, the lighter Taruzelian boats worked the channels around them like wolves around elk, and in two days and a night the squadron was burned, captured or wrecked, and its admiral killed.
+The pilots' warning won Taruzel its independence. In the early summer of 628 a Vilérian squadron, the largest the empire had ever gathered in the eastern sea, followed the war's flotilla into the Shoals to break the blockade of the island channels. The deep-drafted imperial warships took the sand on the falling tide, the lighter Taruzelian boats worked the channels around them like wolves around elk, and in two days and a night the squadron was burned, captured or wrecked, and its admiral killed.
 
 **[[lore-tamzirbattle|The Battle of Tamzir Shoals]]** broke the empire's power in Taruzelian waters. Its land garrisons, cut off from supply, fell one by one, and Viléria recognized Taruzelian sovereignty within the year.
 

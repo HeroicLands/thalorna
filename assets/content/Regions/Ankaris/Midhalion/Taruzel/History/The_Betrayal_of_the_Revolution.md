@@ -3,7 +3,7 @@ shortcode: taruzelbetrayal
 name: {full: The Betrayal of the Revolution, en: [The Betrayal, The Discharge]}
 type: lore
 subType: history
-description: "From about 709 AF the merchant guilds who paid for Taruzel's war write the Confederation's charter for themselves, discharge the veterans with a purse of silver, and outlaw the captains and militia leaders who will not be quiet; by about 710 the Confederation is an oligarchy in all but name, and the outlaws hold the island channels."
+description: "From about 629 AF the merchant guilds who paid for Taruzel's war write the Confederation's charter for themselves, discharge the veterans with a purse of silver, and outlaw the captains and militia leaders who will not be quiet; by about 630 the Confederation is an oligarchy in all but name, and the outlaws hold the island channels."
 tags: [history, taruzel, aftershoals]
 data:
   culture: taruzelianclt

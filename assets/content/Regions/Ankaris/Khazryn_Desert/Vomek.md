@@ -3,7 +3,7 @@ shortcode: wemaq
 name: {full: Vomek, en: [The Green Oasis]}
 type: place
 subType: site
-description: "A lush oasis of sweet water and heavy palms beside the Celestial Road where nobody camps, about 312 AF the ground on which a rising orghun broke the last tribe that refused him: a moderate blood-field of the quickening kind, where everything grows too well and sleepers dream the battle."
+description: "A lush oasis of sweet water and heavy palms beside the Celestial Road where nobody camps, about 232 AF the ground on which a rising orghun broke the last tribe that refused him: a moderate blood-field of the quickening kind, where everything grows too well and sleepers dream the battle."
 tags: []
 data:
   demonym: null
@@ -21,7 +21,7 @@ The water at Vomek is the best on the whole road. It comes up cold through white
 
 ## How It Was Made {#history}
 
-About 312 AF the orghun who would lead [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] came to the oasis at the head of the tribes already sworn to him, and the last tribe that refused to swear was camped at it. Some four thousand people were there, with their herds. The orghun put them to the sword over a morning and forbade anyone to lay them out. Their names were not spoken to the four winds. The tribe's dovaq was made to watch.
+About 232 AF the orghun who would lead [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] came to the oasis at the head of the tribes already sworn to him, and the last tribe that refused to swear was camped at it. Some four thousand people were there, with their herds. The orghun put them to the sword over a morning and forbade anyone to lay them out. Their names were not spoken to the four winds. The tribe's dovaq was made to watch.
 
 The water was sweet that year, as it was every year, and the dates fell on the bodies. The next spring the dead were gone to a skin of bone in grass already knee-high, and the grass has never been less.
 

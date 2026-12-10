@@ -51,7 +51,7 @@ The margin has the shortest memory and the longest dealings with the settled lan
 - **About 1000 BF to about 190 BF.** The westernmost city of [[lore-towercities|the Tower League]], at what is now the [[place-ruinsarkor|Ruins of Arkor]], stands nearest the Eastern March. The road reaches it first from the March side, and its tower is lit every night for eight centuries before the city is buried.
 - **158 BF.** A great host from the steppe comes over the eastern passes of Hellád in late summer and breaks itself on the spring-forts of the foothills ([[lore-heladwells|The Battle of the Wells]]). The eastern records name no khan.
 - **The Vilérian Empire's reach.** At its height the Empire drives a handful of forts into the western margin to watch the grass road east. [[place-roqid|Oroqid]] is one, and its cistern still fills. The tribes hold that the garrison was called away, not driven out, and keep the gate swept.
-- **About 548 AF.** [[lore-thrdorqwnq|The Third Orghunoq]] overruns the eastern fringe of Velanthia, and the Hosts of the steppe margin retake their ground for the river-princes within two generations ([[lore-hostsforpay|The Hosts Take Pay]]).
+- **About 468 AF.** [[lore-thrdorqwnq|The Third Orghunoq]] overruns the eastern fringe of Velanthia, and the Hosts of the steppe margin retake their ground for the river-princes within two generations ([[lore-hostsforpay|The Hosts Take Pay]]).
 
 ## Hooks {#hooks}
 

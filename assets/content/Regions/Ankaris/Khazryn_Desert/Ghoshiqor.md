@@ -55,8 +55,8 @@ The sands hold the oldest layers of the Khazrin, and nobody alive can name the p
 - **About 2200 to 1700 BF.** The lake falls over some five centuries, and the people fall with it. The tribes say the water drained down the wells and will return when the last of the builders' blood is paid for.
 - **About 1000 BF.** [[lore-towercities|The Tower League]] rises along the first road across the waste, its cities lit at night by towers: [[place-jilaq|Jilaq]], the chief city, and [[place-wilud|Vulud]], which the dunes later drown. The league digs the deep wells the road still drinks from.
 - **About 190 BF.** The steppe is forced into [[lore-frstorqwnq|the First Orghunoq]]. Jilaq refuses the tribute the union demands, and the city is killed in a day and a night. The wells of the road pass to the tribes of the sands, who keep them and sell passage.
-- **About 312 AF.** The orghun who will lead [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] comes to the Green Oasis and kills the last tribe that refuses his banner. [[place-wemaq|Vomek]] becomes the blood-field it is now ([[lore-wemaqbattle|The Battle of Vomek]]).
-- **About 548 AF.** [[lore-thrdorqwnq|The Third Orghunoq]] rides south down the spur in the week of the autumn market and kills everyone in [[place-qimod|Qiimod]]. The spur bends round the town ever since, and [[place-qisomrktcmp|Qiiso]], where the spur leaves the road, is the camp whose deepest well nobody claims to have cut.
+- **About 232 AF.** The orghun who will lead [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] comes to the Green Oasis and kills the last tribe that refuses his banner. [[place-wemaq|Vomek]] becomes the blood-field it is now ([[lore-wemaqbattle|The Battle of Vomek]]).
+- **About 468 AF.** [[lore-thrdorqwnq|The Third Orghunoq]] rides south down the spur in the week of the autumn market and kills everyone in [[place-qimod|Qiimod]]. The spur bends round the town ever since, and [[place-qisomrktcmp|Qiiso]], where the spur leaves the road, is the camp whose deepest well nobody claims to have cut.
 
 ## Hooks {#hooks}
 

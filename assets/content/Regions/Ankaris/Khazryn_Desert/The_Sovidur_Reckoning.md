@@ -47,15 +47,15 @@ The years of [Before the Lantern Union]{.name data-type="lore/calendar"} are cou
 
 The first orghun forced the tribes together and put the same demand to every city of the Tower League: pay tribute for the road. The cities refused, as their charter required, and the host took them one after another. The chief city of the league, [[place-jilaq|Jilaq]], held a season and fell in a day and a night. The union broke up when its orghun died, and the tribes went back to their wells.
 
-What the era left is a road with no cities on it. The light-towers still stand along it, the league's wells passed to the tribes who now sell water from them, and the dead of Jilaq are a thin blood-field that the road bends three days to avoid. The era runs five hundred and one years before the next banner rises. Its history is told in [[lore-frstorqwnq|the First Orghunoq]].
+What the era left is a road with no cities on it. The light-towers still stand along it, the league's wells passed to the tribes who now sell water from them, and the dead of Jilaq are a thin blood-field that the road bends three days to avoid. The era runs four hundred and twenty-one years before the next banner rises. Its history is told in [[lore-frstorqwnq|the First Orghunoq]].
 
-### The Hundred Banners (HB), from about 312 AF
+### The Hundred Banners (HB), from about 232 AF
 
 The second orghun came to [[place-wemaq|Vomek]] at the head of the tribes already sworn to him and killed the last tribe that refused his banner. Three years later the union went round the western end of the Grazian wall and became [[lore-hndrdbnnrs|the Storm of the Hundred Banners]]. It broke up over the winter its orghun died, after it had reached the walls of [[affiliation-kngdmmrdd|Amradad]].
 
 The era left the green oasis nobody camps at, the banner ground at the foot of [[place-wstrndscnt|the Western Descent]] and a march road lined with forts. It left the tribes with a story about themselves too: that the steppe, united, can take what it likes, and that it never keeps it. The era runs two hundred and thirty-six years. The battle that opened it is told in [[lore-wemaqbattle|the Battle of Vomek]].
 
-### The Silent Market (SM), from about 548 AF
+### The Silent Market (SM), from about 468 AF
 
 The third orghun rode down the spur in the week of the autumn market. The caravan town of [[place-qimod|Qiimod]] was full, its gate open for the fair, and by nightfall everyone in its walls was dead. The union overran the eastern fringe of [[place-velanthrgn|Velanthia]] and never threatened [[affiliation-tantsouempr|Tantsou]] seriously. It broke up on its orghun's death like the two before it.
 
@@ -66,10 +66,10 @@ The era left a town with its walls whole and nobody in it, a silence that kills 
 Each era's count is a fixed offset from a Vilérian year, and the day of the season is the same day of the Vilérian year, so only the year changes.
 
 The Silent Market
-: add 547 to the year for the year AF. 173 SM is 720 AF.
+: add 467 to the year for the year AF. 173 SM is 640 AF.
 
 [The Hundred Banners]{.name data-type="lore/calendar"}
-: add 311 for the year AF. 1 HB is 312 AF.
+: add 231 for the year AF. 1 HB is 232 AF.
 
 [The Lantern Union]{.name data-type="lore/calendar"}
 : the first 190 years fall before [[lore-thefounding|the Founding]], so subtract the year from 191 for the year BF. 1 LU is 190 BF and 190 LU is 1 BF. From 191 LU, subtract 190 for the year AF.

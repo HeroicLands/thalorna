@@ -23,7 +23,7 @@ The Flame is kept by the Toqel, the Keeper of the Unconsuming Flame and the seni
 
 ## Layers {#history}
 
-The Atarzád date the Flame from the Promise. At the end of their Exodus their forebears came down off the Diqraqor past Mount Shofar, and here, in their account, Ataros revealed himself to Yotekhor in a flame that burned three days and nights on bare stone. Yotekhor died on the slope below without entering the belt, and his tomb stands there. Under his successor, the Zhudek [Nozhikor]{.name data-type="being/npc"}, the tribes took four Tellumi cities in the War of the Twelve Years, about 619 to 630 AF, and the fire-temple of each city records as its first flame a lamp carried down from the shelf.
+The Atarzád date the Flame from the Promise. At the end of their Exodus their forebears came down off the Diqraqor past Mount Shofar, and here, in their account, Ataros revealed himself to Yotekhor in a flame that burned three days and nights on bare stone. Yotekhor died on the slope below without entering the belt, and his tomb stands there. Under his successor, the Zhudek [Nozhikor]{.name data-type="being/npc"}, the tribes took four Tellumi cities in the War of the Twelve Years, about 539 to 550 AF, and the fire-temple of each city records as its first flame a lamp carried down from the shelf.
 
 ## The Shelf
 

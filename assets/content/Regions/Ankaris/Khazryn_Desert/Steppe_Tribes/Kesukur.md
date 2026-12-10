@@ -79,7 +79,7 @@ The Voghalur feud sharpens it. The Voghalur want the union more than any tribe o
 
 ## Where They Come From {#history}
 
-About 312 AF the survivors of Vomek came over the dunes to the Kesukur, and the Khuvanur dovaq walked in after them on foot, said the names from dawn to dawn, and died on the Kesukur laying-out ground. The elders spoke their witnessed word at Todva in the first year of [[lore-hndrdbnnrs|the Hundred Banners]], and every eldest since has repeated it.
+About 232 AF the survivors of Vomek came over the dunes to the Kesukur, and the Khuvanur dovaq walked in after them on foot, said the names from dawn to dawn, and died on the Kesukur laying-out ground. The elders spoke their witnessed word at Todva in the first year of [[lore-hndrdbnnrs|the Hundred Banners]], and every eldest since has repeated it.
 
 ## Hooks {#hooks}
 

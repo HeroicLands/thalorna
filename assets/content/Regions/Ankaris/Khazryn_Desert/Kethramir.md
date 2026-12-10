@@ -40,7 +40,7 @@ The old [[affiliation-hsekethramir|House of Kethramír]]{.name}, the Tellumi pri
 
 ## History {#history}
 
-Kethramír is the fourth of the seven cities in order of founding, and its wells reach an aquifer the first Tellumi tapped. Before the Breaking it was the seat of the House of Kethramír, the house closest to the Shekhulukhem. The Tozhirod took it in the eighth year of the war, about 626 AF, the third of the four cities to fall, and the house has lived in exile at Amradad since.
+Kethramír is the fourth of the seven cities in order of founding, and its wells reach an aquifer the first Tellumi tapped. Before the Breaking it was the seat of the House of Kethramír, the house closest to the Shekhulukhem. The Tozhirod took it in the eighth year of the war, about 546 AF, the third of the four cities to fall, and the house has lived in exile at Amradad since.
 
 ## Hooks and Dangers
 

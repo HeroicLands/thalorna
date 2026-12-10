@@ -23,7 +23,7 @@ data:
 
 ## History {#history}
 
-Zargandur is the third of the seven cities in order of founding, and before the Breaking it was the seat of the war-house, whose cavalry was the strongest in the belt. In the second year of the war, about 620 AF, that cavalry rode out of the north gate to meet the Zhoqarod host and was killed to the last rider, the princes among them, and the city fell by noon ([[lore-zargandfall|The Fall of Zargandur]]). On the third day after the fall the palace household was driven into the trench at [[place-relvanvesul|Relvanvesut]]. The Zhoqarod raised the walls higher after the war and have held the city as their garrison since.
+Zargandur is the third of the seven cities in order of founding, and before the Breaking it was the seat of the war-house, whose cavalry was the strongest in the belt. In the second year of the war, about 540 AF, that cavalry rode out of the north gate to meet the Zhoqarod host and was killed to the last rider, the princes among them, and the city fell by noon ([[lore-zargandfall|The Fall of Zargandur]]). On the third day after the fall the palace household was driven into the trench at [[place-relvanvesul|Relvanvesut]]. The Zhoqarod raised the walls higher after the war and have held the city as their garrison since.
 
 ## Water
 

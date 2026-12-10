@@ -39,7 +39,7 @@ The Atarzád hold the city, and the University belongs to nobody. Its faculty in
 
 ## History {#history}
 
-The scholars' college on the copper spur was founded in the centuries after the seven cities, and the town grew round it. In the War of the Twelve Years, about 619 to 630 AF, the college kept its gates open to both sides, and the Atarzád took the city without a siege. The University has drawn its faculty from Tellumi, Atarzád and foreign scholars alike ever since.
+The scholars' college on the copper spur was founded in the centuries after the seven cities, and the town grew round it. In the War of the Twelve Years, about 539 to 550 AF, the college kept its gates open to both sides, and the Atarzád took the city without a siege. The University has drawn its faculty from Tellumi, Atarzád and foreign scholars alike ever since.
 
 ## Hooks and Dangers
 

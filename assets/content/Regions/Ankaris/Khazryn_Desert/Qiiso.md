@@ -23,7 +23,7 @@ For eleven months the place is a ring of black stones round a deep well, a few h
 
 ## Layers {#history}
 
-The camp meets at the deepest well on the road, and nobody on the road says who cut it. About 548 AF [[lore-thrdorqwnq|the third great union]] rode south down the spur that leaves Qiiso and killed everyone at the autumn fair of [[place-qimod|Qiimod]], and the spur has bent round that town ever since.
+The camp meets at the deepest well on the road, and nobody on the road says who cut it. About 468 AF [[lore-thrdorqwnq|the third great union]] rode south down the spur that leaves Qiiso and killed everyone at the autumn fair of [[place-qimod|Qiimod]], and the spur has bent round that town ever since.
 
 ## The Camp
 

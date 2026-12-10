@@ -65,7 +65,7 @@ The line moves when the water moves. An Atarzád settler family that cuts a new 
 
 ## Current Situation {#present}
 
-The feud between the two peoples is in a quiet phase, and the quiet is wearing thin. The last full rising, in the Shirvan district about 706, was put down by the last Zhudek the Council of the Twelve acclaimed, and the next is held overdue.
+The feud between the two peoples is in a quiet phase, and the quiet is wearing thin. The last full rising, in the Shirvan district about 626, was put down by the last Zhudek the Council of the Twelve acclaimed, and the next is held overdue.
 
 - **In the held cities,** [Aqeshat]{.name data-type="being/npc"} the Prophet preaches the Tellumi out of the quarters and her following grows. At Shirvan the great spring is falling, and the Ozhmarod fire-wardens blame the quarter.
 - **In the west,** [[being-hemvanaymern|Hemvanai of Mernagord]] has left an Atarzád offer of a trade compact unanswered, and the exile houses call the idea treason.
@@ -134,11 +134,11 @@ In the free oases the economy is the oasis economy it has always been: dates, pa
 
 Tellumi tradition holds that the first Tellumi came down from the Grazian Mountains in the deep first age and settled the great springs. The old houses hold that they came through [[place-vurdil|Vurdish]], and the houses of the west that they walked down [[place-wstrndscnt|the Western Descent]] ([[lore-comingdown|The Coming Down]]). The seven cities stand in the order of their founding: [[place-oasishirvn|Shirvan]], [[place-ashkarad|Ashkarad]], [[place-zargandur|Zargandur]], [[place-kethramir|Kethramír]], [[place-vahurdash|Vahurdash]], [[place-mehrnagord|Mernagord]] and [[place-ushtraber|Ushtra-ber]]. Their scribes keep the records on baked clay for nearly two thousand years before the Breaking, and hereditary princes rule the cities for most of three thousand. Vahurdash is given back to the desert by a drought in the deep past and is resettled beside the stones of Old Vahurdash within the last generation.
 
-- **About 315 AF.** [[lore-hndrdbnnrs|The Storm of the Hundred Banners]] goes round the Western Descent into Vedyara and Dunhara. The Tellumel is largely spared, because the storm-chief respects the Kingdom of Amradad's missions to its cities.
+- **About 235 AF.** [[lore-hndrdbnnrs|The Storm of the Hundred Banners]] goes round the Western Descent into Vedyara and Dunhara. The Tellumel is largely spared, because the storm-chief respects the Kingdom of Amradad's missions to its cities.
 - **In the years before the Breaking.** The Atarzád come off the stone uplands past Mount Shofar. In the Tellumi account the cities receive them as guests and settle them on marginal land at the edge of the belt.
-- **About 619 to 630 AF.** The war the Tellumi call Turem, the Breaking, and the Atarzád call the War of the Twelve Years ([[lore-turembrkng|The Breaking]]). The cities send to Amradad for help in its first years, and no host comes, because the Kingdom is occupied with a disputed succession. Zargandur falls in the second year ([[lore-zargandfall|The Fall of Zargandur]]), Ashkarad in the fifth, Kethramír in the eighth and Shirvan in the eleventh. Most of the Great Temple's archive burns with Shirvan.
-- **About 620 to 629 AF.** The princely houses of the four fallen cities go into exile in the Kingdom of Amradad, one by one, and are received as guests of the throne ([[lore-exilecoming|The Exile Houses Come to Amradad]]).
-- **About 660 AF.** The High Shekhul of Ahurdaen takes up the convening of the exile Council.
+- **About 539 to 550 AF.** The war the Tellumi call Turem, the Breaking, and the Atarzád call the War of the Twelve Years ([[lore-turembrkng|The Breaking]]). The cities send to Amradad for help in its first years, and no host comes, because the Kingdom is occupied with a disputed succession. Zargandur falls in the second year ([[lore-zargandfall|The Fall of Zargandur]]), Ashkarad in the fifth, Kethramír in the eighth and Shirvan in the eleventh. Most of the Great Temple's archive burns with Shirvan.
+- **About 540 to 549 AF.** The princely houses of the four fallen cities go into exile in the Kingdom of Amradad, one by one, and are received as guests of the throne ([[lore-exilecoming|The Exile Houses Come to Amradad]]).
+- **About 580 AF.** The High Shekhul of Ahurdaen takes up the convening of the exile Council.
 
 Mernagord and Ushtra-ber stay under their own princes. In the generations after the war the Council of the Twelve abolishes the formal bondage that binds the Tellumi survivors of the four cities, and the water-tax falls on Tellumi heads of household alone.
 

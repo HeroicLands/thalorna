@@ -39,7 +39,7 @@ The exiled [[affiliation-hseashkarad|House of Ashkarad]] lives on this arrangeme
 
 ## History {#history}
 
-Ashkarad is the second of the seven cities in order of founding, after [[place-oasishirvn|Shirvan]], and the Tellumi tapped the deep aquifers under it in its first centuries. Before the Breaking it was the seat of the craft-house, whose court was the most cosmopolitan in the belt. The Teghumod took it in the fifth year of the war, about 623 AF, the second of the four cities to fall, and the House of Ashkarad has lived in exile at Amradad since.
+Ashkarad is the second of the seven cities in order of founding, after [[place-oasishirvn|Shirvan]], and the Tellumi tapped the deep aquifers under it in its first centuries. Before the Breaking it was the seat of the craft-house, whose court was the most cosmopolitan in the belt. The Teghumod took it in the fifth year of the war, about 543 AF, the second of the four cities to fall, and the House of Ashkarad has lived in exile at Amradad since.
 
 ## Hooks and Dangers
 

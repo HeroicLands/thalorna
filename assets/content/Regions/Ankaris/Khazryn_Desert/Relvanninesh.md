@@ -23,7 +23,7 @@ The palace is built of the sand it stands on. The craft of the house was to fuse
 
 ## Layers {#history}
 
-The [Nimeshun]{.name data-type="affiliation/lineage"} were a cadet line of the craft house of Ashkarad, and they raised the palace in glass fused from the dune sand of their own small oasis. In the fifth year of the Breaking, about 623 AF, the Atarzád took [[place-ashkarad|Ashkarad]], and the household has sat in the palace ever since in the clothes of that year. The [Teghumod]{.name data-type="affiliation"}'s old factors tell of a column that rode up to the hill in that year, rode away at once and burned the wells. The oasis is a dry hollow now, and its garden a field of stumps.
+The [Nimeshun]{.name data-type="affiliation/lineage"} were a cadet line of the craft house of Ashkarad, and they raised the palace in glass fused from the dune sand of their own small oasis. In the fifth year of the Breaking, about 543 AF, the Atarzád took [[place-ashkarad|Ashkarad]], and the household has sat in the palace ever since in the clothes of that year. The [Teghumod]{.name data-type="affiliation"}'s old factors tell of a column that rode up to the hill in that year, rode away at once and burned the wells. The oasis is a dry hollow now, and its garden a field of stumps.
 
 ## The Household
 

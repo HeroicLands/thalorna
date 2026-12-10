@@ -65,7 +65,7 @@ The household is governed above all by the Tellumi law of the guest, and keeps i
 
 ## History {#history}
 
-Nimeshun is a cadet line of the craft house of Ashkarad, whose princes held a small oasis of their own and grew rich on silvered glass. When the Atarzád took Ashkarad in the fifth year of [[lore-turembrkng|The Breaking]], about 623 AF, the household of twelve was in the palace, and it has sat there since.
+Nimeshun is a cadet line of the craft house of Ashkarad, whose princes held a small oasis of their own and grew rich on silvered glass. When the Atarzád took Ashkarad in the fifth year of [[lore-turembrkng|The Breaking]], about 543 AF, the household of twelve was in the palace, and it has sat there since.
 
 ## Meeting It
 

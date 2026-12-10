@@ -23,7 +23,7 @@ Nobody has touched it. The [Zhoqarod]{.name data-type="affiliation/polity"} who 
 
 ## Its Story {#its-story}
 
-On the last morning of Zargandur, in the second year of the Breaking, about 620 AF, the war-house's cavalry rode out of the north gate to meet the Zhoqarod host on the pasture and died there to the last rider ([[lore-zargandfall|The Fall of Zargandur]]). The [[lore-turemrecital|Recitation of the Breaking]] names the riders one by one, and among them is Budishai, who carried the house's banner and did not drop it. The Recitation says the staff was found standing in the trench with the cloth rotted off it, and he beneath. No names were read over the field, and three days after the battle the Zhoqarod drove the bodies into the trench and filled it.
+On the last morning of Zargandur, in the second year of the Breaking, about 540 AF, the war-house's cavalry rode out of the north gate to meet the Zhoqarod host on the pasture and died there to the last rider ([[lore-zargandfall|The Fall of Zargandur]]). The [[lore-turemrecital|Recitation of the Breaking]] names the riders one by one, and among them is Budishai, who carried the house's banner and did not drop it. The Recitation says the staff was found standing in the trench with the cloth rotted off it, and he beneath. No names were read over the field, and three days after the battle the Zhoqarod drove the bodies into the trench and filled it.
 
 ## What It Does {#what-it-does}
 

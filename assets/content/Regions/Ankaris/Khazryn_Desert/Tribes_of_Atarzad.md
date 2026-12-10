@@ -127,7 +127,7 @@ Both reckonings are correct. The Atarzád do not deny that the Tellumi were here
 
 ## Current Situation {#present}
 
-The Tribes hold their four cities in what their own elders call a quiet phase. No Zhudek has been acclaimed since the Shirvan rising about 706, and [Khemozor of Zhoqarod]{.name data-type="being/npc"}, Rezhul of the largest tribe, is the man most likely to be acclaimed when the next crisis comes. The Toqel, [[being-sighotornozh|Sighotor son of Nozhikor]], is about eighty. [Aqeshat]{.name data-type="being/npc"} the Prophet preaches the imminent return of Yotekhor and the expulsion of the Tellumi from the cities; the Council of the Twelve has not decided whether to honor or repudiate her, and her following grows. The next Tellumi rising is held overdue, and word has come from the steppe of a union rising in the north.
+The Tribes hold their four cities in what their own elders call a quiet phase. No Zhudek has been acclaimed since the Shirvan rising about 626, and [Khemozor of Zhoqarod]{.name data-type="being/npc"}, Rezhul of the largest tribe, is the man most likely to be acclaimed when the next crisis comes. The Toqel, [[being-sighotornozh|Sighotor son of Nozhikor]], is about eighty. [Aqeshat]{.name data-type="being/npc"} the Prophet preaches the imminent return of Yotekhor and the expulsion of the Tellumi from the cities; the Council of the Twelve has not decided whether to honor or repudiate her, and her following grows. The next Tellumi rising is held overdue, and word has come from the steppe of a union rising in the north.
 
 ## Origins: The Bondage and the Exodus {#history}
 
@@ -243,7 +243,7 @@ The current generation is in a relatively quiet phase. The last full-scale rebel
 
 ### The Shirvan Rising and the Islands' War
 
-The last full-scale rebellion rose in the Shirvan district about 706. The Council of the Twelve acclaimed a Zhudek to put it down, and he died after he had done it; no Zhudek has been acclaimed since. The year after, the islands of [[place-taruzelrgn|Taruzel]] rose against the Vilérian Empire across the strait, and by 709 the Empire had recognized the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]] ([[lore-taruzelwar|The Taruzelian War of Independence]]). The tribes were no party to that war, and the desert knows it by its trade. The Teghumod ship to the Northern Fertile Region on Taruzelian hulls and bank with Taruzelian houses, and since the war the harbors their goods pass through answer to the Confederation and not to the Empire. The law against raiding into Taruzel stands as it did.
+The last full-scale rebellion rose in the Shirvan district about 626. The Council of the Twelve acclaimed a Zhudek to put it down, and he died after he had done it; no Zhudek has been acclaimed since. The year after, the islands of [[place-taruzelrgn|Taruzel]] rose against the Vilérian Empire across the strait, and by 629 the Empire had recognized the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]] ([[lore-taruzelwar|The Taruzelian War of Independence]]). The tribes were no party to that war, and the desert knows it by its trade. The Teghumod ship to the Northern Fertile Region on Taruzelian hulls and bank with Taruzelian houses, and since the war the harbors their goods pass through answer to the Confederation and not to the Empire. The law against raiding into Taruzel stands as it did.
 
 ## Famous Figures
 

@@ -45,9 +45,9 @@ In the ravines of the northern plateau, rock-cut tombs open into the cliffs, [[p
 
 The plateau's oldest dead are the Basin Builders'. About 2600 BF their rulers are laid in the ravine burial ground at [[place-osikor|Oshiqor]], south of the basin they farmed ([[lore-basinbldrs|The Basin Builders]]). No tribe claims the tombs, and the Atarzád hold them unclean.
 
-The Atarzád cross the plateau in the last leg of the Wandering, coming down off Diqraqor past [[place-mountshofar|Mount Shofar]] into the [[place-swoasisbelt|Tellumel]]. At Mount Shofar, by their account, the Promise is given to Yotekhor, who dies on its slope. About 619 AF the war the Atarzád call the Conquest begins in the belt below ([[lore-turembrkng|The Breaking]]). The Atarzád graze the plateau's southern slopes afterward and call the grazing theirs; the tribes of the plateau do not agree, and the line between them runs from well to well.
+The Atarzád cross the plateau in the last leg of the Wandering, coming down off Diqraqor past [[place-mountshofar|Mount Shofar]] into the [[place-swoasisbelt|Tellumel]]. At Mount Shofar, by their account, the Promise is given to Yotekhor, who dies on its slope. About 539 AF the war the Atarzád call the Conquest begins in the belt below ([[lore-turembrkng|The Breaking]]). The Atarzád graze the plateau's southern slopes afterward and call the grazing theirs; the tribes of the plateau do not agree, and the line between them runs from well to well.
 
-About 548 AF the spur that crosses the plateau begins to bend round Qiimod, where [[lore-thrdorqwnq|the Third Orghunoq]] kills the town at its autumn fair.
+About 468 AF the spur that crosses the plateau begins to bend round Qiimod, where [[lore-thrdorqwnq|the Third Orghunoq]] kills the town at its autumn fair.
 
 ## Hooks {#hooks}
 

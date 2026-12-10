@@ -5,7 +5,7 @@ name:
   en: [Taruzelian War of Independence, The War of Independence, The Taruzelian Secession]
 type: lore
 subType: history
-description: "In 707 AF the merchant princes of Taruzel bankroll a rising against the Vilérian Empire; the harbor militias lose on land, Khelathi gold keeps the rebellion solvent, and a flotilla of armed traders and fishing boats closes the island channels to imperial shipping until the empire sends its largest squadron to open them."
+description: "In 627 AF the merchant princes of Taruzel bankroll a rising against the Vilérian Empire; the harbor militias lose on land, Khelathi gold keeps the rebellion solvent, and a flotilla of armed traders and fishing boats closes the island channels to imperial shipping until the empire sends its largest squadron to open them."
 tags: [history, taruzel, thecore]
 data:
   culture: taruzelianclt
@@ -75,7 +75,7 @@ data:
 # terran_analog: "The Dutch Revolt and the American Revolution as merchants' rebellions carried by sailors and militias, with a foreign power's gold behind them. Departs: the war is short, it is won at sea by small craft, and its paymasters had settled the peace before the fighting ended."
 ---
 
-A dock foreman of [[place-besikar2|Besikar]] who drilled with the harbor militia in the first spring of the war dates its beginning from the morning the customs house on the Grand Harbor burned. "The guilds had printed the broadsheets all winter," he says. "That morning somebody believed them." The Taruzelian War of Independence began in 707, and within two years it had ended the empire's rule over the islands of [[place-taruzelrgn|Taruzel Region]] and made the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]].
+A dock foreman of [[place-besikar2|Besikar]] who drilled with the harbor militia in the first spring of the war dates its beginning from the morning the customs house on the Grand Harbor burned. "The guilds had printed the broadsheets all winter," he says. "That morning somebody believed them." The Taruzelian War of Independence began in 627, and within two years it had ended the empire's rule over the islands of [[place-taruzelrgn|Taruzel Region]] and made the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]].
 
 ## Under the Empire
 
@@ -117,7 +117,7 @@ On the islands the legions depended on the sea, because the hill roads were too 
 
 A flotilla fought that war. It was made of warships from the merchant fleets, armed traders, fishing boats with rams spiked to their bows and boarding planks on their decks, and harbor craft loaded with archers. Each was outmatched by the heavy warships of the Vilérian navy, but they were fast and numerous, and their captains knew every rock and current in the islands. They raided, retreated, drew imperial squadrons into unfamiliar water and refused the fleet engagement the empire wanted.
 
-In the summer of 708 the empire sent the largest squadron it had ever gathered in the eastern sea to break the blockade of the island channels, and the flotilla met it at the [[place-tamzirshoals|Tamzir Shoals]]. The battle is told in [[lore-tamzirbattle|The Battle of Tamzir Shoals]], and what the merchant princes made of the victory in [[lore-taruzelbetrayal|The Betrayal of the Revolution]].
+In the summer of 628 the empire sent the largest squadron it had ever gathered in the eastern sea to break the blockade of the island channels, and the flotilla met it at the [[place-tamzirshoals|Tamzir Shoals]]. The battle is told in [[lore-tamzirbattle|The Battle of Tamzir Shoals]], and what the merchant princes made of the victory in [[lore-taruzelbetrayal|The Betrayal of the Revolution]].
 
 ## What It Left {#what-it-left}
 

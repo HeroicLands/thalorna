@@ -22,7 +22,7 @@ It is a Tower of Silence. The Tellumi of Ashkarad and the farms around it have g
 
 ## Layers {#history}
 
-The Tellumi of Ashkarad have given their dead to the tower for as long as the city has had craft councils, and its stair is older than the conquest. The [Teghumod]{.name data-type="affiliation"} took Ashkarad in the fifth year of the Breaking, about 623 AF, and have held the road past the tower since. When the tower's dead stopped decaying, and when its Expositor was lost, the Delkoshekh of Azravan do not say.
+The Tellumi of Ashkarad have given their dead to the tower for as long as the city has had craft councils, and its stair is older than the conquest. The [Teghumod]{.name data-type="affiliation"} took Ashkarad in the fifth year of the Breaking, about 543 AF, and have held the road past the tower since. When the tower's dead stopped decaying, and when its Expositor was lost, the Delkoshekh of Azravan do not say.
 
 ## What Is Wrong
 

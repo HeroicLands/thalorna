@@ -68,7 +68,7 @@ A party that comes with a caravan lodges in its caravanserai, sleeps on the gall
 
 ## History {#history}
 
-Pashinar's main street is the foot of the old military road over Qalirel's pass, which the eastern legions cut between about 316 and 330, when they raised a line of hill forts across the interior of Taruzel's larger islands and paid the hill horsemen to garrison them ([[lore-easternline|The Eastern Line]]). The Empire kept the road up and paid the tribes to keep the forts. The Confederation does neither, and the forts stand ruined on the island's spine with the road running between them. On the spine above the valley stands [[place-ralumar|Ralumar]], a walled hilltop older than the conquest. The hill tribes' winter telling [[lore-roadpaidthrice|The Road Paid Three Times]] remembers the time of the forts, when the caravan masters who crossed the strait paid the empire's road toll at Pashinar.
+Pashinar's main street is the foot of the old military road over Qalirel's pass, which the eastern legions cut between about 236 and 250, when they raised a line of hill forts across the interior of Taruzel's larger islands and paid the hill horsemen to garrison them ([[lore-easternline|The Eastern Line]]). The Empire kept the road up and paid the tribes to keep the forts. The Confederation does neither, and the forts stand ruined on the island's spine with the road running between them. On the spine above the valley stands [[place-ralumar|Ralumar]], a walled hilltop older than the conquest. The hill tribes' winter telling [[lore-roadpaidthrice|The Road Paid Three Times]] remembers the time of the forts, when the caravan masters who crossed the strait paid the empire's road toll at Pashinar.
 
 ## Hooks {#hooks}
 

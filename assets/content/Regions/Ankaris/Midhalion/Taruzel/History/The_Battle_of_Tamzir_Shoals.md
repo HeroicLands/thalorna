@@ -3,7 +3,7 @@ shortcode: tamzirbattle
 name: {full: The Battle of Tamzir Shoals, en: [Battle of Tamzir Shoals, The Shoals]}
 type: lore
 subType: history
-description: "In the early summer of 708 AF the largest squadron the Vilérian Empire had sent into the eastern sea follows the Taruzelian flotilla into the Tamzir Shoals and is destroyed there in two days; the island garrisons fall within months, and Viléria recognizes the Confederation within the year."
+description: "In the early summer of 628 AF the largest squadron the Vilérian Empire had sent into the eastern sea follows the Taruzelian flotilla into the Tamzir Shoals and is destroyed there in two days; the island garrisons fall within months, and Viléria recognizes the Confederation within the year."
 tags: [history, taruzel, aftershoals]
 data:
   culture: taruzelianclt
@@ -106,11 +106,11 @@ data:
 # terran_analog: "Salamis and the Armada's end on the Irish coast, shoal water and small craft against heavy ships; the Dutch fireships. Departs: the defeated fleet is the imperial one, it is wrecked in two days in water chosen for it, and its hulls stay where they sank."
 ---
 
-In the veterans' halls of [[place-yamuzel2|Yamuzel]] the Battle of Tamzir Shoals is counted as two days and one night, and the old men give the night the most time. The battle was fought on the thirteenth and fourteenth of Brazemandi in 708, in the [[place-tamzirshoals|Tamzir Shoals]] west of [[place-khamisar|Khamisar]], and at its end the Vilérian Empire had no fleet in the eastern sea. The Confederation keeps the second day, the day of the victory, as its own: Yamuzel holds the [[lore-fleetreview|Fleet Review]] on it every year.
+In the veterans' halls of [[place-yamuzel2|Yamuzel]] the Battle of Tamzir Shoals is counted as two days and one night, and the old men give the night the most time. The battle was fought on the thirteenth and fourteenth of Brazemandi in 628, in the [[place-tamzirshoals|Tamzir Shoals]] west of [[place-khamisar|Khamisar]], and at its end the Vilérian Empire had no fleet in the eastern sea. The Confederation keeps the second day, the day of the victory, as its own: Yamuzel holds the [[lore-fleetreview|Fleet Review]] on it every year.
 
 ## The Squadron
 
-By the spring of 708 the Taruzelian flotilla had closed the island channels to imperial shipping, and the garrisons on the islands were short of food, men and pay. The empire's answer sailed from [[place-castamar|Kastamar]] at the end of spring: some forty warships, the largest squadron the empire had ever gathered in the eastern sea, with transports carrying marines and the garrisons' supplies. Its heaviest ships had three banks of oars and a bronze ram at the bow, and nothing in the islands could stand against one in open water.
+By the spring of 628 the Taruzelian flotilla had closed the island channels to imperial shipping, and the garrisons on the islands were short of food, men and pay. The empire's answer sailed from [[place-castamar|Kastamar]] at the end of spring: some forty warships, the largest squadron the empire had ever gathered in the eastern sea, with transports carrying marines and the garrisons' supplies. Its heaviest ships had three banks of oars and a bronze ram at the bow, and nothing in the islands could stand against one in open water.
 
 Its orders were to break the blockade and relieve the fortress over the narrows under Yamuzel's walls, which the empire still held. From the west, every route to the narrows passes through the channels around Khamisar, and the worst ground in those channels is the Shoals: a maze of sandbars, submerged rocks and hard currents, where a pilot reads the color of the water to find the channel and the channels move with every winter storm.
 

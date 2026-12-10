@@ -33,7 +33,7 @@ The veterans say that the Prize was the flagship of the squadron at the Shoals, 
 
 ## Layers {#history}
 
-She was one of the heavy warships of the imperial squadron destroyed at the Tamzir Shoals in the early summer of 708 ([[lore-tamzirbattle|The Battle of Tamzir Shoals]]), and after the war she was towed to Besikar and set in the stone dock. Her name was painted out on the day she came in and the Taruzelian flag raised above the place. Every year since, the veterans have brought their wreaths on the day of the battle, families have cut the names of their dead into her rail, and the Auric Compact's petition to have her broken up has come before the Council of Elders and been put off.
+She was one of the heavy warships of the imperial squadron destroyed at the Tamzir Shoals in the early summer of 628 ([[lore-tamzirbattle|The Battle of Tamzir Shoals]]), and after the war she was towed to Besikar and set in the stone dock. Her name was painted out on the day she came in and the Taruzelian flag raised above the place. Every year since, the veterans have brought their wreaths on the day of the battle, families have cut the names of their dead into her rail, and the Auric Compact's petition to have her broken up has come before the Council of Elders and been put off.
 
 ## What Is There Now {#present}
 

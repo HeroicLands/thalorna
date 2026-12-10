@@ -22,7 +22,7 @@ It is a deep shaft. A weighted line paid out from the lip runs for a hundred and
 
 ## Layers {#history}
 
-The gallery is among the oldest cut in the cliff, older than [[place-oasishirvn|Shirvan]], the first of the Tellumi cities, and no record says who sank the shaft. Shirvan fell to the Atarzád in the eleventh year of the Breaking, about 629 AF, its archive burned, and the [Ozhmarod]{.name data-type="affiliation"} have held the city since. Within the memory of the quarter's old men the great spring has begun to stand lower.
+The gallery is among the oldest cut in the cliff, older than [[place-oasishirvn|Shirvan]], the first of the Tellumi cities, and no record says who sank the shaft. Shirvan fell to the Atarzád in the eleventh year of the Breaking, about 549 AF, its archive burned, and the [Ozhmarod]{.name data-type="affiliation"} have held the city since. Within the memory of the quarter's old men the great spring has begun to stand lower.
 
 ## The Voice
 

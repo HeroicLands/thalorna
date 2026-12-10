@@ -38,7 +38,7 @@ The fortress is preparing for the [[lore-fleetreview|Fleet Review]], when the co
 
 ## History {#history}
 
-Vilérian engineers built the fortress to close the narrows to the empire's enemies, and an imperial garrison held it until the war. By the marines' account that garrison gave it up by treaty in the months after the Tamzir Shoals, and the first Taruzelian marines to march in found its stores full and its engines oiled. Since then it has been Yamuzel's, under a Warden named by the Admiral's Council, and its wall has been the councilors' stand for every Fleet Review since the first in 709.
+Vilérian engineers built the fortress to close the narrows to the empire's enemies, and an imperial garrison held it until the war. By the marines' account that garrison gave it up by treaty in the months after the Tamzir Shoals, and the first Taruzelian marines to march in found its stores full and its engines oiled. Since then it has been Yamuzel's, under a Warden named by the Admiral's Council, and its wall has been the councilors' stand for every Fleet Review since the first in 629.
 
 ## Hooks {#hooks}
 
