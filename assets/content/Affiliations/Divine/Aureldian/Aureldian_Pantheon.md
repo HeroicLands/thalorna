@@ -70,6 +70,31 @@ Two domains border each other. Ólvenia's prosperity includes courtship, seducti
 
 In [[place-helionis|Helionis]] the devotion to [[lore-zunelasdty|Zunelas]], the Veiled Dreamer, is kept as a tradition of its own, [[affiliation-mystrshlns|Mysteries of Helionis]], with its civic temples and its secret mystery cults.
 
+## The Tellings
+
+The faiths teach the Twelve through tellings, each given at a fixed moment and each ending in something the listener does.
+
+[[lore-twelvelots|The Drawing of the Lots]]
+: told by a priest of Árdavon before an estate is divided; the gods share the world by lot and leave one lot undrawn.
+
+[[lore-treelinethrd|The Thread at the Tree Line]]
+: told at Lusinia's shrines in Élavendre to travelers bound for the interior; the World-Weaver ties off her thread at the last tree.
+
+[[lore-ustaronburn|The Night Ústaron Burned]]
+: told by the Sacred Forge at the Festival of the Hearth; the Forge-Lord's open forge takes him, and the two faiths of the schism read the morning after differently.
+
+[[lore-selmorossilnc|The Silence Sélmoros Lent]]
+: told by a Threshold Keeper at a deathbed; a weaver carries the Silent Judge's silence for a season, until a question ends it.
+
+[[lore-pozerascrew|Pozeras Calls the Crew Home]]
+: told by a Kalipsan master to a new hand; the Wayfarer lost in the fog is called home by a woman reciting his drowned crew's names.
+
+[[lore-ardavonface|Árdavon's Second Face]]
+: told by the Twinblades at Ólvestra on the last night of the year; the Keeper of the Gates fights the Wild Beast in the gateway and makes the first bargain at a gate.
+
+[[lore-givenflower|The Flower Morvana Asked For]]
+: told by the priestesses of Lizelas at spring weddings; the first garden chokes on flowers that never fade, until the Nurturer gives away the one she loves most.
+
 ## The Ústaran Schism
 
 In Aureldian teaching, [[lore-ustarondty|Ústaron]], the Forge-Lord, embodies both the creative and destructive aspects of flame—the forge that shapes and the inferno that consumes. This duality split his worship roughly five hundred years ago when a faction within the Ústaran clergy declared that Ústaron's true nature was destruction, purification through fire, and the dominance of the strong over the weak.
