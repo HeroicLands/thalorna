@@ -55,9 +55,11 @@ data:
         - the record dates this only as within a few centuries of the arrival
 ---
 
-**The [[lore-flkkhazar|Khazár Folk]], the Deep Folk, could not feed themselves.** A hold grows nothing and cannot be supplied from outside—a people dependent on an outside larder can be starved by whoever holds the road, which the
-Khazari have never been willing to accept. They arrived into a world whose humans
-were hunter-gatherers, and hunter-gatherers cannot provision a hold.
+**The [[lore-flkkhazar|Khazár Folk]], the Deep Folk, could not feed themselves.** They cut their holds
+where the ores they value lie, in ground too poor to feed a city, and a hold lives two years in three
+asleep, waking for a decade on what its storehouses hold. A hold grows nothing and cannot be supplied from outside—a people dependent on an outside larder can be starved by whoever holds the road, which the
+Khazari have never been willing to accept. The storehouse had to be filled by farmers within reach of
+it, and the Khazari arrived into a world whose humans were hunter-gatherers, who cannot provision a hold.
 
 The Making of the First Farmers took place in the uplands around their first holds, where they taught the nearest peoples to farm: water-works,
 drainage, terracing, seed-storage, the granary—the crafts the Khazari are best at, and

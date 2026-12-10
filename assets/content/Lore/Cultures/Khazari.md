@@ -51,34 +51,32 @@ data:
     - name: "lubát"
       definition: "To glow, the glowing; as a name, Lubát, the Khazari name of the God of Dreams, whose light endures in deep places; built from the root l-b-t, as in labat (a glow, the light kept below), in the deed frame (the doing of it)."
   appearanceProfile:
-    frame: {medium: 3, heavy: 5, massive: 2}
-    eye_color: {grey: 3, dark_brown: 3, brown: 2, black: 1}
+    frame: {light: 2, medium: 6, heavy: 2}
+    eye_color: {grey: 1}
     hair_color: {black: 4, dark_brown: 4, grey: 2, brown: 1}
     skin_color: {light: 3, medium: 3, pale: 2, olive: 1}
     complexion: {rough: 3, weathered: 2, clear: 2, scarred: 1}
     hair_texture: {wavy: 4, curly: 3, straight: 3}
     hair_style: {long: 3, shoulder_length: 3, short: 2, braided: 1, knotted: 1}
-    facial_hair: {full_beard: 5, long_beard: 4, short_beard: 1}
-    facial_hair_genders: [female, male, nonbinary, none, other]
     face_shape: {broad: 4, square: 4, angular: 4}
     nose: {broad: 4, straight: 3, aquiline: 2, hooked: 1, crooked: 1}
     brow: {heavy: 4, bushy: 4, straight: 1}
     mouth: {wide: 3, full: 3, thin: 2, small: 1}
-    height: {female: {min: 4' 4", max: 5' 0"}, male: {min: 4' 8", max: 5' 4"}}
+    height: {female: {min: 5' 0", max: 5' 8"}, male: {min: 5' 4", max: 6' 1"}}
   english: {demonym: "Khazari", reading: "kuh-ZAR-ee", plural: "Khazari"}
 
 # terran_analog: "No human people. The governing attitude is the Sakuteiki's (11th-century Japanese garden manual): set each stone as the stone asks. The Khazari extend it to architecture, mining, craft and ethics."
 ---
 
-A traveler who climbs toward a Khazari hold sees cliffs: weathered rock, ledges, a few dark hollows, the stain where water runs down the face. Then a hollow turns out to be a window, a ledge a sill, and the stain a flue's dispersed smoke, and the whole face resolves into a city. The moment is a quiet one. Nothing was hidden; the city was finished to belong to its mountain, and it took the traveler that long to see it.
+A traveler who climbs toward a Khazari hold sees cliffs: weathered rock, ledges, a few dark hollows, the stain where water runs down the face. Then a hollow turns out to be a window, a ledge a sill, and the stain a flue's dispersed smoke, and the whole face resolves into a city. The moment is a quiet one. Nothing was hidden; the city was finished to belong to its mountain, and it took the traveler that long to see it. Two times in three the city is asleep, and what the traveler finds is a cold face, a few guardians at a gate, and farmers from the valley carrying sacks up to a storehouse door. The third time it is awake, and the whole cliff rings with hammers for a decade.
 
-That is the [[lore-flkkhazar|Khazari]] in one view. They look for what the stone wants to be and help it become that, and the same discipline governs their homes, their mines, their craft, their law and their worship. To a Khazár a mountain has a grain, a history and something close to a will, and a good life is lived in agreement with it.
+That is the [[lore-flkkhazar|Khazari]] in one view. They sleep through two decades in every three while their storehouses fill, they hear the world through the rock more than they see it, and they look for what the stone wants to be and help it become that. The same discipline governs their homes, their mines, their craft, their law and their worship. To a Khazár a mountain has a grain, a history and something close to a will, and a good life is lived in agreement with it.
 
 ## What the Stone Wants
 
 Good is accord with the mountain: work that follows the grain, opens what the rock already almost holds, and leaves the stone sounder than it found it. Evil is forcing. Cutting against the grain, cutting where no cut was needed, and driving a line the rock never offered are failures of respect for the mountain, and the Khazari judge them as moral failures.
 
-Listening is hard work. Knowing what a face of limestone will bear, where a granite will part cleanly and where a slate will flake takes deep knowledge, long patience and real skill, and a Khazár who waits without understanding is no better than one who strikes without understanding. The word for patience, _pazal_, is a word of the workshop before it is a word of temperament.
+Listening is meant literally. A Khazár is nearly blind and reads stone with the bare palm and the bare foot, by the tremor and the ring of it. Listening is also hard work. Knowing what a face of limestone will bear, where a granite will part cleanly and where a slate will flake takes deep knowledge, long patience and real skill, and a Khazár who waits without understanding is no better than one who strikes without understanding. The word for patience, _pazal_, is a word of the workshop before it is a word of temperament.
 
 A clumsy cut, a gharp, is therefore a serious matter. It is entered in the record of the work, it is answered by the person who made it, and it stays in the stone after everyone who saw it made is dead.
 
@@ -86,7 +84,7 @@ A clumsy cut, a gharp, is therefore a serious matter. It is entered in the recor
 
 A master is judged by how little she had to cut, and restraint, _khasp_, is the virtue the workshops prize above skill. The finest Khazari work, a _khispath_, is barely noticeable as work at all: a stair the rock nearly held, finished; a passage widened along a joint until it admits a laden carrier; a hall whose pillars are the columns the rock left standing. Praise goes to the economy of a solution, never to its size.
 
-Social success follows from that. A Khazár who is trusted with the first cut of a new passage, whose name is read in the craft-records beside work no apprentice could have done, and who is asked to look at another house's problem has succeeded. Failure is the reverse: a name attached to scars, to props, to rubble that had to be carried away because nobody listened first. Wealth matters less than either. Khazari gold is of extraordinary purity, and nobody inside a hold is admired for holding it.
+Social success follows from that. A Khazár who is trusted with the first cut of a new passage, whose name is read in the craft-records beside work no apprentice could have done, and who is asked to look at another house's problem has succeeded. Failure is the reverse: a name attached to scars, to props, to rubble that had to be carried away because nobody listened first. Wealth matters less than either. Nobody inside a hold is admired for holding gold.
 
 ## Worth Keeping
 
@@ -100,7 +98,9 @@ A hold is found before it is made. Where a mountain holds caves, the Khazari tak
 
 The Khazari disdain a straight line. Tunnels wind because they follow the rock's contours along joints, bedding planes, faults and overhangs, and a straight cut reads to them as proof that the stone was forced. The true line, _varn_, is the line the rock runs. A Khazari curve is irregular, because it is the rock's line and the maker only follows it.
 
-No two holds are alike, because no two mountains are, and none is laid out on a grid. Most homes are shallow, set into the cliff face rather than deep in the mountain, and nearly every one has an outer face with openings for air and daylight, shaped to follow the rock's natural lines so that they never jar the eye. Passages run inside the rock, linking homes, workshops and common rooms, so no road or worn path scars the face.
+No two holds are alike, because no two mountains are, and none is laid out on a grid. Most homes are shallow, set into the cliff face for its air and the warmth the sun leaves in the rock, and nearly every one has an outer face with openings shaped to follow the rock's natural lines so that they never jar the eye. Passages run inside the rock, linking homes, workshops and common rooms, so no road or worn path scars the face.
+
+Behind the homes, deeper in the rock, lies each house's chamber, where its sleepers lie through the slumber behind a sealed door. Deeper still lie the storehouses. A hold stands where its ore is, in ground too poor to feed it, so the storehouses decide its life: what they hold when the city wakes sets how long the waking lasts.
 
 The one work in which what the Khazari wanted led what the stone offered is [[place-khazarturn|Khazartúrn]]{.show} (see [[lore-khazarturn|the Fall of Khazartúrn]]).
 
@@ -108,7 +108,7 @@ The one work in which what the Khazari wanted led what the stone offered is [[pl
 
 A hold aims at harmony with its mountain and makes no great effort to hide that people live in it. The same ethic that shapes a home shapes how it handles its necessities.
 
-- **Light and air.** Homes take daylight and fresh air through their faces. The deeper rooms rely on shafts that follow the rock's own fractures.
+- **Air and light.** Homes take fresh air and the sun's warmth through their faces. The deeper rooms rely on shafts that follow the rock's own fractures. A Khazár tells day from night and little more by sight, so a hold's daily work is done by touch and ear, and its lamps burn for the rites below and for human visitors.
 - **Smoke.** Flues follow natural fissures and let smoke disperse along the face, so a hold does not sit under a plume.
 - **Movement.** The passages are inside the rock, so the face carries no roads, switchbacks or tracks.
 - **Spoil.** Little is cut, so little spoil is made. What is removed is reused or carried away, never dumped as a scar on the mountain.
@@ -116,21 +116,23 @@ A hold aims at harmony with its mountain and makes no great effort to hide that 
 
 ## Depth
 
-Depth carries weight. The deeper a space lies, the older, holier or more serious its purpose: shrines, tombs, mine workings, the _hukhard_ that is a hold's inmost hall, and the refuge all lie deep, and they are used less in daily life than the rooms near the light.
+Depth carries weight. The deeper a space lies, the older, holier or more serious its purpose: the chambers of the sleepers, the storehouses, shrines, tombs, mine workings, the _hukhard_ that is a hold's inmost hall, and the refuge all lie deep, and they are used less in daily life than the rooms near the face.
 
-Every hold keeps a **refuge**, a bamg-durákh, deep in the rock, where the whole population can be gathered and sealed off from an attacker. It is provisioned with stored food and with shafts and channels for light and air, so the hold can hold out for a long time. Defense is always a consideration, and a hold's founding is not complete until its refuge is found and readied.
+Every hold keeps a **refuge**, a bamg-durákh, deep in the rock, where a waking population can be gathered and sealed off from an attacker. It is provisioned with stored food and with shafts and channels for light and air, so the hold can hold out for a long time. Defense is always a consideration, and a hold's founding is not complete until its refuge is found and readied. A refuge serves a hold that is awake. In a slumber the sleepers cannot be roused in time and carried to it, and the hold's defense is its guardians, its wardens, and the distance an enemy must cover before the guardians hear it coming.
 
 Ordinary life happens near the light, in the shallow homes and the courts between them. People go down into the mountain for funerals, festivals, oaths and worship, and in times of war or catastrophe. A Khazár who is asked to come down is being told that something serious is about to happen.
 
 ## An Ordinary Day
 
-A Khazari day begins at the face. Light comes in at the openings, the household eats what the farmers at the gate sent up, since a hold grows nothing of its own, and the working members go along the inner passages to the workshops, the forges and the workings. Children go to their teachers with slate and chalk.
+A Khazár has two kinds of ordinary day: a day of the waking, which is nearly every day she lives, and a guardian's day in the slumber, which only some live and none forget.
 
-Before any cut, a worker listens. She taps the stone and hears how it rings, looks for the seam, follows it with her hand, and only then decides what the day's work is. Much of a working day is spent deciding not to cut. The rest goes on craft-records, on repairs to the work of earlier generations, and on the hand form of [[skill-drthrkscrpt|Pirzath]] in a wax tablet's accounts. Evenings are spent near the light again. Little of a Khazár's life is spent in the deep places, and that is why they matter.
+**A day of the waking** begins at the face. Warmth comes in at the openings, the household eats from the storehouse what the farmers of the valley filled it with, since a hold grows nothing of its own, and the working members go along the inner passages to the workshops, the forges and the workings. Children go to their teachers with slate and stylus. Before any cut, a worker listens. She taps the stone and hears how it rings, finds the seam, follows it with her hand, and only then decides what the day's work is. Much of a working day is spent deciding not to cut. The rest goes on craft-records, on repairs to the work of earlier generations, and on the hand form of [[skill-drthrkscrpt|Pirzath]] in a wax tablet's accounts. Evenings are spent near the face again. Little of a Khazár's life is spent in the deep places, and that is why they matter. A waking lasts about a decade, and a hold crowds into it everything a life asks for: marriages, namings, apprenticeships, the councils, the long works and the mining that the hold was cut for.
+
+**A guardian's day** begins in a silent hold. She walks the passages past the sealed chambers, lays her palm on the rock at the gate and listens down the valley, and goes out to meet the wardens who are bringing up the harvest. Together they count the sacks into the storehouse and enter the count. The rest of the day goes on mending what weather and water do to a hold over twenty years: a flue choked, a channel silted, a stair cracked by frost. A guardian keeps the hold's rites below with the other guardians, and keeps its tally of the stores against the day the city can wake.
 
 ## Freeing the Ore
 
-Mining is central to Khazari life. Ore and minerals are necessary and desirable, and freeing them from the stone is honorable work. It is done in an old and almost ritual manner, by techniques that do the stone as little harm as they can.
+Mining is central to Khazari life. The ores and stones the Khazari value are the reason a hold stands where it does, in remote and barren ground that cannot feed it, and freeing them from the stone is honorable work and most of the labor of a waking. It is done in an old and almost ritual manner, by techniques that do the stone as little harm as they can.
 
 Tunnels follow the rock's own lines, so the stone provides its own buttressing. That lets the Khazari drive long tunnels without timber or masonry supports, and a narv-butám, a long tunnel that needs no prop, is the miner's masterpiece. A mine that needs propping shows that the miners did not listen, and a prop, a _sakap_, is a mark of shame on the working and on the name in its record. [Dulkun of Khalv-gunáv]{.name data-type="being/npc"}, who cut the water-line of [[lore-longtunnel|The Long Tunnel]] without one, left a single saying in [[lore-gatharbuzan|The Sayings of the Masters]]. Miners say it of any prop they pass: [A prop is a question you did not ask, answered in timber.]{.verse} The mines Khazari engineers lay out for [[affiliation-tantsouempr|Tantsou]] follow the rock in the same way and need no timber.
 
@@ -138,11 +140,11 @@ Tunnels follow the rock's own lines, so the stone provides its own buttressing. 
 
 Apprenticeship begins with listening, samg. An apprentice, a _nabaf_, spends years learning to read stone (its kinds, its flaws, its stresses and its moods) before being trusted to strike it. The first years are spent sounding stone, following seams, watching masters decide where not to cut, and writing down what the stone did. An apprentice who asks too early for a hammer is told to listen another year, and taught the saying that is older than the chain of masters and closes [[lore-gatharbuzan|The Sayings of the Masters]]: _Dalkir sumág dalk, dalkir khusáp._ [The mason listens to the stone; the mason cuts little.]{.verse}
 
-The ladder of a life follows the same order, over a span that typically runs to four hundred years, with four hundred and twenty-five not uncommon and some reaching four hundred and fifty:
+The ladder of a life follows the same order. A Khazár's age is counted in years awake, a city's year of waking being the year that counts, and a full life runs to ninety to a hundred and ten of them. At one year awake in three that is two hundred and seventy to three hundred and thirty years of the calendar, so an apprentice told to listen another year waits a year of her own life and, if the city sleeps first, twenty years of the world's. The rungs are these:
 
 - **Children** learn the hand form of Pirzath on slate, learn the inner passages of their hold, and learn to tell sound stone from rotten by ear.
 - **Apprentices** listen, read and record, and strike nothing that matters.
-- **Workers** strike under a master's eye, enter their own cuts in the record, and swear their first oaths in the deep.
+- **Workers** strike under a master's ear, enter their own cuts in the record, and swear their first oaths in the deep. A worker may first be chosen to keep a slumber as a guardian.
 - **Masters** strike as a master does, _thummár_, and are trusted with the first cut of a passage, the reading of a new cave and the teaching of apprentices.
 - **The old**, whose hands fail before their ears do, teach listening and keep the records, and their judgment on a doubtful face is often asked for before a master's.
 - **The dying** set their work in order: what is finished is warranted, what is unfinished is given to someone who undertakes to take it up.
@@ -157,13 +159,13 @@ He is admired for restraint under pressure. When a passage is needed quickly, wh
 
 The admired Khazari woman is a finder, a _fakarir_: the one who reads a mountain from outside and says where its caves run, where its water moves and which face will take a home. A hold's founding is the finding of its cave, so a finder’s judgment is what every later generation lives inside. She knows limestone and its hollows, granite and its joints, where a spring will come through and where a cliff will shed in frost.
 
-Her standing is her own. Khazari women carry beards as men do, hold the same crafts, and are named from the same skeletons, and the senior craft of a hold descends through sisters as readily as through brothers. A finder is honored because a hold is only as sound as the cave it was given.
+Her standing is her own. Khazari women hold the same crafts as men, and are named from the same skeletons, and the senior craft of a hold descends through sisters as readily as through brothers. A finder is honored because a hold is only as sound as the cave it was given.
 
 ## Words for Stone, Two Forms of Letters
 
 The [[skill-khazarlng|Khazari tongue]] has a rich vocabulary for rock, fracture, water and the character of stone, as a seafaring people has many words for wind and sea. To follow a seam, _lubáz_, is one verb, and the living rock, _madak_, is one noun. The [[skill-khazarlng#lexicon|Khazari Lexicon]] holds the words. They count in sixteens, which halve to eight, four, two and one, so ore, stores and gate-shares divide among houses with no fraction left over.
 
-[[skill-drthrkscrpt|Pirzath]] has two forms. **Carved Pirzath**, _dalk-puráz_, is for what must last: oaths, laws, tombs and the founding of a hold, cut in stone, metal or wood. Its strokes are short and angled across the grain, never along it, and its line of text follows a seam, bedding line or natural edge of the stone rather than a ruled baseline, so no inscription runs straight. Reading carved Pirzath well means reading the stone. **The hand form of Pirzath**, _milgath_, is the everyday writing, flowing, curved and joined: slate and chalk for teaching, tallies and notes; wax tablets for drafts and accounts; ink on hide or parchment for letters and books; and thin sheets of lead or copper cut with a stylus for records meant to last without being monumental.
+[[skill-drthrkscrpt|Pirzath]] has two forms. **Carved Pirzath**, _dalk-puráz_, is for what must last: oaths, laws, tombs and the founding of a hold, cut in stone, metal or wood. Its strokes are short and angled across the grain, never along it, and its line of text follows a seam, bedding line or natural edge of the stone rather than a ruled baseline, so no inscription runs straight. Carved Pirzath is made to be read by touch: a Khazár reads an inscription with the fingertips, following the seam from letter to letter, and reading carved Pirzath well means reading the stone. **The hand form of Pirzath**, _milgath_, is the everyday writing, flowing, curved and joined, and it is scratched or pressed so that the finger can follow it as it follows the carved form: slate scratched with a stylus for teaching, tallies and notes; wax tablets for drafts and accounts; hide or parchment pressed with a stylus for letters and books; and thin sheets of lead or copper cut with a stylus for records meant to last without being monumental.
 
 The Khazari keep no single founding scripture. Their artifacts are records and objects:
 
@@ -172,6 +174,7 @@ The Khazari keep no single founding scripture. Their artifacts are records and o
 - **Oaths cut in the deep.** An oath sworn below is carved where it was sworn. _Dalík bant, maríg bant_, "oath of stone, oath of bone", is the strongest form of undertaking.
 - **The memorial objects**: the preserved tools and weapons of ancestors, which no outsider may touch.
 - **The account of the fall of Khazartúrn**, kept in the working archive of every hold and read aloud at intervals.
+- **The tally of the stores**, kept by the guardians through every slumber: what the wardens brought, what was stored, what spoiled, and the count that decides when the city may wake.
 
 A warrant is short. On a blade from a forge of Gald-vulád it reads:
 
@@ -186,7 +189,7 @@ _Gaz bumár, gaz fuvád_
 
 ## Craft as Prayer
 
-The Khazari are not much given to worship. The one they venerate is [Puthakun]{.name data-type="being/npc"} (see [[lore-khazararrv|the Coming of the Khazari]]), remembered as the servant of [[lore-goddreams|the God of Dreams]] (Lubát). Puthakun led the seven clans out of [Humadan]{.name data-type="place/world"} alive: he is the savior of the Khazari, and every line on [[place-worldthlrn|Thalorna]] runs back to someone he brought through. They honor him the way they honor any worker whose deed outlasts him. His name is kept, his deed is remembered below, and good work is the thanks a Khazár gives him. Lubát they recognize as Puthakun's master, the light that endures in deep places and the wisdom found in patient craft, and they ask little of the god and say little to it.
+The Khazari are not much given to worship. The one they venerate is [Puthakun]{.name data-type="being/npc"} (see [[lore-khazararrv|the Coming of the Khazari]]), remembered as the servant of [[lore-goddreams|the God of Dreams]] (Lubát). The deep song of beginnings remembers him bringing the seven clans through the crossing alive. In that telling he is the savior of the Khazari, and every line on [[place-worldthlrn|Thalorna]] runs back to someone he brought through. They honor him the way they honor any worker whose deed outlasts him. His name is kept, his deed is remembered below, and good work is the thanks a Khazár gives him. Lubát they recognize as Puthakun's master, the light that endures in deep places and the wisdom found in patient craft, and they ask little of the god and say little to it.
 
 Shaping stone and metal with skill and patience is itself a form of prayer: work offered in Puthakun's memory and in accord with the mountain, and an ordinary Khazár keeps faith chiefly by working well. Listening before a cut is the commonest act of devotion in a hold, and it is performed every working day.
 
@@ -194,9 +197,11 @@ The remembering is done below. Each hold keeps its shrines, _huzafal_, and its d
 
 ## The Year Going Down
 
-The Khazari year is marked by the occasions on which the whole hold goes down.
+The Khazari year is marked by the occasions on which the whole hold goes down. In a slumber the guardians go down alone and keep every one of them for the sleepers.
 
-- **The turning of the year.** The hold goes down to its deepest hall for a night, lamps are lit there, and the year's craft-records are read. The rite renews the hold's accord with its mountain, and [[lore-vardain|the Vardain]] beneath [[place-vorgald|Vorgald]] mark it in their own calendar.
+- **The turning of the year.** The hold goes down to its deepest hall for a night, lamps are lit there, and the year's craft-records are read. The rite renews the hold's accord with its mountain, and [[lore-vardain|the Vardain]] beneath [[place-vorgald|Vorgald]] mark it in their own calendar. In a slumber the guardians read the year's tally of the stores in place of the craft-records, since the craft-records of a sleeping hold are short.
+- **The waking.** When the tally says the stores will carry a waking, the guardians rouse the city, and its first act awake is to go down and hear the tally read and the account of everything decided in its sleep.
+- **The going to sleep.** On the last night of a waking the hold goes down together, names its guardians for the slumber, and hears them swear; then the households go to their houses' chambers and the doors are sealed behind them.
 - **The finding.** On the day its cave was found, a hold remembers its finder and reads its founding inscription. The feast reminds the hold that its cave was given to it.
 - **The reading of the account.** At its appointed intervals the account of Khazartúrn's fall is read aloud below. It is the hold's reminder of what it must prevent.
 - **Oath-days.** Undertakings that bind a house or a hold, the admission of an apprentice to strike, and the swearing of a worker to a house's craft are made below, and the oath is cut where it was spoken.
@@ -215,7 +220,7 @@ _Hiz bant hulágh, galdod thufár mardh._
 _Dalík bant, maríg bant._
 : da-LÍK BANT, ma-RÍG BANT — of-stone · oath · of-bone · oath — "Oath of stone, oath of bone."
 
-Joy is ordinary and lives near the light. Marriages, namings and the finishing of a long work are celebrated in the courts on the face, with food from the gate, singing that carries along the passages, and the finished work shown to the hold.
+Joy is ordinary and lives near the light. Marriages, namings and the finishing of a long work are celebrated in the courts on the face, with food from the storehouse, singing that carries along the passages, and the finished work shown to the hold.
 
 When a long work is shown to the hold, one voice gives the toast and the court answers it:
 
@@ -248,15 +253,17 @@ Penalties run the other way, and an apprentice learns them in the order he is li
 
 ## The Elders of the Houses
 
-Humans who deal with a hold speak of a lord of the mountain. Inside the rock you answer to the council of the elders: a hold is governed by the elders of its houses sitting together, and the same elders lead the rites below. The faces that judge your quarrel in the deep hall are the faces you see by lamplight at the turning of the year.
+Humans who deal with a hold speak of a lord of the mountain. Inside the rock you answer to the council of the elders: a hold is governed by the elders of its houses sitting together, and the same elders lead the rites below. The voices that judge your quarrel in the deep hall are the voices you hear at the turning of the year.
 
 There is no lord inside the rock, and the rule comes from the city every hold was measured against. In the early centuries of Khazartúrn one clan held the leadership of the city, the other clans contested it over farmland, mines and a fair share, and houses of two or three clans left to cut the first outlying holds. The record counts those departures as sendings, and every hold since has been governed by its council so that no single house can lead it. The council's finding from that quarrel, as [[lore-clansquarrel|The Quarrel of the Clans]] records it, is cut in the wall of every council-hall and opens: [Below, at the table, the elders of the houses of this hold together sit./First among them none sits.]{.verse}
 
-Which elders hear you depends on whom you quarrel with. A dispute inside your own house goes to its elders; a dispute with another house goes to the council of the hold; a matter that crosses holds goes to the elders of several holds together.
+Which elders hear you depends on whom you quarrel with. A dispute inside your own house goes to its elders; a dispute with another house goes to the council of the hold; a matter that crosses holds goes to the elders of several holds together, from whichever of those holds are awake.
+
+In a slumber the council sleeps with its hold, and the guardians decide what must be decided: what the wardens are paid, what is mended, who is turned away at the gate, and when the city wakes. Every decision is entered in the record for the council to read at the waking. The council can undo what can be undone, and it cannot give back the twenty years the guardians spent, so a waking council treads carefully with them.
 
 Say your house and a neighbor's both claim the credit for a passage, or both deny the blame for one. The case is tried in the deep hall. The hold's archive keeps every craft-record, and its keepers bring up the ones that bear on the case and read them aloud, and the elders judge from what is read. Where a record and an elder's memory disagree, the record stands, and the elder who misremembered answers for it. When you are called to speak, speak to what is written. The keeper [Kivil of Halb-zumád]{.name data-type="being/npc"} put the rule into [[lore-gatharbuzan|The Sayings of the Masters]] in two sentences every apprentice hears on the day of admission: [What is remembered is argued about. What is written is read.]{.verse}
 
-Your house also pays into the hold's common stores: labor, a share of its work and a share of what comes up from the gate. Part of what it pays goes down to the refuge and waits there in the caches.
+Your house also pays into the hold's common stores: labor, a share of its work and a share of what comes up from the valley. Part of what it pays goes down to the refuge and waits there in the caches, and part goes into the storehouses against the next waking.
 
 ## The Cut Outlasts the Cutter
 
@@ -276,9 +283,9 @@ The dead reach the living the same way. A forebear's sound work shelters a house
 
 ## What a Person Owes
 
-Count your debts the way an elder counts them for a new apprentice, from the rock inward. You owe the mountain a light hand, because every cut you make, it keeps. You owe your house your work, and the hold a share of its stores and your part in its defense. You owe the dead the keeping of their work: when a forebear's stair cracks, the mending is yours. You owe your teachers patience, which in your first years means another year of sounding stone when you are sure you are ready for the hammer. You owe an oath sworn below its keeping, and when the hold is sealed, you owe the refuge your place in it.
+Count your debts the way an elder counts them for a new apprentice, from the rock inward. You owe the mountain a light hand, because every cut you make, it keeps. You owe your house your work, and the hold a share of its stores and your part in its defense. You owe the dead the keeping of their work: when a forebear's stair cracks, the mending is yours. You owe your teachers patience, which in your first years means another year of sounding stone when you are sure you are ready for the hammer. You owe an oath sworn below its keeping, and when the hold is sealed, you owe the refuge your place in it. When the hold names you a guardian, you owe it a slumber: twenty years of your life spent awake while your household sleeps.
 
-Then turn the hand over. The hold owes you a house and a place inside the rock, a teacher who will not let you strike too soon, a share of its food and a place in its refuge. When you die, it owes you a tomb in the deep and a descendant to take up whatever you left unfinished.
+Then turn the hand over. The hold owes you a house and a place inside the rock, a teacher who will not let you strike too soon, a share of its food, a place in its refuge, and a chamber to sleep in with guardians at the gate. When you die, it owes you a tomb in the deep and a descendant to take up whatever you left unfinished.
 
 ## No One Outside the Rock
 
@@ -292,7 +299,7 @@ The only Khazár without a roof is an exile. That is the whole force of the sent
 
 If your hands fail you—a wrist crushed in the workings, a hand burned at the forge, fingers that stiffen with age while your ears stay sharp—you go on listening. Ears and judgment outlast hands. [Fardan of Hamk-dunák]{.name data-type="being/npc"}, who lost his right hand to a slipped block and read faces by ear for fifty years after, left the saying in [[lore-gatharbuzan|The Sayings of the Masters]]: [Ears outlast hands. Nobody tells you that until you need it.]{.verse} A worker who can no longer strike teaches apprentices, reads faces for the finders, or keeps the records. Your house feeds you, and when it cannot, the hold's stores feed your house.
 
-A hold grows nothing of its own and eats what its farmers send up to the gate, so it is never far from a hungry year. When the harvest fails, the elders open the refuge caches and apportion them by need: a household with four mouths and one pair of working hands draws more than the household beside it. When the harvest comes back, the caches are filled again before anything else.
+A hold grows nothing of its own and eats from storehouses its wardens filled, so a waking is never far from a hungry year. When the stores run short before their time, the elders open the refuge caches and apportion them by need: a household with four mouths and one pair of working hands draws more than the household beside it. If the caches will not carry the hold to the end of its year, the waking ends early and the hold goes to sleep hungry, and the guardians fill the caches again before anything else.
 
 ## House, Hold, Refuge
 
@@ -300,7 +307,7 @@ Help comes from the nearest ring first. A family short of bread in a lean month 
 
 Teaching works the same way. Say your house holds a forge, and you have the ear for reading a cave. Your own masters cannot teach what their craft does not hold, so a master of another house takes you as apprentice, and the payment is what the craft-record shows of you in the years after.
 
-Defense is the whole hold's charge: the watch on the approaches, the refuge and its stores, and the war against the [[lore-grukarfolk|Grukar]]. Kill a Grukar on sight, wherever you meet one, inside your own valleys or far beyond them. The Grukar are the weapon that destroyed Khazartúrn, and you have heard the account of that fall read aloud in the deep.
+Defense is the whole hold's charge while it wakes and the guardians' charge while it sleeps: the watch on the approaches, the refuge and its stores, and the war against the [[lore-grukarfolk|Grukar]]. A guardian at the gate listens down the valley through the rock and hears a party on the track hours before it arrives. Kill a Grukar on sight, wherever you meet one, inside your own valleys or far beyond them. The Grukar are the weapon that destroyed Khazartúrn in its slumber, and you have heard the account of that fall read aloud in the deep.
 
 At the gate the watch and the guard keep a call and an answer, and the third line is shouted by both:
 
@@ -315,15 +322,21 @@ _Dalk. Bant. Tanv-guráz._
 
 ## Clan, House and Line
 
-The Khazari came to Thalorna as seven clans, and every Khazár can recite a line back to one of the seven. A **house** is a line within a clan, named for the craft it holds, and the house is the unit of family. A house name descends from father to child and never changes. Marriage joins two houses without moving either spouse out of the house of their birth, so a woman of one house remains of it all her life and her children carry their father's. Membership is by birth into a house, and loss of it comes only by exile.
+Every Khazár belongs to one of seven clans and can recite a line back to it. Each clan is named for a master craft a sleeping city cannot do without, from the finders who choose where a hold is cut to the guardians' rota and the tally of the stores, and a clan's houses lie in many holds that sleep and wake on their own counts (see [[lore-flkkhazar|Khazár Folk]]). A **house** is a line within a clan, named for the craft it holds, and the house is the unit of family. Each Khazár sleeps in the chamber of the house of their birth, so a married couple lie in two chambers and their children in their father's, and the house is the company a Khazár goes to sleep with and wakes among. A house name descends from father to child and never changes. Marriage joins two houses without moving either spouse out of the house of their birth, so a woman of one house remains of it all her life and her children carry their father's. Membership is by birth into a house, and loss of it comes only by exile.
 
 A given name is chosen by the elders of the house, who answer for the choice, because a name is a charge laid on the child.
+
+## Argued Below
+
+The cycle is the one thing every Khazár lives by, and it is argued in every council-hall. A guardian back from twenty years at the gate sits beside an elder who slept through them, and the two do not see the same hold. Some houses want longer wakings and would buy them with more human farmers and more dealings with humans; others want fewer humans and longer sleeps, and would cut a waking short before they would widen a valley's debt. A few Khazari have stopped sleeping altogether and live their ninety to a hundred and ten years straight through, among the guardians. Every hold reads the same account of Khazartúrn, and some take from it a reason to trust no outsider, while others take proof that a city needs more guardians, human ones included.
+
+Holds argue with holds as well. A waking hold knows which of its neighbors sleep, and it can carry news to one or keep it back, send help when a neighbor's guardians ask for it or be slow about it, and buy the grain a rival's wardens would have stored. The clans cut across all of it, since a clan's houses sleep in many holds and its loyalties are older than any one of them.
 
 ## Seen From the Face
 
 A hold hides nothing on its face, and its inner life runs through passages a visitor never walks. Visitors see the face; being brought inside is an act of trust, _tamk_, and it is rarely extended. An outsider, a _vagaz_, who comes too close is turned away or ignored.
 
-The Vardain show the rule at the scale of a people. They have farmed for Vorgald for thousands of years and see its engineers at work in their valleys every day, and they are not invited in. When the plain fell, the Khazari admitted the refugees to the valleys beneath the hold; that admission, and the protection that goes with it, is the largest thing the Khazari have done for humans.
+The Vardain show the rule at the scale of a people. They have farmed for Vorgald for thousands of years, carry its stores up through every slumber and see its engineers at work in their valleys through every waking, and they are not invited in. When the plain fell, the Khazari admitted the refugees to the valleys beneath the hold; that admission, and the protection that goes with it, is the largest thing the Khazari have done for humans.
 
 Tantsou is the one human realm with a lasting relationship with the Khazari. There they hold imperial rank by function, as artisans, scholars, officers and a very few nobles, and they keep their own life inside their enclaves. Elsewhere the Khazari hold apart from the Senali, but the Khazari of Tantsou, cut off alike from their kindred across the wider world, have a bond with the Senali there and are close neighbors to them. They are few, and they command [[place-tantsouwall|the Palewall]] at its gates, along the stretches near the capital and in the north; see [[lore-elderraces|Elder Races]].
 
@@ -338,7 +351,7 @@ The ethic that forbids a needless cut in stone does not reach people. The Khazar
 ## See Also {#see-also}
 
 [[lore-flkkhazar|Khazár Folk]]
-: the people, their history and their holds
+: the people, their slumber, their clans, their history and their holds
 
 [[skill-khazarlng|Khazari Language]]
 : the tongue of skeletons and frames

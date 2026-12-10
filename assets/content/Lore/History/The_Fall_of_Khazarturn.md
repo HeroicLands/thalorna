@@ -18,7 +18,7 @@ data:
         - lore-flksenali
         - lore-grukarfolk
       summary: >-
-        A Senali outlaw takes up the Second Voice, a relic that speaks over Ahks and commands the hatched directly, and drives tens of thousands of Grukar against Khazartúrn. All thirty thousand inhabitants are killed. The Khazari lay their dead in their own chambers, clean the city, and seal it for all generations. The Old Compact ends here, the Senali hunt the outlaw down themselves and render no accounting, and the two Elder Races have had nothing to do with one another since.
+        A Senali outlaw takes up the Second Voice, a relic that speaks over Ahks and commands the hatched directly, and drives tens of thousands of Grukar against Khazartúrn while the city sleeps. Its guardians fail, and all thirty thousand inhabitants are killed, the sleepers in their chambers. The Khazari leave their dead in their own chambers, clean the city, and seal it for all generations. The Old Compact ends here, the Senali hunt the outlaw down themselves and render no accounting, and the two Elder Races have had nothing to do with one another since.
       standing: attested
       where:
         locus: [place-worldthlrn]
@@ -92,9 +92,13 @@ cooperate**, which is the constraint that has always kept the [[lore-grukarfolk|
 nuisance. [[miscgear-secondvoice|The Second Voice]] removes it, reaching the hatched directly and
 displacing the spawner's claim, so that Grukar of any number of tribes answer one will.
 
-Afterward the Khazari went back in. There were not remotely enough tombs, so they laid the dead in
-their own chambers—the smiths in their shops, the archivists among the records, the households in
-their halls—one by one, by name. Then they cleaned the city to the condition they had kept it in,
+The city was in its slumber. Its guardians held the gates and the refuge door and failed, and the
+sleepers died in their chambers without waking; a sleeping city cannot be roused in time to fight, and its
+refuge serves only a city that is awake.
+
+Afterward the other holds went in. There were not remotely enough tombs, and the sleepers were
+already in their own chambers, so the Khazari left them where they lay and carried the fallen
+guardians to the chambers of their houses, one by one, by name. Then they cleaned the city to the condition they had kept it in,
 blocked the skylights with granite dressed to the surrounding rock, shut the fountains off at their
 source, put the birds out, and sealed it. Khazartúrn is not a ruin. It is intact, in good order, and
 full of its people.

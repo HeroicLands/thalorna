@@ -14,7 +14,7 @@ data:
       depth: world
       sources: [place-worldthlrn, lore-flkkhazar, lore-flksenali]
       summary: >-
-        The two Elder Races hold a shared accord spanning much of Thalorna for twenty-eight centuries, beginning within a generation of the Khazari's arrival and ending on the day Khazartúrn falls. Under it they live and work together and produce what neither can produce alone: structures that marry living wood to shaped stone, artifacts that marry Senalian enchantment to Khazárian craft, and a worship of the god of dreams held in common. Neither people has ever stated the accord's terms, and neither has spoken to the other since it ended.
+        The two Elder Races hold a shared accord spanning much of Thalorna for twenty-eight centuries, beginning within a generation of the Khazari's first appearance and ending on the day Khazartúrn falls. Under it they live and work together and produce what neither can produce alone: structures that marry living wood to shaped stone, artifacts that marry Senalian enchantment to Khazárian craft, and a worship of the god of dreams held in common. Neither people has ever stated the accord's terms, and neither has spoken to the other since it ended.
       standing: attested
       where:
         locus: [place-worldthlrn]
@@ -55,7 +55,7 @@ data:
 ---
 
 For twenty-eight centuries The Old Compact let the [[lore-flksenali|Senali Folk]] and the [[lore-flkkhazar|Khazár Folk]] hold
-ground together. The accord opens within a generation of the Khazari arriving as seven clans, before
+ground together. The accord opens within a generation of the Khazari first appearing as seven clans, before
 [[lore-khazturnrsd|Khazartúrn was cut]], and it closes on the single day in 2427 BF when that city
 was killed. Nothing in the world has ever recorded what its terms were.
 
@@ -63,6 +63,8 @@ The Khazari account opens the accord with a refusal. Soon after the two peoples 
 envoy came to the clans and urged them to do as the Senali do: to draw back from the world's
 troubles and leave them to whoever stayed in it. The clans refused. Their answer, as their account
 keeps it, is that they had not come so far to hide. The Senali say nothing of the envoy, as they say nothing of the Khazari at all.
+
+Whatever its terms were, what the Khazari needed from it is plain from their bodies. A Khazari city sleeps two years in three and wakes on what its storehouses hold, so it needs its storehouses full and guardians for its sleepers, and a Senali grove could help feed a waking city. When the Compact broke, the Khazari turned wholly to humans for both.
 
 What it produced is the part the world can still touch. The Senali had the living world and the
 intangible; the Khazari had stone and metal and the enduring; and the fragments describe structures

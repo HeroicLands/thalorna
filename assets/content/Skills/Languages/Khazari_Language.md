@@ -28,7 +28,7 @@ data:
     - name: "Oath, law and measure"
       holds: "oath, law, record, reckoning, measure, tally, council, gift, shame and wrong, truth, justice, freedom and wealth"
     - name: Letters and writing
-      holds: "the carved and hand forms of Pirzath, ink, chalk, wax, stylus, the letter, the line of text"
+      holds: "the carved and hand forms of Pirzath, slate, wax, stylus, the letter, the line of text"
     - name: Song and telling
       holds: "song, lament, the telling and the account, charm, foretelling, riddle, saying, praise, the word, asking and answering, greetings and courtesies"
     - name: "Time and the mountain's seasons"
@@ -4221,13 +4221,13 @@ data:
     - form: nadak
       class: "n"
       field: Letters and writing
-      gloss: "ink"
+      gloss: "pressed writing, the line a stylus presses"
       root: "n-d-k"
       frame: bare
     - form: nadík
       class: adj
       field: Letters and writing
-      gloss: "inked, written in ink"
+      gloss: "written, pressed with a stylus"
       root: "n-d-k"
       frame: adjective
     - form: nadakir
@@ -4239,7 +4239,7 @@ data:
     - form: nudák
       class: v
       field: Letters and writing
-      gloss: "to write in ink"
+      gloss: "to write with a stylus"
       root: "n-d-k"
       frame: deed
     - form: hunadak
@@ -4251,26 +4251,26 @@ data:
     - form: sabaz
       class: "n"
       field: Letters and writing
-      gloss: "chalk"
+      gloss: "a mark on a surface, scratched or chalked"
       root: "s-b-z"
       frame: bare
     - form: sabíz
       variants: [sabizez]
       class: adj
       field: Letters and writing
-      gloss: "chalked, white-marked"
+      gloss: "marked"
       root: "s-b-z"
       frame: adjective
     - form: subáz
       class: v
       field: Letters and writing
-      gloss: "to mark with chalk"
+      gloss: "to mark a surface"
       root: "s-b-z"
       frame: deed
     - form: sibazath
       class: "n"
       field: Letters and writing
-      gloss: "a chalk mark, a tally in chalk"
+      gloss: "a mark made, a tally scratched on slate"
       root: "s-b-z"
       frame: done thing
     - form: bakas
@@ -12562,8 +12562,8 @@ data:
     - {root: h-r-t, sense: "a letter, a character; to read writing", field: letter}
     - {root: l-n-r, sense: a line of writing, field: letter}
     - {root: m-l-g, sense: the flowing hand; to write in it, field: letter}
-    - {root: n-d-k, sense: ink; to write in ink, field: letter}
-    - {root: s-b-z, sense: chalk; to mark with chalk, field: letter}
+    - {root: n-d-k, sense: pressed writing; to write with a stylus, field: letter}
+    - {root: s-b-z, sense: a mark on a surface; to mark, field: letter}
     - {root: s-v-k, sense: "plain, unmarked", field: letter}
     - {root: z-t-l, sense: a stylus; to scratch with a stylus, field: letter}
     - {root: b-k-s, sense: wax; a wax tablet, field: letter}
@@ -13109,7 +13109,6 @@ data:
     - {name: The Deep Folk, tongue: translation}
     - {name: The Stone-Wrights, tongue: translation}
     - {name: The Under-Kin, tongue: translation}
-    - {name: The Forge-Born, tongue: translation}
     - {name: Khazari Language, tongue: translation, built: [khazari]}
     - {name: khazari, tongue: gloss, built: [khazari]}
     - {name: Elder Tongue, tongue: translation}
@@ -13508,7 +13507,7 @@ Letter forms
 : Flowing and curved, and joined within a word
 
 Media
-: Ink or a stylus on slate and chalk (teaching, tallies, notes), wax tablets (drafts and accounts), hide or parchment (letters and books), and thin sheets of lead or copper cut with a stylus (records meant to last without being monumental)
+: Scratched or pressed with a stylus so a fingertip can follow it: slate scratched with a stylus (teaching, tallies, notes), wax tablets (drafts and accounts), hide or parchment pressed with a stylus (letters and books), and thin sheets of lead or copper cut with a stylus (records meant to last without being monumental)
 
 Carved Pirzath writes the three consonants of a skeleton larger than the vowels of the frame, so a carved word shows its own grammar: the bone is cut deep and the binding is scored between. A Khazari reader takes in the skeleton first and the frame second, which is how a worn inscription can still be read when half the vowel-scoring has weathered away. The hand form marks the skeleton with a heavier stroke.
 

@@ -23,7 +23,7 @@ data:
 
 # Appearance {#appearance}
 
-Gatharan is a dead Khazár, short and broad in the build of his people and bearded as every adult Khazár was, and as still as stone. No breath moves him, and the cold of his presence reaches you before his eyes do. On his person is a ring set with dark ore, and the cold is strongest at it.
+Gatharan is a dead Khazár, with the filmed, pale eyes and the bare, broad palms of his people, and as still as stone. No breath moves him, and the cold of his presence reaches you before his eyes do. On his person is a ring set with dark ore, and the cold is strongest at it.
 
 # Dossier {#dossier}
 

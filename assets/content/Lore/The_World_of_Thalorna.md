@@ -60,7 +60,7 @@ The [[lore-flksenali|Senali]], whom humans also call the Elder Folk. A slight, g
 
 #### Khazari
 
-The [[lore-flkkhazar|Khazari]]. The Deep Folk. The Stone-Wrights. A shorter, broader, immensely strong people who inhabit mountain holds in the cliff faces and the caves behind them, worked with engineering skill no human can match. Like the Senali, they are vanishingly rare, deeply insular, and uninterested in human politics. Humans know their metalwork, stonework and engineering mostly from ancient ruins and priceless artifacts from an age before humanity.
+The [[lore-flkkhazar|Khazari]]. The Deep Folk. The Stone-Wrights. A nearly blind people who hear the world through stone, sleep two years in three, and inhabit mountain holds in the cliff faces and the caves behind them, worked with engineering skill no human can match. Like the Senali, they are vanishingly rare, deeply insular, and uninterested in human politics. Humans know their metalwork, stonework and engineering mostly from ancient ruins and priceless artifacts from an age before humanity.
 
 #### The Old Compact
 

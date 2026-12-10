@@ -23,7 +23,7 @@ data:
 
 # Appearance {#appearance}
 
-Fivid is a dead Khazár, short and broad in the build of her people and bearded as every adult Khazár was, and as still as stone. No breath moves her, and the cold of her presence reaches you before her eyes do. On her person is a bracelet set with dark ore, and the cold is strongest at it.
+Fivid is a dead Khazár, with the filmed, pale eyes and the bare, broad palms of her people, and as still as stone. No breath moves her, and the cold of her presence reaches you before her eyes do. On her person is a bracelet set with dark ore, and the cold is strongest at it.
 
 # Dossier {#dossier}
 

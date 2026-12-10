@@ -59,7 +59,7 @@ A **lake** lies on the valley floor below the cliff, so still that the songs see
 at noon it shines like worked silver. The seven looked down on it day and night, because each tower
 was a **watch-tower** as well as a clan's seat. Every clan kept its own tower manned at every hour,
 and the Gurráz, the clan whose craft is guarding, kept the rota that said who stood the watch in
-which tower and when.
+which tower and when. In the city's slumbers the watch was the guardians' alone.
 
 ## Seen From Within
 
@@ -115,6 +115,12 @@ That is the detail the songs keep returning to, and it settles the question bett
 could. Birds came in at the skylights, and stayed, and nested in the high galleries, and were left alone—because a hall that a bird will live in is not a room. Whatever the Khazari had been trying to build,
 the birds are the proof they achieved it.
 
+The songs are Senali songs, and they tell what sighted guests saw. The Khazari, who are nearly blind,
+met the same halls with other senses: sun that warmed the floor and moved across it through the day,
+air that moved under the vaults, water sounding in every thoroughfare, and birdsong in the galleries,
+all of it open country to the ear and the skin. The painted skies were made for the eyes of guests; to their makers they
+were a play of light and shadow overhead.
+
 The Deep Folk are not, by reputation, a people given to display. Khazartúrn is the exception and was always
 understood to be. It was the thing they made when they were doing their best.
 
@@ -166,15 +172,20 @@ the city fell—and it did not matter, which is the part the Khazari have never 
 
 ## The Calamity
 
-In 2427 BF Khazartúrn was destroyed by Grukar, in numbers and under a coordination that should not have
+In 2427 BF, during one of its slumbers, Khazartúrn was destroyed by Grukar, in numbers and under a coordination that should not have
 been possible, **driven by a renegade of the [[lore-flksenali|Senali]]** who had taken up [[miscgear-secondvoice|the Second Voice]]—a relic that speaks over Ahks and commands the hatched
 directly.
 
 It was not a war and it was not a siege. It was **a single act of genocide**, carried out on a city that
 had been built against every threat anyone had ever imagined, and it killed **everyone**.
 
+The city was **asleep**. Most of its people lay in their chambers, and a sleeping city cannot be roused
+in time to fight. Its guardians were awake, and few.
+
 Khazartúrn **had a refuge**, as every hold has, deep in the rock and provisioned to hold out for a long
-time. It was built for an enemy that tires and breaks, as Grukar always do. The compelled horde did neither.
+time. It serves a city that is awake, and it was built for an enemy that tires and breaks, as Grukar
+always do. The guardians held its door, and the compelled horde neither tired nor broke. The guardians
+failed, and the sleepers died in their chambers without waking.
 
 The renegade's quarrel was with the hinterland: a city that could not feed itself, reshaping the living
 world to keep itself fed (see [[miscgear-secondvoice|the Second Voice]]). That is the whole of the link
@@ -191,9 +202,11 @@ they did there is the part of the account that is read aloud.
 
 There were not remotely enough tombs. A city prepares graves at the rate a city dies, and Khazartúrn had
 lost thirty thousand in a matter of days. So they did not attempt to bury them in the ordinary way.
-**They laid the dead in their own chambers**—each in the rooms where they had lived and worked, the
-smiths in their shops, the archivists among the records, the households in their halls—and did it one
-by one, by name, over a period the account states plainly and which is not comfortable reading.
+**They left the dead in their own chambers.** The sleepers were already there, each in the chamber of
+his house where he had lain down at the end of the last waking, and they were left where they lay. The
+guardians who fell at the gates and the refuge door were carried to the chambers of their houses and
+laid beside them, one by one, by name, over a period the account states plainly and which is not
+comfortable reading.
 
 Then they **cleaned the city**. Every gallery, every stair, every hall, restored so far as it could be
 to the condition it had been kept in. To a Khazár the reason needs no explaining: it was the finest thing they had ever made, and it was not
@@ -232,7 +245,7 @@ Everything, unaltered, in the dark.
 
 Nothing is ruined and nothing is disordered. The colonnades stand, the galleries stand, the painted market
 skies are overhead exactly as they were painted, the stone still finished like spun glass, and thirty
-thousand Khazari lie in the rooms where they lived. It is all perfectly kept and it has been perfectly
+thousand Khazari lie in the chambers where they lay down to sleep. It is all perfectly kept and it has been perfectly
 kept for three thousand years.
 
 And it is **completely dark, and completely silent.**
@@ -241,7 +254,8 @@ Anyone who ever got in—and no one has—would see it by whatever light they ca
 splendor entirely intact and entirely unable to do what it was built for. Halls raised to hold daylight,
 holding none. Market circles painted as open sky, under torchlight. Vaults hundreds of feet up, out of
 reach of any lamp, so that the greatest rooms ever made would register only as a cold draft and an echo
-and no ceiling at all.
+and no ceiling at all. The warmth, the moving air, the water and the birds that made the halls open
+country to their makers are gone with the light.
 
 Bright and airy, made dim and vast. That is the whole of what the Khazari did to Khazartúrn in order to
 keep it, and they did it deliberately, and they would do it again.

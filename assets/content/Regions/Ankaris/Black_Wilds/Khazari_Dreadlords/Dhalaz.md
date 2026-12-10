@@ -23,7 +23,7 @@ data:
 
 # Appearance {#appearance}
 
-Dhalaz was a Khazár woman, short and broad in the build of her people and bearded as every adult Khazár is.
+Dhalaz was a Khazár woman, with the filmed, pale eyes and the bare, broad palms of her people.
 
 # Dossier {#dossier}
 

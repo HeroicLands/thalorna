@@ -23,7 +23,7 @@ data:
 
 # Appearance {#appearance}
 
-Hadarin was a Khazár man, short and broad in the build of his people and bearded as every adult Khazár is.
+Hadarin was a Khazár man, with the filmed, pale eyes and the bare, broad palms of his people.
 
 # Dossier {#dossier}
 

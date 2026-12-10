@@ -55,8 +55,10 @@ Khazartúrn—the greatest city the Khazari ever built, and at that date the gre
 work of any people on Thalorna.
 
 It was not a war and not a siege. It was a single act of genocide against a city of thirty thousand,
-carried out by an army that should not have been able to exist, and **it killed everyone**. The Khazari
-afterward laid their dead in their own chambers, cleaned the city, and sealed it as a tomb.
+carried out by an army that should not have been able to exist, and **it killed everyone**. The city
+was in its slumber: its guardians failed at the gates, and its sleepers died in their chambers without
+waking. The Khazari afterward left their dead in their own chambers, cleaned the city, and sealed it
+as a tomb.
 
 ## Why
 
@@ -122,9 +124,9 @@ The possibilities are all bad. It is on the sea floor, in which case the sea flo
 occasionally reach. It is on a shore somewhere, in the hands of someone who does not know what they
 have. Or it is in the hands of someone who does.
 
-The Khazari assume the worst, and their doctrine follows from it: **Grukar are ammunition.** The only
-defense against a weapon that may still exist is that there is nothing within reach of a hold for it to
-pick up. They kill Grukar on sight, everywhere, without exception—knowing perfectly well that the
+The Khazari assume the worst, and their doctrine follows from it: **Grukar are ammunition.** A
+sleeping city cannot defend itself, and the only defense against a weapon that may still exist is that
+there is nothing within reach of a hold for it to pick up. They kill Grukar on sight, everywhere, without exception—knowing perfectly well that the
 Grukar were the Second Voice's first victims and chose none of it.
 
 ## See Also {#see-also}

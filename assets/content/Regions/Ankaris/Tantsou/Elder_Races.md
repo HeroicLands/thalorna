@@ -39,7 +39,7 @@ The Palewall, the great wall on the empire's boundary, stands beyond the norther
 
 **The Senalian forests** are old woods where few humans go. The Senali keep their traditions there and work their own magic, and to the human villages at the forest edge the woods are strange country. The empire leaves the forests to them on the understanding that they stay loyal, and the Senali send out rare herbs, medicinal plants and, now and then, an enchanted thing in return.
 
-**The Khazárian strongholds** are holds found, not made, in the cliff faces of high places, with deep refuges in the rock behind them. They are all but impregnable, and they are the centers of Khazárian mining, metallurgy and smithing. The Khazari keep their inner life to themselves and share a fraction of what they know. The empire depends on their weapons, armor and fortifications, and in exchange leaves the strongholds alone, on condition that the Khazari help defend the empire in war.
+**The Khazárian strongholds** are holds found, not made, in the cliff faces of high places, with deep refuges in the rock behind them. They are all but impregnable, and they are the centers of Khazárian mining and engineering. The Khazari keep their inner life to themselves and share a fraction of what they know. The empire depends on their mines, engineering and fortifications, and in exchange leaves the strongholds alone, on condition that the Khazari help defend the empire in war. Like every Khazari hold, a stronghold sleeps about two decades in every three and wakes for a decade on what its storehouses hold, and in Tantsou the imperial granaries fill those storehouses. The strongholds sleep and wake on different counts, so the Khazari of the waking strongholds and the guardians of the sleeping ones keep the wall's key parts between them.
 
 The empire's registers enter the enclaves and strongholds of the line under names of their own:
 
@@ -65,7 +65,7 @@ The Earthshatter brought down Khazari holds and tore up Senalian woods on the li
 
 ## Suspicion on Both Sides
 
-The Elder peoples are inside the caste system and remain distinct from it, and the tension never goes away. Humans regard them with suspicion, envy and awe, for their long lives and their magic. A Khazár typically lives four hundred years, four hundred and twenty-five is not uncommon, and some reach four hundred and fifty. The Elder peoples find humans short-sighted and driven by ambition instead of wisdom.
+The Elder peoples are inside the caste system and remain distinct from it, and the tension never goes away. Humans regard them with suspicion, envy and awe, for their long lives and their magic. A Khazár lives ninety to a hundred and ten years awake, and since a stronghold sleeps two years in three, those years take two hundred and seventy to three hundred and thirty years of the calendar. The Elder peoples find humans short-sighted and driven by ambition instead of wisdom.
 
 **The human view.** The ruling castes fear that the Elder peoples could unsettle the human order, and laws and customs limit their power and influence, some openly and many quietly.
 

@@ -85,11 +85,14 @@ the valley half:
 - **The Vardain feed them**, and this is not a courtesy but the arrangement's foundation. Grain,
   cheese, meat, fodder and fuel go up to the [Gate]{.name data-type="place/structure"} on a schedule unaltered in centuries. The Khazari
   grow nothing, will not depend on imported food, and therefore cannot hold Vorgald without farmers.
+  Vorgald sleeps two years in three, and through every slumber the Vardain carry the harvest up to
+  its storehouses and count it in beside the hold's guardians; how full the storehouses stand decides
+  when the hold wakes and how long the waking lasts.
 - **The Khazari make the farming possible, and keep it possible.** Water-works, drainage, terrace
   engineering, iron, and above all the rock-cut granaries without which a four-month season at six
   thousand feet could not feed anybody through a snowbound winter—all of it built by them and all of
   it **maintained by them**, by engineers who come down to the valleys to work and go back up when
-  they are done. They will not teach the craft to a human and have no need to. Neither people could hold this country alone, and neither has any margin: a
+  they are done, and in the slumbers by the guardians. They will not teach the craft to a human and have no need to. Neither people could hold this country alone, and neither has any margin: a
   failed conduit is a failed harvest, and a failed harvest in this basin means nobody eats, Deep Folk
   included. Repairs are asked for as a matter of shared interest and answered as one.
 - **The Vardain factor for them.** Khazari work reaches human markets through Vardain hands and no
@@ -109,7 +112,9 @@ for. Their tolerance for
 imprecision in any craft is nil.
 
 They keep the [[affiliation-arldnpnthn|Twelve]] without enthusiasm, and a calendar of their own beside
-it whose feasts mark deliveries, tallies and the turning of the Khazari year.
+it whose feasts mark deliveries, tallies, the turning of the Khazari year, and the hold's wakings and
+its going to sleep. A Vardain of sixty has lived through two of Vorgald's wakings, and a family
+counts its generations by them.
 
 ## What They Know
 

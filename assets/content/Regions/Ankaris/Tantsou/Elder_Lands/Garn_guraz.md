@@ -23,7 +23,7 @@ Seen from the valleys, the stronghold is a cliff: weathered rock, ledges, dark h
 
 ## Who Holds It {#who-holds-it}
 
-The stronghold belongs to the Khazari of [[affiliation-garngurazhld|Garn-guráz Hold]], who govern themselves there, as the empire allows the Elder peoples in their own lands; [[lore-elderraces|Elder Races]] gives the arrangement. The empire leaves the stronghold alone on condition that its people help defend the empire in war, and it depends on the weapons, armor and fortifications they make.
+The stronghold belongs to the Khazari of [[affiliation-garngurazhld|Garn-guráz Hold]], who govern themselves there, as the empire allows the Elder peoples in their own lands; [[lore-elderraces|Elder Races]] gives the arrangement. The empire leaves the stronghold alone on condition that its people help defend the empire in war, and it depends on the mines, engineering and fortifications they make.
 
 The terrace villages are entered on the empire's registers as Nouwen, and they live under the stronghold's protection. They send grain, meat, milk, cheese, hides and wool up to its gate, and the stronghold sends down tools and iron, lays out and mends their water-works and terraces, and keeps the approaches. In a hungry year it opens its caches to the villages, and in a war its refuge. The villagers know the gate and the Khazari who keep it by name, and none of them has been inside.
 
