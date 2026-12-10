@@ -38,6 +38,10 @@ The [[affiliation-suvrgrjnpd|Suvargeri Janpoda]] holds the slope, and the orchar
 
 A late frost has taken the blossom on the upper rows. Phalavi must tell the temples that the kitchens will have half the fruit, and the pickers that they will have half the pay. She is writing the message and has not sent it.
 
+## Hooks {#hooks}
+
+- **Half the fruit.** [[being-phalaviamras|Phalavi Amrasen]] wants the lower rows picked clean before the pickers hear their pay is halved, because once they hear it they walk off the slope and the fruit the frost spared drops in the grass.
+
 ## See Also {#see-also}
 
 [[place-suvargerijnpd|Suvargeri Janpoda]]

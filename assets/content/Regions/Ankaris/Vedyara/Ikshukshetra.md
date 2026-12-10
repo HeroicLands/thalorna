@@ -38,6 +38,10 @@ The [[affiliation-dnrktjnpd|Danurkot Janpoda]] holds the ground and takes a shar
 
 The river bend has shifted and the lowest field is under water for the second year. Sudhamel wants the sabhra to dig a diversion and pay for it from the common store. The reckoner says the field is not worth the digging, and the families who farm it say it is the best cane ground in the village.
 
+## Hooks {#hooks}
+
+- **The drowned field.** [[being-sudhamelkan|Sudhamel Kanaran]] wants a trial cut dug across the river bend while the water is still high, to show the reckoner the field drains, because the sabhra pays for nothing the reckoner calls not worth the digging.
+
 ## See Also {#see-also}
 
 [[place-danurkotjnpd|Danurkot Janpoda]]

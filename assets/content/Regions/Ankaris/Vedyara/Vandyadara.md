@@ -34,6 +34,10 @@ The village farms terraces and keeps goats, and is the poorest in the janpoda. I
 
 A panning family from another village has begun to try the stream at night, saying the law is old and the gold is lying there. Rasivan has caught them once and sent them away. He has asked the sabhra for a guard, and the sabhra has asked if he can hold the shrine alone.
 
+## Hooks {#hooks}
+
+- **Night on the forbidden stream.** [[being-rasivankunja|Rasivan Kunjadin]] cannot hold the shrine's stream alone through the dark, and wants company on the bank on the nights the panners come back.
+
 ## See Also {#see-also}
 
 [[place-suvargerijnpd|Suvargeri Janpoda]]

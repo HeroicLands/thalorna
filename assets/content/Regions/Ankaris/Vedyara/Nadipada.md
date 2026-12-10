@@ -40,6 +40,10 @@ The [[affiliation-rajeprjnpd|Rajepur Janpoda]] holds no ground here but the bank
 
 The channel is cutting into the bank above the village, and Matsyar says the village has two seasons at the most. The only ground above the flood-line belongs to [[place-puranagram|Puranagram]], whose headman has not answered the request to settle on it.
 
+## Hooks {#hooks}
+
+- **Two seasons at most.** [[being-matsyarnadib|Matsyar Nadiban]] wants the headman of [[place-puranagram|Puranagram]] brought down to stand on the bank while the channel takes the next yard of it, before Nadipada's last dry season runs out.
+
 ## See Also {#see-also}
 
 [[place-rajepurjnpd|Rajepur Janpoda]]

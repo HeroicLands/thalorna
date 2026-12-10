@@ -36,6 +36,10 @@ The gate-house is walled, and the wall is the one piece of fortification in the 
 
 The village holds the head-gate of the irrigation works, and its [[affiliation-mahajaya|Mahajaya]] shrine is the one every cultivator in [[affiliation-rajeprjnpd|Rajepur]] comes to at planting, when the channels are blessed and the year's water is divided between the villages below. The division is made at the shrine and recorded there. Nine tenths are the same every year, and the sabhra's reckoner and the shrine's priest argue the remaining tenth for three days with the downstream headmen sitting in and saying a great deal. The nine tenths are read out and nobody speaks. The gate-house is walled, the one piece of fortification in the janpoda, and the headmen sit with their backs to that wall.
 
+## Hooks {#hooks}
+
+- **Three days at the head-gate.** [[being-dvaravitjal|Dvaravit Jalanar]] wants the head-gate and its channels watched through the three days the downstream headmen argue the last tenth of the water, since the gates are his to open and the headman who loses the argument still has a spade.
+
 ## See Also {#see-also}
 
 [[place-rajepurjnpd|Rajepur Janpoda]]

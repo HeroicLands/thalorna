@@ -38,6 +38,10 @@ The [[affiliation-suvrgrjnpd|Suvargeri Janpoda]] holds the road and pays the vil
 
 A rockslide has closed the road above the village and the lower households say the upper ones should clear it. The upper households say the fall is from the janpoda's own quarry. Margavan has asked the sabhra to settle the fault before the pilgrims arrive.
 
+## Hooks {#hooks}
+
+- **The fall above the village.** [[being-margavanshil|Margavan Shilapad]] wants the rockslide cleared before the pilgrims arrive, whoever is at fault, and pays anyone who will lever stone on a slope that is still moving.
+
 ## See Also {#see-also}
 
 [[place-suvargerijnpd|Suvargeri Janpoda]]

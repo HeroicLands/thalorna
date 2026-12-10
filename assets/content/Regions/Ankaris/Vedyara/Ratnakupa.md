@@ -38,6 +38,10 @@ The [[affiliation-suvrgrjnpd|Suvargeri Janpoda]] holds the village by the jewele
 
 A parcel of rough stones from [[place-chendrapur2|Chendrapur]] has arrived one stone short, and the ledger shows no theft. Ratnuvel has searched the shop and the cutters' houses. The jewelers' agent says the janpoda's record is wrong, and the village's name is in the ledger.
 
+## Hooks {#hooks}
+
+- **One stone short.** [[being-ratnuvelkupa|Ratnuvel Kupadhar]] wants the parcel's road from [[place-chendrapur2|Chendrapur]] ridden back inn by inn and ford by ford, with the jewelers' agent riding beside, before the village's name in the ledger becomes the village's fault.
+
 ## See Also {#see-also}
 
 [[place-suvargerijnpd|Suvargeri Janpoda]]

@@ -34,6 +34,10 @@ A sabhra guard of twenty men is quartered at the head of the village the year ro
 
 The weighing-station's last count was lighter than the families' own count, by a margin no scale explains. Hemavar has asked the guard to search the village, which the guard has done, and has found nothing. The families are watching each other.
 
+## Hooks {#hooks}
+
+- **Families at the bar.** [[being-hemavarsvarn|Hemavar Svarnak]] wants the families kept apart at the bar until the next weighing, since two of them have come to blows over a pan and a third has stopped panning beside either.
+
 ## See Also {#see-also}
 
 [[place-suvargerijnpd|Suvargeri Janpoda]]

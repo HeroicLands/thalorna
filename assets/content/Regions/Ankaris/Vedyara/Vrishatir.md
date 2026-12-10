@@ -38,6 +38,10 @@ The [[affiliation-suvrgrjnpd|Suvargeri Janpoda]] holds the pasture, and the herd
 
 The terraces and the smelters both want the strongest teams in the same fortnight, and Gavarin has only so many oxen. She has asked the sabhra to set the order of hire. The sabhra has asked her to decide, and whoever she disappoints will be furious.
 
+## Hooks {#hooks}
+
+- **Hiring-day.** [[being-gavarinbhura|Gavarin Bhurad]] wants the strongest teams driven to whichever side she gives them, and the drovers of the side she disappoints mean to meet the teams on the road and turn them round.
+
 ## See Also {#see-also}
 
 [[place-suvargerijnpd|Suvargeri Janpoda]]

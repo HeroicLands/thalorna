@@ -34,6 +34,10 @@ Fire in the sheds is the thing the village fears. It keeps its own watch through
 
 A shed burned at the end of the dry season, and the sabhra's reckoner is asking whose lamp it was. Venadar says it was lightning. The shed's owner has said he was asleep. Nobody has said what the fire-watch was doing.
 
+## Hooks {#hooks}
+
+- **The burned shed.** [[being-venadarkumsa|Venadar Kumsal]] wants the next dry night's fire-watch kept without a single lamp, since the sabhra's reckoner has said the next shed that burns ends the village's lease on the drying ground.
+
 ## See Also {#see-also}
 
 [[place-danurkotjnpd|Danurkot Janpoda]]

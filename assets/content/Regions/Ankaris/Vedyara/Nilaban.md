@@ -38,6 +38,10 @@ The village belongs to the [[affiliation-dnrktjnpd|Danurkot Janpoda]], which tak
 
 The stream below the vats has begun to run blue past the last field, and a farmer there says his rice has stained. Rangavit says the dye is harmless. The farmer has taken the stained rice to the sabhra's reckoner and asked for a ruling.
 
+## Hooks {#hooks}
+
+- **Where the blue turns.** [[being-rangavitnila|Rangavit Nilasen]] wants the farmer's stained rice planted in a clean field beside the vats and watched until harvest, to show the reckoner whether the blue comes from the water or from the farmer's own seed.
+
 ## See Also {#see-also}
 
 [[place-danurkotjnpd|Danurkot Janpoda]]

@@ -34,6 +34,10 @@ The jewelers of [Lower Suvargeri]{.name data-type="place/site"} want the same wo
 
 The rotation quarrel with [[place-vanapada|Vanapada]] has come round again, and the sabhra will settle it as it always does. Lohitar means this time to bring an assay of the bloom and show what a short cut of charcoal does to the iron. He hopes the jewelers will not bring a counter-assay.
 
+## Hooks {#hooks}
+
+- **The bloom on the table.** [[being-lohitarbhast|Lohitar Bhastrin]] wants a smelt run on the poor slope's charcoal before witnesses from both trades, and the bloom carried to the sabhra still warm from the hearth.
+
 ## See Also {#see-also}
 
 [[place-suvargerijnpd|Suvargeri Janpoda]]

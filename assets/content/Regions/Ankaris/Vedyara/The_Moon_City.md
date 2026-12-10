@@ -53,11 +53,27 @@ A stone stair a quarter-mile long runs the whole of the city's river face, and t
 
 ## Politics {#present}
 
-The nine quarters belong to the [Nine Houses]{.name data-type="affiliation"} and a tenth district, the waterfront and market ground, is the crown's, along with the customs, the assay and the mint. Neither half can do without the other: the Houses cannot clear a cargo and the crown cannot cut a stone. A quarter is where a house has always been, its charter names its trade and its street, and a dispute within a quarter goes to its **Kulena**. The temples of the [[affiliation-vrnkpnthn|Varnuka]] stand above them, confirm the crown and have twice refused to. Rough stone comes in from every workable ground in [[place-vedyarargn|Vedyara]] and beyond, and the finest cutting is done within the walls and nowhere else. A house that holds one stage of the sequence of assay, sawing, cutting, polishing and setting does no other. The temples bless a stone before it is cut, and a cutter who begins without the blessing is not employed again. The river stair carries the city's public life, with boats coming up from [[place-chandrmukha|the Moon-Mouth]] on the tide, pilgrims washing and accessions proclaimed from its head.
+The nine quarters and the tenth district keep their old bargain, and both halves press on its edges. [[being-dharanchandr|Dharanesh Chandravar]], the Maharava, has let one House's petition to confirm its heir lie unanswered through a whole season, and that House has shut its quarter gates to the crown's assessors: its cut stones wait in its own cellars for a seal they cannot get, and the crown's assay goes without its fee. [[being-sumerakulava|Sumeran Kulavardhan]] and the other Kulenas remember the two refusals on the record, watch the shut gates for the Maharava's reasons and hold their own heirs' petitions back.
+
+A polisher of the cutting quarters was found dead at his wheel with his throat cut, and nobody saw it done. The court has warranted the one question an unwitnessed killing allows, and [[being-vakyasoresht|Vakyasan Oreshta]] has framed it. Since the conch the household's threshold lamp has gone out twice in a closed room, and the [[affiliation-thresholdkeepers|Threshold-keepers]] hold that the gap closes with the lamp. The pyre is due before the next noon.
+
+The mud lanes below the tenth district, where most of the city's **Outcastes** live, take the river first when the rains come up the stair. The waterfront is the crown's, and [[being-sarasvchandr|Sarasvel Chandravar]], the Yuvarava, has stone for a bank along the lanes lying in the customs yard. No House lets its porters carry beside the lanes' people, and the rains are a fortnight off.
 
 ## History {#history}
 
 The city stands on an older one: the heavier stonework of [[place-lowercourses|the lower courses]] shows along the river stair in the dry months and under the cellars of the cutting quarters, and no record in Chendrapur says whose it was. The temples of the Varnuka are older than the crown and have twice refused to confirm it. The first refusal is about 232 AF, when they would not crown the dead king's son Ratnasura and the nine great cutting houses put his cousin Elvunata on the throne on their own terms: nine seats of one height, each House's quarter its own, and the tenth district, the waterfront and market ground, the crown's ([[lore-moonsettle|the Moon House Settlement]]). The arrangement has held for four centuries. Chendrapur holds a seat in the Assembly of the Compact that the polities founded at the Melka of 240 AF, and the Assembly sits in the city each spring ([[lore-thirdcmpct|the Third Compact]]).
+
+## Hooks {#hooks}
+
+- **The lamp in the closed room.** [[being-vakyasoresht|Vakyasan Oreshta]] wants the polisher's threshold kept from dusk until the keeper has put the question, with the lamp in sight of someone who is not of the household every moment of the night.
+- **Stone for the lanes.** [[being-sarasvchandr|Sarasvel Chandravar]] gives the crown's stone for a bank under the mud lanes to anyone who carries it there before the rains, and the Houses' porters stand at the quarter walls to see who does the carrying.
+- **The shut gates.** [[being-dharanchandr|Dharanesh Chandravar]] wants the crown's assessors walked into the shut quarter and out again without a blow struck, because a blow across a quarter wall goes to the court, and the court is the Nine.
+
+:::secret
+The polisher worked for one of the two Houses that use [[place-waitinghouse|the Waiting House]]. For some years the first facets of that House's finest stones have been cut in the mud lanes by Outcaste cutters whose hands no temple blesses, and finished in the House's own street under the blessing given to the rough stone. The polisher saw the lanes' work on a stone at his wheel and said so to the House's steward. The steward bought his death at the Waiting House's counter. A preparer of the line taught upstairs worked the misdirection in the polisher's street the day before and was gone, and the brotherhood's man who did the killing left nothing in anyone's memory but a face that will not fix.
+
+The steward puts the lamp out himself. As the dead man's patron he sits up with the family, and he will not risk the chance that the question reaches past that face to the House. If the lamp burns and the keeper asks, the answer names the House or nothing, and either way the temples look hard at that House's stones. The lane cutters then lose the one work in the city that pays them a cutter's wage, and their headwoman, who knows what they cut and for whom, wants the lamp left to go out.
+:::
 
 ## See Also {#see-also}
 

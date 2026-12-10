@@ -38,6 +38,10 @@ The grazing is common ground of the [[affiliation-dnrktjnpd|Danurkot Janpoda]], 
 
 The Swift Hand's horse-keepers at [[place-ashvatir|Ashvatir]] have asked for the use of the hill pasture, and the sabhra is inclined to grant it. Burnavi has told the sabhra's reckoner that she will drive her cattle down to the valley fields in the hungry months if it does.
 
+## Hooks {#hooks}
+
+- **The pasture boundary.** [[being-burnavigotar|Burnavi Gotarin]] wants the boundary of the hill pasture walked and cairned with her before the sabhra sits, so that the horse-keepers of [[place-ashvatir|Ashvatir]] cannot say they did not know where it lay.
+
 ## See Also {#see-also}
 
 [[place-danurkotjnpd|Danurkot Janpoda]]

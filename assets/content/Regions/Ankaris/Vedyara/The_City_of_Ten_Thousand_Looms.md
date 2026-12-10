@@ -52,11 +52,29 @@ The watch is two thousand men and is commanded by a graduate of the [[affiliatio
 
 ## Politics {#present}
 
-The [Loom-Council]{.name data-type="affiliation/governmental"} sits in the audience hall of the kings with sixty-one seats set in a ring where the dais was, one to each chartered shrena, and a Speaker addresses it from beside the step the dais stood on. The Council does its serious business in the cloth-court in the mornings, because every Loom-Master of consequence is a client of [[place-sandyagrha|Sandyagriha]] and knows what that means. The temples sanction the Council's acts, and a decision they will not sanction does not take effect. The watch is two thousand men commanded by a graduate of the [[affiliation-dnrktjnpd|Danurkot academies]] who is never a Vyalendri, and as often of the serving tarona as not, so he outranks **Sentijas** of the loom households, who will not salute him. A statue of a flame-priest of the [[affiliation-agmipantra|Agmi-pantra]] stands in the cloth-court, though an Agmi-pantra priest in the city is still watched. Eleven thousand looms are chartered within the walls, and the count is the number every argument in the city is eventually conducted in. No dye-house may stand above another's intake, the rule the Council enforces most severely. A pattern drawn for a hall is not drawn anywhere else while the master who set it lives.
+The [Loom-Council]{.name data-type="affiliation/governmental"} governs from the kings' hall and asks the temples before it acts, and three matters are before it.
+
+The Mistress of [[affiliation-twilighths|the Twilight House]] lies dying at [[place-sandyagrha|Sandyagriha]] with her threshold lamp lit, and the Council of the Veil chooses among three candidates for her place. [[being-vardhakalavr|Vardhavan Kalavrata]] holds the city's standing warrant for the threshold question. The patrons of two candidates have asked him to put it to her, whom she meant, and the patrons of the third have asked him to refuse; the warrant covers inheritance and does not say whether a shrena's succession is one.
+
+A loom household has raised new vats on the upstream water above the intake of an older dye-house, saying the old intake has silted, and the water that reaches the older house runs blue. The Council has ordered the new vats broken under the oldest rule it keeps. [[being-nagaritgaj|Nagarit Gajabir]], whose watch the dyers pay to look away from the runoff, has the order and has not carried it out.
+
+The scourers of the stained reach below the last dye-house have asked for a charter and a sixty-second seat. [[being-devamivyales|Devamitran Vyalesh]], the **Triyacharya**, will neither sanction nor refuse what he has not seen, and the **Sentijas** of the loom households say that a Triyacharya who walks the reach does not walk back into the cloth-court.
 
 ## History {#history}
 
 Vyalendra was a cloth city before it had a crown. About 125 BF Nilapati, a master of the indigo valleys, took it and was crowned in it ([[lore-vylndrcrwn|the Raising of the Vyalendri Crown]]); his line laid out the palace quarter, the audience hall and the street-plan the city still lives in, and lasted eleven reigns. By tradition about 70 AF the eleventh and last Maharava's line ended, and the Loom-Council took the kings' audience hall and has governed from it since ([[lore-vylndrkngs|the End of the Vyalendri Kingship]]). The hall was built for a throne and holds sixty-one seats, one to each chartered shrena. About 480 AF the Agmi-pantra scoured the sanctuary of Mahajaya, first of the city's temples, and the Loom-Council banned the sect; a generation later it set up the statue of the banned priest in the cloth-court ([[lore-agmipartng|the Three Partings of the Agmi-pantra]]). The Twilight House's principal house, Sandyagriha, was a royal foundation that outlived the court that founded it.
+
+## Hooks {#hooks}
+
+- **The night the conch sounds.** [[being-vardhakalavr|Vardhavan Kalavrata]] wants the door of the Mistress's room kept on the night she dies by people who belong to no candidate, so that whatever he decides about the question, he decides it at the threshold and not in a scuffle on the stair.
+- **The new vats.** The halls of [[being-pattavtantul|Pattavik Tantulan]] dye from the older house, and he wants the new vats broken before the next dye-day by men who take nothing from the dyers.
+- **A walk in the stained reach.** [[being-devamivyales|Devamitran Vyalesh]] means to walk the stained reach before he answers the scourers, and wants an escort that is not the watch to take him in by the river path and bring him back to the cloth-court on his own feet.
+
+:::secret
+The Mistress has written her choice and sealed it, and the letter lies with [[being-chndrljrvls|Chandreli Jairavalsi]], the one Companion she trusts to carry it to the Council of the Veil when the pyre is lit. The courts hold a sealed will above any answer brought back from the threshold, so the letter ends the argument over the question the moment it is shown. The patrons who ask Vardhavan to refuse have learned that a letter exists and want no answer from the threshold to set beside it; the other two candidates do not know of it.
+
+Chandreli has told none of her three masters. She wants out of the House and the shrena alike, and the letter is the first thing she has held that each of them would pay for. If she sells it, the letter reaches the Council late or not at all, and the answer at the threshold becomes the only account of what the Mistress meant that nobody has handled.
+:::
 
 ## See Also {#see-also}
 

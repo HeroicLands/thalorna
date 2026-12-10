@@ -34,6 +34,10 @@ The village is walled, which no other village of the janpoda is. The wall is low
 
 A carter has crossed against the ferry-master's word and lost a cart and two oxen at the ford. His house claims the village should have stopped him, and has taken the matter to the sabhra. Tarvasen's book says he was told three times.
 
+## Hooks {#hooks}
+
+- **The lost cart.** [[being-tarvasenghat|Tarvasen Ghatiyar]] wants the cart and the drowned oxen hauled out of the ford before the sabhra sits, so that the sabhra sees where the carter tried to cross.
+
 ## See Also {#see-also}
 
 [[place-danurkotjnpd|Danurkot Janpoda]]

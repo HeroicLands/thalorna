@@ -38,6 +38,10 @@ The [[affiliation-suvrgrjnpd|Suvargeri Janpoda]] holds the terraces and the hous
 
 The rains were late, and the terraces will yield less than the janpoda expects. Millavit has told the reckoner the famine store will not fill this year. The reckoner has asked if a village on better ground can take up the shortfall, and no village has said yes.
 
+## Hooks {#hooks}
+
+- **The shortfall.** [[being-millavitsars|Millavit Sarsan]] wants the reckoner's request carried from village to village along the valley until one headman agrees to take up Danyagram's share of the famine store.
+
 ## See Also {#see-also}
 
 [[place-suvargerijnpd|Suvargeri Janpoda]]

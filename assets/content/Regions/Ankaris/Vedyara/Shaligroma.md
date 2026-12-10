@@ -38,6 +38,10 @@ The janpoda holds the flood-plain and the village farms it under the sabhra's ru
 
 The Sarveda has not flooded to the marks for three years, and the silt is thin. Annavel has asked the sabhra to open the old channel above the village and let the water onto the fields by hand. The upstream villages say the channel waters their own land first.
 
+## Hooks {#hooks}
+
+- **The old channel.** [[being-annavelshali|Annavel Shalidar]] wants the old channel above the village cleared by hand before the transplanting, with the upstream villages watching the digging from their own banks.
+
 ## See Also {#see-also}
 
 [[place-danurkotjnpd|Danurkot Janpoda]]

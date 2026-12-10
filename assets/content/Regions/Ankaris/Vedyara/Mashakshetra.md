@@ -40,6 +40,10 @@ The [[affiliation-rajeprjnpd|Rajepur Janpoda]] holds the upland and counts the p
 
 The rice at [[place-vrihistal|Vrihistal]] has had a poor year and its headman has asked for the held-back quarter. The store holds enough for one village or two seasons, not both. Mudgari has asked the sabhra to say which, and the sabhra has not answered.
 
+## Hooks {#hooks}
+
+- **One village or two seasons.** [[being-mudgaripulsa|Mudgari Pulsan]] wants the seed-store kept shut by night as well as by day until the sabhra answers, because the hungry households of [[place-vrihistal|Vrihistal]] know where the held-back quarter lies.
+
 ## See Also {#see-also}
 
 [[place-rajepurjnpd|Rajepur Janpoda]]

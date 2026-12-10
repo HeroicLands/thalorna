@@ -38,6 +38,10 @@ The janpoda holds the land and takes a tenth of the cloth for the common store, 
 
 A weaver of the lower lane has been selling a blue stripe that belongs to Salvika's house, and has done it under a Nilaban dyer's name. The pattern roll is clear, the weaver is a cousin by marriage, and the sabhra has been asked to decide whether a stripe can be owned.
 
+## Hooks {#hooks}
+
+- **Whose blue stripe.** [[being-salvikatantu|Salvika Tantuvar]] wants the cousin's bolts followed to the [[place-nilaban|Nilaban]] dyer whose name is on them, and the dyer brought to the sabhra to say whether he ever dyed them.
+
 ## See Also {#see-also}
 
 [[place-danurkotjnpd|Danurkot Janpoda]]

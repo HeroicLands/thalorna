@@ -38,6 +38,10 @@ The [[affiliation-dnrktjnpd|Danurkot Janpoda]] counts the village as one of its 
 
 Two seasons of cold spring have thinned the hives, and Madupada cannot fill the fletchers' order. Mahivan has asked the sabhra to let the village buy wax from the valley, which the fletchers will not accept. The bindings of the autumn arrows are the price of the argument.
 
+## Hooks {#hooks}
+
+- **Wax for the fletchers.** [[being-mahivanmadhu|Mahivan Madhuvel]] wants wild hives taken out of the hill forest above the village, enough wax for the autumn bindings, and the forest bees are not the village's gentle ones.
+
 ## See Also {#see-also}
 
 [[place-danurkotjnpd|Danurkot Janpoda]]

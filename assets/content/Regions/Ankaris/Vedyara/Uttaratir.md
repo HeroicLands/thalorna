@@ -40,6 +40,10 @@ The [[affiliation-rajeprjnpd|Rajepur Janpoda]] holds the village by the ferry an
 
 The ferry's great rope has begun to fray, and a new one must be brought from [[place-rajepur|Rajepur]] before the closing. The sabhra has authorized it. The rope-maker says it will not be ready before the water rises, and Naukar is counting the days to the last crossing.
 
+## Hooks {#hooks}
+
+- **The last crossings.** [[being-naukartirvas|Naukar Tirvasa]] wants hands on the old rope at every crossing until the new one comes, to splice it where it frays and to haul the ferry back if it parts.
+
 ## See Also {#see-also}
 
 [[place-rajepurjnpd|Rajepur Janpoda]]

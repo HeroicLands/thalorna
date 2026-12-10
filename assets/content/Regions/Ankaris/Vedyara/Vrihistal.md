@@ -40,6 +40,10 @@ The [[affiliation-rajeprjnpd|Rajepur Janpoda]] holds the channels and the villag
 
 The rice has had a poor year and the tenth of the water that is argued over did not reach the lower fields. Vrihan has asked the sabhra to let the village draw from the upland reserve held at [[place-mashakshetra|Mashakshetra]], and has been told to wait for the reckoner.
 
+## Hooks {#hooks}
+
+- **Waiting for the reckoner.** [[being-vrihankedara|Vrihan Kedaran]] wants the sabhra's reckoner found on his rounds and brought to the lower fields to stand on the dry ground, before Vrihistal's households go up to the store at [[place-mashakshetra|Mashakshetra]] on their own.
+
 ## See Also {#see-also}
 
 [[place-rajepurjnpd|Rajepur Janpoda]]

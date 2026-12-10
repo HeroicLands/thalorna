@@ -34,6 +34,10 @@ The headman is a graduate of the academy and a **Karmija**, a cultivator by birt
 
 The Swift Hand wants more horses than the meadow can carry, and has asked the village to take the overflow onto the hill pasture that Gokshetra grazes. Gokshetra refuses, and the two headmen do not speak at the market.
 
+## Hooks {#hooks}
+
+- **The overflow.** [[being-kasuvarhalar|Kasuvar Halaran]] has more horses than the meadow can carry, and wants them herded along the edge of the hill pasture by riders who can turn them before the cattle-staffs of [[place-gokshetra|Gokshetra]] do.
+
 ## See Also {#see-also}
 
 [[place-danurkotjnpd|Danurkot Janpoda]]

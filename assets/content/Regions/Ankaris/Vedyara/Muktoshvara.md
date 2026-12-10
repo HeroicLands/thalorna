@@ -34,6 +34,10 @@ The village farms as well, and farms badly, because the best of its ground is wh
 
 The wood-sellers have raised the price of a pyre, and the poor households of the janpoda cannot pay it. Dahanti has asked the sabhra to meet the difference from the common share. The sabhra has said the price of wood is a matter for the market, and the poor are waiting at the ghat.
 
+## Hooks {#hooks}
+
+- **The poor at the ghat.** [[being-dahantighatr|Dahanti Ghatrin]] wants pyre-wood brought down river today from any seller but the ones who raised the price, because a body left waiting past the day is the one thing the whole janpoda agrees it must not have.
+
 ## See Also {#see-also}
 
 [[place-rajepurjnpd|Rajepur Janpoda]]

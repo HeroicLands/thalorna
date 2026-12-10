@@ -38,6 +38,10 @@ The [[affiliation-suvrgrjnpd|Suvargeri Janpoda]] holds the terraces and pays for
 
 A terrace wall on the upper tier has slipped in the rain, and the water has gone down onto the next. Sopanar has repaired it with village labor, but the janpoda's engineers say the whole tier must be rebuilt. The cost is the village's allotment for three years.
 
+## Hooks {#hooks}
+
+- **The upper tier.** [[being-sopanarjelar|Sopanar Jelarin]] wants hands on the upper tier before the next rain, to shore the repaired wall so that it holds a season and the village's allotment is not spent on a rebuilding.
+
 ## See Also {#see-also}
 
 [[place-suvargerijnpd|Suvargeri Janpoda]]

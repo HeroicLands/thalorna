@@ -34,6 +34,10 @@ Two panning families work the bar below the bridge. It is thin ground and yields
 
 The bridge's second span has settled and the hostel register shows more pilgrims this year than any year before. Kanakeli has asked the sabhra to send masons before the season begins. The reckoner says the span will hold, and she is not convinced.
 
+## Hooks {#hooks}
+
+- **The settled span.** [[being-kanakelisetr|Kanakeli Setran]] wants the footings of the second span looked at from below at low water, by someone who will go down into the river and tell her what holds the bridge up before the pilgrims start to cross.
+
 ## See Also {#see-also}
 
 [[place-suvargerijnpd|Suvargeri Janpoda]]

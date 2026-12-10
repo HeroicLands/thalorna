@@ -34,6 +34,10 @@ The four academies buy the whole output most years. In a year when they do not, 
 
 A fletcher has been selling shafts to an arms merchant of the town under the village's mark, and the shafts are crooked. The academies have noticed. Sarakin knows who it is and has not named him, because the fletcher is his wife's brother.
 
+## Hooks {#hooks}
+
+- **Crooked shafts.** [[being-sarakinvetra|Sarakin Vetran]] wants the crooked shafts bought back from the town's arms merchant before the academies trace them to the village mark, and he cannot be the one seen buying them.
+
 ## See Also {#see-also}
 
 [[place-danurkotjnpd|Danurkot Janpoda]]

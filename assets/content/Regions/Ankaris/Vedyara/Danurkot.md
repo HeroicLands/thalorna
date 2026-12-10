@@ -40,7 +40,11 @@ The town grew up below the bow-fort, and the fort is older than the town and tha
 
 ## The Present {#present}
 
-More than half the town works for the academies. Sixty or seventy lodging-houses take aspirants, graded by what a family can pay, and the town keeps bowyers, fletchers, string-makers, leather-workers and armorers, with provisioners and carters who feed several hundred resident students and their servants. The town is fullest in the month before the spring equinox, when aspirants from every part of [[place-vedyarargn|Vedyara]] and from three kingdoms beyond it climb to [[place-bowfort|the bow-fort]]. A quarter of the aspirants are sent home inside the year, and the town takes their fees either way. The [[affiliation-rasikara|Rasikara]] shrine stands outside the walls downstream, where the dead of the town and the nearer villages are burned, and its priests deal with those of the Mahajaya temple at arm's length.
+More than half the town works for the academies. Sixty or seventy lodging-houses take aspirants, graded by what a family can pay, and the town keeps bowyers, fletchers, string-makers, leather-workers and armorers, with provisioners and carters who feed several hundred resident students and their servants. The town is fullest in the month before the spring equinox, when aspirants from every part of [[place-vedyarargn|Vedyara]] and from three kingdoms beyond it climb to [[place-bowfort|the bow-fort]]. A quarter of the aspirants are sent home inside the year, and the town takes their fees either way. The [[affiliation-rasikara|Rasikara]] shrine stands outside the walls downstream, where the dead of the town and the nearer villages are burned, and its priests deal with those of the Mahajaya temple at arm's length. The bow-trading houses sell what the town's bowyers make, and [[being-krvlydbr|Krivalaya Adibar]], whose house sells north over the wall, has offered an [[affiliation-osketguides|Osket]] guide a year's profit three times to take a load of bows over in the closed months and has been refused three times.
+
+## Hooks {#hooks}
+
+- **Bows in the yard.** [[being-krvlydbr|Krivalaya Adibar]] has the closed-months load of bows strung and crated in his yard, and wants the crates held there through one more answer from the guide, against his own house's elders, who mean to send them south while the southern buyers still have racks to fill.
 
 ## See Also {#see-also}
 

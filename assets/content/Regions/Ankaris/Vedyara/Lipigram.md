@@ -34,6 +34,10 @@ Its hands are reckoned plain and accurate. A court wanting a fair copy sends her
 
 A court has returned a copy and refused to pay, saying a line is missing. The scriptorium says the line was never in the exemplar. Lekhavan has sent for the exemplar at the temple, and what the temple library holds will say whether the court is mistaken or the library is.
 
+## Hooks {#hooks}
+
+- **The leaf that leaves the library.** [[being-lekhavanpust|Lekhavan Pustakar]] wants the temple's exemplar carried from [[place-rajepur|Rajepur]] to the court that refused the copy and back again, and the court's agents mean to take the leaf on the road so that the missing line is never shown.
+
 ## See Also {#see-also}
 
 [[place-rajepurjnpd|Rajepur Janpoda]]

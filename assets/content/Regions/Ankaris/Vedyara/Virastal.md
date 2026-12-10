@@ -38,6 +38,10 @@ The [[affiliation-dnrktjnpd|Danurkot Janpoda]] holds the hill and the households
 
 The sabhra has called a muster for a campaign that the other villages say is a patron kingdom's war and not the janpoda's. Viravar will send the men, because the roll demands it, and has told the sabhra he will not send the boys under sixteen.
 
+## Hooks {#hooks}
+
+- **Under sixteen.** [[being-viravarsenta|Viravar Sentakin]] wants the boys under sixteen hidden on the hill farms the day the column marches, because the sabhra's clerk counts heads at the ford and the roll calls for every name on it.
+
 ## See Also {#see-also}
 
 [[place-danurkotjnpd|Danurkot Janpoda]]

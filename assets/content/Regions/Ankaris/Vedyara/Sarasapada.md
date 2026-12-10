@@ -38,6 +38,10 @@ The [[affiliation-suvrgrjnpd|Suvargeri Janpoda]] holds the tank and its sluices,
 
 The tank stands lower than at any time in his book, and the six villages below have all asked for more than the reckoner's share. Sarovan has been offered gifts, and has refused them. The reckoner has asked him to hold the sluices until the sabhra decides.
 
+## Hooks {#hooks}
+
+- **The sluices.** [[being-sarovanjalme|Sarovan Jalmesh]] wants men at the sluice-gates through the nights until the sabhra decides, since six villages want the water and he has turned all six away.
+
 ## See Also {#see-also}
 
 [[place-suvargerijnpd|Suvargeri Janpoda]]

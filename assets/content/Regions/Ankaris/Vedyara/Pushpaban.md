@@ -40,6 +40,10 @@ The [[affiliation-rajeprjnpd|Rajepur Janpoda]] holds the gardens and the temple 
 
 The Spring Festival of Vyalendra is a month away, and a blight has marked the jasmine. Pushkali has a plan to substitute marigold for half the garlands, and the temple's ritual-keeper has said that jasmine is the god's flower. The festival order is not hers to change.
 
+## Hooks {#hooks}
+
+- **Jasmine for the festival.** [[being-pushkalimala|Pushkali Malavar]] wants unblighted jasmine bought in the villages up river and brought down in baskets kept wet, enough for half the festival order, before the month runs out.
+
 ## See Also {#see-also}
 
 [[place-rajepurjnpd|Rajepur Janpoda]]

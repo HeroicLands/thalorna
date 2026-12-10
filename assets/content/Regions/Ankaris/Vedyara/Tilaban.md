@@ -38,6 +38,10 @@ The [[affiliation-dnrktjnpd|Danurkot Janpoda]] holds the terrace and the presses
 
 The sabhra has fixed a lower price for lamp-oil, and the pressers say the price will not cover the sesame. Tailavit has agreed to sell at the old price for one season and no more. The presses stand idle on three days of the week while the households decide what to plant instead.
 
+## Hooks {#hooks}
+
+- **Oil that covers the sesame.** [[being-tailavitoris|Tailavit Orisan]] wants a buyer found beyond the janpoda who will pay for the oil what the sesame costs, before the press-households plant something else.
+
 ## See Also {#see-also}
 
 [[place-danurkotjnpd|Danurkot Janpoda]]

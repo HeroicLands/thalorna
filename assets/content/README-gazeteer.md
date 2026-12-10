@@ -630,10 +630,11 @@ never holds a tension the body lacks.
 ```
 
 The lands with their own hook rulings keep them: Vedyara writes hooks on its
-polity and pass notes only, and Kalihara keeps its seeds in its scenarios and its
-beings, never on a settlement. A being keeps its `Plot Hooks`, and a scenario its
-hooks by archetype. A hook's title is its own; a stock title repeated across
-notes tells the Game Master nothing.
+polity, pass and site notes, its three great cities and every settlement of its
+janpodas, and Kalihara keeps its seeds in its scenarios and its beings, never on
+a settlement. A being keeps its `Plot Hooks`, and a scenario its hooks by
+archetype. A hook's title is its own; a stock title repeated across notes tells
+the Game Master nothing.
 
 ### Secrets
 

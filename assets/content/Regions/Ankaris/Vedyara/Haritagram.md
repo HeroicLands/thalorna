@@ -38,6 +38,10 @@ The [[affiliation-suvrgrjnpd|Suvargeri Janpoda]] holds the stream and the pannin
 
 The stream's yield has fallen for three seasons. Harindi suspects a bar upstream, where another family's gravel is being washed onto hers, and has asked the sabhra to send a surveyor. The other family says the stream has simply thinned.
 
+## Hooks {#hooks}
+
+- **The bar upstream.** [[being-harindipanva|Harindi Panvaran]] wants the stream walked up from her family's ground by night to see whose gravel is being washed onto it, since the surveyor she asked the sabhra for has not come.
+
 ## See Also {#see-also}
 
 [[place-suvargerijnpd|Suvargeri Janpoda]]

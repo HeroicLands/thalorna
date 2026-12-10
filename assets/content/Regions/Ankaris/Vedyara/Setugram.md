@@ -40,6 +40,10 @@ The [[affiliation-rajeprjnpd|Rajepur Janpoda]] holds the causeway and pays the v
 
 The water-mark this year is higher than any on the post, and the causeway's lowest course has shifted. Setuvan has closed the road to loaded carts and the carters of [[place-rajepur|Rajepur]] are losing trade. The sabhra has asked him to open it. He has asked the sabhra to send a mason.
 
+## Hooks {#hooks}
+
+- **The shifted course.** [[being-setuvanpathr|Setuvan Pathran]] wants a mason fetched from [[place-rajepur|Rajepur]] and the causeway held shut against the loaded carts until the mason has seen the lowest course.
+
 ## See Also {#see-also}
 
 [[place-rajepurjnpd|Rajepur Janpoda]]

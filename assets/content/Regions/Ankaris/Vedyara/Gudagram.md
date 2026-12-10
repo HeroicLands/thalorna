@@ -34,6 +34,10 @@ The village smells of it for three months and of nothing much for the other nine
 
 The coastal houses have offered a better price for the dark grade than the pale one. Gulavi says it is a trick to make the village stop boiling twice. The younger households want to take the offer, and the old ones remember what happened the last time the village chased a price.
 
+## Hooks {#hooks}
+
+- **Where the dark jars go.** [[being-gulavimadhra|Gulavi Madhran]] wants this season's dark jars followed down river to the coastal house that bid for them and their unloading watched, before the younger households sell it the whole crop.
+
 ## See Also {#see-also}
 
 [[place-rajepurjnpd|Rajepur Janpoda]]

@@ -38,6 +38,10 @@ The janpoda holds the forest and licenses the cutting. The [[affiliation-dnrktjn
 
 The fort's master-builder has ordered beams longer than any tree the marked slope has to give. Darukan says such trees stand only on the upper ridge, which is the janpoda's watershed and closed to the axe. The builder says the order is the sabhra's own.
 
+## Hooks {#hooks}
+
+- **The long beams.** [[being-darukanvana|Darukan Vanagal]] wants the fort's master-builder taken up to the closed ridge to see what felling there would cost the janpoda's water, before any crew goes up with axes on the builder's order.
+
 ## See Also {#see-also}
 
 [[place-danurkotjnpd|Danurkot Janpoda]]

@@ -38,6 +38,10 @@ The janpoda holds the village and licenses the work. The [[affiliation-dnrktjnpd
 
 The wind has turned and the smell now reaches the academy halls. The masters have asked that the soaking-pits be moved down the valley. Shringal says the pits sit on the only ground that does not foul the water, and has invited the masters to come and smell the alternative.
 
+## Hooks {#hooks}
+
+- **The soaking-pits.** [[being-shringaltaru|Shringal Tarunid]] wants the academy masters brought down the valley to the ground they would move the pits to, on a day the wind blows from it.
+
 ## See Also {#see-also}
 
 [[place-danurkotjnpd|Danurkot Janpoda]]

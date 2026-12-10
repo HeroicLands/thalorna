@@ -38,6 +38,10 @@ The [[affiliation-suvrgrjnpd|Suvargeri Janpoda]] holds the forest and sets the r
 
 The rotation has put the best slope to the smelters of [[place-tamraban|Tamraban]] for the next five years, and the jewelers' charcoal must come from the poorer wood. Angaran says it will burn badly, and the jewelers have already complained. He has asked the sabhra to look at the rotation.
 
+## Hooks {#hooks}
+
+- **The poorer wood.** [[being-angarandahav|Angaran Dahavit]] wants a stack of the poorer wood burned and its charcoal carried down to the goldsmiths of Lower Suvargeri, so that the jewelers see what the rotation gives them before the sabhra looks at it.
+
 ## See Also {#see-also}
 
 [[place-suvargerijnpd|Suvargeri Janpoda]]

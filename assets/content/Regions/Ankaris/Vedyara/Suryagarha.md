@@ -67,7 +67,23 @@ The city is the work of [[lore-passcharter|the Charter of the Pass Road]]. About
 
 ## Politics {#present}
 
-The [Martial Council]{.name data-type="affiliation/governmental"} and the [Priestly Court]{.name data-type="affiliation/governmental"} sit together only in the open season, because the senior chieftains of the far valleys cannot reach the city in winter. Questions the Priestly Court would rather settle alone get raised in the months when it can, and a Maharava who wants a thing done without the chieftains has a window for it, which both councils know. They have been disagreeing about who is to be acclaimed next for a long time. The crown's writ runs along the terrace road and the pass-road and not much beyond either, and a **Samonta** who has held a crossing against a winter raid comes to the city when it suits him and is received at the citadel with the honor due a senior ushtaka. At the customs-house the pass-token is cheap and its date is not, and the delay between applying and receiving one is at the clerk's discretion. The house's tally and the register of [[place-pssshrines|the Pass-Shrines]] do not always agree, and a clerk whose ledger is set beside a shrine's register and found short does not get a second posting. The house does not weigh the Gorges' ore, which goes out under leases the clans make directly with [[affiliation-mrchntclctvvdyr|the Merchant Collective]]. The caravanserai is the busiest place in the northern highlands for two months and empty and let out as winter pasture for ten, and the Tantsou quarter keeps its own script, account-books and year and sells the news from the far side of the wall.
+The [Martial Council]{.name data-type="affiliation/governmental"} and the [Priestly Court]{.name data-type="affiliation/governmental"} sit together only in the open season, and their quarrel over who is to be acclaimed next is fought over dates. [[being-dharmehirany|Dharmesar Hiranyavan]], the **Purohata**, has called the Priestly Court to sit on the reign of Jvalasundi the day before the far chieftains are due in the city. [[being-rakshakorvan|Rakshavan Korvane]], who holds the near and far chieftains in one host, has them camped two days down the terrace road behind a ford the thaw has put in spate.
+
+At the customs-house the pass-token is cheap and its date is not, and every bale is weighed in and weighed again out. A caravan has gone down the terrace road with whole bales more on its beasts than the house weighed out to it, and [[being-pravessumara|Pravesh Sumaran]], the **Koshadyoksha**, learned of it three days after it left.
+
+The Tantsou quarter's winter letters come down the north-eastern branch of the pass by courier while the road is shut to caravans, and the quarter sells their news before the thaw. This winter's courier has not come down. [[being-taravedutask|Taravel Dutaskin]], the crown's **Dutsa**, carries the word from the pass to every court that depends on it, and has nothing to carry.
+
+## Hooks {#hooks}
+
+- **The ford in spate.** [[being-rakshakorvan|Rakshavan Korvane]] wants the far chieftains and their followings brought over the swollen ford and up to the city a day ahead of the muster, so that the Martial Council's benches are full when the Priestly Court sits.
+- **Bales on the terrace road.** [[being-pravessumara|Pravesh Sumaran]] wants the caravan overtaken and its beasts brought back to the customs yard to be weighed again, before it leaves the road for the lowland market towns, where the crown's writ does not run.
+- **The courier on the branch.** [[being-taravedutask|Taravel Dutaskin]] wants the north-eastern branch climbed while it is still shut, and the courier found, alive or in the ice, with his satchel.
+
+:::secret
+A patrol of the citadel garrison met the courier on the branch below the col and took his satchel on the standing order of [[being-kandarvishth|Kandarel Vishthamar]], the Montrin. For several winters Kandarel has had the quarter's letters opened, read and resealed before the quarter sees them, and he dates the first pass-tokens of the season by what the letters say the edge-town markets beyond the wall will want. This winter the courier would not give the satchel up, and the patrol took it from him and sent him back up the branch at dusk. He died of the cold within a mile of the patrol's fire, and he lies unburned in a drift below the col with no wound on him.
+
+The satchel is in the citadel, resealed, waiting for a way back into the quarter's hands that does not pass through the garrison. Two men of the patrol did not mean the courier to die and say so to anyone who can keep them from the Montrin. The Tantsou quarter's correspondence is a thing the crown cannot do without, and the quarter wants the courier's body brought down before it asks who sent him back up the hill.
+:::
 
 ## See Also {#see-also}
 

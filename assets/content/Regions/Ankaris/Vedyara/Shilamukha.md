@@ -38,6 +38,10 @@ The [[affiliation-suvrgrjnpd|Suvargeri Janpoda]] holds the quarry and the three 
 
 Upper Suvargeri has asked for a larger share of the next cut for a new cloister, and the other two temples have objected. Shilavik will cut for all three equally or for none. The sabhra has not met, and the quarry is idle while the wedges wait.
 
+## Hooks {#hooks}
+
+- **The idle quarry.** [[being-shilaviktank|Shilavik Tankar]] wants the masons of all three temples brought to the quarry face on one morning to see the stone and the block-roll together, so that one cut goes to all three before the wedges rust.
+
 ## See Also {#see-also}
 
 [[place-suvargerijnpd|Suvargeri Janpoda]]

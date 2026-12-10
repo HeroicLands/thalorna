@@ -38,6 +38,10 @@ The [[affiliation-suvrgrjnpd|Suvargeri Janpoda]] holds the landing and the wareh
 
 The porters have asked for a larger share of the handling fee and Jalakin has refused. They have stopped work on the day a barge of books and gemstones is due. The temples are waiting for the shipment and the sabhra has asked him to settle by the evening.
 
+## Hooks {#hooks}
+
+- **The barge at the landing.** [[being-jalakinghatr|Jalakin Ghatran]] needs the barge of books and gemstones unloaded and carried up before the evening, and the striking porters have sat down across the landing stair.
+
 ## See Also {#see-also}
 
 [[place-suvargerijnpd|Suvargeri Janpoda]]

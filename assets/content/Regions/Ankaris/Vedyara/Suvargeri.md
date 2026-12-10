@@ -36,7 +36,11 @@ Its masters buy their stones by the year and sell their work through [[affiliati
 
 ## The Present {#present}
 
-The seat of government moves from part to part with the year's rotation of the sabhra's meeting-place, so each of the three parts holds it in turn and each keeps its own market, tank and quarter of priests' houses. The weighing-station at Middle Suvargeri does not rotate. Some four hundred households of goldsmiths, gem-setters and enamelers work the mountain's gold in Lower Suvargeri against stones bought from [[place-chendrapur2|Chendrapur]], and their reputation on the continent is second to Chendrapur's and to nobody else's. They sell through [[affiliation-mrchntclctvvdyr|Collective factors]] who come no further up the valley than the bridge at [[place-kanakasetu|Kanakasetu]]. The iron-smelters of [[place-tamraban|Tamraban]] work a mile upstream, and the two trades share a charcoal supply and a long quarrel over it.
+The seat of government moves from part to part with the year's rotation of the sabhra's meeting-place, so each of the three parts holds it in turn and each keeps its own market, tank and quarter of priests' houses. The weighing-station at Middle Suvargeri does not rotate. Some four hundred households of goldsmiths, gem-setters and enamelers work the mountain's gold in Lower Suvargeri against stones bought from [[place-chendrapur2|Chendrapur]], and their reputation on the continent is second to Chendrapur's and to nobody else's. They sell through [[affiliation-mrchntclctvvdyr|Collective factors]] who come no further up the valley than the bridge at [[place-kanakasetu|Kanakasetu]]. The iron-smelters of [[place-tamraban|Tamraban]] work a mile upstream, and the two trades share a charcoal supply and a long quarrel over it. The charcoal rotation now gives the best slope to the smelters for some years to come, the jewelers' apprentices have turned the smelters' charcoal carts back on the valley road once already, and [[being-podmaskaneka|Podmashri Kaneka-Hasta]], who convenes the sabhra by the present turn, has the jewelers' complaint before her and the smelters' promise of an assay.
+
+## Hooks {#hooks}
+
+- **Carts on the valley road.** [[being-podmaskaneka|Podmashri Kaneka-Hasta]] wants the smelters' charcoal carts brought down the valley road to [[place-tamraban|Tamraban]] without another stop until the sabhra has heard both trades.
 
 ## See Also {#see-also}
 
