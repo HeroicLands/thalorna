@@ -300,6 +300,16 @@ A short way beyond the city, set apart from the living on the open plain, sprawl
 
 It is tended jointly by two priesthoods that, anywhere else, would have little to say to one another: the Aureldian clergy of the [[affiliation-selmoros|Faith of Sélmoros]], who serve [[lore-selmorosdty|Sélmoros]], the Silent Judge, and the Asguardian clergy of [[affiliation-nahild|Nahild]]. Their shared custody of the dead is the root of the surprising power of Nahild's faith in the capital. The Necropolis is a city in its own right—with its own watch, its own quiet economy of funerary trades, and its own silent avenues—and the rumors of what the Nahild-priests keep, and tend, in its deeper vaults are enough that even bold Orzarans speak of the place with lowered voices.
 
+## What Walks Here
+
+The Order's wonders are the strangeness Orzara shows its visitors: the cold lamps of the avenues, the domes that stand wider than stone allows, and the Grand Orrery. The strangeness it keeps to itself lies underground, behind shutters, or outside the line, and Orzarans name it in lowered voices.
+
+Under the paved streets, the sewers and the cellars of the riverside _barnali_ hold the oldest colonies of the [[being-giantrat|Giant Rat]], dog-sized beasts that live twenty to fifty to a warren and come out after dark along the same greasy runs every night. The ratters who keep them down are freemen paid by the season and not by the rat, because a colony cannot be killed out, only held back, and a bite left unwashed brings the fever they call cellar-ague.
+
+On the Heights the talk is of a house. A family of new money on [[place-selvin|Selvin]] keeps its long gallery of mirrors locked and shuttered, covers the mirrors in its own wing with cloth, and dismisses any servant who raises a hand or a voice, and its rivals on Torvel now accept an invitation to dine there with care. What the Heights whisper is behind the shutters is a [[being-mrrrlng|Mirrorling]], a man-shape of living silver that comes through the glass to a quarrel. On Arvel the commonest telling holds that a dragon's egg lies sealed beneath the palace and will hatch on the day the empire falls; [[place-eyriearvel|the Eyrie of the Dragon Riders]] has one door that anyone can point to, and two guardsmen of the Sorvan stand at it day and night.
+
+The rumor the city lowers its voice furthest for comes from the Necropolis. The watchmen of the paupers' ground, at the far edge of the plain where the Keepers of the Vaults dig a new trench every season, say that on still nights they hear digging under their feet, below the trenches and long after the last bier of the day has gone in at the Keepers' bronze door. One of them has heard it three nights running, and his captain has told him to stop hearing it. The Keepers say nothing of it and the clergy of Sélmoros say less, and the city's other whispers about the vaults, that they run under the Clearance into the cellars of the Warrens and that the Keepers buy meat in the outskirts by the cartload, grow a little louder each winter the Keepers take more of the unclaimed dead.
+
 ## At a Glance
 
 | Item                  | Detail                                                                                                                                                                                                    |

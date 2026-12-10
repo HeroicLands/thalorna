@@ -59,6 +59,14 @@ The fortress is the seat of the king of Asturath's Warden of the March, [[being-
 
 The Áelendan count the Kervaron and the [[place-toravarrange|Toravar Range]], which closes Tarvénia's north and west, as two arms of the same sacred uplift.
 
+## What Walks Here
+
+The clans name one walker in the range, and every train that has paid the passage-gift hears where it is. The lithogiant goes over ridges and through valleys alike and does not go round anything. Where it has stood for a season the ground stays unsound for years, and landslips and small quakes follow its track down the range. It seems drawn to places where the earth shows its power: old standing stones, the sites of past quakes, the glacier-springs and rock that is strange. A clan that sees it coming closes its pass and drives its herds off the high pastures, and the pass stays shut until the walker has gone by.
+
+The dead of the range lie nearer the road. At [[place-twelfthcamp|The Twelfth's Last Camp]], below the passes on the Vilérian side, a border patrol found eleven legionaries of the lost legion standing a watch change in the barracks this autumn, long dead and on their feet, and cleared them. Who stood them there is in no report. The patrol's sergeant has been ordered to say he found nothing, and he says he would not sleep in the fort. Eleven men standing watch in a fort left in ruin since the legion was lost is the kind of thing a patrol is expected to report, and this one was told to report nothing. The legion's eagle never came down from the range, and the families of the Twelfth still want it found.
+
+Every new garrison in the frontier districts of [[place-alyssa|Alessa]] and [[place-moktur|Moktur]] hears the same thing about the clans. An Áelendan war-band, the districts say, can come down into a Vilérian valley, settle what it came to settle and be home again before the moon turns without passing a single boundary-stone, and the herders who watched it go could not say which pass it took. The frontier holds that the mountain keeps a door for its own people and shuts it on everyone else.
+
 ## Converging Interests {#present}
 
 The clans hold the passes, and the empire lists them. The [[affiliation-seldan|Seldan]] counts the range as imperial territory on the strength of its boundary-stones, the chancery has not pressed the claim since the Twelfth was lost, and Vilérian trains cross by paying the passage-gift at the first camp below each pass. The steel factors need their mules over the range before the autumn fairs. A spring-stone has gone from its spring while a dealer in Orzara sells a carved stone with Áelendan runes as a relic of the First Gods, and the clan that lost it has closed its pass to every Vilérian train. A young chancery surveyor has orders to re-measure the boundary-stones, all of them, and the clans have not been told he is coming.

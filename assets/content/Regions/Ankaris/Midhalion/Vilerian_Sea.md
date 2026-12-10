@@ -91,6 +91,16 @@ No single faith governs the sea:
 
 Sailors are practical polytheists. They honor whichever god of the sea seems likeliest to be paying attention to the water they are on.
 
+## What Walks Here
+
+Weather, rock and other men sink most of the ships the sea takes. What lives in the water sinks fewer, and the harbors tell of it with the usual enlargements and a few true details.
+
+Sharks follow the fish runs and the offal of the quays from one end of the sea to the other. The [[being-cmmnshrk|Common Shark]] comes into harbor mouths and shallows to feed at dusk, and it treats a swimmer as food. The [[being-grtwhtsh|Great White Shark]] cruises the open water, rare and far-ranging, so that a bay may see one in a lifetime, and a man in the water with it is rarely seen again. Sailors on the deep channels tell of the [[being-gntoctps|Giant Octopus]], an arm as thick as a man coming over the gunwale and the boat heeling under it.
+
+The grain ships carry a trouble of their own. The [[being-giantrat|Giant Rat]] spread from the granaries of [[place-orzara|Orzara]] along the barge-roads and the shipping lanes to every port that keeps a granary, and a hold that has carried a colony brings it to the next quay. In autumn the [[being-hppgryph|Hippogryph]] comes south down the river valleys to winter on the warm shores and islands, by routes its kind does not change, and a coastal village that a pair returns to year after year knows each of them by name.
+
+In the eastern channels among the islands of [[place-taruzelrgn|Taruzel]], a flat calm is the danger. A [[being-hullgripper|Qaturum]] (the Hull-Gripper) takes hold of a becalmed ship from below and holds her where she lies. It draws the nails from her planking and the pins from her rudder, takes every scrap of iron it can reach, and lets her go leaking at every seam. The Taruzelian shipmasters keep a reckoning of the shoals where one has been met, and a captain who must cross such a channel waits for wind enough to keep her moving. The harbors whose trade runs through its channels pay it: each season a boat rows out with a share of every cargo's iron and drops it on the creature's shoal, and a harbor that stops paying loses its ships. The divers of those channels talk of shoals where the sand is stained red with rust and no wreck lies under it. Whether the creature knows it is being paid, and where the iron goes once it is taken, is a standing quarrel in the island taverns.
+
 ## History {#history}
 
 Around 650 BF the patrician Republic of Viléria began its growth from a city-state on one bay into the dominant power of the sea ([[lore-vylarirpbl|the Establishment of the Vilérian Republic]]), and the Empire that followed it held these waters for centuries. In the Empire's decline [[affiliation-cnfdrtntrzlnstts|Taruzel]] won its independence, and the Taruzelian fleet, ascendant since that war, holds the eastern sea.

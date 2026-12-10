@@ -49,7 +49,7 @@ data:
 
 ## Overview {#overview}
 
-Viléria is the heartland of an empire that is smaller than its maps: a warm peninsula on the northern shore of the [[place-vylarianse|Vilérian Sea]], within the [[place-midhalnrgn|Midhalión Region]], that once stood at the summit of civilization and still governs as though it did. It is the land of the [[affiliation-vylarinmpr|Vilérian Empire]] and of the independent [[affiliation-hlykngdmnrtm|Holy Kingdom of Nartun]]. An outsider remembers it for three things: its steel, its roads, and its capital, [[place-orzara|Orzara]].
+Viléria is the heartland of an empire that is smaller than its maps: a warm peninsula on the northern shore of the [[place-vylarianse|Vilérian Sea]], within the [[place-midhalnrgn|Midhalión Region]], that once stood at the summit of civilization and still governs as though it did. It is the land of the [[affiliation-vylarinmpr|Vilérian Empire]] and of the independent [[affiliation-hlykngdmnrtm|Holy Kingdom of Nartun]]. An outsider remembers it for three things: its steel, its roads, and its capital, [[place-orzara|Orzara]]. The one account that survives tells of a debt the empire would rather not name, its debt to the dragons: the [Vilérian Republic]{.name data-type="affiliation/polity"} held the dragons' dead in sealed jars, offered their return as the price of the dragons' war, refused it around 45 BF and never gave them back, and the capital's commonest story puts something of theirs sealed beneath the palace ([[lore-ridersdisb|The Lease Refused]]).
 
 Viléria lies east of [[place-tarvenirgn|Tarvénia]], west of [[place-heladrgn|Hellád]], south of [[place-velanthrgn|Velanthia]], and southeast of [[place-vrystwald|Vristwald]].
 
@@ -91,6 +91,16 @@ The Vilérian Roads
 
 The River Vilaris
 : the river the heartland is named for, running through Alessa and [[place-salkhalon|Salkalon]] to the sea.
+
+## What Walks Here
+
+The heartland is tame country by the frontier's measure: roads, terraced hills, shrines and towns a day apart. What is strange in it has been fenced, sealed or set on a plinth by somebody. No dragon walks it: the [[being-oldfrdrg|Old Fire Dragon]] of the bestiaries lives a world away and is old enough to have seen the Helionite war.
+
+Pilgrims to a shrine that keeps silver leave their weapons at the foot of its steps, and a stranger who asks why is shown the statue beside the door. A [[being-thresholdstatue|Thaurandon]] (threshold statue) is stone set in motion by a mage, carved like any temple figure and marked by a small round seal on its brow. It strikes whoever breaks the one rule its maker gave it: nothing leaves the shrine, or nobody enters armed, or nobody passes the step after dark. It never steps down from its plinth, and only the keeper who holds its word carries the offerings in and out.
+
+In the Alessan country the Thordimalon keeps [[place-recensiogrnd|the Fenced Ground]], a tract of good black loam where the Republic's arcanists died in 75 BF, bare at the Order's own charge and never dug, and its patrol asks a trespasser to turn back once. The capital keeps a hill with sealed galleries under it inside its sacred boundary and a city of the dead outside it, and [[place-orzara|Orzara]] sets out what its people say of both. [[place-moktur|Moktur]] keeps the frontier's own list, the drowned host of the Black Marsh at the head of it and the [[being-gntbr|Giant Boar]] of the highland forests on it. Beyond the frontier, a [[being-wbcrwlr|Webcrawler]] holds an overgrown imperial fort under the forest's edge.
+
+North of the provinces, in the [[place-nartumkngdm|Nartun Kingdom]], the forest dies from the crown down, and the temples call the Withering a judgment on neglected rites. The cutting camps talk otherwise among themselves, out of the priors' hearing. A cutter who works the dying stands season after season, they say, comes down thinner every autumn, slow on the hill and gray in the face, and goes on wasting after he has left the woods for good. The camps call such men husks. Some woodsmen hold that the forest takes back the men who fell it along with its trees; others say the judgment the temples preach lands on the cutter first and on his village after. No husk in the camps has been seen to mend.
 
 ## Hooks {#hooks}
 
