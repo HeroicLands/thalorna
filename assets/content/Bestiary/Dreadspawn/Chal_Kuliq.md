@@ -32,7 +32,9 @@ The carvings of the Red Steps show Ch'al Kul'iq only in part: a weight, a reachi
 
 # Dossier {#dossier}
 
-Ch'al Kul'iq, the strength beneath, is the guardian the serpent-keepers of the [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]] set over the sealed chamber of [[place-kulqattzumul|The Red Steps]], a binding temple on the eastern slopes of [[place-neokbaatergn|Ne'ok Ba'ate]]. The builder-priests of [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] hold that the continent's [[lore-dreadspawncrtr|dreadspawn]] are the Builder's own work, the Living Works, and they recorded this one as they would a building: its design, its purpose and its failure. The register kept at [[place-netsumul|Ne' Ts'umul]] by the Warden of the Ruins records it as failed, its offerings ended and its works presumed dead.
+Ch'al Kul'iq, the strength beneath, is the guardian the serpent-keepers of the [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]] set over the sealed chamber of [[place-kulqattzumul|The Red Steps]], a binding temple on the eastern slopes of [[place-neokbaatergn|Ne'ok Ba'ate]]. The builder-priests of [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] hold that the continent's [[lore-dreadspawncrtr|khezmelu]] are the Builder's own work, the Living Works, and they recorded this one as they would a building: its design, its purpose and its failure. The register kept at [[place-netsumul|Ne' Ts'umul]] by the Warden of the Ruins records it as failed, its offerings ended and its works presumed dead.
+
+**Maker and purpose (as told).** The builders' register files it as one of the [[lore-dreadspawncrtr#living-works|Living Works of the Builder]], set over the chamber by the serpent-keepers to guard it. Scholars outside the builders' branch who have read the entry hold otherwise: that the serpent-keepers [[lore-dreadspawncrtr#mortal-hands|made it themselves]], with their own hands, for the chamber they meant it to keep. Scholars class it a single.
 
 ## Presentation
 
@@ -104,5 +106,5 @@ A heavy, low, plated body of gray hide, wider than a doorway, that passes throug
 [[place-kulqattzumul|The Red Steps]]
 : the temple it guards
 
-[[lore-dreadspawncrtr|Dreadspawn]]
+[[lore-dreadspawncrtr|Khezmelu]]
 : the Living Works of the Builder

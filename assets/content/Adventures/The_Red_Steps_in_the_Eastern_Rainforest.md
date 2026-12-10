@@ -19,7 +19,7 @@ A landslide strands the party below a forgotten binding temple in the eastern ra
 
 ## Overview {#overview}
 
-[[place-kulqattzumul|The Red Steps]] (Kul'qat Ts'umul) is a binding temple of P'uqil Ch'akun raised by the builder-priests of [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] and shut so long ago that the forest has taken its road. The serpent-keepers of [[place-netsumul|Ne' Ts'umul]] have sent [[being-ishmeltsmchp|Ish'mel Ts'uma Ch'upul]], a Warden of the Sealed Chambers, to bring back its seal-stone, the [[miscgear-stormseye|Storm's Eye]], and its codices before the seals are next inspected. The Warden of the Ruins records the temple's guardian as failed. It is not. [[being-chalkuliq|Ch'al Kul'iq]], the strength beneath, is a [[lore-dreadspawncrtr|Dreadspawn]] set over the sealed chamber, and when Ish'mel went down for the Eye it came up the stair behind her.
+[[place-kulqattzumul|The Red Steps]] (Kul'qat Ts'umul) is a binding temple of P'uqil Ch'akun raised by the builder-priests of [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] and shut so long ago that the forest has taken its road. The serpent-keepers of [[place-netsumul|Ne' Ts'umul]] have sent [[being-ishmeltsmchp|Ish'mel Ts'uma Ch'upul]], a Warden of the Sealed Chambers, to bring back its seal-stone, the [[miscgear-stormseye|Storm's Eye]], and its codices before the seals are next inspected. The Warden of the Ruins records the temple's guardian as failed. It is not. [[being-chalkuliq|Ch'al Kul'iq]], the strength beneath, is a [[lore-dreadspawncrtr|khezmel]] set over the sealed chamber, and when Ish'mel went down for the Eye it came up the stair behind her.
 
 The party learns how the guardian works from several sources, and each fact can be had more than one way:
 
@@ -283,5 +283,5 @@ The guide is [[being-chkalhnltsl|Ch'ukal Ha'nal Tsul]], a forest guide of the ea
 [[affiliation-tzumaqkalanil|Ts'umaq K'alanil]]
 : the heretics who would kill for the codices
 
-[[lore-dreadspawncrtr|Dreadspawn]]
+[[lore-dreadspawncrtr|Khezmelu]]
 : the Living Works of the Builder

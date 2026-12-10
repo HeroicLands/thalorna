@@ -254,7 +254,9 @@ The river has been rising for three days with the snowmelt from the mountains, b
 
 # Dossier {#dossier}
 
-**Chengsou** (the Flood-Drake) is a dreadspawn in the shape of a long, hornless river drake that comes down one of the great rivers of the [[place-tantsouregin|Tantsou Region]] with a high spring flood and breaks the river's banks. It is named in the [[skill-tantsoulng|Tantsou Language]] from _cheng_, to rise, and _sou_, a serpent: _the rising serpent_. It rides the high water, rams and tears the dikes and weirs that hold the river in its course, and when the flood is through the breach it goes back to the deep water and rests there until the next high flood. Like every dreadspawn it was made, it is alive, and it does not breed. Only one is known, and the [[lore-tanchei|Tanchei]] register it as they register every dreadspawn met inside the [[affiliation-tantsouempr|Empire of Tantsou]].
+**Chengsou** (the Flood-Drake) is a [[lore-dreadspawncrtr|khezmel]] in the shape of a long, hornless river drake that comes down one of the great rivers of the [[place-tantsouregin|Tantsou Region]] with a high spring flood and breaks the river's banks. It is named in the [[skill-tantsoulng|Tantsou Language]] from _cheng_, to rise, and _sou_, a serpent: _the rising serpent_. It rides the high water, rams and tears the dikes and weirs that hold the river in its course, and when the flood is through the breach it goes back to the deep water and rests there until the next high flood. Only one is known, and the [[lore-tanchei|Tanchei]] register it as they register every khezmel met inside the [[affiliation-tantsouempr|Empire of Tantsou]].
+
+**Maker and purpose (as told).** The Tanchei file it as an open commission of the [[lore-dreadspawncrtr#open-commissions|Bureau of Creation]] and credit it, by the elements of its entry, to the office of Water. The river districts say it was made to test the dikes, and that a district whose banks hold against it has passed. Scholars class it a single.
 
 ## Presentation
 
@@ -270,7 +272,7 @@ The chengsou breaks banks. It rides the strongest current of the flood, and wher
 
 ## What the Districts Do
 
-The river districts of the basin live by their dikes. The district corvée raises and mends the banks before the floods, and in a year of heavy snow on the mountains the magistrates call the corvée early and set watchers on the river below the mountains. When it comes down, the districts send runners ahead of it from one dike to the next. The Tanchei keep its entry in the register, with every breach and every district it has drowned, and the [[lore-wohou|Wohou]] who hold the districts treat it as they treat every dreadspawn: as an operation for heavy force, with a [[lore-wanduo|Wandwo]] to assess it first.
+The river districts of the basin live by their dikes. The district corvée raises and mends the banks before the floods, and in a year of heavy snow on the mountains the magistrates call the corvée early and set watchers on the river below the mountains. When it comes down, the districts send runners ahead of it from one dike to the next. The Tanchei keep its entry in the register, with every breach and every district it has drowned, and the [[lore-wohou|Wohou]] who hold the districts treat it as they treat every khezmel: as an operation for heavy force, with a [[lore-wanduo|Wandwo]] to assess it first.
 
 ## Signs
 
@@ -302,7 +304,7 @@ In a flooded river it swims faster than any boat can row, and it rides the swell
 
 ### Bank-Breaker
 
-Its claws and its weight are made for earth and timber. A dike or a weir that it reaches does not stand long.
+Its claws and its weight are suited to earth and timber. A dike or a weir that it reaches does not stand long.
 
 ### Low Water
 
@@ -354,7 +356,7 @@ Reasoning
 
 ## See Also
 
-[[lore-dreadspawncrtr|Dreadspawn]]
+[[lore-dreadspawncrtr|Khezmelu]]
 : the made creatures, and how they differ from constructs and undead
 
 [[place-tantsouregin|Tantsou Region]]

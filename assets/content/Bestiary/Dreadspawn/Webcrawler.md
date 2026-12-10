@@ -190,7 +190,9 @@ The old fort is half swallowed by the forest, its walls green with moss and spli
 
 # Dossier {#dossier}
 
-The Webcrawler is a dreadspawn in the shape of a great black spider, five to seven feet in the body with a leg-span of eight to twelve feet more, which fills dark, confined places with webs so fine they cannot be seen and so strong they cannot be broken by hand. It is inventive, patient and clever, and it designs its traps for the prey it expects. One holds an overgrown Vilérian fort in [[place-vandstein|Vandstein]], the stony southern edge of the [[place-vrystwald|Vristwald]] toward [[place-vylariargn|Viléria]], where the posts of an older imperial reach survive under the trees. Like every dreadspawn it was made, it is alive, and it does not breed.
+The Webcrawler is a [[lore-dreadspawncrtr|khezmel]] in the shape of a great black spider, five to seven feet in the body with a leg-span of eight to twelve feet more, which fills dark, confined places with webs so fine they cannot be seen and so strong they cannot be broken by hand. It is inventive, patient and clever, and it designs its traps for the prey it expects. One holds an overgrown Vilérian fort in [[place-vandstein|Vandstein]], the stony southern edge of the [[place-vrystwald|Vristwald]] toward [[place-vylariargn|Viléria]], where the posts of an older imperial reach survive under the trees.
+
+**Maker and purpose (as told).** The Varokh villages name no maker. The fur traders say it was left in the fort to keep it for the empire that built it, and scholars class it a single.
 
 ## Presentation
 
@@ -250,7 +252,7 @@ It invents and solves problems, designs its traps for the prey it expects, and c
 
 ### Venom Mastery
 
-Its venom paralyzes and numbs and, in a large dose, kills, but it is made to hold its prey still, so that the spider can feed at leisure.
+Its venom paralyzes and numbs and, in a large dose, kills, but its work is to hold its prey still, so that the spider can feed at leisure.
 
 ### Fire Weakness
 

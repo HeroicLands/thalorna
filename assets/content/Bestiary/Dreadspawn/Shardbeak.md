@@ -249,7 +249,9 @@ The meadow at the top of the pass is full of light, and some of it is moving. A 
 
 # Dossier {#dossier}
 
-The Shardbeak is a dreadspawn in the shape of a bird of living crystal, two to three feet tall with a wingspan of eight to twelve feet and sixty pounds' weight, which feeds on magic as other birds feed on seed. It is drawn to places where arcane power runs strong and to anything that carries a working, and it defends its feeding grounds with a beak that pierces armor and wings that shed showers of razor-edged shards. It was made, as every dreadspawn was, and it cannot breed, though its pattern is one its makers have returned to and several are known. They gather where the [[lore-aralwen|Araelwen]] are thickest, in [[place-drenavrspn|the Drenavar Spine]], the sacred mountain range at the heart of [[place-elavendre|Élavendre]], where the Áelendan hold that not every creature in the mountains is an ordinary beast.
+The Shardbeak is a [[lore-dreadspawncrtr|khezmel]] in the shape of a bird of living crystal, two to three feet tall with a wingspan of eight to twelve feet and sixty pounds' weight, which feeds on magic as other birds feed on seed. It is drawn to places where arcane power runs strong and to anything that carries a working, and it defends its feeding grounds with a beak that pierces armor and wings that shed showers of razor-edged shards. It cannot breed, and several of its shape are known. They gather where the [[lore-aralwen|Araelwen]] are thickest, in [[place-drenavrspn|the Drenavar Spine]], the sacred mountain range at the heart of [[place-elavendre|Élavendre]], where the Áelendan hold that not every creature in the mountains is an ordinary beast.
+
+**Maker and purpose (as told).** The Áelendan Wardens name no maker and regard the shardbeaks as part of what the thin places are. Scholars class the shardbeak a pattern, a shape made again and again in every tradition's reading.
 
 ## Presentation
 

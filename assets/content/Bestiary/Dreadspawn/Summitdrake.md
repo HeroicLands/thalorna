@@ -301,7 +301,9 @@ The wind on the upper shoulder of the mountain is hard enough to lean on, and th
 
 # Dossier {#dossier}
 
-The Summitdrake is a dreadspawn in the shape of a great winged drake, fifteen to twenty-five feet long and heavier than a war-horse, scaled in gray and rust like the rock of the high peaks. It claims a mountain and holds it, for centuries, against everything large enough to be a rival, and it hunts whatever it likes on the slopes below. It is intelligent, patient and tyrannical. One holds the summit of [[place-hydravenmnt|Mount Hidraven]], the great peak of [[place-provenzrgn|Provénzia Region]]'s northern mountains and the source of the kingdom's water, which the [[affiliation-aelndntrbs|Áelendan Tribes]] hold sacred. Like every dreadspawn it was made, it is alive, and it does not breed.
+The Summitdrake is a [[lore-dreadspawncrtr|khezmel]] in the shape of a great winged drake, fifteen to twenty-five feet long and heavier than a war-horse, scaled in gray and rust like the rock of the high peaks. It claims a mountain and holds it, for centuries, against everything large enough to be a rival, and it hunts whatever it likes on the slopes below. It is intelligent, patient and tyrannical. One holds the summit of [[place-hydravenmnt|Mount Hidraven]], the great peak of [[place-provenzrgn|Provénzia Region]]'s northern mountains and the source of the kingdom's water, which the [[affiliation-aelndntrbs|Áelendan Tribes]] hold sacred.
+
+**Maker and purpose (as told).** Nobody names a maker. The Áelendan do not explain the drake to outsiders and do not hunt it, and the shepherds count its sheep as part of an arrangement older than the kingdom. Scholars class it a single.
 
 ## Presentation
 

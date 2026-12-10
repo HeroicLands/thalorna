@@ -27,9 +27,9 @@ WHERE type = 'being'
 
 See [[lore-golemcrtr|Constructs]].
 
-## Dreadspawn
+## Khezmelu
 
-See [[lore-dreadspawncrtr|Dreadspawn]].
+See [[lore-dreadspawncrtr|Khezmelu]].
 
 ## Elementals
 

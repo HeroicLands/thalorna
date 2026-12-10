@@ -3,7 +3,7 @@ shortcode: frsttrll
 name: {full: Forest Troll}
 type: being
 subType: creature
-description: "A massive woodland apex predator born of primal earth-magic that moves through dense old-growth forest as easily as open ground."
+description: "A massive made woodland apex predator that moves through dense old-growth forest as easily as open ground."
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
@@ -419,7 +419,9 @@ The old trackway runs between stones furred with moss, under oaks so old and so 
 
 # Dossier {#dossier}
 
-The Forest Troll is a dreadspawn of the old woods: a giant twelve to fourteen feet tall and more than a ton in weight, with bark-like skin grown through with living roots and vines, and a body that regrows lost limbs. It holds a whole forest as its own, knows every tree in it, makes the forest itself grip and block its prey, and kills anything that does not belong. The [[place-pshtrwldrns|Peshtar Wilderness]], the ungoverned highland quarter of [[place-eilwith|Eilwìth]], has one, in the oldest of its oak and hazel woods, and the Peshtar tribes, who answer to no lowland king, have come to an arrangement with it. Like every dreadspawn it was made, it is alive, and it does not breed.
+The Forest Troll is a [[lore-dreadspawncrtr|khezmel]] of the old woods: a giant twelve to fourteen feet tall and more than a ton in weight, with bark-like skin grown through with living roots and vines, and a body that regrows lost limbs. It holds a whole forest as its own, knows every tree in it, makes the forest itself grip and block its prey, and kills anything that does not belong. The [[place-pshtrwldrns|Peshtar Wilderness]], the ungoverned highland quarter of [[place-eilwith|Eilwìth]], has one, in the oldest of its oak and hazel woods, and the Peshtar tribes, who answer to no lowland king, have come to an arrangement with it.
+
+**Maker and purpose (as told).** The Peshtar say it is not theirs but part of the land, and they name no maker for it. The [[lore-dreadspawncrtr#makers-halls|Maker's halls]] of the north claim it with the other trolls for Mótefnir, and scholars class the forest trolls a pattern.
 
 ## Presentation
 

@@ -277,7 +277,9 @@ The tide is at its lowest, and the stones of the drowned street are out of the w
 
 # Dossier {#dossier}
 
-The Abyssdrake is a dreadspawn made in the shape of a sea-drake: twenty to thirty feet of black-scaled, finned, serpentine body that hunts in lightless water and comes up out of it at night, with jaws, claws and a breath of corrosive vapor. It was made, like all dreadspawn, and it does not breed; this one, at least, was made to guard. Off the fog-bound coast of [[place-galvaren|Galvaren]], where the fishing towns tell stories of drowned cities and take them seriously, the abyssdrake is the reason one of those stories is told as a warning. It keeps a sunken ruin under the cliffs and kills what comes into it, and it has done so for longer than any family on the coast can remember.
+The Abyssdrake is a [[lore-dreadspawncrtr|khezmel]] made in the shape of a sea-drake: twenty to thirty feet of black-scaled, finned, serpentine body that hunts in lightless water and comes up out of it at night, with jaws, claws and a breath of corrosive vapor. Off the fog-bound coast of [[place-galvaren|Galvaren]], where the fishing towns tell stories of drowned cities and take them seriously, the abyssdrake is the reason one of those stories is told as a warning. It keeps a sunken ruin under the cliffs and kills what comes into it, and it has done so for longer than any family on the coast can remember.
+
+**Maker and purpose (as told).** The harbor tellers of the coast say it keeps the gate of a city the sea took for its pride, set there to guard the treasure at the bottom of the stair. They name no one who set it, and scholars class it a single.
 
 ## Presentation
 

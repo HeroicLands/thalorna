@@ -30,7 +30,7 @@ The [[affiliation-tantsouempr|Empire of Tantsou]] has outlasted every dynasty th
 
 ## Things Out of the Dark
 
-[[lore-dreadspawncrtr|Dreadspawn]]
+[[lore-dreadspawncrtr|Khezmelu]]
 : made creatures, each one unknown to the soldiers who meet it, appearing within the empire
 
 [[lore-chaizho|Chaizho]]

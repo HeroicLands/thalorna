@@ -192,7 +192,9 @@ The cause-walk of sunken logs runs out across the bog, and at the end of it, whe
 
 # Dossier {#dossier}
 
-The Necrotic Mire is a dreadspawn made of rot: a heaving column or mound of black sludge four to eight feet high, about five hundred pounds, which consumes everything organic it touches and grows on what it eats. Everything near it sickens and decays. It moves slowly and does not stop. It is not a dead thing, though it looks and smells like death: like every dreadspawn it was made, it is alive, and it does not breed. The one that is known lives in [[place-skathengrund|Skathengrund]], the Drowned Country, the vast marshes of [[place-grkrhlmrgn|Grukarholm Region]], where neither [[lore-grukarfolk|Grukar]] nor the armies of the Nordmal will follow it, and it has eaten its way across a quarter of a great bog.
+The Necrotic Mire is a [[lore-dreadspawncrtr|khezmel]] made of rot: a heaving column or mound of black sludge four to eight feet high, about five hundred pounds, which consumes everything organic it touches and grows on what it eats. Everything near it sickens and decays. It moves slowly and does not stop. It is not a dead thing, though it looks and smells like death: it is alive, and it does not breed. The one that is known lives in [[place-skathengrund|Skathengrund]], the Drowned Country, the vast marshes of [[place-grkrhlmrgn|Grukarholm Region]], where neither [[lore-grukarfolk|Grukar]] nor the armies of the Nordmal will follow it, and it has eaten its way across a quarter of a great bog.
+
+**Maker and purpose (as told).** Neither the Grukar nor the Varokh name a maker, and nobody gives it a purpose. The [[lore-dreadspawncrtr#makers-halls|Maker's halls]] read its unending eating as work left running when the god walked away, and scholars class it a single.
 
 ## Presentation
 

@@ -273,7 +273,9 @@ The cave under the col is bigger than it looked from outside, and its floor is h
 
 # Dossier {#dossier}
 
-The Stonebeast is a dreadspawn of living stone: a four-legged mass of rock and crystal twenty feet long and many tons in weight, which lies dormant in caverns, sometimes for centuries, and wakes when something disturbs it. Then it destroys whatever woke it, slowly and completely, and goes back to sleep. One sleeps in a cavern under the col of [[place-shankhadvr|Shankhadvar]], beneath the black face of [[place-kalashkhr|Kalashikhar]] at the end of [[place-estrnreach|the Eastern Reach]], a few hundred yards from [[place-sangrafort|the Sangra-fort]], the one standing garrison the temple-republics of [[place-vedyarargn|Vedyara]] keep. It has woken twice in the fort's four centuries. Like every dreadspawn it was made, it is alive, and it does not breed.
+The Stonebeast is a [[lore-dreadspawncrtr|khezmel]] of living stone: a four-legged mass of rock and crystal twenty feet long and many tons in weight, which lies dormant in caverns, sometimes for centuries, and wakes when something disturbs it. Then it destroys whatever woke it, slowly and completely, and goes back to sleep. One sleeps in a cavern under the col of [[place-shankhadvr|Shankhadvar]], beneath the black face of [[place-kalashkhr|Kalashikhar]] at the end of [[place-estrnreach|the Eastern Reach]], a few hundred yards from [[place-sangrafort|the Sangra-fort]], the one standing garrison the temple-republics of [[place-vedyarargn|Vedyara]] keep. It has woken twice in the fort's four centuries.
+
+**Maker and purpose (as told).** The garrison of the Sangra-fort names no maker and gives it no purpose but sleep; scholars class it a single.
 
 ## Presentation
 

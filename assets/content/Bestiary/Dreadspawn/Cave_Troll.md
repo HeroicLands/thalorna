@@ -419,7 +419,9 @@ The old gallery goes down past the last of the timbering, and your lamp shows bo
 
 # Dossier {#dossier}
 
-The Cave Troll is a dreadspawn made for the deep places: ten to twelve feet tall, long-limbed and narrow-bodied, pale and faintly luminous, with a jaw full of teeth and claws like hooks, and a body that heals almost any wound. It hunts in total darkness by hearing and smell, and it eats anything it catches. The [[affiliation-motefnir|Faith of Mótefnir]] names the trolls among the god's work without hedging, and the north has more of them than anywhere; the cave troll is the one [[place-norgaad|Norgaad]]'s miners meet when a gallery breaks into old dark. Like every dreadspawn it was made, it is alive, and it does not breed. A troll that has found a way into a mine stays in it until it is killed or driven out.
+The Cave Troll is a [[lore-dreadspawncrtr|khezmel]] shaped for the deep places: ten to twelve feet tall, long-limbed and narrow-bodied, pale and faintly luminous, with a jaw full of teeth and claws like hooks, and a body that heals almost any wound. It hunts in total darkness by hearing and smell, and it eats anything it catches. The [[affiliation-motefnir|Faith of Mótefnir]] names the trolls among the god's work without hedging, and the north has more of them than anywhere; the cave troll is the one [[place-norgaad|Norgaad]]'s miners meet when a gallery breaks into old dark. A troll that has found a way into a mine stays in it until it is killed or driven out.
+
+**Maker and purpose (as told).** The [[lore-dreadspawncrtr#makers-halls|Maker's halls]] claim the cave troll for [[lore-motefnirdty|Mótefnir]], and the hovs of Norgaad's mining country teach that it was made for the deep places and let go there when the god had learned what the dark had to teach him. Scholars class the cave trolls a pattern.
 
 ## Presentation
 
@@ -427,7 +429,7 @@ The cave troll is tall and stooped, with a heavy chest and long, thin arms and l
 
 ## In the Land
 
-Cave trolls live in the deepest cave systems of the [[place-nrdlndsrgn|Nordlands]] mountains, in passages where light has never been, and Norgaad's mining country, which drives galleries into those mountains for the richest iron and silver in the north, keeps breaking into their ground. A troll claims miles of passage, rests in a hidden chamber at the heart of them, and hunts along the routes where prey moves: cave fish and blind crayfish in the underground streams, bats, other dreadspawn, and anything that comes down from above. When a gallery opens into its ground, it comes up the gallery. Troll lairs are known by their bones, and the oldest are deep ossuaries.
+Cave trolls live in the deepest cave systems of the [[place-nrdlndsrgn|Nordlands]] mountains, in passages where light has never been, and Norgaad's mining country, which drives galleries into those mountains for the richest iron and silver in the north, keeps breaking into their ground. A troll claims miles of passage, rests in a hidden chamber at the heart of them, and hunts along the routes where prey moves: cave fish and blind crayfish in the underground streams, bats, other khezmelu, and anything that comes down from above. When a gallery opens into its ground, it comes up the gallery. Troll lairs are known by their bones, and the oldest are deep ossuaries.
 
 ## Key Behaviors
 
@@ -440,7 +442,7 @@ The mining camps of Norgaad treat a troll the way they treat bad air: as a dange
 ## Signs
 
 - A slow, wet, rattling breath echoing up a gallery from somewhere deep below.
-- Bones heaped in a side passage: animal, dreadspawn and human, cracked open for the marrow.
+- Bones heaped in a side passage: animal, khezmel and human, cracked open for the marrow.
 - Long, four-fingered claw marks on the gallery walls at well above head height.
 - A smell of cold mud and rotten meat drifting up a shaft on the draft.
 - Lamps that go out in a deep working, and the men carrying them who do not come back up.

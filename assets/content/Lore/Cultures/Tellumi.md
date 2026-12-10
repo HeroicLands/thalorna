@@ -27,7 +27,7 @@ data:
     - name: "tselvun"
       definition: "A council; as a name, the Council of the Princes, the one body that speaks for the whole Tellumi Confederation; a plain stem"
     - name: "varmesh hagmen"
-      definition: 'The Maze-Keeper, "the keeper of the branchings": a bull-headed dreadspawn hunter of the cut passages under the Grazian Mountains'
+      definition: 'The Maze-Keeper, "the keeper of the branchings": a bull-headed khezmel hunter of the cut passages under the Grazian Mountains'
     - name: "Turem"
       definition: "The Breaking: the Tellumi name for the war in which the Atarzád, taken in as guests, took four of the seven Tellumi cities, the war the Atarzád call the War of the Twelve Years; the Tellumi recite it at every festival, every formal court ceremonial and every funeral of a senior member of a princely house"
   appearanceProfile:

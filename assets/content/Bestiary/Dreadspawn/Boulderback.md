@@ -438,7 +438,9 @@ The old working is a notch in the cliff above the quarry ramps, abandoned, its f
 
 # Dossier {#dossier}
 
-The Boulderback is a dreadspawn of living stone: a fifteen-foot giant of fitted boulders and slabs, weighing as much as a loaded stone barge, made to guard a place and keep on guarding it. It does not eat, does not sleep, and does not leave the ground it was set over. One stands in the quarry cliffs of [[place-legirusiselt|Legirusi Selat]], on the upper river of [[place-aukhelathrgq|Au'Khelathu]], where the empire's fine building stone is cut, and it has stood there longer than the quarry records go back. It is alive, as every dreadspawn is, with a will of a kind and a mind that is very slow and very sure, and it cannot breed. What it was made to guard in the cliff, and by whom, nobody knows.
+The Boulderback is a [[lore-dreadspawncrtr|khezmel]] of living stone: a fifteen-foot giant of fitted boulders and slabs, weighing as much as a loaded stone barge, that guards a place and keeps on guarding it. It does not eat, does not sleep, and does not leave the ground it holds. One stands in the quarry cliffs of [[place-legirusiselt|Legirusi Selat]], on the upper river of [[place-aukhelathrgq|Au'Khelathu]], where the empire's fine building stone is cut, and it has stood there longer than the quarry records go back. It is alive, with a will of a kind and a mind that is very slow and very sure, and it cannot breed.
+
+**Maker and purpose (as told).** What it guards in the cliff, and who set it there, nobody knows. The quarry gangs say it guards the sealed passage whose entrance they have never found, and the scholars and treasure-seekers who come up the river believe the passage holds something worth the guarding; no tradition of Au'Khelathu names its maker. Scholars class it a single.
 
 ## Presentation
 

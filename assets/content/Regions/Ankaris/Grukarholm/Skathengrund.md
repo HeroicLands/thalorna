@@ -70,7 +70,7 @@ Nobody holds the marsh, and everyone who borders it pays for that. The Varokh vi
 : the blood-field in Skathwald's marsh
 
 [[being-ncrtcmr|Necrotic Mire]]
-: the dreadspawn that moves through the marsh
+: the khezmel that moves through the marsh
 
 [[lore-grukarfolk|Grukar Folk]]
 : the people of the nests

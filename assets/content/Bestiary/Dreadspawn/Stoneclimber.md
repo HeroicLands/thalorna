@@ -251,7 +251,9 @@ The gorge is so narrow and so deep that the sky is a strip of blue far overhead,
 
 # Dossier {#dossier}
 
-The Stoneclimber is a dreadspawn shaped like a great, low, thick-bodied lizard, twelve to sixteen feet long and about two hundred pounds, scaled like the rock it lives on and studded with crystal, which climbs sheer faces and overhangs as if they were level ground and hunts from above. It is patient, cunning and solitary, and it knows every crack and ledge of its ground. It holds a stretch of [[place-slvrgorges|the Silver Gorges]], the deep, narrow valleys on the Vedyari flank of [[place-estrnreach|the Eastern Reach]], worked for lapis and silver by hereditary smithing clans, and it takes their mules and, now and then, their men. Like every dreadspawn it was made, it is alive, and it does not breed.
+The Stoneclimber is a [[lore-dreadspawncrtr|khezmel]] shaped like a great, low, thick-bodied lizard, twelve to sixteen feet long and about two hundred pounds, scaled like the rock it lives on and studded with crystal, which climbs sheer faces and overhangs as if they were level ground and hunts from above. It is patient, cunning and solitary, and it knows every crack and ledge of its ground. It holds a stretch of [[place-slvrgorges|the Silver Gorges]], the deep, narrow valleys on the Vedyari flank of [[place-estrnreach|the Eastern Reach]], worked for lapis and silver by hereditary smithing clans, and it takes their mules and, now and then, their men.
+
+**Maker and purpose (as told).** The smithing clans name no maker and give it no purpose but their mules; scholars class it a single.
 
 ## Presentation
 

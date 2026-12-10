@@ -417,7 +417,9 @@ The passage forks for the fourth time in a hundred paces, and the right-hand way
 
 # Dossier {#dossier}
 
-**Varmesh Hagmen** (the Maze-Keeper) is a dreadspawn hunter of cut passages, named in the [[skill-tellumilng|Tellumi Language]] from _varmesh_, a junction where a passage branches, and _hagmen_, a keeper: _the keeper of the branchings_. It has a bull's head on the heavy body of a man and stands half again as tall as one. It lives in the cut passages under [[place-graznmntns|The Grazian Mountains]], warrens and galleries driven into the rock by builders nobody names, and it keeps them. It wants prey kept in: whatever enters its passages it drives deeper, and it never follows anything out into the daylight. Like every dreadspawn it was made, it is alive, and it does not breed. The [[lore-khazrynclt|Tellumi]] know it from the climbers who go into the north face after the signs cut on the passages' lintels, and they know more than one passage that has its own keeper.
+**Varmesh Hagmen** (the Maze-Keeper) is a [[lore-dreadspawncrtr|khezmel]] hunter of cut passages, named in the [[skill-tellumilng|Tellumi Language]] from _varmesh_, a junction where a passage branches, and _hagmen_, a keeper: _the keeper of the branchings_. It has a bull's head on the heavy body of a man and stands half again as tall as one. It lives in the cut passages under [[place-graznmntns|The Grazian Mountains]], warrens and galleries driven into the rock by builders nobody names, and it keeps them. It wants prey kept in: whatever enters its passages it drives deeper, and it never follows anything out into the daylight. The [[lore-khazrynclt|Tellumi]] know it from the climbers who go into the north face after the signs cut on the passages' lintels, and they know more than one passage that has its own keeper.
+
+**Maker and purpose (as told).** The Tellumi name no maker, and the passages it keeps were cut by builders nobody names. Scholars class it a pattern.
 
 ## Presentation
 
@@ -517,14 +519,14 @@ Creativity
 :::secret {title="Its lair and its leavings"}
 
 - **The deep chamber.** It lairs in the deepest chamber of its warren, on a bed of straw and hides carried in from dead mules. What the climbers it killed carried, lamps, tools, rope, coin and the rubbings they made of lintel signs, is heaped there.
-- **The other dead.** In the dead ends of its warren lie bones of things that are not mules or men: other made creatures, of shapes nobody knows, that it killed or that died there. Whoever made it made them too, and a warren cleared of its keeper is a place to learn what else was made.
+- **The other dead.** In the dead ends of its warren lie bones of things that are not mules or men: other made creatures, of shapes nobody knows, that it killed or that died there. If one hand made them all, as the bones suggest, a warren cleared of its keeper is a place to learn what else that hand made.
 - **The other bones.** A scholar has seen a drawing of bones from the dead end of a kept warren, bones of no beast anyone knows, and wants a party to bring her one.
 
 :::
 
 ## See Also
 
-[[lore-dreadspawncrtr|Dreadspawn]]
+[[lore-dreadspawncrtr|Khezmelu]]
 : the made creatures, and how they differ from constructs and undead
 
 [[place-graznmntns|The Grazian Mountains]]

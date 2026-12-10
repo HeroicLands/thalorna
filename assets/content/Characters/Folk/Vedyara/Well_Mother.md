@@ -9,7 +9,7 @@ data:
   icon: icon-person
   templatePriority: null
   archetypes: []
-  occupation: Dreadspawn
+  occupation: Khezmel
   lore: []
   homes: [madukupa]
   affiliations: {}

@@ -185,7 +185,9 @@ The light is a little way off the path, low among the trees: a cluster of soft g
 
 # Dossier {#dossier}
 
-The Glowvine is a dreadspawn made in the shape of a plant: a central knot of dark, woody growth from which thorned tendrils two to four feet long hang in every direction, studded with beads of living light that pulse to draw prey close. It catches what comes near, wraps it, crushes it, and digests it with acid. It is rooted, or nearly, and it does not hunt; it waits. It is met in [[place-forestnoroad|the Forest of No Road]], the unclaimed forest below [[place-estrnreach|the Eastern Reach]] of [[place-vedyarargn|Vedyara]], where the hostel-keepers of the pilgrim road tell of lights among the trees that do not move as a camp's fire moves. Some of those lights are glowvines. Like every dreadspawn it was made, it is alive, and it does not breed.
+The Glowvine is a [[lore-dreadspawncrtr|khezmel]] made in the shape of a plant: a central knot of dark, woody growth from which thorned tendrils two to four feet long hang in every direction, studded with beads of living light that pulse to draw prey close. It catches what comes near, wraps it, crushes it, and digests it with acid. It is rooted, or nearly, and it does not hunt; it waits. It is met in [[place-forestnoroad|the Forest of No Road]], the unclaimed forest below [[place-estrnreach|the Eastern Reach]] of [[place-vedyarargn|Vedyara]], where the hostel-keepers of the pilgrim road tell of lights among the trees that do not move as a camp's fire moves. Some of those lights are glowvines.
+
+**Maker and purpose (as told).** The gathering peoples and the renunciants of the forest name no maker. The hostel-keepers at the margin say the forest grows its lights to keep itself unclaimed, and scholars class the glowvines a pattern.
 
 ## Presentation
 

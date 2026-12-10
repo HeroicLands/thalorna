@@ -15,7 +15,7 @@ data:
   packFolder: adventures
 ---
 
-A rockslide shuts the gorge behind the party below [[place-sunderwynd|Sùndòrwiind]], a watch-post on the southern approach to a pass in [[place-ironfells|the Aiòrnfells]]. The garrison hangs in a dead pine and from the post's own beams, and the one man left on the ground holds the door with a crossbow. The thing that took them is a [[lore-dreadspawncrtr|Dreadspawn]] that lives in the heights of the stonework and never sets foot on the ground, and at dusk the heights fill with the voices of the men it took. The garrison's daybook says the voices are its own. They are not: the hung are alive, and the captain has been calling his last man by name for three nights.
+A rockslide shuts the gorge behind the party below [[place-sunderwynd|Sùndòrwiind]], a watch-post on the southern approach to a pass in [[place-ironfells|the Aiòrnfells]]. The garrison hangs in a dead pine and from the post's own beams, and the one man left on the ground holds the door with a crossbow. The thing that took them is a [[lore-dreadspawncrtr|khezmel]] that lives in the heights of the stonework and never sets foot on the ground, and at dusk the heights fill with the voices of the men it took. The garrison's daybook says the voices are its own. They are not: the hung are alive, and the captain has been calling his last man by name for three nights.
 
 ## Overview {#overview}
 
@@ -294,4 +294,4 @@ The snow closes the pass, the slide blocks the gorge and the hung weaken through
 - [[place-sunderwynd|Sùndòrwiind]]—the watch-post above the gorge
 - [[place-sunderwynd#truth|The truth of Sùndòrwiind]]—what the Hangman keeps, and who still lives
 - [[place-ironfells|The Aiòrnfells]] · [[place-caerwynd|Kaerwiind]] · [[place-sunderfells|The Sùndòrfells]]
-- [[lore-dreadspawncrtr|Dreadspawn]]—made things, of which the Hangman is one
+- [[lore-dreadspawncrtr|Khezmelu]]—made things, of which the Hangman is one

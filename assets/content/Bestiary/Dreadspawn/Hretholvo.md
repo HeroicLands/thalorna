@@ -269,7 +269,9 @@ The road comes down through alders to the river, and the ford is high with sprin
 
 # Dossier {#dossier}
 
-**Hretholvo** (the Ford-Warden) is a dreadspawn of river crossings, named in the [[skill-tarvenlng|Tarveni Language]] from _hreth_, a ford, and _holvo_, a comrade, one who rides beside another: _the ford-comrade_. It takes the shape of a calm riding horse, saddled and riderless, and it waits by fords. It offers a crossing to whoever comes, and it asks a toll for it. A rider who pays is carried across dry and set down on the far bank. A rider who does not pay is carried into the deepest water of the river and kept there. It is met at the fords of the [[place-tarvenirgn|Tarvénia Region]], where the roads between the fiefdoms and the free towns cross rivers that have no bridges. Like every dreadspawn it was made, it is alive, and it does not breed. A ford-warden keeps one ford, and the carters of Tarvénia know of more than one ford that has its own.
+**Hretholvo** (the Ford-Warden) is a [[lore-dreadspawncrtr|khezmel]] of river crossings, named in the [[skill-tarvenlng|Tarveni Language]] from _hreth_, a ford, and _holvo_, a comrade, one who rides beside another: _the ford-comrade_. It takes the shape of a calm riding horse, saddled and riderless, and it waits by fords. It offers a crossing to whoever comes, and it asks a toll for it. A rider who pays is carried across dry and set down on the far bank. A rider who does not pay is carried into the deepest water of the river and kept there. It is met at the fords of the [[place-tarvenirgn|Tarvénia Region]], where the roads between the fiefdoms and the free towns cross rivers that have no bridges. A ford-warden keeps one ford, and the carters of Tarvénia know of more than one ford that has its own.
+
+**Maker and purpose (as told).** The carters of Tarvénia say it was made to keep the fords and to take the toll for whoever set it there, and they pay at the ford stone whether or not anyone collects; they name no maker. Scholars class it a pattern, one shape kept at many fords.
 
 ## Presentation
 
@@ -369,7 +371,7 @@ Creativity
 
 ## See Also
 
-[[lore-dreadspawncrtr|Dreadspawn]]
+[[lore-dreadspawncrtr|Khezmelu]]
 : the made creatures, and how they differ from constructs and undead
 
 [[place-tarvenirgn|Tarvénia Region]]

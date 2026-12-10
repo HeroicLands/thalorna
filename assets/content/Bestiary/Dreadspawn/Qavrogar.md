@@ -268,7 +268,9 @@ The herd is spread across the gravel flat below the black rock, camels and goats
 
 # Dossier {#dossier}
 
-**Qavrogar** (the Crag-Roc) is a dreadspawn, one of a kind, in the shape of an enormous bird of prey that hunts the herds of the [[place-dunhardsrtrgn|Dunhara Desert Region]]. It is named in the [[skill-dunharlng|Dunhari Language]] from _qavram_, to take, with the ending _-ogar_ of one whose calling a thing is: _the taker_. It nests on a ledge of a lone volcanic plug in the open desert and takes livestock from the herds that graze below, one animal at a time, and carries each to its ledge. Like every dreadspawn it was made, it is alive, and it does not breed. Only one is known.
+**Qavrogar** (the Crag-Roc) is a [[lore-dreadspawncrtr|khezmel]], one of a kind, in the shape of an enormous bird of prey that hunts the herds of the [[place-dunhardsrtrgn|Dunhara Desert Region]]. It is named in the [[skill-dunharlng|Dunhari Language]] from _qavram_, to take, with the ending _-ogar_ of one whose calling a thing is: _the taker_. It nests on a ledge of a lone volcanic plug in the open desert and takes livestock from the herds that graze below, one animal at a time, and carries each to its ledge. Only one is known.
+
+**Maker and purpose (as told).** The tribal poets count its takings in their verse and name no maker. The tribes say it takes from the herds and never from the wild because it was made to take a tithe, and scholars class it a single.
 
 ## Presentation
 
@@ -371,7 +373,7 @@ Reasoning
 
 ## See Also
 
-[[lore-dreadspawncrtr|Dreadspawn]]
+[[lore-dreadspawncrtr|Khezmelu]]
 : the made creatures, and how they differ from constructs and undead
 
 [[place-dunhardsrtrgn|Dunhara Desert Region]]

@@ -192,7 +192,9 @@ The ferryman has stopped poling. The reed-boat drifts in the still channel betwe
 
 # Dossier {#dossier}
 
-The Nightshade Serpent is a dreadspawn in the shape of a great snake, twelve to eighteen feet long and as thick as a man's thigh, which hunts out of shadow, poisons with a venom that brings creeping paralysis and pain, and kills by constriction. It is clever and cruel, and it seems to feed on fear and suffering as much as on flesh: it lingers over its kills. One lives among the shrine-islands of [[place-selatleterunome|Selat-Leteru]] in the delta of [[place-aukhelathrgq|Au'Khelathu]], a quiet pilgrimage country of marsh-temples, channels and reed-beds, and the ferrymen who carry the pilgrims know it. Like every dreadspawn it was made, it is alive, and it does not breed.
+The Nightshade Serpent is a [[lore-dreadspawncrtr|khezmel]] in the shape of a great snake, twelve to eighteen feet long and as thick as a man's thigh, which hunts out of shadow, poisons with a venom that brings creeping paralysis and pain, and kills by constriction. It is clever and cruel, and it seems to feed on fear and suffering as much as on flesh: it lingers over its kills. One lives among the shrine-islands of [[place-selatleterunome|Selat-Leteru]] in the delta of [[place-aukhelathrgq|Au'Khelathu]], a quiet pilgrimage country of marsh-temples, channels and reed-beds, and the ferrymen who carry the pilgrims know it.
+
+**Maker and purpose (as told).** The ferrymen and the priests of the shrine-islands name no maker and give it no purpose; scholars class it a single.
 
 ## Presentation
 

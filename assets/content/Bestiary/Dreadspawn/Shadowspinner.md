@@ -190,7 +190,9 @@ Below the tower, under the sand, the buried street is a tunnel of brick, and the
 
 # Dossier {#dossier}
 
-The Shadowspinner is a dreadspawn in the shape of a colossal spider, ten to fourteen feet long in the body with a leg-span of twenty to thirty feet, which turns its territory into a fortress of webs built with geometric precision from a black silk that drinks light. It is intelligent and patient, it keeps what it catches alive in silk for weeks, and it learns from every victim that escapes. One holds the buried lower stories of the [[place-ruinsarkor|Ruins of Arkor]], the westernmost of [[lore-towercities|the Tower Cities]], under the sand of the [[place-hekardesert|Desert of Hek'ar]], where [[affiliation-blackflame|the Black Flame]]'s [Blazing Oath]{.name data-type="affiliation/order"} is searching for a relic. Like every dreadspawn it was made, it is alive, and it does not breed.
+The Shadowspinner is a [[lore-dreadspawncrtr|khezmel]] in the shape of a colossal spider, ten to fourteen feet long in the body with a leg-span of twenty to thirty feet, which turns its territory into a fortress of webs built with geometric precision from a black silk that drinks light. It is intelligent and patient, it keeps what it catches alive in silk for weeks, and it learns from every victim that escapes. One holds the buried lower stories of the [[place-ruinsarkor|Ruins of Arkor]], the westernmost of [[lore-towercities|the Tower Cities]], under the sand of the [[place-hekardesert|Desert of Hek'ar]], where [[affiliation-blackflame|the Black Flame]]'s [Blazing Oath]{.name data-type="affiliation/order"} is searching for a relic.
+
+**Maker and purpose (as told).** Nobody who knows the buried city names a maker or a purpose for it; scholars class it a single.
 
 ## Presentation
 

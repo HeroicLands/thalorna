@@ -190,7 +190,9 @@ The tomb door was sealed with a block, and the block has been moved, a long time
 
 # Dossier {#dossier}
 
-The Spindlefiend is a dreadspawn in the shape of a narrow, long-legged spider, five to seven feet high on legs eight to twelve feet long, which fills rooms with webs so fine and dark they cannot be seen, and kills what walks into them. It is cunning beyond any animal, patient, and inventive; it spends years perfecting its ground. One has made its home in [[place-firsttablets|the Ground of the First Tablets]], the burial-ground of the first kings of [[place-zugernome|Zu-Ger]] on the upper river of [[place-aukhelathrgq|Au'Khelathu]], where the low tombs stand on the desert edge above the fields. Like every dreadspawn it was made, it is alive, and it does not breed.
+The Spindlefiend is a [[lore-dreadspawncrtr|khezmel]] in the shape of a narrow, long-legged spider, five to seven feet high on legs eight to twelve feet long, which fills rooms with webs so fine and dark they cannot be seen, and kills what walks into them. It is cunning beyond any animal, patient, and inventive; it spends years perfecting its ground. One has made its home in [[place-firsttablets|the Ground of the First Tablets]], the burial-ground of the first kings of [[place-zugernome|Zu-Ger]] on the upper river of [[place-aukhelathrgq|Au'Khelathu]], where the low tombs stand on the desert edge above the fields.
+
+**Maker and purpose (as told).** The guards of the temple of Hezmu'iri name no maker. The farmers of Zu-Ger say it was put in the opened tombs to keep the first kings, and scholars class it a single.
 
 ## Presentation
 

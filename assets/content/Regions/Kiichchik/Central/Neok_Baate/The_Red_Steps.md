@@ -53,7 +53,7 @@ The disk is the [[miscgear-stormseye|Storm's Eye]], the seal-stone the serpent-k
 
 ## The Guardian
 
-The builder-priests hold that the continent's [[lore-dreadspawncrtr|dreadspawn]] are [[lore-piqalkulqatdty|P'iqal Kul'qat]]'s own work, the _Kul'ik P'iqal_, the Living Works of the Builder, and they record each one as they would a building: its design, its purpose and its failure. The serpent-keepers set one over this temple. The carvings in the sanctuary name it [[being-chalkuliq|Ch'al Kul'iq]], the strength beneath, and show it only in part: a weight, a reaching, a shape under a lowering stone.
+The builder-priests hold that the continent's [[lore-dreadspawncrtr|khezmelu]] are [[lore-piqalkulqatdty|P'iqal Kul'qat]]'s own work, the _Kul'ik P'iqal_, the Living Works of the Builder, and they record each one as they would a building: its design, its purpose and its failure. The serpent-keepers set one over this temple. The carvings in the sanctuary name it [[being-chalkuliq|Ch'al Kul'iq]], the strength beneath, and show it only in part: a weight, a reaching, a shape under a lowering stone.
 
 The builders' entry for it describes what it does. It is heavy enough to crack a stair it crosses, and it moves with the long scrape of stone dragged on stone. It does not strike. It lies upon what it takes, and what it lies upon is crushed evenly, the bones broken small inside a skin that is not torn and armor that is barely marked. It can pass through a gap a hand high, and it takes what it catches into passages no person could follow it through. Lamp flames lean toward it before it arrives, as if the air were being drawn after it. The entry's warning is that blood spilled on stone calls it, and the hunters of the valley say that whatever walks the old paving does not leave it. Nobody who spoke of it has seen it.
 
@@ -91,7 +91,7 @@ The temple is shut and forgotten. The eastern trail passes below it, and the red
 [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]]
 : the builder-priests who raised it and keep its register
 
-[[lore-dreadspawncrtr|Dreadspawn]]
+[[lore-dreadspawncrtr|Khezmelu]]
 : the Living Works of the Builder
 
 # The Truth of Kul'qat Ts'umul {#truth .secret}

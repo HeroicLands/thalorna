@@ -3,7 +3,7 @@ shortcode: swmpglm
 name: {full: Swampgolem}
 type: being
 subType: creature
-description: "A malevolent animate mass of mud, rot, and drowned bones, formed by the swamp itself to lash out at intruders."
+description: "A malevolent made mass of mud, rot, and drowned bones that holds a stretch of swamp and lashes out at intruders."
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
@@ -396,7 +396,9 @@ The papyrus closes over the channel so that the reed-boat moves through a green 
 
 # Dossier {#dossier}
 
-The Swampgolem is a dreadspawn made of the marsh itself: a giant twelve to sixteen feet tall and many tons in weight, built of mud, clay, rotting reed and the bones of drowned things, which holds a stretch of swamp and crushes and drowns whatever threatens it. It is not quick and not clever, but it is very strong, it heals while it stands in water, and the marsh fights for it. One holds a part of the papyrus marshes of [[place-garshebztslt|Gar-Shebazet Selat]] in the delta of [[place-aukhelathrgq|Au'Khelathu]], where the fowlers work the open water and the reed-cutters cut the stems that become the empire's paper. Like every dreadspawn it was made, it is alive, and it does not breed.
+The Swampgolem is a [[lore-dreadspawncrtr|khezmel]] made of the marsh itself: a giant twelve to sixteen feet tall and many tons in weight, built of mud, clay, rotting reed and the bones of drowned things, which holds a stretch of swamp and crushes and drowns whatever threatens it. It is not quick and not clever, but it is very strong, it heals while it stands in water, and the marsh fights for it. One holds a part of the papyrus marshes of [[place-garshebztslt|Gar-Shebazet Selat]] in the delta of [[place-aukhelathrgq|Au'Khelathu]], where the fowlers work the open water and the reed-cutters cut the stems that become the empire's paper.
+
+**Maker and purpose (as told).** The fowlers point at the marsh when asked about it, and the temple of Shebazet names no maker. The reed-cutters say it was made of the marsh to keep the best beds for the goddess, and scholars class it a single.
 
 ## Presentation
 

@@ -3,7 +3,7 @@ shortcode: cairngiant
 name: {full: Varmathurs, en: [The Cairn-Giant]}
 type: being
 subType: creature
-description: "A single made giant of the Nordlands, five times a man's height and slow, that carries cut stone across a valley to a wall it was made to finish."
+description: "A single made giant of the Nordlands, five times a man's height and slow, that carries cut stone across a valley to a wall it is held to have been set to finish."
 tags: [dreadspawn, image-needed]
 data:
   packFolder: dreadspawn
@@ -438,7 +438,9 @@ From the ridge the whole valley is in view: the river, the birch woods, a farm o
 
 # Dossier {#dossier}
 
-**Varmathurs** (the Cairn-Giant) is a dreadspawn, one of a kind, named in the [[skill-nordmalng|Nordmal Language]] from _varma_, a wall, and _thurs-_, a giant: _the wall-giant_. It is a stooped, gray figure five times as tall as a man, and it does one thing: it cuts stone from a quarry face on one side of a valley in the [[place-nrdlndsrgn|Nordlands Region]], carries it across the valley, and lays it in a wall across the valley's throat. It was made to finish the wall, and it has not finished. It ignores travelers who keep away from its stones, and it fights whoever touches them. Like every dreadspawn it was made, it is alive, and it does not breed. Only one is known.
+**Varmathurs** (the Cairn-Giant) is a [[lore-dreadspawncrtr|khezmel]], one of a kind, named in the [[skill-nordmalng|Nordmal Language]] from _varma_, a wall, and _thurs-_, a giant: _the wall-giant_. It is a stooped, gray figure five times as tall as a man, and it does one thing: it cuts stone from a quarry face on one side of a valley in the [[place-nrdlndsrgn|Nordlands Region]], carries it across the valley, and lays it in a wall across the valley's throat. It is held to have been set to finish the wall, and it has not finished. It ignores travelers who keep away from its stones, and it fights whoever touches them. Only one is known.
+
+**Maker and purpose (as told).** The farmers of the valley do not know who made it and do not ask. The [[lore-dreadspawncrtr#makers-halls|Maker's halls]] point to it as the plainest sign of Mótefnir's work, a thing set to a task and left before the task was done, and scholars class it a single.
 
 ## Presentation
 
@@ -543,7 +545,7 @@ Reasoning
 
 ## See Also
 
-[[lore-dreadspawncrtr|Dreadspawn]]
+[[lore-dreadspawncrtr|Khezmelu]]
 : the made creatures, and how they differ from constructs and undead
 
 [[place-nrdlndsrgn|Nordlands Region]]

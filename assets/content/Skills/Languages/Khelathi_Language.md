@@ -824,6 +824,11 @@ data:
       field: Temple, arcane and cosmology
       gloss: the cloaked one, the sentient undead; abroad, tereb
       native: [{text: 𞯎, enc: khelzethuenc}]
+    - form: khezmelu
+      class: n
+      field: Temple, arcane and cosmology
+      built: [khez, melnet]
+      gloss: the one without birth, a made creature; abroad, khezmel
     - form: tharelar
       class: n
       field: Temple, arcane and cosmology
@@ -8835,13 +8840,16 @@ The particles are elu (of, upon), _ezu_ (in), _ez_ (to, toward) and _agu_
 
 Two Khelathi words are the learned world's names for the undead, taken from the funerary texts of the [[affiliation-empireakhlth|Empire of Au'Khelathu]] by every scholarly tradition that copied them; see [[lore-undead|Undead]] for their use.
 
-A third word names one kind of damut, the one set to keep a door.
+A third word names one kind of damut, the one set to keep a door. A fourth, from the same texts, names the made creatures; see [[lore-dreadspawncrtr|Khezmelu]] for its use.
 
 terebu
 : root _t-r-b_, to wear, to cloak: _the cloaked one_, the sentient undead ([[being-tereb|tereb]]). Invariant in number: one _terebu_, many _terebu_.
 
 dumatu
 : root _d-m-t_, to drive, to goad: _the driven one_, the mindless undead ([[being-damut|damut]]). Invariant in number: one _dumatu_, many _dumatu_.
+
+khezmelu
+: from _khez_, without, and _melnet_, birth, with the ending _-u_ of _terebu_ and _dumatu_: _the one without birth_, a made creature ([[lore-dreadspawncrtr|khezmel]]). Everywhere else _khez_ stands as a word of its own before what it negates; the funerary texts run the phrase _khez melnet_ together into one learned noun and clip _melnet_ to _mel-_. Invariant in number: one _khezmelu_, many _khezmelu_. Abroad it is the plural, and _khezmel_ ("KHEZ-mel") the singular.
 
 tharelar
 : root _tharel_, to stand: _the one who stands_, a damut set to keep a door ([[being-bonesentry|tharelar]]). The learned world uses the temple form unchanged.

@@ -27,8 +27,8 @@ The court is divided. One party holds that the northwest is the Elder peoples' l
 
 ## See Also {#see-also}
 
-[[lore-dreadspawncrtr|Dreadspawn]]
-: the other made horror loose in the empire
+[[lore-dreadspawncrtr|Khezmelu]]
+: the made creatures appearing in the empire
 
 [[lore-flksenali|Senali]]
 : the Elder people bearing the brunt in the forests

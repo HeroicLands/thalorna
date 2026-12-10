@@ -52,7 +52,7 @@ The Hangman has no voice. The voices from the heights are the taken, alive, hung
 
 :::
 
-It is a [[lore-dreadspawncrtr|dreadspawn]], made and not born, and there is nothing else like it on [[place-eilwith|Eilwìth]]. A band of dark metal is sunk into one of its limbs, grown over at the edges, cut with marks nobody at the post could read. What it was made for, who made it and why it came down to Sùndòrwiind are not known.
+It is a [[lore-dreadspawncrtr|khezmel]], held to be made and not born, and there is nothing else like it on [[place-eilwith|Eilwìth]]. A band of dark metal is sunk into one of its limbs, grown over at the edges, cut with marks nobody at the post could read. What it was made for, who made it and why it came down to Sùndòrwiind are not known.
 
 ## Who Knows, and What They Say
 
@@ -74,7 +74,7 @@ The gorge trail is the only road to Sùndòrwiind. It is a day's climb from the 
 
 - [[scenario-hangingdead|The Hanging Dead of the Aiòrnfells]]{.show}—a scenario set here
 - [[place-ironfells|The Aiòrnfells]] · [[place-caerwynd|Kaerwiind]] · [[place-sunderfells|the Sùndòrfells]]
-- [[lore-dreadspawncrtr|Dreadspawn]]—made things, of which the Hangman is one
+- [[lore-dreadspawncrtr|Khezmelu]]—made things, of which the Hangman is one
 
 # The Truth of Sùndòrwiind {#truth .secret}
 

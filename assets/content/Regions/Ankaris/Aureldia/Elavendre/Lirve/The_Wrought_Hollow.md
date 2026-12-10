@@ -41,7 +41,7 @@ A construct of root and stone, as tall as a man and folded on itself, stands in 
 ## Dangerous Neighbors {#dangerous-neighbors}
 
 - **The made things,** which defend what they carry and do not tolerate being held.
-- **Blinkfoxes,** the small dreadspawn of Lirve's deep forest, which hunt round the thin places and step out of the world to bite ([[being-blinkfox|Blinkfox]]).
+- **Blinkfoxes,** the small khezmelu of Lirve's deep forest, which hunt round the thin places and step out of the world to bite ([[being-blinkfox|Blinkfox]]).
 - **The Wardens,** who know Siralonke better than any guide out of Liranel.
 
 ## What a Party Finds {#what-a-party-finds}

@@ -248,7 +248,9 @@ The fox is sitting on the standing stone at the edge of the clearing, a fox the 
 
 # Dossier {#dossier}
 
-The Blinkfox is a small dreadspawn in the shape of a fox, about the size of a big hound and fifteen pounds in weight, which can step out of the world and back into it again a few yards away, faster than a blink. It hunts by appearing beside its prey, biting, and vanishing, and it is cunning, curious and cruel. It is met in [[place-lirve|Lirve]], on [[place-elavendre|Élavendre]]'s western coast, where the deep forest runs down to the sea and the [[lore-aralwen|Araelwen]], the thin places, lie thicker than anywhere outside the mountains. The Élavendri call it a fae creature, and some of them call it worse. The scholars who sort such things call it a dreadspawn: a made thing, alive, unable to breed, and set loose in the one country where it would look most at home.
+The Blinkfox is a small [[lore-dreadspawncrtr|khezmel]] in the shape of a fox, about the size of a big hound and fifteen pounds in weight, which can step out of the world and back into it again a few yards away, faster than a blink. It hunts by appearing beside its prey, biting, and vanishing, and it is cunning, curious and cruel. It is met in [[place-lirve|Lirve]], on [[place-elavendre|Élavendre]]'s western coast, where the deep forest runs down to the sea and the [[lore-aralwen|Araelwen]], the thin places, lie thicker than anywhere outside the mountains. The Élavendri call it a fae creature, and some of them call it worse. The scholars who sort such things call it a khezmel: a made thing, alive, unable to breed, and met in the one country where it would look most at home.
+
+**Maker and purpose (as told).** The Élavendri name no maker for it, and nobody on Lirve's coast claims to know what it is for. Scholars class it a pattern, one shape met again and again in Lirve's deep forest.
 
 ## Presentation
 

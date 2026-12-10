@@ -190,7 +190,9 @@ The cavern floor is dry, cracked clay, and the cracks are moving. A ripple runs 
 
 # Dossier {#dossier}
 
-The Earthreaver is a dreadspawn: a burrowing, many-legged, armored thing thirty feet long, with venomous mandibles that cut stone and a hide that sweats an acid slime. It lives in the caverns of the hollow ridges of the eastern stone desert, [[place-idwkrrgn|Idvaqor]], where it tunnels under the cavern floors and opens passages of its own into the older ones, and it hunts anything that moves through the ground it has claimed. At [[place-ruweq|Uruvaq]], whose caverns hold cut cisterns of standing water and walls painted in a script no one reads, an earthreaver's passages cross the old galleries and come up under the floor of halls a party believed were solid. Like every dreadspawn it was made and cannot breed. There are several in the ridges of Idvaqor, each holding its own warren, and the tribes do not know whether they were set there together or arrived one by one.
+The Earthreaver is a [[lore-dreadspawncrtr|khezmel]]: a burrowing, many-legged, armored thing thirty feet long, with venomous mandibles that cut stone and a hide that sweats an acid slime. It lives in the caverns of the hollow ridges of the eastern stone desert, [[place-idwkrrgn|Idvaqor]], where it tunnels under the cavern floors and opens passages of its own into the older ones, and it hunts anything that moves through the ground it has claimed. At [[place-ruweq|Uruvaq]], whose caverns hold cut cisterns of standing water and walls painted in a script no one reads, an earthreaver's passages cross the old galleries and come up under the floor of halls a party believed were solid. There are several in the ridges of Idvaqor, each holding its own warren, and the tribes do not know whether they were set there together or arrived one by one.
+
+**Maker and purpose (as told).** The riders of Idvaqor name no maker, and they say it keeps its galleries as a herdsman keeps a flock, for itself. Scholars class the earthreavers a pattern.
 
 ## Presentation
 

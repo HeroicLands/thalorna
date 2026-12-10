@@ -92,7 +92,7 @@ Two endings stand open, and the GM chooses. The Skathwald villages raise a muste
 : the nest the Skathwald villages burned
 
 [[being-ncrtcmr|Necrotic Mire]]
-: the dreadspawn whose track closes the walk
+: the khezmel whose track closes the walk
 
 [[lore-grukarfolk|Grukar Folk]]
 : spawners, castes, and how a failing tribe splits

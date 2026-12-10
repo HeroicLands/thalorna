@@ -417,7 +417,9 @@ The road has been dim under the oaks all morning, and here the trees stand back 
 
 # Dossier {#dossier}
 
-**Salvegeiland** (the Grove-Warden) is a dreadspawn in the shape of an old oak that keeps a grove in the deep woods of the north of the [[place-provenzrgn|Provénzia Region]] and of the [[place-elavendre|Élavendre Region]] beyond the border. It is named in the [[skill-elvndrlng|Élavendri Language]] from _salve_, a tree, and _geiland_, a keeper: _the tree-keeper_. Each keeps one grove, and each grove it keeps is a grove with a [[being-dryad|Dryad]] in it. It stands still while its grove is left alone and fights when the grove is harmed. Like every dreadspawn it was made, it is alive, and it does not breed. Several are known, each in a grove of its own.
+**Salvegeiland** (the Grove-Warden) is a [[lore-dreadspawncrtr|khezmel]] in the shape of an old oak that keeps a grove in the deep woods of the north of the [[place-provenzrgn|Provénzia Region]] and of the [[place-elavendre|Élavendre Region]] beyond the border. It is named in the [[skill-elvndrlng|Élavendri Language]] from _salve_, a tree, and _geiland_, a keeper: _the tree-keeper_. Each keeps one grove, and each grove it keeps is a grove with a [[being-dryad|Dryad]] in it. It stands still while its grove is left alone and fights when the grove is harmed. Several are known, each in a grove of its own.
+
+**Maker and purpose (as told).** The woodmen of the forest margin say it was made to keep the dryad's grove, and the Élavendren border families say the same; neither names a maker. Scholars class it a pattern.
 
 ## Presentation
 
@@ -509,14 +511,14 @@ Reasoning
 :::secret {title="What beats a salvegeiland"}
 
 - **The anchor roots.** Two great roots run from the backs of its root-feet down into the ground at the grove's heart, under the moss, and it can never go further from that spot than they reach. A party that digs down to them and cuts through both brings it down like a felled oak, and it does not rise again.
-- **Fire.** It burns as an oak burns, slowly and hard to start, and once the grove is alight it turns from the party to fight the fire and dies with the grove. Fire costs everything the warden was made to keep: the grove burns, and the dryad dies with her tree.
+- **Fire.** It burns as an oak burns, slowly and hard to start, and once the grove is alight it turns from the party to fight the fire and dies with the grove. Fire costs everything the warden keeps: the grove burns, and the dryad dies with her tree.
 - **The dryad.** The salvegeiland keeps the grove for its dryad and does as she asks. A party that sheathes its blades in the clearing and speaks to the grove is answered by her, and the warden stands still while she listens. She sets a price for what the party wants, passage, the body of a cutter or a road through the trees: a tree planted for every tree cut, the road bent round her oldest trees, a promise that her grove is never cut. Once she has agreed, the warden keeps her bargain exactly, and it keeps it against whoever breaks it.
 
 :::
 
 ## See Also
 
-[[lore-dreadspawncrtr|Dreadspawn]]
+[[lore-dreadspawncrtr|Khezmelu]]
 : the made creatures, and how they differ from constructs and undead
 
 [[being-dryad|Dryad]]

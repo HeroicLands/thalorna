@@ -251,7 +251,9 @@ You are halfway down the cliff on the rope, with the sea working at the rocks be
 
 # Dossier {#dossier}
 
-The Cragclimber is a dreadspawn shaped like a lean, long-tailed drake, about six feet long and two hundred pounds, made to hunt on vertical rock. It clings motionless to a cliff face, colored and textured like the stone, and strikes whatever passes within reach, then lets the cliff do the rest. It can harden its scales to stone. The cliff coast of [[place-zuravlenrgn|Zuravlen Region]], [[place-provenzrgn|Provénzia Region]]'s western seaboard on the cold ocean, has had cragclimbers on it for as long as its egg-gatherers have gone down on ropes, and the coast reckons them among the costs of its hard living. Like every dreadspawn it was made and it cannot breed; more than one of the pattern hunts that coast, and each is known by the stretch of cliff it holds.
+The Cragclimber is a [[lore-dreadspawncrtr|khezmel]] shaped like a lean, long-tailed drake, about six feet long and two hundred pounds, shaped to hunt on vertical rock. It clings motionless to a cliff face, colored and textured like the stone, and strikes whatever passes within reach, then lets the cliff do the rest. It can harden its scales to stone. The cliff coast of [[place-zuravlenrgn|Zuravlen Region]], [[place-provenzrgn|Provénzia Region]]'s western seaboard on the cold ocean, has had cragclimbers on it for as long as its egg-gatherers have gone down on ropes, and the coast reckons them among the costs of its hard living. More than one of the pattern hunts that coast, and each is known by the stretch of cliff it holds.
+
+**Maker and purpose (as told).** The egg-gatherers of Zuravlen name no maker and give it no purpose beyond the cliffs it hunts. Scholars class it a pattern, made again and again in every tradition's reading, since no young one has been seen on any ledge.
 
 ## Presentation
 

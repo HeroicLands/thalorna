@@ -73,7 +73,7 @@ Kelodvotri is marked on no map and lies off every caravan track. A string blown 
 [[being-qelodud|Kelodud]]
 : what the owners say is in the well
 
-[[lore-dreadspawncrtr|Dreadspawn]]
+[[lore-dreadspawncrtr|Khezmelu]]
 : what is in it
 
 [[lore-towercities|The Tower Cities]]
@@ -88,7 +88,7 @@ Kelodvotri is marked on no map and lies off every caravan track. A string blown 
 
 **The carvings.** The builders carved the walls of the passage and the face of the ledge. The figures in them carry jars, and every figure pours water back into the pool before it draws. A figure with long arms lies under the ledge in every panel, its arms spread beneath the pool, and the carvings show nothing of its face. The builders knew what was under their water, kept its courtesy, and drew.
 
-The [Bodekud]{.name data-type="being/creature"}. The thing in the cistern is a [[lore-dreadspawncrtr|dreadspawn]], not a kelodud, and the tribe has a word for it that it does not use in front of strangers: **Bodekud**, "the one who owns the water". The Kuuyoyur use the word as a name and have long forgotten that it is a plain description. Nobody has seen the whole of it. What has been seen is arms: pale, wet, jointed in more places than an arm should be, and longer than three men laid end to end, ending in hands with long smooth fingers that leave prints with no lines in the palm. It hangs beneath the ledges with its arms spread over the pool and its body under the stone, a pale bulk larger than a camel. It comes into the open only at night, by the overflow channel and the palm roots, and the dry wind of noon drives it deep. A sudden heat makes it go still, fire on its arms makes it draw them under, and a pool fouled with its blood is bitter for a season. It does not climb the passage into the dry air and does not follow anyone up the shaft into daylight.
+The [Bodekud]{.name data-type="being/creature"}. The thing in the cistern is a [[lore-dreadspawncrtr|khezmel]], not a kelodud, and the tribe has a word for it that it does not use in front of strangers: **Bodekud**, "the one who owns the water". The Kuuyoyur use the word as a name and have long forgotten that it is a plain description. Nobody has seen the whole of it. What has been seen is arms: pale, wet, jointed in more places than an arm should be, and longer than three men laid end to end, ending in hands with long smooth fingers that leave prints with no lines in the palm. It hangs beneath the ledges with its arms spread over the pool and its body under the stone, a pale bulk larger than a camel. It comes into the open only at night, by the overflow channel and the palm roots, and the dry wind of noon drives it deep. A sudden heat makes it go still, fire on its arms makes it draw them under, and a pool fouled with its blood is bitter for a season. It does not climb the passage into the dry air and does not follow anyone up the shaft into daylight.
 
 Whether the builders dug down to something that was already there, or a maker set it in the spring to keep the water for them, nobody can say. The saying of the Ghoshiqor tribes is, at Kelodvotri, a plain statement of fact: the owner never left.
 

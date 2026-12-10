@@ -175,7 +175,7 @@ Wulfrún hears no second step and keeps the horn silent. Skathrik goes in alone,
 : the refuge village that watches the paths to the walk
 
 [[being-ncrtcmr|Necrotic Mire]]
-: the dreadspawn of the marsh, and what a nest does about it
+: the khezmel of the marsh, and what a nest does about it
 
 [[place-skathak|Skathak]]
 : the nest that keeps the walk

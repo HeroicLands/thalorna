@@ -19,7 +19,7 @@ A dust storm strips the party from its caravan in the [[place-longdry|Long Dry]]
 
 ## Overview {#overview}
 
-The adventure runs from one dusk to the second dawn. Its clock is thirst: the party arrives with a day's water, the owners' spare skins are nearly empty, and the next water is three days off across open sand. The only water within reach is in the cistern, and the cistern belongs to the [Bodekud]{.name data-type="being/creature"}, one of the [[lore-dreadspawncrtr|Dreadspawn]] that the owners have called a [[being-qelodud|kelodud]] for generations. Their own word for it means "the one who owns the water", and they have forgotten that the word is meant plainly.
+The adventure runs from one dusk to the second dawn. Its clock is thirst: the party arrives with a day's water, the owners' spare skins are nearly empty, and the next water is three days off across open sand. The only water within reach is in the cistern, and the cistern belongs to the [Bodekud]{.name data-type="being/creature"}, one of the [[lore-dreadspawncrtr|khezmelu]] that the owners have called a [[being-qelodud|kelodud]] for generations. Their own word for it means "the one who owns the water", and they have forgotten that the word is meant plainly.
 
 The adventure follows the customs of [[lore-ownedoasis|the owned oasis]] throughout, twice over. The riders are the owners the party can see, and a party that asks for guest-right and keeps it is protected by them. The Bodekud is the owner the party cannot see, and it keeps the same custom more strictly than the tribe does. Every scene below gives several ways through and says how play carries on if the party skips, fails or cuts short what the scene offers.
 
@@ -310,7 +310,7 @@ At dawn on the fourth day, if not before, a dozen riders of the Kuuyoyur come do
 [[being-bnscrpn|Bone Scorpion]]
 : the guardian of the cleft
 
-[[lore-dreadspawncrtr|Dreadspawn]]
+[[lore-dreadspawncrtr|Khezmelu]]
 : what is in the well
 
 [[place-hskrrgn|Ghoshiqor]]

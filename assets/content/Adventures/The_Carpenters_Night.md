@@ -81,7 +81,7 @@ The Hart and Tally, an inn behind the forest court, on the evening the Order fel
 
 **Situation.** The licensed coppice thins to old oak and silver birch. Rides the woodcutters use run out. A track of round prints, deep and evenly spaced, ends at a stream.
 
-**NPCs and threats.** Kélpane and a second Warden, who stand in the ride and warn once. Blinkfoxes, the small dreadspawn of the deep forest, which hunt round the thin places and step out of the world to bite.
+**NPCs and threats.** Kélpane and a second Warden, who stand in the ride and warn once. Blinkfoxes, the small khezmelu of the deep forest, which hunt round the thin places and step out of the world to bite.
 
 **Player choices.** Turn back, argue, go around, or pretend not to have heard.
 

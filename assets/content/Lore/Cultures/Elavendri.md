@@ -31,7 +31,7 @@ data:
     - name: "ólvarne"
       definition: "Evening, as the wood reckons it; borrowed from Áelendi ólparne"
     - name: "salvegeiland"
-      definition: 'The Grove-Warden, "the tree-keeper": a dreadspawn in the shape of an old oak that keeps a grove with a dryad in the northern woods'
+      definition: 'The Grove-Warden, "the tree-keeper": a khezmel in the shape of an old oak that keeps a grove with a dryad in the northern woods'
     - name: "sorhand"
       definition: "The head of a household, who speaks for a hearth in council; borrowed from Áelendi sorkhand"
   appearanceProfile:

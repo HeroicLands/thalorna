@@ -257,7 +257,9 @@ The drove road runs through a hanging wood of oak and holly, and the drovers hav
 
 # Dossier {#dossier}
 
-The Tuskcrasher is a dreadspawn in the shape of a gigantic wild boar, seven to eight feet at the shoulder and as heavy as a team of oxen, with tusks like scythes, hide like a tanned door, and a temper that makes no difference between a wolf and a war-party. It claims ten to twenty miles of forest and defends it against everything that moves through it, with a ferocity that does not stop for wounds. One holds the wooded hills of [[place-auldalon|Áuldalon]], [[place-elavendre|Élavendre]]'s eastern march, where the drove roads run west to the markets and the raiders come down from the east, and it has fought them both. Like every dreadspawn it was made, it is alive, and it does not breed.
+The Tuskcrasher is a [[lore-dreadspawncrtr|khezmel]] in the shape of a gigantic wild boar, seven to eight feet at the shoulder and as heavy as a team of oxen, with tusks like scythes, hide like a tanned door, and a temper that makes no difference between a wolf and a war-party. It claims ten to twenty miles of forest and defends it against everything that moves through it, with a ferocity that does not stop for wounds. One holds the wooded hills of [[place-auldalon|Áuldalon]], [[place-elavendre|Élavendre]]'s eastern march, where the drove roads run west to the markets and the raiders come down from the east, and it has fought them both.
+
+**Maker and purpose (as told).** The march names no maker and counts it one more raider, and a useful one; scholars class it a single.
 
 ## Presentation
 

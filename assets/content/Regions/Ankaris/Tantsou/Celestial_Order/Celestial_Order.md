@@ -27,9 +27,9 @@ The Great Sorting classified every creature, plant and insect, and the [Bureau o
 
 **Kinds** (_Zha Tsou_) are the species that breed true: dogs, horses, hawks, fish, serpents, beetles, rice and bamboo. Each kind is a pattern kept by the Bureau of Creation, which sets its elemental affinities, its range, its habits and its place in the cosmos. A horse is chiefly Earth, a hawk Air, a river carp Water; a venomous serpent may be both Water and Metal. A kind is a finished commission: the Bureau designed it, it breeds by its pattern, and it needs nothing but routine care.
 
-**Made creatures** (_Tsai Wo Zha_) are the [[lore-dreadspawncrtr|Dreadspawn]]: beings the Bureau of Creation makes one at a time, which do not breed. The Tanchei describe them as the Bureau's ongoing work, each one a commission still open on its desk. The bestiary files every one of them separately, since no two are alike.
+**Made creatures** (_Tsai Wo Zha_) are the [[lore-dreadspawncrtr|khezmelu]]: in the Tanchei's teaching, beings the Bureau of Creation makes one at a time, which do not breed. The Tanchei describe them as the Bureau's ongoing work, each one a commission still open on its desk. The bestiary files every one of them separately, since no two are alike.
 
-**Why it matters.** A [[lore-wanduo|Wandwo]] sorcerer's working is a petition to a bureau, and a petition to affect a creature must go to the bureau of its element. Sent to the wrong one, it is misfiled and does nothing. That makes the Zha Dau a weapon of war. Before the Wandwo can support soldiers against a dangerous creature, a Tanchei must find its entry and read its elements. Every trained sorcerer knows the affinities of horses, oxen and hunting dogs; for a rare or unknown creature, identification comes before everything else, and for a Dreadspawn, whose elements may be unlike any seen before, it can decide a battle.
+**Why it matters.** A [[lore-wanduo|Wandwo]] sorcerer's working is a petition to a bureau, and a petition to affect a creature must go to the bureau of its element. Sent to the wrong one, it is misfiled and does nothing. That makes the Zha Dau a weapon of war. Before the Wandwo can support soldiers against a dangerous creature, a Tanchei must find its entry and read its elements. Every trained sorcerer knows the affinities of horses, oxen and hunting dogs; for a rare or unknown creature, identification comes before everything else, and for a khezmel, whose elements may be unlike any seen before, it can decide a battle.
 
 **Animals in service.** A domestic animal is the same kind as its wild cousin, and its entry carries a note of its service. A warhorse and a cart horse are horses, and the notes on their entries record their work for people; the livestock census, the army's requisitions, the herd taxes and the law of ownership all read from those notes. The Tantsou are not sentimental about animals, and they do not hold them outside the cosmic order either. A farmer who mistreats his oxen is mismanaging classified property under the Bureau of Creation, and the Tanchei argue over whether it marks his ledger. That every living thing deserves proper keeping, nobody disputes.
 
@@ -89,7 +89,7 @@ That changes what rebellion means. In the kingdoms of the west a rebel is a crim
 [[lore-numerology|Numerology]]
 : the numbers of the classification
 
-[[lore-dreadspawncrtr|Dreadspawn]]
+[[lore-dreadspawncrtr|Khezmelu]]
 : the made creatures, filed one at a time
 
 [[lore-castelaws|Caste Laws]]

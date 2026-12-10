@@ -219,7 +219,9 @@ The heat comes up off the rocks in waves, and the slope is loud with insects. On
 
 # Dossier {#dossier}
 
-The Nemespite is a small dreadspawn, four to six inches long, half wasp and half scorpion, banded in bright warning colors, with a sting that numbs, then paralyzes. One alone is a vicious insect. A hive of them is something else: a dozen to several hundred acting as one mind, herding prey, choosing the weakest and stinging it helpless. They live in warm, rocky highlands, and a great hive holds the lower slopes of the [[place-yandazhrng|Yanda Zohiring]], the high range on the Okharik frontier that the tribes say is the dwelling of the gods. Like every dreadspawn they were made and they cannot breed. A hive was made all at once; it does not grow, and every nemespite killed is gone for good.
+The Nemespite is a small [[lore-dreadspawncrtr|khezmel]], four to six inches long, half wasp and half scorpion, banded in bright warning colors, with a sting that numbs, then paralyzes. One alone is a vicious insect. A hive of them is something else: a dozen to several hundred acting as one mind, herding prey, choosing the weakest and stinging it helpless. They live in warm, rocky highlands, and a great hive holds the lower slopes of the [[place-yandazhrng|Yanda Zohiring]], the high range on the Okharik frontier that the tribes say is the dwelling of the gods. A hive is held to have been made all at once; it does not grow, and every nemespite killed is gone for good.
+
+**Maker and purpose (as told).** The shamans of the Yenor Zohiring name no maker, and the herders of the frontier say the hive was set on the slopes to keep people from the dwelling of the gods. Scholars class the nemespites a company.
 
 ## Presentation
 

@@ -449,7 +449,9 @@ The inlet is brown and brackish and full of reeds, and the punt-pole goes down i
 
 # Dossier {#dossier}
 
-The Mirelurker is a dreadspawn of the brackish marshes: eight to ten feet long and three hundred pounds, armored like a crab and built like nothing natural, with six limbs, a plated head that is mostly jaw, and two great arms that seize and drag. It lies in the mud of a channel, still as a sunken log, for hours, and when something comes within reach it erupts, grabs and pulls it under, churning the water to a choking slurry round it. It holds a stretch of salt-marsh and inlet on the coast of [[place-lisere|Lísere]], [[place-elavendre|Élavendre]]'s cold northern shore on [[place-liserebay|Lísere Bay]], and the coast that already watches the sea for raiders watches its own inlets for this. Like every dreadspawn it was made, it is alive, and it does not breed.
+The Mirelurker is a [[lore-dreadspawncrtr|khezmel]] of the brackish marshes: eight to ten feet long and three hundred pounds, armored like a crab and built like nothing natural, with six limbs, a plated head that is mostly jaw, and two great arms that seize and drag. It lies in the mud of a channel, still as a sunken log, for hours, and when something comes within reach it erupts, grabs and pulls it under, churning the water to a choking slurry round it. It holds a stretch of salt-marsh and inlet on the coast of [[place-lisere|Lísere]], [[place-elavendre|Élavendre]]'s cold northern shore on [[place-liserebay|Lísere Bay]], and the coast that already watches the sea for raiders watches its own inlets for this.
+
+**Maker and purpose (as told).** The two villages either side of its inlet name no maker and give it no purpose but the inlet; scholars class it a single.
 
 ## Presentation
 

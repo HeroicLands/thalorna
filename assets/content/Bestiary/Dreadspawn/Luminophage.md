@@ -169,7 +169,9 @@ The tomb-cutter's lamp gutters as you come round the bend of the passage, and th
 
 # Dossier {#dossier}
 
-The Luminophage is a dreadspawn that hangs from the roofs of dark places: a translucent, segmented body like a jellyfish built on a scorpion's plan, five to eight feet from crown to the tips of its arms, which floats through the air and feeds on light and blood. It drains the light from lamps and torches, glows with what it has taken, and draws prey to its glow, then stings it helpless with needle-tipped arms. It is found in caverns, cut tombs and deep passages, and one has made the cavern-tombs of [[place-zebtrelptslt|Zebt-Relepet Selat]], on the upper river of [[place-aukhelathrgq|Au'Khelathu]], its ground. Like every dreadspawn it was made, it is alive, and it does not breed. The tomb-cutters know it as the thing that eats lamps.
+The Luminophage is a [[lore-dreadspawncrtr|khezmel]] that hangs from the roofs of dark places: a translucent, segmented body like a jellyfish built on a scorpion's plan, five to eight feet from crown to the tips of its arms, which floats through the air and feeds on light and blood. It drains the light from lamps and torches, glows with what it has taken, and draws prey to its glow, then stings it helpless with needle-tipped arms. It is found in caverns, cut tombs and deep passages, and one has made the cavern-tombs of [[place-zebtrelptslt|Zebt-Relepet Selat]], on the upper river of [[place-aukhelathrgq|Au'Khelathu]], its ground. The tomb-cutters know it as the thing that eats lamps.
+
+**Maker and purpose (as told).** The tomb-cutters and the priests of Weth'ur name no maker. The funerary texts of Au'Khelathu set things like it beside the dead that walk, and the priests say it keeps the oldest tombs dark. Scholars class it a pattern, met in caverns and cut tombs far apart.
 
 ## Presentation
 

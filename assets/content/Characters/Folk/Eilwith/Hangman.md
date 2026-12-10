@@ -9,7 +9,7 @@ data:
   icon: icon-person
   templatePriority: null
   archetypes: []
-  occupation: Dreadspawn
+  occupation: Khezmel
   lore: []
   homes: [sunderwynd]
   affiliations: {}
@@ -48,7 +48,7 @@ The Hangman has no voice. The calls belong to living captives whom it lets call 
 
 ## In the Land
 
-It comes from the high country some weeks before the post loses contact with [[place-caerwynd|Kaerwiind]]. Its maker and purpose remain unknown. It is one of the things called [[lore-dreadspawncrtr|Dreadspawn]].
+It comes from the high country some weeks before the post loses contact with [[place-caerwynd|Kaerwiind]]. Its maker and purpose remain unknown. It is one of the things called [[lore-dreadspawncrtr|khezmelu]].
 
 ## Key Behaviors
 

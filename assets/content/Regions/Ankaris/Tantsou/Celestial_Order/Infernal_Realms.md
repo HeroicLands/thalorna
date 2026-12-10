@@ -46,8 +46,8 @@ Whether the threat is as near as the ruling castes say, or swollen to justify th
 [[affiliation-nuotsourui|Nwotsou Rwi]]
 : the cult that worships the Demon Lords
 
-[[lore-dreadspawncrtr|Dreadspawn]]
-: creatures made, not born, and filed as Sacred-Creation Life
+[[lore-dreadspawncrtr|Khezmelu]]
+: creatures held to be made, not born, and filed as Sacred-Creation Life
 
 [[lore-celestlrdr|Celestial Order]]
 : the faith and its cosmology

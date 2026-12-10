@@ -190,7 +190,9 @@ The pool at the bottom of the sinkhole is black and perfectly still, and the roc
 
 # Dossier {#dossier}
 
-The Abyssal Silt is a dreadspawn in the shape of a living pool: six to eight feet across when it spreads, about two hundred pounds of dark, corrosive slime that hunts by lying still in a dark place and dissolving whatever comes into it. It dwells in the flooded galleries of deep caverns and the black pools of poisoned country, and the place it is best known is [[place-qapteltzaklrgn|Q'aptel Tsa'kul]], the threshold of the southern wastes of [[place-kiichchik|Kì'ìch'chik]], where the ground is stained by seeping minerals and the sinkholes hold pools no one drinks from. Like every dreadspawn it was made, and it cannot breed. It is clever after its fashion: it learns where prey comes, and waits there.
+The Abyssal Silt is a [[lore-dreadspawncrtr|khezmel]] in the shape of a living pool: six to eight feet across when it spreads, about two hundred pounds of dark, corrosive slime that hunts by lying still in a dark place and dissolving whatever comes into it. It dwells in the flooded galleries of deep caverns and the black pools of poisoned country, and the place it is best known is [[place-qapteltzaklrgn|Q'aptel Tsa'kul]], the threshold of the southern wastes of [[place-kiichchik|Kì'ìch'chik]], where the ground is stained by seeping minerals and the sinkholes hold pools no one drinks from. It is clever after its fashion: it learns where prey comes, and waits there.
+
+**Maker and purpose (as told).** The builder-priests of the continent file it among the [[lore-dreadspawncrtr#living-works|Living Works of the Builder]], as they file every khezmel of Kì'ìch'chik. The guides of the fortress-temples name no maker and give it no purpose beyond the pools it keeps, and scholars class it a pattern, met in deep caverns and poisoned pools far apart.
 
 ## Presentation
 

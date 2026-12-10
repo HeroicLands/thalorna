@@ -60,7 +60,7 @@ data:
     - name: "Chaizho"
       definition: '"Mountain dragon": reptilian pack-hunters, taller than a man and nearly proof against ordinary steel, loosed from the deep earth by the great earthquake in the empire''s northwest'
     - name: "chengsou"
-      definition: 'The Flood-Drake, "the rising serpent": a dreadspawn river drake that comes down a great river with a high spring flood and breaks its dikes'
+      definition: 'The Flood-Drake, "the rising serpent": a khezmel river drake that comes down a great river with a high spring flood and breaks its dikes'
     - name: "Chou Sei"
       definition: '"Record Bureau": the Archive of All Records, the bureau of the Celestial Order that keeps the master copy of every classification, overseen by Wantou; a thing whose record is lost becomes unclassified'
     - name: "Chougen"

@@ -193,7 +193,9 @@ The old fir has a limb as thick as a man's body running out over the path, and t
 
 # Dossier {#dossier}
 
-The Verdantcoil is a dreadspawn in the shape of a colossal emerald constrictor, twenty-five to thirty-five feet long and three hundred pounds, which lies motionless along branches in ancient forest for weeks at a time and drops on what passes beneath. It crushes, and it has a venom that paralyzes and burns. It is patient beyond any animal and cunning. One holds a stretch of the old forest of the [[place-toravarrange|Toravar Range]], the forested mountains along [[place-tarvenirgn|Tarvénia Region]]'s border with [[place-elavendre|Élavendre]] that the [[affiliation-aelndntrbs|Áelendan]] hold as sacred country. Like every dreadspawn it was made, it is alive, and it does not breed.
+The Verdantcoil is a [[lore-dreadspawncrtr|khezmel]] in the shape of a colossal emerald constrictor, twenty-five to thirty-five feet long and three hundred pounds, which lies motionless along branches in ancient forest for weeks at a time and drops on what passes beneath. It crushes, and it has a venom that paralyzes and burns. It is patient beyond any animal and cunning. One holds a stretch of the old forest of the [[place-toravarrange|Toravar Range]], the forested mountains along [[place-tarvenirgn|Tarvénia Region]]'s border with [[place-elavendre|Élavendre]] that the [[affiliation-aelndntrbs|Áelendan]] hold as sacred country.
+
+**Maker and purpose (as told).** The Áelendan clans of the Toravar walk round it and do not hunt it, and they name no maker to outsiders; scholars class it a single.
 
 ## Presentation
 

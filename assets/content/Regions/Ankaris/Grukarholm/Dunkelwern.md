@@ -82,7 +82,7 @@ Two endings stand open, and the GM chooses. In a dry summer the tribe burns the 
 : the marsh the lake lies in
 
 [[being-ncrtcmr|Necrotic Mire]]
-: the dreadspawn whose road crosses the marsh
+: the khezmel whose road crosses the marsh
 
 [[being-gntbvr|Giant Beaver]]
 : the dam-builder that holds the lake's outflow

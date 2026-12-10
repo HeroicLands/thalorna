@@ -29,7 +29,7 @@ The tribes of the Idvaqor hold the caverns as their own country's lungs and bar 
 
 ## Danger
 
-The caverns are deep and have a way of turning a party round. Past the first few hundred yards the passages branch without pattern, and a lamp's light gives out in halls that are too large for it. A Sand Wurm lairs in the lower caverns, the largest of the tunnelers of the eastern waste, and it hunts by the tremor of feet; a party that runs wakes it. The Earthreaver, a tunneling dreadspawn, has opened passages of its own into the older ones, and its work can be told from the original by the ragged, spiraling cut.
+The caverns are deep and have a way of turning a party round. Past the first few hundred yards the passages branch without pattern, and a lamp's light gives out in halls that are too large for it. A Sand Wurm lairs in the lower caverns, the largest of the tunnelers of the eastern waste, and it hunts by the tremor of feet; a party that runs wakes it. The Earthreaver, a tunneling khezmel, has opened passages of its own into the older ones, and its work can be told from the original by the ragged, spiraling cut.
 
 ## Treasure
 
@@ -50,7 +50,7 @@ The tribes of the [[place-idwkrrgn|Idvaqor]] keep their watchers at the larger o
 : the tunneler of the lower caverns
 
 [[being-erthrvr|Earthreaver]]
-: the dreadspawn that cuts its own passages
+: the khezmel that cuts its own passages
 
 [[affiliation-tantsouempr|Empire of Tantsou]]
 : the empire at the east end of the road

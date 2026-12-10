@@ -248,7 +248,9 @@ The drain runs straight between two dikes, brown and still, scummed over with gr
 
 # Dossier {#dossier}
 
-The Acidtoad is a dreadspawn made in the shape of a great toad: six to eight feet long and about eighty pounds, sluggish and patient, with skin that weeps a burning slime, a bite that weakens, and a gullet that spits acid. It lies in still water and waits for something to come close enough. It was made, as all dreadspawn are, and it does not breed, and the one that troubles [[place-greylevels|the Greilevels]] of eastern [[place-aldorathrgn|Aldorath]] came out of nowhere anyone can name, a generation ago, and has been there ever since. It moves from drain to drain across the reclaimed marsh, and it is the one creature on the Levels that the commissions of sewers fear more than a high tide.
+The Acidtoad is a [[lore-dreadspawncrtr|khezmel]] made in the shape of a great toad: six to eight feet long and about eighty pounds, sluggish and patient, with skin that weeps a burning slime, a bite that weakens, and a gullet that spits acid. It lies in still water and waits for something to come close enough. The one that troubles [[place-greylevels|the Greilevels]] of eastern [[place-aldorathrgn|Aldorath]] came out of nowhere anyone can name, a generation ago, and has been there ever since. It moves from drain to drain across the reclaimed marsh, and it is the one creature on the Levels that the commissions of sewers fear more than a high tide.
+
+**Maker and purpose (as told).** The commissions of sewers name no maker and want none named. The dikemen who drive it from drain to drain say it was put in the Levels to undo the draining, and scholars class it a single.
 
 ## Presentation
 

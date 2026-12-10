@@ -254,7 +254,9 @@ The cleft narrows to the width of a cart, and at its end, where a doorway is cut
 
 # Dossier {#dossier}
 
-**Sevrabun** (the Riddle-Warden) is a dreadspawn guardian of gates, named in the [[skill-dunharlng|Dunhari Language]] from _sevr-_, the stem of _sevraz_, to ask, with the ending _-abun_ of the keeper of a thing, a door or a household: _the keeper of the asking_. It has a lion's body and a human face, and it sits at the entrance to the place it was set to guard, a pass, a gate in a wall or the door of an archive. It asks everyone who comes one question, the question it was set with, in that person's own tongue. Whoever answers rightly goes by. Whoever answers wrongly, or refuses to answer, is attacked. It is met in the [[place-dunhardsrtrgn|Dunhara Desert Region]], at clefts and gates in the desert's ridges and at the doors of places that were old before the tribes came. Like every dreadspawn it was made, it is alive, and it does not breed. The tribes know of a few sevrabun and know them apart by their faces.
+**Sevrabun** (the Riddle-Warden) is a [[lore-dreadspawncrtr|khezmel]] guardian of gates, named in the [[skill-dunharlng|Dunhari Language]] from _sevr-_, the stem of _sevraz_, to ask, with the ending _-abun_ of the keeper of a thing, a door or a household: _the keeper of the asking_. It has a lion's body and a human face, and it sits at the entrance to the place it guards, a pass, a gate in a wall or the door of an archive. It asks everyone who comes one question, always the same one, in that person's own tongue. Whoever answers rightly goes by. Whoever answers wrongly, or refuses to answer, is attacked. It is met in the [[place-dunhardsrtrgn|Dunhara Desert Region]], at clefts and gates in the desert's ridges and at the doors of places that were old before the tribes came. The tribes know of a few sevrabun and know them apart by their faces.
+
+**Maker and purpose (as told).** The tribes name no maker and know only that each sevrabun asks the same question of everyone. Scholars who hold to [[lore-dreadspawncrtr#mortal-hands|mortal making]] point to it as a mortal's work, and scholars class it a pattern.
 
 ## Presentation
 
@@ -266,7 +268,7 @@ The [[place-dunharargn|Dunhara Region]] is a vast desert, and the desert's ridge
 
 ## Key Behaviors
 
-A sevrabun does what it was made to do, which is to ask. Everyone who comes to its gate is asked the same question, in that person's own tongue, and it waits for an answer as long as the person stands there. It asks each member of a party in turn, and each must answer for himself. A right answer and it lays its head down on its paws, and that person may pass in and out of the gate from then on without being asked again. A wrong answer, or silence, or a refusal, or an attempt to pass unasked, and it attacks that one from its seat. It does not attack anyone who turns back and leaves its gate. It answers no questions, makes no bargains and accepts no gifts. The question differs from gate to gate.
+A sevrabun does what it is held to have been set to do, which is to ask. Everyone who comes to its gate is asked the same question, in that person's own tongue, and it waits for an answer as long as the person stands there. It asks each member of a party in turn, and each must answer for himself. A right answer and it lays its head down on its paws, and that person may pass in and out of the gate from then on without being asked again. A wrong answer, or silence, or a refusal, or an attempt to pass unasked, and it attacks that one from its seat. It does not attack anyone who turns back and leaves its gate. It answers no questions, makes no bargains and accepts no gifts. The question differs from gate to gate.
 
 ## What the Tribes Do
 
@@ -354,7 +356,7 @@ Creativity
 
 ## See Also
 
-[[lore-dreadspawncrtr|Dreadspawn]]
+[[lore-dreadspawncrtr|Khezmelu]]
 : the made creatures, and how they differ from constructs and undead
 
 [[place-dunhardsrtrgn|Dunhara Desert Region]]

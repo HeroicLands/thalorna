@@ -188,7 +188,9 @@ The wind is fair, the channel between the islands lies flat as oil, and the ship
 
 # Dossier {#dossier}
 
-**Qaturum** (the Hull-Gripper) is a dreadspawn of the shallow seas, named in the [[skill-taruzelilng|Taruzeli Language]] from _qatur-_, to stop, with the ending _-um_ of the one who does it: _the one that stops_. It takes hold of a vessel from below in calm, shallow water, holds her where she lies, and strips her of her metal: the iron of her fittings, the nails of her planking, the bronze of her rudder pins and whatever coin and tools she carries. It leaves her crew alone unless they interfere. It lives in the channels and shoals of the [[place-taruzelrgn|Taruzel Region]], the archipelago in the eastern [[place-vylarianse|Vilérian Sea]], where a ship is rarely far from a shallow bottom. Like every dreadspawn it was made, it is alive, and it does not breed. The shipmasters of the islands count more than one of them in their waters and have never seen a young one, and the shape is one of the made templates met again and again.
+**Qaturum** (the Hull-Gripper) is a [[lore-dreadspawncrtr|khezmel]] of the shallow seas, named in the [[skill-taruzelilng|Taruzeli Language]] from _qatur-_, to stop, with the ending _-um_ of the one who does it: _the one that stops_. It takes hold of a vessel from below in calm, shallow water, holds her where she lies, and strips her of her metal: the iron of her fittings, the nails of her planking, the bronze of her rudder pins and whatever coin and tools she carries. It leaves her crew alone unless they interfere. It lives in the channels and shoals of the [[place-taruzelrgn|Taruzel Region]], the archipelago in the eastern [[place-vylarianse|Vilérian Sea]], where a ship is rarely far from a shallow bottom. The shipmasters of the islands count more than one of them in their waters and have never seen a young one, and the shape is a pattern met again and again.
+
+**Maker and purpose (as told).** The shipmasters name no maker. The harbors that pay it iron say it was made to take metal and pay it as a toll-keeper is paid, and scholars class it a pattern.
 
 ## Presentation
 
@@ -293,7 +295,7 @@ Creativity
 
 ## See Also
 
-[[lore-dreadspawncrtr|Dreadspawn]]
+[[lore-dreadspawncrtr|Khezmelu]]
 : the made creatures, and how they differ from constructs and undead
 
 [[place-taruzelrgn|Taruzel Region]]

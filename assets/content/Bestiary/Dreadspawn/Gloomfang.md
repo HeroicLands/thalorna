@@ -248,7 +248,9 @@ The hall cut into the hillside is dry, and that is a mercy after three days of b
 
 # Dossier {#dossier}
 
-The Gloomfang is a dreadspawn made in the shape of a giant rat, the size of a big dog, that hunts in packs under a single will. A colony of them holds a cave system or an abandoned working, hunts what comes into it and what lives round it, and attacks in coordinated waves. The colony the deer-herders and seal-hunters of the [[place-gwtkrrgn|Ghotaqor]] fear lives in one of the [[place-nrthnhlds|Old Holds of the Northern Taiga]], the cut-stone halls in the northern forest that nobody has surveyed. Like every dreadspawn, gloomfangs were made and cannot breed. A colony was made all at once, and it has never grown: every gloomfang killed is one fewer, for good.
+The Gloomfang is a [[lore-dreadspawncrtr|khezmel]] made in the shape of a giant rat, the size of a big dog, that hunts in packs under a single will. A colony of them holds a cave system or an abandoned working, hunts what comes into it and what lives round it, and attacks in coordinated waves. The colony the deer-herders and seal-hunters of the [[place-gwtkrrgn|Ghotaqor]] fear lives in one of the [[place-nrthnhlds|Old Holds of the Northern Taiga]], the cut-stone halls in the northern forest that nobody has surveyed. Gloomfangs cannot breed. A colony is held by every tradition to have been made all at once, and it has never grown: every gloomfang killed is one fewer, for good.
+
+**Maker and purpose (as told).** The northern bands of the Ghotaqor name no maker and give the colony no purpose; they keep away from the dry halls. Scholars class the gloomfangs a company, met at full strength and dwindling since.
 
 ## Presentation
 
