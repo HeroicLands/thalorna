@@ -28,6 +28,8 @@ The [[place-jenchairgn|Jenchai Region]] is nine volcanic mountains on two island
 
 **The one thing to understand first: faith kept is the whole of virtue.** A Jenchai stands where his lord's word puts him, and his worth is the faith he keeps with that lord. Evil is faith broken, and the person the Jenchai fear most is the one who belongs to no lord at all. Doja's question at the mooring roll, whose letter you carry, asks whom you serve. The retainer who does as he is told, argues once in the humble form and serves one name for fifty years is the admired man of the islands. The lord's wife who holds the keys of the hall until the heir is of age and then gives them up is the admired woman. Everything below runs on that bond, and so does every quarrel in this guide.
 
+**The second thing: the islands hold that the mountains speak, and only on the summit.** At every summit shrine a woman of the lord's house, and at every shrine but the Emperor's a few people of any caste seized by a fever beside her, dance to a drum until a voice comes on them that names itself as the lord's dead or the mountain. These are the [[affiliation-ninwo|Ninwo]], and they carry every rite the realm needs: the receiving of a new lord, the closing of each domain's year and the answer to the Emperor at the Dawn Rite. Inside the shrine gate a Ninwo outranks every minister you will ever bargain with, and a lord kneels to put a question. Outside it she has the standing of her birth and no name, and the same ministers sit above her in the hall. The islanders do not agree on what speaks through her, and what the voice says moves a house's standing for the year.
+
 ## Eight Houses and a Court
 
 The [[affiliation-jenchaiempr|Jenchai Empire]] is a realm in which the title is greater than the power. The Emperor lives on [[place-zojai|Zojai]], the Dragon's Mountain, which no lord holds, and the imperial person may not set foot beyond it. So the realm comes to him: every envoy, every petition and every bale of rice, and yours with them. If you carry an ambassador's errand, you are received at [[place-lengwou|Lengwou]], the Dawn Court on Zojai's lowest slope, and you go no farther.
@@ -137,11 +139,12 @@ Behind the lords stand their retainers and their lineages: the [Weiju]{.name dat
 - **Do not take a seat that is not yours.** In a hall, a seat shows standing. At the Dawn Rite, an envoy's place is a verdict on his house, and if you move one you have made politics.
 - **Never refuse a lord to his face.** Jurthati refusals are statements of difficulty, and if you take one literally you have misunderstood. The furthest you may press a lord is to ask whether he answers.
 - **Keep an oath, or do not give it.** A lord's word holds for generations, and so does your breach.
+- **Mind which side of the shrine gate you stand on.** Inside it you speak to a Ninwo as to a lord, and you never interrupt the voice. Outside it, greeting her as a great lady embarrasses her and the retainer beside you.
 - **Say where you sailed from.** The Jenchai despise the mainland and trade with it, and if you sail a hull from the Tantsou coast it is watched from the first headland to the last.
 
 ## Ways In
 
-You arrive most naturally by sea, at one of the strait's two busy harbors or at the bay of Yujai, or by the ferry road to the capital, and you most likely arrive with someone else's errand. A lord's envoy needs an escort from you for the long stay at Lengwou. A merchant house of Yuwu wants you to carry a bell to Zojai. A Tantsou envoy has asked at the Dawn Court for a prefect, and if you are a captain without a berth you find hire on either shore. If you come from the islands, you might be a retainer's younger child waiting for a granted name, a Tanchei's apprentice who has been asked to read the mountain honestly, a headman's heir who answers for the village's assessment or a ferryman's clerk who sees every name.
+You arrive most naturally by sea, at one of the strait's two busy harbors or at the bay of Yujai, or by the ferry road to the capital, and you most likely arrive with someone else's errand. A lord's envoy needs an escort from you for the long stay at Lengwou. A merchant house of Yuwu wants you to carry a bell to Zojai. A Tantsou envoy has asked at the Dawn Court for a prefect, and if you are a captain without a berth you find hire on either shore. If you come from the islands, you might be a retainer's younger child waiting for a granted name, a Tanchei's apprentice who has been asked to read the mountain honestly, a called Ninwo's brother sent down the mountain on her errands, a headman's heir who answers for the village's assessment or a ferryman's clerk who sees every name.
 
 Three adventures begin in the contest and can be run alone or in any order:
 
@@ -161,6 +164,9 @@ A campaign among all of it runs on The Vacant Blade, the winter from the first f
 
 [[lore-hstryjenchai|The History of Jenchai]] and [[lore-empseatwar|The War of the Empty Seat]]
 : the secession, Henwo's sixteen years and the war over his office
+
+[[affiliation-ninwo|Ninwo]]
+: the possessed intercessors of the summit shrines, their rites, their rank and its limit at the gate
 
 [[place-easternstrt|The Eastern Strait]]
 : the watched water between the Nine Mountains and the mainland

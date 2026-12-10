@@ -62,6 +62,7 @@ He left a widow, [[being-reweihojujai|Hojujai Rewei]], and a son of three, [[bei
 
 - [[being-reweihojujai|Hojujai Rewei]]: His widow, who governs the domain as regent.
 - [[being-zijahojujai|Hojujai Zija]]: His son, the Dauzhwo.
+- **The Ninwo of Hojai**: His younger sister, who holds the seat of Hojai's summit shrine ([[affiliation-ninwo|Ninwo]]).
 
 ### Affiliations
 

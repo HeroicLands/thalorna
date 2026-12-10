@@ -428,6 +428,7 @@ He has no armed following of his own and no standing at court apart from his mot
 
 - [[being-reweihojujai|Hojujai Rewei]]: His mother, the regent.
 - [[being-henwohojujai|Hojujai Henwo]]: His father, who died when he was three.
+- **The Ninwo of Hojai**: His aunt, his father's younger sister, who holds the seat of Hojai's summit shrine and will preside at his receiving when he takes the mountain ([[affiliation-ninwo|Ninwo]]).
 
 ### Affiliations
 

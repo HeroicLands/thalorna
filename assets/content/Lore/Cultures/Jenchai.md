@@ -23,6 +23,9 @@ data:
     - name: "Lengwou"
       definition: "The Dawn Court, the Emperor's capital on the lowest slope of Zojai; native _Rewu_"
       language: skill-tantsoulng
+    - name: "Ninwo"
+      definition: "Sacred sister: a possessed intercessor of a summit shrine, seated by the lord's lineage or called by the mountain sickness"
+      common: true
     - name: "Nwitsou"
       definition: "Slaves and outcasts, below every bond"
       language: skill-tantsoulng
@@ -56,10 +59,10 @@ data:
     height: {female: {min: 4' 11", max: 5' 6"}, male: {min: 5' 2", max: 5' 11"}}
   english: {demonym: "Jenchai", reading: "JEN-chy", plural: "Jenchai"}
 
-# terran_analog: "Feudal Japan (island feudalism under a sacred and powerless court). Carries over: the powerless sacred court, domain lords who are kings in all but name, retainers paid in rice stipends, granted names, and ritual death as a statement. Departs: the Mandate claim against a living mainland empire, the caste ladder inherited from Tantsou, and a navy that has kept the strait for a thousand years."
+# terran_analog: "Feudal Japan (island feudalism under a sacred and powerless court), with the state's rites carried by possessed women on the logic of the Ryukyuan noro and the king's sister at their head, and of the Korean mudang called by sickness. Carries over: the powerless sacred court, domain lords who are kings in all but name, retainers paid in rice stipends, granted names, and ritual death as a statement. Departs: the Mandate claim against a living mainland empire, the caste ladder inherited from Tantsou, a navy that has kept the strait for a thousand years, and the Ninwo, whose rank over the ministers ends at the shrine gate."
 ---
 
-The Jenchai keep the mainland's castes, script and calendar, and they have moved the center of all three. Where a [[lore-tantsouclt|Tantsou]] stands where the register files him, a Jenchai stands where his lord's word puts him, and his worth is the faith he keeps with that lord. Everything else about the islanders follows from that difference: the granted name, the stipend counted in bales, the hall where a man's seat shows his standing, and the ritual death by which a retainer says what the honorific grid does not let him say aloud.
+The Jenchai keep the mainland's castes, script and calendar, and they have moved the center of all three. Where a [[lore-tantsouclt|Tantsou]] stands where the register files him, a Jenchai stands where his lord's word puts him, and his worth is the faith he keeps with that lord. Everything else about the islanders follows from that difference: the granted name, the stipend counted in bales, the hall where a man's seat shows his standing, and the ritual death by which a retainer says what the honorific grid does not let him say aloud. One authority stands outside the bond, and the court holds that the islands' claim to heaven rests on it. On every summit a woman of the lord's house, or anyone seized by a fever, dances until a voice comes on her that names itself as the mountain's. These are the [[affiliation-ninwo|Ninwo]] (sacred sisters). Inside the shrine gate a Ninwo outranks every minister the lord has, and outside it she has no name at all.
 
 ## The Nine Above the Clouds
 
@@ -87,11 +90,13 @@ The admired woman of the islands is the keeper of the hall. Women of the retaine
 
 The islanders admire in her the faith that holds what belongs to another and hands it back whole. Her highest act is to keep a dead husband's office or mountain until the heir comes of age, and then to give it up. The retainer keeps the bond by obeying, and she keeps it by holding on when there is no one left to obey. The living case is [[being-reweihojujai|Hojujai Rewei]], widow of [[being-henwohojujai|Hojujai Henwo]], the last Teng Ja, who has held the [[affiliation-hojujaidmn|Hojujai Domain]] on [[place-hojai|Hojai]] for her son [[being-zijahojujai|Hojujai Zija]] since 629 AF. Her cost is the one the islands attach to any woman who holds a mountain: she is admired while she is seen to hold it for another, and the omen-readers are already divided on whether Hojai's rumbling condemns a widow's regency.
 
+The islands admire a second woman, and are a little afraid of her: the lord's sister who holds the seat of his summit shrine as its Ninwo. She gives up her granted name at her seating, and her marriage with it if she has one, and she does not marry while she holds the seat. The islands hold that she keeps her brother before the mountain as his retainers keep him in the field. The admired Ninwo is the one whose voice comes clean at every rite and who never carries a word of it down into the hall. Her cost is the body's: a possession leaves her spent for days, and few Ninwo of the burning mountains live past fifty.
+
 ## What the Hall Keeps
 
 A Jenchai can point to the objects that hold a domain together, and most of them hang in a hall. **The patent of the mountain**, which the Emperor issues to each lord on succession, is kept in the lord's own hall and read aloud at his installation; a lord without one holds by force alone and can call on no other lord's duty. **The lord's roll** lists every village of the domain with its assessment in bales and whether its four parts go to the lord's granary, a retainer's fief, the court or the summit shrine. **The name-writ** is a granted name written in the lord's own hand and kept on the household shrine of the man who bears it; when a man is renamed, the old writ is burned.
 
-**The house blade** of a lord or a retainer family is passed from holder to heir with the office, and the smiths' lineages that make them are named in the same breath as the houses they serve. **The mountain record** of each summit shrine holds every eruption, earthquake and spring of the mountain with the year and the lord in whose time it fell, and a lord's claim to heaven's favor rests on what it says. The court on Zojai keeps the mainland canon, the cosmological treatises and the formulae of the great rites, under the Keeper of the Sacred Texts. No domain keeps a census of the realm, and the Caste-Registrar at court registers nobody.
+**The house blade** of a lord or a retainer family is passed from holder to heir with the office, and the smiths' lineages that make them are named in the same breath as the houses they serve. **The mountain record** of each summit shrine holds every eruption, earthquake and spring of the mountain with the year and the lord in whose time it fell, beside every word the voice has spoken at a rite, and a lord's claim to heaven's favor rests on what it says. Sealed into the record lies the **sealed question** that most lords write with its answer at their receiving on the summit, to be put, if the lord's house demands it, to any voice that claims to be him after his death. The court on Zojai keeps the mainland canon, the cosmological treatises and the formulae of the great rites, under the Keeper of the Sacred Texts. No domain keeps a census of the realm, and the Caste-Registrar at court registers nobody.
 
 Records, literature and letters are kept on handscrolls, written in [[skill-tengchouscript|Teng Chou Script]] in vertical columns read from right to left.
 
@@ -99,16 +104,16 @@ Records, literature and letters are kept on handscrolls, written in [[skill-teng
 
 Ordinary religion is the mainland's household practice with the lord set into it. The shrine is swept and the brazier lit at dawn, food is set before the ancestor tablets, and spirit paper is burned for what the household owes or wants sent up. A retainer household keeps one tablet more than a mainland one: the tablet of the lord's line, set beside the family's own dead, because the household's service does not end when a lord dies. The mainland's dawn exercise survives in the retainers' halls as a drill with the blade, kept in the same courtyards at the same hour.
 
-The rest of the day is service. The farmer works the terrace whose four parts in ten go to the granary; the smith works the forge whose blades go to the hall; the retainer attends his lord, keeps his office and trains. A farmer who wants something of heaven goes to the village shrine, and a lord who wants something of heaven goes up the mountain. The summit shrines are kept by the domain's **Tanchei**, and their readings of the mountain are taken as seriously as a mainland omen. An eruption is read as heaven's attention, so a household on a mountain that is rumbling sweeps its shrine twice and pays its arrears first.
+The rest of the day is service. The farmer works the terrace whose four parts in ten go to the granary; the smith works the forge whose blades go to the hall; the retainer attends his lord, keeps his office and trains. A farmer who wants something of heaven goes to the village shrine, and a lord who wants something of heaven goes up the mountain. The summit shrines are kept by the domain's **Tanchei**, and their readings of the mountain are taken as seriously as a mainland omen. The word the islands take for the mountain's own comes through its Ninwo, and only at the rites. An eruption is read as heaven's attention, so a household on a mountain that is rumbling sweeps its shrine twice and pays its arrears first.
 
 ## The Round of the Year
 
 The islands keep the mainland calendar with two rites of their own at its two ends.
 
 - [New Year Purification]{.name data-type="lore/custom"} (Shwi Nye Wo) closes the year as it does on the mainland: households, shrines and halls are cleansed, and the year's spent spirit paper is burned.
-- **The Dawn Rite** (_Leng Rwi_) opens the year. The Emperor performs it at dawn on the first day of the year on Zojai's summit, and every lord's envoy attends. The seating order is the year's political map, and the lords' envoys negotiate it for months. Every household of the Nine lights a lamp at the same dawn, which is the one act the whole realm performs together.
+- **The Dawn Rite** (_Leng Rwi_) opens the year. The Emperor performs it at dawn on the first day of the year on Zojai's summit, every lord's envoy attends, and the Ninwo of Zojai answers his claim to the Mandate in the mountain's voice. The seating order is the year's political map, and the lords' envoys negotiate it for months. Every household of the Nine lights a lamp at the same dawn, which is the one act the whole realm performs together.
 - [Moon Festival]{.name data-type="lore/gathering"} (You Jwi) falls in late autumn as on the mainland, with lanterns lit against the unsorted and offerings to [[lore-youweidty|Youbwi]], Keeper of the Jade Seal, in her lunar aspect.
-- The [Festival of the Mountain]{.name data-type="lore/gathering"} (_Chai Jwi_) is each domain's own, held when the harvest is in and the assessment paid. The lord climbs his mountain to the summit shrine, the Tanchei read the mountain's year from the record, and the lord's roll is closed for the year. The day differs from mountain to mountain, and a lord who cannot climb sends his heir, which is how a domain learns who the heir is to be.
+- The [Festival of the Mountain]{.name data-type="lore/gathering"} (_Chai Jwi_) is each domain's own, held when the harvest is in and the assessment paid. The lord climbs his mountain to the summit shrine, the Tanchei read the mountain's year from the record, the domain's Ninwo goes into the mountain, and the voice that comes speaks in the name of the lord's dead, and the lord's roll is closed for the year. The day differs from mountain to mountain, and a lord who cannot climb sends his heir, which is how a domain learns who the heir is to be.
 - [Festival of the Dead]{.name data-type="lore/gathering"} falls at midwinter and is the costliest event of the year, as on the mainland. Retainer households provision the dead of their lord's line as well as their own.
 
 ## Favor and Disgrace
@@ -130,7 +135,7 @@ Penalty runs from the hall's displeasure to death.
 
 Within his mountain the lord holds civil authority whole. He appoints his own judges from among his retainers, and a judge hears the cases of the castle town and the cases between villages. A village settles its own quarrels through its headman and its elders, and only a quarrel with a retainer or a crime of blood goes up to the lord's judge. The records belong to retainer families that hold the office by inheritance and are named for it, as the [Besheju]{.name data-type="affiliation/lineage"} keep the records of the salt. The assessment is collected through the headman, who answers for the whole village, into the lord's granary.
 
-Religious authority belongs to the summit shrine and its Tanchei, and the two powers are allies by habit. The shrine's readings support the lord's claim to heaven's favor, and the lord provisions the shrine from its own villages. When the two conflict, the lord decides, but a bad reading in an eruption year can wound a lord's standing more than a lost battle. Above both stands the Emperor, the only claimant to the whole Mandate. An appeal can climb to him, but it reaches Zojai only over the roads of the lord who keeps its gate, and a ruling from the throne carries weight only when some lord is willing to enforce it.
+Religious authority belongs to the summit shrine, and it is split between two keepers. The Tanchei hold the shrine's villages, its accounts and its record, and the Ninwo hold its voice. The shrine and the hall are allies by habit: the shrine's readings support the lord's claim to heaven's favor, and the lord provisions the shrine from its own villages. Inside the shrine gate a Ninwo outranks every judge, steward and record-keeper of the domain, and a command the voice gives there binds everyone who hears it. Outside the gate the lord decides, and a Ninwo is a witness in his hall like anyone else. The ministers work on the shrine from outside its gate, with the rice they send, the scrutiny of the record and the summons that brings a Ninwo out to where she has no rank. Even so, a bad reading or a silent summit in an eruption year can wound a lord's standing more than a lost battle. Above both stands the Emperor, the only claimant to the whole Mandate. An appeal can climb to him, but it reaches Zojai only over the roads of the lord who keeps its gate, and a ruling from the throne carries weight only when some lord is willing to enforce it.
 
 ## Service After Death
 
@@ -144,7 +149,15 @@ A person lives accordingly. He keeps faith because his dead depend on it. He cho
 
 The living and the dead owe one another as on the mainland: offerings, a kept shrine and the keeping of death-days on one side, advocacy in heaven, warnings through dreams and counsel on great decisions on the other. The channel is the **Leigen**, the spirit master, a Nouwen born with the gift of speaking to the dead, who carries a household's business to its ancestors and brings back the answer for the price of the offering the dead demand. Lords consult the Leigen in private, as mainland lords do.
 
-The islands add the mountain. A lord's dead are taken to sit in the mountain with the house, and the summit shrine's readings of the mountain are taken as their word. An eruption is the mountain speaking; a quiet year is the mountain content. So the lord's dead are consulted through the Tanchei of his shrine, the costliest channel in the domain, and the reading arrives in a form that the whole domain hears at once.
+The islands add the mountain. A lord's dead are taken to sit in the mountain with the house, and the summit shrine's readings of the mountain are taken as their word. An eruption is read as the mountain speaking, and a quiet year as the mountain content. So the lord's dead are consulted at the summit, through the Ninwo who goes into the mountain and the Tanchei who write down what the voice says. It is the costliest channel in the domain, paid for in the shrine villages' rice and in the Ninwo's own body, and the answer arrives in a form that the whole domain hears at once.
+
+## The Voice on the Summit
+
+A Leigen speaks with the dead and stays himself; a Ninwo, the shrines teach, is spoken through. Each summit shrine has one seat, which passes among the women of the lord's house, by custom to his sister, and its holder gives up her granted name at her seating and is called by the mountain's name. At every shrine but Zojai's a few of the called serve beside her, people of any caste, most of them commoners, seized by the mountain sickness, a fever with a voice in it that the shrines teach ends only when the sick one climbs to a summit and is taken in. A Ninwo goes into the mountain to a drum and a bell, and the voice that comes speaks the old shrine register and names itself as one of the lord's dead, the mountain, or a minister of heaven.
+
+Most Jenchai never see a possession, and most feel its effects every year. The voice receives a new lord or leaves him unreceived, closes the roll at the Festival of the Mountain, and answers the Emperor at the Dawn Rite. A silent summit leaves the year unanswered, and a voice that speaks in the wrong name is entered in the record and argued in the hall. The halls hedge it: most lords seal a question for any voice that later claims to be them, the Tanchei weigh every word against the record, and the ministers pay for the robes and drums of the called and expect to be heard.
+
+Nobody agrees on what the voice is. The shrines teach that the lord's dead speak through a sister of the house. A school of the Tanchei treats it as the shrine's judgment spoken in trance, honest or bought. Some seated Ninwo have never felt it and perform the rite from the record; some called Ninwo cannot stop feeling it and are called broken. The mainland counts a peasant woman ranking over ministers as the plainest proof that the islands have lost the order of heaven.
 
 ## Speech, the Blade and the Verse
 
@@ -190,12 +203,17 @@ A child is entered on the household's shrine at birth and is known by house and 
 
 The blind spot of the islands is the bond itself. Faith is owed to the lord, and nothing in the culture says what a retainer owes when the lord is wrong. Thoughtful Jenchai disagree about it. One school holds that faith is owed to the lord whatever he commands, and that a retainer's only answer to a wrong order is the blade. The other holds that faith is owed to the house and the mountain, and that a retainer may set his lord aside to save them. The first school costs the islands their best men at the moments they are most needed, and the second has started every war between the houses.
 
+The shrine gate is the same question in another place. A command the voice gives on the summit binds everyone inside the gate, and outside it the lord decides what it was worth. No custom says what a retainer owes when the voice of his lord's dead tells him one thing and his living lord another, and the lords keep it that way by never answering the voice on the summit.
+
 The sin is the [[lore-empseatwar|War of the Empty Seat]] (629–632 AF). The houses of the Nine preach faith to a lord's heir as the first of virtues, and two of them pressed the court not to confer the dead Teng Ja's office on his child heir's regency, so that the balance among them should stand. The peace was bought with the throne, and the Emperor abdicated in favor of his eleven-year-old son ([[lore-hstryjenchai|The History of Jenchai]]). The islands hold that the mainland lost the Mandate because its line of emperors was broken. The lords kept their own line unbroken only by making a Son of Heaven step down to pay for their quarrel, which is the sin the islands name as their own, and they keep the Dawn Rite each year with the Retired Emperor watching from [[place-lengwou|Lengwou]].
 
 ## See Also {#see-also}
 
 [[affiliation-jenchaiempr|Jenchai Empire]]
 : the realm, the court, Teng Ja and the eight houses
+
+[[affiliation-ninwo|Ninwo]]
+: the possessed intercessors of the summit shrines, who outrank the ministers inside the gate
 
 [[place-jenchairgn|Jenchai Region]]
 : the two islands, the Nine Mountains and the strait

@@ -38,7 +38,15 @@ data:
         - by: affiliation-tantsouempr
           says: A province in open rebellion, and it remains one.
           agrees: disputes
-      unresolved: []
+        - by: affiliation-ninwo
+          says: >-
+            The mountain of Zojai answered the breaking away through the rebel governor's sister and named the Nine Mountains heaven's own, and the Emperors' claim to the Mandate rests on that answer as much as on their line.
+          agrees: partly
+        - by: lore-tanchei
+          says: >-
+            The mainland's annals record a governor who staged his sister's fit before his officers to give his rebellion a voice from heaven.
+          agrees: disputes
+      unresolved: ["whether a voice spoke on Zojai at the breaking away, and through whom"]
 ---
 
 [[affiliation-jenchaiempr|Jenchai]] is a mountainous island kingdom east of [[affiliation-tantsouempr|Tantsou]], off its south-eastern coast, separated from the mainland by the treacherous water of [[place-easternstrt|the Eastern Strait]]. It was once a
@@ -55,6 +63,8 @@ blessed the act—the gods withdrawing their favor from the empire and bestowing
 Mountains—and they offer the unbroken imperial lineage as proof, where the mainland's line has been
 interrupted by conquest and civil war. To the islanders this is evidence that they are heaven's chosen
 people and the mainland a fallen realm.
+
+The court and the shrines tell the same account, and it adds a voice: at the breaking away the mountain of Zojai spoke through the rebel governor's sister and named the Nine Mountains heaven's own, the first answer of the [[affiliation-ninwo|Ninwo]]. The mainland's annals record a governor who staged his sister's fit before his officers.
 
 The year is the empire's own count of the stalemate rather than a year either archive gives.
 

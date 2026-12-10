@@ -426,6 +426,7 @@ Her authority rests on a reading of the mountain that the next tremor can revers
 ### Family
 
 - [[being-zijahojujai|Hojujai Zija]]: Her son, for whom she governs.
+- **The Ninwo of Hojai**: Her sister-in-law, Henwo's younger sister, who holds the seat of Hojai's summit shrine and says nothing of the voice outside its gate ([[affiliation-ninwo|Ninwo]]).
 
 ### Others
 

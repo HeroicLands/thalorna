@@ -67,7 +67,7 @@ Every year the New Year begins at dawn on the summit of [[place-zojai|Zojai]], w
 
 **The poor court.** The Emperor does not leave Zojai, so the realm comes to him. The court received 4,100 bales against the 9,000 it spends, and the household of the Retired Emperor in [[place-lengwou|Lengwou]] is part of that cost. What the Emperor can give costs him nothing: a patent, a dignity, a place at the front of the Dawn Rite. The lords prize them above silver.
 
-**The rite.** At first light on the first day of the year the bronze bell of the Dawn Rite sounds. This year it lies in pawn in a merchant house of [[place-yuwu|Yuwu]]. Whoever redeems it buys the Emperor's gratitude.
+**The rite.** At first light on the first day of the year the bronze bell of the Dawn Rite sounds. This year it lies in pawn in a merchant house of [[place-yuwu|Yuwu]]. Whoever redeems it buys the Emperor's gratitude. After the bell the [[affiliation-ninwo|Ninwo]] of Zojai, the Retired Emperor's sister, answers the Emperor in the mountain's voice, and at the last two rites the voice came late.
 
 The stakes are the balance of the Nine, the Emperor's standing among his lords, and whether the next year is one of open war or of a new balance.
 
@@ -120,7 +120,7 @@ The frame follows the year's end from the first frost to the rite, and each arc 
 2. **The road.** Every petition and every answer crosses [[place-zujufrry|The Zuju Ferry]], where the toll-keepers enter the name of every party that goes over. [[scenario-ltrforhawu|A Letter for Hawu]] runs the one letter that every bloc wants to read.
 3. **The bidding.** Zenjai and Wojai are courted in rice and in silver. At [[place-buiwu|Buiwu]] the north counts its granaries, and at Yuwu a merchant house's strong-room holds the bell. [[scenario-rcbfrsnw|Rice Before the Snow]] runs the race to fill the north before the first snow.
 4. **The strait.** Shuiwojai, whose castle town is [[place-hawu|Hawu]], and Rinjai, whose raiders hold the red hall at [[place-rinwu|Rinwu]], make [[place-easternstrt|The Eastern Strait]] pay, and the empire across it has asked for a prefect. [[scenario-prfctrdhll|The Prefect in the Red Hall]] runs the one prisoner every side wants.
-5. **The independents and the rite.** At [[place-tsaigenfrg|The Forge of Tsaigen]] the smiths are being asked to begin a blade early, and at [[place-weworeefs|The Wewo Reefs]] a foreign survivor's letters wait on a lord's choice. At [[place-zojaishrn|The Summit Shrine of Zojai]] the envoys take their places at dawn and the bell sounds, or does not.
+5. **The independents and the rite.** At [[place-tsaigenfrg|The Forge of Tsaigen]] the smiths are being asked to begin a blade early, and at [[place-weworeefs|The Wewo Reefs]] a foreign survivor's letters wait on a lord's choice. At [[place-zojaishrn|The Summit Shrine of Zojai]] the envoys take their places at dawn, the bell sounds or does not, and the voice answers the Emperor or does not.
 
 The arcs run in any order, and each moves the contest whether or not the party finishes it. A party that carries one answer between two houses carries it past everyone else who has asked.
 

@@ -510,6 +510,12 @@ data:
       gloss: ["spirit, breath", "dew"]
       concept: breath
       source: {kind: inherited}
+    - form: ninwo
+      class: "n"
+      field: "Rites, honor and court"
+      gloss: "sacred sister: a possessed intercessor of a summit shrine, through whom the mountain is held to speak; heard on the coast as sea-sister"
+      source: {kind: coined}
+      built: [nin, wo]
     - form: sei
       class: "n"
       field: "Rites, honor and court"
@@ -7201,6 +7207,7 @@ data:
   register:
     - {name: Blue Hall, tongue: translation}
     - {name: Buiwu, tongue: jurthati, kind: place, built: [bui, wu]}
+    - {name: Called, tongue: translation}
     - {name: Caste-Registrar, tongue: translation}
     - {name: Celestial Minister, tongue: translation}
     - {name: Censor of Purity, tongue: translation}
@@ -7247,18 +7254,22 @@ data:
     - {name: Moon Peak, tongue: translation}
     - {name: Muwojai Domain, tongue: translation}
     - {name: Nine Mountains, tongue: translation}
+    - {name: Ninwo, tongue: jurthati, built: [nin, wo]}
+    - {name: Ninwo of Zojai, tongue: translation}
     - {name: Nouwen, tongue: kept, built: [nou, wen]}
     - {name: Old Hall, tongue: translation}
     - {name: Omen-Reader, tongue: translation}
     - {name: Outlaw, tongue: translation}
     - {name: Red Hall, tongue: translation}
     - {name: Red Peak, tongue: translation}
+    - {name: Refused, tongue: translation}
     - {name: Retainer, tongue: translation}
     - {name: Rija, tongue: jurthati, built: [ri, ja]}
     - {name: Rinjai, tongue: jurthati, kind: place, built: [rin, -jai]}
     - {name: Rinjai Domain, tongue: translation}
     - {name: Rinwu, tongue: jurthati, kind: place, built: [rin, wu]}
     - {name: Rojai, tongue: jurthati, kind: place, built: [rou, -jai]}
+    - {name: Seated, tongue: translation}
     - {name: Shuiwojai Domain, tongue: translation}
     - {name: Shwizhwo, tongue: kept, built: [shwi, zhwo]}
     - {name: Shwonong, tongue: kept, built: [shwo, nong]}

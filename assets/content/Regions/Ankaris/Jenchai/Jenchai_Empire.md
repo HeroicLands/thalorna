@@ -145,6 +145,8 @@ The Emperor grants four things, and each costs him nothing:
 - **Precedence at the [Dawn Rite]{.name data-type="lore/custom"}.** The New Year rite on Zojai's summit is attended by the envoy of every lord, and its seating order is the year's political map.
 - **The office of Teng Ja.**
 
+One authority on Zojai is not the Emperor's to grant. The seat of the summit shrine passes among the women of the imperial house, and its holder, the Ninwo of Zojai, answers the Emperor's claim to the Mandate in the mountain's voice at the Dawn Rite ([[affiliation-ninwo|Ninwo]]). Inside the shrine gate she outranks every dignitary of the court and speaks to the Emperor in the plain form, as a sister speaks to a younger brother. Outside it she is a woman of the imperial house without a name: she sits among the women of the house, below every holder of a court office, and the imperial household feeds her from the court's rice. A court dignity buys a lord his place in the summit court, and once the drum stops it buys him nothing inside the gate.
+
 ## Teng Ja
 
 **Teng Ja**, Heaven's Blade, is the Emperor's sword-arm: the holder of the force the Emperor has none of. The Emperor confers the office on a Dauzhwo who has brought enough of the others to heel, and an Emperor who refuses a lord with the realm in his fist does not refuse long. The holder speaks for the Emperor to the other lords, keeps the peace between them by force, and receives the rice of the court estates to forward, which makes the Emperor dependent on him. The office lapses with its holder and is not inherited.
@@ -157,7 +159,7 @@ In 640 AF the realm waits on one act. [[being-weilengjnch|Weileng]] is nineteen 
 
 Both blocs are bidding for [[affiliation-zenjaidmn|Zenjai]] and [[affiliation-wojaidmn|Wojai]], the two independent houses that can break the balance. Henzo's silver and the Hojujai regent [[being-reweihojujai|Hojujai Rewei]] have each named a price to Zenjai and Wojai. Zenjai wants grain, and Wojai has named its price to neither bloc. Wejai and Tsuijai have named theirs to no one. If Zenjai or Wojai joins either bloc, the balance of the Nine ends.
 
-The Dawn Rite at the turn of the year shows the result: the Emperor sets its seating, and each envoy's place reads as a verdict on his house.
+The Dawn Rite at the turn of the year shows the result: the Emperor sets its seating, and each envoy's place reads as a verdict on his house. The voice is the rite's second verdict, and at the last two rites it came late to the Ninwo of Zojai, the Retired Emperor's aged sister.
 
 The fleets of Shuiwojai and Rinjai take tolls on the strait, and Rinjai holds a Tantsou prefect whom the court wants returned and Henzo wants ransomed.
 
@@ -185,7 +187,7 @@ A thousand years of separation have produced meaningful cultural differences:
 
 **Caste system:** Jenchai inherited Tantsou's caste structure but has bent it around its feudal reality. The warrior lords dominate completely—there is no equivalent of the Tantsou balance between Zhazho, Wandwo, and Wohou. Magic-users have no caste of their own: in Jenchai a sorcerer is simply another retainer, ranked among the Wohou and bound to his lord, not a separate pillar of power.
 
-**Religion:** The Celestial Order is recognizable but has fractured into regional variations. Each Great Lord's domain tends to emphasize the deities that suit their territory—coastal lords venerate storm and sea aspects, mountain lords emphasize earth and metal. The Mandate of Heaven is interpreted locally: each Great Lord claims some measure of divine favor for their own line, and the summit shrine of each mountain, kept by the domain's Tanchei, supports the claim. The Emperor's is the one claim to the whole Mandate. An eruption is read as heaven's attention, so an eruption in a disputed year is a verdict on the house beneath the mountain.
+**Religion:** The Celestial Order is recognizable but has fractured into regional variations. Each Great Lord's domain tends to emphasize the deities that suit their territory—coastal lords venerate storm and sea aspects, mountain lords emphasize earth and metal. The Mandate of Heaven is interpreted locally: each Great Lord claims some measure of divine favor for their own line, and the summit shrine of each mountain, kept by the domain's Tanchei and voiced by its Ninwo, supports the claim. The Emperor's is the one claim to the whole Mandate. An eruption is read as heaven's attention, so an eruption in a disputed year is a verdict on the house beneath the mountain.
 
 **Aesthetics and refinement:** Where Tantsou's culture prizes cosmic harmony and bureaucratic order, Jenchai prizes beauty in craft, poetry, swordsmanship and the rituals of daily life. Tea-craft, flower arrangement, garden design and the forging of blades are all practiced as spiritual disciplines, and the same lords who keep them wage war without restraint.
 
@@ -209,6 +211,9 @@ The Nwitsou are slaves and outcasts, the caste that is not a caste, whose member
 
 [[lore-celestlrdr|Celestial Order]]
 : The shared religious framework, divergently interpreted
+
+[[affiliation-ninwo|Ninwo]]
+: The possessed intercessors of the summit shrines, who outrank the court inside the shrine gate
 
 [[lore-castelaws|Caste Laws]]
 : The Tantsou caste system that Jenchai inherited and reshaped

@@ -26,6 +26,8 @@ The Emperor is [[being-weilengjnch|Weileng]] (Jade Dawn), nineteen years old, en
 
 The court is a pageant of ancient protocol, and its business is honor. The Emperor issues each Dauzhwo's patent of the mountain on every succession, and he grants the court dignities: **Celestial Minister**, **Caste-Registrar** and **Censor of Purity** confer precedence and no function, while **Omen-Reader** and **Keeper of the Sacred Texts** remain working posts of the Tanchei, the first with its observatory on [[place-zijai|Zijai]]. He holds the [Dawn Rite]{.name data-type="lore/custom"} on Zojai each New Year, where the order in which the lords' envoys stand is the year's political map. He also confers the office of **Teng Ja**, which stands vacant.
 
+One seat on the mountain is not his to fill. The Ninwo of Zojai, his father's elder sister, holds the seat of the summit shrine and answers the Emperor at the Dawn Rite in the mountain's voice ([[affiliation-ninwo|Ninwo]]). Inside the shrine gate she outranks every dignitary of the court; in the palace she is an old woman of the imperial house without a name, who sits among its women below every holder of a court office and is fed by the imperial household from the court's rice. The court's ministers court her through her Tanchei, since the voice that answers the throne is the one thing on Zojai that a dignity cannot buy.
+
 ## The Treasury
 
 The court's nominal income is 6,880 bales a year: four parts in ten of the district's assessment, which is 2,400 bales, and four parts in ten of eight **court estates**, which is 4,480 bales of the 11,200 assessed. One village in each domain is a court estate, and each Dauzhwo collects its share through his own granary and forwards what he chooses. In 639 AF the court received 4,100 bales and spent 9,000. The Retired Emperor's household is part of that cost.
@@ -64,6 +66,9 @@ Lengwou is the ground the quarrel of the [[lore-empseatwar|War of the Empty Seat
 
 [[place-zojaishrn|The Summit Shrine of Zojai]]
 : where the Emperor performs the Dawn Rite
+
+[[affiliation-ninwo|Ninwo]]
+: the order whose seat on Zojai answers the Emperor at the rite
 
 [[place-tsaimustrng|The Court Strongroom at Tsaimu]]
 : the court's treasury, kept by the Weiju

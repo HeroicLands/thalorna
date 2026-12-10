@@ -393,6 +393,8 @@ A shrine Tanchei wears the plain robe of the shrine and carries the mountain rec
 
 Each mountain's summit shrine is kept by the domain's [[lore-tanchei|Tanchei]]. They keep the mountain record, which holds every eruption, earthquake and spring of the mountain with the year and the lord in whose time it fell, and they read the mountain's moods. An eruption is read as heaven's attention, and in a disputed year a lord's claim to heaven's favor rests on what the shrine says.
 
+The shrine's voice is not theirs. At every rite they write down what the voice says through the shrine's [[affiliation-ninwo|Ninwo]], set it beside the record and question a voice that contradicts the tremors. They keep the lords' sealed questions, administer the shrine villages that feed the shrine and its called Ninwo, and teach the shrine register to the called. Some of them hold that the voice is the mountain's word and their duty is to write it down; the record school among them weighs it like any other reading.
+
 ## Background
 
 A Tanchei of a summit shrine learns the record and the readings at the shrine, and the shrine is fed from the villages whose four parts in ten go to it.

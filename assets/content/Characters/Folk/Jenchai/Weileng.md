@@ -436,6 +436,7 @@ The court is poor and in debt to the lord who wants the office. He cannot leave 
 ### Family
 
 - [[being-fuzoretired|Fuzo]]: His father, the Retired Emperor.
+- **The Ninwo of Zojai**: His father's elder sister, who answers him at the Dawn Rite in the mountain's voice and is the one person who speaks to him in the plain form, inside the shrine gate only ([[affiliation-ninwo|Ninwo]]). He has no sister to follow her in the seat.
 
 ### Affiliations
 

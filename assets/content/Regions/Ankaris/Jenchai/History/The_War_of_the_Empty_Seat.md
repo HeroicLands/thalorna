@@ -128,7 +128,20 @@ data:
           says: >-
             The Son of Heaven laid down the throne for the peace of the Nine, and the line stayed unbroken.
           agrees: partly
+        - by: affiliation-ninwo
+          says: >-
+            The Ninwo of Zojai, the abdicating Emperor's sister, went into the mountain before the envoys, and the voice accepted the abdication.
+          agrees: partly
+        - by: affiliation-shuiwojaidmn
+          says: >-
+            The mountain accepted the abdication and spoke for itself.
+          agrees: partly
+        - by: affiliation-hojujaidmn
+          says: >-
+            The voice that accepted the abdication was part of the price the Strait paid for its peace.
+          agrees: partly
       unresolved:
+        - whether the voice that accepted the abdication was bought
         - which houses besides the Emperor, Shuiwojai and Hojujai swore the peace
         - who first named the abdication as the price
         - whether the Emperor chose to step down or was made to
@@ -171,6 +184,8 @@ Records of the individual fights were not kept, or have not been shared by the h
 ## The Peace
 
 The peace was bought with the throne. The Emperor abdicated, took vows and was renamed, as a lord or retainer of the islands does at the end of a long life, and he keeps a household in Lengwou. His son [[being-weilengjnch|Weileng]], eleven years old, was enthroned on Zojai in 632 AF and took the style _Rongleng Tengzhei_. The Emperor of the Nine had been made to step down to pay for his lords' quarrel. The office of Teng Ja, which had started the war, was left unconferred, and the new Emperor has conferred it on nobody since.
+
+Before the envoys on Zojai's summit, the abdicating Emperor's sister, the [[affiliation-ninwo|Ninwo]] of Zojai, went into the mountain, and the voice accepted the abdication. The loyalists hold that the Strait bought the voice with the peace, and the Strait holds that the mountain spoke for itself.
 
 The settlement left both blocs standing. Hojujai kept its mountain under the widow's regency, and the Strait kept its fleet and its silver. Wojai has stood apart from both since.
 

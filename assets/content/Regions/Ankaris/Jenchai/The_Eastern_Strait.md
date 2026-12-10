@@ -30,6 +30,8 @@ The Eastern Strait is the water between the mainland of the [[place-tantsouregin
 
 Sudden storms come off the open sea without the warning the coasts give, and the currents shift between the headlands from one tide to the next. A master who crosses it takes the local pilots' word for the set of the water, and the pilots are Jenchai. Typhoons arrive every summer, and the islanders read each one as a warning, a test or a blessing. Shrines to the storm-aspect of the [[affiliation-tengwouronglei|Celestial Order]] stand at every headland on the Jenchai side, and a crew that makes the crossing leaves an offering at the first one it passes.
 
+The pilots of Rojai and Rinjai take a second word before a crossing in the storm months. On the islets off the headlands live [[affiliation-ninwo|Ninwo]] whom no summit shrine took in, and the coast hears the word _ninwo_ as sea-sister as readily as sacred sister. A pilot rows out with a question and a measure of rice, and the voice that comes on the woman names the set of the water or refuses to. The lords outlaw these islet voices in one generation and send to them in the next. The mainland's captains call it theater, and the islanders point to the wrecked fleets.
+
 The lesser island and its red mountain, [[place-rinjai|Rinjai]], stand at the mouth of the strait. Every hull that passes between the mainland and the Nine Mountains passes within sight of its coast, and its coves shelter ships from the weather the strait makes. On the great island the western face of [[place-rojai|Rojai]] looks straight across the water.
 
 ## The Wrecked Fleets {#the-wrecked-fleets}

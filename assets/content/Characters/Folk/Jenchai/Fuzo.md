@@ -410,6 +410,10 @@ Fuzo (Calm Dragon) was Emperor of [[affiliation-jenchaiempr|Jenchai Empire]] unt
 The household owes the rice factor in Lengwou for months of deliveries, and it hides the bills from the Dauzhwo. If the factor stops delivering or talks, every lord learns that the court's poverty has reached the Retired Emperor's table.
 :::
 
+:::secret
+At the last Dawn Rite no voice came on his sister, and she spoke the answer herself in the shrine register from words the Keeper of the Sacred Texts set her to learn. Fuzo knows, and he has not told his son.
+:::
+
 ## Psyche
 
 ### Personality
@@ -433,6 +437,7 @@ His household costs more than the court can pay, and the houses resent paying it
 ### Family
 
 - [[being-weilengjnch|Weileng]]: His son, the Emperor, whom he advises.
+- **The Ninwo of Zojai**: His elder sister, who holds the seat of the summit shrine and answered his abdication in the mountain's voice ([[affiliation-ninwo|Ninwo]]).
 
 ### Affiliations
 

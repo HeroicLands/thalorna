@@ -21,7 +21,7 @@ data:
 
 The Jenchai Region is the Nine Mountains, a maritime, feudal and warrior-aristocratic archipelago shaped at every turn by the discipline of life on steep, narrow islands. It lies off the east of the [[place-ankrscntnnt|Ankaris Continent]]: a great volcanic island, a lesser island and their islets, separated from the [[place-tantsouregin|Tantsou]] mainland by a treacherous strait. The islanders call the land Teyan Jenjai, the Nine Mountains Above the Clouds of Heaven, and Jenjai in everyday speech; the mainland's dismissive name for it is Chaiwong. It is dominated politically by the sovereign [[affiliation-jenchaiempr|Jenchai Empire]], which the [[affiliation-tantsouempr|Empire of Tantsou]] has for a thousand years refused to recognize—considering the archipelago a rebellious province rather than an independent state. The islanders return the compliment, viewing themselves as heaven's favored inheritors of the [[lore-mandatehvn|Celestial Mandate]] that Tantsou, in their telling, has long since forfeited.
 
-Where the Tantsou Region is a continental civilization of imperial bureaucracy and ordered plains, Jenchai is its mirror-opposite: a realm of great lords, each with his own army, fleet and justice, under an Emperor who distributes honor and commands nothing.
+Where the Tantsou Region is a continental civilization of imperial bureaucracy and ordered plains, Jenchai is its mirror-opposite: a realm of great lords, each with his own army, fleet and justice, under an Emperor who distributes honor and commands nothing. Its rites are carried by the possessed. On each of the nine summits a woman of the lord's house, and on every summit but the Emperor's a few people of any caste seized by a fever beside her, dance until a voice comes on them that the islands take for the mountain's; these [[affiliation-ninwo|Ninwo]] (sacred sisters) outrank every minister inside the shrine gate, and outside it they hold no name.
 
 ## Geography
 
@@ -29,7 +29,7 @@ The archipelago takes its name—"Nine Mountains"—from its nine volcanic peaks
 
 [[place-easternstrt|The Eastern Strait]], separating Jenchai from the mainland, is the archipelago's single most important defensive feature. Notorious for sudden storms and shifting currents, it has repeatedly wrecked Tantsou invasion fleets and has shaped the islanders' attitude toward the sea as something closer to reverence than mastery. Shrines to the storm-aspect of the [[affiliation-tengwouronglei|Celestial Order]] stand at every significant headland.
 
-Beyond the two main islands, scores of smaller islands and islets stretch out in braided chains toward the open ocean. Many of these lesser islands are uninhabited or only seasonally occupied by fishermen, smugglers, and hermit-priests. The volcanic activity that built the chain is still active: eruptions, hot springs, and periodic earthquakes are part of ordinary Jenchai life and are interpreted theologically as heaven's continuing attention to its favored land.
+Beyond the two main islands, scores of smaller islands and islets stretch out in braided chains toward the open ocean. Many of these lesser islands are uninhabited or only seasonally occupied by fishermen, smugglers, and hermit-priests, most of them Ninwo whom no summit shrine would take in. The volcanic activity that built the chain is still active: eruptions, hot springs, and periodic earthquakes are part of ordinary Jenchai life and are interpreted theologically as heaven's continuing attention to its favored land.
 
 The climate is temperate with a sharp maritime character: wet summers, mild winters in the south, and harsh winters in the north. Typhoons arrive every summer and are read as divine warnings, tests, or blessings depending on the year and the Great Lord's fortunes.
 
@@ -48,6 +48,8 @@ The Jenchai call every ritual death, ordered or chosen, [Rwising]{.name data-typ
 The islands' faith is a divergent form of the Celestial Order. The broad pantheon—[[lore-tanzhodty|Tanzho]], the Celestial Dragon, and [[lore-weizhuodty|Weizhwo]], the Jade Sovereign, [[lore-raoguidty|Raugwi]], the Minister of Storms, [[lore-youweidty|Youbwi]], Keeper of the Jade Seal, the [[lore-fvlmntlrds|Five Elemental Lords]]—is recognizable, but interpretation has fragmented along regional and domain lines. Coastal provinces elevate the storm and sea aspects; mountain provinces emphasize earth and metal; island shrines host cults specific to their locality. Each Great Lord claims some portion of heavenly favor for his own line, and the Mandate of Heaven—which in Tantsou is held singularly by the Emperor—has fractured into competing local claims; the Emperor's is the one claim to the whole.
 
 The ceremonial Emperor of Jenchai holds the symbolic center of this fragmented theology, and the Great Lords pursue their regional pieties around him.
+
+Each summit shrine is kept by the domain's Tanchei, who hold the mountain record, and voiced by its Ninwo. The seat of each shrine passes among the women of the lord's house, and its holder gives up her granted name to be called by the mountain's. The called who serve beside her come from any caste, brought up the mountain by a sickness that the shrines teach will not end until they are taken in. The voice that comes on a Ninwo in the rite names itself as the lord's dead or the mountain, receives each new lord, closes each domain's year at the Festival of the Mountain and answers the Emperor at the Dawn Rite. Inside the gate its command binds lords and ministers alike, and outside the gate the lord decides what it was worth. The ministers answer the shrines with rice, with scrutiny of the record and with the sealed question that tests a voice claiming a dead lord. The islanders do not agree on what speaks, and the mainland calls the whole order a sickness made into an office.
 
 ## Politics and Power
 
@@ -92,6 +94,9 @@ To the **north**, the archipelago's outer islands trail off into frozen seas the
 
 [[affiliation-tengwouronglei|Celestial Order]]
 : the shared pantheon, divergently interpreted
+
+[[affiliation-ninwo|Ninwo]]
+: the possessed intercessors who carry the realm's rites at the summit shrines
 
 [[place-tantsouregin|Tantsou Region]]
 : the Tantsou mainland region
