@@ -6620,6 +6620,8 @@ _The name lists at the foot of this note are samples, not a roster._ Each list g
 
 Patronymic forms are common, particularly in genealogical contexts. The suffix -sen (son) or -dóttir (daughter) may be appended to a parent's name when formal identification is required. A line that can recite its name-giver takes the `-idrok` ending to say so.
 
+**Casting a table.** Names are read aloud, so a cast draws on the whole stock of stems and not on the few that sit most easily in the mouth. Two people who share a scene take stems with different openings and different endings, one of them in a three-syllable form and the other in a two-syllable form, so that no two names in the room begin or end alike. Where a clan has many members, the patronymic tells them apart: Thriskmil Snulthumak is Thriskmil Druskorvsen on formal occasions, after his father Druskorv, and a byname rendered in the reader's tongue, as in the section on bynames, separates him from the cousin of the same name. A person met once at the table carries the given name and one more word, and never a clan name and a byname together.
+
 ### Name-stems and name-endings
 
 A Nordmal name is built from two bound pieces, and neither is a word of the language standing on its own. A **name-stem** (_nafanstofan_) carries the sense. A **name-ending** (_nafnending_) carries none at all, and says only what kind of name this is. Because the ending is empty, a Nordmal name states one thing and not two, and there is no second piece in it for a hearer to translate. This is the line between a name and a **kenning**: a skald who wants to call a man a cliff-warden says so in the words for cliff and for warden, and both words keep their own sense.

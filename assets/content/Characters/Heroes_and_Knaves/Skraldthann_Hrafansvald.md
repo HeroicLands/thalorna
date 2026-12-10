@@ -524,10 +524,10 @@ Secretive Nature
 
 ### Patrons
 
-Lady Viscountess [[being-thraskrinnag|Thraskrinna Gnuldurvirdottir]]
+Lady Viscountess [Thraskrinna Gnuldurvirdottir]{.name data-type="being/npc"}
 : A powerful noblewoman who has been Skraldthann's most consistent and influential patron for twenty years. She wears his designs to every significant event and has championed his work in the highest circles.
 
-Duke [[being-svalthvirhna|Svalthvir Hnarvaruk]]
+Duke [Svalthvir Hnarvaruk]{.name data-type="being/npc"}
 : A wealthy warrior nobleman who commissions formal garments for official functions. He trusts Skraldthann's judgment completely and has introduced him to numerous high-ranking patrons.
 
 [The Court of the Kingdom of Norgaad]{.name data-type="affiliation/governmental"}

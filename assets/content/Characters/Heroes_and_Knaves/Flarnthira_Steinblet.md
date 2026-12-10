@@ -545,10 +545,10 @@ Slow to Trust
 
 ### Patrons
 
-Merchant-Lord [[being-thilmorvthee|Thilmorv the Elder]]
+Merchant-Lord [Thilmorv the Elder]{.name data-type="being/npc"}
 : A wealthy trader who has commissioned five major pieces and pays handsomely for work that takes her fancy. He seeks her favor for political reasons as much as aesthetic ones.
 
-Lady [[being-skilfrinnaan|Skilfrinna Anthidrok]]
+Lady [Skilfrinna Anthidrok]{.name data-type="being/npc"}
 : A minor noblewoman of impeccable taste who has become Flarnthira's closest thing to a confidante, regularly commissioning decorative ware and providing commissions to others based on her recommendation.
 
 Master Jorun Greivik (Former Master)

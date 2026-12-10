@@ -375,6 +375,10 @@ Mirvrinna was born during a bountiful harvest, a time of great prosperity for he
 
 The saga of Mirvrinna Harvest-Blessed tells of how she saved her village from a terrible famine. After several years of prosperity, the rains failed and the crops withered. Mirvrinna journeyed to the ancient standing stones of [[place-vyldvangur|Vuldvangur]], where Frodvin himself had blessed the earth. There, she performed a ritual of renewal, offering the last of her village's grain to the earth and praying for Frodvin's mercy. A great wind arose, the skies darkened, and rain began to fall. Under her guidance, the villagers replanted their fields, and the harvest that followed was the largest and most bountiful in memory.
 
+## Where the Songs Leave It {#now}
+
+Farmers walk to [[place-vyldvangur|Vuldvangur]] after a bad harvest to leave the last of the grain, and the stones are said to be warm to the hand on the morning after a good offering. The hov of Frodvin holds that she gave her name to the field's first sheaf.
+
 ## Psyche
 
 ### Personality
@@ -403,7 +407,7 @@ Mirvrinna knows farming thoroughly and believes that Frodvin blesses her work; c
 
 [The Blight-Bringer]{.name data-type="being/npc"}—A mysterious entity or person responsible for the increasing frequency of crop failures across the north. Mirvrinna has been investigating and is getting dangerously close to the truth.
 
-**Jarl [[being-glirvir|Glirvir]]'s Tax Collectors**—A lord who imposes crushing taxes on the villages Mirvrinna serves, deliberately keeping them dependent and hungry. He views Mirvrinna's efforts to improve their harvests as a threat to his control.
+**Jarl [Glirvir]{.name data-type="being/npc"}'s Tax Collectors**—A lord who imposes crushing taxes on the villages Mirvrinna serves, deliberately keeping them dependent and hungry. He views Mirvrinna's efforts to improve their harvests as a threat to his control.
 
 ## Plot Hooks
 

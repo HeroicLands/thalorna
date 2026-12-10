@@ -373,6 +373,10 @@ The tales describe Murvselda as a woman of extraordinary beauty and charm, bless
 
 The saga of Murvselda the Enchantress tells of how she saved her homeland from ruin through her wit and charm. The king of her land (the songs call him king, though the histories of the north know hall-lords and no kings in that age) had fallen under the influence of a cruel advisor who sought to strip the kingdom of its wealth. Murvselda used her charm to gain the advisor's trust, feigning loyalty while secretly working to undermine his power. She gathered allies within the court and turned the king against the advisor. In a dramatic confrontation, Murvselda exposed the advisor's treachery. The king placed Murvselda in a position of great power, where she used her wisdom and connection to Solrún to restore prosperity to the land.
 
+## Where the Songs Leave It {#now}
+
+Counselors in the northern halls pass down a plain ring they say was hers, and a new counselor wears it at the first council of the year. Halls that keep such a ring trust one another a little more than halls that do not, and a counselor caught wearing a false one is dismissed.
+
 ## Psyche
 
 ### Personality
@@ -393,7 +397,7 @@ Murvselda's charisma is her most powerful weapon; her voice carries a subtle enc
 
 ### Patrons
 
-**King [[being-vrildthann|Vrildthann]] of the [Northern Court]{.name data-type="affiliation/governmental"}**—The monarch whom Murvselda saved from his corrupt advisor. He relies heavily on her counsel and has granted her considerable political authority.
+**King [Vrildthann]{.name data-type="being/npc"} of the [Northern Court]{.name data-type="affiliation/governmental"}**—The monarch whom Murvselda saved from his corrupt advisor. He relies heavily on her counsel and has granted her considerable political authority.
 
 [The Solrún Sisterhood]{.name data-type="affiliation"}—A secret order of women devoted to [[affiliation-solrun|Solrún]] who use their influence to shape events from behind the scenes. Murvselda is one of their most prominent members.
 

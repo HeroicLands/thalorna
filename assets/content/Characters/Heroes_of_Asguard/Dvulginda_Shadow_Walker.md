@@ -374,6 +374,10 @@ Dvulginda was born with a talent for stealth and misdirection, traits that serve
 
 The saga of Dvulginda Shadow-Walker tells of her greatest heist, in which she stole the [Crown of Ages]{.name data-type="miscgear"} from the well-guarded vault of a powerful jarl. The crown, said to grant its wearer immense wisdom and longevity, was kept under constant watch. Dvulginda infiltrated the jarl's keep, bypassing every obstacle with Velgrimur's cunning, played the guards against one another, and used the jarl's own weaknesses to reach the vault. When she finally had the Crown of Ages, she did not keep it—she left it with a rival jarl, knowing the resulting conflict would plunge the region into chaos. As the two jarls fought for control of the crown, Dvulginda vanished into the shadows.
 
+## Where the Songs Leave It {#now}
+
+Two jarls' families each hold that the Crown of Ages is theirs, and each blames the other's feud for every bad winter since. Vault-keepers across the north still sign their locks with her name as a charm against thieves.
+
 ## Psyche
 
 ### Personality
@@ -400,7 +404,7 @@ Dvulginda's stealth abilities border on the supernatural; she can move through g
 
 ### Enemies
 
-**Jarl [[being-gnirthvirthe|Gnirthvir the Vengeful]]**—The jarl from whom Dvulginda stole the Crown of Ages. He has dedicated considerable resources to finding and punishing her, including hiring the most skilled trackers in the north.
+**Jarl [Gnirthvir the Vengeful]{.name data-type="being/npc"}**—The jarl from whom Dvulginda stole the Crown of Ages. He has dedicated considerable resources to finding and punishing her, including hiring the most skilled trackers in the north.
 
 **The Crown of Ages itself**—The artifact is rumored to be semi-sentient and to bear a grudge against those who steal it. Strange misfortunes have plagued Dvulginda since the heist.
 

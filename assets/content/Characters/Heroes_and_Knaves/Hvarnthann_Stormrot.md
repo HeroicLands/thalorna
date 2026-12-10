@@ -507,16 +507,16 @@ Emotional Distance
 
 ### Patrons
 
-Captain [[being-gnuldurviri|Gnuldurvir Ilthumak]]
+Captain [Gnuldurvir Ilthumak]{.name data-type="being/npc"}
 : A grizzled merchant captain whose aging vessel has become famous across the northern routes. He brings Hvarnthann aboard whenever his schedule allows, calling him "the best navigator in Vithgard's service." Gnuldurvir has twice promoted Hvarnthann to first mate, though Hvarnthann has refused permanent rank.
 
-Captain [[being-thraskvirdra|Thraskvir Draskendik]]
+Captain [Thraskvir Draskendik]{.name data-type="being/npc"}
 : A merchant captain of the _[Skipvin]{.name data-type="vehicle"}_ who has sailed with Hvarnthann before and takes him aboard when he needs a navigator.
 
-[[being-hvirnynda|Hvirninda]]
+[Hvirninda]{.name data-type="being/npc"}
 : A wealthy scholar who pays extraordinary sums for a voyage to the old ruins of the north and counts on Hvarnthann to find the way.
 
-[[being-thruldselda|Thruldselda]]
+[Thruldselda]{.name data-type="being/npc"}
 : A wealthy trader who contracts sailors for her extensive merchant fleet. She has offered Hvarnthann command of her flagship multiple times, recognizing his value and offering wages that would set him for life. His refusals perplex and intrigue her.
 
 The Fishing Masters of Hrandstead
@@ -527,10 +527,10 @@ The Beacon-Keepers
 
 ### Enemies
 
-Harbor-reeve [[being-hrindvirhval|Hrindvir Hvalgendik]]
+Harbor-reeve [Hrindvir Hvalgendik]{.name data-type="being/npc"}
 : The official who tolls the wharves and settles disputes at the port. Hrindvir views Hvarnthann as a troublemaker who flouts maritime law and encourages crew insubordination. Their conflicts are frequent and bitter.
 
-Captain [[being-draskseldath|Draskselda Thraldidrok]]
+Captain [Draskselda Thraldidrok]{.name data-type="being/npc"}
 : A rival sailor who captains a merchant vessel and views Hvarnthann as competition for the most prestigious contracts. Draskselda has twice maneuvered to undercut Hvarnthann's negotiations through lies and political leverage.
 
 The Smugglers' Network
@@ -547,14 +547,14 @@ The Crew of the _[Stormrider]{.name data-type="vehicle"}_
 ## Plot Hooks
 
 The Flagship Contract
-: At [[place-hrandstead|Hrandstead]] a contract is read aloud before signing and read back by the clerk, and the jarl's garrison enforces what is written. The merchant [[being-thruldselda|Thruldselda]] offers him her flagship, wages for life and a signature that binds him to the ship. He has refused casually before. The master of a hull that size is Skipstjori and answers for her in the king's levy, so signing makes him answer to the crown for a ship and her crew as well as to Thruldselda. He can sign and give up the freedom to choose his captain, or refuse before the clerk and the garrison, and lose the contract and her goodwill.
+: At [[place-hrandstead|Hrandstead]] a contract is read aloud before signing and read back by the clerk, and the jarl's garrison enforces what is written. The merchant Thruldselda offers him her flagship, wages for life and a signature that binds him to the ship. He has refused casually before. The master of a hull that size is Skipstjori and answers for her in the king's levy, so signing makes him answer to the crown for a ship and her crew as well as to Thruldselda. He can sign and give up the freedom to choose his captain, or refuse before the clerk and the garrison, and lose the contract and her goodwill.
 
 The Harbor-reeve's Count
-: A merchant crew refuses an order at the Hrandstead quays, and Harbor-reeve [[being-hrindvirhval|Hrindvir Hvalgendik]] blames Hvarnthann for stirring them. The harbor-reeve will settle the matter at the wharf unless the crew's names are given. Naming them keeps Hvarnthann out of a fine and ends his standing among sailors, and refusing means paying for what the crew did.
+: A merchant crew refuses an order at the Hrandstead quays, and Harbor-reeve Hrindvir Hvalgendik blames Hvarnthann for stirring them. The harbor-reeve will settle the matter at the wharf unless the crew's names are given. Naming them keeps Hvarnthann out of a fine and ends his standing among sailors, and refusing means paying for what the crew did.
 
 One Load for Her Safety
 : A smuggler tells Hvarnthann that the Smugglers' Network will burn the house he bought in his mother's name unless he carries one cargo for them, because he reports them to the harbor-reeve. He can carry it and break the rule he sails by, report the offer to the harbor-reeve and put his mother in the line of reprisal, or find the smuggler's master before the next boat leaves.
 
 :::secret {title="What the Game Master knows"}
-The _Stormrider_ begins to steer itself: its sails trim without hands, its helm answers commands no one gave, and the ship moves against wind and current. Its crew grows afraid. Something rides the ship, and the same thing may be the colossal creature that has holed the fishing fleets' hulls on the northern routes, which the merchant [[being-thruldselda|Thruldselda]] wants found.
+The _Stormrider_ begins to steer itself: its sails trim without hands, its helm answers commands no one gave, and the ship moves against wind and current. Its crew grows afraid. Something rides the ship, and the same thing may be the colossal creature that has holed the fishing fleets' hulls on the northern routes, which the merchant Thruldselda wants found.
 :::

@@ -20,7 +20,7 @@ The legend names no direction beyond the far north and no range or coast, and ev
 
 ## The Fragment
 
-**Lady [[being-althseldagla|Althselda Glarvidrok]]**, an explorer, has uncovered a fragment of a poem that hints at the city's location. The manuscript is damaged by fire and by water. Whole stretches are lost and most lines break off mid-phrase. One phrase survives whole.
+**Lady [Althselda Glarvidrok]{.name data-type="being/npc"}**, an explorer, has uncovered a fragment of a poem that hints at the city's location. The manuscript is damaged by fire and by water. Whole stretches are lost and most lines break off mid-phrase. One phrase survives whole.
 
 : The Hulabat Fragment {#fragment}
 

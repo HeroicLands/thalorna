@@ -516,10 +516,10 @@ Emotional Isolation
 
 ### Patrons
 
-[[being-svulthannkna|Svulthann Knarvendik]]
+[Svulthann Knarvendik]{.name data-type="being/npc"}
 : An officer of the king's muster places annual orders for campaign tents. He values Braldthann's work so highly that he has never sought alternatives, though Svulthann privately worries about the aging craftsman's future reliability.
 
-Merchant [[being-flarnthannbr|Flarnthann Braldaruk]]
+Merchant [Flarnthann Braldaruk]{.name data-type="being/npc"}
 : A wealthy trading expedition leader who has used Braldthann's tents for three decades. Flarnthann credits the craftsman's work with saving his life during a catastrophic storm in the [Northern Peaks]{.name data-type="place/feature"}.
 
 ### Enemies

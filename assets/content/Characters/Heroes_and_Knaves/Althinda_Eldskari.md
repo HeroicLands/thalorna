@@ -521,10 +521,10 @@ Priestess [Skraldthira]{.name data-type="being/npc"}
 The craftsman [Vraldvir]{.name data-type="being/npc"}
 : A respected woodworker and fellow member of the artisan community who has become something of an informal adviser in trade; he provides practical guidance while respecting her artistic vision.
 
-The Widow [[being-hvurnrinna|Hvurnrinna]]
+The Widow [Hvurnrinna]{.name data-type="being/npc"}
 : An elderly woman of considerable means who has adopted Althinda as something of a spiritual protégé; she has purchased candles regularly and has begun subtly promoting Althinda's work to her social circle.
 
-[[being-hlirthmyl|Hlirthmil]]
+[Hlirthmil]{.name data-type="being/npc"}
 : A minor nobleman who discovered Althinda's candles and has begun commissioning elaborate custom orders; his patronage provides crucial steady custom and social standing.
 
 ### Enemies
@@ -552,7 +552,7 @@ The Lights for the Notch
 : The elders of [[place-hnarvdal|Hnarvdal]] ask Althinda to light the reckoning-post through the dark months, and the notch cut at midwinter is the one thing the valley trusts to say when the night ends. Her tallow runs short, and the merchant who supplies it has been selling her poor stock at a high price. She can pay him and light the post with poor tallow, buy from the rival chandler who undercuts her, or spend the beeswax she keeps for her best work.
 
 Hlirthmil's Order
-: [[being-hlirthmyl|Hlirthmil]] commissions a set of elaborate custom candles for a feast at midwinter, enough to pay her debts. It is the same week the valley needs her tallow. She cannot make both in the hours the dark gives her. She can take the lord's silver and leave the valley dim, hold the valley's lights and risk his patronage, or hire hands she cannot afford.
+: Hlirthmil commissions a set of elaborate custom candles for a feast at midwinter, enough to pay her debts. It is the same week the valley needs her tallow. She cannot make both in the hours the dark gives her. She can take the lord's silver and leave the valley dim, hold the valley's lights and risk his patronage, or hire hands she cannot afford.
 
 The Sanctuary That Will Not Stay Lit
 : Priestess Skraldthira tells Althinda in confidence that candles and lamps in the temple's main sanctuary burn badly during services. Althinda knows her own wax is among those used there. She can admit her candles may be at fault and risk the priestess's patronage, or say the sanctuary is the problem and risk being wrong.

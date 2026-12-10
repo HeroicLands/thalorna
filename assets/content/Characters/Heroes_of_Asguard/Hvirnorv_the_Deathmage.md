@@ -373,6 +373,10 @@ Hvirnorv was once a powerful and malevolent human sorcerer dedicated to [[lore-n
 
 The most infamous saga of Hvirnorv the Deathmage recounts his assault on a grand temple of [[affiliation-eidgar|Eidgar]]. Nahild, desiring to undermine [[lore-eidgardty|Eidgar]]'s influence, tasked Hvirnorv with retrieving the Heart of Judgment, a relic said to discern and destroy evil. Hvirnorv created an army of [[lore-haugverdir|hrúmverdir]]—mindless Helspawn soldiers—and descended upon the temple under cover of night. The priests of Eidgar fought valiantly but were no match for Hvirnorv's necromantic powers. He confronted the High Priest, bound him in chains of shadow, desecrated the Heart of Judgment, and made the High Priest into the lowest of his hrúmverdir, leaving the temple in ruins.
 
+## Where the Songs Leave It {#now}
+
+The temple of Eidgar he razed stands burned, and its priests keep an empty niche where the Heart of Judgment stood and post a watch on it. The relic hangs at Hvirnorv's chest. His servants cross the northern lands gathering what his rites require, and agents of Eidgar race them to each piece.
+
 ## Psyche
 
 ### Personality
@@ -403,9 +407,9 @@ Hvirnorv can raise armies of the dead, bind spirits, drain life force, and proje
 
 **The [[lore-flksenali|Senali]] of [[place-haulonna|Haulonna]]**—The Senali whose sanctuary was later devastated by [[being-hlskmylsvrtrnr|Hlusmil]] under Hvirnorv's indirect influence seek to eliminate all of Nahild's champions.
 
-[[being-vrldrvonhnd|Vraldorv One-Hand]]—The champion of Eidgar has made Hvirnorv his chief quarry and has sworn a personal oath to bring the necromancer to justice.
+The riding judges of [[place-logthul|Logthul]]—They hold the standing the songs give [[being-vrldrvonhnd|Vraldorv One-Hand]], who swore an oath to bring the necromancer to justice, and they count Hvirnorv the first quarry of that oath.
 
-[[being-brldsldsnsblsng|Brildselda Sun-Blessed]]—The healer of Frodvin, whose power threatens his Helspawn legions. Hvirnorv has marked her for destruction.
+The healers of [[place-frodfjall|Frodfjall]]—The healers of the Temple of Frodvin, who count [[being-brldsldsnsblsng|Brildselda Sun-Blessed]] the most gifted of their line, keep a healing that threatens his Helspawn legions. Hvirnorv has marked the temple for destruction.
 
 ## Plot Hooks
 
@@ -413,7 +417,7 @@ The Dark Resurrection
 : Hvirnorv's servants are gathering ritual components scattered across the northern lands, and agents of Eidgar race to destroy them before Hvirnorv can collect them all.
 
 The Heart of Judgment
-: The corrupted relic still contains a spark of its original divine power, and it hangs at Hvirnorv's chest. The faith of Eidgar wants it back in its ruined temple, and Vraldorv One-Hand seeks companions bold enough to take it from the Deathmage. Winning it means facing Hvirnorv at close quarters, and whoever carries it off draws the full weight of his hunt.
+: The corrupted relic still contains a spark of its original divine power, and it hangs at Hvirnorv's chest. The faith of Eidgar wants it back in its ruined temple, and a riding judge of Logthul who holds Vraldorv One-Hand's standing seeks companions bold enough to take it from the Deathmage. Winning it means facing Hvirnorv at close quarters, and whoever carries it off draws the full weight of his hunt.
 
 Nightwight Civil War
 : Hvirnorv's ambition has drawn the suspicion of other Nightwight lords, who fear he plans to usurp Nahild's authority. A power struggle among the Helspawn could be exploited, but if Hvirnorv wins it, the Council is wholly his.

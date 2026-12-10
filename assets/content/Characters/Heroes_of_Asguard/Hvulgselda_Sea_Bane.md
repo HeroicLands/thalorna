@@ -374,6 +374,10 @@ Hvulgselda was the daughter of a renowned shipbuilder, raised among the fjords a
 
 Hvulgselda's most famous saga tells of her journey to reclaim the lost [Ship of Thunder]{.name data-type="vehicle"}, a vessel said to be blessed by Thrunvald himself. The ship had been stolen by a band of marauding sea giants, who sought to use its power to conquer the coastal villages. Undeterred, Hvulgselda set sail in a small longboat, determined to reclaim the ship for Thrunvald. She tracked the giants to their lair on a storm-lashed island, where she single-handedly fought her way through their ranks, her axe striking with the force of a thunderbolt. Finally, she reached the Ship of Thunder and called upon Thrunvald's power to drive the giants into the sea. With the ship reclaimed, Hvulgselda sailed it back to her people, who took it as the sign of Thrunvald's protection and of her courage.
 
+## Where the Songs Leave It {#now}
+
+The Ship of Thunder is said to ride at anchor in a harbor her people will not name to outsiders, and the hov of Thrunvald holds that no one but a steersman of her blood may sail it. Seafarers on the stormy coast tie a thunder-knot to their prows to honor her.
+
 ## Psyche
 
 ### Personality
@@ -400,7 +404,7 @@ Hvulgselda is a skilled sailor and navigator who can read the weather, currents,
 
 ### Enemies
 
-**Jarl [[being-gnaldrinnath|Gnaldrinna the Reaver]]**—A pirate queen who views Hvulgselda's patrols as an obstacle to her raiding operations. Gnaldrinna has placed a substantial bounty on Hvulgselda's head.
+**Jarl [Gnaldrinna the Reaver]{.name data-type="being/npc"}**—A pirate queen who views Hvulgselda's patrols as an obstacle to her raiding operations. Gnaldrinna has placed a substantial bounty on Hvulgselda's head.
 
 [The Deep Ones]{.name data-type="being/creature"}—Mysterious creatures from beneath the waves who have taken a personal interest in Hvulgselda since she reclaimed the Ship of Thunder. They send storms and sea monsters to test and torment her.
 

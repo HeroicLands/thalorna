@@ -516,7 +516,7 @@ Conflict Aversion
 [Nilthorv]{.name data-type="being/npc"}
 : A sympathetic former servant of her hov who occasionally slips her coin and information, though he himself risks punishment for maintaining the connection.
 
-Landvordur [[being-driskthyrasn|Driskthira Snurvaruk]]
+Landvordur [Driskthira Snurvaruk]{.name data-type="being/npc"}
 : A widow who fell in love with Ralthira's voice years ago and has quietly seen that she survives each harsh winter, though few know of their association.
 
 The Street Folk Who Shelter Her
@@ -527,7 +527,7 @@ The Street Folk Who Shelter Her
 A Ring of Pickpockets
 : A gang of organized pickpockets and con artists who view Ralthira's easy trust as an exploitable resource. They have repeatedly victimized her, and she has recently begun to recognize the pattern.
 
-Gudi [[being-unthmyl|Unthmil]]
+Gudi [Unthmil]{.name data-type="being/npc"}
 : The new gudi of her former hov, a zealot who views her as a heretic whose very existence challenges the theological authority he seeks to establish. He has forbidden anyone from assisting her.
 
 [Merchant House Dvarnumak]{.name data-type="affiliation/lineage"}
@@ -553,7 +553,7 @@ Nilthorv's Warning
 : Nilthorv sends word that the new gudi has learned someone is feeding her and means to find out who. If the gudi learns it was Nilthorv, he loses his place. He asks her to leave [[place-dvalgheim|Dvalgheim]] before the next king's rider passes with the gudi's errand. She can go and lose her one source of news, or stay and let him face what comes.
 
 A Roof for Winter
-: Landvordur [[being-driskthyrasn|Driskthira Snurvaruk]] offers Ralthira a room for the winter on one condition: that she stops singing in the open, where the Landvordur's rank would be linked to a beggar. A roof would keep her alive. Her songs hold the street folk's histories, and without them the street folk who shelter her have no memory.
+: Landvordur Driskthira Snurvaruk offers Ralthira a room for the winter on one condition: that she stops singing in the open, where the Landvordur's rank would be linked to a beggar. A roof would keep her alive. Her songs hold the street folk's histories, and without them the street folk who shelter her have no memory.
 
 :::secret {title="What the Game Master knows"}
 A young orphan appears on the streets who can say when a storm is coming, and attaches to Ralthira. The gudi of her old hov is searching for the child with great urgency. Ralthira can hide the child and become a fugitive, or hand the child back to the hov that cast her out.

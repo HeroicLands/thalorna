@@ -374,6 +374,10 @@ Skruldthann was once a brutal and savage warrior, known for his unmatched streng
 
 The saga of Skruldthann the Fellblade tells of his campaign against a holy order of knights dedicated to [[affiliation-eidgar|Eidgar]]. Seeking to destroy those who upheld justice and order, Skruldthann began hunting the knights one by one, turning their bodies into [[lore-undead|Undead]] (Helspawn) warriors who served his will. The climax of his campaign came when he laid siege to the knights' stronghold, wielding a cursed blade that could shatter steel. He led his forces in a relentless assault, slew the leader of the knights, and claimed the fortress as his own—a citadel of death from which he and his Nightwights launched raids on the surrounding lands.
 
+## Where the Songs Leave It {#now}
+
+His citadel is the fortress he took from the knights of Eidgar, and the land around it is dying. His raiders, living and dead, ride out from it against the surrounding lands, and the knights who raised a new order from the ashes of the one he destroyed are sworn to take the fortress back.
+
 ## Psyche
 
 ### Personality
@@ -402,7 +406,7 @@ Skruldthann is a devastating melee combatant whose cursed fellblade can shatter 
 
 [The Order of the Shining Shield]{.name data-type="affiliation/order"}—A new knightly order risen from the ashes of the one Skruldthann destroyed. They have sworn to reclaim their lost fortress and avenge their fallen brothers.
 
-[[being-sklfrvthndrstrk|Skalforv Thunderstrike]]—The champion of [[lore-thrunvalddty|Thrunvald]] views the Helspawn as an affront to the natural order and has clashed with Skruldthann's forces multiple times.
+The hov of [[lore-thrunvalddty|Thrunvald]]—The god's priests hold the Helspawn an affront to the natural order, and their songs set [[being-sklfrvthndrstrk|Skalforv Thunderstrike]] against Skruldthann's forces more than once. They count the fellblade's raiders among their enemies.
 
 ## Plot Hooks
 

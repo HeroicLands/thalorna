@@ -458,7 +458,7 @@ Thraskorv stands 6'3" tall with a heavy build. He has tanned weathered skin, dar
 
 ### Born into Chains
 
-Thraskorv was born to unfreedom. His parents were thralls on the estate of **Jarl [[being-hrandorvhlir|Hrandorv Hlirthendik]]**, a minor noble of the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]] whose lands produced little of value except grain and suffering. Thraskorv's father died when he was eight, worked to death in the harvest season, and his mother disappeared five years later—sold to another jarl to settle debts. From his earliest memory, Thraskorv knew only the rhythms of agricultural labor, the constant threat of punishment, and the weight of absolute powerlessness.
+Thraskorv was born to unfreedom. His parents were thralls on the estate of **Jarl [Hrandorv Hlirthendik]{.name data-type="being/npc"}**, a minor noble of the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]] whose lands produced little of value except grain and suffering. Thraskorv's father died when he was eight, worked to death in the harvest season, and his mother disappeared five years later—sold to another jarl to settle debts. From his earliest memory, Thraskorv knew only the rhythms of agricultural labor, the constant threat of punishment, and the weight of absolute powerlessness.
 
 ### The Stirring of Rebellion
 
@@ -514,14 +514,14 @@ Dangerous Attention
 
 ### Patrons
 
-Thraskorv has no patrons in the traditional sense. His masters view him as property, not as a person worthy of patronage. However, a few figures in his world show him kindness: [Thilminda the Healer]{.name data-type="being/npc"}, a free woman who treats thrall injuries in secret, has become a quiet ally. She provides him with medical care and information, though both know the risks of their contact. **Gudi [[being-ralthann|Ralthann]]**, a traveling priest of [[affiliation-eidgar|Eidgar]], once stayed at the estate and spoke with Thraskorv of divine justice—leaving him with a hidden talisman and words of encouragement that sustained him through dark years.
+Thraskorv has no patrons in the traditional sense. His masters view him as property, not as a person worthy of patronage. However, a few figures in his world show him kindness: [Thilminda the Healer]{.name data-type="being/npc"}, a free woman who treats thrall injuries in secret, has become a quiet ally. She provides him with medical care and information, though both know the risks of their contact. **Gudi [Ralthann]{.name data-type="being/npc"}**, a traveling priest of [[affiliation-eidgar|Eidgar]], once stayed at the estate and spoke with Thraskorv of divine justice—leaving him with a hidden talisman and words of encouragement that sustained him through dark years.
 
 ### Enemies
 
 Jarl Hrandorv Hlirthendik
 : His nominal master, a man more interested in profit than cruelty, but nonetheless the embodiment of the system that enslaves him. Jarl Hrandorv views Thraskorv as a potentially valuable asset that is becoming too dangerous.
 
-[[being-svilthmyl|Svilthmil]], the New Overseer
+[Svilthmil]{.name data-type="being/npc"}, the New Overseer
 : The replacement for Gnaldurmil, and no less cruel. Svilthmil treats Thraskorv with particular savagery, viewing him as a threat that must be constantly suppressed.
 
 The System Itself

@@ -524,10 +524,10 @@ The carpenter [Gnuldurmil]{.name data-type="being/npc"}
 The Builders of Nordheim's Towns
 : An informal association of craftsmen engaged in major construction projects in Nordheim's towns and halls depends on Kralmil for special timber that must meet exacting standards; they pay well and do not question his methods.
 
-Hofgudja [[being-snarvthyra|Snarvthira]]
+Hofgudja [Snarvthira]{.name data-type="being/npc"}
 : The gudja of the hov of [[affiliation-thrunvald|Thrunvald]] in the nearest settlement views Kralmil as a worshipper of the storm god through his craft and occasionally calls upon him for advice on matters of practical implementation in hov construction.
 
-Hersvald [[being-hluskmyl|Hlusmil]]
+Hersvald [Hlusmil]{.name data-type="being/npc"}
 : The leader of the district respects Kralmil's integrity and supports him against occasional attempts to regulate or control the forests from which he harvests.
 
 ### Enemies

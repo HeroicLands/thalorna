@@ -507,7 +507,7 @@ Stress-Related Ailments
 
 ### Patrons
 
-Jarl [[being-knalthannhra|Knalthann Hrandidrok]]
+Jarl [Knalthann Hrandidrok]{.name data-type="being/npc"}
 : The regional noble whose lands surround her inn depends on her for hospitality during his frequent hunting expeditions; he has granted her a charter protecting her establishment.
 
 The Merchant Families of Targud
@@ -524,7 +524,7 @@ The Merchant Families of Targud
 Brigands of the Borderlands
 : A loose confederation of brigands operating in the borderlands sees her well-stocked inn as both a target and a gathering place; they have robbed her twice in past years.
 
-The Agent of [[being-marvorv|Marvorv]]
+The Agent of [Marvorv]{.name data-type="being/npc"}
 : A nobleman's representative who attempted to purchase her inn by any means necessary, including coercion; they harbor considerable resentment over her refusal.
 
 ### Affiliations

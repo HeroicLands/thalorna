@@ -521,10 +521,10 @@ None formally, though older laborers and fellow workers view him as a de facto l
 
 ### Enemies
 
-Overseer [[being-knalthyrathe|Knalthira the Merciless]]
+Overseer [Knalthira the Merciless]{.name data-type="being/npc"}
 : The brutal taskmaster directly responsible for most of Ulthorv's torments. Knalthira takes personal pleasure in crushing the spirit of the enslaved and has specifically targeted Ulthorv for additional punishment because of his refusal to break.
 
-The Landvordur [[being-gnarthorv|Gnarthorv]]
+The Landvordur [Gnarthorv]{.name data-type="being/npc"}
 : The corrupt collector of the king's dues and holder of his court who orchestrated Ulthorv's enslavement, initially to silence him about the tunnel collapse, and who now maintains vested financial interest in keeping him enslaved and controllable.
 
 The Contractors
@@ -544,7 +544,7 @@ The Road Out
 : Ulthorv has tried six times to leave. The first carts down the road after the thaw are the only ones that leave unwatched. He can hide in a cart and risk the drop at the pass, or send a younger man in his place and stay.
 
 The Overseers' Stair
-: Ulthorv finds the overseers' store-loft above the estate's byre held up by one rotten beam. Brought down at the right moment it would bury the overseers' stores and arms. It would also fall on whoever is working in the byre below. Overseer [[being-knalthyrathe|Knalthira the Merciless]] would be among the dead or the survivors depending on the hour, and so would the people Ulthorv has shared his provisions with.
+: Ulthorv finds the overseers' store-loft above the estate's byre held up by one rotten beam. Brought down at the right moment it would bury the overseers' stores and arms. It would also fall on whoever is working in the byre below. Overseer Knalthira the Merciless would be among the dead or the survivors depending on the hour, and so would the people Ulthorv has shared his provisions with.
 
 The Word from Other Estates
 : An escaped worker called [Flarninda Frostborn]{.name data-type="being/npc"} reaches Ulthorv with a plan to rise at once in several estates of the kingdom, inspired by tales of his refusal to submit. A rising that fails will be crushed and the estates made harder. He can join, ask for time, or refuse and be called a coward by those who believe the stories.

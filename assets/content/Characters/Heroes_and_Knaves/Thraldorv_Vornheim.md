@@ -451,7 +451,7 @@ For fifteen years, Thraldorv hired himself out as a bodyguard, mercenary, and en
 
 ### Present Circumstances
 
-He keeps a bed at [[place-dvarnvik|Dvarnvík]], the port with the door that has never been barred, where merchants who deal with crews the hersvald would rather not vouch for pay well for a man who watches the quay. At thirty-four years old, Thraldorv's body has begun to slow, though imperceptibly to any challenger. The younger warriors in Vithgard's mercenary markets eye him with a mixture of fear and hunger—fear of his proven skill, hunger to displace him and claim his steady income. He has worked recently as a bodyguard for [[being-hnirvmylthul|Hnirmil Thulmaruk]], a merchant prince with significant enemies, but that contract recently terminated when Hnirmil's youngest daughter took romantic interest in Thraldorv. Rather than risk complication, he separated from the service. Now he walks the cities seeking new work, his reputation preceding him and, in some quarters, prejudging him as little more than a blunt instrument of violence.
+He keeps a bed at [[place-dvarnvik|Dvarnvík]], the port with the door that has never been barred, where merchants who deal with crews the hersvald would rather not vouch for pay well for a man who watches the quay. At thirty-four years old, Thraldorv's body has begun to slow, though imperceptibly to any challenger. The younger warriors in Vithgard's mercenary markets eye him with a mixture of fear and hunger—fear of his proven skill, hunger to displace him and claim his steady income. He has worked recently as a bodyguard for [Hnirmil Thulmaruk]{.name data-type="being/npc"}, a merchant prince with significant enemies, but that contract recently terminated when Hnirmil's youngest daughter took romantic interest in Thraldorv. Rather than risk complication, he separated from the service. Now he walks the cities seeking new work, his reputation preceding him and, in some quarters, prejudging him as little more than a blunt instrument of violence.
 
 ## Psyche
 
@@ -511,7 +511,7 @@ Hnirmil Thulmaruk
 The Merchants of Dvarnvík
 : Traders who deal with crews of doubtful standing regularly contract his services for their most dangerous work and provide a steady flow of employment
 
-Hofgudja [[being-glarvynda|Glarvinda]] of the Asguardian hov
+Hofgudja [Glarvinda]{.name data-type="being/npc"} of the Asguardian hov
 : Spiritual authority who has occasionally hired him for sacred protection duties and who views him as a man of real, if conflicted, faith
 
 ### Enemies
@@ -522,7 +522,7 @@ Glarvorv Mirvaruk's Successors
 A Rival Band of Hired Swords
 : A rival mercenary band that sees him as an obstacle to their own expansion in Vithgard's markets; open conflict between the groups has occurred multiple times
 
-[[being-dvurnthannal|Dvurnthann Althendik]]
+[Dvurnthann Althendik]{.name data-type="being/npc"}
 : An ambitious noble whose assassination attempt Thraldorv once thwarted while protecting another client; Althendik has since promised a substantial reward to any who bring Thraldorv down
 
 ### Affiliations
@@ -539,13 +539,13 @@ The Unbarred Door
 : A merchant of [[place-dvarnvik|Dvarnvík]] hires Thraldorv to stop a ship that is slipping out of the harbor owing him a large debt, before the ting can rule on what it owes. The harbor door has no bar, so only a man on the quay can hold her. Thraldorv finds the crew's wives and children aboard. His employer expects the ship stopped, and his own rule forbids him to raise a hand against people who cannot defend themselves.
 
 The Reward Taker
-: A young warrior arrives at Dvarnvík to collect the reward that [[being-dvurnthannal|Dvurnthann Althendik]] has promised for Thraldorv's death. The port's custom does not allow a stranger to be turned away, and the harbor-reeve will not do so for him. Thraldorv can leave the port and the work that keeps him there, face the young man in the open, or find who sent him and buy him off.
+: A young warrior arrives at Dvarnvík to collect the reward that Dvurnthann Althendik has promised for Thraldorv's death. The port's custom does not allow a stranger to be turned away, and the harbor-reeve will not do so for him. Thraldorv can leave the port and the work that keeps him there, face the young man in the open, or find who sent him and buy him off.
 
 Glarvorv's Heirs
 : Glarvorv Mirvaruk's successors and a rival band of hired swords both want the quay watch that a merchant of the port is about to fill, and both have been telling the merchant that Thraldorv is too old to keep it. The merchant wants proof he is not. Thraldorv can prove it in a fight he is no longer sure of winning, or give up the post to the younger men.
 
 The Healer's Method
-: [[being-flirnynda|Flirninda]], an old healer, offers to teach him the meditation and honor she gives broken warriors so they can be rid of what killing leaves in them. She asks him to name the worst thing he has done before she begins. He has never told anyone. He can tell her and learn whether it can be borne, or refuse and keep drinking.
+: [Flirninda]{.name data-type="being/npc"}, an old healer, offers to teach him the meditation and honor she gives broken warriors so they can be rid of what killing leaves in them. She asks him to name the worst thing he has done before she begins. He has never told anyone. He can tell her and learn whether it can be borne, or refuse and keep drinking.
 
 :::secret {title="What the Game Master knows"}
 Hnirmil Thulmaruk, whom Thraldorv served faithfully for two years, offers him command of an army of hired swords at a distant settlement, steady pay for life and a share in what they build. Hnirmil has grown weary of serving the king and means to build a power of his own. Accepting would break the oath Thraldorv holds as a man of Vithgard and could set him against his old comrades.

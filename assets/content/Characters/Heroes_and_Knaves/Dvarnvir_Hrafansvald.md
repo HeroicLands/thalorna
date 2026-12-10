@@ -544,7 +544,7 @@ Limited Combat Ability
 
 ### Patrons
 
-Captain [[being-hnurvthannsk|Hnurvthann Skalfidrok]]
+Captain [Hnurvthann Skalfidrok]{.name data-type="being/npc"}
 : A decorated military officer who has become Dvarnvir's best customer and closest friend. Hnurvthann purchases tents for his unit and regularly refers other soldiers and adventurers to Dvarnvir's workshop.
 
 Master Hlarthmil Roofmaker (Retired Mentor)
@@ -555,7 +555,7 @@ The Merchant [Kalvin]{.name data-type="being/npc"}
 
 ### Enemies
 
-[[being-krildthannth|Krildthann the Cutthroat]]
+[Krildthann the Cutthroat]{.name data-type="being/npc"}
 : A rival tentmaker who operates at half Dvarnvir's prices by using inferior materials and shoddy construction. Krildthann's tents look impressive but fail under real stress, yet he has stolen many contracts Dvarnvir might have earned. Krildthann also spreads rumors that Dvarnvir charges inflated prices for military cachet.
 
 [The Vithgard Cloth Syndicate]{.name data-type="affiliation/guild"}
@@ -581,7 +581,7 @@ Unspoken Rivalry with Competitors
 ## Plot Hooks
 
 The Expedition of the Doomed
-: A famous explorer, **Lady [[being-althseldagla|Althselda Glarvidrok]]**, approaches Dvarnvir with an extraordinary commission: she seeks the finest tents ever made for an expedition into the [[place-shtrdpks|Shattered Peaks]], a mountain range of danger where previous expeditions have vanished. The pay is astronomical, but rumors suggest she seeks something forbidden in those peaks—perhaps the tomb of an ancient sorcerer, or the city of **[[lore-valdum|Hulabat]]**. Taking the commission pays well and tests his craft to its limit, but he may be equipping a dangerous quest with sinister purposes; refusing turns away a fortune on the strength of a rumor.
+: A famous explorer, **Lady [Althselda Glarvidrok]{.name data-type="being/npc"}**, approaches Dvarnvir with an extraordinary commission: she seeks the finest tents ever made for an expedition into the [[place-shtrdpks|Shattered Peaks]], a mountain range of danger where previous expeditions have vanished. The pay is astronomical, but rumors suggest she seeks something forbidden in those peaks—perhaps the tomb of an ancient sorcerer, or the city of **[[lore-valdum|Hulabat]]**. Taking the commission pays well and tests his craft to its limit, but he may be equipping a dangerous quest with sinister purposes; refusing turns away a fortune on the strength of a rumor.
 
 The Sabotaged Supply
 : Dvarnvir receives an urgent order from **Captain Hnurvthann Skalfidrok** for emergency tents to shelter troops caught in unexpected winter weather. He works frantically to deliver them on time, and the tents save lives. Days later, he learns that someone has planted evidence suggesting his materials were stolen from the Cloth Syndicate, and he is accused of receiving stolen goods. The real culprit may be **Krildthann**, trying to discredit him, or someone with deeper political aims. Dvarnvir must prove his innocence while uncovering who is orchestrating his ruin.

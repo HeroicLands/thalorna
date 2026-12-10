@@ -412,7 +412,7 @@ Gnurthselda stands outside the usual places in Nordheim society: respected by wa
 
 ### Enemies
 
-**The merchant [[being-knarvmylkral|Knarvmil Kraldendik]]**—A coastal merchant prince who wanted to hire Gnurthselda's services for a private war against a rival merchant. When she refused (the rival was protecting a village from his exploitation), Knarvmil circulated rumors that she was aging out of combat ability and was taking refuge in the fortress as charity. The rumor is untrue and infuriates her, but he is powerful enough that she cannot safely kill him.
+**The merchant [Knarvmil Kraldendik]{.name data-type="being/npc"}**—A coastal merchant prince who wanted to hire Gnurthselda's services for a private war against a rival merchant. When she refused (the rival was protecting a village from his exploitation), Knarvmil circulated rumors that she was aging out of combat ability and was taking refuge in the fortress as charity. The rumor is untrue and infuriates her, but he is powerful enough that she cannot safely kill him.
 
 ## Plot Hooks
 
@@ -426,10 +426,10 @@ The Aging Blade
 : Gnurthselda's left knee is worsening, and chest pain strikes when she climbs stairs. The fort's physician, Morvain, tells her in private that she has perhaps five years of fighting left. She can take the post of training-master, which is safe and respected, or accept a last commission that will likely kill her and let her die as a warrior. The younger soldiers are already watching her.
 
 The Informer in the Fort
-: Someone inside Skraldborg is feeding the merchant [[being-knarvmylkral|Knarvmil Kraldendik]] the fort's patrol routes and schedules. Gnurthselda starts to look for the informer among the watch, and every name she weighs is someone she trusts. She can search quietly and risk missing him, or tell the hersvald and have the whole watch questioned.
+: Someone inside Skraldborg is feeding the merchant Knarvmil Kraldendik the fort's patrol routes and schedules. Gnurthselda starts to look for the informer among the watch, and every name she weighs is someone she trusts. She can search quietly and risk missing him, or tell the hersvald and have the whole watch questioned.
 
 :::secret {title="What the Game Master knows"}
-The informer is [[being-hnarvir|Hnarvir]], the young warrior raised in the fort and treated as her unofficial successor, and Knarvmil holds his younger sister's debt-contract and uses it to extort him. Revealing it destroys a young warrior she was beginning to love as a son.
+The informer is [Hnarvir]{.name data-type="being/npc"}, the young warrior raised in the fort and treated as her unofficial successor, and Knarvmil holds his younger sister's debt-contract and uses it to extort him. Revealing it destroys a young warrior she was beginning to love as a son.
 
 A young woman named Thraskinda arrives at Skraldborg, wants to become a shield-maiden, and will not say what she flees. Gnurthselda takes her in and trains her. Weeks later assassins come for her. Thraskinda is the illegitimate daughter of a Nordwoman and a Taruzelian merchant lord, and her mother named her. The merchant lord fears that she could expose him as he rises to power, and wants her dead. Protecting her means war with Taruzelian commercial interests, and Taruzelian merchants have money.
 :::

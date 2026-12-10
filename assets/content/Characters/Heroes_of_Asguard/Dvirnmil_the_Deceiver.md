@@ -371,6 +371,10 @@ Dvirnmil was born into the unforgiving streets of the city's slums, where surviv
 
 The saga of Dvirnmil the Deceiver tells how he exploited the arrogance and greed of [[being-snrvthn|Jarl Snarvthann]], a wealthy and corrupt noble. Dvirnmil posed as a disgraced nobleman who had fallen on hard times, carefully forging documents and crafting a backstory. He infiltrated the jarl's court, convinced Snarvthann that he knew the location of hidden treasures, and then led the jarl to a remote mountain location where bandits Dvirnmil had hired were waiting. With Snarvthann stranded, Dvirnmil raided the jarl's estate and converted his assets into a personal fortune.
 
+## Where the Songs Leave It {#now}
+
+The hall that Dvirnmil emptied is told of in the household of [[being-snrvthn|Jarl Snarvthann]], whose heirs bar the door to any guest who gives a borrowed name. In the port towns a seal said to be his turns up for sale every few years, and every buyer finds it forged.
+
 ## Psyche
 
 ### Personality
@@ -399,7 +403,7 @@ Dvirnmil is a master of disguise, forgery, and social engineering. He can talk h
 
 **[[being-snrvthn|Jarl Snarvthann]]'s Heirs**—The humiliated jarl's family has hired a relentless bounty hunter to track Dvirnmil down. They want both their wealth returned and Dvirnmil's head.
 
-**Captain [[being-dvalgmyl|Dvalgmil]] of the [City Watch]{.name data-type="affiliation"}**—A dogged lawman who has been pursuing Dvirnmil for years and has come closer to catching him than anyone else.
+**Captain [Dvalgmil]{.name data-type="being/npc"} of the [City Watch]{.name data-type="affiliation"}**—A dogged lawman who has been pursuing Dvirnmil for years and has come closer to catching him than anyone else.
 
 ## Plot Hooks
 

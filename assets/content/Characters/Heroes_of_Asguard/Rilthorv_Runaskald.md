@@ -374,6 +374,10 @@ Rilthorv Runaskald was a wandering skald, known throughout the lands for his enc
 
 The most famous saga of Rilthorv Runaskald is the tale of how he saved a kingdom with nothing but his voice and a single rune. When the realm of [[place-flurnheim|Flurnheim]] was beset by a terrible blight, which no healer could cure, the people turned to Rilthorv for help. Guided by Odvar, Rilthorv spent three days and nights in a trance, seeking the root of the curse. On the third night, he emerged with a single rune inscribed on a piece of bark. Rilthorv traveled to the heart of Flurnheim, where he sang the ancient verses of Odvar and pressed the rune into the earth. As he did, the blight lifted, the land healed, and the crops began to grow once more. The people of Flurnheim hailed Rilthorv as a savior, and his song became a part of their harvest rituals for generations to come.
 
+## Where the Songs Leave It {#now}
+
+The people of [[place-flurnheim|Flurnheim]] press a bark-carved rune into the first furrow each spring, and its shape is passed from skald to skald and never written down. The farmers of Flurnheim treat the song as part of the planting, and a bad year is blamed on a skald who sang it wrong.
+
 ## Psyche
 
 ### Personality

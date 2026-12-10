@@ -542,7 +542,7 @@ Aging Jester Syndrome
 King Braldmil II
 : The current monarch of [[affiliation-kingdmtrgd|Targud]], who values Anthorv's ability to speak uncomfortable truths while maintaining plausible deniability. Braldmil has publicly denied ever taking the jester's advice, but privately relies on his insights.
 
-[[being-tvirnrinnadv|Tvirnrinna Dvarnaruk]], Court Mistress
+[Tvirnrinna Dvarnaruk]{.name data-type="being/npc"}, Court Mistress
 : The wife of a powerful noble and one of the few people with whom Anthorv maintains something approaching true friendship; she values his honesty disguised as mockery.
 
 The Innkeeper [Hvilgvir]{.name data-type="being/npc"}
@@ -550,7 +550,7 @@ The Innkeeper [Hvilgvir]{.name data-type="being/npc"}
 
 ### Enemies
 
-Jarl [[being-knirvthannth|Knirvthann Thulmaruk]] of the southern holdings
+Jarl [Knirvthann Thulmaruk]{.name data-type="being/npc"} of the southern holdings
 : A nobleman whose secret ambitions Anthorv publicly mocked through elaborate theatrical sequences that were obviously directed at him. Thulmaruk has sworn vengeance, though he dare not move openly against the king's favored jester.
 
 [[affiliation-wazulu|The Wazulu]]

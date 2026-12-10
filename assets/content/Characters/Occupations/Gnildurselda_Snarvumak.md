@@ -439,7 +439,7 @@ She maintains networks within Nordheim's hidden magical circles: practitioners o
 
 ### Patrons and Allies
 
-- **Jarl [[being-hlarthvirsna|Hlarthvir Snarvumak]]:** Gnildurselda's uncle and effective head of the Snarvumak household, who provides financial support and family protection. He believes her an eccentric scholar, and tolerates her as noble families tolerate their eccentrics.
+- **Jarl [Hlarthvir Snarvumak]{.name data-type="being/npc"}:** Gnildurselda's uncle and effective head of the Snarvumak household, who provides financial support and family protection. He believes her an eccentric scholar, and tolerates her as noble families tolerate their eccentrics.
 
 :::secret {title="Hidden allies"}
 

@@ -528,7 +528,7 @@ Interpersonal Ineptitude
 
 ### Patrons
 
-Lord Commander [[being-draskmylnalt|Draskmil Naltharuk]]
+Lord Commander [Draskmil Naltharuk]{.name data-type="being/npc"}
 : The highest-ranking military officer in the region, who has repeatedly relied on Gnaldurthann's counsel and experience. Draskmil respects Gnaldurthann and has sheltered him from some of the more politically motivated aspects of military service.
 
 The Garrison Community
@@ -539,13 +539,13 @@ Master Weaponsmith [Gorath]{.name data-type="being/npc"}
 
 ### Enemies
 
-Captain [[being-marvyndamurv|Marvinda Murvendik]]
+Captain [Marvinda Murvendik]{.name data-type="being/npc"}
 : A rival soldier of approximately equal skill who has competed with Gnaldurthann for recognition and advancement for the past fifteen years. Their conflicts have become personal and vicious, extending beyond the battlefield into political maneuvering.
 
 The Warlord [Bruthgar]{.name data-type="being/npc"}
 : A notorious mercenary commander whose forces have clashed with Gnaldurthann's garrison repeatedly. Bruthgar has vowed to eventually face Gnaldurthann in single combat to prove his superiority.
 
-Councilor [[being-hliskvirsnal|Hliskvir Snalthendik]]
+Councilor [Hliskvir Snalthendik]{.name data-type="being/npc"}
 : A political figure who views military power as a threat to his authority. He has worked systematically to undermine Gnaldurthann's position and credibility, seeking to replace him with someone more politically pliable.
 
 ### Affiliations

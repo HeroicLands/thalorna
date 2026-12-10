@@ -374,6 +374,10 @@ Glurvselda was born into a family of merchants, raised amid the wealth and luxur
 
 The saga of Glurvselda Silverhand tells of her journey to a distant land where a great treasure was guarded by a dragon that had hoarded wealth for centuries. Glurvselda did not draw a sword; instead, she approached the dragon with an offer—a portion of her silver in exchange for a share of the treasure. Using her silver tongue, she convinced the dragon that by sharing its wealth, it could gain something even more valuable: respect and a lasting legacy. The dragon agreed, and Glurvselda used the shared treasure to rebuild towns, establish trade routes, and bring prosperity to the people.
 
+## Where the Songs Leave It {#now}
+
+Traders in the western markets pay a quarter-measure of silver into a common purse before the first sale of the season, in memory of her bargain with the dragon, and the purse funds road repair. Whether the hoard behind the bargain was ever real is a market-day argument.
+
 ## Psyche
 
 ### Personality
@@ -402,7 +406,7 @@ Glurvselda is one of the wealthiest individuals in the northern lands, and her t
 
 [The Pirate Lords of the Eastern Seas]{.name data-type="affiliation/criminal"}—Maritime raiders who target Glurvselda's trade ships and view her growing trade network as a threat to their control of the sea lanes.
 
-**Jarl [[being-kraldmylthem|Kralmil the Miser]]**—A lord who has built his power on controlling trade through his territory and views the routes Glurvselda has opened around his lands as a threat to the tolls his wealth rests on.
+**Jarl [Kralmil the Miser]{.name data-type="being/npc"}**—A lord who has built his power on controlling trade through his territory and views the routes Glurvselda has opened around his lands as a threat to the tolls his wealth rests on.
 
 ## Plot Hooks
 

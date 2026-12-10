@@ -374,6 +374,10 @@ Bruldorv was born into a family of farmers who lived in harmony with the land. F
 
 The saga of Bruldorv Greenshield tells of his battle against a terrible drought that threatened to starve his people. For months, no rain fell, and the crops withered. Bruldorv journeyed deep into the ancient forest to find the [Heart of the Wild]{.name data-type="place/site"}, a sacred grove where Frodvin himself had once walked. He found the grove guarded by a fearsome beast—a manifestation of the drought's anger. Unarmed, Bruldorv faced the beast with nothing but his faith in Frodvin, calming its rage with words of peace. In a final act of devotion, Bruldorv offered his own life in exchange for the return of the rains. Moved by his selflessness, Frodvin granted him the power to heal the land without sacrifice.
 
+## Where the Songs Leave It {#now}
+
+Farmers in the dry reaches leave the first sheaf at a ring of old oaks they call the Heart of the Wild, and the hov of Frodvin does not say which grove the song means. Two families claim descent from him, and each holds the other's grove to be a copy.
+
 ## Psyche
 
 ### Personality

@@ -373,6 +373,10 @@ Tvilgorv was once a powerful warrior, known for his strength and bravery, but he
 
 The saga of Tvilgorv the Reforged tells of his quest to reclaim his lost humanity while embracing the monstrous power that Mótefnir had bestowed upon him. Cast out from his homeland and feared by those who once knew him, Tvilgorv wandered the wilderness, grappling with his new identity. He encountered a village under siege by a powerful Dreadspawn. Tvilgorv confronted the beast, using both his human strength and his monstrous abilities. He emerged victorious, not by destroying the Dreadspawn, but by subduing it and bringing it under his control—an act of dominance over Mótefnir's creation that marked Tvilgorv as one of the god's favored.
 
+## Where the Songs Leave It {#now}
+
+The village he saved keeps a mud-brick room for him, and travelers who come marked by the makers' work are given shelter there for a night. The made creatures of the district are said to leave the village alone, and the villagers do not say why.
+
 ## Psyche
 
 ### Personality
@@ -395,7 +399,7 @@ Tvilgorv's reforged body is extraordinarily powerful, combining human martial sk
 
 [[being-gnldrthyrfrskn|Gnuldurthira the Forsaken]]—A fellow being whose saga attributes her transformation to Mótefnir and who understands Tvilgorv's struggle better than anyone. She offers companionship and the kind of acceptance he cannot find elsewhere.
 
-**Elder [[being-hrundmyl|Hrundmil]]**—The leader of the village Tvilgorv saved, who has declared Tvilgorv a friend of his people despite the warrior's monstrous appearance. He provides shelter and supplies when needed.
+**Elder [Hrundmil]{.name data-type="being/npc"}**—The leader of the village Tvilgorv saved, who has declared Tvilgorv a friend of his people despite the warrior's monstrous appearance. He provides shelter and supplies when needed.
 
 ### Enemies
 

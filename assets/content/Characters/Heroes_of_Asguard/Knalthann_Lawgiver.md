@@ -373,6 +373,10 @@ Knalthann was born into a family of judges and lawmen known for strict fairness.
 
 The saga of Knalthann Lawgiver turns on a great trial in the town of [[place-logthul|Logthul]]. A powerful hersvald was accused of treason against the king (the songs call him king, though the histories of the north know hall-lords and no kings in that age), but the evidence was scarce, and the witnesses were divided. Knalthann arrived and spent days listening to testimonies, examining evidence, and meditating on the principles of [[affiliation-eidgar|Eidgar]]. On the day of the verdict, Knalthann revealed that he had discovered a hidden piece of evidence—an incriminating rune hidden within the accused's personal items. The find reversed the course of the trial, and the hersvald was convicted. The verdict earned Knalthann the title of Lawgiver, and his staff became a symbol of justice throughout the land.
 
+## Where the Songs Leave It {#now}
+
+The keepers of the Court of Justice at [[place-logthul|Logthul]] show a staff they call his, and every new lawspeaker touches it at their first sitting. Other courts have asked to borrow it, and the keepers answer that the staff stays where the law began.
+
 ## Psyche
 
 ### Personality

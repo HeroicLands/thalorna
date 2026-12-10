@@ -374,6 +374,10 @@ Skrilmil was born to a warrior clan that had long worshiped [[lore-thrunvalddty|
 
 During a brutal winter, Skrilmil's village was beset by devastating storms that threatened to destroy everything they held dear. The people, fearing that Thrunvald had forsaken them, turned to Skrilmil for guidance. Skrilmil, believing that Thrunvald was testing their faith, led his people in a desperate journey to the sacred mountain of [[place-thrumufjall|Thrumufjall]], where it was said Thrunvald had struck the earth with [[lore-thrunhamarr|Thrúnhamarr]]. Through blizzards and freezing winds, Skrilmil led his people, never faltering in his belief that Thrunvald would protect them. At the peak of the mountain, Skrilmil called out to Thrunvald, and in response, the storms ceased, and the skies cleared.
 
+## Where the Songs Leave It {#now}
+
+Pilgrims of Thrunvald walk the road to [[place-thrumufjall|Thrumufjall]] each winter, and the hov that tends the seamount records every storm that breaks on their passage. The jarls who stood against him are named in toasts at the winter feast, and each hall that names them claims them as its own forebears.
+
 ## Psyche
 
 ### Personality
@@ -400,7 +404,7 @@ Skrilmil is a natural leader whose presence on the battlefield can turn the tide
 
 ### Enemies
 
-**Jarl [[being-vrathannskal|Vrathann Skalfidrok]]**—A rival clan leader who views Skrilmil's unification efforts as a threat to his own power. Vrathann has been building alliances with other jarls to oppose Skrilmil.
+**Jarl [Vrathann Skalfidrok]{.name data-type="being/npc"}**—A rival clan leader who views Skrilmil's unification efforts as a threat to his own power. Vrathann has been building alliances with other jarls to oppose Skrilmil.
 
 [The Winter Witch]{.name data-type="being/npc"}—A mysterious sorceress who claims the storms that beset Skrilmil's village were her doing, not Thrunvald's test. She hints at darker plans for the northern lands.
 

@@ -373,6 +373,10 @@ Hlarthvir was born into a family of woodsmen, surrounded by the vast and ancient
 
 The saga of Hlarthvir Oakheart is one of courage and sacrifice. The forest he loved was threatened by fire-worms—creatures that burrowed into the heart of the trees, setting them ablaze from within. Hlarthvir called upon Frodvin and journeyed deep into the forest to the ancient [Tree of Life]{.name data-type="place/feature"}, said to be the first tree ever planted by Frodvin. There he found the source of the fire-worms: a cursed artifact buried beneath the roots. Hlarthvir knew that removing the artifact would kill him, as the roots were intertwined with his own spirit. Without hesitation, he uprooted the cursed artifact, and the fire-worms vanished. Frodvin transformed him into a guardian spirit of the forest, ensuring his presence would protect the trees for all time.
 
+## Where the Songs Leave It {#now}
+
+A grove of oaks in the old forests is called his, and woodcutters leave it uncut and say they hear him in the creak of branches before a storm. The hov of Frodvin tends the grove and records every tree that falls or is felled there.
+
 ## Psyche
 
 ### Personality

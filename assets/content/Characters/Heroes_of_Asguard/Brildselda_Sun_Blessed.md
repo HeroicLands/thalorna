@@ -376,6 +376,10 @@ Brildselda was born during a solar eclipse, a sign of both great power and great
 
 The saga of Brildselda Sun-Blessed tells of her quest to heal a land blighted by war. After a long and bloody conflict, the once fertile fields had turned to ash and the rivers ran dry. Brildselda embarked on a perilous journey to the sacred mountain of Frodfjall, where the waters of life were said to flow from the earth itself. Upon reaching the summit, she discovered the sacred waters guarded by a powerful spirit of the mountain. The spirit tested her resolve, and Brildselda, with humility and wisdom, offered her own life in exchange for the renewal of the land. Moved by her selflessness, the spirit allowed Brildselda to take the waters without harm. She returned to restore the land, and the fields bloomed once more.
 
+## Where the Songs Leave It {#now}
+
+Pilgrims climb [[place-frodfjall|Frodfjall]] each spring to draw water at the summit springs, and the healers of Frodvin keep a clay bowl they call hers. They cannot agree whether she died on the mountain or came down it, and no family claims her line.
+
 ## Psyche
 
 ### Personality

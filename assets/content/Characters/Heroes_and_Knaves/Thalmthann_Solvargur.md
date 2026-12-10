@@ -497,14 +497,14 @@ Thalmthann is primarily motivated by a desire to preserve the quality and integr
 ### Patrons
 
 [The Merchant House Vraldendik]{.name data-type="affiliation/lineage"}
-: A wealthy merchant family of considerable power who commission specialized glassware and decorative pieces, providing steady income. Lord [[being-althmylvrald|Althmil Vraldendik]] values quality and tradition, making him an ideal patron for Thalmthann.
+: A wealthy merchant family of considerable power who commission specialized glassware and decorative pieces, providing steady income. Lord [Althmil Vraldendik]{.name data-type="being/npc"} values quality and tradition, making him an ideal patron for Thalmthann.
 
 [The Scholars' Collegiate]{.name data-type="affiliation"}
 : A consortium of scholars who depend on Thalmthann's precision glasswork for laboratory equipment and specialized vessels.
 
 ### Enemies
 
-Artisan [[being-ilthannvrath|Ilthann Vrathumak]]
+Artisan [Ilthann Vrathumak]{.name data-type="being/npc"}
 : A younger glassworker (who is also trained in ceramics) who established a rival workshop and is actively promoting contemporary aesthetic and technical approaches that directly challenge traditional glassworking. Ilthann has begun winning commissions from wealthy patrons seeking the newest work, which troubles Thalmthann.
 
 [The Merchants' Coalition of Modern Commerce]{.name data-type="affiliation"}

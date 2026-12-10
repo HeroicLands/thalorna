@@ -534,7 +534,7 @@ Isolation Dependency
 The Hvarnumak Fur-House
 : The primary commercial outlet for Svulthira's work, run by an aging merchant named [Hvarnvir Hvarnumak]{.name data-type="being/npc"} who has worked with her for over a decade and views her as indispensable
 
-Gudja [[being-gnuldurthyra|Gnuldurthira]] of the hov of Frodvin
+Gudja [Gnuldurthira]{.name data-type="being/npc"} of the hov of Frodvin
 : A spiritual authority who has taken interest in Svulthira's deepening moral philosophy and occasionally contracts her for wilderness-based spiritual retreats and teachings
 
 ### Enemies
@@ -542,7 +542,7 @@ Gudja [[being-gnuldurthyra|Gnuldurthira]] of the hov of Frodvin
 A Poaching Gang
 : A criminal organization that kills game indiscriminately for quick profit; Svulthira actively interferes with their operations and has destroyed snares and traps to prevent their predatory harvesting
 
-Jarl [[being-skalforv|Skalforv]]
+Jarl [Skalforv]{.name data-type="being/npc"}
 : A jarl of the neighboring kingdom who believes all wilderness should be exploited for maximum profit; he has openly declared his intention to destroy Svulthira's trapping territories and put hunting in Nordheim on a great and ruinous scale
 
 Merchant [Snalthorv the Merciless]{.name data-type="being/npc"}

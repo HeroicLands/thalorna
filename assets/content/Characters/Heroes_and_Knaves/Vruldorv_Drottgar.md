@@ -447,7 +447,7 @@ Vruldorv is Merkberi, the king's standard-bearer, a post of the highest honor an
 
 ### The Boy from Nordheim
 
-Vruldorv was born in the remote northern settlements of the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]], where the winters are merciless and survival itself is victory. His father, [Inthvir Drottgar]{.name data-type="being/npc"}, was a militia captain; his mother, [Snilthrinna Jarnvald]{.name data-type="being/npc"}, kept their small homestead functioning through brutal seasons. At fourteen, following his clan's traditions, Vruldorv began his formal training with the frontier watch, apprenticed under the stern but capable **Commander [[being-gnurthmyl|Gnurthmil]]**, learning the mechanics of combat and the philosophy of protection—that the warrior's true purpose is to bear the burden of safety so others may live without fear.
+Vruldorv was born in the remote northern settlements of the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]], where the winters are merciless and survival itself is victory. His father, [Inthvir Drottgar]{.name data-type="being/npc"}, was a militia captain; his mother, [Snilthrinna Jarnvald]{.name data-type="being/npc"}, kept their small homestead functioning through brutal seasons. At fourteen, following his clan's traditions, Vruldorv began his formal training with the frontier watch, apprenticed under the stern but capable **Commander [Gnurthmil]{.name data-type="being/npc"}**, learning the mechanics of combat and the philosophy of protection—that the warrior's true purpose is to bear the burden of safety so others may live without fear.
 
 ### The Long Wars
 
@@ -495,7 +495,7 @@ The Watch of Nalthmark
 : His employer and the source of most of his contracts; its captain, [Hlurthorv Knalthumak]{.name data-type="being/npc"}, values his reliability and occasionally consults him on matters of planning
 
 [Merchant House Althendik]{.name data-type="affiliation/venture"}
-: A prominent trading company that specifically requests Vruldorv for major caravans; their agent, **[[being-hlarthrinna|Hlarthrinna]]**, has developed respect for his workmanlike approach
+: A prominent trading company that specifically requests Vruldorv for major caravans; their agent, [Hlarthrinna]{.name data-type="being/npc"}, has developed respect for his workmanlike approach
 
 Commander Gnurthmil
 : His aging former mentor, now retired from active service, whom Vruldorv visits regularly and whose counsel he seeks on matters of honor and purpose
@@ -508,7 +508,7 @@ Commander Gnurthmil
 A Band of Mountain Raiders
 : An organized band of mountain raiders whose operations Vruldorv has disrupted multiple times, causing significant losses; they have sworn vengeance against the "Northern Ox"
 
-The merchant [[being-snalthmylthe|Snalthmil the Greedy]]
+The merchant [Snalthmil the Greedy]{.name data-type="being/npc"}
 : A crooked trader whose smuggling operations Vruldorv once refused to protect; Snalthmil now uses his considerable wealth to undermine Vruldorv's reputation
 
 ### Affiliations

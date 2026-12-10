@@ -374,6 +374,10 @@ Skalforv was born during a ferocious thunderstorm, taken as a sign that Thrunval
 
 The most famous saga of Skalforv Thunderstrike tells of his battle against the Sea Serpent [[lore-heimsormur|Heimsormur]], a creature so large it could encircle the earth. When the serpent threatened to flood the coastal villages with its thrashing, Skalforv took to the sea in a small boat, armed only with his hammer and the blessings of Thrunvald. For three days and nights, he battled the serpent amid a raging storm, each strike of his hammer sending lightning crashing down. On the fourth day, Skalforv finally landed a blow so powerful that it split the serpent's head in two, sending it sinking back into the depths. Exhausted but victorious, Skalforv returned to the shore, where the people hailed him as Thrunvald's chosen champion.
 
+## Where the Songs Leave It {#now}
+
+The fishing village of [[place-ralthvik|Ralthvík]] keeps a rusted hammer-head in its hall and says it is his, and fishermen touch it before a storm voyage. The hov of Thrunvald says it is only iron, and sailors from other coasts trade for a sliver to carry as a charm.
+
 ## Psyche
 
 ### Personality
@@ -402,7 +406,7 @@ Skalforv's strength is prodigious, and he is a master of the warhammer. Storms s
 
 [The Serpent Cult]{.name data-type="affiliation/faithtradition"}—Worshippers of the great sea serpent who view Skalforv as a blasphemer for the serpent battle his saga gives him. They seek revenge through poison, sabotage, and ambush rather than open combat.
 
-**Jarl [[being-skraldvirsna|Skraldvir Snarvumak]]**—A prideful lord who once challenged Skalforv to a holmgang and was humiliated. He now works to undermine Skalforv's reputation and deny him shelter in his lands.
+**Jarl [Skraldvir Snarvumak]{.name data-type="being/npc"}**—A prideful lord who once challenged Skalforv to a holmgang and was humiliated. He now works to undermine Skalforv's reputation and deny him shelter in his lands.
 
 ## Plot Hooks
 

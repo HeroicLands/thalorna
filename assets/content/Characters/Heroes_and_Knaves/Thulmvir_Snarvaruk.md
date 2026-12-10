@@ -497,7 +497,7 @@ At thirty-nine, Thulmvir is primarily motivated by the desire to preserve authen
 ### Patrons
 
 [The Merchant House Vraldendik]{.name data-type="affiliation/lineage"}
-: A wealthy merchant family that has commissioned custom tableware and storage vessels from Thulmvir for the past ten years. The patriarch, Lord [[being-althmylvrald|Althmil Vraldendik]], respects traditional craftsmanship and keeps **Thulmvir's** work in demand among the upper classes.
+: A wealthy merchant family that has commissioned custom tableware and storage vessels from Thulmvir for the past ten years. The patriarch, Lord [Althmil Vraldendik]{.name data-type="being/npc"}, respects traditional craftsmanship and keeps **Thulmvir's** work in demand among the upper classes.
 
 [The Miller's Cooperatives]{.name data-type="affiliation"}
 : Multiple miller families depend on Thulmvir's storage and measurement vessels, which are prized for their durability and accuracy of form.
@@ -510,7 +510,7 @@ Herbalist [Magga Hvalgumak]{.name data-type="being/npc"}
 [The Merchants' Collective of New Fashion]{.name data-type="affiliation"}
 : A coalition of younger merchants and traders who have begun importing cheap ceramics, made in bulk in distant lands, undercutting Thulmvir's prices and selling the new styles his work refuses.
 
-Artisan [[being-ilthannvrath|Ilthann Vrathumak]]
+Artisan [Ilthann Vrathumak]{.name data-type="being/npc"}
 : A younger potter of considerable talent who studied under Thulmvir for three years before breaking away to establish a rival workshop. Ilthann champions innovative glazing techniques and contemporary form, directly challenging Thulmvir's hold on the market. The ideological conflict between them runs deep.
 
 ### Affiliations

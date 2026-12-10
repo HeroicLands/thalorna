@@ -452,7 +452,7 @@ Glirvrinna stands 5'7" tall with a light build. She has pale fair skin, blonde h
 
 # Dossier {#dossier}
 
-**Glirvrinna** was born in the [[affiliation-kingdomlgn|Kingdom of Malagna]] to **[[being-mirvirsnarvu|Mirvir Snarvumak]]**, a skilled tentmaker of considerable reputation, and [[being-ilthyra|Ilthira]], a woman known for her excellence in textile dyeing and pattern design. From infancy, she was surrounded by fabrics, dyes, and the rhythmic sounds of looms and needles. Where her father Mirvir was practical—designing tents to withstand mountain gales and desert heat—her mother Ilthira was artistic, creating patterns that made functional items beautiful.
+**Glirvrinna** was born in the [[affiliation-kingdomlgn|Kingdom of Malagna]] to [Mirvir Snarvumak]{.name data-type="being/npc"}, a skilled tentmaker of considerable reputation, and [Ilthira]{.name data-type="being/npc"}, a woman known for her excellence in textile dyeing and pattern design. From infancy, she was surrounded by fabrics, dyes, and the rhythmic sounds of looms and needles. Where her father Mirvir was practical—designing tents to withstand mountain gales and desert heat—her mother Ilthira was artistic, creating patterns that made functional items beautiful.
 
 Glirvrinna inherited gifts from both parents, but early on demonstrated her mother's inclination toward artistry over pure function. She trained first under her father, learning structure and practical construction, but spent her true passion studying under her mother, discovering the secrets of dyes and the possibilities of decorative design. When she was twenty-four, Mirvir retired with arthritis in his hands and left the shop to Glirvrinna on the condition that she maintain both their family's traditions—functional excellence and artistic beauty.
 
@@ -510,7 +510,7 @@ Financial Naïveté
 
 ### Patrons
 
-[[being-vraldmylbral|Vraldmil Braldaruk]]
+[Vraldmil Braldaruk]{.name data-type="being/npc"}
 : A wealthy noble with appreciation for fine art and textiles. He has commissioned multiple tapestries and furnishings from Glirvrinna and frequently recommends her work to his peers, providing steady access to high-value commissions.
 
 A Traveling Company of Players
@@ -550,7 +550,7 @@ The Copyist's Bolt
 : Draskselda the Copyist sells a bolt of cloth at [[place-gnarthborg|Gnarthborg]] that matches Glirvrinna's design stitch for stitch, at half her price, and a captain has already ordered pavilions from it. A claim at the ting would need witnesses who saw the original drawn, and custom work leaves none. She can bring the claim and risk a ruling against her, undercut the copy with her own labor, or make the next design too difficult for Draskselda to copy.
 
 Knarvorv's Bid
-: [Knarvorv the Practical]{.name data-type="being/npc"} bids against her for a shipyard order of tents and awnings for the season's fleet, promising weatherproofing she cannot match without giving up her dyes. Her father Mirvir advises her to take the plainer work. She can take the order at a price that loses money, hold her price and lose it, or win it by making the plain work well, which means doing what she has refused to do.
+: Knarvorv the Practical bids against her for a shipyard order of tents and awnings for the season's fleet, promising weatherproofing she cannot match without giving up her dyes. Her father Mirvir advises her to take the plainer work. She can take the order at a price that loses money, hold her price and lose it, or win it by making the plain work well, which means doing what she has refused to do.
 
 :::secret {title="What the Game Master knows"}
 The estate of a dead dyer at Braldheim leaves Glirvrinna a chest of formulae for colors that seem to shift with the mood of whoever wears them. The dyer was a mage who set her intentions into the pigments before she died. Cloth from the formulae draws wearers to keep it on, and the colors turn at moments of grief and joy. Glirvrinna can use them in the trousseau and risk what they do to the wearer, destroy the formulae and the one chance at colors no one else can make, or work out what the dead dyer intended.

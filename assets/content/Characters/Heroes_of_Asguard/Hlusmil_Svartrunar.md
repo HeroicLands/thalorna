@@ -373,6 +373,10 @@ Hlusmil Svartrunar was a feared and loathsome sorcerer, infamous for his dark ri
 
 The most notorious saga of Hlusmil Svartrunar involves his desecration of [[place-haulonna|Haulonna]], a hidden [[lore-flksenali|Senali enclave]] nestled deep in the forested mountains of northern [[place-nordheim|Nordheim]]. For centuries the Senali had maintained Haulonna as a sanctuary where their ancient magic intertwined with the living forest, concealed from human knowledge by wards older than the [[affiliation-vylarinmpr|Vilérian Empire]]. Nahild tasked Hlusmil with its destruction. Under cover of night, Hlusmil pierced the enclave's wards and entered the sanctuary, carving black runes into the earth that corrupted the natural energies binding the place together. The Senali, led by [Ansorutti Lonkunto]{.name data-type="being/npc"}, fought valiantly to defend their haven, but Hlusmil's dark magic was overwhelming. In a desperate final stand, Ansorutti confronted Hlusmil directly, but the sorcerer drew upon Nahild's full power and shattered the Senalo's star-staff. The once-lush sanctuary became a necropolis, the spirits of the fallen Senali trapped in eternal torment. Among the Senali, the name Hlusmil Svartrunar is still spoken with a grief and fury that has not dimmed in decades—a rare thing, for a people who measure time in centuries.
 
+## Where the Songs Leave It {#now}
+
+The black runes at [[place-haulonna|Haulonna]] are cut into the valley floor, and Hlusmil holds the dead valley among them. The highland clans mark the edge of its blight with cairns and turn back where the birdsong stops. Followers of Nahild walk to that edge to leave offerings, and some go on past it; searchers who have gone in have not come back.
+
 ## Psyche
 
 ### Personality
@@ -403,7 +407,7 @@ Hlusmil's runic magic is devastatingly effective at corrupting natural and divin
 
 **Ansorutti Lonkunto's Spirit**—The bound spirit of the Senalo guardian resists Hlusmil's control and works to undermine him from within the corrupted enclave.
 
-[[being-hnirvmylwise|Hnirmil the Wise]]—The seer has foreseen that Hlusmil's corruption will eventually threaten the entire northern land if left unchecked and has made the necromancer's destruction a personal mission.
+The rune-priests of [[affiliation-odvar|Odvar]]—Their songs say that [[being-hnirvmylwise|Hnirmil the Wise]] foresaw Hlusmil's corruption threatening the whole northern land and made the necromancer's destruction his own mission, and the faith keeps that mission as its own.
 
 ## Plot Hooks
 

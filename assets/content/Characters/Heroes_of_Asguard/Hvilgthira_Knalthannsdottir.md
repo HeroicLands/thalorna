@@ -374,6 +374,10 @@ Hvilgthira Knalthannsdottir was the daughter of a mighty warrior, raised in the 
 
 The saga of Hvilgthira Knalthannsdottir tells of her confrontation with the dread warlock [Svulthorv]{.name data-type="being/npc"}, who had enslaved a village with dark magic. The warlock's power was said to be unassailable, his knowledge of the dark arts unmatched. Hvilgthira, however, knew that brute strength alone would not defeat such an opponent. She spent seven days and nights in meditation, seeking Odvar's guidance, until she received a vision of the runes that could shatter Svulthorv's spell. Armed with this knowledge, Hvilgthira faced the warlock, using her shield to deflect his sorcery and her runes to break his hold over the village. She freed the villagers and banished Svulthorv to the shadowy depths.
 
+## Where the Songs Leave It {#now}
+
+A shield bearing her rune hangs in a hall whose keepers will not say how it came there, and a guest who lifts it is made to learn the banishing song before he leaves. Villages near the warlock's old ground teach the song to their children, since Svulthorv was banished, not killed.
+
 ## Psyche
 
 ### Personality

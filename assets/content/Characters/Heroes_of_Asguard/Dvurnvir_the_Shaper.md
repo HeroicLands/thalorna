@@ -373,6 +373,10 @@ Dvurnvir was born to a clan of wanderers who revered [[lore-motefnirdty|Mótefni
 
 The saga of Dvurnvir the Shaper tells of his most ambitious experiment, where he attempted to combine the essence of two powerful Dreadspawn to create a new, more perfect being. The process was fraught with peril, as the Dreadspawn were unpredictable and volatile. Dvurnvir spent weeks preparing for the fusion, using ancient texts and forbidden knowledge to guide him. When the time came, he succeeded in merging the two beings, creating a new Dreadspawn that was both beautiful and terrifying—the Forsaken Guardian. This creation became a symbol of Dvurnvir's devotion to Mótefnir and his ability to bring order to chaos.
 
+## Where the Songs Leave It {#now}
+
+Travelers on the high roads tell of the Forsaken Guardian standing watch over a laboratory that no one finds twice in the same place. The makers who follow Mótefnir's path hold that his notes belong to their order alone, and an apprentice who copies a page is expelled.
+
 ## Psyche
 
 ### Personality

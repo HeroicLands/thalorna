@@ -375,6 +375,10 @@ Hnirmil was born under a sky darkened by ravens, taken as a sign that [[lore-odv
 
 The most famous saga of Hnirmil the Wise tells of the time he was called upon to save his people from an impending war. Two powerful jarls were on the brink of battle, their armies ready to clash, when Hnirmil, guided by Odvar's ravens, discovered an ancient rune that foretold the doom of both kingdoms if they went to war. With this knowledge, Hnirmil ventured into the heart of the enemy camp alone, using his mastery of runes to weave illusions and speak directly to the jarl's fears and ambitions. He revealed the prophecy, convincing both leaders to lay down their arms and unite against a common enemy—a monstrous jotunn that threatened their lands. Hnirmil averted the war and forged an alliance that saved countless lives, and it earned him the favor of Odvar forever.
 
+## Where the Songs Leave It {#now}
+
+Each hall's skalds keep a rune-staff they call his and pass it from the oldest skald of the hall to the next on the winter nights. No two halls agree on the rune carved on it, and each insists that the other's staff is the copy.
+
 ## Psyche
 
 ### Personality

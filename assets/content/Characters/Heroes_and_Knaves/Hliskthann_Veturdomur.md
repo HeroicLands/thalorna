@@ -506,7 +506,7 @@ Stubbornness in Small Matters
 
 ### Patrons
 
-Jarl [[being-hrindrinnagn|Hrindrinna Gnildrendik]]
+Jarl [Hrindrinna Gnildrendik]{.name data-type="being/npc"}
 : A regional noble whose family estate Hliskthann has maintained for twenty-three years. Hrindrinna trusts Hliskthann absolutely and has commissioned numerous repairs and renovations. The relationship is one of real mutual respect.
 
 [The Covenant of Malagna Farmers]{.name data-type="affiliation"}
@@ -533,7 +533,7 @@ Rural faithful of the [[affiliation-motefnir|Faith of Mótefnir]]
 ## Plot Hooks
 
 The Inheritance of Knowledge
-: A scholar and collector of traditional wisdom, **Lady [[being-dvurnthyra|Dvurnthira]] of the [Archives]{.name data-type="affiliation"}**, travels throughout Malagna documenting dying crafts before their knowledge vanishes. She approaches Hliskthann, asking him to become the subject of a comprehensive written record of his techniques. The question is whether his knowledge belongs to history or should die with him—and whether preserving it means surrendering his independence to a noble patron.
+: A scholar and collector of traditional wisdom, **Lady [Dvurnthira]{.name data-type="being/npc"} of the [Archives]{.name data-type="affiliation"}**, travels throughout Malagna documenting dying crafts before their knowledge vanishes. She approaches Hliskthann, asking him to become the subject of a comprehensive written record of his techniques. The question is whether his knowledge belongs to history or should die with him—and whether preserving it means surrendering his independence to a noble patron.
 
 The Cathedral Roof
 : The ancient capital cathedral's roof—a magnificent structure from the age of legends—has developed catastrophic damage. The nobility demands restoration, but the original techniques are lost, the structure is geometrically complex beyond modern standards, and the timeline is impossible. Only Hliskthann is thought capable of tackling it. He can attempt the work (which might destroy his reputation if he fails) or refuse and watch the sacred building fall into ruin.

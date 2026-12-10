@@ -371,6 +371,10 @@ Skulfmil was born with a gift for words, a natural storyteller and orator whose 
 
 The saga of Skulfmil Fire-Tongue tells of how he brought the city of [[place-tvurnholm|Tvurnholm]] to its knees with nothing but his voice. Tvurnholm was known for its strict laws and rigid social order. Skulfmil entered the city disguised as a traveling bard and began telling stories that questioned the city's laws, mocking the rulers and encouraging the people to think for themselves. As his influence grew, the people began to rebel, and soon the city was engulfed in riots. When the rulers realized what had happened, it was too late—Skulfmil had already moved on, leaving the city in ruins.
 
+## Where the Songs Leave It {#now}
+
+The rulers of [[place-tvurnholm|Tvurnholm]] forbid the telling of his stories in the street, and the city's bards tell them in private houses with the shutters closed. A traveler who asks for a tale of the city is given a different one in each house.
+
 ## Psyche
 
 ### Personality

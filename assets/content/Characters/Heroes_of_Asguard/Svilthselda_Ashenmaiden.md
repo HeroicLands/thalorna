@@ -374,6 +374,10 @@ Svilthselda was found as a child amid the ashes of a great fire that had consume
 
 Svilthselda's most famous saga tells of the time she led a band of warriors into the depths of a volcano to retrieve the [Ember of Eternity]{.name data-type="miscgear"}, a powerful relic of [[lore-svartbrandurdty|Svartbrandur]]. The volcano was said to be guarded by a massive fire serpent, a creature born of Svartbrandur's own flames. Many had attempted the journey before, but none had returned. Undeterred, Svilthselda led her warriors through rivers of lava and walls of flame, her presence calming their fears. When they finally confronted the fire serpent, Svilthselda alone stepped forward to face it. Calling upon Svartbrandur's power, she absorbed the serpent's flames into her own body, leaving the creature weakened and allowing her warriors to strike it down. With the Ember of Eternity in hand, Svilthselda returned home, her skin glowing with the power of the flames she had conquered.
 
+## Where the Songs Leave It {#now}
+
+The Ember of Eternity is said to be carried in a lidded iron cup by her successors, and followers of Svartbrandur say it has never gone cold. Her kin tend a hearth where no wood is burned, and visitors are told the hearth's fire arrived on its own.
+
 ## Psyche
 
 ### Personality

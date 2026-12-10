@@ -372,6 +372,10 @@ Vraldorv was a warrior known for his unyielding sense of justice and fairness. B
 
 The saga of Vraldorv One-Hand tells of his confrontation with a corrupt jarl who oppressed his people with unjust laws and cruel punishments. Despite his injury, Vraldorv challenged the jarl to single combat, invoking the right of trial by combat to decide the fate of the jarl's rule. Armed with his sword and shield, Vraldorv fought with the precision and honor of Eidgar himself. In a fierce battle that lasted until dusk, Vraldorv defeated the jarl, sparing his life but demanding that he step down and restore justice to the land.
 
+## Where the Songs Leave It {#now}
+
+His sword is said to hang in the hall of the jarldom he restored, and each new jarl swears an oath on it before taking the seat. The heirs of the fallen jarl say the blade was never his, and the hall answers that an oath sworn on it binds all the same.
+
 ## Psyche
 
 ### Personality
@@ -400,7 +404,7 @@ The [[affiliation-crtfjstctlgt|Court of Justice at Logthul]]—The oldest seat o
 
 ### Enemies
 
-**The former Jarl [[being-skruldthann|Skruldthann]]**—The corrupt lord Vraldorv defeated in combat has never forgiven the humiliation. Though stripped of his title, Skruldthann still commands loyal followers and plots revenge.
+**The former Jarl [Skruldthann]{.name data-type="being/npc"}**—The corrupt lord Vraldorv defeated in combat has never forgiven the humiliation. Though stripped of his title, Skruldthann still commands loyal followers and plots revenge.
 
 [[being-hvrnrvdthmg|Hvirnorv the Deathmage]]—The necromancer who desecrated the Heart of Judgment and ruined a temple of Eidgar. Vraldorv has sworn a personal oath to bring him to justice.
 

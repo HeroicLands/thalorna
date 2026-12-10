@@ -374,6 +374,10 @@ Vrithorv was born in the shadow of an active volcano, where his clan believed th
 
 The saga of Vrithorv Flameheart tells of his battle against the Frost Giants, ancient enemies of Svartbrandur who sought to extinguish the flames of the world. When the Frost Giants descended upon his homeland, freezing rivers and shattering mountains, Vrithorv knew that only the fire of Svartbrandur could stop them. He journeyed to the heart of the volcano that had shaped his life, praying to Svartbrandur for the strength to defeat these icy foes. In response, Svartbrandur blessed him with the power of the [Eternal Flame]{.name data-type="lore"}, a burning aura that surrounded him in battle. With his newfound strength, Vrithorv faced the Frost Giants alone, melting their icy weapons and turning their bodies to steam. His victory ensured the survival of his people and the continuation of Svartbrandur's fiery reign.
 
+## Where the Songs Leave It {#now}
+
+Smiths who follow Svartbrandur make a pilgrimage to the volcano of the song and leave a forged nail on its slopes, and the hov keeps the nails in a heap that grows each year. The Eternal Flame is said to be seen on the slopes in the worst of winter, and the sighting is always a rumor.
+
 ## Psyche
 
 ### Personality

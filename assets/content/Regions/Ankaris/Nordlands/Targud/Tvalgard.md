@@ -37,9 +37,9 @@ Tvalgard's one argument with itself is whether a border town this grim can also 
 
 ## The Failing or the Quarrel {#present}
 
-The town argues with itself about its own nature. A border town this grim is also a capital, and the [[affiliation-kingdmtrgd|Kingdom of Targud]] has answered by making the wall the point of everything and building nothing that does not serve it. The wall does not rest: each season a new shift of bundi arrives, stands its weeks, trades news and salt with the Lawspeaker's circuit and goes home to a farm its neighbors have minded.
+The late harvest keeps the second shift of bundi on their farms, and the first shift has been asked to stand a second stint on the wall. [[being-thlmslddrknt|Thilmselda Drekanótt]]'s hall has beds for one shift and not two, so the men of the first sleep in the lofts and the stables, and the Lawspeaker's circuit hears more quarrels over bedding than over land.
 
-The levy fills and empties the town with the seasons, [[being-thlmslddrknt|Thilmselda Drekanótt]]'s hall feeds and houses whichever shift is standing, and [[being-knlthnskrldmkh|Knilthann Skraldumak]]'s sagas remind a rotating muster what it is fighting for. Across the burned ground, a day's walk east, the Grukar frontier lies where it lay.
+[[being-knlthnskrldmkh|Knilthann Skraldumak]] has stopped singing the short sagas and sings the long one of the ford, which keeps a tired muster awake. Smoke rises most dawns on the Grukar side of the burned ground, and the wall-keepers chalk its direction on the gate-post, so that each new shift can read the week before it arrived.
 
 ## See Also {#see-also}
 

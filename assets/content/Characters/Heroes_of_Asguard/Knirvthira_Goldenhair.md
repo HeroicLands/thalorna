@@ -375,6 +375,10 @@ Knirvthira was born into poverty, her family struggling to make ends meet in a s
 
 The saga of Knirvthira Goldenhair tells how she learned the art of persuasion and business from [Snirvinda the Silver-Tongued]{.name data-type="being/npc"}, the brothel's madam, and used her beauty and intelligence to captivate the city's elite. Her most famous achievement came when she orchestrated the downfall of [Vruldmil]{.name data-type="being/npc"}, the very merchant who had sold her. Using her network of clients, she uncovered his illicit dealings and brought about his disgrace. When the destitute merchant came to the brothel seeking solace, Knirvthira offered him a place—not as a lover, but as a servant in the house he had sold her to. Under her guidance, powerful men like **Jarl [Hrundvir Blackwood]{.name data-type="being/npc"}** and [Tvarnmil Ironfist]{.name data-type="being/npc"} prospered, while she accumulated wealth and influence that rivaled any noble house.
 
+## Where the Songs Leave It {#now}
+
+A house in a southern port is shown to visitors as hers, and the families of two jarls trace their patronage to her counsel. Freedwomen who bought their release say her name in the contract hall as a witness-oath.
+
 ## Psyche
 
 ### Personality

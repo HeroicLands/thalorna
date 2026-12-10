@@ -522,7 +522,7 @@ Blindness to Larger Problems
 [Hvilgthira Askeldur]{.name data-type="being/npc"}
 : A noble widow who has become Hvalgvir's confidante and occasional romantic interest. She secretly funds his more charitable endeavors and has warned him of court intrigue affecting his region.
 
-Landvordur [[being-hvulgorvhlus|Hvulgorv Hluskendik]]
+Landvordur [Hvulgorv Hluskendik]{.name data-type="being/npc"}
 : The landvordur who keeps the district's court, who relies heavily on Hvalgvir's network of informants and his insight into the community's pulse.
 
 The Merchants of Odholm
@@ -533,7 +533,7 @@ The Merchants of Odholm
 Hvalgorv Veturdomur
 : His brother, and a source of deep pain for Hvalgvir, his younger brother inherited the family brewery and has built it into a vast commercial empire. Yet Hvalgorv resents Hvalgvir's greater fame and community standing, and he has subtly worked to undermine his brother's reputation and business.
 
-Jarl [[being-hrandynda|Hrandinda]]
+Jarl [Hrandinda]{.name data-type="being/npc"}
 : A warlord of the northern territories who views the Serpent's Hearth as a den of spies and resistance, and has made veiled threats about bringing Hvalgvir and his establishment to heel.
 
 The Poisoners of Ústaron

@@ -519,7 +519,7 @@ Chronic Self-Doubt
 
 ### Patrons
 
-[[being-gnaldurvirvra|Gnaldurvir Vrathumak]]
+[Gnaldurvir Vrathumak]{.name data-type="being/npc"}
 : A powerful noble and patron of the arts who regularly commissions elaborate ceremonial garments from Thrildvir and has been instrumental in establishing his reputation among the kingdom's elite. Their relationship is cordial in business but personally distant.
 
 The Jarl's Costume-Master

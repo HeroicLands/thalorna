@@ -374,6 +374,10 @@ Vruthvir was a blacksmith's son, born with a strength that set him apart from ot
 
 The saga of Vruthvir Ironfist tells how an army of stone giants threatened his homeland, and how Vruthvir knew that only the fire of Svartbrandur could defeat them. He forged a mighty warhammer, imbued with the flames of his forge, and led his people into battle. The stone giants, immune to ordinary weapons, crumbled before Vruthvir's fiery strikes. But Vruthvir was severely wounded in the battle and left for dead. Refusing to succumb, he crawled back to his forge, where he immersed himself in the flames, offering his life to Svartbrandur in exchange for the power to finish the battle. Svartbrandur answered, reigniting Vruthvir's spirit and giving him the strength to return to the battlefield, where he defeated the remaining giants with his warhammer blazing with the power of Svartbrandur himself.
 
+## Where the Songs Leave It {#now}
+
+His warhammer is said to hang in a smithy whose owners will not name it, glowing faintly when giants come near. The smiths' guilds hold a yearly contest in his name, and the winner is allowed to hold a hammer that the guild swears is a copy.
+
 ## Psyche
 
 ### Personality

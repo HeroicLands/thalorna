@@ -373,6 +373,10 @@ Krildthann was a warrior dedicated to the protection of his clan and the upholdi
 
 The saga of Krildthann Shieldbearer tells of a time when a band of mercenaries threatened to overthrow a rightful clan leader. The mercenaries, known for their ruthlessness, laid siege to the settlement, intending to force the clan leader to surrender. Krildthann, standing alone at the gates, challenged the leader of the mercenaries to a duel. With his shield in hand, Krildthann withstood the relentless attacks, deflecting blow after blow with the strength and precision granted by Eidgar. As the duel raged on, Krildthann saw an opening and struck the leader down, ending the siege and saving his people.
 
+## Where the Songs Leave It {#now}
+
+His shield is said to hang in a gate-house of [[place-driskborg|Draskborg]], and watchmen touch it before their shift on the palisade. A family of the town holds the right to carry it in a muster, and the right has been disputed in the town moot more than once.
+
 ## Psyche
 
 ### Personality
@@ -401,7 +405,7 @@ Krildthann's defense is very hard to break: he reads an opponent's attacks early
 
 [The Blackfang Company]{.name data-type="affiliation/venture"}—The remnants of the mercenary band whose leader Krildthann slew. They have reorganized under new leadership and seek revenge.
 
-**Jarl [[being-vruldorvthec|Vruldorv the Cruel]]**—A tyrant who views Krildthann's protection of the weak as an implicit challenge to his authority and has declared him an outlaw in his territory.
+**Jarl [Vruldorv the Cruel]{.name data-type="being/npc"}**—A tyrant who views Krildthann's protection of the weak as an implicit challenge to his authority and has declared him an outlaw in his territory.
 
 ## Plot Hooks
 

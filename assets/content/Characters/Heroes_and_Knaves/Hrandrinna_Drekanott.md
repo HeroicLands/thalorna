@@ -531,7 +531,7 @@ Relationship Avoidance
 The Farming Families of the Northern Reach
 : Households that pool their means for the large repairs hire Hrandrinna for seasonal work. Each job is small, but together they give her a steady income and keep her assistants employed.
 
-Hofgudi [[being-rilthorv|Rilthorv]] of the hov of [[affiliation-thrunvald|Thrunvald]]
+Hofgudi [Rilthorv]{.name data-type="being/npc"} of the hov of [[affiliation-thrunvald|Thrunvald]]
 : The hov of the storm god has Hrandrinna build its steep roofs, pitched to shed snow and to stand the worst weather. The gudi values her work.
 
 ### Enemies

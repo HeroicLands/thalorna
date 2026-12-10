@@ -376,6 +376,10 @@ In this tradition, a hero made directly by a god is a celestial, a retainer of t
 
 The saga of Gnuldurthira the Forsaken tells of her journey to reclaim her place in Mótefnir's creation. She heard rumors of the [Heart of the Firstborn]{.name data-type="miscgear"}, hidden deep within one of Mótefnir's oldest and most dangerous laboratories. This relic was said to hold the essence of Mótefnir's first and most beloved creation. The journey was perilous, filled with traps and hostile [[lore-dreadspawncrtr|Dreadspawn]], but Gnuldurthira's determination drove her forward. In the heart of the laboratory, she faced a guardian created by Mótefnir himself. In a fierce battle, Gnuldurthira defeated the guardian, claiming the Heart of the Firstborn. Rather than offering it to Mótefnir, she absorbed its essence into herself, transforming into a being of immense power and beauty—a champion of Mótefnir's path.
 
+## Where the Songs Leave It {#now}
+
+Makers' apprentices whisper that the Heart of the Firstborn did not vanish into her but lies in a sealed laboratory her followers guard. The made creatures near the old workings are said to leave those who say her name alone, which her followers treat as proof of her blessing.
+
 ## Psyche
 
 ### Personality
