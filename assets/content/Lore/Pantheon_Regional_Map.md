@@ -105,7 +105,7 @@ The [[affiliation-khelathpnthn|Khelathi Pantheon]] is the ancient faith of the g
 **Secondary influence:**
 
 [[place-jenchairgn|Jenchai]]
-: regional variants of the Celestial Order, divergently interpreted after a thousand years of separation from Tantsou
+: regional variants of the Celestial Order, divergently interpreted after nine centuries of separation from Tantsou
 
 ## [[affiliation-itzanpnthn|Itsani]]
 

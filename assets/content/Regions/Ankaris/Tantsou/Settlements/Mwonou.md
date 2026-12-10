@@ -83,7 +83,7 @@ A Tantsou traveler lodges at an inn of his caste, and he brings his own rice. Th
 
 [[lore-annaljenshou|The Annal of Jenshou]] records that in the third year of the reign of [the Houweng Emperor]{.name data-type="being/npc"} a Prince of the province began the Hall of Nine Bells and called the corvée of Jenshou to raise it. The dikes of Jenshou were not mended in two of those years. The hall was dedicated in the sixth year with nine bells hung in it, and in the seventh year it rained for nineteen days, [[place-tabletbank|the Tablet Bank]] opened, and two thousand six hundred and ten people of the district were not found at the count. The Prince's court gave the magistrate of Jenshou _Rwising_, and the next year the Prince sent nine thousand measures of grain from the provincial granaries to the district. The annal enters the hall to nobody's credit.
 
-The present famine belongs to the first years of the young Emperor's reign, the years of the drought and of Wongsen's rice ([[lore-southfamine|The Famine in the South]]). The records give those years no number.
+The present famine belongs to the first years of the young Emperor's reign, the years of the drought and of Wongsen's rice ([[lore-southfamine|The Famine in the South]]). Those years run from 637 AF.
 
 ## Hooks {#hooks}
 

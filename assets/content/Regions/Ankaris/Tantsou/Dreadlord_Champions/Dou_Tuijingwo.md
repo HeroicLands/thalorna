@@ -43,7 +43,7 @@ Dou Tuijingwo, "the Iron-Gold Warrior", is one of the four human champions of th
 
 Dou Tuijingwo was the Emperor's own champion and was never beaten. He led the longest campaign beyond the Wall. His given name is a granted name, the honor the empire confers for outstanding service, set after his family name Dou.
 
-He is among the champions who replaced the fallen Elder lords of the council, and commands a Host, which the garrisons name by its commander: the host of Dou Tuijingwo.
+He went north and fell in 269 AF, and the court read the loss as heaven's review of the [Jenyan]{.name data-type="affiliation/lineage"}, and the Mandate passed from that house ([[lore-hstrytantsou#dynasties|The History of Tantsou]]). He is among the champions who replaced the fallen Elder lords of the council, and commands a Host, which the garrisons name by its commander: the host of Dou Tuijingwo.
 
 :::secret {title="What binds the champion"}
 The shard of Hagau, the court's term for the black artifact, is set in a ring. He serves [[being-nalduvorkas|Nalduvorkas]], whom the court of Tantsou calls Ha Chen, because there is no choice. Removing the shard ends his command, and the Host answers to him no more.
@@ -77,7 +77,7 @@ The shard. A hand that removes it from his ring ends his command over the Host.
 ### Affiliations and Companions
 
 :::secret {title="Allegiance"}
-He serves the Sovereign, [[being-nalduvorkas|Nalduvorkas]]. The Dreadlords are ancient, sentient and rivals. The three other human champions share the fall: [[being-kwodaurauzho|Kwo Daurauzho]], [[being-leiweiyanleng|Lei Weiyanleng]] and [[being-shouzhiwengmei|Shou Zhiwengmei]].
+He serves the Sovereign, [[being-nalduvorkas|Nalduvorkas]]. The Dreadlords are ancient, sentient and rivals. The three other human champions share his fate, each at the end of another dynasty: [[being-kwodaurauzho|Kwo Daurauzho]], [[being-leiweiyanleng|Lei Weiyanleng]] and [[being-shouzhiwengmei|Shou Zhiwengmei]].
 :::
 
 ## Plot Hooks

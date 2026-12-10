@@ -3,7 +3,7 @@ shortcode: hstryjenchai
 name: {full: The History of Jenchai, en: [History of Jenchai]}
 type: lore
 subType: history
-description: "A Game Master's reading history of the Nine Mountains from the Secession to 640 AF: the thousand-year stalemate with Tantsou, the balance of the great lords, Hojujai Henwo's sixteen years as Teng Ja, and the war and the abdication that left the office empty."
+description: "A Game Master's reading history of the Nine Mountains from the Secession to 640 AF: the stalemate of nine centuries with Tantsou, the balance of the great lords, Hojujai Henwo's sixteen years as Teng Ja, and the war and the abdication that left the office empty."
 tags: [history, jenchai]
 data:
   culture: jenchaiclt
@@ -67,7 +67,7 @@ The Nine Mountains keep their history in two registers. One is the unbroken line
 
 ## The Secession
 
-Over a thousand years ago the island province broke away from the [[affiliation-tantsouempr|Empire of Tantsou]] in a bloody war, led by the imperial governor from whom the Emperors of the Nine claim unbroken descent ([[lore-jenchaiscs|The Secession of Jenchai]]). No imperial expedition has reasserted sovereignty over the archipelago since. The mainland calls the realm _Chaiwong_ and treats it as a renegade province, and the islanders hold that heaven withdrew its [[lore-mandatehvn|Mandate of Heaven]] from the mainland and gave it to the Nine Mountains. The proof they offer is the line itself: where Tantsou's has been broken by conquest and civil war, theirs stands.
+Some nine centuries ago the island province broke away from the [[affiliation-tantsouempr|Empire of Tantsou]] in a bloody war, led by the imperial governor from whom the Emperors of the Nine claim unbroken descent ([[lore-jenchaiscs|The Secession of Jenchai]]). No imperial expedition has reasserted sovereignty over the archipelago since. The mainland calls the realm _Chaiwong_ and treats it as a renegade province, and the islanders hold that heaven withdrew its [[lore-mandatehvn|Mandate of Heaven]] from the mainland and gave it to the Nine Mountains. The proof they offer is the line itself: where Tantsou's has been broken by conquest and civil war, theirs stands.
 
 **What it left.** An eastern frontier that has been a stalemate of raid and counter-raid ever since, a navy the mainland has never matched, and an Emperor whose claim to the whole Mandate is the one the lords cannot make for themselves.
 

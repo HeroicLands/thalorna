@@ -85,7 +85,7 @@ Format
 : "Year X of the [Emperor's Name] Emperor of the [Dynasty Name] Dynasty"
 
 Example
-: **"Year 5 of the Zhwozho Emperor of the Tanzho Dynasty"** (Tanzho Zhwozho Chi Nye)
+: **"Year 5 of the Zhwozho Emperor of the [Sileng]{.name data-type="affiliation/lineage"} Dynasty"** (Sileng Zhwozho Chi Nye)
 
 **Era-Based:** Each emperor's reign constitutes a separate administrative era. When a new emperor receives the [[lore-mandatehvn|Mandate of Heaven]], a new era begins and the year count resets. Documents of the old era stay valid and must be cross-referenced to the new one, and every succession sets whole bureaus of scholars to that work for years.
 
@@ -107,7 +107,7 @@ The dynastic record is a separate instrument, and it does not reach anything lik
 
 The Tanchei explain the gap as a matter of jurisdiction, by the doctrine of [celestial custody]{.name data-type="lore/theology"}. The mortal Bureau of Records was not staffed at the Convergence. The Mandate was issued first, and the administration beneath it was assembled over the cycles that followed; until it existed there was no office on the mortal plane to hold a copy, and the filings of the earliest dynasties went where every spirit document goes at the New Year Purification—upward, into the celestial archive, and onto the [Dau Choulei]{.name data-type="lore/theology"}, the Master Registry of all classified things that [[affiliation-weizhuo|Weizhwo]], the Jade Sovereign, keeps. An entry in celestial custody is an entry. The doctrine of the Mandate already holds that a filing is valid whether or not the reviewing bureau has processed it, and the celestial administration is not known for speed. A record the mortal plane cannot produce is therefore a record the mortal plane was never issued: an administrative condition, the Tanchei say, and no hole in the past.
 
-This is taught, it is believed, and it also does precisely the work the empire needs done. The legitimacy of the Son of Heaven rests on an unbroken appointment reaching back to the founding of time, and the archive can vouch for the last thirty-two centuries of it. The Tanchei who hold the forbidden texts are the only people in the empire positioned to notice the difference, and the caste's settled practice—as with the Elder Races and the classification system—is to leave it where it lies. A scholar who raised it would not be contradicting doctrine. He would be filing a question with a bureau that has no form for it.
+This is taught, it is believed, and it also does precisely the work the empire needs done. The legitimacy of the Son of Heaven rests on an unbroken appointment reaching back to the founding of time, and the archive can vouch for the last thirty-one centuries of it. The Tanchei who hold the forbidden texts are the only people in the empire positioned to notice the difference, and the caste's settled practice—as with the Elder Races and the classification system—is to leave it where it lies. A scholar who raised it would not be contradicting doctrine. He would be filing a question with a bureau that has no form for it.
 
 ## Celestial Generations
 

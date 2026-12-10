@@ -4,7 +4,18 @@ name: {full: Mandate of Heaven}
 type: lore
 subType: theology
 description: "The Mandate of Heaven—the appointment by which the Tantsou imperial line administers the mortal world, held on condition and open to review, and the turning view of history it teaches."
-data: {packFolder: celestialorder, culture: tantsouclt}
+data:
+  packFolder: celestialorder
+  culture: tantsouclt
+  events:
+    - kind: catastrophe
+      depth: region
+      when: 639
+      summary: >-
+        In the third year of the young Emperor's reign a river bursts its dikes, and the court's first question is not how many have drowned but whose filing has lapsed.
+      standing: single-source
+      where: {locus: [place-tantsouregin]}
+      who: [{ref: affiliation-tantsouempr, role: victim}]
 ---
 
 When the river burst its dikes in the third year of the present reign, the court's first question was not how many had drowned but whose filing had lapsed. The Mandate of Heaven (_Tengwo_) is the doctrine on which the [[affiliation-tantsouempr|Empire of Tantsou]] rests: the appointment of the imperial line to administer the mortal plane, issued by the celestial bureaucracy and open to review. It is an appointment, not a blessing, a covenant or a promise, and an appointment can be withdrawn.

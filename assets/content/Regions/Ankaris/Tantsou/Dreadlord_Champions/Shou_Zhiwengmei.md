@@ -53,7 +53,7 @@ Shou Zhiwengmei was the greatest seer-champion of her generation. Her power as a
 **What passed to the Sovereign.** Everything she knew of prophecy passed to [[being-nalduvorkas|Nalduvorkas]]: the White Prophecy, a possible future in which the artifacts are sealed back together and the Sovereign's sway ends; most of the court of Tantsou's own prophecies; everything then known of the steps toward the White Prophecy; and how to prevent it.
 :::
 
-She is among the champions who replaced the fallen Elder lords of the council, and commands a Host, which the garrisons name by its commander: the host of Shou Zhiwengmei.
+She went north and fell in 167 BF, and the court read the loss as heaven's review of the [Leiyou]{.name data-type="affiliation/lineage"}, and the Mandate passed from that house ([[lore-hstrytantsou#dynasties|The History of Tantsou]]). She is among the champions who replaced the fallen Elder lords of the council, and commands a Host, which the garrisons name by its commander: the host of Shou Zhiwengmei.
 
 :::secret {title="What binds the champion"}
 The shard of Hagau, the court's term for the black artifact, is set in a hairpin. She serves [[being-nalduvorkas|Nalduvorkas]], whom the court of Tantsou calls Ha Chen, because there is no choice. Removing the shard ends her command, and the Host answers to her no more.
@@ -89,7 +89,7 @@ The shard. A hand that removes it from her hairpin ends her command over the Hos
 ### Affiliations and Companions
 
 :::secret {title="Allegiance"}
-She serves the Sovereign, [[being-nalduvorkas|Nalduvorkas]]. The Dreadlords are ancient, sentient and rivals. The three other human champions share the fall: [[being-doutuijingwo|Dou Tuijingwo]], [[being-kwodaurauzho|Kwo Daurauzho]] and [[being-leiweiyanleng|Lei Weiyanleng]].
+She serves the Sovereign, [[being-nalduvorkas|Nalduvorkas]]. The Dreadlords are ancient, sentient and rivals. The three other human champions share her fate, each at the end of another dynasty: [[being-doutuijingwo|Dou Tuijingwo]], [[being-kwodaurauzho|Kwo Daurauzho]] and [[being-leiweiyanleng|Lei Weiyanleng]].
 :::
 
 ## Plot Hooks

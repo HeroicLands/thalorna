@@ -13,14 +13,14 @@ data:
       depth: world
       sources: [lore-clndrstrlgy, affiliation-tantsouempr, lore-khazarturn]
       summary: >-
-        The oldest imperial dynasty the Bureau of Records can date from documents in its own custody begins. It is the earliest point at which any human institution can produce a ruler, a house and a year together, and the line runs from here through more than a dozen dynasties to the present.
+        The oldest imperial dynasty the Bureau of Records can date from documents in its own custody begins. It is the earliest point at which any human institution can produce a ruler, a house and a year together, and the line runs from here through fourteen dynasties to the present.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
       accounts:
         - by: affiliation-tantsouempr
           says: >-
-            The archive can vouch for the last thirty-two centuries of an appointment reaching back to the founding of time.
+            The archive can vouch for the last thirty-one centuries of an appointment reaching back to the founding of time.
           agrees: full
         - by: lore-celestlrdr
           says: >-
@@ -34,7 +34,7 @@ data:
         - whether anything can be established about the interval the mortal archive does not cover
 ---
 
-The Opening of the Tantsou Record came around 2500 BF, when a clerk of the [Bureau of Records]{.name data-type="affiliation/governmental"} entered a dynasty, an emperor and a year in a register that the [[affiliation-tantsouempr|Empire of Tantsou]] still keeps, and that entry is the oldest point at which any human institution can produce all three together. Every dynasty since runs from it, more than a dozen of them, and the archive that holds the entry is the oldest human archive anyone can still read.
+The Opening of the Tantsou Record came around 2500 BF, when a clerk of the [Bureau of Records]{.name data-type="affiliation/governmental"} entered a dynasty, an emperor and a year in a register that the [[affiliation-tantsouempr|Empire of Tantsou]] still keeps, and that entry is the oldest point at which any human institution can produce all three together. Every dynasty since runs from it, fourteen with the one on whose reign it opens, and the archive that holds the entry is the oldest human archive anyone can still read.
 
 The empire keeps two beginnings and treats them as one. The [[lore-celestlrdr|Celestial Order]] teaches that the first emperor was appointed at [[lore-greatcnvrg|the Great Convergence]], the zero of the Celestial Calendar described in [[lore-clndrstrlgy|Calendar and Astrology]], some thirty-seven centuries before the Bureau's first entry. The [[lore-tanchei|Tanchei]] explain the gap as a matter of custody: the mortal Bureau was not yet staffed in those early cycles, so the earliest dynasties' filings went upward into the celestial archive, and a record the mortal plane was never issued is no hole in the past. A provincial scholar who suggests otherwise in writing is not promoted.
 

@@ -5946,12 +5946,15 @@ data:
     - {name: Cell Operator, tongue: translation}
     - {name: Censor of Purity, tongue: translation}
     - {name: Chaiwong, tongue: tanvuri, kind: place, built: [chai, wong]}
+    - {name: Chaiyan, tongue: tanvuri, kind: body, built: [chai, yan]}
     - {name: Chaizho, tongue: tanvuri, built: [chai, zho]}
     - {name: Charging Boat, tongue: translation}
+    - {name: Chenghen, tongue: tanvuri, kind: body, built: [cheng, hen]}
     - {name: Chengsou, tongue: tanvuri, built: [cheng, sou], gloss: the rising serpent}
     - {name: Chengzho, tongue: tanvuri, kind: given, built: [cheng, zho]}
     - {name: Chwensen, tongue: tanvuri, built: [chwen, sen], gloss: frost gate}
     - {name: Chwenwong, tongue: tanvuri, built: [chwen, wong], gloss: frost sea}
+    - {name: Chwenzhai, tongue: tanvuri, kind: body, built: [chwen, zhai]}
     - {name: Chyau Chai Tui Sen, tongue: tanvuri, kind: given, built: [chyau, chai, tui, sen]}
     - {name: Champion, tongue: translation}
     - {name: Chief, tongue: translation}
@@ -6009,8 +6012,10 @@ data:
     - {name: Genhwen, tongue: tanvuri, built: [gen, hwen]}
     - {name: "Genhwen, The Minister of Entropy", tongue: translation}
     - {name: Governor of Zhowen, tongue: translation}
+    - {name: Gwoleng, tongue: tanvuri, kind: body, built: [gwo, leng]}
     - {name: Gwoshou, tongue: tanvuri, built: [gwo, shou], gloss: tortoise shore}
     - {name: Haimou, tongue: tanvuri, built: [hai, mou]}
+    - {name: Haja, tongue: tanvuri, kind: body, built: [ha, ja]}
     - {name: Halei, tongue: tanvuri, built: [ha, lei]}
     - {name: Ha Lwo Zhau, tongue: tanvuri, built: [ha, lwo, zhau]}
     - {name: Handler, tongue: translation}
@@ -6048,6 +6053,7 @@ data:
     - {name: Jari, tongue: tanvuri, built: [ja, ri]}
     - {name: Jaunou, tongue: tanvuri, kind: place, built: [jau, nou]}
     - {name: Jenshou, tongue: tanvuri, kind: place, built: [jen, shou]}
+    - {name: Jenyan, tongue: tanvuri, kind: body, built: [jen, yan]}
     - {name: Jingdou, tongue: tanvuri, kind: place, built: [jing, dou]}
     - {name: Jingdou Bridge, tongue: translation}
     - {name: Jinwou, tongue: tanvuri, built: [jin, wou], gloss: warm court}
@@ -6064,14 +6070,18 @@ data:
     - {name: Kin by Blood, tongue: translation}
     - {name: Kin by Marriage, tongue: translation}
     - {name: Kwisen, tongue: tanvuri, kind: place, built: [kwi, sen]}
+    - {name: Kwizhen, tongue: tanvuri, kind: body, built: [kwi, zhen]}
     - {name: Kwozheng, tongue: tanvuri, kind: place, built: [kwo, zheng]}
     - {name: Kwozheng Province, tongue: translation}
     - {name: Lanei, tongue: tanvuri, built: [la, nei]}
     - {name: Lay, tongue: translation}
+    - {name: Lazhwo, tongue: tanvuri, kind: body, built: [la, zhwo]}
+    - {name: Leiyou, tongue: tanvuri, kind: body, built: [lei, you]}
     - {name: Lengwo, tongue: tanvuri, built: [leng, wo]}
     - {name: Liberator, tongue: translation}
     - {name: Linou, tongue: tanvuri, built: [li, nou], gloss: silk field}
     - {name: Lwoshou, tongue: tanvuri, built: [lwo, shou], gloss: lotus river}
+    - {name: Lwozhi, tongue: tanvuri, kind: body, built: [lwo, zhi]}
     - {name: Magistrate, tongue: translation}
     - {name: Mainou, tongue: tanvuri, built: [mai, nou], gloss: horse field}
     - {name: Mandate of Heaven, tongue: translation}
@@ -6112,6 +6122,7 @@ data:
     - {name: Priest, tongue: translation}
     - {name: Prince, tongue: translation}
     - {name: Provincial Administrator, tongue: translation}
+    - {name: Rauchai, tongue: tanvuri, kind: body, built: [rau, chai]}
     - {name: Raugwi, tongue: tanvuri, built: [rau, gwi]}
     - {name: "Raugwi, Minister of Storms", tongue: translation}
     - {name: Receiver of Tribute, tongue: translation}
@@ -6119,6 +6130,7 @@ data:
     - {name: Red Dragon, tongue: translation}
     - {name: Registrar, tongue: translation}
     - {name: Registrar of Allocations, tongue: translation}
+    - {name: Rindou, tongue: tanvuri, kind: body, built: [rin, dou]}
     - {name: Rinho Dauweng, tongue: tanvuri, built: [rin, ho, dau, weng]}
     - {name: Rinnou, tongue: tanvuri, kind: place, built: [rin, nou]}
     - {name: Rinzho, tongue: tanvuri, kind: given, built: [rin, zho]}
@@ -6168,6 +6180,7 @@ data:
     - {name: Shopkeeper, tongue: translation}
     - {name: Shouwou, tongue: tanvuri, built: [shou, wou]}
     - {name: Shwonong, tongue: tanvuri, built: [shwo, nong]}
+    - {name: Sileng, tongue: tanvuri, kind: body, built: [si, leng]}
     - {name: Singwou, tongue: tanvuri, built: [sing, wou]}
     - {name: Speaker, tongue: translation}
     - {name: Steward, tongue: translation}
@@ -6207,6 +6220,7 @@ data:
     - {name: Tinmou, tongue: tanvuri, built: [tin, mou]}
     - {name: Tower Ship, tongue: translation}
     - {name: Tribute Barge, tongue: translation}
+    - {name: Tuimai, tongue: tanvuri, kind: body, built: [tui, mai]}
     - {name: Twenmou, tongue: tanvuri, built: [twen, mou]}
     - {name: War Junk, tongue: translation}
     - {name: Wongri, tongue: tanvuri, built: [wong, ri]}

@@ -84,7 +84,7 @@ A Tantsou traveler lodges in an inn of his caste, and the innkeeper reads his ta
 
 ## History {#history}
 
-The Prince of Doulwen rose at the young Emperor's side in the first years of the new reign, the years of the drought in the south ([[lore-tantsouaccsn|The Young Emperor's Accession]]). The records give those years no number. The city's older history is the road's: the order in which the Road Assessors have named things, kept in the Hall's rolls in an unbroken line.
+The Prince of Doulwen rose at the young Emperor's side in the first years of the new reign, the years of the drought in the south ([[lore-tantsouaccsn|The Young Emperor's Accession]]). Those years run from 637 AF. The city's older history is the road's: the order in which the Road Assessors have named things, kept in the Hall's rolls in an unbroken line.
 
 ## Hooks {#hooks}
 

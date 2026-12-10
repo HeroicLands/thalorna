@@ -90,7 +90,7 @@ A Tantsou traveler lodges at an inn of his caste, and the innkeeper reads his ta
 
 ## History {#history}
 
-The marches Kwozheng supplies are the country [[lore-wogenunion|Wogen's Union of the Black Wilds]] struck. Hard winters drove the united tribes south, and Wogen's riders raided the northern districts of the province, striking supply lines and outposts and withdrawing before an imperial army could force a battle. The records give the raids no year. Infighting among the Wohou lords of the north had thinned the frontier garrisons.
+The marches Kwozheng supplies are the country [[lore-wogenunion|Wogen's Union of the Black Wilds]] struck. Hard winters drove the united tribes south, and Wogen's riders raided the northern districts of the province, striking supply lines and outposts and withdrawing before an imperial army could force a battle. The raids began about 635 AF. Infighting among the Wohou lords of the north had thinned the frontier garrisons.
 
 The city's older history is not recorded. The Old Wall stood before the Prince's hall, and the oldest rolls in the muster offices were begun inside it.
 

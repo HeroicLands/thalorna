@@ -97,7 +97,7 @@ Against this ordered cosmos stand the [[lore-infrnlrlms|Infernal Realms]], the z
 
 The political order is the Empire itself. A hereditary Son of Heaven rules from the capital of [[place-zhowen|Zhowen]], on one of the great rivers, through the [[lore-mandatehvn|Mandate of Heaven]], a cosmic appointment, which is a different thing from divine blessing. Beneath him, the Princes (_Zho Zhei_) of the Zhazho hold the four provinces and the armies and balance the throne; the Wandwo sorcerers are the imperial family's owned property and indispensable to its governance; and the Tanchei scholars run the administration. The [[lore-weizhairui|Wei Zhai Rwi]], the court's game of political manipulation, is understood as part of imperial statecraft and not as a corruption of it.
 
-No serious threat has ever reached the Empire from the west. Its worst enemies have come from within, in succession crises, caste revolts and Wandwo conspiracies, or from the east, from Jenchai, the breakaway archipelago whose "rebellious" status has been a thousand-year stalemate of raid and counter-raid.
+No serious threat has ever reached the Empire from the west. Its worst enemies have come from within, in succession crises, caste revolts and Wandwo conspiracies, or from the east, from Jenchai, the breakaway archipelago whose "rebellious" status has been a stalemate of raid and counter-raid nine centuries long.
 
 ## Current Situation {#present}
 

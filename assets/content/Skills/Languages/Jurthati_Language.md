@@ -3,7 +3,7 @@ shortcode: jurthatlng
 name: {full: Jurthati Language}
 type: skill
 subType: language
-description: "The island speech of the Nine Mountains—a daughter of Tantsou hardened by a thousand years of separation, and layered with the most elaborate honorifics in the east."
+description: "The island speech of the Nine Mountains—a daughter of Tantsou hardened by nine centuries of separation, and layered with the most elaborate honorifics in the east."
 tags: []
 data:
   roman: "abcdefghijkmnorstuwyzáéíóúë0123456789()–-"
@@ -7320,7 +7320,7 @@ sohl:
 
 Jurthati is a tongue of the [Tantsou Family]{.name data-type="lore"}. Fluency measures the sophistication of expression in Jurthati, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
-Jurthati is the speech of the [[affiliation-jenchaiempr|Jenchai Empire]]—the great island and the lesser island of the [[place-jenchairgn|Jenchai Region]], east of the mainland, which their inhabitants call **Teyan Jenjai**, the Nine Mountains Above the Clouds of Heaven: the peaks stand above the clouds, and the people who live on them stand above every other people, the western mainland first among them. In speech the name shortens to **Jenjai**, the Nine Mountains, the native reading of the name the court writes _Jenchai_. It descends from the [[skill-tantsoulng|Tantsou]] brought across the strait a thousand years and more ago, and a thousand years of separation, mutual non-recognition and open war have made it a distinct language rather than a dialect. [[affiliation-tantsouempr|Tantsou]] does not concede this, and Tantsou grammarians still describe Jurthati as a provincial corruption; Jurthati scholars return the compliment by describing mainland speech as what happens to a language administered by clerks.
+Jurthati is the speech of the [[affiliation-jenchaiempr|Jenchai Empire]]—the great island and the lesser island of the [[place-jenchairgn|Jenchai Region]], east of the mainland, which their inhabitants call **Teyan Jenjai**, the Nine Mountains Above the Clouds of Heaven: the peaks stand above the clouds, and the people who live on them stand above every other people, the western mainland first among them. In speech the name shortens to **Jenjai**, the Nine Mountains, the native reading of the name the court writes _Jenchai_. It descends from the [[skill-tantsoulng|Tantsou]] brought across the strait a thousand years and more ago, and nine centuries of separation, mutual non-recognition and open war have made it a distinct language rather than a dialect. [[affiliation-tantsouempr|Tantsou]] does not concede this, and Tantsou grammarians still describe Jurthati as a provincial corruption; Jurthati scholars return the compliment by describing mainland speech as what happens to a language administered by clerks.
 
 The [[skill-jurthatlng#lexicon|Jurthati Lexicon]] gives the words in their native reading beside their Tantsou roots, the endings of the honorific grid, and the rules a house or a granted name is built by.
 
@@ -7425,7 +7425,7 @@ Great Lords' houses take their names from features of their mountains—a peak, 
 
 ## Jurthati Lexicon {#lexicon}
 
-The islands of Jenchai speak the mainland's words with the music taken out. Where a Tantsou minister sings _teng_ for heaven, rising through the syllable and closing on _-ng_, a Jurthati fisherman says _te_ on a level voice, the nasal gone. A thousand years of separation have made Jurthati a language of open syllables and even beats: every word closes on a vowel or on _n_, two consonants meet inside a word only where an _n_ stands first, and the verb at the close of a sentence carries the speaker's whole relation to the listener and the subject.
+The islands of Jenchai speak the mainland's words with the music taken out. Where a Tantsou minister sings _teng_ for heaven, rising through the syllable and closing on _-ng_, a Jurthati fisherman says _te_ on a level voice, the nasal gone. Nine centuries of separation have made Jurthati a language of open syllables and even beats: every word closes on a vowel or on _n_, two consonants meet inside a word only where an _n_ stands first, and the verb at the close of a sentence carries the speaker's whole relation to the listener and the subject.
 
 This page is the word-hoard of the island tongue. It gives the inherited stock beside its [[skill-tantsoulng#lexicon|Tantsou]] roots, the island words beside it, the endings of the honorific grid, the rules a new word or name is built by, and the register of every name the setting gives in Jenchai.
 

@@ -134,9 +134,9 @@ The Prince of Kwozheng and the Prince of [[affiliation-mwonouprv|Mwonou Province
 
 ## History {#history}
 
-The records give the province's past no year. The quarrel with Mwonou goes back to an old marriage between the two Princes' houses and an heir who died.
+The records of the province's older past date by reigns and give no year. The quarrel with Mwonou goes back to an old marriage between the two Princes' houses and an heir who died.
 
-For generations the garrisons of the marches kept the tribes of the Black Wilds divided, with gifts to one chief and raids against another. Then infighting among the [[lore-wohou|Wohou]] lords of the north thinned the frontier garrisons while the court looked to its own intrigues, and Wogen Henzhwo bound the tribes to him one at a time. By the time a Prince's report reached the capital, the border was porous and the tribes answered to one man. A run of hard winters and failing grazing drove them south against the marches.
+For generations the garrisons of the marches kept the tribes of the Black Wilds divided, with gifts to one chief and raids against another. Then infighting among the [[lore-wohou|Wohou]] lords of the north thinned the frontier garrisons while the court looked to its own intrigues, and Wogen Henzhwo bound the tribes to him one at a time, until by about 633 AF they answered to him. By the time a Prince's report reached the capital, the border was porous and the tribes held to one man. From about 635 AF a run of hard winters and failing grazing drove them south against the marches.
 
 The marches sing of the Grukar. [[lore-unnumberedtwr|The Song of the Unnumbered Tower]] is the soldiers' song of a year at the tower between the third and the fifth that has no number: on a night in the Month of the Moon the Grukar came over the ditch, the report called it a raid of no account, and in the Month of Frost a clerk came up the road from the garrison command and wrote the three dead down right.
 

@@ -3,7 +3,7 @@ shortcode: jenchaiscs
 name: {full: The Secession of Jenchai, en: [The Breaking Away]}
 type: lore
 subType: history
-description: "Over a thousand years ago the island province of Jenchai broke away from the Empire of Tantsou in a bloody war of secession, and no imperial expedition has ever reasserted sovereignty over the archipelago."
+description: "Some nine centuries ago the island province of Jenchai broke away from the Empire of Tantsou in a bloody war of secession, and no imperial expedition has ever reasserted sovereignty over the archipelago."
 tags: [history, spine]
 data:
   packFolder: settinglore
@@ -25,7 +25,7 @@ data:
         reach:
           - place: place-tantsouregin
             how: >-
-              the eastern frontier has been a thousand-year stalemate of raid and counter-raid, and the empire's real threats have come from here or from inside rather than from the west
+              the eastern frontier has been a stalemate of raid and counter-raid nine centuries long, and the empire's real threats have come from here or from inside rather than from the west
             knowledge: named
       who:
         - {ref: affiliation-jenchaiempr, role: actor}
@@ -53,7 +53,7 @@ data:
 province. Around 280 BF it broke away in a bloody war of secession led by the imperial governor, from whom its emperors claim unbroken descent, and it has since developed a fiercely independent
 culture.
 
-The two sides have not agreed on a single word of it in a thousand years. The empire still refers to
+The two sides have not agreed on a single word of it in nine centuries. The empire still refers to
 Jenchai by a dismissive name, _Chaiwong_ (Kingdom of Mountains and Seas), has never formally recognized its sovereignty, and considers it a
 renegade province; the practical reality is a sovereign kingdom that raids the imperial coast and has
 never been retaken.

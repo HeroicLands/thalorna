@@ -36,7 +36,7 @@ The lesser island and its red mountain, [[place-rinjai|Rinjai]], stand at the mo
 
 ## The Wrecked Fleets {#the-wrecked-fleets}
 
-The [[affiliation-tantsouempr|Empire of Tantsou]] has sent invasion fleets across the strait for a thousand years, and the strait has wrecked every one. The fleets sailed in the best season with the best hulls the empire could build, and the storms and the currents broke them before they landed, or scattered them onto the islands' rocks. The islanders count the loss as heaven's own answer to the empire's claim. The empire counts it as a misfortune of the water and has never abandoned the claim.
+The [[affiliation-tantsouempr|Empire of Tantsou]] has sent invasion fleets across the strait for nine centuries, and the strait has wrecked every one. The fleets sailed in the best season with the best hulls the empire could build, and the storms and the currents broke them before they landed, or scattered them onto the islands' rocks. The islanders count the loss as heaven's own answer to the empire's claim. The empire counts it as a misfortune of the water and has never abandoned the claim.
 
 ## A Watched Crossing {#watched}
 

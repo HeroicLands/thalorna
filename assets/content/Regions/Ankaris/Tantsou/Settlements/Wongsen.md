@@ -88,7 +88,7 @@ A Tantsou traveler lodges in an inn of his caste, and the innkeeper reads his ta
 
 ## History {#history}
 
-The records give the city's past no year. The tributary kingdoms of the southern coast are older than the empire's seal, and the western mole was raised by their labor. Since the drought of the young Emperor's first years ([[lore-southfamine|The Famine in the South]]), the rain the Prince's Wandwo call has kept the delta green, and the dry provinces have come to the Stilt Granaries for rice.
+The records of the city's older past date by reigns and give no year. The tributary kingdoms of the southern coast are older than the empire's seal, and the western mole was raised by their labor. Since the drought of the young Emperor's first years, from 637 AF ([[lore-southfamine|The Famine in the South]]), the rain the Prince's Wandwo call has kept the delta green, and the dry provinces have come to the Stilt Granaries for rice.
 
 ## Hooks {#hooks}
 

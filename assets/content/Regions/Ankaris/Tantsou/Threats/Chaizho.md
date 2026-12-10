@@ -4,7 +4,18 @@ name: {full: Chaizho}
 type: lore
 subType: bestiary
 description: "Reptilian pack-hunters, taller than a man and nearly proof against ordinary steel, loosed from the deep earth by the great earthquake in the empire's northwest."
-data: {packFolder: threats, culture: tantsouclt}
+data:
+  packFolder: threats
+  culture: tantsouclt
+  events:
+    - kind: catastrophe
+      depth: region
+      when: 638
+      summary: >-
+        The great earthquake the northwest calls the Kwojen Touhwen brings down Khazari holds in the cliff faces and tears up wide stretches of Senalian forest by the roots, and the Chaizho come up out of the new fissures in its wake.
+      standing: single-source
+      where: {locus: [place-sarvrumak, place-kalpisto, place-orvakkasto]}
+      who: [{ref: lore-flkkhazar, role: victim}, {ref: lore-flksenali, role: victim}]
 ---
 
 A Senalian scout who saw the first pack says the ground had not stopped moving when they came up out of it: tall as a man at the shoulder, gray-green and fast, five of them running in a line along a fresh fault as if they had been born knowing the ground. The Chaizho ("mountain dragon") are the predators the great earthquake loosed on the remote northwest of the [[affiliation-tantsouempr|Empire of Tantsou]], the country the [[lore-flksenali|Senali]] hold in their old forests and the [[lore-flkkhazar|Khazari]] in their mountain strongholds, and they are the one threat in the empire's reckoning that nobody filed a petition against, because nobody knew they existed.
@@ -17,7 +28,7 @@ Their hide is the problem. It is thick, scaled and layered over plates of bone, 
 
 ## The Earthshatter
 
-The earthquake the northwest calls the [Kwojen Touhwen]{.name data-type="lore/history"} ("Millennial Earthshatter") brought down Khazari holds in the cliff faces and tore up wide stretches of Senalian forest by the roots. The Chaizho came up out of the new fissures in its wake, as if the tremors had woken them from somewhere deep in the earth. Where they lived before, and whether more remain below, nobody knows.
+In 638 AF the earthquake the northwest calls the [Kwojen Touhwen]{.name data-type="lore/history"} ("Millennial Earthshatter") brought down Khazari holds in the cliff faces and tore up wide stretches of Senalian forest by the roots. The Chaizho came up out of the new fissures in its wake, as if the tremors had woken them from somewhere deep in the earth. Where they lived before, and whether more remain below, nobody knows.
 
 ## The Line in the Northwest
 

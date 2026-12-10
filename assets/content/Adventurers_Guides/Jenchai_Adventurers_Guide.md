@@ -8,7 +8,7 @@ tags: []
 data: {packFolder: adventurersguides, culture: jenchaiclt}
 ---
 
-The islanders hold that heaven withdrew the [[lore-mandatehvn|Celestial Mandate]] from the mainland and gave it to their own Emperor, whose line has not broken, and they point to the mainland's dynasties, broken by conquest and civil war, as the proof. The mainland calls this a rebel province's boast, and the two have fought a low war across the strait since the province seceded a thousand years ago.
+The islanders hold that heaven withdrew the [[lore-mandatehvn|Celestial Mandate]] from the mainland and gave it to their own Emperor, whose line has not broken, and they point to the mainland's dynasties, broken by conquest and civil war, as the proof. The mainland calls this a rebel province's boast, and the two have fought a low war across the strait since the province seceded some nine centuries ago.
 
 > The ship comes into the bay of [[place-yujai|Yujai]] on the turn of the tide, and the whole shore is a stage. Quays run the length of the northern side, and the water between them is thick with hulls: coasters riding low with salt, a lacquer-laden [[doc-vesseljunks|junk]] from the strait, a foreign ship at anchor with its flag run down. The air smells of tar, wet rope and drying fish. Carters shout at the foot of the customs hall. Porters trot up the planks with bales on their backs and trot down empty. Above it all a spur of the mountain carries a long hall with a roof the color of old pewter, and every window in it looks at the water.
 >

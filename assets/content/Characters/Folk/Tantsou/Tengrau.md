@@ -438,5 +438,5 @@ He is new to the throne, and he sees the empire only through his attendants, his
 ## Plot Hooks
 
 1. **The whisper.** A petitioner wants a question put to the Emperor in exactly the words he wrote, and the Speaker is the only one who carries it. A party is asked to learn what was whispered and what came back.
-2. **The first audit.** At the Festival of Harmonious Lei the Emperor performs the year's audit of the empire's Lei, the first of his reign. Each Prince wants his province's accounts entered well, and the Tanchei who verify heaven's accounts are courted by all four.
+2. **The audit.** At the Festival of Harmonious Lei the Emperor performs the year's audit of the empire's Lei, and the famine years have left the accounts of [[being-hozhomwnou|Hozho]]'s province short. Each Prince wants his province's accounts entered well, and the Tanchei who verify heaven's accounts are courted by all four.
 3. **The pressed decree.** A Prince presses the young Emperor for a decree before the other three hear of it, and an attendant who crosses back to the shore is the only way to learn what was asked.

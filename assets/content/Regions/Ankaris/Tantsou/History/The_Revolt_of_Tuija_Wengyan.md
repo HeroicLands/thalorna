@@ -3,14 +3,14 @@ shortcode: tuijarevolt
 name: {full: The Revolt of Tuija Wengyan}
 type: lore
 subType: history
-description: "The Wohou general Tuija Wengyan won a battle against a direct imperial order, was stripped of his rank and exiled while the registry gave his victory to another, and rose in revolt; the records give it no year."
+description: "The Wohou general Tuija Wengyan won a battle against a direct imperial order, was stripped of his rank and exiled while the registry gave his victory to another, and rose in revolt, in 634 and 635 AF."
 tags: [history, tantsou]
 data:
   culture: tantsouclt
   packFolder: tantsou
   events:
     - id: victory
-      when: unknown
+      when: 634
       kind: battle
       depth: region
       sources: [being-tuijawengyan, lore-tantsouclt]
@@ -19,7 +19,7 @@ data:
       standing: single-source
       who: [{ref: being-tuijawengyan, role: actor}, {ref: affiliation-tantsouempr, role: actor}]
     - id: revolt
-      when: unknown
+      when: 635
       kind: revolt
       depth: region
       sources: [being-tuijawengyan, affiliation-tantsouempr]
@@ -31,7 +31,7 @@ data:
       who: [{ref: being-tuijawengyan, role: actor}, {ref: affiliation-tantsouempr, role: victim}]
 ---
 
-The Revolt of Tuija Wengyan is the rising of a condemned general of the [[affiliation-tantsouempr|Empire of Tantsou]] against the throne he served. The records give it no year.
+The Revolt of Tuija Wengyan is the rising of a condemned general of the [[affiliation-tantsouempr|Empire of Tantsou]] against the throne he served. The battle was fought in 634 AF, under the Retired Emperor, and the revolt began the year after.
 
 [[being-tuijawengyan|Tuija Wengyan]], granted the name Iron Spear Piercing the Clouds for his service, was one of the most respected generals of the [[lore-wohou|Wohou]]. On a critical campaign he received a direct imperial order to hold his position, judged it a mistake, attacked and won. A battle won by defying an order is proof the order was wrong, and an imperial order cannot be wrong without the [[lore-mandatehvn|Mandate of Heaven]] behind it being questioned. The court stripped him of his rank and exiled him, and the registry recorded the victory under another commander's name.
 

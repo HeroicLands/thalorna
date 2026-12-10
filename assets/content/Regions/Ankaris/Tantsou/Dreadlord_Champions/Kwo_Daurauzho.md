@@ -43,7 +43,7 @@ Kwo Daurauzho, "the Great Thunder-Dragon", is one of the four human champions of
 
 Kwo Daurauzho was the foremost general of his age. His given name is a granted name, the honor the empire confers for outstanding service, set after his family name Kwo, and it is still sung.
 
-He is among the champions who replaced the fallen Elder lords of the council, and commands a Host, which the garrisons name by its commander: the host of Kwo Daurauzho.
+He went north and fell in 1477 BF, and the court read the loss as heaven's review of the [Gwoleng]{.name data-type="affiliation/lineage"}, and the Mandate passed from that house ([[lore-hstrytantsou#dynasties|The History of Tantsou]]). He is among the champions who replaced the fallen Elder lords of the council, and commands a Host, which the garrisons name by its commander: the host of Kwo Daurauzho.
 
 :::secret {title="What binds the champion"}
 The shard of Hagau, the court's term for the black artifact, is set in a headband. He serves [[being-nalduvorkas|Nalduvorkas]], whom the court of Tantsou calls Ha Chen, because there is no choice. Removing the shard ends his command, and the Host answers to him no more.
@@ -77,7 +77,7 @@ The shard. A hand that removes it from his headband ends his command over the Ho
 ### Affiliations and Companions
 
 :::secret {title="Allegiance"}
-He serves the Sovereign, [[being-nalduvorkas|Nalduvorkas]]. The Dreadlords are ancient, sentient and rivals. The three other human champions share the fall: [[being-doutuijingwo|Dou Tuijingwo]], [[being-leiweiyanleng|Lei Weiyanleng]] and [[being-shouzhiwengmei|Shou Zhiwengmei]].
+He serves the Sovereign, [[being-nalduvorkas|Nalduvorkas]]. The Dreadlords are ancient, sentient and rivals. The three other human champions share his fate, each at the end of another dynasty: [[being-doutuijingwo|Dou Tuijingwo]], [[being-leiweiyanleng|Lei Weiyanleng]] and [[being-shouzhiwengmei|Shou Zhiwengmei]].
 :::
 
 ## Plot Hooks

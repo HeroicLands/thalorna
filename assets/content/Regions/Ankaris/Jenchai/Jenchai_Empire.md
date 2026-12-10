@@ -95,9 +95,9 @@ sohl: {system: {commonSkills: [jurthatlng]}}
 # terran_analog: Japan (island feudalism, honor culture, breakaway from a larger power)
 ---
 
-Jenchai is a feudal, warrior-aristocratic realm of eight great lords and a sacred Emperor who reigns and does not rule: the Emperor holds the Nine Mountains by heaven's grant, and the Dauzhwo govern them. Its mountainous volcanic islands lie east of the [[affiliation-tantsouempr|Empire of Tantsou]], off its south-eastern coast and separated from the mainland by a treacherous strait. The islanders call their land Teyan Jenjai, the Nine Mountains Above the Clouds of Heaven, and hold themselves above every other people, the western mainland first among them; in daily speech the name shortens to Jenjai. The Nine Mountains stand on two islands: a great island carrying eight of them, and a lesser island carrying the ninth. Once a province of the empire, Jenchai broke away over a thousand years ago in a bloody war of secession and has since developed its own fiercely independent culture. The empire still refers to Jenchai by the dismissive name Chaiwong, "Kingdom of Mountains and Seas", and has never formally recognized its sovereignty, considering it a renegade province in open rebellion.
+Jenchai is a feudal, warrior-aristocratic realm of eight great lords and a sacred Emperor who reigns and does not rule: the Emperor holds the Nine Mountains by heaven's grant, and the Dauzhwo govern them. Its mountainous volcanic islands lie east of the [[affiliation-tantsouempr|Empire of Tantsou]], off its south-eastern coast and separated from the mainland by a treacherous strait. The islanders call their land Teyan Jenjai, the Nine Mountains Above the Clouds of Heaven, and hold themselves above every other people, the western mainland first among them; in daily speech the name shortens to Jenjai. The Nine Mountains stand on two islands: a great island carrying eight of them, and a lesser island carrying the ninth. Once a province of the empire, Jenchai broke away some nine centuries ago in a bloody war of secession and has since developed its own fiercely independent culture. The empire still refers to Jenchai by the dismissive name Chaiwong, "Kingdom of Mountains and Seas", and has never formally recognized its sovereignty, considering it a renegade province in open rebellion.
 
-Jenchai's culture is shaped by its Tantsou origins—the caste structures, the written script, the religious calendar, and the broad outlines of the [[lore-celestlrdr|Celestial Order]] all echo the mainland. But a millennium of separation has reshaped these shared roots, and the islanders hold their version to be the purer one.
+Jenchai's culture is shaped by its Tantsou origins—the caste structures, the written script, the religious calendar, and the broad outlines of the [[lore-celestlrdr|Celestial Order]] all echo the mainland. But nine centuries of separation have reshaped these shared roots, and the islanders hold their version to be the purer one.
 
 ## The Emperor of Ten Thousand Dawns
 
@@ -183,7 +183,7 @@ This belief fuels both their pride and their aggression. Jenchai's superior navy
 
 ## Divergence from Tantsou
 
-A thousand years of separation have produced meaningful cultural differences:
+Nine centuries of separation have produced meaningful cultural differences:
 
 **Caste system:** Jenchai inherited Tantsou's caste structure but has bent it around its feudal reality. The warrior lords dominate completely—there is no equivalent of the Tantsou balance between Zhazho, Wandwo, and Wohou. Magic-users have no caste of their own: in Jenchai a sorcerer is simply another retainer, ranked among the Wohou and bound to his lord, not a separate pillar of power.
 

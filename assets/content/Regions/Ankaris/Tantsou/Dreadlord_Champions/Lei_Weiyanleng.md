@@ -43,7 +43,7 @@ Lei Weiyanleng, "the Bright Jade Cloud", is one of the four human champions of t
 
 Lei Weiyanleng was a warrior-sage without equal in healing or in the sword. Her given name is a granted name, the honor the empire confers for outstanding service, set after her family name Lei.
 
-She is among the champions who replaced the fallen Elder lords of the council, and commands a Host, which the garrisons name by its commander: the host of Lei Weiyanleng.
+She went north and fell in 992 BF, and the court read the loss as heaven's review of the [Lwozhi]{.name data-type="affiliation/lineage"}, and the Mandate passed from that house ([[lore-hstrytantsou#dynasties|The History of Tantsou]]). She is among the champions who replaced the fallen Elder lords of the council, and commands a Host, which the garrisons name by its commander: the host of Lei Weiyanleng.
 
 :::secret {title="What binds the champion"}
 The shard of Hagau, the court's term for the black artifact, is set in a bracelet. She serves [[being-nalduvorkas|Nalduvorkas]], whom the court of Tantsou calls Ha Chen, because there is no choice. Removing the shard ends her command, and the Host answers to her no more.
@@ -77,7 +77,7 @@ The shard. A hand that removes it from her bracelet ends her command over the Ho
 ### Affiliations and Companions
 
 :::secret {title="Allegiance"}
-She serves the Sovereign, [[being-nalduvorkas|Nalduvorkas]]. The Dreadlords are ancient, sentient and rivals. The three other human champions share the fall: [[being-doutuijingwo|Dou Tuijingwo]], [[being-kwodaurauzho|Kwo Daurauzho]] and [[being-shouzhiwengmei|Shou Zhiwengmei]].
+She serves the Sovereign, [[being-nalduvorkas|Nalduvorkas]]. The Dreadlords are ancient, sentient and rivals. The three other human champions share her fate, each at the end of another dynasty: [[being-doutuijingwo|Dou Tuijingwo]], [[being-kwodaurauzho|Kwo Daurauzho]] and [[being-shouzhiwengmei|Shou Zhiwengmei]].
 :::
 
 ## Plot Hooks
