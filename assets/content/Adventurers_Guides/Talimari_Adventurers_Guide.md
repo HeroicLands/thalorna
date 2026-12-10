@@ -20,7 +20,7 @@ The Talimari are a people of the water: many-armed, boneless, with no face and n
 
 A Talimari cannot stay long on dry land, and you cannot stay long in the water, so you meet where both can stand: on wet steps, in a tide pool, at a quay with a water-trough set into it. In most ports that deal with them you need a **reader**, a human who has learned the pattern-speech of one band or a few, and readers are paid well because they are rare. In a fishing village with one band for a neighbor, you are more likely to find a slate at the waterline, a smooth stone scratched with marks the village and the band have shared for generations: numbers, goods, days and the common warnings.
 
-You can learn some of it yourself. The movement-speech, the reduced speech of the arms and body alone, is enough for a bargain or a warning, and every helmsman of a port that hires Talimari pilots learns it, because a pilot swimming ahead of the bow speaks to the helm in no other way. Learn it, and you may one day look hard at a reed-bed at dusk and see the reeds talking.
+You can learn some of it yourself. The movement-speech, the reduced speech of the arms and body alone, is enough for a bargain or a warning, and every helmsman of a port that hires Talimari pilots learns it, because a pilot swimming ahead of the bow speaks to the helm in no other way. A hidden band talks in movement alone, and in a reed-bed at dusk the reeds move against the wind.
 
 Talimari names are patterns, and nobody can say them aloud. On the quays a Talimari who deals with humans gets a trade name in [[skill-valtarlng|Valtari]], the dock-talk of the [[place-vylarianse|Vilérian Sea]], built the way the quays name their own people: Fureleni is from _furelu_, the shore, with a woman's ending. The name Talimari itself is dock-talk, the sea's crew.
 
@@ -30,7 +30,7 @@ What they want from you is metal: knives, hooks, needles, nails and pots. What t
 
 In spring the bands come in to the river mouths, a few to a small one and a hundred to a great one, and lake kin meet ocean kin there for the only time in their year. The gathering is a wedding and a funeral at once. The bands choose who will bear, and the mothers of this spring are honored as the dead before they die, because each brood kills its mother when it hatches. The mothers brood in the nursery shallows for the weeks of the spring flood. The hatchlings stay the year with their fathers and a few elders, the nursery-keepers, and go with their families at the next spring.
 
-The ports that keep faith with their bands keep the nursery season: a harbor master closes the inner water to keels for those weeks, and the ships lie in the roads or come in by the one channel the bands allow. The ports that do not keep it pay for it in cut cables, fouled moorings, holed boats and pilots who will not come. Each band carves the mark of every mother who died of a brood on a **bearing-stone** in the shallows, and a harbor that quarries one for its mole has started a war, whether its builders know it or not.
+The ports that keep faith with their bands keep the nursery season: a harbor master closes the inner water to keels for those weeks, and the ships lie in the roads or come in by the one channel the bands allow. The ports that do not keep it pay for it in cut cables, fouled moorings, holed boats and pilots who will not come. Do not quarry or move a carved stone in the shallows: a band treats it as its own, and a harbor that takes one for its mole has started a war, whether its builders know it or not.
 
 ## Lake, River and Sea
 
@@ -52,7 +52,7 @@ Do not count on seeing them. A quay at night, a reed-bed or a tide flat may hold
 
 Any brood may hatch a few that grow to ten feet, with hooked claws along their arms. Nobody can tell which they will be until they grow, so every band has warriors and every warrior is kin to everyone else. Some serve their bands, some gather in war-bands of their own, some hire out to humans as harbor guards or as raiders, and some bands fear their own warriors more than they fear you.
 
-Sailors also tell of arms as thick as a mast coming over the rail in open water. Those tales are true too, and they are not the Talimari. The giants are a beast kin to them, many times larger, with no speech and no craft, and the bands do not agree what to do about them. Some sailors say certain bands drive them against ships. To a crew that has seen arms come out of the water the two are the same thing, and when a ship is lost a port often clears its river mouth with nets and spears, whoever it catches there.
+Sailors also tell of arms as thick as a mast coming over the rail in open water. Those tales are true too, and they are neither the Talimari nor the eight-armed giant octopus of the deep channels, which keeps to its den and takes small boats. The giants are a ten-armed beast kin to the Talimari, many times larger, ranging the open water, with no speech and no craft, and the bands do not agree what to do about them. Some sailors say certain bands drive them against ships. To a crew that has seen arms come out of the water the two are the same thing, and when a ship is lost a port often clears its river mouth with nets and spears, whoever it catches there.
 
 ## Not of One Mind
 
@@ -62,7 +62,7 @@ No band speaks for another. Most bands treat humans as intruders, and a few have
 
 A mill-dam has been finished on the only river out of a lake, and the lake band above it has one spring to get its brides down to the sea; the miller has hired guards, and the band's warriors have hired nobody. A harbor master who closes his inner water every nursery season has enemies among the merchants who lose forty days of berths, and one of them wants him gone before spring. A port's iron trade has been embargoed, and its pilot band has started choosing which ships come in. A marriage between a lake family and an ocean family must cross three human lords' waters and two hostile bands' grounds, and the bride's band hires the party to see her through.
 
-Elissara's charter, which every guild in the city is being asked to copy this year, says something about the Mouths that its council would rather nobody read closely. A ship went down with all hands off a river mouth, the survivors that reached shore speak of arms in the water, and the port is fitting out boats to clear the nursery. And a fishing village's slate, which has stood at the waterline for longer than anyone remembers, has a new mark on it this morning that nobody in the village knows.
+Elissara's dredge lies idle forty days each spring under a clause of the city's charter, and the merchants who lose those days of berths want the clause read narrowly this year, while an advocate from Delalara is asking every guild for a copy of the charter. A ship went down off a river mouth, the crew of the next ship in speak of arms in the water, and the port is fitting out boats to clear the nursery. And a fishing village's slate, which has stood at the waterline for longer than anyone remembers, has a new mark on it this morning that nobody in the village knows.
 
 ## Where to Read Next
 
@@ -70,4 +70,5 @@ Elissara's charter, which every guild in the city is being asked to copy this ye
 - [[lore-talimariclt|Talimari]] for a band's year, the gathering, the law between bands and the courtesies of the waterline
 - [[place-vylarismths|The Mouths]] for the river mouth below Elissara, a nursery and a gathering ground
 - [[place-aelissium|Elissara]] for the city built on it
+- [[skill-talimarilng|Talimari Pattern-Speech]] for their speech and the welcome of the water
 - [[skill-valtarlng|The Valtari language]] for the dock-talk and its trade names

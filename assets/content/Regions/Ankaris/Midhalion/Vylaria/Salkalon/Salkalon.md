@@ -92,5 +92,8 @@ Geography sets Salkalon's pattern: two great cities and a working coast of fishi
 [[place-mercavia|Delalara]]
 : the provincial capital
 
+[[place-vylarismths|The Mouths]]
+: the river mouth of the Vilaris on this coast, a Talimari nursery
+
 [[scenario-hllsndrfrtrs|The Hulls Under the Fortress]]{.show}
 : a scenario set here

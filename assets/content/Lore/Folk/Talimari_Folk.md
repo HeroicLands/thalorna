@@ -57,7 +57,7 @@ A Talimari has no face in the human sense and no hands. The body is a soft, bone
 
 The Talimari have no voice. They speak with the skin and the body together: color and pattern move across the mantle and the arms, in bands, spots, ripples and flushes, while the arms and the mantle move in time with them. By night and in murky water the skin speaks in a faint light of its own. Full speech uses both, and the movement alone carries a reduced speech, enough for plain messages: come, stop, danger, how many, which way.
 
-Every band speaks a dialect of its own, and no outsider reads one fully. Two bands that meet seldom understand each other in plain matters and misread each other in fine ones, and the misreadings start feuds.
+[[skill-talimarilng|Talimari Pattern-Speech]] describes the language. Every band speaks a dialect of its own, and no outsider reads one fully. Two bands that meet seldom understand each other in plain matters and misread each other in fine ones, and the misreadings start feuds.
 
 Humans who deal with the Talimari meet them in one of three ways:
 
@@ -65,7 +65,7 @@ Humans who deal with the Talimari meet them in one of three ways:
 - **The movement-speech**, which a human can learn and answer with the arms and the body, is enough for a bargain over eels or a warning about a shoal.
 - **A slate** stands at the waterline in many fishing villages, a smooth stone or board where marks are scratched with a shell or a nail. Over generations a village and its band share a stock of marks for numbers, goods, days and the common warnings.
 
-**Hiding and speaking.** The same skin hides them. A Talimari matches its color and pattern to whatever lies behind it, rock, weed, mud, reeds, wet timber or dressed stone, in water and ashore alike, and a band that does not wish to be seen is not seen. A hidden Talimari cannot speak in color, because the color is busy hiding it. It can still speak by movement alone, and that reduced speech is how a hidden band coordinates. A human who has learned the movement-speech and looks hard at a reed-bed at dusk may see the reeds talking.
+**Hiding and speaking.** The same skin hides them. A Talimari matches its color and pattern to whatever lies behind it, rock, weed, mud, reeds, wet timber or dressed stone, in water and ashore alike, and a band that does not wish to be seen is not seen. A hidden Talimari cannot speak in color, because the color is busy hiding it. It can still speak by movement alone, and that reduced speech is how a hidden band coordinates: in a reed-bed at dusk the reeds move against the wind.
 
 **Ink.** A Talimari carries ink. In the water it is a screen, loosed in a cloud to cover a retreat. Ashore it is a way of writing: a Talimari marks hide, shell, wood and stone with it in patterns that last for years. Humans who find these marks take them for stains, mold or the work of weather.
 
@@ -115,7 +115,7 @@ The Talimari keep animals as the land peoples keep the ox, the horse and the dog
 
 ## The Giants {#giants}
 
-Sailors tell of massive arms coming over the rail in open water and a large ship pulled down by the stern. The beasts in those tales are real. They are kin to the Talimari as the great apes are to humans: a related animal, many times larger, without speech, without bands and without craft. The Talimari know them and do not agree what to do about them. Some bands fear them and some avoid the waters they hunt. Some, according to sailors, drive them against ships, and the Talimari who deal with humans neither confirm nor deny it.
+Sailors tell of massive arms coming over the rail in open water and a large ship pulled down by the stern. The beasts in those tales are real, and they are not the eight-armed giant octopus of the deep channels, which keeps a den and takes a small boat: they have ten arms like the Talimari, range the open water and pull down whole ships. They are kin to the Talimari as the great apes are to humans: a related animal, many times larger, without speech, without bands and without craft. The Talimari know them and do not agree what to do about them. Some bands fear them and some avoid the waters they hunt. Some, according to sailors, drive them against ships, and the Talimari who deal with humans neither confirm nor deny it.
 
 To a crew that has seen arms come out of the water, the giants and the Talimari are easily confused. The confusion costs the Talimari dearly: a harbor that hears of a ship lost to arms in the night pays for nets and spears to clear its river mouth.
 
@@ -162,6 +162,9 @@ No band is like another, and no Talimari speaks for its people. Every band has i
 
 [[place-vylarismths|The Mouths]]
 : the river mouth of the Vilaris, a nursery and a gathering ground
+
+[[skill-talimarilng|Talimari Pattern-Speech]]
+: their speech of color and movement
 
 [[skill-valtarlng|Valtari Language]]
 : the dock-talk that gave the Talimari their human name

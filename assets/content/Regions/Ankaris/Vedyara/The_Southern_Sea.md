@@ -38,7 +38,7 @@ What reaches the [[place-vylarianse|Vilérian Sea]] from Vedyara goes through Kh
 
 ## The Talimari
 
-The ocean bands of the [[lore-flktalimari|Talimari]] that come in each spring to the great gathering in the delta of [[place-zumeleshrvr|the Zumelesh]] range this sea on their way, and the rivers of Vedyara's wet southern coast hold nurseries of their own. Where the monsoon rivers run high in spring, the brackish water reaches far out from their mouths, and the coastal fishers know which shallows to leave alone.
+The ocean bands of the [[lore-flktalimari|Talimari]] that come in each spring to the great gathering in the delta of [[place-zumeleshrvr|the Zumelesh]] range this sea on their way, and the rivers of Vedyara's wet southern coast hold nurseries of their own. Where the snowmelt rivers run high in spring, the brackish water reaches far out from their mouths, and the coastal fishers know which shallows to leave alone.
 
 ## Current Situation {#present}
 

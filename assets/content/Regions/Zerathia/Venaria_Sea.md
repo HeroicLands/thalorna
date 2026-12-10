@@ -18,12 +18,12 @@ The Venaria Sea lies on the pilgrim road of the astrologers of [[place-aukhelath
 
 ## The Talimari
 
-Ocean bands of the [[lore-flktalimari|Talimari]] range the Venaria Sea, and the river mouths on its shores are their nurseries in spring. A pilgrim ship that puts in at a river port may find its inner harbor closed for the weeks of the nursery season, and a Talimari pilot waiting at the wet steps to take it in by the one channel the bands allow.
+Bands of the [[lore-flktalimari|Talimari]] work the shores of the Venaria Sea, and a pilgrim ship crossing it may see one of them at the edge of a shoal, or hire a Talimari pilot where a harbor keeps them.
 
 ## See Also {#see-also}
 
 [[lore-flktalimari|Talimari Folk]]
-: the people of the water, who breed in the river mouths on its shores
+: the people of the water, who work its shores
 
 [[being-amqltzlmlglq|Amqelet-Zelemu Legulu’akun]]
 : the astrologer who crossed it

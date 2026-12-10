@@ -6,11 +6,8 @@ subType: culture
 description: "The Talimari—how a band lives through its year, what it owes its kin and its guests, and how it deals with the land people at the waterline."
 tags: []
 data:
+  lang: tali
   glossary:
-    - name: "Talimari"
-      definition: "The sea's crew: the harbor name of the many-armed, voiceless people of the seas and the lakes, singular and plural alike; built from talimu (the sea) and -ari (a crew, a house)"
-      language: skill-valtarlng
-      common: true
     - name: "nursery season"
       definition: "The spring weeks when mothers brood in a river mouth, and the season a port that keeps faith with its bands closes its inner water to keels"
       common: true
@@ -25,6 +22,14 @@ data:
       common: true
     - name: "bearing-stone"
       definition: "The stone at a river mouth on which a band carves the mark of each mother who has died of a brood there"
+  # hair_color is a required key of every profile; a Talimari has no hair.
+  appearanceProfile:
+    frame: {light: 3, medium: 6, heavy: 2, massive: 1}
+    eye_color: {black: 5, amber: 3, gold: 2, silver: 1}
+    hair_color: {black: 1}
+    skin_color: {pale: 2, olive: 3, tawny: 2, brown: 3, dark: 2}
+    complexion: {smooth: 6, translucent: 3, oily: 2, scarred: 1}
+    height: {female: {min: 6' 6", max: 10' 4"}, male: {min: 6' 6", max: 10' 4"}}
   english:
     demonym: "Talimari"
     reading: "tah-lee-MAH-ree"
@@ -42,7 +47,7 @@ This note is about how the Talimari live and what they owe one another. [[lore-f
 
 Talimari is a harbor word. In [[skill-valtarlng|Valtari]], the dock-talk of [[place-vylarianse|the Vilérian Sea]], _talimu_ is the sea and _-ari_ makes the name of a crew or a trading house, so the Talimari are the sea's crew, the rival crew that works the same water as every ship. The word spread with the ships, and it is the name the learned of most ports use. Most river villages have older names of their own in their own tongues.
 
-The Talimari have no name for themselves as a whole. A band names itself with a pattern, a sequence of color and movement that no other band uses, and a Talimari names itself with a shorter one inside it. A name cannot be spoken, so humans who deal with one Talimari often give it a trade name in Valtari, built as the quays build names for one another: a word of the quay with a name ending, _-or_ for a man, _-ela_ or _-eni_ for a woman and _-an_ for anyone. A pilot of [[place-vylarismths|the Mouths]] is Fureleni on the quay at [[place-aelissium|Elissara]], from _furelu_, the shore, and a pattern like a tide running out among her own band.
+The Talimari have no name for themselves as a whole. A band names itself with a pattern, a sequence of color and movement that no other band uses, and a Talimari names itself with a shorter one inside it. A name cannot be spoken, so humans who deal with one Talimari often give it a trade name in Valtari, built as the quays build names for one another: a word of the quay with a name ending, _-or_ for a man, _-ela_ or _-eni_ for a woman and _-an_ for anyone. A pilot of [[place-vylarismths|the Mouths]] is [Fureleni]{.name data-type="being/npc"} on the quay at [[place-aelissium|Elissara]], from _furelu_, the shore, and a pattern like a tide running out among her own band.
 
 ## The Band {#band}
 
@@ -95,6 +100,8 @@ Trade with humans happens at the waterline: on the wet steps of a quay, in a tid
 
 ## Courtesies {#courtesies}
 
+A band greets a guest at the waterline with the welcome of the water, a wash of color down the whole body ending in two white flickers at the tips of the long arms, which says that the water is shared while the guest is in it. A human answers by laying a hand flat on the water until the greeting ends; [[skill-talimarilng#greetings|Talimari Pattern-Speech]] gives the form.
+
 What gives offense to a band is plain once known, and a stranger gives it without knowing.
 
 - **Do not cross nursery shallows in the nursery season.** A keel, an anchor or a net dragged through brooding ground is an attack, whatever the boat meant by it.
@@ -123,8 +130,9 @@ For a player, the one thing to understand first is that every Talimari was born 
 - [[lore-flktalimari|Talimari Folk]]—their bodies, their speech, their brood and their waters
 - [[doc-talimariadvguide|Talimari Adventurer's Guide]]—a first meeting at the waterline
 - [[place-vylarismths|The Mouths]]—the river mouth of the Vilaris, a nursery and a gathering ground
+- [[skill-talimarilng|Talimari Pattern-Speech]]—how they speak, and the welcome of the water
 - [[skill-valtarlng|Valtari Language]]—the dock-talk that names them, and the trade names of the quay
 
 ## Glossary {#glossary}
 
-The Talimari have no spoken tongue, and the terms of their glossary are the words the ports use for them. Talimari is a word of [[skill-valtarlng|Valtari]], and the rest are plain English compounds.
+The Talimari speak no words, and the terms of their glossary are plain English compounds the ports use for them. [[skill-talimarilng|Talimari Pattern-Speech]] describes their speech.

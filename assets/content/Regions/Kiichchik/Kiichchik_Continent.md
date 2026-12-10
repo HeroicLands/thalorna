@@ -128,7 +128,7 @@ Kì'ìch'chik is rich in resources. The central regions produce cacao, jade, obs
 
 ## The Talimari
 
-The [[lore-flktalimari|Talimari]] keep the waters of Kì'ìch'chik as they keep every continent's: small bands on its coasts and rivers, and lake bands on the great lakes of the north, which must take their yearlings down to the river mouths of the coast each spring.
+The [[lore-flktalimari|Talimari]] keep the waters of Kì'ìch'chik as they keep those of Ankaris and Zerathia: small bands on its coasts and rivers, and lake bands on the great lakes of the north, which must take their yearlings down to the river mouths of the coast each spring.
 
 ## See Also
 
