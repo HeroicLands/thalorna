@@ -16,7 +16,7 @@ data:
   affiliations: {}
   gender: female
   species: humanflk
-  born: "596.140"
+  born: "595.140"
   died: null
   height: 5' 3"
   weight: 125 lbs
@@ -92,4 +92,7 @@ She cannot say why the line holds, only that it has, and the hamlet's young peop
 
 ## Plot Hooks
 
-1. **What crossed the ditch.** Teshora wants strangers to find out what broke the pen this summer before the hamlet's young people go downriver, and she wants the forts to hear nothing of it.
+1. **What crossed the ditch.** Teshora wants strangers to find out what broke the pen last summer before the hamlet's young people go downriver, and she wants the forts to hear nothing of it.
+2. **The road downriver.** The hamlet's young people mean to go down to [[being-krvgrlrvkv|Karvogor Lervikov]] at the thaw with the paths to the nest, and Teshora wants someone to talk them out of it, or to go with them and see that the warden learns nothing of the way upriver.
+3. **The old rider.** The rider who dug the first ditch left the Tarvál Host without leave, and a Host rider passing through Torvogor has asked after a deserter of his age; Teshora wants to know who is asking before the thaw opens the river.
+4. **Honey for salt.** The hamlet is short of salt this winter, and Teshora wants the honey and wax carried down to Brelana Duvashov's landing before the young people make the same trip for their own reasons.

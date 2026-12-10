@@ -98,3 +98,5 @@ A wrong guess costs her boat, and she will not stay a night in a village she doe
 ## Plot Hooks
 
 1. **Where the marsh moved.** Brelana has heard that the Mire crossed a cause-walk near her route, and she wants a party to look at the bank before she poles through it.
+2. **The farthest landing.** On her autumn trip Brelana found Mevrobor arguing over a broken pen, and she wants to know before the thaw whether the hamlet will still be there to buy her salt.
+3. **Quiet at the forts.** The warden of Torvogor has begun asking where her wax comes from, and Brelana wants someone else's errand upriver to explain her boat.
