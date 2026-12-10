@@ -170,3 +170,6 @@ The Eskárathi Highlands
 
 [[affiliation-arldnpnthn|Aureldian]]
 : Pantheon
+
+[[scenario-ssnbytheclse|A Season by the Clause]]{.show}
+: a campaign frame for a crossbow company's contract season on the Western March

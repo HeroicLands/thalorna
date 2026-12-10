@@ -3,7 +3,7 @@ shortcode: orthemotsuku
 name: {full: Orthemo Tsukurreta, en: [Captain Orthemo Tsukurreta, Captain Orthemo]}
 type: being
 subType: npc
-description: A merchant captain of Herthema who credits Pálina Sánriseth's fertility blessing with the child he fathered after years of childlessness, and whose family is fiercely loyal to her.
+description: A merchant captain of Herthema who credits Pálina Sánriseth's counsel and blessing with the child he fathered after years of childlessness, and whose family is fiercely loyal to her.
 tags: []
 data:
   icon: icon-person
@@ -37,7 +37,7 @@ Orthemo Tsukurreta is a 38-year-old man who stands 5'11" tall with a medium buil
 
 # Dossier {#dossier}
 
-Orthemo Tsukurreta is a merchant captain of [[place-herthema|Herthema]] who sails his own ship with wine and glass to the Provénzian ports. After years of childlessness he and his wife went to [[being-palnsnrcth|Pálina Sánriseth]] for a blessing, and the child was born within the year.
+Orthemo Tsukurreta is a merchant captain of [[place-herthema|Herthema]] who sails his own ship with wine and glass to the Provénzian ports. After years of childlessness he and his wife went to [[being-palnsnrcth|Pálina Sánriseth]] for counsel and a blessing, and the child was born within the year.
 
 His family's loyalty to her is fierce. Fishing families seek her blessing before long voyages, and Orthemo's name is spoken among them as proof of what she can do.
 

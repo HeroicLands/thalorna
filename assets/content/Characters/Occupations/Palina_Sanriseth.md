@@ -401,9 +401,9 @@ Pálina Sánriseth is twenty-three and stands nearly six feet tall, with the lea
 
 Pálina is the eldest daughter of a minor noble house of [[place-herthema|Herthema]], a coastal town where the warrior traditions of Tarvénia hold sway and merchant wealth is reshaping the order of rank. Her family expected her to make an advantageous marriage, and she cared more for the gods than for a match. Worse in her family’s eyes, she cared about the lives and troubles of ordinary people—the fishing families, the dock workers, the dispossessed—an interest they considered dangerously idealistic.
 
-At seventeen, after a violent incident in her family’s household left her scarred and, in her family’s word, disgraced, Pálina was permitted, perhaps encouraged, to take refuge in the temple of [[affiliation-olvenia|Ólvenia]] in Herthema. What happened is spoken of only in whispers. Her family meant it as a convenient exile, and Pálina made it a calling. She studied past the rituals of seduction and fertility blessing that make up Ólvenia’s work, into the teaching beneath them: that human connection, physical love and the creation of new life are sacred acts worthy of reverence.
+At seventeen, after a violent incident in her family’s household left her scarred and, in her family’s word, disgraced, Pálina was permitted, perhaps encouraged, to take refuge in the temple of [[affiliation-olvenia|Ólvenia]] in Herthema. What happened is spoken of only in whispers. Her family meant it as a convenient exile, and Pálina made it a calling. She studied past the rituals of seduction and courtship that make up Ólvenia’s work, into the teaching beneath them: that human connection and physical love are sacred acts worthy of reverence.
 
-Six years into her service, Pálina is a priestess of the goddess of seduction and sensual pleasure who goes about the work with an almost ascetic seriousness. She gives fertility blessings with a healer’s gravity, counsels couples with care for how they actually live, and works above all with women of the lower classes, seeing them through pregnancy, childbirth and the hardships of motherhood in a society that offers them little protection. The region is suspicious of organized religion and skeptical of formal temple hierarchies, and she has earned real respect in it by being what she seems.
+Six years into her service, Pálina is a priestess of the goddess of seduction and sensual pleasure who goes about the work with an almost ascetic seriousness. She blesses marriage beds with a healer’s gravity, counsels couples with care for how they actually live, and works above all with women of the lower classes, seeing them through pregnancy, childbirth and the hardships of motherhood in a society that offers them little protection. That care is her own and not a rite of Ólvenia: births and the bearing of children are Lizelas's ground, and Pálina walks in it as a neighbor and not as a priestess of that faith. The region is suspicious of organized religion and skeptical of formal temple hierarchies, and she has earned real respect in it by being what she seems.
 
 ## Psyche
 
@@ -419,7 +419,7 @@ Her greatest weakness is a spiritual perfectionism. She holds herself to standar
 
 Pálina holds an unusual place in Herthema’s religious life. Her ordination as a Priestess of the Temple in the [[affiliation-olvenia|Faith of Ólvenia]] gives her standing, but her way of working sets her apart from the temple's other authorities. The priestess-keeper, [[being-thelvaravolk|Thélvara Volkemis]], respects her and is exasperated by her: Pálina’s work among the poor and dispossessed brings in little money and a great many complications. Her results make her hard to dismiss or control: marriages that have held, births she has attended, and women whose lives are materially better for her help.
 
-Herthema’s ordinary people speak of her almost as a saint. Fishing families seek her blessing before long voyages. Couples come to her for help in conceiving, and she promises them no miracle; what they come for is the care she takes over them. Women in precarious circumstances—unmarried pregnant women, wives of absent sailors, widows—know they can come to her without being judged.
+Herthema’s ordinary people speak of her almost as a saint. Fishing families seek her blessing before long voyages. Couples come to her for counsel and the blessing of the marriage bed, and she promises them no miracle; what they come for is the care she takes over them. Women in precarious circumstances—unmarried pregnant women, wives of absent sailors, widows—know they can come to her without being judged.
 
 The coastal nobility and the merchant houses think her quaint, a priestess who has misunderstood her purpose. Some respect her commitment; others think her obvious gifts of charm and persuasion wasted. It is whispered that her family put her out of the way to avoid a scandal, and that she makes a virtue of necessity through her work with the lower classes.
 
@@ -428,7 +428,7 @@ The coastal nobility and the merchant houses think her quaint, a priestess who h
 **Patrons:**
 
 - [Nelma Thaluris]{.name data-type="being/npc"}, a widow who runs a small cloth-working shop employing a dozen women. She comes to Pálina monthly for blessings and counsel and has become something close to a friend.
-- **Captain [[being-orthemotsuku|Orthemo Tsukurreta]]**, a merchant captain who credits Pálina’s fertility blessing with his fathering a child after years of childlessness. His family is fiercely loyal to her.
+- **Captain [[being-orthemotsuku|Orthemo Tsukurreta]]**, a merchant captain who credits Pálina’s counsel and blessing with his fathering a child after years of childlessness. His family is fiercely loyal to her.
 
 **Enemies:**
 

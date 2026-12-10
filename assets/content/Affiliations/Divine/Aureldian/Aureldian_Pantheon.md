@@ -66,6 +66,8 @@ The Aureldian pantheon is the dominant pantheon in the western part of the [[pla
 | Decay      | **Morvana**  | Mistress of the Waning Moon | Wilting flower surrounded by mist                  | [[affiliation-morvana\|Faith of Morvana]]   |
 | Fertility  | **Lizelas**  | The Nurturer                | Blooming flower encircled by a crescent            | [[affiliation-lizelas\|Faith of Lizelas]]   |
 
+Two domains border each other. Ólvenia's prosperity includes courtship, seduction and the pleasures of the body, and Lizelas's fertility includes conception, birth, bloom and healing; the faiths teach that the one blesses the household's pleasures and the other its children, and each priesthood sends the faithful to the other's temple for what lies outside its own.
+
 In [[place-helionis|Helionis]] the devotion to [[lore-zunelasdty|Zunelas]], the Veiled Dreamer, is kept as a tradition of its own, [[affiliation-mystrshlns|Mysteries of Helionis]], with its civic temples and its secret mystery cults.
 
 ## The Ústaran Schism

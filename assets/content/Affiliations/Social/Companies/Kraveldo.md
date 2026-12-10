@@ -111,3 +111,6 @@ At Herthema the company's quarrels go on without it. The Keeper of the Roll of t
 
 [[lore-tarvenanclt|Tarvenan]]
 : the people, their contracts and their companies
+
+[[scenario-ssnbytheclse|A Season by the Clause]]{.show}
+: the campaign frame that follows the company's contract from the thaw to the first snow

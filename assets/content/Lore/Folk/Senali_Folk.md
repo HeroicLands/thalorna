@@ -209,7 +209,7 @@ ehii onsaa evi venatta evette vennas oso ruvas ovuu taumel sirne/
 seltì ehii oluho sendeppi ehii ihaho serdattota ehii onsa tennai
 :::
 
-Why the Senali have opened themselves to the Élavendren and no other human people is a question that scholars, diplomats, and envious monarchs have pondered for centuries. The Senali have never explained, and the Élavendren have the good sense not to ask.
+Why the Senali have opened themselves to the Áelendan and the Élavendren royal house, and to no other human people, is a question that scholars, diplomats, and envious monarchs have pondered for centuries. The Senali have never explained, and the Áelendan, who carry the relation day to day, do not discuss it; the crown has the good sense not to ask.
 
 ### Tantsou
 

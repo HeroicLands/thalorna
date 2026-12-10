@@ -200,3 +200,6 @@ Aureldia uses the **Vilérian Calendar**—the AF/BF system established by the [
 
 [[place-ankrscntnnt|Ankaris Continent]]
 : Parent continent
+
+[[place-aureldiawild|Roads and Wild Country of Aureldia]]
+: travel times, closing seasons and encounter tables for the deep wood, the Spine, the Eilwìth highlands and the Toravar passes

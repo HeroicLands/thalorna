@@ -84,7 +84,7 @@ The Élavendren worship the [[affiliation-arldnpnthn|Aureldian Pantheon]], but t
 
 Sacred groves, standing stones, and holy wells are places of worship alongside more formal temples. The turning of the seasons is marked by elaborate festivals that honor both the Aureldian gods and the older spirits of the land. In the hills, [[lore-springguest|Kélpasi]] sets a place at its spring for a guest from the high country, and [[lore-handsbarnight|Sóurimel]] sits through the longest night among the birch with its hands bare.
 
-## Magic {#present}
+## Magic {#magic}
 
 The [[affiliation-ordoarcanis|Thordimalon]] maintains a substantial presence in the kingdom's cities—the [[affiliation-univperavel|University of Péravel]] is the largest [[affiliation-panepistmm|Epistémion]] campus outside of the [[affiliation-vylarinmpr|Vilérian Empire]], with multiple Zulen (fellowship) chapterhouses—but its authority is bitterly contested by the kingdom's own traditions. [[affiliation-bardicolgs|The Bardic Colleges]] (the Bardic Circle), [[affiliation-groveconcl|the Grove Council]], and the Áelendan guard magical practices that predate the Order by centuries, and the struggle between these institutions and the Order for influence over the kingdom's supernatural life is the defining tension of Élavendren politics. The crown's settled position is that the Order is **permitted and limited**: it may hold its houses, teach, and practice within the cities, and it may not extend that reach into the tribal lands, the sacred sites or the deep forest. Where the limit runs is not the Order's to argue—the [[affiliation-alndnwrdns|Wardens]] enforce it, and the courts back them. In the cities the contest is accordingly conducted through civilized rivalry; beyond the walls it turns deadly (see [[affiliation-kngdmlvndr|the Thordimalon in Élavendre]]).
 
@@ -246,6 +246,12 @@ The forests are old—older than any wood left in the cleared, farmed landscapes
 ## History {#history}
 
 The Áelendan reckon themselves from the band that came over the eastern pass in snow about 1380 BF ([[lore-nelgancross|The Crossing of Nelgan]]) and from the Pact sung at the lowest pool of the Long Stair in the generation after ([[lore-lowestpoolpct|The Pact at the Lowest Pool]]); the birch law of the Silver Forests stands from [[lore-blacksnow|the Black Snow]], and the Wardens' charge over the passes from [[lore-firesnelgan|the Fires on Nelgan]]. The lowland houses acclaimed the first king of Orethan about 560 BF ([[lore-firstcrown|The First Crowning of Élavendre]]), the kingdom bought its law and line from the Empire with a yearly tribute after the legions came into Áuldalon ([[lore-elvtribute|The Tribute of Élavendre]]), and the Wardens closed a king's workings above the tree line about 240 AF ([[lore-sorvandaclose|The Sórvanda Closing]]). The Nordmen fleets burned the north shore from 439 AF ([[lore-northshorefire|The Burning of the North Shore]]), and the tribute lapsed with [[lore-crownssettle|the Settlement of the Crowns]].
+
+## Current Situation {#present}
+
+The crown's guides do not lead the Order past the line, so at [[place-beravel|Péravel]] and [[place-liranel|Liranel]] its fellows hire mercenaries and guards by the season, and the parties they send past the tree line are met by Wardens who warn once. The crown permits the hiring inside the walls and answers for none of it beyond them.
+
+On the Lísere coast the watch at [[place-fndr|the Fen Door]] is down to a single keeper until the passes open and the relief can come down. Every season the [[affiliation-groveconcl|Grove Council]] petitions the crown against the licenses the Order holds to survey the interior, and it holds that the crown that permits the hiring shares the breach.
 
 ## Hooks {#hooks}
 
