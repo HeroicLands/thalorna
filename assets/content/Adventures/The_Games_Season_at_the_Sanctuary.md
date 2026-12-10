@@ -29,11 +29,11 @@ This is a murder with a political shape. The party can find out how the herald d
 
 **What each body wants:**
 
-| Body                                                             | Wants                                                                     | Fears                                                                    |
-| ---------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| [[affiliation-athenikos\|Athenikos]], scholarship and the agorin | the Games to go on, and its patron families named as the careful ones     | the bench reading its ledgers and its guests too closely                 |
-| [[affiliation-korinthea\|Korinthea]], law and the temple         | the guilty named by the book, and the honor of its judges beyond question | a verdict that rests on a rumor, which the temple would have to overturn |
-| [[affiliation-kostaros2\|Kostaros]], seatless                    | the bench to hear its envoy, and to be asked its view of the guilty       | being named guilty because it sits at no bench and has no one to speak   |
+| Body                                                            | Wants                                                                     | Fears                                                                    |
+| --------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| [[affiliation-athenikos\|Ghenthos]], scholarship and the agorin | the Games to go on, and its patron families named as the careful ones     | the bench reading its ledgers and its guests too closely                 |
+| [[affiliation-korinthea\|Marthelea]], law and the temple        | the guilty named by the book, and the honor of its judges beyond question | a verdict that rests on a rumor, which the temple would have to overturn |
+| [[affiliation-kostaros2\|Kostaros]], seatless                   | the bench to hear its envoy, and to be asked its view of the guilty       | being named guilty because it sits at no bench and has no one to speak   |
 
 Every other city-state at the Sanctuary wants the Games to go on and its own delegation unaccused. The priests of the Sanctuary serve no city-state and want the altar clean and the tablets undisturbed. Kostaros is a competitor and a suspect, not a rival of the two: it has no seat on the bench and nothing in the scenario puts it in the portico on the night.
 
@@ -54,7 +54,7 @@ Every other city-state at the Sanctuary wants the Games to go on and its own del
 
 **The hand.** In the night a person the herald took for a pilgrim keeping a vigil came into the portico and handed him a libation, and the cup was poisoned. The poison is slow. Before dawn the herald went out to wait at the altar for the inspection, as the partisan expected, and died on its steps. That person is the hand, and nothing in this scenario identifies the hand. Where it is now, and whether it knows whom it served, are left to the Game Master.
 
-**The partisan.** The hand was paid and let into the portico by a partisan of one of the two principal rivals, [[affiliation-athenikos|Athenikos]] or [[affiliation-korinthea|Korinthea]], as the Game Master chooses. Call the city-state he serves the partisan's rival, and the other the framed rival. The partisan is a person of the partisan's rival's patron families or its delegation's train, and nobody the notes name. For whom he acts is a choice for the Game Master: for himself, for a patron family, or on his city-state's orders.
+**The partisan.** The hand was paid and let into the portico by a partisan of one of the two principal rivals, [[affiliation-athenikos|Ghenthos]] or [[affiliation-korinthea|Marthelea]], as the Game Master chooses. Call the city-state he serves the partisan's rival, and the other the framed rival. The partisan is a person of the partisan's rival's patron families or its delegation's train, and nobody the notes name. For whom he acts is a choice for the Game Master: for himself, for a patron family, or on his city-state's orders.
 
 **Why this herald.** The partisan's rival claims that the framed rival's oath-tablet is forged, and the partisan fears the inspection will find the tablet true and turn the shame of a false claim on his own city-state. The witness's death on the altar steps stains the altar, and the inspection waits on a cleansing that needs a finding the partisan means the bench never to reach. The claim stays hanging over the framed rival, and the frame lays the murder on the framed rival as well.
 
@@ -100,13 +100,13 @@ Once it knows, the party holds what the bench cannot get by itself. The bench wa
 
 The scenario fixes the shape of the murder and leaves these choices to the table:
 
-- **Which rival the partisan serves.** [[affiliation-athenikos|Athenikos]] and [[affiliation-korinthea|Korinthea]] are the principal rivals this season, and the clues serve either. For Athenikos, make the partisan a client of the patron families and the delegation's train a scholars' and merchants' one, and let the questions be about ledgers and guests. For Korinthea, make him a person of the temple's circle or a patron family, and let the questions be about honor and the judges' reputation.
+- **Which rival the partisan serves.** [[affiliation-athenikos|Ghenthos]] and [[affiliation-korinthea|Marthelea]] are the principal rivals this season, and the clues serve either. For Ghenthos, make the partisan a client of the patron families and the delegation's train a scholars' and merchants' one, and let the questions be about ledgers and guests. For Marthelea, make him a person of the temple's circle or a patron family, and let the questions be about honor and the judges' reputation.
 - **For whom the partisan acts.** This choice does not change which ending the table reaches; the rule of the altar decides that. It sets how the partisan's rival answers for him. Asked before the bench (Both halves told), his city-state gives him up if he acted for himself, disowns him as a private man if he acted for a patron family, and defends him and denies the finding if he acted on its orders. Given the night first (The partisan's rival told first), it hands him to the bench if he acted for himself, and otherwise sends him home and disowns him.
-- **Which city-state the herald served.** Any of the four city-states outside the quarrel, which excludes Athenikos, Korinthea and Kostaros. The herald is never named; the party meets him in the body and in what the priests say of him.
+- **Which city-state the herald served.** Any of the four city-states outside the quarrel, which excludes Ghenthos, Marthelea and Kostaros. The herald is never named; the party meets him in the body and in what the priests say of him.
 - **What the herald carried.** The truce words are the season's proclamation, and the Game Master decides whether he carried them in his head, on a tablet, or in a form his city-state's assembly gave him. The clock only needs that they are not spoken until the closing.
 - **The disputed tablet.** The Sanctuary's notes name only a city-state claiming another's oath-tablet is forged. This scenario assumes the two city-states in that quarrel are the two rivals, with the partisan's rival making the claim against the framed rival's tablet, and assumes the priests set its inspection for the morning the Games open. If the Game Master prefers another pair or another hour, the herald's duty as a witness changes to match. The scenario also assumes the priests' arrangements for this season, which are not the Sanctuary's standing custom: the witness keeps the night before the inspection in the portico beside the tablet; the portico is shut at night to all but the witness and those who pay a lamp-fee for a vigil, with the delegations' stamped tallies accepted for the fee; and a death on the altar steps stains the altar and its portico, which the priests cleanse only on a finding that names who paid. A Game Master who changes one of these keeps the chain by giving the hand another way into the portico at night, or another reason the finding must name the payer. Whether the tablet is in truth forged is left to the Game Master, as the Sanctuary's own hook leaves it.
 - **Who the hand is, and where it went.** Nothing here names or limits it. A traveler who has left the hills, a servant who is still in a delegation's train, and a pilgrim who is in the guest-house are all supported by the clues. Whatever the Game Master makes of it, the bench names it only as a hired hand.
-- **Whether Dumares Rafiros comes to the Sanctuary.** The High Judge of the Temple of Árdavon is consulted in Korinthea on matters of law and civic honor and is known for holding every party to its oath. If he comes, he arrives on the third day as the bench's guest and sits at its side in Scene Four, where he asks the partisan's rival's herald to swear to whatever answer that city-state gives for the partisan. If the partisan serves Korinthea, the High Judge holds his own city-state to that oath before the bench. If the partisan serves Athenikos, the High Judge's presence lets Athenikos call the finding a Korinthean one, and the bench must rest it on the ledger and the servant, not on him.
+- **Whether Dumares Rafiros comes to the Sanctuary.** The High Judge of the Temple of Árdavon is consulted in Marthelea on matters of law and civic honor and is known for holding every party to its oath. If he comes, he arrives on the third day as the bench's guest and sits at its side in Scene Four, where he asks the partisan's rival's herald to swear to whatever answer that city-state gives for the partisan. If the partisan serves Marthelea, the High Judge holds his own city-state to that oath before the bench. If the partisan serves Ghenthos, the High Judge's presence lets Ghenthos call the finding a Marthelean one, and the bench must rest it on the ledger and the servant, not on him.
 
 ## Hooks {#hooks}
 
@@ -182,12 +182,12 @@ Read or paraphrase:
 
 **Purpose.** The rivalry. Take the party among the camps, where the principal rivals and the seatless are a few paces apart.
 
-**Situation.** On the third day the camps of [[affiliation-athenikos|Athenikos]], [[affiliation-korinthea|Korinthea]] and [[affiliation-kostaros2|Kostaros]] are armed and watching one another over the open ground, and the other delegations have drawn together between them. A bench member goes from camp to camp asking every delegation to answer for its people on the night, and carries the dedication to the framed rival's camp for its herald to answer for it.
+**Situation.** On the third day the camps of [[affiliation-athenikos|Ghenthos]], [[affiliation-korinthea|Marthelea]] and [[affiliation-kostaros2|Kostaros]] are armed and watching one another over the open ground, and the other delegations have drawn together between them. A bench member goes from camp to camp asking every delegation to answer for its people on the night, and carries the dedication to the framed rival's camp for its herald to answer for it.
 
 **NPCs and threats.**
 
-- **The Athenikan envoys**, who answer every question with a counter-question and offer their records.
-- **The Korinthean envoys**, who answer in the language of honor, and ask the party whose oath it is swearing on.
+- **The Ghenthan envoys**, who answer every question with a counter-question and offer their records.
+- **The Marthelean envoys**, who answer in the language of honor, and ask the party whose oath it is swearing on.
 - **The envoys of Kostaros**, who say they did nothing and have the bench's clerk to say where they were.
 - **The partisan**, as the Game Master has chosen, in the train of the partisan's rival, courteous and helpful, the most useful man in the camp to a party with questions.
 - **The servant**, of the partisan's rival's train, who lent his tally and is frightened that it is being asked about.
@@ -265,7 +265,7 @@ Read or paraphrase:
 [[affiliation-ctysttshlns|City-States of Helionis]]
 : the seven city-states, the heralds and the bench of arbiters
 
-[[affiliation-athenikos|Athenikos]], [[affiliation-korinthea|Korinthea]]
+[[affiliation-athenikos|Ghenthos]], [[affiliation-korinthea|Marthelea]]
 : the principal rivals of the season
 
 [[affiliation-kostaros2|Kostaros]]

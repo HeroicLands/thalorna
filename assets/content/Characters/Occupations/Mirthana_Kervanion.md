@@ -3,7 +3,7 @@ shortcode: myrthnkrvnn
 name: {full: Mirthana Kervanion}
 type: being
 subType: npc
-description: "A sapper of Korinthea, trained in tunnel construction and demolition, who aspires to become a master sapper and design fortifications."
+description: "A sapper of Marthelea, trained in tunnel construction and demolition, who aspires to become a master sapper and design fortifications."
 tags: [soldiery]
 data:
   icon: icon-person
@@ -439,7 +439,7 @@ A Charge Near the Vents
 : The alum and sulfur at [[place-sufanos|Sufanos]] come from vents, and a following of [[affiliation-blackflame|The Black Flame]] keeps a shrine beside them. Mirthana is asked to bring down a rock face near them, and she is overconfident about her charge.
 
 Walls for the Marble Road
-: The one paved road to [[place-hadrithon|Hadrithon]] is the weak point of [[place-korinthea2|Korinthea]]'s marble supply, and marauders take the oxen. The Engineers' Guild asks Mirthana to plan a fortified stretch, her first chance at the design work she wants.
+: The one paved road to [[place-hadrithon|Hadrithon]] is the weak point of [[place-korinthea2|Marthelea]]'s marble supply, and marauders take the oxen. The Engineers' Guild asks Mirthana to plan a fortified stretch, her first chance at the design work she wants.
 
 The Master's Trial Cut
 : The Engineers' Guild sets Mirthana a trial before it will name her master sapper: a cut through the rock above the paved road to Hadrithon, planned and fired by her own team. The rock needs more hauling than she can do herself, so she must choose which of her team to trust with the charge.

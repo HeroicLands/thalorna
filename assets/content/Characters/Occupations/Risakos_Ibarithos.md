@@ -3,7 +3,7 @@ shortcode: risksbrths
 name: {full: Rísakos Ibarithos}
 type: being
 subType: npc
-description: "An apothecary of Korinthea who keeps a small shop on the outskirts, serving the desperate and the morally dubious, and knows toxins and antidotes."
+description: "An apothecary of Marthelea who keeps a small shop on the outskirts, serving the desperate and the morally dubious, and knows toxins and antidotes."
 tags: [tradesfolk]
 data:
   icon: icon-person
@@ -443,7 +443,7 @@ A Poisoning Before the Temple Bench
 : A dispute taken to the [[place-tmplrdvn|Temple of Árdavon]] turns on a poisoning, and [[being-dumarsrfrs|Dumares Rafiros]] holds every party to its oath. The apothecary is called to say what a toxin does, and what he says may point at his own trade.
 
 A Cook Dead after the Feast
-: A noble's cook dies after a feast in [[place-korinthea2|Korinthea]], and the watch comes to Rísakos's shop with a vial found in the kitchen and asks whether it came from him.
+: A noble's cook dies after a feast in [[place-korinthea2|Marthelea]], and the watch comes to Rísakos's shop with a vial found in the kitchen and asks whether it came from him.
 
 :::secret {title="Hooks: the vial"}
 The Buyer He Never Named

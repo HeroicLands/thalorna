@@ -23,7 +23,7 @@ data:
         title: Freedman
         description: "Manumitted, trading in Pelagora's markets and voting on nothing."
       - level: 3
-        title: Metic
+        title: Sojourner
         description: "A resident foreigner trading in Pelagora's markets, taxed and liable to the levy, with no vote."
       - level: 4
         title: Citizen
@@ -137,7 +137,7 @@ Strátimor
 
 Pelagora is a democracy in the Helionite tradition, and the assembly is its government. Free citizens meet there to vote on war, trade and law, and each is expected to serve in the fleet or the militia, so every voter carries a personal stake in the decision he votes for. The assembly is no quiet room: a speaker who reads its mood well rises fast, and falls as fast when the mood turns. The same arrangement gives Pelagora citizens who fight hard because the city-state is partly theirs.
 
-The assembly elects the strátimor, who commands the city-state's forces by land and sea, and the year takes its arsir's name as in every Helionite city-state. Neither office overrides the assembly. The assembly has re-elected [[being-thblsyssrs|Thábilos Yássiros]] strátimor at every election since he first stood, and he holds the command on its favor alone. Freedmen and metics trade in Pelagora's markets and vote on nothing.
+The assembly elects the strátimor, who commands the city-state's forces by land and sea, and the year takes its arsir's name as in every Helionite city-state. Neither office overrides the assembly. The assembly has re-elected [[being-thblsyssrs|Thábilos Yássiros]] strátimor at every election since he first stood, and he holds the command on its favor alone. Freedmen and sojourners trade in Pelagora's markets and vote on nothing.
 
 ## The Fleet and the Sea
 
@@ -147,7 +147,7 @@ Pelagora is more commercial than scholarly [[affiliation-thyrenae|Thirenae]]. It
 
 ## The Treaty
 
-In 314 BF, with [[affiliation-theradon|Theradon]] and [[affiliation-korinthea|Korinthea]] fallen, the assembly voted to treat alone, and the strátimor [Dokharos Ársides]{.name data-type="being/npc"} made terms with the [Vilérian Republic]{.name data-type="affiliation/polity"}: Pelagora became its naval ally, kept its fleet, its walls and its overseas daughter-cities, and lent its ships to the blockade of the cities still fighting ([[lore-heladpelagtrty|the Pelagoran Treaty]]). The city-state boasts that it has never been conquered, and [[affiliation-thyrenae|Thirenae]] dates the rivalry between them to that year.
+In 314 BF, with [[affiliation-theradon|Theradon]] and [[affiliation-korinthea|Marthelea]] fallen, the assembly voted to treat alone, and the strátimor [Dokharos Ársides]{.name data-type="being/npc"} made terms with the [Vilérian Republic]{.name data-type="affiliation/polity"}: Pelagora became its naval ally, kept its fleet, its walls and its overseas daughter-cities, and lent its ships to the blockade of the cities still fighting ([[lore-heladpelagtrty|the Pelagoran Treaty]]). The city-state boasts that it has never been conquered, and [[affiliation-thyrenae|Thirenae]] dates the rivalry between them to that year.
 
 ## Relations
 

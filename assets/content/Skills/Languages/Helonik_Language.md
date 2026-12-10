@@ -190,10 +190,12 @@ data:
       examples: ["Hiér- > Hiere"]
   elements:
     - {form: "bother-", sense: "pasture", word: botherin, examples: ["Botherea"]}
+    - {form: "ghenth-", sense: "clan, line of descent", word: ghenthir, examples: ["Ghenthos"]}
     - {form: "holkh-", sense: "furrow in a field", word: holkhon, examples: ["Holkhea"]}
     - {form: "kafel-", sense: "smoke", word: kafelin, examples: ["Kafelea"]}
     - {form: "koneth-", sense: "dust", word: konethin, examples: ["Konethea"]}
     - {form: "krith-", sense: "barley", word: krithon, examples: ["Krithpedhon"]}
+    - {form: "marthel-", sense: "oath sworn at an altar", word: marthelin, examples: ["Marthelea"]}
     - form: "polthar-"
       sense: "terrace supporting a field"
       word: poltharin
@@ -587,6 +589,10 @@ data:
       field: The city, law and office
       gloss: a guard, a watchman
       built: [fil-, -ir]
+    - form: marthelin
+      class: n
+      field: The city, law and office
+      gloss: an oath sworn at a god's altar before a priest who keeps it, a magistrate's or a sojourner's oath, where orkhin is an oath sworn before the gods at large
     - form: arsir
       class: n
       field: The city, law and office
@@ -4848,7 +4854,7 @@ data:
     - form: methekir
       class: n
       field: Sea, river, land and sky
-      gloss: metic or resident without citizenship
+      gloss: sojourner or resident without citizenship
     - {form: lutherin, class: n, field: "The city, law and office", gloss: freedman}
     - {form: doulir, class: n, field: "The city, law and office", gloss: slave}
     - form: euthenir
@@ -5663,7 +5669,7 @@ data:
     - {name: Arkhea, tongue: byzarian}
     - {name: Árshazur, tongue: byzarian, built: [ársh-, -azur]}
     - {name: Oshira, tongue: bethuan}
-    - {name: Athenikos, tongue: helonic, kind: place}
+    - {name: Ghenthos, tongue: helonic, kind: place, built: [ghenth-, -os], gloss: clan place}
     - {name: Bákion Jamiros, tongue: helonic, kind: given}
     - {name: Baron Lopebáz Halikot, tongue: translation}
     - {name: Bazebos, tongue: byzarian}
@@ -5841,7 +5847,7 @@ data:
     - {name: Klorea, tongue: helonic, built: [klorir, -ea], gloss: green place}
     - {name: Knight of the Black Flame, tongue: translation}
     - {name: Konethea, tongue: helonic, built: [koneth-, -ea], gloss: dust place}
-    - {name: Korinthea, tongue: helonic, kind: place}
+    - {name: Marthelea, tongue: helonic, kind: place, built: [marthel-, -ea], gloss: oath place}
     - {name: Kostaros, tongue: byzarian}
     - {name: Kostaros District, tongue: translation}
     - {name: Kourkásios, tongue: byzarian}
@@ -6218,6 +6224,10 @@ data:
     - {form: Helladic, instead: Helládian, why: an Earth word for the region's people}
     - {form: Nékropolis, instead: Nikhtion, why: an Earth word}
     - {form: Temnos, instead: Soridion, why: an Earth place name}
+    - {form: Athenikos, instead: Ghenthos, why: an Earth place name}
+    - {form: Athenikan, instead: Ghenthan, why: the demonym of a retired name}
+    - {form: Korinthea, instead: Marthelea, why: an Earth place name}
+    - {form: Korinthean, instead: Marthelean, why: the demonym of a retired name}
     - {form: Kephala, instead: Kalumion, why: an Earth place name}
     - {form: Vasilis, instead: Mazitos, why: an Earth personal name}
     - {form: Akákios, instead: Plantash, why: an Earth personal name}

@@ -23,7 +23,7 @@ data:
         title: Freedman
         description: "Manumitted, working and trading in the city-state, and barred from the assembly for life."
       - level: 3
-        title: Metic
+        title: Sojourner
         description: "A resident foreigner, the student from abroad who stays on among them: taxed and liable to the levy, with no vote and no right to own land."
       - level: 4
         title: Citizen
@@ -136,7 +136,7 @@ A steward who keeps the accounts of a Thirenean gymnasium, asked why his master 
 
 The council works inside the constitutional forms all seven city-states keep: a sovereign assembly, a council chosen by lot, audited magistrates, an elected strátimor and an arsir who gives the year his name. [[affiliation-ctysttshlns|City-States of Helionis]] sets them out. This year's arsir is [[being-kmthsagrnds|Kumethis Agóranides]], a senior scholar of the council, who guards the line between arcane theory and practice.
 
-A student from abroad who stays on to study is a metic: taxed, liable to the levy, with no vote and no right to own land. A person can earn the most prestigious education in the west and never vote in the city-state that gave it.
+A student from abroad who stays on to study is a sojourner: taxed, liable to the levy, with no vote and no right to own land. A person can earn the most prestigious education in the west and never vote in the city-state that gave it.
 
 ## The Arcane Order and the Colleges
 

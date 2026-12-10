@@ -3,7 +3,7 @@ shortcode: sufanos
 name: {full: Sufanos}
 type: place
 subType: settlement
-description: "A walled alum-and-sulfur mining town of about 3,400 on a bleached, steaming mountainside of the Helionite mountains, held by Korinthea, whose yellow smoke carries for miles."
+description: "A walled alum-and-sulfur mining town of about 3,400 on a bleached, steaming mountainside of the Helionite mountains, held by Marthelea, whose yellow smoke carries for miles."
 tags: [town, mining]
 data:
   demonym: null
@@ -14,7 +14,7 @@ data:
   type: town
   government: korinthea
   packFolder: helionis
-  notes: "A walled alum-and-sulfur mining town of about 3,400 on a bleached, steaming mountainside of the Helionite mountains, held by Korinthea, whose yellow smoke carries for miles."
+  notes: "A walled alum-and-sulfur mining town of about 3,400 on a bleached, steaming mountainside of the Helionite mountains, held by Marthelea, whose yellow smoke carries for miles."
 ---
 
 ## Overview {#overview}
@@ -29,7 +29,7 @@ The mountainside is poisoned ground, and no crop will take in it. Villages of te
 
 ## Who Rules and Keeps Order {#who-rules}
 
-Sufanos is held by [[affiliation-korinthea|Korinthea]], whose assembly sends a wall-warden, and a judge of the [[place-tmplrdvn|Temple of Árdavon]] rides out each year to hear the town's disputes, since the alum guild and the sulfur-cutters do not agree about much. The garrison is a levy supplemented with hired guards.
+Sufanos is held by [[affiliation-korinthea|Marthelea]], whose assembly sends a wall-warden, and a judge of the [[place-tmplrdvn|Temple of Árdavon]] rides out each year to hear the town's disputes, since the alum guild and the sulfur-cutters do not agree about much. The garrison is a levy supplemented with hired guards.
 
 ## The Present {#present}
 
@@ -45,7 +45,7 @@ Sufanos is held by [[affiliation-korinthea|Korinthea]], whose assembly sends a w
 [[place-khaddaria|Khaddaria]]
 : the hinterland and its twelve towns
 
-[[affiliation-korinthea|Korinthea]]
+[[affiliation-korinthea|Marthelea]]
 : the city-state that holds the town
 
 [[affiliation-blackflame|The Black Flame]]

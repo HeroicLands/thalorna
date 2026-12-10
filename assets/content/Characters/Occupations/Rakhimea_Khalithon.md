@@ -3,7 +3,7 @@ shortcode: rkhmkhlthn
 name: {full: Rakhimea Khalithon}
 type: being
 subType: npc
-description: "A huscarl of Athenikos who serves Lady Lomaris, trained alongside her brothers and known for her combat and tactical skill."
+description: "A huscarl of Ghenthos who serves Lady Lomaris, trained alongside her brothers and known for her combat and tactical skill."
 tags: [soldiery]
 data:
   icon: icon-person
@@ -439,7 +439,7 @@ The Truce at the Spring Fair
 : The steppe clans that raid [[place-daminea|Daminea]] in spring come to its fair under a market truce, and Lady Lomaris plans to attend. Rakhimea, who is hot-headed, must keep her charge safe among men who were raiders the week before.
 
 A Doubter on the Muster Ground
-: [[place-athenikos2|Athenikos]]'s citizens by descent serve in the militia, and a traditionalist there doubts that a woman can lead Lady Lomaris's escort to the fair. Rakhimea can prove it on the ground, but she is hot-headed, and an answer in anger would confirm his doubt.
+: [[place-athenikos2|Ghenthos]]'s citizens by descent serve in the militia, and a traditionalist there doubts that a woman can lead Lady Lomaris's escort to the fair. Rakhimea can prove it on the ground, but she is hot-headed, and an answer in anger would confirm his doubt.
 
 Lady Lomaris's Errand to the Fleet
 : Lady Lomaris sends Rakhimea to the strátimor with word that her household's horses will not be ready for the spring escort to Daminea. The strátimor's officers will hear the message from a woman, and the strátimor is to answer through her.

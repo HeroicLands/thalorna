@@ -256,7 +256,7 @@ eith uf heir erotharin‼ Tothel erotharin paleth‼
 ::: {.verse form=precepts lang=en work=seventh}
 Learn the law of your own city, and of the seven, and of the sea./
 Learn the law of the house you go to, which is not written, and is older./
-Know what a metic may own, and what a freedman may say, and what a slave may not./
+Know what a sojourner may own, and what a freedman may say, and what a slave may not./
 Know the auditor's hold, and the honor-trial, and the stripping of honor./
 Know where the law ends. A companion stands where the law ends and is not afraid./
 The law says what you may not do. Your boundaries say what you will not./

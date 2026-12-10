@@ -3,7 +3,7 @@ shortcode: ssnhrldsltr
 name: {full: The Season at the Heralds' Altar}
 type: scenario
 subType: campaign
-description: "A campaign frame for one year in Helionis, from the Games in the festival month to the closing of the sea lanes, when the herald chosen to speak the truce words dies on the altar steps, Athenikos and Korinthea are the principal rivals and Kostaros competes without a seat on the bench."
+description: "A campaign frame for one year in Helionis, from the Games in the festival month to the closing of the sea lanes, when the herald chosen to speak the truce words dies on the altar steps, Ghenthos and Marthelea are the principal rivals and Kostaros competes without a seat on the bench."
 tags: [gm]
 data:
   parents: []
@@ -36,11 +36,11 @@ data:
   packFolder: adventures
 ---
 
-Every Helionite city-state sends athletes and a herald to [[place-gamessanct|the Sanctuary of the Games]] in Theldin, the festival month ([[lore-helladcal|the Hellád Calendar]]), and the heralds swear the truce at the altar before the events begin. The Games are where rivals settle a year's quarrels in running, wrestling and the chariot, and the months between one Games and the proclamation of the next are the months in which [[lore-heladtruce|the Truce of the Games]] lets them fight. This frame runs through one such year in [[place-helionis|Helionis]], from the Games to the closing of the sea lanes in Khemion. [[affiliation-athenikos|Athenikos]] and [[affiliation-korinthea|Korinthea]] are the principal rivals at the Games, scholarship and commerce against justice and honor. The [[affiliation-kostaros2|City-State of Kostaros]] competes and has no seat on the bench of arbiters, and it resents the exclusion. On the morning the Games open, the herald chosen to speak the season's truce words lies dead on the altar steps.
+Every Helionite city-state sends athletes and a herald to [[place-gamessanct|the Sanctuary of the Games]] in Theldin, the festival month ([[lore-helladcal|the Hellád Calendar]]), and the heralds swear the truce at the altar before the events begin. The Games are where rivals settle a year's quarrels in running, wrestling and the chariot, and the months between one Games and the proclamation of the next are the months in which [[lore-heladtruce|the Truce of the Games]] lets them fight. This frame runs through one such year in [[place-helionis|Helionis]], from the Games to the closing of the sea lanes in Khemion. [[affiliation-athenikos|Ghenthos]] and [[affiliation-korinthea|Marthelea]] are the principal rivals at the Games, scholarship and commerce against justice and honor. The [[affiliation-kostaros2|City-State of Kostaros]] competes and has no seat on the bench of arbiters, and it resents the exclusion. On the morning the Games open, the herald chosen to speak the season's truce words lies dead on the altar steps.
 
 ## The Situation and the Stakes {#the-situation}
 
-**The rivals.** Athenikos is held by its wealthy patron families, and its assembly spends the gold of [[place-rakiria|Rakiria]] on the fleet and the mint. Korinthea is held by its patron families through its council, and its law is kept by the judges of the [[place-tmplrdvn|Temple of Árdavon]], whose High Judge, [[being-dumarsrfrs|Dumares Rafiros]], holds every party to its oath. The two compete in everything, and this season the Games are where the quarrel is sharpest. At the Sanctuary one city-state claims that another's oath-tablet was forged in a later century to hide a broken truce, and the heralds of both have asked the priests to inspect it. The opening adventure takes the two rivals as the two city-states in that quarrel.
+**The rivals.** Ghenthos is held by its wealthy patron families, and its assembly spends the gold of [[place-rakiria|Rakiria]] on the fleet and the mint. Marthelea is held by its patron families through its council, and its law is kept by the judges of the [[place-tmplrdvn|Temple of Árdavon]], whose High Judge, [[being-dumarsrfrs|Dumares Rafiros]], holds every party to its oath. The two compete in everything, and this season the Games are where the quarrel is sharpest. At the Sanctuary one city-state claims that another's oath-tablet was forged in a later century to hide a broken truce, and the heralds of both have asked the priests to inspect it. The opening adventure takes the two rivals as the two city-states in that quarrel.
 
 **The seatless.** Kostaros joined the Games later than the older six. They let it compete and do not seat it among the arbiters, so it keeps the Truce and competes under it without any voice in enforcing it. It holds none of the hinterland towns, it feeds its cities by sea, and its envoys come to the Sanctuary carrying a petition the bench has refused to hear.
 
@@ -63,14 +63,14 @@ The bench of arbiters
 The priests of the Sanctuary
 : Keepers of the altar and the oath-tablets for no city-state in particular. This season they cleanse a stained altar only when the bench names who paid for the death, and they say nothing of the disputed tablet until the altar is clean.
 
-[[affiliation-athenikos|Athenikos]], the scholarly and mercantile city
+[[affiliation-athenikos|Ghenthos]], the scholarly and mercantile city
 : Its patron families want the Games to go on and their own names kept clear. Its envoys answer questions with questions and offer their records.
 
-[[affiliation-korinthea|Korinthea]], the city of law and the temple
+[[affiliation-korinthea|Marthelea]], the city of law and the temple
 : Its envoys want the guilty named by the book and the honor of its judges beyond question, and they fear a verdict resting on a rumor that the temple has to overturn.
 
 [[being-dumarsrfrs|Dumares Rafiros]], High Judge of the Temple
-: The regional head of the temple's judges, beneath the Volsarnor, the one High Judge of the [[affiliation-ardavon|Faith of Árdavon]]. Korinthea's council consults him on law and civic honor. Whether he comes to the Sanctuary is the Game Master's choice, and if he does, every delegation watches him.
+: The regional head of the temple's judges, beneath the Volsarnor, the one High Judge of the [[affiliation-ardavon|Faith of Árdavon]]. Marthelea's council consults him on law and civic honor. Whether he comes to the Sanctuary is the Game Master's choice, and if he does, every delegation watches him.
 
 [[affiliation-kostaros2|Kostaros]], the seatless
 : Its envoys want the bench to hear them at last, and fear being named guilty because they have no seat to answer from. They are loud, and they are the first to be shouted at.
@@ -137,7 +137,7 @@ The frame ties no strand to another's culprit. The late ship at Kostaros is the 
 : The seatless city and its bread: _The empty hold_, _The silent bench_ and _The quay at night_.
 
 [[place-tmplrdvn|Temple of Árdavon]]
-: Korinthea's law: _The grievance_ and _The stones_.
+: Marthelea's law: _The grievance_ and _The stones_.
 
 [[place-thyrnelbrry|Library of Thirenae]]
 : The book: _The missing inventory_ and _The line_.

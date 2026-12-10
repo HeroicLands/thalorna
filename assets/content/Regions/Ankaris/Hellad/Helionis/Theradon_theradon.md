@@ -23,7 +23,7 @@ data:
         title: Freedman
         description: "Manumitted, working and trading in the city-state, and barred from the assembly for life."
       - level: 3
-        title: Metic
+        title: Sojourner
         description: "A resident foreigner, taxed and liable to the levy, with no vote and no right to own land."
       - level: 4
         title: Citizen

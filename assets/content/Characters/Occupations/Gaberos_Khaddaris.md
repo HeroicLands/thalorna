@@ -3,7 +3,7 @@ shortcode: gabrschdrs
 name: {full: Gáberos Khaddaris}
 type: being
 subType: npc
-description: "A town guard of Athenikos who polices the agorin under the magistrate and respects the scholars of the Epistémion."
+description: "A town guard of Ghenthos who polices the agorin under the magistrate and respects the scholars of the Epistémion."
 tags: [soldiery]
 data:
   icon: icon-person

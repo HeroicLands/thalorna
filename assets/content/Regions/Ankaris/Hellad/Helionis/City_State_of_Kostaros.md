@@ -23,7 +23,7 @@ data:
         title: Freedman
         description: "Manumitted, working and trading in the city, and barred from the assembly for life."
       - level: 3
-        title: Metic
+        title: Sojourner
         description: "A resident foreigner of the coast, taxed and liable to the levy, with no vote and no right to own land, whom the assembly does not ask for an opinion."
       - level: 4
         title: Citizen
@@ -42,7 +42,7 @@ data:
         description: "Held by a Citizen, elected or allotted for a year. Officer of the city's markets, walls, treasury or courts, audited at the end of the year."
         heldBy: 4
       Auditor:
-        description: "Held by a Citizen. Examiner to whom the magistrates answer for their accounts."
+        description: "Held by a Citizen. Reads each retiring magistrate's year, ledgers included, against the oath he swore at the altar of Árdavon."
         heldBy: 4
   seat: kostaros2
   population: {actual: 70000}
@@ -57,7 +57,7 @@ sohl: {system: {commonSkills: [helonclng]}}
 
 ## Overview {#overview}
 
-"Twenty years I have paid the tax and stood the levy," says a metic who has kept a shop on the Kostaros coast for that long, "and the assembly has never once asked what I think." A resident foreigner's lot is the same in every Helionite city-state, and what marks Kostaros is its land. It is a coastal city-state of about 70,000 people that governs the district around it, the [[place-kostarosdst|Kostaros District]], which takes in the city of [[place-myrtillos|Mirtelos]]. Kostaros and Mirtelos hold about 50,000 of those people, and the land cannot feed them: the city-state buys its grain by sea. An oligarchy of its wealthy patron families holds the government.
+"Twenty years I have paid the tax and stood the levy," says a sojourner who has kept a shop on the Kostaros coast for that long, "and the assembly has never once asked what I think." A resident foreigner's lot is the same in every Helionite city-state, and what marks Kostaros is its land. It is a coastal city-state of about 70,000 people that governs the district around it, the [[place-kostarosdst|Kostaros District]], which takes in the city of [[place-myrtillos|Mirtelos]]. Kostaros and Mirtelos hold about 50,000 of those people, and the land cannot feed them: the city-state buys its grain by sea. An oligarchy of its wealthy patron families holds the government.
 
 > Not to be confused with the Bizarian port town of the same name in the [[affiliation-byzarianlg|Bizarian League]], which is the city-state's daughter-port from the colonizing centuries ([[lore-daughtercts|the Daughter-Cities]]).
 
@@ -74,7 +74,7 @@ Arsir
 
 Kostaros works inside the forms the seven city-states share. The assembly of citizens is sovereign, a council chosen by lot prepares its business for a year, magistrates answer to an auditor, the citizens elect a strátimor and the arsir names the year. The patron families hold the city's government within those forms. This year's arsir is [[being-ghgnrntzns|Ghígnirion Tázines]], of a patron family in the coasting trade, who wants Kostaros seated among the arbiters before his year ends.
 
-Standing is the common Helionite ladder, and the metic's complaint belongs to its middle rung: a resident foreigner is taxed and liable to the levy, with no vote and no right to own land. A citizen by descent votes in the assembly and serves in the militia.
+Standing is the common Helionite ladder, and the sojourner's complaint belongs to its middle rung: a resident foreigner is taxed and liable to the levy, with no vote and no right to own land. A citizen by descent votes in the assembly and serves in the militia.
 
 ## Current Situation {#present}
 
@@ -108,5 +108,5 @@ Kostaros is aligned with the [[affiliation-arldnpnthn|Aureldian pantheon]] and s
 [[affiliation-thyrenae|Thirenae]], [[affiliation-pelagora|Pelagora]], [[affiliation-kalydria|Kalidria]]
 : the three leading city-states
 
-[[affiliation-theradon|Theradon]], [[affiliation-athenikos|Athenikos]], [[affiliation-korinthea|Korinthea]]
+[[affiliation-theradon|Theradon]], [[affiliation-athenikos|Ghenthos]], [[affiliation-korinthea|Marthelea]]
 : the rest of the seven

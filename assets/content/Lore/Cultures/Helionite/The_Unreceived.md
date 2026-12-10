@@ -3,7 +3,7 @@ shortcode: unreceived
 name: {full: The Unreceived, en: [The Levy on the Plain]}
 type: lore
 subType: literature
-description: "The choral odes of Theldos's tragedy of the Sour Plain, whose chorus is the dead levy of Korinthea standing in its ranks on the anniversary: the march out in the morning, the man on the rise who has no mask and no lines, the working that turned, the herald at the ring of stones who calls and cannot cross, the city that will not say it, and the ranks kept for an order that has not come."
+description: "The choral odes of Theldos's tragedy of the Sour Plain, whose chorus is the dead levy of Marthelea standing in its ranks on the anniversary: the march out in the morning, the man on the rise who has no mask and no lines, the working that turned, the herald at the ring of stones who calls and cannot cross, the city that will not say it, and the ranks kept for an order that has not come."
 tags: [helionis]
 data:
   culture: helioniteclt
@@ -24,9 +24,9 @@ data:
 # terran_analog: "Greek tragedy's choral odes, for the strophe and antistrophe matched line for line, the epode that stands after them, the parodos and the exodos, and the kommos the chorus sings with an actor; Aeschylus's Persians, a tragedy of a recent defeat staged before an audience that remembered it; and the Athenian fine on Phrynichus for staging the fall of Miletus, for a city's anger at a play that says aloud what it wishes unsaid."
 ---
 
-**The Unreceived** is a tragedy by [Theldos]{.name data-type="being/npc"} of [[affiliation-kalydria|Kalidria]], written for the city's theater festival in the classical years, and its odes are what survives of it in the schools; the spoken scenes are copied less often and in fewer hands. Its chorus is the dead levy of [[affiliation-korinthea|Korinthea]], standing in its ranks on [[place-sourplain|the Sour Plain]] on the anniversary of [[lore-heladturnedwrk|the Turned Working]], and the whole play passes on that one day. The chorus sings in the matched stanzas of the Helionite stage: a turn, an answering turn of the same length and shape, and a stand after them that the whole chorus sings together without moving.
+**The Unreceived** is a tragedy by [Theldos]{.name data-type="being/npc"} of [[affiliation-kalydria|Kalidria]], written for the city's theater festival in the classical years, and its odes are what survives of it in the schools; the spoken scenes are copied less often and in fewer hands. Its chorus is the dead levy of [[affiliation-korinthea|Marthelea]], standing in its ranks on [[place-sourplain|the Sour Plain]] on the anniversary of [[lore-heladturnedwrk|the Turned Working]], and the whole play passes on that one day. The chorus sings in the matched stanzas of the Helionite stage: a turn, an answering turn of the same length and shape, and a stand after them that the whole chorus sings together without moving.
 
-The play took no prize. Kalidria revives it seldom, and the patron family that pays for a revival does not say so beforehand. Theldos gives the mage-warlord a part with no mask and no lines: an actor stands on a block at the back of the stage through the whole play, in his own face, and says nothing, and the chorus never turns to look at him. No Helionite or Vilérian record names the warlord, and the play keeps the record's silence on purpose. The speaking parts are a Korinthean herald who comes to the ring of stones each year, a mother of the levy who comes with him once and does not come again, and a judge of the [[place-tmplrdvn|Temple of Árdavon]] in [[place-korinthea2|Korinthea]] who walks the ring and records where the stones stand.
+The play took no prize. Kalidria revives it seldom, and the patron family that pays for a revival does not say so beforehand. Theldos gives the mage-warlord a part with no mask and no lines: an actor stands on a block at the back of the stage through the whole play, in his own face, and says nothing, and the chorus never turns to look at him. No Helionite or Vilérian record names the warlord, and the play keeps the record's silence on purpose. The speaking parts are a Marthelean herald who comes to the ring of stones each year, a mother of the levy who comes with him once and does not come again, and a judge of the [[place-tmplrdvn|Temple of Árdavon]] in [[place-korinthea2|Marthelea]] who walks the ring and records where the stones stand.
 
 Between the odes, the scenes are given here as the schools summarize them.
 
@@ -125,7 +125,7 @@ all at once, with the noise of it after./
 We shouted. We had won. We shouted the city's name./
 And then the sky behind the legion was full of wings.
 
-The herald of Korinthea comes to the ring with his staff. He calls across the stones for the dead, in the words the heralds use after every battle between the cities. The chorus hears him. The mother has come with him, and asks him to cross, and he steps over the ring and walks out into the grey grass; the scene ends with him walking, and the next opens with him standing again at the ring, at evening, where he began.
+The herald of Marthelea comes to the ring with his staff. He calls across the stones for the dead, in the words the heralds use after every battle between the cities. The chorus hears him. The mother has come with him, and asks him to cross, and he steps over the ring and walks out into the grey grass; the scene ends with him walking, and the next opens with him standing again at the ring, at evening, where he began.
 :::
 
 ::: {.verse form=choral-ode lang=helo enc=helohelonikaenc work=first scan=tetrameter}
@@ -165,7 +165,7 @@ Thareth rhéthasin ónomir er pólithar./
 Koum tothel ouranir opith leghethon/
 ésarin plir, plir er pterathin.
 
-[Kerukhir er Korinthea hikarin prou lithokir frun skathir. Heir kaleitharin dian lithorin pir thaner, frun lékhisir thin kerukhir rhéthasin huster plum makhethin metheir pólithar. Kumethos akherin heir. Mathira hikarin frun heir, koum erotharin heir érkharin dian, koum heir érkharin dian lithokir koum badhelin esor polithir klorin. Mérin pautharin hoseth heir badhelin, koum mérin efeth anoigharin frun heir ethel statharin enth lithokir, in hespethin, enth tofelin er arkhidhin er heir.]{.direction}
+[Kerukhir er Marthelea hikarin prou lithokir frun skathir. Heir kaleitharin dian lithorin pir thaner, frun lékhisir thin kerukhir rhéthasin huster plum makhethin metheir pólithar. Kumethos akherin heir. Mathira hikarin frun heir, koum erotharin heir érkharin dian, koum heir érkharin dian lithokir koum badhelin esor polithir klorin. Mérin pautharin hoseth heir badhelin, koum mérin efeth anoigharin frun heir ethel statharin enth lithokir, in hespethin, enth tofelin er arkhidhin er heir.]{.direction}
 :::
 
 : The Lament at the Ring {#lament}
@@ -443,7 +443,7 @@ koum heurarin herin statharin.
 [[lore-bloodfield|Blood-fields]]
 : what a withering is, and why the unreceived dead stand on it
 
-[[affiliation-korinthea|Korinthea]] and the [[place-tmplrdvn|Temple of Árdavon]]
+[[affiliation-korinthea|Marthelea]] and the [[place-tmplrdvn|Temple of Árdavon]]
 : the city that has not said it, and the temple that keeps its law
 
 [[affiliation-kalydria|Kalidria]]

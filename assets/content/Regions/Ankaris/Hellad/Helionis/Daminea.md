@@ -3,7 +3,7 @@ shortcode: daminea
 name: {full: Daminea}
 type: place
 subType: settlement
-description: "A walled caravan town of about 2,800 at the foot of the last ridge, over a seasonal marsh on the road to the inland seas, held by Athenikos, living on the wool and horse trade of the steppe margin and buying its bread from the farms upstream."
+description: "A walled caravan town of about 2,800 at the foot of the last ridge, over a seasonal marsh on the road to the inland seas, held by Ghenthos, living on the wool and horse trade of the steppe margin and buying its bread from the farms upstream."
 tags: [town, caravan]
 data:
   demonym: null
@@ -14,7 +14,7 @@ data:
   type: town
   government: athenikos
   packFolder: helionis
-  notes: "A walled caravan town of about 2,800 at the foot of the last ridge, over a seasonal marsh on the road to the inland seas, held by Athenikos, living on the wool and horse trade of the steppe margin and buying its bread from the farms upstream."
+  notes: "A walled caravan town of about 2,800 at the foot of the last ridge, over a seasonal marsh on the road to the inland seas, held by Ghenthos, living on the wool and horse trade of the steppe margin and buying its bread from the farms upstream."
 ---
 
 ## Overview {#overview}
@@ -29,7 +29,7 @@ The farms that feed it lie upstream, in the mouth of the river's valley, a few v
 
 ## Who Rules and Keeps Order {#who-rules}
 
-Daminea is held by [[affiliation-athenikos|Athenikos]], whose wall-warden commands a garrison with a strong mounted wing, since a town that sells horses cannot afford to lack them. A horse-fair council of the drovers' headmen and the town's dealers sets the days of the market, the grazing rules and the truce that holds in the square.
+Daminea is held by [[affiliation-athenikos|Ghenthos]], whose wall-warden commands a garrison with a strong mounted wing, since a town that sells horses cannot afford to lack them. A horse-fair council of the drovers' headmen and the town's dealers sets the days of the market, the grazing rules and the truce that holds in the square.
 
 ## The Present {#present}
 
@@ -45,7 +45,7 @@ The steppe clans that come to the fair are the same ones whose raiding bands com
 [[place-khaddaria|Khaddaria]]
 : the hinterland and its twelve towns
 
-[[affiliation-athenikos|Athenikos]]
+[[affiliation-athenikos|Ghenthos]]
 : the city-state that holds the town
 
 [[being-wllwrdnhntrlnd|Wall-Warden of the Hinterland Towns]]

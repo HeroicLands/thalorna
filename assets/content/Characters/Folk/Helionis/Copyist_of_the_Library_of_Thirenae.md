@@ -408,7 +408,7 @@ A Copyist of the Library of Thirenae is a young woman in a plain wool dress with
 
 **Copyist of the [[place-thyrnelbrry|Library of Thirenae]]. Answers to the head librarian.**
 
-The library hires copyists to copy worn codices before they fall apart, to keep the desk where readers take codices out each morning and return them at closing, and to write the slips for the volumes waiting in the bindery for the binder's cart. They are paid by the page and by the evening. Most of them are metics or the daughters of poor citizens.
+The library hires copyists to copy worn codices before they fall apart, to keep the desk where readers take codices out each morning and return them at closing, and to write the slips for the volumes waiting in the bindery for the binder's cart. They are paid by the page and by the evening. Most of them are sojourners or the daughters of poor citizens.
 
 ## Background
 
@@ -440,7 +440,7 @@ She has no family in Thirenae, and she is too proud to ask anyone for help or fo
 
 ### Affiliations
 
-- **[[affiliation-thyrenae|City-State of Thirenae]]**: a metic, hired by the library.
+- **[[affiliation-thyrenae|City-State of Thirenae]]**: a sojourner, hired by the library.
 
 ## Plot Hooks
 

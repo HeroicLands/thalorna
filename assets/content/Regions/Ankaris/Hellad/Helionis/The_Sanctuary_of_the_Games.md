@@ -29,7 +29,7 @@ The cities of the peninsulas first met here about 880 BF to settle a year's quar
 
 ## What Is There Now {#present}
 
-The sanctuary is the seat of the [[affiliation-ctysttshlns|City-States of Helionis]] and the one place all seven meet. The assembly of envoys sits here, each city-state sending its own, and the bench of arbiters keeps the Truce of the Games from here, without an army, a revenue or the power to order a city-state. Kostaros sends athletes and a herald but has no seat on the bench, and it resents the exclusion. One city-state now claims that another's oath-tablet was forged in a later century to hide a broken truce, and the heralds of both have asked the priests to inspect it. This season [[affiliation-athenikos|Athenikos]] and [[affiliation-korinthea|Korinthea]] are the principal rivals at the Games, scholarship and commerce against justice and honor.
+The sanctuary is the seat of the [[affiliation-ctysttshlns|City-States of Helionis]] and the one place all seven meet. The assembly of envoys sits here, each city-state sending its own, and the bench of arbiters keeps the Truce of the Games from here, without an army, a revenue or the power to order a city-state. Kostaros sends athletes and a herald but has no seat on the bench, and it resents the exclusion. One city-state now claims that another's oath-tablet was forged in a later century to hide a broken truce, and the heralds of both have asked the priests to inspect it. This season [[affiliation-athenikos|Ghenthos]] and [[affiliation-korinthea|Marthelea]] are the principal rivals at the Games, scholarship and commerce against justice and honor.
 
 ## Who Goes
 

@@ -3,7 +3,7 @@ shortcode: habdnghnds
 name: {full: Habidon Ghanides}
 type: being
 subType: npc
-description: "A giant Helionite marine of Athenikos, the oldest in his detachment, who has refused every promotion to officer."
+description: "A giant Helionite marine of Ghenthos, the oldest in his detachment, who has refused every promotion to officer."
 tags: [soldiery]
 data:
   icon: icon-person

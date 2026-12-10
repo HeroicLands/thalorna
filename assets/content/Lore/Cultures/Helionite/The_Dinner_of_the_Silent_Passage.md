@@ -96,7 +96,7 @@ Then Sfradia spoke, for the first time at any length. She said that the Silver V
 
 "He said the road went down a long way, and that others were on it, going down, the dead of the battle, both cities, and some of them he knew. Nobody spoke. They went down until they came to a wall, a long wall of black stone, and a gate in it, and the gate was black, and there were vines on it, and the vines were made of the bones of hands, and they moved a little, as vines move in a wind, though there was no wind.
 
-"And before the gate there was an open place paved with stone, and around it on three sides were steps, rising, as the steps rise around the agorin of Pelagora where you hold your assembly, Thálimos, or around the theater at [[place-kalydria2|Kalidria]]. And on the steps were the dead. More dead than he could count, all the dead there had ever been, sitting in their cities, the way the citizens sit by their tribes in the assembly, and every city had its own steps. He saw ours, and he saw yours, and he saw Kalidria's and [[affiliation-korinthea|Korinthea]]'s and the others, and beyond them steps of cities he did not know, and beyond those more steps, going up into the gray, so many that they were like the hillside of olives seen from the sea.
+"And before the gate there was an open place paved with stone, and around it on three sides were steps, rising, as the steps rise around the agorin of Pelagora where you hold your assembly, Thálimos, or around the theater at [[place-kalydria2|Kalidria]]. And on the steps were the dead. More dead than he could count, all the dead there had ever been, sitting in their cities, the way the citizens sit by their tribes in the assembly, and every city had its own steps. He saw ours, and he saw yours, and he saw Kalidria's and [[affiliation-korinthea|Marthelea]]'s and the others, and beyond them steps of cities he did not know, and beyond those more steps, going up into the gray, so many that they were like the hillside of olives seen from the sea.
 
 "And in the middle of the open place, before the gate, there was a stone. Not a high stone. A flat stone, a little raised, the size of the speaker's stone in the agorin. And in the gate, in the shadow of it, there was someone standing. Ghignis did not see his face. He said there was no face to see, or that there was a face and it would not let itself be looked at. He stood in the gate and said nothing. That is all Ghignis said of him, and all he could say: that he said nothing, and that his silence was the loudest thing in the place.
 
@@ -146,13 +146,13 @@ Then Sfradia spoke, for the first time at any length. She said that the Silver V
 
 "And Ghignis asked if the herald could not go out to them, since heralds cross every field. And the herald said: I have tried. I walk out on the grass, and the grass is long, and I walk all day, and at evening I am standing here again, where I started. No herald can cross that field, here or there. Only their own city can bring them in, by saying it."
 
-Thálimos was quiet for a time. Then he said: "That is Korinthea."
+Thálimos was quiet for a time. Then he said: "That is Marthelea."
 
 "I did not say so," said Dokhis. "Ghignis did not say so. The herald did not say so."
 
-"It is an argument against Korinthea. You are telling me a story to say that Korinthea's assembly should vote the rite."
+"It is an argument against Marthelea. You are telling me a story to say that Marthelea's assembly should vote the rite."
 
-"It is an argument against every city that has a thing it has not said. Korinthea is only the one whose silence has a field. Does Pelagora have nothing it has not said? Does Thirenae? We have spat on the pavement by your bronze copy since the day it was cast, Thálimos, and we have never once asked aloud in our own assembly what our own mages did in the war before your city treated. We say it was the warlords. We say they were not ours. Some of them were ours."
+"It is an argument against every city that has a thing it has not said. Marthelea is only the one whose silence has a field. Does Pelagora have nothing it has not said? Does Thirenae? We have spat on the pavement by your bronze copy since the day it was cast, Thálimos, and we have never once asked aloud in our own assembly what our own mages did in the war before your city treated. We say it was the warlords. We say they were not ours. Some of them were ours."
 
 "Some of them were," said Thálimos. "That is true."
 
@@ -188,7 +188,7 @@ Then Sfradia set down her cup, and spoke, and what she said is the reason, I thi
 
 Dokhis did not answer.
 
-"A metic has no assembly," she said. "He paid his tax and stood the levy and died, and the city he lived in does not say his name in its rites, because he was not of it, and his own city is across the sea, and does not know he is dead. A freedman is barred from the assembly for life. Is he barred from the steps? A slave has no standing before the law except through his owner. When he goes up on the stone, who stands up and says we heard? Whose priests say his name? Ghignis saw citizens. Did he see anyone else?"
+"A sojourner has no assembly," she said. "He paid his tax and stood the levy and died, and the city he lived in does not say his name in its rites, because he was not of it, and his own city is across the sea, and does not know he is dead. A freedman is barred from the assembly for life. Is he barred from the steps? A slave has no standing before the law except through his owner. When he goes up on the stone, who stands up and says we heard? Whose priests say his name? Ghignis saw citizens. Did he see anyone else?"
 
 "His sister said," said Dokhis slowly, "that he spoke of a door. A small door in the wall beside the great gate, and people going through it, people who were not on the steps. He did not see who they were, or what they said, or whether anyone heard them. He said that the Silent Judge looked at that door too."
 

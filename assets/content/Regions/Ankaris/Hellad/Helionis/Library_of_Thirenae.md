@@ -29,7 +29,7 @@ In Thirenae's agorin, before the library, stands Thirenae's keel-stone, the ston
 
 The library belongs to the common assembly of the [[affiliation-panepistmm|Epistémion]] at Thirenae, and a head librarian whom the assembly chooses keeps it. It is open to the scholars of the colleges, and to others by letter. Scholars and students come to read. A philosophical council of senior scholars of the great academies and the heads of Thirenae's oldest families governs [[affiliation-thyrenae|Thirenae]] around the library, and power in Thirenae follows intellectual prestige, so the most influential citizens are the most respected thinkers.
 
-A student from abroad who stays to study is a metic, taxed and liable to the levy, with no vote and no right to own land. A person can earn the most prestigious education in the west and never vote in the city-state that gave it.
+A student from abroad who stays to study is a sojourner, taxed and liable to the levy, with no vote and no right to own land. A person can earn the most prestigious education in the west and never vote in the city-state that gave it.
 
 The colleges of the [[affiliation-panepistmm|Epistémion]] stand around the library, among them the [[affiliation-cllgofethcs|College of Ethics]], which gives foreign students its guide to Helionis in their first week.
 

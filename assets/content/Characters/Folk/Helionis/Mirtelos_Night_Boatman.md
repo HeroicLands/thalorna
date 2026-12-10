@@ -401,7 +401,7 @@ A Mirtelos Night Boatman is a lean, sun-dark man with rope-hard hands and a knif
 
 **Rows a lighter for hire on the waterfront of [[place-myrtillos|Mirtelos]]. Asks few questions.**
 
-A Mirtelos Night Boatman rows a lighter between the quays of Mirtelos and the ships that lie in the roads: he carries a master ashore, a factor out to his ship, a cargo too small to bring a hull to the quay, or a message to a ship that has not yet come in. He works for whoever pays, at any hour. Boatmen of this kind are metics and freedmen as often as citizens, and they know every vessel on the coast by its rig.
+A Mirtelos Night Boatman rows a lighter between the quays of Mirtelos and the ships that lie in the roads: he carries a master ashore, a factor out to his ship, a cargo too small to bring a hull to the quay, or a message to a ship that has not yet come in. He works for whoever pays, at any hour. Boatmen of this kind are sojourners and freedmen as often as citizens, and they know every vessel on the coast by its rig.
 
 ## Background
 
@@ -433,7 +433,7 @@ He talks too much in drink and is afraid of anyone with the power to send him to
 
 ### Affiliations
 
-- **[[affiliation-kostaros2|City-State of Kostaros]]**: a metic of Mirtelos, taxed and liable to the levy, with no vote.
+- **[[affiliation-kostaros2|City-State of Kostaros]]**: a sojourner of Mirtelos, taxed and liable to the levy, with no vote.
 
 ## Plot Hooks
 

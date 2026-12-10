@@ -49,7 +49,7 @@ data:
           says: >-
             A philosopher may think what he likes and teach what he thinks. The Concordat says so, and the Order has signed it.
           agrees: partly
-          withholds: that the Order's own scholars set the line between thinking and doing
+          withholds: that a Reader of the Line can rule a lesson practice and pass the teacher to the Order
         - by: affiliation-ordoarcanis
           says: >-
             The Helionis chapter agreed terms with two councils, and the terms are kept. Practice is the Order's, and theory is a conversation.
@@ -57,7 +57,7 @@ data:
           withholds: why the chapter agreed to a conversation at all
       unresolved:
         - why the chapter agreed to the Concordat, which neither the councils' minutes nor the chapter's record state
-        - where the line between theory and practice falls in a single lesson, which the Concordat leaves to the teacher's judgment
+        - where the line between theory and practice falls in a single lesson, which the Concordat leaves to the teacher's judgment until a Reader of the Line is asked, and whose ruling holds for that act alone
 ---
 
 A teacher of the [[affiliation-panepistmm|Epistémion]] (the Academy of Knowledge) at [[place-thyrenae2|Thirenae]] will tell a student that a lesson on the nature of the elements is philosophy, and that the same lesson with the student's hand held out over a flame is a matter for the [[affiliation-ordoarcanis|Order]]. Where one lesson turns into the other is the oldest argument of the Concordat.
@@ -80,9 +80,15 @@ The line between theory and practice is blurred, and both the councils and the O
 
 The Order's [[affiliation-sekran|The Arcane Inquisition]] (the Sekran) treads more carefully in Helionis than elsewhere, in the land that gave the Order its foundations.
 
+## The Reader of the Line
+
+In the years after the terms were signed the two councils added an office to hold the argument: the **Reader of the Line**. A Reader is drawn by lot for one year from the teachers of the colleges who hold no license from the Order, and he sits in Thirenae or Theradon according to where the act was done. A teacher, a student or the chapter may bring an act before him: a lesson, a demonstration, a hand held out over a flame. He hears the teacher and the chapter's advocate, rules whether the act was theory or practice, and writes the ruling and its reasons on a tablet kept in the college.
+
+A ruling of theory binds the city's courts and the chapter alike, and the act goes unpunished. A ruling of practice passes the man to the Order, which treats him as an unlicensed practitioner. Either ruling holds for that act alone: a Reader's tablet is cited in the next hearing and never binds the next Reader, so the line moves with each year's lot, and the chapter keeps a copy of every tablet. The Order may attend and argue; it may not overrule, and it has never asked the councils to abolish the office.
+
 ## What the Concordat Left
 
-- **The line between theory and practice**, which both sides exploit.
+- **The line between theory and practice**, which both sides exploit and which the Reader of the Line redraws one act at a time.
 - **Unlicensed practitioners**, commoner here than anywhere else in the Order's reach.
 - **The Sekran's caution** in the Helionite cities.
 - **The colleges' standing**, as places where arcane theory is taught beside ethics, logic and law.

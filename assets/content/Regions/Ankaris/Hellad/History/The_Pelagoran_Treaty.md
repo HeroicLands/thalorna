@@ -3,7 +3,7 @@ shortcode: heladpelagtrty
 name: {full: The Pelagoran Treaty, en: [The Separate Peace]}
 type: lore
 subType: history
-description: "In 314 BF, with Theradon and Korinthea fallen, Pelagora's assembly votes to treat alone, and its strátimor makes the terms: the city becomes the Republic's naval ally, keeps its fleet, its walls and its overseas daughter-cities, and lends its ships to the blockade of the cities still fighting."
+description: "In 314 BF, with Theradon and Marthelea fallen, Pelagora's assembly votes to treat alone, and its strátimor makes the terms: the city becomes the Republic's naval ally, keeps its fleet, its walls and its overseas daughter-cities, and lends its ships to the blockade of the cities still fighting."
 tags: [history, hellad, federationage]
 data:
   packFolder: helionis
@@ -13,7 +13,7 @@ data:
       depth: region
       sources: [place-helionis, affiliation-pelagora, place-pelagora2, affiliation-vylarinmpr]
       summary: >-
-        With Theradon and Korinthea gone and the Riders over the coast, Pelagora's assembly votes to treat separately. The strátimor Dokharos Ársides makes the terms: Pelagora becomes the Republic's naval ally, keeps its fleet, its walls and its overseas daughter-cities, and lends its ships to the blockade of the cities still fighting. A bronze copy of the Treaty is set up in Pelagora's agorin.
+        With Theradon and Marthelea gone and the Riders over the coast, Pelagora's assembly votes to treat separately. The strátimor Dokharos Ársides makes the terms: Pelagora becomes the Republic's naval ally, keeps its fleet, its walls and its overseas daughter-cities, and lends its ships to the blockade of the cities still fighting. A bronze copy of the Treaty is set up in Pelagora's agorin.
       standing: attested
       names:
         - {name: the Pelagoran Treaty, by: affiliation-pelagora}
@@ -42,7 +42,7 @@ data:
           note: the war is what makes a city's separate peace worth buying
         - event: lore-heladturnedwrk
           how: caused
-          note: the fall of Korinthea shows what a city that refuses will lose
+          note: the fall of Marthelea shows what a city that refuses will lose
       accounts:
         - by: affiliation-pelagora
           says: >-
@@ -64,7 +64,7 @@ The bronze copy of **the Pelagoran Treaty** stands in [[place-pelagora2|Pelagora
 
 ## The Vote
 
-By 314 BF [[affiliation-theradon|Theradon]] had been taken and [[affiliation-korinthea|Korinthea]] had opened its gates after [[lore-heladturnedwrk|the Turned Working]], and the [Dragon Riders]{.name data-type="affiliation"} were over the coast. [[affiliation-pelagora|Pelagora]]'s assembly met in the agorin and voted by show of hands to treat alone. The strátimor [Dokharos Ársides]{.name data-type="being/npc"} made the terms.
+By 314 BF [[affiliation-theradon|Theradon]] had been taken and [[affiliation-korinthea|Marthelea]] had opened its gates after [[lore-heladturnedwrk|the Turned Working]], and the [Dragon Riders]{.name data-type="affiliation"} were over the coast. [[affiliation-pelagora|Pelagora]]'s assembly met in the agorin and voted by show of hands to treat alone. The strátimor [Dokharos Ársides]{.name data-type="being/npc"} made the terms.
 
 ## The Terms
 
@@ -80,7 +80,7 @@ Pelagora became the [Vilérian Republic]{.name data-type="affiliation/polity"}'s
 
 ## See Also {#see-also}
 
-- [[lore-heladturnedwrk|The Turned Working]]—the fall of Korinthea
+- [[lore-heladturnedwrk|The Turned Working]]—the fall of Marthelea
 - [[lore-heladthyrsiege|The Siege of Thirenae]]—the blockade's last target
 - [[lore-daughtercts|The Daughter-Cities]]—how Pelagora came to hold Bethua
 - [[affiliation-pelagora|Pelagora]] · [[place-pelagora2|the town of Pelagora]]

@@ -44,7 +44,7 @@ This is a library mystery with a quarrel over the right to teach inside it. The 
 | Body                                                                                                  | Wants                                                                           | Fears                                                                     |
 | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
 | The College of Ethics, through its [[being-cllgethlctrr\|lecturer]]                                   | the codex found and entered in the student's name, and the presses kept open    | the assembly closing the presses on a theft its own student is blamed for |
-| The [[being-cllgethstdnt\|student]] who made the find                                                 | her letter restored and her name cleared                                        | being sent down and left a metic with no college in a foreign town        |
+| The [[being-cllgethstdnt\|student]] who made the find                                                 | her letter restored and her name cleared                                        | being sent down and left a sojourner with no college in a foreign town    |
 | The [[being-hdlbrrnthrn\|head librarian]]                                                             | the codex back in its press before she answers to the assembly                  | being the head librarian under whom the library lost a book               |
 | The Order's [[being-thrnrdrclrk\|clerk]] at Thirenae                                                  | the codex out of the library before anyone witnesses it, and the presses closed | his name set beside the loss                                              |
 | The [[affiliation-velvethand\|Velvet Hand]]                                                           | the clerk's price, and the copyist it is courting made into a member            | its woman in Thirenae seen at the binder's yard                           |
@@ -146,7 +146,7 @@ The scenario fixes the shape of the mystery and leaves these choices to the tabl
 - **Whether the chapter ordered it.** The Order answers to the state as a body and never as individuals. If the chapter ordered the clerk to get the codex, [[being-amitharabish|Amithara Bisanis]], a marendos who speaks for the chapter, stands by him at the assembly and says the codex was arcane lore the library had no right to keep. If he acted alone, hoping to bring the chapter a prize, the chapter disowns him the moment he is named, and he is alone.
 - **The names.** The student, the copyist, the lecturer, the head librarian, the clerk, the hetairin and the scholar who wrote the dialogue are unnamed here; name them from the [[skill-helonclng|Helonik]] naming traditions if the table needs names. The student is a foreigner, and her name comes from her own country's tradition.
 - **The library's rules.** The scenario assumes that the porters search every satchel at the door at closing, that the binder's cart goes out once each week under the head librarian's sealed list, and that the porters count the volumes on the cart and open none of them. A Game Master who changes the rules gives the copyist another way to get the codex out on the sixth day.
-- **The law on the theft.** A theft from the library is the common assembly's business while the thief is a member of a college, and the student is one. The copyist is not; she is a hired copyist and a metic, and if the library accuses her, the courts of Thirenae try her for theft. The scenario assumes the courts fine a thief the worth of what was taken and expel a metic who cannot pay. A Game Master who changes the law keeps the copyist frightened of something else.
+- **The law on the theft.** A theft from the library is the common assembly's business while the thief is a member of a college, and the student is one. The copyist is not; she is a hired copyist and a sojourner, and if the library accuses her, the courts of Thirenae try her for theft. The scenario assumes the courts fine a thief the worth of what was taken and expel a sojourner who cannot pay. A Game Master who changes the law keeps the copyist frightened of something else.
 - **Who can be the second witness.** Any scholar of a college other than the College of Ethics may witness. If a member of the party holds standing in a college of the Epistémion, at Thirenae or at a chapterhouse abroad, the Game Master decides whether the head librarian accepts that standing. Scene Five gives the scholar of Logic's reason for withdrawing and the ways to win a witness.
 
 ## Hooks {#hooks}
@@ -171,7 +171,7 @@ Read or paraphrase:
 
 **Purpose.** The commission. Put the party at the side of the student who is blamed, and let it hear what she found.
 
-**Situation.** The [[being-cllgethlctrr|lecturer]] brings the party to a shaded court of the [[affiliation-cllgofethcs|College of Ethics]], where the [[being-cllgethstdnt|student]] sits on a bench with her notebook in her lap. He tells the party that a codex has vanished from the library, that the student was the last to have it, and that the head librarian has suspended her letter of admission. If the assembly sends her down, she is a metic in a foreign town with no college, and the Order's petition goes before the assembly with a theft behind it.
+**Situation.** The [[being-cllgethlctrr|lecturer]] brings the party to a shaded court of the [[affiliation-cllgofethcs|College of Ethics]], where the [[being-cllgethstdnt|student]] sits on a bench with her notebook in her lap. He tells the party that a codex has vanished from the library, that the student was the last to have it, and that the head librarian has suspended her letter of admission. If the assembly sends her down, she is a sojourner in a foreign town with no college, and the Order's petition goes before the assembly with a theft behind it.
 
 **NPCs and threats.**
 
@@ -331,7 +331,7 @@ If the student speaks for herself, the assembly hears a frightened foreigner. If
 
 - The binder's cart goes out at dawn on the sixth day, the Hand's woman lifts the codex at the binder's yard, and the clerk sends it out of Thirenae in the afternoon.
 - The copyist is paid, and the Velvet Hand makes her a member.
-- The assembly sends the student down, and she leaves Thirenae a metic with no college and an unpaid landlady.
+- The assembly sends the student down, and she leaves Thirenae a sojourner with no college and an unpaid landlady.
 - The petition passes narrowly, and the presses of arcane theory are closed to readers without the chapter's leave.
 - The colleges keep the day of the Commissioners' Gate in silence, and the students of the College of Ethics call the closed presses the second gate.
 

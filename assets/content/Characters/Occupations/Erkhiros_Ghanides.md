@@ -3,7 +3,7 @@ shortcode: erkhrsghnds
 name: {full: Érkhiros Ghanides}
 type: being
 subType: npc
-description: "A Helionite teamster of Korinthea with thirty years on the trade roads, trusted by regular merchants and asked for advice by younger drivers."
+description: "A Helionite teamster of Marthelea with thirty years on the trade roads, trusted by regular merchants and asked for advice by younger drivers."
 tags: [common-folk]
 data:
   icon: icon-person

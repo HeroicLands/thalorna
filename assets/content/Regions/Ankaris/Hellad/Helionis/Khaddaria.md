@@ -26,7 +26,7 @@ To the north-east the ranges end in a last ridge and fall away into stony steppe
 
 ## Who Holds It {#who-holds-it}
 
-No single power holds Khaddaria. Each of its twelve towns belongs to whichever of the seven city-states stands nearest to it, and that city-state garrisons it, appoints its wall-warden and takes its metal. [[affiliation-thyrenae|Thirenae]] holds three, [[affiliation-theradon|Theradon]] three, [[affiliation-athenikos|Athenikos]] two, [[affiliation-kalydria|Kalidria]] two and [[affiliation-korinthea|Korinthea]] two. [[affiliation-pelagora|Pelagora]] and [[affiliation-kostaros2|Kostaros]] hold none: they are the sea's polities, and the grain ships they send up the coast feed the mountains by way of the coastal belt and the passes. The hinterland's 300,000 people are counted inside the population of the city-states that hold them.
+No single power holds Khaddaria. Each of its twelve towns belongs to whichever of the seven city-states stands nearest to it, and that city-state garrisons it, appoints its wall-warden and takes its metal. [[affiliation-thyrenae|Thirenae]] holds three, [[affiliation-theradon|Theradon]] three, [[affiliation-athenikos|Ghenthos]] two, [[affiliation-kalydria|Kalidria]] two and [[affiliation-korinthea|Marthelea]] two. [[affiliation-pelagora|Pelagora]] and [[affiliation-kostaros2|Kostaros]] hold none: they are the sea's polities, and the grain ships they send up the coast feed the mountains by way of the coastal belt and the passes. The hinterland's 300,000 people are counted inside the population of the city-states that hold them.
 
 ## Places {#places}
 
@@ -36,16 +36,16 @@ The mining towns, each beside its own ore:
 - [[place-ghalirea|Ghalirea]] (Thirenae): copper, about 2,600.
 - [[place-nafrithos|Nafrithos]] (Theradon): lead and silver, about 3,200.
 - [[place-tumaron|Tumaron]] (Theradon): tin, about 2,700.
-- [[place-rakiria|Rakiria]] (Athenikos): gold, about 2,400.
+- [[place-rakiria|Rakiria]] (Ghenthos): gold, about 2,400.
 - [[place-jalimea|Jalimea]] (Kalidria): mineral pigments, about 2,200.
-- [[place-sufanos|Sufanos]] (Korinthea): alum and sulfur, about 3,400.
-- [[place-hadrithon|Hadrithon]] (Korinthea): white marble, about 2,900.
+- [[place-sufanos|Sufanos]] (Marthelea): alum and sulfur, about 3,400.
+- [[place-hadrithon|Hadrithon]] (Marthelea): white marble, about 2,900.
 
 The caravan towns, at the foot of the last ridge on the roads to the inland seas:
 
 - [[place-ussarea|Ussarea]] (Thirenae): about 2,300.
 - [[place-mubaria|Mubaria]] (Theradon): about 3,000.
-- [[place-daminea|Daminea]] (Athenikos): about 2,800.
+- [[place-daminea|Daminea]] (Ghenthos): about 2,800.
 - [[place-zarakia|Zarakia]] (Kalidria): about 2,000.
 
 ## Current Situation {#present}

@@ -20,7 +20,7 @@ The structure is a single stone, set where the heralds stood. It marks the place
 
 ## Who Is There
 
-Heralds. The herald of every Helionite city-state carries an office that is inviolable even between enemies, and he crosses any field in any war. Heralds touch the stone before the war season, and they are the people who know it.
+Heralds. The herald of every Helionite city-state carries an office that is inviolable even between enemies, and he crosses any field in any war. Heralds touch the stone before the war season, each with his city-state's warden of crossings, who seals the certificates that put a battlefield on the city-state's roll of received fields. The heralds and the wardens are the people who know the stone.
 
 The heralds of [[affiliation-pelagora|Pelagora]], [[affiliation-thyrenae|Thirenae]] and [[affiliation-kalydria|Kalidria]] met here after the war. The Pelagoran and the Thirenaean heralds place the stone on different sides of the same ridge.
 

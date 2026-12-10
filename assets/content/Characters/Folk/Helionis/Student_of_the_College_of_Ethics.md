@@ -3,7 +3,7 @@ shortcode: cllgethstdnt
 name: {full: Student of the College of Ethics}
 type: being
 subType: npc
-description: "A student from abroad at the College of Ethics in Thirenae, a metic with a letter of admission to the library, who reads the college's dialogues and argues with the Order's figure as the college teaches."
+description: "A student from abroad at the College of Ethics in Thirenae, a sojourner with a letter of admission to the library, who reads the college's dialogues and argues with the Order's figure as the college teaches."
 tags: []
 data:
   icon: icon-person
@@ -407,9 +407,9 @@ The Student of the College of Ethics is a young woman from abroad in a plain woo
 
 # Dossier {#dossier}
 
-**Student of the [[affiliation-cllgofethcs|College of Ethics]] at [[place-thyrenae2|Thirenae]]. A metic of [[affiliation-thyrenae|Thirenae]], admitted to the [[place-thyrnelbrry|Library of Thirenae]] by letter.**
+**Student of the [[affiliation-cllgofethcs|College of Ethics]] at [[place-thyrenae2|Thirenae]]. A sojourner of [[affiliation-thyrenae|Thirenae]], admitted to the [[place-thyrnelbrry|Library of Thirenae]] by letter.**
 
-Students cross [[place-midhalnrgn|Midhalión]] to read at Thirenae, and most of the College of Ethics' students are foreigners who arrive by sea at Pelagora or overland from Viléria. The college gives each of them its guide to Helionis in the first week and a letter of admission to the library, and opens its first course by asking what is wrong with the poets. A student who stays to study is a metic, taxed and liable to the levy, with no vote and no right to own land. Her letter of admission is the one thing in Thirenae that is hers by right, and the head librarian can suspend it.
+Students cross [[place-midhalnrgn|Midhalión]] to read at Thirenae, and most of the College of Ethics' students are foreigners who arrive by sea at Pelagora or overland from Viléria. The college gives each of them its guide to Helionis in the first week and a letter of admission to the library, and opens its first course by asking what is wrong with the poets. A student who stays to study is a sojourner, taxed and liable to the levy, with no vote and no right to own land. Her letter of admission is the one thing in Thirenae that is hers by right, and the head librarian can suspend it.
 
 ## Background
 
@@ -435,14 +435,14 @@ She reads fast, copies accurately and remembers an argument word for word.
 
 ### Weaknesses
 
-She has no family in Thirenae, no vote and no money, and she trusts her friends further than a metic can afford to.
+She has no family in Thirenae, no vote and no money, and she trusts her friends further than a sojourner can afford to.
 
 ## Social
 
 ### Affiliations
 
 - **[[affiliation-cllgofethcs|College of Ethics]]**: a student of the college.
-- **[[affiliation-thyrenae|City-State of Thirenae]]**: a metic, resident while she studies.
+- **[[affiliation-thyrenae|City-State of Thirenae]]**: a sojourner, resident while she studies.
 
 ## Plot Hooks
 

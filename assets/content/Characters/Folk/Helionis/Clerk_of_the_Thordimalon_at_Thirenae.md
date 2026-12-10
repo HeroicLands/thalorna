@@ -407,7 +407,7 @@ The Clerk of the Thordimalon at Thirenae is a Vilérian of thirty-odd years in a
 
 # Dossier {#dossier}
 
-**A _therman_ of the [[affiliation-ordoarcanis|Thordimalon]], lent to [[place-thyrenae2|Thirenae]] as the chapter's scribe and reader. A metic of [[affiliation-thyrenae|Thirenae]].**
+**A _therman_ of the [[affiliation-ordoarcanis|Thordimalon]], lent to [[place-thyrenae2|Thirenae]] as the chapter's scribe and reader. A sojourner of [[affiliation-thyrenae|Thirenae]].**
 
 The Order lends its _galethoi_ and _thermoi_ as scribes, readers and advisors in fields that have nothing to do with magic, and the chapter in [[place-helionis|Helionis]] keeps a clerk at Thirenae to read in the [[place-thyrnelbrry|Library of Thirenae]] and carry its business to the colleges. A _therman_ is a qualified practitioner, licensed to practice on his own, with a voice in his chapter's meetings and no vote. In Thirenae the clerk practices nothing in public. He reads by letter like any scholar, lodges the chapter's petitions with the [[affiliation-panepistmm|Epistémion]]'s common assembly, and dines with anyone who will have him.
 
@@ -442,7 +442,7 @@ He is a Vilérian among Helionites, and however polite he is, the colleges never
 ### Affiliations
 
 - **[[affiliation-ordoarcanis|Thordimalon]]**: a _therman_, lent by the chapter in Helionis as its clerk at Thirenae.
-- **[[affiliation-thyrenae|City-State of Thirenae]]**: a metic, resident on the chapter's business.
+- **[[affiliation-thyrenae|City-State of Thirenae]]**: a sojourner, resident on the chapter's business.
 
 ## Plot Hooks
 

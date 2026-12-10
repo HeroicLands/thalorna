@@ -3,7 +3,7 @@ shortcode: ghardsmrds
 name: {full: Gharidos Murades}
 type: being
 subType: npc
-description: "A Helionite longshoreman of Korinthea who has worked the docks for a decade and takes the heaviest loads."
+description: "A Helionite longshoreman of Marthelea who has worked the docks for a decade and takes the heaviest loads."
 tags: [common-folk]
 data:
   icon: icon-person

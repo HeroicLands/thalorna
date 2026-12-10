@@ -30,7 +30,7 @@ data:
 
 The adventure runs ten days, from the morning the patron hires the party to the morning the assembly of Kostaros votes. The patron families hold the city's government, and an assembly that wants a cheaper loaf has to persuade them, because they charter the grain ships and so set what bread costs. The assembly lets the grain contract for the year, and the vote on who holds it is the one point where the citizens hold the lever: the citizens of both cities walk to it, and they vote on the price of bread. The late ship is not lost. It lies in a harbor that bears the city's own name and answers to the Bizarian League, and its master will not bring it home.
 
-**The rule of the assembly.** Only a citizen speaks in the assembly. A party of foreigners and metics who want the citizens to hear what they have found must bring a citizen to say it for them, and the citizen they choose is part of what the assembly hears. This is the question every stranger is asked at a Helionite agorin: who will speak for you?
+**The rule of the assembly.** Only a citizen speaks in the assembly. A party of foreigners and sojourners who want the citizens to hear what they have found must bring a citizen to say it for them, and the citizen they choose is part of what the assembly hears. This is the question every stranger is asked at a Helionite agorin: who will speak for you?
 
 The clock assumes the run along the coast to the Bizarian harbor of [[place-kostaros|Kostaros]] is no more than about 23 leagues, since Helionis and Bizaria touch the sea along only about 80 miles between them. By [[doc-seatravel|Travel at Sea]] that is under a day each way for a coaster under sail, or one to two days for a boat under oar. The Game Master sets the distance on the map and moves the days to match.
 
@@ -193,7 +193,7 @@ Read or paraphrase:
 
 **NPCs and threats.**
 
-- **The porters**, citizens, freedmen, metics and slaves together, who talk about stopping the quays and do not agree on whether the citizens among them should vote or march.
+- **The porters**, citizens, freedmen, sojourners and slaves together, who talk about stopping the quays and do not agree on whether the citizens among them should vote or march.
 - **[[being-jdhrsbshrn|Jadharos Basiron]]**, a seaman of the late ship, back in Mirtelos and keeping to the fishermen's end of the quay. He does not say how he came home until he trusts the party.
 - **The harbor watch of Mirtelos**, who keep the quays for the magistrate and remember the night with the torches.
 - **[[being-mrtlsnghtbtm|The boatman]]**, a Mirtelos man of the night boats, who has money to drink and was away from the quays for four days after the ship was due.

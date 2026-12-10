@@ -3,7 +3,7 @@ shortcode: mrtlsqyprtr
 name: {full: Mirtelos Quay Porter}
 type: being
 subType: npc
-description: "A citizen porter of the Mirtelos quays, working beside freedmen, metics and slaves, who carries the grain ships' sacks into the warehouses and lives on the work that the ships bring."
+description: "A citizen porter of the Mirtelos quays, working beside freedmen, sojourners and slaves, who carries the grain ships' sacks into the warehouses and lives on the work that the ships bring."
 tags: []
 data:
   icon: icon-person
@@ -400,7 +400,7 @@ A Mirtelos Quay Porter is broad in the back and hard in the hands, in a sweat-da
 
 **Porter of the quays of [[place-myrtillos|Mirtelos]]. Carries what the grain ships bring.**
 
-A Mirtelos Quay Porter carries sacks, jars and bales from the holds of the ships to the warehouses on the quays, and is paid by the load. The land behind Mirtelos cannot feed the city, so the grain ships are both the porter's bread and his work, and a season of late ships is a season he goes hungry twice over. The porters of the quays are citizens, freedmen, metics and slaves working side by side, and only the citizens among them vote in the assembly of the [[affiliation-kostaros2|City-State of Kostaros]].
+A Mirtelos Quay Porter carries sacks, jars and bales from the holds of the ships to the warehouses on the quays, and is paid by the load. The land behind Mirtelos cannot feed the city, so the grain ships are both the porter's bread and his work, and a season of late ships is a season he goes hungry twice over. The porters of the quays are citizens, freedmen, sojourners and slaves working side by side, and only the citizens among them vote in the assembly of the [[affiliation-kostaros2|City-State of Kostaros]].
 
 ## Background
 
@@ -432,7 +432,7 @@ He cannot read, has no savings and is easily stirred by a speech.
 
 ### Affiliations
 
-- **[[affiliation-kostaros2|City-State of Kostaros]]**: a citizen by descent who votes in the assembly; a freedman, metic or slave porter has the rank his standing gives him and no vote.
+- **[[affiliation-kostaros2|City-State of Kostaros]]**: a citizen by descent who votes in the assembly; a freedman, sojourner or slave porter has the rank his standing gives him and no vote.
 
 ## Plot Hooks
 
