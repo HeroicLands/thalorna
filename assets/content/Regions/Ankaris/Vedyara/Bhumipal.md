@@ -181,7 +181,9 @@ The Dunhari side of the trade runs on barter and clan credit, and a caravan sett
 
 ## Outside the Ladder
 
-A person placed outside the tarona, by transgression or by birth, is excluded from the wells, the temples and the courts.
+At dusk the march companies chain off [[place-lantustal|Lantustal]], where Marupal's host lies unburned, and the people who walk that chain and reset the posts the companies find loosened each dawn are **Outcastes**. So are the salt-rakers behind the spit at [[place-sandyapur|Sandyapur]], who rake and carry the salt in pans where no household of station will stand. Bhumipal's town temples put them at about one person in fifteen, some hundred and thirty thousand of the kingdom's two million. They live where the wrist is read least: in the salt-rakers' lines, in the lean-to rows outside each stage-fort of [[place-marchroad|the march road]] and in the companies' winter camp at [[place-ludrapur|Ludrapur]]. In the towns the temple gate reads the wrist as it does anywhere in Vedyara, and the town wells are closed to them. On the road the stage-well is theirs after the herds have drunk, at the escort captain's word. The companies take Outcaste riders on what they can do with a horse, and on the road nobody asks whether the man with the lance has a station.
+
+[Murvati Kelanir]{.name data-type="being/npc"} walks the chain for the company that has gone two seasons without its full pay, and she walks it only on the nights the company pays her for in coin. Her brother rides in the same company and walks it on the other nights for nothing, and at the stage-well the two of them draw at different hours. Two of his fellow riders have asked the Martial Council for a place at its fire.
 
 ## Hooks
 

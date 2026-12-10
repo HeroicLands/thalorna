@@ -167,7 +167,11 @@ About 525 Rajepur, which had kept no soldiers since the dissolution of Mahanodi,
 
 ## Outside the Ladder
 
-A person placed outside the tarona, by transgression or by birth, is excluded from the wells, the temples and the courts.
+The roll kept at [[place-sangema|Sangema]] counts the households of the order and leaves the **Outcastes** off it. The temple's clerks put them at about one person in thirty across the six thousand janpodas, close to three million. Most live in a hamlet outside a janpoda's boundary stones and draw from the river below the fields, because every village well is closed to them. A sabhra bars them from its hall, its court and its granary, and the famine store does not reach them.
+
+The stones are their work. After each flood they walk the boundary, dig out the stones the water has shifted and set them again where the temple clerk's survey puts them. Every village has a stake in where a stone stands, and an Outcaste holds no use-right in any field, so the clerks trust no other hands to move one. Their word about a stone is never asked.
+
+The temple of Sangema lays out the lanes and camping grounds of [[place-melkaground|the Melka Ground]] afresh before each assembly, from the last assembly's survey and whatever the last flood left, and before the gathering the stone-setters come to the empty plain and drive the temple's survey pegs. At the gathering the Outcastes camp on the ground in a camp of their own, downstream of every circuit's. [Nirdeli Varondra]{.name data-type="being/npc"} speaks for that camp and has asked each priest in line for the Sabhapavi's office whether the camp will have a Circuit-Speaker. Whenever she raises the seat at the camp's council fire, a knot of coast elders rises and leaves, saying that a seat on the roll brings a sabhra's judgment and a tithe with it. On the last night of the forty days, after the delegations have gone, the bathing place at the confluence is theirs alone.
 
 ## Hooks {#hooks}
 

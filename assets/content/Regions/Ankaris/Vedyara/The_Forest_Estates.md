@@ -139,7 +139,11 @@ The estates and the hostels they pay for date to the same foundation as the gold
 
 ## Outside the Ladder
 
-A person placed outside the tarona, by transgression or by birth, is barred from the estate's temple, its stores and its licenses.
+The estates count nobody outside the tarona. Their figure of two million four hundred thousand covers the hostels and the margin, and the gathering peoples of the interior are not in it: no keeper has been asked how many they are, and the estates do not hold them to be **Outcastes** at all. They are outside the order, uncounted, and received at the margin without a word about the wrist. A gatherer who walks out to a plains town is an Outcaste the moment somebody there asks.
+
+Plains Outcastes come the other way, some tens of thousands by the reckoning of the hostel doorkeepers along [[place-bharavarivr|the Bharava]]. An estate's temple, its stores, its licenses and its work are closed to them, so they cannot gather, tap or fell, and the estates' own raftsmen are Karmija. Below the last estate the estates' raftsmen hand the great hardwood floats to crews the coastal buyers hire for the run down on the flood, and the buyers pay the estate when the timber reaches the coast. Those crews are mostly plains Outcastes. The coastal clerks pay a crew by the mark burned into its raft, never by a name or a wrist.
+
+[Padrumi Tesvarinda]{.name data-type="being/npc"} leads a float-crew and has asked a **Shetrapalda** for a felling license in her own name. No keeper can grant one without first asking to see her wrist. Two of her own crew have moved to another raft, saying that a keeper who asks once goes on asking. At the margin a gatherer headwoman has told her that a margin that starts reading wrists will read theirs next. Another gatherer band holds that the plains people's quarrel with the tarona is none of its business, and sells her crew its lashing-cane all the same.
 
 ## Hooks {#hooks}
 

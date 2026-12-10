@@ -143,7 +143,13 @@ Bharyastan uses [[lore-vdyrnbnkng|the Vedyaran banking system]], administered th
 
 ## Outside the Ladder
 
-A person placed outside the tarona, by transgression or by birth, is excluded from the wells, the temples and the courts.
+Every spring after the snowmelt the people of the ford hamlet rebuild the tribute road's crossing, setting the stepping-stones and the timber footway, and the escort waits on their word before the mules go over. The crown pays them for the work in barley from its own store. The crossing is theirs by custom, and they are **Outcastes**.
+
+Bharyastan has about three thousand of them, one in forty of its hundred and twenty thousand people. Most live in the ford hamlet or in the hamlet below the fort of the iron valley, which burns the charcoal for the smelters. The kingdom is orthodox country, so no Outcaste rides with the four hundred horse; an Outcaste who bears arms here is killed for it, as in the river kingdoms. The fort wells and the temples of the upper valleys are closed to them, and the court hears them only through the Samonta of their valley.
+
+The court holds [Bunarik Chaltomi]{.name data-type="being/npc"}, who speaks for the ford hamlet, answerable for the mule lost from the Suvargeri bank two springs ago, in a spring when the hamlet had asked for new timber and been refused. Bunarik asks the court for nothing now. He has traded the charcoal hamlet a share of the crossing's barley for seasoned poles from its burning-wood, and the ford hamlet has built a new footway with them. The court's priests hold that keeping the ford is the hamlet's duty and gives it no claim, and the Samonta has not said whose the footway is.
+
+Bunarik's eldest son has gone to Danurkot, where an Outcaste may learn the bow. Bunarik's fellow elders at the stones hold that a hamlet which walks away gives up the one thing the court has to ask of it.
 
 ## Hooks
 

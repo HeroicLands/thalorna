@@ -166,7 +166,13 @@ Danurkot holds one of the five seats in the [[affiliation-assmblycmpct|Assembly 
 
 ## Outside the Ladder
 
-A person placed outside the tarona, by transgression or by birth, is excluded from the wells, the temples and the courts.
+Every student at Danurkot wears the leather bracer of the bow-arm over the left wrist from the first lesson, and inside the walls the bracer covers the wrist-line of a Sentija's son and an **Outcaste**'s alike. An Outcaste who graduates takes the right to bear arms, to hold land and to speak in the sabhra on war, whatever the struck wrist says, and two or three a year do.
+
+The sabhra reckons about seven hundred Outcastes among the janpoda's thirty thousand people, one in forty. Most of them live in the hamlet under the western foundations of the bow-fort, and the Mahajaya temple, the village wells and the sabhra's hall are closed to them as in any janpoda, except that a graduate enters the hall to speak on war.
+
+The foundations are their work. The unmortared blocks are older than the janpoda, no temple keeps a rite for them and no household of station goes down among them, so the hamlet clears roots and standing water from the lowest courses each year and keeps the water-channels through the old courses open. The academies hire them to run the butts as well, and most of the few Outcastes the academies admit first learned the bow there. In extremity the fort shelters the whole janpoda, and the sabhra has never said whether the hamlet under it counts.
+
+[Movrabir Satukel]{.name data-type="being/npc"} ran the butts at [[place-patienteye|the Patient Eye]] as a boy and teaches there now. He keeps his bracer on outside the walls, and on rest days he teaches the hamlet's children the draw at the butts, with no fee and no academy's leave. The hamlet's eldest keeps his grandsons away from the butts, holding that a right that ends at the janpoda's border is a loan, and the youngest of them goes anyway.
 
 ## Hooks
 

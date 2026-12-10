@@ -188,7 +188,11 @@ Shikhalaya holds a seat in the [[affiliation-assmblycmpct|Assembly of the Compac
 
 ## Outside the Ladder
 
-A person placed outside the tarona, by transgression or by birth, is excluded from the wells, the temples and the courts.
+[Kanvirat Morudana]{.name data-type="being/npc"} heads the snow-crews of [[place-suryadvar|Suryadvar]], and the work of every open season starts with his people. At the thaw the crews cut the pass-road through the drifts from the valley as far as the last [[place-pssshrines|Pass-Shrine]], and nobody else in the kingdom does the work. Above the shrine the road is the guide-lineages' to judge, and the date on the first pass-token is the crown's to sell. The crews' part is the stretch between, and a caravan house that wants to cross early has offered Kanvirat a season's wages to have it cut a week ahead of the crown's date.
+
+The customs-house at [[place-suryagarha|Suryagarha]] counts about one Shikhalayan in twenty outside the order, some four hundred thousand **Outcastes**, because it pays many of them by the day. In this pass-kingdom an Outcaste bears arms openly, and several clan warbands carry Outcaste spears, though no temple gate and no village well opens to them. Besides the snow-camps under the shrines, they live in the ore-carriers' camps under the smithing clans' toll-gate in [[place-slvrgorges|the Silver Gorges]], where [[being-pydvrnt|Piyadi Viranat]] was born, and carry the baskets out of the workings for clans that owe them no protection.
+
+Kanvirat has made a bargain of his own above the shrine. In a hard year his crews cut the cols for a guide-mother of [[affiliation-osketguides|the Osket]], whose people carry no mark and ask to see none, and she pays them out of the guides' share. The ore-carriers' headwoman at the toll-gate wants Kanvirat to take the caravan house's wages and pay them to the crown as the price of a well for her camp. He has not answered her, and in a hard year a few of his crews follow the guide-mother's road past the shrine and stay on the cols.
 
 ## Hooks
 

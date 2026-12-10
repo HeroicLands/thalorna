@@ -152,7 +152,11 @@ About 440 a raid out of the river country took a great lineage's wells and the k
 
 ## Outside the Ladder
 
-A person placed outside the tarona, by transgression or by birth, is, on the plateau, denied the wells before anything else is denied him.
+On the plateau an **Outcaste** is denied the wells before anything else is denied him. The well-circuit is closed to about one Gomargan in twenty, some sixty thousand people by the reckoning of the Rojni's standing camp, and the great lineages will not water stock where an Outcaste has drawn. They live along the dead droveways, where the old wells have silted and no Kupapala keeps them. Each band cuts its own tank in the rock to catch the rains, and a tank holds water into the dry season only if the band has cut it deep. When the first rain fills a tank, the bands nearest it meet at it and settle among themselves the order in which they draw until the next rains.
+
+The cairns are theirs. At every fork where a dead droveway leaves a living one, the nearest band keeps the cairn that tells a drover which way leads to a well and which to a silted one. A herd turned down a dead droveway in the dry season does not come back, and the crown pays each band a calf a year out of the watering dues for keeping its forks true.
+
+[Gorvanti Mesaruda]{.name data-type="being/npc"} cuts tanks. Hers is the deepest on her droveway, and other bands pay her in labor to cut theirs to the same depth. In a dry spell drovers caught off the circuit water their herds at her tank by night and pay her in grain. The bands quarrel over it at the first-rain meetings. Some say a lineage that drinks at a tank wants a Kupapala on it next and a crown share after him. Others are cutting new tanks of their own beside the living droveways. The Kupapalas answer that only a lineage can cut a well.
 
 ## Hooks {#hooks}
 

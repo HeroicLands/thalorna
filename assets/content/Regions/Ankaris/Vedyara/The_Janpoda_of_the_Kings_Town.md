@@ -214,7 +214,13 @@ Rajepur holds one of the five seats in the [[affiliation-assmblycmpct|Assembly o
 
 ## Outside the Ladder
 
-A person placed outside the tarona, by transgression or by birth, is excluded from the wells, the temples and the courts.
+On the Day of the Dissolution no **Outcaste** is handed the cup. The hamlet on the river bank below Rajepur stands outside the precinct wall through the whole recitation, and at its close its eldest fills a cup from the Mahanodi below the town and passes it among them with no priest's blessing. No Rajapuri law forbids the custom, and none recognizes it.
+
+About six hundred Outcastes live in that hamlet, one in forty of the janpoda's twenty-five thousand people. The village wells, the temple courts, the school and [[place-rajavalilib|the Rajavali Library]] are closed to them. In the crushing season most of them work at [[place-gudagram|Gudagram]], carrying the cut cane to the presses and feeding the fires under the boiling-pans, and the janpoda's sugar does not reach the river without them.
+
+[Sarnokat Tudrami]{.name data-type="being/npc"}, a boiler at Gudagram, has asked the **Memory-Keeper** to read the sabhra the decree's clause on the army as a precedent. The dissolution disbanded the royal host and took its men into the cultivating and artisan households, and Sarnokat argues that a sabhra which could take a whole army into the order can take one hamlet. The Memory-Keeper advises and does not decide, and the sabhra has heard the request without answering it.
+
+Sarnokat's father, forty years a boiler, tells the presses that the dissolution kept every station whole and ended only the king, so its precedent is no help. The hamlet's eldest, who fills the cup, wants no part of a citizenship that a cup confers and a sabhra can withhold, and on the Day the cup goes round the hamlet and passes Sarnokat by.
 
 ## Hooks {#hooks}
 

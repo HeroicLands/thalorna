@@ -131,7 +131,9 @@ By tradition about 150 AF the line ended, and the Loom-Council sat down in the k
 
 ## Outside the Ladder
 
-A person placed outside the tarona, by transgression or by birth, is excluded from the wells, the temples and the courts.
+A vat-scourer's hands and forearms stay blue from one turn at the vats to the next. The **Outcastes** of Vyalendra empty and scour the spent indigo vats of the dye-houses and carry the spent dye-mud out to the cotton fields, and the halls cannot do without them. No Outcaste may weave a hall's pattern, and the cloth they weave for themselves goes out unmarked. The shrenis' rolls leave out about one Vyalendri in fifteen, some four hundred thousand people, and a person struck from the rolls has no craft-line, no master and no seat to be represented by. Most of them live on the stained reach of the river below the last dye-house outflow, and many more in the lodging-houses of [[place-nilatir|Nilatir]], where about a third of the men waiting for a berth are Outcastes. The temples and the city wells are closed to them, and the Loom-Council's protection does not reach them.
+
+[Nesrika Nirpadura]{.name data-type="being/npc"} buys the stained reach's cloth by the bolt and sells it at Nilatir to ships' masters, who ask no more of a bolt than they ask of a wrist. Every bolt she buys carries a mark of her own in the selvage, a blue thread no hall uses, and two foreign masters ask for it by name. Her sister-in-law leads the scourers who want the reach chartered as a shrena, with a Loom-Master and a seat, and says Nesrika's thread brings the halls down on them first; the Loom-Council will not act on a charter without the **Triyacharya**'s sanction. Her blue cloth goes to sea with the crews that sign on at Nilatir.
 
 ## Hooks {#hooks}
 

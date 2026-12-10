@@ -151,7 +151,11 @@ Chendrapur strikes Vedyara's silver and gold. The Moon House strikes the silver 
 
 ## Outside the Ladder
 
-A person placed outside the tarona, by transgression or by birth, is excluded from the wells, the temples and the courts.
+Whenever the war-galleys cross the bar, an **Outcaste** sounding-boat pulls out from [[place-chandrmukha|the Moon-Mouth]] ahead of them and calls the depths over the channel to the galley captains. The pilots' shrena does not train those captains, and the soundings the captains keep are the beach's work, by a custom the shrena has never challenged. Behind the last galley the boat hauls in its sounding line and its marker poles, so nothing is left in the water for anyone else to steer by. When the rains come the same people haul the galleys up into the yards, and when the rain stops they haul them down again.
+
+The cutting streets are closed to them, because no temple blesses an Outcaste's hand and no House buys a stone begun without the blessing. The city's temples reckon them at about one in twelve of its six million people, half a million, and nearly all of them live by the water: in the mud lanes below the tenth district, and on the beach, where the stevedores are hired from whoever stands on the sand at dawn. About a third of the galley crews are Outcastes, and so is the fleet's commander, [[being-vjrtnsrntk|Vajratan Sirnataka]], who was born on that beach and whose appointment the temples have neither confirmed nor refused.
+
+[Sadrik Tonamel]{.name data-type="being/npc"} heads the sounding-boats of the beach. Many in the galley crews take the commander as proof that the deck opens the city. Sadrik takes his three unconfirmed years as proof of the opposite. A Ritrija who favors the fleet has offered to carry the question of an Outcaste in the office to the court, and Sadrik has turned him away twice. A refusal from the court would bind every Outcaste in the realm, and the custom of the soundings rests on nobody having asked.
 
 ## Hooks
 

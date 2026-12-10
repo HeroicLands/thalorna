@@ -183,7 +183,11 @@ About 415 the kingdom of Daunapur marched on Suvargeri with Danurkot graduates i
 
 ## Outside the Ladder
 
-A person placed outside the tarona, by transgression or by birth, is excluded from the wells, the temples and the courts.
+On the night after each new moon the back slope of the mountain gathers at the Rasikara shrine at the head of [[place-rasikarastrm|the Rasikara Stream]] to hear its own figures read aloud: the day-wages the common share has paid, household by household. The rest of Suvargeri has its Weighing, and the slope keeps its own copy, so that nobody on it is paid in the dark either. The shrine is theirs to keep, and the Mahajaya priesthoods leave it to them.
+
+The slope's people are **Outcastes**, about nine hundred of them in some two hundred households, one in forty of Suvargeri's thirty-five thousand. The stream yields no gold and tradition forbids panning it, so the back slope is the one part of the mountain nobody else wants. The three temples, the village wells and the panning families' grounds are closed to them. After the floods the common share hires them by the day to drag boulders and dead timber out of the panning streams. The distribution share is paid to every Suvargeri household, and no Outcaste household has ever been paid it.
+
+[Kirnadi Losamar]{.name data-type="being/npc"} reads the figures at the shrine and has asked the sabhra whether an Outcaste household is a Suvargeri household under the Gold Constitution. Some of the slope bring her their wage-tallies to lay before the sabhra. Others fear the cap and the public reading more than they want the gold, and stay away from the new-moon nights. A few hold that the forbidden stream is Rasikara's portion and should be theirs to pan, and pan it after dark. The three priesthoods answer that the stream is forbidden to everyone, and the sabhra has not put Kirnadi's question to a vote.
 
 ## Hooks {#hooks}
 
