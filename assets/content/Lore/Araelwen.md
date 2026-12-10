@@ -58,6 +58,25 @@ Some rivers are Araelwen along their length. An **Araelwen-water** runs partly i
 
 These are held to be the strongest Araelwen of all. A place is a doorway that stays where it is put; a river is a road with one end in each world, and it goes somewhere.
 
+:::secret
+The fae keep a few rules, and the rules hold at the table whatever the Game Master decides the fae are ([[lore-faecourts#truth|The Fae Courts]] gives the readings and four Court figures). Not every fae shows every rule, and none has been seen to break one.
+
+- **A bound.** A fae acts inside a ground of its own and nowhere else: the hunter of [[place-hntrsrng|the Hunter's Ring]] takes nobody outside its stones, the made things of the Wrought Hollow follow nothing past the edge of [[place-siralonke|Siralonke]], and the trees of the Waking Stand follow nothing out of the Silver Forests.
+- **A theft is followed.** Bark cut from the Waking Stand and a thing lifted from the Wrought Hollow's floor are pursued to the bound and no farther.
+- **What is left is claimed.** The Wandering Ridge closes over whatever is set down on it, and the hunter wears a body left alone in its ring.
+- **An answer is consent.** The singers of the Singing Tarn take only a listener who answers, and a hum or a name called to a companion is an answer.
+- **The taken are kept.** What a fae takes, it holds, and often alive: the ring on the Tarn's islet sings, the guard under the Ridge breathes, and the cradles of the hunter's tree hold the living beside the dead.
+- **Song reaches them.** The Ridge keeps still under its song, and the counter-song silences the Tarn for a night. Song reaches a fell door too, since Talve's right song turns what comes through, and no song the Áelendan hold closes a door of either kind.
+
+A fell thing keeps no bound. The stag-thing of the Black Snow came through Talve and killed at the Lodge, and that difference is how a Warden tells the two kinds of door apart when a thing is loose: a fae that has gone back to its ground is waited out, and a fell thing that has left its door is hunted.
+
+Two kinds of ground in Élavendre answer the art as opposites. Inside a grove of the [[lore-flksenali|Senali]] a working that is not the Senali's own does not start ([[lore-flksenali#inside-a-grove|Inside a Grove]]), and at an Araelwen the art runs strongest.
+
+> [!TIP]
+> Keep each door's rules exact and repeat them the same way every visit. A party that learns a door's rules can survive it, and a door whose rules shift between sessions reads as a GM's whim.
+
+:::
+
 ## The Keeping
 
 The Áelendan hold that they are the guardians of the Araelwen and of the fae and the numinous that cross at them, and the [[affiliation-alndnwrdns|Áelendan Wardens]] exist for these. The Wardens began as the watch Dhargan set on Talve, and the watch is still the shape of the keeping at a door: two sit by it through the night with spear and dog, turn what comes through by song, fire or stone, retire when it does not turn, and sing from the hall on the nights it wins. A place that disturbs time is kept from outside its bounds, by a watch that turns people away.

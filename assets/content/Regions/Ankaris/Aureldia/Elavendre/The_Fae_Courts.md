@@ -57,3 +57,55 @@ The Áelendan regard Arcane Order curiosity about the Courts with particular war
 
 [[lore-thekindred|The Kindred]]
 : The spirits of the mortal world, which the Áelendan keep distinct from the fae
+
+# Running the Fae {#truth .secret}
+
+The setting fixes what the fae do at the table and leaves what the Courts are to the Game Master. The rules below hold in every campaign; the three readings after them are choices, each with what it makes true in later sessions and what it rules out.
+
+## What the Fae Do {#what-the-fae-do}
+
+The fae keep the rules set out in [[lore-aralwen|Araelwen]]: a bound, a theft followed, what is left claimed, an answer taken as consent, the taken kept and song that reaches them. A Court figure keeps them too, and adds four of its own.
+
+- **One figure, one ground.** No fae has been seen to act at another's door or to answer for another, and the songs name no Court figure that holds two places.
+- **A favor is an exchange.** Each blessing, curse, bound lineage and withdrawn favor in the old songs of Élavendre answers something a mortal did or gave: a gift, a cut, a word kept or broken. A figure given nothing does nothing for a mortal, and some fae, such as the hunter of [[place-hntrsrng|the Hunter's Ring]], deal in nothing and only take.
+- **Only spoken words bind.** A figure holds a mortal to what he said aloud, and gives it back to him in his own voice, as the hunter of the ring speaks only in its prey's voice. A writing or a seal counts for nothing in a bargain: a thing given is the gift, the terms are only what was said, and what the mortal meant and did not say is no part of them.
+- **An audience is paid in time.** Where a figure holds ground on which time runs off the world's count, it receives a mortal there, and the difference is its fee: the guest comes out with the world run ahead of him, as from the Unhurried's glade at Úkua-Araelwen.
+
+## Three Readings {#three-readings}
+
+Each reading is held by someone in the world, and each fits everything above. A GM may take one, mix them door by door, or leave the question to the party.
+
+**The Courts are visitors.** This is the Sekran's private reading, and the account in [[doc-soulspirts|The Truth of Souls]]: the fae come from elsewhere through the doors, and a Court is a household of them holding ground in this world as an embassy holds a house. In play the doors are roads, a closed door strands whatever stands on this side of it, and a Court is treated like a foreign power, with gifts, hostages and terms. The Order's maps and instruments matter, since a door that can be measured might be shut. The groves are ground the fae gave up: the Senali song [[lore-ellevirsa|Guest-Right]] says the fae stood aside and went into the deeper places. This reading rules out a Court that dies when its forest is felled.
+
+**The Courts are the land answering.** This is the shamen's reading, spoken only among themselves ([[affiliation-theoldway|The Old Way]]): the great fae are the oldest of [[lore-thekindred|the Kindred]] grown past naming, and a Court is a place that has become a will. In play a Court cannot leave its ground because it is the ground, every felled tree and drained spring wounds it, and the Kindred Pact is a pact with the Courts themselves. A quarrel before [[affiliation-groveconcl|the Grove Council]] over a copse or a pasture becomes a Court matter, and a grove is land that answers only to its own people. This reading rules out closing a door, banishing a fae, and any outsider's pact, because the land makes terms only with those who live on it.
+
+**There is no Court.** This is the reading of many working Wardens, each of whom keeps one door for a lifetime: every fae is its own power with its own rules, and "court" is a lowland word [[affiliation-bardicolgs|the Bardic Colleges]] laid over them, since a court is how a song tells of power. In play nobody speaks for the fae, no treaty binds two doors, and each door is a separate problem with its own price. The songs become unreliable witnesses, their kings and queens a singer's shape, and a grove and a door are two kinds of ground and nothing more. This reading rules out any judgment that reaches past one ground.
+
+**Does it drive play?** No reading sets a clock or starts an adventure by itself, so the question may stay open indefinitely.
+
+## Four Court Figures {#court-figures}
+
+The Wardens do not name the fae, and the Áelendan never say the plural of their word for them. Each figure below goes by the circumlocution the Wardens use in lowland speech, keeps one door, wants one thing now, offers one thing and refuses one thing at any price.
+
+### The Unhurried
+
+[The Unhurried]{.name data-type="lore/spirit"} holds [[place-ukuaraelwen|Úkua-Araelwen]], and the dryads of its ancient trees are her court. She speaks through whichever dryad stands nearest, one word to a breath, and a sentence of hers takes an hour in the glade, which is more than a day outside. She wants the [[miscgear-heartofdhirikri|Heart of Dirikri]] left where it lies and her forest kept slow. She offers stillness: a body, a wound or a cut flower laid in her glade does not change while it lies there. The Áelendan, who never carry a sick person into a slow place, count that offer the most dangerous thing in her forest. An Áelendan herdsman of [[place-sathvothe|Satvote]], [Gharlen]{.name data-type="being/npc"}, wants his dying son laid in her glade until a healer comes up from the lowlands, and the Wardens of the margin have turned him back once. She will not let anything in her wood be hurried, and the [[place-mazeofechos|Maze of Echoes]] grows longer under running feet.
+
+### The Tarn Choir
+
+[The Tarn Choir]{.name data-type="lore/spirit"} is the voice of [[place-sngngtrn|the Singing Tarn]]: the taken in their ring on the islet, singing together at the dark of the moon. It wants its ring whole. It gives one taken singer back for one who walks into the water knowing what the trade is and answering, and for nothing less. The mother of the herd boy the tarn took this summer sits at the shore each evening, and the trade is open to her. The Tarn Choir never gives a singer back for anyone but the one who walks in in his place, and never two for one.
+
+### The Gatherer
+
+[The Gatherer]{.name data-type="lore/spirit"} is the will below the stones of [[place-wrghthllw|the Wrought Hollow]], to which the made things carry what they find. It does not speak; it answers through what its made things carry. A thing of human making laid on the lip and left is gone by morning, and a party that leaves one crosses [[place-siralonke|Siralonke]] that night untouched. It wants back the construct in the chapterhouse at [[place-beravel|Péravel]], which it cannot fetch past the forest's edge. Nothing it has taken down comes up again by its leave.
+
+### The Woken
+
+[The Woken]{.name data-type="lore/spirit"} is the one will of the trees of [[place-wkngstnd|the Waking Stand]], and it answers with the ring its trunks make round a sleeper: a ring that tightens is a refusal, and a ring left open toward the clearing at dawn is leave to come in. It wants [[miscgear-grnbarkwkng|the Green Bark of the Waking Stand]] brought back from the herbarium of the [[affiliation-fisera|Fisera]] house at Péravel and laid against the scar, and the cut answered by the village of the man who made it. Until then it walks toward [[place-sourimael|Sóurimel]] a little every winter. It offers a sleeper it favors the shelter of its trunks: a ring closed round him while he sleeps keeps out everything else in [[place-silvrfrsts|the Silver Forests]] and stands open again at dawn, while the ring round a thief stands tighter on the second night. It will not give up a cutting of its wood, living or dead, to anyone for any price.
+
+## Hooks {#running-hooks}
+
+- **The trade at the shore.** [[being-rupenamother|Rupena]] learns from the Tradition Keeper [[being-lumredamoghor|Lúmreda]] what the Tarn Choir asks, and wants the party to keep the Warden [[being-aldrethtirin|Aldreth]] off the shore at the dark of the moon.
+- **Bark before winter.** The Warden [[being-silmarenwrdn|Silmaren]] wants the Green Bark taken from the herbarium that [[being-netharahalre|Néthara Halren]] keeps and carried to the Stand before the Woken reaches Sóurimel's coppice, and he can fail to notice whoever carries it past him.
+- **The construct's walk.** The Warden [[being-kelpanedhar|Kélpane]], who keeps Siralonke, wants the construct at Péravel carried back inside the forest, where it walks home to the Gatherer, and the chapterhouse wants it kept.
+- **A wound held still.** Gharlen asks the party to carry his son past the Warden posts of Úkua-Araelwen to the Unhurried's glade, against the law of his own people.
