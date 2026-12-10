@@ -238,6 +238,8 @@ data:
       holds: "The boatman, the merchant and the merchant house, the crossing and the landing."
     - name: "Greeting"
       holds: "The word of greeting: the welcome a holder of a place gives to one who arrives, and the answer."
+    - name: "The black earth"
+      holds: "The glider of the forest-steppe's oak groves and ravines that a Charvad person is made of."
     - name: "The eastern loans"
       holds: "The words the eastern reach took from Sovidur: the raid, the ransom, the safe-conduct, the guest, the banner and the horse."
   words:
@@ -302,6 +304,10 @@ data:
       built: [dobr, gesh]
       concept: hello
       pronunciation: do-BRO-gesh
+    - form: skavel
+      class: n
+      field: "The black earth"
+      gloss: "the skavel, the blind six-limbed glider of the oak groves and wooded ravines, of which four to eight make one Charvad person; the farmers call it a night-rat"
     - form: yadak
       class: n
       field: "The eastern loans"
@@ -518,7 +524,14 @@ data:
     folders: [velanthia, ankarisvelanthia]
     cultures: [velanthclt]
     parents: [velanthrgn]
-    addresses: [lore-velanthclt, skill-velanthlng, doc-velthelonikaenc]
+    addresses:
+      - lore-velanthclt
+      - skill-velanthlng
+      - doc-velthelonikaenc
+      - lore-flkcharvad
+      - lore-charvadclt
+      - doc-charvadadvguide
+      - being-skavel
   tongues:
     - {tag: velanthian, meaning: a Velanthian name, language: skill-velanthlng}
     - {tag: translation, meaning: a name given in the language of these pages}
@@ -752,6 +765,31 @@ data:
     - {name: Mevrobor, tongue: velanthian, kind: place}
     - {name: "The Honey Pine Wood", tongue: translation}
     - {name: "Sedrovod Fort", tongue: translation}
+    - name: Charvad
+      tongue: velanthian
+      kind: people
+      gloss: "the people of the black earth, a person of four to eight gliders"
+    - {name: "Charvad Folk", tongue: translation}
+    - name: Sedrozhit
+      tongue: velanthian
+      kind: given
+      gloss: "gray grain"
+      why: "a Charvad person's name: two roots joined with o, ending on a bare opening root other than gor, so that it never matches a man's closing; its givers chose the roots for the chord, and gray grain is the farmers' reading of them"
+    - name: Teshosvel
+      tongue: velanthian
+      kind: given
+      gloss: "quiet light"
+      why: "a Charvad person's name: two roots joined with o, ending on a bare opening root other than gor, so that it never matches a man's closing; its givers chose the roots for the chord, and quiet light is the farmers' reading of them"
+    - name: Milozvek
+      tongue: velanthian
+      kind: given
+      gloss: "dear bell"
+      why: "a Charvad person's name: two roots joined with o, ending on a bare opening root other than gor, so that it never matches a man's closing"
+    - {name: "The Long Balks", tongue: translation, kind: place}
+    - {name: "The Hundred Paces", tongue: translation, kind: place}
+    - name: Skavel
+      tongue: velanthian
+      why: "the name of an animal and not a person or place: the Velanthian word skavel, given as the name of its bestiary note"
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"
@@ -878,6 +916,17 @@ WHERE language = 'thalorna-note-skill-velanthlng' AND field = 'Greeting'
 ORDER BY position
 ```
 
+### The black earth
+
+The glider of the oak groves and ravines is the [[being-skavel|skavel]], the word the Charvad persons and the monks use for it. The farmers call it a night-rat.
+
+```sql
+SELECT form AS "Form", class AS "Class", gloss AS "Gloss"
+FROM words
+WHERE language = 'thalorna-note-skill-velanthlng' AND field = 'The black earth'
+ORDER BY position
+```
+
 ## Naming Traditions {#names}
 
 A Velanthian carries a given name and a house name, the given name first: _Brelovod Duvavesh_ is Brelovod of the house of the oak seat.
@@ -889,6 +938,8 @@ A house name names a founder, a seat or a lineage. _-ich_ closes the line of a f
 The eastern reach gives some of its names a Sovidur root, such as _kod_, a horse, _kelod_, a well, sovid, a rider, or _beluk_, a banner: _Kodogor_, _Kelodena_, _Sovidena_. A name of this kind places its bearer on the frontier.
 
 A Host takes its name from its first polvod or from its river, and the name stands by itself and not in the pattern: _Tarvál_, _Sevret_ and _Khorad_ are Hosts. These pages call each a Host: the Tarvál Host, the Sevret Host, the Khorad Host.
+
+A person of the [[lore-flkcharvad|Charvad]], who have no sex, takes one name of two roots joined with an _o_, and carries no house name. A man's two-root name ends on a man's closing such as _-ogor_ or _-ovod_; a person's ends on a bare opening root such as _zhit_ or _svel_, which marks no sex, and never on _gor_, so that no person's name matches a man's. A person's givers choose the roots for how the name sounds when it is said in several voices at once, as a chord, and not for what the roots mean, since light and color mean nothing to a person: a farmer reads _Sedrozhit_ as gray grain and _Teshosvel_ as quiet light, and _Milozvek_, dear bell, is one of the few whose sense a person would choose too. The people's own name, Charvad, is built on _charv_, the black earth.
 
 ### Name elements
 

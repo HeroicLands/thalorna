@@ -12,6 +12,7 @@ data:
   routes:
     - {to: velgrainroad, bearing: S, mode: land, days: 3, terrain: [plain, road]}
     - {to: velbargerun, bearing: E, mode: boat, days: 2, terrain: [river]}
+    - {to: longbalks, bearing: E, mode: land, days: 1, terrain: [plain]}
   population: {actual: 8000}
   government: prncdmzhtvsh
   type: town
@@ -32,7 +33,9 @@ The road in runs between stubble fields and mill-races, and the town shows first
 
 ## What the Town Lives By {#what-the-town-lives-by}
 
-Zhitavesh is a grain town. The prince takes his tithe in kind from the villages and stores it in the princely granary; the monastery holds a second reserve of its own beside it; the merchant houses buy what remains in the autumn and ship it down the river. The mills at the town's edge grind for the villages around it, and the ferries across the river charge a copper for a person and a silver for a loaded wagon. The town makes little else: sacks, barrels, wagons and the iron bands of their wheels, and the ledgers that the monastery's scribes sell to the merchant houses. Its market is of regional reach because every price of grain in the lowlands is read from the price on its square at harvest.
+Zhitavesh is a grain town. The prince takes his tithe in kind from the villages and stores it in the princely granary; the monastery holds a second reserve of its own beside it; the merchant houses buy what remains in the autumn and ship it down the river. The mills at the town's edge grind for the villages around it, and the ferries across the river charge a copper a head and a silver for a loaded wagon. The town makes little else: sacks, barrels, wagons and the iron bands of their wheels, and the ledgers that the monastery's scribes sell to the merchant houses. Its market is of regional reach because every price of grain in the lowlands is read from the price on its square at harvest.
+
+Much of the counting at the gates is done by [[lore-flkcharvad|Charvad]] persons, each four to eight blind [[being-skavel|skavels]] joined into one mind, who take the work by contract, on their own terms, alongside scouting the grain trains' roads and carrying messages in the sender's own voice. The persons come to the town from their own country in the ravines to the east to trade game, hides and horn-work and for the news, and stay at [[place-hundredpaces|the Hundred Paces]], a meadow below the river gate that their district holds, in yards a hundred paces apart. They wear a red thread round one limb of each body, and inside the wall the judge of the hall fines a man who kills a threaded body; the persons ask their own price of him besides. The prince's hall learned what the persons' scouts are worth in a lean year, when it ordered a levy of the persons' hunters and scouts without pay and the district refused it, withdrew every hunter and scout from the princedom and closed the game-ways until the levy was withdrawn.
 
 ## Who Rules and Keeps Order {#who-rules}
 
@@ -75,6 +78,12 @@ The town grew where its first barn stood at a ferry, and the seat has been held 
 
 [[place-dbrvsh|Dobravesh]]
 : the lowland's second grain market
+
+[[place-hundredpaces|The Hundred Paces]]
+: the Charvad district's meadow below the river gate
+
+[[place-longbalks|The Long Balks]]
+: the persons' ravine country a day east, where they den, hunt and assemble
 
 [[place-tvskvsh|Tveskavesh]]
 : the pass market where its grain goes south

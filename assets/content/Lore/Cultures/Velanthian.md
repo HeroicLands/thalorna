@@ -103,6 +103,10 @@ In the grain-belt towns the torgad, the merchant houses, live on credit. A house
 
 The communities along the inland edge of the frontier, in the oasis-and-river country, are neither wholly Velanthian nor wholly of the steppe. They speak the [[skill-velanthlng|Velanthian Language]] with words of the [[skill-sowideslng|Sovidur Language]] in it, or Sovidur with Velanthian words for the plow and the mill, and they answer to the side that last had the better year. Their speech carries the vocabulary of a frontier that is crossed in both directions: koser, the safe-conduct and the toll for it, lushik, the ransom for a captive taken in a raid, yadak, the raid itself, and semuk, the guest under a tribe's protection.
 
+## The Charvad {#charvad}
+
+The grain country was not empty when the plow came to it, and it is not now. The [[lore-flkcharvad|Charvad]], persons of four to eight blind gliders joined into one mind, hold the oak groves, the wooded ravines and the open plateaux between them, where they hunt and herd deer, boar and wild cattle, and the ravine heads where their councils sit are country no village enters. Velanthians live beside them under old agreements and old quarrels, and are wary of them, since a person can do a grown man great harm in the dark: a farmer does not walk a ravine after dusk, a guard does not stand between a person and its bodies, a lord sends gifts and not orders, and a stranger asks leave before he comes near a hunt. A farmer calls their bodies night-rats; a farmer who kills one pays the body-price, first in warnings at his window in voices he knows, then in his beasts, and last in a hunt he does not survive, unless his village pays for him, and the villages near the ravines have let the old ear bounty drop. Their children learn not to whistle in the ravines at night and never to trap what answers. The persons do not need the towns; they come to them to trade game, hides and horn-work, and some take contracts there as scouts, trackers, guides and couriers, on their own terms. A person in a town wears a red thread round one limb of each body, and at [[place-zhtvsh|Zhitavesh]] a man who kills a threaded body inside the wall is fined. The princes treat with the persons and lose to them as often as they win. [[lore-charvadclt|The Charvad culture note]] tells how the persons live.
+
 ## Names and the Tongue
 
 A Velanthian carries a given name and a house name. A given name is a thing of the river country with a closing: _Brelovod_, _Dobrogor_, _Zhitena_, _Radora_. A house name says whose line it is or whose seat: _Brelovodich_ is the line of a founder named Brelovod, _Duvavesh_ is the house of the oak seat, _Volkarov_ the house of Volkar. The eastern reach gives some of its names a steppe word, and a name such as _Kodogor_ or _Sovidena_ places its bearer on the frontier as clearly as an accent would.
@@ -151,6 +155,9 @@ No office joins the rivers. When the whole country must act, against a great ste
 
 [[lore-sowidesclt|Sovidur]]
 : the steppe tribes across the eastern frontier
+
+[[lore-flkcharvad|Charvad Folk]]
+: the persons of four to eight blind gliders who hold the oak groves and ravines, and hunt and herd there
 
 [[place-grkrhlmrgn|Grukarholm]]
 : the forest the frontier forts face

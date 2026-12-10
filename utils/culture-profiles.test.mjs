@@ -76,9 +76,14 @@ test("every culture resolves the language its people speak", () => {
     assert.deepEqual(missing, []);
 });
 
+/** Cultures whose people have no human body to profile, keyed by shortcode, with the reason. */
+const noHumanBody = {
+    charvadclt: "A Charvad person is four to eight gliders, with no human frame, hair or height.",
+};
+
 test("every culture states an appearance profile", () => {
     const missing = cultures
-        .filter((culture) => !cultureProfile(culture))
+        .filter((culture) => !noHumanBody[culture.front.shortcode] && !cultureProfile(culture))
         .map(({ file }) => `${file}: no data.appearanceProfile`);
     assert.deepEqual(missing, []);
 });

@@ -66,6 +66,8 @@ This year the rain came late to the eastern fields, and the question is urgent. 
 
 The merchant houses live on the same delay. A torgad is a merchant house, the firm with its ledgers and its household, and a _torgel_ is a merchant. The [[affiliation-mrchnthsrvr|Merchant Houses of the Rivers]] buy the harvest before it is cut, ship it on their own boats and lend against the next crop, so a prince in a lean year owes them more than any rider's pay. [[being-tshdrslvnch|Teshodar Sulvanich]] presides over their assembly at Brelavesh, and the port houses and the grain-town houses are quarreling over the price of the coming harvest, the port houses wanting to cut the credit they extend and the grain towns calling the cut a way to buy their crop cheap. The princes each depend on one side and cannot end it.
 
+At the river gate of Zhitavesh the wagons are counted by ear. Four furred gliders the size of cats, each with six limbs, a sail of skin between them and a great pale ear where a head should be, hang from the gate and the gatepost with red threads round their limbs: one ear on the driver's breath, one on the groan of the axle, one on the horses' feet, while a six-toed foot moves counters on a board, and when they speak it is in one voice from four places. They are a person of the [[lore-flkcharvad|Charvad]], the people of four to eight blind gliders who hold the oak groves, wooded ravines and open plateaux of the grain country and, east of it, the Long Balks, where they hunt and herd; this one holds the gate count by contract. The persons come to the towns to trade game, hides and horn-work and for the news, and some take contracts there as scouts, trackers, guides, couriers and counters, on their own terms. They stay at [[place-hundredpaces|the Hundred Paces]], a meadow below the gate the district holds, in yards a hundred paces apart, because too many persons close together leave every one of them dizzy. Velanthians are wary of them: a farmer does not walk a ravine after dusk, a lord sends a person gifts and not orders, and the farmers' children learn never to trap what answers. The [[doc-charvadadvguide|Charvad Adventurer's Guide]] tells how to meet them, and how to play one.
+
 :::secret {title="What the barns hold"}
 The Ferry Granary's barn is nearly empty. The house lent most of its reserve to the merchant houses against the next harvest, so the grain it is owed stands in the merchants' warehouses, and it advanced grain to the Sevret Host on the same terms. A count would show the heads and the Host that the reserve is gone. The great house at Zhitavesh holds more than it admits, enough for two bad years, and Radora Boskvanich keeps that figure from the prince and from the heads' meeting. Zhitovod Dobrovodich has pledged a third of the autumn tithe to a grain-town house against the silver for the Hosts' pay, and a short harvest leaves him owing grain he does not hold.
 :::
@@ -156,6 +158,7 @@ Behind the three princes stand the officers who do the work. [[being-trvkmvrnch|
 - **Pay a toll knowing what it buys.** On the eastern edge a koser is a safe-conduct and the toll for it, and the ataman of the Khorad Host wants for himself the toll that the river communities pay the tribe.
 - **Bargain in the square and cross the gate.** At Tveskavesh a bargain struck in the square binds until the wagon has crossed the south gate.
 - **Do not cut a standing oak at the Horse Oaks.** The villages of the bluff sell windfall and nothing standing, and a mill-wright who cuts without leave finds them at his back.
+- **Do not kill a glider with a red thread round a limb.** It is a skavel and part of a Charvad person. At Zhitavesh the judge of the hall fines the man who kills one, and everywhere the person and its kin ask the body-price: a warning at the window in voices the killer knows, then his beasts, then the district's hunt for him.
 - **Never bargain with a nest.** No Velanthian does, and no prince can make an agreement that binds a nest or the tribes behind it. A Grukar that appears to cooperate does so at a Sha's direction, and it binds the nest to nothing.
 - **Never cross a line at Mevrobor.** The strip between the hamlet's ditch and the nest's blazed trunks belongs to neither, and a stranger who walks onto it, or hunts the ridge, breaks what the hamlet has kept for a generation.
 
@@ -169,6 +172,7 @@ The land supplies its own claims on a party:
 - A family has the price of a captive's ransom and needs someone to carry it to the ford at Yaravesh. The ransom brokers take a fee that both sides know and neither likes.
 - The pay for the Khorad Host and the harvest pay for the Sevret Host need an escort across the grass to Banner Field, and the community the Soqritur hold wants someone to carry its protest to the gathering.
 - The villages of the bluff want the mill-wrights kept away from the Horse Oaks until the first sheaf is laid.
+- A Charvad person at four that counts wagons at the river gate of Zhitavesh has heard its own voice from a caged skavel in a factor's window, and wants someone who can knock at a door.
 - A river-prince's heir wants the half-burned fort at [Theodburg]{.name data-type="place/structure"} back with Varokh war-bands in it, and has begun to ask which village would send them.
 
 These adventures begin in the season of the late rain and can be run alone or in any order:
@@ -222,6 +226,9 @@ Two adventures begin on the margin:
 
 [[place-mevrobor|Mevrobor]]
 : the hamlet of runaways below a nest's ridge
+
+[[lore-flkcharvad|Charvad Folk]] and the [[doc-charvadadvguide|Charvad Adventurer's Guide]]
+: the persons of four to eight blind gliders who hold the oak groves and ravines of the grain country, and hunt and herd there
 
 [[place-vrystwald|Vristwald]]
 : the forest country west of Velanthia, where Skathwald lies

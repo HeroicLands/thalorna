@@ -16,6 +16,7 @@ data:
     - northernwar
     - leanyear
     - tarvalturn
+    - flkcharvad
   parents: [ankrscntnnt]
   borders:
     - {to: nrdlndsrgn, bearing: NW}
@@ -72,6 +73,8 @@ The **central grain-belt towns** are more cosmopolitan than the river-courts—m
 The **eastern frontier confederations** are the most distinctive Velanthian population to outside eyes—the **Velanthian Hosts**, semi-settled communities of horse-keeping farmer-warriors organized around hereditary headmen called **atamans** (each Host is named for its founding ataman or its principal river: the [[affiliation-hsttrvl|Tarvál Host]], the [[affiliation-hstsvrt|Sevret Host]], the [[affiliation-hstkhrd|Khorad Host]], and several others). The Hosts maintain their own internal law, their own military organization, and a complicated tributary-and-alliance relationship with the river-prince kingdoms to the west and north. They are the practical defense of the eastern and southeastern frontier against tribal raiding from the steppe, and they are the primary mediators of trade and diplomacy with the western Khazrin tribes.
 
 The **eastern oasis-and-river communities** along the Khazrin frontier have absorbed enough steppe culture, language, and intermarriage to be culturally hybrid; some of them speak Velanthian dialects with heavy [[skill-sowideslng|Sovidur]] loanwords, others speak Sovidur with Velanthian agricultural vocabulary. The Velanthian coronation rolls list them as Velanthian; the nearest Khazrin tribes sometimes claim them as their own; in practice they answer to whichever side last had the better year.
+
+The forest-steppe has a second people, older there than the farms. The [[lore-flkcharvad|Charvad]] are persons of four to eight blind gliders, [[being-skavel|skavels]] joined into one mind, and they hold the old oak groves, the wooded ravines and the open plateaux between them, where they hunt and herd deer, boar and wild cattle; the ravine heads where their councils sit are country no village enters. They do not need the human towns and come to them to trade and for news, and some take contracts there as scouts, trackers, guides and couriers, on their own terms. The farmers call their bodies night-rats and are wary of them; a killing is answered with the body-price, and the villages near the ravines keep the peace. The princes treat with them, and the persons win their quarrels with the princes about as often as the princes do. The persons of the lowland district hold [[place-hundredpaces|the Hundred Paces]], a meadow by the river gate of [[place-zhtvsh|Zhitavesh]] where persons who come to the town stay, and their own country lies in [[place-longbalks|the Long Balks]], the wooded ravines and plateaux to the east.
 
 ## Religion
 
@@ -221,6 +224,12 @@ To the **south**, beyond the mountain line, lie Viléria, the Hellád, Helionis 
 
 [[place-teshobor|Teshobor]]
 : a river meadow in the northern pine woods, with willows grown into arches
+
+[[lore-flkcharvad|Charvad Folk]]
+: the native people of the forest-steppe, each person four to eight blind gliders
+
+[[place-longbalks|The Long Balks]] and [[place-hundredpaces|The Hundred Paces]]
+: the persons' wooded ravines and plateaux, where they den, hunt and assemble, and the district's meadow at Zhitavesh
 
 [[lore-hstryvelanth|The History of Velanthia]]
 : the land's history as one account, from the Hosts' founding lines to the harvest of 640
