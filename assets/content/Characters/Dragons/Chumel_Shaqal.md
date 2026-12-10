@@ -43,15 +43,15 @@ Ch'umel Sh'aqal is the dragon of [[place-deadmountain|the Dead Mountain]] in [[p
 
 She came south after [[lore-ridersdisb|The Lease Refused]], and she has lived under the Dead Mountain for most of the centuries since, a world away from [[place-vylariargn|Viléria]]. She hunts the Ash Country less every decade. The plain round the mountain is glazed in long swathes where she has breathed across it, and the mountain itself has gone cold while the ground round it grows hotter toward it.
 
-At the cavern mouth lie rows of goods laid there across centuries: copper, jade and cloth from Kì'ìch'chik, and older things that nobody in the south can name, struck and worked in lands across the sea. The bones beside them are those of men who came to take from the rows. The Itsani priests who come to her with jade, copper and blood sometimes come back, and a few of them carry a message from her to one person, which they repeat to nobody else.
+At the cavern mouth lie rows of goods laid there across centuries: copper, jade and cloth from Kì'ìch'chik, and older things that nobody in the south can name, struck and worked in lands across the sea. The bones beside them are those of men who came to take from the rows. Her household of [[lore-flkwyrmhand|Wyrmhands]], the house called [Qintarumqa]{.name data-type="affiliation"}, the Long Road, keeps the galleries behind the cavern, and few visitors see any of it. The Itsani priests who come to her with jade, copper and blood sometimes come back, and a few of them carry a message from her to one person, which they repeat to nobody else.
 
 For play, Ch'umel Sh'aqal is an [[being-oldfrdrg|Old Fire Dragon]].
 
 :::secret
 
-Her dying place is a sealed chamber deep under the Dead Mountain, reached only through the galleries behind the cavern, and the cold of the mountain is her preparation of it. The death-store lies there: what she brought out of the west, and what she has laid up since, to keep her guards through her dying and after. The rows at the cavern mouth are her household's treasury and the offerings of the priests. A dying place under the most visited lair in the south breaks every rule of her kind, and she knows it: she chose it in her first years in the south, before the south knew her, and she is now too old and too stiff to prepare another, with too few guards to hold a far one. Her death-guards are a family that came south with her from the west, the household of the Rider who flew her in the war, and they have kept her ground for more than twenty generations. They live in the galleries behind the cavern, take no magic, and marry into the priestly houses of the gate at [[place-xelemchalix|Shelem Ch'alish]], who carry her messages. The family has dwindled to two: an old woman and her grandson, who is fourteen.
+Her dying place is a sealed chamber deep under the Dead Mountain, reached only through the galleries behind the cavern, and the cold of the mountain is her preparation of it. The death-store lies there: what she brought out of the west, and what she has laid up since, to carry her house through her dying and after. The rows at the cavern mouth are her household's treasury and the offerings of the priests. A dying place under the most visited lair in the south breaks every rule of her kind, and she knows it: she chose it in her first years in the south, before the south knew her, and she is now too old and too stiff to prepare another, with too few guards to hold a far one. Her house, Qintarumqa, came south with her from the west, and it has paid for her dying place. Wyrmhand eggs need a lair's steady heat or cold, and the cold she has been drawing into the mountain for her death has left the galleries neither: for twenty years no egg of Qintarumqa has hatched, and the elders of the house have died one by one since. The house has dwindled to two: [Murtaki]{.name data-type="being/npc"}, who is old and is the seneschal and the last death-guard at once, and [Tulwari]{.name data-type="being/npc"}, hatched in the last clutch, who is twenty and one of the young. Murtaki will not send Tulwari on the roads while the hour is near, so with no messenger to spare she sends her words by the human priests of the gate at [[place-xelemchalix|Shelem Ch'alish]]. Among dragons a message carried by humans is a sign of bad luck. She has no young of her own, so when she dies her house has no household to move to.
 
-Her mate was an ice dragon, and he was among the dead the mage-warlord of [[place-theradon2|Theradon]] bound. She agreed to the Bargain for his return and flew for the Republic for nearly three centuries under its renewals. Her messages go north to the coast and west by sea, and every generation one of them reaches the Empire: an offer of a new bargain, made in writing by her household's scribes, asking for one jar and nothing else. None has been answered.
+Her mate was an ice dragon, and he was among the dead the mage-warlord of [[place-theradon2|Theradon]] bound. She agreed to the Bargain for his return and flew for the Republic for nearly three centuries under its renewals. Her messages go north to the coast and west by sea, and every generation one of them reaches the Empire: an offer of a new bargain, cut in claw-script and written out in the old Republic's hand by Murtaki, asking for one jar and nothing else. None has been answered.
 
 She is dying, slowly, and she knows it. What she wants is her mate's jar brought to the Dead Mountain before her hour comes, so that she can break it at her death and go with him. Whether a jar broken there frees the bound or ends them is the Game Master's call, and she holds that it frees them.
 
@@ -61,7 +61,7 @@ She is dying, slowly, and she knows it. What she wants is her mate's jar brought
 
 ### Personality
 
-She is patient, plain-spoken and tired. She speaks the tongues of the south and the tongue of the old Republic, says what she wants in her first words, and has no interest in frightening anyone who has come with an offering.
+She is patient, plain-spoken and tired. She speaks to strangers through her seneschal, can say a sentence of the old Republic's tongue herself, slowly, when she wants to be sure it is heard, says what she wants in her first words, and has no interest in frightening anyone who has come with an offering.
 
 ### Motivation
 
@@ -80,13 +80,14 @@ She is the oldest and largest dragon in the south, she remembers the war in the 
 She is old, slow to leave her mountain, and stiff in one wing.
 
 :::secret
-Her death-guards are two, and the boy is too young to hold the ground alone.
+Her house is two, Tulwari is too young to hold the ground alone, and her own preparation has cost the house its eggs.
 :::
 
 ## Social
 
 ### Companions
 
+- Her household, Qintarumqa.
 - The Itsani priests who bring her offerings and carry her messages.
 
 ### Enemies
@@ -106,8 +107,9 @@ Her death-guards are two, and the boy is too young to hold the ground alone.
 
 :::secret {title="Hooks"}
 
-3. **Two guards.** The old woman of the guard family needs hands she can trust for the hour that is coming, and none of them can be a mage. She asks a party that has come to the mountain with an offering.
-4. **One jar.** A party that reaches the Empire with her message, and is believed, is asked to carry the answer south, and the answer is not what she asked for.
+3. **Two guards.** Murtaki needs hands she can trust for the hour that is coming, and none of them can be a mage. She asks a party that has come to the mountain with an offering.
+4. **A house with nowhere to go.** Murtaki wants Tulwari taken into another house before the hour comes, and no house will take a Wyrmhand without a dragon's word for it.
+5. **One jar.** A party that reaches the Empire with her message, and is believed, is asked to carry the answer south, and the answer is not what she asked for.
 
 :::
 
@@ -115,6 +117,9 @@ Her death-guards are two, and the boy is too young to hold the ground alone.
 
 [[lore-flkdragon|Dragon Folk]]
 : the dragons as a people, their dying and their households
+
+[[lore-flkwyrmhand|Wyrmhand Folk]]
+: the folk of her household
 
 [[place-deadmountain|The Dead Mountain]]
 : her cavern and the rows at its mouth

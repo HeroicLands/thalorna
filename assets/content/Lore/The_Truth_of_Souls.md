@@ -300,7 +300,7 @@ The killed dragons' souls went to the dragon ancestor pool. Their grievances are
 
 ### The Dragons Now
 
-Some living dragons are known by name to the peoples who live near them ([[lore-flkdragon#known-dragons|Dragon Folk]]), all far from the west. They live openly, keep human households, and take sides in their kind's quarrel over the debt. How many others there are, where they are, and what they intend are open questions. Of the dragons nobody knows of, several patterns are possible:
+Some living dragons are known by name to the peoples who live near them ([[lore-flkdragon#known-dragons|Dragon Folk]]), all far from the west. They live openly, keep households of [[lore-flkwyrmhand|Wyrmhands]], and take sides in their kind's quarrel over the debt. How many others there are, where they are, and what they intend are open questions. Of the dragons nobody knows of, several patterns are possible:
 
 - **Hidden and waiting.** Some may be in deep hiding, perhaps in remote regions of Thalorna that mortals do not visit, biding time until conditions favor their return. Centuries of suppressed grievance may translate into patient strategy.
 - **Scattered and broken.** The Republic's betrayal may have done more damage than even the dragon ancestor pool can repair. The unknown dragons may be few, isolated, and individually limited in what they can do—though even a few dragons remain enormously powerful by mortal standards.

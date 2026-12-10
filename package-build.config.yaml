@@ -16,6 +16,7 @@ languages:
     atar: { tag: art-x-atar, note: skill-atarzadilng }
     beth: { tag: art-x-beth, note: skill-bethunlng }
     biza: { tag: art-x-biza, note: skill-byzarnlng }
+    drag: { tag: art-x-drag, note: skill-dragonlng }
     dunh: { tag: art-x-dunh, note: skill-dunharlng }
     ekpe: { tag: art-x-ekpe, note: skill-ekpelulng }
     elav: { tag: art-x-elav, note: skill-elvndrlng }
@@ -41,6 +42,7 @@ languages:
     sovi: { tag: art-x-sovi, note: skill-sowideslng }
     tali: { tag: art-x-tali, note: skill-talimarilng }
     tant: { tag: art-x-tant, note: skill-tantsoulng }
+    taqr: { tag: art-x-taqr, note: skill-taqralng }
     taru: { tag: art-x-taru, note: skill-taruzelilng }
     tarv: { tag: art-x-tarv, note: skill-tarvenlng }
     telu: { tag: art-x-telu, note: skill-tellumilng }

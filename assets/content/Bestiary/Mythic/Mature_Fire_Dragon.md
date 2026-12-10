@@ -3,7 +3,7 @@ shortcode: mtrfrdrg
 name: {full: Mature Fire Dragon}
 type: being
 subType: creature
-description: "A fire dragon of two to four centuries, twenty-four to thirty-six feet long, in the full of its strength: it holds its ground, keeps a household and a treasury, and chooses its fights."
+description: "A fire dragon of two to four centuries, twenty-four to thirty-six feet long, in the full of its strength: it holds its ground, keeps a household of Wyrmhands and a treasury, and chooses its fights."
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
@@ -365,15 +365,15 @@ A mature fire dragon is massive and heavily muscled, its scales thick, overlappi
 
 ## In the Land
 
-A mature fire dragon holds a range of hot country, badlands, ash or volcanic hills, with lairs in several places and its treasury in the deepest of them. Its household lives at the edge of its range, in a village or a few camps that pay tax to nobody else, and it chose its dying place long ago and keeps it secret. It hunts wild herds and the herds of people outside its household, and it takes what crosses its ground without leave. It tolerates no rival large enough to be one.
+A mature fire dragon holds a range of hot country, badlands, ash or volcanic hills, with lairs in several places and its treasury in the deepest of them. Its household of [[lore-flkwyrmhand|Wyrmhands]] lives in the galleries round its lair, its human clients in a village or a few camps at the edge of the range that pay tax to nobody else, and it chose its dying place long ago and keeps it secret. It hunts wild herds and the herds of people who are not its clients, and it takes what crosses its ground without leave. It tolerates no rival large enough to be one.
 
 ## Key Behaviors
 
-A mature fire dragon is a strategist. It studies its prey before it strikes, chooses the weakest point, and strikes once, decisively. It holds grudges for centuries and seeks its revenge when the revenge will be complete. It speaks, to its household above all, and through its steward to everyone else. It does not trust humans outside its household, and it does not forget that it has reason not to. It is preparing its death, slowly, and the store at its door grows with every year.
+A mature fire dragon is a strategist. It studies its prey before it strikes, chooses the weakest point, and strikes once, decisively. It holds grudges for centuries and seeks its revenge when the revenge will be complete. It speaks to its household in its own low voice, and through its seneschal to everyone else. It does not trust humans who are not its clients, and it does not forget that it has reason not to. It is preparing its death, slowly, and the store at its door grows with every year.
 
 ## What Its Household and Its Neighbors Do
 
-A mature dragon's household does its talking. Its steward meets strangers at the edge of the range and decides whether the dragon hears of them, its traders sell what the household makes in the markets round the range, and its death-guards keep away from everyone. The peoples round the range cross it by the routes the household allows, or go far round it, and caravans that cross without leave cross in the season after the dragon has fed. A mage is turned back at the edge of the range, and one who will not turn is the dragon's business.
+A mature dragon's household does its talking. Its seneschal meets strangers at the edge of the range and decides whether the dragon hears of them, its traders sell what the household makes in the markets round the range, and its death-guards keep away from everyone. The peoples round the range cross it by the routes the household allows, or go far round it, and caravans that cross without leave cross in the season after the dragon has fed. A mage is turned back at the edge of the range, and one who will not turn is the dragon's business.
 
 ## Signs
 

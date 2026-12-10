@@ -365,15 +365,15 @@ An old fire dragon is a creature of terrible majesty. Its scales are thick and l
 
 ## In the Land
 
-Old fire dragons keep to the far, hot, empty country: ash plains, dead volcanoes and wastes where nobody rules. An old dragon moves little and hunts less every decade. The country round its lair shows centuries of its presence: rock glazed into glass in long swathes, ground hotter or colder than the land round it, and goods laid in rows at the cavern mouth, with the bones of those who came to take from them. Where an old dragon means to die is its own secret, and its household keeps it.
+Old fire dragons keep to the far, hot, empty country: ash plains, dead volcanoes and wastes where nobody rules. An old dragon moves little and hunts less every decade. The country round its lair shows centuries of its presence: rock glazed into glass in long swathes, ground hotter or colder than the land round it, and goods laid in rows at the cavern mouth, with the bones of those who came to take from them. Where an old dragon means to die is its own secret, and its household of [[lore-flkwyrmhand|Wyrmhands]] keeps it.
 
 ## Key Behaviors
 
-An old fire dragon is a mind of vast intellect and long memory. It remembers every significant event of its life with clarity: the names of the warriors who wounded it, the lineages of the kingdoms it has watched rise and fall, the debts owed to it and by it. It plans across decades. It speaks, and says what it wants in its first words, and anyone who stands before it is at a disadvantage, because it knows exactly what it can wait for. It holds the Vilérian refusal as a debt still owed. Its household is old, its death-guards have served it for generations, and much of what it does now is done for the hour of its death.
+An old fire dragon is a mind of vast intellect and long memory. It remembers every significant event of its life with clarity: the names of the warriors who wounded it, the lineages of the kingdoms it has watched rise and fall, the debts owed to it and by it. It plans across decades. It speaks through its interpreters, and says what it wants in their first words, and anyone who stands before it is at a disadvantage, because it knows exactly what it can wait for. It holds the Vilérian refusal as a debt still owed. Its household is old, its death-guards have served it for generations of their own, and much of what it does now is done for the hour of its death.
 
 ## What Its Household and Its Neighbors Do
 
-The peoples round an old dragon's country treat it as a power of the land: priests approach it with offerings, warriors go to test themselves against it and mostly do not come back, and those who return sometimes carry a message from it for one person. Its household keeps to itself and marries into the families who carry its messages. Scholars of the dragons in the west, and agents of the [[affiliation-ordoarcanis|Thordimalon]], would give a great deal to know what an old dragon knows of [[lore-dragondead|the Dragon Dead at Theradon]]—the dead the Republic still holds—and what it means to do about them.
+The peoples round an old dragon's country treat it as a power of the land: priests approach it with offerings, warriors go to test themselves against it and mostly do not come back, and those who return sometimes carry a message from it for one person. Its household keeps to itself, and its seneschal deals with the priests and the villages round the country as its clients. Scholars of the dragons in the west, and agents of the [[affiliation-ordoarcanis|Thordimalon]], would give a great deal to know what an old dragon knows of [[lore-dragondead|the Dragon Dead at Theradon]]—the dead the Republic still holds—and what it means to do about them.
 
 ## Signs
 
@@ -441,7 +441,7 @@ In its lair and the country round it, it knows everything that moves and everyth
 
 ### Speech and Sapience
 
-It speaks human tongues, its own, and tongues dead for centuries, and it argues, composes and threatens with equal skill.
+It speaks Dragon Speech and understands human tongues, living and dead for centuries; it says a human sentence itself only slowly and at a cost, and through its interpreters it argues, composes and threatens with equal skill.
 
 ### Immortal Memory
 

@@ -369,7 +369,7 @@ Young ice dragons are found in the high cold: glacial valleys, high tundra and t
 
 ## Key Behaviors
 
-A young ice dragon is patient and methodical. It studies its prey and its ground before it hunts, chooses its moment, and strikes from above out of a winter storm or the dark. It does not waste effort. It drives off other predators, but it is slower to rage than a young fire dragon, and it can be curious about people and watch them for days. It has seldom chosen its dying place, and the people it watches longest are often the ones who become its household.
+A young ice dragon is patient and methodical. It studies its prey and its ground before it hunts, chooses its moment, and strikes from above out of a winter storm or the dark. It does not waste effort. It drives off other predators, but it is slower to rage than a young fire dragon, and it can be curious about people and watch them for days. It has seldom chosen its dying place, and it lives with a few [[lore-flkwyrmhand|Wyrmhands]] sent with it from the household it hatched in, or with none; the human people it watches longest become its neighbors and clients.
 
 ## What Its Neighbors Do
 

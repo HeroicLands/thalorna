@@ -45,13 +45,15 @@ He hunts the wild yaks, sheep and goats of the high pastures and, now and then, 
 
 The Tantsou way-station of Kwisen beyond Jnanadvar keeps a register of everything that comes through, and carries him in it as a classified creature of the frontier, with notes on his habits that go back two centuries.
 
+His household of [[lore-flkwyrmhand|Wyrmhands]], [Chilwankuy]{.name data-type="affiliation"}, the Cold House, keeps his ice caves, and its interpreter meets parties at the col.
+
 For play, the Listener is a [[being-mtricdrg|Mature Ice Dragon]].
 
 :::secret
 
-The Hvarn hearths whose roads run under his glaciers are his household. Their parties are not touched. A share of every caravan's goods is left on a flat stone at the top of the col for him, and it goes into the household's treasury in his ice caves, where no lowlander and no mage can come at it. The guides stop at their place on the road and tell the empty mountainside who is crossing and why, and he hears them, so the Listener knows every party on the Reach before it reaches the col. [[place-sangrafort|The Sangra-fort]]'s garrison, which runs on Hvarn pack-trains, pays its part without being told what it is paying for. The Hvarn keep his death-guards among their own hearths, and one cirque of the high Reach that no Hvarn road crosses is his dying place.
+The Hvarn hearths whose roads run under his glaciers are his clients. Their parties are not touched. A share of every caravan's goods is left on a flat stone at the top of the col, and Chilwankuy carries it into the house's treasury in the ice caves, where no lowlander and no mage can come at it. The guides stop at their place on the road and tell the empty mountainside who is crossing and why, and a Wyrmhand of the house hears them from the rocks, so the Listener knows every party on the Reach before it reaches the col. [[place-sangrafort|The Sangra-fort]]'s garrison, which runs on Hvarn pack-trains, pays its part without being told what it is paying for. His death-guards are a family of Chilwankuy, his seneschal is [Kiltaru]{.name data-type="being/npc"}, and one cirque of the high Reach that no Hvarn road crosses is his dying place.
 
-He is a negotiator. He holds that the jars can be had back by a new bargain, written this time, and that an empire is the party to press for it: [[affiliation-tantsouempr|Tantsou]] keeps registers and honors written terms, and it can bring the Empire to a table where a dragon cannot. The station's [[lore-tanchei|Tanchei]] registrar at Kwisen believes the dragon reads the register, and he is right: a Hvarn of the household carries the register's news to the col. The Listener wants the terms he means to offer set down in a hand an empire will honor, and his household has no script, so he has asked the registrar, through the Hvarn, to draft them. The registrar has sent a copy of the request to the capital and has had no answer.
+He is a negotiator. He holds that the jars can be had back by a new bargain, written this time, and that an empire is the party to press for it: [[affiliation-tantsouempr|Tantsou]] keeps registers and honors written terms, and it can bring the Empire to a table where a dragon cannot. The station's [[lore-tanchei|Tanchei]] registrar at Kwisen believes the dragon reads the register, and he is right: [Yuntali]{.name data-type="being/npc"}, the house's interpreter, reads it at Kwisen and carries its news to the col. The Listener wants the terms he means to offer set down in a hand and under a seal an empire will honor, and his house's scribes write claw-script and the hands of the Vedyari passes, so he has asked the registrar, through Yuntali, to draft them. The registrar has sent a copy of the request to the capital and has had no answer.
 
 He has sent a messenger of [[being-ghavash|Ghavash]] back down the Reach, and he has sent word to [[being-chumelshaqal|Ch'umel Sh'aqal]] that the bargain she wants for one jar should be asked for all of them.
 
@@ -68,7 +70,7 @@ He is patient past any human measure, deliberate and well informed, and he lets 
 He wants his ground kept and his crossings quiet.
 
 :::secret
-He wants the jars back by treaty, with the terms written down, and he is willing to wait a generation of his household for it.
+He wants the jars back by treaty, with the terms written down, and he is willing to wait a generation of his house for it.
 :::
 
 ### Strengths
@@ -80,14 +82,15 @@ He knows every party on the Reach before it reaches the col, he chooses his grou
 He will not risk a serious wound, and he leaves a fight he is losing.
 
 :::secret
-His whole knowledge of the world comes through the Hvarn and one registrar, and the registrar reports to the capital.
+His whole knowledge of the world comes through his house's interpreter and one registrar, and the registrar reports to the capital.
 :::
 
 ## Social
 
 ### Companions
 
-- The Hvarn guides who keep the crossings.
+- His household, Chilwankuy, and its seneschal.
+- The Hvarn guides who keep the crossings, his clients.
 
 :::secret
 
@@ -121,6 +124,9 @@ His whole knowledge of the world comes through the Hvarn and one registrar, and 
 
 [[lore-flkdragon|Dragon Folk]]
 : the dragons as a people, their households and their divisions
+
+[[lore-flkwyrmhand|Wyrmhand Folk]]
+: the folk of his household
 
 [[place-estrnreach|The Eastern Reach]]
 : the range he holds

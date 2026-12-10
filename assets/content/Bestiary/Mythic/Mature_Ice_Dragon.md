@@ -365,11 +365,11 @@ A mature ice dragon is massive and long, its scales pale blue, white and gray, t
 
 ## In the Land
 
-A mature ice dragon holds the glaciers and cirques of a high range, with lairs in ice caves at several of them, and moves between them with the seasons. It hunts the wild yaks, sheep and goats of the high pastures and, now and then, the beasts of a caravan that crosses without leave. Its household lives below its ground, among the people who keep the passes or herd the high pastures, and its treasury lies in its ice caves, where nobody else can reach it.
+A mature ice dragon holds the glaciers and cirques of a high range, with lairs in ice caves at several of them, and moves between them with the seasons. It hunts the wild yaks, sheep and goats of the high pastures and, now and then, the beasts of a caravan that crosses without leave. Its household of [[lore-flkwyrmhand|Wyrmhands]] lives in its ice caves with the treasury, where nobody else can reach it, and the people who keep the passes or herd the high pastures below are its clients.
 
 ## Key Behaviors
 
-A mature ice dragon is patient past any human sense of the word. It waits years for revenge and decades for an opportunity; it watches kingdoms for generations and learns their defenses. It hunts deliberately and seldom, and it can go a long time between meals. It cultivates its own legend: it lets itself be seen, at the right moment, by the right people, and it shapes the stories told of it, so that the peoples round it do what it wants because the stories tell them to. It speaks several tongues, and it speaks to strangers through its household. It holds grudges for centuries.
+A mature ice dragon is patient past any human sense of the word. It waits years for revenge and decades for an opportunity; it watches kingdoms for generations and learns their defenses. It hunts deliberately and seldom, and it can go a long time between meals. It cultivates its own legend: it lets itself be seen, at the right moment, by the right people, and it shapes the stories told of it, so that the peoples round it do what it wants because the stories tell them to. It speaks to strangers through its household's interpreters, and says a human sentence itself only when it means the stranger to remember it. It holds grudges for centuries.
 
 ## What Its Household and Its Neighbors Do
 

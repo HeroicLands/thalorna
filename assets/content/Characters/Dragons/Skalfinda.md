@@ -49,9 +49,9 @@ For play, Skalfinda is a [[being-yngicdrg|Young Ice Dragon]].
 
 :::secret
 
-Skalfinda was hatched among the clan that named her. The clans' customs toward the glacier are older than she is, because what they kept there was an egg: it lay in an ice cave under a cairn at the glacier's head, and the clan kept the cave cold and the cairn whole for longer than its own genealogy reaches. The caribou on the ice each winter began as the keepers' offering at the cairn. Nobody in the clan can say who first laid the egg there; the clan's own tale says the ice gave it. About a century ago the ice under the cairn shuddered for three days, and on the fourth she came out.
+Skalfinda was hatched among the clan that named her. The clans' customs toward the glacier are older than she is, because what lay there was an egg. Its first keepers were not the clan: a small house of [[lore-flkwyrmhand|Wyrmhands]] kept it in an ice cave under a cairn at the glacier's head, and the clan traded with them, a caribou laid on the ice each winter for the house's goods. The house dwindled and was gone before the clan's genealogy begins, and nobody knows why; its name-stones still stand in the back of the cave, cut in a script the clan cannot read. The clan kept the cave cold and the cairn whole and went on laying the caribou on the ice, and its own tale says the ice gave the egg. About a century ago the ice under the cairn shuddered for three days, and on the fourth she came out.
 
-The clan is her household, and she loves it. Its hunters are her hands, its old women taught her the clan's tongue before she could fly, and she has never been far from it. She learned what the Republic did to her kind late, from a dragon's messenger, and the grievance is a story to her and not a wound.
+She has no household. The clan raised her, and she loves it: its hunters are her hands, its old women taught her the clan's tongue before she could fly, and she has never been far from it. Humans are a poor household for a dragon, and she knows it by now: the old women who taught her are dead, she has watched three generations of the clan grow old, and no one in it can hear her low voice or carry her words to another dragon. She learned what the Republic did to her kind late, from a dragon's messenger, and the grievance is a story to her and not a wound.
 
 Two messengers have come north from [[being-ghavash|Ghavash]], who was hatched in the same century, asking her to come south and fight for the return of the bound. She sent both back. The dragons who hear of her ask which of their dead came back in her, and argue about it, and she does not care to know.
 
@@ -80,7 +80,7 @@ She knows every crevasse of her glacier, she strikes from storm and darkness, an
 She is young, has never fought for her life, and fears fire and heat.
 
 :::secret
-She has no dying place and has never thought about one, and she has no death-guards but a clan that does not know it should be keeping them.
+She has no dying place and has never thought about one, and she has no death-guards but a clan that does not know it should be keeping them. A house with no dragon would take her gladly, and none has heard of her.
 :::
 
 ## Social

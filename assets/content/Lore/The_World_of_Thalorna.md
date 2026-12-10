@@ -68,7 +68,7 @@ In the deepest past, the Senali and the Khazari lived and worked together under 
 
 ### The Dragons
 
-The [[lore-flkdragon|Dragon Folk]] are a mortal people of vast souls, near whom magic comes apart. Their one real danger is the hour of their death, when a dragon's soul can be taken, so each of them prepares its dying place over centuries and keeps a human household to guard it. They are few, and every dragon known lives far from the west. They want back the dead the Vilérian Empire still holds in jars, and they disagree among themselves about how.
+The [[lore-flkdragon|Dragon Folk]] are a mortal people of vast souls, near whom magic comes apart. Their one real danger is the hour of their death, when a dragon's soul can be taken, so each of them prepares its dying place over centuries and keeps a household of [[lore-flkwyrmhand|Wyrmhands]], a winged folk whose eggs hatch only in a dragon's lair, to guard it. They are few, and every dragon known lives far from the west. They want back the dead the Vilérian Empire still holds in jars, and they disagree among themselves about how.
 
 ### The Talimari
 
