@@ -38,7 +38,7 @@ Where you meet them decides which Talimari you meet.
 
 - **Lake bands** keep small ranges round a lake and live close to its farmers and fishers. You meet them at a village slate, trading eels for hooks. They depend on the land people for their metal, and every spring they must take their brides and yearlings down the river to the sea and back past every weir and mill-dam on it. On [[place-eilwith|Eilwìth]] a lake band follows the char and the eels round [[place-eilissa|Lake Eilìssa]].
 - **River bands** are the go-betweens. They carry goods, news and marriages between the lakes and the sea, know every weir and lock, and take a toll from the other Talimari for passage.
-- **Ocean bands** range wide and far from any coast, come into the river mouths in spring and are gone by summer, and trade with you least. They say the lake bands have become half human.
+- **Ocean bands** range wide and far from any coast, come into the river mouths in spring and are gone by summer, and trade with you least; far out in the Surta-samedra, the canoes of the [[lore-seloweclt|Selowe]] are the humans they meet most. They say the lake bands have become half human.
 
 The [[place-vylarismths|Mouths]] below Elissara are among the best-known nurseries of the Vilérian Sea, and the channels and marshes of [[affiliation-deltaselatu|the Delta Selatu]] on its southern shore hold the largest gathering of all.
 

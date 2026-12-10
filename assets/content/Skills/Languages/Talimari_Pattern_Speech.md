@@ -49,7 +49,7 @@ Its empty `data.roman` inventory states that this language has no written words;
 
 The movement alone carries a reduced speech, enough for plain messages: come, stop, wait, danger, how many, which way, yes and no. A Talimari uses it whenever the color is not free, above all while it hides, because the skin that speaks is the skin that matches the stone, weed or mud behind it. A hidden band coordinates an ambush in movement alone, and in a reed-bed at dusk the reeds move against the wind.
 
-Movement-speech is the part of the language a human can answer in. The arms become a hand and a forearm, the body becomes the shoulders, and a human who learns the signs can bargain over eels, warn of a shoal or call a pilot. Every helmsman of a port that hires Talimari pilots learns the signs for the helm, because a pilot swimming ahead of the bow gives its directions in no other way.
+Movement-speech is the part of the language a human can answer in. The arms become a hand and a forearm, the body becomes the shoulders, and a human who learns the signs can bargain over eels, warn of a shoal or call a pilot. Every helmsman of a port that hires Talimari pilots learns the signs for the helm, because a pilot swimming ahead of the bow gives its directions in no other way. Out on the open sea the steersmen of the [[lore-seloweclt|Selowe]] learn the same signs to answer the ocean bands from the outrigger.
 
 ## Dialects
 

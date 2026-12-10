@@ -116,7 +116,7 @@ A Selowe owes their line work on its land and reef, a share of every catch, and 
 
 A navigator owes the island their judgment, owes the line whose canoe they steer its canoe back, and owes their school silence. The school owes its navigators their roads and owes their lines a navigator when a line asks for one and pays.
 
-The island owes every line a hearing in council. Owarel, the high island, owes the atolls timber for their canoes and refuge after a storm, and the atolls owe Owarel gifts of mats, cord and shell each year.
+The island owes every line a hearing in council. Defense falls to the lines: a line's men and women guard its own reef, traps and canoe-house, and when another island's canoes or a band's warriors come against an island, the council calls every line's paddlers to the beach with spears and slings of plaited fiber, and the navigators decide whether to fight in the lagoon or meet the enemy at the reef pass. The Selowe have no warriors apart from their paddlers, and a line that will not send its people to the beach answers for it in council. Owarel, the high island, owes the atolls timber for their canoes and refuge after a storm, and the atolls owe Owarel gifts of mats, cord and shell each year.
 
 ## The Weak, the Hurt and the Lineless
 
@@ -182,7 +182,7 @@ The Selowe are not of one mind, and the quarrels are old.
 
 - **The schools.** The two schools of Owarel, the [Lemowe]{.name data-type="affiliation"} and the [Yeluwe]{.name data-type="affiliation"}, teach different walking islands, different bans and different first things: the Lemowe teach that the swell is the road and the stars only confirm it, and the Yeluwe the reverse. Each holds roads the other does not, and neither will let its navigators steer with the other's aboard. On the question of the last road the Lemowe say the dead need no canoe and the mourning voyage is the line's grief and not the dead's need. The Yeluwe steer mourning canoes in any season and are paid for it.
 - **Line and school.** Line-mothers resent schools that take their best children and their gifts and send back navigators who owe silence to someone else. Schools resent lines that refuse a canoe to a navigator the council wants at sea.
-- **The high island and the low.** Owarel holds the timber, the stream and the refuge after storms, and its lines take gifts from the atolls each year. Two generations ago a storm salted the taro pits of [Esemo]{.name data-type="place"}, and the lines of Owarel took the Esemo people in as lineless bailers and kept their reef. The atolls have not forgotten it.
+- **The high island and the low.** Owarel holds the timber, the stream and the refuge after storms, and its lines take gifts from the atolls each year. Two generations ago a storm salted the taro pits of [Esemo]{.name data-type="place/settlement"}, and the lines of Owarel took the Esemo people in as lineless bailers and kept their reef. The atolls have not forgotten it.
 - **The sellers.** A school's roads are worth more to the Vedyari colonies of the Surta-samedra than to anyone, because a colony house that holds a chart of a road can send its own ships to the islands. Some navigators have let a road be drawn for iron or silver, and every school has taken roads back for it. Every school also suspects that some of its own navigators are selling now.
 - **The young.** The young who have sailed to the kings' ports come home with iron, cloth and the colonies' ways, and some of them say the schools keep their roads secret to keep their fees, and that a road everyone knew would drown fewer people.
 
@@ -209,6 +209,9 @@ Every road a school keeps secret dies with the last navigator who keeps it. The 
 
 [[lore-flktalimari|Talimari Folk]]
 : the people of the water, who share the sea-roads with the Selowe
+
+[[lore-talimariclt|Talimari]]
+: how a band lives through its year, and its law between bands
 
 ## Glossary {#glossary}
 

@@ -37,13 +37,13 @@ The council of navigators leads, with [[being-yeleli|Yeleli]] of the Inamo and o
 
 ## The Failing or the Quarrel {#present}
 
-The Kesolu line-mother died late in the sailing season, and her line wants her last road to [Tolarel]{.name data-type="place/settlement"} sailed now, before the rains, so that she is not kept waiting on the island through them. Lemou, the line's own navigator, will not steer into the storms that come at the change of the season, says the dead need no canoe, and will sail the road at [the Turning]{.name data-type="lore/gathering"}. Yeleli has offered to steer it, and Lemou has forbidden every Lemowe steersman to crew for her. The council has not met, and the Kesolu canoe stays on the beach.
+The Kesolu line-mother died late in the sailing season, and her line wants her last road to [Tolarel]{.name data-type="place/settlement"} sailed now, before the rains, so that she is not kept waiting on the island through them. Lemou, the line's own navigator, will not steer into the storms that come as the rains arrive, says the dead need no canoe, and will sail the road at [the Turning]{.name data-type="lore/gathering"}, when the rains end and the sailing opens. Yeleli has offered to steer it, and Lemou has forbidden every Lemowe steersman to crew for her. The council has not met, and the Kesolu canoe stays on the beach.
 
 The lineless descendants of the Esemo people, about three hundred people, bail and sleep at the canoe-houses and ask every navigator who comes through for a canoe home.
 
 ## What Is Seen from It {#what-is-seen}
 
-From the ridge the nearest atolls show as a line of palms on the horizon, and the white water of the reef pass to the east. In spring the mangrove shallows at the stream mouth are closed to canoes, and at dusk a person on the stream bank may see the water move against the current where a Talimari band broods unseen.
+From the ridge the nearest atolls show as a line of palms on the horizon, and the white water of the reef pass to the east. In spring the mangrove shallows at the stream mouth are closed to canoes. At dusk the water there moves against the current where a Talimari band broods unseen.
 
 ## The Cost of Reaching It {#cost-of-reaching-it}
 

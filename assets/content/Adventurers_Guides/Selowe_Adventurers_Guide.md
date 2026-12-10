@@ -54,7 +54,7 @@ Out in the deep water the Selowe tell of arms as thick as a mast coming up over 
 
 ## Getting There and Getting Around
 
-There are no roads but sea-roads, and only a navigator can sail one. From the nearest island king's port of the Surta-samedra a canoe reaches Owarel in three to six days, depending on the wind; from Owarel, Tolarel is four days east and the farthest atolls ten. The canoes sail in the dry season. When the rains come up out of the south they blow across the islands for four months, and the long voyages stop. The worst weather of the year is the change of the season, and a canoe caught out then is in more danger than at any other time.
+There are no roads but sea-roads, and only a navigator can sail one. From the nearest island king's port of the Surta-samedra a canoe reaches Owarel in three to six days, depending on the wind; from Owarel, Tolarel is four days east and the farthest atolls ten. The canoes sail in the dry season. When the rains come up out of the south they blow across the islands for four months, and the long voyages stop. The worst weather of the year comes with the arrival of the rains, and a canoe caught out then is in more danger than at any other time. The rains end at the Turning, when the winds change and the canoes go out again.
 
 You go as a paddler, a bailer or a passenger, and in every case you go as the line's guest and under the navigator's word. You do not choose the road. If the navigator turns the canoe back on the second day, you go back.
 
@@ -85,4 +85,5 @@ An Inamo canoe came home through Owarel's reef pass in the dark behind a Talimar
 - [[being-yeleli|Yeleli]] for the first navigator of Owarel
 - [[skill-selowelng|Selowe Language]] for the tongue, its greeting and its names
 - [[lore-flktalimari|Talimari Folk]] for the people of the water
+- [[lore-talimariclt|Talimari]] for a band's year, its law and the courtesies of the waterline
 - [[place-surtaislnds|The Surta-samedra Islands]] for the island kings and the Vedyari colonies the Selowe trade with

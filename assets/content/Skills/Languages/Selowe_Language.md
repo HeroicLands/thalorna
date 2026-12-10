@@ -22,7 +22,8 @@ data:
   affixes:
     - form: "-ou"
       gloss: "one who keeps it"
-      attaches: "added"
+      attaches: "replaces a closing vowel"
+      replaces: vowel
       attachesTo: [n]
       examples: ["selo > selou, a navigator", "lemo > lemou, a name: keeps the swell"]
     - form: "-mon"
@@ -37,7 +38,8 @@ data:
       examples: ["selo > selowe, the Selowe", "lemo > lemowe, the school of the swell"]
     - form: "-eli"
       gloss: "sees it; in a name"
-      attaches: "added"
+      attaches: "replaces a closing vowel"
+      replaces: vowel
       attachesTo: [n]
       examples: ["yelu > yeleli, a name: sees the stars"]
     - form: "-sa"

@@ -82,7 +82,7 @@ The query names the settlements with notes of their own. The atoll villages with
 
 ## Dangers {#dangers}
 
-The sea is the danger. A canoe caught out when the winds turn early meets the rains in open water, and a storm at the change of the season sinks more canoes than all the rest of the year. A canoe that misses its island in the night can sail past it in the dark and on into the empty east. The reefs take canoes at every pass, and the passes change after a great storm. Becalmed canoes run out of water.
+The sea is the danger. A canoe caught out when the winds turn early meets the rains in open water, and a storm as the rains arrive sinks more canoes than all the rest of the year. A canoe that misses its island in the night can sail past it in the dark and on into the empty east. The reefs take canoes at every pass, and the passes change after a great storm. Becalmed canoes run out of water.
 
 Out in the deep water between the islands the Selowe tell of arms as thick as a mast coming up over the outrigger, and of canoes that did not come home. Some of those tales are of the giant ten-armed beasts that are kin to the Talimari, and some navigators say a band can keep them off a canoe or drive them at one. No band has said which.
 

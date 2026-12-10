@@ -33,7 +33,7 @@ data:
 
 # Appearance {#appearance}
 
-Yeleli is a 52-year-old woman who stands 5'5" tall with a medium build. She has brown skin, weathered and leathery from the sea, graying black hair knotted at the nape, dark brown eyes, and a long white scar across the back of her left hand.
+Yeleli is a 51-year-old woman who stands 5'5" tall with a medium build. She has brown skin, weathered and leathery from the sea, graying black hair knotted at the nape, dark brown eyes, and a long white scar across the back of her left hand.
 
 # Dossier {#dossier}
 
