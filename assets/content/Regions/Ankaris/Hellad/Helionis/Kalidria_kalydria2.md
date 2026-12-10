@@ -54,3 +54,6 @@ The patron families hold two hinterland towns and depend on both. [[place-jalime
 
 [[affiliation-slvrvlacdmy|Academy of the Silver Veil]]
 : the school that trains the hetairin
+
+[[place-quietdefile|The Quiet Defile]], [[place-warlordseats|The Seats of the Mage-Warlords]]
+: the war's blood-field on the coast road, and the Lamp, the seat of the warlord who made it

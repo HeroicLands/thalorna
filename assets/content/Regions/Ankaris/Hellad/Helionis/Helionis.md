@@ -25,7 +25,7 @@ data:
 
 Helionis is seven independent city-states of the Aureldian west, the country of philosophers, theaters and magic. When they meet at a sacred site for the games, they send runners, wrestlers and chariot teams against one another, and they treat taking part as a duty owed to the gods. A season later the same city-states may be at war. They share a tongue, a pantheon, a calendar of festivals and an unshakable confidence in their own civilization, and agree about almost nothing else. About 1.2 million people live there, in the hills and valleys east of [[place-vylariargn|Viléria]] and along one short stretch of coast. An outsider remembers Helionis for its philosophers and its theaters, for the hetairin of [[place-kalydria2|Kalidria]], and for the fact that the [[affiliation-ordoarcanis|Thordimalon]] was born out of its academies.
 
-Helionis was once the cultural heart of the [[affiliation-vylarinmpr|Vilérian Empire]], and it is still the place the rest of the west goes to learn. Philosophy, art and magic are its traditions, old gods and heroes are its history, and it carries all of them forward while the empire that conquered it fades.
+Helionis was once the cultural heart of the [[affiliation-vylarinmpr|Vilérian Empire]], and it is still the place the rest of the west goes to learn. Philosophy, art and magic are its traditions, old gods and heroes are its history, and it carries all of them forward while the empire that conquered it fades. Its last war is still in its hills: the towers where its mage-warlords worked still make a small working go wrong, three of that war's battlefields are still blood-fields, and its philosophers still argue in public whether the war's magic failed because of dragons or because it grew too large for the world to carry.
 
 ## The Country
 
@@ -87,6 +87,16 @@ The Order is more deeply rooted in Helionis than anywhere except [[place-alyssa|
 
 The relationship is still uneasy, because the Helionite habit of independent inquiry does not sit well with a monopoly. Several city-states have negotiated arrangements ([[lore-heladconcordat|the Concordat of Theory]]) that keep a measure of academic freedom: a Helionite philosopher may study arcane theory and debate magical philosophy without joining the Order, so long as he does not _practice_. The line between theory and practice is blurred, and both sides exploit the blur. Unlicensed practitioners are more common in Helionis than the Order would like, and its [[affiliation-sekran|The Arcane Inquisition]] (the Sekran) treads more carefully here than elsewhere: cracking down hard in the land that gave the Order its foundations would be both politically unwise and plainly ironic.
 
+### What the War Left in the Hills
+
+The war of 335 to 312 BF is the past in the histories and the present on the ground. Five [[place-warlordseats|Seats of the Mage-Warlords]] stand in the hills of five city-states, and around each a working goes wrong in a manner of its own: at Theradon nothing bound stays bound, at Korinthea a working turns back on its maker, at Thirenae it takes hold late, at Kalidria it will not end, and at Athenikos it comes out larger than it was made. The Order's surveyors register each of them, the shepherds will not graze within sight of them, and Kalidria's tower has burned a light in its top room every night since the war.
+
+The war also left three blood-fields, each made where a working killed on ground no herald could cross. [[place-sourplain|The Sour Plain]] is the worst: thin, spreading, and stood on by its dead every anniversary. [[place-heavygrove|The Heavy Grove]] at Athenikos is a quickening whose olive trees grew through a legion and the city's militia and bear double, and [[place-quietdefile|The Quiet Defile]] is a silence on Kalidria's coast road, where no flame stays lit above a buried column.
+
+The Helionite reading of the war, that magic failing on a battlefield is what a large working does, is a living school. [[affiliation-measureschl|The School of the Measure]] holds that every working has a measure and turns on its maker past it, keeps a book of every turned working on record, and sends its hearers round the ring of the Sour Plain as their entrance. The academies teach its conclusion, that the war needed no dragons. The school itself is divided between readers who keep to the record, walkers who go to the seats and fields to watch workings fail, and a few doubters who say the Riders were real.
+
+The masters the Republic kept are the war's other remnant. The register of the Kandral carries a kept roll of masters who were never lent and always guarded, each entered beside the master who taught him, and Helionites say quietly that the line of [[affiliation-keptline|the Kept]] still teaches somewhere in the seven city-states.
+
 ## Relations
 
 The Republic conquered Helionis between 335 and 312 BF, during its expansion across the Vilérian Sea ([[lore-helionscnq|The Conquest of Helionis]]). The conquest was military, and what followed ran the other way. Viléria ruled Helionis, and Helionite culture, education, philosophy and arcane scholarship reshaped Viléria. The Republic's legal tradition drew on Helionite political theory, its theology took on Helionite subtlety, and the Thordimalon was built on Helionite intellectual foundations. Vilérian aristocrats have sent their children to Helionite academies for centuries, and the most cultivated Vilérians read Helonik drama and verse in the original. As the empire declines, Helionis has regained practical independence while keeping its formal ties, and the relationship is that of a grown child to an aging parent: respectful, complicated and occasionally resentful.
@@ -117,6 +127,8 @@ The theaters
 Helionis is independent in fact and tied to the [[affiliation-vylarinmpr|Vilérian Empire]] in form only, and its seven city-states keep the Truce of the Games while they compete in everything else. [[affiliation-kostaros2|Kostaros]], the late member, competes but has no seat on the bench of arbiters and resents it.
 
 Of its 1.2 million people, about 300,000 live in [[place-khaddaria|Khaddaria]], the hinterland, in twelve fortified towns held by five of the city-states and the palisaded villages around them. The towns mine iron, copper, lead and silver, tin, pigment, alum, sulfur and gold, quarry marble, or keep the caravan stops on the roads, and they buy their grain. Marauders from the hills and the steppe work the roads, and [[affiliation-blackflame|the Black Flame]] has followers among the smelters, the sulfur-cutters and the hired swords of the hinterland towns.
+
+The old war with the Republic is a live quarrel. The Order's chapter has asked the council of Thirenae to rule, under the Concordat, whether a scholar who watches a working fail at a seat is practicing, and the walkers of the School of the Measure wait on the answer. A Korinthean assembly has before it a motion to pay for the settlement rite on the Sour Plain, and the school is split over it. At Kalidria the light in the Lamp burned low for three nights this autumn, and at Athenikos the Heavy Grove's yield has risen three harvests running.
 
 ## See Also {#see-also}
 
@@ -188,6 +200,18 @@ Of its 1.2 million people, about 300,000 live in [[place-khaddaria|Khaddaria]], 
 
 [[place-hrldsstone|Heralds' Stone]]
 : where the heralds exchanged the dead and touch the stone before each war season
+
+[[place-warlordseats|The Seats of the Mage-Warlords]]
+: the five towers of the war and the recoil round each
+
+[[place-sourplain|The Sour Plain]], [[place-heavygrove|The Heavy Grove]], [[place-quietdefile|The Quiet Defile]]
+: the three blood-fields of the war
+
+[[affiliation-measureschl|The School of the Measure]]
+: the living school of the Helionite reading of the war
+
+[[affiliation-keptline|The Kept Line]]
+: the masters the Republic kept, and the line said to survive them
 
 [[scenario-ssnhrldsltr|The Season at the Heralds' Altar]]{.show}
 : the campaign frame for the year of the Games and the truce

@@ -52,3 +52,6 @@ The town's standing rests on the two hinterland towns it holds. [[place-rakiria|
 
 [[scenario-ssnhrldsltr|The Season at the Heralds' Altar]]{.show}
 : the campaign frame for the year of the Games and the truce
+
+[[place-heavygrove|The Heavy Grove]], [[place-warlordseats|The Seats of the Mage-Warlords]]
+: the war's blood-field on the valley side, and the warlord's tower above it
