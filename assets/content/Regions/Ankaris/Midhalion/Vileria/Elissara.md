@@ -52,6 +52,8 @@ Each guild judges its own members, and a stranger with a grievance goes to the h
 
 The city's people can be seen in its trades. [[being-arklrdsklmkns|Arkalordas Kalmakanes]] went to sea from Elissara at seventeen and is the hand its captains call by name. [[being-hrphsrchrns|Harfos Orkarenis]] is a chandler whose candles go up to the stewards of the capital's great houses. [[being-chgnzrznds|Kegan Zerazendis]] keeps the [Zerazendis Inn]{.name data-type="place/structure"}, which her parents kept before her.
 
+Not all of the city's pilots are its own people. A band of the [[lore-flktalimari|Talimari]] holds [[place-vylarismths|the Mouths]] below the mole the year round, and its pilots are hired at the wet steps under the Sea Gate through a reader of the Long Quay. Each spring the city's dredge lies idle for forty days in the eel close season, a clause of the charter that the guild copies carry and none of them explains.
+
 ## Politics {#present}
 
 Elissara's freedom rests on a charter that every Orzas seals anew, and the old Orzas is dying. The province of [[affiliation-provincvld|Salkalon]], whose land surrounds the city on three sides, holds the charter to be a privilege the province merely tolerates. An advocate from [[place-mercavia|Delalara]] has taken rooms in the city and asks every guild for a copy, saying he is writing a history. The [[affiliation-byzarianlg|Bizarian League]] lends to the throne against the customs of Elissara, and the League's own clerks collect them at a customs house at the river mouth, outside the walls. The fleet, short of seamen, is paying the Seamen's Guild for copies of its roll. Inside the walls the vote is the standing quarrel: the seamen and the bargemen are the largest guilds, the shipowners and merchants hold the seats, and Zenothen Linthimis presides in his third year, two more than custom expects.
@@ -85,6 +87,9 @@ Between about 338 and 345 the Orzas Arzanas founded [[affiliation-tevran|the Tev
 
 [[place-vylarisrvr|River Vilaris]]
 : the river that carries the capital's supply up from the city
+
+[[place-vylarismths|The Mouths]]
+: the river mouth below the city, and a Talimari nursery
 
 [[place-vylariargn|Viléria Region]]
 : the region the city lies in

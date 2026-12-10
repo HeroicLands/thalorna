@@ -36,11 +36,18 @@ Vedyari shipping on this sea is coastwise. Hulls work between the roadsteads and
 
 The far shore is the eastern coast of [[place-xerathia|Zerathia]], a month of open water to the west, and no Vedyari hull works it. West-north-west lie the [[affiliation-empireakhlth|Empire of Au'Khelathu]] and the [[place-dunharargn|Dunhara]], both already known to Vedyara by their own roads. What the men of this coast know of the Zerathian shore they have from Khelathi masters met at the delta and from crews blown out and back; it is enough to know that the cargoes worth carrying come round the other way. The becalmed water the Kalihara trade fears is [[place-dldrmsea|the Doldrum Sea]], which lies on Zerathia's farther side, and the Sandva-samedra is a different water.
 
+## The Talimari
+
+An arid shore has few river mouths, and the western coast has few [[lore-flktalimari|Talimari]] nurseries. The ocean bands that cross this water breed elsewhere, and the bands that work the coast are fewer and warier than on any other shore of Vedyara.
+
 ## Current Situation {#present}
 
 The coast has no deep harbor and no overseas trade: no house keeps a factor on a farther shore and no master is paid to cross open water. Its salt and dried fish go inland by [[place-marchroad|the march road]], and whether the desert caravans are moving decides how much the coast sells beyond its own table.
 
 ## See Also {#see-also}
+
+[[lore-flktalimari|Talimari Folk]]
+: the people of the water, few on this dry coast
 
 [[place-vedyarargn|Vedyara Region]]
 : the coast this sea takes

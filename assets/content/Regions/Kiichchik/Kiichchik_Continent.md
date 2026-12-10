@@ -126,7 +126,14 @@ The city-states keep their literature in the temples, on the stairs and in the h
 
 Kì'ìch'chik is rich in resources. The central regions produce cacao, jade, obsidian, cotton, tropical hardwoods, and exotic feathers. The upper southern regions contribute iron, copper, gold and silver, the steel of their forges, medicinal plants, and highland produce. Obsidian goes to the temples as ritual blades and mirrors and to the markets as a trade good. Trade flows along the white roads and by coastal canoe, connecting city-states in a complex web of commerce. The continent has three monies: [[lore-cacaojadecrncy|cacao and jade]] in the city-states, [[lore-shellbeadcrncy|shell-bead strands]] on the western coast of the north, and [[lore-nrthcopprcrncy|copper]], weighed, given and buried, everywhere else north of the desert. Little crosses the desert to the north: a few traders and pilgrims carry cacao, macaw feathers and copper bells to the Turquoise People, and bring back turquoise and furs. The trade is small, and in the north it is the trade of chiefs.
 
+## The Talimari
+
+The [[lore-flktalimari|Talimari]] keep the waters of Kì'ìch'chik as they keep those of Ankaris and Zerathia: small bands on its coasts and rivers, and lake bands on the great lakes of the north, which must take their yearlings down to the river mouths of the coast each spring.
+
 ## See Also
+
+[[lore-flktalimari|Talimari Folk]]
+: the people of the water, who keep the continent's coasts, rivers and northern lakes
 
 [[doc-kiichchikadvguide|Kì'ìch'chik Adventurer's Guide]]
 : the heartland and the waste for a newcomer: arriving, the count, the laws that kill, and ways in

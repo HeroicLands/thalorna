@@ -42,6 +42,10 @@ raiders out of the [[place-nrdlndsrgn|Nordlands]] have worked this coast for cen
 ships that need no sheltered water at all, and they do not stop at the bay. Élavendre's memory of the north is
 long and unfriendly, and it is not chiefly about the Varokh.
 
+## The Talimari
+
+The bay is [[lore-flktalimari|Talimari]] water as well. Its bands follow the herring along both shores, and each spring they come in to the river mouths on the bay to breed. A raider's boat crossing the bay at night passes over bands that watch it go and tell nobody on either shore.
+
 ## Converging Interests {#present}
 
 This winter the bay has more watchers than usual. The beacon chain and the Great Fire at [[place-durmelen|Durmelen]] watch the head of the bay, and the Castellan there has a Varokh boat under a green branch beached in the lee of his point, carrying a woman who asks for him by name. At [[place-sarmelis|Sarmelis]] the boom was closed on a false fire, an [[affiliation-ordoarcanis|Order]] scholar up from Kalipsa is hiring the boats' best hands as guards, and the beacon-watch at [[place-hendrel|Hendrel]] has seen a darker shape on the water, carrying no lamp, three nights running.
@@ -52,4 +56,5 @@ This winter the bay has more watchers than usual. The beacon chain and the Great
 
 ## See Also {#see-also}
 
+- [[lore-flktalimari|Talimari Folk]]
 - [[place-lisere|Lísere]] · [[place-vrystwald|Vristwald]] · [[affiliation-calypsa|Kalipsa]]

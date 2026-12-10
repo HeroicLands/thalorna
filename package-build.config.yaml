@@ -39,6 +39,7 @@ languages:
     shuq: { tag: art-x-shuq, note: skill-shuqashlng }
     sina: { tag: art-x-sina, note: skill-senalilng }
     sovi: { tag: art-x-sovi, note: skill-sowideslng }
+    tali: { tag: art-x-tali, note: skill-talimarilng }
     tant: { tag: art-x-tant, note: skill-tantsoulng }
     taru: { tag: art-x-taru, note: skill-taruzelilng }
     tarv: { tag: art-x-tarv, note: skill-tarvenlng }

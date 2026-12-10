@@ -36,11 +36,18 @@ The long voyage from this coast runs west and then north-west to the delta citie
 
 What reaches the [[place-vylarianse|Vilérian Sea]] from Vedyara goes through Khelathi hands and at Khelathi rates. The Vedyari houses know this and have never found a way around it. Au'Khelathu keeps its own year, its own weights and its own account of what a cargo is worth at the quay, and a Vedyari factor at the delta learns all three or is beaten on every contract.
 
+## The Talimari
+
+The ocean bands of the [[lore-flktalimari|Talimari]] that come in each spring to the great gathering in the delta of [[place-zumeleshrvr|the Zumelesh]] range this sea on their way, and the rivers of Vedyara's wet southern coast hold nurseries of their own. Where the snowmelt rivers run high in spring, the brackish water reaches far out from their mouths, and the coastal fishers know which shallows to leave alone.
+
 ## Current Situation {#present}
 
 Vedyari ships sail the most valuable passage on the coast and set none of its terms. The open season carries spice, gems, ivory and cotton out to the Khelathi delta, and every cargo bound on for the [[place-vylarianse|Vilérian Sea]] is valued there at Khelathi rates.
 
 ## See Also {#see-also}
+
+[[lore-flktalimari|Talimari Folk]]
+: the people of the water, who breed in the river mouths of this coast
 
 [[place-vedyarargn|Vedyara Region]]
 : the coast this sea takes

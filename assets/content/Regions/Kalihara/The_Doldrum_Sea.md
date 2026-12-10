@@ -29,11 +29,18 @@ A ship can lie motionless here for weeks, waiting for a wind that may be a month
 
 The reward is the westerly wind beyond. A master who crosses and finds it runs home before it and saves a week on the beat to windward. The masters who do not find it make up the one voyage in eight that the shipowners of [[place-midhalnrgn|Midhalión]] build into their insurance rates.
 
+## The Talimari
+
+The ocean bands of the [[lore-flktalimari|Talimari]] cross the calms on their rounds, far from any coast, and they feed under the weed. A becalmed crew that sees arms at the weed-line seldom knows whether it has seen a Talimari band or one of the giant beasts kin to them, and the stories it brings home do not distinguish.
+
 ## Converging Interests {#present}
 
 The interests that meet here are all foreign. The shipowners of Midhalión build the ships that do not come home into the rate of every policy on a Kalihara voyage, and the rate falls on the master who crosses and the master who does not alike. Each master weighs the week saved against the weeks a calm can cost, and takes the gamble or the long beat to windward by his own judgment. Kalihara takes no part. Its pilots and wardens watch the approaches to the island, and a ship in the Doldrum Sea is already leaving.
 
 ## See Also {#see-also}
+
+[[lore-flktalimari|Talimari Folk]]
+: the people of the water, whose ocean bands cross the calms
 
 [[place-klhrcntnnt|Kalihara]]
 : the island, the wind out and the long way back

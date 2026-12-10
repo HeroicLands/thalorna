@@ -41,9 +41,9 @@ Below the capital the Vilaris is broad, brown and slow, winding between levees t
 
 ## The Mouths
 
-The last miles of the river are not a river at all. Below the estates it splits into the [Mouths]{.name data-type="place/feature"} (Vilari Kozmai), a fan of channels, reed-marsh, mudflats and salt-meadow that spreads along the coast wider than the capital and changes its shape with every winter's flood. Only one channel is kept open for ships: the main channel, which runs past the stone mole and its light into Elissara's harbor, and which the city dredges, stakes and lights at its own charge under its charter.
+The last miles of the river are not a river at all. Below the estates it splits into [[place-vylarismths|the Mouths]] (Vilari Kozmai), a fan of channels, reed-marsh, mudflats and salt-meadow that spreads along the coast wider than the capital and changes its shape with every winter's flood. Only one channel is kept open for ships: the main channel, which runs past the stone mole and its light into Elissara's harbor, and which the city dredges, stakes and lights at its own charge under its charter.
 
-The rest of the Mouths silts as it pleases. The largest of the other channels is the [Reed Mouth]{.name data-type="place/feature"} (Vilari Sulkozma), which carried ships within living memory of the oldest boatmen and now carries a laden skiff at high water and nothing at low. Eel-fishers and fowlers work the marsh in season from reed huts on stilts, cattle graze the salt-meadows in summer, and the reed is cut every winter for thatch and sold up the river. The marsh breeds fever in the hot months, and the fishers leave it then.
+The rest of the Mouths silts as it pleases. The largest of the other channels is the [Reed Mouth]{.name data-type="place/feature"} (Vilari Sulkozma), which carried ships within living memory of the oldest boatmen and now carries a laden skiff at high water and nothing at low. Eel-fishers and fowlers work the marsh in season from reed huts on stilts, cattle graze the salt-meadows in summer, and the reed is cut every winter for thatch and sold up the river. The marsh breeds fever in the hot months, and the fishers leave it then. In spring the [[lore-flktalimari|Talimari]] come in from the sea and the coast to breed in the brackish lagoons behind the bars, and one of their bands holds the Mouths the year round and pilots ships into Elissara.
 
 The side channels are also the oldest smuggling road on the coast. A cargo landed from a small boat in the reeds and carried inland by night pays neither Elissara's dues nor the imperial customs, and the boatmen of [[place-tholkezora|Tholkezora]] know the channels better than the customs men do.
 
@@ -70,6 +70,9 @@ The river carries the capital's bread, and the capital has about a week of it in
 
 [[place-aelissium|Elissara]]
 : the city at its mouth
+
+[[place-vylarismths|The Mouths]]
+: the fan of channels where the river meets the sea, and a Talimari nursery
 
 [[place-orzara|Orzara]]
 : the capital on its eastern bank
