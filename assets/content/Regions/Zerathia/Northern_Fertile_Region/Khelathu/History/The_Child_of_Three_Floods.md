@@ -13,7 +13,7 @@ data:
       stated: {calendar: khelathclndr, text: "2500 HM"}
       kind: founding
       depth: region
-      sources: [lore-garauu, place-zugezer, place-galezkara, being-garaumeqesxv]
+      sources: [lore-garauu, place-zugezer, place-galezkara, being-garaumeqesxvi]
       summary: >-
         Meqes of Zu'Meku, who stood beside the throne of the child Gar-Au Kuz'el'Retha III of Qelt'Gultau, is crowned in the child's second year, after the child goes to the West in the night, and founds the reigning house. He keeps his own name as his throne name, every Gar-Au of the house since takes it, and the sixteenth of them reigns now.
       standing: single-source
@@ -53,7 +53,7 @@ He kept his own name as his throne name. A throne name is chosen at the crowning
 
 ## The Name
 
-Every Gar-Au of the house has been crowned Meqes, and the list numbers them as it numbers any name, by bearers across the whole length of the list. The first was Meqes I, who reigned fourteen years. The sixteenth is the Gar-Au who reigns now, [[being-garaumeqesxv|Meqes XVI]]. The name makes a contract or a tax roll easy to date within the house and impossible to date without a numeral, and every clerk in the bureaus learns the numerals before the signs.
+Every Gar-Au of the house has been crowned Meqes, and the list numbers them as it numbers any name, by bearers across the whole length of the list. The first was Meqes I, who reigned fourteen years. The sixteenth is the Gar-Au who reigns now, [[being-garaumeqesxvi|Meqes XVI]]. The name makes a contract or a tax roll easy to date within the house and impossible to date without a numeral, and every clerk in the bureaus learns the numerals before the signs.
 
 ## What It Left {#what-it-left}
 
@@ -72,5 +72,5 @@ Every Gar-Au of the house has been crowned Meqes, and the list numbers them as i
 [[lore-garauu|Gar-Auu]]
 : the king-list, with the reign tables
 
-[[being-garaumeqesxv|Gar-Au Meqes XVI]]
+[[being-garaumeqesxvi|Gar-Au Meqes XVI]]
 : the reigning Gar-Au

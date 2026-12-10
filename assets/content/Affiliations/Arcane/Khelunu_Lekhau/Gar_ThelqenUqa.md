@@ -65,7 +65,7 @@ The House is half a circuit. [[lore-ithnetau|Ithnetáu]], the night, completes i
 
 ## The Present {#present}
 
-The House's domain covers kingship as well as the sun, and a throne whose succession is asked is a question in its domain. [[being-garaumeqesxv|Gar-Au Meqes XVI]] is in her twelfth year and her nephew [[being-anlaghur|Anlaghur]] stands near the succession, while the river that the Khelathi hold answers to her has failed twice. The House keeps to its fixed hours in the courtyard before the disk clears the wall. The Purifier cleanses warriors who have killed and any practitioner seconded to [[affiliation-garzelgut|Gar-Zelgút]], and neither kind of work waits on the river.
+The House's domain covers kingship as well as the sun, and a throne whose succession is asked is a question in its domain. [[being-garaumeqesxvi|Gar-Au Meqes XVI]] is in her twelfth year and her nephew [[being-anlaghur|Anlaghur]] stands near the succession, while the river that the Khelathi hold answers to her has failed twice. The House keeps to its fixed hours in the courtyard before the disk clears the wall. The Purifier cleanses warriors who have killed and any practitioner seconded to [[affiliation-garzelgut|Gar-Zelgút]], and neither kind of work waits on the river.
 
 ## See Also {#see-also}
 

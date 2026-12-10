@@ -447,7 +447,7 @@ Gasher is a tall man of 6'1" with a medium build, weathered ebony skin, very dar
 
 **Early Years**
 
-Gasher was born in the merchant quarter of Galezkara, the capital of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], to a family of modest means. His mother, [Linet]{.name data-type="being/npc"}, was a healer of some renown, while his father, [Het'rem]{.name data-type="being/npc"}, worked as a scribe in the [Temple of Chaq'ur]{.name data-type="affiliation"}. From childhood, Gasher showed an unusual gift for music and voice, teaching himself the lyre by listening to court musicians and recreating their melodies from memory alone. By his fourteenth year, he had already begun performing in the streets, and by his twentieth, he had attracted the patronage of a wealthy merchant's daughter named [[being-aleziyazaqq2|Aleziya]], who sponsored his first real performances in the halls of nobility.
+Gasher was born in the merchant quarter of Galezkara, the capital of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], to a family of modest means. His mother, [Linet]{.name data-type="being/npc"}, was a healer of some renown, while his father, [Het'rem]{.name data-type="being/npc"}, worked as a scribe in the [Temple of Chaq'ur]{.name data-type="affiliation"}. From childhood, Gasher showed an unusual gift for music and voice, teaching himself the lyre by listening to court musicians and recreating their melodies from memory alone. By his fourteenth year, he had already begun performing in the streets, and by his twentieth, he had attracted the patronage of a wealthy merchant's daughter named [Aleziya]{.name data-type="being/npc"}, who sponsored his first real performances in the halls of nobility.
 
 **The Scar and Its Meaning**
 
@@ -507,7 +507,7 @@ Dependence on Mood
 
 ### Patrons
 
-[[being-aleziyazaqq2|Aleziya Zaqqara]]
+[Aleziya Zaqqara]{.name data-type="being/npc"}
 : A wealthy merchant widow of advancing years who once sponsored his rise to prominence. Though their romance ended decades ago, she remains his most reliable patron, offering him shelter and patronage whenever he returns to Galezkara. She sees in him the young idealist she once knew.
 
 Lord [[being-maquptas|Makuptas]] of the [Eastern Reaches]{.name data-type="place"}
@@ -535,7 +535,7 @@ Minstrels' Guild of Au'Khelathu
 ## Plot Hooks
 
 The Songs Before the Mound
-: [[being-legirgulu2|Legirgulu]], a reclusive scholar and priestess of the [[affiliation-chaqur|Faith of Chaq'ur]], tells him she has found references to songs of creation in the oldest temple texts and wants someone who can set them. The texts are in the archives of the great temples of Galezkara, and every enclave that holds a fragment guards it. He can work from copies made in secret, or sign a contract with the temples that owns what he writes.
+: [Legirgulu]{.name data-type="being/npc"}, a reclusive scholar and priestess of the [[affiliation-chaqur|Faith of Chaq'ur]], tells him she has found references to songs of creation in the oldest temple texts and wants someone who can set them. The texts are in the archives of the great temples of Galezkara, and every enclave that holds a fragment guards it. He can work from copies made in secret, or sign a contract with the temples that owns what he writes.
 
 The Stolen Cycle
 : The notebooks of his greatest work, a song cycle he calls The Descent of Galezkara, were lost when a merchant caravan was ambushed on the road. Pieces of it have begun to appear under another musician's name in the halls of the nobles, who think it is new. Proving the cycle is his means the notebooks, and the notebooks are in the hands of whoever bought the loot.

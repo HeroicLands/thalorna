@@ -530,7 +530,7 @@ Declining Physical Capability
 
 ### Patrons
 
-Lady [[being-uznerashkag2|Uzner Ashkagar]]
+Lady [Uzner Ashkagar]{.name data-type="being/npc"}
 : An elderly widow of great wealth and refined taste who has become Thefnuti's primary patron over the past decade. She commissions elaborate mechanical sculptures for her private collection and appreciates his perfectionism as an expression of respect for craft itself.
 
 Scholar-Collector [[being-kheladenthlt|Kheladen Itha'Letu]]

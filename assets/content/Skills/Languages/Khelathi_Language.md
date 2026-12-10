@@ -9138,7 +9138,7 @@ thousand years after the first `Zab'Uzner`, in a house that had no tie to his.
 
 A founder may keep his own given name as his throne name, seamless as it was, and
 the house after him keeps it in his honor. Every Gar-Au of the reigning house has
-been crowned `Meqes`, which is why the reigning Gar-Au is [[being-garaumeqesxv|Meqes XVI]].
+been crowned `Meqes`, which is why the reigning Gar-Au is [[being-garaumeqesxvi|Meqes XVI]].
 
 ### Institutional Names
 

@@ -22,7 +22,7 @@ data:
     - magaravlg
     - sthmrchsrgn
   cast:
-    - garaumeqesxv
+    - garaumeqesxvi
     - anlaghur
     - gerragezeelan
     - khelansisgth
@@ -71,7 +71,7 @@ Every year the priests of [[affiliation-uqaa|Uqa'a]] read the flood at [[place-t
 
 **The river.** The flood has come low two years running, and the state granaries, the stores kept for exactly this, are drawn down. A full Measure means plenty and a heavy levy, a low one means dearth, and a failed one means famine. An honest low reading cuts every selat's render.
 
-**The fiction.** The Khelathi hold that the river answers to the Gar-Au. Nobody believes [[being-garaumeqesxv|Meqes XVI]] is a god, everyone knows nobody believes it, and the fiction is kept because the river has kept its side of it. A failing flood strains the fiction's legitimacy, not anyone's belief. The empire's schoolrooms teach [[lore-akhstruckhs|the Struck House]] and [[lore-failfloods|the Failing Floods]] as the last time a throne and a short river met, when a Gar-Au had the Measure read by other hands to hide a failing flood, and the bureaus cite them in arguments about the present.
+**The fiction.** The Khelathi hold that the river answers to the Gar-Au. Nobody believes [[being-garaumeqesxvi|Meqes XVI]] is a god, everyone knows nobody believes it, and the fiction is kept because the river has kept its side of it. A failing flood strains the fiction's legitimacy, not anyone's belief. The empire's schoolrooms teach [[lore-akhstruckhs|the Struck House]] and [[lore-failfloods|the Failing Floods]] as the last time a throne and a short river met, when a Gar-Au had the Measure read by other hands to hide a failing flood, and the bureaus cite them in arguments about the present.
 
 **The renders.** The court's trouble is with what comes in beyond that cut. A Halzi'a reports a smaller crop than the Measure explains, sends the render late, sends coin where grain was due, or lets a barge sit at his own toll. None has refused the throne in words. At [[place-anlaghzetun|Anlagh-Zetun]] the Overseer of the Granaries reckons the render of [[affiliation-upperrivrslt|The Upper River Selatu]], and his rolls show which Halzi'a hold back and by how much. The gap between what the flood should have rendered and what reaches the treasuries is the figure the central bureaus guard most closely.
 
@@ -88,7 +88,7 @@ The stakes are the number proclaimed at the crest, the render of every selat, th
 
 ## Who Moves It {#who-moves-it}
 
-[[being-garaumeqesxv|Meqes XVI]], Gar-Au of Au'Khelathu
+[[being-garaumeqesxvi|Meqes XVI]], Gar-Au of Au'Khelathu
 : Forty-six, practical, exact and patient, who prefers a late answer to a wrong one. She wants a good flood and a settled succession, in that order. She knows the render of every selat and reads a short crop in a late barge, she weighs omens too heavily, and she has answered no Halzi'a in writing.
 
 [[being-anlaghur|Anlaghur]], the Gar-Au's nephew
@@ -187,7 +187,7 @@ The Gar-Au's purchases are the one secret that touches every arc: the count at t
 
 ## The Hooks It Gathers {#hooks}
 
-[[being-garaumeqesxv|Meqes XVI]]
+[[being-garaumeqesxvi|Meqes XVI]]
 : _The unanswered render_, _The night before the reading_, _The nephew's table_ and _The empty strongroom_.
 
 [[being-khelansisgth|Khelansi Sa'Gathau]]

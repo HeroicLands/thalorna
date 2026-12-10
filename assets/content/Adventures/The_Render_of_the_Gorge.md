@@ -15,7 +15,7 @@ data:
     - khelansisgth
     - gakhotigzt
     - anlaghur
-    - garaumeqesxv
+    - garaumeqesxvi
     - crcdl
     - meglaiwatch
     - granarywardn
@@ -53,7 +53,7 @@ The party enters as strangers Zinuri hires because no Halzi'a owns them, as hand
 
 **The ballast.** [[being-gakhotigzt|Gakhoti Gul'Zetu]], the Overseer of the Sea-Gate at [[place-garanlaghet|Gar-Anlaghet]], lands the lots duty-free at night. The customs rolls enter the ships as ballast. Gakhoti asks no questions, because the throne owes him a favor of this size and he wants the customs treasury he has built to be the throne's answer to a hungry year.
 
-**The household treasure.** The grain is [[being-garaumeqesxv|Meqes XVI]]'s own purchase. She has drawn on the throne's household treasure to buy small lots from the private stores of the Bethuan Trade-Houses through the mediators of [[affiliation-genzetpalu|Genzet'Palu]], well short of the large sale that waits on the Metrissa's choice, and she has told the bureaus nothing. She has set a date by which she announces a failed flood or confesses the purchases, and the date is close. An honest reckoning that names the grain names her.
+**The household treasure.** The grain is [[being-garaumeqesxvi|Meqes XVI]]'s own purchase. She has drawn on the throne's household treasure to buy small lots from the private stores of the Bethuan Trade-Houses through the mediators of [[affiliation-genzetpalu|Genzet'Palu]], well short of the large sale that waits on the Metrissa's choice, and she has told the bureaus nothing. She has set a date by which she announces a failed flood or confesses the purchases, and the date is close. An honest reckoning that names the grain names her.
 
 **The copy for Anlaghur.** Zinuri has already sent a full copy of his reckoning to the household of [[being-anlaghur|Anlaghur]], the Gar-Au's nephew, showing which Halzi'a held back how much. He tells himself it is a duty to the throne's heir, and he hopes for the nephew's favor if the succession is decided. Whatever Zinuri writes into this year's reckoning, a copy goes the same way.
 

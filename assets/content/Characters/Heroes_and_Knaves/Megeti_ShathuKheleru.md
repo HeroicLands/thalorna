@@ -532,7 +532,7 @@ Khelassepu, Treasury Minister
 [[affiliation-gargezru|Gar-Gezru]]
 : A network of corrupt officials and merchant-lords who lost hundreds of thousands of dinars to her investigations. They have placed a quiet bounty on her, though none have dared act openly.
 
-[[being-methisi|Methisi]] the Iron
+[Methisi]{.name data-type="being/npc"} the Iron
 : A disgraced former Treasury Minister whose embezzlement Megeti exposed seven years ago. He now works in exile, spreading rumors that she fabricated evidence against him.
 
 [[affiliation-genzethalzia|Genzet'Halzi'a]]

@@ -318,7 +318,7 @@ Write it, and let it say what it says./
 When a Halzi'a's steward offers you a goat for a line, […]/
 
 _\[Below the break, the pupil's hand:\]_/
-Finished, in good order, by Gari ez [[place-chegu|Chegu]], pupil, in Year 10 of Gar-Au [[being-garaumeqesxv|Meqes XVI]],/
+Finished, in good order, by Gari ez [[place-chegu|Chegu]], pupil, in Year 10 of Gar-Au [[being-garaumeqesxvi|Meqes XVI]],/
 the third month of Azlet, whose hand is tired, who would rather herd goats./
 _\[Beneath it, the teacher's hand: Not in good order. Copy it again after the flood.\]_
 :::

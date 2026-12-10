@@ -525,7 +525,7 @@ Compulsive Perfectionism
 Priestess [[being-amqelina2|Amqelina]]
 : High priestess of Reth'Sa'ar's temple and a fellow scholar of law and wisdom; she has become both spiritual advisor and patron, commissioning Thotkar to defend temple interests and consulting with him on matters of religious jurisprudence.
 
-The Widow [[being-zabuia2|Zabuia]]
+The Widow [Zabuia]{.name data-type="being/npc"}
 : A client whose case Thotkar defended without fee years ago, resulting in restoration of her family's property and dignity; she has become his patron and supporter, regularly bringing him additional cases and commending his work to others.
 
 Lord Magistrate [[being-khelamasamuq|Khelama]]

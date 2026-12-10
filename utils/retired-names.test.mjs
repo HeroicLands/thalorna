@@ -230,11 +230,6 @@ export const RETIRED = [
         scope: ["being-uzner"],
     },
     {
-        retired: ["Aleziya"],
-        replacement: "the host culture's given names",
-        scope: ["being-aleziya2"],
-    },
-    {
         retired: ["Southwestern Oasis-Belt", "southwestern oasis-belt"],
         replacement: "Tellumel",
         scope: "corpus",

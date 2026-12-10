@@ -447,7 +447,7 @@ Kuztar stands 5'9" tall with a medium build. He has dark brown skin, white hair,
 
 ### The Inheritance of Craft
 
-Kuztar Akun'Rasheku was born into the reeds themselves. His family had been thatchers for generations, their knowledge passed down like liturgy from father to son and uncle to nephew, until it was part of the blood of [Clan Akun'Rasheku]{.name data-type="affiliation/lineage"}. His childhood was spent not in schooling houses but in marshes and on rooftops, learning first to identify the different grades of reed by touch and sound, then to bind them with the proper tension, and finally to read the angle of water flow and understand how to create roofs that were as much sculpture as shelter. His father, [[being-taletaqnrshq|Talet Akun'Rasheku]], was known throughout the lower delta for his work on the great temples, and Kuztar grew up in the shadow of that reputation, determined to surpass it.
+Kuztar Akun'Rasheku was born into the reeds themselves. His family had been thatchers for generations, their knowledge passed down like liturgy from father to son and uncle to nephew, until it was part of the blood of [Clan Akun'Rasheku]{.name data-type="affiliation/lineage"}. His childhood was spent not in schooling houses but in marshes and on rooftops, learning first to identify the different grades of reed by touch and sound, then to bind them with the proper tension, and finally to read the angle of water flow and understand how to create roofs that were as much sculpture as shelter. His father, [Talet Akun'Rasheku]{.name data-type="being/npc"}, was known throughout the lower delta for his work on the great temples, and Kuztar grew up in the shadow of that reputation, determined to surpass it.
 
 ### Years of Mastery
 
@@ -518,7 +518,7 @@ Lord [[being-gezhtymnkhz2|Gezehutyu Menkhezerre]]
 
 ### Enemies
 
-[[being-khelosufu|Khelosufu]] the Innovator
+[Khelosufu]{.name data-type="being/npc"} the Innovator
 : A former student of Kuztar's who broke away to establish his own practice using hybrid techniques combining traditional and newer methods. Khelosufu's work is adequate and his prices significantly lower, earning him the contracts Kuztar once would have assumed were his by right. Though no open conflict exists, Kuztar views Khelosufu's success as a betrayal of the principles he taught, and Khelosufu himself feels stung by Kuztar's public criticism of his methods.
 
 ### Affiliations
@@ -532,7 +532,7 @@ Damage Under the Temple Roof
 : Kuztar is commissioned for what should be a routine maintenance project on the great Lut-Uzn'era, but he discovers subtle damage that suggests the structure has been subjected to forces far beyond normal settling or wear. Investigation reveals that someone has been deliberately weakening the roof from below, and discovering why—and for what purpose—becomes a matter of personal honor and concern for the hundreds of pilgrims who gather beneath that roof.
 
 Aqasi's Failed Roof
-: One of Kuztar's most talented students, a young man named [[being-aqasi|Aqasi]], secretly takes a lucrative contract with a wealthy merchant known for cutting corners on quality. When one of Aqasi's roofs fails catastrophically in a storm, injuring multiple people, Kuztar can distance himself from the scandal or risk his own reputation by publicly supporting his student through the consequences.
+: One of Kuztar's most talented students, a young man named [Aqasi]{.name data-type="being/npc"}, secretly takes a lucrative contract with a wealthy merchant known for cutting corners on quality. When one of Aqasi's roofs fails catastrophically in a storm, injuring multiple people, Kuztar can distance himself from the scandal or risk his own reputation by publicly supporting his student through the consequences.
 
 Mathematics in the Temple Roofwork
 : While working on repairs to an ancient temple, Kuztar discovers evidence that the original builders encoded mathematical and astronomical knowledge into the structure and angles of their roofwork. This discovery suggests that traditional thatch-making may have sacred or mystical dimensions lost to time. Kuztar becomes obsessed with decoding this knowledge, believing it connects him directly to the masters who preceded him.

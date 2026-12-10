@@ -72,8 +72,8 @@ Every figure here is **derived from the region and polity notes themselves**, ro
 | [[place-bethuargn\|Bethua]]                     | ~3,000,000      |
 | [[place-sthrnsvnhs\|the Southern Savannahs]]    | ~2,000,000      |
 | [[place-cntrlrnfrsts\|the Central Rainforests]] | ~250,000        |
-| [[place-sthmrchsrgn\|the South Marches]]        | ~500,000        |
-| **Zerathia subtotal**                           | **~29,000,000** |
+| [[place-sthmrchsrgn\|the South Marches]]        | ~60,000         |
+| **Zerathia subtotal**                           | **~28,000,000** |
 
 #### Kì'ìch'chik
 
@@ -99,7 +99,7 @@ Every figure here is **derived from the region and polity notes themselves**, ro
 | -------------------- | ---------- |
 | Ankaris (west)       | ~63M       |
 | Ankaris (east)       | ~230M      |
-| Zerathia             | ~29M       |
+| Zerathia             | ~28M       |
 | Kì'ìch'chik          | ~35M       |
 | Kalihara & scattered | ~6M        |
 | **World**            | **~360M**  |

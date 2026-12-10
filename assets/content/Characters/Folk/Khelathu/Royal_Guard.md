@@ -381,7 +381,7 @@ A royal guard stands at the island gate by day and night, and a sergeant reads a
 
 # Dossier {#dossier}
 
-The royal guard holds the island end of the [[place-bridgecomingfrth|Bridge of the Coming-Forth]] and the gate beyond it, and watches [[place-yathtelgu|Yath-Telgu]] day and night. It is a body apart from the city's [[affiliation-meglai|The Meglai]], sworn to the person of [[being-garaumeqesxv|Meqes XVI]] and to the holy ground.
+The royal guard holds the island end of the [[place-bridgecomingfrth|Bridge of the Coming-Forth]] and the gate beyond it, and watches [[place-yathtelgu|Yath-Telgu]] day and night. It is a body apart from the city's [[affiliation-meglai|The Meglai]], sworn to the person of [[being-garaumeqesxvi|Meqes XVI]] and to the holy ground.
 
 ## Background
 

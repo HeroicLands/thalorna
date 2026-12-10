@@ -474,7 +474,7 @@ Githara is a tall woman, 6'0", with a medium build and brown skin, long, wavy bl
 
 # Dossier {#dossier}
 
-Born in the teak-rich highlands of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], Githara learned the language of trees before she learned to read. Her mother, [[being-zaboret|Zaboret]] the Elder, was the first woman admitted to [[affiliation-linlagnkhlth|Lin'Lagun elu Au'Khelathu]] in three generations, and Githara followed naturally in those footsteps. As a girl, she spent seasons learning to identify every species by bark, leaf, and the sound of an axe's bite, earning her journeyman's marks before her twentieth year.
+Born in the teak-rich highlands of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], Githara learned the language of trees before she learned to read. Her mother, [Zaboret]{.name data-type="being/npc"} the Elder, was the first woman admitted to [[affiliation-linlagnkhlth|Lin'Lagun elu Au'Khelathu]] in three generations, and Githara followed naturally in those footsteps. As a girl, she spent seasons learning to identify every species by bark, leaf, and the sound of an axe's bite, earning her journeyman's marks before her twentieth year.
 
 Over the past decade, Githara has established herself as the most discerning timber selector in the Au'Khelathu trade, known for rejecting logs that lesser wrights would accept without hesitation. Her reputation has made her useful to the finest carpenters and shipwrights, though this perfectionism has occasionally strained her relationships with merchants who measure success solely by quantity. She maintains a workshop in the sprawling timber yards of the central district, where she stores her collections of wood samples and her prized identification texts.
 

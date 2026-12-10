@@ -493,7 +493,7 @@ Lersais was born into [[affiliation-garsaaqutu|Gar-Sa'Akutu]], the Sa'Akutu fami
 
 The young Lersais threw himself into military service, earning a reputation for tactical brilliance and unfailing devotion to the [[lore-garauu|Gar-Au]]. He fought in three major campaigns against the Empire's neighbors, rising to the rank of general by his mid-thirties. His reputation became such that Gar-Auu sought his counsel on military matters, and he became one of the most influential voices in the Gar-Au's court regarding questions of defense and national security.
 
-At forty-five, Lersais retired from active military command but retained his position as a tenant-in-chief and maintained an unofficial advisory role regarding military matters. He married late, at age thirty-eight, to Zabet [[being-mesheget2|Mesheget]], a woman from a major merchant family whose union strengthened his political position significantly. The marriage has produced one son, now eight years old, whom Lersais is training with the same rigorous discipline with which he was trained. His wife is politically astute and has become an important advisor on her own account, though she remains secondary to Lersais's authority in all important matters.
+At forty-five, Lersais retired from active military command but retained his position as a tenant-in-chief and maintained an unofficial advisory role regarding military matters. He married late, at age thirty-eight, to Zabet [Mesheget]{.name data-type="being/npc"}, a woman from a major merchant family whose union strengthened his political position significantly. The marriage has produced one son, now eight years old, whom Lersais is training with the same rigorous discipline with which he was trained. His wife is politically astute and has become an important advisor on her own account, though she remains secondary to Lersais's authority in all important matters.
 
 ## Psyche
 
@@ -555,7 +555,7 @@ Vulnerability to Moral Uncertainty
 [[affiliation-genzetqeztu|Genzet'Qeztu]]
 : Lersais remains influential within the military hierarchy and maintains relationships with younger commanders whom he has trained and who seek his counsel.
 
-Zabet [[being-mesheget2|Mesheget]]
+Zabet [Mesheget]{.name data-type="being/npc"}
 : His wife, a politically astute woman, has aligned herself with Lersais and works to advance their family's interests through her own network of merchant relationships.
 
 The [[affiliation-lutuznera|Lut-Uzn'era]]
@@ -566,7 +566,7 @@ The [[affiliation-lutuznera|Lut-Uzn'era]]
 Iru'palu [[being-anlaghur|Anlaghur]]
 : The Gar-Au's nephew, who views Lersais as an obstacle to his own political ambitions and who has begun cultivating alternative sources of military influence.
 
-Zemelu [[being-qeltiri|Qeltiri]]
+Zemelu [Qeltiri]{.name data-type="being/npc"}
 : A rival courtier who sees Lersais's military authority as a threat to his own influence over the Gar-Au and who works to position civilian authority over military matters.
 
 Halzi'a [[being-thulmosis2|Thulmosis]]

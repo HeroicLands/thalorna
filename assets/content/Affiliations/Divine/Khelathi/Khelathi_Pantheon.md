@@ -165,7 +165,7 @@ The coherence of the scheme impressed the [[place-helionis|Helionite]] philosoph
 
 The flood has failed twice, and every cult is asked what its god intends. The priests of [[affiliation-uqaa|Uqa'a]] at [[place-yathtelgu|Yath-Telgu]] read [[place-themeasure|The Measure]] short at both Inundations, and the temples teach the annual flood as the living image of the cycle the Twelve keep, so a failing river is a question put to the whole pantheon. The cults answer one at a time. The one body where their high priests sit together, the Sedjet Halzi, is in emergency session over the court's request that the temple-treasuries of the [[affiliation-garhalzi|Gar-Hálzi]] release more grain, and the priesthood is loath to drain a reserve that two short years have already drawn down.
 
-The [[lore-garauu|Gar-Au]] stands above every temple as nominal supreme priest of every god, and [[being-garaumeqesxv|Gar-Au Meqes XVI]] is in her twelfth year with her nephew [[being-anlaghur|Anlaghur]] near the succession. Each temple is also a landlord and an employer, and its estates are the stake in any change on the throne.
+The [[lore-garauu|Gar-Au]] stands above every temple as nominal supreme priest of every god, and [[being-garaumeqesxvi|Gar-Au Meqes XVI]] is in her twelfth year with her nephew [[being-anlaghur|Anlaghur]] near the succession. Each temple is also a landlord and an employer, and its estates are the stake in any change on the throne.
 
 ## See Also {#see-also}
 

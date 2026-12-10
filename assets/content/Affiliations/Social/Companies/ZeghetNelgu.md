@@ -120,7 +120,7 @@ The roster stands at eight:
 [[being-akhrethuazar|Akhrethu Azari]]
 : Archer and scout. The smallest member of the party and the deadliest at range, watching the shoreline for threats. A commoner from the delta and not Meglai, which the others never let Akhrethu forget.
 
-[[being-ganomublhfrd|Ganomu Balehfardu]]
+[Ganomu Balehfardu]{.name data-type="being/npc"}
 : Net-master and gamesman. Handles the ceremonial nets that capture rather than kill, and enjoys the pageantry more than the danger. Ganomu's father was Steersman before Azunmat.
 
 [[being-thaiyalenurt|Thaiya Lenuret]]

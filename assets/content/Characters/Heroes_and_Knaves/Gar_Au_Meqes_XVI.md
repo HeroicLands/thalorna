@@ -1,5 +1,5 @@
 ---
-shortcode: garaumeqesxv
+shortcode: garaumeqesxvi
 name: {full: Meqes XVI, en: [Gar-Au Meqes XVI, The Gar-Au]}
 type: being
 subType: npc

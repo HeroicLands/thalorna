@@ -439,7 +439,7 @@ Raiaku stands 6'0" tall with a heavy build. He has ebony skin, graying black hai
 
 **Early Mastery**
 
-Raiaku was born into the [Zekmeta family]{.name data-type="affiliation/lineage"}, a lineage whose name had been whispered among the smiths and bladewrights of the [[affiliation-empireakhlth|Empire of Au'Khelathu]] for three generations. His father, [[being-zekenarezkmt|Zekenare Zekmeta]], was himself a craftsman of note, and from age seven, young Raiaku spent every waking hour in the workshop, learning the sacred geometry of tempering and the ancient songs the smiths sang to guide their hammer strikes. By his twentieth year, he had surpassed his father in technique, earning the notice of the city's noble houses and the military's elite orders.
+Raiaku was born into the [Zekmeta family]{.name data-type="affiliation/lineage"}, a lineage whose name had been whispered among the smiths and bladewrights of the [[affiliation-empireakhlth|Empire of Au'Khelathu]] for three generations. His father, [Zekenare Zekmeta]{.name data-type="being/npc"}, was himself a craftsman of note, and from age seven, young Raiaku spent every waking hour in the workshop, learning the sacred geometry of tempering and the ancient songs the smiths sang to guide their hammer strikes. By his twentieth year, he had surpassed his father in technique, earning the notice of the city's noble houses and the military's elite orders.
 
 **The Guild and Renown**
 

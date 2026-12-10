@@ -9,7 +9,7 @@ data:
   parents: [fldthrn]
   locations: [themeasure, qeltge, greattempluqaa, bridgecomingfrth, yathtelgu, galezkara]
   cast:
-    - garaumeqesxv
+    - garaumeqesxvi
     - anlaghur
     - gerragezeelan
     - khelansisgth
@@ -29,7 +29,7 @@ data:
 
 [[place-themeasure|The Measure]] stands at the upstream point of [[place-yathtelgu|Yath-Telgu]], the Sacred Island of [[place-galezkara|Galezkara]]: a stone stair and shaft running down to the river, its wall cut with the mark of every cubit of the flood. Through [[lore-azletssn|Azlet]], the Inundation, the Reader of the Measure goes down to the water each day and carries the count to the [[place-greattempluqaa|Great Temple of Uqa'a]], and at the crest the priests proclaim the number to the city and the empire. A full Measure means plenty and a heavy levy, a low one means dearth, and a failed one means famine. The Measure has read short at two Inundations, and the river is coming to its third crest low again.
 
-The number this year carries more than the harvest. [[being-garaumeqesxv|Meqes XVI]], the Gar-Au, is addressed as divine. Nobody believes it, everyone knows nobody believes it, and the fiction holds as long as the river keeps its side of it. The granaries are thinning, the selat governors quietly hold back their render, and the succession is disputed between factions of the bureaucracy and the priesthood. Her nephew [[being-anlaghur|Anlaghur]] stands near enough the throne that the court asks the question, and [[being-gerragezeelan|Gerra Geze'el'Anlaghu]], Halzi'a of [[affiliation-selatlennnzt|The Selat of Lenen-Nezut]], presses the descent of [[affiliation-gezeelanlaghu|Geze'el'Anlaghu]], the house of three old Gar-Auu. Both have come to the capital for the proclamation.
+The number this year carries more than the harvest. [[being-garaumeqesxvi|Meqes XVI]], the Gar-Au, is addressed as divine. Nobody believes it, everyone knows nobody believes it, and the fiction holds as long as the river keeps its side of it. The granaries are thinning, the selat governors quietly hold back their render, and the succession is disputed between factions of the bureaucracy and the priesthood. Her nephew [[being-anlaghur|Anlaghur]] stands near enough the throne that the court asks the question, and [[being-gerragezeelan|Gerra Geze'el'Anlaghu]], Halzi'a of [[affiliation-selatlennnzt|The Selat of Lenen-Nezut]], presses the descent of [[affiliation-gezeelanlaghu|Geze'el'Anlaghu]], the house of three old Gar-Auu. Both have come to the capital for the proclamation.
 
 The Gar-Au wants someone who belongs to no bureau to stand at the gauge through the night before the reading and tell her what they see. The party enters as her summoned strangers, as guests at the nephew's table on the same night, or as extra hands the keeper of the Measure takes on for the crest.
 

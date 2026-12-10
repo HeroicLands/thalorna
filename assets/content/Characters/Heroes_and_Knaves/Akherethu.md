@@ -50,7 +50,7 @@ A Favor Asked at Court
 : A courtier of one faction asks Akherethu to post a Guard detail at his house for the season, calling it a courtesy to a loyal servant of the throne. Granting it would read as a choice of side, and refusing may cost the Guard a patron. She does neither at once, and the party is asked to carry her answer in a way that commits no one.
 
 The Succession Question
-: At court the succession is asked about openly, and a delegation wants to know where the Guard stands. Akherethu is answerable to [[being-garaumeqesxv|Gar-Au Meqes XVI]] alone and will say so, but a party member who is not a courtier is asked to listen in the antechambers and report which factions are counting on the Guard.
+: At court the succession is asked about openly, and a delegation wants to know where the Guard stands. Akherethu is answerable to [[being-garaumeqesxvi|Gar-Au Meqes XVI]] alone and will say so, but a party member who is not a courtier is asked to listen in the antechambers and report which factions are counting on the Guard.
 
 The Low Granaries
 : Two low floods have left the granaries at [[place-anlaghzetun|Anlagh-Zetun]] thin, and a steward asks the Guard to station soldiers at a granary door. Akherethu will do it only on a lawful word. The party must find out whose word the steward holds before the soldiers march.

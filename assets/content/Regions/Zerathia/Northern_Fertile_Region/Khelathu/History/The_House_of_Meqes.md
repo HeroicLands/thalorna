@@ -34,7 +34,7 @@ data:
       stated: {calendar: khelathclndr, text: "2739 HM"}
       kind: accession
       depth: region
-      sources: [lore-garauu, being-garaumeqesxv, affiliation-zumeku]
+      sources: [lore-garauu, being-garaumeqesxvi, affiliation-zumeku]
       summary: >-
         Meqes XVI, the daughter of Meqes XV, is crowned and begins the reign in which every contract and tax roll of the empire is dated. She reaches her twelfth year in 640 AF.
       standing: attested
@@ -42,7 +42,7 @@ data:
       who: [{ref: affiliation-zumeku, role: actor}]
 ---
 
-Every contract, tax roll and temple receipt in [[affiliation-empireakhlth|Au'Khelathu]] is headed with the same name: Year 12 of [[being-garaumeqesxv|Gar-Au Meqes]]. The House of Meqes is the age the empire lives in, the longest house of [The Near Count]{.name data-type="lore/history"}, and no clerk now alive has written any other.
+Every contract, tax roll and temple receipt in [[affiliation-empireakhlth|Au'Khelathu]] is headed with the same name: Year 12 of [[being-garaumeqesxvi|Gar-Au Meqes]]. The House of Meqes is the age the empire lives in, the longest house of [The Near Count]{.name data-type="lore/history"}, and no clerk now alive has written any other.
 
 ## What Happened
 

@@ -50,7 +50,7 @@ Yath-Telgu is the only fortified place in Galezkara. Its white limestone wall ri
 
 Two low crests in a row have put the island at the center of the empire's trouble. The priests of Uqa'a read [[place-themeasure|The Measure]] short at each of the last two Inundations, and the reading is now the most watched number in the capital, because the granaries are thinning and the selat governors quietly hold back tribute. The temple proclaims the number and the palace answers for it: the throne takes the blame for the river, and the failing flood strains the fiction of divine kingship that the palace performs at its most total.
 
-The succession is argued behind the same walls. [[being-garaumeqesxv|Gar-Au Meqes XVI]] is 46 and in her twelfth year, her nephew [[being-anlaghur|Anlaghur]] stands near enough the succession that the court asks the question seriously, and factions of the bureaucracy and the priesthood back different answers. The mediators of the [[affiliation-genzetpalu|Genzet'Palu]] trade in what each faction offers.
+The succession is argued behind the same walls. [[being-garaumeqesxvi|Gar-Au Meqes XVI]] is 46 and in her twelfth year, her nephew [[being-anlaghur|Anlaghur]] stands near enough the succession that the court asks the question seriously, and factions of the bureaucracy and the priesthood back different answers. The mediators of the [[affiliation-genzetpalu|Genzet'Palu]] trade in what each faction offers.
 
 ## For the Worldbuilder
 

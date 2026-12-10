@@ -14,7 +14,7 @@ data:
     - {to: cntrlrnfrsts, bearing: S}
     - {to: aukhelathrgq, bearing: NE}
   routes: [{to: bethura, bearing: N, mode: land, days: 10, terrain: [steppe, road]}]
-  population: {actual: 500000}
+  population: {actual: 60000}
   packFolder: xerathia
 
 # terran_analog: "The pre-Saharan steppe south of the Maghreb—the Atlas foothills, the High Plateaus and the northern Sahel: esparto scrub, seasonal wadis and transhumant herders."
@@ -64,7 +64,7 @@ whose kingdom counts them among its own tribes and whose herding cycles they
 share; the temple-cities are far, though, and a marcher clan answers to
 its own headmen before anyone else.
 
-Two tribes hold the country: [[affiliation-dorumbetribe|the Dorumbe]] in the west, at the foot of the spurs, and [[affiliation-hasembetribe|the Hasembe]] in the east, along the road. Their seats are [[place-dorumbecamp|Dorumbe Camp]] and [[place-hasembecamp|Hasembe Camp]], and about half a million people live in the Marches, nearly all of them in the two tribes' camps.
+Two tribes hold the country: [[affiliation-dorumbetribe|the Dorumbe]] in the west, at the foot of the spurs, and [[affiliation-hasembetribe|the Hasembe]] in the east, along the road. Their seats are [[place-dorumbecamp|Dorumbe Camp]] and [[place-hasembecamp|Hasembe Camp]], and about sixty thousand people live in the Marches. They live scattered through the forage belts in clan camps of a few hundred to about fifteen hundred, each at its own well or cistern, and the two seats are the largest of them.
 
 Their ways are the inversion of everything to their north. A clan's head is a
 man; stock, wells and grazing pass from father to son; men bear arms as a

@@ -32,9 +32,43 @@ At the head of the Old River, in a valley no map shows, a tribe fed by its neigh
 
 - **Cutting out the middleman.** The forest trades through inherited friendships, and a merchant who deals past the trade-keeper meets disease, disappearance or a trade that quietly stops.
 - **Months, not years.** Fevers, fluxes and parasites kill outsiders who stay, whatever else they survive.
-- **The fourth day.** A Luwando host asks nothing for three nights and then asks what you want. Have an answer.
+- **The fourth day.** A Luwando host asks nothing for three nights, and on the fourth day the guest says what they want. Have an answer.
 - **The wrong river.** A forest person asked the way to the Ziggurat names a different river on purpose.
 - **A gift refused.** A tribe that offers or sends a gift is making a statement, and a refusal is an answer.
+
+## Crossing the Forest
+
+The forest is run by river stages and a clock, not by hexes. A stage is one reach of river, a day or two by dugout going down and twice that against the current, and each stage ends at a landing where a tribe decides what happens next.
+
+**River stages on the Old River, from the north.**
+
+1. **The northern edge.** Low banks and river-posts, where the [[affiliation-kirolatribe|Kirola]] and the traders wait, and the least danger of the four stages.
+2. **The gorge.** Three falls and a carry around each, with the [[affiliation-morolatribe|Morola]] at the landings. Cargo and boats change hands here, and a crew that lost a load to the white water pays for the carry anyway.
+3. **The Lihola reach.** High banks, weirs of staked cane and plantain gardens behind thorn, safe from the rains and watched from the bank.
+4. **The upper stream.** Clear, fast water under unbroken canopy, with no landing and no host until the gift road.
+
+Each stage takes one roll of the table below on the way in and one on the way out, and a night ashore takes another.
+
+**The disease clock.** Keep a count of days the party has spent in the forest. The clock advances by one for every day ashore or afloat. A day the party rests inside a tribe's camp as its guest does not advance it, and so does not count toward the next roll. At the end of every tenth day each outsider makes a resistance roll that the Game Master sets for the party's condition. A failed roll starts one illness: [[affliction-malaria|malaria]] or [[affliction-dngfvr|dengue fever]] after nights ashore, [[affliction-typhfvr|typhoid fever]] or [[affliction-rivrblnd|river blindness]] after drinking unboiled river water. When both causes apply the Game Master picks from either pair, and a party that slept aboard and drank only boiled water makes no roll. With a guide who knows the forest the roll comes every twentieth day instead. The clock ends when the party leaves the forest at either edge, and a party past thirty days is a party whose members are being carried.
+
+**Hiring a guide.** A guide comes from the stage's tribe and is asked for through the trade-keeper, never directly. The fee is iron, cloth or salt, paid half at the landing and half on return, and the guide names the day the party must be back. A party that stays past that day is no longer the guide's concern. A guide leads only through the guide's own reach: at the next landing the party asks again, and the answer depends on how the last one went.
+
+**Gifts.** The [[affiliation-kirolatribe|Kirola]] and the [[affiliation-morolatribe|Morola]] expect a gift at the landing on the way in and a larger one on the way out. A Luwando host asks nothing for three nights, and on the fourth day the guest says what the party wants; a gift offered then is the party's own. Honey, salt and iron carry weight; coin does not. A gift that is refused is an answer, and the party gets no second chance on that stage until it has been asked a question it can answer.
+
+**Encounters (d10).**
+
+| d10 | Encounter                                                                                                                                      |
+| --- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | A [[being-caiman\|caiman]] under the bank where the dugout is pulled up, or an [[being-anaconda\|anaconda]] in the reeds beside the water jar. |
+| 2   | A [[being-hppptms\|hippopotamus]] in the channel, which has not been paid and does not move aside.                                             |
+| 3   | A [[being-hwlrmnky\|howler monkey]] troop that speaks for the whole canopy for an hour and silences the guide.                                 |
+| 4   | A [[being-viper\|viper]] on the path or in the firewood.                                                                                       |
+| 5   | A nest of [[being-gntwsp\|giant wasps]] in a hollow trunk, found by whoever cuts it.                                                           |
+| 6   | A column of [[being-giantant\|giant ants]] across the trail, which the guide waits out and the party must too.                                 |
+| 7   | A [[being-xrthnfrs\|forest elephant]] herd moving through the cane, with a calf.                                                               |
+| 8   | A [[being-leopard\|leopard]] that follows the party for a day and a night and takes nothing.                                                   |
+| 9   | A tribe's gift sign (a knotted cord, a split bowl, a feather in the path) that the guide reads aloud.                                          |
+| 10  | A stranger on the river, who asks the party's business and whose answer to the same question is not the same twice.                            |
 
 ## Ways In
 

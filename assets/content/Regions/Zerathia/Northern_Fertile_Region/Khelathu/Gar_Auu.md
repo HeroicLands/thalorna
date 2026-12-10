@@ -10,7 +10,7 @@ data: {culture: khelathiclt, packFolder: regkhlaw}
 
 **Gar-Au** is the title of the divine sovereign of [[affiliation-empireakhlth|Au'Khelathu]], and Gar-Auu, its collective plural, names the whole line of them taken together, from the first to the one who sits now. The throne is the first thing a scribe learns to write, because everything else is dated by it.
 
-"Head the page with the year of the reign, and the reign is the name," a clerk in the bureaus tells a boy on his first morning at the desk. "Year 12 of [[being-garaumeqesxv|Gar-Au Meqes XVI]]. When she dies the next sheet reads Year 1 of whoever follows, and the old sheets stay as they were. Write it plainly and do not argue about who is a god while you are writing it."
+"Head the page with the year of the reign, and the reign is the name," a clerk in the bureaus tells a boy on his first morning at the desk. "Year 12 of [[being-garaumeqesxvi|Gar-Au Meqes XVI]]. When she dies the next sheet reads Year 1 of whoever follows, and the old sheets stay as they were. Write it plainly and do not argue about who is a god while you are writing it."
 
 The Gar-Au is addressed as divine. In practice nobody believes the Gar-Au is a god, everyone knows that nobody believes it, and the fiction is kept anyway, because the throne's authority, the priesthood's standing and the people's sense of cosmic order all rest on it. Legions of priests attend the Gar-Au, who passes through sacred gates, eats ritually prepared food and conducts affairs of state as ceremony. The Gar-Au's word is law, and no Gar-Au governs well without the [[affiliation-genzetpalu|Genzet'Palu]]. Queens have reigned as Gar-Au in their own right, several of them among the ablest.
 
@@ -163,7 +163,7 @@ Only the houses that ruled from [[place-galezkara|Galezkara]] lie in the royal n
 [[affiliation-empireakhlth|Empire of Au'Khelathu]]
 : the state the throne heads
 
-[[being-garaumeqesxv|Gar-Au Meqes XVI]]
+[[being-garaumeqesxvi|Gar-Au Meqes XVI]]
 : the reigning Gar-Au
 
 [[affiliation-garzinelrelu|Gar-Zin'el'Relu]]

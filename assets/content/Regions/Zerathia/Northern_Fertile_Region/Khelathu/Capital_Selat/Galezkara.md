@@ -122,7 +122,7 @@ Two low floods have made bread the city's politics. The priests of Uqa'a read th
 
 The renders of the selatu reach the capital late and lower than the flood explains. The Overseers of Scribes who reckon them see the shortfall before anyone else, and the court reads it as tribute held back, though no Halzi'a has refused the throne in words. The throne takes the blame for the river, and the failing flood strains the fiction of divine kingship, which is performed here at its most elaborate.
 
-On the island the succession is argued in the palace corridors more openly than in any council. [[being-garaumeqesxv|Gar-Au Meqes XVI]] is 46 and in her twelfth year, and her nephew [[being-anlaghur|Anlaghur]] stands near enough the succession that the court asks the question seriously. Factions of the central bureaus and of the priesthood back different answers, and the mediators of the [[affiliation-genzetpalu|Genzet'Palu]] trade in what each faction offers. Embassies and gifts go west from several houses at once to [[affiliation-okharis|Okharis]], whose horsemen the factions want.
+On the island the succession is argued in the palace corridors more openly than in any council. [[being-garaumeqesxvi|Gar-Au Meqes XVI]] is 46 and in her twelfth year, and her nephew [[being-anlaghur|Anlaghur]] stands near enough the succession that the court asks the question seriously. Factions of the central bureaus and of the priesthood back different answers, and the mediators of the [[affiliation-genzetpalu|Genzet'Palu]] trade in what each faction offers. Embassies and gifts go west from several houses at once to [[affiliation-okharis|Okharis]], whose horsemen the factions want.
 
 ## Governance and Order {#governance-and-order}
 

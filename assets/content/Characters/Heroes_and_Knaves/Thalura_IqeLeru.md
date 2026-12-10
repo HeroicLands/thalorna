@@ -540,10 +540,10 @@ She is not a warrior, and her moderate strength and endurance mean she is entire
 
 ### Patrons
 
-Thaz'Lekhau [[being-etheritzrkh2|Etherita Zarukhét]]
+Thaz'Lekhau [Etherita Zarukhét]{.name data-type="being/npc"}
 : The former Thaz'Lekhau of Qe'aret in the capital, now too frail to conduct the great rites, who elevated Thalura as her successor. Zarukhét retains enormous informal influence within the order and relies on Thalura to maintain the temple's political standing at court. She senses the contradictions that gnaw at her protégé—she knows what it costs to speak for a goddess of truth when truth has become a political instrument—and this troubles her deeply, though she has never spoken of it directly. Zarukhét navigated the same tensions in her own career, and she is not certain that Thalura will find a resolution she could not.
 
-[[being-garaumeqesxv|Gar-Au Meqes XVI]]
+[[being-garaumeqesxvi|Gar-Au Meqes XVI]]
 : The reigning Gar-Au depends on Thalura's judicial auguries and her ability to read the Genzet'Palu's shifting loyalties. She views Thalura as a necessary counterbalance to the more aggressive faction leaders within the court and the high priests of rival temples.
 
 Merchant Prince [[being-linetgulloru|Linet]]
@@ -554,13 +554,13 @@ Zemelu [[being-amnagezu2|Amnagezu]]
 
 ### Enemies
 
-Zemelu [[being-qeltiri|Qeltiri]]
+Zemelu [Qeltiri]{.name data-type="being/npc"}
 : A secular courtier who resents the temple's hold on the Gar-Au's ear and works constantly to position himself as an alternative source of counsel. He considers Thalura's auguries a political racket dressed in sacred vestments and would happily expose her if he could prove it.
 
 The Thaz'Lekhau of [[affiliation-uqaa|Uqa'a]]
 : The most powerful religious figure in the empire views Qe'aret's growing political influence with alarm. Thalura's prominence at court threatens the traditional primacy of the solar cult, and he has begun quietly undermining her judicial pronouncements by commissioning competing auguries from his own seers—a direct challenge to Qe'aret's monopoly on truth-speaking.
 
-Zabet [[being-amqelimun2|Amqelimun]]
+Zabet [Amqelimun]{.name data-type="being/npc"}
 : Thalura's own distant cousin and nominal ally, who harbors deep resentment that Thalura inherited the bulk of the Iqe'Leru wealth while she was forced into a minor provincial marriage. Amqe knows things about the Iqe'Leru family that Thalura would prefer to remain buried.
 
 [[affiliation-qethalu|The Qethalu]]
