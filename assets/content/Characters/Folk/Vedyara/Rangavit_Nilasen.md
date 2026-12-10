@@ -4,12 +4,13 @@ name: {full: Rangavit Nilasen, en: [Headman Rangavit]}
 type: being
 subType: npc
 description: "The head of Nilaban, a dyer whose hands are blue to the wrist."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [artisan, trader]
   occupation: Dyer and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [nilaban]

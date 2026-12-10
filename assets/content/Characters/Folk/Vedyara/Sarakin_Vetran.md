@@ -4,12 +4,13 @@ name: {full: Sarakin Vetran, en: [Headman Sarakin]}
 type: being
 subType: npc
 description: "The head of Shiraban, a reed-cutter whose bundles go to the four academies."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [woodsman, artisan]
   occupation: Reed-cutter and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [shiraban]

@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Ganoka (Court Astrologer)
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [suryagarha]

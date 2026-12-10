@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Montrin
+  tarona: Sentija
   lore: []
   culture: vedyariclt
   homes: [suryagarha]

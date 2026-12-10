@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [woodsman, courtier]
   occupation: Shetrapalda
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [bharavaban]

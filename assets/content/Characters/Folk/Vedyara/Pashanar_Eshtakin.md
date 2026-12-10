@@ -4,12 +4,13 @@ name: {full: Pashanar Eshtakin, en: [Headman Pashanar]}
 type: being
 subType: npc
 description: "The head of Puranagram, whose houses are built of the old kingdom's brick."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [artisan, scholar]
   occupation: Brick-layer and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [puranagram]

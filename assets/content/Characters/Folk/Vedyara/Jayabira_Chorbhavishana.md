@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Samonta
+  tarona: Lordly
   lore: []
   culture: vedyariclt
   homes: [madukupa]

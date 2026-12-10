@@ -30,7 +30,7 @@ The port keeps the coast's season. It is busy from the end of the rains until th
 
 ## The Present {#present}
 
-The port is busy from the end of the rains until they return, and the pilgrim traffic is heaviest in the first two months of that. Timber comes down on the flood, and lac, resin, wax, honey and the medicinal barks the lowland houses pay well for come on men's backs and on carts. The temple-domains sell them here and nowhere else, and the prices are set at the quay by men who answer to no sabhra. Pilgrims who walk the river road from a ship land here. The hostels at the river's foot are endowed out of the same forest products that pass the quay, an arrangement the priests explain at length and the shippers do not.
+[[being-pattaninvel|Pattanin Velasen]] sets the price of forest goods on the day, and this season shippers have begun to offer him weights from distant houses and to dispute a price named a day before a late bale arrived. He tests the weights against the quay's own before he refuses them. The hostels at the river's foot are fed from the same goods, so a price argued down at the quay is felt in the pilgrims' bowls.
 
 ## See Also {#see-also}
 

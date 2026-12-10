@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Master of the Crimson Sail
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [chandrmukha]

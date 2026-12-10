@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Koshapala
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [bharavaban]

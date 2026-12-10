@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Cell Leader
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [sorhupur]

@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [trader, skirmisher]
   occupation: Bow-Merchant
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [danurkot]

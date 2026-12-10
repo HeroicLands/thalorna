@@ -4,12 +4,13 @@ name: {full: Taravit Sethran, en: [Boat-Elder Taravit]}
 type: being
 subType: npc
 description: "The eldest of the boat-shreni of The Dust Landing, who keeps its hall, its register and its one boat although the river has gone."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [guildsperson, mariner]
   occupation: Elder of the boat-shreni
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [rushaghat]

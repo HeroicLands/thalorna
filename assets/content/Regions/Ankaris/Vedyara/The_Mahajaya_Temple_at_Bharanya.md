@@ -31,7 +31,7 @@ Pilgrims come the year round and in their thousands after the fall of the water.
 
 ## The Present {#present}
 
-The temple governs nothing, holds no roll and speaks for no circuit, and its senior priest holds the voice on [The Council of Three]{.name data-type="affiliation/governmental"} that has no assembly behind it. What it has is a million devotees on one river. Pilgrims come the year round and in their thousands after the fall of the water, and the temple feeds each of them from its own granary for three days, the limit of its charity, enforced by men at the gate with a tally. The flood-rites are kept twice, when the river begins to rise and when it has gone down and the reach can be walked again. At the second the priests read out what the water took, village by village, and the reading is a legal record as well as a rite.
+The next [Mahva-Melka]{.name data-type="lore/gathering"} is the last that [[being-mahaprof|Mahaprasoda]] will convene, and his successor turns in part on whom the temples of [[place-sangema|Sangema]], [[place-surtatempl|the Surta temple]] and Bharanya favor. Bharanya's senior priest answers to no assembly, so the Dutsas of the janpodas cannot reach him through a circuit or a roll, and they come to the temple to be heard.
 
 ## See Also {#see-also}
 

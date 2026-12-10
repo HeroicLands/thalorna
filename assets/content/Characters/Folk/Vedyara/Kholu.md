@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [commoner]
   occupation: Pyre-Keeper
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [dahanaghat]

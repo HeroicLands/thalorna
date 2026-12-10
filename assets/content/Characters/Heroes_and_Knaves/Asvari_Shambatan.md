@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Samonta (Clan-Warden of Suryadvar)
+  tarona: Lordly
   lore: []
   culture: vedyariclt
   homes: [suryadvar]

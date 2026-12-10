@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [entertainer, scholar]
   occupation: Mistress of Instruction
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [sandyagrha]

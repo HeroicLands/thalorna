@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Ore-Carrier and Courier
+  tarona: Outcaste
   lore: []
   culture: vedyariclt
   homes: [slvrgorges]

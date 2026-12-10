@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, artisan]
   occupation: Speaker of the Loom-Council
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [vyalendra3]

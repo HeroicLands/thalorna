@@ -4,12 +4,13 @@ name: {full: Kanakeli Setran, en: [Warden Kanakeli]}
 type: being
 subType: npc
 description: "The headwoman of Kanakasetu and the warden of its Bharava-Devastena hostel."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [cleric]
   occupation: Hostel-warden and headwoman
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [kanakasetu]

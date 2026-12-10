@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: Copyist and shrena master
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [dirmapur]

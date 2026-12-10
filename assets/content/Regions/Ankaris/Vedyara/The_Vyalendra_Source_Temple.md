@@ -40,7 +40,7 @@ The approach is the hardest of the four source-pilgrimages. The last two days ar
 
 ## The Present {#present}
 
-Twenty men live in the temple, masons, carpenters and surveyors who have taken orders, and there is no scholar on the establishment and no library in the building. The present building is in its ninth decade. A priest reads the outflow against a graduated post below the spring every day of the open season and enters the reading with the day and the weather, and the readings go down with the last caravan of the year to the reckoners in the lowlands, who use them and do not own them. [[affiliation-mrchntclctvvdyr|The Merchant Collective]] has twice offered to buy a copy of the record and been refused without a reason, which the Collective reads as the price rising. About four hundred pilgrims a year finish the last two days of stair, mostly from the villages of the upper Sarveda and mostly for a child. The temple lodges them in the forecourt, feeds them from the cistern and the caravan stores, and asks nothing.
+The present building is in its ninth decade, close to the shortest interval between rebuildings that the record allows. The readings of the open season go down with the last caravan to the lowland reckoners, whose quarrel with the temple astronomers over the year is at bottom an argument about the melt, and [[affiliation-mrchntclctvvdyr|the Merchant Collective]], twice refused a copy, reads the refusals as the price rising.
 
 ## See Also {#see-also}
 

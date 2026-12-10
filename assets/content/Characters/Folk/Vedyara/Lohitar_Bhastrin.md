@@ -4,12 +4,13 @@ name: {full: Lohitar Bhastrin, en: [Headman Lohitar]}
 type: being
 subType: npc
 description: "The head of Tamraban, the smelting village of the mountain stream."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [artisan, warrior]
   occupation: Smelter and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [tamraban]

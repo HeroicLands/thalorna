@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [healer, scholar]
   occupation: House Physician
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [sandyagrha]

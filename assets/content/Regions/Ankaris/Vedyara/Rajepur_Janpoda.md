@@ -22,7 +22,7 @@ What a stranger notices first is how far the houses stand from the river. The Ma
 
 ## Current Situation {#present}
 
-The villages keep a mile back from the river on old levees and raised mounds with the fields between, and [[place-nadipada|Nadipada]], the fishing village, is the one that lives on the bank. The cultivator villages grow rice, cotton and pulse: [[place-vrihistal|Vrihistal]] is the largest of the rice villages, and [[place-mashakshetra|Mashakshetra]] on the higher ground grows the pulse that carries the janpoda through a failed rice year. Mahanodi sugar, cut and boiled at [[place-gudagram|Gudagram]], is one of Rajepur's principal exports. Floodplain farming, the sugar, the manuscript trade out of the scriptoria of [[place-lipigram|Lipigram]] and the temple, and the pilgrim economy of the [[affiliation-vyalendra|Vyalendra]] temple leave the janpoda a comfortable surplus most years, and the pilgrims of the spring festival are fed from it while [[place-pushpaban|Pushpaban]] garlands the temple for them. [[place-khandapur|Khandapur]] holds the head of the irrigation works and the water is divided there at planting.
+The janpoda is the pattern that [[being-shemarajap|Shemapal Rajapali]]'s letters hold up to every kingdom that would dissolve itself, and its Dutsa carries the sabhra's word on that to the Melka and to the neighboring halls. At planting the water is divided at [[place-khandapur|Khandapur]], and the spring festival feeds its pilgrims out of the surplus while [[place-pushpaban|Pushpaban]] garlands the temple for them.
 
 ## Settlements {#settlements}
 

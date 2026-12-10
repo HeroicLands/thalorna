@@ -4,12 +4,13 @@ name: {full: Salvika Tantuvar, en: [Headwoman Salvika]}
 type: being
 subType: npc
 description: "The headwoman of Karpasagram and the head of its largest weaving house."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [artisan, trader]
   occupation: Weaving-mistress and headwoman
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [karpasagram]

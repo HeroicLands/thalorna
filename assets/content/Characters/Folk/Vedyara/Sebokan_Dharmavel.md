@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Seboka
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [vyalendra3]

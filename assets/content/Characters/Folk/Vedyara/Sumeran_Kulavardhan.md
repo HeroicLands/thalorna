@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Kulena
+  tarona: Lordly
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]

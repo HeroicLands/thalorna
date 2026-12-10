@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier]
   occupation: Courtesan
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]

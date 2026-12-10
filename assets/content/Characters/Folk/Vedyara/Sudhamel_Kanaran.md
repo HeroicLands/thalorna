@@ -4,12 +4,13 @@ name: {full: Sudhamel Kanaran, en: [Headman Sudhamel]}
 type: being
 subType: npc
 description: "The head of Ikshukshetra, who boils its cane and sells what the janpoda has to spare."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [artisan]
   occupation: Cane-boiler and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [ikshukshetra]

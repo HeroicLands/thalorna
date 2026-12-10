@@ -4,12 +4,13 @@ name: {full: Dahanti Ghatrin, en: [Headwoman Dahanti]}
 type: being
 subType: npc
 description: "The headwoman of Muktoshvara, who keeps the cremation ghats the whole janpoda uses."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [cleric]
   occupation: Ghat-keeper and headwoman
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [muktoshvara]

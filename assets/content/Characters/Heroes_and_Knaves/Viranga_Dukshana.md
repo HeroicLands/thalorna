@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier]
   occupation: Kulena (Head of a Landholding House)
+  tarona: Lordly
   lore: []
   culture: vedyariclt
   homes: [suvargeri]

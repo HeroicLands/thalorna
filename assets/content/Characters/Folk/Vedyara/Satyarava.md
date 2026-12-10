@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [guildsperson, trader]
   occupation: Arghakara
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [ashvapada]

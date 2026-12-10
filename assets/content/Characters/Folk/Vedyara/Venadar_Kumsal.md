@@ -4,12 +4,13 @@ name: {full: Venadar Kumsal, en: [Headman Venadar]}
 type: being
 subType: npc
 description: "The head of Veniban, which keeps three years of bamboo staves seasoning in its sheds."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [woodsman]
   occupation: Bamboo-grower and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [veniban]

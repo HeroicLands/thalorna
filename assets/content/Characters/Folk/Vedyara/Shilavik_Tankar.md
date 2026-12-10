@@ -4,12 +4,13 @@ name: {full: Shilavik Tankar, en: [Headman Shilavik]}
 type: being
 subType: npc
 description: "The head of Shilamukha, whose quarry cut the stone of all three great temples."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [artisan, warrior]
   occupation: Quarry-master and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [shilamukha]

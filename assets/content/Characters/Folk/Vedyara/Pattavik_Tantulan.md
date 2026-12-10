@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [guildsperson, artisan]
   occupation: Loom-Master
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [vyalendra3]

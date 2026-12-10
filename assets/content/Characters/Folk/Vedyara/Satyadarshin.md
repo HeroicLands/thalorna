@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [scholar]
   occupation: Witness of the Warrant
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [naughat]

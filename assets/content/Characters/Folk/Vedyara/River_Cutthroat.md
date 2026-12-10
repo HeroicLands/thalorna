@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [infiltrator, warrior]
   occupation: Cutthroat
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [dahanaghat]

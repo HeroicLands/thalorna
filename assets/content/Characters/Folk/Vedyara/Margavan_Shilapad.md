@@ -4,12 +4,13 @@ name: {full: Margavan Shilapad, en: [Headman Margavan]}
 type: being
 subType: npc
 description: "The head of Girimarga, which keeps the mountain road mended."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [woodsman]
   occupation: Road-warden and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [girimarga]

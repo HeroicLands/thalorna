@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: Priest of a Temple of Kamavrata
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]

@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Koshadyoksha
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [sandyapur]

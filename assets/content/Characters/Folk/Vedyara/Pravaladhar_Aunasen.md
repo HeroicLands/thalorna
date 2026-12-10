@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [cleric, woodsman]
   occupation: Purohata
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [vandyabhumi]

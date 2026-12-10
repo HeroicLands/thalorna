@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Purohata
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]

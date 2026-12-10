@@ -35,7 +35,7 @@ The [[affiliation-svapnasarisameja|Svapnasari-sameja]] keeps a house above the t
 
 ## The Present {#present}
 
-For ten months the town is stock-pens, smiths and rope-walks with a wall round a third of it, and for the two months of the fair it holds four times its own people and many more animals. The crown's officer weighs and records every sale. [[affiliation-dunhartrbs|Dunhari sheikhs]] bring horses and hides down off the sand, the companies buy their remounts here and the dealers of the river country buy what the companies leave. The captain who takes the escort money for the run west to [[place-marukupa|Marukupa]] is answerable for the stage, the rates are posted, and a caravan that refuses is not hindered and not looked for. A caravan that leaves late in the day camps short of the chain at [[place-lantustal|Lantustal]]. A dream-reader of the [[affiliation-svapnasarisameja|Svapnasari-sameja]] sits at the fair through both months and is consulted by sellers and buyers separately and about each other. The sect takes no fee at the fair and a good deal of grain afterward.
+The march road is in a lean season. Grazing has failed beyond the last wells, the companies are unpaid and the sheikhs of the sand are meeting, so the horses the sheikhs bring down come in thin and the companies have little escort money to buy them with. [[being-umrtdrtn|Umarti Daritan]]'s company has gone two seasons without its full pay. Caravans that paid here for the stage west wait at [[place-marukupa|Marukupa]], where [[being-rakshavandur|Rakshavan Durgesh]] has halted them, and fewer start the stage while they wait.
 
 ## See Also {#see-also}
 

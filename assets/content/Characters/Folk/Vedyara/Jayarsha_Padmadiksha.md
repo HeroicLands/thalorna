@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Head of the Padmadiksha (One of the Twenty-Eight)
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [suvargeri]

@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [warrior]
   occupation: Bodyguard
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [danurkot]

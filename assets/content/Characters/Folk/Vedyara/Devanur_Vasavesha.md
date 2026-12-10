@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier]
   occupation: Maharava
+  tarona: Royal
   lore: []
   culture: vedyariclt
   homes: [sandyapur]

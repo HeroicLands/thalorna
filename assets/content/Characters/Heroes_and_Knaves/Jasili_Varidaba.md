@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [trader]
   occupation: Lodging-House Keeper
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [nilatir]

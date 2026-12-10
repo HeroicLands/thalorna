@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [mariner]
   occupation: Master of a Coaster
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [nilatir]

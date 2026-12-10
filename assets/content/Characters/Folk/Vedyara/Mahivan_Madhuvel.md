@@ -4,12 +4,13 @@ name: {full: Mahivan Madhuvel, en: [Headman Mahivan]}
 type: being
 subType: npc
 description: "The head of Madupada, a bee-keeper whose wax goes into the janpoda's arrow bindings."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [woodsman]
   occupation: Bee-keeper and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [madupada]

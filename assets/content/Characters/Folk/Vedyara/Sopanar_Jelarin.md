@@ -4,12 +4,13 @@ name: {full: Sopanar Jelarin, en: [Headman Sopanar]}
 type: being
 subType: npc
 description: "The head of Nilakshetra, whose rice terraces are the largest block of watered ground in the janpoda."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [scholar]
   occupation: Terrace-keeper and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [nilakshetra]

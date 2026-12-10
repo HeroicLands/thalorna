@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier]
   occupation: Heir of the House
+  tarona: Lordly
   lore: []
   culture: vedyariclt
   homes: [madukupa]

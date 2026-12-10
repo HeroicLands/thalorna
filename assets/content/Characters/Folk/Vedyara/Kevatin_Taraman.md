@@ -4,12 +4,13 @@ name: {full: Kevatin Taraman, en: [Boatmaster Kevatin]}
 type: being
 subType: npc
 description: "The master of the boatmen's shrena of Bharanya, who ferries pilgrims to the temple mounds."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [trader, mariner]
   occupation: Boatman and shrena master
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [bharanya]

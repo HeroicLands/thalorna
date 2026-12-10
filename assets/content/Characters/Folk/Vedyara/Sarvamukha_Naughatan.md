@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Sabhapavi
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [naughat]

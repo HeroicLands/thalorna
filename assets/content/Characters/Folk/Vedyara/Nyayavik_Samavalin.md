@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [trader, scholar]
   occupation: Disputes Committee
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [vyalendra3]

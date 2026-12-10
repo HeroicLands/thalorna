@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [woodsman]
   occupation: Gatherer
+  tarona: Outcaste
   lore: []
   culture: vedyariclt
   homes: [bharavaban]

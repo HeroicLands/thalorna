@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [scholar]
   occupation: Steward
+  tarona: Outcaste
   lore: []
   culture: vedyariclt
   homes: [madukupa]

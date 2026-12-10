@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [cleric]
   occupation: Jvelita
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [bharavaban]

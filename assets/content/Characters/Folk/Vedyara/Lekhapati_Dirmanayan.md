@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [scholar]
   occupation: Smiritibhara
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [dirmapur]

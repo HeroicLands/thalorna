@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [infiltrator, skirmisher]
   occupation: Preparer
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [nilatir]

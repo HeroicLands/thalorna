@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [mariner]
   occupation: Common Seaman
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [vyalendra3]

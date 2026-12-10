@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [cleric]
   occupation: Vreta-Holder
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [naughat]

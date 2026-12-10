@@ -4,12 +4,13 @@ name: {full: Angaran Dahavit, en: [Headman Angaran]}
 type: being
 subType: npc
 description: "The head of Vanapada, whose charcoal-burners supply the jewelers."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [woodsman]
   occupation: Charcoal-burner and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [vanapada]

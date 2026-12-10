@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [mariner]
   occupation: Bosun
+  tarona: Sentija
   lore: []
   culture: vedyariclt
   homes: [nilatir]

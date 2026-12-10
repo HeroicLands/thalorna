@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Rajagorva
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [bharyastan2]

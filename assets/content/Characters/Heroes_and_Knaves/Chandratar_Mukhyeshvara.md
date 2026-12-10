@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [healer]
   occupation: Apothecary
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [rajepur]

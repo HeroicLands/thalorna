@@ -4,12 +4,13 @@ name: {full: Ratnuvel Kupadhar, en: [Headman Ratnuvel]}
 type: being
 subType: npc
 description: "The head of Ratnakupa, whose cutters rough out the stones for the jewelers' quarter."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [artisan, trader]
   occupation: Gem-cutter and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [ratnakupa]

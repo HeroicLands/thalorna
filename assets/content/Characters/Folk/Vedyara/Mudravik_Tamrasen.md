@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [guildsperson, artisan]
   occupation: Mudrakara
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [vyalendra3]

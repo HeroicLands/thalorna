@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [woodsman, courtier]
   occupation: Margapala
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [vandyabhumi]

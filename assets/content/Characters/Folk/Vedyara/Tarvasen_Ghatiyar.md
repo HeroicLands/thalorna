@@ -4,12 +4,13 @@ name: {full: Tarvasen Ghatiyar, en: [Headman Tarvasen]}
 type: being
 subType: npc
 description: "The head of Taranaghat, who keeps the ford and the two flat ferries of the Sarveda crossing."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Ferry-master and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [taranaghat]

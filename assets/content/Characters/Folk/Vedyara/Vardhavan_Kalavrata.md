@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [cleric, scholar, mage]
   occupation: Warrant-holder
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [vyalendra3]

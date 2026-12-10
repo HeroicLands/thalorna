@@ -4,12 +4,13 @@ name: {full: Gavarin Bhurad, en: [Headwoman Gavarin]}
 type: being
 subType: npc
 description: "The headwoman of Vrishatir, which keeps the draft oxen the terraces and the smelters depend on."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [woodsman]
   occupation: Drover and headwoman
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [vrishatir]

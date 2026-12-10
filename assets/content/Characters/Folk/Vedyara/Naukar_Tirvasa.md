@@ -4,12 +4,13 @@ name: {full: Naukar Tirvasa, en: [Headman Naukar]}
 type: being
 subType: npc
 description: "The head of Uttaratir, the only village of the Rajepur Janpoda north of the river."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [mariner]
   occupation: Ferry-keeper and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [uttaratir]

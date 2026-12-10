@@ -31,7 +31,7 @@ The scale itself is the temple's and is touched by [[affiliation-mahajaya|Mahaja
 
 ## The Present {#present}
 
-The previous moon's gold is weighed in the open at each new moon, before whichever sabhra representatives have come down for it, and the weights are read out and entered. Any Suvargeri may attend and nobody at the door asks his business: two or three hundred come at the height of the working season and a dozen in midwinter. A panning family that comes up light three months running is asked about it in the open, at the rail, by whoever cares to ask. The scale is the temple's and is touched by [[affiliation-mahajaya|Mahajaya]]'s rite once a year. The factors of [[affiliation-mrchntclctvvdyr|the Merchant Collective of Vedyara]], who may not set foot in the yard, have never found a way to test Suvargeri's claim that a weight sworn on it is not arguable.
+The weights read lighter last moon than the panning families' own count, and the question is being asked at the rail, where anyone may ask it. The Ganoka and the [[being-tulavidhatum|Reckoner of the Weighing]] are checking the beam and the weights against the college's constants, and the families attend each new moon in larger numbers than the working season explains.
 
 ## See Also {#see-also}
 

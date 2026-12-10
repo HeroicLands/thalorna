@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [guildsperson, artisan]
   occupation: Chef
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [rajepur]

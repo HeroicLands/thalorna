@@ -4,12 +4,13 @@ name: {full: Tailavit Orisan, en: [Headman Tailavit]}
 type: being
 subType: npc
 description: "The head of Tilaban, who presses the janpoda's lamp-oil."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [artisan, trader]
   occupation: Oil-presser and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [tilaban]

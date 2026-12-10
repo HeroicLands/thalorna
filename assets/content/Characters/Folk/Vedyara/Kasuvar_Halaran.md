@@ -4,12 +4,13 @@ name: {full: Kasuvar Halaran, en: [Headman Kasuvar]}
 type: being
 subType: npc
 description: "The headman of Ashvatir, a Karmija by birth and a graduate of the Swift Hand, who keeps the academy horses."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Headman of Ashvatir
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [ashvatir]

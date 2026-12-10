@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [scholar]
   occupation: Scholar of the Dissolution
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]

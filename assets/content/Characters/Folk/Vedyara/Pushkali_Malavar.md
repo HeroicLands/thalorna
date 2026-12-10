@@ -4,12 +4,13 @@ name: {full: Pushkali Malavar, en: [Headwoman Pushkali]}
 type: being
 subType: npc
 description: "The headwoman of Pushpaban, whose gardens supply the temple's garlands."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [artisan, entertainer]
   occupation: Garland-maker and headwoman
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [pushpaban]

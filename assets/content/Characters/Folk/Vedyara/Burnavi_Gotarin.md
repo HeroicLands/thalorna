@@ -4,12 +4,13 @@ name: {full: Burnavi Gotarin, en: [Headwoman Burnavi]}
 type: being
 subType: npc
 description: "The headwoman of Gokshetra, a drover who knows the upland grazing better than anyone in the janpoda."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [woodsman]
   occupation: Headwoman of Gokshetra
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [gokshetra]

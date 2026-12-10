@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Overseer of the Lower Workings
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [slvrgorges]

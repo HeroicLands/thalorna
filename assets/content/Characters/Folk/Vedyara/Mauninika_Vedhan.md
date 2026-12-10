@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Elder of the House
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [sandyagrha]

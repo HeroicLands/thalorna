@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Senapavi
+  tarona: Sentija
   lore: []
   culture: vedyariclt
   homes: [vandyabhumi]

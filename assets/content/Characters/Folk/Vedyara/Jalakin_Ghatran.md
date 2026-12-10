@@ -4,12 +4,13 @@ name: {full: Jalakin Ghatran, en: [Headman Jalakin]}
 type: being
 subType: npc
 description: "The head of Jalaghat, the landing where the janpoda's imports come ashore."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [trader, mariner]
   occupation: Landing-master and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [jalaghat]

@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [guildsperson, trader]
   occupation: Nyasapala
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]

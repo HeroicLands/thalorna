@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [trader]
   occupation: Licensed Buyer
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [bharavaban]

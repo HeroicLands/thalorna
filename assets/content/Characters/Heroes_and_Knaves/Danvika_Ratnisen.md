@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [commoner]
   occupation: Cook
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [rajepur]

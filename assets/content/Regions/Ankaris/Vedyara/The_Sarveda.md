@@ -31,7 +31,7 @@ Boats work it for nine hundred miles. Its river trade is small craft and short h
 
 ## Converging Interests {#present}
 
-A dozen janpodas along two hundred miles of the middle river keep scriptoria that take commissions from temples, courts and academies the length of the subcontinent. The scribal households have a standing and a rate of literacy found nowhere else outside a city. The valley speaks a regional dialect with an unusually conservative grammar, its **Karmija** cultivators can read and are therefore not quite what their station says, and it keeps the best-documented land-tenure record in the world. Boats work the river for nine hundred miles in small craft and short hops. It leaves silt instead of taking fields, so the villages sit on the flood-plain itself, which nobody does on [[place-mahanodi|the Mahanodi]] and lives. The upper valley holds the bow-fort janpoda that trains half the archers in [[place-vedyarargn|Vedyara]].
+The copying country is split over illumination. A court pays four times the plain rate for an illuminated copy and will wait two years for one, so the younger masters take the commissions, and the older masters at [[place-dirmapur|Dirmapur]] refuse to license any apprentice who does. The quarrel has reached Dirmapur's sabhra, the largest of the copying towns.
 
 ## See Also {#see-also}
 

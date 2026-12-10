@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [scholar, mariner]
   occupation: Tide-reader
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [chandrmukha]

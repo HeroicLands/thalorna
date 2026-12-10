@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [cleric, mage]
   occupation: Lamp-Seller
+  tarona: Patuta
   lore: []
   culture: vedyariclt
   homes: [naughat]

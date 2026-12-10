@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: Scribe
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [vyalendra3]

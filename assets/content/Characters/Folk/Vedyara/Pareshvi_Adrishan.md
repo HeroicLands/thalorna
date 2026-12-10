@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [scholar]
   occupation: Reckoner of the Hall
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]

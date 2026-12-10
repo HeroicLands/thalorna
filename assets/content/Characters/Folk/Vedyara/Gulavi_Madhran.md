@@ -4,12 +4,13 @@ name: {full: Gulavi Madhran, en: [Headwoman Gulavi]}
 type: being
 subType: npc
 description: "The headwoman of Gudagram, who runs the largest boiling-shed on the Mahanodi floodplain."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [artisan, trader]
   occupation: Sugar-boiler and headwoman
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [gudagram]

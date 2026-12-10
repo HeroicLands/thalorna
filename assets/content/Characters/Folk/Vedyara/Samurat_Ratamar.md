@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [mariner]
   occupation: Ship's Master (Retired)
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [chandrmukha]

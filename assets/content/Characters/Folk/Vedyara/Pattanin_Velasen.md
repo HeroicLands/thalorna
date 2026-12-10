@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [trader]
   occupation: Quaymaster
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [bharavamukha]

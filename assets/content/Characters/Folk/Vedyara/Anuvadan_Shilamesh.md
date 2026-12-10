@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Rajagorva
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [sandyapur]

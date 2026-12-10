@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: Reckoner of the Weighing
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [suvargeri]

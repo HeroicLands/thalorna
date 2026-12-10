@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Company Captain
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [ashvapada]

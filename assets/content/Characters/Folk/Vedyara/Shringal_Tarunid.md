@@ -4,12 +4,13 @@ name: {full: Shringal Tarunid, en: [Headwoman Shringal]}
 type: being
 subType: npc
 description: "The headwoman of Vishanagram, where horn and sinew are prepared for the bowyers."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [artisan]
   occupation: Horn-worker and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [vishanagram]

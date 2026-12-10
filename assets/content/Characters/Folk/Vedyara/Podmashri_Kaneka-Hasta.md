@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: Sabhapavi
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [suvargeri]

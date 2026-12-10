@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Ganoka
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [bharanya]

@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier]
   occupation: Landholder
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [bharyastan2]

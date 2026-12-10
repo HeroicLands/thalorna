@@ -4,12 +4,13 @@ name: {full: Setuvan Pathran, en: [Headman Setuvan]}
 type: being
 subType: npc
 description: "The head of Setugram, who keeps the causeway on the Rajepur road."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [warrior]
   occupation: Causeway-keeper and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [setugram]

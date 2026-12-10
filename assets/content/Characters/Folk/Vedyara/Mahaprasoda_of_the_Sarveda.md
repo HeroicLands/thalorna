@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Sabhapavi of the Melka
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [sangema]

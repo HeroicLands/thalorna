@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [trader]
   occupation: Kupapala (Well-Keeper)
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [vandyabhumi]

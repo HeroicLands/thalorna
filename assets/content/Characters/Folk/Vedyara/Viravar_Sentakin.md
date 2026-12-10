@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Sentija elder and village head
+  tarona: Sentija
   lore: []
   culture: vedyariclt
   homes: [virastal]

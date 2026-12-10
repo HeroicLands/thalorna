@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Keeper of the Ledger
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [sandyagrha]

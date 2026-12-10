@@ -4,12 +4,13 @@ name: {full: Annavel Shalidar, en: [Headwoman Annavel]}
 type: being
 subType: npc
 description: "The headwoman of Shaligroma, the largest rice village of the Danurkot Janpoda."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [commoner]
   occupation: Rice-grower and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [shaligroma]

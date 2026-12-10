@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Circuit-Speaker
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [dirmapur]

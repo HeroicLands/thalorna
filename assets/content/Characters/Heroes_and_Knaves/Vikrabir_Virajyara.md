@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Maharava
+  tarona: Royal
   lore: []
   culture: vedyariclt
   homes: [suryagarha]

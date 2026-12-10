@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Framer of the Question
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]

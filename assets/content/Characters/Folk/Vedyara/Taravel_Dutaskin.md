@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Dutsa
+  tarona: Sentija
   lore: []
   culture: vedyariclt
   homes: [suryagarha]

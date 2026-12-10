@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Sabhasadaka (Member of the Sabhra)
+  tarona: Lordly
   lore: []
   culture: vedyariclt
   homes: [suvargeri]

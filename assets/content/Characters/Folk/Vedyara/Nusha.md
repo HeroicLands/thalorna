@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Cell Leader
+  tarona: Outcaste
   lore: []
   culture: vedyariclt
   homes: [dahanaghat]

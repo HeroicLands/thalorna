@@ -35,7 +35,7 @@ Salt and dried fish come up from the coast, grain and cotton from the plain, and
 
 ## The Present {#present}
 
-The four wells are the crown's and the water is sold, which is the practice of the march and not of the sand. A [[affiliation-dunhartrbs|Dunhari]] party arriving thirsty is watered first and charged afterward, by an arrangement nobody has written down and everybody keeps. The commander of the crown's post decides whether a caravan may go on, and he is obeyed, because a party that has gone on against his word is not looked for. West of the wells a caravan is on the sand for two days before it reaches a Dunhari well. Salt and dried fish come up from the coast and grain and cotton from the plain, and all of it stops to be watered and loaded for the crossing, while horses, hides and wool go on to [[place-ashvapada|Ashvapada]]. The tower of the Svapnasari-sameja stands above the village on the rock shelf.
+This is a lean season on the march road. Grazing has failed beyond the last wells, the companies are unpaid and the sheikhs of the sand are meeting, so more parties reach the wells thirsty and the unwritten arrangement with the [[affiliation-dunhartrbs|Dunhari]] bears more weight than it did. [[being-rakshavandur|Rakshavan Durgesh]] sends nothing west when the sand is wrong, whoever has paid, and the serai holds the caravans he has halted.
 
 ## See Also {#see-also}
 

@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: Master copyist and village head
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [lipigram]

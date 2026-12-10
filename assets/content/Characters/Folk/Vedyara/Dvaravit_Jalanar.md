@@ -4,12 +4,13 @@ name: {full: Dvaravit Jalanar, en: [Gatekeeper Dvaravit]}
 type: being
 subType: npc
 description: "The keeper of the head-gate at Khandapur, who opens the channels after the year's water is divided."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [woodsman]
   occupation: Gate-keeper
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [khandapur]

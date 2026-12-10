@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [warrior, scholar]
   occupation: Danurachorya
+  tarona: Sentija
   lore: []
   culture: vedyariclt
   homes: [danurkot]

@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: High Speaker of the Collective
+  tarona: Lordly
   lore: []
   culture: vedyariclt
   homes: [suryagarha]

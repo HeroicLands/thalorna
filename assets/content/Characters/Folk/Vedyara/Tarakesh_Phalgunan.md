@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Keeper of the Tables
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]

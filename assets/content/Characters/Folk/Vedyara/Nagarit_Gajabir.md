@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Commander of the Watch
+  tarona: Sentija
   lore: []
   culture: vedyariclt
   homes: [vyalendra3]

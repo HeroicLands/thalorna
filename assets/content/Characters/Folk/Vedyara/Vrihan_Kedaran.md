@@ -4,12 +4,13 @@ name: {full: Vrihan Kedaran, en: [Headman Vrihan]}
 type: being
 subType: npc
 description: "The head of Vrihistal, the largest rice village of the Rajepur Janpoda."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [courtier]
   occupation: Rice-grower and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [vrihistal]

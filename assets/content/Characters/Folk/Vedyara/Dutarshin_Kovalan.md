@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [guildsperson, courtier]
   occupation: Dutsa
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]

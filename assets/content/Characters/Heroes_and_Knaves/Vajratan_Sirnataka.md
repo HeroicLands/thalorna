@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Nau-senapavi
+  tarona: Outcaste
   lore: []
   culture: vedyariclt
   homes: [chandrmukha]

@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Yuvarava
+  tarona: Royal
   lore: []
   culture: vedyariclt
   homes: [vandyabhumi]

@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [artisan, scholar]
   occupation: Cartographer/Artist
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [suvargeri]

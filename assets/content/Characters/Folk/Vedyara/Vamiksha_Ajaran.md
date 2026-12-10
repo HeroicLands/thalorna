@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [scholar, woodsman]
   occupation: Explorer
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [nurvhrn]

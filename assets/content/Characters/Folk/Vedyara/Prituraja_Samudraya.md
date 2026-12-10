@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Captain-Merchant
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [nilatir]

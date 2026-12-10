@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [cleric]
   occupation: Achorya of Rasikara's Form
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [rajepur]

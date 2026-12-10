@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [woodsman]
   occupation: Vanapalda
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [bharavaban]

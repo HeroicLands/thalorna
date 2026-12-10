@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: The Council of Three
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [surtatempl]

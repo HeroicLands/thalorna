@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [warrior]
   occupation: Senoni
+  tarona: Sentija
   lore: []
   culture: vedyariclt
   homes: [dirmapur]

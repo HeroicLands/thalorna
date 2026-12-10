@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Herald
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]

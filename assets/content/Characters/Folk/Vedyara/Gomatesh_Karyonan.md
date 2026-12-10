@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Maharava
+  tarona: Royal
   lore: []
   culture: vedyariclt
   homes: [vandyabhumi]

@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [mariner]
   occupation: Pilot
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [chandrmukha]

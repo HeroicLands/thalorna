@@ -4,12 +4,13 @@ name: {full: Nili}
 type: being
 subType: npc
 description: "A bonded cup-bearer no older than fifteen, who stands behind the gate-ward with her wrist wrapped in cloth and her bond-token on a cord."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [commoner]
   occupation: Cup-Bearer
+  tarona: Bonded
   lore: []
   culture: vedyariclt
   homes: [madukupa]

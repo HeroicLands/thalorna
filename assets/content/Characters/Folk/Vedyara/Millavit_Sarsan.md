@@ -4,12 +4,13 @@ name: {full: Millavit Sarsan, en: [Headman Millavit]}
 type: being
 subType: npc
 description: "The head of Danyagram, whose dry terraces feed the janpoda's famine store."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [commoner]
   occupation: Millet-grower and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [danyagram]

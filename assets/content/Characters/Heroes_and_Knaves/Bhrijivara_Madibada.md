@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Devapavi (Senior Priest of a Mother-Temple)
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [bharavaban]

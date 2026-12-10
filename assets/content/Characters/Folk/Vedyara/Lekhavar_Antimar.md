@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [scholar]
   occupation: Keeper of the Register
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [suvargeri]

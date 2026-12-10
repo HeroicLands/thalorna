@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [commoner]
   occupation: Miner
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [danurkot]

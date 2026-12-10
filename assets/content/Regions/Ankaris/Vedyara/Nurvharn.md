@@ -32,7 +32,7 @@ Lowlanders come here, not many and not often. A Hvarn **Fort-carrier** meeting a
 
 ## The Present {#present}
 
-Two hundred and ninety people live in the long house year-round, and through the closed months the hearths come down off the high pastures and the whole Hvarn people is in the valley until the thaw. The house is one long building under a single turf roof, with households opening into one another along its length, warm, dark, crowded and startlingly clean. The winter council sits in its middle after midwinter and does the whole of the Hvarn's public business: the coming season's crossings, the debts the last season left, the fault of anyone who lost a party, and the terms on which [[place-sangrafort|the fort]] will be fed. It has no power to compel and has never needed one, because nobody who ignored it would be given a road. Lowlanders come few and seldom, and the fort contract is renewed every third year at the edge of the village. The [[affiliation-janpdsvdyr|Mahva-Sangra's seal]] is one of two objects in the long house kept in a box, and the Hvarn regard the traffic as a nuisance they are paid for.
+[[being-dlzhvrstn|Delzh Vrestun]] suspects that one hearth has taken Shikhalayan silver into its winter store against a draw the council has not made, and she means to know which hearth before the council sits after midwinter. [[affiliation-shikhalaya|Shikhalaya]] resents [[place-sangrafort|the fort]], and the pack-train contract that feeds the fort is the Hvarn's largest income, so the silver touches the contract as well as the turns. Lowland parties keep petitioning the hearth-heads for guides out of turn, and each petition waits for the council.
 
 ## See Also {#see-also}
 

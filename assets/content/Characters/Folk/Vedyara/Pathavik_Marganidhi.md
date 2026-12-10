@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Roads Committee
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [chandrmukha]

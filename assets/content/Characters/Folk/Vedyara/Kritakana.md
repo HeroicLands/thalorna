@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Yuvarava
+  tarona: Royal
   lore: []
   culture: vedyariclt
   homes: [bharyastan2]

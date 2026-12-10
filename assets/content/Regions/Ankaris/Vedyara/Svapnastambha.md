@@ -26,7 +26,7 @@ The crown's post below has no authority over the tower and the tower asks nothin
 
 ## The Present {#present}
 
-The tower has room for nine of the sect and about thirty guests. Petitioners sleep in the two upper stories while a keeper watches, and what they bring back is read in the morning and written into the house's record. A caravan master going west sleeps here and is read before he loads. The reading costs nothing, and the grain he leaves afterward is what keeps the house. The crown's post below has no authority over the tower and the tower asks nothing of the post; the two share a cistern and, in a bad season, a wall.
+The caravans halted at the wells wait under the tower's roof, and the house is full to its thirty guests. The keepers read the masters one after another, and the record of the readings grows by a page a night. The grain the masters leave is what feeds the guests, and the crown's post below shares the cistern with a crowd it did not plan for.
 
 ## See Also {#see-also}
 

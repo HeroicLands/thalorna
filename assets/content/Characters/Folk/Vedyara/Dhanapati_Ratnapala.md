@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [trader]
   occupation: Head of a Trading House
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [naughat]

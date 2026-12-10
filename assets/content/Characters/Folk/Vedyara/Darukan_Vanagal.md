@@ -4,12 +4,13 @@ name: {full: Darukan Vanagal, en: [Headman Darukan]}
 type: being
 subType: npc
 description: "The head of Vanastoli, whose sawyers cut the beams of the academy halls."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [woodsman, artisan]
   occupation: Sawyer and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [vanastoli]

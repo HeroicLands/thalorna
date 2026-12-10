@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier]
   occupation: Factor
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [naughat]

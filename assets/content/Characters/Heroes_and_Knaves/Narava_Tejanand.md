@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [artisan]
   occupation: Glassworker
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [vyalendra3]

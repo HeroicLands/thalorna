@@ -26,7 +26,7 @@ The peak is held to be [[lore-meghonatadty|Meghonata]]'s, and the Vedyari unders
 
 ## Converging Interests {#present}
 
-[[affiliation-osketguides|The Osket]] read the peak and not the sky: what the cloud is doing on the summit at first light settles whether a caravan moves that day. The reading is given to the caravan-master as an instruction and never as an explanation, and lowlanders who have spent a season at [[place-meghadvar|Meghadvar]] can sometimes tell what a refusal means but have never been told. The cloud that piles against the mountain closes the pass from below for most of the season it would otherwise be open, which makes the western window the shortest of the six. The Vedyari hold the peak to be [[lore-meghonatadty|Meghonata]]'s, and the storm that feeds the plain and the storm that shuts the road are the same storm taken from two sides.
+The cloud has come off the summit early this season, and the reading at first light has opened [[place-meghadvar|Meghadvar]] for longer than the western door usually gives, long enough for a third caravan. Two caravans a year is a good season here and three is remembered, so the masters already waiting at the door are bidding for it, and so is a great house that sends its bulk by [[place-suryadvar|Suryadvar]]. A hard winter thinned the herds at [[place-tsokhar|Tsokhar]], and the western lineages need the third share more than in most years.
 
 ## See Also {#see-also}
 

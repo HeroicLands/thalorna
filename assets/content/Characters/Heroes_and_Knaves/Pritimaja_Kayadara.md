@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [artisan]
   occupation: Jeweler
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]

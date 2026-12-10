@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [warrior]
   occupation: Panning-family elder and village head
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [hiranyadara]

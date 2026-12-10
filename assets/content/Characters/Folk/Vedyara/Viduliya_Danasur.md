@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Parema-Achorya of the Temple of Jnanasura
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [suryagarha]

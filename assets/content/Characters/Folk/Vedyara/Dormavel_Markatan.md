@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [infiltrator, trader]
   occupation: Broker
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [vyalendra3]

@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Rojni
+  tarona: Royal
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]

@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [woodsman]
   occupation: Drover
+  tarona: Bonded
   lore: []
   culture: vedyariclt
   homes: [vandyabhumi]

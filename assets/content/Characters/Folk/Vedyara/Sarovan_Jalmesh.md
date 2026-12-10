@@ -4,12 +4,13 @@ name: {full: Sarovan Jalmesh, en: [Headman Sarovan]}
 type: being
 subType: npc
 description: "The head of Sarasapada and keeper of the great tank's sluices."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [scholar]
   occupation: Sluice-keeper and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [sarasapada]

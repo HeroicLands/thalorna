@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [guildsperson, woodsman]
   occupation: Margapala
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [suvargeri]

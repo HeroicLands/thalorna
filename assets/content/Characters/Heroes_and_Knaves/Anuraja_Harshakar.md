@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Assassin
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]

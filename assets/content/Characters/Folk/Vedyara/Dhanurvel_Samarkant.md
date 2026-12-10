@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Senapavi
+  tarona: Sentija
   lore: []
   culture: vedyariclt
   homes: [bharyastan2]

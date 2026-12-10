@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, entertainer]
   occupation: Mistress of the Long Evening
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [sandyagrha]

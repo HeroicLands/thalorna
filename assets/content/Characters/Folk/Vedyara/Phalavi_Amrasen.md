@@ -4,12 +4,13 @@ name: {full: Phalavi Amrasen, en: [Headwoman Phalavi]}
 type: being
 subType: npc
 description: "The headwoman of Madabana, whose slope grows the fruit the lowlands cannot."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [healer]
   occupation: Orchard-keeper and headwoman
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [madabana]

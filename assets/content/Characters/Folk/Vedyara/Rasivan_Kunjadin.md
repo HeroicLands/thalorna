@@ -4,12 +4,13 @@ name: {full: Rasivan Kunjadin, en: [Headman Rasivan]}
 type: being
 subType: npc
 description: "The head of Vandyadara and tender of the Rasikara shrine at the spring."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [cleric]
   occupation: Goat-keeper and shrine-tender
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [vandyadara]

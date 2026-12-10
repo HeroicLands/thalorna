@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Herald
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]

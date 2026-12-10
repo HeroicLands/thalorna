@@ -38,7 +38,7 @@ Palm-leaf comes up from the forest country in bundles of five hundred. Lamp-blac
 
 ## The Present {#present}
 
-The Scribes' Shrena takes commissions from temples, courts and academies the length of the subcontinent and sets the rate for a finished palm-leaf page in four hands and two scripts. It examines its own masters and licenses nobody else to teach, and a copyist who works outside it is not stopped and is not paid the shrena rate. About one adult in five can read. The shrena's standing quarrel is over illumination: the older masters hold that a hand drawing attention to itself has failed at the work, and the younger take illuminated commissions anyway, because a court pays four times the plain rate and will wait two years for one. Palm-leaf comes up from the forest country in bundles of five hundred, lamp-black, orpiment, lac and gall come in by river, and the ink-makers' street is the worst-smelling in the town. The town holds no seat of its own at the [Mahva-Melka]{.name data-type="lore/gathering"}.
+The quarrel over illumination has reached the sabhra. [[being-sarvamdirmas|Sarvamoya Dirmashan]], who presides, wants it settled without a split, and the older masters under [[being-lipivanpatr|Lipivan Patrasen]] refuse to license any apprentice who takes an illuminated commission. The younger masters answer that the courts pay four times the plain rate and will wait two years. The janpoda's Koshadyoksha pays the copyists on the day they are owed out of the temple's endowment, and the Senoni guards the shrena's strongroom while the militia is raised.
 
 ## See Also {#see-also}
 

@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, infiltrator]
   occupation: Handler
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [sandyagrha]

@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [entertainer]
   occupation: Fool
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [rajepur]

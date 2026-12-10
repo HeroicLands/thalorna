@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [infiltrator, scholar]
   occupation: Keeper of a Line
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]

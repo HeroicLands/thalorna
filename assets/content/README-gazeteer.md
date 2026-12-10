@@ -720,6 +720,7 @@ data:
   templatePriority: null
   archetypes: [] # see below
   occupation: "" # name of the occupation (npc or character only)
+  tarona: "" # the station the being holds now, for a culture that sorts people into stations; omit it elsewhere (see below)
   lore: [] # any lore note associated with the character, such as social standing or law
   culture: "" # Primary culture, naming a lore note with `subType: culture`
   homes: [] # the places the being calls home, naming the settlement rather than the region around it
@@ -846,6 +847,8 @@ guildsperson
 Note that archetypes are descriptive, not proscriptive, and a character may be described by multiple archetypes at once.
 `commoner` stands alone: a being with another fitting archetype does not also carry `commoner`.
 It fits laborers, animal trainers, ostlers, and teamsters whose notes establish no more specific role. Use `guildsperson` when education, professional standing, or useful connections matter to the character's part in an adventure; guild membership by itself does not require it.
+
+`tarona` records the station a being holds now, in a culture that sorts people into stations: the station of birth, or the one a ruling, a fall, a bond or a household has given. Each being whose culture is the Vedyari carries it, and the Vedyara Adventurer's Guide shows it beside the occupation. The values are the station names of the Vedyari culture note, `lore-vedyariclt`: `Outcaste`, `Bonded`, `Karmija`, `Danhija`, `Sentija` and `Ritrija`, with `Patuta` for a fallen Ritrija. Two more values name the tiers that the culture's station table lists above the ladder and beside it: `Lordly` for a Samonta, a Kulena or a Sabhasadaka and the household of one, and `Royal` for a member of a royal house, whose kinsmen hold a place in place of a station. A being of another culture, such as a Hvarn or Osket guide, a Khazari or a Senali, omits the field.
 
 `socialTies` describes the relationship this being has with other people or affiliations. The possible relationships are:
 

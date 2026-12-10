@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [warrior]
   occupation: Horse-Soldier
+  tarona: Sentija
   lore: []
   culture: vedyariclt
   homes: [bharyastan2]

@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [artisan]
   occupation: Woodcrafter
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [bharavaban]

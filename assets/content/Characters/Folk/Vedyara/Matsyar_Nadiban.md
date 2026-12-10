@@ -4,12 +4,13 @@ name: {full: Matsyar Nadiban, en: [Headman Matsyar]}
 type: being
 subType: npc
 description: "The head of Nadipada, a fisherman whose village follows the Mahanodi's channel."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [mariner]
   occupation: Fisherman and village head
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [nadipada]

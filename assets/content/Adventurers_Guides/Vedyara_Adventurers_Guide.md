@@ -97,12 +97,13 @@ Powerful ritual work belongs chiefly to ordained schools, or _sampradayas_, rath
 
 ## People to Meet
 
-The traveler who feeds you, the clerk who knows a lineage, and the guide who can cross the wall all have lives beyond a party's errand. These Vedyari characters offer places to begin a friendship, a debt, or a dispute:
+The traveler who feeds you, the clerk who knows a lineage, and the guide who can cross the wall all have lives beyond a party's errand. These Vedyari characters offer places to begin a friendship, a debt, or a dispute, and the Station column gives the station each holds now:
 
 ```sql
 SELECT address.slug AS _ref,
        name.full AS "Person",
-       data.occupation AS "Occupation"
+       data.occupation AS "Occupation",
+       data.tarona AS "Station"
 FROM notes
 WHERE type = 'being'
   AND data.culture = 'thalorna-note-lore-vedyariclt'

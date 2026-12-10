@@ -4,12 +4,13 @@ name: {full: Mudgari Pulsan, en: [Headwoman Mudgari]}
 type: being
 subType: npc
 description: "The headwoman of Mashakshetra, whose dry-ground pulse is the janpoda's reserve when the rice fails."
-tags: []
+tags: [common-folk]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [commoner]
   occupation: Pulse-grower and headwoman
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [mashakshetra]

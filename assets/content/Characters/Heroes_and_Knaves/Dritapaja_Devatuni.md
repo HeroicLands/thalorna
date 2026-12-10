@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Dorshaka (Keeper of the Dream-Record)
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [svapnastambha]

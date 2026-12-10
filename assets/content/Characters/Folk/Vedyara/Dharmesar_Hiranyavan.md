@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [cleric]
   occupation: Purohata
+  tarona: Ritrija
   lore: []
   culture: vedyariclt
   homes: [suryagarha]

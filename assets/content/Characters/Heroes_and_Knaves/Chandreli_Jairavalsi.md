@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier]
   occupation: Companion
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [vyalendra3]

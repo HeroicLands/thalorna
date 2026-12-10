@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [warrior]
   occupation: Gate-Ward
+  tarona: Sentija
   lore: []
   culture: vedyariclt
   homes: [madukupa]

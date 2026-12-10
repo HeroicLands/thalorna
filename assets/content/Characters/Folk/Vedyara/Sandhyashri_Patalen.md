@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [courtier, entertainer]
   occupation: Mistress of a Satellite House
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [chendrapur2]

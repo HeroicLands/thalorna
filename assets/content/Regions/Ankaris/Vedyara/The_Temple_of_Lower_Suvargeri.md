@@ -29,7 +29,7 @@ Pilgrims and buyers arrive at the same gate, and the temple keeps two courts so 
 
 ## The Present {#present}
 
-[Vajranata Tomra-Mukhva]{.name data-type="being/npc"}, in his early forties, holds the temple. He is the youngest of the three senior priests by a good margin and is still establishing a voice of his own against two priests who were seniors when he was a student. Four hundred households of goldsmiths, gem-setters and enamelers work below it, buying stones by the year out of the coastal trade and selling finished work through factors who come no further up the valley than the bridge. The temple takes its share as offerings and takes no part in the trade, which is a distinction the [Gold Constitution]{.name data-type="lore/law"} cares about and the jewelers observe. Pilgrims and buyers arrive at the same gate, and the temple keeps two courts so that they do not share one.
+[Vajranata Tomra-Mukhva]{.name data-type="being/npc"} is new enough in the office that the two older priests still answer for the temple in council. The jewelers' quarter has asked him this year to hear its buyers' oaths in the pilgrims' court. The [Gold Constitution]{.name data-type="lore/law"} keeps the temple's offerings apart from the trade, and he has not answered, so the two courts stay as they were.
 
 ## See Also {#see-also}
 

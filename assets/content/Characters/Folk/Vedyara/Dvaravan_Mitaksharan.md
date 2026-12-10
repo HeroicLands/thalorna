@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [guildsperson, warrior]
   occupation: Doorkeeper
+  tarona: Karmija
   lore: []
   culture: vedyariclt
   homes: [sandyagrha]

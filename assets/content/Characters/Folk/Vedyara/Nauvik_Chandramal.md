@@ -10,6 +10,7 @@ data:
   templatePriority: null
   archetypes: [mariner, guildsperson]
   occupation: Pilot
+  tarona: Danhija
   lore: []
   culture: vedyariclt
   homes: [chandrmukha]
