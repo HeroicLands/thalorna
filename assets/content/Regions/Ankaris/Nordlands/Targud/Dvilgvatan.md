@@ -32,7 +32,7 @@ The members are not all fanatics. The burned east produces a steady supply of th
 
 ## Layers {#history}
 
-No account dates the lake. The tradition that [[lore-nahilddty|Nahild]] wears [[lore-ginnauga|Ginnauga]] at her neck, and that a dread seeps from it into the world, is the oldest telling. The burned east that came after 604 ([[lore-burningeast|The Burning of the East]]) sends the desperate north past the fortress, bundi who lost their farms and families to the Grukar and found no room at Draskborg.
+No account dates the lake. The tradition that [[lore-nahilddty|Nahild]] wears [[lore-ginnauga|Ginnauga]] at her neck, and that a dread seeps from it into the world, is the oldest telling. The burned east that came after 524 ([[lore-burningeast|The Burning of the East]]) sends the desperate north past the fortress, bundi who lost their farms and families to the Grukar and found no room at Draskborg.
 
 ## What Is There Now {#present}
 

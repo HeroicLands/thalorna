@@ -123,7 +123,7 @@ He seeks foreign weight to add to his hold on the Emperor's ear, and he is the P
 
 ## History {#history}
 
-No army from the west has ever reached the empire across the Khazrin, and the desert has been crossed now and then by an imperial expedition. About 548 AF the tribes of the Khazrin were forced together for the third time, and the union never came near enough to Tantsou to threaten it ([[lore-thrdorqwnq|The Third Orghunoq]]). The frontier families of the passes have married into the soldier-settlers of the northern marches for generations.
+No army from the west has ever reached the empire across the Khazrin, and the desert has been crossed now and then by an imperial expedition. About 468 AF the tribes of the Khazrin were forced together for the third time, and the union never came near enough to Tantsou to threaten it ([[lore-thrdorqwnq|The Third Orghunoq]]). The frontier families of the passes have married into the soldier-settlers of the northern marches for generations.
 
 The present Prince's rise belongs to the first years of the young Emperor's reign, the years of the drought and of Wongsen's rice.
 

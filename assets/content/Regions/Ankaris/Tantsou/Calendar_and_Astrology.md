@@ -95,7 +95,7 @@ The Celestial Calendar is the deeper and older system, kept by the Tanchei astro
 
 ## Zero Date and the Great Convergence
 
-The Celestial Calendar begins at [[lore-greatcnvrg|the Great Convergence]] (Dau Rong Hou), which the [[lore-celestlrdr|Celestial Order]] reckons at exactly **6,958 years ago**. It was the first perfect alignment of every celestial body, elemental force and spiritual energy after the [Great Sorting]{.name data-type="lore/cosmology"}: the moment, the Tantsou hold, when [[lore-tanzhodty|Tanzho]]'s classification first ran in full, every element sorted, every bureau staffed and every jurisdiction drawn, and the cosmic administration began its first cycle of business.
+The Celestial Calendar begins at [[lore-greatcnvrg|the Great Convergence]] (Dau Rong Hou), which the [[lore-celestlrdr|Celestial Order]] reckons at exactly **6,878 years ago**. It was the first perfect alignment of every celestial body, elemental force and spiritual energy after the [Great Sorting]{.name data-type="lore/cosmology"}: the moment, the Tantsou hold, when [[lore-tanzhodty|Tanzho]]'s classification first ran in full, every element sorted, every bureau staffed and every jurisdiction drawn, and the cosmic administration began its first cycle of business.
 
 The figure is exact because the zero of a calendar is exact, and inside the empire it is not offered as tradition or as a way of speaking. It is the date every bureau files against, the date a Tanchei computes a Generation from, and the date a Nouwen household names when it burns the year's spirit money—stated as plain fact from the imperial court down to a village hearth-shrine, and no more open to argument than the number of elements.
 
@@ -154,13 +154,13 @@ The spirit animals are patterns that shape how the classification handles its bu
 
 ## Current Celestial Date
 
-**"20th Year of the 258th Celestial Generation, Year of the Golden Dragon, in the Descending Lei Phase"**
+**"21st Year of the 255th Celestial Generation, Year of the Golden Dragon, in the Descending Lei Phase"**
 
-In Celestial Writing: **"Dau 258 Teng Dau, Jingzho Nye, Jong Lei Nye 20"**
+In Celestial Writing: **"Dau 255 Teng Dau, Jingzho Nye, Jong Lei Nye 21"**
 
-**Shorthand:** **"20/258 Teng Dau"**
+**Shorthand:** **"21/255 Teng Dau"**
 
-This places the current moment in the Descending Phase—the period of retrenchment, institutional fatigue, and increased Hwenlei risk. The Golden Dragon year amplifies accumulation, which during a Descending phase means the empire is hoarding resources and spiritual credit rather than spending them. The Tanchei interpret this combination with considerable anxiety: the cosmic administration is approaching the end of its current cycle with its coffers full but its structures weakening. Whether this means a smooth transition to the 259th Generation or a catastrophic failure of the classification system depends entirely on how well the imperial administration manages the remaining seven years.
+This places the current moment in the Descending Phase—the period of retrenchment, institutional fatigue, and increased Hwenlei risk. The Golden Dragon year amplifies accumulation, which during a Descending phase means the empire is hoarding resources and spiritual credit rather than spending them. The Tanchei interpret this combination with considerable anxiety: the cosmic administration is approaching the end of its current cycle with its coffers full but its structures weakening. Whether this means a smooth transition to the 256th Generation or a catastrophic failure of the classification system depends entirely on how well the imperial administration manages the remaining six years.
 
 ## Holidays and Festivals
 

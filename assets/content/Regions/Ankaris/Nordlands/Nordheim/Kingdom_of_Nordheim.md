@@ -136,13 +136,13 @@ The standings run from [[lore-nidingrnk|niding]], the outlaw beyond the ting's p
 
 The crown has stayed in one clan since the acclamations: the [Knalthidrok]{.name data-type="affiliation/lineage"}, who keep the hall at Knalthstead and the royal howes on the slope below it. The ting chooses each king from among them, and a king's name rings the generations in its vowels as every Nordmal name does. The skalds recite the whole line at a sitting; these are the kings a newcomer hears of first.
 
-- [Svalthorv]{.name data-type="being/npc"}, about 270 to 287, the first king acclaimed, killed on the strand of Domsei at the first sitting ([[lore-nordfirstsit|The First Sitting on Domsei]]).
-- [Snilthorv]{.name data-type="being/npc"}, 287 to 318, his son, who took Domsei's keeping as his father's wergild and first convened the sittings.
-- [Thrildorv]{.name data-type="being/npc"}, about 455 to 481, who held the shore at [[place-skalfvatan|Skalfvatan]] when Malagna's host went through the ice ([[lore-nordkinwars|The Kin-Wars]]).
-- [Bruldmil]{.name data-type="being/npc"}, about 503 to 519, king of [[lore-threewinters|the Three Winters]], who swore the door-seat oath at the sitting of 518.
-- [Thraskmil]{.name data-type="being/npc"}, 519 to 549, who sent the hulls south ([[lore-southrnfleets|The Southern Fleets]]).
-- [Vruthorv]{.name data-type="being/npc"}, about 650 to 689, who sent three kingdoms' fleets to [[place-eilwith|Eilwìth]] ([[lore-stormveldtkn|The Taking of Stormveld]]).
-- [[being-hvrnrvknlthdrk|Hvarnorv Knalthidrok]], king since 689.
+- [Svalthorv]{.name data-type="being/npc"}, about 190 to 207, the first king acclaimed, killed on the strand of Domsei at the first sitting ([[lore-nordfirstsit|The First Sitting on Domsei]]).
+- [Snilthorv]{.name data-type="being/npc"}, 207 to 238, his son, who took Domsei's keeping as his father's wergild and first convened the sittings.
+- [Thrildorv]{.name data-type="being/npc"}, about 375 to 401, who held the shore at [[place-skalfvatan|Skalfvatan]] when Malagna's host went through the ice ([[lore-nordkinwars|The Kin-Wars]]).
+- [Bruldmil]{.name data-type="being/npc"}, about 423 to 439, king of [[lore-threewinters|the Three Winters]], who swore the door-seat oath at the sitting of 438.
+- [Thraskmil]{.name data-type="being/npc"}, 439 to 469, who sent the hulls south ([[lore-southrnfleets|The Southern Fleets]]).
+- [Vruthorv]{.name data-type="being/npc"}, about 570 to 609, who sent three kingdoms' fleets to [[place-eilwith|Eilwìth]] ([[lore-stormveldtkn|The Taking of Stormveld]]).
+- [[being-hvrnrvknlthdrk|Hvarnorv Knalthidrok]], king since 609.
 
 Hvarnorv is old. He has grown grandsons and has named neither, and the ting at Knalthstead will not be asked to choose between them while he lives. Each grandson has jarls who would sit behind him at the sixty-third sitting, and each knows which seats those are.
 
@@ -190,11 +190,11 @@ Through all of it the longship fleets sail, the court at Knalthstead names its n
 
 ## History {#history}
 
-Nordheim's crown comes from the acclamations of the generation around 260 to 290, when the district tings of the five old land-names each chose a king. Nordheim acclaimed first, about 270, and chose Svalthorv of the Knalthidrok ([[lore-nordfirstsit|The First Sitting on Domsei]]). At Somarmál of 287 Svalthorv landed on [[place-domsey|Domsei]] with the other four kings for the first common assembly and was killed in the afternoon's fighting on the strand. The survivors gave the island to Nordheim's keeping as the wergild nobody else could pay, and his son Snilthorv, who reigned from 287 to 318, convened the sittings from then on.
+Nordheim's crown comes from the acclamations of the generation around 180 to 210, when the district tings of the five old land-names each chose a king. Nordheim acclaimed first, about 190, and chose Svalthorv of the Knalthidrok ([[lore-nordfirstsit|The First Sitting on Domsei]]). At Somarmál of 207 Svalthorv landed on [[place-domsey|Domsei]] with the other four kings for the first common assembly and was killed in the afternoon's fighting on the strand. The survivors gave the island to Nordheim's keeping as the wergild nobody else could pay, and his son Snilthorv, who reigned from 207 to 238, convened the sittings from then on.
 
-From 420 to 471 Nordheim and [[affiliation-kingdomlgn|Malagna]] fought over the first place in the north. In 466 Thrildorv held the far shore of [[place-skalfvatan|Skalfvatan]] while Malagna's host went through the ice, and the peace brokered at [[place-asgarthul|Asgarthul]] in 471 left Nordheim the island and the first seat ([[lore-nordkinwars|The Kin-Wars]]). Three winters of failed thaw, 512 to 514, emptied the byres and sent the old of the poorest halls over the death-fell, and King Bruldmil swore the door-seat oath at the sitting of 518 ([[lore-threewinters|The Three Winters]]).
+From 340 to 391 Nordheim and [[affiliation-kingdomlgn|Malagna]] fought over the first place in the north. In 386 Thrildorv held the far shore of [[place-skalfvatan|Skalfvatan]] while Malagna's host went through the ice, and the peace brokered at [[place-asgarthul|Asgarthul]] in 391 left Nordheim the island and the first seat ([[lore-nordkinwars|The Kin-Wars]]). Three winters of failed thaw, 432 to 434, emptied the byres and sent the old of the poorest halls over the death-fell, and King Bruldmil swore the door-seat oath at the sitting of 438 ([[lore-threewinters|The Three Winters]]).
 
-From 519 King Thraskmil sent the fleets south every summer for eleven years, and the southern silver they brought home filled the royal howes ([[lore-southrnfleets|The Southern Fleets]]). About 560 the captains of the free companies signed the Compact at Hringstead ([[lore-compactsignd|The Signing of the Compact]]). In 660 King Vruthorv sent the fleets of Nordheim, Norgaad and Vithgard to the north of Eilwìth and took the plain of Stormveld ([[lore-stormveldtkn|The Taking of Stormveld]]). In 708 settlers from halls with more sons than land planted their hall-posts at Hrindstead ([[lore-nalthmrktkng|The Nalthmark Land-Taking]]). Hvarnorv has held the crown since 689. [[lore-nrdhmhstry|Histories and Legends of Nordheim]] keeps the tellings that no sitting has settled.
+From 439 King Thraskmil sent the fleets south every summer for eleven years, and the southern silver they brought home filled the royal howes ([[lore-southrnfleets|The Southern Fleets]]). About 480 the captains of the free companies signed the Compact at Hringstead ([[lore-compactsignd|The Signing of the Compact]]). In 580 King Vruthorv sent the fleets of Nordheim, Norgaad and Vithgard to the north of Eilwìth and took the plain of Stormveld ([[lore-stormveldtkn|The Taking of Stormveld]]). In 628 settlers from halls with more sons than land planted their hall-posts at Hrindstead ([[lore-nalthmrktkng|The Nalthmark Land-Taking]]). Hvarnorv has held the crown since 609. [[lore-nrdhmhstry|Histories and Legends of Nordheim]] keeps the tellings that no sitting has settled.
 
 ## See Also
 

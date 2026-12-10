@@ -29,9 +29,9 @@ The killing that began the [[place-malstead|Málstead]] wergild happened in a Gn
 
 ## History {#history}
 
-Gnarthborg's yards build the hulls of Malagna's western trade, and the town is the kingdom's seat. In 466 King Gnirthorv led the host from the Malagnan shore across [[place-skalfvatan|Skalfvatan]] and did not return, and the crown passed to the line that names itself from Hlurthann I, who reigned from about 480 to 523 and turned the kingdom to the western trade ([[lore-nordkinwars|The Kin-Wars]]). From 519 its yards built the hulls of the fleets that went south for eleven years, and the yards grew rich on the work ([[lore-southrnfleets|The Southern Fleets]]).
+Gnarthborg's yards build the hulls of Malagna's western trade, and the town is the kingdom's seat. In 386 King Gnirthorv led the host from the Malagnan shore across [[place-skalfvatan|Skalfvatan]] and did not return, and the crown passed to the line that names itself from Hlurthann I, who reigned from about 400 to 443 and turned the kingdom to the western trade ([[lore-nordkinwars|The Kin-Wars]]). From 439 its yards built the hulls of the fleets that went south for eleven years, and the yards grew rich on the work ([[lore-southrnfleets|The Southern Fleets]]).
 
-About 645 a Hrafanvar shipwright killed a Grimvar boy in a Gnarthborg shipyard, and the quarrel that began there split the kingdom's two great clans ([[lore-mlgnahstry|Histories and Legends of Malagna]]).
+About 565 a Hrafanvar shipwright killed a Grimvar boy in a Gnarthborg shipyard, and the quarrel that began there split the kingdom's two great clans ([[lore-mlgnahstry|Histories and Legends of Malagna]]).
 
 ## The Present {#present}
 

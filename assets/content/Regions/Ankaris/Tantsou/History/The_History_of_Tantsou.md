@@ -34,7 +34,7 @@ The island province east of the strait broke away in a bloody war, led by the im
 
 ## The Wall and the West
 
-No serious threat has ever reached the empire from the west. On land the empire ends at [[place-tantsouwall|the Palewall]], and nobody passes its gates in either direction without papers and approvals. About 548 AF the third great union of the steppe killed every soul in the fair-town of [[place-qimod|Qiimod]], Tantsou silk-brokers among them, and overran the eastern fringe of [[place-velanthrgn|Velanthia]]; it never came near enough to Tantsou to threaten it ([[lore-thrdorqwnq|The Third Orghunoq]]). The empire's worst enemies have come from within, in succession crises, caste revolts and conspiracies of the [[lore-wanduo|Wandwo]], and from Jenchai in the east.
+No serious threat has ever reached the empire from the west. On land the empire ends at [[place-tantsouwall|the Palewall]], and nobody passes its gates in either direction without papers and approvals. About 468 AF the third great union of the steppe killed every soul in the fair-town of [[place-qimod|Qiimod]], Tantsou silk-brokers among them, and overran the eastern fringe of [[place-velanthrgn|Velanthia]]; it never came near enough to Tantsou to threaten it ([[lore-thrdorqwnq|The Third Orghunoq]]). The empire's worst enemies have come from within, in succession crises, caste revolts and conspiracies of the [[lore-wanduo|Wandwo]], and from Jenchai in the east.
 
 **What it left.** An empire that treats the west as a buffer and a rumor, and looks for danger inside its own wall.
 

@@ -35,7 +35,7 @@ A smith of Vrathavan is the center of one of the kingdom's grimmer tales, of a g
 
 ## History {#history}
 
-Vrathavan is the northern harbor and garrison of Norgaad. In 660, with much of the fleet away at Stormveld, a smith of the town made a guard of iron plates and human bones and a rune-worker cut a working into its chest; the guard stood the winter, killed its maker and walked into the fjord ([[lore-stormveldtkn|The Taking of Stormveld]], [[lore-nrgadhstry|Histories and Legends of Norgaad]]). The tale is disputed, and the fjord keeps a reach the nets avoid.
+Vrathavan is the northern harbor and garrison of Norgaad. In 580, with much of the fleet away at Stormveld, a smith of the town made a guard of iron plates and human bones and a rune-worker cut a working into its chest; the guard stood the winter, killed its maker and walked into the fjord ([[lore-stormveldtkn|The Taking of Stormveld]], [[lore-nrgadhstry|Histories and Legends of Norgaad]]). The tale is disputed, and the fjord keeps a reach the nets avoid.
 
 ## The Present {#present}
 

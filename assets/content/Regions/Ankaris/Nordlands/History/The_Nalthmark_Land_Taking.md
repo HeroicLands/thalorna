@@ -3,7 +3,7 @@ shortcode: nalthmrktkng
 name: {full: The Nalthmark Land-Taking, en: [The Taking of Hrindstead]}
 type: lore
 subType: history
-description: "In 708 AF Nordheim settlers carried their old hall-posts down the Nalthmark road and planted them at Hrindstead, in an oak grove the Varokh Eichthúl clan holds sacred; they walked the bounds with fire, the Eichthúl burned the first stockade, and the settlers raised a second on the same posts, where it stands."
+description: "In 628 AF Nordheim settlers carried their old hall-posts down the Nalthmark road and planted them at Hrindstead, in an oak grove the Varokh Eichthúl clan holds sacred; they walked the bounds with fire, the Eichthúl burned the first stockade, and the settlers raised a second on the same posts, where it stands."
 tags: [history, nordlands]
 data:
   culture: nordheimnclt
@@ -49,7 +49,7 @@ The last fenced farm on the [[place-nalthmark|Nalthmark]] road is a day from the
 
 ## The Posts
 
-In 708 a company of Nordheim settlers, younger sons and landless households from halls in the interior that had more people than odel, took down the hall-posts of the halls they were leaving and carried them south down the Nalthmark road, past the last farms of [[place-nordheim|Nordheim]] and into the oak country at the forest's edge. A hall-post carried from an old hall to a new one carries the old hall's luck with it, and a settler who plants it has not left home so much as moved it. They planted their posts in a grove of old oaks a day beyond the last fence, and walked the bounds of the ground with fire, as the faith teaches: the land inside the fire is claimed, and in that teaching the gods have seen it claimed. The settlers named the place for what they had done, _hrind-_, a thing set down that will not be moved.
+In 628 a company of Nordheim settlers, younger sons and landless households from halls in the interior that had more people than odel, took down the hall-posts of the halls they were leaving and carried them south down the Nalthmark road, past the last farms of [[place-nordheim|Nordheim]] and into the oak country at the forest's edge. A hall-post carried from an old hall to a new one carries the old hall's luck with it, and a settler who plants it has not left home so much as moved it. They planted their posts in a grove of old oaks a day beyond the last fence, and walked the bounds of the ground with fire, as the faith teaches: the land inside the fire is claimed, and in that teaching the gods have seen it claimed. The settlers named the place for what they had done, _hrind-_, a thing set down that will not be moved.
 
 The grove was not empty ground. It belonged, in the only sense the forest knows, to the [Eichthúl]{.name data-type="affiliation/lineage"}, a [[lore-varokhiclt|Varokh clan]], because a Varokh clan's grove holds its shared identity, its oldest trees house its spirits, and no one takes from a protected grove without the shaman's consent. The Eichthúl burned the first stockade. The settlers raised a second on the same posts, which is the Hrindstead a traveler sees today: new timber on old posts, inside a ring of oaks older than either people's claim to them.
 
@@ -59,9 +59,9 @@ The account of the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]] is the settler
 
 ## The Eichthúl Account
 
-The Eichthúl tell it as a theft and a desecration in one. The grove at Hrindstead is the Varokh kindred's own: its oldest oaks house the kindred's spirits, its ground holds the kindred's dead, and the Eichthúl kept it with the Shaman's leave for longer than their _eldskorn_ (ancestor tally) remembers names. In 708 strangers planted posts in it and walked fire around it, which in the forest is how a man shows he means to burn something.
+The Eichthúl tell it as a theft and a desecration in one. The grove at Hrindstead is the Varokh kindred's own: its oldest oaks house the kindred's spirits, its ground holds the kindred's dead, and the Eichthúl kept it with the Shaman's leave for longer than their _eldskorn_ (ancestor tally) remembers names. In 628 strangers planted posts in it and walked fire around it, which in the forest is how a man shows he means to burn something.
 
-[Mahnulf ira Eichthúl wur Eichreth]{.name data-type="being/npc"}, War Chief of the kindred's village, burned the first stockade within the month. The settlers raised the second on the same posts, and Mahnulf has not yet been given the muster he would need to burn it, because the danger is the Eichthúl's and the neighboring villages' elders have not agreed it is theirs. [Erthilda ira Eichthúl wur Eichreth]{.name data-type="being/npc"}, the kindred's Shaman, keeps the count of the Eichthúl dead who lie under the settlers' floors. She will not cross the settlers' bounds to call them home while the posts stand, and she has not called them since 708, so every winter the count is recited at [Weskskald]{.name data-type="lore/gathering"} with nothing after it. That is the grievance the Eichthúl state first, before the trees and before the ground.
+[Mahnulf ira Eichthúl wur Eichreth]{.name data-type="being/npc"}, War Chief of the kindred's village, burned the first stockade within the month. The settlers raised the second on the same posts, and Mahnulf has not yet been given the muster he would need to burn it, because the danger is the Eichthúl's and the neighboring villages' elders have not agreed it is theirs. [Erthilda ira Eichthúl wur Eichreth]{.name data-type="being/npc"}, the kindred's Shaman, keeps the count of the Eichthúl dead who lie under the settlers' floors. She will not cross the settlers' bounds to call them home while the posts stand, and she has not called them since 628, so every winter the count is recited at [Weskskald]{.name data-type="lore/gathering"} with nothing after it. That is the grievance the Eichthúl state first, before the trees and before the ground.
 
 ## What It Left {#what-it-left}
 

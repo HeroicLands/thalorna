@@ -127,12 +127,12 @@ Law reaches the farms through [[place-malstead|Málstead]]. When Gnarthborg's ow
 
 ## The Royal Line
 
-Malagna's kings come from the [Hlurthidrok]{.name data-type="affiliation/lineage"}, who reckon their line from [Hlurthann I]{.name data-type="being/npc"} and not from the king before him. That king, [Gnirthorv]{.name data-type="being/npc"}, took the host across the frozen border lake of [[place-skalfvatan|Skalfvatan]] in 466 and went through the ice with eleven hundred men, and his arm-ring is still under it ([[lore-nordkinwars|The Kin-Wars]]).
+Malagna's kings come from the [Hlurthidrok]{.name data-type="affiliation/lineage"}, who reckon their line from [Hlurthann I]{.name data-type="being/npc"} and not from the king before him. That king, [Gnirthorv]{.name data-type="being/npc"}, took the host across the frozen border lake of [[place-skalfvatan|Skalfvatan]] in 386 and went through the ice with eleven hundred men, and his arm-ring is still under it ([[lore-nordkinwars|The Kin-Wars]]).
 
-- **Hlurthann I**, about 480 to 523, turned the kingdom to the western trade after Skalfvatan and built the hulls of [[lore-southrnfleets|the Southern Fleets]] in Gnarthborg's yards.
-- [Hlurthann II]{.name data-type="being/npc"}, about 600 to 632, married the crown's daughters into the island families of [[affiliation-calypsa|Kalipsa]].
-- [Gnaldrorv]{.name data-type="being/npc"}, about 632 to 662, would not choose between the [[affiliation-grimvar|Grimvar]] and the [[affiliation-hrafanvar|Hrafanvar]] when the Málstead wergild split them.
-- [[being-knghlrthni|Hlurthann III]], acclaimed about 686, the present king.
+- **Hlurthann I**, about 400 to 443, turned the kingdom to the western trade after Skalfvatan and built the hulls of [[lore-southrnfleets|the Southern Fleets]] in Gnarthborg's yards.
+- [Hlurthann II]{.name data-type="being/npc"}, about 520 to 552, married the crown's daughters into the island families of [[affiliation-calypsa|Kalipsa]].
+- [Gnaldrorv]{.name data-type="being/npc"}, about 552 to 582, would not choose between the [[affiliation-grimvar|Grimvar]] and the [[affiliation-hrafanvar|Hrafanvar]] when the Málstead wergild split them.
+- [[being-knghlrthni|Hlurthann III]], acclaimed about 606, the present king.
 
 Hlurthann III is aging and has no acclaimed heir. The ting will choose among the Hlurthidrok when he dies, and the Grimvar and the Hrafanvar each mean to be the clan whose candidate it chooses.
 
@@ -162,9 +162,9 @@ Meanwhile the ships go west. The yards at [[place-gnarthborg|Gnarthborg]] work f
 
 ## History {#history}
 
-Malagna acclaimed its first king in the generation of the acclamations, around 260 to 290, and its king sat on [[place-domsey|Domsei]] in 287 ([[lore-nordfirstsit|The First Sitting on Domsei]]). From 420 to 471 the kingdom fought Nordheim for the first place in the north, and in 466 King Gnirthorv took his host across the frozen lake of [[place-skalfvatan|Skalfvatan]] and went through the ice with about eleven hundred men. His younger son's line, the Hlurthidrok, takes its name from Hlurthann I, who reigned from about 480 to 523 and turned the kingdom to the western trade ([[lore-nordkinwars|The Kin-Wars]]).
+Malagna acclaimed its first king in the generation of the acclamations, around 180 to 210, and its king sat on [[place-domsey|Domsei]] in 207 ([[lore-nordfirstsit|The First Sitting on Domsei]]). From 340 to 391 the kingdom fought Nordheim for the first place in the north, and in 386 King Gnirthorv took his host across the frozen lake of [[place-skalfvatan|Skalfvatan]] and went through the ice with about eleven hundred men. His younger son's line, the Hlurthidrok, takes its name from Hlurthann I, who reigned from about 400 to 443 and turned the kingdom to the western trade ([[lore-nordkinwars|The Kin-Wars]]).
 
-From 519 the yards at [[place-gnarthborg|Gnarthborg]] built the hulls of the fleets that went south for eleven years ([[lore-southrnfleets|The Southern Fleets]]). About 645, in the reign of Gnaldrorv, a Hrafanvar shipwright killed a Grimvar boy in a Gnarthborg yard, and the quarrel that followed split the kingdom's two great clans ([[lore-mlgnahstry|Histories and Legends of Malagna]]). Hlurthann III has held the crown since about 686.
+From 439 the yards at [[place-gnarthborg|Gnarthborg]] built the hulls of the fleets that went south for eleven years ([[lore-southrnfleets|The Southern Fleets]]). About 565, in the reign of Gnaldrorv, a Hrafanvar shipwright killed a Grimvar boy in a Gnarthborg yard, and the quarrel that followed split the kingdom's two great clans ([[lore-mlgnahstry|Histories and Legends of Malagna]]). Hlurthann III has held the crown since about 606.
 
 ## See Also
 

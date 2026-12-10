@@ -33,7 +33,7 @@ The town's quays and fields draw others. [[being-flrnyndstrmrt|Flirninda Stormr√
 
 ## History {#history}
 
-The first royal hall of the north was raised at Knalthstead when Nordheim acclaimed Svalthorv of the Knalthidrok about 270, and the clan has kept the hall and the royal howes on the slope below it ever since ([[lore-nordfirstsit|The First Sitting on Domsei]]). Svalthorv's son Snilthorv took [[place-domsey|Domsei]] into keeping at the sitting of 287 and convened the sittings from this hall. In the years from 519 to 529 the southern fleets sent home the silver that went into a royal howe by the king's road ([[lore-southrnfleets|The Southern Fleets]]). [[lore-nrdhmhstry|Histories and Legends of Nordheim]] keeps the later tellings.
+The first royal hall of the north was raised at Knalthstead when Nordheim acclaimed Svalthorv of the Knalthidrok about 190, and the clan has kept the hall and the royal howes on the slope below it ever since ([[lore-nordfirstsit|The First Sitting on Domsei]]). Svalthorv's son Snilthorv took [[place-domsey|Domsei]] into keeping at the sitting of 207 and convened the sittings from this hall. In the years from 439 to 449 the southern fleets sent home the silver that went into a royal howe by the king's road ([[lore-southrnfleets|The Southern Fleets]]). [[lore-nrdhmhstry|Histories and Legends of Nordheim]] keeps the later tellings.
 
 ## Politics {#present}
 

@@ -122,12 +122,12 @@ Law is kept in more than one place. The kingdom's own ting sits at [[place-logst
 
 ## The Royal Line
 
-Vithgard's kings come from the [Thalmidrok]{.name data-type="affiliation/lineage"} at Thrunborg. [Tvarnthann]{.name data-type="being/npc"} reigned from about 668 to 694, through the failed whaling winter that ended in the burning at [[place-askholm|Askholm]], and died in the winter dark without an heir the ting had acclaimed. His two sons by two wives fought seven summers for the crown, and in 701 a Sworn Hand brought them to Logstead to swear the truce the kingdom lives under ([[lore-vthgrdsccwrs|The Vithgard Succession Wars]]).
+Vithgard's kings come from the [Thalmidrok]{.name data-type="affiliation/lineage"} at Thrunborg. [Tvarnthann]{.name data-type="being/npc"} reigned from about 588 to 614, through the failed whaling winter that ended in the burning at [[place-askholm|Askholm]], and died in the winter dark without an heir the ting had acclaimed. His two sons by two wives fought seven summers for the crown, and in 621 a Sworn Hand brought them to Logstead to swear the truce the kingdom lives under ([[lore-vthgrdsccwrs|The Vithgard Succession Wars]]).
 
 - [[being-snrvmlthlmdrk|Snirvmil Thalmidrok]], the elder, is king at Thrunborg, acclaimed by the kingdom's ting after the truce.
 - [[being-glrvrvthlmdrk|Glirvorv Thalmidrok]], his half-brother, holds the Hrandstead district as its jarl for his life, with his own ting under him and no voice in the succession.
 
-The truce says nothing of what becomes of Hrandstead when Glirvorv dies, and both brothers' halls have been counting the years since 701.
+The truce says nothing of what becomes of Hrandstead when Glirvorv dies, and both brothers' halls have been counting the years since 621.
 
 ## Whalers, Sealers and Craftsmen
 
@@ -161,9 +161,9 @@ The coast works to the hunt's calendar. Whalers and sealers bring in the oil, bo
 
 ## History {#history}
 
-Vithgard was the last of the five land-names to acclaim a king, within the generation of the acclamations around 260 to 290, and its king sat on [[place-domsey|Domsei]] in 287 ([[lore-nordfirstsit|The First Sitting on Domsei]]). In the winter of 512 to 514 the old of the poorest halls went over the death-fell above [[place-marvstead|Marvstead]] ([[lore-threewinters|The Three Winters]]). About 630 a sickness killed every household but one child in [[place-isdal|Isdal]], and the Hrandstead ting has held the empty farms for the dead since. In 660 Vithgard's fleet sailed to Stormveld with Nordheim's and Norgaad's ([[lore-stormveldtkn|The Taking of Stormveld]]).
+Vithgard was the last of the five land-names to acclaim a king, within the generation of the acclamations around 180 to 210, and its king sat on [[place-domsey|Domsei]] in 207 ([[lore-nordfirstsit|The First Sitting on Domsei]]). In the winter of 432 to 434 the old of the poorest halls went over the death-fell above [[place-marvstead|Marvstead]] ([[lore-threewinters|The Three Winters]]). About 550 a sickness killed every household but one child in [[place-isdal|Isdal]], and the Hrandstead ting has held the empty farms for the dead since. In 580 Vithgard's fleet sailed to Stormveld with Nordheim's and Norgaad's ([[lore-stormveldtkn|The Taking of Stormveld]]).
 
-In 679, after a winter of failed whaling, the ting at [[place-dvarnvik|Dvarnvík]] burned eleven people on [[place-askholm|Askholm]] for working the winds, and a Sworn Hand ruled that foretelling alone is no working against a named person. King Tvarnthann died in the winter dark of 694 with no heir acclaimed, and his sons fought seven summers until a Sworn Hand brought them to [[place-logstead|Logstead]] in 701 to swear the truce the kingdom lives under ([[lore-vthgrdsccwrs|The Vithgard Succession Wars]]). [[lore-vthgdhstry|Histories and Legends of Vithgard]] keeps the rest.
+In 599, after a winter of failed whaling, the ting at [[place-dvarnvik|Dvarnvík]] burned eleven people on [[place-askholm|Askholm]] for working the winds, and a Sworn Hand ruled that foretelling alone is no working against a named person. King Tvarnthann died in the winter dark of 614 with no heir acclaimed, and his sons fought seven summers until a Sworn Hand brought them to [[place-logstead|Logstead]] in 621 to swear the truce the kingdom lives under ([[lore-vthgrdsccwrs|The Vithgard Succession Wars]]). [[lore-vthgdhstry|Histories and Legends of Vithgard]] keeps the rest.
 
 ## See Also
 

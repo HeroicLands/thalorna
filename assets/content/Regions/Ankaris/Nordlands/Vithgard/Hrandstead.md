@@ -45,9 +45,9 @@ Known for
 
 ## History {#history}
 
-Hrandstead is the one province of Vithgard with a ting of its own, held under the [Bjarnaett]{.name data-type="affiliation/lineage"} jarls. About 630 a sickness went up [[place-isdal|Isdal]] in the winter dark and killed every household but one child, and the Hrandstead ting has held the empty farms for the dead since, on a Sworn Hand's word, until their last owner is laid ([[lore-vthgdhstry|Histories and Legends of Vithgard]]).
+Hrandstead is the one province of Vithgard with a ting of its own, held under the [Bjarnaett]{.name data-type="affiliation/lineage"} jarls. About 550 a sickness went up [[place-isdal|Isdal]] in the winter dark and killed every household but one child, and the Hrandstead ting has held the empty farms for the dead since, on a Sworn Hand's word, until their last owner is laid ([[lore-vthgdhstry|Histories and Legends of Vithgard]]).
 
-When King Tvarnthann died in 694 the ting acclaimed Glirvorv, whom the Bjarnaett jarls had fostered, in the dark before the roads opened, and the province fought seven summers for him against his elder brother Snirvmil at [[place-thrunborg|Thrunborg]]. In 701 the truce sworn at [[place-logstead|Logstead]] left Glirvorv the district as its jarl for his life, with his own ting and no voice in the succession ([[lore-vthgrdsccwrs|The Vithgard Succession Wars]]).
+When King Tvarnthann died in 614 the ting acclaimed Glirvorv, whom the Bjarnaett jarls had fostered, in the dark before the roads opened, and the province fought seven summers for him against his elder brother Snirvmil at [[place-thrunborg|Thrunborg]]. In 621 the truce sworn at [[place-logstead|Logstead]] left Glirvorv the district as its jarl for his life, with his own ting and no voice in the succession ([[lore-vthgrdsccwrs|The Vithgard Succession Wars]]).
 
 ## The Present {#present}
 

@@ -3,7 +3,7 @@ shortcode: nordkinwars
 name: {full: The Kin-Wars, en: [The Ice at Skalfvatan, The Peace of Asgarthul]}
 type: lore
 subType: history
-description: "From 420 to 471 AF Nordheim and Malagna fought for the first place in the north, by raid, by marriage and twice by host; the war ended under the ice of Skalfvatan in 466, where Malagna's king and eleven hundred men went through, and at Asgarthul in 471, where Norgaad's king made the peace that founded the Great Moot."
+description: "From 340 to 391 AF Nordheim and Malagna fought for the first place in the north, by raid, by marriage and twice by host; the war ended under the ice of Skalfvatan in 386, where Malagna's king and eleven hundred men went through, and at Asgarthul in 391, where Norgaad's king made the peace that founded the Great Moot."
 tags: [history, nordlands]
 data:
   culture: nordheimnclt
@@ -87,17 +87,17 @@ data:
         - the terms on the peace-stave's uncut face, which the parties never agreed and the Moot has never ruled on
 ---
 
-The ice-fishers of [[place-skalfvatan|Skalfvatan]] teach their children one sound before any other: a boom under the ice in a marching beat, in the last weeks of winter, that means get off the lake and do not look back. The beat is the Malagnan host of 466 still crossing, and **the Kin-Wars** are why it is down there.
+The ice-fishers of [[place-skalfvatan|Skalfvatan]] teach their children one sound before any other: a boom under the ice in a marching beat, in the last weeks of winter, that means get off the lake and do not look back. The beat is the Malagnan host of 386 still crossing, and **the Kin-Wars** are why it is down there.
 
 ## A Crown with Two Claimants
 
-The first four kings of [[affiliation-kngdmnrdhm|Nordheim]] passed the arm-ring from father to son with the ting's consent and nobody's objection. The fifth died in 420 with a son and a sister's son, and the sister had married into the royal hall of the [[affiliation-kingdomlgn|Kingdom of Malagna]] at [[place-gnarthborg|Gnarthborg]]. Malagna's king pressed his nephew's claim as the better one, and pressed it with hirvs, because a claim heard only at a sitting is a claim the island's keeper judges. Nordheim says the claim was never a claim, only an excuse. Malagna says Nordheim's ting had already decided and the hearing would have been theater. The [[affiliation-skaldscrcl|Skalds' Circle]] keeps both and recites neither.
+The first four kings of [[affiliation-kngdmnrdhm|Nordheim]] passed the arm-ring from father to son with the ting's consent and nobody's objection. The fifth died in 340 with a son and a sister's son, and the sister had married into the royal hall of the [[affiliation-kingdomlgn|Kingdom of Malagna]] at [[place-gnarthborg|Gnarthborg]]. Malagna's king pressed his nephew's claim as the better one, and pressed it with hirvs, because a claim heard only at a sitting is a claim the island's keeper judges. Nordheim says the claim was never a claim, only an excuse. Malagna says Nordheim's ting had already decided and the hearing would have been theater. The [[affiliation-skaldscrcl|Skalds' Circle]] keeps both and recites neither.
 
 Two generations fought over it the way kingdoms with fleets and short summers fight: a raid on a hall in [[lore-midsumar|Midsomar]], a marriage in the winter to bind what the raid had taken, another raid when the marriage failed to. The border between the two kingdoms is lined with howes from these years, and each crown claims some of the other's dead as its own. Twice the quarrel became a host.
 
 ## The Ice at Skalfvatan
 
-The second time was 466. King [Gnirthorv]{.name data-type="being/npc"} of Malagna brought his host to the border in the last weeks of winter, when the lake that lies along the line was still frozen, and meant to cross it and take King [Thrildorv]{.name data-type="being/npc"}'s host from behind before the thaw opened the roads. His pilots told him the ice was shuddering, the sound the [[skill-nordmalng|Nordmál language]] has a word for, _skalf_, the shudder in ice before it gives; the lake is named for it. He crossed anyway, because Thrildorv was on the far shore with fewer men and the thaw would bring more.
+The second time was 386. King [Gnirthorv]{.name data-type="being/npc"} of Malagna brought his host to the border in the last weeks of winter, when the lake that lies along the line was still frozen, and meant to cross it and take King [Thrildorv]{.name data-type="being/npc"}'s host from behind before the thaw opened the roads. His pilots told him the ice was shuddering, the sound the [[skill-nordmalng|Nordmál language]] has a word for, _skalf_, the shudder in ice before it gives; the lake is named for it. He crossed anyway, because Thrildorv was on the far shore with fewer men and the thaw would bring more.
 
 Thrildorv held the shore. The Malagnan center, the king's own hirv and the heaviest-armed men in the host, was in the middle of the lake when the ice went. About eleven hundred men and the king went through in the time it takes to tell it, and the men on the Nordheim side watched them go. Nordheim lit pyres for its own dead with full honors. It offered, the Nordheim skalds say, to light them for Malagna's, and was refused; the Malagnan skalds say the offer was never made. The drowned stayed under the ice, unburned and without grave-ale, and the lake has been a _vrellvoll_ since: a recurrence, the marching beat under the ice and ranks of light passing under it toward the Nordheim shore.
 

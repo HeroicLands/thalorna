@@ -3,7 +3,7 @@ shortcode: stormveldtkn
 name: {full: The Taking of Stormveld, en: [The Stormveld Year]}
 type: lore
 subType: history
-description: "In 660 AF King Vruthorv of Nordheim sent the fleets of Nordheim, Norgaad and Vithgard over open sea to the north of Eilwìth, where Nordmen traders had long kept landings, and took the Vardain plain in one season; its people were enslaved, the Vardain's old friendship with the Khazari of Vorgald was destroyed, and the Jarldom of Stormveld has held the plain since."
+description: "In 580 AF King Vruthorv of Nordheim sent the fleets of Nordheim, Norgaad and Vithgard over open sea to the north of Eilwìth, where Nordmen traders had long kept landings, and took the Vardain plain in one season; its people were enslaved, the Vardain's old friendship with the Khazari of Vorgald was destroyed, and the Jarldom of Stormveld has held the plain since."
 tags: [history, nordlands]
 data:
   culture: nordheimnclt
@@ -84,7 +84,7 @@ data:
         - how many Nordmen died in the taking, which the skalds put low and the Vardain put lower still
 ---
 
-"The [[place-nrdlndsrgn|Nordlands Region]] is where my grandfather's boat came from," a [[place-stormveil|Stormveil]] harbor pilot says, "and the plain is where I was born, and I have never been asked which one is home." The grandfather's boat came over in 660, with **the Taking of Stormveld**, and [[lore-vardain|the Vardain]] who work the pilot's family fields were free farmers on that plain the summer before it.
+"The [[place-nrdlndsrgn|Nordlands Region]] is where my grandfather's boat came from," a [[place-stormveil|Stormveil]] harbor pilot says, "and the plain is where I was born, and I have never been asked which one is home." The grandfather's boat came over in 580, with **the Taking of Stormveld**, and [[lore-vardain|the Vardain]] who work the pilot's family fields were free farmers on that plain the summer before it.
 
 ## The Landings Before the Taking
 
@@ -92,7 +92,7 @@ Nordmen had traded on [[place-eilwith|Eilwìth]]'s northern coast for generation
 
 ## One Season
 
-King [Vruthorv]{.name data-type="being/npc"} of [[affiliation-kngdmnrdhm|Nordheim]], of the [Knalthidrok]{.name data-type="affiliation/lineage"}, had a reason every king of the north had always had: a land that could not feed its people, and a fleet. What he had that his forebears had not was the landings, and the knowledge the trading crews brought home of a plain with no host behind it. In the summer of 660 he sent the fleets of Nordheim, the [[affiliation-kingdmnrgd|Kingdom of Norgaad]] and the [[affiliation-kngdmvthgrd|Kingdom of Vithgard]] over open water, some three hundred miles of it, to the northern plain of Eilwìth. The plain was taken in one season. Its people were not driven out; they were enslaved where they stood, and the arrangement hardened within a generation into the ordinary structure of the country. About a hundred and twenty thousand Vardain work the [[place-stormplain|Stormplein]] today as the thralls of some thirty thousand Nordmen, and the jarls who took it hold it as the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]], under a High Jarl they elect among themselves, the only realm of the Nordmen that is not a kingdom.
+King [Vruthorv]{.name data-type="being/npc"} of [[affiliation-kngdmnrdhm|Nordheim]], of the [Knalthidrok]{.name data-type="affiliation/lineage"}, had a reason every king of the north had always had: a land that could not feed its people, and a fleet. What he had that his forebears had not was the landings, and the knowledge the trading crews brought home of a plain with no host behind it. In the summer of 580 he sent the fleets of Nordheim, the [[affiliation-kingdmnrgd|Kingdom of Norgaad]] and the [[affiliation-kngdmvthgrd|Kingdom of Vithgard]] over open water, some three hundred miles of it, to the northern plain of Eilwìth. The plain was taken in one season. Its people were not driven out; they were enslaved where they stood, and the arrangement hardened within a generation into the ordinary structure of the country. About a hundred and twenty thousand Vardain work the [[place-stormplain|Stormplein]] today as the thralls of some thirty thousand Nordmen, and the jarls who took it hold it as the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]], under a High Jarl they elect among themselves, the only realm of the Nordmen that is not a kingdom.
 
 The Khazari did not come down to the plain. What is free of Vardanriich lives in the high valleys of [[place-ironfells|the Aiòrnfells]] under their protection, some nine thousand people, and the hold's friendship with the lowland Vardain, the only one of its kind, was destroyed with the people who had kept it. The Vardain keep the count of their own enslaved, and the thralls have risen twice.
 

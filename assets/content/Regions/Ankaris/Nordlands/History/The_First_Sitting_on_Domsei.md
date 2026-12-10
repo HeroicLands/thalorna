@@ -3,7 +3,7 @@ shortcode: nordfirstsit
 name: {full: The First Sitting on Domsei, en: [The Slaughter on Domsei, The Acclamations]}
 type: lore
 subType: history
-description: "Between 260 and 285 AF five district tings acclaimed kings over the five old land-names of the north; in 287 the five kings met for the first time on Domsei, and the meeting ended in an afternoon's killing on the strand that made the island a blood-field, the ting-peace a law, and Nordheim its keeper."
+description: "Between 180 and 205 AF five district tings acclaimed kings over the five old land-names of the north; in 207 the five kings met for the first time on Domsei, and the meeting ended in an afternoon's killing on the strand that made the island a blood-field, the ting-peace a law, and Nordheim its keeper."
 tags: [history, nordlands]
 data:
   culture: nordheimnclt
@@ -16,7 +16,7 @@ data:
       depth: region
       sources: [place-hringstead, skill-nordmalng, place-ankrscntnnt, place-vrystwald]
       summary: >-
-        Within one generation the district tings of the five old land-names of the north each acclaim a king: Nordheim first, about 270, under Svalthorv of the Knalthidrok, and Vithgard last. The hall-lords combine against the Vilérian forts in southern Vristwald and for the southern silver trade, and keep the arm-ring in the ting's hand.
+        Within one generation the district tings of the five old land-names of the north each acclaim a king: Nordheim first, about 190, under Svalthorv of the Knalthidrok, and Vithgard last. The hall-lords combine against the Vilérian forts in southern Vristwald and for the southern silver trade, and keep the arm-ring in the ting's hand.
       standing: reconstructed
       names: [{name: the Acclamations, by: affiliation-skaldscrcl}]
       where:
@@ -36,7 +36,7 @@ data:
       stated: {calendar: domseycount, text: "1 FC"}
       sources: [place-domsey, affiliation-kngdmnrdhm, lore-nordheimnclt, lore-bloodfield]
       summary: >-
-        At Somarmál of 287 the five kings land on Domsei with their hirvs for the first common assembly, and a quarrel over who sits nearest the law-rock becomes a killing on the strand that lasts an afternoon. Nine jarls and about three hundred hirvmen die, King Svalthorv of Nordheim among them. The survivors swear the ting-peace, leave their swords in the boats, cut the twenty-seven seats and give the island to Nordheim's keeping as the wergild nobody else could pay. No grave-ale is drunk for the dead of 287, and the island is a blood-field.
+        At Somarmál of 207 the five kings land on Domsei with their hirvs for the first common assembly, and a quarrel over who sits nearest the law-rock becomes a killing on the strand that lasts an afternoon. Nine jarls and about three hundred hirvmen die, King Svalthorv of Nordheim among them. The survivors swear the ting-peace, leave their swords in the boats, cut the twenty-seven seats and give the island to Nordheim's keeping as the wergild nobody else could pay. No grave-ale is drunk for the dead of 207, and the island is a blood-field.
       standing: attested
       names:
         - {name: the Slaughter on Domsei, by: affiliation-skaldscrcl}
@@ -78,13 +78,13 @@ data:
 
 ## Five Crowns in One Generation
 
-For as long as the halls remember, the fjords had hall-lords and no kings. A district's ting kept its own peace, a gudi witnessed its oaths, and the [[affiliation-skaldscrcl|Skalds' Circle]], sworn at [[place-hringstead|Hringstead]] about a hundred and ten years after the Founding, carried a judgment from one fjord to the next in a skald's memory. What changed, between about 260 and 285 AF, was the south. Vilérian posts stood along the road into southern [[place-vrystwald|Vristwald]], a few weeks' march from the Nordheim fjords, and southern silver was coming north in quantities that made a hall-lord with a fleet a different thing from a hall-lord with a hall. One district after another did what districts do when a danger is larger than a hall: it acclaimed a king and handed him an arm-ring it could take back.
+For as long as the halls remember, the fjords had hall-lords and no kings. A district's ting kept its own peace, a gudi witnessed its oaths, and the [[affiliation-skaldscrcl|Skalds' Circle]], sworn at [[place-hringstead|Hringstead]] about thirty years after the Founding, carried a judgment from one fjord to the next in a skald's memory. What changed, between about 180 and 205 AF, was the south. Vilérian posts stood along the road into southern [[place-vrystwald|Vristwald]], a few weeks' march from the Nordheim fjords, and southern silver was coming north in quantities that made a hall-lord with a fleet a different thing from a hall-lord with a hall. One district after another did what districts do when a danger is larger than a hall: it acclaimed a king and handed him an arm-ring it could take back.
 
-The ting of the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]] acclaimed first, about 270, over the hall at [[place-knalthstead|Knalthstead]]: [Svalthorv]{.name data-type="being/npc"}, the name-giver of the [Knalthidrok]{.name data-type="affiliation/lineage"}, the line that still holds the crown. Those of the [[affiliation-kingdomlgn|Kingdom of Malagna]], the [[affiliation-kingdmnrgd|Kingdom of Norgaad]] and the [[affiliation-kingdmtrgd|Kingdom of Targud]] followed within a dozen years, and that of the [[affiliation-kngdmvthgrd|Kingdom of Vithgard]] last. Every kingdom's skalds say their own ting was first; the Circle, which keeps all five claims, recites none of them as a judgment.
+The ting of the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]] acclaimed first, about 190, over the hall at [[place-knalthstead|Knalthstead]]: [Svalthorv]{.name data-type="being/npc"}, the name-giver of the [Knalthidrok]{.name data-type="affiliation/lineage"}, the line that still holds the crown. Those of the [[affiliation-kingdomlgn|Kingdom of Malagna]], the [[affiliation-kingdmnrgd|Kingdom of Norgaad]] and the [[affiliation-kingdmtrgd|Kingdom of Targud]] followed within a dozen years, and that of the [[affiliation-kngdmvthgrd|Kingdom of Vithgard]] last. Every kingdom's skalds say their own ting was first; the Circle, which keeps all five claims, recites none of them as a judgment.
 
 ## The Afternoon on the Strand
 
-Five new crowns had no order among them, and in 287 they met to settle one. The place was Domsei, a low island in Nordheim's waters a morning's row from any strand, chosen because it was nobody's hall. The time was [[lore-sumarmal|Somarmál]], the season of the great tings. The kings came with their hirvs, armed as a king travels, and the first matter raised was who should sit nearest the law-rock.
+Five new crowns had no order among them, and in 207 they met to settle one. The place was Domsei, a low island in Nordheim's waters a morning's row from any strand, chosen because it was nobody's hall. The time was [[lore-sumarmal|Somarmál]], the season of the great tings. The kings came with their hirvs, armed as a king travels, and the first matter raised was who should sit nearest the law-rock.
 
 Nobody the Circle will name struck the first blow. Nordheim says a Malagnan hirvman cut Svalthorv down unarmed at the rock; Malagna says Nordheim's hirv drew first over the seat and was answered as any hall answers. What is not disputed is that the quarrel became a battle on the strand that lasted an afternoon, that nine jarls and about three hundred hirvmen died on it, that Svalthorv was among them, and that when the light went the four living kings and Svalthorv's son [Snilthorv]{.name data-type="being/npc"} stood on a beach of their own dead with the boats behind them.
 
@@ -92,16 +92,16 @@ What they swore that evening is the whole law of the island. Steel would never a
 
 ## The Ale Nobody Drank
 
-One thing the kings did not do. The dead of 287 were burned where they fell, but no grave-ale was drunk for them, because to drink it is to speak the reckoning over it, and the reckoning names who owes. Four centuries of [[lore-kinhalcrdt|hall credit]] compound on that question. A crown that admitted its hirv struck first would owe wergild for nine jarls to four other crowns, with the interest the north keeps on an unpaid debt, and no king has been willing to be the one who says it. So the dead of Domsei are the unreckoned dead, and the island is a _vrellvoll_, a blood-field of the silence: nothing sings there, no ewe has dropped a living lamb on it, and for six years in every seven the herdsman who rows out to count Nordheim's sheep counts one figure more than he has sheep at dusk and does not count again. The Landsgudi's hallowing closes the ground for the days of a sitting, and lifting the peace opens it.
+One thing the kings did not do. The dead of 207 were burned where they fell, but no grave-ale was drunk for them, because to drink it is to speak the reckoning over it, and the reckoning names who owes. Four centuries of [[lore-kinhalcrdt|hall credit]] compound on that question. A crown that admitted its hirv struck first would owe wergild for nine jarls to four other crowns, with the interest the north keeps on an unpaid debt, and no king has been willing to be the one who says it. So the dead of Domsei are the unreckoned dead, and the island is a _vrellvoll_, a blood-field of the silence: nothing sings there, no ewe has dropped a living lamb on it, and for six years in every seven the herdsman who rows out to count Nordheim's sheep counts one figure more than he has sheep at dusk and does not count again. The Landsgudi's hallowing closes the ground for the days of a sitting, and lifting the peace opens it.
 
 ## What It Left {#what-it-left}
 
-- **The ting-peace.** A blow struck inside the stones is an offense against the gods and the five crowns together, and no wergild settles it, because a man who draws steel there feels the dead of 287 stand up behind his seat.
+- **The ting-peace.** A blow struck inside the stones is an offense against the gods and the five crowns together, and no wergild settles it, because a man who draws steel there feels the dead of 207 stand up behind his seat.
 - **The seats and the quarrel.** Twenty-seven, unchanged since; Norgaad's five and Vithgard's three are the oldest grievance in the north.
 - **Nordheim's keeping.** The island, the central seat and the convening of the assembly, held as a wergild that was never reckoned.
-- **The count.** The north dates by sittings from this year: the sitting of 518 was the thirty-fourth, and the one due at Somarmál of 721 is the sixty-third.
+- **The count.** The north dates by sittings from this year: the sitting of 438 was the thirty-fourth, and the one due at Somarmál of 641 is the sixty-third.
 
-A party at a sitting can be handed either half of this. A Malagnan claimant who offers to drink the grave-ale of 287 in his own name is offering to reckon the debt, and a reckoning that found Nordheim's hirv drew first would put the island's keeping in question before every king in the north. And the field under the seats is thin, and held shut only by the hallowing: a [[affiliation-nahild|Nahild cell]] that means to spill blood inside the stones at the sixty-third sitting would open it with all five kings sitting on it.
+A party at a sitting can be handed either half of this. A Malagnan claimant who offers to drink the grave-ale of 207 in his own name is offering to reckon the debt, and a reckoning that found Nordheim's hirv drew first would put the island's keeping in question before every king in the north. And the field under the seats is thin, and held shut only by the hallowing: a [[affiliation-nahild|Nahild cell]] that means to spill blood inside the stones at the sixty-third sitting would open it with all five kings sitting on it.
 
 ## See Also {#see-also}
 

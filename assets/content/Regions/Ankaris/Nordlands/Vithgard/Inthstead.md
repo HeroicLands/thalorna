@@ -16,11 +16,11 @@ Inthstead is a steading on the borders of [[place-vithgard|Vithgard]]. The levie
 
 ## The Burning of Inthstead
 
-At [The Burning of Inthstead]{.name data-type="lore/history"}, one night of [[lore-vthgrdsccwrs|the Vithgard Succession Wars]] of 694 to 701, fire took the levy's tent-lines, and the canvas that should have sheltered the men trapped them instead. Dvarnvir, a young soldier at the start of fifteen years in the levy, carried burning canvas out of his company's tent before it could close over his companions, and earned his fire tattoo for it. The night taught him that good men can be killed by the failure of their gear, and he became a tentmaker because of it.
+At [The Burning of Inthstead]{.name data-type="lore/history"}, one night of [[lore-vthgrdsccwrs|the Vithgard Succession Wars]] of 614 to 621, fire took the levy's tent-lines, and the canvas that should have sheltered the men trapped them instead. Dvarnvir, a young soldier at the start of fifteen years in the levy, carried burning canvas out of his company's tent before it could close over his companions, and earned his fire tattoo for it. The night taught him that good men can be killed by the failure of their gear, and he became a tentmaker because of it.
 
 ## Layers {#history}
 
-The steading's one layer is a night of [[lore-vthgrdsccwrs|the Vithgard Succession Wars]], between the winter dark of 694 and the truce of 701. A levy camped beside it, and fire took the tent-lines with the men inside. Dvarnvir, a young levyman, carried burning canvas out of his company's tent before it could close over his companions, and the rule he gives levymen since is the place's whole inheritance.
+The steading's one layer is a night of [[lore-vthgrdsccwrs|the Vithgard Succession Wars]], between the winter dark of 614 and the truce of 621. A levy camped beside it, and fire took the tent-lines with the men inside. Dvarnvir, a young levyman, carried burning canvas out of his company's tent before it could close over his companions, and the rule he gives levymen since is the place's whole inheritance.
 
 ## What Is There Now {#present}
 

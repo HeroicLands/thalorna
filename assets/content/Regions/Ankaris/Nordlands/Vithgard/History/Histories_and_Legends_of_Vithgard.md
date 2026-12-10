@@ -52,13 +52,13 @@ the witnesses who first heard it; a tale can change while the place it names rem
 
 ## The Kingdom's Past
 
-Vithgard's crown has been with the [Thalmidrok]{.name data-type="affiliation/lineage"} at [[place-thrunborg|Thrunborg]] since the acclamations, and its law has been kept at [[place-logstead|Logstead]] since [[affiliation-eidhond|the Order of the Sworn Hand]] raised its mother-hall there about 330. The kingdom's hunger was as old as its kings: [[lore-threewinters|the Three Winters]] of 512 to 514 fell on Vithgard as hard as on [[place-nordheim|Nordheim]], and the kin-fell story is told in both. Its long dark gave it the two judgments below, the emptying of [[place-isdal|Isdal]] in 630 and the burning at [[place-askholm|Askholm]] in 679, both in the memory of men whose grandfathers saw them.
+Vithgard's crown has been with the [Thalmidrok]{.name data-type="affiliation/lineage"} at [[place-thrunborg|Thrunborg]] since the acclamations, and its law has been kept at [[place-logstead|Logstead]] since [[affiliation-eidhond|the Order of the Sworn Hand]] raised its mother-hall there about 250. The kingdom's hunger was as old as its kings: [[lore-threewinters|the Three Winters]] of 432 to 434 fell on Vithgard as hard as on [[place-nordheim|Nordheim]], and the kin-fell story is told in both. Its long dark gave it the two judgments below, the emptying of [[place-isdal|Isdal]] in 550 and the burning at [[place-askholm|Askholm]] in 599, both in the memory of men whose grandfathers saw them.
 
-King [Tvarnthann]{.name data-type="being/npc"} died in the winter dark of 694 with two sons by two wives and no heir acclaimed, and the levies fought seven summers until a Sworn Hand brought the brothers to Logstead in 701; [[lore-vthgrdsccwrs|the Vithgard Succession Wars]] tells it. [Snirvmil]{.name data-type="being/npc"} is king at Thrunborg, [Glirvorv]{.name data-type="being/npc"} holds [[place-hrandstead|Hrandstead]] for his life, and the kingdom is quiet in the way a hall is quiet before a funeral.
+King [Tvarnthann]{.name data-type="being/npc"} died in the winter dark of 614 with two sons by two wives and no heir acclaimed, and the levies fought seven summers until a Sworn Hand brought the brothers to Logstead in 621; [[lore-vthgrdsccwrs|the Vithgard Succession Wars]] tells it. [Snirvmil]{.name data-type="being/npc"} is king at Thrunborg, [Glirvorv]{.name data-type="being/npc"} holds [[place-hrandstead|Hrandstead]] for his life, and the kingdom is quiet in the way a hall is quiet before a funeral.
 
 ## The Burning at Askholm
 
-In 679, forty-one years ago, after a winter of failed whaling, a ting at [[place-dvarnvik|Dvarnvík]] accused eleven people of
+In 599, forty-one years ago, after a winter of failed whaling, a ting at [[place-dvarnvik|Dvarnvík]] accused eleven people of
 working the winds. Seven women, two plateau men who had sold wind-knots and two Dvarnvík men accused
 of _ergi_ were burned on the skerry called [[place-askholm|Askholm]]. Velva [Aldurhildur]{.name data-type="being/npc"} was accused but not tried. A
 [[lore-swornhandrnk|Sworn Hand]] ruled that foretelling alone was no working against a named person.
@@ -67,7 +67,7 @@ The ruling stands as precedent: a seer's prophecy is no proof of sorcery. The ru
 
 ## The Emptying of Isdal
 
-In 630, ninety years ago, sickness went up [[place-isdal|Isdal]] in the polar dark. One child survived, remembered as the
+In 550, ninety years ago, sickness went up [[place-isdal|Isdal]] in the polar dark. One child survived, remembered as the
 [[place-isdal|Loft-Girl]]. The [[place-hrandstead|Hrandstead]] ting held the empty farms for the dead on a Sworn Hand's word until their
 last owner was laid. The ruling remains a claim against descendants who want to reclaim the dale.
 The dead have not all been laid, and its farms stand empty.

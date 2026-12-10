@@ -18,7 +18,7 @@ The [[affiliation-hrimthur|Faith of Hrimthur]] holds Holafell as its oldest hov,
 
 ## Layers {#history}
 
-Holafell is the oldest hov of [[lore-hrimthurspr|Hrimthur]], and the cut in its rock is renewed every year at the turn of winter. The Giant's Children tell the famine of 512 to 514 as a year when a predecessor failed to keep the wound open and winter did not end until the next elder cut it again ([[lore-threewinters|The Three Winters]]). The halls below keep their own account, and the two tellings sit side by side on the hill.
+Holafell is the oldest hov of [[lore-hrimthurspr|Hrimthur]], and the cut in its rock is renewed every year at the turn of winter. The Giant's Children tell the famine of 432 to 434 as a year when a predecessor failed to keep the wound open and winter did not end until the next elder cut it again ([[lore-threewinters|The Three Winters]]). The halls below keep their own account, and the two tellings sit side by side on the hill.
 
 ## What Is There Now {#present}
 

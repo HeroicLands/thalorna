@@ -120,18 +120,18 @@ Targud is a monarchy with a ting, as its sister kingdoms are, and its king holds
 
 Under the king, a jarl holds a province by his grant, a [[lore-hersvaldrnk|hersvald]] answers for a district by its consent, and a bundi holds his odel land by inheritance. A bundi of Targud owes something the other kingdoms' farmers do not: the rotating fort-duty the frontier lays on every free farmer in his turn.
 
-The forts are the kingdom's whole system of defense, and they have been since 613, when the Grukar horde reached the old royal hall at [[place-nulthgard|Nulthgard]] and the king who fell back to Tvalgard ordered every bundi onto the wall in turn ([[lore-burningeast|The Burning of the East]]). A network of frontier forts is manned by warriors who serve rotating duty, and the rotation is mustered through Tvalgard. Every able-bodied person in the kingdom therefore has combat experience, and nobody in Targud reaches middle age without having stood the wall at least once. A farmer walks in, stands his weeks, and goes home to land his neighbors have minded.
+The forts are the kingdom's whole system of defense, and they have been since 533, when the Grukar horde reached the old royal hall at [[place-nulthgard|Nulthgard]] and the king who fell back to Tvalgard ordered every bundi onto the wall in turn ([[lore-burningeast|The Burning of the East]]). A network of frontier forts is manned by warriors who serve rotating duty, and the rotation is mustered through Tvalgard. Every able-bodied person in the kingdom therefore has combat experience, and nobody in Targud reaches middle age without having stood the wall at least once. A farmer walks in, stands his weeks, and goes home to land his neighbors have minded.
 
 ## The Royal Line
 
-Targud's kings come from the [Driskaruk]{.name data-type="affiliation/lineage"}, whose name says they hold the crown as a charge kept against something, and the something has always been the east. They held their hall at Nulthgard until 613 and have held it at Tvalgard since.
+Targud's kings come from the [Driskaruk]{.name data-type="affiliation/lineage"}, whose name says they hold the crown as a charge kept against something, and the something has always been the east. They held their hall at Nulthgard until 533 and have held it at Tvalgard since.
 
-- [Skruldmil I]{.name data-type="being/npc"}, about 528 to 556, raised the first eastern watchtowers.
-- [Skruldmil II]{.name data-type="being/npc"}, about 604 to 630, lost the east to the Grukar horde, moved the hall to Tvalgard and founded the fort-rotation.
-- [Braldmil I]{.name data-type="being/npc"}, about 630 to 658, raised [[place-driskborg|Draskborg]] and the beacon line on the burned ground.
-- [Skruldmil III]{.name data-type="being/npc"}, about 686 to 700.
-- [Thraldvir]{.name data-type="being/npc"}, about 700 to 707, whose reign was the shortest in the line.
-- [[being-brldmldrskrk|Braldmil Driskaruk]], king since 707.
+- [Skruldmil I]{.name data-type="being/npc"}, about 448 to 476, raised the first eastern watchtowers.
+- [Skruldmil II]{.name data-type="being/npc"}, about 524 to 550, lost the east to the Grukar horde, moved the hall to Tvalgard and founded the fort-rotation.
+- [Braldmil I]{.name data-type="being/npc"}, about 550 to 578, raised [[place-driskborg|Draskborg]] and the beacon line on the burned ground.
+- [Skruldmil III]{.name data-type="being/npc"}, about 606 to 620.
+- [Thraldvir]{.name data-type="being/npc"}, about 620 to 627, whose reign was the shortest in the line.
+- [[being-brldmldrskrk|Braldmil Driskaruk]], king since 627.
 
 Three kings in a generation is a hard run for a kingdom with three seats on Domsei, and the court at Tvalgard has learned to watch the men who stand closest to the present king. Braldmil II takes advice from his jester and denies it in public.
 
@@ -161,11 +161,11 @@ The watch holds knowledge of the Grukar that comes from patrols and survivors, a
 
 ## History {#history}
 
-Targud acclaimed its king in the generation of the acclamations, around 260 to 290, and the [Driskaruk]{.name data-type="affiliation/lineage"} kings held their hall at [[place-nulthgard|Nulthgard]] from then until 613. Skruldmil I, about 528 to 556, raised the first eastern watchtowers.
+Targud acclaimed its king in the generation of the acclamations, around 180 to 210, and the [Driskaruk]{.name data-type="affiliation/lineage"} kings held their hall at [[place-nulthgard|Nulthgard]] from then until 533. Skruldmil I, about 448 to 476, raised the first eastern watchtowers.
 
-In 604 a Grukar tribe beyond the eastern border raised a horde and drove it at the eastern farms, and in 613 the horde reached Nulthgard. The king's hirv and the bundi of the eastern districts held the ford at [[place-dvulgvangur|Dvulgvangur]] for three days so that the steadings behind them could empty west, and about eight hundred of them died there ([[lore-burningeast|The Burning of the East]]). Skruldmil II, about 604 to 630, moved the hall to [[place-tvalgard|Tvalgard]] and ordered every bundi onto the wall in turn, which is the fort-rotation the kingdom keeps. About 640 Braldmil I raised the fort at [[place-driskborg|Draskborg]] and a line of beacons across the burned ground, so that a raid seen on the frontier is known at Tvalgard the same night. The sword Vrellbrandur is said to predate the burning and to hang bound behind the king's seat at Tvalgard ([[lore-trgdahstry|Histories and Legends of Targud]]).
+In 524 a Grukar tribe beyond the eastern border raised a horde and drove it at the eastern farms, and in 533 the horde reached Nulthgard. The king's hirv and the bundi of the eastern districts held the ford at [[place-dvulgvangur|Dvulgvangur]] for three days so that the steadings behind them could empty west, and about eight hundred of them died there ([[lore-burningeast|The Burning of the East]]). Skruldmil II, about 524 to 550, moved the hall to [[place-tvalgard|Tvalgard]] and ordered every bundi onto the wall in turn, which is the fort-rotation the kingdom keeps. About 560 Braldmil I raised the fort at [[place-driskborg|Draskborg]] and a line of beacons across the burned ground, so that a raid seen on the frontier is known at Tvalgard the same night. The sword Vrellbrandur is said to predate the burning and to hang bound behind the king's seat at Tvalgard ([[lore-trgdahstry|Histories and Legends of Targud]]).
 
-Braldmil II has held the crown since 707, after the short reign of Thraldvir.
+Braldmil II has held the crown since 627, after the short reign of Thraldvir.
 
 ## See Also
 

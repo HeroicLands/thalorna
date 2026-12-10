@@ -3,7 +3,7 @@ shortcode: dvulgvangur
 name: {full: Dvulgvangur, en: [The Standing Watch]}
 type: place
 subType: site
-description: "The ford below the burned hall of Nulthgard where Targud's hirv and the eastern bundi held the Grukar horde for three days in 613 AF and were carried off: a blood-field of the dread, thin and dangerous, that keeps a Nordman standing at his post until dawn and sends a Grukar running."
+description: "The ford below the burned hall of Nulthgard where Targud's hirv and the eastern bundi held the Grukar horde for three days in 533 AF and were carried off: a blood-field of the dread, thin and dangerous, that keeps a Nordman standing at his post until dawn and sends a Grukar running."
 tags: [site, ford, blood-field]
 data:
   demonym: null
@@ -19,7 +19,7 @@ The watch at [[place-tvalgard|Tvalgard]] has one rule about Dvulgvangur that it 
 
 ## The Three Days
 
-In 613 the [[lore-grukarfolk|Grukar horde]] that had burned the east for nine summers reached the royal hall, and the king's hirv and the bundi of the eastern districts held this ford for three days so that the steadings behind it could empty west. About eight hundred of them died on it, and most were carried off by the Grukar, who take their dead and their enemies' alike, so that no pyre was lit for them and no grave-ale was drunk. [[lore-burningeast|The Burning of the East]] tells it; [[being-knlthnskrldmkh|Knilthann Skraldumak]], who sings every last stand in [[affiliation-kingdmtrgd|Targud]]'s memory, does not.
+In 533 the [[lore-grukarfolk|Grukar horde]] that had burned the east for nine summers reached the royal hall, and the king's hirv and the bundi of the eastern districts held this ford for three days so that the steadings behind it could empty west. About eight hundred of them died on it, and most were carried off by the Grukar, who take their dead and their enemies' alike, so that no pyre was lit for them and no grave-ale was drunk. [[lore-burningeast|The Burning of the East]] tells it; [[being-knlthnskrldmkh|Knilthann Skraldumak]], who sings every last stand in [[affiliation-kingdmtrgd|Targud]]'s memory, does not.
 
 ## The Vrellvoll
 
@@ -31,7 +31,7 @@ Nobody keeps the field. The Lawspeaker's circuit never sits within sight of it, 
 
 ## Layers {#history}
 
-Before 613 the ford was the crossing below the rise that [[place-nulthgard|Nulthgard]] stands on, on the old road to the eastern districts. In 613 the Grukar horde that had burned the east for nine summers reached the royal hall, and the king's hirv and the bundi of the eastern districts held the ford for three days so that the steadings behind them could empty west. About eight hundred died on it, and most were carried off by the Grukar, who take their dead and their enemies' alike ([[lore-burningeast|The Burning of the East]]). The field is a blood-field from those three days.
+Before 533 the ford was the crossing below the rise that [[place-nulthgard|Nulthgard]] stands on, on the old road to the eastern districts. In 533 the Grukar horde that had burned the east for nine summers reached the royal hall, and the king's hirv and the bundi of the eastern districts held the ford for three days so that the steadings behind them could empty west. About eight hundred died on it, and most were carried off by the Grukar, who take their dead and their enemies' alike ([[lore-burningeast|The Burning of the East]]). The field is a blood-field from those three days.
 
 ## What Is There Now {#present}
 

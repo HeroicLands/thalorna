@@ -39,7 +39,7 @@ A man has been killed during a gathering-feast, and the Council of the Hall conv
 : the compact whose Hall stands here
 
 [[affiliation-skaldscrcl|Skalds' Circle]]
-: sworn here about 110 AF, by its own tradition
+: sworn here about 30 AF, by its own tradition
 
 [[lore-vthgdhstry|Histories and Legends of Vithgard]]
 : the tale of the ride

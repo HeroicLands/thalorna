@@ -3,7 +3,7 @@ shortcode: nulthgard
 name: {full: Nulthgard, en: [The Burned Hall]}
 type: place
 subType: site
-description: "The first royal hall of Targud, a burned shell on a rise above the ford at Dvulgvangur with the howes of four kings beside it, on the wrong side of the line since 613 AF; a king of Targud rides out to it once in his reign to pour the grave-ale at his forebears' howes."
+description: "The first royal hall of Targud, a burned shell on a rise above the ford at Dvulgvangur with the howes of four kings beside it, on the wrong side of the line since 533 AF; a king of Targud rides out to it once in his reign to pour the grave-ale at his forebears' howes."
 tags: [site, ruin, hall]
 data:
   demonym: null
@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-From the ford the rise looks like any other low hill on the burned ground until the eye finds the posts. Nulthgard was the hall of the kings of [[affiliation-kingdmtrgd|Targud]] from the kingdom's acclamation until 613, and what stands on the rise now is its shell: a ring of charred hall-posts taller than a man, the ends of the roof-beams still socketed in some of them, the hearth-stones in the middle under a century of nettles, and the line of the stockade as a bank in the turf. Its name is the last hour of a watch, _nulth-_, before the generic for an enclosed yard and its buildings, and the kings who held it took it to mean that the hall was the kingdom's last watch before the east. In 613 it was.
+From the ford the rise looks like any other low hill on the burned ground until the eye finds the posts. Nulthgard was the hall of the kings of [[affiliation-kingdmtrgd|Targud]] from the kingdom's acclamation until 533, and what stands on the rise now is its shell: a ring of charred hall-posts taller than a man, the ends of the roof-beams still socketed in some of them, the hearth-stones in the middle under a century of nettles, and the line of the stockade as a bank in the turf. Its name is the last hour of a watch, _nulth-_, before the generic for an enclosed yard and its buildings, and the kings who held it took it to mean that the hall was the kingdom's last watch before the east. In 533 it was.
 
 ## The Four Howes
 
@@ -23,7 +23,7 @@ Below the hall on the river side stand four howes, each with its stone and its n
 
 ## Layers {#history}
 
-Nulthgard was the hall of the kings of Targud from the acclamations, in the generation around 260 to 290, until 613. The [Driskaruk]{.name data-type="affiliation/lineage"} opened a howe below it for each king who died until the hall burned. In 613 the Grukar horde reached the hall after nine summers of burning the east, the king's hirv and the bundi held the ford at [[place-dvulgvangur|Dvulgvangur]] below it for three days, and the king fell back to [[place-tvalgard|Tvalgard]] ([[lore-burningeast|The Burning of the East]]). The shell has stood on the rise since, with the royal howes on the wrong side of the line.
+Nulthgard was the hall of the kings of Targud from the acclamations, in the generation around 180 to 210, until 533. The [Driskaruk]{.name data-type="affiliation/lineage"} opened a howe below it for each king who died until the hall burned. In 533 the Grukar horde reached the hall after nine summers of burning the east, the king's hirv and the bundi held the ford at [[place-dvulgvangur|Dvulgvangur]] below it for three days, and the king fell back to [[place-tvalgard|Tvalgard]] ([[lore-burningeast|The Burning of the East]]). The shell has stood on the rise since, with the royal howes on the wrong side of the line.
 
 ## What Is There Now {#present}
 
