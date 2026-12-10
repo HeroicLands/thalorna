@@ -7,7 +7,7 @@ description: A landlocked concentration of Grukar nests amid dense mixed forest,
 tags: [region]
 data:
   demonym: null
-  lore: [grukarfolk, grukarclt, hstrygrkrhlm, grimakburning, burningeast]
+  lore: [grukarfolk, grukarclt, hstrygrkrhlm, grimakburning]
   borders:
     - {to: vrystwald, bearing: W}
     - {to: skathwald, bearing: W}
@@ -151,11 +151,11 @@ Raids come as small parties along the rivers and the cause-walks, and the villag
 
 ## History {#history}
 
-The country's history is told through two of its worst disasters. About 452 AF a nest woke in a marsh thicket in Skathwald and took three villages in a winter ([[lore-grimakburning|The Burning at Grimak]]). From 524 to 534 a tribe from the marsh country burned the east of Targud ([[lore-burningeast|The Burning of the East]]). [[lore-hstrygrkrhlm|The History of Grukarholm]] gathers the two.
+The country's history is told through its worst disaster. About 452 AF a nest woke in a marsh thicket in Skathwald and took three villages in a winter ([[lore-grimakburning|The Burning at Grimak]]). The horde that burned the east of Targud came from the Grukar of that kingdom's own eastern border, not from these nests ([[lore-burningeast|The Burning of the East]]), and [[lore-hstrygrkrhlm|The History of Grukarholm]] sets the two side by side.
 
 ## Relations with Neighboring Regions
 
-Grukarholm lies south of [[place-norgaad|Norgaad]] and southwest of [[place-malagna|Malagna]] in the [[place-nrdlndsrgn|Nordlands]]; [[place-targud|Targud]] lies farther northeast and has no border with it, and the rest of the Nordlands lies beyond them and beyond the western Vristwald reaches. Nordmal accounts remember Grukar raids and punitive expeditions, but no Nordmal kingdom draws a line around the Grukar nests. The worst raid in their memory was one tribe and not a league: from 524 to 534 a tribe whose Sha had watched [[affiliation-kingdmtrgd|Targud]]'s frontier for seasons spawned for war, burned the kingdom's east and then spent itself in its own quarrels ([[lore-burningeast|The Burning of the East]]).
+Grukarholm lies south of [[place-norgaad|Norgaad]] and southwest of [[place-malagna|Malagna]] in the [[place-nrdlndsrgn|Nordlands]]; [[place-targud|Targud]] lies farther northeast and has no border with it, and the rest of the Nordlands lies beyond them and beyond the western Vristwald reaches. Nordmal accounts remember Grukar raids and punitive expeditions, but no Nordmal kingdom draws a line around the Grukar nests. The worst raid in their memory came from elsewhere: the horde that burned the east of [[affiliation-kingdmtrgd|Targud]] was one tribe of the Grukar on that kingdom's own eastern border, not of these nests ([[lore-burningeast|The Burning of the East]]).
 
 The eastern edge of Vristwald lies within this area. The stretch called Skathwald is where Grukar nests become more prevalent within Varokh forest, with no border to cross. Grukar-Varokh relations are uniformly hostile. Villages there endure repeated small incursions rather than a war with a single front, and a person taken cannot be recovered through ransom.
 

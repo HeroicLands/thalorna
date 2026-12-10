@@ -145,7 +145,7 @@ Targud's grim reputation hides one distinction: it is the kingdom with the most 
 
 ## Relations
 
-Targud lives with one fixed enemy, the Grukar of [[place-grkrhlmrgn|Grukarholm]], whose country lies far to the southwest beyond Malagna and Norgaad. Its dealings with the other four kingdoms are those of an equal at the table on Domsei: the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]], the [[affiliation-kingdomlgn|Kingdom of Malagna]], the [[affiliation-kingdmnrgd|Kingdom of Norgaad]] and the [[affiliation-kngdmvthgrd|Kingdom of Vithgard]] stand neither with Targud nor against it.
+Targud lives with one fixed enemy, the Grukar of its own eastern border. They are no part of [[place-grkrhlmrgn|Grukarholm]], whose country lies far to the southwest beyond Malagna and Norgaad. Targud's dealings with the other four kingdoms are those of an equal at the table on Domsei: the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]], the [[affiliation-kingdomlgn|Kingdom of Malagna]], the [[affiliation-kingdmnrgd|Kingdom of Norgaad]] and the [[affiliation-kngdmvthgrd|Kingdom of Vithgard]] stand neither with Targud nor against it.
 
 ## Commerce and Currency
 
@@ -163,7 +163,7 @@ The watch holds knowledge of the Grukar that comes from patrols and survivors, a
 
 Targud acclaimed its king in the generation of the acclamations, around 260 to 290, and the [Driskaruk]{.name data-type="affiliation/lineage"} kings held their hall at [[place-nulthgard|Nulthgard]] from then until 613. Skruldmil I, about 528 to 556, raised the first eastern watchtowers.
 
-In 604 a Grukar tribe in the marsh country raised a horde and drove it at the eastern farms, and in 613 the horde reached Nulthgard. The king's hirv and the bundi of the eastern districts held the ford at [[place-dvulgvangur|Dvulgvangur]] for three days so that the steadings behind them could empty west, and about eight hundred of them died there ([[lore-burningeast|The Burning of the East]]). Skruldmil II, about 604 to 630, moved the hall to [[place-tvalgard|Tvalgard]] and ordered every bundi onto the wall in turn, which is the fort-rotation the kingdom keeps. About 640 Braldmil I raised the fort at [[place-driskborg|Draskborg]] and a line of beacons across the burned ground, so that a raid seen on the frontier is known at Tvalgard the same night. The sword Vrellbrandur is said to predate the burning and to hang bound behind the king's seat at Tvalgard ([[lore-trgdahstry|Histories and Legends of Targud]]).
+In 604 a Grukar tribe beyond the eastern border raised a horde and drove it at the eastern farms, and in 613 the horde reached Nulthgard. The king's hirv and the bundi of the eastern districts held the ford at [[place-dvulgvangur|Dvulgvangur]] for three days so that the steadings behind them could empty west, and about eight hundred of them died there ([[lore-burningeast|The Burning of the East]]). Skruldmil II, about 604 to 630, moved the hall to [[place-tvalgard|Tvalgard]] and ordered every bundi onto the wall in turn, which is the fort-rotation the kingdom keeps. About 640 Braldmil I raised the fort at [[place-driskborg|Draskborg]] and a line of beacons across the burned ground, so that a raid seen on the frontier is known at Tvalgard the same night. The sword Vrellbrandur is said to predate the burning and to hang bound behind the king's seat at Tvalgard ([[lore-trgdahstry|Histories and Legends of Targud]]).
 
 Braldmil II has held the crown since 707, after the short reign of Thraldvir.
 
@@ -179,7 +179,7 @@ Braldmil II has held the crown since 707, after the short reign of Thraldvir.
 : the kingdom's remembered past
 
 [[place-grkrhlmrgn|Grukarholm]]
-: the eastern enemy
+: the Grukar country far to the southwest, apart from the eastern enemy
 
 [[affiliation-kngdmnrdhm|Kingdom of Nordheim]], [[affiliation-kingdomlgn|Kingdom of Malagna]], [[affiliation-kingdmnrgd|Kingdom of Norgaad]], [[affiliation-kngdmvthgrd|Kingdom of Vithgard]]
 : the sister kingdoms

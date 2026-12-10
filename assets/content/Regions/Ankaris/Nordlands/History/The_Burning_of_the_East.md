@@ -3,7 +3,7 @@ shortcode: burningeast
 name: {full: The Burning of the East, en: [The Three Days at Dvulgvangur, The Fall of Nulthgard]}
 type: lore
 subType: history
-description: "From 604 to 614 AF a Grukar horde raised in the marsh country burned Targud's eastern districts; in 613 it reached the royal hall at Nulthgard, the hirv and the eastern bundi held the ford below it for three days at Dvulgvangur and died there, and King Skruldmil II moved his hall to Tvalgard and founded the fort-rotation that holds the frontier still."
+description: "From 604 to 614 AF a Grukar horde raised beyond Targud's eastern border burned the kingdom's eastern districts; in 613 it reached the royal hall at Nulthgard, the hirv and the eastern bundi held the ford below it for three days at Dvulgvangur and died there, and King Skruldmil II moved his hall to Tvalgard and founded the fort-rotation that holds the frontier still."
 tags: [history, nordlands]
 data:
   culture: nordheimnclt
@@ -20,18 +20,14 @@ data:
         - affiliation-kingdmtrgd
         - lore-trgdahstry
         - lore-grukarfolk
-        - place-grkrhlmrgn
         - lore-storalddraskborg
       summary: >-
-        A Grukar tribe in the marsh country raises a horde: a Sha that has watched the frontier for seasons, a Hushk that leads, and Uk in thousands, spawned for the war and driven at the farms. District after district of Targud's east burns over ten summers, and the farms draw back a day's walk down the river. The horde collapses into its own quarrels the year after Nulthgard falls.
+        A Grukar tribe beyond the kingdom's eastern border raises a horde: a Sha that has watched the frontier for seasons, a Hushk that leads, and Uk in thousands, spawned for the war and driven at the farms. District after district of Targud's east burns over ten summers, and the farms draw back a day's walk down the river. The horde collapses into its own quarrels the year after Nulthgard falls.
       standing: attested
       names: [{name: the Burning of the East, by: affiliation-kingdmtrgd}]
       where:
         locus: [place-targud]
         reach:
-          - place: place-grkrhlmrgn
-            how: the horde is remembered on the Grukar side as a tribe that outgrew its range and spent itself
-            knowledge: named
           - place: place-tvalgard
             how: the ridge above the burned ground becomes the kingdom's seat
             knowledge: named
@@ -79,7 +75,7 @@ data:
 
 ## The Horde
 
-In 604 something came out of the Grukar marsh country that the watch had not seen before: a [[lore-grukarfolk|Grukar tribe]] that had stopped fighting its neighbors. A Sha of that tribe, the Grukar who thinks forward, had spent seasons watching the frontier's roads and walls, and a Hushk led what the Sha planned. Behind them came Uk in thousands, spawned for the war by a tribe that had put a whole larder into soldiers, and driven at the farms the way the Grukar drive a weapon they cannot afford to keep. The watch calls it a horde because the north has no better word for a Grukar tribe with a purpose.
+In 604 something came out of the forest beyond the eastern border that the watch had not seen before: a [[lore-grukarfolk|Grukar tribe]] that had stopped fighting its neighbors. A Sha of that tribe, the Grukar who thinks forward, had spent seasons watching the frontier's roads and walls, and a Hushk led what the Sha planned. Behind them came Uk in thousands, spawned for the war by a tribe that had put a whole larder into soldiers, and driven at the farms the way the Grukar drive a weapon they cannot afford to keep. The watch calls it a horde because the north has no better word for a Grukar tribe with a purpose.
 
 The east burned for ten summers. A district's farms were burned in one year and its watchtowers abandoned the next, and the frontier drew back a day's walk down the river, so that the holdings the saga of [[lore-storalddraskborg|Storald of Draskborg]] describes "a day further down the river than they are now" are the ones the horde took. The king, [Skruldmil II]{.name data-type="being/npc"} of the [Driskaruk]{.name data-type="affiliation/lineage"}, held his hall at [[place-nulthgard|Nulthgard]], on a rise above a ford at the heart of the old eastern districts, because that was where the kings of [[affiliation-kingdmtrgd|Targud]] had always held it.
 
