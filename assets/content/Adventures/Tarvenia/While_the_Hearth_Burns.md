@@ -146,7 +146,7 @@ The arcs run in the order of the season or out of it, and each moves the choosin
 > [!NOTE]
 > The steward and the factor are run as [[being-valarnlvnr|Valaren Álvanar]], a stock clerk.
 
-**The terms in writing.** Zenoth's clerks have written the terms so that every word is the old word and the keeping of them is Lyenrik's. Two people outside Lyenrik have read the draft: the Herald Emeritus, who has told the old king, and a clerk of the Court of Pleas, [[being-kolsailthe|Kolsa Iltheris]], who will swear to it. The frame does not say whether the hall hears it read before the voting.
+**The terms in writing.** Zenoth's clerks have written the terms so that every word is the old word and the keeping of them is Lyenrik's. Outside Zenoth's counsel the draft has been read by the Herald Emeritus, who brought the old king a copy, by the old king himself, and by a clerk of the Court of Pleas who copied it, [[being-kolsailthe|Kolsa Iltheris]], who will swear to it. The frame does not say whether the hall hears it read before the voting.
 
 **The silver on the coast.** The same house that holds the debt sells salt to Durvolka's curing houses past the crown, and its silver is buying the herring crews' votes. Ganoth Ervothandis does not know the salt is the target, and the Konsezarath does not know it is the house's doing.
 

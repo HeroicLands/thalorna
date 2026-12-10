@@ -72,6 +72,10 @@ Hrundselda Thraskumak heads the house and holds the Harbormaster's office to the
 
 **The levy.** The navy's refits are the yards' steadiest work, and a lower levy means fewer of them. The house's interest and the Harbormaster's insistence that the levy cannot be lowered are, for the old houses, one argument.
 
+:::secret
+The timber ship from the Nordlands is late, and the yards have begun the two Norodari hulls on seasoned oak from the store the levy keeps for the navy's refits. Hrundselda means to replace it from the timber ship before anyone counts the store. If the old houses learn of it before the spring sitting, they have the proof they want that the Harbormaster's house builds for the Norodari at the navy's cost.
+:::
+
 ## History as Told {#history}
 
 The house began as shipwrights to the old houses and took a seat on the Council when it began to sail what it built. It built the first hulls of the navy in the years of [[lore-southrnfleets|the Southern Fleets]], and it has built for the city ever since. Two of its heads have been Harbormaster before Hrundselda.

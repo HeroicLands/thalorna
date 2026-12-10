@@ -65,6 +65,10 @@ The autumn has been the worst in years. Fog on the eastern approaches took five 
 
 The quarrel has a second edge. If the Gull pays, the Norodari can buy hulls before the spring census and carry their voices into the Harbormaster's election, and the old houses who hold the Two Ships' book would rather it did not. The Gull's syndic, [[being-vraldkrldd|Vraldselda Kruldidrok]], has asked the Two Ships to take a share of the loss, and the Two Ships has not answered.
 
+:::secret
+[[being-vraldkrldd|Vraldselda Kruldidrok]] refuses the Norodari bonds on a rule she believes applies, and on a loss the Gull cannot afford to pay. The two other hulls lost in the fog were bonded for houses whose heads hold shares in the Gull's own book, and the syndic paid them without a hearing so that those shareholders would not sell. The Gull's book could not survive a hearing on all five.
+:::
+
 ## Hooks {#hooks}
 
 - **The Gull's book.** The Gull's underwriters need to know how much of their book has been sold to buyers abroad before word of the losses reaches them, and how many of those buyers will sell.

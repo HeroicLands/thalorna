@@ -3,7 +3,7 @@ shortcode: provenzrgn
 name: {full: Provénzia Region}
 type: place
 subType: region
-description: "The rich southwest of Aureldia, a kingdom of chartered cities between a warm sea and a cold ocean, where crown, peers and cities share power under the Charter of Rights and a frontier war with Tarvénia runs by the season."
+description: "The rich southwest of Aureldia, where the ground keeps its battles as blood-fields and the frontier war with Tarvénia adds to one every season: a kingdom of chartered cities between a warm sea and a cold ocean, where crown, peers and cities share power under the Charter of Rights."
 data:
   demonym: null
   lore:
@@ -37,7 +37,9 @@ data:
 
 ## Overview {#overview}
 
-Provénzia is the land of the chartered city: a kingdom whose king rules under a Charter of Rights, whose great cities govern themselves by charter, and whose wealth comes off the warm [[place-vylarianse|Vilérian Sea]]. It lies in the southwestern part of the [[place-ankrscntnnt|Ankaris Continent]] and is one of its richest and most learned countries. Its terrain runs from coastal plains and vineyards to rolling hills, forest and mountain, and its cities are centers of art, philosophy and law.
+Provénzia is the land where the ground keeps its battles. Across the kingdom lie the [[lore-bloodfields|blood-fields]], places where so many died at once that the boundary with the spirit world tore and did not close. Most of them replay their battle after dark, some grow crops too well, and one, [[place-bldfldyharvalen|Yarvalen]], is killing the country around it. Provénzians name the ground and not the battle, and they have more such ground than anywhere else in the west. They are still making it: every summer, when the north-eastern passes open, the barons of Tarvénia's Western March come down into [[place-talothe|the Talote]] past the field of [[place-bldfldmalnebris|Malnebris]], the one blood-field in the kingdom that is still being added to.
+
+Above that ground Provénzia is the land of the chartered city: a kingdom whose king rules under a Charter of Rights, whose great cities govern themselves by charter, and whose wealth comes off the warm [[place-vylarianse|Vilérian Sea]]. It lies in the southwestern part of the [[place-ankrscntnnt|Ankaris Continent]] and is one of its richest and most learned countries, from the vineyards and ports of the southern shore to the forests and mountains of the north.
 
 ## Geography
 
@@ -73,11 +75,11 @@ can. Three of the named fields have a battle on record: [[place-bldfldtiravlen|B
 
 ## Culture and Society
 
-Provénzian society blends Vilérian sophistication with Élavendren mysticism. The cities are built of marble, with grand amphitheaters, aqueducts and soaring towers that show both the legacy of the Vilérian Empire and the Provénzians' own taste.
+A Provénzian lives with the dead underfoot and the law overhead. The villages beside a recurrent field keep indoors after dark and treat its anniversary as the night nobody goes out at all. The farmers of a quickened field work the best land in the district and do not raise the subject at table. A district that pays the priests of [[affiliation-selmoros|Sélmoros]] for their rite of settlement over a troublesome field pays knowing that the rite works about half the time, because the priests say so. Nobody keeps a register of the fields, and nobody has ever been made responsible for one.
 
 The cities are not states. Each is a chartered city of the [[affiliation-kngdmprvnz|Kingdom of Provénzia]], holding a city charter (_daktela_) that the crown has written and sealed, and governing itself on local matters under it: its own courts, its own treasurer, its own council of citizens and guild masters, and the crown's officers beside them for everything the charter does not grant. Above the cities sits the crown, bound by the [[lore-chrtrrghts|Charter of Rights]] won in [[lore-charterwar|the War of the Charter]] to take counsel of a [[affiliation-councilpeers|Council of Peers]] and to levy only by consent. Power is shared among the three, and the share is always being argued. A Provénzian names his city before his family, and he takes his city's charter for a birthright.
 
-The Provénzians are known across the [[place-midhalnrgn|Midhalión Region]] for their intellectual pursuits and artistic achievements. Philosophy, art, architecture, music, and theater thrive here. The region produces acclaimed painters, sculptors, playwrights, and natural philosophers. The Provénzian tradition of courtly love—an elaborate social code governing romantic relationships, patronage, and artistic expression—has influenced manners and literature across the Vilérian Sea region.
+The chartered cities pay for painters, playwrights and natural philosophers, and their learning is known across the [[place-midhalnrgn|Midhalión Region]]. Their manners are [[lore-courtlylove|the courtly code]], which governs romance, patronage and the lyric, holds its own courts of love, whose only sentence is exclusion. It is the manners of the southern cities and their courts. The colder, poorer western seaboard counts it among the southern softnesses, and the border families of the Talote, who have fought the same quarrel with their Tarvenan neighbors for generations, live by the raiding season instead.
 
 Education is highly valued. The three academies of [[place-aureliane|Aurelane]], the [[affiliation-acadrhetrc|Academy of Philosophy and Rhetoric]], the [[affiliation-acadlaw|Academy of Law]] and the [[affiliation-acadmedcn|Academy of Medicine and Manuscripts]], draw students from across Ankaris.
 
@@ -174,6 +176,10 @@ The great magnates hold their own country across these quarters: the earl at [[p
 The crown is strong enough to hold the kingdom and not strong enough to settle it. [[being-kralenldrvn|Kralen Lédravren]] reigns from [[place-jalnazdal|Jalnasdal]] over a Council of Peers that cannot find a majority while the Earl of [[place-degavel|Degavel]] and the Count of [[place-athavel|Atavel]] each measure themselves by the other, and over a Princess of [[place-gwefavel|Gefavel]] who means to win back the standing her line lost under [[being-kingvelarikiii|Vélarik III]]. The chartered cities press their charters against the crown's officers, and the Tanevar country holds that the Charter was the cities' and not its own.
 
 Each quarter has its own trouble. In the [[place-talothe|Talote]] the raiding season is open, and in [[place-ceravelvale|Keravel Vale]] bandits strike the roads with a precision nobody can explain. In [[place-sathvothe|Satvote]] the [[place-bldfldyharvalen|Blood-field of Yarvalen]] is withering the country around it faster every year, and [[affiliation-sacredforge|the Sacred Forge]] blames [[affiliation-blackflame|the Black Flame]], whose most senior lord in the kingdom, the Earl of [[place-harivrencity|Hárivren]], keeps his faith openly and holds the western march for the crown. On the southern coast [[place-valarencity|Válaren]] has not forgotten its last blockade, and the merchant houses lend to the crown with one eye on the salt revenue.
+
+:::secret
+The Sacred Forge is right about Yarvalen. The cult of the Black Flame woke the field from its quiet and is rousing it on purpose, drawing power from the country it kills, and the dying of the country that sends refugees walking to Bataren is the working itself. Nobody with authority in the kingdom has taken the charge up, because the Flame's most senior lord holds the western march and the Council of Peers needs his voice. Each party in the Council bids for the Earl of Hárivren, and neither wants to be the party that accuses him.
+:::
 
 ## Notable Features
 

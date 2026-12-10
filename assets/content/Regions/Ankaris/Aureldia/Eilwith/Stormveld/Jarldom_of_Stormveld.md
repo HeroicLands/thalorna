@@ -251,6 +251,10 @@ A jarl rules his own ground and makes his own war and peace, and two jarls may s
 - **The seat.** Draskmil has called for the High Jarl's seat to be put to the jarls at the coming Midsomar moot. He says Ulthorv has made the High Jarl's household his son's, since Althmil Hrindaruk is the marshal of it, and no law of the jarldoms ties the seat to a man's children. The Truce-Warden has said he will hold the moot's peace against any hall, and the Host-Caller keeps the war-arrow at Stormveil.
 - **The passes.** The southern jarls' men raid across [[place-sunderfells|the Sùndòrfells]] passes into [[affiliation-kngdmldrth|Aldorath]] when the snow allows, and Aldorath's Warden at [[place-caerwynd|Kaerwiind]] has fewer men each season to answer them.
 
+:::secret
+[[being-vrithorvmrvd|Vrithorv Marvidrok]] means to be on the winning side at the moot whichever way it goes. He swore the inlet pact so that the High Jarl would count on him, and he has sent word to Draskmil Glarvendik that Vuldstead will speak for putting the seat to the jarls if Drasknes leaves the inlet ships alone until Midsomar. Neither Ulthorv nor Draskmil knows what he has promised the other.
+:::
+
 ## Hall and Culture
 
 The Nordmen of Stormveld worship the [[affiliation-asguardian|Asguardian Pantheon]], speak [[skill-nordmalng|Nordmal]], and keep strong cultural ties to the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]] across the sea. Everything that matters in Stormveld is decided in a hall, in the Nordmen's manner, with the drinking and the giving and the disputes settled in front of everybody. Warriors and traders move freely between Stormveld and Nordheim, and some jarls hold lands on both sides of the water.

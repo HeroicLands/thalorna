@@ -47,6 +47,10 @@ The springs failed this summer, and the city came for the water. Kalipsa's ciste
 
 The quarrel has not cooled with the autumn rain. The city holds that every spring on the island is the island's, and so the city's. The villages hold that the springs are theirs by the same custom that gives them their coves, and they have no seat on the Council to say so. The Vrellnes elder has sent word to the other villages that a spring-house that opens to one cart opens to all of them.
 
+:::secret
+The spring-house of Vrellnes has a cellar under its floor, and in it stand half the season's sealed dye-jars, which the village told a cloth-merchant's factor in the city had gone over the ridge to him. [[being-hvurnvrthm|Hvurnrinna Vrathumak]] has kept them back for a Provénzian buyer who has offered twice the factor's price at the Dvonvík quay in the spring, and the jars are one reason the spring-house stays locked: its cellar steps go down among them.
+:::
+
 ## Roads and Trade {#roads-and-trade}
 
 The cart road from the city climbs over the shoulder of Hlomfell and comes down to Dvonvík in half a day. The other villages are reached along the cliff paths from Dvonvík, on foot or by pony, or by boat around the headlands in a day's rowing. In a westerly gale no boat goes round, and the paths are bad in the wet.

@@ -44,6 +44,7 @@ The island and its waters are governed by the [[affiliation-calypsa|city-state o
 - **[[place-calypsashore|The South Shore]]**, the fishing villages and steadings of the southern coves.
 - **Hlomfell**, the ridge, where the herders' paths cross the island and the city's watchmen keep a fire-station that can see both coasts.
 - **[The Hounds]{.name data-type="place/feature"}**, a line of rocks off the northern headland that every pilot is licensed to avoid.
+- **[[place-btmlsswtr|The Bottomless Water]]**, a round of dark water off the western cliffs where the lead finds no bottom and the South Shore's boats drop no line.
 
 ## Current Situation {#present}
 
@@ -52,6 +53,10 @@ Kalipsa is rich, armed and anxious about money. The tonnage levy that pays for t
 The election that follows is the island's quarrel. [[being-knilthtvrn|Knilthorv Tvarnidrok]], head of the oldest house on the Council, means to succeed her. [[being-kubasornrd|Kubasor Norodari]], whose house has risen in a decade on the fur trade through [[place-sarmelis|Sarmelis]], means to stop him. The two are counting the same hulls: the Council's voices follow the tonnage census taken each spring, and three of the Norodari hulls went down on the Kalipsa Run in the autumn fogs. Whether the [[affiliation-bondsyndcts|Bond Syndicates]] pay for them, and whether Norodari can buy their replacements before the census, is before the arbitrators of the Sea-Law Hall.
 
 On the South Shore the quarrel is water. A dry summer left the springs low, and the city's water-carts have been drawing from village spring-houses that the villages say are theirs.
+
+:::secret
+The watchmen at the fire-station on Hlomfell saw the _Gannet_'s lights stop moving off the western cliffs in the middle watch on the night she lay over [[place-btmlsswtr|the Bottomless Water]], and saw them move again two hours later. They reported it to the Master of the Watch, who has told them to say nothing of it until the Harbormaster has spoken to the Council.
+:::
 
 ## Roads and Trade {#roads-and-trade}
 
@@ -71,6 +76,7 @@ The faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] are the island's
 
 - **The Hounds and the autumn fog.** The eastern approach is easy in clear weather and deadly in fog, and every year the fog takes a hull that would not wait for a pilot.
 - **The cliffs.** The western and northern coasts give no landing, and a ship driven onto them in a westerly is lost with her crew.
+- **The western passage.** The Harbormaster has closed it to the navy's galleys since the _Gannet_ came home from [[place-btmlsswtr|the Bottomless Water]] with her oars sheared and three men gone from the benches.
 - **Raiders.** Nordmen and [[lore-varokhiclt|Varokh]] boats work the coasts around Lísere Bay. Few come near the island, because its squadrons make the visit expensive, but a South Shore cove at night is not the city.
 
 ## History {#history}

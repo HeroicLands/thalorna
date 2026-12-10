@@ -380,6 +380,10 @@ than a king of seventy-five thousand who has all of his. Every ruler on the isla
 - **The Grukar.** The [[lore-grukaraelwyth|Grukar]] nests of the Central Highlands, the Peshtar Wilderness, the Aiòrnfells and the woods south of the lake are at war with every realm and tribe within reach.
 - **Seirasto.** The wardens of [[place-hallowwood|Seirasto]] watch the Durrask country and the Crown Road on the forest's northern edge, and turn back the carters who come down the road from Dùnmir.
 
+:::secret
+The Durrask raid on Aldorath's lower shore was bought. A baron of the lower lake shore pays [[being-kadrum|Kadrum]] in silver to keep his raiders off the baron's own manors and send them against his neighbors', and the mill burned in the autumn stood on a neighbor's land. Kadrum keeps the baron's name from the Gray Heads, because a Durrask who takes a lowlander's pay to spare him may not be sworn to again, and the shore barons who ask the king for men are asking him to defend them against a raid one of their own has paid for.
+:::
+
 ## See Also {#see-also}
 
 [[doc-aelwythadvguide|Eilwìth Adventurer's Guide]]

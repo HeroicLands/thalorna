@@ -3,7 +3,7 @@ shortcode: tarvenirgn
 name: {full: Tarvénia Region}
 type: place
 subType: region
-description: "Region of the Aureldian heartland—patchwork of independent fiefdoms, city-states, and free territories bound by shared Tarveni language and warrior culture."
+description: "The land of the oath stone, where every oath that matters is sworn on a stone held to be a piece of the Mother who is the mountains: three petty kingdoms, a free city and a free territory under an elected High King, whose crossbow companies keep their contracts to the letter."
 data:
   demonym: null
   lore:
@@ -38,7 +38,9 @@ data:
 
 ## Overview {#overview}
 
-Tarvénia is the land of the sellsword and the sworn word: three petty kingdoms, a free city and a free territory under an elected High King, whose crossbow companies serve in armies across [[place-ankrscntnnt|Ankaris]] on contracts they keep to the letter. It lies north-east of the [[place-provenzrgn|Provénzia Region]], south-east of the [[place-elavendre|Élavendre Region]] and west of the [[place-vylariargn|Viléria Region]], a land of rugged mountains, rich coastal areas, and fiercely independent peoples. The landscape is as varied as its people—dense forests, golden beaches, and high, windswept peaks are home to small, isolated villages and proud city-states. The Tarvenans trace their lineage back to ancient warrior tribes, and their culture prizes strength, resilience, and an unshakeable sense of freedom.
+Tarvénia is the land of the oath stone, and its mountain villages hold that the mountains hear what is sworn on them. The stones stand in the village squares, in the yards of the horse fairs and in the hall where the High King is chosen, and a Tarvenan who means what he says puts his hand on one. They hold that every stone is a piece of [[affiliation-menutsa|the Mother]], who is the mountains, who has only _yes_ and _no_, and who sends the hail for a lie. The crossbow companies swear their contracts on those stones before they go down to serve in armies across [[place-ankrscntnnt|Ankaris]], and they keep them to the letter, which is why they are hired. The wet south-western coast holds that the drowned come home in the fog, and its households keep a lamp in the seaward window to show them the way to the passage graves ([[affiliation-drownedroad|The Drowned Road]]).
+
+Three petty kingdoms, a free city and a free territory share the land under a High King whom the lords elect at the stone, and who has no army of his own. Tarvénia lies north-east of the [[place-provenzrgn|Provénzia Region]], south-east of the [[place-elavendre|Élavendre Region]] and west of the [[place-vylariargn|Viléria Region]]: gray limestone mountains on the north and west, hill country of barley farms and horse fairs below them, a rich river plain in the lowlands, and a long, dry southern coast.
 
 ## Geography {#the-land}
 
@@ -52,9 +54,13 @@ The climate is dominated by the Vilérian Sea—long, dry summers and mild winte
 
 ## Culture and Society
 
-The Tarvenans are fiercely independent and proud of their heritage. In contrast to the more refined and cultured people of Provénzia, they are known for their strength, resilience, and deeply entrenched sense of personal and communal freedom. Many of the great warriors and military leaders of Ankaris come from Tarvénia, and the region is home to skilled tacticians, mercenaries, and raiders.
+A Tarvenan's standing rests on what he has sworn and kept. The shepherds who settle a boundary, the dealers at [[place-thorgila|Thórgila]]'s horse fair, the captain who reads out a season's terms before the stone at [[place-tsaberis|Tsaberis]] and the lords who name a High King in [[place-lezkorahall|the High Hall]] all swear the same way, with a hand on the stone. The valleys hold a man forsworn on it accursed for the rest of his life, and they say that a stone moved by one man can be set right only by his son. A broken oath goes before [[affiliation-ordrsldwrd|the Order of the Sealed Word]], whose brothers keep the hall's roll between elections. That habit makes the companies valuable abroad and the lords hard to rule at home. The lowland clerks of [[affiliation-kingdmlnrk|Lyenrik]] prefer a written record to an oath, the mountain lords of [[affiliation-kngdmstrth|Asturath]] and the elders of the highlands distrust anyone who writes things down, and much of Tarvénia's politics is the argument between them.
 
-Politically, Tarvénia is a patchwork of semi-autonomous regions united under the loose authority of the [[affiliation-kingdmtrvn|Kingdom of Tarvénia]]. Three petty kingdoms—[[affiliation-kngdmstrth|Asturath]] (the mountainous heartland), [[affiliation-kngdmglvrn|Galvaren]] (the misty south-western shore), and [[affiliation-kingdmlnrk|Lyenrik]] (the fertile central lowlands)—share power with the [[affiliation-frctyvlthr|Free City of Valthari]] (a merchant port on the southern coast) and the [[affiliation-frtrtryskrth|Free Territory of Eskarath]] (an ancient highland people on the Élavendren border). They share a common language and a history of both collaboration and rivalry. The people of Tarvénia are united by their warrior culture and their defiance of outside rule—a trait that has made them difficult subjects for every empire that has tried to conquer them. Even the [[affiliation-vylarinmpr|Vilérian Empire]] at its height struggled to hold Tarvénia: it took the lowlands about 60 AF ([[lore-lowlandstaken|The Lowlands Taken]]), lost a legion in the mountains ([[lore-horngorgebtl|The Horn Gorge]]), and was driven out of the lowlands by the first High King, elected for the purpose ([[lore-tarvfallsawy|Tarvénia Falls Away]]).
+The country's faith is kept lower down than its temples. A village wise-woman asks the sick questions they can answer _yes_ or _no_ and is paid by the household she serves. A harbor teller of the Galvaren coast keeps the roll of everyone the sea has taken, and when she calls a crew in at the Night of Lanterns the courts treat its men as dead. A shepherd of the high valleys leaves cheese at the mouth of the Mother's cave on the way up to the summer meadow and again on the way down.
+
+No elder people lives on the peninsula, and nobody in it agrees why. No Senali grove and no Khazari gate is known between the Toravar and the sea. Human scholars place a [[lore-flkkhazar|Khazari]] hold somewhere in Tarvénia's peaks, and no Tarvenan has seen its door. The oath stones are older than the Tarveni tongue, and nobody claims to know who raised them. The wise-women's account is that the Mother will not suffer a folk that will not answer her _yes_ or _no_. The Eskárathi say their forebears found the highlands empty of anyone but the spirits of the places, and the [[affiliation-alndnwrdns|Áelendan Wardens]] of the Toravar say that the range was never anyone's to leave.
+
+Politically, Tarvénia is a patchwork of semi-autonomous regions united under the loose authority of the [[affiliation-kingdmtrvn|Kingdom of Tarvénia]]. Three petty kingdoms—[[affiliation-kngdmstrth|Asturath]] (the mountainous heartland), [[affiliation-kngdmglvrn|Galvaren]] (the misty south-western shore), and [[affiliation-kingdmlnrk|Lyenrik]] (the fertile central lowlands)—share power with the [[affiliation-frctyvlthr|Free City of Valthari]] (a merchant port on the southern coast) and the [[affiliation-frtrtryskrth|Free Territory of Eskarath]] (an ancient highland people on the Élavendren border). They share a common language and a history of both collaboration and rivalry. Lords who answer only for what they have sworn at the stone have made Tarvénia a difficult subject for every empire that has tried to conquer it. Even the [[affiliation-vylarinmpr|Vilérian Empire]] at its height struggled to hold Tarvénia: it took the lowlands about 60 AF ([[lore-lowlandstaken|The Lowlands Taken]]), lost a legion in the mountains ([[lore-horngorgebtl|The Horn Gorge]]), and was driven out of the lowlands by the first High King, elected for the purpose ([[lore-tarvfallsawy|Tarvénia Falls Away]]).
 
 Social structure varies by region. Coastal cities tend toward merchant oligarchies, while inland kingdoms are more traditionally feudal. Across Tarvénia, however, there is a strong tradition of [[lore-dilkorla|communal assembly]] where freemen have a voice in local governance.
 
@@ -116,6 +122,12 @@ On the western frontier the [[lore-summerwar|Summer War]] goes on. The barons of
 
 Valthari stands between the kingdoms and the sea trade. Lyenrik pays Valthari's harbor for every cargo it ships, and Galvaren cures its catch with salt that the salt ships bring from the southern coast, which its crown sells to the curing houses at a price the shipmasters resent. In the hills around [[place-olvestria|Ólvestra]] the barons shelter [[affiliation-blackflame|the Black Flame]], and the license of [[affiliation-ordrsldwrd|the Order of the Sealed Word]] is a political question at the crowns that must renew it.
 
+In the highlands of [[place-eskarath|Eskarath]] the guides of [[place-leparrun|Leparrun]] say that [[place-leparrunpass|The Pass of Leparrun]] above their village has stopped giving back lowland names since a surveyor's stakes went into its snow-patches, and most of them will take no lowlander over it.
+
+:::secret
+A Valthari house holds the paper on the High King's own valley, bought through a factor in [[place-vlthrtrzlqrtr|the Taruzeli Quarter]] from a steward who never told his lord, and it means to spend that debt on the city's charter. The same house sells salt to the curing houses of [[place-durvolka|Durvolka]] past the crown of Galvaren, and its silver is buying the herring crews' votes in the Masters' Hall. The [[affiliation-consejarath|Konsezarath]] knows none of it, and [[being-ganothervo|Ganoth Ervothandis]], king of Galvaren, does not know that the crown's salt is the target ([[scenario-whlhrthbrns|While the Hearth Burns]]).
+:::
+
 ## Notable Features
 
 The Mountain Kingdoms
@@ -164,6 +176,12 @@ The Eskárathi Highlands
 
 [[place-olvestria|Ólvestra]], [[place-polthamis|Polthamis]]
 : The city of the oath orders and the city of Árdavon's Great Temple
+
+[[affiliation-menutsa|The Mother]], [[affiliation-drownedroad|The Drowned Road]], [[affiliation-eskrthsprts|The Spirits of Eskarath]]
+: the folk faiths of the mountain villages, the Galvaren coast and the highlands
+
+[[place-leparrunpass|The Pass of Leparrun]]
+: the highland pass that gives back the names called on it
 
 [[skill-tarvenlng|Tarveni]]
 : Naming conventions

@@ -234,6 +234,10 @@ Galvaren and Lyenrik are rivals and each other's best customers. Lyenrik's grain
 
 At [[place-ezkoba|Ezkoba]], [[being-nelmaular|Nelma Ularris]], the senior harbor teller of the [[affiliation-drownedroad|Drowned Road]], is failing and has not named who will keep the coast's rolls after her. The courts of the kingdom take a teller's calling-in as proof of death, so the choice of her successor is also a choice about who is a widow.
 
+:::secret
+The ship that anchors outside the bay at night sails from [[place-threskon|Threskon]] with the salt of the Reeve's own house, and the silver the curing-house mistresses pay for it is buying the herring crews' votes for [[being-tsalaornet|Tsala Ornetis]], who stands against the king's candidate for one of Durvolka's three seats at the Long Table. The house wants a harbor side strong enough to force the crown out of the salt trade, so that Valthari sells to the curing houses directly. Ganoth Ervothandis does not know that the crown's salt is the target ([[scenario-nghtshp|The Night Ship]]).
+:::
+
 ## Commerce and Currency
 
 The Kingdom of Galvaren uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-scrip system through [[affiliation-danvar|the Danvar]]-member moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. The Kingdom of Galvaren is a post-imperial commonwealth member—it participates fully in the trade and banking infrastructure of the Vilérian system but is not subject to imperial governance or imperial taxation. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.

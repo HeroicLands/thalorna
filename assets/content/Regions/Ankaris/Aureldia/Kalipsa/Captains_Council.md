@@ -85,6 +85,13 @@ Between sittings the Harbormaster holds the harbor, the forts, the customs and t
 
 **The levy.** The tonnage levy has risen three years running to pay for the squadrons, and both parties promise to lower it. Hrundselda has told the Council that it cannot be lowered while the squadrons sail.
 
+:::secret
+
+- **The third chair.** [[being-knilthtvrn|Knilthorv Tvarnidrok]] has paid the apprenticeship fee of an arbitrator's grandson to sway the choice of the third arbitrator at the hearing on the lost hulls. He has been promised no verdict.
+- **The coasters.** A factor of the Norodari has paid [[being-flarnulthd|Flarnthann Ulthidrok]]'s dock gang to warp three coasters to another berth after they are counted, so that the tally-men count them twice. Whether [[being-kubasornrd|Kubasor Norodari]] knows of it is not established ([[scenario-kalipsahulls|The Third Night and the Spring Count]]).
+
+:::
+
 ## How a Party Meets It {#how-a-party-meets-it}
 
 Nobody outside the houses addresses the Council. A petition reaches it through a Councilor who will speak it, through the Clerk if it concerns a charter, or through the Harbormaster's office on the quay if it concerns the harbor, the customs or the navy. A party meets the Council in the long room of the customs house below the chamber, where captains wait to be called, factors wait for their captains, and the Clerk's men copy the census roll for anyone who pays the fee.

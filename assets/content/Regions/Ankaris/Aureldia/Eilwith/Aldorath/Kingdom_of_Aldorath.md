@@ -278,6 +278,10 @@ Aldrik Drething was crowned at Kings-hollow in 631 AF and has reigned since. He 
 - **The lake.** At the lake's northern end the reed-beds and their fishing are claimed by Aldorath's barons and by the free village of [[place-koldmere|Koldmir]], and nobody has drawn a line on the water.
 - **The trade.** Every Aldorathi hull that sails for the mainland out of [[place-greywater|Greiwater]] calls at [[place-ravenmoor|Reivònmuur]] first under the Synod's requirement.
 
+:::secret
+The First Seer's reading is clear, and she is withholding it. Three times since the autumn the mists have shown [[being-elfrunthrnl|Elfrun Thornli]] the hill behind the hall at [[place-kingsholow|Kings-hollow]] standing open and the boy at its foot with no crown. She does not know whether it means that the boy will never reign or that the crown is about to be asked for, and either reading, given to the king or to the Elder, becomes a weapon at the midsummer council.
+:::
+
 ## Population and Society
 
 Aldorath holds about **200,000** people, making it much the largest of Eilwìth's settled realms—half

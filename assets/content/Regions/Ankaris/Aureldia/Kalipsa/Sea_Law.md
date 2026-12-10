@@ -36,6 +36,10 @@ A hearing is held before three arbitrators, each party choosing one and the two 
 
 Only the Captains' Council may change a rule. It does so rarely, by a vote at a sitting, and the arbitrators then recite the rule as the Council changed it. The Council has never voted to write the Sea-Law down.
 
+:::secret
+The pilot rule on which the syndicates refuse the Norodari bonds has always been recited for a master who refused a pilot. No verdict in any arbitrator's recitation covers a pilots' boat that left its station before the master could hail it. The master arbitrators know that the hearing on the lost hulls will make new Sea-Law whichever way it goes, which is why none of them will say a word about the third chair.
+:::
+
 ## What It Does Not Do
 
 The Sea-Law is a law of trade. Theft, violence and murder on the island are tried by the city's own courts under the Harbormaster's officers, and treason and war are the Council's. A Sea-Law hearing decides who owes what to whom.

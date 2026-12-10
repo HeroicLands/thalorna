@@ -37,6 +37,10 @@ The hall's next great hearing is the loss of the three Norodari hulls in the aut
 
 The hearing matters to more than the parties. If the syndicates pay, the Norodari can buy hulls before the spring census and carry their voices into the Harbormaster's election. Each party has chosen its arbitrator, and the two arbitrators have not agreed on the third. The city says that both great parties of the Council have tried to buy one, and the master arbitrators have said nothing.
 
+:::secret
+The pilots' guild's roster for the nights of the losses shows a full watch, and it is false for the third night. On the first two nights the pilots' boat kept its station and the Norodari masters did not hail it. On the third the Guild Master, [[being-knurvhnrvn|Knurvorv Hnirvendik]], called the boat home early because his son was aboard and the fog frightened him, and the third hull was lost in the hours before dawn ([[scenario-kalipsahulls|The Third Night and the Spring Count]]).
+:::
+
 ## Dangerous Neighbors {#dangerous-neighbors}
 
 - **The quay on a hearing day.** A great hearing fills the hall and the quay outside it with crews of both parties, and the watch stands at the doors.

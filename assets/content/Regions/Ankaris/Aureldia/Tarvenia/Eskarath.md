@@ -36,6 +36,7 @@ The clans hold their own valleys, and their elders govern them. What touches the
 - [[place-gaztorai|Gaztorai]]: the high meadow where the Biltzarrath sits
 - [[place-ibotsain|Ibotsain]]: a village round a spring and its shrine
 - [[place-leparrun|Leparrun]]: a village below a pass, with a shrine on the pass
+- [[place-leparrunpass|The Pass of Leparrun]]: the saddle above it, where the guides call a party's names at the stone and the rock gives them back
 - [[place-gerdoibun|Gerdoibun]]: a village in a valley of oaks, with a shrine in its grove
 
 ## Current Situation {#present}

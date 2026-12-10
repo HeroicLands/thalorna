@@ -240,6 +240,10 @@ Lezkora holds two courts. The High King of [[affiliation-kingdmtrvn|Tarvénia]],
 
 The lords of the lowlands, whose king [[being-zenotholtr|Zenoth Oltris]] means to stand at the next election, have begun sending their men up the road one and two at a time. At the eastern edge the Warden of the March, [[being-estarildomi|Estaril Dómivar]], holds the road at [[place-kavrenath|Kávrenath]] against smugglers, deserters and refugees, and in the high valleys the companies are abroad under contract.
 
+:::secret
+A Valthari house holds the paper on Ularrek Garrundeta's own valley, bought through a factor in [[place-vlthrtrzlqrtr|the Taruzeli Quarter]] from a steward who never told his lord. The house means to spend the debt on the city's charter, and the day it calls the note is the day a company from the old king's valley forfeits its contract on Valthari's idle quay. Alzemo Zolduregi does not know of the debt, and what he does when he learns of it is the Game Master's to settle ([[scenario-whlhrthbrns|While the Hearth Burns]], [[scenario-crssbwsndlqy|Crossbows on an Idle Quay]]).
+:::
+
 ## Commerce and Currency {#commerce}
 
 The Kingdom of Asturath uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-scrip system through [[affiliation-danvar|the Danvar]]-member moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. It is a post-imperial commonwealth member—it takes part fully in the trade and banking of the Vilérian system but is not subject to imperial governance or imperial taxation. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.

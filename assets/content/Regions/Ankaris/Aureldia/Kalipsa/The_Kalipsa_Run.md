@@ -63,6 +63,10 @@ Kalipsa's squadrons patrol the approaches to the island and the mouth of the bay
 
 The Run's quarrel this year is the autumn's losses. Three Norodari hulls went down in the fog off the eastern approaches within a fortnight, with their crews and their grain. [[affiliation-bondsyndcts|The Bond Syndicates]] that wrote the hulls' bonds have refused to pay before the loss is heard at [[place-sealawhall|the Sea-Law Hall]], and the pilots' guild says that none of the three masters took a pilot. The Norodari say the pilots' boat was not on its station, and the hearing will decide who pays.
 
+:::secret
+The pilots' boat kept its station on the first two nights of the losses, and the Norodari masters did not hail it. On the third night the pilots' Guild Master called it home early because his son was aboard, and the third hull went down in the hours before dawn with no pilot to hail. The pilots' roster shows a full watch.
+:::
+
 ## Dangers {#dangers}
 
 - **The autumn fog** on the eastern approaches, where the Hounds lie a cable's length from the deep channel.

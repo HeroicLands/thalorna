@@ -39,6 +39,12 @@ The oil is the quarrel. Olive oil from the south has risen in price two years ru
 
 Snurvinda Druskaruk has refused it. A fish-oil flame burns redder than the Lantern's, and she holds that a master who has steered by the clear yellow light all his life might take a red light on the headland for a ship on fire, or for another headland, and put his hull on the Hounds. [[being-hrundthrsk|Hrundselda Thraskumak]] has kept the olive oil coming at the old price out of the harbor revenue, and the treasurers have told the Council so.
 
+:::secret
+The Druskaruk keep a second charge that the city has never written into the office. On some nights of fog a second light shows on the headland, the Lantern's own clear yellow, standing a cable's length seaward of the tower over the Hounds, and a master who steers for it puts his hull on the rocks. It does not answer a shutter. The keeper's duty, passed from each keeper to the next in the family, is to shutter and unshutter the true lamp in the family's count whenever the second light shows, and the family has taught the count to the masters of the old houses and to nobody else. Snurvinda has seen the second light four times in twenty years. Whether it showed on the nights the Norodari hulls were lost is the Game Master's to settle, and the losses stand as the Sea-Law Hall hears them whatever the answer.
+
+Nobody agrees what it is. The Druskaruk hold that the families of the first fire owed the Hounds a light and that the second one is the Hounds' own. The old houses' masters who know the count hold that it is the Lantern's reflection on a bank of fog. The South Shore holds that it is the drowned of the Hounds, showing a door. Whatever it is, the newer houses' masters do not know the count, and if the Norodari learned that the old houses steer by a signal kept from them, the quarrel on the Council would take a new shape.
+:::
+
 ## Dangerous Neighbors {#dangerous-neighbors}
 
 - **The Hounds**, below the headland, which have taken more hulls than any raider.

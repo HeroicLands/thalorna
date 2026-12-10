@@ -130,13 +130,13 @@ The [[affiliation-ordoarcanis|Thordimalon]] maintains chapters across most Aurel
 
 ## Current Situation {#present}
 
-Each land has quarrels of its own that shape its season, and three more cross the lands. Each land's own note tells its quarrels in full.
+Each land has quarrels of its own that shape its season, and a danger that is not a quarrel between crowns and that no election settles. Three more quarrels cross the lands. Each land's own note tells its troubles in full.
 
-- **[[place-tarvenirgn#present|Tarvénia]].** The High King, [[being-ularrekgarr|Ularrek Garrundeta]], is old and holds his court at [[place-lezkora|Lezkora]] as the guest of [[being-alzemozold|Alzemo Zolduregi]] of Asturath, while [[being-zenotholtr|Zenoth Oltris]] of Lyenrik means to stand at the next election.
-- **[[place-provenzrgn#present|Provénzia]].** [[being-kralenldrvn|Kralen Lédravren]] reigns over a Council of Peers that cannot find a majority, and a Princess of [[place-gwefavel|Gefavel]] means to win back the standing her line lost.
-- **[[place-elavendre#present|Élavendre]].** The royal house of Kírethel, the Bardic Colleges, the Grove Council and the Áelendan hold their own magical traditions against the Thordimalon's claim to oversee them.
-- **[[place-eilwith#present|Eilwìth]].** [[being-velisndorrvl|Velisande Orravel]], Prime of Dúnavarre's Synod, holds every crossing through [[place-ravenmoor|Reivònmuur]] and presses the war on the Seilvri; [[being-aldrikdrthng|Aldrik Drething]] asks the barons of Aldorath to accept his son as king-to-be; [[being-godstanhrdl|Godstan Hardli]] wants another legion raised for Ondareth's northern frontier; [[being-draskmilglrv|Draskmil Glarvendik]] means to put the High Jarl's seat to the [[lore-midsumar|Midsomar]] moot; and the Grukar nests are at war with every realm.
-- **[[place-calypsaisle#present|Kalipsa]].** The term of the Harbormaster, [[being-hrundthrsk|Hrundselda Thraskumak]], ends at the spring sitting, where [[being-knilthtvrn|Knilthorv Tvarnidrok]] means to succeed her and [[being-kubasornrd|Kubasor Norodari]] means to stop him over the tonnage census, and the levy under the quarrel pays for the squadrons on which northern Élavendre's coast depends.
+- **[[place-tarvenirgn#present|Tarvénia]].** The High King, [[being-ularrekgarr|Ularrek Garrundeta]], is old and holds his court at [[place-lezkora|Lezkora]] as the guest of [[being-alzemozold|Alzemo Zolduregi]] of Asturath, while [[being-zenotholtr|Zenoth Oltris]] of Lyenrik means to stand at the next election. On the Galvaren coast a herring boat whose crew was called in as drowned has come home to [[place-durvolka|Durvolka]] through the fog with four of its six aboard, and three drowned men wait in the teller's cellar because the passage grave at the top of the Lantern Stair has lost its spider and its door is not kept ([[affiliation-drownedroad|The Drowned Road]]).
+- **[[place-provenzrgn#present|Provénzia]].** [[being-kralenldrvn|Kralen Lédravren]] reigns over a Council of Peers that cannot find a majority, and a Princess of [[place-gwefavel|Gefavel]] means to win back the standing her line lost. In the north the [[place-bldfldyharvalen|Blood-field of Yarvalen]] is withering the country around it faster every year, and the families of the farms nearest it are walking to [[place-batarencity|Bataren]] with nothing to sell.
+- **[[place-elavendre#present|Élavendre]].** The royal house of Kírethel, the Bardic Colleges, the Grove Council and the Áelendan hold their own magical traditions against the Thordimalon's claim to oversee them. On the Lísere coast one of the two Wardens who keep [[place-fndr|the Fen Door]], the cleft in the bog forest through which fell things come on the dark nights, was killed there at midwinter, and the other keeps it alone with two dogs until the passes open and the relief can come down.
+- **[[place-eilwith#present|Eilwìth]].** [[being-velisndorrvl|Velisande Orravel]], Prime of Dúnavarre's Synod, holds every crossing through [[place-ravenmoor|Reivònmuur]] and presses the war on the Seilvri; [[being-aldrikdrthng|Aldrik Drething]] asks the barons of Aldorath to accept his son as king-to-be; [[being-godstanhrdl|Godstan Hardli]] wants another legion raised for Ondareth's northern frontier; [[being-draskmilglrv|Draskmil Glarvendik]] means to put the High Jarl's seat to the [[lore-midsumar|Midsomar]] moot; and the Grukar nests are at war with every realm. On the Central Highlands the nest at [[place-kingsdelf|Kingsdelf]] has taken foals off the runs all winter and killed a herder at the spring-head, and its spawner has laid more raiders for the grass.
+- **[[place-calypsaisle#present|Kalipsa]].** The term of the Harbormaster, [[being-hrundthrsk|Hrundselda Thraskumak]], ends at the spring sitting, where [[being-knilthtvrn|Knilthorv Tvarnidrok]] means to succeed her and [[being-kubasornrd|Kubasor Norodari]] means to stop him over the tonnage census, and the levy under the quarrel pays for the squadrons on which northern Élavendre's coast depends. In the autumn a galley of those squadrons came home from [[place-btmlsswtr|the Bottomless Water]] off the island's western cliffs with her oars sheared and three men gone from the benches, and the western passage to Eilwìth is closed to the navy until the spring.
 
 Three quarrels run through more than one land.
 
@@ -145,6 +145,13 @@ Three quarrels run through more than one land.
 **The northern edge.** The Nordmen hold Stormveld and raid the coasts of Élavendre, and Kalipsa pays them no tribute.
 
 **The Tarvénian and Provénzian frontier.** The barons of the Western March go down the passes into the Talote every season the snow allows, in the [[lore-summerwar|Summer War]], by a road that Provénzia's walls at [[place-durvalis|Durvalis]] stand on.
+
+:::secret
+
+- **The Fen Door.** What killed the Warden at midwinter came through the cleft and is still on this side. By day it lies in the black water of Olvalonke, and on dark nights it hunts the forest edge toward the shore and keeps out of the beacons' light. Kéldira cannot hunt it and keep the watch at once, and while she sits by the cleft nothing else comes through. If the watch is left for a night, something else does.
+- **Yarvalen.** The Sacred Forge is right: the cult of the Black Flame woke the field and is rousing it on purpose, drawing power from the country it kills.
+
+:::
 
 ## Trade
 
@@ -177,6 +184,15 @@ Aureldia's [[lore-bloodfield|blood-fields]] lie mostly in Provénzia, which has 
 ## Reckoning
 
 Aureldia uses the **Vilérian Calendar**—the AF/BF system established by the [[affiliation-vylarinmpr|Vilérian Empire]] after its founding, now universally adopted across the region. See [[affiliation-vylarinmpr#the-vylarian-calendar|the Vilérian Empire's calendar]] for the full reckoning.
+
+## Hooks {#hooks}
+
+- **A door that is kept.** [[being-lizelavolk|Lizela Volkemis]], the harbor teller of Durvolka, will not say three drowned men in at the passage grave on the Lantern Stair until its door is kept again, and the nearest grave with a spider is two days' walk up the coast.
+- **The watch at the cleft.** [[being-keldiradhar|Kéldira]] keeps the Fen Door alone until the thaw, sleeping by day in the turf hut, and an Order scholar has hired guards on the Lísere coast to camp at the mound and watch what comes through.
+- **The charge nobody takes up.** [[being-trztrvls|Taroze Torvilis]] preaches every morning at Bataren that the Black Flame is rousing Yarvalen, and wants a witness who will make someone with authority listen.
+- **A horse's price.** The fair-court at Stoniford pays a horse's price for the head of [[being-greytusk|Whitejaw]], the old Hushk who leads the Kingsdelf nest's raids onto the runs.
+- **The western passage.** [[being-hrundthrsk|Hrundselda Thraskumak]] wants the western passage open before the spring escort to Eilwìth sails, and needs to know first what lies under the Bottomless Water.
+- **The next election.** [[being-zenotholtr|Zenoth Oltris]] means to stand when the old High King dies, and wants to learn what each lowland lord's voice will cost him before the lords are called to the stone.
 
 ## See Also {#see-also}
 

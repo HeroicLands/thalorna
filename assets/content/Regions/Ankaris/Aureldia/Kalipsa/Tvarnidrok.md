@@ -75,6 +75,10 @@ The head of the house is Knilthorv Tvarnidrok, who sits on the Council and leads
 
 **The Gull's loss.** The Syndicate of the Gull has asked the Two Ships to share its autumn losses, and Tvarnidrok, which holds the Two Ships' book, would rather the Gull paid nothing for the Norodari hulls at all.
 
+:::secret
+Knilthorv is not waiting on a verdict for the census rule. He is working on the hearing as well, and he has paid the apprenticeship fee of an arbitrator's grandson to sway the choice of the third arbitrator. He has been promised no verdict ([[scenario-kalipsahulls|The Third Night and the Spring Count]]).
+:::
+
 ## History as Told {#history}
 
 The house recites its line to the Nordmen who first tied up in Kalipsa's harbor, and it says it was old when the Council first sat. It fought on the winning side of [[lore-calypsacivilwar|the civil war]] of about 390 AF that gave the Harbormaster a single term, and four of its heads have held the office since. Its Malagnan marriage brought it the northern trade, and the house has stayed out of every Nordmen quarrel since with the care of a house that has kin on both sides.

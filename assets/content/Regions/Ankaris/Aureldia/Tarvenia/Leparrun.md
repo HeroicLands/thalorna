@@ -37,6 +37,9 @@ The elders of Leparrun's clans lead it, settling what the young dispute from the
 [[affiliation-eskrthsprts|The Spirits of Eskarath]]
 : the faith its shrine belongs to
 
+[[place-leparrunpass|The Pass of Leparrun]]
+: the saddle above the village, its stone and the counting
+
 [[scenario-gftfrldrs|A Gift for the Elders]]{.show}
 : a scenario: a factor's gift and a toll-road over Leparrun's pass
 

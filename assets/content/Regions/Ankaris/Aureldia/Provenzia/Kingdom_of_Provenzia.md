@@ -342,6 +342,14 @@ Kralen Lédravren has reigned since 629 AF, when his uncle Vélarik III died wit
 
 The kingdom's place as a crossroads of trade, with mineral wealth in the eastern uplands, makes it a prize as well as a power.
 
+:::secret
+
+- **The Earl's vote.** The Earl of Hárivren's price is simple: his vote goes to whichever party will refuse to second the Forge's petition against the fire ceremonies.
+- **The client.** [[being-lrrmtlms|Lorrame Tulemis]], a Válaren merchant and the Earl of Degavel's client, has hired three hulls without colors to stand off Válaren so that no house there can lend to the crown, and the Treasurer must go to the Council for a levy instead. The same man has bought a cupbearer to dose the Earl of Hárivren's champion at the Lordeme. If either comes out, the Earl of Degavel loses Hárivren's vote and probably the office of First Peer ([[scenario-siegevalrn|The Siege of Válaren]], [[scenario-prvnzngrndgms|The Provénzian Grand Games]]).
+- **The sealed writ.** The Chancellor sealed a writ of the Order for a survey of Mount Hidraven's springs, which broke the arrangement that keeps the kingdom's water, and the writ lies in the ice above the great spring in a dead surveyor's satchel. The Degavel party would use it against him at once ([[scenario-crsmnthydrvn|The Curse of Mount Hidraven]]).
+
+:::
+
 ## The Two Peoples
 
 The kingdom holds two peoples who share a Charter and not much else. The **Tanevar** are the old people of the country. They remember their petty kings, broken at [[lore-tiravlenbattle|Tiravlen]], and the habit of governing themselves in their own valleys. The **Provénzians** are the city-dwellers, the heirs of the old Vilérian province ([[lore-aurelianefound|The Founding of Aurelane]]), and the crown governs from their cities. The Tanevar hold that the Charter was the cities' and that the country was not asked ([[lore-charterwar|the War of the Charter]]).

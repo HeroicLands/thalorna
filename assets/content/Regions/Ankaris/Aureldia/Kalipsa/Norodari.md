@@ -74,6 +74,10 @@ Kubasor Norodari heads the house, and he took its seat on the Council when its t
 
 **The furs.** The furs the house carries come across the bay to Sarmelis in small boats from [[lore-varokhiclt|Varokh]] hands, and a good part of them leaves the outer quay unentered at the crown's tally-house. The old houses say so in the Council when it suits them, and their own factors buy from the same boats.
 
+:::secret
+Without the bonds on the three lost hulls the house owes more than it is worth. Kubasor Norodari borrowed against those bonds to order the hulls on the Thraskumak slips, and its lenders will not wait past the census. A Norodari factor has also paid a dock gang to warp three coasters to another berth after the tally-men count them, so that they are counted twice; whether Kubasor knows is not established ([[scenario-kalipsahulls|The Third Night and the Spring Count]]).
+:::
+
 ## History as Told {#history}
 
 The house began with Kubasor's mother, a factor at Sarmelis who bought furs from the boats when the old houses would not, and took the trade name the outer quay gave her. She bought her first hull on money borrowed from the city's moneylenders, and her son bought the rest.

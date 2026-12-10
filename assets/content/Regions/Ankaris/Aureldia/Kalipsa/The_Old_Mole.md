@@ -67,3 +67,11 @@ The inner face of the mole is a working quay: deep-sea hulls berthed two deep, p
 
 [[scenario-kalipsahulls|The Third Night and the Spring Count]]{.show}
 : a scenario: three lost hulls, a disputed pilot roster and a census before the Sea-Law Hall
+
+# Readings of the Old Mole {#truth .secret}
+
+The setting fixes no answer to who laid the old courses or what the carving says. The evidence is the same under every reading. No weed and no barnacle grows on the old courses below the waterline, though both crowd the city's upper work a hand's breadth above them. When the present master mason's father drilled an old block for a ring-bolt, the dust came out dry at high water and at low. The carving on the turned face is in the same characters as the faces along the ledge, but laid in rings rather than lines, and one sign stands at the center of each ring.
+
+- **The colony.** The city's tradition holds that the refugees of a Helionite colony laid the mole with a craft since lost. If so, the carving is their writing, a faithful copy of the turned face can be set beside the records of [[lore-daughtercts|the Daughter-Cities]], and a scholar might read it in a lifetime.
+- **Older than any colony.** The Order's factor suspects that the old courses are older than any human settlement in the west, and she has said so only in her letters to the Order. If so, the copy is worth far more to the Order than to the city, and the Council's standing order becomes the Order's obstacle.
+- **The ward.** The old dockers and the South Shore hold that the characters keep the sea out of the stone, and that the rings on the turned face are the strongest of them. If so, wedging the block and covering the face harms nothing, but a piece cut out of a carved face lets the sea into the old courses, and the mole begins to fail from that block outward.

@@ -135,6 +135,13 @@ Local governance varies wildly. Some territories are ruled by hereditary lords i
 
 The High King is old. The electors chose [[being-ularrekgarr|Ularrek Garrundeta]], a lord of Asturath's high valleys, because each of the greater candidates could block the others. He holds his court in the High Hall as the guest of the king of Asturath, [[being-alzemozold|Alzemo Zolduregi]], and passes through that king's gate. The king of Lyenrik, [[being-zenotholtr|Zenoth Oltris]], means to stand at the next election, and the lowland lords have begun sending their men up the road to Lezkora one and two at a time.
 
+:::secret
+
+- **The ledge.** The outer stone of the ledge beside the High King's chair in the High Hall has been worked with a chisel this spring, and [[being-hurdathol|Hurda Tholmaris]], the Keeper of the Hall, knows that one of the two High Kings who died on that ledge did not fall. Who worked the stone, and whether Ularrek knows, is the Game Master's to settle.
+- **The terms in writing.** Zenoth Oltris's clerks have written the terms of the crown fair, so that every word is the old word and the keeping of them is Lyenrik's. The Herald Emeritus, [[being-ervothotholm|Ervotho Tholmaris]], brought the old king a copy and Ularrek has read it, and [[being-kolsailthe|Kolsa Iltheris]], a clerk of the Court of Pleas who copied it, will swear to it ([[scenario-whlhrthbrns|While the Hearth Burns]], [[scenario-trmsnwrtng|The Terms in Writing]]).
+
+:::
+
 ## The Five Regions
 
 The kingdom is divided into five semi-autonomous regions, each with its own government and character. All owe nominal allegiance to the High King, but in practice they run their own affairs and cooperate (or quarrel) as circumstances demand.

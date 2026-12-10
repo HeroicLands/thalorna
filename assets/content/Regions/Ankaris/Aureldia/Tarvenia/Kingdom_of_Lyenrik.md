@@ -225,6 +225,13 @@ King [[being-zenotholtr|Zenoth Oltris]] means to stand at the next election of a
 
 On the plain the Towerkeepers keep their beacons lit and take the light-due. The crown of Lyenrik and the crown of Galvaren quarrel over the tolls on the one road between them, and each is the other's best customer.
 
+:::secret
+
+- **The terms.** The king's clerks have written the terms of the crown fair for the next election, so that every word is the old word and the keeping of them is Lyenrik's. Outside the king's own counsel the draft has been read by the Herald Emeritus, [[being-ervothotholm|Ervotho Tholmaris]], who brought the old king a copy, by the old king himself, and by [[being-kolsailthe|Kolsa Iltheris]], a clerk of the Court of Pleas at Torvaleth who copied it twice, refused a third copy and will swear to it ([[scenario-trmsnwrtng|The Terms in Writing]]).
+- **The road.** [[being-hiltheratsol|Hilthera Tsoluregi]], the Master of Commerce, has had a road surveyed over [[place-leparrunpass|The Pass of Leparrun]] to the Élavendre border, and her factor asks the Biltzarrath for it as a toll-road for trade. She knows what her factor does not: the terms a High King swears allow the ban only against an enemy from outside Tarvénia, and a road a host can use would let a king's men into the highlands without asking ([[scenario-gftfrldrs|A Gift for the Elders]]).
+
+:::
+
 ## Commerce and Currency {#commerce}
 
 The Kingdom of Lyenrik uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-scrip system through [[affiliation-danvar|the Danvar]]-member moneylenders chartered under [[affiliation-tevran|the Tevran Maldor]]. The kingdom is a post-imperial commonwealth member—it participates fully in the trade and banking infrastructure of the Vilérian system but is not subject to imperial governance or imperial taxation. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.

@@ -41,6 +41,10 @@ The city is counting hulls. [[being-hrundthrsk|Hrundselda Thraskumak]]'s term as
 
 Every house on the quay has taken a side. The yards of [[affiliation-hsethraskumak|Thraskumak]], the Harbormaster's own house, are building two of the Norodari hulls, and the old houses say so in the taverns as well as the Council. The tonnage levy has risen three years running, and both candidates promise to lower it.
 
+:::secret
+The city's cisterns are lower than the Harbormaster has told the Council. After the dry summer the Watch's count of the public cisterns stands at about half of what a city of this size drinks through a winter, and the water-carts were sent over the ridge because there was no other water to be had short of buying it by the cask off the ships. If the South Shore's spring-houses stay shut and the spring is dry, the city buys its water at sea before the census.
+:::
+
 ## Order and Law {#order-and-law}
 
 The Harbormaster's officers keep the city. The Master of the Watch commands the city guard and the garrisons of the forts, the Customs Officer collects the dues on every hull and cargo, and both answer to the Harbormaster. The city's courts try theft, violence and murder under the Harbormaster's officers, and the [[lore-sealaw|Sea-Law]] governs everything about ships, shares, cargoes and bonds, heard by the arbitrators at the Sea-Law Hall.

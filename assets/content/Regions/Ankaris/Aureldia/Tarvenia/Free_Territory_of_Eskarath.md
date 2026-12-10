@@ -140,6 +140,13 @@ The [[affiliation-ordoarcanis|Thordimalon]] has never established a presence in 
 
 The arrangement with the crown stands. When the lords of Tarvénia elect a High King, the Speaker of the Biltzarrath goes up to Lezkora to hear the terms of the crown sworn, because the old arrangement with Eskarath is one of them ([[affiliation-kingdmtrvn|Kingdom of Tarvénia]]). The terms allow the ban only against an enemy from outside Tarvénia, and the Biltzarrath weighs every call against them before its Host-Caller summons a single warrior. The Thordimalon, which catalogues and licenses magic where it is established, has never established itself here, and the Eskárathi refuse to submit their own traditions to it.
 
+:::secret
+
+- **The road.** Lyenrik's factor asks the Biltzarrath for a toll-road over [[place-leparrunpass|The Pass of Leparrun]] as a matter of trade. His mistress, Lyenrik's Master of Commerce, wants it because a road a host can use would let a king's men into the highlands without asking, and the terms the High King swears allow the ban only against an enemy from outside Tarvénia. The factor does not know it.
+- **The spring.** The clan that has drawn from Ibotsain's spring out of turn also took the offering from the spring's shrine before dawn, and its elder, [[being-zorganotsan|Zorgan Otsanena]], takes that as a sign that the spirit of the place hears his claim. The factor has sat at his hearth twice and offered to pay the blood his clan owes in a feud it cannot end ([[scenario-gftfrldrs|A Gift for the Elders]]).
+
+:::
+
 ## How It Is Held {#how-it-is-held}
 
 A household holds its own flock and its own people, and its head speaks for them in the valley. The elders of a clan settle what the young dispute, and send some of their number to the Biltzarrath as delegates. Four posts are held from among them: delegates hold the Speaker of the Council, the Host-Caller and the Truce-Warden, and an elder holds the Water-Warden, who keeps the peace between clans over a shared spring.

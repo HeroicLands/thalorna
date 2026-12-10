@@ -359,6 +359,10 @@ Outside the Council chamber, power is diffuse. Guilds of shipwrights, chandlers,
 
 Under the election lies money. The tonnage levy that pays for the navy has risen three years running, and the houses that pay most of it want it lowered. The Harbormaster holds that it cannot be lowered while the squadrons sail. On the South Shore the villages and the city are at odds over the water of the village springs after a dry summer.
 
+:::secret
+The Harbormaster is right that the levy cannot be lowered, and the accounts the Council sees understate it. The refit of the galley _Gannet_, which came home from [[place-btmlsswtr|the Bottomless Water]] with her oars sheared, is not in them, and neither is the oarsmen's pay for the days every escort to Eilwìth now lies in harbor waiting for a wind that lets it stand out clear of the western cliffs. Hrundselda Thraskumak has kept both off the roll until the spring sitting, because either one put before the Council now becomes a weapon for the old houses in the election.
+:::
+
 ## Law {#law}
 
 Disputes between merchant houses are settled by arbitration under the [[lore-sealaw|Sea-Law]], a body of commercial custom with no single textual source but a dense and consistent oral tradition maintained by the city's small, prickly caste of professional arbitrators. Its verdicts, given at the Sea-Law Hall, are not binding outside the city, and in practice they are honored across half the northern shipping world because no captain can afford what defying them costs. Only the Captains' Council may change a rule of it. Theft, violence and murder are tried by the city's courts under the Harbormaster's officers.

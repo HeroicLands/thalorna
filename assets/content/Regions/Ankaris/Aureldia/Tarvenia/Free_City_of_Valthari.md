@@ -186,6 +186,10 @@ The High King has not come down to his hall at [[place-lezkora|Lezkora]] for a m
 
 Closer to home, the seamen of the port refuse to sign on until the ship-owning houses raise the crew's share. The city's neighbors have their own grievances against its houses: the wine growers of [[place-enthara|Enthara]] are in debt to them, the King of Lyenrik will not let them dig a channel past the toll at [[place-bruthena|Bruthena]], and the crown of [[place-galvaren|Galvaren]] buys its salt from the city's coast and quarrels with its price ([[place-valthari|Valthari]], [[place-threskon|Threskon]]).
 
+:::secret
+One of the city's houses is playing its own game under the Konsezarath's argument. It holds the paper on the High King's own valley, bought from a steward who never told his lord, and means to spend it on the charter. Through the Reeve of [[place-threskon|Threskon]], who is of the same house, it sells salt to Durvolka's curing houses past the crown of Galvaren and buys the herring crews' votes with the silver. The Konsezarath knows none of it ([[scenario-whlhrthbrns|While the Hearth Burns]], [[scenario-nghtshp|The Night Ship]]).
+:::
+
 ## Law {#law}
 
 The charter gives the city its own courts, and they sit at [[place-charterhall|the Charter Hall]]. Disputes between houses go to the Arbitrators under the commercial custom, and the Konsezarath enforces their rulings. Every other case goes to the city's court in the same hall, and a foreigner's case is heard there like a freeman's.
