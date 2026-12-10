@@ -435,5 +435,5 @@ Each of the four Princes wants him, and favor to one is read by the other three 
 ## Plot Hooks
 
 1. **The anteroom.** An officer of one Prince wants a party to learn what an officer of another Prince brought to the Caste-Registrar's anteroom, and what he carried away.
-2. **The misfiled roll.** A household's entry has gone to the wrong district in the work of the new era, and the household has no standing in Zhowen's courts until the Caste-Registrar's clerks find it.
+2. **The misfiled roll.** A household's entry has gone to the wrong district by a clerk's error, and the household has no standing in Zhowen's courts until the Caste-Registrar's clerks find it.
 3. **The embassy's caste.** The Dúnavarre embassy's members are unclassified until a bureau says otherwise. The Prince of Doulwen wants them classified high and quickly, and the other three Princes want the classification delayed.

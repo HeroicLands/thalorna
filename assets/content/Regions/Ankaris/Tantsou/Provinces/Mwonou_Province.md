@@ -87,7 +87,7 @@ The Prince of Mwonou and the Prince of [[affiliation-kwozhengprv|Kwozheng Provin
 
 ## History {#history}
 
-The province's past is known through the records of its districts, which date by reigns and give no year. The frontier register at [[place-kwisen|Kwisen]] has been kept without a gap for four hundred years.
+The province's past is known through the records of its districts. The district annals are entered under the reigning Emperor's year, and the court's filings give the year of the dynasty as well. The frontier register at [[place-kwisen|Kwisen]] has been kept without a gap for four hundred years.
 
 [[lore-annaljenshou|The Annal of Jenshou]] records the reign of [the Houweng Emperor]{.name data-type="being/npc"}, of a dynasty long since passed to another house. In the third year of that reign a Prince of the province began an ancestral hall at Mwonou, nine terraces high, and for the next three years he called the corvée of [[place-jenshou|Jenshou]] upriver to build it; in two of those years the dikes of Jenshou were not mended. The hall was dedicated in the sixth year with nine bells hung in it. In the seventh year it rained for nineteen days, [[place-tabletbank|the Tablet Bank]] above Jenshou opened, and two thousand six hundred and ten people of the district were not found at the count. The Prince's court judged the loss and gave the magistrate of Jenshou Rwising, and the next year the Prince sent nine thousand measures of grain from the provincial granaries to the district. The annal enters the hall to nobody's credit.
 

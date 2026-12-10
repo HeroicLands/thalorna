@@ -395,7 +395,7 @@ Yanzho (Cloud Dragon) is the Retired Emperor of the [[affiliation-tantsouempr|Em
 
 ## The Withdrawal
 
-**The newest entries.** The chancellery reckons the years by the reigning Emperor, and each reign is its own era. Yanzho's withdrawal and the young Emperor's accession are the newest entries in the record, and they opened the era the chancellery is still cross-referencing to the old one.
+**The newest entries.** The chancellery reckons the years by the dynasty, and the era is the [Sileng]{.name data-type="affiliation/lineage"}'s; the reigning Emperor's year is given beside it. Yanzho's withdrawal and the young Emperor's accession, in Year 369 of the Sileng Dynasty, are among the newest entries in the record. They ended Yanzho's regnal count and began Tengrau's, and the Sileng count runs on unbroken.
 
 **The background.** He holds no office in the empire's governance. The Princes press their claims on the young Emperor, not on him, and the court's game turns around the throne and not around its former holder.
 
@@ -419,13 +419,13 @@ He is of the first caste, and he knows the enclave, the Princes and the Speaker'
 
 ### Weaknesses
 
-He holds no office. What he once decreed is filed under an era that is closed.
+He holds no office. What he once decreed stands on the record of his reign, and he can add nothing to it. Papers still addressed to him go to the hall of the chancellery that keeps his household's papers, and nothing filed there comes before the throne.
 
 ## Social
 
 ### Court
 
-- [[being-tengrauemp|Tengrau]]: the young Emperor, who reigns in the era his withdrawal opened.
+- [[being-tengrauemp|Tengrau]]: the young Emperor, who reigns in his place.
 
 ### Affiliations
 
@@ -433,6 +433,6 @@ He holds no office. What he once decreed is filed under an era that is closed.
 
 ## Plot Hooks
 
-1. **The old era's filing.** A petition granted under Yanzho's reign waits in the chancellery while its clerks cross-reference it to the new era, and the household that holds it asks a party to learn whether the grant still stands.
+1. **The old reign's grant.** A household that holds a petition granted in Yanzho's reign finds a rival claiming that the grant lapsed with his withdrawal, and asks a party to find the grant's entry in the chancellery and learn whether it still stands.
 2. **The quiet household.** A Prince's officer wants to know which of the other Princes has called on the Retired Emperor this season. Only the Zhazho and their attendants enter the enclave, and an attendant who crosses back to the shore can be asked.
-3. **The two eras.** A Tanchei of the chancellery has found a filing entered under both eras at once, and wants a party to carry the question of which era holds it to an office that will answer.
+3. **The two dates.** A Tanchei of the chancellery has found a filing whose year of the Sileng Dynasty and year of the Yanzho Emperor do not agree, and wants a party to carry the question of which date holds to an office that will answer.

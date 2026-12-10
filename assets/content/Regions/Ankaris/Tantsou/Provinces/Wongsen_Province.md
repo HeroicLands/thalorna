@@ -160,7 +160,7 @@ The province's strength is water. Among the Prince's [[lore-wanduo|Wandwo]] is a
 
 ## History {#history}
 
-The records of the province's older past date by reigns and give no year. Jenchai broke away from the empire some nine centuries ago, and its raiders have worked the eastern and southern coasts ever since, in a stalemate of raid and counter-raid. The first years of the young Emperor's reign, from 637 AF, are the years of the drought in the other provinces ([[lore-southfamine|The Famine in the South]]), when the rain the Prince's Wandwo call raised his harvests and the dry provinces came to his granaries for rice.
+The province's records date each entry by its dynasty and its year in that dynasty. Jenchai broke away from the empire some nine centuries ago, about 280 BF, about Year 88 of the [Leiyou]{.name data-type="affiliation/lineage"} Dynasty, and its raiders have worked the eastern and southern coasts ever since, in a stalemate of raid and counter-raid. The first years of the young Emperor's reign, from 637 AF, are the years of the drought in the other provinces ([[lore-southfamine|The Famine in the South]]), when the rain the Prince's Wandwo call raised his harvests and the dry provinces came to his granaries for rice.
 
 ## See Also {#see-also}
 

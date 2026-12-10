@@ -190,7 +190,7 @@ data:
 
 The [[affiliation-tantsouempr|Empire of Tantsou]] has the longest written past of any human realm, and most of it is filed rather than told. The Bureau of Records can produce an emperor, a dynasty and a year for every reign since its first entry, and the Celestial Order can name the year the cosmos was first set in order. Between those two instruments stands a long silence that the empire treats as a matter of custody, and in that silence the Elder peoples keep an account of their own that the empire's archive does not hold. **The History of Tantsou** follows the dated record from the beginning the calendar counts from to the young Emperor's court, and closes each part on what it left.
 
-The years below are years of [[lore-commoncal|the Vilérian Calendar]], so that they read beside every other history of the world. Inside the empire a year is written two ways ([[lore-clndrstrlgy|Calendar and Astrology]]). Law and trade write it by the reign: each Emperor's reign opens a new era, and the count begins again at one. The Tanchei write it by the [Celestial Calendar]{.name data-type="lore/calendar"}, which counts from the Great Convergence in Generations of twenty-seven years. The Convergence fell in 6239 BF, so a year before the Founding is the Celestial year 6,240 less its number, and a year after it is the Celestial year 6,239 more. The present, 640 AF, is the 6,879th year of the Convergence: the twenty-first year of the 255th Generation, the Year of the Golden Dragon, in the Descending phase, with six years left before the 256th opens.
+The years below are years of [[lore-commoncal|the Vilérian Calendar]], so that they read beside every other history of the world. Inside the empire a year is written two ways ([[lore-clndrstrlgy|Calendar and Astrology]]). Law and trade write it by the dynasty: each dynasty is its own era, counted from its founding, so that 640 AF is Year 372 of the Sileng Dynasty, and the reigning Emperor's year may be given beside it. A new reign changes only that regnal count, and a date of an older dynasty stays in its own era. The Tanchei write it by the [Celestial Calendar]{.name data-type="lore/calendar"}, which counts from the Great Convergence in Generations of twenty-seven years. The Convergence fell in 6239 BF, so a year before the Founding is the Celestial year 6,240 less its number, and a year after it is the Celestial year 6,239 more. The present, 640 AF, is the 6,879th year of the Convergence: the twenty-first year of the 255th Generation, the Year of the Golden Dragon, in the Descending phase, with six years left before the 256th opens.
 
 ## The Spine {#spine}
 
@@ -239,7 +239,7 @@ About 635 AF, the sixteenth year
 : Hard winters drive the united tribes south, and Wogen's riders come into the northern districts of Kwozheng.
 
 637 AF, the eighteenth year
-: The Retired Emperor, [[being-yanzhortrd|Yanzho]], withdraws, and the young Emperor, [[being-tengrauemp|Tengrau]], receives the Mandate and opens a new era ([[lore-tantsouaccsn|The Young Emperor's Accession]]). The southern harvests fail that year and every year after ([[lore-southfamine|The Famine in the South]]).
+: The Retired Emperor, [[being-yanzhortrd|Yanzho]], withdraws, and the young Emperor, [[being-tengrauemp|Tengrau]], receives the Mandate in Year 369 of the Sileng Dynasty ([[lore-tantsouaccsn|The Young Emperor's Accession]]). The southern harvests fail that year and every year after ([[lore-southfamine|The Famine in the South]]).
 
 638 AF, the nineteenth year
 : The Earthshatter, the [Kwojen Touhwen]{.name data-type="lore/history"}, breaks the northwest, and the [[lore-chaizho|Chaizho]] come up out of its fissures.
@@ -248,7 +248,7 @@ About 635 AF, the sixteenth year
 : A river bursts its dikes, and the court asks whose filing has lapsed ([[lore-mandatehvn|Mandate of Heaven]]).
 
 640 AF, the twenty-first year of the 255th Generation
-: The young Emperor reigns in the year after the third of his era, as the annals write the fourth, with famine in the south, a condemned general in the border provinces, a united steppe in the north and the Chaizho in the northwest, and six years remain before the 256th Generation opens.
+: Year 372 of the Sileng Dynasty and the year after the third of the young Emperor's reign, which the Vilérian count makes the fourth, with famine in the south, a condemned general in the border provinces, a united steppe in the north and the Chaizho in the northwest, and six years remain before the 256th Generation opens.
 
 ## The Great Convergence, 6239 BF
 
@@ -322,7 +322,7 @@ Rauchai, "Thunder Mountain"
 : The longest dynasty in the record held the Mandate for 560 years and carried the register to the coasts, district by district, until every terrace in the basins had a page. In its middle centuries a conspiracy of Wandwo against the throne was uncovered and its sorcerers unmade, and the court made the keeping of the Wandwo an office of its own. In 1710 BF a Prince of the court had the last Rauchai Emperor killed at the year's audit, on the first day of Jwiyou, and took the throne: the first coup the record keeps.
 
 Lazhwo, "Lightning Lord"
-: The usurper's house reigned thirteen years, the shortest of any house in the record. The other Princes refused its filings, and for thirteen years half the empire's registers were kept twice, once under the Lazhwo era and once under the dead Emperor's. In 1697 BF the Princes brought their armies to the capital, the usurper's son was given Rwising, and the Mandate went to the Gwoleng. The Bureau files the Lazhwo as a dynasty with a full page, because a house that held the Mandate for a single day is filed.
+: The usurper's house reigned thirteen years, the shortest of any house in the record. The other Princes refused its filings, and for thirteen years half the empire's registers were kept twice, once in years of the Lazhwo and once in years of the Rauchai, as though the dead Emperor's house still reigned. In 1697 BF the Princes brought their armies to the capital, the usurper's son was given Rwising, and the Mandate went to the Gwoleng. The Bureau files the Lazhwo as a dynasty with a full page, because a house that held the Mandate for a single day is filed.
 
 Gwoleng, "Tortoise Dawn"
 : Its scholars fixed the classical tongue in the forms the treatises still use, some twenty-three centuries ago. In 1477 BF the first general of the age, [[being-kwodaurauzho|Kwo Daurauzho]], went north beyond the wall in a war against the dead and did not come back as himself. The court read the loss of its foremost general as heaven's review of the house that had sent him, and the Mandate passed to the Kwizhen.
@@ -331,7 +331,7 @@ Kwizhen, "Gray Snow"
 : Two Princes marched on the capital together in its second century and quarreled at the gate over which of them would sit, and both houses were struck from the register; it is the best-known failed coup in the record and the one the Tanchei set students to read. In 1267 BF the Wohou captain of the palace guard seized the palace and the Emperor's seals, and the Tanchei of the court filed his house anew the same day, because the record has no form for an Emperor of the Wohou.
 
 Rindou, "Red Road"
-: The captain's house reigned forty-five years under two Emperors. The second was killed in his own hall in 1222 BF by men no court ever named, and the Princes, who had never accepted a house that began below them, put the Mandate to the Lwozhi before his era had a successor.
+: The captain's house reigned forty-five years under two Emperors. The second was killed in his own hall in 1222 BF by men no court ever named, and the Princes, who had never accepted a house that began below them, put the Mandate to the Lwozhi before he had a successor.
 
 Lwozhi, "Lotus Star"
 : In its last years the empire was old enough to have silk worth carrying west, and the first road across the Khazrin ran to its western pass. In 992 BF the warrior-sage [[being-leiweiyanleng|Lei Weiyanleng]], without equal in healing or in the sword, went north and did not come back as herself, and the Mandate passed to the Chenghen.
@@ -369,7 +369,7 @@ The four champions took the places of fallen Elder lords of the old council of N
 
 The newest entries in the record are the Retired Emperor's withdrawal and the young Emperor's accession, in 637 AF, the eighteenth year of the 255th Generation, whose twenty-first year is the present. The troubles of the present time gathered around them: the steppe united and the general rose in the last years of the Retired Emperor's reign, and the famine and the Earthshatter belong to the first years of the new one.
 
-**The accession.** The Retired Emperor, [[being-yanzhortrd|Yanzho]], withdrew from the throne, and the young Emperor, [[being-tengrauemp|Tengrau]], received the Mandate of Heaven in 637 AF. His reign opened its own era, and the chancellery at [[place-zhowen|Zhowen]] is still cross-referencing every filing of the old era to the new ([[lore-tantsouaccsn|The Young Emperor's Accession]]). The era is past its third year: in that year, 639 AF, a river burst its dikes, and the court's first question was whose filing had lapsed ([[lore-mandatehvn|Mandate of Heaven]]).
+**The accession.** The Retired Emperor, [[being-yanzhortrd|Yanzho]], withdrew from the throne, and the young Emperor, [[being-tengrauemp|Tengrau]], received the Mandate of Heaven in 637 AF, Year 369 of the Sileng Dynasty and the first year of his reign. The era is the Sileng's and goes on: a new reign begins a regnal count and nothing more, and the filings of the Retired Emperor's years stand in the record as they were entered ([[lore-tantsouaccsn|The Young Emperor's Accession]]). The reign is past its third year: in that year, 639 AF, a river burst its dikes, and the court's first question was whose filing had lapsed ([[lore-mandatehvn|Mandate of Heaven]]).
 
 **The famine.** From 637 AF, the first year of the new reign, the southern rice harvests failed every year, and the granaries of [[affiliation-mwonouprv|Mwonou Province]] stood empty. The delta of [[affiliation-wongsenprv|Wongsen Province]] stayed green under the rain its Prince's water-gifted Wandwo call, and the dry provinces bought his rice at the price he named. Some at court say his sorcerers are behind the drought, and nobody has proven it ([[lore-southfamine|The Famine in the South]]). The same years saw the Prince of [[affiliation-doulwenprv|Doulwen Province]], [[being-chengzhodlwn|Chengzho]], rise at the young Emperor's side.
 
@@ -387,7 +387,7 @@ The newest entries in the record are the Retired Emperor's withdrawal and the yo
 - **The record.** An archive older than any other human archive, in which every dynasty, reign and filing has its page.
 - **The road.** The silk trade west across the Khazrin, sold a stretch at a time and ending at the empire's customs-house.
 - **The strait.** Jenchai unretaken and unrecognized, and a low war at sea that neither side ends.
-- **The present.** Famine in the south, a condemned general in the border provinces, a united steppe and the Chaizho in the north, and a young Emperor with a new era to fill, in the last years of the 255th Generation.
+- **The present.** Famine in the south, a condemned general in the border provinces, a united steppe and the Chaizho in the north, and a young Emperor with a reign to fill, in the last years of the 255th Generation.
 
 ## See Also {#see-also}
 

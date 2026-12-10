@@ -58,7 +58,7 @@ The embassy of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] has come eas
 
 **The classification.** A foreigner in Tantsou is unclassified until a bureau says otherwise. Without classification he cannot own property, sign a contract or seek the law's protection; a crime against him is no crime under the law, and a crime by him is a breach of the order, punished fast. The highest classification is the Emperor's own decree, kept for dignitaries, ambassadors and those who have done the empire an extraordinary service, and a tablet under the Emperor's seal is in practice a safe-conduct anywhere in the empire. The Caste-Registrar, [[being-cstrgstrtnts|Third Son of the Archivist of the Clan of Lanterns Along the Bank]], keeps the rolls on which every caste is entered and is the young Emperor's chief counselor. Chengzho wants the embassy classified high and quickly, and the other three Princes want the classification delayed.
 
-**The new reign.** The Emperor, [[being-tengrauemp|Tengrau]], is young and newly crowned, and he is still finding the reach of his own power. The Retired Emperor, [[being-yanzhortrd|Yanzho]], lives in the background of the court. Each reign is its own era, the chancellery on the two shores is cross-referencing every filing of the old era to the new, and a filing that waits in that work can wait a year.
+**The new reign.** The Emperor, [[being-tengrauemp|Tengrau]], is young and newly crowned, and he is still finding the reach of his own power. The Retired Emperor, [[being-yanzhortrd|Yanzho]], lives in the background of the court. A paper addressed to the Retired Emperor goes to the hall of the chancellery that keeps his household's papers, and because he holds no office, nothing filed there comes before the throne; a filing that waits there can wait a year.
 
 The stakes are whether the embassy is heard at all, whether the Kingdom of Dúnavarre wins its direct relations or stays dependent on Viléria, and how much of the young Emperor's ear Chengzho keeps.
 
@@ -127,16 +127,16 @@ The door comes before the filing, because the embassy reaches Zhowen by the road
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
 - At Kwisen the station houses the embassy as long as the weather requires, and the embassy goes down the valley on whatever account of it the registrar's daughter writes.
-- In Zhowen the embassy's papers go to the hall that cross-references the old era, the roll for the next hearing closes without them, and nobody crosses the bridge.
-- The embassy keeps to its compound while the cross-referencing runs, perhaps for a year, and its classification waits as the three Princes want it to.
+- In Zhowen the embassy's papers go to the Retired Emperor's hall, the roll for the next hearing closes without them, and nobody crosses the bridge.
+- The embassy keeps to its compound until its papers come back out, perhaps for a year, and its classification waits as the three Princes want it to.
 - The other households tell the court that Chengzho sponsored foreigners who could not file a paper.
 - In Wongsen the merchant's classification runs out, and his goods stay in the warehouse when he cannot.
 
 ## The Secret {#the-secret}
 
-**The translator.** Loris Taravel is an agent of the Vilérian Empire, paid for correspondence, military information and opportunities to spoil the negotiations. He wants the embassy dependent on Viléria, and a year's wait in Zhowen is a long argument for Viléria as intermediary. He has learned that Marrik Háravrel is the embassy's Spymaster, an office Marrik confides only to Aran, and he feeds Marrik false intelligence, so advice Marrik gives the ambassador can be Loris's at second hand. In Zhowen the fair copy Loris made is dated in the old reign, and the date alone sends the embassy's papers to the wrong hall.
+**The translator.** Loris Taravel is an agent of the Vilérian Empire, paid for correspondence, military information and opportunities to spoil the negotiations. He wants the embassy dependent on Viléria, and a year's wait in Zhowen is a long argument for Viléria as intermediary. He has learned that Marrik Háravrel is the embassy's Spymaster, an office Marrik confides only to Aran, and he feeds Marrik false intelligence, so advice Marrik gives the ambassador can be Loris's at second hand. In Zhowen the fair copy Loris made is addressed to the Retired Emperor, and the address alone sends the embassy's papers to the wrong hall.
 
-**The households.** A household of one of the three Princes pays a clerk of the chancellery to collect the embassy's papers for the hall of the old era. Loris has never dealt with that household; the two serve one end without knowing each other.
+**The households.** A household of one of the three Princes pays a clerk of the chancellery to collect the embassy's papers for the Retired Emperor's hall. Loris has never dealt with that household; the two serve one end without knowing each other.
 
 This frame does not say whether the court grants direct relations, whether the Emperor's decree classifies the embassy, or which Prince gains by the outcome. Nor does it say whether Rinzho's sorcerers are behind the drought, which nobody has proven. The Game Master decides, and may let the party's actions decide.
 

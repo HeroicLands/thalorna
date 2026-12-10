@@ -19,7 +19,7 @@ A Tantsou builder asked to add a fourth step to a temple stair adds a fifth inst
 
 **Three** is the number of heaven, earth and humankind together. It is a number of beginnings and growth, invoked in rites for fertility, for new work in the arts and for new ventures, and it is laid into a building's foundation as the promise that the house will stand and prosper.
 
-**One** is the source of every other number and the origin of creation, and in matters of state it is the number of the Emperor's single authority. The rites that open a new era or a new dynasty are built on it.
+**One** is the source of every other number and the origin of creation, and in matters of state it is the number of the Emperor's single authority. The rites that open a new dynasty and its era, or a new reign within it, are built on it.
 
 ## The Inauspicious Numbers
 

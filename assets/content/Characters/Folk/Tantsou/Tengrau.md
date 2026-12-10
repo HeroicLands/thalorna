@@ -395,7 +395,7 @@ Tengrau (Heaven's Thunder) is the Emperor of the [[affiliation-tantsouempr|Empir
 
 ## The Reign
 
-**The new era.** Each Emperor's reign is its own era of the calendar, and his accession opened a new one. The chancellery on the two shores is still cross-referencing every filing of the old era to his, and a filing that waits in that work can wait a year.
+**The reign.** He received the Mandate in 637 AF, Year 369 of the [Sileng]{.name data-type="affiliation/lineage"} Dynasty, and the present is the year after the third of his reign, which the Vilérian count makes the fourth. His accession began a regnal count and opened no era: the era is the Sileng's, and the filings of the Retired Emperor's years stand in the chancellery as they were entered.
 
 **The door.** Only his attendants and the Princes speak to him. Everyone else, a minister, a general or an ambassador, speaks to the Speaker, who whispers the question to him and speaks his answer aloud, and the answer the Speaker gives is the answer on the record.
 

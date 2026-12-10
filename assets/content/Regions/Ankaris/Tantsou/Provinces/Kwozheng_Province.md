@@ -134,7 +134,7 @@ The Prince of Kwozheng and the Prince of [[affiliation-mwonouprv|Mwonou Province
 
 ## History {#history}
 
-The records of the province's older past date by reigns and give no year. The quarrel with Mwonou goes back to an old marriage between the two Princes' houses and an heir who died.
+The province's records date each entry by its dynasty and its year in that dynasty. The quarrel with Mwonou goes back to an old marriage between the two Princes' houses and an heir who died, which the two houses know from their own family accounts and not from any dated entry.
 
 For generations the garrisons of the marches kept the tribes of the Black Wilds divided, with gifts to one chief and raids against another. Then infighting among the [[lore-wohou|Wohou]] lords of the north thinned the frontier garrisons while the court looked to its own intrigues, and Wogen Henzhwo bound the tribes to him one at a time, until by about 633 AF they answered to him. By the time a Prince's report reached the capital, the border was porous and the tribes held to one man. From about 635 AF a run of hard winters and failing grazing drove them south against the marches.
 

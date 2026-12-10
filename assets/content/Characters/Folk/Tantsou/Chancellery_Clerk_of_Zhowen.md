@@ -388,7 +388,7 @@ The clerk wears the dark blue robe of the [[lore-tanchei|Tanchei]] who staff the
 
 # Dossier {#dossier}
 
-A Chancellery Clerk of Zhowen holds a desk in the chancellery of the [[affiliation-tantsouempr|Empire of Tantsou]], in the administrative centers that face the island of the enclave from both shores. The clerk receives papers, reads their dates and seals, enters them and carries them to the hall that keeps them. Each Emperor's reign is its own era of the calendar, and in the first years of the new reign the chancellery's scholars cross-reference every filing of the old era to the new one; a paper that goes into that work can wait a year. The clerks of the chancellery are for sale, and a filing sent to the wrong hall is a move in [[lore-weizhairui|The Jade Fan Dance]].
+A Chancellery Clerk of Zhowen holds a desk in the chancellery of the [[affiliation-tantsouempr|Empire of Tantsou]], in the administrative centers that face the island of the enclave from both shores. The clerk receives papers, reads their dates and seals, enters them and carries them to the hall that keeps them. Every paper carries its year of the [Sileng]{.name data-type="affiliation/lineage"} Dynasty and the year of the reigning Emperor, and its address decides its hall: a paper addressed to the Retired Emperor goes to the hall that keeps his household's papers, where nothing comes before the throne and a paper can wait a year. The clerks of the chancellery are for sale, and a filing sent to the wrong hall is a move in [[lore-weizhairui|The Jade Fan Dance]].
 
 ## Background
 
@@ -421,5 +421,5 @@ The clerk answers to the scholars of one hall of the chancellery.
 ## Plot Hooks
 
 1. [[scenario-flngnwrgn|A Filing in the New Reign]]{.show}: two clerks come to the gate of the Dúnavarre embassy's compound for its papers, each for a different hall.
-2. **A paper in the wrong hall.** A merchant's filing has gone into the cross-referencing of the old reign, and a clerk offers to find it again for a fee.
-3. **The copy for a fee.** A clerk offers a foreigner a fair copy of a paper in the forms of the chancellery, and the date on the copy matters more than its wording.
+2. **A paper in the wrong hall.** A merchant's filing, addressed to the Retired Emperor, has gone into the hall of his household, and a clerk offers to find it again for a fee.
+3. **The copy for a fee.** A clerk offers a foreigner a fair copy of a paper in the forms of the chancellery, and the address and the date on the copy matter more than its wording.

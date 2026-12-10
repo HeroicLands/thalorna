@@ -77,21 +77,27 @@ Shouyou - "Month of Water"
 
 ## Dynasty-Based Year Naming (Secular Calendar)
 
-In law, trade and government, a year is named for the dynasty and the reigning Emperor. Court records, contracts, filings and histories all use it, and each reign is its own era.
+In law, trade and government, a year is named for its dynasty and counted from the dynasty's founding. Court records, contracts, filings and histories all date by the dynasty's year. Each dynasty is its own era and its own calendar.
 
 **Naming Convention:**
 
-Format
-: "Year X of the [Emperor's Name] Emperor of the [Dynasty Name] Dynasty"
+Era year
+: "Year N of the [Dynasty Name] Dynasty"
 
 Example
-: **"Year 5 of the Zhwozho Emperor of the [Sileng]{.name data-type="affiliation/lineage"} Dynasty"** (Sileng Zhwozho Chi Nye)
+: **"Year 372 of the [Sileng]{.name data-type="affiliation/lineage"} Dynasty"**, the present year, which the Vilérian count makes 640 AF. The Sileng count begins in 269 AF, when the Mandate passed to the house.
 
-**Era-Based:** Each emperor's reign constitutes a separate administrative era. When a new emperor receives the [[lore-mandatehvn|Mandate of Heaven]], a new era begins and the year count resets. Documents of the old era stay valid and must be cross-referenced to the new one, and every succession sets whole bureaus of scholars to that work for years.
+Regnal year
+: "the Nth year of the [Emperor's Name] Emperor", or in full "Year N of the [Emperor's Name] Emperor of the [Dynasty Name] Dynasty", given beside the era year to name the reigning Emperor. It is not an era and never a separate calendar.
+
+Example
+: **"Year 5 of the Zhwozho Emperor of the Sileng Dynasty"** (Sileng Zhwozho Chi Nye)
+
+**Dynasty-Based:** A new dynasty opens a new era, and its count begins at one. A new reign within a dynasty changes only the regnal year: the young Emperor received the [[lore-mandatehvn|Mandate of Heaven]] in Year 369 of the Sileng Dynasty, which is the first year of his reign, and the Sileng count runs on unbroken. A date of an older dynasty is never re-filed, converted or recalculated into the present era. To speak of an earlier era, a clerk states the dynasty's name and the year in it, and a document of the [Jenyan]{.name data-type="affiliation/lineage"} stays a document of the Jenyan. Scholars of the [Bureau of Records]{.name data-type="affiliation/governmental"} sometimes draw up a concordance of the eras for their own use; no office keeps one as a duty, and no filing is re-dated by it.
 
 ## The Celestial Calendar (Spiritual Calendar)
 
-The Celestial Calendar is the deeper and older system, kept by the Tanchei astrologers and, the Tantsou hold, by the celestial administration itself. The dynastic calendar counts the reigns of men; the Celestial Calendar counts the great cycles by which the classification renews and keeps itself.
+The Celestial Calendar is the deeper and older system, kept by the Tanchei astrologers and, the Tantsou hold, by the celestial administration itself. The dynastic calendar counts the dynasties of men; the Celestial Calendar counts the great cycles by which the classification renews and keeps itself.
 
 ## Zero Date and the Great Convergence
 
